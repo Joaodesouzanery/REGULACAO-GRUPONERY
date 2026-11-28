@@ -4,18 +4,18 @@ Gerado por `pipeline/faltantes.py`. «Texto» = legenda baixada; «analisado» =
 
 | Agência | Tipo | No canal | Com texto | Analisados | Sem texto | Texto sem análise |
 |---|---|---|---|---|---|---|
-| ANTT | diretoria | 287 | 284 | 283 | 3 | 1 |
+| ANTT | diretoria | 288 | 285 | 283 | 3 | 2 |
 | ANTT | audiencia | 203 | 193 | 193 | 10 | 0 |
 | ANTT | participativa | 66 | 66 | 66 | 0 | 0 |
 | ANTT | workshop | 7 | 6 | 5 | 1 | 1 |
-| ANM | diretoria | 123 | 117 | 117 | 6 | 0 |
+| ANM | diretoria | 127 | 119 | 118 | 8 | 1 |
 | ANM | audiencia | 20 | 20 | 20 | 0 | 0 |
 | ANM | participativa | 12 | 12 | 12 | 0 | 0 |
 | ANTAQ | diretoria | 179 | 150 | 150 | 29 | 0 |
 | ANTAQ | audiencia | 121 | 121 | 120 | 0 | 1 |
 | ANTAQ | participativa | 7 | 7 | 7 | 0 | 0 |
 | ANTAQ | workshop | 13 | 10 | 10 | 3 | 0 |
-| ANEEL | diretoria | 971 | 741 | 739 | 230 | 2 |
+| ANEEL | diretoria | 971 | 741 | 741 | 230 | 0 |
 | ANEEL | audiencia | 188 | 168 | 3 | 20 | 165 |
 | ANEEL | workshop | 85 | 74 | 2 | 11 | 72 |
 | ANP | diretoria | 242 | 238 | 0 | 4 | 238 |
@@ -41,12 +41,14 @@ Gerado por `pipeline/faltantes.py`. «Texto» = legenda baixada; «analisado» =
 - 2022-05-12 · `5Ekrdu6K-4Y` · Transmissão ao vivo da 931ª Reunião de Diretoria da ANTT -  12/05/2022
 - 2023-11-21 · `U3h5SQcZJYE` · 81ª Reunião de Diretoria Extraordinária - 21/11/2023
 
-**ANM** (6): 2021: 1, ????: 5
+**ANM** (8): 2021: 1, ????: 7
 - 2021-08-25 · `k-CdRkAHYaU` · 31ª Reunião Ordinária Pública da Diretoria Colegiada da ANM
 - ???? · `0hV4jkrqIgA` · NA
-- ???? · `D53oZl1m7Hw` · 91ª Reunião Ordinária Pública da Diretoria Colegiada da ANM
+- ???? · `I6qZ0ZgQJis` · NA
+- ???? · `cLAaJNsU5r8` · NA
 - ???? · `dpf6isne5HM` · NA
 - ???? · `lRgOSOxqLMo` · NA
+- ???? · `qRtmuUU4veQ` · NA
 - ???? · `yR6GkbJfAUI` · NA
 
 **ANTAQ** (29): 2016: 13, 2017: 11, 2018: 2, 2019: 1, 2020: 1, 2021: 1
