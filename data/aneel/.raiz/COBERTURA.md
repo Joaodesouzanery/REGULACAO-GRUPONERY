@@ -24,13 +24,13 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2021 | diretoria | 84 | 81 | 81 |
 | 2021 | audiencia | 33 | 31 | 0 |
 | 2020 | workshop | 2 | 2 | 0 |
-| 2020 | diretoria | 94 | 88 | 88 |
+| 2020 | diretoria | 94 | 89 | 88 |
 | 2020 | audiencia | 9 | 9 | 0 |
 | 2019 | workshop | 8 | 8 | 0 |
-| 2019 | diretoria | 78 | 73 | 73 |
+| 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 68 | 68 |
+| 2018 | diretoria | 407 | 78 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -43,5 +43,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
+- 2020-03-03 · 6ª Reunião Pública Ordinária ANEEL – 03/03/2020 – Parte 1 · `3VGyYjZPRfc`
+- 2019-07-16 · 25ª Reunião Pública Ordinária ANEEL - 16/07/2019 - Parte 2 · `6OyujZxxS-4`
+- 2018-10-09 · Item 5 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `U7Qwfq_CdJ8`
+- 2018-10-09 · Item 4 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `kIY34k7acGw`
+- 2018-10-09 · Item 20 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `ZMn3xbB9Nd4`
+- 2018-10-09 · Item 2 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `0eS_C5Fgjwo`
+- 2018-10-09 · Item 19 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `iYU3id1BLfo`
+- 2018-10-09 · Item 1 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `h4d1ZvCX4xM`
+- 2018-10-02 · Item 8 - 36ª Reunião Pública Ordinária ANEEL 02/10/2018 · `ZC8rQH1znek`
+- 2018-10-02 · Item 7 - 36ª Reunião Pública Ordinária ANEEL 02/10/2018 · `QCEXkIvKBhs`
+- 2018-10-02 · Item 6 - 36ª Reunião Pública Ordinária ANEEL 02/10/2018 · `TNaNer6RfqI`
+- 2018-10-02 · Item 5 - 36ª Reunião Pública Ordinária 2018 ANEEL 02/10/2018 · `rfm6C0vWkXI`
 
 Vídeos sem legenda registrados: 49 (ver `data/sem_legenda.jsonl`).
