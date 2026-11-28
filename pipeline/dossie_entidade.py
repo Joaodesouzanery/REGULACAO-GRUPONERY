@@ -44,9 +44,9 @@ GRUPOS = [("Indisponibilidade e parcela variável", r"indisponib|parcela vari[a�
 grupo = lambda i: next((g for g, rx in GRUPOS if re.search(rx, f"{i['assunto']} {i['resumo']}", re.I)), "Outros temas de transmissão")
 board, ult = previsao.colegiado_atual(c)
 MAND = json.load(open(f"{D}/mandatos.json")) if os.path.exists(f"{D}/mandatos.json") else []
-S = [d.capa(KIT["capa"], "50% 55%", f"Dossiê completo · {d.NOME_AG.get(AG, AG.upper())}", TIT, "Diretoria, processos e decisões que afetam a entidade",
+S = [d.capa(KIT["capa"], "50% 55%", f"Dossiê completo · {d.NOME_AG.get(AG, AG.upper())}", TIT, arg("--subtitulo", "Diretoria, processos e decisões que afetam a entidade"),
             f"Reuniões públicas da diretoria de {DESDE[:4]} a {fmtd(ult)}. Só fontes públicas.",
-            [(len(IT), "itens no tema desde " + DESDE[:4]), (f"{len(dec) - len(div)} de {len(dec)}", "decididos sem voto divergente"), (len(vist), "itens com pedido de vista"), (len(board), "diretores em exercício")])]
+            [(len(IT), "itens no tema desde " + DESDE[:4]), (f"{len(dec) - len(div)} de {len(dec)}", "decididos sem voto divergente"), (len(vist), "itens com pedido de vista"), (len(board), "diretores em exercício")], logo_cliente=arg("--logo"))]
 
 # 1. diretoria atual
 def ficha(nome):
