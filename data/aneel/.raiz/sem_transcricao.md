@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **6367** · sem /diretoria: 4; 2026/workshop: 1; 2026/diretoria: 2; 2026/audiencia: 1; 2025/workshop: 1; 2025/diretoria: 2; 2024/workshop: 2; 2024/diretoria: 2; 2023/diretoria: 1; 2023/audiencia: 1; 2022/diretoria: 1; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 3; 2021/audiencia: 2; 2020/diretoria: 5; 2019/diretoria: 4; 2019/audiencia: 2; 2018/diretoria: 351; 2018/audiencia: 11; 2017/workshop: 6; 2017/diretoria: 705; 2017/audiencia: 2; 2016/diretoria: 768; 2015/diretoria: 828; 2014/diretoria: 1062; 2013/diretoria: 1356; 2012/diretoria: 1242
+Total: **6356** · sem /diretoria: 4; 2026/workshop: 1; 2026/diretoria: 2; 2026/audiencia: 1; 2025/workshop: 1; 2025/diretoria: 2; 2024/workshop: 2; 2024/diretoria: 2; 2023/diretoria: 1; 2023/audiencia: 1; 2022/diretoria: 1; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 3; 2021/audiencia: 2; 2020/diretoria: 5; 2019/diretoria: 4; 2019/audiencia: 2; 2018/diretoria: 340; 2018/audiencia: 11; 2017/workshop: 6; 2017/diretoria: 705; 2017/audiencia: 2; 2016/diretoria: 768; 2015/diretoria: 828; 2014/diretoria: 1062; 2013/diretoria: 1356; 2012/diretoria: 1242
 
 - 2026-11-27 · audiencia · Public Hearing No. 009/2026 · https://www.youtube.com/watch?v=6bQxijo4EPs · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-11-26 · workshop · Webinar: Projeto de Governança do Sandbox Regulatório Energias da Floresta · https://www.youtube.com/watch?v=PkV7ChcQL_s · **ainda não baixado (rodar a coleta no Mac)**
@@ -47,21 +47,10 @@ Total: **6367** · sem /diretoria: 4; 2026/workshop: 1; 2026/diretoria: 2; 2026/
 - 2018-11-13 · audiencia · Audiência Pública ANEEL 011/2017 Parte 1 - Revisão Tarifária Eletrocar · https://www.youtube.com/watch?v=O5x4owWW2Hs · **legenda desativada/inexistente no YouTube**
 - 2018-11-13 · audiencia · Audiência Pública ANEEL 010/2017 Parte 7 - Revisão Tarifária Hidropan · https://www.youtube.com/watch?v=Bhi-4p7LW2U · **legenda desativada/inexistente no YouTube**
 - 2018-11-13 · audiencia · Audiência Pública ANEEL 010/2017 Parte 4 - Revisão Tarifária Hidropan · https://www.youtube.com/watch?v=veprAgAEKZk · **legenda desativada/inexistente no YouTube**
-- 2018-10-02 · diretoria · Item 4 - 36ª Reunião Pública Ordinária 2018 ANEEL 02/10/2018 · https://www.youtube.com/watch?v=aNjP0_JqqGY · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-10-02 · diretoria · Item 3 - 36ª Reunião Pública Ordinária 2018 ANEEL 02/10/2018 · https://www.youtube.com/watch?v=hqKM5XAYQKI · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-10-02 · diretoria · Item 2 - 36ª Reunião Pública Ordinária 2018 ANEEL 02/10/2018 · https://www.youtube.com/watch?v=eVTIquIlyrU · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-10-02 · diretoria · Item 1 - 36ª Reunião Pública Ordinária 2018 ANEEL 02/10/2018 · https://www.youtube.com/watch?v=SBqEpSpJKHA · **ainda não baixado (rodar a coleta no Mac)**
+- 2018-10-02 · diretoria · Item 4 - 36ª Reunião Pública Ordinária 2018 ANEEL 02/10/2018 · https://www.youtube.com/watch?v=aNjP0_JqqGY · **transcrição sem fala útil (1240 caracteres; só música/ruído)**
 - 2018-09-25 · diretoria · Itens 6 a 26 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · https://www.youtube.com/watch?v=vH-EfZC9dtk · **transcrição sem fala útil (970 caracteres; só música/ruído)**
-- 2018-09-25 · diretoria · Item 7 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · https://www.youtube.com/watch?v=DknLnQZ0_uU · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-25 · diretoria · Item 5 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · https://www.youtube.com/watch?v=_VyQgEAf_PY · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-25 · diretoria · Item 3 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · https://www.youtube.com/watch?v=IZsFe2OE3kk · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-25 · diretoria · Item 2 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · https://www.youtube.com/watch?v=OQ9kySmB_gk · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-25 · diretoria · Item 13 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · https://www.youtube.com/watch?v=hYTCJRvnMC8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-25 · diretoria · Item 11 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · https://www.youtube.com/watch?v=ylR5QYLDq94 · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-25 · diretoria · Item 1 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · https://www.youtube.com/watch?v=MU004Hxabbc · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-09-25 · diretoria · Aprovação da Ata da 34ª Reunião Pública Ordinária - 35ª Reunião Pública Ordinári · https://www.youtube.com/watch?v=zrv6oksHLZ4 · **transcrição sem fala útil (400 caracteres; só música/ruído)**
 - 2018-09-21 · diretoria · Aprovação da Pauta da 33ª RPO · https://www.youtube.com/watch?v=VEvoidXB4gI · **transcrição sem fala útil (1173 caracteres; só música/ruído)**
-- 2018-09-18 · diretoria · Item 6  - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · https://www.youtube.com/watch?v=nTX08IhBhyI · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-09-18 · diretoria · Item 4  - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · https://www.youtube.com/watch?v=EhQq7JoEbMY · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-09-18 · diretoria · Item 3  - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · https://www.youtube.com/watch?v=qE70U4PSWww · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-09-18 · diretoria · Item 2  - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · https://www.youtube.com/watch?v=ijFVnH_gjSc · **ainda não baixado (rodar a coleta no Mac)**
