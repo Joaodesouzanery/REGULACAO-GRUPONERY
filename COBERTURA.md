@@ -7,7 +7,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2026 | workshop | 4 | 4 | 3 |
 | 2026 | romeiros | 1 | 1 | 1 |
 | 2026 | participativa | 10 | 10 | 10 |
-| 2026 | diretoria | 27 | 26 | 25 |
+| 2026 | diretoria | 27 | 27 | 25 |
 | 2026 | audiencia | 37 | 34 | 34 |
 | 2025 | workshop | 1 | 0 | 0 |
 | 2025 | participativa | 13 | 13 | 13 |
@@ -37,6 +37,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
+- 2026-11-23 · Board Meeting No. 1046 - 11/23/2026 · `Yf27gFW1m7A`
 - 2026-09-28 · Board Meeting No. 1042 - 09/28/2026 · `6A8-zT0Sipw`
 
 Vídeos sem legenda registrados: 371 (ver `data/sem_legenda.jsonl`).
