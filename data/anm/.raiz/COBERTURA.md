@@ -6,7 +6,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 |---|---|---|---|---|
 | sem data | diretoria | 7 | 0 | 0 |
 | 2026 | participativa | 1 | 1 | 1 |
-| 2026 | diretoria | 12 | 11 | 11 |
+| 2026 | diretoria | 12 | 12 | 11 |
 | 2026 | audiencia | 2 | 2 | 2 |
 | 2025 | participativa | 2 | 2 | 2 |
 | 2025 | diretoria | 14 | 14 | 14 |
@@ -28,5 +28,6 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
+- 2026-11-25 · 91ª Reunião Ordinária Pública da Diretoria Colegiada da ANM · `D53oZl1m7Hw`
 
-Vídeos sem legenda registrados: 27 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 30 (ver `data/sem_legenda.jsonl`).
