@@ -5,7 +5,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
 | sem data | audiencia | 5 | 0 | 0 |
-| 2026 | workshop | 2 | 1 | 1 |
+| 2026 | workshop | 2 | 2 | 1 |
 | 2026 | participativa | 1 | 1 | 1 |
 | 2026 | diretoria | 9 | 9 | 9 |
 | 2026 | audiencia | 10 | 10 | 9 |
