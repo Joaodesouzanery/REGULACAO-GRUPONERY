@@ -45,3 +45,4 @@ Sempre commit e push no branch de trabalho; não abra PR sem pedido. Não versio
 - **Perguntar antes** qual marca vai no documento: IRIS + Grupo Nery, Circle + Grupo Nery ou só Grupo Nery (skill **marca-relatorio**; logos reais em `docs/marca/`, nunca desenhadas em texto).
 - Nenhum documento sai sem `auditar_falas.py` + agente `auditor-respostas` + agente **`conferente-final`** (skill **relatorio-escritorio**, 8 regras). Prospecção nunca entra em documento de cliente.
 - Monitoramento contínuo (Radar semanal + alertas por e-mail): skill **monitoramento-continuo**.
+- Diretoria sempre com o **Diretor-Geral primeiro** (skill **ordem-diretoria**); tabelas, títulos e fotos no padrão da skill **estilo-tabelas-titulos** (fotos «assadas», nunca transparência CSS: evita o rosa).

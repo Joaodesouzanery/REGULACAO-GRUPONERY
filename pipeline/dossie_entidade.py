@@ -57,6 +57,8 @@ GRUPOS = [("Indisponibilidade e parcela variável", r"indisponib|parcela vari[a�
 grupo = lambda i: next((g for g, rx in GRUPOS if re.search(rx, f"{i['assunto']} {i['resumo']}", re.I)), "Outros temas de transmissão")
 board, ult = previsao.colegiado_atual(c)
 MAND = json.load(open(f"{D}/mandatos.json")) if os.path.exists(f"{D}/mandatos.json") else []
+board = d.ordem_diretoria(board, MAND)
+OMIT = re.compile(arg("--omitir-minibio"), re.I) if arg("--omitir-minibio") else None
 S = [d.capa(KIT["capa"], "50% 55%", f"Dossiê completo · {d.NOME_AG.get(AG, AG.upper())}", TIT, arg("--subtitulo", "Diretoria, processos e decisões que afetam a entidade"),
             f"Reuniões públicas da diretoria de {DESDE[:4]} a {fmtd(ult)}. Só fontes públicas.",
             [(len(IT), "itens no tema desde " + DESDE[:4]), (f"{len(dec) - len(div)} de {len(dec)}", "decididos sem voto divergente"), (len(vist), "itens com pedido de vista"), (len(board), "diretores em exercício")], logo_cliente=arg("--logo"))]
@@ -70,7 +72,7 @@ def ficha(nome):
     V = [v for i in IT for v in VOT[i["id"]] if v["diretor"] == nome]
     sit = m.get("situacao") or p.get("status") or ""
     linhas = [f"<b>Mandato:</b> {fmtd(m.get('inicio') or p.get('mandato_inicio'))} a {fmtd(m.get('fim_legal') or m.get('fim') or p.get('fim'))}" + (" (substituta/o)" if "substitut" in sit else "") + (" · posse ainda sem confirmação no DOU" if (m.get("verificar") or "não conferido" in str(m.get("fonte", ""))) and not m.get("nomeacao_dou") else "") + (" · fim estimado" if m.get("verificar") and "substitut" in sit else ""),
-              f"<b>Formação:</b> {E(p.get('formacao') or '—')}", E(corte(p.get("minibio") or "Minibio em preparação.", 330)),
+              f"<b>Formação:</b> {E(p.get('formacao') or '—')}", E(corte(" ".join(f for f in re.split(r"(?<=[.;])\s+", p.get("minibio") or "Minibio em preparação.") if not (OMIT and OMIT.search(f))), 240)),
               f"<b>Nos itens do tema:</b> {len(V)} votos, relatou {sum(1 for v in V if v['eh_relator'])}, divergiu {sum(1 for v in V if v['categoria'] in ('vencido', 'revisor_diverge', 'diverge'))}, pediu vista {sum(1 for v in V if v['categoria'] == 'vista')}"]
     return d.pessoa(fh, p.get("nome_completo") or nome, m.get("cargo") or p.get("cargo") or "", linhas)
 for k in range(0, len(board), 3):
@@ -101,10 +103,16 @@ _rot = lambda v: ("relator(a)" if v["categoria"] == "relator" else "acompanhou" 
                  else "divergiu" if v["categoria"] in ("revisor_diverge", "diverge") else "vencido(a)" if v["categoria"] == "vencido" else "pediu vista" if v["categoria"] == "vista" else corte(v["voto"], 30))
 peso = lambda i: (3 if i in div else 0) + (2 if i in vist else 0) + (1 if re.search(r"recurso|procedimentos de rede|regulament|resolu", i["assunto"] or "", re.I) else 0)
 REL = sorted(sorted(IT, key=peso, reverse=True)[:8], key=lambda i: i["data"])
-for k in range(0, len(REL), 2):
+GR, cur = [], []
+for i in REL:
+    if cur and len(VOT[cur[0]["id"]]) + len(VOT[i["id"]]) > 8: GR.append(cur); cur = []
+    cur.append(i)
+    if len(cur) == 2: GR.append(cur); cur = []
+if cur: GR.append(cur)
+for g in GR:
     corpo = ""
-    for i in REL[k:k + 2]:
-        rows = [[f"<b>{E(v['diretor'])}</b>", E(rot(v) or ""), (f'<i>«{E(corte(v["trecho"], 95))}»</i> <a href="{mapa_tema.link(i["video_id"], v["ts"] or i["ts"], v["trecho_t"])}">▶ minuto</a>' if v["trecho"] else "—")] for v in VOT[i["id"]] if rot(v)]
+    for i in g:
+        rows = [[f"<b>{E(v['diretor'])}</b>", E(rot(v) or ""), (f'<i>«{E(corte(v["trecho"], 80))}»</i> <a href="{mapa_tema.link(i["video_id"], v["ts"] or i["ts"], v["trecho_t"])}">▶ minuto</a>' if v["trecho"] else "—")] for v in VOT[i["id"]] if rot(v)]
         corpo += (f'<h3>{fmtd(i["data"])} · {num(re.sub(r"Reuni[aã]o P[uú]blica Ordin[aá]ria", "RPO", str(i["numero"])))}, item {E(str(i["item"]))} · {E(grupo(i))}</h3><p><b>Interessados:</b> {E(corte(limpa(i["interessado"]), 160))}<br><b>Em julgamento:</b> {E(corte(limpa(i["assunto"]), 170))}<br><b>Decisão:</b> {E(corte(limpa(res(i)), 150))}</p>'
                   + d.tabela(["Diretor", "Voto", "Fala no minuto (legenda automática)"], rows, ["18%", "18%", "64%"]))
     S.append(d.tecnica("03 · Decisões que afetam a entidade", "Casos com divergência, vista, recurso ou regra nova", corpo, AG, "Quem só acompanhou aparece com o trecho da proclamação; o minuto desses votos é aproximado."))
@@ -129,8 +137,8 @@ for l in open(f"{D}/videos.jsonl"):
 semtx = sorted((x.get("data"), x.get("titulo", "")) for i, x in V.items() if not os.path.exists(f"{D}/transcricoes/{i}.json"))
 sem_an = [i for i in V if os.path.exists(f"{D}/transcricoes/{i}.json") and not os.path.exists(f"{D}/analise/{i}.analise.json")]
 cob = (f"<p>Desde {DESDE[:4]}: <b>{len(V)}</b> vídeos de reunião de diretoria no canal; <b>{len(V) - len(semtx)}</b> com texto; <b>{len(V) - len(semtx) - len(sem_an)}</b> analisados. "
-       f"Sem texto (legenda indisponível): {len(semtx)} vídeos" + (" (os 12 primeiros abaixo)" if len(semtx) > 12 else ", listados abaixo") + "; não entram nas contagens. Itens sigilosos e votos escritos completos (SEI) não estão nos vídeos.</p>"
-       + d.tabela(["Data", "Reunião sem texto"], [[fmtd(a), E(corte(t, 90))] for a, t in semtx[:12]]))
+       f"Sem texto (legenda indisponível): {len(semtx)} vídeos" + (" (os 9 primeiros abaixo)" if len(semtx) > 9 else ", listados abaixo") + "; não entram nas contagens. Itens sigilosos e votos escritos completos (SEI) não estão nos vídeos.</p>"
+       + d.tabela(["Data", "Reunião sem texto"], [[fmtd(a), E(corte(t, 90))] for a, t in semtx[:9]]))
 cob += "<h3>Glossário</h3><p><b>RAP</b>: Receita Anual Permitida da transmissora. <b>PVI</b>: parcela variável por indisponibilidade (desconto na receita quando a instalação fica indisponível). <b>CUST</b>: contrato de uso do sistema de transmissão; <b>MUST</b>: montante de uso contratado; <b>EUST/ADCUST</b>: encargo e adicional de uso do sistema de transmissão. <b>RBSE</b>: rede básica do sistema existente (indenização das transmissoras). <b>REH</b>: resolução homologatória. <b>PRORET</b>: procedimentos de regulação tarifária. <b>CP</b>: consulta pública. <b>RPO</b>: reunião pública ordinária. <b>Procedimentos de Rede</b>: regras do ONS aprovadas pela ANEEL.</p>"
 S.append(d.tecnica("05 · Cobertura", "O que este dossiê não cobre", cob, AG, "Os rótulos de voto dependem da legenda automática. Qualidade da base (conferência cega por amostra): voto por diretor 85% (2018–2023) e 87% (2024–2026) na ANEEL; mede consistência, não verdade absoluta. Legenda automática pode errar nomes e números."))
 S.append(d.fim("Dossiê feito só com fontes públicas: reuniões gravadas da diretoria, pautas, Diário Oficial e páginas oficiais da agência.", "Grupo Nery · inteligência regulatória", KIT["capa"]))

@@ -18,6 +18,47 @@ def b64(p):
     return f"data:image/{ext};base64," + base64.b64encode(open(p, "rb").read()).decode()
 
 
+def assada(foto, w_in, h_in, foco="50% 50%", grad_in=0.0, opac=1.0, sat=1.0, vel=None):
+    """Foto + degradê/véu já aplicados numa JPEG (sem transparência no PDF: evita o «rosa» em alguns leitores).
+    grad_in: largura (pol) do degradê azul→foto na borda esquerda; opac/sat: foto sobre fundo azul; vel: [(x0,x1,a0,a1)] véus azuis horizontais (0–1 da largura)."""
+    from PIL import Image, ImageEnhance
+    import io
+    if not foto or not os.path.exists(foto): return ""
+    k = (foto, w_in, h_in, foco, grad_in, opac, sat, str(vel))
+    if k in _cache: return _cache[k]
+    dpi = 110; W, H = int(w_in * dpi), int(h_in * dpi)
+    im = Image.open(foto).convert("RGB"); iw, ih = im.size
+    fx, fy = [float(x.strip("%")) / 100 for x in (foco.split() + ["50%"])[:2]]
+    esc = max(W / iw, H / ih); im = im.resize((int(iw * esc) + 1, int(ih * esc) + 1))
+    x0 = int((im.width - W) * fx); y0 = int((im.height - H) * fy); im = im.crop((x0, y0, x0 + W, y0 + H))
+    if sat != 1: im = ImageEnhance.Color(im).enhance(sat)
+    az = Image.new("RGB", (W, H), (0, 59, 76))
+    if opac < 1: im = Image.blend(az, im, opac)
+    mask = Image.new("L", (W, H), 0); px = mask.load()
+    g = int(grad_in * dpi)
+    for x in range(W):
+        a = 0.0
+        if g and x < g: a = 1 - x / g
+        for (a_ini, a_fim, v0, v1) in (vel or []):
+            if a_ini * W <= x <= a_fim * W: a = max(a, v0 + (v1 - v0) * (x - a_ini * W) / max(1, (a_fim - a_ini) * W))
+        v = int(255 * min(1, a))
+        for y in range(H): px[x, y] = v
+    im = Image.composite(az, im, mask)
+    b = io.BytesIO(); im.save(b, "JPEG", quality=84)
+    _cache[k] = "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode(); return _cache[k]
+
+
+
+def ordem_diretoria(nomes, mandatos):
+    """Diretor-Geral primeiro, depois titulares por início de mandato, substitutos por último (skill ordem-diretoria)."""
+    hoje = datetime.date.today().isoformat()
+    def m(n): return next((x for x in mandatos if x.get("diretor") == n and (x.get("fim_legal") or x.get("fim") or "9") >= hoje), {})
+    def k(n):
+        x = m(n); cargo = (x.get("cargo") or "").lower(); sub = "substitut" in (x.get("situacao", "") + cargo)
+        return (0 if ("geral" in cargo and not sub and "substitut" not in cargo) else 2 if sub or not x else 1, x.get("inicio") or "9", n)
+    return sorted(nomes, key=k)
+
+
 def kit(setor):
     k = json.load(open("docs/marca/setores/kit.json")) if os.path.exists("docs/marca/setores/kit.json") else {}
     s = k.get(setor, {})
@@ -43,7 +84,7 @@ def _topo():
 # ---------------- páginas ----------------
 def capa(foto, foco, eyebrow, titulo, subtitulo, linha_fina, numeros, logo_cliente=None):
     nums = "".join(f'<div class="cn"><b>{E(str(a))}</b><span>{E(t)}</span></div>' for a, t in numeros)
-    return f'''<section class="pg capa"><div class="cf" style="background-image:url({b64(foto)});background-position:{foco}"></div><div class="cv"></div>
+    return f'''<section class="pg capa"><div class="cf" style="background-image:url({assada(foto, 8.433, 6.15, foco, grad_in=1.2)})"></div>
 <div class="ctop">{_topo()}</div>
 <div class="cbody"><div class="eb">{E(eyebrow)}</div>{f'<div class="lcli{" lclib" if str(logo_cliente).endswith("_branco.png") else ""}"><img src="{b64(logo_cliente)}"></div>' if logo_cliente else ''}<h1>{E(titulo)}</h1><div class="cs">{E(subtitulo)}</div><div class="cl">{E(linha_fina)}</div></div>
 <div class="cbar">{nums}</div></section>'''
@@ -56,7 +97,7 @@ def sumario(itens, foto, foco="50% 50%"):
 
 
 def divisor(n, titulo, texto, foto, foco="50% 50%"):
-    return f'''<section class="pg div"><div class="df" style="background-image:url({b64(foto)});background-position:{foco}"></div><div class="dv"></div>
+    return f'''<section class="pg div"><div class="df" style="background-image:url({assada(foto, 7.933, 7.5, foco, grad_in=1.4)})"></div>
 <div class="dc"><div class="dn">{n:02d}</div><h2>{E(titulo)}</h2><p>{E(texto)}</p></div><img src="{img("simbolo")}" class="dsim"></section>'''
 
 
@@ -64,12 +105,12 @@ def tecnica(secao, titulo, corpo, ag, rodape="", logo_cliente=None):
     marca = f'<img src="{b64(logo_cliente)}" class="hcli">' if logo_cliente else (f'<img src="{img(MARCA + "_p")}" class="hcp {MARCA}"><img src="{img("nery_a")}" class="hn">' if MARCA != "nery" else f'<img src="{img("nery_a")}" class="hn">')
     pe = f'<div class="tpe">{f'<img src="{img(MARCA + "_p")}" class="pc">' if MARCA != "nery" else ""}<span>em parceria com</span><img src="{img("nery_a")}" class="pn"></div>' if logo_cliente else ""
     return f'''<section class="pg tec">{pe}<header><span class="hs">{E(NOME_AG.get(ag, ag.upper()))} · {E(secao)}</span><span class="hsp"></span>{marca}</header>
-<h2 class="th">{E(titulo)}</h2><div class="tb">{corpo}</div>{f'<div class="trod">{rodape}</div>' if rodape else ''}</section>'''
+<h2 class="th">{f'<span class="tnum">{E(secao.split(" ")[0])}</span>' if re.match(r"\d", secao) else ""}{E(titulo)}</h2><div class="tb">{corpo}</div>{f'<div class="trod">{rodape}</div>' if rodape else ''}</section>'''
 
 
 def fim(texto, contato="", foto=None, foco="50% 50%", titulo="Obrigado."):
     """encerramento estilo brochura: página azul, foto do setor ao fundo, «Obrigado.» grande e faixa branca de contato no rodapé."""
-    fo = f'<div class="ff" style="background-image:url({b64(foto)});background-position:{foco}"></div><div class="fv"></div>' if foto else ""
+    fo = f'<div class="ff" style="background-image:url({assada(foto, 13.333, 6.65, foco, opac=.55, sat=.6, vel=[(0, .25, 1, 1), (.25, .6, 1, .55), (.6, 1, .55, .25)])})"></div>' if foto else ""
     return f'''<section class="pg fim">{fo}<div class="fc"><div class="ftop">{_topo()}</div>
 <h2 class="fh">{E(titulo)}</h2><span class="fr"></span><p>{texto}</p></div>
 <div class="fbar"><img src="{img("nery_a")}" class="hn"><span class="fsp"></span><span>{E(contato)}</span></div></section>'''
@@ -218,20 +259,20 @@ CSS = f"""@page{{size:13.333in 7.5in;margin:0}}*{{box-sizing:border-box}}body{{m
 .cbar{{position:absolute;left:0;right:0;bottom:0;height:1.35in;background:#fff;display:grid;grid-template-columns:repeat(4,1fr);padding:.28in .6in;gap:.4in;color:{TINTA}}}.cn{{border-top:1px solid {AZUL};padding-top:.1in}}.cn b{{font-size:26pt;font-weight:300;color:{AZUL};display:block;line-height:1}}.cn span{{font-size:8pt;color:{CINZA};display:block;margin-top:.06in}}
 .sum{{display:grid;grid-template-columns:4.6in 1fr}}.sf{{background-size:cover}}.sc{{padding:.7in .7in}}.sh{{font-size:24pt;font-weight:300;color:{AZUL};margin:.12in 0 .35in}}.sl{{display:grid;grid-template-columns:1fr 1fr;gap:.28in .5in}}.si{{display:flex;gap:.18in;border-top:1px solid {FIO};padding-top:.12in}}.sn{{font-size:22pt;font-weight:300;color:{AZUL2};line-height:1}}.si b{{display:block;font-weight:500;font-size:11pt}}.si span{{font-size:8.6pt;color:{CINZA};line-height:1.4}}
 .div{{background:{AZUL};color:#fff}}.df{{position:absolute;inset:0 0 0 5.4in;background-size:cover}}.dv{{position:absolute;left:5.4in;top:0;bottom:0;width:1.4in;background:linear-gradient(90deg,{AZUL},rgba(0,59,76,0))}}
-.dc{{position:absolute;left:.7in;top:1.6in;width:4.5in}}.dn{{font-size:84pt;font-weight:200;color:{LILAS};line-height:1}}.div h2{{font-size:28pt;font-weight:400;margin:.18in 0 .14in}}.div p{{font-size:10.5pt;line-height:1.55;color:rgba(255,255,255,.8);font-weight:300}}.dsim{{position:absolute;left:.7in;bottom:.55in;height:.32in;opacity:.9}}
+.dc{{position:absolute;left:.7in;top:1.6in;width:4.5in}}.dn{{font-size:84pt;font-weight:200;color:{LILAS};line-height:1}}.div h2{{font-size:28pt;font-weight:400;margin:.18in 0 .14in}}.div p{{font-size:10.5pt;line-height:1.55;color:rgba(255,255,255,.8);font-weight:300}}.dsim{{position:absolute;left:.7in;bottom:.55in;height:.32in}}
 .tec{{padding:.45in .6in .4in}}.tec header{{display:flex;align-items:center;gap:12px;border-top:1px solid {TINTA};padding-top:.1in}}.hs{{font-size:7.6pt;letter-spacing:.14em;text-transform:uppercase;color:{CINZA}}}.hsp{{flex:1}}.hn{{height:.2in}}.hcli{{height:.3in}}.hcp{{height:.22in}}.tpe{{position:absolute;right:.6in;bottom:.1in;display:flex;align-items:center;gap:6px;font-size:6pt;letter-spacing:.1em;text-transform:uppercase;color:{CINZA}}}.tpe .pc{{height:.15in}}.tpe .pn{{height:.12in}}
-.th{{font-size:20pt;font-weight:400;color:{AZUL};margin:.2in 0 .2in;max-width:10.5in}}.tb{{font-size:9.2pt;line-height:1.5}}.trod{{position:absolute;left:.6in;right:3.2in;bottom:.22in;font-size:6.8pt;color:{CINZA};border-top:1px solid {FIO};padding-top:.05in}}
+.th{{font-size:20pt;font-weight:400;color:{AZUL};margin:.2in 0 .22in;max-width:11.5in;padding-bottom:.1in;border-bottom:2px solid {LILAS};display:flex;align-items:center;gap:.14in}}.tnum{{font-size:10pt;font-weight:600;color:#fff;background:{AZUL};border-radius:999px;padding:3px 11px;letter-spacing:.04em;flex:none}}.tb h3{{font-size:10.5pt;font-weight:600;color:{AZUL};text-transform:uppercase;letter-spacing:.06em;border-left:3px solid {LILAS};padding-left:8px;margin:.2in 0 .1in}}.tb{{font-size:9.2pt;line-height:1.5}}.trod{{position:absolute;left:.6in;right:3.2in;bottom:.22in;font-size:6.8pt;color:{CINZA};border-top:1px solid {FIO};padding-top:.05in}}
 .gd{{display:grid;gap:.25in .45in}}.cc{{border-top:1px solid {FIO};padding-top:.1in}}.ccn{{font-size:13pt;color:{AZUL2};font-weight:400}}.cct{{font-size:13pt;color:{AZUL2};font-weight:400;margin-bottom:.1in}}.ccs{{text-decoration:underline;text-underline-offset:3px;margin-bottom:.1in;font-size:9.4pt}}
 .cctx p{{margin:0 0 .08in;text-align:justify;hyphens:auto}}ul.arr{{list-style:none;padding:0;margin:0}}ul.arr li{{padding-left:.3in;position:relative;margin:.04in 0}}ul.arr li:before{{content:"→";position:absolute;left:0;color:{AZUL2}}}
 .nums{{display:grid;grid-template-columns:repeat(4,1fr);gap:.3in;margin:.05in 0 .2in}}.nums div{{border-top:1px solid {AZUL};padding-top:.07in}}.nums b{{font-size:22pt;font-weight:300;color:{AZUL};display:block;line-height:1.05}}.nums span{{font-size:7.8pt;color:{CINZA}}}
-table.tt{{width:100%;border-collapse:collapse;font-size:8pt}}.tt th{{text-align:left;font-weight:500;color:{CINZA};font-size:7.2pt;letter-spacing:.06em;text-transform:uppercase;border-bottom:1px solid {TINTA};padding:4px 6px}}.tt td{{border-bottom:1px solid {FIO};padding:5px 6px;vertical-align:top;line-height:1.35}}
+table.tt{{width:100%;border-collapse:collapse;font-size:8pt}}.tt th{{text-align:left;font-weight:500;color:{CINZA};font-size:7.2pt;letter-spacing:.06em;text-transform:uppercase;border-bottom:1px solid {TINTA};padding:4px 6px}}.tt td{{border-bottom:1px solid {FIO};padding:6px 8px;vertical-align:top;line-height:1.4}}.tt tr:nth-child(even) td{{background:#F4F7FA}}.tt{{margin-bottom:.22in}}.tt th{{background:#E6EEF5;color:{AZUL};border-bottom:2px solid {AZUL};padding:6px 8px;text-align:left}}.tt + p,.tt + div{{margin-top:.1in}}
 .bb .br{{display:grid;grid-template-columns:1.4in 1fr .45in .9in;gap:8px;align-items:center;font-size:8.4pt;margin:5px 0}}.br i{{height:6px;background:{NEVOA};display:block}}.br em{{display:block;height:100%;background:{AZUL}}}.br b{{font-weight:500}}.br small{{color:{CINZA};font-size:7.2pt}}
 .ro{{display:flex;align-items:center;gap:.16in}}.rt{{font-size:20pt;font-weight:300;fill:{AZUL}}}.rs{{font-size:7pt;fill:{CINZA}}}.rl div{{font-size:8pt;display:flex;align-items:center;gap:6px;margin:3px 0}}.rl i{{width:9px;height:9px;display:inline-block}}.rl b{{margin-left:auto;padding-left:10px;font-weight:500}}
 blockquote.q{{margin:.08in 0;padding:.04in 0 .04in .16in;border-left:2px solid {LILAS};font-size:8.8pt;font-style:italic;color:{TINTA}}}blockquote.q cite{{display:block;font-style:normal;font-size:7.2pt;color:{CINZA};margin-top:.03in}}
-.ps{{display:flex;gap:.14in;border-top:1px solid {FIO};padding-top:.1in}}.ps .av{{width:.72in;height:.72in;border-radius:50%;background-size:cover;background-position:center 20%;flex:none;background-color:{NEVOA};filter:saturate(.85)}}.ps .av.ini{{display:flex;align-items:center;justify-content:center;color:{AZUL2};font-size:14pt}}.ps b{{display:block;font-weight:500;font-size:10pt}}.ps span{{font-size:7.6pt;color:{CINZA}}}.ps p{{margin:.04in 0 0;font-size:8pt;line-height:1.4}}
+.ps{{display:flex;gap:.14in;border-top:1px solid {FIO};padding-top:.1in}}.ps .av{{width:.72in;height:.72in;border-radius:50%;background-size:cover;background-position:center 20%;flex:none;background-color:{NEVOA}}}.ps .av.ini{{display:flex;align-items:center;justify-content:center;color:{AZUL2};font-size:14pt}}.ps b{{display:block;font-weight:500;font-size:10pt}}.ps span{{font-size:7.6pt;color:{CINZA}}}.ps p{{margin:.04in 0 0;font-size:8pt;line-height:1.4}}
 .nar p{{margin:0 0 .07in;font-size:8.7pt;line-height:1.45;text-align:justify;hyphens:auto}}ul.arr.sm li{{font-size:8pt}}.tec .gd>div>blockquote.q{{font-size:8.2pt}}
 .selo{{display:inline-block;font-size:6.8pt;letter-spacing:.12em;text-transform:uppercase;background:{LILAS};color:{AZUL};padding:2px 8px;font-weight:600}}
-.fim{{background:{AZUL};color:#fff}}.ff{{position:absolute;inset:0 0 .85in 0;background-size:cover;opacity:.55;filter:saturate(.6)}}.fv{{position:absolute;inset:0 0 .85in 0;background:linear-gradient(90deg,{AZUL} 25%,rgba(0,59,76,.55) 60%,rgba(0,59,76,.25))}}
+.fim{{background:{AZUL};color:#fff}}.ff{{position:absolute;inset:0 0 .85in 0;background-size:cover}}.fv{{position:absolute;inset:0 0 .85in 0;background:linear-gradient(90deg,{AZUL} 25%,rgba(0,59,76,.55) 60%,rgba(0,59,76,.25))}}
 .fc{{position:absolute;left:.8in;top:.75in;width:6.4in}}.ftop{{display:flex;align-items:center;gap:12px;margin-bottom:1.1in}}.fim .fh{{font-size:92pt!important;font-weight:500;letter-spacing:-.03em;line-height:1;color:#fff!important;margin:0!important}}.fr{{display:block;width:.5in;height:2px;background:{LILAS};margin:.35in 0 .2in}}.fc p{{font-size:9.6pt;line-height:1.6;color:rgba(255,255,255,.85);font-weight:300}}
 .fbar{{position:absolute;left:0;right:0;bottom:0;height:.85in;background:#fff;color:{TINTA};display:flex;align-items:center;gap:.3in;padding:0 .8in;font-size:9pt}}.fbar .hn{{height:.26in}}.fsp{{flex:1}}
 .wp{{display:grid;grid-template-columns:3.3in 1fr;gap:.4in;border-top:1px solid {TINTA};padding-top:.12in}}.wl{{font-size:15pt;color:{AZUL2};font-weight:400}}.wi p{{margin:0 0 .08in;font-size:10pt;line-height:1.55}}
@@ -240,7 +281,7 @@ blockquote.q{{margin:.08in 0;padding:.04in 0 .04in .16in;border-left:2px solid {
 .ags{{display:grid;grid-template-columns:repeat(3,1fr);gap:.12in}}.ag{{border:1px solid {FIO};border-top:3px solid {AZUL};padding:.08in .1in}}.agv{{border-top-color:{LILAS};background:{NEVOA}}}.agd{{font-size:15pt;font-weight:300;color:{AZUL};line-height:1.1}}.agn{{font-size:7.8pt;font-weight:500;margin-top:2px}}.agf{{font-size:7.4pt;color:{AZUL2};margin-top:3px}}.agt{{font-size:7.2pt;color:{CINZA}}}.agv .agt{{color:{TINTA};font-weight:500}}.wm-pv{{position:absolute;left:.6in;bottom:.1in;font-size:6.5pt;letter-spacing:.18em;color:{AZUL2};font-weight:600}}.nbx{{border-left:3px solid {LILAS};background:{NEVOA};padding:.08in .14in;margin-top:.1in}}.nbh{{font-size:7.4pt;letter-spacing:.12em;text-transform:uppercase;color:{AZUL2};margin-bottom:.04in}}.nbx ul{{margin:0;padding-left:1em;font-size:8.2pt;line-height:1.45}}.spl{{display:inline-block;font-size:6.8pt;font-weight:600;padding:1px 6px;margin-left:4px;letter-spacing:.04em;white-space:nowrap}}.spl-unanime{{background:{AZUL};color:#fff}}.spl-maioria{{background:{LILAS};color:{AZUL}}}.spl-neutro{{background:{FIO};color:{TINTA}}}.l3{{display:grid;grid-template-columns:repeat(3,1fr);gap:.3in}}.l3h{{display:flex;gap:.12in;align-items:baseline;margin-bottom:.08in}}.l3h span{{font-size:16pt;color:{AZUL2};font-weight:300}}.l3h u{{text-underline-offset:3px;font-size:9.6pt}}
 .qm{{font-size:8pt}}.qmh{{display:grid;grid-template-columns:1.1in 3.6in 1fr;gap:.2in;color:{CINZA};font-size:7pt;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid {TINTA};padding-bottom:4px}}.qax{{position:relative;height:1em}}.qax span{{position:absolute;transform:translateX(-50%);letter-spacing:0}}
 .qr{{display:grid;grid-template-columns:1.1in 3.6in 1fr;gap:.2in;border-bottom:1px solid {FIO};padding:.09in 0;align-items:center}}.qc{{font-size:11pt;color:{AZUL};font-weight:500}}.qa{{display:flex;gap:.12in;align-items:center}}.qa .av{{width:.56in;height:.56in;border-radius:50%;background-size:cover;background-position:center 20%;flex:none;background-color:{NEVOA}}}.qa .av.ini{{display:flex;align-items:center;justify-content:center;color:{AZUL2}}}.qa b{{display:block;font-weight:500;font-size:9pt}}.qa span{{display:block;color:{CINZA};font-size:7.4pt;line-height:1.35}}.qvago{{color:{CINZA};letter-spacing:.1em}}
-.qtl{{position:relative;height:.24in}}.qv{{position:absolute;inset:0;background:repeating-linear-gradient(45deg,{NEVOA} 0 4px,#fff 4px 8px);border:1px solid {FIO}}}.qtl i{{position:absolute;top:0;bottom:0;display:block;border-right:2px solid #fff;overflow:hidden}}.qt{{background:{AZUL}}}.qs{{background:{LILAS}}}.qx{{background:#8C969C}}.qex{{margin-top:.12in;border-top:1px solid {FIO};padding-top:.08in}}.qexh{{font-size:7pt;letter-spacing:.08em;text-transform:uppercase;color:{CINZA};margin-bottom:.06in}}.qexg{{display:grid;grid-template-columns:repeat(5,1fr);gap:.1in}}.qe{{display:flex;gap:.08in;align-items:center;filter:grayscale(1)}}.qe .av{{width:.42in;height:.42in;border-radius:50%;background-size:cover;background-position:center 20%;flex:none;background-color:{NEVOA}}}.qe .av.ini{{display:flex;align-items:center;justify-content:center;font-size:8pt;color:{CINZA}}}.qe b{{display:block;font-size:7.6pt;font-weight:500}}.qe span{{font-size:6.8pt;color:{CINZA}}}.mins{{font-size:7.8pt;margin-top:.04in!important}}.mins a{{white-space:nowrap}}.nw{{white-space:nowrap;color:{CINZA}}}.qtl i.qn{{background:#fff;border:none}}.qn em{{color:{CINZA}!important}}.qtl em{{font-style:normal;color:#fff;font-size:6.6pt;padding-left:4px;line-height:.24in;white-space:nowrap}}.qs em{{color:{AZUL}}}
+.qtl{{position:relative;height:.24in}}.qv{{position:absolute;inset:0;background:repeating-linear-gradient(45deg,{NEVOA} 0 4px,#fff 4px 8px);border:1px solid {FIO}}}.qtl i{{position:absolute;top:0;bottom:0;display:block;border-right:2px solid #fff;overflow:hidden}}.qt{{background:{AZUL}}}.qs{{background:{LILAS}}}.qx{{background:#8C969C}}.qex{{margin-top:.12in;border-top:1px solid {FIO};padding-top:.08in}}.qexh{{font-size:7pt;letter-spacing:.08em;text-transform:uppercase;color:{CINZA};margin-bottom:.06in}}.qexg{{display:grid;grid-template-columns:repeat(5,1fr);gap:.1in}}.qe{{display:flex;gap:.08in;align-items:center}}.qe .av{{width:.42in;height:.42in;border-radius:50%;background-size:cover;background-position:center 20%;flex:none;background-color:{NEVOA}}}.qe .av.ini{{display:flex;align-items:center;justify-content:center;font-size:8pt;color:{CINZA}}}.qe b{{display:block;font-size:7.6pt;font-weight:500}}.qe span{{font-size:6.8pt;color:{CINZA}}}.mins{{font-size:7.8pt;margin-top:.04in!important}}.mins a{{white-space:nowrap}}.nw{{white-space:nowrap;color:{CINZA}}}.qtl i.qn{{background:#fff;border:none}}.qn em{{color:{CINZA}!important}}.qtl em{{font-style:normal;color:#fff;font-size:6.6pt;padding-left:4px;line-height:.24in;white-space:nowrap}}.qs em{{color:{AZUL}}}
 .qh{{font-size:6.8pt;color:{CINZA};margin-top:3px;line-height:1.35}}.qlt{{font-size:6.8pt;color:{AZUL2};margin-top:2px}}.qleg{{margin-top:.08in;font-size:7pt;color:{CINZA};display:flex;gap:.08in;align-items:center}}.qleg i{{width:14px;height:8px;display:inline-block;margin-left:.1in}}.qv0{{background:repeating-linear-gradient(45deg,{NEVOA} 0 3px,#fff 3px 6px);border:1px solid {FIO}}}"""
 
 
