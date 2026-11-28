@@ -1,0 +1,427 @@
+{
+ "meta": {
+  "video_id": "QHzI-Brg1_I",
+  "fonte": "legenda automática do YouTube (Parte I da 23ª RPO, 17/11/2026); falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "23",
+  "data": "2026-11-17",
+  "formato": "presencial (auditório da ANEEL), com participação remota de parte dos diretores/servidores; transmissão no canal da ANEEL",
+  "presidente_da_sessao": "Sandoval Feitosa (Diretor-Geral)",
+  "diretores_presentes": [
+   "Sandoval Feitosa",
+   "Agnes da Costa",
+   "Gentil Nogueira",
+   "Willamy Frota",
+   "Ludimila Lima"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de cinco diretores declarado na abertura (saudação a Agnes, Ludmila, Willame e Gentil); todos os cinco aparecem votando ou se manifestando ao longo da Parte I.",
+   "Parte I cobre a manhã (até cerca de 3h31 de vídeo, intervalo de almoço; retorno às 14h30). A pauta tinha 39 itens: itens 13 a 39 em bloco (item 15 destacado do bloco e item 23 retirado de pauta); sustentação oral nos itens 1, 6, 7, 9, 10 e 15. Ordem definida pela presidência: bloco, depois 2, 3, 4, 1, 5, 6, 11, 7, 8, 9, 12, 10 e 15. Nesta parte foram deliberados o bloco e os itens 2, 3, 4, 1 (votação suspensa por vista), 5 e 11. Os itens 6, 7, 8, 9, 10, 12 e 15 ficam para a Parte II.",
+   "Abertura: comunicados do Diretor-Geral (expansão da matriz, primeiro projeto de hidrogênio verde com acesso à rede básica, leilões A-1/A-2/A-3, 30 anos da ANEEL, consultas e tomadas de subsídio em curso, caderno temático do PDI) e aprovação das atas do 20º circuito deliberativo (10/11/2026) e da 22ª RPO (3/11/2026).",
+   "Item 1 (compartilhamento de postes): três sustentações orais (ABRADEE, COPEL, Conexis) e manifestação da Procuradoria; Willamy Frota pediu vista; votação do relator e divergência parcial de Ludimila ficaram registradas, sem proclamação de resultado.",
+   "Item 5: o relator é Willamy Frota (a legenda grafa Ilam/William Moreira Frota); a sessão foi conduzida pelo Diretor-Geral, que anunciou o voto de Gentil Nogueira deixado para este item."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco",
+   "ts": "0:15:50",
+   "processo": "itens 13 a 39 da pauta (exceto o 15, destacado, e o 23, retirado de pauta)",
+   "interessado": "diversos (itens de bloco, votos e atos disponibilizados previamente com a pauta definitiva)",
+   "assunto": "Itens do bloco da 23ª RPO (itens 13 a 39, menos o 15 destacado e o 23 retirado), votados em bloco",
+   "tema": [
+    "itens de bloco",
+    "votação em bloco"
+   ],
+   "relator": "vários (cada item com seu relator; não lidos em sessão)",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Sem leitura nem debate: o Diretor-Geral submeteu os itens remanescentes do bloco e os quatro demais diretores aprovaram; ele proclamou a aprovação por unanimidade.",
+   "votos": [
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "aprova os itens remanescentes do bloco (pela proclamação)",
+     "ts": "0:16:23",
+     "justificativa": "sem debate",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "aprova os itens remanescentes do bloco (pela proclamação)",
+     "ts": "0:16:31",
+     "justificativa": "sem debate",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "aprova os itens remanescentes do bloco (pela proclamação)",
+     "ts": "0:16:38",
+     "justificativa": "sem debate",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "aprova os itens remanescentes do bloco (pela proclamação)",
+     "ts": "0:16:02",
+     "justificativa": "sem debate",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "aprova e proclama a unanimidade",
+     "ts": "0:16:44",
+     "justificativa": "proclamou a aprovação dos itens do bloco da 23ª RPO e anunciou a nova marca da agência",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:17:46",
+   "processo": "48500.030191/2025-96",
+   "interessado": "CEEE-D (Companhia Estadual de Distribuição de Energia Elétrica, Porto Alegre/RS)",
+   "assunto": "Resultado da revisão tarifária periódica de 2026 da CEEE-D, a vigorar a partir de 22/11/2026, após a consulta pública 25/2025 (a legenda cita também CP 27/2026) e a audiência pública 7/2026",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "distribuidoras",
+    "diferimento de 2024 (enchentes no RS)",
+    "perdas regulatórias",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Efeito médio de 20,16% (12,28% em alta tensão e 22,51% em baixa tensão; B1 residencial convencional 22,64%): fixa tarifas de uso e de energia, valor mensal da CDE a repassar, receita anual das DIT de uso exclusivo, postos tarifários, componente T do fator X em 0,285% e referencial de perdas para 2026 a 2030. Apresentação técnica pela STR (Leonardo). Procuradoria sem manifestação formal (RTP não exige parecer). Sem sustentação oral.",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, aprova",
+     "ts": "0:31:14",
+     "justificativa": "dispensou a leitura da fundamentação; destacou que o impacto é elevado (22,64% no residencial), que 50% do diferimento de 2024 (enchentes no RS, a pedido da empresa) volta agora como financeiro (cerca de 4,44 pontos percentuais), que parte foi amenizada pela restituição de PIS/COFINS, e que a tarifa tende a crescer por investimentos em qualidade e custos de geração; a agência é obrigada a cumprir o contrato de concessão",
+     "tom": "preocupado com o impacto tarifário, mas firme quanto ao cumprimento contratual",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:39:38",
+     "justificativa": "",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:39:41",
+     "justificativa": "",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:39:38",
+     "justificativa": "",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator e proclama a unanimidade",
+     "ts": "0:39:44",
+     "justificativa": "ao final dos comentários do relator abriu a votação; proclamou aprovação do resultado da RTP com efeito médio de 20,16%",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:40:23",
+   "processo": "48500.027333/2025-38",
+   "interessado": "Eletronuclear (Angra 1 e 2); ANSN/NSN; TCU (acórdãos 2502 e 2503/2024)",
+   "assunto": "Resultado da consulta pública 40/2025 sobre a regulamentação contábil-tributária do fundo de descomissionamento de Angra 1 e 2 (FDES): altera a REN 1003/2022 e aprova a versão 4.0 do submódulo 6.7 do PRORET, com aplicação a partir do processo tarifário de 2026 (receita fixa de 2027)",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)",
+    "fundo de descomissionamento nuclear (Angra 1 e 2)",
+    "institucional/TCU",
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova o resultado da CP 40/2025 e a REN com a versão 4.0 do submódulo 6.7 do PRORET (cobertura de IR/CSLL pelo resultado global da Eletronuclear, rentabilidade pela média móvel de 24 meses, excedente devolvido ao consumidor); determina à SFF fiscalização específica do histórico de movimentações do fundo; recomenda à EBP (Ebparque, conforme a legenda) com a Eletronuclear estudo de segregação do fundo em CNPJ próprio, com envio ao MME e cópia à ANEEL; dá ciência ao TCU, à ANSN e à Eletronuclear. Durante a discussão foi acordada a inclusão de estudo de minuta de alteração legislativa sobre isenção ou exclusão das receitas do fundo da base de IRPJ/CSLL. Apresentação técnica por Estevão Nicolau (STR). Procuradoria sem manifestação formal sobre a CP. Sem sustentação oral.",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, aprova",
+     "ts": "1:02:55",
+     "justificativa": "a ANEEL define só a regra tarifária de suficiência; gestão e saques do fundo cabem à ANSN; a mistura do fundo com o CNPJ da empresa gera distorção, daí a recomendação de estudo de segregação; aceitou incorporar o estudo de alteração legislativa sugerido por colega",
+     "tom": "técnico, didático",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "1:14:50",
+     "justificativa": "dois diretores comentaram antes da votação (1:08:43 e 1:09:31) elogiando a recomendação de estudos e o ganho de clareza nas competências; a atribuição individual dessas falas é incerta",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "1:14:53",
+     "justificativa": "",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "1:14:50",
+     "justificativa": "",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator e proclama a unanimidade",
+     "ts": "1:14:55",
+     "justificativa": "proclamou a aprovação conforme o voto do relator",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:15:33",
+   "processo": "48500.022172/2026-77",
+   "interessado": "distribuidoras (ABRADEE, ABRADEMP, INFRACOP), ONS, CCEE; consumidores beneficiários de subsídios da CDE",
+   "assunto": "Resultado parcial da consulta pública 28/2026 sobre a implementação do encargo complementar de recursos (ECR) e do teto da CDE (art. 7º da Lei 15.269/2025), especificamente as regras operacionais de faturamento do ECR",
+   "tema": [
+    "CDE e encargos setoriais",
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)",
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "distribuição (faturamento)"
+   ],
+   "relator": "Agnes da Costa",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a REN com as regras de faturamento do ECR e as informações mínimas aos beneficiários e à ANEEL; transição de seis ciclos (janeiro a junho de 2027) com apresentação do benefício líquido na fatura e mensagem obrigatória; regime definitivo a partir de julho de 2027; ONS com 365 dias para automatizar o fluxo. Teto e fator ECR ficam para deliberação posterior. A CP recebeu 772 contribuições (cerca de 37% sobre faturamento). Apresentação técnica por Ana Lúcia Passos (STR). Procuradoria sem manifestação formal. Sem sustentação oral.",
+   "votos": [
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "relatora, aprova",
+     "ts": "1:31:57",
+     "justificativa": "antecipação parcial da regulamentação dá prazo às distribuidoras, cujos sistemas também estão ocupados com a reforma tributária; ECR em vigor a partir de 1º/1/2027; demais aspectos (teto, fator, CCEE) em deliberação posterior",
+     "tom": "técnico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "acompanha a relatora (pela proclamação)",
+     "ts": "1:40:27",
+     "justificativa": "a atribuição das falas de 1:37:28 e 1:40:27 aos diretores não é segura; um diretor elogiou a antecipação da etapa e outro corroborou as palavras do presidente (pauta positiva para o consumidor)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha a relatora (pela proclamação)",
+     "ts": "1:40:27",
+     "justificativa": "",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha a relatora (pela proclamação)",
+     "ts": "1:40:27",
+     "justificativa": "",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha a relatora e proclama a unanimidade",
+     "ts": "1:40:52",
+     "justificativa": "na discussão (1:32:55 e 1:38:41) destacou o teto como medida mais efetiva em anos para conter subsídios e encargos, preservando tarifa social e sistemas isolados do Norte, e a participação da ANEEL na construção da lei junto ao Congresso",
+     "tom": "elogioso às áreas técnicas e à relatora",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "1:41:31",
+   "processo": "48500.002691/2024-57",
+   "interessado": "ABRADEE, COPEL, Conexis Brasil Digital (sustentações orais); ANATEL; distribuidoras e prestadoras de telecom",
+   "assunto": "Atualização da regulamentação do compartilhamento de postes entre distribuidoras de energia e prestadoras de telecomunicações (resolução conjunta ANEEL-ANATEL, revogando a Resolução Conjunta 4/2014), em decorrência do parecer vinculante 4/2026 da CGU/AGU sobre o art. 16 do Decreto 12.068/2024",
+   "tema": [
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)",
+    "compartilhamento de postes (distribuição x telecom)",
+    "preço regulado do ponto de fixação",
+    "institucional/TCU",
+    "distribuição (cessão da exploração comercial)",
+    "pedido de vista"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "votação suspensa por pedido de vista de Willamy Frota; sem proclamação de resultado",
+   "resumo_voto": "Gentil Nogueira (6º relator do processo, após Hélvio, Mosna, Sandoval, Tili e Agnes) vota por aprovar a resolução conjunta na forma da minuta da ANATEL de 2023 com aprimoramentos (cessão obrigatória da exploração comercial a pessoa jurídica distinta, que pode ser do grupo da distribuidora sem direito de preferência, sujeita a avaliação da ANEEL e à regulação de partes relacionadas); preço máximo regulatório transitório de R$ 5,29 (ago/2023, IPCA) para novos contratos e aditivos; segunda fase da CP 73 por 60 dias, condicionada à assinatura da resolução pelas duas agências; novo ciclo regulatório sobre governança da cessão e chamamento público. Em plenário acolheu pontos da ABRADEE (retirou a vedação a compartilhamento de recursos humanos e infraestrutura; retirou o período de transição, de modo que não haverá chamamento antes das regras específicas). Ludimila Lima divergiu quanto ao preço provisório; Willamy Frota pediu vista. Sustentações orais: Ricardo Brandão (ABRADEE), Lucas Malheiros Nunes (COPEL), Jefferson Nacif (Conexis); Procuradoria reiterou o parecer 4/2026 (não veda empresa do grupo como cessionária).",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, aprova a resolução conjunta (com ajustes em plenário)",
+     "ts": "2:08:52",
+     "justificativa": "o parecer vinculante da AGU torna a cessão obrigatória e inviabiliza a minuta de dez/2025 (risco de nulidade); preserva participação de empresa do grupo econômico com salvaguardas; preço de R$ 5,29 transitório e prospectivo, para dar previsibilidade; aproximou-se do texto do PL 3220/2019 em votação no Senado no dia seguinte; agradeceu a reunião conjunta com os diretores da ANATEL",
+     "tom": "conciliador, busca de convergência com a ANATEL",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "diverge parcialmente: concorda com tudo, exceto os parágrafos do preço máximo provisório",
+     "ts": "2:49:28",
+     "justificativa": "a lei das agências exige consulta pública para fixar o preço; o valor provisório não tem vínculo metodológico com custos nem com o preço médio praticado; cria desincentivo à convergência metodológica e risco de transferir custos ao consumidor de energia; propõe consulta pública para definir o preço e manter a redação original, com o preço de referência só para a comissão de resolução de conflitos",
+     "tom": "preocupada com rito e incentivo econômico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "pede vista",
+     "ts": "3:03:21",
+     "justificativa": "quer ouvir Gentil, Ludimila, Sandoval, a ANATEL e os agentes (Conexis, ABRADEE, consumidores, distribuidoras), observar a deliberação do Senado sobre o PL 3220/2019 no dia seguinte e avaliar a efetividade da manutenção corretiva nos postes e as especificidades regionais (acessibilidade na Amazônia); elogiou o voto de Gentil e disse que vai priorizar o tema",
+     "tom": "cauteloso, ponderado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "não votou (vista)",
+     "ts": "3:04:40",
+     "justificativa": "",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "não votou (vista)",
+     "ts": "3:04:40",
+     "justificativa": "conduziu a sessão e registrou o pedido de vista de Willamy (sugerido por Gentil); havia dito que quer resolver o problema dos postes e não ser fator de atraso",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "3:05:53",
+   "processo": "48500.010967/2026-32",
+   "interessado": "SGM, STR e STD; CCEE; Grupo Energisa (requerimento original); distribuidoras de pequeno porte",
+   "assunto": "Abertura de consulta pública sobre o tratamento do excedente de geração da micro e minigeração distribuída (MMGD) apurado na contabilização da carga das distribuidoras (inversão de fluxo contábil), com aplicação provisória da alternativa 2 do AIR 7/2026 a partir da contabilização de janeiro de 2027",
+   "tema": [
+    "geração distribuída (MMGD)",
+    "comercialização (CCEE, PLD, contratos)",
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)",
+    "perdas na rede básica"
+   ],
+   "relator": "Willamy Frota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova (1) a implementação provisória da alternativa 2 (abordagem restrita) do AIR 7/2026 com efeitos na contabilização de janeiro de 2027 e (2) a instauração de consulta pública de 19/11/2026 a 4/1/2027 sobre o AIR e a minuta de REN que trata o excesso de geração da MMGD (alternativa 3, abrangente, proposta para a CP). Procuradoria (parecer 186/2026): ambas as abordagens são juridicamente possíveis; a abrangente exige fundamentação e AIR. Apresentação técnica por Lívia (SGM). Sustentação oral só da área técnica, sem agentes externos.",
+   "votos": [
+    {
+     "diretor": "Willamy Frota",
+     "voto": "relator, aprova",
+     "ts": "3:22:58",
+     "justificativa": "dispensou a leitura do relatório, já divulgado; apresentação técnica foi didática; propõe aplicar já a alternativa 2 e levar a alternativa 3 à consulta",
+     "tom": "objetivo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "3:29:18",
+     "justificativa": "um diretor (3:24:28, atribuição incerta entre as diretoras) elogiou a proposta, preferiu a alternativa 3 por maior transparência e perguntou se a aplicação transitória não seria desfeita após a CP",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "3:29:18",
+     "justificativa": "",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "voto deixado, acompanhando o relator (comunicado na sessão)",
+     "ts": "3:29:18",
+     "justificativa": "comunicado em 3:29:18 que o diretor Gentil deixou o voto acompanhando o relator; quem leu não ficou claro na legenda",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator e proclama a unanimidade",
+     "ts": "3:29:25",
+     "justificativa": "nos comentários (3:25:41) ligou os itens 4, 5, 6 e 7 ao tema da geração distribuída (cerca de 20% da matriz), defendeu transparência e cumprimento da agenda regulatória",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "3:30:12",
+   "processo": "48500.017813/2026-71",
+   "interessado": "Voltalia Energia do Brasil Ltda.; SCE (despacho 1956/2026); centrais geradoras eólicas Potiguar C11 e C12 (São Miguel do Gostoso/RN)",
+   "assunto": "Recurso administrativo da Voltalia contra o despacho 1956/2026 da SCE, que indeferiu a outorga de autorização das centrais eólicas Potiguar C11 e C12 (processo com votação suspensa, aguardando voto de Sandoval Feitosa)",
+   "tema": [
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)",
+    "recursos administrativos",
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "TUST e TUSD (redução de 50%)",
+    "voto de desempate"
+   ],
+   "relator": "Ludimila Lima",
+   "resultado": "decidido por maioria: recurso conhecido e provido em parte (voto divergente de Gentil Nogueira prevaleceu, com o voto de desempate do Diretor-Geral)",
+   "resumo_voto": "Resultado proclamado: reformar o despacho 1956/2026 e emitir as outorgas de autorização para implantação e exploração das centrais Potiguar C11 e C12, condicionando o reconhecimento do direito à redução de 50% das tarifas TUST/TUSD (art. 26, §§1º-A e 1º-C da Lei 9.427) à conclusão de processo específico instruído pela SCE, com manifestação da Procuradoria Federal junto à ANEEL. A relatora propunha outra solução (a divergência foi inaugurada por Gentil Nogueira).",
+   "votos": [
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "relatora, vencida (proposta da relatora não prevaleceu)",
+     "ts": "3:30:53",
+     "justificativa": "o conteúdo do voto da relatora não foi lido nesta parte; consta da fala de Sandoval que avaliou a proposta da diretora Ludmila e o voto divergente de Gentil",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "diverge (inaugura a divergência, vencedora)",
+     "ts": "3:30:53",
+     "justificativa": "divergência inaugurada por Gentil Nogueira conforme a fala de Sandoval; fundamentos não detalhados nesta sessão de votação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha a divergência de Gentil (voto de desempate)",
+     "ts": "3:30:53",
+     "justificativa": "avaliou a proposta da relatora e o voto divergente de Gentil e decidiu acompanhar a divergência; proclamou o resultado por maioria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "votou em sessão anterior (lado não identificado nesta parte)",
+     "ts": "3:30:12",
+     "justificativa": "o processo estava com votação suspensa aguardando o voto de Sandoval; o lado de Agnes não foi dito neste trecho",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "votou em sessão anterior (lado não identificado nesta parte)",
+     "ts": "3:30:12",
+     "justificativa": "o processo estava com votação suspensa aguardando o voto de Sandoval; o lado de Willamy não foi dito neste trecho",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "23",
+   "motivo": "retirado de pauta (anunciado pela secretária-geral na abertura)"
+  }
+ ],
+ "limites_da_analise": [
+  "Parte I do vídeo (cerca de 3h31); itens 6, 7, 8, 9, 10, 12 e 15 e o item 11 anterior (votos prévios) não aparecem nesta parte.",
+  "Legenda automática: nomes e números podem estar errados (ex.: CEEE-D grafada C3E/CCEE em vários trechos; Willamy aparece como Willame/William/Ilam; processo do item 1 grafado como 48590 26 91 2024 57; data da CP 5 grafada de 19/11/2026 a 4/12/2027, corrigida para 4/1/2027 conforme a proclamação).",
+  "Os falantes inferidos nos cabeçalhos do .md incluem Ricardo Tili e Fernando Mosna, que não são diretores presentes (apenas citados como ex-relatores do item 1); ignorados como autores de voto.",
+  "Bloco e itens unânimes: votos de seguidores atribuídos pela proclamação do Diretor-Geral; a ordem individual dos votos, e quem disse cada acompanho, não é identificável pela legenda (confiança baixa). Em cada item de unanimidade só são audíveis três ou quatro falas de acompanho para quatro votantes não relatores.",
+  "No item 1, a atribuição de falas de 2:37:02 a 2:47:12 (diretores preocupados com o preço provisório) é incerta entre Ludimila, Agnes e outros; só a divergência de Ludimila é confirmada pela proclamação do Diretor-Geral (2:51:03). Agnes e Sandoval são registrados como não votantes por vista; nenhum voto formal deles foi proclamado.",
+  "No item 5, o voto de Gentil Nogueira foi comunicado como deixado a favor do relator (3:29:18); não ficou claro se ele saiu do plenário ou votou antes.",
+  "No item 11, o conteúdo dos votos da relatora e da divergência vem de sessão anterior e não foi lido nesta gravação; os lados de Agnes e Willamy na votação anterior não foram ditos."
+ ]
+}
