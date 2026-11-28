@@ -5,7 +5,7 @@ e fala no minuto · como cada diretor atual vota · prazos · o que não está c
 import sys, os, re, json, glob, datetime, collections, statistics, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import previsao, mapa_tema, prazos, design as d
-num = lambda n: f"{n}ª" if str(n).isdigit() else str(n)
+num = lambda n: f"{n}ª" if str(n).isdigit() else re.sub(r"Reuni[aã]o P[uú]blica Ordin[aá]ria( da Diretoria)?( da ANEEL)?( de)?", "RPO", re.sub(r"Reuni[aã]o P[uú]blica Extraordin[aá]ria( da Diretoria)?( de)?", "RPE", str(n)))
 from desfecho import desfecho_item
 E = d.E
 arg = lambda k, x=None: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else x
@@ -19,16 +19,21 @@ corte = lambda t, n: (t or "") if len(t or "") <= n else (t or "")[:n].rsplit(" 
 pct = lambda x: f"{x:.0f}".replace(".", ",")
 limpa = lambda t: re.sub(r"\s*\((?:(?:[A-ZÁÉÍÓÚÂÊÔÃÕ][a-záéíóúâêôãõç]+|de|da|do|dos|das)\.?\s){1,5}[A-ZÁÉÍÓÚÂÊÔÃÕ][a-záéíóúâêôãõç]+\)", "", _limpa(t))
 _limpa = lambda t: re.sub(r";?\s*[^;]*\b(sustenta[cç][aã]o|advogad|representante legal)\b[^;]*", "", re.sub(r"sustenta[cç][aã]o oral[^.;)]*", "sustentação oral da interessada", re.sub(r"\s*\((legenda|inferido|grafia)[^)]*\)", "", t or ""), flags=re.I), flags=re.I).replace("(?)", "").strip(" ;")
+_limpa0 = _limpa
+_limpa = lambda t: re.sub(r"\b(de|do|da)\s+[A-ZÁÉÍÓÚ][a-záéíóúç]+\s+\((S[A-Z]{2,4})\)", r"da área técnica (\2)", _limpa0(t))
 c = previsao.conn(AG); KIT = d.kit(d.SETOR_AG.get(AG, "energia"))
 def filtrar(RXE, RXT, DESDE):
     IT = [i for i in c.execute("select i.*, r.data, r.numero, r.video_id from itens i join reunioes r on r.id=i.reuniao_id where r.data>=? order by r.data, i.id", (DESDE,))
           if RXE.search(i["interessado"] or i["assunto"] or "") and not re.search(r"\bdiversos\b|circuito deliberativo|^\s*bloco", f"{i['interessado']} {i['assunto']}", re.I) and RXT.search(re.sub(r"Relat[oó]rio de An[aá]lise de Perturba[cç][aã]o\s*(\(RAP\))?|\(RAP\)", "", " ".join(x or "" for x in (i["assunto"], i["resumo"])), flags=re.I))
           and not (EXC and EXC.search(f"{i['assunto']} {i['interessado']}"))]
-    _v = {}
-    for i in IT:  # mesma reunião gravada em dois vídeos (partes/duplicatas): fica o item com mais votos
-        k = (str(i["item"]).split()[-1], i["data"][:10])
-        if k not in _v or len(list(c.execute("select 1 from votos where item_id=?", (i["id"],)))) > len(list(c.execute("select 1 from votos where item_id=?", (_v[k]["id"],)))): _v[k] = i
-    return sorted(_v.values(), key=lambda i: (i["data"], i["id"]))
+    nv = lambda i: len(list(c.execute("select 1 from votos where item_id=?", (i["id"],))))
+    out = []
+    for i in IT:  # mesma reunião gravada duas vezes (partes, duplicatas, data trocada em 1 dia): fica o item com mais votos
+        di = datetime.date.fromisoformat(i["data"][:10]); ki = prazos.chave(i["processo"]); it_n = str(i["item"]).split()[-1]
+        dup = next((j for j in out if abs((datetime.date.fromisoformat(j["data"][:10]) - di).days) <= 2 and (str(j["item"]).split()[-1] == it_n or (ki and prazos.chave(j["processo"]) == ki))), None)
+        if not dup: out.append(i)
+        elif nv(i) > nv(dup): out[out.index(dup)] = i
+    return sorted(out, key=lambda i: (i["data"], i["id"]))
 IT = filtrar(RXE, RXT, DESDE)
 X_RXE = re.compile(arg("--extra-entidade")) if arg("--extra-entidade") else None
 IT2 = filtrar(X_RXE, re.compile(arg("--extra-tema") or sys.argv[3], re.I), arg("--extra-desde", "2025-06-01")) if X_RXE else []
@@ -36,6 +41,7 @@ if not IT: sys.exit("nenhum item")
 VOT = {i["id"]: list(c.execute("select * from votos where item_id=? order by eh_relator desc, id", (i["id"],))) for i in IT + IT2}
 NAO_DEC = re.compile(r"\s*(retirad|pedido de vista|vista|sobrestad|adiad|convertid)", re.I)
 DES = {i["id"]: desfecho_item(c, i["id"]) for i in IT + IT2}
+RESV = {i["id"]: i["resultado"] or "" for i in IT + IT2}
 ALL = list(c.execute("select i.id, i.processo, i.assunto, i.resultado, r.data from itens i join reunioes r on r.id=i.reuniao_id where r.data>=? order by r.data", (DESDE,)))
 _W = lambda t: set(re.findall(r"\w{4,}", (t or "").lower()))
 def depois(i):
@@ -49,10 +55,11 @@ DEP = {i["id"]: depois(i) for i in IT + IT2}
 def res(i):
     j = DEP[i["id"]]
     if j: return f"{(i['resultado'] or '').split(';')[0]} → decidido depois, em {fmtd(j['data'])}: {j['resultado'] or ''}"
-    vs = [v["diretor"] for v in VOT[i["id"]] if v["categoria"] == "vista"]
+    vs = [v["diretor"] for v in VOT[i["id"]] if v["categoria"] == "vista" and "identific" not in v["diretor"]]
+    if DES[i["id"]] == "pendente" and re.search(r"vista", i["resultado"] or "", re.I) and not vs: return "pendente (pedido de vista)"
     return f"pendente, em vista de {', '.join(vs)}" if DES[i["id"]] == "pendente" and vs else (i["resultado"] or "")
 dec = [i for i in IT if DES[i["id"]] != "pendente" and not NAO_DEC.match(i["resultado"] or "")]  # decididos na própria sessão
-div = [i for i in dec if any(v["categoria"] in ("vencido", "revisor_diverge", "diverge") for v in VOT[i["id"]])]
+div = [i for i in dec if any(v["categoria"] in ("vencido", "revisor_diverge", "diverge") for v in VOT[i["id"]])]  # item com voto divergente/vencido (o voto-vista vencedor também marca divergência do relator)
 vist = [i for i in IT if any(v["categoria"] == "vista" for v in VOT[i["id"]])]
 GRUPOS = [("Indisponibilidade e parcela variável", r"indisponib|parcela vari[aá]vel|\bPVI\b|desligament"), ("RAP, receitas e tarifas de transmissão", r"\bRAP\b|receita anual|TUST|tarifa"),
           ("Outorgas, reforços e ampliações", r"refor[cç]o|amplia[cç]|outorga|autoriza|leil[aã]o|concess"), ("Acesso e conexão", r"acesso|conex|\bCUST\b|\bCCT\b"),
@@ -75,13 +82,13 @@ def ficha(nome):
     fh = f'<div class="av" style="background-image:url({d.b64(foto)});width:1.05in;height:1.05in;border-radius:50%;background-size:cover;flex:none"></div>' if foto else '<div class="av ini">' + E("".join(w[0] for w in nome.split()[:2])) + "</div>"
     V = [v for i in IT for v in VOT[i["id"]] if v["diretor"] == nome]
     sit = m.get("situacao") or p.get("status") or ""
-    linhas = [f"<b>Mandato:</b> {fmtd(m.get('inicio') or p.get('mandato_inicio'))} a {fmtd(m.get('fim_legal') or m.get('fim') or p.get('fim'))}" + (" (substituta/o)" if "substitut" in sit else "") + (" · posse ainda sem confirmação no DOU" if (m.get("verificar") or "não conferido" in str(m.get("fonte", ""))) and not m.get("nomeacao_dou") else "") + (" · fim estimado" if m.get("verificar") and "substitut" in sit else ""),
+    linhas = [f"<b>Mandato:</b> {fmtd(m.get('inicio') or p.get('mandato_inicio'))} a {fmtd(m.get('fim_legal') or m.get('fim') or p.get('fim'))}" + (" (substituta/o)" if "substitut" in sit else "") + (" *" if (m.get("verificar") or "não conferido" in str(m.get("fonte", ""))) and not m.get("nomeacao_dou") else "") + (" · fim estimado" if m.get("verificar") and "substitut" in sit else ""),
               f"<b>Formação:</b> {E(p.get('formacao') or '—')}", E(corte(" ".join(f for f in re.split(r"(?<=[.;])\s+", p.get("minibio") or "Minibio em preparação.") if not (OMIT and OMIT.search(f))), 240)),
               f"<b>Nos itens do tema:</b> {len(V)} votos, relatou {sum(1 for v in V if v['eh_relator'])}, divergiu {sum(1 for v in V if v['categoria'] in ('vencido', 'revisor_diverge', 'diverge'))}, pediu vista {sum(1 for v in V if v['categoria'] == 'vista')}"]
-    return d.pessoa(fh, p.get("nome_completo") or nome, m.get("cargo") or p.get("cargo") or "", linhas)
+    return d.pessoa(fh, p.get("nome_completo") or nome, re.sub(r"\s*\([^)]*\)|;.*", "", m.get("cargo") or p.get("cargo") or ""), linhas)
 for k in range(0, len(board), 3):
     S.append(d.tecnica("01 · Quem decide", "Diretoria em exercício" + (" (continua)" if k else ""), "".join(ficha(n) for n in board[k:k + 3]), AG,
-                       "Fotos e minibios de fontes oficiais (gov.br); mandatos conforme a base de mandatos, com aviso quando a posse não foi confirmada no Diário Oficial."))
+                       "Fotos e minibios de fontes oficiais (gov.br). * Datas de mandato conforme Senado e imprensa; o ato de nomeação/posse ainda não foi conferido no Diário Oficial (conferência em andamento)."))
 
 # 2. processos por tema e ano
 anos = sorted({i["data"][:4] for i in IT}); cnt = collections.Counter((grupo(i), i["data"][:4]) for i in IT)
@@ -101,12 +108,13 @@ def rot(v):
     if "vencid" in t: return "vencido(a)"
     if v["categoria"] == "relator": return "relator(a)"
     if re.search(r"acompanha o (voto do )?relator|voto do relator", t): return "acompanhou o relator"
+    if v["categoria"] in ("revisor_diverge", "diverge") and v["diretor"].split()[-1] in (RESV.get(v["item_id"]) or "") and re.search(r"voto-vista|nos termos do voto", RESV.get(v["item_id"]) or ""): return "voto-vista vencedor"
     if re.search(r"voto-vista|revisor", t) and v["categoria"] in ("revisor_diverge", "diverge"): return "divergiu (voto-vista)"
     return _rot(v)
 _rot = lambda v: ("relator(a)" if v["categoria"] == "relator" else "acompanhou" if v["categoria"] == "acompanha" else "acompanhou o voto-vista" if v["categoria"] == "revisor_acompanha"
                  else "divergiu" if v["categoria"] in ("revisor_diverge", "diverge") else "vencido(a)" if v["categoria"] == "vencido" else "pediu vista" if v["categoria"] == "vista" else corte(v["voto"], 30))
 peso = lambda i: (3 if i in div else 0) + (2 if i in vist else 0) + (1 if re.search(r"recurso|procedimentos de rede|regulament|resolu", i["assunto"] or "", re.I) else 0)
-REL = sorted(sorted(IT, key=peso, reverse=True)[:8], key=lambda i: i["data"], reverse=True)  # mais recentes primeiro (skill ordem-cronologica)
+REL = sorted([i for i in sorted(IT, key=peso, reverse=True) if peso(i) > 0][:8], key=lambda i: i["data"], reverse=True)  # mais recentes primeiro (skill ordem-cronologica)
 GR, cur = [], []
 for i in REL:
     if cur and len(VOT[cur[0]["id"]]) + len(VOT[i["id"]]) > 8: GR.append(cur); cur = []
@@ -129,7 +137,7 @@ for n in board:
 DUR = prazos.duracoes(AG, desde=DESDE); ks = {prazos.chave(i["processo"]) for i in IT} - {None}
 st = sorted(v[0] for k, v in DUR.items() if k in ks and v[2] > 1 and v[3])
 pz = (f"<p>Mediana de <b>{statistics.median(st):.0f} dias</b> entre a 1ª sessão e a decisão (faixa {st[len(st) // 4]}–{st[3 * len(st) // 4]} dias), só processos deste recorte que passaram por mais de uma sessão desde {DESDE[:4]} (n = {len(st)}{'; indicativo' if len(st) < 10 else ''}).</p>" if len(st) >= 3 else f"<p>Só {len(st)} processo(s) do recorte passaram por mais de uma sessão; sem mediana.</p>")
-S.append(d.tecnica("04 · Como a diretoria atual vota", "Votos dos diretores em exercício nos itens da entidade", d.tabela(["Diretor", "Votos", "Relatou", "Acompanhou", "Divergiu ou vencido", "Pediu vista", "Outros (não votou, presidiu, não identificado)"], rows)
+S.append(d.tecnica("04 · Como a diretoria atual vota", "Votos dos diretores em exercício nos itens da entidade", d.tabela(["Diretor", "Votos", "Relatou", "Acompanhou", "Divergiu ou vencido", "Pediu vista", "Não votou (vista) ou só presidiu"], rows)
                    + f"<p>Itens decididos com voto divergente ou vencido: <b>{len(div)} de {len(dec)}</b>. Itens com pedido de vista: <b>{len(vist)} de {len(IT)}</b>.</p><h3>Quanto tempo leva</h3>" + pz, AG,
                    "Contagens a partir das reuniões gravadas; «acompanhou» inclui quem só disse que acompanha o relator."))
 
@@ -137,20 +145,22 @@ S.append(d.tecnica("04 · Como a diretoria atual vota", "Votos dos diretores em 
 V = {}
 for l in open(f"{D}/videos.jsonl"):
     x = json.loads(l)
-    if x.get("tipo") == "diretoria" and not x.get("duplicata_de") and (x.get("data") or "") >= DESDE: V[x["id"]] = x
-semtx = sorted(((x.get("data"), x.get("titulo", "")) for i, x in V.items() if not os.path.exists(f"{D}/transcricoes/{i}.json")), reverse=True)
+    ano_t = max([int(a) for a in re.findall(r"\b(20[12]\d)\b", x.get("titulo", ""))] or [0])
+    if x.get("tipo") == "diretoria" and not x.get("duplicata_de") and ((x.get("data") or "") >= DESDE or (not x.get("data") and ano_t >= int(DESDE[:4]))): V[x["id"]] = x
+datas_an = {r[0][:10] for r in c.execute("select data from reunioes")}
+semtx = sorted(((x.get("data") or "9999-" + x.get("titulo", "")[:2], x.get("titulo", "") + (" (outra parte/versão da mesma reunião está analisada)" if (x.get("data") or "")[:10] in datas_an else "")) for i, x in V.items() if not os.path.exists(f"{D}/transcricoes/{i}.json") and (x.get("data") or "")[:10] not in datas_an), reverse=True)
 sem_an = [i for i in V if os.path.exists(f"{D}/transcricoes/{i}.json") and not os.path.exists(f"{D}/analise/{i}.analise.json")]
 ult_txt = c.execute("select max(data) from reunioes").fetchone()[0]
 cob = (f"<p><b>Última reunião analisada: {fmtd(ult_txt)}.</b> Reuniões mais novas que ainda não têm texto aparecem no topo da lista abaixo. Desde {DESDE[:4]}: <b>{len(V)}</b> vídeos de reunião de diretoria no canal; <b>{len(V) - len(semtx)}</b> com texto; <b>{len(V) - len(semtx) - len(sem_an)}</b> analisados. "
        f"Sem texto (legenda indisponível): {len(semtx)} vídeos" + (" (os 9 primeiros abaixo)" if len(semtx) > 9 else ", listados abaixo") + "; não entram nas contagens. Itens sigilosos e votos escritos completos (SEI) não estão nos vídeos.</p>"
-       + d.tabela(["Data", "Reunião sem texto (mais recentes primeiro)"], [[fmtd(a) if a else "data não informada no canal", E(corte(t, 90))] for a, t in semtx[:9]]))
+       + d.tabela(["Data", "Reunião sem texto (mais recentes primeiro)"], [[fmtd(a) if not str(a).startswith("9999") else "sem data no canal (recente)", E(corte(t, 90))] for a, t in semtx[:9]]))
 cob += "<h3>Glossário</h3><p><b>RAP</b>: Receita Anual Permitida da transmissora. <b>PVI</b>: parcela variável por indisponibilidade (desconto na receita quando a instalação fica indisponível). <b>CUST</b>: contrato de uso do sistema de transmissão; <b>MUST</b>: montante de uso contratado; <b>EUST/ADCUST</b>: encargo e adicional de uso do sistema de transmissão. <b>RBSE</b>: rede básica do sistema existente (indenização das transmissoras). <b>REH</b>: resolução homologatória. <b>PRORET</b>: procedimentos de regulação tarifária. <b>CP</b>: consulta pública. <b>RPO</b>: reunião pública ordinária. <b>Procedimentos de Rede</b>: regras do ONS aprovadas pela ANEEL.</p>"
 S.append(d.tecnica("05 · Cobertura", "O que este dossiê não cobre", cob, AG, "Os rótulos de voto dependem da legenda automática. Qualidade da base (conferência cega por amostra): voto por diretor 85% (2018–2023) e 87% (2024–2026) na ANEEL; mede consistência, não verdade absoluta. Legenda automática pode errar nomes e números."))
 if IT2:
     XT = arg("--extra-titulo", "Bloco adicional")
     S.append(d.tecnica("06 · " + XT, f"Processos mais recentes (desde {fmtd(arg('--extra-desde', '2025-06-01'))}), do mais novo para o mais antigo",
              d.tabela(["Sessão", "Tema", "Interessados e assunto", "Relator", "Resultado"], [[f"{fmtd(i['data'])} · {num(i['numero'])}", E(grupo(i)), E(corte(limpa(i["interessado"]), 70)) + "<br>" + E(corte(limpa(i["assunto"]), 130)), E(i["relator"] or "—"), E(corte(limpa(res(i)), 90))] for i in list(reversed(IT2))[:9]], ["11%", "16%", "45%", "11%", "17%"]), AG,
-             f"{len(IT2)} itens no período; mostrados os 9 mais recentes."))
+             (f"{len(IT2)} itens no período (todos mostrados)." if len(IT2) <= 9 else f"{len(IT2)} itens no período; mostrados os 9 mais recentes.")))
     for i in [x for x in reversed(IT2) if DES[x["id"]] != "pendente" or DEP.get(x["id"])][:3]:
         rows = [[f"<b>{E(v['diretor'])}</b>", E(rot(v) or ""), (f'<i>«{E(corte(v["trecho"], 80))}»</i> <a href="{mapa_tema.link(i["video_id"], v["ts"] or i["ts"], v["trecho_t"])}">▶ minuto</a>' if v["trecho"] else "—")] for v in VOT[i["id"]] if rot(v)]
         S.append(d.tecnica("06 · " + XT, "Decisões mais recentes e o voto de cada diretor", f'<h3>{fmtd(i["data"])} · {num(i["numero"])}, item {E(str(i["item"]))} · {E(grupo(i))}</h3><p><b>Interessados:</b> {E(corte(limpa(i["interessado"]), 160))}<br><b>Em julgamento:</b> {E(corte(limpa(i["assunto"]), 220))}<br><b>Decisão:</b> {E(corte(limpa(res(i)), 200))}</p>'
