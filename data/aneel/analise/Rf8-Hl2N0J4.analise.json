@@ -1,0 +1,413 @@
+{
+ "meta": {
+  "video_id": "Rf8-Hl2N0J4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "23",
+  "data": "2026-11-17",
+  "formato": "presencial (Parte II da 23ª Reunião Pública Ordinária, sessão da tarde)",
+  "presidente_da_sessao": "Sandoval Feitosa (Diretor-Geral)",
+  "diretores_presentes": [
+   "Sandoval Feitosa",
+   "Agnes da Costa",
+   "Gentil Nogueira",
+   "Willamy Frota",
+   "Ludimila Lima"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Parte II (retomada da sessão da tarde, itens 6, 7, 15, 8, 9, 12 e 10); encerrada ao final da noite, cerca de 4h41 de vídeo.",
+   "Celebração dos 30 anos da ANEEL citada em sustentação oral e em falas.",
+   "Itens 8, 12 e 10 terminaram em pedido de vista; item 9 por maioria (3 x 2).",
+   "Fernando Mosna (relator original do item 8) não integra mais o colegiado."
+  ]
+ },
+ "itens": [
+  {
+   "id": "6",
+   "ts": "0:00:18",
+   "processo": "48500.004054/2023-21",
+   "interessado": "Superintendência técnica (STD); sustentações orais: REDE (Urias Martiniano Garcia Neto), ABSOLAR (Isabela Carneiro), FIT Economia de Energia S.A. (Bruno Figueiredo Menezes)",
+   "assunto": "Abertura de consulta pública, por intercâmbio documental, para colher subsídios sobre aprimoramentos regulatórios que promovam a aplicação do art. 28 da Lei 14.300/2022 (micro e minigeração distribuída destinada exclusivamente ao consumo próprio), com foco na geração compartilhada",
+   "tema": [
+    "geração distribuída (MMGD)",
+    "regulação normativa (consulta pública, AIR)",
+    "subsídios tarifários / CDE",
+    "geração compartilhada",
+    "sustentação oral"
+   ],
+   "relator": "Willamy Frota",
+   "resultado": "aprovado por unanimidade — consulta pública de 19/11/2026 a 31/01/2027",
+   "resumo_voto": "Relator dispensou leitura da fundamentação e votou por instaurar consulta pública; atendeu pleito da ABSOLAR e estendeu o prazo até 31/01/2027. Três sustentações orais pediram AIR prévia (REDE, FIT), dilação de prazo (ABSOLAR) e remessa à Procuradoria; Procuradoria opinou pela abertura da CP nos termos da Lei 13.848. Apresentação técnica da STD (Clélia): MMGD ≈ 35% dos subsídios tarifários, alta rotatividade de beneficiários na geração compartilhada, unidades «bateria»; propostas: vedar intermediação de créditos, mutualidade, regra de transição de 180 dias.",
+   "votos": [
+    {
+     "diretor": "Willamy Frota",
+     "voto": "relator, aprova abertura de consulta pública",
+     "ts": "0:37:00",
+     "justificativa": "dispensa de AIR por se tratar de regulamentação de norma superior sem opções regulatórias; estende prazo até 31/01/2027 atendendo a ABSOLAR; demais pontos serão tratados na CP",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:46:37",
+     "justificativa": "Proclama: «por unanimidade» instaurar a consulta pública por intercâmbio documental de 19/11/2026 a 31/01/2027. Fala de si: «Eu também acompanho o voto do eminente relator».",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:46:37",
+     "justificativa": "voto individual não ouvido na legenda; resultado por unanimidade",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:46:37",
+     "justificativa": "voto individual não ouvido na legenda; resultado por unanimidade",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:46:37",
+     "justificativa": "voto individual não ouvido na legenda; resultado por unanimidade",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:47:23",
+   "processo": "48500.033895/2025-11",
+   "interessado": "ONS e cinco distribuidoras pré-selecionadas (CEMIG, COPEL, CPFL Paulista, Energisa Mato Grosso, Neoenergia Elektro); sustentações orais: ABSOLAR (Isabela Carneiro) e ONS (Daniela Santana)",
+   "assunto": "Abertura de consulta pública, por intercâmbio documental, sobre minuta de resolução autorizativa que autoriza o ONS a desenvolver sandbox regulatório (Mecanismo de Acionamento Intermediado, MAI) para despacho de recursos energéticos distribuídos (RED)",
+   "tema": [
+    "regulação normativa (consulta pública, sandbox regulatório)",
+    "geração distribuída (MMGD)",
+    "operação do sistema / ONS",
+    "distribuição",
+    "sustentação oral"
+   ],
+   "relator": "Willamy Frota",
+   "resultado": "aprovado por unanimidade — consulta pública de 19/11/2026 a 31/01/2027",
+   "resumo_voto": "Relator votou por abrir a CP por intercâmbio documental e estendeu o prazo até 31/01/2027 (pleito da ABSOLAR). Sandbox de 24 meses, com 71 GW de geração na distribuição (51 GW MMGD + 20 GW usinas tipo 3); custos por conta de cada participante, com possível uso de P&D ou tarifa para equipamentos de telemetria. Em debate, discutiu-se o prazo da regulamentação de custos e benefícios da MMGD (aplicação em 2029), a obrigatoriedade de participação dos geradores e o contingenciamento orçamentário (≈ R$ 30 milhões) que afeta a base de dados de GD da ANEEL.",
+   "votos": [
+    {
+     "diretor": "Willamy Frota",
+     "voto": "relator, aprova abertura de consulta pública",
+     "ts": "1:10:07",
+     "justificativa": "prazo estendido até 31/01/2027 a pedido da ABSOLAR; sandbox permite testar a interface ONS-distribuidoras-REDs",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "1:20:47",
+     "justificativa": "Proclama: «por unanimidade aprovar a instauração de consulta pública por intercâmbio documental»; comentários sobre contingenciamento orçamentário e transparência na fala antes da votação.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "1:20:45",
+     "justificativa": "«Eu também voto com o relator» (atribuição por ordem de votação)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "1:20:47",
+     "justificativa": "«Eu também voto com o relator» (atribuição por ordem de votação)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "1:20:45",
+     "justificativa": "resultado por unanimidade",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "1:21:22",
+   "processo": "48500.001582/2024-12",
+   "interessado": "Cooperativa de Eletricidade de Gravatal (CERGRAL) e Cooperativa de Distribuição de Energia Elétrica (COOPERZEN), SC; sustentação oral: Guilherme Berejuk",
+   "assunto": "Recurso administrativo contra o Despacho 380/2025 da STD, que indeferiu a postergação da vigência dos MUST associados aos CUST 411/2023 e 412/2023 (conexão na SE Jorge Lacerda, 138 kV)",
+   "tema": [
+    "transmissão (MUST, CUST, acesso)",
+    "recursos administrativos",
+    "distribuição (cooperativas)",
+    "sustentação oral"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "aprovado por unanimidade (pela proclamação) — conhecido e negado provimento",
+   "resumo_voto": "Admitido o recurso, no mérito negou provimento: a implantação do módulo de conexão era responsabilidade das próprias cooperativas (RN 905, módulo 5, seção 5.4); o e-mail da CGT Eletrosul não gerou confiança legítima; pedido fora do prazo de 31/03; cláusula condicional do CUST pressupõe obra da transmissora. Registra que a decisão não afasta a tutela de urgência do TRF-1 que suspendeu a cobrança. Sustentação sugeriu vista ou retirada de pauta (não acolhida).",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, nega provimento",
+     "ts": "1:32:19",
+     "justificativa": "responsabilidade de implantar a conexão cabia às cooperativas; escolha da data de abril/2024 foi delas; pedido de postergação intempestivo; sem enriquecimento sem causa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha o relator",
+     "ts": "1:41:46",
+     "justificativa": "«Eu também voto com relator» (atribuição por ordem)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "acompanha o relator",
+     "ts": "1:41:47",
+     "justificativa": "«Eu também voto com relator» (atribuição por ordem)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "1:41:50",
+     "justificativa": "resultado sem divergência registrado",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator, proclama",
+     "ts": "1:41:50",
+     "justificativa": "«Também acompanho o relator, proclamo que a diretoria decidiu conhecer e no mérito negar provimento»",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:42:53",
+   "processo": "48500.032821/2025-67",
+   "interessado": "Termog SPE Ltda. (UTE Garuva)",
+   "assunto": "Voto-vista em recurso administrativo contra o Despacho 1944/2026 da CPL, que inabilitou a Termog no Leilão de Reserva de Capacidade na forma de Potência (LRCAP) 2/2026 (patrimônio líquido mínimo; SPE; imóveis de sociedade distinta)",
+   "tema": [
+    "leilões (reserva de capacidade, LRCAP)",
+    "outorgas de geração (térmica a gás)",
+    "recursos administrativos",
+    "habilitação econômico-financeira"
+   ],
+   "relator": "Fernando Mosna (relator original; não integra mais o colegiado) — voto-vista de Gentil Nogueira",
+   "resultado": "pedido de vista (Willamy Frota); sem deliberação",
+   "resumo_voto": "Gentil (voto-vista) acompanhou o relator original e a Procuradoria (Parecer 169): Termog pode ser tratada como SPE, mas os imóveis pertencem a sociedade distinta da controladora direta; PL da controladora (R$ 2,857 mi) insuficiente frente a R$ 30,163 mi exigidos. Voto: conhecer, negar provimento e determinar à CPL a convocação dos demais proponentes (item 12.5 do edital). Willamy pediu vista para entender melhor a dinâmica.",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "voto-vista: conhece e nega provimento",
+     "ts": "1:45:27",
+     "justificativa": "autonomia patrimonial das pessoas jurídicas; PL da controladora direta (R$ 2,857 mi) insuficiente para os R$ 30,163 mi do edital; acompanha PF e relator original",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "pede vista",
+     "ts": "1:49:49",
+     "justificativa": "«Presidente, para entender melhor essa dinâmica, eu vou pedir vistas»",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "não votou (vista)",
+     "ts": "1:49:53",
+     "justificativa": "Conduz: vistas concedidas ao diretor Willamy",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "não votou (vista)",
+     "ts": "1:49:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "não votou (vista)",
+     "ts": "1:49:53",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:50:05",
+   "processo": "48500.032821/2025-67",
+   "interessado": "Consórcios ION 1, 2, 3A, 3B, 4 e 5 (líder Evolution Power Partners, EPP); interessados: Global Energia e Eneva; sustentação oral: Bruno Bianco Leal (EPP)",
+   "assunto": "Recurso administrativo contra o Despacho 1945/2026 da CPL, que inabilitou os consórcios ION no LRCAP 2/2026 (qualificação econômico-financeira: AFAC, notas promissórias, método de equivalência patrimonial e dupla contagem de patrimônio líquido)",
+   "tema": [
+    "leilões (reserva de capacidade, LRCAP)",
+    "outorgas de geração (térmica, hidrelétrica UHS)",
+    "recursos administrativos",
+    "habilitação econômico-financeira",
+    "institucional/TCU",
+    "sustentação oral"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "aprovado por maioria — recurso provido, com condições; vencidas as diretoras Ludimila Lima e Agnes da Costa",
+   "resumo_voto": "Relator (voto de 165 parágrafos) deu provimento: o edital não previa teste de liquidez imediata nem expurgo da equivalência patrimonial; manteve legitimidade das diligências e da cumulatividade de compromissos, mas divergiu da PF quanto à dupla contagem sem regra editalícia. Homologação parcial e adjudicação aos ION, condicionadas à liquidação financeira com efetivo ingresso de recursos dos créditos (EPP, BEP, OAK) até o prazo da garantia de fiel cumprimento (15 dias da homologação), mantida a cautelar do Despacho 4294/2026 e recomendação de regras expressas em editais futuros. Procuradoria (Parecer 153) e CPL defenderam a manutenção da inabilitação (dupla contagem). Divergência: negar provimento com base no parecer da PF e nos fundamentos da CPL.",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, dá provimento com condições",
+     "ts": "2:11:47",
+     "justificativa": "edital definiu PL somado ponderado e balanço como base; sem previsão de expurgo de MEP nem liquidez imediata; condição de liquidação dos créditos preserva isonomia e interesse público (LINDB arts. 20 e 21)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "diverge (vencida): conhece e nega provimento, mantendo a inabilitação",
+     "ts": "3:31:23",
+     "justificativa": "segue parecer da Procuradoria e entende que a manifestação da CPL tem fundamentos hígidos e suficientes",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha o relator",
+     "ts": "3:31:50",
+     "justificativa": "voto bem estruturado e fundamentado; elogia a recomendação para melhoria contínua dos editais",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "diverge (vencida): acompanha a divergência de Ludimila",
+     "ts": "3:33:07",
+     "justificativa": "questionou o relator sobre o motivo da inabilitação (dupla contagem como ponto determinante, e AFAC/promissórias como ponto adicional)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator, proclama por maioria",
+     "ts": "3:33:10",
+     "justificativa": "acompanha o relator, destacando que haverá ainda a etapa de adjudicação e homologação para verificações finais; proclama o resultado por maioria",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "3:38:10",
+   "processo": "48500.003331/2024-72",
+   "interessado": "Enel Distribuição São Paulo (Eletropaulo; contrato de concessão 162/98); sustentações orais na 20ª RPO",
+   "assunto": "Voto-vista em procedimento de avaliação de recomendação de caducidade do contrato de concessão 162/98 da Enel São Paulo",
+   "tema": [
+    "fiscalização e sanções (caducidade)",
+    "distribuição (qualidade, continuidade)",
+    "institucional/TCU (Acórdão 2606/2026)",
+    "concessão (Enel SP)"
+   ],
+   "relator": "Agnes da Costa",
+   "resultado": "novo pedido de vista (Sandoval Feitosa); sem proclamação",
+   "resumo_voto": "Gentil (voto-vista) acompanhou integralmente a relatora e votou por recomendar ao MME a caducidade, acrescentando sugestão de grupo de trabalho com participação da ANEEL (coordenado pelo MME) para avaliar impactos e alternativas à declaração de caducidade, em atenção ao Acórdão TCU 2606/2026 (item 9.7.4), aos relatórios da AGU e da CGU; rejeitou o pedido da Enel de estudo de vantajosidade prévio. Contrato termina em 15/06/2028. A relatora Agnes recepcionou a sugestão e manteve o voto. Sandoval pediu nova vista.",
+   "votos": [
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "relatora, mantém voto: recomenda caducidade (recepciona sugestão do voto-vista)",
+     "ts": "3:53:02",
+     "justificativa": "caducidade já havia sido votada na 20ª RPO (6/10/2026); entendia que o acórdão do TCU tratava de fase posterior (declaração de caducidade); concorda com o grupo de trabalho",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha a relatora (voto dado na 20ª RPO)",
+     "ts": "3:38:38",
+     "justificativa": "já votou com a relatora em 06/10/2026; mantém",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "voto-vista: acompanha a relatora e acrescenta sugestão de grupo de trabalho",
+     "ts": "3:38:38",
+     "justificativa": "caducidade é juridicamente cabível; Acórdão 2606 não impede a recomendação, mas exige análise estruturada antes da declaração de caducidade pelo poder concedente; 8 milhões de UCs em 24 municípios; urgência pelo termo do contrato em 2028",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "pede vista",
+     "ts": "3:58:19",
+     "justificativa": "«Eu vou solicitar vistas do processo e, sendo assim, solicito que seja pregoado o próximo e último item»",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "não votou (vista)",
+     "ts": "3:58:19",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "3:58:27",
+   "processo": "48500.008208/2025-29",
+   "interessado": "Tropicália Transmissora de Energia S.A.; sustentação oral: Rafael Felipe Silva Machado",
+   "assunto": "Recurso administrativo contra o Despacho 714/2026 da STD, que negou isenção da parcela variável por indisponibilidade (PVI) na LT 500 kV Sapeaçu (circuito 1), evento do apagão de 15/08/2023, e determinou retificação retroativa da PVI até 8h31",
+   "tema": [
+    "transmissão (PVI, indisponibilidade, RAP)",
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "operação do sistema / ONS",
+    "sustentação oral"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "pedido de vista (Sandoval Feitosa); divergência vencedora provisória de Ludimila com Willamy e Agnes; sem proclamação",
+   "resumo_voto": "Relator: conhecer, negar provimento ao pedido de isenção por caso fortuito e dar parcial provimento para afastar a retificação da PVI (mantendo os 35 minutos apurados pelo ONS), determinar ao ONS que desligamentos em recomposição coordenada não sejam conveniência operativa e considerar atendida a alínea b do Despacho 973/2026. Divergência de Ludimila: conhecer e negar provimento integral, mantendo o despacho da STD e aplicando o entendimento ao caso e aos 58 casos em apuração. Sandoval: concorda com o dispositivo do relator, mas diverge na fundamentação (não basear em segurança jurídica/estabilidade regulatória a partir de interpretação do ONS). Procuradoria manifestou reservas sobre a premissa de entendimento regulatório de 11 anos. Willamy e Agnes acompanharam Ludimila; Sandoval pediu vista.",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, parcial provimento",
+     "ts": "4:14:58",
+     "justificativa": "interpretação do ONS vigente há 11 anos; segurança jurídica e estabilidade regulatória afastam a retificação; efeito prospectivo sobre as 58 ocorrências",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "diverge: nega provimento e mantém o despacho da STD",
+     "ts": "4:31:50",
+     "justificativa": "uma vez identificada a aplicação correta da norma, deve-se corrigir o caso Tropicália; estende aos casos em apuração; risco de precedente se não corrigir",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "pede vista (antes divergiu da fundamentação do relator)",
+     "ts": "4:41:33",
+     "justificativa": "concorda com o dispositivo do relator, mas propõe divergência na fundamentação para não criar precedente que subordine decisão do regulador a entendimento do regulado; encerra a reunião após pedir vista",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha a divergência de Ludimila",
+     "ts": "4:41:02",
+     "justificativa": "«Me sinto muito mais confortável em acompanhar o voto divergente da diretora Ludmila»",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "acompanha a divergência de Ludimila",
+     "ts": "4:41:33",
+     "justificativa": "«Eu também acompanho o voto divergente da diretora Ludmila»",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes de falantes inferidos pela legenda estão frequentemente errados (por exemplo, Ricardo Tili atribuído a falas de outros); atribuição de votos feita pela ordem de votação e pela proclamação.",
+  "Itens 6, 7 e 15: votos de acompanhamento sem nome na legenda; atribuídos pela proclamação de unanimidade, confiança baixa. Em 6, o comentário de 0:38:52 (dúvida sobre AIR) é de diretor não identificado.",
+  "Item 7: só dois 'voto com o relator' ouvidos além do Diretor-Geral; o quinto voto presumido pela proclamação de unanimidade.",
+  "Item 9: atribuição da divergência a Ludimila Lima (3:31:23) e do seguimento a Agnes da Costa (3:33:07) inferida pela expressão «divergência aberta pela diretora Ludmila» e pela ordem; confiança media.",
+  "Item 12: pedido de vista em 3:58:19 atribuído ao Diretor-Geral por contexto (pede o pregão do próximo item); voto de Ludimila na 20ª RPO inferido do relato do voto-vista.",
+  "Item 10: o pedido de vista final (4:41:33) atribuído ao Diretor-Geral (quem encerra a sessão); voto de Willamy (4:41:02) inferido por ele afirmar não ter estado na agência em 2015.",
+  "Números de processo e valores podem conter erros de transcrição (ex.: item 6, processo transcrito 48500.4/2023-21 e 48500.004054/2023-21 conforme voz); conferir nos autos.",
+  "Item 8: o nome 'Willamy' aparece como Wilame/William na legenda; Termog também escrita Termogás."
+ ]
+}
