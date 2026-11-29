@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 246 | 68 |
+| 2018 | diretoria | 407 | 258 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -220,8 +220,20 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-05-30 · Item 3 - 4ª Reunião Pública Extraordinária 2018 ANEEL 30/05/2018 · `ggjWCxA96ME`
 - 2018-05-30 · Item 2 - 4ª Reunião Pública Extraordinária 2018 ANEEL 30/05/2018 · `I1HE7fTQOJk`
 - 2018-05-30 · Item 1 - 4ª Reunião Pública Extraordinária 2018 ANEEL 30/05/2018 · `ScseiZPJ7vA`
+- 2018-05-22 · Item 9 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `SH2zsT4odp0`
+- 2018-05-22 · Item 8 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `xPop4e-IrN8`
+- 2018-05-22 · Item 7 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `0wZ2onUtYsk`
+- 2018-05-22 · Item 6 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `6ntOPAxqVuk`
 - 2018-05-22 · Item 5 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `hxDVMSUkPa8`
+- 2018-05-22 · Item 4 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `ij54RWZaa3s`
+- 2018-05-22 · Item 3 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `av-I4oRBFUE`
+- 2018-05-22 · Item 2 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `F8lZWsljC_w`
 - 2018-05-22 · Item 15 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `NhkWBxeXOvI`
 - 2018-05-22 · Item 12 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `62SIYWJjCp8`
+- 2018-05-22 · Item 11 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `w_rdu79fJlU`
+- 2018-05-22 · Item 10 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `gWJePwkkUQ4`
+- 2018-05-22 · Item 1 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `pPbrJB3nxGs`
+- 2018-05-15 · Item 20 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `rY2QuN23i3I`
+- 2018-05-15 · Item 15 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `9JeAYDhmKuI`
 
 Vídeos sem legenda registrados: 50 (ver `data/sem_legenda.jsonl`).
