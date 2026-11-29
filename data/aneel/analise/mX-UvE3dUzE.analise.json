@@ -1,0 +1,26 @@
+{
+  "meta": {"video_id": "mX-UvE3dUzE", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1ª Reunião Pública Extraordinária 2018", "data": "2018-02-09", "formato": "presencial",
+    "presidente_da_sessao": "Ricardo Tili (Diretor-Geral)",
+    "diretores_presentes": ["Ricardo Tili", "André Pepitone"],
+    "ausentes": [],
+    "observacoes": ["Sessão extraordinária com um único processo na pauta (pedido de reconsideração da Abradee sobre o orçamento da CDE 2018).", "Os demais diretores não são identificados na transcrição."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:24",
+      "processo": "48500.004583/2017-90 (número incerto na legenda)", "interessado": "Abradee (Associação Brasileira de Distribuidores de Energia Elétrica)",
+      "assunto": "Pedido de reconsideração com efeito suspensivo da Abradee contra a Resolução Homologatória 2.358/2017 (orçamento anual da CDE 2018) e requerimento administrativo para parcelamento do recolhimento das cotas da CDE",
+      "tema": ["CDE e encargos setoriais", "recursos administrativos", "distribuidoras", "tarifas e revisão tarifária"],
+      "relator": "André Pepitone", "resultado": "aprovado conforme voto do relator (proclamado pelo Diretor-Geral)",
+      "resumo_voto": "Não conhecer o pedido de reconsideração por inadmissibilidade (ataca na verdade a REN 800/2017, ato normativo geral e abstrato); determinar o pagamento da cota de janeiro de 2018 (suspensa pelo Despacho 21/2018) em 10/03/2018, com valor retificado; conhecer o requerimento administrativo e pedir à SGT que avalie conveniência e oportunidade de alterar o parágrafo 79 do submódulo 5.2 do Proret; conceder de ofício medida cautelar fracionando a cota de fevereiro em duas parcelas (16/02, R$ 877 milhões, e 22/02, cerca de R$ 500 milhões do déficit de 2017); postergar reembolsos de fevereiro para 22 e 28/02 sem juros. O relator divergiu da SGT quanto à cota de janeiro, que deve ser paga com a de março em 10/03.",
+      "votos": [
+        {"diretor": "André Pepitone", "voto": "relator, não conhece o pedido de reconsideração; concede cautelar de ofício e fracionamento", "ts": "0:02:19", "justificativa": "pedido atacava norma geral e abstrata (REN 800/2017); poder geral de cautela (art. 45 da Lei 9.784/99) diante do déficit da conta bandeira e dos repasses em atraso da CDE; alteração da sistemática exige análise técnica e audiência pública", "confianca": "alta"},
+        {"diretor": "Ricardo Tili", "voto": "vota com o relator e proclama", "ts": "0:33:36", "justificativa": "proclamou a decisão da diretoria conforme o voto do relator", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": ["A transcrição só identifica Ricardo Tili e André Pepitone; os demais diretores presentes e seus votos não são identificáveis. A proclamação não menciona divergência, mas a unanimidade não foi dita explicitamente.", "Número do processo e valores (R$ milhões) vêm de legenda automática e podem estar errados; processo citado com incerteza.", "Item começa no marco 0:01:24 (abertura); minuto do voto de Tili aproximado (~2011s)."]
+}

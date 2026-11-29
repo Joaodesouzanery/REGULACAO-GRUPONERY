@@ -1,0 +1,34 @@
+{
+  "meta": {"video_id": "Yd-lWCcU0xk", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "2ª Reunião Pública Extraordinária de 2018", "data": "2018-04-20", "formato": "presencial",
+    "presidente_da_sessao": "Ricardo Tili",
+    "diretores_presentes": ["Ricardo Tili", "André Pepitone"],
+    "ausentes": [],
+    "observacoes": ["Reunião extraordinária com item único: quarta revisão tarifária periódica da Coelba. Quórum de três diretores declarado na abertura; só dois nomes identificáveis na legenda.", "Relator informa que o processo não foi pautado na ordinária por falha do gabinete, por isso a extraordinária; havia um pedido de sustentação oral."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:35",
+      "processo": "48500.005352/2017-01 e 48500.006144/2017-11 (números aproximados pela legenda)",
+      "interessado": "Companhia de Eletricidade do Estado da Bahia (Coelba)",
+      "assunto": "Resultado da quarta revisão tarifária periódica da Coelba, a vigorar a partir de 22/04/2018, e limites dos indicadores DEC/FEC para 2019-2023",
+      "tema": ["tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)", "qualidade do serviço (DEC/FEC)", "universalização", "distribuição (Coelba, Bahia)"],
+      "relator": "André Pepitone",
+      "resultado": "aprovado; homologada a RTP da Coelba (efeito médio 16,95%: 16,17% alta tensão e 17,27% baixa tensão); resultado exposto pelo relator na proclamação, sem menção a votos divergentes",
+      "resumo_voto": "Homologa a quarta RTP da Coelba: efeito médio 16,95% (reposicionamento 18,45%, componentes financeiros 2,73%, retirada de financeiros anteriores -4,23%); fixa tarifas, receita de DIT, previsão de encargos de energia de reserva, valor mensal da CDE/CCC repassado pela CCEE, Fator X com componente Pd 1,42% e T -0,50%; autoriza, mediante acordo com consumidores, horário de ponta diferenciado para irrigantes do oeste baiano até a próxima revisão; fixa DEC/FEC 2019-2023 e perdas (técnicas 10,86%, não técnicas 6,78% sobre referencial, conforme legenda). Relator externa preocupação com a universalização rural até 2021 e o impacto na tarifa do próximo ciclo.",
+      "sustentacao_oral": "Fabiano Carvalho (pela Coelba): avanços metodológicos, mas pede tratamento do plano de universalização rural (cerca de R$ 2,4 bi adicionais) no Fator X ou por cálculo à parte, e urgência da audiência pública sobre o tema.",
+      "votos": [
+        {"diretor": "André Pepitone", "voto": "relator, aprova (homologa a revisão)", "ts": "0:01:20", "justificativa": "metodologia vigente aplicada; contribuições da AP 6/2018 avaliadas; preocupação com universalização e impacto tarifário futuro", "confianca": "alta"},
+        {"diretor": "Ricardo Tili", "voto": "preside; sem declaração de voto audível, resultado proclamado", "ts": "0:39:38", "justificativa": "", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Quórum de três diretores declarado na abertura, mas o terceiro diretor não é identificável na legenda; só Tili (presidindo) e Pepitone (relator) aparecem. Sem votos individuais audíveis nem proclamação de unanimidade; voto de Tili registrado com confiança baixa e o do terceiro diretor omitido.",
+    "A proclamação final (0:39:38) é lida em voz do relator/mesa; legenda confusa quanto a quem profere.",
+    "Números de processo, valores e percentuais vêm de legenda automática e podem conter erros; a data de vigência aparece como 2008 na fala inicial (erro de legenda, 22/04/2018).",
+    "Nome do diretor sorteado como relator na legenda: André Pepitone da Nóbrega."
+  ]
+}

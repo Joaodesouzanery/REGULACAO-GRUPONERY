@@ -1,0 +1,25 @@
+{
+  "meta": {"video_id": "k1qxl4R7JRQ", "fonte": "legenda automática do YouTube; vídeo recortado só do item 5 da 4ª Reunião Pública Ordinária de 20/02/2018; falantes não identificados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "4", "data": "2018-02-20", "formato": "presencial (recorte de um único item)",
+    "presidente_da_sessao": "não identificado (Diretor-Geral não nomeado no trecho)",
+    "diretores_presentes": ["André Pepitone"],
+    "ausentes": [],
+    "observacoes": ["Vídeo é recorte apenas do item 5 (≈11 min); chamada inicial e demais diretores não aparecem.", "Relator lê o relatório e o voto; o presidente proclama o resultado sem fala individual de outros diretores audível."]
+  },
+  "itens": [
+    {
+      "id": "5", "ts": "0:00:01",
+      "processo": "48500.000456/2017", "interessado": "Epsilon Participações de Energia (nome por legenda; grafia incerta) / UTE Rio Branco (Acre; nome incerto)",
+      "assunto": "Termo de Intimação 1.080/2017 da SFG: proposta de revogação da autorização para implantar e explorar usina termelétrica no Acre, por descumprimento do cronograma de implantação (Portaria MME 345/2015; leilão de energia nova de 2014)",
+      "tema": ["fiscalização e sanções (revogação de outorga)", "outorgas de geração (termelétrica)", "leilões (garantia de fiel cumprimento)"],
+      "relator": "André Pepitone", "resultado": "aprovado: revogada a autorização; SFG deve avaliar execução da garantia de fiel cumprimento e outras penalidades do edital",
+      "resumo_voto": "Todos os marcos do cronograma descumpridos; sem comprovação de engenharia financeira, licença de instalação, parecer de acesso ou contrato EPC; agente não respondeu à intimação em quase três meses; caracterizada a hipótese do art. 11 da REN 63/2004. Procuradoria sem manifestação formal, opinando pela presunção de legitimidade do ato. Sem sustentação oral registrada.",
+      "votos": [
+        {"diretor": "André Pepitone", "voto": "relator, revoga a autorização", "ts": "0:09:23", "justificativa": "descumprimento de todos os marcos, sem avanço concreto na estruturação financeira nem licenciamento; intimação sem resposta; art. 11 da REN 63/2004", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": ["Recorte de um só item: demais diretores presentes e Diretor-Geral não identificáveis; só o voto do relator foi registrado (a proclamação não informa se foi por unanimidade).", "Nomes da empresa e da usina vêm da legenda automática e estão incertos (Epsilon/ypfb; usina no Acre).", "Número do processo lido pela legenda (48 500 000 456 2017), pode estar incorreto."]
+}

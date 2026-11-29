@@ -1,0 +1,30 @@
+{
+  "meta": {"video_id": "Y0Xd5y0DjEo", "fonte": "legenda automática do YouTube; falantes inferidos; vídeo recortado: contém apenas o item 4 da 4ª Reunião Pública Ordinária de 20/02/2018", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "4", "data": "2018-02-20", "formato": "presencial",
+    "presidente_da_sessao": "Romeu Rufino (Diretor-Geral)",
+    "diretores_presentes": ["Romeu Rufino", "Tiago Correia"],
+    "ausentes": [],
+    "observacoes": ["Vídeo contém só o item 4 (recorte). Os demais diretores presentes não aparecem nominalmente na legenda deste trecho.", "Antes do voto, o relator Tiago Correia, na função de condução, comunicou duas alterações de datas de audiências públicas (AP 16/2017, revisão periódica das receitas de geração de usinas em regime de cotas, prorrogada por pedido da Abrage; AP 04/2018, revisão tarifária da RGE Sul, sessão presencial trocada de São Leopoldo para Canoas, mantida a data de 5 de março).", "Sustentação oral de José Maurício Scovino de Souza, pela Vila do Conde Transmissora."]
+  },
+  "itens": [
+    {
+      "id": "4", "ts": "0:00:02",
+      "processo": "48500.xxxx/2017 (número ilegível na legenda)", "interessado": "Vila do Conde Transmissora de Energia S.A.",
+      "assunto": "Pedido de medida cautelar da Vila do Conde Transmissora para suspender a aplicação do desconto da parcela variável por indisponibilidade (PVI) relativo ao desligamento da LT Tucuruí-Vila do Conde, circuito 3, 500 kV, ocorrido em 15/05/2017 após explosão de transformador de corrente (TC)",
+      "tema": ["transmissão (parcela variável, indisponibilidade)", "fiscalização e sanções", "medida cautelar", "sustentação oral"],
+      "relator": "Tiago Correia", "resultado": "deferido (medida cautelar até 30/06/2018)",
+      "resumo_voto": "Relator havia proposto deferimento parcial até 31/03/2018; após discussão na mesa, retificou o voto para suspender a aplicação da PVI até 30/06/2018 (prazo pedido pela transmissora), ficando a cautelar prejudicada e o mérito analisado se o grupo de trabalho concluir antes. Contexto: GT de vida útil de TCs coordenado pelo ONS ainda sem conclusão; a SFE isentou a empresa de PVI nos testes de março de 2018 (despacho 356); a Procuradoria opinou pela presunção de legitimidade do ato. Sustentação oral: José Maurício Scovino de Souza (Vila do Conde) pediu suspensão até o posicionamento final do GT, com extensão até junho de 2018.",
+      "votos": [
+        {"diretor": "Tiago Correia", "voto": "relator, defere a cautelar (voto retificado: até 30/06/2018)", "ts": "0:27:00", "justificativa": "estudos do GT ainda não concluídos; cautelar admitida caso a caso (art. 45 da Lei 9.784); prazo mais longo sem prejuízo, pois se a conclusão for desfavorável a cobrança poderá ocorrer depois", "confianca": "media"},
+        {"diretor": "Romeu Rufino", "voto": "acompanha o relator (pela proclamação)", "ts": "0:28:30", "justificativa": "proclamou o resultado: deferido o pedido de cautelar até 30/06/2018", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática muito confusa e sem pontuação; o diretor-relator aparece como «chávez de barros correia», interpretado como Tiago (de Barros) Correia; número do processo ilegível.",
+    "Citado como relator anterior do processo o «doutor rave» (provavelmente Reive Barros, fora da lista canônica); citado o diretor André Pepitone como relator de processo anterior (súmula PVI), não presente como votante neste trecho.",
+    "Não há identificação dos demais diretores presentes nem fala individual de votos; votos de outros diretores não registrados (nº de votos não fecha com o colegiado). ts dos votos aproximados, a partir do fim do vídeo; o vídeo é um recorte com duração curta."
+  ]
+}

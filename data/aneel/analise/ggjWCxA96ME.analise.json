@@ -1,0 +1,30 @@
+{
+  "meta": {"video_id": "ggjWCxA96ME", "fonte": "legenda automática do YouTube; trecho só do item 3 (último da pauta); ts aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "4ª Reunião Pública Extraordinária 2018", "data": "2018-05-30", "formato": "presencial",
+    "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pelo contexto, nome não dito no trecho)",
+    "diretores_presentes": ["André Pepitone", "Romeu Rufino"],
+    "ausentes": [],
+    "observacoes": ["Vídeo contém apenas o item 3, último da pauta, e o encerramento da reunião.", "Demais diretores presentes não são identificados no trecho."]
+  },
+  "itens": [
+    {
+      "id": "3", "ts": "0:00:00",
+      "processo": "48500.000711/2007", "interessado": "Painel Energética S/A",
+      "assunto": "Pedido de reconsideração contra o Despacho 1848/2017, que indeferiu a alteração do cronograma de implantação da PCH Painel (9,2 MW, município de Painel/SC; Resolução Autorizativa 3954/2013)",
+      "tema": ["outorgas de geração (hidrelétrica, PCH)", "recursos administrativos", "fiscalização e sanções"],
+      "relator": "André Pepitone", "resultado": "aprovado (conhecido e provido em parte), sem divergência registrada",
+      "resumo_voto": "Conhece do pedido e dá parcial provimento: mantém o indeferimento da alteração do cronograma; determina que a SCG monitore a PCH no programa de gestão de outorgas por até 18 meses para obter licença de instalação e iniciar obras; determina que a SFG instaure processo punitivo tendente a revogar a autorização caso se constate inviabilidade; cancela as determinações do Despacho 1848/2017. Considerou fato relevante o estudo ambiental integrado da bacia exigido por TAC com o Ministério Público, que impede novas licenças.",
+      "votos": [
+        {"diretor": "André Pepitone", "voto": "relator, conhece e dá parcial provimento", "ts": "0:00:20", "justificativa": "nova interpretação mais rigorosa aplicada prospectivamente, sem ilegalidade; recorrente priorizou outros projetos; mas órgão ambiental não pode emitir licenças até o estudo integrado, e a PCH está em grupo de baixa viabilidade sem negligência identificada do agente", "confianca": "alta"},
+        {"diretor": "Romeu Rufino", "voto": "acompanha o relator (pela proclamação)", "ts": "0:05:30", "justificativa": "", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática sem identificação dos falantes: só André Pepitone (relator) é nomeado; o Diretor-Geral foi inferido (Romeu Rufino em 2018) e seu voto é de confiança baixa.",
+    "Na votação a legenda traz apenas «voto o relator acompanhou o relator também voto o relator»; os demais diretores não são identificáveis, logo nº de votos não fecha com o nº de presentes.",
+    "Número do processo e nomes de órgãos (SCG/SFG/ESFG) transcritos com erro provável da legenda; sem sustentação oral registrada."
+  ]
+}

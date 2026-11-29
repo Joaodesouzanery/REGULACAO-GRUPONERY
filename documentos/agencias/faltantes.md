@@ -11,20 +11,20 @@ Gerado por `pipeline/faltantes.py`. «Texto» = legenda baixada; «analisado» =
 | ANM | diretoria | 127 | 119 | 118 | 8 | 1 |
 | ANM | audiencia | 20 | 20 | 20 | 0 | 0 |
 | ANM | participativa | 12 | 12 | 12 | 0 | 0 |
-| ANTAQ | diretoria | 179 | 150 | 150 | 29 | 0 |
-| ANTAQ | audiencia | 121 | 121 | 120 | 0 | 1 |
+| ANTAQ | diretoria | 180 | 151 | 151 | 29 | 0 |
+| ANTAQ | audiencia | 126 | 121 | 120 | 5 | 1 |
 | ANTAQ | participativa | 7 | 7 | 7 | 0 | 0 |
-| ANTAQ | workshop | 13 | 10 | 10 | 3 | 0 |
-| ANEEL | diretoria | 971 | 741 | 741 | 230 | 0 |
-| ANEEL | audiencia | 188 | 168 | 3 | 20 | 165 |
-| ANEEL | workshop | 85 | 74 | 2 | 11 | 72 |
-| ANP | diretoria | 242 | 238 | 0 | 4 | 238 |
-| ANP | audiencia | 132 | 123 | 0 | 9 | 123 |
-| ANP | workshop | 95 | 90 | 0 | 5 | 90 |
-| ANA | diretoria | 157 | 153 | 0 | 4 | 153 |
+| ANTAQ | workshop | 14 | 11 | 10 | 3 | 1 |
+| ANEEL | diretoria | 7066 | 1080 | 756 | 5986 | 324 |
+| ANEEL | audiencia | 188 | 169 | 3 | 19 | 166 |
+| ANEEL | workshop | 85 | 75 | 2 | 10 | 73 |
+| ANP | diretoria | 243 | 239 | 0 | 4 | 239 |
+| ANP | audiencia | 133 | 124 | 0 | 9 | 124 |
+| ANP | workshop | 105 | 100 | 0 | 5 | 100 |
+| ANA | diretoria | 165 | 160 | 0 | 5 | 160 |
 | ANA | audiencia | 18 | 17 | 0 | 1 | 17 |
 | ANA | workshop | 7 | 7 | 0 | 0 | 7 |
-| ANAC | diretoria | 856 | 187 | 0 | 669 | 187 |
+| ANAC | diretoria | 860 | 191 | 0 | 669 | 191 |
 | ANAC | audiencia | 19 | 19 | 0 | 0 | 19 |
 | ANAC | workshop | 4 | 4 | 0 | 0 | 4 |
 | ANATEL | — | canal ainda não inventariado | | | | |
@@ -82,48 +82,48 @@ Gerado por `pipeline/faltantes.py`. «Texto» = legenda baixada; «analisado» =
 - 2020-04-10 · `xli1Kp1oxZU` · 475ª Reunião Ordinária da Diretoria
 - 2021-06-22 · `9stykwmjzeI` · 502ª Reunião Ordinária da Diretoria
 
-**ANEEL** (230): 2012: 18, 2013: 16, 2014: 9, 2015: 9, 2016: 58, 2017: 96, 2018: 1, 2019: 4, 2020: 5, 2021: 3, 2022: 1, 2024: 1, 2025: 2, 2026: 2, ????: 5
-- 2012-01-24 · `ICeH2Lz2Nwc` · Itens 32 a 45 - 2ª Reunião Pública Ordinária ANEEL 24/01/2012
-- 2012-01-31 · `2Smd92h0Ba4` · Itens 34 a 67 - 3ª Reunião Pública Ordinária ANEEL 31/01/2012
-- 2012-01-31 · `agrP4oBMneA` · Itens 3 e 4 - 3ª Reunião Pública Ordinária ANEEL  31/01/2012
-- 2012-05-02 · `M2-yPhtbA14` · Itens 20 a 33 - 15ª Reunião Pública Ordinária ANEEL  02/05/2012
-- 2012-05-08 · `LHGnEQU7wNg` · Itens 21 a 28 - 16ª Reunião Pública Ordinária ANEEL  08/05/2012
-- 2012-05-15 · `fFWGgiG2TZ0` · Itens 26 a 47 - 17ª Reunião Pública Ordinária ANEEL 15/05/2012
-- 2012-05-22 · `ppQ3v2BRpmE` · Itens 18 a 26 - 18ª Reunião Pública Ordinária ANEEL 22/05/2012
-- 2012-05-29 · `2yz5Z3N2RdQ` · Itens 18 a 27 - 19ª Reunião Pública Ordinária  ANEEL 29/05/2012
-- 2012-07-03 · `l_0_DCQJW9Y` · Itens 21 a 29 - 24ª Reunião Pública Ordinária ANEEL 03/07/2012
-- 2012-07-13 · `58wQ4BkdKYM` · Sobre a Reunião Pública da Diretoria da ANEEL
-- 2012-07-31 · `5X8OY2BfmW8` · Itens 27 a 54 - 28ª Reunião Pública Ordinária ANEEL 31/07/2012
-- 2012-07-31 · `YptAiOo30k8` · Itens 24 a 26  - 28ª Reunião Pública Ordinária ANEEL 31/07/2012
-- 2012-08-07 · `VwOiNz3stEA` · Itens 21 a 26 - 29ª Reunião Pública Ordinária ANEEL 07/08/2012
-- 2012-08-14 · `ZaQBPus-Zos` · Itens 10 e 11  - 30ª Reunião Pública Ordinária ANEEL 14/08/2012
-- 2012-08-28 · `FSZD-93ZOk0` · Ratificação - 5ª Reunião Pública Extraordinária ANEEL 28/08/2012
-- 2012-09-13 · `PbyMXeSB8L0` · Itens 32 ao 39 - 34ª Reunião Pública Ordinária ANEEL 13/09/2012
-- 2012-10-09 · `x0uFQEVsyng` · Item de 59 a 68 - 38ª Reunião Pública Ordinária ANEEL 09/10/2012
-- 2012-11-20 · `ofaPsLufKFU` · Itens 29 e 30 - 44ª Reunião Pública Ordinária ANEEL 20/11/2012
-- 2013-01-14 · `9hUx7QccBbU` · Itens 10 a 21 - 1ª Reunião Pública Ordinária ANEEL 14/01/2013
-- 2013-01-14 · `mk3y1LiOcgQ` · Itens 8 e 9 - 1ª Reunião Pública Ordinária ANEEL 14/01/2013
-- 2013-01-22 · `e5pkA9vb0b8` · Itens 24 à 37 - 2ª Reunião Pública Ordinária ANEEL 22/01/2013
-- 2013-01-29 · `RRt-GSSS_Sc` · Itens 28 a 39 - 3ª Reunião Pública Ordinária ANEEL 29/01/2013
-- 2013-01-29 · `mj4xtBYDnk8` · Itens 19 e 20 - 3ª Reunião Pública Ordinária ANEEL 29/01/2013 19 e 20
-- 2013-04-24 · `2FqZptMS-xg` · Itens 30 a 36
-- 2013-05-24 · `qCeQTVuJrKs` · Homenagem Ao Dr. Senna
-- 2013-05-31 · `meEzVRzJ8DU` · Esclarecimento do Item 13 - 20ª Reunião Pública Ordinária ANEEL 31/05/2013
-- 2013-05-31 · `oNyZAL_H1F0` · Esclarecimento do Item 13 - 20ª Reunião Pública Ordinária ANEEL 31/05/2013
-- 2013-07-16 · `f6kVyIp6RDc` · Itens 53 a 56 e 58 a 67 - 26ª Reunião Pública Ordinária ANEEL 16/07/2013
-- 2013-07-24 · `61lsThH_Yeo` · Tribute to Director Julião Silveira Coelho
-- 2013-08-27 · `ZQq3Yydjyns` · Abertura - 32ª Reunião Pública Ordinária ANEEL 27/08/2013
-- 2013-09-03 · `tYJPQlBvgVA` · Abertura da  33ª Reunião Pública Ordinária ANEEL 03/09/2013
-- 2013-09-05 · `Bo5w9Hn16DI` · Abertura da 34ª Reunião Pública Ordinária ANEEL 05/09/2013
-- 2013-12-20 · `5P0HgQN-GEw` · Homenagem  Diretor  Edivaldo
-- 2013-12-20 · `VSx3PdG2GmA` · Pronunciamento Dr. Julio Moçanbique
-- 2014-01-21 · `iNyE3mknpRA` · Itens 6 e 7 - 1ª Reunião Pública Ordinária ANEEL 21/01/2014
-- 2014-01-21 · `rRGkyuWR0ws` · Itens 14 a 32 - 1ª Reunião Pública Ordinária ANEEL 21/01/2014
-- 2014-01-28 · `JS3jjxVyhk4` · Itens 26 a 31 - 2ª Reunião Pública Ordinária ANEEL 28/01/2014
-- 2014-04-01 · `7nkR9aOTGKQ` · Esclarecimento em relação ao Item 8 da 10 RPO 01/04/2014
-- 2014-05-06 · `cdufSrYORsI` · 15ª  Reunião Pública Ordinária ANEEL 06/05/2014
-- 2014-05-06 · `mEOKdp28lzE` · Itens 29 a 37 - 15ª  Reunião Pública Ordinária ANEEL 06/05/2014
-- … mais 190
+**ANEEL** (5986): 2012: 1242, 2013: 1356, 2014: 1062, 2015: 828, 2016: 768, 2017: 705, 2018: 2, 2019: 4, 2020: 5, 2021: 3, 2022: 1, 2023: 1, 2024: 1, 2025: 2, 2026: 2, ????: 4
+- 2012-01-17 · `-xT-AsdwyUQ` · Item 1 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `0RXqjBGJt48` · Item 29 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `0qIdIoJNVSk` · Item 11 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `43xsxR8Fs8I` · Item 34 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `5BWodXKVPS0` · Item 41 e Item 42 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `B4nUWvobqow` · Item 6 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `BxhOWYS6nVg` · Item 23 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `C4SZ0vpDTOs` · Item 7 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `Diz5qIPPycY` · Item 31 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `GjtmJ076Qwc` · Item 37 ao Item 40 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `LxWNGvKChF8` · Item 2 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `NmkjWQ2sUjk` · Item 15 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `OQpVHb2uf6s` · Item 21 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `Ru81O7ILZPk` · Item 22 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `VF4r7W-xyaI` · Item 4 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `VqXS4M2QVZo` · Item 30 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `W68q-0sqbas` · Item 28 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `Y8q6IMg1G04` · Item 14 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `ZLnQ-YIy43g` · Item 3 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `_zHJxQmEZqQ` · Item 5 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `cICH4tFeHfw` · Item 43 e Item 44 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `cX8jxVtvqHo` · Item 13 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `gbmbnXp-gZs` · Item 25 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `hcAzkNPcaL8` · Item 10 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `j8y11uoABAE` · Item 8 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `mGOGsxgpqU8` · Item 20 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `ophB0MRlSx0` · Item 17 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `qva1AG79FK4` · Item 33 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `sxFaYduNLB4` · Item 19 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `uh6M0tXocb8` · Item 35 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `upSLxsxKXA8` · Item 9 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `v9y1ZTWk7tM` · Item 18 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `wOeSPehQHBY` · Item 32 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `wRXKXQZoLbw` · Item 27 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-17 · `ze3WmEWnnws` · Item 26 - 1ª Reunião Pública Ordinária ANEEL 17/01/2012
+- 2012-01-24 · `0VV3mRtQDIg` · Item 31 - 2ª Reunião Pública Ordinária ANEEL  24/01/2012
+- 2012-01-24 · `1-fXcXSa8eQ` · Item 30 - 2ª Reunião Pública Ordinária ANEEL  24/01/2012
+- 2012-01-24 · `2kaWHN4wRLs` · Item 18 - 2ª Reunião Pública Ordinária ANEEL 24/01/2012
+- 2012-01-24 · `4FvFZaob484` · Item 4 - 2ª Reunião Pública Ordinária ANEEL 24/01/2012
+- 2012-01-24 · `53LLjyuSILM` · Item 8 - 2ª Reunião Pública Ordinária ANEEL 24/01/2012
+- … mais 5946
 
 **ANP** (4): 2011: 1, 2019: 2, 2026: 1
 - 2011-11-23 · `XeAG7xOINrU` · Reunião da Diretoria Colegiada da ANP - 23.11.2011
@@ -131,10 +131,11 @@ Gerado por `pipeline/faltantes.py`. «Texto» = legenda baixada; «analisado» =
 - 2019-11-14 · `qbhOOaE5Oms` · Reunião de Diretoria Colegiada nº 1001 - 14 de novembro de 2019
 - 2026-04-03 · `s8KIUTdq0o8` · Reunião de Diretoria Colegiada nº 1179 (Retomada) - 2 de abril de 2026
 
-**ANA** (4): 2021: 1, 2022: 1, 2024: 1, ????: 1
+**ANA** (5): 2021: 1, 2022: 1, 2024: 1, 2026: 1, ????: 1
 - 2021-04-12 · `k89N8KqeT4o` · 819ª Reunião Deliberativa da Diretoria Colegiada - 12 de abril de 2021
 - 2022-01-10 · `Rm0oxZYQvuM` · 840ª Reunião Deliberativa da Diretoria Colegiada - 10 de janeiro de 2022
 - 2024-12-03 · `VaShErst3lU` · 922ª Reunião Deliberativa Ordinária da Diretoria Colegiada - 2 de dezembro de 2024.
+- 2026-11-18 · `U8mWRixQNF4` · 962nd Ordinary Deliberative Meeting of the Collegiate Board - November 17, 2026
 - ???? · `Ka02N326m2I` · NA
 
 **ANAC** (669): 2015: 136, 2016: 232, 2017: 289, 2020: 1, ????: 11

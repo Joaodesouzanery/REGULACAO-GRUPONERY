@@ -1,0 +1,25 @@
+{
+  "meta": {"video_id": "bTeQw-HuINA", "fonte": "legenda automática do YouTube; recorte de um único item (item 11) da 4ª Reunião Pública Ordinária de 20/02/2018", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "4ª Reunião Pública Ordinária", "data": "2018-02-20", "formato": "presencial",
+    "presidente_da_sessao": "não identificado",
+    "diretores_presentes": ["André Pepitone"],
+    "ausentes": [],
+    "observacoes": ["Vídeo é recorte do item 11 apenas (cerca de 20 minutos). Só o relator André Pepitone é identificável; demais diretores e o Diretor-Geral não aparecem no trecho."]
+  },
+  "itens": [
+    {
+      "id": "11", "ts": "0:00:00",
+      "processo": "Auto de Infração 21/2017 (número do processo não dito)", "interessado": "Chesf (Companhia Hidro Elétrica do São Francisco)",
+      "assunto": "Recurso administrativo da Chesf contra o Auto de Infração 21/2017, que aplicou multa de cerca de R$ 3,4 milhões por perturbações de 6 e 7 de março e 10 de junho de 2015 com desligamentos parciais de carga na região de Fortaleza (CE), subestação Fortaleza 2",
+      "tema": ["fiscalização e sanções (multa, auto de infração)", "transmissão", "recursos administrativos", "sustentação oral"],
+      "relator": "André Pepitone", "resultado": "retirado de pauta pelo relator",
+      "resumo_voto": "Após relatório, sustentação oral da Chesf (Felipe Dias de Oliveira) e manifestação da Procuradoria Federal (parecer 541/2017, pelo conhecimento e improvimento, com ressalva condicional quanto ao critério de abrangência), o relator disse que os pontos da sustentação exigem aprofundamento e retirou o processo de pauta.",
+      "votos": [
+        {"diretor": "André Pepitone", "voto": "retira de pauta", "ts": "0:19:34", "justificativa": "Considerou os argumentos da sustentação pertinentes, exigindo no mínimo reflexão e avaliação aprofundada pela relatoria; retirou o processo de pauta.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": ["11 - Recurso da Chesf contra AI 21/2017: retirado de pauta pelo relator André Pepitone"],
+  "limites_da_analise": ["Legenda automática com erros (nomes, números); atribuição do relator inferida do trecho «ela do diretor andré pepitone» e da fala final.", "Nomes do representante da Chesf (Felipe Dias de Oliveira) e do procurador não confirmados.", "Sem votos de outros diretores: item retirado antes da votação; presença dos demais não identificável neste recorte."]
+}
