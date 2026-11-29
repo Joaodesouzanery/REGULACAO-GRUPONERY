@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 222 | 68 |
+| 2018 | diretoria | 407 | 234 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -198,6 +198,18 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-06-19 · Item 11 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 - Parte I · `apz4dmHBepM`
 - 2018-06-19 · Item 10 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 · `WG_pKbwacog`
 - 2018-06-19 · Item 1 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 · `J0bIe5QVulc`
+- 2018-06-12 · Item 9 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `KQlDc2YCHnA`
+- 2018-06-12 · Item 8 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `Fw9R_Qilm7w`
+- 2018-06-12 · Item 7 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `5zWcmAvQwc0`
+- 2018-06-12 · Item 6 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `qrNgl1EfOx0`
+- 2018-06-12 · Item 5 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `-ixg9NAJfM4`
+- 2018-06-12 · Item 4 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `UFtBEE8qxcM`
+- 2018-06-12 · Item 3 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `Lqi3W2SqddI`
+- 2018-06-12 · Item 2 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `-h7RiD2Reas`
 - 2018-06-12 · Item 17 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `CgcePZeccDE`
+- 2018-06-12 · Item 10 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `FJM1NAZ_SqE`
+- 2018-06-12 · Item 1 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `NmtlsFNizDo`
+- 2018-06-05 · Item 8 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `d0lav_iCl1I`
+- 2018-06-05 · Item 12 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `wQIq1ISWcBs`
 
 Vídeos sem legenda registrados: 49 (ver `data/sem_legenda.jsonl`).
