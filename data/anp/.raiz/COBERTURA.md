@@ -1,24 +1,23 @@
-# Cobertura da base (atualizado em 2026-11-22)
+# Cobertura da base (atualizado em 2026-11-29)
 
 Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de diretoria com votos estruturados ou evento com resumo/falas estruturados.
 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
-| sem data | workshop | 7 | 5 | 0 |
-| sem data | diretoria | 18 | 18 | 0 |
-| sem data | audiencia | 15 | 13 | 0 |
-| 2026 | workshop | 10 | 10 | 0 |
-| 2026 | diretoria | 23 | 22 | 0 |
-| 2026 | audiencia | 20 | 20 | 0 |
-| 2025 | workshop | 14 | 14 | 0 |
+| sem data | workshop | 2 | 0 | 0 |
+| sem data | audiencia | 2 | 0 | 0 |
+| 2026 | workshop | 17 | 10 | 0 |
+| 2026 | diretoria | 24 | 22 | 0 |
+| 2026 | audiencia | 21 | 20 | 0 |
+| 2025 | workshop | 17 | 14 | 0 |
 | 2025 | diretoria | 24 | 24 | 0 |
 | 2025 | audiencia | 15 | 14 | 0 |
 | 2024 | workshop | 12 | 12 | 0 |
-| 2024 | diretoria | 18 | 18 | 0 |
-| 2024 | audiencia | 5 | 5 | 0 |
-| 2023 | workshop | 11 | 11 | 0 |
-| 2023 | diretoria | 10 | 10 | 0 |
-| 2023 | audiencia | 7 | 7 | 0 |
+| 2024 | diretoria | 24 | 24 | 0 |
+| 2024 | audiencia | 9 | 9 | 0 |
+| 2023 | workshop | 16 | 16 | 0 |
+| 2023 | diretoria | 22 | 22 | 0 |
+| 2023 | audiencia | 16 | 16 | 0 |
 | 2022 | workshop | 11 | 11 | 0 |
 | 2022 | diretoria | 34 | 34 | 0 |
 | 2022 | audiencia | 25 | 25 | 0 |
@@ -100,7 +99,25 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2024-05-24 · Reunião de Diretoria Colegiada Extraordinária nº 66 - 24 de maio de 20 · `RbRfXV3entM`
 - 2024-05-16 · Reunião de Diretoria Colegiada nº 1137 - 16 de maio de 2024 · `1OTBSgcmkU4`
 - 2024-04-25 · Reunião de Diretoria Colegiada nº 1136 - 25 de abril de 2024 · `R1qsVvBxk4o`
+- 2024-04-11 · Reunião de Diretoria Colegiada nº 1135 - 11 de abril de 2024 · `5swPN_oBvT8`
+- 2024-03-28 · Reunião de Diretoria Colegiada nº 1134 - 28 de março de 2024 · `xHZCaiyRFSA`
+- 2024-03-07 · Reunião de Diretoria Colegiada nº 1133 - 07 de março de 2024 · `NrhWfC4av8Q`
+- 2024-02-22 · Reunião de Diretoria Colegiada nº 1132 - 22 de fevereiro de 2024 · `XRjRkvtHHS0`
+- 2024-02-08 · Reunião de Diretoria Colegiada nº 1131 - 08 de fevereiro de 2024 · `S8oQxNhojHs`
+- 2024-01-25 · Reunião de Diretoria Colegiada nº 1130 - 25 de janeiro de 2024 · `yBYUsr1w55o`
+- 2023-12-21 · Reunião de Diretoria Colegiada nº 1129 - 21 de dezembro de 2023 · `AJNa6iA07GE`
+- 2023-12-07 · Reunião de Diretoria Colegiada nº 1128 - 07 de dezembro de 2023 · `tz2DlZ2yiQU`
+- 2023-11-23 · Reunião de Diretoria Colegiada nº 1127 - 23 de novembro de 2023 · `k5YHqXFaVPA`
+- 2023-11-09 · Reunião de Diretoria Colegiada nº 1126 - 09 de novembro de 2023 · `ZRRFxN4s6uc`
+- 2023-10-26 · Reunião de Diretoria Colegiada nº 1125 - 26 de outubro de 2023 · `ltg1VMan1cA`
+- 2023-09-28 · Reunião de Diretoria Colegiada nº 1124 - 28 de setembro de 2023 · `5ppQxB72C_I`
+- 2023-09-14 · Reunião de Diretoria Colegiada nº 1123 - 14 de setembro de 2023 · `tv_3idKl9Xo`
+- 2023-08-31 · Reunião de Diretoria Colegiada nº 1122 - 31 de agosto de 2023 · `CttEz2naNCU`
+- 2023-08-17 · Reunião de Diretoria Colegiada nº 1121 - 17 de agosto de 2023 · `66uVC26Lmc4`
+- 2023-08-03 · Reunião de Diretoria Colegiada nº 1120 - 03 de agosto de 2023 · `gpo-UVbWyXI`
+- 2023-07-20 · Reunião de Diretoria Colegiada nº 1119 - 20 de julho de 2023 · `Hyo-Ojswyp8`
 - 2023-07-07 · Bastidores da Reunião de Diretoria · `Ig3r9jec6mY`
+- 2023-06-22 · Reunião de Diretoria Colegiada nº 1118 - 22 de junho de 2023 · `YOvH8PE6agg`
 - 2023-06-07 · Reunião de Diretoria Colegiada nº 1117 - 07 de junho de 2023 · `apS7xnxgTQQ`
 - 2023-05-25 · Reunião de Diretoria Colegiada nº 1116 - 25 de maio de 2023 · `ElcukGuigSw`
 - 2023-04-27 · Reunião de Diretoria Colegiada nº 1115 - 27 de abril de 2023 · `s53PTjwnTYs`
@@ -256,23 +273,5 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2019-02-22 · Reunião de Diretoria Colegiada nº 967 - 22 de Fevereiro de 2019 · `laelPZf9XSg`
 - 2019-02-14 · Reunião de Diretoria Colegiada nº 966 - 14 de Fevereiro de 2019 · `l4oO5mpCKgk`
 - 2019-02-06 · Reunião de Diretoria Colegiada Nº 965 - 6 de fevereiro de 2019 · `FrfR81eEHYk`
--  · Reunião de Diretoria Colegiada nº 1135 - 11 de abril de 2024 · `5swPN_oBvT8`
--  · Reunião de Diretoria Colegiada nº 1134 - 28 de março de 2024 · `xHZCaiyRFSA`
--  · Reunião de Diretoria Colegiada nº 1133 - 07 de março de 2024 · `NrhWfC4av8Q`
--  · Reunião de Diretoria Colegiada nº 1132 - 22 de fevereiro de 2024 · `XRjRkvtHHS0`
--  · Reunião de Diretoria Colegiada nº 1131 - 08 de fevereiro de 2024 · `S8oQxNhojHs`
--  · Reunião de Diretoria Colegiada nº 1130 - 25 de janeiro de 2024 · `yBYUsr1w55o`
--  · Reunião de Diretoria Colegiada nº 1129 - 21 de dezembro de 2023 · `AJNa6iA07GE`
--  · Reunião de Diretoria Colegiada nº 1128 - 07 de dezembro de 2023 · `tz2DlZ2yiQU`
--  · Reunião de Diretoria Colegiada nº 1127 - 23 de novembro de 2023 · `k5YHqXFaVPA`
--  · Reunião de Diretoria Colegiada nº 1126 - 09 de novembro de 2023 · `ZRRFxN4s6uc`
--  · Reunião de Diretoria Colegiada nº 1125 - 26 de outubro de 2023 · `ltg1VMan1cA`
--  · Reunião de Diretoria Colegiada nº 1124 - 28 de setembro de 2023 · `5ppQxB72C_I`
--  · Reunião de Diretoria Colegiada nº 1123 - 14 de setembro de 2023 · `tv_3idKl9Xo`
--  · Reunião de Diretoria Colegiada nº 1122 - 31 de agosto de 2023 · `CttEz2naNCU`
--  · Reunião de Diretoria Colegiada nº 1121 - 17 de agosto de 2023 · `66uVC26Lmc4`
--  · Reunião de Diretoria Colegiada nº 1120 - 03 de agosto de 2023 · `gpo-UVbWyXI`
--  · Reunião de Diretoria Colegiada nº 1119 - 20 de julho de 2023 · `Hyo-Ojswyp8`
--  · Reunião de Diretoria Colegiada nº 1118 - 22 de junho de 2023 · `YOvH8PE6agg`
 
 Vídeos sem legenda registrados: 13 (ver `data/sem_legenda.jsonl`).
