@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 90 | 68 |
+| 2018 | diretoria | 407 | 102 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -67,5 +67,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-09-25 · Item 11 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · `ylR5QYLDq94`
 - 2018-09-25 · Item 1 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · `MU004Hxabbc`
 - 2018-09-18 · Item 6  - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · `nTX08IhBhyI`
+- 2018-09-18 · Item 4  - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · `EhQq7JoEbMY`
+- 2018-09-18 · Item 3  - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · `qE70U4PSWww`
+- 2018-09-18 · Item 2  - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · `ijFVnH_gjSc`
+- 2018-09-18 · Item 1 - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · `qIJEn3pIaU8`
+- 2018-09-11 · Item 1 - 33ª Reunião Pública Ordinária ANEEL 11/09/2018 · `EBt036bFPtE`
+- 2018-09-04 · Item 6 - 32ª Reunião Pública Ordinária ANEEL 04/09/2018 · `WwooKXv-WY4`
+- 2018-09-04 · Item 4 - 32ª Reunião Pública Ordinária ANEEL 04/09/2018 · `PK2SCjVYjko`
+- 2018-09-04 · Item 3 - 32ª Reunião Pública Ordinária ANEEL 04/09/2018 · `o10CtgedXAY`
+- 2018-09-04 · Item 2 - 32ª Reunião Pública Ordinária ANEEL 04/09/2018 · `hi1PId665ws`
+- 2018-09-04 · Item 1 - 32ª Reunião Pública Ordinária ANEEL 04/09/2018 · `83LbRLWVBEU`
+- 2018-08-28 · Item 9 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · `5RZSiH_eg9o`
+- 2018-08-28 · Item 8 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · `F0PEXVr2dD8`
 
 Vídeos sem legenda registrados: 49 (ver `data/sem_legenda.jsonl`).

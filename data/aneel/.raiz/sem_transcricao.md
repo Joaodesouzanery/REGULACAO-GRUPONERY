@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **6356** · sem /diretoria: 4; 2026/workshop: 1; 2026/diretoria: 2; 2026/audiencia: 1; 2025/workshop: 1; 2025/diretoria: 2; 2024/workshop: 2; 2024/diretoria: 2; 2023/diretoria: 1; 2023/audiencia: 1; 2022/diretoria: 1; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 3; 2021/audiencia: 2; 2020/diretoria: 5; 2019/diretoria: 4; 2019/audiencia: 2; 2018/diretoria: 340; 2018/audiencia: 11; 2017/workshop: 6; 2017/diretoria: 705; 2017/audiencia: 2; 2016/diretoria: 768; 2015/diretoria: 828; 2014/diretoria: 1062; 2013/diretoria: 1356; 2012/diretoria: 1242
+Total: **6344** · sem /diretoria: 4; 2026/workshop: 1; 2026/diretoria: 2; 2026/audiencia: 1; 2025/workshop: 1; 2025/diretoria: 2; 2024/workshop: 2; 2024/diretoria: 2; 2023/diretoria: 1; 2023/audiencia: 1; 2022/diretoria: 1; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 3; 2021/audiencia: 2; 2020/diretoria: 5; 2019/diretoria: 4; 2019/audiencia: 2; 2018/diretoria: 328; 2018/audiencia: 11; 2017/workshop: 6; 2017/diretoria: 705; 2017/audiencia: 2; 2016/diretoria: 768; 2015/diretoria: 828; 2014/diretoria: 1062; 2013/diretoria: 1356; 2012/diretoria: 1242
 
 - 2026-11-27 · audiencia · Public Hearing No. 009/2026 · https://www.youtube.com/watch?v=6bQxijo4EPs · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-11-26 · workshop · Webinar: Projeto de Governança do Sandbox Regulatório Energias da Floresta · https://www.youtube.com/watch?v=PkV7ChcQL_s · **ainda não baixado (rodar a coleta no Mac)**
@@ -51,22 +51,10 @@ Total: **6356** · sem /diretoria: 4; 2026/workshop: 1; 2026/diretoria: 2; 2026/
 - 2018-09-25 · diretoria · Itens 6 a 26 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · https://www.youtube.com/watch?v=vH-EfZC9dtk · **transcrição sem fala útil (970 caracteres; só música/ruído)**
 - 2018-09-25 · diretoria · Aprovação da Ata da 34ª Reunião Pública Ordinária - 35ª Reunião Pública Ordinári · https://www.youtube.com/watch?v=zrv6oksHLZ4 · **transcrição sem fala útil (400 caracteres; só música/ruído)**
 - 2018-09-21 · diretoria · Aprovação da Pauta da 33ª RPO · https://www.youtube.com/watch?v=VEvoidXB4gI · **transcrição sem fala útil (1173 caracteres; só música/ruído)**
-- 2018-09-18 · diretoria · Item 4  - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · https://www.youtube.com/watch?v=EhQq7JoEbMY · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-18 · diretoria · Item 3  - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · https://www.youtube.com/watch?v=qE70U4PSWww · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-18 · diretoria · Item 2  - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · https://www.youtube.com/watch?v=ijFVnH_gjSc · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-18 · diretoria · Item 1 - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · https://www.youtube.com/watch?v=qIJEn3pIaU8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-11 · diretoria · Item 1 - 33ª Reunião Pública Ordinária ANEEL 11/09/2018 · https://www.youtube.com/watch?v=EBt036bFPtE · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-09-11 · diretoria · Informes - 33ª Reunião Pública Ordinária ANEEL 11/09/2018 · https://www.youtube.com/watch?v=Rg98WUd_AKM · **transcrição sem fala útil (638 caracteres; só música/ruído)**
 - 2018-09-11 · diretoria · Aprovação da Ata da 32ª Reunião Pública Ordinária - Reunião Pública Ordinária AN · https://www.youtube.com/watch?v=wa09sgoruVY · **transcrição sem fala útil (887 caracteres; só música/ruído)**
-- 2018-09-04 · diretoria · Item 6 - 32ª Reunião Pública Ordinária ANEEL 04/09/2018 · https://www.youtube.com/watch?v=WwooKXv-WY4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-04 · diretoria · Item 4 - 32ª Reunião Pública Ordinária ANEEL 04/09/2018 · https://www.youtube.com/watch?v=PK2SCjVYjko · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-04 · diretoria · Item 3 - 32ª Reunião Pública Ordinária ANEEL 04/09/2018 · https://www.youtube.com/watch?v=o10CtgedXAY · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-04 · diretoria · Item 2 - 32ª Reunião Pública Ordinária ANEEL 04/09/2018 · https://www.youtube.com/watch?v=hi1PId665ws · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-04 · diretoria · Item 1 - 32ª Reunião Pública Ordinária ANEEL 04/09/2018 · https://www.youtube.com/watch?v=83LbRLWVBEU · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-09-04 · diretoria · BLOCO dos Itens de 8 ao 17 - 32ª Reunião Pública Ordinária ANEEL 04/09/2018 · https://www.youtube.com/watch?v=HHsJNq5lKUs · **transcrição sem fala útil (959 caracteres; só música/ruído)**
 - 2018-08-28 · diretoria · Itens 10 a 26 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · https://www.youtube.com/watch?v=saBiuXIHtBA · **transcrição sem fala útil (1341 caracteres; só música/ruído)**
-- 2018-08-28 · diretoria · Item 9 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · https://www.youtube.com/watch?v=5RZSiH_eg9o · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-08-28 · diretoria · Item 8 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · https://www.youtube.com/watch?v=F0PEXVr2dD8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-08-28 · diretoria · Item 7 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · https://www.youtube.com/watch?v=0McnGMlhN18 · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-08-28 · diretoria · Item 6 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · https://www.youtube.com/watch?v=nejIcR1lklM · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-08-28 · diretoria · Item 5 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · https://www.youtube.com/watch?v=Jtwr1UovKGg · **ainda não baixado (rodar a coleta no Mac)**
