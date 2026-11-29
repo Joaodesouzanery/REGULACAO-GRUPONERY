@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 366 | 68 |
+| 2018 | diretoria | 407 | 378 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -341,7 +341,19 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-02-27 · Item 1 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `_jsbJY-xcws`
 - 2018-02-20 · Item 6  - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `L8o5pwGljmE`
 - 2018-02-20 · Item 5 - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `k1qxl4R7JRQ`
+- 2018-02-20 · Item 4 - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `Y0Xd5y0DjEo`
+- 2018-02-20 · Item 3 - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `1DPM7uUwsTI`
+- 2018-02-20 · Item 2 - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `2wNRTTtQX8c`
 - 2018-02-20 · Item 11 - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `bTeQw-HuINA`
 - 2018-02-20 · Item 10 - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `UkTxDlKB1UM`
+- 2018-02-20 · Item 1 - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `O5vaknYyJjo`
+- 2018-02-09 · Item 1 - 1ª Reunião Pública Extraordinária ANEEL 09/02/2018 · `mX-UvE3dUzE`
+- 2018-02-06 · Item 9 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `L5mCSq62vBY`
+- 2018-02-06 · Item 8 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `HkyWE9thqNQ`
+- 2018-02-06 · Item 7 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `3e067o27JiU`
+- 2018-02-06 · Item 39 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `wOjFflhc8uE`
+- 2018-02-06 · Item 20 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `toi5TSBW-F0`
+- 2018-02-06 · Item 11 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `6A6fEmqJviY`
+- 2018-02-06 · Item 10 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `arM-3aP89lk`
 
 Vídeos sem legenda registrados: 50 (ver `data/sem_legenda.jsonl`).
