@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 270 | 68 |
+| 2018 | diretoria | 407 | 282 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -245,7 +245,19 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-05-15 · Item 17 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `7FNtnNVD6Vk`
 - 2018-05-15 · Item 15 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `9JeAYDhmKuI`
 - 2018-05-15 · Item 1 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `XVSZlI8kJko`
+- 2018-05-03 · Item 9 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `MhpiTdkiuqY`
+- 2018-05-03 · Item 8 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `P70hG4netts`
+- 2018-05-03 · Item 7 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `PL8nXO4i1KA`
+- 2018-05-03 · Item 6 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `afvaVDNwHgI`
+- 2018-05-03 · Item 5 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `L3uZd6cxTY8`
+- 2018-05-03 · Item 4 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `d9NYS5Qe_mA`
+- 2018-05-03 · Item 3 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `9rJgZ0UtnIQ`
+- 2018-05-03 · Item 2 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `2yv28zgSSYY`
 - 2018-05-03 · Item 11 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `vhjjisSolkQ`
 - 2018-05-03 · Item 10 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `6MlmXukriZo`
+- 2018-05-03 · Item 1 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 (Parte 2) · `sDuCuAyBnXA`
+- 2018-05-03 · Item 1 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 (Parte 1) · `7zhHdER16DM`
+- 2018-04-24 · Item 2 - 3ª Reunião Pública Extraordinária ANEEL 24/04/2018 · `sdolJppZ2U8`
+- 2018-04-24 · Item 1 - 3ª Reunião Pública Extraordinária ANEEL 24/04/2018 · `7y_Pxw-ACmA`
 
 Vídeos sem legenda registrados: 50 (ver `data/sem_legenda.jsonl`).
