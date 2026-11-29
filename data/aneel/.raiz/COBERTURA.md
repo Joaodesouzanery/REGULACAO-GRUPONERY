@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 390 | 68 |
+| 2018 | diretoria | 407 | 402 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -366,6 +366,18 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-01-30 · Item 7 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `W0BVz00TsnA`
 - 2018-01-30 · Item 6 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `vRQYfFezFb0`
 - 2018-01-30 · Item 5 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `xoUlx86PW1k`
+- 2018-01-30 · Item 4 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `PBhDEBLVn_s`
+- 2018-01-30 · Item 3 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `6v_KaBkATso`
+- 2018-01-30 · Item 2 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `yhxFOSMah1E`
 - 2018-01-30 · Item 10 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `GWhONnNart8`
+- 2018-01-30 · Item 1 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `xnC85illGYg`
+- 2018-01-23 · Item 9 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 (Parte II) · `grdMq33sNOg`
+- 2018-01-23 · Item 9 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 (Parte I) · `GgX7JouDxOo`
+- 2018-01-23 · Item 8 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `1vhRNEe0s88`
+- 2018-01-23 · Item 7 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `b4VK7cb7nig`
+- 2018-01-23 · Item 6 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `F7jUBixwrII`
+- 2018-01-23 · Item 5 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `Jd8Aq4ywHi8`
+- 2018-01-23 · Item 4 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `CkgyFMB6BlI`
+- 2018-01-23 · Item 10 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `-pl6KeTHFVM`
 
 Vídeos sem legenda registrados: 50 (ver `data/sem_legenda.jsonl`).
