@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 306 | 68 |
+| 2018 | diretoria | 407 | 318 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -278,10 +278,22 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-04-17 · Item 7 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `kcGVM5An-Ok`
 - 2018-04-17 · Item 6 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `QRCEX4y5KfM`
 - 2018-04-17 · Item 5 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `vuMxvOvtM30`
+- 2018-04-17 · Item 4 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 (Parte 2) · `px6136E7z7Q`
+- 2018-04-17 · Item 4 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 (Parte 1) · `Pf93ekt3UAY`
+- 2018-04-17 · Item 3 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `nCjsCDuOx5E`
+- 2018-04-17 · Item 2 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `bwgdFZBEb34`
 - 2018-04-17 · Item 14 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `ZJk_4bh1xMc`
 - 2018-04-17 · Item 12 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `27ZH3cUJsn4`
 - 2018-04-17 · Item 11 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 (Relatório) · `4F326J4m5hk`
 - 2018-04-17 · Item 11 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 (Chamada) · `Hn7xbo1R598`
 - 2018-04-17 · Item 10 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `Yd6MKpPCZvE`
+- 2018-04-17 · Item 1 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `45FWqalddks`
+- 2018-04-03 · Item 6 - 10ª Reunião Pública Ordinária ANEEL 03/04/2018 · `UmY297NDYwk`
+- 2018-04-03 · Item 5 - 10ª Reunião Pública Ordinária ANEEL 03/04/2018 · `m5TXkR2LsYI`
+- 2018-04-03 · Item 4 - 10ª Reunião Pública Ordinária ANEEL 03/04/2018 · `cBX_JQdC1_8`
+- 2018-04-03 · Item 3 - 10ª Reunião Pública Ordinária ANEEL 03/04/2018 · `ZSkSMEjiw1o`
+- 2018-04-03 · Item 2 - 10ª Reunião Pública Ordinária ANEEL 03/04/2018 · `xrJriyjzxGc`
+- 2018-04-03 · Item 18 - 10ª Reunião Pública Ordinária ANEEL 03/04/2018 · `olMuQ-zuJrc`
+- 2018-04-03 · Item 1 - 10ª Reunião Pública Ordinária ANEEL 03/04/2018 · `ES9z5dhICso`
 
 Vídeos sem legenda registrados: 50 (ver `data/sem_legenda.jsonl`).
