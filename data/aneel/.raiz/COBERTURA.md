@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 162 | 68 |
+| 2018 | diretoria | 407 | 174 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -138,6 +138,18 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-07-31 · Item 1 - 27ª Reunião Pública Ordinária ANEEL 31/07/2018 · `z3VVVnubrAM`
 - 2018-07-24 · Item 7 - 26ª Reunião Pública Ordinária ANEEL 24/07/2018 · `bCJ0wJVZr7Y`
 - 2018-07-24 · Item 6 - 26ª Reunião Pública Ordinária ANEEL 24/07/2018 · `GrBpJM-kTMw`
+- 2018-07-24 · Item 5 - 26ª Reunião Pública Ordinária ANEEL 24/07/2018 · `qNhuv0t0cbs`
+- 2018-07-24 · Item 4 - 26ª Reunião Pública Ordinária ANEEL 24/07/2018 · `5sPmpTzoV3Q`
+- 2018-07-24 · Item 3 - 26ª Reunião Pública Ordinária ANEEL 24/07/2018 · `hc4oaQDgdPM`
+- 2018-07-24 · Item 2 - 26ª Reunião Pública Ordinária ANEEL 24/07/2018 · `lhsD2ILegPE`
 - 2018-07-24 · Item 10 - 26ª Reunião Pública Ordinária ANEEL 24/07/2018 · `-ArLO8EAxVY`
+- 2018-07-24 · Item 1 - 26ª Reunião Pública Ordinária ANEEL 24/07/2018 · `0Q76Gkpptbw`
+- 2018-07-17 · Item 9 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `je0DcGw4VVQ`
+- 2018-07-17 · Item 8 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `DSJ9429EBeM`
+- 2018-07-17 · Item 6 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `i_GlbPXXkoo`
+- 2018-07-17 · Item 5 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `w8gRf-4_8Ao`
+- 2018-07-17 · Item 4 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `QNLyDyUU7c8`
+- 2018-07-17 · Item 16 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `UyZpXXzcBQQ`
+- 2018-07-17 · Item 10 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `LxDDi0WgkOg`
 
 Vídeos sem legenda registrados: 49 (ver `data/sem_legenda.jsonl`).
