@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 126 | 68 |
+| 2018 | diretoria | 407 | 138 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -99,9 +99,21 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-08-21 · Item 10 - 30ª Reunião Pública Ordinária ANEEL 21/08/2018 · `Y4urUkrDNiw`
 - 2018-08-21 · Item 1 - 30ª Reunião Pública Ordinária ANEEL 21/08/2018 · `kf3xY3mXgiE`
 - 2018-08-13 · Item 8 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `02jCw5nhIm8`
+- 2018-08-13 · Item 7 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `EzGoYdDo6iQ`
+- 2018-08-13 · Item 5 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `XowMJHmpyxg`
+- 2018-08-13 · Item 4 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `DzCkPW2Xi24`
+- 2018-08-13 · Item 3 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `7o8fAOYTsy8`
 - 2018-08-13 · Item 26 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `VP1JeCBj4rc`
+- 2018-08-13 · Item 25 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `x0TG9y0lLD0`
+- 2018-08-13 · Item 24 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `_DUGgqc9ZfU`
+- 2018-08-13 · Item 23 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `m9_glI_RBhk`
+- 2018-08-13 · Item 22 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `DqPRivixeko`
 - 2018-08-13 · Item 21 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `ule5Aucdgt8`
+- 2018-08-13 · Item 2 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 (Retificação) · `uos0Xlzof9s`
+- 2018-08-13 · Item 2 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `XvWfgaqQWTw`
 - 2018-08-13 · Item 18 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `-RyLE3Obge8`
+- 2018-08-13 · Item 12 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `HfbGRZK9BZc`
 - 2018-08-13 · Item 11 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `hPoGuWtwPRY`
+- 2018-08-13 · Item 1 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `xwTq8Bs3TJg`
 
 Vídeos sem legenda registrados: 49 (ver `data/sem_legenda.jsonl`).
