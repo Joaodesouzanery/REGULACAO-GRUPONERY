@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 174 | 68 |
+| 2018 | diretoria | 407 | 186 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -149,7 +149,19 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-07-17 · Item 6 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `i_GlbPXXkoo`
 - 2018-07-17 · Item 5 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `w8gRf-4_8Ao`
 - 2018-07-17 · Item 4 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `QNLyDyUU7c8`
+- 2018-07-17 · Item 3 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `cz01RePZH2Q`
+- 2018-07-17 · Item 2 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `SOXdRc9sqi8`
 - 2018-07-17 · Item 16 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `UyZpXXzcBQQ`
 - 2018-07-17 · Item 10 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `LxDDi0WgkOg`
+- 2018-07-17 · Item 1 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `ztV8nmxw4cA`
+- 2018-07-10 · Item 6 - 24ª Reunião Pública Ordinária ANEEL 10/07/2018 · `lfGyW0qar8A`
+- 2018-07-10 · Item 5 - 24ª Reunião Pública Ordinária ANEEL 10/07/2018 · `ifT6QtyRN9E`
+- 2018-07-10 · Item 4 - 24ª Reunião Pública Ordinária ANEEL 10/07/2018 · `toxKfNUGtUg`
+- 2018-07-10 · Item 3 - 24ª Reunião Pública Ordinária ANEEL 10/07/2018 · `QFFudTG0HUc`
+- 2018-07-10 · Item 2 - 24ª Reunião Pública Ordinária ANEEL 10/07/2018 · `FWtAXsFoSBM`
+- 2018-07-10 · Item 1 - 24ª Reunião Pública Ordinária ANEEL 10/07/2018 · `fviY2rZzEws`
+- 2018-07-03 · Item 9 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `cgbmoNc7XY4`
+- 2018-07-03 · Item 11 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `sYuhudvf0XE`
+- 2018-07-03 · Item 10 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `yiyStRLbLCs`
 
 Vídeos sem legenda registrados: 49 (ver `data/sem_legenda.jsonl`).
