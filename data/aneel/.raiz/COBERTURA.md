@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 354 | 68 |
+| 2018 | diretoria | 407 | 366 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -326,10 +326,22 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-03-06 · Item 2 - 6ª Reunião Pública Ordinária ANEEL 06/03/2018 · `b7ECoLnh3v4`
 - 2018-03-06 · Item 1 - 6ª Reunião Pública Ordinária ANEEL 06/03/2018 · `wiEZ1o5kTpc`
 - 2018-02-27 · Item 9 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `ST7R_GZcvYU`
+- 2018-02-27 · Item 8 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `hpqEJXhShHk`
+- 2018-02-27 · Item 7 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `A-zXr_QjItY`
+- 2018-02-27 · Item 6 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 (Parte 2) · `ZFpW_6stQvQ`
+- 2018-02-27 · Item 6 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 (Parte 1) · `-QTtaSJ9gw8`
+- 2018-02-27 · Item 4 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `A_keMthCj64`
+- 2018-02-27 · Item 3 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `NHNHGamo0L0`
+- 2018-02-27 · Item 2 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `luC7oz31lOQ`
 - 2018-02-27 · Item 15 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `O0ct6wyQAFk`
 - 2018-02-27 · Item 14 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `Phi1TAikW6E`
 - 2018-02-27 · Item 12 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `aYXHUaS-wgA`
 - 2018-02-27 · Item 11 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `ldtvYCSrBb4`
 - 2018-02-27 · Item 10 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `1zZHsltyaV8`
+- 2018-02-27 · Item 1 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `_jsbJY-xcws`
+- 2018-02-20 · Item 6  - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `L8o5pwGljmE`
+- 2018-02-20 · Item 5 - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `k1qxl4R7JRQ`
+- 2018-02-20 · Item 11 - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `bTeQw-HuINA`
+- 2018-02-20 · Item 10 - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `UkTxDlKB1UM`
 
 Vídeos sem legenda registrados: 50 (ver `data/sem_legenda.jsonl`).
