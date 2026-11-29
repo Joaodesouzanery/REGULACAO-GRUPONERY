@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 282 | 68 |
+| 2018 | diretoria | 407 | 294 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -257,7 +257,19 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-05-03 · Item 10 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `6MlmXukriZo`
 - 2018-05-03 · Item 1 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 (Parte 2) · `sDuCuAyBnXA`
 - 2018-05-03 · Item 1 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 (Parte 1) · `7zhHdER16DM`
+- 2018-04-24 · Item 9  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `DDelXSY0f8k`
+- 2018-04-24 · Item 8 - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `hFpD5D_yRBs`
+- 2018-04-24 · Item 6  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `_ltooHsAFQo`
+- 2018-04-24 · Item 5  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `bsI_nUJG2N0`
+- 2018-04-24 · Item 4  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `WrtzvKwFnHc`
+- 2018-04-24 · Item 3  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `SeVCx6VRMQ8`
 - 2018-04-24 · Item 2 - 3ª Reunião Pública Extraordinária ANEEL 24/04/2018 · `sdolJppZ2U8`
+- 2018-04-24 · Item 2  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `itWOoMNcjug`
+- 2018-04-24 · Item 18  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `k1J6mUkml4A`
+- 2018-04-24 · Item 17  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `zunLBoPaxTU`
+- 2018-04-24 · Item 12  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `r_JbMMM9aDg`
+- 2018-04-24 · Item 11 - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `zAHUxkfiUg0`
+- 2018-04-24 · Item 10  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `mMzicV3m7rc`
 - 2018-04-24 · Item 1 - 3ª Reunião Pública Extraordinária ANEEL 24/04/2018 · `7y_Pxw-ACmA`
 
 Vídeos sem legenda registrados: 50 (ver `data/sem_legenda.jsonl`).
