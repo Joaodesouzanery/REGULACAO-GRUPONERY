@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **6212** · sem /diretoria: 4; 2026/workshop: 1; 2026/diretoria: 2; 2026/audiencia: 1; 2025/workshop: 1; 2025/diretoria: 2; 2024/workshop: 2; 2024/diretoria: 2; 2023/diretoria: 1; 2023/audiencia: 1; 2022/diretoria: 1; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 3; 2021/audiencia: 2; 2020/diretoria: 5; 2019/diretoria: 4; 2019/audiencia: 2; 2018/diretoria: 196; 2018/audiencia: 11; 2017/workshop: 6; 2017/diretoria: 705; 2017/audiencia: 2; 2016/diretoria: 768; 2015/diretoria: 828; 2014/diretoria: 1062; 2013/diretoria: 1356; 2012/diretoria: 1242
+Total: **6200** · sem /diretoria: 4; 2026/workshop: 1; 2026/diretoria: 2; 2026/audiencia: 1; 2025/workshop: 1; 2025/diretoria: 2; 2024/workshop: 2; 2024/diretoria: 2; 2023/diretoria: 1; 2023/audiencia: 1; 2022/diretoria: 1; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 3; 2021/audiencia: 2; 2020/diretoria: 5; 2019/diretoria: 4; 2019/audiencia: 2; 2018/diretoria: 184; 2018/audiencia: 11; 2017/workshop: 6; 2017/diretoria: 705; 2017/audiencia: 2; 2016/diretoria: 768; 2015/diretoria: 828; 2014/diretoria: 1062; 2013/diretoria: 1356; 2012/diretoria: 1242
 
 - 2026-11-27 · audiencia · Public Hearing No. 009/2026 · https://www.youtube.com/watch?v=6bQxijo4EPs · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-11-26 · workshop · Webinar: Projeto de Governança do Sandbox Regulatório Energias da Floresta · https://www.youtube.com/watch?v=PkV7ChcQL_s · **ainda não baixado (rodar a coleta no Mac)**
@@ -60,28 +60,16 @@ Total: **6212** · sem /diretoria: 4; 2026/workshop: 1; 2026/diretoria: 2; 2026/
 - 2018-07-10 · diretoria · Itens 7 a 18 - 24ª Reunião Pública Ordinária ANEEL 10/07/2018 · https://www.youtube.com/watch?v=VS3uVtUo_Ds · **transcrição sem fala útil (1338 caracteres; só música/ruído)**
 - 2018-06-19 · diretoria · Bloco 12 a 25 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 · https://www.youtube.com/watch?v=_AOmPU_vM5g · **transcrição sem fala útil (1264 caracteres; só música/ruído)**
 - 2018-06-14 · diretoria · OBS  ATA 17ª RPO ITEM 27 · https://www.youtube.com/watch?v=lBZPk5TSCXg · **transcrição sem fala útil (1075 caracteres; só música/ruído)**
-- 2018-06-05 · diretoria · Item 7 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · https://www.youtube.com/watch?v=bXgQxGDagAQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-06-05 · diretoria · Item 6 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · https://www.youtube.com/watch?v=voiItbdTvOU · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-06-05 · diretoria · Item 5  - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · https://www.youtube.com/watch?v=AYmODsy0cqo · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-06-05 · diretoria · Item 4 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · https://www.youtube.com/watch?v=tpUdeR9dL7g · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-06-05 · diretoria · Item 2 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · https://www.youtube.com/watch?v=T_5llwWMU34 · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-06-05 · diretoria · Item 1 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · https://www.youtube.com/watch?v=ApY-8iBODgw · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-30 · diretoria · Item 3 - 4ª Reunião Pública Extraordinária 2018 ANEEL 30/05/2018 · https://www.youtube.com/watch?v=ggjWCxA96ME · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-30 · diretoria · Item 2 - 4ª Reunião Pública Extraordinária 2018 ANEEL 30/05/2018 · https://www.youtube.com/watch?v=I1HE7fTQOJk · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-30 · diretoria · Item 1 - 4ª Reunião Pública Extraordinária 2018 ANEEL 30/05/2018 · https://www.youtube.com/watch?v=ScseiZPJ7vA · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-05-22 · diretoria · Retificação do Item 4 da 16ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=qOlajpnme4o · **transcrição sem fala útil (701 caracteres; só música/ruído)**
 - 2018-05-22 · diretoria · Itens 16 a 41 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=7bZ-dvfjOS8 · **transcrição sem fala útil (1331 caracteres; só música/ruído)**
 - 2018-05-22 · diretoria · Item 9 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=SH2zsT4odp0 · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-05-22 · diretoria · Item 8 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=xPop4e-IrN8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-05-22 · diretoria · Item 7 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=0wZ2onUtYsk · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-05-22 · diretoria · Item 6 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=6ntOPAxqVuk · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-22 · diretoria · Item 5 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=hxDVMSUkPa8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-05-22 · diretoria · Item 4 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=ij54RWZaa3s · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-05-22 · diretoria · Item 3 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=av-I4oRBFUE · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-05-22 · diretoria · Item 2 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=F8lZWsljC_w · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-22 · diretoria · Item 15 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=NhkWBxeXOvI · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-22 · diretoria · Item 14 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=MSXfPYLFddY · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-22 · diretoria · Item 12 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=62SIYWJjCp8 · **ainda não baixado (rodar a coleta no Mac)**
+- 2018-05-22 · diretoria · Item 14 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=MSXfPYLFddY · **legenda desativada/inexistente no YouTube**
 - 2018-05-22 · diretoria · Item 11 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=w_rdu79fJlU · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-05-22 · diretoria · Item 10 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=gWJePwkkUQ4 · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-05-22 · diretoria · Item 1 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=pPbrJB3nxGs · **ainda não baixado (rodar a coleta no Mac)**

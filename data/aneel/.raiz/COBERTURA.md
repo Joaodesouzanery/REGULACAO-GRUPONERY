@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 234 | 68 |
+| 2018 | diretoria | 407 | 246 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -210,6 +210,18 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-06-12 · Item 10 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `FJM1NAZ_SqE`
 - 2018-06-12 · Item 1 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `NmtlsFNizDo`
 - 2018-06-05 · Item 8 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `d0lav_iCl1I`
+- 2018-06-05 · Item 7 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `bXgQxGDagAQ`
+- 2018-06-05 · Item 6 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `voiItbdTvOU`
+- 2018-06-05 · Item 5  - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `AYmODsy0cqo`
+- 2018-06-05 · Item 4 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `tpUdeR9dL7g`
+- 2018-06-05 · Item 2 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `T_5llwWMU34`
 - 2018-06-05 · Item 12 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `wQIq1ISWcBs`
+- 2018-06-05 · Item 1 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `ApY-8iBODgw`
+- 2018-05-30 · Item 3 - 4ª Reunião Pública Extraordinária 2018 ANEEL 30/05/2018 · `ggjWCxA96ME`
+- 2018-05-30 · Item 2 - 4ª Reunião Pública Extraordinária 2018 ANEEL 30/05/2018 · `I1HE7fTQOJk`
+- 2018-05-30 · Item 1 - 4ª Reunião Pública Extraordinária 2018 ANEEL 30/05/2018 · `ScseiZPJ7vA`
+- 2018-05-22 · Item 5 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `hxDVMSUkPa8`
+- 2018-05-22 · Item 15 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `NhkWBxeXOvI`
+- 2018-05-22 · Item 12 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `62SIYWJjCp8`
 
-Vídeos sem legenda registrados: 49 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 50 (ver `data/sem_legenda.jsonl`).
