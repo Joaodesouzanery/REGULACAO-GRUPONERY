@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 378 | 68 |
+| 2018 | diretoria | 407 | 390 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -351,9 +351,21 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-02-06 · Item 9 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `L5mCSq62vBY`
 - 2018-02-06 · Item 8 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `HkyWE9thqNQ`
 - 2018-02-06 · Item 7 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `3e067o27JiU`
+- 2018-02-06 · Item 6 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `CZvXerR6Dh8`
+- 2018-02-06 · Item 5 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `X-DulhEfcoM`
+- 2018-02-06 · Item 4 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `xPtnuo3JhUo`
 - 2018-02-06 · Item 39 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `wOjFflhc8uE`
+- 2018-02-06 · Item 3 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `GYMtNX_iN3g`
 - 2018-02-06 · Item 20 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `toi5TSBW-F0`
+- 2018-02-06 · Item 2 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `UWVbOFStjTM`
 - 2018-02-06 · Item 11 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `6A6fEmqJviY`
 - 2018-02-06 · Item 10 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `arM-3aP89lk`
+- 2018-02-06 · Item 1 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `n_cfgztYHfs`
+- 2018-01-30 · Item 9 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `8opZzrWIJR0`
+- 2018-01-30 · Item 8 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `Rifv-pKsv28`
+- 2018-01-30 · Item 7 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `W0BVz00TsnA`
+- 2018-01-30 · Item 6 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `vRQYfFezFb0`
+- 2018-01-30 · Item 5 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `xoUlx86PW1k`
+- 2018-01-30 · Item 10 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `GWhONnNart8`
 
 Vídeos sem legenda registrados: 50 (ver `data/sem_legenda.jsonl`).
