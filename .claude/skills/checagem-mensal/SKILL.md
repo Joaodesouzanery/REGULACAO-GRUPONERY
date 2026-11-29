@@ -7,3 +7,6 @@ description: Checagem do dia 1 de cada mês — diretoria e superintendentes de 
 3. **Dirigente novo ou que saiu:** rode `python3 pipeline/dirigentes.py faltas`; para cada pessoa nova ou sem perfil, acione o subagente `pesquisador-dirigentes` (foto, formação, minibio, mandato); quem saiu vira `status: ex-dirigente` (skill `perfis-dirigentes`); depois `python3 pipeline/dirigentes.py gerar`.
 4. Atualize `mandatos.json`, `vacancias.json`, `bios.json`, `superintendentes.json` (com fonte e `verificado_em`); rode `vacancias.py <ag>` e `relatorio_diretoria.py <ag>`.
 5. Resumo ao usuário: o que mudou (com fonte), o que segue em aberto, o PDF da diretoria atualizado. Commit e push.
+
+## Sempre ao mudar mandato
+Depois de qualquer alteração em `data/*/mandatos.json` ou `data/mandatos_agencias.json`: (1) registre o ato do DOU em `ato_dou`/`ato_dou_url` (atos baixados no Mac ficam em `data/auditoria_mandatos/dou/`); (2) rode `python3 pipeline/diretorias_hoje.py` → `documentos/agencias/diretorias_hoje.md` (quem está hoje, fim de mandato, vagas, alertas de fim em 6 meses); (3) commit e push no mesmo dia.

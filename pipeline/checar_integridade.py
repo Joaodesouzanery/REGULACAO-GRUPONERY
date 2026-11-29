@@ -29,5 +29,6 @@ if os.path.exists("data/regulacao.db"):
     if "--atualizar" in sys.argv or not ref: json.dump(atual, open("data/contagens.json", "w"), indent=1); print("referência de contagens gravada:", atual)
     print("contagens:", atual)
 else: erros.append("data/regulacao.db não existe: rode python3 pipeline/05_indexar.py")
+if subprocess.run([sys.executable, "pipeline/mapa.py", "--checar"]).returncode: print("aviso: docs/MAPA.md desatualizado (script/skill/agente novo): rode python3 pipeline/mapa.py")
 if erros: print("FALHOU:\n- " + "\n- ".join(erros)); sys.exit(1)
 print("OK: nenhuma perda detectada.")

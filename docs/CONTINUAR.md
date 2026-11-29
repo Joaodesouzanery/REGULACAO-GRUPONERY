@@ -96,3 +96,4 @@ Legenda automática (erros de nomes/números), falantes inferidos, minuto aproxi
 
 ## Pacote por contrato (4 documentos)
 1 Relatório da empresa (`relatorio_painel.py`) · 2 Boletim mensal do cliente (`boletim_cliente.py <pasta> AAAA-MM`) · 3 Raio-X dos Processos (`raio_x.py <pasta>`) · 4 Agenda e Inteligência Comparativa (`agenda_comparativa.py <pasta>`). Demo de prospecção: skill demo-prospect.
+- Diretorias atuais e fins de mandato: `documentos/agencias/diretorias_hoje.md` (`python3 pipeline/diretorias_hoje.py`).

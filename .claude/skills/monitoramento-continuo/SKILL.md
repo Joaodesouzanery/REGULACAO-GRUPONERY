@@ -20,3 +20,10 @@ description: Produto de Monitoramento Contínuo (Radar de Previsibilidade) por c
 - O alerta diário usa pauta, calendário, mandatos e a base atual; a leitura do vídeo novo entra na sexta.
 - Só fatos com fonte; nunca hipótese de motivo para retirada (skill previsibilidade-regulatoria).
 - O envio ao cliente final passa pelo usuário.
+
+## Conferência semanal rápida (só o que é novo)
+Com os canais já baixados por inteiro (ANTT, ANM, ANTAQ, ANEEL; ANP/ANA/ANAC em seguida), a rodada semanal é curta:
+1. Mac: `coletar_todas.sh` no modo rápido (padrão) só lista o topo do canal e baixa vídeos novos; `--total` só no dia 1.
+2. Nuvem: `git pull` → fila = transcrições **de diretoria** sem `.analise.json` **e cuja data ainda não está na base** (vídeo «Item N» de reunião já analisada inteira é duplicata: não analisar). Ex.: 29/11/2026, 339 novos da ANEEL → só 15 entraram.
+3. Agência sem vídeo novo é pulada (sem reindexar, sem conferência). Conferência cega só sobre o lote novo.
+4. Eventos novos passam antes pela `triagem-eventos`.

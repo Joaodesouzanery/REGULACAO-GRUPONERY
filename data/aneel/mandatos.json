@@ -10,10 +10,12 @@
   "fim": "2027-08-13",
   "fim_legal": "2027-08-13",
   "confianca": "alta",
-  "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos; não conferido no DOU)",
+  "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos) | conferido no DOU: Decreto de 18/04/2022 (DOU)",
   "fonte_url": "https://www.gov.br/aneel/pt-br/composicao/diretoria/gab-i/sandoval-de-araujo-feitosa-neto-cd-i",
-  "verificar": "DOU do decreto",
-  "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026"
+  "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026",
+  "ato_dou": "Decreto de 18/04/2022 (DOU)",
+  "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187",
+  "dou_conferido": "2026-11-29"
  },
  {
   "diretor": "Agnes da Costa",
@@ -24,11 +26,14 @@
   "inicio": "2022-12-03",
   "fim_legal": "2028-12-02",
   "confianca": "alta",
-  "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos; não conferido no DOU)",
+  "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos) | conferido no DOU: Decreto de 18/04/2022 (DOU)",
   "fonte_url": "https://www.canalenergia.com.br/noticias/53207788/senado-aprova-agnes-da-costa-para-diretoria-da-aneel",
-  "verificar": "nome completo, posse e fim legal (dez/2028 de fonte única)",
   "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026",
-  "nota_cargo": "designação como substituta do DG até 31/12/2026 sem fonte confirmada (pesquisa 28/11/2026); retirado do cargo exibido"
+  "nota_cargo": "designação como substituta do DG até 31/12/2026 sem fonte confirmada (pesquisa 28/11/2026); retirado do cargo exibido",
+  "ato_dou": "Decreto de 18/04/2022 (DOU)",
+  "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187",
+  "dou_conferido": "2026-11-29",
+  "fim": "2028-12-02"
  },
  {
   "diretor": "Gentil Nogueira",
@@ -40,11 +45,14 @@
   "inicio": "2025-08-29",
   "fim_legal": "2030-05-24",
   "confianca": "media",
-  "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos; não conferido no DOU)",
+  "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos) | conferido no DOU: Decreto de 29/08/2025 (DOU; o ato não traz a data de fim)",
   "fonte_url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2025/gentil-nogueira-e-willamy-frota-sao-empossados-como-diretores-da-aneel-durante-cerimonia-no-mme",
-  "verificar": "DOU",
   "fonte_url_govbr": "gov.br/aneel composição (++api++), lido em 15/11/2026",
-  "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026"
+  "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026",
+  "ato_dou": "Decreto de 29/08/2025 (DOU; o ato não traz a data de fim)",
+  "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-29-de-agosto-de-2025-652030387",
+  "dou_conferido": "2026-11-29",
+  "verificar": "data de fim: decreto não traz; Lei 9.986/2000 art. 6º (5 anos) — confirmar termo de posse"
  },
  {
   "diretor": "Willamy Frota",
@@ -56,11 +64,14 @@
   "inicio": "2025-08-29",
   "fim_legal": "2029-05-24",
   "confianca": "media",
-  "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos; não conferido no DOU)",
+  "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos) | conferido no DOU: Decreto de 29/08/2025 (DOU; o ato não traz a data de fim)",
   "fonte_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/169661",
-  "verificar": "DOU",
   "fonte_url_govbr": "gov.br/aneel composição (++api++), lido em 15/11/2026",
-  "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026"
+  "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026",
+  "ato_dou": "Decreto de 29/08/2025 (DOU; o ato não traz a data de fim)",
+  "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-29-de-agosto-de-2025-652030387",
+  "dou_conferido": "2026-11-29",
+  "verificar": "data de fim: decreto não traz; Lei 9.986/2000 art. 6º (5 anos) — confirmar termo de posse"
  },
  {
   "diretor": "Fernando Mosna",
@@ -73,9 +84,11 @@
   "fim": "2026-08-13",
   "fim_legal": "2026-08-13",
   "confianca": "media",
-  "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos; não conferido no DOU)",
+  "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos) | conferido no DOU: Decreto de 18/04/2022 (DOU)",
   "fonte_url": "https://cenarioenergia.com.br/2026/08/14/ludimila-lima-assume-diretoria-da-aneel-apos-fim-do-mandato-de-fernando-mosna/",
-  "verificar": "fim legal no decreto"
+  "ato_dou": "Decreto de 18/04/2022 (DOU)",
+  "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187",
+  "dou_conferido": "2026-11-29"
  },
  {
   "diretor": "Ludimila Lima",
@@ -85,9 +98,12 @@
   "inicio": "2026-08-14",
   "fim_legal": "2027-01-08",
   "confianca": "alta",
-  "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos; não conferido no DOU)",
+  "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos) | conferido no DOU: Portaria ANEEL 249, de 13/08/2026 (DOU 14/08/2026)",
   "fonte_url": "https://canalsolar.com.br/ludimila-silva-vaga-mosna-diretoria-aneel/",
-  "verificar": "Portaria ANEEL 249/2026"
+  "ato_dou": "Portaria ANEEL 249, de 13/08/2026 (DOU 14/08/2026)",
+  "ato_dou_url": "https://www.in.gov.br/web/dou/-/portaria-n-249-de-13-de-agosto-de-2026-725519096",
+  "dou_conferido": "2026-11-29",
+  "fim": "2027-01-08"
  },
  {
   "diretor": "Ricardo Tili",
@@ -98,7 +114,10 @@
   "fim": "2025-05-24",
   "fim_legal": "2025-05-24",
   "confianca": "alta",
-  "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos; não conferido no DOU)"
+  "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos) | conferido no DOU: Decreto de 18/04/2022 (DOU)",
+  "ato_dou": "Decreto de 18/04/2022 (DOU)",
+  "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187",
+  "dou_conferido": "2026-11-29"
  },
  {
   "diretor": "Hélvio Guerra",
@@ -109,7 +128,10 @@
   "fim": "2024-05-24",
   "fim_legal": "2024-05-24",
   "confianca": "alta",
-  "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos; não conferido no DOU)"
+  "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos) | conferido no DOU: Decreto de 18/04/2022, recondução (DOU)",
+  "ato_dou": "Decreto de 18/04/2022, recondução (DOU)",
+  "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187",
+  "dou_conferido": "2026-11-29"
  },
  {
   "diretor": "Elisa Bastos",

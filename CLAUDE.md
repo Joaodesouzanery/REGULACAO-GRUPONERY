@@ -46,3 +46,8 @@ Sempre commit e push no branch de trabalho; não abra PR sem pedido. Não versio
 - Nenhum documento sai sem `auditar_falas.py` + agente `auditor-respostas` + agente **`conferente-final`** (skill **relatorio-escritorio**, 8 regras). Prospecção nunca entra em documento de cliente.
 - Monitoramento contínuo (Radar semanal + alertas por e-mail): skill **monitoramento-continuo**.
 - Diretoria sempre com o **Diretor-Geral primeiro** (skill **ordem-diretoria**); tabelas, títulos e fotos no padrão da skill **estilo-tabelas-titulos** (fotos «assadas», nunca transparência CSS: evita o rosa).
+
+## Organização e mandatos (29/11/2026)
+- Skills de documento: **ordem-cronologica** (mais recentes primeiro), **ordem-diretoria**, **estilo-tabelas-titulos**, **marca-relatorio**, **relatorio-escritorio**, **notas-ao-cliente**, **revisao-portugues**; produto: **monitoramento-continuo** (`pipeline/radar.py`), **previsibilidade-regulatoria** (`pipeline/retiradas.py`); dossiês: `pipeline/dossie_entidade.py` (empresa/entidade) e `pipeline/dossie_ativo.py` (terminal/concessão).
+- `docs/MAPA.md` é gerado: `python3 pipeline/mapa.py` (o `checar_integridade.py` avisa quando está velho).
+- **Diretorias hoje** (na ponta da língua): `documentos/agencias/diretorias_hoje.md`, gerado por `python3 pipeline/diretorias_hoje.py`; regerar sempre que um mandato mudar, com o ato do DOU (`ato_dou`) no `mandatos.json`.

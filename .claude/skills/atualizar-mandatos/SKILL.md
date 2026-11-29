@@ -8,3 +8,6 @@ description: Importa uma tabela de composição de diretorias (PDF/planilha de t
 3. Aplique: datas de início/posse/fim legal, `nome_completo`, `situacao` (afastado, interino), fechar quem saiu (fim + `obs` se aproximado), novos substitutos; campo `fonte_iris`/`fonte` com o documento e a data de posição.
 4. Agências sem base de votos: só `data/mandatos_agencias.json` (12 agências) e `documentos/agencias/vacancia_12_agencias.md`.
 5. Rode `python3 pipeline/vacancias.py`, `python3 pipeline/completude.py`; o `pesquisador-mandatos` confere no DOU o que mudou. Documento de terceiros é fonte secundária: diga isso quando usar.
+
+## Sempre ao mudar mandato
+Depois de qualquer alteração em `data/*/mandatos.json` ou `data/mandatos_agencias.json`: (1) registre o ato do DOU em `ato_dou`/`ato_dou_url` (atos baixados no Mac ficam em `data/auditoria_mandatos/dou/`); (2) rode `python3 pipeline/diretorias_hoje.py` → `documentos/agencias/diretorias_hoje.md` (quem está hoje, fim de mandato, vagas, alertas de fim em 6 meses); (3) commit e push no mesmo dia.
