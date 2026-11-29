@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 258 | 68 |
+| 2018 | diretoria | 407 | 270 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -233,7 +233,19 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-05-22 · Item 11 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `w_rdu79fJlU`
 - 2018-05-22 · Item 10 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `gWJePwkkUQ4`
 - 2018-05-22 · Item 1 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `pPbrJB3nxGs`
+- 2018-05-15 · Item 9 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `prpOmNEx_30`
+- 2018-05-15 · Item 8 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `iWBQ_NzPGZQ`
+- 2018-05-15 · Item 7 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `ZH2Y96NrW2E`
+- 2018-05-15 · Item 6 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `-442gqCMUI8`
+- 2018-05-15 · Item 5 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `I35lXZRJkhw`
+- 2018-05-15 · Item 4 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `9rfBkrpkSnY`
+- 2018-05-15 · Item 3 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `0iNpke3b4Aw`
 - 2018-05-15 · Item 20 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `rY2QuN23i3I`
+- 2018-05-15 · Item 2 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `JGJqtKRQHg4`
+- 2018-05-15 · Item 17 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `7FNtnNVD6Vk`
 - 2018-05-15 · Item 15 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `9JeAYDhmKuI`
+- 2018-05-15 · Item 1 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `XVSZlI8kJko`
+- 2018-05-03 · Item 11 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `vhjjisSolkQ`
+- 2018-05-03 · Item 10 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `6MlmXukriZo`
 
 Vídeos sem legenda registrados: 50 (ver `data/sem_legenda.jsonl`).

@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **6188** · sem /diretoria: 4; 2026/workshop: 1; 2026/diretoria: 2; 2026/audiencia: 1; 2025/workshop: 1; 2025/diretoria: 2; 2024/workshop: 2; 2024/diretoria: 2; 2023/diretoria: 1; 2023/audiencia: 1; 2022/diretoria: 1; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 3; 2021/audiencia: 2; 2020/diretoria: 5; 2019/diretoria: 4; 2019/audiencia: 2; 2018/diretoria: 172; 2018/audiencia: 11; 2017/workshop: 6; 2017/diretoria: 705; 2017/audiencia: 2; 2016/diretoria: 768; 2015/diretoria: 828; 2014/diretoria: 1062; 2013/diretoria: 1356; 2012/diretoria: 1242
+Total: **6176** · sem /diretoria: 4; 2026/workshop: 1; 2026/diretoria: 2; 2026/audiencia: 1; 2025/workshop: 1; 2025/diretoria: 2; 2024/workshop: 2; 2024/diretoria: 2; 2023/diretoria: 1; 2023/audiencia: 1; 2022/diretoria: 1; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 3; 2021/audiencia: 2; 2020/diretoria: 5; 2019/diretoria: 4; 2019/audiencia: 2; 2018/diretoria: 160; 2018/audiencia: 11; 2017/workshop: 6; 2017/diretoria: 705; 2017/audiencia: 2; 2016/diretoria: 768; 2015/diretoria: 828; 2014/diretoria: 1062; 2013/diretoria: 1356; 2012/diretoria: 1242
 
 - 2026-11-27 · audiencia · Public Hearing No. 009/2026 · https://www.youtube.com/watch?v=6bQxijo4EPs · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-11-26 · workshop · Webinar: Projeto de Governança do Sandbox Regulatório Energias da Floresta · https://www.youtube.com/watch?v=PkV7ChcQL_s · **ainda não baixado (rodar a coleta no Mac)**
@@ -63,16 +63,6 @@ Total: **6188** · sem /diretoria: 4; 2026/workshop: 1; 2026/diretoria: 2; 2026/
 - 2018-05-22 · diretoria · Retificação do Item 4 da 16ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=qOlajpnme4o · **transcrição sem fala útil (701 caracteres; só música/ruído)**
 - 2018-05-22 · diretoria · Itens 16 a 41 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=7bZ-dvfjOS8 · **transcrição sem fala útil (1331 caracteres; só música/ruído)**
 - 2018-05-22 · diretoria · Item 14 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · https://www.youtube.com/watch?v=MSXfPYLFddY · **legenda desativada/inexistente no YouTube**
-- 2018-05-15 · diretoria · Item 9 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · https://www.youtube.com/watch?v=prpOmNEx_30 · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-15 · diretoria · Item 8 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · https://www.youtube.com/watch?v=iWBQ_NzPGZQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-15 · diretoria · Item 7 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · https://www.youtube.com/watch?v=ZH2Y96NrW2E · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-15 · diretoria · Item 6 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · https://www.youtube.com/watch?v=-442gqCMUI8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-15 · diretoria · Item 5 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · https://www.youtube.com/watch?v=I35lXZRJkhw · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-15 · diretoria · Item 4 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · https://www.youtube.com/watch?v=9rfBkrpkSnY · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-15 · diretoria · Item 3 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · https://www.youtube.com/watch?v=0iNpke3b4Aw · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-15 · diretoria · Item 2 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · https://www.youtube.com/watch?v=JGJqtKRQHg4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-15 · diretoria · Item 17 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · https://www.youtube.com/watch?v=7FNtnNVD6Vk · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-15 · diretoria · Item 1 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · https://www.youtube.com/watch?v=XVSZlI8kJko · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-05-03 · diretoria · Itens 11 a 20 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · https://www.youtube.com/watch?v=V9L1YxeOris · **transcrição sem fala útil (994 caracteres; só música/ruído)**
 - 2018-05-03 · diretoria · Item 9 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · https://www.youtube.com/watch?v=MhpiTdkiuqY · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-05-03 · diretoria · Item 8 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · https://www.youtube.com/watch?v=P70hG4netts · **ainda não baixado (rodar a coleta no Mac)**
@@ -82,8 +72,6 @@ Total: **6188** · sem /diretoria: 4; 2026/workshop: 1; 2026/diretoria: 2; 2026/
 - 2018-05-03 · diretoria · Item 4 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · https://www.youtube.com/watch?v=d9NYS5Qe_mA · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-05-03 · diretoria · Item 3 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · https://www.youtube.com/watch?v=9rJgZ0UtnIQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-05-03 · diretoria · Item 2 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · https://www.youtube.com/watch?v=2yv28zgSSYY · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-03 · diretoria · Item 11 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · https://www.youtube.com/watch?v=vhjjisSolkQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-03 · diretoria · Item 10 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · https://www.youtube.com/watch?v=6MlmXukriZo · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-05-03 · diretoria · Item 1 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 (Parte 2) · https://www.youtube.com/watch?v=sDuCuAyBnXA · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-05-03 · diretoria · Item 1 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 (Parte 1) · https://www.youtube.com/watch?v=7zhHdER16DM · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-04-27 · diretoria · Observação ATA 12ªRPO Item 4 · https://www.youtube.com/watch?v=znGuOJgJkqU · **transcrição sem fala útil (1082 caracteres; só música/ruído)**
