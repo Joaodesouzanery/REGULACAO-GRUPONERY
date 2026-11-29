@@ -1,4 +1,4 @@
-# Cobertura da base (atualizado em 2026-11-28)
+# Cobertura da base (atualizado em 2026-11-29)
 
 Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de diretoria com votos estruturados ou evento com resumo/falas estruturados.
 
@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 294 | 68 |
+| 2018 | diretoria | 407 | 306 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -271,5 +271,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-04-24 · Item 11 - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `zAHUxkfiUg0`
 - 2018-04-24 · Item 10  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `mMzicV3m7rc`
 - 2018-04-24 · Item 1 - 3ª Reunião Pública Extraordinária ANEEL 24/04/2018 · `7y_Pxw-ACmA`
+- 2018-04-24 · Item 1 - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `VsM_8PVYc10`
+- 2018-04-20 · Item 1 - 2ª Reunião Pública Extraordinária · `Yd-lWCcU0xk`
+- 2018-04-17 · Item 9 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `bDcc2xymTWU`
+- 2018-04-17 · Item 8 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `uHrZTxDDTa4`
+- 2018-04-17 · Item 7 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `kcGVM5An-Ok`
+- 2018-04-17 · Item 6 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `QRCEX4y5KfM`
+- 2018-04-17 · Item 5 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `vuMxvOvtM30`
+- 2018-04-17 · Item 14 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `ZJk_4bh1xMc`
+- 2018-04-17 · Item 12 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `27ZH3cUJsn4`
+- 2018-04-17 · Item 11 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 (Relatório) · `4F326J4m5hk`
+- 2018-04-17 · Item 11 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 (Chamada) · `Hn7xbo1R598`
+- 2018-04-17 · Item 10 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `Yd6MKpPCZvE`
 
 Vídeos sem legenda registrados: 50 (ver `data/sem_legenda.jsonl`).
