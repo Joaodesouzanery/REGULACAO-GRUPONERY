@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 198 | 68 |
+| 2018 | diretoria | 407 | 210 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -170,10 +170,22 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-07-03 · Item 11 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `sYuhudvf0XE`
 - 2018-07-03 · Item 10 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `yiyStRLbLCs`
 - 2018-07-03 · Item 1 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `Gh8O4VVxfaA`
+- 2018-06-26 · Item 9 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `jgUgIJItp_Q`
+- 2018-06-26 · Item 7 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `WuMZNxrMOnc`
+- 2018-06-26 · Item 6 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `8EMlI_ImAe4`
+- 2018-06-26 · Item 5 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `NcLaGSRWZUE`
+- 2018-06-26 · Item 4 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `yhcI1QTkAIM`
+- 2018-06-26 · Item 3 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `nKyq86tsk5k`
 - 2018-06-26 · Item 18 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `T4Wn1yIFfb8`
 - 2018-06-26 · Item 16 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `X2USISUB9Gc`
 - 2018-06-26 · Item 14 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `EPuziAD4_nA`
 - 2018-06-26 · Item 13 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `6gU-J-Erz0M`
+- 2018-06-26 · Item 12 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `aW7YNGEOs4U`
+- 2018-06-26 · Item 11 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `ZueQylZgnQk`
+- 2018-06-26 · Item 10 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `ZOnG9E6HmPM`
 - 2018-06-26 · Item 1 - 5ª Reunião Pública Extraordinária ANEEL 26/06/2018 · `c0rW1jVYqiY`
+- 2018-06-26 · Item 1 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `IOuwGclc81U`
+- 2018-06-19 · Item 9 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 · `SUqS5aqmoik`
+- 2018-06-19 · Item 11 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 - Parte I · `apz4dmHBepM`
 
 Vídeos sem legenda registrados: 49 (ver `data/sem_legenda.jsonl`).
