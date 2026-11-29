@@ -1,0 +1,315 @@
+{
+ "meta": {
+  "video_id": "6OyujZxxS-4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "25",
+  "data": "2019-07-16",
+  "formato": "presencial (Parte 2 da 25ª Reunião Pública Ordinária)",
+  "presidente_da_sessao": "André Pepitone (Diretor-Geral)",
+  "diretores_presentes": [
+   "Sandoval Feitosa",
+   "Elisa Bastos",
+   "Efrain Cruz",
+   "Rodrigo Limp",
+   "André Pepitone"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Parte 2 (tarde); a Parte 1 é outro vídeo.",
+   "Ordem em que os itens foram julgados: 6, 1 (retirado), 7, 8, 9, 3 (itens 8 e 9 invertidos a pedido de diretor).",
+   "O item 3 foi chamado antes (ts ~0:42:24) e postergado por falta do voto no sistema; julgado ao final (ts ~1:09:25)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "6",
+   "ts": "0:06:50",
+   "processo": "48500.0021.08/2019-41",
+   "interessado": "Departamento Municipal de Energia de Ijuí (DEMEI)",
+   "assunto": "Reajuste tarifário anual 2019 do DEMEI, vigência a partir de 22/07/2019; efeito médio -9,18% (AT -9,12%; BT -9,19%)",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "distribuidora: DEMEI (Ijuí/RS)",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "Elisa Bastos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Homologa o RTA 2019 do DEMEI com efeito médio de -9,18%, fixa TUSD/TE, receita de DIT de uso exclusivo e repasse mensal de CDE. Queda explicada principalmente pela troca de supridor (deixou de ser suprida pela RGE em 1/7/2019 e passou a contratar de comercializadora), reduzindo o custo de energia. Apresentação técnica de Fernando (SGT).",
+   "votos": [
+    {
+     "diretor": "Elisa Bastos",
+     "voto": "relator, aprova (relatora)",
+     "ts": "0:09:11",
+     "confianca": "alta",
+     "justificativa": "Queda do custo de aquisição de energia (mix de R$229 para R$162/MWh) pelo fim do suprimento da RGE; esforço do DEMEI em buscar o menor custo."
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha a relatora (pela proclamação)",
+     "ts": "0:19:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Efrain Cruz",
+     "voto": "acompanha a relatora (pela proclamação)",
+     "ts": "0:19:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha a relatora (pela proclamação)",
+     "ts": "0:19:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha a relatora e proclama unanimidade",
+     "ts": "0:19:54",
+     "confianca": "alta",
+     "justificativa": "Louvou a iniciativa das concessionárias de menor mercado que buscam compra de energia mais barata; apontou distorção em concessionárias ainda supridas."
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "0:21:04",
+   "processo": "48500.017.56/2019-80",
+   "interessado": "ANEEL (SRG)",
+   "assunto": "Proposta de abertura de audiência pública para aprimoramento da minuta do edital do Leilão de geração 4/2019 (Leilão A-6 de 2019)",
+   "tema": [
+    "leilões (geração, transmissão, reserva de capacidade)",
+    "regulação normativa (consulta/audiência pública)"
+   ],
+   "relator": "Elisa Bastos",
+   "resultado": "retirado de pauta pela relatora",
+   "resumo_voto": "A relatora retirou o processo para endereçar aspectos do edital; compromete-se a trazê-lo na próxima reunião pública.",
+   "votos": [
+    {
+     "diretor": "Elisa Bastos",
+     "voto": "retira de pauta",
+     "ts": "0:21:04",
+     "confianca": "alta",
+     "justificativa": "Existem aspectos do edital que precisam ser melhor endereçados."
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:21:46",
+   "processo": "48500.0021.52/2019-51",
+   "interessado": "CCEE e Amazonas Energia S.A.",
+   "assunto": "Homologação de termo de compromisso entre CCEE e Amazonas Energia para repasse de recursos da RGR (MP 855/2018); votação retomada após empate de posições na 22ª RPO (25/06/2019)",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "CDE e encargos setoriais",
+    "institucional/TCU",
+    "distribuidora: Amazonas Energia (privatização)"
+   ],
+   "relator": "Sandoval Feitosa",
+   "resultado": "aprovado por maioria (3x2), vencidos Efrain Cruz e André Pepitone",
+   "resumo_voto": "Relator vota pela homologação por legalidade (ato vinculado; MP 855/2018 perdeu eficácia sem decreto legislativo, relações constituídas mantêm-se; pagamentos desde 11/04/2019; fiscalização pela SFF). Efrain diverge: não cabe regular matéria sem lei, impacto de mais de R$2 bi aos consumidores. Manifestações de Abrace e IDEC citadas.",
+   "votos": [
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "relator, aprova homologação",
+     "ts": "0:23:25",
+     "confianca": "alta",
+     "justificativa": "Homologação é ato vinculado de controle de legalidade; MP 855 foi aplicada durante sua vigência e a ausência de decreto legislativo preserva as relações jurídicas; análise estritamente de legalidade, não de viabilidade do leilão."
+    },
+    {
+     "diretor": "Efrain Cruz",
+     "voto": "diverge (voto divergente; mantém divergência)",
+     "ts": "0:30:30",
+     "confianca": "alta",
+     "justificativa": "Regular matéria fora da vigência da MP, sem decreto legislativo, imputaria mais de R$2 bilhões aos consumidores; agência de estado deve dar previsibilidade regulatória; homologar constituiria direito sem base legal."
+    },
+    {
+     "diretor": "Elisa Bastos",
+     "voto": "acompanha o relator",
+     "ts": "0:41:35",
+     "confianca": "alta",
+     "justificativa": "Não vê vício de legalidade; a garantia de recebimento da RGR foi considerada na formação do lance da privatização da Amazonas e a ANEEL não pode ser gargalo."
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator (ratifica voto anterior)",
+     "ts": "0:41:42",
+     "confianca": "alta",
+     "justificativa": "Ratificou o voto da sessão anterior acompanhando o relator."
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "diverge (acompanha o voto divergente de Efrain) e proclama por maioria",
+     "ts": "0:41:49",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:43:21",
+   "processo": "48500.0030.95/2016-84",
+   "interessado": "CCEE; ONS",
+   "assunto": "Resultado da AP 2/2019: regras de comercialização para operacionalizar a REN 822/2018 (despacho complementar para manutenção de reserva de potência operativa); rateio do encargo de serviço do sistema (ESS) proporcional ao consumo dos usuários do SIN e recontabilização desde out/2018",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "Efrain Cruz",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Emite resolução normativa ajustando regras de comercialização: rateio do ESS do despacho complementar proporcional ao consumo do SIN (mantém o critério do encargo de segurança energética desde 2016) e CCEE recontabiliza desde out/2018. Apresentação técnica de Rafael (SRG). Sem sustentação oral externa. Sandoval perguntou sobre a data de out/2018.",
+   "votos": [
+    {
+     "diretor": "Efrain Cruz",
+     "voto": "relator, aprova",
+     "ts": "0:53:15",
+     "confianca": "alta",
+     "justificativa": "Não há critério objetivo para identificar submercados beneficiados; todos os usuários do SIN se beneficiam indiretamente; mantém rateio existente desde 2016."
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:54:46",
+     "confianca": "baixa",
+     "justificativa": "Perguntou sobre a razão de outubro de 2018 (vigência da operacionalização prevista na REN 822)."
+    },
+    {
+     "diretor": "Elisa Bastos",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:54:46",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:54:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator e proclama por unanimidade",
+     "ts": "0:54:50",
+     "confianca": "alta",
+     "justificativa": "Registrou que a CCEE recontabilizará junto o despacho 1635 (GEFON)."
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:56:24",
+   "processo": "48500.001795/2019-87",
+   "interessado": "ONS; Boa Vista (Roraima Energia, Eletronorte)",
+   "assunto": "Abertura de audiência pública (intercâmbio documental, 18/07 a 16/08/2019) sobre a minuta do manual de operação do sistema Roraima pelo ONS (Portaria MME 131/2019)",
+   "tema": [
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)",
+    "sistemas isolados / ONS",
+    "leilões (geração, transmissão, reserva de capacidade)"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Abre audiência pública para o manual de operação do sistema Roraima, com ONS assumindo previsão de carga, programação, despacho centralizado e avaliação da operação. Apresentação do superintendente Cristiano (SRG). Comentário de um diretor sobre o leilão de sistemas isolados ter sinalizado a operação pelo ONS.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, aprova abertura de AP",
+     "ts": "1:08:40",
+     "confianca": "alta",
+     "justificativa": "Buscar similaridade com a atuação do ONS no SIN; incluir subestações de 69 kV na rede de operação."
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "1:08:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Efrain Cruz",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "1:08:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Elisa Bastos",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "1:08:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator e proclama por unanimidade",
+     "ts": "1:08:49",
+     "confianca": "alta",
+     "justificativa": "A operação pelo ONS já havia sido sinalizada no leilão e o edital a previu."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:09:25",
+   "processo": "48500.0021.06/2019-51",
+   "interessado": "Centrais Elétricas de Carazinho (Eletrocar)",
+   "assunto": "Reajuste tarifário anual 2019 da Eletrocar, a partir de 22/07/2019; efeito médio -5,33% (AT -3,69%; BT -6,01%)",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "distribuidora: Eletrocar (Carazinho/RS)",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Homologa o RTA 2019 da Eletrocar (-5,33%); queda por redução do suprimento junto à RGE e compra de energia mais barata (mix de R$233 para R$176/MWh). Apresentação de Fernando (SGT). Item adiado na sequência por falta do voto no sistema e retomado como último da pauta.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, aprova",
+     "ts": "1:15:00",
+     "confianca": "alta",
+     "justificativa": "Efeito negativo explicado pela redução do custo de aquisição de energia."
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "1:22:59",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Efrain Cruz",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "1:22:59",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Elisa Bastos",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "1:22:59",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator e proclama por unanimidade",
+     "ts": "1:23:06",
+     "confianca": "alta",
+     "justificativa": "Sinalizou que a agência pode reunir-se com concessionárias ainda supridas para buscar redução tarifária (agenda de desoneração tarifária)."
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "1",
+   "processo": "48500.017.56/2019-80",
+   "motivo": "retirado pela relatora Elisa Bastos para ajustes no edital do Leilão A-6/2019"
+  }
+ ],
+ "limites_da_analise": [
+  "Presença inferida pelos nomes citados na sessão (cinco diretores: Sandoval, Elisa, Efrain, Limp, André); sem chamada nominal na Parte 2.",
+  "Votos de seguidores nos itens 6, 8, 9 e 3 atribuídos pela proclamação, sem identificar quem falou cada 'acompanho' (confiança baixa); ts aproximados.",
+  "Legenda erra nomes: Efraim/Efrain Cruz, Limpe/Limp, DME/DEMEI, 'Olímpio/Lírio' = Limp, ANEL = ANEEL.",
+  "No item 7, os 'dois votos de destaque' referem-se à sessão de 25/06/2019 (Elisa e André ausentes); aqui Elisa vota com o relator, Limp ratifica, Efrain mantém divergência e André diverge; resultado por maioria 3x2 pela proclamação.",
+  "Numeração dos itens segue a pauta falada (6,1,7,8,9,3); o 'Muxfeld/Hidropan' citados na discussão final são outros processos julgados na Parte 1, não analisados aqui.",
+  "Ts de item convertidos do vídeo; números e valores falados podem estar errados na legenda."
+ ]
+}

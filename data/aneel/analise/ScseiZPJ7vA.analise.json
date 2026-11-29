@@ -1,0 +1,80 @@
+{
+ "meta": {
+  "video_id": "ScseiZPJ7vA",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "4ª Reunião Pública Extraordinária 2018",
+  "data": "2018-05-30",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Sandoval Feitosa",
+   "Rodrigo Limp"
+  ],
+  "ausentes": [
+   "Tiago Correia (férias)"
+  ],
+  "observacoes": [
+   "Primeira reunião de Sandoval Feitosa e Rodrigo Limp como diretores (posse no dia).",
+   "Pauta de 3 itens; o vídeo (Item 1) cobre apenas o item 11 da pauta, UHE Porto Primavera."
+  ]
+ },
+ "itens": [
+  {
+   "id": "11",
+   "ts": "0:07:23",
+   "processo": "48500.005312/2018-41 (número incerto na legenda)",
+   "interessado": "CESP (Companhia Energética de São Paulo); Governo do Estado de São Paulo; sindicatos (Sindicato dos Engenheiros do Estado de SP, Sinergia CUT/Sindicato dos Eletricitários de Campinas)",
+   "assunto": "Resultado da Audiência Pública 18/2018: aprovação da minuta do contrato de concessão da UHE Porto Primavera (Eng. Sérgio Motta), nos termos do Decreto 9.271/2018, para integrar eventual edital de privatização da CESP",
+   "tema": [
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)",
+    "leilões (geração, transmissão, reserva de capacidade)",
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "minuta do contrato de concessão aprovada (proclamação do Diretor-Geral; unanimidade não dita expressamente)",
+   "resumo_voto": "Relator aprova a minuta com ajustes (redação sobre instalações de transmissão de interesse restrito e cadastro socioeconômico); contribuições: 15 recebidas, 7% aceitas, 13% parcialmente, 40% não aceitas, 40% fora do escopo. Rejeita pedido de sessão presencial em Rosana (opção discricionária pelo intercâmbio documental). Sustentação oral de representante do Sindicato dos Eletricitários de Campinas/Sinergia CUT pedindo audiência presencial em Rosana; Procuradoria considera a minuta apta quanto à legalidade.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:08:30",
+     "justificativa": "Aprova a minuta; audiência pública é discricionária quanto à sessão presencial; escopo restrito ao contrato; estudo de ótimo local obrigatório; ajustes de redação acolhidos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "0:49:00",
+     "justificativa": "Enfatiza que o objeto da audiência é restrito ao modelo do contrato; privatização, bonificação de outorga e prorrogação são decisões do acionista e do governo federal; acompanha o relator (atribuição da fala pela ordem, incerta).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator",
+     "ts": "0:49:20",
+     "justificativa": "Acompanha o relator (fala sem nome na legenda; atribuído pela ordem de votação).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:50:00",
+     "justificativa": "Diretor-Geral proclama a aprovação da minuta nos termos lidos pelo relator, com complementação.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Vídeo cobre só um item; os outros dois da pauta não aparecem.",
+  "Legenda não identifica quem disse «acompanho o relator»; atribuição a Sandoval Feitosa e Rodrigo Limp pela ordem, confiança baixa.",
+  "Unanimidade não declarada expressamente; ts dos votos aproximados.",
+  "Número do processo incerto na legenda."
+ ]
+}

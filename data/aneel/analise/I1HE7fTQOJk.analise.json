@@ -1,0 +1,34 @@
+{
+  "meta": {"video_id": "I1HE7fTQOJk", "fonte": "legenda automática do YouTube; falantes inferidos; vídeo é só o Item 2 da reunião; transcrição com um único marcador de tempo [0:00:00]", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "4ª Reunião Pública Extraordinária 2018",
+    "data": "2018-05-30",
+    "formato": "presencial",
+    "presidente_da_sessao": "não identificado",
+    "diretores_presentes": ["André Pepitone"],
+    "ausentes": [],
+    "observacoes": ["Vídeo contém apenas o Item 2. Além do relator, a legenda registra dois outros diretores votando com o relator, sem nome audível; sustentação oral por Fabiano Mapa (representante da recorrente), no lugar do diretor da empresa, doente."]
+  },
+  "itens": [
+    {
+      "id": "2", "ts": "0:00:00",
+      "processo": "27101.000463/1989",
+      "interessado": "Energias Complementares do Brasil Geração de Energia Elétrica S.A. (recorrente); Bom Retiro Energia (beneficiária da outorga)",
+      "assunto": "Recurso administrativo contra os Despachos SCG 3865, 3866 e 3946/2017 (adequabilidade dos estudos de inventário e uso do potencial hidráulico, alteração da potência da outorga e homologação de garantia física) da UHE Bom Retiro, rio Taquari (RS)",
+      "tema": ["recursos administrativos", "outorgas de geração (hidrelétrica)", "judicialização"],
+      "relator": "André Pepitone",
+      "resultado": "recurso conhecido e, no mérito, desprovido (votos acompanham o relator)",
+      "resumo_voto": "Recurso tempestivo e recorrente reconhecida como interessada indireta; no mérito, a outorga à Bom Retiro decorre de decisão judicial e mantém as exigências regulatórias (projeto básico, garantias, licença ambiental, DRDH); a mera possibilidade de reversão judicial não justifica suspensão; mantidos os despachos. Procuradoria Federal (Parecer 225/2018) opinou por conhecer e negar provimento. Sustentação oral de Fabiano Mapa pedindo suspensão dos efeitos até o trânsito em julgado e julgamento conjunto com outro recurso sobre a resolução autorizativa.",
+      "votos": [
+        {"diretor": "André Pepitone", "voto": "relator, conhece e nega provimento", "ts": "0:00:00", "justificativa": "outorga emitida em cumprimento a decisão judicial com condicionantes mantidas; recorrente não demonstrou descumprimento; possível reversão judicial levaria a nova outorga ou anulação, sem justificar efeito suspensivo", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Transcrição com um único marcador de tempo; ts dos votos são aproximados.",
+    "A legenda registra apenas «vota com o relator» e «também vota com o relator» sem nomes; os demais diretores presentes e o presidente da sessão não puderam ser identificados, por isso não há votos nominais além do relator.",
+    "O falante inferido Fernando Mosna aparece lendo o relatório do item; função na sessão não confirmada, não registrado como voto.",
+    "Legenda automática: nomes, números de despachos e de processo podem estar errados."
+  ]
+}

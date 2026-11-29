@@ -1,0 +1,62 @@
+{
+ "meta": {
+  "video_id": "UkTxDlKB1UM",
+  "fonte": "legenda automática do YouTube; falantes inferidos; recorte do item 10 da 4ª Reunião Pública Ordinária de 20/02/2018",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "4",
+  "data": "2018-02-20",
+  "formato": "presencial",
+  "presidente_da_sessao": "Tiago Correia (Diretor-Geral)",
+  "diretores_presentes": [
+   "Tiago Correia",
+   "Ricardo Tili"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Vídeo é um recorte com apenas o item 10 da pauta (destacado do bloco), com cerca de 18 minutos.",
+   "O item foi retirado de pauta pelo relator após sustentação oral e parecer da Procuradoria; sem votação."
+  ]
+ },
+ "itens": [
+  {
+   "id": "10",
+   "ts": "0:00:00",
+   "processo": "auto de infração nº 34/2014 (SFE)",
+   "interessado": "Companhia Hidro Elétrica do São Francisco (CHESF)",
+   "assunto": "Recurso administrativo da CHESF contra auto de infração 34/2014 (multa por atrasos em empreendimentos do plano de modernização de instalações de interesse sistêmico, resoluções autorizativas 1.523, 1.814, 2.040, 2.386 e 2.837), multa histórica de cerca de R$ 10,77 milhões",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração)",
+    "transmissão (reforços e melhorias)",
+    "recursos administrativos"
+   ],
+   "relator": "Ricardo Tili",
+   "resultado": "retirado de pauta pelo relator para reexame da dosimetria (gravidade e abrangência)",
+   "resumo_voto": "Após sustentação oral da CHESF (Felipe Dias de Oliveira), que pediu reduzir gravidade de 50% para 10% e abrangência de 61% para 10%, citando decisões anteriores (outra transmissora e CETEP), e manifestação da Procuradoria (manutenção do parecer, pelo conhecimento e não provimento), o relator disse que ia retirar o processo para rever a gravidade à luz de outro processo que relatou e melhorar o fundamento.",
+   "votos": [
+    {
+     "diretor": "Ricardo Tili",
+     "voto": "relator, retira de pauta",
+     "ts": "0:17:03",
+     "justificativa": "quer revisar a gravidade comparando com outro processo que relatou e a abrangência (sete empreendimentos cancelados); fundamento considerado singelo",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "10",
+   "relator": "Ricardo Tili",
+   "motivo": "reexame da dosimetria pelo relator",
+   "ts": "0:17:03"
+  }
+ ],
+ "limites_da_analise": [
+  "Recorte de um único item; demais diretores presentes na sessão não aparecem no vídeo e não votaram nele.",
+  "Sustentação oral por Felipe Dias de Oliveira (CHESF); nome e números da legenda automática podem estar errados.",
+  "Transcrição fala em 'pedir vi...' seguido de 'retirar o processo': interpretado como retirada de pauta pelo relator, não pedido de vista.",
+  "Quem fala a retirada foi atribuído ao relator Ricardo Tili (relata o processo, 'minha assessoria')."
+ ]
+}

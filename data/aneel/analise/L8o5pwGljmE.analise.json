@@ -1,0 +1,32 @@
+{
+ "meta": {"video_id": "L8o5pwGljmE", "fonte": "legenda automática do YouTube; falantes inferidos (rótulos {} pouco confiáveis); ts aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "4ª RPO 2018 (item 6, último da pauta)",
+  "data": "2018-02-20",
+  "formato": "presencial",
+  "presidente_da_sessao": "Ricardo Tili (Diretor-Geral)",
+  "diretores_presentes": ["Ricardo Tili", "Tiago Correia", "André Pepitone"],
+  "ausentes": [],
+  "observacoes": ["Vídeo contém apenas o item 6 da pauta (alteração de cronograma da CGF Assuruá, Bahia), com encerramento da reunião ao final.", "Presença dos demais diretores não aparece na transcrição do trecho; só os três nomeados são registrados."]
+ },
+ "itens": [
+  {
+   "id": "6",
+   "ts": "0:00:01",
+   "processo": "número não claro na legenda (48500.xxxxxx/2017-xx)",
+   "interessado": "Assuruá Geradora de Energia Solar (Assolar); distribuidora Coelba (citada)",
+   "assunto": "Alteração do cronograma de implantação da central geradora fotovoltaica Assuruá (Itaguaçu da Bahia/BA), comercializada no LER 2015, e pedido de isenção de obrigações e penalidades contratuais por restrição de 17 MW imposta pela Coelba",
+   "tema": ["outorgas de geração (solar)", "leilões (energia de reserva)", "fiscalização e sanções (excludente de responsabilidade)", "transmissão (restrição de conexão, Coelba)"],
+   "relator": "Tiago Correia",
+   "resultado": "Pedido de vista (André Pepitone); item não concluído. Vista pede nova manifestação da fiscalização da geração e da Procuradoria sobre nexo de causalidade.",
+   "resumo_voto": "Relator votou por deferir parcialmente: reconhecer excludente de responsabilidade por 5 meses (atraso de licença ambiental/IPHAN e parecer de acesso) e deslocar o cronograma, mas indeferir isenção de obrigações e penalidades pela restrição de 17 MW imposta pela Coelba, conforme Portaria MME 69. Sem sustentação oral registrada.",
+   "votos": [
+    {"diretor": "Tiago Correia", "voto": "relator, deferimento parcial", "ts": "0:10:48", "justificativa": "Há nexo de causalidade para 5 dos 11 meses de atraso; cronograma alterado em 5 meses; indefere isenção das obrigações pela restrição de 17 MW da Coelba.", "confianca": "media"},
+    {"diretor": "André Pepitone", "voto": "pede vista", "ts": "0:13:32", "justificativa": "Acha que o voto ganharia robustez com manifestação da Procuradoria e da fiscalização sobre o nexo de causalidade, dada a magnitude dos efeitos e o paralelo com hidrelétricas e térmicas.", "confianca": "media"},
+    {"diretor": "Ricardo Tili", "voto": "não votou (vista)", "ts": "0:13:57", "justificativa": "Concede a vista a André Pepitone e encerra a reunião.", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": ["Atribuição do pedido de vista a André Pepitone baseada na frase final «processo pelo diretor andré» e na fala de 0:12:25 a 0:13:32; falante do pedido não rotulado de forma explícita.", "Número do processo e valores ilegíveis na legenda automática.", "Nome do relator ouvido como «thiago de barros»; adotado Tiago Correia (lista da agência).", "Presença de outros diretores (ex.: Rodrigo Limp, Romeu Rufino) não verificável neste trecho; votos = presentes nomeados."]
+}
