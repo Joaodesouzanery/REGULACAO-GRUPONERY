@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 138 | 68 |
+| 2018 | diretoria | 407 | 150 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -115,5 +115,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-08-13 · Item 12 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `HfbGRZK9BZc`
 - 2018-08-13 · Item 11 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `hPoGuWtwPRY`
 - 2018-08-13 · Item 1 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `xwTq8Bs3TJg`
+- 2018-08-07 · Item 8 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `SgDENqnh0Y0`
+- 2018-08-07 · Item 6 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `WzVr0qvokzY`
+- 2018-08-07 · Item 5 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `-LClTeTMGrg`
+- 2018-08-07 · Item 4 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `N4kbnYVrAVw`
+- 2018-08-07 · Item 32 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `SsqP_wUr2Do`
+- 2018-08-07 · Item 31 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `hnDPFFEBE-o`
+- 2018-08-07 · Item 3 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `esgIswgjHcY`
+- 2018-08-07 · Item 2  - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `kw4eWMvdPP8`
+- 2018-08-07 · Item 17 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `yXj1FdbO1HQ`
+- 2018-08-07 · Item 15 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `_Ts8836p-Jg`
+- 2018-08-07 · Item 12 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `M7Mrub4rwUM`
+- 2018-08-07 · Item 11 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `B0mkHWNSzrc`
 
 Vídeos sem legenda registrados: 49 (ver `data/sem_legenda.jsonl`).
