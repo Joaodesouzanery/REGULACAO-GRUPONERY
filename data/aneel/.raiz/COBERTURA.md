@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 318 | 68 |
+| 2018 | diretoria | 407 | 330 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -295,5 +295,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-04-03 · Item 2 - 10ª Reunião Pública Ordinária ANEEL 03/04/2018 · `xrJriyjzxGc`
 - 2018-04-03 · Item 18 - 10ª Reunião Pública Ordinária ANEEL 03/04/2018 · `olMuQ-zuJrc`
 - 2018-04-03 · Item 1 - 10ª Reunião Pública Ordinária ANEEL 03/04/2018 · `ES9z5dhICso`
+- 2018-03-27 · Item 9 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `zFfLTSYvH34`
+- 2018-03-27 · Item 8 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `rU-TewfLN2o`
+- 2018-03-27 · Item 7 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `UrVT08s4w70`
+- 2018-03-27 · Item 5  - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `aexrF8WxnGU`
+- 2018-03-27 · Item 4 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `Jsz0rgRZNAA`
+- 2018-03-27 · Item 3 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `lEJMuV32PcI`
+- 2018-03-27 · Item 20 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `GFOv1RVLTys`
+- 2018-03-27 · Item 2 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `I7kPMRmnFr4`
+- 2018-03-27 · Item 13 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `MhdWwQbg2PA`
+- 2018-03-27 · Item 12 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `6ZcpNmJSkS8`
+- 2018-03-27 · Item 11 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `V5qPljBVCKE`
+- 2018-03-27 · Item 10 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `BSXur_OalII`
 
 Vídeos sem legenda registrados: 50 (ver `data/sem_legenda.jsonl`).
