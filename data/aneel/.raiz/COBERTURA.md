@@ -30,7 +30,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 78 | 74 | 73 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 186 | 68 |
+| 2018 | diretoria | 407 | 198 | 68 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -161,7 +161,19 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-07-10 · Item 2 - 24ª Reunião Pública Ordinária ANEEL 10/07/2018 · `FWtAXsFoSBM`
 - 2018-07-10 · Item 1 - 24ª Reunião Pública Ordinária ANEEL 10/07/2018 · `fviY2rZzEws`
 - 2018-07-03 · Item 9 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `cgbmoNc7XY4`
+- 2018-07-03 · Item 7 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `hrBJn9Tpcwg`
+- 2018-07-03 · Item 6 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `GKN5UdZHcko`
+- 2018-07-03 · Item 5  - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `CsgFpjCM_j0`
+- 2018-07-03 · Item 4 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `bvJxQldLs9s`
+- 2018-07-03 · Item 3 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `hz1Xj2vs2-Y`
+- 2018-07-03 · Item 2 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `Gupsv4zeKz8`
 - 2018-07-03 · Item 11 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `sYuhudvf0XE`
 - 2018-07-03 · Item 10 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `yiyStRLbLCs`
+- 2018-07-03 · Item 1 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `Gh8O4VVxfaA`
+- 2018-06-26 · Item 18 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `T4Wn1yIFfb8`
+- 2018-06-26 · Item 16 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `X2USISUB9Gc`
+- 2018-06-26 · Item 14 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `EPuziAD4_nA`
+- 2018-06-26 · Item 13 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `6gU-J-Erz0M`
+- 2018-06-26 · Item 1 - 5ª Reunião Pública Extraordinária ANEEL 26/06/2018 · `c0rW1jVYqiY`
 
 Vídeos sem legenda registrados: 49 (ver `data/sem_legenda.jsonl`).
