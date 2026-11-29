@@ -22,10 +22,23 @@ _limpa = lambda t: re.sub(r";?\s*[^;]*\b(sustenta[cç][aã]o|advogad|representan
 _limpa0 = _limpa
 _limpa = lambda t: re.sub(r"\b(de|do|da)\s+[A-ZÁÉÍÓÚ][a-záéíóúç]+\s+\((S[A-Z]{2,4})\)", r"da área técnica (\2)", _limpa0(t))
 c = previsao.conn(AG); KIT = d.kit(d.SETOR_AG.get(AG, "energia"))
+_seg = lambda s: sum(int(float(x)) * 60 ** k for k, x in enumerate(reversed(str(s).split(":")))) if s not in (None, "") and re.match(r"^[\d:.]+$", str(s)) else None
+def _janela(i):  # texto falado durante o item: do minuto do item até o próximo item da mesma reunião
+    a = _seg(i["ts"])
+    if a is None: return ""
+    prox = [b for b in (_seg(r[0]) for r in c.execute("select ts from itens where reuniao_id=?", (i["reuniao_id"],))) if b is not None and b > a]
+    return " ".join(r[0] for r in c.execute("select texto from trechos where video_id=? and t>=? and t<?", (i["video_id"], a, min(prox) if prox else a + 3600)))
+CITA = {}
+NOME_CITADA = arg("--nome")
+def citada_no_debate(i, RXE):
+    """Entidade citada na fala (relator, área técnica, sustentação) mesmo sem constar como interessada; mínimo 2 menções."""
+    k = (i["id"], RXE.pattern)
+    if k not in CITA: CITA[k] = len(RXE.findall(_janela(i))) >= 2
+    return CITA[k]
 def filtrar(RXE, RXT, DESDE):
     IT = [i for i in c.execute("select i.*, r.data, r.numero, r.video_id from itens i join reunioes r on r.id=i.reuniao_id where r.data>=? order by r.data, i.id", (DESDE,))
-          if RXE.search(i["interessado"] or i["assunto"] or "") and not re.search(r"\bdiversos\b|circuito deliberativo|^\s*bloco", f"{i['interessado']} {i['assunto']}", re.I) and RXT.search(re.sub(r"Relat[oó]rio de An[aá]lise de Perturba[cç][aã]o\s*(\(RAP\))?|\(RAP\)", "", " ".join(x or "" for x in (i["assunto"], i["resumo"])), flags=re.I))
-          and not (EXC and EXC.search(f"{i['assunto']} {i['interessado']}"))]
+          if not re.search(r"\bdiversos\b|circuito deliberativo|^\s*bloco", f"{i['interessado']} {i['assunto']}", re.I) and RXT.search(re.sub(r"Relat[oó]rio de An[aá]lise de Perturba[cç][aã]o\s*(\(RAP\))?|\(RAP\)", "", " ".join(x or "" for x in (i["assunto"], i["resumo"])), flags=re.I))
+          and not (EXC and EXC.search(f"{i['assunto']} {i['interessado']}")) and (RXE.search(i["interessado"] or i["assunto"] or "") or citada_no_debate(i, RXE))]
     nv = lambda i: len(list(c.execute("select 1 from votos where item_id=?", (i["id"],))))
     out = []
     for i in IT:  # mesma reunião gravada duas vezes (partes, duplicatas, data trocada em 1 dia): fica o item com mais votos
@@ -33,6 +46,10 @@ def filtrar(RXE, RXT, DESDE):
         dup = next((j for j in out if abs((datetime.date.fromisoformat(j["data"][:10]) - di).days) <= 2 and (str(j["item"]).split()[-1] == it_n or (ki and prazos.chave(j["processo"]) == ki))), None)
         if not dup: out.append(i)
         elif nv(i) > nv(dup): out[out.index(dup)] = i
+    out = [dict(i) for i in out]
+    for i in out:
+        if not RXE.search(i["interessado"] or i["assunto"] or ""):
+            i["interessado"] = (i["interessado"] or "") + " · " + (NOME_CITADA or "empresa") + " citada na discussão do item"
     return sorted(out, key=lambda i: (i["data"], i["id"]))
 IT = filtrar(RXE, RXT, DESDE)
 X_RXE = re.compile(arg("--extra-entidade")) if arg("--extra-entidade") else None
@@ -160,11 +177,12 @@ datas_an = {r[0][:10] for r in c.execute("select data from reunioes")}
 semtx = sorted(((x.get("data") or "9999-" + x.get("titulo", "")[:2], x.get("titulo", "") + (" (outra parte/versão da mesma reunião está analisada)" if (x.get("data") or "")[:10] in datas_an else "")) for i, x in V.items() if not os.path.exists(f"{D}/transcricoes/{i}.json") and (x.get("data") or "")[:10] not in datas_an), reverse=True)
 sem_an = [i for i in V if os.path.exists(f"{D}/transcricoes/{i}.json") and not os.path.exists(f"{D}/analise/{i}.analise.json")]
 ult_txt = c.execute("select max(data) from reunioes").fetchone()[0]
-cob = (f"<p><b>Última reunião analisada: {fmtd(ult_txt)}.</b> Reuniões mais novas que ainda não têm texto aparecem no topo da lista abaixo. Desde {DESDE[:4]}: <b>{len(V)}</b> vídeos de reunião de diretoria no canal; <b>{len(V) - len(semtx)}</b> com texto; <b>{len(V) - len(semtx) - len(sem_an)}</b> analisados. "
-       f"Sem texto (legenda indisponível): {len(semtx)} vídeos" + (" (os 9 primeiros abaixo)" if len(semtx) > 9 else ", listados abaixo") + "; não entram nas contagens. Itens sigilosos e votos escritos completos (SEI) não estão nos vídeos.</p>"
-       + d.tabela(["Data", "Reunião sem texto (mais recentes primeiro)"], [[fmtd(a) if not str(a).startswith("9999") else "sem data no canal (recente)", E(corte(t, 90))] for a, t in semtx[:9]]))
+cob = (f"<p><b>Atualizado até a reunião de {fmtd(ult_txt)}.</b> Desde {DESDE[:4]}, {len(V) - len(semtx)} reuniões de diretoria com registro em texto foram lidas item a item. "
+       f"A empresa é localizada tanto como interessada quanto quando é citada na discussão do item (relator, área técnica ou sustentação). "
+       + (f"As sessões abaixo estão em processamento e entram na próxima edição.</p>" if semtx else "</p>")
+       + (d.tabela(["Data", "Em processamento (mais recentes primeiro)"], [[fmtd(a) if not str(a).startswith("9999") else "2026 (recente)", E(corte(t, 90))] for a, t in semtx[:9]]) if semtx else ""))
 cob += "<h3>Glossário</h3><p><b>RAP</b>: Receita Anual Permitida da transmissora. <b>PVI</b>: parcela variável por indisponibilidade (desconto na receita quando a instalação fica indisponível). <b>CUST</b>: contrato de uso do sistema de transmissão; <b>MUST</b>: montante de uso contratado; <b>EUST/ADCUST</b>: encargo e adicional de uso do sistema de transmissão. <b>RBSE</b>: rede básica do sistema existente (indenização das transmissoras). <b>REH</b>: resolução homologatória. <b>PRORET</b>: procedimentos de regulação tarifária. <b>CP</b>: consulta pública. <b>RPO</b>: reunião pública ordinária. <b>Procedimentos de Rede</b>: regras do ONS aprovadas pela ANEEL.</p>"
-S.append(d.tecnica("05 · Cobertura", "O que este dossiê não cobre", cob, AG, "Os rótulos de voto dependem da legenda automática. Qualidade da base (conferência cega por amostra): voto por diretor 85% (2018–2023) e 87% (2024–2026) na ANEEL; mede consistência, não verdade absoluta. Legenda automática pode errar nomes e números."))
+S.append(d.tecnica("05 · Base e atualização", "Fontes e atualização desta edição", cob, AG, "Os rótulos de voto dependem da legenda automática. Qualidade da base (conferência cega por amostra): voto por diretor 85% (2018–2023) e 87% (2024–2026) na ANEEL; mede consistência, não verdade absoluta. Legenda automática pode errar nomes e números."))
 if IT2:
     XT = arg("--extra-titulo", "Bloco adicional")
     S.append(d.tecnica("06 · " + XT, f"Processos mais recentes (desde {fmtd(arg('--extra-desde', '2025-06-01'))}), do mais novo para o mais antigo",

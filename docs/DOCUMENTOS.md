@@ -1,0 +1,118 @@
+# Todos os documentos — o que temos e o que podemos fazer
+
+*Gerado por `python3 pipeline/inventario_documentos.py` em 29/11/2026. Toda entrega pergunta a marca antes (IRIS, Circle ou só Grupo Nery) e passa por auditar_falas + auditor-respostas + conferente-final.*
+
+## 1. Documentos que sabemos gerar
+
+| Grupo | Documento | O que traz | Script (`pipeline/`) | Skill |
+|---|---|---|---|---|
+| Cliente (pacote mensal) | **Relatório da empresa** | processos, calendário, diretoria com foto/minibio/mandato, decisões do setor, previsão com backtest | `relatorio_empresa.py / relatorio_nery.py` | relatorio-empresa |
+| Cliente (pacote mensal) | **Boletim mensal** | mês em números, decisões por tema, vistas, divergências, empresas em pauta, diretoria | `boletim_cliente.py / boletim.py` | boletim-mensal |
+| Cliente (pacote mensal) | **Raio-X dos processos** | linha do tempo, prazo esperado × ≥20 semelhantes, condicionantes | `raio_x.py` | raio-x-processos |
+| Cliente (pacote mensal) | **Agenda comparativa** | próximas pautas, precedentes, contradições | `agenda_comparativa.py` | agenda-comparativa |
+| Cliente (pacote mensal) | **Planilha do cliente** | votos, processos e prazos em Excel | `planilha_cliente.py / planilha_votos.py` | pacote-mensal |
+| Cliente (pacote mensal) | **Pacote completo (4 PDFs + planilha)** | os quatro acima com todas as checagens | `bash pacote_mensal.sh` | pacote-mensal |
+| Cliente (sob demanda) | **Monitoramento de processos — 8 blocos** | 1 a 3 processos do cliente em 8 visões | `monitor_8blocos.py` | monitoramento-8-blocos |
+| Cliente (sob demanda) | **Relatório para escritório de advocacia** | agenda, como a diretoria votou em pautas parecidas, acompanhamento | `relatorio_escritorio.py --marca` | relatorio-escritorio |
+| Cliente (sob demanda) | **Dossiê de empresa/entidade** | processos e decisões que afetam a empresa (como interessada ou citada na discussão), diretoria, votos, prazos | `dossie_entidade.py` | ordem-cronologica |
+| Cliente (sob demanda) | **Dossiê de ativo (terminal, concessão)** | todas as deliberações sobre o ativo, empresas afetadas, quadro de votos | `dossie_ativo.py` | ordem-cronologica |
+| Cliente (sob demanda) | **Dossiê de perguntas com evidência** | N perguntas → 1 página por pergunta, fala literal e link no minuto | `relatorio_v2.py` | relatorio-cliente |
+| Cliente (sob demanda) | **Quadro da diretoria + comparador** | todos os diretores lado a lado, superintendentes | `relatorio_diretoria.py` | comparar-diretores |
+| Cliente (contínuo) | **Radar de Previsibilidade (semanal)** | 4 sinais: pauta, retirada, sucessão de diretoria, prazo × esperado | `radar.py` | monitoramento-continuo |
+| Cliente (contínuo) | **Alerta pré-pauta** | item do cliente na pauta: relator, votos em casos parecidos, previsão (inferência) | `alerta_pauta.py` | alerta-pre-pauta |
+| Cliente (contínuo) | **Indicador de retirada de pauta** | retiradas por relator e por empresa | `retiradas.py` | previsibilidade-regulatoria |
+| Agência (público) | **Panorama da agência** | números, temas, quem decide, quanto tempo leva | `documentos_agencia.py / relatorio_agencia.py` | nova-agencia |
+| Agência (público) | **Diretorias hoje (12 agências)** | quem está, fim de mandato, ato no DOU, vagas, fins em 6 meses | `diretorias_hoje.py` | atualizar-mandatos |
+| Agência (público) | **Vacância de diretoria** | dias-cadeira vagos, comparativo | `vacancias.py` | vacancia-agencia |
+| Agência (público) | **Transparência comparada** | nota por critério, 12 agências | `transparencia.py` | transparencia-agencias |
+| Agência (público) | **Faltantes / completude** | vídeos no canal × com texto × analisados | `faltantes.py / completude` | completude |
+| Agência (público) | **Exportações (CSV, XLSX, banco)** | reuniões, itens, votos, falas, trechos | `organizar.py` | cuidados-pipeline |
+| Agência (público) | **Dashboard geral** | 8 abas, filtro por empresa/período/agência | `dashboard_geral.py` | — |
+| Comercial | **Apresentação institucional + one-pager** | posicionamento e produtos | `apresentacao_nery.py` | proposta-comercial |
+| Comercial | **Demo de prospecção (4 páginas)** | gancho com dado público da empresa-alvo | `demo_empresa.py` | demo-prospect |
+| Comercial | **Prévia completa gratuita** | versão cheia para converter prospect | `previa_completa.py` | proposta-comercial |
+| Comercial | **Posts/carrossel** | números agregados por setor | `—` | post-setor |
+| Comercial | **Planilha de prospects com contatos** | empresas-alvo, motivo, contato institucional | `contatos_xlsx.py` | prospeccao |
+| Contratos | **Minuta parceiro / cliente final / DPA** | cláusulas e checklist | `documentos/contratos/` | contratos |
+
+## 2. Possibilidades de documentos novos
+
+| Documento | Para quem | O que já temos | O que falta |
+|---|---|---|---|
+| **Dossiê de entidade para outras empresas (CCR, EcoRodovias, Vinci, aéreas, portos)** | concessionárias, Circle | gerador pronto (dossie_entidade.py) | só escolher a regex da empresa e a marca |
+| **Dossiê de ativo para outros terminais/rodovias/aeroportos** | arrendatários, escritórios | gerador pronto (dossie_ativo.py) | lista de ativos-alvo |
+| **Mapa de tema multiagência (ex.: reequilíbrio em ANTT × ANTAQ × ANAC)** | escritórios, associações | mapa_tema.py por agência | juntar agências num PDF |
+| **Radar de sanções e recursos de multa** | empresas multadas | votos em recursos, prazos | CSV de multas (ANTT/ANP confirmados) |
+| **Monitor de consultas públicas** | empresas reguladas, associações | voto/fala no item que aprova a norma | tabelas de contribuição por CNPJ |
+| **Calendário de obrigações regulatórias** | compliance | condicionantes com prazo | cadastro de obrigações por setor |
+| **Risco TCU e judicial por tema** | jurídico | itens decididos por tema | acórdãos TCU, DataJud |
+| **Benchmark do mesmo tema entre agências (estudo)** | governo, associações | vacância, transparência, prazos, votos | agendas regulatórias |
+| **Perfil de um diretor recém-nomeado (sabatina + primeiros votos)** | todos os clientes do setor | falas, votos, Senado/DOU | nada: gerar a cada nomeação |
+| **Relatório de sucessão de diretoria (quem sai em 6 meses e o efeito na pauta)** | Circle, concessionárias | diretorias_hoje.md, previsão de voto | nada |
+| **Boletim setorial público (marketing)** | LinkedIn | números agregados | revisão comercial |
+| **Relatórios ANP, ANA e ANAC** | energia, saneamento, aviação | vídeos coletados | análise dos lotes |
+
+Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `documentos/comercial/produtos_empresas_reguladas.md`.
+
+## 3. Inventário de arquivos no repositório
+
+### Documentos prontos (comercial, contratos, agências, produto, marketing) — `documentos/` (56 arquivos)
+
+- `documentos/`: README.md
+- `documentos/agencias/aneel/`: panorama_aneel.html, panorama_aneel.pdf
+- `documentos/agencias/anm/`: panorama_anm.html, panorama_anm.pdf
+- `documentos/agencias/antaq/`: panorama_antaq.html, panorama_antaq.pdf
+- `documentos/agencias/antt/`: panorama_antt.html, panorama_antt.pdf
+- `documentos/agencias/`: auditoria_mandatos.md, diretorias_hoje.md, faltantes.md, transparencia_agencias.md, vacancia_12_agencias.md
+- `documentos/comercial/`: apresentacao_grupo_nery.html, apresentacao_grupo_nery.pdf, casos_detalhados.md, concorrentes.md, contatos_escritorios_associacoes.csv, contatos_portos_energia_mineracao.csv, contatos_rodovias_aviacao.csv, emails.md, estrategia.md, exemplos_de_valor.md, one_pager_grupo_nery.html, one_pager_grupo_nery.pdf, pesquisa_dados_alto_impacto.md, plano_clientes_circle.md, precos.md, produto_compliance_regulatorio.md, produtos_empresas_reguladas.md, prospects.csv, prospects.xlsx, prospects_contatos.xlsx, referencia_palantir.md, valor_e_produtos.md
+- `documentos/contratos/`: checklist_contrato.md, clausulas_cliente_final.md, clausulas_parceiro.md, dpa_lgpd.md
+- `documentos/dashboard/`: index.html
+- `documentos/exemplos/`: dashboard_exemplo_santos_brasil.html
+- `documentos/marketing/`: carrossel_cs_portos.md, post_grupo_nery.md, posts_inteligencia_regulatoria.md, posts_servicos.md
+- `documentos/produto/`: README.md, catalogo_entregas.md, como_comecar.md, conhecimento.md, modelo_comercial.md, novas_agencias.md, operacao.md, publico_alvo.md, roadmap.md, situacao_dados.md
+
+### Documentação interna (roteiro, métodos, Mac, lotes, leis) — `docs/` (148 arquivos)
+
+- `docs/`: AUDITORIA.md, AUDITORIA_dados.json, AUDITORIA_respostas.md, BAIXAR_DOU_NO_MAC.md, CONTINUAR.md, DOCUMENTOS.md, HISTORICO_E_DECISOES.md, LEVAR_PARA_OUTRA_CONTA.md, MAC_COMANDOS.md, MAPA.md, OUTRAS_AGENCIAS.md, PRODUTO_CONSULTORIA.md, checagem_mensal.md, lotes.md, metodologia.md, perguntas_modelo.md, tarefa_semanal.txt
+- `docs/leis/`: README.md, dl-4657-1942-lindb.md, lei-10233-2001.md, lei-12527-2011-lai.md, lei-12813-2013.md, lei-12815-2013.md, lei-12846-2013.md, lei-13575-2017.md, lei-13709-2018-lgpd.md, lei-13848-2019.md, lei-9427-1996.md, lei-9478-1997.md, lei-9784-1999.md, lei-9986-2000.md
+- `docs/lotes/`: analise-lote-aneel.js, aneel_fila_2026-11-16.json, aneel_lote3.json, aneel_lote4.json, aneel_lote5.json, aneel_restante.json, reanalise-lote-aneel-opus.js, wf_73310614-164.json
+- `docs/marca/circle/`: logo_circle_branco.png, logo_circle_preto.png
+- `docs/marca/grupo_nery/`: logo_azul.png, logo_branco.png, logo_preto.png, simbolo_branco.png, simbolo_lilas.png
+- `docs/marca/iris/`: logo_iris_azul.png, logo_iris_branco.png
+- `docs/marca/`: logo_grupo_nery.png
+- `docs/marca/setores/`: CREDITOS.md, barragens.jpg, energia.jpg, ferrovias.jpg, foco.json, kit.json, mineracao.jpg, navegacao.jpg, onibus.jpg, portos.jpg, rodovias.jpg
+- `docs/marca/setores/kit/`: agua.svg, agua_capa.jpg, agua_divisor_1.jpg, agua_divisor_2.jpg, energia.svg, energia_capa.jpg, energia_divisor_1.jpg, energia_divisor_2.jpg, ferrovias.svg, ferrovias_capa.jpg, ferrovias_divisor_1.jpg, ferrovias_divisor_2.jpg, folha.jpg, mineracao.svg, mineracao_capa.jpg, mineracao_divisor_1.jpg, mineracao_divisor_2.jpg, petroleo_gas.svg, petroleo_gas_capa.jpg, petroleo_gas_divisor_1.jpg, petroleo_gas_divisor_2.jpg, portos.svg, portos_capa.jpg, portos_divisor_1.jpg, portos_divisor_2.jpg, rodovias.svg, rodovias_capa.jpg, rodovias_divisor_1.jpg, rodovias_divisor_2.jpg
+- `docs/marca/setores/opcoes/`: barragens_1.jpg, barragens_2.jpg, barragens_3.jpg, barragens_r2_1.jpg, barragens_r2_2.jpg, barragens_r2_3.jpg, energia_1.jpg, energia_2.jpg, ferrovias_1.jpg, ferrovias_2.jpg, ferrovias_3.jpg, folha_r2.jpg, mineracao_1.jpg, mineracao_2.jpg, mineracao_3.jpg, mineracao_r2_1.jpg, mineracao_r2_2.jpg, mineracao_r2_3.jpg, navegacao_1.jpg, navegacao_2.jpg, navegacao_3.jpg, onibus_1.jpg, onibus_2.jpg, onibus_3.jpg, onibus_r2_1.jpg, onibus_r2_2.jpg, portos_1.jpg, portos_2.jpg, portos_3.jpg, rodovias_1.jpg, rodovias_2.jpg, rodovias_3.jpg, rodovias_r2_1.jpg, rodovias_r2_2.jpg, rodovias_r2_3.jpg
+- `docs/marca/setores/recortes/`: barragens_capa.jpg, barragens_cartao.jpg, barragens_painel.jpg, energia_capa.jpg, energia_cartao.jpg, energia_painel.jpg, ferrovias_capa.jpg, ferrovias_cartao.jpg, ferrovias_painel.jpg, mineracao_capa.jpg, mineracao_cartao.jpg, mineracao_painel.jpg, navegacao_capa.jpg, navegacao_cartao.jpg, navegacao_painel.jpg, onibus_capa.jpg, onibus_cartao.jpg, onibus_painel.jpg, portos_capa.jpg, portos_cartao.jpg, portos_painel.jpg, rodovias_capa.jpg, rodovias_cartao.jpg, rodovias_painel.jpg
+
+### Árvore organizada por agência (exportações, diretores, temas) — `agencias/` (102 arquivos)
+
+- `agencias/`: README.md, VACANCIA_AGENCIAS.md
+- `agencias/aneel/`: COBERTURA.md, README.md, inventario.jsonl, mandatos.json, sem_transcricao.md
+- `agencias/aneel/exportacoes/`: falas_audiencias.csv, itens.csv, reunioes.csv, votos.csv, votos_diretores.xlsx
+- `agencias/aneel/mandatos/`: README.md, vacancias.csv
+- `agencias/aneel/qualidade/`: conferencia_aneel_2018_2023.csv, conferencia_aneel_2018_2023.md, conferencia_aneel_2024_2026.csv, conferencia_aneel_2024_2026.md
+- `agencias/anm/`: COBERTURA.md, README.md, inventario.jsonl, mandatos.json, sem_transcricao.md
+- `agencias/anm/apresentacao/`: perguntas.md, relatorio.html, relatorio.pdf
+- `agencias/anm/apresentacao/respostas/`: 01.md, 02.md, 03.md, 04.md, 05.md, 06.md, 07.md, 08.md, 09.md, 10.md, 11.md, 12.md, 13.md
+- `agencias/anm/boletins/`: boletim_anm_2026-10.html, boletim_anm_2026-10.pdf
+- `agencias/anm/diretoria/`: diretoria_anm.html, diretoria_anm.pdf
+- `agencias/anm/exportacoes/`: falas_audiencias.csv, itens.csv, reunioes.csv, votos.csv, votos_diretores.xlsx
+- `agencias/anm/mandatos/`: README.md, vacancias.csv
+- `agencias/anm/qualidade/`: README.md, conferencia_anm_2019_2026.csv, conferencia_anm_2019_2026.md, conferencia_eventos_trechos.csv, cruzamento_atas.csv, cruzamento_atas.md
+- `agencias/antaq/`: COBERTURA.md, README.md, inventario.jsonl, mandatos.json, sem_transcricao.md
+- `agencias/antaq/boletins/`: boletim_antaq_2026-10.html, boletim_antaq_2026-10.pdf
+- `agencias/antaq/diretoria/`: diretoria_antaq.html, diretoria_antaq.pdf
+- `agencias/antaq/exportacoes/`: falas_audiencias.csv, itens.csv, reunioes.csv, votos.csv, votos_diretores.xlsx
+- `agencias/antaq/mandatos/`: README.md, vacancias.csv
+- `agencias/antaq/qualidade/`: conferencia_antaq_2015_2018.csv, conferencia_antaq_2015_2018.md, conferencia_antaq_2019_2026.csv, conferencia_antaq_2019_2026.md
+- `agencias/antt/`: COBERTURA.md, README.md, inventario.jsonl, mandatos.json, sem_transcricao.md
+- `agencias/antt/boletins/`: boletim_antt_2026-10.html, boletim_antt_2026-10.pdf
+- `agencias/antt/exportacoes/`: falas_audiencias.csv, itens.csv, reunioes.csv, votos.csv, votos_diretores.xlsx
+- `agencias/antt/mandatos/`: README.md, vacancias.csv
+- `agencias/antt/qualidade/`: README.md, conferencia_2019_2024_b.csv, conferencia_2019_2024_b.md, conferencia_2025_2026.csv, conferencia_2025_2026.md, conferencia_amostra.csv, conferencia_amostra.md, conferencia_antt_c_2019_2026.csv, conferencia_antt_c_2019_2026.md, conferencia_eventos.csv, conferencia_eventos.md, conferencia_eventos_trechos.csv
+
+### Entregas a clientes e prospects — `clientes/` (fora do GitHub)
+
+37 PDFs gerados localmente; nomes e dados de cliente não são listados aqui (LGPD e confidencialidade).
+

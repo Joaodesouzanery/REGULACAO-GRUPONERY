@@ -148,6 +148,7 @@ for vid in vids:
         if sg["t"] - t0 >= 30:
             c.execute("INSERT INTO trechos(video_id,t,texto) VALUES(?,?,?)", (vid, t0, " ".join(buf))); n_tr += 1; buf, t0 = [], None
     if buf: c.execute("INSERT INTO trechos(video_id,t,texto) VALUES(?,?,?)", (vid, t0, " ".join(buf))); n_tr += 1
+c.execute("CREATE INDEX IF NOT EXISTS ix_tr_vt ON trechos(video_id,t)")
 c.execute("INSERT INTO trechos_fts(rowid, texto) SELECT id, texto FROM trechos")
 # falas/menções de diretores em audiências, participativas e workshops (não são votos): trechos em que o diretor é citado ou fala com o título de diretor
 c.execute("DROP TABLE IF EXISTS falas_diretores"); c.execute("CREATE TABLE falas_diretores(video_id TEXT, t INT, diretor TEXT, tipo_video TEXT, texto TEXT, resumo TEXT, fonte TEXT, confianca TEXT)")
