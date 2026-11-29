@@ -6,10 +6,10 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 |---|---|---|---|---|
 | sem data | workshop | 2 | 0 | 0 |
 | sem data | audiencia | 2 | 0 | 0 |
-| 2026 | workshop | 17 | 10 | 0 |
-| 2026 | diretoria | 24 | 22 | 0 |
-| 2026 | audiencia | 21 | 20 | 0 |
-| 2025 | workshop | 17 | 14 | 0 |
+| 2026 | workshop | 17 | 17 | 0 |
+| 2026 | diretoria | 24 | 23 | 0 |
+| 2026 | audiencia | 21 | 21 | 0 |
+| 2025 | workshop | 17 | 17 | 0 |
 | 2025 | diretoria | 24 | 24 | 0 |
 | 2025 | audiencia | 15 | 14 | 0 |
 | 2024 | workshop | 12 | 12 | 0 |
@@ -35,6 +35,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
+- 2026-11-28 · Reunião de Diretoria Colegiada n° 1195 - 27 de novembro de 2026 · `NHxFCv4dVLQ`
 - 2026-11-18 · Reunião de Diretoria Colegiada Extraordinária n° 72 - 18 de novembro d · `dyVFtew-4jk`
 - 2026-11-09 · Reunião de Diretoria Colegiada nº 1194 - 9 de novembro de 2026 · `EZiB2sKkQYk`
 - 2026-10-30 · Reunião de Diretoria Colegiada n° 1193 - 29 de outubro de 2026 · `T06P0sd4NhE`
