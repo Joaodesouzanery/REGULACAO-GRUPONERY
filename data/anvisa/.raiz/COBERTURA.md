@@ -9,10 +9,10 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2025 | diretoria | 18 | 18 | 0 |
 | 2025 | audiencia | 2 | 0 | 0 |
 | 2024 | workshop | 4 | 0 | 0 |
-| 2024 | diretoria | 5 | 4 | 0 |
+| 2024 | diretoria | 5 | 5 | 0 |
 | 2024 | audiencia | 4 | 0 | 0 |
 | 2023 | workshop | 2 | 0 | 0 |
-| 2023 | diretoria | 29 | 0 | 0 |
+| 2023 | diretoria | 29 | 11 | 0 |
 | 2023 | audiencia | 2 | 0 | 0 |
 | 2022 | diretoria | 43 | 0 | 0 |
 | 2022 | audiencia | 1 | 0 | 0 |
@@ -68,3 +68,15 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2024-10-10 · 19ª Reunião Ordinária Pública da Diretoria Colegiada - 2024 · `mg4Mt-eoy34`
 - 2024-06-27 · 11ª Reunião Publica da Diretoria Colegiada da Anvisa 2024 · `uaoE27ipWPk`
 - 2024-05-06 · Reservada - 18ª Reunião Ordinária Pública da Diretoria Colegiada da An · `H1-4deDSKGY`
+- 2024-05-06 · 2023 - 2ª Reunião Ordinária Pública da Diretoria Colegiada. - Sessão R · `QUVXEFIoKAU`
+- 2023-12-08 · 20ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 continuaçã · `1CldF0yynD0`
+- 2023-12-06 · 20ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 · `JoCHzHJWwzg`
+- 2023-12-01 · 19ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - 2023 · `79a7RnldA3M`
+- 2023-11-22 · 18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - 2023 · `HLl26Cy97BE`
+- 2023-10-26 · 17ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - 2023 · `mDJpnb6nVUQ`
+- 2023-10-13 · 16ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 · `V6KITuTjBlI`
+- 2023-09-27 · 15ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 · `nBRKlv0Wpdk`
+- 2023-09-14 · 14ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 · `KE91V8Hdtp4`
+- 2023-06-22 · 2023 - 9ª Reunião Ordinária Pública da Diretoria Colegiada. · `qvyJnYVHd2M`
+- 2023-05-26 · 2014 - 18º Reunião Ordinária da Diretoria Colegiada da Anvisa · `ED6UMob8hxI`
+- 2023-05-25 · 8ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa 2023 · `dKhDLq8WyDI`
