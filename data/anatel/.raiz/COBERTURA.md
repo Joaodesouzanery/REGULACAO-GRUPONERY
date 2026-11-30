@@ -14,10 +14,10 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2024 | diretoria | 11 | 11 | 0 |
 | 2024 | audiencia | 2 | 0 | 0 |
 | 2023 | workshop | 12 | 0 | 0 |
-| 2023 | diretoria | 12 | 2 | 0 |
+| 2023 | diretoria | 12 | 12 | 0 |
 | 2023 | audiencia | 2 | 0 | 0 |
 | 2022 | workshop | 1 | 0 | 0 |
-| 2022 | diretoria | 16 | 0 | 0 |
+| 2022 | diretoria | 16 | 2 | 0 |
 | 2022 | audiencia | 2 | 0 | 0 |
 | 2021 | workshop | 1 | 0 | 0 |
 | 2021 | diretoria | 18 | 0 | 0 |
@@ -82,5 +82,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2024-02-08 · 929ª Reunião do Conselho Diretor, de 8/2/2024 · `HcR8J_TiZWY`
 - 2023-12-12 · 928ª Reunião do Conselho Diretor, de 12/12/2023 · `fO0mL4-oJB8`
 - 2023-11-09 · 927ª Reunião do Conselho Diretor, de 09/11/2023 · `H3HjhsgNEXA`
+- 2023-10-26 · 926ª Reunião do Conselho Diretor, de 26/10/2023 · `kXj4iOXHYLQ`
+- 2023-10-24 · 25ª Reunião Extraordinária do Conselho Diretor, de 24/10/2023 · `R3l0Bb2zu0E`
+- 2023-09-15 · 925ª Reunião do Conselho Diretor, de 15/09/2023 · `WwTbcYMFP74`
+- 2023-09-01 · 24ª Reunião Extraordinária do Conselho Diretor, de 01/09/2023 · `9gWJ4dj8tzk`
+- 2023-08-03 · 924ª Reunião do Conselho Diretor, de 03/08/2023 · `8vbEOP2Ms8g`
+- 2023-06-16 · 923ª Reunião do Conselho Diretor (continuação), de 16/06/2023 · `1ZSnuU4GhHk`
+- 2023-05-04 · 922ª Reunião do Conselho Diretor, de 04/05/2023 · `mFs6QPCnc90`
+- 2023-04-13 · 921ª Reunião do Conselho Diretor, de 13/04/2023 · `m8zLwSkwolc`
+- 2023-03-09 · 920ª Reunião do Conselho Diretor, de 09/03/2023 · `Yp1WRseyLpo`
+- 2023-02-02 · 919ª Reunião do Conselho Diretor, de 02/02/2023 · `6cWtxB28BXA`
+- 2022-12-08 · 918ª Reunião do Conselho Diretor, de 08/12/2022 · `vrR_qey1TIM`
+- 2022-11-03 · 917ª Reunião do Conselho Diretor, de 03/11/2022 · `QooHQjHnOO4`
 
 Vídeos sem legenda registrados: 1 (ver `data/sem_legenda.jsonl`).
