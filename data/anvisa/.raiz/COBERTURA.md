@@ -18,7 +18,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2022 | audiencia | 1 | 0 | 0 |
 | 2021 | workshop | 1 | 0 | 0 |
 | 2021 | diretoria | 47 | 47 | 0 |
-| 2020 | diretoria | 32 | 17 | 0 |
+| 2020 | diretoria | 32 | 29 | 0 |
 | 2019 | diretoria | 76 | 0 | 0 |
 | 2019 | audiencia | 8 | 0 | 0 |
 | 2018 | diretoria | 19 | 0 | 0 |
@@ -200,5 +200,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2020-08-11 · 2020 - 14ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `DNuZzHVc6kE`
 - 2020-08-04 · 2020 - 13ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `8aMdCf21Qb4`
 - 2020-07-21 · 2020 - 12ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `-SgC8HwIrmw`
+- 2020-07-07 · 2020 - 11ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `-OZjAyIZxB0`
+- 2020-06-23 · 2020 - 10ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `Ouoaw1ua2bA`
+- 2020-06-09 · 2020 - 14ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `9QeT79MkqkI`
+- 2020-05-26 · 2020 - 8ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `r2zFFgiGt3Y`
+- 2020-05-12 · 2020 - 7ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `6f8bMWggQYo`
+- 2020-04-28 · 2020 - 6ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `8nDqDEfsjwE`
+- 2020-03-31 · 2020 - 5ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `aEJSvwvLKLs`
+- 2020-03-25 · 2020 - 4ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `-SLkVIc1HlA`
+- 2020-03-03 · 2020 - 3ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `WIbhdW7ZN8I`
+- 2020-02-18 · 2020 - 2ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `rWWtldnF42g`
+- 2020-02-04 · 2020 - Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `jT5GrZ6W-do`
+- 2020-02-04 · 2020 - 1ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `twezfL2rH1I`
 
 Vídeos sem legenda registrados: 7 (ver `data/sem_legenda.jsonl`).
