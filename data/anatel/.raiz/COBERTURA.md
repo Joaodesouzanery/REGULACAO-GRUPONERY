@@ -22,10 +22,10 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2021 | workshop | 1 | 0 | 0 |
 | 2021 | diretoria | 18 | 17 | 0 |
 | 2020 | workshop | 4 | 0 | 0 |
-| 2020 | diretoria | 21 | 18 | 0 |
+| 2020 | diretoria | 21 | 21 | 0 |
 | 2020 | audiencia | 2 | 0 | 0 |
 | 2019 | workshop | 3 | 0 | 0 |
-| 2019 | diretoria | 17 | 0 | 0 |
+| 2019 | diretoria | 17 | 9 | 0 |
 | 2019 | audiencia | 5 | 0 | 0 |
 | 2018 | workshop | 15 | 0 | 0 |
 | 2018 | diretoria | 23 | 0 | 0 |
@@ -142,5 +142,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2020-04-30 · 883ª Reunião do Conselho Diretor, de 30/04/2020 · `sQWK_sbw2pY`
 - 2020-03-05 · 882ª Reunião do Conselho Diretor, de 05/03/2020 · `8ZzbKxqXQns`
 - 2020-02-06 · 881ª Reunião do Conselho Diretor (1ª Parte), de 06/02/2020 · `ss9MpyBYKJA`
+- 2020-01-22 · 7ª Reunião Extraordinária do Conselho Diretor, de 22/01/2020 · `aWGXr40cpi4`
+- 2020-01-22 · 7ª Reunião Extraordinária do Conselho Diretor · `1Po1DrfIJHI`
+- 2020-01-15 · 880ª Reunião do Conselho Diretor · `igJR19dc3f8`
+- 2019-11-07 · 879ª Reunião do Conselho Diretor · `aRxNuAUVCoI`
+- 2019-10-17 · 878ª Reunião do Conselho Diretor, de 17/10/2019 · `zLxC0jk4xsk`
+- 2019-10-03 · 877ª Reunião do Conselho Diretor, de 03/10/2019 · `dIxxqRWjZDI`
+- 2019-09-19 · 876ª Reunião do Conselho Diretor, de 19/09/2019 · `ZpqasJeSUjM`
+- 2019-09-05 · 875ª Reunião do Conselho Diretor, de 05/09/2019 · `f1Ixm1A-t8Y`
+- 2019-08-22 · 874ª Reunião do Conselho Diretor, de 22/08/2019 · `MzEYcJf0oUY`
+- 2019-08-22 · 6ª Reunião Extraordinária do Conselho Diretor, de 22/08/2019 · `BGBzcOVAjYU`
+- 2019-08-01 · 873ª Reunião do Conselho Diretor, de 01/08/2019 · `-pXf70WgyEs`
+- 2019-07-11 · 872ª Reunião do Conselho Diretor, de 11/07/2019 · `MWLzPXOhDJA`
 
 Vídeos sem legenda registrados: 3 (ver `data/sem_legenda.jsonl`).
