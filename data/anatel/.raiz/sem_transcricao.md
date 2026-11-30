@@ -2,31 +2,21 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **471** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 13; 2026/audiencia: 4; 2025/workshop: 2; 2025/diretoria: 12; 2024/workshop: 5; 2024/diretoria: 11; 2024/audiencia: 2; 2023/workshop: 12; 2023/diretoria: 12; 2023/audiencia: 2; 2022/workshop: 1; 2022/diretoria: 16; 2022/audiencia: 2; 2021/workshop: 1; 2021/diretoria: 18; 2020/workshop: 4; 2020/diretoria: 21; 2020/audiencia: 2; 2019/workshop: 3; 2019/diretoria: 17; 2019/audiencia: 5; 2018/workshop: 15; 2018/diretoria: 23; 2018/audiencia: 5; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
+Total: **461** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/audiencia: 4; 2025/workshop: 2; 2025/diretoria: 12; 2024/workshop: 5; 2024/diretoria: 11; 2024/audiencia: 2; 2023/workshop: 12; 2023/diretoria: 12; 2023/audiencia: 2; 2022/workshop: 1; 2022/diretoria: 16; 2022/audiencia: 2; 2021/workshop: 1; 2021/diretoria: 18; 2020/workshop: 4; 2020/diretoria: 21; 2020/audiencia: 2; 2019/workshop: 3; 2019/diretoria: 17; 2019/audiencia: 5; 2018/workshop: 15; 2018/diretoria: 23; 2018/audiencia: 5; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
 
 - 2026-12-03 · diretoria · 960ª Reunião do Conselho Diretor, de 03/12/2026 · https://www.youtube.com/watch?v=6SUZmxE4seM · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-11-26 · audiencia · Public Hearing | Public Consultation No. 37/2026 – 6 GHz Band Licensing · https://www.youtube.com/watch?v=wVTBXJanqvU · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-11-04 · diretoria · Board of Directors Meeting, Competitive Merit Award, and Connections of Time Exh · https://www.youtube.com/watch?v=cT14WEpEG_o · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-11-04 · diretoria · 959ª Reunião do Conselho Diretor, de 04/11/2026 · https://www.youtube.com/watch?v=dgFspKJjJ8U · **ainda não baixado (rodar a coleta no Mac)**
+- 2026-11-04 · diretoria · Board of Directors Meeting, Competitive Merit Award, and Connections of Time Exh · https://www.youtube.com/watch?v=cT14WEpEG_o · **transcrição sem fala útil (1116 caracteres; só música/ruído)**
 - 2026-11-03 · workshop · 🔈🇧🇷 Seminário Pré-COP30 | O Papel do Setor de Telecom e TIC na Ação Climática e  · https://www.youtube.com/watch?v=sYurxjZfY7E · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-11-03 · workshop · Workshop | Desenvolvimento do Ecossistema M2M/IoT no Brasil · https://www.youtube.com/watch?v=uqUYpCX8vHk · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-10-27 · audiencia · Public Hearing debates the use of the 6GHz band · https://www.youtube.com/watch?v=A8RYOXO5qus · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-10-22 · audiencia · 10/21 Public Hearing on Proposal for 6 GHz Band Usage - São Paulo · https://www.youtube.com/watch?v=0tai8hxMmhs · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-10-17 · audiencia · 10/16 Public Hearing on 6 GHz Band Usage Proposal - Brasília · https://www.youtube.com/watch?v=3Hun62euXzI · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-10-08 · diretoria · 958ª Reunião do Conselho Diretor, de 08/10/2026 · https://www.youtube.com/watch?v=x_9_CLtc7_Y · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-09-03 · diretoria · 957th Ordinary Meeting and 32nd Extraordinary Meeting of the Board of Directors, · https://www.youtube.com/watch?v=VZ0xvm7jMbo · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-08-06 · diretoria · 956ª Reunião do Conselho Diretor, de 06/08/2026 · https://www.youtube.com/watch?v=gZxADP3hmDw · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-07-02 · diretoria · 955th Board of Directors Meeting, 07/02/2026 · https://www.youtube.com/watch?v=UIlzRB7-cCs · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-06-12 · diretoria · 954th Board of Directors Meeting, 06/12/2026 · https://www.youtube.com/watch?v=4JvypG-XydI · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-05-21 · workshop · Workshop Cobrança Extrajudicial · https://www.youtube.com/watch?v=YP02OX0yrTI · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-05-08 · diretoria · 953rd Meeting of the Board of Directors, May 7, 2026 · https://www.youtube.com/watch?v=LH3Gt4U5JDw · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-05-07 · diretoria · Inside the Anatel Board of Directors Meeting · https://www.youtube.com/watch?v=lnrU9wTDLN0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-04-09 · diretoria · 952nd Meeting of the Board of Directors, April 9, 2026 · https://www.youtube.com/watch?v=0iqQ5i0pumc · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-03-12 · diretoria · 951ª Reunião do Conselho Diretor, de 12/03/2026 · https://www.youtube.com/watch?v=Fh_-jKvscgY · **ainda não baixado (rodar a coleta no Mac)**
+- 2026-05-07 · diretoria · Inside the Anatel Board of Directors Meeting · https://www.youtube.com/watch?v=lnrU9wTDLN0 · **transcrição sem fala útil (1477 caracteres; só música/ruído)**
 - 2026-03-04 · workshop · Workshop Técnicas de IA Aplicáveis a Processos Administrativos Sancionadores (TE · https://www.youtube.com/watch?v=aoO7Qi6rMHU · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-02-25 · workshop · 🔊🇬🇧  International Workshop: Experiences with Regulatory Sandboxes in Regulated  · https://www.youtube.com/watch?v=LrJccS6-qGs · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-02-25 · workshop · 🔊🇧🇷  Workshop Internacional: Experiências de Sandbox nos Setores Regulados · https://www.youtube.com/watch?v=Uxd_4XQZt60 · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-02-12 · diretoria · 950ª Reunião do Conselho Diretor, de 12/02/2026 · https://www.youtube.com/watch?v=FrSB9x3Ny7g · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-12-04 · diretoria · 949ª Reunião do Conselho Diretor, de 04/12/2025 · https://www.youtube.com/watch?v=wJuA9RJxT4Q · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-11-04 · diretoria · 948ª Reunião do Conselho Diretor, de 04/11/2025 · https://www.youtube.com/watch?v=PmWsThheccg · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-10-13 · diretoria · 947ª Reunião do Conselho Diretor, de 13/10/2025 · https://www.youtube.com/watch?v=cMmSDFGTjnE · **ainda não baixado (rodar a coleta no Mac)**
