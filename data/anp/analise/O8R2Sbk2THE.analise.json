@@ -1,0 +1,74 @@
+{
+  "meta": {"video_id": "O8R2Sbk2THE", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1153", "data": "2025-01-23", "formato": "videoconferência/presencial (não informado)",
+    "presidente_da_sessao": "Patricia Baran (Diretora-Geral interina)",
+    "diretores_presentes": ["Patricia Baran", "Symone Araújo", "Daniel Maia", "Fernando Moura"],
+    "ausentes": [],
+    "observacoes": ["Primeira reunião de Patricia Baran como Diretora-Geral interina.", "Item 1 retirado de pauta (comissão interna; deliberação por circuito deliberativo); item 3 retirado a pedido do relator; 2 itens deliberados, ambos aprovados 4x0."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:03:07",
+      "processo": "", "interessado": "",
+      "assunto": "Constituição de comissão interna (matéria administrativa); retirado de pauta para complementação da instrução (art. 36, §3º, IN ANP 19/2024) e posterior deliberação por circuito deliberativo",
+      "tema": ["institucional", "circuito deliberativo"],
+      "relator": "Patricia Baran", "resultado": "retirado de pauta; encaminhamento aprovado por todos",
+      "resumo_voto": "A Diretora-Geral interina retirou o item e propôs deliberação por circuito deliberativo (art. 63 da IN 19: sem quórum mínimo de três no circuito, volta à pauta da reunião seguinte). Os três diretores concordaram.",
+      "votos": [
+        {"diretor": "Fernando Moura", "voto": "de acordo com o encaminhamento", "ts": "0:04:00", "justificativa": "Manifestou-se de acordo com o encaminhamento sugerido.", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "de acordo com o encaminhamento", "ts": "0:04:25", "justificativa": "Estou de acordo.", "confianca": "media"},
+        {"diretor": "Symone Araújo", "voto": "de acordo com o encaminhamento", "ts": "0:04:55", "justificativa": "Inteiramente de acordo com o proposto quanto ao item um.", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:05:20",
+      "processo": "48610.205373/2020-07 (número conforme legenda, incerto)", "interessado": "Usina Santa Rosa Ltda. em recuperação judicial",
+      "assunto": "Recurso contra a revogação das autorizações ANP 789/2019 (atividade de produção de etanol) e 790/2019 (operação da instalação produtora) da Usina Santa Rosa",
+      "tema": ["fiscalização e sanções", "recursos administrativos", "biocombustíveis / etanol", "licença ambiental", "revogação de autorização"],
+      "relator": "Symone Araújo", "resultado": "aprovado por 4 votos a 0 (recurso conhecido e desprovido)",
+      "resumo_voto": "Conhecer o recurso (tempestivo) e negar provimento, mantendo a revogação por operar sem licença ambiental de operação válida (venceu em 13/06/2021; pedido de renovação só em 06/10/2022, licença negada na CETESB e no portal nacional), com base no art. 25, II, a c/c art. 8º, III da Resolução ANP 734/2018, parecer da SPC e parecer PFN/PGF/AGU 356/2024.",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "relator, nega provimento ao recurso", "ts": "0:14:50", "justificativa": "Sem licença ambiental válida a atividade regulada é irregular; art. 14, §4º da LC 140/2011 não socorre porque o pedido não foi feito com 120 dias de antecedência; decisão de revogação adequada.", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha o relator", "ts": "0:15:30", "justificativa": "De acordo com o voto apresentado.", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "0:15:40", "justificativa": "Sem justificativa adicional.", "confianca": "alta"},
+        {"diretor": "Patricia Baran", "voto": "acompanha o relator", "ts": "0:15:50", "justificativa": "Igualmente acompanha o voto da relatora.", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:15:59",
+      "processo": "48610.2032 84/2024-1 (número conforme legenda, incerto)", "interessado": "Contrato de concessão (campo de Córrego Dourado, Bacia do Espírito Santo) — SDP",
+      "assunto": "Resultado da análise da revisão do Plano de Desenvolvimento e prorrogação contratual da fase de produção do campo de Córrego Dourado",
+      "tema": ["exploração e produção", "plano de desenvolvimento", "prorrogação contratual", "retirado de pauta"],
+      "relator": "Fernando Moura", "resultado": "retirado de pauta a pedido do relator",
+      "resumo_voto": "O relator pediu retirada (art. 36, §3º, IN 19) e posterior devolução: o item fora destacado de circuito deliberativo a pedido do diretor Caselli, e faltou tempo para internalizar as considerações.",
+      "votos": [
+        {"diretor": "Fernando Moura", "voto": "pede retirada de pauta", "ts": "0:16:44", "justificativa": "Tempo insuficiente para incorporar as considerações do diretor Caselli, que destacou o processo do circuito deliberativo.", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:17:55",
+      "processo": "48610.00215/2018; 48610.008844/2019; 48610.002884/2018-81; 48610.0029188/2018 (números conforme legenda, incertos)", "interessado": "Petrobras (operadora), Shell, TotalEnergies, Petrogal — jazidas compartilhadas de Berbigão e Sururu, Bacia de Santos (a legenda diz Campos)",
+      "assunto": "Resultado da análise dos planos de desenvolvimento e dos acordos de individualização da produção das jazidas compartilhadas de Berbigão e Sururu (contratos de concessão BM-S-11 e de cessão onerosa)",
+      "tema": ["exploração e produção", "plano de desenvolvimento", "acordo de individualização da produção (AIP)", "cessão onerosa", "participação especial", "Petrobras"],
+      "relator": "Fernando Moura", "resultado": "aprovado por 4 votos a 0",
+      "resumo_voto": "Aprovar parcialmente os PDs, rejeitando a divisão em seis campos: três campos (norte e sul em cessão onerosa; centro em concessão). Petrobras deve readequar áreas e reenviar PD em 60 dias; SPG apurar a participação especial não recolhida pela apropriação em dois campos; novos AIPs em 30 dias; Petrobras apresentar avaliação do reservatório de Sururu até 30/06.",
+      "votos": [
+        {"diretor": "Fernando Moura", "voto": "relator, aprova parcialmente", "ts": "0:18:30", "justificativa": "O limite contratual prevalece sobre a fronteira da jazida; Berbigão e Sururu são tratados de forma integrada (único PD, uma unidade de produção); três campos em vez de seis; participação especial recolhida a menor desde 2019.", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "0:30:35", "justificativa": "Sem comentários adicionais.", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "0:30:45", "justificativa": "Acompanha a proposta do relator, sem comentários adicionais.", "confianca": "alta"},
+        {"diretor": "Patricia Baran", "voto": "acompanha o relator", "ts": "0:30:50", "justificativa": "Igualmente acompanha a proposta.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "1", "motivo": "Complementação da instrução; deliberação por circuito deliberativo", "ts": "0:03:07"},
+    {"id": "3", "motivo": "Pedido do relator Fernando Moura", "ts": "0:16:44"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática: números de processos, valores e nomes podem estar errados (a legenda grafa Simone Araújo, Mouro, Caselli como casel, Bacia de Campos/Santos).",
+    "A legenda traz um único marcador de tempo; os ts foram aproximados pelo arquivo de transcrição (seguidores do relator: aproximados).",
+    "Patricia Baran identificada como presidente da sessão (Diretora-Geral interina, conforme fala de abertura e mandatos.json); votos dela com confiança media.",
+    "Diretor Caselli (Bruno Caselli) é citado, não presente."
+  ]
+}

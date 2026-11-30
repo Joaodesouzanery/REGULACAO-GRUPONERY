@@ -1,0 +1,556 @@
+{
+ "meta": {
+  "video_id": "4NoadD_90BQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:20:00); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1160",
+  "data": "2025-05-29",
+  "formato": "videoconferência (híbrida, sessão regulatória e sessão administrativa)",
+  "presidente_da_sessao": "Patricia Baran (Diretora-Geral interina)",
+  "diretores_presentes": [
+   "Patricia Baran",
+   "Symone Araújo",
+   "Daniel Maia",
+   "Mariana Cavadinha"
+  ],
+  "ausentes": [
+   "Fernando Moura"
+  ],
+  "observacoes": [
+   "Sessão regulatória com 10 itens deliberados, todos aprovados por 4 x 0; sessão administrativa com 1 item retirado e a agenda regulatória 2025/2026 aprovada.",
+   "Item 1.3 (acidente em Riachuelo) retornava de pedido de vista da Diretora-Geral interina Patricia Baran (o voto de vista em si não está na gravação).",
+   "Nas considerações finais, Symone Araújo informa a publicação do edital e contratos da Oferta Permanente de Partilha (13 blocos no polígono do pré-sal, aprovado pelo TCU) e os 25 anos do BDEP; encerra a reunião Patricia Baran."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1.1",
+   "ts": "0:21:00",
+   "processo": "48610.20997/2023",
+   "interessado": "SIM (Superintendência de Infraestrutura e Movimentação)",
+   "assunto": "Consulta pública (45 dias) e audiência pública sobre minuta de resolução que define limites de diâmetro, pressão e extensão para classificação de gasodutos de transporte (inciso VI do art. 7º da Lei 14.134/2021, Lei do Gás); aprovação do AIR 2/2025",
+   "tema": [
+    "gás natural",
+    "gasodutos de transporte",
+    "regulação normativa (resolução, consulta pública, AIR)",
+    "agenda regulatória (ação 2.15)",
+    "competência União x Estados"
+   ],
+   "relator": "Mariana Cavadinha",
+   "resultado": "aprovado por unanimidade (4 x 0)",
+   "resumo_voto": "Aprova o relatório de AIR e a abertura de consulta pública por 45 dias e posterior audiência pública para regulamentar o critério técnico de gasoduto de transporte.",
+   "votos": [
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "relator, aprova",
+     "ts": "0:42:13",
+     "justificativa": "limites técnicos evitam impasse de competência na regulação de gasodutos; dá segurança jurídica ao setor de gás",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:43:08",
+     "justificativa": "passo importante para debate com mercado, entes federativos e reguladores estaduais; biometano também será afetado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:44:51",
+     "justificativa": "participação social é essencial para esclarecer temas que confrontam competências da União e dos Estados; ANP regula apenas gasodutos de transporte",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha o relator",
+     "ts": "0:50:06",
+     "justificativa": "define critérios técnicos objetivos, atende ao comando legal e mitiga novos conflitos de classificação",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.2",
+   "ts": "0:51:35",
+   "processo": "48610.2832/2022-13",
+   "interessado": "SDL (Superintendência de Distribuição e Logística)",
+   "assunto": "Consulta prévia sobre relatórios de AIR para revisão das Resoluções ANP 935/2023 e 936/2023 (distribuição e revenda de combustível de aviação; parques de abastecimento de aeronaves, PAA)",
+   "tema": [
+    "combustível de aviação (QAV)",
+    "distribuição e revenda",
+    "regulação normativa (AIR, consulta prévia)",
+    "livre acesso / concorrência",
+    "ANAC / CADE"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (4 x 0), com determinação adicional do relator",
+   "resumo_voto": "Aprova consulta prévia por 45 dias; alternativa preferida: autorização de operação para PAA com novos modelos de negócio (self supply, operador logístico). Relator acrescenta determinação de que a SDL aborde explicitamente o acesso de terceiros aos PAA, divergindo parcialmente da SDL.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova consulta prévia, com ressalva à proposta da SDL",
+     "ts": "1:15:30",
+     "justificativa": "mantém em aberto regular o acesso de terceiros aos PAA, apesar da Resolução ANAC 717/2023; competência concorrente ANP/ANAC não é novidade; possível cooperação entre agências",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:16:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:16:58",
+     "justificativa": "harmonização com a regulação da ANAC, judicialização e CADE exigirão debate; participação social relevante",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:20:30",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.3",
+   "ts": "1:21:01",
+   "processo": "48610.2044/2025-58",
+   "interessado": "SSO (Superintendência de Segurança Operacional); operadora Carmo Energia S.A.",
+   "assunto": "Relatório de investigação de acidente com fatalidade no campo de Riachuelo (SE), operadora Carmo Energia S.A.; retorno de pedido de vista da diretora-geral interina",
+   "tema": [
+    "segurança operacional",
+    "investigação de acidente",
+    "exploração e produção (campo terrestre, Sergipe)",
+    "fiscalização e sanções (auto de infração)"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (4 x 0)",
+   "resumo_voto": "Acolhe integralmente o relatório e as recomendações da SSO (sinalização de advertência, treinamento, alerta sonoro de partida remota, simulados de emergência, localização de poços, conscientização), divulgação do relatório e auto de infração pelas não conformidades críticas.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "1:40:12",
+     "justificativa": "acidente evitável; prevenção exige por vezes interdições; recomendações devem ser implementadas sob pena de sanção",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:40:24",
+     "justificativa": "reforça a cultura de segurança operacional e a transparência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:41:06",
+     "justificativa": "incidentes são espaço de aprendizado; elogia a rápida reação da SSO",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:43:30",
+     "justificativa": "lições aprendidas para evitar novos acidentes; parabeniza a SSO",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.4",
+   "ts": "1:44:41",
+   "processo": "48610.207467/2025-93",
+   "interessado": "SSO",
+   "assunto": "Revisão da Nota Técnica 202/SSM/2017: divulgação de dados de incidentes de E&P com identificação da empresa e da instalação, após 180 dias",
+   "tema": [
+    "transparência",
+    "segurança operacional",
+    "exploração e produção",
+    "regulação normativa"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (4 x 0)",
+   "resumo_voto": "Divulgação, a partir de 180 dias da publicação da decisão, dos dados de incidentes de E&P (Resolução 882/2022) com empresa e instalação; não há vantagem competitiva a proteger e há ganho de transparência e prevenção.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "1:49:44",
+     "justificativa": "transparência ativa em contratos com o poder público; estímulo à prevenção; sem prejuízo concorrencial; prazo de transição sugerido pela Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:49:53",
+     "justificativa": "ratifica interesse público e Lei de Acesso à Informação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:50:19",
+     "justificativa": "reforça a transparência como princípio da agência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:50:56",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.5",
+   "ts": "1:51:12",
+   "processo": "48610.218243/2024",
+   "interessado": "SDL; interessada COPAP (formuladora de combustíveis)",
+   "assunto": "Processo administrativo de revogação de autorização da Copap (formuladora de gasolina), fase de mérito: intimação para defesa em 10 dias, e apuração de provas compartilhadas (operações do Gaeco-SP)",
+   "tema": [
+    "fiscalização e sanções",
+    "revogação de autorização",
+    "adulteração / qualidade de combustíveis",
+    "formulador de combustível",
+    "distribuição e revenda"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (4 x 0)",
+   "resumo_voto": "Intimar a Copap para defesa em 10 dias no processo de revogação definitiva; determinar à SPC procedimento para analisar provas compartilhadas judicialmente; determinar à SDL apurar condutas de outros agentes.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "2:07:38",
+     "justificativa": "indícios de fraude (batedeira clandestina na Bahia, uso inviável de DAX FP80 e GLP, estoque superior à capacidade); análise técnica da manifestação da Copap refuta os argumentos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:08:48",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:08:59",
+     "justificativa": "agradece a inclusão de sugestões suas no voto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:09:24",
+     "justificativa": "respeito às regras é condição para competição justa no mercado de combustíveis",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.6",
+   "ts": "2:10:39",
+   "processo": "48610.216469/2024-92",
+   "interessado": "SIM; TBG (Transportadora Brasileira Gasoduto Bolívia-Brasil)",
+   "assunto": "Retomada do POC 2024 da TBG (oferta e contratação de capacidade no Gasbol) e uso da conta regulatória para mitigar efeitos tarifários da etapa de manifestação de interesse",
+   "tema": [
+    "gás natural",
+    "transporte de gás (Gasbol)",
+    "tarifas / conta regulatória",
+    "oferta e contratação de capacidade"
+   ],
+   "relator": "Mariana Cavadinha",
+   "resultado": "aprovado por unanimidade (4 x 0)",
+   "resumo_voto": "Retoma o POC 2024 a partir da etapa de proposta garantida, concluindo em 16 dias, e autoriza uso adicional de 60% do saldo da conta regulatória (contra 37% sugerido pela TBG).",
+   "votos": [
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "relator, aprova",
+     "ts": "2:21:31",
+     "justificativa": "a conta regulatória assegura previsibilidade tarifária; TBG não comprovou risco de liquidez com uso de 60%",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora",
+     "ts": "2:22:16",
+     "justificativa": "alerta para acompanhar a situação financeira das empresas e a gestão das contas regulatórias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:23:51",
+     "justificativa": "propõe acompanhamento próximo das informações e demonstrações contábeis da TBG; regulação mais robusta da conta regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha a relatora",
+     "ts": "2:28:35",
+     "justificativa": "análise da SIM rebateu alegações sem base nos autos sobre robustez financeira",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.7",
+   "ts": "2:29:41",
+   "processo": "48610.208085/2020-72",
+   "interessado": "SDL; Petroluz Distribuidora Ltda. e Empresa Água Industrial S.A. (cedente/cessionária de espaço)",
+   "assunto": "Recurso administrativo contra cancelamento de homologação de contrato de cessão de espaço entre Petroluz (distribuidora) e produtor de etanol, nos termos da Resolução ANP 950/2023",
+   "tema": [
+    "distribuição e revenda",
+    "cessão de espaço / armazenagem",
+    "recursos administrativos",
+    "etanol / biocombustíveis"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "recurso conhecido e não provido; aprovado por unanimidade (4 x 0)",
+   "resumo_voto": "Mantém o cancelamento: a Res. 950/2023 só prevê cessão de espaço entre distribuidores (e a produtores de derivados para estoque regulatório), não a produtor de etanol; reconhece o efeito suspensivo dado pela SDL.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:34:48",
+     "justificativa": "entendimento consolidado da diretoria (3.º ou 4.º caso); mudança de entendimento da SDL após 4 anos gerou impacto, mas a anulação se impõe; análise de casos concretos excepcionais permanece possível",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "acompanha o relator",
+     "ts": "2:35:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:36:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:36:13",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.8",
+   "ts": "2:36:23",
+   "processo": "48610.217612/2022-00",
+   "interessado": "CEP (Superintendência de Exploração); Trajetória Petróleo e Gás do Brasil Ltda.",
+   "assunto": "Requerimento administrativo: extinção de contratos de concessão da 12.ª rodada (blocos REC-T-59, 68, 69, 78, 88 R12) por falta de garantias financeiras do programa exploratório mínimo",
+   "tema": [
+    "exploração e produção",
+    "contratos de concessão (12.ª rodada)",
+    "extinção de contrato / garantias financeiras",
+    "programa exploratório mínimo"
+   ],
+   "relator": "Mariana Cavadinha",
+   "resultado": "aprovado por unanimidade (4 x 0)",
+   "resumo_voto": "Extingue os contratos por inadimplemento absoluto, cobra o valor do PEM não cumprido e, se não pago em 30 dias, executa as garantias.",
+   "votos": [
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "relator, aprova",
+     "ts": "2:41:56",
+     "justificativa": "não apresentação das garantias é descumprimento contratual (cláusula 29.3); liminares só restringem o fraturamento hidráulico; Procuradoria sem óbices",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "de acordo com a proposta",
+     "ts": "2:42:57",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "de acordo com a proposta",
+     "ts": "2:43:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:43:12",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.9",
+   "ts": "2:43:25",
+   "processo": "48610.230695/2023",
+   "interessado": "CEP; BGM Petróleo e Gás Ltda.",
+   "assunto": "Primeiro pedido de revisão do Plano de Avaliação da Descoberta (PAD) do poço 1-BGM-9-ES (Serelep), bloco ST-345, contrato da 14.ª rodada",
+   "tema": [
+    "exploração e produção",
+    "plano de avaliação de descoberta (PAD)",
+    "contratos de concessão (14.ª rodada)",
+    "circuito deliberativo"
+   ],
+   "relator": "Mariana Cavadinha",
+   "resultado": "aprovado por unanimidade (4 x 0)",
+   "resumo_voto": "Aprova a revisão do PAD (novos prazos, término em 11/07/2025 ou 29/09/2025 se TLD), prorroga a fase de exploração e inclui alterações de PAD no rol de temas de entendimento consolidado passíveis de circuito deliberativo.",
+   "votos": [
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "relator, aprova",
+     "ts": "2:52:13",
+     "justificativa": "revisão admissível: não altera escopo nem compromissos firmes; estudos adicionais reduzem incertezas; matéria técnica propícia a circuito deliberativo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora",
+     "ts": "2:52:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o voto da relatora",
+     "ts": "2:52:26",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:52:36",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.10",
+   "ts": "2:52:45",
+   "processo": "48610.20217/2025-25",
+   "interessado": "SDL; Vibra Energia (base de Paulínia) e Petrobras (Replan)",
+   "assunto": "Autorização excepcional para a base da Vibra em Paulínia (SP) receber e movimentar óleo vegetal para coprocessamento de SAF na Replan, sem armazenamento, até 2030",
+   "tema": [
+    "biocombustíveis / combustível sustentável de aviação (SAF)",
+    "autorização excepcional",
+    "distribuição e logística",
+    "Combustível do Futuro"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (4 x 0)",
+   "resumo_voto": "Concede autorização excepcional até o fim de 2030; alternativa custa 5 a 10% das demais, sem riscos operacionais ou de qualidade, alinhada ao ProBioQAV e à Lei do Combustível do Futuro.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "2:56:15",
+     "justificativa": "redução drástica de custo logístico viabiliza política pública de SAF; sem riscos identificados pela SDL",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "acompanha o relator",
+     "ts": "2:56:29",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:56:38",
+     "justificativa": "destaca o caráter inovador e o alinhamento ao Combustível do Futuro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:57:17",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "2:57:36",
+   "processo": "48610.21079/2025-42",
+   "interessado": "STM (Superintendência de Tecnologia e Meio Ambiente)",
+   "assunto": "Delegação de competência em processo de autorização de projetos de pesquisa (sessão administrativa)",
+   "tema": [
+    "institucional",
+    "delegação de competência",
+    "pesquisa e desenvolvimento"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Retirado de pauta por ausência do relator Fernando Moura (art. 45, §4.º da IN 19/2024).",
+   "votos": []
+  },
+  {
+   "id": "2.2",
+   "ts": "2:58:15",
+   "processo": "48610.25127/2025-28",
+   "interessado": "SGE (Superintendência de Governança e Estratégia)",
+   "assunto": "Agenda regulatória 2025/2026 da ANP (56 ações, repositório de 23 ações) e nota técnica 1/2025 sobre a consulta prévia 2/2024 (sessão administrativa)",
+   "tema": [
+    "agenda regulatória",
+    "institucional",
+    "planejamento regulatório",
+    "participação social"
+   ],
+   "relator": "Patricia Baran",
+   "resultado": "aprovado por unanimidade (4 x 0), com item C acrescido",
+   "resumo_voto": "Aprova a NT 1/2025, a agenda 2025/2026 e o repositório; SGE publica detalhes e acompanha execução; por sugestão de Daniel Maia (item C), vencido o prazo de etapas que exigem decisão da diretoria, o processo entra automaticamente na pauta da RD seguinte.",
+   "votos": [
+    {
+     "diretor": "Patricia Baran",
+     "voto": "relatora, aprova",
+     "ts": "3:15:02",
+     "justificativa": "agenda dá transparência, previsibilidade e participação social; consulta prévia recebeu 304 respostas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "acompanha integralmente a relatora; confirma o item C",
+     "ts": "3:16:33",
+     "justificativa": "execução das ações é trabalho desafiador; agora vem o monitoramento; confirma a inclusão do item C (ts da confirmação 3:33:50)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora, com proposta de item C",
+     "ts": "3:18:21",
+     "justificativa": "objetivo de resgatar a credibilidade da agenda regulatória: pauta automática dos itens vencidos para dar controle e transparência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "3:28:15",
+     "justificativa": "agenda é instrumento de diálogo com o mercado; exige cronograma realista e monitoramento permanente pela SGE",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.1",
+   "processo": "48610.21079/2025-42",
+   "motivo": "relator Fernando Moura ausente (art. 45, §4.º IN 19/2024)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados (a legenda grafa NP/ANP, Simone/Symone, Patrícia Barã). A diretora aparece como «Simone Araújo» na fala e foi registrada como Symone Araújo (lista canônica).",
+  "Os rótulos de falantes do cabeçalho do .md (Artur Neto, Raphael Moura etc.) são inferências ruins; os presentes foram tirados da abertura da sessão. Patricia Baran preside como Diretora-Geral interina (dita na abertura); Artur Watt Neto só assumiu em 2025-08-29.",
+  "ts: o .md só traz marcador no início; os minutos foram obtidos do JSON da transcrição e os de quem apenas acompanha são aproximados (confiança media/alta conforme clareza da fala).",
+  "Item 1.2: o minuto do voto do relator (1:15:30) é aproximado.",
+  "Item 1.5: interessado grafado como Copap/Opotos de Petróleo na legenda (CNPJ lido: 01.428.174/0020-1); nome empresarial incerto.",
+  "Item 1.8: legenda lê o processo como 48110.217612/202200; ajustado para 48610.217612/2022-00 por padrão; confirmar.",
+  "Itens 1.6 e 2.2: números de notas técnicas e valores (saldo da conta regulatória em R$ milhões) transcritos de legenda, podem estar errados.",
+  "Item 2.2: Mariana Cavadinha votou antes da sugestão de Daniel Maia e confirmou depois o item C (3:33:50); Patricia Baran, como relatora, é a presidente da sessão e não vota separadamente."
+ ]
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {"video_id": "IoXXBk607M0", "fonte": "legenda automática do YouTube; sem separação de falantes no texto (um único bloco); ts localizados em transcricoes/IoXXBk607M0.json; ts de quem só acompanha o relator são aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1146", "data": "2024-10-03", "formato": "reunião de diretoria colegiada (transmissão pelo Teams com público externo; gravação publicada no YouTube)",
+    "presidente_da_sessao": "Saboia (Diretor-Geral Rodolfo Saboia)",
+    "diretores_presentes": ["Saboia", "Daniel Maia", "Bruno Caselli"],
+    "ausentes": ["Fernando Moura", "Symone Araújo"],
+    "observacoes": ["Quórum de três diretores; Daniel Maia cita que os diretores Fernando e Symone estavam em missão oficial (nomes por legenda, incerto).", "Aprovação da ata da 145ª reunião e das resoluções dos circuitos deliberativos 502 a 528, 530, 531 e 534 de 2024 por consenso dos três presentes (não é item de pauta).", "4 itens da sessão regulatória, todos aprovados pelos três votos presentes.", "No item 1 (retorno de vista de Daniel Maia) houve propostas adicionais do diretor Daniel, acolhidas por Bruno Caselli e pelo Diretor-Geral.", "Nas considerações finais: Saboia esclarece que a transmissão ao vivo continua via Teams (só deixou o YouTube ao vivo por restrição orçamentária); Bruno Caselli informa que a SSO acionou a Procuradoria Federal para ação judicial exigindo que a Petrobras abandone poços, com ciência a Ibama e MPF."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:55",
+      "processo": "48610.220862/2024", "interessado": "Superintendência de Governança e Estratégia (SGE)",
+      "assunto": "Agenda Regulatória 2022/2023 prorrogada até 2024: aprovação do relatório consolidado do 1º semestre de 2024 (quinto ponto de controle semestral); retorno de pedido de vista do diretor Daniel Maia",
+      "tema": ["regulação normativa", "agenda regulatória", "transparência", "institucional"],
+      "relator": "Saboia", "resultado": "aprovado por unanimidade (3 votos), com as propostas adicionais do diretor Daniel Maia",
+      "resumo_voto": "Relator propôs aprovar o relatório consolidado do 1º semestre de 2024 (82 ações, 26 concluídas, avanço ~60%), determinar sua publicação e atualizar o painel dinâmico. Daniel Maia (vista) propôs: (1) publicar a nota técnica da SGE com o histórico de cronogramas e justificativas de prorrogação; (2) suspender 4 ações da agenda cujo início está previsto para 2025, para reavaliação na agenda 2025/26; (3) apelo para que toda alteração de cronograma passe previamente pela diretoria colegiada. Caselli concordou, condicionando o item 3 a um formulário padronizado da SGE.",
+      "votos": [
+        {"diretor": "Saboia", "voto": "relator, aprova", "ts": "0:57:10", "justificativa": "Relatou a proposta (voto por aprovar o relatório consolidado e publicá-lo). Ao votar, destacou que o ponto de controle faz parte do esforço de transparência e previsibilidade e que as atualizações de prazo devem ocorrer antes de vencerem os prazos.", "tom": "institucional", "confianca": "media"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator com propostas adicionais (vista)", "ts": "0:11:25", "justificativa": "Após diligência da SGE no período da vista, pediu publicar a nota técnica com o histórico de cronogramas e justificativas, suspender as 4 ações com início previsto para 2025 e submeter previamente à diretoria os pedidos de prorrogação; citou ação atrasada desde maio de 2024 que só agora seria prorrogada para abril de 2025. Depois apontou a ação 1.23 (revisão da Resolução 870, participação especial) e a ação 2.12 (acesso de terceiros a infraestruturas essenciais de gás, impactada pelo novo decreto) como exemplos de sinalização confusa ao mercado.", "tom": "propositivo, crítico quanto à gestão de prazos", "confianca": "media"},
+        {"diretor": "Bruno Caselli", "voto": "acompanha o relator, com ressalvas e concordância às propostas do diretor Daniel", "ts": "0:27:49", "justificativa": "Concordou com a publicação da nota técnica (ou anexo) e com a suspensão das 4 ações de 2025; sobre a aprovação prévia de prorrogações, concordou no mérito mas condicionou a um formulário simplificado da SGE e a enxugar a agenda após a consulta pública. Registrou entregas da Diretoria 4 no 2º semestre (Resoluções 971 de GNL e 973 de GNC, entre outras).", "tom": "construtivo", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:59:20",
+      "processo": "48610.219451/2022", "interessado": "Alvopetro S.A. Extração de Petróleo e Gás Natural",
+      "assunto": "Revisão do Plano de Avaliação de Descoberta (PAD) de Jacurutu, bloco REC-T-183 (Bacia do Recôncavo, onshore), contrato BT-REC-58; troca do fraturamento hidráulico por poço horizontal com teste de identificação de fluido e prorrogação da fase de exploração até a inativação do PAD",
+      "tema": ["exploração e produção", "plano de avaliação de descoberta (PAD)", "bloco onshore", "Bacia do Recôncavo", "prorrogação de fase de exploração", "licenciamento ambiental (Inema)"],
+      "relator": "Bruno Caselli", "resultado": "aprovado por unanimidade (3 votos)",
+      "resumo_voto": "Aprovou a revisão do PAD (poço horizontal partilhado ao Alvo-15 e TIF na formação Sergi como compromissos firmes; TLD contingente; término das atividades em 1º/05/2025) e prorrogou a fase de exploração até a data de inativação do PAD, com base no parecer técnico da SEP e parecer da Procuradoria sem óbice jurídico.",
+      "votos": [
+        {"diretor": "Bruno Caselli", "voto": "relator, aprova", "ts": "1:00:30", "justificativa": "A operadora não obteve do Inema a autorização para fraturamento hidráulico; a nova solução eleva investimentos e prazos são razoáveis, conforme parecer técnico e Resolução ANP 845/2021; Procuradoria não vê óbice.", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "1:06:35", "justificativa": "Acompanhou a proposta do relator.", "confianca": "media"},
+        {"diretor": "Saboia", "voto": "acompanha o relator", "ts": "1:06:45", "justificativa": "Acompanhou da mesma forma o relator.", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "1:06:50",
+      "processo": "48610.226307/2023", "interessado": "BGM Petróleo e Gás Ltda.",
+      "assunto": "Revisão do PAD de Surucucu, bloco EST-506 (Bacia do Espírito Santo, onshore); mudança do método de estimulação pré-teste (estimulação térmica) e prorrogação da fase de exploração até a inativação do PAD",
+      "tema": ["exploração e produção", "plano de avaliação de descoberta (PAD)", "bloco onshore", "Bacia do Espírito Santo", "óleo pesado", "prorrogação de fase de exploração", "fiscalização"],
+      "relator": "Bruno Caselli", "resultado": "aprovado por unanimidade (3 votos)",
+      "resumo_voto": "Aprovou a revisão do PAD de Surucucu (estimulação térmica e testes de longa duração nos poços 1-BGM-6, 7, 8 e 10-ES; término das atividades em 30/01/2025; inativação 60 dias depois) e prorrogou a fase de exploração do contrato até a inativação. Informou que a SEP fará fiscalização em campo em outubro de 2024.",
+      "votos": [
+        {"diretor": "Bruno Caselli", "voto": "relator, aprova", "ts": "1:08:20", "justificativa": "Parecer técnico da SEP conclui que a revisão é admissível nos termos da Resolução 845; Procuradoria sem óbice jurídico; a SEP fiscalizará a injeção de solvente em campo.", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "1:12:25", "justificativa": "Acompanhou o relator e considerou pertinente o trabalho de fiscalização da SEP em campo.", "confianca": "media"},
+        {"diretor": "Saboia", "voto": "acompanha o relator", "ts": "1:12:35", "justificativa": "Acompanhou o voto do relator.", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4", "ts": "1:12:45",
+      "processo": "48610.216710/2023", "interessado": "Superintendência de Exploração (SEP)",
+      "assunto": "Novo modelo de apólice de seguro-garantia sem cláusula de correção pelo IGP-DI para o Programa Exploratório Mínimo, em atendimento à Circular SUSEP 662/2022, aplicável a contratos de concessão que não exigem a correção",
+      "tema": ["exploração e produção", "garantias contratuais", "seguro-garantia", "programa exploratório mínimo", "regulação normativa"],
+      "relator": "Bruno Caselli", "resultado": "aprovado por unanimidade (3 votos)",
+      "resumo_voto": "Aprovou o novo modelo de seguro-garantia para contratos de concessão que não determinam correção monetária do PEM pelo IGP-DI e autorizou a aplicação a partir da publicação da decisão, com base na nota técnica conjunta, proposta da SEP e parecer da Procuradoria.",
+      "votos": [
+        {"diretor": "Bruno Caselli", "voto": "relator, aprova", "ts": "1:13:35", "justificativa": "Uniformiza o documento no âmbito dos contratos; a correção do PEM só é exigida a partir da 14ª rodada (e para contratos das 11ª e 12ª que aderiram à prorrogação); Procuradoria opinou pela aprovação.", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "1:17:20", "justificativa": "Disse que o assunto já passou pela diretoria e está maduro, inclusive quanto a ajustes semelhantes em garantias de descomissionamento (SDP).", "confianca": "media"},
+        {"diretor": "Saboia", "voto": "acompanha o relator", "ts": "1:17:45", "justificativa": "Acompanhou na íntegra o voto do relator.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "O .md preparado não separa falantes (um único bloco de texto); a atribuição de falas e votos foi inferida pelo contexto e pelos marcadores de votação. Todos os ts de votos são aproximados (alguns apenas estimados pela posição na sequência), com confiança media.",
+    "O ts de abertura de cada item vem de buscas na transcrição por JSON; os itens 2, 3 e 4 foram localizados por referências (item 3 em 1:06:49, item 4 em 1:12:44); os demais minutos são estimativas.",
+    "Nomes e números de processos/resoluções vêm da legenda automática e podem estar errados (ex.: bloco REC-T-183, processo 48610.219451/2022, 48610.226307/2023, 48610.216710/2023, valores de datas).",
+    "Presença dos diretores Fernando Moura e Symone Araújo (ausentes em missão oficial) inferida da fala de Daniel Maia com nomes truncados pela legenda.",
+    "Saboia é o Diretor-Geral e conduz a sessão (identificado explicitamente na abertura); relator do item 1 e último a votar nos demais.",
+    "Votos adicionais do item 1 de Saboia: afirma que os dois diretores votaram favoravelmente e a proposta é aprovada por três votos; não declarou ressalvas.",
+    "Aprovação da ata e resoluções de circuitos deliberativos no início e comunicados finais não foram registrados como itens."
+  ]
+}

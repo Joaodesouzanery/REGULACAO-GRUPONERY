@@ -1,0 +1,29 @@
+{
+  "meta": {"video_id": "y9NcQPaGwpk", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de apoios aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "909", "data": "2024-06-17", "formato": "presencial com transmissão",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente)",
+    "diretores_presentes": ["Veronica Sánchez", "Marco Neves", "Marcelo Medeiros", "Ana Carolina Argolo", "Filipe Sampaio"],
+    "ausentes": [],
+    "observacoes": ["Reunião deliberativa sem deliberação de mérito: a sessão foi dedicada a manifestação da associação dos servidores (Águas) e do sindicato (Sinagências) na campanha «Operação Valoriza Regulação»; a diretoria retirou de pauta todos os itens em apoio ao pleito e encerrou a reunião.", "Título do vídeo traz 17/06/2024; metadado indica 2024-06-18."]
+  },
+  "itens": [
+    {
+      "id": "extrapauta-1", "ts": "0:47:38",
+      "processo": "", "interessado": "Associação dos servidores da ANA (Águas) e Sinagências",
+      "assunto": "Retirada de pauta de todos os itens da 909ª RDO em apoio ao pleito de valorização dos servidores das agências reguladoras (Operação Valoriza Regulação)",
+      "tema": ["institucional", "servidores / remuneração e quadro de pessoal", "retirada de pauta"],
+      "relator": "Veronica Sánchez", "resultado": "aprovado por unanimidade: itens retirados e reunião encerrada",
+      "resumo_voto": "Os representantes das entidades sugeriram a retirada de pauta, deixando a decisão à diretoria. Após falas de apoio dos diretores, a Diretora-Presidente propôs retirar os itens da pauta; todos concordaram verbalmente.",
+      "votos": [
+        {"diretor": "Veronica Sánchez", "voto": "propõe e aprova a retirada de pauta", "ts": "1:03:10", "justificativa": "ANA acumulou três atribuições legais sem reposição do quadro; pede também 74 vagas adicionais; apoio ao pleito de valorização da regulação", "confianca": "alta"},
+        {"diretor": "Marco Neves", "voto": "de acordo, apoia o pleito", "ts": "1:06:35", "justificativa": "apoio às reivindicações; destacou a contribuição da ANA ao ambiente regulatório e à governança de recursos hídricos", "confianca": "media"},
+        {"diretor": "Marcelo Medeiros", "voto": "de acordo, apoia o pleito", "ts": "1:06:36", "justificativa": "perda de pessoal e necessidade de pauta remuneratória justa para atrair e manter o corpo técnico", "confianca": "media"},
+        {"diretor": "Ana Carolina Argolo", "voto": "de acordo, apoia o pleito", "ts": "1:06:37", "justificativa": "compromisso em apoiar os pleitos; dificuldades pelo número reduzido de servidores", "confianca": "media"},
+        {"diretor": "Filipe Sampaio", "voto": "de acordo, apoia o pleito", "ts": "1:06:38", "justificativa": "servidor motivado e bem remunerado é essencial; alto turnover leva servidores a outras carreiras", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": ["Todos os itens da pauta da 909ª reunião deliberativa (a legenda não os enumera)"],
+  "limites_da_analise": ["Sem deliberação de mérito; pauta original não citada na transmissão.", "Presidente da sessão inferida como Veronica Sánchez (Diretora-Presidente em jun/2024; fala como «diretora Presidente» e conduz a sessão); a legenda a rotula como Marco Neves.", "Diretores citados como «Marcelo» e «Felipe» identificados como Marcelo Medeiros e Filipe Sampaio; confiança media.", "Concordância final verbal e coletiva (de acordo), ts aproximados em 3994 s (≈1:06:34).", "Orador do sindicato e da associação (Gonzalo, Iandra) não são diretores."]
+}

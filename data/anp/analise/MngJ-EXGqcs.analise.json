@@ -1,0 +1,415 @@
+{
+ "meta": {
+  "video_id": "MngJ-EXGqcs",
+  "fonte": "legenda automática do YouTube; sem separação de falantes (um único turno); ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1151",
+  "data": "2024-12-13",
+  "formato": "videoconferência (Teams) transmitida pelo YouTube",
+  "presidente_da_sessao": "Saboia (Diretor-Geral)",
+  "diretores_presentes": [
+   "Saboia",
+   "Fernando Moura",
+   "Daniel Maia",
+   "Symone Araújo"
+  ],
+  "ausentes": [
+   "Bruno Caselli (por motivos de saúde)"
+  ],
+  "observacoes": [
+   "Reunião de Diretoria Colegiada nº 1151 de 13/12/2024; sessão regulatória aprovou 8 itens, todos por 4 votos.",
+   "Aprovação da ata da 1150ª reunião e das resoluções dos circuitos deliberativos 618 a 650 por unanimidade dos 4 diretores presentes (início da sessão).",
+   "Itens 1 e 5 retirados de pauta em razão da ausência do diretor Bruno Caselli (art. 32, par. 1º, IN 3/2020).",
+   "Ao final, Daniel Maia fez prestação de contas das áreas supervisionadas em 2024 (SDT, SSO, SDL), sem deliberação. A gravação foi dividida em duas partes (aviso de interrupção por duração acima de 4 horas)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2",
+   "ts": "0:03:27",
+   "processo": "48610.238241/2023",
+   "interessado": "SBQ (Superintendência de Biocombustíveis e Qualidade de Produtos); Universidade Federal de Goiás (laboratório credenciado); postos revendedores, TRR e distribuidoras de Goiás e DF",
+   "assunto": "Avaliação de Resultado Regulatório (ARR) do projeto piloto do novo Programa de Monitoramento da Qualidade dos Combustíveis (novo PMQ), Resolução ANP 790/2019",
+   "tema": [
+    "monitoramento da qualidade de combustíveis (PMQ)",
+    "avaliação de resultado regulatório (ARR)",
+    "inadimplência de agentes",
+    "fiscalização e sanções (dosimetria)",
+    "abastecimento de combustíveis",
+    "Goiás e Distrito Federal"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprova o relatório de ARR do piloto do novo PMQ com três ressalvas: SDL avaliar previamente impactos no abastecimento antes de suspender fornecimento a postos inadimplentes (art. 20 da Res. 950/2023); SFI considerar benefício econômico na dosimetria das sanções por inadimplência; SBQ avaliar coletas também em revendas inadimplentes e sem mínimos/máximos por revenda, mantendo amostragem aleatória. Piloto deixa de ser piloto; estudo de expansão a MT e TO.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova o relatório de ARR com ressalvas (1.1 SDL, 1.2 SFI, 1.3 SBQ)",
+     "ts": "0:41:10",
+     "justificativa": "complementa as sugestões da SBQ: ouvir a SDL antes de suspender fornecimento para não colocar em risco o abastecimento; dosimetria que efetivamente reprima; coletas também em inadimplentes para evitar comportamento oportunista",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a proposta",
+     "ts": "0:43:09",
+     "justificativa": "destaca decisão do STF (ADI 7031) de que o monitoramento da qualidade não se confunde com fiscalização; apoia as ressalvas, inclusive que a multa não se limite ao mínimo de R$ 5.000 se o custo do programa for maior",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:51:52",
+     "justificativa": "preocupação com abastecimento nacional, dosimetria e coleta em inadimplentes; considera o novo PMQ excepcional experiência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:58:41",
+     "justificativa": "destaca a importância das curvas de conformidade e do programa diante das restrições orçamentárias",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:00:41",
+   "processo": "48600.202271/2021",
+   "interessado": "SBQ; produtores de biodiesel",
+   "assunto": "ARR da Resolução ANP 920/2023 (especificação do biodiesel e controle de qualidade), limites de monoglicerídeos, glicerol total e fósforo",
+   "tema": [
+    "especificação do biodiesel",
+    "avaliação de resultado regulatório (ARR)",
+    "biocombustíveis",
+    "Lei do Combustível do Futuro"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprova o relatório de ARR e recomenda manter os teores de glicerol total (0,20% m/m) e fósforo (3 mg/kg) da Res. 920/2023, que passam a valer a partir de 5/1/2025; especificação atual suporta até B15 e revisão para B16 consta na agenda regulatória.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova o relatório de ARR (mantém limites previstos na Res. 920)",
+     "ts": "1:20:13",
+     "justificativa": "limites mais restritivos são necessários diante do crescimento da mistura obrigatória prevista na Lei 14.993/2024",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a proposta",
+     "ts": "1:20:50",
+     "justificativa": "contexto mudou com a Lei do Combustível do Futuro, exigindo cuidado adicional com a especificação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:22:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha na íntegra o voto do relator",
+     "ts": "1:22:52",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:23:04",
+   "processo": "48610.231841/2022",
+   "interessado": "SPC (Superintendência de Produção de Combustíveis)",
+   "assunto": "Revisão da Resolução ANP 734/2018 (requisitos para autorização do exercício da atividade de produção de biocombustíveis): aprovação do relatório de AIR e realização de consulta pública (45 dias) e audiência pública",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, audiência pública, AIR)",
+    "produção de biocombustíveis",
+    "biometano / biorrefino / diesel verde",
+    "fiscalização e sanções (revogação de autorização)"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprova o relatório de AIR e a realização de consulta pública por 45 dias seguida de audiência pública da minuta revisora da Res. 734/2018, com autorização única para produção de biocombustíveis, previsão de biorrefino, teste de capacidade e novas hipóteses de revogação.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova AIR e consulta pública de 45 dias seguida de audiência pública",
+     "ts": "1:45:36",
+     "justificativa": "atualização do marco para todos os biocombustíveis e biorrefino; ajustes de legística e parecer da PFN atendidos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o voto da relatora",
+     "ts": "1:46:13",
+     "justificativa": "revisão indispensável ao setor de biocombustíveis; instrução profunda",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a proposta, com ressalvas e pontos de atenção para a consulta pública",
+     "ts": "1:46:49",
+     "justificativa": "destaca simplificação da autorização única, sinaliza questões a enfrentar: biometano e desverticalização com transportadores de gás, alcance da revogação (instalação x pessoa jurídica) e vedação de venda por filiais sem autorização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha na íntegra o voto da relatora",
+     "ts": "2:00:32",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "2:00:49",
+   "processo": "48610.211663/2020",
+   "interessado": "ECN Brasil Energia Ltda. (Equinor), consórcio ExxonMobil, Petrogal e Equinor; SDP",
+   "assunto": "Solicitação de postergação do atendimento das condicionantes da jazida compartilhada de Bacalhau (PD da fase 1 aprovado pela Resolução de Diretoria 163/2021)",
+   "tema": [
+    "exploração e produção (plano de desenvolvimento)",
+    "jazida compartilhada",
+    "aproveitamento de gás natural",
+    "Bacalhau / Bacia de Santos"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprova a postergação do primeiro óleo da jazida compartilhada de Bacalhau para 31/5/2025 e da seleção do conceito da fase 2 para 31/12/2026, com relatórios semestrais e apresentações trimestrais, e determina reapresentar a estratégia de injeção de água no FPSO 1 para não limitar opções da fase 2.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova a postergação com determinações (3 itens)",
+     "ts": "2:08:34",
+     "justificativa": "atrasos de construção do FPSO justificados; foco em viabilizar o aproveitamento do gás da fase 2, com acompanhamento trimestral da SDP",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a proposta",
+     "ts": "2:11:25",
+     "justificativa": "sugere ampla divulgação do trabalho da ANP nesse tipo de análise (transparência sobre dilemas e assimetrias de informação)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o voto do relator",
+     "ts": "2:13:42",
+     "justificativa": "decisão em linha com as políticas públicas de ampliação do aproveitamento do gás; pede informações intermediárias; menciona ter sido relatora da decisão original de 2021",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha na íntegra o voto do relator",
+     "ts": "2:17:31",
+     "justificativa": "projeto de grande relevância e exemplo de articulação entre regulador e regulado",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "2:18:29",
+   "processo": "48610.213092/2022; 48610.227874/2022; 48610.212503/2022; 48610.227872/2022",
+   "interessado": "Petrobras (operadora), IBV Brasil, ONGC Campos; SDP",
+   "assunto": "Resultado da análise dos planos de desenvolvimento de Cavala e Palombeta e das jazidas compartilhadas Budião/Budião Noroeste, Budião/Budião Sudeste e Agulhinha/Agulhinha Oeste (Sergipe Águas Profundas, projetos SEAP 1 e 2)",
+   "tema": [
+    "exploração e produção (plano de desenvolvimento)",
+    "jazida compartilhada",
+    "Sergipe Águas Profundas",
+    "gás natural",
+    "concessão"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Reprova os planos de desenvolvimento das cinco áreas/jazidas (deficiências: ausência de informações dos FPSOs, reservatórios sem previsão de desenvolvimento, upsides sem cronograma, demarcação de campos) e determina o envio de novos planos até 30/4/2025 com reservatórios identificados, cronograma e delimitação adequada (art. 6º, XIV, Lei 9.478/97).",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, reprova os 5 planos e determina novos planos até 30/4/2025 (itens 1 a 7)",
+     "ts": "2:23:29",
+     "justificativa": "planos apresentam deficiências importantes e não aderem à legislação; prazo para replanejar os projetos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "de acordo, acompanha o relator",
+     "ts": "2:24:44",
+     "justificativa": "reprovar sinaliza que o plano não está maduro e devolve a responsabilidade ao concessionário; lamenta o potencial de gás e petróleo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:26:15",
+     "justificativa": "decisão emblemática, Sergipe Águas Profundas é a fronteira mais relevante para reservas e gás; organiza o processo com prazo de 160 dias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "2:30:16",
+     "justificativa": "saúda relator e área técnica",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "2:30:32",
+   "processo": "48610.238646/2023",
+   "interessado": "Univem Refinaria de Petróleo Ltda.; SPC",
+   "assunto": "Recurso administrativo da Univem Refinaria de Petróleo contra a decisão que revogou a Autorização ANP 32220 por não continuidade da produção por mais de 2 anos (art. 38, III, c, Res. ANP 852/2021)",
+   "tema": [
+    "recursos administrativos",
+    "revogação de autorização de refinaria",
+    "fiscalização e sanções",
+    "derivados de petróleo"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Conhece o recurso e nega provimento, mantendo a revogação da Autorização ANP 32220: paralisação muito superior a 2 anos, ainda que causada por lacração da Fazenda de SP; sem demonstrar aptidão à retomada, sem licença ambiental e AVCB; PFN opinou pelo não provimento. Interessada pode pedir nova outorga.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, conhece o recurso e nega provimento",
+     "ts": "2:36:55",
+     "justificativa": "paralisação por período superior a 2 anos é hipótese de revogação; ausência de licença ambiental e AVCB; parecer da PFN",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a proposta da relatora",
+     "ts": "2:37:02",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "de acordo",
+     "ts": "2:37:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "de acordo, acompanha a relatora",
+     "ts": "2:37:18",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "2:37:24",
+   "processo": "48600.201907/2019",
+   "interessado": "Distribuidora Equador de Produtos de Petróleo Ltda.; SFI, SBQ, SDL, SDC",
+   "assunto": "Recurso administrativo em última instância da Distribuidora Equador contra penalidades por comercializar óleo diesel marítimo fora da especificação (teor de biodiesel de 1,2%) em base em Manaus (AM); amostra de 31/10/2018",
+   "tema": [
+    "fiscalização e sanções (auto de infração, multa, revogação)",
+    "enquadramento infracional (art. 3º, incisos II e XI, Lei 9.847/99)",
+    "óleo diesel marítimo / biodiesel",
+    "distribuição de combustíveis",
+    "concorrência e abastecimento na região Norte"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (4 votos), com provimento parcial ao recurso",
+   "resumo_voto": "Dá provimento parcial ao recurso, reenquadrando a infração do inciso XI para o inciso II do art. 3º da Lei 9.847/99, afastando a pena de revogação e mantendo a multa de R$ 62.000; determina que a SFI avalie o enquadramento nos incisos II e XI nas infrações de especificação e proponha sugestão de súmula. Diverge da SFI quanto ao enquadramento.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, provimento parcial; diverge da SFI quanto ao enquadramento (inciso XI para II) e determina avaliação para súmula",
+     "ts": "2:53:55",
+     "justificativa": "SBQ concluiu que 1,2% de biodiesel não torna o produto impróprio; ganho potencial mínimo; proporcionalidade (art. 4º da Lei das Agências); impacto na concentração de mercado e abastecimento na região Norte",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha totalmente a análise e o encaminhamento do relator",
+     "ts": "2:57:43",
+     "justificativa": "valor do produto como capacidade de satisfazer necessidades; multa de R$ 62.000 compatível com a vantagem econômica; reflexão de que menor teor de biodiesel poderia caracterizar o inciso XI; pareceres da PFN permitem modular a revogação",
+     "confianca": null
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o voto do relator",
+     "ts": "3:05:31",
+     "justificativa": "voto inteligente e pragmático; aguarda estudos da SFI sobre eventual súmula",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o voto do relator",
+     "ts": "3:08:07",
+     "justificativa": "caso complexo que envolve várias áreas; voto certeiro no conteúdo e na dosimetria",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "3:09:13",
+   "processo": "48610.227166/2024",
+   "interessado": "SFI (Superintendência de Fiscalização do Abastecimento)",
+   "assunto": "Plano Anual de Fiscalização de 2025 da SFI e direcionamentos aos núcleos de fiscalização do abastecimento",
+   "tema": [
+    "fiscalização e sanções",
+    "plano anual de fiscalização",
+    "abastecimento de combustíveis",
+    "julgamento de processos sancionadores",
+    "restrição orçamentária"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (4 votos), com ressalva do relator (meta de julgamento ampliada)",
+   "resumo_voto": "Aprova o plano de fiscalização 2025 e os direcionamentos, com ressalva do relator de ampliar a meta total de julgamento de processos para 4.840 (aumento de 10%); metas de ações direcionadas de 30% para 40% e fiscalização de campo de pouco mais de 11.000 ações.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova o plano com ressalva (meta de julgamento de 4.840 processos)",
+     "ts": "3:35:47",
+     "justificativa": "metodologia de 2024 acertada (acertividade +46%); 2025 deve focar inteligência no julgamento para reduzir passivo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha, incluindo o incremento proposto na meta de julgamento",
+     "ts": "3:37:09",
+     "justificativa": "parabeniza a SFI; pede parâmetros de estoque, produtividade e tempo de tramitação no julgamento; destaca o impacto da redução orçamentária de 20% e a subida na cadeia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "vota integralmente em conformidade com o relator, inclusive o incremento",
+     "ts": "3:46:56",
+     "justificativa": "fazer mais com menos; fiscalização como presença da ANP junto à sociedade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o voto do relator",
+     "ts": "3:52:46",
+     "justificativa": "saúda o esforço da SFI e a eficiência demonstrada",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "1 e 5 (numeração da pauta; legenda trouxe 'itens 1 e c') — processos de relatoria do diretor Bruno Caselli, conteúdo não detalhado",
+   "relator": "Bruno Caselli",
+   "motivo": "ausência do relator por motivos de saúde; retirada pelo art. 32, par. 1º, da IN 3/2020, com concordância dos três demais diretores",
+   "ts": "0:02:44"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática sem separação de falantes: votos de seguidores localizados pela ordem de votação (Daniel Maia, Symone Araújo, Saboia; em itens relatados por Fernando Moura ou Symone Araújo o relator vota antes); ts aproximados.",
+  "Presidente da sessão: Rodolfo Saboia, Diretor-Geral (identificado na abertura e em data/anp/mandatos.json, mandato até 22/12/2024); nome canônico 'Saboia'.",
+  "A legenda grafa Simone Araújo; adotado o nome canônico Symone Araújo.",
+  "Números de processo parciais e passíveis de erro da legenda (ex.: 48610.238241/2023, 48600.202271/2021, 48610.231841/2022); valores e percentuais podem estar distorcidos.",
+  "Item 1 não identificado na legenda (retirado); 'item 5' retirado pelos mesmos motivos; o título original do vídeo cita número 1151, a fala final diz 'número 111' (erro da legenda).",
+  "Item 8: voto de Fernando Moura, Daniel Maia e Saboia curtos e ts aproximados; item 8 e 'acompanha' de Saboia com confiança baixa.",
+  "Item da ata (aprovação da ata e resoluções) não foi tratado como item deliberativo; consta nas observações.",
+  "Item 9: nota técnica e valores (R$ 62.000, 1,2% de biodiesel) conforme a leitura em voz alta do relator, sujeitos a erro da legenda."
+ ]
+}
