@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **165** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/audiencia: 9; 2025/audiencia: 13; 2024/audiencia: 9; 2023/audiencia: 14; 2022/workshop: 2; 2022/audiencia: 9; 2021/audiencia: 3; 2020/diretoria: 14; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 19; 2019/audiencia: 2; 2018/diretoria: 19; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
+Total: **153** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/audiencia: 9; 2025/audiencia: 13; 2024/audiencia: 9; 2023/audiencia: 14; 2022/workshop: 2; 2022/audiencia: 9; 2021/audiencia: 3; 2020/diretoria: 2; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 19; 2019/audiencia: 2; 2018/diretoria: 19; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
 
 - 2109-12-02 · diretoria · 520ª Reunião da Diretoria Colegiada - 02/12/2109 · https://www.youtube.com/watch?v=zL7CWqK8-YI · **legenda desativada/inexistente no YouTube**
 - 2026-11-17 · audiencia · Public Hearing No. 71 · https://www.youtube.com/watch?v=5VPSNQefe5Y · **ainda não baixado (rodar a coleta no Mac)**
@@ -70,19 +70,7 @@ Total: **165** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/a
 - 2020-10-22 · audiencia · Tutorial: Consulta Pública nº 81 - Atualização do Rol de Procedimentos e Eventos · https://www.youtube.com/watch?v=ccVAnznxQlk · **ainda não baixado (rodar a coleta no Mac)**
 - 2020-09-18 · diretoria · 17a Reuniao Extraordinaria da Diretoria Colegiada resumo 02 · https://www.youtube.com/watch?v=9R7cbJ_tsLU · **transcrição sem fala útil (1440 caracteres; só música/ruído)**
 - 2020-07-24 · audiencia · Audiência Pública nº 16 · https://www.youtube.com/watch?v=DnLNuu6hNJM · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-06-10 · diretoria · 528ª Reunião Ordinária de Diretoria Colegiada parte 2 · https://www.youtube.com/watch?v=51zAg2ajCT0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-06-09 · diretoria · 528ª Reunião Ordinária de Diretoria Colegiada parte 1 · https://www.youtube.com/watch?v=p6LiJxG1cA8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-05-14 · diretoria · 10ª Reunião Extraordinária de Diretoria Colegiada · https://www.youtube.com/watch?v=HD--sN4-aWY · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-05-12 · diretoria · 527ª Reunião Ordinária de Diretoria Colegiada · https://www.youtube.com/watch?v=Li58VCmPrqU · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-04-30 · diretoria · Reunião Extraordinária da CAMSS - Ações do Setor de Saúde Suplementar Frente à C · https://www.youtube.com/watch?v=2Bz9-VT4aPU · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-04-28 · diretoria · 526ª Reunião Ordinária de Diretoria Colegiada · https://www.youtube.com/watch?v=NFrqvdt5UHM · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-04-08 · diretoria · 525ª Reunião Ordinária de Diretoria Colegiada · https://www.youtube.com/watch?v=m5igaoqjmQM · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-03-31 · diretoria · 6ª Reunião Extraordinária de Diretoria Colegiada   ANS · https://www.youtube.com/watch?v=T7QxqSeO2RU · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-03-26 · diretoria · 4ª Reunião Extraordinária de Diretoria Colegiada · https://www.youtube.com/watch?v=AyQHcBRd94I · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-03-20 · diretoria · 524ª Reunião da Diretoria Colegiada - 20/03/2020 · https://www.youtube.com/watch?v=aUqq8irZWho · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-03-16 · diretoria · 3 Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=bhN0ApmlnD4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-03-04 · diretoria · 523° Reunião da Diretoria Colegiada - 04/03/2020 · https://www.youtube.com/watch?v=7fRjJ1rtVq4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-02-12 · diretoria · 522° Reunião da Diretoria Colegiada - 12/02/2020 · https://www.youtube.com/watch?v=NO3yXrtBg0E · **ainda não baixado (rodar a coleta no Mac)**
+- 2020-03-16 · diretoria · 3 Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=bhN0ApmlnD4 · **legenda desativada/inexistente no YouTube**
 - 2019-12-17 · diretoria · 521ª Reunião de Diretoria Colegiada - 17/12/2019 · https://www.youtube.com/watch?v=bDgVw_PVrR0 · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-10-31 · diretoria · 518ª Reunião da Diretoria Colegiada - 31/10/2019 · https://www.youtube.com/watch?v=YLeTJwtn8tw · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-10-10 · diretoria · 517° Reunião de Diretoria Colegiada - 10/10/2019 · https://www.youtube.com/watch?v=jecIK4_GPyU · **ainda não baixado (rodar a coleta no Mac)**

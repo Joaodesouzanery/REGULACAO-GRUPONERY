@@ -20,7 +20,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2022 | audiencia | 9 | 0 | 0 |
 | 2021 | diretoria | 29 | 29 | 0 |
 | 2021 | audiencia | 3 | 0 | 0 |
-| 2020 | diretoria | 33 | 20 | 0 |
+| 2020 | diretoria | 33 | 32 | 0 |
 | 2020 | audiencia | 2 | 0 | 0 |
 | 2019 | workshop | 2 | 0 | 0 |
 | 2019 | diretoria | 19 | 0 | 0 |
@@ -214,5 +214,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2020-07-16 · 530ª Reunião da Diretoria Colegiada · `Yk3-6kQmtHw`
 - 2020-06-25 · 529ª Reunião Ordinária de Diretoria Colegiada · `oGnldqbArpo`
 - 2020-06-15 · 14ª Reunião Extraordinária de Diretoria Colegiada da Agência Nacional  · `vi-WW8-9sYg`
+- 2020-06-10 · 528ª Reunião Ordinária de Diretoria Colegiada parte 2 · `51zAg2ajCT0`
+- 2020-06-09 · 528ª Reunião Ordinária de Diretoria Colegiada parte 1 · `p6LiJxG1cA8`
+- 2020-05-14 · 10ª Reunião Extraordinária de Diretoria Colegiada · `HD--sN4-aWY`
+- 2020-05-12 · 527ª Reunião Ordinária de Diretoria Colegiada · `Li58VCmPrqU`
+- 2020-04-30 · Reunião Extraordinária da CAMSS - Ações do Setor de Saúde Suplementar  · `2Bz9-VT4aPU`
+- 2020-04-28 · 526ª Reunião Ordinária de Diretoria Colegiada · `NFrqvdt5UHM`
+- 2020-04-08 · 525ª Reunião Ordinária de Diretoria Colegiada · `m5igaoqjmQM`
+- 2020-03-31 · 6ª Reunião Extraordinária de Diretoria Colegiada   ANS · `T7QxqSeO2RU`
+- 2020-03-26 · 4ª Reunião Extraordinária de Diretoria Colegiada · `AyQHcBRd94I`
+- 2020-03-20 · 524ª Reunião da Diretoria Colegiada - 20/03/2020 · `aUqq8irZWho`
+- 2020-03-04 · 523° Reunião da Diretoria Colegiada - 04/03/2020 · `7fRjJ1rtVq4`
+- 2020-02-12 · 522° Reunião da Diretoria Colegiada - 12/02/2020 · `NO3yXrtBg0E`
 
-Vídeos sem legenda registrados: 1 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 2 (ver `data/sem_legenda.jsonl`).
