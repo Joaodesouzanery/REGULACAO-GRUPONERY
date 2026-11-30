@@ -48,7 +48,7 @@ def comparar():
             rg = ("unanim" if re.search(r"unanim", _r, re.I) else "maioria" if re.search(r"maioria|vencid|\d\s*x\s*\d|\d\s*a\s*\d", _r, re.I) else "vista" if re.search(r"vista", _r, re.I)
                   else "outro" if re.search(r"retirad|sobrestad|dilig|sigilo|adiad", _r, re.I)
                   else ("maioria" if _div else "unanim") if re.search(r"aprovad|referendad|deferid|indeferid|homologad|nos termos do voto|consenso|sem diverg", _r, re.I) else "outro")
-            rr = r.get("resultado_tipo", "outro")
+            rr = {"unanime": "unanim", "unânime": "unanim"}.get(r.get("resultado_tipo", "outro"), r.get("resultado_tipo", "outro"))
             n["resultado_total"] += 1; n["resultado_ok"] += (rg == rr); rows.append([ano, r["video_id"], r["item_id"], "resultado", rg, rr])
             for dn, gv in g["votos"].items():
                 rv = r.get("votos", {}).get(dn)
