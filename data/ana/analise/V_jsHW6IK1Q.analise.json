@@ -1,0 +1,76 @@
+{
+  "meta": {"video_id": "V_jsHW6IK1Q", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "961", "data": "2026-11-03", "formato": "presencial",
+    "presidente_da_sessao": "Cristiane Battiston (Diretora-Presidente interina)",
+    "diretores_presentes": ["Cristiane Battiston", "Larissa Rêgo", "Ana Fioreze", "Leonardo Silva"],
+    "ausentes": [],
+    "observacoes": ["Aberta às 16h e encerrada às 16h50 de 03/11/2026; quórum máximo (quatro diretores presentes); sem pedidos de sustentação oral.", "Três itens com decisão unânime: dois referendos de CERTOH, um referendo de resolução (nota técnica 40/2026) e uma norma de referência (reuso não potável): total de quatro itens.", "Ana Paula Fioreze atua como diretora interina (mandato de substituição); canonizada como Ana Fioreze."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:12:17",
+      "processo": "0250186/2026", "interessado": "Ministério da Integração e do Desenvolvimento Regional (MIDR)",
+      "assunto": "Referendo de decisão do diretor-presidente: emissão de Certificado de Avaliação de Sustentabilidade da Obra Hídrica (CERTOH) ao MIDR para o Ramal do Piancó (PISF, eixo norte)",
+      "tema": ["CERTOH / certificado de sustentabilidade de obra hídrica", "infraestrutura hídrica", "PISF / transposição do São Francisco", "referendo"],
+      "relator": "Cristiane Battiston", "resultado": "decisão referendada por unanimidade",
+      "resumo_voto": "Requisitos do Decreto 4.024/2001 e da Resolução ANA 194/2002 atendidos (parecer técnico 11/2026 da SRB); canal de cerca de 18,97 km, 4 m3/s, 37 municípios da Paraíba; operação pela União, custeada pela Paraíba por adicional tarifário; favorável à emissão desde que sanadas as questões do item 28 do parecer da Procuradoria.",
+      "votos": [
+        {"diretor": "Cristiane Battiston", "voto": "relatora, favorável ao referendo", "ts": "0:20:39", "justificativa": "áreas técnicas competentes e critérios do Decreto 4.024/2001; condiciona ao saneamento das questões da PFE (item 28)", "confianca": "alta"},
+        {"diretor": "Larissa Rêgo", "voto": "referenda a decisão", "ts": "0:21:39", "confianca": "baixa"},
+        {"diretor": "Ana Fioreze", "voto": "de acordo com o referendo", "ts": "0:21:48", "confianca": "baixa"},
+        {"diretor": "Leonardo Silva", "voto": "de acordo com o referendo", "ts": "0:21:51", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:21:51",
+      "processo": "02501003098/2025", "interessado": "Entidades reguladoras infranacionais (ERIs) de saneamento",
+      "assunto": "Referendo de resolução que aprova a divulgação da Nota Técnica 40/2026 da SSB sobre adequação das tabelas tarifárias de água e esgoto à extinção de PIS/Pasep e Cofins e à CBS a partir de 01/01/2027 (reforma tributária)",
+      "tema": ["saneamento", "tarifas de água e esgoto", "reforma tributária (CBS)", "regulação normativa", "referendo"],
+      "relator": "Ana Fioreze", "resultado": "aprovado por unanimidade (referendo), com revisão do item 5.3 da nota técnica",
+      "resumo_voto": "Nota de caráter orientativo, não é norma de referência; orienta desoneração das tabelas antes de 01/01/2027. Fato novo: TCU aprovou em 28/10 a alíquota de referência da CBS de 2027 em 11,3% (estimativa anterior 9,21%; PIS/Cofins 9,25%), exigindo rever o item 5.3; processo volta à SSB, demais termos mantidos.",
+      "votos": [
+        {"diretor": "Ana Fioreze", "voto": "relatora, favorável à aprovação/referendo; recomenda retorno à SSB para rever o item 5.3", "ts": "0:25:00", "justificativa": "competência da ANA para unidade regulatória e segurança jurídica; caráter orientativo; fato superveniente do TCU", "confianca": "alta"},
+        {"diretor": "Leonardo Silva", "voto": "acompanha a relatora e referenda a decisão anterior", "ts": "0:28:02", "confianca": "baixa"},
+        {"diretor": "Larissa Rêgo", "voto": "acompanha a relatora, com proposta adicional", "ts": "0:28:16", "justificativa": "propõe que os canais de divulgação da nota técnica citem a decisão do TCU e informem que o item será revisto", "confianca": "baixa"},
+        {"diretor": "Cristiane Battiston", "voto": "referenda a decisão", "ts": "0:28:45", "justificativa": "comenta que o referendo foi prudente por causa do prazo, mesmo com a revisão agora necessária", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:29:19",
+      "processo": "02501002069/2026", "interessado": "CODERSE (Companhia de Desenvolvimento Regional de Sergipe)",
+      "assunto": "Referendo: emissão de CERTOH para o Sistema de Adução do Alto Sertão Sergipano (adutora do leite), captação em Xingó, Canindé de São Francisco/SE, dessedentação animal",
+      "tema": ["CERTOH / certificado de sustentabilidade de obra hídrica", "infraestrutura hídrica", "dessedentação animal", "outorga preventiva", "referendo"],
+      "relator": "Cristiane Battiston", "resultado": "decisão referendada por unanimidade",
+      "resumo_voto": "Investimento de cerca de R$ 618 milhões (novo PAC), 4 municípios e cerca de 115 mil habitantes; outorga preventiva 10.872/2026; requisitos hídricos e operacionais verificados. Área técnica alertou para riscos de sustentabilidade futura (custo do transporte por caminhão-pipa, crescimento otimista do rebanho; sugestão de duas etapas). Favorável, desde que sanadas as questões do item 23 do parecer da PFE; parecer técnico 12 enviado ao empreendedor.",
+      "votos": [
+        {"diretor": "Cristiane Battiston", "voto": "relatora, favorável à emissão", "ts": "0:38:48", "justificativa": "segurança hídrica na bacia leiteira da agricultura familiar sergipana; ressalvas da área técnica a considerar", "confianca": "alta"},
+        {"diretor": "Larissa Rêgo", "voto": "acompanha a relatora", "ts": "0:39:30", "confianca": "baixa"},
+        {"diretor": "Ana Fioreze", "voto": "favorável, referenda", "ts": "0:39:48", "confianca": "baixa"},
+        {"diretor": "Leonardo Silva", "voto": "favorável, referenda", "ts": "0:39:51", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:40:01",
+      "processo": "025013545/224 (número incerto na legenda)", "interessado": "Entidades reguladoras infranacionais e prestadores de esgotamento sanitário",
+      "assunto": "Relatório de Análise das Contribuições (RAC) e ato normativo final: norma de referência com diretrizes para reuso não potável de água proveniente de efluentes de esgotamento sanitário",
+      "tema": ["saneamento", "norma de referência", "reuso de água", "regulação normativa (consulta pública, AIR, agenda regulatória)"],
+      "relator": "Ana Fioreze", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Quarta e última etapa do processo normativo (Res. ANA 186/2024); Consulta Pública 11/2025 com 645 contribuições, 161 acatadas total ou parcialmente; PFE sem óbices, ajustes acolhidos. Aprova o RAC (relatório 3/2026) e a minuta com vigência em 01/01/2027; norma complementa a resolução conjunta CNRH/Conama sobre reuso.",
+      "votos": [
+        {"diretor": "Ana Fioreze", "voto": "relatora, aprova RAC e norma de referência", "ts": "0:56:39", "justificativa": "processo conforme o manual de atos regulatórios; elevada qualidade técnica e ampla participação social; vigência em 01/01/2027", "confianca": "alta"},
+        {"diretor": "Cristiane Battiston", "voto": "acompanha a relatora", "ts": "0:58:29", "justificativa": "elogia a equipe e o processo participativo; vê o esgoto como fonte de água; agradece à relatora por acolher considerações suas", "confianca": "media"},
+        {"diretor": "Larissa Rêgo", "voto": "acompanha a relatora", "ts": "0:59:34", "confianca": "media"},
+        {"diretor": "Leonardo Silva", "voto": "acompanha a relatora", "ts": "0:59:38", "justificativa": "parabeniza a relatora e a equipe; tema aguardado há quase 20 anos, em articulação com CNRH e Conama", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: nomes, números de processo e valores podem estar errados (item 4: número do processo ilegível; CODERSE aparece como Coderce/Coder).",
+    "Quem fala em cada voto é inferido: os rótulos {..} da legenda estão trocados em alguns trechos (ex.: Christianne Dias aparece rotulada em fala do secretário-geral). O quarto diretor presente não é nomeado na abertura; atribuído a Leonardo Silva por exclusão (único diretor titular da lista fora Cristiane, Larissa e Ana Fioreze), confiança baixa.",
+    "Os minutos dos votos de seguidores são aproximados.",
+    "Ana Paula Fioreze atua como diretora interina (substituição até 01/01/2027); o cargo de Diretor-Presidente está vago, com Cristiane Battiston como interina.",
+    "Os itens 1 a 3 são referendos de decisões já tomadas (diretor-presidente ou colegiado em ato anterior); a decisão original não está nesta gravação."
+  ]
+}

@@ -1,0 +1,551 @@
+{
+ "meta": {
+  "video_id": "CdvXfMs6Mb4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1192",
+  "data": "2026-10-09",
+  "formato": "presencial",
+  "presidente_da_sessao": "Artur Neto (Diretor-Geral)",
+  "diretores_presentes": [
+   "Artur Neto",
+   "Symone Araújo",
+   "Daniel Maia",
+   "Fernando Moura",
+   "Pietro Mendes"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "10 itens na sessão pública; 8 deliberados (todos unânimes) e 1 (item 9) retirado por vista de Symone Araújo; item 10 unânime.",
+   "Reunião de 5h; após o item 10 (≈2:46) segue comunicados: Daniel Maia relata visitas aos centros regionais de fiscalização do abastecimento; Pietro Mendes comunica audiência pública do GESEL em 21/10/2026 e parabeniza pelo leilão de oferta permanente (partilha); a partir de ≈3:08 há despedidas de Daniel Maia, que deixa a diretoria (ele fala por último); Fernando Moura menciona nova despedida em 30 dias (provável saída de Cláudio Jorge/outro diretor, incerto); ANP escolhida para sediar o 10º Fórum Mundial de Reguladores de Energia em 2029. Encerramento em ≈4:51.",
+   "Primeira RD presencial na nova sala de reuniões da diretoria, segundo Symone Araújo.",
+   "Presentes também: subprocurador-chefe Marcos Portela, ouvidora interina Úrsula Barcelos, superintendente de Governança e Estratégia Rafael Moura."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:13",
+   "processo": "48610.207988/2025",
+   "interessado": "STM (unidade autora)",
+   "assunto": "Proposta de revisão da Resolução ANP 917/2023 (credenciamento de instituições de pesquisa para projetos de PD&I), ação 1.15 da Agenda Regulatória 2025/2026; RIR, consulta pública de 45 dias e audiência pública sobre minuta substitutiva; retorno de pedido de vista",
+   "tema": [
+    "regulação normativa",
+    "PD&I",
+    "credenciamento de ICT",
+    "agenda regulatória",
+    "AIR"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (com sugestão complementar da diretora Symone Araújo incorporada)",
+   "resumo_voto": "Adota alternativa de credenciamento prévio simplificado (aspectos jurídico-institucionais, infraestrutura via bases públicas); aprova o RIR e a consulta/audiência pública; incorpora proposta de Symone Araújo para a STM avaliar, durante a consulta, mecanismos de credenciamento ainda mais simples, célere, cadastral e automatizado.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:25:27",
+     "confianca": "alta",
+     "justificativa": "simplificar e desburocratizar o credenciamento; endossa a sugestão da vista de Symone Araújo"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:30:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:30:25",
+     "confianca": "alta",
+     "justificativa": "racionalidade de simplificação; isenção do pré-cadastramento faz sentido; quanto mais leve a etapa prévia, mais tempo para o que importa"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator (com proposta complementar)",
+     "ts": "0:31:48",
+     "confianca": "alta",
+     "justificativa": "tratamento isonômico com empresas brasileiras, redução de barreira, evitar duplicidade, alocar responsabilidade no agente regulado; apenas 2% dos recursos de PD&I em ICTs da região Norte; fiscalizações de PD&I atrasadas desde 2018"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "0:39:43",
+     "confianca": "alta",
+     "justificativa": "desburocratização e avanço em PD&I"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:39:43",
+   "processo": "48610.224943/2026",
+   "interessado": "B3 S.A. - Brasil, Bolsa, Balcão",
+   "assunto": "Credenciamento da B3 como entidade registradora de Certificado de Garantia de Origem de Biometano (CGOB), nos termos da Resolução ANP 996/2026",
+   "tema": [
+    "biometano",
+    "certificado de garantia de origem (CGOB)",
+    "credenciamento",
+    "descarbonização",
+    "Combustível do Futuro"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "STM atesta cumprimento dos requisitos (NT 272/2026, DPD 38/2026); B3 já é entidade registradora única do RenovaBio; passam a ser três entidades registradoras.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova",
+     "ts": "0:39:43",
+     "confianca": "alta",
+     "justificativa": "ampliar entidades registradoras dá robustez, resiliência e transparência à infraestrutura de mercado do CGOB"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "0:46:23",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a relatora",
+     "ts": "0:46:31",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora",
+     "ts": "0:46:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora",
+     "ts": "0:46:40",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:46:40",
+   "processo": "48610.205188/2026",
+   "interessado": "ISL Soluções Logísticas Ltda.",
+   "assunto": "Autorização de construção de terminal terrestre (líquidos a granel: etanol, derivados, biodiesel; ~73.000 m3) em Paulínia/SP, com base na Resolução ANP 52/2015; unidade autora SIM",
+   "tema": [
+    "autorização de terminal terrestre",
+    "armazenamento de combustíveis",
+    "entendimento consolidado / circuito deliberativo",
+    "Paulínia (SP)"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a autorização de construção e registra entendimento consolidado, apto a circuito deliberativo; primeiros itens trazidos ao colegiado após alteração regimental.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:47:26",
+     "confianca": "alta",
+     "justificativa": "matéria de entendimento consolidado, pode ir a circuito deliberativo"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:48:46",
+     "confianca": "alta",
+     "justificativa": "informa que a minuta de revisão da Res. 52 virá na próxima RD, propondo eliminar a autorização de construção"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:49:58",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha totalmente o relator",
+     "ts": "0:50:03",
+     "confianca": "alta",
+     "justificativa": "saúda a notícia sobre a revisão da Res. 52"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "0:50:20",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:50:20",
+   "processo": "48610.21002/2026",
+   "interessado": "Viesa Gás Ltda.",
+   "assunto": "Autorização para exercício da atividade de carregamento de gás natural, Resolução ANP 51/2013; unidade autora SIM",
+   "tema": [
+    "gás natural",
+    "autorização de carregamento",
+    "entendimento consolidado / circuito deliberativo"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Requisitos atendidos; autorização permite contratar capacidade de transporte em gasoduto e participar de chamadas públicas; matéria apta a circuito deliberativo.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:51:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "0:51:57",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:52:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:52:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "0:52:09",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:52:09",
+   "processo": "48610.216445/2026",
+   "interessado": "empresa não identificada (transporte aquaviário no Amazonas)",
+   "assunto": "Autorização para transporte a granel de petróleo, derivados, gás natural e biocombustíveis por meio aquaviário (navegação interior restrita ao Amazonas), Resolução ANP 811/2020; unidade autora SIM",
+   "tema": [
+    "transporte aquaviário",
+    "navegação interior",
+    "Amazonas",
+    "entendimento consolidado / circuito deliberativo"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Requisitos atendidos; processo de entendimento consolidado, apto a circuito deliberativo.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:52:47",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "0:53:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:53:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:53:51",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "0:53:54",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:53:54",
+   "processo": "48610.21790/2026",
+   "interessado": "empresa não identificada (importação de gás natural)",
+   "assunto": "Autorização para exercício da atividade de importação de gás natural (Lei 14.134/2021; Portaria MME 232/2022 revogada usada como referência); unidade autora SIM",
+   "tema": [
+    "gás natural",
+    "importação de gás natural",
+    "Lei do Gás",
+    "CNPE",
+    "delegação de competência"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a outorga e registra entendimento consolidado; observa que a ANP usa como referência portaria revogada do MME e que se aguardam diretrizes do CNPE; a autorização tem base no art. 19 da Lei 14.134/2021.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:54:28",
+     "confianca": "alta",
+     "justificativa": "há discussão sobre norma própria da ANP, aguardando diretrizes do comitê de monitoramento do gás"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:56:01",
+     "confianca": "alta",
+     "justificativa": "decreto do programa Gás para Empregar permite autorizações individuais até regulação definitiva; trazer ao colegiado revelou o problema"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:57:39",
+     "confianca": "alta",
+     "justificativa": "a retomada da competência pela diretoria expõe questões como a portaria revogada, mesmo com sobrecarga inicial"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha totalmente o relator",
+     "ts": "0:58:54",
+     "confianca": "alta",
+     "justificativa": "defende que a competência retorne ao colegiado enquanto não houver regulação/diretrizes do CNPE; transparência e previsibilidade, sem atraso"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "1:02:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:02:43",
+   "processo": "48610.232670/2025",
+   "interessado": "SDL (unidade autora); distribuidores de combustíveis",
+   "assunto": "Retomada da vedação à venda de biodiesel entre distribuidores (congêneres), art. 18 §1º da Resolução ANP 950/2023; vedação por 24 meses a partir de 1/11/2026 e determinação à SDL de estudar solução permanente",
+   "tema": [
+    "biodiesel",
+    "distribuição de combustíveis",
+    "vedação entre congêneres",
+    "bionotas / rastreabilidade",
+    "fiscalização",
+    "agenda regulatória"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade, com alteração do item 5 (determinar à SDL que adote medidas para que a diretoria possa deliberar de forma definitiva em até 24 meses)",
+   "resumo_voto": "Vedação anterior (maio/2025 a junho/2026) por bionotas sem produto físico; NT 4/2026 da SDL e dados do PMQC recomendam manter; sem críticas do mercado. Debate sobre 12 x 24 meses e sobre prazo para solução permanente; consenso: vedação por 24 meses e SDL deve viabilizar deliberação definitiva em até 24 meses.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova (ajusta item 5)",
+     "ts": "1:04:18",
+     "confianca": "alta",
+     "justificativa": "proposta da SDL de 24 meses; inclui sugestão de Symone Araújo; vedação por 24 meses e item 5 reescrito após debate; zero impacto em abastecimento e preço"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha, defende 24 meses e vedação permanente",
+     "ts": "1:11:13",
+     "confianca": "media",
+     "justificativa": "convencido de que a restrição deve ser permanente; SDL sobrecarregada; propôs retirar o inciso 5 e manter 24 meses (atribuição por inferência da legenda)"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "aprova com ajuste, propôs reavaliação em 12 meses",
+     "ts": "1:13:13",
+     "confianca": "media",
+     "justificativa": "em 12 meses a SDL deve chegar a proposta de revisão regulatória; prazo de 24 meses daria sinal fraco ao mercado; consenso final no item 5"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha com a redação ajustada",
+     "ts": "1:47:20",
+     "confianca": "baixa",
+     "justificativa": "vedação deve ser permanente, quanto menos tempo melhor para a SDL propor solução (fala por volta de 1:25:12, atribuição incerta)"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator, aprovado com alteração",
+     "ts": "1:47:27",
+     "confianca": "media",
+     "justificativa": "conduz a busca de consenso: vedado por 24 meses e processo regulatório a ser deliberado pela diretoria"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:47:27",
+   "processo": "48610.223771/2025",
+   "interessado": "Repsol Sinopec Brasil S.A. (recorrente); Prio Forte S.A.; Petrobras; Equinor",
+   "assunto": "Pedido de reconsideração da Repsol Sinopec contra a Decisão de Diretoria 325/2026 (circuito deliberativo), que aprovou a Declaração de Autorização de Início da Atividade Antecipada (DAIA) da Prio Forte na jazida compartilhada de Arapuçá (Albacora Leste e Roncador); unidade autora SDP",
+   "tema": [
+    "exploração e produção",
+    "jazida compartilhada",
+    "individualização da produção",
+    "recursos administrativos",
+    "DAIA / atividade antecipada"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (pedido conhecido e indeferido; mantida a DD 325/2026)",
+   "resumo_voto": "Alegações de cerceamento (NT 30 sem acesso) e de alcance indevido da liminar judicial afastadas; autorização restrita a atividades preparatórias (completação e infraestrutura submarina), sem aprovar PD nem produção; Procuradoria (parecer 231) concorda; sem fatos novos.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, conhece e indefere",
+     "ts": "1:48:07",
+     "confianca": "alta",
+     "justificativa": "área técnica e Procuradoria enfrentaram todas as questões; recurso sem fatos novos"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:56:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:56:16",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:56:21",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "1:56:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:56:49",
+   "processo": "48610.212964/2024",
+   "interessado": "IBP; Petrobras; SSO (unidade autora)",
+   "assunto": "Pedidos de reconsideração do IBP e da Petrobras contra a Decisão de Diretoria 277/2025 (RD 1159), que aprovou as súmulas/enunciados 4, 5, 6 e 7 de 2025 sobre risco grave e iminente (RGI) em integridade mecânica (prática de gestão 13 do SGSO, Res. ANP 43/2007); voto do relator pela revogação de ofício; pedido de vista",
+   "tema": [
+    "segurança operacional (SGSO)",
+    "súmulas / enunciados",
+    "risco grave e iminente",
+    "interdição",
+    "integridade mecânica",
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "IBP / Petrobras"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "retirado de pauta por pedido de vista da diretora Symone Araújo (sem deliberação)",
+   "resumo_voto": "Relator: não conhecer os pedidos (art. 19, III da Portaria ANP 265/2020, ato geral e abstrato, como SSO e Procuradoria); revogar de ofício, com efeitos prospectivos, as súmulas 4 a 7/2025 por divergência de mérito (gatilhos prescritivos de interdição vs modelo baseado em desempenho); preservar atos e interdições anteriores e a competência de caracterizar RGI no caso concreto; determinar que SSO discuta o tema na revisão da Res. 43/2007 (inclui consulta e audiência públicas). Antes, Symone Araújo registra intenção de pedir vista com base no voto do relator.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, vota por não conhecer e revogar as súmulas 4 a 7",
+     "ts": "1:57:14",
+     "confianca": "alta",
+     "justificativa": "enunciados vinculantes tiram do operador a responsabilidade primária e restringem a avaliação técnica do auditor; regime de desempenho e safety case; revisão da Res. 43 é o foro adequado; 18 interdições anteriores permanecem válidas"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "pede vista",
+     "ts": "2:36:46",
+     "confianca": "alta",
+     "justificativa": "pedido de vista com base no art. 45 da IN 24/2026; pretende devolver rapidamente, sem usar os 30 dias"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "não antecipa voto",
+     "ts": "2:37:57",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "não antecipa voto",
+     "ts": "2:37:57",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "2:37:57",
+   "processo": "48610.235006/2025",
+   "interessado": "Shell Brasil",
+   "assunto": "Recurso administrativo da Shell contra a Decisão de Diretoria 346/2026, que indeferiu a exoneração do PEM remanescente e a extinção dos contratos de concessão dos blocos BAR-M-298 R11 e BAR-M-340 R11 (cláusula 31.5, pedido fora do prazo de 90 dias); unidade autora SEP; retorno de retirada de pauta",
+   "tema": [
+    "exploração e produção",
+    "concessão (11ª rodada)",
+    "programa exploratório mínimo (PEM)",
+    "licenciamento ambiental",
+    "recursos administrativos",
+    "Penflex (Res. 983/2025)"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade (recurso conhecido e não provido; mantida a DD 346/2026)",
+   "resumo_voto": "Contratos suspensos desde out/2019 por atraso no licenciamento; pedido de exoneração apresentado em dez/2025, após o prazo de 90 dias contado dos 5 anos de suspensão (out/2024); espera pela regulamentação (Res. 983/2025) foi opção empresarial; Procuradoria (parecer 239/2026) concorda.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:39:01",
+     "confianca": "alta",
+     "justificativa": "prazo da cláusula é requisito contratual, não mera formalidade; flexibilizar seria aplicação parcial da cláusula"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:45:28",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "2:45:31",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:45:39",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "2:45:42",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "9",
+   "processo": "48610.212964/2024",
+   "motivo": "pedido de vista de Symone Araújo, sem prazo fixo (promete devolver rapidamente)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros de nome e número; números de processo e valores são aproximados.",
+  "Atribuição de falantes inferida pelo contexto; no item 7 (debate longo sem identificação) as falas de Pietro Mendes, Symone Araújo e Fernando Moura foram atribuídas por inferência e o voto de Fernando Moura tem ts aproximado, confiança baixa.",
+  "Votos de quem apenas acompanha o relator têm ts aproximado.",
+  "O DG na legenda aparece como Arturo Wat/Artur Neto e Simone Araújo como Symone Araújo; normalizados pela lista da agência.",
+  "Item 9: Daniel Maia e Fernando Moura declinaram antecipar voto; Artur Neto não votou (processo em vista).",
+  "Cláudio Jorge aparece só como rótulo de falante na legenda (e citado como ex-diretor na despedida); não estava presente.",
+  "Os pronunciamentos finais (comunicados e despedidas, ≈2:46 a 4:51) não foram itemizados."
+ ]
+}

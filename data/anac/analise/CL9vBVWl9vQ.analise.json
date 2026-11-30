@@ -1,0 +1,138 @@
+{
+ "meta": {
+  "video_id": "CL9vBVWl9vQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "5ª reunião deliberativa",
+  "data": "2025-03-25",
+  "formato": "presencial/transmitida",
+  "presidente_da_sessao": "não identificado",
+  "diretores_presentes": [
+   "Luiz Ricardo",
+   "Tiago Pereira",
+   "Mariana Altoé"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão das 14:41 às 15:10; 1 item de pauta e 1 extrapauta, ambos unânimes.",
+   "Diretora Mariana Altoé é saudada por voltar à diretoria em nova posição.",
+   "Quem preside não é nomeado na legenda (diretor presidente); sua adesão aos votos fica como não identificado.",
+   "Adriano Miranda (diretor substituto) vota nos dois itens; fora da lista canônica, registrado como dito."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:17:30",
+   "processo": "contrato de concessão 002/ANAC/2014 (BH Airport)",
+   "interessado": "Concessionária do Aeroporto Internacional de Confins S.A. (BH Airport)",
+   "assunto": "Recurso administrativo contra decisão que indeferiu pedido de suspensão cautelar da obrigação de pagar a contribuição extraordinária de 2024 (postergação de investimento da segunda pista)",
+   "tema": [
+    "concessão de aeroporto",
+    "reequilíbrio econômico-financeiro",
+    "medida cautelar",
+    "recursos administrativos",
+    "aeroporto de Confins"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade; recurso conhecido e desprovido, mantido o indeferimento da cautelar",
+   "resumo_voto": "Limita a análise ao cabimento da cautelar; concorda com área técnica e Procuradoria quanto à ausência de fumaça do bom direito e de perigo da demora; nega provimento e devolve autos à área competente. Mérito do reequilíbrio fica pendente.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, nega provimento",
+     "ts": "0:21:30",
+     "confianca": "alta",
+     "justificativa": "ausência dos pressupostos da cautelar (fumus boni iuris e periculum in mora); plausibilidade não supre urgência; teoria da imprevisão controversa; concorda com área técnica e Procuradoria"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "voto": "acompanha o relator",
+     "ts": "0:24:59",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Adriano Miranda",
+     "voto": "acompanha o relator",
+     "ts": "0:25:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:25:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator (presidente da sessão)",
+     "ts": "0:25:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:25:35",
+   "processo": "não identificado (recurso contra Ofício 103/2025/SAS/ANAC; extrapauta, art. 39 da IN 16/2020)",
+   "interessado": "Passaredo Transportes Aéreos S.A. (VoePass)",
+   "assunto": "Recurso contra indeferimento de waiver de slots em Guarulhos e Congonhas (Winter 24 e Summer 25) após suspensão cautelar do COA",
+   "tema": [
+    "slots",
+    "waiver de slots",
+    "suspensão cautelar de COA",
+    "segurança operacional",
+    "empresas aéreas",
+    "Resolução 682/2022",
+    "recursos administrativos",
+    "aeroportos de Guarulhos e Congonhas"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Mantém indeferimento do waiver, pois a suspensão do COA decorre de fatores da própria empresa; afasta o bis in idem; rejeita a retomada imediata dos slots (art. 42, II da Res. 682 é faculdade), mas determina monitoramento contínuo do índice de regularidade pela SAS e possibilidade de retomar e redistribuir se a meta ficar inatingível; dispensa consulta à Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "0:29:00",
+     "confianca": "alta",
+     "justificativa": "suspensão cautelar decorre de ações ou omissões da própria empresa; suspensão cautelar e perda de slots têm naturezas distintas (sem bis in idem); retomada imediata seria precipitada, mas ociosidade de infraestrutura escassa exige monitoramento rigoroso"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "voto": "acompanha o relator",
+     "ts": "0:45:48",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Adriano Miranda",
+     "voto": "acompanha o relator",
+     "ts": "0:45:52",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:45:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator (presidente da sessão)",
+     "ts": "0:46:00",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados (ex.: Passaredo/VoePass, Mariana Altoé escrita como Toé/Autó/Alué).",
+  "Adriano Miranda não consta da lista canônica do config; registrado como dito.",
+  "Presidente da sessão não nomeado; seu voto registrado como não identificado.",
+  "Número do processo do item 2 não dito; ts de votos de seguidores aproximados.",
+  "Ts do voto do relator no item 1 e do início do voto no item 2 aproximados."
+ ]
+}

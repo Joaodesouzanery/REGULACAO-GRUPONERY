@@ -1,0 +1,49 @@
+{
+  "meta": {"video_id": "ZuHcl1ahxSk", "fonte": "legenda automática do YouTube; falantes inferidos (rótulos da transcrição frequentemente trocados); ts = tempo do vídeo; ts de quem só acompanha o relator aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1ª reunião deliberativa de 2026", "data": "2026-01-20", "formato": "presencial",
+    "presidente_da_sessao": "Presidente da sessão (nome não dito na legenda; inferido Tiago Faierstein)",
+    "diretores_presentes": ["Tiago Faierstein", "Rui Mesquita", "Antonio Moreira", "Luiz Ricardo"],
+    "ausentes": ["Tiago Pereira"],
+    "observacoes": ["Sessão iniciada às 15h39 e encerrada às 16h21 de 20/01/2026.", "Dois itens deliberados, ambos aprovados por unanimidade, ambos de relatoria de Rui Mesquita.", "Ausência justificada do diretor Tiago Pereira (legenda: «Thago Pereira»). Procuradora Danuta Calazans substituindo o procurador Diogo; secretária-geral Ana Mota."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:08:25",
+      "processo": "Consulta Pública 16/2023 (tema 18 da agenda regulatória 2023/2024)", "interessado": "Superintendência de Padrões Operacionais (SPO)",
+      "assunto": "Proposta de emenda ao RBAC 121 sobre comunicação bilateral avião-solo (seções 121.99 e 121.122, com reflexos em 121.609 e 121.711, ajustes em 121.601C e 121.603)",
+      "tema": ["regulação normativa (RBAC, consulta pública, agenda regulatória, AIR)", "segurança operacional / operações aéreas", "empresas aéreas (despacho operacional)"],
+      "relator": "Rui Mesquita", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Simplifica a exigência de comunicação bilateral com o centro de despacho do operador, alinhando ao Anexo 6 da OACI; não afeta ETOPS nem grandes extensões de água; operadores podem manter os sistemas atuais. Aprovada a emenda com determinação de que a SPO conclua instrução suplementar em até 90 dias da publicação da emenda. Parecer 49/2025 da Procuradoria sem óbices.",
+      "votos": [
+        {"diretor": "Rui Mesquita", "voto": "relator, aprova a emenda com determinação de IS em 90 dias", "ts": "0:13:58", "justificativa": "segurança mantida pelo controle de tráfego aéreo e recursos de cabine; alinhamento ao Anexo 6 OACI e a autoridades de referência; simplificação sem obrigar quem já usa o sistema", "confianca": "alta"},
+        {"diretor": "Antonio Moreira", "voto": "acompanha o relator na integralidade", "ts": "0:22:10", "justificativa": "modernização e simplificação dos regulamentos com a segurança das operações como foco principal", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:23:23", "justificativa": "enfatiza que a mudança não se aplica a ETOPS e reforça o prazo de 90 dias para a IS, como boa prática", "confianca": "media"},
+        {"diretor": "Tiago Faierstein", "voto": "acompanha o relator; proclama aprovada por unanimidade", "ts": "0:23:58", "justificativa": "simplificação regulatória mantendo a segurança operacional inegociável", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:23:58",
+      "processo": "(número não citado)", "interessado": "Superintendência de Acompanhamento de Serviços Aéreos (SAS)",
+      "assunto": "Consulta pública (45 dias) e audiência pública sobre alteração parcial da Resolução 400/2016 (condições gerais de transporte aéreo): assistência material em atraso ou interrupção de voo, arts. 25A, 25B, 26, 27 e 20 §1º",
+      "tema": ["regulação normativa (resolução, consulta pública, audiência pública, AIR)", "direitos do passageiro / condições gerais de transporte", "empresas aéreas", "judicialização do setor aéreo"],
+      "relator": "Rui Mesquita", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Alinha a Res. 400 ao Código Brasileiro de Aeronáutica (art. 256, Lei 14.034/2020) e à Convenção de Montreal; novos arts. 25A e 25B (ações de segurança operacional não são falha do serviço; excludente de responsabilidade não afasta a de terceiros, como infraestrutura). Relator mantém o marco atual de assistência (alimentação acima de 2 horas; hospedagem e transporte acima de 4 horas), contra a unificação em 4 horas proposta pela SAS; ajusta redação do art. 20 §1º; determina ampla divulgação pela comunicação social. Revisões futuras (art. 12 e arts. 28 a 31) ficam para iniciativas próprias.",
+      "votos": [
+        {"diretor": "Tiago Faierstein", "voto": "acompanha integralmente o relator; propõe a consulta (fala de abertura) e proclama aprovada por unanimidade", "ts": "0:46:22", "justificativa": "reduzir a judicialização (cita mais de 90% das ações contra aéreas no mundo estarem no Brasil, com 3% do tráfego), tornar a regra mais clara sem retirar direito do passageiro; plataforma Infovoos com o CNJ", "tom": "enfático, institucional", "confianca": "baixa"},
+        {"diretor": "Rui Mesquita", "voto": "relator, aprova consulta (45 dias) e audiência pública, com ajustes aos arts. 25B, 27 e 20 §1º", "ts": "0:30:50", "justificativa": "segurança jurídica, alinhamento ao CBA e a práticas internacionais; manutenção do marco de 2h para alimentação por não haver problema evidenciado na AIR", "confianca": "alta"},
+        {"diretor": "Antonio Moreira", "voto": "acompanha o relator na integralidade", "ts": "0:43:57", "justificativa": "maior clareza regulatória e transparência; convida a sociedade a participar da consulta", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:45:30", "justificativa": "ampla divulgação; aproveitar o debate para amadurecer os arts. 12, 28 e 31, com alinhamento internacional", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Os rótulos de falante da transcrição estão trocados em vários trechos (ex.: a leitura do relatório do item 1 aparece como Luiz Ricardo, mas é o relator Rui Mesquita).",
+    "O nome do presidente da sessão não é dito na legenda; Tiago Faierstein é inferência por exclusão (quarto diretor presente, vota por último e proclama o resultado). Confirmar na ata.",
+    "Diretor «Matias/Mathias» mapeado para Antonio Moreira conforme alias do config da agência.",
+    "Número do processo não citado nos dois itens; o item 2 menciona a proposta de ato C 1244/2188 (legenda incerta).",
+    "Números de legenda (RBAC, seções, artigos, prazos) podem conter erros de transcrição.",
+    "ts de Moreira, Luiz Ricardo e Faierstein no item 1 são dos blocos de fala próximos; o bloco de 0:23:58 mistura fala do presidente."
+  ]
+}

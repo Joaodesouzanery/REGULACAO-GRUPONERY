@@ -1,0 +1,106 @@
+{
+  "meta": {"video_id": "w5UcldjPOtw", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "9", "data": "2025-06-24", "formato": "presencial/híbrido (não explícito)",
+    "presidente_da_sessao": "Roberto Honorato (diretor-presidente substituto)",
+    "diretores_presentes": ["Roberto Honorato", "Tiago Pereira", "Luiz Ricardo", "Mariana Altoé", "Adriano Miranda"],
+    "ausentes": [],
+    "observacoes": [
+      "9ª Reunião Deliberativa da Diretoria Colegiada da ANAC de 2025; aberta às 15:19 e encerrada às 17:47 de 24/06/2025.",
+      "5 itens deliberados. Item 1 (voto-vista) aprovado por maioria, com Tiago Pereira vencido; itens 2 a 5 por unanimidade.",
+      "Adriano Miranda aparece na reunião como diretor com voto (provável diretor que assumirá a presidência em 1/7/2025), mas o nome não consta na lista do config da agência; registrado como dito.",
+      "Última reunião de Roberto Honorato como presidente substituto (180 dias de substituição); agradecimentos dos diretores no encerramento.",
+      "Houve sustentação oral do advogado Gustavo Carneiro de Albuquerque (Passaredo) nos itens 3 e 4."
+    ]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:02:32",
+      "processo": "não identificado", "interessado": "SPO (Superintendência de Padrões Operacionais); operadores RBAC 135 (táxi aéreo)",
+      "assunto": "Voto-vista de Roberto Honorato sobre proposta de emenda nº 14 ao RBAC 135 e revisão K da IS 119-004 (certificação de empresas de transporte aéreo RBAC 135; ação 7.1 do Voo Simples, critérios diferenciados para pequenos operadores; consulta pública 15/2023). Relator original: Luiz Ricardo",
+      "tema": ["regulação normativa", "segurança operacional / certificação", "RBAC 135 (táxi aéreo)", "Voo Simples", "diário de bordo eletrônico", "análise de resultado regulatório"],
+      "relator": "Luiz Ricardo (relator original); voto-vista de Roberto Honorato",
+      "resultado": "aprovado por maioria, de acordo com o voto do relator (Tiago Pereira vencido)",
+      "resumo_voto": "Honorato acompanhou o relator: supressão do grupo D e do grupo B (segmentação reduzida a grupo A e grupo C simples), mantendo três pilotos segundos em comando no grupo C, diário de bordo eletrônico obrigatório para o grupo C em prazo definido pela área técnica e análise de resultado regulatório em 2 anos, com a SPO avaliando também rotinas de certificação e vigilância do grupo C. Tiago Pereira manteve voto divergente (manter grupo B e escalabilidade), mas aprovou a ARR e propôs comunicar ao SIPAER os grupos de táxi aéreo para medir impacto em ocorrências.",
+      "votos": [
+        {"diretor": "Roberto Honorato", "voto": "voto-vista: acompanha o relator (exclui grupo B e grupo D; EDB obrigatório para grupo C; ARR em 2 anos)", "ts": "0:05:00", "justificativa": "prudência regulatória: implementação irrestrita de novos grupos poderia enfraquecer a cultura de segurança; experiência internacional (FAA) não deve ser transportada de forma acrítica; não há evidência de que agência e regulados estejam prontos para segmentação ampla", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "relator, mantém o voto", "ts": "0:15:48", "justificativa": "mantém voto original; na sequência reforçou que é condição do seu voto a comunicação da SPO ao SIPAER sobre a segmentação dos grupos", "confianca": "media"},
+        {"diretor": "Mariana Altoé", "voto": "mantém o voto (acompanha o relator)", "ts": "0:15:50", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "mantém o voto divergente (vencido); aprova a ARR", "ts": "0:15:53", "justificativa": "defende manter o grupo B para dar escalabilidade aos requisitos de certificação; harmonização internacional fomenta a indústria; apoia a ARR e pede que a SPO comunique ao SIPAER os grupos de táxi aéreo para avaliar o impacto nas ocorrências", "tom": "técnico, cordial", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:18:48",
+      "processo": "não identificado", "interessado": "SAC / Ministério de Portos e Aeroportos; SRA (Superintendência de Regulação Econômica de Aeroportos); concessionárias de aeroportos",
+      "assunto": "Adesão das concessões vigentes ao programa Ampliar (investimentos privados em aeroportos regionais deficitários): minuta de termo aditivo e anexo Ampliar aos contratos de concessão",
+      "tema": ["aeroportos / concessões", "aeroportos regionais", "reequilíbrio econômico-financeiro", "matriz de risco", "garantia de execução contratual", "Ampliar", "TCU / autocomposição"],
+      "relator": "Roberto Honorato",
+      "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova o termo aditivo da SRA com ajustes: aplicar o deságio da proposta vencedora também aos investimentos excluídos do PEA Ampliar (cl. 5.4.3); clarear a cl. 5.6.1 (receitas e custos não revisados); incluir na tabela 4 os requisitos do RBAC 154 e comprimento mínimo de pista para a faixa 4; permitir redução de 50% da garantia adicional após cumprimento dos investimentos; excluir da lista de riscos da concessionária os impactos da reforma tributária (EC 132/2023); corrigir erros materiais nas cláusulas 5.2.1 e 5.5.5 e no apêndice C. Recomenda ao ministério avaliar a pertinência do termo e diretrizes complementares. Luiz Ricardo (Adriano Miranda no texto) sugeriu encaminhar ao MPor que o edital estimule concessionárias a considerar aeroclubes, centros de instrução e oficinas existentes; outro diretor manifestou receio quanto aos mecanismos de conflito dos contratos, mas a sugestão foi mantida como mera sugestão ao ministério.",
+      "votos": [
+        {"diretor": "Roberto Honorato", "voto": "relator, aprova com ajustes", "ts": "0:44:03", "justificativa": "termo aditivo atende às diretrizes de política pública do MPor e às lições de 13 anos de gestão de contratos; ajustes para neutralidade na exclusão de investimentos, clareza de cláusulas, garantia reduzível em 50% e exclusão do risco tributário da concessionária", "confianca": "alta"},
+        {"diretor": "Mariana Altoé", "voto": "acompanha o relator", "ts": "0:46:07", "confianca": "media"},
+        {"diretor": "Adriano Miranda", "voto": "acompanha o relator", "ts": "0:46:20", "confianca": "baixa"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha integralmente o relator; sugere recomendação ao MPor sobre aeroclubes, CIAC e oficinas no edital", "ts": "0:46:35", "justificativa": "preocupação com o entorno do aeroporto e com entidades que fomentam a aviação civil na base; sugestão não altera o voto", "confianca": "baixa"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha integralmente o relator", "ts": "0:48:31", "justificativa": "o aditivo traz a maior previsibilidade possível aos investidores sobre o risco dos aeroportos pequenos; parabeniza a área técnica e a procuradoria", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:52:44",
+      "processo": "autos de infração 648/2025 e 649/2025", "interessado": "Passaredo Transportes Aéreos S.A. (representante: Gustavo Carneiro de Albuquerque)",
+      "assunto": "Recurso administrativo contra decisão de primeira instância da SPO (multas e cassação do COA) em autos de infração por 20 inspeções de itens de inspeção obrigatória não realizadas e 2.687 voos com aeronaves não aeronavegáveis, no contexto da operação assistida após o acidente de 9/8/2024 em Vinhedo (SP)",
+      "tema": ["fiscalização e sanções", "recursos administrativos", "segurança operacional", "cassação de COA RBAC 121", "regulação responsiva", "sustentação oral", "empresa aérea em recuperação judicial"],
+      "relator": "Luiz Ricardo",
+      "resultado": "recurso conhecido e, no mérito, parcialmente provido: multa do AI 649 reduzida; cassação do COA mantida; aprovado por unanimidade",
+      "resumo_voto": "Rejeita as preliminares de incompetência da CCPI/SPO (delegação expressa do superintendente), de cerceamento de defesa e de efeito suspensivo (cassação só produz efeitos após o trânsito em julgado administrativo). Mantém a cassação do COA ante gravidade, degradação do SAS/SGSO e esgotamento das ferramentas da regulação responsiva na operação assistida. Mantém multa de R$ 70.694,80 (AI 648) e reduz a do AI 649 para R$ 499.753,95, aplicando a súmula ANAC 002/2019 (agravante inerente à infração, fator F 1,85). Afasta a infração continuada entre os dois conjuntos de infrações.",
+      "votos": [
+        {"diretor": "Luiz Ricardo", "voto": "relator, conhece e reforma parcialmente (mantém cassação; ajusta multa do AI 649)", "ts": "1:08:00", "justificativa": "a agência não pode transigir com segurança operacional; ações dialógicas e colaborativas da operação assistida não surtiram efeito; pirâmide responsiva impele penalidade crível e proporcional", "confianca": "alta"},
+        {"diretor": "Mariana Altoé", "voto": "acompanha integralmente o relator", "ts": "1:43:16", "confianca": "alta"},
+        {"diretor": "Adriano Miranda", "voto": "acompanha integralmente o relator", "ts": "1:43:26", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha integralmente o relator", "ts": "1:43:32", "confianca": "media"},
+        {"diretor": "Roberto Honorato", "voto": "acompanha o relator", "ts": "1:43:34", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4", "ts": "1:43:44",
+      "processo": "não identificado (propostas de decisão SEI 1154977 e 1154981)", "interessado": "Passaredo Transportes Aéreos S.A. (Voepass); SAS; aeroporto de São Paulo/Congonhas",
+      "assunto": "Gestão de slots: retomada dos slots da Passaredo na temporada W25 e redistribuição do banco de 20 slots diários em Congonhas (Res. 682/2022)",
+      "tema": ["slots / aeroportos coordenados", "empresas aéreas", "aeroporto de Congonhas", "suspensão de COA", "recuperação judicial", "sustentação oral", "concorrência / CADE"],
+      "relator": "Tiago Pereira",
+      "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Nega o pedido de nova intimação (autos disponíveis no SEI desde 26/3/2025). Aprova a retomada dos slots da Passaredo na W25 (inatividade desde 11/3/2025, COA cassado, risco de subutilização em aeroporto saturado), a redistribuição dos 20 slots conforme a Res. 682/2022 e a Decisão 533/2022 (sem arranjo provisório), a comunicação da decisão ao CADE e o envio dos autos à SAS. Discussões concorrenciais mais amplas ficam para depois da ampliação de capacidade de Congonhas (prevista para 2028).",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "relator, aprova", "ts": "2:12:48", "justificativa": "slots existem para uso eficiente de infraestrutura escassa; cessão é possibilidade, não objetivo principal; empresa sem capacidade operacional; aplicar as regras vigentes dá segurança jurídica e rápida recomposição da malha", "confianca": "alta"},
+        {"diretor": "Mariana Altoé", "voto": "acompanha o relator", "ts": "2:13:19", "confianca": "alta"},
+        {"diretor": "Adriano Miranda", "voto": "acompanha o relator", "ts": "2:13:27", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "2:13:30", "confianca": "media"},
+        {"diretor": "Roberto Honorato", "voto": "acompanha o relator", "ts": "2:13:33", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "5", "ts": "2:13:54",
+      "processo": "não identificado (consulta pública 11/2022)", "interessado": "SPO; operadores de aeronaves civis brasileiras",
+      "assunto": "Proposta de resolução sobre o diário de bordo das aeronaves civis brasileiras (substitui a Res. 457), com emendas ao RBAC 91 e ao RBAC 137 e alteração da Res. 762 (fator redutor para quem compartilha o diário em meio digital)",
+      "tema": ["regulação normativa", "diário de bordo", "fiscalização e sanções", "RBAC 91 / RBAC 137", "regulação responsiva", "consulta pública"],
+      "relator": "Mariana Altoé",
+      "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova a nova resolução do diário de bordo, as emendas aos RBAC 91 e 137 e a alteração da Res. 762, com ajustes redacionais da diretoria e vigência em 1/1/2026 (junto com as Res. 761 e 762). Determina que a SPO avalie, por IS ou portaria, o uso de diário digital em aeronaves com autorização especial de voo. Seções sancionatórias foram retiradas e remetidas ao novo regime de regulação responsiva.",
+      "votos": [
+        {"diretor": "Mariana Altoé", "voto": "relatora, aprova", "ts": "2:15:30", "justificativa": "proposta decorre de estudo da SPO iniciado em 2020; ajustes atendem recomendações da procuradoria e alinhamento com as Res. 761 e 762", "confianca": "alta"},
+        {"diretor": "Adriano Miranda", "voto": "acompanha na íntegra", "ts": "2:25:59", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha a relatora", "ts": "2:26:03", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha a relatora", "ts": "2:26:08", "confianca": "media"},
+        {"diretor": "Roberto Honorato", "voto": "acompanha a relatora", "ts": "2:26:11", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: nomes e números podem estar errados (ex.: Luiz Ricardo aparece como Luís Zicoo/Luís Ricardo; Mariana Altoé como Mariana Toé/Autoé; Thiago/Thago Pereira).",
+    "Adriano Miranda não está na lista de diretores do config; registrado como dito. Tende a ser o diretor que assume a presidência em 1/7/2025; confirmar nome e mandato.",
+    "Números de processo SEI não ditos no áudio, exceto autos de infração 648/649 de 2025; processos dos itens 1, 2, 4 e 5 marcados como não identificados.",
+    "Votos dos seguidores e quem fez cada fala no item 2 (receio sobre mecanismos de conflito, apoio à sugestão) inferidos pela ordem das falas; ts aproximados.",
+    "No item 1 Ricardo Catanã e Adriano Miranda não votaram (impedimento citado no voto-vista); votos anteriores de Mariana, Pereira e Catanã vêm do relato da secretária, não desta sessão. Honorato votou como voto-vista; minuto de início aproximado.",
+    "Ts de início dos votos de relatores nos itens 3 e 5 são aproximados."
+  ]
+}

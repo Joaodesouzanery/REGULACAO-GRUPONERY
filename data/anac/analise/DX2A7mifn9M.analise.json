@@ -1,0 +1,50 @@
+{
+  "meta": {"video_id": "DX2A7mifn9M", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "7ª reunião deliberativa de 2025", "data": "2025-05-06", "formato": "presencial/transmitida (não confirmado)",
+    "presidente_da_sessao": "não identificado (diretor presidente; legenda atribui a abertura a Tiago Pereira / Luiz Ricardo)",
+    "diretores_presentes": ["Adriano Miranda", "Mariana Altoé", "Luiz Ricardo", "Tiago Pereira"],
+    "ausentes": [],
+    "observacoes": ["Sessão de 15h29 a 16h01 de 06/05/2025.", "Dois itens deliberados, ambos unânimes.", "Secretária da sessão: Ana Mota."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:04:14",
+      "processo": "não informado", "interessado": "Concessionária dos Aeroportos da Amazônia S.A. (Vinci Airports, bloco norte da 6ª rodada)",
+      "assunto": "Recurso administrativo contra decisão de primeira instância sobre notificação de infração: não atendimento de padrões de indicadores de qualidade de serviço (QS) no aeroporto de Porto Velho (ago/2021 a jul/2022, fase 1B), multa total de cerca de R$ 257 mil",
+      "tema": ["aeroportos / concessão", "fiscalização e sanções", "recursos administrativos", "qualidade de serviço (IQS)", "Porto Velho"],
+      "relator": "Adriano Miranda", "resultado": "aprovado por unanimidade — recurso provido, multa afastada",
+      "resumo_voto": "Instrução e regras contratuais corretamente aplicadas pela SRA, mas penalidade desproporcional: fase 1B com obras, infraestrutura deteriorada, notas próximas do padrão (redução de 3% no padrão eliminaria a multa), recuperação dos indicadores após a fase 1B, precedentes (Cuiabá) e voto-vista de Luís Ricardo Nascimento em caso semelhante. Não acolhe a tese de inaplicabilidade do APC/faixa 2 a Porto Velho.",
+      "votos": [
+        {"diretor": "Adriano Miranda", "voto": "relator, dá provimento ao recurso e afasta a multa", "ts": "0:05:20", "justificativa": "razoabilidade e proporcionalidade na fase 1B; recuperação dos indicadores após as obras; mantém a classificação em faixa 2", "confianca": "alta"},
+        {"diretor": "Mariana Altoé", "voto": "acompanha o relator", "ts": "0:16:14", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:16:20", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:16:25", "confianca": "media"},
+        {"diretor": "não identificado", "voto": "acompanha o relator", "ts": "0:16:28", "justificativa": "provável diretor presidente que conduz a sessão", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:16:40",
+      "processo": "não informado (consulta pública 06/2025)", "interessado": "Infraero (aeroporto Santos Dumont, SBRJ, Rio de Janeiro)",
+      "assunto": "Revisão da receita teto do aeroporto Santos Dumont: pedido da Infraero de majoração para R$ 71,2402 (R$ 74,7117 corrigido para 2025); aprovada parcela extraordinária temporária de R$ 20,6889 a somar à receita teto ordinária (R$ 56,4857, decisão 701/2025, a ser substituída)",
+      "tema": ["aeroportos / tarifas aeroportuárias", "receita teto", "regulação normativa", "consulta pública", "Resolução 508/2019", "diretriz de política pública MPor/SAC"],
+      "relator": "Mariana Altoé", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Limite de 6,5 milhões de passageiros por política pública (despacho decisório 9/2023 do MPor), queda de arrecadação e diretriz favorável da SAC (ofício 20/2025, nota técnica 5/2025). Consulta pública recebeu duas contribuições contrárias (LATAM e Secretaria Municipal de Desenvolvimento Econômico do Rio). Parcela extraordinária temporária isola a receita teto base; revisão a qualquer tempo se mudar a diretriz, a Res. 508 ou o aeroporto entrar em desestatização.",
+      "votos": [
+        {"diretor": "Mariana Altoé", "voto": "relatora, aprova parcela extraordinária temporária", "ts": "0:20:15", "justificativa": "atende diretriz de política pública do MPor sem majoração automática de tarifas; preserva a receita teto base; condicionantes de revisão", "confianca": "alta"},
+        {"diretor": "Adriano Miranda", "voto": "acompanha o voto da relatora", "ts": "0:34:54", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o voto da relatora", "ts": "0:35:00", "justificativa": "destacou o trabalho da relatora e da equipe ao achar no arcabouço legal a parcela extraordinária vinculada ao despacho do MPor, com as condicionantes", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha a relatora", "ts": "0:35:29", "confianca": "media"},
+        {"diretor": "não identificado", "voto": "acompanha a relatora", "ts": "0:35:32", "justificativa": "provável diretor presidente que conduz a sessão", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Adriano Miranda não consta da lista canônica de diretores do config; registrado como dito na transcrição.",
+    "Quem preside a sessão e quem deu o último voto de cada item não está claro na legenda (abertura marcada como Tiago Pereira / Luiz Ricardo); o quinto voto foi registrado como não identificado, com confiança baixa.",
+    "Números de processo não ditos; valores (R$ 257 mil, 20,6889 etc.) vêm da legenda automática e podem conter erros.",
+    "Os minutos dos itens 1 e 2 foram conferidos no JSON de transcrição: item 1 em 254s, voto de Mariana em 972s; item 2 em 1000s, votos a partir de 2091s; o ts do relator no início do voto é aproximado.",
+    "Número da reunião: sétima deliberativa de 2025 (cabeçalho: 7ª Reunião Deliberativa, 06/05/2025)."
+  ]
+}

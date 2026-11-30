@@ -1,0 +1,48 @@
+{
+ "meta": {"video_id": "I-sJmTR8bIE", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de quem só acompanha o relator é aproximado", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "10", "data": "2025-08-04", "formato": "presencial/transmitida",
+  "presidente_da_sessao": "não identificado (diretor presidente da sessão; nome não dito na legenda)",
+  "diretores_presentes": ["Tiago Pereira", "Mariana Altoé", "Roberto Honorato", "Luiz Ricardo", "não identificado (diretor presidente da sessão)"],
+  "ausentes": [],
+  "observacoes": ["10ª reunião deliberativa de 2025, aberta às 16:03 e encerrada às 16:23 de 04/08/2025.", "2 itens, ambos de relatoria de Tiago Pereira, aprovados por unanimidade."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:01:30",
+   "processo": "", "interessado": "SGM (Superintendência de Governança e Meio Ambiente)",
+   "assunto": "Proposta de resolução sobre constituição e funcionamento de ambiente regulatório experimental (Sandbox Regulatório) na ANAC; Consulta Pública 4/2024",
+   "tema": ["regulação normativa (resolução, consulta pública)", "sandbox regulatório / inovação"],
+   "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator aprova a resolução com ajustes: dispensa a aprovação de admissibilidade pela diretoria na qualificação direta (com recurso à diretoria em caso de indeferimento pela área técnica), exige aprovação do termo específico de admissão pela diretoria e faz ajustes estruturais e redacionais. 126 contribuições na CP; incorpora recomendações da CGU e da AGU/MDIC.",
+   "votos": [
+    {"diretor": "Tiago Pereira", "voto": "relator, aprova com ajustes", "ts": "0:05:30", "justificativa": "desburocratizar e dar celeridade (Lei 13.874/2019), mantendo governança, devido processo e direito de recurso; separação entre seleção e monitoramento", "confianca": "alta"},
+    {"diretor": "Mariana Altoé", "voto": "acompanha o relator", "ts": "0:12:35", "confianca": "media"},
+    {"diretor": "Roberto Honorato", "voto": "acompanha o relator", "ts": "0:12:43", "justificativa": "elogia as mudanças do relator, que tornam o processo mais célere e incentivam projetos qualificáveis; inovação deve ser pauta da agência, com cuidado regulatório", "confianca": "alta"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator, de acordo na íntegra", "ts": "0:13:42", "justificativa": "parabeniza a SGM e o relator pelo debate com as assessorias; inovação como forma de manter segurança e eficiência", "confianca": "alta"},
+    {"diretor": "não identificado", "voto": "acompanha o relator (diretor presidente da sessão)", "ts": "0:14:35", "confianca": "baixa"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:14:44",
+   "processo": "", "interessado": "SPO (Superintendência de Padrões Operacionais)",
+   "assunto": "Proposta de emenda 22 ao RBAC 121 para incluir o Programa de Acompanhamento e Análise de Voos (PAAV) no SGSO; Consulta Pública 11/2024; tema 16 da agenda regulatória",
+   "tema": ["regulação normativa (RBAC, consulta pública, agenda regulatória)", "segurança operacional", "empresas aéreas"],
+   "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Alinha o RBAC 121 ao Anexo 6, parte 1, da OACI e consolida a IS 119-008. Implantação escalonada: imediata para aeronaves acima de 27.000 kg; a partir de 1/1/2027 para as acima de 15.000 kg e mais de 19 assentos, conforme critérios. Programa não punitivo, com proteção das fontes de dados (cultura justa). CP teve só uma contribuição, fora de escopo.",
+   "votos": [
+    {"diretor": "Tiago Pereira", "voto": "relator, aprova", "ts": "0:16:40", "justificativa": "reforça a segurança operacional com análise sistemática de dados de voo; alinhamento à OACI; implantação gradual", "confianca": "alta"},
+    {"diretor": "Mariana Altoé", "voto": "acompanha o relator", "ts": "0:19:49", "confianca": "media"},
+    {"diretor": "Roberto Honorato", "voto": "acompanha o relator", "ts": "0:19:55", "confianca": "media"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:20:01", "justificativa": "destaca o trabalho da SPO; norma importante para segurança e cultura justa, pilares do SGSO", "confianca": "alta"},
+    {"diretor": "não identificado", "voto": "acompanha o relator (diretor presidente da sessão)", "ts": "0:20:35", "confianca": "baixa"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados (ex.: PAAV/PADV/PAV; Mariana Ato = Mariana Altoé; Luiz Ricardo Nascimento = Luiz Ricardo; Thago/Thiago = Tiago Pereira).",
+  "O diretor presidente da sessão não é nomeado na legenda; seu voto (último, Também acompanho o relator) fica como não identificado.",
+  "Números de processo não ditos; ts de votos de seguidores aproximados."
+ ]
+}

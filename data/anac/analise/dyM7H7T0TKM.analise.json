@@ -1,0 +1,34 @@
+{
+  "meta": {"video_id": "dyM7H7T0TKM", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (a transmissão começou no meio do item 1 por falha técnica); ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "5", "data": "2026-08-17", "formato": "presencial",
+    "presidente_da_sessao": "Tiago Faierstein (Diretor-Presidente; identificado como «presidente Thiago»)",
+    "diretores_presentes": ["Tiago Faierstein", "Rui Mesquita", "Roberto Honorato", "Cláudio Ianelli"],
+    "ausentes": [],
+    "observacoes": ["5ª Reunião Deliberativa da Diretoria Colegiada de 2026, encerrada às 18:06.", "O início da reunião não foi transmitido (falha técnica); o vídeo já abre na leitura do relatório do único item gravado.", "Primeira reunião com tradução em Libras.", "Intervalo de 15–20 minutos após a sustentação oral; o contador de tempo da legenda salta de 0:30 para 1:43."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:00",
+      "processo": "(final 976/2024; número completo não legível na legenda)", "interessado": "Concessionária do Aeroporto Internacional de Guarulhos S.A. (GRU Airport)",
+      "assunto": "Recurso administrativo contra multa de 380.672 URTA (cerca de R$ 12,8 milhões) por não concluir o APM (Automated People Mover) e estações em condições operacionais no prazo do PEA (24 meses da eficácia do Termo Aditivo 008/2021, isto é, 18/02/2024); período de infração 19/02/2024 a 14/07/2025; sustentação oral da concessionária",
+      "tema": ["aeroportos / concessão", "fiscalização e sanções (multa contratual)", "recursos administrativos", "Aeroporto de Guarulhos (GRU)", "APM / People Mover", "reequilíbrio econômico-financeiro", "dosimetria da multa", "TCU"],
+      "relator": "Rui Mesquita", "resultado": "recurso conhecido e desprovido; multa mantida; aprovado por unanimidade",
+      "resumo_voto": "Relator nega provimento: o APM entrou no contrato por aditivo bilateral e a alocação de risco (cláusula 5.4, PEA, item 8.7) fica com a concessionária; os eventos alegados (suspensão pelo TCU, troca de fornecedor, interferências nas obras, greve da Receita) não constam do rol que permite devolver prazo; a mora é objetiva em contrato de resultado com prazo certo; teoria da imprevisão não se aplica; na dosimetria, usuários atingidos e capacidade indisponibilizada ficam no máximo porque no período a capacidade do APM era nula. Apuração do período posterior a 14/07/2025 prossegue em separado.",
+      "votos": [
+        {"diretor": "Rui Mesquita", "voto": "relator, conhece e nega provimento ao recurso", "ts": "1:43:45", "justificativa": "risco de implantação e cronograma alocado à concessionária; eventos alegados fora do rol que devolve prazo; atraso objetivo; dosimetria correta, pois a capacidade do APM era nula no período", "tom": "técnico", "confianca": "alta"},
+        {"diretor": "Cláudio Ianelli", "voto": "acompanha o relator", "ts": "2:21:13", "justificativa": "APM incorporado por aditivo bilateral; natureza superveniente não altera a alocação de riscos; entrega adiada várias vezes; público considerado na multa é o potencial usuário do APM", "confianca": "alta"},
+        {"diretor": "Roberto Honorato", "voto": "voto com o relator", "ts": "2:23:34", "justificativa": "no intervalo (fala atribuída a ele ou ao presidente pela legenda) defendeu razoabilidade mas também estabilidade regulatória e cumprimento contratual, para não abrir precedente ruim; decisão trata apenas do auto de infração, não do projeto como um todo", "confianca": "media"},
+        {"diretor": "Tiago Faierstein", "voto": "acompanha o relator; declara aprovado por unanimidade", "ts": "2:23:38", "justificativa": "sem justificativa própria registrada além do acompanhamento", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Início da reunião não transmitido: pode ter havido itens anteriores sem registro; o vídeo começa na leitura do relatório do processo cujo número termina em 976/2024.",
+    "Número completo do processo e da reunião deliberativa (5ª de 2026) vêm do título e do encerramento; o processo está incompleto na legenda.",
+    "Identificação de falantes inferida e instável: o trecho do relatório aparece rotulado como Tiago Pereira e a fala do intervalo como Roberto Honorato, mas pelo conteúdo são Rui Mesquita (relatório) e o presidente da sessão. Pereira não é citado como presente na saudação do relator.",
+    "O presidente é citado como «Thiago» pela legenda; assumido Tiago Faierstein. O valor da multa (cerca de R$ 12,8 milhões) e os números de URTA vêm de legenda com erros.",
+    "O ts de Honorato, Ianelli e do presidente são aproximados; o contador salta de 0:30 para 1:43 por causa do intervalo."
+  ]
+}

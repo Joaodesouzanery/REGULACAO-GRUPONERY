@@ -1,0 +1,794 @@
+{
+ "meta": {
+  "video_id": "T06P0sd4NhE",
+  "fonte": "legenda automática do YouTube; falantes inferidos (rótulos de falante da legenda não confiáveis); ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1193",
+  "data": "2026-10-29",
+  "formato": "presencial/híbrida (transmitida pelo YouTube)",
+  "presidente_da_sessao": "Artur Neto (Diretor-Geral)",
+  "diretores_presentes": [
+   "Artur Neto",
+   "Symone Araújo",
+   "Fernando Moura",
+   "Julio Nishida"
+  ],
+  "ausentes": [
+   "Pietro Mendes"
+  ],
+  "observacoes": [
+   "Título do vídeo traz 2026-10-30; a fala de abertura indica 29 de outubro de 2026.",
+   "Primeira reunião pública de Julio Nishida como diretor interino/substituto.",
+   "Houve intervalo de 20-25 min após o item 10 (cerca de 3:06).",
+   "Itens 17 e 18 (pedidos de reconsideração) e 19 não foram apresentados; vistas pedidas ao final.",
+   "Resultados dos itens deliberados foram unânimes dos presentes."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:05",
+   "processo": "48610.22308/2024 (número conforme legenda, incerto)",
+   "interessado": "SPL (Superintendência de Promoção de Licitações)",
+   "assunto": "Nova resolução sobre cessão de contratos de exploração e produção, garantias sobre direitos emergentes e alteração de controle societário, em substituição à Resolução ANP 785/2019, e instrução normativa que extingue o CAP (substitui a Portaria 132/2022)",
+   "tema": [
+    "cessão de contratos de E&P",
+    "regulação normativa (resolução e instrução normativa)",
+    "simplificação de governança (extinção do CAP)",
+    "consulta e audiência públicas"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Aprova relatório 13/2026 e nota técnica 17/2026 da SPL, tabela de acatamento, minuta de resolução e de instrução normativa; art. 12 remodelado (compartilhamento prévio de dados pela cedente, declaração de passagem de informações) a partir de parecer da Diretoria 3.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "0:19:21",
+     "confianca": "alta",
+     "justificativa": "preserva decisão final da diretoria, formaliza prática do CAP e simplifica a governança; cumpriu-se o rito de participação social e a Procuradoria não opôs óbice"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator",
+     "ts": "0:23:17",
+     "confianca": "alta",
+     "justificativa": "concorda com a relatora; destaca simplificação da governança e maior transparência aos regulados"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:25:42",
+     "confianca": "alta",
+     "justificativa": "extinção do CAP mantém análise multidisciplinar e transparência; reforça simplificação regulatória"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "0:29:00",
+     "confianca": "media",
+     "justificativa": "adere ao voto da relatora; celeridade no processo de cessão"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:30:47",
+   "processo": "48610.2xx011/2025 (número ilegível na legenda)",
+   "interessado": "STM (Superintendência de Tecnologia e Meio Ambiente)",
+   "assunto": "Minuta de resolução do ProBioQAV: certificação do combustível sustentável de aviação (SAF), CSAF, credenciamento de firmas inspetoras e entidades registradoras; dispensa de AIR; consulta (10 dias) e audiência pública em 18/11/2026",
+   "tema": [
+    "combustível sustentável de aviação (SAF)",
+    "regulação normativa",
+    "consulta e audiência públicas",
+    "dispensa de AIR",
+    "transição energética"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Aprova dispensa de AIR (art. 11, II, Decreto 10.411/2020), minuta com novo art. 59 (valor de intensidade de carbono do combustível fóssil por despacho da diretoria) e consulta de 10 dias com audiência pública; prazo do Decreto 13.094 até 18/12/2026.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "0:52:35",
+     "confianca": "alta",
+     "justificativa": "tempestividade para cumprir prazo do decreto; atuação coordenada com a ANAC; dispensa de AIR por regular obrigações já fixadas em norma superior"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator (adesão)",
+     "ts": "0:59:34",
+     "confianca": "alta",
+     "justificativa": "trabalho técnico célere; ProBioQAV estratégico para transição energética"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:01:33",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "1:02:12",
+     "confianca": "media",
+     "justificativa": "destaca regulamentação de combustíveis renováveis"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:03:52",
+   "processo": "48610.21048/2025 (conforme legenda)",
+   "interessado": "STM",
+   "assunto": "Aprovação do relatório de AIR e realização de consulta (45 dias) e audiência pública para revisão da Resolução ANP 918/2023 (cláusula de PD&I), ação 1.16 da agenda regulatória 2025/2026",
+   "tema": [
+    "cláusula de PD&I",
+    "regulação normativa",
+    "AIR",
+    "consulta e audiência públicas",
+    "plano estratégico de PD&I"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Aprova AIR e minuta de nova resolução consolidada com plano estratégico de PD&I aprovado pela diretoria, reorganização dos programas ANP, novo programa de inovação estratégica, tecnológica e regulatória, iniciativas estruturantes e ajustes da relatora; consulta de 45 dias e audiência pública.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "1:04:45",
+     "confianca": "alta",
+     "justificativa": "inovação orientada por missões, coordenação estratégica dos recursos de PD&I, governança colegiada e transparência; manteve na minuta deveres das entidades gestoras"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator (adesão)",
+     "ts": "1:40:45",
+     "confianca": "alta",
+     "justificativa": "proposta de potencial disruptivo, abordagem estratégica e flexibilidade para FIP e iniciativas estruturantes"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:42:29",
+     "confianca": "alta",
+     "justificativa": "muda a orientação da aplicação da cláusula de PD&I; salvaguardas institucionais e ambiente regulatório experimental"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "1:44:54",
+     "confianca": "alta",
+     "justificativa": "tema de grande interesse social; contribuições serão úteis"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:44:54",
+   "processo": "48610.228475/2024 (conforme legenda)",
+   "interessado": "FS Indústria de Biocombustíveis Ltda.; STM",
+   "assunto": "Resultado da fase 1 do projeto BECCS da FS (Lucas do Rio Verde, MT) em ambiente de regulação experimental: estocagem geológica de CO2, autorização formal da fase 1, aprovação do relatório final e viabilidade técnica da área",
+   "tema": [
+    "estocagem geológica de CO2 (CCS)",
+    "ambiente regulatório experimental",
+    "transição energética",
+    "biocombustíveis"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Aprova a fase 1 e reconhece a viabilidade técnica da área, sem autorizar injeção de CO2 nem antecipar a fase 2; determina aprofundar estudos de selos, linha de base, separação hidráulica em relação à formação Botucatu/Aquífero Guarani e atualização de modelos.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "1:53:26",
+     "confianca": "alta",
+     "justificativa": "parecer técnico da STM favorável com ressalvas das unidades; fase 2 depende de análises e autorizações específicas"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator",
+     "ts": "1:59:44",
+     "confianca": "alta",
+     "justificativa": "projeto pioneiro, marco para o conhecimento regulatório sobre estocagem de CO2; regulação baseada em evidências"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:01:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "2:01:43",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "2:01:43",
+   "processo": "48610.206039/2026 (conforme legenda)",
+   "interessado": "SDC (Superintendência de Defesa da Concorrência)",
+   "assunto": "Encaminhamento de processos administrativos sancionadores contra distribuidoras de combustíveis por elevação abusiva de preços (art. 3º, XXI, Lei 9.847/1999) para conhecimento do CADE; matéria de entendimento consolidado passível de circuito deliberativo",
+   "tema": [
+    "elevação abusiva de preços",
+    "fiscalização e sanções",
+    "defesa da concorrência / CADE",
+    "distribuidoras de combustíveis"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Aprova o encaminhamento ao CADE dos processos julgados procedentes em primeira instância com indícios de infração à ordem econômica e consolida entendimento para futuras deliberações em circuito deliberativo.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "2:01:43",
+     "confianca": "alta",
+     "justificativa": "entendimento consolidado na diretoria (art. 79, II do regimento; art. 54, II da IN 24/2026)"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator",
+     "ts": "2:14:30",
+     "confianca": "alta",
+     "justificativa": "destaca atuação da relatora e das equipes de fiscalização na crise de preços"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:16:03",
+     "confianca": "alta",
+     "justificativa": "cumprimenta a relatora pela condução do tema"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "2:16:20",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "2:16:20",
+   "processo": "48610.219416/2026 (conforme legenda)",
+   "interessado": "NTS (Nova Transportadora do Sudeste); SIM (Superintendência de Infraestrutura e Movimentação)",
+   "assunto": "Manifestação da ANP ao MME sobre enquadramento do projeto Ponto de Recebimento Macaé (PR Macaé), da NTS, como prioritário (Leis 12.431/2011 e 14.801/2024); consolida entendimento para circuito deliberativo",
+   "tema": [
+    "gasodutos e transporte de gás natural",
+    "projeto prioritário de infraestrutura",
+    "debêntures incentivadas",
+    "infraestrutura"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Manifestação favorável ao enquadramento do projeto como prioritário (valor estimado compatível com as despesas de capital) e consolidação do entendimento de circuito deliberativo para esses casos.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "2:16:20",
+     "confianca": "alta",
+     "justificativa": "valor estimado compatível com o capex; matéria passível de circuito deliberativo"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator",
+     "ts": "2:21:01",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:21:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "2:21:17",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "2:21:17",
+   "processo": "48610.221091/2025 (conforme legenda)",
+   "interessado": "NTS; SIM",
+   "assunto": "Pedido da NTS de alteração das cláusulas 6.4, 6.5 e 7.5 da minuta do contrato de conexão do ponto de recebimento do TRSP (Terminal de Regaseificação de São Paulo)",
+   "tema": [
+    "gás natural",
+    "contrato de conexão",
+    "transporte de gás natural",
+    "tarifa de conexão"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Aprova as alterações propostas, sem antecipar juízo sobre a tarifa de conexão (sujeita a consulta pública tarifária); determina à SIM comunicar as partes e adotar providências para o contrato.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "2:21:17",
+     "confianca": "alta",
+     "justificativa": "aprovação não antecipa juízo sobre tarifa de conexão; SIM adotará providências"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator",
+     "ts": "2:30:59",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:31:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "2:31:10",
+     "confianca": "alta",
+     "justificativa": "adere também à análise da área técnica"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "2:31:10",
+   "processo": "48610.22860/2026 (conforme legenda, incerto)",
+   "interessado": "Diretoria 3",
+   "assunto": "Ações do projeto especial de acompanhamento e coordenação institucional da incorporação das atribuições regulatórias do hidrogênio de baixa emissão de carbono, com inclusão na agenda regulatória 2025/2026 (cronograma de nov/2026 a out/2027) e atualização do manual de autorizações",
+   "tema": [
+    "hidrogênio de baixa emissão de carbono",
+    "agenda regulatória",
+    "transição energética"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Aprova relatório do projeto especial e a inclusão de ação regulatória na agenda sob condução da STM com cronograma até out/2027.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "2:31:10",
+     "confianca": "alta",
+     "justificativa": "cronograma desafiador; prepara agência e setor para o hidrogênio"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator",
+     "ts": "2:45:58",
+     "confianca": "alta",
+     "justificativa": "atuação proativa da agência; completa os três decretos de transição energética de agosto"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:47:54",
+     "confianca": "alta",
+     "justificativa": "destaca coincidência de o relator já ter relatado o manual do hidrogênio"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "2:48:38",
+     "confianca": "alta",
+     "justificativa": "novos combustíveis sustentáveis ocupam parcela importante da agenda regulatória"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "2:48:38",
+   "processo": "48610.218628/2026 (conforme legenda)",
+   "interessado": "Nimofest Brasil S.A. (nome incerto na legenda); SDC",
+   "assunto": "Conformidade do valor da subvenção econômica ao óleo diesel rodoviário (MP 1.363/2026, Decreto 12.995/2026), período 16 a 30/06/2026: 17.208.521 L a R$ 1,12/L, total de R$ 19.273.543,52",
+   "tema": [
+    "subvenção ao diesel",
+    "óleo diesel",
+    "abastecimento"
+   ],
+   "relator": "Julio Nishida",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Aprova o pagamento pela União de R$ 19.273.543,52, atualizado pela Selic após 30/09/2026, condicionado à regularidade fiscal e cadastral da beneficiária.",
+   "votos": [
+    {
+     "diretor": "Julio Nishida",
+     "voto": "relator, aprova",
+     "ts": "2:51:39",
+     "confianca": "alta",
+     "justificativa": "SDC e SFO concluíram pela conformidade; seis NFe com não conformidade sanadas por diligência e cartas de correção"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:59:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "confirma voto dado em circuito deliberativo",
+     "ts": "3:00:04",
+     "confianca": "alta",
+     "justificativa": "já havia votado em circuito deliberativo"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "3:00:15",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "3:00:15",
+   "processo": "48610.228156/2025 (conforme legenda)",
+   "interessado": "Eneva S.A. (grafia na legenda: ENEPS; incerto); SDP",
+   "assunto": "Pedido de suspensão e restituição de prazo do Programa de Trabalho Inicial (PTI) da fase de reabilitação do campo de Juruá (contrato de concessão 48610.204682/2021)",
+   "tema": [
+    "contrato de concessão",
+    "prazos contratuais / suspensão",
+    "licenciamento ambiental",
+    "campo de Juruá"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Suspende prazos desde outubro/2025 até a conclusão do licenciamento, restitui 658 dias ao prazo do PTI após a licença, condiciona atualização/renovação da garantia financeira em até 12 meses e, em descumprimento, execução da garantia e processo de extinção do contrato.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "3:00:15",
+     "confianca": "alta",
+     "justificativa": "pedido pendente de licença ambiental do órgão competente; condicionante de garantia financeira"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator",
+     "ts": "3:06:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:06:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "3:06:24",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "3:06:57",
+   "processo": "48610.22276/2026 (conforme legenda, incerto)",
+   "interessado": "Fênix Oil (grafia incerta); SEP (Superintendência de Exploração)",
+   "assunto": "Aceite de declaração de inexistência de atividades exploratórias passíveis de descomissionamento, área devolvida do bloco (identificação incerta; oferta permanente, 1º ciclo), em substituição a PDI e RDI",
+   "tema": [
+    "descomissionamento",
+    "exploração (oferta permanente)",
+    "devolução de área"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Aceita a declaração; relatado em conjunto com o item 12; recomenda que próximas deliberações do mesmo objeto sigam por circuito deliberativo.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "3:08:41",
+     "confianca": "alta",
+     "justificativa": "matéria de entendimento consolidado (art. 79, II do regimento; art. 54, II da IN 24/2026)"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator",
+     "ts": "3:17:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:17:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "3:17:12",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "3:08:19",
+   "processo": "48610.224515/2026 (conforme legenda)",
+   "interessado": "Geoparque Brasil Exploração e Produção (grafia incerta); SEP",
+   "assunto": "Aceite de declaração de inexistência de atividades exploratórias passíveis de descomissionamento, área integralmente devolvida do bloco RT-58 (identificação incerta), em substituição a PDI e RDI",
+   "tema": [
+    "descomissionamento",
+    "exploração (oferta permanente)",
+    "devolução de área"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Aceita a declaração; relatado em conjunto com o item 11.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "3:08:41",
+     "confianca": "alta",
+     "justificativa": "mesma fundamentação do item 11"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator",
+     "ts": "3:17:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:17:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "3:17:12",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "3:17:12",
+   "processo": "48610.22648/2026 (conforme legenda, incerto)",
+   "interessado": "Shell Brasil Petróleo Ltda.; SEP",
+   "assunto": "Aceite de declaração de não execução de atividades exploratórias com impactos ambientais passivos de descomissionamento, bloco CM-713 (contrato CM-713-R16)",
+   "tema": [
+    "descomissionamento",
+    "exploração",
+    "devolução de área"
+   ],
+   "relator": "Julio Nishida",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Aceita a declaração da Shell em substituição a PDI e RDI.",
+   "votos": [
+    {
+     "diretor": "Julio Nishida",
+     "voto": "relator, aprova",
+     "ts": "3:17:12",
+     "confianca": "alta",
+     "justificativa": "parecer técnico 264/2026 da SEP favorável"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:23:58",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "3:24:03",
+     "confianca": "alta",
+     "justificativa": "declarou o resultado antes de a diretora Symone votar"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:24:18",
+     "confianca": "alta",
+     "justificativa": "votou após o presidente por engano de ordem"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "3:24:34",
+   "processo": "48610.218541/2026 (conforme legenda)",
+   "interessado": "Petróleo Brasileiro S.A. (Petrobras); SEP",
+   "assunto": "Prorrogação do período exploratório do contrato CM-477-R16, em adesão à Resolução ANP 815/2020; novo término em 14/11/2027",
+   "tema": [
+    "prorrogação de período exploratório",
+    "exploração",
+    "Petrobras"
+   ],
+   "relator": "Julio Nishida",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Aprova a prorrogação até 14/11/2027 e registra entendimento consolidado para circuito deliberativo.",
+   "votos": [
+    {
+     "diretor": "Julio Nishida",
+     "voto": "relator, aprova",
+     "ts": "3:24:34",
+     "confianca": "alta",
+     "justificativa": "adesão à Resolução ANP 815/2020; tema de entendimento consolidado"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:31:01",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:31:14",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "3:31:14",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "3:31:14",
+   "processo": null,
+   "interessado": null,
+   "assunto": "Processo não identificado na legenda, retirado de pauta pela diretora Symone Araújo",
+   "tema": [
+    "retirada de pauta"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Retirado de pauta a pedido da relatora, por chegada de novos elementos pouco antes da reunião.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "retira de pauta",
+     "ts": "3:31:44",
+     "confianca": "alta",
+     "justificativa": "novas informações chegaram pouco antes da reunião"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "3:32:12",
+   "processo": "48610.209267/2024 (conforme legenda)",
+   "interessado": "Cooperativa Agrícola de Produtores de Cana de Campos Novos do Parecis (Coprodia); STM",
+   "assunto": "Recurso administrativo contra auto de infração por falta de comunicação prévia de alteração de rota de produção de biocombustível (art. 3º, XII, Lei 9.847/1999; Res. ANP 758/2018)",
+   "tema": [
+    "recurso administrativo",
+    "fiscalização e sanções",
+    "biocombustíveis",
+    "multa"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Conhece do recurso e, no mérito, indefere, mantendo a decisão de primeira instância (valor da multa na legenda ilegível: reforma de 7000 para R$ 7.000).",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "3:32:48",
+     "confianca": "alta",
+     "justificativa": "infração caracterizada pelos arts. 28 e 36 da Res. 758/2018; nota técnica 242/2026 da STM e parecer da Procuradoria"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator",
+     "ts": "3:37:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:38:09",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "3:38:13",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "ts": "3:38:13",
+   "processo": null,
+   "interessado": null,
+   "assunto": "Pedido de reconsideração (item 17); processo não identificado, pedido de vista",
+   "tema": [
+    "recurso administrativo (pedido de reconsideração)",
+    "pedido de vista"
+   ],
+   "relator": "não identificado",
+   "resultado": "pedido de vista (retorna na próxima reunião)",
+   "resumo_voto": "Pedido de vista com base no regimento, sem dúvida objetiva, pela hora; devolução na próxima RD.",
+   "votos": [
+    {
+     "diretor": "não identificado",
+     "voto": "pede vista",
+     "ts": "3:38:46",
+     "confianca": "baixa",
+     "justificativa": "sem dúvida objetiva, pela hora; devolve na próxima reunião"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "ts": "3:38:46",
+   "processo": null,
+   "interessado": null,
+   "assunto": "Pedido de reconsideração (item 18); processo não identificado, pedido de vista conjunto com o item 17",
+   "tema": [
+    "recurso administrativo (pedido de reconsideração)",
+    "pedido de vista"
+   ],
+   "relator": "não identificado",
+   "resultado": "pedido de vista (retorna na próxima reunião)",
+   "resumo_voto": "Mesmo pedido de vista do item 17.",
+   "votos": [
+    {
+     "diretor": "não identificado",
+     "voto": "pede vista",
+     "ts": "3:38:46",
+     "confianca": "baixa",
+     "justificativa": "mesma justificativa do item 17"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "ts": "3:39:14",
+   "processo": null,
+   "interessado": null,
+   "assunto": "Item 19, processo não identificado; pedido de vista pelo diretor Julio Nishida (art. 45 da IN 24/2026)",
+   "tema": [
+    "pedido de vista"
+   ],
+   "relator": "não identificado",
+   "resultado": "pedido de vista (retorna à pauta o mais breve possível)",
+   "resumo_voto": "Vista para maior aprofundamento, dada a complexidade e a importância do tema.",
+   "votos": [
+    {
+     "diretor": "Julio Nishida",
+     "voto": "pede vista",
+     "ts": "3:39:14",
+     "confianca": "alta",
+     "justificativa": "complexidade e importância do tema; compromete-se a retornar o mais breve possível"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "15",
+   "motivo": "Retirado de pauta pela diretora Symone Araújo (novos elementos chegaram antes da reunião)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo, valores e nomes de empresas podem estar errados (Eneva/ENEPS, Fênix Oil, Geoparque, Nimofest).",
+  "Sigla NP na legenda corresponde a ANP.",
+  "O rótulo de falante 'Raphael Moura' na legenda é erro; quem fala é o Diretor-Geral Artur Neto. Symone Araújo aparece como Simone; Julio Nishida como Júlio Nichida; Artur Neto como Artur Wat.",
+  "Votos de quem acompanha o relator têm ts aproximado.",
+  "Itens 17 e 18: o autor do pedido de vista (fala em 3:38:46) não foi identificado com segurança; processos dos itens 15 a 19 não identificados.",
+  "Item 5, 6, 8 e 14: trechos intermediários lidos de forma resumida; resumo baseado em relatório, dispositivo do voto e votos dos demais."
+ ]
+}

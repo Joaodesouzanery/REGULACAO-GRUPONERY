@@ -1,0 +1,65 @@
+{
+ "meta": {"video_id": "e6eUchf_azg", "fonte": "legenda automática do YouTube; falantes pouco identificados; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "960", "data": "2026-09-29", "formato": "híbrido (Larissa Rêgo acompanhou online)",
+  "presidente_da_sessao": "Leonardo Silva (provável; a legenda não diz o nome)",
+  "diretores_presentes": ["Leonardo Silva", "Cristiane Battiston", "Ana Fioreze", "Larissa Rêgo"],
+  "ausentes": [],
+  "observacoes": ["960ª Reunião Deliberativa Ordinária da Diretoria Colegiada, aberta com quórum às 15h47 de 29/09/2026; secretário-geral Mateus; sem pedido de sustentação oral.", "3 itens deliberados, todos aprovados por unanimidade.", "Ana Fioreze atua como diretora interina.", "Larissa Rêgo, que acompanhava online, pediu no fim registro em ata de seu voto no item 1, acompanhando a relatora."]
+ },
+ "itens": [
+  {
+   "id": "DB1", "ts": "0:07:15",
+   "processo": "02501.002126/2023", "interessado": "Aneel (PCH Moquen, rio Itapirapuã, bacia do Ribeira, divisa PR/SP)",
+   "assunto": "Renovação da Declaração de Reserva de Disponibilidade Hídrica (DRDH 1034/2024) para a PCH Moquen (8,5 MW, fio d'água)",
+   "tema": ["outorga", "DRDH", "aproveitamento hidrelétrico / PCH", "uso de recursos hídricos"],
+   "relator": "Cristiane Battiston",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Pedido de renovação feito em 13/05/2026, dentro do prazo de 90 dias; área técnica (parecer 31/2026) confirmou as mesmas condições da DRDH original; recomendada vazão mínima Q95 de 4,69 m3/s e condicionante de monitoramento; sem oitiva da Procuradoria (art. 102 da Res. ANA 236/2024). Relatora favorável à renovação.",
+   "votos": [
+    {"diretor": "Cristiane Battiston", "voto": "relator, aprova", "ts": "0:14:21", "justificativa": "Com fundamento nas manifestações das áreas técnicas, favorável à aprovação e à concessão da DRDH.", "confianca": "alta"},
+    {"diretor": "Ana Fioreze", "voto": "acompanha o relator", "ts": "0:14:36", "justificativa": "Voto com a relatora; de acordo com a aprovação.", "confianca": "media"},
+    {"diretor": "Leonardo Silva", "voto": "acompanha o relator", "ts": "0:14:41", "justificativa": "Acompanha o voto da relatora; favorável.", "confianca": "media"},
+    {"diretor": "Larissa Rêgo", "voto": "acompanha o relator", "ts": "0:34:23", "justificativa": "Acompanhando online, pediu registro em ata do voto, conforme a relatora (confirmado pelo presidente: «vota conforme o relato»).", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "DB2", "ts": "0:14:41",
+   "processo": "02501.002122/2024 (número incerto na legenda)", "interessado": "Distrito de Irrigação de Jaíba (rio São Francisco, Jaíba/MG)",
+   "assunto": "Alteração de outorga de uso de recursos hídricos para irrigação: área de 26.900 para cerca de 33.014 ha e volume anual para cerca de 410,9 milhões de m3",
+   "tema": ["outorga", "irrigação", "rio São Francisco", "uso de recursos hídricos"],
+   "relator": "Ana Fioreze",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Vazão máxima acima de 2,5 m3/s exige deliberação da diretoria. Vazões máximas reduzidas, volumes mensais maiores por mais horas de captação; comprometimento máximo de 77,6% em setembro; deferimento por 20 anos, sem condicionantes específicas (empreendimento consolidado, captações declaradas abaixo do outorgado). Relatora favorável (parecer 1101).",
+   "votos": [
+    {"diretor": "Ana Fioreze", "voto": "relator, aprova", "ts": "0:20:00", "justificativa": "Processo instruído conforme os normativos e análise técnica conclui pela viabilidade; favorável à alteração da outorga.", "confianca": "alta"},
+    {"diretor": "Cristiane Battiston", "voto": "acompanha o relator", "ts": "0:20:56", "justificativa": "Sem considerações sobre o voto; comentou a importância do projeto Jaíba e da expansão da área.", "confianca": "media"},
+    {"diretor": "Larissa Rêgo", "voto": "acompanha o relator", "ts": "0:21:02", "justificativa": "Acompanha o voto da relatora; antes elogiou o aumento da área e da produção de alimentos.", "confianca": "media"},
+    {"diretor": "Leonardo Silva", "voto": "acompanha o relator", "ts": "0:21:05", "justificativa": "Acompanha a relatora, sem considerações.", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "DB3", "ts": "0:21:13",
+   "processo": "02501.481/2022 (número aproximado na legenda)", "interessado": "Entidades reguladoras infranacionais de saneamento (ERIs); SSB",
+   "assunto": "Alteração da Norma de Referência ANA 4/2024: prazo de comprovação do requisito do inciso 2 do art. 41 (mandato fixo de dirigentes) ampliado de 2 para 4 anos, com dispensa de AIR e de consulta pública",
+   "tema": ["saneamento", "norma de referência", "governança de entidades reguladoras", "regulação normativa", "dispensa de AIR e consulta pública"],
+   "relator": "Ana Fioreze",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dos 55 ERIs que responderam, no máximo 26 teriam potencial de comprovar o requisito; a medida é desoneradora, não altera o conteúdo material, a Procuradoria viu viabilidade jurídica e a urgência (marcos de 20/10 e 20/12/2026) justifica dispensar consulta pública. Requisito passa a ser exigido a partir do ciclo de 2028; pediu à SSB avaliar os incisos 2 e 3 e propor medidas mitigadoras. Vigência na publicação.",
+   "votos": [
+    {"diretor": "Ana Fioreze", "voto": "relator, aprova", "ts": "0:30:57", "justificativa": "Medida dá coerência à avaliação da NR4, preserva a gradualidade e evita não observância por fatores fora da governabilidade das ERIs.", "confianca": "alta"},
+    {"diretor": "Cristiane Battiston", "voto": "acompanha o relator", "ts": "0:34:07", "justificativa": "Voto com a relatora.", "confianca": "media"},
+    {"diretor": "Leonardo Silva", "voto": "acompanha o relator", "ts": "0:30:57", "justificativa": "Comentou ser razoável a prorrogação: depende de medidas legislativas, ano eleitoral, evita prejuízo à captação de recursos para a universalização; concorda com dispensar consulta pública por não alterar o conteúdo material.", "confianca": "media"},
+    {"diretor": "Larissa Rêgo", "voto": "acompanha o relator", "ts": "0:34:07", "justificativa": "Legenda indica que acompanhou a relatora, sem identificar o falante com clareza.", "confianca": "baixa"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com falantes quase não identificados; a marcação {Christianne Dias} em 0:07:15 parece erro (quem conduz a sessão é provavelmente Leonardo Silva, chamado de «diretor Leonardo» em 0:34:23). Papéis de quem vota são inferidos.",
+  "A ata registra a diretora Cristiane (Battiston) e Ana Paula Fioreze (grafada Fiorense/Fiores); o nome do presidente da sessão não é dito na legenda.",
+  "Numeração dos processos DB2 e DB3 está distorcida na legenda; valores e áreas conforme transcrição automática podem estar errados.",
+  "Ordem exata de quem acompanhou em cada item é aproximada (votos de seguidores sem nome nas falas); Larissa Rêgo, no DB3, é baixa confiança.",
+  "Vídeo começa em 0:05:34, sem cobertura do início."
+ ]
+}

@@ -1,0 +1,81 @@
+{
+  "meta": {"video_id": "XVJhZlQ-vWk", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "950", "data": "2026-03-03", "formato": "híbrido (sala da ANA; diretor Leonardo Silva tentava entrar remotamente)",
+    "presidente_da_sessao": "Larissa Rêgo",
+    "diretores_presentes": ["Larissa Rêgo", "Cristiane Battiston"],
+    "ausentes": ["Leonardo Silva"],
+    "observacoes": ["950ª Reunião Deliberativa Ordinária; abertura às 9h50 de 03/03/2026 (vídeo publicado em 04/03).", "Ata da 949ª reunião (02/02/2026) aprovada.", "Sem sustentação oral e sem extrapauta.", "Quatro itens deliberados (DLB1 a DLB4) e um retirado de pauta (DLB5, relatoria de Leonardo Silva, que não conseguiu entrar)."]
+  },
+  "itens": [
+    {
+      "id": "DLB1", "ts": "0:04:41",
+      "processo": "02501354/2024-5 (numeração da legenda: 025013545/2024)", "interessado": "Superintendência / consulta pública CP 11",
+      "assunto": "Referendo da decisão de extensão do prazo da Consulta Pública 11 (minuta de norma de referência sobre diretrizes para reuso não potável de água de efluentes do esgotamento sanitário) até 13/03/2026, 23:59",
+      "tema": ["saneamento", "regulação normativa (consulta pública, norma de referência)", "reuso de água"],
+      "relator": "não identificado", "resultado": "referendado por unanimidade",
+      "resumo_voto": "Decisão ad referendum de prorrogar o prazo da consulta pública; referendada pelas duas diretoras presentes.",
+      "votos": [
+        {"diretor": "Cristiane Battiston", "voto": "de acordo, referenda", "ts": "0:06:32", "justificativa": "audiências públicas produtivas e participativas, agora híbridas; setores pediram prorrogação; preferível mais contribuições e norma melhor do que pressa", "confianca": "alta"},
+        {"diretor": "Larissa Rêgo", "voto": "referenda a decisão", "ts": "0:07:44", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "DLB2", "ts": "0:04:41",
+      "processo": "02501475/2023", "interessado": "Superintendência / consulta pública CP 12",
+      "assunto": "Referendo da decisão de extensão do prazo da Consulta Pública 12 (minuta de norma de referência sobre padronização dos instrumentos negociais de prestação de serviços de abastecimento de água e esgotamento sanitário) até 13/03/2026, 23:59",
+      "tema": ["saneamento", "regulação normativa (consulta pública, norma de referência)", "instrumentos negociais"],
+      "relator": "não identificado", "resultado": "referendado por unanimidade",
+      "resumo_voto": "Decisão ad referendum de prorrogar o prazo da consulta pública; referendada, em conjunto com o DLB1.",
+      "votos": [
+        {"diretor": "Cristiane Battiston", "voto": "de acordo, referenda", "ts": "0:06:32", "justificativa": "mesma justificativa do DLB1 (julgado em conjunto)", "confianca": "media"},
+        {"diretor": "Larissa Rêgo", "voto": "referenda a decisão", "ts": "0:07:44", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "DLB3", "ts": "0:07:44",
+      "processo": "02501004214/2022", "interessado": "Leonardo Latalisa Franca (nome conforme legenda)",
+      "assunto": "Recurso administrativo em segunda instância contra o indeferimento de recurso à revogação da outorga 2133/2022 (captação no Rio Preto, 3.600 m³/h, irrigação por pivô central, Fazenda Rio Preto, Dom Bosco/MG); voto-vista",
+      "tema": ["outorga", "recursos administrativos", "revogação de outorga por inatividade", "irrigação", "Rio Preto (MG)"],
+      "relator": "Larissa Rêgo (relatora do pedido de vista)", "resultado": "aprovado por unanimidade — recurso indeferido, outorga revogada",
+      "resumo_voto": "Ausência de uso de recursos hídricos por mais de 3 anos consecutivos (desde 2021), em bacia com elevado comprometimento hídrico; parecer técnico de 01/12/2025 mantido; em reunião de 12/02/2026 o usuário confirmou que não há uso iminente e foi orientado a protocolar novo pedido de outorga preventiva. Matéria deliberada em 16/12/2025, com pedido de vista.",
+      "votos": [
+        {"diretor": "Larissa Rêgo", "voto": "relatora (voto-vista): indefere o recurso e mantém a revogação", "ts": "0:13:18", "justificativa": "inatividade por 3 anos consecutivos prevista na resolução ANA 236/2024 (legenda cita 256/2024); bacia com elevado comprometimento hídrico exige identificar outorgas inativas; regulação responsiva e transparente", "confianca": "alta"},
+        {"diretor": "Cristiane Battiston", "voto": "acompanha a relatora pela revogação", "ts": "0:14:22", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "DLB4", "ts": "0:14:48",
+      "processo": "025010027/2023", "interessado": "Companhia Energética de São Paulo (CESP); SP Águas",
+      "assunto": "Renovação da outorga conjunta 257/2025 (21/01/2025) da UHE Paraibuna (rios Paraitinga e Paraibuna, Paraibuna/SP), com extensão da vigência até 31/12/2026",
+      "tema": ["outorga", "outorga conjunta ANA e SP Águas", "hidrelétrica (UHE Paraibuna)", "setor elétrico"],
+      "relator": "Larissa Rêgo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Pedido restrito à extensão do prazo, mantidas as demais condições; operação temporária da CESP (Portaria MME 647/2022), sem prazo de licitação definido; SP Águas aprovou a minuta em 11/12/2025; parecer técnico 88/2025 recomenda deferimento, com atualização dos usos consuntivos a montante por projeção linear.",
+      "votos": [
+        {"diretor": "Larissa Rêgo", "voto": "relatora, aprova a renovação", "ts": "0:18:28", "justificativa": "nos termos do parecer técnico 88/2025", "confianca": "alta"},
+        {"diretor": "Cristiane Battiston", "voto": "acompanha a relatora pela renovação", "ts": "0:18:57", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "DLB5", "ts": "0:18:59",
+      "processo": "não informado", "interessado": "Agência (superintendência competente)",
+      "assunto": "Proposta de resolução para revogar atos normativos regulatórios",
+      "tema": ["regulação normativa", "revogação de atos normativos"],
+      "relator": "Leonardo Silva", "resultado": "retirado de pauta (próxima reunião deliberativa)",
+      "resumo_voto": "Relator não conseguiu entrar na reunião; optou-se por retirar o item em vez de suspender a sessão, sem prejuízo, por não haver previsão de retorno.",
+      "votos": [
+        {"diretor": "Cristiane Battiston", "voto": "propõe retirar de pauta", "ts": "0:19:57", "justificativa": "não vê prejuízo; evita vácuo sem previsão para quem acompanha", "confianca": "alta"},
+        {"diretor": "Larissa Rêgo", "voto": "de acordo, retira de pauta", "ts": "0:20:58", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "DLB5", "motivo": "ausência do relator Leonardo Silva (sem conexão); item volta na próxima deliberativa"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática: nomes e números podem estar errados (interessado do DLB3, número da resolução 236 vs 256/2024, números de processo).",
+    "Relator dos referendos DLB1 e DLB2 não identificado; falantes inferidos: a diretora que conduz é Larissa Rêgo e a outra é Cristiane Battiston.",
+    "Trecho em que a legenda cita diretora Carolina refere-se provavelmente a Cristiane; não atribuído a Ana Carolina Argolo.",
+    "Votos de Cristiane em DLB1/DLB2 e ts aproximados."
+  ]
+}

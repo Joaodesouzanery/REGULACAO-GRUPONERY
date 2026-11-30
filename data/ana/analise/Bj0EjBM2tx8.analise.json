@@ -1,0 +1,58 @@
+{
+  "meta": {"video_id": "Bj0EjBM2tx8", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "959", "data": "2026-09-15", "formato": "presencial/transmitida",
+    "presidente_da_sessao": "Cristiane Battiston (diretora-presidente interina)",
+    "diretores_presentes": ["Cristiane Battiston", "Larissa Rêgo", "Ana Fioreze"],
+    "ausentes": [],
+    "observacoes": ["Título do vídeo indica 959ª reunião; na fala de abertura a legenda diz número 95 e a ata anterior é a 958 (25/08/2026). Iniciada 14:42 e encerrada 15:20.", "Ata da 958 aprovada; comunicados da ouvidora Renata (evento em Alagoas, AESB) e convite à tomada de subsídios (agenda regulatória e planejamento estratégico 2027-2031).", "Sem pedidos de sustentação oral; um item extrapauta incluído por urgência (prazo da consulta pública termina em 17/09).", "Fioreze encerra a interinidade na presidência; Leonardo Silva assume a partir do dia seguinte (rodízio na presidência enquanto não há diretor-presidente indicado)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:12:49",
+      "processo": "02501.000945/2023 (número aproximado pela legenda)", "interessado": "Weber Rodrigues de Menezes",
+      "assunto": "Recurso administrativo em segunda instância contra a revogação da outorga nº 616/2023 (irrigação, bacia do rio Urucuia) por descumprimento do período máximo de inatividade (PMI, 3 anos)",
+      "tema": ["outorga", "recursos administrativos", "irrigação", "revogação de outorga / período máximo de inatividade", "bacia do rio Urucuia"],
+      "relator": "Cristiane Battiston", "resultado": "recurso conhecido e indeferido; revogação mantida (acompanhado pelas demais diretoras)",
+      "resumo_voto": "Outorga não é direito adquirido; art. 15, I e II da Lei 9.433/97 e Resolução ANA 236/2024 permitem suspensão por não cumprimento e ausência de uso por 3 anos; nenhuma medida física de implantação foi comprovada. Conhece o recurso (tempestivo) e nega provimento. Transferência de titularidade tratada como novo pedido de outorga.",
+      "votos": [
+        {"diretor": "Cristiane Battiston", "voto": "relator, conhece e indefere o recurso", "ts": "0:23:46", "justificativa": "restou comprovada a não implantação do empreendimento dentro do prazo legal; parecer técnico e Procuradoria pelo desprovimento", "confianca": "alta"},
+        {"diretor": "Larissa Rêgo", "voto": "acompanha a relatora", "ts": "0:26:30", "justificativa": "bacia do Urucuia com disponibilidade comprometida; revogação de usuários inativos evita reserva de água e ajuda no balanço hídrico, ainda que a vazão liberada seja rapidamente reocupada; cita proposta aprovada em reunião administrativa de outorgas com gestão garantida e prioridade na bacia", "confianca": "alta"},
+        {"diretor": "Ana Fioreze", "voto": "acompanha a relatora", "ts": "0:29:02", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:29:09",
+      "processo": "02501.003397/2023", "interessado": "ANEEL (PCH Ritinha, rio Aporé/do Peixe, Cassilândia-MS)",
+      "assunto": "Renovação da declaração de reserva de disponibilidade hídrica (DRDH) para a PCH Ritinha (20 MW)",
+      "tema": ["outorga", "reserva de disponibilidade hídrica (DRDH)", "hidrelétrica / PCH", "ANEEL"],
+      "relator": "Ana Fioreze", "resultado": "aprovado; DRDH emitida (acompanhado pelas demais diretoras)",
+      "resumo_voto": "Favorável à emissão da DRDH conforme minuta anexa ao parecer 35/2026 (SRE); usina a fio d'água, vazão mínima remanescente de 62,74 m3/s no enchimento, ciência à ANEEL sobre interferência com PCHs vizinhas e atenção ao assoreamento.",
+      "votos": [
+        {"diretor": "Ana Fioreze", "voto": "relator, aprova", "ts": "0:37:22", "justificativa": "instrução em conformidade com normativos e parecer técnico favorável", "confianca": "alta"},
+        {"diretor": "Larissa Rêgo", "voto": "acompanha a relatora", "ts": "0:38:03", "confianca": "alta"},
+        {"diretor": "Cristiane Battiston", "voto": "acompanha a relatora", "ts": "0:38:05", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "extrapauta", "ts": "0:38:10",
+      "processo": "02502.0014/2025 (número incerto pela legenda)", "interessado": "Superintendência de Regulação de Saneamento Básico (SSB)",
+      "assunto": "Prorrogação da Consulta Pública 3/2026 (norma de referência sobre diretrizes de revisão tarifária de água e esgoto) por 15 dias, até 2/10/2026",
+      "tema": ["saneamento", "regulação normativa", "consulta pública", "norma de referência", "revisão tarifária", "participação social"],
+      "relator": "Ana Fioreze", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Pedidos de prorrogação (ABES e Sabesp, entre outros) por complexidade técnica; só 91 contribuições de 12 participantes até então; prorrogação dá legitimidade ao processo; Procuradoria sem óbice.",
+      "votos": [
+        {"diretor": "Ana Fioreze", "voto": "relator, aprova prorrogação", "ts": "0:42:03", "justificativa": "matéria densa que precisa de mais tempo para contribuições qualificadas e maior transparência", "confianca": "alta"},
+        {"diretor": "Larissa Rêgo", "voto": "acompanha a relatora", "ts": "0:43:11", "confianca": "alta"},
+        {"diretor": "Cristiane Battiston", "voto": "acompanha a relatora", "ts": "0:43:13", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: números de processo, resoluções e valores podem estar errados; processos 1 e extrapauta incertos.",
+    "Atribuição de falantes inferida; Cristiane Battiston preside e relata o item 1; a fala de Larissa Rêgo no item 1 é identificada pelo contexto (presidente a chama pelo nome).",
+    "A ouvidora Renata (não é diretora) fez comunicado e comentário sobre a plataforma Fala.BR; não gera voto.",
+    "Início do vídeo antes de 0:07 sem fala; a sessão começa por volta de 0:07:53."
+  ]
+}

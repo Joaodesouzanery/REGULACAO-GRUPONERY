@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "video_id": "jffGukQJVIk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "2ª reunião deliberativa",
+  "data": "2026-03-06",
+  "formato": "presencial/transmitida",
+  "presidente_da_sessao": "não identificado",
+  "diretores_presentes": [
+   "Luiz Ricardo",
+   "Mariana Altoé",
+   "Antonio Moreira",
+   "Rui Mesquita"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão das 15:19 às 16:15; 1 item, unânime.",
+   "Retorno da diretora Mariana Altoé à diretoria; Luiz Ricardo diz estar em suas últimas reuniões.",
+   "O diretor presidente conduz a sessão mas não é nomeado na legenda; voto dele registrado como não identificado.",
+   "O diretor chamado de Matias/Mathias na legenda foi mapeado para Antonio Moreira (alias do config)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:11:18",
+   "processo": "consulta pública 09/2024",
+   "interessado": "Superintendência de Infraestrutura Aeroportuária (SIA)",
+   "assunto": "Resolução sobre o tratamento ao passageiro indisciplinado em transporte aéreo regular doméstico (multa, suspensão de acesso ao transporte aéreo) e emenda ao RBAC 108",
+   "tema": [
+    "regulação normativa (resolução, consulta pública)",
+    "passageiro indisciplinado",
+    "fiscalização e sanções (multa)",
+    "segurança operacional",
+    "empresas aéreas",
+    "aeroportos",
+    "AIR/ARR"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova resolução e emenda ao RBAC 108: suspensão de 6 ou 12 meses do acesso ao transporte aéreo para atos gravíssimos (inclui importunação sexual), multa a passageiros por condutas graves e gravíssimas (valor sugerido pela área técnica de 17.500 reais), advertência verbal prévia quando possível, guarda de registros por 5 anos, reembolso integral de passagens, vigência de 6 meses (30 dias para revisão da Res. 400) e avaliação de resultado regulatório após 2 anos.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, aprova",
+     "ts": "0:41:33",
+     "confianca": "alta",
+     "justificativa": "defende multa administrativa em linha com contribuições da consulta pública e benchmarking internacional (EUA, França, Índia, Nova Zelândia, Reino Unido); norma como marco para a segurança de voo; pede recursos para a SIA monitorar"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "voto": "acompanha o relator",
+     "ts": "0:44:03",
+     "confianca": "alta",
+     "justificativa": "norma relevante para a segurança das operações; monitorar resultado regulatório e rever quando necessário"
+    },
+    {
+     "diretor": "Antonio Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:48:05",
+     "confianca": "alta",
+     "justificativa": "destaca a inclusão da importunação sexual como gravíssima; pede ampla divulgação e que companhias e aeroportos não cometam abusos e colaborem na divulgação"
+    },
+    {
+     "diretor": "Rui Mesquita",
+     "voto": "acompanha o relator",
+     "ts": "0:54:30",
+     "confianca": "media",
+     "justificativa": "caráter dissuasório e protetivo da norma; competência regulatória da ANAC; mais de 500 das 607 contribuições eram de pessoas físicas pedindo penalidades exemplares"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "1:05:52",
+     "confianca": "media",
+     "justificativa": "importância de prevenir sem esperar um caso grave; cerca de 1.800 casos/ano segundo a ABA; norma não engessada, aprimorável; proclama aprovação unânime"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática; valores e numeração de processos podem conter erros.",
+  "O presidente da sessão não é nomeado na legenda; voto dele como não identificado.",
+  "Procurador Diogo Morais sugeriu acréscimo sobre restituição da tarifa aeroportuária; relator respondeu que já consta da norma (sem alteração de voto).",
+  "ts de Rui Mesquita e do presidente aproximados (falas sem marcador exato)."
+ ]
+}

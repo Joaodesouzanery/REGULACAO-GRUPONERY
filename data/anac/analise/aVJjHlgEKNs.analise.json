@@ -1,0 +1,47 @@
+{
+  "meta": {"video_id": "aVJjHlgEKNs", "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "6", "data": "2025-04-22", "formato": "presencial",
+    "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente, inferido)",
+    "diretores_presentes": ["Tiago Pereira", "Luiz Ricardo", "Catanant", "Mariana Altoé", "Adriano Miranda"],
+    "ausentes": [],
+    "observacoes": ["6ª Reunião Deliberativa de 2025, iniciada 15h10 e encerrada 15h44.", "2 itens deliberados: voto-vista em recurso Aeroeste (aeroporto de Cuiabá) e recurso da Latam sobre frequências em Fernando de Noronha.", "Secretário da sessão citado como Víor Ramos (legenda)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:56",
+      "processo": "Notificação de infração 3363N/2023", "interessado": "SPE Aeroeste Aeroportos S.A. (concessionária do aeroporto de Cuiabá)",
+      "assunto": "Apresentação de voto-vista do diretor Luiz Ricardo em recurso administrativo contra decisão de primeira instância sobre infração de indicadores de qualidade de serviço (IQS: disponibilidade de banheiros e conforto térmico) na fase 1B",
+      "tema": ["fiscalização e sanções (multa, recurso administrativo)", "aeroportos concessões", "qualidade de serviço (IQS)", "aeroporto de Cuiabá"],
+      "relator": "Catanant", "resultado": "aprovado por maioria o voto-vista: provido o recurso, afastada a multa",
+      "resumo_voto": "Relator votara em 11-12/03/2025 por negar provimento. Voto-vista de Luiz Ricardo: conhece e dá provimento, afastando a multa, por boa-fé e cumprimento substancial na fase 1B, desvios pequenos em relação aos padrões e melhora após a fase 1B. Mariana Altoé não votou por regra do art. 24 da IN 166/2020 (decorrente de voto já proferido pelo relator).",
+      "votos": [
+        {"diretor": "Luiz Ricardo", "voto": "voto-vista: conhece e dá provimento, afasta a multa", "ts": "0:03:10", "justificativa": "circunstâncias fáticas do caso concreto (infraestrutura herdada, medidas paliativas, desvios baixos, média próxima da meta, melhora após a fase 1B); sanção não é fim em si mesma", "confianca": "alta"},
+        {"diretor": "Adriano Miranda", "voto": "acompanha o voto-vista", "ts": "0:12:30", "justificativa": "", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha integralmente o voto-vista", "ts": "0:12:45", "justificativa": "fiscalização deve continuar; voto-vista distinguiu antes e depois da fase 1B e a concessionária respondeu dentro das limitações", "confianca": "media"},
+        {"diretor": "Catanant", "voto": "relator; voto original negava provimento (posição final na sessão não identificada)", "ts": "0:12:55", "justificativa": "voto anterior: negar provimento ao recurso", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:13:30",
+      "processo": "Ofícios 7 e 9/2025 da SAS", "interessado": "Latam (empresa aérea)",
+      "assunto": "Recurso/pedido de reconsideração da Latam sobre distribuição de frequências (slots) no aeroporto de Fernando de Noronha; pleiteava 7 frequências semanais em vez de 5",
+      "tema": ["empresas aéreas", "slots / frequências", "aeroporto de Fernando de Noronha", "concorrência", "restrição ambiental de turistas"],
+      "relator": "Adriano Miranda", "resultado": "aprovado por unanimidade (negado provimento)",
+      "resumo_voto": "Nega provimento e mantém a alocação da SAS (Azul, Gol, Latam), com base em histórico de operações, conectividade, concorrência e limite de turistas; code share é acordo comercial. Se houver aumento da capacidade de turistas, as duas primeiras frequências adicionais iriam à Latam (precedente Santos Dumont); recomenda acompanhamento pela SAS e avaliação de coordenação do aeroporto.",
+      "votos": [
+        {"diretor": "Adriano Miranda", "voto": "relator, nega provimento", "ts": "0:20:00", "justificativa": "alocação atende critérios objetivos; code share não gera direito a frequências; eventual ampliação de capacidade turística permite reavaliação", "confianca": "alta"},
+        {"diretor": "Mariana Altoé", "voto": "acompanha o relator", "ts": "0:30:00", "justificativa": "parabeniza a área técnica pela solução fora da Res. 682; o limite decorre da entrada de turistas, não da infraestrutura", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:31:30", "justificativa": "", "confianca": "baixa"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:31:40", "justificativa": "destaca as recomendações da SAS e a precedência em caso de revisão dos limites de visitantes", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Adriano Miranda não consta da lista de diretores do config; registrado como dito (legenda: Adriano Miranda).",
+    "Item 1: a posição final do relator Catanant na sessão não ficou clara na legenda; resultado por maioria sugere voto vencido dele, mas não confirmado.",
+    "Atribuição das falas de voto (falantes inferidos pela legenda) é incerta; no item 2 a ordem dos votos de Tiago Pereira e Luiz Ricardo é inferida.",
+    "ts dos votos são aproximados; nomes na legenda estão distorcidos (Víor Ramos, Maria Anatoia, Ricardo Catanã)."
+  ]
+}

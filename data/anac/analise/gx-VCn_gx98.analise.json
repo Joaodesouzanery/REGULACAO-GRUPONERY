@@ -1,0 +1,42 @@
+{
+ "meta": {"video_id": "gx-VCn_gx98", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "11ª reunião deliberativa",
+  "data": "2025-08-26",
+  "formato": "presencial/transmitida",
+  "presidente_da_sessao": "não identificado (diretor presidente substituto)",
+  "diretores_presentes": ["Roberto Honorato", "Mariana Altoé", "Luiz Ricardo", "Tiago Pereira"],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão iniciada às 15:08; 1 item deliberado, aprovado por unanimidade.",
+   "Presentes na plateia os novos diretores Tiago Faierstein e Rui Mesquita (recém-sabatinados pelo Senado), sem voto nesta sessão; Antonio Moreira citado como ausente.",
+   "Encerramento com despedidas dos diretores substitutos (Adriano Miranda, Roberto Honorato, Mariana Altoé) e boas-vindas aos novos diretores."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:18",
+   "processo": "não identificado",
+   "interessado": "Superintendência de Infraestrutura Aeroportuária (SIA)",
+   "assunto": "Instauração de consulta pública sobre proposta de emenda aos RBAC 153 e 154 e edição das IS 153-001B, 154-003B e 154.5-001B, para internalizar a Emenda 18 ao Volume 1 do Anexo 14 da Convenção de Chicago",
+   "tema": ["regulação normativa (resolução, consulta pública)", "segurança operacional", "aeródromos / infraestrutura aeroportuária", "RBAC 153 e 154", "OACI"],
+   "relator": "Roberto Honorato",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Vota pela consulta pública de 30 dias (prazo reduzido justificado pela aplicabilidade da emenda em 27/11/2025, nos termos do art. 9º, §2º da Lei 13.848/2019); destaca a redução da faixa de pista para operações visuais em pistas código 3 de 75 para 55 m, em apoio ao programa Ampliar; infraestruturas existentes não precisam se adequar, salvo alteração.",
+   "votos": [
+    {"diretor": "Roberto Honorato", "voto": "relator, aprova", "ts": "0:04:28", "confianca": "alta", "justificativa": "alinhamento com o Anexo 14 da OACI, ganho de segurança operacional e modernização da infraestrutura regional; participação social por 30 dias dado o prazo de aplicabilidade"},
+    {"diretor": "Mariana Altoé", "voto": "acompanha o relator", "ts": "0:09:52", "confianca": "alta"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:10:25", "confianca": "alta", "justificativa": "perguntou o motivo do prazo de 30 dias; relator explicou que a primeira aplicabilidade é 27 de novembro"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha integralmente o relator", "ts": "0:10:25", "confianca": "alta", "justificativa": "a Lei das Agências prevê prazo normal de 45 dias, salvo justificativa, o que o relator fez"},
+    {"diretor": "não identificado", "voto": "acompanha o relator", "ts": "0:10:47", "confianca": "media", "justificativa": "diretor presidente substituto (provavelmente Adriano Miranda, fora da lista)"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Número do processo não dito na legenda.",
+  "Voto do presidente da sessão (diretor presidente substituto) não nomeado; registrado como não identificado.",
+  "ts de Luiz Ricardo e Tiago Pereira aproximados; legenda cita Thiago/Thago e Luciardo por erro de reconhecimento."
+ ]
+}

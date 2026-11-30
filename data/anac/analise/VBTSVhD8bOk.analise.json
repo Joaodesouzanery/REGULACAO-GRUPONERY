@@ -1,0 +1,189 @@
+{
+ "meta": {
+  "video_id": "VBTSVhD8bOk",
+  "fonte": "legenda automática do YouTube; falantes inferidos e frequentemente trocados; ts = tempo do vídeo (sessão começa ~0:10)",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "4ª reunião deliberativa de 2026",
+  "data": "2026-06-12",
+  "formato": "presencial",
+  "presidente_da_sessao": "não identificado (diretor-presidente)",
+  "diretores_presentes": [
+   "Antonio Moreira",
+   "Cláudio Ianelli",
+   "Roberto Honorato",
+   "Rui Mesquita"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Primeira reunião presencial do diretor Cláudio Ianelli.",
+   "Registro de agradecimento ao governo federal (MPor, MPO) pela recomposição orçamentária da ANAC.",
+   "Encerrada às 11:53."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:11:04",
+   "processo": "00580.048248/2019-75 (numeração incerta na legenda)",
+   "interessado": "SAR, SPO e SPL (áreas técnicas da ANAC)",
+   "assunto": "Edição do RBAC 100 (requisitos gerais para aeronaves não tripuladas de uso civil) e resolução sobre aeromodelos e aeronaves não tripuladas com peso de decolagem inferior a 250 g; consulta pública 9/2025; tema 9 da agenda regulatória 2025/2026",
+   "tema": [
+    "regulação normativa (RBAC, consulta pública, agenda regulatória)",
+    "aeronaves não tripuladas (drones)",
+    "segurança operacional"
+   ],
+   "relator": "Antonio Moreira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Modernização do RBAC 94 (2017) com regulamento baseado em desempenho e risco; apresentação técnica por Marcos Santim (SAR); mais de 154 mil drones cadastrados; nova Superintendência de Aviação Geral (SAG, provisória) cuidará da operação de drones.",
+   "votos": [
+    {
+     "diretor": "Antonio Moreira",
+     "voto": "relator, aprova",
+     "ts": "0:31:01",
+     "confianca": "alta",
+     "justificativa": "proposta responde aos desafios identificados pelo grupo de trabalho (classificação só por peso, requisitos de projeto excessivos, harmonização internacional)"
+    },
+    {
+     "diretor": "Cláudio Ianelli",
+     "voto": "acompanha o relator",
+     "ts": "0:51:22",
+     "confianca": "alta",
+     "justificativa": "RBAC 94 foi marco em 2017; necessidade de modernizar para entregas autônomas, operações além da linha de visada e drones maiores; mais de 154 mil drones cadastrados"
+    },
+    {
+     "diretor": "Roberto Honorato",
+     "voto": "acompanha o relator",
+     "ts": "0:58:32",
+     "confianca": "media",
+     "justificativa": "destaca a trajetória de drones desde 2012 e o RBAC 94; Brasil se destaca por operações estruturadas"
+    },
+    {
+     "diretor": "Rui Mesquita",
+     "voto": "acompanha o relator",
+     "ts": "1:03:08",
+     "confianca": "alta",
+     "justificativa": "elogia o trabalho técnico e a interação com o DECEA e o setor; participação do sistema de aviação civil nas consultas públicas"
+    },
+    {
+     "diretor": "não identificado (diretor-presidente da sessão)",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:10:18",
+     "confianca": "media",
+     "justificativa": "parabeniza a equipe técnica; declara aprovado por unanimidade"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "1:10:18",
+   "processo": "",
+   "interessado": "Elimotor (Elm Motors) Táxi Aéreo Ltda. (grafia incerta)",
+   "assunto": "Pedido de isenção do requisito 91.329(a)(2) do RBAC 91 para abastecimento de helicópteros com unidade móvel em áreas de pouso não cadastradas (voos panorâmicos)",
+   "tema": [
+    "isenção de requisito (RBAC 11/RBAC 91)",
+    "táxi aéreo",
+    "segurança operacional"
+   ],
+   "relator": "Roberto Honorato",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Isenção concedida com mitigações e acompanhamento do serviço; empresa demonstrou que a unidade móvel é solução adequada e risco residual aceitável; requisito surgiu na emenda 00 do RBAC 91 (2020), sem estudo de impacto prévio.",
+   "votos": [
+    {
+     "diretor": "Roberto Honorato",
+     "voto": "relator, concede isenção",
+     "ts": "1:15:20",
+     "confianca": "media",
+     "justificativa": "natureza eventual e itinerante dos voos panorâmicos; risco residual aceitável com as mitigações"
+    },
+    {
+     "diretor": "Cláudio Ianelli",
+     "voto": "acompanha o relator, com destaque",
+     "ts": "1:23:03",
+     "confianca": "alta",
+     "justificativa": "reitera necessidade de revisar o RBAC 91 para disciplinar o tema e o acompanhamento do serviço"
+    },
+    {
+     "diretor": "Antonio Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:23:43",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rui Mesquita",
+     "voto": "acompanha o relator, com ressalvas de acompanhamento",
+     "ts": "1:23:50",
+     "confianca": "alta",
+     "justificativa": "cumprimento das regras da NP, comunicação ao município e áreas privadas; integração ao sistema de gerenciamento da segurança operacional (SGSO) e extensão pela SPO às demais licenças"
+    },
+    {
+     "diretor": "não identificado (diretor-presidente da sessão)",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:24:59",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:25:13",
+   "processo": "",
+   "interessado": "Companhia de Participações em Concessões (CPC); Motiva Infraestrutura de Mobilidade; Aeropuerto de Cancún S.A. de C.V. (Grupo Aeroportuario del Sureste, ASUR)",
+   "assunto": "Anuência prévia para transferência do controle societário indireto das concessionárias de aeroportos (Bloco Central, Bloco Sul e Confins) pela venda da CPC pela Motiva à subsidiária do grupo ASUR",
+   "tema": [
+    "aeroportos e concessões",
+    "transferência de controle societário",
+    "anuência prévia",
+    "concessão de aeroportos (Confins, Bloco Sul, Bloco Central)"
+   ],
+   "relator": "Roberto Honorato",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Anuência concedida (art. 27 da Lei 8.987/1995 e cláusulas dos contratos de concessão); operação só substitui o controlador indireto, sem alterar estrutura operacional; presidente convida ASUR para visita à ANAC.",
+   "votos": [
+    {
+     "diretor": "Roberto Honorato",
+     "voto": "relator, concede anuência",
+     "ts": "1:31:46",
+     "confianca": "media",
+     "justificativa": "exigência contratual e legal de anuência prévia atendida; substituição de controlador indireto"
+    },
+    {
+     "diretor": "Cláudio Ianelli",
+     "voto": "acompanha o relator",
+     "ts": "1:38:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Antonio Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:38:36",
+     "confianca": "alta",
+     "justificativa": "análise técnica criteriosa; interesse público preservado, entrante no mercado brasileiro"
+    },
+    {
+     "diretor": "Rui Mesquita",
+     "voto": "acompanha o relator",
+     "ts": "1:39:35",
+     "confianca": "alta",
+     "justificativa": "operação revela maturidade do programa de concessões aeroportuárias e confiança internacional no ambiente regulatório"
+    },
+    {
+     "diretor": "não identificado (diretor-presidente da sessão)",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:40:17",
+     "confianca": "media",
+     "justificativa": "convida o grupo ASUR para conhecer a agência"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Rótulos de falante da legenda estão trocados; atribuição por contexto (relator, ordem de votação).",
+  "Diretor-presidente que conduz a sessão não é nomeado na legenda; registrado como não identificado.",
+  "Legenda cita «Matias Moreira»/«Mathias»; assumido Antonio Moreira conforme alias do config.",
+  "Números de processo e nome da empresa do item 2 incertos.",
+  "Ts de quem só acompanha o relator são aproximados."
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "meta": {"video_id": "TFiMAkohtiw", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "8", "data": "2025-05-22", "formato": "presencial/transmissão",
+  "presidente_da_sessao": "Roberto Honorato",
+  "diretores_presentes": ["Roberto Honorato", "Mariana Altoé", "Tiago Pereira", "Adriano Miranda"],
+  "ausentes": ["Luiz Ricardo"],
+  "observacoes": ["8ª reunião deliberativa de 2025, aberta às 15:18 e encerrada às 15:37.", "Ausência justificada do diretor Luiz Ricardo (grafado Luís Ricardo na fala).", "2 itens, ambos aprovados por unanimidade; o segundo foi incluído extrapauta (art. 39 da IN 166/2020)."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:02:25",
+   "processo": "", "interessado": "SAR, SPO e SPL (superintendências)",
+   "assunto": "Instauração de consulta pública (45 dias) sobre proposta do RBAC 100 (aeronaves não tripuladas de uso civil, em substituição ao RBAC-E 94) e de resolução para aeromodelos e aeronaves não tripuladas abaixo de 250 g; tema 9 da Agenda Regulatória 2025/26",
+   "tema": ["regulação normativa", "consulta pública", "agenda regulatória", "AIR", "aeronaves não tripuladas / drones", "segurança operacional"],
+   "relator": "Mariana Altoé", "resultado": "aprovado por unanimidade, com recomendação do diretor Adriano (dosimetria) e determinação do diretor Honorato (simplificar isenções no âmbito do RBAC-E 94)",
+   "resumo_voto": "Nova classificação por risco (categorias aberta, específica e certificada, com metodologia SORA), RBAC 100 harmonizado ao SRVSOP e resolução específica para aeromodelos e drones menores que 250 g; minutas de instruções suplementares também vão à consulta.",
+   "votos": [
+    {"diretor": "Mariana Altoé", "voto": "relator, aprova a consulta pública por 45 dias", "ts": "0:04:31", "justificativa": "proposta apta à consulta; reestruturação baseada em risco operacional, alinhada a OACI/EASA/JARUS", "confianca": "alta"},
+    {"diretor": "Adriano Miranda", "voto": "acompanha a relatora, com recomendação", "ts": "0:10:44", "justificativa": "norma pronta; recomenda avaliar incluir dosimetria de infrações na norma definitiva, sem decidir agora", "confianca": "alta"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha a relatora e concorda com a recomendação do diretor Adriano", "ts": "0:11:37", "confianca": "alta"},
+    {"diretor": "Roberto Honorato", "voto": "acompanha integralmente, com determinação à SAR, SPO e SPL", "ts": "0:12:20", "justificativa": "propõe determinar que as áreas explorem com celeridade a simplificação da análise e do processamento de isenções ainda no escopo do RBAC-E 94, usando a experiência com SORA; também apoia a nota de Adriano", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "2 (extrapauta)", "ts": "0:14:32",
+   "processo": "", "interessado": "SAR (Superintendência de Aeronavegabilidade)",
+   "assunto": "Instauração de consulta pública (45 dias) sobre emenda ao RBAC 21 (certificação de produto e artigo aeronáuticos), com SGSO para organizações de projeto e fabricação e matriz de rigor; tema 11 da Agenda Regulatória 2025/26",
+   "tema": ["regulação normativa", "consulta pública", "agenda regulatória", "AIR", "seguranca_certificacao", "SGSO / segurança operacional", "extrapauta"],
+   "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Matriz de rigor dá flexibilidade conforme experiência e complexidade, define atribuições de gestor responsável, gestor do SGSO e gestor de produção; AIR aprovada na 44ª reunião administrativa eletrônica de 2024; pede participação da ASOP no acompanhamento (impactos no PSO-ANAC).",
+   "votos": [
+    {"diretor": "Tiago Pereira", "voto": "relator, aprova a consulta pública por 45 dias", "ts": "0:17:32", "justificativa": "proposta madura; consulta essencial pela complexidade; participação da ASOP", "confianca": "alta"},
+    {"diretor": "Mariana Altoé", "voto": "acompanha o relator", "ts": "0:19:34", "confianca": "media"},
+    {"diretor": "Adriano Miranda", "voto": "acompanha o relator", "ts": "0:19:36", "confianca": "media"},
+    {"diretor": "Roberto Honorato", "voto": "acompanha o relator", "ts": "0:19:40", "justificativa": "parabeniza os servidores; houve monitoramento do setor e grupo de estudos misto com empresas", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Diretor Adriano Miranda não consta da lista do config da agência (citado como diretor Adriano / Adriano Miranda); nome mantido como dito. A grafia (ex.: Thiago/Tiago) vem de legenda automática.",
+  "Relatora do item 1 aparece como Mariana Autoé na legenda; entendida como Mariana Altoé.",
+  "Números de processo não citados na fala.",
+  "ts de votos de quem só acompanha são aproximados (início da sessão ~0:01:29)."
+ ]
+}

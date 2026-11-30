@@ -1,0 +1,99 @@
+{
+  "meta": {"video_id": "RuXIZqXS0bo", "fonte": "legenda automática do YouTube; falantes inferidos (rótulos {..} pouco confiáveis); ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "955", "data": "2026-06-25", "formato": "presencial/videoconferência (transmissão ao vivo falhou; vídeo gravado e subido depois)",
+    "presidente_da_sessao": "Larissa Rêgo (Diretora-Presidente)",
+    "diretores_presentes": ["Larissa Rêgo", "Cristiane Battiston", "Ana Carolina Argolo"],
+    "ausentes": [],
+    "observacoes": ["Reunião Deliberativa Ordinária. Sem item extrapauta nem sustentação oral.", "5 processos deliberados, todos aprovados por unanimidade, mais a aprovação da ata da reunião de 09/06/2026.", "Última reunião deliberativa de Ana Carolina Argolo (diretora desde abril de 2022); despedida e homenagens no final.", "Nos comunicados, Cristiane Battiston registrou a alteração do regimento interno enquadrando a ANA como ICT (ciência, tecnologia e inovação) e a criação de cargos para a comissão de ética e o comitê de equidade de gênero."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:44",
+      "processo": "ata da reunião de 09/06/2026", "interessado": "Diretoria Colegiada",
+      "assunto": "Leitura (dispensada) e aprovação da ata da reunião anterior, de 09/06/2026",
+      "tema": ["institucional"],
+      "relator": "Larissa Rêgo (presidente da sessão)", "resultado": "aprovada",
+      "resumo_voto": "Dispensada a leitura por envio prévio por e-mail; votos colhidos em sequência.",
+      "votos": [
+        {"diretor": "Cristiane Battiston", "voto": "aprova a ata", "ts": "0:02:19", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "aprova a ata", "ts": "0:02:26", "confianca": "alta"},
+        {"diretor": "Larissa Rêgo", "voto": "aprova a ata (presidente)", "ts": "0:02:30", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:08:52",
+      "processo": "02501.000171/2023 (número lido: 0250171 de 2023; incerto)", "interessado": "Agência Nacional de Energia Elétrica (ANEEL); PCH Boa Vista, rio Pardo, Poços de Caldas (MG)",
+      "assunto": "Renovação da declaração de reserva de disponibilidade hídrica (DRDH) da PCH Boa Vista (16 MW)",
+      "tema": ["outorga", "DRDH", "hidrelétrica (PCH)", "rio Pardo / bacia do rio Grande"],
+      "relator": "Larissa Rêgo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Renovação sem alteração das características do aproveitamento; DRDH anterior de 11/12/2023 (3 anos de validade); pedido de 03/03/2026 pela plataforma Águas Brasil; área técnica recomendou deferimento, com atualização dos usos consuntivos a montante e adequações pela Resolução ANA 286/2026.",
+      "votos": [
+        {"diretor": "Larissa Rêgo", "voto": "relatora, favorável à renovação", "ts": "0:13:37", "justificativa": "sem mudança na concepção do aproveitamento; manifestação técnica favorável e minuta de DRDH anexa", "confianca": "alta"},
+        {"diretor": "Cristiane Battiston", "voto": "acompanha a relatora", "ts": "0:14:06", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha a relatora", "ts": "0:14:12", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:14:16",
+      "processo": "02501.000139/2023 (número lido: 0250100139/2023; incerto)", "interessado": "Agência Nacional de Energia Elétrica (ANEEL); PCH Marambaia, rio Pardo, Poços de Caldas e Bandeira do Sul (MG)",
+      "assunto": "Segunda renovação da DRDH da PCH Marambaia (potência superior a 5 MW; horizonte de autorização até 2061)",
+      "tema": ["outorga", "DRDH", "hidrelétrica (PCH)", "rio Pardo / bacia do rio Grande"],
+      "relator": "Ana Carolina Argolo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Pedido de 11/03/2026 mantém condições anteriores; COREG recomendou excluir a condicionante de vazões máximas (regras de remanso reestabelecidas pela Resolução ANA 282/2026), manter a prerrogativa de a ANA fixar vazão remanescente no trecho de vazão reduzida e atualizar os usos consuntivos a montante.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relatora, favorável à renovação", "ts": "0:19:43", "justificativa": "instrução conforme normativos da ANA, presunção de fé pública das manifestações técnicas", "confianca": "alta"},
+        {"diretor": "Cristiane Battiston", "voto": "acompanha a relatora", "ts": "0:20:42", "confianca": "alta"},
+        {"diretor": "Larissa Rêgo", "voto": "acompanha a relatora", "ts": "0:20:50", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:21:04",
+      "processo": "02501.000429/2025 (número lido: 025010429/2025; incerto)", "interessado": "Superintendência de Segurança de Barragens (SRB) / ANA",
+      "assunto": "Relatório de Segurança de Barragens (RSB) 2026",
+      "tema": ["segurança de barragens", "relatório / Política Nacional de Segurança de Barragens (Lei 12.334/2010)", "institucional"],
+      "relator": "Cristiane Battiston", "resultado": "aprovado por unanimidade, com recomendação de corrigir valor no texto",
+      "resumo_voto": "RSB 2026 com 29.761 barragens analisadas (dados até 31/12/2025, alta de 6%), 33 órgãos fiscalizadores, 19 acidentes e 23 incidentes em 2025; maior desafio é a falta de dados de enquadramento (48% do universo). Aprovada a publicação, com correção de um percentual (7% para 6%, páginas 97 e 104) antes da versão final; evento de lançamento e envio ao CNRH.",
+      "votos": [
+        {"diretor": "Cristiane Battiston", "voto": "relatora, favorável, com correção de texto", "ts": "0:31:41", "justificativa": "sustentabilidade da operação e manutenção das barragens de usos múltiplos é condição de segurança hídrica; relatório importante para a sociedade", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha a relatora", "ts": "0:35:18", "justificativa": "elogiou o relatório e a evolução anual; reforçou o desafio do número de órgãos fiscalizadores e de profissionais", "confianca": "alta"},
+        {"diretor": "Larissa Rêgo", "voto": "acompanha a relatora", "ts": "0:35:25", "justificativa": "elogiou o zelo da relatora com a pauta", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "5", "ts": "0:35:33",
+      "processo": "02501.013543/2025 (número lido: 025013543 de 25; incerto)", "interessado": "Fortaleza Ambiental Gerenciamento de Resíduos Ltda. (concessionária; SPE Águas de Pádua), Santo Antônio de Pádua (RJ), rio Pomba",
+      "assunto": "Recurso em segunda instância contra o auto de infração 5322/2025 (SFI), advertência por lançamento de efluentes de esgoto sem outorga",
+      "tema": ["fiscalização e sanções", "recurso administrativo", "outorga", "saneamento", "concessão de esgotamento sanitário"],
+      "relator": "Ana Carolina Argolo", "resultado": "aprovado por unanimidade: recurso conhecido em caráter excepcional e não provido; auto mantido; prazo de 30 dias para obter outorga",
+      "resumo_voto": "Recurso intempestivo conhecido excepcionalmente (doença do diretor executivo). A concessionária alegava que a operação do esgoto unitário seguia com o município; a SFI, após diligências (Prefeitura informou transferência definitiva do sistema à concessionária, termo com eficácia desde 10/09/2024) e a PFE concluíram que ela é responsável. Mantida a advertência e confirmada a obrigação de obter outorga em 30 dias.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relatora, conhece excepcionalmente e nega provimento", "ts": "0:52:45", "justificativa": "infração grave (uso sem outorga, Res. ANA 231); contraditório respeitado; termo de transferência já vigente na data da fiscalização; sem ilegalidade ou insuficiência probatória", "confianca": "alta"},
+        {"diretor": "Cristiane Battiston", "voto": "acompanha a relatora", "ts": "0:55:41", "confianca": "alta"},
+        {"diretor": "Larissa Rêgo", "voto": "acompanha a relatora", "ts": "0:55:45", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "6", "ts": "0:55:49",
+      "processo": "02501.000756/2024 (número lido: 0250100756/2024; incerto)", "interessado": "Agência Nacional de Energia Elétrica (ANEEL); PCH Santa Vitória (26,10 MW), rio Pelotas, Bom Jesus (RS)",
+      "assunto": "Pedido de DRDH para o aproveitamento hidrelétrico PCH Santa Vitória",
+      "tema": ["outorga", "DRDH", "hidrelétrica (PCH)", "rio Pelotas"],
+      "relator": "Cristiane Battiston", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Fio d'água, MLT 131,92 m³/s, Q95 18,8 m³/s (vazão mínima remanescente no enchimento), tempo de residência 0,54 dia; parecer técnico 22/2026 COREG/SRE recomenda emitir a DRDH com condicionantes (abastecimento, captações a jusante, assoreamento, transporte aquaviário, revisão pela ANA, operação articulada com o ONS). Demora do processo por atraso do empreendedor no estudo de disponibilidade hídrica (entregue em 20/03/2026). Dispensada oitiva da procuradoria (art. 102, Res. ANA 236/2024).",
+      "votos": [
+        {"diretor": "Cristiane Battiston", "voto": "relatora, favorável à emissão da DRDH", "ts": "1:06:07", "justificativa": "manifestações das áreas técnicas competentes", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha a relatora", "ts": "1:06:28", "confianca": "alta"},
+        {"diretor": "Larissa Rêgo", "voto": "acompanha a relatora", "ts": "1:06:35", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: números de processo, valores e nomes podem estar errados (ex.: 'Larissa Rigo', 'Cristiane Batison/Biston', 'Ana Carolina Argulo'); números de processo reconstruídos e marcados como incertos.",
+    "Rótulos de falante do .md são pouco confiáveis (ex.: {Christianne Dias} aparece em falas de Ana Carolina Argolo e da presidente); atribuição feita pelo contexto.",
+    "A presidente da sessão (Larissa Rêgo) vota por último; seus ts e o voto de Ana Carolina no item 2 são aproximados (confiança media/baixa).",
+    "No item 5 a legenda troca o nome da empresa (Fortaleza Ambiental / Águas de Pádua); mantida como dita.",
+    "Procurador federal (Felipe) e ouvidora (Renata) falam nos comunicados; não são diretores e não votam. Transmissão ao vivo falhou; vídeo gravado.",
+    "Ausência de menção a Leonardo Silva como presente: citado só na despedida como diretor em exercício; não consta na deliberação."
+  ]
+}

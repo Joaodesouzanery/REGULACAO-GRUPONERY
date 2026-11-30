@@ -1,0 +1,29 @@
+{
+  "meta": {"video_id": "pvYoq4oXEEI", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "13ª reunião deliberativa de 2025", "data": "2025-10-28", "formato": "presencial/transmitida",
+    "presidente_da_sessao": "não identificado (diretor-presidente, nome não dito na legenda)",
+    "diretores_presentes": ["Luiz Ricardo", "Antonio Moreira", "Rui Mesquita", "Tiago Pereira"],
+    "ausentes": [],
+    "observacoes": ["Sessão iniciada às 16h28 e encerrada às 17h07 de 28/10/2025; um único item deliberado.", "Quem preside e vota por último (diretor-presidente) não é nomeado na legenda; seu voto consta como não identificado.", "Homenagem ao Dia do Servidor Público na abertura.", "Presentes também a secretária Ana Mota e o procurador Diogo Morais."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:03:25",
+      "processo": "", "interessado": "Operadores comerciais de balão tripulado; prefeituras; SPO, SPL e SAR",
+      "assunto": "Proposta de resolução com disposição transitória para exploração de serviços aéreos com balão tripulado e emenda ao RBAC 103 (fase 1 do tema 17 da agenda regulatória 2025/2026)",
+      "tema": ["regulação normativa", "agenda regulatória", "balonismo / aviação geral", "segurança operacional", "RBAC 103", "RBAC 91", "RBAC 136", "fiscalização"],
+      "relator": "Luiz Ricardo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Norma transitória com requisitos mínimos, vigência em 1/12/2025. Permite balões não certificados (até 15 ocupantes e 10.000 m3, avaliação por engenheiro do CREA), seguro RETA, equipamentos mínimos, pilotos sem licença com autorização especial (60 dias de prazo), cadastro do operador, análise de risco em vez de SGSO, aviso ao público sobre riscos, centros meteorológicos onde houver 15 balões ou mais, cooperação com prefeituras. Propõe canal institucional por e-mail, audiência pública 60 dias após a vigência e plano de comunicação; etapa 2 em consulta pública no início de 2026.",
+      "votos": [
+        {"diretor": "Luiz Ricardo", "voto": "relator, aprova", "ts": "0:33:17", "justificativa": "equilibra exposição limitada ao risco e viabilidade econômica; ajustes após pesquisa com 43 operadores (13 respostas) e reuniões com 11 prefeituras; transição gradual em três etapas", "confianca": "alta"},
+        {"diretor": "Antonio Moreira", "voto": "acompanha o relator integralmente", "ts": "0:33:26", "justificativa": "parabeniza equipe técnica e relator pela norma transitória", "confianca": "alta"},
+        {"diretor": "Rui Mesquita", "voto": "acompanha o relator", "ts": "0:36:00", "justificativa": "marco de regularização com segurança jurídica; reforça fiscalização rigorosa de quem descumprir e divulgação a operadores e prefeituras", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha integralmente o relator", "ts": "0:37:48", "justificativa": "valoriza a escuta dos interessados; ressalta apoio das administrações locais na fiscalização e a abertura de contribuição pública", "confianca": "media"},
+        {"diretor": "não identificado", "voto": "acompanha integralmente o relator e declara aprovada a proposta", "ts": "0:38:04", "justificativa": "elogia a escuta do setor mesmo sem consulta pública formal; apoia audiência pública, canal por e-mail e plano de comunicação via ASCOM; reforça que regra efetiva é regra fiscalizável; agradece à deputada Luisa Canziani, relatora do projeto de balonismo na Câmara", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": ["Legenda automática: nomes e números podem estar errados (ex.: Mathias/Matias = Antonio Moreira; número do processo e da proposta de ato não legíveis).", "O diretor-presidente que preside e vota por último não é nomeado na legenda; registrado como não identificado.", "Minutos dos votos aproximados (busca por trecho na transcrição)."]
+}

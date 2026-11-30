@@ -1,0 +1,61 @@
+{
+  "meta": {"video_id": "QqOv-F1QYf8", "fonte": "legenda automática do YouTube; falantes inferidos (rótulos do .md pouco confiáveis); ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "957", "data": "2026-08-11", "formato": "híbrido/videoconferência (presidente interina participando de São Paulo)",
+    "presidente_da_sessao": "Cristiane Battiston (diretora-presidente interina)",
+    "diretores_presentes": ["Cristiane Battiston", "Larissa Rêgo", "Ana Fioreze", "Leonardo Silva"],
+    "ausentes": [],
+    "observacoes": ["Reunião deliberativa ordinária iniciada às 16h e encerrada às 16h43 de 11/08/2026.", "Leonardo Silva só foi registrado presente a partir de 0:36:14 (item DLB3); não consta voto dele em DLB1 e DLB2.", "Sem pedidos de sustentação oral. Processo extrapauta (DLB3) incluído por urgência, art. 7º, par. 5º da Lei 13.848, sem objeções.", "Ouvidora Renata elogiou o voto e a iniciativa de pautar o DLB3 após o encerramento."]
+  },
+  "itens": [
+    {
+      "id": "DLB1", "ts": "0:05:24",
+      "processo": "02501001370/2022", "interessado": "Superintendência de Regulação de Saneamento Básico (SRE); entidades reguladoras infranacionais",
+      "assunto": "Ato normativo que suspende, exclusivamente em 2026, a exigência de comprovação do requisito do inciso IV do art. 31 da Norma de Referência nº 8/2024 (metas progressivas de universalização de água e esgoto, indicadores de acesso), com dispensa de AIR e de consulta pública",
+      "tema": ["saneamento", "norma de referência", "regulação normativa", "dispensa de AIR e consulta pública", "SASB (sistema de acompanhamento da regulação do saneamento básico)", "metas de universalização"],
+      "relator": "Larissa Rêgo", "resultado": "aprovado por unanimidade (Resolução com 3 artigos)",
+      "resumo_voto": "Medida urgente e excepcional por limitações técnicas e operacionais do SASB, que impedem verificar o requisito; dispensa de AIR (art. 4º, VII, Decreto 10.411/2020) e de consulta pública (urgência, art. 70 da Res. ANA 186/2025); demais disposições da NR 8 seguem exigíveis; ANA buscará aperfeiçoar o SASB ou solução alternativa.",
+      "votos": [
+        {"diretor": "Larissa Rêgo", "voto": "relator, aprova (favorável à dispensa de AIR e consulta pública e à resolução)", "ts": "0:11:40", "justificativa": "suspensão estritamente excepcional e temporária, decorrente de limitações técnicas do SASB, sem revisão do mérito do requisito; ANA envidará esforços para viabilizar plena exigibilidade nos ciclos seguintes", "confianca": "alta"},
+        {"diretor": "Ana Fioreze", "voto": "acompanha a relatora", "ts": "0:13:26", "justificativa": "sem comentários prévios", "confianca": "media"},
+        {"diretor": "Cristiane Battiston", "voto": "acompanha a relatora; declara aprovado", "ts": "0:14:02", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "DLB2", "ts": "0:14:13",
+      "processo": "02501000149/2026", "interessado": "Instituto de Desenvolvimento do Piauí (IDEPI); Águas do Piauí SPE S.A.",
+      "assunto": "Pedido de emissão de Certificado de Avaliação da Sustentabilidade da Obra Hídrica (CERTOH) para o Sistema Adutor da Região da Serra da Capivara (PI)",
+      "tema": ["CERTOH / sustentabilidade de obra hídrica", "infraestrutura hídrica", "abastecimento de água", "adutora", "Piauí (São Raimundo Nonato, Coronel José Dias, Bom Fim do Piauí, Várzea Branca)", "outorga preventiva"],
+      "relator": "Larissa Rêgo", "resultado": "aprovado por unanimidade (emissão do certificado)",
+      "resumo_voto": "Documentação atende à Res. ANA 194/2022 (citada na legenda como 194/2002/94/2002) e ao decreto aplicável; sustentabilidade operacional (arranjo tripartite IDEPI, MIDR/titulares e Águas do Piauí, que assume custos de O&M após incorporação aos bens reversíveis) e hídrica (estudos hidrológicos, medição e monitoramento) caracterizadas; PFA sem óbice jurídico.",
+      "votos": [
+        {"diretor": "Larissa Rêgo", "voto": "relator, aprova (deferimento da emissão do certificado)", "ts": "0:23:27", "justificativa": "manifestações técnicas competentes e relevância de reforçar o abastecimento de água da região", "confianca": "alta"},
+        {"diretor": "Ana Fioreze", "voto": "acompanha a relatora", "ts": "0:24:19", "justificativa": "comentou a satisfação com empreendimento aguardado há anos para dar segurança hídrica à região turística", "confianca": "alta"},
+        {"diretor": "Cristiane Battiston", "voto": "acompanha a relatora; declara aprovado por unanimidade", "ts": "0:24:21", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "DLB3", "ts": "0:24:40",
+      "processo": "02501004517/2026", "interessado": "Norte Energia S.A. (UHE Belo Monte); Ibama; ONS; MME",
+      "assunto": "Extrapauta (urgência): flexibilização temporária e excepcional da defluência mínima do reservatório intermediário da UHE Belo Monte (outorga 1522/2024, art. 5º, I), de 300 para 100 m3/s entre 30/08 e 30/11/2026, com testes entre 9 e 29/08",
+      "tema": ["outorga", "usina hidrelétrica Belo Monte / Rio Xingu (PA)", "El Niño / estiagem", "transposição de peixes", "navegabilidade", "flexibilização de condicionante operativa", "extrapauta"],
+      "relator": "Ana Fioreze (diretora interina)", "resultado": "aprovado por unanimidade (resolução específica da diretoria colegiada)",
+      "resumo_voto": "Medida preventiva com anuência do Ibama (condicionantes de monitoramento e gatilhos de retorno); não altera as vazões do trecho de vazão reduzida da Volta Grande do Xingu; preserva nível do reservatório, transposição de peixes, geração e navegação; recomendação à SRE de incorporar, em outorgas de reservatórios, dispositivos para tratar flexibilizações excepcionais.",
+      "votos": [
+        {"diretor": "Ana Fioreze", "voto": "relatora, aprova a flexibilização", "ts": "0:37:48", "justificativa": "cenário hidrológico desfavorável e El Niño; caráter preventivo (diferente de 2024); parecer favorável do Ibama; Volta Grande do Xingu não afetada", "confianca": "alta"},
+        {"diretor": "Larissa Rêgo", "voto": "acompanha a relatora (inferido; resposta não captada na legenda)", "ts": "0:42:42", "justificativa": "antes, elogiou o trabalho da relatora e destacou que o colegiado, responsável pela outorga, deve decidir flexibilizações excepcionais", "confianca": "baixa"},
+        {"diretor": "Leonardo Silva", "voto": "acompanha a relatora", "ts": "0:42:47", "confianca": "media"},
+        {"diretor": "Cristiane Battiston", "voto": "acompanha integralmente a relatora; declara aprovado", "ts": "0:42:50", "justificativa": "agradeceu o esclarecimento de que a redução não atinge a Volta Grande do Xingu, após divulgação equivocada pela imprensa", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: rótulos de falante do .md são inconsistentes (ex.: falas da relatora marcadas como Christianne Dias, que não é diretora desta reunião); atribuição feita pelo contexto.",
+    "Nomes grafados pela legenda de forma errada (Fiorese, Batiston, Larissa Oliveira Rico/Rigo, certor/certoh); normalizados para a lista canônica.",
+    "DLB1: o voto de Ana Fioreze e a declaração de Cristiane Battiston aparecem fundidos na legenda; confiança média para Fioreze.",
+    "DLB3: a resposta de Larissa Rêgo não consta na transcrição; voto inferido do resultado unânime declarado.",
+    "Numeração da Res. ANA 194/2022 e valores de investimento (cerca de 56 e 156 milhões) estão confusos na legenda e não foram registrados como fato.",
+    "Leonardo Silva ausente da transcrição até 0:36; sem voto em DLB1 e DLB2."
+  ]
+}

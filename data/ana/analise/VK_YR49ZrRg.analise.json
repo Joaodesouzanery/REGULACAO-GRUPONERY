@@ -1,0 +1,88 @@
+{
+  "meta": {"video_id": "VK_YR49ZrRg", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "951", "data": "2026-03-17", "formato": "presencial/híbrida (não explicitado)",
+    "presidente_da_sessao": "Ana Carolina Argolo (diretora-presidente interina)",
+    "diretores_presentes": ["Ana Carolina Argolo", "Larissa Rêgo", "Cristiane Battiston"],
+    "ausentes": ["Leonardo Silva (diretor-presidente titular, citado como Leonardo Gois na legenda; não chegou à reunião)"],
+    "observacoes": ["Reunião deliberativa ordinária 951, 17/03/2026; ata da 950 aprovada; sem comunicados nem sustentações orais.", "Incluído extrapauta o processo 02502004318/2025 (outorga preventiva Cajepa), aprovado pelas diretoras como DLB5.", "Pauta reordenada: DLB2 (relatoria de Leonardo) foi para o fim e retirado de pauta pela segunda vez, por ausência do relator."]
+  },
+  "itens": [
+    {
+      "id": "DLB1", "ts": "0:16:31",
+      "processo": "02501888/2026 (número parcialmente incerto na legenda)", "interessado": "Companhia de Águas e Esgotos do Rio Grande do Norte (Caern)",
+      "assunto": "Referendo da decisão ad referendum da diretora-presidente interina que emitiu o Certificado de Avaliação da Sustentabilidade da Obra Hídrica (Certoh) para o Sistema Adutor Agreste Potiguar (RN)",
+      "tema": ["Certoh / sustentabilidade de obra hídrica", "infraestrutura hídrica", "referendo ad referendum"],
+      "relator": "Larissa Rêgo", "resultado": "aprovado (referendado) por unanimidade",
+      "resumo_voto": "Área técnica recomendou deferimento do Certoh (Res. ANA 194/2002 [sic na legenda] e Decreto 12.478/2025); obra financiada com recursos da União, executada pela Codevasf, beneficiando cerca de 38 municípios do litoral leste e agreste potiguar; operação posterior pela Caern.",
+      "votos": [
+        {"diretor": "Larissa Rêgo", "voto": "relator, recomenda referendar", "ts": "0:23:49", "justificativa": "relevância da obra para ampliar a oferta de água ao agreste potiguar e necessidade de iniciar as obras, com base nas manifestações técnicas", "confianca": "alta"},
+        {"diretor": "Cristiane Battiston", "voto": "de acordo, referenda", "ts": "0:24:50", "justificativa": "comentou a importância da obra para região com déficit hídrico e o esforço da ANA nas outorgas dos usuários; obra no PAC", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "de acordo, referenda", "ts": "0:24:56", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "DLB3", "ts": "0:25:18",
+      "processo": "02501716/2024", "interessado": "Agência Nacional de Energia Elétrica (Aneel) / PCH Santa Rita",
+      "assunto": "Declaração de Reserva de Disponibilidade Hídrica (DRDH) para a PCH Santa Rita (8 MW), rio Sapucaí, município de Guará (SP)",
+      "tema": ["DRDH", "hidrelétrica / PCH", "outorga", "rio Sapucaí"],
+      "relator": "Cristiane Battiston", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Parecer técnico 87/2025 e despacho 90 da Coreg/SRE recomendam a emissão da DRDH; usina a fio d'água, vazão remanescente no enchimento Q95 (21,44 m³/s), monitoramento de sedimentos e condicionantes de remanso; sem controvérsia jurídica (art. 102 da Res. ANA 236/2024), sem oitiva da procuradoria. Diligência corrigiu valor de Q90 de enchimento.",
+      "votos": [
+        {"diretor": "Cristiane Battiston", "voto": "relatora, aprova a DRDH", "ts": "0:43:42", "justificativa": "manifestações das áreas técnicas competentes", "confianca": "alta"},
+        {"diretor": "Larissa Rêgo", "voto": "de acordo, acompanha a relatora", "ts": "0:44:03", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "de acordo, acompanha a relatora", "ts": "0:44:03", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "DLB4", "ts": "0:44:15",
+      "processo": "02502002374/2025", "interessado": "Sucos Cítricos Cutrale Ltda. (nome com grafia incerta)",
+      "assunto": "Outorga de direito de uso de recursos hídricos de domínio da União para captação na UH Jupiá, município de Castilho (SP), para irrigação de citros (2.400 ha; 11.300 m³/h)",
+      "tema": ["outorga", "irrigação", "rio Paraná / Jupiá"],
+      "relator": "Cristiane Battiston", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Competência da Diretoria por captação acima de 9.000 m³/h; comprometimento coletivo de 0,87% (SSDO), há disponibilidade; vigência de 20 anos; condicionantes de automonitoramento dispensadas por já constarem na Res. ANA 188/2024; sem controvérsia jurídica.",
+      "votos": [
+        {"diretor": "Cristiane Battiston", "voto": "relatora, aprova a outorga", "ts": "0:48:13", "justificativa": "manifestações das áreas técnicas", "confianca": "alta"},
+        {"diretor": "Larissa Rêgo", "voto": "de acordo, acompanha a relatora", "ts": "0:48:33", "justificativa": "disponibilidade hídrica na região; comentou a relevância do Brasil na produção de laranja", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "de acordo, acompanha a relatora", "ts": "0:48:42", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "DLB5 (extrapauta)", "ts": "0:48:42",
+      "processo": "02502004318/2025", "interessado": "Companhia de Água e Esgotos da Paraíba (Cagepa; grafia Cajepa na legenda)",
+      "assunto": "Outorga preventiva de uso de recursos hídricos para captação no açude Epitácio Pessoa (Boqueirão), Boqueirão (PB), para abastecimento público do sistema integrado de Campina Grande (2.880 m³/h, 3 anos)",
+      "tema": ["outorga preventiva", "abastecimento público", "PISF / integração do São Francisco", "Paraíba"],
+      "relator": "Cristiane Battiston", "resultado": "aprovado por unanimidade (incluído extrapauta)",
+      "resumo_voto": "Sem disponibilidade hídrica própria (comprometimento de 128%); uso condicionado ao aporte do PISF previsto no plano de gestão anual (Res. ANA 168/2023); AESA de acordo; perdas de 49,7% a reavaliar na conversão em outorga de direito; sem oitiva da procuradoria.",
+      "votos": [
+        {"diretor": "Cristiane Battiston", "voto": "relatora, aprova a outorga preventiva", "ts": "0:57:30", "justificativa": "primeiro ato de outorga viabilizado pela disponibilidade adicional do PISF; urgência do abastecimento humano", "confianca": "alta"},
+        {"diretor": "Larissa Rêgo", "voto": "de acordo, acompanha a relatora", "ts": "0:59:07", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha a relatora", "ts": "0:59:12", "justificativa": "destacou a importância da matéria e a celeridade da ANA; presidiu a inclusão extrapauta", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "DLB2", "ts": "0:59:12",
+      "processo": "(não informado na transcrição)", "interessado": "(não informado)",
+      "assunto": "Item de relatoria do diretor-presidente Leonardo (Silva), retirado de pauta pela ausência do relator; segunda retirada",
+      "tema": ["retirada de pauta"],
+      "relator": "Leonardo Silva", "resultado": "retirado de pauta (aprovado pelas diretoras presentes)",
+      "resumo_voto": "Secretário-geral ofereceu suspender a sessão ou retirar o item; Ana Carolina Argolo sugeriu retirada; Larissa Rêgo pediu esclarecimento regimental por ser a segunda retirada; secretário disse que é permitido se aprovado pela Diretoria; ambas acompanharam.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "propõe a retirada de pauta", "ts": "0:59:34", "justificativa": "relator ausente", "confianca": "alta"},
+        {"diretor": "Larissa Rêgo", "voto": "acompanha a retirada de pauta", "ts": "1:00:09", "justificativa": "pediu esclarecimento sobre o regimento por ser a segunda retirada", "confianca": "media"},
+        {"diretor": "Cristiane Battiston", "voto": "acompanha a retirada de pauta", "ts": "1:00:09", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "DLB2", "relator": "Leonardo Silva", "motivo": "ausência do relator; segunda retirada de pauta", "ts": "0:59:12"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática: nomes (Cajepa/Cagepa, Cutrale, Caern), números de processo e valores podem estar errados; processo do DLB1 lido como 0250188 de 2026 (incompleto).",
+    "Marcador de falante {Christianne Dias} em 0:25:18 é erro de inferência: quem fala é o secretário-geral (Mateus); Christianne Dias não participou.",
+    "O diretor ausente aparece como «Leonardo Gois/Góes» na legenda; mapeado para Leonardo Silva pelo alias do config.",
+    "Quem preside é Ana Carolina Argolo (diretora-presidente interina); os ts dos votos dela e de Cristiane em itens de simples concordância são aproximados.",
+    "Tempos da legenda iniciam em 0:14:13; DLB5 e DLB1 têm relato longo sem voto separado marcado, ts do voto estimado.",
+    "Nenhum item sigiloso; sem sustentações orais; o conteúdo do DLB2 não foi descrito."
+  ]
+}

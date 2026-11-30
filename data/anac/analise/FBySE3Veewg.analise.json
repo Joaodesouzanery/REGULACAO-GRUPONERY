@@ -1,0 +1,44 @@
+{
+  "meta": {"video_id": "FBySE3Veewg", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "12ª reunião deliberativa de 2025", "data": "2025-09-17", "formato": "presencial",
+    "presidente_da_sessao": "Tiago Faierstein (Diretor-Presidente)",
+    "diretores_presentes": ["Tiago Faierstein", "Rui Mesquita", "Antonio Moreira", "Tiago Pereira", "Luiz Ricardo"],
+    "ausentes": [],
+    "observacoes": ["Sessão aberta às 9h05 e encerrada às 9h34 de 17/09/2025.", "Primeira reunião presencial com os novos diretores Tiago Faierstein, Antonio (Matias) Moreira e Rui Mesquita; posse às 10h com o ministro de Portos e Aeroportos. Agradecimento aos diretores substitutos Adriano Miranda, Mariana Altoé e Roberto Honorato.", "2 itens deliberados, ambos por unanimidade."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:25:11",
+      "processo": "", "interessado": "Concessionária Aeroporto Rio de Janeiro S.A. (Galeão)",
+      "assunto": "Consulta pública sobre minuta de edital de venda assistida (alienação da totalidade das ações da concessionária) e minuta do termo aditivo de repactuação do contrato de concessão do aeroporto do Galeão (SBGL)",
+      "tema": ["aeroportos / concessões", "repactuação de contrato", "solução consensual TCU", "venda assistida / leilão de ações", "consulta pública", "Galeão"],
+      "relator": "Tiago Faierstein", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova consulta pública por 45 dias (prazo da área técnica, em vez dos 60 sugeridos pela Procuradoria, para não prejudicar o cronograma do leilão e eventual exigência do TCU de 100 dias entre edital e leilão), com audiência pública virtual em meados de outubro; pede à SRA análise das contribuições da Procuradoria (itens 19 e 20 do parecer).",
+      "votos": [
+        {"diretor": "Tiago Faierstein", "voto": "relator, aprova", "ts": "0:30:00", "justificativa": "decorre da solução consensual do TCU; consulta dá transparência e publicidade; 45 dias preservam o cronograma", "confianca": "alta"},
+        {"diretor": "Antonio Moreira", "voto": "acompanha o relator", "ts": "0:36:00", "justificativa": "perguntou se o prazo poderia ser ampliado a 60 dias; o relator explicou o cronograma retroativo e a possível exigência de 100 dias do TCU", "confianca": "alta"},
+        {"diretor": "Rui Mesquita", "voto": "acompanha o relator", "ts": "0:37:12", "justificativa": "tinha a mesma inquietude sobre o prazo; esclarecida", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:37:22", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:37:27", "justificativa": "parabeniza SRA, Procuradoria e relator pelo esforço para cumprir prazos e garantir participação social e competição", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:38:11",
+      "processo": "", "interessado": "SIA (Superintendência de Infraestrutura Aeroportuária)",
+      "assunto": "Proposta de emenda ao RBAC 153 (aeródromos: operação, manutenção e resposta à emergência), após Consulta Pública 5/2025, sobre recovery kit, remoção de aeronaves inoperantes e desinterdição de pistas",
+      "tema": ["regulação normativa", "RBAC 153", "aeródromos / segurança operacional", "remoção de aeronave inoperante", "consulta pública", "AIR"],
+      "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova a emenda: operador de aeródromo (classes 3 e 4) define prazo de remoção, acordos operacionais com operadores aéreos (RBAC 121/129, exigíveis em 12 meses), não responsabilização do operador, treinamento e simulados. Recomenda que a SPO avalie contribuições que afetam operadores aéreos; após sugestão de Luiz Ricardo, SPO apresentará prazo/proposta à diretoria em cerca de um mês; SIA monitora ocorrências e acordos.",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "relator, aprova", "ts": "0:40:00", "justificativa": "formaliza resultados do projeto de retomada operacional sem prejuízo de a SPO avaliar normatizar também para empresas aéreas; acatou prazo de um mês para a SPO", "confianca": "media"},
+        {"diretor": "Antonio Moreira", "voto": "acompanha o relator na integralidade", "ts": "0:48:58", "confianca": "alta"},
+        {"diretor": "Rui Mesquita", "voto": "acompanha o relator", "ts": "0:49:07", "justificativa": "ressalvou a necessidade de coordenação entre os entes e de que o acordo operacional trate de destanqueio, descarregamento de carga (Receita Federal em voo internacional), presença de técnico/engenheiro e seguir o manual da aeronave; relator concordou que constará dos acordos", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator, com recomendação", "ts": "0:52:14", "justificativa": "elogia clarificação do art. 88Q do CBA; propõe prazo para a SPO internalizar as regras e evitar vácuo normativo; aceito pelo relator", "confianca": "alta"},
+        {"diretor": "Tiago Faierstein", "voto": "acompanha o relator", "ts": "0:53:50", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": ["Legenda automática: nomes trocados (Thiago Feststein/Fenstein = Tiago Faierstein; Matias Nogueira/Matias Moreira = Antonio Moreira; Luís Ricardo = Luiz Ricardo).", "Números de processo não ditos; campo vazio.", "Minutos de votos de quem só acompanha e de voto do relator no item 2 são aproximados."]
+}

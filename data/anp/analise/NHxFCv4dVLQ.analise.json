@@ -1,0 +1,217 @@
+{
+  "meta": {"video_id": "NHxFCv4dVLQ", "fonte": "legenda automática do YouTube; falantes inferidos (rótulos {..} muitas vezes errados); ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1195",
+    "data": "2026-11-27",
+    "formato": "videoconferência (Teams); Julio Nishida participou do Oiapoque (AP) e Symone Araújo com falhas de internet",
+    "presidente_da_sessao": "Pietro Mendes (Diretor-Geral substituto)",
+    "diretores_presentes": ["Pietro Mendes", "Symone Araújo", "Julio Nishida", "Amanda Gondim"],
+    "ausentes": ["Artur Neto"],
+    "observacoes": [
+      "A legenda do YouTube traz a data 2026-11-28 no título; a abertura e o encerramento falam em 27 de novembro de 2026.",
+      "13 itens da sessão regulatória (12 da pauta mais 1 extrapauta, item 13); o item 5 foi deliberado depois do item 7 a pedido de Julio Nishida, que ajustava o voto.",
+      "Pietro Mendes presidiu como diretor-geral substituto (Artur Neto, Diretor-Geral, ausente, citado como acompanhando a distância). Diretora Amanda Gondim e Julio Nishida são diretores substitutos.",
+      "Reunião interrompida por volta de 1:33 por problema de internet da diretora Symone Araújo; retomada sem perda de itens.",
+      "Item 8 (PD do campo de Mexilhão): pedido de vista, sem deliberação.",
+      "Item 7: relator Pietro Mendes aceitou o voto alternativo de Symone Araújo (enviar a minuta à SGE e à Procuradoria antes da consulta pública); Julio Nishida e Amanda Gondim aderiram ao voto ajustado.",
+      "Item 13 (extrapauta): proposta da área técnica de prorrogar prazo legal (art. 50-C da Res. ANP 11/2016) NÃO acolhida por inviabilidade jurídica, conforme parecer da Procuradoria.",
+      "Item 12: voto do relator já proferido em reunião anterior; Symone Araújo havia pedido vista e votou nesta sessão.",
+      "Todos os itens deliberados pelos 4 diretores presentes; resultados 4 a 0 (a pedido de vista no item 8 não há resultado).",
+      "Encerrada a sessão regulatória, restou ainda sessão reservada (não transmitida)."
+    ]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:05",
+      "processo": "48610212650/2025", "interessado": "Superintendência de Defesa da Concorrência (SDC); agentes regulados (revendas, SIMP, mercado de gás natural)",
+      "assunto": "Aprovação do relatório de AIR da ação regulatória 4.15 da Agenda Regulatória ANP 2025/2026 e realização de consulta (45 dias) e audiência públicas sobre minuta de resolução que obriga agentes regulados a autorizar o acesso da ANP aos documentos fiscais eletrônicos (DF-e) junto aos órgãos fazendários, no âmbito do projeto PISTA (Plataforma Integrada de Supervisão e Transparência do Abastecimento de Combustíveis)",
+      "tema": ["regulação normativa (resolução, consulta pública, AIR)", "abastecimento / downstream", "fiscalização e inteligência fiscal", "documentos fiscais eletrônicos / SEFAZ / Confaz", "PLP 109/2025"],
+      "relator": "Symone Araújo", "resultado": "aprovado por unanimidade (4 a 0)",
+      "resumo_voto": "AIR aprovada e consulta pública de 45 dias seguida de audiência autorizadas. Projeto PISTA amplia o escopo da revenda para toda a cadeia de abastecimento, com acordo de cooperação técnica com as SEFAZ (Confaz), publicado no DOU em 16/10/2026; consulta até janeiro/2027 e conclusão prevista em março/2027. O PLP 109/2025, aprovado no Congresso, não torna o PISTA dispensável: antecipa etapas.",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "relatora, aprova AIR e consulta/audiência públicas", "ts": "0:01:49", "justificativa": "o projeto moderniza a atuação regulatória e fiscalizatória; acesso a dados fiscais fortalece monitoramento, inteligência fiscalizatória e combate a irregularidades; PISTA complementa o PLP 109/2025 e antecipa sua implementação", "confianca": "alta"},
+        {"diretor": "Amanda Gondim", "voto": "acompanha a relatora", "ts": "0:30:30", "justificativa": "proposta adequada e instruída; consulta e audiência permitem aprimorar a proposta antes da aprovação definitiva", "confianca": "alta"},
+        {"diretor": "Julio Nishida", "voto": "acompanha integralmente a relatora", "ts": "0:33:28", "justificativa": "PISTA e PLP 109 se complementam; substituem o modelo de dados autodeclarados com atraso de até 45 dias por monitoramento contínuo nas fontes de dados", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "aprova (presidente da sessão; proclama 4 a 0)", "ts": "0:37:38", "justificativa": "", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:37:38",
+      "processo": "48610 22365/2022 (número incompleto na legenda)", "interessado": "Superintendência de Infraestrutura e Movimentação (SIM); operadores de terminais, dutos, gasodutos e terminais de GNL",
+      "assunto": "Revisão da Resolução ANP 52/2015 (instalações de movimentação de produtos regulados): aprovação do AIR nº 1/2026 da SIM e consulta pública (45 dias) e audiência sobre a minuta; retorno de retirada de pauta da RD 1194 (ação regulatória 2.3)",
+      "tema": ["regulação normativa (resolução, consulta pública, AIR)", "infraestrutura de movimentação / terminais / oleodutos / gasodutos / GNL", "simplificação de procedimentos autorizativos", "autorização de construção e operação", "gás natural / hidrogênio / biometano"],
+      "relator": "Pietro Mendes", "resultado": "aprovado por unanimidade (4 a 0)",
+      "resumo_voto": "Aprova AIR e consulta de 45 dias; alternativa 4 (revisão ampla, retirada da autorização de construção, mantida só para gasodutos por exigência legal; comunicação no lugar de autorização prévia). Determina que SIM e SDL avaliem, após a participação social, o desmembramento da norma em instrumentos para gás natural e para combustíveis líquidos. Prazo médio de tramitação hoje ~220 dias (90 de análise da ANP); 660 autorizações entre 2015 e 2025.",
+      "votos": [
+        {"diretor": "Pietro Mendes", "voto": "relator, aprova AIR e consulta/audiência públicas", "ts": "0:37:38", "justificativa": "norma de 10 anos precisa se adequar à Nova Lei do Gás e aos marcos do hidrogênio e do Combustível do Futuro; processo autorizativo pode ser simplificado sem perder segurança operacional", "confianca": "alta"},
+        {"diretor": "Amanda Gondim", "voto": "acompanha integralmente o relator", "ts": "0:49:05", "justificativa": "modernização necessária; simplificação reduz etapas burocráticas e dá celeridade, preservando segurança operacional e proteção ambiental", "confianca": "alta"},
+        {"diretor": "Julio Nishida", "voto": "acompanha integralmente o relator", "ts": "0:52:12", "justificativa": "destaca a dispensa da autorização de construção (como já ocorre em distribuição e produção de combustíveis), a incorporação de hidrogênio, biometano e novos vetores, e a homogeneização com a SDL", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha integralmente o relator", "ts": "0:55:44", "justificativa": "agradece a escuta ativa da diretoria 4; destaca aprimoramentos incorporados a pedido da sua diretoria (oferta de qualquer gasoduto, tratamento de infraestruturas do Plano Nacional Integrado, comissionamento, transferência de titularidade, redação)", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:58:45",
+      "processo": "48610234957/2025", "interessado": "Superintendência de Promoção de Licitações (SPL); seguradoras (CNseg, FenSeg); Susep",
+      "assunto": "Atualização dos modelos de seguro garantia dos editais da oferta permanente de concessão e de partilha de produção, em razão da Lei 15.040/2024: consulta (45 dias) e audiência públicas",
+      "tema": ["licitações / oferta permanente de concessão e de partilha", "seguro garantia (PEM, programa de trabalho inicial)", "regulação normativa (consulta pública)", "Lei 15.040/2024 / Susep", "TCU"],
+      "relator": "Pietro Mendes", "resultado": "aprovado por unanimidade (4 a 0)",
+      "resumo_voto": "Aprova revisão das minutas de seguro garantia (oferta, PEM e programa de trabalho inicial, modelo para contratos de rodadas anteriores, modelo para adesão ao cumprimento do PEM fora da área original), consulta de 45 dias e audiência; determina que a auditoria dê ciência ao TCU. Alterações pontuais e essenciais para corrigir incompatibilidades com a nova lei, enquanto a Susep não conclui a revisão da Circular 662/2022.",
+      "votos": [
+        {"diretor": "Pietro Mendes", "voto": "relator, aprova", "ts": "0:58:45", "justificativa": "adequação pontual dos modelos à Lei 15.040/2024 evita incompatibilidade legal e preserva o uso nas licitações; Procuradoria favorável", "confianca": "alta"},
+        {"diretor": "Amanda Gondim", "voto": "acompanha integralmente o relator", "ts": "1:04:43", "justificativa": "aderência às práticas do mercado segurador e às orientações da Susep; consulta permite contribuições de seguradoras e investidores", "confianca": "alta"},
+        {"diretor": "Julio Nishida", "voto": "acompanha integralmente o relator", "ts": "1:07:35", "justificativa": "", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha integralmente o relator", "ts": "1:07:56", "justificativa": "", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "4", "ts": "1:08:06",
+      "processo": "48610206328/2026", "interessado": "Superintendência de Conteúdo Local (SCL); Petrobras (Revit 1 Tupi); ABIMAQ; Firjan",
+      "assunto": "Proposta de resolução sobre requisitos e procedimentos para apuração de excedente de conteúdo local em unidades estacionárias de produção (UEP) e sua transferência entre contratos de E&P (Lei 15.075/2024), com dispensa de AIR por urgência e consulta pública de 15 dias seguida de audiência",
+      "tema": ["conteúdo local", "unidades estacionárias de produção (UEP)", "regulação normativa (dispensa de AIR por urgência, consulta pública)", "Petrobras / Revit Tupi", "fiscalização e multas de conteúdo local", "Lei 15.075/2024"],
+      "relator": "Pietro Mendes", "resultado": "aprovado por unanimidade (4 a 0)",
+      "resumo_voto": "Aprova dispensa de AIR (art. 4º, II, Decreto 10.411/2020), consulta pública de 15 dias e audiência; e determina que a SCL oficie as operadoras para informarem as UEPs que pretendem contratar nos próximos 5 anos, os percentuais de conteúdo local previstos nos editais e o planejamento ano a ano. Potencial de descumprimento estimado em R$ 3,2 bi (parcial), R$ 1,5 bi nos três ativos citados pela Petrobras. Critica projetos que partem com zero de conteúdo local e pede reavaliação da fiscalização e multas.",
+      "votos": [
+        {"diretor": "Pietro Mendes", "voto": "relator, aprova dispensa de AIR, consulta/audiência e ofício às operadoras", "ts": "1:08:06", "justificativa": "urgência pela contratação da nova UEP de Revit Tupi em janeiro/2027; conteúdo local deve ser acompanhado desde o planejamento; multa não pode estimular o descumprimento; mecanismo de transferência dá incentivo a superar percentuais", "confianca": "alta"},
+        {"diretor": "Amanda Gondim", "voto": "acompanha o voto", "ts": "1:24:55", "justificativa": "tema importante; intenção é promover conteúdo local e não multar; relaciona com cláusula de PD&I", "confianca": "alta"},
+        {"diretor": "Julio Nishida", "voto": "acompanha integralmente o relator, de acordo com dispensa de AIR e prazo reduzido", "ts": "1:26:22", "justificativa": "minuta traz previsibilidade e segurança jurídica à interpretação da Lei 15.075/2024; urgência do tema", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha integralmente o relator", "ts": "1:29:00", "justificativa": "prazo reduzido de consulta justificado pela contratação de UEP em torno de janeiro/2027 (investimento da ordem de R$ 4 bi); haverá audiência pública; integrar conteúdo local e inovação (revisão da Res. 918/2023 em consulta)", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "6", "ts": "1:33:25",
+      "processo": "48610210040/2025", "interessado": "Superintendência de Desenvolvimento de Produção (SDP); operadores de E&P",
+      "assunto": "Revisão da Resolução ANP 806/2020 (controle de queima e perda de petróleo e gás natural; ação regulatória 1.6): consulta pública (60 dias) e audiência pública virtual em fevereiro/2027",
+      "tema": ["queima de gás natural (flaring)", "descarbonização / emissões de metano", "regulação normativa (resolução, consulta pública, AIR)", "exploração e produção", "Resolução CNPE 8/2024"],
+      "relator": "Amanda Gondim", "resultado": "aprovado por unanimidade (4 a 0)",
+      "resumo_voto": "Aprova consulta pública de 60 dias e audiência virtual em fev/2027 sobre a minuta que revisa a Res. 806/2020 (AIR já aprovado em jul/2026; alternativa 2, revisão parcial): fim da convalidação de queima excedente, condições mais restritivas e limite temporal para queima extraordinária, retirada da ventilação (tratada na ação 1.17, emissões de metano), mantidos os índices de queima ordinária. Retorno de retirada de pauta da RD 1184.",
+      "votos": [
+        {"diretor": "Amanda Gondim", "voto": "relatora, aprova consulta e audiência públicas", "ts": "1:34:26", "justificativa": "incorporar diretrizes de descarbonização da Res. CNPE 8/2024; cronograma coordenado com a regulação de metano (ação 1.17)", "confianca": "alta"},
+        {"diretor": "Julio Nishida", "voto": "acompanha integralmente a relatora", "ts": "1:51:45", "justificativa": "avanço no controle regulatório da queima; eliminar queima rotineira e preservar a residual por segurança operacional; articulação com a regulação de metano (ação 1.17, sob sua relatoria); campanha de medição com o Banco Mundial; proposta de AIR de metano na RD de 18/12", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha integralmente a relatora", "ts": "1:59:11", "justificativa": "retirada de pauta anterior serviu para compatibilizar com a ação de metano; prazo de consulta maior dá tempo para decisões praticamente simultâneas", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha integralmente a relatora", "ts": "2:01:05", "justificativa": "satisfação em ver a ação andar; Global Methane Pledge e papel do setor de petróleo", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "7", "ts": "2:01:05",
+      "processo": "48610216352/2024", "interessado": "Superintendência de Infraestrutura e Movimentação (SIM); Virtu GNL; Gás Verde; agentes de biometano e GNV/GNL",
+      "assunto": "Consulta (45 dias) e audiência públicas sobre minuta de resolução que regulamenta a autorização de operação de instalações de abastecimento veicular com GNC/GNV ou GNL/GNLV (inclusive biometano) para consumo próprio ou atendimento dedicado a clientes empresariais (B2B); retorno de retirada de pauta da RD 1194",
+      "tema": ["gás natural veicular (GNV/GNC/GNL) e biometano", "regulação normativa (resolução, AIR, consulta pública)", "autorização de operação de instalações de abastecimento", "simplificação de exigências (atestados de terceira parte)", "competência entre superintendências (SIM, SDL, SFI)", "divergência com a área técnica"],
+      "relator": "Pietro Mendes", "resultado": "aprovado por unanimidade (4 a 0), com voto ajustado do relator para incluir o voto alternativo de Symone Araújo",
+      "resumo_voto": "Relator propôs aprovar AIR nº 1/2026 da diretoria 4 (alternativa 2B), a minuta de resolução elaborada pela assessoria da diretoria, consulta de 45 dias, autorizações extraordinárias individuais e motivadas até a vigência da norma (12 meses, prorrogáveis) e entrada dos pedidos pela SIM; diverge da área técnica ao dispensar os dois atestados de entidade técnica independente. Symone Araújo propôs voto alternativo: aprovar o AIR e a inclusão extraordinária na agenda regulatória, mas antes da consulta passar a minuta pela SGE (qualidade regulatória) e pela Procuradoria. Relator aderiu (segunda melhor opção, na sua visão) e as minutas passam a orientar as autorizações em curso.",
+      "votos": [
+        {"diretor": "Pietro Mendes", "voto": "relator; adere ao voto alternativo de Symone Araújo (voto ajustado)", "ts": "2:01:05", "justificativa": "ausência de norma há mais de 3 anos (3 pilotos e ao menos 13 pedidos novos); graduar exigências ao risco; fóssil tem exigências menores que o biometano; ao final aceita enviar as minutas à SGE e à Procuradoria para não deixar o tema parado", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "voto alternativo (aprova AIR e inclusão na agenda; minuta passa antes pela SGE e Procuradoria), acolhido pelo relator", "ts": "2:26:45", "justificativa": "reconhece o esforço da assessoria do relator; mas a minuta de resolução não passou por análise de legística da SGE nem da Procuradoria (IN 8/2011); defende a solução do caminho do meio", "confianca": "alta"},
+        {"diretor": "Amanda Gondim", "voto": "acompanha o voto ajustado do relator", "ts": "2:34:18", "justificativa": "não deixar nada parado, não atrapalhar o mercado; importância do diretor se debruçar sobre o tema", "confianca": "alta"},
+        {"diretor": "Julio Nishida", "voto": "adere ao voto aprimorado de Symone Araújo", "ts": "2:36:45", "justificativa": "atende ao senso de urgência do setor e dá robustez regulatória sem voltar etapas; a agência não deve ser barreira", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "5", "ts": "2:38:48",
+      "processo": "48610222780/2023", "interessado": "Superintendência de Distribuição e Logística (SDL) e SFI; revendedores de combustíveis (bomba branca); Fecombustíveis",
+      "assunto": "Aprovação da análise de resultado regulatório (ARR) da flexibilização da tutela regulatória de marca (fidelidade à bandeira) na revenda varejista (art. 11, I, b e art. 20, par. 2º da Res. ANP 948/2023) e proposta de alteração da norma, com inclusão na agenda regulatória",
+      "tema": ["revenda varejista de combustíveis / fidelidade à bandeira (bomba branca)", "análise de resultado regulatório (ARR)", "regulação normativa (dispensa de AIR, consulta pública)", "fiscalização do abastecimento / qualidade de combustíveis", "medida cautelar (suspensão de norma)", "divergência com a área técnica"],
+      "relator": "Julio Nishida", "resultado": "aprovado por unanimidade (4 a 0), com divergência do relator em relação à proposta da área técnica quanto à medida cautelar",
+      "resumo_voto": "Relator aprova a ARR, dispensa AIR (art. 4º, I, Decreto 10.411/2020), consulta pública (a legenda registra 15 dias) seguida de audiência sobre a minuta ajustada (que mantém os dispositivos do art. 11 da Res. 948/2023), inclusão do tema na agenda regulatória e cronograma da SDL em 5 dias. Diverge da SDL ao rejeitar a suspensão cautelar dos dispositivos, por falta de risco iminente e pela importância da participação social. ARR: bomba branca ~1,1% do mercado, adesão de revendas caiu de 7,4% (jan/2025) para 4,9% (abr/2026), mais infrações de qualidade nas revendas que a usam (associação descritiva) e fiscalização mais custosa.",
+      "votos": [
+        {"diretor": "Julio Nishida", "voto": "relator, aprova ARR, dispensa de AIR e consulta/audiência; diverge da SDL quanto à cautelar", "ts": "2:40:07", "justificativa": "suspensão cautelar anteciparia efeitos antes da participação social, alteraria o equilíbrio das relações comerciais e não há risco iminente; mantém o art. 11 porque a informação cadastral serve ao planejamento da fiscalização enquanto não há acesso pleno aos dados fiscais (PLP 109, PISTA)", "confianca": "alta"},
+        {"diretor": "Amanda Gondim", "voto": "acompanha integralmente o relator", "ts": "3:10:12", "justificativa": "", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "3:10:35", "justificativa": "agradece a escuta ativa do colegiado; soluções são melhores quando construídas por muitas mentes", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relator", "ts": "3:12:11", "justificativa": "de acordo com a justificativa e o voto do relator", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "8", "ts": "3:12:29",
+      "processo": "não identificado na legenda", "interessado": "PD (plano de desenvolvimento) do campo de Mexilhão",
+      "assunto": "Item 8 da pauta, que trata do PD do campo de Mexilhão: pedido de vista, nos termos da IN e do regimento interno, porque o ajuste da minuta da resolução de queima de gás afeta a solução proposta",
+      "tema": ["plano de desenvolvimento de campo (Mexilhão)", "pedido de vista", "queima de gás natural"],
+      "relator": "não identificado",
+      "resultado": "pedido de vista (sem deliberação)",
+      "resumo_voto": "Pedido de vista a pedido de uma diretora (legenda atribui a fala sem rótulo, contexto aponta Symone Araújo, que participou do ajuste da minuta de queima de gás); Amanda Gondim aderiu ao pedido de vista.",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "pede vista", "ts": "3:12:33", "justificativa": "o ajuste da minuta da resolução de queima de gás afeta muito a solução proposta para o PD do campo de Mexilhão (identificação do orador inferida pelo contexto)", "confianca": "baixa"},
+        {"diretor": "Amanda Gondim", "voto": "adere ao pedido de vista", "ts": "3:13:04", "justificativa": "achou interessantes as colocações apresentadas na véspera, que justificam a vista", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "9", "ts": "3:13:04",
+      "processo": "48610224275/2026", "interessado": "Eneva; Superintendência de Exploração (SEP)",
+      "assunto": "Aprovação do Plano de Avaliação de Descoberta (PAD) do poço 1-ENV-60D-AM (Black Sabbath), bloco AM-T-85, contrato de concessão AM-T-85 OP2 (bacia do Amazonas), Eneva",
+      "tema": ["exploração e produção", "plano de avaliação de descoberta (PAD)", "gás natural não associado / bacia do Amazonas", "Eneva", "termelétricas"],
+      "relator": "Amanda Gondim", "resultado": "aprovado por unanimidade (4 a 0)",
+      "resumo_voto": "Aprova o PAD (teste de formação, poço de extensão 1 com TLD contingente, poço de extensão 2; pontos de decisão em 20/04/2027 e 07/02/2028; término em 20/10/2028; inativação em 19/12/2028); o PAD não prorroga a fase de exploração (prevista até 28/12/2030). Procuradoria apontou apenas a necessidade de manifestação técnica sobre a cláusula sétima do contrato, atendida pela SEP. A relatora submete o entendimento de que PADs que não prorrogam a fase de exploração sejam matéria de delegação (regimento interno, art. 79, II; IN 24/2026, art. 54, II).",
+      "votos": [
+        {"diretor": "Amanda Gondim", "voto": "relatora, aprova o PAD", "ts": "3:13:50", "justificativa": "atividades e cronograma em conformidade com a Res. 845 e com o contrato; potencial de aumento da oferta de gás para termelétricas na região", "confianca": "alta"},
+        {"diretor": "Julio Nishida", "voto": "acompanha a relatora", "ts": "3:30:40", "justificativa": "destaca o trabalho das equipes técnicas da SEP", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha a proposta de voto da relatora", "ts": "3:30:59", "justificativa": "", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha integralmente o relato e o voto", "ts": "3:31:17", "justificativa": "", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "10", "ts": "3:31:17",
+      "processo": "48610225584/2026", "interessado": "Superintendência de Promoção de Licitações (SPL); SSO; licitante da oferta permanente de partilha (4º ciclo)",
+      "assunto": "Entendimento jurídico sobre responsabilidades por passivos associados a poços pré-existentes em blocos ofertados em novas licitações (oferta permanente de partilha, 4º ciclo)",
+      "tema": ["licitações / oferta permanente de partilha e concessão", "poços pré-existentes / abandono e descomissionamento", "responsabilidade ambiental e regulatória (poluidor-pagador)", "segurança jurídica", "Procuradoria Federal"],
+      "relator": "Amanda Gondim", "resultado": "aprovado por unanimidade (4 a 0)",
+      "resumo_voto": "Aprova o entendimento de que a celebração de novo contrato de E&P (concessão ou partilha) não transfere ao novo contratado a responsabilidade por poços perfurados em contratos anteriores ou no período de monopólio, salvo se tiver relação direta ou indireta com o poço ou o utilizar; recomenda refletir isso nos editais e contratos.",
+      "votos": [
+        {"diretor": "Amanda Gondim", "voto": "relatora, aprova o entendimento", "ts": "3:31:47", "justificativa": "baseada nos pareceres da Procuradoria (302/2026) e da SSO; segurança jurídica, transparência e previsibilidade regulatória", "confianca": "alta"},
+        {"diretor": "Julio Nishida", "voto": "acompanha integralmente a relatora", "ts": "3:43:54", "justificativa": "pacifica o entendimento; incluir expressamente nos editais dá previsibilidade e valor aos blocos", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha a relatora", "ts": "3:45:41", "justificativa": "processo de aproximação sucessiva; sabedoria de excluir a parte mais expositiva do voto; destrava processos represados", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha integralmente o relato e o voto", "ts": "3:46:17", "justificativa": "", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "11", "ts": "3:46:17",
+      "processo": "48610209908/2026", "interessado": "Petróleo Brasileiro S.A. (Petrobras); Superintendência de Exploração (SEP)",
+      "assunto": "Pedido de reconsideração da Petrobras contra a Decisão de Diretoria 516/2026, que indeferiu a prorrogação dos contratos de concessão ES-M-671 e ES-M-743 (Rodada 11) por caso fortuito/força maior ligado ao bloco FZA-M-59 e declarou os contratos encerrados a partir de 26/04/2026",
+      "tema": ["exploração e produção", "recursos administrativos (pedido de reconsideração)", "extinção de contrato de concessão / programa exploratório mínimo (PEM)", "Petrobras / Rodada 11 / Foz do Amazonas", "Resolução ANP 983/2025 (cumprimento do PEM fora da área original)"],
+      "relator": "Symone Araújo", "resultado": "pedido de reconsideração conhecido e não provido; encerramento dos contratos ratificado, por unanimidade (4 a 0)",
+      "resumo_voto": "Conhece o recurso (tempestivo) e nega provimento, ratificando o encerramento dos contratos desde 26/04/2026. A Res. 983/2025 exige adesão prévia ao mecanismo, que a Petrobras não fez no prazo de 60 dias após a licença ambiental do bloco receptor (out/2025); demora atribuída a decisões internas não configura caso fortuito ou força maior; sem lacuna para o art. 28; contratos já tinham sido sucessivamente prorrogados desde 2018; PEM não cumprido.",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "relatora, conhece e nega provimento", "ts": "3:47:21", "justificativa": "acompanha SEP e Procuradoria (parecer 317/2026); falta de adesão tempestiva à Res. 983/2025; atraso por estratégia e aprovações corporativas internas, não por caso fortuito", "confianca": "alta"},
+        {"diretor": "Amanda Gondim", "voto": "acompanha a relatora (não provimento)", "ts": "3:59:32", "justificativa": "", "confianca": "alta"},
+        {"diretor": "Julio Nishida", "voto": "acompanha integralmente a relatora", "ts": "4:00:14", "justificativa": "sem considerações adicionais", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha integralmente relato e voto", "ts": "4:00:20", "justificativa": "", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "12", "ts": "4:00:20",
+      "processo": "48610212964/2024", "interessado": "IBP e Petrobras; Superintendência de Segurança Operacional (SSO)",
+      "assunto": "Pedidos de reconsideração do IBP e da Petrobras contra as Súmulas ANP 4, 5, 6 e 7/2025 (aprovadas pela Decisão de Diretoria 277/2025) sobre gestão de integridade mecânica e situações de risco grave iminente (RGI); voto-vista de Symone Araújo",
+      "tema": ["segurança operacional (integridade mecânica)", "súmulas / risco grave iminente (RGI)", "recursos administrativos (pedido de reconsideração)", "SGSO / Resolução ANP 43/2007", "fiscalização e interdição"],
+      "relator": "Pietro Mendes", "resultado": "pedidos de reconsideração não conhecidos e súmulas 4 a 7 revogadas de ofício com efeitos prospectivos, por unanimidade (4 a 0)",
+      "resumo_voto": "Relator (voto já proferido em reunião anterior) propõe não conhecer os pedidos por serem dirigidos a ato geral e abstrato (art. 19, III do RI) e revogar os enunciados de ofício, com efeitos prospectivos. Symone Araújo, após vista, acompanha: a revogação não reduz obrigações nem o poder de polícia (Res. 851/2021, interdição); enunciados usavam conceitos abertos; nenhuma interdição baseada nas súmulas; tema deve ser aprofundado na revisão em curso do SGSO (Res. 43/2007) com participação social.",
+      "votos": [
+        {"diretor": "Pietro Mendes", "voto": "relator, não conhece e revoga as súmulas de ofício com efeitos prospectivos (voto proferido em reunião anterior)", "ts": "4:00:20", "justificativa": "questionamentos sobre inspeção baseada em risco, postergação de recomendações e equipamentos isolados indicam avaliar o caso concreto; tema melhor tratado na revisão do SGSO", "confianca": "media"},
+        {"diretor": "Symone Araújo", "voto": "voto-vista: acompanha o relator em todos os itens do dispositivo", "ts": "4:01:10", "justificativa": "a vista serviu para aprofundar e corroborar; medidas restritivas devem ser precedidas de análise do caso concreto com decisão motivada; poder de polícia e obrigações preservados; autonomia técnica da fiscalização mantida", "confianca": "alta"},
+        {"diretor": "Amanda Gondim", "voto": "acompanha o relator", "ts": "4:09:43", "justificativa": "de acordo com o não conhecimento e com a revogação das súmulas; sugere avaliar ajuste em resolução com consulta e audiência públicas", "confianca": "alta"},
+        {"diretor": "Julio Nishida", "voto": "acompanha integralmente o relator", "ts": "4:10:53", "justificativa": "súmulas ingessavam a decisão do fiscal e davam visão prescritiva; melhor tratar no SGSO, com consulta pública aberta e workshop recente; elogia o período de vista", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "13", "ts": "4:13:33",
+      "processo": "48610233505/2023", "interessado": "Superintendência de Infraestrutura e Movimentação (SIM); Petrobras (carregadora); NTS, TAG e TBG (transportadoras)",
+      "assunto": "Extrapauta: proposta da SIM de prorrogar por 210 dias o prazo do art. 50-C da Res. ANP 11/2016 para adequação dos contratos legados de transporte de gás natural ao regime de entrada e saída (Lei 14.134/2021, art. 44, par. 1º); prazo final em 27/11/2026",
+      "tema": ["transporte de gás natural", "contratos legados (Petrobras, NTS, TAG, TBG)", "regime de entrada e saída", "revisão tarifária do transporte de gás", "juridicidade / parecer da Procuradoria", "Nova Lei do Gás"],
+      "relator": "Pietro Mendes", "resultado": "proposta de prorrogação não acolhida e processo restituído à área técnica, por unanimidade (4 a 0)",
+      "resumo_voto": "Relator vota por não acolher a prorrogação, por ser prazo legal e não infralegal (Parecer 380/2026 da Procuradoria, aprovado pelo Despacho 2443: inviabilidade jurídica da prorrogação por ato infralegal), e por restituir o processo à SIM para reavaliar à luz das recomendações do parecer. Contratos continuam vigentes enquanto não há definição; revisão tarifária (3ª fase) tem ligação direta com o tema.",
+      "votos": [
+        {"diretor": "Pietro Mendes", "voto": "relator, não acolhe a prorrogação e restitui à área técnica", "ts": "4:13:33", "justificativa": "prazo decorre da Lei 14.134/2021 e não pode ser alterado por ato infralegal; reconhece as razões técnicas da SIM, mas segue o parecer da Procuradoria; área técnica deve reavaliar", "confianca": "alta"},
+        {"diretor": "Amanda Gondim", "voto": "acompanha o relator", "ts": "4:25:39", "justificativa": "relator foi esclarecedor e buscou todas as informações necessárias", "confianca": "alta"},
+        {"diretor": "Julio Nishida", "voto": "acompanha integralmente o voto", "ts": "4:26:04", "justificativa": "", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha a proposta do relator", "ts": "4:26:12", "justificativa": "", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: nomes, números de processo e valores podem estar errados. O nome da diretora aparece como Simone/Symone Araújo; adotado o canônico Symone Araújo. Julio Nishida aparece também como Júlio Mishima/Yuri Nishida na legenda.",
+    "Rótulos de falante entre chaves frequentemente trocados; a atribuição de falas foi feita pelo conteúdo e pelas passagens de palavra.",
+    "Item 2: número do processo incompleto na legenda (48610 22365/2022). Item 5: o prazo de consulta aparece como 15 dias na legenda (possível erro; a introdução do voto fala em 45 dias).",
+    "Item 8 (PD do campo de Mexilhão): autor do pedido de vista não identificado por rótulo; atribuído a Symone Araújo pelo contexto (confiança baixa). Relator e processo não identificados.",
+    "Item 12: o voto do relator Pietro Mendes foi proferido em reunião anterior; o ts indicado é da retomada do item.",
+    "Votos de quem só acompanha o relator em ts aproximados; no item 1, o voto de Pietro Mendes é inferido da proclamação do resultado (4 a 0).",
+    "Sessão reservada ao final (não transmitida) não analisada; sem itens sigilosos na parte pública. Ocorrência de um rótulo Artur Neto no encerramento (4:32:00) é erro de legenda: a fala (relatoria da Res. 918) é de Symone Araújo; Artur Neto é citado como ausente.",
+    "Falas de apresentadores técnicos (Laura Soares, Mariana Cavadinha, Diogo, Heloísa/SEP) não são votos e foram usadas só para contexto."
+  ]
+}
