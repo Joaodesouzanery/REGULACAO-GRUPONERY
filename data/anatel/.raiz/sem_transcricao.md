@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **449** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/audiencia: 4; 2025/workshop: 2; 2025/diretoria: 1; 2024/workshop: 5; 2024/diretoria: 10; 2024/audiencia: 2; 2023/workshop: 12; 2023/diretoria: 12; 2023/audiencia: 2; 2022/workshop: 1; 2022/diretoria: 16; 2022/audiencia: 2; 2021/workshop: 1; 2021/diretoria: 18; 2020/workshop: 4; 2020/diretoria: 21; 2020/audiencia: 2; 2019/workshop: 3; 2019/diretoria: 17; 2019/audiencia: 5; 2018/workshop: 15; 2018/diretoria: 23; 2018/audiencia: 5; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
+Total: **437** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/audiencia: 4; 2025/workshop: 2; 2025/diretoria: 1; 2024/workshop: 5; 2024/audiencia: 2; 2023/workshop: 12; 2023/diretoria: 10; 2023/audiencia: 2; 2022/workshop: 1; 2022/diretoria: 16; 2022/audiencia: 2; 2021/workshop: 1; 2021/diretoria: 18; 2020/workshop: 4; 2020/diretoria: 21; 2020/audiencia: 2; 2019/workshop: 3; 2019/diretoria: 17; 2019/audiencia: 5; 2018/workshop: 15; 2018/diretoria: 23; 2018/audiencia: 5; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
 
 - 2026-12-03 · diretoria · 960ª Reunião do Conselho Diretor, de 03/12/2026 · https://www.youtube.com/watch?v=6SUZmxE4seM · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-11-26 · audiencia · Public Hearing | Public Consultation No. 37/2026 – 6 GHz Band Licensing · https://www.youtube.com/watch?v=wVTBXJanqvU · **ainda não baixado (rodar a coleta no Mac)**
@@ -20,24 +20,13 @@ Total: **449** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/a
 - 2025-08-29 · workshop · 🔈🇧🇷 Seminário Pré-COP30 | O Papel do Setor de Telecom e TIC na Ação Climática e  · https://www.youtube.com/watch?v=SXXKhvg38KE · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-08-22 · diretoria · 30ª Reunião Extraordinária do Conselho Diretor, de 22/08/2025 · https://www.youtube.com/watch?v=hTxa7RPjcN8 · **legenda desativada/inexistente no YouTube**
 - 2025-03-19 · workshop · Workshop: Consensualidade regulatória e eficiência no processo sancionador · https://www.youtube.com/watch?v=cxx3kYdMx1A · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-11-04 · diretoria · 938ª Reunião do Conselho Diretor, de 04/11/2024 · https://www.youtube.com/watch?v=oh0LlBVwk2Q · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-10-17 · diretoria · 937ª Reunião do Conselho Diretor, de 17/10/2024 · https://www.youtube.com/watch?v=99ygUSS-mJE · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-09-25 · diretoria · 936ª Reunião do Conselho Diretor, de 25/9/2024 · https://www.youtube.com/watch?v=d7rfqqzKwQ0 · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-09-12 · workshop · 🔈🇬🇧 Workshop | Tech Evolution & Digital Transformation as Foundations for Achiev · https://www.youtube.com/watch?v=KIfuH7OGf04 · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-09-12 · workshop · 🔈🇧🇷 Workshop | Evolução Tecnológica e Transformação Digital para alcançar os ODS · https://www.youtube.com/watch?v=691brT8fTR0 · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-09-03 · workshop · Workshop | Cybersecurity of Artificial Intelligence | 🇬🇧 English · https://www.youtube.com/watch?v=k2oxvubgVh4 · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-09-02 · workshop · Workshop | Segurança Cibernética da Inteligência Artificial  | 🇧🇷 Português · https://www.youtube.com/watch?v=RZewclr8F9g · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-08-08 · diretoria · 935ª Reunião do Conselho Diretor, de 8/8/2024 · https://www.youtube.com/watch?v=aTpbxcfZh-8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-07-04 · diretoria · 934ª Reunião do Conselho Diretor, de 4/7/2024 · https://www.youtube.com/watch?v=tMzIu_ETIKQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-06-25 · workshop · Workshop de Espectro · https://www.youtube.com/watch?v=4zditoLr3vw · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-06-13 · diretoria · 933ª Reunião do Conselho Diretor, de 13/6/2024 · https://www.youtube.com/watch?v=KA3Y_u4dug8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-05-23 · diretoria · 932ª Reunião do Conselho Diretor, de 23/5/2024 · https://www.youtube.com/watch?v=d7AWdtUYInI · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-04-25 · diretoria · 931ª Reunião do Conselho Diretor, de 25/4/2024 · https://www.youtube.com/watch?v=I5IpjuybIf4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-03-07 · diretoria · 930ª Reunião do Conselho Diretor, de 7/3/2024 · https://www.youtube.com/watch?v=R3y4dfRrbBQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-03-01 · audiencia · Audiência Pública: Reavaliação de regras relacionadas à exploração do STFC em re · https://www.youtube.com/watch?v=r7DytNNzzZc · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-02-22 · audiencia · Audiência Pública: Revisão do Regulamento de Uso do Espectro (RUE) · https://www.youtube.com/watch?v=MJ8A9s1DK0c · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-02-08 · diretoria · 929ª Reunião do Conselho Diretor, de 8/2/2024 · https://www.youtube.com/watch?v=HcR8J_TiZWY · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-12-12 · diretoria · 928ª Reunião do Conselho Diretor, de 12/12/2023 · https://www.youtube.com/watch?v=fO0mL4-oJB8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-12-09 · audiencia · Audiência Pública: Plano Geral de Metas de Competição (PGMC) · https://www.youtube.com/watch?v=6HetFik6rEk · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-12-08 · audiencia · Audiência Pública: Regulamento de Uso do Espectro (RUE) · https://www.youtube.com/watch?v=9n-b0mk7sWc · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-11-29 · workshop · Workshop: Além da Conectividade Universal | Tarde · https://www.youtube.com/watch?v=ddaqhCXhpkw · **ainda não baixado (rodar a coleta no Mac)**
@@ -45,7 +34,6 @@ Total: **449** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/a
 - 2023-11-24 · workshop · Workshop de Segurança Cibernética e Combate à Fraude no Ecossistema Digital | Ta · https://www.youtube.com/watch?v=rymXa1RIKPg · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-11-23 · workshop · Workshop de Segurança Cibernética e Combate à Fraude no Ecossistema Digital | Ma · https://www.youtube.com/watch?v=Wbcxl2TwMfw · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-11-14 · workshop · Webinar | Sandbox Regulatório e Inovação Tecnológica · https://www.youtube.com/watch?v=cNI4DqH9tPw · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-11-09 · diretoria · 927ª Reunião do Conselho Diretor, de 09/11/2023 · https://www.youtube.com/watch?v=H3HjhsgNEXA · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-10-26 · diretoria · 926ª Reunião do Conselho Diretor, de 26/10/2023 · https://www.youtube.com/watch?v=kXj4iOXHYLQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-10-24 · diretoria · 25ª Reunião Extraordinária do Conselho Diretor, de 24/10/2023 · https://www.youtube.com/watch?v=R3l0Bb2zu0E · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-09-15 · diretoria · 925ª Reunião do Conselho Diretor, de 15/09/2023 · https://www.youtube.com/watch?v=WwTbcYMFP74 · **ainda não baixado (rodar a coleta no Mac)**
