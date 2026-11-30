@@ -1,0 +1,715 @@
+{
+ "meta": {
+  "video_id": "DF0W8t18aCo",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "981",
+  "data": "2019-06-19",
+  "formato": "presencial no Rio de Janeiro, com Amorelli por videoconferência (Porto Alegre)",
+  "presidente_da_sessao": "Décio Oddone (Diretor-Geral, inferido)",
+  "diretores_presentes": [
+   "Décio Oddone",
+   "Aurélio Amaral",
+   "Felipe Kury",
+   "Dirceu Amorelli"
+  ],
+  "ausentes": [
+   "Cesário Cecchi"
+  ],
+  "observacoes": [
+   "Pauta regulatória (preços de referência, concessões), administrativa e exposições de assunto; sessão reservada ficou para depois do intervalo."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:36",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação da ata da reunião anterior (980) e das Resoluções de Diretoria 374 a 384/2019 e 385 a 388/2019 (circuitos deliberativos)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Décio Oddone",
+   "resultado": "aprovado",
+   "resumo_voto": "Sem comentários; todos de acordo.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo",
+     "ts": "0:01:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "0:01:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:01:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:01:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "0:01:50",
+   "processo": "PA 454/2019",
+   "interessado": "Concessionárias (royalties e participação especial)",
+   "assunto": "Preço de referência do gás natural, mês de maio de 2019",
+   "tema": [
+    "participações governamentais",
+    "gás natural",
+    "regulação normativa"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Preço de referência calculado pela média das cotações das frações do gás processado; variação -6,1% no campo de maior preço e +1,9% no de menor; câmbio 4,0.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:04:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:02:00",
+     "justificativa": "relata as duas propostas e vota pela aprovação nos termos do relato",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:04:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:04:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "0:04:00",
+   "processo": "PA 453/2019",
+   "interessado": "Concessionárias (royalties e participação especial)",
+   "assunto": "Preço de referência do petróleo, mês de maio de 2019 (Res. 703/2017)",
+   "tema": [
+    "participações governamentais",
+    "petróleo",
+    "regulação normativa"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Média das cotações do Brent e derivados; maior preço no Camarupim (+4,5%), menor em Fazenda Belém (-3%).",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:07:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:04:00",
+     "justificativa": "relata e vota pela aprovação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:07:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:07:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:08:09",
+   "processo": "PA 320/2019",
+   "interessado": "Queiroz Galvão Exploração e Produção S.A.",
+   "assunto": "Suspensão e restituição de prazo do primeiro período exploratório (blocos da Foz do Amazonas, bloco 90, 282 dias; blocos 265 e 337 da Pará-Maranhão, 340 dias) por atraso no licenciamento ambiental (11ª rodada)",
+   "tema": [
+    "exploração e produção",
+    "licenciamento ambiental",
+    "contrato de concessão",
+    "11ª rodada"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade (deferido)",
+   "resumo_voto": "SSM (NT 55/2019) e Procuradoria sem óbices; operadora deve informar a ANP sobre manifestações do Ibama.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:10:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:09:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:09:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:09:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:11:10",
+   "processo": "PA 396/2019",
+   "interessado": "Eneva S.A.",
+   "assunto": "Revisão do plano de avaliação de descoberta do poço 1-PGN-1-MA, bloco PN-T-48 (9ª rodada, Bacia do Parnaíba): inclusão de estimulação e adiamento de marcos (decisão 04/09/2019; prazo final 04/11/2019)",
+   "tema": [
+    "exploração e produção",
+    "plano de avaliação de descoberta",
+    "9ª rodada"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade (deferido)",
+   "resumo_voto": "Chuvas inviabilizaram obras civis e nova via de acesso; SEP recomendou deferimento; PF sem óbices.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:14:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:14:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:11:10",
+     "justificativa": "pedido fundamentado em chuvas e necessidade de via de acesso; área técnica e PF favoráveis",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:14:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:14:51",
+   "processo": "PA 308/2019",
+   "interessado": "Petrobras e parceiras (blocos ES, 11ª rodada: 596, 598, 671, 673, 743)",
+   "assunto": "Pedido de suspensão dos contratos até 60 dias após a conclusão do poço do prospecto Monae (bloco 669) para decidir sobre prorrogação (Res. 708/2017)",
+   "tema": [
+    "exploração e produção",
+    "contrato de concessão",
+    "11ª rodada",
+    "Bacia do Espírito Santo"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade (pedido indeferido; mantida suspensão cautelar por 90 dias e prazo de 60 dias para aditivo)",
+   "resumo_voto": "SEP e PF: não há conexão entre o poço Monae e a redução de risco nos blocos; causa de força maior não configurada (cláusulas 30.3 e 30.4).",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:20:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:15:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:15:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:15:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:20:43",
+   "processo": "PA 375/2019",
+   "interessado": "Ensign Petróleo Brasil Ltda.",
+   "assunto": "Isenção e devolução de garantias de performance dos contratos BM-S-? e BMC-47 (2ª e 9ª rodadas), empresa não operadora",
+   "tema": [
+    "exploração e produção",
+    "garantia de performance"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Pela regra do edital da 15ª rodada a garantia só é exigida do operador sem experiência; não operadora fica dispensada; CAP unânime; PF sem óbice.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:24:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:21:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:21:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:21:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:24:46",
+   "processo": "PA 383/2019",
+   "interessado": "Rosneft Brasil E&P Ltda.",
+   "assunto": "Isenção e devolução de garantias de performance dos contratos BT-SOL-4 e BT-SOL-4A (7ª rodada)",
+   "tema": [
+    "exploração e produção",
+    "garantia de performance"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Operadora que comprovou qualificação técnica; garantia desnecessária; CAP unânime; PF sem óbice.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:28:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:25:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:25:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:25:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:28:10",
+   "processo": "PA 252/2019",
+   "interessado": "Semes Petróleo S.A.",
+   "assunto": "Recurso administrativo contra cobrança pela ocupação e retenção de área do bloco SF-T-132, exercício 2017 (R$ 131.995,82), com pagamento em dobro",
+   "tema": [
+    "recursos administrativos",
+    "exploração e produção",
+    "participações governamentais",
+    "fiscalização e sanções"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade (recurso conhecido e desprovido)",
+   "resumo_voto": "Suspensão por decisão do órgão ambiental de MG não é força maior que isente o pagamento (cláusula 5.11/32); PAD iniciado, logo o pagamento em dobro permanece; o relator pediu esclarecimento à SEP antes de acompanhar a área técnica e a PF.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:36:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:28:10",
+     "justificativa": "mantém a cobrança após diligência à SEP sobre início do PAD; segue área técnica e PF",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:36:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:36:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:36:14",
+   "processo": "PA 446/2019",
+   "interessado": "Participantes do 67º Leilão de Biodiesel (PNPB)",
+   "assunto": "Homologação dos resultados do 67º leilão de biodiesel",
+   "tema": [
+    "abastecimento",
+    "biodiesel",
+    "leilão"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Arrematados cerca de 984 milhões de litros; preço médio de R$ 2,329/l; deságio médio de 23,64%; Bio Vida inabilitada e depois recorreu.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:40:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:36:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:36:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:36:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:41:03",
+   "processo": "PA 249/2019",
+   "interessado": "SDT/SPD (acordo de cooperação, programa de formação de recursos humanos)",
+   "assunto": "Alteração do instrumento contratual de execução do acordo de cooperação do PRH",
+   "tema": [
+    "institucional",
+    "pesquisa e desenvolvimento"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "retirado de pauta (devolvido à área para complementar instrução)",
+   "resumo_voto": "Amorelli, relatando na ausência de Cesário Cecchi, pediu retorno do processo à área de origem porque saiu da Procuradoria direto à Diretoria.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, pede retorno à área",
+     "ts": "0:41:25",
+     "justificativa": "processo saiu da Procuradoria direto à reunião; instrução mais robusta pela área",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "0:42:30",
+   "processo": "PA 427/2019",
+   "interessado": "Instituto Estudo da Criança (novo donatário)",
+   "assunto": "Doação de 750 bens inservíveis do Escritório Central da ANP: troca do donatário",
+   "tema": [
+    "institucional",
+    "administração (doação de bens)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Donatários anteriores desistiram; novo donatário é OSCIP; Kury comentou a demora recorrente dos processos de doação.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:47:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:47:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:47:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:42:30",
+     "justificativa": "donatários anteriores declinaram; comissão de desfazimento aprovou o novo",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "0:47:50",
+   "processo": "PA 365/2019",
+   "interessado": "Fundação Universidade Regional de Blumenau (FURB)",
+   "assunto": "Segundo termo aditivo ao contrato UNB 1071/2016 (SBQ, PMQC Paraná e Santa Catarina): prorrogação por 30 meses, valor global mantido (R$ 6,76 milhões)",
+   "tema": [
+    "abastecimento",
+    "qualidade de combustíveis",
+    "contrato administrativo"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Valor cerca de 15% inferior ao original; parecer referencial dispensa análise individual da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:50:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:48:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:48:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo (relator não identificado na legenda)",
+     "ts": "0:48:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "0:50:53",
+   "processo": "PA 458/2019",
+   "interessado": "Secretaria-Executiva",
+   "assunto": "Alteração do regimento interno (Portaria 69/2011) para atribuir à Secretaria-Executiva a gestão de riscos e integridade e extinguir a Assessoria de Gestão de Risco",
+   "tema": [
+    "institucional",
+    "governança e integridade"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Adequação à IN conjunta MP/CGU 1/2016 e Decreto 9.203/2017; ajustes nas portarias 45/2018 e 42/2019.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo",
+     "ts": "0:55:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "0:55:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:55:30",
+     "justificativa": "acho salutar a mudança",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:55:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "0:55:53",
+   "processo": "PA 452/2019",
+   "interessado": "Superintendência de Gestão de Pessoas e Conhecimento",
+   "assunto": "Criação da Coordenação de Gestão de Riscos e Integridade e nomeação de dois servidores",
+   "tema": [
+    "institucional",
+    "gestão de pessoas"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Amorelli elogiou os nomeados e sugeriu simplificar a nomenclatura dos cargos.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo",
+     "ts": "0:58:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "0:58:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:58:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:58:50",
+     "justificativa": "elogia os nomes indicados",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "0:59:10",
+   "processo": "Exposição de assunto 48/2019",
+   "interessado": "SPD (pesquisa e desenvolvimento tecnológico)",
+   "assunto": "Atos administrativos de maio: credenciamento e autorizações de planos de trabalho (R$ 280 milhões, incl. projeto Petrobras/Sirius-LNLS de R$ 269 milhões)",
+   "tema": [
+    "pesquisa e desenvolvimento",
+    "exposição de assunto"
+   ],
+   "relator": "não identificado",
+   "resultado": "exposição, sem votação",
+   "resumo_voto": "Kury sugeriu que projetos de grande valor sejam apresentados pela área à Diretoria; Amorelli concordou.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "comenta: pede apresentação de projetos de grande valor",
+     "ts": "1:01:00",
+     "justificativa": "transparência e publicidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "concorda com Kury",
+     "ts": "1:01:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "1:03:02",
+   "processo": "Exposição de assunto (SSM)",
+   "interessado": "SSM, NFP, SPG, SDP, SEP (comitê de planejamento integrado)",
+   "assunto": "Relatório das ações de fiscalização do upstream em 2018",
+   "tema": [
+    "fiscalização e sanções",
+    "exposição de assunto"
+   ],
+   "relator": "não identificado",
+   "resultado": "exposição, sem votação",
+   "resumo_voto": "Metas atingidas ou superadas, exceto SBP (48%); sugeriu-se aumentar a meta.",
+   "votos": []
+  },
+  {
+   "id": "17",
+   "ts": "1:04:02",
+   "processo": "Exposição de assunto (SEP e NFP)",
+   "interessado": "SEP; NFP",
+   "assunto": "Atos administrativos de maio da SEP (15 poços; PADs aprovados) e despachos de medição de abril e março (NFP, 81 e 53 despachos)",
+   "tema": [
+    "exploração e produção",
+    "exposição de assunto"
+   ],
+   "relator": "não identificado",
+   "resultado": "exposição, sem votação",
+   "resumo_voto": "Comentário sobre número ainda baixo de poços exploratórios.",
+   "votos": []
+  },
+  {
+   "id": "18",
+   "ts": "1:10:35",
+   "processo": "Informes",
+   "interessado": "Diretoria",
+   "assunto": "Informes: missão em Calgary (oferta permanente), mudança da especificação do biodiesel/B11, mudança na especificação da gasolina, CPT",
+   "tema": [
+    "informes",
+    "biodiesel",
+    "oferta permanente"
+   ],
+   "relator": "Décio Oddone",
+   "resultado": "informes, sem votação",
+   "resumo_voto": "Diretores relatam missão no Canadá e contatos com a Noruega; informe sobre proposta de alteração do índice de oxidação do biodiesel e adiantamento do tema da gasolina para a semana seguinte.",
+   "votos": []
+  }
+ ],
+ "retirados": [
+  {
+   "id": "10",
+   "assunto": "PA 249/2019 devolvido à área por pedido de Amorelli"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática muito ruim: a legenda diz 2009 onde é 2019 e erra siglas (BM-S, BMC) e nomes de empresas.",
+  "Relator não identificado na legenda nos itens 3, 5, 6, 7, 9, 12, 13 e 14; votos dos diretores aí são de seguidores com confiança baixa e minutos aproximados.",
+  "Presidente da sessão não nomeado: inferido Décio Oddone (Diretor-Geral em jun/2019 por mandatos.json), voto com confiança media/baixa.",
+  "Rótulo Cláudio Jorge no início do .md é falante inferido errado; ignorado. Cesário Cecchi ausente (citado por Amorelli).",
+  "Contratos do item 6 (BM-S-?) incertos na legenda; valores e números de processo podem estar errados."
+ ]
+}

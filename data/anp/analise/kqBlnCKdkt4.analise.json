@@ -1,0 +1,383 @@
+{
+ "meta": {
+  "video_id": "kqBlnCKdkt4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "985",
+  "data": "2019-07-18",
+  "formato": "presencial, transmissão ao vivo no YouTube (a gravação começa já no meio do item 1)",
+  "presidente_da_sessao": "Décio Oddone (Diretor-Geral)",
+  "diretores_presentes": [
+   "Décio Oddone",
+   "Felipe Kury",
+   "Dirceu Amorelli",
+   "Cesário Cecchi"
+  ],
+  "ausentes": [
+   "Aurélio Amaral (de férias)"
+  ],
+  "observacoes": [
+   "Transmissão iniciou atrasada por problema de conexão; ata anterior aprovada antes da gravação.",
+   "4 deliberações regulatórias, 3 administrativas, 1 informe de atos, 1 apresentação e 1 registro em ata."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:00",
+   "processo": "Proposta de Ação 498/2019",
+   "interessado": "SDL (Superintendência de Distribuição e Logística); distribuidores e revendedores de GLP",
+   "assunto": "Fim da vedação à verticalização no mercado de GLP: revogação do art. 36 da Resolução ANP 49/2016 e do art. 27 da Resolução ANP 51/2016, e criação de grupo de trabalho SDL/SDR/STR para aprimorar a regulação da revenda varejista de GLP",
+   "tema": [
+    "abastecimento",
+    "GLP / gás de cozinha",
+    "verticalização distribuição-revenda",
+    "regulação normativa (resolução)",
+    "defesa da concorrência"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Revogar a vedação de o distribuidor de GLP atuar na revenda: a solução do CNPJ separado criaria custo sem benefício, a SDR (memorando 74/2018) não viu prejuízo concorrencial e o aprimoramento do SIMP e do sistema Lupa resolve a assimetria de informação; GT para tratar da clandestinidade na revenda.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:00:00",
+     "confianca": "media",
+     "justificativa": "Vedação de 2016 não se mostrou necessária; custo regulatório repassado ao consumidor; melhor aprimorar instrumentos de inteligência e fiscalização do que proibir."
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo, plenamente",
+     "ts": "0:13:26",
+     "confianca": "baixa",
+     "justificativa": "Exemplo de análise de custo-benefício da equipe técnica: o problema deve ser resolvido sem limitar a concorrência; parabeniza a equipe e o relator pela coragem da decisão."
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo; voto longo favorável",
+     "ts": "0:19:00",
+     "confianca": "baixa",
+     "justificativa": "Proposta amplia a liberdade nas relações comerciais, alinhada à Resolução CNPE 12/2019 e à MP da Liberdade Econômica; regra nunca confirmada na prática; defende rever outras restrições do GLP (diferenciação de preço, enchimento de outras marcas, enchimento fracionado); pede divulgação das contribuições da TPC."
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator, aprova",
+     "ts": "0:25:42",
+     "confianca": "media",
+     "justificativa": "Presidente encerra a votação do item após três votos longos e registra o GT."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:26:56",
+   "processo": "Proposta de Ação 495/2019",
+   "interessado": "Perícia Engenharia e Construção Ltda.; Petro Victor Energia Ltda.",
+   "assunto": "Cessão de 70% da participação da Perícia nos contratos de concessão dos campos de Andorinha (BT-POT-28) e Alto Alegre para a Petro Victor (novo entrante)",
+   "tema": [
+    "exploração e produção",
+    "cessão de contrato de concessão",
+    "acumulações marginais",
+    "oferta permanente"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar a cessão, com base nos pareceres do CAPC e da Procuradoria; Petro Victor qualificada como não operadora; contratos ficam com a Perícia (operadora, 30%) e a Petro Victor (70%).",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:27:59",
+     "confianca": "media",
+     "justificativa": "Pedido instruído pelo comitê e pela Procuradoria sem óbice jurídico; saúda a entrada de novo investidor no país."
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:31:58",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:31:58",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:31:58",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:32:13",
+   "processo": "Proposta de Ação 496/2019",
+   "interessado": "PGB Brasil Ltda.; Petro Victor Energia Ltda.",
+   "assunto": "Cessão de 50% da participação da PGB Brasil no contrato de concessão do campo de Capitão para a Petro Victor",
+   "tema": [
+    "exploração e produção",
+    "cessão de contrato de concessão",
+    "acumulações marginais"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar a cessão de 50% (PGB Brasil operadora 50%; Petro Victor 50%), com base nos pareceres do comitê e da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:33:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:34:11",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:34:11",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:34:11",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:34:17",
+   "processo": "Proposta de Ação 497/2019",
+   "interessado": "Oeste de Canoas Petróleo e Gás Ltda.; Petro Victor Energia Ltda.",
+   "assunto": "Cessão de 50% da participação da Oeste de Canoas no contrato de concessão de São João (terceira rodada de acumulações marginais) para a Petro Victor",
+   "tema": [
+    "exploração e produção",
+    "cessão de contrato de concessão",
+    "acumulações marginais"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar a cessão de 50%; campo em fase de reabilitação, sem desenvolvimento aprovado; Petro Victor qualificada como não operadora.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:35:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:35:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:35:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:35:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:36:19",
+   "processo": "Proposta de Ação 528/2019",
+   "interessado": "ANP (licitações e contratos administrativos)",
+   "assunto": "Constituição da nova Comissão Permanente de Licitação da ANP (mandato anterior encerra em 28 de julho)",
+   "tema": [
+    "institucional",
+    "licitações e contratos administrativos"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado sem divergência",
+   "resumo_voto": "Nova comissão com presidente e membros servidores com experiência em licitação, mantendo a suplente.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:41:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:41:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:41:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo, proclama aprovação",
+     "ts": "0:41:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:37:41",
+   "processo": "Proposta de Ação 508/2019",
+   "interessado": "ANP (Comissão Especial de Licitação da Oferta Permanente)",
+   "assunto": "Alteração da composição da Comissão Especial de Licitação da Oferta Permanente: substituição, a pedido, da representante da ANP Marina Abelha pela servidora Maria Forte Bonafé como vice-presidente",
+   "tema": [
+    "institucional",
+    "oferta permanente",
+    "comissão de licitação"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado sem divergência",
+   "resumo_voto": "Substituir a vice-presidente da CEL da oferta permanente a pedido, conforme arts. 3 e 7 da Portaria ANP 291/2018.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:41:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:42:25",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:42:25",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo",
+     "ts": "0:42:25",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:42:44",
+   "processo": "Proposta de Ação 266/2019",
+   "interessado": "SFA (Superintendência de Fiscalização do Abastecimento); Núcleo Regional de Fiscalização do Nordeste",
+   "assunto": "Abertura de pregão eletrônico (menor preço global) para contratação de veículos com motoristas para apoio à fiscalização do abastecimento no Nordeste; contrato de 24 meses prorrogáveis; relatado em substituição ao diretor Aurélio Amaral, de férias",
+   "tema": [
+    "fiscalização",
+    "licitações e contratos administrativos",
+    "institucional"
+   ],
+   "relator": "não identificado (relata em lugar de Aurélio Amaral, de férias)",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar a abertura da licitação conforme minuta de edital e pareceres da Procuradoria. Um diretor não identificado alertou, citando a Portaria 179/2019 do Ministério da Economia (suspensão de novas contratações), que a área acompanhe vencimentos de contratos para evitar interrupção de serviços.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:49:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:49:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo",
+     "ts": "0:49:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:49:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:50:17",
+   "processo": "Exposição de Assunto 55/2019",
+   "interessado": "SPC (Superintendência de Produção de Combustíveis)",
+   "assunto": "Relatório dos atos administrativos da SPC em abril, maio e junho de 2019 (25 atos, 13 de biocombustíveis: 8 autorizações de operação, 3 cancelamentos a pedido e 1 revogação)",
+   "tema": [
+    "abastecimento",
+    "biocombustíveis",
+    "institucional"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "apresentado, sem deliberação",
+   "resumo_voto": "Informe de atos administrativos; sem votação.",
+   "votos": []
+  },
+  {
+   "id": "9",
+   "ts": "0:51:50",
+   "processo": "Apresentação sobre preço de referência do petróleo",
+   "interessado": "SPG (Superintendência de Participações Governamentais)",
+   "assunto": "Apresentação do superintendente Rúben Freitas sobre o cálculo do preço de referência do petróleo (Portaria 206/2000, 60%, e Resolução 703/2017, 40%, transição até 2022) após delegação de competência à SPG",
+   "tema": [
+    "exploração e produção",
+    "participações governamentais",
+    "preço de referência do petróleo",
+    "transparência"
+   ],
+   "relator": "Rúben Freitas (superintendente)",
+   "resultado": "apresentado, sem deliberação",
+   "resumo_voto": "Iniciativa de transparência pedida pela diretoria; sugerida nova apresentação sobre o preço do gás natural e de outras áreas com competência delegada.",
+   "votos": []
+  },
+  {
+   "id": "10",
+   "ts": "1:11:47",
+   "processo": "Exposição de Assunto 39/2019 / Resolução CNPE 12/2019",
+   "interessado": "SDL; CNPE",
+   "assunto": "Pedido de registro em ata para atualizações periódicas sobre cronogramas de estudos de venda direta de etanol, verticalização, bandeira, enchimento fracionado e outras diretrizes da Resolução CNPE 12/2019; debate sobre abastecimento e papel da Petrobras",
+   "tema": [
+    "abastecimento",
+    "regulação normativa",
+    "CNPE",
+    "etanol",
+    "GLP"
+   ],
+   "relator": "não identificado",
+   "resultado": "debatido; sem deliberação formal",
+   "resumo_voto": "Há registro de que a diretoria responsável apresentaria atualizações; o diretor de distribuição respondeu que o cronograma estava cumprido e que a periodicidade quinzenal poderia ser repetitiva, defendendo independência técnica das equipes; outro diretor destacou a garantia do abastecimento diante da saída da Petrobras de elos da cadeia.",
+   "votos": []
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa; marcadores de falante do .md inicial (Artur Neto) são erro e foram descartados.",
+  "Atribuição dos votos longos do item 1 inferida pela ordem e por menções cruzadas: Amorelli (0:13), Cecchi (0:19), Oddone fecha (0:25); confiança baixa/media.",
+  "Presidente Décio Oddone inferido por mandatos.json (Diretor-Geral em jul/2019); não nomeado na legenda.",
+  "Relatores dos itens 5, 7 e 10 não identificados; relator do item 6 inferido como Amorelli (legenda: «outra mulher»).",
+  "Marina Abelha e Maria Forte Bonafé citadas no item 6 são servidoras, não diretoras.",
+  "Votos de quem só acompanha têm ts aproximado; nomes de empresas/campos podem estar errados (Petro Victor, Perícia, PGB/RPG Brasil, Oeste de Canoas).",
+  "Número do processo 266/2019 e valor do contrato (cerca de R$ 4,2 milhões) incertos na legenda."
+ ]
+}

@@ -1,0 +1,357 @@
+{
+ "meta": {
+  "video_id": "yZ9_mdcQM0A",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "999",
+  "data": "2019-10-31",
+  "formato": "híbrido (Rio de Janeiro e São Paulo)",
+  "presidente_da_sessao": "Décio Oddone (Diretor-Geral)",
+  "diretores_presentes": [
+   "Décio Oddone",
+   "Aurélio Amaral",
+   "Felipe Kury",
+   "Dirceu Amorelli"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Legenda muito ruidosa; sessão regulatória e administrativa. Encerramento com comentários sobre leilões da cessão onerosa e da 6ª rodada de partilha na semana seguinte."
+  ]
+ },
+ "itens": [
+  {
+   "id": "0",
+   "ts": "0:01:20",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Aprovação da ata da reunião anterior (nº 998)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Décio Oddone",
+   "resultado": "aprovada",
+   "resumo_voto": "Sem comentários; ata da RD 998 aprovada.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "aprova a ata",
+     "ts": "0:01:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "0:07:13",
+   "processo": "PA 995/2019",
+   "interessado": "SBM/SDP e GT interdisciplinar (com Ibama e Marinha)",
+   "assunto": "Proposta de regulamentação de descomissionamento de instalações de E&P de petróleo e gás, alienação e reversão de bens, obrigações remanescentes na exploração e devolução de áreas na produção (revisão das Resoluções ANP 25/2014, 27/2006 e 28/2006); consulta e audiência públicas",
+   "tema": [
+    "regulação normativa",
+    "descomissionamento",
+    "consulta pública",
+    "exploração e produção",
+    "devolução de áreas"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado (consulta pública de 45 dias, audiência pública e prorrogação do GT)",
+   "resumo_voto": "Relator vota por consulta pública de 45 dias e audiência pública sobre a minuta e por prorrogar o GT interdisciplinar até a conclusão do processo; sem óbices da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:07:13",
+     "confianca": "media",
+     "justificativa": "minuta traz avaliação comparativa de alternativas, prazos de 5 anos (mar) e 4 anos (terra) para o programa de descomissionamento e trabalho conjunto com Ibama e Marinha"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo, elogia equipes",
+     "ts": "0:17:20",
+     "confianca": "baixa",
+     "justificativa": "último regulamento do conjunto para destravar E&P, junto com garantias; dá clareza aos agentes em campos maduros"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo",
+     "ts": "0:17:50",
+     "confianca": "media",
+     "justificativa": "elogia o trabalho; cita conclusão da resolução de garantias até o fim do ano"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:17:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:18:35",
+   "processo": "PA 776/2019",
+   "interessado": "Brasoil Manati Exploração Petrolífera S.A. / Brasoil Coral Exploração Petrolífera Ltda.",
+   "assunto": "Autorização provisória de ato de incorporação que resulta em cessão de contratos de concessão",
+   "tema": [
+    "cessão de contrato",
+    "reorganização societária",
+    "exploração e produção"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado",
+   "resumo_voto": "Autoriza provisoriamente a transferência dos contratos de concessão por incorporação; sobrestá o processo por 180 dias; documentação em 30 dias após registro dos atos; autorização definitiva condicionada às exigências da ANP; sem óbices jurídicos da PF.",
+   "votos": [
+    {
+     "diretor": "não identificado",
+     "voto": "relator, aprova",
+     "ts": "0:18:35",
+     "confianca": "baixa",
+     "justificativa": "procedimento já amparado na Resolução ANP 785/2019; precedentes de cisão ITV e Fênix II"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo",
+     "ts": "0:25:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:25:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:25:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:26:00",
+   "processo": "",
+   "interessado": "Operadora do bloco 346 (11ª Rodada)",
+   "assunto": "Suspensão do contrato de concessão e restituição de prazo ao primeiro período exploratório do contrato do bloco 346 (11ª Rodada) por demora no licenciamento ambiental",
+   "tema": [
+    "exploração e produção",
+    "prazo exploratório",
+    "licenciamento ambiental",
+    "rodadas de licitação"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado com exclusão do item 3 do dispositivo",
+   "resumo_voto": "Proposta aprovada com exclusão de um item do dispositivo, por sugestão de diretor, com acordo dos demais.",
+   "votos": [
+    {
+     "diretor": "não identificado",
+     "voto": "relator, aprova",
+     "ts": "0:26:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "aprova com exclusão do item 3",
+     "ts": "0:31:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo com a sugestão de exclusão",
+     "ts": "0:31:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha",
+     "ts": "0:31:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:33:06",
+   "processo": "PA 846/2019 (número incerto na legenda)",
+   "interessado": "PetroRio (campo de Polvo, Bacia de Campos)",
+   "assunto": "Revisão do plano de desenvolvimento do campo de Polvo com redução de royalties (5%) para produção incremental; retorno de pedido de vista (inclusa extrapauta na RD 997)",
+   "tema": [
+    "redução de royalties",
+    "plano de desenvolvimento",
+    "Bacia de Campos",
+    "garantias de abandono",
+    "extrapauta"
+   ],
+   "relator": "não identificado",
+   "resultado": "não esclarecido na legenda (voto-vista pelo indeferimento; desfecho cortado)",
+   "resumo_voto": "Amorelli devolve vista e vota por indeferir a redução; pedido incompatível com Res. CNPE 17/2017 e Res. ANP 749/2018, sem minuta de termo aditivo, sem benefício comprovado à União e com garantias de abandono (cerca de 75 milhões de dólares) não constituídas.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "voto-vista: indefere",
+     "ts": "0:34:20",
+     "confianca": "alta",
+     "justificativa": "extrapauta indevida; investimentos já realizados; falta termo aditivo; inadimplência da garantia da RD 991/2015; manda SDP apresentar situação das garantias na próxima reunião"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:58:55",
+   "processo": "PA 816/2019",
+   "interessado": "Leilão de biodiesel",
+   "assunto": "Homologação do 69º leilão de biodiesel",
+   "tema": [
+    "biocombustíveis",
+    "leilão de biodiesel"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovada (homologação)",
+   "resumo_voto": "Homologação do resultado do leilão que garante abastecimento de 1/11 a 31/12/2019; sem comentários.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo",
+     "ts": "1:00:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha",
+     "ts": "1:00:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha",
+     "ts": "1:00:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:01:19",
+   "processo": "PA 811/2019",
+   "interessado": "Associação Brasileira de Normas Técnicas (ABNT)",
+   "assunto": "Credenciamento de firma inspetora para certificação da produção de biocombustíveis (Resolução ANP 758)",
+   "tema": [
+    "biocombustíveis",
+    "credenciamento",
+    "RenovaBio"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado",
+   "resumo_voto": "Relator vota pela aprovação do credenciamento; sem comentários.",
+   "votos": [
+    {
+     "diretor": "não identificado",
+     "voto": "relator, aprova",
+     "ts": "1:01:19",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo",
+     "ts": "1:03:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:04:21",
+   "processo": "PA 777/2019",
+   "interessado": "SPC",
+   "assunto": "Revisão da delegação de competências à Superintendência de Produção de Combustíveis, incluindo autorizar arrendamento ou cessão de instalações de refino e de processamento de gás natural (alteração da Portaria 447/2017)",
+   "tema": [
+    "delegação de competência",
+    "refino",
+    "processamento de gás natural",
+    "institucional"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovada",
+   "resumo_voto": "Aprova portaria delegando à SPC a prática de atos de autorização; retirada do circuito deliberativo 228/2019 a pedido de diretor; atos são reportados mensalmente à diretoria.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:04:21",
+     "confianca": "media",
+     "justificativa": "atualizar texto ao novo regulamento e incluir competência de mera formalidade; simplificação de processos"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "favorável",
+     "ts": "1:12:00",
+     "confianca": "media",
+     "justificativa": "delegação traz agilidade; propõe equilíbrio entre temas críticos e banais"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo, com ressalva",
+     "ts": "1:14:00",
+     "confianca": "baixa",
+     "justificativa": "lembra a lei de liberdade econômica e o papel do controle sobre o dia a dia"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:17:19",
+   "processo": "PA 536/2019",
+   "interessado": "ANP (TI)",
+   "assunto": "Contratação de serviços continuados de suporte à infraestrutura e operações de TIC, 12 meses, pregão eletrônico, referência de R$ 9.054.132,21",
+   "tema": [
+    "contratação administrativa",
+    "tecnologia da informação",
+    "institucional"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado",
+   "resumo_voto": "Aprova a contratação por 12 meses via pregão eletrônico; sem comentários.",
+   "votos": [
+    {
+     "diretor": "não identificado",
+     "voto": "relator, aprova",
+     "ts": "1:17:19",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo",
+     "ts": "1:18:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:18:55",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Exposições de assunto: relatório dos atos de delegação da SPD (P&D, setembro) e relatório dos atos da SPC (jul-set; 33 atos)",
+   "tema": [
+    "institucional",
+    "pesquisa e desenvolvimento",
+    "ofício de informação"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "apresentado, sem deliberação",
+   "resumo_voto": "Informes; sem votos.",
+   "votos": []
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática muito ruim: relatores de vários itens não identificados; presença de José Cesário Cecchi não confirmada, ele não foi listado.",
+  "Presidente (Oddone) inferido do mandato de Diretor-Geral em 2019, confiança media.",
+  "Votos de quem apenas acompanha são inferidos do contexto e com ts aproximado.",
+  "Item 4 (Polvo): desfecho não aparece na legenda; número do processo incerto.",
+  "Atribuição de relator em itens 7 e 9 baseada em chamadas da legenda e pode estar trocada."
+ ]
+}

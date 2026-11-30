@@ -1,0 +1,396 @@
+{
+ "meta": {
+  "video_id": "MnTO8kOmUbM",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "977",
+  "data": "2019-05-22",
+  "formato": "presencial",
+  "presidente_da_sessao": "Dirceu Amorelli (presidindo a sessão; Diretor-Geral Décio Oddone não aparece na legenda)",
+  "diretores_presentes": [
+   "Dirceu Amorelli",
+   "Aurélio Amaral",
+   "Felipe Kury"
+  ],
+  "ausentes": [
+   "Cesário Cecchi"
+  ],
+  "observacoes": [
+   "8 itens deliberados e 2 exposições de assunto; todos unânimes.",
+   "Abertura com aprovação da ata da reunião 976 e das resoluções de diretoria 305 a 324/2019."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:50",
+   "processo": "Recurso administrativo (subvenção econômica; número da proposta de ação ilegível)",
+   "interessado": "Petra Energia S.A.",
+   "assunto": "Recurso administrativo da Petra Energia sobre subvenção econômica; mantido em pauta para a próxima reunião por ausência do diretor Cesário Cecchi (relator)",
+   "tema": [
+    "recursos administrativos",
+    "exploração e produção"
+   ],
+   "relator": "Cesário Cecchi (ausente)",
+   "resultado": "adiado para a próxima reunião",
+   "resumo_voto": "Presidente da sessão propôs manter o assunto para deliberação na próxima reunião devido à ausência do relator; diretores concordaram.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "propõe manter em pauta (adiamento)",
+     "ts": "0:00:53",
+     "justificativa": "Ausência do diretor Cecchi, relator",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo com o adiamento",
+     "ts": "0:01:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo com o adiamento",
+     "ts": "0:01:05",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:01:10",
+   "processo": "Proposta de Ação 367/2019",
+   "interessado": "SEP/ANP",
+   "assunto": "Preços de referência do petróleo produzido em abril/2019, para cálculo de participações governamentais (Res. ANP 703/2017)",
+   "tema": [
+    "preços de referência do petróleo",
+    "participações governamentais",
+    "exploração e produção"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade (3 votos)",
+   "resumo_voto": "Aprova a publicação da resolução com os preços de referência de abril/2019; relatado em conjunto com o item 3.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:05:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:05:50",
+     "justificativa": "Brent de cerca de US$ 71/barril, câmbio 3,89; variação de preços e câmbio descritos; maior PRP em Parnaíba e menor em Santos (valores da legenda incertos)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:05:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:05:55",
+   "processo": "Proposta de Ação 368/2019",
+   "interessado": "SEP/ANP",
+   "assunto": "Preços de referência do gás natural de abril/2019, para participações governamentais",
+   "tema": [
+    "preços de referência do gás natural",
+    "participações governamentais",
+    "gás natural"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade (3 votos)",
+   "resumo_voto": "Aprova a publicação dos preços de referência do gás natural; maior preço em Peregrino, menor em Alto do Rodrigues (conforme legenda).",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:06:35",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:06:35",
+     "justificativa": "Metodologia por composição volumétrica de cada campo; variação do câmbio de 1,3%",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:06:35",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:06:50",
+   "processo": "Proposta de Ação (número ilegível; 2019)",
+   "interessado": "ANP; agências de informação de preços (Platts, Argus)",
+   "assunto": "Alteração da Res. ANP 40/2009, da Portaria ANP 206/2000 e do anexo I da Res. ANP 703/2017 para incluir a Argus como agência de informação de preços de referência",
+   "tema": [
+    "regulação normativa (resolução, consulta e audiência pública)",
+    "preços de referência",
+    "petróleo e gás natural"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade (3 votos)",
+   "resumo_voto": "Aprova a publicação da resolução incluindo a Argus ao lado da Platts, ampliando a concorrência entre prestadores; consulta e audiência públicas realizadas; Procuradoria sem óbices.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:10:43",
+     "confianca": "baixa",
+     "observacao": "O presidente da sessão sugeriu ponderar a limitação a Platts e Argus; esclarecido que outras agências (ex.: ligada a IHS) não coletam preços na Europa e poderão ser incorporadas depois"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:10:43",
+     "justificativa": "Maior concorrência entre agências de informação; audiência pública sugeriu correlação de códigos de produtos; parecer jurídico sem óbices",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:10:43",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:11:25",
+   "processo": "Proposta de Ação (número ilegível; 2019)",
+   "interessado": "Superintendência de Qualidade de Biocombustíveis; Petrobras; setor marítimo",
+   "assunto": "Alteração da Res. ANP 52/2010: teor máximo de enxofre de 0,5% em massa nos combustíveis marítimos (óleo diesel marítimo e óleos combustíveis marítimos) para embarcações sem sistema de limpeza de gases de escape, a partir de 1/1/2020 (IMO / MARPOL Anexo VI)",
+   "tema": [
+    "combustíveis marítimos",
+    "especificação de combustíveis",
+    "regulação normativa (resolução, consulta e audiência pública)",
+    "sustentabilidade / meio ambiente"
+   ],
+   "relator": "Aurélio Amaral (relator inferido pela legenda)",
+   "resultado": "aprovado por unanimidade (3 votos)",
+   "resumo_voto": "Aprova a alteração da especificação para atender à regra IMO 2020; Petrobras se manifestou positivamente sobre produzir o combustível; Procuradoria sem impedimento jurídico. Em debate: fiscalização recai sobre produtor, não sobre embarcação; sem previsão de impacto em fretes; resolução da gasolina em consulta com conclusão estimada em cerca de dois meses.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:16:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:16:20",
+     "justificativa": "Regra IMO limita enxofre a 0,5% em 2020; Brasil ratificou o Anexo VI da MARPOL; Petrobras consultada; consulta com 20 dias dado o prazo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:16:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:18:05",
+   "processo": "Propostas de Ação 318, 325, 339 e 344/2019 (planos de exploração)",
+   "interessado": "Shell (Saturno, Bacia de Santos, 5ª rodada de partilha); Petrobras (Dois Irmãos, Bacia de Campos, 4ª rodada; Uirapuru, Bacia de Santos, 4ª rodada; Três Marias, Bacia de Santos, 4ª rodada)",
+   "assunto": "Aprovação dos planos de exploração dos blocos Saturno, Dois Irmãos, Uirapuru e Três Marias em contratos de partilha de produção, relatados em bloco",
+   "tema": [
+    "contrato de partilha de produção",
+    "plano de exploração",
+    "exploração e produção",
+    "conteúdo local",
+    "pré-sal"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade (3 votos); quatro propostas",
+   "resumo_voto": "Aprova os quatro planos: pareceres técnicos da SEP (32, 40, 41 e 42/2019) atestam adequação; investimento de cerca de R$ 1,3 bilhão no programa exploratório mínimo 2019 a 2025 (legenda), com um poço por bloco; conteúdo local não avaliado nessa fase, por alteração editalícia a partir da 4ª rodada.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:21:50",
+     "confianca": "baixa",
+     "observacao": "Esclarecimento sobre conteúdo local pedido por membro da diretoria; explicado que não houve manifestação nesta fase"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:21:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:21:50",
+     "justificativa": "Planos adequados e dentro do prazo; programa exploratório mínimo conforme contrato; relato em bloco para ganhar tempo, com estudo de delegação de competência em curso",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:23:59",
+   "processo": "Proposta de Ação 374/2019 (extrapauta)",
+   "interessado": "Alvo Petro S.A. Extração de Petróleo e Gás Natural",
+   "assunto": "Autorização para construir nova unidade de processamento de gás natural (UPGN) em Mata de São João (BA), 500 mil m3/dia, gás vendido à Bahiagás, com gás dos campos Caburé e Cardeal Nordeste (legenda)",
+   "tema": [
+    "unidade de processamento de gás natural (UPGN)",
+    "gás natural",
+    "autorização de construção",
+    "novo mercado de gás"
+   ],
+   "relator": "Felipe Kury (relator inferido pela legenda)",
+   "resultado": "aprovado por unanimidade (3 votos)",
+   "resumo_voto": "Aprova a autorização de construção; extrapauta para acelerar o investimento; processo instruído com licenciamento ambiental e bombeiros; sem análise jurídica por ser matéria técnica. Diretores destacaram o caso como modelo de pequenos produtores no novo mercado de gás.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:28:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:28:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:28:30",
+     "justificativa": "Investimento novo, check list técnico cumprido, matéria de engenharia; modelo de nicho para abertura do mercado de gás",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:31:09",
+   "processo": "Proposta de Ação 259/2019",
+   "interessado": "UNESP e Fundação para o Desenvolvimento da UNESP (FUNDUNESP)",
+   "assunto": "Segundo termo aditivo ao contrato de coleta e análise físico-química de amostras de combustíveis (Programa de Monitoramento da Qualidade, bloco 2 SP/MS): prorrogação por 30 meses e reajuste de 4,05% (INPC)",
+   "tema": [
+    "contrato administrativo",
+    "qualidade de combustíveis",
+    "aditivo contratual",
+    "monitoramento da qualidade"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade (3 votos)",
+   "resumo_voto": "Aprova o aditivo: prazo mais 30 meses, valor global de cerca de R$ 4,2 milhões (legenda confusa), aproximadamente 20% abaixo do valor após a apostila de 2017, em linha com a diretriz de redução de gastos; Procuradoria sem óbice.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:34:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:34:15",
+     "justificativa": "Reajuste pelo INPC; valor global menor que o anterior; disponibilidade orçamentária atestada; parecer jurídico favorável",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:34:15",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:34:37",
+   "processo": "Exposição de assunto 42/2019 (relatório SEP de abril/2019)",
+   "interessado": "SEP/ANP",
+   "assunto": "Atos administrativos da SEP em abril/2019; destaque para revisão da Res. ANP 30/2014 (plano de avaliação de descoberta) e estatísticas de blocos em concessão",
+   "tema": [
+    "exposição de assunto",
+    "exploração e produção",
+    "plano de avaliação de descoberta",
+    "regulação normativa (resolução, consulta e audiência pública)"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "exposição; sem deliberação",
+   "resumo_voto": "Informe: norma terá dois regimes (complexo e simplificado para bacias terrestres maduras), reduzirá a extinção automática do contrato por falta de comunicação e admitirá avaliação sem poço obrigatório; 323 blocos sob concessão, 98 suspensos, 44 operadores (legenda).",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, expõe",
+     "ts": "0:34:40",
+     "justificativa": "Apresentação de atos da SEP, estatísticas e revisão da Res. 30/2014",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:38:56",
+   "processo": "Exposição de assunto 38/2019 (relatório SPD de abril/2019)",
+   "interessado": "SPD/ANP (Superintendência de Pesquisa e Desenvolvimento Tecnológico)",
+   "assunto": "Atos administrativos da SPD em abril/2019: seis atos, 11 autorizações, cerca de R$ 54 milhões",
+   "tema": [
+    "exposição de assunto",
+    "pesquisa e desenvolvimento",
+    "investimento em P&D"
+   ],
+   "relator": "Dirceu Amorelli (na ausência de Cesário Cecchi)",
+   "resultado": "exposição; sem deliberação",
+   "resumo_voto": "Informe; registros finais sobre palestra do superintendente Marcelo Castilho em Houston e apresentação do RenovaBio em Nova York.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, expõe",
+     "ts": "0:38:56",
+     "justificativa": "Expõe em resumo os atos da SPD na ausência do diretor Cecchi",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "sem deliberação (comentários finais)",
+     "ts": "0:39:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "sem deliberação (comentários finais)",
+     "ts": "0:40:30",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "1",
+   "motivo": "Recurso da Petra Energia adiado para a próxima reunião por ausência do relator Cesário Cecchi"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros: o número da reunião aparece como 1977 e o ano como 2009; adotados 977 e 2019 pelo título.",
+  "Quem preside a sessão é Dirceu Amorelli; Décio Oddone (Diretor-Geral) não é citado e foi tratado como não identificado quanto à presença.",
+  "Falantes inferidos: relatores dos itens 5 e 7 e nomes (Aurélio Amaral, Felipe Kury) inferidos pelo contexto (legenda traz 'hélio', 'philippe'); confiança media.",
+  "Votos de quem apenas concorda (de acordo) têm ts aproximado e confiança baixa.",
+  "Números de propostas de ação dos itens 1 e 4 e valores monetários ilegíveis ou incertos.",
+  "Convenção de presidente: voto atribuído a Dirceu Amorelli por ser quem conduz a sessão, com confiança media."
+ ]
+}

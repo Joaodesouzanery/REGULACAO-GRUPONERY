@@ -1,0 +1,151 @@
+{
+  "meta": {"video_id": "eeHj24RkHLs", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1023", "data": "2020-10-01", "formato": "videoconferência",
+    "presidente_da_sessao": "Raphael Moura (Diretor-Geral)",
+    "diretores_presentes": ["Raphael Moura", "José Gutman", "Cesário Cecchi", "Felipe Kury"],
+    "ausentes": ["Dirceu Amorelli"],
+    "observacoes": ["Amorelli ausente por questões particulares; decisões com quatro diretores.", "Aprovação da ata da 1022ª reunião e das resoluções de circuitos deliberativos no início (sem item próprio).", "José Gutman volta como diretor substituto (assumiu na sexta-feira anterior); Raphael Moura conduz a segunda reunião como Diretor-Geral.", "Itens retirados de pauta: PA 92/2020 (cessão de contrato), PA 391/2020 (refinaria) e PA 524/2020 (tarifa gasoduto Bolívia-Brasil, volta na quinta seguinte).", "Encerrada ao fim da sessão (~1h45)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:24",
+      "processo": "48610.213130/2019", "interessado": "SPC (Superintendência de Produção de Combustíveis)",
+      "assunto": "Minuta de resolução que regulamenta a atividade de produção de derivados de petróleo e gás natural (unifica refino, processamento de gás natural, formulação de gasolina/diesel e produção em centrais petroquímicas; revoga 11 atos): audiência pública precedida de consulta pública de 45 dias",
+      "tema": ["regulação normativa (resolução, consulta e audiência pública)", "refino", "processamento de gás natural", "simplificação regulatória / redução de custos"],
+      "relator": "José Gutman", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Unificação de quatro atividades em uma resolução; dispensa de autorização de construção, capital social mínimo e outros documentos; testes com hidrocarbonetos antes da autorização de operação; coprocessamento de óleos vegetais; acesso de terceiros a UPGNs e refinarias por prestação de serviço; requisitos na transferência de titularidade de refinarias. Procuradoria sem óbices.",
+      "votos": [
+        {"diretor": "José Gutman", "voto": "relator, aprova consulta e audiência pública de 45 dias", "ts": "0:28:07", "justificativa": "minimizar barreiras ao investimento e reduzir custos regulatórios; consolidação de normas antigas (Decreto 10.139)", "confianca": "alta"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo", "ts": "0:28:38", "justificativa": "parabeniza a consolidação de 11 atos em uma resolução", "confianca": "alta"},
+        {"diretor": "Felipe Kury", "voto": "de acordo, com ressalva", "ts": "0:29:10", "justificativa": "simplificação traz economicidade; preocupação com a dispensa de capital mínimo para formuladores de produtos regulados, a ser avaliada na consulta", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "de acordo, aprova", "ts": "0:31:20", "justificativa": "regulação moderna; inovações como transferência de titularidade e acesso de terceiros; abrir à manifestação da sociedade", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:36:23",
+      "processo": "48610.201961/2020", "interessado": "SDL (Superintendência de Distribuição e Logística)",
+      "assunto": "PA 432/2020: alteração da Resolução ANP 43/2009 e correlatas para permitir venda direta de etanol hidratado de usinas a postos revendedores, via figura do distribuidor de etanol vinculado; consulta e audiência pública de 45 dias",
+      "tema": ["etanol hidratado / venda direta", "distribuição de combustíveis", "regulação normativa (consulta pública, AIR)", "tributação / Resolução CNPE 2/2020"],
+      "relator": "Felipe Kury", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Distribuidor vinculado, controlado pelo produtor, mantém ponto de arrecadação tributária e evita desequilíbrio concorrencial (perda estimada de R$ 2,17 bi/ano sem ajuste); atende premissas da Resolução CNPE 2/2020; AIR e workshops realizados; Procuradoria sem óbice, recomendando provocar Confaz e PGFN na consulta.",
+      "votos": [
+        {"diretor": "Felipe Kury", "voto": "relator, aprova consulta e audiência pública de 45 dias", "ts": "0:55:00", "justificativa": "flexibilizar a venda preservando isonomia tributária e concorrencial entre agentes", "confianca": "alta"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo", "ts": "0:55:15", "confianca": "media"},
+        {"diretor": "José Gutman", "voto": "de acordo com o relator", "ts": "0:55:20", "justificativa": "parabeniza a equipe da SDL", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "de acordo, aprova", "ts": "0:55:50", "justificativa": "abertura de mercado com flexibilização possível do ponto de vista tributário; submissão ao escrutínio público", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:56:45",
+      "processo": "48610.214892/2020", "interessado": "SIM (Superintendência de Infraestrutura e Movimentação)",
+      "assunto": "PA 561/2020: consulta prévia de 45 dias sobre o documento «Modelo conceitual do mercado de gás natural na esfera de competência da União: comercialização, carregamento e balanceamento» (subsídio à revisão das Resoluções ANP 52/2011 e 51/2013)",
+      "tema": ["gás natural / novo mercado de gás", "regulação normativa (consulta prévia)", "comercialização e carregamento de gás"],
+      "relator": "Cesário Cecchi", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Primeira etapa da revisão dos regulamentos de comercialização e carregamento; documento não passou pela Procuradoria por não ser minuta de ato normativo; comentários consolidados e publicados em até 30 dias.",
+      "votos": [
+        {"diretor": "Cesário Cecchi", "voto": "relator, aprova consulta prévia de 45 dias", "ts": "0:57:30", "justificativa": "acolhe recomendação da área técnica", "confianca": "alta"},
+        {"diretor": "José Gutman", "voto": "de acordo", "ts": "1:03:20", "confianca": "alta"},
+        {"diretor": "Felipe Kury", "voto": "de acordo", "ts": "1:03:36", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "de acordo, aprova", "ts": "1:03:40", "justificativa": "lembra que, após os subsídios, as resoluções irão a consulta e audiência públicas", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4", "ts": "1:04:00",
+      "processo": "48610.216199/2019", "interessado": "SPL (Superintendência de Promoção de Licitações); contrato de concessão 48610.009494/2003",
+      "assunto": "PA 92/2020: cessão de contrato de concessão; retirado de pauta para complementação da instrução",
+      "tema": ["cessão de contrato de concessão", "exploração e produção"],
+      "relator": "José Gutman", "resultado": "retirado de pauta para complementar instrução processual",
+      "resumo_voto": "Relator pediu retirada para a área técnica complementar a instrução; demais diretores concordaram.",
+      "votos": [
+        {"diretor": "José Gutman", "voto": "relator, retira de pauta", "ts": "1:04:20", "confianca": "alta"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo com a retirada", "ts": "1:04:30", "confianca": "alta"},
+        {"diretor": "Felipe Kury", "voto": "de acordo com a retirada", "ts": "1:04:35", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "de acordo com a retirada", "ts": "1:04:40", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "5", "ts": "1:05:30",
+      "processo": "48610.205253/2019; 48610.205262/2019; 48610.205286/2019", "interessado": "Petra Energia S.A. (cedente) e Tucano Sul Exploração e Produção de Petróleo e Gás Ltda. (cessionária); parceira Mico Brasil",
+      "assunto": "PA 563/2020: cessão compulsória de 17 contratos de concessão (blocos da 11ª rodada, bacias de Tucano Sul/Recôncavo e outras) da Petra para a Tucano Sul; pedido negado",
+      "tema": ["cessão de contrato de concessão", "extinção de contrato por inadimplemento", "exploração e produção", "indício de negócio simulado"],
+      "relator": "José Gutman", "resultado": "aprovado por unanimidade (negada a cessão; contratos extintos onde a Petra é única concessionária)",
+      "resumo_voto": "Negar autorização de cessão (indícios de simulação, Procuradoria sem óbice à denegação); extinguir contratos em que a Petra é a única concessionária; notificar a Mico Brasil para manifestar interesse em assumir a posição nos contratos PPB-M-62 e PPB-M-729, mantidos suspensos; contratos T-139 e T-147, objeto de penhor judicial, em proposta específica em 60 dias.",
+      "votos": [
+        {"diretor": "José Gutman", "voto": "relator, nega a cessão e extingue contratos", "ts": "1:08:00", "justificativa": "inadimplemento absoluto da Petra e indícios de burla à associação compulsória, com parecer da Procuradoria", "confianca": "alta"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo", "ts": "1:14:00", "confianca": "media"},
+        {"diretor": "Felipe Kury", "voto": "de acordo com o relator", "ts": "1:14:10", "justificativa": "diante da impossibilidade jurídica da cessão, só resta a extinção; blocos voltam à oferta permanente", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "de acordo, aprova", "ts": "1:17:30", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "6", "ts": "1:19:18",
+      "processo": "48610.210775/2019", "interessado": "Petra Energia S.A.",
+      "assunto": "PA 539/2020: recurso administrativo da Petra contra decisão da SEP que negou prorrogação de 30 dias para renovar garantias financeiras de oito contratos (T-148, 149, 150, 155, 157, 158, 168, 173 da 11ª rodada); cancelada por perda de objeto",
+      "tema": ["recursos administrativos", "garantias financeiras", "exploração e produção"],
+      "relator": "Cesário Cecchi", "resultado": "proposta cancelada por perda de objeto (contratos extintos no item anterior)",
+      "resumo_voto": "A área técnica recomendava negar provimento; como a PA 563/2020 já extinguiu os contratos, o relator solicitou o cancelamento.",
+      "votos": [
+        {"diretor": "Cesário Cecchi", "voto": "relator, solicita cancelamento por perda de objeto", "ts": "1:19:30", "confianca": "alta"},
+        {"diretor": "José Gutman", "voto": "de acordo", "ts": "1:22:00", "confianca": "alta"},
+        {"diretor": "Felipe Kury", "voto": "de acordo", "ts": "1:22:05", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "de acordo, aprova o cancelamento", "ts": "1:22:15", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "7", "ts": "1:23:30",
+      "processo": "48610.204699/2020", "interessado": "empresa solicitante (nome ilegível na legenda; refinaria em Coroados/SP, 12.500 bbl/dia)",
+      "assunto": "PA 391/2020: autorização para construção de refinaria de petróleo em Coroados (SP); retirado de pauta",
+      "tema": ["autorização de refinaria", "refino"],
+      "relator": "José Gutman", "resultado": "retirado de pauta para complementar instrução processual",
+      "resumo_voto": "Retorno à SPC para complementar a instrução.",
+      "votos": [
+        {"diretor": "José Gutman", "voto": "relator, retira de pauta", "ts": "1:24:00", "confianca": "alta"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo", "ts": "1:24:10", "confianca": "alta"},
+        {"diretor": "Felipe Kury", "voto": "de acordo", "ts": "1:24:15", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "de acordo com o retorno", "ts": "1:24:20", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "8", "ts": "1:24:50",
+      "processo": "48610.204264/2020", "interessado": "SIM; Transportadora Brasileira Gasoduto Bolívia-Brasil (TBG)",
+      "assunto": "PA 524/2020: definição da tarifa praticada no Gasoduto Bolívia-Brasil para valoração da base regulatória de ativos (chamada pública 1/2019); retirado de pauta para retorno na quinta-feira seguinte",
+      "tema": ["transporte de gás natural", "tarifa de transporte / TBG", "regulação econômica"],
+      "relator": "Cesário Cecchi", "resultado": "retirado de pauta; a deliberar na próxima reunião",
+      "resumo_voto": "Despacho do superintendente anexado ao processo no mesmo dia (cerca de 12h39); relator pede retirada para dar tempo aos diretores de conhecê-lo.",
+      "votos": [
+        {"diretor": "Cesário Cecchi", "voto": "relator, retira de pauta", "ts": "1:25:20", "justificativa": "dar tempo aos diretores para analisar o despacho anexado no dia", "confianca": "alta"},
+        {"diretor": "José Gutman", "voto": "de acordo", "ts": "1:26:20", "confianca": "alta"},
+        {"diretor": "Felipe Kury", "voto": "de acordo", "ts": "1:26:25", "justificativa": "agradece a flexibilidade para apreciar tema importante", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "de acordo com a retirada", "ts": "1:26:50", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "9", "ts": "1:27:18",
+      "processo": "48610.222957/2019", "interessado": "STI (Superintendência de Tecnologia da Informação)",
+      "assunto": "PA 205/2020: pregão eletrônico para aquisição de 160 notebooks com garantia on-site de 60 meses (valor estimado ~R$ 1,755 mi), com contratação condicionada ao registro de preços do Ministério da Economia; ajuste do PDTI/PGC (80 para 160 notebooks, menos desktops)",
+      "tema": ["administrativo / tecnologia da informação", "licitação"],
+      "relator": "Raphael Moura", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aumento motivado pelo trabalho remoto na pandemia e 234 notebooks com garantia vencida; recomendação da auditoria de preferir compra centralizada, sem descartar a própria; cláusula de rescisão excluída do edital; Procuradoria de acordo.",
+      "votos": [
+        {"diretor": "Raphael Moura", "voto": "relator, aprova", "ts": "1:28:30", "justificativa": "necessidade de equipamentos em 2020 e salvaguarda caso o registro de preços do ME não se concretize ou não seja vantajoso", "confianca": "alta"},
+        {"diretor": "José Gutman", "voto": "de acordo", "ts": "1:35:45", "confianca": "alta"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo", "ts": "1:35:50", "confianca": "alta"},
+        {"diretor": "Felipe Kury", "voto": "de acordo", "ts": "1:35:55", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "4", "processo": "48610.216199/2019", "motivo": "PA 92/2020, cessão de contrato de concessão: complementar instrução"},
+    {"id": "7", "processo": "48610.204699/2020", "motivo": "PA 391/2020, refinaria em Coroados/SP: complementar instrução"},
+    {"id": "8", "processo": "48610.204264/2020", "motivo": "PA 524/2020, tarifa do Gasoduto Bolívia-Brasil: retorno na semana seguinte"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros; números de processos e contratos podem estar incorretos (numeração 48610 inferida dos fragmentos).",
+    "A legenda só traz um marcador de tempo no texto; os ts foram aproximados a partir da transcrição com tempos, e os de quem apenas acompanha o relator são estimados (confiança media).",
+    "O Diretor-Geral Raphael Moura (grafado Rafael na legenda) conduz a sessão e vota por último; atribuição inferida do contexto (fala de posse como DG e boas-vindas), não confirmada em mandatos.json. A marcação {Artur Neto} na legenda é falha de identificação de falante e foi ignorada.",
+    "Gutman aparece como «diretor guttmann» e Kury como «Cury/Coelho» na legenda; identificados pelo contexto.",
+    "Itens 4, 7 e 8 tiveram apenas a retirada de pauta, sem mérito. Item 5: lista de blocos e contratos reproduzida de forma incompleta.",
+    "Ata e resoluções de circuitos deliberativos aprovadas no início, sem item individual."
+  ]
+}

@@ -1,0 +1,463 @@
+{
+ "meta": {
+  "video_id": "kFGc0GzznpM",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "991",
+  "data": "2019-09-05",
+  "formato": "presencial no Rio de Janeiro, com Aurélio Amaral e Dirceu Amorelli por videoconferência (conforme legenda; incerto)",
+  "presidente_da_sessao": "Felipe Kury (Diretor-Geral substituto)",
+  "diretores_presentes": [
+   "Felipe Kury",
+   "Aurélio Amaral",
+   "Dirceu Amorelli"
+  ],
+  "ausentes": [
+   "Décio Oddone",
+   "Cesário Cecchi"
+  ],
+  "observacoes": [
+   "Houve recesso de 15 minutos antes das extrapautas; sessão reservada ao final, não coberta.",
+   "Encerramento com debate sobre reestruturação da agência diante do desinvestimento da Petrobras."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:54",
+   "processo": "Proposta de Ação 0432/2019",
+   "interessado": "Superintendência de Biocombustíveis e Qualidade",
+   "assunto": "Consulta e audiência pública: revisão da Resolução ANP 18/2004 (especificação e controle de qualidade do GLP)",
+   "tema": [
+    "abastecimento",
+    "GLP",
+    "regulação normativa",
+    "consulta pública"
+   ],
+   "relator": "Dirceu Amorelli (incerto)",
+   "resultado": "mantido em pauta (adiado)",
+   "resumo_voto": "Relator pediu que o item continuasse em pauta para debate na reunião seguinte; sem objeções.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "pede continuidade em pauta",
+     "ts": "0:01:54",
+     "confianca": "media",
+     "justificativa": "precisa de mais debate na próxima reunião"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:02:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "0:02:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:03:03",
+   "processo": "Proposta de Ação 10482/2019 (grafia da legenda incerta)",
+   "interessado": "Superintendência de Biocombustíveis e Qualidade",
+   "assunto": "Consulta e audiência pública: minutas que consolidam obrigações de envio de dados e certificados de qualidade de combustíveis e retiram essa obrigação das resoluções de especificação",
+   "tema": [
+    "abastecimento",
+    "qualidade de combustíveis",
+    "regulação normativa",
+    "consulta pública",
+    "simplificação / custo regulatório"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade (consulta e audiência pública)",
+   "resumo_voto": "Voto pela realização de consulta e audiência pública de 45 dias; obrigação hoje dispersa em 12 atos, envio por planilha e e-mail; novo sistema informatizado, sem criar obrigações novas.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:03:30",
+     "confianca": "alta",
+     "justificativa": "padroniza e simplifica o envio de dados de qualidade (hoje cerca de 970 planilhas mensais), reduz custo regulatório e dá segurança à informação"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:09:10",
+     "confianca": "media",
+     "justificativa": "parabeniza a simplificação; avanço na inserção dos biocombustíveis"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:09:40",
+     "confianca": "media",
+     "justificativa": "elogia a redução de custo regulatório"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:11:23",
+   "processo": "Proposta de Ação 0546/2019",
+   "interessado": "Superintendência de Conteúdo Local",
+   "assunto": "Alteração da Resolução ANP 25/2016: revogação do art. 22 (cobrança pelo serviço de acreditação de organismos de certificação de conteúdo local) por recomendação da Procuradoria",
+   "tema": [
+    "conteúdo local",
+    "regulação normativa",
+    "custo regulatório",
+    "institucional / procuradoria"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Revoga art. 22 e dispositivos correlatos (preço público sem previsão legal, Parecer 647/2019); sem nova consulta pública, pois a revogação não afeta direitos.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:13:00",
+     "confianca": "alta",
+     "justificativa": "atender recomendação da PFE/ANP; cobrança sem previsão legal"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:16:40",
+     "confianca": "media",
+     "justificativa": "elimina custo regulatório; cobrança compulsória por atividade da própria agência não faz sentido"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "0:16:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:17:27",
+   "processo": "Proposta de Ação 10587/2018",
+   "interessado": "Panergy (operadora do campo; nome incerto na legenda), Superintendência de Desenvolvimento da Produção",
+   "assunto": "Avaliação do cumprimento do Programa de Trabalho Inicial do campo de Morro do Barro (Bacia de Camamu)",
+   "tema": [
+    "exploração e produção",
+    "programa de trabalho inicial",
+    "fiscalização e sanções (multa)",
+    "concessão"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Considera cumpridas 127 das 140 unidades de trabalho transferidas à fase de produção; determina à operadora o pagamento de R$ 130 mil à União pelas 3 unidades não executadas, em 90 dias.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:18:00",
+     "confianca": "alta",
+     "justificativa": "área técnica concluiu pelo cumprimento de 127 de 140 UTs; multa pelas restantes"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:24:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:24:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:25:21",
+   "processo": "Exposição de Assunto 10054/2019",
+   "interessado": "Superintendência de Desenvolvimento da Produção",
+   "assunto": "Atos praticados por delegação de competência pela SDP em junho de 2019",
+   "tema": [
+    "exploração e produção",
+    "atos delegados",
+    "institucional"
+   ],
+   "relator": "Aurélio Amaral (incerto)",
+   "resultado": "exposto, sem deliberação",
+   "resumo_voto": "Relato rotineiro de despachos (antecipação de produção, queima de gás, abandono) praticados pela SDP em junho; sem comentários.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, expõe",
+     "ts": "0:25:30",
+     "confianca": "baixa",
+     "justificativa": "atos rotineiros"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:27:14",
+   "processo": "Exposição de Assunto 10066/2019",
+   "interessado": "Superintendência de Desenvolvimento da Produção",
+   "assunto": "Atos praticados por delegação de competência pela SDP em julho de 2019",
+   "tema": [
+    "exploração e produção",
+    "atos delegados",
+    "institucional"
+   ],
+   "relator": "Aurélio Amaral (incerto)",
+   "resultado": "exposto, sem deliberação",
+   "resumo_voto": "Mesmo formato, referente a julho; sem destaques.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, expõe",
+     "ts": "0:27:20",
+     "confianca": "baixa",
+     "justificativa": "atos rotineiros"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:28:31",
+   "processo": "Exposição de Assunto 10065/2019",
+   "interessado": "Superintendência de Exploração",
+   "assunto": "Atos praticados por delegação de competência (Portaria 4011) pela superintendência de exploração",
+   "tema": [
+    "exploração e produção",
+    "atos delegados",
+    "institucional"
+   ],
+   "relator": "Cesário Cecchi (citado na legenda; incerto)",
+   "resultado": "exposto, sem deliberação",
+   "resumo_voto": "Relato dos atos; sem destaques nem comentários.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, expõe",
+     "ts": "0:28:40",
+     "confianca": "baixa",
+     "justificativa": "sem destaque maior"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:29:30",
+   "processo": "Exposição de Assunto 10067/2019",
+   "interessado": "Superintendência de Participações Governamentais",
+   "assunto": "Publicação dos preços de referência do petróleo e do gás natural produzidos em junho de 2019 (participações governamentais); apresentação do cálculo do preço de referência do gás natural",
+   "tema": [
+    "participações governamentais",
+    "gás natural",
+    "preço de referência",
+    "transparência"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "exposto, sem deliberação",
+   "resumo_voto": "Superintendente de Participações Governamentais (Rúben Freitas, nome por legenda) explicou o cálculo pelo Decreto 2.705/98 e Resolução ANP 40/2009; só cerca de 15% do gás é tributado por preço de venda. Kury destacou o simulador de royalties no site.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, expõe",
+     "ts": "0:29:40",
+     "confianca": "alta",
+     "justificativa": "dá publicidade e passa pelo crivo da diretoria o preço de referência delegado à área"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "comenta",
+     "ts": "0:44:30",
+     "confianca": "media",
+     "justificativa": "importante esclarecer ao público a contabilização das participações governamentais; cita simulador para municípios"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:46:30",
+   "processo": "Proposta de Ação 10666/2019",
+   "interessado": "Superintendência de Licitações",
+   "assunto": "Constituição da Comissão Especial de Licitação da 6ª Rodada de Partilha de Produção e da Rodada do Excedente da Cessão Onerosa",
+   "tema": [
+    "licitação / rodadas",
+    "partilha de produção",
+    "cessão onerosa",
+    "exploração e produção",
+    "institucional"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Autoriza a comissão com cinco membros efetivos (três da ANP, duas representantes da sociedade) e dois suplentes; procurador federal acompanha as sessões.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:47:00",
+     "confianca": "alta",
+     "justificativa": "composição conforme regimento interno da ANP; comissão conduz a fase externa das licitações"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "0:51:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:51:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:52:12",
+   "processo": "Proposta de Ação 10091/2018",
+   "interessado": "Superintendência de Fiscalização e Qualidade; associação das distribuidoras de asfalto",
+   "assunto": "Acordo de cooperação entre ANP e associação das empresas distribuidoras de asfalto",
+   "tema": [
+    "asfalto",
+    "acordo de cooperação",
+    "abastecimento"
+   ],
+   "relator": "Aurélio Amaral (incerto)",
+   "resultado": "mantido em pauta (adiado)",
+   "resumo_voto": "Mantido em pauta a pedido de um diretor que queria uma apresentação não realizada nas duas reuniões anteriores.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo com manter em pauta",
+     "ts": "0:52:20",
+     "confianca": "media",
+     "justificativa": "atender pedido de apresentação prévia"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:10:09",
+   "processo": "Proposta de Ação 0503/2019 (extrapauta)",
+   "interessado": "Superintendência de Fiscalização",
+   "assunto": "Contratação por pregão eletrônico de veículos com motoristas para apoio à fiscalização do abastecimento (núcleo do Rio de Janeiro, também ES); valor estimado R$ 2.588.573,30, 24 meses",
+   "tema": [
+    "contratação administrativa",
+    "fiscalização e sanções",
+    "pregão eletrônico"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Autoriza o pregão eletrônico de menor preço global; extrapauta pela proximidade do vencimento dos contratos.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "1:10:30",
+     "confianca": "alta",
+     "justificativa": "serviço essencial à fiscalização; parecer jurídico favorável (Parecer 739/2019)"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:18:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "1:18:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:18:30",
+   "processo": "Proposta de Ação 0502/2019 (extrapauta)",
+   "interessado": "Superintendência de Fiscalização",
+   "assunto": "Contratação por pregão eletrônico de veículos com motoristas para o núcleo de fiscalização de São Paulo (e Paraná); valor estimado R$ 4.061.378,88",
+   "tema": [
+    "contratação administrativa",
+    "fiscalização e sanções",
+    "pregão eletrônico"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Mesmo modelo do item anterior; 374 mil km anuais estimados; Parecer jurídico 753/2019 favorável.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "1:18:40",
+     "confianca": "alta",
+     "justificativa": "serviço acessório essencial à fiscalização"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:20:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "1:20:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "1:20:56",
+   "processo": "Proposta de Ação 0684/2019 (extrapauta)",
+   "interessado": "Superintendência de Produção de Combustíveis",
+   "assunto": "Nomeações e exonerações de cargos comissionados na superintendência de produção de combustíveis (reforço da SPL)",
+   "tema": [
+    "gestão de pessoas",
+    "institucional",
+    "rodadas de licitação"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Realocação de servidores para reforçar a área ante a carga das rodadas e do desinvestimento da Petrobras.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:21:00",
+     "confianca": "alta",
+     "justificativa": "reforço de equipe devido às rodadas e desinvestimento da Petrobras"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:25:00",
+     "confianca": "media",
+     "justificativa": "ressalva que se trata de sacrifício da área, justificado por prioridade"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "1:25:10",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros: relator dos itens 1, 5, 6, 7 e 10 incerto; ausentes (Oddone, Cecchi) inferidos da fala de abertura.",
+  "Quem diz diretor Hélio na legenda foi lido como Aurélio Amaral.",
+  "Votos de quem apenas acompanha têm ts aproximado e confiança média ou baixa.",
+  "Presidente da sessão: Kury, Diretor-Geral substituto, dito na abertura.",
+  "Sessão reservada não analisada."
+ ]
+}

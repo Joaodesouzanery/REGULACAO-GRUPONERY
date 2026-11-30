@@ -1,0 +1,487 @@
+{
+ "meta": {
+  "video_id": "fhPYZ0nJ4YA",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1025",
+  "data": "2020-10-22",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Raphael Moura (Diretor-Geral interino)",
+  "diretores_presentes": [
+   "Raphael Moura",
+   "Dirceu Amorelli",
+   "José Gutman",
+   "Felipe Kury"
+  ],
+  "ausentes": [
+   "Cesário Cecchi (férias)"
+  ],
+  "observacoes": [
+   "Iniciada às 14h; ata da 1024ª aprovada.",
+   "9 itens deliberados e 2 retirados de pauta (17ª rodada pelo relator; instrução normativa de processo decisório pelo Diretor-Geral interino).",
+   "Encerramento menciona os diretores sabatinados Almirante Saboia e Symone Araújo, que se juntariam em breve à diretoria."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:02:32",
+   "processo": "486.10212/2020-62 (grafia incerta)",
+   "interessado": "SPG - Superintendência de Participações Governamentais",
+   "assunto": "Proposta de ação 482/2020: consulta e audiência públicas sobre minuta de resolução que regulamenta a redução da alíquota de royalties para campos de empresas de pequeno e médio porte",
+   "tema": [
+    "participações governamentais / royalties",
+    "exploração e produção (campos de pequeno e médio porte)",
+    "regulação normativa (consulta pública)",
+    "CNPE"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade, com consulta pública ampliada de 45 para 90 dias",
+   "resumo_voto": "Relator propôs consulta de 60 dias; debate levou a 90 dias, com apresentação intermediária da área à diretoria em dezembro; PFE sem óbice.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova minuta e consulta; inicialmente sugere 60 dias, depois aceita 90",
+     "ts": "0:07:30",
+     "confianca": "media",
+     "justificativa": "consulta mais longa dá mais participação, sobretudo por eleições municipais e fim de ano"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo; apoia ampliação do prazo e o mérito",
+     "ts": "0:15:46",
+     "confianca": "alta",
+     "justificativa": "prazo maior permite participação social mais adequada; lei fixa mínimo de 45 dias"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo; sugere 45 dias com possível prorrogação, depois aceita 90 dias",
+     "ts": "0:17:13",
+     "confianca": "alta",
+     "justificativa": "tema atrai atenção; fim de ano; ponto de checagem em dezembro"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "de acordo; coaduna com prazo maior",
+     "ts": "0:21:13",
+     "confianca": "media",
+     "justificativa": "ampliar a consulta alonga a concretização, mas a preocupação dos novos entrantes é legítima"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:27:25",
+   "processo": "486.1000/6829-2018 (grafia incerta)",
+   "interessado": "SEP - Superintendência de Exploração (Marina Abelha)",
+   "assunto": "Proposta de ação 530/2020: nova minuta de revisão da Resolução ANP 30/2014 (plano de avaliação de descobertas, relatório final de avaliação e declaração de comercialidade); cancela audiência anterior suspensa e abre consulta de 45 dias",
+   "tema": [
+    "exploração e produção",
+    "plano de avaliação de descobertas (PAD)",
+    "declaração de comercialidade",
+    "regulação normativa (consulta pública)",
+    "TCU"
+   ],
+   "relator": "Raphael Moura",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Cancelar a audiência da RD 768/2019 (suspensa pela RD 195/2020 na pandemia) e submeter nova minuta a consulta pública de 45 dias; destaques: dispensa de novo poço, parâmetros econômicos (VPL, TIR), simplificação.",
+   "votos": [
+    {
+     "diretor": "Raphael Moura",
+     "voto": "relator, aprova",
+     "ts": "0:40:30",
+     "confianca": "alta",
+     "justificativa": "três pontos: desnecessidade de novo poço, clareza dos parâmetros econômicos, simplificação administrativa"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo com o relator",
+     "ts": "0:41:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo; parabeniza a equipe",
+     "ts": "0:41:30",
+     "confianca": "media",
+     "justificativa": "importância do PAD para o acompanhamento da exploração"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo; parabeniza a equipe",
+     "ts": "0:42:30",
+     "confianca": "media",
+     "justificativa": "proposta objetiva que traz aprimoramento significativo ao setor"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:44:07",
+   "processo": "486.10204/049-2020 (grafia incerta)",
+   "interessado": "SCL - Superintendência de Conteúdo Local",
+   "assunto": "Proposta de ação 569/2020: alteração do regulamento técnico do relatório de gastos trimestrais com exploração e produção (anexo da Portaria ANP 180/2003), dispensando entrega de relatórios já cobertos pelo relatório de conteúdo local",
+   "tema": [
+    "conteúdo local",
+    "simplificação / redução de custo regulatório",
+    "regulação normativa"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dispensa de relatório de gastos trimestrais para quem já apresenta relatório de conteúdo local (Res. 27/2016 e Res. 723/2018); simplificação.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:44:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo; elogia a simplificação",
+     "ts": "0:47:21",
+     "confianca": "alta",
+     "justificativa": "racionaliza burocracia e otimiza o tempo da ANP e dos concessionários"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:48:58",
+     "confianca": "alta",
+     "justificativa": "favorável à simplificação de processo muito robusto"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "de acordo",
+     "ts": "0:49:26",
+     "confianca": "media",
+     "justificativa": "medida de simplificação desejada do ponto de vista regulatório"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:50:20",
+   "processo": "486.10011/557-2018 (grafia incerta)",
+   "interessado": "SPL - Superintendência de Promoção de Licitações",
+   "assunto": "Proposta de ação 594/2020: retomada da 17ª rodada de licitações de blocos exploratórios",
+   "tema": [
+    "licitações de blocos exploratórios",
+    "17ª rodada"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "retirado de pauta pelo relator",
+   "resumo_voto": "Novas informações geológicas sobre os blocos exigem nova avaliação geológica e econômica; retorna à área sem prejuízo do cronograma original da rodada.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "retira de pauta",
+     "ts": "0:52:00",
+     "confianca": "media",
+     "justificativa": "novas informações sobre os blocos exigem reavaliação"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:53:12",
+   "processo": "486.10216/199-2019 (grafia incerta)",
+   "interessado": "Petróleo Brasileiro S.A. (Petrobras) e Karoon Petróleo e Gás Ltda. (grafia da legenda: Carro)",
+   "assunto": "Proposta de ação 92/2020 (SPL): cessão de 100% da participação da Petrobras no contrato de concessão da área PMS-40 para a Karoon, condicionada a garantias de desativação e a documento de transferência de informações de segurança operacional",
+   "tema": [
+    "cessão de contrato de concessão",
+    "exploração e produção",
+    "segurança operacional",
+    "desativação e abandono"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a cessão com condicionantes: aprovação da proposta de garantias financeiras de desativação antes do termo aditivo e compromisso conjunto de transferência de informações (segurança operacional, poços, análises de risco).",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova cessão condicionada",
+     "ts": "0:56:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo com o relator",
+     "ts": "1:01:04",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo, sem comentários",
+     "ts": "1:01:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "de acordo com o relator",
+     "ts": "1:01:19",
+     "confianca": "alta",
+     "justificativa": "destaca a preocupação com a passagem de informações de segurança operacional e a redução da assimetria entre comprador e vendedor"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:02:23",
+   "processo": "(não identificado)",
+   "interessado": "BP Energy do Brasil Ltda. e Petrobras",
+   "assunto": "Proposta de ação (nº incerto na legenda, ~541/2020) da SPL: mudança de operadora do contrato de concessão do bloco FZA-M-59 (11ª rodada, grafia incerta) com a BP assumindo a operação; Petrobras mantém 30%",
+   "tema": [
+    "mudança de operadora",
+    "exploração e produção",
+    "11ª rodada"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a mudança de operadora; Petrobras apresenta à SEP em 30 dias após o termo aditivo cronograma das ações pendentes (fechamento ambiental).",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:03:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo",
+     "ts": "1:04:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo com o relator",
+     "ts": "1:05:14",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "aprova (proclama aprovada)",
+     "ts": "1:05:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:05:50",
+   "processo": "486.10026/23-2017 (grafia incerta)",
+   "interessado": "Greenconsult Consultoria Empresarial Ltda.",
+   "assunto": "Proposta de ação 97/2020 (SPL): pedido de prorrogação de 60 dias para assinatura do contrato de concessão do bloco C-M-430 (14ª rodada, grafia incerta); indeferimento, desclassificação e abertura de processo sancionador",
+   "tema": [
+    "licitações de blocos exploratórios",
+    "14ª rodada",
+    "assinatura de contrato de concessão",
+    "regularidade fiscal",
+    "fiscalização e sanções"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade: pedido indeferido e empresa desclassificada",
+   "resumo_voto": "Empresa com quase dois anos de prazos sem comprovar regularidade fiscal; PFE concluiu ser desarrazoada nova prorrogação; desclassificação com execução da garantia de oferta e processo administrativo para penalidades.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, indefere e desclassifica",
+     "ts": "1:11:49",
+     "confianca": "alta",
+     "justificativa": "lamenta, mas segue a área técnica e a procuradoria"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator",
+     "ts": "1:12:30",
+     "confianca": "media",
+     "justificativa": "situação-limite; requisitos não cumpridos há dois anos"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:13:41",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:13:51",
+     "confianca": "alta",
+     "justificativa": "manifestações técnica e jurídica robustas; desarrazoada nova prorrogação"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:14:58",
+   "processo": "486.10218/602-2019 (grafia incerta)",
+   "interessado": "SGE - Superintendência de Governança e Estratégia",
+   "assunto": "Proposta de ação 616/2020: instrução normativa do processo decisório (regras da reunião de diretoria), com possível projeto-piloto de sustentação oral",
+   "tema": [
+    "institucional / processo decisório",
+    "sustentação oral",
+    "regulação normativa"
+   ],
+   "relator": "Raphael Moura",
+   "resultado": "retirado de pauta pelo Diretor-Geral interino",
+   "resumo_voto": "Devolvido à SGE para instrução; avaliar projeto-piloto de sustentação oral de agentes econômicos nas reuniões.",
+   "votos": [
+    {
+     "diretor": "Raphael Moura",
+     "voto": "retira de pauta",
+     "ts": "1:15:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:17:00",
+   "processo": "486.10213/47-2020 (grafia incerta)",
+   "interessado": "SFI - Superintendência de Fiscalização do Abastecimento; PROCON do Acre",
+   "assunto": "Proposta de ação 578/2020: acordo de cooperação técnica e operacional entre ANP e PROCON do Acre, vigência de 48 meses, sem transferência de recursos",
+   "tema": [
+    "acordo de cooperação técnica",
+    "fiscalização do abastecimento",
+    "defesa do consumidor",
+    "georreferenciamento"
+   ],
+   "relator": "José Gutman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Fiscalização conjunta, intercâmbio de informações, georreferenciamento e treinamento; PFE sem óbice jurídico.",
+   "votos": [
+    {
+     "diretor": "José Gutman",
+     "voto": "relator, aprova",
+     "ts": "1:18:13",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "1:22:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:23:24",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "de acordo",
+     "ts": "1:23:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:23:52",
+   "processo": "486.10214/783-2020 (grafia incerta)",
+   "interessado": "SFI - Superintendência de Fiscalização do Abastecimento; PROCON do Estado de Rondônia",
+   "assunto": "Proposta de ação 579/2020: acordo de cooperação técnica e operacional entre ANP e PROCON do Estado de Rondônia, vigência de 48 meses, sem transferência de recursos",
+   "tema": [
+    "acordo de cooperação técnica",
+    "fiscalização do abastecimento",
+    "defesa do consumidor",
+    "georreferenciamento"
+   ],
+   "relator": "José Gutman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Fiscalização conjunta, intercâmbio de informações, georreferenciamento e treinamento; PFE sem óbice jurídico.",
+   "votos": [
+    {
+     "diretor": "José Gutman",
+     "voto": "relator, aprova",
+     "ts": "1:23:52",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "1:25:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:25:39",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "de acordo",
+     "ts": "1:25:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:26:05",
+   "processo": "486.10214/784-2020 (grafia incerta)",
+   "interessado": "SFI - Superintendência de Fiscalização do Abastecimento; PROCON do Maranhão (Instituto de Promoção e Defesa do Cidadão e Consumidor)",
+   "assunto": "Proposta de ação 583 (legenda: 53)/2020: acordo de cooperação técnica e operacional entre ANP e PROCON do Maranhão (Instituto de Promoção e Defesa do Cidadão e Consumidor), vigência de 48 meses, sem transferência de recursos",
+   "tema": [
+    "acordo de cooperação técnica",
+    "fiscalização do abastecimento",
+    "defesa do consumidor",
+    "georreferenciamento"
+   ],
+   "relator": "José Gutman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Fiscalização conjunta, intercâmbio de informações, georreferenciamento e treinamento; PFE sem óbice jurídico. Convênio anterior com o Maranhão (expirado em 24/03/2020) rendeu cerca de 170 ações conjuntas.",
+   "votos": [
+    {
+     "diretor": "José Gutman",
+     "voto": "relator, aprova",
+     "ts": "1:26:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "1:28:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:28:41",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "de acordo",
+     "ts": "1:28:48",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "4",
+   "assunto": "Retomada da 17ª rodada (PA 594/2020)",
+   "por": "Dirceu Amorelli"
+  },
+  {
+   "id": "8",
+   "assunto": "Instrução normativa de processo decisório (PA 616/2020)",
+   "por": "Raphael Moura"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; números de processos e de propostas de ação são aproximados (marcados 'grafia incerta').",
+  "Nome do Diretor-Geral não dito na legenda; presidente da sessão inferido como Raphael Moura (Diretor-Geral interino, por falas 'diretor-geral interino que vos fala' e férias de Cesário Cecchi); confiança média nos votos dele.",
+  "Nomes: 'Goodman/Guttmann/Última' lidos como José Gutman; 'Morelli' como Dirceu Amorelli; 'Felipe Cury' como Felipe Kury.",
+  "Item 6: número da PA (541?) e bloco incertos; item 11: PA 583 (legenda 53).",
+  "Cessionária do item 5 aparece como 'Carro' na legenda, provavelmente Karoon.",
+  "Votos de quem só acompanha têm ts aproximado."
+ ]
+}

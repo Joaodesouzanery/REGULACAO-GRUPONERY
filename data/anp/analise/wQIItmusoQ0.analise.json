@@ -1,0 +1,629 @@
+{
+ "meta": {
+  "video_id": "wQIItmusoQ0",
+  "fonte": "legenda automática do YouTube; falantes inferidos de forma imprecisa; ts aproximados pela transcrição (início da gravação em ~0:05)",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "986",
+  "data": "2019-07-25",
+  "formato": "presencial, transmitida pelo YouTube",
+  "presidente_da_sessao": "Décio Oddone (Diretor-Geral)",
+  "diretores_presentes": [
+   "Décio Oddone",
+   "Felipe Kury",
+   "Cesário Cecchi",
+   "Aurélio Amaral"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião sem divergências em votos de mérito; polêmica na aprovação da ata 985 (sem convergência).",
+   "Fala final dos diretores sobre inauguração do BDEP, Novo Mercado de Gás e ações regulatórias de 2018; há sessão reservada não transmitida."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:05:19",
+   "processo": "(ata RD 985 e RD 451 a 457/2019)",
+   "interessado": "ANP (Secretaria-Executiva)",
+   "assunto": "Aprovação da ata da 985ª reunião; divergência sobre redação do item de acompanhamento quinzenal dos trabalhos da Resolução CNPE 12/2019 pelas diretorias",
+   "tema": [
+    "institucional",
+    "regulação normativa",
+    "CNPE"
+   ],
+   "relator": "não identificado",
+   "resultado": "sem deliberação (sem convergência; ata já aprovada na parte da manhã, segundo a fala; tema volta a reunião com mais diretores)",
+   "resumo_voto": "Cecchi defendeu a redação proposta por Felipe Kury (apresentações apenas quando necessário, para não gerar transparência exagerada nem expectativas de mercado); o Diretor-Geral manteve a proposta de acompanhamento quinzenal para garantir cumprimento do prazo de 120 dias do CNPE. Sem os cinco diretores, não houve deliberação.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "defende redação de Kury (atualizações só quando necessário)",
+     "ts": "0:08:11",
+     "confianca": "media",
+     "justificativa": "trabalho de análise não é linear, tem idas e vindas; transparência exagerada gera desconforto; prazo do CNPE já é suficiente"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "defende a redação que propôs (atualizações quando houver necessidade)",
+     "ts": "0:11:00",
+     "confianca": "media",
+     "justificativa": "esclareceu também a PA 049/2019 (verticalização GLP): não é inovação regulatória; estudos seguem rito e prazos do CNPE"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "diverge: mantém acompanhamento quinzenal",
+     "ts": "0:16:00",
+     "confianca": "baixa",
+     "justificativa": "responsabilidade do colegiado cumprir prazos do CNPE; acompanhamento a cada 15 dias evita surpresas a 15 dias do prazo; pede à SEC controle de prazos"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "sem voto identificado",
+     "ts": "0:20:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:28:31",
+   "processo": "451/2019 (PA)",
+   "interessado": "Superintendência de Infraestrutura e Movimentação (SIM)",
+   "assunto": "Consulta e audiência públicas (30 dias) da minuta de resolução do regulamento técnico de gestão de segurança operacional de terminais de movimentação e armazenamento de petróleo, derivados, gás natural e biocombustíveis",
+   "tema": [
+    "regulação normativa (resolução, consulta pública)",
+    "segurança operacional",
+    "terminais",
+    "infraestrutura"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado",
+   "resumo_voto": "Regulamento baseado em performance (SGSO de terminais), construído com workshops (2017 e 2019), na agenda regulatória; parecer da Procuradoria sem óbice. Consulta de 30 dias, audiência possivelmente em setembro de 2019. Houve pergunta sobre prazo de 45 dias da nova lei (ainda não vigente).",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova consulta e audiência públicas",
+     "ts": "0:29:00",
+     "confianca": "media",
+     "justificativa": "acompanha a SIM; regulamento técnico semelhante ao de dutos terrestres"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:33:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:33:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:33:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:38:00",
+   "processo": "47/2019 (PA)",
+   "interessado": "Recôncavo E&P Ltda. (blocos REC-T-152 e REC-T-180, 13ª rodada, Bacia do Recôncavo)",
+   "assunto": "Pedido de prorrogação do primeiro período exploratório (24 e 18 meses)",
+   "tema": [
+    "exploração e produção",
+    "prorrogação de período exploratório",
+    "contrato de concessão",
+    "Bacia do Recôncavo"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "pedido indeferido (conforme SEP e Procuradoria)",
+   "resumo_voto": "SEP e PFG recomendam indeferir: sem amparo legal; analogia com Res. 168/2017 (11ª e 12ª rodadas) inaplicável; dificuldades de licenciamento e superficiário são risco do negócio; mínimo exploratório cumprido; operadora pode ir ao segundo período.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, indefere",
+     "ts": "0:38:30",
+     "confianca": "media",
+     "justificativa": "acompanha a recomendação da superintendência e parecer da PFG"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:42:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:42:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:42:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:40:30",
+   "processo": "(PA, revisão do PAD)",
+   "interessado": "Petrobras (40%), BP Energy (40%), Petrogal Brasil (20%); poço 1-BRSA-1205-RNS, blocos POT-M-853 e POT-M-855 (BM-POT-17, 7ª rodada, Bacia Potiguar)",
+   "assunto": "Segunda revisão do Plano de Avaliação de Descoberta: ponto de decisão do poço contingente de 15/8/2019 para 15/8/2020 e termo final de 14/8/2021 para 14/8/2022",
+   "tema": [
+    "exploração e produção",
+    "plano de avaliação de descoberta",
+    "licenciamento ambiental",
+    "Bacia Potiguar",
+    "offshore"
+   ],
+   "relator": "não identificado (diretor que relata após Cecchi; fala trata o relator como relatora)",
+   "resultado": "aprovado",
+   "resumo_voto": "Atraso no licenciamento ambiental (mais de 3 anos, nota da SSM) e mudança na entrega da sísmica justificam um ano adicional; PFG sem óbices.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:47:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:47:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:47:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:47:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:47:34",
+   "processo": "126/2017 (PA)",
+   "interessado": "Petrosynergy Ltda.",
+   "assunto": "Parcelamento de dívida (60 meses) de cerca de R$ 785 mil com a ANP",
+   "tema": [
+    "parcelamento de débito",
+    "crédito não tributário",
+    "administrativo"
+   ],
+   "relator": "não identificado (provável Décio Oddone, que conduz a sessão)",
+   "resultado": "aprovado",
+   "resumo_voto": "Parcelamento de débito igual ou superior a R$ 200 mil exige a diretoria colegiada (art. 7º da resolução citada); sem óbice jurídico ou administrativo; Núcleo de Gestão de Crédito acompanha.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:47:34",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:47:34",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:47:34",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:47:34",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:49:34",
+   "processo": "380/2018 (PA)",
+   "interessado": "DS Comércio de Combustíveis e Lubrificantes Ltda.",
+   "assunto": "Parcelamento de dívida de R$ 232.360,87 com a ANP",
+   "tema": [
+    "parcelamento de débito",
+    "crédito não tributário",
+    "administrativo"
+   ],
+   "relator": "não identificado (provável Décio Oddone, que conduz a sessão)",
+   "resultado": "aprovado",
+   "resumo_voto": "Parcelamento de débito igual ou superior a R$ 200 mil exige a diretoria colegiada (art. 7º da resolução citada); sem óbice jurídico ou administrativo; Núcleo de Gestão de Crédito acompanha.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:49:34",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:49:34",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:49:34",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:49:34",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:51:10",
+   "processo": "426/2019 (PA)",
+   "interessado": "Superintendência de Tecnologia da Informação",
+   "assunto": "Contratação por pregão eletrônico de manutenção preventiva e corretiva das salas cofre (Rio e Brasília), 12 meses, estimado R$ 3.046.295,10",
+   "tema": [
+    "contratação administrativa",
+    "tecnologia da informação",
+    "BDEP"
+   ],
+   "relator": "não identificado (diretor-relator administrativo; provável Décio Oddone)",
+   "resultado": "aprovado",
+   "resumo_voto": "Item administrativo aprovado sem divergência, com manifestações 'de acordo'.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:51:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:51:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:51:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:51:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:55:20",
+   "processo": "467/2019 (PA)",
+   "interessado": "Meruvia Viagens (contrato 90/50-18) e Agência Aerotur Ltda.",
+   "assunto": "Rescisão unilateral do contrato de agenciamento de viagens por descumprimento e fraude (documentos falsos); contratação por dispensa da Aerotur (até R$ 3.043.995,38)",
+   "tema": [
+    "contratação administrativa",
+    "sanção a contratada",
+    "rescisão de contrato"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado",
+   "resumo_voto": "Item administrativo aprovado sem divergência, com manifestações 'de acordo'.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:55:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:55:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:55:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:55:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:00:20",
+   "processo": "532/2019 (PA)",
+   "interessado": "MSI Computer Systems Brasil Ltda. (pregão eletrônico 56/2018)",
+   "assunto": "Homologação do pregão para solução de hiperconvergência de data center (R$ 7.342.449,98)",
+   "tema": [
+    "contratação administrativa",
+    "tecnologia da informação"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado",
+   "resumo_voto": "Item administrativo aprovado sem divergência, com manifestações 'de acordo'.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:00:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:00:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:00:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:00:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:03:36",
+   "processo": "518/2019 (PA)",
+   "interessado": "Superintendência de Gestão de Pessoas",
+   "assunto": "Reestruturação de cargos comissionados da ANP (art. 14 da Lei 9.986/2000)",
+   "tema": [
+    "gestão de pessoas",
+    "cargos comissionados"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado",
+   "resumo_voto": "Item administrativo aprovado sem divergência, com manifestações 'de acordo'.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:03:36",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:03:36",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:03:36",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:03:36",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:04:46",
+   "processo": "544/2019 (PA)",
+   "interessado": "SGP",
+   "assunto": "Nomeação e exoneração de servidores na Superintendência de Gestão de Pessoas",
+   "tema": [
+    "gestão de pessoas",
+    "nomeação de servidores"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado",
+   "resumo_voto": "Item administrativo aprovado sem divergência, com manifestações 'de acordo'.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:04:46",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:04:46",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:04:46",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:04:46",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:05:59",
+   "processo": "5471/2019 (PA; número incerto)",
+   "interessado": "Gabinete",
+   "assunto": "Nomeação de servidora como assessora técnica de gestão documental no gabinete",
+   "tema": [
+    "gestão de pessoas",
+    "nomeação de servidores"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado",
+   "resumo_voto": "Item administrativo aprovado sem divergência, com manifestações 'de acordo'.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:05:59",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:05:59",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:05:59",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:05:59",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "1:06:55",
+   "processo": "543/2019 (PA)",
+   "interessado": "Superintendência de Infraestrutura e Movimentação",
+   "assunto": "Nomeações, exonerações e alterações de cargos na superintendência (11 itens); depende da PA 518/2019",
+   "tema": [
+    "gestão de pessoas",
+    "nomeação de servidores"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado (nomeações ficam sujeitas à avaliação prévia do decreto 9.916/2019; possível circuito deliberativo)",
+   "resumo_voto": "Item administrativo aprovado sem divergência, com manifestações 'de acordo'.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "1:06:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:06:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:06:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:06:55",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "1:11:10",
+   "processo": "(extrapauta, nº incerto)",
+   "interessado": "Superintendência de Segurança Operacional e Meio Ambiente",
+   "assunto": "Exoneração de Marcelo Mafra Borges de Macedo e nomeação de Rafael Neves Moura como superintendente de Segurança Operacional e Meio Ambiente",
+   "tema": [
+    "gestão de pessoas",
+    "nomeação de superintendente",
+    "segurança operacional e meio ambiente"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado",
+   "resumo_voto": "Item administrativo aprovado sem divergência, com manifestações 'de acordo'.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "1:11:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:11:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:11:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:11:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "1:16:00",
+   "processo": "58/2019 (exposição de assunto)",
+   "interessado": "SEP (Superintendência de Exploração)",
+   "assunto": "Relatório mensal de exploração de junho de 2019 (2 poços exploratórios, 2 notificações de descoberta, workshop com NPD da Noruega)",
+   "tema": [
+    "exploração e produção",
+    "relatório mensal"
+   ],
+   "relator": "SEP (exposição)",
+   "resultado": "apenas informe, sem votação",
+   "resumo_voto": "Exposição prevista no art. 22 da Portaria 69/2011; sem deliberação.",
+   "votos": []
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; quem fala é mal identificado (rótulos de falantes inferidos são pouco confiáveis).",
+  "Presidente inferido como Décio Oddone (Diretor-Geral em jul/2019 pelo mandatos.json), confiança media.",
+  "Presença: fala cita cinco diretores como quórum cheio ('precisamos dos cinco'); aparentemente havia quatro presentes. Dirceu Amorelli não aparece na legenda; presença/ausência não confirmada.",
+  "Relatores dos itens 4 a 12 não identificados com segurança; votos de seguidores ('de acordo') registrados com confiança baixa e ts aproximado.",
+  "Item 1: autoria das posições (quem defende a redação quinzenal) inferida pelo contexto; baixa confiança. Pode ter sido Oddone ou outro diretor.",
+  "Números de processos/propostas de ação com erro de legenda (ex.: 5471, 47/2019, 451/2019 aparecem confundidos com resoluções de diretoria).",
+  "Sessão reservada final não transmitida."
+ ]
+}

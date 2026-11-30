@@ -1,0 +1,611 @@
+{
+ "meta": {
+  "video_id": "DyVMgQ6axV0",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1012",
+  "data": "2020-03-12",
+  "formato": "presencial com Aurélio Amaral por videoconferência (Brasília)",
+  "presidente_da_sessao": "Cesário Cecchi (Diretor-Geral substituto)",
+  "diretores_presentes": [
+   "Dirceu Amorelli",
+   "Felipe Kury",
+   "Cesário Cecchi",
+   "Aurélio Amaral"
+  ],
+  "ausentes": [
+   "Décio Oddone"
+  ],
+  "observacoes": [
+   "Sessão regulatória (7 itens, 1 extrapauta), administrativa (6 itens) e reservada (sem registro). Encerramento com homenagem ao procurador-geral substituto Nilo Sérgio Baião Santos, que se despedia."
+  ]
+ },
+ "itens": [
+  {
+   "id": "R1",
+   "ts": "0:02:14",
+   "processo": "PA 962/2019 (SBQ)",
+   "interessado": "SBQ / superintendência de qualidade; agentes que comercializam diesel verde",
+   "assunto": "Minuta de resolução com a especificação do diesel verde (diesel renovável, HBO) e obrigações de controle de qualidade, para consulta e audiência públicas",
+   "tema": [
+    "regulação normativa (consulta pública)",
+    "biocombustíveis",
+    "diesel verde",
+    "RenovaBio",
+    "bioquerosene de aviação"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade (minuta segue para consulta pública de 45 dias)",
+   "resumo_voto": "Relator vê mais um biocombustível alinhado à Política Nacional de Biocombustíveis e ao RenovaBio; diesel verde não substitui mandato do biodiesel (mistura ternária); abre rota para bioquerosene; questões de tributação e elegibilidade ao RenovaBio ficam para a consulta.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo, parabeniza a equipe",
+     "ts": "0:12:10",
+     "confianca": "media",
+     "justificativa": "consulta e audiência são positivas pois restam questões como tributação e se refinaria ou distribuidora pode entrar no RenovaBio"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:12:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:12:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:09:30",
+     "justificativa": "abertura de mercado a novo biocombustível, segurança energética, mitigação de emissões; alinhado ao RenovaBio",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "ts": "0:22:39",
+   "processo": "PA 913/2019 (SIM)",
+   "interessado": "SIM / superintendência de infraestrutura e movimentação; 112 terminais de líquidos e terminais de GNL",
+   "assunto": "Resolução que institui o Regulamento Técnico de Terminais (RTT) para movimentação e armazenamento de petróleo, derivados, gás natural e biocombustíveis",
+   "tema": [
+    "regulação normativa",
+    "segurança operacional",
+    "terminais aquaviários e terrestres",
+    "GNL",
+    "desinvestimento da Petrobras"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (publicação da resolução)",
+   "resumo_voto": "Regulamento baseado em desempenho e melhoria contínua, após workshops (2017, 2019), CP 14/2019 e AP de 3/9/2019; parecer da PFE sem óbices.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:36:50",
+     "confianca": "media",
+     "justificativa": "destacou o papel dos terminais na garantia do abastecimento diante do desinvestimento da Petrobras"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo, com perguntas sobre tancagem e flexibilidade",
+     "ts": "0:37:30",
+     "confianca": "media",
+     "justificativa": "perguntou sobre flexibilidade dos terminais e produtos de indústria química"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:35:20",
+     "justificativa": "segue recomendação da área técnica; filosofia de gestão de segurança por performance",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:37:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "R3",
+   "ts": "0:39:44",
+   "processo": "PA 0?/2020 (SIM) - revisão da Portaria ANP 170/2002",
+   "interessado": "SIM; empresas brasileiras de navegação; interação com a ANTAQ",
+   "assunto": "Resolução que regulamenta o transporte a granel por meio aquaviário e o transbordo entre embarcações (ship-to-ship, STS), revisão da Portaria 170/2002",
+   "tema": [
+    "navegação e afretamento",
+    "ship-to-ship",
+    "cabotagem",
+    "apoio marítimo",
+    "biocombustíveis",
+    "regulação normativa",
+    "ANTAQ"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclui biocombustíveis e operações STS; exige autorização ANP para transporte; harmonização com ANTAQ, Marinha e IBAMA; duas consultas e audiências públicas (2017 e 2019).",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo, parabeniza",
+     "ts": "0:53:00",
+     "confianca": "media",
+     "justificativa": "a regulação preenche lacuna e incoerências, como exigir documento que a ANTAQ não podia fornecer"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo, com comentário sobre bases e TUP",
+     "ts": "0:54:00",
+     "confianca": "media",
+     "justificativa": "perguntou se bases em porto e instalações autorizadas precisariam de autorização STS; técnica respondeu que já são abarcadas"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:50:00",
+     "justificativa": "segue recomendação da área técnica (NT 14/2019)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:54:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "R4",
+   "ts": "0:55:20",
+   "processo": "PA 1035/2019 (SDP)",
+   "interessado": "Petrobras (100% Camarupim) e Ouro Preto Energia (35% Camarupim Norte); Bacia do Espírito Santo",
+   "assunto": "Revisão do Plano de Desenvolvimento dos campos de Camarupim e Camarupim Norte (reservatórios unitizados), com pedido de prorrogação da fase de produção",
+   "tema": [
+    "exploração e produção",
+    "plano de desenvolvimento",
+    "gás natural",
+    "Bacia do Espírito Santo",
+    "prorrogação contratual"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado o plano de desenvolvimento; indeferido o pleito de prorrogação",
+   "resumo_voto": "Aprova o plano com retorno à produção até 31/1/2023, sob risco de revogação; indefere a prorrogação por falta de nova curva de produção, podendo ser reapresentada após o retorno da produção.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "1:06:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "pergunta e acompanha",
+     "ts": "1:09:00",
+     "confianca": "media",
+     "justificativa": "questionou por que indeferir a prorrogação se o projeto é inovador; ficou satisfeito com a explicação da área técnica"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "1:11:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:55:30",
+     "justificativa": "segue recomendação da SDP; indeferimento sem prejuízo, pedido pode ser renovado com novos fatos",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "R5",
+   "ts": "1:12:40",
+   "processo": "PA 0094/2020 (SPL)",
+   "interessado": "ONGC Campos Ltda. e Petróleo Brasileiro S.A. (Petrobras); contrato de concessão BM-BAR-1",
+   "assunto": "Cessão da totalidade da participação (25%) da ONGC Campos Ltda. para a Petrobras (operadora, que já detém 75%)",
+   "tema": [
+    "exploração e produção",
+    "cessão de contrato de concessão",
+    "Petrobras"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Requisitos legais atendidos segundo o CAPP; PFE sem óbices.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:14:30",
+     "justificativa": "segue pareceres técnicos e da PFE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:15:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:15:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:15:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "R6",
+   "ts": "1:15:41",
+   "processo": "PA 923/2019 (SDL)",
+   "interessado": "Delphi Serviços S.A. e Posto Vânia de Abastecimento Ltda. (aplicativo Gofit); Rio de Janeiro",
+   "assunto": "Autorização excepcional para projeto-piloto de revenda varejista de combustíveis em formato delivery, fora da Resolução ANP 41/2013",
+   "tema": [
+    "abastecimento",
+    "revenda varejista",
+    "delivery",
+    "projeto-piloto",
+    "sandbox regulatório",
+    "termo de compromisso autorizativo",
+    "fiscalização e sanções"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Piloto limitado a região geográfica, 6 meses prorrogáveis por mais 6, via termo de compromisso autorizativo, com envio mensal de dados e cancelamento em caso de descumprimento; empresa já pagou multa por operar sem autorização.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo, com observações",
+     "ts": "1:24:30",
+     "confianca": "media",
+     "justificativa": "pediu a máxima transparência no acompanhamento do piloto"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "1:23:00",
+     "justificativa": "aprendizado regulatório antes de regulamentação definitiva; máxima transparência; outros pilotos poderão vir",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:24:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:25:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "R7",
+   "ts": "1:27:34",
+   "processo": "extrapauta",
+   "interessado": "associações do setor (ex.: Sindicom, associações de terminais); terminais aquaviários",
+   "assunto": "Prorrogação por 30 dias do prazo da consulta pública da revisão da portaria de acesso não discriminatório de terceiros a terminais aquaviários (extrapauta)",
+   "tema": [
+    "consulta pública",
+    "acesso a terminais",
+    "regulação normativa",
+    "prorrogação de prazo",
+    "desinvestimento da Petrobras"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (resolução 153/2020 conforme legenda)",
+   "resumo_voto": "Extrapauta porque a consulta encerraria dia 16 e a reunião seguinte seria dia 18; atende pedido de várias instituições por mais 30 dias.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:29:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:29:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "1:27:40",
+     "justificativa": "atende pleito de entidades; tema relevante ligado ao desinvestimento da Petrobras",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:29:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "A1",
+   "ts": "1:40:19",
+   "processo": "PA 03/2020 (Auditoria interna)",
+   "interessado": "Auditoria interna da ANP",
+   "assunto": "Benefícios financeiros e não financeiros de ações após recomendações da auditoria interna; delegação ao Comitê de Governança, Riscos e Controles (CGRC)",
+   "tema": [
+    "institucional",
+    "auditoria interna",
+    "governança"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Delegar ao comitê a validação dos benefícios da NT 9/2019 AUDI e revisar a Portaria 435/2018.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:42:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:42:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "1:41:30",
+     "justificativa": "segue IN 04/2018 da CGU",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:42:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "ts": "1:43:51",
+   "processo": "PA 1026/2019",
+   "interessado": "Appa Serviços Temporários e Efetivos; Núcleo de Fiscalização do Abastecimento de São Paulo",
+   "assunto": "2º termo aditivo ao contrato 4044/2018: prorrogação por 12 meses e repactuação com base na CCT 2019 do Sindeprestem SP",
+   "tema": [
+    "contratos administrativos",
+    "prorrogação contratual",
+    "repactuação",
+    "administrativo"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorrogação por 12 meses a partir de 1/4/2020 e repactuação; dentro do limite de 60 meses, 14 colaboradores.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:50:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:50:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:50:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "1:49:00",
+     "justificativa": "requisitos da IN 05/2017 atendidos",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "A3",
+   "ts": "1:51:07",
+   "processo": "PA 0071/2020 (SSM)",
+   "interessado": "Bureau Veritas do Brasil Sociedade Classificadora e Certificadora Ltda.; SSM",
+   "assunto": "Termo aditivo ao contrato 7017/2016 (apoio técnico de engenharia consultiva à fiscalização): prorrogação por 7 meses sem alteração de valores, até 19/12/2020",
+   "tema": [
+    "contratos administrativos",
+    "prorrogação contratual",
+    "segurança operacional",
+    "administrativo"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Cerca de 45% do apoio técnico não executado por fatos imprevisíveis (acidentes, derramamento de óleo); sete meses adicionais.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:56:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "1:56:00",
+     "justificativa": "prorrogação prevista em contrato; fatos imprevisíveis",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:57:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:57:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "A4",
+   "ts": "1:57:19",
+   "processo": "PA 0063/2020 (SGA)",
+   "interessado": "Claro S.A.; contrato 9036/2015 de telefonia móvel",
+   "assunto": "Recurso administrativo da Claro contra multa de 10% das faturas (ago-set/2019) por não ativar roaming internacional",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "multa",
+    "contratos administrativos"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade: recurso conhecido e desprovido, multa mantida",
+   "resumo_voto": "Recorrente não negou o fato nem trouxe documentos novos; PFE parecer 49/2020.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:59:20",
+     "justificativa": "segue parecer da PFE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:00:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:00:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:00:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "A5",
+   "ts": "2:00:21",
+   "processo": "PA 120/2020 (SGA)",
+   "interessado": "HCL Transporte Ltda. (recorrente); Óbvia Equipamentos Eireli (vencedora); pregão eletrônico 53/2019",
+   "assunto": "Recurso em pregão eletrônico para veículos de apoio à fiscalização do abastecimento; adjudicação e homologação",
+   "tema": [
+    "licitação",
+    "recursos administrativos",
+    "pregão eletrônico",
+    "administrativo"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade: recurso improcedente, vencedora mantida, objeto adjudicado e licitação homologada",
+   "resumo_voto": "Vencedora comprovou patrimônio líquido superior a 10% do valor estimado como alternativa ao índice de liquidez; proposta cerca de 56% abaixo do estimado.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "2:03:30",
+     "justificativa": "acompanha o pregoeiro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:04:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:04:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:04:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "A6",
+   "ts": "2:04:47",
+   "processo": "PA 148/2020 (SGP)",
+   "interessado": "Superintendência de Gestão de Pessoas; TI",
+   "assunto": "Nomeação de Adriana Marcílio como superintendente de TI e de Gisele Golias Gomes como superintendente adjunta de TI, com exonerações dos cargos anteriores",
+   "tema": [
+    "nomeações e exonerações",
+    "gestão de pessoas",
+    "administrativo"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Servidoras de carreira com atuação em TI; diretores parabenizam e elogiam o trabalho.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo, parabeniza as nomeadas",
+     "ts": "2:06:20",
+     "confianca": "media",
+     "justificativa": "reconhece o trabalho e a demora do reconhecimento"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:06:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "2:05:30",
+     "justificativa": "segue recomendação da SGP",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:06:50",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; a legenda diz «diretor cure» (Felipe Kury) e «josé cerchi» (Cesário Cecchi, tratado como Diretor-Geral substituto).",
+  "Presidência atribuída a Cesário Cecchi por inferência (fala «diretor-geral substituto» no item administrativo e mandatos.json indica Oddone no cargo até 17/03/2020, Cecchi interino a partir de 18/03); confiança media nos votos dele.",
+  "Ausência de Décio Oddone inferida: não consta na abertura; motivo não dito.",
+  "Votos de seguidores têm ts aproximados e confiança media; os diretores respondem em sequência sem identificação clara do falante.",
+  "Relatores de R2, R3, R5, R7, A1, A6 inferidos pelo contexto (legenda não nomeia claramente); R3 e R7 sem número de processo legível (a legenda cita 0 59/2020 e 153/2020 como resoluções).",
+  "Marcelo Castilho aparece como superintendente (SDP), não como diretor; Hélio e Mário Confort são técnicos da SIM; não registrados como votos.",
+  "Valores e números de processo da legenda podem estar errados."
+ ]
+}

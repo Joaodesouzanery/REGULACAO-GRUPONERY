@@ -1,0 +1,1176 @@
+{
+ "meta": {
+  "video_id": "Ks7tOYei1Cc",
+  "fonte": "legenda automática do YouTube; falantes inferidos; texto em bloco único (sem marcadores internos), ts obtidos da transcrição bruta; votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "974",
+  "data": "2019-04-25",
+  "formato": "presencial/transmissão pelo YouTube",
+  "presidente_da_sessao": "Décio Oddone (Diretor-Geral; inferido)",
+  "diretores_presentes": [
+   "Décio Oddone",
+   "Felipe Kury",
+   "Cesário Cecchi",
+   "Dirceu Amorelli"
+  ],
+  "ausentes": [
+   "Aurélio Amaral (não mencionado na abertura; incerto)"
+  ],
+  "observacoes": [
+   "Sessão regulatória e administrativa de cerca de 2h08.",
+   "Autos de infração (PAs 203 a 221) relatados por Amorelli em bloco; combinado que as próximas serão levados a circuito deliberativo.",
+   "Exposições de assunto sem deliberação: SSM (Cecchi, ações de março: 3 autos de infração, 221 comunicados de incidentes, multas de cerca de R$ 260 mil) e SEP (Kury: relatório final da descoberta de Fazenda Havana, Bacia do Parnaíba; devoluções de áreas em Sergipe-Alagoas).",
+   "Comentário final sobre workshop de campos marginais e desinvestimentos da Petrobras, que aumentarão a carga de revisão normativa.",
+   "Aprovação da ata da 973 e da RD 250 a 264/2019 no início."
+  ]
+ },
+ "itens": [
+  {
+   "id": "PA 184/2019",
+   "ts": "0:00:47",
+   "processo": "",
+   "interessado": "empresa não identificada (legenda: «colômbia 13»)",
+   "assunto": "Pedido de reconsideração de empresa (nome incerto na legenda) contra a não aprovação do pagamento de subvenção econômica à comercialização de óleo diesel rodoviário, 3º período da 3ª fase, por envio de dados com 1 dia de atraso",
+   "tema": [
+    "subvenção ao diesel",
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "pedido de reconsideração conhecido e não provido (mantido o não pagamento); sem divergência registrada",
+   "resumo_voto": "Decreto 9.454/2018 exige envio em até 5 dias úteis; empresa enviou no 6º dia; manter indeferimento, apesar de parecer da Procuradoria favorável ao pagamento.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:00:47",
+     "justificativa": "Dados enviados no 6º dia útil (1 dia de atraso); decreto é cartesiano, criar tolerância exigiria rever todos os casos; indeferidas várias empresas por intempestividade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:08:18",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:08:18",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:08:57",
+     "justificativa": "conclui a votação: «não aprovamos» (inferência: presidente da sessão)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PA 104/2019",
+   "ts": "0:09:08",
+   "processo": "SEI 48610.xxx (parcial)",
+   "interessado": "SDL / agentes de distribuição e lubrificantes",
+   "assunto": "Minuta final de nova resolução sobre autorização de instalações de abastecimento (downstream: distribuição de combustíveis, aviação, asfalto, GLP, solventes, lubrificantes, TRR) em substituição à Res. ANP 42/2011; elimina a autorização de construção e unifica requisitos em autorização de operação",
+   "tema": [
+    "regulação normativa",
+    "abastecimento (distribuição/GLP/lubrificantes)",
+    "simplificação administrativa",
+    "autorização de instalações"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Simplifica o marco: fim da autorização de construção, 16 requisitos técnicos em etapa única, resolução de 8 páginas; precedida de workshop, consulta pública (cerca de 60 sugestões) e audiência pública 26/2018.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:09:08",
+     "justificativa": "Reduz barreiras ao investimento sem abrir mão da segurança; um diretor elogia a equipe e tira dúvidas (modelo de formulário, bombeiros), dizendo ser um marco para as próximas resoluções.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:27:34",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:27:34",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:27:34",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 2001/2019 (número incerto)",
+   "ts": "0:27:43",
+   "processo": "",
+   "interessado": "SDL; distribuidoras de GLP",
+   "assunto": "Minuta de alteração das Resoluções ANP 49/2016 (arts. 24, 36) e 51/2016 (art. 27) sobre verticalização na distribuição/revenda de GLP, para consulta (15 dias) e audiência pública; dilação de 90 dias do prazo transitório (até 8/ago/2019)",
+   "tema": [
+    "regulação normativa",
+    "GLP",
+    "verticalização distribuição/revenda",
+    "consulta pública",
+    "audiência pública"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade (envio a consulta e audiência públicas; prorrogação do prazo)",
+   "resumo_voto": "Permitir venda direta de distribuidor a consumidor final pessoa jurídica (não a pessoa física) melhora a rastreabilidade via SIMP; 23% do volume envasado vinha declarado como venda no varejo sem detalhamento.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:27:43",
+     "justificativa": "Um diretor pede AIR para medir a eficácia da medida e defende rever regras antigas do GLP (competição, diferenciação de preço, distribuidor primário); relator concorda.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:48:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:48:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:48:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 615/2019 (número incerto)",
+   "ts": "0:48:39",
+   "processo": "",
+   "interessado": "Brasoil (legenda: «brasil»)",
+   "assunto": "Contrato de concessão: suspensão e restituição de prazo do 1º período exploratório pleiteadas pela operadora (controlada pela Petroquisa/PetroRio desde maio de 2018) nos blocos 254 e 539 da Bacia da Foz do Amazonas (11ª rodada)",
+   "tema": [
+    "exploração e produção",
+    "contrato de concessão",
+    "licenciamento ambiental",
+    "Foz do Amazonas"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado: indeferida a suspensão; restituídos 178 dias no bloco 539; suspensão cautelar de 90 dias mantida no bloco 254; prazo de 60 dias para aditivo (Res. 708/2017)",
+   "resumo_voto": "Atraso do órgão ambiental só comprovado no termo de referência do bloco 539 (178 dias); no 254 não houve atraso, restando prorrogação por 2 anos (Res. 708/2017) ou 2º período.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:48:39",
+     "justificativa": "Segue SSM, SEP e Procuradoria; empresa provavelmente voltará a pedir prazo no 539. Um diretor declara não se pronunciar sobre conflito de interesse por estar de acordo (identidade não clara).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:55:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:55:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:55:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 233/2019",
+   "ts": "0:56:03",
+   "processo": "",
+   "interessado": "GeoPark (legenda: «jogar parque/g o parco»)",
+   "assunto": "Dispensa parcial da amostragem lateral do edital da 13ª rodada para o poço 1-GP-K4-BA (bloco REC-T-128, Bacia do Recôncavo), com contabilização integral para abatimento do programa exploratório mínimo; pagamento do saldo (0,04%) em pecúnia",
+   "tema": [
+    "exploração e produção",
+    "programa exploratório mínimo",
+    "13ª rodada",
+    "Recôncavo"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Operador coletou 63 de 73 amostras do membro Gomo (86%); risco à integridade do poço em formação Candeias fraturada; SEP e Procuradoria sem óbice, com pagamento do valor remanescente.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:56:03",
+     "justificativa": "Aprova isenção com conversão do saldo em pecúnia.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:00:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:00:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:00:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 85/2019",
+   "ts": "1:00:54",
+   "processo": "",
+   "interessado": "GeoPark",
+   "assunto": "Plano de Avaliação de Descoberta do poço 1-GP-K4-BA (bloco REC-T-128, Recôncavo): prorrogação do 1º período exploratório e novo cronograma (pontos de decisão em 60 dias após a RD)",
+   "tema": [
+    "exploração e produção",
+    "plano de avaliação de descoberta",
+    "Recôncavo"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atraso de sonda impediu completação e teste de formação; início das atividades condicionado ao cumprimento do PEM após o pagamento (PA 233/2019 aprovada antes, satisfazendo parecer da Procuradoria).",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "1:00:54",
+     "justificativa": "Recomendação da SEP; Procuradoria sem óbice desde que aprovada a PA 233.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:05:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:05:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:05:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 190/2019 (número incerto)",
+   "ts": "1:05:46",
+   "processo": "",
+   "interessado": "Petra Energia, Copel, Bahia Empreendimentos e Participações, Tucumann Engenharia",
+   "assunto": "Aprovação de compromisso arbitral com Petra Energia, Copel, Bahia Empreendimentos e Tucumann Engenharia sobre contratos de concessão dos blocos 300/309 (Bacia do Paraná, 12ª rodada, anulada em ação civil pública); extinção dos processos administrativos desses blocos",
+   "tema": [
+    "arbitragem",
+    "contrato de concessão",
+    "12ª rodada",
+    "Bacia do Paraná"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Contratos já assinados têm cláusula arbitral; blocos 308/321 não assinados ficam na SPL; devolução de bônus, garantias e custos vai à arbitragem.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "1:05:46",
+     "justificativa": "Um diretor lamenta o atraso do Judiciário (5 anos) e a tentativa frustrada de conciliação; concorda com a arbitragem.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:12:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:12:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:12:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 277/2019",
+   "ts": "1:13:01",
+   "processo": "",
+   "interessado": "operadora do bloco 57 (nome incerto na legenda)",
+   "assunto": "Recurso administrativo com pedido de prorrogação cautelar do contrato de concessão do bloco REC-T-57 (Recôncavo, 13ª rodada) contra a RD 228/2019 (devolução de 85 dias por atraso no licenciamento)",
+   "tema": [
+    "exploração e produção",
+    "recursos administrativos",
+    "contrato de concessão",
+    "Recôncavo"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade: deferida só a prorrogação cautelar; mérito (marco da devolução) irá à Procuradoria",
+   "resumo_voto": "Presentes fumus boni juris e periculum in mora; mérito da contagem (licença de 4/fev vs decisão da diretoria de 4/abr) será analisado depois.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "1:13:01",
+     "justificativa": "Apenas suspensão cautelar para permitir a Procuradoria analisar.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:17:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:17:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:17:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 280/2019",
+   "ts": "1:17:56",
+   "processo": "",
+   "interessado": "produtores de biodiesel; Petrobras (Petronect)",
+   "assunto": "Homologação do resultado do 66º Leilão de biodiesel (leilão público 002/2019), incluindo a prorrogação por 1 hora da etapa 2 após instabilidade no sistema Petronect",
+   "tema": [
+    "biodiesel",
+    "leilão",
+    "abastecimento"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "928,5 milhões de litros arrematados, preço médio R$ 2,287/litro, deságio médio 24,69%; fato relevante (instabilidade no sistema) levou a reabertura para preservar a isonomia (item 12.4 do edital).",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "1:17:56",
+     "justificativa": "Homologa etapas 1 a 5 do leilão.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:24:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:24:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:24:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 203/2019",
+   "ts": "1:35:35",
+   "processo": "",
+   "interessado": "autuados do Extrato 15",
+   "assunto": "Recurso administrativo de última instância contra multas de fiscalização: Extrato 15: 6 processos (postos e revendedores de combustíveis; abastecedora, Garibaldi, Lugano, Santa Maria de Ourinhos)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "abastecimento (revenda/distribuição)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "recurso conhecido e não provido, mantida integralmente a multa; unânime",
+   "resumo_voto": "Acompanha pareceres da Procuradoria; mantém a decisão de 1ª instância.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:35:35",
+     "justificativa": "Voto lido pelo relator com base na proposta de ação e nos pareceres da Procuradoria Federal.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:36:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:36:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:36:15",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 204/2019",
+   "ts": "1:37:13",
+   "processo": "",
+   "interessado": "autuados do Extrato 16",
+   "assunto": "Recurso administrativo de última instância contra multas de fiscalização: Extrato 16: auto postos e centros automotivos",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "abastecimento (revenda/distribuição)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "recurso conhecido e não provido, mantida integralmente a multa; unânime",
+   "resumo_voto": "Acompanha pareceres da Procuradoria; mantém a decisão de 1ª instância.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:37:13",
+     "justificativa": "Voto lido pelo relator com base na proposta de ação e nos pareceres da Procuradoria Federal.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:37:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:37:53",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:37:53",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 207/2019",
+   "ts": "1:38:40",
+   "processo": "",
+   "interessado": "autuados do Extrato 19",
+   "assunto": "Recurso administrativo de última instância contra multas de fiscalização: Extrato 19: postos e revendedores (Jotabê, Garrett etc.)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "abastecimento (revenda/distribuição)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "recurso conhecido e não provido, mantida integralmente a multa; unânime",
+   "resumo_voto": "Acompanha pareceres da Procuradoria; mantém a decisão de 1ª instância.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:38:40",
+     "justificativa": "Voto lido pelo relator com base na proposta de ação e nos pareceres da Procuradoria Federal.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:39:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:39:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:39:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 208/2019",
+   "ts": "1:39:31",
+   "processo": "",
+   "interessado": "autuados do Extrato 20",
+   "assunto": "Recurso administrativo de última instância contra multas de fiscalização: Extrato 20: varejistas de GLP; pena pecuniária e perdimento do produto",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "abastecimento (revenda/distribuição)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "recurso conhecido e não provido, mantida integralmente a multa; unânime",
+   "resumo_voto": "Acompanha pareceres da Procuradoria; mantém a decisão de 1ª instância.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:39:31",
+     "justificativa": "Voto lido pelo relator com base na proposta de ação e nos pareceres da Procuradoria Federal.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:40:11",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:40:11",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:40:11",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 209/2019",
+   "ts": "1:40:54",
+   "processo": "",
+   "interessado": "autuados do Extrato 21",
+   "assunto": "Recurso administrativo de última instância contra multas de fiscalização: Extrato 21: revendedor varejista de GLP; recurso não conhecido por pagamento da multa (preclusão lógica)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "abastecimento (revenda/distribuição)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "recurso não conhecido; unânime",
+   "resumo_voto": "Acompanha pareceres da Procuradoria; não conhecimento por pagamento da multa.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:40:54",
+     "justificativa": "Voto lido pelo relator com base na proposta de ação e nos pareceres da Procuradoria Federal.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:41:34",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:41:34",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:41:34",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 210/2019",
+   "ts": "1:42:05",
+   "processo": "",
+   "interessado": "autuados do Extrato 22",
+   "assunto": "Recurso administrativo de última instância contra multas de fiscalização: Extrato 22: TRR (Verizon Combustíveis)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "abastecimento (revenda/distribuição)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "recurso conhecido e não provido, mantida integralmente a multa; unânime",
+   "resumo_voto": "Acompanha pareceres da Procuradoria; mantém a decisão de 1ª instância.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:42:05",
+     "justificativa": "Voto lido pelo relator com base na proposta de ação e nos pareceres da Procuradoria Federal.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:42:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:42:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:42:45",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 211/2019",
+   "ts": "1:43:07",
+   "processo": "",
+   "interessado": "autuados do Extrato 23",
+   "assunto": "Recurso administrativo de última instância contra multas de fiscalização: Extrato 23: produtores/fornecedores de etanol (Alta Paulista etc.)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "abastecimento (revenda/distribuição)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "recurso conhecido e não provido, mantida integralmente a multa; unânime",
+   "resumo_voto": "Acompanha pareceres da Procuradoria; mantém a decisão de 1ª instância.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:43:07",
+     "justificativa": "Voto lido pelo relator com base na proposta de ação e nos pareceres da Procuradoria Federal.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:43:47",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:43:47",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:43:47",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 213/2019 (legenda: 203; número inferido)",
+   "ts": "1:44:25",
+   "processo": "",
+   "interessado": "autuados do Extrato 25",
+   "assunto": "Recurso administrativo de última instância contra multas de fiscalização: Extrato 25: Flórida Distribuidora de Petróleo (3 processos)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "abastecimento (revenda/distribuição)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "recurso conhecido e não provido, mantida integralmente a multa; unânime",
+   "resumo_voto": "Acompanha pareceres da Procuradoria; mantém a decisão de 1ª instância.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:44:25",
+     "justificativa": "Voto lido pelo relator com base na proposta de ação e nos pareceres da Procuradoria Federal.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:45:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:45:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:45:05",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 214/2019",
+   "ts": "1:45:36",
+   "processo": "",
+   "interessado": "autuados do Extrato 26",
+   "assunto": "Recurso administrativo de última instância contra multas de fiscalização: Extrato 26: Petromar e Gran Petro distribuidoras (5 processos)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "abastecimento (revenda/distribuição)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "recurso conhecido e não provido, mantida integralmente a multa; unânime",
+   "resumo_voto": "Acompanha pareceres da Procuradoria; mantém a decisão de 1ª instância.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:45:36",
+     "justificativa": "Voto lido pelo relator com base na proposta de ação e nos pareceres da Procuradoria Federal.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:46:16",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:46:16",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:46:16",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 215/2019",
+   "ts": "1:46:45",
+   "processo": "",
+   "interessado": "autuados do Extrato 27",
+   "assunto": "Recurso administrativo de última instância contra multas de fiscalização: Extrato 27: distribuidoras (GP, PDV Brasil, Biopetróleo etc.; 4 processos)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "abastecimento (revenda/distribuição)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "recurso conhecido e não provido, mantida integralmente a multa; unânime",
+   "resumo_voto": "Acompanha pareceres da Procuradoria; mantém a decisão de 1ª instância.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:46:45",
+     "justificativa": "Voto lido pelo relator com base na proposta de ação e nos pareceres da Procuradoria Federal.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:47:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:47:25",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:47:25",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 216/2019",
+   "ts": "1:48:15",
+   "processo": "",
+   "interessado": "autuados do Extrato 28",
+   "assunto": "Recurso administrativo de última instância contra multas de fiscalização: Extrato 28: Orca Distribuidora; recurso não conhecido por parcelamento da multa",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "abastecimento (revenda/distribuição)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "recurso não conhecido; unânime",
+   "resumo_voto": "Acompanha pareceres da Procuradoria; não conhecimento por parcelamento da multa.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:48:15",
+     "justificativa": "Voto lido pelo relator com base na proposta de ação e nos pareceres da Procuradoria Federal.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:48:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:48:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:48:55",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 217/2019",
+   "ts": "1:49:17",
+   "processo": "",
+   "interessado": "autuados do Extrato 29",
+   "assunto": "Recurso administrativo de última instância contra multas de fiscalização: Extrato 29: Terra Brasil (2 processos; ponto de abastecimento)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "abastecimento (revenda/distribuição)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "provido em 1 processo (insubsistente por falta de prova de comercialização); não provido no outro (multa e perdimento mantidos); unânime",
+   "resumo_voto": "Acompanha pareceres da Procuradoria; mantém a decisão de 1ª instância.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:49:17",
+     "justificativa": "Voto lido pelo relator com base na proposta de ação e nos pareceres da Procuradoria Federal.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:49:57",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:49:57",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:49:57",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 218/2019",
+   "ts": "1:51:16",
+   "processo": "",
+   "interessado": "autuados do Extrato 30",
+   "assunto": "Recurso administrativo de última instância contra multas de fiscalização: Extrato 30: Condomínio Garagem 20 (ponto de abastecimento)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "abastecimento (revenda/distribuição)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "recurso conhecido e não provido, mantida integralmente a multa; unânime",
+   "resumo_voto": "Acompanha pareceres da Procuradoria; mantém a decisão de 1ª instância.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:51:16",
+     "justificativa": "Voto lido pelo relator com base na proposta de ação e nos pareceres da Procuradoria Federal.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:51:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:51:56",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:51:56",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 221/2019",
+   "ts": "1:52:22",
+   "processo": "",
+   "interessado": "autuados do Extrato 31",
+   "assunto": "Recurso administrativo de última instância contra multas de fiscalização: Extrato 31: produtores/importadores de óleo lubrificante (Militec etc.; 2 processos)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "abastecimento (revenda/distribuição)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "recurso conhecido e não provido, mantida integralmente a multa; unânime",
+   "resumo_voto": "Acompanha pareceres da Procuradoria; mantém a decisão de 1ª instância.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:52:22",
+     "justificativa": "Voto lido pelo relator com base na proposta de ação e nos pareceres da Procuradoria Federal.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:53:02",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:53:02",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:53:02",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 245/2019",
+   "ts": "1:54:00",
+   "processo": "",
+   "interessado": "Secretaria Executiva",
+   "assunto": "Plano de ação (grupos de trabalho, minuta de IN e estudo de setor de julgamento de recursos) para implantar melhorias do relatório final sobre instrução e julgamento de processos sancionadores",
+   "tema": [
+    "institucional",
+    "fiscalização e sanções",
+    "processo sancionador"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Secretaria Executiva reduziu para dois grupos de trabalho conforme pedido da diretoria de 4/abril; aprova o plano de ação.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:56:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:56:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:56:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:56:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 135/2019 (número incerto)",
+   "ts": "1:56:37",
+   "processo": "",
+   "interessado": "Interfusão (legenda) / ANP",
+   "assunto": "Sessão administrativa: terceira prorrogação (12 meses; R$ 295.906,08) do contrato de suporte, manutenção e consultoria das licenças do sistema de gestão de laboratório (CPT/Brasília)",
+   "tema": [
+    "administrativo",
+    "contratos de TI",
+    "qualidade de combustíveis (PMQC/PML)"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Redução de preço do item 2 negociada; ressalvas da Procuradoria atendidas.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:00:35",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:00:35",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:00:35",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:00:35",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "Designação de Diretor-Geral substituto (número n/i)",
+   "ts": "2:00:45",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Designação do diretor Felipe Kury como Diretor-Geral substituto de 6 a 17 de maio de 2019 (viagem do Diretor-Geral)",
+   "tema": [
+    "administrativo",
+    "institucional"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Designação por ausência do titular.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:01:02",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:01:02",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:01:02",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:01:02",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 303/2019 (extrapauta; número incerto)",
+   "ts": "2:01:30",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Extrapauta administrativa: nomeação interina de servidor (Alecsandro de Vasconcelos) como corregedor de 6 a 26/mai/2019 e de Úrsula Inácio Barcelos como corregedora depois, até novo titular",
+   "tema": [
+    "administrativo",
+    "institucional",
+    "corregedoria"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Substituição por férias da corregedora.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:02:25",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:02:25",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:02:25",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:02:25",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com erros graves (ano dito como 2009, números de PA e nomes de empresas distorcidos); números de PA marcados como incertos devem ser conferidos.",
+  "Presidente da sessão não nomeado: atribuído a Décio Oddone (Diretor-Geral no período, mandatos.json) por inferência com confiança média; a diretoria presente foi inferida da abertura («philippe cesário amorelli 10»; o «10» pode ser Décio).",
+  "Falantes de comentários e votos de acompanhamento não são identificáveis; votos de 'de acordo' foram atribuídos a todos os presentes com confiança média/baixa e ts aproximados. Aurélio Amaral não aparece na legenda.",
+  "Item 184: um diretor reforça o relator e outro diz seguir o relator criticando o parecer da Procuradoria; identidades não determinadas.",
+  "Relator dos PAs 245, 135, designação e nomeação não identificado."
+ ]
+}

@@ -1,0 +1,615 @@
+{
+ "meta": {
+  "video_id": "fc3t-ZV29vo",
+  "fonte": "legenda automática do YouTube; falantes quase não identificados no texto preparado (só um marcador no início); ts = tempo do vídeo; votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1004",
+  "data": "2019-12-05",
+  "formato": "presencial (inferido)",
+  "presidente_da_sessao": "Décio Oddone (Diretor-Geral, inferido pelo mandato)",
+  "diretores_presentes": [
+   "Décio Oddone",
+   "Aurélio Amaral",
+   "Felipe Kury",
+   "Dirceu Amorelli"
+  ],
+  "ausentes": [
+   "Cesário Cecchi"
+  ],
+  "observacoes": [
+   "Legenda confunde anos (2009 em vez de 2019) e números de proposta de ação; 'hélio' na legenda foi lido como Aurélio Amaral.",
+   "Cecchi ausente (citado como 'ausência do diretor Cesar'); Dirceu Amorelli parece sair após a PA 905 para fechar evento, por isso as votações administrativas só listam Oddone, Amaral e Kury (inferência).",
+   "Exposições de assunto sem deliberação: relatório de exploração de outubro/2019 (3:00:49) e esclarecimentos sobre a autorização 823/2019 da usina Canabrava (3:02:25, usina de etanol, regularização e regularidade fiscal); depois sessão reservada (3:31).",
+   "Sessão regulatória: PAs 688, 891, 881, 858, 902; extra-pautas 910, 906, 905; extra-pautas administrativas 685 e 888 antecipadas; administrativa: 851, 927, 928, 882."
+  ]
+ },
+ "itens": [
+  {
+   "id": "688",
+   "ts": "0:09:01",
+   "processo": "Proposta de ação 688/2019 (legenda diz 2009)",
+   "interessado": "não identificado (concessionária do campo de Polvo)",
+   "assunto": "Análise da revisão do plano de desenvolvimento do campo de Polvo com vista à redução do prazo/queda de produção; garantia de abandono",
+   "tema": [
+    "exploração e produção",
+    "plano de desenvolvimento",
+    "garantia de desativação e abandono"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "O relator pediu a retirada de pauta: a empresa pediu garantia de abandono nos moldes do que vem sendo aprovado e o parecer preliminar é favorável, mas depende de tramitação na Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "retira de pauta",
+     "ts": "0:09:08",
+     "justificativa": "Pediu retirada de pauta porque o processo ainda depende da tramitação pela procuradoria; parecer preliminar favorável.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "891",
+   "ts": "0:09:54",
+   "processo": "Proposta de ação 891/2019",
+   "interessado": "Repsol Sinopec Brasil S.A. (cedente) e Petrobras (cessionária/operadora)",
+   "assunto": "Cessão da totalidade da participação (11,11%) da Repsol Sinopec no contrato de concessão BM-S-21 (Pre-Namorado, 6ª rodada) para a Petrobras, que passa a ter 100%",
+   "tema": [
+    "cessão de contrato de concessão",
+    "exploração e produção",
+    "Petrobras",
+    "bloco BM-S-21"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado",
+   "resumo_voto": "Aprovada a cessão; Petrobras qualificada como operadora; parecer favorável da Procuradoria (nº 1274/19) e do CAP.",
+   "votos": [
+    {
+     "diretor": "não identificado",
+     "voto": "relator, aprova",
+     "ts": "0:11:51",
+     "justificativa": "Aprova a cessão da totalidade da participação da Repsol Sinopec à Petrobras no BM-S-21, com base na PA 891/2019 e parecer da procuradoria.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:12:02",
+     "justificativa": "Sem comentários; 'de acordo' coletivo.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:12:02",
+     "justificativa": "Sem comentários; 'de acordo' coletivo.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:12:02",
+     "justificativa": "Sem comentários; 'de acordo' coletivo.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:12:02",
+     "justificativa": "Sem comentários; 'de acordo' coletivo.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "881",
+   "ts": "0:12:16",
+   "processo": "Proposta de ação 881/2019",
+   "interessado": "concessionária do campo (nome não identificado); cessionária Ndash Brasil / Guindaste Brasil Óleo e Gás Ltda (legenda incerta)",
+   "assunto": "Cessão do contrato de concessão de Jibatuba (acumulações marginais, 1ª rodada) para empresa da oferta permanente, condicionada à substituição da garantia de desativação e abandono antes da assinatura do aditivo",
+   "tema": [
+    "cessão de contrato de concessão",
+    "acumulações marginais",
+    "garantia de desativação e abandono"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado, com condição",
+   "resumo_voto": "Aprovada a cessão da totalidade da participação, condicionada à substituição da garantia de desativação e abandono antes do termo aditivo; parecer da Procuradoria sem óbice (nº 2050/19).",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:14:12",
+     "justificativa": "Vota pela aprovação da cessão condicionada à substituição da garantia de desativação e abandono, conforme CAP e Procuradoria. Relator inferido pela fala seguinte (continuamos com Dirceu Amorelli).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:15:10",
+     "justificativa": "Sem comentários; 'de acordo' coletivo.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:15:10",
+     "justificativa": "Sem comentários; 'de acordo' coletivo.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:15:10",
+     "justificativa": "Sem comentários; 'de acordo' coletivo.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "858",
+   "ts": "0:15:27",
+   "processo": "Proposta de ação 858/2019",
+   "interessado": "Petrobras Transporte S.A. (Transpetro)",
+   "assunto": "Recurso da Transpetro contra aplicação de multas",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa)",
+    "Transpetro"
+   ],
+   "relator": "Cesário Cecchi (ausente; item apresentado por outro diretor)",
+   "resultado": "devolvido à área técnica para esclarecimento (sem decisão)",
+   "resumo_voto": "Na ausência do relator (Cecchi), o diretor que o substituía devolveu o processo à área técnica para um esclarecimento antes da decisão.",
+   "votos": [
+    {
+     "diretor": "não identificado",
+     "voto": "devolve à área técnica",
+     "ts": "0:15:33",
+     "justificativa": "Devolve o processo à área técnica para esclarecimento que gostaria que fosse feito; item não deliberado.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "902",
+   "ts": "0:15:49",
+   "processo": "Proposta de ação 902/2019 (mantida em pauta a pedido do diretor Cesário Cecchi)",
+   "interessado": "SPC, SDL, SIM (grupo de trabalho); PGFN; Procuradoria",
+   "assunto": "Uniformização da exigência de regularidade fiscal (certidões negativas, Cadin, Sicaf) nos atos normativos de autorização; apresentação do grupo de trabalho (que propunha suprimir a exigência na manutenção) e da SDR (impacto concorrencial)",
+   "tema": [
+    "regularidade fiscal",
+    "regulação normativa",
+    "abastecimento de combustíveis",
+    "etanol/biocombustíveis",
+    "distribuição e revenda",
+    "concorrência",
+    "grupo de trabalho"
+   ],
+   "relator": "Décio Oddone (inferido)",
+   "resultado": "sem voto sobre o mérito; criado grupo de trabalho (SEC, SDL, SPC, SIM) para apresentar proposta de uniformização em 90-120 dias; item tratado como extra-pauta/continuação",
+   "resumo_voto": "Grupo técnico (SPC) defendeu não exigir regularidade fiscal na manutenção; SDR e Procuradoria apontaram risco concorrencial e a lei de biocombustíveis; diretores debateram operacionalização, o risco de retirar 30-40% da produção de etanol em ago/2020 e a cooperação com a Fazenda. Decidido o grupo de trabalho.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "propõe grupo de trabalho (120 dias); aprova",
+     "ts": "1:42:02",
+     "justificativa": "Inescapável tratar a regularidade fiscal (prazo da lei do etanol em ago/2020); propõe grupo coordenado pela SEC com SDL, SPC e SIM para apresentar critérios de uniformização em 90/120 dias; defende exigir na outorga, preocupação com abastecimento.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o grupo de trabalho",
+     "ts": "1:45:00",
+     "justificativa": "Participou do debate sem voto em separado; a proposta de grupo de trabalho foi acolhida sem objeção registrada (voto individual não identificado com certeza).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o grupo de trabalho",
+     "ts": "1:45:00",
+     "justificativa": "Participou do debate (operacionalização, acordos de cooperação com fazendas); sem objeção registrada ao grupo de trabalho (atribuição de falas incerta).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o grupo de trabalho",
+     "ts": "1:45:00",
+     "justificativa": "Discutiu a experiência com barriga de aluguel e venda entre congêneres; defendeu estratificar o problema e criar grupo; atribuição das falas incerta.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "910",
+   "ts": "1:45:39",
+   "processo": "Proposta de ação 910/2019 (extra-pauta)",
+   "interessado": "SBQ/ANP; RenovaBio (CBIO)",
+   "assunto": "Minuta de resolução sobre geração de lastro para emissão primária de CBIOs (RenovaBio), alterando a Res. ANP 758/2018",
+   "tema": [
+    "RenovaBio",
+    "CBIO",
+    "regulação normativa",
+    "biocombustíveis"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado",
+   "resumo_voto": "Aprovada resolução após consulta e audiência pública (18/11/2019); parecer da Procuradoria nº 1280/19; vigência a partir de 24/12/2019.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "1:55:30",
+     "justificativa": "Vota pela aprovação da minuta para operacionalizar o RenovaBio a partir de 24/12; destaca fechamento do arcabouço regulatório. Relator atribuído por 'diretor Hélio' na legenda (provável Aurélio).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:56:25",
+     "justificativa": "Elogios à equipe e 'de acordo'.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:56:25",
+     "justificativa": "Elogios à equipe e 'de acordo'.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:56:25",
+     "justificativa": "Elogios à equipe e 'de acordo'.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "685",
+   "ts": "1:56:58",
+   "processo": "Proposta de ação 685/2019 (extra-pauta, sessão administrativa)",
+   "interessado": "SERPRO; plataforma CBIO/RenovaBio",
+   "assunto": "Aprovação e assinatura de contrato com o Serpro (inexigibilidade) para a plataforma informatizada de registro e controle das operações de lastro de CBIO, por 5 anos, cerca de R$ 16,79 milhões",
+   "tema": [
+    "RenovaBio",
+    "contratação direta / inexigibilidade",
+    "Serpro"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado",
+   "resumo_voto": "Aprovada a contratação do Serpro por inexigibilidade (art. 25 da Lei 8.666), parecer da Procuradoria nº 1262/19; valor total estimado R$ 16,788 mi em 5 anos.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "2:09:30",
+     "justificativa": "Vota pela aprovação do contrato com o Serpro por inexigibilidade.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:09:59",
+     "justificativa": "'De acordo' coletivo.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:09:59",
+     "justificativa": "'De acordo' coletivo.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:09:59",
+     "justificativa": "'De acordo' coletivo.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "888",
+   "ts": "2:10:12",
+   "processo": "Proposta de ação 888/2019 (extra-pauta, sessão administrativa)",
+   "interessado": "emissores primários de biocombustíveis (produtores e importadores); Serpro",
+   "assunto": "Valor a ser pago pelo emissor primário ao Serpro por nota fiscal analisada na plataforma CBIO: R$ 15,57 no primeiro período (24/12/2019 a 31/12/2020)",
+   "tema": [
+    "RenovaBio",
+    "CBIO",
+    "tarifa/valor por nota fiscal"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado",
+   "resumo_voto": "Aprovado o despacho que fixa R$ 15,57 por nota fiscal analisada no primeiro período; metodologia: valor anual do contrato dividido pela estimativa de notas; parecer da Procuradoria nº 5349/19.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "2:19:17",
+     "justificativa": "Vota pela aprovação do valor de R$ 15,57 por nota fiscal analisada no primeiro período.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:23:12",
+     "justificativa": "Elogios à equipe e 'de acordo' coletivo; Oddone fez pergunta sobre o volume financeiro movimentado pelo RenovaBio.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:23:12",
+     "justificativa": "Elogios à equipe e 'de acordo' coletivo; Oddone fez pergunta sobre o volume financeiro movimentado pelo RenovaBio.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:23:12",
+     "justificativa": "Elogios à equipe e 'de acordo' coletivo; Oddone fez pergunta sobre o volume financeiro movimentado pelo RenovaBio.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "906",
+   "ts": "2:24:13",
+   "processo": "Proposta de ação 906/2019 (extra-pauta)",
+   "interessado": "Comissão Especial de Licitação (oferta permanente); 18 licitantes vencedoras (14 qualificadas)",
+   "assunto": "Adjudicação do objeto e homologação parcial dos resultados do 1º ciclo da Oferta Permanente (33 blocos exploratórios, 10 licitantes; 2 áreas de acumulações marginais) e substituição do procurador federal na comissão",
+   "tema": [
+    "oferta permanente",
+    "licitação de blocos exploratórios",
+    "acumulações marginais",
+    "adjudicação e homologação"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado",
+   "resumo_voto": "Adjudicado e homologado parcialmente; convocadas as vencedoras qualificadas; novo procurador federal (Rafael dos Santos Bonfim, nome conforme legenda).",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "2:29:50",
+     "justificativa": "Voto consignado no processo; adjudica, homologa parcialmente e convoca vencedoras.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:30:14",
+     "justificativa": "'De acordo' coletivo.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:30:14",
+     "justificativa": "'De acordo' coletivo.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:30:14",
+     "justificativa": "'De acordo' coletivo.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "905",
+   "ts": "2:30:25",
+   "processo": "Proposta de ação 905/2019 (extra-pauta; legenda diz 2009)",
+   "interessado": "Comissão Especial de Licitação da 16ª Rodada",
+   "assunto": "Adjudicação do objeto e homologação da 16ª Rodada de Licitações de blocos exploratórios; substituição do procurador federal na comissão",
+   "tema": [
+    "16ª rodada de licitações",
+    "licitação de blocos exploratórios",
+    "adjudicação e homologação"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado",
+   "resumo_voto": "Aprovadas a adjudicação e a homologação da 16ª rodada, convocação das vencedoras e substituição do procurador; Kury notou erro de digitação (15ª/16ª) no dispositivo.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "2:33:00",
+     "justificativa": "Voto consignado no processo; adjudica e homologa a 16ª rodada.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:33:22",
+     "justificativa": "Registrou curiosidade sobre erro de digitação no item 1 (15ª em vez de 16ª); de acordo após correção (atribuição da fala incerta).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:33:39",
+     "justificativa": "'De acordo'.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:33:39",
+     "justificativa": "'De acordo' coletivo.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "851",
+   "ts": "2:43:32",
+   "processo": "Proposta de ação 851/2019 (SEC)",
+   "interessado": "Secretaria Executiva (SEC); Auditoria",
+   "assunto": "Alteração do Regimento Interno da ANP: delegação de competências e desvinculação entre unidades organizacionais e diretores (relatoria por sorteio)",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "governança"
+   ],
+   "relator": "Décio Oddone (inferido)",
+   "resultado": "aprovado: continuidade dos estudos; SEC e Auditoria aprimoram o texto e apresentam proposta final até 31/01/2020",
+   "resumo_voto": "Aprovou-se a continuidade dos estudos da desvinculação e determinou-se à SEC e à Auditoria que aprimorem o texto do regimento e apresentem proposta final até 31/01/2020, com reunião prévia de avaliação em meados de janeiro.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "relator, aprova",
+     "ts": "2:48:30",
+     "justificativa": "Propõe continuidade dos estudos de desvinculação e prazo até 31/01/2020; valoriza impessoalidade e governança.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:49:10",
+     "justificativa": "Concorda; vê itens que precisam de mais detalhamento.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator, com ressalva de prazo",
+     "ts": "2:50:00",
+     "justificativa": "Questionou se 31/01 seria suficiente dado o recesso; aceitou prazo não peremptório com reunião prévia (atribuição da fala incerta).",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "927",
+   "ts": "2:53:52",
+   "processo": "Proposta de ação 927/2019",
+   "interessado": "SGA",
+   "assunto": "Nomeação de José Antônio Rodrigues para cargo CGE/CCD de superintendente adjunto de gestão administrativa e aquisições",
+   "tema": [
+    "institucional",
+    "nomeação de servidor"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado",
+   "resumo_voto": "Nomeação aprovada; Fernando Dominoni (legenda incerta) sai do cargo.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "aprova",
+     "ts": "2:54:52",
+     "justificativa": "'De acordo'; sem comentários.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "aprova",
+     "ts": "2:54:52",
+     "justificativa": "'De acordo'; sem comentários.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "aprova",
+     "ts": "2:54:52",
+     "justificativa": "'De acordo'; sem comentários.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "928",
+   "ts": "2:55:01",
+   "processo": "Proposta de ação 928/2019",
+   "interessado": "SFI (fiscalização do abastecimento)",
+   "assunto": "Nomeações e exonerações: Paulo Roberto Corrêa Fraga (chefe do núcleo de fiscalização do abastecimento de SP) e Mauro Mota Laporte (coordenador regional de julgamento de processos RJ/downstream)",
+   "tema": [
+    "institucional",
+    "nomeação de servidor"
+   ],
+   "relator": "não identificado (relatou em substituição a diretor que saiu da sessão)",
+   "resultado": "aprovado",
+   "resumo_voto": "Aprovadas as duas nomeações.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "aprova",
+     "ts": "2:56:42",
+     "justificativa": "'De acordo' coletivo.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "aprova",
+     "ts": "2:56:42",
+     "justificativa": "'De acordo' coletivo.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "aprova",
+     "ts": "2:56:42",
+     "justificativa": "'De acordo' coletivo.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "882",
+   "ts": "2:56:56",
+   "processo": "Proposta de ação 882/2019 (extra-pauta; legenda diz 088)",
+   "interessado": "SDT (dados técnicos), SGA, STI; BDEP",
+   "assunto": "Aquisição de equipamento para expandir a biblioteca de fitas do banco de dados de exploração e produção (de 2.700 para 3.700 slots, 74 PB), estimativa R$ 5,5 milhões",
+   "tema": [
+    "dados técnicos",
+    "aquisição de TI",
+    "BDEP"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado",
+   "resumo_voto": "Aprovada a expansão da capacidade de armazenamento por licitação eletrônica, parecer da Procuradoria favorável com ressalvas atendidas.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "3:00:30",
+     "justificativa": "Explica a necessidade de ampliar o armazenamento (dados de rochas, tomografias, links em tempo real).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "3:00:37",
+     "justificativa": "'De acordo' coletivo.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "3:00:37",
+     "justificativa": "'De acordo' coletivo.",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "688",
+   "motivo": "Retirado de pauta pelo relator (aguarda tramitação na Procuradoria)"
+  }
+ ],
+ "limites_da_analise": [
+  "Texto preparado quase sem marcadores de falantes; atribuição de relatoria e de falas de diretores é inferida do contexto e do mandato; vários nomes na legenda estão deturpados.",
+  "Votos de 'acompanha' são coletivos ('de acordo'); ts aproximados; confiança baixa.",
+  "Item 902: debate extenso sem identificar quem falou; só a proposta de grupo de trabalho (Oddone, inferido) é segura.",
+  "Relatores dos itens 891 e 927/928 não identificados; 858 era de Cecchi (ausente).",
+  "Nomes citados mas fora da lista de diretores (superintendentes, procuradores) não foram registrados como votos."
+ ]
+}

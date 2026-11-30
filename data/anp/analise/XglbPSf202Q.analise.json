@@ -1,0 +1,774 @@
+{
+ "meta": {
+  "video_id": "XglbPSf202Q",
+  "fonte": "legenda automática do YouTube (muito ruidosa; transcrição quase sem marcadores de tempo); ts aproximados obtidos da legenda",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "973",
+  "data": "2019-04-18",
+  "formato": "presencial",
+  "presidente_da_sessao": "Décio Oddone (Diretor-Geral)",
+  "diretores_presentes": [
+   "Décio Oddone",
+   "Cesário Cecchi",
+   "Dirceu Amorelli",
+   "Aurélio Amaral",
+   "Felipe Kury"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão regulatória (itens de subvenção, preços de referência, P&D, concessões, autos de infração), extrapauta e sessão administrativa; encerramento ao fim com avisos (workshop de preços de combustíveis em 17/04, Renovabio, carta de serviços digitais).",
+   "Itens 11 a 24 (autos de infração e perdimento) foram mantidos em pauta para a semana seguinte por viagens de diretores."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:20",
+   "processo": "",
+   "interessado": "Diretoria",
+   "assunto": "Aprovação da ata da 972ª reunião e das Resoluções de Diretoria 241 a 249/2019",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovada",
+   "resumo_voto": "Sem comentários; todos de acordo.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo",
+     "ts": "0:00:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:00:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:00:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "0:00:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:00:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:01:06",
+   "processo": "PA 239/2019",
+   "interessado": "Êxito Importadora e Exportadora S/A",
+   "assunto": "Pedido de reconsideração contra negativa de recurso sobre subvenção econômica ao diesel (primeiro período da segunda fase, 2018); empresa pedia recálculo com tributos e ICMS de origem",
+   "tema": [
+    "subvenção econômica ao diesel",
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado: conhecido e negado provimento; mantida a não aprovação do pagamento da subvenção",
+   "resumo_voto": "Relator conhece (tempestivo) e nega provimento: preço médio sem tributos da empresa (R$ 2,1761/l) superou o preço de comparação da base regional Nordeste+Tocantins; PGF opinou pela faculdade de não conhecer e, no mérito, pelo não provimento.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator",
+     "ts": "0:08:45",
+     "justificativa": "conhecer por tempestividade e negar provimento no mérito, valorizando o trabalho da equipe",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:10:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator; lembra que no direito administrativo só se revê decisão com fatos novos, inexistentes aqui",
+     "ts": "0:10:20",
+     "confianca": "media",
+     "justificativa": "inexistência de fatos novos"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:10:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:10:15",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:10:50",
+   "processo": "PA 267/2019",
+   "interessado": "ANP (interno)",
+   "assunto": "Resolução que estabelece os preços de referência do petróleo de março de 2019 (royalties e participação especial)",
+   "tema": [
+    "preços de referência",
+    "participações governamentais",
+    "petróleo"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado",
+   "resumo_voto": "Matéria técnica, sem discussão jurídica; brent +3,3% e câmbio -3,3% no mês segundo a legenda (números incertos).",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:11:17",
+     "justificativa": "aprovar a resolução de preços de referência (Res. 703/2017)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:15:51",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:15:51",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:15:51",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:15:51",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:13:30",
+   "processo": "PA 268/2019",
+   "interessado": "ANP (interno)",
+   "assunto": "Resolução que estabelece o preço de referência do gás natural de março de 2019",
+   "tema": [
+    "preços de referência",
+    "participações governamentais",
+    "gás natural"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado",
+   "resumo_voto": "Relatado em conjunto com o PA 267/2019; destaque para variações nos campos de Peregrino e Alto do Rodrigues; matéria técnica.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:13:40",
+     "justificativa": "aprovar a resolução (Res. 40/2009, art. 8 par. 4 Dec. 2.705/98)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:15:51",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:15:51",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:15:51",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:15:51",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:15:51",
+   "processo": "PA 846/2018",
+   "interessado": "SPD - Superintendência de P&D",
+   "assunto": "Consulta e audiência pública sobre revisão do Regulamento Técnico ANP nº 3/2015 (Res. ANP 50/2015) sobre aplicação de recursos da cláusula de P,D&I; inclui aporte em startups e programas prioritários",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "pesquisa, desenvolvimento e inovação (cláusula de P&D)",
+    "exploração e produção"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado",
+   "resumo_voto": "Aprova consulta e audiência pública por 30 dias; simplificação, desburocratização e tratamento isonômico; PGF concluiu pela juridicidade com ressalvas atendidas. Colegas parabenizam a equipe.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator",
+     "ts": "0:17:00",
+     "justificativa": "simplificar e dar clareza ao regulamento, ampliar alternativas de aplicação de recursos de P&D",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo; parabeniza o relator e anuncia workshop da NEO em 22/04",
+     "ts": "0:22:03",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:22:42",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:22:42",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:22:42",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:22:50",
+   "processo": "PA 676/2018",
+   "interessado": "Petróleo Brasileiro S/A (Petrobras)",
+   "assunto": "Recurso administrativo contra a RD 514/2018, que aplicou o parágrafo único do art. 2º da Res. CNPE 2/2016 a campos inativos em terra (Lagoa Branca, Barra do Ipiranga, Rio Barra Seca, Rio Itaúnas Leste, Rio São Mateus Oeste, Jacupemba etc.)",
+   "tema": [
+    "extinção de contratos de concessão",
+    "campos maduros / oferta permanente",
+    "recursos administrativos",
+    "exploração e produção"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado: negado provimento; mantida a aplicação do art. 2º da Res. CNPE 2/2016 (início de extinção das concessões)",
+   "resumo_voto": "Mais de dois anos desde a primeira notificação; ANP já prorrogou prazos duas vezes; recurso sem fato novo; PGF sem óbice. Decisão visa devolver campos para operadores com investimento.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator",
+     "ts": "0:23:00",
+     "justificativa": "prazos já concedidos duas vezes e nenhuma retomada de produção; manter extinção",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator; destaca que amplia o escopo da oferta permanente e beneficia o Espírito Santo",
+     "ts": "0:29:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:29:28",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:29:28",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:29:28",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:29:50",
+   "processo": "PA 86/2019",
+   "interessado": "Petróleo Brasileiro S/A (Petrobras)",
+   "assunto": "Postergação do prazo do item 3 da RD 568/2018 para concluir cessão de 49 campos terrestres e de águas rasas (do 1º para o 2º semestre de 2019)",
+   "tema": [
+    "desinvestimento Petrobras",
+    "cessão de direitos",
+    "campos maduros",
+    "exploração e produção"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado, com prazo peremptório até 31 de dezembro de 2019",
+   "resumo_voto": "Concede prazo adicional até o fim de 2019 para protocolar pedido de cessão dos 49 campos; durante a discussão a diretoria ajustou o texto para fixar data peremptória de 31/12. Parte dos campos com produção interrompida.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator",
+     "ts": "0:30:30",
+     "justificativa": "acelerar o desinvestimento, que se arrasta há tempo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo com prazo peremptório até 31/12",
+     "ts": "0:36:21",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:36:09",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:36:09",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:36:09",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:36:42",
+   "processo": "PA 237/2019",
+   "interessado": "Petróleo Brasileiro S/A; Petro Vista Energia de Petróleo do Brasil Ltda.; Amarra Energy Brasil Ltda.",
+   "assunto": "Cessão da totalidade das participações (37,5% cada) da Petrobras-grupo e Petrovista no contrato de concessão do campo de Tartaruga (Rodada Zero) para a Amarra Energy, que seria operadora (75%)",
+   "tema": [
+    "cessão de contrato de concessão",
+    "exploração e produção"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado",
+   "resumo_voto": "Sem óbice da PGF (parecer 336/2019); aprova a cessão. Identificação da relatoria é inferida (legenda diz relatora).",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:37:00",
+     "justificativa": "processo regular e sem óbices",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:38:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:38:36",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:38:36",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:38:36",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:38:58",
+   "processo": "PA 820/2018",
+   "interessado": "Petrobras Distribuidora S.A. (BR)",
+   "assunto": "Retorno de pedido de vista: recurso contra autos de infração por etanol hidratado com metanol (11,2% e 12,7% vs. máx. 0,7%); multas de R$ 590.910 e R$ 1,64 milhão e revogação da autorização de distribuição (reincidência), base de Duque de Caxias",
+   "tema": [
+    "fiscalização e sanções",
+    "qualidade de combustíveis (etanol/metanol)",
+    "recursos administrativos",
+    "Resolução ANP 780/2019 (reincidência)"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado: conhecido e negado provimento quanto à multa; afastada a revogação com base na Res. 780/2019, condicionada a a empresa cumprir requisitos em três meses",
+   "resumo_voto": "Responsabilidade objetiva do distribuidor; mantém a pena pecuniária; para revogação aplica-se a nova Res. 780/2019 que permite desconsiderar infrações prévias para reincidência mediante requisitos. SFI e PGF alinhadas; empresa paga multa.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:50:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:50:06",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:50:06",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:50:06",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:50:06",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:50:23",
+   "processo": "PA 822/2018 e PA 823/2018 (julgados em conjunto)",
+   "interessado": "Raízen Combustíveis S.A. e Ipiranga Produtos de Petróleo S.A.",
+   "assunto": "Recursos contra quatro autos de infração por etanol hidratado fora da especificação (metanol 11,2% Raízen e 1,5% Ipiranga; máx. 0,7%); multas de R$ 1,52 milhão e R$ 450 mil (Raízen) e R$ 1,22 milhão cada (Ipiranga), valores sujeitos a erro de legenda",
+   "tema": [
+    "fiscalização e sanções",
+    "qualidade de combustíveis (etanol/metanol)",
+    "recursos administrativos",
+    "TAC / solução consensual"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado: conhecidos e negado provimento; multas mantidas; proposta de solução consensual da Raízen encaminhada à área técnica e à PGF para análise de vantajosidade",
+   "resumo_voto": "Atuação sancionatória vinculada; responsabilidade do distribuidor independe de dolo ou culpa. Houve debate sobre a carta da Raízen, protocolada na véspera, pedindo suspensão por 30 dias para análise de proposta de solução consensual (equipamentos kit metanol); prevaleceu seguir o julgamento e avaliar a proposta depois, sem interromper o processo. Tratamento isonômico e esgotamento da via administrativa citados.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:10:16",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:10:16",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:10:16",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:10:16",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:10:16",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:11:33",
+   "processo": "extrapauta",
+   "interessado": "Diretoria (GT de condicionamento: revisão das Res. ANP 27/2006 e 2011/2006 conforme legenda)",
+   "assunto": "Alteração da coordenação e prorrogação até 18/10/2019 do grupo de trabalho responsável pela revisão de resoluções",
+   "tema": [
+    "institucional / grupos de trabalho",
+    "regulação normativa"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado",
+   "resumo_voto": "Nova coordenação (titular Maíra Forte, suplente Rafael Bastos e Silva, nomes por legenda) e prazo até 18 de outubro de 2019 para etapas de consulta, audiência e resolução final.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:13:34",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:13:34",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:13:34",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:13:34",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:13:34",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:14:00",
+   "processo": "PA 926/2018",
+   "interessado": "SBQ / CPT ANP",
+   "assunto": "Contratação por inexigibilidade de licitação (12 meses, cerca de R$ 252.932,72) para manutenção de equipamentos de destilação do Centro de Pesquisas e Análises Tecnológicas",
+   "tema": [
+    "contratações administrativas",
+    "institucional"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado",
+   "resumo_voto": "Fornecedor exclusivo, carta de exclusividade renovada e preços comprovados; recomendações jurídicas atendidas.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:16:42",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:16:42",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:16:42",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:16:42",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:16:42",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "1:16:50",
+   "processo": "PA 222/2019",
+   "interessado": "empresa de agenciamento de viagens (nome ininteligível)",
+   "assunto": "Recurso contra multa por atrasos e falhas em contrato de agenciamento de viagens (R$ 4,19 milhões, 12 meses)",
+   "tema": [
+    "recursos administrativos",
+    "contratações administrativas",
+    "fiscalização e sanções"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado: conhecido e negado provimento; multa mantida",
+   "resumo_voto": "Atrasos na emissão de bilhetes internacionais (acima de 4 horas) e falhas no sistema; PGF recomendou manter a multa.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:19:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:19:48",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:19:48",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:19:48",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:19:48",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "1:20:00",
+   "processo": "PA 257/2019",
+   "interessado": "ANP",
+   "assunto": "Exoneração e nomeação de servidores (coordenação de business intelligence)",
+   "tema": [
+    "institucional / pessoal"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado",
+   "resumo_voto": "Exonera André da Silva Fonseca de coordenador e nomeia Silvio Roberto Teixeira da Costa (nomes por legenda).",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:20:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:20:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:20:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:20:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:20:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "1:20:40",
+   "processo": "PA 278/2019",
+   "interessado": "SPD",
+   "assunto": "Exoneração e nomeação de servidores no âmbito da SPD",
+   "tema": [
+    "institucional / pessoal"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado",
+   "resumo_voto": "Nomeia Eduardo Barros Neves como coordenador de projetos e programas finalizados (nome por legenda).",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "1:20:45",
+     "justificativa": "",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:21:23",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:21:23",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:21:23",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:21:23",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "1:21:30",
+   "processo": "Exposição de assunto 25/2019",
+   "interessado": "Diretoria Amorelli (SBP)",
+   "assunto": "Atos administrativos por delegação da SBP em fevereiro de 2019: 33 despachos para 15 operadoras (antecipação de produção, programa anual de trabalho, queima de gás até 100 milhões m3)",
+   "tema": [
+    "informe",
+    "exploração e produção"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "apenas exposição, sem votação",
+   "resumo_voto": "Informe sem deliberação.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, expõe (sem votação)",
+     "ts": "1:21:35",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "11 a 24",
+   "assunto": "Itens de autos de infração/perdimento da pauta",
+   "motivo": "mantidos em pauta (adiados) por compromissos de viagem de diretores; relato na semana seguinte",
+   "ts": "1:11:00"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática muito ruim: um único bloco de texto, sem marcação de falante; votos de quem apenas concorda são atribuídos como acompanhamento com confiança baixa/media, e ts são aproximados.",
+  "Presença: Oddone (presidente por inferência do mandato), Cecchi, Amorelli, Aurélio Amaral e Felipe Kury inferidos pelos mandatos vigentes em 18/04/2019; não confirmados na fala. Bruno Caselli aparece na legenda como falante (provavelmente superintendente na época) e não foi tratado como diretor votante.",
+  "Relatorias dos itens 9, 10, 11, 12, 13 e 14 não identificadas na legenda; a relatoria dos itens 6, 7, 8 foi atribuída a Dirceu Amorelli por contexto (referências a sua diretoria).",
+  "Número da PA do item 5 aparece como 846/2018 e 746/2018 na legenda. Valores, números de resoluções e nomes próprios podem estar errados.",
+  "O voto de Oddone no item 10 e em vários itens não é audível separadamente; o aval da diretoria é inferido pelo fecho 'aprovado' do presidente."
+ ]
+}

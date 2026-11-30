@@ -1,0 +1,525 @@
+{
+ "meta": {
+  "video_id": "3hn_srQ5KM4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1010",
+  "data": "2020-02-20",
+  "formato": "presencial/transmitida",
+  "presidente_da_sessao": "Aurélio Amaral (Diretor-Geral substituto)",
+  "diretores_presentes": [
+   "Aurélio Amaral",
+   "Felipe Kury",
+   "Cesário Cecchi"
+  ],
+  "ausentes": [
+   "Décio Oddone (Diretor-Geral, de férias)",
+   "Dirceu Amorelli (ausente; deixou votos escritos)"
+  ],
+  "observacoes": [
+   "Reunião 1010 de 20/02/2020; encerra a transmissão e passa à sessão reservada por volta de 2:24.",
+   "Aurélio Amaral preside como Diretor-Geral substituto e vota por último.",
+   "Amorelli votou por escrito nos itens 3 a 6, lidos por Aurélio e Cecchi."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:02:32",
+   "processo": "Proposta de Ação 107/2020",
+   "interessado": "Gabinete do Diretor-Geral",
+   "assunto": "Alteração da agenda regulatória ANP 2020-2021 (campo «diretrizes da diretoria colegiada», documentos do DG sobre abastecimento de combustíveis e desvinculação dos diretores das unidades no regimento interno)",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "governança / institucional",
+    "distribuição e revenda de combustíveis"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "item 1 indeferido; item 2 deferido (com debate sobre redação); item 3 sem apreciação (matéria da revisão do regimento, PA 851/2019)",
+   "resumo_voto": "Relatada pelo DG substituto por proposta do Diretor-Geral (de férias). Kury e Cecchi rejeitaram reintroduzir o campo diretrizes na agenda da SDL (isonomia entre unidades, inconsistências técnicas da NT 1/2020 SDL). No item 2, Kury propôs deferimento parcial (documentos considerados na análise, sem exigir justificativa individual por recomendação não acatada). Item 3 fora do objeto, pois o regimento interno corre em PA própria. Após questão de ordem da SDL, o presidente da sessão registrou item 1 indeferido e item 2 deferido por consenso.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "indefere item 1; defere parcialmente item 2; item 3 não é objeto",
+     "ts": "0:10:00",
+     "justificativa": "campo diretrizes cria inconsistências técnicas, quebra isonomia entre unidades e antecipa opção regulatória sem estudo; exigir justificativa para cada recomendação não acatada não é isonômico e a AIR já trata contribuições",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "indefere item 1; defere item 2; item 3 fora do objeto",
+     "ts": "0:33:15",
+     "justificativa": "agenda é construída pelas unidades finalísticas; DG alterou só 3 ações da SDL, sem isonomia com as demais 57; documentos de órgãos e sociedade devem ser analisados na AIR; item 3 está na PA do regimento interno",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator; item 1 indeferido, item 2 deferido, item 3 sem apreciação",
+     "ts": "0:39:53",
+     "justificativa": "registra consenso: item 1 indeferido, item 2 deferido, item 3 não objeto da PA; defendeu antes que a agenda reflita os desinvestimentos da Petrobras",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:40:53",
+   "processo": "Proposta de Ação 008?/2020 (número ilegível na legenda)",
+   "interessado": "Petrobras; SDR/SDC",
+   "assunto": "Apuração do valor a restituir à União por pagamento a maior da subvenção econômica ao óleo diesel (terceira fase, 3º e 4º períodos; valor em torno de R$ 500 mil, ilegível)",
+   "tema": [
+    "subvenção ao diesel",
+    "Petrobras",
+    "fiscalização e sanções"
+   ],
+   "relator": "não identificado",
+   "resultado": "deliberação não identificada na legenda",
+   "resumo_voto": "Recomendação da área técnica lida, com exigência de devolução do valor pago a maior acrescido da Selic. A fala seguinte vira questão de ordem sobre o item 2 da PA 107/2020; não há voto claro dos diretores sobre este processo.",
+   "votos": []
+  },
+  {
+   "id": "3",
+   "ts": "0:45:30",
+   "processo": "Proposta de Ação 004/2020",
+   "interessado": "SDP; campos maduros (modelos para todos os casos, incl. Petro Rio / campo de Polvo)",
+   "assunto": "Aprovação de modelos de termo aditivo para redução de royalties como incentivo à produção incremental em campos maduros (Res. ANP 749/2018): campos de pequena produção (5%) e de grande produção (7,5% ou 5%)",
+   "tema": [
+    "exploração e produção",
+    "redução de royalties",
+    "campos maduros",
+    "contratos de concessão"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Itens 3, 4 e 5 relatados em conjunto, com apresentação da SDP. Modelos de termo aditivo elaborados antes da aprovação, sem óbice da procuradoria.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "1:12:38",
+     "justificativa": "modelos servirão a mais de 40 pedidos de redução de royalties",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:12:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo (voto escrito, ausente da sessão)",
+     "ts": "1:12:55",
+     "justificativa": "voto deixado por escrito, lido na sessão",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "1:13:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:13:35",
+   "processo": "Proposta de Ação 028/2020",
+   "interessado": "Petro Rio (campo de Polvo); SDP",
+   "assunto": "Alteração das modalidades e do valor da garantia financeira de desativação e abandono do campo de Polvo (reformulação da RD 996/2015): custo reduzido para cerca de US$ 51,67 milhões, com carta de crédito, garantia corporativa em 30 dias e fundo de provisionamento",
+   "tema": [
+    "exploração e produção",
+    "descomissionamento",
+    "garantias financeiras",
+    "Petro Rio"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade (provimento parcial ao pedido de reformulação)",
+   "resumo_voto": "Redução da estimativa de custos para 51.667.760 dólares, revisável anualmente no PAT; aprova carta de crédito, garantia corporativa e fundo de provisionamento, este até seis meses antes do fim da vigência da carta de crédito.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova (provimento parcial)",
+     "ts": "1:13:35",
+     "justificativa": "nota técnica 9/2020 SDP e pareceres; procuradoria sem óbice",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:14:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo (voto escrito)",
+     "ts": "1:14:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "1:15:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:15:16",
+   "processo": "Proposta de Ação 688/2019",
+   "interessado": "Petro Rio (campo de Polvo); SDP",
+   "assunto": "Revisão do plano de desenvolvimento do campo de Polvo e redução de royalties para 5% sobre a produção incremental (curva de referência), com pedido subsidiário considerando a campanha de perfuração de 2018 (cenário 3)",
+   "tema": [
+    "exploração e produção",
+    "redução de royalties",
+    "Petro Rio",
+    "plano de desenvolvimento"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado o cenário 3 (curva de referência com a campanha de 2018, 5%, efeitos ex nunc); Cecchi impedido",
+   "resumo_voto": "Aurélio e Kury votaram inicialmente pelo pedido original (cenário 2); Amorelli, por voto escrito, aprovou o cenário 3 (curva com a produção da campanha de 2018, arrecadação estimada superior). Para evitar nova discussão e não sinalizar mal ao investidor, Kury e Aurélio acompanharam Amorelli. Cecchi declarou-se impedido.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator; inicialmente pedido original; depois acompanha Amorelli (cenário 3)",
+     "ts": "1:26:11",
+     "justificativa": "pena a convergência, mas evita mais atraso na deliberação; defendeu o marco para atração de investimentos pós-desinvestimento da Petrobras",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "inicialmente pedido original; acompanha Amorelli (cenário 3)",
+     "ts": "1:26:00",
+     "justificativa": "não considerar investimento já feito sinaliza mal; não há impedimento jurídico; evita rediscussão",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "voto escrito: aprova cenário 3 (indeferia o pedido original antes das PAs 004 e 028)",
+     "ts": "1:21:00",
+     "justificativa": "benefício econômico aos entes federados comprovado com a nova curva (cerca de R$ 24,8 milhões segundo ofício); cumprida a RD 996/2015 após aprovar as PAs 004 e 028",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "impedido",
+     "ts": "1:20:33",
+     "justificativa": "declarou-se impedido por conflito de interesse ligado ao processo na época da entrada na ANP",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:27:07",
+   "processo": "Proposta de Ação 068/2020",
+   "interessado": "Wintershall Dea Brasil (cedente); Murphy Brasil (cessionária)",
+   "assunto": "Cessão de 30% de participação nos contratos de concessão dos blocos POT-T-857, POT-T-863 e POT-T-865 (Bacia Potiguar, 15ª Rodada) à Murphy, condicionada a novas garantias do PEM",
+   "tema": [
+    "exploração e produção",
+    "cessão de contrato de concessão",
+    "15ª Rodada",
+    "Bacia Potiguar"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade, com condição de novas garantias financeiras",
+   "resumo_voto": "Relatada por Aurélio em nome de Amorelli; Murphy qualificada como não operadora; CAP unânime; procuradoria sem óbice (parecer 034/2020); garantias do programa exploratório mínimo corrigidas pelo IGP-DI antes dos aditivos.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova (voto escrito)",
+     "ts": "1:32:30",
+     "justificativa": "aprova conforme SPL e CAP, com condição de garantias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "1:33:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:33:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "1:33:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:43:00",
+   "processo": "Proposta de Ação 085/2020",
+   "interessado": "SDL",
+   "assunto": "Homologação do 61º Leilão de Biodiesel (1,12 bilhão de litros; preço médio corrigido na sessão para R$ 3.002,23/m3)",
+   "tema": [
+    "biocombustíveis",
+    "leilão de biodiesel",
+    "abastecimento"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Homologação das etapas do Edital 001/2020 para abastecimento de 1º de março a 30 de abril de 2020; corrigido equívoco no preço médio.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova homologação",
+     "ts": "1:43:22",
+     "justificativa": "volume atende mistura obrigatória e voluntária",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "1:45:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "1:46:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:46:13",
+   "processo": "PA 354/2019 SFI",
+   "interessado": "Posto 3000 Ltda. (revendedor de combustíveis)",
+   "assunto": "Pedido de afastamento da pena de revogação considerando a Res. ANP 780/2019 (pagamento de multa anterior à resolução)",
+   "tema": [
+    "fiscalização e sanções",
+    "revenda de combustíveis",
+    "multa e reincidência"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Afasta a pena de revogação do posto e desconsidera para reincidência condenações cuja multa foi paga voluntariamente antes da Res. 780/2019, com pedido administrativo no prazo de três meses; entendimento aplicável a casos iguais por isonomia.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "1:52:30",
+     "justificativa": "processo parecido com a procuradoria; rigor extremo seria inadequado a pequenas empresas em crise",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:53:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "1:54:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:54:22",
+   "processo": "Proposta de Ação 083/2020",
+   "interessado": "Transportadora Associada de Gás (TAG); Petrobras; SIM",
+   "assunto": "Referendo da prorrogação cautelar das autorizações de operação provisórias da TAG (termo de compromisso com a Petrobras), antes por 45 dias",
+   "tema": [
+    "infraestrutura e movimentação",
+    "gasodutos",
+    "TAG",
+    "referendo"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade, com prorrogação por 90 dias (em vez de 45)",
+   "resumo_voto": "Referendo do despacho do DG e nova prorrogação cautelar. Cecchi sugeriu dobrar o prazo para 90 dias; aprovado.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova referendo",
+     "ts": "1:56:00",
+     "justificativa": "necessidade de concluir o novo termo de compromisso",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:57:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "aprova com prorrogação por 90 dias",
+     "ts": "1:57:44",
+     "justificativa": "negociação complexa e Carnaval; evita novo pedido de prazo",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:58:30",
+   "processo": "Proposta de Ação 104/2020",
+   "interessado": "Petrobras; Transpetro; SIM",
+   "assunto": "Revisão quinquenal da preferência do proprietário em dutos de transporte de petróleo, derivados e biocombustíveis com 15 km ou mais (Res. ANP 35/2012)",
+   "tema": [
+    "dutos",
+    "preferência do proprietário",
+    "Transpetro",
+    "regulação normativa"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a minuta de despacho com volumes mensais de preferência da Petrobras; análise de manifestações de interesse de terceiros (Latam, Raízen, Logum); procuradoria sem óbice.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "1:59:05",
+     "justificativa": "parecer 9/2019 SIM e Res. 35/2012",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "2:02:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "2:02:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "2:02:57",
+   "processo": "Portaria SEC 078/2020 (PA)",
+   "interessado": "Secretaria Executiva",
+   "assunto": "Portaria com procedimentos para a lista de substituição de diretores (art. 10 da Lei 9.986/2000, alterado pela Lei 13.848/2019) e listas tríplices",
+   "tema": [
+    "institucional",
+    "lista de substituição de diretores",
+    "regulação normativa"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade, com exclusão do parágrafo 4º do art. 9º (recomendação da procuradoria)",
+   "resumo_voto": "Procuradoria recomendou excluir dispositivo sobre vacância do Diretor-Geral, por já estar na lei. Lista vale por dois anos; indicado acumula funções por até 180 dias, sem acúmulo de vencimentos.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "2:03:30",
+     "justificativa": "metodologia já aprovada em 12/12/2019 e parecer 037/2020",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha",
+     "ts": "2:08:48",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "2:13:53",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "2:14:15",
+   "processo": "Proposta de Ação 035/2020",
+   "interessado": "Auditoria Interna (AUDI)",
+   "assunto": "Plano Anual de Auditoria Interna (PAINT) 2020",
+   "tema": [
+    "institucional",
+    "auditoria interna",
+    "CGU"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "PAINT 2020 aprovado antes do envio à CGU (último dia útil de fevereiro); relatado por Aurélio em nome de Cecchi; sem análise jurídica.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relata em nome de Cecchi, aprova",
+     "ts": "2:14:22",
+     "justificativa": "plano obrigatório, enviado à CGU até fevereiro",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator (por Aurélio), aprova",
+     "ts": "2:14:22",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "2:18:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "2:19:16",
+   "processo": "Proposta de Ação 114/2020 SGA (extrapauta)",
+   "interessado": "CPRM / Serviço Geológico do Brasil",
+   "assunto": "Prorrogação por cinco anos do contrato de comodato e do TED com a CPRM (bloco A4, Av. Pasteur 404, Urca), abrigando o data center da ANP; redução da área para 480 m2 a partir de 1/7/2020",
+   "tema": [
+    "institucional",
+    "contratos administrativos",
+    "tecnologia da informação"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorrogação até 2025, valor anual até R$ 600 mil de rateio; parecer da procuradoria 0051/2020; agradecimento à procuradoria pela agilidade.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "2:19:16",
+     "justificativa": "data center e acervo de dados geológicos; urgência da assinatura",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "2:23:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "2:23:10",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática muito ruim, sem marcadores de tempo internos: ts de votos de seguidores são aproximados e atribuição de falantes é inferida.",
+  "Presidente não nomeado na legenda: Aurélio Amaral como Diretor-Geral substituto (Oddone em férias) foi inferido do texto e de mandatos.json, confiança media.",
+  "Item 1: ordem das falas de Kury, Cecchi e Aurélio ambígua; resultado do item 2 (deferimento por consenso x deferimento parcial de Kury) pouco claro.",
+  "Item 2 (subvenção ao diesel): número do processo e valor ilegíveis; não há deliberação identificável.",
+  "Item 5: autoria de falas (quem votou o cenário 2, quem se declarou impedido) inferida; atribuído impedimento a Cecchi com confiança media.",
+  "Item 11: relator e votos incertos na legenda.",
+  "Sessão reservada posterior não transmitida."
+ ]
+}

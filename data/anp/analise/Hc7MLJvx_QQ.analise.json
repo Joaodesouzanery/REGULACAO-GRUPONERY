@@ -1,0 +1,596 @@
+{
+ "meta": {
+  "video_id": "Hc7MLJvx_QQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "982",
+  "data": "2019-06-27",
+  "formato": "presencial (Rio de Janeiro) com videoconferência",
+  "presidente_da_sessao": "Décio Oddone (Diretor-Geral)",
+  "diretores_presentes": [
+   "Décio Oddone",
+   "Aurélio Amaral",
+   "Felipe Kury",
+   "Cesário Cecchi",
+   "Dirceu Amorelli"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão regulatória, intervalo e sessão administrativa; encerra com sessão reservada (não transmitida).",
+   "Aprovação da ata da RD 981 e resoluções (0:00-0:01) sem votos individuais registrados.",
+   "11 itens deliberados, todos aprovados por unanimidade; PA 475/2019 mantido em pauta.",
+   "Encerramento (1:32-1:45): comentários sobre a nova lei das agências, oferta permanente (35 inscritos), transparência de preços e fator de recuperação."
+  ]
+ },
+ "itens": [
+  {
+   "id": "PA 264/2019",
+   "ts": "0:01:27",
+   "processo": "PA 264/2019",
+   "interessado": "SBQ / CPT; AEA e Petrobras (pleitos); setor de combustíveis",
+   "assunto": "Minuta de resolução substitutiva da Res. ANP 40/2013 (especificações e controle de qualidade da gasolina automotiva): realização de consulta pública seguida de audiência pública",
+   "tema": [
+    "gasolina automotiva",
+    "regulação normativa (resolução, consulta pública, audiência pública)",
+    "especificação de combustíveis",
+    "qualidade de combustíveis"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade, com ressalva de prazo (consulta pública de 45 dias em vez de 30)",
+   "resumo_voto": "Aurélio propôs consulta de 30 dias seguida de audiência; após sugestão de um diretor (nova lei das agências, 45 dias mínimos), a diretoria adotou 45 dias. Novos parâmetros: massa específica, RON 93 (premium), destilação T50/T90, exclusão do IAD.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova (consulta pública 30 dias, ajustada para 45)",
+     "ts": "0:09:00",
+     "confianca": "alta",
+     "justificativa": "novas especificações para eficiência dos motores e proconve L7/L8, Rota 2030, impedir gasolina mais leve; pleitos da AEA e da Petrobras"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha; sugere consulta de 45 dias",
+     "ts": "0:09:30",
+     "confianca": "baixa",
+     "justificativa": "nova lei das agências (publicada no DOU no dia anterior) fixa mínimo de 45 dias de consulta pública; adotar já"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:09:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:09:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "aprova com a ressalva dos 45 dias",
+     "ts": "0:13:35",
+     "confianca": "media",
+     "justificativa": "comentário sobre a transformação do setor (resoluções do CNPE sobre refino, abastecimento e gás natural)"
+    }
+   ]
+  },
+  {
+   "id": "PA 466/2019",
+   "ts": "0:13:52",
+   "processo": "PA 466/2019",
+   "interessado": "Petrobras; SPL; MME; TCU",
+   "assunto": "Alteração do pré-edital da rodada de licitações dos excedentes da cessão onerosa (anexo 22, termo de confidencialidade do pacote de dados técnicos adicional) e envio ao MME; autorização à SPL para publicar comunicado e ao TCU para encaminhamento",
+   "tema": [
+    "exploração e produção",
+    "rodada de licitação / partilha de produção",
+    "cessão onerosa",
+    "regulação normativa (pré-edital)",
+    "institucional/TCU"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (com retificação do dispositivo para incluir envio ao TCU)",
+   "resumo_voto": "Mudança formal no termo de confidencialidade a pedido da Petrobras; aprovação do MME necessária (art. 11 Lei 12.351/2010); sem necessidade de parecer jurídico por tratar de correção formal.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:19:37",
+     "confianca": "alta",
+     "justificativa": "alteração de forma e esclarecimentos de responsabilização do licitante; envio ao MME e ao TCU"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (Diretor-Geral, encerra a votação)",
+     "ts": "0:19:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "0:19:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:19:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:19:55",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 387/2019",
+   "ts": "0:20:53",
+   "processo": "PA 387/2019",
+   "interessado": "Utum Engenharia e Serviço Ltda.; campo de Urutaú (Bacia Potiguar); SDP",
+   "assunto": "Aprovação do relatório final da fase de reabilitação do campo de Urutaú (4ª rodada de acumulações marginais) e devolução da garantia financeira do PTI",
+   "tema": [
+    "exploração e produção",
+    "campo marginal / onshore",
+    "contrato de concessão",
+    "garantia financeira"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatório lido pela assessoria em nome do diretor Amorelli; poço reaberto, produção desde dez/2018 (~140 barris/mês-dia conforme fala, incerto); parecer da Procuradoria sem óbices.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:24:48",
+     "confianca": "alta",
+     "justificativa": "PTI cumprido, declaração de comercialidade e devolução da garantia"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (Diretor-Geral, encerra a votação)",
+     "ts": "0:26:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "0:26:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:26:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:26:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 462/2019",
+   "ts": "0:27:18",
+   "processo": "PA 462/2019",
+   "interessado": "Petrobras; FPSO P-68 (campos de Berbigão e Sururu, Bacia de Santos); SDP",
+   "assunto": "Autorização de queima extraordinária de gás no comissionamento da FPSO P-68: máximo de 82,96 milhões de m3 em 180 dias",
+   "tema": [
+    "exploração e produção",
+    "queima de gás",
+    "comissionamento de FPSO",
+    "pré-sal / Bacia de Santos"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Queima limitada ao volume da nota técnica 26/2019, com relatórios mensais e condicionada a aprovação de medição fiscal, segurança operacional e licenças ambientais.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:30:20",
+     "confianca": "alta",
+     "justificativa": "matéria técnica; premissas da SDP"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (Diretor-Geral, encerra a votação)",
+     "ts": "0:32:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "0:32:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:32:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:32:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 552/2018",
+   "ts": "0:32:15",
+   "processo": "PA 552/2018",
+   "interessado": "Município de Araruama (RJ); SPG; campo de Mero",
+   "assunto": "Enquadramento do município de Araruama (RJ) na zona de produção principal do Estado do RJ (ZPP-RJ) para distribuição de royalties, com efeitos retroativos a nov/2017 e parcelamento do débito em 12 parcelas",
+   "tema": [
+    "participações governamentais",
+    "royalties",
+    "enquadramento de município",
+    "exploração e produção"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "ZPP passa de 18 para 19 municípios (valor da fala incerto); crédito retroativo para Araruama e débito parcelado dos demais; Procuradoria favorável; municípios intimados sem objeção relevante.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:37:40",
+     "confianca": "alta",
+     "justificativa": "confrontação do poço do campo de Mero com o município (IBGE); parcelamento para diluir impacto"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (Diretor-Geral, encerra a votação)",
+     "ts": "0:38:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:38:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:38:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:38:05",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 478/2019",
+   "ts": "0:38:20",
+   "processo": "PA 478/2019",
+   "interessado": "KPMG Financial Risk e Actuarial Services Ltda.",
+   "assunto": "Credenciamento da KPMG como firma inspetora para certificação da produção e importação eficiente de biocombustíveis (Res. ANP 758/2018, RenovaBio)",
+   "tema": [
+    "biocombustíveis",
+    "RenovaBio",
+    "credenciamento de firma inspetora",
+    "sustentabilidade"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Documentação do checklist da Res. 758/2018 completa; quinta firma inspetora credenciada; sem passagem pela Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:41:00",
+     "confianca": "alta",
+     "justificativa": "atende todos os requisitos; aumenta competitividade e número de certificadoras"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (Diretor-Geral, encerra a votação)",
+     "ts": "0:42:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:42:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:42:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:42:05",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 476/2019",
+   "ts": "0:42:25",
+   "processo": "PA 476/2019",
+   "interessado": "Consórcio Cabiúnas 1 (Petrobras líder, Petrogal, Repsol Sinopec, BG); gasoduto Rota 2",
+   "assunto": "Autorização de operação do gasoduto Rota 2 (Bacia de Santos a UTG Cabiúnas) para ampliar a vazão de 16 para 20 milhões de m3/dia, condicionada à adequação da medição de transferência de custódia",
+   "tema": [
+    "gás natural",
+    "gasoduto / escoamento",
+    "instalação fora de área sob contrato",
+    "pré-sal / Bacia de Santos",
+    "medição"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade; compromisso de apresentação do superintendente sobre condições de contorno na reunião seguinte",
+   "resumo_voto": "Diretores questionaram compressão, capacidade da UTG Cabiúnas, ramp-up e a composição do consórcio à luz da nova resolução do CNPE (redução do poder de mercado da Petrobras); Amorelli pediu apresentação na próxima reunião.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:45:50",
+     "confianca": "alta",
+     "justificativa": "autorização à luz do parecer do CAIN; condicionante de medição"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo; reconhece que a análise técnica não contemplava a nova resolução do CNPE",
+     "ts": "0:52:50",
+     "confianca": "media",
+     "justificativa": "resolução do CNPE publicada na semana exigirá incorporar novas circunstâncias nas análises futuras"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "0:52:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:52:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:52:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 470/2019",
+   "ts": "0:53:12",
+   "processo": "PA 470/2019",
+   "interessado": "Distribuidores de combustíveis fósseis; SPB/CBios; CNPE",
+   "assunto": "Despacho com as metas individuais compulsórias de redução de emissões de GEE (CBIOs) de 2019 para distribuidores (RenovaBio); delegação ao Diretor-Geral para republicar automaticamente após a nova resolução do CNPE",
+   "tema": [
+    "biocombustíveis",
+    "RenovaBio",
+    "CBIO / metas de descarbonização",
+    "distribuição de combustíveis"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade, com delegação para republicação por despacho do Diretor-Geral",
+   "resumo_voto": "Publicação até 1/7/2019 com base na Res. CNPE 5/2018; nova meta aprovada pelo CNPE em 24/6/2019 será incorporada por despacho do Diretor-Geral sem nova proposta de ação.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:58:00",
+     "confianca": "alta",
+     "justificativa": "cumprimento do prazo legal; metas proporcionais à participação de mercado em 2018"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo; propõe a delegação da republicação",
+     "ts": "0:59:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:59:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:59:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:59:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 472/2019",
+   "ts": "0:59:42",
+   "processo": "PA 472/2019",
+   "interessado": "Petrobras; Geo Terminais e Armazéns Gerais (Santos); terminal Granel Química; refinaria de Cubatão",
+   "assunto": "Autorização temporária e excepcional de movimentação de gasolina de aviação (GAV) em tanque da Geo Terminais, Santos, até 31/12/2019, substituindo a instalação da Granel Química",
+   "tema": [
+    "abastecimento",
+    "gasolina de aviação",
+    "autorização de instalação / terminal",
+    "logística de combustíveis",
+    "porto de Santos"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relato lido por Aurélio a pedido de Cecchi; condicionantes de qualidade (ABNT NBR 15216, filtração, atestado de comissionamento); diretores comentaram risco de abastecimento com o desinvestimento da Petrobras e oportunidade para novos entrantes.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova (relato lido por Aurélio Amaral)",
+     "ts": "1:07:00",
+     "confianca": "media",
+     "justificativa": "reedição de autorização para manter o suprimento de GAV; condicionantes de qualidade da área técnica"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "aprova; leu o relato como relator em nome de Cecchi",
+     "ts": "1:07:00",
+     "confianca": "media",
+     "justificativa": "processo transversal; Petrobras deve importar cerca de um navio por mês"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo, com comentários sobre abastecimento",
+     "ts": "1:09:00",
+     "confianca": "baixa",
+     "justificativa": "preocupação logística com o desinvestimento da Petrobras e abastecimento (atribuição inferida)"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "1:12:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo; pergunta sobre acelerar revisão das especificações de armazenamento de GAV",
+     "ts": "1:12:30",
+     "confianca": "media",
+     "justificativa": "oportunidade de novos investimentos e importação por outros portos"
+    }
+   ]
+  },
+  {
+   "id": "PA 459/2019 (extrapauta)",
+   "ts": "1:13:52",
+   "processo": "PA 459/2019",
+   "interessado": "Produtores de biodiesel (Aprobio, Biov e outros); MME; AEA; Procuradoria",
+   "assunto": "Alteração da Res. ANP 45/2014 (especificação do biodiesel): aumento da estabilidade à oxidação de 8 para 12 horas e obrigatoriedade de antioxidante, com consulta pública extraordinária de 10 dias e audiência pública",
+   "tema": [
+    "biocombustíveis",
+    "biodiesel",
+    "especificação de combustíveis",
+    "regulação normativa (consulta pública excepcional)",
+    "B11/B15"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade (consulta de 10 dias + audiência pública)",
+   "resumo_voto": "Extrapauta justificado pelo atraso do B11; carta de associações de produtores apoia a medida; passo prévio ao B11 (decisão final depende de testes do MME).",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "1:20:30",
+     "confianca": "alta",
+     "justificativa": "consenso MME/setor automotivo/produtores; extrapauta por prazo do leilão de agosto"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo com 10 dias",
+     "ts": "1:22:58",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo com consulta de 10 dias",
+     "ts": "1:22:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo com consulta de 10 dias",
+     "ts": "1:22:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo com consulta de 10 dias",
+     "ts": "1:22:45",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA 473/2019 (sessão administrativa)",
+   "ts": "1:24:58",
+   "processo": "PA 473/2019",
+   "interessado": "ANP (Secretaria Executiva); CGU",
+   "assunto": "Aprovação da primeira versão do Plano de Integridade da ANP",
+   "tema": [
+    "institucional",
+    "integridade / governança",
+    "gestão de riscos",
+    "nova lei das agências"
+   ],
+   "relator": "Décio Oddone",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Plano atende Decreto 9.203/2017 e Portaria CGU 57/2019; atende o art. 3º da nova lei das agências.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "relator, aprova",
+     "ts": "1:30:00",
+     "confianca": "media",
+     "justificativa": "governança e gestão de risco; relator inferido (Diretor-Geral conduz a sessão e relata)"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo, parabeniza equipe",
+     "ts": "1:30:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "1:30:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:31:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "1:31:15",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "PA 475/2019 (administrativa, assunto não anunciado)",
+   "relator": "não identificado",
+   "motivo": "mantido em pauta por concordância dos diretores",
+   "ts": "1:31:27"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com erros de nomes, números e siglas; rótulo de falante pouco confiável (a legenda atribui a abertura a Amorelli, mas a condução é de Décio Oddone, a quem Aurélio se dirige).",
+  "Presidente da sessão inferido como Diretor-Geral Décio Oddone (mandatos.json: 2016-12-23 a 2020-03-17); votos dele com confiança media.",
+  "Votos de seguidores (de acordo) são aproximados e atribuídos pela ordem da fala, sem identificação individual na legenda: confiança baixa.",
+  "PA 387: relato lido por assessora em nome de Amorelli; PA 462: apresentado por Amorelli/superintendente; PA 472: relator Cecchi, relato lido por Aurélio Amaral.",
+  "PA 473: relator inferido como Décio Oddone, a partir dos elogios a diretor e à Secretaria Executiva.",
+  "No PA 476, perguntas sobre compressão, UTG Cabiúnas e ramp-up de diretores não identificados (provavelmente Cecchi e Kury).",
+  "Valores numéricos (produção em barris, municípios da ZPP, volumes) podem estar errados na legenda.",
+  "Processo (número SEI) não citado na legenda; campo processo traz o número da proposta de ação."
+ ]
+}

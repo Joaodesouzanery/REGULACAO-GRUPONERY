@@ -1,0 +1,494 @@
+{
+ "meta": {
+  "video_id": "jmgOStFCWTA",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1017",
+  "data": "2020-07-16",
+  "formato": "videoconferência (mesa virtual)",
+  "presidente_da_sessao": "José Gutman (Diretor-Geral interino)",
+  "diretores_presentes": [
+   "José Gutman",
+   "Marcelo Castilho",
+   "Dirceu Amorelli",
+   "Cesário Cecchi",
+   "Felipe Kury"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aprovação das atas e resoluções de circuitos deliberativos no início, de acordo de todos (sem item individual).",
+   "9 itens deliberados, todos unânimes: 1 consulta pública, 4 prorrogações de campos maduros, 1 arbitragem, 2 compensações de créditos, 1 acordo de cooperação (sessão administrativa).",
+   "Nas considerações finais ninguém acrescentou deliberações."
+  ]
+ },
+ "itens": [
+  {
+   "id": "SR-1",
+   "ts": "0:01:55",
+   "processo": "Proposta de Ação 40/2020 (SBQ)",
+   "interessado": "SBQ — firmas inspetoras de qualidade na importação/exportação",
+   "assunto": "Consulta e audiência pública (45 dias) sobre revisão da Resolução ANP 45/2010: credenciamento de firmas inspetoras para controle de qualidade na importação/exportação de derivados e biocombustíveis, adição de marcador e de corante ao etanol anidro",
+   "tema": [
+    "regulação normativa",
+    "consulta e audiência pública",
+    "qualidade de combustíveis",
+    "firmas inspetoras",
+    "importação"
+   ],
+   "relator": "Marcelo Castilho",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Autoriza consulta/audiência pública de 45 dias sobre a minuta; SBQ propõe credenciamento por unidade laboratorial e tipo de produto, acreditação ISO 17025 gradual, exclusão de exportação e sanção de suspensão antes do descredenciamento (opção B).",
+   "votos": [
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "relator, aprova a consulta",
+     "ts": "0:02:39",
+     "justificativa": "resolução de 2010 obsoleta; foco da ANP na qualidade; apresentação da SBQ (Carlos Orlando e Selma)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:32:41",
+     "justificativa": "perguntou sobre a ligação marcador/Cide e fiscalização fiscal; defendeu regulação focada em qualidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:36:49",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:37:05",
+     "justificativa": "parabeniza a equipe; aguarda contribuições da consulta",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo",
+     "ts": "0:37:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "SR-2",
+   "ts": "0:38:37",
+   "processo": "Proposta de Ação 328/2020 (SDP)",
+   "interessado": "Petrobras",
+   "assunto": "Plano de desenvolvimento, redução de royalties sobre produção incremental e prorrogação da fase de produção do campo de Fazenda Canaã (Petrobras) até 31/12/2045",
+   "tema": [
+    "exploração e produção",
+    "campos maduros",
+    "prorrogação contratual",
+    "redução de royalties sobre produção incremental",
+    "plano de desenvolvimento",
+    "Fazenda Canaã",
+    "Bacia Potiguar"
+   ],
+   "relator": "Marcelo Castilho",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova PD, redução de royalties e prorrogação até 31/12/2045 (pedido era até 2050); investimento ~US$ 2,43 mi, 2 poços; Procuradoria Parecer 195/2020 sem óbices.",
+   "votos": [
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "relator, aprova",
+     "ts": "0:58:46",
+     "justificativa": "alinhado à Resolução CNPE 2/2016 e à Resolução ANP 749/2018; parecer da Procuradoria sem óbices; maximizar fator de recuperação e vida dos campos maduros",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo; elogia a evolução da análise da SDP; perguntou sobre desinvestimento da Petrobras",
+     "ts": "0:56:28",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator / de acordo",
+     "ts": "1:02:44",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo; vê passo importante para campos maduros e novos entrantes",
+     "ts": "1:04:18",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator / de acordo",
+     "ts": "1:08:12",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "SR-3",
+   "ts": "1:09:46",
+   "processo": "Proposta de Ação 335/2020 (SDP)",
+   "interessado": "Petrobras",
+   "assunto": "Plano de desenvolvimento, redução de royalties e prorrogação até 31/12/2033 do campo de Poço Verde (Petrobras)",
+   "tema": [
+    "exploração e produção",
+    "campos maduros",
+    "prorrogação contratual",
+    "redução de royalties sobre produção incremental",
+    "plano de desenvolvimento",
+    "Poço Verde",
+    "Bacia Potiguar"
+   ],
+   "relator": "Marcelo Castilho",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova PD, redução de royalties e prorrogação até 31/12/2033 (SDP limitou a 8 anos); investimento ~US$ 3,75 mi; Parecer 192/2020 sem óbices.",
+   "votos": [
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "relator, aprova",
+     "ts": "1:09:46",
+     "justificativa": "alinhado à Resolução CNPE 2/2016 e à Resolução ANP 749/2018; parecer da Procuradoria sem óbices; maximizar fator de recuperação e vida dos campos maduros",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo, vale o que foi dito antes",
+     "ts": "1:11:44",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator / de acordo",
+     "ts": "1:12:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator / de acordo",
+     "ts": "1:12:19",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator / de acordo",
+     "ts": "1:12:25",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "SR-4",
+   "ts": "1:12:35",
+   "processo": "Proposta de Ação 336/2020 (SDP)",
+   "interessado": "Petrorecôncavo? (operadora citada na legenda como «patrocínio»; incerto)",
+   "assunto": "Plano de desenvolvimento, redução de royalties e prorrogação até 05/08/2052 do campo de Sul de Coruripe, com condicionante de relatório 90 dias após o poço",
+   "tema": [
+    "exploração e produção",
+    "campos maduros",
+    "prorrogação contratual",
+    "redução de royalties sobre produção incremental",
+    "plano de desenvolvimento",
+    "Sul de Coruripe",
+    "Bacia de Alagoas"
+   ],
+   "relator": "Marcelo Castilho",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova PD, redução de royalties e prorrogação até 05/08/2052; sísmica 3D e poço 7-SC-005-AL; investimento ~R$ 10,39 mi; exige relatório e cronograma de até 5 poços contingentes em 90 dias; Parecer 194/2020 sem óbices.",
+   "votos": [
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "relator, aprova",
+     "ts": "1:13:20",
+     "justificativa": "alinhado à Resolução CNPE 2/2016 e à Resolução ANP 749/2018; parecer da Procuradoria sem óbices; maximizar fator de recuperação e vida dos campos maduros",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo, mesmos comentários da PA 328",
+     "ts": "1:16:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator / de acordo",
+     "ts": "1:16:42",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator / de acordo",
+     "ts": "1:16:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator / de acordo",
+     "ts": "1:16:52",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "SR-5",
+   "ts": "1:17:13",
+   "processo": "Proposta de Ação 340/2020 (SDP)",
+   "interessado": "Petrobras",
+   "assunto": "Plano de desenvolvimento, redução de royalties e prorrogação até 31/12/2050 do campo de Mossoró (Petrobras)",
+   "tema": [
+    "exploração e produção",
+    "campos maduros",
+    "prorrogação contratual",
+    "redução de royalties sobre produção incremental",
+    "plano de desenvolvimento",
+    "Mossoró",
+    "Bacia Potiguar"
+   ],
+   "relator": "Marcelo Castilho",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova PD, redução de royalties e prorrogação até 31/12/2050; 6 novos poços e 5 recompletações; investimento ~US$ 5,23 mi; Parecer 213/2020 sem óbices; campo em perímetro urbano.",
+   "votos": [
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "relator, aprova",
+     "ts": "1:18:10",
+     "justificativa": "alinhado à Resolução CNPE 2/2016 e à Resolução ANP 749/2018; parecer da Procuradoria sem óbices; maximizar fator de recuperação e vida dos campos maduros",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo, referendando comentários anteriores",
+     "ts": "1:20:02",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator / de acordo",
+     "ts": "1:20:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator / de acordo",
+     "ts": "1:20:16",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator / de acordo",
+     "ts": "1:20:21",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "SR-6",
+   "ts": "1:20:30",
+   "processo": "Proposta de Ação 1333/2020 (SEP) (número incerto na legenda)",
+   "interessado": "Nova Petróleo Exploração e Produção (concessões da Rodada 11) e ANP",
+   "assunto": "Aprovação de termo de compromisso arbitral (CCI) para solucionar litígio sobre indeferimento de prorrogação de 4 anos das concessões da Rodada 11",
+   "tema": [
+    "arbitragem",
+    "exploração e produção",
+    "contratos de concessão",
+    "Rodada 11",
+    "mediação/arbitragem"
+   ],
+   "relator": "José Gutman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova celebração do compromisso arbitral sob regras da CCI, condicionada à apresentação de declaração da seguradora; prazo de 30 dias para assinatura; PGF participou da minuta.",
+   "votos": [
+    {
+     "diretor": "José Gutman",
+     "voto": "relator, aprova",
+     "ts": "1:24:38",
+     "justificativa": "acompanha a área técnica e a Procuradoria; arbitragem prevista na cláusula 33.5 do contrato",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "de acordo",
+     "ts": "1:25:49",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo; alerta que o procedimento deve ser de comum acordo",
+     "ts": "1:25:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:26:29",
+     "justificativa": "caso se arrasta há anos; importância da ajuda da Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "1:27:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "SR-7",
+   "ts": "1:27:21",
+   "processo": "Proposta de Ação 346/2020 (SPG)",
+   "interessado": "Petrobras",
+   "assunto": "Compensação de créditos de royalties do campo de Roncador (Petrobras), por retificação de notas fiscais de venda de gás (janeiro/2020)",
+   "tema": [
+    "royalties",
+    "participação especial",
+    "compensação de créditos",
+    "Roncador"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Defere compensação de crédito de royalties e participação especial; crédito principal ~R$ 59 mil (valor lido na legenda, incerto), corrigido pelo IPCA; Parecer PGF 217/2020 sem óbices.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, defere",
+     "ts": "1:28:20",
+     "justificativa": "pareceres da Procuradoria sem óbices e recomendação da área",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "de acordo",
+     "ts": "1:31:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "1:31:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:31:42",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo",
+     "ts": "1:31:46",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "SR-8",
+   "ts": "1:28:44",
+   "processo": "Proposta de Ação 393/2020 (SPG)",
+   "interessado": "Petrobras",
+   "assunto": "Compensação de crédito de participação especial e royalties recolhidos a maior (campo de Jubarte, 2015) pela Petrobras, por erro de classificação de poço",
+   "tema": [
+    "royalties",
+    "participação especial",
+    "compensação de créditos",
+    "Jubarte"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Defere compensação: participação especial ~R$ 70 mil e royalties ~R$ 49 mil, corrigidos pelo IPCA; Parecer PGF 215/2020 sem óbices; relator corrigiu o valor lido (R$ 70.175,66 como válido).",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, defere",
+     "ts": "1:31:58",
+     "justificativa": "pareceres da Procuradoria sem óbices e recomendação da área",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "de acordo",
+     "ts": "1:35:39",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "1:35:42",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:35:46",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo",
+     "ts": "1:35:49",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "SA-1",
+   "ts": "1:36:24",
+   "processo": "Proposta de Ação 85/2024 (CECOM)",
+   "interessado": "Apex-Brasil",
+   "assunto": "Acordo de cooperação técnica ANP–Apex-Brasil para atração de investimentos privados em petróleo e gás (3 anos, sem transferência de recursos)",
+   "tema": [
+    "institucional / cooperação",
+    "promoção de investimentos",
+    "leilões"
+   ],
+   "relator": "José Gutman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acordo para inteligência comercial, promoção e facilitação de negócios, apoio a eventos no exterior (ex.: OTC) e economia de recursos; plano de trabalho anual; sem óbice jurídico.",
+   "votos": [
+    {
+     "diretor": "José Gutman",
+     "voto": "relator, aprova",
+     "ts": "1:36:50",
+     "justificativa": "posicionar o Brasil como destino de investimentos e economizar recursos da ANP em eventos no exterior",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "de acordo",
+     "ts": "1:41:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "1:41:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "1:41:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:41:24",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros: nomes e valores (R$/US$) incertos; número da PA do item SR-6 (lida como 1333) incerto.",
+  "José Gutman atua como Diretor-Geral interino e preside; seu voto de acordo aparece como encerramento do item, minuto aproximado e confiança media/baixa.",
+  "Relator das PAs 346 e 393 inferido como Dirceu Amorelli (legenda grafa «diretor Aurélia/amor é»); pode ser Aurélio Amaral na legenda, mas Amaral não está na lista de presentes citada na abertura.",
+  "Operadora do campo Sul de Coruripe grafada «patrocínio» na legenda; operadora real incerta.",
+  "Quem fala em cada voto de acordo é inferido pela ordem de chamada (Castilho, Amorelli, Cecchi, Kury, Gutman).",
+  "Nomes citados na abertura: Gutman, Castilho, Amorelli, Cecchi, Kury (diretores)."
+ ]
+}

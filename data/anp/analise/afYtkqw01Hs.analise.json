@@ -1,0 +1,45 @@
+{
+  "meta": {"video_id": "afYtkqw01Hs", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1024", "data": "2020-10-08", "formato": "videoconferência",
+    "presidente_da_sessao": "Raphael Moura (Diretor-Geral interino)",
+    "diretores_presentes": ["Raphael Moura", "José Gutman", "Cesário Cecchi"],
+    "ausentes": [],
+    "observacoes": ["Pauta curta: 2 itens deliberados (consulta/audiência pública sobre autonomia do transporte de gás natural e acordo de cooperação com o Procon-ES), ambos aprovados por unanimidade.", "Na aprovação da ata, Cesário Cecchi informou que a proposta de ação 524/2020, antes mantida em pauta, voltou à superintendência de infraestrutura e movimentação para complementação da instrução; Gutman e o presidente de acordo.", "Problemas de conexão de internet interromperam a sessão (o presidente caiu e o voto foi relido)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:03:35",
+      "processo": "48610.201981/2020 (número incerto na legenda); proposta de ação 374/2020", "interessado": "Superintendência de Infraestrutura e Movimentação (SIM)",
+      "assunto": "Minuta de resolução com critérios de autonomia e independência para o exercício da atividade de transporte de gás natural, para consulta pública e audiência pública (mínimo de 45 dias)",
+      "tema": ["gás natural", "transporte de gás natural", "regulação normativa", "consulta e audiência pública", "novo mercado de gás", "separação de atividades / concorrência"],
+      "relator": "Cesário Cecchi", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Minuta prevê separação completa da propriedade como caso geral e operador independente do sistema (ISO) como alternativa para transportadores existentes, com certificação de autonomia; decorre do Decreto 7.382/2010 (art. 4-A, incluído pelo Decreto 9.616/2018) e da Res. CNPE 16/2019; consta da agenda regulatória 2020/2021; parecer da Procuradoria sem óbices.",
+      "votos": [
+        {"diretor": "Cesário Cecchi", "voto": "relator, aprova a minuta e a submissão a consulta e audiência pública por no mínimo 45 dias", "ts": "0:03:55", "justificativa": "promover livre concorrência, transparência e acesso não discriminatório aos gasodutos, diante da insuficiência da separação jurídica; modelo europeu adaptado", "confianca": "alta"},
+        {"diretor": "José Gutman", "voto": "acompanha o relator", "ts": "0:14:53", "justificativa": "destaca a importância da consulta pública para capturar particularidades do mercado e enriquecer a resolução, contribuindo para a abertura do mercado de gás natural", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "acompanha o relator, aprova", "ts": "0:15:50", "justificativa": "proposta declarada aprovada na sequência; voto do presidente inferido", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:16:14",
+      "processo": "48610.216649/2019 (número incerto); proposta de ação 540/2020", "interessado": "Superintendência de Fiscalização do Abastecimento; Procon do Espírito Santo",
+      "assunto": "Renovação do acordo de cooperação técnica e operacional com o Instituto Estadual de Proteção e Defesa do Consumidor do Espírito Santo (Procon-ES), vigência de 24 meses, sem transferência de recursos",
+      "tema": ["fiscalização do abastecimento", "acordo de cooperação", "defesa do consumidor", "combustíveis"],
+      "relator": "José Gutman", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Acordo anterior (48 meses) gerou 608 ações conjuntas; novo prazo de 24 meses; objetivos: fiscalização conjunta, georreferenciamento de agentes e sistema de intercâmbio de informações.",
+      "votos": [
+        {"diretor": "José Gutman", "voto": "relator, aprova a renovação", "ts": "0:16:28", "justificativa": "parceria comprovada, sem transferência de recursos, competência da ANP para celebrar acordos (Lei 9.478/97, art. 8º); procuradoria sem óbices", "confianca": "alta"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo", "ts": "0:20:46", "justificativa": "instrumento de transferência de inteligência que amplia a capacidade fiscalizatória dado o tamanho do país", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "de acordo, aprova", "ts": "0:21:25", "justificativa": "proposta declarada aprovada; voto do presidente inferido", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: a legenda grafa o diretor Gutman como «última/guttmann» e Cecchi como «Cesário»; nomes mapeados ao contexto.",
+    "Presidente da sessão não nomeado na legenda: atribuído a Raphael Moura (Diretor-Geral interino desde 14/09/2020, conforme mandatos.json); voto dele com confiança media, ts aproximado.",
+    "Números de processo da legenda são incertos (48610.201981/2020 e 48610.216649/2019 aproximados).",
+    "Ata e resoluções de circuito deliberativo aprovadas no início (ata da RD 1023), sem itens individuais."
+  ]
+}

@@ -1,0 +1,476 @@
+{
+ "meta": {
+  "video_id": "tdUJQJmZZu0",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de quem só acompanha o relator são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "970",
+  "data": "2019-03-28",
+  "formato": "reunião presencial da Diretoria Colegiada, sessão regulatória transmitida ao vivo",
+  "presidente_da_sessao": "Décio Oddone (Diretor-Geral)",
+  "diretores_presentes": [
+   "Décio Oddone",
+   "Felipe Kury",
+   "Dirceu Amorelli",
+   "Cesário Cecchi",
+   "Aurélio Amaral"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "8 itens deliberados na sessão regulatória (5 de exploração/produção e abastecimento relatados por Felipe Kury; 2 recursos por Amorelli; 1 do Diretor-Geral).",
+   "Início: aprovação das atas das reuniões 969 (extraordinária) e das RDs 180 a 206; sem item próprio, sem votos individuais.",
+   "Sessão administrativa final (a partir de 1:37:00) anunciada como transmitida a partir da semana seguinte; Kury informa resolução de comércio exterior e Cecchi (conforme contexto) o novo modelo/piloto de revenda (DF, Goiás, Manaus); informes, sem deliberação.",
+   "Antes do item 3, o DG pediu que as pautas/sumários identifiquem o agente e a decisão; menção ao banco de decisões (jurisprudência) da ANP."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:03:04",
+   "processo": "Proposta de Ação (PA) 338/2018 (número conforme legenda)",
+   "interessado": "Petróleo Brasileiro S.A. (Petrobras); bloco BM-J-3, Bacia de Jequitinhonha (poço 1-BSS-768-BAS)",
+   "assunto": "Pedido da Petrobras de exoneração do compromisso firme de perfuração de poço no plano de avaliação de descoberta, por não obtenção de licença ambiental",
+   "tema": [
+    "exploração e produção",
+    "contratos de concessão",
+    "plano de avaliação de descoberta",
+    "licenciamento ambiental",
+    "Petrobras",
+    "Bacia de Jequitinhonha"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade (5 votos): indeferido o pleito e reprovado o relatório final de avaliação de descoberta",
+   "resumo_voto": "Área técnica e Procuradoria (parecer 926/2018) recomendam indeferir: demora do licenciamento sem resposta definitiva não configura caso fortuito ou força maior; dados do poço seriam importantes para avaliar o pré-sal da bacia. Durante a discussão um diretor (não identificado) observou que o prazo já venceu, não há multa aplicada e que deverá haver autuação/penalidade consequente.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, indefere o pleito e reprova o relatório final",
+     "ts": "0:03:13",
+     "justificativa": "exoneração não cabe: licenciamento demorado não é força maior; Procuradoria e Superintendência de Exploração contrárias; poço seria fundamental para avaliar a extensão das descobertas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:07:21",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:07:30",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:08:00",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:08:16",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:08:27",
+   "processo": "PA 165/2019 (número conforme legenda; incerto)",
+   "interessado": "Nova Petróleo S.A.; blocos da 11ª rodada, Bacia do Recôncavo",
+   "assunto": "Recurso administrativo com pedido de reconsideração contra a decisão (Resolução de Diretoria 66/2019) que indeferiu a revisão administrativa da RD 985/2016 sobre prorrogação de contratos de concessão",
+   "tema": [
+    "exploração e produção",
+    "recursos administrativos",
+    "prorrogação de contrato de concessão",
+    "11ª rodada",
+    "Bacia do Recôncavo"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade (5 votos): recurso não conhecido",
+   "resumo_voto": "Terceiro recurso da empresa com as mesmas alegações; esgotada a instância administrativa, há preclusão consumativa e trânsito em julgado administrativo; Procuradoria concorda.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, não conhece o recurso",
+     "ts": "0:09:50",
+     "justificativa": "preclusão consumativa e trânsito em julgado administrativo; mesmas alegações já analisadas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:10:50",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:10:55",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:10:58",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:11:00",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:13:21",
+   "processo": "PA 171/2019 (número conforme legenda)",
+   "interessado": "empresa operadora (nome não claro na legenda); bloco 41 (conforme legenda), Bacia do Recôncavo, 13ª rodada",
+   "assunto": "Pedido de restituição de prazo/prorrogação do primeiro período exploratório de contrato de concessão por dificuldade de localizar o proprietário da terra para a locação do poço",
+   "tema": [
+    "exploração e produção",
+    "contratos de concessão",
+    "prorrogação de período exploratório",
+    "13ª rodada",
+    "Bacia do Recôncavo"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado (indeferido o pleito); legenda registra dúvida de um diretor, sem voto contrário claro",
+   "resumo_voto": "Área técnica e Procuradoria (parecer 204/2019 conforme legenda) recomendam indeferir: dificuldade de achar o proprietário faz parte do negócio; o primeiro período vai até 23/10/2019, ainda há tempo para iniciar a perfuração. Um diretor (não identificado) argumentou que poderia ser caso fortuito/força maior e citou jurisprudência; após esclarecimento de que há tempo hábil e que a instrução poderia verificar in loco, a decisão foi aprovada.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, indefere o pleito",
+     "ts": "0:15:00",
+     "justificativa": "sem fundamento para prorrogação; ainda há tempo para cumprir o programa mínimo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:18:50",
+     "justificativa": "concordou ao final, após debate sobre força maior (atribuição de falas incerta)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:18:53",
+     "justificativa": "concordou ao final, após debate sobre força maior (atribuição de falas incerta)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:18:56",
+     "justificativa": "concordou ao final, após debate sobre força maior (atribuição de falas incerta)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:18:57",
+     "justificativa": "concordou ao final, após debate sobre força maior (atribuição de falas incerta)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:19:08",
+   "processo": "PA 140/2019 (número conforme legenda)",
+   "interessado": "Petrobras; campo de Roncador",
+   "assunto": "Compensação de crédito da Petrobras por recolhimento a maior de participações governamentais (preço de referência do gás natural, outubro/2018), valor aprox. R$ 227 mil conforme legenda",
+   "tema": [
+    "exploração e produção",
+    "participações governamentais",
+    "preço de referência do gás natural",
+    "compensação de crédito",
+    "Petrobras",
+    "campo de Roncador"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Auditoria mensal da ANP identificou recolhimento a maior por uso de preço incorreto em quatro notas fiscais; crédito a compensar em futuros recolhimentos, corrigido pelo INPC conforme parecer da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova a compensação",
+     "ts": "0:19:20",
+     "justificativa": "recolhimento a maior comprovado; correção pelo INPC",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:21:19",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:21:21",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:21:23",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:21:26",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:21:39",
+   "processo": "PA 223/2019 (número conforme legenda)",
+   "interessado": "Superintendência de Distribuição e Logística; 66º leilão de biodiesel",
+   "assunto": "Preço máximo de referência do 66º leilão de biodiesel (entregas de 1º/05 a 30/06/2019)",
+   "tema": [
+    "abastecimento",
+    "biodiesel",
+    "leilão de biodiesel",
+    "preço máximo de referência"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Preços máximos por região (nota técnica 2/2019) refletem alta do óleo de soja futuro e do dólar em relação ao leilão 65.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:21:50",
+     "justificativa": "cumprir cronograma para manter abastecimento de biodiesel; variação de preços explicada por soja e dólar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:23:56",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:23:58",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:24:00",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:24:03",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:24:11",
+   "processo": "PA 825/2018 (recurso administrativo, extrato 91/2018; números conforme legenda)",
+   "interessado": "Alcoolquímica Cana Brava S.A. (nome conforme legenda; incerto)",
+   "assunto": "Recurso contra multa de R$ 480 mil por não comprovar a origem do etanol hidratado e por comercializar durante interdição cautelar",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração",
+    "multa",
+    "recursos administrativos",
+    "etanol hidratado",
+    "abastecimento"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (5 votos): recurso conhecido e não provido",
+   "resumo_voto": "Origem do produto não comprovada e venda durante interdição configuram infração; multa fixada abaixo do máximo (25%) com parâmetros legais; Procuradoria recomenda não provimento.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, conhece e não provê o recurso",
+     "ts": "0:24:20",
+     "justificativa": "infração caracterizada; dosimetria da multa regular; parecer da Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:28:40",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:28:41",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:28:43",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:28:47",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:28:59",
+   "processo": "PA 824/2018 (recurso administrativo, extrato 90/2018; números conforme legenda)",
+   "interessado": "Alcoolquímica Cana Brava S.A. (nome conforme legenda; incerto)",
+   "assunto": "Recurso contra multa de R$ 2,1 milhões por comercializar etanol hidratado fora da especificação (teor de metanol acima do limite)",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração",
+    "multa",
+    "recursos administrativos",
+    "qualidade de combustíveis",
+    "etanol hidratado"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (5 votos): recurso conhecido e não provido",
+   "resumo_voto": "Quatro amostras com 1,2% a 1,8% de metanol (limite 0,7%); responsabilidade da usina pelo fornecimento fora da especificação; multa abaixo de 50% do máximo; Procuradoria recomenda não provimento. Ao final, o Diretor-Geral pediu mais celeridade às equipes técnicas nesse tipo de processo.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, conhece e não provê o recurso",
+     "ts": "0:29:10",
+     "justificativa": "responsabilidade da usina pela comercialização fora de especificação; dosimetria regular",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:32:40",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:32:42",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:32:46",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:32:52",
+     "justificativa": "acompanha sem comentários (aprovação oral, 'de acordo')",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:33:04",
+   "processo": "PA 234/2019 (número conforme legenda)",
+   "interessado": "Superintendência de Distribuição e Logística (SDL); GT da Portaria ANP 357/2018; TPCs sobre venda direta de etanol, verticalização e fidelidade à bandeira",
+   "assunto": "Resultados do grupo de trabalho da Portaria 357/2018 sobre abastecimento: continuidade dos trabalhos, venda direta de etanol, verticalização da distribuição e tutela regulatória da fidelidade à bandeira",
+   "tema": [
+    "abastecimento",
+    "distribuição de combustíveis",
+    "venda direta de etanol",
+    "verticalização",
+    "fidelidade à bandeira",
+    "tomada pública de contribuições (TPC)",
+    "regulação normativa",
+    "institucional"
+   ],
+   "relator": "Décio Oddone",
+   "resultado": "aprovado com ajustes: encerrados os trabalhos do GT; SDL conclui a análise (venda direta de etanol, verticalização, fidelidade à bandeira) e apresenta cronograma à Diretoria, em vez de prazo fixo de 90 dias; nota da assessoria da DG anexada como contribuição",
+   "resumo_voto": "Proposta original: devolver à SDL a condução da revisão regulatória em 90 dias. Debate longo sobre competência (SDL x GT), o papel da nota técnica 04/2019 da assessoria da DG, necessidade de concluir a análise das contribuições, cautela diante da venda das refinarias da Petrobras e da dinâmica do mercado. Convergência final por cronograma.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "relator, propõe encerrar o GT e devolver o assunto à SDL com prazo de 90 dias (ajustado no debate para cronograma a ser apresentado pela SDL)",
+     "ts": "0:33:09",
+     "justificativa": "contexto de transformação do setor (venda de refinarias da Petrobras); defende não desperdiçar o trabalho do GT e da nota técnica da assessoria da Diretoria-Geral como contribuição; aceita cronograma em vez de prazo fixo; inclui venda direta de etanol, verticalização e tutela regulatória da fidelidade à bandeira",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "aprova com ajustes (cronograma da SDL; encerrar GT)",
+     "ts": "1:07:45",
+     "justificativa": "(atribuição de fala incerta) criticou a forma (nota técnica da assessoria da DG não representa o GT; bastaria memorando), defendeu a competência regimental da SDL e propôs cronograma em vez de 90 dias e revogação do inciso III do art. 1º da Portaria 357",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "aprova com ajustes (cronograma)",
+     "ts": "1:05:00",
+     "justificativa": "(atribuição de fala incerta) conforme citado pelo relator, pediu o retorno da condução à SDL e cronograma; preocupação com processo institucional e transparência",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "aprova o encaminhamento, defendendo dar um passo atrás",
+     "ts": "1:09:17",
+     "justificativa": "(atribuição de fala incerta) a TPC não foi concluída; cautela para não gerar instabilidade; analisar tema por tema antes de definir mudança e prazo; acompanha devolver à SDL",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "aprova o encaminhamento",
+     "ts": "1:25:00",
+     "justificativa": "(atribuição de fala incerta) defende a TPC como instrumento de transparência; concorda em entender as fases de mudança do mercado e aceita devolver à SDL com cronograma",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática muito ruim e sem rótulos de falante: números de PA/processo, valores, nomes de empresas e blocos podem estar errados (a legenda diz 2009 e 2018 em lugar de 2019).",
+  "Presidente da sessão não nomeado na legenda: inferido como Décio Oddone (Diretor-Geral em 28/03/2019, mandatos.json), confiança media.",
+  "Relatores dos itens 1-5 (referidos como «diretor philippe/cury») inferidos como Felipe Kury; itens 6-7 (referido como «Amorelli») como Dirceu Amorelli.",
+  "Itens 1 a 7: votos de quem aprova com «de acordo» foram atribuídos por ordem de fala aos demais diretores; ts aproximados, confianca media.",
+  "Item 8: o debate tem falas longas de diretores não identificados; a atribuição de posições a Cecchi, Kury, Amorelli e Amaral é inferência de baixa confiança. Item 3 e item 1 registram falas divergentes de diretor não identificado.",
+  "Cargo/«Diretoria 4» citado nas falas pode se referir a Cecchi; não confirmado."
+ ]
+}

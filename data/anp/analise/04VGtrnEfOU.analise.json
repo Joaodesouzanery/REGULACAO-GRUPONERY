@@ -1,0 +1,549 @@
+{
+ "meta": {
+  "video_id": "04VGtrnEfOU",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1021",
+  "data": "2020-09-10",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "José Gutman (Diretor-Geral interino)",
+  "diretores_presentes": [
+   "José Gutman",
+   "Cesário Cecchi",
+   "Felipe Kury",
+   "Dirceu Amorelli",
+   "Marcelo Castilho (diretor substituto)"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Abertura com aprovação da ata e resoluções da 1020ª reunião e ciência de circuitos deliberativos (615, 617-A, 628, 633, 639; ciência de 582 e 602).",
+   "10 itens deliberados (8 na sessão regulatória, 1 administrativa e 1 extrapauta), todos por unanimidade.",
+   "Encerramento: homenagem a José Gutman, última reunião como Diretor-Geral interino (interino até 13/09/2020, conforme mandatos.json); chegada de Rafael (Raphael) Moura na semana seguinte."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:21",
+   "processo": "Proposta de Ação 426/2020",
+   "interessado": "SDL (Superintendência de Distribuição e Logística)",
+   "assunto": "Vedação da comercialização de etanol hidratado entre distribuidores de combustíveis líquidos (novo despacho por 12 meses) e minuta de alteração de resolução ANP para audiência pública precedida de consulta pública de 45 dias",
+   "tema": [
+    "abastecimento",
+    "distribuição de combustíveis",
+    "etanol hidratado",
+    "regulação normativa (resolução, consulta e audiência pública)",
+    "fiscalização / sonegação de ICMS"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Publicar novo despacho vedando por 12 meses a venda de etanol hidratado entre distribuidoras (a vedação anterior perdeu eficácia em 1/8; prática usada para vantagem concorrencial via inadimplência de ICMS) e submeter a minuta a consulta (45 dias) e audiência públicas.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:01:39",
+     "justificativa": "Problema regulatório de uso recorrente da venda entre distribuidoras para sonegar ICMS; atraso do cronograma da SDL",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "de acordo, sem comentários",
+     "ts": "0:05:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:05:50",
+     "justificativa": "Importante por combater a irregularidade fiscal; medida inteligente de política regulatória, parabeniza o relator",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:06:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo (presidente da sessão; matéria aprovada)",
+     "ts": "0:07:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:07:02",
+   "processo": "Proposta de Ação 252/2020",
+   "interessado": "SDT (Superintendência de Dados Técnicos); apresentação do coordenador de dados multifísicos",
+   "assunto": "Revisão do padrão ANP-2 (formatação e entrega de dados não sísmicos): minuta de resolução para consulta pública de 45 dias e posterior audiência pública",
+   "tema": [
+    "exploração e produção",
+    "dados técnicos / Banco de Dados de Exploração e Produção (BDEP)",
+    "regulação normativa (resolução, consulta pública)",
+    "transformação digital"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova a minuta de resolução do padrão ANP-2 para consulta (45 dias) e audiência públicas; moderniza padrões de 2004/2005, prevê entrega por link dedicado e dá segurança jurídica; integra a modernização do BDEP.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:20:00",
+     "justificativa": "Modernização do BDEP (quatro pilares: regulação, infraestrutura, tecnologia, meio ambiente); padrão necessário para a nova solução 4.0",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "de acordo",
+     "ts": "0:21:30",
+     "justificativa": "Parabeniza a apresentação; transformação digital e recebimento de dados por link dedicado dão celeridade e qualidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:24:00",
+     "justificativa": "Elogia a mudança de postura do BDEP e o trabalho de Kury e equipe",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:27:00",
+     "justificativa": "Evolução tecnológica inevitável; dados atuais e acessíveis são essenciais para leilões de blocos bem-sucedidos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo (presidente da sessão; matéria aprovada)",
+     "ts": "0:31:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:31:38",
+   "processo": "Proposta de Ação 469/2020",
+   "interessado": "SIM (Superintendência de Infraestrutura e Movimentação)",
+   "assunto": "Submissão a consulta pública de 45 dias do Manual de Boas Práticas Regulatórias para os serviços locais de gás canalizado, elaborado no âmbito do Comitê de Monitoramento da Abertura do Mercado de Gás Natural (CMGN), endereçado a estados e ao Distrito Federal",
+   "tema": [
+    "gás natural",
+    "distribuição de gás canalizado (competência estadual)",
+    "regulação normativa (consulta e audiência pública)",
+    "abertura do mercado de gás"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Manual orientativo e de adoção facultativa pelos estados; alinhado à Resolução CNPE de 2019 e à nova lei do gás; procuradoria não vê óbice; consulta pública de 45 dias e depois audiência.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:32:10",
+     "justificativa": "Harmonização regulatória entre estados traz previsibilidade e estabilidade aos investimentos; norma não obriga os estados",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "de acordo",
+     "ts": "0:38:31",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:38:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:38:41",
+     "justificativa": "Elogia a iniciativa; diretriz de harmonização regulatória entre estados e passo na abertura do setor de gás",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo (presidente da sessão; matéria aprovada)",
+     "ts": "0:39:42",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:39:55",
+   "processo": "Proposta de Ação 487/2020",
+   "interessado": "SDP (Superintendência de Desenvolvimento e Produção)",
+   "assunto": "Saque da carta de crédito emitida em favor da ANP (aprox. US$ 34,2 milhões) e depósito do valor no fundo de provisionamento do descomissionamento do campo de Polvo",
+   "tema": [
+    "exploração e produção",
+    "descomissionamento / garantias financeiras",
+    "cessão e concessão (campo de Polvo)",
+    "Petro Rio (PetroRio)",
+    "Total"
+   ],
+   "relator": "Marcelo Castilho",
+   "resultado": "aprovado por unanimidade (5 votos); pedidos de adiamento (PetroRio, 15 dias) e de prazo maior (Total, 60 dias) não acolhidos",
+   "resumo_voto": "Aprova o pleito da operadora para sacar a carta de crédito (validade 31/12/2020), depositar o montante no fundo de provisionamento aprovado pela RD 350/2020, conceder 30 dias para depósito direto pelo concessionário ou partes, manter o valor no fundo até a liberação pela ANP com comprovação do descomissionamento e transferi-lo ao fundo do novo cessionário em caso de cessão. Parecer da procuradoria 284/2020 sustenta a medida.",
+   "votos": [
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "relator, aprova",
+     "ts": "1:00:00",
+     "justificativa": "Prazo da carta (31/12/2020) e adiamento pedido comprometeriam a garantia; saque e depósito no fundo cumprem as RDs 996/2015 e 95/2020 e protegem o interesse público",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:58:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:58:44",
+     "justificativa": "Não vê prejuízo em negar os 15 dias da PetroRio nem os dois meses da Total",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:59:30",
+     "justificativa": "Salvaguardas do descomissionamento protegem interesse público e imagem do setor; qualidade e liquidez da garantia importam",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator (presidente da sessão; aprovado por unanimidade)",
+     "ts": "1:01:04",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:01:20",
+   "processo": "Proposta de Ação 417/2020",
+   "interessado": "SEP (Superintendência de Exploração) e SSM",
+   "assunto": "Pedido de reconsideração da Petrobras contra a RD 258/2020 (indeferimento da manutenção da suspensão do contrato BM-P-2, 6ª Rodada, Bacia de Pelotas, após indeferimento da licença ambiental pelo Ibama)",
+   "tema": [
+    "exploração e produção",
+    "recursos administrativos (pedido de reconsideração)",
+    "contrato de concessão suspenso / licenciamento ambiental",
+    "Petrobras",
+    "Bacia de Pelotas"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (5 votos) (nega provimento)",
+   "resumo_voto": "Recomendação retificada pela SEP e SSM após parecer jurídico e resposta do Ibama: negar provimento ao pedido de reconsideração e conceder prazo adicional de 30 dias da notificação para a empresa se adequar à Resolução ANP 815/2020; operadora pode abrir novo processo de licenciamento.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, nega provimento ao pedido de reconsideração",
+     "ts": "1:01:42",
+     "justificativa": "Procuradoria discordou da recomendação original; Ibama informou que o indeferimento é definitivo e a Petrobras contribuiu para ele",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "de acordo",
+     "ts": "1:07:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "1:07:27",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:07:31",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo (presidente da sessão; matéria aprovada)",
+     "ts": "1:07:39",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:07:58",
+   "processo": "Proposta de Ação 177/2020; contrato de concessão do Campo de Frade",
+   "interessado": "SPL (Superintendência de Promoção de Licitações)",
+   "assunto": "Cessão da totalidade da participação (30%) da Petrobras no contrato de concessão do Campo de Frade para a PetroRio Jaguar Petróleo",
+   "tema": [
+    "exploração e produção",
+    "cessão de contrato de concessão",
+    "Campo de Frade",
+    "Petrobras",
+    "PetroRio Jaguar"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova a cessão após aprovação do comitê de parcerias e parecer da procuradoria sem óbice jurídico, com condicionantes (garantia de abandono/descomissionamento, regularidade fiscal e trabalhista antes do termo aditivo).",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:08:04",
+     "justificativa": "Comitê de avaliação e procuradoria sem óbice; condicionantes de garantia e regularidade fiscal",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "de acordo",
+     "ts": "1:11:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "1:11:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (após queda de conexão, manifestou-se ao final do item)",
+     "ts": "1:12:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo (presidente da sessão; matéria aprovada)",
+     "ts": "1:12:43",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:13:00",
+   "processo": "Proposta de Ação 473/2020; contrato de concessão 48610.005457/2013-81 (11ª Rodada)",
+   "interessado": "SPL",
+   "assunto": "Cessão da totalidade (100%) da participação da Cowan Petróleo e Gás em concessão da 11ª Rodada a nova cessionária (nome da cessionária incerto na legenda)",
+   "tema": [
+    "exploração e produção",
+    "cessão de contrato de concessão",
+    "11ª Rodada",
+    "débito em cumprimento de sentença arbitral"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova a cessão condicionada, antes do termo aditivo, à substituição da garantia do programa exploratório mínimo, à regularidade fiscal e trabalhista e ao pagamento do valor incontroverso devido à ANP na ação de cumprimento de sentença na 17ª Vara Federal do Rio de Janeiro.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova com condicionantes",
+     "ts": "1:13:20",
+     "justificativa": "Parecer da procuradoria sem óbice, condicionada a assinatura do aditivo ao pagamento do valor incontroverso do débito da cedente com a ANP",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "de acordo",
+     "ts": "1:16:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "1:16:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo, sem comentários",
+     "ts": "1:16:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo (presidente da sessão; matéria aprovada)",
+     "ts": "1:16:53",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:17:10",
+   "processo": "Proposta de Ação 448/2020; contrato de concessão 48610.009198/2005-58 (7ª Rodada, campos de Rabo Branco e outro)",
+   "interessado": "SPL",
+   "assunto": "Desmembramento do contrato de concessão da Petrogal Brasil (BT-S-... / Rabo Branco) e cessão da participação da Petrogal em um dos contratos resultantes à Petrom, com novo contrato de concessão",
+   "tema": [
+    "exploração e produção",
+    "desmembramento e cessão de contrato de concessão",
+    "7ª Rodada",
+    "Petrogal Brasil",
+    "Petrom",
+    "Petrobras"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova o desmembramento do contrato original em dois, a cessão da totalidade da participação da Petrogal em um deles à Petrom, e exige garantias financeiras de abandono e regularidade fiscal e trabalhista na assinatura dos aditivos; comitê e procuradoria sem óbice.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:17:43",
+     "justificativa": "Comitê de parcerias favorável por unanimidade; pareceres da procuradoria sem óbice",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "de acordo",
+     "ts": "1:22:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "1:22:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo, com comentário",
+     "ts": "1:22:30",
+     "justificativa": "Entrada de nova empresa e diversificação de operadores é positiva para o setor",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo (presidente da sessão; matéria aprovada)",
+     "ts": "1:24:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:25:34",
+   "processo": "Proposta de Ação 414/2020 (sessão administrativa)",
+   "interessado": "Secretaria Executiva (apresentação de Sérgio Trigo, secretário executivo interino)",
+   "assunto": "Alteração do Regimento Interno da ANP (novo regimento: competências das unidades, delegações incorporadas, revogação de 110 portarias, adequação à Lei 13.848/2019 e ao manual de estruturas organizacionais)",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "governança / Lei das Agências (13.848/2019)",
+    "delegação de competência"
+   ],
+   "relator": "José Gutman",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova o novo Regimento Interno, que moderniza o texto de 2011 (36 alterações pontuais), usa o regimento como instrumento único de delegação, revoga 110 portarias, renomeia unidades e incorpora AIR, consulta e audiência públicas e plano de gestão anual.",
+   "votos": [
+    {
+     "diretor": "José Gutman",
+     "voto": "relator, aprova",
+     "ts": "1:25:34",
+     "justificativa": "Modernização, simplificação e adequação à Lei das Agências",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "de acordo",
+     "ts": "1:45:00",
+     "justificativa": "Elogia a consolidação das competências e a uniformidade trazida pelo regimento",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "1:46:10",
+     "justificativa": "Parabeniza o trabalho de adaptação à nova lei das agências e a transparência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "1:47:30",
+     "justificativa": "Entrega moderna ao público interno",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:48:10",
+     "justificativa": "Sugere disciplina periódica de atualização do regimento, documento vivo",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:50:09",
+   "processo": "Proposta de Ação (número incerto na legenda, 531/2020?); extrapauta",
+   "interessado": "SIM",
+   "assunto": "Instituição de grupo de trabalho para avaliar a aderência regulatória da minuta de ajuste SINIEF sobre acesso de terceiros às unidades de processamento de gás natural (UPGNs) e definir diretrizes para códigos comuns de acesso e solução de conflitos em instalações de escoamento, processamento e terminais de GNL",
+   "tema": [
+    "gás natural",
+    "acesso de terceiros a UPGN / escoamento / terminais de GNL",
+    "grupo de trabalho",
+    "TCC Cade-Petrobras",
+    "abertura do mercado de gás"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova a criação do grupo de trabalho coordenado pela SIM, com representantes de SDP, SIM, SPG, SDL e SSM (SDC pode ser convidada), prazo de 240 dias; objetivo ligado ao TCC entre Cade e Petrobras.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "1:50:09",
+     "justificativa": "Grupo de trabalho necessário para acesso de terceiros e abertura do mercado de gás, ligado ao termo de compromisso Cade-Petrobras",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "de acordo",
+     "ts": "1:57:00",
+     "justificativa": "Sinergia entre áreas, celeridade e qualidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "1:57:40",
+     "justificativa": "Trabalho necessário de harmonização do mercado de gás",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo, com pergunta sobre participação da Superintendência de Defesa da Concorrência",
+     "ts": "1:59:30",
+     "justificativa": "Pergunta se a SDC deveria integrar o GT; relator explica que será convidada quando necessário e Kury aceita",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo (presidente da sessão; matéria aprovada)",
+     "ts": "2:02:50",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: nomes, números de processos e valores podem estar errados; o presidente da sessão aparece como «diretor última»/«Cury», identificado como José Gutman pelo mandato de Diretor-Geral interino (28/03 a 13/09/2020) com confiança média.",
+  "Minutos dos votos de quem só acompanha são aproximados (sem marcadores no texto).",
+  "No item 4, a ordem exata de manifestação de Amorelli e Cecchi é incerta.",
+  "Itens 7 e 8: nomes das cessionárias e números de contrato incertos na legenda.",
+  "Item 10: número da proposta de ação incerto.",
+  "Marcelo Castilho atua como diretor substituto."
+ ]
+}

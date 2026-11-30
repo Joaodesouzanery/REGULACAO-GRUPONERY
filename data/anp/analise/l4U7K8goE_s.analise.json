@@ -1,0 +1,32 @@
+{
+  "meta": {"video_id": "l4U7K8goE_s", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de quem só acompanha são aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "60 (extraordinária)", "data": "2019-03-22", "formato": "híbrido (diretores no Rio de Janeiro e em São Paulo)",
+    "presidente_da_sessao": "Décio Oddone (Diretor-Geral, inferido pelo mandato)",
+    "diretores_presentes": ["Décio Oddone", "Dirceu Amorelli", "Felipe Kury"],
+    "ausentes": [],
+    "observacoes": ["Reunião extraordinária com um único item: pré-edital e minuta de contrato da 16ª Rodada de Licitações de Blocos Exploratórios (concessão).", "Aprovado por consenso após debate sobre a cláusula 6.3.1.4 (garantia financeira do PEM versus entrega de dados técnicos).", "Consulta pública de 15 dias (até 9/4/2019) e audiência pública em 10/4/2019; encaminhamento ao TCU; sessão pública de ofertas prevista para 10/10/2019."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:03",
+      "processo": "Proposta de Ação 201/2019 (numeração incerta na legenda)", "interessado": "SPL - Superintendência de Promoção de Licitações",
+      "assunto": "Pré-edital e minuta de contrato de concessão da 16ª Rodada de Licitações de Blocos Exploratórios (R16); autorização de consulta e audiência públicas e envio ao TCU",
+      "tema": ["exploração e produção", "rodada de licitação (R16)", "contrato de concessão", "garantias financeiras / PEM", "consulta e audiência pública", "TCU"],
+      "relator": "Dirceu Amorelli", "resultado": "aprovado (consenso), com manutenção da redação original da cláusula 6.3.1.4 e aprimoramento durante a consulta pública",
+      "resumo_voto": "Relator vota por aprovar pré-edital e minuta adotando a recomendação 3.1 do parecer da Procuradoria (manter a redação da cláusula 6.3.1.4 sobre redução das garantias financeiras do PEM nos moldes das rodadas anteriores); autorizar a SPL a realizar audiência pública precedida de consulta pública de 15 dias; publicar os documentos; e encaminhar ao TCU. 36 blocos em 7 setores de 5 bacias marítimas.",
+      "votos": [
+        {"diretor": "Dirceu Amorelli", "voto": "relator, aprova", "ts": "0:18:47", "justificativa": "mantém a redação original da Procuradoria: entrega de dados abate o PEM, mas a garantia só é liberada após validação dos dados; sem outro instrumento, a União ficaria descoberta; a questão pode ser aprimorada na consulta e audiência", "tom": "firme", "confianca": "alta"},
+        {"diretor": "Felipe Kury", "voto": "acompanha o relator, com ressalva a discutir na consulta", "ts": "0:23:30", "justificativa": "defendeu inicialmente manter coerência com a resolução da ANP de 2018 (dados entregues abatem o PEM e liberam garantia, evitando custo financeiro a empresas menores); aceitou a redação original com abertura de debate na consulta e audiência", "confianca": "media"},
+        {"diretor": "Décio Oddone", "voto": "acompanha o relator; declara aprovada", "ts": "0:41:28", "justificativa": "consenso de manter a redação original e buscar durante a consulta um mecanismo que reduza o custo financeiro das empresas", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática muito ruidosa; números do processo, valores e nomes inexatos (ex.: «reunião 62», «Proposta de Ação 201/2009»; título do vídeo indica 60).",
+    "Presidente da sessão não nomeado na legenda: atribuído a Décio Oddone (Diretor-Geral em 2019, conforme mandatos.json), confiança média.",
+    "Participação de outros diretores (ex.: Aurélio Amaral, Cesário Cecchi) possível mas não identificável na legenda; há falas de um diretor em São Paulo e de um procurador (nome incerto, «Evandro») sem atribuição segura.",
+    "A fala atribuída a Felipe Kury (a partir de «relator Felipe») tem identificação incerta; a síntese do debate é aproximada."
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "meta": {"video_id": "91LMHVUJrWg", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1003", "data": "2019-11-28", "formato": "presencial (auditório da ANP)",
+    "presidente_da_sessao": "Décio Oddone (Diretor-Geral; inferido)",
+    "diretores_presentes": ["Décio Oddone", "Cesário Cecchi", "Felipe Kury"],
+    "ausentes": ["Dirceu Amorelli", "Aurélio Amaral"],
+    "observacoes": ["Sessão pública com aprovação de ata/resoluções (241 a 249), 1 item regulatório aprovado (PA 840/2019), 1 item regulatório mantido em pauta (PA 902/2019) e 4 itens administrativos (PA 778/2018, 661/2019, 611/2019, 893/2019).", "Cecchi cita Amorelli e Amaral como ausentes; o rótulo de falante {Dirceu Amorelli} na abertura é erro da inferência automática (quem abre a sessão é o presidente).", "No encerramento, comentário sobre reunião no Ministério da Fazenda (CADE, Ministério da Economia) e interesse em convênio de cooperação técnica."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:41",
+      "processo": "ata e resoluções de diretoria (RDs 241 a 249)", "interessado": "ANP",
+      "assunto": "Aprovação da ata e das resoluções de diretoria da reunião anterior",
+      "tema": ["institucional"],
+      "relator": "não identificado", "resultado": "aprovado",
+      "resumo_voto": "Sem comentários; aprovadas.",
+      "votos": [
+        {"diretor": "Cesário Cecchi", "voto": "de acordo", "ts": "0:00:55", "confianca": "baixa"},
+        {"diretor": "Felipe Kury", "voto": "de acordo", "ts": "0:00:58", "confianca": "baixa"},
+        {"diretor": "Décio Oddone", "voto": "aprova", "ts": "0:01:05", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:01:10",
+      "processo": "Proposta de Ação 840/2019", "interessado": "Superintendência de Promoção de Licitações (SPL); oferta permanente",
+      "assunto": "Inclusão de 173 blocos exploratórios e do campo de Juruá (acumulação marginal) na oferta permanente, exclusão de 33 blocos e 12 áreas já arrematadas, e revisão do edital e minutas de contrato; consulta pública de 45 dias e audiência pública",
+      "tema": ["exploração e produção", "oferta permanente de áreas", "acumulações marginais", "regulação normativa", "licenciamento ambiental", "bacia do Solimões (Juruá)"],
+      "relator": "Décio Oddone (inferido; relator fala em primeira pessoa na abertura)", "resultado": "aprovado (com ajuste na cláusula de suspensão cautelar por atraso de licença ambiental conforme parecer da procuradoria)",
+      "resumo_voto": "Oferta permanente passa a 740 blocos e 3 acumulações marginais; edital e contratos atualizados (royalties por setor, garantias, cláusulas ambientais). Ponto controverso: suspensão do prazo contratual por atraso de licenciamento; Procuradoria recomendou análise mínima prévia (não automática) pela ANP, sem voltar à redação da 15ª rodada. Aprovado nos termos do parecer da Procuradoria; cronograma com consulta pública, audiência em fevereiro e edital final em julho de 2020.",
+      "votos": [
+        {"diretor": "Décio Oddone", "voto": "relator, aprova", "ts": "0:01:33", "justificativa": "inclusão de blocos com diretrizes ambientais favoráveis; edital aprimorado pelas lições da 16ª rodada", "confianca": "media"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo com as recomendações da Procuradoria", "ts": "0:22:00", "justificativa": "endossa a redação sugerida pela Procuradoria sobre a suspensão cautelar", "confianca": "media"},
+        {"diretor": "Felipe Kury", "voto": "de acordo", "ts": "0:22:40", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:24:00",
+      "processo": "Proposta de Ação 902/2019", "interessado": "Agentes regulados (produtores, importadores, distribuidores, TRR e revendedores de combustíveis); PGFN",
+      "assunto": "Exigência de regularidade fiscal como requisito para manutenção da autorização de agentes da cadeia de combustíveis, a partir de ofício da PGFN sobre inadimplência no setor",
+      "tema": ["abastecimento", "regularidade fiscal", "devedor contumaz", "concorrência", "regulação normativa", "autorização de agentes"],
+      "relator": "não identificado", "resultado": "mantido em pauta; adiado para a próxima reunião, com apresentação prévia dos resultados do grupo de trabalho",
+      "resumo_voto": "A proposta determinaria à Secretaria Executiva alterar todos os atos normativos para exigir regularidade fiscal na manutenção da autorização. Cecchi propôs manter em pauta: a medida vai além do recomendado pela Procuradoria, é de difícil operacionalização (cerca de 130 mil autorizações, certidões, SICAF), exigiria consulta, audiência e AIR, e há grupo de trabalho (abr/2019) com nota técnica concluída em julho/2019 que não chegou à diretoria. Kury concordou, apontando falta de recursos e acordos com Fazenda/Receita. Procuradoria é favorável à exigência em tese pela questão concorrencial, sem exigir fiscalização contínua.",
+      "votos": [
+        {"diretor": "Cesário Cecchi", "voto": "pede retirada/manutenção em pauta para a próxima reunião, com apresentação do grupo de trabalho", "ts": "0:34:14", "justificativa": "operacionalização, direitos dos agentes outorgados, ausência de consulta/AIR e de apreciação prévia do GT; não é contra a exigência", "tom": "cauteloso", "confianca": "media"},
+        {"diretor": "Felipe Kury", "voto": "acompanha o encaminhamento de manter em pauta", "ts": "0:34:48", "justificativa": "tema merece análise mais profunda; ANP assumiria responsabilidade sem recursos e com insegurança jurídica", "confianca": "media"},
+        {"diretor": "Décio Oddone", "voto": "aceita manter em pauta", "ts": "0:47:01", "justificativa": "questiona por que o GT não comunicou a conclusão à diretoria", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:47:36",
+      "processo": "Proposta de Ação 778/2018", "interessado": "Superintendência de Tecnologia da Informação (ANP)",
+      "assunto": "Aquisição de 556 estações de trabalho (desktops e monitores, garantia de 60 meses) por adesão à ata de registro de preços da Justiça Federal de Pernambuco, R$ 3.335.444",
+      "tema": ["sessão administrativa", "contratações / TI"],
+      "relator": "Décio Oddone (inferido)", "resultado": "aprovado",
+      "resumo_voto": "Atende o plano diretor de TI e renovação do parque; preços menores que a estimativa; adesão à ata prevista em lei.",
+      "votos": [
+        {"diretor": "Décio Oddone", "voto": "relator, aprova", "ts": "0:47:36", "confianca": "media"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo", "ts": "0:49:30", "confianca": "baixa"},
+        {"diretor": "Felipe Kury", "voto": "de acordo", "ts": "0:49:33", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "5", "ts": "0:50:20",
+      "processo": "Proposta de Ação 661/2019", "interessado": "Schlumberger/grupo SLB (fabricante do software Petrel, Eclipse, PetroMod; grafia incerta na legenda)",
+      "assunto": "Contratação direta por inexigibilidade de licitação de suporte on-site do software de modelagem geológica e sísmica por 12 meses, R$ 375.923 ao ano",
+      "tema": ["sessão administrativa", "contratações / TI", "inexigibilidade de licitação"],
+      "relator": "Décio Oddone (inferido)", "resultado": "aprovado",
+      "resumo_voto": "Serviço de suporte das licenças já adquiridas; contrato atual vence em 07/01/2020; recomendações da Procuradoria incorporadas.",
+      "votos": [
+        {"diretor": "Décio Oddone", "voto": "relator, aprova", "ts": "0:51:00", "confianca": "media"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo", "ts": "0:52:20", "confianca": "baixa"},
+        {"diretor": "Felipe Kury", "voto": "de acordo", "ts": "0:52:23", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "6", "ts": "0:52:50",
+      "processo": "Proposta de Ação 611/2019", "interessado": "Superintendência de Tecnologia da Informação (ANP)",
+      "assunto": "Contratação por pregão eletrônico de serviços de telecomunicações (rede IP multisserviço MPLS) entre os escritórios da ANP por 36 meses, valor máximo de R$ 1.368.312,09",
+      "tema": ["sessão administrativa", "contratações / TI", "telecomunicações"],
+      "relator": "Décio Oddone (inferido)", "resultado": "aprovado",
+      "resumo_voto": "Propostas comerciais com preço menor que o contrato vigente; aumento de velocidade (Urca de 60 para 100 Mbps); recomendações da Procuradoria atendidas.",
+      "votos": [
+        {"diretor": "Décio Oddone", "voto": "relator, aprova", "ts": "0:53:30", "confianca": "media"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo", "ts": "0:54:45", "confianca": "baixa"},
+        {"diretor": "Felipe Kury", "voto": "de acordo", "ts": "0:54:48", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "7", "ts": "0:55:06",
+      "processo": "Proposta de Ação 893/2019", "interessado": "Superintendência de Gestão de Pessoas (SGP)",
+      "assunto": "Nomeação interina para o cargo comissionado de superintendente-adjunto de gestão administrativa, convalidando aprovação ad referendum da diretoria",
+      "tema": ["sessão administrativa", "gestão de pessoas", "referendo"],
+      "relator": "Cesário Cecchi", "resultado": "aprovado",
+      "resumo_voto": "Servidor efetivo desde 1998 exerce interinamente o cargo sem acúmulo de vencimentos até nomeação de novo titular, conforme Lei 8.112 e decretos sobre cargos em comissão.",
+      "votos": [
+        {"diretor": "Cesário Cecchi", "voto": "relator, aprova convalidação do referendo", "ts": "0:55:15", "confianca": "media"},
+        {"diretor": "Felipe Kury", "voto": "de acordo", "ts": "0:56:40", "confianca": "baixa"},
+        {"diretor": "Décio Oddone", "voto": "aprova", "ts": "0:56:45", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "3", "processo": "Proposta de Ação 902/2019", "motivo": "mantida em pauta para a próxima reunião, com apresentação prévia do grupo de trabalho sobre regularidade fiscal"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros (nomes, números, siglas); relatores de vários itens são inferidos e marcados como tal.",
+    "Rótulos de falante da transcrição não são confiáveis: a abertura aparece como Dirceu Amorelli, que estava ausente.",
+    "Presidente da sessão inferido como Décio Oddone (Diretor-Geral em 2019, conforme mandatos.json); votos dele com confiança media/baixa.",
+    "Presentes inferidos como Oddone, Cecchi e Kury; ausentes Amorelli e Amaral pela fala de Cecchi. O número de ausentes pode estar incorreto.",
+    "Início do item 3 e ts dos votos de seguidores são aproximados; o relator do item 3 (PA 902/2019) não ficou claro.",
+    "Fornecedor do item 5 grafado como «bg/SLB» na legenda; não confirmado."
+  ]
+}

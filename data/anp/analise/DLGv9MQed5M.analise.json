@@ -1,0 +1,342 @@
+{
+ "meta": {
+  "video_id": "DLGv9MQed5M",
+  "fonte": "legenda automática do YouTube; falantes não rotulados; ts = tempo do vídeo (sessão começa ~0:35); ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1009",
+  "data": "2020-02-11",
+  "formato": "presencial (Rio de Janeiro)",
+  "presidente_da_sessao": "Cesário Cecchi (Diretor-Geral substituto)",
+  "diretores_presentes": [
+   "Aurélio Amaral",
+   "Felipe Kury",
+   "José Gutman",
+   "Cesário Cecchi",
+   "Dirceu Amorelli (anunciado como a caminho; participação não confirmada)"
+  ],
+  "ausentes": [
+   "Décio Oddone (Diretor-Geral, em férias)"
+  ],
+  "observacoes": [
+   "Antes da pauta, Felipe Kury registrou que manifestação do Diretor-Geral na reunião de 30/01/2020 (agenda regulatória) foi intempestiva e assinada só pelo chefe de gabinete; sugeriu devolver à área emitente. Não é item deliberado.",
+   "No encerramento, comentário sobre a Resolução de lubrificantes (redução de ~25 mil para ~16 mil registros no CPT) e sobre o programa interlaboratorial."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1.1",
+   "ts": "0:42:37",
+   "processo": "PA 0983/2019",
+   "interessado": "Equinor (operadora) e Petrogal/Hinokin; Superintendência de Desenvolvimento e Produção (SDP)",
+   "assunto": "Revisão do Plano de Desenvolvimento (PD) dos campos de Peregrino e Pitangola, Bacia de Campos, projeto Energia Limpa; substituição de exigências da RD 704/2016",
+   "tema": [
+    "exploração e produção",
+    "plano de desenvolvimento da produção",
+    "contrato de concessão",
+    "meio ambiente / redução de emissões",
+    "Bacia de Campos"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado (unanimidade aparente)",
+   "resumo_voto": "Aprova a revisão do PD de Peregrino e Pitangola (cláusula 9.4 do contrato), com exigências do parecer técnico 62/2019 em substituição às condicionantes da RD 704/2016; revoga a exigência 3 (prazo p/ nova revisão, trocada por estudos até 31/12/2022), novo prazo p/ projeto piloto de polímero e exclui a exigência 4 (duto segue em processo próprio).",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:43:07",
+     "justificativa": "projeto Energia Limpa troca diesel por gás da Rota 2, reduz emissões de CO2 (2,2 mi t em 2021-2040) e alivia o gasoduto; área técnica e procuradoria sem pendências",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:43:07",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:43:07",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator (presidente da sessão; aprova)",
+     "ts": "0:53:34",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1.2",
+   "ts": "0:53:57",
+   "processo": "PA 0017/2020",
+   "interessado": "Recôncavo Energia (com Vipetro e Tec Óleo e Gás); Superintendência de Exploração (SEP)",
+   "assunto": "Pedido de reconsideração da RD 712/2019 que indeferiu a prorrogação por 24 meses de contratos da 13ª Rodada",
+   "tema": [
+    "exploração e produção",
+    "rodadas de licitação (13ª rodada)",
+    "recursos administrativos",
+    "prorrogação de contrato"
+   ],
+   "relator": "José Gutman",
+   "resultado": "reconsideração indeferida (unanimidade aparente)",
+   "resumo_voto": "Mantém a RD 712/2019: a operadora não trouxe fato novo; risco exploratório é inerente ao negócio; PF/ANP concorda.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:54:17",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:54:17",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "relator, indefere reconsideração",
+     "ts": "0:54:17",
+     "justificativa": "segue a SEP: ausência de fato novo e risco exploratório inerente; parecer da PF no mesmo sentido",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator (presidente da sessão; aprova)",
+     "ts": "0:57:38",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1.3",
+   "ts": "0:58:02",
+   "processo": "PA 0858/2019",
+   "interessado": "Petrobras Transporte S.A. (Transpetro); Superintendência de Infraestrutura e Movimentação (SIM)",
+   "assunto": "Recurso contra multa de R$ 120 mil por não enviar informações mensais de movimentação de produtos (art. 3º, XIX, Lei 9.847/99; Res. ANP 17/2004 e 729/2018)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "movimentação de produtos",
+    "dutos / transporte"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "recurso conhecido e não provido; multa mantida (unanimidade aparente)",
+   "resumo_voto": "Conhece o recurso e nega provimento; mantém a multa de R$ 120 mil: mesmas alegações da defesa, gradação da multa sem bis in idem, obrigação de envio já existia antes da Res. 729/2018.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:58:02",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:58:02",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "0:58:02",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, nega provimento",
+     "ts": "0:58:02",
+     "justificativa": "área técnica e PF: alegações repetidas, sem fato novo; obrigação de envio já existia",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "1:02:27",
+   "processo": "PA 0869/2019",
+   "interessado": "Superintendência de Definição de Blocos (SDB)",
+   "assunto": "Instrução Normativa que regulamenta o procedimento de indicação e delimitação de blocos exploratórios para rodadas de licitação",
+   "tema": [
+    "regulação normativa",
+    "rodadas de licitação",
+    "definição de blocos",
+    "governança / recomendações da CGU"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovada (unanimidade aparente)",
+   "resumo_voto": "Aprova a IN (3 capítulos, 30 artigos), primeira da SDB, atendendo recomendações da CGU; não vale para cessão onerosa nem oferta permanente. Diretores elogiam a transparência e pedem aproveitar o conhecimento acumulado de servidor que conduziu o tema.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha a proposta da SDB",
+     "ts": "1:10:31",
+     "justificativa": "elogia a equipe e a evolução do processo",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha a proposta da SDB",
+     "ts": "1:11:26",
+     "justificativa": "registra mais transparência e organização, definição de responsabilidades entre áreas",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha a proposta da SDB",
+     "ts": "1:10:42",
+     "justificativa": "de acordo; ressalva a transferência de conhecimento do servidor que conduzia o tema",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "1:10:25",
+     "justificativa": "parabeniza equipe; procedimento formal ainda não abrange cessão onerosa nem oferta permanente",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "1:13:40",
+   "processo": "PA 0660/2019",
+   "interessado": "Superintendência de Tecnologia da Informação (STI); GeoQuest Systems BV",
+   "assunto": "Contratação por inexigibilidade de licitação para manutenção de licenças de software GeoQuest (Petrel, Eclipse etc.) por 12 meses prorrogáveis",
+   "tema": [
+    "contratação administrativa",
+    "inexigibilidade de licitação",
+    "tecnologia da informação",
+    "software geofísico"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado (unanimidade aparente)",
+   "resumo_voto": "Autoriza a contratação por inexigibilidade (valor anual ~US$ 651 mil, ~R$ 2,6 mi ao câmbio de referência, ~R$ 2,8 mi ao câmbio atual); serviço exclusivo do fabricante; PF com ressalvas atendidas.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:13:53",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:13:53",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:13:53",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "1:13:53",
+     "justificativa": "serviço exclusivo do fabricante, prestado satisfatoriamente desde 2000; descontos negociados; parecer da PF atendido",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "1:19:46",
+   "processo": "PA 0394/2019",
+   "interessado": "Superintendência de Biocombustíveis e Qualidade de Produtos (SBQ)",
+   "assunto": "Licitação (concorrência técnica e preço) para contratação de serviços do PMQC e PMQL no Maranhão",
+   "tema": [
+    "contratação administrativa",
+    "licitação",
+    "qualidade de combustíveis e lubrificantes (PMQC/PMQL)"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado (unanimidade aparente)",
+   "resumo_voto": "Aprova abrir novo certame para substituir contrato com a UFMA, por recomendação da PF, buscando proposta mais vantajosa; sem aumento de despesa.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "1:19:46",
+     "justificativa": "atende recomendação da PF; pode haver proposta mais vantajosa; sem despesa adicional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:19:46",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:19:46",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator (presidente da sessão; aprova)",
+     "ts": "1:24:57",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "E.1",
+   "ts": "1:25:08",
+   "processo": "PA 0926/2019",
+   "interessado": "Superintendência de Tecnologia da Informação (STI)",
+   "assunto": "Extrapauta: contratação de serviços do grupo de qualidade de sistemas e arquitetura de software (pregão eletrônico, 12 meses, ~R$ 3,44 mi); convalidação de aprovação ad referendum",
+   "tema": [
+    "contratação administrativa",
+    "tecnologia da informação",
+    "pregão eletrônico",
+    "extrapauta / referendo"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "convalidada (unanimidade aparente)",
+   "resumo_voto": "Convalida a aprovação dada anteriormente com anuência da diretoria, dado o prazo exíguo para novo pregão antes do fim do contrato em março; STI respondeu às dúvidas sobre resultados esperados.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:25:08",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:25:08",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator (de acordo)",
+     "ts": "1:25:08",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, convalida",
+     "ts": "1:25:08",
+     "justificativa": "prazo exíguo; informações complementares da STI; ressalvas da PF atendidas",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática sem rótulo de falantes: votos de seguidores ('de acordo') foram atribuídos por inferência (confiança baixa); a ordem exata de quem disse 'de acordo' não é identificável.",
+  "Presidente da sessão (Cesário Cecchi, DG substituto) inferido do texto e de mandatos; Oddone em férias segundo a fala inicial.",
+  "Dirceu Amorelli foi anunciado como a caminho; não há como confirmar presença nem voto, por isso não consta nos votos.",
+  "Número do PA 1.2 (0017/2020) lido da legenda; a fala posterior diz 007/2020 (incerto). Nomes de relatores lidos como 'José Sette' = José Gutman e 'cesárea sexy' = Cesário Cecchi por inferência.",
+  "Relator do item 2.1 (IN da SDB) não anunciado claramente; atribuído a Cecchi por inferência. Valores e números de processos podem estar errados na legenda.",
+  "Resultados registrados como unanimidade aparente: não há votação nominal clara."
+ ]
+}

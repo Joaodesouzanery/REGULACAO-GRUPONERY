@@ -1,0 +1,238 @@
+{
+ "meta": {
+  "video_id": "VyPg-CpUmac",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1011",
+  "data": "2020-03-05",
+  "formato": "presencial/transmitida",
+  "presidente_da_sessao": "Cesário Cecchi (Diretor-Geral substituto)",
+  "diretores_presentes": [
+   "Cesário Cecchi",
+   "Dirceu Amorelli",
+   "Felipe Kury",
+   "José Gutman"
+  ],
+  "ausentes": [
+   "Décio Oddone (provável, Diretor-Geral titular; não citado)"
+  ],
+  "observacoes": [
+   "Aprovação da ata da RD 1010 sem ressalvas.",
+   "Encerramento com comentários sobre cancelamento da CERAWeek por causa do coronavírus e agenda regulatória (desinvestimentos da Petrobras, abastecimento)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:41:00",
+   "processo": "PA 1032/2019",
+   "interessado": "SPL; consórcio Petrobras e CNOOC Brasil (bloco de Aram)",
+   "assunto": "Sexta rodada de licitações de partilha de produção: referendo da alteração da data limite de entrega da garantia do programa exploratório mínimo (bloco de Aram)",
+   "tema": [
+    "exploração e produção",
+    "rodada de licitações / partilha de produção",
+    "garantias financeiras"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Convalida decisão ad referendum que prorrogou para 31/01/2020 a entrega das garantias do PEM (cerca de R$ 55,6 milhões); consórcio única proponente, sem prejuízo ao certame; garantia entregue 21 dias antes do prazo; sem óbice da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:41:30",
+     "confianca": "alta",
+     "justificativa": "convalidar o referendo: cronograma do edital é indicativo, oferta única, sem prejuízo ao processo licitatório, garantia apresentada antes do prazo prorrogado"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:42:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo",
+     "ts": "0:42:25",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:42:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:43:25",
+   "processo": "PA 133/2020",
+   "interessado": "BP Energy do Brasil (operadora, 70%) e Petrobras (30%); contrato de concessão FZA-M-59 (Rodada 11)",
+   "assunto": "Extensão do prazo para apresentação de garantia financeira referente à prorrogação por 2 anos do primeiro período exploratório (Resolução ANP 708/2017), bloco da Foz do Amazonas",
+   "tema": [
+    "exploração e produção",
+    "prorrogação de período exploratório",
+    "garantias financeiras",
+    "bacia da Foz do Amazonas"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Convalida decisão ad referendum que deu 30 dias adicionais para atualização da garantia da Petrobras; encaminha à Procuradoria para ratificar o Parecer 982/2019 e estender o entendimento; garantia é condição para assinar o aditivo e evitar extinção do contrato.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:44:50",
+     "confianca": "alta",
+     "justificativa": "prorrogação importante para conhecimento geológico da Foz do Amazonas (sem poço desde 2011); precedentes de extensão de prazo em rodadas anteriores"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:49:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo",
+     "ts": "0:49:03",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:49:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:49:20",
+   "processo": "PA 113/2020",
+   "interessado": "B&E Administradora de Bens de Infraestrutura Ltda. (nome pela legenda, incerto); Santarém (PA), rio Tapajós",
+   "assunto": "Autorização de construção de terminal aquaviário de armazenagem de combustíveis, sem a autorização da ANTAQ exigida pelo art. 9, VIII da Resolução ANP 52/2015",
+   "tema": [
+    "abastecimento",
+    "autorização de construção de terminal",
+    "simplificação regulatória",
+    "Resolução ANP 52/2015",
+    "interface ANTAQ"
+   ],
+   "relator": "José Gutman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Autoriza a construção sem a autorização da ANTAQ, condicionando a autorização de operação ao cumprimento do inciso; precedente RD 579/2018 (Porto Velho) e parecer por analogia; área técnica sugere revisar a Res. 52 para desburocratizar.",
+   "votos": [
+    {
+     "diretor": "José Gutman",
+     "voto": "relator, aprova",
+     "ts": "0:53:00",
+     "confianca": "media",
+     "justificativa": "exigência da ANTAQ passa a ser cobrada só na autorização de operação, como em caso idêntico de 2018"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:54:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo; elogia a revisão da Res. 52",
+     "ts": "0:54:15",
+     "confianca": "media",
+     "justificativa": "a decisão evita obra parada com canteiro montado e simplifica em duas etapas"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:54:08",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:55:40",
+   "processo": "PA 012/2020 (número incerto)",
+   "interessado": "ANP e autoridade de segurança do petróleo da Noruega (PSA)",
+   "assunto": "Sessão administrativa: formalização de acordo de cooperação técnica ANP e autoridade de segurança do petróleo da Noruega",
+   "tema": [
+    "institucional",
+    "cooperação internacional",
+    "segurança operacional"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "encaminhado à Procuradoria antes da deliberação (sem votação)",
+   "resumo_voto": "Relator informa que, por recomendação do Procurador, o acordo vai à Procuradoria; retornará à pauta depois; cooperação técnica vem desde evento na Noruega em 2018.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "encaminha à Procuradoria",
+     "ts": "0:56:30",
+     "confianca": "alta",
+     "justificativa": "cooperação técnica crescente exige instrumento formal"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo com o encaminhamento",
+     "ts": "0:57:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:57:41",
+   "processo": "PA 070/2020",
+   "interessado": "SGP; Panamerican Technology Group (BTG, nome incerto)",
+   "assunto": "Extrapauta administrativa: termo aditivo de 12 meses do contrato 5.004/2019 de fornecimento e atualização de normas técnicas internacionais em formato eletrônico (cerca de US$ 271 mil; valor incerto na legenda)",
+   "tema": [
+    "institucional",
+    "contratação administrativa",
+    "normas técnicas"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorrogação por 12 meses, sem alteração do valor original; normas servem a vistorias, fiscalização e autorizações; amparo no parecer referencial da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:58:30",
+     "confianca": "alta",
+     "justificativa": "normas técnicas representam melhores práticas internacionais usadas na regulação e fiscalização"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:01:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "1:01:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo",
+     "ts": "1:01:03",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: nomes, números de PA e valores podem estar errados.",
+  "Sem marcadores de tempo no .md; ts obtidos do JSON de transcrição e aproximados; de acordo dos seguidores são estimativas.",
+  "Presença de José Gutman inferida (relator do item 3 citado como «diretor josé»); confianca media/baixa. Presidente Cecchi identificado como Diretor-Geral substituto pela fala de abertura.",
+  "Item 4 (acordo com Noruega): número do PA incerto; não houve votação, só encaminhamento.",
+  "Item 1: sigla 'CNOOC' aparece como 'cnn o abc' na legenda."
+ ]
+}

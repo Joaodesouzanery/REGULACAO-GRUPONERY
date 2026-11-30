@@ -1,0 +1,475 @@
+{
+ "meta": {
+  "video_id": "zS_ACzZNrRM",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "980",
+  "data": "2019-06-12",
+  "formato": "presencial (transmissão ao vivo)",
+  "presidente_da_sessao": "Décio Oddone (Diretor-Geral)",
+  "diretores_presentes": [
+   "Décio Oddone",
+   "Cesário Cecchi",
+   "Felipe Kury"
+  ],
+  "ausentes": [
+   "Aurélio Amaral",
+   "Dirceu Amorelli"
+  ],
+  "observacoes": [
+   "Reunião antecipada para quarta-feira por causa de prazos da 6ª rodada de partilha.",
+   "Sessão regulatória (7 itens), sessão administrativa (4 itens) e exposição de assunto (relatório da SSM de abril/2019, relatado por Cecchi: 6 fiscalizações, 2 autos de infração, 250 comunicados de incidentes, 1 fatalidade).",
+   "Encerramento com comentários sobre TCC Petrobras-CADE (refino) e gás natural em curso."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:22",
+   "processo": "Aprovação da ata da 979ª reunião, RDs 359 a 373 e circuitos deliberativos 158 a 163",
+   "interessado": "",
+   "assunto": "Aprovação de ata e ciência de resoluções",
+   "tema": "institucional",
+   "relator": "Décio Oddone",
+   "resultado": "aprovada",
+   "resumo_voto": "Ata aprovada sem comentários.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "aprova",
+     "ts": "0:01:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:01:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:01:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:01:30",
+   "processo": "Proposta de Ação 347/2019",
+   "interessado": "Distribuidores de combustíveis; Superintendência de Qualidade de Produtos",
+   "assunto": "Resolução de individualização por distribuidor das metas compulsórias anuais de redução de emissões de GEE (RenovaBio, Lei 13.576/2017, CBIOs)",
+   "tema": [
+    "RenovaBio / CBIO",
+    "biocombustíveis",
+    "abastecimento (distribuidores)",
+    "regulação normativa (resolução, consulta e audiência pública)",
+    "fiscalização e sanções"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovada por unanimidade (3 votos)",
+   "resumo_voto": "Aprova a resolução que individualiza as metas por distribuidor, em CBIOs, proporcional à participação de mercado em fósseis com substituto comercial; metas de 2019 devem ser publicadas até 1º/7/2019; PF sem óbice.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:02:30",
+     "confianca": "media",
+     "justificativa": "Último ato legal para operacionalizar o RenovaBio; 32 de 102 sugestões da consulta geraram alterações; relator em substituição ao diretor Aurélio; pede publicação com a maior brevidade."
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo",
+     "ts": "0:08:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:08:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:08:30",
+   "processo": "Proposta de Ação 442/2019",
+   "interessado": "Petrobras; concessionários (campos de Peroá, Cangoá, Jubarte/Baleia)",
+   "assunto": "Primeira revisão de 2019 do Anexo 2 da Resolução ANP 703/2017 (especificação das correntes de petróleo para preço de referência); criação da corrente Parque das Baleias",
+   "tema": [
+    "participações governamentais",
+    "preço de referência do petróleo",
+    "exploração e produção",
+    "Bacia de Campos",
+    "Bacia do Espírito Santo",
+    "Bacia do Recôncavo"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovada por unanimidade (3 votos)",
+   "resumo_voto": "Aprova a revisão do Anexo 2, com efeitos a partir da produção de maio de 2019; PF sem óbice por ser matéria técnica.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:08:35",
+     "confianca": "media",
+     "justificativa": "Revisão com base no art. 17 §2º da Res. 703/2017; impacto de -0,04% (Peroá) e -0,97% (corrente do Recôncavo) no preço de referência; Parque das Baleias decorre de acordo de arbitragem Petrobras x Eni/BP."
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo",
+     "ts": "0:12:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:12:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:12:23",
+   "processo": "Proposta de Ação 399/2019",
+   "interessado": "Petrobras (preferência); Superintendência de Promoção de Licitações",
+   "assunto": "Edital e modelos de contrato de partilha de produção da 6ª Rodada de Licitações de Partilha (blocos Aram, Sudoeste de Sagitário, Bumerangue, Cruzeiro do Sul, Norte de Brava)",
+   "tema": [
+    "rodada de licitação",
+    "partilha de produção",
+    "pré-sal",
+    "conteúdo local",
+    "acordos de individualização da produção (AIP)",
+    "TCU"
+   ],
+   "relator": "Décio Oddone",
+   "resultado": "aprovada por unanimidade (3 votos)",
+   "resumo_voto": "Aprova edital e minutas (consolidadas em dois contratos) para envio ao MME e ao TCU; publicação indicativa 16/9, sessão pública 7/11/2019; 410 contribuições na consulta; termo de adesão aos AIPs assinado junto com o contrato.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "relator, aprova",
+     "ts": "0:20:00",
+     "confianca": "media",
+     "justificativa": "Relatou na ausência do diretor Amorelli; recomendações da PF integralmente atendidas; prazo da rodada apertado, não convém acrescentar 90 dias de análise."
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:26:00",
+     "confianca": "baixa",
+     "justificativa": "Etapa conclusiva; comenta que acrescentar 90 dias ao cronograma seria dificuldade adicional (atribuição incerta)."
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:26:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:21:41",
+   "processo": "Proposta de Ação 272/2019",
+   "interessado": "BP Energy do Brasil",
+   "assunto": "Revisão do plano de avaliação de descoberta do poço 1-BRSA-1289-RJS, bloco CM-535 (7ª Rodada, Bacia de Campos); prazo final de 8/9/2021 para 1º/3/2022",
+   "tema": [
+    "plano de avaliação de descoberta",
+    "exploração e produção",
+    "Bacia de Campos",
+    "prazo contratual"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovada por unanimidade (3 votos)",
+   "resumo_voto": "Defere a revisão: compromissos firmes (processamento especial de sísmica e um poço ao pré-sal), teste de formação contingente e novo prazo de 1º/3/2022.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:21:55",
+     "confianca": "media",
+     "justificativa": "SEP considera o cronograma consistente (transferência da Petrobras à BP, novo licenciamento ambiental, contratação de sonda); PF sem óbice."
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo",
+     "ts": "0:25:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:25:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:25:46",
+   "processo": "Proposta de Ação (numeração incerta, citada como 27x/2019)",
+   "interessado": "Alvopetro (grafia incerta na legenda)",
+   "assunto": "Recurso administrativo com pedido de prorrogação cautelar contra a RD 228/2019, primeiro período exploratório do bloco REC-T-57 (13ª Rodada, Bacia do Recôncavo)",
+   "tema": [
+    "recursos administrativos",
+    "exploração e produção",
+    "Bacia do Recôncavo",
+    "prazo contratual (restituição de prazo)",
+    "licenciamento ambiental"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "recurso deferido; aprovada por unanimidade (3 votos)",
+   "resumo_voto": "Defere o recurso: restitui 49 dias ao prazo do período exploratório (85 dias menos 36 já utilizados), contados da notificação da decisão.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:26:05",
+     "confianca": "media",
+     "justificativa": "Entre 4/2 e 4/4/2019 o contrato esteve cautelarmente suspenso; a SEP reconheceu razão da operadora e recontou 49 dias; sonda já contratada."
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo",
+     "ts": "0:33:00",
+     "confianca": "baixa",
+     "justificativa": "Elogia a postura da SEP e do bom senso na decisão; destaca a concessionária como séria e investindo."
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:33:00",
+     "confianca": "baixa",
+     "justificativa": "Ressalta a colaboração entre SSM e SEP e a atenção à burocracia do licenciamento."
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:33:30",
+   "processo": "Proposta de Ação 359/2019",
+   "interessado": "Gran Tierra Energy (grafia incerta na legenda)",
+   "assunto": "Revisão do plano de avaliação de descoberta do poço 1-GTE-?-BA, bloco 107? (11ª Rodada); data final de 30/12/2019 para o prazo da SEP",
+   "tema": [
+    "plano de avaliação de descoberta",
+    "exploração e produção",
+    "teste de longa duração",
+    "prazo contratual"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "deferida parcialmente; aprovada por unanimidade (3 votos)",
+   "resumo_voto": "Defere parcialmente: teste de longa duração até 22/10/2019 e fim do plano de avaliação até 30/6/2020, conforme a área técnica, em vez do pedido (22/10/2020).",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova (parcialmente)",
+     "ts": "0:33:50",
+     "confianca": "media",
+     "justificativa": "SEP considerou excessivo o prazo pleiteado; PF sem óbice."
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo",
+     "ts": "0:36:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:36:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:36:46",
+   "processo": "Proposta de Ação 433/2019",
+   "interessado": "Alvopetro (grafia incerta na legenda)",
+   "assunto": "Autorização de construção de gasoduto de escoamento não integrante da oferta (UPGN, individualização da produção Cardeal do Nordeste/Caburé/Cabo do Leste e bloco REC-T-212), Bahia; ~10 km, 8 polegadas",
+   "tema": [
+    "gás natural",
+    "gasoduto de escoamento",
+    "autorização de construção",
+    "Bahia / Bacia do Recôncavo"
+   ],
+   "relator": "Décio Oddone",
+   "resultado": "aprovada por unanimidade (3 votos)",
+   "resumo_voto": "Autoriza a construção do gasoduto de escoamento; Comitê de avaliação (NT 36/2019) recomendou.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "relator, aprova",
+     "ts": "0:36:55",
+     "confianca": "media",
+     "justificativa": "Relatou na ausência do diretor Amorelli para dar agilidade; destaca produção adicional de gás em terra na Bahia."
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:39:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:39:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:39:45",
+   "processo": "Proposta de Ação 308/2014 (sessão administrativa)",
+   "interessado": "Universidades federais e estaduais (6 cromatógrafos)",
+   "assunto": "Doação de cromatógrafos a universidades (UFPI, UFRN, UNIFACS, UNESP, UFMT, UFRGS)",
+   "tema": [
+    "administrativo",
+    "doação de bens",
+    "qualidade de combustíveis"
+   ],
+   "relator": "Décio Oddone",
+   "resultado": "aprovada por unanimidade (3 votos)",
+   "resumo_voto": "Aprova a doação conforme recomendação da comissão especial (Portaria 106/2019, relatório nº 1/2019).",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "relator, aprova",
+     "ts": "0:39:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:41:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:41:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:41:23",
+   "processo": "Proposta de Ação 59/2018",
+   "interessado": "Contratada de licença de software (nome incerto)",
+   "assunto": "Prorrogação por seis meses (até 19/12/2019) do contrato 5007/2018 de licenças de software, sem reajuste de preço",
+   "tema": [
+    "administrativo",
+    "tecnologia da informação",
+    "contrato"
+   ],
+   "relator": "Décio Oddone",
+   "resultado": "aprovada por unanimidade (3 votos)",
+   "resumo_voto": "Prorroga por seis meses mantendo valores em dólar sem ajuste; orienta preparar termo de referência para nova licitação.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "relator, aprova",
+     "ts": "0:41:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:43:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:43:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "0:44:18",
+   "processo": "Proposta de Ação 441/2019",
+   "interessado": "",
+   "assunto": "Reestruturação de cargos comissionados (superintendência de distribuição e logística; coordenação de gestão de riscos na Secretaria Executiva)",
+   "tema": [
+    "administrativo",
+    "estrutura organizacional"
+   ],
+   "relator": "Décio Oddone",
+   "resultado": "aprovada por unanimidade (3 votos)",
+   "resumo_voto": "Aprova a alteração da estrutura de cargos comissionados.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "relator, aprova",
+     "ts": "0:44:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:45:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:45:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "0:45:34",
+   "processo": "Proposta de Ação 443/2019",
+   "interessado": "",
+   "assunto": "Nomeação interina de Rosemary Pires Ribeiro da Silva para superintendente de Comunicação e Relações Institucionais",
+   "tema": [
+    "administrativo",
+    "nomeação interina"
+   ],
+   "relator": "Décio Oddone",
+   "resultado": "aprovada por unanimidade (3 votos)",
+   "resumo_voto": "Aprova a nomeação interina, sem acúmulo de vencimentos, após exoneração de André Marques Machado.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "relator, aprova",
+     "ts": "0:45:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:47:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:47:00",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; a legenda diz 'reunião 980 de 2009' mas o título confirma 12/06/2019.",
+  "Presidente da sessão não nomeado na legenda; atribuído a Décio Oddone (Diretor-Geral em 06/2019 conforme mandatos.json), confiança media; rótulos de falante {Dirceu Amorelli} no início parecem errados, pois a legenda diz que Amorelli e Aurélio estão ausentes.",
+  "Presentes inferidos: Oddone, Cecchi, Kury (a legenda cita ausências de Aurélio, Amorelli e viagem; incerto).",
+  "Votos de 'de acordo' sem fala individual identificável têm ts aproximado e confiança baixa.",
+  "Nomes de empresas (Alvopetro, Gran Tierra), blocos e numeração do item 6 incertos na legenda.",
+  "Exposição de assunto (relatório SSM) e comentários finais não registrados como itens deliberativos."
+ ]
+}

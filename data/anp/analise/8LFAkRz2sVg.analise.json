@@ -1,0 +1,1110 @@
+{
+ "meta": {
+  "video_id": "8LFAkRz2sVg",
+  "fonte": "legenda automática do YouTube; falantes inferidos de baixa qualidade; o .md tem um único marcador de tempo, minutos obtidos de transcricoes/8LFAkRz2sVg.json; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "983",
+  "data": "2019-07-04",
+  "formato": "presencial/videoconferência (Rio de Janeiro, São Paulo e Brasília)",
+  "presidente_da_sessao": "Décio Oddone (Diretor-Geral)",
+  "diretores_presentes": [
+   "Décio Oddone",
+   "Cesário Cecchi",
+   "Felipe Kury",
+   "Aurélio Amaral",
+   "Dirceu Amorelli"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária 983 de 4/7/2019, com sessão regulatória e sessão administrativa; item 'sem aprovação' de dois itens por saída de diretores.",
+   "Oddone avisou que precisaria sair mais cedo; Felipe Kury assumiu a condução nas exposições de assunto.",
+   "Início do rodízio de vinculações entre diretorias: Kury, Amaral e Amorelli estrearam relatorias em novas áreas.",
+   "Falantes do cabeçalho do .md (Artur Neto, Cláudio Jorge) são inferência errada da legenda; não estavam na ANP em 2019."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:00",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Aprovação da ata da reunião anterior (982) e das Resoluções de Diretoria 406 a 417 de 2019",
+   "tema": [
+    "institucional",
+    "ata"
+   ],
+   "relator": "Décio Oddone",
+   "resultado": "aprovado",
+   "resumo_voto": "Presidente da sessão consulta os diretores; sem objeções.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "propõe aprovação",
+     "ts": "0:01:00",
+     "justificativa": "Consulta sobre comentários; aprovado sem manifestação contrária.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:01:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:01:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo",
+     "ts": "0:01:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:01:15",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:01:40",
+   "processo": "",
+   "interessado": "Petrobras",
+   "assunto": "Pedido da Petrobras de reavaliação das datas de atualização monetária pela taxa Selic dos valores pagos de subvenção econômica à comercialização de óleo diesel (Decreto 9.454/2018; períodos 1º, 2º, 4º, 5º e 6º da terceira fase)",
+   "tema": [
+    "subvenção econômica ao diesel",
+    "recursos administrativos",
+    "regulação econômica / defesa da concorrência"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (não conhecidos os pedidos tratados como recursos intempestivos; negado provimento)",
+   "resumo_voto": "Considerar como recursos os requerimentos enviados por e-mail pela Petrobras; não conhecer por intempestividade os recursos do 1º e 2º períodos; apreciar os demais pedidos e, no mérito, negar provimento. Acompanha parecer da Procuradoria e notas técnicas da SDR.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, nega provimento",
+     "ts": "0:03:39",
+     "justificativa": "Diligências da SDR por inconsistências justificam o início do prazo nos termos do art. 8º, §3º do Decreto 9.454/2018; recursos por e-mail intempestivos; sem incidência de Selic nos dias sem mora da administração. Cesário diz ser a última etapa do tema (subvenção).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:09:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:09:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:09:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:09:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:09:54",
+   "processo": "",
+   "interessado": "Agentes do mercado de gás natural (Petrobras como supridor predominante)",
+   "assunto": "Transparência na formação dos preços do gás natural: minuta de resolução (altera Resolução ANP 52/2011) após consulta e audiência públicas (Aviso 20/2018)",
+   "tema": [
+    "regulação normativa",
+    "gás natural",
+    "transparência de preços",
+    "consulta pública / audiência pública",
+    "AIR / resultado regulatório"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Resolução obriga divulgação integral dos contratos de compra e venda de gás para o mercado cativo e de preços médios ponderados agregados; vigência 60 dias após publicação; análise de resultado regulatório em até 24 meses prevista no texto aprovado em conjunto com o item seguinte.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:28:20",
+     "justificativa": "Alinhada à Resolução CNPE 16/2019 e à transição para o mercado concorrencial de gás; a transparência de preços reduz assimetria; votou em bloco com o item de derivados. Apresentação técnica do superintendente da SIM.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:22:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:22:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:22:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:22:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:29:10",
+   "processo": "",
+   "interessado": "Produtores, importadores e distribuidores de derivados e biocombustíveis",
+   "assunto": "Transparência na formação dos preços de derivados de petróleo e biocombustíveis (produção, importação e distribuição): minuta de resolução após segunda consulta pública (Aviso 4/2019); preço de lista, homologação a posteriori de alterações contratuais, análise de resultado regulatório em até 24 meses",
+   "tema": [
+    "regulação normativa",
+    "derivados de petróleo e biocombustíveis",
+    "transparência de preços",
+    "defesa da concorrência / colusão",
+    "consulta pública / audiência pública",
+    "AIR / resultado regulatório"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Produtores e importadores informam preços de lista por ponto de entrega e modalidade; distribuidores enviam preços via SIMP; divulgação agregada; contratos homologados não se submetem ao dispositivo; vigência em 30 dias; Análise de Resultado Regulatório em até 24 meses. Houve debate sobre risco de colusão, necessidade de nova consulta pública e monitoramento; Procuradoria disse não haver exigência de nova consulta.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "1:21:40",
+     "justificativa": "Reduzir a assimetria de informação num mercado com agente dominante no fornecimento primário, proteger o consumidor e promover a livre concorrência; recomenda-se manter a agregação de volumes e monitorar condutas anticompetitivas.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:22:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:22:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:22:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:22:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:22:49",
+   "processo": "",
+   "interessado": "Petra Energia S/A (concessionária não operadora)",
+   "assunto": "Recurso (e pedido de reconsideração) da Petra Energia contra a RD 16/2019, que indeferiu a prorrogação da fase de exploração dos contratos dos blocos de Pernambuco-Paraíba (11ª rodada)",
+   "tema": [
+    "recursos administrativos",
+    "exploração e produção",
+    "prorrogação de fase de exploração",
+    "contrato de concessão"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "não conhecido (aprovado por unanimidade)",
+   "resumo_voto": "Não conhecer o recurso/pedido de reconsideração, por ausência de pressupostos (intempestivo, sem fato novo; pedido posterior à devolução dos blocos pela operadora Queiroz Galvão).",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, não conhece",
+     "ts": "1:24:17",
+     "justificativa": "Parecer da Procuradoria: não cabe recurso ao Ministério de Minas e Energia; pedido intempestivo (art. 59, Lei 9.784/99) e sem fatos novos. Relatoria passou a Kury com a nova vinculação das áreas.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:27:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:27:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:27:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:27:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:37:52",
+   "processo": "",
+   "interessado": "Petrobras",
+   "assunto": "Revisão do Plano de Avaliação de Descoberta do poço 1-BRSA-1088-SES (Moita Bonita, sexta rodada), operadora Petrobras: inclusão de poço firme adicional e antecipação do término do plano para 1º/12/2019",
+   "tema": [
+    "exploração e produção",
+    "plano de avaliação de descoberta",
+    "contrato de concessão"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovar a inclusão da perfuração de poço firme adicional e antecipar o término do PAD para 1º de dezembro de 2019 (art. 77, §3º, Res. ANP 30/2014), conforme a SEP.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "1:38:40",
+     "justificativa": "Poço adicional é importante para delimitar melhor a jazida (contato óleo-água e zona de água); Procuradoria sem óbices.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:41:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:41:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:41:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:41:05",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:41:17",
+   "processo": "",
+   "interessado": "PEC Óleo e Gás Ltda.",
+   "assunto": "Solicitação de prorrogação por mais dois meses do primeiro período exploratório do bloco REC-T-153 (13ª rodada), operado pela PEC Óleo e Gás",
+   "tema": [
+    "exploração e produção",
+    "prorrogação de período exploratório",
+    "contrato de concessão"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "indeferido por unanimidade",
+   "resumo_voto": "Indeferir o pedido de prorrogação, conforme SEP e Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, indefere",
+     "ts": "1:41:40",
+     "justificativa": "A Res. ANP 708/2017 vale só para 11ª e 12ª rodadas; contratos da 13ª rodada não tinham a opção; cláusula 5.3 permite prorrogação só em hipóteses não verificadas; empresa já recebera 60 dias e cinco meses adicionais.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:45:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:45:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:45:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:45:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:45:10",
+   "processo": "",
+   "interessado": "Cowan Petróleo e Gás (operadora)",
+   "assunto": "Pedido da Cowan de reformulação de decisão de 2011: suspensão do primeiro período exploratório do bloco REC-T-158 (contrato BT-REC-37) até a decisão do órgão ambiental (Inema) sobre a licença, com 90 dias adicionais depois, retroativa a 2012",
+   "tema": [
+    "exploração e produção",
+    "suspensão contratual",
+    "licenciamento ambiental",
+    "contrato de concessão"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Suspender o contrato até a decisão do órgão ambiental sobre a licença de perfuração e conceder 90 dias para concluir o programa exploratório mínimo, com efeito retroativo a 2012; reconhece falha administrativa (processo parado de 2012 a 2018) sem prejuízo à União ou ao concessionário.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "1:46:40",
+     "justificativa": "Licença ambiental ainda pendente impede cumprimento do programa; Procuradoria favorável; relata melhorias de controle processual (SEI). Na discussão, diretores cobraram a demora de seis anos e a posição da área técnica (SEP concorda); Kury relatou-se à demora; registraram a dificuldade de empreender no Brasil por demora de órgãos ambientais.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:59:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:59:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:59:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:59:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "2:00:38",
+   "processo": "",
+   "interessado": "Barra Bonita Óleo e Gás Ltda.",
+   "assunto": "Solicitação de extensão do prazo do Programa de Trabalho Inicial no campo de Barra Bonita (bacia do Paraná), de Barra Bonita Óleo e Gás Ltda., por obras do DER-PR na PR-239 que impedem acesso aos poços",
+   "tema": [
+    "exploração e produção",
+    "áreas inativas com acumulações marginais",
+    "programa de trabalho inicial",
+    "contrato de concessão"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Estender o PTI por 12 meses após a conclusão do novo acesso aos poços, com atualização ou renovação da garantia financeira e acompanhamento periódico da obra pela SDP (sugestão da Procuradoria).",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "2:01:39",
+     "justificativa": "Prazo da obra incerto e alheio à ANP; isonomia entre concessionários; empresa estava prestes a iniciar o teste de longa duração. Primeiro relato de Amaral como relator na SDP (nova vinculação).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:05:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:05:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:05:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:05:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "2:05:58",
+   "processo": "",
+   "interessado": "Concessionária de Lagoa do Doutor (nome incerto na legenda)",
+   "assunto": "Aprovação do relatório final da fase de reabilitação do campo de Lagoa do Doutor (bacia do Espírito Santo) e devolução integral da garantia financeira do PTI",
+   "tema": [
+    "exploração e produção",
+    "áreas inativas com acumulações marginais",
+    "garantia financeira",
+    "contrato de concessão"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovar o relatório final de reabilitação e devolver a garantia financeira do PTI; devolução do campo condicionada à fiscalização da desativação.",
+   "votos": [
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "2:06:15",
+     "justificativa": "PTI cumprido (reentrada no poço e reinterpretação sísmica); SDP atesta requisitos; Procuradoria sem óbices.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:09:35",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:09:35",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:09:35",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:09:35",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "2:09:43",
+   "processo": "",
+   "interessado": "Petrobras (unidade ODN Delba III)",
+   "assunto": "Recurso administrativo da Petrobras contra multa de R$ 2.207.031,25 por não sanar não conformidades do sistema de gerenciamento de segurança operacional (SGSO, Res. ANP 43/2007) na unidade marítima ODN Delba III (campo de Roncador, bacia de Campos), auditoria de 2016",
+   "tema": [
+    "fiscalização e sanções",
+    "segurança operacional",
+    "multa / auto de infração",
+    "recursos administrativos"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "recurso conhecido e improvido (aprovado por unanimidade)",
+   "resumo_voto": "Conhecer o recurso e negar provimento, mantendo a multa.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, nega provimento",
+     "ts": "2:11:10",
+     "justificativa": "Operador não sanou as não conformidades da auditoria de 2014; responsabilidade pelas falhas é da concessionária, não da contratada; Procuradoria sem óbices. Diretores (autor não identificado) comentaram a demora de cerca de cinco anos entre a auditoria e o julgamento, em tema de segurança.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:18:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:18:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:18:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:18:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "2:18:40",
+   "processo": "",
+   "interessado": "Semes Petróleo S/A",
+   "assunto": "Pedido de revisão da Semes Petróleo contra a RD 153/2019, que manteve a cobrança de R$ 305.041,94 de pagamento pela ocupação e retenção de área do bloco SF-T-132 (exercício 2015/2016)",
+   "tema": [
+    "participações governamentais",
+    "pagamento por ocupação ou retenção de área",
+    "recursos administrativos"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "conhecido como direito de petição e indeferido (aprovado por unanimidade)",
+   "resumo_voto": "Conhecer o pedido de revisão (embora intempestivo) e indeferi-lo; a legenda registra deferir, mas o parecer e o contexto indicam indeferimento.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, conhece e indefere",
+     "ts": "2:20:00",
+     "justificativa": "Empresa repetiu argumentos sem fato novo; Procuradoria apontou intempestividade, mas recomendou conhecer pelo poder de autotutela; Oddone justificou conhecer como direito de petição. Primeiro relato de Amorelli na SPG.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:23:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:23:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:23:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:23:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "2:23:51",
+   "processo": "",
+   "interessado": "Operador de contratos (nome incerto: Vipetro/Petro)",
+   "assunto": "Recurso administrativo de operador de contratos (Vipetro, nome incerto na legenda) contra indeferimento do aditamento da cláusula de conteúdo local de contratos de concessão (Res. ANP 726/2018, art. 36)",
+   "tema": [
+    "conteúdo local",
+    "recursos administrativos",
+    "contrato de concessão"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "recurso improvido (aprovado por unanimidade)",
+   "resumo_voto": "Negar provimento ao recurso: fases de exploração já encerradas e período de aferição do conteúdo local encerrado antes da Resolução 726/2018, que só permite aditar contratos vigentes.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, nega provimento",
+     "ts": "2:25:40",
+     "justificativa": "Contratos já encerrados em sua fase de exploração não podem ser aditados (art. 36 da Res. 726/2018); SCL e Procuradoria sem óbices.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:29:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:29:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:29:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:29:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "2:32:28",
+   "processo": "475/2019 (legenda)",
+   "interessado": "Diretoria",
+   "assunto": "Sessão administrativa: rodízio de vinculação das unidades organizacionais às diretorias (referendo; novo ciclo desde 1º/7/2019, complemento em 1º/4/2020, próximo rodízio a partir de 1/1/2021 conforme agenda regulatória; critérios no regimento interno)",
+   "tema": [
+    "institucional",
+    "vinculação de superintendências às diretorias",
+    "regimento interno"
+   ],
+   "relator": "Décio Oddone",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Referendar a decisão da nova distribuição das unidades organizacionais entre as diretorias e determinar a inclusão dos critérios no regimento interno.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "relator (provável), aprova",
+     "ts": "2:33:20",
+     "justificativa": "Rodízio previsto em lei sem estrutura fixa; critérios de abrangência e relevância; flexibilidade para terminar trabalhos. Kury sugeriu cuidado de redação para não engessar o prazo de rodízio em 18 meses ou conflitar com o regimento.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:41:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:41:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:41:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:41:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "2:41:17",
+   "processo": "447/2019 (legenda)",
+   "interessado": "",
+   "assunto": "Sessão administrativa: simplificação da avaliação de desempenho (altera a Portaria ANP 174/2011): fim da autoavaliação, avaliação por equipe com comentários, conceitos em vez de notas, perfil de avaliador responsável",
+   "tema": [
+    "institucional",
+    "gestão de pessoas",
+    "avaliação de desempenho"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovar alterações na Portaria ANP 174/2011 e nova portaria.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:44:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:44:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:44:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:44:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:44:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "2:45:04",
+   "processo": "481/2019 (legenda)",
+   "interessado": "",
+   "assunto": "Sessão administrativa: designação de pregoeiros e equipe de apoio por 12 meses a partir de 7/7/2019 (Lei 10.520, Decreto 5.450)",
+   "tema": [
+    "institucional",
+    "licitações e contratos administrativos"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovar a minuta de portaria que designa os pregoeiros e a equipe de apoio.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:47:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:47:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:47:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:47:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:47:55",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "ts": "2:48:03",
+   "processo": "249/2019 (legenda)",
+   "interessado": "Finep",
+   "assunto": "Sessão administrativa: termo aditivo ao Acordo de Cooperação Técnica 01/2018 entre ANP e Finep (programa PRH-ANP de formação de recursos humanos)",
+   "tema": [
+    "institucional",
+    "cooperação técnica",
+    "pesquisa, desenvolvimento e inovação",
+    "PRH-ANP"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovar o termo aditivo, com validação prévia pela Procuradoria antes da assinatura.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:53:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:53:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:53:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:53:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:53:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "ts": "2:53:21",
+   "processo": "329/2016 (legenda)",
+   "interessado": "",
+   "assunto": "Sessão administrativa: prorrogação por seis meses do contrato 5023/2016 de suporte a software de avaliação geológica (valor de R$ 214.223,02)",
+   "tema": [
+    "institucional",
+    "contratos administrativos",
+    "tecnologia da informação"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorrogar o contrato por seis meses; recomendada atenção da superintendência de dados técnicos ao novo processo.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:57:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:57:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:57:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:57:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:57:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "ts": "2:57:41",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Sessão administrativa: autorização de pregão eletrônico para serviços presenciais de suporte e manutenção de sistemas de informação, por 12 meses prorrogáveis",
+   "tema": [
+    "institucional",
+    "contratos administrativos",
+    "tecnologia da informação"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Autorizar o pregão eletrônico (valor estimado em cerca de R$ 1,11 milhão; R$ 184 mil no exercício).",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "3:00:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "3:00:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "3:00:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "3:00:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "3:00:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "ts": "3:00:16",
+   "processo": "",
+   "interessado": "Análise Simples Pesquisa e Marketing Ltda.",
+   "assunto": "Sessão administrativa: quinta prorrogação do contrato de pesquisa semanal de preços de revenda de combustíveis e GLP com a empresa Análise Simples Pesquisa e Marketing (R$ 3.983.155,84, reajuste limitado a 3,9%)",
+   "tema": [
+    "institucional",
+    "contratos administrativos",
+    "pesquisa de preços de combustíveis"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorrogar por 12 meses (jul/2019 a jul/2020) no formato atual de amostras semanais em 459 localidades.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "3:05:40",
+     "justificativa": "Vantajosidade comprovada por pesquisa de mercado (média aritmética); reajuste limitado a 3,9%; Procuradoria sem óbices. Debate sobre substituir a pesquisa por dados eletrônicos (SIMP, notas fiscais, Receita, projeto com a USP, bombas do Inmetro).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "3:14:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "3:14:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "3:14:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "3:14:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "ts": "3:15:00",
+   "processo": "507/2019 (legenda)",
+   "interessado": "",
+   "assunto": "Sessão administrativa: nomeação de servidor para o cargo de coordenador de defesa da concorrência e regulação econômica (CGE 64), com exoneração do cargo anterior",
+   "tema": [
+    "institucional",
+    "gestão de pessoas",
+    "nomeação"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovar a nomeação conforme recomendação da SGP.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "3:16:17",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "3:16:17",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "3:16:17",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "3:16:17",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "3:16:17",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "ts": "3:17:09",
+   "processo": "Exposições de assunto 0043/2019 e 0050/2019",
+   "interessado": "Superintendência de Infraestrutura e Movimentação (SIM)",
+   "assunto": "Exposição de assunto (sem deliberação): relatório dos atos praticados pela SIM em abril e maio de 2019 (autorizações de operação e construção, transporte, comercialização e carregamento de gás natural)",
+   "tema": [
+    "exposição de assunto",
+    "infraestrutura e movimentação",
+    "autorizações"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "apresentado, sem deliberação",
+   "resumo_voto": "Cesário expôs abril (autorizações da Transpetro etc.) e Kury expôs maio (13 autorizações de construção, ponto de entrega de gás em Cubatão); sem votação.",
+   "votos": []
+  },
+  {
+   "id": "23",
+   "ts": "3:20:51",
+   "processo": "Exposição de assunto 0053/2019",
+   "interessado": "Superintendência de Segurança Operacional e Meio Ambiente (SSM)",
+   "assunto": "Exposição de assunto (sem deliberação): atividades da SSM em maio de 2019 (8 fiscalizações, 5 autos de infração, 1 interdição, 33 pareceres, 225 comunicados de incidentes)",
+   "tema": [
+    "exposição de assunto",
+    "segurança operacional"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "apresentado, sem deliberação",
+   "resumo_voto": "Relato de Cesário; sem comentários.",
+   "votos": []
+  },
+  {
+   "id": "24",
+   "ts": "3:22:17",
+   "processo": "Exposição de assunto 0051/2019",
+   "interessado": "Superintendência de Desenvolvimento da Produção (SDP)",
+   "assunto": "Exposição de assunto (sem deliberação): atos administrativos da SDP em maio de 2019 (53 atos; 22 despachos)",
+   "tema": [
+    "exposição de assunto",
+    "desenvolvimento da produção"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "apresentado, sem deliberação",
+   "resumo_voto": "Relato de Amaral; sem destaques.",
+   "votos": []
+  }
+ ],
+ "retirados": [
+  {
+   "id": "25",
+   "assunto": "Exposição de assunto 0052/2019: chamada pública de contribuições 8/2018 (abandono e descomissionamento), SDP",
+   "motivo": "Amorelli pediu que ficasse em pauta para a próxima reunião, com apresentação pelo superintendente, por ter coordenado o tema",
+   "ts": "3:23:02"
+  },
+  {
+   "id": "26",
+   "assunto": "Item da pauta reservada (auditoria, nome incerto na legenda), retirado de pauta para voltar quando todos os diretores estiverem presentes",
+   "motivo": "Tema importante, aguardar presença de todos os diretores",
+   "ts": "3:14:49"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática de baixa qualidade: números de processo, valores e nomes de empresas podem estar errados (ex.: Vipetro/Petro, Lagoa do Doutor, ODN Delba).",
+  "Presidente nomeado por inferência: o Diretor-Geral em 4/7/2019 é Décio Oddone (data/anp/mandatos.json); a legenda não o nomeia. Votos dele com confiança baixa/media.",
+  "Votos de seguidores estão na forma de 'de acordo' coletivo; ts aproximado e confiança baixa; autoria dos comentários nos debates (itens 3, 4, 8, 11, 20) não é identificável com segurança.",
+  "Presença assumida: Oddone, Cecchi, Kury, Amaral, Amorelli (cinco diretores citados e atuantes); a legenda sugere saídas temporárias de diretores durante a sessão, sem confirmação.",
+  "Itens administrativos 15 a 19 e 21: relator não identificado na legenda.",
+  "No item 12 a legenda diz deferir o pedido de revisão; adotado indeferimento pelo contexto (parecer da Procuradoria).",
+  "Itens 3 e 4 foram votados em bloco; minuto dos votos dos demais é aproximado (≈1:22:30).",
+  "Cecchi diz que a decisão da subvenção é a última da ação; datas de 2019 e números de resolução citados pela legenda não conferidos."
+ ]
+}

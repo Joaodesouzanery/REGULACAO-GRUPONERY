@@ -1,0 +1,925 @@
+{
+ "meta": {
+  "video_id": "XXQY7wxNHac",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1007",
+  "data": "2020-01-16",
+  "formato": "presencial (sessão pública)",
+  "presidente_da_sessao": "Décio Oddone (Diretor-Geral)",
+  "diretores_presentes": [
+   "Décio Oddone",
+   "Aurélio Amaral",
+   "Felipe Kury",
+   "Cesário Cecchi",
+   "Dirceu Amorelli"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Legenda diz 2021 em vários trechos, mas título e conteúdo (Dec 2019, PAC 2019, mandato de Oddone) indicam 16/01/2020.",
+   "Primeira reunião do ano; sessão regulatória, de autorizações, administrativa e exposições de assunto; sessão reservada não transmitida.",
+   "Encerrada a sessão pública em cerca de 2:41:11."
+  ]
+ },
+ "itens": [
+  {
+   "id": "0",
+   "ts": "0:08:22",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação da ata e das resoluções da reunião anterior (1006); registro sobre a suspensão parcial da agenda regulatória 2020-2021 aprovada em 12/12/2019 e ofício da Senacon",
+   "tema": [
+    "institucional",
+    "regulação normativa (agenda regulatória)"
+   ],
+   "relator": "não se aplica",
+   "resultado": "ata aprovada sem comentários; registro de divergência procedimental e esclarecimento sobre a agenda regulatória",
+   "resumo_voto": "Quem faz o registro (provavelmente Dirceu Amorelli, rótulo da legenda) afirma que a alteração de deliberação não cabe na aprovação da ata, só por proposta de ação, e dá ciência do ofício 42/2020 da Senacon pedindo as motivações da suspensão parcial da agenda regulatória. Outro diretor (provavelmente o Diretor-Geral) responde que a suspensão serviu a corrigir inconsistências de alterações propostas minutos antes da reunião de 12/12 e que a agenda será publicada nas condições aprovadas.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "registro de divergência procedimental (ata não é meio para alterar deliberação)",
+     "ts": "0:09:15",
+     "justificativa": "o instrumento adequado seria proposta de ação, conforme normas internas; dá ciência do ofício da Senacon",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "esclarece/justifica a suspensão parcial da agenda regulatória",
+     "ts": "0:11:30",
+     "justificativa": "alterações de última hora, sem passar pela área proponente, geravam inconsistências; previsibilidade da agenda regulatória",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "1.1",
+   "ts": "0:16:17",
+   "processo": "PA 924/2019",
+   "interessado": "SBQ (Superintendência de Biocombustíveis e Qualidade)",
+   "assunto": "Minuta de resolução em substituição à Resolução ANP 40/2013: especificações e controle de qualidade das gasolinas de uso automotivo (massa específica mínima, T50, octanagem 92/93 regular e 97 premium, aditivos metálicos); com regra de transição de 180 dias aprovada na questão de ordem",
+   "tema": [
+    "regulação normativa (resolução, consulta e audiência pública)",
+    "qualidade de combustíveis / gasolina",
+    "abastecimento"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a nova resolução de especificação da gasolina, após consulta e audiência pública (AP 14/2019); transição gradual; procuradoria sem óbice. Na questão de ordem (1:04) Oddone pede e o colegiado aprova ajuste na regra de transição: massa específica, T50 e octanagem da Res. 40 valem por 180 dias.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:20:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:16:17",
+     "confianca": "alta",
+     "justificativa": "especificação mais exigente alinhada a motores novos e ao Rota 2030; transição para adaptação do parque de refino"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:20:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:20:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:20:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "1.2",
+   "ts": "0:22:21",
+   "processo": "PA (revogação da Portaria ANP 249/2000)",
+   "interessado": "SPP/SDP (controle de queima e perda de gás)",
+   "assunto": "Resolução com procedimentos para controle de queima e perda de petróleo e gás natural, revogando a Portaria 249/2000 (AP 22/2019 precedida de consulta pública)",
+   "tema": [
+    "regulação normativa",
+    "exploração e produção",
+    "queima de gás / meio ambiente"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova o novo regulamento de queima e perda; ajustes após contribuições (redundância de compressores, prazo de redução, exceção por vazão). Diretores elogiam e sugerem tratar injeção de gás natural em poços; grupo de trabalho com contribuições até janeiro.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:27:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:22:21",
+     "confianca": "alta",
+     "justificativa": "melhor aproveitamento do gás e redução de queima"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:27:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:27:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:27:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "1.3",
+   "ts": "0:28:42",
+   "processo": "PA 455/2019 e PA 456/2019",
+   "interessado": "Petrobras (campos de São Miguel dos Campos e São Miguel, Alagoas); SDP",
+   "assunto": "Revisão do plano de desenvolvimento e pedidos de prorrogação da fase de produção (27 anos) e de redução de royalties dos campos de pequena produção São Miguel dos Campos e São Miguel (contratos de 1998)",
+   "tema": [
+    "exploração e produção",
+    "prorrogação contratual",
+    "redução de royalties",
+    "campo de pequena produção"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (indeferimento dos pleitos de prorrogação e de redução de royalties)",
+   "resumo_voto": "Relata os dois processos em conjunto; informações estratégicas omitidas da apresentação pública. Reservas já 95% recuperadas; pedidos não suportados pelo plano de desenvolvimento; indeferir prorrogação e redução de royalties, competência da diretoria, deixando a análise do PD à área técnica.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:34:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:34:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:34:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:28:42",
+     "confianca": "media",
+     "justificativa": "reservas maduras e projeto sem contribuir para a vida útil do campo"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:34:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "1.4",
+   "ts": "0:37:40",
+   "processo": "PA (referendo)",
+   "interessado": "Petronas Petróleo Brasil Ltda (cessionária de 50% de Espadarte e Tartaruga Verde); Petrobras (cedente)",
+   "assunto": "Referendo da aprovação ad referendum da garantia corporativa (holding Petronas) como modalidade de garantia financeira de descomissionamento dos campos Espadarte (módulo 3) e Tartaruga Verde, cerca de R$ 820 milhões",
+   "tema": [
+    "exploração e produção",
+    "descomissionamento / garantia financeira",
+    "cessão de participação"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade (referendo)",
+   "resumo_voto": "Homologa a decisão tomada em dezembro por Cesário Cecchi (substituto do DG) e Dirceu Amorelli; garantia corporativa aceita, com demonstrações financeiras anuais auditadas e isonomia com a Petrobras. Diretor registra preocupação com a ANP avaliar balanço de empresas e sugere benchmark internacional; outros destacam redução de custo bancário.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:50:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:37:40",
+     "confianca": "media",
+     "justificativa": "solvência da garantidora (balanço cerca de dez vezes o valor); reduz custo regulatório"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:50:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:50:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:50:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "1.5",
+   "ts": "0:56:44",
+   "processo": "PA 952/2019 (numeração incerta)",
+   "interessado": "Petrobras (blocos da 12ª rodada nas bacias do Recôncavo e Sergipe-Alagoas)",
+   "assunto": "Pedido de prorrogação por 12 meses do primeiro período exploratório de blocos da 12ª rodada, com redução do segundo período",
+   "tema": [
+    "exploração e produção",
+    "prorrogação de período exploratório",
+    "rodada de licitações"
+   ],
+   "relator": "não identificado",
+   "resultado": "indeferido por unanimidade",
+   "resumo_voto": "Acolhe a recomendação da SEP e da Procuradoria de indeferir: sem suporte legal ou contratual; atrasos de licenciamento já compensados com dois anos adicionais.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:59:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:59:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:59:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:59:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:59:45",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "1.6",
+   "ts": "1:03:24",
+   "processo": "PA 961/2019",
+   "interessado": "Fênix Óleo e Gás (bloco POT-T-743, 13ª rodada)",
+   "assunto": "Revisão do plano de avaliação de descoberta (poço complementar 1-FNX-42-RN): adiar ponto de decisão para 2020 e manter prazo final do PAD",
+   "tema": [
+    "exploração e produção",
+    "plano de avaliação de descoberta",
+    "rodada de licitações"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a postergação do ponto de decisão (de 31/12/2019 para 2020, data exata ilegível) e mantém o prazo final do PAD em 31/10/2020, conforme parecer técnico 209/2019.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:04:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:04:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:04:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "1:03:24",
+     "confianca": "media",
+     "justificativa": "prazo razoável do ponto de vista exploratório; área técnica quer mais rigor após a decisão"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:04:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "1.7",
+   "ts": "1:06:39",
+   "processo": "PA 930/2019",
+   "interessado": "Petra Energia (bloco SF-T-119, Bacia do São Francisco)",
+   "assunto": "Recurso administrativo contra multa de R$ 77.600 (Lei 9.847/99, art. 3º; Res. ANP 25/2014 art. 8º) por não entregar plano de evolução da área após devolução do bloco",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "recursos administrativos",
+    "exploração e produção"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (conhece e nega provimento)",
+   "resumo_voto": "Nega provimento: recorrente repetiu alegações finais; penalidade devidamente fundamentada; procuradoria concorda.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:08:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:08:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:08:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "1:06:39",
+     "confianca": "media",
+     "justificativa": "sem fatos novos; procedência da penalidade"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:08:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "1.8",
+   "ts": "1:09:30",
+   "processo": "PA 1012/2019 (numeração conforme legenda)",
+   "interessado": "Shell Brasil Petróleo; Ecopetrol Óleo e Gás do Brasil; TotalEnergies (contratos BM-S-54 e Sul de Gato do Mato)",
+   "assunto": "Cessão parcial de 30% da participação da Shell para a Ecopetrol, no contrato de concessão BM-S-54 e no contrato de partilha Sul de Gato do Mato, condicionada a nova garantia do PEM e à autorização do MME",
+   "tema": [
+    "exploração e produção",
+    "cessão de contrato (concessão e partilha)",
+    "rodada de licitações / partilha"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a cessão, com nova garantia financeira do programa exploratório mínimo do contrato de partilha antes do aditivo; Ecopetrol qualificada como não operadora; parte da partilha depende de autorização do MME. Comentário sobre o movimento de portfólio e a concorrência nos leilões.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:12:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:12:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:12:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:12:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:09:30",
+     "confianca": "media",
+     "justificativa": "qualificação cumprida; PEM de BM-S-54 já cumprido"
+    }
+   ]
+  },
+  {
+   "id": "1.9",
+   "ts": "1:15:14",
+   "processo": "PA 918/2019",
+   "interessado": "Petra Energia (blocos São Francisco e Paraná)",
+   "assunto": "Recurso administrativo contra cobrança de pagamento pela ocupação e retenção de área do exercício 2017 (principal de cerca de R$ 4,23 milhões) e advertência",
+   "tema": [
+    "recursos administrativos",
+    "participações governamentais (retenção de área)",
+    "fiscalização e sanções"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (conhece e nega provimento)",
+   "resumo_voto": "Recurso intempestivo (protocolado após o décimo dia), mas conhecido por transparência; no mérito, nega provimento. Relator observa que a própria área poderia decidir pelo não conhecimento.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:17:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:17:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:17:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:17:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:17:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "1:19:49",
+   "processo": "PA 960/2019",
+   "interessado": "Petrobras; TBG (Transportadora Brasileira Gasoduto Bolívia-Brasil); CADE",
+   "assunto": "Referendo da minuta de termo de compromisso Petrobras-TBG para dar continuidade à chamada pública de capacidade de transporte de gás natural 01/2019 (TCC com o CADE; contratação de capacidade de entrada Bolívia-Brasil)",
+   "tema": [
+    "gás natural",
+    "transporte de gás / chamada pública",
+    "abertura do mercado de gás",
+    "defesa da concorrência"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (referendo)",
+   "resumo_voto": "Aprova o termo: Petrobras contrata 18 MMm3/d (8 efetivos e 10 precários) e disponibiliza parte a terceiros com margem de comercialização de 2,4% (negociação anterior de 9,4%); nova chamada pública deve ser feita pela ANP.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:24:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:24:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:24:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "1:19:49",
+     "confianca": "media",
+     "justificativa": "continuidade do abastecimento de gás em 2020 e preservação das condições concorrenciais (TCC/CADE)"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:24:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "1:25:44",
+   "processo": "PA (referendo, numeração ilegível)",
+   "interessado": "TAG (Transportadora Associada de Gás); Petrobras; Transpetro",
+   "assunto": "Referendo da prorrogação cautelar por 45 dias das autorizações de operação provisórias da malha de gasodutos da TAG, em função do termo de compromisso de 2017 (87% cumprido)",
+   "tema": [
+    "gás natural",
+    "transporte de gás / gasodutos",
+    "termo de compromisso / TAC"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (referendo)",
+   "resumo_voto": "Prorroga por 45 dias a partir de 27/12/2019 as autorizações provisórias, enquanto a TAG conclui os 13% pendentes do termo de compromisso; assunto técnico sem análise formal da procuradoria.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:30:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:30:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:30:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "1:25:44",
+     "confianca": "media",
+     "justificativa": "garantir abastecimento de gás no Nordeste enquanto se completa o cumprimento"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:30:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "1:31:11",
+   "processo": "PA 11/2020",
+   "interessado": "Petrobras; Agel Terminais e Armazéns Gerais (Santos); Refinaria RPBC (Cubatão)",
+   "assunto": "Autorização excepcional para armazenagem e movimentação de gasolina de aviação (QAV-gasolina) no terminal da Agel em Santos até 30/06/2020",
+   "tema": [
+    "abastecimento",
+    "combustível de aviação",
+    "armazenagem em terminal"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova nova autorização excepcional por 150 dias, mantida a análise de qualidade após drenagem dos tanques, devido à parada de manutenção da RPBC. Diretor sugere delegação de competência à área; DG pede à Secretaria Executiva que providencie.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:35:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:35:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:35:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "1:31:11",
+     "confianca": "media",
+     "justificativa": "continuidade do abastecimento enquanto a RPBC está em manutenção"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:35:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "1:36:34",
+   "processo": "PA 20/2020",
+   "interessado": "SDR/STI (Superintendência de Defesa da Concorrência e TI); SEFAZ-GO; Receita Federal",
+   "assunto": "Lançamento em fase piloto no estado de Goiás do aplicativo de transparência de preços e qualidade de combustíveis nos postos (nome ilegível na legenda), com dados de notas fiscais e reportes de cidadãos",
+   "tema": [
+    "abastecimento / revenda de combustíveis",
+    "transparência de preços",
+    "tecnologia da informação",
+    "defesa do consumidor"
+   ],
+   "relator": "Décio Oddone",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova o piloto em Goiás, possivelmente com dados semanais se os diários atrasarem; qualidade só após o novo plano de monitoramento (licitação do laboratório, início esperado em maio); extensão futura a outros estados. Diretores elogiam e sugerem comparador de preços de energia.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "relator, aprova",
+     "ts": "1:36:34",
+     "confianca": "media",
+     "justificativa": "transparência ao consumidor e base de dados para a agência"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:51:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:51:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:51:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:51:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.1",
+   "ts": "2:18:33",
+   "processo": "PA 1540/2019",
+   "interessado": "SFI/SFA (fiscalização do abastecimento); Procuradoria",
+   "assunto": "Revisão da portaria que estabelece o Documento de Fiscalização (DF), substituída por instrução normativa, e informatização da fiscalização (revoga a Portaria 274/2015)",
+   "tema": [
+    "fiscalização e sanções",
+    "regulação normativa (instrução normativa)",
+    "institucional"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a instrução normativa do novo DF; por ser procedimento interno, sem consulta pública. Diretores defendem digitalizar o processo de fiscalização (impressora e celular em campo).",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:24:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:24:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:24:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:24:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:24:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.2",
+   "ts": "2:26:20",
+   "processo": "PA 908/2019",
+   "interessado": "SFI/SAF (núcleos regionais de fiscalização de Manaus e Distrito Federal)",
+   "assunto": "Autorização de licitação por pregão eletrônico para contratar veículos para apoio à fiscalização nos núcleos regionais do Norte e Centro-Oeste (estimado R$ 7,68 milhões, 24 meses)",
+   "tema": [
+    "contratação administrativa",
+    "fiscalização e sanções",
+    "institucional"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Autoriza a abertura do pregão eletrônico; contrato anterior vence em março de 2020; procuradoria aprovou o edital com ressalvas.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:31:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "2:26:20",
+     "confianca": "media",
+     "justificativa": "serviço essencial à fiscalização do downstream no Norte e Centro-Oeste"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:31:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:31:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:31:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.3",
+   "ts": "2:32:29",
+   "processo": "Pregão 33/2019",
+   "interessado": "Extreme Digital Consultoria (recorrente); Connectcom Teleinformática (vencedora)",
+   "assunto": "Recurso contra o pregão 33/2019 (suporte à infraestrutura de TIC, R$ 4,395 milhões): negar provimento, adjudicar à Connectcom e homologar",
+   "tema": [
+    "contratação administrativa",
+    "recursos administrativos",
+    "tecnologia da informação"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade (nega provimento)",
+   "resumo_voto": "Nega provimento: a recorrente teve tempo e lances suficientes; sessão transparente; ninguém mais recorreu. Sem parecer da procuradoria.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:34:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:34:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:34:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:34:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:34:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4",
+   "ts": "2:35:33",
+   "processo": "PA 1022/2019",
+   "interessado": "Ingram Micro Tecnologia da Informação (pregão 52/2019)",
+   "assunto": "Convalidação da homologação ad referendum do pregão 52/2019 (solução de armazenamento, cerca de R$ 5,407 milhões)",
+   "tema": [
+    "contratação administrativa",
+    "tecnologia da informação"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade (convalidação)",
+   "resumo_voto": "Convalida a homologação feita em 24/12/2019 pelo Diretor-Geral substituto, por necessidade de uso dos recursos do exercício.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "2:36:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:36:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:36:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:36:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:36:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4.1",
+   "ts": "2:37:06",
+   "processo": "Exposição de assuntos 76/2019",
+   "interessado": "Comitê de Planejamento Integrado do Downstream",
+   "assunto": "Relatório consolidado das ações de fiscalização do primeiro semestre de 2019",
+   "tema": [
+    "fiscalização e sanções",
+    "downstream"
+   ],
+   "relator": "não identificado",
+   "resultado": "ciência (sem votação)",
+   "resumo_voto": "Apresentação de síntese: 22% das ações do plano anual executadas no semestre, com percentuais por superintendência; documento integral na internet.",
+   "votos": []
+  },
+  {
+   "id": "4.2",
+   "ts": "2:39:13",
+   "processo": "Exposição de assuntos 110/2019",
+   "interessado": "Participações governamentais",
+   "assunto": "Ciência da publicação dos preços de referência de petróleo e gás natural de novembro de 2019",
+   "tema": [
+    "participações governamentais"
+   ],
+   "relator": "não identificado",
+   "resultado": "ciência (sem votação)",
+   "resumo_voto": "Preços publicados no site por delegação de competência (Res. Diretoria 442); sem necessidade de relatório.",
+   "votos": []
+  },
+  {
+   "id": "4.3",
+   "ts": "2:40:11",
+   "processo": "Exposição de assuntos 111/2019",
+   "interessado": "Superintendência de Exploração",
+   "assunto": "Relatório mensal de exploração de novembro de 2019",
+   "tema": [
+    "exploração e produção"
+   ],
+   "relator": "não identificado",
+   "resultado": "ciência (sem votação)",
+   "resumo_voto": "Três poços exploratórios iniciados, quatro notificações de descoberta, nenhuma declaração de comercialidade no mês.",
+   "votos": []
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda muito ruidosa: nomes (hélio=Aurélio Amaral, philippe=Felipe Kury, cesar/cesário=Cesário Cecchi), números de processos e valores podem estar errados.",
+  "Presidente da sessão inferido como Décio Oddone (Diretor-Geral em 16/01/2020 segundo mandatos.json); atribuição com confiança media.",
+  "Relator de vários itens inferido da frase de passagem da palavra; itens com relator não identificado marcados. Itens 1.5, 3.1, 3.3, 3.4 sem relator identificável.",
+  "Lista de presentes inferida: cinco diretores (Oddone, Amaral, Kury, Cecchi, Amorelli); votos de seguidores (acompanha o relator) são presumidos pelos 'de acordo' coletivos, sem identificar quem falou, confiança baixa.",
+  "Item da ata (0): autoria do registro atribuída a Amorelli pelo rótulo da legenda, incerta.",
+  "Numeração de propostas de ação (PA) com erros de legenda (ex.: 952/958, 1012 repetido no item 1.4 e 1.8); item 1.4 sem número confiável.",
+  "Item 1.3: resultado (indeferimento de prorrogação e redução de royalties) reconstruído de trecho confuso; confiança baixa.",
+  "Nome do aplicativo do item 2.4 ilegível. Sessão reservada não analisada. Dirceu Amorelli e Cesário Cecchi substituíram o DG no fim de 2019."
+ ]
+}

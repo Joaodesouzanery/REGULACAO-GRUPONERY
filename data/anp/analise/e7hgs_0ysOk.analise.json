@@ -1,0 +1,90 @@
+{
+  "meta": {"video_id": "e7hgs_0ysOk", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "998", "data": "2019-10-24", "formato": "presencial/híbrida (Rio de Janeiro e Brasília remotamente)",
+    "presidente_da_sessao": "Décio Oddone (Diretor-Geral)",
+    "diretores_presentes": ["Décio Oddone", "Aurélio Amaral", "Cesário Cecchi"],
+    "ausentes": [],
+    "observacoes": ["Reunião de Diretoria nº 998 de 24/10/2019, ≈ 34 min. Legenda muito ruim: mistura número do processo com ano e o texto do cabeçalho de presença está incompreensível.", "Sessão regulatória (3 itens de pauta + 2 extrapauta) e sessão administrativa (atos do NFP, em bloco)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:00",
+      "processo": "487/2019 (número incerto na legenda)", "interessado": "Neo Óleo e Gás (operadora, 100%); Petrobras consultada como concessionária anterior",
+      "assunto": "Contrato de concessão do campo de Paramirim (Bacia do Recôncavo, São Francisco do Conde/BA, 3,42 km2, 3a rodada de acumulações marginais): relatório final da fase de reabilitação, extensão da fase por 12 meses para teste de longa duração e prazo para definir poços a abandonar",
+      "tema": ["exploração e produção", "acumulações marginais", "contrato de concessão", "garantia financeira", "licenciamento ambiental", "Bacia do Recôncavo"],
+      "relator": "não identificado", "resultado": "aprovado (sem divergência)",
+      "resumo_voto": "Devolução da garantia financeira do programa de trabalho inicial; deferimento de 12 meses adicionais para o teste de longa duração no poço 1-PV-0001-BA; deferimento da extensão do prazo para confirmar poços sob responsabilidade de abandono, condicionado a garantia financeira de desativação. Atraso causado por licenciamento ambiental e óleo muito viscoso; SDP, SSM e Procuradoria sem óbice.",
+      "votos": [
+        {"diretor": "Décio Oddone", "voto": "de acordo, aprovado", "ts": "0:08:20", "justificativa": "pergunta por comentários e, sem objeção, declara aprovado", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:08:25",
+      "processo": "607/2019 (número incerto)", "interessado": "Petrobras (operadora)",
+      "assunto": "Anexação da área de desenvolvimento do campo de Jandaiá Sul ao campo de Jandaiá (Bacia do Recôncavo), nova área de ≈ 20,35 km2; extinção do contrato de Jandaiá Sul",
+      "tema": ["exploração e produção", "anexação de áreas", "Resolução 38/2016", "conteúdo local", "participações governamentais", "Bacia do Recôncavo"],
+      "relator": "não identificado", "resultado": "aprovado (sem divergência)",
+      "resumo_voto": "Aprovação da anexação por maior eficiência e economia (jazida dependente, art. 3 da Res. 38/2016); conteúdo local conforme cláusula do aditivo; Procuradoria sem óbice, com ajuste na minuta do termo aditivo.",
+      "votos": [
+        {"diretor": "Décio Oddone", "voto": "de acordo, aprovado", "ts": "0:12:51", "justificativa": "sem comentários dos demais; declara aprovado", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:12:55",
+      "processo": "767/2019 (número incerto)", "interessado": "Imetame Energia (operadora)",
+      "assunto": "Plano de avaliação de descoberta do poço 1-IMET-26-BA, bloco REC-T-212 (Bacia do Recôncavo, 13a rodada); postergação da fase de exploração até o fim do plano",
+      "tema": ["exploração e produção", "plano de avaliação de descoberta", "13a rodada", "Bacia do Recôncavo"],
+      "relator": "Cesário Cecchi", "resultado": "aprovado (sem divergência)",
+      "resumo_voto": "Aprova o PAD com compromisso firme de um teste de formação em poço revestido, prazo final até 13/03/2022 (data incerta na legenda), postergando a fase de exploração do bloco até o fim do plano; Procuradoria sem óbice.",
+      "votos": [
+        {"diretor": "Cesário Cecchi", "voto": "relator, aprova", "ts": "0:13:00", "justificativa": "concorda com a recomendação da área técnica (SEP)", "confianca": "media"},
+        {"diretor": "Décio Oddone", "voto": "de acordo, aprovado", "ts": "0:17:24", "justificativa": "declara aprovado após comentários", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4 (extrapauta)", "ts": "0:17:28",
+      "processo": "não identificado", "interessado": "Superintendência de Promoção de Licitações; Comissão Especial de Licitação",
+      "assunto": "Convalidação do referendo que prorrogou o prazo de apresentação das garantias de oferta (de 23/10 para 30 ou 31/10/2019) na rodada de licitações do excedente da cessão onerosa",
+      "tema": ["licitação de áreas", "cessão onerosa", "partilha de produção", "garantia de oferta", "cronograma"],
+      "relator": "não identificado", "resultado": "aprovado (convalidado)",
+      "resumo_voto": "Convalida a alteração do cronograma que prorrogou o prazo das garantias de oferta, mantidas as demais datas; ato já referendado e divulgado no site e no DOU; Procuradoria sem óbice.",
+      "votos": [
+        {"diretor": "Décio Oddone", "voto": "de acordo, aprovado", "ts": "0:20:30", "justificativa": "sem comentários, aprovado", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "5 (extrapauta)", "ts": "0:20:41",
+      "processo": "793/2019 (número incerto)", "interessado": "Superintendência de Biocombustíveis; Procuradoria (parecer 1186/2019)",
+      "assunto": "Consulta pública (15 dias) e audiência pública (18/11/2019) sobre minuta de resolução com os procedimentos de geração de lastro para emissão primária de CBIO (RenovaBio, art. 14 da Lei 13.576/2017); plataforma Sebil; ajuste da Res. 758/2018",
+      "tema": ["biocombustíveis", "RenovaBio", "CBIO", "regulação normativa", "consulta pública", "audiência pública", "AIR / ARR"],
+      "relator": "Aurélio Amaral", "resultado": "aprovado (sem divergência)",
+      "resumo_voto": "Aprova consulta pública com prazo reduzido a 15 dias (art. 9, par. 2, Lei 13.848/2019) para cumprir o prazo de operação do RenovaBio em 24/12/2019; acata sugestões da Procuradoria, inclusive avaliação de resultado regulatório em pelo menos 2 anos após a norma; inclui tratamento de informações concorrencialmente sensíveis.",
+      "votos": [
+        {"diretor": "Aurélio Amaral", "voto": "relator, aprova", "ts": "0:21:00", "justificativa": "cumprimento de obrigação legal e dos prazos do RenovaBio; elogia equipe, SBQ e Procuradoria; prazo reduzido de consulta tem respaldo legal; adota ARR em dois anos", "confianca": "media"},
+        {"diretor": "Décio Oddone", "voto": "de acordo, aprovado", "ts": "0:29:55", "justificativa": "declara aprovada a resolução em consulta", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "6 (administrativa)", "ts": "0:30:21",
+      "processo": "atos administrativos do NFP (julho/2019; processos 593/2019 e outro)", "interessado": "Núcleo de Fiscalização da Medição da Produção (NFP); Petrobras, Imetame, Petrogal, Shell, Petrorio, Partex, Sonangol e outras",
+      "assunto": "Exposição de assuntos administrativos: despachos do NFP em julho/2019 (aprovação de projetos e cancelamento de autorização de sistemas de medição, alterações de velocidade, etc.), apreciados em conjunto",
+      "tema": ["medição da produção", "fiscalização", "atos administrativos", "transparência"],
+      "relator": "não identificado", "resultado": "dado como exposto (ciência, sem divergência)",
+      "resumo_voto": "Relator (não identificado) apresenta 43 despachos de julho para cinco operadoras e outra exposição de assuntos; elogia o NFP e a ferramenta de dados de produção apresentada em entrevista coletiva. Sem comentários dos demais diretores. Primeiro assunto da sessão administrativa (PEC 593/2019) foi retirado de pauta segundo a legenda.",
+      "votos": [
+        {"diretor": "Décio Oddone", "voto": "sem comentários, encerra", "ts": "0:33:40", "justificativa": "pergunta aos diretores; nenhum comentário; encerra a reunião", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "administrativo 593/2019", "ts": "0:30:21", "motivo": "Legenda indica retirada de pauta («tirar de pauta»); incerto."}
+  ],
+  "limites_da_analise": [
+    "Legenda automática de baixa qualidade: números de processos (487, 607, 767, 793, 593) são aproximados e o ano aparece como 2009 em vários trechos.",
+    "Item 0 (aprovação das atas e resoluções 649, 655, 656, circuito deliberativo 227) não foi registrado como item por ser só ciência.",
+    "Relatores dos itens 1, 2, 4 e 6 não identificados; legenda cita «diretor hélio», nome fora da lista. Relator do item 3 inferido como Cesário Cecchi («cezar») e do item 5 como Aurélio Amaral, ambos com confiança media.",
+    "Presença: legenda cita Aurélio e procurador Evandro; demais diretores presentes não identificáveis. Oddone assumido como presidente da sessão (Diretor-Geral na data, mandatos.json), voto de Oddone inferido pela condução e declaração de aprovação, confiança media.",
+    "Votos dos demais diretores («de acordo») não são atribuíveis a nomes individuais na legenda."
+  ]
+}

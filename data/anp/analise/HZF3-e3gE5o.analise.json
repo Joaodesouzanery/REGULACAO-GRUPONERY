@@ -1,0 +1,618 @@
+{
+ "meta": {
+  "video_id": "HZF3-e3gE5o",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de quem só acompanha o relator são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "978",
+  "data": "2019-05-30",
+  "formato": "reunião presencial com diretores remotos",
+  "presidente_da_sessao": "Décio Oddone (Diretor-Geral) - inferido por mandatos.json",
+  "diretores_presentes": [
+   "Décio Oddone",
+   "Aurélio Amaral",
+   "Felipe Kury",
+   "Cesário Cecchi",
+   "Dirceu Amorelli"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão começou atrasada; Cecchi lamentou a falta de presença de diretores e foi sugerido comunicado sobre voto antecipado de ausentes.",
+   "11 itens (8 regulatórios e 3 administrativos), todos aprovados; transmissão interrompida por problema técnico durante o item PA 248/2019."
+  ]
+ },
+ "itens": [
+  {
+   "id": "PA 315/2019",
+   "ts": "0:01:10",
+   "processo": "",
+   "interessado": "Petra Energia Indústria e Comércio Ltda.",
+   "assunto": "Recurso administrativo da Petra Energia contra decisão que não aprovou o pagamento de subvenção econômica à comercialização de óleo diesel (2º período da 3ª fase, 31/08 a 29/09/2018)",
+   "tema": [
+    "subvenção econômica ao diesel",
+    "recurso administrativo",
+    "critério de arredondamento do preço médio"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Não conhecer o recurso: esgotada a esfera administrativa; argumentos já apreciados no pedido de reconsideração; arredondamento simples mantido por isonomia (preço médio R$ 2,2282 acima do preço de comercialização de R$ 2,2281).",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:12:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:12:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:12:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:12:30",
+     "justificativa": "não conhecer o recurso, pois a via administrativa já estava exaurida; manteve o critério de arredondamento simples para isonomia entre beneficiárias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:12:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PA 343/2019",
+   "ts": "0:14:32",
+   "processo": "48600.003883/2000 (número conforme legenda; incerto)",
+   "interessado": "Barra Energia do Brasil; Ignis (Ignora na legenda) Brasil Energia; ExxonMobil Exploração Brasil; Petrogal Brasil",
+   "assunto": "Cessão de participação no contrato de concessão BM-S-8 (2ª rodada): Barra cede 10% (parte para Ignis, 3,5% ExxonMobil, 3% Petrogal)",
+   "tema": [
+    "cessão de contrato de concessão",
+    "exploração e produção",
+    "BM-S-8",
+    "Santos"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovar a cessão; composição final do contrato: operadora 40%, ExxonMobil 40%, Petrogal 20% (conforme a legenda).",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:18:20",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:18:20",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:18:20",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:18:20",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:18:20",
+     "justificativa": "cessionárias qualificadas como operadoras; comitê de avaliação e PFE favoráveis",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "PA 300/2019",
+   "ts": "0:18:45",
+   "processo": "",
+   "interessado": "Petrobras",
+   "assunto": "Pedido da Petrobras de isenção da obrigatoriedade de análises e ensaios em amostras laterais do poço 1-BRSA-1331 (bloco no Recôncavo, 12ª rodada), para cumprimento do programa exploratório mínimo",
+   "tema": [
+    "programa exploratório mínimo",
+    "isenção de obrigação contratual",
+    "Recôncavo",
+    "12ª rodada"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Deferir o pleito: motivação técnica comprovada; amostras seriam totalmente consumidas em outras análises.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:22:00",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:22:00",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:22:00",
+     "justificativa": "parecer técnico da exploração atesta motivação técnica; PFE confirma previsão contratual de revisão",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:22:00",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:22:00",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PA 366/2019",
+   "ts": "0:22:11",
+   "processo": "",
+   "interessado": "Cosan (Cowan na legenda) Petróleo e Gás",
+   "assunto": "Pedido de revisão administrativa da Cosan contra a RD 67/2019, que indeferiu revisão da RD 516/2018 sobre o prazo do 1º período exploratório do bloco da 11ª rodada (bacia do Espírito Santo); empresa pedia contagem de 683 dias em vez de 646",
+   "tema": [
+    "revisão administrativa",
+    "prazo do período exploratório",
+    "11ª rodada",
+    "Espírito Santo"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade (não conhecer o pedido)",
+   "resumo_voto": "Não conhecer o pedido por ausência de fatos novos; um diretor perguntou sobre o impacto da diferença de cerca de 37-46 dias, e foi explicado que a empresa pode pedir prorrogação depois.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:31:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:31:30",
+     "justificativa": "acompanha o relator; registra curiosidade sobre o impacto da diferença de dias (autor do comentário não identificado com segurança na legenda)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:31:30",
+     "justificativa": "não conhecer por ausência de fatos novos, conforme área técnica e PFE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:31:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:31:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PA 382/2019",
+   "ts": "0:31:50",
+   "processo": "",
+   "interessado": "ExxonMobil Exploração Brasil",
+   "assunto": "Plano de exploração do bloco Titã (contrato de partilha, 5ª rodada de partilha), operado pela ExxonMobil",
+   "tema": [
+    "plano de exploração",
+    "contrato de partilha",
+    "5ª rodada de partilha",
+    "pré-sal"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovar o plano: atende exigências contratuais; sem necessidade de análise jurídica por ser matéria técnica.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:33:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:33:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:33:30",
+     "justificativa": "parecer técnico atesta atendimento às exigências contratuais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:33:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:33:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PA 390/2019",
+   "ts": "0:33:49",
+   "processo": "",
+   "interessado": "Leilão de biodiesel (67º)",
+   "assunto": "Preço máximo de referência do 67º leilão de biodiesel (entrega de 1/7 a 31/12/2019 conforme legenda)",
+   "tema": [
+    "biodiesel",
+    "leilão",
+    "preço máximo de referência",
+    "abastecimento"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovar os PMR; preços sobem frente ao leilão anterior, por alta do óleo de soja e do dólar.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:35:50",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:35:50",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:35:50",
+     "justificativa": "necessário para cumprir o cronograma e manter o abastecimento de B100",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:35:50",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:35:50",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PA 877/2018",
+   "ts": "0:36:00",
+   "processo": "48610.001857/... (incerto)",
+   "interessado": "Distribuidora de combustíveis (nome incerto na legenda: «reage logística e distribuição de combustíveis Ltda.»)",
+   "assunto": "Recurso administrativo contra a revogação de autorização para a atividade de distribuição de combustíveis líquidos (requalificação, Resolução ANP 58/2014)",
+   "tema": [
+    "distribuição de combustíveis",
+    "revogação de autorização",
+    "recurso administrativo",
+    "nulidade de intimação"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dar provimento: intimações enviadas ao endereço antigo; nulidade dos atos desde a citação; restabelece a autorização e reabre o processo com nova intimação, conforme parecer da PFE.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:41:50",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:41:50",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "0:41:50",
+     "justificativa": "citação por edital não supre intimação no endereço informado pela empresa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:41:50",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:41:50",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PA 248/2019",
+   "ts": "0:42:40",
+   "processo": "",
+   "interessado": "Petrobras",
+   "assunto": "Revisão de decisão que impôs 10 dias de suspensão à Petrobras por infração (não envio de certificados de qualidade do gás natural, Res. ANP 16/2008, art. 3º da Lei 9.847/99); pedido de reconsideração",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração",
+    "reincidência",
+    "gás natural",
+    "qualidade"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Afastar a pena de suspensão por ausência de segunda reincidência (processos anteriores com ações judiciais sem trânsito em julgado, art. 8º Lei 9.847/99); multa mantida.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:52:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:52:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:52:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:52:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:52:30",
+     "justificativa": "reincidência não configurada; PFE concorda com a área técnica",
+     "confianca": "alta"
+    }
+   ],
+   "observacoes": "Transmissão interrompida por problema técnico (aprox. 0:46:27); o relator recomeçou o relatório."
+  },
+  {
+   "id": "Adm 183/2019",
+   "ts": "0:53:52",
+   "processo": "",
+   "interessado": "Prudente Assistência Odontológica Ltda.",
+   "assunto": "Prorrogação por 12 meses do contrato de assistência odontológica aos servidores da ANP e dependentes (até 31/05/2020 conforme contexto), com reajuste previsto",
+   "tema": [
+    "administrativo",
+    "prorrogação de contrato",
+    "assistência odontológica"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorrogar nas condições atuais; custo é dos servidores; preço da contratada abaixo da média de mercado; PFE atendida.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:56:20",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:56:20",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:56:20",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:56:20",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:56:20",
+     "justificativa": "sem custo para a agência; preço inferior à média pesquisada",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "PA 240/2019",
+   "ts": "0:56:40",
+   "processo": "",
+   "interessado": "SERPRO",
+   "assunto": "Contratação por inexigibilidade do Serpro para acesso às bases da Receita Federal (consulta CPF/CNPJ por web services), 12 meses prorrogáveis, valor estimado ~R$ 176 mil",
+   "tema": [
+    "administrativo",
+    "contratação",
+    "inexigibilidade",
+    "Receita Federal / Serpro"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Autorizar a contratação; serviço essencial, contrato atual atinge limite de 60 meses; PFE aprovou com ressalvas atendidas.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "0:59:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:59:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:59:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "0:59:30",
+     "justificativa": "acompanha o relator (sem comentários); voto aproximado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:59:30",
+     "justificativa": "serviço essencial; atualiza cadastros e economiza mão de obra",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "Adm designação DG substituto",
+   "ts": "0:59:45",
+   "processo": "Portaria (número incerto)",
+   "interessado": "",
+   "assunto": "Designação de Diretor-Geral substituto para o período de 1 a 9 de junho de 2019 (nome incerto na legenda)",
+   "tema": [
+    "administrativo",
+    "designação de diretor-geral substituto",
+    "institucional"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (aparente)",
+   "resumo_voto": "Designação para o período de 1 a 9/6/2019; o substituto não é claro na legenda.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "acompanha o relator",
+     "ts": "1:00:10",
+     "justificativa": "aprovação sem debate; nome do substituto não identificado na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:00:10",
+     "justificativa": "aprovação sem debate; nome do substituto não identificado na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:00:10",
+     "justificativa": "aprovação sem debate; nome do substituto não identificado na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:00:10",
+     "justificativa": "aprovação sem debate; nome do substituto não identificado na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:00:10",
+     "justificativa": "aprovação sem debate; nome do substituto não identificado na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: atribuído a Décio Oddone (Diretor-Geral na data, conforme mandatos.json), confiança media.",
+  "Diretores presentes inferidos: relatores Cecchi, Amorelli e Kury identificados; Oddone e Amaral não falam de forma identificável, presença assumida; pode haver diretor remoto ausente.",
+  "Votos de quem só acompanha o relator têm ts aproximado (fim do relato do item) e confiança media.",
+  "Nomes de empresas, números de processos e valores vêm da legenda automática e podem estar errados (ex.: Cosan como Cowan, Ignis como Ignora).",
+  "Nome do Diretor-Geral substituto de 1 a 9/6/2019 não identificável.",
+  "Pergunta sobre os 683 x 646 dias no PA 366 foi feita por diretor não identificado."
+ ]
+}

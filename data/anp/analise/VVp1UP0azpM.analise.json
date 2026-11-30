@@ -1,0 +1,601 @@
+{
+ "meta": {
+  "video_id": "VVp1UP0azpM",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximado para votos de seguidores",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "988",
+  "data": "2019-08-06",
+  "formato": "presencial/transmitida",
+  "presidente_da_sessao": "Décio Oddone (Diretor-Geral, inferido)",
+  "diretores_presentes": [
+   "Décio Oddone",
+   "Aurélio Amaral",
+   "Felipe Kury",
+   "Cesário Cecchi"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão regulatória e administrativa; sessão reservada seguiu sem transmissão.",
+   "A legenda diz 26 de agosto de 2009, erro; título do vídeo: 6 de agosto de 2019."
+  ]
+ },
+ "itens": [
+  {
+   "id": "ata",
+   "ts": "0:00:29",
+   "processo": "Ata RD 987 e RDs 473-492/RD 472 (circuito deliberativo 273)",
+   "interessado": "ANP",
+   "assunto": "Aprovação da ata da reunião anterior e das resoluções de diretoria",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Décio Oddone",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Houve comentário (diretor não identificado) pedindo corrigir o cronograma de apresentação da SDL sobre leilão de biodiesel e agenda regulatória; ata aprovada sem outros comentários.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "relator, aprova",
+     "ts": null,
+     "justificativa": "",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:01:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:01:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:01:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA-2019-(RD988)-poco-tango",
+   "ts": "0:02:22",
+   "processo": "Plano de Avaliação de Descoberta, poço 1-BRSA-1.175 (Tango?), bloco POT-M-665, contrato BM-POT-17",
+   "interessado": "Petrobras (operadora, 40%), BP Energy do Brasil (40%), Petrogal Brasil",
+   "assunto": "Revisão do PAD: ponto de decisão do poço contingente passa de 14/10/2019 para 14/10/2020 e termo final do PAD para 18/9/2022",
+   "tema": [
+    "exploração e produção",
+    "plano de avaliação de descoberta",
+    "bacia Potiguar",
+    "7ª rodada"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atraso no licenciamento ambiental e na sísmica 3D justificou um ano adicional; área técnica (SEP) e Procuradoria sem óbice.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:08:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:08:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:08:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:03:00",
+     "justificativa": "aprova conforme parecer técnico da SEP, nota técnica SSM e despacho da Procuradoria",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "PA-538/2019",
+   "ts": "0:08:01",
+   "processo": "PA 538/2019",
+   "interessado": "ANP (SIM, SDL, SPC)",
+   "assunto": "Aprovação de cronogramas de estudos para três temas da Resolução CNPE 12/2019: tipo de autorização em portos públicos; acesso de terceiros a terminais aquaviários; acesso de terceiros a dutos e terminais terrestres",
+   "tema": [
+    "regulação normativa",
+    "acesso de terceiros",
+    "portos públicos",
+    "dutos e terminais"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Cronogramas com prazos até 6/2/2020 (terminais aquaviários e autorização em portos públicos) e 21/11/2019 (dutos e terminais terrestres, tratado no Abastece Brasil).",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:13:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:13:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:13:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:09:00",
+     "justificativa": "aprova o cronograma proposto pela área técnica",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "PA-586/2019",
+   "ts": "0:14:47",
+   "processo": "PA 586/2019",
+   "interessado": "ANP (SDL); MME",
+   "assunto": "Fixação do teor de adição de biodiesel ao diesel (11% a partir de 1/9/2019) nos termos da Resolução CNPE 16/2018, e retificação do edital do leilão 04/2019",
+   "tema": [
+    "biodiesel",
+    "mistura obrigatória",
+    "abastecimento",
+    "leilão de biodiesel"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ato vinculado após relatório do MME validando testes do B15 e Resolução ANP 798/2019 (estabilidade oxidativa 12h); publicação de despacho e republicação do edital; leilão adiado para 12/8/2019.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:20:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "0:15:00",
+     "justificativa": "aprovação e publicação de despacho fixando o teor; retificação dos itens 1.1.2 do edital",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:20:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:20:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PA-309/2019",
+   "ts": "0:22:25",
+   "processo": "PA 309/2019",
+   "interessado": "ANP (SGI/TI)",
+   "assunto": "Contratação por pregão de serviços de outsourcing de impressão (franquia mensal de páginas mais excedente), 48 meses",
+   "tema": [
+    "administrativo",
+    "contratação de serviços"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Contrato vigente termina em 14/11/2019; previsão orçamentária e recomendações da Procuradoria atendidas.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:25:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:25:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:25:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:25:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA-559/2019",
+   "ts": "0:25:02",
+   "processo": "PA 559/2019",
+   "interessado": "ANP; professor Ronaldo Gomes Carmona (ESG)",
+   "assunto": "Curso de Geopolítica e Energia (40h) e pagamento de gratificação por encargo de curso (R$ 17.659,98)",
+   "tema": [
+    "administrativo",
+    "capacitação"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Curso previsto no plano anual de capacitação; um dos diretores elogiou a iniciativa (parabéns).",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:27:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:27:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:27:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:27:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA-582/2019",
+   "ts": "0:27:58",
+   "processo": "PA 582/2019",
+   "interessado": "ANP",
+   "assunto": "Reestruturação de cargos comissionados",
+   "tema": [
+    "administrativo",
+    "cargos comissionados"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Alteração na estrutura de cargos comissionados.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:28:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:28:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:28:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:28:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA-569/2019",
+   "ts": "0:29:00",
+   "processo": "PA 569/2019 (número aproximado na legenda)",
+   "interessado": "ANP (Corregedoria)",
+   "assunto": "Nomeações e exonerações de servidores na Corregedoria",
+   "tema": [
+    "administrativo",
+    "nomeações"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Nomeações de Alexandre Vasconcelos Pizzolotto, Felipe de Araújo Lima e Ursula Inácio Barcelos; exoneração de Antonio Fernando Bueno de Camargo.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:31:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:31:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:31:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:31:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA-575/2019",
+   "ts": "0:31:09",
+   "processo": "PA 575/2019",
+   "interessado": "ANP (finanças e orçamento)",
+   "assunto": "Nomeações e exonerações na área de finanças e orçamento",
+   "tema": [
+    "administrativo",
+    "nomeações"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Em razão de aposentadoria; nomeações de Sérgio Teixeira Bondinho e outra servidora (nome incerto).",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:32:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:32:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:32:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:32:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA-581/2019",
+   "ts": "0:32:19",
+   "processo": "PA 581/2019",
+   "interessado": "ANP",
+   "assunto": "Nomeações e exonerações de servidores (assessorias, coordenação de exploração)",
+   "tema": [
+    "administrativo",
+    "nomeações"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Nomeações incluem Gabriel Bastos Pereira, Hugo Oliveira Dias e outros (nomes incertos na legenda).",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:34:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:34:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:34:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:32:25",
+     "justificativa": "nomeações e exonerações conforme decretos da Casa Civil",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "PA-584/2019 (extrapauta)",
+   "ts": "0:34:10",
+   "processo": "PA 584/2019",
+   "interessado": "ANP",
+   "assunto": "Nomeação de Alexandre de Souza Grossi como chefe de gabinete (nomeação de Jefferson Paranhos Santos como superintendente de comunicação)",
+   "tema": [
+    "administrativo",
+    "nomeações"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Exoneração do cargo anterior de chefe de assessoria de inteligência.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:34:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:34:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:34:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:34:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PA-585/2019 (extrapauta)",
+   "ts": "0:34:53",
+   "processo": "PA 585/2019",
+   "interessado": "ANP",
+   "assunto": "Nomeação interina de Carlos Eduardo Lemos Monteiro como chefe da Assessoria de Inteligência",
+   "tema": [
+    "administrativo",
+    "nomeações"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Interino até nomeação de titular.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:35:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:35:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:35:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo (acompanha o relator)",
+     "ts": "0:35:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "EA-47/2019",
+   "ts": "0:35:46",
+   "processo": "exposição de assunto (sem votação)",
+   "interessado": "ANP",
+   "assunto": "Atos administrativos do Núcleo de Fiscalização da Produção (NFP) em maio e junho de 2019 (40 e 29 despachos: sistemas de medição, BSW, etc.)",
+   "tema": [
+    "fiscalização",
+    "medição da produção"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "apresentado (sem deliberação)",
+   "resumo_voto": "Relatou em conjunto as duas exposições; informou envio de servidores para auditoria de medição em FPSO.",
+   "votos": []
+  },
+  {
+   "id": "EA-40/2019",
+   "ts": "0:37:51",
+   "processo": "exposição de assunto (sem votação)",
+   "interessado": "ANP",
+   "assunto": "Relatório de resultados do plano anual de fiscalização de 2018 (SFI/comitê de planejamento integrado)",
+   "tema": [
+    "fiscalização",
+    "plano anual de fiscalização"
+   ],
+   "relator": "não identificado",
+   "resultado": "apresentado (sem deliberação)",
+   "resumo_voto": "Metas atingidas: SBQ 84%, SDL 75%, SIM 100%, SPC 121%; um diretor comentou que a meta de entrega de informações pelas empresas deve ser mais realista.",
+   "votos": []
+  },
+  {
+   "id": "EA-genop",
+   "ts": "0:41:17",
+   "processo": "exposição de assunto (sem votação)",
+   "interessado": "ANP",
+   "assunto": "Atos administrativos de junho de 2019 (SDP/Genop): sumário do DOU e 11 autorizações de estações de compressão de gás natural, comercialização etc.",
+   "tema": [
+    "gás natural",
+    "autorizações"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "apresentado (sem deliberação)",
+   "resumo_voto": "Exposição informativa.",
+   "votos": []
+  },
+  {
+   "id": "EA-SSM",
+   "ts": "0:43:00",
+   "processo": "exposição de assunto (sem votação)",
+   "interessado": "ANP",
+   "assunto": "Atos da Superintendência de Segurança Operacional e Meio Ambiente em junho de 2019: autos de infração, interdições (inclusive P-52, FPSO Cidade de Vitória), R$ 2,79 milhões em multas, 214 incidentes",
+   "tema": [
+    "segurança operacional",
+    "fiscalização e sanções",
+    "meio ambiente"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "apresentado (sem deliberação)",
+   "resumo_voto": "Debate sobre desinvestimentos e descomissionamento: resolução em elaboração com consulta pública no 2º semestre; pedido de cuidado nas autorizações de funcionamento de ativos e de agilizar análises.",
+   "votos": []
+  },
+  {
+   "id": "EA-SDT",
+   "ts": "0:48:50",
+   "processo": "exposição de assunto (sem votação)",
+   "interessado": "ANP",
+   "assunto": "Atos da Superintendência de Pesquisa e Desenvolvimento Tecnológico (junho e 1ª quinzena de julho de 2019): R$ 39,78 milhões e R$ 1,99 milhão; projeto de revitalização da litoteca/CPRM-SGB",
+   "tema": [
+    "pesquisa e desenvolvimento",
+    "P&D",
+    "CPRM"
+   ],
+   "relator": "não identificado",
+   "resultado": "apresentado (sem deliberação)",
+   "resumo_voto": "Destaque para transferência de cerca de 700 mil amostras de rochas e fluidos ao Serviço Geológico do Brasil.",
+   "votos": []
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de PA e valores podem estar errados (anos aparecem como 2009 no lugar de 2019).",
+  "Presidente não nomeado na legenda: voto final atribuído a Décio Oddone (Diretor-Geral em agosto/2019) com confiança media; presença deduzida da abertura (Aurélio, Felipe, Cesário e Décio).",
+  "Nos itens administrativos o relator não está claro e os votos de 'de acordo' são atribuídos aos quatro presentes com confiança baixa; ts aproximados.",
+  "Item do poço: nome do poço incerto; PA 569 e 575 com numeração incerta.",
+  "Sessão reservada não transmitida."
+ ]
+}

@@ -1,0 +1,1532 @@
+{
+ "meta": {
+  "video_id": "GFroxcTN6yo",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1006",
+  "data": "2019-12-19",
+  "formato": "presencial/videoconferência (São Paulo, Brasília e Rio de Janeiro)",
+  "presidente_da_sessao": "Cesário Cecchi (Diretor-Geral substituto)",
+  "diretores_presentes": [
+   "Cesário Cecchi",
+   "Felipe Kury",
+   "Aurélio Amaral",
+   "Dirceu Amorelli"
+  ],
+  "ausentes": [
+   "Décio Oddone"
+  ],
+  "observacoes": [
+   "Última reunião do ano; pausa de 10 minutos por volta de 2:16:51; itens extrapauta a partir de 2:35:44.",
+   "Legenda muito ruidosa: números de PAs, nomes de empresas e valores podem estar errados."
+  ]
+ },
+ "itens": [
+  {
+   "id": "0",
+   "ts": "0:00:49",
+   "processo": "Aprovação da ata e resoluções da RD anterior; correção da agenda regulatória (PA 938/2019)",
+   "interessado": "Diretoria Colegiada / Superintendência de Distribuição e Logística (SDL)",
+   "assunto": "Aprovação parcial da ata da reunião anterior, com discussão de correções na agenda regulatória 2020-2021 aprovada em 12/12/2019 sem a presença do diretor da área de distribuição",
+   "tema": [
+    "institucional",
+    "regulação normativa (agenda regulatória)",
+    "distribuição de combustíveis",
+    "combustível de aviação (QAV)",
+    "GLP"
+   ],
+   "relator": "não identificado",
+   "resultado": "ata aprovada parcialmente; trechos contestados da agenda regulatória suspensos até nova proposta de ação",
+   "resumo_voto": "Felipe Kury critica as alterações de última hora feitas pela diretoria-geral na agenda regulatória (cronogramas, modelo de operador logístico para QAV, entrega de combustível por aplicativo, GLP) sem consulta à área técnica da sua diretoria e pede o retorno à versão original; Cecchi (diretor-geral substituto) sugere que a correção venha por nova proposta de ação; fica decidido suspender os pontos questionados até apreciação por proposta de ação elaborada pela diretoria de Kury.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "diverge (da ata/agenda alterada); propõe voltar à versão original",
+     "ts": "0:02:04",
+     "justificativa": "Alterações feitas na reunião anterior, sem a presença do diretor da área e sem manifestação da área técnica, trouxeram inconsistências e opções regulatórias não amparadas em estudos; pede a correção para a versão original da agenda.",
+     "tom": "firme",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "ata aprovada parcialmente; sugere correção por nova proposta de ação",
+     "ts": "0:19:27",
+     "justificativa": "Concorda com a preocupação de mérito e de procedimento, mas entende que a forma adequada é uma proposta de ação; o ponto contestado fica suspenso da agenda.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "não identificado (sem manifestação clara)",
+     "ts": "0:19:27",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "não identificado (sem manifestação clara)",
+     "ts": "0:19:27",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "0:26:22",
+   "processo": "PA 824/2019 (NT 05/2019 SDL e 157/2019 SDR)",
+   "interessado": "Vário Energia Comércio, Importação e Exportação Ltda.",
+   "assunto": "Revisão do valor da subvenção ao diesel, 3º período da 3ª fase (30/09 a 29/10/2018), com restituição de montante pago a maior (programa de subvenção econômica à comercialização de óleo diesel, MP 838/2018)",
+   "tema": [
+    "subvenção econômica ao diesel",
+    "restituição/cobrança",
+    "recursos de subvenção"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar a revisão do valor e exigir da beneficiária a restituição do valor pago a maior, acrescido de SELIC.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:26:22",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:26:22",
+     "confianca": "baixa",
+     "justificativa": "Acompanha a recomendação da área técnica (SDL/SDR); correção de volumes e restituição do pagamento a maior com SELIC."
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:26:22",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:26:22",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:28:48",
+   "processo": "PA 825/2019 (NT 09/2019 SDR e 142/2019 SDL)",
+   "interessado": "Vário Energia Comércio, Importação e Exportação Ltda.",
+   "assunto": "Revisão da subvenção ao diesel, 2º período da 2ª fase (08 a 31/07/2018); restituição de valor pago a maior (R$ 3.822 mais R$ 27,38 de SELIC, conforme a legenda) (programa de subvenção econômica à comercialização de óleo diesel, MP 838/2018)",
+   "tema": [
+    "subvenção econômica ao diesel",
+    "restituição/cobrança"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar a revisão e exigir a restituição do pagamento a maior com SELIC.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:28:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:28:48",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:28:48",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:28:48",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:31:14",
+   "processo": "PA 919/2019",
+   "interessado": "Vário Energia Comércio, Importação e Exportação Ltda.",
+   "assunto": "Revisão da subvenção ao diesel, 1º período da 3ª fase (01 a 30/08/2018); restituição de valor pago a maior (cerca de R$ 2.399,70, conforme a legenda) (programa de subvenção econômica à comercialização de óleo diesel, MP 838/2018)",
+   "tema": [
+    "subvenção econômica ao diesel",
+    "restituição/cobrança"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar a revisão e exigir a restituição do pagamento a maior com SELIC.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:31:14",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:31:14",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:31:14",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:31:14",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:32:13",
+   "processo": "PA 925/2019 (NT 03/2019 SDR e 162/2019 SDL)",
+   "interessado": "Fama Óleo e Derivados Ltda.",
+   "assunto": "Revisão da subvenção ao diesel, 2º período da 2ª fase (08 a 31/07/2018); restituição de R$ 13.693,80 mais R$ 64,20 de SELIC (valores pela legenda) (programa de subvenção econômica à comercialização de óleo diesel, MP 838/2018)",
+   "tema": [
+    "subvenção econômica ao diesel",
+    "restituição/cobrança"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar a revisão e exigir a restituição do pagamento a maior com SELIC.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:32:13",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:32:13",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:32:13",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:32:13",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:35:26",
+   "processo": "PA 236/2019 (SEP)",
+   "interessado": "Superintendência de Exploração (SEP)",
+   "assunto": "Minuta de revisão da Resolução ANP 30/2014 (Plano de Avaliação de Descoberta e Relatório Final de Avaliação de Descoberta) para consulta e audiência públicas",
+   "tema": [
+    "regulação normativa (resolução, consulta e audiência pública)",
+    "exploração e produção",
+    "plano de avaliação de descoberta (PAD)",
+    "TCU (Acórdão 1050/2017)"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Submeter a minuta a consulta e audiência públicas; simplifica procedimentos, admite avaliação além de poço, retira descobertas na fase de produção. Amorelli pergunta sobre a revisão geral de atos normativos exigida pelo novo decreto.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:35:26",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:35:26",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:35:26",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:35:26",
+     "confianca": "baixa",
+     "justificativa": "Pergunta como a revisão se concilia com o novo decreto que exige revisão de toda a normativa; elogia a simplificação e parabeniza a equipe."
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:42:32",
+   "processo": "PA 723/2019 (SIM)",
+   "interessado": "Superintendência de Infraestrutura e Movimentação (SIM)",
+   "assunto": "Minuta de revisão da Portaria ANP 251/2000 (acesso de terceiros a terminais aquaviários) para consulta e audiência públicas",
+   "tema": [
+    "regulação normativa (resolução, consulta e audiência pública)",
+    "acesso de terceiros a terminais aquaviários",
+    "terminais / dutos",
+    "livre acesso",
+    "lei dos portos"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (4 votos); consulta ampliada de 45 para 60 dias",
+   "resumo_voto": "Submeter a minuta a consulta (ampliada para 60 dias por causa do recesso) e audiência públicas.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:42:32",
+     "confianca": "media",
+     "justificativa": "Relata a minuta e acolhe a sugestão de ampliar o prazo da consulta de 45 para 60 dias."
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:42:32",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:42:32",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:42:32",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:46:48",
+   "processo": "PA 907/2019 (SEC)",
+   "interessado": "Secretaria Executiva (SEC); GT1",
+   "assunto": "Resolução sobre processos administrativos sancionadores da ANP, após consulta pública (224 contribuições) e audiência de 08/10/2019",
+   "tema": [
+    "fiscalização e sanções (processo sancionador)",
+    "regulação normativa (resolução)",
+    "segurança jurídica",
+    "transparência"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar a resolução: prazos em dias corridos (acolhendo parecer da Procuradoria), orientações de julgamento só vinculam a unidade, recursos não passam mais pela Procuradoria, transparência e súmulas.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:46:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "0:46:48",
+     "confianca": "baixa",
+     "justificativa": "Parabeniza a equipe; avanço em transparência e qualidade administrativa."
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "0:46:48",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:46:48",
+     "confianca": "baixa",
+     "justificativa": "Parabeniza o GT e a coordenadora; a resolução é moderna e aumenta transparência e segurança jurídica."
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:02:10",
+   "processo": "PA 555/2019 (SBQ)",
+   "interessado": "Superintendência de Biocombustíveis e Qualidade de Produtos",
+   "assunto": "Resultado de consulta/audiência e nova resolução de registro de graxas e óleos lubrificantes (revoga Res. 22/2014), com simplificação e dispensa de registro de óleos industriais e aditivos",
+   "tema": [
+    "lubrificantes",
+    "registro de produtos",
+    "simplificação administrativa",
+    "regulação normativa (resolução)"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar a resolução simplificada, mantendo regulação mais dura para lubrificantes veiculares (assimetria de informação).",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:02:10",
+     "confianca": "baixa",
+     "justificativa": "Parabeniza a equipe; consolidação e simplificação normativa."
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:02:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "1:02:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:02:10",
+     "confianca": "baixa",
+     "justificativa": "Parabeniza o diretor e a equipe pela simplificação das duas resoluções numa só."
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:11:50",
+   "processo": "PA 360/2019 (SDP)",
+   "interessado": "Vipetro Petróleo S.A. (operadora)",
+   "assunto": "Anexação das áreas de desenvolvimento dos campos de Gaivota e Tucano (Bacia do Espírito Santo, contrato 48610.000202/2005, Rodada 0/1)",
+   "tema": [
+    "exploração e produção",
+    "anexação de áreas de desenvolvimento",
+    "contrato de concessão",
+    "Bacia do Espírito Santo"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar a anexação (Res. ANP 38/2016), em linha com o entendimento atual de campo único para o mesmo reservatório; pareceres técnicos e da Procuradoria favoráveis.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:11:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:11:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "1:11:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:11:50",
+     "confianca": "baixa",
+     "justificativa": "Destaca que a decisão está em linha com o entendimento atual da agência sobre unificação de campos e preserva a coerência regulatória."
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:23:20",
+   "processo": "PA 859/2019 (SDP)",
+   "interessado": "Petróleo Brasileiro S.A. (Petrobras)",
+   "assunto": "Plano de desenvolvimento e prorrogação da fase de produção do campo de Barracuda (Bacia de Campos, contrato de concessão da Rodada Zero) por 27 anos",
+   "tema": [
+    "exploração e produção",
+    "prorrogação contratual",
+    "plano de desenvolvimento",
+    "Bacia de Campos",
+    "fator de recuperação"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar a revisão do plano de desenvolvimento e a prorrogação por 27 anos da fase de produção; 14 poços, investimento de cerca de US$ 4,9 bilhões e aumento do fator de recuperação.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:23:20",
+     "confianca": "baixa",
+     "justificativa": "Concorda com a aprovação."
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:23:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "1:23:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:23:20",
+     "confianca": "baixa",
+     "justificativa": "Destaca investimento de 4,9 bilhões e o aumento do fator de recuperação como objetivo das diretrizes da agência."
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:25:36",
+   "processo": "PA 860/2019 (SDP; número pela legenda incerto)",
+   "interessado": "Petróleo Brasileiro S.A. (Petrobras)",
+   "assunto": "Plano de desenvolvimento e prorrogação da fase de produção do campo de Caratinga (Bacia de Campos)",
+   "tema": [
+    "exploração e produção",
+    "prorrogação contratual",
+    "plano de desenvolvimento",
+    "Bacia de Campos",
+    "fator de recuperação"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar o plano e a prorrogação por 27 anos da fase de produção, com cumprimento das exigências do parecer técnico; 12 poços, cerca de US$ 3,1 bilhões.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:25:36",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:25:36",
+     "confianca": "baixa",
+     "justificativa": "Destaca o investimento de cerca de 24 bilhões nos dois planos e a melhoria do fator de recuperação."
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "1:25:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:25:36",
+     "confianca": "baixa",
+     "justificativa": "Destaca o investimento e o ganho de recuperação (cerca de 5,4 pontos percentuais); a Petrobras cumpre seu papel na recuperação de campos."
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:39:36",
+   "processo": "PA 643/2019 (SDP; número pela legenda incerto)",
+   "interessado": "Operadora do campo de Mandacaru (Bacia do Recôncavo; nome não claro na legenda)",
+   "assunto": "Plano de desenvolvimento do campo de Mandacaru; pedido de prorrogação da fase de produção não provido (retorno do processo após deliberação da RD 1001)",
+   "tema": [
+    "exploração e produção",
+    "prorrogação contratual (indeferida)",
+    "plano de desenvolvimento",
+    "Bacia do Recôncavo"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Não prover a prorrogação contratual por falta de compromissos de investimento; aprovar o plano apenas para manter a produção até o fim do prazo contratual (2025), com delegação à SDP.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:39:36",
+     "confianca": "baixa",
+     "justificativa": "Sem investimento não há prorrogação; a instrução processual atende à deliberação anterior."
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:39:36",
+     "confianca": "baixa",
+     "justificativa": "Concorda: se não há investimento, não há como ver benefício para a prorrogação."
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "1:39:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:39:36",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "1:44:30",
+   "processo": "PA 760/2019 (SDP; número pela legenda incerto)",
+   "interessado": "Operadora do campo de «Leodoro» (grafia incerta; Bacia do Recôncavo)",
+   "assunto": "Plano de desenvolvimento do campo; pedido de prorrogação da fase de produção não provido",
+   "tema": [
+    "exploração e produção",
+    "prorrogação contratual (indeferida)",
+    "plano de desenvolvimento",
+    "Bacia do Recôncavo"
+   ],
+   "relator": "Aurélio Amaral",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Mesmo encaminhamento do item anterior: sem investimento relevante, sem prorrogação; plano aprovado só para manutenção da produção.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "1:44:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:44:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "relator, aprova",
+     "ts": "1:44:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:44:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "1:51:52",
+   "processo": "PA 870/2019 (SEP)",
+   "interessado": "Rosneft Brasil E&P Ltda.",
+   "assunto": "Pedido de reconsideração contra a RD 524/2019 que manteve multa de R$ 420 mil por não entrega do plano de devolução dos blocos (Res. ANP 25/2014)",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "recursos administrativos",
+    "devolução de blocos exploratórios"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (4 votos): reconsideração conhecida e indeferida",
+   "resumo_voto": "Negar provimento ao pedido de reconsideração: ausência de fato novo.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "1:51:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:51:52",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:51:52",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:51:52",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "1:54:23",
+   "processo": "PA 15/2019 (SEP; número não identificado)",
+   "interessado": "Petra Energia S.A.",
+   "assunto": "Recurso administrativo contra multa por não entrega do plano de devolução do bloco SF-T-92 (Bacia do São Francisco)",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "recursos administrativos",
+    "devolução de blocos exploratórios"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (4 votos): recurso conhecido e não provido",
+   "resumo_voto": "Conhecer e negar provimento ao recurso; a agência apenas exerce sua competência de fiscalização, conforme parecer da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "1:54:23",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:54:23",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:54:23",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:54:23",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "1:57:15",
+   "processo": "PA 935/2019 (SEP)",
+   "interessado": "Mercúrio/«Metade» Energia Ltda. (grafia incerta na legenda)",
+   "assunto": "Revisão do Plano de Avaliação de Descoberta do poço 1-MAT-26-BA (bloco REC-T-212, 13ª rodada, Bacia do Recôncavo): prazo de 13/12/2019 para 31/03/2022",
+   "tema": [
+    "exploração e produção",
+    "plano de avaliação de descoberta (PAD)",
+    "prorrogação de prazo",
+    "Bacia do Recôncavo"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar a revisão do PAD, postergando o prazo e a fase de exploração; atraso na emissão de registro de produtos controlados.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "1:57:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "1:57:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "1:57:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:57:15",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "ts": "2:00:56",
+   "processo": "PA 991/2019 (SIM)",
+   "interessado": "Petrobras (oleoduto Bonsucesso-Atalaia-Oba, campo de Carmópolis, Sergipe)",
+   "assunto": "Desvinculação do oleoduto da área sob contrato de concessão do campo de Carmópolis, reversão à União e compartilhamento; transição de um ano",
+   "tema": [
+    "dutos / transporte",
+    "livre acesso de terceiros",
+    "reversão de bens",
+    "Sergipe (Projeto Topázio)"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar a desvinculação do oleoduto com reversão à União e período de transição de um ano para a Petrobras seguir operando.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "2:00:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:00:56",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:00:56",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:00:56",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "ts": "2:03:51",
+   "processo": "PA 799/2019 (SPL)",
+   "interessado": "Petróleo e Gás Ltda. (cedente; nome incerto), com cessionários Grupo E&P S.A. e Tecnobras Empreendimentos e Participações Ltda.",
+   "assunto": "Cessão de 60% das participações (40% e 20%) nos contratos REC-T-109, REC-T-119 e REC-T-120 (14ª rodada)",
+   "tema": [
+    "cessão de contrato de concessão",
+    "exploração e produção",
+    "Bacia do Recôncavo"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar a cessão, condicionada à substituição de garantia financeira do programa exploratório mínimo antes da assinatura do aditivo.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:03:51",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:03:51",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:03:51",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "2:03:51",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "ts": "2:09:00",
+   "processo": "PA 912/2019 (SPG)",
+   "interessado": "Petra Energia S.A.",
+   "assunto": "Recurso contra multa de R$ 2.440.626,09 por não pagamento integral da ocupação e retenção de área (blocos São Francisco, Paraná e Amazonas T-83, exercício 2015)",
+   "tema": [
+    "participações governamentais",
+    "fiscalização e sanções (multa)",
+    "recursos administrativos",
+    "ocupação e retenção de área"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (4 votos): recurso conhecido e não provido",
+   "resumo_voto": "Conhecer e negar provimento ao recurso conforme SPG e parecer da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:09:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:09:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:09:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "2:09:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "ts": "2:11:30",
+   "processo": "PA 916/2019 (SPG)",
+   "interessado": "Petra Energia S.A.",
+   "assunto": "Recurso contra multa de R$ 2.696.905,53 por não pagamento da ocupação e retenção de área (exercício 2016)",
+   "tema": [
+    "participações governamentais",
+    "fiscalização e sanções (multa)",
+    "recursos administrativos",
+    "ocupação e retenção de área"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (4 votos): recurso conhecido e não provido",
+   "resumo_voto": "Mesmo encaminhamento do item 19, relatado em conjunto.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:11:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:11:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:11:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "2:11:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "ts": "2:13:28",
+   "processo": "PA 925/2019 (SPG; número pela legenda incerto)",
+   "interessado": "Leilão público 70 de biodiesel (Petrobras e outros ofertantes; 41 produtores)",
+   "assunto": "Homologação do resultado do 70º Leilão de biodiesel (L70): 1,17 bilhão de litros, valor de cerca de R$ 6,13 bilhões, deságio médio de 17,23%; período de 01/01 a 29/02/2020",
+   "tema": [
+    "biodiesel",
+    "leilão",
+    "abastecimento",
+    "mistura obrigatória"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Homologar o resultado do leilão; garante o abastecimento de diesel com a mistura obrigatória.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:13:28",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "2:13:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:13:28",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:13:28",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "ts": "2:35:44",
+   "processo": "PA 956/2019 (SEP; extrapauta)",
+   "interessado": "Alvo Petro (blocos REC-T-183, 9ª rodada, Bacia do Recôncavo)",
+   "assunto": "Revisão do PAD do poço 1-ALV-6D-BA: prazo final de 31/12/2019 para 14/02/2020, com mais 60 dias para o relatório final",
+   "tema": [
+    "exploração e produção",
+    "plano de avaliação de descoberta (PAD)",
+    "prorrogação de prazo",
+    "Bacia do Recôncavo"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (4 votos); incluído extrapauta",
+   "resumo_voto": "Aprovar o novo prazo; atraso por licenças ambiental e do Exército (explosivos) e disponibilidade da contratada.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "2:35:44",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:35:44",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:35:44",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:35:44",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "ts": "2:40:30",
+   "processo": "PA 998/2019 (SIM; número incerto; extrapauta)",
+   "interessado": "Transportadora de Gás do Brasil Central S.A. (TGBC)",
+   "assunto": "Novo ato de declaração de utilidade pública de faixas de terra (cerca de 18,24 milhões m2, SP, MG, GO e DF) para o Gasoduto Brasil Central; revoga a Res. ANP 18/2013",
+   "tema": [
+    "gás natural / gasodutos",
+    "declaração de utilidade pública",
+    "transporte de gás",
+    "Gasoduto Brasil Central"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (4 votos); extrapauta",
+   "resumo_voto": "Aprovar a nova declaração de utilidade pública, exigida pelo Ibama para a licença de instalação, revogando a anterior.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "2:40:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:40:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:40:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:40:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "ts": "2:45:49",
+   "processo": "PA 968/2019 (SPL; extrapauta)",
+   "interessado": "Brasil Refinarias Ltda. e Guindaste Brasil Locação de Equipamentos Ltda. (consórcio)",
+   "assunto": "Adjudicação e homologação do 1º Ciclo da Oferta Permanente de áreas com acumulações marginais (áreas Fazenda Sopipo/Pojuca Norte) e convocação para assinatura dos contratos",
+   "tema": [
+    "licitações / oferta permanente",
+    "acumulações marginais",
+    "contrato de concessão",
+    "exploração e produção"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade (4 votos); extrapauta",
+   "resumo_voto": "Adjudicar as duas últimas áreas, homologar o resultado e convocar as vencedoras para assinar os contratos até fevereiro de 2020.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:45:49",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "2:45:49",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:45:49",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "2:45:49",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "ts": "2:51:04",
+   "processo": "PA 950/2019 (extrapauta)",
+   "interessado": "Petróleo Brasileiro S.A. (Petrobras)",
+   "assunto": "Minuta de contrato de penhor de petróleo e gás natural como garantia financeira do programa exploratório mínimo (BM-477, 16ª rodada, e Aram, 6ª rodada de partilha; cerca de R$ 391,3 milhões)",
+   "tema": [
+    "garantias financeiras",
+    "programa exploratório mínimo",
+    "contrato de penhor de petróleo",
+    "licitações de blocos exploratórios"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (4 votos); extrapauta",
+   "resumo_voto": "Aprovar a minuta e autorizar a celebração do contrato de penhor com a Petrobras nos termos dos editais.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:51:04",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:51:04",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:51:04",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "2:51:04",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "26",
+   "ts": "2:56:40",
+   "processo": "PA 984/2019 (extrapauta; número incerto)",
+   "interessado": "Petrobras (cedente) e Cowan Petróleo e Gás S.A. (cessionária)",
+   "assunto": "Cessão da totalidade da participação da Petrobras no contrato 48610.005457/2013 (bloco da 11ª rodada) para a Cowan, condicionada à apresentação de garantia financeira do PEM",
+   "tema": [
+    "cessão de contrato de concessão",
+    "exploração e produção",
+    "garantias financeiras"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (4 votos); extrapauta",
+   "resumo_voto": "Aprovar a cessão condicionada à garantia financeira do programa exploratório mínimo.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "2:56:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "2:56:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "2:56:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "2:56:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "27",
+   "ts": "3:00:59",
+   "processo": "PA 984/2019 (SPL; extrapauta; número incerto)",
+   "interessado": "Petrobras e Petronas Petróleo Brasil Ltda. (BM-C-36 e campo de Espadarte)",
+   "assunto": "Cessão de 50% das participações da Petrobras nos contratos BM-C-36 (7ª rodada) e Espadarte (Rodada Zero) para a Petronas",
+   "tema": [
+    "cessão de contrato de concessão",
+    "exploração e produção",
+    "garantias de desativação e abandono",
+    "Bacia de Campos"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (4 votos); extrapauta",
+   "resumo_voto": "Aprovar a cessão condicionada à aprovação das garantias financeiras de desativação e abandono antes dos aditivos. Discussão sobre tratamento isonômico entre cedente e cessionária.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "3:00:59",
+     "confianca": "baixa",
+     "justificativa": "Ressalta o tratamento isonômico: garantias também devem ser exigidas da Petrobras (cedente), sem ser condicionante da cessão."
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "3:00:59",
+     "confianca": "baixa",
+     "justificativa": "Parabeniza a Procuradoria e a área pela rapidez; recursos externos entrando no Brasil fortalecem as reservas."
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "3:00:59",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "3:00:59",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "28",
+   "ts": "3:11:43",
+   "processo": "PA 11/2019 (SIM; número incerto)",
+   "interessado": "Empresa de comércio de combustíveis (nome incerto na legenda; «Fornos Comércio de Combustível Ltda.»)",
+   "assunto": "Recurso contra multa de R$ 5 mil por operar instalações em desacordo com a legislação (compressão/transporte de gás natural)",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "recursos administrativos",
+    "gás natural comprimido"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (4 votos): recurso conhecido e não provido",
+   "resumo_voto": "Negar provimento: mesmas alegações da primeira instância; multa no valor mínimo legal.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "3:11:43",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "3:11:43",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "3:11:43",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "3:11:43",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "29",
+   "ts": "3:15:47",
+   "processo": "PA 992/2019 (SEC; sessão administrativa)",
+   "interessado": "Secretaria Executiva (SEC)",
+   "assunto": "Portaria com prazos para elaboração do Relatório de Gestão 2019 da ANP (prestação de contas ao TCU; limite 31/03/2020)",
+   "tema": [
+    "institucional/TCU",
+    "relatório de gestão",
+    "governança"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar a portaria com prazos intermediários para a produção do relatório.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "3:15:47",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "3:15:47",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "3:15:47",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "3:15:47",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "30",
+   "ts": "3:19:40",
+   "processo": "PA 1011/2019 (STI; número incerto)",
+   "interessado": "CTS Tecnologia S.A.",
+   "assunto": "Convalidação de prorrogação por até 12 meses do contrato de sustentação de sistemas com redução de 80,6% de horas (valor estimado cerca de R$ 1,55 milhão)",
+   "tema": [
+    "contratação / administrativo",
+    "tecnologia da informação"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade (4 votos); convalidação",
+   "resumo_voto": "Convalidar a prorrogação já aprovada em referendo, com supressão quantitativa.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "3:19:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "3:19:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "3:19:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "3:19:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "31",
+   "ts": "3:22:56",
+   "processo": "PA 529/2019 (STI; número incerto)",
+   "interessado": "Empresa de licenças de software (nome incerto na legenda)",
+   "assunto": "Segundo aditivo de subscrição de licenças com redução de 13,85% do valor unitário e acréscimo quantitativo de 25% (cerca de R$ 117,5 mil)",
+   "tema": [
+    "contratação / administrativo",
+    "tecnologia da informação"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade (4 votos); convalidação",
+   "resumo_voto": "Convalidar a prorrogação por mais dois meses, já aprovada em referendo.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "3:22:56",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "3:22:56",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "3:22:56",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "3:22:56",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "32",
+   "ts": "3:25:06",
+   "processo": "PA 658/2019 (STI)",
+   "interessado": "Empresa fornecedora de software de banco de dados de exploração e produção (nome incerto)",
+   "assunto": "Contratação de suporte e manutenção on site de software do banco de dados de exploração do pré-sal por 12 meses (cerca de R$ 643,8 mil), por inexigibilidade",
+   "tema": [
+    "contratação / administrativo",
+    "banco de dados de exploração e produção (BDEP)"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar a contratação por inexigibilidade para manter a operação do banco de dados técnico.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "3:25:06",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, aprova",
+     "ts": "3:25:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "3:25:06",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "3:25:06",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "33",
+   "ts": "3:29:03",
+   "processo": "PA da SGP (número não identificado)",
+   "interessado": "Superintendência de Gestão de Pessoas (SGP)",
+   "assunto": "Nomeação interina da servidora Gisele para a Superintendência de Tecnologia da Informação (23/12 a 05/01/2020), em razão de férias da titular adjunta",
+   "tema": [
+    "institucional / gestão de pessoas",
+    "nomeação de cargo comissionado"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade (4 votos); diretoria registra preocupação com a interinidade prolongada na área",
+   "resumo_voto": "Aprovar a nomeação interina; a diretoria manifesta preocupação com a permanência duradoura da interinidade.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "3:29:03",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "3:29:03",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "3:29:03",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "3:29:03",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "34",
+   "ts": "3:33:03",
+   "processo": "PA 987 e 989/2019 (diretoria de Amorelli)",
+   "interessado": "Diretoria de Amorelli (assessoria)",
+   "assunto": "Nomeação de assessores de diretoria (Rubens Cerqueira Freitas e Thiago Neves de Campo) e exoneração de Rafael Bastos, que assume a Secretaria de Petróleo e Gás do MME",
+   "tema": [
+    "institucional / gestão de pessoas",
+    "nomeação de cargo comissionado"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Aprovar as nomeações e exonerações; elogios ao trabalho de Rafael Bastos.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "acompanha o relator",
+     "ts": "3:33:03",
+     "confianca": "baixa",
+     "justificativa": "Associa-se aos elogios ao trabalho de Rafael Bastos."
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "acompanha o relator",
+     "ts": "3:33:03",
+     "confianca": "baixa",
+     "justificativa": "Associa-se aos elogios."
+    },
+    {
+     "diretor": "Aurélio Amaral",
+     "voto": "acompanha o relator",
+     "ts": "3:33:03",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "3:33:03",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "35",
+   "ts": "3:38:30",
+   "processo": "Exposição de assunto 099/2019 (SPG)",
+   "interessado": "Superintendência de Participações Governamentais (SPG)",
+   "assunto": "Publicação dos preços de referência de petróleo e gás natural de outubro/2019 e informe de projetos de P&D autorizados (Petrobras, Shell) e do museu de ciências da Terra (CPRM)",
+   "tema": [
+    "participações governamentais",
+    "preços de referência",
+    "P&D (cláusula de investimento)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "exposição de assunto (sem deliberação)",
+   "resumo_voto": "Informe sem votação.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator (exposição de assunto, sem votação)",
+     "ts": "3:38:30",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão: a própria fala identifica o Diretor-Geral substituto como José Cesário Cecchi; Décio Oddone (Diretor-Geral titular até 17/03/2020 pelo mandatos.json) não aparece, ausência inferida.",
+  "Os rótulos de falantes da legenda (Artur Neto, Cláudio Jorge etc.) são espúrios e foram ignorados; presentes inferidos pela abertura (Felipe Kury em SP, Aurélio Amaral em Brasília, Amorelli no Rio, Cecchi).",
+  "Votos de quem apenas acompanha o relator têm ts aproximado (início do item) e confiança baixa; o 'acordo' de Cecchi vem em geral por último e a legenda grafa o nome de modo variável (jacó, jacob).",
+  "Relator não confirmado nos itens 5, 16, 17, 23, 28, 30 a 33; vários números de PA, nomes de empresas e valores estão incertos (marcados nos itens).",
+  "Item 0: manifestações de Amaral e Amorelli sobre a agenda regulatória não ficaram claras na legenda.",
+  "Sessão reservada anterior não transcrita."
+ ]
+}
