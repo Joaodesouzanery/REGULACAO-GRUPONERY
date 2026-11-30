@@ -18,7 +18,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2022 | workshop | 2 | 0 | 0 |
 | 2022 | diretoria | 36 | 36 | 0 |
 | 2022 | audiencia | 9 | 0 | 0 |
-| 2021 | diretoria | 29 | 1 | 0 |
+| 2021 | diretoria | 29 | 13 | 0 |
 | 2021 | audiencia | 3 | 0 | 0 |
 | 2020 | diretoria | 33 | 0 | 0 |
 | 2020 | audiencia | 2 | 0 | 0 |
@@ -166,5 +166,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2022-01-19 · 1ª Reunião Extraordinária da Diretoria Colegiada · `blqSY4GG1PY`
 - 2022-01-12 · 565ª Reunião da Diretoria Colegiada · `CUWzUezcGQs`
 - 2021-12-27 · 10ª Reunião Extraordinária da Diretoria Colegiada · `V_3LcFJ7tkA`
+- 2021-12-22 · Resumo da 564ª Reunião da Diretoria Colegiada · `LAVorFc64AQ`
+- 2021-12-14 · Resumo da 563ª Reunião da Diretoria Colegiada · `hqyFIZZyb5I`
+- 2021-11-30 · Resumo da 562ª Reunião da Diretoria Colegiada · `7yaAIq4TUjU`
+- 2021-11-22 · Resumo da 561ª Reunião da Diretoria Colegiada · `iHavaBE3RsE`
+- 2021-11-05 · 8ª Reunião Extraordinária de Diretoria Colegiada 20211105 140131 Grava · `RmATeZgZz4s`
+- 2021-11-05 · 08ª Reunião Extraordinária da Diretoria Colegiada · `req6XLSvAc8`
+- 2021-11-03 · Resumo da 560ª Reunião da Diretoria Colegiada · `0xzuhDyW2M8`
+- 2021-10-13 · 559ª Reunião da Diretoria Colegiada da ANS · `938dYYAD08A`
+- 2021-09-14 · Resumo da 557ª Reunião da Diretoria Colegiada da ANS · `Foahr5acY9M`
+- 2021-08-30 · Resumo da 556ª Reunião da Diretoria Colegiada · `ZeBSAwz-9-0`
+- 2021-08-11 · 555ª Reunião da Diretoria Colegiada · `wHuCNgKyjlQ`
+- 2021-07-29 · Resumo da 554ª Reunião da Diretoria Colegiada · `HGThkElRwUQ`
 
 Vídeos sem legenda registrados: 1 (ver `data/sem_legenda.jsonl`).

@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **212** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/audiencia: 9; 2025/audiencia: 13; 2024/audiencia: 9; 2023/audiencia: 14; 2022/workshop: 2; 2022/audiencia: 9; 2021/diretoria: 28; 2021/audiencia: 3; 2020/diretoria: 33; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 19; 2019/audiencia: 2; 2018/diretoria: 19; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
+Total: **200** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/audiencia: 9; 2025/audiencia: 13; 2024/audiencia: 9; 2023/audiencia: 14; 2022/workshop: 2; 2022/audiencia: 9; 2021/diretoria: 16; 2021/audiencia: 3; 2020/diretoria: 33; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 19; 2019/audiencia: 2; 2018/diretoria: 19; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
 
 - 2109-12-02 · diretoria · 520ª Reunião da Diretoria Colegiada - 02/12/2109 · https://www.youtube.com/watch?v=zL7CWqK8-YI · **legenda desativada/inexistente no YouTube**
 - 2026-11-17 · audiencia · Public Hearing No. 71 · https://www.youtube.com/watch?v=5VPSNQefe5Y · **ainda não baixado (rodar a coleta no Mac)**
@@ -64,20 +64,8 @@ Total: **212** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/a
 - 2022-06-10 · audiencia · Audiência Pública nº22 · https://www.youtube.com/watch?v=6--ht9IeSxc · **ainda não baixado (rodar a coleta no Mac)**
 - 2022-04-08 · audiencia · Audiência Pública - Nº21 · https://www.youtube.com/watch?v=0I2RIrMn3RE · **ainda não baixado (rodar a coleta no Mac)**
 - 2022-03-29 · audiencia · Audiência Pública - Nº20 · https://www.youtube.com/watch?v=bdkf8AQUC5Q · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-12-22 · diretoria · Resumo da 564ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=LAVorFc64AQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-12-14 · diretoria · Resumo da 563ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=hqyFIZZyb5I · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-11-30 · diretoria · Resumo da 562ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=7yaAIq4TUjU · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-11-29 · audiencia · Audiência Pública Nº 19 · https://www.youtube.com/watch?v=mbTI44M8HjE · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-11-22 · diretoria · Resumo da 561ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=iHavaBE3RsE · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-11-05 · diretoria · 8ª Reunião Extraordinária de Diretoria Colegiada 20211105 140131 Gravação de Reu · https://www.youtube.com/watch?v=RmATeZgZz4s · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-11-05 · diretoria · 08ª Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=req6XLSvAc8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-11-03 · diretoria · Resumo da 560ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=0xzuhDyW2M8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-10-13 · diretoria · 559ª Reunião da Diretoria Colegiada da ANS · https://www.youtube.com/watch?v=938dYYAD08A · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-09-14 · diretoria · Resumo da 557ª Reunião da Diretoria Colegiada da ANS · https://www.youtube.com/watch?v=Foahr5acY9M · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-08-30 · diretoria · Resumo da 556ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=ZeBSAwz-9-0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-08-11 · diretoria · 555ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=wHuCNgKyjlQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-07-30 · audiencia · Audiência Pública nº18 · https://www.youtube.com/watch?v=JNTBu3r4-7Y · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-07-29 · diretoria · Resumo da 554ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=HGThkElRwUQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-07-15 · diretoria · Resumo da 553ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=O8KtABQ51-k · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-07-14 · diretoria · 4ª Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=nl68OT7gbXg · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-06-28 · diretoria · Resumo da 552ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=SM8udLq5sRo · **ainda não baixado (rodar a coleta no Mac)**
