@@ -7,18 +7,18 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | sem data | diretoria | 6 | 0 | 0 |
 | 2026 | workshop | 6 | 0 | 0 |
 | 2026 | diretoria | 13 | 12 | 0 |
-| 2026 | audiencia | 4 | 0 | 0 |
+| 2026 | audiencia | 4 | 4 | 0 |
 | 2025 | workshop | 2 | 0 | 0 |
 | 2025 | diretoria | 12 | 11 | 0 |
 | 2024 | workshop | 5 | 0 | 0 |
 | 2024 | diretoria | 11 | 11 | 0 |
-| 2024 | audiencia | 2 | 0 | 0 |
+| 2024 | audiencia | 2 | 2 | 0 |
 | 2023 | workshop | 12 | 0 | 0 |
 | 2023 | diretoria | 12 | 12 | 0 |
-| 2023 | audiencia | 2 | 0 | 0 |
+| 2023 | audiencia | 2 | 2 | 0 |
 | 2022 | workshop | 1 | 0 | 0 |
 | 2022 | diretoria | 16 | 15 | 0 |
-| 2022 | audiencia | 2 | 0 | 0 |
+| 2022 | audiencia | 2 | 1 | 0 |
 | 2021 | workshop | 1 | 0 | 0 |
 | 2021 | diretoria | 18 | 17 | 0 |
 | 2020 | workshop | 4 | 0 | 0 |
@@ -28,7 +28,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 17 | 15 | 0 |
 | 2019 | audiencia | 5 | 0 | 0 |
 | 2018 | workshop | 15 | 0 | 0 |
-| 2018 | diretoria | 23 | 18 | 0 |
+| 2018 | diretoria | 23 | 21 | 0 |
 | 2018 | audiencia | 5 | 0 | 0 |
 | 2017 | diretoria | 24 | 0 | 0 |
 | 2017 | audiencia | 4 | 0 | 0 |
@@ -178,5 +178,8 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-04-25 · 849ª Reunião do Conselho Diretor, de 25/04/2018 · `PrrAjYsIuvk`
 - 2018-04-19 · 848ª Reunião do Conselho Diretor, de 19/04/2018 · `2dayumFY85w`
 - 2018-04-05 · 847ª Reunião do Conselho Diretor, de 05/04/2018 · `PCceHezXiIM`
+- 2018-03-22 · 846ª Reunião do Conselho Diretor, de 22/03/2018 · `fQNGSqbc7sg`
+- 2018-03-08 · 844ª Reunião do Conselho Diretor, de 08/03/2018 (2ª parte) · `sWNpRlbhqMs`
+- 2018-01-18 · 842ª Reunião do Conselho Diretor, 18/01/2018 · `6u4qLAY6SJ4`
 
-Vídeos sem legenda registrados: 6 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 13 (ver `data/sem_legenda.jsonl`).

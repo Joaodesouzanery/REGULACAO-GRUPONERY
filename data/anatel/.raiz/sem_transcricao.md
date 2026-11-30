@@ -2,16 +2,12 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **342** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/audiencia: 4; 2025/workshop: 2; 2025/diretoria: 1; 2024/workshop: 5; 2024/audiencia: 2; 2023/workshop: 12; 2023/audiencia: 2; 2022/workshop: 1; 2022/diretoria: 1; 2022/audiencia: 2; 2021/workshop: 1; 2021/diretoria: 1; 2020/workshop: 4; 2020/diretoria: 1; 2020/audiencia: 2; 2019/workshop: 3; 2019/diretoria: 2; 2019/audiencia: 5; 2018/workshop: 15; 2018/diretoria: 5; 2018/audiencia: 5; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
+Total: **330** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2025/workshop: 2; 2025/diretoria: 1; 2024/workshop: 5; 2023/workshop: 12; 2022/workshop: 1; 2022/diretoria: 1; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 1; 2020/workshop: 4; 2020/diretoria: 1; 2020/audiencia: 2; 2019/workshop: 3; 2019/diretoria: 2; 2019/audiencia: 5; 2018/workshop: 15; 2018/diretoria: 2; 2018/audiencia: 5; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
 
 - 2026-12-03 · diretoria · 960ª Reunião do Conselho Diretor, de 03/12/2026 · https://www.youtube.com/watch?v=6SUZmxE4seM · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-11-26 · audiencia · Public Hearing | Public Consultation No. 37/2026 – 6 GHz Band Licensing · https://www.youtube.com/watch?v=wVTBXJanqvU · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-11-04 · diretoria · Board of Directors Meeting, Competitive Merit Award, and Connections of Time Exh · https://www.youtube.com/watch?v=cT14WEpEG_o · **transcrição sem fala útil (1116 caracteres; só música/ruído)**
 - 2026-11-03 · workshop · 🔈🇧🇷 Seminário Pré-COP30 | O Papel do Setor de Telecom e TIC na Ação Climática e  · https://www.youtube.com/watch?v=sYurxjZfY7E · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-11-03 · workshop · Workshop | Desenvolvimento do Ecossistema M2M/IoT no Brasil · https://www.youtube.com/watch?v=uqUYpCX8vHk · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-10-27 · audiencia · Public Hearing debates the use of the 6GHz band · https://www.youtube.com/watch?v=A8RYOXO5qus · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-10-22 · audiencia · 10/21 Public Hearing on Proposal for 6 GHz Band Usage - São Paulo · https://www.youtube.com/watch?v=0tai8hxMmhs · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-10-17 · audiencia · 10/16 Public Hearing on 6 GHz Band Usage Proposal - Brasília · https://www.youtube.com/watch?v=3Hun62euXzI · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-05-21 · workshop · Workshop Cobrança Extrajudicial · https://www.youtube.com/watch?v=YP02OX0yrTI · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-05-07 · diretoria · Inside the Anatel Board of Directors Meeting · https://www.youtube.com/watch?v=lnrU9wTDLN0 · **transcrição sem fala útil (1477 caracteres; só música/ruído)**
 - 2026-03-04 · workshop · Workshop Técnicas de IA Aplicáveis a Processos Administrativos Sancionadores (TE · https://www.youtube.com/watch?v=aoO7Qi6rMHU · **ainda não baixado (rodar a coleta no Mac)**
@@ -25,10 +21,6 @@ Total: **342** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/a
 - 2024-09-03 · workshop · Workshop | Cybersecurity of Artificial Intelligence | 🇬🇧 English · https://www.youtube.com/watch?v=k2oxvubgVh4 · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-09-02 · workshop · Workshop | Segurança Cibernética da Inteligência Artificial  | 🇧🇷 Português · https://www.youtube.com/watch?v=RZewclr8F9g · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-06-25 · workshop · Workshop de Espectro · https://www.youtube.com/watch?v=4zditoLr3vw · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-03-01 · audiencia · Audiência Pública: Reavaliação de regras relacionadas à exploração do STFC em re · https://www.youtube.com/watch?v=r7DytNNzzZc · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-02-22 · audiencia · Audiência Pública: Revisão do Regulamento de Uso do Espectro (RUE) · https://www.youtube.com/watch?v=MJ8A9s1DK0c · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-12-09 · audiencia · Audiência Pública: Plano Geral de Metas de Competição (PGMC) · https://www.youtube.com/watch?v=6HetFik6rEk · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-12-08 · audiencia · Audiência Pública: Regulamento de Uso do Espectro (RUE) · https://www.youtube.com/watch?v=9n-b0mk7sWc · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-11-29 · workshop · Workshop: Além da Conectividade Universal | Tarde · https://www.youtube.com/watch?v=ddaqhCXhpkw · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-11-29 · workshop · Workshop: Além da Conectividade Universal | Manhã · https://www.youtube.com/watch?v=K-KrQGvUGvY · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-11-24 · workshop · Workshop de Segurança Cibernética e Combate à Fraude no Ecossistema Digital | Ta · https://www.youtube.com/watch?v=rymXa1RIKPg · **ainda não baixado (rodar a coleta no Mac)**
@@ -41,7 +33,6 @@ Total: **342** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/a
 - 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" – Eixo 2 · https://www.youtube.com/watch?v=rwrpQrOsUl4 · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" – Eixo 1 · https://www.youtube.com/watch?v=CXZ6JOvVfQM · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" - Abertura · https://www.youtube.com/watch?v=njCnigHawVA · **ainda não baixado (rodar a coleta no Mac)**
-- 2022-07-28 · audiencia · Audiência Pública - CP nº 41 - Simplificação Regulatória · https://www.youtube.com/watch?v=JTpGeciuNXc · **ainda não baixado (rodar a coleta no Mac)**
 - 2022-04-14 · diretoria · 20ª Reunião Extraordinária do Conselho Diretor, de 14/04/2022 · https://www.youtube.com/watch?v=j_PsitHVlh0 · **legenda desativada/inexistente no YouTube**
 - 2022-03-31 · audiencia · Audiência Pública | Compartilhamento de Postes · https://www.youtube.com/watch?v=gyo_T1o2Q0k · **ainda não baixado (rodar a coleta no Mac)**
 - 2022-03-16 · workshop · Workshop Relações de Consumo no Mundo Digital · https://www.youtube.com/watch?v=vd4c_uKbpQQ · **ainda não baixado (rodar a coleta no Mac)**
@@ -84,11 +75,8 @@ Total: **342** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/a
 - 2018-08-03 · audiencia · PERT | 1ª Audiência Pública sobre o Plano Estrutural de Redes de Telecomunicaçõe · https://www.youtube.com/watch?v=K2TxD-MbpBA · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-06-14 · workshop · Workshop Novo Modelo de Qualidade dos Serviços de Telecomunicações | Abertura · https://www.youtube.com/watch?v=inZbFman0yM · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-03-23 · workshop · Workshop Novo Modelo de Qualidade dos Serviços de Telecomunicações no Brasil · https://www.youtube.com/watch?v=nyVZAkTEH8c · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-03-22 · diretoria · 846ª Reunião do Conselho Diretor, de 22/03/2018 · https://www.youtube.com/watch?v=fQNGSqbc7sg · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-03-08 · diretoria · 845ª Reunião do Conselho Diretor, de 08/03/2018 · https://www.youtube.com/watch?v=zT9gDQD5DJM · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-03-08 · diretoria · 844ª Reunião do Conselho Diretor, de 08/03/2018 (2ª parte) · https://www.youtube.com/watch?v=sWNpRlbhqMs · **ainda não baixado (rodar a coleta no Mac)**
+- 2018-03-08 · diretoria · 845ª Reunião do Conselho Diretor, de 08/03/2018 · https://www.youtube.com/watch?v=zT9gDQD5DJM · **legenda desativada/inexistente no YouTube**
 - 2018-03-02 · audiencia · Audiência Pública: Proposta de Avaliação de Conformidade e Homologação · https://www.youtube.com/watch?v=Yd0sQqtVzHY · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-01-18 · diretoria · 842ª Reunião do Conselho Diretor, 18/01/2018 · https://www.youtube.com/watch?v=6u4qLAY6SJ4 · **ainda não baixado (rodar a coleta no Mac)**
 - 2017-12-19 · diretoria · 841ª Reunião do Conselho Diretor, 19/12/2017 · https://www.youtube.com/watch?v=DL5gF2C3r6w · **ainda não baixado (rodar a coleta no Mac)**
 - 2017-12-07 · diretoria · 840ª Reunião do Conselho Diretor, 07/12/2017 · https://www.youtube.com/watch?v=O3l8igr2Hr8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2017-11-23 · diretoria · 839ª Reunião do Conselho Diretor, de 23/11/2017 · https://www.youtube.com/watch?v=_bGw4lSU40M · **ainda não baixado (rodar a coleta no Mac)**
@@ -340,9 +328,9 @@ Total: **342** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/a
 - 2012-01-26 · diretoria · 634ª Reunião do Conselho Diretor · https://www.youtube.com/watch?v=HrkrmFejhV8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2012-01-26 · diretoria · 633ª Reunião do Conselho Diretor · https://www.youtube.com/watch?v=1xbItiPnUl8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2012-01-26 · diretoria · 632ª Reunião do Conselho Diretor · https://www.youtube.com/watch?v=IfdwADp6hA0 · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · NA · https://www.youtube.com/watch?v=9kAzPSvt2EU · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · NA · https://www.youtube.com/watch?v=7tlAiQQMIWQ · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · NA · https://www.youtube.com/watch?v=6q578ljQzHo · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · NA · https://www.youtube.com/watch?v=cM20Hsgyy3Y · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · NA · https://www.youtube.com/watch?v=5o5vupnYtW4 · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · NA · https://www.youtube.com/watch?v=_sJ2_2j1xZU · **ainda não baixado (rodar a coleta no Mac)**
+- s/data · diretoria · NA · https://www.youtube.com/watch?v=9kAzPSvt2EU · **privado**
+- s/data · diretoria · NA · https://www.youtube.com/watch?v=7tlAiQQMIWQ · **privado**
+- s/data · diretoria · NA · https://www.youtube.com/watch?v=6q578ljQzHo · **privado**
+- s/data · diretoria · NA · https://www.youtube.com/watch?v=cM20Hsgyy3Y · **privado**
+- s/data · diretoria · NA · https://www.youtube.com/watch?v=5o5vupnYtW4 · **privado**
+- s/data · diretoria · NA · https://www.youtube.com/watch?v=_sJ2_2j1xZU · **privado**
