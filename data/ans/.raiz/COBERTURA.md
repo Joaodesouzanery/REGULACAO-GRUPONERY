@@ -6,7 +6,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 |---|---|---|---|---|
 | sem data | audiencia | 1 | 0 | 0 |
 | 2109 | diretoria | 2 | 1 | 0 |
-| 2026 | workshop | 3 | 0 | 0 |
+| 2026 | workshop | 3 | 3 | 0 |
 | 2026 | diretoria | 13 | 13 | 0 |
 | 2026 | audiencia | 9 | 9 | 0 |
 | 2025 | diretoria | 29 | 29 | 0 |
@@ -15,16 +15,16 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2024 | audiencia | 9 | 9 | 0 |
 | 2023 | diretoria | 22 | 22 | 0 |
 | 2023 | audiencia | 14 | 14 | 0 |
-| 2022 | workshop | 2 | 0 | 0 |
+| 2022 | workshop | 2 | 2 | 0 |
 | 2022 | diretoria | 36 | 36 | 0 |
 | 2022 | audiencia | 9 | 9 | 0 |
 | 2021 | diretoria | 29 | 29 | 0 |
 | 2021 | audiencia | 3 | 3 | 0 |
 | 2020 | diretoria | 33 | 32 | 0 |
 | 2020 | audiencia | 2 | 2 | 0 |
-| 2019 | workshop | 2 | 0 | 0 |
+| 2019 | workshop | 2 | 2 | 0 |
 | 2019 | diretoria | 19 | 18 | 0 |
-| 2019 | audiencia | 2 | 0 | 0 |
+| 2019 | audiencia | 2 | 2 | 0 |
 | 2018 | diretoria | 19 | 19 | 0 |
 | 2017 | workshop | 2 | 0 | 0 |
 | 2017 | diretoria | 23 | 0 | 0 |

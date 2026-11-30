@@ -2,22 +2,13 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **58** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2022/workshop: 2; 2020/diretoria: 2; 2019/workshop: 2; 2019/diretoria: 2; 2019/audiencia: 2; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
+Total: **49** · sem /audiencia: 1; 2109/diretoria: 1; 2020/diretoria: 2; 2019/diretoria: 2; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
 
 - 2109-12-02 · diretoria · 520ª Reunião da Diretoria Colegiada - 02/12/2109 · https://www.youtube.com/watch?v=zL7CWqK8-YI · **legenda desativada/inexistente no YouTube**
-- 2026-10-27 · workshop · Collaborative Workshop on Beneficiary Satisfaction Survey - Day 2 · https://www.youtube.com/watch?v=2ePATqkGEu0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-10-27 · workshop · Collaborative Workshop on Beneficiary Satisfaction Survey - Day 1 · https://www.youtube.com/watch?v=nbUcj2H6Nyg · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-06-15 · workshop · Workshop sobre a Nova Regulamentação das Autogestões - Impactos da RN n.º 649/20 · https://www.youtube.com/watch?v=QJStJtXalWQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2022-10-07 · workshop · Webinar - SANDBOX Regulatório Prudencial  na Saúde Suplementar · https://www.youtube.com/watch?v=TT4QJKfneU4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2022-10-06 · workshop · PRIV Webinar - SANDBOX Regulatório Prudencial  na Saúde Suplementar · https://www.youtube.com/watch?v=wD6EbYHiWGM · **ainda não baixado (rodar a coleta no Mac)**
 - 2020-09-18 · diretoria · 17a Reuniao Extraordinaria da Diretoria Colegiada resumo 02 · https://www.youtube.com/watch?v=9R7cbJ_tsLU · **transcrição sem fala útil (1440 caracteres; só música/ruído)**
 - 2020-03-16 · diretoria · 3 Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=bhN0ApmlnD4 · **legenda desativada/inexistente no YouTube**
 - 2019-10-10 · diretoria · 517° Reunião de Diretoria Colegiada - 10/10/2019 · https://www.youtube.com/watch?v=jecIK4_GPyU · **legenda desativada/inexistente no YouTube**
 - 2019-09-30 · diretoria · 516ª Reunião de Diretoria Colegiada - 30/09/2019 · https://www.youtube.com/watch?v=-jF207j4XJs · **transcrição sem fala útil (92 caracteres; só música/ruído)**
-- 2019-04-08 · audiencia · Audiência Pública Nº14 - 2ª parte · https://www.youtube.com/watch?v=6mdXs_d5raM · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-04-08 · audiencia · Audiência Pública Nº14 - 1ª parte · https://www.youtube.com/watch?v=-9pJIhOvU4c · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-01-22 · workshop · Workshop sobre Atualização do Rol de Procedimentos 22/01/2019 - manhã · https://www.youtube.com/watch?v=VkXd3SrIpcc · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-01-22 · workshop · Workshop sobre Atualização do Rol de Procedimentos - 22/01/2019 - Tarde · https://www.youtube.com/watch?v=PRgDdcQVElI · **ainda não baixado (rodar a coleta no Mac)**
 - 2017-12-15 · diretoria · 479ª Reunião de Diretoria Colegiada - 15/12/2017 · https://www.youtube.com/watch?v=gPf-TO8Xqv8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2017-12-01 · diretoria · 478ª Reunião de Diretoria Colegiada - 01/12/2017 · https://www.youtube.com/watch?v=zqnziPnNBY8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2017-11-22 · diretoria · 477ª Reunião de Diretoria Colegiada - 22/11/2017 · https://www.youtube.com/watch?v=-3kqaYRHzHU · **ainda não baixado (rodar a coleta no Mac)**
