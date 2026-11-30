@@ -19,7 +19,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2021 | workshop | 1 | 0 | 0 |
 | 2021 | diretoria | 47 | 47 | 0 |
 | 2020 | diretoria | 32 | 30 | 0 |
-| 2019 | diretoria | 76 | 11 | 0 |
+| 2019 | diretoria | 76 | 23 | 0 |
 | 2019 | audiencia | 8 | 0 | 0 |
 | 2018 | diretoria | 19 | 0 | 0 |
 | 2017 | diretoria | 11 | 0 | 0 |
@@ -224,5 +224,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2019-10-17 · 2019 - 23ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `qT9Z4AK2Z74`
 - 2019-10-11 · Manifestação Oral da 22º Reunião Ordinária Publica da Diretoria Colegi · `qW47_7gPyjU`
 - 2019-10-10 · 2019 - 22ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `EWBWfUfNnMI`
+- 2019-10-01 · 2019 - 21ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `mVvR9RLCFaI`
+- 2019-09-24 · Manifestações Orais da 20º Reunião Ordinária Publica da Diretoria Cole · `us3QqsYQnAg`
+- 2019-09-24 · Manifestações Orais da 20º Reunião Ordinária Publica da Diretoria Cole · `Cdry2j9ZeXc`
+- 2019-09-23 · Manifestações Orais da 20º Reunião Ordinária Publica da Diretoria Cole · `WoKQuq35mKU`
+- 2019-08-22 · Manifestações Orais da 19º Reunião Ordinária Publica da Diretoria Cole · `yvJQCOExiCs`
+- 2019-08-22 · Manifestações Orais da 19º Reunião Ordinária Publica da Diretoria Cole · `SDon6sxFvzw`
+- 2019-08-22 · Manifestações Orais da 19º Reunião Ordinária Publica da Diretoria Cole · `LN8jW-vRWd0`
+- 2019-08-21 · 2019 - 19ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `Aau0yyMDft8`
+- 2019-08-21 · 2019 - 19ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `43_xk7oKMjQ`
+- 2019-08-12 · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da A · `Ux76ByIP8fI`
+- 2019-08-12 · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da A · `P3GpV0VuaCY`
+- 2019-08-12 · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da A · `Agucul_HsH4`
 
 Vídeos sem legenda registrados: 7 (ver `data/sem_legenda.jsonl`).

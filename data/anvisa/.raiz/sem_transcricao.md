@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **295** · 2025/workshop: 1; 2025/audiencia: 2; 2024/workshop: 4; 2024/audiencia: 4; 2023/workshop: 2; 2023/diretoria: 6; 2023/audiencia: 2; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 1; 2020/diretoria: 2; 2019/diretoria: 65; 2019/audiencia: 8; 2018/diretoria: 19; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
+Total: **284** · 2025/workshop: 1; 2025/audiencia: 2; 2024/workshop: 4; 2024/audiencia: 4; 2023/workshop: 2; 2023/diretoria: 6; 2023/audiencia: 2; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 1; 2020/diretoria: 2; 2019/diretoria: 54; 2019/audiencia: 8; 2018/diretoria: 19; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
 
 - 2025-07-07 · audiencia · Diálogo sobre a Consulta Pública CMED 1/2025 · https://www.youtube.com/watch?v=fTejyNtgyjQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-02-09 · audiencia · Audiência pública para discussão e atualização do marco regulatório de fitoteráp · https://www.youtube.com/watch?v=YQx8cy-SMzM · **ainda não baixado (rodar a coleta no Mac)**
@@ -30,23 +30,12 @@ Total: **295** · 2025/workshop: 1; 2025/audiencia: 2; 2024/workshop: 4; 2024/au
 - 2021-05-01 · diretoria · Mensagem da Diretoria Colegiada aos servidores da Anvisa · https://www.youtube.com/watch?v=5T9OjzpmBd4 · **transcrição sem fala útil (365 caracteres; só música/ruído)**
 - 2020-10-07 · diretoria · 2020 - 19ª Reunião Extraordinária Pública  da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=sBqHoCwg8z8 · **legenda desativada/inexistente no YouTube**
 - 2020-08-31 · diretoria · 2020 - 17ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=NVWcYCTlTXs · **legenda desativada/inexistente no YouTube**
-- 2019-10-01 · diretoria · 2019 - 21ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=mVvR9RLCFaI · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-09-24 · diretoria · Manifestações Orais da 20º Reunião Ordinária Publica da Diretoria Colegiada · https://www.youtube.com/watch?v=Cdry2j9ZeXc · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-09-24 · diretoria · Manifestações Orais da 20º Reunião Ordinária Publica da Diretoria Colegiada · https://www.youtube.com/watch?v=us3QqsYQnAg · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-09-23 · diretoria · Manifestações Orais da 20º Reunião Ordinária Publica da Diretoria Colegiada · https://www.youtube.com/watch?v=WoKQuq35mKU · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-09-10 · audiencia · AUDIÊNCIA PÚBLICA ESTUDOS DE ESTABILIDADE DE INSUMOS FARMACÊUTICOS · https://www.youtube.com/watch?v=76Nn5w9cv0s · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-08-29 · audiencia · Audiência Pública - Dispositivos eletrônicos para fumar RJ (2) · https://www.youtube.com/watch?v=tiqA90lZIoc · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-08-29 · audiencia · Audiência Pública - Dispositivos eletrônicos para fumar RJ · https://www.youtube.com/watch?v=MIy9JK3dmm0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-08-22 · diretoria · Manifestações Orais da 19º Reunião Ordinária Publica da Diretoria Colegiada - it · https://www.youtube.com/watch?v=yvJQCOExiCs · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-08-22 · diretoria · Manifestações Orais da 19º Reunião Ordinária Publica da Diretoria Colegiada - it · https://www.youtube.com/watch?v=LN8jW-vRWd0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-08-22 · diretoria · Manifestações Orais da 19º Reunião Ordinária Publica da Diretoria Colegiada - it · https://www.youtube.com/watch?v=SDon6sxFvzw · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-08-21 · diretoria · 2019 - 19ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - tarde · https://www.youtube.com/watch?v=43_xk7oKMjQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-08-21 · diretoria · 2019 - 19ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - manhã · https://www.youtube.com/watch?v=Aau0yyMDft8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-08-12 · diretoria · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da Anvisa - it · https://www.youtube.com/watch?v=Ux76ByIP8fI · **ainda não baixado (rodar a coleta no Mac)**
+- 2019-08-22 · diretoria · Manifestações Orais da 19º Reunião Ordinária Publica da Diretoria Colegiada - it · https://www.youtube.com/watch?v=LN8jW-vRWd0 · **transcrição sem fala útil (1136 caracteres; só música/ruído)**
 - 2019-08-12 · diretoria · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da Anvisa - it · https://www.youtube.com/watch?v=JJsDe-aRDIk · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-08-12 · diretoria · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da Anvisa - it · https://www.youtube.com/watch?v=avY0yRgvTLU · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-08-12 · diretoria · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da Anvisa - it · https://www.youtube.com/watch?v=Agucul_HsH4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-08-12 · diretoria · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da Anvisa - it · https://www.youtube.com/watch?v=P3GpV0VuaCY · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-08-12 · diretoria · Manifestações orais na 18ª reunião pública  Diretoria Colegiada Anvisa -- itens  · https://www.youtube.com/watch?v=2MV61ZDbA48 · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-08-12 · audiencia · Audiência Pública 06 2019 Dispositivos eletronicos para fumar   Tarde · https://www.youtube.com/watch?v=98Q0ppj3qpE · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-08-12 · audiencia · Audiência Pública 06 2019 Dispositivos eletronicos para fumar    manhã · https://www.youtube.com/watch?v=bWdM1zeqNW0 · **ainda não baixado (rodar a coleta no Mac)**
