@@ -1,0 +1,303 @@
+{
+ "meta": {
+  "video_id": "LSZxpyLgU-o",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados (sem marcadores internos no .md; calculados a partir da transcrição); minutos de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "8",
+  "data": "2024-05-29",
+  "formato": "presencial",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Benevides",
+   "Luiz Ricardo",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Título do vídeo: 8ª Reunião Deliberativa da Diretoria Colegiada de 2024 (2024-05-29); na fala de abertura a legenda cita 28 de maio.",
+   "Item 5 (RBAC 117) ocupou mais de uma hora; resultado final por unanimidade após ajuste dos votos.",
+   "Item 6 foi extrapauta."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:05:00",
+   "processo": "",
+   "interessado": "Superintendência de Aeronavegabilidade (SAR)",
+   "assunto": "Referendo da Resolução 744/2024 (19/05/2024): prorrogação do prazo de validade de certificados de verificação de aeronavegabilidade (CVA) de aeronaves, em razão da catástrofe no Rio Grande do Sul",
+   "tema": [
+    "referendo",
+    "segurança / certificação",
+    "aeronavegabilidade",
+    "calamidade Rio Grande do Sul"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "referendo confirmado por unanimidade",
+   "resumo_voto": "Decisão ad referendum do Diretor-Presidente, publicada no DOU, motivada pela catástrofe no RS; diretores ratificam.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, decisão de referendo",
+     "ts": "0:04:50",
+     "justificativa": "deliberada ad referendum em razão da catástrofe no Rio Grande do Sul",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "ratifica",
+     "ts": "0:05:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "ratifica (relator)",
+     "ts": "0:05:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "aprova",
+     "ts": "0:05:29",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:05:46",
+   "processo": "",
+   "interessado": "Superintendência de Governança e Meio Ambiente (SGM) / CIA",
+   "assunto": "Edital de chamamento de projetos para ambiente regulatório experimental (sandbox regulatório) sobre vertiportos (infraestrutura para aeronaves eVTOL)",
+   "tema": [
+    "sandbox regulatório",
+    "vertiportos / eVTOL",
+    "inovação",
+    "regulação normativa"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Publicação do edital de chamamento de projetos, primeiro edital específico do sandbox; admissão por termo de 24 meses prorrogáveis; atenção às recomendações da procuradoria (análise jurídica prévia ao termo, isonomia, critérios objetivos).",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "0:06:30",
+     "justificativa": "sandbox permite testar inovação com segurança; critérios objetivos e imparciais, isonomia e competitividade, conforme ressalvas da procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:11:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:11:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:11:30",
+     "justificativa": "parabeniza área técnica e relator; boa prática de flexibilização regulatória",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:12:55",
+   "processo": "",
+   "interessado": "Diretoria / Superintendência de Infraestrutura (projeto Aeroportos Mais Seguros)",
+   "assunto": "Dispensa de AIR e consulta pública (45 dias) de proposta de resolução com diretrizes de modernização tecnológica de equipamentos e procedimentos aeroportuários",
+   "tema": [
+    "aeroportos",
+    "segurança da aviação civil (AVSEC)",
+    "regulação normativa",
+    "consulta pública",
+    "dispensa de AIR"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dispensa de AIR (baixo impacto, Decreto 10.411/2020) e submissão à consulta pública por 45 dias; análises de impacto virão na definição dos equipamentos.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova",
+     "ts": "0:14:00",
+     "justificativa": "norma-diretriz de baixo impacto; Agência como indutora da modernização tecnológica; tomada de subsídios antes de definir parâmetros",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:20:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:21:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator (Presidente)",
+     "ts": "0:21:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:21:42",
+   "processo": "",
+   "interessado": "Superintendência de Aeronavegabilidade (SAR)",
+   "assunto": "Emendas aos RBAC 23 (emenda 65), 33 (emenda 35) e 36, harmonização com a FAA; RBAC 36 retirado por perda de objeto",
+   "tema": [
+    "RBAC",
+    "certificação de produtos aeronáuticos",
+    "harmonização com FAA",
+    "regulação normativa",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova emendas 65 ao RBAC 23 e 35 ao RBAC 33 (correções textuais, sem impacto em segurança), com dispensa de AIR e consulta pública; adoção do texto integral da FAA.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, aprova",
+     "ts": "0:23:30",
+     "justificativa": "harmonização com a FAA; mudanças terminológicas sem impacto em segurança operacional; dispensa justificada pela área técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:28:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:28:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator (Presidente)",
+     "ts": "0:29:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:29:35",
+   "processo": "",
+   "interessado": "Superintendência de Padrões Operacionais (SPO); aeronautas, sindicatos e empresas aéreas",
+   "assunto": "Consulta pública da emenda ao RBAC 117 (gerenciamento do risco de fadiga humana) para operações do RBAC 121 (tema 21 da agenda regulatória 2023-24): limites de jornada e de voo de tripulantes",
+   "tema": [
+    "RBAC 117",
+    "fadiga de tripulantes / jornada de aeronautas",
+    "regulação normativa",
+    "consulta pública",
+    "competitividade / OCDE",
+    "harmonização com FAA"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade após ajustes: texto do voto do Presidente com duas tabelas (FAA e a do relator), consulta de 60 dias com audiência pública presencial",
+   "resumo_voto": "Relator propôs flexibilizar a proposta da SPO (antecipar escalonamento, retirar restrições). Presidente Tiago Pereira divergiu: adotar integralmente a tabela e os limites da FAA (100h/1000h). Benevides e Catanant acompanharam a divergência; Catanant sugeriu levar as duas tabelas; o relator aceitou e o Presidente reformulou: texto do voto do Presidente com as duas tabelas (FAA e do relator), consulta por 60 dias e audiência pública; early start fica para discussão na audiência.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator; mantém o voto, depois aceita levar as duas tabelas",
+     "ts": "0:31:00",
+     "justificativa": "segurança operacional e competitividade; não basta copiar a tabela da FAA sem processo normativo próprio; propôs ajustes graduais em B1/C1 e limites 95h/950h",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "diverge do relator (voto divergente); depois ajustado, aprova texto com duas tabelas",
+     "ts": "0:51:31",
+     "justificativa": "três dimensões: segurança, competitividade e legalidade; adoção integral das tabelas da FAA, relatório da OCDE aponta limites restritivos; manter status quo em monofolga, repouso extra e early start",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o voto divergente",
+     "ts": "1:07:50",
+     "justificativa": "tabela FAA traz robustez; consulta pública entre as mais relevantes dos últimos anos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "vota por submeter as duas propostas; acompanha o ajuste final",
+     "ts": "1:13:30",
+     "justificativa": "levar duas opções à consulta pública para discussão mais ampla; harmonização internacional e OCDE",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:31:12",
+   "processo": "",
+   "interessado": "ANAC / Base Aérea de Canoas (operação especial para Porto Alegre)",
+   "assunto": "Extrapauta: referendo da Resolução 747/2024 (23/05/2024), procedimentos especiais e temporários para transporte de armas de fogo e munições na operação da Base Aérea de Canoas",
+   "tema": [
+    "referendo",
+    "extrapauta",
+    "segurança da aviação civil (AVSEC)",
+    "calamidade Rio Grande do Sul",
+    "aeroporto Salgado Filho"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "referendo confirmado por unanimidade",
+   "resumo_voto": "Resolução provisória, urgente e excepcional enquanto o aeroporto Salgado Filho se recupera; embarque em shopping a alguns km da base; proibição de porte por questões de security.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, decisão de referendo",
+     "ts": "1:31:40",
+     "justificativa": "operação especial temporária; isenção mais segura neste primeiro momento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha a proposta da área técnica",
+     "ts": "1:33:10",
+     "justificativa": "malha essencial reconhecida pelo Ministério; excepcionalidades cabíveis",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:33:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "aprova",
+     "ts": "1:33:55",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: números e nomes podem estar errados; Catanant aparece como Ricardo Catan; Tiago Pereira como Thiago/Thgo.",
+  "Processos (números SEI) não ditos; campo vazio.",
+  "Presidente da sessão: Tiago Pereira (Diretor-Presidente interino em 2024 conforme config); nomeado na legenda.",
+  "ts de itens 2 a 6 e de votos de acompanhamento são aproximados; ts do item 6 estimado a partir de 'extra pauta' em 1:31:12.",
+  "Item 5: a ordem de voto foi alterada (Presidente votou antecipadamente); relatos de voto de Benevides e Catanant com ts aproximado."
+ ]
+}

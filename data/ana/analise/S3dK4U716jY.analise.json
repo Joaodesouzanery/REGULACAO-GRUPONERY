@@ -1,0 +1,75 @@
+{
+  "meta": {"video_id": "S3dK4U716jY", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "932", "data": "2025-04-04", "formato": "reunião deliberativa ordinária da Diretoria Colegiada",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente; inferido, não nomeada na legenda)",
+    "diretores_presentes": ["Veronica Sánchez", "Ana Carolina Argolo", "Marcelo Medeiros", "Nazareno Araújo"],
+    "ausentes": [],
+    "observacoes": ["4 itens deliberados, todos aprovados por unanimidade dos presentes.", "Sem pedidos de sustentação oral; ata da 931ª aprovada sem considerações.", "Itens 1 e 3 são outorgas hidrelétricas ligadas ao leilão de reserva de capacidade na forma de potência 2025; item 2 fixa as tarifas do PISF para 2025; item 4 é outorga por gestão compartilhada (sandbox regulatório, sistema hídrico Médio Pardo)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:02:40",
+      "processo": "02502714/2025", "interessado": "Enel Green Power Cachoeira Dourada S.A.",
+      "assunto": "Outorga de direito de uso de recursos hídricos de domínio da União para o aproveitamento hidrelétrico UHE Cachoeira Dourada (rio Paranaíba, GO), com unidade geradora adicional de 98 MW",
+      "tema": ["outorga de uso de recursos hídricos", "hidrelétrica / repotenciação", "leilão de reserva de capacidade", "rio Paranaíba"],
+      "relator": "Ana Carolina Argolo", "resultado": "aprovado por unanimidade dos presentes",
+      "resumo_voto": "Voto favorável à outorga conforme minuta anexa ao parecer técnico 2/2025 da COREG; vazão máxima turbinada de 2.870 m3/s condicionada ao resultado do leilão e à alteração do contrato de concessão; vazão mínima remanescente de 291 m3/s (permanência 95%); operação coordenada pelo ONS.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relator, aprova a outorga", "ts": "0:13:14", "justificativa": "processo instruído conforme os normativos; presunção de fé pública dos atos técnicos; viabilidade hidráulica atestada pela SOI e disponibilidade hídrica verificada", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha a relatora", "ts": "0:14:01", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "acompanha a relatora", "ts": "0:14:04", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha a relatora", "ts": "0:14:06", "justificativa": "voto da presidente da sessão inferido (fala 'também acompanho')", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:14:28",
+      "processo": "025012932/2018", "interessado": "Ministério da Integração e do Desenvolvimento Regional (operadora federal do PISF) e estados beneficiados (CE, PB, PE, RN)",
+      "assunto": "Resolução que estabelece as tarifas de prestação do serviço de adução de água bruta do Projeto de Integração do Rio São Francisco (PISF) para 2025 (art. 4º, XIX, Lei 9.984/2000)",
+      "tema": ["tarifas de água bruta", "PISF / transposição do São Francisco", "regulação normativa", "recursos hídricos"],
+      "relator": "Marcelo Medeiros", "resultado": "aprovado por unanimidade dos presentes",
+      "resumo_voto": "Aprova a minuta de resolução com as tarifas 2025 (disponibilidade de 0,302 para 0,357 por m3, +18,2%; consumo de 0,208 para 0,273 por m3, +31,2%), com base nas notas técnicas 5 e 6/2025 da SRB e no PGA 2025 (Res. ANA 246/2025), desde que atendidos os ajustes de redação da Procuradoria (parecer 42/2025 e despacho 34). Receita requerida de cerca de R$ 308 milhões; estados pagam 5% dos custos em 2025.",
+      "votos": [
+        {"diretor": "Marcelo Medeiros", "voto": "relator, aprova", "ts": "0:31:59", "justificativa": "reajuste baseado em custos reais de operação e manutenção (custos de 2024 superaram em 28,8% a receita prevista); regularidade jurídica atestada pela Procuradoria", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha o relator", "ts": "0:32:20", "justificativa": "processo bem instruído; agradeceu às equipes técnicas; destacou a importância estratégica do PISF e a renovação da outorga prevista para agosto", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:33:20", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:34:00", "justificativa": "parabenizou o relator e a equipe; destacou a sala de acompanhamento do PISF e sugeriu ampla divulgação da decisão aos estados; voto da presidente da sessão inferido", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:34:52",
+      "processo": "02501224/2018", "interessado": "UHS São Simão Energia S.A. (SPIC Brasil)",
+      "assunto": "Alteração da outorga 448/2020 da UHE São Simão (rio Paranaíba, MG/GO): prazo até 11/09/2048 e aumento da vazão máxima turbinada de 2.550 para 3.020 m3/s com nova unidade geradora",
+      "tema": ["outorga de uso de recursos hídricos", "hidrelétrica / repotenciação", "leilão de reserva de capacidade", "rio Paranaíba", "hidrovia Tietê-Paraná"],
+      "relator": "Nazareno Araújo", "resultado": "aprovado por unanimidade dos presentes",
+      "resumo_voto": "Favorável à alteração com base na nota técnica 1/2025 da SOI e no parecer técnico 3/2025 da SRU/COREG; vazão de 2.550 m3/s mantida até formalização da ampliação no contrato de concessão; mantida a operação coordenada São Simão e Ilha Solteira para navegabilidade; série de vazões atualizada até 2023.",
+      "votos": [
+        {"diretor": "Nazareno Araújo", "voto": "relator, aprova", "ts": "0:46:25", "justificativa": "manifestações das áreas técnicas competentes; poucos impactos a jusante (sobreelevação máxima de 36 cm)", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "de acordo, acompanha o relator", "ts": "0:46:37", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:46:42", "justificativa": "destacou que conclui os pedidos de outorga do leilão de potência, em tempo recorde de análise", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:47:18", "justificativa": "agradeceu o esforço das equipes; voto da presidente da sessão inferido", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:47:38",
+      "processo": "025012592/2022", "interessado": "MGX Florestal Participações e Empreendimentos Ltda.",
+      "assunto": "Outorga de direito de uso de recursos hídricos para irrigação (400 ha de café, pivô central) a partir da PCH Machado Mineiro, em Ninheira (MG), no sandbox regulatório de outorga por gestão compartilhada (OGC), grupo B",
+      "tema": ["outorga de uso de recursos hídricos", "sandbox regulatório", "outorga por gestão compartilhada", "irrigação", "bacia do rio Pardo"],
+      "relator": "Nazareno Araújo", "resultado": "aprovado por unanimidade dos presentes",
+      "resumo_voto": "Favorável à outorga tipo B por 10 anos, com condicionantes (Res. ANA 101/2021, 219/2024 e automonitoramento da Res. 188/2024); primeiro lote de outorgas B, para usuários que já têm outorga tipo A.",
+      "votos": [
+        {"diretor": "Nazareno Araújo", "voto": "relator, aprova", "ts": "0:56:45", "justificativa": "manifestações das áreas competentes; abordagem gradual e cautelosa do sandbox", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "de acordo, acompanha o relator", "ts": "0:56:52", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:56:58", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:57:00", "justificativa": "antes, destacou o alinhamento da OGC e do automonitoramento às diretrizes da agência; voto inferido", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "A presidente da sessão não é nomeada na legenda; atribuído a Veronica Sánchez (Diretora-Presidente em 04/04/2025 segundo data/ana/mandatos.json) com confianca media; os diretores citados nominalmente são Ana Carolina, Marcelo e Nazareno.",
+    "Nomes e números da legenda automática podem estar errados (ex.: rio Paranaíba/Parnaíba, potência 558 vs 658 MW, processos 025012932/218 lido como /2018 por inferência).",
+    "Os ts dos votos de quem só acompanha o relator são aproximados, a partir do minuto da fala; o ts dos itens e dos votos dos relatores corresponde ao início da leitura do voto.",
+    "Marcelo Medeiros e Nazareno Araújo constam como diretores interinos em mandatos.json."
+  ]
+}

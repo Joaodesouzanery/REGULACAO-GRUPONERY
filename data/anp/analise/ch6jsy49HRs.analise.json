@@ -1,0 +1,291 @@
+{
+  "meta": {"video_id": "ch6jsy49HRs", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1175", "data": "2026-01-26", "formato": "videoconferência (Teams)",
+    "presidente_da_sessao": "Artur Neto (Diretor-Geral; legenda grafa Artur Wats)",
+    "diretores_presentes": ["Artur Neto", "Pietro Mendes", "Daniel Maia", "Fernando Moura", "Symone Araújo"],
+    "ausentes": [],
+    "observacoes": [
+      "Primeira reunião pública do ano; sessão regulatória com 19 itens previstos. Symone Araújo deixou a reunião após votar o item 12 (viagem internacional) e não votou os itens 13 a 17 e 19 (votações 4 a 0).",
+      "Retirados de pauta no início: item 6 (relator Fernando Moura) e item 1 da sessão administrativa (revisões a circular).",
+      "Item 3 (resolução de cessão de espaço / extinção do CAP, relatora Symone Araújo): vista de Pietro Mendes. Item 4 (armazenagem, RAM 852/2021, relatora Symone Araújo): vista de Daniel Maia, com adesão de Pietro Mendes e Artur Neto.",
+      "Itens 13 a 17 relatados em conjunto (ajustes de conteúdo local, mesma concessionária), com apresentação do superintendente de conteúdo local Thiago Grote; itens 11 e 18 também relatados em conjunto."
+    ]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:15",
+      "processo": "48610.205862/2023", "interessado": "SDP (Superintendência de Desenvolvimento e Produção)",
+      "assunto": "Conclusão da ação regulatória 1.5 C da agenda regulatória: revisão do modelo de seguro garantia do anexo 3 da RAM 854/2021 (garantias financeiras de descomissionamento); relatório de contribuições da consulta e audiência públicas 6/2023",
+      "tema": ["regulação normativa", "garantia financeira de descomissionamento", "seguro garantia", "agenda regulatória", "exploração e produção"],
+      "relator": "Fernando Moura", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova o relatório de contribuições; determina à SDP compatibilizar a minuta com a Lei 15.040/2024 em 60 dias; SPL, com SDP e CEP, compatibiliza os modelos de seguro garantia; SGE avalia estratégia regulatória em 30 dias e apresenta em 90 dias proposta de instrução normativa sobre notificação da seguradora quando alterações contratuais agravarem o risco. Novo modelo coexistiria 9 meses com o atual.",
+      "votos": [
+        {"diretor": "Fernando Moura", "voto": "relator, aprova", "ts": "0:02:04", "justificativa": "o modelo de seguro garantia precisou ser adaptado após a Circular SUSEP 662/2022; em 2025 foram apresentadas 43 apólices (cerca de R$ 8 bilhões); defende harmonizar o tratamento do seguro garantia nas várias fases contratuais e ter mecanismo flexível às mudanças da SUSEP", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relator", "ts": "0:13:21", "justificativa": "de acordo com os fundamentos e as determinações propostas", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "0:14:02", "justificativa": "acompanha a proposta do relator", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "0:14:54", "justificativa": "totalmente favorável; agradece a receptividade do relator às preocupações dela e da SPL (a conversa com a FENSEG em janeiro ajudou a evitar novo passo atrás)", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "0:16:46", "justificativa": "destaca a necessidade de acompanhar a legislação para não exigir garantias que as seguradoras não possam emitir, e de cláusulas específicas e exequíveis para a ANP; pede que a procuradoria acompanhe as discussões", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:19:30",
+      "processo": "48610.214900/2020", "interessado": "SPL (Superintendência de Promoção de Licitações)",
+      "assunto": "Revisão do art. 68 da Resolução ANP 969/2024 para incluir hipótese de dispensa de apresentação de documentos de inscrição na oferta permanente (licitantes que já atualizaram cadastro no primeiro semestre)",
+      "tema": ["regulação normativa", "oferta permanente", "licitações", "cadastro de licitantes", "audiência pública"],
+      "relator": "Daniel Maia", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova a tabela de acatamentos (NT 582/2025 SPL) e a minuta que dispensa nova atualização cadastral no meio do ano; única contribuição (IBP, prazos de análise após 30 de junho) não acolhida por já haver prazos nos arts. 65 e 67.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, aprova", "ts": "0:20:10", "justificativa": "racionalidade administrativa; prazos de análise já estão nos arts. 65 e 67 da Res. 969/2024; sem óbice jurídico da Procuradoria", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relator", "ts": "0:23:11", "justificativa": "de acordo com o relato e os encaminhamentos", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha o relator", "ts": "0:23:30", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "0:23:43", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "0:24:00", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:24:30",
+      "processo": "48610.223081/2024 (número parcialmente ilegível na legenda)", "interessado": "não identificado (proposta de revisão normativa)",
+      "assunto": "Nova resolução que disciplina os processos de cessão, em substituição à Resolução ANP 785/2019 (com extinção do CAP)",
+      "tema": ["regulação normativa", "cessão de contratos", "pedido de vista", "institucional"],
+      "relator": "Symone Araújo", "resultado": "retirado por pedido de vista de Pietro Mendes",
+      "resumo_voto": "Pietro Mendes pediu vista para avaliar a extinção do CAP e conversar com as áreas; a relatora esclareceu que a iniciativa foi dela e aguardará o retorno. Daniel Maia comentou que o CAP acabava sendo apenas a junção das manifestações das áreas.",
+      "votos": [
+        {"diretor": "Pietro Mendes", "voto": "pede vista", "ts": "0:24:50", "justificativa": "quer mais tempo para avaliar a utilidade do CAP e conversar com as áreas, considerando que vários comitês foram encerrados na administração direta; é a favor de simplificar", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "relatora; aguarda o retorno da vista", "ts": "0:25:59", "justificativa": "a proposta foi iniciativa dela, ao perceber pouca utilidade do CAP (não é comitê deliberativo); como a matéria não é urgente, aguarda o voto-vista", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:28:56",
+      "processo": "48610.2028/2023 (número parcialmente ilegível na legenda)", "interessado": "SPC (Superintendência de Produção de Combustíveis); refinarias Petrobras (Refap, Reduc, Lubnor) e Refit",
+      "assunto": "Ação regulatória 3.3, serviços de armazenagem: relatório de AIR 2/2023 e NT complementar 3/2025; consulta pública de 45 dias e audiência sobre alteração da Resolução ANP 852/2021 (cessão de espaço em tancagem por produtores de derivados)",
+      "tema": ["regulação normativa", "armazenagem", "cessão de espaço em refinarias", "concorrência e verticalização", "AIR", "consulta pública", "pedido de vista", "abastecimento"],
+      "relator": "Symone Araújo", "resultado": "deliberação suspensa por pedido de vista de Daniel Maia, com adesão de Pietro Mendes e Artur Neto",
+      "resumo_voto": "A relatora propõe a alternativa 4 da NT 3/2025 (cessão de espaço apenas para derivados efetivamente produzidos nos 12 meses anteriores), revogando os arts. 26 e 26A e a medida cautelar. Pietro Mendes diverge e propõe a alternativa 3 (não ação, mantém art. 26) e antecipar a ação 4.11 para dezembro de 2026. Daniel Maia pediu vista.",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "relatora, aprova a consulta pública (mantém o voto)", "ts": "0:29:39", "justificativa": "o art. 26 atual é praticamente inexequível (terminal marítimo x terrestre, licença ambiental para segregar tanques); busca isonomia com biocombustíveis; reconhece a antecipação da ação 4.11 mas não no voto; sugere que a SDL traga cronograma até a próxima RD", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "diverge (alternativa 3, não ação); adere ao pedido de vista", "ts": "0:47:57", "justificativa": "acesso à fonte primária e à tancagem é fator de competição; refinaria operando como terminal sem as regras de terminais gera barreiras de entrada e verticalização; propõe revogar o art. 26A e antecipar a ação 4.11 (prevista para outubro de 2028) para dezembro de 2026", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "pede vista", "ts": "1:09:09", "justificativa": "quer aprofundar a manifestação da SDC (Ofício 274/2023) sobre verticalização e interagir com a relatora; entende o produtor como comercializador (ex.: diesel com biodiesel para a Vale); apoia a antecipação da 4.11 e questiona o conceito de efetivamente produzido (nafta Braskem/Petrobras, arrendamento Transpetro/Reduc)", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "não vota; aguarda o retorno da vista", "ts": "1:22:38", "justificativa": "não adere ao pedido de vista, mas manifesta-se após o retorno; quer mensurar o impacto concorrencial atual da medida e considera 2028 incompatível para a ação 4.11", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "adere ao pedido de vista de Daniel Maia", "ts": "1:31:22", "justificativa": "considera os fundamentos da relatora e as propostas apresentadas; adere para suspender a deliberação", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "5", "ts": "1:32:00",
+      "processo": "48610.207037/2025", "interessado": "Interlub Brasil Indústria e Comércio de Óleos Lubrificantes Ltda.; SDL (Superintendência de Distribuição e Logística)",
+      "assunto": "Recurso administrativo contra decisão da SDL que negou autorização para produção de óleos lubrificantes acabados automotivos e industriais com produção terceirizada (impedimento de sócios por revogação anterior por comercialização fora de especificação)",
+      "tema": ["recursos administrativos", "fiscalização e sanções", "lubrificantes", "qualidade de produtos", "autorização de atividade"],
+      "relator": "Fernando Moura", "resultado": "aprovado por unanimidade (recurso conhecido, provimento negado)",
+      "resumo_voto": "Conhece o recurso e nega provimento, mantendo a denegatória; impedimento de 5 anos aos sócios (art. 10, parágrafo único, Lei 9.847/1999 e art. 5, par. 13, Res. 941/2023) ainda em curso; Procuradoria sem fundamento para reformar a decisão. Item em retorno de vista.",
+      "votos": [
+        {"diretor": "Fernando Moura", "voto": "relator, nega provimento", "ts": "1:32:49", "justificativa": "reincidência na comercialização de produtos fora de especificação; atividade de utilidade pública; pagar multas e voltar a operar estimularia a conduta; após 5 anos a empresa e sócios podem voltar", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relator", "ts": "1:37:27", "justificativa": "adere integralmente aos fundamentos", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "1:37:41", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "1:37:49", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "1:37:52", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "7", "ts": "1:38:10",
+      "processo": "48610.230428/2023", "interessado": "Equinor Energy do Brasil; SDP",
+      "assunto": "Pedido de reconsideração contra os itens 2 e 3 da Decisão de Diretoria 383/2025 (campo único Raia: Raia Manta e Raia Pintada, bloco BM-C-33, Bacia de Campos), com pedido de efeito suspensivo",
+      "tema": ["recursos administrativos", "plano de desenvolvimento", "delimitação de campo", "exploração e produção", "Bacia de Campos", "Equinor"],
+      "relator": "Pietro Mendes", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Conhece o pedido, indefere o efeito suspensivo, nega provimento no mérito, autoriza o nome Raia para o campo único e aprova o plano de desenvolvimento do campo de Raia.",
+      "votos": [
+        {"diretor": "Pietro Mendes", "voto": "relator, aprova", "ts": "1:38:30", "justificativa": "as áreas compartilham unidade de produção, processamento e escoamento e vêm do mesmo bloco; campo (art. 6, XIV, Lei 9.478/1997) não é só geológico; Procuradoria (Parecer 271/2025) pelo indeferimento", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha o relator", "ts": "1:44:45", "justificativa": "sem considerações adicionais", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "1:45:01", "justificativa": "acompanha no mérito e pela eficiência; sugere discutir no regimento quem decide o efeito suspensivo (o relator) e a prevenção do relator no novo plano de desenvolvimento", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "1:49:33", "justificativa": "sem outros comentários (era a relatora da decisão recorrida)", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "1:49:38", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "8", "ts": "1:49:50",
+      "processo": "48610.228628/2025", "interessado": "SPL; MME; CNPE",
+      "assunto": "Atualização da minuta do edital de licitações da Oferta Permanente de Partilha (OPP): inclusão de novos blocos exploratórios do pré-sal e adequação de parâmetros; audiência pública sem consulta pública",
+      "tema": ["oferta permanente de partilha", "licitações", "pré-sal", "edital", "audiência pública", "TCU", "exploração e produção"],
+      "relator": "Fernando Moura", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova a minuta do edital (versão 02.02, 25 blocos, sem o bloco Mogno por ultrapassar o limite territorial), as NTs da SPL, o envio ao MME, a ciência ao TCU, audiência pública dispensando consulta pública, condicionada à aprovação do MME.",
+      "votos": [
+        {"diretor": "Fernando Moura", "voto": "relator, aprova", "ts": "1:50:24", "justificativa": "18 novos blocos aptos (17 por autorização do CNPE); o escopo se limita a novos blocos e preserva as regras já validadas, bastando audiência pública; blocos sem manifestação MMA/MME serão excluídos antes da audiência", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relator", "ts": "1:56:49", "justificativa": "adota integralmente os fundamentos", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "1:57:05", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "1:57:13", "justificativa": "importante dar ritmo anual às ofertas permanentes; recomenda explicar ao TCU a exclusão de Mogno e que o edital seja rapidamente ajustado quando definida a Lei 15.040/2024 (seguro garantia)", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "2:00:24", "justificativa": "acompanha integralmente e os comentários de Symone Araújo", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "9", "ts": "2:00:40",
+      "processo": "48610.22343/2021 (número parcialmente ilegível na legenda)", "interessado": "Leros Petróleo e Gás S.A.; SDP",
+      "assunto": "Inadimplemento do descomissionamento das instalações de produção do campo de Riacho Velho (Bacia Potiguar); encaminhamento à Procuradoria para ação de obrigação de fazer",
+      "tema": ["descomissionamento", "inadimplemento contratual", "fiscalização e sanções", "campo terrestre", "Bacia Potiguar", "ação judicial"],
+      "relator": "Fernando Moura", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Atesta a inadimplência da Leros no contrato de concessão por não executar o descomissionamento do campo e determina à SDP o envio dos autos à Procuradoria para medidas judiciais.",
+      "votos": [
+        {"diretor": "Fernando Moura", "voto": "relator, aprova", "ts": "2:00:40", "justificativa": "empresa recusou/ não corrigiu garantias financeiras, ficou silente no sancionador e a produção encerrou em dezembro de 2023; Procuradoria (Parecer 277) entendeu encerradas as tratativas e indicou ação judicial", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relator", "ts": "2:07:37", "justificativa": "de acordo com os fundamentos e o voto", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "2:07:49", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "2:07:58", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "2:08:02", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "10", "ts": "2:08:15",
+      "processo": "48610.220367/2024 (número parcialmente ilegível na legenda)", "interessado": "Brasil Refinarias Ltda. (operadora); SDP; possível cessionária Águila Energia e Participações",
+      "assunto": "Início do processo de extinção do contrato de concessão do campo de Jacumirim (Bacia do Recôncavo) por descumprimento da notificação de 12 meses para retomar a produção (parágrafo único do art. 2 da Resolução CNPE 2/2016); PDI em 180 dias",
+      "tema": ["extinção de contrato de concessão", "descomissionamento", "campo terrestre", "Bacia do Recôncavo", "fiscalização e sanções", "medição fiscal"],
+      "relator": "Symone Araújo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Determina o início do processo de extinção do contrato, a apresentação do PDI em até 180 dias, a execução do descomissionamento após aprovação pela SSO e a comunicação à seguradora da apólice de seguro garantia.",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "relatora, aprova", "ts": "2:08:56", "justificativa": "campo de pequeno porte, descumprimento reiterado do PD e dos PAPs, pedidos tardios de autorização do sistema de medição, tentativa de cessão após o prazo; coerência com a decisão 666/2025 (campo Giribatuba); apólice de garantia vigente até dezembro", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha a relatora", "ts": "2:23:54", "justificativa": "totalmente de acordo com o relato e as proposições", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha a relatora", "ts": "2:24:06", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha a relatora", "ts": "2:24:16", "justificativa": "reforça que as cláusulas 10.6 e 30.1 do contrato, além da resolução CNPE, fundamentam a rescisão", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha a relatora", "ts": "2:25:30", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "11", "ts": "2:27:18",
+      "processo": "48610.231443/2024", "interessado": "Mandacaru Energia; SDP",
+      "assunto": "Prazo adicional ao da Resolução CNPE 5/2022 para início da produção do campo de Doremi (Bacia de Sergipe), gás natural não associado; relatado em conjunto com o item 18",
+      "tema": ["prazo para retomada de produção", "gás natural", "campo terrestre", "Bacia de Sergipe", "exploração e produção"],
+      "relator": "Pietro Mendes", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Concede prazo adicional de até 60 dias para início da produção e determina que a SDP acompanhe o cronograma para a dilação não perpetuar a paralisação.",
+      "votos": [
+        {"diretor": "Pietro Mendes", "voto": "relator, aprova", "ts": "2:28:19", "justificativa": "projeto inovador de gás natural comprimido em carretas, alternativa de suprimento à Sergás; empresa agiu de forma diligente; Procuradoria (Parecer 383/2025) sem óbice, alertando contra prorrogações sucessivas", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha o relator", "ts": "2:39:20", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "2:39:30", "justificativa": "além das resoluções CNPE, dispositivos contratuais sustentam a proposta", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "2:39:57", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "2:40:07", "justificativa": "parabeniza equipe e relatoria por instrumentos que viabilizam campos de baixa rentabilidade", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "18", "ts": "2:27:45",
+      "processo": "48610.221764/2025", "interessado": "Mandacaru Energia; SBQ (Superintendência de Biocombustíveis e Qualidade de Produtos)",
+      "assunto": "Autorização excepcional e temporária para alterar a frequência de análise da qualidade do gás natural do poço 1-GALP-28-SE (campo de Doremi), de diária para semanal até 31/12/2026, em atenção à Resolução ANP 982/2025; relatado em conjunto com o item 11",
+      "tema": ["qualidade do gás natural", "autorização excepcional", "gás natural", "regulação normativa", "Bacia de Sergipe"],
+      "relator": "Pietro Mendes", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Autoriza análise semanal até 31/12/2026 com certificado de qualidade; análise diária nos primeiros cinco dias úteis; condiciona cada comercialização a certificado conforme e ao aceite formal dos consumidores industriais.",
+      "votos": [
+        {"diretor": "Pietro Mendes", "voto": "relator, aprova", "ts": "2:28:19", "justificativa": "empresa sem laboratório próprio e sem histórico operacional, precisa testar a viabilidade antes de investir em analisadores em linha; estudo ISO 10715 indica amostragem semanal aceitável a 95%", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha o relator", "ts": "2:39:20", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "2:39:30", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "2:39:57", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "2:40:07", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "12", "ts": "2:40:30",
+      "processo": "48610.211560/2025 (e 211557, 211558 e 211559/2025)", "interessado": "Petrobras e consorciadas (polo Sergipe Águas Profundas, SEAP); SDP",
+      "assunto": "Planos de desenvolvimento do polo Sergipe Águas Profundas (agulhinha, cavala, budião, palombeta etc.) e prorrogação da fase de produção dos contratos de concessão",
+      "tema": ["plano de desenvolvimento", "delimitação de campo", "prorrogação contratual", "gás natural", "águas ultraprofundas", "Bacia de Sergipe-Alagoas", "FPSO", "Petrobras"],
+      "relator": "Pietro Mendes", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova parcialmente os PDs, determinando campo único agulhinha (com cavala) e campo único palombeta (com budião sudeste), novos IPEs de jazida compartilhada em 60 dias, avaliação de redundância de compressores nos FPSOs CAP1 e CAP2 e prorrogação da fase de produção até 2055 e 2057 condicionada ao cumprimento dos itens.",
+      "votos": [
+        {"diretor": "Pietro Mendes", "voto": "relator, aprova parcialmente", "ts": "2:41:30", "justificativa": "projeto estratégico de oferta de gás (exportação superior a 15 milhões de m3/dia no pico); critérios contratual, geológico, operacional e econômico (art. 6 da Res. 17/2025); prorrogação gera cerca de 1,4 bilhão de dólares em participações e tributos e 14,5% a mais de recuperação", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha o relator", "ts": "2:57:43", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "2:58:00", "justificativa": "projeto estratégico; registra o certo ineditismo de prorrogar sem investimento ou produção efetiva e pede atenção à execução", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "2:58:43", "justificativa": "lembra precedentes de PD com prorrogação (Maromba, RD 409/2020; Atlanta, RD 241/2022) e pede que a SDP acompanhe o cronograma, dado que Maromba não foi desenvolvido", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "3:01:15", "justificativa": "destaca a importância do projeto e que aprovação parcial e ajustes de ring fence já estão consolidados na ANP", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "13", "ts": "3:01:15",
+      "processo": "48610.007176/2015 (primeiro dos cinco; números parcialmente ilegíveis)", "interessado": "Operadora com grafia incerta na legenda (Carum/Car1 Petróleo); SCL (Superintendência de Conteúdo Local)",
+      "assunto": "Pedido de ajuste de conteúdo local (compensação de itens da planilha do anexo 10) em contrato da 9ª Rodada (Bacia de Santos); bloco citado como 1037 (grafia aproximada)",
+      "tema": ["conteúdo local", "ajuste contratual", "9ª Rodada", "Bacia de Santos", "exploração e produção"],
+      "relator": "Daniel Maia", "resultado": "aprovado por quatro votos a zero (Symone Araújo ausente)",
+      "resumo_voto": "Aprova os cinco pedidos de ajuste de conteúdo local com base na cláusula 20.2 dos contratos, permitindo compensar itens da planilha com excedentes em outros itens; adota a apresentação do superintendente Thiago Grote como relato.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, aprova", "ts": "3:18:15", "justificativa": "adota o relato da SCL: pedido preventivo e de boa-fé, excepcionalidade e interesse público, precedentes de isenção (revestimento) e de afretamento de sonda, compensação entre itens tecnicamente equivalentes", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relator", "ts": "3:18:54", "justificativa": "mecanismos de flexibilidade ajudam as empresas a cumprir as regras", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha o relator", "ts": "3:19:27", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "3:19:42", "justificativa": "mecanismos de flexibilização sem engessar a execução; votação 4 a 0 com a ausência de Symone Araújo", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "14", "ts": "3:01:15",
+      "processo": "48610.007006/2015 (grafia aproximada)", "interessado": "Mesma operadora do item 13; SCL",
+      "assunto": "Pedido de ajuste de conteúdo local em contrato da 9ª Rodada (Bacia de Santos); bloco citado como 1101 (grafia aproximada); relato conjunto itens 13 a 17",
+      "tema": ["conteúdo local", "ajuste contratual", "9ª Rodada", "Bacia de Santos", "exploração e produção"],
+      "relator": "Daniel Maia", "resultado": "aprovado por quatro votos a zero (Symone Araújo ausente)",
+      "resumo_voto": "Mesma decisão do item 13: aprova o ajuste de conteúdo local.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, aprova", "ts": "3:18:15", "justificativa": "votou os cinco processos em conjunto", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relator", "ts": "3:18:54", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha o relator", "ts": "3:19:27", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "3:19:42", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "15", "ts": "3:01:15",
+      "processo": "48610.007007/2015 (grafia aproximada)", "interessado": "Mesma operadora do item 13; SCL",
+      "assunto": "Pedido de ajuste de conteúdo local em contrato da 9ª Rodada (Bacia de Santos); bloco citado como 1112 (grafia aproximada na legenda); relato conjunto itens 13 a 17",
+      "tema": ["conteúdo local", "ajuste contratual", "9ª Rodada", "Bacia de Santos", "exploração e produção"],
+      "relator": "Daniel Maia", "resultado": "aprovado por quatro votos a zero (Symone Araújo ausente)",
+      "resumo_voto": "Mesma decisão do item 13: aprova o ajuste de conteúdo local.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, aprova", "ts": "3:18:15", "justificativa": "votou os cinco processos em conjunto", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relator", "ts": "3:18:54", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha o relator", "ts": "3:19:27", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "3:19:42", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "16", "ts": "3:01:15",
+      "processo": "48610.007009/2015 (grafia aproximada)", "interessado": "Mesma operadora do item 13; SCL",
+      "assunto": "Pedido de ajuste de conteúdo local em contrato da 9ª Rodada (Bacia de Santos); bloco citado como 1165 (grafia aproximada); relato conjunto itens 13 a 17",
+      "tema": ["conteúdo local", "ajuste contratual", "9ª Rodada", "Bacia de Santos", "exploração e produção"],
+      "relator": "Daniel Maia", "resultado": "aprovado por quatro votos a zero (Symone Araújo ausente)",
+      "resumo_voto": "Mesma decisão do item 13: aprova o ajuste de conteúdo local.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, aprova", "ts": "3:18:15", "justificativa": "votou os cinco processos em conjunto", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relator", "ts": "3:18:54", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha o relator", "ts": "3:19:27", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "3:19:42", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "17", "ts": "3:01:15",
+      "processo": "número ilegível na legenda (quinto processo do relato conjunto)", "interessado": "Mesma operadora do item 13; SCL",
+      "assunto": "Pedido de ajuste de conteúdo local em contrato da 9ª Rodada (Bacia de Santos); bloco citado como 1166 (grafia aproximada); relato conjunto itens 13 a 17",
+      "tema": ["conteúdo local", "ajuste contratual", "9ª Rodada", "Bacia de Santos", "exploração e produção"],
+      "relator": "Daniel Maia", "resultado": "aprovado por quatro votos a zero (Symone Araújo ausente)",
+      "resumo_voto": "Mesma decisão do item 13: aprova o ajuste de conteúdo local.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, aprova", "ts": "3:18:15", "justificativa": "votou os cinco processos em conjunto", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relator", "ts": "3:18:54", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha o relator", "ts": "3:19:27", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "3:19:42", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "19", "ts": "3:20:15",
+      "processo": "48610.234253/2025", "interessado": "Refinaria de Petróleo Riograndense S.A.; SBQ",
+      "assunto": "Autorização para comercializar gás liquefeito de origem renovável (BioGLP) com a especificação do GLP, produzido a partir de carga vegetal no craqueamento catalítico da refinaria (primeira biorrefinaria do país)",
+      "tema": ["biocombustíveis", "GLP", "refino", "autorização excepcional", "especificação de produto", "combustíveis renováveis"],
+      "relator": "Fernando Moura", "resultado": "aprovado por quatro votos a zero (Symone Araújo ausente)",
+      "resumo_voto": "Autoriza a Riograndense a comercializar o gás liquefeito de origem renovável (nome sugerido pela SBQ, BioGLP), com a especificação do GLP (Res. 825/2020), até a publicação de resolução de especificação própria; equiparável ao GLP para comercialização.",
+      "votos": [
+        {"diretor": "Fernando Moura", "voto": "relator, aprova", "ts": "3:20:59", "justificativa": "pioneirismo e alinhamento a políticas públicas de segurança energética e ganhos ambientais; testes aprovados pela SPC; a Res. 825/2020 não prevê matéria-prima não petrolífera, exigindo autorização especial; código de produto específico para rastreabilidade", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relator", "ts": "3:28:11", "justificativa": "pede que a SBQ, ao definir a especificação, não restrinja a rota tecnológica ao propano verde e considere outras alternativas renováveis ao GLP", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "3:29:40", "justificativa": "parabeniza as áreas pela solução imediata enquanto o tema definitivo é estudado", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "3:30:03", "justificativa": "votação 4 a 0 com a ausência de Symone Araújo", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "6", "assunto": "Item 6 da sessão regulatória (conteúdo não detalhado na legenda), retirado a pedido do diretor relator Fernando Moura", "motivo": "pedido do relator; confirmado novamente por Artur Neto antes do item 7 (1:37:52)", "ts": "0:01:02"},
+    {"id": "Administrativa 1", "assunto": "Item 1 da sessão administrativa (assunto não citado)", "motivo": "retirado por Artur Neto para finalizar revisões e circular entre todos", "ts": "0:01:15"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática: nomes, números de processo e valores podem estar errados; números de processo dos itens 3, 4, 9, 10 e 13 a 17 foram reconstituídos ou estão incompletos.",
+    "Presidente da sessão: Artur Neto (grafado Artur Wats na legenda) apresenta-se como diretor-geral na abertura; ele vota por último. A fala do item 1 em ts 0:16:46, que menciona experiência na procuradoria, foi atribuída a ele com confiança media (a legenda não separa os falantes).",
+    "Symone Araújo (grafada Simone) é identificada pela abertura e saiu da reunião após o item 12; itens 13 a 17 e 19 foram votados por 4 diretores.",
+    "A operadora dos itens 13 a 17 aparece como Carum, Car1 Petróleo e Karum na legenda; nome não confirmado. Blocos citados (1037, 1101, 112/1112, 1165, 1166) são aproximados.",
+    "Votos dos itens 1, 2, 10, 12 e 13 a 17 de quem só acompanha o relator têm ts aproximado; os votos de Artur Neto foram inferidos pela fala final de cada item.",
+    "Os itens 13 a 17 foram votados em bloco; os votos foram replicados nos cinco itens, e os itens 11 e 18 também; os itens aparecem fora de ordem numérica porque 18 foi relatado com o 11.",
+    "Item 6 e item 1 da sessão administrativa foram retirados sem descrição do assunto na legenda."
+  ]
+}

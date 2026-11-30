@@ -1,0 +1,127 @@
+{
+ "meta": {
+  "video_id": "thBUOIYS8ec",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3ª Extraordinária de 2024",
+  "data": "2024-12-17",
+  "formato": "presencial/híbrido (não informado)",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente interino, inferido)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Catanant",
+   "Luiz Ricardo",
+   "Mariana Altoé"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão iniciada às 16h02 e encerrada às 16h28; 2 itens, ambos aprovados por unanimidade.",
+   "Na abertura fala-se em 16 de dezembro; o título do vídeo indica 2024-12-17 (adotado)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:30",
+   "processo": "",
+   "interessado": "ANAC (projeto prioritário de regulação responsiva)",
+   "assunto": "Propostas de resolução sobre incentivos e providências para conformidade regulatória e rito do processo administrativo sancionador, e sobre infrações e valores base de multa; revoga a Resolução 472/2018 (Consultas Públicas, tema 19 da agenda regulatória 2023/2024)",
+   "tema": [
+    "regulação normativa",
+    "regulação responsiva",
+    "fiscalização e sanções (multa, processo sancionador)",
+    "agenda regulatória",
+    "consulta pública"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova as duas resoluções, vacatio legis de 180 dias, revoga a Res. 472/2018 e aprova diretrizes e recomendações (guias, capacitação, indicadores, GRC ANAC, avaliação de resultado em até 5 anos, acompanhamento nos 6 primeiros meses); propõe elogio formal à equipe.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "0:01:40",
+     "justificativa": "AIR definiu modelo deficiente em incentivos à conformidade; 204 contribuições válidas analisadas; PFE reconheceu mérito administrativo; vacatio legis de 180 dias adequada à internalização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "voto": "acompanha o relator",
+     "ts": "0:13:35",
+     "justificativa": "destaca ganhos da Res. 472, nova dosimetria, multas proporcionais ao porte dos operadores e nova sistemática de instauração do processo sancionador",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:15:17",
+     "justificativa": "acompanha 100%; conceito evolutivo da 472, tranquilidade ao servidor, elogia a equipe",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:16:50",
+     "justificativa": "elogia equipe e o relator, que desde o início do mandato defende mecanismos de regulação responsiva; proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:17:54",
+   "processo": "",
+   "interessado": "Inframérica Concessionária do Aeroporto de Brasília S.A.",
+   "assunto": "Revisão extraordinária do contrato de concessão 001/2012 (Aeroporto Internacional de Brasília) por efeitos da pandemia de covid-19 em 2024; autorização de acordo extrajudicial",
+   "tema": [
+    "aeroportos e concessões",
+    "reequilíbrio econômico-financeiro",
+    "acordo extrajudicial / solução consensual",
+    "covid-19",
+    "Aeroporto de Brasília"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Autoriza a celebração do acordo extrajudicial proposto pela área técnica, condicionada a autorização da Procuradoria-Geral Federal e do Ministro de Portos e Aeroportos, e consulta ao MPor sobre a forma de implementação do reequilíbrio.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, aprova",
+     "ts": "0:18:10",
+     "justificativa": "adota nota técnica e análise da PFE (regularidade jurídica e vantajosidade); acordo busca pacificar revisões decorrentes da pandemia com segurança jurídica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "voto": "acompanha o relator",
+     "ts": "0:26:28",
+     "justificativa": "",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:26:31",
+     "justificativa": "",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:26:34",
+     "justificativa": "parabeniza PFE e área técnica por resolver questão contratual recorrente e dar segurança jurídica às concessões aeroportuárias",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Processos sem número na legenda.",
+  "Nomes da legenda imprecisos (Catan/Cartan = Catanant; Luiz Ricardo Nascimento = Luiz Ricardo).",
+  "Presidente da sessão não nomeado; inferido como Tiago Pereira (interino 2023-2024, nota_presidente do config) e voto atribuído com confiança média.",
+  "ts dos votos de seguidores são aproximados; ts de abertura do item 1 ≈ 0:00:30."
+ ]
+}

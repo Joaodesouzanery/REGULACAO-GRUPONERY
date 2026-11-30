@@ -1,0 +1,65 @@
+{
+  "meta": {"video_id": "JpKEePIwC_U", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "941", "data": "2025-09-01", "formato": "presencial",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente, inferido)",
+    "diretores_presentes": ["Veronica Sánchez", "Larissa Rêgo", "Ana Carolina Argolo", "Nazareno Araújo", "Marco Neves"],
+    "ausentes": ["Marcelo Medeiros"],
+    "observacoes": ["Reunião deliberativa ordinária; ata da reunião 940 aprovada.", "Larissa Rêgo toma posse e entra em exercício nesta reunião; Nazareno Araújo e Marco Neves (diretores interinos) fazem sua última reunião.", "3 itens deliberados, todos unânimes; sem pedidos de sustentação oral.", "Comunicados no encerramento: encontro das entidades reguladoras infranacionais (3 e 4 de setembro) e ICOB / encontro de comitês de bacias na semana seguinte."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:05:01",
+      "processo": "02501849/2025", "interessado": "ANA (SGE)",
+      "assunto": "Relatório de análise de contribuições (RAC, consulta pública 5/2025) e minuta de ato normativo de revisão da Resolução ANA 132/2016, que estabelece critérios complementares de classificação de barragens reguladas pela ANA",
+      "tema": ["segurança de barragens", "regulação normativa (resolução, consulta pública)", "agenda regulatória"],
+      "relator": "Ana Carolina Argolo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Consulta pública recebeu 8 contribuições de 3 participantes; áreas técnicas rejeitaram todas, sem alterações na minuta, por adequação à Resolução CNRH 241/2024 e redução de custos regulatórios; relatora aprova o RAC e a versão final do ato normativo.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relatora, aprova o RAC e a minuta", "ts": "0:11:12", "justificativa": "processo instruído conforme o manual de elaboração de atos regulatórios (Portaria ANA 477/2024)", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha a relatora", "ts": "0:12:08", "confianca": "alta"},
+        {"diretor": "Marco Neves", "voto": "acompanha a relatora", "ts": "0:12:11", "confianca": "media"},
+        {"diretor": "Larissa Rêgo", "voto": "acompanha a relatora", "ts": "0:12:15", "confianca": "media"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha a relatora", "ts": "0:12:15", "justificativa": "pediu registrar que o item cumpre a agenda regulatória", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:12:54",
+      "processo": "02502001136/2025", "interessado": "Jari Celulose, Papel e Embalagens S.A. (rio Jari, Vitória do Jari/AP)",
+      "assunto": "Alteração (renovação) de outorga de direito de uso de recursos hídricos de domínio da União para captação no rio Jari",
+      "tema": ["outorga de recursos hídricos", "captação superficial", "indústria de celulose"],
+      "relator": "Larissa Rêgo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relatoria originalmente de Marcelo Medeiros, redistribuída a Larissa Rêgo (Res. 259) após sua posse. Renovação da Res. ANA 761/2015; captação de 109 milhões de m³/ano para até 230 mil t/ano de celulose solúvel; comprometimento hídrico compatível; vigência de 10 anos; condicionantes de automonitoramento (Res. 188/2024); fábrica parada desde jul/2022. Deferimento conforme parecer técnico 965.",
+      "votos": [
+        {"diretor": "Larissa Rêgo", "voto": "relatora, defere a renovação", "ts": "0:19:39", "justificativa": "requisitos presentes conforme o parecer técnico de análise de outorga 965", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha a relatora", "ts": "0:20:24", "confianca": "baixa"},
+        {"diretor": "Marco Neves", "voto": "acompanha a relatora", "ts": "0:20:27", "confianca": "baixa"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha a relatora", "ts": "0:20:31", "confianca": "baixa"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha a relatora", "ts": "0:20:33", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:20:42",
+      "processo": "02501442/2025", "interessado": "Comando da Aeronáutica (Academia da Força Aérea; bacia do Rio Grande)",
+      "assunto": "Recurso administrativo em segunda instância para revisão e suspensão da cobrança pelo uso de recursos hídricos federais na bacia hidrográfica do Rio Grande",
+      "tema": ["cobrança pelo uso de recursos hídricos", "recursos administrativos", "bacia do Rio Grande"],
+      "relator": "Marco Neves", "resultado": "aprovado por unanimidade — recurso indeferido",
+      "resumo_voto": "Cobrança incide sobre todos os usos sujeitos a outorga, tem natureza de preço público, ANA é só gestora e repassa os valores à entidade delegatária; não há discricionariedade para suspender (NT 34 e 38/2025 da SAS, parecer PFA 108); despacho 219 da AGU divergente. Determina reforçar na comunicação a possibilidade de declarar o volume medido na DUSRH.",
+      "votos": [
+        {"diretor": "Marco Neves", "voto": "relator, indefere o recurso", "ts": "0:36:18", "justificativa": "cobrança é preço público aplicável a todos os usos outorgados; ANA não é destinatária final dos valores", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha o relator", "ts": "0:38:01", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:38:08", "confianca": "baixa"},
+        {"diretor": "Larissa Rêgo", "voto": "acompanha o relator", "ts": "0:38:08", "confianca": "baixa"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:38:08", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática sem identificação confiável de falantes; o rótulo Leonardo Góes em 0:04:11 é erro de inferência: a fala (boas-vindas e agradecimento ao ministro, saída da Secretaria Nacional de Segurança Hídrica) é de Larissa Rêgo, que acabara de tomar posse. Leonardo Góes não participou.",
+    "Presidente da sessão não é nomeado na legenda; atribuída a Veronica Sánchez por inferência (agradecimento final: presidente Verónica), confiança media.",
+    "Votos de seguidores não têm falante identificado; a ordem atribuída (itens 1, 2 e 3) é aproximada e com confiança baixa/media. No item 3 só Nazareno Araújo foi nominalmente consultado; os demais votos foram inferidos da declaração de unanimidade.",
+    "Marcelo Medeiros ausente (citado como relator original do item 2). Nazareno Araújo e Marco Neves atuavam como diretores interinos.",
+    "Números e valores da legenda (volumes, toneladas, valores da cobrança) podem estar errados; omitidos quando incertos."
+  ]
+}

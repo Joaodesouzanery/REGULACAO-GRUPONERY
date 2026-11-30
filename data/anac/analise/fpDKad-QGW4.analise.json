@@ -1,0 +1,104 @@
+{
+  "meta": {"video_id": "fpDKad-QGW4", "fonte": "legenda automática do YouTube; sem marcadores de tempo no .md, ts obtidos da transcrição JSON; ts de quem só acompanha o relator é aproximado", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "7", "data": "2024-05-14", "formato": "presencial",
+    "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente interino)",
+    "diretores_presentes": ["Tiago Pereira", "Luiz Ricardo", "Catanant", "Benevides"],
+    "ausentes": [],
+    "observacoes": ["Sétima reunião deliberativa de 2024; abertura às 15h04 de 14/05/2024 e encerramento às 16h55 (a data do vídeo/título é 15/05, mas a fala de abertura diz 14 de maio).", "5 itens de pauta e 1 extrapauta (prorrogação de prazos pela calamidade no Rio Grande do Sul).", "Item 3 (RBAC 117): pedido de vista do diretor Luiz Ricardo; item 4 (Galeão): relator vencido por 3 a 1."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:05:13",
+      "processo": "", "interessado": "Aeroportos Brasil Viracopos S.A. (ABV)",
+      "assunto": "Pedido de reconsideração/revisão contra decisão da Diretoria sobre o não recolhimento integral da contribuição variável referente às receitas brutas de 2021 (aeroporto de Viracopos, em relicitação)",
+      "tema": ["concessão de aeroporto", "Viracopos", "relicitação", "contribuição variável / outorga", "recursos administrativos", "recuperação judicial"],
+      "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade (pedido não conhecido, decisão da SRA mantida)",
+      "resumo_voto": "Relator não conhece o pedido de reconsideração: não há previsão de reconsideração contra decisão de última instância, e não há fato novo que justifique revisão (art. 65 da Lei 9.784); o segundo termo aditivo manteve a obrigação de pagar as contribuições, sem compensação prévia com a indenização. Houve sustentação oral do advogado Luan Gomes pela ABV (ver item 2, mesma sustentação para os dois processos).",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "relator, não conhece o pedido de reconsideração", "ts": "0:19:00", "justificativa": "parecer da Procuradoria: reconsideração só registra insatisfação; sem fato novo; boa-fé objetiva não violada porque a concessionária assumiu no 2º termo aditivo a obrigação de continuar pagando as contribuições; contribuição variável incide sobre a receita bruta, sem ágio", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:22:20", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:22:30", "confianca": "media"},
+        {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:22:35", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:22:50",
+      "processo": "", "interessado": "Aeroportos Brasil Viracopos S.A. (ABV)",
+      "assunto": "Pedido de reconsideração contra decisão da Diretoria sobre o não recolhimento integral da contribuição fixa de 2022 (Viracopos)",
+      "tema": ["concessão de aeroporto", "Viracopos", "relicitação", "contribuição fixa / outorga", "recursos administrativos"],
+      "relator": "Catanant", "resultado": "aprovado por unanimidade (pedido não conhecido como reconsideração nem como revisão)",
+      "resumo_voto": "Relator não conhece o pleito: sem previsão de reconsideração contra decisão final e sem fatos novos; a obrigação contratual (item 2.1 do anexo 12 do 2º termo aditivo) não foi transposta pelo plano de recuperação judicial nem pela relicitação.",
+      "votos": [
+        {"diretor": "Catanant", "voto": "relator, não conhece o pleito", "ts": "0:27:00", "justificativa": "mesmos fundamentos do parecer da Procuradoria; item 2.1 do anexo 12 e item 6.5 do plano de recuperação judicial permitem a cobrança; sem suspensão da exigibilidade", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:28:50", "confianca": "media"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:28:55", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator (presidente da sessão, vota por último)", "ts": "0:29:05", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:29:16",
+      "processo": "", "interessado": "SPO (área técnica)",
+      "assunto": "Proposta de emenda ao RBAC 117 (gerenciamento de risco de fadiga humana de tripulantes), após Consulta Pública 13/2023: apêndice para operações aeromédicas e para operadores privados (RBAC 91) em operações internacionais com jatos",
+      "tema": ["regulação normativa", "RBAC 117", "fadiga de tripulantes", "segurança operacional", "consulta pública", "transporte aeromédico", "aviação geral"],
+      "relator": "Catanant", "resultado": "pedido de vista concedido a Luiz Ricardo; deliberação suspensa",
+      "resumo_voto": "Relator vota pela aprovação da emenda nos termos da proposta da SPO (184 contribuições analisadas; retirada a obrigatoriedade de manual de fadiga para operações do apêndice E). Luiz Ricardo pede vista por dúvidas sobre operações do RBAC 91 internacionais.",
+      "votos": [
+        {"diretor": "Catanant", "voto": "relator, aprova a emenda", "ts": "0:41:55", "justificativa": "proposta resolve problemas apontados pela sociedade, análise das contribuições adequada e parecer da Procuradoria sem óbices", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "pede vista", "ts": "0:42:15", "justificativa": "elogia a área técnica, mas tem dúvidas sobre a contribuição e a operação do RBAC 91 internacional; compromete-se a trazer o mais rápido possível", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:42:37",
+      "processo": "", "interessado": "Concessionária do Aeroporto Rio de Janeiro S.A. (RIOgaleão)",
+      "assunto": "Recurso administrativo contra indeferimento de pedido de revisão extraordinária do contrato de concessão (reequilíbrio econômico-financeiro, cerca de R$ 1,445 bilhão a valores de 2021, por suposta assimetria regulatória com Santos Dumont), com questão prévia de sobrestamento por solução consensual no TCU",
+      "tema": ["concessão de aeroporto", "Galeão", "Santos Dumont", "reequilíbrio econômico-financeiro", "sistema multiaeroportos", "recursos administrativos", "solução consensual / TCU"],
+      "relator": "Benevides", "resultado": "voto divergente do Diretor-Presidente vence por 3 a 1 nos dois pontos: sobrestamento negado e recurso não provido (reequilíbrio indeferido); relator vencido",
+      "resumo_voto": "Relator votava a favor do sobrestamento e pelo indeferimento parcial do mérito, devolvendo à SRA para acompanhar discussões com o ministério setorial/TCU. Tiago Pereira divergiu: contra o sobrestamento e pelo não provimento do recurso, mantendo a decisão da SRA (riscos de demanda e novas infraestruturas alocados à concessionária, item 5.4.3 do contrato). Luiz Ricardo e Catanant acompanharam a divergência. Houve sustentação oral do advogado César Pereira pela concessionária.",
+      "votos": [
+        {"diretor": "Benevides", "voto": "relator: a favor do sobrestamento; mérito: indeferimento parcial (vencido)", "ts": "1:08:00", "justificativa": "tema exorbita a regulação e é política pública setorial; necessita enfrentamento com o ministério setorial; sobrestamento cautelar de curto prazo para discussões no TCU", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "diverge do relator: contra o sobrestamento e nega provimento ao recurso (voto vencedor)", "ts": "1:26:48", "justificativa": "ampla defesa e contraditório já garantidos; processo na agência desde dez/2022; pedido ao TCU não indica a matéria; contrato (item 5.4.3) aloca à concessionária a redução de demanda por novas infraestruturas; adota as análises da SRA, da SIA e da Procuradoria", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha a divergência: contra o sobrestamento e nega provimento", "ts": "1:34:15", "justificativa": "acompanha o diretor Tiago e a decisão da área técnica na integralidade", "confianca": "alta"},
+        {"diretor": "Catanant", "voto": "acompanha integralmente o voto do Diretor-Presidente (contra sobrestamento e contra o mérito)", "ts": "1:34:40", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "5", "ts": "1:36:05",
+      "processo": "", "interessado": "SGM (Superintendência de Governança e Meio Ambiente)",
+      "assunto": "Proposta de resolução sobre monitoramento, reporte e verificação das emissões de CO2 da aviação internacional e cálculo e cumprimento das obrigações de compensação (CORSIA), com revogação da Resolução 496/2018",
+      "tema": ["regulação normativa", "CORSIA", "emissões de CO2", "sustentabilidade", "combustível sustentável de aviação (SAF)", "consulta pública", "companhias aéreas"],
+      "relator": "Benevides", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relator aprova a proposta (15 contribuições na consulta pública, 4 acatadas), por adequação do rito e respaldo na política ambiental da ANAC; ressalva que a obrigatoriedade de SAF em voos domésticos exige incentivos.",
+      "votos": [
+        {"diretor": "Benevides", "voto": "relator, aprova", "ts": "1:38:11", "justificativa": "CORSIA obrigatório para o Brasil a partir de 2027 (fase 2); rito normativo adequado; SAF doméstico deve vir com incentivos para não prejudicar o setor", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "1:43:00", "justificativa": "parabeniza relator e equipe técnica por sistema robusto", "confianca": "alta"},
+        {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "1:43:20", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "1:43:30", "justificativa": "primeiro passo para aviação mais sustentável; custo adequado para a indústria na certificação e produção de combustíveis sustentáveis", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "extrapauta-1", "ts": "1:44:15",
+      "processo": "", "interessado": "SPL (Superintendência de Pessoal da Aviação Civil); associações ABAG e ABRAPHE (pedidos)",
+      "assunto": "Extrapauta: proposta de resolução que prorroga por 90 dias a validade de habilitações, certificados, autorizações, averbações, credenciamentos, treinamentos e exames com vencimento em abril, maio e junho de 2024, em razão do estado de calamidade pública no Rio Grande do Sul (exceto operações do RBAC 121)",
+      "tema": ["regulação normativa", "extrapauta", "calamidade pública Rio Grande do Sul", "habilitações e certificados de pessoal", "aviação geral"],
+      "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relator aprova a prorrogação por 90 dias, com ajuste para prorrogação automática a residentes no Rio Grande do Sul e registro de interesse para quem atua em assistência humanitária (item 2.4 do voto).",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "relator, aprova a prorrogação", "ts": "1:47:30", "justificativa": "apoiar operações aéreas humanitárias; simplificação com prorrogação automática para domiciliados no RS", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha na integralidade", "ts": "1:48:50", "justificativa": "destaca o trabalho dos servidores e a mobilização da aviação geral nas ações humanitárias", "confianca": "alta"},
+        {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "1:51:40", "justificativa": "cumprimenta os pilotos da aviação geral em missões de busca e salvamento", "confianca": "media"},
+        {"diretor": "Benevides", "voto": "com o relator", "ts": "1:52:23", "justificativa": "solidariedade ao povo do RS", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: nomes e números podem estar errados (ex.: Catanant/Catan, Benevides/Benevit, Thiago/Tiago); a numeração de processo não é citada na fala, logo o campo processo está vazio.",
+    "O .md preparado tem só um marcador de tempo; os ts vêm da transcrição JSON e os de votos de quem acompanha o relator são aproximados.",
+    "O diretor Luiz Ricardo é referido como Luiz Ricardo Nascimento; Benevides como Rogério Benevides; Catanant como Ricardo Catanant; todos mapeados à lista do config.",
+    "Presidente da sessão: Tiago Pereira, nomeado na fala do item 4 como Diretor-Presidente; consistente com nota_presidente (interino 2023-2024).",
+    "Ts dos votos do relator nos itens 1, 2, 3, 4 e extrapauta são estimativas por posição no texto.",
+    "Data: título e vídeo indicam 2024-05-15 (upload), mas a abertura e o item 4 indicam reunião em 14/05/2024; adotada 2024-05-14.",
+    "O resultado do item 4 em dois pontos (sobrestamento e mérito) foi registrado em um único item; ambos 3 a 1."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "meta": {"video_id": "j0xSHDNoKFE", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "925", "data": "2025-01-14", "formato": "presencial/híbrido (transmitida pelo YouTube)",
+    "presidente_da_sessao": "Ana Carolina Argolo (diretora, presidente substituta)",
+    "diretores_presentes": ["Ana Carolina Argolo", "Marcelo Medeiros", "Filipe Sampaio", "Marco Neves (diretor interino)"],
+    "ausentes": ["Veronica Sánchez (Diretora-Presidente titular; ausência inferida, pois Ana Carolina Argolo é citada como presidente substituta)"],
+    "observacoes": ["Primeira reunião deliberativa de 2025; sessão aberta às 14h40 de 14/01/2025; ata da 924ª (17/12/2024) aprovada com dispensa de leitura.", "Sem pedidos de sustentação oral.", "Última reunião deliberativa do diretor Filipe Sampaio, com homenagens ao final (procurador-geral, diretores e agradecimentos a superintendentes)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:11:21",
+      "processo": "02501.005831/2024", "interessado": "Superintendência de Regulação de Saneamento Básico (SSB)",
+      "assunto": "Dispensa de relatório de AIR e abertura de participação social (consulta interna, consulta pública e audiência) da minuta de ato normativo sobre procedimentos administrativos de ação arbitral para resolução de conflitos entre titulares, agências reguladoras ou prestadores no setor de saneamento (normas de referência da ANA)",
+      "tema": ["mediação/arbitragem", "saneamento básico", "regulação normativa", "AIR / agenda regulatória", "participação social"],
+      "relator": "Ana Carolina Argolo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Dispensa de AIR por se tratar de ato de baixo impacto (art. 4º, III, Decreto 10.411/2020), item já constante da agenda regulatória 2025-2026 (meta 9.12, previsão de publicação em junho de 2025); aprovada também a abertura de consulta interna, consulta pública e audiência. Mediação foi regulamentada separadamente (Resolução ANA 209/2024).",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relator, aprova dispensa de AIR e abertura de participação social", "ts": "0:20:50", "justificativa": "processo instruído conforme o manual de elaboração de atos regulatórios; argumentos da área proponente validados pela assessoria de qualidade regulatória e pela procuradoria", "confianca": "alta"},
+        {"diretor": "Marco Neves", "voto": "acompanha a relatora", "ts": "0:21:28", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "acompanha a relatora", "ts": "0:21:33", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha a relatora", "ts": "0:21:38", "justificativa": "destacou a importância do normativo para a universalização do saneamento e sua permanência na agenda regulatória 2025-2026", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:21:56",
+      "processo": "02501.003194/2020", "interessado": "Agência Nacional de Energia Elétrica (ANEEL) / PCH Catumbi (Rio Carinhanha, BA e MG)",
+      "assunto": "Renovação da Declaração de Reserva de Disponibilidade Hídrica (DRDH) para o aproveitamento hidrelétrico da PCH Catumbi",
+      "tema": ["outorga", "declaração de reserva de disponibilidade hídrica (DRDH)", "energia hidrelétrica", "bacia do São Francisco"],
+      "relator": "Marcelo Medeiros", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Renovação da DRDH com novo prazo de 3 anos contados de 17/06/2024, renovável por igual período, conforme minuta anexa ao parecer técnico 70/2024 da SRE com ajuste de prazo.",
+      "votos": [
+        {"diretor": "Marcelo Medeiros", "voto": "relator, favorável à renovação (condicionada à adequação da minuta quanto ao prazo)", "ts": "0:27:30", "justificativa": "manifestações das áreas competentes; análise versa sobre renovação de prazo", "confianca": "alta"},
+        {"diretor": "Marco Neves", "voto": "de acordo, acompanha o relator", "ts": "0:28:26", "justificativa": "perguntou sobre a contagem do prazo a partir da publicação; aceitou a solução proposta", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:28:50", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:29:04",
+      "processo": "02501.000375/2021", "interessado": "Engie Brasil Energia S.A. (UHE Salto Osório, Rio Iguaçu, PR)",
+      "assunto": "Alteração da vigência da outorga de direito de uso de recursos hídricos da UHE Salto Osório, de 28/09/2028 para 11/04/2031, em razão do segundo termo aditivo ao contrato de concessão 192/1998",
+      "tema": ["outorga", "energia hidrelétrica", "bacia do Rio Iguaçu"],
+      "relator": "Marcelo Medeiros", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Prorrogação da vigência da outorga para compatibilizá-la com a concessão, nos termos da minuta anexa ao parecer técnico 75/2024 da SRE.",
+      "votos": [
+        {"diretor": "Marcelo Medeiros", "voto": "relator, favorável", "ts": "0:33:00", "justificativa": "manifestações técnicas; compatibilizar vigência da outorga com a do contrato de concessão", "confianca": "alta"},
+        {"diretor": "Marco Neves", "voto": "acompanha o relator", "ts": "0:33:43", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "favorável à alteração da outorga", "ts": "0:33:50", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:34:01",
+      "processo": "02501.000027/2023", "interessado": "Companhia Energética de São Paulo (CESP) / UHE Paraibuna (SP); ato conjunto com SP Águas",
+      "assunto": "Renovação da outorga de direito de uso de recursos hídricos da UHE Paraibuna até 31/12/2025 (outorga conjunta ANA/DAEE 1037/2024)",
+      "tema": ["outorga", "energia hidrelétrica", "outorga conjunta com agência estadual (SP Águas)"],
+      "relator": "Marcelo Medeiros", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Renovação por mais um ano, até 31/12/2025, nos termos da minuta do parecer técnico 76/2024 da SRE com as adequações da SP Águas (sucessora do DAEE).",
+      "votos": [
+        {"diretor": "Marcelo Medeiros", "voto": "relator, favorável à renovação até 31/12/2025", "ts": "0:39:30", "justificativa": "manifestações da ANA e da SP Águas; operação temporária pela CESP, sem previsão de nova licitação pelo MME", "confianca": "alta"},
+        {"diretor": "Marco Neves", "voto": "de acordo com a renovação", "ts": "0:40:02", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "de acordo com a renovação", "ts": "0:40:08", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "5", "ts": "0:40:20",
+      "processo": "02501.000871/2024 (número parcial na legenda)", "interessado": "Companhia Hidro Elétrica do São Francisco (CHESF) / UHE Luiz Gonzaga (Itaparica), Rio São Francisco, Petrolândia (PE)",
+      "assunto": "Alteração da outorga 2366/2023 para aumentar a vazão máxima turbinada de 2.744,58 para 4.944,58 m3/s (motorização plena com quatro unidades adicionais, potência de 2.466 MW), visando o leilão de reserva de capacidade",
+      "tema": ["outorga", "energia hidrelétrica", "leilão de reserva de capacidade", "bacia do São Francisco"],
+      "relator": "Marcelo Medeiros", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Alteração aprovada nos termos da minuta anexa ao despacho 108/2024 da SRE; a vazão alterada só passa a valer após assinatura do termo aditivo ao contrato de concessão (se não houver êxito no leilão, permanece a vazão atual). Em debate, Marco Neves esclareceu a redação da minuta e o esforço interno para cumprir os prazos do leilão frente ao prazo regimental de 180 dias.",
+      "votos": [
+        {"diretor": "Marcelo Medeiros", "voto": "relator, favorável à alteração", "ts": "0:54:10", "justificativa": "manifestações das áreas técnicas competentes", "confianca": "alta"},
+        {"diretor": "Marco Neves", "voto": "acompanha o relator", "ts": "0:54:58", "justificativa": "antes, destacou que a redação condiciona a nova vazão ao termo aditivo e que a minuta foi elogiada por agentes do setor", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:55:05", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: números de processo, valores e nomes podem estar errados (processos 02501.005831/2024 e 02501.000871/2024 reconstituídos de forma parcial).",
+    "Presidente da sessão: a legenda não nomeia; Ana Carolina Argolo é citada como presidente substituta (Veronica Sánchez é a Diretora-Presidente em mandatos.json). Ela vota expressamente apenas como relatora no item 1; nos itens 2 a 5 conduz e proclama o resultado sem voto explícito captado, então não consta votos dela nesses itens.",
+    "Presença de Veronica Sánchez não registrada; ausência inferida.",
+    "ts de votos de quem apenas acompanha são aproximados (confiança media onde indicado).",
+    "Segunda metade da sessão (a partir de ~0:56) é só homenagem de despedida a Filipe Sampaio, sem deliberações."
+  ]
+}

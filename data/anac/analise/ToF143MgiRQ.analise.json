@@ -1,0 +1,35 @@
+{
+ "meta": {"video_id": "ToF143MgiRQ", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "13", "data": "2024-08-22", "formato": "presencial",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente interino)",
+  "diretores_presentes": ["Tiago Pereira", "Mariana Altoé", "Luiz Ricardo", "Catanant"],
+  "ausentes": [],
+  "observacoes": ["13ª Reunião Deliberativa; minuto de silêncio pelas vítimas do acidente de Vinhedo (9/8); primeira reunião de Mariana Altoé como diretora interina (vaga de Rogério Benevides).", "1 item deliberado (recurso Rio Galeão, provido por unanimidade); 1 item retirado de pauta (cautelar Porto Alegre / Fraport).", "Fim: Luiz Ricardo agradece, em nome do setor de aviação agrícola, a flexibilização de requisitos durante a tragédia no Rio Grande do Sul."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:05:21",
+   "processo": "Notificação de infração 002979/2023 (número parcialmente legível na legenda)", "interessado": "Concessionária Aeroporto Rio de Janeiro S.A. (RIOgaleão, SBGL)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância que aplicou multa (2.975 URTA) por não atingir o padrão do indicador de qualidade de serviço «custo benefício das lojas e praças de alimentação» em 2018 e 2019 (cláusula 8.4, linha D, contrato 001/ANAC/2014); sustentação oral da Dra. Carolina Fidalgo",
+   "tema": ["fiscalização e sanções (multa, auto de infração)", "recursos administrativos", "aeroportos / concessão", "indicadores de qualidade de serviço (IQS)", "sustentação oral"],
+   "relator": "Tiago Pereira", "resultado": "recurso conhecido e provido por unanimidade; multa afastada",
+   "resumo_voto": "Relator vota por conhecer e dar provimento, afastando a multa: processos paradigmas (Confins e Galeão, mesmo IQS) foram arquivados; concessionária demonstrou postura ativa (programas, monitoramento, reuniões com cessionários); sanção tem viés preventivo-pedagógico e não produziria efeito adicional; indicador subjetivo foi retirado na RPC. Luiz Ricardo pediu que a área técnica acompanhe e proponha índices de IQS mais objetivos, observação incorporada ao voto do relator.",
+   "votos": [
+    {"diretor": "Tiago Pereira", "voto": "relator, dá provimento ao recurso", "ts": "0:17:10", "justificativa": "sanção não é fim em si mesma; concessionária adotou medidas ativas e a nota baixa decorre de percepção subjetiva; penalidade não atenderia finalidade regulatória", "confianca": "media"},
+    {"diretor": "Mariana Altoé", "voto": "acompanha o relator", "ts": "0:25:53", "confianca": "alta"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator, com observação", "ts": "0:26:05", "justificativa": "indicadores subjetivos de pesquisa geram processos; pede que a área técnica trabalhe IQS mais objetivos, sobretudo os ligados a auto de infração", "confianca": "alta"},
+    {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:27:52", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [
+  {"id": "2", "ts": "0:28:16", "interessado": "Fraport Brasil (Aeroporto Internacional de Porto Alegre)", "assunto": "Proposta de medida cautelar para mitigar desequilíbrio econômico-financeiro do contrato de concessão (reconstrução do Aeroporto Salgado Filho)", "relator": "Tiago Pereira", "motivo": "Relator propôs retirada de pauta por dúvida surgida na revisão final das minutas, com compromisso de convocar reunião extraordinária o quanto antes; Luiz Ricardo e outro diretor concordaram, pedindo celeridade."}
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados (ex.: «Catanant» aparece como «Catan»; «Mariana alué» = Mariana Altoé; número do processo/notificação incompleto).",
+  "Tiago Pereira não é nomeado como presidente na legenda; atribuído por ser relator e conduzir a sessão (Diretor-Presidente interino 2023-2024), confiança media.",
+  "Nome de Luiz Ricardo Nascimento mapeado para «Luiz Ricardo» e Ricardo Catanant para «Catanant» da lista do config.",
+  "ts de votos de seguidores aproximados; no item retirado a legenda não permite atribuir com segurança o nome do segundo diretor que manifestou preocupação com celeridade (provavelmente Catanant)."
+ ]
+}

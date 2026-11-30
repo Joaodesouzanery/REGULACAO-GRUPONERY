@@ -1,0 +1,48 @@
+{
+  "meta": {"video_id": "v1evEbix_rI", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "14", "data": "2024-09-04", "formato": "presencial",
+    "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente interino, inferido)",
+    "diretores_presentes": ["Tiago Pereira", "Luiz Ricardo", "Catanant", "Mariana Altoé"],
+    "ausentes": [],
+    "observacoes": ["Sessão curta (~11 min): 1 voto-vista e 1 item extrapauta.", "Fala de abertura cita 3 de setembro; título do vídeo traz 2024-09-04; a isenção extrapauta expirava em 3/09."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:02:42",
+      "processo": "autos de infração 416, 417, 418 e 419 de 2015", "interessado": "Gol Linhas Aéreas",
+      "assunto": "Apresentação de voto-vista: recurso administrativo contra decisão de segunda instância em autos de infração (provimento parcial votado pelo relator na 9ª reunião, 25/06/2024)",
+      "tema": ["fiscalização e sanções", "recursos administrativos", "empresas aéreas"],
+      "relator": "Luiz Ricardo", "resultado": "aprovado por unanimidade (provimento parcial do recurso, conforme voto do relator)",
+      "resumo_voto": "Catanant, em voto-vista, acompanhou o relator. Mariana Altoé não votou, por ocupar a vaga do diretor Rogério Benevides, que já havia votado na 9ª reunião (art. 24 da IN 166/2020). O presidente acompanhou o relator.",
+      "votos": [
+        {"diretor": "Luiz Ricardo", "voto": "relator, aprova (provimento parcial do recurso)", "ts": "0:03:37", "justificativa": "Voto proferido na 9ª reunião; mantido.", "confianca": "media"},
+        {"diretor": "Catanant", "voto": "voto-vista: acompanha o relator", "ts": "0:03:37", "justificativa": "Após analisar bem o processo, acompanha o voto do relator.", "confianca": "alta"},
+        {"diretor": "Mariana Altoé", "voto": "não vota (impedida)", "ts": "0:04:10", "justificativa": "Ocupa a vaga de Rogério Benevides, que já votou na 9ª reunião (art. 24 da IN 166/2020).", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:04:30", "justificativa": "Acompanha o voto do relator; presidência inferida.", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "extrapauta-1", "ts": "0:05:15",
+      "processo": "não informado", "interessado": "SPL; centros de instrução de aviação civil (CIAC)",
+      "assunto": "Prorrogação até 31/12/2025 da isenção temporária (Resolução 572/2020, alterada pelas 602/2020, 618/2021 e 655/2022) que permite aos CIAC usar aeronaves experimentais em instrução prática de voo para piloto aerodesportivo (RBAC 141)",
+      "tema": ["extrapauta", "certificação / RBAC 141", "regulação normativa", "isenção temporária", "aviação esportiva"],
+      "relator": "Catanant", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Voto favorável à prorrogação, com inciso exigindo que os CIAC declarem até o fim de dezembro de 2024 que as aeronaves atendem aos critérios de aeronavegabilidade da seção 5.6 da IS 91.319-001, e melhoria redacional da SPL em parágrafo específico. A SPL segue estudando a alteração normativa.",
+      "votos": [
+        {"diretor": "Catanant", "voto": "relator, aprova", "ts": "0:05:15", "justificativa": "Isenção expiraria em 3/09; a SPL ainda precisa concluir os estudos normativos; nova condicionante de declaração de aeronavegabilidade acrescenta camada de segurança.", "confianca": "alta"},
+        {"diretor": "Mariana Altoé", "voto": "acompanha o relator", "ts": "0:10:49", "justificativa": "Acompanha o relator com a melhoria redacional proposta.", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:10:55", "justificativa": "Acompanha o voto do relator.", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:11:00", "justificativa": "Também acompanha; proclama aprovação por unanimidade. Presidência inferida.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeado na legenda: inferido como Tiago Pereira (interino 2023-2024, conforme config), confianca media.",
+    "Legenda cita Ricardo Catan e Rogério Benevides; mapeados para Catanant e Benevides da lista canônica.",
+    "Benevides citado só como já tendo votado na 9ª reunião; não presente nesta sessão.",
+    "Luiz Ricardo no item 1: voto da 9ª reunião, não repetido na sessão.",
+    "Número do processo extrapauta não consta na legenda; minutos de votos de seguidores aproximados."
+  ]
+}

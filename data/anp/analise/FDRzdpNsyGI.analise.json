@@ -1,0 +1,421 @@
+{
+ "meta": {
+  "video_id": "FDRzdpNsyGI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1172",
+  "data": "2025-11-18",
+  "formato": "videoconferência (Teams) com sessão presencial; reunião ordinária de diretoria colegiada",
+  "presidente_da_sessao": "Artur Neto (Diretor-Geral)",
+  "diretores_presentes": [
+   "Artur Neto",
+   "Pietro Mendes",
+   "Symone Araújo",
+   "Fernando Moura",
+   "Daniel Maia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "7 itens deliberados na sessão regulatória (pauta 1 a 4, C, 6 e 7), todos aprovados por unanimidade.",
+   "No item 2 o voto vencedor foi o de Pietro Mendes (8 meses), com adesão do relator; no item 7 a mudança de 60 para 90 dias partiu de Artur Neto.",
+   "Pausa de cerca de 5 minutos antes do item C."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:04",
+   "processo": "48610.214900/2020",
+   "interessado": "Superintendência de Promoção de Licitações (SPL)",
+   "assunto": "Revisão do art. 68 da Resolução ANP 969/2024 para dispensar a atualização anual de documentos de inscrição (junho) de licitantes da Oferta Permanente que já atualizaram no 1º semestre",
+   "tema": [
+    "regulação normativa (resolução)",
+    "oferta permanente de concessão",
+    "dispensa de AIR e de consulta pública",
+    "audiência pública (art. 19 da Lei 9.478/97)"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Dispensa de AIR e de consulta pública, e autorização de audiência pública sobre a minuta, com base no art. 19 da Lei 9.478/97.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:02:03",
+     "justificativa": "Proposta reduz custo para agentes e para a ANP (quem atualizou em fevereiro de 2025 teria de atualizar de novo em junho); dispensa de AIR; comenta que talvez nem fosse necessária audiência pública, mas evita nova consulta à Procuradoria e propõe autorizá-la.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "0:07:15",
+     "justificativa": "De acordo com os fundamentos; amplia direitos das empresas e diminui a burocracia do cadastramento anual.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:08:29",
+     "justificativa": "Flexibilidade que reduz a carga burocrática dos agentes.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:09:27",
+     "justificativa": "Acompanha integralmente a proposta do relator, sem comentários adicionais.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "0:10:00",
+     "justificativa": "Aprova acompanhando o relator, destacando a importância de desburocratizar procedimentos; proclama unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:10:40",
+   "processo": "48610.218931/2025",
+   "interessado": "Petrobras (UTGCA, Caraguatatuba); unidade autora SBQ",
+   "assunto": "Solicitação de adequação da Autorização ANP 279/2025 (art. 11 da Res. ANP 982/2025): comercialização de gás natural da UTGCA com teor mínimo de metano de 80% (limite geral 85%)",
+   "tema": [
+    "gás natural",
+    "especificação de gás natural / qualidade",
+    "autorização excepcional (waiver)",
+    "processamento de gás do pré-sal",
+    "Petrobras"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade, nos termos do voto apresentado em reunião por Pietro Mendes (prorrogação por até 8 meses, em vez de 12, com condicionantes)",
+   "unanime": true,
+   "resumo_voto": "Relator propôs prorrogar a autorização por até 12 meses com condicionantes; após debate, prevaleceu a proposta de Pietro Mendes: até 8 meses, plano de ação da Petrobras para adequar a UTGCA em até 3 meses, gás classificado como não conforme por conta e risco da Petrobras, e SBQ com SPC, SDP e SIM definindo em 6 meses (contados da decisão) o horizonte da obra.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, propõe 12 meses; depois adere à proposta de Pietro Mendes",
+     "ts": "0:11:43",
+     "justificativa": "Lê o relatório: Petrobras alega mudança de mix (pré-sal ~72%) e inviabilidade econômica; SPC acolheu, SDP divergiu (escolha empresarial pela postergação), SBQ recomendou 12 meses com condicionantes. Depois adere ao voto de Pietro e pede que os 6 meses contem da decisão.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "diverge do relator em parte; voto condutor (8 meses)",
+     "ts": "0:22:39",
+     "justificativa": "Quase 10 anos de autorizações excepcionais; especificação vigente há anos e Petrobras não a segue; perda de oferta de GLP e etano; variabilidade da composição prejudica a indústria; propõe prazo menor, plano de ação em 3 meses e considerando o parecer 10/2025 da SDP. Proposta final de 8 meses.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha a proposta de Pietro Mendes (adesão do relator)",
+     "ts": "0:30:35",
+     "justificativa": "Histórico desde 2007; 18 anos sem solução da Petrobras para a UTGCA; considera o parecer da SDP completo e o da SPC superficial; 12 meses é prazo longo; defende prazo menor condicionado a plano de ação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a proposta de Pietro Mendes",
+     "ts": "0:43:04",
+     "justificativa": "Tema perdura há quase duas décadas; parecer da SDP traz peso novo; autorização excepcional não deve ser usada como vem sendo; busca solução perene; adere à proposta de Pietro.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a proposta de Pietro Mendes",
+     "ts": "1:17:17",
+     "justificativa": "Havia sugerido 3 meses (Petrobras) + 3 meses (áreas) + 2 meses (diretoria) = 8 meses e a decisão de manter a especificação do gás; adere ao voto de Pietro com o ajuste de 6 meses a partir da decisão.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:17:17",
+   "processo": "48610.2011797/2023 (número como dito na legenda; incerto)",
+   "interessado": "Log Sustentável (associação); unidade autora SDL",
+   "assunto": "Pedido de reconsideração de decisão administrativa em processo de autorização para o exercício da atividade de agente de comércio exterior",
+   "tema": [
+    "recurso administrativo",
+    "autorização de atividade (comércio exterior de combustíveis)",
+    "Resolução ANP 959/2023"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (não conhecimento do pedido de reconsideração)",
+   "unanime": true,
+   "resumo_voto": "Não conhecer o pedido: a associação sem fins lucrativos não pode exercer atividade econômica organizada exigida pela Res. 959/2023 e a decisão da diretoria em sede recursal não admite novo recurso; mantém o indeferimento.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, não conhece o pedido",
+     "ts": "1:18:22",
+     "justificativa": "Natureza jurídica de associação incompatível com a atividade de intermediação na aquisição de produtos; endossado pela Procuradoria; decisão de diretoria em sede recursal não comporta recurso.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "1:20:17",
+     "justificativa": "Adere integralmente ao voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:20:31",
+     "justificativa": "Acompanha o voto, sem comentários adicionais.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:20:41",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "1:20:46",
+     "justificativa": "Acompanha o relator, inclusive pelos motivos processuais; proclama unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:20:46",
+   "processo": "48610.2298/2022 (número parcial pela legenda)",
+   "interessado": "NTS (Nova Transportadora do Sudeste); unidade autora SIM",
+   "assunto": "Recurso administrativo da NTS contra decisão da SIM que indeferiu alteração de premissas econômico-financeiras (taxa de remuneração do capital/WACC fixa) da estação de compressão ICOMP Japeri",
+   "tema": [
+    "transporte de gás natural",
+    "recurso administrativo",
+    "taxa de retorno / WACC / revisão tarifária (Res. ANP 15/2024)",
+    "autorização de construção (Res. ANP 52/2015)",
+    "processo seletivo público (Lei 14.134/2021)",
+    "NTS"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade, com ajustes propostos por Pietro Mendes",
+   "unanime": true,
+   "resumo_voto": "Indeferir o pedido da NTS (aplica-se a taxa de retorno em vigor no ciclo tarifário); determinar à SIM estudo em 60 dias sobre período de contestação e processo seletivo caso a NTS não inicie a obra; e, em 120 dias, proposta de mecanismo para assegurar a implantação dos empreendimentos autorizados (com acréscimo de Pietro: compromisso firme antes da concessão da autorização); ciclo regulatório trocado por ciclo tarifário.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, indefere o pedido da NTS",
+     "ts": "1:21:00",
+     "justificativa": "Resolução 15/2024 prevê revisão a cada 5 anos; não há base legal para fixar WACC por toda a amortização; NTS condiciona investimento a regras favoráveis, conduta diferente de TAG e TBG; ICOMP é estratégica para o abastecimento; propõe estudo de contestação e mecanismo de incentivo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator, com acréscimo",
+     "ts": "1:36:32",
+     "justificativa": "Previsibilidade vem da regra de revisão quinquenal com consulta pública; sugere que o mecanismo exija compromisso do agente antes da concessão da autorização e integração entre engenharia e economia na SIM.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator, com adesão ao acréscimo de Pietro",
+     "ts": "1:49:54",
+     "justificativa": "Regras estão postas; preocupa precedente de agente condicionar investimento autorizado a revisão de regra; a autorização gera obrigação firme sujeita a sanções.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:55:08",
+     "justificativa": "Contrária desde 25/09 a tratamento diferenciado; defende contestação e processo seletivo (arts. 11 e 12 da Lei 14.134), recomenda consulta à EPE sobre o plano integrado e mecanismos para a efetiva implantação; relatora da revisão da Res. 15/2024.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator, com os acréscimos de Pietro",
+     "ts": "2:20:54",
+     "justificativa": "Acompanha o voto do relator com as modificações de Pietro (compromisso antes da concessão; ciclo tarifário); proclama unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "2:21:30",
+   "processo": "48610.217922/2024",
+   "interessado": "Superintendência de Promoção de Licitações (SPL)",
+   "assunto": "Oferta Permanente de Concessão: atualização do edital de licitações (versão 4.03) após a Audiência Pública 9/2025, com 451 blocos exploratórios e 5 áreas com acumulações marginais",
+   "tema": [
+    "oferta permanente de concessão",
+    "edital de licitação",
+    "exploração e produção",
+    "blocos exploratórios",
+    "audiência pública",
+    "TCU"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Aprovar a versão 4.03 do edital, a nota técnica 42/2025 e tabela de acatamento, os shapefiles e coordenadas, enviar ao TCU e publicar; contribuições da audiência rejeitadas sem alteração da minuta; parecer da Procuradoria sem óbices jurídicos.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova",
+     "ts": "2:22:30",
+     "justificativa": "Atualização inclui objetos com viabilidade ambiental favorável e revisão de parâmetros, sem alterar regras de participação; recortes da ANP mais restritivos que os dos órgãos ambientais para favorecer o licenciamento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:33:53",
+     "justificativa": "Acompanha a proposta do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "2:33:59",
+     "justificativa": "De acordo com a proposta do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:34:11",
+     "justificativa": "Acompanha integralmente; destaca a importância de ao menos um ciclo anual de oferta permanente de concessão e de partilha e conclama os agentes a manifestarem interesse.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "2:34:40",
+     "justificativa": "Acompanha o relator; destaca as bacias incluídas e parabeniza SPL e Procuradoria; proclama unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "2:35:30",
+   "processo": "48610.226514/2025",
+   "interessado": "ATEM distribuidora de petróleo (nome como na legenda: ATS/ATENS); produtores FS Agrisolutions e Inpasa; unidade autora SDL",
+   "assunto": "Pedido de autorização excepcional (waiver) para cessão de espaço e armazenagem emergencial de biocombustíveis em razão da seca na região Norte em 2025",
+   "tema": [
+    "abastecimento de biocombustíveis",
+    "autorização excepcional (waiver)",
+    "cessão de espaço / compartilhamento de bases",
+    "seca na região Norte / navegabilidade",
+    "distribuição de combustíveis"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (indeferimento do pleito)",
+   "unanime": true,
+   "resumo_voto": "Indeferir o pedido por não caracterizada motivação suficiente (condições hidrológicas de 2025 menos críticas) e determinar que a SDL continue monitorando e submeta novo despacho se necessário.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, indefere o pleito",
+     "ts": "2:37:18",
+     "justificativa": "Acolhe a SDL; boletim hidrológico de 11/11 mostra vazante menos severa que em 2023 e 2024, rios Madeira e Tapajós acima das cotas mínimas; pedido foi feito só em 1º de outubro.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "2:46:09",
+     "justificativa": "Seca de 2023 foi mais grave; houve planejamento antecipado; medida excepcional traria inconvenientes de fiscalização e segregação de produto; sem alterar o voto, pondera fiscalização versus concorrência no compartilhamento de infraestrutura (2:57:14).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:47:19",
+     "justificativa": "Agradece à SDL pelo acompanhamento do abastecimento; acompanha a relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator, com ressalvas à nota técnica",
+     "ts": "2:48:07",
+     "justificativa": "Ressalva que o pedido de 2024 foi feito na mesma época (27/09, decidido em 10/10) e que a SDL poderia orientar agentes a se antecipar; sem efeito sobre a adesão.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "3:03:25",
+     "justificativa": "Ciente das dificuldades da região Norte, acompanha a relatora com base na manifestação da área técnica; proclama unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "3:03:25",
+   "processo": "48610.208332/2025 (número como dito na legenda)",
+   "interessado": "ABEDA (Associação Brasileira das Empresas Distribuidoras e Industrializadoras de Asfalto) e importadores de asfalto; unidade autora SBQ",
+   "assunto": "Solicitação de prazo adicional para importadores de asfalto cumprirem o controle de qualidade da Resolução ANP 980/2025",
+   "tema": [
+    "asfalto",
+    "controle de qualidade de produtos importados",
+    "autorização excepcional (waiver / prazo)",
+    "empresas de inspeção e laboratórios credenciados",
+    "Resolução ANP 980/2025"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade, com alteração do item 2 (60 para 90 dias) proposta por Artur Neto",
+   "unanime": true,
+   "resumo_voto": "Autorizar em caráter excepcional o cumprimento das obrigações da Res. 980/2025 em 18 meses a contar de 25/11/2025; após o credenciamento da primeira empresa de inspeção apta, prazo de 90 dias (era 60) para contratar e iniciar o controle; SBQ acompanha os laboratórios e informa a diretoria a cada 6 meses.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "3:04:44",
+     "justificativa": "Nenhuma empresa de inspeção ou laboratório está habilitado; estimativa de cerca de 18 meses para acreditação; 180 dias seriam insuficientes; 16 manifestações reafirmam dificuldades; prorrogação preferida à suspensão cautelar.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "3:23:00",
+     "justificativa": "Solução mantém a decisão regulatória e estimula investimento de laboratórios; sem opinião formada sobre mecanismos alternativos de qualidade, que podem ser estudados.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "3:27:45",
+     "justificativa": "Partilha a preocupação com custo-benefício e sugere reunião administrativa com a SBQ para avaliar alternativas, sem divergir.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator, com ajuste para 90 dias",
+     "ts": "3:30:14",
+     "justificativa": "A exigência de certificação foi pedida pelo próprio setor; faltou transição na resolução; acolhe a ampliação de 60 para 90 dias.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator, com ajuste para 90 dias (proposto por ele)",
+     "ts": "3:19:11",
+     "justificativa": "Considera 18 meses pertinente, mas propõe 90 dias em vez de 60 por dificuldades de contratação, e estudo de alternativas (aceitação de certificados internacionais) sem divergir; proclama unanimidade em 3:37:51.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números de processos parciais ou distorcidos (Simone Araújo = Symone Araújo; Daniel Maia às vezes grafado Danil/Daniel).",
+  "Presidente da sessão identificado pela fala de abertura (diretor-geral Artur Watt na legenda = Artur Neto); votos dele têm confiança media quando é só adesão; ts aproximados para quem só acompanha o relator.",
+  "Falantes inferidos pela legenda são pouco confiáveis; atribuição feita pelo contexto (chamada do presidente a cada diretor).",
+  "Item 6: nome da requerente incerto na legenda (ATENS/ATS/ATEM); item 3 e 4: números de processo incertos.",
+  "Item 4: voto de Artur Neto registrado no minuto da proclamação (2:20:54), após longa discussão em que ele também fez comentários (2:07:38).",
+  "Item 2: Artur Neto proferiu o voto final em 1:17:17; antes (0:57:20 e 1:09:31) apresentou contribuições de prazo que foram incorporadas por Pietro."
+ ]
+}

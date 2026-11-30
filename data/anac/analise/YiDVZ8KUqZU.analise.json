@@ -1,0 +1,492 @@
+{
+ "meta": {
+  "video_id": "YiDVZ8KUqZU",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "11",
+  "data": "2023-08-01",
+  "formato": "presencial/híbrido (sustentação oral por videoconferência)",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente interino)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Luiz Ricardo",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "11ª Reunião Deliberativa de 2023; abertura às 15h e encerramento às 17h08 segundo a fala; a legenda diz 1º de agosto e o vídeo está datado 2023-08-02 (data de upload).",
+   "10 itens: 2 votos-vista de Catanant, 6 recursos por fraude de horas de voo na CIVA digital e 4 itens regulatórios/contratuais."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:01",
+   "processo": "",
+   "interessado": "Jean Carlos Franco Macuco (aeronauta)",
+   "assunto": "Voto-vista de Catanant: recurso administrativo contra decisão de primeira instância em auto de infração por 77 lançamentos irregulares de voos na CIVA digital (135h42)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "auto de infração",
+    "fiscalizacao_sancoes",
+    "fraude em horas de voo (CIVA digital)",
+    "dosimetria / Resolução 472"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade (voto-vista de Catanant: reforma da decisão; suspensão de 20 dias e multa de cerca de R$ 15,4 mil)",
+   "resumo_voto": "Catanant acompanha o relator na suspensão de 20 dias, mas recalcula a multa pela metodologia de decaimento exponencial (art. 37-B da Res. 472) com ocorrências = horas fraudadas/3 (114h05, 39 condutas, F=2,15), resultando em R$ 15.388,21; os demais acompanham o voto-vista.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator; muda e acompanha o voto-vista",
+     "ts": "0:07:12",
+     "justificativa": "acompanha na integralidade o voto de Catanant (voto original do relator havia sido pela reforma, com Tiago Pereira)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "voto-vista: reforma da decisão (suspensão 20 dias; multa R$ 15.388,21)",
+     "ts": "0:02:00",
+     "justificativa": "a gravidade (fraude de horas de voo) é grave, risco à segurança da aviação civil; propõe calcular a multa pelas horas fraudadas e não pelo número de lançamentos, para harmonizar a dosimetria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:07:40",
+     "justificativa": "havia votado com o relator, mas muda diante da harmonização da dosimetria: o bem tutelado é a quantidade de tempo fraudado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o voto-vista (inferido do resultado unânime)",
+     "ts": "0:08:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:08:28",
+   "processo": "",
+   "interessado": "Kleber Ayres Bonfim (aeronauta); sustentação oral do advogado Célio Rodrigues Júnior",
+   "assunto": "Voto-vista de Catanant (com sustentação oral): recurso administrativo, auto de infração por 78 lançamentos irregulares de voos na CIVA digital (104h48)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "auto de infração",
+    "fiscalizacao_sancoes",
+    "fraude em horas de voo (CIVA digital)",
+    "dosimetria / Resolução 472",
+    "sustentação oral"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade (voto-vista de Catanant: cassação de licenças e habilitações; multa R$ 16.565,02)",
+   "resumo_voto": "Relator (Tiago Pereira) havia votado por provimento parcial; Catanant diverge: a gravidade justifica cassação de todas as licenças e habilitações (cita práticas de autoridades do Reino Unido e EUA e relatório do CENIPA); multa recalculada em R$ 16.565,02 (35 ocorrências, F=2). O advogado pediu proporcionalidade, revisão da infração continuada (Res. 472) e audiência pública.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "voto-vista: diverge do relator (cassação; multa R$ 16.565,02)",
+     "ts": "0:26:17",
+     "justificativa": "fraude de experiência de voo compromete a segurança e a boa-fé; cassação adequada mesmo para inserção de voos falsos na CIVA",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator; muda e acompanha o voto-vista",
+     "ts": "0:32:00",
+     "justificativa": "considera os motivos do voto-vista e a harmonização do julgamento de fraudes; o bem tutelado é o tempo fraudado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "muda o voto e acompanha o voto-vista",
+     "ts": "0:34:55",
+     "justificativa": "com base nos dados apresentados acompanha Catanant",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o voto-vista (inferido do resultado unânime)",
+     "ts": "0:35:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:35:32",
+   "processo": "",
+   "interessado": "Alisson (aeronauta; nome incerto na legenda)",
+   "assunto": "Recurso administrativo: 85 lançamentos irregulares na CIVA digital (142h48) e declaração de instrução cuja autenticidade foi negada",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "auto de infração",
+    "fiscalizacao_sancoes",
+    "fraude em horas de voo (CIVA digital)",
+    "dosimetria / Resolução 472"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade (provimento parcial: multa R$ 14.277,25 e cassação de licenças e habilitações)",
+   "resumo_voto": "Relator rejeita a tese de terceiro que usou a senha; recalcula a multa (26 ocorrências, F=2) e agrava a sanção restritiva para cassação, pois a fraude permitiu atuar em táxi aéreo sem a experiência mínima de 500h (RBAC 135).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provimento parcial; agrava para cassação",
+     "ts": "0:37:00",
+     "justificativa": "fraude de experiência permitiu transportar passageiros sem o requisito; degradação da segurança operacional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:43:15",
+     "justificativa": "registra tristeza com fraudes desse tipo; cassação pertinente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:43:46",
+     "justificativa": "ratifica as palavras do relator e de Catanant",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator (inferido; fala ambígua na legenda)",
+     "ts": "0:43:55",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:44:22",
+   "processo": "",
+   "interessado": "Igor Fernandes Reginato (aeronauta; grafia incerta)",
+   "assunto": "Recurso administrativo: 175 voos lançados sem correspondência (212h05) e cópia fraudulenta de diário de bordo",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "auto de infração",
+    "fiscalizacao_sancoes",
+    "fraude em horas de voo (CIVA digital)",
+    "dosimetria / Resolução 472"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade (multa R$ 23.758,79 e cassação)",
+   "resumo_voto": "Relator indefere o desconto de 50% (preclusão do art. 28 da Res. 472), recalcula a multa (72 ocorrências, F=2) e aplica cassação, invocando regulação responsiva e a gravidade da conduta (cópia falsa do diário de bordo).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provimento parcial; agrava para cassação",
+     "ts": "0:45:00",
+     "justificativa": "extrema gravidade, violação do dever de boa-fé e lealdade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:52:41",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:52:47",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator (inferido do resultado unânime)",
+     "ts": "0:52:55",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:53:13",
+   "processo": "",
+   "interessado": "SRA (Superintendência de Regulação Econômica de Aeroportos)",
+   "assunto": "Proposta de resolução sobre tarifas de armazenagem e capatazia de carga importada e a ser exportada, em substituição à Portaria 219/GC5 de 2001; submissão a consulta pública",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "tarifas aeroportuárias",
+    "armazenagem e capatazia de carga",
+    "isenção tarifária",
+    "aeroportos_concessoes"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade (consulta pública por 45 dias)",
+   "resumo_voto": "Relator ratifica a proposta da SRA, mas sugere prazo intermediário de 10 dias para a isenção tarifária (hoje 5 dias; SRA propôs 20) e notificação formal dos ministérios na consulta pública.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, favorável à consulta pública de 45 dias (isenção em 10 dias)",
+     "ts": "0:54:00",
+     "justificativa": "prazo de 5 dias veio de AIR e audiência em 2019; prazo intermediário fomenta participação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:01:47",
+     "justificativa": "relevante ouvir os órgãos beneficiados pelas isenções; critica a pauta dominada por fraudes em CIVA",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:02:42",
+     "justificativa": "carga é um dos tripés da sustentabilidade financeira dos aeroportos; convoca a sociedade a contribuir",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:03:50",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:04:25",
+   "processo": "",
+   "interessado": "Rodrigo Fernandes General (aeronauta); sindicato nacional dos aeronautas como representante",
+   "assunto": "Recurso administrativo: 43 lançamentos irregulares na CIVA digital, usados para habilitação de piloto agrícola",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "auto de infração",
+    "fiscalizacao_sancoes",
+    "fraude em horas de voo (CIVA digital)",
+    "dosimetria / Resolução 472"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade (multa R$ 11.725 e cassação)",
+   "resumo_voto": "Relator agrava a suspensão de 20 dias para cassação; multa recalculada (51 ocorrências, arbitramento sumário, F=1,85) em R$ 11.725.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, reforma a decisão (cassação; multa R$ 11.725)",
+     "ts": "1:05:30",
+     "justificativa": "experiência de voo é requisito essencial; sem ela o piloto põe em risco terceiros",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:11:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator (inferido do resultado unânime)",
+     "ts": "1:11:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator (inferido do resultado unânime)",
+     "ts": "1:11:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:11:48",
+   "processo": "",
+   "interessado": "SPO (Superintendência de Padrões Operacionais)",
+   "assunto": "Propostas finais de emendas aos RBAC 01 e 119 após consulta pública 01/2023 (certificação de operadores aéreos, PQ 4.017, definições)",
+   "tema": [
+    "regulação normativa",
+    "segurança_certificacao",
+    "RBAC 119",
+    "RBAC 01",
+    "consulta pública"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator considera as seis contribuições da CP já analisadas (nenhuma sobre o mérito), cita Embraer e Ministério da Fazenda, e entende as propostas aptas à aprovação conforme parecer da PF-ANAC.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "1:12:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:17:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:17:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "1:18:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:18:07",
+   "processo": "",
+   "interessado": "Azul Linhas Aéreas Brasileiras S.A.; Gol",
+   "assunto": "Pedido de revisão dos critérios de distribuição de slots no aeroporto Santos Dumont, temporada de inverno W23 (restrição de capacidade por diretriz do Ministério de Portos e Aeroportos)",
+   "tema": [
+    "empresas_aereas",
+    "slots",
+    "aeroporto Santos Dumont",
+    "Resolução 682/2022",
+    "aeroportos_concessoes"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator vota pela revisão: alocar slots considerando a oferta real de assentos apenas dos slots da base W22 que mantiveram histórico, aplicando os critérios de concorrência e eficiência operacional dos arts. 18 e 35 da Res. 682/2022 (shares citados: Azul Connect 0,002%, Passaredo 0,239%, Azul 24,96%, Gol 39,84%, LATAM 34,95%; legenda incerta).",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, favorável à revisão dos critérios",
+     "ts": "1:19:30",
+     "justificativa": "diretriz limita assentos semanais; eficiência operacional e concorrência preponderam; considerar oferta real de assentos dos slots com histórico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:42:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:42:44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:42:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:43:05",
+   "processo": "",
+   "interessado": "Samuel Trigo Vasques (aeronauta; grafia incerta)",
+   "assunto": "Recurso administrativo: 164 lançamentos irregulares na CIVA digital (223h20/223h30), auto de infração de 2019",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "auto de infração",
+    "fiscalizacao_sancoes",
+    "fraude em horas de voo (CIVA digital)",
+    "dosimetria / Resolução 472",
+    "prescrição"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade (multa R$ 24.248,71; suspensão de 40 dias mantida; exclusão dos registros)",
+   "resumo_voto": "Relator rejeita nulidade e prescrição; mantém a suspensão de 40 dias (diferente dos casos anteriores da sessão, as horas não foram usadas para obter licença) e recalcula a multa pela metodologia de horas/3 (75 ocorrências, F=2); determina exclusão dos lançamentos.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, reforma a decisão (multa R$ 24.248,71; mantém suspensão 40 dias)",
+     "ts": "1:45:00",
+     "justificativa": "multa excessiva inviabiliza a carreira do tripulante; usa o critério de horas fraudadas e a regulação responsiva",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:57:48",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:57:57",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:58:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:58:17",
+   "processo": "",
+   "interessado": "Concessionária do Aeroporto Internacional de Guarulhos (GRU Airport)",
+   "assunto": "Décimo termo aditivo ao contrato de concessão 002/ANAC/2012-SBGR: reprogramação do cronograma de pagamento da contribuição fixa de 2021 (acordo judicial)",
+   "tema": [
+    "aeroportos_concessoes",
+    "termo aditivo",
+    "contribuição fixa",
+    "concessão de aeroporto (Guarulhos)",
+    "acordo judicial"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator incorpora ao contrato o acordo judicial (reprogramação com efeitos retroativos a 11/01/2022; concessionária reconhece cerca de R$ 14,2 milhões de multas e juros; valor da legenda incerto), com concordância da seguradora e parecer favorável da PF-ANAC.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, favorável ao aditivo",
+     "ts": "1:59:00",
+     "justificativa": "aditivo reproduz o acordo homologado; sem óbices jurídicos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "2:04:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "2:05:00",
+     "justificativa": "reitera boa-fé e cooperação da concessionária e da ANAC no acordo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "2:05:28",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Data da reunião 2023-08-01 pela fala de abertura; a base registra 2023-08-02 (upload).",
+  "Presidente Tiago Pereira (interino 2023-2024 conforme config) é relator nos itens 2 a 5; nos demais, seu voto de acompanhamento foi inferido do resultado unânime (confiança baixa/media).",
+  "Legenda automática erra nomes: Benevides aparece como Rogério Benevides; Catanant como katanan; nomes de aeronautas (Alisson, Igor Reginato, Samuel Trigo Vasques) incertos.",
+  "Valores de multa e números de ocorrências vêm da legenda e podem conter erros.",
+  "Votos de Catanant no item 3 e de Benevides/Tiago em alguns itens não são audíveis na legenda; foram inferidos.",
+  "Minutos de quem só acompanha o relator são aproximados."
+ ]
+}

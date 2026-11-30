@@ -1,0 +1,355 @@
+{
+ "meta": {
+  "video_id": "NDl1aH4iipk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1173",
+  "data": "2025-12-08",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Artur Neto (Diretor-Geral)",
+  "diretores_presentes": [
+   "Artur Neto",
+   "Pietro Mendes",
+   "Symone Araújo",
+   "Daniel Maia",
+   "Fernando Moura"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão com cerca de 5h50; 6 itens (4 extrapauta incluídos: 2 na sessão regulatória e 2 na administrativa).",
+   "Itens 5 e 6 tratam de arguição de impedimento da Refit; no encerramento há embate entre Pietro Mendes e Daniel Maia, com pedido de apuração por Pietro Mendes.",
+   "Procurador-geral Daniel Ribeiro interveio no item 2 e no item 4 (não é diretor)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:06",
+   "processo": "48610.211953/2025",
+   "interessado": "distribuidora de combustíveis (grafia na legenda: Ciapro / Capetro / Cia Petro; incerta)",
+   "assunto": "Recurso administrativo contra decisão da SDL que negou cessão de espaço envolvendo múltiplas filiais da mesma sociedade em uma única instalação de armazenamento (Resoluções ANP 950/2023 e 960/2023); matéria retornando de pedido de vista (RD 1170, 16/10/2025)",
+   "tema": [
+    "recurso administrativo",
+    "abastecimento / distribuição de combustíveis",
+    "cessão de espaço",
+    "fiscalização e sanções (reincidência por filial)",
+    "Paulínia (SP)"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "recurso conhecido e não provido, por unanimidade (mantido o indeferimento do contrato de cessão de espaço da filial Paulínia 1)",
+   "resumo_voto": "Relator: SDL agiu de forma proporcional e motivada; parecer da Procuradoria (nota 1021/2025) confirma a interpretação sem efeito retroativo; cessões de espaço de múltiplas filiais caíram de 311 (2024) para 85 (2025), sem impacto no abastecimento; várias filiais na mesma base dificultam caracterizar reincidência e podem indicar burla (nota técnica SFI 4/2025; SDL 26/2025 aponta semelhança com fraude de ICMS).",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:01:57",
+     "justificativa": "manter indeferimento; ausência de prejuízo ao contraditório, SDL não legislou por ofício, sem efeitos retroativos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:23:57",
+     "justificativa": "reuniu-se com a empresa; argumentos de necessidade não bastam, há empresas com CNPJ único; processo sancionador fragilizado por vários CNPJ; regulamentação por ofício afastada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator, com ressalvas",
+     "ts": "0:27:24",
+     "justificativa": "concordância pragmática por ser o único caso remanescente; entende que houve interpretação nova (a partir de 21/08/2024, segundo a SDL), não decorrente de norma; sugere estudar depois a sanção de revogação entre matriz e filiais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:38:46",
+     "justificativa": "empresa não apresentou argumento técnico; contrato da outra filial vigente até 08/2026 sem impacto operacional; SIMP/DPP identificam CNPJ e instalação; mais de uma filial na mesma instalação pode burlar a reincidência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "0:47:00",
+     "justificativa": "medida interpretativa; não há motivo sólido para duas filiais na mesma base; sugere discutir em outro processo revisão da norma ou prazo de adequação",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2 (extrapauta, sessão regulatória)",
+   "ts": "0:50:34",
+   "processo": "48610.2264/2025 (número incompleto na legenda)",
+   "interessado": "Ministério de Minas e Energia (SENAI Inovação e Energias Renováveis, executor do projeto); unidade autora SDT",
+   "assunto": "Solicitação do MME de declaração de interferência prévia (DIP) sobre projeto piloto offshore, sítio de teste de aerogeradores de Areia Branca (RN)",
+   "tema": [
+    "energia eólica offshore",
+    "declaração de interferência prévia (DIP)",
+    "exploração e produção",
+    "institucional / procuradoria",
+    "Areia Branca (RN)"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade (manifestação de mérito sobre interferência, sem rotulá-la de DIP)",
+   "resumo_voto": "Pareceres técnicos SDT 2, 3 e 4/2025 não apontam sobreposição com blocos, áreas de produção ou escoamento; procurador-geral (despacho 3129/2025) entendeu possível manifestação setorial sem prévia manifestação da ANEEL; aprova-se manifestação conclusiva, de natureza setorial e não autorizativa, comunicada ao MME.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova",
+     "ts": "0:51:18",
+     "justificativa": "competência técnica própria da ANP; projeto experimental e de pesquisa; art. 20 da LINDB; sem criar precedente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente",
+     "ts": "1:14:13",
+     "justificativa": "elogia relato e esclarecimentos do procurador-geral",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:14:39",
+     "justificativa": "parabeniza solução encontrada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente",
+     "ts": "1:15:04",
+     "justificativa": "manifestação estritamente técnica, não é DIP nem tem caráter autorizativo; não substitui regulamentação da Lei 15.097/2025",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "1:20:26",
+     "justificativa": "agradece o esforço das áreas",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3 (extrapauta, sessão regulatória)",
+   "ts": "1:21:12",
+   "processo": "48610.229121/2024",
+   "interessado": "SBQ (Superintendência de Biocombustíveis e Qualidade de Produtos)",
+   "assunto": "Regulamentação do Certificado de Garantia de Origem de Biometano (CGOB): aprovação da nota técnica de regulação 4/2025, dispensa de AIR, consulta pública de 20 dias e audiência pública sobre minuta de resolução (certificação, agentes certificadores, emissão primária, escrituradores e registradoras)",
+   "tema": [
+    "biometano",
+    "Combustível do Futuro",
+    "regulação normativa (consulta pública, AIR dispensada)",
+    "sustentabilidade / descarbonização",
+    "gás natural"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prazo curto do Decreto 12.614/2025 justifica dispensa de AIR (art. 4, I, Decreto 10.411/2020), com avaliação de resultado regulatório em até 3 anos, e consulta pública de 20 dias seguida de audiência.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova",
+     "ts": "1:32:09",
+     "justificativa": "adota apresentação da SBQ como relatório; prazos do decreto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a proposta",
+     "ts": "1:34:46",
+     "justificativa": "reconhece o esforço da SBQ",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a proposta",
+     "ts": "1:35:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente",
+     "ts": "1:36:21",
+     "justificativa": "concorda com consulta de 20 dias pela urgência do decreto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:38:46",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4 (sessão regulatória)",
+   "ts": "1:40:32",
+   "processo": "48610.218243/2024",
+   "interessado": "COPAP Produtos de Petróleo Ltda.; unidade autora D2 (diretoria do relator)",
+   "assunto": "Revogação definitiva das autorizações da COPAP (formulação de gasolina, terminal terrestre, comércio exterior), convertendo a revogação cautelar de 26/07/2024; pauta apontava devolução à SFI da competência para julgar quatro processos sancionadores avocados (RD 602/2024)",
+   "tema": [
+    "fiscalização e sanções",
+    "revogação de autorização por interesse público",
+    "batedeira clandestina / formulação de combustíveis",
+    "abastecimento / distribuição de combustíveis",
+    "avocação de processos"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (5 votos): revogação definitiva das autorizações da COPAP e mantida a competência da diretoria sobre os quatro processos sancionadores avocados",
+   "resumo_voto": "Relator confirma a revogação com base na nota técnica conjunta 18/2025 (SDL, SFI, SPC, SBQ): produto DAX FP80 incompatível com formulação de gasolina por mistura mecânica, uso de GLP, batedeira clandestina em Jacuípe (BA), estoques declarados muito acima da tancagem. Inicialmente propunha devolver os sancionadores à SFI; após debate e consulta ao procurador-geral, retira a devolução.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, revogação definitiva; retira a proposta de devolução à SFI",
+     "ts": "2:06:22",
+     "justificativa": "natureza não sancionatória da revogação; acompanha a nota técnica conjunta; dúvida sobre avocação superada com orientação do procurador-geral; depois adere ao dispositivo de Pietro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "revogação definitiva e manutenção da competência da diretoria (voto divergente/complementar quanto à devolução)",
+     "ts": "2:28:09",
+     "justificativa": "revogação não vinculada aos processos sancionadores; diretoria deve uniformizar entendimento; duplo grau não é exigido em processo administrativo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha: revogação definitiva e manutenção da avocação",
+     "ts": "2:50:12",
+     "justificativa": "motivações da cautelar se comprovaram; sem benefício em devolver processos à área técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator: revogação definitiva e manutenção da competência",
+     "ts": "2:57:53",
+     "justificativa": "conjunto probatório grave; revogação por interesse público não é sanção; manter competência preserva coerência e estabilidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o voto de Pietro Mendes (dispositivo: revogação definitiva e manutenção da competência)",
+     "ts": "3:09:00",
+     "justificativa": "adere aos argumentos dos colegas; debate sobre incluir ou não no dispositivo a manutenção da competência",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5 (extrapauta, sessão administrativa)",
+   "ts": "3:31:41",
+   "processo": "48610.225583/2025",
+   "interessado": "Refinaria de Petróleo de Manguinhos (Refit)",
+   "assunto": "Arguições de impedimento e suspeição da Refit em face do diretor Pietro Mendes (fiscalização de 25-26/09/2025 e interdição); retorno de vista do diretor Fernando Moura (RD 1171, 06/11/2025)",
+   "tema": [
+    "impedimento e suspeição",
+    "fiscalização e sanções",
+    "refino / Refit",
+    "institucional (diretor de referência)"
+   ],
+   "relator": "Artur Neto",
+   "resultado": "arguições rejeitadas por unanimidade (4 votos a 0; Pietro Mendes, arguido, não votou)",
+   "resumo_voto": "Relator rejeitou as arguições na RD 1171. Notícia-crime e ação indenizatória não configuram litígio do art. 18, III da Lei 9.784; vínculo anterior com a Petrobras não impede o exercício do mandato.",
+   "votos": [
+    {
+     "diretor": "Artur Neto",
+     "voto": "relator, rejeita as arguições",
+     "ts": "4:44:22",
+     "justificativa": "voto proferido na RD 1171; ressalta que o ato fiscalizatório correu regularmente e diverge de Fernando sobre fragilização da fiscalização",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "rejeita as arguições (voto na RD 1171)",
+     "ts": "3:31:41",
+     "justificativa": "voto anterior citado pelo relator",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "voto-vista, rejeita as arguições",
+     "ts": "3:33:40",
+     "justificativa": "ausência de hipótese legal; faz ressalvas sobre ordem de serviço, sigilo e atuação dos diretores de referência na fiscalização e nas declarações à imprensa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "rejeita as arguições, com complemento crítico ao voto-vista",
+     "ts": "4:05:09",
+     "justificativa": "acompanha a rejeição; critica voto de Fernando por avançar sobre mérito e conduta dos servidores; antecipa pontos do item seguinte",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "não votou (arguido)",
+     "ts": "3:31:41",
+     "justificativa": "impedido de votar na própria arguição",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6 (extrapauta, sessão administrativa)",
+   "ts": "4:56:10",
+   "processo": "48610.225583/2025",
+   "interessado": "Refinaria de Petróleo de Manguinhos (Refit)",
+   "assunto": "Arguições de impedimento e suspeição da Refit em face da diretora Symone Araújo (mesmo processo; notícia-crime e ação indenizatória)",
+   "tema": [
+    "impedimento e suspeição",
+    "fiscalização e sanções",
+    "refino / Refit"
+   ],
+   "relator": "Artur Neto",
+   "resultado": "arguições rejeitadas por unanimidade (4 votos a 0; Symone Araújo, arguida, não votou)",
+   "resumo_voto": "Relator e Pietro Mendes já haviam votado pela rejeição; Fernando Moura aplica os mesmos fundamentos do item anterior.",
+   "votos": [
+    {
+     "diretor": "Artur Neto",
+     "voto": "relator, rejeita as arguições",
+     "ts": "4:56:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "rejeita as arguições",
+     "ts": "4:56:10",
+     "justificativa": "voto citado pelo relator",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "rejeita as arguições",
+     "ts": "4:58:55",
+     "justificativa": "não há hipótese legal de impedimento ou suspeição; fundamentos idênticos ao caso de Pietro Mendes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "rejeita as arguições",
+     "ts": "5:00:09",
+     "justificativa": "mantém a conclusão do item anterior",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "não votou (arguida)",
+     "ts": "4:56:10",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com nomes trocados: Artur Neto aparece como «Artur Wat», Symone Araújo como «Simone», Cecchi/Ciapro/Capetro para a distribuidora do item 1.",
+  "Presidente da sessão inferido: Artur Neto é o Diretor-Geral e conduz e vota por último; ts do voto dele aproximados (itens 1 e 4 confiança média).",
+  "Item 1: Fernando Moura e Daniel Maia votam no mesmo bloco de legenda; ts por estimativa.",
+  "Item 2: número do processo truncado na legenda.",
+  "Item 4: o rótulo de falante na legenda atribui a Artur Neto o voto de Daniel Maia (2:06:22 a 2:28); atribuição feita pelo conteúdo.",
+  "Itens 5 e 6: votos de Artur Neto e Symone Araújo (item 5) e de Artur Neto e Pietro Mendes (item 6) foram proferidos na RD 1171 e apenas citados; ts aproximados.",
+  "Os votos de Daniel Maia em 5:00:09 mencionam dúvida sobre a arguição relativa a Pietro Mendes (participação no conselho da Petrobras) resolvida acompanhando a manifestação do próprio diretor."
+ ]
+}

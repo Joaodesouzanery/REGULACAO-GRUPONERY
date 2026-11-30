@@ -1,0 +1,252 @@
+{
+ "meta": {
+  "video_id": "4qTzgtoARjc",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "2",
+  "data": "2024-02-06",
+  "formato": "presencial",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente interino)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Luiz Ricardo",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "2ª Reunião Deliberativa de 2024; início 15h01, encerramento 15h43.",
+   "4 itens de pauta mais 1 extrapauta; todos unânimes."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:05:47",
+   "processo": "",
+   "interessado": "TBA Tecnologia Brasileira de Aeronáutica / DAB Aviação Ltda. (Edilson Ribeiro Filho e outro)",
+   "assunto": "Apresentação de voto-vista do Diretor-Presidente em recurso administrativo contra decisão de primeira instância em julgamento de autos de infração",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (auto de infração)"
+   ],
+   "relator": "Catanant",
+   "resultado": "voto do relator aprovado por unanimidade (recurso interposto não provido, conforme voto do relator na 19ª RD de 05/12/2023)",
+   "resumo_voto": "Em voto-vista, o Diretor-Presidente acompanha integralmente o relator, sem alterações; demais diretores mantêm seus votos.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "voto-vista: acompanha integralmente o relator",
+     "ts": "0:06:40",
+     "confianca": "alta",
+     "justificativa": "Após análise detida dos autos, não tem alteração a fazer ao voto do relator."
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "relator, mantém o voto",
+     "ts": "0:07:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "mantém o voto",
+     "ts": "0:07:07",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "mantém o voto",
+     "ts": "0:07:16",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:07:30",
+   "processo": "",
+   "interessado": "SPO (Superintendência de Padrões Operacionais); empresas aéreas RBAC 121; IATA",
+   "assunto": "Proposta de resolução que revoga a Resolução 18/2008 e a Decisão 38/2010 (obrigatoriedade de registro no programa IOSA da IATA para empresas aéreas regulares internacionais sob o RBAC 121)",
+   "tema": [
+    "regulação normativa (resolução)",
+    "segurança operacional",
+    "empresas aéreas",
+    "concorrência"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Revoga a obrigatoriedade do IOSA, que passa a ser recomendação da ANAC; CP 6/2020 teve 19 contribuições. Riscos apontados: monopólio de acreditação, dupla auditoria, custo e barreira de entrada a operadores nacionais em rotas internacionais. Recomenda que a SPO considere a adesão voluntária no planejamento da vigilância e negocie memorando de entendimento com a IATA.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova a revogação",
+     "ts": "0:07:40",
+     "confianca": "alta",
+     "justificativa": "Exigência cria problemas concorrenciais sem ganho de segurança; adesão passa a ser recomendação, com uso na vigilância baseada em risco."
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:13:30",
+     "confianca": "alta",
+     "justificativa": "Enfatiza promover a certificação IOSA sem exigência obrigatória, informando operadores dos benefícios."
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "aprova na totalidade",
+     "ts": "0:14:05",
+     "confianca": "alta",
+     "justificativa": "Não se retira requisito, aperfeiçoa-se a modelagem; voluntariedade dentro da regulação responsiva valoriza o IOSA."
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:15:00",
+     "confianca": "media",
+     "justificativa": "Trata-se de correção e melhoria da forma responsiva de diálogo com o programa, com auditorias baseadas em risco."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:16:04",
+   "processo": "",
+   "interessado": "SPO; aeroportos de Santos Dumont e Congonhas",
+   "assunto": "Consulta pública (45 dias) sobre emenda ao RBAC 121 e revogação das IAC 3130, 121-1296 e 121-1013 (operação em aeródromos especiais; mantém proibição de uso da pista auxiliar 17L/35R de Congonhas para aeronaves RBAC 121)",
+   "tema": [
+    "regulação normativa (resolução, consulta pública)",
+    "aeroportos",
+    "segurança operacional",
+    "Congonhas",
+    "Santos Dumont"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade, com audiência pública presencial/virtual adicional",
+   "resumo_voto": "Decreto 10.139/2019 exige consolidação normativa; IS 121-020 substitui as IAC. Por conservadorismo, mantém-se na proposta a proibição da pista auxiliar de Congonhas, a ser discutida na consulta. Após sugestão de Luiz Ricardo, o relator incorpora audiência pública com empresas que operam em Congonhas.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova consulta pública e incorpora audiência pública",
+     "ts": "0:21:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator; sugere audiência pública",
+     "ts": "0:23:00",
+     "confianca": "alta",
+     "justificativa": "Propõe sessão presencial/virtual focada nas empresas que operam em Congonhas, além da consulta documental."
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "aprova",
+     "ts": "0:24:00",
+     "confianca": "media",
+     "justificativa": "Congonhas tem regulação própria; a proposta moderniza mitigações e pode receber críticas na consulta."
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:25:25",
+     "confianca": "alta",
+     "justificativa": "Aplaude a iniciativa: mais transparência e discussão; concorda com a audiência."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:26:01",
+   "processo": "",
+   "interessado": "SIA (Superintendência de Infraestrutura Aeroportuária); operadores de aeródromo",
+   "assunto": "Resoluções sobre constituição do operador de aeródromo, utilização de aeródromos civis e cadastro na ANAC; emendas aos RBAC 01, 107, 120, 155 e 161; alteração das Resoluções 153/2010 e 158/2010 (aeródromos de uso público e de uso privativo)",
+   "tema": [
+    "regulação normativa (resolução)",
+    "aeroportos",
+    "aeródromos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Regras deixam de se basear em aeródromo público/privado e passam a uso público/privativo, com cadastro vinculado (homologação/registro), fim do prazo de 10 anos e da autorização prévia; tipificações e multas escalonadas; CP 7/2023 teve 4 contribuições. Recomenda comunicação ao setor e atualização das informações aeronáuticas.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova",
+     "ts": "0:28:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:35:35",
+     "confianca": "alta",
+     "justificativa": "Parabeniza a área técnica pelo trabalho extenso."
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:35:46",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:35:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta-1",
+   "ts": "0:36:21",
+   "processo": "",
+   "interessado": "Inframérica (ACI do Brasil S.A. como sucessora); Zurich Airport; aeroporto de São Gonçalo do Amarante",
+   "assunto": "Extrapauta: termo de rescisão amigável do Contrato de Concessão 001/2011 do aeroporto de São Gonçalo do Amarante, após relicitação (novo contrato 004/2023)",
+   "tema": [
+    "concessão de aeroporto",
+    "relicitação",
+    "aeroportos"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Extinção do contrato de 2011 tem como marco o fim do estágio 2 da fase 1 do contrato de 2023; antes da assinatura deve-se certificar a pessoa jurídica titular (ACI do Brasil) e a ausência de pendências. Último ato formal da primeira relicitação.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova",
+     "ts": "0:37:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:45:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:45:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:46:00",
+     "confianca": "alta",
+     "justificativa": "Último ato formal da primeira e única relicitação já feita; parabeniza equipe técnica, procuradoria e as duas concessionárias, sem litígio."
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Números de processo não ditos na sessão; campo vazio.",
+  "Presidente Tiago Pereira não nomeado na legenda; atribuído por mandatos (interino 2023-2024), confiança media onde inferido.",
+  "Nomes na legenda: «Ricardo Catan» = Catanant; «Luiz Ricardo Nascimento» = Luiz Ricardo; «Rogério Benevides» = Benevides.",
+  "Marcadores de tempo do .md escassos; ts obtidos da transcrição e aproximados para quem acompanha o relator.",
+  "Item 1: resultado (não provimento) inferido da fala de que o relator votou pelo recurso interposto; legenda ambígua."
+ ]
+}

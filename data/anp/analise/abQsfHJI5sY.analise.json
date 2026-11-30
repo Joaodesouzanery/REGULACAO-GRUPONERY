@@ -1,0 +1,67 @@
+{
+  "meta": {"video_id": "abQsfHJI5sY", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1170", "data": "2025-10-16", "formato": "videoconferência (Teams) com transmissão ao vivo",
+    "presidente_da_sessao": "Artur Neto (Diretor-Geral)",
+    "diretores_presentes": ["Artur Neto", "Symone Araújo", "Daniel Maia", "Fernando Moura", "Pietro Mendes"],
+    "ausentes": [],
+    "observacoes": ["Pauta curta: 3 itens regulatórios. Item 1 aprovado por unanimidade; item 2 aprovado por unanimidade com acréscimo ao dispositivo; item 3 teve pedido de vista (Daniel Maia, com adesão de Artur Neto).", "Estreia do superintendente de Governança e Estratégia Raphael Moura (SGE) em reunião de diretoria (cumprimentado; não é diretor).", "Após a sessão regulatória: comunicados de Pietro Mendes (operações Alquimia e Primos contra adulteração de combustíveis/metanol) e de Symone Araújo (espectrofotômetro FTIR, audiência pública da revisão da Res. ANP 15/2014 sobre tarifas de transporte, 5º ciclo da Oferta Permanente de Concessão com R$ 989 milhões de bônus, 3º ciclo da Oferta Permanente de Partilha em 22/10/2025). Encerrada por volta de 1:55."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:08",
+      "processo": "48610.2195/2022", "interessado": "CPT (Centro de Pesquisa e Análise Tecnológica) / GT de Hidrogênio da ANP",
+      "assunto": "Aprovação do documento «Hidrogênio de baixa emissão de carbono: manual para solicitação de autorizações» (caráter apenas orientativo; regulação experimental, Lei 14.948/2024) e determinação de que o GT divulgue que a ausência de documento listado não impede autorização excepcional",
+      "tema": ["hidrogênio de baixa emissão de carbono", "transição energética", "regulação experimental / sandbox", "autorização excepcional", "regulação normativa"],
+      "relator": "Fernando Moura",
+      "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relator votou por aprovar o manual (item 1) e determinar que o GT destaque nos meios próprios que o manual é só orientador e que a falta de documento listado não obsta autorização excepcional (item 2), com base no despacho 2527/2025 da Procuradoria. O item já voltava de pedido de vista na reunião de 05/09/2025. Todos acompanharam.",
+      "votos": [
+        {"diretor": "Fernando Moura", "voto": "relator, aprova", "ts": "0:35:23", "justificativa": "Manual tem caráter orientativo e não normativo, conforme despacho 2527/2025 do procurador-geral; serve de trilha ao mercado e organiza a informação interna; GT seguirá com entregas intermediárias.", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relator", "ts": "0:41:34", "justificativa": "Adere integralmente ao voto do relator; destaca a expectativa do decreto regulamentador e o papel do hidrogênio, inclusive natural e fertilizantes.", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "0:43:28", "justificativa": "Manual dá norte a equipes e agentes sem virar checklist; regulação experimental e projetos-piloto aceleram a regulação, como em CCS, GNL/biometano para frotas e especificação de biometano.", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "0:50:14", "justificativa": "Acompanha integralmente; entregas parciais são produtivas; manual indica a porta de entrada e usa regulação experimental (art. 12 da Lei 14.948/2024); procuradoria viu viabilidade jurídica.", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "1:04:07", "justificativa": "Pediu o parecer jurídico anteriormente; sendo estritamente orientativo, pode-se avançar, ressalvando a necessidade futura de regulamentação; proposta aprovada por unanimidade.", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "1:04:07",
+      "processo": "48610.234914/2023", "interessado": "Brasil Refinarias Ltda. (100% do contrato; Águila Energia e Participações indicada como possível adquirente)",
+      "assunto": "Perda de eficácia da prorrogação contratual da fase de produção do campo de Jiribatuba (Giribatuba), Bacia de Camamu (Bahia); contrato de concessão 48610.009282/2005",
+      "tema": ["exploração e produção", "campo marginal", "perda de eficácia de prorrogação", "descomissionamento", "seguro-garantia", "fiscalização e sanções"],
+      "relator": "Fernando Moura",
+      "resultado": "aprovado por unanimidade, com acréscimo ao dispositivo (item 4) determinando à SDP avaliar a instauração de processo sancionador",
+      "resumo_voto": "Prorrogação fora condicionada à retomada da produção; fiscalização de maio/2024 constatou nenhum poço produzindo e não houve vendas. Voto: declarar perda de eficácia da prorrogação, determinar execução do programa de descomissionamento e comunicar a seguradora da apólice de seguro-garantia. Daniel Maia sugeriu apuração de infração; acolhido por Fernando no dispositivo.",
+      "votos": [
+        {"diretor": "Fernando Moura", "voto": "relator, aprova", "ts": "1:06:51", "justificativa": "Empresa descumpriu condição para a prorrogação (retomada da produção); procuradoria sem óbices; propõe também incluir no item 4 determinação à SDP para avaliar a pertinência de processo sancionador.", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relator", "ts": "1:12:52", "justificativa": "Integralmente de acordo; importante a perda de eficácia, o descomissionamento e a execução da apólice.", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "1:13:43", "justificativa": "Perda de eficácia e descomissionamento são obrigações contratuais, não sanção; vê infração gravíssima (não produzir nem entregar notas de venda) e pede providência sancionatória; defende atuação firme da agência quanto à produção.", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "1:15:24", "justificativa": "Acompanha integralmente e faz suas as palavras de Daniel Maia; já havia recomendado à SDP refletir sobre processo sancionador.", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "1:16:30", "justificativa": "Acompanha, com os acréscimos de Daniel Maia e Symone Araújo; propôs registro sem pré-julgamento; ao final aceitou a redação do relator no dispositivo e declarou aprovado por unanimidade.", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "1:23:22",
+      "processo": "48610.211953/2025", "interessado": "CIAPTR Distribuidora de Combustíveis Ltda. (nome pela legenda; incerto)",
+      "assunto": "Recurso administrativo contra decisão que negou cessão de espaço envolvendo múltiplas filiais de uma mesma sociedade em uma única instalação de armazenamento (Resoluções ANP 960/2023 e 950/2023); unidade: SDL",
+      "tema": ["recurso administrativo", "distribuição de combustíveis", "cessão de espaço em armazenamento", "pedido de vista"],
+      "relator": "Pietro Mendes",
+      "resultado": "pedido de vista (Daniel Maia, com adesão de Artur Neto); sem relato nem voto; prazo de 30 dias",
+      "resumo_voto": "Daniel Maia pediu vista por considerar que o caso discute aplicação geral da norma e que os argumentos o fizeram refletir; o relator dispensou o relato. Artur Neto aderiu ao pedido.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "pede vista", "ts": "1:24:41", "justificativa": "Matéria discute aplicação geral da norma; supervisionou a SDL na época da vinculação; pede 30 dias para interagir com os colegas e formar posição.", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "relator, sem relato (aceita a vista)", "ts": "1:25:48", "justificativa": "Já havia conversado com Daniel; dispensa relato por celeridade e considera importante o aprofundamento.", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "adere ao pedido de vista", "ts": "1:26:34", "justificativa": "Adere para melhor análise, pois os autos chegaram muito próximos da sessão; vista em nome de Daniel Maia e dele.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: o Diretor-Geral aparece como «Artur Wat»/«Tur»; mapeado para Artur Neto (alias do config); Symone Araújo aparece como «Simone Araújo».",
+    "Item 3: perguntados se aderiam à vista, um diretor respondeu «de minha parte, não» (1:26:31), sem identificação clara na legenda (possivelmente Fernando Moura ou Symone Araújo); os votos de Fernando Moura e Symone Araújo não foram registrados no item 3.",
+    "Item 3: nome da recorrente (CIAPTR) incerto na legenda; número do processo e resoluções conforme a legenda.",
+    "Item 2: nome do campo escrito Giribatuba/Jiribatua na legenda; número do contrato e do processo conforme a legenda.",
+    "Presidente da sessão: Artur Neto identificado pela abertura e pela condução; o voto dele nos itens 1 e 2 vem após os demais, com ts aproximado (confiança media).",
+    "Os falantes inferidos pelos marcadores {..} do .md são pouco confiáveis; a atribuição dos votos segue o texto falado."
+  ]
+}

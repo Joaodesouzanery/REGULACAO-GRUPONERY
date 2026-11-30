@@ -1,0 +1,110 @@
+{
+  "meta": {"video_id": "YoKkUr4L-ms", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "927", "data": "2025-02-04", "formato": "presencial/transmitida (não especificado)",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente, inferida)",
+    "diretores_presentes": ["Veronica Sánchez", "Nazareno Araújo", "Ana Carolina Argolo"],
+    "ausentes": [],
+    "observacoes": ["Ata da 926ª aprovada sem considerações; sem comunicados.", "Sem pedidos de sustentação oral. Itens em dois blocos: DB1-DB2 e DB3-DB7, todos relatados por Nazareno Araújo.", "Encerrada em 4/2/2025."]
+  },
+  "itens": [
+    {
+      "id": "DB1", "ts": "0:01:41",
+      "processo": "02501.000433/2023", "interessado": "Fazenda Dois Rios Ltda",
+      "assunto": "Outorga de direito de uso de recursos hídricos de domínio da União para captação no Rio Javaés, irrigação, Lagoa da Confusão (TO), pela abordagem de outorga com gestão por garantia e prioridade (OGP)",
+      "tema": ["outorga", "irrigação", "outorga por garantia e prioridade (OGP)", "Rio Javaés / Tocantins"],
+      "relator": "Nazareno Araújo", "resultado": "aprovado por unanimidade (em bloco com DB2)",
+      "resumo_voto": "Deferimento da outorga com condicionante de eficiência (70%) para grandes áreas irrigadas; comprometimento hídrico coletivo anual de 30,60%; ato anterior perdeu validade, tratado como novo pedido; Resolução ANA 206/2024.",
+      "votos": [
+        {"diretor": "Nazareno Araújo", "voto": "relator, aprova", "ts": "0:08:20", "justificativa": "com base nas manifestações técnicas, favorável à emissão das outorgas por garantia e prioridade", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:08:20", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator (presidente da sessão)", "ts": "0:08:23", "justificativa": "destaca que processos pendentes há quase dois anos puderam ser destravados pela nova modalidade OGP definida no ano anterior", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "DB2", "ts": "0:01:58",
+      "processo": "02501.005544/2023", "interessado": "São Miguel Incorporações e Participações S.A.",
+      "assunto": "Outorga de direito de uso de recursos hídricos de domínio da União para captação no Rio Javaés, irrigação, Lagoa da Confusão (TO), por OGP",
+      "tema": ["outorga", "irrigação", "outorga por garantia e prioridade (OGP)", "Rio Javaés / Tocantins"],
+      "relator": "Nazareno Araújo", "resultado": "aprovado por unanimidade (em bloco com DB1)",
+      "resumo_voto": "Deferimento com condicionante de eficiência; comprometimento hídrico coletivo anual de 22,90%; disponibilidade hídrica atestada.",
+      "votos": [
+        {"diretor": "Nazareno Araújo", "voto": "relator, aprova", "ts": "0:08:20", "justificativa": "mesmos fundamentos técnicos do DB1", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:08:20", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator (presidente da sessão)", "ts": "0:08:23", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "DB3", "ts": "0:08:37",
+      "processo": "02100.002469/2024", "interessado": "Imperador Agroindustrial de Cereais S.A.",
+      "assunto": "Outorga para captação no Rio Javaés, irrigação, Pium (TO), por OGP; outorga anterior vencida, tratada como novo pedido; prazo de 20 anos",
+      "tema": ["outorga", "irrigação", "outorga por garantia e prioridade (OGP)", "Rio Javaés / Tocantins"],
+      "relator": "Nazareno Araújo", "resultado": "aprovado por unanimidade (bloco DB3-DB7)",
+      "resumo_voto": "Comprometimento coletivo anual de 84,30%; deferimento.",
+      "votos": [
+        {"diretor": "Nazareno Araújo", "voto": "relator, aprova", "ts": "0:15:10", "justificativa": "favorável às cinco outorgas com base nos pareceres técnicos", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:15:30", "justificativa": "reforça o compromisso da ANA em criar novas formas de conceder outorga em bacias comprometidas; parabeniza a equipe", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator (presidente da sessão)", "ts": "0:15:45", "justificativa": "modalidade OGP é novidade que busca dar segurança jurídica aos usuários com as restrições hídricas locais", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "DB4", "ts": "0:08:59",
+      "processo": "02501.000175/2024", "interessado": "Paulo Márcio Sobreira Vilela",
+      "assunto": "Outorga para captação no Rio Javaés, irrigação, Pium (TO), por OGP; prazo de 10 anos",
+      "tema": ["outorga", "irrigação", "outorga por garantia e prioridade (OGP)", "Rio Javaés / Tocantins"],
+      "relator": "Nazareno Araújo", "resultado": "aprovado por unanimidade (bloco DB3-DB7)",
+      "resumo_voto": "Comprometimento coletivo anual de 83%; deferimento.",
+      "votos": [
+        {"diretor": "Nazareno Araújo", "voto": "relator, aprova", "ts": "0:15:10", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:15:30", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator (presidente da sessão)", "ts": "0:15:45", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "DB5", "ts": "0:09:25",
+      "processo": "02100.001097/2022", "interessado": "Patrícia Dinis Junqueira",
+      "assunto": "Outorga para captação no Rio Javaés, irrigação, Pium (TO), por OGP; área de 880 ha",
+      "tema": ["outorga", "irrigação", "outorga por garantia e prioridade (OGP)", "Rio Javaés / Tocantins"],
+      "relator": "Nazareno Araújo", "resultado": "aprovado por unanimidade (bloco DB3-DB7)",
+      "resumo_voto": "Comprometimento coletivo anual de cerca de 85,10%; vazão por ponto corrigida no sistema conforme informação da responsável técnica; deferimento.",
+      "votos": [
+        {"diretor": "Nazareno Araújo", "voto": "relator, aprova", "ts": "0:15:10", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:15:30", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator (presidente da sessão)", "ts": "0:15:45", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "DB6", "ts": "0:09:36",
+      "processo": "02501.000195/2024", "interessado": "Patrícia Dinis Junqueira",
+      "assunto": "Segundo pedido de outorga para captação no Rio Javaés, irrigação, Pium (TO), por OGP; área de 880 ha",
+      "tema": ["outorga", "irrigação", "outorga por garantia e prioridade (OGP)", "Rio Javaés / Tocantins"],
+      "relator": "Nazareno Araújo", "resultado": "aprovado por unanimidade (bloco DB3-DB7)",
+      "resumo_voto": "Comprometimento hídrico de cerca de 86%; deferimento.",
+      "votos": [
+        {"diretor": "Nazareno Araújo", "voto": "relator, aprova", "ts": "0:15:10", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:15:30", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator (presidente da sessão)", "ts": "0:15:45", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "DB7", "ts": "0:09:50",
+      "processo": "02501.004340/2023", "interessado": "Agropecuária Indústria e Comércio Barreira da Cruz Ltda",
+      "assunto": "Alteração/nova outorga para captação no Rio Javaés, irrigação, Pium (TO), por OGP; outorga anterior vencida, tratada como novo pedido; prazo de 20 anos",
+      "tema": ["outorga", "irrigação", "outorga por garantia e prioridade (OGP)", "Rio Javaés / Tocantins"],
+      "relator": "Nazareno Araújo", "resultado": "aprovado por unanimidade (bloco DB3-DB7)",
+      "resumo_voto": "Comprometimento coletivo anual de 87,8%; deferimento.",
+      "votos": [
+        {"diretor": "Nazareno Araújo", "voto": "relator, aprova", "ts": "0:15:10", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:15:30", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator (presidente da sessão)", "ts": "0:15:45", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeada na legenda (o marcador de falante apontou Marcelo Cruz, incorreto: a condutora se refere a si como mulher e Nazareno a chama de Presidente). Atribuído a Veronica Sánchez, Diretora-Presidente em fev/2025 segundo mandatos.json, confiança média.",
+    "Legenda automática: números de processos, percentuais e nomes de interessados podem estar errados (ex.: Fazenda Dois Rios/Dois Irmãos; Vilela/Virela; DB5 e DB6 com numeração incerta).",
+    "Itens votados em bloco; ts de votos dos seguidores aproximados. Número do processo DB5 (1097/2022) e DB6 (195/2024) incertos; falas sobre 1095 e 1097 de 2024 sugerem inconsistência na legenda.",
+    "Presença de Ana Carolina Argolo e Nazareno Araújo confirmada; demais diretores não mencionados."
+  ]
+}

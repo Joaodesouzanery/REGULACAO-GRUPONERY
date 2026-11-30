@@ -1,0 +1,47 @@
+{
+  "meta": {"video_id": "iSsKLPa1Dlg", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "17ª Reunião Deliberativa", "data": "2024-11-13", "formato": "presencial, com um diretor por videoconferência",
+    "presidente_da_sessao": "Diretor-Presidente substituto (não nomeado na legenda)",
+    "diretores_presentes": ["Mariana Altoé", "Luiz Ricardo", "Tiago Pereira"],
+    "ausentes": [],
+    "observacoes": ["Sessão curta (≈ 10 min), 2 processos em pauta: 1 retirado, 1 deliberado por unanimidade.", "Na fala de abertura a legenda diz «10ª reunião» e «12 de dezembro»; o título do vídeo indica 17ª reunião, 13/11/2024 (encerramento fala em 17ª).", "Um diretor participa remotamente (a legenda diz Thiago)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:09",
+      "processo": "", "interessado": "ANAC (proposta de emenda ao RBAC 135, consulta pública 15/2023, ação 07.01 do programa Voo Simples)",
+      "assunto": "Proposta de emenda ao RBAC nº 135 (objeto da Consulta Pública 15/2023, encerrada em 05/01/2024)",
+      "tema": ["regulação normativa", "RBAC 135", "consulta pública", "Voo Simples"],
+      "relator": "Luiz Ricardo", "resultado": "retirado de pauta",
+      "resumo_voto": "O relator pediu a retirada de pauta porque recebeu uma consulta sobre o assunto depois de pautar o processo e não conseguiu respondê-la a tempo; considera importante para as discussões.",
+      "votos": [
+        {"diretor": "Luiz Ricardo", "voto": "relator, pede retirada de pauta", "ts": "0:01:40", "justificativa": "recebeu consulta sobre o assunto após pautar e não conseguiu respondê-la a tempo", "confianca": "media"},
+        {"diretor": "Mariana Altoé", "voto": "de acordo com a retirada", "ts": "0:01:52", "confianca": "baixa"},
+        {"diretor": "Tiago Pereira", "voto": "de acordo com a retirada", "ts": "0:01:54", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:02:06",
+      "processo": "", "interessado": "Concessionária dos Aeroportos do Sudeste do Brasil S.A. (Aeroporto de Vitória)",
+      "assunto": "Alteração das Decisões 514/2022, 586/2022, 625/2023 e 672/2024: atualização do valor da parcela extraordinária das tarifas de embarque e conexão e atualização monetária anual (reequilíbrio por efeitos da covid-19, bloco Sudeste)",
+      "tema": ["concessão de aeroporto", "reequilíbrio econômico-financeiro", "tarifas aeroportuárias (embarque e conexão)", "aeroporto de Vitória", "covid-19"],
+      "relator": "Mariana Altoé", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relatora acolhe a proposta da área técnica (SRA): parcelas extraordinárias de embarque (doméstico e internacional equiparados, R$ 9) e conexão (R$ 3) em Vitória, com atualização monetária anual a partir de dez/2025. Rejeita o valor internacional pedido pela concessionária (R$ 21,19) por desproporcional ao pequeno fluxo internacional. Não altera o reequilíbrio, só a velocidade de consumo do saldo (cerca de R$ 20 milhões; prazo de 2037 reduzido para 2033).",
+      "votos": [
+        {"diretor": "Mariana Altoé", "voto": "relatora, aprova", "ts": "0:02:30", "justificativa": "competência da ANAC atendida; não altera o equilíbrio, só acelera o consumo do saldo; tarifas ainda abaixo de Recife; valor internacional proposto desproporcional, equipara ao doméstico", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o voto da relatora", "ts": "0:09:00", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o voto da relatora", "ts": "0:09:05", "confianca": "media"},
+        {"diretor": "não identificado", "voto": "acompanha o voto da relatora (Diretor-Presidente substituto, vota por último)", "ts": "0:09:11", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": ["Proposta de emenda ao RBAC 135 (CP 15/2023), retirada pelo relator Luiz Ricardo"],
+  "limites_da_analise": [
+    "Legenda automática: nomes, números e valores podem estar errados (ex.: valor internacional lido como R$ 21,19; R$ 9 e R$ 3 lidos sem a vírgula).",
+    "Presidente da sessão (Diretor-Presidente substituto) não é nomeado; a legenda rotula a abertura como Luiz Ricardo, mas a chamada de voto «diretor Ricardo» sugere que o presidente é outra pessoa. mandatos.json indica Tiago Pereira como interino em 2024, mas um Tiago participa remotamente; identidade do presidente não resolvida, voto final registrado como não identificado.",
+    "Processos sem número na legenda (só SEI 1075 2719 citado, ilegível).",
+    "Votos de Luiz Ricardo e Tiago Pereira no item 2: atribuição por ordem de chamada, aproximada.",
+    "Data da abertura na legenda («12 de Dezembro», «10ª reunião») conflita com o título; adotado 2024-11-13 e 17ª."
+  ]
+}

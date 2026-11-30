@@ -1,0 +1,77 @@
+{
+  "meta": {"video_id": "_Y7en_Eiaps", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "5", "data": "2024-04-03", "formato": "presencial (transmitida no canal da ANAC)",
+    "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente interino)",
+    "diretores_presentes": ["Tiago Pereira", "Luiz Ricardo", "Benevides", "Catanant"],
+    "ausentes": [],
+    "observacoes": ["5ª Reunião Deliberativa de 2024; encerrada às 15h49. Na abertura a fala menciona «2 de abril» (legenda), mas o título do vídeo indica 2024-04-03; data do título mantida.", "4 itens deliberados; o 1º é apresentação de voto-vista (aprovado por 3 a 1), os demais unânimes.", "No encerramento o presidente divulga o lançamento do programa Asas para Todos (inclusão e diversidade na aviação civil)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:07:42",
+      "processo": "(não informado)", "interessado": "Sales Táxi Aéreo Ltda. (legenda: «Sales tax aéreo»)",
+      "assunto": "Recurso administrativo contra decisão de primeira instância em julgamento de autos de infração; apresentação de voto-vista (iniciado na 4ª reunião, 19/03/2024)",
+      "tema": ["recursos administrativos", "fiscalização e sanções", "táxi aéreo", "regulação responsiva"],
+      "relator": "Benevides", "resultado": "provimento do recurso por 3 votos a 1 (vencido o relator, que votava provimento parcial)",
+      "resumo_voto": "Voto-vista de Tiago Pereira pelo provimento do recurso; relator manteve provimento parcial. Luiz Ricardo mudou o voto para acompanhar o voto-vista. Catanant acompanhou o voto-vista com base na abordagem responsiva: empresa já punida com multa vultosa pelo mesmo contexto fático e que mudou de comportamento.",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "voto-vista mantido: provimento do recurso", "ts": "0:09:50", "justificativa": "mantém o voto-vista proferido na reunião anterior", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "muda o voto: acompanha o voto-vista (provimento)", "ts": "0:08:25", "justificativa": "após análise minuciosa da fundamentação do voto-vista", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "relator, mantém voto original (provimento parcial); vencido", "ts": "0:09:11", "confianca": "alta"},
+        {"diretor": "Catanant", "voto": "acompanha o voto-vista (provimento)", "ts": "0:09:18", "justificativa": "abordagem responsiva: multa vultosa já aplicada pelo mesmo contexto fático; empresa se certificou e cumpre o regulamento do táxi aéreo", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:10:35",
+      "processo": "(não informado)", "interessado": "Concessionária do Aeroporto Internacional de Guarulhos S.A. (GRU Airport)",
+      "assunto": "Recurso administrativo contra decisão de primeira instância em auto de infração (jun/2018 a mai/2019): não disponibilização de capacidade igual ou superior à demanda na hora pico e percentual mínimo de passageiros processados em pontes de embarque (PEA, apêndice B)",
+      "tema": ["aeroportos e concessões", "fiscalização e sanções", "recursos administrativos", "nível de serviço", "regulação responsiva"],
+      "relator": "Catanant", "resultado": "aprovado por unanimidade; recurso conhecido e não provido",
+      "resumo_voto": "Multa mantida em 24,98 URT (cerca de R$ 7,7 milhões, valores segundo a legenda) pela capacidade inferior à demanda na hora pico (inspeção de segurança doméstica do Terminal 1); infração de pontes de embarque já exaurida com pagamento. Sem novos elementos recursais. Recomenda à Superintendência priorizar os demais processos sancionatórios de nível de serviço da concessionária. Diretores acompanharam; Tiago Pereira levantou um processo de apuração por ano desde 2017 e defendeu subir na pirâmide de enforcement.",
+      "votos": [
+        {"diretor": "Catanant", "voto": "relator, nega provimento ao recurso", "ts": "0:14:27", "justificativa": "dever da concessionária de equilibrar capacidade e demanda, informar RIMA fidedigno e manter equipamentos; sem novos argumentos recursais; recomenda priorizar processos sancionatórios pendentes", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:22:55", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:23:01", "justificativa": "concessionária deve manter investimentos para preservar o nível de serviço após a fase 1B", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha integralmente o relator", "ts": "0:24:53", "justificativa": "endossa a recomendação de priorizar a apuração; apontou praticamente um processo de apuração por ano por falha de serviço em Guarulhos; defende subir gradativamente na pirâmide de enforcement", "tom": "preocupado", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:28:45",
+      "processo": "Contrato de Concessão nº 01/2014", "interessado": "Concessionária Aeroporto Rio de Janeiro S.A. (Galeão, SBGL)",
+      "assunto": "Revisão extraordinária (a favor do poder concedente) por suspensão da pesquisa independente de qualidade de serviço em 2024; reequilíbrio por abatimento no saldo aprovado para 2020 (covid-19)",
+      "tema": ["aeroportos e concessões", "reequilíbrio econômico-financeiro", "relicitação", "qualidade de serviço"],
+      "relator": "Benevides", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Defere a suspensão da pesquisa (custo elevado, benefício limitado, concessionária em relicitação com garantias de qualidade no TA 06/2022); valor do desequilíbrio apurado pela área técnica (valor na legenda incerto); recomposição por abatimento no saldo de reequilíbrio de 2020. Ministério de Portos e Aeroportos será consultado após a deliberação, contrariando a recomendação da Procuradoria de aprovação prévia, em linha com decisões anteriores.",
+      "votos": [
+        {"diretor": "Benevides", "voto": "relator, aprova a revisão extraordinária", "ts": "0:32:30", "justificativa": "requisitos técnicos e legais cumpridos; reequilíbrio a favor da administração; comunicação ao ministério após a deliberação, como em decisões pretéritas", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:37:00", "confianca": "alta"},
+        {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:37:04", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:37:07", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:37:17",
+      "processo": "(não informado)", "interessado": "ANAC (CCIA/SIA); Receita Federal (programa OEA)",
+      "assunto": "Instauração de consulta pública (45 dias) sobre emenda aos RBACs 107 e 108 e edição do RBAC 109 (cadeia segura da carga, programa OEA-ANAC); tranche 1 do tema 10 da agenda regulatória 2023/2024",
+      "tema": ["regulação normativa", "consulta pública", "segurança da aviação civil (AVSEC)", "carga aérea", "agenda regulatória"],
+      "relator": "Luiz Ricardo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Novo RBAC 109 para cadeia segura de carga (adesão voluntária, benefícios como agendamento prioritário e fluxo segregado, integração com OEA da Receita Federal); revisão dos RBACs 107/108 incluindo acesso de forças policiais à área operacional (pedido da Polícia Federal) e simplificação do processo do PSA. Consulta pública de 45 dias, respeitando informações restritas AVSEC.",
+      "votos": [
+        {"diretor": "Luiz Ricardo", "voto": "relator, aprova instauração de consulta pública", "ts": "0:41:00", "justificativa": "agilidade e previsibilidade nos fluxos de carga internacional; caráter voluntário; elogia o trabalho colaborativo e o projeto piloto", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:45:47", "justificativa": "projeto de anos, integrado à Receita e outras autoridades; reduz custos e ganha eficiência na exportação de carga; apela à participação na consulta", "confianca": "alta"},
+        {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:47:50", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:47:52", "justificativa": "reitera a importância do projeto e da consulta pública", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: nomes e valores podem estar errados (ex.: Catanant aparece como «Ricardo Catan»; Benevides como «Rogério Benevides»; Luiz Ricardo como «Luiz Ricardo Nascimento»).",
+    "Tiago Pereira presidiu a sessão (Diretor-Presidente interino em 2024 segundo o config); ele é nomeado na legenda como «diretor Presidente Thgo Pereira» no item 1.",
+    "Números de processo não ditos na sessão; omitidos.",
+    "Data: título do vídeo indica 2024-04-03, enquanto a fala de abertura cita «2 de abril»; mantida a do título.",
+    "Valores monetários das multas e do reequilíbrio do Galeão estão truncados ou incertos na legenda; omitidos ou aproximados.",
+    "Minutos de quem apenas acompanha o relator são aproximados; transcrição sem marcadores intermediários."
+  ]
+}

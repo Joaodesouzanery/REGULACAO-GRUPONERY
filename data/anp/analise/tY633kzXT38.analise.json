@@ -1,0 +1,161 @@
+{
+  "meta": {"video_id": "tY633kzXT38", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1174",
+    "data": "2025-12-18",
+    "formato": "híbrido (presencial e videoconferência; Daniel Maia online)",
+    "presidente_da_sessao": "Artur Neto (Diretor-Geral)",
+    "diretores_presentes": ["Artur Neto", "Pietro Mendes", "Symone Araújo", "Daniel Maia"],
+    "ausentes": ["Fernando Moura (de férias)"],
+    "observacoes": [
+      "Reunião de Diretoria nº 1174 da ANP, sessão regulatória; começou com inversão de pauta para limpar itens que não seriam concluídos e para decidir parte do processo de revisão do regimento interno (sessão administrativa).",
+      "Retirados de pauta no início: o item cujo número a legenda grafou como «CO» (recurso administrativo de decisão da SDL, relator Fernando Moura, de férias) e o item 7 (recurso administrativo da SFI, relator Pietro Mendes, por pedido de tempo adicional da Procuradoria Federal).",
+      "Deliberados 9 itens (1 administrativo e 8 da pauta regulatória: 1, 2, 3, 4, 6, 8, 9, 10), todos por unanimidade. O item 5 da pauta não aparece de forma identificável na legenda (possivelmente o grafado como «CO»).",
+      "No item 4, durante a discussão, Artur Neto pediu que Pietro Mendes presidisse temporariamente; Artur votou depois, ao retornar.",
+      "No item 10 Artur Neto assumiu a relatoria no lugar de Fernando Moura (de férias), nos termos do art. 36, par. 2, da IN 1/2024, com concordância dos demais diretores.",
+      "Nos comunicados finais Artur Neto convocou reunião extraordinária para 29/12/2025 às 14h com três processos urgentes: revisão da resolução ANP 15/2014 (critérios de revisão tarifária do transporte de gás natural, relatora Symone Araújo), taxa de retorno dos investimentos regulados na tarifa de transporte de gás (relator Pietro Mendes) e comercialização de biodiesel entre distribuidores congêneres (relator Daniel Maia).",
+      "Informes: prêmio de inteligência artificial da SFI e operação de fiscalização em Senador Canedo (GO), com interdição de base de distribuição por duto irregular (Pietro Mendes); Symone Araújo propôs divulgação do 180 e do Zap das Elas nas redes da ANP (violência contra a mulher), acolhida pelo Diretor-Geral."
+    ]
+  },
+  "itens": [
+    {
+      "id": "adm-regimento", "ts": "0:10:47",
+      "processo": "48610 2335/2025 (numeração como ouvida)", "interessado": "SGE (Superintendência de Governança e Estratégia); SPL; SBQ; STM",
+      "assunto": "Revisão do regimento interno da ANP (sessão administrativa, inversão de pauta): ajustes de atribuições das áreas técnicas (SPL exclui outorga de concessão de estocagem e transporte de gás natural; transferência da coordenação do RenovaBio da SBQ para a STM; novas atribuições da SBQ da Lei 14.993/2024) e suspensão temporária do sorteio do catálogo de temas de diretor de referência",
+      "tema": ["institucional / regimento interno", "RenovaBio", "gás natural", "governança"],
+      "relator": "Artur Neto", "resultado": "aprovado por unanimidade (decisão parcial; processo mantido em pauta para a próxima RD quanto ao restante, inclusive as INs 19 e 20/2024)",
+      "resumo_voto": "Aprova apenas os ajustes de atribuições (notas técnicas SGE 13 e 14/2025) e suspende o sorteio de temas até a deliberação integral da minuta; o catálogo/distribuição vigente permanece. Symone Araújo pediu esclarecimento (questão de ordem) sobre o alcance da votação antes de votar.",
+      "votos": [
+        {"diretor": "Artur Neto", "voto": "relator, aprova ajustes e suspensão do sorteio", "ts": "0:12:02", "justificativa": "mudanças cabíveis e oportunas por modificações legislativas e coerência administrativa, de comum acordo com as áreas, sem impacto substancial; o restante da revisão volta na próxima RD", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "de acordo", "ts": "0:20:07", "confianca": "media"},
+        {"diretor": "Symone Araújo", "voto": "de acordo com as duas propostas (alteração de competências e suspensão do sorteio)", "ts": "0:20:14", "justificativa": "dúvidas sanadas quanto ao alcance da votação", "confianca": "media"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "0:20:38", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "1", "ts": "0:20:38",
+      "processo": "48610 208 032/2022 (numeração como ouvida)", "interessado": "SDL (Superintendência de Distribuição e Logística); IBP; Petrobras; Vibra; ExxonMobil; ANAC; CADE",
+      "assunto": "Relatório de AIR da ação 4.7 da agenda regulatória 2025-2026: revisão do marco regulatório de combustíveis de aviação (resoluções ANP 935/2023 e 936/2023), com autorização de operação de parques de abastecimento de aeronaves (PAA); retorno de pedido de vista",
+      "tema": ["combustível de aviação / PAA", "regulação normativa (AIR)", "acesso a infraestrutura essencial", "defesa da concorrência", "distribuição de combustíveis"],
+      "relator": "Daniel Maia", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova o relatório de acatamento da consulta prévia 2/2025 e a versão final do AIR 3/2025 da SDL; determina elaboração das minutas de resolução que alteram as resoluções 935 e 936/2023, com regras de livre acesso e cooperação técnica com a ANAC (acesso a instalações essenciais, como a rede de hidrantes), sem desverticalização compulsória.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, aprova AIR e determina minutas", "ts": "0:22:10", "justificativa": "adota a apresentação do superintendente da SDL e os pareceres; opta por prever no regulamento o tratamento do acesso a infraestruturas essenciais, harmonizando com a ANAC apesar da judicialização (decisão do CADE anulada em 1ª instância)", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "de acordo com o relator, aprova", "ts": "0:32:51", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "0:33:11", "justificativa": "reconhece o amadurecimento técnico desde o primeiro AIR de 2022 (que era de sua relatoria e preferia só cadastro dos PAA); defende ACT com a ANAC para fiscalização integrada do livre acesso e sujeição dos infratores à Lei 9.847/1999", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "0:40:10", "justificativa": "faz seus os comentários de Symone Araújo e parabeniza a SDL", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:41:00",
+      "processo": "48610 227300/2025 (numeração como ouvida)", "interessado": "SDT (Superintendência de Dados Técnicos); FS Agrosolutions (caso de origem, Lucas do Rio Verde, projeto de bioenergia com captura e armazenagem de carbono)",
+      "assunto": "AIR e minuta de revisão da resolução ANP 889/2022 (dados técnicos de E&P; ação 1.7 da agenda regulatória): autorização de aquisição de dados por poços em áreas não contratadas (estocagem subterrânea de gás natural, hidrogênio natural, CCS), consulta pública de 60 dias e audiência pública",
+      "tema": ["dados técnicos de E&P", "captura e estocagem de carbono (CCS)", "estocagem subterrânea de gás natural", "hidrogênio natural", "regulação normativa (AIR, consulta pública)"],
+      "relator": "Daniel Maia", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova o AIR com dispensa de consulta prévia (art. 25, par. 3, da Portaria 265/2020), aprova consulta pública de 60 dias seguida de audiência pública, altera o parágrafo único do art. 12 da minuta (dispensa de autorização só para dados estritamente vinculados às atividades outorgadas) e, por sugestão de Pietro Mendes, incorpora já ajustes do art. 16, par. 1, e art. 24, par. único, propostos por Symone Araújo.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, aprova", "ts": "0:42:30", "justificativa": "base legal nas Leis 14.134/2021, 14.948/2024 e 14.993/2024; acolhe contribuições de Symone Araújo para evitar interpretação que permita aquisição de dados desvinculada da finalidade outorgada", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha, de acordo com as inclusões", "ts": "0:50:44", "justificativa": "sugeriu levar já ao texto da consulta todos os ajustes da diretora Symone (arts. 12, 16 e 24); enaltece a norma pela segurança jurídica a CCS", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "0:55:02", "justificativa": "alinhamento às Leis 14.134/2021, 14.993/2024 e 14.948/2024; é relatora do primeiro projeto de estocagem subterrânea de CO2 (BEX da FS); preocupação era evitar extrapolar direitos dos agentes", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "0:58:00", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:58:30",
+      "processo": "48610 223954/2022 (numeração como ouvida)", "interessado": "SBQ (Superintendência de Biocombustíveis e Qualidade de Produtos); CPT; produtores de biometano; Abiogás",
+      "assunto": "AIR 3/2025 da SBQ e minuta de revisão e unificação das resoluções ANP 886/2022 e 906/2022 (especificação do biometano de aterro/ETE e de resíduos agrossilvopastoris e comerciais; ação 4.6), com dispensa de consulta pública do AIR e consulta pública de 45 dias da minuta seguida de audiência pública",
+      "tema": ["biometano", "especificação e qualidade de combustíveis", "regulação normativa (AIR, consulta pública)", "gás natural", "combustível do futuro"],
+      "relator": "Symone Araújo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova o AIR 3/2025 (análise de enxofre total diária para todo biometano; injeção de biometano fora de especificação na rede, caso a caso) e autoriza consulta pública de 45 dias e audiência pública da minuta unificada.",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "relatora, aprova", "ts": "1:17:12", "justificativa": "mercado em expansão, novo marco legal (Leis 14.134/2021, 14.993/2024, Decreto 12.614/2025); dispensa de consulta do AIR justificada por workshop de 2022 e por problemas já consolidados; acelerar o rito regulatório e simplificar regras", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "de acordo com a proposta", "ts": "1:24:06", "justificativa": "sugere articular com a ABNT uma metodologia alternativa à cromatografia (infravermelho) para reduzir custo de controle de qualidade; declarou ter participado da origem das resoluções", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha a relatora", "ts": "1:25:40", "justificativa": "destaca a previsão de gatilho para aprovar novas metodologias sem novo rito regulatório e a solução de injeção na rede dentro da norma, que dá previsibilidade em relação a projeto piloto", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha integralmente a relatora", "ts": "1:29:45", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "4", "ts": "1:30:00",
+      "processo": "48610 209591/2025 (numeração como ouvida)", "interessado": "SFI (Superintendência de Fiscalização do Abastecimento); revendedores varejistas, IBP, Sindicom",
+      "assunto": "Minuta de revisão da resolução ANP 688/2017 (medida reparadora de conduta, MRC): casos em que o agente pode corrigir infração de baixo poder lesivo antes de ser autuado; retira da MRC a origem do combustível na bomba e a desatualização cadastral (ação 4.15 da agenda 2025-2026)",
+      "tema": ["fiscalização e sanções (MRC)", "abastecimento / revenda de combustíveis", "informação ao consumidor (origem do produto, bomba branca)", "cadastro de agentes", "TAC (termo de ajustamento de conduta)"],
+      "relator": "Pietro Mendes", "resultado": "aprovado por unanimidade, com dois registros em ata (recomendação à SFI com a SDL e à SGE)",
+      "resumo_voto": "Aprova a nova resolução de MRC. Excluídas da MRC a origem do fornecedor na bomba medidora (direito do consumidor, Decreto 10.792/2021 e Res. 948/2023) e a desatualização cadastral (sócios, tancagem, coordenadas; relevantes após a operação Carbono Oculto). Registros: (1) SFI com a SDL apresenta em 90 dias proposta de inclusão na agenda regulatória de venda de combustível de outros fornecedores em postos bandeirados e informação ao consumidor sobre a origem, e atualização do LMC (IA e ciência de dados); (2) SGE inicia debates internos sobre o TAC na ANP.",
+      "votos": [
+        {"diretor": "Pietro Mendes", "voto": "relator, aprova", "ts": "1:30:00", "justificativa": "MRC não abrange qualidade, quantidade e segurança; informação cadastral e origem do combustível são essenciais ao planejamento da fiscalização (CIFA, Carbono Oculto, desintrusão em terras indígenas)", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "1:40:17", "justificativa": "concorda em retirar cadastro e origem da MRC; levanta três temas para a agenda: bomba branca e informação útil ao consumidor, LMC eletrônico e regulamentação de TAC", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha integralmente o relator", "ts": "1:53:07", "justificativa": "os três pontos de Daniel Maia são relevantes mas devem constar em ata, sem voltar a tutelar relações privadas entre posto e distribuidor; elogia a SFI (coletes azuis)", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "aprova, a favor de tudo, com os registros", "ts": "2:03:31", "justificativa": "sugere restringir o registro à SDL e SFI sobre origem do fornecedor e LMC, e levar o TAC à SGE com a Procuradoria (cita a Res. ANATEL 629/2013); ausentou-se temporariamente durante a discussão, e Pietro Mendes presidiu", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "6", "ts": "2:12:51",
+      "processo": "48610 207870/2024 (numeração como ouvida)", "interessado": "Araguaia Distribuidora de Combustíveis S.A.; SDL",
+      "assunto": "Recurso administrativo contra a revogação das autorizações de distribuição de combustíveis líquidos (SDL/ANP 132/2017), de operação (694/2022) e de filiais (827/2015 e 765/2019) por débito inscrito no CADIN e sócios com débitos, com base nas Resoluções 950/2023 e 960/2023",
+      "tema": ["recursos administrativos", "revogação de autorização de distribuidor", "distribuição de combustíveis", "CADIN"],
+      "relator": "Symone Araújo", "resultado": "recurso conhecido e não provido, por unanimidade",
+      "resumo_voto": "Conhece o recurso e nega provimento por ausência de suporte fático-jurídico: a Res. 950/2023 exige manutenção permanente das condições de outorga (art. 22, I); o processo é de desfazimento de ato, não sancionador; a revogação não é meio coercitivo de cobrança; contraditório e ampla defesa assegurados; a empresa pode pedir nova autorização. Registra que as autorizações foram restabelecidas por decisão judicial superveniente, sem suspensão do processo administrativo.",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "relatora, conhece e nega provimento", "ts": "2:13:30", "justificativa": "afasta alegações de proporcionalidade, razoabilidade e livre iniciativa (art. 170 CF não é absoluto em mercado regulado)", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relato e o voto da relatora", "ts": "2:21:44", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha a relatora", "ts": "2:21:54", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o voto detalhado da relatora", "ts": "2:21:59", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "8", "ts": "2:21:59",
+      "processo": "48610 231296/2025 (numeração como ouvida)", "interessado": "SAG (Superintendência de Avaliação Geológica e Econômica); bacias Campos, Santos, Espírito Santo, Recôncavo, Paraná, Parnaíba, Barreirinhas, Sergipe-Alagoas",
+      "assunto": "Indicação de inclusão de 33 blocos exploratórios (24 em mar e 9 em terra, oito bacias sedimentares) no rol de áreas da Oferta Permanente de Concessão (nota técnica SAG 25/2025)",
+      "tema": ["exploração e produção", "oferta permanente de concessão", "blocos exploratórios", "avaliação geológica"],
+      "relator": "Daniel Maia", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova a indicação de 33 blocos (dois outros retirados para aprofundar estudos geológicos); a inclusão efetiva na oferta depende de diretrizes ambientais, manifestação conjunta de ministérios, edital e avaliação do TCU.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, aprova", "ts": "2:30:03", "justificativa": "adota a apresentação da SAG como relatório; trabalho da SAG é o início da cadeia que levará à produção futura", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha integralmente o relator", "ts": "2:35:50", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "2:36:08", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha integralmente o relator", "ts": "2:36:13", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "9", "ts": "2:36:13",
+      "processo": "48610 215100/2025 (numeração como ouvida)", "interessado": "SPG (Superintendência de Participações Governamentais); Estado de Goiás; Banco do Brasil; EPE; Tesouro Nacional",
+      "assunto": "Validação da projeção do fluxo de recebíveis da compensação financeira (cota-parte do FEP) do Estado de Goiás para amortização de dívida no Propag (LC 212/2025; Decreto 12.443/2025)",
+      "tema": ["participações governamentais (royalties, FEP)", "Propag (dívida dos estados)", "institucional / circuito deliberativo", "Estado de Goiás"],
+      "relator": "Pietro Mendes", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Indefere a validação da projeção apresentada por Goiás (cerca de R$ 1,31 bilhão nominal e R$ 573 milhões em valor presente) por fragilidades metodológicas (regressão linear, sem decomposição de produção, preço e câmbio, sem incerteza, taxa de desconto inadequada) e, com base no art. 25, I, do Decreto 12.443/2025, aprova a projeção da ANP (2025-2055): R$ 708 milhões nominal e cerca de R$ 477 milhões em valor presente (TJLP). Determina à SPG comunicar Goiás e registra o tema como de entendimento consolidado para deliberação por circuito deliberativo (art. 52, II, da IN 19/2024). Alerta que as atribuições de apuração mensal, retenção e transferência (arts. 25 e 26 do decreto) extrapolam a estrutura da ANP e sugere que passem ao Banco do Brasil.",
+      "votos": [
+        {"diretor": "Pietro Mendes", "voto": "relator, indefere a projeção de Goiás e aprova a da ANP", "ts": "2:56:00", "justificativa": "o decreto permite aprovar valor que a ANP entende correto, usando subsídios da EPE; Estado de São Paulo já apresentou pedido, justificando o circuito deliberativo", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha integralmente o relator", "ts": "3:02:52", "justificativa": "críticas ao modelo de Goiás (regressão linear para recurso não renovável, variáveis omitidas, modelo determinístico para fenômeno estocástico); sugere ampla divulgação da metodologia da ANP aos estados e maior cooperação técnica com a EPE", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "reitera o voto em favor da proposta do relator", "ts": "3:07:01", "justificativa": "considera prudente e útil levar o tema ao circuito deliberativo; elogia SPG, SDC e a parceria com a EPE", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "3:09:00", "justificativa": "buscará esforços para a execução do programa e pediu ao procurador-geral avaliar argumentos para eventual alteração do decreto", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "10", "ts": "3:09:30",
+      "processo": "48610 20355/2023 (numeração como ouvida)", "interessado": "Origem Energia Alagoas S.A.; SDP (Superintendência de Desenvolvimento e Produção); EPE; campo de Pilar (Bacia de Alagoas)",
+      "assunto": "Minuta de autorização para a atividade de estocagem subterrânea de gás natural e operação das instalações do projeto de estocagem do campo de Pilar (primeiro projeto de estocagem do Brasil), com base na Lei 14.134/2021 e no art. 26 do Decreto 10.712/2021 (soluções individuais)",
+      "tema": ["estocagem subterrânea de gás natural", "gás natural", "autorização de atividade", "campo de Pilar", "regulação experimental / sandbox"],
+      "relator": "Artur Neto (assumiu a relatoria de Fernando Moura, de férias)", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova a minuta de autorização, condicionando a vigência à publicação do ato no DOU após cumprimento das pendências (licenciamento ambiental, segurança operacional e outras), com nova nota técnica atestando o cumprimento; a manifestação sinaliza ao mercado que a empresa pode seguir com tratativas com potenciais clientes. Capacidade de gás útil de 50,6 milhões de m3; EPE não vê óbices do ponto de vista do planejamento.",
+      "votos": [
+        {"diretor": "Artur Neto", "voto": "relator (por Fernando Moura), aprova a minuta com vigência condicionada", "ts": "3:31:00", "justificativa": "relevância de sinalizar ao mercado e à sociedade a viabilidade do primeiro projeto de estocagem, mesmo com documentos fundamentais ainda pendentes; aplica Res. CNPE 3/2022", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "adere ao relato e ao voto", "ts": "3:31:34", "justificativa": "elogia o uso do art. 26 do Decreto 12.153/2024; pede gestão ativa da SDP e celeridade", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha a proposta do relator", "ts": "3:33:20", "justificativa": "sinalização clara do regulador dá bancabilidade e confiança a investidores, como no caso do CCS da FS Agrosolutions", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha integralmente a proposta do relator", "ts": "3:36:13", "justificativa": "estocagem destrava um elo do mercado de gás; ressalta a regulação experimental (ação 5.1 da agenda); agradece a acolhida de sua sugestão de ajuste na minuta", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "5 (grafado «CO» na legenda)", "processo": "48610 207 0325 (numeração duvidosa)", "assunto": "Recurso administrativo de decisão da SDL", "relator": "Fernando Moura", "motivo": "relator de férias; relata no retorno"},
+    {"id": "7", "processo": "48610 2253/2025 (numeração duvidosa)", "assunto": "Recurso administrativo encaminhado pela SFI", "relator": "Pietro Mendes", "motivo": "retirado a pedido do relator por solicitação de tempo adicional de análise da Procuradoria Federal junto à ANP"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática: nomes, números de processo e valores podem estar errados (p. ex. Pietro Mendes como «Mees», Artur Neto como «Watt», Symone Araújo como «Simone»); números de processo estão como ouvidos.",
+    "Atribuição de falas por contexto (a legenda quase não identifica falantes corretamente). O Diretor-Geral Artur Neto conduz a sessão e vota por último; ele se identifica na abertura, e o voto é atribuído a ele pela ordem de votação, com confiança média nos casos em que a legenda não marca o falante.",
+    "Votos de quem apenas acompanha o relator têm minuto aproximado.",
+    "Item 5 da pauta não identificável com certeza; possivelmente corresponde ao item grafado «CO» (recurso de decisão da SDL).",
+    "No item 4, Artur Neto ausentou-se temporariamente e Pietro Mendes presidiu; o voto de Artur foi dado na retomada (aprox. 2:03:31).",
+    "O ts de abertura de alguns itens (2, 3 e 10) é aproximado por falta de marcador próprio na legenda.",
+    "Fernando Moura (nome da lista) não participou (férias); ele aparece só como relator ausente. A legenda também lista falantes inferidos errôneos (Raphael Moura, Fernando Moura, Bruno Caselli) que são na verdade servidores ou superintendentes (Rafael Moura, superintendente da SGE; Bruno Caselli, superintendente da SPG)."
+  ]
+}

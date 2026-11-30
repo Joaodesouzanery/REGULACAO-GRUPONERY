@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "video_id": "13IOkFwkJG4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados (arquivo .md tem um único marcador); ts de itens e de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1ª Reunião Deliberativa de 2024",
+  "data": "2024-01-23",
+  "formato": "presencial/transmitida",
+  "presidente_da_sessao": "Luiz Ricardo (Diretor-Presidente substituto na sessão)",
+  "diretores_presentes": [
+   "Luiz Ricardo",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [
+   "Tiago Pereira (ausência justificada)"
+  ],
+  "observacoes": [
+   "Sessão das 15:02 às 15:56; 6 itens, todos aprovados por unanimidade (2 referendos).",
+   "Catanant e Benevides: nomes na legenda aparecem como Catan/Catanant e Rogério Benevides."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:04",
+   "processo": "",
+   "interessado": "ANAC (referendo do Diretor-Presidente substituto Tiago Pereira)",
+   "assunto": "Referendo: reabertura do prazo de contribuições da Consulta Pública 14/2023 (proposta de resolução sobre monitoramento, reporte e verificação de emissões de CO2 na aviação internacional e obrigações de compensação, CORSIA)",
+   "tema": [
+    "regulação normativa (consulta pública)",
+    "sustentabilidade",
+    "emissões de CO2 / CORSIA",
+    "referendo"
+   ],
+   "relator": "Tiago Pereira (ato ad referendum, ausente)",
+   "resultado": "referendo aprovado por unanimidade",
+   "resumo_voto": "Diretoria referenda o aviso de reabertura da CP 14/2023 adotado ad referendum; leitura dispensada.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "aprovado",
+     "ts": "0:01:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "aprovo",
+     "ts": "0:02:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "de acordo com a decisão, aprovado",
+     "ts": "0:02:21",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:02:30",
+   "processo": "",
+   "interessado": "Secretaria de Infraestrutura do Estado da Bahia (SEINFRA); aeroporto de Porto Seguro",
+   "assunto": "Referendo: celebração de Termo de Ajustamento de Conduta (TAC 01/2024) para adequação do aeroporto de Porto Seguro aos RBAC 139 e 154",
+   "tema": [
+    "TAC",
+    "aeroportos / segurança operacional",
+    "RBAC 139 e 154",
+    "referendo"
+   ],
+   "relator": "Tiago Pereira (ato ad referendum, ausente)",
+   "resultado": "referendo aprovado por unanimidade",
+   "resumo_voto": "Referenda o TAC 01/2024 adotado ad referendum; leitura dispensada.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o referendo",
+     "ts": "0:03:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha",
+     "ts": "0:03:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha, aprovado",
+     "ts": "0:03:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:03:31",
+   "processo": "",
+   "interessado": "Operadores aéreos RBAC 121",
+   "assunto": "Proposta de emenda ao RBAC 121 (ressuscitador reanimador de silicone, ambu): uma unidade por aeronave e três máscaras de tamanhos distintos; prazo de 18 meses",
+   "tema": [
+    "regulação normativa (RBAC)",
+    "segurança operacional",
+    "empresas aéreas",
+    "AIR",
+    "consulta pública"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Alinha a quantidade do equipamento aos padrões da OACI; ajusta a redação para esclarecer que ressuscitador e máscaras podem ser transportados fora do kit de primeiros socorros; amplia o prazo de 12 para 18 meses após consultas ao setor (CP 05/2023 teve uma contribuição; 5 operadores consultados).",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, aprova (emenda 20 ao RBAC 121 conforme proposta atualizada)",
+     "ts": "0:13:10",
+     "confianca": "alta",
+     "justificativa": "Iniciativa meritória; flexibiliza quantidade e prevê máscaras adulto, criança e bebê; prazo de 18 meses dá tempo para manuais, treinamento e fornecedores."
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:13:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:13:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:13:50",
+   "processo": "",
+   "interessado": "Organizações de manutenção canadenses (TCCA, acordo de manutenção Brasil-Canadá)",
+   "assunto": "Concessão de isenção de cumprimento de requisitos do RBAC 145 (145.51(c)(1) e 145.55(b)(1)) para organizações de manutenção no Canadá, para viabilizar atualização do acordo (MAG/TIP) entre ANAC e TCCA",
+   "tema": [
+    "isenção regulatória",
+    "RBAC 145",
+    "acordo bilateral de manutenção",
+    "certificação",
+    "segurança operacional"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Isenção da exigência de demonstração de necessidade e da validade de 24 meses do certificado, com validade contínua recíproca; instrumento: decisão em vez de resolução; fundamento art. 11 da Lei 11.182/2005.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, aprova",
+     "ts": "0:20:40",
+     "confianca": "alta",
+     "justificativa": "Acordo existente há mais de 20 anos, redução de burocracia sem impacto na segurança, princípio da eficiência."
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:29:00",
+     "confianca": "alta",
+     "justificativa": "Destaca economia de recursos, padronização e fomento à atualização de todos os acordos de manutenção internacionais."
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:29:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:30:30",
+   "processo": "TAC 02/2018",
+   "interessado": "Infraero; Aeroporto Internacional de Belém",
+   "assunto": "Quarto termo aditivo ao TAC 02/2018: exclusão das obrigações do Anexo 4 referentes ao aeroporto de Belém e encerramento do acompanhamento do TAC na CCIA",
+   "tema": [
+    "TAC",
+    "aeroportos / concessões",
+    "Infraero",
+    "aeroporto de Belém",
+    "segurança operacional"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Com a concessão de Belém à iniciativa privada (transição em 04/09/2023), a Infraero pediu exclusão das obrigações restantes; área técnica favorável; encerra o TAC sem quitar providências administrativas ou judiciais.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova",
+     "ts": "0:34:48",
+     "confianca": "alta",
+     "justificativa": "Concessão impactou o cronograma da Infraero; acolhe fundamentos técnicos; medida alinhada a casos similares."
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:36:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha (voto no tempo do presidente da sessão)",
+     "ts": "0:36:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:39:14",
+   "processo": "",
+   "interessado": "Operadores aeroportuários e aéreos; Polícia Federal (consultada)",
+   "assunto": "Emendas aos RBAC 107, 108 e 110 e revisão da Resolução 499/2018 (PSAC/AVSEC), instruções suplementares 107-001 e 108-001 e DSAC 02/26, sobre informação restrita de segurança (IRS) e emenda 17 ao Anexo 17 da OACI",
+   "tema": [
+    "regulação normativa (RBAC)",
+    "segurança da aviação civil contra atos de interferência ilícita (AVSEC)",
+    "RBAC 107/108/110",
+    "consulta pública",
+    "empresas aéreas (Azul)"
+   ],
+   "relator": "Tiago Pereira (ausente; relatório e voto lidos por Luiz Ricardo)",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova emendas com vigência em 1º/03/2024 (maioria) e 1º/05/2024 (DSAC 02/26 rev. F); CP 11 teve 11 contribuições, uma acatada parcialmente; consulta setorial 07 acatou 5 de 11.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "lê o voto do relator ausente (Tiago Pereira) e vota favoravelmente",
+     "ts": "0:52:00",
+     "confianca": "media",
+     "justificativa": "Requisitos para restringir acesso a informação restrita de segurança; preparação para auditoria USAP-CMA."
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "aprova integralmente, acompanha o relator",
+     "ts": "0:54:30",
+     "confianca": "alta",
+     "justificativa": "Auditorias são oportunidade de aperfeiçoar normativos."
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o voto, parabeniza a área técnica",
+     "ts": "0:54:50",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O .md só tem um marcador de tempo (0:00:17); todos os ts foram estimados a partir de transcricoes/13IOkFwkJG4.json e são aproximados (±1-3 min), exceto os ancorados em frases localizadas (item 1 ~1:04, item 3 ~3:31, item 5 ~30:30, item 6 ~39:14).",
+  "Presidência da sessão: Luiz Ricardo conduz como presidente substituto na ausência de Tiago Pereira; inferido do texto.",
+  "Voto de Catanant tem a grafia Catan na legenda; nome canônico da lista: Catanant.",
+  "Número de processos (SEI) não ditos na legenda, deixados vazios; número do 'quarto item' e requisitos RBAC 145 com grafia incerta.",
+  "Item 6: Luiz Ricardo leu relatório e voto do relator ausente Tiago Pereira (art. 19 par. 2 da IN 166/2020); Pereira não votou."
+ ]
+}

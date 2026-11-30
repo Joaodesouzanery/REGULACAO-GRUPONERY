@@ -1,0 +1,106 @@
+{
+  "meta": {"video_id": "Pl2JETTgxr4", "fonte": "legenda automática do YouTube; falantes inferidos (rótulos frequentemente trocados); ts = tempo do vídeo; ts de votos curtos aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "939",
+    "data": "2025-08-04",
+    "formato": "presencial/híbrido (sustentação oral por Teams)",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente; inferido pelos mandatos e por tratamentos «diretora presidente»)",
+    "diretores_presentes": ["Veronica Sánchez", "Ana Carolina Argolo", "Nazareno Araújo", "Marco Neves"],
+    "ausentes": [],
+    "observacoes": ["Reunião Deliberativa Ordinária; ata da reunião 938 aprovada; sem comunicados.", "6 itens: 5 deliberados e 1 (item 6) com pedido de vista da presidente da sessão após sustentação oral.", "Item 1 aprovado por 3 a 1 (Nazareno Araújo divergente)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:03:00",
+      "processo": "02501843/2023", "interessado": "Saneago (Companhia de Saneamento de Goiás)",
+      "assunto": "Inaplicabilidade de AIR e dispensa de participação social, e minuta de ato normativo de classificação transitória (classe 3) do trecho do rio Saia Velha (20 km a jusante do lançamento da ETE Saia Velha, Cidade Ocidental, GO), com base na Resolução ANA 221/2024",
+      "tema": ["classificação transitória de corpo d'água", "outorga de lançamento de efluentes", "saneamento / esgotamento sanitário", "regulação normativa", "dispensa de AIR e consulta pública", "rio Saia Velha / bacia do Paranaíba"],
+      "relator": "Ana Carolina Argolo", "resultado": "aprovado por maioria (3 a 1)",
+      "resumo_voto": "Relatora favorável à inaplicabilidade de AIR (ato de efeitos concretos, art. 4º do Decreto 10.411/2020), à dispensa de consulta pública e à classe 3 transitória; ajustes formais da PFA. Nazareno Araújo vencido, em defesa do processo regulatório ordinário.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relator, aprova (inaplicabilidade de AIR, dispensa de consulta e minuta)", "ts": "0:29:05", "justificativa": "ato de efeito concreto para situação específica; cumprimento da Res. ANA 221/2024; ganho de qualidade da água e universalização do saneamento; CBH Paranaíba e SEMAD-GO favoráveis", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "diverge, vencido (contrário aos dois incisos)", "ts": "0:34:20", "justificativa": "coerência com a defesa do processo regulatório ordinário: não convém invocar 180 mil beneficiários e ao mesmo tempo dispensar AIR e participação social por ser ato de efeitos individualizados", "confianca": "media"},
+        {"diretor": "Marco Neves", "voto": "acompanha a relatora, favorável aos dois incisos", "ts": "0:35:20", "justificativa": "ato de efeito concreto, não de interesse geral; cumpriu requisitos procedimentais da Res. 221/2024; benefício socioambiental", "confianca": "media"},
+        {"diretor": "Veronica Sánchez", "voto": "favorável aos incisos I e II", "ts": "0:36:44", "justificativa": "embora prefira sempre fazer AIR e consulta, há manifestação da assessoria de qualidade regulatória, área competente, favorável à dispensa", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:37:30",
+      "processo": "025015831/2024", "interessado": "ANA (Procuradoria; SSB)",
+      "assunto": "Relatório de análise das contribuições (RAC) e minuta de ato normativo com procedimentos administrativos de arbitramento regulatório para resolução de conflitos entre titulares, agências reguladoras e prestadores de serviços de saneamento",
+      "tema": ["mediação/arbitragem", "arbitramento regulatório", "saneamento básico", "regulação normativa", "consulta pública", "agenda regulatória 2025/2026"],
+      "relator": "Ana Carolina Argolo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprovado o RAC (CP 1/2025, 130 contribuições de 12 participantes; AP 1/2025) e a versão revisada da minuta, com determinação de publicidade pela Secretaria-Geral. PFA recomendou portaria posterior para fluxo interno.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relator, aprova RAC e minuta revisada", "ts": "0:48:12", "justificativa": "processo instruído conforme manual de atos regulatórios; revisões complementares para esclarecer competências e uniformizar termos", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha a relatora", "ts": "0:49:41", "justificativa": "favorável à aprovação do RAC e à edição do ato normativo", "confianca": "alta"},
+        {"diretor": "Marco Neves", "voto": "acompanha a relatora nas duas questões", "ts": "0:49:49", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha a relatora", "ts": "0:49:53", "justificativa": "cumpre a agenda regulatória 2025/2026 e as novas atribuições legais da ANA (também elogiou a relatora ao fim do relato, ts 0:46:49)", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:50:30",
+      "processo": "02502345/2025", "interessado": "Rio Doce Geração de Energia S.A.",
+      "assunto": "Recurso administrativo (2ª instância) contra cobrança pelo direito de uso de recursos hídricos decorrente das outorgas 1413 e 1415/2022 (revogadas pelas Res. 2486 e 2487/2024, outorgas preventivas), bacia do rio Doce",
+      "tema": ["recursos administrativos", "cobrança pelo uso de recursos hídricos", "outorga de direito de uso / outorga preventiva", "geração de energia", "bacia do rio Doce"],
+      "relator": "Ana Carolina Argolo", "resultado": "recurso indeferido por unanimidade",
+      "resumo_voto": "Conhecido o recurso e, no mérito, indeferido: a cobrança decorre do direito de uso outorgado (não do uso efetivo) enquanto a outorga esteve vigente; revogação não retroage (parecer da PFA e área técnica SAS).",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relator, indefere o recurso", "ts": "1:02:40", "justificativa": "instrução conforme normativos internos; presunção de veracidade das informações técnicas", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha a relatora", "ts": "1:03:19", "justificativa": "mantém o indeferimento do recurso", "confianca": "alta"},
+        {"diretor": "Marco Neves", "voto": "acompanha a relatora", "ts": "1:03:25", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha a relatora (implícito, anuncia unanimidade dos presentes)", "ts": "1:03:30", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "4", "ts": "1:03:40",
+      "processo": "02501909/2025 (número parcial na legenda)", "interessado": "ANA / SRE; CBH do rio Quaraí (RS)",
+      "assunto": "Ato normativo que estabelece experimento regulatório para implementação da Outorga com Gestão de Garantia e Prioridade (OGP) no rio Quaraí (RS), vigência de 5 anos",
+      "tema": ["experimento regulatório / sandbox", "outorga com gestão de garantia e prioridade (OGP)", "irrigação de arroz", "alocação de água", "regulação normativa", "rio Quaraí / Rio Grande do Sul"],
+      "relator": "Marco Neves", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Terceira experiência de OGP da ANA (após Bezerra e Javaés); admite vazões outorgáveis acima da Q95 com concordância do usuário sobre a garantia; gatilhos de suspensão; correções textuais e ajuste do art. 14 conforme despacho da PFA.",
+      "votos": [
+        {"diretor": "Marco Neves", "voto": "relator, aprova", "ts": "1:27:43", "justificativa": "caráter inovador, ambiente monitorado, maturidade dos usuários e apoio do comitê; resolve impossibilidade de novas outorgas pelo critério Q95", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha o relator", "ts": "1:32:21", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "1:32:23", "confianca": "media"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator (implícito: unanimidade dos presentes)", "ts": "1:32:25", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "5", "ts": "1:32:33",
+      "processo": "02501004243/2021 (número como na legenda)", "interessado": "ANEEL (PCH 3JF, rio da Prata, Chapadão do Céu/GO)",
+      "assunto": "Declaração de Reserva de Disponibilidade Hídrica (DRDH) em nome da ANEEL para a PCH 3JF, tratada como renovação da DRDH 1891/2022 (validade 3 anos)",
+      "tema": ["DRDH / reserva de disponibilidade hídrica", "geração hidrelétrica (PCH)", "outorga", "bacia do Paranaíba / rio Aporé"],
+      "relator": "Nazareno Araújo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Pedido mantém as características da DRDH original; exclui condicionante de plano de usos do reservatório; Q95 de 16,38 m3/s como vazão mínima no enchimento; monitoramento de sedimentos.",
+      "votos": [
+        {"diretor": "Nazareno Araújo", "voto": "relator, aprova", "ts": "1:39:35", "justificativa": "fundamento nas manifestações das áreas técnicas", "confianca": "alta"},
+        {"diretor": "Marco Neves", "voto": "acompanha o relator", "ts": "1:39:56", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "1:39:59", "confianca": "media"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "1:40:05", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "6", "ts": "1:40:30",
+      "processo": "02502373/2025", "interessado": "José Herbert Rocha de Almeida (irrigante, sistema Coremas-Mãe d'Água, rios Piancó-Piranhas)",
+      "assunto": "Recurso em 2ª instância contra auto de infração 5215/2025 (multa simples de R$ 8.000, com reincidência) por irrigar 10,6 ha acima do limite de 8 ha do termo de alocação de água 23/24 e de 9 ha das outorgas; com sustentação oral",
+      "tema": ["fiscalização e sanções (multa, auto de infração)", "recursos administrativos", "termo de alocação de água", "irrigação", "sustentação oral", "reincidência", "Paraíba"],
+      "relator": "Nazareno Araújo", "resultado": "suspenso por pedido de vista da presidente da sessão",
+      "resumo_voto": "Relator manteve indeferimento (irretroatividade da revogação do limite em 9/5/2024; tempo rege o ato). Usuário alegou equívoco sobre duas áreas e duas outorgas e suspensão do limite. Votação suspensa para somar as informações da sustentação ao processo.",
+      "votos": [
+        {"diretor": "Nazareno Araújo", "voto": "relator, indefere o recurso", "ts": "1:59:40", "justificativa": "ater-se aos documentos e às manifestações técnicas constantes dos autos, apesar da sustentação oral", "confianca": "alta"},
+        {"diretor": "Marco Neves", "voto": "acompanha o relator", "ts": "2:01:43", "justificativa": "entende ter havido mal-entendido entre área arrendada e outorga em nome de terceiro, mas o termo limitava 8 ha por irrigante independentemente do número de outorgas", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "pede vista", "ts": "2:05:48", "justificativa": "considerar elementos trazidos pelo usuário na sustentação oral e juntá-los ao processo para esclarecimentos", "confianca": "media"},
+        {"diretor": "Ana Carolina Argolo", "voto": "não votou (votação suspensa pelo pedido de vista)", "ts": "2:05:48", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "A legenda automática troca rótulos de falante com frequência (ex.: falas da presidente rotuladas como Marco Neves ou Marcelo Medeiros); atribuições de voto foram inferidas pela ordem de chamada.",
+    "Presidente da sessão não nomeada: inferida como Veronica Sánchez (Diretora-Presidente no mandato 2022-04-13 a 2026-01-15; tratada como «diretora presidente» na sessão), confiança media. Marcelo Medeiros aparece só como diretor supervisor de área no item 3 e em um rótulo de falante duvidoso (0:49:53); não foi considerado presente.",
+    "Nomes mal grafados na legenda: Saia Velha (Saiavelha/Sa Velha), Argolo (Argulo), Abijaodi (Abijalde), Marcelo Cruz (rótulo no relato do item 6, falante é o relator Nazareno Araújo).",
+    "Votos de quem apenas acompanha (itens 3, 4, 5 e vote implícito da presidente/relatora) têm ts aproximados e confiança media/baixa.",
+    "Números de processo dos itens 4 e 5 podem estar incompletos ou errados na legenda."
+  ]
+}

@@ -1,0 +1,699 @@
+{
+ "meta": {
+  "video_id": "YXcpyAaNQHk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1167",
+  "data": "2025-09-05",
+  "formato": "presencial e transmissão online",
+  "presidente_da_sessao": "Artur Neto (Diretor-Geral)",
+  "diretores_presentes": [
+   "Artur Neto",
+   "Pietro Mendes",
+   "Symone Araújo",
+   "Daniel Maia",
+   "Fernando Moura"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Primeira reunião de Artur Neto (Diretor-Geral) e Pietro Mendes após a posse, no mesmo dia.",
+   "Sessão regulatória de ≈ 3h30; 13 itens: 11 deliberados, 1 retirado de pauta (item 11) e 1 com pedido de vista (item 13).",
+   "Itens 3 e 4 apreciados em conjunto."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:22:57",
+   "processo": "48610.486104/218/2025 (legenda; número incerto)",
+   "interessado": "Superintendência de Biocombustíveis e Qualidade de Produtos (SBQ)",
+   "assunto": "Alteração da Resolução ANP 807/2020 (especificação da gasolina) para adequação ao E30 (Resolução CNPE 9/2025): RON mínimo de 93 para 94, massa específica da gasolina A (688,9 kg/m3) para teores de etanol anidro de 27 a 30%, e prazos de adaptação antes de autuação (distribuição 15 dias, 30 no Norte; revenda 30 dias, 60 no Norte), igual ao do diesel (Res. 968/2024).",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, audiência pública)",
+    "especificação de combustíveis",
+    "gasolina / etanol anidro (E30)",
+    "abastecimento",
+    "biocombustíveis"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova minuta que altera a Res. ANP 807/2020 e a nota técnica 6/2025 da SBQ com a resposta às contribuições da consulta/audiência públicas 4/2025; prazos de transição espelham o diesel; menção à decisão de diretoria 530/2025 (Vibra, bases de Caracaraí e Oriximiná).",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "0:22:57",
+     "justificativa": "elevar o RON garante ao consumidor o benefício do E30; prazos de transição dão isonomia e previsibilidade e evitam autuações indevidas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "0:37:22",
+     "justificativa": "evita piora da especificação da gasolina A com o aumento do etanol; benefícios diretos ao consumidor; alinhado à Lei do Combustível do Futuro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:39:35",
+     "justificativa": "rito expresso exigido pelo CNPE; contribuições não acatadas poderão entrar na revisão futura",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:41:39",
+     "justificativa": "solução de transição espelhada no biodiesel atende pleitos dos agentes; caso Vibra no Norte mostrou a necessidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (presidente da sessão)",
+     "ts": "0:44:46",
+     "justificativa": "parabeniza a SBQ pelo trabalho célere em atendimento ao CNPE",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:46:02",
+   "processo": "48600.202557/2025 (legenda: 48600 202557 de 2025)",
+   "interessado": "SBQ",
+   "assunto": "Alteração pontual da Resolução ANP 920/2023 (especificação do biodiesel): ensaio de contaminação total passa a usar a versão mais atual da norma EN 12662, com dispensa de AIR e de consulta/audiência públicas.",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, audiência pública)",
+    "especificação de combustíveis",
+    "biodiesel",
+    "dispensa de AIR"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Norma EN 12662 revisada em 2024 resolve os conflitos de precisão; IBP pediu a atualização (carta de 24/01/2025); PGF ratificou enquadramento nos incisos III e IV do art. 4º do Decreto 10.411/2020.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "0:46:02",
+     "justificativa": "atualização de norma obsoleta, baixo impacto, sem alteração de mérito",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator, vota favoravelmente",
+     "ts": "0:50:36",
+     "justificativa": "ensaio fundamental para a qualidade do diesel B com 15% de biodiesel; dispensa de AIR justificada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:51:07",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator, favorável integralmente",
+     "ts": "0:51:19",
+     "justificativa": "alterações pontuais dão celeridade à agenda regulatória; maior acurácia no PMQ Bio",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "0:53:00",
+     "justificativa": "parabeniza a SBQ; unanimidade declarada",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:54:59",
+   "processo": "48610.203679/2019 (legenda: 48610 203679 de 2019)",
+   "interessado": "Petrobras; Superintendência de Segurança Operacional (SSO)",
+   "assunto": "Pedido de ressarcimento de custos de estudo de dinâmica sedimentar na área de poços da concessão de Sardinha (nove poços, devolução antecipada do campo). Apreciado em conjunto com o item 4.",
+   "tema": [
+    "ressarcimento de custos / abandono de poços",
+    "responsabilidade ambiental da Petrobras",
+    "exploração e produção",
+    "campo de Sardinha"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (pleito de ressarcimento negado)",
+   "resumo_voto": "Nega o ressarcimento: responsabilidade objetiva da Petrobras pela reparação ambiental (art. 225 CF) de poços anteriores à Rodada Zero, que ela perfurou e dos quais obteve proveito; ANP não tem de ressarcir nenhum valor.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, nega o ressarcimento",
+     "ts": "0:54:59",
+     "justificativa": "acompanha SSO e Procuradoria; Petrobras se apropriou do bônus e não pode transferir o ônus à União",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "0:59:00",
+     "justificativa": "a empresa se beneficiou da produção, tem responsabilidade ambiental objetiva",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:59:37",
+     "justificativa": "tema já enfrentado nos poços órfãos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:00:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "1:00:30",
+     "justificativa": "reforça a posição: passivo de abandono não pode ser transferido ao Tesouro; cumprimenta o procurador Marcos Portela",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:54:59",
+   "processo": "48610.009187/2017 (legenda: 48610 009187 de 2017)",
+   "interessado": "Petrobras; SSO",
+   "assunto": "Pedido de ressarcimento de custos de restabelecimento das condições de segurança (abandono permanente) do poço 3-PIA-23-AL, campo de Piaçabuçu, bacia de Alagoas. Apreciado em conjunto com o item 3.",
+   "tema": [
+    "ressarcimento de custos / abandono de poços",
+    "responsabilidade ambiental da Petrobras",
+    "exploração e produção",
+    "bacia de Alagoas"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (pleito de ressarcimento negado)",
+   "resumo_voto": "Mesmos fundamentos do item 3: sem ressarcimento a Petrobras.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, nega o ressarcimento",
+     "ts": "0:54:59",
+     "justificativa": "mesmos fundamentos do item 3",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "0:59:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:59:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:00:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "1:00:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:03:08",
+   "processo": "48600.204269/2022 (legenda: 48600 204 269 de 22)",
+   "interessado": "Xen Energia do Brasil Ltda.; Superintendência de Dados Técnicos (SDT); ANEEL; MME",
+   "assunto": "Recurso da Xen Energia contra exigência da SDT de manifestação prévia da ANEEL para emitir Declaração de Interferência Prévia (DIP) de projeto de eólica offshore após a Lei 15.097/2025; requisitos para emissão de DIP.",
+   "tema": [
+    "energia eólica offshore",
+    "declaração de interferência prévia (DIP)",
+    "recursos administrativos",
+    "regulação normativa (resolução, consulta pública, audiência pública)"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Conhece o recurso e nega provimento; emissão de DIP condicionada ao art. 19 da Portaria Normativa MME 52/2022 ou a procedimento a definir em ato infralegal; SDT comunicará as demais interessadas (Quer Marine Brasil, OW Brasil). Processo foi retirado de pauta na RD de 24/07/2024 (legenda).",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:03:08",
+     "justificativa": "Lei 15.097/2025 não revogou expressamente as normas anteriores; SDT, PGF, MME e ANEEL convergem",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "1:08:27",
+     "justificativa": "sem regulamentação não há como dar DIP; processo-piloto do SENAI servirá como sandbox",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:09:57",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:10:09",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator; acrescenta que a agência está sensível e preparada para emitir o documento quando houver base normativa",
+     "ts": "1:10:16",
+     "justificativa": "urgência para os projetos (FID); falta regulamentação infralegal",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:12:42",
+   "processo": "48610.233990/2024 (legenda: 48 610 23399 de 2024)",
+   "interessado": "Superintendência de Fiscalização do Abastecimento (SFI); Meta Globaltech",
+   "assunto": "Projeto piloto de equipamento protótipo (comodato, sem custo) para verificação da qualidade de combustíveis em fiscalizações de campo (teor de biodiesel no diesel B e metanol no etanol hidratado e gasolina C), 180 dias prorrogáveis, núcleos de São Paulo e Belo Horizonte.",
+   "tema": [
+    "fiscalização e sanções",
+    "qualidade de combustíveis",
+    "projeto piloto / sandbox regulatório",
+    "comodato",
+    "abastecimento"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (com acréscimo do relator)",
+   "resumo_voto": "Aprova o projeto piloto em comodato com a Meta Globaltech; acréscimo verbal do relator: ampla divulgação para outras empresas e atenção da SFI ao PMI (Lei 14.133/2021), conforme parecer 250/2025 da PGF. Processo havia sido retirado antes para análise do comodato.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova (com acréscimo sobre divulgação/PMI)",
+     "ts": "1:14:00",
+     "justificativa": "fiscalização em campo permite interdição cautelar imediata; parecer da PGF sem óbices",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "1:22:11",
+     "justificativa": "novas tecnologias contra fraudes; ganha-ganha por comodato; registra operação Carbono Oculto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:24:10",
+     "justificativa": "sugere canal permanente para parcerias com empresas e startups",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:28:13",
+     "justificativa": "lembra o item 33 do parecer 250/2025 da PGF sobre PMI; protege consumidor e agente sadio",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator e o acréscimo do relator",
+     "ts": "1:42:16",
+     "justificativa": "tecnologia como aliada no combate a fraudes; fez questão de ordem sobre incluir o PMI no voto",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:44:02",
+   "processo": "48610.217011/2024 (legenda: 48 610 217 011 de 2024)",
+   "interessado": "SBQ; grupo de trabalho (Portaria ANP 254/2024); SDC",
+   "assunto": "Avaliação da descontinuidade da comercialização dos óleos diesel S500 e S1800 (art. 23 da Res. ANP 968/2024), conforme nota técnica conjunta 14/2025 do GT.",
+   "tema": [
+    "especificação de combustíveis",
+    "óleo diesel S500 / S1800 / S10",
+    "regulação normativa (resolução, consulta pública, audiência pública)",
+    "abastecimento",
+    "meio ambiente"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (nos termos do voto do relator)",
+   "resumo_voto": "Aprova monitoramento do mercado (fórum de acompanhamento, painel dinâmico e infográfico atualizado a cada semestre) em vez de cronograma de descontinuidade; afasta por ora a vedação de novas autorizações de produtores de S500 e S1800 e de ampliação de capacidade, com aprofundamento em 180 dias e eventual rito próprio (AIR, consulta, audiência). S10 já é 66% do consumo (84% projetado em 2030).",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova monitoramento e afasta a vedação por ora",
+     "ts": "1:44:02",
+     "justificativa": "vedação sem demonstração de benefícios e riscos, exigiria AIR, consulta e audiência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator integralmente",
+     "ts": "1:58:49",
+     "justificativa": "vedação não pode ser acolhida agora por falta de fundamentação, sem que a diretoria seja contrária a ela",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:59:34",
+     "justificativa": "vê base legal na competência ambiental (Lei do Petróleo, art. 8º) para a descontinuidade; monitoramento é a solução adequada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator integralmente",
+     "ts": "2:02:42",
+     "justificativa": "não se encerra o tema, apenas uma etapa; aprofundar logística, infraestrutura e sinal de investimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "2:05:00",
+     "justificativa": "a diretoria é favorável à migração, falta apenas o rito devido para a vedação",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "2:08:03",
+   "processo": "48610.227775/2024 (legenda: 48610 22775 de 2024)",
+   "interessado": "Virtu GNL Participações S.A. (Virtu Par); SIM",
+   "assunto": "Projeto de GNL em pequena escala (fase 1 do corredor verde): três pontos de abastecimento de frota própria com GNL em Santo Antônio dos Lopes (MA), Balsas (MA) e Parauapebas (PA); termo de compromisso autorizativo e portarias autorizativas por 6 meses. Retorno de pedido de vista.",
+   "tema": [
+    "gás natural / GNL",
+    "projeto piloto / sandbox regulatório",
+    "ponto de abastecimento de GNL",
+    "transição energética",
+    "autorização"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova minuta de termo de compromisso autorizativo e uma portaria para cada ponto, condicionada ao cumprimento dos requisitos; SIM monitora e relata em 6 meses; SGE definirá competência entre unidades. Pedido de vista anterior de Bruno Caselli (então DG interino), Fernando Moura e Symone Araújo, em 07/08/2025, sanado.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova",
+     "ts": "2:08:03",
+     "justificativa": "vistas saneadas; corredor de GNL reduz dependência de diesel; competitivo com diesel",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator (aderira à vista de Caselli)",
+     "ts": "2:26:01",
+     "justificativa": "vista foi para entender se as instalações estavam no escopo do termo; sanado pela SIM",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "2:27:07",
+     "justificativa": "modelo verticalizado diferente do de Sabará; aprendizado; sugere prazos maiores em futuros pilotos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator (aderira à vista)",
+     "ts": "2:30:34",
+     "justificativa": "aprofundou modelo de negócio e titularidade; frota própria, não é revenda; bom laboratório regulatório",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "2:35:29",
+     "justificativa": "destaca o uso frequente de sandbox regulatório na pauta",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "2:37:48",
+   "processo": "48610.228777/2022 (legenda: 48610 228 777 de 22)",
+   "interessado": "Voto Petro Indústria e Comércio S.A. (Votorantim, SP); Superintendência de Produção de Combustíveis (SPC)",
+   "assunto": "Pedido de autorização de operação de refinaria de petróleo (232 barris/dia, Res. ANP 852/2021) em instalação hoje autorizada como produtora de solventes.",
+   "tema": [
+    "autorização de refino",
+    "fiscalização e sanções",
+    "refino de petróleo",
+    "fraude tributária / irregularidades no downstream",
+    "judicialização"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (indeferido)",
+   "resumo_voto": "Indefere o pedido: irregularidades apuradas no processo de revogação da autorização de solventes (venda de nafta e solventes a empresas inexistentes ou irregulares, sem registro fiscal de passagem; mera intermediária). Acréscimo de Artur Neto: indeferimento também por critérios objetivos (volume, localização, inserção no mercado, sem capacidade real de refino), independentemente do histórico da empresa e da decisão judicial; sugestão de Pietro Mendes de a SPC avaliar régua de complexidade de refinarias fica em ata.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, indefere",
+     "ts": "2:37:48",
+     "justificativa": "histórico de descumprimento em atividade mais simples; parecer da PGF 138/2025; reanálise exigida por decisão judicial mantém o indeferimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora, indefere",
+     "ts": "2:55:15",
+     "justificativa": "refino é monopólio constitucional com risco de fraude tributária (diferimento); sugere avaliar índice de complexidade das refinarias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o voto pelo indeferimento",
+     "ts": "2:57:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha integralmente, indefere",
+     "ts": "2:57:21",
+     "justificativa": "relatório da SPC robusto; ANP revoga autorizações de agentes distantes do interesse público; alerta para apoiar a PGF nas batalhas judiciais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha com acréscimo: indeferimento por critérios objetivos independentes do histórico",
+     "ts": "3:00:31",
+     "justificativa": "acréscimo para sustentar a decisão em juízo; unanimidade com o acréscimo",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "3:10:10",
+   "processo": "48600.200838/2025 (legenda: 48 600 e 200 838 de 25)",
+   "interessado": "Sociedade de Petróleo TRR Derivados de Petróleo Ltda.; Superintendência de Distribuição e Logística (SDL)",
+   "assunto": "Recurso administrativo contra revogação de autorizações de TRR (transportador revendedor retalhista) e de operação de tancagem (90 m3), por base fechada e não comprovação de requisitos (Res. ANP 938/2023 e 960/2023).",
+   "tema": [
+    "recursos administrativos",
+    "TRR (transportador revendedor retalhista)",
+    "distribuição e revenda de combustíveis",
+    "fiscalização e sanções"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (recurso conhecido e improvido)",
+   "resumo_voto": "Conhece o recurso e nega provimento; a revogação não é penalidade e a empresa pode pedir nova autorização cumprindo os requisitos; comunicações regulares (postal e DOU); documentos (alvará, bombeiros, licença ambiental, SICAF, CADIM) não sanaram as falhas; PGF parecer 249/2025.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "3:10:49",
+     "justificativa": "falta de comprovação dos requisitos, contraditório respeitado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha, sem acréscimos",
+     "ts": "3:20:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha, sem comentários adicionais",
+     "ts": "3:20:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "3:20:33",
+     "justificativa": "fala atribuída por inferência; unanimidade declarada em seguida",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora",
+     "ts": "3:20:39",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "3:20:58",
+   "processo": "não informado",
+   "interessado": "Recorrente não identificado na legenda",
+   "assunto": "Recurso administrativo apresentado havia mais de um ano, retirado de pauta pelo relator para alinhamento com processo de revisão da NTS (relatoria de Pietro Mendes).",
+   "tema": [
+    "recursos administrativos",
+    "gás natural / transporte (NTS)",
+    "retirada de pauta"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Daniel Maia retira o item para alinhar com revisão em curso da NTS, sem ver prejuízo aos recorrentes.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, retira de pauta",
+     "ts": "3:20:58",
+     "justificativa": "alinhamento com outro processo (revisão da NTS), sem prejuízo aos recorrentes",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "3:22:13",
+   "processo": "48610.214895/2025 (legenda: 48 610 214 895 de 25)",
+   "interessado": "Petrobras; SSO (superintendente Luiz Henrique Bispo apresentou)",
+   "assunto": "Recurso da Petrobras contra a condicionante 34 (análise aprofundada de barreiras e salvaguardas, LOPA/SIL, nos cenários de risco limítrofes aos não toleráveis) como requisito para o primeiro óleo da FPSO P-78.",
+   "tema": [
+    "segurança operacional",
+    "recursos administrativos",
+    "exploração e produção",
+    "FPSO P-78",
+    "SGSO"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade (recurso conhecido e improvido)",
+   "resumo_voto": "Conhece o recurso e nega provimento; a exigência decorre das próprias diretrizes de segurança da Petrobras e de normas ISO/IEC já aplicadas às unidades afretadas; não é ingerência na gestão. Parecer 430/2025 da SSO, PGF 224/2025.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "3:22:13",
+     "justificativa": "regulação proativa no espírito do SGSO; exige apenas o que a empresa já exige para unidades afretadas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:38:29",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "3:38:47",
+     "justificativa": "a ANP exige o que já consta nos procedimentos dos próprios operadores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:39:33",
+     "justificativa": "robustez técnica da SSO; efeito pedagógico para as próximas unidades da Petrobras",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "3:42:30",
+     "justificativa": "segurança operacional é inegociável; estudos podem ser feitos enquanto a plataforma chega",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "3:43:30",
+   "processo": "48610.219295/2022 (legenda: 48 610 219 295 de 2022)",
+   "interessado": "SBQ (Centro de Pesquisas e Análises Tecnológicas, CPT)",
+   "assunto": "Manual para solicitação de autorizações de hidrogênio de baixa emissão de carbono.",
+   "tema": [
+    "hidrogênio de baixo carbono",
+    "regulação normativa (resolução, consulta pública, audiência pública)",
+    "pedido de vista"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "pedido de vista (retirado de pauta)",
+   "resumo_voto": "Pedido de vista do Diretor-Geral, com adesão de Pietro Mendes; Daniel Maia e Symone Araújo não aderiram. Diretrizes consideradas importantes; ajustes formais pendentes.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator (processo retirado por vista)",
+     "ts": "3:43:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "pede vista",
+     "ts": "3:44:59",
+     "justificativa": "quer estudo aprofundado e verificar ajustes formais chegados na semana; espera retorno rápido",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "adere ao pedido de vista",
+     "ts": "3:46:17",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "não adere à vista",
+     "ts": "3:46:04",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "não adere à vista",
+     "ts": "3:46:15",
+     "justificativa": "satisfeita",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "11",
+   "motivo": "retirada pelo relator Daniel Maia para alinhar com a revisão da NTS",
+   "ts": "3:20:58"
+  },
+  {
+   "id": "13",
+   "motivo": "pedido de vista do Diretor-Geral com adesão de Pietro Mendes",
+   "ts": "3:44:59"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: o Diretor-Geral aparece como «Artur Wat» e a relatora como «Simone Araújo»; mapeados para Artur Neto e Symone Araújo (lista do config).",
+  "Presidente da sessão: Artur Neto, Diretor-Geral, que anuncia os itens e vota por último; sua posição de voto em cada item tem confiança media e ts aproximado.",
+  "Números de processo transcritos da legenda, parcialmente incertos (formato original 48610.xxxxxx/aaaa).",
+  "Item 10: a fala de Daniel Maia não aparece separada na legenda; voto inferido da declaração de unanimidade (confiança baixa).",
+  "Item 13: pedido de vista feito pelo Diretor-Geral (fala atribuída por contexto) e adesão de Pietro Mendes; ts da recusa de Daniel Maia e Symone Araújo aproximados.",
+  "Item 11: processo e recorrente não identificados na legenda.",
+  "Item 9: o acréscimo de fundamento (critérios objetivos) é de Artur Neto, e a sugestão de régua de complexidade é de Pietro Mendes, ambos por inferência de falantes.",
+  "Bruno Caselli, Patricia Baran e Mariana Cavadinha são citados como ex-diretores substitutos, não votaram nesta reunião; Luiz Henrique Bispo é superintendente (SSO)."
+ ]
+}

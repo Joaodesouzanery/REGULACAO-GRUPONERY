@@ -1,0 +1,410 @@
+{
+ "meta": {
+  "video_id": "Zq0cIMWdTMk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "9",
+  "data": "2024-06-26",
+  "formato": "presencial com participação virtual",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente interino)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Luiz Ricardo",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Abertura às 10h09; encerrada às 12h24 (ts 2:21:29). Pauta de 8 itens (itens 4, 5 e 6 julgados em bloco).",
+   "Antes da pauta (ts 0:06:35 a 0:39:00), manifestação de servidores sobre o movimento Valoriza Regulação; diretores Catanant e outros declararam apoio. Não houve deliberação.",
+   "Na legenda o presidente cita 25 de junho; o título do vídeo indica 26/06/2024, adotado como data.",
+   "Itens 1, 2, 3, 4-6 e 8 unânimes; item 7 suspenso por pedido de vista de Catanant."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:44:58",
+   "processo": "Referendo da Decisão 669 de 17/06/2024 (isenção de requisitos do RBAC 94)",
+   "interessado": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama)",
+   "assunto": "Referendo de decisão ad referendum do Diretor-Presidente: isenção de requisitos do RBAC 94 para operações de drones classe 3 em BVLOS e acima de 120 m, para mapeamento de impactos ambientais no Rio Grande do Sul, enquanto durar o decreto de calamidade pública",
+   "tema": [
+    "regulação normativa (isenção de requisitos, RBAC 94)",
+    "drones / RPAS",
+    "calamidade pública Rio Grande do Sul",
+    "meio ambiente"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "Decisão ratificada por unanimidade",
+   "unanime": true,
+   "resumo_voto": "O Diretor-Presidente explicou que a isenção dura enquanto vigorar o decreto estadual de calamidade e facilita a ação dos órgãos públicos na reconstrução do RS; os demais ratificaram.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, ratifica",
+     "ts": "0:46:20",
+     "justificativa": "Isenção vale enquanto durar o decreto de calamidade no RS e permite drones classe 3 além da linha de visada para mapear impactos ambientais; apoio aos órgãos públicos na reconstrução.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "ratifica a decisão",
+     "ts": "0:46:34",
+     "justificativa": "Ratificou a decisão tomada pelo Diretor-Presidente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "ratifica (acompanha o relator)",
+     "ts": "0:46:42",
+     "justificativa": "Acompanhou o Diretor-Presidente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "ratifica (também aprova)",
+     "ts": "0:46:50",
+     "justificativa": "Disse aprovar a decisão.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:46:57",
+   "processo": "Proposta de emenda ao RBAC 117 (tema 14 da agenda regulatória: gerenciamento de risco de fadiga humana)",
+   "interessado": "Superintendência de Padrões Operacionais (SPO); operadores do RBAC 91 (aviação geral)",
+   "assunto": "Voto-vista do Diretor Luiz Ricardo sobre a proposta de emenda ao RBAC 117 (gerenciamento de risco de fadiga) para operadores do RBAC 91; relator original: Ricardo Catanant, que votou pela aprovação na 7ª reunião (14/05/2024)",
+   "tema": [
+    "regulação normativa (emenda RBAC 117)",
+    "fadiga de tripulantes / jornada e descanso",
+    "aviação geral (RBAC 91)",
+    "desburocratização / regulação responsiva"
+   ],
+   "relator": "Catanant",
+   "resultado": "Voto-vista aprovado por unanimidade, com o relator alterando seu voto para seguir o voto-vista; recomendação do Diretor Benevides à área técnica também aprovada por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Luiz Ricardo concordou com a maior parte da proposta da SPO mas divergiu quanto aos operadores do RBAC 91: dispensar autorização prévia específica para uso do apêndice E (bastaria registro/autodeclaração em sistema), flexibilizar as classes de acomodação de descanso a bordo em aeronaves executivas, ajustar jornadas e limites da tabela E2 (jornada padrão até 14 h). O relator Catanant aderiu integralmente.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "voto-vista: aprova com divergências pontuais em relação ao relator e à SPO",
+     "ts": "0:47:30",
+     "justificativa": "Cita benchmark internacional (FAA e EASA não regulam; Canadá regula); defende simplificação (regulação responsiva), rejeita exigência de acomodação classe 1/2 em aeronaves executivas de voos esporádicos, propõe jornada de 20 h/14 h de voo com mitigações e jornada padrão de até 14 h.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "relator, altera o voto e segue integralmente o voto-vista",
+     "ts": "1:01:30",
+     "justificativa": "Disse que, diante do alinhamento internacional, de FAA e EASA não terem regulamento para aviação privada e de serem voos esporádicos, passa a seguir as sugestões do voto-vista.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "aprova o voto-vista; propõe recomendação à SPO",
+     "ts": "1:02:33",
+     "justificativa": "Disse que a proposta ficou mais robusta e completa e recomendou que a SPO acompanhe a aplicação das regras ao RBAC 91 e proponha ajustes se necessário.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o voto-vista (aprova)",
+     "ts": "1:03:30",
+     "justificativa": "Afirmou que acompanha integralmente o voto-vista; destacou desburocratização, assento reclinável e que o problema regulatório da aviação geral difere do RBAC 121; apoiou a recomendação.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:07:11",
+   "processo": "Recurso administrativo contra decisão de primeira instância em auto de infração (Operação Dédalo)",
+   "interessado": "Flex Aéreo Ltda (organização de manutenção)",
+   "assunto": "Recurso da OM Flex Aéreo contra multa e suspensão de 180 dias do certificado, por declarar reparos em aeronaves (acidente em 2016 e interferência ilícita em 2018) sem comunicar a subcontratação de mecânico externo, em desacordo com o RBAC 145 (145.217); art. 299, V, do CBA",
+   "tema": [
+    "fiscalização e sanções (auto de infração)",
+    "recursos administrativos",
+    "manutenção aeronáutica (RBAC 145)",
+    "regulação responsiva",
+    "Operação Dédalo"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "Provimento parcial: mantida a multa, afastada a suspensão do certificado; determinado que a SPO inclua o caso na vigilância continuada; aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "O relator entendeu comprovada a materialidade e a perda de rastreabilidade pela omissão da subcontratação, manteve a multa, mas afastou a suspensão de 180 dias pelo PAC firmado, esforços da empresa e interesse público, citando a regulação responsiva.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provimento parcial do recurso",
+     "ts": "1:12:00",
+     "justificativa": "Mantém a multa (um valor por infração, dado ilegível na legenda) e afasta a suspensão; destaca rastreabilidade, agravantes de risco e vantagem, PAC anterior e atuação da SPO ao barrar o responsável técnico.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:25:11",
+     "justificativa": "Acompanhou o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:25:25",
+     "justificativa": "Considerou a sanção pecuniária e a questão do responsável técnico adequadas à política de responsabilização aplicada em casos semelhantes.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:26:30",
+     "justificativa": "Disse que acompanha o relator.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:26:48",
+   "processo": "Recurso administrativo em auto de infração (processo de final 11)",
+   "interessado": "Emerson Mateus",
+   "assunto": "Recurso de mecânico de manutenção aeronáutica contra multa e suspensão de licença e habilitações, por assinar registros de manutenção de serviços feitos por mecânico subcontratado sem registro de subcontratação (art. 299, I, do CBA; RBAC 145.217). Duas condutas; multas somando R$ 10.000 e 180 dias de suspensão em primeira instância.",
+   "tema": [
+    "fiscalização e sanções (auto de infração)",
+    "recursos administrativos",
+    "manutenção aeronáutica (RBAC 145)",
+    "licença de mecânico",
+    "Operação Dédalo",
+    "julgamento em bloco"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "Provimento parcial: mantida a multa e afastada a suspensão das licenças; aprovado por unanimidade (julgamento em bloco dos itens 4, 5 e 6)",
+   "unanime": true,
+   "resumo_voto": "O relator manteve as multas, afastou as suspensões por proporcionalidade, regulação responsiva e responsabilidade compartilhada com o responsável técnico e o diretor de manutenção do operador, que não tiveram licenças suspensas; encaminhou à SPO.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provimento parcial do recurso",
+     "ts": "1:30:00",
+     "justificativa": "Multa mantida e suspensão afastada; proporcionalidade, paradigma de caso recente do Diretor Catanant e PAC da empresa.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:41:50",
+     "justificativa": "Acompanhou o relator (voto único para o bloco).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:42:00",
+     "justificativa": "Votou da mesma forma que no item anterior.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:42:22",
+     "justificativa": "Disse que acompanha o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:26:48",
+   "processo": "Recurso administrativo em auto de infração (processo de final 09)",
+   "interessado": "Luiz Gustavo Guarezi (grafia da legenda incerta)",
+   "assunto": "Recurso de mecânico de manutenção aeronáutica contra multa e suspensão de licença e habilitações, por assinar registros de manutenção de serviços feitos por mecânico subcontratado sem registro de subcontratação (art. 299, I, do CBA; RBAC 145.217). Uma conduta; multa de R$ 5.000 e suspensão em primeira instância (prazo ilegível na legenda).",
+   "tema": [
+    "fiscalização e sanções (auto de infração)",
+    "recursos administrativos",
+    "manutenção aeronáutica (RBAC 145)",
+    "licença de mecânico",
+    "Operação Dédalo",
+    "julgamento em bloco"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "Provimento parcial: mantida a multa e afastada a suspensão das licenças; aprovado por unanimidade (julgamento em bloco dos itens 4, 5 e 6)",
+   "unanime": true,
+   "resumo_voto": "O relator manteve as multas, afastou as suspensões por proporcionalidade, regulação responsiva e responsabilidade compartilhada com o responsável técnico e o diretor de manutenção do operador, que não tiveram licenças suspensas; encaminhou à SPO.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provimento parcial do recurso",
+     "ts": "1:30:00",
+     "justificativa": "Multa mantida e suspensão afastada; proporcionalidade, paradigma de caso recente do Diretor Catanant e PAC da empresa.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:41:50",
+     "justificativa": "Acompanhou o relator (voto único para o bloco).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:42:00",
+     "justificativa": "Votou da mesma forma que no item anterior.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:42:22",
+     "justificativa": "Disse que acompanha o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:26:48",
+   "processo": "Recurso administrativo em auto de infração (processo de final 57)",
+   "interessado": "Antônio Gomes Leal Júnior",
+   "assunto": "Recurso de mecânico de manutenção aeronáutica contra multa e suspensão de licença e habilitações, por assinar registros de manutenção de serviços feitos por mecânico subcontratado sem registro de subcontratação (art. 299, I, do CBA; RBAC 145.217). Uma conduta; multa de R$ 5.000 e suspensão em primeira instância (prazo ilegível na legenda).",
+   "tema": [
+    "fiscalização e sanções (auto de infração)",
+    "recursos administrativos",
+    "manutenção aeronáutica (RBAC 145)",
+    "licença de mecânico",
+    "Operação Dédalo",
+    "julgamento em bloco"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "Provimento parcial: mantida a multa e afastada a suspensão das licenças; aprovado por unanimidade (julgamento em bloco dos itens 4, 5 e 6)",
+   "unanime": true,
+   "resumo_voto": "O relator manteve as multas, afastou as suspensões por proporcionalidade, regulação responsiva e responsabilidade compartilhada com o responsável técnico e o diretor de manutenção do operador, que não tiveram licenças suspensas; encaminhou à SPO.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provimento parcial do recurso",
+     "ts": "1:30:00",
+     "justificativa": "Multa mantida e suspensão afastada; proporcionalidade, paradigma de caso recente do Diretor Catanant e PAC da empresa.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:41:50",
+     "justificativa": "Acompanhou o relator (voto único para o bloco).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:42:00",
+     "justificativa": "Votou da mesma forma que no item anterior.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:42:22",
+     "justificativa": "Disse que acompanha o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:42:53",
+   "processo": "Recurso administrativo contra decisão de segunda instância (autos de infração 416 a 419, de julho de 2015; número do processo não legível)",
+   "interessado": "Gol Linhas Aéreas S.A. (antiga Varig Linhas Aéreas)",
+   "assunto": "Recurso da Gol contra multa aplicada pela ASTEC/Agin em 2ª instância por operar aeronaves (cerca de 61 aeronaves, 2012 a 2014) com tarefas do programa de manutenção vencidas; alegações de prescrição intercorrente, atenuante de ausência de reincidência e proporcionalidade. Sustentação oral do advogado Renan Melo de Souza (15 min).",
+   "tema": [
+    "fiscalização e sanções (auto de infração, multa)",
+    "recursos administrativos",
+    "prescrição intercorrente",
+    "manutenção aeronáutica (programa de manutenção)",
+    "acordo substitutivo de sanção",
+    "sustentação oral"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "Pedido de vista do Diretor Catanant; julgamento suspenso",
+   "unanime": false,
+   "resumo_voto": "O relator rejeitou a prescrição intercorrente (dois eventos interruptivos), a atenuante e a alegação de cerceamento, adotou a contagem de uma ocorrência por aeronave/dia (10.854 ocorrências, valor final da multa reduzido; valor exato ilegível na legenda) e propôs avaliar em 60 dias acordo substitutivo de sanção (obrigação de fazer, ex.: bolsas do programa Asas para Todos). Catanant pediu vista para examinar a prescrição.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, conhece e dá provimento parcial (reforma a multa para valor menor) e propõe acordo substitutivo",
+     "ts": "1:53:30",
+     "justificativa": "Afasta a prescrição, mantém a análise de risco das tarefas, não aplica a atenuante por haver outras sanções no período, recalcula as ocorrências por dia/aeronave e propõe avaliar acordo substitutivo (Lei 9.784/99 art. 68).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "pede vista",
+     "ts": "2:04:58",
+     "justificativa": "Sem reparo ao voto do relator, mas pediu vista para olhar com mais cuidado a questão da prescrição, após a manifestação da interessada.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "2:05:22",
+   "processo": "Proposta de instauração de consulta pública (tema 11 da agenda regulatória 2023-2024)",
+   "interessado": "Superintendência de Infraestrutura Aeroportuária (SIA) e Superintendência de Acompanhamento de Serviços Aéreos (SAS)",
+   "assunto": "Consulta pública sobre minutas de resolução sobre o tratamento do passageiro indisciplinado no transporte aéreo regular doméstico e de emenda ao RBAC 108 (e alteração da Resolução 400), em decorrência da Lei 14.368/2022 (art. 232 do CBA)",
+   "tema": [
+    "regulação normativa (consulta pública, resolução)",
+    "passageiro indisciplinado",
+    "direitos do consumidor",
+    "agenda regulatória",
+    "empresas aéreas",
+    "segurança da aviação"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "Aprovada a instauração de consulta pública de 45 dias, por unanimidade",
+   "unanime": true,
+   "resumo_voto": "O relator votou pela consulta pública de 45 dias; mudou de 18 para 6 meses o prazo máximo para operacionalizar o compartilhamento de lista de passageiros impedidos de voar (impedimento de 12 meses), com rol de condutas e sanções. Os demais acompanharam, destacando segurança e participação do consumidor.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, aprova a instauração da consulta pública",
+     "ts": "2:07:00",
+     "justificativa": "Prazo de 45 dias; reduz o prazo de implantação do mecanismo de compartilhamento de dados para 6 meses; sanções e condutas gravíssimas sujeitas ao impedimento de voar.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator (aprova)",
+     "ts": "2:15:54",
+     "justificativa": "Tema complexo, requer participação intensiva da sociedade; equilibrar universalização do transporte aéreo e ambiente confinado.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "2:17:39",
+     "justificativa": "Destacou a relevância da participação do sistema de defesa do consumidor e a segurança como prioridade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "2:19:00",
+     "justificativa": "Congratulou o relator, elogiou a redução do prazo de entrada em vigor e as áreas técnicas; destacou o aumento de casos pós-pandemia.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processos, valores de multa e prazos de suspensão estão ilegíveis ou imprecisos em vários pontos e foram omitidos ou sinalizados.",
+  "O Diretor-Presidente Tiago Pereira (interino) é nomeado na própria fala de abertura; seus votos foram atribuídos por inferência a quem preside e vota por último (confiança media).",
+  "O diretor aparece na legenda como «Ricardo Catan» / «Rogério Benevides»; registrado como Catanant e Benevides conforme a lista do config.",
+  "Minutos de votos de quem apenas acompanha o relator são aproximados. Nos itens 4 a 6 há um único voto de cada diretor para o bloco.",
+  "No item 7, o voto do Diretor Benevides e do Presidente não foi registrado porque o julgamento foi suspenso pelo pedido de vista; a legenda sugere que Benevides pode ter sido consultado logo antes de Catanant, sem resposta clara.",
+  "Itens 4, 5 e 6: associação nome do mecânico ao número final do processo (11, 09, 57) feita pela ordem lida; grafia de Luiz Gustavo Guarezi incerta."
+ ]
+}

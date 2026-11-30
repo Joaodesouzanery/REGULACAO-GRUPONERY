@@ -1,0 +1,48 @@
+{
+  "meta": {"video_id": "RlT5THnwWdk", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1ª Reunião Deliberativa Extraordinária de 2024", "data": "2024-05-17", "formato": "presencial/não informado",
+    "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente)",
+    "diretores_presentes": ["Tiago Pereira", "Luiz Ricardo", "Benevides", "Catanant"],
+    "ausentes": [],
+    "observacoes": ["Sessão das 18:37 às 18:52 de 17/05/2024.", "2 itens deliberados, ambos relatados pelo Diretor-Presidente por delegação (Portaria 14.628/2024) para medidas emergenciais do estado de calamidade no Rio Grande do Sul; ambos aprovados por unanimidade."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:02:44",
+      "processo": "não informado", "interessado": "FRAPORT Brasil S.A. Aeroporto de Porto Alegre (concessionária)",
+      "assunto": "Proposta de resolução que define condições especiais de operações aéreas e aeroportuárias na Base Aérea de Canoas (RS) durante o estado de calamidade pública, abrindo-a a operação civil (passageiros e cargas, RBAC 121)",
+      "tema": ["aeroportos / concessão", "calamidade pública / Rio Grande do Sul", "medida emergencial", "Aeroporto de Porto Alegre / Base Aérea de Canoas"],
+      "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Abertura da Base Aérea de Canoas à operação civil enquanto o Aeroporto Salgado Filho estiver suspenso; dispensa de consulta pública pela urgência; sem óbices das áreas técnicas e da procuradoria; fundamento no art. 28 §3º do CBA.",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "relator, aprova", "ts": "0:08:30", "justificativa": "urgência e calamidade pública dispensam consulta prévia; manifestação de interesse da concessionária e ausência de óbices técnicos; parabeniza as áreas técnicas, a procuradoria, o Comando da Aeronáutica e o Ministério de Portos e Aeroportos", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:11:10", "justificativa": "agradece aos servidores envolvidos na reabertura da conectividade para o povo gaúcho", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:11:33", "confianca": "alta"},
+        {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:11:41", "justificativa": "congratula os envolvidos, inclusive a procuradoria da ANAC e a do Ministério de Portos e Aeroportos", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:12:09",
+      "processo": "não informado", "interessado": "Operadores aéreos RBAC 121 (Azul, Gol e outros)",
+      "assunto": "Proposta de resolução que prorroga por 90 dias a validade de habilitações, certificados, averbações, treinamentos e exames de pessoal de operadores aéreos regidos pelo RBAC 121 vincendos entre maio e julho de 2024",
+      "tema": ["empresas aéreas", "segurança / certificação de pessoal", "calamidade pública / Rio Grande do Sul", "regulação normativa", "RBAC 121"],
+      "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Prorrogação de 90 dias por impactos do estado de calamidade no RS sobre colaboradores dos operadores; mitigações de risco da SPO; complementa a resolução 4.742 (profissionais fora do RBAC 121) deliberada em 14/05.",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "relator, aprova", "ts": "0:15:00", "justificativa": "dar continuidade às operações sem prejuízo da segurança operacional; elogia a SPO pela presteza", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:15:55", "justificativa": "reconhece o trabalho técnico no processo", "confianca": "media"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:16:16", "confianca": "media"},
+        {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:16:19", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Números de processo não ditos na sessão.",
+    "Legenda automática falha em trechos finais (votos do item 2 truncados); ts de seguidores aproximados.",
+    "Nomes ditos: Luiz Ricardo Nascimento, Rogério Benevides, Ricardo Catanant, mapeados para Luiz Ricardo, Benevides, Catanant da lista do config.",
+    "Presidente da sessão Tiago Pereira citado nominalmente na própria sessão (Diretor-Presidente); ts do voto do relator aproximado.",
+    "O relatório diz RBAC 120 no fim do voto do item 2, por erro de legenda; entendido RBAC 121."
+  ]
+}

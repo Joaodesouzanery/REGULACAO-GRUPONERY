@@ -1,0 +1,473 @@
+{
+ "meta": {
+  "video_id": "n6OCGR_4sWc",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de quem só acompanha aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1176",
+  "data": "2026-02-13",
+  "formato": "videoconferência/híbrida (não confirmado)",
+  "presidente_da_sessao": "Artur Neto (Diretor-Geral)",
+  "diretores_presentes": [
+   "Artur Neto",
+   "Pietro Mendes",
+   "Symone Araújo",
+   "Daniel Maia",
+   "Fernando Moura"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "7 processos deliberados, todos aprovados por unanimidade; item 2 (querosene de aviação), item 8 da pauta regulatória e item 1 da sessão administrativa (regimento interno) retirados por pedido de vista.",
+   "Nos itens 6 e 7 (prazo exploratório), mesma matéria com desfechos opostos: Vipetro deferido; BGM indeferido com encerramento do contrato.",
+   "Em considerações finais Pietro Mendes anuncia reunião extraordinária em 27/02/2026 para consulta pública sobre base regulatória de ativos (transporte de gás)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:09:22",
+   "processo": "48610.229680/2024",
+   "interessado": "SDL (Superintendência de Distribuição e Logística)",
+   "assunto": "Minuta de resolução que altera as Resoluções ANP 937, 938, 941, 942, 943, 950 e 957/2023 para atualizar o valor do capital social integralizado mínimo de agentes regulados (distribuição de combustíveis líquidos, solventes, GLP, TRR, produção de óleo acabado/refino de óleo usado)",
+   "tema": [
+    "regulação normativa",
+    "capital social mínimo",
+    "distribuição de combustíveis",
+    "TRR",
+    "atualização monetária (IGP-M)",
+    "Lei Complementar 225/2026"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a nota técnica 19/2025 da SDL, a tabela de acatamento das contribuições da consulta pública e a minuta; vigência em agosto de 2026 com prazo até o fim de 2026 para regularização documental; para distribuidoras de combustíveis o valor passa a R$ 10 milhões (a atualização pelo IGP-M levaria a 95 milhões) em atenção à Lei Complementar citada, que fixou patamares mínimos.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:10:30",
+     "justificativa": "capital social mínimo como barreira à entrada de empresas de fachada e sinal de solidez; sugere à SDL avaliar patrimônio líquido mínimo e diferenciação por porte na agenda regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "0:20:26",
+     "justificativa": "de acordo com o aumento do capital social mínimo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:20:44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:21:03",
+     "justificativa": "atualização restaura a efetividade das exigências econômicas; adequação à lei complementar respeita hierarquia normativa; sugere à SDL e SPC revisar as demais atividades no planejamento regulatório",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (proclama aprovado por unanimidade)",
+     "ts": "0:23:15",
+     "justificativa": "voto do presidente da sessão; identificado pelo cargo (Diretor-Geral) e pela menção «diretor Artur» nas falas de colegas",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:23:25",
+   "processo": "48600.200999/2022",
+   "interessado": "SBQ (Superintendência de Biocombustíveis e Qualidade de Produtos)",
+   "assunto": "Minuta de resolução que altera a Resolução ANP 856/2021 (especificação dos querosenes de aviação; ação regulatória 4.3): fim da denominação JET C, componente sintético de mistura (SBC), importação de mistura",
+   "tema": [
+    "regulação normativa",
+    "querosene de aviação",
+    "combustível sustentável de aviação (SAF)",
+    "qualidade de combustíveis",
+    "agenda regulatória"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "retirado de pauta por pedido de vista (Symone Araújo)",
+   "resumo_voto": "Relator fez apenas o relatório, com apresentação da SBQ; antecipou preliminarmente que acompanharia a proposta da área, sem antecipar voto formal. Vista pedida pela diretora Symone Araújo nos termos do art. 44 da IN 19/2024 para aprofundamento técnico.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "pede vista",
+     "ts": "0:01:53",
+     "justificativa": "aprofundamentos técnicos dada a relevância do tema",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, apresenta relatório sem votar",
+     "ts": "0:36:02",
+     "justificativa": "preliminarmente acompanharia a proposta da SBQ; aguarda contribuições da vista",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:36:34",
+   "processo": "48610.223080/2024",
+   "interessado": "SPL (Superintendência de Promoção de Licitações)",
+   "assunto": "Nova resolução sobre processos de cessão de contratos de exploração e produção (substitui Res. ANP 785/2019 e Portaria 132/2022 por resolução e instrução normativa); dispensa de AIR e audiência pública precedida de consulta pública por 45 dias; extinção do CAP (Comitê de Avaliação das Propostas de Parceria)",
+   "tema": [
+    "cessão de contratos E&P",
+    "regulação normativa",
+    "dispensa de AIR",
+    "consulta pública",
+    "governança / simplificação administrativa",
+    "CAP"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dispensa AIR (baixo impacto, Decreto 10.411/2020) e autoriza audiência pública precedida de consulta por 45 dias; substitui o CAP pela atuação das unidades da ANP e usa o termo cessão em vez de transferência de titularidade. Item voltava de vista do diretor Pietro Mendes.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova",
+     "ts": "0:37:18",
+     "justificativa": "simplificação administrativa, CAP mais burocrático que efetivo; PFNP sem óbice jurídico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora",
+     "ts": "0:53:15",
+     "justificativa": "após vista e conversas com SPL e coordenação do CAP, adere integralmente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a relatora, com ponto de atenção",
+     "ts": "0:53:50",
+     "justificativa": "apoia consulta pública; levanta caso concreto (ampliação do rol de dados que a ANP transfere do cedente ao cessionário) que pode ser tratado na norma geral; mantém o processo concreto na sua diretoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora",
+     "ts": "0:59:00",
+     "justificativa": "comenta que o CAP funcionava mais como compilador de pareceres; passo importante, parecer conjunto pode ser reavaliado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (proclama aprovado por unanimidade)",
+     "ts": "1:09:40",
+     "justificativa": "voto do presidente da sessão; identificado pelo cargo (Diretor-Geral) e pela menção «diretor Artur» nas falas de colegas",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:11:10",
+   "processo": "48610.225834/2024",
+   "interessado": "Petro Recôncavo (concessionária; Recôncavo IPSA, mesmo grupo) / SDP",
+   "assunto": "Início do processo de extinção do contrato de concessão do campo de Juriti (Bacia do Recôncavo; 6ª rodada), por descumprimento do prazo de 12 meses da Res. CNPE 2/2016 para retomar a produção ou transferir direitos; PDI em até 180 dias",
+   "tema": [
+    "extinção de concessão",
+    "exploração e produção",
+    "descomissionamento",
+    "Res. CNPE 2/2016 e 5/2022",
+    "campo Juriti",
+    "Bacia do Recôncavo"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Nega provimento ao pedido de prorrogação; inicia a extinção do contrato; determina PDI em 180 dias e execução após aprovação da SSO. Concessionária produziu em um único mês desde 2022 e informou retomada que não ocorreu.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova",
+     "ts": "1:11:46",
+     "justificativa": "descumprimento do prazo, informação inconsistente da empresa sobre retomada, devido processo legal observado, parecer favorável da PFNP",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "1:18:23",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:18:36",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:18:48",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (proclama aprovado por unanimidade)",
+     "ts": "1:18:52",
+     "justificativa": "voto do presidente da sessão; identificado pelo cargo (Diretor-Geral) e pela menção «diretor Artur» nas falas de colegas",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:19:00",
+   "processo": "48610.212387/2025",
+   "interessado": "BW Energy / BWN Maromba (concessionária) / SDP",
+   "assunto": "Resultado da análise da 3ª revisão do plano de desenvolvimento do campo de Maromba (Bacia de Campos; Rodada Zero): revisão do prazo contratual (fim em 31/12/2047) e prorrogação do prazo de início de produção para 31/03/2028",
+   "tema": [
+    "plano de desenvolvimento",
+    "exploração e produção",
+    "campo Maromba",
+    "prorrogação contratual",
+    "Bacia de Campos",
+    "Res. CNPE 5/2022"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a 3ª revisão do PD (investimento de cerca de US$ 1,5 bilhão, primeiro óleo no 1º trimestre de 2028); revoga o item 2 da Res. de Diretoria 409/2020, fixando fim do contrato em 31/12/2047; fixa 31/03/2028 como data limite de início da produção; determina acompanhamento do cronograma e informes periódicos ao colegiado.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova",
+     "ts": "1:19:45",
+     "justificativa": "projeto tecnicamente robusto e economicamente viável segundo a SDP; decisão final de investimento tomada; acompanhamento próximo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora",
+     "ts": "1:32:35",
+     "justificativa": "adere também à preocupação com a data limite de início da produção",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:33:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:33:14",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (proclama aprovado por unanimidade)",
+     "ts": "1:33:19",
+     "justificativa": "voto do presidente da sessão; identificado pelo cargo (Diretor-Geral) e pela menção «diretor Artur» nas falas de colegas",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:33:30",
+   "processo": "48610.200327/2025",
+   "interessado": "Vipetro Petróleo S.A. / SEP",
+   "assunto": "Pedido de suspensão e restituição de prazo do período exploratório do bloco EST453 (Rodada 14; Bacia do Espírito Santo), por atraso no licenciamento ambiental junto ao IEMA/ES",
+   "tema": [
+    "fase de exploração",
+    "suspensão e restituição de prazo",
+    "licenciamento ambiental",
+    "caso fortuito / força maior",
+    "Bacia do Espírito Santo"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade (pleito deferido)",
+   "resumo_voto": "Defere: suspende o contrato até decisão do órgão ambiental sobre as locações C1/C2/R2 e restitui 1.446 dias (contados até 07/01/2025) ao período exploratório; atraso imputável exclusivamente ao órgão ambiental, equiparável a caso fortuito (cláusula 31.4; art. 393 CC).",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova",
+     "ts": "1:34:00",
+     "justificativa": "STM atestou diligência da concessionária; PFNP e SEP favoráveis; prerrogativa do concessionário de priorizar locações",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:45:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:45:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:45:32",
+     "justificativa": "sem comentários adicionais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (proclama aprovado por unanimidade)",
+     "ts": "1:45:40",
+     "justificativa": "voto do presidente da sessão; identificado pelo cargo (Diretor-Geral) e pela menção «diretor Artur» nas falas de colegas",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:45:50",
+   "processo": "48610.221181/2024",
+   "interessado": "BGM Petróleo e Gás Ltda. (55%) e outra concessionária (45%) / SEP",
+   "assunto": "Pedido de suspensão e restituição de prazo do primeiro período exploratório do contrato EST516 (Rodada 11; Bacia do Espírito Santo), por alegada falha no licenciamento ambiental (prorrogação da licença de instalação)",
+   "tema": [
+    "fase de exploração",
+    "suspensão e restituição de prazo",
+    "extinção de concessão",
+    "licenciamento ambiental",
+    "Bacia do Espírito Santo",
+    "processo sancionador"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade (pleito indeferido; contrato declarado encerrado)",
+   "resumo_voto": "Indefere o pleito e declara encerrado o contrato EST516 a contar de 06/09/2024 (fim do 1º período exploratório): sem comprovação de atraso exclusivo do órgão ambiental, de atualização cadastral nem de protocolo tempestivo da prorrogação da licença; PFNP (nota 128/2026) mantém entendimento. SEP chegou a propor deferimento em parecer anterior.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova (indefere)",
+     "ts": "1:46:38",
+     "justificativa": "dever de diligência do concessionário; ANP não pode substituir o órgão ambiental; segurança jurídica e isonomia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:59:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "2:00:09",
+     "justificativa": "fala do voto não aparece na legenda; resultado proclamado como unânime",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:00:27",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (proclama aprovado por unanimidade)",
+     "ts": "2:00:40",
+     "justificativa": "voto do presidente da sessão; identificado pelo cargo (Diretor-Geral) e pela menção «diretor Artur» nas falas de colegas",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:03:03",
+   "processo": null,
+   "interessado": "IBP (contribuições citadas)",
+   "assunto": "Item 8 da pauta regulatória (processo não identificado na legenda; contribuições do IBP mencionadas)",
+   "tema": [
+    "regulação normativa"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "retirado de pauta por pedido de vista (Artur Neto)",
+   "resumo_voto": "Diretor-Geral antecipa pedido de vista para ter mais tempo e pedir detalhamentos sobre pontos indicados pelo IBP; relator Pietro Mendes não apresentou relato.",
+   "votos": [
+    {
+     "diretor": "Artur Neto",
+     "voto": "pede vista",
+     "ts": "0:03:03",
+     "justificativa": "maior tempo e detalhamento de pontos apontados pelo IBP",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, sem relato (aguarda retorno da vista)",
+     "ts": "0:04:43",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "ADM-1",
+   "ts": "0:04:43",
+   "processo": null,
+   "interessado": "SGE",
+   "assunto": "Sessão administrativa, item 1: regimento interno da ANP, revogação da IN 224 e alteração da IN ANP 19/2024",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "regulação normativa"
+   ],
+   "relator": "Artur Neto",
+   "resultado": "retirado de pauta por pedidos de vista (Pietro Mendes, Fernando Moura, Daniel Maia)",
+   "resumo_voto": "Vista pedida por Pietro Mendes; Fernando Moura e Daniel Maia aderem à vista. Daniel Maia diz que votaria a maior parte e aprofundaria dois pontos específicos, e se disporia a retorno antecipado.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "pede vista",
+     "ts": "0:04:43",
+     "justificativa": "não conseguiu concluir a revisão do regimento interno; quer se aprofundar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "adere ao pedido de vista",
+     "ts": "0:06:28",
+     "justificativa": "já tinha pontos que aprofundou; adere formalmente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "adere ao pedido de vista",
+     "ts": "0:07:45",
+     "justificativa": "pronto para votar quase tudo, exceto dois pontos específicos",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "2 — resolução de especificação de querosene de aviação (Res. 856/2021)",
+   "relator": "Daniel Maia",
+   "motivo": "pedido de vista da diretora Symone Araújo",
+   "ts": "0:01:53"
+  },
+  {
+   "item": "8 da pauta regulatória (pedido de vista do Diretor-Geral)",
+   "relator": "Pietro Mendes",
+   "motivo": "pedido de vista",
+   "ts": "0:03:03"
+  },
+  {
+   "item": "Sessão administrativa item 1 — regimento interno",
+   "relator": "Artur Neto",
+   "motivo": "pedidos de vista de Pietro Mendes, Fernando Moura e Daniel Maia",
+   "ts": "0:04:43"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números de processo distorcidos (ex.: Simone Araújo = Symone Araújo; Arturo Wantes/Artur Watt = Artur Neto; Daniel Vieira no item 2 = Daniel Maia; Lei Complementar 255 vs 225/2026 divergem na fala).",
+  "Presidente da sessão não é nomeado na fala dos votos: atribuído a Artur Neto (Diretor-Geral conforme mandatos.json) com confiança media; ts dos votos do presidente aproximados.",
+  "Item 8 da pauta regulatória e item 1 administrativo: assunto e processo não lidos na legenda; relator do ADM-1 inferido como Artur Neto (diz que faria relatório detalhado), confiança baixa.",
+  "Item 7: o voto de Daniel Maia não aparece na legenda (diretor Pietro/Fernando se confundem na ordem); inferido da proclamação de unanimidade, confiança baixa.",
+  "Votos de quem só acompanha o relator têm ts aproximado."
+ ]
+}

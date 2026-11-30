@@ -1,0 +1,308 @@
+{
+ "meta": {
+  "video_id": "OBhgSsaKMds",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "15",
+  "data": "2024-10-08",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente interino)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Mariana Altoé",
+   "Luiz Ricardo",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "15ª Reunião Deliberativa da Diretoria Colegiada de 2024; encerrada às 17h32.",
+   "6 itens (5 de pauta e 1 extrapauta); todos unânimes; Mariana Altoé impedida no item 2.",
+   "Falha técnica interrompeu a leitura do voto no item 5."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:04:56",
+   "processo": "",
+   "interessado": "Ibama",
+   "assunto": "Referendo da decisão 686/2024 (26/09/2024): isenção de cumprimento de requisitos do RBAC Especial 94 para uso de drones na fiscalização do Ibama",
+   "tema": [
+    "regulação normativa",
+    "RBAC-E 94 / drones (RPAS)",
+    "isenção de requisitos",
+    "referendo"
+   ],
+   "relator": "Catanant",
+   "resultado": "decisão ratificada por unanimidade",
+   "resumo_voto": "Decisão aprovada ad referendum pelo diretor Catanant quando era Diretor-Presidente substituto, em razão de pedido de urgência do Ibama; colegiado ratifica.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, submete ratificação",
+     "ts": "0:05:20",
+     "justificativa": "decisão tomada ad referendum em face de pedido de urgência do Ibama para uso de drones na fiscalização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "voto": "ratifica a decisão",
+     "ts": "0:06:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "ratifica a decisão",
+     "ts": "0:06:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "ratifica a decisão",
+     "ts": "0:06:10",
+     "justificativa": "Presidente da sessão; voto por último (inferido)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:06:23",
+   "processo": "auto de infração 00890.894/2024 (número parcial pela legenda)",
+   "interessado": "João Vitor Melanda Peres (aeronauta)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância (SPL) em auto de infração: lançamento irregular de 40 voos na CIV Digital e exame de proficiência IFRA/PCM; multa e cassação das licenças",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "fraude em licença/CIV digital",
+    "regulação responsiva",
+    "aeronauta"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "provimento parcial; aprovado por unanimidade, com impedimento de Mariana Altoé",
+   "resumo_voto": "Afasta a cassação (aplicada em 1ª instância) e a substitui por suspensão de 30 dias de todos os certificados e habilitações, com multa reduzida (valor da multa pela legenda: R$ 2.049, incerto); mantém dosimetria da 1ª instância. Cita primeira penalidade, reconhecimento da autoria, novo treinamento e precedentes de 2023.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provimento parcial",
+     "ts": "0:17:36",
+     "justificativa": "cassação desproporcional à luz da regulação responsiva: primeira penalidade, reconheceu a infração, não protelou, retomou treinamento; aplica suspensão de 30 dias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "voto": "impedida",
+     "ts": "0:18:36",
+     "justificativa": "atuou como titular da SPL quando o processo foi instaurado e decidido, repassando orientações; impedimento nos termos do art. 20 da IN 166/2020",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:18:49",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator (ressalva de que são exceções)",
+     "ts": "0:18:53",
+     "justificativa": "inclinava-se pela cassação em fraudes; acompanha para buscar consenso, destacando comportamento do regulado; reafirma tolerância zero com fraude em documentos de habilitação, sendo este caso exceção",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:21:25",
+   "processo": "",
+   "interessado": "BH Airport (Confins), Galeão, concessionárias dos blocos Nordeste, Centro-Oeste e Sudeste",
+   "assunto": "Fator X nos reajustes tarifários: 2ª RPC dos aeroportos de Confins e Rio de Janeiro/Galeão (2025-2029) e 1ª RPC dos blocos Nordeste, Centro-Oeste e Sudeste (2024-2028); minuta de resolução",
+   "tema": [
+    "aeroportos e concessões",
+    "tarifas aeroportuárias",
+    "Fator X / revisão dos parâmetros da concessão (RPC)",
+    "consulta pública",
+    "regulação econômica"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova fórmula paramétrica do Fator X proposta pela área técnica (SRA), mantendo valores da consulta pública (contribuições de BH Airport, IATA, NB e CEAI), com harmonização metodológica entre aeroportos; lembra voto anterior de Catanant (ago/2022) sobre metodologias alternativas.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "0:23:33",
+     "justificativa": "harmonização metodológica do Fator X; compartilhar ganhos de produtividade com usuários; contribuições da consulta pública enfrentadas pela área técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "voto": "acompanha o relator",
+     "ts": "0:26:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:26:49",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:26:54",
+     "justificativa": "registra deliberação anterior (Fraport, Porto Alegre e Fortaleza) abrindo Fator X com melhorias apoiadas por empresas aéreas; incentiva setor a propor mecanismos nesse sentido",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:28:55",
+   "processo": "auto de infração 3041/2023 (número pela legenda, incerto)",
+   "interessado": "Yuri Marcolino Guimarães Alemar Silva (piloto); Alencar Magalhães da Silveira Júnior (proprietário da aeronave)",
+   "assunto": "Recurso administrativo contra decisão da SPO em auto de infração: transporte aéreo clandestino (voo remunerado sem autorização) e registro inadequado no diário de bordo; suspensão de 180 dias das licenças",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "transporte aéreo clandestino",
+    "diário de bordo",
+    "regulação responsiva"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "provimento parcial; aprovado por unanimidade",
+   "resumo_voto": "Mantém a infração (art. 17 da Res. 457) mas considera desproporcional suspender todas as licenças: limita a suspensão às licenças de piloto de avião (privado e comercial) e habilitações; demais sanções mantidas. Pede coordenação entre SFI e SPO em processos do mesmo contexto fático.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, provimento parcial",
+     "ts": "0:46:29",
+     "justificativa": "reconheceu a infração e pagou a multa, sem sanções anteriores; proporcionalidade e regulação responsiva; alerta de escalada para cassação em reincidência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "voto": "acompanha o relator",
+     "ts": "0:47:00",
+     "justificativa": "reforça a necessidade de coordenar internamente os autos e coibir o transporte aéreo clandestino",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:47:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:47:30",
+     "justificativa": "Presidente da sessão; voto por último (inferido)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:47:45",
+   "processo": "",
+   "interessado": "SPO (área técnica)",
+   "assunto": "Proposta de emenda ao RBAC 119: requisitos de qualificação do diretor ou gerente de manutenção (pessoal de administração estrangeiro; alternativa de licença MMA com habilitações célula e motopropulsor)",
+   "tema": [
+    "regulação normativa",
+    "RBAC 119",
+    "certificação de transporte aéreo",
+    "qualificação de pessoal / manutenção",
+    "consulta pública",
+    "AIR"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a emenda com redação ajustada pelo relator aos parágrafos 119.67(d)(1)(i) e 119.71(e)(1)(i): diploma ou certificado de curso técnico, tecnólogo ou superior com currículo compatível, ou MMA habilitado; detalhamento em instrução suplementar, acolhendo orientação da Procuradoria. Pede à SPO avaliar harmonização com o RBAC 145 (responsável técnico). Leitura interrompida por problema técnico e retomada.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, aprova com ajuste de redação",
+     "ts": "1:11:10",
+     "justificativa": "alinhar a práticas internacionais (FAA, EASA, OACI), flexibilizar sem listar titulações e viabilizar profissionais estrangeiros; MMA exige mais de 1800 h de treinamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "voto": "acompanha o relator",
+     "ts": "1:11:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:11:51",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:11:58",
+     "justificativa": "Presidente da sessão; voto por último (inferido)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6 (extrapauta)",
+   "ts": "1:12:16",
+   "processo": "",
+   "interessado": "SAR (área técnica)",
+   "assunto": "Extrapauta: proposta de emenda 12 ao RBAC 21, revisão redacional do parágrafo 21.17(b) (requisitos de certificação de tipo de aeronaves de classe especial), redesignado 21.17(b)(1)",
+   "tema": [
+    "regulação normativa",
+    "RBAC 21",
+    "certificação de produto aeronáutico",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova ajuste redacional de baixo impacto, com dispensa de AIR e de consulta pública e sem vacatio legis.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, aprova",
+     "ts": "1:19:46",
+     "justificativa": "evitar dubiedade do termo requisitos de aeronavegabilidade, abrangendo ruído, emissões e outros aspectos; baixo impacto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "voto": "acompanha o relator",
+     "ts": "1:20:10",
+     "justificativa": "concorda com dispensa de AIR e consulta pública; aderência ao Decreto sobre clareza normativa",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:20:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:20:38",
+     "justificativa": "Presidente da sessão; voto por último (inferido)",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Data: título do vídeo indica 2024-10-08, mas a fala de abertura diz 7 de outubro de 2024; adotada a do título.",
+  "Presidente da sessão não nomeado; inferido como Tiago Pereira (relator dos itens 2 e 3, preside e vota por último), conforme nota do config; votos dele nos itens 1, 4, 5 e 6 com confiança media.",
+  "Catanant citado como Ricardo Catan pela legenda; Luiz Ricardo como Luiz Ricardo Nascimento; Mariana Altoé grafada Altoé/Alué.",
+  "Números de processos e valores de multa vêm de legenda automática e podem estar errados; processos omitidos quando ilegíveis.",
+  "Minutos de votos de quem acompanha o relator são aproximados.",
+  "Nenhum item sigiloso."
+ ]
+}
