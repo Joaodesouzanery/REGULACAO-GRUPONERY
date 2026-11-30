@@ -29,7 +29,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | audiencia | 5 | 5 | 0 |
 | 2018 | workshop | 15 | 0 | 0 |
 | 2018 | diretoria | 23 | 21 | 0 |
-| 2018 | audiencia | 5 | 4 | 0 |
+| 2018 | audiencia | 5 | 5 | 0 |
 | 2017 | diretoria | 24 | 0 | 0 |
 | 2017 | audiencia | 4 | 0 | 0 |
 | 2016 | diretoria | 25 | 0 | 0 |
