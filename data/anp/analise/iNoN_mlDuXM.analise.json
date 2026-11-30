@@ -1,0 +1,516 @@
+{
+ "meta": {
+  "video_id": "iNoN_mlDuXM",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1188",
+  "data": "2026-08-07",
+  "formato": "presencial/híbrido, retomada online após o intervalo",
+  "presidente_da_sessao": "Artur Neto (Diretor-Geral; grafado Arturo Wat na legenda)",
+  "diretores_presentes": [
+   "Artur Neto",
+   "Pietro Mendes",
+   "Symone Araújo",
+   "Fernando Moura"
+  ],
+  "ausentes": [
+   "Daniel Maia (votou por escrito, lido pelo Diretor-Geral)"
+  ],
+  "observacoes": [
+   "Sessão suspensa para almoço e retomada às 3:02:54 do vídeo por alerta climático; retomada online.",
+   "9 itens regulatórios (um deles o item 2 administrativo deslocado), 1 retirado de pauta (item 7) e 1 questão de ordem de deslocamento.",
+   "Itens 3 e 4 eram retornos de vista."
+  ]
+ },
+ "itens": [
+  {
+   "id": "0 (adm. 2)",
+   "ts": "0:01:08",
+   "processo": "48610.224737/2025",
+   "interessado": "SPL (B3 S.A. Brasil, Bolsa, Balcão)",
+   "assunto": "Questão de ordem: deslocamento do item 2 da sessão administrativa (contratação da B3) para a pauta pública, ao final da sessão regulatória",
+   "tema": [
+    "institucional",
+    "licitações de E&P / oferta permanente"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Symone Araújo pede o deslocamento (art. 27, §4º, IN 24/2026) pela importância da matéria para o mercado regulado, ligada ao novo modelo de operacionalização da oferta permanente; os demais concordam.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, solicita o deslocamento",
+     "ts": "0:01:08",
+     "confianca": "alta",
+     "justificativa": "importância da matéria para o público externo e o mercado regulado"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "de acordo",
+     "ts": "0:02:59",
+     "confianca": "alta",
+     "justificativa": "a pauta administrativa também deve ter acompanhamento social"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "de acordo",
+     "ts": "0:03:10",
+     "confianca": "alta",
+     "justificativa": "pauta relevante, fruto de trabalho importante em publicidade"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "de acordo",
+     "ts": "0:03:27",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "0:03:49",
+   "processo": "48610.223 94/2022 (número incompleto na legenda)",
+   "interessado": "SBQ (Superintendência de Biocombustíveis e Qualidade de Produtos)",
+   "assunto": "Revisão das Resoluções ANP 886/2022 e 906/2022: nova resolução sobre especificações e controle de qualidade do biometano (CP 16/2025, 145 contribuições) e aprovação da Nota Técnica 6/2026 da SBQ",
+   "tema": [
+    "regulação normativa (resolução, consulta pública)",
+    "biometano",
+    "qualidade de biocombustíveis",
+    "gás natural"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a minuta de resolução consolidada do biometano (novas rotas, mistura e injeção com gás natural, enriquecimento, análise de enxofre mensal, métodos alternativos excepcionais, prazos de transição) e a NT 6/2026. Daniel Maia ausente, com voto escrito lido pelo Diretor-Geral.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova minuta e NT 6/2026",
+     "ts": "0:25:51",
+     "confianca": "alta",
+     "justificativa": "amplo processo de participação social; modernização do marco regulatório, harmonizado com as Res. 982/2025 e 987/2025"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora",
+     "ts": "0:36:56",
+     "confianca": "alta",
+     "justificativa": "parabeniza a SBQ; defende que o setor privado ajude a normatizar métodos analíticos mais baratos (NBR) em vez de só pedir flexibilização"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a relatora",
+     "ts": "0:37:11",
+     "confianca": "alta",
+     "justificativa": "evolução muito aguardada pelo setor; autorização excepcional de 2023 serviu de evidência para a revisão"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora (voto escrito lido, ausente)",
+     "ts": "0:39:49",
+     "confianca": "alta",
+     "justificativa": "alterações contribuem para o desenvolvimento do mercado de biometano com qualidade, segurança e previsibilidade"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora",
+     "ts": "0:40:50",
+     "confianca": "media",
+     "justificativa": "avanço da regulação do biometano, complementar ao gás natural; mais segurança jurídica"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:41:30",
+   "processo": "48610.2107/2025 (número incompleto na legenda)",
+   "interessado": "SDC (Superintendência de Defesa da Concorrência); agente dominante: Petrobras",
+   "assunto": "Aprovação do AIR 1/2026 da SDC (ação regulatória 2.7) e abertura de consulta pública por 45 dias, com audiência pública posterior, sobre minuta que institui o Programa de Redução da Concentração no Mercado de Gás Natural (gas release), com base no art. 33 da Lei 14.134/2021",
+   "tema": [
+    "gás natural",
+    "defesa da concorrência / gas release",
+    "regulação normativa (AIR, consulta pública)",
+    "Petrobras"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Alternativa 3 (programa moderado, meta HHI inferior a 2.500, sem uso da produção própria da Petrobras); ciclo 2027-2030 com leilões anuais; HHI atual 3.747 e Petrobras com cerca de 59% do mercado atacadista não termelétrico. Deliberação autoriza apenas a participação social, não decisão final.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova AIR, consulta e audiência públicas",
+     "ts": "1:19:36",
+     "confianca": "alta",
+     "justificativa": "mercado altamente concentrado; art. 33 da Lei do Gás; proposta preserva produção própria e incentivos a investimento; rebate argumentos de desconcentração orgânica, intervencionismo, ineficácia e inaplicabilidade do modelo europeu"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:48:13",
+     "confianca": "alta",
+     "justificativa": "estrutura próxima ao monopólio na comercialização; alternativa moderada evita extremos; pede acesso a infraestruturas essenciais, oferta firme e prazo definido"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator (voto escrito lido, ausente)",
+     "ts": "1:59:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:00:53",
+     "confianca": "alta",
+     "justificativa": "proposta proporcional e orientada por meta objetiva; não alcança gás de produção própria; remuneração adequada dos volumes; prevê aperfeiçoamento na participação social"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "2:08:00",
+     "confianca": "media",
+     "justificativa": "medida com previsão legal; importante publicar a minuta para debate com o mercado; previsibilidade dos editais"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "2:12:00",
+   "processo": "48610.209908/2026",
+   "interessado": "Petrobras; SEP (superintendência de exploração, citada como CEP/SEP na legenda)",
+   "assunto": "Pedido da Petrobras de prorrogação do primeiro período exploratório dos contratos de concessão SM-671 (R11) e ES-M-473/SM-43 (R11) para igualá-los ao contrato FZA-M-59 (Foz do Amazonas); retorno de vista de Artur Neto",
+   "tema": [
+    "exploração e produção",
+    "contratos de concessão (prorrogação de período exploratório)",
+    "Foz do Amazonas",
+    "Petrobras",
+    "caso fortuito / força maior"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (indeferimento do pleito e encerramento dos contratos em 26/04/2026, nos termos do relator)",
+   "resumo_voto": "Relator Daniel Maia (voto escrito) indefere a prorrogação e declara encerrados os contratos ao término do primeiro período exploratório (26/04/2026). Artur Neto, que pedira vista, adere. Pietro, Symone e Fernando já haviam acompanhado o relator na reunião anterior e mantiveram o voto, sem prejuízo de reavaliar no retorno da vista.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, indefere o pleito e declara encerrados os contratos (voto lido)",
+     "ts": "2:17:28",
+     "confianca": "media",
+     "justificativa": "pedido de adesão ao mecanismo da Res. 9835 [sic] veio perto do fim do período, condicionado à prorrogação; sem vínculo formalizado entre contratos; o caso fortuito ocorreu em outro contrato (FZA-M-59)"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "voto-vista: adere ao relator",
+     "ts": "2:20:25",
+     "confianca": "alta",
+     "justificativa": "examinou possibilidade de usar cerca de 3.000 UTs remanescentes na Foz do Amazonas, mas concluiu que o encaminhamento é técnica e juridicamente adequado; sugere flexibilização futura (Palex/AIR)"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator (voto anterior mantido)",
+     "ts": "2:19:19",
+     "confianca": "media",
+     "justificativa": "manifestou-se na reunião anterior (voto de 6/08)"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator (voto anterior mantido)",
+     "ts": "2:19:19",
+     "confianca": "media",
+     "justificativa": "manifestou-se na reunião anterior"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator; mantém posição original",
+     "ts": "2:20:22",
+     "confianca": "baixa",
+     "justificativa": "estava ausente na RD de origem segundo dúvida levantada, mas a SGE confirmou voto já registrado"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "2:25:30",
+   "processo": "48610.209226/2025",
+   "interessado": "Shell Brasil Petróleo (operadora); SDP",
+   "assunto": "Plano de Desenvolvimento da jazida compartilhada de Gato do Mato, Orca e Orca Sul (Bacia de Santos); retorno de vista de Pietro Mendes, aderida por Symone Araújo",
+   "tema": [
+    "exploração e produção",
+    "plano de desenvolvimento",
+    "aproveitamento de gás natural / reinjeção",
+    "Bacia de Santos",
+    "Shell"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova o PD (exceto aproveitamento do gás) com condicionantes: revisão do PD até 31/12/2032 com escoamento do gás como compromisso firme (redação sugerida por Symone Araújo), relatórios semestrais e anuais, e fiscalização do FPSO e do acesso à infraestrutura. Primeiro óleo previsto para fev/2029; FPSO de 120 mil bpd.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova PD com condicionantes (voto escrito lido)",
+     "ts": "2:31:41",
+     "confianca": "alta",
+     "justificativa": "reinjeção inicial otimiza recuperação de líquidos; exportação de gás entre 2035 e 2040; escoamento disponível a partir de 2038"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator (voto-vista favorável, com ajustes de Symone)",
+     "ts": "2:43:30",
+     "confianca": "media",
+     "justificativa": "autor do pedido de vista"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:43:49",
+     "confianca": "alta",
+     "justificativa": "sem comentários adicionais"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:44:02",
+     "confianca": "alta",
+     "justificativa": "reuniões com a Shell durante a vista; carta Shell GR 19430/2026; decreto 12.153/2024 e política de aproveitamento do gás; sugeriu a redação das condicionantes"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "2:56:00",
+     "confianca": "media",
+     "justificativa": "já antecipara voto favorável à SDP; ajustes mantêm a diretriz; revisão em 2032 trará avaliação detalhada"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "3:02:54",
+   "processo": "48610.57/2018 (número incompleto na legenda)",
+   "interessado": "SDP; operadora do campo de Bravo/FPSO Anita Garibaldi",
+   "assunto": "Alteração de duas condicionantes do PD da jazida compartilhada de Bravo (Res. de Diretoria 504/2019): monitoramento de pressão de fundo e poço injetor 8-MRL-232D-RJS",
+   "tema": [
+    "exploração e produção",
+    "plano de desenvolvimento",
+    "condicionantes",
+    "gestão de reservatório"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Altera a condicionante 4 (permite produção do poço 9-MRL-231D-RJS desde que o poço 8-MRL-232D-RJS seja mantido como PDG operacional) e considera cumprida a outra condicionante, dada a entrada em operação do poço injetor em 24/08/2025. Matéria antes retirada de pauta pelo relator para complementar instrução.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "3:03:43",
+     "confianca": "alta",
+     "justificativa": "operadora monitorou o reservatório por meios alternativos; situação fática que motivou a condicionante foi superada"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "3:07:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator (voto escrito lido, ausente)",
+     "ts": "3:07:47",
+     "confianca": "alta",
+     "justificativa": "razoáveis os argumentos da SDP"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "3:08:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:09:13",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "3:09:30",
+   "processo": "48610.206714/2026",
+   "interessado": "Virtu GNL Participações S.A. (Parauapebas/PA); SDL",
+   "assunto": "Autorização excepcional para operação de instalação de abastecimento de GNV para frota própria de veículos pesados, em Parauapebas (PA), com base no precedente da DD 219/2025 (caso Gás Verde)",
+   "tema": [
+    "gás natural veicular / GNV",
+    "autorização excepcional",
+    "distribuição e logística",
+    "GNL"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a autorização excepcional (autoconsumo, 220 bar, requisitos do art. 25 da Res. 948/2023), mas ajusta o prazo da SDL (24 meses) para vigorar até o fim da autorização do ponto de abastecimento de GNL (Portaria ANP 359/2026).",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova com ajuste de prazo",
+     "ts": "3:10:00",
+     "confianca": "alta",
+     "justificativa": "instalação acessória deve acompanhar a vigência da atividade principal; análise da SDL e precedente Gás Verde"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora",
+     "ts": "3:20:17",
+     "confianca": "alta",
+     "justificativa": "de acordo com relato e voto"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a relatora",
+     "ts": "3:20:28",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora (voto escrito lido, ausente)",
+     "ts": "3:20:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora",
+     "ts": "3:20:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "3:20:55",
+   "processo": "não identificado",
+   "interessado": "não identificado",
+   "assunto": "Item 7 da pauta regulatória retirado de pauta pelo relator Fernando Moura para completar a instrução junto a uma superintendência",
+   "tema": [
+    "retirada de pauta"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator retirou conforme o regimento, após notar que faltava parte da instrução; voltará à deliberação depois.",
+   "votos": []
+  },
+  {
+   "id": "8",
+   "ts": "3:21:55",
+   "processo": "48610.215315/2026",
+   "interessado": "Refinaria de Petróleo Manguinhos S.A. em recuperação judicial; SPC",
+   "assunto": "Revogação da autorização ANP 793/2024 da refinaria por CNPJ suspenso (art. 38, III, b, Res. ANP 852/2021)",
+   "tema": [
+    "abastecimento / refino",
+    "revogação de autorização",
+    "regulação de refino",
+    "recuperação judicial"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Revoga a autorização por critério objetivo da resolução, independente da origem da suspensão do CNPJ (decisão judicial do STF alegada pela empresa); determina nova abertura de acesso integral aos autos na intimação. Defesa e alegações finais foram tempestivas e rejeitadas pela SPC.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova revogação",
+     "ts": "3:21:55",
+     "confianca": "alta",
+     "justificativa": "norma não distingue causa da suspensão; sem categoria de autorização suspensa; insegurança regulatória e risco ao mercado"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:28:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator (voto escrito lido, ausente)",
+     "ts": "3:28:46",
+     "confianca": "alta",
+     "justificativa": "manutenção de autorização com CNPJ suspenso compromete a segurança jurídica e a fiscalização"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:29:58",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:30:18",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "3:30:55",
+   "processo": "48610.224737/2025",
+   "interessado": "B3 S.A. Brasil, Bolsa, Balcão; SPL",
+   "assunto": "Contratação direta, por inexigibilidade de licitação, da B3 para assessoria técnica especializada e plataforma digital nas licitações de blocos e áreas de E&P (oferta permanente), sem ônus para a União, 5 anos prorrogáveis até 10 (deslocado do item 2 da sessão administrativa)",
+   "tema": [
+    "licitações de E&P / oferta permanente",
+    "contratação direta / inexigibilidade",
+    "institucional",
+    "B3"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a contratação e a minuta de contrato 5006/2026, valor estimado até R$ 32,9 milhões custeados pelos licitantes; ANP mantém todas as competências decisórias (dupla governança). Não afeta os ciclos em andamento (leilão em 7 de outubro).",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova contratação",
+     "ts": "3:56:25",
+     "confianca": "alta",
+     "justificativa": "modernização e transformação digital das licitações; atração de investimento; competências decisórias preservadas; parecer jurídico favorável"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora",
+     "ts": "4:03:04",
+     "confianca": "alta",
+     "justificativa": "totalmente de acordo com relato e apresentação; parabeniza a relatora"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a relatora",
+     "ts": "4:03:35",
+     "confianca": "alta",
+     "justificativa": "avanço natural, reduz demandas administrativas internas; sem crítica ao modelo atual"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora (voto escrito lido, ausente)",
+     "ts": "4:06:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora",
+     "ts": "4:08:00",
+     "confianca": "media",
+     "justificativa": "inovação que soma a expertise da ANP com a da B3, sem juízo sobre o modelo atual"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "7",
+   "relator": "Fernando Moura",
+   "motivo": "complementar instrução junto a uma superintendência",
+   "ts": "3:20:55"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes grafados como Simone Araújo, Arturo Wat, Rafael/Raphael Moura (superintendente de governança, não diretor) e números de processo incompletos nos itens 1, 2 e 5.",
+  "Rótulos de falante da transcrição misturam Raphael Moura e Fernando Moura; votos atribuídos pelo contexto da fala.",
+  "Minutos de votos de quem apenas acompanha são aproximados.",
+  "Item 3: houve confusão na sessão sobre quem votou na RD anterior; votos de Pietro, Symone e Fernando são os da reunião anterior, reconfirmados.",
+  "Item 7: processo e interessado não identificados."
+ ]
+}
