@@ -1,0 +1,317 @@
+{
+ "meta": {
+  "video_id": "EPGd33i-Ryk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "16",
+  "data": "2021-08-24",
+  "formato": "presencial/híbrido (não explícito)",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Tiago Pereira",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aberta 15h38, encerrada 16h58 (16ª Reunião Deliberativa 2021).",
+   "Ordem: extrapauta Viracopos, depois itens 1 a 7 da pauta (itens 6 e 7 retirados)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta",
+   "ts": "0:00:50",
+   "processo": null,
+   "interessado": "Concessionária do Aeroporto Internacional de Viracopos (Campinas)",
+   "assunto": "Nova concessão (relicitação, Lei 13.448) do Aeroporto de Viracopos: envio à consulta pública (45 dias) das minutas de edital, contrato e anexos",
+   "tema": [
+    "aeroportos_concessoes",
+    "relicitação / nova concessão de aeroporto",
+    "consulta pública",
+    "segurança operacional (RESA)",
+    "Viracopos"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado; item 2.7 (RESA) por maioria",
+   "resumo_voto": "Relator aprova envio à consulta pública em formato virtual, acatando em parte a área técnica: exclui itens como regras de acesso a áreas para cargas, automação de monitoramento do PEA e implantação de RESA/EMAS na pista; aprova prorrogação do prazo de publicação do relatório da audiência. Na votação do item 2.7 (RESA) houve divergência de Catanant, que preferia acatar a área técnica.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova envio à consulta pública",
+     "ts": "0:07:38",
+     "justificativa": "modelagem baseada em São Gonçalo do Amarante; exclui exigências da área técnica que julga prescritivas ou além do mínimo regulatório (RESA/EMAS); audiência virtual amplamente divulgada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha integralmente, inclusive alterações à proposta da área técnica",
+     "ts": "0:08:19",
+     "justificativa": "evolução ao longo das rodadas; objetivo é que a concessionária siga a regulação vigente; reconfirmou no item 2.7",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:08:36",
+     "justificativa": "no item 2.7 acompanha o diretor-presidente, pois a proposição atende plenamente os requisitos aprovados pela agência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator, exceto item 2.7 (RESA): vota pela recomendação da área técnica",
+     "ts": "0:08:38",
+     "justificativa": "RESA é prática recomendada ICAO/Anexo 14 e segurança operacional prioritária (PSO 2020-2022, excursões de pista); EMAS dá solução de compromisso; acataria redação da área técnica para item 5.19; vencido no ponto",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "0:17:30",
+   "processo": null,
+   "interessado": "BH Airport (Aeroporto Internacional de Confins)",
+   "assunto": "Voto-vista: pedido de isenção temporária de requisito do RBAC 154 (sistema de luzes de aproximação ILS, pista 34) em Confins",
+   "tema": [
+    "aeroportos_concessoes",
+    "isenção temporária de requisito RBAC 154",
+    "segurança operacional",
+    "voto-vista",
+    "Confins"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade (isenção)",
+   "resumo_voto": "Benevides, em voto-vista, acompanha o relator pela isenção temporária, mas reforça que a Superintendência cobre iniciativas do operador para instalar o sistema antes dos 24 meses.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "0:19:30",
+     "justificativa": "não implementar o sistema não afeta a segurança dentro dos limites de visibilidade; óbices à instalação imediata; recomenda que a SIA acompanhe a instalação antes do prazo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator (voto anterior, mantido)",
+     "ts": "0:18:36",
+     "justificativa": "relator do processo; voto apresentado na reunião eletrônica de julho/2021",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator e reforça a recomendação de Benevides",
+     "ts": "0:23:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha",
+     "ts": "0:23:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:24:00",
+   "processo": null,
+   "interessado": "Concessionária do Aeroporto de Viracopos",
+   "assunto": "Recurso contra decisão de 2ª instância em auto de infração 61/2018 (AVSEC, alarme/monitoramento das portas de emergência do terminal); sustentação oral do advogado Pablo",
+   "tema": [
+    "fiscalização_sancoes",
+    "recursos administrativos",
+    "segurança da aviação civil (AVSEC)",
+    "Viracopos"
+   ],
+   "relator": "Catanant",
+   "resultado": "provimento parcial por unanimidade: uma única infração, multa reduzida a R$ 10 mil",
+   "resumo_voto": "Reforma a 2ª instância que aplicara 13 multas (≈R$ 130 mil); considera uma só infração com atenuante, multa de R$ 10 mil; reconhece norma ambígua (plural) e recomenda aprimoramento normativo, com ressalva sobre regulação responsiva.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, provimento parcial",
+     "ts": "0:30:00",
+     "justificativa": "norma ambígua; jurisprudência do colegiado (caso Infraero/Brasília); caráter educativo; circunstância atenuante",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:42:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:42:55",
+     "justificativa": "relator já decidira processos análogos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:43:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:43:24",
+   "processo": null,
+   "interessado": "Aeroporto de Toledo (Luiz Dalcanalle Filho)",
+   "assunto": "Isenção temporária de requisito do RBAC 154 (obstáculos em faixa de pista) para operar ATR-72 em condições IMC, por 5 anos",
+   "tema": [
+    "aeroportos_concessoes",
+    "isenção temporária de requisito RBAC 154",
+    "segurança operacional",
+    "Toledo"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Defere isenção por cinco anos com condicionantes (PAPI, plano de zona de proteção PBZPA, medidas mitigadoras da análise de risco da Azul).",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, defere",
+     "ts": "0:44:50",
+     "justificativa": "segurança operacional em nível aceitável e interesse público; mitigadoras: PAPI, PBZPA, medição de atrito",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:51:42",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:51:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:51:54",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:52:03",
+   "processo": null,
+   "interessado": "ANAC (Superintendência de Ação Fiscal)",
+   "assunto": "Alteração da Resolução 178/2010 (comunicação de pouso/sobrevoo de aeronave civil estrangeira em transporte não remunerado), após revogação do Decreto 97.464/89; dispensa de AIR e consulta pública",
+   "tema": [
+    "regulação normativa",
+    "aeronaves estrangeiras / sobrevoo",
+    "simplificação"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ajustes pontuais: exclui referências ao decreto revogado, fixa prazo inicial de 60 dias, ajusta redação e recomenda avançar em simplificação na agenda regulatória.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova",
+     "ts": "0:53:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:59:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:59:31",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:59:37",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:59:46",
+   "processo": null,
+   "interessado": "Cassiano Tete Teodoro (aeronauta)",
+   "assunto": "Recurso contra decisão de 1ª instância (multa de R$ 2.100 e suspensão do CHT por 60 dias) por desobedecer ordem de parada em inspeção de rampa (Campo de Marte); possibilidade de agravamento",
+   "tema": [
+    "fiscalização_sancoes",
+    "recursos administrativos",
+    "taxi aéreo clandestino",
+    "sanção restritiva de direitos"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "negado provimento e sanção agravada para cassação de licença e certificados, por unanimidade",
+   "resumo_voto": "Nega provimento e reforma para cassação de licença e CHTs (voto lido em nome da diretoria-presidência; ver limites).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator (leitura do relatório)",
+     "ts": "1:00:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "voto proferido: nega provimento e agrava para cassação de licença e certificados",
+     "ts": "1:08:00",
+     "justificativa": "evasão da fiscalização, risco aos fiscais, abandono de comandos com motor ligado, falta de lista de passageiros, histórico negativo; violação do dever de lealdade e boa-fé (Res. 472/2018)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha",
+     "ts": "1:16:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator, elogia o voto",
+     "ts": "1:16:20",
+     "justificativa": "condutas assim não serão toleradas",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "6",
+   "ts": "1:17:22",
+   "interessado": "Aero Agrícola São Miguel Ltda",
+   "assunto": "Recurso contra decisão de 1ª instância em auto de infração (sustentação oral de Dr. Célio Rodrigues Júnior solicitada)",
+   "relator": "Tiago Pereira",
+   "motivo": "Relator retirou de pauta para nova reunião com o interessado; aprovado com renovação de prazo (1:18:03)"
+  },
+  {
+   "id": "7",
+   "ts": "1:19:14",
+   "interessado": "Concessionária do Aeroporto Internacional de Viracopos",
+   "assunto": "Recurso contra indeferimento de revisão extraordinária por efeitos da covid-19",
+   "relator": "Tiago Pereira",
+   "motivo": "Retirado de pauta para conclusão técnica; renovação de prazo (1:19:45)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; números de processo não identificáveis, deixados nulos.",
+  "Presidente da sessão inferido: Juliano Noman, citado como diretor-presidente e relator do item extrapauta; seus votos têm confiança media.",
+  "Nomes na legenda: Rogério Benevides (canônico Benevides), Ricardo Catanant (Catanant), Tiago Pereira; «Roberto Honorato» nos rótulos de falante é ruído, não é diretor presente.",
+  "Item 5 (Cassiano): o relatório e a fala da relatoria atribuídas a Tiago Pereira, mas o voto de cassação é lido por quem preside; autoria do voto incerta (Noman provável).",
+  "Item 2.7 (RESA) do extrapauta: Catanant inferido como divergente/vencido pela fala; a sequência dos votos na reabertura é ambígua.",
+  "Minutos dos votos de quem só acompanha são aproximados.",
+  "Item 1 (voto-vista de Confins): ordem dos demais votos incerta."
+ ]
+}

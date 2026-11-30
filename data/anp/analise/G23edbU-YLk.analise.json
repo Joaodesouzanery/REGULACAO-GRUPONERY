@@ -1,0 +1,535 @@
+{
+ "meta": {
+  "video_id": "G23edbU-YLk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de quem só acompanha são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1111",
+  "data": "2023-02-09",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Saboia (Diretor-Geral Rodolfo Saboia)",
+  "diretores_presentes": [
+   "Saboia",
+   "Symone Araújo",
+   "Cláudio Jorge",
+   "Daniel Maia",
+   "Fernando Moura"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aprovadas a ata da 1110ª reunião e as resoluções dos circuitos deliberativos 5 a 21/2023.",
+   "11 itens na pauta: 8 deliberados (itens 2, 3, 4, 6, 7, 8, 10, 11), 2 retirados (1 e 9) e 1 com pedido de vista (5).",
+   "Considerações finais: Daniel Maia relata ações de fiscalização da SFI sobre gasolina de aviação na terra indígena Yanomami; encerramento em 1:43:49."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:05:20",
+   "processo": "48610.217937/2020",
+   "interessado": "SIM / ARSESP (gasoduto Subida da Serra)",
+   "assunto": "Nota Técnica 11/2022 da SIM: avaliação de acordo entre ANP e ARSESP sobre o gasoduto Subida da Serra e consulta pública da minuta de acordo",
+   "tema": [
+    "gás natural",
+    "infraestrutura e movimentação",
+    "consulta pública",
+    "acordo interinstitucional ANP-agência estadual"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Fernando Moura informou, em questão de ordem, ter recebido em 6/2 ofício da diretora-geral sobre revisão do tema e remetido à área técnica para avaliar as sugestões; pediu retirada de pauta para dar prazo à análise. Acatado pelo Diretor-Geral.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "pede retirada de pauta (questão de ordem)",
+     "ts": "0:06:30",
+     "justificativa": "remeteu à área técnica ofício recebido em 6/2 com sugestões de soluções; área precisa de prazo para análise",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acata retirada de pauta",
+     "ts": "0:06:58",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:07:20",
+   "processo": "48610.217931/2021",
+   "interessado": "SBQ",
+   "assunto": "Relatório preliminar de AIR sobre teores de hidrocarbonetos do gás natural (revisão da Resolução ANP 16/2008) e abertura de consulta prévia por 45 dias",
+   "tema": [
+    "gás natural",
+    "especificação do gás natural / etano",
+    "regulação normativa",
+    "AIR",
+    "consulta pública"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Relator propõe disponibilizar o relatório preliminar de AIR para consulta prévia de 45 dias; três opções regulatórias (manter limites, mecanismo de alteração caso a caso, ou apenas anotar teores); custos não quantificáveis, análise multicritério após a consulta.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:07:27",
+     "justificativa": "AIR com GT e apoio da ENAP; consulta prévia de 45 dias é pertinente antes de concluir o AIR dada a complexidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:17:29",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:17:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:17:55",
+     "justificativa": "destaca tema transversal, conflito de interesses entre agentes, alocação de riscos e custos e teor de etano como ponto central",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:22:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:23:28",
+   "processo": "48610.219515/2020",
+   "interessado": "SFI",
+   "assunto": "Minuta final de resolução que revisa a Resolução ANP 8/2012: segunda reincidência e penalidades (Lei 9.847/1999)",
+   "tema": [
+    "fiscalização e sanções",
+    "reincidência",
+    "penalidades",
+    "revisão normativa",
+    "abastecimento"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Relator aprova integralmente a minuta, inclusive aplicação aos processos em andamento, divergindo em parte do despacho do procurador-geral; argumenta proporcionalidade, simplificação, segurança jurídica, ~5.800 processos pendentes, baixa arrecadação de multas e impacto concorrencial sobre empresas menores.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova integralmente",
+     "ts": "0:29:00",
+     "justificativa": "acolhe a SFI e em parte o parecer da procuradoria; aplicar a nova norma aos processos em curso reduz complexidade e judicialização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:56:05",
+     "justificativa": "solução estruturante; elogia o relato e a SFI",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:57:10",
+     "justificativa": "mudança era anseio antigo; pode haver período de adaptação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:57:40",
+     "justificativa": "resultado de eficiência administrativa e efetividade; linguagem mais simples e clara",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:59:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:00:13",
+   "processo": "48610.203758/2021",
+   "interessado": "SDT",
+   "assunto": "Minuta de resolução sobre entrega de dados geoquímicos à ANP (revisão da Resolução ANP 725/2018, padrão ANP-3)",
+   "tema": [
+    "dados técnicos",
+    "exploração e produção",
+    "regulação normativa",
+    "simplificação regulatória"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Norma vigente era excessivamente prescritiva e as empresas não conseguiam cumprir; após AIR, consulta/audiência pública 14/2022 (13 contribuições, 12 acatadas), SGE e PFANP, propõe aprovar o posicionamento final e a minuta.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova",
+     "ts": "1:00:30",
+     "justificativa": "simplificação da norma; adequações de escrita, prazos e padronização de unidades",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a relatora",
+     "ts": "1:06:46",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora",
+     "ts": "1:07:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha a relatora",
+     "ts": "1:07:50",
+     "justificativa": "simplificação regulatória era anseio do setor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha a relatora",
+     "ts": "1:08:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:08:00",
+   "processo": "48610.233159/2022",
+   "interessado": "SPC",
+   "assunto": "Concessão de medida cautelar suspendendo os arts. 26 e 42 da Resolução ANP 852/2021",
+   "tema": [
+    "medida cautelar",
+    "combustíveis",
+    "regulação normativa"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "pedido de vista (Symone Araújo)",
+   "resumo_voto": "Pedido de vista com base no art. 43 da IN ANP 3/2020, para aprofundar aspectos técnicos. Quem pediu vista é inferido do agradecimento do Diretor-Geral.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "pede vista",
+     "ts": "1:08:54",
+     "justificativa": "necessidade de aprofundar os aspectos técnicos",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:09:09",
+   "processo": "48610.220505/2022",
+   "interessado": "Município de Itaboraí (RJ)",
+   "assunto": "Pleito de enquadramento de Itaboraí na zona de produção principal do RJ (royalties) e confrontação com campos de Tupi, Berbigão e outros",
+   "tema": [
+    "participações governamentais",
+    "royalties",
+    "zona de produção principal",
+    "município"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (indeferimento do pleito)",
+   "resumo_voto": "Relator vota por indeferir os dois pedidos do município, seguindo relatório 71/2022 da SPG e parecer 359/2022 da procuradoria; pleito sem elementos técnicos e jurídicos.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, indefere o pleito",
+     "ts": "1:10:00",
+     "justificativa": "pleito sem argumentação técnica ou fundamentação legal; segue SPG e procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:14:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:14:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:14:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:14:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:14:47",
+   "processo": "48610.217990/2022",
+   "interessado": "Acrigel Biogás S.A.",
+   "assunto": "Enquadramento no REIDI do projeto de produção de biometano (19 mil Nm3/dia, Elias Fausto/SP) (relatado em conjunto com o item 8)",
+   "tema": [
+    "biometano",
+    "REIDI",
+    "incentivos de infraestrutura",
+    "recomendação ao MME"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Recomenda ao MME a aprovação do enquadramento no REIDI, conforme Portaria Normativa MME 19/2021, pareceres técnicos da SPC e da procuradoria; encaminhamento com menção ao item 9.10 do Acórdão TCU 3137/2011.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, aprova",
+     "ts": "1:20:00",
+     "justificativa": "atende requisitos da Portaria Normativa 19/2021",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:23:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:23:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:23:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:24:01",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:14:47",
+   "processo": "48610.220414/2022",
+   "interessado": "SPE Central de Tratamento Integrado Resíduo Zero Ltda.",
+   "assunto": "Enquadramento no REIDI do projeto de produção de biometano (36 mil Nm3/dia, Triunfo/RS) (relatado em conjunto com o item 7)",
+   "tema": [
+    "biometano",
+    "REIDI",
+    "incentivos de infraestrutura",
+    "recomendação ao MME"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Recomenda ao MME a aprovação do enquadramento no REIDI, conforme Portaria Normativa MME 19/2021, pareceres técnicos da SPC e da procuradoria; encaminhamento com menção ao item 9.10 do Acórdão TCU 3137/2011.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, aprova",
+     "ts": "1:20:00",
+     "justificativa": "atende requisitos da Portaria Normativa 19/2021",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:23:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:23:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:23:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:24:01",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:24:55",
+   "processo": "48610.210978/2021",
+   "interessado": "Petrobras, Petrobras Transporte (Transpetro), Refinaria de Mucuripe / Lubnor",
+   "assunto": "Termo de compromisso para alteração de titularidade da autorização de operação do sistema de GLP (desinvestimento da Lubnor), Resolução ANP 52/2015",
+   "tema": [
+    "GLP",
+    "termo de compromisso",
+    "desinvestimento",
+    "infraestrutura e movimentação"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Retirado a pedido da requerente (cartas de 7/2) porque a nova gestão da companhia estaria tomando conhecimento do assunto; relator deferiu em questão de ordem.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "retira de pauta (questão de ordem)",
+     "ts": "1:25:30",
+     "justificativa": "pedido da requerente; nova gestão ainda se inteirando",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acata retirada de pauta",
+     "ts": "1:26:46",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:26:53",
+   "processo": "48610.230417/2022",
+   "interessado": "Petrobras / Transpetro",
+   "assunto": "Revisão quinquenal da preferência do proprietário em oleodutos da Petrobras operados pela Transpetro (>=15 km), Res. ANP 35/2012 (relatado em conjunto com o item 11)",
+   "tema": [
+    "dutos de transporte",
+    "preferência do proprietário",
+    "petróleo e derivados",
+    "infraestrutura e movimentação"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Aprova novos volumes de contratação preferencial propostos pela SIM (menor valor entre preferência anterior, média de três anos e pedido); sugere que revisões futuras sejam por circuito deliberativo.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "1:27:30",
+     "justificativa": "pareceres SIM 1 e 2/2023 e PFANP 36 e 38/2023 sem óbices jurídicos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:32:40",
+     "justificativa": "concorda com circuito deliberativo; no item 11, 100% da capacidade alocada à refinaria nos próximos 5 anos e ANP pode atuar se faltar capacidade para termelétricas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "1:35:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:35:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:36:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:26:53",
+   "processo": "48610.233207/2022",
+   "interessado": "Refinaria de Mataripe (Acelen) / Transpetro",
+   "assunto": "Revisão da preferência do proprietário em oleodutos da Refinaria de Mataripe operados pela Transpetro (>=15 km), Res. ANP 35/2012 (relatado em conjunto com o item 10)",
+   "tema": [
+    "dutos de transporte",
+    "preferência do proprietário",
+    "petróleo e derivados",
+    "infraestrutura e movimentação"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Aprova novos volumes de contratação preferencial propostos pela SIM (menor valor entre preferência anterior, média de três anos e pedido); sugere que revisões futuras sejam por circuito deliberativo.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "1:27:30",
+     "justificativa": "pareceres SIM 1 e 2/2023 e PFANP 36 e 38/2023 sem óbices jurídicos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:32:40",
+     "justificativa": "concorda com circuito deliberativo; no item 11, 100% da capacidade alocada à refinaria nos próximos 5 anos e ANP pode atuar se faltar capacidade para termelétricas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "1:35:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:35:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:36:20",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "1",
+   "processo": "48610.217937/2020",
+   "motivo": "pedido do relator Fernando Moura para análise técnica de sugestões da diretora-geral"
+  },
+  {
+   "id": "9",
+   "processo": "48610.210978/2021",
+   "motivo": "pedido da requerente (cartas 107 e 110/2023)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados (a legenda grafa Simone, Saboya, Sabóia).",
+  "Votos de quem apenas acompanha o relator têm ts aproximado (confiança media); ts de votos nos itens 7/8 e 10/11 estimados.",
+  "Presidente da sessão, Rodolfo Saboia, identificado pela fala de abertura e por mandatos.json; seus votos de acompanhamento atribuídos com confiança media.",
+  "Item 5: quem pediu vista foi inferido (Diretor-Geral agradece à diretora Simone); item 5 sem voto de mérito.",
+  "Item 11: processo 48610.233207/2022 inferido da legenda (ditou 233 de 2007, perdão 207 de 2022).",
+  "Item 4: legenda sugere ruído na fala de Daniel Maia (áudio caindo); voto confirmado como de acordo com a relatora."
+ ]
+}

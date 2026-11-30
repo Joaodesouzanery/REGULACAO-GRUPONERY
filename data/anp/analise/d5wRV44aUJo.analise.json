@@ -1,0 +1,487 @@
+{
+ "meta": {
+  "video_id": "d5wRV44aUJo",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1101",
+  "data": "2022-09-15",
+  "formato": "presencial e videoconferência (transmitida pelas redes da ANP)",
+  "presidente_da_sessao": "Saboia (Rodolfo Saboia, Diretor-Geral)",
+  "diretores_presentes": [
+   "Symone Araújo",
+   "Cláudio Jorge",
+   "Daniel Maia",
+   "Fernando Moura",
+   "Saboia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aprovação da ata da 1100ª reunião e das resoluções de circuitos deliberativos (8 a 24, 26, 27 e 31/2022), unânime, sem item numerado.",
+   "9 itens deliberados, todos unânimes (5 votos); itens 4 e 5 por revisão após complemento no item 5.",
+   "Encerrada após as considerações finais dos diretores."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:06:29",
+   "processo": "48610.218267/2022-13",
+   "interessado": "Superintendência de Dados Técnicos (SDT)",
+   "assunto": "Consulta prévia da minuta de relatório de AIR 1/2022 sobre padrões de entrega e formatação de dados de poços (padrões ANP5, ANP7, ANP8, ANP9; Res. 880/2022)",
+   "tema": [
+    "regulação normativa (AIR, consulta prévia)",
+    "dados técnicos de poços",
+    "exploração e produção"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Consulta prévia por 45 dias do relatório de AIR para revisar os padrões de dados de poços, consolidados na Res. ANP 880/2022, e revisar o padrão ANP8 (sem norma). Padrões com mais de 5 anos estão defasados; SGE e SDC não apontaram óbice.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "0:06:55",
+     "justificativa": "revisão de padrões defasados, evolução tecnológica e não conformidades em fiscalizações",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:14:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:14:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:14:55",
+     "justificativa": "parabeniza a relatora e a SDT pelo trabalho de consolidação e revisão de quatro atos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:15:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:15:43",
+   "processo": "48610.211420/2022-81",
+   "interessado": "Superintendência de Distribuição e Logística (SDL)",
+   "assunto": "Consulta e audiência públicas da minuta que altera a Res. ANP 777/2019 para permitir a importação de biodiesel no atendimento à mistura obrigatória (Res. CNPE 14/2020), com dispensa de AIR",
+   "tema": [
+    "regulação normativa (consulta/audiência pública, dispensa de AIR)",
+    "biodiesel",
+    "importação de biocombustíveis",
+    "abastecimento"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova a dispensa de AIR (art. 4º, II, Decreto 10.411/2020, por cumprimento de norma superior) e a audiência pública precedida de consulta pública por 45 dias; retira a barreira do art. 15 §2º da Res. 777/2019 ao uso de biodiesel importado na mistura obrigatória a partir de 2023.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "0:16:00",
+     "justificativa": "a resolução do CNPE 14/2020 não deixa alternativas regulatórias; nota técnica 3/2022 da SDL fundamenta a dispensa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:26:13",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:26:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:26:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:26:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:26:52",
+   "processo": "48610.224097/2021",
+   "interessado": "Superintendência de Biocombustíveis e Qualidade de Produtos (SBQ); transportador revendedor retalista (TRR)",
+   "assunto": "Minuta de resolução que altera as Res. ANP 9/2007, 19/2015, 807/2020 e 828/2020 para incluir obrigações de controle de qualidade na venda direta de etanol hidratado combustível e de gasolina C por TRR",
+   "tema": [
+    "controle de qualidade de combustíveis",
+    "venda direta de etanol (TRR)",
+    "regulação normativa",
+    "abastecimento"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova a nota técnica 6/2022 sobre contribuições da consulta (11 sugestões) e audiência (5), o texto final e a publicação; incluída obrigação de controle de qualidade na comercialização de gasolina C pelo TRR. Relator ressalva que a dispensa de AIR poderia ter sido reavaliada.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:27:15",
+     "justificativa": "iguala o controle de qualidade do TRR ao do distribuidor; ressalva pessoal sobre a dispensa de AIR, mas respeita a decisão da diretoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:31:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:31:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:31:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:32:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:32:30",
+   "processo": "48610.203478/2020",
+   "interessado": "Potiguar E&P (campo de Cachoeirinha, Bacia Potiguar; contrato de concessão 48000.003791/97)",
+   "assunto": "Plano de desenvolvimento do campo de Cachoeirinha, prorrogação contratual da fase de produção até 5/8/2047 e redução de alíquota de royalties sobre a produção incremental",
+   "tema": [
+    "plano de desenvolvimento",
+    "prorrogação de fase de produção",
+    "redução de royalties",
+    "campo de pequena produção",
+    "exploração e produção"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova o PD, a prorrogação da produção até 5/8/2047 e a redução de royalties (5%) com eficácia suspensa até a operadora pedir a substituição da redução de 7,5% já concedida; determina cronograma de perfuração até 31/12/2023 ou redução da área (cláusula 9.2). Estimativa de royalties adicionais de cerca de R$ 88 milhões (legenda).",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:33:00",
+     "justificativa": "reservatórios maduros (~35 anos); projeto complementar eleva o fator de recuperação; requisitos da Res. 749/2018 atendidos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:41:24",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:41:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:41:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:42:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:42:04",
+   "processo": "48610.209921/2021",
+   "interessado": "SPE 3R Petróleo S.A. (campo de Macau, Bacia Potiguar; contrato 48000.003808/97)",
+   "assunto": "Plano de desenvolvimento do campo de Macau, prorrogação contratual da fase de produção e redução de alíquota de royalties",
+   "tema": [
+    "plano de desenvolvimento",
+    "prorrogação de fase de produção",
+    "redução de royalties",
+    "campo de pequena produção",
+    "exploração e produção"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (5 votos), com complemento ao voto",
+   "resumo_voto": "Mesmo desenho do item 4: aprova o PD, prorrogação e redução de royalties com eficácia suspensa até a substituição da redução já concedida (Res. de Diretoria 51/2022); cronograma de perfuração até 31/12/2023 ou adequação da área. Após o relator notar a omissão do item sobre suspensão, os votos foram reiterados com a inclusão. Relator sugere orientar operadores a antecipar cronogramas.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova (com complemento sobre suspensão da redução)",
+     "ts": "0:42:30",
+     "justificativa": "campo com quase 40 anos de produção; 13 novos poços e recompletação de 32 poços; área em desacordo com a cláusula 9.2",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator; mantém o voto após o complemento",
+     "ts": "0:51:46",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator; mantém o voto após o complemento",
+     "ts": "0:51:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:50:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:51:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:52:40",
+   "processo": "48610.205714/2022",
+   "interessado": "Mandacaru Energia Ltda. (campos de Rio Mossoró e Urutau)",
+   "assunto": "Aprovação de garantia financeira (cartas de crédito do Santander) para o descomissionamento dos campos de Rio Mossoró e Urutau; legenda grafa «Rio marílico»",
+   "tema": [
+    "garantia financeira de descomissionamento",
+    "carta de crédito",
+    "cessão de contratos de concessão",
+    "exploração e produção"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova as cartas de crédito de R$ 26.340 mil e R$ 37.270 mil (valores conforme legenda, total 63.610), com atualização anual pelo modelo de aporte progressivo; propõe que futuras aprovações dessa modalidade, por serem matéria consolidada, sigam em circuito deliberativo.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova; propõe levar o tema a circuito deliberativo",
+     "ts": "0:53:20",
+     "justificativa": "requisitos da Res. 854/2021 atendidos (banco apto, rating, prazo de 30 meses, valor suficiente)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator, inclusive a proposta de circuito deliberativo",
+     "ts": "0:59:14",
+     "justificativa": "tema recorrente e maduro; circuito deliberativo é razoável",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "1:00:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator, apoia o circuito deliberativo",
+     "ts": "1:00:15",
+     "justificativa": "aumenta a capacidade de deliberação da diretoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:01:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:00:48",
+   "processo": "48610.202177/2021",
+   "interessado": "Petrobras, Refinaria de Manaus S.A. (REMAN) e Vibra",
+   "assunto": "Termo de compromisso ANP, Petrobras e REMAN para alteração de titularidade de autorizações de operação de dutos da refinaria (autorizações provisórias, depois definitivas), no desinvestimento de refinarias",
+   "tema": [
+    "termo de compromisso",
+    "dutos e transferência",
+    "desinvestimento de refinarias (Petrobras)",
+    "autorização de operação",
+    "abastecimento"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova o termo de compromisso e a outorga de autorizações de operação provisórias à REMAN (13 dutos da categoria 1 e quatro da Vibra), condicionadas ao CADE (ato de concentração 08700.006512/2013); dispensa de consulta pública por ato restrito; relatórios trimestrais sobre licenças ambientais.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "1:01:30",
+     "justificativa": "continuidade operacional e simplificação da sucessão, nos moldes do caso da refinaria Landulfo Alves/Mataripe",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "1:11:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "1:11:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:11:40",
+     "justificativa": "elogia a transparência do relato das providências da área técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:13:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:13:35",
+   "processo": "48610.225180/2021",
+   "interessado": "Petrobras e Paraná Xisto S.A. (unidade de industrialização de xisto)",
+   "assunto": "Termo de compromisso ANP, Petrobras e Paraná Xisto para alteração de titularidade da autorização de operação de duto",
+   "tema": [
+    "termo de compromisso",
+    "dutos e transferência",
+    "xisto",
+    "autorização de operação"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova o termo de compromisso e a autorização de operação provisória à Paraná Xisto, com dispensa de consulta pública, nos moldes do item anterior.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "1:14:00",
+     "justificativa": "mesma lógica do item 7: continuidade operacional e sucessão simplificada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:21:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "1:21:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:21:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:21:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:21:13",
+   "processo": "48610.215170/2020",
+   "interessado": "Procuradoria Federal junto à ANP; Superintendência de Participações Governamentais (SPG)",
+   "assunto": "Autorização para a Procuradoria encaminhar ao Procurador-Geral Federal proposta de ADPF no STF contra decisões judiciais que enquadram municípios sem instalação de embarque e desembarque no rol de beneficiários de royalties",
+   "tema": [
+    "royalties e participações governamentais",
+    "judicialização",
+    "ADPF / STF",
+    "institucional"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Autoriza o encaminhamento da proposta de ADPF para impugnar em bloco decisões judiciais; diretores citam números de municípios beneficiados por decisão judicial (181 em agosto/2022 contra 135 em jan/2021) e defendem aproximação com a AGU.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, aprova",
+     "ts": "1:21:50",
+     "justificativa": "decisões judiciais sem amparo técnico distorcem a repartição da parcela de embarque e desembarque",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:24:40",
+     "justificativa": "decisão correta e coerente; elogia SPG e Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:25:30",
+     "justificativa": "destaca a gravidade do impacto: municípios que nunca receberam passam a receber milhões, dificuldade de recuperar valores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:33:00",
+     "justificativa": "cita cerca de 930 processos judiciais e 110 municípios enquadrados por via judicial",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:35:00",
+     "justificativa": "traz números de agosto/2022: 307 municípios beneficiários, 126 por critério técnico e 181 por decisão judicial",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados (ex.: «Simone Araújo» = Symone Araújo; «Rodolfo Saboya» = Saboia; valores de cartas de crédito e royalties incertos; campo «Rio marílico» provavelmente Rio Mossoró).",
+  "Presidente da sessão identificado no texto como Diretor-Geral Rodolfo Saboya; nome canônico da lista: Saboia.",
+  "ts de votos de seguidores aproximados (confiança media); minutos aproximados nos itens 3, 7, 8 e 9 e nos votos finais.",
+  "Item 7: voto de Saboia e demais seguidores aproximados.",
+  "Aprovação de ata e resoluções iniciais não registrada como item."
+ ]
+}

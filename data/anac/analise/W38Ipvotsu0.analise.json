@@ -1,0 +1,96 @@
+{
+  "meta": {"video_id": "W38Ipvotsu0", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "7", "data": "2021-04-06", "formato": "reunião deliberativa (ordinária) da Diretoria Colegiada",
+    "presidente_da_sessao": "Juliano Noman (Diretor-Presidente; inferido)",
+    "diretores_presentes": ["Juliano Noman", "Botelho", "Tiago Pereira", "Benevides", "Luiz Ricardo"],
+    "ausentes": [],
+    "observacoes": ["Sessão aberta às 10h06 de 06/04/2021 e encerrada por volta das 11h20.", "6 itens: 4 aprovados por unanimidade (itens 1, 2, 4, 5); itens 3 e 6 com pedido de vista."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:10", "processo": "", "interessado": "Helimarte Táxi Aéreo Ltda",
+      "assunto": "Recurso administrativo (decisão de 2ª instância) em auto de infração: 610 operações de aeronave sem incorporar diretriz de aeronavegabilidade; multa de R$ 3,619 milhões em 2ª instância",
+      "tema": ["fiscalização e sanções", "recurso administrativo", "aeronavegabilidade", "infração continuada", "táxi aéreo"],
+      "relator": "Benevides", "resultado": "aprovado por unanimidade (provimento parcial)",
+      "resumo_voto": "Provimento parcial: reforma a 2ª instância aplicando o instituto da infração continuada (uma circunstância atenuante, nenhuma agravante, F=2), com multa reduzida para cerca de R$ 172 mil (valor lido com erro na legenda).",
+      "votos": [
+        {"diretor": "Benevides", "voto": "relator, provimento parcial", "ts": "0:01:10", "justificativa": "atenuante de providências eficazes reconhecida; aplicação da infração continuada reduz a multa", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:12:19", "confianca": "baixa"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:12:22", "confianca": "baixa"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:12:25", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:12:43", "processo": "", "interessado": "Rodrigo Rodrigues Sanches (piloto)",
+      "assunto": "Recurso contra decisão de 1ª instância: multa e suspensão de 40 dias do CHT por transporte aéreo remunerado com aeronave privada",
+      "tema": ["fiscalização e sanções", "recurso administrativo", "transporte aéreo clandestino", "habilitação técnica (CHT)"],
+      "relator": "Benevides", "resultado": "aprovado por unanimidade (provimento parcial)",
+      "resumo_voto": "Conhece o recurso e dá provimento parcial: multa já paga não é analisada; suspensão do CHT reduzida de 40 para 35 dias, por fato novo na notificação.",
+      "votos": [
+        {"diretor": "Benevides", "voto": "relator, provimento parcial", "ts": "0:13:30", "justificativa": "infração configurada (aeronave privada em transporte remunerado); redução de 5 dias por razoabilidade e proporcionalidade", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:24:00", "confianca": "baixa"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:24:01", "confianca": "baixa"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:24:03", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:24:23", "processo": "", "interessado": "Luiz César Bultmann (aeronauta)",
+      "assunto": "Recurso contra decisões de 2ª instância em cinco autos de infração por falhas de preenchimento do diário de bordo (multas totalizando R$ 201.600)",
+      "tema": ["fiscalização e sanções", "recurso administrativo", "diário de bordo", "regulação responsiva", "razoabilidade e proporcionalidade"],
+      "relator": "Tiago Pereira", "resultado": "pedido de vista (colegiado)",
+      "resumo_voto": "Relator vota pelo provimento: análise conjunta dos cinco processos, baixo potencial ofensivo, perfil do regulado; reforma para multa única de R$ 1.200 (mínimo, duas atenuantes). Pedido de vista antes de concluir.",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "relator, provimento (multa única de R$ 1.200)", "ts": "0:30:00", "justificativa": "falhas documentais, sem vantagem nem aumento de risco; média de 440 processos 60 vezes menor que a multa aplicada; sanção deve ser proporcional", "confianca": "alta"},
+        {"diretor": "Botelho", "voto": "pede vista", "ts": "0:39:05", "justificativa": "dúvidas processuais e de características do processo", "confianca": "media"},
+        {"diretor": "não identificado", "voto": "acompanha e junta-se ao pedido de vista", "ts": "0:39:17", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:39:29", "processo": "", "interessado": "Superintendência de Aeronavegabilidade (SAR)",
+      "assunto": "Emendas aos RBAC 36 e 21 (certificação de ruído de aeronaves: rotores basculantes, helicópteros estágio 3, aviões subsônicos estágio 5), incorporadas apenas em língua inglesa",
+      "tema": ["regulação normativa", "certificação de ruído", "RBAC 21 / RBAC 36", "harmonização com a FAA", "publicação de regulamento só em inglês"],
+      "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova a emenda 7 do RBAC 21 e as emendas 29, 30 e 31 do RBAC 36 apenas em inglês, alinhadas à FAA; 26 emendas de certificação em atraso por conta da tradução; recomenda atualizar a Resolução 30/2008 e a IN 15/2008.",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "relator, aprova", "ts": "0:40:00", "justificativa": "tradução atrasa a harmonização e a segurança; certificação já se faz em inglês", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:47:49", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator, com sugestão", "ts": "0:47:54", "justificativa": "sugere disponibilizar as traduções existentes e monitorar o acesso para eventual revisão futura", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator e endossa a sugestão", "ts": "0:48:10", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "5", "ts": "0:48:38", "processo": "", "interessado": "Uni Air Táxi Aéreo Ltda",
+      "assunto": "Recurso contra decisão monocrática de 2ª instância: 68 autos de infração por descumprimento de descanso/folga da tripulação (multa de R$ 262 mil), com sustentação oral da Dra. Lívia Alves",
+      "tema": ["fiscalização e sanções", "recurso administrativo", "jornada de tripulantes", "transporte aeromédico", "infração continuada", "sustentação oral"],
+      "relator": "Botelho", "resultado": "aprovado por unanimidade (provimento parcial)",
+      "resumo_voto": "Mantém as infrações (sem prova do alegado erro de registro Brasília x Zulu; imperiosa necessidade não se aplica a descanso e é falha de gestão), aplica infração continuada (F=2) e reduz a multa para cerca de R$ 57,7 mil; nega sobrestamento.",
+      "votos": [
+        {"diretor": "Botelho", "voto": "relator, provimento parcial", "ts": "0:55:00", "justificativa": "ausência de documentos que comprovem o lapso de registro; imperiosa necessidade não configurada; critérios da Res. 472/2018 permitem infração continuada", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "1:03:21", "confianca": "media"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "1:03:23", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "1:03:29", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "1:03:35", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "6", "ts": "1:03:50", "processo": "", "interessado": "Superintendência de Infraestrutura Aeroportuária (SIA)",
+      "assunto": "Inspeção de segurança de bagagem despachada em voos domésticos (tema 18 da agenda regulatória 2019/2020): emendas aos RBAC 107 e 108, instruções suplementares, DAVSEC 04/2021 e alteração da Resolução 302/2014",
+      "tema": ["regulação normativa", "segurança contra atos de interferência ilícita (AVSEC)", "inspeção de bagagem", "agenda regulatória", "remuneração de áreas aeroportuárias", "aeroportos"],
+      "relator": "Botelho", "resultado": "pedido de vista (Tiago Pereira)",
+      "resumo_voto": "Relator aprova as propostas após consulta pública (95 contribuições) e estende para 36 meses o prazo de início das inspeções pelas empresas aéreas, considerando a pandemia. Item sem conclusão por pedido de vista.",
+      "votos": [
+        {"diretor": "Botelho", "voto": "relator, aprova", "ts": "1:08:00", "justificativa": "alinhado ao Programa Nacional de Segurança, Anexo 17 e Doc 8973 da OACI; prazo de 36 meses por causa da pandemia", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "pede vista", "ts": "1:14:18", "justificativa": "reconhece o trabalho do relator, mas ainda tem dúvidas sobre a proposta", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática muito ruidosa: nomes dos diretores aparecem trocados (Rogério Benevides, Rafael Botelho, Thiago Pereira); mapeados para Benevides, Botelho e Tiago Pereira conforme config.",
+    "Presidente da sessão não nomeado na legenda: atribuído a Juliano Noman (Diretor-Presidente 2020–2023, conforme nota_presidente do config); inferência, confiança media/baixa.",
+    "Votos de seguidores (acompanha o relator) são aproximados e a ordem de falas é incerta; em vários itens a legenda não registra todos os cinco diretores (Botelho nos itens 1, 2 e 4; Benevides no item 1). Em 'diretor Ricardo' assumiu-se Luiz Ricardo.",
+    "No item 3 o segundo diretor que se junta ao pedido de vista não é identificável.",
+    "Números dos processos não aparecem na legenda; valores de multa lidos com erro possível (item 1: cerca de R$ 172 mil; item 5: cerca de R$ 57,7 mil)."
+  ]
+}

@@ -1,0 +1,539 @@
+{
+ "meta": {
+  "video_id": "WY2VxhneHVc",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "11",
+  "data": "2021-06-01",
+  "formato": "reunião deliberativa (ordinária)",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Botelho",
+   "Tiago Pereira",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "11ª Reunião Deliberativa da Diretoria Colegiada de 2021, aberta às 15h07 e encerrada às 16h15 (horário de Brasília).",
+   "9 itens de pauta mais 1 extrapauta, todos aprovados por unanimidade."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:09:40",
+   "processo": "",
+   "interessado": "Comissão Especial de Licitação; CPC (blocos Sul e Central); Avance Airport (bloco Norte)",
+   "assunto": "Homologação do resultado e adjudicação dos objetos do Leilão nº 01/2020 (6ª Rodada de concessões aeroportuárias: blocos Norte, Sul e Central)",
+   "tema": [
+    "aeroportos_concessoes",
+    "concessão de aeroportos",
+    "6ª Rodada"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator vota pela homologação e adjudicação: bloco Sul e bloco Central à CPC (Companhia de Participações em Concessões) e bloco Norte à Avance Airport; ajustes de prazos dos eventos 16 a 19 do item 5.36 do edital; mantido o prazo de até 60 dias para a documentação do item 6.2.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova",
+     "ts": "0:12:50",
+     "confianca": "media",
+     "justificativa": "homologação e adjudicação dos blocos às vencedoras; relator é o Diretor-Presidente (nome na legenda truncado)"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:13:13",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:13:17",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:13:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:13:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:13:37",
+   "processo": "",
+   "interessado": "Concessionárias de aeroportos",
+   "assunto": "Proposta de resolução sobre procedimentos e definições para acompanhamento e controle dos bens integrantes da concessão (bens reversíveis); consulta pública de 45 dias",
+   "tema": [
+    "aeroportos_concessoes",
+    "bens reversíveis",
+    "regulamentação",
+    "consulta pública"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Controle de bens reversíveis para reduzir burocracia na alienação, padronizar e melhorar informações patrimoniais, incorporando boas práticas da 5ª rodada; sem novas penalidades; consulta pública de 45 dias.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova consulta pública",
+     "ts": "0:15:30",
+     "confianca": "alta",
+     "justificativa": "padronização e melhor controle patrimonial dos bens reversíveis, com menor burocracia"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:18:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:18:43",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:18:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:18:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:19:00",
+   "processo": "",
+   "interessado": "SPL (superintendência de pessoal da aviação civil)",
+   "assunto": "Consulta pública sobre a Emenda nº 5 ao RBAC 67 e revisão da IS 67-002: aceitação de certificado médico aeronáutico (CMA) emitido por autoridade estrangeira; 45 dias",
+   "tema": [
+    "seguranca_certificacao",
+    "RBAC 67",
+    "certificado médico aeronáutico",
+    "consulta pública",
+    "regulamentação"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Permite convalidar CMA estrangeiro de pilotos brasileiros sem reduzir critérios de segurança; ressalva sobre a renumeração de parágrafos do RBAC 67 (mapear referências cruzadas ou incluir a definição no fim da lista) antes da consulta.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova consulta pública (com ressalva de ajuste)",
+     "ts": "0:21:00",
+     "confianca": "alta",
+     "justificativa": "simplifica trâmites para pilotos brasileiros; cuidado com a renumeração e referências em normas correlatas"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:24:26",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:24:31",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:24:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:24:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:24:49",
+   "processo": "",
+   "interessado": "Azul Linhas Aéreas Brasileiras",
+   "assunto": "Recurso administrativo em 2ª instância contra multa de R$ 105 mil (3 x R$ 35 mil) por preterição de embarque de três passageiros (art. 24 da Res. ANAC 400)",
+   "tema": [
+    "fiscalizacao_sancoes",
+    "empresas_aereas",
+    "recurso administrativo",
+    "direitos do passageiro",
+    "preterição de embarque"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade — recurso provido, auto de infração arquivado",
+   "resumo_voto": "Passageiros reacomodados em voo de outra empresa e chegaram com 43 min de diferença, com voucher de R$ 2.000; contornos mínimos da Res. 400 considerados atendidos; arquiva o processo sancionador.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, dá provimento ao recurso",
+     "ts": "0:27:30",
+     "confianca": "alta",
+     "justificativa": "reacomodação ágil, chegada com 43 min de diferença, sem infringência ao art. 24, II da Res. 400"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:30:36",
+     "confianca": "alta",
+     "justificativa": "parabenizou o relator pelas diligências"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:30:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:30:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:30:54",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:30:57",
+   "processo": "",
+   "interessado": "Passaredo Transportes Aéreos S.A.",
+   "assunto": "Recurso administrativo em 2ª instância: multa de R$ 7.000 por voo irregular (643 voos, ~R$ 4,5 mi) por operar sem observar a MEL do Embraer 120 (art. 302, III, a, CBA)",
+   "tema": [
+    "fiscalizacao_sancoes",
+    "empresas_aereas",
+    "recurso administrativo",
+    "MEL",
+    "manutenção"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade — provimento parcial (infração continuada)",
+   "resumo_voto": "Mantém a materialidade (despacho com mensagem X-DATA sem baseá-lo na MEL e registro deficiente), rejeita prescrição e efeito suspensivo, mas reconhece infração continuada com fator 1,85, reduzindo a sanção para valor próximo de R$ 230 mil (valor citado na legenda com erro, a confirmar).",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, provimento parcial",
+     "ts": "0:34:00",
+     "confianca": "alta",
+     "justificativa": "registro de manutenção deficiente caracteriza a infração; aplica infração continuada por razoabilidade"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:38:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:38:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:38:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:38:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:38:42",
+   "processo": "",
+   "interessado": "Pessoa física (piloto; nome na legenda truncado, ex.: Ricardo Fregonesi)",
+   "assunto": "Pedido de revisão contra decisão de 1ª instância em auto de infração por operar aeronave com certificado de aeronavegabilidade vencido (art. 302, II, CBA; RBAC 91)",
+   "tema": [
+    "fiscalizacao_sancoes",
+    "aeronavegabilidade",
+    "pedido de revisão",
+    "dosimetria"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade — revisão provida, sem multa",
+   "resumo_voto": "Divergência de capitulação e dosimetria entre processos da mesma natureza; como o piloto já foi punido no outro processo, arquiva sem multa; pede à SPO/SPF delimitar atuação das áreas.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "0:41:00",
+     "confianca": "alta",
+     "justificativa": "razoabilidade: piloto já punido em processo análogo; capitulações divergentes"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:45:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:45:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:45:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:45:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:45:25",
+   "processo": "",
+   "interessado": "SAR (superintendência de aeronavegabilidade)",
+   "assunto": "Consulta pública do Programa de Fomento à Certificação de Projetos de Aviões de Pequeno Porte (IBR+), reformulação do IBR 2020; 45 dias",
+   "tema": [
+    "seguranca_certificacao",
+    "certificação de tipo",
+    "aeronaves leves",
+    "consulta pública",
+    "regulamentação"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Programa com compartilhamento de conhecimento técnico da ANAC e venda de aeronaves experimentais em certificação; ajusta anexo para retirar a cobrança de taxas de fiscalização (tratada em processo próprio).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova consulta pública (com ajustes)",
+     "ts": "0:49:00",
+     "confianca": "alta",
+     "justificativa": "aumentar a frota de aeronaves leves com segurança e fomentar novos entrantes; taxa tratada em processo específico"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:51:31",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:51:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:51:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:51:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:51:57",
+   "processo": "",
+   "interessado": "SIA (superintendência de infraestrutura aeroportuária)",
+   "assunto": "Emenda 07 ao RBAC 154 (projeto de aeródromos) e IS 154-002, incorporando a Emenda 15 ao Anexo 14 da OACI, após consulta pública",
+   "tema": [
+    "aeroportos_concessoes",
+    "RBAC 154",
+    "aeródromos",
+    "regulamentação",
+    "OACI"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade — com ressalva (barra de parada)",
+   "resumo_voto": "Aprova com ressalva: mantém o requisito vigente de barra de parada para RVR menor que 350 m (em vez de 550 m do Anexo 14) por falta de avaliação de impacto.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova com ressalva",
+     "ts": "0:55:30",
+     "confianca": "alta",
+     "justificativa": "manter o critério de 350 m, harmonizado com operações categoria 2, até haver avaliação de impacto"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:59:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:59:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:59:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:59:39",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:59:51",
+   "processo": "",
+   "interessado": "SPO (superintendência de padrões operacionais)",
+   "assunto": "Alteração do RBAC-E 94 (parágrafo 94.107 bravo?): permitir que um piloto opere mais de uma aeronave remotamente pilotada (RPA) mediante autorização da superintendência, sem AIR e sem audiência pública",
+   "tema": [
+    "empresas_aereas",
+    "RPA / drones",
+    "RBAC-E 94",
+    "regulamentação",
+    "dispensa de AIR"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Isenções antes deferidas pela Diretoria tiveram as mesmas condicionantes; passam a ser autorizadas pela superintendência, caso a caso, mantida a segurança operacional; cenário de enxame mitiga o risco.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova",
+     "ts": "1:01:30",
+     "confianca": "alta",
+     "justificativa": "risco já avaliado em isenções anteriores; agiliza processo mantendo análise caso a caso"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:03:42",
+     "confianca": "alta",
+     "justificativa": "parabeniza a área pela celeridade"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:03:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:04:03",
+     "confianca": "alta",
+     "justificativa": "positivo; sugere sandbox regulatório e outras metodologias de inovação"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:04:41",
+     "confianca": "media",
+     "justificativa": "parabeniza os envolvidos"
+    }
+   ]
+  },
+  {
+   "id": "EP1",
+   "ts": "1:04:56",
+   "processo": "",
+   "interessado": "SIA e SPO; entidades públicas e operadores certificados (RBAC 119/135)",
+   "assunto": "Extrapauta: resolução com regras para operações aéreas em áreas não cadastradas na Amazônia Legal para atendimento a comunidades isoladas (emergência de saúde pública)",
+   "tema": [
+    "empresas_aereas",
+    "Amazônia Legal",
+    "áreas não cadastradas",
+    "regulamentação",
+    "COVID-19"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Regras temporárias e simplificadas, com termo de compromisso das entidades públicas e operadores certificados; dispensa de consulta pública por urgência e baixo impacto; ressalva do item 2.5 do voto.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova (com ressalva do item 2.5)",
+     "ts": "1:08:30",
+     "confianca": "alta",
+     "justificativa": "urgência humanitária, compartilhamento de risco entre ANAC, entes públicos e operadores"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:13:30",
+     "confianca": "alta",
+     "justificativa": "elogia as áreas técnicas e o marco regulatório"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:14:30",
+     "confianca": "media",
+     "justificativa": "novo marco para operações fora dos requisitos tradicionais; compartilhamento de risco"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:15:30",
+     "confianca": "media",
+     "justificativa": "sugere considerar audiência pública para reavaliar a norma após o período; destaca SESAI e FUNAI"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:16:28",
+     "confianca": "media",
+     "justificativa": "parabeniza os envolvidos"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com erros de nomes: Juliano Noman aparece como «Juliana Lohmann»; Catanant como «Ricardo Caetano/Cartão»; Benevides como «Rogério»; Botelho como «Rafael». Atribuição conforme config e mandatos.",
+  "Noman presidiu e votou por último (voto de seguidor inferido pela fala final 'aprovado por unanimidade'), confiança média; relator do item 1 é o Diretor-Presidente (nome truncado na legenda).",
+  "Minutos de votos de seguidores são aproximados; a ordem das falas de Benevides e Catanant pode estar trocada em alguns itens.",
+  "Números de processos e valores (ex.: multa do item 5 em torno de R$ 230 mil; nome do interessado do item 6; parágrafo do RBAC-E 94) estão incertos na legenda.",
+  "Transcrição começa em 0:08:57; a sessão ocorre a partir de então."
+ ]
+}

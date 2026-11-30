@@ -1,0 +1,46 @@
+{
+  "meta": {"video_id": "m-baByVF8C4", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de quem só acompanha são aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "863", "data": "2023-01-24", "formato": "presencial/transmitida",
+    "presidente_da_sessao": "Filipe Sampaio",
+    "diretores_presentes": ["Filipe Sampaio", "Ana Carolina Argolo", "Mauricio Abijaodi"],
+    "ausentes": [],
+    "observacoes": ["Primeira reunião deliberativa de 2023; aberta às 14h30 de 24/01/2023; a abertura diz que há quatro membros da diretoria colegiada, mas só três se manifestam na legenda.", "Ata da reunião 862 (19/12/2022) aprovada sem ressalvas.", "2 itens deliberados, ambos por unanimidade."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:05:43",
+      "processo": "11062/2012", "interessado": "Paulo Daniel Antunes Spósito (herdeiros do titular da outorga); irrigação de café, Rio Pardo, Águas Vermelhas (MG)",
+      "assunto": "Recurso administrativo contra o ato de revogação da outorga (Ato nº 1126, de 05/07/2022) emitida pela Resolução ANA 2142/2017, por ausência de uso por três anos consecutivos",
+      "tema": ["outorga", "recurso administrativo", "revogação de outorga por não uso", "bacia do Rio Pardo (MG)", "irrigação"],
+      "relator": "Mauricio Abijaodi", "resultado": "aprovado por unanimidade (recurso deferido; outorga mantida)",
+      "resumo_voto": "Recurso tempestivo. Prevalece o entendimento da Diretoria de contar os prazos legais a partir da outorga original, mas, como o usuário foi formalmente informado de entendimento mais benéfico (marco na Resolução 57/2019) e a Procuradoria opinou pelo deferimento, a nova interpretação não pode retroagir em prejuízo dele. Defere o recurso, mantém a Resolução 2142/2017 e recomenda à área técnica atestar o início da implantação do empreendimento e fixar prazo para o início efetivo do uso da água, dada a criticidade da bacia.",
+      "votos": [
+        {"diretor": "Mauricio Abijaodi", "voto": "relator, defere o recurso", "ts": "0:18:27", "justificativa": "segurança jurídica: usuário foi formalmente comunicado de entendimento mais benéfico e a Procuradoria opinou pelo deferimento; nova interpretação não pode retroagir para prejudicá-lo", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator, a favor do deferimento", "ts": "0:29:25", "justificativa": "reforça o compromisso da agência com clareza e transparência nos processos perante o usuário", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:29:53", "justificativa": "de acordo com o voto e com as considerações sobre transferência de titularidade (falecimento do titular original) e sobre o prazo de início da implantação", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:30:31",
+      "processo": "10 13/2001 (número incerto na legenda)", "interessado": "Eletrobras CGT Eletrosul (UTE Candiota 3), Arroio Candiota, Candiota (RS)",
+      "assunto": "Edição de resolução com condições excepcionais de operação da barragem 2 da UTE Candiota 3, com redução temporária da vazão mínima a jusante de 634 L/s para 187 L/s (vazão ecológica) até 30/06/2023",
+      "tema": ["outorga", "estiagem / escassez hídrica", "regulação normativa", "operação de barragem", "Candiota (RS)", "usina termelétrica"],
+      "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Favorável à resolução nos termos da minuta e do parecer técnico da SRR: redução temporária por estiagem, dispensa de AIR por urgência, entrada em vigor na publicação. Recomenda à Secretaria-Geral avaliar a revogação da Resolução 117/2022 para reduzir o estoque regulatório.",
+      "votos": [
+        {"diretor": "Filipe Sampaio", "voto": "relator, aprova a minuta de resolução", "ts": "0:40:50", "justificativa": "fundamentado nas manifestações da área técnica, da Procuradoria e da assessoria de qualidade regulatória; situação emergencial de estiagem", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:41:36", "confianca": "media"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator", "ts": "0:41:40", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "A abertura fala em quatro membros presentes, mas só Filipe Sampaio, Ana Carolina Argolo e Mauricio Abijaodi aparecem na legenda; o quarto não foi identificado e não recebeu voto.",
+    "Presidente da sessão inferido pela fala de abertura e condução (Filipe Sampaio); a legenda também o chama de diretor, não de presidente.",
+    "No item 1, a legenda traz Vitor Saback (citado como diretor que decidiu originalmente) e Mauricio Abijaodi como «Maurício abisald»; nomes do interessado variam na legenda (Spósito/Esposito).",
+    "Número do processo do item 2 incerto na legenda (10 13 de 2001).",
+    "No item 1 o voto de Filipe Sampaio (0:29:53) vem rotulado na legenda como fala após Ana Carolina; atribuição inferida pelo encerramento do item pelo condutor."
+  ]
+}

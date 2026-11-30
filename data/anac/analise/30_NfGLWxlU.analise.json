@@ -1,0 +1,396 @@
+{
+ "meta": {
+  "video_id": "30_NfGLWxlU",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "12",
+  "data": "2021-06-15",
+  "formato": "reunião deliberativa (Diretoria Colegiada)",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente, inferido)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Botelho",
+   "Tiago Pereira",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão iniciada às 15h10 e encerrada às 16h25 de 15/06/2021 (cabeçalho 0:02:10 no vídeo).",
+   "7 itens, todos recursos administrativos em autos de infração, exceto o item 4 (consulta pública RBAC 110); itens 3 e 5 com Botelho impedido (atuação anterior como superintendente).",
+   "Item 1: voto-vista de Benevides venceu por 3 a 2."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:03:00",
+   "processo": "Auto de infração nº 1192/2014",
+   "interessado": "Aeroclube de Uberaba",
+   "assunto": "Apresentação de voto-vista em recurso administrativo contra decisão de 2ª instância que aplicou multa de R$ 406 mil por iniciar curso prático de piloto privado (PPA) com homologação vencida (RBHA 141)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "escola de aviação civil / RBHA 141",
+    "multa e dosimetria"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por 3 votos a 2, conforme voto-vista de Benevides (relator vencido)",
+   "resumo_voto": "Voto-vista de Benevides conhece o recurso e reforma a 2ª instância: multa única de R$ 4 mil por descumprimento do RBHA 141 (atenuante por ausência de penalidade no último ano, sem agravantes), em lugar de R$ 406 mil. Relator Botelho manteve o voto anterior.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "voto-vista: reforma da decisão, multa única de R$ 4 mil",
+     "ts": "0:03:30",
+     "confianca": "alta",
+     "justificativa": "acompanha na íntegra o mérito da 2ª instância quanto à infração, mas considera razoável adequar a penalização à realização de curso prático de PPA com homologação vencida; multa fixada dentro dos limites da Resolução 25/2008 e IN 8/2008"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "relator, mantém voto anterior (vencido)",
+     "ts": "0:08:20",
+     "confianca": "media",
+     "justificativa": "mantém o voto já proferido anteriormente"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator (vencido)",
+     "ts": "0:08:40",
+     "confianca": "alta",
+     "justificativa": "reconhece o trabalho de relator e voto-vista sobre razoabilidade da sanção; entende que o voto do relator já calibra o tempo de irregularidade e é métrica mais razoável que a das instâncias anteriores"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:09:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:09:18",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:09:40",
+   "processo": "Recurso em auto de infração (Bolzaer Aviação Agrícola)",
+   "interessado": "Bolzaer Aviação Agrícola Ltda.",
+   "assunto": "Recurso administrativo contra decisão de 1ª instância (multa de R$ 4 mil e suspensão do certificado de operador aéreo por 40 dias) por manutenção irregular de aeronave, sem ferramentas, dados técnicos e oficina certificada",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "aviação agrícola",
+    "manutenção de aeronaves",
+    "segurança operacional"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Conhece o recurso e nega provimento, reformando a 1ª instância para agravar a suspensão do certificado para 60 dias (multa já paga); rejeita inconstitucionalidade dos normativos da agência e o pedido de extinção por pagamento; alerta para possível cassação.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, nega provimento e agrava suspensão para 60 dias",
+     "ts": "0:12:00",
+     "confianca": "alta",
+     "justificativa": "agência tem competência para regular e fiscalizar; empresa não contestou os fatos técnicos; pagamento da multa após notificação de agravamento não encerra o processo (art. 45 da Res. 472); histórico de irregularidades e acidentes"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:17:31",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:17:34",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:17:39",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:17:43",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:17:54",
+   "processo": "Auto de infração (PAC do Aeroporto Internacional de Belém)",
+   "interessado": "Infraero",
+   "assunto": "Recurso administrativo contra decisão de 2ª instância que majorou para R$ 210 mil a multa por descumprimento do plano de ações corretivas (PAC) da certificação operacional do Aeroporto de Belém (RBAC 139)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "certificação operacional de aeroporto / RBAC 139",
+    "TAC",
+    "aeroporto de Belém",
+    "Infraero"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade (Botelho impedido); recurso provido, multa afastada",
+   "resumo_voto": "Rejeita as teses da Infraero (falta de recursos, bis in idem, vícios da Res. 25/2008), mas, pelo contexto de reestruturação, pelo TAC celebrado e pela eficiência na alocação de recursos, dá provimento ao recurso, afasta a multa e arquiva o processo.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, provê o recurso e afasta a multa",
+     "ts": "0:22:30",
+     "confianca": "alta",
+     "justificativa": "TAC firmado trouxe novas obrigações e multas mais rígidas, obras seguem sem processo por atraso; recursos melhor direcionados à segurança; Res. 412/2018 e lei das agências abrem o TAC como alternativa à sanção; PAC segue como regra"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "impedido",
+     "ts": "0:22:40",
+     "confianca": "media",
+     "justificativa": "declarado impedido por atos praticados na gestão como superintendente"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:35:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:35:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:35:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:35:28",
+   "processo": "Emenda ao RBAC 110",
+   "interessado": "SPL (Superintendência de Pessoal da Aviação Civil)",
+   "assunto": "Consulta pública de 45 dias sobre proposta de emenda ao RBAC 110 (PNIAVSEC, instrução em segurança da aviação civil contra atos de interferência ilícita): manutenção da certificação de instrutores e inspetores AVSEC após afastamento (180 e 365 dias), em atendimento a auditoria da OACI",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "segurança da aviação civil (AVSEC)",
+    "RBAC 110",
+    "OACI"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Vota favoravelmente à realização de consulta pública por 45 dias; AIR já dispensado na 17ª reunião administrativa eletrônica; propõe estender procedimentos de avaliação já existentes.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova consulta pública de 45 dias",
+     "ts": "0:38:30",
+     "confianca": "alta",
+     "justificativa": "cumpre recomendações da auditoria USAP-CMA da OACI de 2019; amplia procedimentos já conhecidos pelos regulados, sem criar novo meio de avaliação"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:41:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:41:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:41:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:41:42",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:41:54",
+   "processo": "Auto de infração (PAC do Aeroporto Internacional de Manaus)",
+   "interessado": "Infraero",
+   "assunto": "Recurso administrativo contra decisão de 2ª instância que aplicou multa de R$ 280 mil por descumprimento de prazos do plano de ações corretivas da certificação operacional do Aeroporto de Manaus (RBAC 139)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "certificação operacional de aeroporto / RBAC 139",
+    "TAC",
+    "aeroporto de Manaus",
+    "concessão (6ª rodada)",
+    "Infraero"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade (Botelho impedido); recurso provido, multa afastada",
+   "resumo_voto": "Afasta as teses da Infraero, mas, dado o TAC (Manaus incluído pelo 1º aditivo), o cumprimento adequado das obras, o contexto de transição de políticas e a regulação responsiva (art. 32, par. 1º da Lei 13.848/2019), dá provimento, afasta a multa e arquiva o processo.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provê o recurso e afasta a multa",
+     "ts": "0:46:40",
+     "confianca": "alta",
+     "justificativa": "TAC mais eficiente para sanar não conformidades; obras cumpridas; segurança operacional preservada; Lei das agências suspende sanções durante o TAC; regulação responsiva"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "impedido",
+     "ts": "0:46:20",
+     "confianca": "media",
+     "justificativa": "declarado impedido por ter sido superintendente na época"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:56:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:56:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:56:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:56:27",
+   "processo": "Auto de infração (declaração de instrução de voo)",
+   "interessado": "Guilherme Creusa Fernandes (instrutor de voo)",
+   "assunto": "Recurso administrativo de instrutor contra decisão de 1ª instância (multa de R$ 2.800 e suspensão de 60 dias da habilitação) por declarar voos de instrução sem correspondência no diário de bordo, usados para licença de piloto privado de helicóptero",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "licenças e habilitações de pilotos",
+    "art. 299, V do CBA",
+    "regulação responsiva"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade; recurso desprovido com agravamento da suspensão para 90 dias",
+   "resumo_voto": "Nega provimento e agrava a suspensão para 90 dias de todos os certificados de habilitação técnica (atenuante por ausência de sanção anterior, agravante por obtenção de vantagem); determina avaliação pela SPL e encaminhamento a autoridades de investigação criminal por informações contraditórias.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, nega provimento e agrava para 90 dias",
+     "ts": "1:00:00",
+     "confianca": "alta",
+     "justificativa": "folha do diário de bordo apresentada no recurso difere da obtida pela fiscalização, sem explicação; informações inexatas em processo de formação de pilotos são afronta grave à segurança"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:06:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:06:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:06:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:06:26",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:06:35",
+   "processo": "Auto de infração nº 3158/2018",
+   "interessado": "Gol Linhas Aéreas S.A.",
+   "assunto": "Recurso administrativo contra decisão de 2ª instância (multa de R$ 140 mil) por não oferecer assistência material de hospedagem a passageiros do voo 1464 cancelado em Brasília em 11/09/2017 (art. 27 da Res. 400)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "direitos do passageiro / Res. 400",
+    "assistência material",
+    "companhia aérea",
+    "aeroporto de Brasília"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade; recurso provido, decisão revogada e processo arquivado",
+   "resumo_voto": "Dá provimento ao recurso e arquiva o processo: a empresa reconheceu e pagou a infração quanto a 55 de 59 passageiros, agiu com transparência, não há reclamação de passageiros nos autos; decisão contrária desincentivaria a colaboração do regulado, em linha com a regulação responsiva.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, provê o recurso e arquiva",
+     "ts": "1:11:10",
+     "confianca": "alta",
+     "justificativa": "presunção de veracidade das alegações da empresa que colaborou e admitiu parte da infração; evitar efeito de desestimular transparência dos regulados; regulação responsiva"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:16:19",
+     "confianca": "alta",
+     "justificativa": "enfatiza a importância das diretrizes da regulação responsiva"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:16:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:16:43",
+     "confianca": "alta",
+     "justificativa": "parabeniza o relator pelos termos do voto"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:16:48",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeado na legenda: atribuído a Juliano Noman (Diretor-Presidente desde 05/11/2020, data/anac/mandatos.json); votos dele com confianca media e sempre por último.",
+  "Botelho nesta reunião é Rafael Botelho de Faria (diretor substituto), grafado como Botelho (nome da lista); não confundir com José Ricardo Pataro Botelho, ex-Diretor-Presidente.",
+  "O cabeçalho de falantes inferidos cita Luiz Ricardo; em junho/2021 ele não era diretor. As falas de «diretor Ricardo» foram atribuídas a Ricardo Catanant (ata fala em «Ricardo catalã»).",
+  "Nomes na legenda estão distorcidos (Rogério Benevides = Benevides; Thiago = Tiago Pereira; Rafael = Botelho). Atribuição de votos pela ordem das falas; ts de quem só acompanha são aproximados.",
+  "Item 1: ordem exata dos votos (Botelho, Pereira, Catanant, Noman) inferida pela contagem 3 a 2; ts do item 1 e de falas de Botelho/Pereira aproximados. Número do auto de infração do item 1 (1192/2014) e valores podem estar errados na legenda.",
+  "Itens 2 e 6: números de processo não ditos; interessado do item 2 grafado Bolzaer conforme legenda (incerto)."
+ ]
+}

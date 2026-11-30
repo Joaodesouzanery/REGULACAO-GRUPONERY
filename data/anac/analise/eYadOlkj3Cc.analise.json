@@ -1,0 +1,326 @@
+{
+ "meta": {
+  "video_id": "eYadOlkj3Cc",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "18",
+  "data": "2021-10-05",
+  "formato": "reunião deliberativa (presencial/videoconferência)",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente, inferido)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Tiago Pereira",
+   "Catanant",
+   "Benevides"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão iniciada às 15:14 e encerrada às 16:39 de 05/10/2021.",
+   "7 itens: 1 retirado de pauta pelo relator, 6 aprovados por unanimidade."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:10",
+   "processo": "(não identificado na legenda)",
+   "interessado": "Fluxo Aéreo Ltda. (nome incerto na legenda)",
+   "assunto": "Recurso administrativo contra indeferimento de pedido de instauração de processo de composição de conflitos",
+   "tema": [
+    "recursos administrativos",
+    "composição de conflitos"
+   ],
+   "relator": "Catanant",
+   "resultado": "retirado de pauta pelo relator, com renovação do prazo de relatoria; compromisso de trazer na próxima reunião",
+   "resumo_voto": "Relator pediu retirada de pauta para considerar mais pontos.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "retira de pauta",
+     "ts": "0:01:50",
+     "confianca": "alta",
+     "justificativa": "relator pede retirada para considerar mais pontos; compromisso de trazer na próxima reunião"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:02:12",
+   "processo": "(não identificado)",
+   "interessado": "SAS (área técnica); empresas aéreas estrangeiras",
+   "assunto": "Proposta de resolução sobre regras de acesso ao mercado de serviços aéreos de natureza comercial por empresas estrangeiras e código compartilhado, com emenda ao RBAC 129; submissão a consulta pública de 45 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "empresas aéreas estrangeiras",
+    "código compartilhado",
+    "RBAC 129"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator vota pela consulta pública conjunta (45 dias) da emenda ao RBAC 129 e da nova resolução, com substituição dos artigos sobre providências administrativas (regulação responsiva: tratamento diferenciado por perfil de conformidade).",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova consulta pública",
+     "ts": "0:07:00",
+     "confianca": "alta",
+     "justificativa": "positivar procedimentos já praticados, simplificação em linha com lei de liberdade econômica e lei das agências, segurança jurídica, regulação responsiva"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:07:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:07:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator (presidente da sessão)",
+     "ts": "0:08:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:08:15",
+   "processo": "(auto de infração 549-8/2018, número incerto)",
+   "interessado": "Erasmo Antônio de Oliveira Ferreira",
+   "assunto": "Recurso administrativo contra decisão de primeira instância (multa de R$ 2.800 e suspensão de certificados de habilitação técnica) por declaração de instrução de voo ideologicamente falsa para habilitação IFR",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "habilitação de pilotos"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade; recurso conhecido e desprovido; multa mantida; suspensão reformada para 90 dias",
+   "resumo_voto": "Horas de voo inexistentes, sem correspondência com diário de bordo; responsabilidade intransferível do piloto; uma atenuante e uma agravante (vantagem obtida) que se compensam; aplicada a Res. 25/2008 e IN 08/2008 (vigentes em 2016), com base de 90 dias; autos remetidos ao MP.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, nega provimento e reforma suspensão para 90 dias",
+     "ts": "0:12:00",
+     "confianca": "alta",
+     "justificativa": "infração gravíssima à segurança da aviação civil; função repressora e educativa; aplicação da norma vigente à época dos fatos"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:18:23",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:18:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator (presidente da sessão)",
+     "ts": "0:18:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:18:45",
+   "processo": "(não identificado)",
+   "interessado": "SPL (Superintendência de Pessoal da Aviação Civil)",
+   "assunto": "Emenda 01 ao RBAC 110 (programa nacional de instrução em segurança da aviação civil contra atos de interferência ilícita), após consulta pública 7/2021, para atender recomendações da auditoria OACI",
+   "tema": [
+    "regulação normativa",
+    "RBAC 110",
+    "segurança da aviação (AVSEC)",
+    "consulta pública"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Três contribuições recebidas, sem alteração da proposta; procuradoria sem óbices; harmonização com anexo 17 da Convenção de Chicago; 180 dias de afastamento mantém regra, acima de 365 dias exige nova demonstração de proficiência.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova emenda",
+     "ts": "0:21:00",
+     "confianca": "alta",
+     "justificativa": "cumprir recomendações da OACI e harmonizar requisitos com padrões internacionais"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:25:31",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:25:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator (presidente da sessão)",
+     "ts": "0:25:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:25:48",
+   "processo": "(não identificado)",
+   "interessado": "Operadores aéreos (transporte de carga em cabine de passageiros)",
+   "assunto": "Prorrogação, até 31/07/2022, da validade da resolução que permite transporte excepcional de carga em compartimento de passageiros durante a pandemia de covid-19, sem AIR, consulta pública ou exame jurídico",
+   "tema": [
+    "empresas aéreas",
+    "covid-19",
+    "transporte de carga em cabine",
+    "regulação normativa"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Cerca de 1.900 operações e 6 mil toneladas sem incidentes; prazo alinhado a EUA e Europa; operadores com aprovações da decisão 71/2020 devem se adequar à resolução 600 até o fim de prazo definido no voto (ano incerto na legenda); áreas técnicas devem monitorar a operação.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova prorrogação",
+     "ts": "0:28:00",
+     "confianca": "alta",
+     "justificativa": "urgência pela proximidade do prazo; dados de segurança favoráveis; alinhamento internacional"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:33:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:33:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator (presidente da sessão)",
+     "ts": "0:33:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:33:45",
+   "processo": "(auto de infração 646-3/2018, número incerto)",
+   "interessado": "Rede Jet Táxi Aéreo e Serviços Aéreos Especializados Ltda. (nome incerto na legenda)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância: seis voos sob interdição cautelar com transporte aéreo público de passageiros sem autorização",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "táxi aéreo",
+    "segurança operacional"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade; recurso desprovido, com reforma parcial: multa de R$ 30.000, suspensão do certificado de aeronavegabilidade por 180 dias e cassação das autorizações operativas",
+   "resumo_voto": "Rejeitadas as alegações da empresa; infração não continuada por violação do dever de lealdade e boa-fé; afastada a atenuante e reconhecidas três agravantes; histórico de voos panorâmicos e omissão de horas no diário de bordo; agravamento da sanção.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, nega provimento e agrava a sanção",
+     "ts": "0:40:00",
+     "confianca": "alta",
+     "justificativa": "descumprimento de interdição cautelar, risco a passageiros, ciclo de práticas infracionais, violação de lealdade e boa-fé"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator, elogia o voto",
+     "ts": "0:52:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator, elogia o voto e faz alerta à empresa e operadores",
+     "ts": "0:52:40",
+     "confianca": "media",
+     "justificativa": "longo histórico de descumprimento; cooperação com a Polícia Federal; advertência a operadores"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator (presidente da sessão)",
+     "ts": "0:53:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:53:47",
+   "processo": "(não identificado)",
+   "interessado": "SAS; Congonhas (SBSP); empresas aéreas; IATA/associação de empresas internacionais",
+   "assunto": "Proposta de resolução sobre coordenação de aeroportos e regras de alocação e monitoramento de slots (revisão da Res. 338/2014), com declaração de Congonhas como aeroporto coordenado nível 4; consulta pública de 60 dias",
+   "tema": [
+    "aeroportos",
+    "slots",
+    "concorrência",
+    "regulação normativa",
+    "consulta pública",
+    "aeroporto de Congonhas",
+    "mercado secundário de slots"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator concorda com o nível 4, mas diverge da área técnica quanto à empresa qualificada: distribuição igualitária do banco de slots entre entrantes, regra de saída (3 temporadas), mercado secundário com restrições, teto de participação de 40% em Congonhas, entrante com até 54 slots/dia, critérios técnicos de aeronave; consulta pública de 60 dias.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova consulta pública de 60 dias",
+     "ts": "0:58:00",
+     "confianca": "alta",
+     "justificativa": "preocupação com o Estado definir a priori empresa qualificada; preferência por mecanismos de mercado; evitar aumento da concentração; mercado secundário com balizas"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator, aprova integralmente",
+     "ts": "1:21:00",
+     "confianca": "media",
+     "justificativa": "complexidade do tema; aumento do número de slots para entrantes; mercado secundário; apoia 60 dias de consulta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:23:00",
+     "confianca": "media",
+     "justificativa": "elogia o trabalho técnico e espera boa participação na consulta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha integralmente o relator (presidente da sessão)",
+     "ts": "1:25:00",
+     "confianca": "media",
+     "justificativa": "elogia a área técnica e o relator"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "1",
+   "motivo": "retirado pelo relator Catanant para considerar mais pontos"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros: números de processos, nomes de interessados e valores incertos.",
+  "Presidente da sessão não nomeado na legenda; atribuído a Juliano Noman (Diretor-Presidente desde 05/11/2020, mandatos.json) com confiança media.",
+  "Nomes dos diretores citados por prenome na legenda: «Ricardo» = Catanant; «Rogério» = Benevides (nome canônico da lista); «Thiago» = Tiago Pereira. Luiz Ricardo só assume em 12/2021, portanto não é o «Ricardo».",
+  "Ordem dos votos dos seguidores inferida; ts aproximados. Quinto diretor não identificado na sessão (não aparece nas falas)."
+ ]
+}

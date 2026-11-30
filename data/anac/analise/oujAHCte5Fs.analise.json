@@ -1,0 +1,39 @@
+{
+ "meta": {"video_id": "oujAHCte5Fs", "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "1 (extraordinária de 2021)",
+  "data": "2021-06-25",
+  "formato": "não informado",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": ["Juliano Noman", "Botelho", "Tiago Pereira", "Ricardo Bezerra"],
+  "ausentes": [],
+  "observacoes": ["1ª Reunião Deliberativa Extraordinária de 2021; 1 item, unânime; aberta às 10:13 e encerrada às 10:20."]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:30",
+   "processo": "não identificado",
+   "interessado": "SRA - Superintendência de Regulação Econômica de Aeroportos; concessionária atual do aeroporto de São Gonçalo do Amarante (RN)",
+   "assunto": "Aprovação do edital de leilão, minuta de contrato e anexos para a nova concessão (relicitação do contrato 001/2011) do aeroporto Governador Aluízio Alves, São Gonçalo do Amarante (RN), envio ao TCU com o EVTEA, e aprovação do relatório de contribuições da Consulta Pública nº 02/2021",
+   "tema": ["aeroportos e concessões", "relicitação de aeroporto", "regulação normativa (consulta pública)", "institucional/TCU", "bens reversíveis e indenização"],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto favorável ao edital, minuta de contrato e anexos e ao relatório de contribuições da CP 02/2021; documentos e EVTEA a serem enviados ao TCU. Destaca que a contribuição inicial só é recolhida após pagamento de eventual indenização à atual concessionária (mitiga risco do novo investidor), que a SAC criou ação orçamentária específica e que a cláusula 5.1.1 da matriz de risco foi ajustada por recomendação da Procuradoria.",
+   "votos": [
+    {"diretor": "Juliano Noman", "voto": "relator, aprova", "ts": "0:04:32", "confianca": "media", "justificativa": "área técnica e parecer da Procuradoria sustentam a viabilidade; questão da indenização dos bens reversíveis está sendo endereçada pelo órgão competente, sem óbice à deliberação"},
+    {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "0:06:45", "confianca": "media", "justificativa": "acompanha o voto do relator"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:06:50", "confianca": "media", "justificativa": "acompanha o voto do relator"},
+    {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "0:06:55", "confianca": "baixa", "justificativa": "acompanha o relator"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática distorce nomes: «diretor Rafael» interpretado como Botelho, «diretor Tiago» como Tiago Pereira e «diretor Ricardo» como Ricardo Bezerra, por inferência (nomes de chamada não explícitos); confiança media/baixa.",
+  "Foi chamado um «diretor Rogério» (provavelmente Rogério Coimbra), fora da lista do config: não registrado como voto; a legenda cita quatro votos de diretores além do relator e a lista de presentes é inferida.",
+  "O falante inicial rotulado como Luiz Ricardo é a leitura da legenda; o presidente da sessão e relator é Juliano Noman (Diretor-Presidente em 2021, conforme config), inferência com confiança media.",
+  "Ts dos votos de seguidores aproximados (cerca de 6:38 a 7:01 na transcrição).",
+  "Número do processo não citado."
+ ]
+}

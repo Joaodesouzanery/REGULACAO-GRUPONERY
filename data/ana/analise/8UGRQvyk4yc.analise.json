@@ -1,0 +1,34 @@
+{
+  "meta": {"video_id": "8UGRQvyk4yc", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "877", "data": "2023-05-29", "formato": "presencial/transmitida pelo YouTube",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente, inferido por mandatos.json; a legenda rotula o condutor como Filipe Sampaio)",
+    "diretores_presentes": ["Veronica Sánchez", "Filipe Sampaio", "Mauricio Abijaodi", "Ana Carolina Argolo"],
+    "ausentes": [],
+    "observacoes": ["877ª Reunião Deliberativa Ordinária, 29/05/2023 (título do vídeo traz 30/05). Ata da 876 aprovada. Comunicado sobre evento de integridade com corregedorias das agências reguladoras. 1 item deliberado."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:05:31",
+      "processo": "16/2025 (legenda: 16 25 de 2023; número incerto)", "interessado": "SRE/SSB (Superintendência de Regulação de Saneamento Básico)",
+      "assunto": "Abertura do processo regulatório (etapa 1) da Norma de Referência sobre condições gerais de prestação dos serviços de abastecimento de água e esgotamento sanitário: atendimento ao público, medição, faturamento e cobrança",
+      "tema": ["saneamento", "norma de referência", "condições gerais de prestação de serviços", "regulação normativa (abertura de processo regulatório, tomada de subsídio, consulta pública, AIR)", "agenda regulatória 2022-2024"],
+      "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Favorável à abertura do processo regulatório conforme o problema regulatório definido (incompletude ou heterogeneidade das condições gerais de prestação). Recomenda que a área técnica tenha clareza sobre a quem recaem as obrigações da NR (Lei 14.026/2020, Lei 11.445/2007 art. 23 e Decreto 11.467/2023) sem extrapolar limites legais, e solicita nota técnica da SSB explicitando o objetivo do manual orientativo antes da divulgação externa. Registra que autorizou antes a tomada de subsídio (10/05 a 05/06/2023) por eficiência.",
+      "votos": [
+        {"diretor": "Filipe Sampaio", "voto": "relator, aprova", "ts": "0:22:38", "justificativa": "Há 47 regulamentos de ERIs sem padronização; a ANA deve elaborar a NR conforme suas atribuições legais, sem extrapolar limites impostos pelo legislador; pede nota técnica sobre o manual orientativo.", "confianca": "alta"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator", "ts": "0:26:00", "justificativa": "Acompanha o relato e o voto; ressalta a importância dos manuais orientativos previstos nas normas de 2023 e a celeridade da abertura da tomada de subsídio.", "confianca": "media"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:21:30", "justificativa": "Elogia o relato e a surpresa com os dados (47 regulamentos distintos; 42% das entidades sem regulamento); atribuição por voz feminina inferida.", "confianca": "baixa"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:27:47", "justificativa": "Declara-se favorável ao relato e proclama a aprovação por unanimidade; presidente inferida por mandatos.json.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: nomes, números de processo e percentuais podem estar errados (processo lido como 16 25 de 2023).",
+    "A legenda rotula toda a abertura e o encerramento como Filipe Sampaio, mas quem conduz fala no feminino (Obrigada); presidente inferida como Veronica Sánchez por mandatos.json (Diretora-Presidente desde 13/04/2022), confiança media.",
+    "Os comentários entre o relato e o voto não têm falantes identificados (uma voz chama o relator de André/Felipe; outra voz feminina diz que ficou surpresa). Atribuição dos votos de Abijaodi, Argolo e Sánchez é inferida; ts dos votos aproximados.",
+    "A lista de presentes assume quatro diretores (quórum mencionado sem nomes); a identidade do quarto votante é incerta.",
+    "ts do item: leitura do item 1 pela secretaria (0:05:31); relato e voto do relator em torno de 0:05 a 0:23."
+  ]
+}

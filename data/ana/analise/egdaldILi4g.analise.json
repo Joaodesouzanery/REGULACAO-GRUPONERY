@@ -1,0 +1,59 @@
+{
+  "meta": {"video_id": "egdaldILi4g", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "866", "data": "2023-02-28", "formato": "não informado",
+    "presidente_da_sessao": "Filipe Sampaio (conduz a sessão; Diretora-Presidente ausente)",
+    "diretores_presentes": ["Filipe Sampaio", "Ana Carolina Argolo", "Mauricio Abijaodi"],
+    "ausentes": [],
+    "observacoes": ["Ata da 865ª (14/02/2023) aprovada sem ressalvas; sem comunicados.", "3 itens: 1 extrapauta (referendo) e 2 ordinários, todos aprovados.", "Encerrada ≈ 0:24:40 do vídeo."]
+  },
+  "itens": [
+    {
+      "id": "extrapauta", "ts": "0:02:06",
+      "processo": "02501.003791/2022 (número lido de forma imprecisa na legenda; citado como 0250100391/2022)", "interessado": "Agência Nacional de Águas (ato da Diretora-Presidente)",
+      "assunto": "Referendo da Resolução ANA nº 146, de 24/02/2023: flexibilização temporária das restrições de nível da água na Lagoa Mirim (RS); reduz o nível mínimo para captações outorgadas, válida até 30/04/2023",
+      "tema": ["regulação normativa (resolução, referendo)", "Lagoa Mirim / Rio Grande do Sul", "estiagem / escassez hídrica", "irrigação"],
+      "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade (referendada)",
+      "resumo_voto": "Ato aprovado ad referendum em função do estado de emergência decretado no RS por estiagem; objetivo de aumentar a disponibilidade de água para captação dos irrigantes no entorno da lagoa e evitar quebra de safra.",
+      "votos": [
+        {"diretor": "Filipe Sampaio", "voto": "relator, referenda", "ts": "0:04:21", "justificativa": "estiagem e emergência no RS; ampliar disponibilidade para irrigantes e evitar quebra de safra", "confianca": "media"},
+        {"diretor": "Ana Carolina Argolo", "voto": "de acordo, referenda", "ts": "0:04:50", "confianca": "baixa"},
+        {"diretor": "Mauricio Abijaodi", "voto": "de acordo, referenda", "ts": "0:04:52", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "1", "ts": "0:05:33",
+      "processo": "2182/2021 (número como dito na legenda)", "interessado": "Enji Brasil Energia S.A. (legenda: «Henry»/«inge»)",
+      "assunto": "Outorga de direito de uso de recursos hídricos para o aproveitamento hidrelétrico UHE Ponte de Pedra, rio Correntes, Itiquira (MT)",
+      "tema": ["outorga de uso de recursos hídricos", "usina hidrelétrica", "Resolução Conjunta ANA/ANEEL 1305/2015", "Rio Correntes / Mato Grosso"],
+      "relator": "Ana Carolina Argolo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Usina em operação desde 2005 (concessão ANEEL 77/1999, potência 176,1 MW) isenta pela norma, mas a empresa pediu a outorga; parecer técnico 3/2023 da SRE favorável; níveis máx./mín. normais 396 e 393 m e vazão mínima remanescente Q95 de 45,3 m³/s; sem necessidade de parecer da procuradoria. Relatora vota pela emissão da outorga.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relatora, aprova a emissão da outorga", "ts": "0:13:30", "justificativa": "processo instruído conforme normativos, presunção de veracidade das informações técnicas; favorável nos termos da minuta do parecer técnico 3/2023", "confianca": "alta"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha a relatora", "ts": "0:14:15", "confianca": "baixa"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha a relatora", "ts": "0:14:19", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:15:06",
+      "processo": "3514/2020 (número como dito na legenda)", "interessado": "Distrito de Irrigação do Perímetro Senador Nilo Coelho (Codevasf)",
+      "assunto": "Renovação e alteração de outorga para captação no reservatório da UHE Sobradinho, irrigação, Casa Nova (BA); área de 25 mil ha, vigência de 20 anos",
+      "tema": ["outorga de uso de recursos hídricos", "renovação de outorga", "irrigação", "Sobradinho / Rio São Francisco", "Petrolina-Casa Nova"],
+      "relator": "Mauricio Abijaodi", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Renovação favorável: demandas compatíveis, ~89,5% da área com irrigação localizada, meta de eficiência de 86%, condicionantes cumpridos; área passa de 21.465 para ~25.167 ha. Recomenda à SFI avaliar exigir telemetria para a declaração anual de uso (Res. 603/2015).",
+      "votos": [
+        {"diretor": "Mauricio Abijaodi", "voto": "relator, aprova a renovação", "ts": "0:22:27", "justificativa": "demandas compatíveis com o porte, disponibilidade hídrica atestada, vigência de 20 anos conforme norma; recomendou avaliar telemetria dos dados de uso", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:23:19", "justificativa": "destacou a experiência visitada em Petrolina: produção de frutas para exportação possibilitada pela disponibilidade hídrica e irrigação", "confianca": "media"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:23:30", "justificativa": "espera a efetiva operação do projeto de integração do São Francisco para multiplicar o desenvolvimento no Nordeste setentrional", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: números de processo, valores e nomes (ex.: Enji Brasil Energia, «Henry», «inge») podem estar errados.",
+    "Filipe Sampaio conduz a sessão como diretor em exercício; a Diretora-Presidente não está presente e não é nomeada na legenda; o item extrapauta cita ato dela.",
+    "O texto vem em bloco único; os minutos de votos de quem só acompanha são aproximados (confiança baixa/media).",
+    "A transcrição não deixa claro quem é o terceiro diretor votante em cada item; presumidos os três presentes citados na abertura (Ana Carolina, Maurício, Filipe Sampaio).",
+    "Diretor «Maurício» identificado como Mauricio Abijaodi e «Ana Carolina» como Ana Carolina Argolo pela lista do config."
+  ]
+}

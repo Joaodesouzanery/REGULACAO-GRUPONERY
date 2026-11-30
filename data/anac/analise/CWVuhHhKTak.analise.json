@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "video_id": "CWVuhHhKTak",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "10",
+  "data": "2021-05-18",
+  "formato": "não informado",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente, inferido)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Botelho",
+   "Tiago Pereira",
+   "Benevides"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "10ª Reunião Deliberativa de 2021; 2 itens; aberta às 15:15 e encerrada às 15:36."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:02",
+   "processo": "não identificado (autos de infração 37, 133, 934, 1343 e 347 de 2019 segundo a legenda)",
+   "interessado": "Luiz César Buchmann (grafia incerta), piloto; diários de bordo da aeronave de marca PR-AMT (incerto)",
+   "assunto": "Voto-vista coletivo (Botelho e Noman) em recurso administrativo contra decisões de segunda instância sobre multas por preenchimento incompleto de diário de bordo (112 condutas, total original de R$ 201.600)",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração)",
+    "recursos administrativos",
+    "segurança operacional (diário de bordo)",
+    "infração continuada (Resolução 566/2020 alterando a 472/2018)"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado nos termos do voto-vista coletivo, por 3 votos a 1 (relator vencido)",
+   "resumo_voto": "O relator votara pelo provimento parcial com penalidade única no mínimo. O voto-vista coletivo conhece o recurso e reforma a decisão de segunda instância: reconhece infração continuada (Res. 566/2020, aplicação imediata), duas atenuantes e fator F de 2,15, reduzindo a multa (valor final lido na legenda como R$ 18.851,42 / R$ 858,42, incerto).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, vencido",
+     "ts": "0:10:23",
+     "justificativa": "Manteve o voto proferido na reunião anterior (provimento parcial com penalidade única no patamar mínimo); sem comentários ao voto-vista.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "voto-vista (coletivo com Noman), aprova",
+     "ts": "0:01:40",
+     "justificativa": "Lê o voto-vista: confirma as 112 condutas e rejeita nulidade; adota a infração continuada da Res. 566/2020 e duas atenuantes, fator F 2,15, reduzindo a multa.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "voto-vista (coletivo com Botelho), aprova",
+     "ts": "0:10:30",
+     "justificativa": "Confirma o voto conforme escrito no voto-vista coletivo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o voto-vista coletivo",
+     "ts": "0:10:28",
+     "justificativa": "Acompanha o voto-vista coletivo de Botelho (nome dito: Rogério).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:11:02",
+   "processo": "não identificado (auto de infração 5935 de 2016)",
+   "interessado": "Glauber Aparecido Souza Vieira, despachante operacional de voo (aeroviário); empresa Sideral Linhas Aéreas",
+   "assunto": "Pedido de revisão contra decisão de primeira instância que aplicou multa de R$ 16.000 (8 infrações) por despacho de voo com sistema RNAV não autorizado nas especificações operativas (RBAC 121)",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração)",
+    "recursos administrativos (pedido de revisão)",
+    "empresas aéreas (operações suplementares, RBAC 121)"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acolhe o pedido de revisão e anula a decisão de primeira instância: em operações suplementares (RBAC 121.537) a responsabilidade é solidária do piloto em comando e do chefe de operações, não do despachante operacional; ilegitimidade passiva confirmada por diligência à SPO.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "0:15:32",
+     "justificativa": "Em operações suplementares a regulamentação não atribui ao despachante a responsabilidade pelo voo; não é possível imputar-lhe o despacho em desacordo com as especificações operativas.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:21:04",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:21:09",
+     "justificativa": "Acompanha o relator (nome dito: Rogério).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:21:15",
+     "justificativa": "Vota com o relator; presidente da sessão, vota por último (inferido).",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processos e valores incertos.",
+  "Presidente não nomeado na legenda: inferido Juliano Noman (Diretor-Presidente desde 05/11/2020 pelo mandatos.json); confiança media. A legenda diz que a vista coletiva é de Rafael Botelho e do diretor-presidente.",
+  "Botelho mapeado de Rafael Botelho (diretor substituto Rafael Botelho de Faria no mandatos.json); Benevides mapeado de «Rogério» (Rogério Benevides), por inferência.",
+  "Item 1: resultado 3 a 1 dito pelo presidente; o voto contrário é do relator Tiago Pereira (mantém voto anterior), inferido. Valor final da multa ilegível na legenda.",
+  "ts dos votos aproximados."
+ ]
+}

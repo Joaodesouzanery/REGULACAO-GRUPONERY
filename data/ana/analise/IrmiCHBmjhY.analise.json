@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "video_id": "IrmiCHBmjhY",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "858",
+  "data": "2022-11-08",
+  "formato": "híbrida: presidente e relatora presenciais; diretores Vitor Saback e Filipe Sampaio online (Caruaru e São Paulo)",
+  "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente, inferido por mandatos.json)",
+  "diretores_presentes": [
+   "Veronica Sánchez",
+   "Vitor Saback",
+   "Filipe Sampaio",
+   "Ana Carolina Argolo"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião Deliberativa Ordinária 858, 08/11/2022. Ata da reunião de 25/10/2022 aprovada com dispensa de leitura. Comunicados de Filipe Sampaio (Encontro de recursos hídricos do Nordeste, Caruaru) e Vitor Saback (seminário de recuperação energética de resíduos sólidos, São Paulo). 3 itens deliberados; sem extrapauta."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:07:21",
+   "processo": "3625/2021",
+   "interessado": "SRE (Superintendência de Regulação); operador do Projeto de Integração do Rio São Francisco (PISF)",
+   "assunto": "Relatório de contribuições da Consulta Pública 3/2022 e minuta de resolução sobre revisão e atualização da tarifa de adução de água bruta do PISF",
+   "tema": [
+    "saneamento",
+    "tarifa de adução de água bruta",
+    "Projeto de Integração do Rio São Francisco",
+    "regulação normativa (AIR, consulta pública)"
+   ],
+   "relator": "Vitor Saback",
+   "resultado": "relator divergiu da área técnica: não aprovou a minuta como apresentada e recomendou novo AIR mais amplo, com plano de trabalho e oficina; acolhido pela presidente",
+   "resumo_voto": "Contrário à minuta de resolução da forma apresentada: o AIR só comparou regular ou não regular, a minuta regula apenas revisão e atualização mas mantém parâmetros da nota técnica conjunta (que deveria ser ato por portaria/decreto), e o AIR não foi reavaliado pela área de qualidade regulatória. Recomenda novo AIR abrangendo metodologia tarifária, parcelas, índices de inflação e rateio, aproveitando a consulta pública, e plano de trabalho com a assessoria de qualidade regulatória e as superintendências, com oficina.",
+   "votos": [
+    {
+     "diretor": "Vitor Saback",
+     "voto": "relator, contrário à minuta como apresentada; recomenda novo AIR",
+     "ts": "0:13:00",
+     "justificativa": "AIR sem alternativas reais e sem subsídios à diretoria; Decreto 10.411 não observado; recomenda novo AIR, plano de trabalho e oficina, sem esvaziar o processo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "sem voto formal; comentário sobre a importância da tarifa do PISF",
+     "ts": "0:12:00",
+     "justificativa": "Parabenizou a relevância do tema para a operação e a sustentabilidade do projeto; falou antes do voto do relator",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o relator",
+     "ts": "0:21:57",
+     "justificativa": "Reforça a importância de um AIR robusto, com cenários e opções, para o ato normativo da tarifa; parabeniza o relator",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:22:48",
+   "processo": "4363/2021",
+   "interessado": "SRS (Superintendência de Regulação de Saneamento Básico); entidades reguladoras infranacionais",
+   "assunto": "Relatório de contribuições da Consulta Pública 5/2022 e minuta de resolução sobre requisitos e procedimentos para comprovação da adoção das normas de referência pelas entidades reguladoras infranacionais de saneamento",
+   "tema": [
+    "saneamento",
+    "norma de referência",
+    "entidades reguladoras infranacionais",
+    "regulação normativa (AIR, consulta pública)"
+   ],
+   "relator": "Filipe Sampaio",
+   "resultado": "aprovado, com retirada do parágrafo 3º do art. 1º da minuta",
+   "resumo_voto": "Favorável à aprovação com a supressão do §3º do art. 1º (as NR podem estabelecer obrigações aos titulares), pois o art. 13 já cobre a situação, sem prejuízo à resolução. Consulta pública teve 40 contribuições: 9 acolhidas, 11 parcialmente, 20 não acolhidas.",
+   "votos": [
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "relator, aprova com retirada do §3º do art. 1º",
+     "ts": "0:29:42",
+     "justificativa": "Art. 13 já prevê a avaliação de obrigações impostas aos titulares pela entidade reguladora ou, excepcionalmente, pela ANA; parágrafo redundante",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vitor Saback",
+     "voto": "acompanha o relator",
+     "ts": "0:31:30",
+     "justificativa": "Fez cotejo atento da norma e acompanha o voto do relator (fala identificada pelo contexto; legenda sem rótulo)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o relator",
+     "ts": "0:31:48",
+     "justificativa": "Parabeniza o relator por acompanhar o processo desde o início",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:32:20",
+   "processo": "0633/2017",
+   "interessado": "ANEEL; PCH Eleutério, Rio Mogi Guaçu, Espírito Santo do Pinhal (SP)",
+   "assunto": "Renovação de declaração de reserva de disponibilidade hídrica (DRDH) em nome da ANEEL para a PCH Eleutério (7 MW), por 3 anos",
+   "tema": [
+    "outorga",
+    "DRDH",
+    "aproveitamento hidrelétrico / PCH",
+    "Rio Mogi Guaçu"
+   ],
+   "relator": "Ana Carolina Argolo",
+   "resultado": "aprovado",
+   "resumo_voto": "Favorável à concessão da DRDH à ANEEL para a PCH Eleutério, nos termos da minuta 34608/2022, com manutenção das especificações da DRDH 1294/2019 e vigência de 3 anos; características do projeto inalteradas e processo regularmente instruído.",
+   "votos": [
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "relator, aprova",
+     "ts": "0:37:58",
+     "justificativa": "Presunção de veracidade das informações técnicas, projeto inalterado e processo instruído conforme normas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vitor Saback",
+     "voto": "acompanha o relator",
+     "ts": "0:39:00",
+     "justificativa": "Legenda registra só que os outros diretores votaram; sem fala individual",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "acompanha o relator",
+     "ts": "0:39:00",
+     "justificativa": "Confirmou voto com 'Ok' quando chamado",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o relator",
+     "ts": "0:39:18",
+     "justificativa": "Declara resultado conforme voto da relatora",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeada na legenda; atribuída a Veronica Sánchez (Diretora-Presidente em 2022-11-08 segundo mandatos.json), confiança média. Rótulo de falantes automático ({Marcelo Cruz...}) não confiável.",
+  "Legenda cita «Victor Sabbat/Sabbag» = Vitor Saback e «Felipe» = Filipe Sampaio; Mauricio Abijaodi não aparece na reunião e foi omitido.",
+  "No item 1 o resultado formal não é dito com clareza; a presidente declara resultado conforme voto do relator. ts de votos aproximados (transcrição em bloco único).",
+  "No item 3, votos de Saback e Sampaio inferidos do contexto (declaração de resultado após chamada); confiança baixa.",
+  "Números de processo e de pareceres podem estar errados na legenda automática."
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "meta": {"video_id": "uvozG0id_f0", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "855", "data": "2022-09-20", "formato": "presencial/transmitida (não confirmado)",
+  "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente)",
+  "diretores_presentes": ["Veronica Sánchez", "Mauricio Abijaodi", "Vitor Saback"],
+  "ausentes": [],
+  "observacoes": ["Ata da 854ª (05/09/2022) aprovada. Sem pedidos de extrapauta nem sustentação oral.", "4 itens na pauta: 2 deliberados (ambos unânimes) e 2 retirados de pauta pelos relatores (itens 1 e 4).", "Encerramento em torno de 0:38:30."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:07:04",
+   "processo": "025 01 28 14 de 2022", "interessado": "MGX Florestal Participação Empreendimentos",
+   "assunto": "Proposta de alteração da outorga de direito de uso de recursos hídricos (Resolução 926/2014) para captação no Rio Pardo (PCH Machado Mineiro), irrigação, Águas Vermelhas (MG)",
+   "tema": ["outorga", "alteração de outorga", "irrigação", "Rio Pardo"],
+   "relator": "Vitor Saback", "resultado": "retirado de pauta pelo relator",
+   "resumo_voto": "Relator pediu a retirada do item com anuência da presidente.",
+   "votos": []
+  },
+  {
+   "id": "2", "ts": "0:08:20",
+   "processo": "025 01 4634 de 2021", "interessado": "Eletran Eletricidade da Amazônia",
+   "assunto": "Outorga de direito de uso de recursos hídricos para aproveitamento hidrelétrico da PCH Braço Norte 2 (repotenciação para 15,1 MW), Rio Braço Norte, Guarantã do Norte (MT)",
+   "tema": ["outorga", "aproveitamento hidrelétrico", "PCH", "disponibilidade hídrica", "segurança de barragens"],
+   "relator": "Vitor Saback", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator favorável à emissão da outorga conforme minuta, com condicionantes (operação definida e fiscalizada por ANA e ONS, estação de monitoramento, cumprimento da Res. 1941/2017 e obrigações de segurança de barragem); operação a fio d'água, sem alteração das condições de operação.",
+   "votos": [
+    {"diretor": "Vitor Saback", "voto": "relator, aprova a emissão da outorga", "ts": "0:08:30", "justificativa": "análise da superintendência confirmou disponibilidade hídrica e regras operativas; ampliação não altera a operação da PCH", "confianca": "alta"},
+    {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator", "ts": "0:14:50", "confianca": "media"},
+    {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:14:55", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:15:11",
+   "processo": "025 01 18 22 de 2022", "interessado": "José Terra de Oliveira e outros",
+   "assunto": "Renovação e alteração de titularidade (sócios herdeiros) de outorga (Res. ANA 394/2012) para captação na Lagoa Mirim, irrigação de arroz (1.400 ha), Santa Vitória do Palmar (RS), vazão máxima 2,5 m3/s",
+   "tema": ["outorga", "renovação de outorga", "alteração de titularidade", "irrigação", "telemetria", "Lagoa Mirim", "agenda regulatória", "outorga 4.0"],
+   "relator": "Mauricio Abijaodi", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator favorável à emissão da outorga de 10 anos nos termos da minuta anexa ao despacho 11.050/2022 da SRE; pedido de renovação feito no prazo de 90 dias; demandas compatíveis e há disponibilidade hídrica. Registrou diligência sobre telemetria (não incluída como condicionante; tema remetido à agenda regulatória e ao projeto Outorga 4.0) e ajuste da minuta para evitar revogação da outorga anterior. Procurador esclareceu a lógica de revogação de atos que já não produzem efeitos.",
+   "votos": [
+    {"diretor": "Mauricio Abijaodi", "voto": "relator, aprova", "ts": "0:34:00", "justificativa": "demandas compatíveis, disponibilidade hídrica, vigência de 10 anos conforme Res. 1938/2017 e pedido de renovação dentro dos 90 dias; acolhe ajustes da área técnica", "confianca": "alta"},
+    {"diretor": "Vitor Saback", "voto": "de acordo com o voto do relator", "ts": "0:36:23", "justificativa": "observou que o considerando sobre o prazo de 90 dias respondeu à sua dúvida sobre a renovação", "confianca": "alta"},
+    {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:36:40", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "4", "ts": "0:36:56",
+   "processo": "025 01 5630 de 2018", "interessado": "Fabiano Roney",
+   "assunto": "Recurso administrativo contra revogação de outorga (Res. 2325 de 16/10/2019) para irrigação no Rio Pardo, Cândido Sales (BA)",
+   "tema": ["outorga", "recurso administrativo", "revogação de outorga", "irrigação", "Rio Pardo"],
+   "relator": "Mauricio Abijaodi", "resultado": "retirado de pauta pelo relator",
+   "resumo_voto": "Relator pediu a retirada para amadurecer o entendimento.",
+   "votos": []
+  }
+ ],
+ "retirados": [
+  {"id": "1", "processo": "025 01 28 14 de 2022", "motivo": "retirada pedida pelo relator Vitor Saback, sem motivo declarado"},
+  {"id": "4", "processo": "025 01 5630 de 2018", "motivo": "retirada pedida pelo relator Mauricio Abijaodi para amadurecer o entendimento"}
+ ],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeada na legenda; inferida como Veronica Sánchez (Diretora-Presidente desde 13/04/2022, data/ana/mandatos.json), confiança media.",
+  "Votos de Mauricio Abijaodi e Veronica Sánchez no item 2 e de Veronica Sánchez no item 3 são de acompanhamento; ts aproximados.",
+  "Nomes de interessados, números de processo e valores vêm de legenda automática e podem estar errados (ex.: Fabiano Roney, MGX Florestal, número do processo do item 1).",
+  "ts de início do item 2 aproximado. A frase final do voto do item 3 menciona aspersão por pivô central, divergente do relatório (inundação); legenda possivelmente imprecisa.",
+  "Minutos são do tempo do vídeo; a legenda começa em 0:04:53."
+ ]
+}

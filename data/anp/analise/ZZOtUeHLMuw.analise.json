@@ -1,0 +1,683 @@
+{
+ "meta": {
+  "video_id": "ZZOtUeHLMuw",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1109",
+  "data": "2023-01-12",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Saboia (Diretor-Geral, dito «Rodolfo Saboya» na abertura)",
+  "diretores_presentes": [
+   "Saboia",
+   "Cláudio Jorge",
+   "Daniel Maia",
+   "Fernando Moura"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão de cerca de 2 horas (encerrada ~1:57:35 do vídeo). 14 itens regulatórios, sendo 1 extrapauta (Polo Bahia Terra). Itens 7, 8 e 9 relatados em conjunto; itens 11 e 12 tiveram a ordem invertida (12 foi relatado antes).",
+   "Aprovação da ata da 1108ª reunião e das resoluções do circuito deliberativo (185 a 239/2022) no início, com concordância dos quatro diretores.",
+   "Itens 1 (prorrogação de vista) e 3 (pedido de vista) ficaram com vista de Daniel Maia."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:03:32",
+   "processo": "48610.230408/2022",
+   "interessado": "Superintendência de Participações Governamentais (SPG)",
+   "assunto": "Consulta prévia do relatório de AIR sobre o preço de referência do petróleo usado no cálculo de participações governamentais para empresas de pequeno e médio porte (prorrogação de vista)",
+   "tema": [
+    "regulação normativa (AIR)",
+    "participações governamentais",
+    "preço de referência do petróleo",
+    "pequeno e médio porte"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "Prorrogação de vista concedida a Daniel Maia por mais uma reunião; processo volta à pauta futura",
+   "unanime": true,
+   "resumo_voto": "Daniel Maia pede prorrogação do prazo de vista por mais uma reunião para amadurecer análises da minuta de AIR; Cláudio Jorge, relator, concorda.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "pede vista (prorrogação)",
+     "ts": "0:03:50",
+     "justificativa": "Pede prorrogação do prazo de vista por mais uma reunião: conversas com o relator sobre pontos da minuta de AIR avançam, mas não houve tempo de maturar.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "concorda com a prorrogação de vista",
+     "ts": "0:04:20",
+     "justificativa": "Relator; diz estar de acordo com a prorrogação.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "concede a prorrogação",
+     "ts": "0:04:35",
+     "justificativa": "Presidente da sessão registra a prorrogação concedida.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:04:53",
+   "processo": "48610.200592/2021",
+   "interessado": "Superintendência de Infraestrutura e Movimentação (SIM)",
+   "assunto": "Consulta e audiência públicas sobre minuta de resolução que regulamenta acondicionamento e movimentação de GNL a granel por modais alternativos ao dutoviário (substitui Portaria ANP 118/2000); aprova AIR 2/2022",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, AIR)",
+    "gás natural liquefeito (GNL)",
+    "biometano",
+    "Novo Mercado de Gás"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "Aprovado por unanimidade (4 votos): AIR e consulta pública de 45 dias seguida de audiência pública",
+   "unanime": true,
+   "resumo_voto": "Fernando Moura vota por aprovar o relatório de AIR 2/2022 e a consulta pública (45 dias) e audiência pública da nova resolução, que moderniza a Portaria 118/2000, simplifica a autorização de operação e dá tratamento análogo ao biometano especificado.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "0:05:10",
+     "justificativa": "Aprova AIR e consulta pública de 45 dias seguida de audiência; modernização da Portaria 118/2000, simplificação do processo autorizativo, biometano com tratamento análogo ao gás natural.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:11:05",
+     "justificativa": "De acordo com o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:11:25",
+     "justificativa": "De acordo; parabeniza o relator por mais uma resolução no gás, muito solicitada pelo mercado.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:11:45",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:12:20",
+   "processo": "48610.217937/2020",
+   "interessado": "ANP e Agência Reguladora de Serviços Públicos do Estado de São Paulo (ARSESP)",
+   "assunto": "Aprovação da Nota Técnica 11/2022 (SIM) sobre acordo para o Gasoduto Subida da Serra e consulta pública sobre minuta de acordo entre ANP e ARSESP (pedido de vista)",
+   "tema": [
+    "gasoduto",
+    "gás natural",
+    "acordo federal-estadual",
+    "consulta pública"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "Pedido de vista concedido a Daniel Maia",
+   "unanime": true,
+   "resumo_voto": "Daniel Maia pede vista do processo nos termos do regimento; concedida.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "pede vista",
+     "ts": "0:13:00",
+     "justificativa": "Pede vista do processo nos termos do regulamento.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:13:32",
+   "processo": "48610.202053/2022",
+   "interessado": "Superintendência de Biocombustíveis e Qualidade de Produtos (SBQ)",
+   "assunto": "Alteração da Resolução ANP 802/2019 para incluir a comercialização de biodiesel entre produtores como operação geradora de lastro para emissão de CBIOs (RenovaBio)",
+   "tema": [
+    "biocombustíveis",
+    "biodiesel",
+    "CBIO / RenovaBio",
+    "regulação normativa (resolução)"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "Aprovado por unanimidade (4 votos)",
+   "unanime": true,
+   "resumo_voto": "Daniel Maia vota por aprovar a resolução que inclui a comercialização de biodiesel entre produtores no rol de operações geradoras de lastro de CBIOs e por incluir nova revisão da Res. 802/2019 na agenda regulatória para contribuições não acatadas (venda à ordem, cooperativas de etanol, transferência entre filiais).",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:19:35",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:14:00",
+     "justificativa": "Aprova a alteração da Res. 802/2019 (art. 14 da Lei 13.576/2017); contribuições relevantes fora da minuta original (venda à ordem, cooperativa de etanol, transferência entre filiais) irão a nova revisão na agenda regulatória.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:19:50",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:20:05",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:20:27",
+   "processo": "48610.223367/2019",
+   "interessado": "Petrobras (campo de Benfica, Bacia Potiguar)",
+   "assunto": "Revisão do plano de desenvolvimento, prorrogação contratual da fase de produção (até 31/12/2043) e redução de alíquota de royalties sobre produção incremental do Campo de Benfica; devolução parcial de 8,792 km²",
+   "tema": [
+    "exploração e produção",
+    "prorrogação contratual",
+    "plano de desenvolvimento",
+    "royalties (alíquota reduzida)",
+    "devolução de área",
+    "Petrobras",
+    "Bacia Potiguar (RN)"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "Aprovado por unanimidade (4 votos)",
+   "unanime": true,
+   "resumo_voto": "Daniel Maia vota por aprovar a revisão do plano de desenvolvimento, reduzir a alíquota de royalties para 5% sobre a produção incremental (Res. 749/2018), prorrogar a fase de produção por 18 anos (até 31/12/2043) e aprovar a devolução de 8,792 km², condicionada à comprovação de que não restam instalações de produção na área devolvida.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:27:25",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:21:00",
+     "justificativa": "Aprova plano de desenvolvimento, prorrogação até 2043 (SDP recomendou 18 anos em vez dos 2052 pleiteados), alíquota de 5% sobre produção incremental e devolução parcial condicionada ao descomissionamento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:27:40",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:27:50",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:28:08",
+   "processo": "48610.209923/2020",
+   "interessado": "Petrobras (campo de Tatuí, Bacia de Sergipe)",
+   "assunto": "Aprovação da proposta de devolução antecipada da concessão do Campo de Tatuí e assinatura do termo de resilição contratual",
+   "tema": [
+    "exploração e produção",
+    "devolução antecipada de campo",
+    "resilição contratual",
+    "Petrobras",
+    "Bacia de Sergipe-Alagoas"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "Aprovado por unanimidade (4 votos)",
+   "unanime": true,
+   "resumo_voto": "Daniel Maia vota por aprovar a devolução antecipada do campo de Tatuí (rodada zero) e assinar o termo de resilição; RDI aprovado pela SSM em nov/2022.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:33:05",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:28:40",
+     "justificativa": "Aprova devolução antecipada e termo de resilição; campo não pode mais entrar em oferta permanente (SSM) e o relatório de descomissionamento (RDI) foi aprovado.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:33:20",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:33:35",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:34:11",
+   "processo": "48610.223867/2022",
+   "interessado": "IPCA / operadora do campo Baixada do Juazeiro (Bacia Potiguar)",
+   "assunto": "Anexação de áreas dos campos de Juazeiro e Baixada do Juazeiro (Bacia Potiguar)",
+   "tema": [
+    "exploração e produção",
+    "anexação de áreas",
+    "resilição contratual",
+    "termo aditivo",
+    "royalties",
+    "Bacia Potiguar (RN)"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "Aprovado por unanimidade (4 votos); julgados em conjunto com os itens 7 a 9 (art. 30 da IN 3/2020)",
+   "unanime": true,
+   "resumo_voto": "Daniel Maia vota por aprovar a anexação (Res. ANP 38/2016) e assinar termo aditivo e resilição; propõe ainda que anexações futuras, de entendimento consolidado, sigam por circuito deliberativo.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:35:00",
+     "justificativa": "Aprova a anexação e os termos aditivo/resilição; alíquotas de royalties de 8,68%, 7,8% e 9,3% nos três campos resultantes; propõe tratar casos análogos em circuito deliberativo (entendimento consolidado).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:43:15",
+     "justificativa": "Acompanha o voto do relator nos itens 7, 8 e 9, relatados em conjunto.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:43:45",
+     "justificativa": "Acompanha o relator; elogia a relatoria conjunta e a proposta de circuito deliberativo para casos futuros.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:44:05",
+     "justificativa": "Acompanha o relator; parabeniza a relatoria conjunta e considera excelente a proposição de circuito deliberativo.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:34:25",
+   "processo": "48610.225401/2022",
+   "interessado": "3R Candeias S.A. (campos Aratu e Mapele, Bacia do Recôncavo)",
+   "assunto": "Anexação de áreas dos campos de Aratu e Mapele (Bacia do Recôncavo)",
+   "tema": [
+    "exploração e produção",
+    "anexação de áreas",
+    "resilição contratual",
+    "termo aditivo",
+    "royalties",
+    "Bacia do Recôncavo (BA)"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "Aprovado por unanimidade (4 votos); julgados em conjunto com os itens 7 a 9 (art. 30 da IN 3/2020)",
+   "unanime": true,
+   "resumo_voto": "Daniel Maia vota por aprovar a anexação (Res. ANP 38/2016) e assinar termo aditivo e resilição; propõe ainda que anexações futuras, de entendimento consolidado, sigam por circuito deliberativo.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:35:00",
+     "justificativa": "Aprova a anexação e os termos aditivo/resilição; alíquotas de royalties de 8,68%, 7,8% e 9,3% nos três campos resultantes; propõe tratar casos análogos em circuito deliberativo (entendimento consolidado).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:43:15",
+     "justificativa": "Acompanha o voto do relator nos itens 7, 8 e 9, relatados em conjunto.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:43:45",
+     "justificativa": "Acompanha o relator; elogia a relatoria conjunta e a proposta de circuito deliberativo para casos futuros.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:44:05",
+     "justificativa": "Acompanha o relator; parabeniza a relatoria conjunta e considera excelente a proposição de circuito deliberativo.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:34:40",
+   "processo": "48610.220268/2022",
+   "interessado": "Petro Reconcavo S.A. (campos Brejinho e Canabrava, Bacia do Recôncavo)",
+   "assunto": "Anexação de áreas dos campos de Brejinho e Canabrava (Bacia do Recôncavo)",
+   "tema": [
+    "exploração e produção",
+    "anexação de áreas",
+    "resilição contratual",
+    "termo aditivo",
+    "royalties",
+    "Bacia do Recôncavo (BA)"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "Aprovado por unanimidade (4 votos); julgados em conjunto com os itens 7 a 9 (art. 30 da IN 3/2020)",
+   "unanime": true,
+   "resumo_voto": "Daniel Maia vota por aprovar a anexação (Res. ANP 38/2016) e assinar termo aditivo e resilição; propõe ainda que anexações futuras, de entendimento consolidado, sigam por circuito deliberativo.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:35:00",
+     "justificativa": "Aprova a anexação e os termos aditivo/resilição; alíquotas de royalties de 8,68%, 7,8% e 9,3% nos três campos resultantes; propõe tratar casos análogos em circuito deliberativo (entendimento consolidado).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:43:15",
+     "justificativa": "Acompanha o voto do relator nos itens 7, 8 e 9, relatados em conjunto.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:43:45",
+     "justificativa": "Acompanha o relator; elogia a relatoria conjunta e a proposta de circuito deliberativo para casos futuros.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:44:05",
+     "justificativa": "Acompanha o relator; parabeniza a relatoria conjunta e considera excelente a proposição de circuito deliberativo.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:44:26",
+   "processo": "48610.008538/2012",
+   "interessado": "Petrobras (BM-ES-23, Bacia do Espírito Santo; consorciadas PTTEP e Ímpar)",
+   "assunto": "Pleito de postergação da declaração de comercialidade dos PADs dos poços Brigadeiro (1-BRSA-926-ESS) e Quindim (1-BRSA-936-ESS), bloco ES-M-525",
+   "tema": [
+    "exploração e produção",
+    "declaração de comercialidade",
+    "plano de avaliação de descoberta",
+    "postergação",
+    "Petrobras",
+    "Bacia do Espírito Santo"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "Aprovado por unanimidade (4 votos): postergação por 19 meses, até 29/12/2023",
+   "unanime": true,
+   "resumo_voto": "Fernando Moura vota por aprovar a postergação por 19 meses a contar do pleito da operadora (até 29/12/2023), com base em parecer técnico da SEP e parecer da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "0:45:00",
+     "justificativa": "Aprova postergação por 19 meses; há embasamento técnico, econômico e contratual (cláusula 7.2.1).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:50:00",
+     "justificativa": "Acompanha; parabeniza a SEP e a Procuradoria pelo parecer sobre prorrogação cautelar após o fim do prazo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:51:00",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:51:20",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "0:51:53",
+   "processo": "48610 (quatro processos: Posto Vila Real, Posto São Geraldo, DM Diniz, Auto Posto Galhardo)",
+   "interessado": "Posto Vila Real Ltda., Posto São Geraldo Ltda., DM Diniz e Auto Posto Galhardo Ltda.; SFI",
+   "assunto": "Recursos administrativos em segunda instância por infração de bomba baixa (volume abaixo da tolerância do Inmetro); multas de R$ 5.000 enquadradas no inciso IX do art. 3º da Lei 9.847/1999",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração)",
+    "recursos administrativos",
+    "bomba baixa / vício de quantidade",
+    "revendedor varejista de combustíveis",
+    "postos de combustíveis"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "Aprovado por unanimidade (4 votos): conhecidos os recursos; intimação dos recorrentes para se manifestarem sobre o enquadramento no inciso XI (art. 64 da Lei 9.784/1999) e orientação à SFI para casos análogos",
+   "unanime": true,
+   "resumo_voto": "Daniel Maia diverge em parte da SFI: entende que o correto é o inciso XI (vício de quantidade, multa de R$ 20 mil a R$ 5 milhões), afasta o princípio da vedação à reformatio in pejus (parecer da Procuradoria) e propõe intimar os recorrentes antes de decidir e orientar a SFI a fazer o mesmo; a gradação da multa segue discricionária.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, diverge em parte da SFI",
+     "ts": "0:52:30",
+     "justificativa": "Quatro recursos de bomba baixa; propõe intimar os recorrentes sobre o enquadramento no inciso XI (art. 64, par. único, Lei 9.784/99), com contraditório e ampla defesa; orientação de julgamento da SFI não vincula a diretoria; a gradação da pena fica na dosimetria.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:20:25",
+     "justificativa": "Acompanha o voto do relator; cumprimenta o mergulho no tema e diz que traz segurança e clareza para casos similares.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "1:20:55",
+     "justificativa": "Acompanha; parabeniza o relator; defende que o enquadramento no inciso XI se mantém e que a discussão a fazer é a dosimetria da multa, com padronização para a fiscalização.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:21:55",
+     "justificativa": "Acompanha o relator na íntegra.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:22:22",
+   "processo": "48620.000944/2018",
+   "interessado": "Auto Posto Mad Cine (Mad Cine Bom Ltda.); SFI",
+   "assunto": "Cumprimento de decisão judicial: novo julgamento de recurso em segunda instância (bomba baixa e tutela de bandeira, incisos XI, XII e XV do art. 3º da Lei 9.847/1999), multa de R$ 30 mil",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "recursos administrativos",
+    "cumprimento de decisão judicial",
+    "bomba baixa / vício de quantidade",
+    "tutela de bandeira",
+    "posto revendedor"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "Aprovado por unanimidade (4 votos)",
+   "unanime": true,
+   "resumo_voto": "Daniel Maia vota por manter as infrações dos incisos XII e XV (tutela de bandeira) e enquadrar a bomba baixa no inciso XI, mantendo a multa de R$ 30 mil da primeira instância, sem reformatio in pejus porque a empresa nunca foi intimada do reenquadramento.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "1:22:40",
+     "justificativa": "Mantém infrações dos incisos 12 e 15 e enquadra a bomba baixa no inciso 11, mantendo multa de R$ 30 mil; decisão anterior da diretoria foi anulada pela Justiça.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:34:15",
+     "justificativa": "Vota de acordo com o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "1:34:30",
+     "justificativa": "Acompanha o relator (trecho da legenda truncado).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:34:45",
+     "justificativa": "Acompanha o relator (trecho da legenda truncado).",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "1:35:00",
+   "processo": "48610.215731/2021 e 48611.201871/2020",
+   "interessado": "Extrato Asfaltos S.A. (base de Maracanaú, CE); SFI",
+   "assunto": "Recursos administrativos em segunda instância: operação de instalação de distribuição de asfalto sem autorização de operação e não envio de documentação (multas de R$ 100 mil e R$ 50 mil)",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração)",
+    "recursos administrativos",
+    "distribuidora de asfalto",
+    "autorização de operação de instalação"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "Aprovado por unanimidade (4 votos): provimento parcial",
+   "unanime": true,
+   "resumo_voto": "Daniel Maia dá provimento parcial: reenquadra a infração do inciso I para o inciso IX do art. 3º da Lei 9.847/1999 (a empresa tem autorização de atividade, mas operava a instalação sem autorização de operação) e reduz a multa para R$ 10 mil nos dois processos, mantendo os R$ 50 mil das demais infrações. O processo saiu do circuito deliberativo 102 após contribuição de Fernando Moura.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova (provimento parcial)",
+     "ts": "1:36:30",
+     "justificativa": "Reenquadra no inciso IX e reduz multa para R$ 10 mil (mínimo de R$ 5 mil com agravamento de 100% pela condição econômica); agradece as contribuições de Fernando Moura, Saboia e Cláudio Jorge.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:46:25",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "1:46:40",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:46:55",
+     "justificativa": "Aprovação por quatro votos; presidente vota após os demais (inferido).",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "1:47:24",
+   "processo": "48610.231767/2022",
+   "interessado": "Petrobras S.A. (Polo Bahia Terra, 28 campos); SSM",
+   "assunto": "Extrapauta: recurso com pedido de reconsideração contra interdição das instalações do Polo Bahia Terra; criação de grupo de trabalho para retomada da produção",
+   "tema": [
+    "fiscalização e sanções",
+    "segurança operacional",
+    "interdição de instalações",
+    "recursos administrativos",
+    "Petrobras",
+    "Polo Bahia Terra (BA)",
+    "grupo de trabalho"
+   ],
+   "relator": "Saboia",
+   "resultado": "Aprovado por unanimidade (4 votos): recurso conhecido e não provido; grupo de trabalho instituído",
+   "unanime": true,
+   "resumo_voto": "O Diretor-Geral vota por conhecer e negar provimento ao recurso da Petrobras, mantendo a interdição por riscos graves e iminentes (art. 20 do Decreto 2.953/1999), e instituir grupo de trabalho coordenado pela SDP para monitorar e viabilizar a retomada gradual da produção do Polo, que responde por 49,4% da produção da Bahia.",
+   "votos": [
+    {
+     "diretor": "Saboia",
+     "voto": "relator, nega provimento",
+     "ts": "1:48:08",
+     "justificativa": "Interdição inevitável por desvios críticos (sensores de fogo e gás, combate a incêndio, ausência de estudos de consequência e plano de emergência); cria grupo de trabalho para retomada rápida considerando impactos em municípios e na refinaria de Mataripe.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:54:50",
+     "justificativa": "Acompanha na integralidade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:55:10",
+     "justificativa": "Acompanha, com destaque para o grupo de trabalho; dever do concessionário produzir com segurança.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "1:56:40",
+     "justificativa": "Acompanha; segurança, saúde e meio ambiente exigem a atuação da ANP; grupo de trabalho ajudará na retomada.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão: o Diretor-Geral aparece na legenda como «Rodolfo Saboya»; mapeado para «Saboia» da lista canônica (inferência). Votos de Saboia como seguidor têm confiança média/baixa.",
+  "Os ts dos votos de quem só acompanha o relator são aproximados; a transcrição não traz marcadores intermediários, os ts de início de item vieram da transcrição bruta.",
+  "Legenda automática: nomes de empresas, números de processos, valores e siglas podem estar errados (ex.: CESP/ARSESP, IPCA/Potiguar, Extrato Asfaltos, Ímpar/Impex).",
+  "Item 11: trecho final da legenda truncado; votos de Cláudio Jorge e Saboia inferidos pelo resultado «aprovada pela totalidade dos quatro votos».",
+  "Item 14: o Diretor-Geral relata o processo e vota como relator; ordem de votação dos demais pode estar em outra sequência."
+ ]
+}

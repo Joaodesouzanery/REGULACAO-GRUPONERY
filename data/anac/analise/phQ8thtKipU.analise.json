@@ -1,0 +1,386 @@
+{
+ "meta": {
+  "video_id": "phQ8thtKipU",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "8",
+  "data": "2021-04-20",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Rafael Botelho de Faria",
+   "Benevides",
+   "Tiago Pereira",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão das 15h10 às 15h44; 8ª reunião deliberativa de 2021.",
+   "3 itens retirados de pauta (RBAC 63; auto de infração 495/2018; parcelamento de crédito).",
+   "Todos os itens deliberados foram unânimes."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:14",
+   "processo": "auto de infração nº 1736/2017",
+   "interessado": "Azul Linhas Aéreas Brasileiras S.A.",
+   "assunto": "Voto-vista: recurso administrativo contra decisão de segunda instância no julgamento do auto de infração 1736/2017 (prevenção de quatro passageiros)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "empresas aéreas",
+    "voto-vista"
+   ],
+   "relator": "Rafael Botelho de Faria",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto-vista de Catanant acompanha integralmente o relator, que reconheceu e aplicou a infração continuada; demais diretores acompanham.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "0:01:20",
+     "confianca": "media",
+     "justificativa": "acompanha integralmente o voto do relator (infração continuada)"
+    },
+    {
+     "diretor": "Rafael Botelho de Faria",
+     "voto": "relator, aprova",
+     "ts": "0:01:35",
+     "confianca": "media",
+     "justificativa": "reconheceu e aplicou a infração continuada"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:02:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:02:08",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:02:13",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:02:31",
+   "processo": "RBAC 63 e emendas aos RBAC 121 e 141",
+   "interessado": "ANAC (proposta normativa)",
+   "assunto": "Proposta de edição do RBAC 63 e de emendas aos RBAC 121 e 141",
+   "tema": [
+    "regulação normativa",
+    "segurança operacional"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator pediu retirada de pauta: alguns detalhes do processo ainda a revisar; renovação do prazo de relatoria; sem objeção dos diretores.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "pede retirada de pauta",
+     "ts": "0:02:31",
+     "confianca": "alta",
+     "justificativa": "alguns detalhes do processo ainda a revisar; renovação do prazo de relatoria"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, retira de pauta",
+     "ts": "0:02:31",
+     "confianca": "alta",
+     "justificativa": "alguns detalhes do processo ainda a revisar; renovação do prazo de relatoria"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:03:07",
+   "processo": "auto de infração nº 495/2018",
+   "interessado": "Azul Linhas Aéreas Brasileiras S.A.",
+   "assunto": "Recurso administrativo contra decisão de segunda instância no julgamento do auto de infração 495/2018",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "empresas aéreas"
+   ],
+   "relator": "Catanant",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator pediu retirada de pauta: investigação mais cuidadosa dadas as diferenças com o caso relatado pelo diretor Botelho; sem objeção dos diretores.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "pede retirada de pauta",
+     "ts": "0:03:07",
+     "confianca": "alta",
+     "justificativa": "investigação mais cuidadosa dadas as diferenças com o caso relatado pelo diretor Botelho"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "de acordo com a retirada",
+     "ts": "0:03:07",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:04:07",
+   "processo": "",
+   "interessado": "SAF (superintendência de administração e finanças)",
+   "assunto": "Edição de resolução sobre parcelamento de crédito",
+   "tema": [
+    "regulação normativa",
+    "parcelamento de crédito"
+   ],
+   "relator": "Catanant",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator pediu retirada de pauta: área técnica reconheceu necessidade de ajuste no texto; devolvido para modificações; renovação do prazo de relatoria; sem objeção dos diretores.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "pede retirada de pauta",
+     "ts": "0:04:07",
+     "confianca": "alta",
+     "justificativa": "área técnica reconheceu necessidade de ajuste no texto; devolvido para modificações; renovação do prazo de relatoria"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "de acordo com a retirada",
+     "ts": "0:04:07",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:05:00",
+   "processo": "isenção RBAC 25.901(c)",
+   "interessado": "Bombardier Aviation",
+   "assunto": "Pedido de isenção parcial permanente do requisito 25.901(c) do RBAC 25 (alta tração não controlada, HT, na fase final de pouso) para os modelos BD-700-1A10 e BD-700-1A11 (Global 6500 e Global 5500)",
+   "tema": [
+    "segurança e certificação",
+    "aeronavegabilidade",
+    "isenção de requisito"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Defere a isenção: risco aceitável diante das medidas de mitigação, nenhuma ocorrência na frota, precedentes (Airbus, Embraer, Global 7500) e decisão da FAA; ressalva que isenção repetitiva não é a solução e o requisito deve ser revisitado com celeridade.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, defere a isenção",
+     "ts": "0:07:09",
+     "confianca": "alta",
+     "justificativa": "medidas de mitigação, análise de risco, zero eventos na frota, precedentes e decisão da autoridade americana; necessidade de revisitar o requisito"
+    },
+    {
+     "diretor": "Rafael Botelho de Faria",
+     "voto": "acompanha o relator",
+     "ts": "0:13:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:13:03",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:13:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:13:09",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:13:31",
+   "processo": "extensão de prazo RBAC 120",
+   "interessado": "ABEAR e ANEAA (associações do setor)",
+   "assunto": "Prorrogação de prazo do RBAC 120 (exames toxicológicos aleatórios anuais) e dos exercícios 2020/2021, medida de enfrentamento da pandemia de covid-19",
+   "tema": [
+    "regulação normativa",
+    "segurança operacional",
+    "covid-19",
+    "exames toxicológicos"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto favorável à prorrogação: baixo impacto à segurança operacional, agravamento da pandemia e dificuldade de coleta e laboratórios; acréscimo de um mês e extensão do exercício 2021 por dois meses para retorno gradual ao ano civil em 2022.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova a prorrogação",
+     "ts": "0:14:43",
+     "confianca": "alta",
+     "justificativa": "áreas técnicas (SPO e SIA) favoráveis; contexto da pandemia"
+    },
+    {
+     "diretor": "Rafael Botelho de Faria",
+     "voto": "acompanha o relator",
+     "ts": "0:20:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:20:43",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:20:46",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:20:49",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:20:57",
+   "processo": "isenção Res. 602/2020",
+   "interessado": "Centros de instrução de aviação civil (aeronaves experimentais, piloto aerodesportivo)",
+   "assunto": "Prorrogação da isenção da Resolução 602/2020 (uso de aeronave experimental por CIAC em cursos de piloto aerodesportivo, RBAC 141) até 31/01/2022",
+   "tema": [
+    "regulação normativa",
+    "certificação de pessoas",
+    "isenção de requisito"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Favorável à prorrogação até 31/01/2022 (um mês além do proposto pela SPL, para coincidir com o prazo da proposta de mudança normativa e permitir eventual consulta pública).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova (prazo até 31/01/2022)",
+     "ts": "0:21:40",
+     "confianca": "alta",
+     "justificativa": "coincidência com o prazo da alteração regulamentar; mitigação do impacto nos alunos"
+    },
+    {
+     "diretor": "Rafael Botelho de Faria",
+     "voto": "acompanha o relator",
+     "ts": "0:28:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:28:18",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:28:21",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:28:24",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "ts": "0:28:34",
+   "processo": "alteração da Resolução 514/2019",
+   "interessado": "SPL (superintendência de pessoal da aviação civil); CIACs",
+   "assunto": "Extra-pauta: alteração da Resolução 514/2019 (RBAC 141) para que a certificação seja apenas iniciada até o vencimento da homologação RBHA 140/141, com possibilidade de prorrogar autorizações até a conclusão",
+   "tema": [
+    "regulação normativa",
+    "certificação de pessoas",
+    "urgência"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Urgência por 12 centros atingidos e atividades paralisadas; mitiga impacto nos CIACs e alunos sem prejuízo à segurança.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "0:29:50",
+     "confianca": "alta",
+     "justificativa": "urgência (12 centros com atividades paralisadas); continuidade da oferta de instrução"
+    },
+    {
+     "diretor": "Rafael Botelho de Faria",
+     "voto": "acompanha o relator",
+     "ts": "0:34:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:34:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanho o voto do relator",
+     "ts": "0:34:51",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:34:54",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "Proposta de edição do RBAC 63 e emendas aos RBAC 121 e 141",
+   "relator": "Juliano Noman",
+   "motivo": "detalhes a revisar; renovação do prazo de relatoria",
+   "ts": "0:02:31"
+  },
+  {
+   "item": "Recurso Azul, auto de infração 495/2018",
+   "relator": "Catanant",
+   "motivo": "investigação mais cuidadosa",
+   "ts": "0:03:07"
+  },
+  {
+   "item": "Resolução sobre parcelamento de crédito",
+   "relator": "Catanant",
+   "motivo": "ajuste de texto pela área técnica",
+   "ts": "0:04:07"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros de nome; presidente (Noman) inferido por data conforme mandatos.json e nota_presidente; votos dele com confiança media.",
+  "Relator Rafael Botelho de Faria (diretor substituto) fora da lista do config; transcrito como Botelho na legenda. Identificação do diretor Ricardo como Catanant e de Rogério como Benevides por inferência da legenda (Rogério Benevides, Ricardo Catanant, Thiago Pereira).",
+  "Item 1: legenda confusa sobre quem votou; votos de Benevides e Pereira inferidos pela unanimidade (confiança baixa).",
+  "ts de votos de seguidores e de itens são aproximados (legenda sem marcadores internos); números de processo parciais."
+ ]
+}

@@ -1,0 +1,514 @@
+{
+ "meta": {
+  "video_id": "N3x2paA1C1I",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1112",
+  "data": "2023-03-02",
+  "formato": "presencial/transmitida (formato não explícito)",
+  "presidente_da_sessao": "Saboia (Diretor-Geral, Rodolfo Saboia)",
+  "diretores_presentes": [
+   "Saboia",
+   "Symone Araújo",
+   "Cláudio Jorge",
+   "Daniel Maia",
+   "Fernando Moura"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão regulatória com 12 itens: 7 deliberados com votação (2, 6, 7, 9, 10, 11, 12), 3 pedidos de vista (itens 1, 3, 4), 2 retiradas de pauta (itens 5 e 8).",
+   "Após a sessão regulatória, considerações finais; Fernando Moura prestou contas de 10 meses de supervisão de unidades e anunciou recorde de produção de petróleo (3,274 milhões bpd em jan/2023); Symone Araújo saudou o Dia Internacional da Mulher.",
+   "Aprovação da ata da 1111ª reunião e das resoluções de circuitos deliberativos no início."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:09:59",
+   "processo": "48610.202800/2023",
+   "interessado": "SPC (Superintendência de Produção de Combustíveis)",
+   "assunto": "Consulta prévia da Nota Técnica nº 6/2023 da SPC",
+   "tema": [
+    "regulação normativa",
+    "consulta prévia",
+    "combustíveis"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "pedido de vista (Daniel Maia); sem votação",
+   "resumo_voto": "Relator iniciou a apresentação; Daniel Maia interrompeu e pediu vista, sugerindo trazer contribuições na reunião seguinte, pois há diversos aspectos a analisar.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "pede vista",
+     "ts": "0:10:40",
+     "justificativa": "diversos aspectos a serem analisados; contribuições na próxima reunião",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:11:11",
+   "processo": "48610.214900/2020",
+   "interessado": "SPL (Superintendência de Promoção de Licitações)",
+   "assunto": "Resolução unificada de procedimentos licitatórios para outorga de exploração e produção de petróleo e gás natural (concessão e partilha); AIR, consulta pública de 45 dias e audiência pública",
+   "tema": [
+    "regulação normativa",
+    "exploração e produção",
+    "licitações / oferta permanente",
+    "consulta e audiência pública",
+    "AIR"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Aprova o relatório de AIR nº 8/2022 SPL, consulta pública por 45 dias seguida de audiência pública sobre a minuta unificando as Resoluções ANP 18/2015 e 24/2013, e a publicação dos avisos. Relator pediu que o aviso fosse assinado na reunião para publicação no DOU no dia seguinte, visando consolidar a norma no primeiro semestre.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, aprova",
+     "ts": "0:12:40",
+     "justificativa": "unificação e consolidação textual das resoluções; PFE exigiu consulta e audiência públicas (art. 19 da Lei do Petróleo)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:22:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:22:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:22:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "inferido: presidente da sessão, vota por último (aprovação por cinco votos)",
+     "ts": "0:22:45",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:22:50",
+   "processo": "48610.233159/2022",
+   "interessado": "SPC",
+   "assunto": "Medida regulatória cautelar suspendendo os artigos 26 e 42 da Resolução ANP 852/2021 (retorno de vista da diretora Symone Araújo)",
+   "tema": [
+    "regulação normativa",
+    "medida cautelar",
+    "combustíveis"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "pedido de vista (Fernando Moura); sem votação",
+   "resumo_voto": "Fernando Moura reiterou pedido de vista (art. 34 da IN 3/2020) sem prejuízo do trabalho da diretora revisora, para continuar o aprofundamento.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "pede vista",
+     "ts": "0:23:20",
+     "justificativa": "continuar o entendimento do trabalho de revisão já feito pela diretora Symone Araújo",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:24:03",
+   "processo": "48610.202307/2021",
+   "interessado": "SBQ (Superintendência de Biocombustíveis e Qualidade de Produtos)",
+   "assunto": "Minuta de resolução alterando a Res. ANP 791/2019 (metas compulsórias de redução de emissões, RenovaBio) para prever redução das metas pela aquisição de biocombustíveis em contratos de longo prazo",
+   "tema": [
+    "RenovaBio",
+    "biocombustíveis",
+    "regulação normativa",
+    "metas de descarbonização"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "pedido de vista (Fernando Moura); sem votação",
+   "resumo_voto": "Fernando Moura pediu vista para aprofundar temas que não lhe estavam claros; acatado pelo Diretor-Geral.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "pede vista",
+     "ts": "0:24:20",
+     "justificativa": "aprofundar alguns temas pouco claros do processo",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:26:10",
+   "processo": "48600.202271/2021",
+   "interessado": "SBQ",
+   "assunto": "Revisão da Res. ANP 45/2014 (especificação do biodiesel e controle da qualidade)",
+   "tema": [
+    "biodiesel",
+    "especificação de combustíveis",
+    "regulação normativa"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "retirado de pauta a pedido do relator",
+   "resumo_voto": "Relator considerou a matéria madura, mas pediu retirada para trazer na próxima reunião razões mais detalhadas, por motivação e transparência, sobre a tabela de ponto de entupimento a frio, que mudou após a consulta pública.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, propõe retirada de pauta",
+     "ts": "0:31:40",
+     "justificativa": "motivar e dar transparência aos dados e à metodologia da nova tabela de temperatura de entupimento a frio",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:32:31",
+   "processo": "48600.200581/2021",
+   "interessado": "SBQ",
+   "assunto": "Inclusão na agenda regulatória 2022-2023 da revisão da Res. ANP 903/2022 para adição de corante violeta ao óleo diesel marítimo",
+   "tema": [
+    "agenda regulatória",
+    "óleo diesel marítimo",
+    "fiscalização do abastecimento",
+    "regulação normativa"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Corante visa coibir a mistura irregular de diesel marítimo ao rodoviário S10 (região Norte), facilitando fiscalização; estudo do CPT (NT 1/2022 SBQ) ratificado pela SFI. Relator destacou o princípio da previsibilidade na agenda regulatória.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:33:20",
+     "justificativa": "previsibilidade da agenda regulatória; combate à comercialização irregular",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "de acordo com o relator",
+     "ts": "0:40:00",
+     "justificativa": "obediência ao rito regulatório",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "de acordo com o relator",
+     "ts": "0:40:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "favorável ao relator",
+     "ts": "0:41:20",
+     "justificativa": "agenda regulatória como comunicação com a sociedade; solução técnica do CPT atende à fiscalização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "segue o voto do relator",
+     "ts": "0:42:40",
+     "justificativa": "previsibilidade e transparência",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:42:48",
+   "processo": "48610.203485/2020",
+   "interessado": "SDP (Superintendência de Desenvolvimento e Produção)",
+   "assunto": "Revisão do plano de desenvolvimento, prorrogação da fase de produção (até 05/08/2052) e redução de royalties por produção incremental do campo de Livramento, Bacia Potiguar (Potiguar E&P); contrato 48000.003805/97",
+   "tema": [
+    "prorrogação contratual",
+    "plano de desenvolvimento",
+    "royalties",
+    "exploração e produção",
+    "campo maduro",
+    "Bacia Potiguar"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Defere revisão do PD, prorrogação por 27 anos e redução de royalties sobre produção incremental (suspensa até substituição da redução já concedida de 7,5%); determina cronograma de perfuração até 31/12/2024 para as porções Norte, Leste e Noroeste ou adequação da área de desenvolvimento; registra que a antiga operadora deixou de cumprir compromissos do PAT de 2015 e recomenda avaliar providências sancionadoras.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:45:00",
+     "justificativa": "concorda com a SDP, mas aponta descumprimento do PAT 2015 sem processo sancionador; recomenda providências",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o voto do relator",
+     "ts": "0:51:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o voto do relator",
+     "ts": "0:52:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:52:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:52:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:53:06",
+   "processo": "48610.226002/2021",
+   "interessado": "SSM (Superintendência de Segurança Operacional e Meio Ambiente)",
+   "assunto": "Recurso administrativo da Petrobras contra multa por infrações de segurança operacional na unidade P-53 (campo de Marlim Leste)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "segurança operacional",
+    "Petrobras"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "retirado de pauta a pedido da relatora",
+   "resumo_voto": "Relatora pediu retirada para aguardar resultado de consulta interna em caso semelhante e consolidar entendimento uniforme na ANP.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, pede retirada de pauta",
+     "ts": "0:54:10",
+     "justificativa": "aguardar consulta interna sobre caso semelhante e uniformizar o entendimento",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:54:50",
+   "processo": "48610.201790/2021 e 48600.200880/2022 (numeração conforme legenda, incerta)",
+   "interessado": "Grinconsult Energia Ltda. (bloco SEAL-T-430, 14ª Rodada)",
+   "assunto": "Recurso contra multa de R$ 117.995,10 por não assinatura do contrato de concessão do bloco após perda das condições de qualificação fiscal e trabalhista",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "licitações / rodadas",
+    "multa",
+    "exploração e produção"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (cinco votos); recurso conhecido e não provido",
+   "resumo_voto": "Argumentos do recurso já analisados e rejeitados, matéria preclusa na via administrativa; PFE opinou pela regularidade e não provimento. Conhece o recurso e mantém a multa.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:58:20",
+     "justificativa": "sem fundamento fático ou jurídico novo; matéria preclusa; parecer da PFE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:10:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:10:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha inteiramente a decisão de indeferir os pedidos",
+     "ts": "1:10:40",
+     "justificativa": "tema longo e complexo, acompanha relato e voto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o voto do relator",
+     "ts": "1:11:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:12:12",
+   "processo": "48610.004191/2018",
+   "interessado": "SPL",
+   "assunto": "Atualização do edital da oferta permanente de concessão: inclusão de blocos exploratórios (um deles SEAL/ST 399 e PRC T-54, nomes pela legenda) e área com acumulações marginais Japi; minuta e audiência pública",
+   "tema": [
+    "oferta permanente",
+    "licitações",
+    "audiência pública",
+    "exploração e produção",
+    "TCU"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado (legenda registra apenas votos de Fernando Moura e Symone Araújo; resultado final não verbalizado no trecho)",
+   "resumo_voto": "Aprova a minuta do edital com inclusão de blocos e da área Japi, audiência pública, publicação do comunicado e ciência ao TCU (IN TCU 81/2018); dispensado o interregno de 90 dias.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, aprova",
+     "ts": "1:13:20",
+     "justificativa": "viabilidade ambiental favorável; PFE sem óbice desde que haja audiência pública",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o voto do relator",
+     "ts": "1:18:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:19:00",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:19:50",
+   "processo": "48610.233613/2022",
+   "interessado": "Alfa Petro S.A. (campo de Murucutu)",
+   "assunto": "Redução da alíquota de royalties de 10% para 7,5% (Res. ANP 853/2021, empresa de médio porte); contrato 48610.001425/2008",
+   "tema": [
+    "royalties",
+    "redução de alíquota",
+    "exploração e produção",
+    "campo maduro"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Aprova a redução; registra entendimento consolidado de que pedidos assim sejam encaminhados a circuito deliberativo.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, aprova",
+     "ts": "1:21:40",
+     "justificativa": "empresa de médio porte adimplente e regular; parecer referencial da AGU",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o voto do relator",
+     "ts": "1:36:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "de acordo com o relator",
+     "ts": "1:37:10",
+     "justificativa": "importância de processos mais céleres e menos burocráticos via circuito deliberativo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:38:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o voto do relator",
+     "ts": "1:39:00",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:26:58",
+   "processo": "48610.203686/2018",
+   "interessado": "SDC (Superintendência de Defesa da Concorrência)",
+   "assunto": "Auditoria da subvenção econômica ao óleo diesel (3ª fase, 1º período): restituição de R$ 16.353,86 mais SELIC desde 26/11/2018 pela Refinaria de Petróleo Riograndense S.A.",
+   "tema": [
+    "subvenção ao óleo diesel",
+    "auditoria",
+    "restituição",
+    "refino",
+    "fiscalização e sanções"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Determina restituição à União de pagamento a maior decorrente de nota fiscal cancelada, corrigido pela SELIC; PFE (parecer 325/2022) validou o cálculo e o contraditório foi oferecido.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, determina a restituição",
+     "ts": "1:30:00",
+     "justificativa": "nota fiscal cancelada gerou pagamento a maior; contraditório observado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "de acordo com o relator",
+     "ts": "1:36:40",
+     "justificativa": "dificuldade de operacionalizar a subvenção e dos passivos posteriores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "de acordo",
+     "ts": "1:37:30",
+     "justificativa": "bom que a agência identificou o equívoco",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:38:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:39:00",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "5",
+   "assunto": "Revisão da Res. ANP 45/2014 (especificação do biodiesel)",
+   "motivo": "pedido do relator Daniel Maia, para motivação mais detalhada na próxima reunião"
+  },
+  {
+   "id": "8",
+   "assunto": "Recurso da Petrobras (P-53, Marlim Leste)",
+   "motivo": "pedido da relatora Symone Araújo, aguardando consulta interna sobre caso semelhante"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes de empresas, números de processo e valores podem estar errados (ex.: Grinconsult/Grim, Alfa Petro, números de processo do item 9, blocos do item 10).",
+  "A legenda grafa Simone Araújo e Rodolfo Saboya; adotados Symone Araújo e Saboia conforme config.",
+  "Presidente da sessão: o Diretor-Geral Rodolfo Saboia (citado no início como diretor-geral); seu voto é inferido pela frase final «aprovada pelos cinco votos» e marcado com confiança baixa/media; no item 2 e no item 12 ts aproximados.",
+  "Item 10: a legenda omite os votos de Daniel Maia e Saboia e o fechamento; resultado inferido como aprovado.",
+  "Item 11: a legenda reordena trechos; ts dos votos aproximados. Ordem de votação nos itens costuma ser Fernando, Daniel, Cláudio, Symone, Saboia, mas o texto vem truncado em alguns pontos.",
+  "Minutos de votos de quem apenas acompanha o relator são aproximados."
+ ]
+}

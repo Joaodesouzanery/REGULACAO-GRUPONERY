@@ -1,0 +1,408 @@
+{
+ "meta": {
+  "video_id": "9JkiHAs4iL4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "9",
+  "data": "2021-05-04",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Tiago Pereira",
+   "Botelho",
+   "Rogério",
+   "Ricardo Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão 15:15 a 16:19; 9ª reunião deliberativa de 2021.",
+   "8 itens de pauta mais 1 extrapauta; 3 retirados de pauta."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:14",
+   "processo": null,
+   "interessado": "TAP Transportes Aéreos Portugueses S.A.",
+   "assunto": "Apresentação de voto-vista (Botelho) em recurso administrativo contra decisão de 2ª instância em auto de infração (alteração de voo com menos de 72h sem oferecer reacomodação/reembolso, Res. ANAC 400/2016, art. 12); multa original de R$ 140 mil",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "direitos do passageiro",
+    "empresa aérea"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por 4 a 1 conforme relatado (Botelho vencido)",
+   "resumo_voto": "Voto-vista de Botelho: conhece o recurso, mantém as 4 infrações (não houve oferta de opções de reacomodação e reembolso), mas reconhece infração continuada (fator 1,85) e reduz a multa para cerca de R$ 74 mil. Relator e demais diretores votaram em sentido diverso; resultado 4 a 1.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "voto-vista: conhece e reforma parcialmente (reduz multa a ~R$ 74 mil por infração continuada); vencido",
+     "ts": "0:02:00",
+     "confianca": "alta",
+     "justificativa": "mantém as 4 infrações, mas aplica infração continuada (art. 37-A Res. 472/2018) com fator 1,85"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, mantém voto",
+     "ts": "0:06:25",
+     "confianca": "baixa",
+     "justificativa": "Relator; voto reportado como já proferido anteriormente (não lido nesta sessão)"
+    },
+    {
+     "diretor": "Rogério",
+     "voto": "acompanha o relator",
+     "ts": "0:06:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:06:38",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator (preside)",
+     "ts": "0:06:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:07:00",
+   "processo": "Auto de infração nº 798/2017",
+   "interessado": "Concessionária do Aeroporto Internacional de Guarulhos S.A. (GRU Airport)",
+   "assunto": "Recurso administrativo contra decisão de 1ª instância (multa de 136,875 URTs por não concluir investimentos da Fase I-C do contrato de concessão no prazo); sustentação oral do Dr. Eduardo Estênio Silva Souza",
+   "tema": [
+    "aeroportos e concessões",
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "sustentação oral",
+    "Guarulhos"
+   ],
+   "relator": "Ricardo Catanant",
+   "resultado": "aprovado por unanimidade (Tiago Pereira impedido); recurso conhecido e não provido",
+   "resumo_voto": "Nega provimento: Fase I-C vencia em 12/05/2016; pedido de prorrogação já rejeitado pela Diretoria; vistoria válida; metodologia do anexo 2 do contrato clara; demanda prevista no PGI é o parâmetro contratual; multa abaixo do teto de 1.000 URTs, proporcional.",
+   "votos": [
+    {
+     "diretor": "Ricardo Catanant",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:21:00",
+     "confianca": "alta",
+     "justificativa": "descumprimento da cláusula 3.1.1 c/c 2.34, 2.35 e 8.3; sem nulidade; dosimetria adequada"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "impedido",
+     "ts": "0:09:37",
+     "confianca": "alta",
+     "justificativa": "declarou-se impedido por atos praticados como superintendente no mesmo processo"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:29:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério",
+     "voto": "acompanha o relator",
+     "ts": "0:29:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator (preside)",
+     "ts": "0:29:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:29:31",
+   "processo": "Auto de infração nº 495/2018",
+   "interessado": "Azul Linhas Aéreas Brasileiras",
+   "assunto": "Recurso administrativo contra decisão de 2ª instância em auto de infração",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "empresa aérea"
+   ],
+   "relator": "Ricardo Catanant",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator pediu retirada para obter informações adicionais da empresa (diligência).",
+   "votos": [
+    {
+     "diretor": "Ricardo Catanant",
+     "voto": "pede retirada de pauta",
+     "ts": "0:30:10",
+     "confianca": "alta",
+     "justificativa": "necessidade de informações adicionais; diligência"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:30:28",
+   "processo": null,
+   "interessado": "SAF (Superintendência de Administração e Finanças)",
+   "assunto": "Proposta de resolução sobre parcelamento administrativo de créditos (contratos, cessão de uso, sanções pecuniárias, TFAC, danos ao erário), após consulta pública de 45 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "parcelamento de créditos",
+    "institucional"
+   ],
+   "relator": "Ricardo Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a resolução com ajustes redacionais (retirada de anexos do art. 4, modelos em portaria da SAF) e vigência 20 dias após publicação, por não ser matéria urgente.",
+   "votos": [
+    {
+     "diretor": "Ricardo Catanant",
+     "voto": "relator, aprova com ajustes",
+     "ts": "0:34:30",
+     "confianca": "alta",
+     "justificativa": "norma única supre lacuna que impede parcelamento e gera atrasos de recebimento"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:34:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério",
+     "voto": "acompanha o relator",
+     "ts": "0:34:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:35:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator (preside)",
+     "ts": "0:35:03",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:35:10",
+   "processo": "Auto de infração nº 2/4/8/16/17 (numeração incerta)",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso administrativo contra decisão de 1ª instância: multa por mudança na composição acionária sem anuência (cláusula 10.7.2 do contrato de concessão 003/ANAC/2012)",
+   "tema": [
+    "aeroportos e concessões",
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "Viracopos",
+    "composição acionária"
+   ],
+   "relator": "Rogério",
+   "resultado": "aprovado por unanimidade; provimento parcial",
+   "resumo_voto": "Rejeita nulidade; mantém infração, mas reduz critério dano: multa de 24,31 para 6,872 URTs (~R$ 156 mil), pois houve aumento de capital e mantiveram-se os acionistas.",
+   "votos": [
+    {
+     "diretor": "Rogério",
+     "voto": "relator, provimento parcial",
+     "ts": "0:42:00",
+     "confianca": "alta",
+     "justificativa": "aumento (não redução) do capital social, mesmos acionistas; gradação de sanções"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:50:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:50:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:50:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator (preside)",
+     "ts": "0:50:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:50:45",
+   "processo": "Auto de infração nº 7124/2019",
+   "interessado": "Táxi Aéreo Fortaleza Ltda.",
+   "assunto": "Recurso administrativo contra decisão de 2ª instância (pilotos em comando sem exame em rota em 12 meses, RBAC 135; multa de R$ 155.897,40)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "segurança operacional",
+    "táxi aéreo / RBAC 135"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade; provimento parcial",
+   "resumo_voto": "Rejeita nulidades; mantém infração mas aplica infração continuada, uma por piloto, fator 2 sobre R$ 7 mil: multa de R$ 14.000.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provimento parcial",
+     "ts": "0:57:00",
+     "confianca": "alta",
+     "justificativa": "4 pilotos; infração continuada (arts. 37 e 37-B Res. 472/2018)"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator, com recomendação",
+     "ts": "1:01:10",
+     "confianca": "media",
+     "justificativa": "recomenda que a SPO inclua o requisito nas fiscalizações rotineiras"
+    },
+    {
+     "diretor": "Rogério",
+     "voto": "acompanha o relator",
+     "ts": "1:01:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:01:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator (preside)",
+     "ts": "1:01:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:01:54",
+   "processo": null,
+   "interessado": null,
+   "assunto": "Programa de certificação de projetos de aviões de pequeno porte (nome incerto na legenda)",
+   "tema": [
+    "segurança e certificação"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator pediu retirada para reanálise e devolução de prazo.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "pede retirada de pauta",
+     "ts": "1:02:15",
+     "confianca": "alta",
+     "justificativa": "surgiram questões a aprofundar"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:02:32",
+   "processo": "Autos de infração nº 5511 e 5512/2018",
+   "interessado": "Azul Linhas Aéreas Brasileiras",
+   "assunto": "Recurso administrativo contra decisão de 2ª instância",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "empresa aérea"
+   ],
+   "relator": "Botelho",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator pediu retirada para aprofundar itens do processo.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "pede retirada de pauta",
+     "ts": "1:03:00",
+     "confianca": "alta",
+     "justificativa": "itens que merecem aprofundamento"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta",
+   "ts": "1:03:32",
+   "processo": null,
+   "interessado": "Leilão nº 01/2020 (6ª rodada de concessões aeroportuárias)",
+   "assunto": "Extrapauta: alteração do edital do leilão da 6ª Rodada (novo cronograma, três datas), referendo de decisão ad referendum do Diretor-Presidente",
+   "tema": [
+    "aeroportos e concessões",
+    "leilão",
+    "referendo"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ajuste do cronograma após a área técnica concluir a análise antes do prazo para homologação do resultado.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova (referenda)",
+     "ts": "1:04:00",
+     "confianca": "media",
+     "justificativa": "cronograma antecipado, alteração de três datas"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "aprova",
+     "ts": "1:04:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "aprova",
+     "ts": "1:04:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério",
+     "voto": "aprova",
+     "ts": "1:04:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Catanant",
+     "voto": "aprova",
+     "ts": "1:05:00",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "3 (AI 495/2018, Azul)",
+  "7 (certificação de projetos de pequeno porte)",
+  "8 (AI 5511/5512/2018, Azul)"
+ ],
+ "limites_da_analise": [
+  "Legenda muito ruim: nomes distorcidos (Botelho aparece como Rafael bother you; Catanant como Catan/katana).",
+  "Diretor «Rogério» (provavelmente Rogério Coimbra) não consta da lista do config; registrado como dito.",
+  "Presidente Juliano Noman inferido pelo mandato (2020-2023); votos dele com confiança media.",
+  "Item 1: voto original do relator Tiago Pereira não lido na sessão; Botelho vencido inferido de 4 a 1 e da redução proposta no voto-vista.",
+  "Numeração dos autos de infração dos itens 5 e 8 incerta.",
+  "Item 7: nome do programa incerto."
+ ]
+}

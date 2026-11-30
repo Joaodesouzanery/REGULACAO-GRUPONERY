@@ -1,0 +1,34 @@
+{
+  "meta": {"video_id": "byWGPVx_4Rw", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "853", "data": "2022-08-30", "formato": "presencial/transmitida ao vivo no YouTube",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente, inferida pelo mandato)",
+    "diretores_presentes": ["Veronica Sánchez", "Mauricio Abijaodi", "Ana Carolina Argolo", "Vitor Saback"],
+    "ausentes": [],
+    "observacoes": ["Sessão iniciada às 14h30 de 30/08/2022; único item deliberativo na pauta.", "Comunicados: 24º Encontro Nacional de Comitês de Bacias (Foz do Iguaçu), delegação da República Dominicana e visita do Corpo de Engenheiros do exército dos EUA (segurança de barragens).", "Próxima reunião deliberativa em 05/09/2022."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:05:48",
+      "processo": "23 12 2022 (número incompleto na legenda)", "interessado": "São Martinho S.A.",
+      "assunto": "Outorga preventiva de uso de recursos hídricos para captação no Rio Mogi Guaçu, município de Guatapará (SP), para irrigação de cana-de-açúcar em 4.900 ha, vazão máxima de 10 mil m³/h",
+      "tema": ["outorga preventiva", "irrigação", "telemetria / medição contínua", "Rio Mogi Guaçu"],
+      "relator": "Mauricio Abijaodi", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Favorável à outorga preventiva nos termos da minuta anexa ao parecer de análise de outorga; recomenda que SRE e SFI avaliem incluir, em casos semelhantes, condicionante de medição contínua das vazões e telemetria em tempo real quando da conversão em outorga de direito de uso.",
+      "votos": [
+        {"diretor": "Mauricio Abijaodi", "voto": "relator, aprova", "ts": "0:11:00", "justificativa": "Demanda compatível, disponibilidade hídrica atendida conforme parecer técnico, procedimentos da Resolução 1938/2017 observados; outorga preventiva apenas reserva a vazão; recomenda telemetria dada a elevada vazão.", "confianca": "alta"},
+        {"diretor": "Vitor Saback", "voto": "acompanha o relator", "ts": "0:13:06", "justificativa": "Complementa que a diretoria vem manifestando preocupação com tecnologia e informações; defende parâmetros objetivos e regulamentação futura para exigir telemetria gradualmente conforme o porte do empreendimento (atribuição por «diretor vidro» na legenda, inferida).", "confianca": "media"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:13:59", "justificativa": "Acompanha o relator e endossa o aprimoramento dos procedimentos quanto à tempestividade das informações de usuários de grande porte.", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:14:30", "justificativa": "Declara o item aprovado por unanimidade; voto por último como presidente (inferido, sem fala explícita do voto).", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente não nomeada na legenda: atribuída a Veronica Sánchez (Diretora-Presidente em 30/08/2022 conforme mandatos.json), confiança media.",
+    "Um elogio à telemetria (cerca de 0:12:20) é de diretor não identificado na legenda; pode ser Filipe Sampaio, cuja presença não pôde ser confirmada, por isso não consta voto dele.",
+    "A fala «o jaconi de acordo» (0:01:31) pode ser João Conejo ou outro nome; João Conejo não era diretor em 2022, tratado como erro de legenda.",
+    "«Diretor vidro» interpretado como Vitor Saback.",
+    "Número do processo e valores truncados/errados na legenda automática; minutos dos votos aproximados."
+  ]
+}

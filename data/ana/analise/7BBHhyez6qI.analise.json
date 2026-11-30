@@ -1,0 +1,45 @@
+{
+  "meta": {"video_id": "7BBHhyez6qI", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "852", "data": "2022-08-16", "formato": "reunião deliberativa ordinária (videoconferência)",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente, inferido pelo mandato)",
+    "diretores_presentes": ["Veronica Sánchez", "Vitor Saback", "Mauricio Abijaodi"],
+    "ausentes": [],
+    "observacoes": ["Aberta às 16h e encerrada às 16h22 de 16/08/2022. Ata da 851ª aprovada. Nenhum comunicado dos diretores.", "2 itens deliberados, ambos aprovados por unanimidade."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:02:06",
+      "processo": "4732/2021", "interessado": "Agência Nacional de Energia Elétrica (ANEEL)",
+      "assunto": "Renovação da declaração de reserva de disponibilidade hídrica (DRDH) em nome da ANEEL para a PCH Balsa da Cachoeira (20 MW), rio Sapucaí, município de Paraguaçu (MG)",
+      "tema": ["outorga", "declaração de reserva de disponibilidade hídrica", "hidrelétrica / PCH", "bacia do Rio Grande"],
+      "relator": "Vitor Saback", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Favorável à emissão da DRDH à ANEEL conforme parecer da área técnica (SRE/COREG), com ajuste na redação do art. 4º da minuta para citar a Resolução Conjunta ANEEL nº 3/2010 e a Resolução ANEEL nº 127/2022 (monitoramento a partir de 1/1/2023). Pedido tratado como novo por perda do prazo de renovação; condicionantes sobre remanso (ponte da BR-491), sedimentos e vida útil.",
+      "votos": [
+        {"diretor": "Vitor Saback", "voto": "relator, aprova", "ts": "0:11:54", "justificativa": "considerando a manifestação da área técnica e as análises realizadas, favorável à emissão da DRDH, com adequação do art. 4º da minuta", "confianca": "alta"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator", "ts": "0:13:50", "justificativa": "de acordo com o relator, com as observações sobre a resolução conjunta ANEEL", "confianca": "media"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:13:44", "justificativa": "proclama resultado favorável à concessão da DRDH à ANEEL; voto como presidente inferido", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:14:00",
+      "processo": "3409/2021", "interessado": "Dirceu Júlio Gato (nome incerto na legenda)",
+      "assunto": "Outorga preventiva de uso de recursos hídricos para captação no Rio Urucuia, irrigação de 4.100 ha de soja por pivô central, município de Arinos (MG)",
+      "tema": ["outorga", "outorga preventiva", "irrigação", "bacia do Rio São Francisco", "rio Urucuia"],
+      "relator": "Mauricio Abijaodi", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Favorável à outorga preventiva, com restrição de captação nos meses de agosto a outubro e eficiência mínima de 85%. Recomenda que a SRE, com a SF, avalie incluir em outorgas futuras exigência de medição contínua e telemetria em tempo real. Área com alto comprometimento hídrico; enquadramento na Resolução 26/2020 (vazão igual ou superior a 2,5 m3/s).",
+      "votos": [
+        {"diretor": "Mauricio Abijaodi", "voto": "relator, aprova", "ts": "0:18:48", "justificativa": "demandas compatíveis com tipo e porte do empreendimento; ajustes e restrições atendem às condições da minuta; recomenda telemetria e medição contínua nas próximas outorgas", "confianca": "media"},
+        {"diretor": "Vitor Saback", "voto": "acompanha o relator", "ts": "0:20:32", "justificativa": "de acordo com o relator", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:20:35", "justificativa": "proclama resultado favorável à outorga preventiva; voto como presidente inferido", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeada na legenda: atribuída a Veronica Sánchez (Diretora-Presidente desde 13/04/2022, conforme mandatos.json), confiança media.",
+    "No item 2 o relator foi inferido como Mauricio Abijaodi (ele lê o relato e o voto; a legenda diz «diretor Maurício»); a legenda cita também «diretora Ana Carolina», possivelmente erro de reconhecimento; não incluída como presente.",
+    "Nome do interessado do item 2 incerto (legenda: Dirceu Júlio Gato / Seu Júlio Carvalho).",
+    "Minutos de votos de quem acompanha o relator são aproximados."
+  ]
+}
