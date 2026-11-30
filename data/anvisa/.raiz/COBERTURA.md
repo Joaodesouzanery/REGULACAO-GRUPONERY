@@ -14,10 +14,10 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2023 | workshop | 2 | 0 | 0 |
 | 2023 | diretoria | 29 | 24 | 0 |
 | 2023 | audiencia | 2 | 0 | 0 |
-| 2022 | diretoria | 43 | 35 | 0 |
+| 2022 | diretoria | 43 | 43 | 0 |
 | 2022 | audiencia | 1 | 0 | 0 |
 | 2021 | workshop | 1 | 0 | 0 |
-| 2021 | diretoria | 47 | 0 | 0 |
+| 2021 | diretoria | 47 | 4 | 0 |
 | 2020 | diretoria | 32 | 0 | 0 |
 | 2019 | diretoria | 76 | 0 | 0 |
 | 2019 | audiencia | 8 | 0 | 0 |
@@ -128,5 +128,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2022-02-24 · 2022 - 5ª Reunião Extraordinária Pública da Diretoria Colegiada da Anv · `oFKyK6BXjFw`
 - 2022-02-23 · 2022 - 3ª Reunião ordinária Pública da Diretoria Colegiada da Anvisa · `e39zKblYPv4`
 - 2022-02-18 · 2022   2ª Reunião extraordinária Pública da Diretoria Colegiada da Anv · `RBhKEwzuObQ`
+- 2022-02-11 · 2022 - 4ª Reunião extraordinária Pública da Diretoria Colegiada da Anv · `jOD_ap0vWgc`
+- 2022-02-09 · 2022 - 2ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `t7OLOlTNJaY`
+- 2022-02-01 · 2022  - 1ª Reunião extraordinária Pública da Diretoria Colegiada da An · `-bOJ_un4M2Y`
+- 2022-01-28 · 2022 - 3ª Reunião Extraordinária Pública da Diretoria Colegiada da Anv · `CHdXwUJMyxg`
+- 2022-01-26 · 2022 - 1ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `VCbMImFgr-0`
+- 2022-01-26 · 2022 - 1ª Reunião Extraordinária Pública da Diretoria Colegiada da Anv · `Oidq4ATx_pg`
+- 2022-01-20 · 2022 - 2ª Reunião Ordinária Pública da Diretoria Colegiada · `xtSouc5spzs`
+- 2022-01-19 · 2022 -  1ª Reunião Extraordinária Pública da Diretoria Colegiada da An · `rtASIzK3C6I`
+- 2021-12-23 · 2021 - 20ª Reunião Extraordinária Pública  da Diretoria Colegiada da A · `RNtJ3Crf3uI`
+- 2021-12-21 · 2021 - 25ª Reunião Ordinária Pública  da Diretoria Colegiada da Anvisa · `sq0co8Bck3E`
+- 2021-12-17 · 2021 - 25ª Reunião Ordinária Pública  da Diretoria Colegiada da Anvisa · `1hITeIy1kYo`
+- 2021-12-08 · 2021 - 19ª Reunião extraordinária Pública da Diretoria Colegiada da An · `VdFVTMRNIrE`
 
 Vídeos sem legenda registrados: 5 (ver `data/sem_legenda.jsonl`).
