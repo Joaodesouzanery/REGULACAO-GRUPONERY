@@ -1,0 +1,345 @@
+{
+ "meta": {
+  "video_id": "CttEz2naNCU",
+  "fonte": "legenda automática do YouTube; falantes não rotulados no texto; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1122",
+  "data": "2023-08-31",
+  "formato": "transmissão pública (virtual/híbrida)",
+  "presidente_da_sessao": "Saboia (Rodolfo Saboia, Diretor-Geral)",
+  "diretores_presentes": [
+   "Saboia",
+   "Symone Araújo",
+   "Cláudio Jorge",
+   "Daniel Maia",
+   "Fernando Moura"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "6 itens deliberados; item 1 aprovado por 3 a 2 (único com divergência); demais unânimes.",
+   "Aprovação da ata da RD 1121 e das resoluções de circuito deliberativo 344 a 359, 362 e 370/2023 no início, sem itens individuais.",
+   "Considerações finais: workshop de asfaltos (Fernando Moura), mapa de tendências de dados técnicos (Daniel Maia), Fórum Mundial de Regulação de Energia, PRH no Nordeste, missão a Decatur (CCS), agosto lilás (Symone Araújo)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:08:50",
+   "processo": "48610.221594/2022-52",
+   "interessado": "Conselho de usuários dos carregadores de gás natural (IBP, Abrace, Abiquim e outras associações signatárias; SIM)",
+   "assunto": "Minuta do estatuto do Conselho de Usuários representantes dos carregadores de gás natural (art. 17 da Lei 14.134/2021, Nova Lei do Gás)",
+   "tema": [
+    "gás natural",
+    "Nova Lei do Gás",
+    "conselho de usuários / carregadores",
+    "participação social / audiência pública",
+    "regulação normativa"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por 3 votos a 2 (voto do relator; vencidos Symone Araújo e Saboia, que acompanharam o voto alternativo)",
+   "resumo_voto": "Relator propôs aprovar a minuta do estatuto sem audiência pública (a área técnica chegou a prever consulta pública, mas desistiu; poderia ser feita pelos próprios carregadores). Symone Araújo apresentou voto alternativo (art. 34 §3º da IN ANP 3/2020): aprovar, mas submeter antes a audiência pública sob supervisão da SIM, por 68% dos 118 carregadores autorizados estarem representados pelas seis associações signatárias. Maioria seguiu o relator.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, aprova a minuta sem audiência pública",
+     "ts": "0:08:50",
+     "justificativa": "lei atribui aos carregadores constituir o conselho e à ANP só aprovar a governança; parecer da PFE sem óbice; consulta, se desejada, pode ser feita pelos próprios carregadores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "diverge: voto alternativo (aprova com audiência pública prévia); vencida",
+     "ts": "0:17:22",
+     "justificativa": "representatividade (68% dos 118 carregadores), publicidade e ampliação da participação social, art. 10 da Lei 13.848/2019; após a fala de Fernando Moura admitiu que pontos extrapolando governança reforçam a oitiva",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:20:56",
+     "justificativa": "art. 17 limita a ANP a aprovar estrutura e governança; audiência pública seria atribuição não prevista e obrigaria novas rodadas a cada alteração do estatuto; representatividade já endereçada (85 a 90% do volume)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:31:25",
+     "justificativa": "estatuto traz boa governança de representatividade (consenso e maioria qualificada, entrada aberta a novos membros); remuneração e competências do conselho não cabem à ANP; urgência da criação do conselho após mais de 2 anos da lei; ANP poderá atuar em conflitos futuros",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "diverge: acompanha o voto alternativo de Symone Araújo; vencido",
+     "ts": "0:49:51",
+     "justificativa": "transparência e necessidade de ampliar a participação social",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:51:45",
+   "processo": "48610.22384/2022",
+   "interessado": "Petróleo Brasileiro S.A. (Petrobras)",
+   "assunto": "Recurso da Petrobras contra decisão da SIM que negou autorização de construção de intervenções no Terminal Aquaviário de Santos Alemoa, área STS-08A (art. 65 da Lei 9.478/1997)",
+   "tema": [
+    "recursos administrativos",
+    "autorização de construção de terminal",
+    "Petrobras / subsidiária (art. 65 Lei do Petróleo)",
+    "arrendamento portuário (Porto de Santos)",
+    "interface ANP-ANTAQ"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (5 a 0): recurso conhecido e desprovido",
+   "resumo_voto": "Autorização de construção deve ser pedida por subsidiária da Petrobras (art. 65 da Lei 9.478/1997, conforme SIM e PFE); mantida a negativa em nome da Petrobras. Área arrendada em leilão ANTAQ de 2021 (25 anos).",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:52:23",
+     "justificativa": "norma clara: Petrobras deve constituir subsidiária para construir e operar terminais; lei não distingue propriedade do bem; pareceres da PFE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:00:18",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:00:36",
+     "justificativa": "leitura clara do art. 65; custos da exigência são questão para o Congresso; reuniões com a ANTAQ mostraram não haver incompatibilidade, e a Res. ANP 881 garante preferência de movimentação à Petrobras mesmo via Transpetro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:06:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:07:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:07:20",
+   "processo": "48610.205182/2023-53",
+   "interessado": "Petrobras; Superintendência de Conteúdo Local (SCL)",
+   "assunto": "Recurso da Petrobras contra decisão da SCL (Ofício 166/2023) sobre o modelo de relatório de acompanhamento de TAC de conteúdo local (itens em estoque, reclassificações contábeis e custo de mão de obra própria); decisão com repercussão geral",
+   "tema": [
+    "conteúdo local",
+    "termo de ajustamento de conduta (TAC)",
+    "recursos administrativos",
+    "Petrobras",
+    "Resolução ANP 848/2021"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 a 0): recurso conhecido, desprovido; item 2B com repercussão geral para todos os TACs de conteúdo local; divulgação no sítio da ANP",
+   "resumo_voto": "Mantida a SCL: relatório do TAC deve seguir a Res. 848/2021, com notas fiscais e certificados de conteúdo local; gasto com mão de obra própria não conta para os compromissos do TAC; instrumento excepcional exige rastreabilidade e tratamento isonômico.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, conhece e nega provimento (repercussão geral)",
+     "ts": "1:08:00",
+     "justificativa": "TAC é excepcional, exige transparência, rastreabilidade e confiabilidade; Petrobras repetiu argumentos sem fatos novos; PFE sem óbices à repercussão geral",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:29:20",
+     "justificativa": "instrução profunda e segura",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora",
+     "ts": "1:29:43",
+     "justificativa": "tema de bilhões em investimentos; a SCL tem competência delegada para orientar, mas a diretoria deve acompanhar a interpretação dos TACs",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha a relatora",
+     "ts": "1:33:58",
+     "justificativa": "votou com a relatora admitindo que será preciso novos estudos sobre o instrumento",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha a relatora",
+     "ts": "1:34:40",
+     "justificativa": "análise aprofundada da relatora e da SCL",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:35:34",
+   "processo": "48600.000957/2016",
+   "interessado": "Posto revendedor Mizuno Cai e Companhia Ltda. (Goiás); SFI",
+   "assunto": "Recurso administrativo contra multa de R$ 5.000 por exibir preços de combustíveis com duas casas decimais em vez de três (art. 20 da Res. ANP 41/2013; art. 3º, XV, Lei 9.847/1999)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "revenda de combustíveis",
+    "preços no painel"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (5 a 0): recurso conhecido e desprovido; multa mantida",
+   "resumo_voto": "Materialidade e autoria comprovadas; multa já no mínimo legal; norma vigente à época da infração (retroatividade benéfica afastada); a proporcionalidade operaria na dosimetria. A coordenação de revisão havia sugerido provimento.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:35:34",
+     "justificativa": "infração comprovada, multa no patamar mínimo, norma vigente à época; finalidade de uniformizar a informação ao consumidor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:40:00",
+     "justificativa": "dados trazidos por Fernando Moura: em Goiás o Procon exigia o mesmo; 16 autuações em 2016/2017, 11 multas pagas; sem prejuízo à SFI ou ao mercado; ressalva de olhar com cuidado casos de outros estados",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "1:46:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:46:40",
+     "justificativa": "celebra a resolução do ponto levantado por ela em RD anterior",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:47:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:47:56",
+   "processo": "48610.210403/2023",
+   "interessado": "Eneva S.A.",
+   "assunto": "Plano de desenvolvimento do campo de Gavião Mateiro (Bacia do Parnaíba, MA), contrato de concessão 48610.222046/2019-44",
+   "tema": [
+    "exploração e produção",
+    "plano de desenvolvimento",
+    "gás natural",
+    "Bacia do Parnaíba"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (5 a 0)",
+   "resumo_voto": "Investimento de cerca de R$ 180 milhões até o início da produção (previsto jul/2026); 6 poços (4 produtores e 2 exploratórios), gasoduto de 26 km; volume de 4,74 bilhões m3 de gás não associado; sem óbices de SFM e SSO; sem consulta jurídica por ser matéria técnica.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "1:47:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:51:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "1:51:27",
+     "justificativa": "parabeniza a Eneva; investimentos mostram a pujança do Maranhão e esperança na margem equatorial",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:52:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:52:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:52:45",
+   "processo": "48610.216509/2023 e 48610.212298/2022",
+   "interessado": "Vibra Energia S.A. e AGCO do Brasil Soluções Agrícolas Ltda.",
+   "assunto": "Autorização especial de comercialização de 180 m3 de óleo diesel A S10 sem biodiesel (15 m3 por bimestre, mai/2023 a mai/2025), para tratores exportados a países frios; convalidação de deferimento anterior da SDL",
+   "tema": [
+    "distribuição e logística",
+    "diesel / biodiesel",
+    "autorização especial de comercialização",
+    "Resolução ANP 58/2014",
+    "exportação"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (5 a 0)",
+   "resumo_voto": "Deferido o pleito (ponto de entupimento de filtro a frio incompatível com biodiesel); convalidada a autorização anterior da SDL; relator propõe que casos semelhantes, já consolidados, passem a circuito deliberativo, mantida a competência da diretoria colegiada.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova e convalida",
+     "ts": "1:52:45",
+     "justificativa": "situação excepcional de exportação; competência do art. 43 da Res. 58/2014 é da diretoria colegiada; transparência sobre exceções à mistura de biodiesel",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:57:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "1:58:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:58:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:58:14",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática sem marcadores de falante: voto atribuído por ordem de chamada e conteúdo da fala; ts de quem só acompanha o relator é aproximado.",
+  "Presidente Saboia (Diretor-Geral Rodolfo Saboia) inferido pelo mandatos.json; o voto dele é o último de cada item (confiança media/baixa).",
+  "Nomes e números de processos podem estar errados na legenda (ex. 48610.22384/2022 do item 2 e 48610.210403/2023 do item 5); Symone Araújo aparece como Simone na legenda.",
+  "No item 1, o ts do voto alternativo de Symone Araújo (0:17:22) é estimado; a identificação do voto de Saboia no item 1 decorre da fala final acompanhando o voto alternativo.",
+  "O arquivo .md traz ao final um trecho que não pertence a esta reunião (fala de outra reunião, sobre SGSO/aviação agrícola, 17h11 de 2023); ignorado."
+ ]
+}
