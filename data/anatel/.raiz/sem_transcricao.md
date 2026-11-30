@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **330** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2025/workshop: 2; 2025/diretoria: 1; 2024/workshop: 5; 2023/workshop: 12; 2022/workshop: 1; 2022/diretoria: 1; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 1; 2020/workshop: 4; 2020/diretoria: 1; 2020/audiencia: 2; 2019/workshop: 3; 2019/diretoria: 2; 2019/audiencia: 5; 2018/workshop: 15; 2018/diretoria: 2; 2018/audiencia: 5; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
+Total: **318** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2025/workshop: 2; 2025/diretoria: 1; 2024/workshop: 5; 2023/workshop: 12; 2022/workshop: 1; 2022/diretoria: 1; 2021/workshop: 1; 2021/diretoria: 1; 2020/workshop: 4; 2020/diretoria: 1; 2019/workshop: 3; 2019/diretoria: 2; 2018/workshop: 15; 2018/diretoria: 2; 2018/audiencia: 1; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
 
 - 2026-12-03 · diretoria · 960ª Reunião do Conselho Diretor, de 03/12/2026 · https://www.youtube.com/watch?v=6SUZmxE4seM · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-11-04 · diretoria · Board of Directors Meeting, Competitive Merit Award, and Connections of Time Exh · https://www.youtube.com/watch?v=cT14WEpEG_o · **transcrição sem fala útil (1116 caracteres; só música/ruído)**
@@ -34,7 +34,6 @@ Total: **330** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2025/w
 - 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" – Eixo 1 · https://www.youtube.com/watch?v=CXZ6JOvVfQM · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" - Abertura · https://www.youtube.com/watch?v=njCnigHawVA · **ainda não baixado (rodar a coleta no Mac)**
 - 2022-04-14 · diretoria · 20ª Reunião Extraordinária do Conselho Diretor, de 14/04/2022 · https://www.youtube.com/watch?v=j_PsitHVlh0 · **legenda desativada/inexistente no YouTube**
-- 2022-03-31 · audiencia · Audiência Pública | Compartilhamento de Postes · https://www.youtube.com/watch?v=gyo_T1o2Q0k · **ainda não baixado (rodar a coleta no Mac)**
 - 2022-03-16 · workshop · Workshop Relações de Consumo no Mundo Digital · https://www.youtube.com/watch?v=vd4c_uKbpQQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-11-18 · workshop · Workshop sobre Regulamento de Uso do Espectro (RUE) · https://www.youtube.com/watch?v=nYGpYl11F0Y · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-02-01 · diretoria · 13ª Reunião Extraordinária do Conselho Diretor · https://www.youtube.com/watch?v=w7WeGc-b5mI · **legenda desativada/inexistente no YouTube**
@@ -43,18 +42,11 @@ Total: **330** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2025/w
 - 2020-10-15 · workshop · VI Workshop de Competição | Painel 2 · https://www.youtube.com/watch?v=hj7aGbqdAl0 · **ainda não baixado (rodar a coleta no Mac)**
 - 2020-10-08 · workshop · VI Workshop de Competição | Painel 1 · https://www.youtube.com/watch?v=QliqS3n7TrQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2020-06-30 · diretoria · Acompanhe as reuniões virtuais do Conselho Diretor da Anatel · https://www.youtube.com/watch?v=SyrJXElWqjA · **transcrição sem fala útil (999 caracteres; só música/ruído)**
-- 2020-03-12 · audiencia · Audiência Pública | Edital de 5G · https://www.youtube.com/watch?v=HjAq2WGmNdI · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-03-11 · audiencia · Audiência Pública | Proposta de Regulamento de Adaptação das Concessões do STFC  · https://www.youtube.com/watch?v=eVmGTs45tAQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-11-28 · workshop · Regulação do Espectro: desafios a serem enfrentados na nova era digital | V Work · https://www.youtube.com/watch?v=eh4FWaLOgHM · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-11-28 · workshop · Novos mercados na economia digital | V Workshop de Competição · https://www.youtube.com/watch?v=eGfs0HI5rp4 · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-11-28 · workshop · Infraestrutura passiva: dificuldades urbanas e competitividade | V Workshop de C · https://www.youtube.com/watch?v=j07EsLC9H48 · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-09-13 · audiencia · Audiência Pública - diminuição de barreiras regulatórias para IoT · https://www.youtube.com/watch?v=QuVHHIJc9sA · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-08-05 · audiencia · Audiência Pública sobre Regulamento de Fiscalização Regulatória - Brasília/DF · https://www.youtube.com/watch?v=f2x8XkcafQQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-07-31 · audiencia · Audiência Pública Reavaliação da Regulamentação Técnica dos Serviços de Radiodif · https://www.youtube.com/watch?v=U0rZq6CMA3Y · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-05-23 · diretoria · 870ª Reunião do Conselho Diretor, de 23/05/2019 · https://www.youtube.com/watch?v=n1ml1m_j59U · **legenda desativada/inexistente no YouTube**
 - 2019-04-25 · diretoria · 869ª Reunião do Conselho Diretor, de 25/04/2019 · https://www.youtube.com/watch?v=81bo3EjTYlo · **legenda desativada/inexistente no YouTube**
-- 2019-02-26 · audiencia · Audiência Pública sobre Regulamento de Fiscalização Regulatória - Salvador/BA · https://www.youtube.com/watch?v=Rj0oYSzGYjk · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-02-15 · audiencia · Audiência Pública da Proposta de Criação do Regulamento de Arrecadação de Receit · https://www.youtube.com/watch?v=PLGi4qgnBO8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-12-12 · diretoria · 864ª Reunião do Conselho Diretor, de 12/12/2018 · https://www.youtube.com/watch?v=mGKlc6ReoH4 · **legenda desativada/inexistente no YouTube**
 - 2018-11-30 · workshop · Workshop Módulos para o SEI - e-OUV · https://www.youtube.com/watch?v=NqdXULkZ_3o · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-11-30 · workshop · Workshop Módulos para o SEI - Relacionamento Institucional · https://www.youtube.com/watch?v=mINTia4omDQ · **ainda não baixado (rodar a coleta no Mac)**
@@ -69,10 +61,6 @@ Total: **330** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2025/w
 - 2018-10-04 · workshop · Workshop Banda Larga via Satélite: Oportunidades e Desafios · https://www.youtube.com/watch?v=iupS2_fOHLA · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-10-03 · workshop · IV Workshop de Competição | O Novo Ecossistema Digital: A Sustentabilidade Dos M · https://www.youtube.com/watch?v=a3OtpZdULPk · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-10-03 · workshop · IV Workshop de Competição | O Novo Ecossistema Digital: A Sustentabilidade Dos M · https://www.youtube.com/watch?v=GWKU5nk3iFA · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-11 · audiencia · PERT | 4ª Audiência Pública sobre o Plano Estrutural de Redes de Telecomunicaçõe · https://www.youtube.com/watch?v=_c2d5-TqPks · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-05 · audiencia · PERT | 3ª Audiência Pública sobre o Plano Estrutural de Redes de Telecomunicaçõe · https://www.youtube.com/watch?v=nVUb0Z4-50w · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-04 · audiencia · PERT | 2ª Audiência Pública sobre o Plano Estrutural de Redes de Telecomunicaçõe · https://www.youtube.com/watch?v=5unNZYXkjTY · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-08-03 · audiencia · PERT | 1ª Audiência Pública sobre o Plano Estrutural de Redes de Telecomunicaçõe · https://www.youtube.com/watch?v=K2TxD-MbpBA · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-06-14 · workshop · Workshop Novo Modelo de Qualidade dos Serviços de Telecomunicações | Abertura · https://www.youtube.com/watch?v=inZbFman0yM · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-03-23 · workshop · Workshop Novo Modelo de Qualidade dos Serviços de Telecomunicações no Brasil · https://www.youtube.com/watch?v=nyVZAkTEH8c · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-03-08 · diretoria · 845ª Reunião do Conselho Diretor, de 08/03/2018 · https://www.youtube.com/watch?v=zT9gDQD5DJM · **legenda desativada/inexistente no YouTube**
