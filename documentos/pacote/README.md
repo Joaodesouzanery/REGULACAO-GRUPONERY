@@ -21,6 +21,6 @@ Gerado por `python3 pipeline/guias_documentos.py`. Cada guia diz o que é, para 
 | [Demo de agência](demo_agencia.md) | Abordagem setorial; associações. | `python3 pipeline/relatorio_agencia.py <ag>` |
 | [Quadro da diretoria + comparador](diretoria_comparador.md) | Cliente; diagnóstico. | `python3 pipeline/relatorio_diretoria.py <ag>` |
 | [Stories e posts](stories_posts.md) | Instagram/LinkedIn. | `python3 pipeline/post_story.py radar|agencias|setores|sinais|verbos|todas` |
-| [Dashboard de monitoramento](dashboard.md) | Parceiros (Circle, IRIS); clientes grandes. | `python3 pipeline/dashboard_geral.py` |
+| [Dashboard de monitoramento](dashboard.md) | Parceiros (Circle, IRIS); clientes grandes. | `python3 pipeline/dashboard_geral.py`; DEMO: `python3 pipeline/dashboard_demo.py [--parceiro circle|iris]` |
 
 **Antes de gerar:** perguntar a marca (skill `marca-relatorio`: IRIS + Grupo Nery, Circle + Grupo Nery ou só Grupo Nery). **Antes de enviar:** `python3 pipeline/auditar_falas.py <html>` + agente `auditor-respostas` + agente `conferente-final`; mais recentes primeiro (`ordem-cronologica`), Diretor-Geral primeiro (`ordem-diretoria`), sem prospecção, sem nome de advogado, sem insinuar motivo de diretor. Arquivos de cliente ficam em `clientes/` (fora do GitHub).

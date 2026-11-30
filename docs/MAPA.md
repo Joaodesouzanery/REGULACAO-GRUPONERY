@@ -40,6 +40,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `contatos_xlsx.py` | Junta documentos/comercial/contatos_*.csv numa planilha com uma aba por bloco: documentos/comercial/prospects_contatos.xlsx. |
 | `cruzar_atas.py` | Cruza as análises (vídeos) com as atas oficiais. Uso: bash pipeline/ag.sh anm python3 pipeline/cruzar_atas.py Entrada: data/atas/indice_atas.json (tipo ROP/REP, numero, data, itens[id, relator,… |
 | `dashboard.py` | Dashboard HTML (protótipo estático) — Monitoramento de Processos Regulatórios, 8 abas, dados reais embutidos, design Grupo Nery. Uso: python3 pipeline/dashboard.py clientes/<x>/<pasta> →… |
+| `dashboard_demo.py` | Dashboard DEMO de Monitoramento de Processos Regulatórios (Circle / IRIS / Grupo Nery) — 8 abas, 3 camadas (Monitorar → Analisar → Antecipar). Dado PÚBLICO real da base (ANTT) de um grupo… |
 | `dashboard_geral.py` | Dashboard GERAL de consulta (todas as agências com base de votos, várias empresas ao mesmo tempo) — HTML único, dados públicos, design Grupo Nery. Filtros: agências, empresas (uma ou várias, por… |
 | `demo_empresa.py` | DEMO de prospecção (4 páginas, só dado público): mostra o suficiente para a empresa querer o resto. Uso: python3 pipeline/demo_empresa.py <ag> "<Nome da empresa>" "<alias1/alias2>" [--foto… |
 | `desfecho.py` | Desfecho de um item para o interessado (empresa): favorável / desfavorável / parcial / neutro. Usa o texto do voto do RELATOR + resultado + resumo, porque «aprovado por unanimidade» só diz que o voto… |

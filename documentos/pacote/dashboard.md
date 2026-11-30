@@ -7,9 +7,9 @@
 | | |
 |---|---|
 | Entrada | base consolidada |
-| Como gerar | `python3 pipeline/dashboard_geral.py` |
-| Saída | `documentos/dashboard/index.html` |
+| Como gerar | `python3 pipeline/dashboard_geral.py`; DEMO: `python3 pipeline/dashboard_demo.py [--parceiro circle|iris]` |
+| Saída | `documentos/dashboard/index.html`; `documentos/dashboard/demo/` |
 | Skill | — |
-| Cuidado | Proposta de produto em `documentos/produto/dashboard_monitoramento.md`. |
+| Cuidado | Proposta: `documentos/produto/dashboard_monitoramento.md`; roteiro da DEMO: `documentos/produto/dashboard_demo.md`. Conferir que nenhum nome real escapou da máscara. |
 
 **Antes de gerar:** perguntar a marca (skill `marca-relatorio`: IRIS + Grupo Nery, Circle + Grupo Nery ou só Grupo Nery). **Antes de enviar:** `python3 pipeline/auditar_falas.py <html>` + agente `auditor-respostas` + agente `conferente-final`; mais recentes primeiro (`ordem-cronologica`), Diretor-Geral primeiro (`ordem-diretoria`), sem prospecção, sem nome de advogado, sem insinuar motivo de diretor. Arquivos de cliente ficam em `clientes/` (fora do GitHub).

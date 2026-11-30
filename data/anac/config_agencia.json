@@ -9,16 +9,36 @@
   "Rui Mesquita",
   "Antonio Moreira",
   "Roberto Honorato",
-  "Cláudio Ianelli"
+  "Cláudio Ianelli",
+  "Botelho",
+  "Ricardo Bezerra",
+  "Ricardo Fenelon",
+  "Hélio Paes",
+  "Juliano Noman",
+  "Tiago Pereira",
+  "Catanant",
+  "Benevides",
+  "Luiz Ricardo",
+  "Mariana Altoé"
  ],
  "alias": {
   "Tiago Faierstein": "Faierstein|Tiago\\b.{0,30}Faierstein",
   "Rui Mesquita": "Mesquita|Rui\\b.{0,30}Mesquita",
-  "Antonio Moreira": "Antonio\\b.{0,30}Moreira|Moreira",
+  "Antonio Moreira": "Antonio\\b.{0,30}Moreira|Moreira|Mathias|Antonio\\b.{0,30}Mathias",
   "Roberto Honorato": "Honorato|Roberto\\b.{0,30}Honorato",
-  "Cláudio Ianelli": "Cláudio\\b.{0,30}Ianelli|Ianelli"
+  "Cláudio Ianelli": "Cláudio\\b.{0,30}Ianelli|Ianelli",
+  "Botelho": "Botelho",
+  "Ricardo Bezerra": "Bezerra|Ricardo\\b.{0,30}Bezerra",
+  "Ricardo Fenelon": "Fenelon|Ricardo\\b.{0,30}Fenelon",
+  "Hélio Paes": "Paes|Hélio\\b.{0,30}Paes",
+  "Juliano Noman": "Noman|Juliano\\b.{0,30}Noman",
+  "Tiago Pereira": "Pereira|Tiago\\b.{0,30}Pereira",
+  "Catanant": "Catanant",
+  "Benevides": "Benevides",
+  "Luiz Ricardo": "Ricardo|Luiz\\b.{0,30}Ricardo",
+  "Mariana Altoé": "Altoé|Mariana\\b.{0,30}Altoé"
  },
- "rx_nomes": "Faierstein|Mesquita|Moreira|Honorato|Ianelli",
+ "rx_nomes": "Altoé|Benevides|Bezerra|Botelho|Catanant|Faierstein|Fenelon|Honorato|Ianelli|Mathias|Mesquita|Moreira|Noman|Paes|Pereira|Ricardo",
  "temas": [
   [
    "aeroportos_concessoes",

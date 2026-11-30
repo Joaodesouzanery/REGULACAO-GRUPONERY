@@ -61,7 +61,7 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 
 ## 3. Inventário de arquivos no repositório
 
-### Documentos prontos (comercial, contratos, agências, produto, marketing) — `documentos/` (104 arquivos)
+### Documentos prontos (comercial, contratos, agências, produto, marketing) — `documentos/` (108 arquivos)
 
 - `documentos/`: README.md
 - `documentos/agencias/aneel/`: panorama_aneel.html, panorama_aneel.pdf
@@ -71,6 +71,7 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 - `documentos/agencias/`: auditoria_mandatos.md, diretorias_hoje.md, faltantes.md, transparencia_agencias.md, vacancia_12_agencias.md
 - `documentos/comercial/`: apresentacao_grupo_nery.html, apresentacao_grupo_nery.pdf, casos_detalhados.md, concorrentes.md, contatos_escritorios_associacoes.csv, contatos_portos_energia_mineracao.csv, contatos_rodovias_aviacao.csv, emails.md, estrategia.md, exemplos_de_valor.md, one_pager_grupo_nery.html, one_pager_grupo_nery.pdf, pesquisa_dados_alto_impacto.md, plano_clientes_circle.md, precos.md, produto_compliance_regulatorio.md, produtos_empresas_reguladas.md, prospects.csv, prospects.xlsx, prospects_contatos.xlsx, prospects_painel.xlsx, referencia_palantir.md, valor_e_produtos.md
 - `documentos/contratos/`: checklist_contrato.md, clausulas_cliente_final.md, clausulas_parceiro.md, dpa_lgpd.md
+- `documentos/dashboard/demo/`: index.html, index_circle.html, index_iris.html
 - `documentos/dashboard/`: index.html
 - `documentos/exemplos/`: dashboard_exemplo_santos_brasil.html
 - `documentos/jornada/`: 01_abordagem.md, 02_diagnostico.md, 03_piloto.md, 04_contrato_mensal.md, 05_fato_urgente.md, README.md
@@ -81,13 +82,13 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 - `documentos/marketing/stories/sinais/`: 01_retirada.jpg, 02_sucessao.jpg, 03_prazo.jpg, 04_consulta.jpg
 - `documentos/marketing/stories/verbos/`: 01_monitorar.jpg, 02_analisar.jpg, 03_antecipar.jpg
 - `documentos/pacote/`: README.md, agenda_comparativa.md, alerta_pre_pauta.md, boletim_mensal.md, dashboard.md, demo_agencia.md, demo_empresa.md, diretoria_comparador.md, dossie_ativo.md, dossie_entidade.md, fato_urgente.md, monitoramento_8_blocos.md, pacote_mensal.md, panorama_agencias.md, radar_previsibilidade.md, raio_x_processos.md, relatorio_empresa.md, relatorio_escritorio.md, stories_posts.md
-- `documentos/produto/`: README.md, catalogo_entregas.md, como_comecar.md, conhecimento.md, dashboard_monitoramento.md, modelo_comercial.md, novas_agencias.md, operacao.md, publico_alvo.md, roadmap.md, situacao_dados.md
+- `documentos/produto/`: README.md, catalogo_entregas.md, como_comecar.md, conhecimento.md, dashboard_demo.md, dashboard_monitoramento.md, modelo_comercial.md, novas_agencias.md, operacao.md, publico_alvo.md, roadmap.md, situacao_dados.md
 
-### Documentação interna (roteiro, métodos, Mac, lotes, leis) — `docs/` (151 arquivos)
+### Documentação interna (roteiro, métodos, Mac, lotes, leis) — `docs/` (154 arquivos)
 
-- `docs/`: AUDITORIA.md, AUDITORIA_dados.json, AUDITORIA_respostas.md, BAIXAR_DOU_NO_MAC.md, CONTINUAR.md, DOCUMENTOS.md, HISTORICO_E_DECISOES.md, LEVAR_PARA_OUTRA_CONTA.md, MAC_COMANDOS.md, MAPA.md, OUTRAS_AGENCIAS.md, PRODUTO_CONSULTORIA.md, checagem_mensal.md, lotes.md, metodologia.md, perguntas_modelo.md, tarefa_semanal.txt
+- `docs/`: AUDITORIA.md, AUDITORIA_dados.json, AUDITORIA_respostas.md, BAIXAR_DOU_NO_MAC.md, CONTINUAR.md, DOCUMENTOS.md, HISTORICO_E_DECISOES.md, LEVAR_PARA_OUTRA_CONTA.md, MAC_COMANDOS.md, MAPA.md, OUTRAS_AGENCIAS.md, PRODUTO_CONSULTORIA.md, SABADO.md, checagem_mensal.md, lotes.md, metodologia.md, perguntas_modelo.md, tarefa_semanal.txt
 - `docs/leis/`: README.md, dl-4657-1942-lindb.md, lei-10233-2001.md, lei-12527-2011-lai.md, lei-12813-2013.md, lei-12815-2013.md, lei-12846-2013.md, lei-13575-2017.md, lei-13709-2018-lgpd.md, lei-13848-2019.md, lei-9427-1996.md, lei-9478-1997.md, lei-9784-1999.md, lei-9986-2000.md
-- `docs/lotes/`: analise-lote-aneel.js, aneel_fila_2026-11-16.json, aneel_lote3.json, aneel_lote4.json, aneel_lote5.json, aneel_restante.json, reanalise-lote-aneel-opus.js, wf_73310614-164.json
+- `docs/lotes/`: analise-lote-aneel.js, analise-lote.js, aneel_fila_2026-11-16.json, aneel_lote3.json, aneel_lote4.json, aneel_lote5.json, aneel_restante.json, fila_anp_ana_anac_2026-11-30.json, reanalise-lote-aneel-opus.js, wf_73310614-164.json
 - `docs/marca/circle/`: logo_circle_branco.png, logo_circle_preto.png
 - `docs/marca/fontes/`: anton-latin-400-normal.woff2, oswald-latin-400-normal.woff2, oswald-latin-700-normal.woff2
 - `docs/marca/grupo_nery/`: logo_azul.png, logo_branco.png, logo_preto.png, simbolo_branco.png, simbolo_lilas.png

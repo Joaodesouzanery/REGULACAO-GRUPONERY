@@ -69,7 +69,7 @@ PACOTE = [  # arquivo, nome, o que é, para quem, entrada, comando, saída, skil
     ("stories_posts", "Stories e posts", "Imagens 1080×1920 com palavra gigante e foto do setor (Radar, agências, setores, sinais, verbos) e carrosséis.",
      "Instagram/LinkedIn.", "série", "`python3 pipeline/post_story.py radar|agencias|setores|sinais|verbos|todas`", "`documentos/marketing/stories/`", "post-setor", "Só número agregado; sem cliente, sem método de coleta."),
     ("dashboard", "Dashboard de monitoramento", "Painel com as camadas monitorar, analisar e antecipar (8 blocos), geral ou por cliente.",
-     "Parceiros (Circle, IRIS); clientes grandes.", "base consolidada", "`python3 pipeline/dashboard_geral.py`", "`documentos/dashboard/index.html`", "—", "Proposta de produto em `documentos/produto/dashboard_monitoramento.md`."),
+     "Parceiros (Circle, IRIS); clientes grandes.", "base consolidada", "`python3 pipeline/dashboard_geral.py`; DEMO: `python3 pipeline/dashboard_demo.py [--parceiro circle|iris]`", "`documentos/dashboard/index.html`; `documentos/dashboard/demo/`", "—", "Proposta: `documentos/produto/dashboard_monitoramento.md`; roteiro da DEMO: `documentos/produto/dashboard_demo.md`. Conferir que nenhum nome real escapou da máscara."),
 ]
 
 
