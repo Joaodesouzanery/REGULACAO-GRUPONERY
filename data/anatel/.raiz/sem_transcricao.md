@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **389** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/audiencia: 4; 2025/workshop: 2; 2025/diretoria: 1; 2024/workshop: 5; 2024/audiencia: 2; 2023/workshop: 12; 2023/audiencia: 2; 2022/workshop: 1; 2022/diretoria: 1; 2022/audiencia: 2; 2021/workshop: 1; 2021/diretoria: 1; 2020/workshop: 4; 2020/diretoria: 15; 2020/audiencia: 2; 2019/workshop: 3; 2019/diretoria: 17; 2019/audiencia: 5; 2018/workshop: 15; 2018/diretoria: 23; 2018/audiencia: 5; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
+Total: **378** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/audiencia: 4; 2025/workshop: 2; 2025/diretoria: 1; 2024/workshop: 5; 2024/audiencia: 2; 2023/workshop: 12; 2023/audiencia: 2; 2022/workshop: 1; 2022/diretoria: 1; 2022/audiencia: 2; 2021/workshop: 1; 2021/diretoria: 1; 2020/workshop: 4; 2020/diretoria: 4; 2020/audiencia: 2; 2019/workshop: 3; 2019/diretoria: 17; 2019/audiencia: 5; 2018/workshop: 15; 2018/diretoria: 23; 2018/audiencia: 5; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
 
 - 2026-12-03 · diretoria · 960ª Reunião do Conselho Diretor, de 03/12/2026 · https://www.youtube.com/watch?v=6SUZmxE4seM · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-11-26 · audiencia · Public Hearing | Public Consultation No. 37/2026 – 6 GHz Band Licensing · https://www.youtube.com/watch?v=wVTBXJanqvU · **ainda não baixado (rodar a coleta no Mac)**
@@ -51,20 +51,9 @@ Total: **389** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/a
 - 2020-10-22 · workshop · VI Workshop de Competição | Painel 3 · https://www.youtube.com/watch?v=sEvEH_hWhw0 · **ainda não baixado (rodar a coleta no Mac)**
 - 2020-10-15 · workshop · VI Workshop de Competição | Painel 2 · https://www.youtube.com/watch?v=hj7aGbqdAl0 · **ainda não baixado (rodar a coleta no Mac)**
 - 2020-10-08 · workshop · VI Workshop de Competição | Painel 1 · https://www.youtube.com/watch?v=QliqS3n7TrQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-09-17 · diretoria · 890ª Reunião do Conselho Diretor, de 17/09/2020 · https://www.youtube.com/watch?v=ED1ebAdbmMs · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-09-09 · diretoria · 10ª Reunião Extraordinária do Conselho Diretor · https://www.youtube.com/watch?v=sh51-kZh4I0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-08-27 · diretoria · 889ª Reunião do Conselho Diretor, de 27/08/2020 · https://www.youtube.com/watch?v=KwqOoM05PJk · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-08-06 · diretoria · 888ª Reunião do Conselho Diretor, de 06/08/2020 · https://www.youtube.com/watch?v=ap2CQ-MK_mk · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-07-02 · diretoria · 887ª Reunião Ordinária e 9ª Reunião Extraordinária do Conselho Diretor · https://www.youtube.com/watch?v=6VJxU2iHAxA · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-06-30 · diretoria · Acompanhe as reuniões virtuais do Conselho Diretor da Anatel · https://www.youtube.com/watch?v=SyrJXElWqjA · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-06-18 · diretoria · 886ª Reunião Ordinária e 8ª Reunião Extraordinária do Conselho Diretor, de 18 de · https://www.youtube.com/watch?v=cMGmoc1MoZo · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-05-28 · diretoria · 885ª Reunião do Conselho Diretor, de 28/05/2020 · https://www.youtube.com/watch?v=8ucu2i91kLo · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-05-14 · diretoria · 884ª Reunião do Conselho Diretor · https://www.youtube.com/watch?v=stjm7VpYxZ4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-04-30 · diretoria · 883ª Reunião do Conselho Diretor, de 30/04/2020 · https://www.youtube.com/watch?v=sQWK_sbw2pY · **ainda não baixado (rodar a coleta no Mac)**
+- 2020-06-30 · diretoria · Acompanhe as reuniões virtuais do Conselho Diretor da Anatel · https://www.youtube.com/watch?v=SyrJXElWqjA · **transcrição sem fala útil (999 caracteres; só música/ruído)**
 - 2020-03-12 · audiencia · Audiência Pública | Edital de 5G · https://www.youtube.com/watch?v=HjAq2WGmNdI · **ainda não baixado (rodar a coleta no Mac)**
 - 2020-03-11 · audiencia · Audiência Pública | Proposta de Regulamento de Adaptação das Concessões do STFC  · https://www.youtube.com/watch?v=eVmGTs45tAQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-03-05 · diretoria · 882ª Reunião do Conselho Diretor, de 05/03/2020 · https://www.youtube.com/watch?v=8ZzbKxqXQns · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-02-06 · diretoria · 881ª Reunião do Conselho Diretor (1ª Parte), de 06/02/2020 · https://www.youtube.com/watch?v=ss9MpyBYKJA · **ainda não baixado (rodar a coleta no Mac)**
 - 2020-01-22 · diretoria · 7ª Reunião Extraordinária do Conselho Diretor, de 22/01/2020 · https://www.youtube.com/watch?v=aWGXr40cpi4 · **ainda não baixado (rodar a coleta no Mac)**
 - 2020-01-22 · diretoria · 7ª Reunião Extraordinária do Conselho Diretor · https://www.youtube.com/watch?v=1Po1DrfIJHI · **ainda não baixado (rodar a coleta no Mac)**
 - 2020-01-15 · diretoria · 880ª Reunião do Conselho Diretor · https://www.youtube.com/watch?v=igJR19dc3f8 · **ainda não baixado (rodar a coleta no Mac)**

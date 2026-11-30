@@ -22,7 +22,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2021 | workshop | 1 | 0 | 0 |
 | 2021 | diretoria | 18 | 17 | 0 |
 | 2020 | workshop | 4 | 0 | 0 |
-| 2020 | diretoria | 21 | 6 | 0 |
+| 2020 | diretoria | 21 | 18 | 0 |
 | 2020 | audiencia | 2 | 0 | 0 |
 | 2019 | workshop | 3 | 0 | 0 |
 | 2019 | diretoria | 17 | 0 | 0 |
@@ -130,5 +130,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2020-10-29 · 892ª Reunião do Conselho Diretor · `fgR9hH3KDsY`
 - 2020-10-08 · 891ª Reunião do Conselho Diretor · `10GxxBrecAI`
 - 2020-09-29 · 11ª Reunião Extraordinária do Conselho Diretor · `AKoizF6jOVk`
+- 2020-09-17 · 890ª Reunião do Conselho Diretor, de 17/09/2020 · `ED1ebAdbmMs`
+- 2020-09-09 · 10ª Reunião Extraordinária do Conselho Diretor · `sh51-kZh4I0`
+- 2020-08-27 · 889ª Reunião do Conselho Diretor, de 27/08/2020 · `KwqOoM05PJk`
+- 2020-08-06 · 888ª Reunião do Conselho Diretor, de 06/08/2020 · `ap2CQ-MK_mk`
+- 2020-07-02 · 887ª Reunião Ordinária e 9ª Reunião Extraordinária do Conselho Diretor · `6VJxU2iHAxA`
+- 2020-06-30 · Acompanhe as reuniões virtuais do Conselho Diretor da Anatel · `SyrJXElWqjA`
+- 2020-06-18 · 886ª Reunião Ordinária e 8ª Reunião Extraordinária do Conselho Diretor · `cMGmoc1MoZo`
+- 2020-05-28 · 885ª Reunião do Conselho Diretor, de 28/05/2020 · `8ucu2i91kLo`
+- 2020-05-14 · 884ª Reunião do Conselho Diretor · `stjm7VpYxZ4`
+- 2020-04-30 · 883ª Reunião do Conselho Diretor, de 30/04/2020 · `sQWK_sbw2pY`
+- 2020-03-05 · 882ª Reunião do Conselho Diretor, de 05/03/2020 · `8ZzbKxqXQns`
+- 2020-02-06 · 881ª Reunião do Conselho Diretor (1ª Parte), de 06/02/2020 · `ss9MpyBYKJA`
 
 Vídeos sem legenda registrados: 3 (ver `data/sem_legenda.jsonl`).
