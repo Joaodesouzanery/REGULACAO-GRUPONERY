@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **354** · 2025/workshop: 1; 2025/audiencia: 2; 2024/workshop: 4; 2024/audiencia: 4; 2023/workshop: 2; 2023/diretoria: 6; 2023/audiencia: 2; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 19; 2020/diretoria: 32; 2019/diretoria: 76; 2019/audiencia: 8; 2018/diretoria: 19; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
+Total: **343** · 2025/workshop: 1; 2025/audiencia: 2; 2024/workshop: 4; 2024/audiencia: 4; 2023/workshop: 2; 2023/diretoria: 6; 2023/audiencia: 2; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 8; 2020/diretoria: 32; 2019/diretoria: 76; 2019/audiencia: 8; 2018/diretoria: 19; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
 
 - 2025-07-07 · audiencia · Diálogo sobre a Consulta Pública CMED 1/2025 · https://www.youtube.com/watch?v=fTejyNtgyjQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-02-09 · audiencia · Audiência pública para discussão e atualização do marco regulatório de fitoteráp · https://www.youtube.com/watch?v=YQx8cy-SMzM · **ainda não baixado (rodar a coleta no Mac)**
@@ -27,18 +27,7 @@ Total: **354** · 2025/workshop: 1; 2025/audiencia: 2; 2024/workshop: 4; 2024/au
 - 2023-01-11 · diretoria · 2020 - Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=fIE3ajpiNc0 · **transcrição sem fala útil (1191 caracteres; só música/ruído)**
 - 2022-05-02 · audiencia · Audiência Pública relativa a Consulta Pública nº 912 2020 · https://www.youtube.com/watch?v=Tu-oY5ADuQQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-08-05 · workshop · Workshop E- COMMERCE · https://www.youtube.com/watch?v=I7gAsZqGyx8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-05-26 · diretoria · 2021 - 10ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=j2ksuJ-gfZk · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-05-20 · diretoria · 2021 - 9ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=y-OzKQBbefI · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-05-13 · diretoria · 2021 - 8ª Reunião extraordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=kF-qq6IYxlE · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-05-01 · diretoria · Mensagem da Diretoria Colegiada aos servidores da Anvisa · https://www.youtube.com/watch?v=5T9OjzpmBd4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-04-27 · diretoria · 2021 - 7ª Reunião extraordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=loqGRfjIq8c · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-04-20 · diretoria · 2021 - 6ª Reunião extraordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=06ft8luJvVM · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-04-14 · diretoria · 2021 - 7ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=PoXdxC6dePA · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-04-07 · diretoria · 2021 - 6ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - tarde · https://www.youtube.com/watch?v=NFuDGmQPtoU · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-03-31 · diretoria · 2021 - 5ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - tarde · https://www.youtube.com/watch?v=tfDhkAkDAvg · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-03-25 · diretoria · 2021 - 5ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=1msD6xX8hKo · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-03-17 · diretoria · 2021 - 4ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - 3ª parte · https://www.youtube.com/watch?v=pCmEKPt_qnk · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-03-11 · diretoria · 2021 - 4ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - tarde · https://www.youtube.com/watch?v=HTWUTnBwgrI · **ainda não baixado (rodar a coleta no Mac)**
+- 2021-05-01 · diretoria · Mensagem da Diretoria Colegiada aos servidores da Anvisa · https://www.youtube.com/watch?v=5T9OjzpmBd4 · **transcrição sem fala útil (365 caracteres; só música/ruído)**
 - 2021-03-11 · diretoria · 2021 - 4ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=d5xsYS6vtrs · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-03-03 · diretoria · 2021 - 3ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - tarde · https://www.youtube.com/watch?v=w75Ikl1b7-A · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-02-23 · diretoria · 2021 - 3ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=lQO8Lf4RQmQ · **ainda não baixado (rodar a coleta no Mac)**

@@ -17,7 +17,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2022 | diretoria | 43 | 43 | 0 |
 | 2022 | audiencia | 1 | 0 | 0 |
 | 2021 | workshop | 1 | 0 | 0 |
-| 2021 | diretoria | 47 | 28 | 0 |
+| 2021 | diretoria | 47 | 40 | 0 |
 | 2020 | diretoria | 32 | 0 | 0 |
 | 2019 | diretoria | 76 | 0 | 0 |
 | 2019 | audiencia | 8 | 0 | 0 |
@@ -164,5 +164,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2021-06-22 · 2021 - 12ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `aV55PA_dYp8`
 - 2021-06-09 · 2021 - 11ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `bb2hY_Fk0Yk`
 - 2021-06-05 · 2021 - 9ª Reunião extraordinária Pública da Diretoria Colegiada da Anv · `YLhCEMNzuis`
+- 2021-05-26 · 2021 - 10ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `j2ksuJ-gfZk`
+- 2021-05-20 · 2021 - 9ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `y-OzKQBbefI`
+- 2021-05-13 · 2021 - 8ª Reunião extraordinária Pública da Diretoria Colegiada da Anv · `kF-qq6IYxlE`
+- 2021-05-01 · Mensagem da Diretoria Colegiada aos servidores da Anvisa · `5T9OjzpmBd4`
+- 2021-04-27 · 2021 - 7ª Reunião extraordinária Pública da Diretoria Colegiada da Anv · `loqGRfjIq8c`
+- 2021-04-20 · 2021 - 6ª Reunião extraordinária Pública da Diretoria Colegiada da Anv · `06ft8luJvVM`
+- 2021-04-14 · 2021 - 7ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `PoXdxC6dePA`
+- 2021-04-07 · 2021 - 6ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - · `NFuDGmQPtoU`
+- 2021-03-31 · 2021 - 5ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - · `tfDhkAkDAvg`
+- 2021-03-25 · 2021 - 5ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `1msD6xX8hKo`
+- 2021-03-17 · 2021 - 4ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - · `pCmEKPt_qnk`
+- 2021-03-11 · 2021 - 4ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - · `HTWUTnBwgrI`
 
 Vídeos sem legenda registrados: 5 (ver `data/sem_legenda.jsonl`).
