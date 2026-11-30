@@ -18,9 +18,9 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2022 | workshop | 2 | 0 | 0 |
 | 2022 | diretoria | 36 | 36 | 0 |
 | 2022 | audiencia | 9 | 0 | 0 |
-| 2021 | diretoria | 29 | 25 | 0 |
+| 2021 | diretoria | 29 | 29 | 0 |
 | 2021 | audiencia | 3 | 0 | 0 |
-| 2020 | diretoria | 33 | 0 | 0 |
+| 2020 | diretoria | 33 | 8 | 0 |
 | 2020 | audiencia | 2 | 0 | 0 |
 | 2019 | workshop | 2 | 0 | 0 |
 | 2019 | diretoria | 19 | 0 | 0 |
@@ -190,5 +190,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2021-03-25 · 2ª Reunião Extraordinária da Diretoria Colegiada · `d6HEIKeBJns`
 - 2021-03-16 · Resumo da 545ª Reunião Ordinária de Diretoria Colegiada · `io9sYGDzvLY`
 - 2021-03-15 · 1ª  Reunião Extraordinária da Diretoria Colegiada de 2021 · `BLzAHBSUbbs`
+- 2021-03-04 · Resumo da 544ª Reunião Ordinária de Diretoria Colegiada · `BC09nvQDE70`
+- 2021-02-18 · Resumo da 543ª Reunião da Diretoria Colegiada · `FVYdg4Ue-oQ`
+- 2021-02-02 · Resumo da 542ª Reunião da Diretoria Colegiada · `YMMjs8EDUEQ`
+- 2021-01-15 · Resumo da 541ª Reunião da Diretoria Colegiada · `x2EtbEsyc_c`
+- 2020-12-28 · Resumo da 540ª Reunião da Diretoria Colegiada · `KydxA_CJ2FM`
+- 2020-12-03 · Resumo da 539ª Reunião da Diretoria Colegiada · `1WFTSD5KRmg`
+- 2020-11-24 · 20ª  Reunião Extraordinária da Diretoria Colegiada · `xV7_JrkbsDs`
+- 2020-11-23 · Resumo da 538ª Reunião Ordinária de Diretoria Colegiada · `Y-0dgHsI8Uw`
+- 2020-11-19 · 19ª Reunião Extraordinária de Diretoria Colegiada · `upkm-woIhF8`
+- 2020-11-11 · 537ª Reunião Ordinária de Diretoria Colegiada · `mv4erTdxM4k`
+- 2020-10-14 · 536ª Reunião da Diretoria Colegiada · `ID9aBEunN08`
+- 2020-10-06 · Resumo da 535ª Reunião Ordinária Pública da Diretoria Colegiada · `tomN6wiM32Q`
 
 Vídeos sem legenda registrados: 1 (ver `data/sem_legenda.jsonl`).
