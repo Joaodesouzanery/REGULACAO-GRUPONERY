@@ -1,0 +1,74 @@
+{
+ "meta": {"video_id": "asAKOPmeB8E", "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "1145", "data": "2024-09-19", "formato": "híbrido (Teams; transmissão ao vivo suspensa, gravação no YouTube)",
+  "presidente_da_sessao": "Saboia (Diretor-Geral Rodolfo Saboia)",
+  "diretores_presentes": ["Saboia", "Symone Araújo", "Daniel Maia", "Fernando Moura", "Bruno Caselli"],
+  "ausentes": [],
+  "observacoes": ["Abertura informa suspensão temporária da transmissão ao vivo por cortes orçamentários.", "Aprovadas as atas da 1144ª RD e da 67ª RD extraordinária e resoluções de circuitos deliberativos (sem item próprio).", "4 itens: 2 deliberados e aprovados por 5 votos; 1 retirado por vista (Daniel Maia); 1 retirado pelo relator (Fernando Moura).", "Considerações finais: Daniel Maia divulga eventos da ANP na Rio Oil & Gas (programa de inovação aberta, seminário de segurança operacional e meio ambiente)."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:03:27",
+   "processo": "48610.220862/2024", "interessado": "SGE (unidade autora)",
+   "assunto": "Agenda Regulatória 2022-2023 prorrogada até 2024: aprovação do relatório consolidado do 1º semestre de 2024 (5º ponto de controle semestral)",
+   "tema": ["regulação normativa", "agenda regulatória", "institucional / transparência"],
+   "relator": "Saboia", "resultado": "retirado de pauta por pedido de vista do diretor Daniel Maia",
+   "resumo_voto": "Daniel Maia (que havia destacado o item do circuito deliberativo) pediu vista para aprofundar com a SGE: relatório não permite ver prazos originais aprovados versus prorrogados, nem justificativas das prorrogações (algumas até 2027); dúvida sobre fixar prazos de 2025-2027 antes de concluir a consulta prévia da próxima agenda; casos com prazo final já vencido sem explicação. Objetivo: máxima transparência e previsibilidade aos agentes.",
+   "votos": [
+    {"diretor": "Daniel Maia", "voto": "pede vista", "ts": "0:04:04", "justificativa": "falta de clareza nos prazos originais e nas razões das prorrogações; previsibilidade da agenda regulatória; risco de alterar prazos logo após nova agenda em consulta prévia", "tom": "técnico, crítico", "confianca": "alta"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:09:19",
+   "processo": "48610.208552/2023", "interessado": "Carmo Energy S.A. (concessionária); campo de Riachuelo, Bacia de Sergipe",
+   "assunto": "Revisão do Plano de Desenvolvimento do campo de Riachuelo e prorrogação contratual da fase de produção (contrato de concessão 48610.003860/97)",
+   "tema": ["exploração e produção", "plano de desenvolvimento", "prorrogação de contrato de concessão", "campo onshore"],
+   "relator": "Fernando Moura", "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Campo descoberto em 1961, concessão de 1998 (Petrobras, cedida em 2022 à Carmo Energy); investimento previsto cerca de R$ 416 milhões, 51 novos poços; produção acima da curva de declínio até 2052; aprova a revisão do PD e dá provimento à prorrogação, com novo limite contratual em 2052 (data como transcrita, incerta). Pleito de redução de royalties foi retirado.",
+   "votos": [
+    {"diretor": "Fernando Moura", "voto": "relator, aprova", "ts": "0:10:00", "justificativa": "pleito suportado pelos investimentos, limite de economicidade e produção adicional estimada", "confianca": "alta"},
+    {"diretor": "Bruno Caselli", "voto": "acompanha o relator", "ts": "0:13:45", "confianca": "alta"},
+    {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "0:14:05", "justificativa": "destaca o longuíssimo prazo de produção de um campo descoberto em 1961", "confianca": "alta"},
+    {"diretor": "Symone Araújo", "voto": "acompanha integralmente o relator", "ts": "0:15:30", "justificativa": "exemplo de retomada de campos onshore; produção quase dobrou após a cessão; adequação operador-ativo", "confianca": "alta"},
+    {"diretor": "Saboia", "voto": "acompanha o relator", "ts": "0:17:00", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:17:16",
+   "processo": "48610.002515/2018 e outros (48610.008444/2018, 48610.002384/2018, 48610.002918/2018)", "interessado": "jazidas compartilhadas de Berbigão e Sururu, Bacia de Campos",
+   "assunto": "Análise dos planos de desenvolvimento e dos acordos de individualização da produção (AIP) das jazidas compartilhadas de Berbigão e Sururu (concessão e cessão onerosa)",
+   "tema": ["exploração e produção", "plano de desenvolvimento", "individualização da produção", "cessão onerosa"],
+   "relator": "Fernando Moura", "resultado": "retirado de pauta a pedido do relator",
+   "resumo_voto": "Relator retirou o processo para sanar diligências e dúvidas junto à Procuradoria e áreas técnicas, dada a complexidade (múltiplos contratos, regimes e agentes); compromete-se a devolvê-lo à pauta.",
+   "votos": [
+    {"diretor": "Fernando Moura", "voto": "retira de pauta (relator)", "ts": "0:17:25", "justificativa": "complexidade; diligências junto à PRG e áreas técnicas", "confianca": "alta"}
+   ]
+  },
+  {
+   "id": "4", "ts": "0:19:08",
+   "processo": "48610.218173/2024", "interessado": "Petróleo Brasileiro S.A. (Petrobras); contratos ESM-598 e ESM-673 (Rodada 11)",
+   "assunto": "Prorrogação do primeiro período exploratório do contrato de concessão ESM-598 (R11) por 60 dias após a conclusão do poço 1-BRSA-1393-ES, para equalizar prazos com o ESM-673 (prorrogado por poço em andamento)",
+   "tema": ["exploração e produção", "prorrogação de período exploratório", "poço em andamento", "Rodada 11"],
+   "relator": "Bruno Caselli", "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Poço perfurado no bloco ESM-673 cumpre o PEM do ESM-598 (RD 345/2022); dependência técnica entre as áreas torna razoável alinhar prazos; parecer da Procuradoria sem óbices. Defere prorrogação do ESM-598 até a conclusão do poço, com acréscimo de 60 dias.",
+   "votos": [
+    {"diretor": "Bruno Caselli", "voto": "relator, defere", "ts": "0:20:00", "justificativa": "parecer técnico da CEP, parecer da PFANP e cláusula 5.4 do contrato da Rodada 11", "confianca": "alta"},
+    {"diretor": "Fernando Moura", "voto": "acompanha o voto", "ts": "0:25:34", "confianca": "alta"},
+    {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "0:26:00", "justificativa": "destaca parecer da Procuradoria e motivação técnica da equalização de prazos", "confianca": "alta"},
+    {"diretor": "Symone Araújo", "voto": "acompanha integralmente o relator", "ts": "0:26:50", "justificativa": "fundamentação consignada; exploração mais eficaz para desenvolvimento das reservas", "confianca": "alta"},
+    {"diretor": "Saboia", "voto": "acompanha o relator", "ts": "0:28:21", "confianca": "alta"}
+   ]
+  }
+ ],
+ "retirados": [
+  {"id": "1", "motivo": "pedido de vista de Daniel Maia"},
+  {"id": "3", "motivo": "retirado pelo relator Fernando Moura"}
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados (ex.: Symone Araújo aparece como Simone; Bruno Caselli como Celli; nome do campo e datas de limite contratual incertos).",
+  "Presidente da sessão: Diretor-Geral Rodolfo Saboia, citado na abertura; no config consta como Saboia.",
+  "Minutos de quem só acompanha o relator são aproximados.",
+  "Aprovação de atas e resoluções de circuitos deliberativos no início não foi tratada como item; todos os cinco diretores concordaram."
+ ]
+}
