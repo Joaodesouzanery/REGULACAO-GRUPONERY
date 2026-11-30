@@ -1,0 +1,45 @@
+{
+  "meta": {"video_id": "CpHmsgHqqa8", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de quem só acompanha são aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "872", "data": "2023-04-18", "formato": "presencial/transmitida pelo YouTube",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente; inferido)",
+    "diretores_presentes": ["Veronica Sánchez", "Filipe Sampaio", "Mauricio Abijaodi"],
+    "ausentes": [],
+    "observacoes": ["Reunião deliberativa ordinária iniciada às 14h36 e encerrada às 15h04 de 18/04/2023 (título do vídeo traz 2023-04-19 como data de publicação).", "Sem comunicados e sem inclusão extrapauta; 2 itens deliberados, ambos aprovados por unanimidade.", "Também presentes sem voto: procurador-geral Luiz Carlos e secretário-geral Nazareno."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:03:57",
+      "processo": "5153/2022", "interessado": "Furnas Centrais Elétricas S.A.",
+      "assunto": "Pedido de outorga de direito de uso de recursos hídricos para o aproveitamento hidrelétrico da UHE Itumbiara, rio Paranaíba, município de Araporã (MG), com validade até 17/06/2052",
+      "tema": ["outorga", "outorga hidrelétrica", "rio Paranaíba", "regras operativas de reservatório"],
+      "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Com base nas manifestações das áreas técnicas (SRE, SOE, SHE), vota pelo deferimento da outorga a Furnas, com níveis operativos 495-520 m e sem fixar vazão mínima defluente, ressalvada a possibilidade de a ANA alterar condições operativas depois.",
+      "votos": [
+        {"diretor": "Filipe Sampaio", "voto": "relator, aprova", "ts": "0:13:30", "justificativa": "favorável à aprovação com fundamento nas manifestações das áreas competentes", "confianca": "alta"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator (presumido)", "ts": "0:14:10", "confianca": "baixa"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:14:10", "justificativa": "destacou a importância das regras operativas alternativas para Furnas, Paranaíba e São Francisco, definidas antes de contingências", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:14:25",
+      "processo": "2491/2018", "interessado": "Prefeitura Municipal de Guanambi (BA)",
+      "assunto": "Recurso administrativo contra a revogação da outorga nº 1183/2018 (Resolução 136/2023) por não cumprimento do prazo legal de implantação; açude Poço Magro, bacia do rio São Francisco, irrigação",
+      "tema": ["outorga", "recurso administrativo", "revogação de outorga", "outorga preventiva", "irrigação", "Poço Magro / Guanambi"],
+      "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade (recurso não provido)",
+      "resumo_voto": "Mantém a revogação, nega provimento ao recurso, recomenda que a prefeitura apresente novo pedido, de preferência outorga preventiva, dada a folgada disponibilidade hídrica, e que a SRE prossiga com a regularização dos demais usos do açude. Procurador-geral registrou que haveria margem para provimento sem ilegalidade.",
+      "votos": [
+        {"diretor": "Filipe Sampaio", "voto": "relator, nega provimento ao recurso", "ts": "0:28:30", "justificativa": "empreendimento nunca implantado; sem fila de interessados; nova outorga preventiva dá mais tempo à prefeitura", "confianca": "alta"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator", "ts": "0:28:37", "justificativa": "a resolução em debate sobre inatividade deve tratar de pedidos para reservar água; prefeitura deveria usar outorga preventiva ou projeto exequível em seis anos", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:30:02", "justificativa": "reforçou a outorga preventiva como instrumento a ser incentivado", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática sem marcadores de falante: a presidente da sessão não é nomeada; foi inferida como Veronica Sánchez (Diretora-Presidente em 2023, mandatos.json) pelo tratamento «senhora presidente». Voto dela com confiança media.",
+    "Diretoras Ana Carolina Argolo aparece só citada (voto em reunião anterior) e não foi saudada entre os presentes; não foi listada como presente.",
+    "Ts dos votos de quem apenas acompanha são aproximados. Voto de Mauricio Abijaodi no item 1 não é audível na legenda (presumido por unanimidade declarada).",
+    "Nº do processo do item 1 (5153/2022) e demais números podem estar errados pela legenda; trecho do item 1 sobre Vitor Saback e Furnas confuso na legenda."
+  ]
+}

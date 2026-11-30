@@ -1,0 +1,445 @@
+{
+ "meta": {
+  "video_id": "GWjmRAwBsO8",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1102",
+  "data": "2022-09-22",
+  "formato": "híbrido (presencial e transmissão online)",
+  "presidente_da_sessao": "Saboia (Diretor-Geral Rodolfo Saboia)",
+  "diretores_presentes": [
+   "Saboia",
+   "Symone Araújo",
+   "Cláudio Jorge",
+   "Daniel Maia",
+   "Fernando Moura"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão regulatória com 9 itens; item 3 com pedido de vista de Daniel Maia; itens 5 e 6 deliberados em conjunto por questão de ordem de Daniel Maia (IN 03/2020, art. 30 §2).",
+   "Ata da RD 1101 e resoluções de circuitos deliberativos aprovadas no início.",
+   "Considerações finais: Fernando Moura informa decisão da 17a Vara Federal que negou pleito de associação de transporte de gás (gasoduto Subida da Serra); Daniel Maia anuncia workshop de biometano; Cláudio Jorge cita workshop de segurança operacional na Rio Oil and Gas."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:06:51",
+   "processo": "48610.220512/2022-52",
+   "interessado": "Superintendência de Conteúdo Local (SCL)",
+   "assunto": "Consulta pública (60 dias) sobre o relatório de AIR nº 02/2022 da SCL, para alteração da Resolução ANP 869/2022 (acreditação de organismos de certificação de conteúdo local)",
+   "tema": [
+    "regulação normativa (consulta pública, AIR)",
+    "conteúdo local",
+    "acreditação / Inmetro"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Lacunas de abrangência e simplificação dos requisitos de acreditação; 60 dias de consulta justificados pela abrangência das alterações; SGE e SDC sem óbice; PFANP dispensada por ser relatório preliminar.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, aprova a consulta pública",
+     "ts": "0:07:35",
+     "confianca": "alta",
+     "justificativa": "consulta pública de 60 dias para colher contribuições e validar evidências do relatório de AIR"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:15:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:15:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:15:25",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "aprova (presidente da sessão, proclama cinco votos)",
+     "ts": "0:15:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:16:34",
+   "processo": "48610.216140/2020-06",
+   "interessado": "Açu Petróleo S.A.",
+   "assunto": "Declaração de utilidade pública para servidão administrativa e/ou desapropriação de áreas para dutos do terminal de petróleo da Açu Petróleo (São João da Barra, Campos dos Goytacazes e Quissamã/RJ)",
+   "tema": [
+    "declaração de utilidade pública",
+    "dutos / terminal de petróleo",
+    "infraestrutura e movimentação"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado (votos de Daniel Maia e Cláudio Jorge registrados; demais não claros na legenda)",
+   "resumo_voto": "Pedido de ~918 mil m2 (servidão e desapropriação) para dois oleodutos de ~45 km (20 e 32 pol.); requisitos da Res. ANP 44/2011 atendidos; PFANP sem óbice (parecer 190/2022).",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova a emissão da resolução de DUP",
+     "ts": "0:17:00",
+     "confianca": "alta",
+     "justificativa": "amparo legal (art. 8 da Lei 9.478/97) e documentação atendendo à Res. 44/2011"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:23:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:23:40",
+     "confianca": "media",
+     "justificativa": "importante obra de infraestrutura"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:24:10",
+   "processo": "48610.212101/2022",
+   "interessado": "Superintendência de Distribuição e Logística (SDL)",
+   "assunto": "Minuta de resolução sobre provimento transitório de infraestrutura para abastecimento de GLP",
+   "tema": [
+    "abastecimento (GLP)",
+    "regulação normativa (resolução)"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "pedido de vista (Daniel Maia); sem deliberação",
+   "resumo_voto": "Daniel Maia pediu vista com base na IN 03/2020 para estudar a matéria com mais profundidade; vista concedida.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "pede vista",
+     "ts": "0:24:50",
+     "confianca": "alta",
+     "justificativa": "estudar mais a fundo a matéria"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acolhe o pedido de vista",
+     "ts": "0:25:04",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:25:16",
+   "processo": "48610.207632/2022",
+   "interessado": "Superintendência de Biocombustíveis e Qualidade de Produtos (SBQ)",
+   "assunto": "Alteração da Res. ANP 685/2017 (especificação e controle de qualidade do biometano de aterros e ETEs) e da Res. 8/2015 (biometano de resíduos agrossilvopastoris e comerciais), após consulta e audiência pública 12/2022",
+   "tema": [
+    "regulação normativa (resolução)",
+    "biocombustíveis / biometano",
+    "consulta e audiência pública"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "39 sugestões na consulta e 4 na audiência; inclui laboratórios acreditados NBR 17025, amostragem por terceiros e extensão à Res. 8/2015 o que já fora autorizado em caráter excepcional (Autorização 547/2022).",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova nota técnica 8/2022 e texto final da resolução",
+     "ts": "0:26:00",
+     "confianca": "alta",
+     "justificativa": "tornar a norma exequível frente aos laboratórios existentes e incluir o biometano agrossilvopastoril"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:31:48",
+     "confianca": "alta",
+     "justificativa": "parabeniza a SBQ"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:32:08",
+     "confianca": "alta",
+     "justificativa": "passo relevante para a participação do biometano na matriz"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:32:58",
+     "confianca": "alta",
+     "justificativa": "remoção de barreiras desnecessárias sem abdicar da qualidade; transição energética"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:33:50",
+     "confianca": "media",
+     "justificativa": "compatibiliza o regulamento com a realidade dos laboratórios; leitura inferida pela ordem de votação"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:35:49",
+   "processo": "48610.203477/2020",
+   "interessado": "Potiguar E&P S.A.",
+   "assunto": "Plano de desenvolvimento e prorrogação contratual da fase de produção do campo de Brejinho (Bacia Potiguar), contrato de concessão 48000.003789/97; julgado em conjunto com o item 6",
+   "tema": [
+    "exploração e produção",
+    "prorrogação contratual",
+    "royalties (redução de alíquota)",
+    "campo maduro / Bacia Potiguar"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Planos de desenvolvimento e prorrogação contratual até 31/12/2036 (pleito era 2052) para campos da Potiguar E&P; redução de alíquota de royalties sobre produção incremental com eficácia suspensa até substituição da redução anterior (Res. 853/2021); cronograma de novos poços ou readequação da área até 30/07/2024 (cláusula 9.2); orientação à SDP registrada em ata.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova planos, provimento parcial à prorrogação",
+     "ts": "0:37:00",
+     "confianca": "alta",
+     "justificativa": "reservatórios maduros; prorrogação suportada só até 2036; cláusula 9.2 não cumprida; orientar SDP a alertar operadoras"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:47:28",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:47:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:47:44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:47:57",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:35:49",
+   "processo": "48610.203481/2020",
+   "interessado": "Potiguar E&P S.A.",
+   "assunto": "Plano de desenvolvimento e prorrogação contratual da fase de produção do campo de Fazenda Curral (Bacia Potiguar), contrato de concessão 48000.003797/97; julgado em conjunto com o item 5",
+   "tema": [
+    "exploração e produção",
+    "prorrogação contratual",
+    "royalties (redução de alíquota)",
+    "campo maduro / Bacia Potiguar"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Planos de desenvolvimento e prorrogação contratual até 31/12/2036 (pleito era 2052) para campos da Potiguar E&P; redução de alíquota de royalties sobre produção incremental com eficácia suspensa até substituição da redução anterior (Res. 853/2021); cronograma de novos poços ou readequação da área até 30/07/2024 (cláusula 9.2); orientação à SDP registrada em ata.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova planos, provimento parcial à prorrogação",
+     "ts": "0:37:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:47:28",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:47:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:47:44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:47:57",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:48:21",
+   "processo": "48610.216880/2022",
+   "interessado": "Petrobras e Paranaíba (cessionária) ",
+   "assunto": "Cessão total da participação da Petrobras no contrato de concessão (bloco SEAL-M ou similar, nome ilegível na legenda) para a subsidiária Paranaíba/Paranacisto S.A., qualificada como operadora C",
+   "tema": [
+    "cessão de contrato de concessão",
+    "exploração e produção",
+    "garantia de descomissionamento"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Aprovada a cessão condicionada à apresentação e aceite pela ANP de garantia financeira ou seguro de descomissionamento; comitê CAP recomendou por unanimidade; PFANP sem óbice (parecer 274/2022).",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, aprova a cessão condicionada",
+     "ts": "0:49:00",
+     "confianca": "alta",
+     "justificativa": "condição de garantia financeira ou seguro de descomissionamento"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:53:01",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:53:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:53:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:53:26",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:53:39",
+   "processo": "48610.225340/2021",
+   "interessado": "Origem Energia S.A.; C.E. Engenharia Ltda. (desqualificada)",
+   "assunto": "Adjudicação e homologação complementar do terceiro ciclo da Oferta Permanente de Concessão: 18 blocos (Sergipe-Alagoas e Tucano) para a Origem Energia; desqualificação da C.E. Engenharia",
+   "tema": [
+    "licitação / oferta permanente de concessão",
+    "blocos exploratórios",
+    "exploração e produção"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Últimos 18 blocos do 3o ciclo; C.E. Engenharia desqualificada por descumprir prazo de saneamento, garantia executada; prazos de assinatura e bônus fixados; PFANP não consultada (matéria técnica).",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, aprova adjudicação e homologação complementar",
+     "ts": "0:54:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:00:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:00:30",
+     "confianca": "alta",
+     "justificativa": "comenta o fechamento do terceiro ciclo"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:00:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "aprova (proclama cinco votos)",
+     "ts": "1:01:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:01:12",
+   "processo": "48610.220604/2021-51",
+   "interessado": "Vast Infraestrutura S.A.; Transpetro/Petrobras",
+   "assunto": "Reclassificação do oleoduto Cabiúnas (Macaé) a Campos Elíseos (Duque de Caxias), de duto de transferência para duto de transporte (projeto SPOT, Porto do Açu)",
+   "tema": [
+    "dutos (reclassificação de transferência para transporte)",
+    "infraestrutura e movimentação",
+    "acesso de terceiros"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Art. 59 da Lei 9.478/97: comprovado interesse de terceiros (Vast), acordo prévio com o proprietário; segurança operacional inalterada; PFANP recomendou decisão pela Diretoria (parecer 218/2022).",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, reclassifica para duto de transporte",
+     "ts": "1:02:00",
+     "confianca": "alta",
+     "justificativa": "interesse comprovado de terceiros, acordo prévio com a Petrobras e relevância da matéria"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:08:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "1:08:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:08:59",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "aprova (proclama cinco votos)",
+     "ts": "1:09:05",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados (ex.: Symone Araújo aparece como Simone; Origem/Paranaíba/Paranacisto; processos e blocos com numeração imprecisa).",
+  "Presidente da sessão: Rodolfo Saboia (Diretor-Geral, dito na abertura); voto dele registrado como Saboia, confiança media quando só se infere pela proclamação do resultado.",
+  "Os falantes inferidos do cabeçalho (Artur Neto, Raphael Moura) não se confirmam na fala; presentes lidos da abertura.",
+  "Item 1: votos de Symone Araújo e Saboia não aparecem na legenda; inferidos pelo resultado «cinco votos».",
+  "Item 2: votos de Symone Araújo e Saboia não aparecem na legenda e a aprovação final não é proclamada; omitidos.",
+  "Item 7: nome da cessionária e do bloco ilegíveis na legenda.",
+  "ts de votos de seguidores aproximados (interpolados entre marcos da transcrição)."
+ ]
+}

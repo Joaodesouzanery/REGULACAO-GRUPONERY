@@ -1,0 +1,43 @@
+{
+  "meta": {"video_id": "9ggGDYDebJw", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts do voto da segunda diretora aproximado", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "857", "data": "2022-10-25", "formato": "presencial/transmitida",
+    "presidente_da_sessao": "Filipe Sampaio",
+    "diretores_presentes": ["Filipe Sampaio", "Ana Carolina Argolo"],
+    "ausentes": [],
+    "observacoes": ["Ata da 856ª reunião (4/10/2022) aprovada com dispensa de leitura.", "Dois itens do mesmo interessado, lidos e votados em conjunto por proposta do secretário-geral Nazareno Araújo (não é diretor).", "Reunião encerrada com os dois itens aprovados por unanimidade."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:04:23",
+      "processo": "31 54/2022 (número como na legenda)", "interessado": "GDE Geração de Energia S.A. (nome segundo a legenda)",
+      "assunto": "Pedido de outorga preventiva de direito de uso de recursos hídricos para captação de água no Rio Amazonas (município de Itacoatiara/AM), para usina termoelétrica a gás natural de 707 MW",
+      "tema": ["outorga", "outorga preventiva", "captação de água", "usina termoelétrica", "Rio Amazonas"],
+      "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relator favorável à concessão da outorga preventiva de captação nos termos propostos; vazão de captação corrigida pelo usuário para 50 mil m3/h; declarações de regularidade de 2018 perdem efeito; dispensada oitiva jurídica pelo art. 24 da Resolução ANA 1938/2017.",
+      "votos": [
+        {"diretor": "Filipe Sampaio", "voto": "relator, aprova", "ts": "0:09:56", "justificativa": "Com fundamento nas manifestações das áreas competentes, favorável à concessão das outorgas de captação e lançamento na forma proposta nos autos. Registrou que o balanço qualitativo de temperatura gerado pelo sistema de suporte à decisão (SSD) não havia sido confirmado e foi anexado aos autos.", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:10:55", "justificativa": "De acordo com o relator e com o relatório apresentado.", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:04:23",
+      "processo": "31 53/2022 (número como na legenda)", "interessado": "GDE Geração de Energia S.A. (nome segundo a legenda)",
+      "assunto": "Pedido de outorga preventiva de direito de uso de recursos hídricos para lançamento de efluentes no Rio Amazonas (Itacoatiara/AM), vazão máxima de cerca de 41 mil m3/h, para usina termoelétrica",
+      "tema": ["outorga", "outorga preventiva", "lançamento de efluentes", "usina termoelétrica", "Rio Amazonas"],
+      "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relator favorável à concessão da outorga preventiva de lançamento de efluentes; votado em conjunto com o item 1.",
+      "votos": [
+        {"diretor": "Filipe Sampaio", "voto": "relator, aprova", "ts": "0:09:56", "justificativa": "Voto conjunto com o item 1: favorável à concessão das outorgas na forma proposta nos autos.", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:10:55", "justificativa": "De acordo com o relator, voto conjunto com o item 1.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: números dos processos, valores de vazão e nome da empresa (GDE Geração de Energia S.A.) podem estar errados; processos citados como 31 54 e 3153 de 2022.",
+    "Filipe Sampaio conduz a sessão e é o relator; a legenda o chama de Felipe e uma vez de senhora Presidente (erro de transcrição). A atribuição do voto de presidente é do próprio relator, que votou como relator.",
+    "Ana Carolina Argolo: voto de acompanhamento com ts aproximado.",
+    "A legenda diz hidrelétrica no resumo final, mas o objeto é usina termoelétrica a gás; mantida a descrição do relato."
+  ]
+}

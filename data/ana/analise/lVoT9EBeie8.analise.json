@@ -1,0 +1,35 @@
+{
+  "meta": {"video_id": "lVoT9EBeie8", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "859", "data": "2022-11-22", "formato": "reunião deliberativa (transmitida pelo YouTube)",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente)",
+    "diretores_presentes": ["Veronica Sánchez", "Ana Carolina Argolo", "Mauricio Abijaodi", "Filipe Sampaio", "Vitor Saback"],
+    "ausentes": [],
+    "observacoes": ["Colegiado completo. Secretário-geral Nazareno Araújo leu o item; procurador presente.", "Um único item deliberativo, aprovado por unanimidade. Ata da reunião 858 (08/11/2022) aprovada com dispensa de leitura. Comunicado de Mauricio Abijaodi sobre visita da delegação do Paraguai (ministro da agricultura e embaixador) interessada no Projeto de Integração do São Francisco."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:19:33",
+      "processo": "48 44/2021 (número como captado pela legenda, incerto)", "interessado": "Superintendência de Apoio ao Sistema Nacional de Gerenciamento de Recursos Hídricos (SAS); órgãos gestores estaduais de recursos hídricos",
+      "assunto": "Proposta de ato normativo para definir valores e contratos do terceiro ciclo do Programa de Consolidação do Pacto Nacional pela Gestão das Águas (Progestão)",
+      "tema": ["Progestão", "gestão de recursos hídricos", "cooperação federativa", "regulação normativa (resolução)", "repasse de recursos a estados", "SINGREH"],
+      "relator": "Ana Carolina Argolo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relatora favorável à implantação do terceiro ciclo do Progestão, com vigência da resolução a partir de 01/01/2023 (ano 1 de certificação passa a ser 2023), adesão condicionada a novo instrumento de cooperação federativa mais amplo com chefes dos executivos estaduais e do DF, minuta de contrato padrão e cronograma dos anexos 3, 4 e 5 revisto. Contrato de cerca de 7 milhões de reais por ente, desembolso anual máximo de 1,4 milhão; duas novas metas de cooperação federativa (monitoramento hidrológico e fiscalização de uso); impacto estimado de 37,8 milhões anuais, cerca de 19% da fonte 183.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relatora, aprova com ajustes", "ts": "0:53:41", "justificativa": "processo instruído conforme normativos; antecipa o início da certificação para 2023 e exige novo instrumento de cooperação federativa para fortalecer a articulação política, preservando o pagamento por resultados", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "favorável, acompanha a relatora", "ts": "0:55:08", "justificativa": "Progestão traz aperfeiçoamento constante da gestão dos recursos hídricos; sinalização de importância aos estados e intenção de integrá-lo em um guarda-chuva de programas", "confianca": "alta"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha a relatora", "ts": "0:55:20", "justificativa": "dez anos de compromisso da agência; programa modelo que fortaleceu órgãos gestores e estados", "confianca": "media"},
+        {"diretor": "Vitor Saback", "voto": "acompanha a relatora", "ts": "0:55:20", "justificativa": "defende um programa maior com os estados, aproveitando o Progestão e o Qualiágua (em análise de resultado regulatório) para dados hidrológicos e saneamento", "confianca": "media"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha a relatora", "ts": "0:56:00", "justificativa": "terceiro ciclo aprimora os anteriores, fortalece o sistema, conselhos estaduais e comitês de bacia; incentivo por desempenho e capacitação de mais de 30 mil pessoas por ano", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com um único marcador de tempo no texto; ts obtidos por busca na transcrição JSON e aproximados (votos de acompanhamento).",
+    "Presidente da sessão não nomeado na legenda: atribuído a Veronica Sánchez, Diretora-Presidente desde 13/04/2022 (data/ana/mandatos.json); confiança media.",
+    "Diretores presentes citados na abertura: Ana Carolina, Maurício, Felipe; Vitor citado pelo nome nas falas; Veronica inferida pela presidência e por menção a diretora Verônica. Falas atribuídas por inferência de contexto.",
+    "Número do processo (48 44 de 2021) e da resolução do CNRH aparecem truncados pela legenda; não confirmados.",
+    "A leitura inicial mencionou ata 852 por engano de legenda; trata-se da ata 858."
+  ]
+}

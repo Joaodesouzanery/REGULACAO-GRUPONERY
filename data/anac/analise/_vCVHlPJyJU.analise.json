@@ -1,0 +1,56 @@
+{
+ "meta": {"video_id": "_vCVHlPJyJU", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "4ª Reunião Deliberativa Extraordinária de 2021", "data": "2021-12-29", "formato": "não informado",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": ["Juliano Noman", "Tiago Pereira", "Luiz Ricardo"],
+  "ausentes": ["Catanant", "Benevides"],
+  "observacoes": ["Sessão aberta às 15h22 e encerrada às 16h12 de 29/12/2021.", "Três itens, todos sobre reprogramação da contribuição fixa de concessões aeroportuárias (Lei 13.499/2017, Portaria MInfra 139/2021); todos indeferidos por unanimidade.", "Primeira sessão de Luiz Ricardo como relator, recém-chegado à agência."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:01:37", "processo": "Contrato de concessão 002/ANAC/2012-SBGR", "interessado": "Concessionária do Aeroporto Internacional de Guarulhos (GRU Airport)",
+   "assunto": "Reprogramação do cronograma de recolhimento da contribuição fixa do contrato de concessão do Aeroporto de Guarulhos",
+   "tema": ["aeroportos / concessões", "reprogramação de outorga / contribuição fixa", "Covid-19", "Guarulhos"],
+   "relator": "Tiago Pereira", "resultado": "indeferido por unanimidade",
+   "resumo_voto": "Concessionária não pagou integralmente a parcela vencida em 18/12/2021; adimplência até a assinatura do aditivo é requisito legal (Lei 13.499/2017 e Portaria 139/2021). O prazo legal para a reprogramação se encerrou (prazo de análise de apenas 8 dias em 2021, contra 28 em 2020 e 169 em 2017). Indeferiu a proposta de termo aditivo e determinou o envio da decisão aos Ministérios da Infraestrutura e da Economia.",
+   "votos": [
+    {"diretor": "Tiago Pereira", "voto": "relator, indefere a formalização do termo aditivo", "ts": "0:01:37", "justificativa": "Não cabe outra interpretação ao requisito objetivo de adimplência com as outorgas vencidas; o prazo legal para a concessão do pleito está encerrado.", "confianca": "alta"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:19:44", "justificativa": "Agradeceu a preocupação e o subsídio técnico de todos e acompanhou o relator.", "confianca": "alta"},
+    {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:20:08", "justificativa": "Acompanhou o relator; decidido por unanimidade conforme proposto.", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:20:21", "processo": "Contrato de concessão 002/ANAC/2014-SBCF", "interessado": "Concessionária do Aeroporto Internacional de Confins (BH Airport)",
+   "assunto": "Reprogramação do cronograma de recolhimento da contribuição fixa do contrato de concessão do Aeroporto de Confins",
+   "tema": ["aeroportos / concessões", "reprogramação de outorga / contribuição fixa", "Covid-19", "Confins"],
+   "relator": "Tiago Pereira", "resultado": "indeferido por unanimidade",
+   "resumo_voto": "Caso muito similar ao anterior: concessionária não pagou integralmente a parcela de 18/12/2021 e o prazo legal para a reprogramação se encerrou (análise final em 19 dias). Indeferiu o termo aditivo e determinou o envio da decisão aos Ministérios da Infraestrutura e da Economia.",
+   "votos": [
+    {"diretor": "Tiago Pereira", "voto": "relator, indefere a formalização do termo aditivo", "ts": "0:20:21", "justificativa": "Inadimplemento da parcela de dezembro de 2021 e término do prazo legal (Lei 13.499/2017 e Portaria 139/2021).", "confianca": "alta"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:36:59", "justificativa": "Acompanhou o relator, parabenizando o voto detalhado e o esforço da agência na análise.", "confianca": "alta"},
+    {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:37:18", "justificativa": "Acompanhou integralmente o voto do relator.", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:37:33", "processo": "Contrato de concessão 001/ANAC/2012-SBBR", "interessado": "Inframérica Concessionária do Aeroporto de Brasília S.A.",
+   "assunto": "Reprogramação do cronograma de recolhimento da contribuição fixa do contrato de concessão do Aeroporto de Brasília",
+   "tema": ["aeroportos / concessões", "reprogramação de outorga / contribuição fixa", "Covid-19", "Brasília", "inadimplemento"],
+   "relator": "Luiz Ricardo", "resultado": "indeferido por unanimidade",
+   "resumo_voto": "A data de 18/12/2021 era o limite de pagamento; a parcela não foi integralmente recolhida (devidos cerca de 318 milhões, pagos parcialmente; nem o valor que seria reprogramado foi pago). Indeferiu o termo aditivo e determinou o envio aos Ministérios da Economia e da Infraestrutura. Primeiro voto do relator na agência.",
+   "votos": [
+    {"diretor": "Luiz Ricardo", "voto": "relator, indefere a formalização do termo aditivo", "ts": "0:37:33", "justificativa": "Descumprimento do prazo contratual de pagamento e ausência de pagamento integral, em violação de requisito legal expresso (art. 2º, II, Lei 13.499/2017; art. 3º, I, Portaria 139/2021).", "confianca": "alta"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:49:22", "justificativa": "Ressaltou a diferença deste caso: além da passagem do prazo, a concessionária está inadimplente com parte da parcela que não seria reperfilada.", "confianca": "alta"},
+    {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:49:59", "justificativa": "Acompanhou integralmente; destacou que o inadimplemento supera o valor que seria reprogramado.", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeado na legenda: voto final atribuído a Juliano Noman, Diretor-Presidente desde 05/11/2020 (data/anac/mandatos.json), com confiança media.",
+  "Legenda automática com muitos erros (datas e números de contrato trocados em trechos); números de contrato conferidos pelo contexto (002/2012 SBGR, 002/2014 SBCF, 001/2012 SBBR).",
+  "Ausências justificadas citadas como «Cattani» e «Rogério Benevides»; mapeadas para Catanant e Benevides, grafia incerta.",
+  "ts das falas de relatores são o início do item; ts dos seguidores são aproximados.",
+  "Não há número de processo SEI na legenda; campo processo traz o contrato de concessão."
+ ]
+}

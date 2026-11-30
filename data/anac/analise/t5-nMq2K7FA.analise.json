@@ -1,0 +1,533 @@
+{
+ "meta": {
+  "video_id": "t5-nMq2K7FA",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "14",
+  "data": "2021-07-27",
+  "formato": "reunião deliberativa da Diretoria Colegiada (14ª de 2021)",
+  "presidente_da_sessao": "Ricardo Catanant (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Catanant",
+   "Tiago Pereira",
+   "Benevides"
+  ],
+  "ausentes": [
+   "Juliano Noman (Diretor-Presidente; autor da decisão ad referendum do item 1)"
+  ],
+  "observacoes": [
+   "Sessão começou às 15h02 do dia 27/07/2021 (a legenda diz 27 de junho; título do vídeo indica 2021-07-27).",
+   "12 itens da pauta mais 1 extrapauta (blocos Sul e Central).",
+   "Item 2 (Saquarema) e item 6 (Res. 461/2018) ficaram com pedido de vista; os demais foram aprovados por unanimidade.",
+   "Relatores leem voto resumido, pulando a parte de competência."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:04",
+   "processo": "",
+   "interessado": "Consórcio/concessionária vencedora do Bloco Norte (6ª Rodada de concessões de aeroportos)",
+   "assunto": "Referendo de decisão ad referendum do Diretor-Presidente (Juliano Noman): prorrogação do prazo para cumprimento das obrigações prévias à assinatura do contrato de concessão do Bloco Norte",
+   "tema": [
+    "referendo",
+    "concessão de aeroportos",
+    "6ª rodada de concessões",
+    "prorrogação de prazo",
+    "pandemia"
+   ],
+   "relator": "Ricardo Catanant (Diretor-Presidente substituto; leitura do relatório pelo presidente da sessão)",
+   "resultado": "referendado por unanimidade",
+   "resumo_voto": "Relatório e voto já públicos, leitura dispensada; decisão ad referendum do Diretor-Presidente referendada pelos diretores presentes.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "referenda (presidente da sessão; conduz a votação)",
+     "ts": "0:02:15",
+     "confianca": "media",
+     "justificativa": "Pedido da concessionária já discutido com os diretores e assessorias; leitura dispensada."
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "concorda, referenda",
+     "ts": "0:02:19",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "concorda, referenda",
+     "ts": "0:02:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:02:33",
+   "processo": "",
+   "interessado": "Município de Saquarema (RJ)",
+   "assunto": "Recurso administrativo em 2ª instância contra multa por não sinalizar a pista (interdição do aeródromo de Saquarema, auto de 2012; multa agravada de 140 mil para 200 mil reais)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa, auto de infração)",
+    "aeródromo público",
+    "segurança operacional",
+    "município"
+   ],
+   "relator": "Ricardo Catanant",
+   "resultado": "pedido de vista (adiado)",
+   "resumo_voto": "Relator conhece do recurso e reforma a decisão para reduzir a multa a 80 mil reais: interdições sucessivas desde 2010 impediam alegar caráter temporário, mas o fechamento definitivo do aeródromo em 2013 e razoabilidade/proporcionalidade justificam o patamar inferior da tabela.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, conhece e reduz a multa para 80 mil reais",
+     "ts": "0:13:46",
+     "confianca": "alta",
+     "justificativa": "Interdição não era de curta duração; município sabia das não conformidades; dosimetria com razoabilidade e proporcionalidade, dado o fechamento do aeródromo em 2013."
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "pede vista",
+     "ts": "0:13:55",
+     "confianca": "baixa",
+     "justificativa": "Quer tirar dúvidas sobre os argumentos do voto do relator (autor do pedido de vista inferido pela ordem de votação; legenda não identifica)."
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "não votou (processo com vista)",
+     "ts": "0:14:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:14:38",
+   "processo": "",
+   "interessado": "Fábio Henrique Alves de Lima (piloto/instrutor)",
+   "assunto": "Recurso administrativo contra multa de 2.800 reais e suspensão da licença de PCM por declaração de instrução ideologicamente falsa (seis voos de instrução)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa, auto de infração)",
+    "licenças de pessoal da aviação civil",
+    "instrutor de voo"
+   ],
+   "relator": "Ricardo Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Nega provimento; mantém multa e suspensão, agravando a suspensão de 60 para 90 dias; recomenda à SPL avaliar sanção mais grave (cassação) por outras ocorrências análogas.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, nega provimento e agrava a suspensão para 90 dias",
+     "ts": "0:19:30",
+     "confianca": "alta",
+     "justificativa": "Responsabilidade pelos registros de horas de voo é intransferível do piloto; infração cometida no uso de prerrogativas de instrutor."
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:21:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:21:38",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:21:46",
+   "processo": "",
+   "interessado": "Concessionária do Aeroporto Internacional de Viracopos",
+   "assunto": "Pedido de revisão extraordinária do contrato de concessão: ausência de reajuste das tarifas mínimas (tabelas 8, 9, 10 e 12 do Anexo 4); desequilíbrio estimado em cerca de R$ 6,61 milhões",
+   "tema": [
+    "concessão de aeroportos",
+    "reequilíbrio econômico-financeiro",
+    "tarifas aeroportuárias (armazenagem e capatazia)",
+    "Viracopos"
+   ],
+   "relator": "Ricardo Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto favorável à revisão extraordinária, com recomposição por abatimento de contribuições mensais e comunicação ao Ministério da Infraestrutura (Decreto 7.624/2011, art. 18 §1º).",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova a revisão extraordinária",
+     "ts": "0:27:40",
+     "confianca": "alta",
+     "justificativa": "Reajuste das tarifas mínimas está abrangido pela cláusula 6.3; ausência de reajuste é risco do poder concedente (cláusula 5.2.10)."
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:27:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:27:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:28:10",
+   "processo": "",
+   "interessado": "Concessionária do Aeroporto do Rio de Janeiro (Galeão)",
+   "assunto": "Pedido de isenção de requisito do RBAC 154 (separação entre pista de táxi Bravo e pista de pouso e decolagem 15/33)",
+   "tema": [
+    "isenção de requisito regulamentar",
+    "RBAC 154",
+    "segurança operacional",
+    "concessão de aeroportos",
+    "Galeão"
+   ],
+   "relator": "Ricardo Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Defere a isenção sem limite temporal, com medidas de gerenciamento de risco a serem reavaliadas periodicamente.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, defere a isenção",
+     "ts": "0:31:30",
+     "confianca": "alta",
+     "justificativa": "Operadora demonstrou nível aceitável de segurança operacional; emenda 3 ao RBAC 154 já internalizou padrões menos exigentes."
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:32:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:32:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:33:07",
+   "processo": "",
+   "interessado": "Superintendência de Infraestrutura Aeroportuária (SIA)",
+   "assunto": "Alteração da Resolução ANAC 461/2018: embarque e desembarque de vigilantes armados em transporte aéreo de valores em área restrita de segurança",
+   "tema": [
+    "regulação normativa (resolução)",
+    "segurança da aviação civil (AVSEC)",
+    "transporte aéreo de valores",
+    "consulta pública"
+   ],
+   "relator": "Ricardo Catanant",
+   "resultado": "pedido de vista (adiado)",
+   "resumo_voto": "Relator vota pela aprovação após consulta pública, com avaliação de resultado regulatório posterior; Polícia Federal favorável à minuta.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova a alteração",
+     "ts": "0:36:50",
+     "confianca": "alta",
+     "justificativa": "Consulta pública feita, Polícia Federal e procuradoria favoráveis; propõe avaliação de resultado regulatório."
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:37:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "pede vista",
+     "ts": "0:37:07",
+     "confianca": "baixa",
+     "justificativa": "Quer esclarecer itens processuais (autor da vista inferido pela fala seguinte; legenda confusa)."
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:37:26",
+   "processo": "",
+   "interessado": "Map Transportes Aéreos Ltda",
+   "assunto": "Recurso administrativo contra multa de R$ 165.205,93 por operar em aeródromos não listados nas especificações operativas (557 atos, infração continuada)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa, auto de infração)",
+    "transporte aéreo regional",
+    "RBAC 119",
+    "especificações operativas"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Nega provimento e mantém a decisão de 2ª instância; mantém atenuante de reconhecimento da prática e afasta a agravante de exposição a risco.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, nega provimento",
+     "ts": "0:41:50",
+     "confianca": "alta",
+     "justificativa": "Operação em aeródromos fora das especificações operativas é descumprimento claro do RBAC 119; infração continuada nos critérios da Res. 472/2018."
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:45:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator (presidente da sessão)",
+     "ts": "0:45:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:46:12",
+   "processo": "",
+   "interessado": "Infraero (Empresa Brasileira de Infraestrutura Aeroportuária)",
+   "assunto": "Recurso administrativo contra multa de R$ 315 mil por descumprimento de itens do Plano de Ações Corretivas (PAC) do aeroporto de Petrolina",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa, auto de infração)",
+    "certificação operacional de aeródromo",
+    "TAC",
+    "Infraero",
+    "Petrolina"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dá provimento ao recurso, afasta a multa e arquiva, em razão do TAC firmado, do cumprimento quase integral das ações corretivas e da eficiência regulatória, mantendo o PAC como regra.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, dá provimento e afasta a multa",
+     "ts": "0:59:40",
+     "confianca": "alta",
+     "justificativa": "Responsabilidade da Infraero não é afastada, mas o TAC e o cumprimento das ações corretivas tornam a multa desnecessária; instrumento do TAC previsto na Res. 472/2018."
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:00:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator (presidente da sessão)",
+     "ts": "1:00:37",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:00:49",
+   "processo": "",
+   "interessado": "TAM Linhas Aéreas S.A.",
+   "assunto": "Pedido de isenção temporária de requisitos do RBAC 121 (121.391): operar Boeing 787-9 com 6 comissários (configuração de até 300 assentos), até 31/12/2022",
+   "tema": [
+    "isenção de requisito regulamentar",
+    "RBAC 121",
+    "empresas aéreas",
+    "tripulação de cabine",
+    "segurança operacional"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Defere a isenção temporária condicionada ao bloqueio físico dos assentos excedentes e à distribuição dos comissários nas saídas de emergência.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, defere a isenção temporária",
+     "ts": "1:08:30",
+     "confianca": "alta",
+     "justificativa": "Medidas apresentadas (bloqueio de assentos, nova distribuição de comissários) mantêm nível aceitável de segurança."
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:09:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator (presidente da sessão)",
+     "ts": "1:09:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:09:41",
+   "processo": "",
+   "interessado": "Superintendência de Aeronavegabilidade (SAR)",
+   "assunto": "Consulta pública (45 dias) para a emenda 7 ao RBAC 34 (drenagem de combustível e emissões de motores de aeronaves; emenda 10 do Anexo 16 da OACI)",
+   "tema": [
+    "regulação normativa (RBAC)",
+    "consulta pública",
+    "meio ambiente / emissões",
+    "harmonização internacional (OACI)"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova abertura de consulta pública de 45 dias; alinhamento ao Anexo 16 da OACI sem custos adicionais aos fabricantes.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova a consulta pública",
+     "ts": "1:12:30",
+     "confianca": "alta",
+     "justificativa": "Harmonização com o Anexo 16 da OACI reduz burocracia e atende ao interesse público."
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:13:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator (presidente da sessão)",
+     "ts": "1:13:04",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:13:12",
+   "processo": "",
+   "interessado": "Concessionária do Aeroporto Internacional de Guarulhos (GRU Airport)",
+   "assunto": "Termo aditivo ao contrato de concessão 002/ANAC/2012-SBGR para incluir o sistema de conexão rápida (APM) entre a estação da CPTM e os terminais",
+   "tema": [
+    "concessão de aeroportos",
+    "aditivo contratual",
+    "APM / conexão com transporte sobre trilhos",
+    "Guarulhos",
+    "Ministério da Infraestrutura",
+    "TCU"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova o termo aditivo, com correção do CAPEX pelo INCC; assinatura condicionada à manifestação do Ministério da Infraestrutura e do TCU.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova o aditivo com condicionantes",
+     "ts": "1:32:00",
+     "confianca": "alta",
+     "justificativa": "Esgotadas as possibilidades de negociação; aditivo bilateral que atende à procuradoria; condiciona a assinatura à manifestação do Ministério e do TCU; atualização do CAPEX pelo INCC."
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:35:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator e parabeniza o relator (presidente da sessão)",
+     "ts": "1:35:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:36:13",
+   "processo": "",
+   "interessado": "Drone Store Comercial Ltda (com Isa CTEEP)",
+   "assunto": "Pedido de isenção temporária (24 meses) do requisito 94.103(a) do RBAC-E 94: transporte de artigo perigoso em aeronave remotamente pilotada (sistema lança-chamas para remover objetos de linhas de transmissão)",
+   "tema": [
+    "isenção de requisito regulamentar",
+    "RBAC-E 94",
+    "aeronaves remotamente pilotadas (drones)",
+    "setor elétrico",
+    "segurança operacional"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Defere a isenção limitada às linhas da Isa CTEEP, com acompanhamento dos voos pela ANAC e necessidade de anuência das autoridades do setor elétrico.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, defere a isenção",
+     "ts": "1:41:30",
+     "confianca": "alta",
+     "justificativa": "Avaliação de risco e mitigação adequadas; ineditismo recomenda limitar às linhas da Isa CTEEP; exige anuência do setor elétrico."
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:42:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator (presidente da sessão)",
+     "ts": "1:42:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13 (extrapauta)",
+   "ts": "1:41:39",
+   "processo": "",
+   "interessado": "Companhia de Participações em Concessões (blocos Sul e Central, 6ª Rodada)",
+   "assunto": "Extrapauta: prorrogação até 04/10/2021 do prazo para cumprimento das obrigações prévias à assinatura dos contratos de concessão dos blocos Sul e Central",
+   "tema": [
+    "concessão de aeroportos",
+    "6ª rodada de concessões",
+    "prorrogação de prazo",
+    "pandemia",
+    "extrapauta"
+   ],
+   "relator": "Ricardo Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Comissão especial de licitação viu viabilidade; pandemia justifica a dilação; item 6.1 do edital dá competência à Diretoria.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova a prorrogação",
+     "ts": "1:43:15",
+     "confianca": "alta",
+     "justificativa": "Justificativa do adjudicatário válida e legítima diante da pandemia; extensão não causa impacto relevante no cronograma."
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:45:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:45:05",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: nomes de interessados e valores podem estar errados.",
+  "Presidente da sessão não é nomeado de forma clara; inferido como Ricardo Catanant (presidente substituto, relator dos itens 2 a 6 e 13) pelo mandatos.json; votos dele como seguidor têm confiança media.",
+  "Autoria do pedido de vista nos itens 2 e 6 inferida pela ordem de votação (Tiago Pereira no item 2; Benevides no item 6), confiança baixa; não há evidência clara.",
+  "Nome do relator Benevides aparece como Rogério Benevente/Benevides na legenda; mantido o nome canônico Benevides.",
+  "Número do processo SEI não aparece na legenda; campo vazio.",
+  "Item 1 (referendo): Bloco Norte, concessionária ligada ao grupo vencedor, nome incerto na legenda.",
+  "Falante Luiz Ricardo listado nos cabeçalhos da legenda é ruído da inferência; não foi identificado como diretor presente."
+ ]
+}

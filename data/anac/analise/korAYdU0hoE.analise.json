@@ -1,0 +1,688 @@
+{
+ "meta": {
+  "video_id": "korAYdU0hoE",
+  "fonte": "legenda automática do YouTube; texto corrido sem marcadores internos; ts localizados em data/anac/transcricoes/korAYdU0hoE.json; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "2",
+  "data": "2022-02-01",
+  "formato": "videoconferência/híbrido (não explícito)",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Luiz Ricardo",
+   "Tiago Pereira",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "2ª Reunião Deliberativa de 2022, aberta às 15h19 e encerrada às 17h57 de 01/02/2022.",
+   "13 itens deliberados, todos aprovados por unanimidade; sem pedidos de vista.",
+   "Item 3 teve sustentação oral de César Augusto Guimarães Pereira (RIOgaleão), cerca de 0:14:30 a 0:26:20."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:08",
+   "processo": "",
+   "interessado": "ANAC (superintendência técnica; processo não identificado na legenda)",
+   "assunto": "Referendo de decisão do Diretor-Presidente (Decisão nº 506, de 12/01/2022): pedido de isenção de cumprimento de requisito de regulamento da ANAC (referência na legenda ilegível)",
+   "tema": [
+    "regulação normativa",
+    "isenção de requisito",
+    "referendo"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Decisão do Diretor-Presidente Juliano Noman referendada pela diretoria.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "voto favorável, referenda",
+     "ts": "0:01:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "concorda com a decisão",
+     "ts": "0:02:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "de acordo com a proposta do relator",
+     "ts": "0:02:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "de acordo",
+     "ts": "0:02:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator da decisão de referendo, mantém",
+     "ts": "0:01:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:02:32",
+   "processo": "",
+   "interessado": "Aeroportos Brasil Viracopos S.A. (concessionária do aeroporto de Viracopos)",
+   "assunto": "Recurso administrativo contra decisão da SRA que manteve a obrigação de pagar a parcela de contribuição fixa de 2020 ao FNAC (valor original cerca de R$ 185,9 milhões, vencimento 18/12/2020), com multa moratória de 2% e juros SELIC",
+   "tema": [
+    "aeroportos concessão",
+    "Viracopos",
+    "contribuição fixa / outorga",
+    "recurso administrativo",
+    "recuperação judicial",
+    "concessionária"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade; recurso conhecido e não provido",
+   "resumo_voto": "Relator: a recuperação judicial não suspende a exigibilidade da contribuição fixa (item 2.1 do Anexo 2, 2º termo aditivo; item 6.5 do plano de recuperação); sem violação à boa-fé nem à isonomia (caso de São Gonçalo do Amarante é distinto). Nega provimento.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:04:00",
+     "confianca": "alta",
+     "justificativa": "recuperação judicial não desonera pagamento da contribuição fixa; cobrança conforme contrato, sem ofensa a boa-fé objetiva ou isonomia"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:08:47",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:08:51",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:08:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha (implícito: presidente vota por último; unanimidade proclamada)",
+     "ts": "0:09:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:09:16",
+   "processo": "",
+   "interessado": "Concessionária do Aeroporto Internacional do Rio de Janeiro (RIOgaleão); sustentação oral de César Augusto Guimarães Pereira",
+   "assunto": "Recurso administrativo contra indeferimento do pedido de revisão extraordinária do contrato (impactos de longo prazo da pandemia de covid-19, de 2020 a 2039; desequilíbrio alegado de cerca de R$ 4,15 bilhões na data-base, valor presente maior segundo a legenda)",
+   "tema": [
+    "aeroportos concessão",
+    "Galeão",
+    "reequilíbrio econômico-financeiro",
+    "covid-19",
+    "matriz de riscos / risco de demanda",
+    "recurso administrativo",
+    "sustentação oral"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade; recurso conhecido e não provido",
+   "resumo_voto": "Relator: pandemia é caso fortuito/força maior, mas o risco de demanda é da concessionária (cláusulas 5.4.3 e 5.6 do contrato); impactos de longo prazo não são quantificáveis com fiabilidade; decisão motivada com base em parecer da Procuradoria; pedido restrito ao biênio 2021/2022 segue em separado (Res. 528/2019).",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:26:44",
+     "confianca": "alta",
+     "justificativa": "risco de demanda alocado à concessionária; impossibilidade de quantificar o efeito de longo prazo; sem nulidade na decisão recorrida"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:47:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:47:08",
+     "confianca": "alta",
+     "justificativa": "parabeniza a análise: não é mera impossibilidade de cálculo, há conflito entre riscos da matriz; pedido transferiria risco de demanda de 19 anos ao poder concedente"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "de acordo, nega provimento",
+     "ts": "0:48:13",
+     "confianca": "media",
+     "justificativa": "não há instrumentos no contrato que permitam outra decisão"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:48:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:49:31",
+   "processo": "",
+   "interessado": "Superintendência de Padrões Operacionais (SPO)",
+   "assunto": "Proposta de resolução sobre exploração de serviços aéreos por empresas brasileiras (substitui Res. 377/2016, aparentemente Res. 377) e alteração do Regimento Interno, em razão da MP 1.089/2021 e da Lei 13.842/2019; dispensa de consulta pública e AIR, vigência imediata",
+   "tema": [
+    "regulação normativa",
+    "empresas aéreas / outorga",
+    "simplificação regulatória",
+    "medida provisória"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator: dispensa de consulta pública e AIR justificada pela urgência decorrente de MP; vigência na publicação (Decreto 10.139/2019, art. 4º); pede revisão e simplificação após a conversão da MP e posterior avaliação de resultado regulatório.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "0:54:00",
+     "confianca": "alta",
+     "justificativa": "urgência da MP justifica dispensa de CP/AIR e vigência imediata"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:54:36",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:54:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator; parabeniza",
+     "ts": "0:54:46",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha (implícito: presidente vota por último; unanimidade proclamada)",
+     "ts": "0:55:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:55:08",
+   "processo": "",
+   "interessado": "Superintendência de Regulação Econômica de Aeroportos (SRA)",
+   "assunto": "Proposta de resolução que estabelece procedimentos e definições para acompanhamento e controle dos bens integrantes das concessões aeroportuárias federais (consulta pública nº 4/2021)",
+   "tema": [
+    "aeroportos concessão",
+    "bens reversíveis",
+    "regulação normativa",
+    "consulta pública"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator aprova com alteração de redação do art. 25 (penalidades às concessionárias conforme contratos, em vez de aos administradores), retirada de referências a contratos de transição operacional e ajustes da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova com ajuste no art. 25",
+     "ts": "0:58:30",
+     "confianca": "alta",
+     "justificativa": "aprimoramento do controle de bens reversíveis, eficiência de investimentos; contribuições da CP incorporadas"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:00:07",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator, incluída a alteração do art. 25",
+     "ts": "1:00:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:00:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha (implícito: presidente vota por último; unanimidade proclamada)",
+     "ts": "1:00:22",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:00:33",
+   "processo": "",
+   "interessado": "Assessoria de Segurança Operacional (ASSOP)",
+   "assunto": "Instauração de consulta pública (60 dias) de duas propostas: política de proteção de dados e informações de segurança operacional e programa de notificação de desvios (relatos voluntários)",
+   "tema": [
+    "segurança operacional",
+    "regulação normativa",
+    "consulta pública",
+    "regulação responsiva",
+    "SGSO / PSOE"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator: propostas do projeto 4 do PIS-ANAC (Anexo 19 da OACI), cultura justa; participação inicial limitada a organizações certificadas; proteção não alcança dolo, negligência grave ou crime.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova consulta pública de 60 dias",
+     "ts": "1:08:00",
+     "confianca": "alta",
+     "justificativa": "normativos alinhados à cultura justa e à regulação responsiva"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator, com sugestão",
+     "ts": "1:08:40",
+     "confianca": "alta",
+     "justificativa": "pede mala direta aos regulados para ampliar a participação na consulta pública"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator e a sugestão do diretor Luiz Ricardo",
+     "ts": "1:09:41",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:09:52",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator; concorda com sugestões de ampla divulgação",
+     "ts": "1:10:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:10:20",
+   "processo": "",
+   "interessado": "Superintendência de Aeronavegabilidade",
+   "assunto": "Emenda 01 ao RBAC 38 (requisitos para emissões de CO2 de aviões), alinhada à emenda 1 ao Volume 3 do Anexo 16 da OACI; consulta pública anterior sem contribuições",
+   "tema": [
+    "segurança / certificação",
+    "meio ambiente",
+    "RBAC",
+    "regulação normativa"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator: atualização harmoniza o regulamento com a OACI (CAEP/11), impacto mínimo econômico e maior clareza ambiental.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova",
+     "ts": "1:15:00",
+     "confianca": "alta",
+     "justificativa": "atualização alinhada a práticas internacionais; impacto mínimo"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:15:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:15:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:15:28",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha (implícito: presidente vota por último; unanimidade proclamada)",
+     "ts": "1:15:33",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:15:46",
+   "processo": "",
+   "interessado": "TBA - Tecnologia Brasileira de Aeronáutica Ltda (organização de manutenção, COM 9212-01 ANAC)",
+   "assunto": "Recurso administrativo contra decisão da SPO: multa de R$ 50 mil e suspensão do certificado de organização de manutenção por 180 dias (cinco autos de infração por declarar reparo e renovação do CA em aeronave PT-ETI, ao passo que o serviço fora feito em outra aeronave, com série adulterada)",
+   "tema": [
+    "fiscalização e sanções",
+    "organização de manutenção",
+    "aeronavegabilidade",
+    "recurso administrativo",
+    "multa e suspensão"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade; recurso conhecido e não provido",
+   "resumo_voto": "Relator: nega provimento; mantém multa e suspensão de 180 dias e acrescenta, como condição de retorno, a substituição do gestor responsável/RT e do gestor do SGSO (prerrogativa do RBAC 145); violação do dever de lealdade e boa-fé.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, conhece e nega provimento (com condição adicional)",
+     "ts": "1:33:36",
+     "confianca": "alta",
+     "justificativa": "falsificação de registros e uso de aeronave distinta da reportada; inspeção preliminar deveria ter identificado a adulteração; empresa é responsável pelo seu sistema de qualidade; substituição de gestores"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha na íntegra",
+     "ts": "1:33:39",
+     "confianca": "alta",
+     "justificativa": "regulação responsiva não se confunde com tolerância a condutas contrárias à cultura de segurança"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:34:21",
+     "confianca": "alta",
+     "justificativa": "condutas inaceitáveis exigem maior rigor"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:35:35",
+     "confianca": "alta",
+     "justificativa": "inclinava-se à cassação, mas a medida proposta é justa e permite à empresa melhorar a governança"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:36:30",
+     "confianca": "media",
+     "justificativa": "também estava inclinado à cassação; considera proporcional a medida do relator"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:37:17",
+   "processo": "",
+   "interessado": "Francisco das Chagas e Silva Neto (aeronauta)",
+   "assunto": "Pedido de revisão contra multa de R$ 1.600 por incompatibilidade entre diário de bordo e caderneta individual de voo (CIV digital) do aeronauta; fato novo alegado: relatório de inquérito da Polícia Federal",
+   "tema": [
+    "fiscalização e sanções",
+    "aeronautas",
+    "pedido de revisão",
+    "multa"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade; revisão conhecida, sem provimento",
+   "resumo_voto": "Relator: conhece o pedido pelo fato novo, mas nega provimento; mesmo se os voos fossem de 2018, o não registro na CIV digital permanece; multa mantida.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:42:30",
+     "confianca": "alta",
+     "justificativa": "relatório policial não altera a infração de não lançar as operações na CIV"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:43:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:43:04",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:43:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha (implícito: presidente vota por último; unanimidade proclamada)",
+     "ts": "1:43:12",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:43:39",
+   "processo": "",
+   "interessado": "Inframérica Concessionária do Aeroporto de Brasília S.A.",
+   "assunto": "Recurso contra decisão da diretoria (4ª RDE de 29/12/2021) que indeferiu termo aditivo de reprogramação da contribuição fixa de 2021 (Lei 13.499/2017; Portaria MInfra 139/2021)",
+   "tema": [
+    "aeroportos concessão",
+    "Brasília",
+    "contribuição fixa / outorga",
+    "reprogramação (reperfilamento)",
+    "recurso administrativo",
+    "covid-19"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade; recurso conhecido e não provido",
+   "resumo_voto": "Relator: prazo legal (18/12/2021) esgotado; pagamento parcial não quitou a metade não reperfilável; autorização prévia da Fazenda/Economia só em dezembro; indeferimento não altera o equilíbrio contratual (art. 5º da portaria).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:02:30",
+     "confianca": "alta",
+     "justificativa": "impossibilidade temporal e documental; sem violação à boa-fé; agência atuou com celeridade"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "2:03:01",
+     "confianca": "alta",
+     "justificativa": "parabeniza a equipe pela pesquisa documental"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha integralmente",
+     "ts": "2:03:41",
+     "confianca": "alta",
+     "justificativa": "decisão de dezembro cumpriu estritamente a regulação"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha integralmente",
+     "ts": "2:04:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha (implícito: presidente vota por último; unanimidade proclamada)",
+     "ts": "2:04:15",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "2:04:27",
+   "processo": "",
+   "interessado": "Aeroporto do Nordeste do Brasil S.A. (concessionária do aeroporto do Recife)",
+   "assunto": "Recurso contra o cálculo do Fator Q de 2020/2021 (decréscimo de 0,5230%) do aeroporto do Recife; pedido de Fator Q igual a zero no 3º reajuste tarifário e de efeito suspensivo",
+   "tema": [
+    "aeroportos concessão",
+    "Recife",
+    "Fator Q / qualidade de serviço",
+    "reajuste tarifário",
+    "recurso administrativo"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade; recurso conhecido e não provido",
+   "resumo_voto": "Relator: nega efeito suspensivo e provimento; Fator Q incide a partir do 3º reajuste por previsão contratual; flexibilizações da pandemia só adiaram a aferição e não afastam o fator.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:15:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "2:15:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "2:15:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator, com advertência à concessionária",
+     "ts": "2:15:50",
+     "confianca": "media",
+     "justificativa": "há diversas fontes de relatos de problemas no serviço do aeroporto; serve de alerta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "2:16:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "2:16:42",
+   "processo": "",
+   "interessado": "Assessoria de Segurança Operacional (ASSOP)",
+   "assunto": "Consulta pública (45 dias) de resolução que implementa o Programa de Reportes Mandatórios de Segurança Operacional (Portaria Conjunta 5.754/2021 ANAC/COMAER), com vacatio escalonada e cláusula de revisão (sunset) em até cinco anos",
+   "tema": [
+    "segurança operacional",
+    "regulação normativa",
+    "consulta pública",
+    "reportes mandatórios"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator: multas só após medidas preventivas, valores por natureza do prestador, sunset clause de 5 anos, transição dos reportes de falhas em serviço (RBAC 121/135/145) para sistema unificado; pede ampla divulgação da consulta.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova consulta pública de 45 dias",
+     "ts": "2:25:27",
+     "confianca": "alta",
+     "justificativa": "construir cultura justa de reporte; aplicar sanção só excepcionalmente"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "2:25:31",
+     "confianca": "alta",
+     "justificativa": "fortalecer a cultura justa; relaciona ao programa de relato voluntário"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "2:26:14",
+     "confianca": "media",
+     "justificativa": "amadurecimento conjunto entre regulador e regulados"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "2:26:43",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "2:26:48",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "2:27:00",
+   "processo": "",
+   "interessado": "Superintendência de Padrões Operacionais (SPO); empresas aéreas Azul, Gol e Latam (pedidos)",
+   "assunto": "Proposta de resolução que prorroga por 60 dias habilitações, certificados, averbações, treinamentos e exames de pessoal de operadores RBAC 121 com vencimento em janeiro e fevereiro de 2022 (variante Ômicron)",
+   "tema": [
+    "empresas aéreas",
+    "segurança operacional",
+    "covid-19",
+    "tripulantes",
+    "regulação normativa"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator aprova 60 dias (e não 90), mas exclui as condicionantes dos itens 3, 4 e 5 da alínea b do inciso 3 do art. 2º e o inciso do desconto de 60 dias na revalidação; pede publicação imediata.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, aprova com ajustes",
+     "ts": "2:35:40",
+     "confianca": "alta",
+     "justificativa": "urgência da falta de tripulantes; condicionantes de aproximação e decolagem fogem ao planejamento das escalas; desconto do prazo contraria a regulação responsiva"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:36:10",
+     "confianca": "media",
+     "justificativa": "ação de apoio à retomada do setor; elogia a rapidez da área técnica"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator com as modificações",
+     "ts": "2:37:27",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha integralmente",
+     "ts": "2:37:35",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática deturpa nomes: «Rogério» e «Rogério Benedito» interpretados como Benevides; «Ricardo Catalã/Caetano» como Catanant; «Luis Ricardo», «Luiz de Castro» como Luiz Ricardo; «Thiago/Tiago Ferreira» como Tiago Pereira; «Juliano Numa» como Noman. Mapeamento por inferência.",
+  "Presidente da sessão e último a votar: Juliano Noman (Diretor-Presidente em 2022, conforme mandatos.json); seus votos nos itens 2, 4, 5, 7, 9 e 10 são inferidos da proclamação de unanimidade (confiança baixa).",
+  "Item 13: o voto de Benevides não aparece de forma identificável na legenda; só Luiz Ricardo (relator), Tiago Pereira, Catanant e Noman constam. Resultado é unanimidade.",
+  "Item 1: número do processo e requisito isentado ilegíveis na legenda. Itens 2 a 13 sem número de processo na fala.",
+  "Valores em reais e números de resoluções/pareceres vêm da legenda e podem estar errados; no item 4 a resolução substituída (nº 377/2016) é dedução."
+ ]
+}

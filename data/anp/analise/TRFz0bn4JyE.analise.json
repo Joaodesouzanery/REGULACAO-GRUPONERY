@@ -1,0 +1,37 @@
+{
+ "meta": {"video_id": "TRFz0bn4JyE", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de quem só acompanha o relator são aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "64 (extraordinária)",
+  "data": "2022-11-09",
+  "formato": "reunião extraordinária de diretoria colegiada, sessão administrativa",
+  "presidente_da_sessao": "Saboia (Diretor-Geral Rodolfo Saboya)",
+  "diretores_presentes": ["Cláudio Jorge", "Daniel Maia", "Fernando Moura", "Saboia"],
+  "ausentes": [],
+  "observacoes": ["Um único item, administrativo: primeiro aditivo ao contrato 9.033/2021 com a Base Tecnologia da Informação S.A.", "Aprovado por unanimidade (4 votos).", "Cláudio Jorge pediu registro em ata para incluir o processo no PAINT 2023."]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:03:12",
+   "processo": "48610.204424/2021",
+   "interessado": "Base Tecnologia da Informação S.A.; Superintendência de Tecnologia da Informação (STI)",
+   "assunto": "Primeiro aditivo ao contrato 9.033/2021 com a Base Tecnologia da Informação S.A. para serviços de análise de requisitos, sistemas e processos: prorroga a vigência por até 12 meses (10/11/2022 a 10/11/2023)",
+   "tema": ["contrato administrativo", "tecnologia da informação", "prorrogação contratual", "institucional"],
+   "relator": "Saboia",
+   "resultado": "aprovado por unanimidade (4 votos)",
+   "resumo_voto": "Prorrogação aprovada pelo prazo necessário a nova contratação, considerando processo sancionador aberto, cláusula de rescisão amigável com aviso de 30 dias, nova licitação iniciada e essencialidade dos serviços.",
+   "votos": [
+    {"diretor": "Saboia", "voto": "relator, aprova a prorrogação", "ts": "0:09:00", "justificativa": "processo sancionador já aberto; aditivo inclui rescisão amigável; nova contratação iniciada; serviços essenciais, evitando prejuízo e resguardando o interesse público", "confianca": "media"},
+    {"diretor": "Fernando Moura", "voto": "acompanha o relator", "ts": "0:09:25", "justificativa": "manifesta acordo com a proposta apresentada", "confianca": "alta"},
+    {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "0:10:06", "justificativa": "as questões apontadas pela Procuradoria e pela SGA foram endereçadas e atendidas pela STI", "confianca": "alta"},
+    {"diretor": "Cláudio Jorge", "voto": "acompanha o relator, com registro", "ts": "0:10:33", "justificativa": "de acordo; pediu registro em ata de que o processo seja incluído no PAINT 2023 para verificação e recomendações sobre controle de contratações, renovações e fiscalização de contratos", "confianca": "alta"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: números, valores e nomes podem estar errados (o valor total do contrato está truncado na legenda e foi omitido).",
+  "Presidente da sessão citado como Rodolfo Saboya na legenda; mapeado para «Saboia» da lista do config. Foi ele o relator e votou primeiro, ts do voto aproximado (confiança media).",
+  "Minutos de quem só acompanha o relator são aproximados."
+ ]
+}

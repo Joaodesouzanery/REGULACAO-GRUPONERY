@@ -1,0 +1,319 @@
+{
+ "meta": {
+  "video_id": "NPvP9_5HRww",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "871",
+  "data": "2023-04-13",
+  "formato": "presencial/transmitida pelo YouTube",
+  "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente, inferido por mandatos.json)",
+  "diretores_presentes": [
+   "Veronica Sánchez",
+   "Ana Carolina Argolo",
+   "Mauricio Abijaodi",
+   "Filipe Sampaio"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "871ª Reunião Deliberativa Ordinária, 13/04/2023 (título do vídeo traz 14/04). Ata da 870 aprovada. 6 itens: 1 retirado de pauta, 5 aprovados. Ao final, balanço de um ano da gestão da diretoria (posse em 13/04/2022) e fala do procurador-geral; sem deliberação."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:15:44",
+   "processo": "488",
+   "interessado": "SRE (Superintendência de Regulação de Usos de Recursos Hídricos)",
+   "assunto": "Ato normativo sobre procedimentos para revogação/suspensão de outorga de direito de uso de recursos hídricos com finalidade de irrigação (inatividade por três anos e não início/conclusão do empreendimento; art. 15, II, Lei 9.433/97 e art. 5º, I e II, Lei 9.984/2000); voto-vista após consulta pública nº 6",
+   "tema": [
+    "outorga",
+    "revogação de outorga por inatividade",
+    "irrigação",
+    "regulação normativa (resolução, consulta pública)"
+   ],
+   "relator": "Filipe Sampaio",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Mauricio Abijaodi, que pedira vista na reunião 870, informa que a norma ainda precisa de amadurecimento conceitual e de nova rodada com a área técnica e propõe retirar o item; os colegas concordam e a presidente declara retirado para deliberação posterior.",
+   "votos": [
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "voto-vista não apresentado; propõe retirada de pauta",
+     "ts": "0:17:30",
+     "justificativa": "tinha voto-vista pronto com quadro comparativo, mas após conversas com as áreas entende que questões conceituais de mérito (combinação das duas leis) exigem amadurecimento e nova discussão",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "concorda com a retirada de pauta",
+     "ts": "0:21:30",
+     "justificativa": "99% da minuta já alinhada com a área técnica; restam poucos ajustes; posterga a deliberação para a semana seguinte",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "concorda com a retirada de pauta",
+     "ts": "0:21:00",
+     "justificativa": "acha que o ideal é retirar para amadurecer a norma (atribuição da fala incerta)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "põe em votação a proposta de retirada e declara o item retirado",
+     "ts": "0:22:41",
+     "justificativa": "busca clareza e transparência nos procedimentos de suspensão de outorgas",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:22:57",
+   "processo": "0193/2020",
+   "interessado": "Leonardo Rodrigues da Rocha, Bruno Rodrigues da Rocha e Lucy Gouveia Dias; barramento no Rio Pardo, Indaiabira (MG)",
+   "assunto": "Outorga de direito de uso de recursos hídricos para barramento (reservatório) no Alto Pardo, bacia do Rio Pardo, conforme marco regulatório (Res. ANA 101/2021)",
+   "tema": [
+    "outorga",
+    "barramento",
+    "marco regulatório Rio Pardo",
+    "irrigação"
+   ],
+   "relator": "Mauricio Abijaodi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a emissão da outorga conforme minuta, mas diverge da área técnica quanto à vigência: em vez de 35 anos, até 31/03/2033, alinhada à outorga de irrigação (10 anos) concedida na reunião anterior.",
+   "votos": [
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "relator, aprova a outorga com vigência até 2033 (diverge do prazo de 35 anos da área técnica)",
+     "ts": "0:34:55",
+     "justificativa": "barramento existente desde 2014 e regularizável pelo art. 9º, §2º da Res. 101/2021; vincula o prazo à outorga de irrigação que o motiva",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha o relator",
+     "ts": "0:38:04",
+     "justificativa": "acompanha o voto do relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "acompanha o relator",
+     "ts": "0:38:10",
+     "justificativa": "acompanha o relator",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o relator, com ressalva de preferir 35 anos",
+     "ts": "0:40:00",
+     "justificativa": "tende a concordar com o prazo técnico de 35 anos por economia administrativa, mas não faz voto divergente diante da posição dos colegas",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:40:40",
+   "processo": "082/2017",
+   "interessado": "Imobiliária Campos Verdes Ltda.; captação no Rio Itaguari, Cocos (BA)",
+   "assunto": "Revogação de ofício de outorga (Res. 1.103/2017) por ausência de uso por três anos consecutivos e não implantação do empreendimento (irrigação, 1.500 ha)",
+   "tema": [
+    "outorga",
+    "revogação de outorga",
+    "inatividade",
+    "irrigação",
+    "fiscalização"
+   ],
+   "relator": "Mauricio Abijaodi",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Favorável à revogação de ofício pela inatividade, com ajuste da motivação para citar o art. 15 da Lei 9.433/97 combinado com o art. 5º, I da Lei 9.984/2000; bacia do Itaguari em criticidade hídrica e usuário notificado sem contestação.",
+   "votos": [
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "relator, aprova a revogação",
+     "ts": "0:49:02",
+     "justificativa": "bacia em criticidade; análise por satélite e dados de energia e CAR; usuário notificado e não se manifestou",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha o relator",
+     "ts": "0:49:40",
+     "justificativa": "acompanha o relator",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "acompanha o relator",
+     "ts": "0:49:45",
+     "justificativa": "acompanha o relator",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o relator (declara aprovado por unanimidade)",
+     "ts": "0:50:12",
+     "justificativa": "declara a matéria aprovada por unanimidade",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:50:43",
+   "processo": "4467/2022",
+   "interessado": "Cristiana Gutierrez; captação no Rio Verde Grande, Janaúba/Campo Azul (MG), 40 ha de milho",
+   "assunto": "Alteração de ofício de outorga (Res. 1.132/2015) para adequação ao marco regulatório do Verde Grande (Res. 52 e 61/2018), subsistema Médio Superior; redução de 24% do volume anual; vigência até 31/12/2031",
+   "tema": [
+    "outorga",
+    "alteração de ofício",
+    "marco regulatório Verde Grande",
+    "irrigação"
+   ],
+   "relator": "Ana Carolina Argolo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Favorável à alteração de ofício conforme parecer técnico 1772/2022; a usuária tem poço profundo alternativo.",
+   "votos": [
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "relator, aprova a alteração de ofício",
+     "ts": "1:05:00",
+     "justificativa": "pareceres técnicos favoráveis; balanço hídrico; usuária tem sistema alternativo de captação (poço)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "acompanha a relatora",
+     "ts": "1:05:40",
+     "justificativa": "elogia a sensibilidade do relato e o princípio da igualdade (tratar desiguais de forma desigual)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "acompanha a relatora",
+     "ts": "1:08:40",
+     "justificativa": "concorda e reforça que a agência deve prever situações excepcionais",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha a relatora",
+     "ts": "1:08:45",
+     "justificativa": "defende que a norma sobre suspensão de outorgas observe particularidades e aproxime a agência dos usuários",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:50:43",
+   "processo": "4470/2022",
+   "interessado": "Valdivino Martins da Rocha; captação no Rio Verde Grande, Janaúba (MG), 2 ha de hortaliças",
+   "assunto": "Alteração de ofício de outorga (Res. 1.132/2015) ao marco regulatório do Verde Grande; área técnica propunha redução de cerca de 65% do volume anual",
+   "tema": [
+    "outorga",
+    "alteração de ofício",
+    "marco regulatório Verde Grande",
+    "agricultura de subsistência"
+   ],
+   "relator": "Ana Carolina Argolo",
+   "resultado": "aprovado por unanimidade (manutenção da outorga original, contra a proposta da área técnica)",
+   "resumo_voto": "Contrária à alteração de ofício proposta pela SRE: mantém as características da outorga de 2015, sobretudo volumes mensais, e determina ajuste da minuta.",
+   "votos": [
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "relatora, contrária à alteração de ofício proposta pela SRE (mantém a outorga original)",
+     "ts": "1:05:00",
+     "justificativa": "propriedade de 2 ha, agropecuária de subsistência, usuário idoso sem acesso ao sistema Regula; redução de 65% desproporcional e manutenção não prejudica o balanço hídrico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "acompanha a relatora",
+     "ts": "1:05:40",
+     "justificativa": "concorda com o tratamento da exceção",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "acompanha a relatora",
+     "ts": "1:08:40",
+     "justificativa": "uso insignificante, sem impacto na bacia; é preciso prever mecanismos para não penalizar pessoas em subsistência",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha a relatora",
+     "ts": "1:08:45",
+     "justificativa": "declara os itens 4 e 5 aprovados por unanimidade",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:09:50",
+   "processo": "1396/2023",
+   "interessado": "SPP (Superintendência de Planos, Programas e Projetos); unidades da Federação",
+   "assunto": "Resolução que institui o Pacto pela Governança da Água, com adesões das UFs por termo padrão, sem nova apreciação da Diretoria (mesmo rito do Programa Monitor de Secas)",
+   "tema": [
+    "institucional",
+    "pacto pela governança da água",
+    "cooperação federativa",
+    "regulação normativa (resolução)",
+    "recursos hídricos"
+   ],
+   "relator": "Ana Carolina Argolo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a minuta de resolução e do termo de adesão, com ajustes de forma, ortografia e vigência (Decreto 10.139/2019); adesões seguem o rito do Monitor de Secas, sem repasse de recursos.",
+   "votos": [
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "relatora, aprova com ajustes de forma",
+     "ts": "1:20:00",
+     "justificativa": "ato administrativo interno, sem AIR nem consulta pública; PFE recomendou ajustes já incorporados; integra programas da ANA com as UFs",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "acompanha a relatora",
+     "ts": "1:25:39",
+     "justificativa": "favorável inclusive aos ajustes; aproxima a ANA dos estados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "acompanha a relatora",
+     "ts": "1:27:00",
+     "justificativa": "adere ao voto e aos ajustes; o pacto consolida 23 anos de trabalho da agência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha a relatora",
+     "ts": "1:29:29",
+     "justificativa": "pacto traz integração e colaboração com os 27 entes federados",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "1",
+   "processo": "488",
+   "motivo": "retirado de pauta por proposta de Mauricio Abijaodi (voto-vista) para amadurecer a norma com a área técnica",
+   "ts": "0:22:41"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados.",
+  "Presidente da sessão não nomeado na legenda: atribuído a Veronica Sánchez (Diretora-Presidente em 13/04/2023 segundo mandatos.json), confiança media; a legenda rotula quase todo o texto como Filipe Sampaio, o que é erro de falante.",
+  "Votos de seguidores e a ordem dos diretores que falam nos itens 1, 4 e 5 são inferidos; ts aproximados.",
+  "Data: sessão em 13/04/2023 (abertura); a fala final diz 3 de abril por erro de legenda; título do vídeo indica 14/04.",
+  "Item 1: relator Filipe Sampaio e voto-vista de Mauricio Abijaodi (reunião 870) inferidos do texto.",
+  "Balanço de um ano de gestão não é deliberação e não foi registrado como item."
+ ]
+}

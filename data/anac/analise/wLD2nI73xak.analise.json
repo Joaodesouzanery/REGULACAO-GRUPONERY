@@ -1,0 +1,35 @@
+{
+  "meta": {"video_id": "wLD2nI73xak", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "13ª Reunião Deliberativa 2021", "data": "2021-06-29", "formato": "videoconferência",
+    "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+    "diretores_presentes": ["Juliano Noman", "Benevides", "Tiago Pereira", "Catanant"],
+    "ausentes": [],
+    "observacoes": ["Sessão iniciada às 16h03 e encerrada às 16h19 de 29/06/2021.", "Um único item deliberado (recurso administrativo, auto de infração 106/2015); Catanant declarou-se impedido."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:00",
+      "processo": "", "interessado": "Agriflor Aviação Agrícola Ltda",
+      "assunto": "Recurso administrativo contra decisão monocrática de 2ª instância no julgamento do auto de infração nº 106/2015 (notas fiscais de serviço aéreo sem discriminar nacionalidade e matrícula das aeronaves; multa de cerca de R$ 1,289 milhão por 224 infrações)",
+      "tema": ["fiscalização e sanções (multa, auto de infração)", "recursos administrativos", "aviação agrícola / serviços aéreos especializados"],
+      "relator": "Benevides", "resultado": "aprovado por unanimidade (Catanant impedido); recurso conhecido e provido, reformando a decisão de 2ª instância para multa única de R$ 7 mil",
+      "resumo_voto": "Relator conheceu o recurso (tempestivo pelo princípio da instrumentalidade) e deu provimento: manteve a infração, mas considerou a multa inicial excessiva e desproporcional ao porte da empresa, sem indício de dolo, má-fé ou risco à segurança de voo; a portaria 190/G5 foi revogada pela Res. 377/2016, que dispensou a exigência. Aplicou multa única de R$ 7 mil (patamar médio da tabela do anexo 2 da Res. 25/2008).",
+      "votos": [
+        {"diretor": "Benevides", "voto": "relator, aprova", "ts": "0:04:00", "justificativa": "Multa inicial excessiva e desproporcional; adequação entre meios e fins; ausência de dolo ou má-fé e de risco à segurança operacional; propõe multa única de R$ 7 mil.", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:08:30", "justificativa": "Acompanhou o voto do relator.", "confianca": "media"},
+        {"diretor": "Catanant", "voto": "impedido", "ts": "0:03:00", "justificativa": "Declarou-se impedido por ter atuado como superintendente em processos de primeira instância dessa natureza.", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:08:40", "justificativa": "Acompanhou o relator; resultado proclamado por unanimidade.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática muito ruidosa; valores (R$ 1,289 milhão, R$ 7 mil) e números de normas podem estar errados.",
+    "Número do processo não aparece na legenda.",
+    "Presidente da sessão e último voto atribuídos a Juliano Noman (Diretor-Presidente desde 05/11/2020, pelo mandatos.json), com confiança media; a legenda não o nomeia.",
+    "Diretor impedido, dito apenas como «diretor Ricardo» na legenda, identificado como Catanant (Ricardo Catanant) por inferência; confiança media.",
+    "O «diretor Thiago» que acompanha foi identificado como Tiago Pereira; ts dos votos de seguidores aproximados.",
+    "Secretária da sessão aparece como Gustavo Albuquerque/Ana Mota na legenda (nomes incertos)."
+  ]
+}

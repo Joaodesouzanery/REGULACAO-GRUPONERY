@@ -149,7 +149,7 @@ peso = lambda i: (3 if i in div else 0) + (2 if i in vist else 0) + (1 if re.sea
 REL = sorted([i for i in sorted(IT, key=peso, reverse=True) if peso(i) > 0 and i["data"] >= arg("--casos-desde", "2022-01-01")][:8], key=lambda i: i["data"], reverse=True)  # mais recentes primeiro (skill ordem-cronologica)
 GR, cur = [], []
 for i in REL:
-    if cur and len(VOT[cur[0]["id"]]) + len(VOT[i["id"]]) + len(intr(cur[0]) + intr(i)) // 120 > 8: GR.append(cur); cur = []
+    if cur and len(VOT[cur[0]["id"]]) + len(VOT[i["id"]]) + len(intr(cur[0]) + intr(i)) // 120 > 6: GR.append(cur); cur = []
     cur.append(i)
     if len(cur) == 2: GR.append(cur); cur = []
 if cur: GR.append(cur)
@@ -195,11 +195,15 @@ S.append(d.tecnica("05 · Base e atualização", "Fontes e atualização desta e
 if IT2:
     XT = arg("--extra-titulo", "Bloco adicional")
     S.append(d.tecnica("06 · " + XT, f"Processos mais recentes (desde {fmtd(arg('--extra-desde', '2025-06-01'))}), do mais novo para o mais antigo",
-             d.tabela(["Sessão", "Tema", "Interessados e assunto", "Relator", "Resultado"], [[f"{fmtd(i['data'])} · {numr(i)}", E(grupo(i)), E(corte(intr(i), 70)) + "<br>" + E(corte(limpa(i["assunto"]), 130)), E(i["relator"] or "—"), E(corte(limpa(res(i)), 90))] for i in list(reversed(IT2))[:9]], ["11%", "16%", "45%", "11%", "17%"]), AG,
-             (f"{len(IT2)} itens no período (todos mostrados)." if len(IT2) <= 9 else f"{len(IT2)} itens no período; mostrados os 9 mais recentes.")))
+             d.tabela(["Sessão", "Tema", "Interessados e assunto", "Relator", "Resultado"], [[f"{fmtd(i['data'])} · {numr(i)}", E(grupo(i)), E(corte(intr(i), 70)) + "<br>" + E(corte(limpa(i["assunto"]), 130)), E(i["relator"] or "—"), E(corte(limpa(res(i)), 90))] for i in list(reversed(IT2))[:7]], ["11%", "16%", "45%", "11%", "17%"]), AG,
+             (f"{len(IT2)} itens no período (todos mostrados)." if len(IT2) <= 7 else f"{len(IT2)} itens no período; mostrados os 7 mais recentes.")))
     for i in [x for x in reversed(IT2) if DES[x["id"]] != "pendente" or DEP.get(x["id"])][:3]:
         rows = [[f"<b>{E(v['diretor'])}</b>", E(rot(v) or ""), (f'<i>«{E(corte(semnome(v["trecho"]), 80))}»</i> <a href="{mapa_tema.link(i["video_id"], v["ts"] or i["ts"], v["trecho_t"])}">▶ minuto</a>' if v["trecho"] else "—")] for v in VOT[i["id"]] if rot(v)]
         S.append(d.tecnica("06 · " + XT, "Decisões mais recentes e o voto de cada diretor", f'<h3>{fmtd(i["data"])} · {numr(i)}, item {E(str(i["item"]))} · {E(grupo(i))}</h3><p><b>Interessados:</b> {E(corte(intr(i), 160))}<br><b>Em julgamento:</b> {E(corte(limpa(i["assunto"]), 220))}<br><b>Decisão:</b> {E(corte(limpa(res(i)), 200))}</p>'
                            + d.tabela(["Diretor", "Voto", "Fala no minuto (legenda automática)"], rows, ["18%", "18%", "64%"]), AG, "Quem só acompanhou aparece com o trecho da proclamação; o minuto desses votos é aproximado."))
 S.append(d.fim("Dossiê feito só com fontes públicas: reuniões gravadas da diretoria, pautas, Diário Oficial e páginas oficiais da agência.", "Grupo Nery · inteligência regulatória", KIT["capa"]))
+_blocos = [("Quem decide", "Diretoria em exercício, mandato e minibio"), ("Processos", "Itens por tema e ano, mais recentes primeiro"),
+           ("Decisões", "Divergência, vista, recurso e regra nova"), ("Como a diretoria vota", "Voto de cada diretor nos itens da entidade"),
+           ("Base e atualização", "Até que reunião a base vai e o que está em processamento")] + ([(arg("--extra-titulo", "Bloco adicional"), "Processos e decisões mais recentes")] if IT2 else [])
+S.insert(1, d.conteudo(_blocos, KIT["divisores"][0] if KIT.get("divisores") else KIT["capa"]))
 print(d.documento(S, TIT, f"{OUT}/dossie"), len(S), "páginas")

@@ -1,0 +1,59 @@
+{
+  "meta": {"video_id": "vmTBaMmHCeM", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:12:27); ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "864", "data": "2023-01-31", "formato": "presencial",
+    "presidente_da_sessao": "Mauricio Abijaodi (Diretor-Presidente substituto)",
+    "diretores_presentes": ["Mauricio Abijaodi", "Filipe Sampaio", "Vitor Saback"],
+    "ausentes": [],
+    "observacoes": ["Reunião deliberativa ordinária aberta com quórum; ata anterior dispensada e aprovada; sem itens extrapauta nem sustentação oral.", "3 itens deliberados, todos por unanimidade.", "Encerrada às 4h05 (horário falado na legenda)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:20:00",
+      "processo": "1076/2021", "interessado": "ANEEL; Enebras Projetos e Usinas Hidrelétricas Ltda. (PCH Peixe)",
+      "assunto": "Declaração de Reserva de Disponibilidade Hídrica (DRDH) para a PCH Peixe (20 MW), rio Aporé, municípios de Aporé (GO) e Cassilândia (MS)",
+      "tema": ["outorga", "reserva de disponibilidade hídrica (DRDH)", "aproveitamento hidrelétrico / PCH", "segurança de barragens", "bacia do Rio Paraná"],
+      "relator": "Vitor Saback", "resultado": "aprovado por unanimidade (deferido)",
+      "resumo_voto": "Com base nas manifestações técnicas, favorável à emissão da DRDH para a PCH Peixe conforme minuta anexa; condicionantes sobre plano de uso do reservatório, proteção ou relocação da estrada Chapadão do Sul, monitoramento de sedimentos e cópia do parecer à ANEEL.",
+      "votos": [
+        {"diretor": "Vitor Saback", "voto": "relator, favorável à emissão da DRDH", "ts": "0:29:35", "justificativa": "fundamentado nas manifestações das áreas técnicas competentes", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:30:15", "justificativa": "registrou a preocupação com segurança de barragens e possíveis impactos em infraestruturas (rodovia MS-306) no estudo de remanso", "confianca": "alta"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator", "ts": "0:30:18", "justificativa": "declarou deferimento por unanimidade", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:30:41",
+      "processo": "0309/2013", "interessado": "Superintendência de Regulação de Uso de Recursos Hídricos (SRU)",
+      "assunto": "Proposta de atos normativos sobre emissão de outorga de direito de uso de recursos hídricos (Outorga 4.0): quatro resoluções, com dispensa de AIR e de consulta pública",
+      "tema": ["outorga", "regulação normativa", "dispensa de AIR e consulta pública", "liberdade econômica / licenciamento 4.0", "sistema Regla", "níveis de risco"],
+      "relator": "Vitor Saback", "resultado": "aprovado por unanimidade (mérito; consolidação em ato único e retorno à Diretoria depois)",
+      "resumo_voto": "Favorável ao mérito das quatro resoluções (procedimentos, classificação de risco, usos insignificantes, obrigações do outorgado), com dispensa de AIR e consulta pública; determina que a SGI/tecnologia atualize o sistema e que o processo retorne para aprovação final das resoluções consolidadas em ato único junto com a norma de inatividade, com vigência prevista para 03/07/2023.",
+      "votos": [
+        {"diretor": "Vitor Saback", "voto": "relator, aprova o mérito", "ts": "0:55:15", "justificativa": "desburocratização, redução de prazos e custo regulatório; consolidação de normas em ato único sem alterar o mérito", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator com os ajustes solicitados", "ts": "0:57:44", "justificativa": "parabenizou a coordenação e a transversalidade do processo; reforçou a visão do usuário", "confianca": "alta"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator", "ts": "1:01:09", "justificativa": "anunciou aprovação por unanimidade", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "1:01:26",
+      "processo": "5264/2022", "interessado": "CODEVASF; MDR; estados CE, PB, PE, RN (PISF)",
+      "assunto": "Plano de Gestão Anual (PGA) do Projeto de Integração do Rio São Francisco com Bacias do Nordeste Setentrional (PISF) para 2023",
+      "tema": ["PISF / Projeto São Francisco", "plano de gestão anual", "operadora federal (Codevasf)", "outorga", "tarifa", "regulação normativa"],
+      "relator": "Mauricio Abijaodi", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova a minuta de resolução do PGA 2023 nos termos da minuta anexa, vigência a partir da publicação; limita a soma das vazões média e máxima de Pernambuco a 6,09 m3/s; autoriza a operadora federal a manter volume reservado para manutenção e testes; prazo de 60 dias para pedidos de vazões superiores; envio de ofícios aos estados; recomenda proposta de revisão da Resolução 2333/2017. Não acolheu a limitação das vazões apenas ao uso humano e dessedentação animal, devendo ampliar a discussão com os atores.",
+      "votos": [
+        {"diretor": "Mauricio Abijaodi", "voto": "relator, aprova a minuta do PGA 2023", "ts": "1:20:00", "justificativa": "área técnica atestou o conteúdo com ressalvas; necessidade de revisão da Resolução 2333/2017 e de início da operação comercial", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "1:31:01", "justificativa": "importância do PISF para a segurança hídrica do Nordeste e sustentabilidade financeira da operação", "confianca": "alta"},
+        {"diretor": "Vitor Saback", "voto": "acompanha o relator", "ts": "1:31:11", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "A legenda traz um único marcador de tempo; ts de itens e votos foram localizados em data/ana/transcricoes/vmTBaMmHCeM.json, aproximados. Os ts de início de item 1 (0:20:00) e do voto do relator no item 3 (1:20:00) e relator do item 3 sao estimativas.",
+    "Legenda automática grafa os nomes de forma variada (Victor sabac/sabach, Felipe, Maurício bijald); normalizados para Vitor Saback, Filipe Sampaio e Mauricio Abijaodi.",
+    "Quem preside a sessão (Mauricio Abijaodi, Diretor-Presidente substituto) é identificado pela fala; o item 3 é relatado por ele mesmo e, por isso, vota primeiro como relator.",
+    "Números do processo e da resolução, vazões e valores vêm da legenda e podem estar errados (ex.: Resolução 2333/2017 aparece como 233 e 2 3 3 3).",
+    "Votos de Mauricio Abijaodi nos itens 1 e 2 sao inferidos da declaração de resultado por unanimidade."
+  ]
+}

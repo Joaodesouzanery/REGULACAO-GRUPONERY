@@ -1,0 +1,647 @@
+{
+ "meta": {
+  "video_id": "7tY2TVXbnNs",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "5ª Reunião Deliberativa (2021)",
+  "data": "2021-03-09",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente, inferido)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Tiago Pereira",
+   "Botelho",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Encerrada às 16h59.",
+   "13 itens: 1 voto-vista coletivo, 10 pautados (um retirado), 2 extrapauta.",
+   "Sustentação oral no item 9."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:55",
+   "processo": "processo nº 00066.001002/2020-41 (número lido com erros pela legenda)",
+   "interessado": "Flyer Indústria Aeronáutica Eireli",
+   "assunto": "Voto-vista coletivo (Tiago Pereira e Juliano Noman): pedido de reconsideração sobre prorrogação do prazo de pagamento da TFAC (taxa de fiscalização da aeronavegabilidade civil) e uso da contrapartida do programa de fomento à certificação de projetos de aeronaves (IBR 2020)",
+   "tema": [
+    "certificação de aeronaves",
+    "recursos administrativos",
+    "aeronavegabilidade",
+    "taxas / TFAC",
+    "programa de fomento"
+   ],
+   "relator": "Catanant (relator original)",
+   "resultado": "voto-vista coletivo aprovado, com as recomendações de Tiago Pereira",
+   "resumo_voto": "Empresa desistiu do pedido de uso da contrapartida e da prorrogação; perda de objeto e arquivamento. Pedido de isenção de requisito do RBAC 21 para oito aeronaves prontas vai a processo próprio, com recomendação de a área técnica avaliar solução amigável, validar informações e firmar compromisso de não repetição.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "voto-vista: perda de objeto, arquivamento; recomenda solução amigável para as 8 aeronaves",
+     "ts": "0:01:39",
+     "confianca": "alta",
+     "justificativa": "acolhe sugestão da área técnica de arquivar por perda de objeto; situação pode afetar terceiros de boa-fé que compraram as aeronaves; contexto excepcional; exige validação das informações e compromisso de não repetição"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator / voto-vista",
+     "ts": "0:04:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "relator original; acompanha o voto-vista",
+     "ts": "0:05:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "voto-vista coletivo, concorda com recomendações de Tiago Pereira",
+     "ts": "0:05:16",
+     "confianca": "alta",
+     "justificativa": "coincide com o voto-vista de Tiago Pereira"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:05:29",
+   "processo": "não identificado",
+   "interessado": "Concessionária Inframerica (Aeroporto de São Gonçalo do Amarante/RN); Infraero",
+   "assunto": "Nova concessão (relicitação) para ampliação, manutenção e exploração do Aeroporto de São Gonçalo do Amarante: consulta pública de 45 dias e audiência pública virtual sobre minutas de edital, contrato e EVTEA",
+   "tema": [
+    "relicitação de aeroporto",
+    "concessão aeroportuária",
+    "consulta pública",
+    "audiência pública",
+    "Aeroporto de São Gonçalo do Amarante"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova consulta pública de 45 dias e audiência virtual, com ajustes: exclui obrigação de contratar pesquisa junto a usuários antes de cada RPC, retira itens de pacote tecnológico (7.1.2 a 7.1.7), mantém critérios de qualidade de serviço de aeroporto de médio porte sem fator Q, e fixa mínimo de 70% de passageiros processados em pontos de embarque (faixa 2).",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova",
+     "ts": "0:11:00",
+     "confianca": "alta",
+     "justificativa": "manter harmonização com o modelo da 6ª rodada; contrato menos prescritivo quanto a tecnologias; qualidade por sistema de registro e PQS"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:14:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:14:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:14:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:15:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:15:08",
+   "processo": "não identificado",
+   "interessado": "Infraero",
+   "assunto": "Segundo termo aditivo ao Termo de Ajustamento de Conduta (TAC) nº 02/2018 com a Infraero (certificação operacional de aeroportos)",
+   "tema": [
+    "TAC",
+    "termo de ajustamento de conduta",
+    "certificação operacional de aeroportos",
+    "fiscalização e sanções",
+    "Infraero"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ajusta prazos de etapas não vencidas, reduz multas diárias para etapas intermediárias, remove penalidade de cumprimento integral por atraso intermediário e exclui obrigações de Manaus e Curitiba (incluídos na 6ª rodada) e de aeroportos da 5ª rodada. Não admite alterar prazos já vencidos.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova",
+     "ts": "0:26:00",
+     "confianca": "alta",
+     "justificativa": "mudança de postura e transparência da Infraero; prazos vencidos não alteráveis por segurança jurídica; multas só para o futuro"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator, elogia a Infraero",
+     "ts": "0:26:30",
+     "confianca": "alta",
+     "justificativa": "parabeniza a mudança de comportamento da Infraero"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:27:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:27:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:27:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:27:43",
+   "processo": "não identificado",
+   "interessado": "SIA/área técnica (segurança da aviação civil)",
+   "assunto": "Proposta de emenda ao RBAC 107 (segurança da aviação civil contra atos de interferência ilícita, operador de aeródromo): consulta pública de 45 dias",
+   "tema": [
+    "segurança da aviação civil (AVSEC)",
+    "RBAC 107",
+    "consulta pública",
+    "auditoria USAP/OACI",
+    "regulação normativa"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Consulta pública de 45 dias limitada às recomendações da auditoria USAP-CMA da OACI (inspeção de carga e mala postal, segregação de requisitos, PSA, exercícios simulados); ajustes ligados ao projeto de remodelagem do serviço aéreo ficam para momento oportuno.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova",
+     "ts": "0:36:00",
+     "confianca": "alta",
+     "justificativa": "atender recomendações da auditoria da OACI e boas práticas internacionais"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:36:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator, incluindo a adequação ao projeto de remodelagem",
+     "ts": "0:36:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:36:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:36:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:36:55",
+   "processo": "auto de infração nº 4052/2018 (número aproximado pela legenda)",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso administrativo contra sanção por realizar 24 entrevistas de pesquisa de satisfação fora do plano aprovado (fevereiro/2018), qualidade de serviço (Res. 372/2015)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "qualidade de serviço aeroportuário",
+    "regulação responsiva",
+    "Aeroporto de Viracopos"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "recurso provido; sanção revogada e processo arquivado; unânime",
+   "resumo_voto": "Concessionária comunicou espontaneamente o erro, foi evento único em oito anos de concessão, sem vantagem auferida; regulação responsiva e ambiente colaborativo justificam revogar a advertência.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provê o recurso",
+     "ts": "0:46:50",
+     "confianca": "alta",
+     "justificativa": "boa-fé e transparência; evento único; sem vantagem; regulação responsiva"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:47:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:47:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:47:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:47:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:47:19",
+   "processo": "auto de infração nº 1943/2017 (aproximado)",
+   "interessado": "TAP Transportes Aéreos Portugueses S.A.",
+   "assunto": "Recurso à Diretoria contra multa de R$ 140 mil por alteração de voo com menos de 72 horas sem oferecer reacomodação ou reembolso (Res. 400/2016)",
+   "tema": [
+    "direitos do passageiro",
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "empresas aéreas"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "voto pelo provimento e arquivamento; votação dos demais pouco audível na legenda",
+   "resumo_voto": "Não há indício de recusa de reacomodação ou reembolso; houve reacomodação no voo do dia seguinte; resta uma única infração (aviso intempestivo), já objeto de outro auto cuja multa foi paga em 17/12/2019; revoga a decisão de 2ª instância e arquiva.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provê o recurso e arquiva",
+     "ts": "0:55:00",
+     "confianca": "alta",
+     "justificativa": "única infração já tratada em outro processo (multa paga); sem negativa de reacomodação"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "sem registro claro (manifestação sobre o processo)",
+     "ts": "0:56:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:56:40",
+   "processo": "não identificado",
+   "interessado": "Luis Cesar (interessado)",
+   "assunto": "Recurso administrativo contra decisões de segunda instância; retirado de pauta pelo relator com renovação do prazo de relatoria",
+   "tema": [
+    "recursos administrativos",
+    "retirado de pauta"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator pediu retirada e renovação do prazo de relatoria.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "retira de pauta",
+     "ts": "0:56:50",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:57:17",
+   "processo": "tema 17 da agenda regulatória 2019/2020",
+   "interessado": "SIA (gerenciamento do risco da fauna)",
+   "assunto": "Emenda ao RBAC 153 (gerenciamento do risco da fauna) e revogação do RBAC 164",
+   "tema": [
+    "gerenciamento do risco da fauna",
+    "RBAC 153",
+    "revogação do RBAC 164",
+    "regulação normativa",
+    "aeroportos",
+    "Voo Simples"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a emenda e revogação do RBAC 164; escalonamento por porte e risco, tabela de infrações e multas, redução estimada de 70% do custo total; recomenda à área técnica tratar com DECEA, CENIPA e SAC a ASA de 20 km (Lei 12.725/2012).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "1:07:00",
+     "confianca": "alta",
+     "justificativa": "reduzir estoque regulatório, proporcionalidade ao risco, Voo Simples"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:07:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:07:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator, cumprimenta a área técnica",
+     "ts": "1:07:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:07:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:07:51",
+   "processo": "não identificado",
+   "interessado": "GRU Airport S.A. (Aeroporto Internacional de Guarulhos); sustentação oral de Dr. Stênio (nome incerto)",
+   "assunto": "Recurso contra a decisão 215/2020 sobre revisão extraordinária do contrato 002/ANAC/2012 (covid-19): percentual de PCLD",
+   "tema": [
+    "reequilíbrio econômico-financeiro",
+    "revisão extraordinária",
+    "covid-19",
+    "concessão aeroportuária",
+    "recursos administrativos",
+    "sustentação oral",
+    "Aeroporto de Guarulhos"
+   ],
+   "relator": "Botelho",
+   "resultado": "não conhecido quanto ao mérito/negado provimento, mantida a decisão 215/2020; unânime",
+   "resumo_voto": "Argumentos já analisados; percentual de PCLD era elevado frente à média; valor poderá ser revisto na revisão do fluxo de caixa marginal de 2021, com ajuste das diferenças.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, nega provimento",
+     "ts": "1:21:00",
+     "confianca": "alta",
+     "justificativa": "sem elementos novos; incentivo à melhor estratégia da concessionária; revisão posterior do fluxo de caixa marginal"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:22:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator, observando que diferenças serão ajustadas na revisão",
+     "ts": "1:22:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:22:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:22:30",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:22:21",
+   "processo": "não identificado",
+   "interessado": "Concessionária do Aeroporto Internacional de Viracopos",
+   "assunto": "Recurso contra indeferimento de revisão extraordinária (contrato 003/ANAC/2012) por não implantação do trem de alta velocidade Rio-São Paulo-Campinas",
+   "tema": [
+    "reequilíbrio econômico-financeiro",
+    "revisão extraordinária",
+    "risco de demanda",
+    "trem de alta velocidade",
+    "concessão aeroportuária",
+    "Aeroporto de Viracopos"
+   ],
+   "relator": "Botelho",
+   "resultado": "conhecido e negado provimento; unânime, com Tiago Pereira impedido",
+   "resumo_voto": "Frustração de demanda é risco da concessionária (cláusula 5.4.3); sem restrição operacional (5.2.3); não é força maior (5.2.8), conforme parecer da PFE.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "impedido",
+     "ts": "1:26:04",
+     "confianca": "alta",
+     "justificativa": "declarou impedimento por ter sido superintendente na época dos contratos"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "relator, nega provimento",
+     "ts": "1:27:00",
+     "confianca": "alta",
+     "justificativa": "risco de demanda alocado à concessionária; fato previsível"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:29:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:29:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:29:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:29:54",
+   "processo": "tema 13 da agenda regulatória 2019/2020",
+   "interessado": "SPO (padrões operacionais) e SAR",
+   "assunto": "Emendas aos RBAC 43, 121 e 135 (manutenção de aeronaves por operadores aéreos; fim da dupla certificação), com vigência em 26/05",
+   "tema": [
+    "manutenção de aeronaves",
+    "RBAC 43/121/135",
+    "regulação normativa",
+    "Voo Simples",
+    "empresas aéreas"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Simplifica o modelo de certificação de manutenção das empresas aéreas, permitindo manutenção de frota própria sem nova certificação RBAC 145; vigência em 90 dias justificada.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova",
+     "ts": "1:36:00",
+     "confianca": "media",
+     "justificativa": "eficiência, uso de capacidade ociosa, mantém segurança operacional"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:37:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator, destaca ganhos para empresas",
+     "ts": "1:37:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:37:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:37:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12 (extrapauta 1)",
+   "ts": "1:37:40",
+   "processo": "não identificado",
+   "interessado": "Superintendência de segurança (AVSEC/controle de qualidade); operadores de aeródromo e aéreos",
+   "assunto": "Isenção e novo marco para contagem de prazos de atividades de controle de qualidade AVSEC previstas nos RBAC 107 e 108",
+   "tema": [
+    "segurança da aviação civil (AVSEC)",
+    "covid-19",
+    "RBAC 107",
+    "RBAC 108",
+    "regulação normativa",
+    "extrapauta"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dispensa as atividades de controle de qualidade que deveriam ter ocorrido em 2020 e fixa novo marco, evitando acúmulo e ônus sem ganho de segurança.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "1:40:00",
+     "confianca": "alta",
+     "justificativa": "prorrogações acumulariam atividades repetitivas sem ganho de segurança"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha a relatora/relator",
+     "ts": "1:42:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:42:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:42:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:42:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13 (extrapauta 2)",
+   "ts": "1:42:57",
+   "processo": "não identificado",
+   "interessado": "Aeroclube de Bragança Paulista",
+   "assunto": "Autorização operacional para exploração de serviço aéreo público especializado (instrução/adestramento) por cinco anos",
+   "tema": [
+    "autorização de serviço aéreo",
+    "aeroclube",
+    "extrapauta",
+    "aviação geral"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Requisitos cumpridos (Res. 377/2016, Portaria 606/2016); urgência pelo aeroclube estar com a operação fechada desde fevereiro.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "1:44:00",
+     "confianca": "alta",
+     "justificativa": "requisitos cumpridos; mitigar fechamento do aeroporto"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:46:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:46:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:46:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:46:28",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "7",
+   "motivo": "retirado pelo relator Tiago Pereira com renovação de prazo"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda muito ruim: números de processos e de autos de infração incertos ou omitidos.",
+  "Data pelo título do vídeo (2021-03-09); a fala de abertura soa como 29 de março, mas o título prevalece.",
+  "Nomes ditos como Rafael (Botelho), Rogério (Benevides) e Ricardo (Catanant) mapeados por inferência; o Botelho de 2021 pode não ser o da lista (mandato José Ricardo Botelho encerrou em 2020), mantido o nome da lista.",
+  "Presidente Juliano Noman inferido (relator do item 2 chamado diretor-presidente), voto por último com confiança media.",
+  "Item 1: voto de Benevides não identificado; votos de Botelho e Catanant aproximados.",
+  "Item 6: votação dos demais diretores ilegível na legenda; só o relator registrado.",
+  "Item 11: relator inferido como Botelho; nome do advogado do item 9 incerto (Stênio)."
+ ]
+}

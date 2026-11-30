@@ -1,0 +1,35 @@
+{
+  "meta": {"video_id": "U_L6wmjtLNM", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "3ª Reunião Deliberativa Extraordinária de 2021", "data": "2021-12-21", "formato": "presencial",
+    "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+    "diretores_presentes": ["Juliano Noman", "Luiz Ricardo", "Tiago Pereira", "Ricardo Bezerra"],
+    "ausentes": ["Catanant"],
+    "observacoes": ["Ausência justificada do diretor Ricardo Catanant (legenda: «Ricardo catalã»). Primeira reunião do diretor Luiz Ricardo (brigadeiro), recebido com boas-vindas.", "Último encontro do ano; sessão presencial, encerrada às 11h44 de 21/12/2021.", "Um único item deliberado, aprovado por unanimidade."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:02:34",
+      "processo": "", "interessado": "Superintendências de Regulação Econômica de Aeroportos e de Infraestrutura Aeroportuária; SAC; Procuradoria Federal junto à ANAC",
+      "assunto": "7ª rodada de concessões de aeroportos: aprovação do edital de leilão, minuta de contrato e anexos, e do relatório de contribuições da Consulta Pública nº 13/2021. Blocos Rio Minas (Santos Dumont, Jacarepaguá, Uberlândia, Montes Claros, Uberaba), Norte 2 (Belém, Macapá) e São Paulo/Mato Grosso do Sul/Pará (Congonhas, Campo de Marte, Campo Grande, Corumbá, Ponta Porã, Marabá, Parauapebas, Altamira, Santarém).",
+      "tema": ["aeroportos_concessoes", "desestatização de aeroportos", "7ª rodada de concessões", "consulta pública", "TCU"],
+      "relator": "Juliano Noman",
+      "resultado": "Aprovado por unanimidade",
+      "resumo_voto": "O relator votou pela aprovação do edital, da minuta de contrato e anexos, com ajuste nos itens 7.1.1 e 7.2.1 (meses de referência 47º a 58º da concessão para aferir capacidade de processamento de passageiros e bagagens, ligado à fase 1B de Congonhas e Santos Dumont), considerado ajuste meramente formal que dispensa nova análise da Procuradoria; aprovou o relatório de contribuições da CP 13/2021; documentos e estudos seguem ao TCU (art. 3º da IN 81/2018). Matriz de riscos: explicitado o não cabimento de reequilíbrio na hipótese de não internacionalização ou de não incremento de capacidade; diretriz do aeroporto de Campo Grande ajustada (pista de táxi de saída rápida para operações militares).",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, aprova", "ts": "0:07:08", "justificativa": "Etapa de participação social concluída, contribuições consolidadas, diretrizes complementares da SAC e manifestação de legalidade da Procuradoria; aprova edital, contrato e anexos com alteração do item 2.3 do voto, e o relatório da CP 13/2021.", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:07:57", "justificativa": "Concorda com o voto do relator; enaltece o trabalho das áreas técnicas e diz que se fecha um ciclo previsto na política de governo.", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:08:57", "justificativa": "Dez anos de programa de concessões; o edital representa o estado da arte de um modelo evoluído rodada a rodada; elogia as áreas técnicas e a Procuradoria.", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "0:09:53", "justificativa": "Fechamento de um ciclo de desestatização dos maiores aeroportos; modelo mais estável, com segurança jurídica e atrativo ao investidor; total acordo com o parecer do relator.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: nome do quarto votante aparece como «Rogério benefit»; atribuído a Ricardo Bezerra por exclusão (diretor da época) e pela referência a «Brigadeiro Luis Ricardo» como novo membro. Confiança media.",
+    "O falante «Tiago» foi atribuído a Tiago Pereira (diretor na data); confiança media.",
+    "Presidente da sessão não nomeado na legenda: inferido como Juliano Noman (Diretor-Presidente em 2020–2023, conforme config); a legenda marca o trecho inicial como {Luiz Ricardo}, mas é o presidente quem abre a sessão. A relatoria é dita como «diretor-presidente e Juliano Noman».",
+    "Ausente: Ricardo Catanant (legenda: «Ricardo catalã»), ausência justificada.",
+    "Número do processo não dito na transcrição; campo vazio. Minuto dos votos de seguidores aproximado."
+  ]
+}

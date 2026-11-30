@@ -1,0 +1,347 @@
+{
+ "meta": {
+  "video_id": "o-sgU4Vtvkw",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1097",
+  "data": "2022-08-05",
+  "formato": "híbrido (presencial e remoto)",
+  "presidente_da_sessao": "Rodolfo Saboia (Diretor-Geral)",
+  "diretores_presentes": [
+   "Saboia",
+   "Symone Araújo",
+   "Cláudio Jorge",
+   "Daniel Maia",
+   "Fernando Moura"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão com 6 itens; abertura com aprovação da ata e resoluções da RD 1096 e circuitos deliberativos, sem votos individuais registrados como item.",
+   "Item 1 (PA 449/2022, estoques de diesel S10) ocupou cerca de 2h40: relatora vencida por 3 x 2, aprovada a proposta do diretor-vista Fernando Moura.",
+   "Encerrada com a RD 1097 declarada encerrada às ~3:14 do vídeo (transmissão com atraso inicial por motivos técnicos)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:07:38",
+   "processo": "48610.215129/2022-82",
+   "interessado": "SDL - Superintendência de Distribuição e Logística; produtores e distribuidores de óleo diesel S10",
+   "assunto": "Proposta de Ação 449/2022: minuta de resolução que altera a Resolução ANP 53/2015 (formação de estoques em sobreaviso no abastecimento) e minuta de resolução sobre formação de estoques de óleo diesel S10 (setembro a novembro de 2022, 9 dias de estoque, market share de 8%); voto-vista divergente do diretor Fernando Moura (retorno da RD 1096)",
+   "tema": [
+    "abastecimento de combustíveis",
+    "estoques mínimos de óleo diesel S10",
+    "sobreaviso no abastecimento",
+    "regulação normativa (resolução, consulta e audiência pública 16/2022)",
+    "competência da agência (art. 8º, I, Lei 9.478/1997)",
+    "voto-vista"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "Proposta da relatora rejeitada por 3 votos a 2; aprovada a proposta alternativa do diretor Fernando Moura (voto-vista): monitoramento reforçado do diesel S10 por meio de novo comunicado de sobreaviso, sem aumento de estoques.",
+   "resumo_voto": "Relatora Symone Araújo propôs aprovar as duas minutas (estoque complementar de 9 dias em quinzenas, para agentes com ao menos 8% de mercado, com BL/produto em trânsito contabilizado), diante do risco de interrupção das importações (34% da demanda em 2021). Fernando Moura (vista) divergiu: cenário se acomodando, estoques voluntários altos, risco menor; propôs obrigações de informação (volumes contratados, partida de navios, paradas) e acompanhamento interno. Daniel Maia e Cláudio Jorge seguiram Fernando; Saboia seguiu a relatora. Daniel Maia propôs incorporar o dispositivo de armazenagem em bases de distribuidor por cessão de espaço, mas retirou a sugestão por questão de rito regulatório (resolução exige nova norma, não resolução de diretoria).",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova as duas minutas",
+     "ts": "0:44:02",
+     "justificativa": "Medida preventiva e temporária, no art. 8º, I da Lei do Petróleo; estoques existentes considerados, flexibilizações da consulta acatadas; reafirmou o voto integralmente ao final.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "voto-vista: diverge, apresenta proposta alternativa",
+     "ts": "1:01:03",
+     "justificativa": "Cenário internacional se moldando sem interrupção, refino acima do previsto e cargas em trânsito já cumpririam a obrigação; propõe monitoramento preditivo e obrigações de informação em novo comunicado de sobreaviso.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "diverge da relatora; vota com a proposta de Fernando Moura (com sugestão de incorporar armazenagem em bases, depois retirada)",
+     "ts": "1:04:54",
+     "justificativa": "Elogia o trabalho, mas vê incerteza sobre o cenário (interrupção total vs parcial), sobre o custo-benefício e sobre a competência da ANP para fixar estoque nesse contexto (estoque estratégico vs operacional); defende monitoramento e voltar ao tema com mais análises.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "diverge da relatora; de acordo com a alternativa de Fernando Moura",
+     "ts": "2:08:45",
+     "justificativa": "Segundo a nota técnica, os estoques já foram ampliados voluntariamente e os volumes em trânsito (25 a 40% dos estoques) são expressivos; medidas regulatórias não adequadas neste momento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:15:00",
+     "justificativa": "Situação anormal e inédita; regra atual de 3 a 5 dias insuficiente se não houver produto para importar; custo mitigado pelas flexibilizações; apenas monitorar não permite agir preventivamente (medidas de importação exigem 45 dias). Preside e vota por último.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "2:50:59",
+   "processo": "48610.007394/2018",
+   "interessado": "Petróleo Brasileiro S.A. (Petrobras); SEP",
+   "assunto": "Proposta de Ação 351/2022: recurso administrativo com pedido de reconsideração da Petrobras contra a Resolução de Diretoria 25/2022 (exoneração do cumprimento do Programa Exploratório Mínimo do 2º período exploratório; contrato BM-?-4, bloco BAR-377)",
+   "tema": [
+    "exploração e produção",
+    "recursos administrativos",
+    "programa exploratório mínimo (PEM)",
+    "contrato de concessão",
+    "pedido de vista"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "Pedido de prorrogação do prazo de vista concedido até a próxima RD; sem deliberação de mérito.",
+   "resumo_voto": "Daniel Maia, com vista do item, pediu mais uma semana para finalizar a análise (impossibilidade de checar informações no dia). Os demais diretores concordaram.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "pede prorrogação do prazo de vista por mais uma semana",
+     "ts": "2:51:20",
+     "justificativa": "Necessidade de finalizar a análise e checar informações.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "de acordo com a prorrogação (relator)",
+     "ts": "2:52:32",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "de acordo com a prorrogação",
+     "ts": "2:52:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "de acordo com a prorrogação",
+     "ts": "2:52:42",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "conduz; vista prorrogada até a próxima RD",
+     "ts": "2:52:46",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "2:52:58",
+   "processo": "48610.215080/2021",
+   "interessado": "Eneva S.A. (operadora); SDP",
+   "assunto": "Proposta de Ação 463/2022: resultado da análise do Plano de Desenvolvimento do campo de Gavião Belo, Bacia do Parnaíba (contrato de concessão 48610.2xxx/2019)",
+   "tema": [
+    "exploração e produção",
+    "plano de desenvolvimento de campo",
+    "gás natural",
+    "Bacia do Parnaíba",
+    "Eneva"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "Aprovado por 5 votos (unânime)",
+   "resumo_voto": "Campo de grande produção, 37 km2, município de Fortuna (MA); 7 poços (5 já perfurados), gasoduto de 120 km, investimento aprox. R$ 544 milhões, produção acumulada de 5,8 bi m3 de gás não associado, início previsto jun/2025; aprovado conforme nota técnica da SDP e Resolução 17/2015.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova o plano de desenvolvimento",
+     "ts": "2:53:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:56:27",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "de acordo, acompanha",
+     "ts": "2:56:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:56:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "2:56:44",
+     "justificativa": "Voto do presidente inferido do resultado de 5 votos.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "2:56:49",
+   "processo": "48610.217286/2020",
+   "interessado": "Yamaha Energy Brasil Ltda. (operadora, 100%); SDP",
+   "assunto": "Proposta de Ação 470/2022: resultado da análise da revisão do Plano de Desenvolvimento do campo de Tié (legenda: 'ti e'), Bacia do Recôncavo (contrato 48610.001427/2008)",
+   "tema": [
+    "exploração e produção",
+    "plano de desenvolvimento de campo",
+    "Bacia do Recôncavo",
+    "campo maduro"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "Aprovado por 5 votos (unânime)",
+   "resumo_voto": "Campo de grande produção da 9ª Rodada, ~6 km2, município na Bacia do Recôncavo; projeto complementar de 9 poços e melhorias, investimento aprox. R$ 236 milhões, produção acumulada ~30 milhões de barris de óleo e 570 milhões m3 de gás; produção até 2039; aprovada a revisão conforme nota técnica 105/2022 da SDP.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova a revisão do plano",
+     "ts": "2:57:23",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "de acordo, acompanha o relator",
+     "ts": "3:00:13",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "de acordo",
+     "ts": "3:00:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "de acordo",
+     "ts": "3:00:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:00:33",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "3:00:41",
+   "processo": "48610.206226/2020",
+   "interessado": "SDP; operadores de campos marginais",
+   "assunto": "Proposta de Ação 486/2022: resultado da primeira análise de enquadramento de campos de petróleo e gás natural com economicidade de produção marginal (Resolução ANP 877/2022)",
+   "tema": [
+    "exploração e produção",
+    "campos marginais",
+    "regulação normativa",
+    "transparência (painel Power BI)"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "Aprovado por 5 votos (unânime)",
+   "resumo_voto": "302 campos enquadrados como marginais (19 pelo art. 13); maioria terrestre; aprova o resultado e a divulgação de painel dinâmico e lista no sítio da ANP.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova o enquadramento",
+     "ts": "3:01:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:04:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o voto do relator",
+     "ts": "3:04:09",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:04:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "3:04:20",
+     "justificativa": "Voto do presidente inferido do resultado de 5 votos.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "3:04:31",
+   "processo": "48610.214861/2022",
+   "interessado": "Cocal Energia S.A.; Gás Brasiliano Distribuidora S.A.; SBQ",
+   "assunto": "Proposta de Ação 474/2022: autorização para a Cocal Energia iniciar a operação de planta produtora de biometano (Res. ANP 8/2015, agrossilvopastoris), utilizando temporariamente dispositivo da Res. ANP 685/2017 (compartilhamento do cromatógrafo da Gás Brasiliano em Narandiba/SP)",
+   "tema": [
+    "biocombustíveis",
+    "biometano",
+    "autorização de planta",
+    "qualidade de produtos",
+    "regulação normativa"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "Aprovado por 5 votos (unânime)",
+   "resumo_voto": "Autorização temporária, para consumo industrial por duto dedicado, com aceite do consumidor e análise de teor de oxigênio por equipamento específico, até a alteração da Res. 685/2017; precedente PA 103/2020 e parecer da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova a autorização temporária",
+     "ts": "3:04:44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:12:15",
+     "justificativa": "Votos dos demais não nitidamente legendados; inferido do resultado de 5 votos.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "3:12:20",
+     "justificativa": "Inferido do resultado de 5 votos.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:12:29",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "3:12:34",
+     "justificativa": "Inferido do resultado de 5 votos.",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "1 (proposta incidental)",
+   "assunto": "Proposta de Daniel Maia de acrescentar à alternativa de Fernando Moura o dispositivo de armazenagem em bases de distribuidor por cessão de espaço; retirada após debate sobre rito regulatório e consulta ao procurador-geral Evandro Caldas",
+   "ts": "2:45:43"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; Symone Araújo aparece como «Simone Araújo», Saboia como «Saboya», e outros nomes alterados.",
+  "Presidente da sessão: Rodolfo Saboia (Diretor-Geral), identificado na abertura; seus votos têm confiança media por serem inferidos.",
+  "O .md traz marcador de tempo só no início; os ts foram obtidos de data/anp/transcricoes/o-sgU4Vtvkw.json por busca de frases; ts de votos de quem apenas acompanha são aproximados.",
+  "Item 2: o autor do pedido de prorrogação de vista é Daniel Maia (inferido do fecho 'pedido do diretor Daniel'); a legenda é confusa. O contrato/bloco (BM-?-4, BAR-377) está incerto.",
+  "Números de processo e documentos SEI estão distorcidos pela legenda; processos reconstruídos de forma aproximada. Item 6: votos individuais dos demais diretores não aparecem legendados; inferidos do resultado de 5 votos.",
+  "Voto de Cláudio Jorge no item 1: legenda indica acordo com a alternativa de Fernando Moura (inferido pelo placar 3 a 2 e pela fala de Daniel Maia sobre propor a Fernando)."
+ ]
+}

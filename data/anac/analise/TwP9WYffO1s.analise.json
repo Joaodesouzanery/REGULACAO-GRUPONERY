@@ -1,0 +1,269 @@
+{
+ "meta": {
+  "video_id": "TwP9WYffO1s",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados para quem só acompanha o relator",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "20",
+  "data": "2021-11-03",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente; inferido)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Tiago Pereira",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "20ª Reunião Deliberativa de 2021; sessão das 15:13 às 16:11; 4 itens de pauta mais 1 extrapauta (voto-vista)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:56",
+   "processo": "",
+   "interessado": "Universidade de Aviação Civil Internacional Ltda (centro de instrução)",
+   "assunto": "Pedido de revisão de decisão de primeira instância em auto de infração (multa de R$ 12 mil por não aferir a frequência de alunos em turno de aula presencial)",
+   "tema": [
+    "fiscalização e sanções (auto de infração)",
+    "recursos administrativos",
+    "centro de instrução"
+   ],
+   "relator": "Catanant",
+   "resultado": "Pedido de revisão não conhecido (voto divergente de Tiago Pereira prevaleceu por 2 a 2, com voto de qualidade do presidente); multa mantida",
+   "unanime": false,
+   "resumo_voto": "Relator votou por acolher a revisão e arquivar (falta de justa causa, regulação responsiva); Pereira divergiu (sem fato novo, art. 65 da Lei 9.784); empate 2 a 2 decidido pelo presidente.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, acolhe o pedido de revisão e arquiva",
+     "ts": "0:02:30",
+     "justificativa": "Ausência de justa causa: houve descumprimento formal (assinaturas), mas sem efeito prático, pois os alunos seriam aprovados; invoca regulação responsiva e Resolução 472/2018.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "diverge do relator; não conhece do pedido de revisão",
+     "ts": "0:11:00",
+     "justificativa": "Sem fatos novos ou circunstâncias relevantes (art. 65 da Lei 9.784); irresignação com o mérito do requisito não justifica a revisão.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:13:52",
+     "justificativa": "Voto de acompanhamento sem justificativa registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "diverge do relator; acompanha Tiago Pereira (voto de qualidade)",
+     "ts": "0:14:15",
+     "justificativa": "Não vê circunstância relevante capaz de ensejar o acolhimento da revisão; com 2 a 2, prevalece o voto divergente. Presidente da sessão não nomeado na legenda; inferido como Juliano Noman (Diretor-Presidente desde 05/11/2020).",
+     "confianca": "media"
+    }
+   ],
+   "retirado": false
+  },
+  {
+   "id": "2",
+   "ts": "0:14:44",
+   "processo": "",
+   "interessado": "LJet Táxi Aéreo e Serviços Aéreos Especializados Ltda (nome incerto na legenda)",
+   "assunto": "Pedido de revisão de decisão da Diretoria (18ª RD, 05/10/2021) que aplicou multa de R$ 30 mil e suspensão do certificado de aeronavegabilidade por 180 dias (operações após interdição cautelar)",
+   "tema": [
+    "fiscalização e sanções (auto de infração)",
+    "recursos administrativos",
+    "segurança operacional"
+   ],
+   "relator": "Benevides",
+   "resultado": "Pedido de revisão não conhecido; sanção mantida",
+   "unanime": true,
+   "resumo_voto": "Sem fato novo ou circunstância relevante; suspensão do CA tem base no art. 295 do CBA e já constava da decisão de primeira instância.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, não conhece do pedido",
+     "ts": "0:16:00",
+     "justificativa": "Revisão é medida excepcional; não há fato novo; a inserção da aeronave nas especificações operativas da outra empresa era conhecida da interessada.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:27:40",
+     "justificativa": "Acompanhamento sem justificativa registrada.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:28:10",
+     "justificativa": "Acompanhamento sem justificativa registrada.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:28:30",
+     "justificativa": "Acompanhamento. Presidente da sessão não nomeado na legenda; inferido como Juliano Noman (Diretor-Presidente desde 05/11/2020).",
+     "confianca": "media"
+    }
+   ],
+   "retirado": false
+  },
+  {
+   "id": "3",
+   "ts": "0:28:46",
+   "processo": "",
+   "interessado": "Wadson Ranieri Fernandes (piloto)",
+   "assunto": "Recurso administrativo contra multa de R$ 10 mil e cassação de licenças de piloto (transporte de entorpecentes em aeronave, 2017)",
+   "tema": [
+    "fiscalização e sanções (auto de infração)",
+    "recursos administrativos",
+    "cassação de licenças"
+   ],
+   "relator": "Benevides",
+   "resultado": "Recurso não provido; decisão de primeira instância mantida",
+   "unanime": true,
+   "resumo_voto": "Provas (planos de voo, localização do celular, laudos) não foram contestadas especificamente; independência das instâncias; sanção proporcional.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, nega provimento",
+     "ts": "0:30:00",
+     "justificativa": "Materialidade e autoria comprovadas por dados de voo e localização; recorrente só nega de forma genérica; falta de idoneidade justifica a cassação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:41:40",
+     "justificativa": "Acompanhamento sem justificativa registrada.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:41:50",
+     "justificativa": "Acompanhamento sem justificativa registrada.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:41:59",
+     "justificativa": "Acompanhamento. Presidente da sessão não nomeado na legenda; inferido como Juliano Noman (Diretor-Presidente desde 05/11/2020).",
+     "confianca": "media"
+    }
+   ],
+   "retirado": false
+  },
+  {
+   "id": "4",
+   "ts": "0:42:19",
+   "processo": "",
+   "interessado": "SIA (Superintendência de Infraestrutura Aeroportuária)",
+   "assunto": "Emenda ao RBAC 107 (segurança da aviação civil contra atos de interferência ilícita, operador de aeródromo), após Consulta Pública 03/2021, em atendimento à auditoria USAP da OACI",
+   "tema": [
+    "regulação normativa (resolução, consulta pública)",
+    "segurança da aviação civil (AVSEC)",
+    "aeroportos"
+   ],
+   "relator": "Benevides",
+   "resultado": "Aprovada a emenda ao RBAC 107, com duas publicações (uma imediata e outra com vigência em 12 meses)",
+   "unanime": true,
+   "resumo_voto": "Aprova a emenda: carga conhecida e não conhecida, risco cibernético, PSA, alinhamento à OACI; 57 contribuições na consulta pública.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova",
+     "ts": "0:43:30",
+     "justificativa": "Atende recomendações da OACI, reduz burocracia e harmoniza requisitos com anexos da Convenção; vigência imediata para parte e 12 meses para adequações.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:52:05",
+     "justificativa": "Acompanhamento sem justificativa registrada.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:52:19",
+     "justificativa": "Acompanhamento sem justificativa registrada.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:52:25",
+     "justificativa": "Acompanhamento. Presidente da sessão não nomeado na legenda; inferido como Juliano Noman (Diretor-Presidente desde 05/11/2020).",
+     "confianca": "media"
+    }
+   ],
+   "retirado": false
+  },
+  {
+   "id": "extra-1",
+   "ts": "0:52:37",
+   "processo": "",
+   "interessado": "Companhias aéreas e órgãos públicos (APIS/PNR)",
+   "assunto": "Extrapauta: voto-vista de Tiago Pereira sobre alteração da Resolução 595/2020 (informações antecipadas de passageiros, APIS/PNR; prorrogação da implementação assistida)",
+   "tema": [
+    "regulação normativa (resolução)",
+    "transporte aéreo",
+    "dados de passageiros"
+   ],
+   "relator": "Benevides",
+   "resultado": "Aprovado o voto-vista: implementação assistida até 90 dias após confirmação de que as condições técnicas estão concluídas, marco definido por ato da SIA",
+   "unanime": true,
+   "resumo_voto": "Relator propunha prorrogar 6 meses; Pereira propôs prazo atrelado à conclusão técnica da integração + 90 dias, definido por ato da SIA.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "voto-vista: prazo de 90 dias após a conclusão técnica, definido por ato da SIA",
+     "ts": "0:53:30",
+     "justificativa": "Incerteza tecnológica torna difícil fixar novo prazo; marco vinculado à integração de dados evita novo processo na diretoria.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "relator, acompanha o voto-vista",
+     "ts": "0:57:10",
+     "justificativa": "Considerou razoáveis os argumentos de Pereira e concordou com a proposta.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o voto-vista de Tiago Pereira",
+     "ts": "0:57:58",
+     "justificativa": "Acompanhamento.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o voto-vista de Tiago Pereira",
+     "ts": "0:58:05",
+     "justificativa": "Acompanhamento. Presidente da sessão não nomeado na legenda; inferido como Juliano Noman (Diretor-Presidente desde 05/11/2020).",
+     "confianca": "media"
+    }
+   ],
+   "retirado": false
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: voto atribuído a Juliano Noman (Diretor-Presidente em 2021) por inferência, confiança media.",
+  "Primeiro nome dos diretores na legenda variou (Rogério = Benevides; Ricardo Carton/Catarino = Catanant); nomes completos conforme config.",
+  "Números de processo não ditos de forma legível; campo processo vazio.",
+  "Item 1: ordem e resultado (2 a 2, prevalece voto divergente) inferidos da fala final; legenda confusa.",
+  "Nome da empresa do item 2 incerto (LJet / Enerjet).",
+  "Minutos de votos de quem só acompanha são aproximados."
+ ]
+}

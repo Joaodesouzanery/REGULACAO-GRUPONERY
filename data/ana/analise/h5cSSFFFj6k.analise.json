@@ -1,0 +1,51 @@
+{
+  "meta": {"video_id": "h5cSSFFFj6k", "fonte": "legenda automática do YouTube; falantes inferidos pela legenda (rótulos trocados); ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "869", "data": "2023-03-28", "formato": "presencial/transmitida no YouTube",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente, inferido)",
+    "diretores_presentes": ["Veronica Sánchez", "Filipe Sampaio", "Ana Carolina Argolo", "Mauricio Abijaodi"],
+    "ausentes": [],
+    "observacoes": ["Itens 1 (proc. 27 11 2022) e 2 (proc. 26 48 2013) retirados de pauta no início da sessão.", "Itens 3 e 4: abertura de processo regulatório (conveniência e oportunidade) de Normas de Referência de saneamento; ambos aprovados.", "Informes: tomada de subsídios nº 1/2023 sobre metas de universalização aberta até 5/5; workshop ANA/USSD? sobre erosão interna em barragens no dia seguinte; participação na Conferência da ONU sobre Água."]
+  },
+  "itens": [
+    {
+      "id": "3", "ts": "0:14:27",
+      "processo": "(número incerto na legenda: 0475/2023)", "interessado": "Superintendência de Regulação de Saneamento Básico (SSB)",
+      "assunto": "Avaliação de conveniência e oportunidade de elaboração de Norma de Referência sobre padronização dos contratos de concessão para serviços de abastecimento de água e esgotamento sanitário",
+      "tema": ["saneamento", "norma de referência", "regulação normativa", "contratos de concessão e de programa", "agenda regulatória", "AIR"],
+      "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Favorável à abertura do processo regulatório (etapa 1 do Manual de Elaboração de Atos Regulatórios, Res. ANA 102/2021); meta 9.4 da agenda regulatória 2022-2024; 102 contratos analisados (41 de programa e 61 de concessão) sem todas as cláusulas essenciais; participação social com tomada de subsídios, audiência e consulta pública de 45 dias; AIR necessária; conclusão prevista até o fim de 2023.",
+      "votos": [
+        {"diretor": "Filipe Sampaio", "voto": "relator, aprova a abertura", "ts": "0:31:10", "justificativa": "com base nas manifestações das áreas técnicas; ausência de cláusulas essenciais gera insegurança jurídica e renegociações oportunistas", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator, com considerações", "ts": "0:29:14", "justificativa": "pede que a elaboração dialogue com as normas de indenização de ativos, matriz de riscos e indicadores de qualidade, que integram os elementos essenciais dos contratos", "confianca": "media"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator", "ts": "0:31:33", "justificativa": "destaca relatorias antecipadas e o papel da padronização para a universalização; discorda apenas da avaliação de que não haveria impacto na política de recursos hídricos, vendo impacto positivo direto", "confianca": "media"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:36:55", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:37:20",
+      "processo": "(número incerto na legenda: 0842/2023)", "interessado": "Superintendência de Regulação de Saneamento Básico (SSB)",
+      "assunto": "Avaliação de conveniência e oportunidade de elaboração de Norma de Referência de estrutura tarifária do setor de abastecimento de água e esgotamento sanitário",
+      "tema": ["saneamento", "norma de referência", "estrutura tarifária", "tarifa social", "regulação normativa", "agenda regulatória", "AIR"],
+      "relator": "Ana Carolina Argolo", "resultado": "aprovado, com ajuste no planejamento (inclusão de entidades do SINGREH e consulta interna)",
+      "resumo_voto": "Favorável à continuidade (meta 9.10 da agenda regulatória 2022-2024), mas recomenda revisar o planejamento para envolver entidades do SINGREH na tomada de subsídios e realizar consulta interna antes do relatório de AIR, dada a interface com cobrança pelo uso da água e uso racional dos recursos hídricos.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relatora, aprova com recomendação de revisar o planejamento", "ts": "0:57:03", "justificativa": "possíveis impactos da cobrança pelo uso da água e da adução de água bruta no nível tarifário; oportunidade de regras de incentivo ao uso racional", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha a relatora", "ts": "0:48:00", "justificativa": "estrutura tarifária influencia a qualidade do serviço e reduz incertezas para atrair investimento", "confianca": "media"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha a relatora", "ts": "0:50:00", "justificativa": "relato pessoal sobre o efeito da tarifa social em comunidades de Manaus e Rio de Janeiro; justiça social", "confianca": "media"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha a relatora", "ts": "0:59:03", "justificativa": "elogia o convite específico a membros do SINGREH; norma essencial junto à de padronização contratual", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "1", "processo": "27 11 2022 (número incerto)", "motivo": "retirado de pauta pelo relator/presidência no início da sessão (motivo não declarado)", "ts": "0:14:16"},
+    {"id": "2", "processo": "26 48 2013 (número incerto)", "motivo": "retirado de pauta (motivo não declarado)", "ts": "0:14:16"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática troca os rótulos de falante: a abertura, os informes e a condução foram atribuídos a Filipe Sampaio, mas pelo conteúdo (Filipe fala dele em terceira pessoa) quem preside é a Diretora-Presidente Veronica Sánchez; inferido, confiança media.",
+    "Ts de Veronica Sánchez, Mauricio Abijaodi e Filipe Sampaio nos itens 3 e 4 são aproximados; a atribuição de falas a cada diretor é inferida pelo conteúdo.",
+    "Voto de Ana Carolina Argolo no item 3 não é audível/identificável: inferido como acompanhamento (resultado declarado: aprovado).",
+    "Números dos processos incertos pela legenda; itens 1 e 2 retirados sem identificação confiável.",
+    "Nazareno (citado na abertura, 'donazareno') parece ser servidor/secretaria, não votou; nome não creditado como diretor."
+  ]
+}

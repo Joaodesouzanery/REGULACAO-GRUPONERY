@@ -1,0 +1,383 @@
+{
+ "meta": {
+  "video_id": "fGP3uYZ_oWE",
+  "fonte": "legenda automática do YouTube; falantes inferidos; apenas um marcador de tempo no .md, minutos obtidos da transcrição JSON e aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "861",
+  "data": "2022-12-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente; chegou por volta de 0:50 e saiu perto de 2:20); até então conduziu Ana Carolina Argolo",
+  "diretores_presentes": [
+   "Veronica Sánchez",
+   "Ana Carolina Argolo",
+   "Filipe Sampaio",
+   "Mauricio Abijaodi",
+   "Vitor Saback"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Início 9h40 de 13/12/2022. Inclusão de dois itens extrapauta (8 e 9) aprovada pelos diretores; inversão de pauta.",
+   "Item 5 (processo 02501-000589/2020-82) retirado de pauta por restituição à área técnica; relatora provavelmente Ana Carolina Argolo (inferido).",
+   "Itens 3 e 4 e 2 tiveram votos de acompanhamento pouco explícitos na legenda; Vitor Saback não aparece votando nos itens 1, 6 e 7."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2 (numeração inferida)",
+   "ts": "0:09:21",
+   "processo": "4269/2021",
+   "interessado": "Agência Nacional de Energia Elétrica (ANEEL); empreendedor 3JF Participações / Vertente Engenharia",
+   "assunto": "Declaração de Reserva de Disponibilidade Hídrica (DRDH) para a PCH Laje da Prata (8 MW), Rio da Prata, Aporé (GO)",
+   "tema": [
+    "outorga / DRDH",
+    "hidrelétrica (PCH)",
+    "bacia do Paraná",
+    "Rio da Prata / Aporé GO"
+   ],
+   "relator": "Vitor Saback",
+   "resultado": "aprovado por unanimidade (conforme relatoria)",
+   "resumo_voto": "Favorável à emissão da DRDH à ANEEL, com condicionantes (plano de uso do reservatório, estudo de assoreamento revisado, monitoramento mensal de descarga sólida) e vazão mínima de referência Q95.",
+   "votos": [
+    {
+     "diretor": "Vitor Saback",
+     "voto": "relator, aprova",
+     "ts": "0:18:00",
+     "confianca": "media",
+     "justificativa": "favorável à emissão da DRDH com base nas manifestações técnicas"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "acompanha o relator",
+     "ts": "0:18:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "favorável, acompanha o relator",
+     "ts": "0:18:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "proclama aprovação conforme relatoria (conduzia a sessão)",
+     "ts": "0:18:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3 (numeração inferida)",
+   "ts": "0:18:35",
+   "processo": "3757/2017 (processo deliberativo 3)",
+   "interessado": "ANA (SAS)",
+   "assunto": "Resolução que estabelece os preços públicos unitários para cobrança pelo uso de recursos hídricos de domínio da União em 2023 (atualização pelo IPCA de 6,47%)",
+   "tema": [
+    "cobrança pelo uso de recursos hídricos",
+    "regulação normativa (resolução)",
+    "dispensa de AIR"
+   ],
+   "relator": "Vitor Saback",
+   "resultado": "aprovado (sem manifestação contrária registrada)",
+   "resumo_voto": "Favorável à edição da resolução; exclui da minuta o artigo sobre revisão dos valores da bacia do Verde Grande (deliberação 96 aprovada pelo CNRH) e recomenda revogação expressa das resoluções de preços de anos anteriores.",
+   "votos": [
+    {
+     "diretor": "Vitor Saback",
+     "voto": "relator, aprova (com exclusão de artigo da minuta)",
+     "ts": "0:24:11",
+     "confianca": "alta",
+     "justificativa": "regras definidas em resolução do CNRH, sem discricionariedade da ANA; AIR dispensável"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "aprova conforme relator (conduzia a sessão)",
+     "ts": "0:25:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "aprova conforme relator",
+     "ts": "0:25:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "aprova conforme relator; levantou dúvida sobre competência do CNRH",
+     "ts": "0:24:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4 (numeração inferida)",
+   "ts": "0:25:31",
+   "processo": "2758/2020",
+   "interessado": "CHESF",
+   "assunto": "Alteração do prazo de validade da outorga da UHE Boa Esperança (Rio Parnaíba, Guadalupe PI) até 17/06/2052 em razão de novo contrato de concessão",
+   "tema": [
+    "outorga",
+    "hidrelétrica (UHE)",
+    "Rio Parnaíba",
+    "alteração de prazo"
+   ],
+   "relator": "Filipe Sampaio",
+   "resultado": "aprovado (conforme relator)",
+   "resumo_voto": "Favorável à alteração da validade até 2052; registrou preocupação de que revisões de outorga de longo prazo incorporem aspectos socioeconômicos e mudanças climáticas.",
+   "votos": [
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "relator, aprova",
+     "ts": "0:31:50",
+     "confianca": "alta",
+     "justificativa": "manifestações técnicas favoráveis; ressalva de futura incorporação de aspectos climáticos e socioeconômicos"
+    },
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "acompanha o relator",
+     "ts": "0:32:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "proclama resultado conforme relator (conduzia a sessão)",
+     "ts": "0:32:25",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8 (extrapauta)",
+   "ts": "0:34:33",
+   "processo": "5041/2022-91 (informado como 5041/2022 91)",
+   "interessado": "SOE (Superintendência de Operações e Eventos Críticos)",
+   "assunto": "Plano de contingência para recomposição dos volumes dos reservatórios das bacias dos rios Paranaíba e Grande no período úmido 2022/2023 (três resoluções temporárias; dispensa de AIR por urgência; RR em 3 anos)",
+   "tema": [
+    "plano de contingência / crise hídrica",
+    "operação de reservatórios",
+    "setor elétrico (ONS)",
+    "Furnas, Mascarenhas de Moraes, Emborcação, Itumbiara, Jupiá, Porto Primavera",
+    "dispensa de AIR / resultado regulatório"
+   ],
+   "relator": "Filipe Sampaio",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovação de três resoluções temporárias (Rio Grande, Paranaíba, recomendações Jupiá/Porto Primavera) a partir de 2/1/2023, RR em três anos, ajustes da procuradoria e da assessoria de qualidade regulatória e revogação das Resoluções 108, 110 e 111/2021.",
+   "votos": [
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "relator, aprova",
+     "ts": "0:58:30",
+     "confianca": "alta",
+     "justificativa": "urgência e segurança hídrica; mérito apreciado antes na reunião 901 de 12/12/2022"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha o relator",
+     "ts": "1:00:36",
+     "confianca": "alta",
+     "justificativa": "parabeniza relator e equipe"
+    },
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "acompanha o relator, com comentários",
+     "ts": "1:01:00",
+     "confianca": "alta",
+     "justificativa": "duvida da aplicação do decreto de avaliação de resultado regulatório a medidas temporárias; defende autonomia da agência e plano perene"
+    },
+    {
+     "diretor": "Vitor Saback",
+     "voto": "acompanha o relator",
+     "ts": "1:06:00",
+     "confianca": "alta",
+     "justificativa": "setor elétrico se esforça na auto-regulação; plano dá melhor condição para o período seco"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "vota com o relator (proclama aprovação por unanimidade)",
+     "ts": "1:06:35",
+     "confianca": "media",
+     "justificativa": "inferido: presidente da sessão, que conduziu e proclamou o resultado"
+    }
+   ]
+  },
+  {
+   "id": "9 (extrapauta)",
+   "ts": "1:06:41",
+   "processo": "2339/2019",
+   "interessado": "CESPE (Companhia Energética de São Paulo)",
+   "assunto": "Alteração/renovação da outorga 450/2021 da UHE Porto Primavera (Rio Paraná): validade até 13/04/2056 e defluência mínima média diária de 3.900 m³/s na piracema (escada de peixes)",
+   "tema": [
+    "outorga",
+    "hidrelétrica (UHE Porto Primavera)",
+    "vazão mínima / piracema",
+    "Rio Paraná",
+    "IBAMA / ONS"
+   ],
+   "relator": "Filipe Sampaio",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Favorável à ampliação do prazo até 2056, à defluência mínima de 3.900 m³/s na piracema e à condição que permite operar acima do mínimo por necessidade ambiental; ajuste de redação do art. 3º.",
+   "votos": [
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "relator, aprova",
+     "ts": "1:20:00",
+     "confianca": "alta",
+     "justificativa": "IBAMA e CESPE sem óbices à defluência mínima; áreas técnicas favoráveis"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha o relator",
+     "ts": "1:22:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "acompanha o relator",
+     "ts": "1:23:00",
+     "confianca": "alta",
+     "justificativa": "alteração decorre de pedido do próprio empreendedor; vazão ambiental dá conforto à operação"
+    },
+    {
+     "diretor": "Vitor Saback",
+     "voto": "acompanha o relator",
+     "ts": "1:25:00",
+     "confianca": "alta",
+     "justificativa": "decisão embasada em análises técnicas, IBAMA e ONS"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "proclama aprovação por unanimidade",
+     "ts": "1:26:48",
+     "confianca": "media",
+     "justificativa": "inferido: presidente da sessão"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "1:27:16",
+   "processo": "5630/2018-92 (informado como 5630 de 2018 92)",
+   "interessado": "Fabiano Roney(?) Melo (outorga 2325/2019 de irrigação, Rio Pardo, Cândido Sales BA; Faro Capital como parte interessada)",
+   "assunto": "Recurso administrativo contra a revogação da outorga 2325/2019 (Res. 935/2022) por ausência de uso por três anos; retorno após vista coletiva da reunião 856 (4/10/2022)",
+   "tema": [
+    "recurso administrativo",
+    "revogação de outorga",
+    "irrigação",
+    "Rio Pardo (BA)",
+    "ausência de uso por 3 anos / restrição de uso",
+    "voto-vista"
+   ],
+   "relator": "Mauricio Abijaodi",
+   "resultado": "recurso indeferido, revogação mantida, por unanimidade",
+   "resumo_voto": "Após diligências e parecer 211/2022 da Procuradoria, Verônica (autora da vista) conclui que comunicação e transparência foram adequadas e a contagem do prazo (três anos mais período de restrição) é razoável; acompanha o relator Maurício Abijaodi no indeferimento.",
+   "votos": [
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "relator, indefere o recurso (mantém o voto original)",
+     "ts": "1:50:00",
+     "confianca": "alta",
+     "justificativa": "ausência de uso por três anos descontada a restrição da bacia (art. 15 da Lei 9433) e descumprimento do prazo de dois anos de implantação (Lei 9984)"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "voto-vista: acompanha o relator, indefere o recurso",
+     "ts": "1:56:30",
+     "confianca": "alta",
+     "justificativa": "diligências comprovam comunicação adequada; metodologia coerente com a minuta de resolução e decisões anteriores; princípio do uso racional da água"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha o relator (vista coletiva)",
+     "ts": "1:58:30",
+     "confianca": "alta",
+     "justificativa": "relato completo esclareceu o caso"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "acompanha o relator (vista coletiva)",
+     "ts": "1:59:00",
+     "confianca": "alta",
+     "justificativa": "importância de ouvir usuários; esfera administrativa esgotada"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "2:01:40",
+   "processo": "1121/2018 (informado como 11 21 de 2018)",
+   "interessado": "CAGEPA",
+   "assunto": "Nova outorga preventiva de uso de recursos hídricos para a barragem Cupissura, Rio Dois Rios, Caaporã (PB), vigência 3 anos",
+   "tema": [
+    "outorga preventiva",
+    "barragem",
+    "abastecimento público",
+    "segurança de barragens",
+    "Paraíba"
+   ],
+   "relator": "Ana Carolina Argolo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Favorável à outorga preventiva com condicionantes; ajusta a campanha bimestral de monitoramento de qualidade da água (mínimo um ano hidrológico, lista de parâmetros).",
+   "votos": [
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "relatora, aprova com ajuste de condicionante",
+     "ts": "2:07:30",
+     "confianca": "alta",
+     "justificativa": "processo instruído conforme normativos; monitoramento já iniciado mas incompleto"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "favorável, de acordo com a relatora",
+     "ts": "2:08:10",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "2:08:15",
+   "processo": "3698/2020",
+   "interessado": "Danilo Júlio (Júnior?) Gato",
+   "assunto": "Outorga de captação no Córrego Moraes (Cristalina GO) para irrigação, Fazenda Alvorada, com garantia de 90% e vigência até 30/01/2024; levado à diretoria pela mudança metodológica de disponibilidade hídrica",
+   "tema": [
+    "outorga",
+    "irrigação",
+    "Córrego Moraes / bacia do São Francisco",
+    "disponibilidade hídrica / garantia 90%"
+   ],
+   "relator": "Ana Carolina Argolo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Favorável à outorga na forma da minuta e da nota informativa 13/2022.",
+   "votos": [
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "relatora, aprova",
+     "ts": "2:20:50",
+     "confianca": "alta",
+     "justificativa": "processo instruído conforme normativos; usuário cabe na vazão de referência do reservatório sem impactar outros"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "acompanha a relatora",
+     "ts": "2:21:54",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "5",
+   "processo": "02501-000589/2020-82",
+   "motivo": "processo restituído à área técnica a pedido da relatora, instrução não concluída",
+   "relator": "Ana Carolina Argolo"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados (ex.: nome do interessado do item 1 e de Danilo Gato incertos; 'Fabiano Roney/Runique Melo').",
+  "Numeração dos itens 2, 3 e 4 inferida da ordem da pauta.",
+  "Voto de Veronica Sánchez nos itens 8 e 9 inferido: presidente proclamou o resultado e não aparece voto explícito; confiança media.",
+  "Minutos de votos de acompanhamento aproximados.",
+  "Item 3: sem votos explícitos de Ana Carolina, Filipe e Maurício registrados na legenda; aprovação inferida da proclamação."
+ ]
+}

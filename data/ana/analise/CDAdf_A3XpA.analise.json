@@ -1,0 +1,61 @@
+{
+  "meta": {"video_id": "CDAdf_A3XpA", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "851", "data": "2022-08-02", "formato": "reunião deliberativa (transmitida)",
+    "presidente_da_sessao": "Marcelo Cruz",
+    "diretores_presentes": ["Marcelo Cruz", "Filipe Sampaio", "Mauricio Abijaodi", "Vitor Saback"],
+    "ausentes": [],
+    "observacoes": ["Aberta às 14h39; ata da reunião 850 aprovada com dispensa de leitura; sem comunicados.", "3 itens deliberativos, todos aprovados.", "Secretário-geral: Rogério (Menescal, pela lista); procurador: Luiz Carlos."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:04:20",
+      "processo": "1984/2015", "interessado": "Secretaria de Estado da Infraestrutura, dos Recursos Hídricos e do Meio Ambiente da Paraíba (SEIRHMA)",
+      "assunto": "Emissão de Certificado de Avaliação da Sustentabilidade de Obra Hídrica (CERTOH) para a barragem e sistema adutor Retiro, rio Japi/Japiim, município de Cuité (PB), abastecimento público",
+      "tema": ["CERTOH / sustentabilidade de obra hídrica", "infraestrutura hídrica", "barragem", "abastecimento público", "Paraíba"],
+      "relator": "Vitor Saback", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Parecer técnico 2/2022 favorável; obra com recursos da União acima de R$ 10 milhões, outorgas já emitidas, operação pela AESA e Cagepa; atende Decreto 4.024/2001 e Resolução ANA 194. Relator favorável à emissão do certificado.",
+      "votos": [
+        {"diretor": "Vitor Saback", "voto": "relator, aprova a emissão do CERTOH", "ts": "0:13:02", "justificativa": "relevância da regularização de vazão do rio para abastecimento de Cuité e Nova Floresta no semiárido; manifestações da área técnica", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:13:50", "justificativa": "importância do certificado para a região, conhecida em visita ao comitê da bacia Piancó-Piranhas-Açu", "confianca": "media"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator", "ts": "0:14:25", "justificativa": "observou que o relatório basta para entender o processo", "confianca": "media"},
+        {"diretor": "Marcelo Cruz", "voto": "acompanha o relator", "ts": "0:14:30", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:14:43",
+      "processo": "2099/2022", "interessado": "Inácio Carlos Urban",
+      "assunto": "Outorga de direito de uso de recursos hídricos para captação no rio São Francisco (irrigação de 3 mil ha por pivô central, soja, milho, feijão e arroz; 3 m3/s), Fazenda Cantagalo, Pedras de Maria da Cruz (MG)",
+      "tema": ["outorga", "irrigação", "rio São Francisco", "telemetria / monitoramento", "Minas Gerais"],
+      "relator": "Mauricio Abijaodi", "resultado": "aprovado por unanimidade, com inclusão de telemetria como condicionante",
+      "resumo_voto": "Parecer técnico 894/2022 favorável; comprometimento hídrico 50,9%; vigência de 20 anos. Diretores sugeriram exigir telemetria na condicionante conforme o porte do empreendimento e orientar a área técnica a avaliar o tema em casos semelhantes; relator acolheu.",
+      "votos": [
+        {"diretor": "Mauricio Abijaodi", "voto": "relator, aprova a outorga, acolhendo a sugestão de telemetria", "ts": "0:23:20", "justificativa": "demandas compatíveis com o porte; disponibilidade hídrica; acolhe orientação à área técnica sobre medição automática", "confianca": "alta"},
+        {"diretor": "Vitor Saback", "voto": "acompanha o relator; sugere incluir telemetria na condicionante", "ts": "0:20:55", "justificativa": "analogia com declaração de uso (imposto de renda das águas); telemetria dispensa o usuário de medições frequentes e dá monitoramento automático à ANA", "confianca": "media"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:26:30", "confianca": "media"},
+        {"diretor": "Marcelo Cruz", "voto": "acompanha o relator; reforça a telemetria", "ts": "0:22:10", "justificativa": "vazão equivale a um oitavo da transposição do São Francisco; agência precisa de informação em tempo real sobre a vazão do rio", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:26:47",
+      "processo": "463/2021 (número incerto na legenda)", "interessado": "Ariel (nome incerto na legenda; PCH São Bartolomeu)",
+      "assunto": "Renovação da declaração de reserva de disponibilidade hídrica (DRDH) para a PCH São Bartolomeu (5,8 MW), rio Mosquito, Campos Belos (GO) e Lavandeira (TO)",
+      "tema": ["DRDH", "hidrelétrica / PCH", "outorga", "rio Mosquito", "Goiás", "Tocantins"],
+      "relator": "Mauricio Abijaodi", "resultado": "aprovado por unanimidade, com atualização da referência à resolução conjunta ANA/ANEEL",
+      "resumo_voto": "Parecer técnico 32/2022 favorável; operação a fio d'água, vazão mínima remanescente 16,8 m3/s, monitoramento conforme resolução conjunta ANA/ANEEL; matéria sem oitiva da procuradoria. Diretoria pediu atualizar a citação para a resolução conjunta nova (de 19/07/2022); debate se a telemetria cabe na DRDH ou na outorga posterior.",
+      "votos": [
+        {"diretor": "Mauricio Abijaodi", "voto": "relator, aprova a renovação da DRDH", "ts": "0:35:20", "justificativa": "manifestações da área técnica; acata ajuste sobre a resolução conjunta", "confianca": "alta"},
+        {"diretor": "Vitor Saback", "voto": "acompanha o relator; levantou telemetria na outorga futura", "ts": "0:36:30", "confianca": "media"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:36:40", "justificativa": "chamou atenção à resolução conjunta recém-atualizada, que cobre o porte do empreendimento", "confianca": "media"},
+        {"diretor": "Marcelo Cruz", "voto": "acompanha o relator", "ts": "0:36:45", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática muito ruidosa: nomes (Saback aparece como Victor sabaki/vidro), números de processo e interessado do item 3 incertos.",
+    "Presidente da sessão: Marcelo Cruz abre e conduz a reunião (voto por último; atribuído com confiança media).",
+    "Ts de votos são aproximados; no item 2 a ordem das falas de Saback e Cruz foi inferida; só Filipe e Maurício têm voto explícito no item 1, e no item 2 só Filipe.",
+    "Item 3: nomes de Saback e Cruz como votantes inferidos pela frase acompanho o relator sem identificação; confiança baixa para Cruz."
+  ]
+}

@@ -1,0 +1,420 @@
+{
+ "meta": {
+  "video_id": "oUr6lxUvK5w",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "21",
+  "data": "2021-11-16",
+  "formato": "presencial/videoconferência (não informado)",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Catanant",
+   "Benevides",
+   "Tiago Pereira"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão iniciada às 15h27 e encerrada às 16h46 de 16/11/2021.",
+   "10 itens: 2 retirados de pauta (1 e 5), 3 pedidos de vista (3, 6, 7) e 5 aprovados por unanimidade (2, 4, 8, 9, 10)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:01",
+   "processo": "",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso administrativo contra decisão de primeira instância sobre obrigação contratual de pagamento da contribuição fixa do ano de 2020 (concessão de Viracopos)",
+   "tema": [
+    "aeroportos e concessões",
+    "contribuição fixa / outorga",
+    "recursos administrativos",
+    "Viracopos"
+   ],
+   "relator": "Catanant",
+   "resultado": "retirado de pauta, com renovação do prazo de relatoria",
+   "resumo_voto": "Relator pediu retirada de pauta com renovação do prazo de relatoria.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, pede retirada de pauta",
+     "ts": "0:01:25",
+     "justificativa": "pediu retirada com renovação do prazo de relatoria",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:01:47",
+   "processo": "",
+   "interessado": "Infraero (aeroporto de São Paulo/Congonhas)",
+   "assunto": "Pedido de isenção de cumprimento de requisito do RBAC 154 (áreas de segurança de fim de pista, RESA) na pista 17R/35L de Congonhas",
+   "tema": [
+    "segurança operacional / certificação de aeródromo",
+    "RBAC 154",
+    "Congonhas",
+    "sistema de desaceleração de aeronaves (EMAS)"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade (deferida a isenção)",
+   "resumo_voto": "Deferiu a isenção do requisito 154.205/154.601 do RBAC 154 para Congonhas: sem espaço para RESA, a Infraero instalará sistema de desaceleração (EMAS) nas duas cabeceiras; análises qualitativa e quantitativa de risco indicaram nível aceitável; isenção sem limite temporal, condicionada à manutenção das defesas e reavaliação periódica dos cenários.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "0:03:50",
+     "justificativa": "recuo de cabeceiras penalizaria capacidade e alcance; EMAS equivale em segurança; risco residual tão baixo quanto razoavelmente praticável",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:10:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:10:45",
+     "justificativa": "ressalta a qualidade técnica do voto",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:10:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:11:08",
+   "processo": "",
+   "interessado": "VRG Linhas Aéreas (Gol)",
+   "assunto": "Recurso administrativo contra decisão de segunda instância em auto de infração: 63 operações do voo G3 1679 em desacordo com o slot em Congonhas (temporada W14); multa de R$ 2.304 mil",
+   "tema": [
+    "fiscalização e sanções",
+    "slots",
+    "empresas aéreas",
+    "infração continuada",
+    "Congonhas",
+    "recursos administrativos"
+   ],
+   "relator": "Benevides",
+   "resultado": "pedido de vista (Tiago Pereira)",
+   "resumo_voto": "Relator votou pelo provimento parcial: aplicar o instituto da infração continuada (63 operações, sem atenuantes nem agravantes, fator 1,85), reduzindo a multa para cerca de R$ 394 mil; rejeitou arquivamento e desistência do recurso (feita só após aviso de agravamento), destacando a postura colaborativa da empresa e o sistema de controle de slots implantado.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, voto pelo provimento parcial",
+     "ts": "0:13:40",
+     "justificativa": "infração continuada diferencia o regulado colaborativo do oportunista; empresa implantou controles e não reincidiu",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "pede vista",
+     "ts": "0:28:22",
+     "justificativa": "vê elementos que podem indicar mau uso de slots e houve pedido de desistência do recurso; quer avaliar melhor",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:28:39",
+   "processo": "",
+   "interessado": "Prefeitura de São José dos Campos (aeroporto Professor Urbano Ernesto)",
+   "assunto": "Aprovação prévia de participação de prestadoras de serviço de transporte aéreo até 15% do capital da concessionária do aeroporto de São José dos Campos (art. 16, parágrafo único, Decreto 7.624/2011)",
+   "tema": [
+    "aeroportos e concessões",
+    "participação de empresas aéreas no capital de concessionária",
+    "concorrência",
+    "São José dos Campos"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovou o limite de 15%: ambiente competitivo (oito aeroportos na região), maioria societária de empresas aéreas teria baixa probabilidade (seriam necessárias ao menos sete), benefícios locais superiores aos custos, e a minuta veda práticas discriminatórias.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova",
+     "ts": "0:31:00",
+     "justificativa": "sem óbice concorrencial; veda-se discriminação de usuários",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:37:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:38:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:38:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:38:24",
+   "processo": "",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso administrativo contra decisão de primeira instância sobre contribuição variável das receitas brutas de 2019",
+   "tema": [
+    "aeroportos e concessões",
+    "contribuição variável",
+    "recursos administrativos",
+    "Viracopos"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "retirado de pauta, com renovação do prazo de relatoria",
+   "resumo_voto": "Relator pediu retirada de pauta com renovação do prazo de relatoria.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, pede retirada de pauta",
+     "ts": "0:38:46",
+     "justificativa": "pediu retirada com renovação do prazo",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:39:12",
+   "processo": "",
+   "interessado": "Janaína de Dominicis da Silva (piloto)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância: multa e cassação da licença de piloto privado (PP) por operar aeronave PP-XRF transportando entorpecentes (RBAC 91)",
+   "tema": [
+    "fiscalização e sanções",
+    "cassação de licença de piloto",
+    "recursos administrativos",
+    "aviação geral"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "pedido de vista (Benevides); divergência de Catanant",
+   "resumo_voto": "Relator votou por conhecer e dar provimento, afastando as penalidades porque a sentença penal absolutória por falta de provas deixa incerta a ciência do transporte de drogas, e determinou apuração dos demais aeronautas. Catanant divergiu: manter a decisão (independência das instâncias, piloto em comando responsável, boa-fé e idoneidade essenciais à segurança).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, dá provimento ao recurso",
+     "ts": "0:44:00",
+     "justificativa": "sentença penal absolutória gera dúvida sobre a ciência; apuração dos demais aeronautas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "diverge, nega provimento",
+     "ts": "0:49:20",
+     "justificativa": "instâncias independentes; piloto responde pela aeronave; 30 kg de drogas dificilmente passariam despercebidos; idoneidade do piloto é central à segurança",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "pede vista",
+     "ts": "0:54:19",
+     "justificativa": "complexidade das nuances trazidas pelos dois votos",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:54:39",
+   "processo": "",
+   "interessado": "Superintendência de Aeronavegabilidade (ASAR)",
+   "assunto": "Proposta de resolução que aprova o programa de fomento à certificação de projetos de aviões de pequeno porte (IBR+), que reformula o IBR2020",
+   "tema": [
+    "certificação de aeronaves",
+    "fomento à indústria aeronáutica",
+    "programa Voo Simples",
+    "regulação normativa"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "pedido de vista (Benevides)",
+   "resumo_voto": "Relator votou favoravelmente ao IBR+ com ajuste no item 5.6 do anexo (sugestão de Catanant): compartilhamento de conhecimento técnico da ANAC e venda de aeronave experimental em processo de certificação; inclui propulsão elétrica após consulta pública.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "0:58:00",
+     "justificativa": "fomenta novos players e inovação, reduz obstáculos ao setor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:00:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "pede vista",
+     "ts": "1:00:28",
+     "justificativa": "vai estudar e trazer o voto na sequência",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:00:42",
+   "processo": "",
+   "interessado": "Superintendência de Padrões Operacionais (SPO)",
+   "assunto": "Emenda ao RBAC 103 (operação aerodesportiva em aeronaves sem certificado de aeronavegabilidade): obrigatoriedade de porte a bordo do cadastro do aerodesportista e da aeronave",
+   "tema": [
+    "regulação normativa",
+    "RBAC 103",
+    "aviação desportiva / ultraleves",
+    "consulta pública"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Harmoniza requisitos de porte de documentos; baixo impacto; contribuições da CP 12/2020 (159) fora do escopo, a avaliar em futura revisão.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "1:02:00",
+     "justificativa": "facilita a fiscalização fora da cobertura de telefonia móvel; baixo impacto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:04:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:04:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:04:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:04:43",
+   "processo": "",
+   "interessado": "Superintendência de Aeronavegabilidade (ASAR)",
+   "assunto": "Emenda 7 ao RBAC 34 (drenagem de combustível e emissões de motores), incorporando a emenda 10 do Volume 2 do Anexo 16 da OACI",
+   "tema": [
+    "regulação normativa",
+    "RBAC 34",
+    "meio ambiente / emissões",
+    "harmonização internacional (OACI)"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualiza o regulamento por referência, alinhando ao padrão internacional e evitando custos de novos ensaios de certificação; uma única contribuição na consulta pública.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "1:06:30",
+     "justificativa": "alinhamento internacional, redução de burocracia e de impactos ambientais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:09:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:09:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:09:53",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:10:08",
+   "processo": "",
+   "interessado": "Embraer / ALH Colus Tecnologia (requerente)",
+   "assunto": "Condição especial para a base de certificação de tipo dos Embraer ERJ-190 e 190-200 (configuração cargueiro com compartimento de carga classe F), aplicável a outras aeronaves a critério da ANAC",
+   "tema": [
+    "certificação de aeronaves",
+    "condição especial",
+    "segurança contra incêndio",
+    "Embraer"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovou a condição especial (requisitos da emenda 25-142 do 14 CFR Part 25 da FAA, ainda não incorporados ao RBAC 25), sem consulta pública por seu caráter específico; extensão a outras certificações condicionada à concordância do requerente e avaliação da área técnica.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "1:12:00",
+     "justificativa": "consistente com a FAA; níveis aceitáveis de segurança contra incêndio; não configura alteração normativa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:17:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:17:38",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:17:42",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "1",
+   "motivo": "Relator Catanant pediu retirada e renovação do prazo de relatoria"
+  },
+  {
+   "id": "5",
+   "motivo": "Relator Tiago Pereira pediu retirada e renovação do prazo de relatoria"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros: nomes distorcidos (ex.: Rogério/Rogério panitz = Benevides; Ricardo Catanant/Caetano = Catanant; Thiago = Tiago Pereira), números de processo não citados em áudio, omitidos.",
+  "Presidente (Juliano Noman) não nomeado na legenda: inferido pelo mandatos/nota_presidente; votos dele com confiança media. Tiago Pereira, Catanant e Benevides identificados pelo contexto da relatoria.",
+  "Identificação de quem pede vista nos itens 3, 6 e 7 inferida do contexto (pergunta do presidente a cada diretor); item 3 media-baixa.",
+  "Interessado do item 10 e valores de multa (item 3) podem estar distorcidos pela legenda; ts de votos de seguidores aproximados.",
+  "Menção a diretor Rafael Botelho (mandato encerrado) apenas no relatório do item 3; não votou."
+ ]
+}

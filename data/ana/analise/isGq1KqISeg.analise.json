@@ -1,0 +1,257 @@
+{
+ "meta": {
+  "video_id": "isGq1KqISeg",
+  "fonte": "legenda automática do YouTube; sem marcadores de falante confiáveis; ts = tempo do vídeo (sessão começa ~0:15); ts da maior parte dos votos aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "868",
+  "data": "2023-03-14",
+  "formato": "presencial/transmitida (reunião deliberativa ordinária)",
+  "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente)",
+  "diretores_presentes": [
+   "Veronica Sánchez",
+   "Ana Carolina Argolo",
+   "Mauricio Abijaodi",
+   "Filipe Sampaio"
+  ],
+  "ausentes": [
+   "Vitor Saback (mencionado como autoridade delegada no processo 5223/2019; ausência não confirmada)"
+  ],
+  "observacoes": [
+   "Ata da reunião 867 aprovada; comunicados de Ana Carolina (Produtor de Águas, Dia Mundial da Água) e Filipe Sampaio (workshop de segurança de barragens com o Corpo de Engenheiros dos EUA).",
+   "Dois itens extrapauta aceitos: 5332/2020 (UHE Manso) e 2932/2018 (tarifa do PISF)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:25:20",
+   "processo": "5223/2019",
+   "interessado": "Leonardo Rodrigues da Rocha, Bruno Rodrigues da Rocha e Luci Gouveia Dias (irrigação, Fazenda Recanto)",
+   "assunto": "Alteração de outorga de direito de uso de recursos hídricos (Res. ANA 1433/2016) para captação no Rio Pardo, Indaiabira/MG, com ampliação de volume, mudança de cultura (café) e vigência de 10 anos",
+   "tema": [
+    "outorga",
+    "irrigação",
+    "Rio Pardo (marco regulatório, Alto Pardo)",
+    "renovação antecipada de outorga"
+   ],
+   "relator": "Mauricio Abijaodi",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Favorável: demandas compatíveis, respeito ao limite outorgável do Alto Pardo (Res. ANA 101/2021), disponibilidade hídrica (parecer técnico 82/2023), ordem de prioridade do marco regulatório e anuência do usuário ao prazo de 10 anos.",
+   "votos": [
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "relator, aprova",
+     "ts": "0:40:30",
+     "justificativa": "compatibilidade com o marco regulatório do Rio Pardo, disponibilidade hídrica e anuência do usuário ao prazo de 10 anos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha o relator",
+     "ts": "0:41:06",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "acompanha o relator",
+     "ts": "0:41:10",
+     "justificativa": "antes questionou se o usuário havia sido consultado sobre o prazo; relator confirmou resposta nos autos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "aprova (presidente da sessão; voto não explícito na legenda)",
+     "ts": "0:41:15",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:42:30",
+   "processo": "193/2020",
+   "interessado": "Leonardo Rodrigues da Rocha (reservatório, Rio Pardo, Indaiabira/MG)",
+   "assunto": "Outorga para captação no Rio Pardo com finalidade de reservatório; retirado de pauta pelo relator para completar diligências da área técnica sobre a barragem",
+   "tema": [
+    "outorga",
+    "Rio Pardo",
+    "retirada de pauta"
+   ],
+   "relator": "Mauricio Abijaodi",
+   "resultado": "retirado de pauta (volta na próxima reunião deliberativa)",
+   "resumo_voto": "Relator pediu retirada porque a área técnica não respondeu a tempo às diligências sobre as condições da pequena barragem; colegas concordaram.",
+   "votos": [
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "pede retirada de pauta",
+     "ts": "0:42:35",
+     "justificativa": "diligências à área técnica sem resposta a tempo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "de acordo com a retirada",
+     "ts": "0:42:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "de acordo com a retirada",
+     "ts": "0:42:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "de acordo; declara retirado de pauta",
+     "ts": "0:42:48",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:42:57",
+   "processo": "3227/2022",
+   "interessado": "ANA (Superintendência de Regulação do Saneamento Básico)",
+   "assunto": "Conveniência e oportunidade de abertura de processo regulatório para ato normativo e manual de procedimentos internos sobre ação mediadora e arbitral da ANA (Lei 14.026/2020)",
+   "tema": [
+    "mediação/arbitragem",
+    "regulação normativa",
+    "saneamento",
+    "agenda regulatória"
+   ],
+   "relator": "Mauricio Abijaodi",
+   "resultado": "não identificado na legenda (trecho da votação omitido); cenário moderado recomendado",
+   "resumo_voto": "Relator concorda com a área técnica: cenário moderado (ação mediadora/arbitral restrita à interpretação das normas de referência, preferencialmente direta pela ANA), com possibilidade de evoluir para cenários mais exigentes depois.",
+   "votos": [
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "relator, adota o cenário moderado",
+     "ts": "0:46:44",
+     "justificativa": "cenário compatível com a capacidade operacional da agência e a fase inicial da agenda regulatória; mediação privada como alternativa",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "favorável (elogia o relato e a escolha do cenário)",
+     "ts": "0:47:30",
+     "justificativa": "12 normas de referência previstas para 2023; cenário aderente ao regimento interno",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "favorável (comentário sobre aderência ao regimento e à Lei 14.026)",
+     "ts": "0:48:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:55:00",
+   "processo": "5332/2020",
+   "interessado": "Furnas Centrais Elétricas S.A. (UHE Manso, Rio Manso, Chapada dos Guimarães e Nova Brasilândia/MT)",
+   "assunto": "Outorga de direito de uso de recursos hídricos para UHE Manso (extrapauta a pedido da relatora, para alinhar com o licenciamento ambiental)",
+   "tema": [
+    "outorga",
+    "setor elétrico (hidrelétrica)",
+    "extrapauta",
+    "licenciamento ambiental"
+   ],
+   "relator": "Ana Carolina Argolo",
+   "resultado": "aprovado (inclusão extrapauta aceita por todos)",
+   "resumo_voto": "Favorável à outorga a Furnas para a UHE Manso, com vazão mínima remanescente Q95 e vigência alinhada à concessão (até 2037); pede excluir da minuta a menção à Resolução Conjunta ANA/ANEEL 3/2010.",
+   "votos": [
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "relatora, aprova",
+     "ts": "0:58:00",
+     "justificativa": "integração entre outorga e licenciamento ambiental; instrução conforme os normativos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "aprova",
+     "ts": "1:00:54",
+     "justificativa": "destacou que a obtenção da outorga, embora não obrigatória, justifica-se pela licença ambiental",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "aprova",
+     "ts": "1:00:54",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "aprova",
+     "ts": "1:00:54",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:01:03",
+   "processo": "2932/2018",
+   "interessado": "Codevasf (operadora federal do PISF); estados beneficiados",
+   "assunto": "Tarifa do serviço de adução de água bruta do Projeto de Integração do Rio São Francisco (PISF) para 2023 (extrapauta a pedido do relator)",
+   "tema": [
+    "tarifas",
+    "adução de água bruta",
+    "PISF / Rio São Francisco",
+    "extrapauta",
+    "energia (Lei 14.182/2021)"
+   ],
+   "relator": "Filipe Sampaio",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Aprova a resolução com a tarifa do PISF 2023 (parcela fixa ~R$ 202,9 mi e variável ~R$ 71,9 mi); energia contratada com a Chesf a R$ 80/MWh (R$ 103,21 com ICMS), cerca de um terço do custo anterior.",
+   "votos": [
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "relator, aprova",
+     "ts": "1:15:00",
+     "justificativa": "fundamentos das áreas técnicas; Lei 14.182/2021 reduziu o custo de energia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "aprova (parabeniza o relator; voto não explícito)",
+     "ts": "1:17:00",
+     "justificativa": "destacou o efeito da lei de capitalização da Eletrobras para o custeio da energia",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha o relator",
+     "ts": "1:20:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "acompanha o relator",
+     "ts": "1:20:11",
+     "justificativa": "registrou que quer ver o PISF em operação comercial e as tarifas efetivamente aplicadas",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "processo": "193/2020",
+   "relator": "Mauricio Abijaodi",
+   "motivo": "diligências à área técnica sobre a barragem sem resposta a tempo"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda sem marcadores de tempo internos confiáveis: ts estimados por interpolação sobre a transcrição bruta.",
+  "Presidente da sessão inferida: quem abre a reunião agradece a presença de Ana Carolina, Maurício e Felipe, e Verônica é tratada como diretora-presidente; confiança media/baixa nos votos dela.",
+  "Item 3 (3227/2022): trecho da votação e do resultado omitido/misturado na legenda; resultado não identificado, provável aprovação.",
+  "Itens 3, 4 e 5: votos de Veronica Sánchez e, no item 4, dos demais, inferidos de aprovação geral sem manifestação explícita.",
+  "A transcrição termina em ~1:21:40 no item 5; possíveis itens seguintes e o encerramento não aparecem na legenda disponível.",
+  "Nome do diretor Vitor Saback aparece só como autoridade delegada; Nazareno é o secretário-geral (não diretor)."
+ ]
+}
