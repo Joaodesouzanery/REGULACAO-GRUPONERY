@@ -12,7 +12,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2024 | diretoria | 5 | 5 | 0 |
 | 2024 | audiencia | 4 | 0 | 0 |
 | 2023 | workshop | 2 | 0 | 0 |
-| 2023 | diretoria | 29 | 11 | 0 |
+| 2023 | diretoria | 29 | 23 | 0 |
 | 2023 | audiencia | 2 | 0 | 0 |
 | 2022 | diretoria | 43 | 0 | 0 |
 | 2022 | audiencia | 1 | 0 | 0 |
@@ -80,3 +80,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2023-06-22 · 2023 - 9ª Reunião Ordinária Pública da Diretoria Colegiada. · `qvyJnYVHd2M`
 - 2023-05-26 · 2014 - 18º Reunião Ordinária da Diretoria Colegiada da Anvisa · `ED6UMob8hxI`
 - 2023-05-25 · 8ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa 2023 · `dKhDLq8WyDI`
+- 2023-05-11 · 7ª Reunião Ordinária Pública da Diretoria Colegiada · `F3a4syMXNwQ`
+- 2023-05-04 · 6ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 · `H7LENFW4gp4`
+- 2023-04-13 · 5ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 · `3BgrIIrQydk`
+- 2023-03-29 · 4ª Reunião Ordinária Pública da Diretoria Colegiada · `KsRcgI06_-k`
+- 2023-03-16 · 2023 - 3ª Reunião Ordinária Pública da Diretoria Colegiada. · `iSTFMjsP9TA`
+- 2023-03-01 · 2023 - 2ª Reunião Ordinária Pública da Diretoria Colegiada. · `8qEWVx970ik`
+- 2023-02-16 · 2023 - 1ª Reunião Ordinária Pública da Diretoria Colegiada. · `uMchDQFvMGg`
+- 2023-02-15 · 2023 - 1ª Reunião Ordinária Pública da Diretoria Colegiada. · `kMskuI_jzHk`
+- 2023-01-23 · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da A · `AluQ6omBw0o`
+- 2023-01-23 · 2019 - Corte 30ª Reunião Ordinária Pública da Diretoria Colegiada da A · `Wgi-En1P1VU`
+- 2023-01-11 · 2022 -18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `wPXCXAoM54U`
+- 2023-01-11 · 2022 - 20ª Reunião Ordinária Pública da Diretoria Colegiada. sig · `BfW8MsXFgtQ`
+
+Vídeos sem legenda registrados: 1 (ver `data/sem_legenda.jsonl`).

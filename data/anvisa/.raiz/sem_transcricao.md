@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **437** · 2025/workshop: 1; 2025/audiencia: 2; 2024/workshop: 4; 2024/audiencia: 4; 2023/workshop: 2; 2023/diretoria: 18; 2023/audiencia: 2; 2022/diretoria: 43; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 47; 2020/diretoria: 32; 2019/diretoria: 76; 2019/audiencia: 8; 2018/diretoria: 19; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
+Total: **425** · 2025/workshop: 1; 2025/audiencia: 2; 2024/workshop: 4; 2024/audiencia: 4; 2023/workshop: 2; 2023/diretoria: 6; 2023/audiencia: 2; 2022/diretoria: 43; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 47; 2020/diretoria: 32; 2019/diretoria: 76; 2019/audiencia: 8; 2018/diretoria: 19; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
 
 - 2025-07-07 · audiencia · Diálogo sobre a Consulta Pública CMED 1/2025 · https://www.youtube.com/watch?v=fTejyNtgyjQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-02-09 · audiencia · Audiência pública para discussão e atualização do marco regulatório de fitoteráp · https://www.youtube.com/watch?v=YQx8cy-SMzM · **ainda não baixado (rodar a coleta no Mac)**
@@ -19,22 +19,10 @@ Total: **437** · 2025/workshop: 1; 2025/audiencia: 2; 2024/workshop: 4; 2024/au
 - 2023-10-19 · workshop · “Workshop para Construção de Estratégia Regulatória para Inovação Radical no Bra · https://www.youtube.com/watch?v=0OaLwrSC3CE · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-07-27 · audiencia · 2ª Reunião sobre a Consulta Pública nº 1187 de 27/07/2023 · https://www.youtube.com/watch?v=Hfo06DrIgZ4 · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-07-10 · audiencia · Diálogo Setorial   Consulta Pública CP 1 158 2023 20230628 143648 Gravação de Re · https://www.youtube.com/watch?v=zxoxQPCWLxU · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-05-11 · diretoria · 7ª Reunião Ordinária Pública da Diretoria Colegiada · https://www.youtube.com/watch?v=F3a4syMXNwQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-05-04 · diretoria · 6ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 · https://www.youtube.com/watch?v=H7LENFW4gp4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-04-13 · diretoria · 5ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 · https://www.youtube.com/watch?v=3BgrIIrQydk · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-03-29 · diretoria · 4ª Reunião Ordinária Pública da Diretoria Colegiada · https://www.youtube.com/watch?v=KsRcgI06_-k · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-03-16 · diretoria · 2023 - 3ª Reunião Ordinária Pública da Diretoria Colegiada. · https://www.youtube.com/watch?v=iSTFMjsP9TA · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-03-01 · diretoria · 2023 - 2ª Reunião Ordinária Pública da Diretoria Colegiada. · https://www.youtube.com/watch?v=8qEWVx970ik · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-02-16 · diretoria · 2023 - 1ª Reunião Ordinária Pública da Diretoria Colegiada. · https://www.youtube.com/watch?v=uMchDQFvMGg · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-02-15 · diretoria · 2023 - 1ª Reunião Ordinária Pública da Diretoria Colegiada. · https://www.youtube.com/watch?v=kMskuI_jzHk · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-01-23 · diretoria · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=AluQ6omBw0o · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-01-23 · diretoria · 2019 - Corte 30ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=Wgi-En1P1VU · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-01-11 · diretoria · 2022 -18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=wPXCXAoM54U · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-01-11 · diretoria · 2022 -18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=LU6XiVYLScs · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-01-11 · diretoria · 2022 - 2ª Reunião extraordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=VCrNB2NXVVA · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-01-11 · diretoria · 2022 - 2ª Reunião extraordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=da5zNcqs9Qk · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-01-11 · diretoria · 2022 - 20ª Reunião Ordinária Pública da Diretoria Colegiada. sig · https://www.youtube.com/watch?v=BfW8MsXFgtQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-01-11 · diretoria · 2022 - 20ª Reunião Ordinária Pública da Diretoria Colegiada. · https://www.youtube.com/watch?v=QOO74sofxQI · **ainda não baixado (rodar a coleta no Mac)**
+- 2023-01-11 · diretoria · 2022 - 20ª Reunião Ordinária Pública da Diretoria Colegiada. · https://www.youtube.com/watch?v=QOO74sofxQI · **legenda desativada/inexistente no YouTube**
 - 2023-01-11 · diretoria · 2022 - 11ª Reunião extraordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=izLb1NXh-ec · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-01-11 · diretoria · 2020 - Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=fIE3ajpiNc0 · **ainda não baixado (rodar a coleta no Mac)**
 - 2022-12-23 · diretoria · 2022 - 24ª Reunião Ordinária Pública da Diretoria Colegiada. · https://www.youtube.com/watch?v=CTr06bJ0RXw · **ainda não baixado (rodar a coleta no Mac)**
