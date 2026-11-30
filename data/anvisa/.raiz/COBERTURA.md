@@ -5,22 +5,22 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
 | 2026 | diretoria | 14 | 14 | 0 |
-| 2025 | workshop | 1 | 0 | 0 |
+| 2025 | workshop | 1 | 1 | 0 |
 | 2025 | diretoria | 18 | 18 | 0 |
 | 2025 | audiencia | 2 | 2 | 0 |
-| 2024 | workshop | 4 | 0 | 0 |
+| 2024 | workshop | 4 | 4 | 0 |
 | 2024 | diretoria | 5 | 5 | 0 |
 | 2024 | audiencia | 4 | 3 | 0 |
-| 2023 | workshop | 2 | 0 | 0 |
+| 2023 | workshop | 2 | 2 | 0 |
 | 2023 | diretoria | 29 | 24 | 0 |
 | 2023 | audiencia | 2 | 2 | 0 |
 | 2022 | diretoria | 43 | 43 | 0 |
 | 2022 | audiencia | 1 | 1 | 0 |
-| 2021 | workshop | 1 | 0 | 0 |
+| 2021 | workshop | 1 | 1 | 0 |
 | 2021 | diretoria | 47 | 47 | 0 |
 | 2020 | diretoria | 32 | 30 | 0 |
 | 2019 | diretoria | 76 | 74 | 0 |
-| 2019 | audiencia | 8 | 6 | 0 |
+| 2019 | audiencia | 8 | 8 | 0 |
 | 2018 | diretoria | 19 | 19 | 0 |
 | 2017 | diretoria | 11 | 0 | 0 |
 | 2016 | workshop | 2 | 0 | 0 |
