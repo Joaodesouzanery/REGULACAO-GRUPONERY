@@ -11,7 +11,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2026 | audiencia | 9 | 0 | 0 |
 | 2025 | diretoria | 29 | 29 | 0 |
 | 2025 | audiencia | 13 | 0 | 0 |
-| 2024 | diretoria | 30 | 5 | 0 |
+| 2024 | diretoria | 30 | 17 | 0 |
 | 2024 | audiencia | 9 | 0 | 0 |
 | 2023 | diretoria | 22 | 0 | 0 |
 | 2023 | audiencia | 14 | 0 | 0 |
@@ -82,5 +82,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2024-12-14 · 12ª Reunião Extraordinária de Diretoria Colegiada · `Z-xCgL7jMR8`
 - 2024-11-26 · 615ª Reunião da Diretoria Colegiada · `RGDTx9UgikU`
 - 2024-11-05 · 614ª Reunião da Diretoria Colegiada · `Q5LIvEsxsJ0`
+- 2024-10-26 · 11ª Reunião Extraordinária de Diretoria Colegiada · `9mIxykMuEAc`
+- 2024-10-15 · 613ª Reunião Ordinária da Diretoria Colegiada - DICOL · `T7HzHAXBvwc`
+- 2024-10-09 · 10ª Reunião Extraordinária da Diretoria Colegiada · `rEXfuDRUMHw`
+- 2024-09-28 · 612ª Reunião Ordinária da Diretoria Colegiada - DICOL · `60LxPoCRfUY`
+- 2024-09-21 · 9ª Reunião Extraordinária da Diretoria Colegiada - DICOL · `reDgByjy2mo`
+- 2024-09-02 · 611ª Reunião Ordinária de Diretoria Colegiada 20240902 140245 Gravação · `F_9xs5-098Q`
+- 2024-08-13 · 610ª Reunião da Diretoria Colegiada · `Q3ZuiJVJmbU`
+- 2024-07-30 · 8ª Reunião Extraordinária da Diretoria Colegiada · `Fh1t9mulfEI`
+- 2024-07-23 · 609ª Reunião da Diretoria Colegiada · `BdeQzBreIak`
+- 2024-07-13 · 7ª Reunião Extraordinária da Diretoria Colegiada · `BA07L1jRj7g`
+- 2024-07-01 · 608ª Reunião da Diretoria Colegiada · `O3bZlC6PhcI`
+- 2024-06-12 · 6ª Reunião Extraordinária da Diretoria Colegiada · `mgdMNpA7uE4`
 
 Vídeos sem legenda registrados: 1 (ver `data/sem_legenda.jsonl`).
