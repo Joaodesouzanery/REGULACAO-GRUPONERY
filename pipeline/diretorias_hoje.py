@@ -19,6 +19,7 @@ for AG in TAB:
         for d in M:
             ini, fim = (d.get("inicio") or "")[:10], d.get("fim") or d.get("fim_legal")
             if not ini or ini > HOJE or (fim and str(fim)[:10] < HOJE) or d.get("saida"): continue
+            if not fim and "substitut" in (d.get("situacao", "") + d.get("cargo", "")).lower() and ini[:10] < (datetime.date.fromisoformat(HOJE) - datetime.timedelta(days=365)).isoformat(): continue  # substituto antigo sem fim registrado
             ato = d.get("ato_dou") or (f"DOU {fmt(d['nomeacao_dou'])}" if d.get("nomeacao_dou") else "não conferido no DOU")
             linhas.append((dg(d.get("cargo")), d.get("situacao") != "titular", ini, d.get("nome_completo") or d["diretor"], d.get("cargo"), d.get("situacao", ""), ini, fim, ato))
         fonte = f"`{f}`"

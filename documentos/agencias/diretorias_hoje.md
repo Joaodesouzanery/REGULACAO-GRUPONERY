@@ -25,7 +25,6 @@ Fonte: `data/anac/mandatos.json`.
 | Tiago Chagas Faierstein | Diretor-Presidente | titular | 17/09/2025 | 19/03/2030 | DOU 29/08/2025 |
 | Antonio Mathias Nogueira Moreira | Diretor | titular | 17/09/2025 | 19/03/2030 | DOU 29/08/2025 |
 | Rui Chagas Mesquita | Diretor | titular | 17/09/2025 | 07/08/2029 | DOU 29/08/2025 |
-| Roberto José Silveira Honorato | Diretor-Presidente substituto (2025); Diretor substituto (2026) | substituto | 01/01/2025 | — | não conferido no DOU |
 | Cláudio Beschizza Ianelli | Diretor substituto | substituto | 24/04/2026 | — | não conferido no DOU |
 | *vaga* (ex-Luiz Ricardo) | Diretoria | vaga desde 19/03/2026 | — | — | substituto: Roberto Honorato |
 | *vaga* (ex-Tiago Sousa Pereira (renúncia)) | Diretoria | vaga desde 01/02/2026 | — | — | substituto: Cláudio Ianelli |
@@ -88,9 +87,6 @@ Fonte: `data/anatel/mandatos.json`.
 | Alexandre Reis Siqueira Freire | Conselheiro; Presidente substituto/interino desde 05/11/2026 | titular | 08/12/2022 | 04/11/2027 | DOU 30/11/2022 |
 | Edson Victor Eugenio de Holanda | Conselheiro | titular | 10/09/2025 | 04/11/2029 | DOU 29/08/2025 |
 | Octavio Penna Pieranti | Conselheiro | titular | 10/09/2025 | 04/11/2028 | DOU 29/08/2025 |
-| Raphael Garcia de Souza | Conselheiro substituto | substituto | 05/11/2021 | — | não conferido no DOU |
-| Wilson Diniz Wellisch | Presidente substituto | substituto | 31/01/2022 | — | não conferido no DOU |
-| Nilo Pasquali | Conselheiro substituto | substituto | 04/11/2022 | — | não conferido no DOU |
 | Suzana Silva Rodrigues | Conselheira substituta | substituto | 01/09/2026 | — | não conferido no DOU |
 | *vaga* (ex-Carlos Baigorri) | Presidente | vaga desde 04/11/2026 | — | — | substituto: Alexandre Freire (presidente substituto); Nilo Pasquali (conselheiro substituto) |
 | *vaga* (ex-Vicente Aquino) | 5º assento | vaga desde 04/11/2025 | — | — | substituto: Suzana Silva Rodrigues (desde 01/09/2026) |
