@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **153** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/audiencia: 9; 2025/audiencia: 13; 2024/audiencia: 9; 2023/audiencia: 14; 2022/workshop: 2; 2022/audiencia: 9; 2021/audiencia: 3; 2020/diretoria: 2; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 19; 2019/audiencia: 2; 2018/diretoria: 19; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
+Total: **142** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/audiencia: 9; 2025/audiencia: 13; 2024/audiencia: 9; 2023/audiencia: 14; 2022/workshop: 2; 2022/audiencia: 9; 2021/audiencia: 3; 2020/diretoria: 2; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 8; 2019/audiencia: 2; 2018/diretoria: 19; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
 
 - 2109-12-02 · diretoria · 520ª Reunião da Diretoria Colegiada - 02/12/2109 · https://www.youtube.com/watch?v=zL7CWqK8-YI · **legenda desativada/inexistente no YouTube**
 - 2026-11-17 · audiencia · Public Hearing No. 71 · https://www.youtube.com/watch?v=5VPSNQefe5Y · **ainda não baixado (rodar a coleta no Mac)**
@@ -71,19 +71,8 @@ Total: **153** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/a
 - 2020-09-18 · diretoria · 17a Reuniao Extraordinaria da Diretoria Colegiada resumo 02 · https://www.youtube.com/watch?v=9R7cbJ_tsLU · **transcrição sem fala útil (1440 caracteres; só música/ruído)**
 - 2020-07-24 · audiencia · Audiência Pública nº 16 · https://www.youtube.com/watch?v=DnLNuu6hNJM · **ainda não baixado (rodar a coleta no Mac)**
 - 2020-03-16 · diretoria · 3 Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=bhN0ApmlnD4 · **legenda desativada/inexistente no YouTube**
-- 2019-12-17 · diretoria · 521ª Reunião de Diretoria Colegiada - 17/12/2019 · https://www.youtube.com/watch?v=bDgVw_PVrR0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-10-31 · diretoria · 518ª Reunião da Diretoria Colegiada - 31/10/2019 · https://www.youtube.com/watch?v=YLeTJwtn8tw · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-10-10 · diretoria · 517° Reunião de Diretoria Colegiada - 10/10/2019 · https://www.youtube.com/watch?v=jecIK4_GPyU · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-09-30 · diretoria · 516ª Reunião de Diretoria Colegiada - 30/09/2019 · https://www.youtube.com/watch?v=-jF207j4XJs · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-09-16 · diretoria · 515° Reunião da Diretoria Colegiada - 16/09/2019 · https://www.youtube.com/watch?v=oe0t25FQWGY · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-08-27 · diretoria · 514ª Reunião da Diretoria Colegiada - 27/08/2019 · https://www.youtube.com/watch?v=AwllO2ml0h8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-07-30 · diretoria · 512ª Reunião de Diretoria Colegiada - 30/07/2019 · https://www.youtube.com/watch?v=mkVJ5oTobMw · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-07-16 · diretoria · 511ª Reunião de Diretoria Colegiada - 16/07/2019 · https://www.youtube.com/watch?v=SViXtDECNHc · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-06-28 · diretoria · 510ª Reunião de Diretoria Colegiada - 28/06/2019 · https://www.youtube.com/watch?v=p01OcHxH3cw · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-05-28 · diretoria · 508ª Reunião de Diretoria Colegiada - 28/05/2019 · https://www.youtube.com/watch?v=kzRZNXEfpks · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-05-06 · diretoria · 507ª Reunião de Diretoria Colegiada - 06/05/2019 · https://www.youtube.com/watch?v=cws50FDIqaY · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-04-25 · diretoria · 506ª Reunião de Diretoria Colegiada - 25/04/2019 · https://www.youtube.com/watch?v=BipIFE3WlSY · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-04-11 · diretoria · 505ª Reunião de Diretoria Colegiada - 11/04/2019 · https://www.youtube.com/watch?v=WR5RY4Gtk_U · **ainda não baixado (rodar a coleta no Mac)**
+- 2019-10-10 · diretoria · 517° Reunião de Diretoria Colegiada - 10/10/2019 · https://www.youtube.com/watch?v=jecIK4_GPyU · **legenda desativada/inexistente no YouTube**
+- 2019-09-30 · diretoria · 516ª Reunião de Diretoria Colegiada - 30/09/2019 · https://www.youtube.com/watch?v=-jF207j4XJs · **transcrição sem fala útil (92 caracteres; só música/ruído)**
 - 2019-04-08 · audiencia · Audiência Pública Nº14 - 2ª parte · https://www.youtube.com/watch?v=6mdXs_d5raM · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-04-08 · audiencia · Audiência Pública Nº14 - 1ª parte · https://www.youtube.com/watch?v=-9pJIhOvU4c · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-03-28 · diretoria · 504ª Reunião de Diretoria Colegiada - 28/03/2019 · https://www.youtube.com/watch?v=CPGFpEazT3s · **ainda não baixado (rodar a coleta no Mac)**

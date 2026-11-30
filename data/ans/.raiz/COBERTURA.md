@@ -23,7 +23,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2020 | diretoria | 33 | 32 | 0 |
 | 2020 | audiencia | 2 | 0 | 0 |
 | 2019 | workshop | 2 | 0 | 0 |
-| 2019 | diretoria | 19 | 0 | 0 |
+| 2019 | diretoria | 19 | 12 | 0 |
 | 2019 | audiencia | 2 | 0 | 0 |
 | 2018 | diretoria | 19 | 0 | 0 |
 | 2017 | workshop | 2 | 0 | 0 |
@@ -226,5 +226,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2020-03-20 · 524ª Reunião da Diretoria Colegiada - 20/03/2020 · `aUqq8irZWho`
 - 2020-03-04 · 523° Reunião da Diretoria Colegiada - 04/03/2020 · `7fRjJ1rtVq4`
 - 2020-02-12 · 522° Reunião da Diretoria Colegiada - 12/02/2020 · `NO3yXrtBg0E`
+- 2019-12-17 · 521ª Reunião de Diretoria Colegiada - 17/12/2019 · `bDgVw_PVrR0`
+- 2019-10-31 · 518ª Reunião da Diretoria Colegiada - 31/10/2019 · `YLeTJwtn8tw`
+- 2019-09-30 · 516ª Reunião de Diretoria Colegiada - 30/09/2019 · `-jF207j4XJs`
+- 2019-09-16 · 515° Reunião da Diretoria Colegiada - 16/09/2019 · `oe0t25FQWGY`
+- 2019-08-27 · 514ª Reunião da Diretoria Colegiada - 27/08/2019 · `AwllO2ml0h8`
+- 2019-07-30 · 512ª Reunião de Diretoria Colegiada - 30/07/2019 · `mkVJ5oTobMw`
+- 2019-07-16 · 511ª Reunião de Diretoria Colegiada - 16/07/2019 · `SViXtDECNHc`
+- 2019-06-28 · 510ª Reunião de Diretoria Colegiada - 28/06/2019 · `p01OcHxH3cw`
+- 2019-05-28 · 508ª Reunião de Diretoria Colegiada - 28/05/2019 · `kzRZNXEfpks`
+- 2019-05-06 · 507ª Reunião de Diretoria Colegiada - 06/05/2019 · `cws50FDIqaY`
+- 2019-04-25 · 506ª Reunião de Diretoria Colegiada - 25/04/2019 · `BipIFE3WlSY`
+- 2019-04-11 · 505ª Reunião de Diretoria Colegiada - 11/04/2019 · `WR5RY4Gtk_U`
 
-Vídeos sem legenda registrados: 2 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 3 (ver `data/sem_legenda.jsonl`).
