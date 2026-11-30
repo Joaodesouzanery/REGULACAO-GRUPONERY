@@ -18,7 +18,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2022 | workshop | 2 | 0 | 0 |
 | 2022 | diretoria | 36 | 36 | 0 |
 | 2022 | audiencia | 9 | 0 | 0 |
-| 2021 | diretoria | 29 | 13 | 0 |
+| 2021 | diretoria | 29 | 25 | 0 |
 | 2021 | audiencia | 3 | 0 | 0 |
 | 2020 | diretoria | 33 | 0 | 0 |
 | 2020 | audiencia | 2 | 0 | 0 |
@@ -178,5 +178,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2021-08-30 · Resumo da 556ª Reunião da Diretoria Colegiada · `ZeBSAwz-9-0`
 - 2021-08-11 · 555ª Reunião da Diretoria Colegiada · `wHuCNgKyjlQ`
 - 2021-07-29 · Resumo da 554ª Reunião da Diretoria Colegiada · `HGThkElRwUQ`
+- 2021-07-15 · Resumo da 553ª Reunião da Diretoria Colegiada · `O8KtABQ51-k`
+- 2021-07-14 · 4ª Reunião Extraordinária da Diretoria Colegiada · `nl68OT7gbXg`
+- 2021-06-28 · Resumo da 552ª Reunião da Diretoria Colegiada · `SM8udLq5sRo`
+- 2021-06-14 · Resumo da 551ª Reunião da Diretoria Colegiada · `CkUQzsK_VkY`
+- 2021-06-02 · Resumo da 550ª Reunião da Diretoria Colegiada · `ESJp0pJZJCY`
+- 2021-05-24 · Resumo da 549ª Reunião da Diretoria Colegiada · `sMDCKjFfMBI`
+- 2021-05-05 · Resumo da 548ª Reunião da Diretoria Colegiada · `l23t8eXRHEs`
+- 2021-04-19 · Resumo da 547ª Reunião da Diretoria Colegiada · `8dMxFP0ykGM`
+- 2021-03-29 · Resumo da 546ª Reunião da Diretoria Colegiada · `pk1cgnIJx0c`
+- 2021-03-25 · 2ª Reunião Extraordinária da Diretoria Colegiada · `d6HEIKeBJns`
+- 2021-03-16 · Resumo da 545ª Reunião Ordinária de Diretoria Colegiada · `io9sYGDzvLY`
+- 2021-03-15 · 1ª  Reunião Extraordinária da Diretoria Colegiada de 2021 · `BLzAHBSUbbs`
 
 Vídeos sem legenda registrados: 1 (ver `data/sem_legenda.jsonl`).
