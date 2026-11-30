@@ -77,6 +77,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `preparar_fotos.py` | Gera os recortes fixos das fotos de setor para os relatórios (sempre as mesmas imagens, sem corte feio). Uso: python3 pipeline/preparar_fotos.py Entrada: docs/marca/setores/<setor>.jpg +… |
 | `previa_completa.py` | Prévia COMPLETA gratuita (10–14 páginas) para prospect, só com dado público: capa, painel com falas, diretoria sem desfoque e controle por cadeira, temas da empresa analisados, agenda e «o que… |
 | `previsao.py` | Previsão de votação por diretor (passado × futuro) — usada no relatório por empresa. Ideia simples e auditável: para cada diretor do colegiado atual, a taxa histórica de acompanhar o relator nos… |
+| `prospects_painel.py` | Painel de prospecção otimizado: documentos/comercial/prospects_painel.xlsx Junta prospects.csv + prospects_contatos.xlsx e calcula PRIORIDADE com dado da base: itens na diretoria nos últimos 24 meses… |
 | `radar.py` | Radar de Previsibilidade Regulatória — monitoramento contínuo de um cliente (1–2 páginas + resumo para e-mail). Quatro sinais + agenda, só FATOS com fonte (skill previsibilidade-regulatoria): 0.… |
 | `raio_x.py` | Atalho: python3 pipeline/raio_x.py clientes/<x>/<pasta> (= pipeline/monitoramento.py <pasta> raio_x) |
 | `relatorio.py` | Relatório da consultoria (PDF, identidade Grupo Nery) a partir de uma pasta de semana do cliente. Uso: python3 pipeline/relatorio.py clientes/<cliente>/<AAAA-semNN> [--titulo "..."] [--agencia antt]… |

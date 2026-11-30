@@ -61,7 +61,7 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 
 ## 3. Inventário de arquivos no repositório
 
-### Documentos prontos (comercial, contratos, agências, produto, marketing) — `documentos/` (102 arquivos)
+### Documentos prontos (comercial, contratos, agências, produto, marketing) — `documentos/` (104 arquivos)
 
 - `documentos/`: README.md
 - `documentos/agencias/aneel/`: panorama_aneel.html, panorama_aneel.pdf
@@ -69,7 +69,7 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 - `documentos/agencias/antaq/`: panorama_antaq.html, panorama_antaq.pdf
 - `documentos/agencias/antt/`: panorama_antt.html, panorama_antt.pdf
 - `documentos/agencias/`: auditoria_mandatos.md, diretorias_hoje.md, faltantes.md, transparencia_agencias.md, vacancia_12_agencias.md
-- `documentos/comercial/`: apresentacao_grupo_nery.html, apresentacao_grupo_nery.pdf, casos_detalhados.md, concorrentes.md, contatos_escritorios_associacoes.csv, contatos_portos_energia_mineracao.csv, contatos_rodovias_aviacao.csv, emails.md, estrategia.md, exemplos_de_valor.md, one_pager_grupo_nery.html, one_pager_grupo_nery.pdf, pesquisa_dados_alto_impacto.md, plano_clientes_circle.md, precos.md, produto_compliance_regulatorio.md, produtos_empresas_reguladas.md, prospects.csv, prospects.xlsx, prospects_contatos.xlsx, referencia_palantir.md, valor_e_produtos.md
+- `documentos/comercial/`: apresentacao_grupo_nery.html, apresentacao_grupo_nery.pdf, casos_detalhados.md, concorrentes.md, contatos_escritorios_associacoes.csv, contatos_portos_energia_mineracao.csv, contatos_rodovias_aviacao.csv, emails.md, estrategia.md, exemplos_de_valor.md, one_pager_grupo_nery.html, one_pager_grupo_nery.pdf, pesquisa_dados_alto_impacto.md, plano_clientes_circle.md, precos.md, produto_compliance_regulatorio.md, produtos_empresas_reguladas.md, prospects.csv, prospects.xlsx, prospects_contatos.xlsx, prospects_painel.xlsx, referencia_palantir.md, valor_e_produtos.md
 - `documentos/contratos/`: checklist_contrato.md, clausulas_cliente_final.md, clausulas_parceiro.md, dpa_lgpd.md
 - `documentos/dashboard/`: index.html
 - `documentos/exemplos/`: dashboard_exemplo_santos_brasil.html
@@ -81,7 +81,7 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 - `documentos/marketing/stories/sinais/`: 01_retirada.jpg, 02_sucessao.jpg, 03_prazo.jpg, 04_consulta.jpg
 - `documentos/marketing/stories/verbos/`: 01_monitorar.jpg, 02_analisar.jpg, 03_antecipar.jpg
 - `documentos/pacote/`: README.md, agenda_comparativa.md, alerta_pre_pauta.md, boletim_mensal.md, dashboard.md, demo_agencia.md, demo_empresa.md, diretoria_comparador.md, dossie_ativo.md, dossie_entidade.md, fato_urgente.md, monitoramento_8_blocos.md, pacote_mensal.md, panorama_agencias.md, radar_previsibilidade.md, raio_x_processos.md, relatorio_empresa.md, relatorio_escritorio.md, stories_posts.md
-- `documentos/produto/`: README.md, catalogo_entregas.md, como_comecar.md, conhecimento.md, modelo_comercial.md, novas_agencias.md, operacao.md, publico_alvo.md, roadmap.md, situacao_dados.md
+- `documentos/produto/`: README.md, catalogo_entregas.md, como_comecar.md, conhecimento.md, dashboard_monitoramento.md, modelo_comercial.md, novas_agencias.md, operacao.md, publico_alvo.md, roadmap.md, situacao_dados.md
 
 ### Documentação interna (roteiro, métodos, Mac, lotes, leis) — `docs/` (151 arquivos)
 
@@ -127,5 +127,5 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 
 ### Entregas a clientes e prospects — `clientes/` (fora do GitHub)
 
-37 PDFs gerados localmente; nomes e dados de cliente não são listados aqui (LGPD e confidencialidade).
+38 PDFs gerados localmente; nomes e dados de cliente não são listados aqui (LGPD e confidencialidade).
 
