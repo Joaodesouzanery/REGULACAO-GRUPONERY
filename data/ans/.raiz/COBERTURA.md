@@ -9,7 +9,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2026 | workshop | 3 | 0 | 0 |
 | 2026 | diretoria | 13 | 13 | 0 |
 | 2026 | audiencia | 9 | 0 | 0 |
-| 2025 | diretoria | 29 | 10 | 0 |
+| 2025 | diretoria | 29 | 22 | 0 |
 | 2025 | audiencia | 13 | 0 | 0 |
 | 2024 | diretoria | 30 | 0 | 0 |
 | 2024 | audiencia | 9 | 0 | 0 |
@@ -58,5 +58,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2025-09-03 · 12ª Reunião Extraordinária da Diretoria Colegiada · `jdHa8DjN1Ng`
 - 2025-08-26 · 627ª Reunião Ordinária de Diretoria Colegiada · `15P5zHVt0s4`
 - 2025-08-09 · 11ª Reunião Extraordinária da Diretoria Colegiada · `fobxA6CFdqw`
+- 2025-08-05 · 626º Reunião Ordinária de Diretoria Colegiada · `3gk6oHBfgvA`
+- 2025-07-29 · 10ª Reunião Extraordinária da Diretoria Colegiada · `ad16p7mK-is`
+- 2025-07-15 · 625ª Reunião Ordinária de Diretoria Colegiada · `jUXf2xri04I`
+- 2025-07-05 · 9ª Reunião Extraordinária de Diretoria Colegiada - DICOL · `23AogtjR6Xg`
+- 2025-06-26 · 8ª Reunião Extraordinária de Diretoria Colegiada - DICOL · `h-qkjvyZ3xo`
+- 2025-06-23 · 624ª Reunião Ordinária de Diretoria Colegiada · `EBZxj-fZOc8`
+- 2025-06-10 · 7ª Reunião Extraordinária de Diretoria Colegiada · `2LAMCAuvZ-k`
+- 2025-06-03 · 623º Reunião Ordinária de Diretoria Colegiada · `FBStGJysmOc`
+- 2025-05-26 · 6ª Reunião Extraordinária de Diretoria Colegiada 20250526 100221 Grava · `VDjinz6vIYQ`
+- 2025-05-24 · 5ª Reunião Extraordinária da Diretoria Colegiada · `9Cc1CDuaaRI`
+- 2025-05-13 · 622ª Reunião Ordinária de Diretoria Colegiada · `ETwkXafB3bU`
+- 2025-04-29 · 621° Reunião da Diretoria Colegiada · `EUD3DX_UKPE`
 
 Vídeos sem legenda registrados: 1 (ver `data/sem_legenda.jsonl`).
