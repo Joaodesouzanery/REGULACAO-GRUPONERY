@@ -1,76 +1,217 @@
 {
-  "meta": {"video_id": "AamB5yKqaag", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
-  "reuniao": {
-    "numero": "944", "data": "2025-10-13", "formato": "presencial",
-    "presidente_da_sessao": "Christianne Dias (diretora-presidente)",
-    "diretores_presentes": ["Christianne Dias", "Cristiane Battiston", "Larissa Rêgo", "Ana Carolina Argolo"],
-    "ausentes": [],
-    "observacoes": ["944ª Reunião Deliberativa Ordinária da Diretoria Colegiada; ata da reunião 943 aprovada sem ressalvas.", "Sem pedidos de sustentação oral. Secretário-geral: Mateus; procurador-geral: Davi.", "4 itens deliberados, todos aprovados por unanimidade dos presentes."]
-  },
-  "itens": [
-    {
-      "id": "DELIB 1", "ts": "0:12:18",
-      "processo": "025014035/2023", "interessado": "Superintendência de Regulação de Saneamento (coordenação de resíduos sólidos)",
-      "assunto": "Referendo da decisão que autorizou audiência pública sobre a norma de referência de indicadores operacionais de limpeza urbana e manejo de resíduos sólidos urbanos (audiência em 16/10/2025)",
-      "tema": ["saneamento", "resíduos sólidos", "norma de referência", "participação social", "audiência pública", "regulação normativa"],
-      "relator": "Cristiane Battiston", "resultado": "referendada por unanimidade dos presentes",
-      "resumo_voto": "A consulta pública (5/9 a 20/10/2025) não previu audiência; a área técnica pediu a audiência e, pela Lei 13.848/2019 e Resolução ANA 186, ela exige deliberação da Diretoria Colegiada; decisão ad referendum da presidente submetida ao colegiado.",
-      "votos": [
-        {"diretor": "Cristiane Battiston", "voto": "relator, aprova o referendo", "ts": "0:13:00", "justificativa": "cumprir os preceitos normativos de participação social na elaboração de atos regulatórios", "confianca": "alta"},
-        {"diretor": "Christianne Dias", "voto": "decisão ad referendum própria; aprova o referendo", "ts": "0:12:54", "justificativa": "audiência reforça as contribuições à norma de referência; não houve previsão expressa na deliberação anterior", "confianca": "media"},
-        {"diretor": "Larissa Rêgo", "voto": "acompanha a relatora", "ts": "0:16:30", "confianca": "media"},
-        {"diretor": "Ana Carolina Argolo", "voto": "de acordo com o referendo", "ts": "0:16:35", "confianca": "media"}
-      ]
-    },
-    {
-      "id": "DELIB 2", "ts": "0:16:50",
-      "processo": "02501001538/2022", "interessado": "Coordenação de regulação contábil; ABCON/SINDCON (pedido de 60 dias, ofício 278/2025)",
-      "assunto": "Referendo da prorrogação por 20 dias da Consulta Pública 8/2025 (norma de referência de contabilidade regulatória para água e esgoto), até 31/10/2025",
-      "tema": ["saneamento", "contabilidade regulatória", "norma de referência", "consulta pública", "regulação normativa"],
-      "relator": "Cristiane Battiston", "resultado": "referendada por unanimidade dos presentes",
-      "resumo_voto": "Complexidade do tema e dos manuais, pedido do setor e nota da área técnica; prorrogação não prejudica o cronograma da agenda regulatória (publicação até fim de 2025). Relatora favorável à manutenção da decisão ad referendum.",
-      "votos": [
-        {"diretor": "Cristiane Battiston", "voto": "relatora, favorável ao referendo", "ts": "0:18:27", "justificativa": "CP aprovada por exatos 45 dias; extensão de 20 dias atende pedidos das entidades sem comprometer o cronograma", "confianca": "alta"},
-        {"diretor": "Christianne Dias", "voto": "decisão ad referendum própria; aprova o referendo", "ts": "0:17:39", "justificativa": "atender pedidos de entidades interessadas; decisão original não previa margem de ampliação", "confianca": "media"},
-        {"diretor": "Larissa Rêgo", "voto": "acompanha a relatora", "ts": "0:22:26", "confianca": "alta"},
-        {"diretor": "Ana Carolina Argolo", "voto": "favorável ao referendo", "ts": "0:22:32", "confianca": "alta"}
-      ]
-    },
-    {
-      "id": "DELIB 3", "ts": "0:23:05",
-      "processo": "02502373/2025", "interessado": "usuário de recursos hídricos (irrigante); Superintendência de Fiscalização",
-      "assunto": "Recurso em segunda instância contra o auto de infração 5215/2025 (multa simples, COFIL) por exceder a área irrigada outorgada; retorno de pedido de vista da diretora-presidente (visto na reunião 939, 4/8/2025, após sustentação oral)",
-      "tema": ["fiscalização e sanções", "recurso administrativo", "multa simples", "outorga", "irrigação", "escassez hídrica", "termo de alocação de água (açudes Curema e Mãe d'Água)"],
-      "relator": "Christianne Dias (voto-vista; relator original foi outro diretor, não identificado)", "resultado": "recurso indeferido (autuação mantida) por unanimidade dos presentes",
-      "resumo_voto": "Após nova diligência (Nota Técnica 59/2025 da SFI), tomando por verídicos os fatos alegados, manteve-se a restrição de 8 ha por usuário no termo de alocação 2023/2024, que protegia pequenos produtores em escassez; termo 2025/2026 não limita mais a área.",
-      "votos": [
-        {"diretor": "Christianne Dias", "voto": "voto-vista: mantém o indeferimento do recurso", "ts": "0:35:40", "justificativa": "a regra de limite por usuário vigente à época era legal e visava distribuir a água escassa de forma justa; novos fatos não alteram a conclusão", "confianca": "alta"},
-        {"diretor": "Cristiane Battiston", "voto": "acompanha o voto da presidente pelo indeferimento", "ts": "0:36:16", "confianca": "alta"},
-        {"diretor": "Larissa Rêgo", "voto": "acompanha, mantém o indeferimento", "ts": "0:36:23", "confianca": "media"},
-        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o voto da presidente pelo indeferimento", "ts": "0:36:29", "confianca": "media"}
-      ]
-    },
-    {
-      "id": "DELIB 4", "ts": "0:36:40",
-      "processo": "025014633/2021", "interessado": "ANEEL (PCH São Bartolomeu, rio Mosquito, Campos Belos/GO)",
-      "assunto": "Declaração de reserva de disponibilidade hídrica (DRDH) em favor da ANEEL para a PCH São Bartolomeu (5,8 MW), pedido de renovação tratado como novo pedido",
-      "tema": ["outorga", "DRDH", "aproveitamento hidrelétrico / PCH", "recursos hídricos", "bacia Tocantins-Araguaia"],
-      "relator": "Cristiane Battiston", "resultado": "aprovado por unanimidade dos presentes (DRDH deferida)",
-      "resumo_voto": "Prazo de renovação (Res. CNRH 16/2021) esgotado, então novo pedido; sem alterações no projeto; vazão remanescente mínima de 16,8 m³/s (Q95); sem conflito de usos; operação a fio d'água; sem necessidade de oitiva da procuradoria (art. 24 da Res. ANA 1938/2017).",
-      "votos": [
-        {"diretor": "Cristiane Battiston", "voto": "relatora, aprova a minuta de DRDH (doc. 95946)", "ts": "0:47:00", "justificativa": "manifestações favoráveis das áreas técnicas", "confianca": "alta"},
-        {"diretor": "Christianne Dias", "voto": "aprova (presidente conduz a votação)", "ts": "0:47:10", "confianca": "baixa"},
-        {"diretor": "Larissa Rêgo", "voto": "acompanha a relatora, pelo deferimento", "ts": "0:47:15", "confianca": "media"},
-        {"diretor": "Ana Carolina Argolo", "voto": "acompanha a relatora", "ts": "0:47:32", "confianca": "alta"}
-      ]
-    }
+ "meta": {
+  "video_id": "AamB5yKqaag",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "944",
+  "data": "2025-10-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "Christianne Dias (diretora-presidente)",
+  "diretores_presentes": [
+   "Christianne Dias",
+   "Cristiane Battiston",
+   "Larissa Rêgo",
+   "Ana Carolina Argolo"
   ],
-  "retirados": [],
-  "limites_da_analise": [
-    "Legenda automática: nomes e números podem estar errados (usuário autuado aparece como José Bit/Herbert Rocha de Almeida; outro usuário como Valdick).",
-    "No DELIB 3 o relator original (que apresentou o voto na reunião 939) não é nomeado; a presidente Christianne Dias relata o voto-vista.",
-    "Votos da presidente nos itens 1, 2 e 4 não são ditos explicitamente; inferidos pela condução e pelo teor (itens 1 e 2 são decisões ad referendum dela).",
-    "Atribuição de falas entre Larissa Rêgo e Ana Carolina Argolo inferida pela ordem de chamada; falantes automáticos pouco confiáveis.",
-    "Título do vídeo em inglês; sessão presencial em Brasília (inferido)."
+  "ausentes": [],
+  "observacoes": [
+   "944ª Reunião Deliberativa Ordinária da Diretoria Colegiada; ata da reunião 943 aprovada sem ressalvas.",
+   "Sem pedidos de sustentação oral. Secretário-geral: Mateus; procurador-geral: Davi.",
+   "4 itens deliberados, todos aprovados por unanimidade dos presentes."
   ]
+ },
+ "itens": [
+  {
+   "id": "DELIB 1",
+   "ts": "0:12:18",
+   "processo": "025014035/2023",
+   "interessado": "Superintendência de Regulação de Saneamento (coordenação de resíduos sólidos)",
+   "assunto": "Referendo da decisão que autorizou audiência pública sobre a norma de referência de indicadores operacionais de limpeza urbana e manejo de resíduos sólidos urbanos (audiência em 16/10/2025)",
+   "tema": [
+    "saneamento",
+    "resíduos sólidos",
+    "norma de referência",
+    "participação social",
+    "audiência pública",
+    "regulação normativa"
+   ],
+   "relator": "Cristiane Battiston",
+   "resultado": "referendada por unanimidade dos presentes",
+   "resumo_voto": "A consulta pública (5/9 a 20/10/2025) não previu audiência; a área técnica pediu a audiência e, pela Lei 13.848/2019 e Resolução ANA 186, ela exige deliberação da Diretoria Colegiada; decisão ad referendum da presidente submetida ao colegiado.",
+   "votos": [
+    {
+     "diretor": "Cristiane Battiston",
+     "voto": "relator, aprova o referendo",
+     "ts": "0:13:00",
+     "justificativa": "cumprir os preceitos normativos de participação social na elaboração de atos regulatórios",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "decisão ad referendum própria; aprova o referendo",
+     "ts": "0:12:54",
+     "justificativa": "audiência reforça as contribuições à norma de referência; não houve previsão expressa na deliberação anterior",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Larissa Rêgo",
+     "voto": "acompanha a relatora",
+     "ts": "0:16:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "de acordo com o referendo",
+     "ts": "0:16:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "DELIB 2",
+   "ts": "0:16:50",
+   "processo": "02501001538/2022",
+   "interessado": "Coordenação de regulação contábil; ABCON/SINDCON (pedido de 60 dias, ofício 278/2025)",
+   "assunto": "Referendo da prorrogação por 20 dias da Consulta Pública 8/2025 (norma de referência de contabilidade regulatória para água e esgoto), até 31/10/2025",
+   "tema": [
+    "saneamento",
+    "contabilidade regulatória",
+    "norma de referência",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Cristiane Battiston",
+   "resultado": "referendada por unanimidade dos presentes",
+   "resumo_voto": "Complexidade do tema e dos manuais, pedido do setor e nota da área técnica; prorrogação não prejudica o cronograma da agenda regulatória (publicação até fim de 2025). Relatora favorável à manutenção da decisão ad referendum.",
+   "votos": [
+    {
+     "diretor": "Cristiane Battiston",
+     "voto": "relatora, favorável ao referendo",
+     "ts": "0:18:27",
+     "justificativa": "CP aprovada por exatos 45 dias; extensão de 20 dias atende pedidos das entidades sem comprometer o cronograma",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "decisão ad referendum própria; aprova o referendo",
+     "ts": "0:17:39",
+     "justificativa": "atender pedidos de entidades interessadas; decisão original não previa margem de ampliação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Larissa Rêgo",
+     "voto": "acompanha a relatora",
+     "ts": "0:22:26",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "favorável ao referendo",
+     "ts": "0:22:32",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "DELIB 3",
+   "ts": "0:23:05",
+   "processo": "02502373/2025",
+   "interessado": "usuário de recursos hídricos (irrigante); Superintendência de Fiscalização",
+   "assunto": "Recurso em segunda instância contra o auto de infração 5215/2025 (multa simples, COFIL) por exceder a área irrigada outorgada; retorno de pedido de vista da diretora-presidente (visto na reunião 939, 4/8/2025, após sustentação oral)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "multa simples",
+    "outorga",
+    "irrigação",
+    "escassez hídrica",
+    "termo de alocação de água (açudes Curema e Mãe d'Água)"
+   ],
+   "relator": "Christianne Dias (voto-vista; relator original foi outro diretor, não identificado)",
+   "resultado": "recurso indeferido (autuação mantida) por unanimidade dos presentes",
+   "resumo_voto": "Após nova diligência (Nota Técnica 59/2025 da SFI), tomando por verídicos os fatos alegados, manteve-se a restrição de 8 ha por usuário no termo de alocação 2023/2024, que protegia pequenos produtores em escassez; termo 2025/2026 não limita mais a área.",
+   "votos": [
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "voto-vista: mantém o indeferimento do recurso",
+     "ts": "0:35:40",
+     "justificativa": "a regra de limite por usuário vigente à época era legal e visava distribuir a água escassa de forma justa; novos fatos não alteram a conclusão",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Battiston",
+     "voto": "acompanha o voto da presidente pelo indeferimento",
+     "ts": "0:36:16",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Larissa Rêgo",
+     "voto": "acompanha, mantém o indeferimento",
+     "ts": "0:36:23",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha o voto da presidente pelo indeferimento",
+     "ts": "0:36:29",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "DELIB 4",
+   "ts": "0:36:40",
+   "processo": "025014633/2021",
+   "interessado": "ANEEL (PCH São Bartolomeu, rio Mosquito, Campos Belos/GO)",
+   "assunto": "Declaração de reserva de disponibilidade hídrica (DRDH) em favor da ANEEL para a PCH São Bartolomeu (5,8 MW), pedido de renovação tratado como novo pedido",
+   "tema": [
+    "outorga",
+    "DRDH",
+    "aproveitamento hidrelétrico / PCH",
+    "recursos hídricos",
+    "bacia Tocantins-Araguaia"
+   ],
+   "relator": "Cristiane Battiston",
+   "resultado": "aprovado por unanimidade dos presentes (DRDH deferida)",
+   "resumo_voto": "Prazo de renovação (Res. CNRH 16/2021) esgotado, então novo pedido; sem alterações no projeto; vazão remanescente mínima de 16,8 m³/s (Q95); sem conflito de usos; operação a fio d'água; sem necessidade de oitiva da procuradoria (art. 24 da Res. ANA 1938/2017).",
+   "votos": [
+    {
+     "diretor": "Cristiane Battiston",
+     "voto": "relatora, aprova a minuta de DRDH (doc. 95946)",
+     "ts": "0:47:00",
+     "justificativa": "manifestações favoráveis das áreas técnicas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "aprova (presidente conduz a votação)",
+     "ts": "0:47:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Larissa Rêgo",
+     "voto": "acompanha a relatora, pelo deferimento",
+     "ts": "0:47:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha a relatora",
+     "ts": "0:47:32",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados (usuário autuado aparece como José Bit/Herbert Rocha de Almeida; outro usuário como Valdick).",
+  "No DELIB 3 o relator original (que apresentou o voto na reunião 939) não é nomeado; a presidente Christianne Dias relata o voto-vista.",
+  "Votos da presidente nos itens 1, 2 e 4 não são ditos explicitamente; inferidos pela condução e pelo teor (itens 1 e 2 são decisões ad referendum dela).",
+  "Atribuição de falas entre Larissa Rêgo e Ana Carolina Argolo inferida pela ordem de chamada; falantes automáticos pouco confiáveis.",
+  "Título do vídeo em inglês; sessão presencial em Brasília (inferido).",
+  "Votos atribuídos a Christianne Dias pela legenda foram corrigidos para Veronica Sánchez (Diretora-Presidente na data; Christianne saiu em 2022)."
+ ]
 }

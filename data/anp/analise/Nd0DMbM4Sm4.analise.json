@@ -1,0 +1,701 @@
+{
+ "meta": {
+  "video_id": "Nd0DMbM4Sm4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de quem só acompanha são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1181",
+  "data": "2026-04-24",
+  "formato": "videoconferência/Teams com presença parcial",
+  "presidente_da_sessao": "Artur Neto (Diretor-Geral)",
+  "diretores_presentes": [
+   "Artur Neto",
+   "Pietro Mendes",
+   "Symone Araújo",
+   "Daniel Maia",
+   "Fernando Moura"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião de Diretoria 1181, 24/04/2026, encerrada em ≈5:42:39 do vídeo; sessão administrativa (item 1) seguida de sessão regulatória e extrapauta.",
+   "Item 1 da sessão regulatória (acordo interfederativo) foi para sessão reservada.",
+   "Pauta regulatória: itens 7 e 8 e 10 e 11 em relato conjunto.",
+   "Atrito registrado entre Symone Araújo e Artur Neto sobre ordem de fala (2:17:58)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "A1",
+   "ts": "0:02:04",
+   "processo": "48610.2335/2025 (número parcial pela legenda)",
+   "interessado": "SGE (Superintendência de Governança e Estratégia)",
+   "assunto": "Sessão administrativa, item 1: revisão do Regimento Interno da ANP, revogação da IN ANP 20/2024 (diretor de referência) e alteração da IN ANP 19/2024 (processo decisório); retorno de pedido de vista prorrogado",
+   "tema": [
+    "institucional / governança",
+    "regimento interno",
+    "diretor de referência",
+    "processo decisório",
+    "colegialidade"
+   ],
+   "relator": "Artur Neto",
+   "resultado": "aprovado por 3 votos a 2 (vencidos Pietro Mendes e Symone Araújo)",
+   "resumo_voto": "Aprova minuta de portaria modificadora do regimento, minuta de IN que trata do processo decisório (revoga IN 19/2024 e IN 20/2024, extingue o diretor de referência, cria acompanhamento de projetos especiais) e determina à SGE coordenar a implementação.",
+   "votos": [
+    {
+     "diretor": "Artur Neto",
+     "voto": "relator, aprova",
+     "ts": "0:02:04",
+     "justificativa": "extinção do diretor de referência como avanço institucional; fortalece a diretoria colegiada e dá freios e contrapesos; competências do diretor-geral alinhadas à lei das agências e a pareceres jurídicos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "diverge (vota contra o relator)",
+     "ts": "0:06:33",
+     "justificativa": "momento inadequado em meio à crise de abastecimento; concentração de poder no diretor-geral (pauta, cargos comissionados, viagens, avocação de relatoria); sessão administrativa sem transmissão é retrocesso de transparência; manter o diretor de referência; cita relatório de auditoria da CGU",
+     "tom": "enfático e extenso",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator integralmente",
+     "ts": "0:33:27",
+     "justificativa": "o grande ganho é o sorteio de processos, mantido; mudança de desenho exige tempo para experimentar e pode ser revista",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:45:07",
+     "justificativa": "concorda com a proposta, reconhecendo preocupações de Pietro; separação das sessões tem fundamento; projetos especiais endereçam a extinção do referência; defende revisão das delegações de competência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "diverge (vota contra o relator)",
+     "ts": "0:54:33",
+     "justificativa": "não é o momento de extinguir o diretor de referência (decisão do TRF1 sobre a Refit); falta período de transição; proposta concentra atribuições no diretor-geral, contra pareceres da AGU/PGF e a lei das agências; contexto de crise energética; falta revisão das delegações",
+     "tom": "firme; apelo público de adiamento",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "R1",
+   "ts": "0:00:05",
+   "processo": "",
+   "interessado": "Acordo interfederativo (tema pela fala; detalhes não constam da legenda)",
+   "assunto": "Sessão regulatória, item 1: termo de acordo interfederativo, retirado da sessão pública e tratado em sessão reservada a pedido do diretor Fernando Moura",
+   "tema": [
+    "sessão reservada / sigiloso",
+    "institucional"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "não deliberado em sessão pública (sessão reservada)",
+   "resumo_voto": "Sem conteúdo na transmissão pública.",
+   "votos": []
+  },
+  {
+   "id": "R2",
+   "ts": "1:44:36",
+   "processo": "48610.2108/2025 (número parcial pela legenda)",
+   "interessado": "SDL (Superintendência de Distribuição e Logística)",
+   "assunto": "Sessão regulatória, item 2: alteração do cronograma da ação regulatória 4.11 (regulamentação do serviço de armazenagem por diferentes instalações), agenda regulatória ANP 2025/2026, e sobrestamento da ação 4.8 (revisão das Resoluções 957 e 958/2023, distribuição e revenda de GLP) até abril de 2027",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "armazenagem de combustíveis",
+    "cessão de espaço",
+    "GLP",
+    "distribuição e revenda"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "proposta rejeitada por 3 votos a 2 (vencidos Pietro Mendes e Symone Araújo)",
+   "resumo_voto": "Antecipar a conclusão da ação 4.11 para abril de 2027 (estudos preliminares em maio de 2026) e sobrestar a ação 4.8 do GLP até abril de 2027 para liberar a SDL; as duas medidas foram apresentadas como condicionadas entre si.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova a alteração do cronograma e o sobrestamento",
+     "ts": "1:48:39",
+     "justificativa": "assimetria regulatória na armazenagem, risco à fiscalização e uso desvirtuado da cessão de espaço (bases fantasma, barriga de aluguel); SDL sem capacidade de antecipar sem sobrestar a ação 4.8; GLP sensível em meio à subvenção e à Resolução CNPE 3/2026",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "diverge (não acompanha)",
+     "ts": "3:10:10",
+     "justificativa": "a favor de priorizar a 4.11 em tese, mas as duas medidas são atreladas; segue a manifestação da SDL de manter o cronograma e não sobrestar o GLP",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "diverge (contra)",
+     "ts": "2:39:34",
+     "justificativa": "contra substituir uma ação por outra e sobrestar o GLP; mudança de agenda como um todo deve passar pelo diretor-geral; manter o cronograma proposto pela área técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator integralmente",
+     "ts": "3:12:56",
+     "justificativa": "provocou a antecipação da ação; item 2 converge com seu pedido de conversão em diligência do processo do GLP (retorno em 15 de maio)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "diverge (vota contra)",
+     "ts": "3:02:07",
+     "justificativa": "segue a área técnica (SDL) e mantém a agenda; entende as duas propostas vinculadas; não adianta mérito do GLP",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "R3",
+   "ts": "3:18:25",
+   "processo": "48610.239304/2023",
+   "interessado": "ENEVA S.A. (SEP, Superintendência de Exploração)",
+   "assunto": "Sessão regulatória, item 3: contrato de concessão, pedido da Eneva para alterar compromisso contingente assumido como firme do PAD Colinas (poço 1-ENV-4-MA, blocos PNT-102A e PNT-103, bacia do Parnaíba)",
+   "tema": [
+    "exploração e produção",
+    "contrato de concessão",
+    "plano de avaliação de descoberta",
+    "bacia do Parnaíba"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (indeferido o pedido da Eneva)",
+   "resumo_voto": "Indeferir substituir a perfuração do poço de extensão no PNT-103 por teste de formação em outro poço; sem equivalência técnica; pleito tardio, sem fato superveniente; procuradoria sem óbice.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, indefere o pedido",
+     "ts": "3:18:25",
+     "justificativa": "sem equivalência técnica entre perfurar e teste de formação; pedido cerca de 6 meses após assumir o compromisso, sem fato superveniente; fase exploratória do bloco foi prorrogada só por causa da perfuração",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "3:24:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "3:24:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:24:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "3:24:50",
+     "justificativa": "presidente da sessão; declara unanimidade (voto atribuído pela condução, ts aproximado)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "R4",
+   "ts": "3:24:50",
+   "processo": "48610.4647/2016 (número parcial pela legenda)",
+   "interessado": "SDP",
+   "assunto": "Sessão regulatória, item 4: processo da SDP retirado de pauta pelo relator para diligências e melhoria da instrução",
+   "tema": [
+    "retirado de pauta"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "retirado de pauta pelo relator",
+   "resumo_voto": "Relator retira o processo para diligências.",
+   "votos": []
+  },
+  {
+   "id": "R5",
+   "ts": "3:25:45",
+   "processo": "",
+   "interessado": "Great Energy S.A. (SDP)",
+   "assunto": "Sessão regulatória, item 5: processo administrativo por inadimplemento do dever de descomissionamento do poço 7-LV-004-BA, campo de Lagoa Verde (bacia do Recôncavo, Itanagra/BA); contrato de concessão 48610.222009/2019",
+   "tema": [
+    "exploração e produção",
+    "descomissionamento",
+    "fiscalização e sanções",
+    "contrato de concessão",
+    "bacia do Recôncavo",
+    "ação judicial"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade, com ajuste de redação (solicitar à PFNP/AGU providências para ajuizar a ação)",
+   "resumo_voto": "Atestar a inadimplência da Great Energy pelo não descomissionamento do poço e propor ação judicial para cobrar a execução (custo estimado pela SDP em R$ 685.797); contrato extinto de pleno direito; ajuste para solicitar à procuradoria as providências de ajuizamento.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova",
+     "ts": "3:26:03",
+     "justificativa": "empresa abandonou o contrato e a comunicação com a ANP; descomissionamento é obrigação pós-contratual ambiental (poluidor-pagador); demora agrava risco ambiental e custo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:36:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "3:36:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:36:52",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator, com sugestão de forma",
+     "ts": "3:37:21",
+     "justificativa": "propôs que a diretoria solicite à PFNP/AGU o ajuizamento, em vez de decidir propor ação; relator concordou",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "R6",
+   "ts": "3:39:03",
+   "processo": "48610.218931/2025",
+   "interessado": "Petrobras (SBQ, Superintendência de Biocombustíveis e Qualidade de Produtos)",
+   "assunto": "Sessão regulatória, item 6: cumprimento da Decisão de Diretoria 731/2025 pela Petrobras (plano de ação para a UTGCA, Caraguatatuba, tratar o gás natural na especificação da ANP) e autorização excepcional 713/2025 (vigência até 21 de julho de 2026)",
+   "tema": [
+    "gás natural",
+    "especificação do gás",
+    "Petrobras",
+    "UTGCA Caraguatatuba",
+    "descumprimento de decisão",
+    "autorização excepcional"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade, nos termos do voto do relator com ajustes (novos prazos)",
+   "resumo_voto": "Reconhece que a Petrobras não apresentou o plano de ação; concede prazo adicional até 1º de junho de 2026 para plano concreto e definitivo; SPC, ouvidas SDP e SBQ, apresentam cronograma de obras até 8 de julho; SBQ alerta que novo descumprimento gera processo sancionador e fixação de prazo pela agência; áreas avaliam com a PFNP alternativas para obrigar o cumprimento.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova (com ajustes incorporados)",
+     "ts": "3:39:03",
+     "justificativa": "a carta não cumpre materialmente a decisão (justificativas e estudos em vez de plano); prazo adicional com alerta de sanção e fixação de prazo pela ANP",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "aprova com a redação ajustada que ele leu; diverge da proposta original",
+     "ts": "3:49:28",
+     "justificativa": "descumprimento material; Petrobras já teve autorizações excepcionais (836/2020, 279/2025, 713/2025) e limites de composição vigentes desde a Res. 16/2008; prazos devem ser datas fixas; propôs 1º de junho e 8 de julho",
+     "tom": "crítico à postergação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "aprova com os ajustes",
+     "ts": "4:01:08",
+     "justificativa": "prorrogação pura é frágil; exige compromisso firme e fixação pela ANP se não cumprido; prazo final não pode passar de 21-22 de julho",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "aprova com os ajustes",
+     "ts": "4:13:47",
+     "justificativa": "drama da UTGCA desde 2007; custo do tratamento é do produtor; pediu incluir a SDP e prazo curto; alerta sobre poder de mercado da Petrobras",
+     "tom": "firme",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "aprova com os ajustes",
+     "ts": "4:20:12",
+     "justificativa": "conduziu o debate; de acordo com a redação ajustada com datas fixas",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "R7",
+   "ts": "4:41:02",
+   "processo": "48610.205473/2026 (número pela legenda, incerto)",
+   "interessado": "Instituto Totum de Desenvolvimento e Gestão Empresarial Ltda. (STM)",
+   "assunto": "Sessão regulatória, itens 7 e 8 (relato conjunto): credenciamento do Instituto Totum como entidade registradora de CGOB (item 7) no Programa Nacional de Descarbonização do Produtor e Importador de Gás Natural e de incentivo ao biometano, Resolução ANP 996/2026",
+   "tema": [
+    "biometano",
+    "CGOB",
+    "credenciamento",
+    "combustível do futuro",
+    "regulação normativa"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova o credenciamento do Instituto Totum como entidade registradora de CGOB e registra que credenciamentos futuros podem ser deliberados em circuito deliberativo (sem delegar à STM).",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "4:41:02",
+     "justificativa": "requisitos atendidos; experiência no Renovabio; sugestão da diretora Symone para manter o tema na diretoria por circuito deliberativo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "4:47:31",
+     "justificativa": "circuito deliberativo é coerente com a revisão das delegações",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "4:48:12",
+     "justificativa": "diretoria precisa ter contato com temas novos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "4:49:21",
+     "justificativa": "temas novos devem ficar perto da diretoria antes de delegar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "4:52:31",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "R8",
+   "ts": "4:41:02",
+   "processo": "48610.205463/2026 (número pela legenda, incerto)",
+   "interessado": "Instituto Totum de Desenvolvimento e Gestão Empresarial Ltda. (STM)",
+   "assunto": "Sessão regulatória, item 8: credenciamento do Instituto Totum como escriturador de CGOB, Resolução ANP 996/2026 (relato conjunto com o item 7)",
+   "tema": [
+    "biometano",
+    "CGOB",
+    "credenciamento",
+    "combustível do futuro"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova o credenciamento como escriturador e registra que novos credenciamentos podem ser deliberados via circuito deliberativo.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "4:41:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "4:47:31",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "4:48:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "4:49:21",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "4:52:31",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "R9",
+   "ts": "4:52:31",
+   "processo": "48610.317612/2022",
+   "interessado": "Tractoria Petróleo e Gás (SEP)",
+   "assunto": "Sessão regulatória, item 9: pedido de reconsideração da Tractoria contra a Decisão de Diretoria 323/2025 (extinção por inadimplemento absoluto de seis contratos de concessão da 12ª Rodada, bacia do Recôncavo)",
+   "tema": [
+    "exploração e produção",
+    "contrato de concessão",
+    "recurso administrativo",
+    "pedido de reconsideração",
+    "garantias financeiras",
+    "decisão judicial",
+    "12ª Rodada"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Conhece o pedido por tempestivo; no mérito, sem fatos novos; mas, por decisão judicial favorável à seguradora que impede a cobrança das apólices, sobrestar a análise da reconsideração e condicionar a execução das garantias à constatação da PFNP de inexistência de impedimentos judiciais.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova (sobrestamento)",
+     "ts": "4:52:31",
+     "justificativa": "teses da operadora já afastadas; ordem judicial impede cobrança das apólices e medidas indiretas podem ser vistas como descumprimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "5:03:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "5:03:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "5:03:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "5:04:00",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "R10",
+   "ts": "5:04:55",
+   "processo": "48610.2918/2018 (número parcial pela legenda)",
+   "interessado": "Petrobras, Shell, TotalEnergies e Petrogal (SDP)",
+   "assunto": "Sessão regulatória, itens 10 e 11 (relato conjunto): aprovação do acordo de individualização da produção (AIP) da jazida compartilhada de Berbigão, zona BVE-ITP-RJS-697 (item 10), nos termos do art. 39 da Lei 12.351/2011",
+   "tema": [
+    "exploração e produção",
+    "individualização da produção",
+    "jazida compartilhada",
+    "Berbigão",
+    "arbitragem"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova o AIP após as alterações da cláusula 8 (redeterminação) exigidas pela SDP; o consórcio discorda do mérito e há arbitragem CCI em andamento, sem óbice jurídico para a aprovação.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova",
+     "ts": "5:04:55",
+     "justificativa": "textos reapresentados incorporam as determinações da DD 24/2025; sem óbice jurídico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora",
+     "ts": "5:13:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a relatora",
+     "ts": "5:13:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora",
+     "ts": "5:13:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora",
+     "ts": "5:14:05",
+     "justificativa": "presidente; declara unanimidade (ts aproximado)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "R11",
+   "ts": "5:04:55",
+   "processo": "48610.2384/2018 (número parcial pela legenda)",
+   "interessado": "Petrobras, Shell, TotalEnergies e Petrogal (SDP)",
+   "assunto": "Sessão regulatória, item 11: aprovação do AIP da jazida compartilhada de Berbigão, zona BVE-ITP-RJS-656 (relato conjunto com o item 10; o relator cita 694 em alguns trechos, incerto pela legenda)",
+   "tema": [
+    "exploração e produção",
+    "individualização da produção",
+    "jazida compartilhada",
+    "Berbigão",
+    "arbitragem"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Mesmo fundamento do item 10.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova",
+     "ts": "5:04:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora",
+     "ts": "5:13:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a relatora",
+     "ts": "5:13:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora",
+     "ts": "5:13:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora",
+     "ts": "5:14:05",
+     "justificativa": "presidente (ts aproximado)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "R12",
+   "ts": "5:14:37",
+   "processo": "48610.206024/2026",
+   "interessado": "SDC (Superintendência de Defesa da Concorrência)",
+   "assunto": "Extrapauta, item 12: preços de referência da subvenção do diesel para produtores nacionais que refinam petróleo próprio, atualização a partir do quarto período (20 de abril) com data-base de 12 de março de 2026, conforme decreto de 15 de abril; Resoluções ANP 998/2026 e 999/2026",
+   "tema": [
+    "subvenção econômica",
+    "diesel",
+    "preço de referência",
+    "crise de combustíveis",
+    "regulação normativa",
+    "dispensa de AIR"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova os preços de referência com validade a partir de 20 de abril, data-base 12 de março, e dispensa AIR e consulta pública por força do decreto.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "5:15:50",
+     "justificativa": "ajusta a norma ao decreto (data-base 12 de março em vez de 18); urgência da crise de preços",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "5:22:50",
+     "justificativa": "alertou para o erro de data (12 de março, não maio)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "5:23:06",
+     "justificativa": "elogia o esforço de SDC e SDL",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "5:24:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "5:24:23",
+     "justificativa": "presidente",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "R13",
+   "ts": "5:26:51",
+   "processo": "48610.206024/2026 (mesmo processo, segundo encaminhamento, pela fala)",
+   "interessado": "SDL (Superintendência de Distribuição e Logística)",
+   "assunto": "Extrapauta, item 13: roteiros de habilitação à subvenção para importadores de diesel e para a subvenção do GLP, ajustados ao decreto de 15 de abril de 2026; direito retroativo a 7 de abril",
+   "tema": [
+    "subvenção econômica",
+    "GLP",
+    "diesel",
+    "importadores",
+    "habilitação",
+    "crise de combustíveis"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova os roteiros de habilitação (importador e GLP) com a publicação no site; alerta para a dificuldade de fiscalizar o repasse do desconto pelo distribuidor.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "5:26:51",
+     "justificativa": "roteiros adaptam a habilitação à MP de 7 de abril e ao decreto de 15 de abril; ponto de atenção na fiscalização do repasse",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "5:34:09",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "5:34:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "5:34:29",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "5:34:41",
+     "justificativa": "pede publicação urgente",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "R4",
+   "assunto": "Processo 48610.4647/2016 (SDP), retirado pelo relator Fernando Moura para diligências"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números de processos podem estar errados (Great Energy sem número de processo legível; números dos itens 7, 8, 10 e 11 incertos).",
+  "O presidente da sessão é Artur Neto (Diretor-Geral), citado na abertura como «Artur Wat»; voto dele atribuído pela condução com confiança media quando só declara o resultado.",
+  "A legenda grafa «Simone Araújo» e «Daniel Mao/Maria»; normalizados para Symone Araújo e Daniel Maia. Raphael Moura aparece só como superintendente de governança (não é diretor).",
+  "Sessão reservada (R1) sem conteúdo; itens 7/8 e 10/11 tiveram relato conjunto.",
+  "Na pauta da sessão regulatória a numeração informada ao vivo pelo diretor-geral foi corrigida: o acordo interfederativo é o item 1."
+ ]
+}

@@ -10,7 +10,7 @@ def canon(s):
     s = (s or "").lower()
     if "não identificado" in s or "nao identificado" in s: return None
     for n, rx in ALIAS.items():
-        if re.search(rx, s): return n
+        if re.search(rx, s, re.I): return n
     return None
 TEMAS = [  # (tema normalizado, regex sobre as tags livres do item)
     ("onibus", r"ônibus|passageiros|fretamento|semiurbano|autorizaç(ão|ões) de mercado|TAR\b"),
