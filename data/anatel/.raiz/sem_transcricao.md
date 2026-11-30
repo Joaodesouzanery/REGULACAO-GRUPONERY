@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **413** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/audiencia: 4; 2025/workshop: 2; 2025/diretoria: 1; 2024/workshop: 5; 2024/audiencia: 2; 2023/workshop: 12; 2023/audiencia: 2; 2022/workshop: 1; 2022/diretoria: 2; 2022/audiencia: 2; 2021/workshop: 1; 2021/diretoria: 18; 2020/workshop: 4; 2020/diretoria: 21; 2020/audiencia: 2; 2019/workshop: 3; 2019/diretoria: 17; 2019/audiencia: 5; 2018/workshop: 15; 2018/diretoria: 23; 2018/audiencia: 5; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
+Total: **401** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/audiencia: 4; 2025/workshop: 2; 2025/diretoria: 1; 2024/workshop: 5; 2024/audiencia: 2; 2023/workshop: 12; 2023/audiencia: 2; 2022/workshop: 1; 2022/diretoria: 1; 2022/audiencia: 2; 2021/workshop: 1; 2021/diretoria: 7; 2020/workshop: 4; 2020/diretoria: 21; 2020/audiencia: 2; 2019/workshop: 3; 2019/diretoria: 17; 2019/audiencia: 5; 2018/workshop: 15; 2018/diretoria: 23; 2018/audiencia: 5; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
 
 - 2026-12-03 · diretoria · 960ª Reunião do Conselho Diretor, de 03/12/2026 · https://www.youtube.com/watch?v=6SUZmxE4seM · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-11-26 · audiencia · Public Hearing | Public Consultation No. 37/2026 – 6 GHz Band Licensing · https://www.youtube.com/watch?v=wVTBXJanqvU · **ainda não baixado (rodar a coleta no Mac)**
@@ -45,19 +45,7 @@ Total: **413** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/a
 - 2022-04-14 · diretoria · 20ª Reunião Extraordinária do Conselho Diretor, de 14/04/2022 · https://www.youtube.com/watch?v=j_PsitHVlh0 · **legenda desativada/inexistente no YouTube**
 - 2022-03-31 · audiencia · Audiência Pública | Compartilhamento de Postes · https://www.youtube.com/watch?v=gyo_T1o2Q0k · **ainda não baixado (rodar a coleta no Mac)**
 - 2022-03-16 · workshop · Workshop Relações de Consumo no Mundo Digital · https://www.youtube.com/watch?v=vd4c_uKbpQQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2022-01-28 · diretoria · 18ª Reunião Extraordinária do Conselho Diretor, de 28/01/2022 · https://www.youtube.com/watch?v=_F7wz0Clh20 · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-12-20 · diretoria · 17ª Reunião Extraordinária do Conselho Diretor · https://www.youtube.com/watch?v=qiAVUyKOgbM · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-12-16 · diretoria · 908ª Reunião do Conselho Diretor, de 16/12/2021 · https://www.youtube.com/watch?v=miyEjWUzQDE · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-11-25 · diretoria · 907ª Reunião Ordinária do Conselho Diretor, de 25/11/2021 · https://www.youtube.com/watch?v=vJyOoM3d51o · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-11-18 · workshop · Workshop sobre Regulamento de Uso do Espectro (RUE) · https://www.youtube.com/watch?v=nYGpYl11F0Y · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-10-21 · diretoria · 906ª Reunião do Conselho Diretor, de 21/10/2021 · https://www.youtube.com/watch?v=sNZ8w8aiE0Q · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-09-30 · diretoria · 905ª Reunião Ordinária do Conselho Diretor, de 30/09/2021 · https://www.youtube.com/watch?v=y2ySN_09Kx4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-09-24 · diretoria · 16ª Reunião Extraordinária do Conselho Diretor, de 24/09/2021 · https://www.youtube.com/watch?v=IR41_Z-k9SE · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-09-13 · diretoria · 15ª Reunião Extraordinária do Conselho Diretor, de 13/09/2021 · https://www.youtube.com/watch?v=d1H_CPbKsgA · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-09-09 · diretoria · 904ª Reunião Ordinária do Conselho Diretor, de 09/09/2021 · https://www.youtube.com/watch?v=ybURRInuXhI · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-08-19 · diretoria · 903ª Reunião do Conselho Diretor, de 19/08/2021 · https://www.youtube.com/watch?v=dkNl8mTHWME · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-07-29 · diretoria · 902ª Reunião do Conselho Diretor, de 29/07/2021 · https://www.youtube.com/watch?v=poeSbantPTE · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-06-17 · diretoria · 901ª Reunião Ordinária do Conselho Diretor, de 17/06/2021 · https://www.youtube.com/watch?v=8SzXCgP0NxQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-05-27 · diretoria · 900ª Reunião Ordinária do Conselho Diretor, de 27/05/2021 · https://www.youtube.com/watch?v=bfdsJLXBjmY · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-05-06 · diretoria · 899ª Reunião do Conselho Diretor, de 06/05/2021 · https://www.youtube.com/watch?v=CC9BxKarau4 · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-04-15 · diretoria · 898ª Reunião do Conselho Diretor, de 15/04/2021 · https://www.youtube.com/watch?v=7IlEN5raqsQ · **ainda não baixado (rodar a coleta no Mac)**

@@ -17,10 +17,10 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2023 | diretoria | 12 | 12 | 0 |
 | 2023 | audiencia | 2 | 0 | 0 |
 | 2022 | workshop | 1 | 0 | 0 |
-| 2022 | diretoria | 16 | 14 | 0 |
+| 2022 | diretoria | 16 | 15 | 0 |
 | 2022 | audiencia | 2 | 0 | 0 |
 | 2021 | workshop | 1 | 0 | 0 |
-| 2021 | diretoria | 18 | 0 | 0 |
+| 2021 | diretoria | 18 | 11 | 0 |
 | 2020 | workshop | 4 | 0 | 0 |
 | 2020 | diretoria | 21 | 0 | 0 |
 | 2020 | audiencia | 2 | 0 | 0 |
@@ -106,5 +106,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2022-03-10 · 910ª Reunião do Conselho Diretor, de 10/03/2022 · `Z3Xe7Wdlsnc`
 - 2022-02-10 · 909ª Reunião Ordinária do Conselho Diretor, de 10/02/2022 · `8DX-_v3vFuE`
 - 2022-01-31 · 19ª Reunião Extraordinária do Conselho Diretor, de 31/01/2022 · `uXvJIemeKaM`
+- 2022-01-28 · 18ª Reunião Extraordinária do Conselho Diretor, de 28/01/2022 · `_F7wz0Clh20`
+- 2021-12-20 · 17ª Reunião Extraordinária do Conselho Diretor · `qiAVUyKOgbM`
+- 2021-12-16 · 908ª Reunião do Conselho Diretor, de 16/12/2021 · `miyEjWUzQDE`
+- 2021-11-25 · 907ª Reunião Ordinária do Conselho Diretor, de 25/11/2021 · `vJyOoM3d51o`
+- 2021-10-21 · 906ª Reunião do Conselho Diretor, de 21/10/2021 · `sNZ8w8aiE0Q`
+- 2021-09-30 · 905ª Reunião Ordinária do Conselho Diretor, de 30/09/2021 · `y2ySN_09Kx4`
+- 2021-09-24 · 16ª Reunião Extraordinária do Conselho Diretor, de 24/09/2021 · `IR41_Z-k9SE`
+- 2021-09-13 · 15ª Reunião Extraordinária do Conselho Diretor, de 13/09/2021 · `d1H_CPbKsgA`
+- 2021-09-09 · 904ª Reunião Ordinária do Conselho Diretor, de 09/09/2021 · `ybURRInuXhI`
+- 2021-08-19 · 903ª Reunião do Conselho Diretor, de 19/08/2021 · `dkNl8mTHWME`
+- 2021-07-29 · 902ª Reunião do Conselho Diretor, de 29/07/2021 · `poeSbantPTE`
+- 2021-06-17 · 901ª Reunião Ordinária do Conselho Diretor, de 17/06/2021 · `8SzXCgP0NxQ`
 
 Vídeos sem legenda registrados: 2 (ver `data/sem_legenda.jsonl`).
