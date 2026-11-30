@@ -19,7 +19,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2021 | workshop | 1 | 0 | 0 |
 | 2021 | diretoria | 47 | 47 | 0 |
 | 2020 | diretoria | 32 | 30 | 0 |
-| 2019 | diretoria | 76 | 23 | 0 |
+| 2019 | diretoria | 76 | 35 | 0 |
 | 2019 | audiencia | 8 | 0 | 0 |
 | 2018 | diretoria | 19 | 0 | 0 |
 | 2017 | diretoria | 11 | 0 | 0 |
@@ -233,8 +233,20 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2019-08-22 · Manifestações Orais da 19º Reunião Ordinária Publica da Diretoria Cole · `LN8jW-vRWd0`
 - 2019-08-21 · 2019 - 19ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `Aau0yyMDft8`
 - 2019-08-21 · 2019 - 19ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `43_xk7oKMjQ`
+- 2019-08-12 · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da A · `avY0yRgvTLU`
 - 2019-08-12 · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da A · `Ux76ByIP8fI`
 - 2019-08-12 · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da A · `P3GpV0VuaCY`
+- 2019-08-12 · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da A · `JJsDe-aRDIk`
 - 2019-08-12 · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da A · `Agucul_HsH4`
+- 2019-08-12 · Manifestações orais na 18ª reunião pública  Diretoria Colegiada Anvisa · `2MV61ZDbA48`
+- 2019-08-09 · 2019 - 18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `6VhIaoqrsM4`
+- 2019-07-25 · 2019 - 13ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `QpRMsh8peQQ`
+- 2019-07-24 · 2019 - 15ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `7L_YCMg4JtM`
+- 2019-07-24 · 2019 - 14ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `CJ5fMMYOU8Q`
+- 2019-07-12 · Manifestações orais na 16ª reunião pública da Diretoria Colegiada da A · `s3CC4ExaTgs`
+- 2019-07-12 · Manifestações orais na 16ª reunião pública da Diretoria Colegiada da A · `flIh1GSlY0Q`
+- 2019-06-14 · 1ª Reunião da Diretoria Colegiada da Anvisa - 2018 · `bXkWy-C3MGw`
+- 2019-06-13 · Manifestações orais na 14ª reunião pública da Diretoria Colegiada da A · `JIrIfz84-aU`
+- 2019-05-31 · 2019 - 13ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `fAAsFbZGNPM`
 
 Vídeos sem legenda registrados: 7 (ver `data/sem_legenda.jsonl`).
