@@ -20,9 +20,9 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2022 | diretoria | 16 | 15 | 0 |
 | 2022 | audiencia | 2 | 0 | 0 |
 | 2021 | workshop | 1 | 0 | 0 |
-| 2021 | diretoria | 18 | 11 | 0 |
+| 2021 | diretoria | 18 | 17 | 0 |
 | 2020 | workshop | 4 | 0 | 0 |
-| 2020 | diretoria | 21 | 0 | 0 |
+| 2020 | diretoria | 21 | 6 | 0 |
 | 2020 | audiencia | 2 | 0 | 0 |
 | 2019 | workshop | 3 | 0 | 0 |
 | 2019 | diretoria | 17 | 0 | 0 |
@@ -118,5 +118,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2021-08-19 · 903ª Reunião do Conselho Diretor, de 19/08/2021 · `dkNl8mTHWME`
 - 2021-07-29 · 902ª Reunião do Conselho Diretor, de 29/07/2021 · `poeSbantPTE`
 - 2021-06-17 · 901ª Reunião Ordinária do Conselho Diretor, de 17/06/2021 · `8SzXCgP0NxQ`
+- 2021-05-27 · 900ª Reunião Ordinária do Conselho Diretor, de 27/05/2021 · `bfdsJLXBjmY`
+- 2021-05-06 · 899ª Reunião do Conselho Diretor, de 06/05/2021 · `CC9BxKarau4`
+- 2021-04-15 · 898ª Reunião do Conselho Diretor, de 15/04/2021 · `7IlEN5raqsQ`
+- 2021-03-25 · 897ª Reunião do Conselho Diretor · `jqECwr_5HhU`
+- 2021-02-25 · 896ª Reunião do Conselho Diretor, de 25/02/2021 · `NQ0yutnf4jg`
+- 2021-02-04 · 895ª Reunião do Conselho Diretor, de 04/02/2021 · `44JKO_kKcAw`
+- 2020-12-17 · 894ª Reunião do Conselho Diretor, de 17/12/2020 · `i8P6pySVSqI`
+- 2020-12-10 · 12ª Reunião Extraordinária do Conselho Diretor · `BfhYCSKvXIE`
+- 2020-11-26 · 893ª Reunião do Conselho Diretor, de 26/11/2020 · `m7hmo1ASoK0`
+- 2020-10-29 · 892ª Reunião do Conselho Diretor · `fgR9hH3KDsY`
+- 2020-10-08 · 891ª Reunião do Conselho Diretor · `10GxxBrecAI`
+- 2020-09-29 · 11ª Reunião Extraordinária do Conselho Diretor · `AKoizF6jOVk`
 
-Vídeos sem legenda registrados: 2 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 3 (ver `data/sem_legenda.jsonl`).
