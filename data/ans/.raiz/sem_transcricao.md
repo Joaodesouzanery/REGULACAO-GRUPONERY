@@ -2,24 +2,12 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **106** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2025/audiencia: 11; 2024/audiencia: 9; 2023/audiencia: 14; 2022/workshop: 2; 2022/audiencia: 9; 2021/audiencia: 3; 2020/diretoria: 2; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 2; 2019/audiencia: 2; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
+Total: **94** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2024/audiencia: 8; 2023/audiencia: 14; 2022/workshop: 2; 2022/audiencia: 9; 2021/audiencia: 3; 2020/diretoria: 2; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 2; 2019/audiencia: 2; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
 
 - 2109-12-02 · diretoria · 520ª Reunião da Diretoria Colegiada - 02/12/2109 · https://www.youtube.com/watch?v=zL7CWqK8-YI · **legenda desativada/inexistente no YouTube**
 - 2026-10-27 · workshop · Collaborative Workshop on Beneficiary Satisfaction Survey - Day 2 · https://www.youtube.com/watch?v=2ePATqkGEu0 · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-10-27 · workshop · Collaborative Workshop on Beneficiary Satisfaction Survey - Day 1 · https://www.youtube.com/watch?v=nbUcj2H6Nyg · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-06-15 · workshop · Workshop sobre a Nova Regulamentação das Autogestões - Impactos da RN n.º 649/20 · https://www.youtube.com/watch?v=QJStJtXalWQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-09-20 · audiencia · Audiência Pública nº 59 · https://www.youtube.com/watch?v=GYWwEMxfg-Q · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-08-29 · audiencia · Audiência Pública nº 58 · https://www.youtube.com/watch?v=Kpe1jLMLgHc · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-07-19 · audiencia · Audiência Pública nº57 · https://www.youtube.com/watch?v=Cu_j5RjHhso · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-06-28 · audiencia · Audiência Pública nº56 · https://www.youtube.com/watch?v=Lz7od_dyeUk · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-05-22 · audiencia · Audiência Pública Nº55 · https://www.youtube.com/watch?v=NkWbzFlvfgA · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-04-17 · audiencia · Audiência Pública nº 54 · https://www.youtube.com/watch?v=3azsGXU5Xv0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-03-21 · audiencia · Audiência Pública nº 53 - Recomendação Preliminar de não Incorporação de Tecnolo · https://www.youtube.com/watch?v=U0WRWPdtTWw · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-02-27 · audiencia · Audiência Pública nº 51 - Recomendação Preliminar de não Incorporação de Tecnolo · https://www.youtube.com/watch?v=E-SYpzG0r1c · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-02-25 · audiencia · Audiência Pública nº 52 - Sandbox Regulatório · https://www.youtube.com/watch?v=lkEwKfPXFi4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-01-29 · audiencia · 2º Dia - 50ª Audiência Pública - Política de Preços e Reajuste · https://www.youtube.com/watch?v=RgUkwlH2TLk · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-01-28 · audiencia · 50ª Audiência Pública - Política de Preços e Reajuste · https://www.youtube.com/watch?v=sWVbUY7jW6g · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-11-23 · audiencia · Audiência Pública - Nº 49 · https://www.youtube.com/watch?v=7qDAE-fJTmo · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-10-07 · audiencia · Audiência Pública nº 48 - Política de Preços e Reajustes dos Planos de Saúde Pri · https://www.youtube.com/watch?v=XjCje9lNIqI · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-09-13 · audiencia · Audiência Pública nº 47 · https://www.youtube.com/watch?v=tfALglqemwE · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-08-24 · audiencia · Audiência Pública nº 45 · https://www.youtube.com/watch?v=EClldolw6Ow · **ainda não baixado (rodar a coleta no Mac)**

@@ -10,9 +10,9 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2026 | diretoria | 13 | 13 | 0 |
 | 2026 | audiencia | 9 | 9 | 0 |
 | 2025 | diretoria | 29 | 29 | 0 |
-| 2025 | audiencia | 13 | 2 | 0 |
+| 2025 | audiencia | 13 | 13 | 0 |
 | 2024 | diretoria | 30 | 30 | 0 |
-| 2024 | audiencia | 9 | 0 | 0 |
+| 2024 | audiencia | 9 | 1 | 0 |
 | 2023 | diretoria | 22 | 22 | 0 |
 | 2023 | audiencia | 14 | 0 | 0 |
 | 2022 | workshop | 2 | 0 | 0 |
