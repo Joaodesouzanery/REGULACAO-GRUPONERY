@@ -8,9 +8,9 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2109 | diretoria | 2 | 1 | 0 |
 | 2026 | workshop | 3 | 0 | 0 |
 | 2026 | diretoria | 13 | 13 | 0 |
-| 2026 | audiencia | 9 | 0 | 0 |
+| 2026 | audiencia | 9 | 9 | 0 |
 | 2025 | diretoria | 29 | 29 | 0 |
-| 2025 | audiencia | 13 | 0 | 0 |
+| 2025 | audiencia | 13 | 2 | 0 |
 | 2024 | diretoria | 30 | 30 | 0 |
 | 2024 | audiencia | 9 | 0 | 0 |
 | 2023 | diretoria | 22 | 22 | 0 |
@@ -25,7 +25,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | workshop | 2 | 0 | 0 |
 | 2019 | diretoria | 19 | 18 | 0 |
 | 2019 | audiencia | 2 | 0 | 0 |
-| 2018 | diretoria | 19 | 18 | 0 |
+| 2018 | diretoria | 19 | 19 | 0 |
 | 2017 | workshop | 2 | 0 | 0 |
 | 2017 | diretoria | 23 | 0 | 0 |
 | 2017 | audiencia | 1 | 0 | 0 |
@@ -262,5 +262,6 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-03-28 · 483ª Reunião de Diretoria Colegiada - 28/03/2018 · `AFGz0sogC0M`
 - 2018-03-16 · 482ª Reunião de Diretoria Colegiada - 16/03/2018 · `fYHlsE3Vx7c`
 - 2018-02-27 · 481ª Reunião de Diretoria Colegiada - 27/02/2018 · `DkLpOZmFHOk`
+- 2018-02-02 · 480ª Reunião de Diretoria Colegiada - 02/02/2018 · `mb7P1wBbKXM`
 
 Vídeos sem legenda registrados: 3 (ver `data/sem_legenda.jsonl`).

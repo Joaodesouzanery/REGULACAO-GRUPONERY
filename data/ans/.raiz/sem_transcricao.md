@@ -2,23 +2,12 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **118** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/audiencia: 9; 2025/audiencia: 13; 2024/audiencia: 9; 2023/audiencia: 14; 2022/workshop: 2; 2022/audiencia: 9; 2021/audiencia: 3; 2020/diretoria: 2; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 2; 2019/audiencia: 2; 2018/diretoria: 1; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
+Total: **106** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2025/audiencia: 11; 2024/audiencia: 9; 2023/audiencia: 14; 2022/workshop: 2; 2022/audiencia: 9; 2021/audiencia: 3; 2020/diretoria: 2; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 2; 2019/audiencia: 2; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
 
 - 2109-12-02 · diretoria · 520ª Reunião da Diretoria Colegiada - 02/12/2109 · https://www.youtube.com/watch?v=zL7CWqK8-YI · **legenda desativada/inexistente no YouTube**
-- 2026-11-17 · audiencia · Public Hearing No. 71 · https://www.youtube.com/watch?v=5VPSNQefe5Y · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-10-27 · workshop · Collaborative Workshop on Beneficiary Satisfaction Survey - Day 2 · https://www.youtube.com/watch?v=2ePATqkGEu0 · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-10-27 · workshop · Collaborative Workshop on Beneficiary Satisfaction Survey - Day 1 · https://www.youtube.com/watch?v=nbUcj2H6Nyg · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-10-17 · audiencia · Audiência Pública nº 70 · https://www.youtube.com/watch?v=SNkpduPOo3M · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-09-17 · audiencia · Audiência Pública nº 69 · https://www.youtube.com/watch?v=-gYZFB6a1iM · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-08-21 · audiencia · Audiência Pública nº 68 · https://www.youtube.com/watch?v=CpAvkCR7OYI · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-06-23 · audiencia · Audiência Pública nº 67 - Portabilidade · https://www.youtube.com/watch?v=GYzssTrvuBI · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-06-15 · workshop · Workshop sobre a Nova Regulamentação das Autogestões - Impactos da RN n.º 649/20 · https://www.youtube.com/watch?v=QJStJtXalWQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-05-23 · audiencia · Audiência Pública nº 66 · https://www.youtube.com/watch?v=WbV0dpAhY9A · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-04-18 · audiencia · Public Hearing No. 65 · https://www.youtube.com/watch?v=Sp-EsW7YSP8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-03-21 · audiencia · Audiência Pública nº 64 · https://www.youtube.com/watch?v=BVjYbkntwz0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-02-27 · audiencia · Audiência Pública nº 63 · https://www.youtube.com/watch?v=kqhiOytxQNg · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-11-20 · audiencia · Audiência Pública nº 61 · https://www.youtube.com/watch?v=oGNNf6W1cdo · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-10-18 · audiencia · Audiência Pública nº 60 · https://www.youtube.com/watch?v=QaScR68u1g4 · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-09-20 · audiencia · Audiência Pública nº 59 · https://www.youtube.com/watch?v=GYWwEMxfg-Q · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-08-29 · audiencia · Audiência Pública nº 58 · https://www.youtube.com/watch?v=Kpe1jLMLgHc · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-07-19 · audiencia · Audiência Pública nº57 · https://www.youtube.com/watch?v=Cu_j5RjHhso · **ainda não baixado (rodar a coleta no Mac)**
@@ -77,7 +66,6 @@ Total: **118** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/a
 - 2019-04-08 · audiencia · Audiência Pública Nº14 - 1ª parte · https://www.youtube.com/watch?v=-9pJIhOvU4c · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-01-22 · workshop · Workshop sobre Atualização do Rol de Procedimentos 22/01/2019 - manhã · https://www.youtube.com/watch?v=VkXd3SrIpcc · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-01-22 · workshop · Workshop sobre Atualização do Rol de Procedimentos - 22/01/2019 - Tarde · https://www.youtube.com/watch?v=PRgDdcQVElI · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-02-02 · diretoria · 480ª Reunião de Diretoria Colegiada - 02/02/2018 · https://www.youtube.com/watch?v=mb7P1wBbKXM · **ainda não baixado (rodar a coleta no Mac)**
 - 2017-12-15 · diretoria · 479ª Reunião de Diretoria Colegiada - 15/12/2017 · https://www.youtube.com/watch?v=gPf-TO8Xqv8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2017-12-01 · diretoria · 478ª Reunião de Diretoria Colegiada - 01/12/2017 · https://www.youtube.com/watch?v=zqnziPnNBY8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2017-11-22 · diretoria · 477ª Reunião de Diretoria Colegiada - 22/11/2017 · https://www.youtube.com/watch?v=-3kqaYRHzHU · **ainda não baixado (rodar a coleta no Mac)**
