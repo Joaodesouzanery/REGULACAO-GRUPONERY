@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **307** · 2025/workshop: 1; 2025/audiencia: 2; 2024/workshop: 4; 2024/audiencia: 4; 2023/workshop: 2; 2023/diretoria: 6; 2023/audiencia: 2; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 1; 2020/diretoria: 3; 2019/diretoria: 76; 2019/audiencia: 8; 2018/diretoria: 19; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
+Total: **295** · 2025/workshop: 1; 2025/audiencia: 2; 2024/workshop: 4; 2024/audiencia: 4; 2023/workshop: 2; 2023/diretoria: 6; 2023/audiencia: 2; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 1; 2020/diretoria: 2; 2019/diretoria: 65; 2019/audiencia: 8; 2018/diretoria: 19; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
 
 - 2025-07-07 · audiencia · Diálogo sobre a Consulta Pública CMED 1/2025 · https://www.youtube.com/watch?v=fTejyNtgyjQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-02-09 · audiencia · Audiência pública para discussão e atualização do marco regulatório de fitoteráp · https://www.youtube.com/watch?v=YQx8cy-SMzM · **ainda não baixado (rodar a coleta no Mac)**
@@ -30,18 +30,6 @@ Total: **307** · 2025/workshop: 1; 2025/audiencia: 2; 2024/workshop: 4; 2024/au
 - 2021-05-01 · diretoria · Mensagem da Diretoria Colegiada aos servidores da Anvisa · https://www.youtube.com/watch?v=5T9OjzpmBd4 · **transcrição sem fala útil (365 caracteres; só música/ruído)**
 - 2020-10-07 · diretoria · 2020 - 19ª Reunião Extraordinária Pública  da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=sBqHoCwg8z8 · **legenda desativada/inexistente no YouTube**
 - 2020-08-31 · diretoria · 2020 - 17ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=NVWcYCTlTXs · **legenda desativada/inexistente no YouTube**
-- 2020-01-22 · diretoria · 2020 - 1ª Reunião Extraordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=wdM80OXCOak · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-12-17 · diretoria · 2019 - 31ª - Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=BHVTo28kQ8g · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-12-10 · diretoria · 2010 - 3ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=mbxuEH33jW0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-12-05 · diretoria · 2019 - 29ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=z6PHGqYCr8E · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-11-26 · diretoria · 2019 - 28ª - Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=iEQZrRiLZFw · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-11-19 · diretoria · 2019 - 27ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=KGpPhnNWi_c · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-11-05 · diretoria · 2019 - 26ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=fZmH0CjjRHE · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-10-21 · diretoria · Reunião Pública para discussão das contribuições recebidas da consulta pública 6 · https://www.youtube.com/watch?v=BDgnNs1Mj7g · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-10-17 · diretoria · Manifestações Orais na 23ª Reunião Pública da Diretoria Colegiada - Itens 2.4.1  · https://www.youtube.com/watch?v=LITYdlb6OSs · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-10-17 · diretoria · 2019 - 23ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=qT9Z4AK2Z74 · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-10-11 · diretoria · Manifestação Oral da 22º Reunião Ordinária Publica da Diretoria Colegiada - Iten · https://www.youtube.com/watch?v=qW47_7gPyjU · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-10-10 · diretoria · 2019 - 22ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=EWBWfUfNnMI · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-10-01 · diretoria · 2019 - 21ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=mVvR9RLCFaI · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-09-24 · diretoria · Manifestações Orais da 20º Reunião Ordinária Publica da Diretoria Colegiada · https://www.youtube.com/watch?v=Cdry2j9ZeXc · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-09-24 · diretoria · Manifestações Orais da 20º Reunião Ordinária Publica da Diretoria Colegiada · https://www.youtube.com/watch?v=us3QqsYQnAg · **ainda não baixado (rodar a coleta no Mac)**
