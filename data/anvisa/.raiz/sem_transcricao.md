@@ -2,41 +2,29 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **214** · 2025/workshop: 1; 2024/workshop: 4; 2024/audiencia: 4; 2023/workshop: 2; 2023/diretoria: 6; 2023/audiencia: 2; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 1; 2020/diretoria: 2; 2019/diretoria: 5; 2019/audiencia: 8; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
+Total: **202** · 2025/workshop: 1; 2024/workshop: 4; 2024/audiencia: 1; 2023/workshop: 2; 2023/diretoria: 6; 2021/workshop: 1; 2021/diretoria: 1; 2020/diretoria: 2; 2019/diretoria: 5; 2019/audiencia: 2; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
 
 - 2025-01-28 · workshop · Webinar - Exploring Topics from the Call for Proposals for the 1st Anvisa Sandbo · https://www.youtube.com/watch?v=A4VpBwmzRnY · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-12-05 · audiencia · AUDIÊNCIA PÚBLICA MODERNIZAÇÃO DO REGIMENTO INTERNO · https://www.youtube.com/watch?v=PP4ktX4z4Zw · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-10-18 · audiencia · Audiência Publica · https://www.youtube.com/watch?v=1xatyvJyLQs · **ainda não baixado (rodar a coleta no Mac)**
+- 2024-12-05 · audiencia · AUDIÊNCIA PÚBLICA MODERNIZAÇÃO DO REGIMENTO INTERNO · https://www.youtube.com/watch?v=PP4ktX4z4Zw · **legenda desativada/inexistente no YouTube**
 - 2024-06-23 · workshop · Workshop “25 anos de Regulação de Medicamentos: Celebrando as Conquistas e Plane · https://www.youtube.com/watch?v=W280NyWYnvc · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-05-24 · audiencia · Webinar "Consulta Pública da revisão da RDC 09/2015, relativa a pesquisa clínica · https://www.youtube.com/watch?v=AJM0sXeE1Ic · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-04-18 · workshop · Workshop Evidências de Mundo Real e Regulação Sanitária · https://www.youtube.com/watch?v=E-ShYyMsJDc · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-04-08 · audiencia · Farmacopeia Brasileira   Consulta Pública nº 1 233 e 1239, de 2024   Plantas Med · https://www.youtube.com/watch?v=uGnF2-RJb88 · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-01-18 · workshop · 2º Workshop de Produtos Biológicos Dia 12 Part 01 · https://www.youtube.com/watch?v=Zja42cV2XnA · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-01-18 · workshop · 2º Workshop de Produtos Biológicos  Dia 13 · https://www.youtube.com/watch?v=Ruj3azLxAow · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-10-19 · workshop · “Workshop para Construção de Estratégia Regulatória para Inovação Radical no Bra · https://www.youtube.com/watch?v=S_hupZIX-PU · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-10-19 · workshop · “Workshop para Construção de Estratégia Regulatória para Inovação Radical no Bra · https://www.youtube.com/watch?v=0OaLwrSC3CE · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-07-27 · audiencia · 2ª Reunião sobre a Consulta Pública nº 1187 de 27/07/2023 · https://www.youtube.com/watch?v=Hfo06DrIgZ4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-07-10 · audiencia · Diálogo Setorial   Consulta Pública CP 1 158 2023 20230628 143648 Gravação de Re · https://www.youtube.com/watch?v=zxoxQPCWLxU · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-01-11 · diretoria · 2022 -18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=LU6XiVYLScs · **legenda desativada/inexistente no YouTube**
 - 2023-01-11 · diretoria · 2022 - 2ª Reunião extraordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=VCrNB2NXVVA · **legenda desativada/inexistente no YouTube**
 - 2023-01-11 · diretoria · 2022 - 2ª Reunião extraordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=da5zNcqs9Qk · **legenda desativada/inexistente no YouTube**
 - 2023-01-11 · diretoria · 2022 - 20ª Reunião Ordinária Pública da Diretoria Colegiada. · https://www.youtube.com/watch?v=QOO74sofxQI · **legenda desativada/inexistente no YouTube**
 - 2023-01-11 · diretoria · 2022 - 11ª Reunião extraordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=izLb1NXh-ec · **legenda desativada/inexistente no YouTube**
 - 2023-01-11 · diretoria · 2020 - Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=fIE3ajpiNc0 · **transcrição sem fala útil (1191 caracteres; só música/ruído)**
-- 2022-05-02 · audiencia · Audiência Pública relativa a Consulta Pública nº 912 2020 · https://www.youtube.com/watch?v=Tu-oY5ADuQQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-08-05 · workshop · Workshop E- COMMERCE · https://www.youtube.com/watch?v=I7gAsZqGyx8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-05-01 · diretoria · Mensagem da Diretoria Colegiada aos servidores da Anvisa · https://www.youtube.com/watch?v=5T9OjzpmBd4 · **transcrição sem fala útil (365 caracteres; só música/ruído)**
 - 2020-10-07 · diretoria · 2020 - 19ª Reunião Extraordinária Pública  da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=sBqHoCwg8z8 · **legenda desativada/inexistente no YouTube**
 - 2020-08-31 · diretoria · 2020 - 17ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=NVWcYCTlTXs · **legenda desativada/inexistente no YouTube**
-- 2019-09-10 · audiencia · AUDIÊNCIA PÚBLICA ESTUDOS DE ESTABILIDADE DE INSUMOS FARMACÊUTICOS · https://www.youtube.com/watch?v=76Nn5w9cv0s · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-08-29 · audiencia · Audiência Pública - Dispositivos eletrônicos para fumar RJ (2) · https://www.youtube.com/watch?v=tiqA90lZIoc · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-08-29 · audiencia · Audiência Pública - Dispositivos eletrônicos para fumar RJ · https://www.youtube.com/watch?v=MIy9JK3dmm0 · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-08-22 · diretoria · Manifestações Orais da 19º Reunião Ordinária Publica da Diretoria Colegiada - it · https://www.youtube.com/watch?v=LN8jW-vRWd0 · **transcrição sem fala útil (1136 caracteres; só música/ruído)**
 - 2019-08-12 · diretoria · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da Anvisa - it · https://www.youtube.com/watch?v=avY0yRgvTLU · **transcrição sem fala útil (963 caracteres; só música/ruído)**
 - 2019-08-12 · diretoria · Manifestações orais na 18ª reunião pública  Diretoria Colegiada Anvisa -- itens  · https://www.youtube.com/watch?v=2MV61ZDbA48 · **transcrição sem fala útil (932 caracteres; só música/ruído)**
-- 2019-08-12 · audiencia · Audiência Pública 06 2019 Dispositivos eletronicos para fumar   Tarde · https://www.youtube.com/watch?v=98Q0ppj3qpE · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-08-12 · audiencia · Audiência Pública 06 2019 Dispositivos eletronicos para fumar    manhã · https://www.youtube.com/watch?v=bWdM1zeqNW0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-08-02 · audiencia · Audiências Públicas para discussão das Consultas Públicas nº 654 e 655 da Anvisa · https://www.youtube.com/watch?v=15njnx4MbFM · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-08-02 · audiencia · Audiências Públicas para discussão das Consultas Públicas nº 654 e 655 da Anvisa · https://www.youtube.com/watch?v=1-I3iVLr7FI · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-07-31 · audiencia · Audiência pública discute Cannabis medicinal · https://www.youtube.com/watch?v=7R5Sn5FvoJc · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-02-27 · diretoria · 2018 - 25ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - parte 2 · https://www.youtube.com/watch?v=7HoziaicdX4 · **legenda desativada/inexistente no YouTube**

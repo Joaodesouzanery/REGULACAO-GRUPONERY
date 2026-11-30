@@ -10,17 +10,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2025 | audiencia | 2 | 2 | 0 |
 | 2024 | workshop | 4 | 0 | 0 |
 | 2024 | diretoria | 5 | 5 | 0 |
-| 2024 | audiencia | 4 | 0 | 0 |
+| 2024 | audiencia | 4 | 3 | 0 |
 | 2023 | workshop | 2 | 0 | 0 |
 | 2023 | diretoria | 29 | 24 | 0 |
-| 2023 | audiencia | 2 | 0 | 0 |
+| 2023 | audiencia | 2 | 2 | 0 |
 | 2022 | diretoria | 43 | 43 | 0 |
-| 2022 | audiencia | 1 | 0 | 0 |
+| 2022 | audiencia | 1 | 1 | 0 |
 | 2021 | workshop | 1 | 0 | 0 |
 | 2021 | diretoria | 47 | 47 | 0 |
 | 2020 | diretoria | 32 | 30 | 0 |
 | 2019 | diretoria | 76 | 74 | 0 |
-| 2019 | audiencia | 8 | 0 | 0 |
+| 2019 | audiencia | 8 | 6 | 0 |
 | 2018 | diretoria | 19 | 19 | 0 |
 | 2017 | diretoria | 11 | 0 | 0 |
 | 2016 | workshop | 2 | 0 | 0 |
@@ -307,4 +307,4 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-09-03 · 2018 - 18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `dhQ1Z1Qa2iE`
 - 2018-09-03 · 2018 - 18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `QkoLivA6BG0`
 
-Vídeos sem legenda registrados: 9 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 10 (ver `data/sem_legenda.jsonl`).
