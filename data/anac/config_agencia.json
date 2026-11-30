@@ -19,10 +19,11 @@
   "Catanant",
   "Benevides",
   "Luiz Ricardo",
-  "Mariana Altoé"
+  "Mariana Altoé",
+  "Adriano Miranda"
  ],
  "alias": {
-  "Tiago Faierstein": "Faierstein|Tiago\\b.{0,30}Faierstein",
+  "Tiago Faierstein": "Faierstein|Tiago\\b.{0,30}Faierstein|Feyenstein|Feststein|Fenstein|Faistein",
   "Rui Mesquita": "Mesquita|Rui\\b.{0,30}Mesquita",
   "Antonio Moreira": "Antonio\\b.{0,30}Moreira|Moreira|Mathias|Antonio\\b.{0,30}Mathias",
   "Roberto Honorato": "Honorato|Roberto\\b.{0,30}Honorato",
@@ -36,7 +37,8 @@
   "Catanant": "Catanant",
   "Benevides": "Benevides",
   "Luiz Ricardo": "Ricardo|Luiz\\b.{0,30}Ricardo",
-  "Mariana Altoé": "Altoé|Mariana\\b.{0,30}Altoé"
+  "Mariana Altoé": "Altoé|Mariana\\b.{0,30}Altoé",
+  "Adriano Miranda": "Miranda|Adriano\\b.{0,30}Miranda"
  },
  "rx_nomes": "Altoé|Benevides|Bezerra|Botelho|Catanant|Faierstein|Fenelon|Honorato|Ianelli|Mathias|Mesquita|Moreira|Noman|Paes|Pereira|Ricardo",
  "temas": [
@@ -64,5 +66,6 @@
  "_preencher": "diretores/alias/rx_nomes via pesquisador-mandatos; temas do setor (ver exemplos em data/antaq e data/anm)",
  "excluir_titulo": "(?i)\\bteste\\b|^item \\d+|\\bitem \\d+ -|public hearing|webinar in english|\\[(en|es)\\]",
  "desde": "2018-01-01",
- "fonte_diretores": "data/mandatos_agencias.json (IRIS 10/11/2026, conferência no DOU em data/auditoria_mandatos)"
+ "fonte_diretores": "data/mandatos_agencias.json (IRIS 10/11/2026, conferência no DOU em data/auditoria_mandatos)",
+ "nota_presidente": "Quem preside e vota por último sem ser nomeado: use data/anac/mandatos.json para saber o Diretor-Presidente (ou substituto) na data da reunião: Faierstein desde 17/09/2025; Adriano Miranda substituto 30/06–16/09/2025; Honorato 01/01–29/06/2025; Tiago Pereira interino 2023–2024; Noman 2020–2023."
 }

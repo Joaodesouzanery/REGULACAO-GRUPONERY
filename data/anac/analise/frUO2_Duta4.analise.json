@@ -1,0 +1,114 @@
+{
+ "meta": {
+  "video_id": "frUO2_Duta4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "4ª reunião deliberativa",
+  "data": "2025-03-18",
+  "formato": "presencial/transmitida",
+  "presidente_da_sessao": "Roberto Honorato",
+  "diretores_presentes": [
+   "Roberto Honorato",
+   "Tiago Pereira",
+   "Luiz Ricardo",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão das 14:41 às 15:34; 2 itens na pauta (1 voto-vista com pedido de vista; 1 retirado de pauta).",
+   "Última reunião do diretor Ricardo Catanã; cerca de metade da sessão é de homenagens a ele.",
+   "Roberto Honorato conduz como diretor-presidente substituto."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:02:17",
+   "processo": "proposta de emenda ao RBAC 135 (consulta pública 15/2023; ação 07.01 do programa Voo Simples)",
+   "interessado": "Superintendência de Padrões Operacionais (SPO)",
+   "assunto": "Apresentação de voto-vista (Tiago Pereira) sobre emenda 14 ao RBAC 135 e escalonamento por grupos de operadores (A a D) de táxi aéreo, programa de segurança operacional específico, diário de bordo eletrônico",
+   "tema": [
+    "regulação normativa (RBAC, consulta pública)",
+    "táxi aéreo / RBAC 135",
+    "escalabilidade regulatória",
+    "segurança operacional",
+    "diário de bordo eletrônico",
+    "reforma tributária",
+    "pedido de vista"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "suspenso por novo pedido de vista (sem deliberação final)",
+   "resumo_voto": "Relator (voto lido em 3/2/2025, acompanhado por Mariana Altoé) aprovou a emenda suprimindo o grupo B, mantendo C e D com dois pilotos em comando no C e exigindo diário de bordo eletrônico, com AIR posterior. Tiago Pereira, em voto-vista, acompanha em parte mas propõe reincluir o grupo B e não obrigar o diário eletrônico nos grupos B e C. Relator mantém o voto; Catanã segue o voto-vista; Honorato pede vista.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, mantém o voto",
+     "ts": "0:23:25",
+     "confianca": "alta",
+     "justificativa": "aceita escalabilidade só até o grupo C por falta de dados de segurança; diário de bordo eletrônico alinhado à diretriz estratégica e com 14 softwares aprovados; receio de migração de operadores da aviação geral por motivo tributário; não houve consenso na discussão"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "voto-vista: diverge parcialmente do relator",
+     "ts": "0:02:30",
+     "confianca": "alta",
+     "justificativa": "regulação deve ser proporcional ao porte e à complexidade; exclusão do grupo B cria lacuna e rompe a escalabilidade; reforma tributária ainda prematura; diário eletrônico dificulta operadores com várias aeronaves compartilhadas, bastando relatórios ou registro eletrônico de voo; concorda com o relator sobre grupo D, dois pilotos em comando no grupo C e dados de segurança"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:27:45",
+     "confianca": "alta",
+     "justificativa": "categorias já existem no FAR 135 dos EUA; reconhece preocupação com supervisão de segurança; tende a achar desejável o diário eletrônico (custos em queda), sugerindo que o voto-vista possa compor nesse ponto; sem poder pedir vista pelo fim do mandato"
+    },
+    {
+     "diretor": "Roberto Honorato",
+     "voto": "pede vista",
+     "ts": "0:30:05",
+     "confianca": "media",
+     "justificativa": "quer aprofundar a exigência do diário de bordo eletrônico e argumentos do voto-vista e do relator; autoria do pedido inferida pela legenda (último a votar, presidente da sessão)"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:30:35",
+   "processo": "consulta pública sobre emenda ao RBAC 121 e alteração da Resolução 714/2023 (tema 13 da agenda regulatória 2025/2026)",
+   "interessado": "área técnica da ANAC",
+   "assunto": "Proposta de instauração de consulta pública (RBAC 121 e Res. 714/2023)",
+   "tema": [
+    "regulação normativa (RBAC, consulta pública)",
+    "agenda regulatória",
+    "retirado de pauta"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator pede retirada de pauta com renovação do prazo de relatoria para harmonizar com áreas técnicas e assessorias que surgiram em despachos após a relatoria.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, solicita retirada de pauta",
+     "ts": "0:30:50",
+     "confianca": "alta",
+     "justificativa": "despachos de áreas técnicas que não participaram da construção da proposta; necessidade de harmonização"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "processo": "consulta pública RBAC 121 / Res. 714/2023",
+   "relator": "Tiago Pereira",
+   "motivo": "harmonização com áreas técnicas e assessorias; prazo de relatoria renovado"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados (ex.: Thiago/Tiago Pereira, Catanã/Catanant, Luís Ricardo Nascimento).",
+  "Diretor Adriano Miranda citado como participante, mas não consta na lista canônica; informado que não vota no item 1 (art. 24 da IN 16) por já ter havido voto de Mariana Altoé; não registrado como voto. Mariana Altoé votou em 3/2/2025 (reunião anterior) e não consta como presente nesta sessão.",
+  "Autoria do pedido de vista no item 1 inferida (Roberto Honorato); legenda não nomeia o falante.",
+  "Minutos aproximados (±1 min) para falas de diretores.",
+  "Após a pauta, homenagens ao diretor Catanã (sem deliberação)."
+ ]
+}

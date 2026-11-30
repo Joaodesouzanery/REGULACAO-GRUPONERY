@@ -1,0 +1,375 @@
+{
+ "meta": {
+  "video_id": "MeOezXphXvI",
+  "fonte": "legenda automática do YouTube; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "2",
+  "data": "2025-02-03",
+  "formato": "presencial/híbrida (não informado)",
+  "presidente_da_sessao": "Roberto Honorato (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Roberto Honorato",
+   "Tiago Pereira",
+   "Luiz Ricardo",
+   "Catanant",
+   "Mariana Altoé"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "2ª Reunião Deliberativa de 2025, iniciada às 15h12 e encerrada às 16h38 de 03/02/2025.",
+   "Última reunião de Mariana Altoé na diretoria (volta à superintendência SPL); homenagens de Honorato, Luiz Ricardo, Tiago Pereira e Catanant.",
+   "7 itens: 6 pautados e 1 extrapauta (Santos Dumont); item 7 (RBAC 135) retirado por vista de Tiago Pereira."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:06:26",
+   "processo": "",
+   "interessado": "SAS (Superintendência de Acompanhamento de Serviços Aéreos)",
+   "assunto": "Instauração de consulta pública (45 dias) sobre revisão das Resoluções 140/2010 e 437/2017 e Portaria 198 da SAS (registro e divulgação de tarifas aéreas); dispensa de audiência pública presencial",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, AIR)",
+    "tarifas aéreas",
+    "transporte aéreo regular",
+    "empresas aéreas"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por maioria (conforme fala do presidente; todos os votos captados acompanham o relator)",
+   "resumo_voto": "Revogação e substituição da Res. 140 e revogação da Res. 437 e da Portaria 198; dados de tarifas internacionais têm baixa utilização (288 acessos em 2023) e custo desproporcional; consulta pública documental de 45 dias basta, sem audiência presencial.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "ts": "0:12:50",
+     "confianca": "alta",
+     "voto": "relator, aprova instauração de consulta pública",
+     "justificativa": "custo desproporcional ao benefício do registro de tarifas internacionais; baixo uso dos dados; consulta documental suficiente"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "ts": "0:13:05",
+     "confianca": "media",
+     "voto": "acompanha o relator"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "ts": "0:13:09",
+     "confianca": "media",
+     "voto": "acompanha o relator"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "ts": "0:13:11",
+     "confianca": "media",
+     "voto": "acompanha o relator"
+    },
+    {
+     "diretor": "Roberto Honorato",
+     "ts": "0:13:14",
+     "confianca": "media",
+     "voto": "acompanha o relator"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:13:23",
+   "processo": "",
+   "interessado": "SAR (Aeronavegabilidade) e SPO (Padrões Operacionais)",
+   "assunto": "Emendas aos RBAC 91 e 135 (transponders modo A com capacidade de reportar altitude) e revogação de artigo da Res. 546/2020, sem AIR e sem consulta pública",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, AIR)",
+    "segurança operacional / certificação",
+    "RBAC 91 e 135",
+    "transponders"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Alteração alinha a regra da ANAC à do DECEA, reduz restrição e custos; dispensa de AIR (Decreto 10.411/2020, art. 4º) e de consulta pública; PFE sem óbices.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "ts": "0:18:20",
+     "confianca": "alta",
+     "voto": "relator, aprova",
+     "justificativa": "norma da ANAC era mais restritiva que a do DECEA; emenda dá segurança jurídica a aeronaves com transponders que reportam altimetria"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "ts": "0:19:47",
+     "confianca": "media",
+     "voto": "acompanha o relator"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "ts": "0:19:55",
+     "confianca": "alta",
+     "voto": "acompanha o relator",
+     "justificativa": "parabeniza a área técnica pela rapidez (protocolado em 11/11/2024 e deliberado em fevereiro de 2025)"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "ts": "0:20:43",
+     "confianca": "media",
+     "voto": "acompanha o relator"
+    },
+    {
+     "diretor": "Roberto Honorato",
+     "ts": "0:20:45",
+     "confianca": "baixa",
+     "voto": "acompanha o relator (presidente da sessão)"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:20:54",
+   "processo": "",
+   "interessado": "SIA (Superintendência de Infraestrutura Aeroportuária)",
+   "assunto": "Instauração de consulta pública (45 dias) sobre emenda 9 ao RBAC 153 (recovery kit: remoção de aeronaves inoperantes e desinterdição de pistas)",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, AIR)",
+    "aeródromos / infraestrutura aeroportuária",
+    "segurança operacional",
+    "RBAC 153"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prazos de remoção definidos pelo operador de aeródromo (classes 3 e 4), acordo operacional com operadores aéreos, não responsabilização do aeródromo se seguir o plano, simulados periódicos; pede que a consulta avalie se a remoção pelo aeródromo é obrigação ou faculdade.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "ts": "0:25:25",
+     "confianca": "alta",
+     "voto": "relator, aprova instauração de consulta pública",
+     "justificativa": "segurança jurídica e retomada operacional célere; pede avaliar na consulta se a remoção é obrigação ou faculdade do operador aeroportuário"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "ts": "0:29:47",
+     "confianca": "media",
+     "voto": "acompanha o relator"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "ts": "0:29:58",
+     "confianca": "alta",
+     "voto": "acompanha o relator",
+     "justificativa": "pede ênfase na consulta pública para aeroportos de pista única e sem pista de táxi, e ampla participação da sociedade"
+    },
+    {
+     "diretor": "Catanant",
+     "ts": "0:31:00",
+     "confianca": "alta",
+     "voto": "acompanha o relator",
+     "justificativa": "sugere buscar fabricantes de recovery kits (nacionais e estrangeiros) para contribuir; segurança jurídica para desinterdição"
+    },
+    {
+     "diretor": "Roberto Honorato",
+     "ts": "0:31:45",
+     "confianca": "baixa",
+     "voto": "acompanha o relator"
+    }
+   ]
+  },
+  {
+   "id": "4 e 5",
+   "ts": "0:32:03",
+   "processo": "",
+   "interessado": "SIA / área de AVSEC",
+   "assunto": "Em bloco: aprovação do RBAC 109 (programa OEA ANAC) e emendas aos RBAC 107 e 108 (tranche 1, CP 03/2024) e instauração de consulta pública (45 dias) sobre a tranche final de revisão dos RBAC 107 e 108",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, AIR)",
+    "segurança da aviação civil (AVSEC)",
+    "carga aérea / OEA",
+    "RBAC 107, 108 e 109"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Edição do RBAC 109 integra o programa OEA ANAC ao OEA da Receita Federal; tranche 1 teve 98 contribuições (26 geraram aprimoramento); tranche final em consulta pública; sugere avaliar sistema de gestão de segurança (SGSE) voluntário.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "ts": "0:35:00",
+     "confianca": "alta",
+     "voto": "relator, aprova edição do RBAC 109, emendas e consulta pública",
+     "justificativa": "cadeia segura da carga, previsibilidade nos fluxos internacionais, redução de burocracia mantendo alto nível de segurança; sugere avaliar SGSE voluntário"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "ts": "0:42:20",
+     "confianca": "media",
+     "voto": "acompanha o relator"
+    },
+    {
+     "diretor": "Catanant",
+     "ts": "0:42:25",
+     "confianca": "media",
+     "voto": "acompanha o relator"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "ts": "0:42:30",
+     "confianca": "media",
+     "voto": "acompanha o relator"
+    },
+    {
+     "diretor": "Roberto Honorato",
+     "ts": "0:42:33",
+     "confianca": "baixa",
+     "voto": "acompanha o relator"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:42:40",
+   "processo": "",
+   "interessado": "SAC/MPor e Ministério dos Direitos Humanos (parceiros)",
+   "assunto": "Edital do Prêmio de Acessibilidade e Inovação 2024 (segunda edição)",
+   "tema": [
+    "acessibilidade",
+    "regulação por incentivos",
+    "consumidor / transporte aéreo",
+    "institucional"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Segunda edição premia soluções efetivamente implementadas por operadores aéreos e aeroportuários, abandonando o critério de mero cumprimento de norma; determina readequação do cronograma de inscrição.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "ts": "0:45:00",
+     "confianca": "alta",
+     "voto": "relator, aprova edição do edital e determina readequar cronograma",
+     "justificativa": "critérios mais objetivos; incentivo a inovação em acessibilidade"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "ts": "0:48:42",
+     "confianca": "media",
+     "voto": "acompanha o relator"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "ts": "0:48:45",
+     "confianca": "media",
+     "voto": "acompanha o relator"
+    },
+    {
+     "diretor": "Catanant",
+     "ts": "0:48:48",
+     "confianca": "media",
+     "voto": "acompanha o relator"
+    },
+    {
+     "diretor": "Roberto Honorato",
+     "ts": "0:48:52",
+     "confianca": "baixa",
+     "voto": "acompanha o relator"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:49:00",
+   "processo": "",
+   "interessado": "SPO (Superintendência de Padrões Operacionais)",
+   "assunto": "Emenda ao RBAC 135 (CP 15/2023; ação 07.01 do programa Voo Simples): estratificação dos operadores de táxi aéreo por grupos e IS 119-04",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, AIR)",
+    "táxi aéreo / RBAC 135",
+    "Voo Simples",
+    "segurança operacional"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "retirado de pauta por pedido de vista de Tiago Pereira",
+   "resumo_voto": "Relator aprova a emenda mas propõe, em vez dos 4 grupos da área técnica, apenas 2 (operador padrão e operador simples, este com até 2 pilotos em comando e diário de bordo eletrônico) e ARR após 2 anos; cita incerteza da reforma tributária e falta de dados de segurança operacional. Mariana acompanha; Tiago Pereira pede vista.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "ts": "0:51:15",
+     "confianca": "alta",
+     "voto": "relator, aprova com modelo de 2 grupos e ARR em 2 anos",
+     "justificativa": "prudência: 73,06% dos operadores têm até 5 aeronaves, risco de retrocesso regulatório; sem dados de segurança dos novos grupos; reforma tributária pode aumentar número de operadores"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "ts": "1:08:10",
+     "confianca": "alta",
+     "voto": "acompanha o relator",
+     "justificativa": "implementação faseada mantém incentivos a novas empresas de táxi aéreo; concorda com 2 pilotos em comando, ARR em 2 anos e diário de bordo eletrônico"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "ts": "1:11:03",
+     "confianca": "alta",
+     "voto": "pede vista",
+     "justificativa": "elogia o voto, mas a proposta da SPO se baseia em benchmark com os EUA e o relator cria outro modelo; quer analisar e comparar com a proposta da área técnica"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta 1",
+   "ts": "1:11:43",
+   "processo": "",
+   "interessado": "Infraero",
+   "assunto": "Extrapauta (art. 39 da IN 166): pedido de revisão da receita teto tarifária do aeroporto Santos Dumont (RJ); fixação da receita teto de 2025 e consulta pública sobre o pleito integral da Infraero",
+   "tema": [
+    "tarifas aeroportuárias (receita teto)",
+    "aeroportos / Infraero",
+    "Santos Dumont",
+    "regulação econômica",
+    "política pública / MPor"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova opção C: receita teto 2025 de R$ 56,48 (revisão de 4,56% mais reajuste ordinário da Res. 508/2019), submete a consulta pública de 15 dias o pleito integral da Infraero (R$ 74,71, opção B) e determina à SRA iniciar revisão do modelo da Res. 508 para Santos Dumont; baseado em diretriz do Ministério de Portos e Aeroportos (Ofício 20/2025) após restrição operacional do aeroporto.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "ts": "1:15:30",
+     "confianca": "alta",
+     "voto": "relator, aprova opção C e consulta pública sobre a opção B",
+     "justificativa": "diretriz de política pública do MPor/SAC e queda de receita pela restrição operacional; necessidade de investimentos em segurança (EMAS, cerca de R$ 400 milhões); revisar modelo da Res. 508"
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "ts": "1:28:41",
+     "confianca": "media",
+     "voto": "acompanha o relator"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "ts": "1:28:44",
+     "confianca": "media",
+     "voto": "acompanha o relator"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "ts": "1:28:47",
+     "confianca": "media",
+     "voto": "acompanha o relator"
+    },
+    {
+     "diretor": "Roberto Honorato",
+     "ts": "1:28:50",
+     "confianca": "baixa",
+     "voto": "acompanha o relator"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "Item 7 (emenda ao RBAC 135, táxi aéreo): retirado de pauta por pedido de vista de Tiago Pereira."
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; nomes: Ricardo Catan(ant) mapeado para Catanant; Luiz Ricardo (Nascimento) mapeado para Luiz Ricardo; Thiago/Tiago Pereira mapeado para Tiago Pereira.",
+  "Item 1: o presidente diz aprovado pela maioria, mas todos os votos captados acompanham o relator; possível erro de fala ou legenda.",
+  "Votos de quem acompanha o relator têm ts aproximado e confiança media; o voto do presidente Honorato é inferido da frase final de cada votação (confiança baixa).",
+  "Números de processo não ditos na sessão; omitidos.",
+  "Valores da receita teto (R$ 56,48; 74,71) e percentuais podem estar errados na legenda."
+ ]
+}

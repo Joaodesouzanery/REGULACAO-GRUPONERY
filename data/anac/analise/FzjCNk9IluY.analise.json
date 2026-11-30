@@ -1,0 +1,61 @@
+{
+ "meta": {"video_id": "FzjCNk9IluY", "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "3ª Reunião Deliberativa de 2025", "data": "2025-03-11", "formato": "presencial/transmitida",
+  "presidente_da_sessao": "não identificado (diretor que preside, chamado de diretor Presidente; Luiz Ricardo o chama de Presidente substituto)",
+  "diretores_presentes": ["Tiago Pereira", "Luiz Ricardo", "Ricardo Catanant", "Adriano Miranda", "presidente da sessão (não identificado)"],
+  "ausentes": [],
+  "observacoes": ["Sessão de 15h08 a 15h52 de 11/03/2025. Primeira reunião do diretor Adriano Miranda.", "3 itens deliberados."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:02:17", "processo": "", "interessado": "SAR (Superintendência de Aeronavegabilidade)",
+   "assunto": "Proposta de emenda 36 ao RBAC 33 (requisitos de aeronavegabilidade, motores aeronáuticos), harmonização com a FAA (14 CFR Parte 33); dispensa de AIR e consulta pública",
+   "tema": ["regulação normativa (resolução, RBAC)", "segurança operacional / certificação", "harmonização FAA"],
+   "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a emenda 36 (testes de ingestão de aves); emendas subsequentes da FAA passam a valer automaticamente em seis meses; pede à SGM ajustar a resolução 11 para deixar clara a incorporação automática.",
+   "votos": [
+    {"diretor": "Tiago Pereira", "voto": "relator, aprova", "ts": "0:05:30", "justificativa": "Mantém o acervo regulatório alinhado à FAA; dispensa de AIR e consulta pública bem justificada; incorporação automática das emendas subsequentes em seis meses.", "confianca": "media"},
+    {"diretor": "Adriano Miranda", "voto": "acompanha o relator", "ts": "0:08:25", "justificativa": "", "confianca": "alta"},
+    {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:08:35", "justificativa": "", "confianca": "alta"},
+    {"diretor": "não identificado", "voto": "acompanha o relator", "ts": "0:08:45", "justificativa": "Presidente da sessão; segue o relator.", "confianca": "baixa"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:08:45", "justificativa": "Voto não audível na legenda; aprovação declarada por unanimidade.", "confianca": "baixa"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:08:52", "processo": "", "interessado": "SPO (Superintendência de Padrões Operacionais)",
+   "assunto": "Consulta pública (45 dias) sobre emendas aos RBAC 90 e 91 (subparte K): treinamento de pilotos em FSTD antes da aprovação do programa de treinamento operacional (PTO)",
+   "tema": ["regulação normativa (consulta pública, RBAC)", "segurança operacional", "aviação pública (UAP)"],
+   "relator": "Luiz Ricardo", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova submeter a consulta pública por 45 dias a flexibilização; pede à área técnica que detalhe e publique os critérios para uso da flexibilização, p. ex. formulário de justificativa.",
+   "votos": [
+    {"diretor": "Luiz Ricardo", "voto": "relator, aprova", "ts": "0:11:00", "justificativa": "Dificuldade de agendar simuladores, em geral no exterior, para operadores do RBAC 90 e 91-K, em especial unidades aéreas públicas; medida alinhada ao interesse público.", "confianca": "media"},
+    {"diretor": "Adriano Miranda", "voto": "acompanha o relator", "ts": "0:16:30", "justificativa": "", "confianca": "media"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:16:35", "justificativa": "", "confianca": "media"},
+    {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:16:40", "justificativa": "", "confianca": "media"},
+    {"diretor": "não identificado", "voto": "acompanha o relator", "ts": "0:16:45", "justificativa": "Presidente da sessão; segue o relator.", "confianca": "baixa"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:17:47", "processo": "", "interessado": "Sagres Táxi Aéreo Ltda e Marcos Bendel (Wendel) Reis Calisto (grafia incerta)",
+   "assunto": "Recursos administrativos contra decisão de primeira instância em seis processos sancionadores: registro inverídico de natureza de voo (PV privado) no diário de bordo para mascarar transporte aéreo não autorizado (contrato com o Distrito Sanitário Especial Indígena Amapá e Norte do Pará); cassação do COA, suspensão do CA e multas à empresa; suspensão de licença e multa ao piloto",
+   "tema": ["fiscalização e sanções (multa, suspensão, cassação)", "recursos administrativos", "táxi aéreo", "regulação responsiva", "diário de bordo"],
+   "relator": "Adriano Miranda", "resultado": "aprovado por unanimidade quanto à empresa; por maioria quanto ao piloto",
+   "resumo_voto": "Relator conhece dos recursos e nega provimento, mantendo a decisão de primeira instância (suspensão de 180 dias ao piloto). Luiz Ricardo diverge parcialmente: reduz a suspensão do piloto para 60 dias.",
+   "votos": [
+    {"diretor": "Adriano Miranda", "voto": "relator, nega provimento", "ts": "0:18:00", "justificativa": "Piloto tinha ciência de que a aeronave não podia fazer táxi aéreo; 19 registros inverídicos; infração continuada; TAC afastado pela gravidade (pagamentos acima de R$ 5 milhões).", "confianca": "media"},
+    {"diretor": "Luiz Ricardo", "voto": "diverge parcialmente (vencido quanto ao piloto)", "ts": "0:31:32", "justificativa": "Concorda quanto à empresa; quanto ao piloto, pelos princípios da regulação responsiva e da participação de 13% nas operações indevidas, propõe suspensão de 60 dias, em vez de 180.", "confianca": "alta"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:40:03", "justificativa": "Caso no quadrante quase máximo da pirâmide de enforcement; postura de tolerância zero com fraude; difícil crer que o piloto não soubesse.", "confianca": "alta"},
+    {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:42:10", "justificativa": "Empresa não buscou conformidade, ao contrário do precedente em que houve redução; regulamento vigente prevê a suspensão.", "confianca": "media"},
+    {"diretor": "não identificado", "voto": "acompanha o relator", "ts": "0:44:54", "justificativa": "Presidente da sessão; mesmas ponderações do diretor Catanant; reconhece o voto divergente, mas segue o relator.", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Diretor Adriano Miranda não consta da lista do config da agência; registrado como dito.",
+  "Diretor que preside a sessão não identificado pela legenda; seus votos aparecem como não identificado.",
+  "Números de processo não ditos na legenda; grafia dos nomes do piloto e da empresa incerta.",
+  "Votos de seguidores têm ts aproximado; no item 1 o voto de Luiz Ricardo não é distinguível na legenda."
+ ]
+}
