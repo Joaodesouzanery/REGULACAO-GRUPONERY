@@ -1,5 +1,5 @@
 #!/bin/bash
-# Monitor (Mac, seg e qui 09:00 pelo agendamento): coleta rápida de TODAS as agências da fila + pautas/calendários/consultas (bruto) e envia ao GitHub.
+# Monitor (Mac, sábado 08:00 pelo agendamento): coleta rápida de TODAS as agências da fila + pautas/calendários/consultas (bruto) e envia ao GitHub.
 # Uso manual:  bash pipeline/monitorar.sh      Agendar:  bash pipeline/instalar_agendamento_mac.sh
 cd "$(dirname "$0")/.." || exit 1
 git pull -q --rebase --autostash origin "$(git branch --show-current)" 2>&1 | tail -1

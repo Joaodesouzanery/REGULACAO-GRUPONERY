@@ -8,7 +8,7 @@ cd "$(dirname "$0")/.." || exit 1
 if [ -n "$(git -C "$(cd "$(dirname "$0")/.." && pwd)" diff --name-only --diff-filter=U)" ] || [ -d "$(cd "$(dirname "$0")/.." && pwd)/.git/rebase-merge" ] || [ -f "$(cd "$(dirname "$0")/.." && pwd)/.git/MERGE_HEAD" ]; then
   echo "PARE: o git está com merge/rebase pela metade. Rode:"; echo "  git rebase --abort; git merge --abort; git fetch origin; git merge -X theirs origin/claude/antt-directors-speeches-analysis-93r9hi -m sincroniza; git push"; exit 1; fi
 
-TOTAL=0; ARGS=(); for x in "$@"; do [ "$x" = "--total" ] && TOTAL=1 || ARGS+=("$x"); done; set -- "${ARGS[@]}"
+TOTAL=0; ARGS=(); PROX=""; for x in "$@"; do if [ "$PROX" = d ]; then export DESDE="$x"; PROX=""; elif [ "$x" = "--desde" ]; then PROX=d; elif [ "$x" = "--total" ]; then TOTAL=1; else ARGS+=("$x"); fi; done; set -- "${ARGS[@]}"   # --desde 2018: só baixa vídeos desse ano em diante
 [ "$(date +%d)" = "01" ] && TOTAL=1   # dia 1: inventário completo; nos outros dias, modo rápido (só o recente)
 REPO="$(pwd)"; SIG="${1:-antt}"; CANAL="${2:-@canalANTT}"; T0=$(date +%s)
 if [ "$SIG" != "antt" ]; then bash pipeline/ag.sh "$SIG" true; cd "data/$SIG/.raiz" || exit 1; ALVO="data/$SIG"; else ALVO="data"; fi

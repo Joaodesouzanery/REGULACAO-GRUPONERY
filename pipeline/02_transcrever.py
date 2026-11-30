@@ -5,7 +5,7 @@ import datetime, json, os, re, sys, glob, subprocess, tempfile, argparse, time, 
 from youtube_transcript_api import YouTubeTranscriptApi
 from youtube_transcript_api._errors import IpBlocked, RequestBlocked
 ap = argparse.ArgumentParser(); ap.add_argument("--cookies"); ap.add_argument("--browser", help="chrome|safari|firefox|edge: usa os cookies do navegador (só yt-dlp)"); ap.add_argument("--tipos", default="diretoria")
-ap.add_argument("--pausa", type=float, default=25); ap.add_argument("--max", type=int, default=0, help="máx. de vídeos por rodada (0 = sem limite)"); a = ap.parse_args()
+ap.add_argument("--pausa", type=float, default=25); ap.add_argument("--max", type=int, default=0, help="máx. de vídeos por rodada (0 = sem limite)"); ap.add_argument("--desde", default=os.environ.get("DESDE", ""), help="só vídeos a partir deste ano (ex.: 2018); vídeo sem data entra"); a = ap.parse_args()
 os.makedirs("data/transcricoes", exist_ok=True)
 api = YouTubeTranscriptApi()
 def via_yt_dlp(vid):
@@ -55,7 +55,7 @@ if os.path.exists("data/sem_legenda.jsonl"):
         except Exception: pass
 DESDE = os.environ.get("DESDE", "2018-01-01")  # recorte do projeto: só 2018 em diante (vídeos sem data entram)
 vids = [v for v in vids if not v.get("data") or v["data"] >= DESDE]
-fila = [v for v in vids if not os.path.exists(f"data/transcricoes/{v['id']}.json") and v["id"] not in _sl]
+fila = [v for v in vids if (not a.desde or not v.get("data") or v["data"][:4] >= a.desde[:4]) and not os.path.exists(f"data/transcricoes/{v['id']}.json") and v["id"] not in _sl]
 print(f"{len(vids)-len(fila)} já baixadas, {len(fila)} na fila", flush=True)
 if not fila: print("FILA VAZIA"); sys.exit(0)
 saida = 0
