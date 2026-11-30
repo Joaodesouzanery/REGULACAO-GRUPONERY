@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **366** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/audiencia: 4; 2025/workshop: 2; 2025/diretoria: 1; 2024/workshop: 5; 2024/audiencia: 2; 2023/workshop: 12; 2023/audiencia: 2; 2022/workshop: 1; 2022/diretoria: 1; 2022/audiencia: 2; 2021/workshop: 1; 2021/diretoria: 1; 2020/workshop: 4; 2020/diretoria: 1; 2020/audiencia: 2; 2019/workshop: 3; 2019/diretoria: 8; 2019/audiencia: 5; 2018/workshop: 15; 2018/diretoria: 23; 2018/audiencia: 5; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
+Total: **354** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/audiencia: 4; 2025/workshop: 2; 2025/diretoria: 1; 2024/workshop: 5; 2024/audiencia: 2; 2023/workshop: 12; 2023/audiencia: 2; 2022/workshop: 1; 2022/diretoria: 1; 2022/audiencia: 2; 2021/workshop: 1; 2021/diretoria: 1; 2020/workshop: 4; 2020/diretoria: 1; 2020/audiencia: 2; 2019/workshop: 3; 2019/diretoria: 2; 2019/audiencia: 5; 2018/workshop: 15; 2018/diretoria: 17; 2018/audiencia: 5; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
 
 - 2026-12-03 · diretoria · 960ª Reunião do Conselho Diretor, de 03/12/2026 · https://www.youtube.com/watch?v=6SUZmxE4seM · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-11-26 · audiencia · Public Hearing | Public Consultation No. 37/2026 – 6 GHz Band Licensing · https://www.youtube.com/watch?v=wVTBXJanqvU · **ainda não baixado (rodar a coleta no Mac)**
@@ -60,18 +60,11 @@ Total: **366** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/a
 - 2019-09-13 · audiencia · Audiência Pública - diminuição de barreiras regulatórias para IoT · https://www.youtube.com/watch?v=QuVHHIJc9sA · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-08-05 · audiencia · Audiência Pública sobre Regulamento de Fiscalização Regulatória - Brasília/DF · https://www.youtube.com/watch?v=f2x8XkcafQQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-07-31 · audiencia · Audiência Pública Reavaliação da Regulamentação Técnica dos Serviços de Radiodif · https://www.youtube.com/watch?v=U0rZq6CMA3Y · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-06-13 · diretoria · 871ª Reunião do Conselho Diretor, de 13/06/2019 · https://www.youtube.com/watch?v=ySpaLF4S0eE · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-05-23 · diretoria · 870ª Reunião do Conselho Diretor, de 23/05/2019 · https://www.youtube.com/watch?v=n1ml1m_j59U · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-04-25 · diretoria · 869ª Reunião do Conselho Diretor, de 25/04/2019 · https://www.youtube.com/watch?v=81bo3EjTYlo · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-04-04 · diretoria · 868ª Reunião do Conselho Diretor, de 04/04/2019 · https://www.youtube.com/watch?v=G1djQntNDR0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-03-21 · diretoria · 867ª Reunião do Conselho Diretor, de 21/03/2019 · https://www.youtube.com/watch?v=rwhfKNfGf5Q · **ainda não baixado (rodar a coleta no Mac)**
+- 2019-05-23 · diretoria · 870ª Reunião do Conselho Diretor, de 23/05/2019 · https://www.youtube.com/watch?v=n1ml1m_j59U · **legenda desativada/inexistente no YouTube**
+- 2019-04-25 · diretoria · 869ª Reunião do Conselho Diretor, de 25/04/2019 · https://www.youtube.com/watch?v=81bo3EjTYlo · **legenda desativada/inexistente no YouTube**
 - 2019-02-26 · audiencia · Audiência Pública sobre Regulamento de Fiscalização Regulatória - Salvador/BA · https://www.youtube.com/watch?v=Rj0oYSzGYjk · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-02-21 · diretoria · 866ª Reunião do Conselho Diretor, de 21/02/2019 · https://www.youtube.com/watch?v=HDHskauPT3k · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-02-15 · audiencia · Audiência Pública da Proposta de Criação do Regulamento de Arrecadação de Receit · https://www.youtube.com/watch?v=PLGi4qgnBO8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-02-07 · diretoria · 865ª Reunião do Conselho Diretor, de 07/02/2019 · https://www.youtube.com/watch?v=p-CTcI3i1Yw · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-02-07 · diretoria · 5ª Reunião Extraordinária do Conselho Diretor, de 07/02/2019 · https://www.youtube.com/watch?v=hwAfuh1uZK0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-12-19 · diretoria · 4ª Reunião Extraordinária do Conselho Diretor, de 19/12/2018 · https://www.youtube.com/watch?v=E-lJW1dnvSU · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-12-12 · diretoria · 864ª Reunião do Conselho Diretor, de 12/12/2018 · https://www.youtube.com/watch?v=mGKlc6ReoH4 · **ainda não baixado (rodar a coleta no Mac)**
+- 2018-12-12 · diretoria · 864ª Reunião do Conselho Diretor, de 12/12/2018 · https://www.youtube.com/watch?v=mGKlc6ReoH4 · **legenda desativada/inexistente no YouTube**
 - 2018-11-30 · workshop · Workshop Módulos para o SEI - e-OUV · https://www.youtube.com/watch?v=NqdXULkZ_3o · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-11-30 · workshop · Workshop Módulos para o SEI - Relacionamento Institucional · https://www.youtube.com/watch?v=mINTia4omDQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-11-30 · workshop · Workshop Módulos para o SEI - Peticionamento e Intimação Eletrônicos · https://www.youtube.com/watch?v=rSQmo5M4Rlk · **ainda não baixado (rodar a coleta no Mac)**
@@ -82,12 +75,7 @@ Total: **366** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/a
 - 2018-11-30 · workshop · Workshop Módulos para o SEI - Barramento/ConectaGov · https://www.youtube.com/watch?v=BWDNR2wivt0 · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-11-30 · workshop · Workshop Módulos para o SEI - Arquivamento · https://www.youtube.com/watch?v=FLxxPlsIQSA · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-11-30 · workshop · Workshop Módulos para o SEI - Abertura · https://www.youtube.com/watch?v=PXy8dyXYYsI · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-11-29 · diretoria · 863ª Reunião do Conselho Diretor, de 29/11/2018 · https://www.youtube.com/watch?v=bE1ttFQyr80 · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-11-14 · diretoria · 862ª Reunião do Conselho Diretor, de 14/11/2018 · https://www.youtube.com/watch?v=LWBz3gZpKXg · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-11-01 · diretoria · 861ª Reunião do Conselho Diretor, de 01/11/2018 · https://www.youtube.com/watch?v=SofSAAqZ9uE · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-10-25 · diretoria · 860ª Reunião do Conselho Diretor, de 25/10/2018 · https://www.youtube.com/watch?v=NCDMS-7vyCI · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-10-04 · workshop · Workshop Banda Larga via Satélite: Oportunidades e Desafios · https://www.youtube.com/watch?v=iupS2_fOHLA · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-10-04 · diretoria · 859ª Reunião do Conselho Diretor, de 04/10/2018 · https://www.youtube.com/watch?v=QwOcHvnENio · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-10-03 · workshop · IV Workshop de Competição | O Novo Ecossistema Digital: A Sustentabilidade Dos M · https://www.youtube.com/watch?v=a3OtpZdULPk · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-10-03 · workshop · IV Workshop de Competição | O Novo Ecossistema Digital: A Sustentabilidade Dos M · https://www.youtube.com/watch?v=GWKU5nk3iFA · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-09-20 · diretoria · 858ª Reunião do Conselho Diretor, de 20/09/2018 · https://www.youtube.com/watch?v=K9szJKOJpnI · **ainda não baixado (rodar a coleta no Mac)**
