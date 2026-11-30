@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **318** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2025/workshop: 2; 2025/diretoria: 1; 2024/workshop: 5; 2023/workshop: 12; 2022/workshop: 1; 2022/diretoria: 1; 2021/workshop: 1; 2021/diretoria: 1; 2020/workshop: 4; 2020/diretoria: 1; 2019/workshop: 3; 2019/diretoria: 2; 2018/workshop: 15; 2018/diretoria: 2; 2018/audiencia: 1; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
+Total: **317** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2025/workshop: 2; 2025/diretoria: 1; 2024/workshop: 5; 2023/workshop: 12; 2022/workshop: 1; 2022/diretoria: 1; 2021/workshop: 1; 2021/diretoria: 1; 2020/workshop: 4; 2020/diretoria: 1; 2019/workshop: 3; 2019/diretoria: 2; 2018/workshop: 15; 2018/diretoria: 2; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
 
 - 2026-12-03 · diretoria · 960ª Reunião do Conselho Diretor, de 03/12/2026 · https://www.youtube.com/watch?v=6SUZmxE4seM · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-11-04 · diretoria · Board of Directors Meeting, Competitive Merit Award, and Connections of Time Exh · https://www.youtube.com/watch?v=cT14WEpEG_o · **transcrição sem fala útil (1116 caracteres; só música/ruído)**
@@ -64,7 +64,6 @@ Total: **318** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2025/w
 - 2018-06-14 · workshop · Workshop Novo Modelo de Qualidade dos Serviços de Telecomunicações | Abertura · https://www.youtube.com/watch?v=inZbFman0yM · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-03-23 · workshop · Workshop Novo Modelo de Qualidade dos Serviços de Telecomunicações no Brasil · https://www.youtube.com/watch?v=nyVZAkTEH8c · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-03-08 · diretoria · 845ª Reunião do Conselho Diretor, de 08/03/2018 · https://www.youtube.com/watch?v=zT9gDQD5DJM · **legenda desativada/inexistente no YouTube**
-- 2018-03-02 · audiencia · Audiência Pública: Proposta de Avaliação de Conformidade e Homologação · https://www.youtube.com/watch?v=Yd0sQqtVzHY · **ainda não baixado (rodar a coleta no Mac)**
 - 2017-12-19 · diretoria · 841ª Reunião do Conselho Diretor, 19/12/2017 · https://www.youtube.com/watch?v=DL5gF2C3r6w · **ainda não baixado (rodar a coleta no Mac)**
 - 2017-12-07 · diretoria · 840ª Reunião do Conselho Diretor, 07/12/2017 · https://www.youtube.com/watch?v=O3l8igr2Hr8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2017-11-23 · diretoria · 839ª Reunião do Conselho Diretor, de 23/11/2017 · https://www.youtube.com/watch?v=_bGw4lSU40M · **ainda não baixado (rodar a coleta no Mac)**
