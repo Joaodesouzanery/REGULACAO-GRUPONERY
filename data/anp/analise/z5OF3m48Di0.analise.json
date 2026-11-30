@@ -1,0 +1,314 @@
+{
+ "meta": {
+  "video_id": "z5OF3m48Di0",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1187",
+  "data": "2026-07-24",
+  "formato": "videoconferência/híbrido (diretores participam remotamente)",
+  "presidente_da_sessao": "Artur Neto (Diretor-Geral; dito Artur Watt na legenda)",
+  "diretores_presentes": [
+   "Artur Neto",
+   "Pietro Mendes",
+   "Fernando Moura",
+   "Daniel Maia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão regulatória da pauta pública; 6 itens (itens 4 e 5 relatados conjuntamente), todos aprovados por unanimidade dos presentes.",
+   "Quatro diretores presentes na abertura; demais membros da diretoria não citados (ausências não registradas).",
+   "Mariana Cavadinha aparece na legenda como superintendente apresentadora do item 1 (SDP), não como diretora; o relator do item 1 é Fernando Moura.",
+   "Item 3: relator aceitou retirar do inciso 2 a menção expressa à elaboração de AIR, a sugestão do diretor-geral, com leitura de registro pelo superintendente da SGE."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:06",
+   "processo": "48610.210040/2025",
+   "interessado": "SDP (Superintendência de Desenvolvimento e Produção)",
+   "assunto": "Retorno de retirada de pauta: aprovação do relatório de AIR sobre a revisão da Resolução ANP 806/2020 (controle de queima e perda de petróleo e gás natural, diretrizes do CNPE 8/2024) e ajuste do cronograma da ação regulatória 1.6 para coordená-la com a regulação de emissões de metano (ação 1.17)",
+   "tema": [
+    "exploração e produção",
+    "queima e perda de gás (flaring)",
+    "descarbonização / emissões de metano",
+    "regulação normativa (resolução, AIR, agenda regulatória)",
+    "institucional / agenda regulatória"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Relator aprova o AIR nº 1/2025 da SDP (alternativa 2, revisão parcial da Res. 806) e determina ajustar a agenda regulatória: consulta pública em nov/2026, audiência pública em fev/2027 e publicação do ato até maio/2027, sincronizando com a norma de metano. Havia sido retirado de pauta na RD 1184 após manifestações das Diretorias 1 e 4 sobre queima de até 1% em campos terrestres de gás não associado e sobre a tramitação conjunta com a regulação de metano.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova o AIR e o novo cronograma",
+     "ts": "0:12:00",
+     "confianca": "alta",
+     "justificativa": "as duas ações têm objetos distintos mas interface operacional; coordenar cronogramas é compatível com a função da agenda regulatória; acolheu as manifestações das diretorias 1 e 4"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:16:07",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:16:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha (aprovação declarada por unanimidade dos presentes)",
+     "ts": "0:16:29",
+     "confianca": "media",
+     "justificativa": "presidiu e proclamou o resultado; voto expresso não é nítido na legenda"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:16:45",
+   "processo": "48610.210010/2025",
+   "interessado": "SBQ (Superintendência de Biocombustíveis e Qualidade de Produtos)",
+   "assunto": "Revisão da Resolução ANP 903/2022 (especificação dos combustíveis de uso aquaviário, alinhamento à ISO 8217:2024, ação 4.2), com nota técnica de regulação, dispensa de AIR, consulta pública de 45 dias e audiência pública; inclusão de alteração da Resolução ANP 987/2025 para permitir a venda direta de biodiesel pelo produtor a usuário final para consumo próprio em embarcações",
+   "tema": [
+    "combustíveis marítimos / de uso aquaviário",
+    "biocombustíveis (biodiesel B100, diesel verde, SAF)",
+    "navegação e apoio marítimo/portuário",
+    "regulação normativa (consulta pública, audiência pública, dispensa de AIR)",
+    "comercialização direta produtor-consumidor",
+    "Combustível do Futuro / IMO"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Relator aprova a nota técnica de regulação 1/2026, dispensa o AIR (convergência internacional, art. 4º do Decreto 10.411), inclui no capítulo de disposições finais da minuta o inciso IX do art. 32 da Res. 987/2025 (pessoa jurídica usuária final para consumo próprio em embarcações, sem direito a revenda) e autoriza consulta pública de 45 dias seguida de audiência. Debate sobre ciência x anuência à ANP, balanço volumétrico (Lei 15.082) e risco de alargar o escopo da venda direta.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova",
+     "ts": "0:33:40",
+     "confianca": "alta",
+     "justificativa": "maturidade regulatória para a participação social; biodiesel puro já exportado como bunker; excedente de capacidade de produção; venda direta facilita e acelera o mercado de combustível marítimo sustentável"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o voto do relator",
+     "ts": "0:39:06",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a proposta, com ressalvas para a consulta",
+     "ts": "0:39:29",
+     "confianca": "alta",
+     "justificativa": "questionou a data da Res. 987 (11/08/2025) e a compatibilização com a decisão de 10/07/2026 sobre ciência x anuência; favorável à venda direta nesse caso por não haver incentivo econômico reverso",
+     "tom": "reflexivo, favorável"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o voto do relator",
+     "ts": "0:56:37",
+     "confianca": "alta",
+     "justificativa": "desburocratizar e permitir a venda do combustível 100% renovável, pauta de exportação; salvaguardas dos diretores e da área técnica; aperfeiçoamentos na consulta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:58:23",
+   "processo": "48610.223164/2025",
+   "interessado": "SPC (Superintendência de Produção de Combustíveis); empresas formuladoras citadas: COPAP, Decal, Vertex",
+   "assunto": "Análise de Resultado Regulatório (ARR) da atividade de formulação de gasolina e óleo diesel (ação regulatória 3.4; Res. ANP 852/2021; DD 464/2025) e prosseguimento da ação regulatória",
+   "tema": [
+    "formulação de combustíveis",
+    "fiscalização e fraude (adulteração, evasão fiscal)",
+    "abastecimento / downstream",
+    "regulação normativa (ARR, AIR, resolução 852)",
+    "crime organizado no setor de combustíveis"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade dos presentes, com ajuste no inciso 2 do voto (retirada da menção expressa à elaboração de AIR)",
+   "resumo_voto": "Relator aprova o relatório nº 1 da SPC (conclui não se justificar a permanência da atividade de formulação como estruturada; recomenda descontinuação) e determina o prosseguimento da ação 3.4 (revisão da Res. 852/2021) conforme item 4 da DD 464/2025. A pedido do colegiado, o texto do inciso 2 foi alterado para deixar em aberto se haverá AIR ou dispensa. Suspensão cautelar da atividade segue vigente; há judicialização por empresa interessada.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova; aceita retirar a menção ao AIR do inciso 2",
+     "ts": "0:58:53",
+     "confianca": "alta",
+     "justificativa": "nenhum dos benefícios esperados (oferta, concorrência) se materializou; riscos de evasão fiscal; sem impacto no abastecimento; preocupa o art. 33 da Res. 852 (formulação no refino), por isso defende AIR ou análise ampla"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relator; mantém o voto",
+     "ts": "1:31:46",
+     "confianca": "alta",
+     "justificativa": "favorável a superar a etapa de AIR para decidir logo (sufoco burocrático), mas mantém voto com o rito completo",
+     "tom": "pragmático"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a proposta do relator",
+     "ts": "1:31:59",
+     "confianca": "alta",
+     "justificativa": "prudência pelo rito completo dada a judicialização; apenas uma autorização em 13 anos e flagrante da COPAP em Conceição do Jacuípe emblemáticos; sugeriu que a área avalie dispensa de AIR com a Procuradoria"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o voto do relator",
+     "ts": "1:40:31",
+     "confianca": "alta",
+     "justificativa": "ganhos da vedação superam a restrição; ressalva para não fixar precedente (ARR negativo poderia ir direto à regulação); infiltração do crime organizado; sugeriu flexibilizar a redação do inciso 2"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:58:39",
+   "processo": "48610.215530 (número parcial na legenda)",
+   "interessado": "Sociedade Distribuidora de Combustíveis Saara S.A. (grafia incerta: SARA/Saá) e filiais; SDL e SFI",
+   "assunto": "Revogação cautelar da autorização para exercício da atividade de distribuição de combustíveis líquidos da distribuidora Saara e filiais, por desvio de nafta petroquímica (marcação compulsória) para adulteração de gasolina A, com determinação de prosseguimento do processo de revogação definitiva",
+   "tema": [
+    "distribuição de combustíveis",
+    "fiscalização e sanções (revogação cautelar)",
+    "fraude / adulteração e sonegação fiscal",
+    "nafta petroquímica / marcação compulsória",
+    "operação Fluxo Oculto / Carbono Oculto"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade dos presentes (relato e votação conjuntos com o item 5)",
+   "resumo_voto": "Relator revoga cautelarmente a autorização (ato 377/2017 e autorizações de filiais), com base nas NT 3 e 4/2026 da SFI e NT 12/2026 da SDL; ausência de risco ao abastecimento; contraditório garantido e processo de revogação definitiva segue. Tanques lacrados (cerca de 352 mil L e mais de 2 milhões L de gasolina A) com marcador de solvente; terminais Arujá (SP) e Tercom; origem Paranaguá (PR) e refinaria Daxoil na Bahia.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova revogação cautelar",
+     "ts": "1:58:39",
+     "confianca": "alta",
+     "justificativa": "fraude com troca de notas fiscais de nafta por gasolina A, mesmos veículos, lacres e volumes; histórico de infrações; poder geral de cautela (Res. 950)"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o voto do relator",
+     "ts": "2:21:12",
+     "confianca": "alta",
+     "justificativa": "agradece a apresentação dos superintendentes Diogo e Júlio"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator em ambos os casos",
+     "ts": "2:21:28",
+     "confianca": "alta",
+     "justificativa": "valorizar denúncias; conjunto probatório amplo; revogação por interesse público, não como sanção; cautelar mantém contraditório"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "2:27:40",
+     "confianca": "media",
+     "justificativa": "destaca a limpeza do setor e o recorde de fiscalização com órgãos de segurança e inteligência"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:58:39",
+   "processo": "48610.215531 (número parcial na legenda)",
+   "interessado": "Petro Oriente Distribuidora de Combustíveis S.A. e filiais; SDL e SFI",
+   "assunto": "Revogação cautelar da autorização da distribuidora Petro Oriente e filiais (mesmo esquema de desvio de nafta e adulteração de gasolina A), com prosseguimento do processo de revogação definitiva",
+   "tema": [
+    "distribuição de combustíveis",
+    "fiscalização e sanções (revogação cautelar)",
+    "fraude / adulteração e sonegação fiscal",
+    "nafta petroquímica / marcação compulsória"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade dos presentes (relato e votação conjuntos com o item 4)",
+   "resumo_voto": "Relator revoga cautelarmente a autorização 568/2020 e autorizações de operação e de filiais, com base nas NT 3 e 4/2026 da SFI e NT 13/2026 da SDL; situação análoga à da Saara; sem risco ao abastecimento.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova revogação cautelar",
+     "ts": "1:58:39",
+     "confianca": "alta",
+     "justificativa": "mesmos fundamentos do item 4"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o voto do relator",
+     "ts": "2:21:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator em ambos os casos",
+     "ts": "2:21:28",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "2:27:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "2:30:05",
+   "processo": "48610.203928/2026",
+   "interessado": "SIM (Superintendência de Infraestrutura e Movimentação); Ministério de Minas e Energia; estados (Sergipe)",
+   "assunto": "Participação da ANP no Pacto Nacional para o Desenvolvimento do Mercado de Gás Natural, por Acordo de Cooperação Técnica (Lei 14.134/2021, Decreto 10.712/2021 e 11.531/2023)",
+   "tema": [
+    "gás natural",
+    "institucional / cooperação federativa",
+    "harmonização regulatória estadual",
+    "acordo de cooperação técnica"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Relator aprova a adesão nas duas versões do ACT (secretarias estaduais e agências reguladoras estaduais), apoiado na NT 4/2026 da SIM e no parecer 173/2026 da Procuradoria; salvaguardas: sem transferência de recursos, sem delegação de competências, produtos do pacto não vinculantes, ritos regulatórios preservados. Assinatura prevista na Sergipe Oil & Gas na semana seguinte.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova",
+     "ts": "2:30:05",
+     "confianca": "alta",
+     "justificativa": "instrumento de articulação federativa previsto na nova lei do gás, sem renúncia de competência regulatória"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o voto do relator",
+     "ts": "2:39:29",
+     "confianca": "alta",
+     "justificativa": "harmonização no gás natural é relevante; coloca a ABAR à disposição (é vice-presidente das agências federais na ABAR)"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a proposta do relator",
+     "ts": "2:44:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a proposta do relator",
+     "ts": "2:44:09",
+     "confianca": "alta",
+     "justificativa": "ponto de atenção: o acordo não pode alterar ritos e formas de decisão da ANP, o que o voto e o parecer asseguram"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros de nomes, siglas (NP/ANP, SDL, SBQ, SFI) e números; processos e atos citados podem estar imprecisos.",
+  "O diretor-geral aparece como Artur Wat/Watt na legenda; mapeado para Artur Neto conforme config da agência.",
+  "Falantes inferidos são pouco confiáveis: a atribuição de falas de Pietro Mendes, Daniel Maia e Fernando Moura foi feita pelo contexto das passagens de palavra.",
+  "Votos do diretor-geral e de quem só acompanha o relator têm ts aproximado (confiança media/alta conforme o caso).",
+  "Itens 4 e 5: números de processo truncados na legenda; nomes das empresas (Saara/Sara/Saá, Petro Oriente) e CNPJs não conferidos; números de autorização omitidos.",
+  "Item 3: a autoria exata da sugestão de redação do inciso 2 (diretor-geral ou outro diretor) é incerta na transcrição.",
+  "Nenhum item sigiloso identificado."
+ ]
+}
