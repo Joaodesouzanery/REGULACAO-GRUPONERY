@@ -23,9 +23,9 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2020 | diretoria | 33 | 32 | 0 |
 | 2020 | audiencia | 2 | 0 | 0 |
 | 2019 | workshop | 2 | 0 | 0 |
-| 2019 | diretoria | 19 | 12 | 0 |
+| 2019 | diretoria | 19 | 18 | 0 |
 | 2019 | audiencia | 2 | 0 | 0 |
-| 2018 | diretoria | 19 | 0 | 0 |
+| 2018 | diretoria | 19 | 6 | 0 |
 | 2017 | workshop | 2 | 0 | 0 |
 | 2017 | diretoria | 23 | 0 | 0 |
 | 2017 | audiencia | 1 | 0 | 0 |
@@ -238,5 +238,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2019-05-06 · 507ª Reunião de Diretoria Colegiada - 06/05/2019 · `cws50FDIqaY`
 - 2019-04-25 · 506ª Reunião de Diretoria Colegiada - 25/04/2019 · `BipIFE3WlSY`
 - 2019-04-11 · 505ª Reunião de Diretoria Colegiada - 11/04/2019 · `WR5RY4Gtk_U`
+- 2019-03-28 · 504ª Reunião de Diretoria Colegiada - 28/03/2019 · `CPGFpEazT3s`
+- 2019-03-11 · 503ª Reunião de Diretoria Colegiada - 11/03/2019 · `MUL4xVFpBGI`
+- 2019-02-26 · 502ª Reunião de Diretoria Colegiada - 26/02/2019 · `l9YNakkLU5c`
+- 2019-02-14 · 501º Reunião de Diretoria Colegiada - 14/02/2019 · `WTxNqh07yhk`
+- 2019-01-31 · 500º Reunião da Diretoria Colegiada · `Cm6XCQ66HUk`
+- 2019-01-17 · 499ª reunião de Diretoria Colegiada · `3u_ixPIe9do`
+- 2018-12-18 · 498ª Reunião de Diretoria Colegiada · `5MJ0v2j4Ra8`
+- 2018-12-03 · 497ª Reunião de Diretoria Colegiada - 03/12/2018 · `5_HPsqVe7Ec`
+- 2018-11-22 · 496ª Reunião de Diretoria Colegiada - 22/11/2018 · `nGMqGUfnL38`
+- 2018-11-06 · 495ª reunião da Diretoria Colegiada - 2ª parte · `ElPxMiUZQdE`
+- 2018-10-23 · 494ª reunião de Diretoria Colegiada · `pZ9ChuXAxck`
+- 2018-10-08 · 493ª reunião de Diretoria Colegiada · `1VYKWXuwKsQ`
 
 Vídeos sem legenda registrados: 3 (ver `data/sem_legenda.jsonl`).
