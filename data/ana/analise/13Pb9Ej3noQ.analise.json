@@ -1,0 +1,184 @@
+{
+ "meta": {
+  "video_id": "13Pb9Ej3noQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "937",
+  "data": "2025-06-30",
+  "formato": "reunião deliberativa ordinária da Diretoria Colegiada (transmitida)",
+  "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente; inferido pelos mandatos, a legenda não diz o nome)",
+  "diretores_presentes": [
+   "Veronica Sánchez",
+   "Marcelo Medeiros",
+   "Marco Neves",
+   "Nazareno Araújo",
+   "Ana Carolina Argolo"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Ata da reunião 936 (16/06) aprovada; sem comunicados; sem pedidos de sustentação oral.",
+   "3 itens deliberados, todos unânimes. Cabeçalho do .md traz 2025-07-01 (publicação); a reunião é de 30/06/2025."
+  ]
+ },
+ "itens": [
+  {
+   "id": "DLB1",
+   "ts": "0:05:33",
+   "processo": "02501373/2024-30",
+   "interessado": "Conselho Gestor do PISF / Agência Pernambucana de Águas e Clima (APAC) / MIDR",
+   "assunto": "Revisão do Plano de Gestão Anual (PGA) 2025 do Projeto de Integração do Rio São Francisco (PISF), eixos norte e leste, com ajustes de vazões a partir de junho de 2025",
+   "tema": [
+    "PISF / Rio São Francisco",
+    "plano de gestão anual",
+    "vazões",
+    "regulação normativa"
+   ],
+   "relator": "Ana Carolina Argolo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Favorável à revisão do PGA com ajustes formais (item 9 do parecer da PGF, redação do art. 1º); acatadas só as alterações de junho a dezembro de 2025; notificar MDR e estados, em especial Pernambuco e Paraíba. Por sugestão de um diretor, comunicação a todos os estados.",
+   "votos": [
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "relatora, favorável",
+     "ts": "0:18:36",
+     "justificativa": "área técnica (SRB) e PGF favoráveis; revisão só para períodos futuros (junho a dezembro); Paraíba e Pernambuco com impacto nas vazões",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Medeiros",
+     "voto": "de acordo com a relatora",
+     "ts": "0:18:54",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Nazareno Araújo",
+     "voto": "voto com a relatora",
+     "ts": "0:18:57",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marco Neves",
+     "voto": "de acordo, com a relatora",
+     "ts": "0:19:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o relator (presidente da sessão; inferido)",
+     "ts": "0:19:03",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "DLB2",
+   "ts": "0:19:20",
+   "processo": "02501003871/2020",
+   "interessado": "Carlos Renato Gurgel (outorgado, irrigação no Rio Preto, Unaí/MG)",
+   "assunto": "Recurso administrativo em segunda instância contra a revogação da outorga ANA 49/2022 (captação no Rio Preto, 17 pivôs centrais, 1.110 ha)",
+   "tema": [
+    "outorga",
+    "recursos administrativos",
+    "irrigação",
+    "revogação de outorga",
+    "Rio Preto / Unaí (MG)"
+   ],
+   "relator": "Marcelo Medeiros",
+   "resultado": "aprovado por unanimidade (recurso indeferido)",
+   "resumo_voto": "Indeferimento do mérito do recurso: outorga inativa por mais de 3 anos, recurso repete argumentos da primeira instância sem fatos novos (pareceres SRE 111 e 116/2025; Res. ANA 154/2023).",
+   "votos": [
+    {
+     "diretor": "Marcelo Medeiros",
+     "voto": "relator, indefere o recurso",
+     "ts": "0:26:49",
+     "justificativa": "sem fatos novos; descumprimento do prazo legal de inatividade (3 anos); rito da Res. ANA 154/2023",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Nazareno Araújo",
+     "voto": "voto com a área técnica, indefere",
+     "ts": "0:27:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marco Neves",
+     "voto": "voto com o relator",
+     "ts": "0:27:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "voto com o relator",
+     "ts": "0:27:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "de acordo com o relator (presidente da sessão; inferido)",
+     "ts": "0:27:11",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "DLB3",
+   "ts": "0:27:29",
+   "processo": "02501418821",
+   "interessado": "Companhia de Águas e Esgotos do Rio Grande do Norte (CAERN)",
+   "assunto": "Outorga de direito de uso de recursos hídricos para lançamento de efluente da ETE Roça no rio Curimataú (intermitente), Pedro Velho (RN), esgotamento sanitário; prazo de 5 anos",
+   "tema": [
+    "outorga",
+    "saneamento",
+    "lançamento de efluentes",
+    "automonitoramento",
+    "condicionantes",
+    "rio intermitente"
+   ],
+   "relator": "Marcelo Medeiros",
+   "resultado": "aprovado por unanimidade, com adequações",
+   "resumo_voto": "Favorável à outorga nos termos da minuta ajustada (parecer SRE; Despacho 7/2025). Após debate, mantém monitoramento mensal de volume e DBO, mas o envio dos dados passa de anual para semestral, com notificação da SFI; pedido à SFI de esclarecer as penalidades possíveis em caso de não envio de dados ou descumprimento.",
+   "votos": [
+    {
+     "diretor": "Marcelo Medeiros",
+     "voto": "relator, favorável com ajustes",
+     "ts": "0:42:20",
+     "justificativa": "histórico de descumprimento (monitoramento incompleto, eficiência abaixo de 60%) justifica envio semestral; condicionante de automonitoramento decorre de fatos da análise",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Nazareno Araújo",
+     "voto": "com as adequações, voto com o relator",
+     "ts": "0:43:27",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marco Neves",
+     "voto": "voto com o relator, com as considerações adicionais",
+     "ts": "0:43:33",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha o relator, com as adequações discutidas",
+     "ts": "0:43:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o relator com adequações (presidente da sessão; inferido)",
+     "ts": "0:43:40",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeado na legenda: voto de Veronica Sánchez atribuído por inferência (mandatos.json: Diretora-Presidente 2022-2026), confiança media; ela é a última a votar.",
+  "Números de processo e de resoluções transcritos da legenda automática, podem conter erros (ex.: DLB1 02501373/2024-30 incerto; DLB3 sem ano visível).",
+  "No DLB3 a ordem exata dos votos finais é aproximada; ts de seguidores estimados.",
+  "Rótulo DLB1-3 conforme falas do secretário (DB1/DLB2)."
+ ]
+}

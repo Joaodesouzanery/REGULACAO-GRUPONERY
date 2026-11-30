@@ -1,0 +1,479 @@
+{
+ "meta": {
+  "video_id": "jQQGj6JPnAA",
+  "fonte": "legenda automática do YouTube; falantes inferidos (rótulos {..} pouco confiáveis); ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1164",
+  "data": "2025-07-24",
+  "formato": "videoconferência (Teams) com transmissão",
+  "presidente_da_sessao": "Bruno Caselli (Diretor-Geral em exercício)",
+  "diretores_presentes": [
+   "Bruno Caselli",
+   "Symone Araújo",
+   "Daniel Maia",
+   "Fernando Moura",
+   "Mariana Cavadinha"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Título do vídeo indica 2025-07-25, mas a reunião foi realizada em 24/07/2025 (fala de abertura e de encerramento).",
+   "Numeração dos itens segue a pauta falada na sessão (itens 1 a 11); 2 itens retirados de pauta (4 e 5) e 1 retirado (10) constam em retirados.",
+   "8 itens deliberados, todos aprovados por unanimidade (5 votos).",
+   "Mariana Cavadinha encerrou seu período de 180 dias como diretora interina da Diretoria 4 nesta reunião e volta à SDP.",
+   "Item 1: encerra a ação regulatória do preço de referência do petróleo; Item 3 abre consulta de 45 dias sobre tarifas de transporte de gás."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:50",
+   "processo": "48610.220893/2022-70",
+   "interessado": "SPG (Superintendência de Participações Governamentais); petroleiras, beneficiários das participações governamentais; pequenas e médias empresas",
+   "assunto": "Revisão da Resolução ANP 874/2022: critérios para fixação do preço de referência do petróleo no cálculo das participações governamentais",
+   "tema": [
+    "preço de referência do petróleo",
+    "participações governamentais",
+    "regulação normativa (resolução)",
+    "IMO 2020 / óleo combustível",
+    "empresas de pequeno e médio porte",
+    "agenda regulatória"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova a minuta: fração pesada do preço de referência passa a ponderar 50% óleo combustível 3,5% S e 50% óleo combustível 0,5% S, vigência a partir de 1/9/2025, sem implementação gradual nem vacatio; pequenas e médias empresas mantêm só o óleo 3,5%; dispensa nova consulta pública; retira da agenda a ação 1.31.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "0:45:14",
+     "justificativa": "acolhe a ponderação 50/50 da SPG e parecer da PF/ANP; dispensa nova consulta por já haver 4 eventos de participação social; tratamento diferenciado a pequenas e médias (art. 7-C §3 do Decreto 2.705/98); retira ação 1.31 da agenda regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:55:56",
+     "justificativa": "solução de dois benchmarks com 50% cada; recomenda priorizar na agenda a redução de alíquota de royalties para campos marginais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o voto da relatora",
+     "ts": "0:57:20",
+     "justificativa": "reconhece acerto de manter os dois benchmarks; campos marginais serão tratados em ação própria (sob sua relatoria)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a proposta da relatora",
+     "ts": "1:04:13",
+     "justificativa": "aceita a solução para pequenas e médias; registra desconforto de que o efeito negativo sobre campos marginais não operados por pequenas e médias venha antes dos incentivos de royalties",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha integralmente a relatora (proclama aprovação)",
+     "ts": "1:13:17",
+     "justificativa": "destaca rito de participação social e a previsibilidade do preço de referência",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "1:22:44",
+   "interessado": "SBQ (Superintendência de Biocombustíveis e Qualidade de Produtos); CNPE",
+   "assunto": "Revisão da Resolução ANP 807/2020 (especificação da gasolina) para o E30: inclusão na agenda regulatória, dispensa de AIR e consulta pública de 5 dias",
+   "tema": [
+    "especificação da gasolina",
+    "E30 / etanol anidro",
+    "regulação normativa (resolução)",
+    "dispensa de AIR",
+    "consulta pública",
+    "agenda regulatória",
+    "biocombustíveis"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Inclui a ação na agenda 2025-2026, dispensa AIR (art. 4, II, Decreto 10.411/2020) e abre consulta pública de 5 dias seguida de audiência; RON mínimo 93 para 94 e manutenção da massa específica mínima da gasolina A, em atendimento à Resolução CNPE 9/2025 (E30 em 1/8/2025).",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova",
+     "ts": "1:36:58",
+     "justificativa": "urgência pelo cronograma do CNPE (E30 em 1/8/2025) justifica reduzir a consulta de 45 para 5 dias e dispensar AIR",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "de acordo; segue a relatora",
+     "ts": "1:37:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o voto",
+     "ts": "1:37:18",
+     "justificativa": "dispensa de AIR e redução do prazo plenamente justificáveis; resta implementar no tempo do CNPE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a proposta da relatora",
+     "ts": "1:38:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha a relatora (proclama aprovação)",
+     "ts": "1:38:21",
+     "justificativa": "relevância da ação para a política pública do CNPE e a proteção do consumidor",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:39:20",
+   "interessado": "SIM (Superintendência de Infraestrutura e Movimentação); transportadores de gás natural",
+   "assunto": "Consulta e audiência públicas sobre minuta de resolução que revisa a Resolução ANP 15/2014: critérios de cálculo das tarifas de transporte de gás natural e aprovação de tarifas (art. 9, parágrafo único, Lei 14.134/2021)",
+   "tema": [
+    "tarifas de transporte de gás natural",
+    "base regulatória de ativos",
+    "receita máxima permitida",
+    "conta regulatória",
+    "regulação normativa (resolução)",
+    "AIR",
+    "consulta pública",
+    "Lei do Gás"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova o relatório de AIR e consulta pública de 45 dias (26/7 a 8/9/2025) seguida de audiência (22/9/2025); primeira etapa com foco em BRA, receita máxima permitida e conta regulatória; tarifas diferenciadas ficam em ação própria.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova",
+     "ts": "1:39:55",
+     "justificativa": "segmentar a revisão da RAMP 15 em duas ações para entregar temas prioritários ainda em 2025",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "segue o voto da relatora",
+     "ts": "2:01:43",
+     "justificativa": "destaca contribuições da consulta prévia 1/2025 e a estratégia de duas etapas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha",
+     "ts": "2:02:46",
+     "justificativa": "considera acertada a segmentação da RAMP; ação sobre acesso e repasse de receitas está sob sua relatoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a proposta da relatora",
+     "ts": "2:04:01",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o voto da relatora (proclama aprovação)",
+     "ts": "2:05:07",
+     "justificativa": "relevância do foco em BRA, RMP e conta regulatória; convoca a sociedade a contribuir",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "2:10:00",
+   "processo": "48610.230015/2024-24",
+   "interessado": "SPC, SDL e SFI; Vertex (pedido de retirada de pauta); formuladores de gasolina e diesel",
+   "assunto": "Suspensão cautelar da atividade de formulação de gasolina e óleo diesel (Resolução ANP 852/2021), com dispensa de consulta pública prévia e de AIR; AIR/ARR posterior",
+   "tema": [
+    "formulação de combustíveis",
+    "suspensão cautelar",
+    "poder geral de cautela",
+    "fraude fiscal",
+    "abastecimento de combustíveis",
+    "dispensa de AIR",
+    "análise de resultado regulatório",
+    "agenda regulatória"
+   ],
+   "relator": "Mariana Cavadinha",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Nega o pedido da Vertex de retirada de pauta; suspende cautelarmente os dispositivos sobre formulação da Res. 852/2021; sobresta processos de autorização em andamento; inclui ARR na agenda 2025-2026 com conclusão até outubro de 2026; permanece possível a formulação não exclusiva em refinarias (art. 33).",
+   "votos": [
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "relatora, aprova",
+     "ts": "2:29:48",
+     "justificativa": "risco de fraude fiscal, adulteração e irregularidades; atividade de pouca relevância para o abastecimento; urgência comprovada pelas três superintendências",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente",
+     "ts": "2:29:58",
+     "justificativa": "histórico de 25 anos de discussão; formulação chegou a no máximo cerca de 4% do mercado; ARR é a ferramenta adequada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a proposta da relatora",
+     "ts": "2:42:47",
+     "justificativa": "rebate duas informações da Vertex: a ANP não emite autorização de construção e a vistoria não ocorreu por falta de licença ambiental",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:46:29",
+     "justificativa": "poder de cautela do art. 45 da Lei 9.784/99; irregularidades apontadas; cobra fiscalização do art. 33 e celeridade na ARR",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o voto da relatora (proclama aprovação)",
+     "ts": "2:52:30",
+     "justificativa": "qualidade da instrução e fundamentação da proposta",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "2:54:17",
+   "interessado": "SSO (Superintendência de Segurança Operacional)",
+   "assunto": "Aprovação e publicação do Relatório Anual de Segurança Operacional 2024",
+   "tema": [
+    "segurança operacional",
+    "relatório anual",
+    "exploração e produção",
+    "interdições",
+    "poços órfãos",
+    "súmulas"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova o relatório (15a edição) e determina ampla divulgação; destaques: 33 processos com interdição, 150 processos sancionadores, sem fatalidades em 2024.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "3:12:13",
+     "justificativa": "divulgar resultados e incentivar a indústria a superar os desafios apontados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "integralmente de acordo com o relator",
+     "ts": "3:12:59",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha",
+     "ts": "3:13:20",
+     "justificativa": "trazer o relatório ao colegiado evidencia o envolvimento da diretoria com segurança operacional em 2024",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:15:04",
+     "justificativa": "poderia ser aprovado em circuito deliberativo, mas levar à reunião ressalta a importância do tema",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o relator (proclama aprovação)",
+     "ts": "3:17:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "3:18:42",
+   "interessado": "Petrobras; SEP (Superintendência de Exploração)",
+   "assunto": "Termo de compromisso (agenda positiva) ANP-Petrobras: cumprimento integral do primeiro poço, redução da garantia financeira e alteração do contrato receptor do segundo poço (prospecto Mãe de Ouro, bloco POT-M-762_R15)",
+   "tema": [
+    "termo de compromisso",
+    "exploração",
+    "margem equatorial",
+    "garantia financeira",
+    "licenciamento ambiental",
+    "aditivo contratual"
+   ],
+   "relator": "Mariana Cavadinha",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Defere a redução da garantia financeira pelo cumprimento do primeiro poço e aprova o segundo poço em Mãe de Ouro no bloco POT-M-762 com termos aditivos ao termo de compromisso e ao contrato de concessão.",
+   "votos": [
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "relatora, aprova",
+     "ts": "3:19:16",
+     "justificativa": "parecer técnico 327/2025 e parecer da PF/ANP favoráveis; Petrobras já tem licença ambiental no bloco",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a proposta",
+     "ts": "3:24:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a proposta",
+     "ts": "3:24:23",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "3:24:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o voto da relatora (proclama aprovação)",
+     "ts": "3:24:36",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "3:24:46",
+   "interessado": "SDP; Eneva S.A.",
+   "assunto": "Plano de desenvolvimento do campo de Tambaqui, bacia do Amazonas (concessão de oferta permanente, 2o ciclo)",
+   "tema": [
+    "plano de desenvolvimento",
+    "produção de petróleo e gás",
+    "bacia do Amazonas",
+    "Eneva",
+    "gasoduto"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova o primeiro PD de Tambaqui (Eneva, 100%): investimentos de cerca de R$ 860 milhões, três poços e gasoduto de cerca de 50 km; início de produção previsto para janeiro de 2029.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "3:25:14",
+     "justificativa": "SDP, NFP, SSO e área de meio ambiente avaliaram e recomendaram a aprovação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:27:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "vota com o relator",
+     "ts": "3:27:28",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:27:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o relator (proclama aprovação)",
+     "ts": "3:27:39",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "3:28:58",
+   "interessado": "SBQ; Inpasa Agroindustrial S.A.",
+   "assunto": "Autorização excepcional (art. 19, Res. ANP 980/2025) do controle de qualidade de etanol importado por via terrestre do Paraguai, para Dourados (MT)",
+   "tema": [
+    "importação de etanol",
+    "controle de qualidade",
+    "fronteira seca",
+    "etanol combustível",
+    "autorização"
+   ],
+   "relator": "Mariana Cavadinha",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Autoriza o procedimento de certificação da qualidade do etanol importado por via terrestre pela Inpasa, com segregação em tanque, inspeção credenciada e emissão de CQD em laboratório credenciado antes da comercialização.",
+   "votos": [
+    {
+     "diretor": "Mariana Cavadinha",
+     "voto": "relatora, aprova",
+     "ts": "3:35:54",
+     "justificativa": "SBQ considerou atendidos os requisitos de importação, armazenamento e garantia de qualidade (nota técnica 14/2025)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "vota com a relatora",
+     "ts": "3:36:01",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora",
+     "ts": "3:36:07",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha a relatora, sem outros comentários",
+     "ts": "3:36:13",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o voto da relatora (proclama aprovação)",
+     "ts": "3:36:19",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "4 — Requisitos para emissão de Declaração de Interferência Prévia (DIP) após a Lei 15.097/2025 (SDT)",
+   "relator": "Daniel Maia",
+   "motivo": "manifestação da ANEEL sobre o mesmo assunto chegou à ANP; retirado para compatibilizar posição",
+   "ts": "2:07:43"
+  },
+  {
+   "item": "5 — Consulta apresentada pela ERBP sobre comercialização de combustíveis de aviação (JET A1) (proc. 48610.226853/2023-96)",
+   "relator": "Daniel Maia",
+   "motivo": "equívoco procedimental: o processo apregoado tratava de matéria diversa",
+   "ts": "2:08:56"
+  },
+  {
+   "item": "10 — Alteração dos condicionantes 4 e 6 do parecer técnico 12/2019 SDP e anuência para produção do poço 9-MRL-231DA-RJS (proc. 48610.1057/2018) (SDP)",
+   "relator": "Fernando Moura",
+   "motivo": "necessidade de revisar etapa da instrução; volta em breve",
+   "ts": "3:27:50"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processo e valores podem estar errados; números de processo omitidos nos itens em que a legenda não permitiu identificar.",
+  "A diretora lida na legenda como Simone Araújo foi registrada como Symone Araújo (nome canônico da lista).",
+  "Rótulos de falante da transcrição são pouco confiáveis; a ordem de votação foi inferida pelo conteúdo e pelas falas do presidente.",
+  "Bruno Caselli conduz a sessão como Diretor-Geral em exercício e vota por último; a atribuição é inferida pela fala de abertura (confiança media).",
+  "Votos de quem apenas acompanha o relator têm ts aproximado (confiança media); ts de início dos itens 6 e do voto de Caselli no item 6 são estimados.",
+  "Item 6: o relato da relatora e o voto de Mariana Cavadinha estão em bloco contínuo; ts do voto = fim do relato.",
+  "Itens 4, 5 e 10 foram retirados de pauta pelo próprio relator, sem votação."
+ ]
+}

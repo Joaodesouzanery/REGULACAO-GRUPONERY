@@ -1,0 +1,471 @@
+{
+ "meta": {
+  "video_id": "KnXV-RaMCNo",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:11:39); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "924",
+  "data": "2024-12-17",
+  "formato": "presencial",
+  "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente, inferida)",
+  "diretores_presentes": [
+   "Veronica Sánchez",
+   "Filipe Sampaio",
+   "Ana Carolina Argolo",
+   "Marcelo Medeiros (diretor interino)",
+   "Nazareno Araújo (diretor interino)"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião Deliberativa Ordinária 924 de 17/12/2024 (título do vídeo traz 18/12). 10 itens deliberados, todos aprovados; ordem real: 1 a 5, 9, 10, 6, 7, 8.",
+   "Ata da reunião 923 aprovada. Informes: indicação de três novos diretores publicada em DOU extra em 16/12/2024, aguardando Senado; posse de 37 concursados em 19/12.",
+   "Nazareno Araújo ausente temporariamente nos itens 4 e 5 e 9; sem pedido de sustentação oral."
+  ]
+ },
+ "itens": [
+  {
+   "id": "DELB 1",
+   "ts": "0:14:51",
+   "assunto": "Relatório de análise das contribuições da consulta pública e resolução sobre procedimentos administrativos de recuperação de créditos administrados pela ANA e abertura de processo de cobrança; revoga as Resoluções ANA 1346/2013 e 1941/2014",
+   "tema": [
+    "regulação normativa (resolução, consulta pública)",
+    "recuperação de créditos / cobrança",
+    "agenda regulatória"
+   ],
+   "relator": "Ana Carolina Argolo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dispensa de AIR e consulta pública (3 contribuições, parcialmente acatadas, sem alterar a minuta) já aprovadas em 15/08/2024; procuradoria favorável; relatora vota pela aprovação da minuta. Cumpre agenda regulatória 2024.",
+   "votos": [
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "relatora, aprova a minuta",
+     "ts": "0:20:00",
+     "confianca": "alta",
+     "justificativa": "favorável à proposta de resolução nos termos da minuta, com base na instrução e na manifestação da procuradoria"
+    },
+    {
+     "diretor": "Marcelo Medeiros",
+     "voto": "de acordo com a relatora",
+     "ts": "0:21:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Nazareno Araújo",
+     "voto": "vota com a relatora",
+     "ts": "0:21:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "com a relatora",
+     "ts": "0:21:07",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o voto da relatora",
+     "ts": "0:21:10",
+     "confianca": "media"
+    }
+   ],
+   "processo": "02501.00281/2021",
+   "interessado": "ANA (área de cobrança/recuperação de créditos)"
+  },
+  {
+   "id": "DELB 2",
+   "ts": "0:21:29",
+   "assunto": "Alteração da Resolução ANA 1938/2017: inclusão de dois parágrafos no art. 3º vedando nova outorga para ato existente, renovação ou transferência de titularidade para empreendimentos inadimplentes com multas ou cobrança pelo uso de recursos hídricos",
+   "tema": [
+    "outorga",
+    "cobrança pelo uso de recursos hídricos / inadimplência",
+    "regulação normativa (resolução)"
+   ],
+   "relator": "Marcelo Medeiros",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Proposta do GT Cobrança, sem AIR (efeitos internos; AIR prevista em 2025); vigência com prazo de 90 dias para adequar sistemas (STI); termo «empreendimentos» mantido pela área técnica em vez de «usuários» sugerido pela PFE.",
+   "votos": [
+    {
+     "diretor": "Marcelo Medeiros",
+     "voto": "relator, aprova",
+     "ts": "0:30:00",
+     "confianca": "media",
+     "justificativa": "resposta adequada ao momento; reduz discricionariedade; determina que o GT siga monitorando e faça a AIR em 2025; proposta deve ser integrada à resolução Outorga 4.0"
+    },
+    {
+     "diretor": "Nazareno Araújo",
+     "voto": "vota com o relator",
+     "ts": "0:38:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha o relator",
+     "ts": "0:38:13",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "acompanha o relator",
+     "ts": "0:38:16",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o diretor Marcelo",
+     "ts": "0:38:20",
+     "confianca": "media"
+    }
+   ],
+   "processo": "02501.004353/2020",
+   "interessado": "Superintendências de regulação de uso (SRE) e GT cobrança/arrecadação/outorga"
+  },
+  {
+   "id": "DELB 3",
+   "ts": "0:38:36",
+   "assunto": "Atualização da Resolução ANA 26/2020 e consolidação normativa do projeto Outorga 4.0 (emissão de outorgas, regularização do uso e obrigações dos usuários em corpos de água da União); vigência a partir de 08/12/2025",
+   "tema": [
+    "outorga",
+    "regulação normativa (resolução)",
+    "Outorga 4.0 / sistema Águas Brasil",
+    "recursos hídricos de domínio da União"
+   ],
+   "relator": "Filipe Sampaio",
+   "resultado": "aprovado por unanimidade, com inclusão proposta pela presidente",
+   "resumo_voto": "Dispensa de AIR e consulta pública; acata recomendações de Nazareno Araújo e de Marcelo Medeiros; dispositivos sobre inadimplência (alteração da Res. 1938 aprovada no DELB 2) devem ser incorporados à resolução Outorga 4.0, no art. 10 da minuta, por proposta da presidente.",
+   "votos": [
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "relator, aprova",
+     "ts": "0:48:00",
+     "confianca": "media",
+     "justificativa": "favorável, com dispensa de AIR e consulta pública; incorpora recomendações de Nazareno Araújo e Marcelo Medeiros e a inclusão dos dois parágrafos sobre inadimplência"
+    },
+    {
+     "diretor": "Marcelo Medeiros",
+     "voto": "de acordo com o relator e com a inclusão proposta pela presidente",
+     "ts": "0:52:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Nazareno Araújo",
+     "voto": "vota com o relator e com a inclusão",
+     "ts": "0:52:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "vota com o relator, com a inclusão",
+     "ts": "0:52:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "propõe a inclusão dos dois parágrafos no art. 10 da minuta; aprova",
+     "ts": "0:46:00",
+     "confianca": "media",
+     "justificativa": "coesão entre atos normativos, pois a resolução alterada será revogada pela consolidação"
+    }
+   ],
+   "processo": "02501.000309/2013",
+   "interessado": "Superintendência de Regulação de Uso de Recursos Hídricos (SRE)"
+  },
+  {
+   "id": "DELB 4",
+   "ts": "0:53:13",
+   "assunto": "Relatório de análise das contribuições e Norma de Referência sobre condições gerais de prestação dos serviços de abastecimento de água e esgotamento sanitário (atendimento ao público, ligações, faturamento e cobrança etc.)",
+   "tema": [
+    "saneamento",
+    "norma de referência",
+    "regulação normativa (consulta pública, AIR)",
+    "agenda regulatória"
+   ],
+   "relator": "Filipe Sampaio",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "904 contribuições (consulta e audiência públicas; mais de 1.500 no processo todo): 161 acatadas, 208 parcialmente, 290 não acatadas; relator propõe diversos ajustes de forma e ordem de artigos e aprova a norma.",
+   "votos": [
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "relator, aprova com ajustes de redação",
+     "ts": "1:10:00",
+     "confianca": "media",
+     "justificativa": "favorável, com ajustes de forma sugeridos; destaca o trabalho das equipes e o cumprimento da agenda regulatória"
+    },
+    {
+     "diretor": "Marcelo Medeiros",
+     "voto": "de acordo com o relator",
+     "ts": "1:11:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha o relator",
+     "ts": "1:11:54",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "de acordo com o relator",
+     "ts": "1:11:58",
+     "confianca": "media"
+    }
+   ],
+   "interessado": "Superintendência de Regulação de Saneamento Básico (SSB)"
+  },
+  {
+   "id": "DELB 5",
+   "ts": "1:12:20",
+   "assunto": "Normativo com diretrizes para regras especiais de uso da água em sistemas hídricos locais (item 1.6 da agenda regulatória 2022-2024)",
+   "tema": [
+    "outorga",
+    "sistemas hídricos locais / marcos regulatórios",
+    "regulação normativa (resolução)",
+    "agenda regulatória"
+   ],
+   "relator": "Filipe Sampaio",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Consolida procedimentos internos da SRE (gatilhos, pré-diagnóstico, regra especial, monitoramento); sem AIR nem participação social por não gerar direitos ou obrigações a terceiros (art. 3º, §2º, I, Decreto 10.411).",
+   "votos": [
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "relator, aprova",
+     "ts": "1:17:00",
+     "confianca": "media",
+     "justificativa": "favorável conforme minuta; elogia a SRE e a supervisão da diretora Ana Carolina"
+    },
+    {
+     "diretor": "Marcelo Medeiros",
+     "voto": "de acordo, segue o relator",
+     "ts": "1:20:47",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "segue o relator",
+     "ts": "1:20:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o relator",
+     "ts": "1:20:55",
+     "confianca": "media"
+    }
+   ],
+   "interessado": "Superintendência de Regulação de Uso (SRE)"
+  },
+  {
+   "id": "DELB 9",
+   "ts": "1:21:11",
+   "assunto": "Alteração da outorga de direito de uso de recursos hídricos da UHE Simplício (desvio do rio Paraíba do Sul, arranjo da PCH Anta): nível mínimo normal operativo de 251,50 m para 250,50 m",
+   "tema": [
+    "outorga",
+    "aproveitamento hidrelétrico",
+    "Furnas / UHE Simplício / Paraíba do Sul"
+   ],
+   "relator": "Marcelo Medeiros",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Operação da usina já ocorria em 99,8% do tempo nos níveis pedidos; ANEEL não se opôs (pode afetar garantia física, consulta ao MME); SRE e SHE sem óbices.",
+   "votos": [
+    {
+     "diretor": "Marcelo Medeiros",
+     "voto": "relator, aprova",
+     "ts": "1:28:00",
+     "confianca": "media",
+     "justificativa": "favorável à alteração conforme parecer técnico de análise de outorga"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "de acordo, segue o relator",
+     "ts": "1:28:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o voto do relator",
+     "ts": "1:28:40",
+     "confianca": "media"
+    }
+   ],
+   "processo": "02501.000228/2023",
+   "interessado": "Furnas Centrais Elétricas"
+  },
+  {
+   "id": "DELB 10",
+   "ts": "1:28:47",
+   "assunto": "Resolução com os preços públicos unitários (PPU) para a cobrança pelo uso de recursos hídricos de domínio da União em 2025 (IPCA de 4,76% nos 12 meses até out/2024; bacia do Rio Grande corrigida por 3,88%)",
+   "tema": [
+    "cobrança pelo uso de recursos hídricos",
+    "tarifas / preços públicos unitários",
+    "comitês de bacia",
+    "regulação normativa (resolução)"
+   ],
+   "relator": "Marcelo Medeiros",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Atualização anual pelo IPCA conforme Resolução CNRH 192/2017; valores definidos pelos comitês; recursos repassados integralmente às agências de água; ANA só arrecada.",
+   "votos": [
+    {
+     "diretor": "Marcelo Medeiros",
+     "voto": "relator, aprova",
+     "ts": "1:37:00",
+     "confianca": "media",
+     "justificativa": "ANA não cria nem fixa a cobrança nem usa os recursos; apenas aplica a regra do CNRH"
+    },
+    {
+     "diretor": "Nazareno Araújo",
+     "voto": "vota com o relator",
+     "ts": "1:37:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "vota com o relator",
+     "ts": "1:37:44",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o relator",
+     "ts": "1:37:47",
+     "confianca": "media"
+    }
+   ],
+   "interessado": "Superintendência de Apoio ao SINGREH (SAS)"
+  },
+  {
+   "id": "DELB 6",
+   "ts": "1:38:01",
+   "assunto": "Declaração de reserva de disponibilidade hídrica (DRDH) para a PCH Cotegipe, em nome da ANEEL",
+   "tema": [
+    "outorga",
+    "declaração de reserva de disponibilidade hídrica",
+    "aproveitamento hidrelétrico",
+    "Paraíba do Sul / rio do Peixe"
+   ],
+   "relator": "Nazareno Araújo",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Emissão da DRDH, com condicionante de, na conversão em outorga, consultar o órgão ambiental de MG sobre vazão remanescente no trecho de vazão reduzida (9,4 km) e outras restrições ambientais.",
+   "votos": [
+    {
+     "diretor": "Nazareno Araújo",
+     "voto": "relator, aprova",
+     "ts": "1:50:00",
+     "confianca": "media",
+     "justificativa": "DRDH reserva a água para viabilizar o projeto mas não confere direito de uso nem substitui análises ambientais"
+    },
+    {
+     "diretor": "Marcelo Medeiros",
+     "voto": "de acordo, segue o relator",
+     "ts": "1:55:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "segue o relator",
+     "ts": "1:55:13",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "de acordo com o voto do relator",
+     "ts": "1:55:17",
+     "confianca": "media"
+    }
+   ],
+   "processo": "02100.3472/2023",
+   "interessado": "ANEEL (PCH Cotegipe, rio do Peixe, Juiz de Fora/MG; titular do projeto Petra Prime)"
+  },
+  {
+   "id": "DELB 7",
+   "ts": "1:55:29",
+   "assunto": "Relatório de análise das contribuições e resolução sobre fiscalização do uso de recursos hídricos, segurança de barragens e serviços de irrigação em concessão e adução de água bruta; substitui a Resolução 24/2020",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "segurança de barragens",
+    "regulação normativa (consulta pública)",
+    "recursos administrativos"
+   ],
+   "relator": "Nazareno Araújo",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Consulta Pública 4/2024: 78 contribuições (26 acatadas total/parcialmente, 52 não); multas-base de R$ 3.950 (leve) a R$ 31.360 (gravíssima); SFI como primeira instância e diretor supervisor como segunda.",
+   "votos": [
+    {
+     "diretor": "Nazareno Araújo",
+     "voto": "relator, aprova",
+     "ts": "2:00:00",
+     "confianca": "media",
+     "justificativa": "favorável à proposta de resolução em substituição à Res. 24/2020 conforme minuta da SFI"
+    },
+    {
+     "diretor": "Marcelo Medeiros",
+     "voto": "de acordo, segue o relator",
+     "ts": "2:01:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "segue o relator",
+     "ts": "2:01:13",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o relator",
+     "ts": "2:01:17",
+     "confianca": "media"
+    }
+   ],
+   "interessado": "Superintendência de Fiscalização (SFI)"
+  },
+  {
+   "id": "DELB 8",
+   "ts": "2:01:25",
+   "assunto": "Alteração da Resolução ANA 189/2024: prorroga até 30/06/2025 o prazo de preenchimento do extrato da inspeção de segurança regular (ISR) de barragens referente a 2023 e 2024",
+   "tema": [
+    "segurança de barragens",
+    "prorrogação de prazo",
+    "regulação normativa (resolução)"
+   ],
+   "relator": "Nazareno Araújo",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Prorrogação excepcional por atraso no novo módulo do SNISB após o ataque cibernético de 2023; determina que o módulo esteja pronto e testado até 31/03.",
+   "votos": [
+    {
+     "diretor": "Nazareno Araújo",
+     "voto": "relator, aprova",
+     "ts": "2:05:00",
+     "confianca": "media",
+     "justificativa": "prorrogação excepcional; SFI, STI e SSB devem concluir o módulo do SNISB até 31 de março"
+    },
+    {
+     "diretor": "Marcelo Medeiros",
+     "voto": "de acordo com o relator",
+     "ts": "2:06:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "segue o relator",
+     "ts": "2:06:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "de acordo com o voto apresentado",
+     "ts": "2:06:32",
+     "confianca": "media"
+    }
+   ],
+   "processo": "02501.000491/2023",
+   "interessado": "Superintendência de Fiscalização (SFI) / SNISB"
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: números de processo, valores e nomes podem estar errados; processos dos itens 4, 5, 6, 7, 9 e 10 não ficaram claros e foram omitidos ou aproximados (DELB 2, 3, 6, 8 conferir).",
+  "Presidente da sessão não nomeada: inferida como Veronica Sánchez (Diretora-Presidente em 2024 segundo mandatos.json; a voz é feminina e fala em «diretora Presidente»); votos dela com confiança media. No DELB 3 o voto dela é inferido da proposta de inclusão.",
+  "Filipe Sampaio não aparece votando nos itens 6 a 10 (e Nazareno nos itens 4, 5 e 9); pode ser ausência ou voto não captado pela legenda.",
+  "Marco Neves e Patrick Thomas aparecem apenas como superintendentes elogiados no DELB 5, não votam.",
+  "Minutos de votos de quem apenas acompanha o relator são aproximados; minutos de leitura do voto do relator também são estimativas dentro do item."
+ ]
+}

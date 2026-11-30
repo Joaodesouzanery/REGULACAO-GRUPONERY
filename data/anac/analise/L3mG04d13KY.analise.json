@@ -1,0 +1,50 @@
+{
+  "meta": {"video_id": "L3mG04d13KY", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1ª Reunião Deliberativa Extraordinária de 2025", "data": "2025-01-14", "formato": "presencial/transmitida",
+    "presidente_da_sessao": "Roberto Honorato (Diretor-Presidente substituto)",
+    "diretores_presentes": ["Roberto Honorato", "Tiago Pereira", "Luiz Ricardo", "Mariana Altoé", "Catanant"],
+    "ausentes": [],
+    "observacoes": ["Sessão iniciada às 15h14 e encerrada às 15h39. Boas-vindas ao novo procurador-chefe Diogo Moraes e ao Diretor-Presidente Roberto Honorato (antes Tiago Pereira era substituto na presidência).", "2 itens deliberados, ambos por unanimidade."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:57",
+      "processo": "não identificado", "interessado": "LSL Táxi Aéreo Ltda. (grafia incerta na legenda)",
+      "assunto": "Pedido de isenção temporária de requisitos dos RBAC 61 e RBAC 91 (proficiência linguística em inglês nível 4 averbada) para pilotos brasileiros operarem helicópteros no combate a incêndios florestais no Chile",
+      "tema": ["segurança / certificação", "isenção de requisitos RBAC", "cooperação internacional", "operador aéreo (táxi aéreo)"],
+      "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Defere a isenção temporária conforme parecer da SPL (nota técnica) e anuência da autoridade chilena (DGAC), com limitações; urgência e relevância dos incêndios, interesse público e cooperação internacional; pilotos com proficiência em espanhol; autos à SPL para providências imediatas.",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "relator, defere a isenção temporária", "ts": "0:07:56", "justificativa": "adota razões da SPL; urgência, cooperação internacional e padrões de segurança operacional mantidos; autoridade chilena aceita a condição", "confianca": "alta"},
+        {"diretor": "Mariana Altoé", "voto": "acompanha o relator", "ts": "0:08:45", "justificativa": "entendimento da SPL; questão comum na sua região; facilitar processo que presta apoio público a outro país", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:09:10", "confianca": "media"},
+        {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:09:39", "justificativa": "ressalta o aspecto humanitário e parabeniza a área técnica", "confianca": "media"},
+        {"diretor": "Roberto Honorato", "voto": "acompanha o relator", "ts": "0:09:46", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:10:08",
+      "processo": "SEI 0058.104846/2022-38 (processo relacionado, citado na legenda)", "interessado": "Inframérica Concessionária do Aeroporto de Brasília S.A.",
+      "assunto": "Termo aditivo ao Contrato de Concessão 001/2012 (ANAC SBBR): pacificar revisões extraordinárias por efeitos da covid-19 (2020 a 2024), aprovar a revisão extraordinária de 2024 com nova metodologia e recomposição por revisão das contribuições fixa e variável; renúncia irrevogável da concessionária a novos pleitos sobre a pandemia",
+      "tema": ["aeroportos / concessões", "reequilíbrio econômico-financeiro (covid-19)", "termo aditivo", "aeroporto de Brasília", "Inframérica"],
+      "relator": "Luiz Ricardo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Terceira deliberação sobre o tema (16/12/2024 acordo extrajudicial não celebrado; 18/12/2024 postergação de outorga fixa). Solução consensual bilateral via aditivo, conforme parecer da PFE e nota técnica da área; nexo causal da pandemia com a demanda de 2024 demonstrado; remessa ao Ministério de Portos e Aeroportos (art. 18 §1º do Decreto 7.624/2011) quanto à forma de recomposição.",
+      "votos": [
+        {"diretor": "Luiz Ricardo", "voto": "relator, aprova o termo aditivo e a revisão extraordinária de 2024", "ts": "0:23:27", "justificativa": "segurança jurídica, redução da litigiosidade, esforço cooperativo entre área técnica e concessionária, atende recomendação da PFE", "confianca": "alta"},
+        {"diretor": "Mariana Altoé", "voto": "acompanha o relator", "ts": "0:24:38", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:24:45", "justificativa": "reitera elogios da reunião de 16/12; solução da área técnica deve ser replicada a outras concessionárias por isonomia e imparcialidade", "confianca": "media"},
+        {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:25:15", "confianca": "media"},
+        {"diretor": "Roberto Honorato", "voto": "acompanha o relator", "ts": "0:25:21", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros; nomes de processos, números SEI e da empresa do item 1 são incertos.",
+    "Presidente da sessão identificado como Roberto Honorato (Diretor-Presidente substituto/empossado, citado na própria fala de abertura); ele vota por último.",
+    "Atribuição dos votos do item 1 a Mariana Altoé, Luiz Ricardo e Catanant inferida pela ordem de chamada e pelo conteúdo (a legenda grafa «diretora Maré», «Caranã», «Ricardo Catan»); confiança media.",
+    "Item 1 e item 2: ts de quem só acompanha o relator é aproximado.",
+    "Número do processo do item 1 não está legível na legenda."
+  ]
+}

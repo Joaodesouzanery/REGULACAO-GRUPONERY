@@ -1,0 +1,125 @@
+{
+  "meta": {"video_id": "Fnz9b9qPF8c", "fonte": "legenda automática do YouTube; falantes inferidos (rótulos da legenda frequentemente errados, atribuição por conteúdo); ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1168", "data": "2025-09-18", "formato": "videoconferência",
+    "presidente_da_sessao": "Artur Neto (Diretor-Geral)",
+    "diretores_presentes": ["Artur Neto", "Pietro Mendes", "Daniel Maia"],
+    "ausentes": ["Fernando Moura (missão oficial no exterior)", "Symone Araújo (mencionada como ausente)"],
+    "observacoes": ["Sessão regulatória (5 itens) seguida de sessão administrativa pública (3 itens), com quórum de três diretores.", "Item 3 (consulta prévia metano): votação concluída ao final da regulatória (2:13-2:15), após redação do voto de Daniel Maia incluindo envio paralelo à Procuradoria.", "Item 5 regulatório retirado por ausência do relator Fernando Moura; itens administrativos 1 e 3 retirados."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:05",
+      "processo": "48610.223244/2022", "interessado": "SDC (Superintendência de Defesa da Concorrência)",
+      "assunto": "Revisão da Resolução ANP 795/2019 (dados de preços de derivados e biocombustíveis por produtores, importadores e distribuidores): aprovação do relatório de AIR e consulta e audiência públicas da minuta",
+      "tema": ["regulação normativa", "análise de impacto regulatório (AIR)", "consulta pública", "defesa da concorrência / transparência de preços", "distribuição e logística de combustíveis"],
+      "relator": "Pietro Mendes", "resultado": "aprovado por unanimidade (3 votos)",
+      "resumo_voto": "Aprova AIR 5/2025 SDC e autoriza consulta pública por 45 dias e posterior audiência pública da minuta revisora da Res. 795/2019: preço de lista e preço ofertado pelo comprador (leilões) para fornecedores atacadistas com representatividade, revelação de variáveis endógenas e metodologia das exógenas, vedação de cláusula de restrição de destino, análise prévia de modelos contratuais com verificação amostral posterior.",
+      "votos": [
+        {"diretor": "Pietro Mendes", "voto": "relator, aprova AIR e consulta pública de 45 dias", "ts": "0:27:01", "justificativa": "reduz assimetria de informação na formação de preços no fornecimento primário; pede endereçamento específico dos leilões (GLP) na versão definitiva", "confianca": "media"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "0:32:26", "justificativa": "avanços: equilíbrio na relação fornecedor-comprador, preço replicável, redução do fardo administrativo com homologação prévia de modelos e fiscalização amostral; pertinente tratar leilões em fase seguinte", "confianca": "media"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "0:37:53", "justificativa": "devido processo regulatório (AIR após resolução editada em urgência); previsibilidade e concorrência", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:38:00",
+      "processo": "48610.209591/2025", "interessado": "SFI (Superintendência de Fiscalização do Abastecimento)",
+      "assunto": "Revisão da Resolução ANP 688/2017 (medida reparadora de conduta - MRC): aprovação do AIR e consulta e audiência públicas",
+      "tema": ["fiscalização e sanções", "medida reparadora de conduta (MRC)", "regulação normativa", "análise de impacto regulatório (AIR)", "consulta pública", "abastecimento de combustíveis"],
+      "relator": "Pietro Mendes", "resultado": "aprovado por unanimidade (3 votos)",
+      "resumo_voto": "Aprova AIR 1/2025 SFI e consulta pública de 45 dias e posterior audiência pública; exclui da MRC a informação de origem do combustível (adesivo na bomba) e dados cadastrais; amplia prazo da MRC de 5 dias úteis para 30 corridos.",
+      "votos": [
+        {"diretor": "Pietro Mendes", "voto": "relator, aprova", "ts": "0:41:37", "justificativa": "atualizar a MRC ao novo perfil do mercado e ao combate ao crime organizado (operação Carbono Oculto); informação de origem e cadastro atualizado são essenciais", "confianca": "media"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "0:51:29", "justificativa": "regulação responsiva moderna, mas com mais rigor para itens que beneficiam consumidor e fiscalização", "confianca": "media"},
+        {"diretor": "Artur Neto", "voto": "acompanha integralmente o relator", "ts": "0:54:21", "justificativa": "momento exige rigor contra fraudes; pede ampla divulgação e campanhas antes da vigência", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:57:00",
+      "processo": "23307/2024 (número parcial na legenda)", "interessado": "STM (Superintendência de Tecnologia e Meio Ambiente)",
+      "assunto": "Consulta prévia (45 dias) do estudo preliminar para regulamentação da redução de emissões de metano na cadeia de petróleo e gás natural (Res. CNPE 8/2024), com dispensa inicial de parecer da Procuradoria",
+      "tema": ["sustentabilidade", "emissões de metano", "regulação normativa", "consulta prévia", "institucional / procuradoria"],
+      "relator": "Daniel Maia", "resultado": "aprovado por unanimidade (3 votos), com encaminhamento paralelo à Procuradoria",
+      "resumo_voto": "Autoriza consulta prévia por 45 dias do estudo preliminar (22 questões técnicas) e, em paralelo, submete o estudo à Procuradoria Federal, que deve indicar objetivamente eventual impedimento jurídico à continuidade. Debate sobre obrigatoriedade de parecer da PFA (IN 8/2021) para consulta prévia; Procuradoria comprometeu-se a parecer em uma semana; sugerida revisão da norma interna.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, aprova consulta prévia e envio paralelo à Procuradoria", "ts": "0:58:57", "justificativa": "etapa inicial para amadurecer conhecimento técnico antes do AIR; propôs dispensar parecer da PFA para ganhar prazo; aceitou envio paralelo (voto final redigido às 2:13:59)", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relator", "ts": "1:17:19", "justificativa": "contexto da COP 28 e licença social; recomenda articulação com a Res. 806/2020 (queima e perdas); achava parecer da PFA mera formalidade sem minuta, mas aderiu à solução paralela", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha, com condição de parecer da Procuradoria em paralelo", "ts": "1:20:00", "justificativa": "a IN 8/2021 prevê parecer da PFA; não ignorar o rito; aceita abrir a consulta com parecer em paralelo; defende revisar a norma interna", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4", "ts": "1:53:05",
+      "processo": "48610.217922/2024 (número parcial na legenda)", "interessado": "SPL (Superintendência de Promoção de Licitações)",
+      "assunto": "Atualização do edital da Oferta Permanente de Concessão (OPC) com inclusão de 275 blocos exploratórios e 5 áreas com acumulações marginais; autoriza audiência pública (agendada para 9/10) e ciência ao TCU",
+      "tema": ["exploração e produção", "oferta permanente de concessão", "licitação de blocos", "audiência pública", "TCU"],
+      "relator": "Pietro Mendes", "resultado": "aprovado por unanimidade (3 votos)",
+      "resumo_voto": "Aprova minuta do edital OPC com 275 novos blocos (inclui bacia do Tacutu, Recôncavo, Potiguar) e 5 áreas marginais, notas técnicas SPL, audiência pública, publicação da minuta e comunicação ao TCU (IN-TCU 81/2018). Regras do edital inalteradas.",
+      "votos": [
+        {"diretor": "Pietro Mendes", "voto": "relator, aprova", "ts": "2:08:22", "justificativa": "reposição do portfólio exploratório; esforço conjunto MME/MMA nas manifestações conjuntas; interiorização e pequenas e médias empresas", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "2:11:20", "justificativa": "trabalho longo; novo portfólio importante para a indústria e para o próximo leilão da OPC", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha integralmente o relator", "ts": "2:12:18", "justificativa": "expansão das fronteiras exploratórias, reposição de reservas, empregos e interiorização", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "5", "ts": "2:14:50",
+      "processo": "204217/2025 (número parcial na legenda)", "interessado": "não identificado",
+      "assunto": "Processo de relatoria de Fernando Moura (assunto não declarado na legenda), retirado de pauta por ausência justificada do relator em missão oficial (art. 45, par. 4, IN 19/2024)",
+      "tema": ["institucional"],
+      "relator": "Fernando Moura", "resultado": "retirado de pauta",
+      "resumo_voto": "Retirado de pauta pelo Diretor-Geral por ausência do relator; sem votos.",
+      "votos": []
+    },
+    {
+      "id": "A1", "ts": "2:17:10",
+      "processo": "48610.216972/2019", "interessado": "Superintendência de Gestão de Pessoas e de Conhecimento",
+      "assunto": "Sessão administrativa: reestruturação e nomeação de cargos comissionados na Ouvidoria",
+      "tema": ["institucional", "gestão de pessoas / cargos comissionados"],
+      "relator": "Artur Neto", "resultado": "retirado de pauta",
+      "resumo_voto": "Relator (relatoria herdada da gestão anterior) propõe retirar para avaliação maior; Daniel Maia, que tinha voto com divergência pontual e pedira destaque do circuito deliberativo, adere à retirada.",
+      "votos": [
+        {"diretor": "Artur Neto", "voto": "relator, propõe retirada de pauta", "ts": "2:17:10", "justificativa": "avaliação maior da matéria", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "adere à retirada de pauta", "ts": "2:18:04", "justificativa": "tinha divergência específica, irrelevante para a matéria; adere para garantir quórum e retorno", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "A2", "ts": "2:18:50",
+      "processo": "011250/2014 (número parcial na legenda)", "interessado": "SAG (Superintendência de Avaliação Geológica e Econômica)",
+      "assunto": "Sessão administrativa: reestruturação e nomeação de três servidores em cargos comissionados da SAG (coordenador de análise econômica, coordenadora de meio ambiente e geoprocessamento, assistente de superintendência)",
+      "tema": ["institucional", "gestão de pessoas / cargos comissionados"],
+      "relator": "Daniel Maia", "resultado": "aprovado por unanimidade dos presentes",
+      "resumo_voto": "Nomeações de servidores da própria SAG, por indicação do titular, em vagas abertas por exonerações; alterações na estrutura interna decorrentes. Matéria vinda de circuito deliberativo com pedido de retirada.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, aprova", "ts": "2:19:22", "justificativa": "SAG dá subsídios técnicos aos leilões, tema de sua referência", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "de acordo, acompanha o relator", "ts": "2:22:39", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "de acordo, acompanha o relator", "ts": "2:22:43", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "A3", "ts": "2:22:43",
+      "processo": "221643/2025 (número parcial na legenda)", "interessado": "Diretoria 2",
+      "assunto": "Sessão administrativa: competência para deliberar sobre cessão de servidores (alteração regimental)",
+      "tema": ["institucional", "regimento interno", "cessão de servidores"],
+      "relator": "Daniel Maia", "resultado": "retirado de pauta",
+      "resumo_voto": "Relator retira para compatibilizar com minuta de normativo sobre cessão de servidores sob relatoria do Diretor-Geral e registra histórico de concordância dos cinco diretores da composição anterior. Artur Neto sugeriu pedido de vista em vez de retirada; sem adesão de Pietro Mendes, ficou retirado de pauta.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, retira de pauta", "ts": "2:23:28", "justificativa": "compatibilizar com a regulamentação de cessão em tramitação; registra histórico de concordância da diretoria anterior", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "sugere pedido de vista; resultado retirado de pauta", "ts": "2:27:30", "justificativa": "vista abre possibilidade de diligências; também quer analisar melhor a matéria", "confianca": "media"},
+        {"diretor": "Pietro Mendes", "voto": "não adere à vista", "ts": "2:29:18", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"item": "5 (regulatória) - processo 204217/2025, relatoria Fernando Moura", "relator": "Fernando Moura", "motivo": "ausência justificada do relator em missão oficial no exterior", "ts": "2:14:50"},
+    {"item": "A1 - reestruturação e nomeação de cargos comissionados na Ouvidoria (48610.216972/2019)", "relator": "Artur Neto", "motivo": "avaliação maior da matéria; relatoria herdada", "ts": "2:17:10"},
+    {"item": "A3 - competência para deliberar sobre cessão de servidores (221643/2025)", "relator": "Daniel Maia", "motivo": "compatibilizar com normativo de cessão de servidores em tramitação", "ts": "2:23:28"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática: rótulos de falante muito errados (ex.: falas de Artur Neto rotuladas como Pietro Mendes ou Daniel Maia; trecho de 2:23 rotulado Bruno Caselli e 1:38 rotulado Cláudio Jorge eram Daniel Maia/Artur Neto); atribuição feita por conteúdo e contexto.",
+    "Presidente da sessão (Diretor-Geral Artur Watt Neto, dito Arturo Wat) identificado pela abertura; votos dele com confiança media.",
+    "Números de processo e de documentos parciais ou distorcidos pela legenda (itens 3, 4, 5, A2, A3).",
+    "Item 5: assunto não declarado; 'interessado' não identificado.",
+    "Item 3: o voto final foi redigido e votado depois do item 4 (2:13:59-2:14:50); ts dos votos de Pietro Mendes e Artur Neto no encaminhamento final aproximados.",
+    "Item A3: ts do voto de Artur Neto aproximado (fala sem marcador próprio, entre 2:23 e 2:29).",
+    "Symone Araújo citada como ausente ('diretora Simone, que não está aqui conosco'); identificação por nome falado."
+  ]
+}

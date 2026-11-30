@@ -1,0 +1,249 @@
+{
+ "meta": {
+  "video_id": "-NULrsoQTEA",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "6",
+  "data": "2024-04-17",
+  "formato": "presencial/videoconferência (não informado)",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente interino)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Luiz Ricardo",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "6ª Reunião Deliberativa de 2024; 5 itens, todos unânimes; encerrada às 15:55. A fala de abertura cita 16 de abril, mas o título do vídeo indica 2024-04-17 (adotado)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:22:26",
+   "processo": "não identificado",
+   "interessado": "SRA - Superintendência de Regulação Econômica de Aeroportos; concessionárias dos aeroportos de Confins e Galeão e dos blocos Nordeste, Centro-Oeste e Sudeste",
+   "assunto": "Instauração de consulta pública (45 dias) sobre o valor do Fator X nos reajustes tarifários dos blocos Nordeste, Centro-Oeste e Sudeste (2024-2026) e dos aeroportos de Confins e Galeão (2025-2027), RPC",
+   "tema": [
+    "aeroportos e concessões",
+    "tarifas aeroportuárias (Fator X, RPC)",
+    "regulação normativa (consulta pública, resolução)"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a consulta pública por 45 dias com metodologia paramétrica para o Fator X; área técnica retificou a proposta (resolução, mantém prazo de 5 anos da RPC); determina buscar consenso com as concessionárias para eventual unificação dos calendários de RPC (item 2.8 do voto).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "0:24:30",
+     "confianca": "media",
+     "justificativa": "metodologia paramétrica, eficiência administrativa e consensualidade com concessionárias na unificação dos calendários de RPC"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:31:47",
+     "confianca": "alta",
+     "justificativa": "acha pertinente a observação do relator e acompanha na totalidade"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:32:05",
+     "confianca": "alta",
+     "justificativa": "tentar trabalhar no consenso, trazendo à mesa os afetados"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:32:36",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:32:46",
+   "processo": "não identificado",
+   "interessado": "SGM - Superintendência de Governança e Meio Ambiente",
+   "assunto": "Instauração de consulta pública (45 dias) sobre resolução que regula o ambiente regulatório experimental (sandbox regulatório) na ANAC",
+   "tema": [
+    "sandbox regulatório",
+    "inovação",
+    "regulação normativa (consulta pública, resolução)",
+    "institucional"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a consulta pública; sandbox com base na LC 182/2021, admissão por edital de chamamento ou qualificação direta, comissão de sandbox; dispensa de AIR justificada pela SGM; benchmarking com CVM, Susep, Banco Central e ANTT.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "0:33:30",
+     "confianca": "media",
+     "justificativa": "fomento à inovação e modernização do ambiente de negócios, alinhado à LC 182/2021 e à Lei 13.874/2019"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator, favorável",
+     "ts": "0:40:30",
+     "confianca": "alta",
+     "justificativa": "parabeniza a área técnica; vê o sandbox como game changer, permitindo testar antes de regular mais restritivamente"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:41:09",
+     "confianca": "alta",
+     "justificativa": "instrumentos adequados de inovação permitem manter a agência em alto nível regulatório"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:41:47",
+     "confianca": "alta",
+     "justificativa": "oportuno ter ambientes de teste para o mercado se desenvolver com acompanhamento da agência; mais uma opção no cardápio regulatório"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:42:59",
+   "processo": "não identificado",
+   "interessado": "SAR - Superintendência de Aeronavegabilidade (indústria/fabricantes de aeronaves)",
+   "assunto": "Emenda aos RBAC 1, 21, 61 e 90 (dados relevantes à operação: Master MEL e AVOP, certificado de tipo), tema 2 da agenda regulatória 2021/2022 após a consulta pública 3/2023",
+   "tema": [
+    "segurança operacional e certificação",
+    "regulação normativa (RBAC, agenda regulatória, AIR)"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a proposta definitiva da SAR, inspirada no modelo da EASA com escopo reduzido: Master MEL e relatório AVOP passam a integrar o certificado de tipo (dados OSD); 31 contribuições na consulta pública analisadas; procuradoria sem óbices.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "0:44:00",
+     "confianca": "media",
+     "justificativa": "dá base regulatória clara a dados hoje tratados por instruções suplementares, reduzindo dificuldades relatadas pela indústria"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:49:49",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:49:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator (presidente da sessão, inferido)",
+     "ts": "0:50:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:50:06",
+   "processo": "não identificado",
+   "interessado": "SRA - Superintendência de Regulação Econômica de Aeroportos; concessionárias de Confins, Galeão e blocos Nordeste, Centro-Oeste e Sudeste",
+   "assunto": "Instauração de consulta pública (45 dias) sobre alteração da Resolução 528/2019: taxa de desconto do fluxo de caixa marginal na 2ª RPC de Confins e Galeão e 1ª RPC dos blocos Nordeste, Centro-Oeste e Sudeste",
+   "tema": [
+    "aeroportos e concessões",
+    "tarifas aeroportuárias (fluxo de caixa marginal, RPC)",
+    "regulação normativa (consulta pública, resolução)"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a consulta pública; fórmula paramétrica com NTN-B (Tesouro IPCA+) no lugar da Selic/IPCA, em linha com RPC de 2022; mantém vigência de 5 anos, com unificação de calendário em 2027 só se houver consenso com as concessionárias.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova",
+     "ts": "0:51:00",
+     "confianca": "media",
+     "justificativa": "redução de discricionariedade, estabilidade e previsibilidade regulatória; coerência com decisão da RPC de 2022"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:57:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:57:19",
+     "confianca": "alta",
+     "justificativa": "processo alinhado ao primeiro que relatou; ressalta a busca de convergência/negociação com concessionárias"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator (presidente da sessão, inferido)",
+     "ts": "0:57:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:57:48",
+   "processo": "auto de infração 00288/2023 (número parcial na legenda)",
+   "interessado": "André Antônio Machado de Araújo (piloto)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância (SFI/ação fiscal, 12/03/2024) que cassou a licença de piloto (PPH) por envolvimento em tráfico internacional de drogas com helicóptero",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "cassação de licença de piloto",
+    "segurança operacional"
+   ],
+   "relator": "Benevides",
+   "resultado": "recurso conhecido e desprovido (mantida a cassação); aprovado por unanimidade",
+   "resumo_voto": "Conhece e nega provimento: contraditório e ampla defesa respeitados, prazo de 20 dias sem manifestação, sentença da Justiça Federal e provas policiais; cassação com base no art. 164 do CBA por falta de idoneidade profissional.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:59:30",
+     "confianca": "media",
+     "justificativa": "independência das esferas administrativa e penal; conduta afeta a confiança exigida dos licenciados, essencial à segurança operacional (art. 164 CBA)"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:08:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:08:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator (presidente da sessão, inferido)",
+     "ts": "1:08:50",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números de processos incertos; números de processo não ditos na legenda.",
+  "Presidente nomeado como Diretor-Presidente Thiago Pereira na legenda; voto do presidente em itens alheios (3, 4, 5) não é audível na legenda, inferido pelo resultado «unanimidade» com confiança baixa.",
+  "Nomes ditos: Luiz Ricardo Nascimento, Rogério Benevides, Ricardo Catanant mapeados para Luiz Ricardo, Benevides e Catanant da lista canônica.",
+  "ts de votos de seguidores e de início de voto dos relatores são aproximados."
+ ]
+}

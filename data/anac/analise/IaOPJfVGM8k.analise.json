@@ -1,0 +1,235 @@
+{
+ "meta": {
+  "video_id": "IaOPJfVGM8k",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "15",
+  "data": "2023-09-27",
+  "formato": "presencial/não informado",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente interino; inferido)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Catanant",
+   "Luiz Ricardo",
+   "Benevides"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "15ª Reunião Deliberativa; encerrada às 14h45; 5 itens (um referendo cortado no início, um recurso retirado de pauta)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:00",
+   "processo": "não identificado (início da gravação cortado)",
+   "interessado": "não identificado",
+   "assunto": "Referendo de prorrogação de prazo (a indústria pediu 30 dias; prorrogação por 15 dias), proposta do presidente substituto à época; apenas o final da votação consta na gravação",
+   "tema": [
+    "regulação normativa",
+    "referendo"
+   ],
+   "relator": "não identificado",
+   "resultado": "referendado por unanimidade",
+   "resumo_voto": "Diretores Luiz Ricardo e Benevides declaram acordo com a proposta do presidente substituto à época; referendada por unanimidade.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "de acordo com a proposta",
+     "ts": "0:00:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "de acordo com a proposta do presidente substituto à época",
+     "ts": "0:00:13",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "de acordo (referendo por unanimidade)",
+     "ts": "0:00:20",
+     "confianca": "baixa",
+     "justificativa": "Presidente da sessão inferido; item só aparece em seu final"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:00:32",
+   "processo": "não identificado",
+   "interessado": "Pedro Henrique Barbosa Guarda (coordenador de curso de CIAC)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância em auto de infração por fornecimento de dados falsos sobre voo solo de aluno (ficha de peso e balanceamento com dois ocupantes; voo em duplo comando); suspensão e cassação aplicadas em primeira instância",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "formação de pilotos / CIAC",
+    "regulação responsiva"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade: reforma da decisão para multa única de R$ 1.600, afastadas suspensão e cassação",
+   "resumo_voto": "Conhece o recurso e reforma a decisão: aplica multa de 1.600 com atenuante e afasta suspensão e cassação, com base na regulação responsiva e no princípio do mínimo suficiente, ressaltando a importância do voo solo e a responsabilidade do autuado como coordenador.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, conhece e reforma a decisão: multa de 1.600, sem suspensão e cassação",
+     "ts": "0:09:42",
+     "confianca": "alta",
+     "justificativa": "finalidade pedagógica; regulação responsiva, mínimo suficiente; importância do voo solo; responsabilidade do coordenador do curso"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:10:30",
+     "confianca": "media",
+     "justificativa": "caráter pedagógico para os demais aviadores iniciantes"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:10:33",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:10:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:10:45",
+   "processo": "não identificado",
+   "interessado": "Guilherme Alvarenga (representada pela Dra. Lívia)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância em auto de infração; retirado de pauta pelo relator",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos"
+   ],
+   "relator": "Catanant",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator pede retirada para trazer outras considerações e a pedido da defesa, que traria novos elementos para sustentação oral.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "pede retirada de pauta",
+     "ts": "0:11:11",
+     "confianca": "alta",
+     "justificativa": "trazer outras considerações e novos elementos para sustentação oral a pedido da defesa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:11:42",
+   "processo": "não identificado",
+   "interessado": "ANAC (área técnica); programa Voo Simples",
+   "assunto": "Proposta de instauração de consulta pública (45 dias) sobre emendas aos RBACs 01, 91 e 121 e alteração das Resoluções 293 e 457: eliminação das categorias de registro de aeronaves no RAB (tema 2 da agenda regulatória 2023/2024)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "agenda regulatória",
+    "AIR",
+    "registro aeronáutico"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade, com recomendação à área técnica de encaminhar a consulta diretamente a órgãos interessados",
+   "resumo_voto": "Voto favorável à consulta pública de 45 dias; período de adaptação de 12 meses sugerido pela área técnica; auscultação ativa de usuários de dados. Demais diretores acompanham e pedem envio direto a Comando da Aeronáutica, Receita, polícia e demais interessados.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova consulta pública de 45 dias",
+     "ts": "0:16:45",
+     "confianca": "media",
+     "justificativa": "auscultação ativa dos usuários de dados; AIR com 139 contribuições; resultado da IRR"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator, com recomendação",
+     "ts": "0:17:10",
+     "confianca": "alta",
+     "justificativa": "pede que a área técnica encaminhe formalmente a consulta a Comando da Aeronáutica, Receita, polícia e demais partes"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha, com a mesma recomendação",
+     "ts": "0:17:44",
+     "confianca": "alta",
+     "justificativa": "entidades com interesse direto nos dados devem ser acionadas"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator e a sugestão dos colegas",
+     "ts": "0:18:15",
+     "confianca": "alta",
+     "justificativa": "área técnica deve provocar ativamente outros órgãos públicos para consulta mais transparente e contributiva"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:19:10",
+   "processo": "não identificado",
+   "interessado": "SPO (Superintendência de Padrões Operacionais)",
+   "assunto": "Proposta de instauração de consulta pública (45 dias) sobre emenda ao RBAC 117 (gerenciamento de risco de fadiga humana): apêndice para operações aeromédicas e para operações privadas internacionais (RBAC 91); sem alteração para bate-volta de fuselagem estreita (RBAC 121)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "agenda regulatória",
+    "AIR",
+    "gerenciamento de fadiga",
+    "aeromédico",
+    "aviação geral"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Proposta suficientemente fundamentada; instauração de consulta pública por 45 dias. Diretores destacam participação do setor e flexibilização regulatória para aviação geral e aeromédico.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova consulta pública de 45 dias",
+     "ts": "0:28:09",
+     "confianca": "alta",
+     "justificativa": "área técnica estudou intensivamente os problemas e manteve diálogo com regulados"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "0:30:22",
+     "confianca": "alta",
+     "justificativa": "RBAC 117 foi ganho de segurança, mas regulamento não cabe para todos; pede intensificar a divulgação da consulta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:30:27",
+     "confianca": "media",
+     "justificativa": "participação exaustiva dos operadores; competitividade com segurança"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:31:00",
+     "confianca": "media",
+     "justificativa": "flexibilização regulatória importante para a aviação geral e aeromédico; 121 em andamento"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3",
+   "motivo": "retirado pelo relator para novas considerações e pedido da defesa"
+  }
+ ],
+ "limites_da_analise": [
+  "Gravação começa no meio do item 1 (referendo); processo, relator e interessado não identificados.",
+  "Presidente da sessão não é nomeado na legenda: inferido como Tiago Pereira (presidente interino 2023-2024, mandatos.json), confiança média/baixa.",
+  "Relator do item 4 não é dito; atribuído a Catanant por ser o primeiro a votar após o relatório (confiança média). Relator do item 5 inferido como Catanant ('diretor Ricardo').",
+  "Legenda erra nomes: Catanant aparece como katanan/katanã; Rogério Benevides como benevidez; números de processos não aparecem."
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "meta": {"video_id": "jn1PXAQFL_M", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "19ª reunião deliberativa de 2024", "data": "2024-12-10", "formato": "presencial/híbrido (sustentação oral por videoconferência)",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente interino)",
+  "diretores_presentes": ["Tiago Pereira", "Mariana Altoé", "Luiz Ricardo", "Catanant"],
+  "ausentes": [],
+  "observacoes": ["Sessão aberta às 16h13 e encerrada às 16h43; a legenda diz dia 9 de dezembro, mas o título do vídeo indica 2024-12-10.", "3 processos na pauta: 1 aprovado por unanimidade, 1 retirado de pauta e 1 recurso provido parcialmente por unanimidade, com sustentação oral."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:02:16", "processo": "", "interessado": "Superintendência de Aeronavegabilidade (SAR)",
+   "assunto": "Instauração de consulta pública sobre proposta de emenda 12 ao RBAC 21 (certificação de produto e artigo aeronáutico: reportes de segurança e diretrizes de aeronavegabilidade), com ajuste de redação na Resolução 714",
+   "tema": ["regulação normativa", "consulta pública", "certificação / RBAC 21", "segurança operacional", "AIR"],
+   "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto pela instauração de consulta pública por 45 dias (a legenda do relatório cita 40 dias) para a emenda ao RBAC 21 e a Resolução 714, conjuntamente, com consulta também à ASSOP; destaca o grupo de estudos misto com a indústria (AIAB, Embraer e outros).",
+   "votos": [
+    {"diretor": "Tiago Pereira", "voto": "relator, aprova", "ts": "0:03:30", "justificativa": "arranjo proposto pela SAR atende ao interesse público e eleva a segurança e a eficiência da certificação; emenda de redação na Res. 714 sugerida pela diretora Mariana Altoé", "confianca": "alta"},
+    {"diretor": "Mariana Altoé", "voto": "acompanha o relator", "ts": "0:07:35", "confianca": "alta"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:07:40", "confianca": "alta"},
+    {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:07:46", "confianca": "alta"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:07:59", "processo": "", "interessado": "",
+   "assunto": "Proposta de resolução sobre avaliação do modelo de regulação da ANAC com base na regulação responsiva (consultas públicas 02 e 10 de 2024; tema 19 da agenda regulatória 2023/2024)",
+   "tema": ["regulação normativa", "agenda regulatória", "consulta pública", "regulação responsiva", "fiscalização e sanções"],
+   "relator": "Catanant", "resultado": "retirado de pauta pelo relator, com renovação do prazo de relatoria",
+   "resumo_voto": "O relator pediu retirada de pauta para ajustar pontos finais com as assessorias e trazer o tema ainda em 2024, em reunião ordinária ou extraordinária.",
+   "votos": [
+    {"diretor": "Catanant", "voto": "retira de pauta", "ts": "0:09:02", "justificativa": "precisa de mais alguns dias para ajustar pontos finais com as assessorias; tema extenso e complexo, com revisão de normativos como a Res. 472 e análise da procuradoria", "confianca": "alta"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:09:31", "processo": "", "interessado": "WM Manutenção Aeronáutica (EIRELI/Ltda), representada pelo Dr. Gabriel Gusmão",
+   "assunto": "Recurso à Diretoria contra decisão de segunda instância que manteve multa de R$ 770.000 por 110 ordens de serviço de manutenção com assinatura indevida de mecânico (art. 299, V, CBA)",
+   "tema": ["recursos administrativos", "fiscalização e sanções", "multa / auto de infração", "manutenção aeronáutica", "dosimetria / Res. 472", "sustentação oral"],
+   "relator": "Mariana Altoé", "resultado": "provimento parcial, por unanimidade; multa reformada para valor próximo de R$ 73 mil",
+   "resumo_voto": "Afasta as preliminares (nulidade por falta de intimação de coerdeira, conversão em Ltda); reconhece a natureza continuada da infração (afasta o art. 37-A, parágrafo único, da Res. 472), afasta a agravante de exposição a risco e mantém a ausência de atenuantes de reconhecimento e de providências; multa recalculada para cerca de R$ 73,6 mil (legenda: 73.662; valor incerto).",
+   "votos": [
+    {"diretor": "Mariana Altoé", "voto": "relatora, provimento parcial do recurso", "ts": "0:21:08", "justificativa": "inventariante responde pelo espólio; alteração societária só após o inventário; mas a violação ao dever de lealdade e boa-fé exige elementos concretos, não só a tipificação; a agravante de risco é inerente à infração", "confianca": "alta"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha a relatora", "ts": "0:30:50", "confianca": "alta"},
+    {"diretor": "Catanant", "voto": "acompanha a relatora", "ts": "0:30:55", "confianca": "media"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha a relatora", "ts": "0:30:58", "justificativa": "voto do presidente da sessão, dado por último", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [
+  {"id": "2", "assunto": "Avaliação do modelo de regulação (regulação responsiva), relatoria de Catanant", "motivo": "ajustes finais com as assessorias"}
+ ],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeado na legenda de forma explícita; atribuído a Tiago Pereira (Diretor-Presidente interino em 2024) por relatar o item 1 e ser chamado de diretor Presidente; confiança media no voto do item 3.",
+  "Legenda automática: o nome Catanant aparece como Ricardo Catan; Luiz Ricardo Nascimento mapeado para Luiz Ricardo; a ordem dos votos foi inferida do texto corrido.",
+  "Sem números de processo na legenda; prazo da consulta pública (40 vs 45 dias) e valor final da multa podem estar errados.",
+  "ts dos votos de seguidores são aproximados.",
+  "A legenda cita 9 de dezembro; data adotada pelo título do vídeo (2024-12-10)."
+ ]
+}

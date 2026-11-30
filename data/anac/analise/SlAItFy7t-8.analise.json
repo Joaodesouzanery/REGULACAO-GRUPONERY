@@ -1,0 +1,350 @@
+{
+ "meta": {
+  "video_id": "SlAItFy7t-8",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "19",
+  "data": "2023-12-06",
+  "formato": "presencial/híbrido (não informado)",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Luiz Ricardo",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião Deliberativa 19/2023; 5 itens de pauta e 2 extrapauta; 1 hora de duração (15:09 a 16:09).",
+   "Fala de abertura cita 5 de dezembro; título do vídeo indica 2023-12-06."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:50",
+   "processo": null,
+   "interessado": "Dalton Silva dos Santos (aeronauta)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância em auto de infração por 223 lançamentos irregulares em CIV (398h12) para obter licenças; multa de R$ 32.291,88 e cassação de todas as licenças e habilitações",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "licenças de pilotos / CIV"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade (não provimento; mantida a decisão de primeira instância)",
+   "resumo_voto": "Não provimento: RBAC 61 atribui ao piloto a responsabilidade pelos registros; ofício do Aeroclube de Piracicaba atesta falsidade da declaração de instrução; cassação de todas as licenças proporcional e alinhada a precedentes; multa pela metodologia de decaimento exponencial (133 infrações, art. 299, V, Lei 7.565/1986).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, nega provimento",
+     "ts": "0:04:30",
+     "justificativa": "sem provimento: piloto responde pela veracidade dos registros; cassação de todas as licenças é proporcional e alinhada ao padrão recente do colegiado; mantida a multa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:09:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:09:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:09:11",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:09:22",
+   "processo": null,
+   "interessado": "TBA Tecnologia Brasileira de Aeronáutica; CHB Aviação; Edilson Ribeiro Filho; Márcio Domingos",
+   "assunto": "Recurso administrativo contra decisão da SPO em autos de infração (manutenção realizada nas instalações da TBA com certificado suspenso, registros em nome da CHB, Pará de Minas); multas e cassação/suspensão de certificado e licenças",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "organização de manutenção (RBAC 145)"
+   ],
+   "relator": "Catanant",
+   "resultado": "pedido de vista (Benevides); processo retirado de pauta",
+   "resumo_voto": "Relator votou por conhecer e negar provimento, mantendo a decisão da primeira instância: CHB sem condições de executar os serviços; serviços feitos com ferramentas e manuais da TBA após a suspensão cautelar; mecânicos registraram em nome de empresa distinta.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, nega provimento",
+     "ts": "0:11:00",
+     "justificativa": "serviços executados pela TBA com certificado suspenso; art. 145.203 do RBAC 145 não se aplica; mecânicos tinham ciência das inconformidades",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:17:23",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "pede vista",
+     "ts": "0:17:30",
+     "justificativa": "pediu vista para tirar algumas dúvidas e retornar com o processo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "sem voto registrado (processo retirado por vista)",
+     "ts": "0:17:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:17:45",
+   "processo": null,
+   "interessado": "Assessoria Internacional e de Meio Ambiente (ASINT)",
+   "assunto": "Edital de chamamento público da edição 2023 do Programa Aeroportos Sustentáveis",
+   "tema": [
+    "sustentabilidade",
+    "regulação responsiva",
+    "aeroportos"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto favorável à publicação do edital; programa voluntário, autodeclaratório, com divulgação pública dos dados; segue estrutura de edições anteriores com ajustes nos critérios (método AHP).",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "0:19:00",
+     "justificativa": "adesão voluntária, melhores práticas, alinhado ao projeto prioritário de regulação responsiva",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:23:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:23:25",
+     "justificativa": "parabenizou a área técnica pela proposta meritória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "aprova (presidente)",
+     "ts": "0:23:35",
+     "justificativa": "voto inferido pelo anúncio de unanimidade",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:23:45",
+   "processo": null,
+   "interessado": "Bruno de Camargo Penteado (aeronauta)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância em auto de infração (lançamentos indevidos em CIV, voos de 2014 a 2016); multa e cassação de licenças e habilitações (relatório lido na reunião anterior)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "licenças de pilotos / CIV",
+    "regulação responsiva"
+   ],
+   "relator": "Benevides",
+   "resultado": "pedido de vista (Catanant); maioria já formada com relator, Luiz Ricardo e presidente",
+   "resumo_voto": "Relator votou por reformar a decisão: afastar a sanção restritiva de direitos (cassação) e aplicar apenas multa pecuniária (valor R$ 1.000.27,63 conforme legenda, incerto), com desconto de 50%; considerou transparência do aeronauta, nova licença obtida, lapso temporal, experiência em empresa aérea e formação baseada em competências; ressalvou que o entendimento não se estende automaticamente a outros casos.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, reforma a decisão (afasta cassação; mantém multa)",
+     "ts": "0:26:00",
+     "justificativa": "razoabilidade e proporcionalidade; responsividade do regulado; efeitos pedagógicos reduzidos; lapso temporal",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:37:45",
+     "justificativa": "parabenizou o relator; ressaltou que fraudar CIV é inaceitável, mas o caso concreto justifica a reforma",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "pede vista",
+     "ts": "0:38:45",
+     "justificativa": "adiantou concordar com a conclusão, mas pediu vista para repassar fundamentos que podem fazer coisa julgada quanto ao requisito",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator (maioria; voto declarado de forma indireta)",
+     "ts": "0:39:15",
+     "justificativa": "citado como formador de maioria no encerramento da votação",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:39:36",
+   "processo": null,
+   "interessado": "Assessoria Internacional e de Meio Ambiente (ASINT)",
+   "assunto": "Edital de chamamento público da edição 2023 do programa Sustentar (operadores aéreos RBAC 121, 129, 135)",
+   "tema": [
+    "sustentabilidade",
+    "empresas aéreas",
+    "regulação responsiva"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto favorável ao edital; adesão voluntária, 28 critérios, categorias de operadores, classificação primeira classe/executiva; recomenda avaliar inclusão de conceitos ESG nas próximas edições.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova",
+     "ts": "0:41:30",
+     "justificativa": "continuidade do programa; recomendou avaliar ESG em edições futuras",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:46:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:46:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:46:42",
+     "justificativa": "parabenizou a área pela iniciativa e pelo prêmio",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "EP1",
+   "ts": "0:47:45",
+   "processo": null,
+   "interessado": "SIA / Aeroporto de Rivera (Uruguai)",
+   "assunto": "Extrapauta: proposta de resolução sobre critérios para operacionalização do aeroporto binacional de Rivera (voos de empresas brasileiras equiparados a domésticos para tarifas aeroportuárias); submissão a consulta pública de 10 dias",
+   "tema": [
+    "aeroportos",
+    "tarifas aeroportuárias",
+    "integração regional",
+    "consulta pública"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade (consulta pública de 10 dias, escopo ampliado a todos os aeroportos)",
+   "resumo_voto": "Relator discordou da dispensa de consulta pública proposta pela área técnica; propôs consulta de 10 dias e ampliação do escopo a todos os aeroportos aptos, não só concedidos, com envio em paralelo à Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova com consulta pública de 10 dias",
+     "ts": "0:49:00",
+     "justificativa": "consulta indispensável, prazo curto pela premência; escopo para todos os aeroportos; projeto prioritário de integração regional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:57:00",
+     "justificativa": "achou boa a ideia e prudente a consulta pública e ouvir a Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:57:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:57:50",
+     "justificativa": "patrocinador do projeto de integração regional; vê o caso como piloto",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "EP2",
+   "ts": "0:58:27",
+   "processo": "0058.003250/2020 (conforme legenda; incerto)",
+   "interessado": "Sindicato das empresas de táxi aéreo (requerente da prorrogação)",
+   "assunto": "Extrapauta: prorrogação por 30 dias da Consulta Pública 15/2023 (emenda ao RBAC 135, ação 07.01 do programa Voo Simples)",
+   "tema": [
+    "consulta pública",
+    "regulação normativa",
+    "táxi aéreo"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorrogação de 30 dias, a pedido do sindicato, para ampliar a participação; Luiz Ricardo apresentou o voto como diretor condutor e o presidente esclareceu que o relator formal era Benevides.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "voto condutor, aprova prorrogação de 30 dias",
+     "ts": "0:58:50",
+     "justificativa": "viabilizar maior participação da sociedade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "relator, acompanha",
+     "ts": "0:59:57",
+     "justificativa": "relator formal do processo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:00:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:00:06",
+     "justificativa": "importante dar condições de debate com o público",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "2",
+   "motivo": "pedido de vista de Benevides"
+  },
+  {
+   "item": "4",
+   "motivo": "pedido de vista de Catanant"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e valores incertos (ex.: multa do item 4 lida como R$ 1.000.27,63; valores do item 1).",
+  "Presidente da sessão não nomeado: inferido como Tiago Pereira (substituto/interino em 2023, pelo config) e pela fala sobre «presidente substituto Tiago Pereira»; seus votos têm confiança media.",
+  "Nomes na lista: Luiz Ricardo (Luiz Ricardo Nascimento), Benevides (Rogério Benevides), Catanant (Ricardo Catanant); números de processo não ditos.",
+  "Item 4: Luiz Ricardo votou depois do relatório; minuto aproximado.",
+  "Data: abertura fala em 5 de dezembro; título 2023-12-06."
+ ]
+}

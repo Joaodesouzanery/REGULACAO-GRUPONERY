@@ -1,0 +1,46 @@
+{
+ "meta": {"video_id": "BxL5gjvhi6w", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "4ª Reunião Deliberativa de 2024", "data": "2024-03-19", "formato": "reunião com diretores em locais distintos (Luiz Ricardo em Genebra, Catanant em Bogotá, Benevides no Rio de Janeiro), com apoio da Procuradoria Federal",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente interino)",
+  "diretores_presentes": ["Tiago Pereira", "Luiz Ricardo", "Benevides", "Catanant"],
+  "ausentes": [],
+  "observacoes": ["Encerrada às 9h55 (horário de Brasília) segundo o presidente.", "4 itens: voto-vista com novo pedido de vista, solução consensual (TCU) do aeroporto de Cuiabá, reequilíbrio decorrente, e exclusão de categorias de registro de aeronaves.", "Houve interrupção técnica de som/transmissão durante o item 4; o relator releu o voto."]
+ },
+ "itens": [
+  {"id": "1", "ts": "0:01:36", "processo": "", "interessado": "Sales Táxi Aéreo Ltda", "assunto": "Apresentação de voto-vista do Diretor-Presidente em recurso administrativo contra decisão de primeira instância sobre autos de infração (transporte aéreo clandestino, notas fiscais 2013-2015)", "tema": ["fiscalização e sanções", "recurso administrativo", "transporte aéreo clandestino", "regulação responsiva"], "relator": "Benevides", "resultado": "Voto-vista do presidente pelo provimento integral; relator manteve voto (provimento parcial); Luiz Ricardo pediu vista; vista concedida", "unanime": false,
+   "resumo_voto": "Na 3ª reunião (5/3) o relator, acompanhado por Luiz Ricardo e Catanant, votou pelo provimento parcial. Tiago Pereira, em vista, votou pelo provimento do recurso para afastar as sanções, por haver voos coincidentes com processo anterior já punido (multa de R$ 653 mil, 2020), risco de bis in idem, regulação responsiva e bom histórico da empresa. Benevides manteve o voto: apurações distintas, períodos não coincidentes, sem dupla penalização. Luiz Ricardo pediu vista.",
+   "votos": [
+    {"diretor": "Tiago Pereira", "voto": "voto-vista: provimento do recurso, afastando as sanções", "ts": "0:09:02", "justificativa": "Há voos já punidos no processo anterior de sua relatoria; invoca regulação responsiva, conduta da empresa como um todo e a multa de 653 mil mantida na Justiça; evitar punir duas vezes.", "confianca": "alta"},
+    {"diretor": "Benevides", "voto": "relator, mantém voto (provimento parcial)", "ts": "0:10:20", "justificativa": "Matéria diversa, áreas e períodos distintos, tipificações diversas, sem dupla penalização; dosimetria anterior já reduzida, sem agravantes e com atenuantes.", "confianca": "alta"},
+    {"diretor": "Luiz Ricardo", "voto": "pede vista", "ts": "0:12:20", "justificativa": "Pediu vista diante dos pontos trazidos pelo Diretor-Presidente, para estudar melhor; traz na próxima reunião.", "confianca": "alta"},
+    {"diretor": "Catanant", "voto": "sem voto nesta sessão (votara pelo provimento parcial em 5/3)", "ts": "0:12:30", "justificativa": "Não manifestou voto na sessão; vista concedida a Luiz Ricardo.", "confianca": "baixa"}
+   ]},
+  {"id": "2", "ts": "0:12:56", "processo": "contrato de concessão 002/2019 (bloco Centro-Oeste)", "interessado": "SPE Concessionária Aeroeste Aeroportos S.A. (aeroporto de Cuiabá)", "assunto": "Proposta de solução consensual (TCU) e aditivo ao contrato: adequação do sistema de pista do aeroporto de Cuiabá ao RBAC 154", "tema": ["concessão aeroportuária", "solução consensual TCU", "aditivo contratual", "RBAC 154", "aeroporto de Cuiabá"], "relator": "Tiago Pereira", "resultado": "Aprovado por unanimidade", "unanime": true,
+   "resumo_voto": "Flexibiliza a exigência literal do requisito 154.217 do RBAC 154 conciliada a melhorias na infraestrutura, sem comprometer segurança nem capacidade; reduz investimento em cerca de R$ 64,96 milhões (data-base fev/2021); acordo aprovado pelo TCU (acórdão em plenário de 24/1). Vota pela aprovação do aditivo e do termo de autocomposição.",
+   "votos": [
+    {"diretor": "Tiago Pereira", "voto": "relator, aprova", "ts": "0:16:40", "justificativa": "Solução consensual proveitosa e meritória; transparência, segurança jurídica e celeridade; encaminhar à PGF conforme alçada.", "confianca": "alta"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:21:10", "justificativa": "Acompanha na íntegra; parabeniza equipe técnica e o TCU.", "confianca": "alta"},
+    {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:21:20", "justificativa": "Sem justificativa adicional.", "confianca": "media"},
+    {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:21:30", "justificativa": "Sem justificativa adicional.", "confianca": "media"}
+   ]},
+  {"id": "3", "ts": "0:22:19", "processo": "0058.073098/2023-53", "interessado": "SPE Concessionária Aeroeste Aeroportos S.A. (aeroporto de Cuiabá)", "assunto": "Revisão extraordinária do contrato de concessão por efeitos do termo aditivo 003/2023: reequilíbrio a favor do poder concedente", "tema": ["concessão aeroportuária", "reequilíbrio econômico-financeiro", "tarifa de embarque", "modicidade tarifária", "aeroporto de Cuiabá"], "relator": "Tiago Pereira", "resultado": "Aprovado por unanimidade", "unanime": true,
+   "resumo_voto": "Aprova o valor de desequilíbrio em favor do poder concedente (cerca de R$ 39,7 milhões, data-base fev/2021) e extingue as parcelas extraordinárias temporárias da tarifa de embarque criadas por impactos da covid-19. Forma de recomposição (parcelas, tarifa ou prazo) fica para etapa posterior, após apuração de saldos, consulta ao Ministério de Portos e Aeroportos e retorno ao colegiado, com meta até o fim do primeiro semestre.",
+   "votos": [
+    {"diretor": "Tiago Pereira", "voto": "relator, aprova", "ts": "0:34:30", "justificativa": "Reconhece o desequilíbrio, reduz a tarifa ao usuário, coloca todos os valores na mesa antes de definir a forma de recomposição; destaca o primeiro caso de sucesso de renegociação via solução consensual no TCU.", "confianca": "alta"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:36:37", "justificativa": "Acompanha na integralidade.", "confianca": "alta"},
+    {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:36:50", "justificativa": "Nova etapa de gestão dos contratos; segunda fase de negociação sobre a forma de recomposição para maximizar o interesse público.", "confianca": "alta"},
+    {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:38:47", "justificativa": "Agradece e parabeniza SRA, procuradoria e TCU; melhor interesse público e dos passageiros.", "confianca": "alta"}
+   ]},
+  {"id": "4", "ts": "0:39:50", "processo": "0058.033067/2020-17", "interessado": "Superintendência de Aeronavegabilidade (SAR)", "assunto": "Emendas aos RBAC 01, 91 e 121 e alteração das Resoluções 293/2013 e 457/2017: exclusão de categorias de registro de aeronaves (agenda regulatória 2023/2024, tema 2)", "tema": ["regulação normativa", "RBAC", "registro aeronáutico", "agenda regulatória", "consulta pública"], "relator": "Catanant", "resultado": "Aprovado por unanimidade", "unanime": true,
+   "resumo_voto": "Elimina o conceito de categorias de registro de aeronaves para simplificar o sistema, reduzir burocracia e custos, com novos campos no Hub online; consulta pública teve uma manifestação; vigência em 12 meses com atualização de instrumentos das superintendências.",
+   "votos": [
+    {"diretor": "Catanant", "voto": "relator, aprova", "ts": "0:41:55", "justificativa": "Simplificação regulatória, menos burocracia e custos, maior transparência sobre as aeronaves registradas.", "confianca": "alta"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:44:00", "justificativa": "Sem justificativa adicional.", "confianca": "media"},
+    {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:44:10", "justificativa": "Ressalta a necessidade de continuar divulgando os ajustes, pela utilidade dos dados nas transferências, aquisição e operação de aeronaves.", "confianca": "media"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:44:25", "justificativa": "Corrobora a necessidade de divulgação, junto a Benevides.", "confianca": "media"}
+   ]}
+ ],
+ "retirados": [],
+ "limites_da_analise": ["Legenda automática com erros; só há um marcador de tempo no .md, minutos obtidos da transcrição e aproximados para quem acompanha.", "Presidente não nomeado: Tiago Pereira (Diretor-Presidente interino 2023-2024, conforme config) inferido pela condução e pelo voto como relator; confiança alta pelo contexto.", "Luiz Ricardo = Luiz Ricardo Nascimento; Catanant = Ricardo Catanant, Benevides = Rogério Benevides.", "Item 1: número do processo não claro; voto de Catanant não registrado na sessão.", "Valores monetários da legenda podem estar errados (ex.: 39,7 milhões, 64,96 milhões)."]
+}

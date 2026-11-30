@@ -1,0 +1,198 @@
+{
+ "meta": {
+  "video_id": "PNnJerzoEUU",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "20ª reunião deliberativa de 2023",
+  "data": "2023-12-20",
+  "formato": "presencial/híbrido",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente interino)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Luiz Ricardo",
+   "Catanant"
+  ],
+  "ausentes": [
+   "Benevides"
+  ],
+  "observacoes": [
+   "Encerrada às 16h06; última reunião deliberativa de 2023. Presidente fez balanço do ano.",
+   "Presidente é inferido do mandatos/nota_presidente do config (Tiago Pereira interino 2023-2024) e das falas de abertura."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:02:33",
+   "processo": "não identificado na legenda",
+   "interessado": "Bruno de Camargo Penteado",
+   "assunto": "Recurso administrativo contra decisão de 1ª instância em auto de infração (lançamento de horas de voo inexistentes na CIV digital); apresentação de voto-vista do diretor Ricardo Catanant; multa e cassação de licenças em 1ª instância.",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "CIV digital",
+    "licença de piloto",
+    "regulação responsiva"
+   ],
+   "relator": "Rogério Benevides (ausente nesta sessão; voto proferido na 19ª reunião)",
+   "resultado": "Recurso conhecido; reforma da decisão: afastada a sanção restritiva de direitos (cassação) e mantida só a multa reduzida (voto-vista: R$ 18.751 com desconto de 50% do art. 28 da Res. 472; a legenda também cita R$ 1.705 para o resultado do relator). Aprovado por unanimidade.",
+   "unanime": true,
+   "resumo_voto": "Catanant diverge da fundamentação do relator (rejeita nulidade, prescrição e ne bis in idem), mas chega a resultado idêntico: afasta cassação, aplica multa com desconto de 50%; determina à SPL reforçar informação aos regulados sobre refazer horas sem afastar processos sancionadores.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "voto-vista: diverge da fundamentação, resultado igual ao do relator (afasta cassação, multa reduzida)",
+     "ts": "0:02:40",
+     "justificativa": "Infração é grave (horas falsas na CIV para licenças), mas considera conduta profissional posterior, manifestação da área técnica sobre refazer horas, regulação responsiva e art. 20 da LINDB; confessou a infração, cabe desconto de 50% do art. 28 da Res. 472.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o voto-vista (resultado idêntico ao do relator)",
+     "ts": "0:16:06",
+     "justificativa": "Acompanha a fundamentação do voto-vista; considera inadmissível a fraude em CIV, mas no caso concreto acompanha a retirada da sanção restritiva.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:16:46",
+     "justificativa": "Acompanha o voto-vista; resultado idêntico ao do relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:17:24",
+   "processo": "não identificado na legenda",
+   "interessado": "Potos Nunes Antunes (grafia da legenda)",
+   "assunto": "Recurso administrativo contra decisão de 1ª instância em auto de infração por cinco lançamentos inexatos na CIV (multa R$ 8.000 e suspensão de 40 dias).",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "CIV digital",
+    "licença de piloto"
+   ],
+   "relator": "Catanant",
+   "resultado": "Recurso conhecido; reforma: multa de R$ 5.600 e afastada sanção restritiva adicional. Aprovado por unanimidade.",
+   "unanime": true,
+   "resumo_voto": "Já houve suspensão de 40 dias no processo conexo; só falta 1 hora de voo noturno comprovada; adota dosimetria exponencial (art. 37-B da Res. 472) com 4 ocorrências, multa média de R$ 2.800 e fator 2 por atenuante = R$ 5.600.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova (reforma da decisão)",
+     "ts": "0:20:13",
+     "justificativa": "Gravidade da infração, mas sanção deve ser gradual e educativa (regulação responsiva, art. 20 LINDB); suspensão já aplicada no processo conexo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:29:16",
+     "justificativa": "",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:29:18",
+     "justificativa": "",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:30:16",
+   "processo": "não identificado na legenda",
+   "interessado": "ANAC / Direção Nacional de Aviação Civil do Uruguai; aeroporto de Rivera (Uruguai)",
+   "assunto": "Extrapauta: proposta de resolução com critérios para operacionalizar a binacionalização do aeroporto de Rivera (voos de empresas brasileiras equiparados a domésticos para fins de tarifas aeroportuárias).",
+   "tema": [
+    "regulação normativa (resolução)",
+    "tarifas aeroportuárias",
+    "aeroporto de Rivera / Uruguai",
+    "integração regional",
+    "consulta pública"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "Aprovada a resolução (termo 'empresas brasileiras exploradoras de serviços aéreos'), com recomendação à área técnica de estudar ampliação ao operador privado. Unanimidade.",
+   "unanime": true,
+   "resumo_voto": "Voos de empresas brasileiras entre território brasileiro e Rivera tratados como domésticos para tarifas; escopo abrange todos os aeroportos, concedidos ou não; ajuste após consulta pública (duas contribuições).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "0:37:51",
+     "justificativa": "Passo para integração regional e regionalização da aviação; mantém entendimento de que o escopo alcança todos os aeroportos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:37:56",
+     "justificativa": "Iniciativa positiva; pede que a área técnica estude ampliar o arcabouço aos serviços privados e a outros aeroportos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:39:08",
+     "justificativa": "Concorda com a ponderação de Luiz Ricardo; projeto piloto com potencial de ampliar conectividade e integração regional.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:41:04",
+   "processo": "contrato de concessão 001/ANAC/2011-SBSG (legenda cita 2012)",
+   "interessado": "Inframérica Concessionária do Aeroporto de São Gonçalo do Amarante S.A.; ACI do Brasil S.A.; Corporación América Airports",
+   "assunto": "Extrapauta: aditamento ao contrato de concessão para alterar a pessoa jurídica da concessionária por incorporação da Inframérica pela ACI do Brasil (mesmo grupo, sem mudança de controle).",
+   "tema": [
+    "aeroportos e concessões",
+    "aditamento contratual",
+    "reorganização societária",
+    "aeroporto de São Gonçalo do Amarante",
+    "seguros"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "Aprovado o termo aditivo, com eficácia condicionada ao arquivamento da incorporação na Junta Comercial. Unanimidade.",
+   "unanime": true,
+   "resumo_voto": "Mera reorganização interna; exige manutenção sem interrupção das apólices de seguro e qualificação da incorporadora conforme edital 1/2011; urgência alegada pela concessionária.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "0:47:31",
+     "justificativa": "Reorganização sem mudança de controle nem de capacidade operacional; requisitos atendidos conforme nota técnica da SRA.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:47:33",
+     "justificativa": "",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:47:41",
+     "justificativa": "",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: números de processo ausentes; nomes (Potos Nunes Antunes, Catan = Catanant) e valores incertos (R$ 18.751 vs R$ 1.705 no item 1).",
+  "Data: título do vídeo 2023-12-20; o presidente diz 19 de dezembro na abertura.",
+  "Item 1: relator Rogério Benevides (ausente justificado) votou na 19ª reunião; não há voto dele nesta sessão.",
+  "Os diretores usam 'Ricardo Catan' = Ricardo Catanant, nome canônico Catanant do config.",
+  "Presidente identificado como Tiago Pereira por inferência (confiança media); ts de seguidores aproximados."
+ ]
+}

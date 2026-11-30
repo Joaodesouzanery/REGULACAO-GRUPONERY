@@ -1,0 +1,80 @@
+{
+  "meta": {"video_id": "dnpTHjXP0zw", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "919", "data": "2024-10-29", "formato": "presencial/híbrido",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente)",
+    "diretores_presentes": ["Veronica Sánchez", "Filipe Sampaio", "Marcelo Medeiros", "Nazareno Araújo", "Ana Carolina Argolo"],
+    "ausentes": [],
+    "observacoes": ["Reunião Deliberativa Ordinária (título do vídeo: 919ª; na fala de abertura a legenda diz 83 e ata da reunião 982, provável erro de legenda).", "Comunicados: prazo até 11/11 para municípios complementarem informações sobre a NR1 de resíduos sólidos urbanos; homenagem ao Dia do Servidor Público.", "4 itens deliberados; item 2 aprovado por 4 votos a 1; demais unânimes.", "Marcelo Medeiros é tratado como diretor interino no item 2."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:27:30",
+      "processo": "02501.000319/2022", "interessado": "ANEEL (PCH Carrapatos, rio Pardo, Caconde/SP)",
+      "assunto": "Declaração de reserva de disponibilidade hídrica (DRDH) em nome da ANEEL para o aproveitamento hidrelétrico PCH Carrapatos, rio Pardo, município de Caconde (SP)",
+      "tema": ["outorga", "reserva de disponibilidade hídrica", "energia hidrelétrica (PCH)"],
+      "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relator favorável com condicionantes na DRDH: vazão mínima a jusante de 20,26 m3/s (Q95) durante operação e enchimento, realocação de infraestruturas e propriedades afetadas por cheias, favorecer passagem de sedimentos, monitoramento e vazões de usos consuntivos a montante; matéria não requer oitiva da PFA.",
+      "votos": [
+        {"diretor": "Filipe Sampaio", "voto": "relator, aprova", "ts": "0:40:10", "justificativa": "fundamento nas manifestações das áreas técnicas; condicionantes de vazão mínima, remanso e sedimentos", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "de acordo com o relator", "ts": "0:40:16", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "de acordo, acompanha o relator", "ts": "0:40:20", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:40:23", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator (presidente da sessão, não verbalizado)", "ts": "0:40:30", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:40:45",
+      "processo": "02501.000161/2024", "interessado": "SRE/SHS (área técnica da ANA)",
+      "assunto": "Relatório de avaliação das contribuições (consulta interna 5/2024 e consulta pública 3/2024) e minuta de resolução com diretrizes, critérios e procedimentos para definição de classe transitória de qualidade da água em trechos não enquadrados de corpos d'água da União, em outorgas de lançamento de efluentes de ETE",
+      "tema": ["outorga", "enquadramento / classe transitória de qualidade da água", "esgotamento sanitário", "regulação normativa", "consulta pública"],
+      "relator": "Filipe Sampaio", "resultado": "aprovado por 4 votos favoráveis e 1 contrário",
+      "resumo_voto": "Relator favorável, ajustando redação do par. 2º do art. 3º (proposição de classe transitória pelo usuário sob orientação da ANA) e suprimindo o art. 13 (reequilíbrio econômico-financeiro), conforme sugestões de Marcelo Medeiros. Resolução aprovada por 4 a 1; legenda não permite identificar o voto contrário.",
+      "votos": [
+        {"diretor": "Filipe Sampaio", "voto": "relator, aprova com ajustes (par. 2º do art. 3º e retirada do art. 13)", "ts": "0:56:40", "justificativa": "fundamento nas manifestações das áreas técnicas, incorporando as sugestões de redação", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "de acordo com o relator; propôs alterações", "ts": "0:57:10", "justificativa": "propôs clarear que a classe transitória é solicitada pelo usuário e suprimir o art. 13: seria norma de referência de saneamento dentro de norma geral de recursos hídricos, reequilíbrio já protegido em lei e risco de parecer comando a relação que a ANA não regula", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "não identificado (trecho ininteligível; menciona segurança hídrica e jurídica)", "ts": "0:57:15", "justificativa": "fala sobre impactos e maior segurança hídrica e jurídica na implementação", "confianca": "baixa"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:57:40", "justificativa": "ainda há passos a dar na matéria, em atos subsequentes com rigor", "confianca": "media"},
+        {"diretor": "Veronica Sánchez", "voto": "não identificado (um voto contrário não atribuído pela legenda; presidente comentou a limitação de atuação da ANA e a norma de referência)", "ts": "0:57:45", "justificativa": "destacou o zelo com os limites de atuação da ANA entre normas de referência de saneamento e regras do setor, e a classe transitória para evitar lançamento de esgoto in natura", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:58:34",
+      "processo": "02501.000590/2006", "interessado": "Associação dos Irrigantes do Médio Pardo (sustentação oral de Ivan Marcos de Oliveira Pacheco); bacia do rio Pardo (MG/BA), reservatório Machado Mineiro",
+      "assunto": "Ato normativo para implementar sandbox regulatório de outorga com gestão compartilhada (OGC) no sistema hídrico do Médio Pardo, por 5 anos",
+      "tema": ["outorga", "sandbox regulatório", "irrigação", "regulação normativa", "inovação regulatória"],
+      "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relator favorável ao sandbox da OGC no Médio Pardo: realoca volumes ociosos entre usuários, com cláusula redistributiva, monitoramento e gatilhos de suspensão; sem AIR/consulta pública por ser sandbox, com parecer da Procuradoria favorável. Sustentação oral da associação de irrigantes foi favorável.",
+      "votos": [
+        {"diretor": "Filipe Sampaio", "voto": "relator, aprova", "ts": "1:29:00", "justificativa": "inovação fruto de observação local, amplia benefícios e acesso a recursos hídricos, maturidade dos usuários", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "de acordo com o relator", "ts": "1:29:40", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha o relator", "ts": "1:29:44", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "1:29:48", "justificativa": "parabenizou relator e SRE pelas inovações (OGP, OGC) e destacou preocupações mapeadas com cuidado", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator (proclamou a aprovação)", "ts": "1:29:55", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4", "ts": "1:31:19",
+      "processo": "02501.005238/2024", "interessado": "Ministério da Integração e do Desenvolvimento Regional (MDR) / PISF",
+      "assunto": "Modelo de minuta de contrato de prestação de serviço de adução de água bruta do Projeto de Integração do Rio São Francisco (PISF), art. 25 da Resolução ANA 168/2023",
+      "tema": ["PISF", "adução de água bruta", "contrato", "regulação de serviços", "outorga"],
+      "relator": "Nazareno Araújo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relator favorável: minuta atende ao conteúdo mínimo da Res. 168/2023 e ao Decreto 5.995/2006; PFA sem óbice (parecer 236/2024); vigência de 20 anos acompanha a da outorga, sem aditivo na renovação.",
+      "votos": [
+        {"diretor": "Nazareno Araújo", "voto": "relator, aprova", "ts": "1:42:00", "justificativa": "minuta fruto de longa negociação, avanço para a sustentabilidade financeira e operação comercial do PISF", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "acompanha o relator", "ts": "1:45:30", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "1:45:34", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "1:45:38", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator (perguntou sobre vigência do contrato vs outorga; aprovou)", "ts": "1:45:45", "justificativa": "dúvida sobre alinhar o prazo do contrato ao da outorga renovada; confirmado pelo relator", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeada na legenda: atribuída a Veronica Sánchez (Diretora-Presidente, mandato 2022-04-13 a 2026-01-15, conforme mandatos.json); a fala do irrigante cita «diretora Presidente Verônica Rios». Votos dela são inferidos, confiança media/baixa.",
+    "Item 2: resultado 4 a 1, mas a legenda não identifica o voto contrário; votos de Nazareno Araújo e Veronica Sánchez ficam não identificados.",
+    "Minutos de votos dos seguidores são aproximados; item 1 e outros números de processo e de resoluções vêm de legenda automática e podem estar errados (ex.: 109 contribuições aproveitadas citadas contra total de 104).",
+    "Número da reunião na abertura (83 e ata 982) incoerente; adotado 919 pelo título e fala de encerramento.",
+    "Marcelo Medeiros referido como diretor interino/substituto; presente."
+  ]
+}

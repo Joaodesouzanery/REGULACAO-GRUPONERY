@@ -1,0 +1,80 @@
+{
+  "meta": {"video_id": "Rr8E8Lbyn_Q", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "10ª Reunião Deliberativa", "data": "2024-07-09", "formato": "videoconferência",
+    "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente substituto)",
+    "diretores_presentes": ["Tiago Pereira", "Luiz Ricardo", "Benevides"],
+    "ausentes": [],
+    "observacoes": ["Início 15h11, encerramento 16h18 de 09/07/2024.", "4 itens de pauta mais 1 extrapauta (referendo). Item 2 teve pedido de vista de Luiz Ricardo.", "Durante o item 4 houve queda de conexão de Benevides, retomada em seguida."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:02:42", "processo": "", "interessado": "SIA (Superintendência de Infraestrutura Aeroportuária)",
+      "assunto": "Proposta de emenda aos RBAC 153 e 154 e edição da IS 154-001 (metodologia ACR-PCR de resistência de pavimentos, RESA de 30 m, aplicabilidade a aeródromos de uso público) e ato normativo com cronograma de divulgação da resistência de pavimentos",
+      "tema": ["regulação normativa", "infraestrutura aeroportuária", "segurança operacional", "RBAC 153/154", "ALS cat I / isenções"],
+      "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova as emendas; prazo para ACR-PCR ampliado para novembro de 2025 (aeródromos internacionais e classes 3 e 4), validade de ensaios de 3 para 5 anos, RESA de 30 m para pistas visuais código 1 ou 2; requisito de ALS cat I desmembrado, com pedido de material orientativo sobre interpretação do requisito e tratamento individual de casos de impraticabilidade.",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "relator, aprova", "ts": "0:18:30", "justificativa": "prazos compatíveis com a realidade do mercado; harmonização internacional da RESA; solicita à área técnica manual orientativo sobre ALS, pois isenção temporária não é a forma adequada para o problema", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:19:11", "justificativa": "parabeniza o relator e a área técnica pelo tratamento do ALS; pede manual claro para operadores aeroportuários", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:20:03", "justificativa": "apoia os votos; sugere que o manual seja elaborado em coordenação também com o DECEA", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:20:54", "processo": "", "interessado": "SPL (Superintendência de Padrões Operacionais)",
+      "assunto": "Proposta de emenda 16 ao RBAC 61 (flexibilização do prazo de treinamento em simulador para manutenção de habilitações de tipo na aviação geral, RBAC 91; programa Voo Simples)",
+      "tema": ["regulação normativa", "aviação geral", "habilitação de pilotos", "RBAC 61", "Voo Simples"],
+      "relator": "Tiago Pereira", "resultado": "pedido de vista (Luiz Ricardo); sem deliberação final na sessão",
+      "resumo_voto": "Relator vota pela aprovação com ajuste para manter explicitamente a CIV digital como método aceitável de comprovação de experiência recente, admitindo o diário de bordo eletrônico (EDB) de forma complementar.",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "relator, aprova com ajustes", "ts": "0:27:03", "justificativa": "compartilhamento de dados do EDB com a ANAC ainda não suficientemente maduro; CIV digital permanece essencial por ora", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "pede vista", "ts": "0:27:28", "justificativa": "quer analisar mais a fundo o item 61.215 (prorrogação do treinamento em simulador) e as contribuições da consulta pública", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "não votou (vista concedida)", "ts": "0:27:56", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:28:11", "processo": "", "interessado": "Eden Nei Gama e Roberta Regina Carneiro (sócios da extinta LMAX Escola de Aviação Civil Ltda)",
+      "assunto": "Recurso administrativo contra decisão de segunda instância em auto de infração (operação de aeronave sem cumprir inspeções do programa de manutenção), com redirecionamento da cobrança aos sócios; multa de R$ 17.874,29",
+      "tema": ["fiscalização e sanções", "recursos administrativos", "auto de infração", "redirecionamento aos sócios / dissolução irregular"],
+      "relator": "Benevides", "resultado": "aprovado por unanimidade (recurso conhecido, provimento negado)",
+      "resumo_voto": "Afasta prescrição; mantém a multa; dissolução da empresa considerada irregular por existirem débitos constituídos antes da liquidação, o que justifica a responsabilização dos sócios (LC 123 e parecer da PFE).",
+      "votos": [
+        {"diretor": "Benevides", "voto": "relator, nega provimento", "ts": "0:39:24", "justificativa": "dissolução irregular basta para responsabilizar os sócios, sem necessidade de provar dolo; contraditório garantido em todas as etapas", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:39:59", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:40:05", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:40:09", "processo": "", "interessado": "Infra Operações Aeroportuárias Farol de São Tomé S.A. (concessionária do heliporto de São Tomé, Campos dos Goytacazes); Marlin Azul Comércio e Transporte de Petróleo e Derivados Ltda; Beta Combustíveis S.A.",
+      "assunto": "Recurso da concessionária contra decisão da SRA (despacho decisório 2/2024) que determinou desmembrar área do sítio aeroportuário para novo parque de abastecimento de aeronaves (PAA) e contratar a Marlin Azul em condições equivalentes à incumbente (Resolução 302)",
+      "tema": ["serviços auxiliares aeroportuários", "acesso a áreas aeroportuárias", "concorrência", "recursos administrativos", "Resolução 302", "heliporto de São Tomé"],
+      "relator": "Luiz Ricardo", "resultado": "aprovado por unanimidade (recurso conhecido, provimento negado)",
+      "resumo_voto": "Nega provimento e mantém a decisão da SRA em todos os termos; devolve os autos para cumprimento imediato, extinto o efeito suspensivo. Rejeita conflito de competência com município e CADE, falta de áreas e inviabilidade econômica; recorrente não demonstrou que a exclusividade atende ao interesse público.",
+      "votos": [
+        {"diretor": "Luiz Ricardo", "voto": "relator, nega provimento", "ts": "1:00:00", "justificativa": "operador deve provar a impossibilidade de alocar área; a norma de livre acesso impede práticas discriminatórias; não houve proposta alternativa consensual da concessionária", "confianca": "media"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "1:04:38", "justificativa": "tema complexo; não ficou demonstrado o interesse público da exclusividade; ampla defesa assegurada e processo já maduro para decisão", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "1:05:28", "justificativa": "concorda integralmente com o voto do relator", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "extrapauta", "ts": "1:06:18", "processo": "", "interessado": "Exise Foundation (grafia incerta)",
+      "assunto": "Referendo da decisão 673 de 04/07/2024, que deferiu isenção temporária do cumprimento de requisitos do RBAC Especial 94, proferida por Ricardo Catanant como Diretor-Presidente em exercício",
+      "tema": ["isenção temporária", "RBAC Especial 94", "referendo", "extrapauta"],
+      "relator": "Tiago Pereira", "resultado": "referendado por unanimidade",
+      "resumo_voto": "Colegiado ratifica a decisão 673/2024 do diretor Catanant.",
+      "votos": [
+        {"diretor": "Luiz Ricardo", "voto": "ratifica a decisão", "ts": "1:08:12", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "ratifica a decisão", "ts": "1:08:25", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "ratifica a decisão", "ts": "1:08:35", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: números de processo não aparecem na transcrição; campo processo vazio.",
+    "Luiz Ricardo Nascimento e Rogério Benevides mapeados para Luiz Ricardo e Benevides (lista do config). Ricardo Catanant mapeado como Catanant (não presente na sessão).",
+    "Tiago Pereira identificado como Diretor-Presidente substituto pela fala do relatório (relator do item 1) e nota_presidente do config; presidente_da_sessao com confiança media.",
+    "Minutos de quem acompanha o relator são aproximados; ts do voto de Luiz Ricardo no item 4 estimado.",
+    "Nome da interessada do extrapauta (Exise Foundation) incerto. Valores (R$ 17.874,29) e numeração de resoluções podem estar errados na legenda."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "meta": {"video_id": "ZizrE_GKyyY", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "11", "data": "2024-07-30", "formato": "presencial",
+    "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente)",
+    "diretores_presentes": ["Tiago Pereira", "Luiz Ricardo", "Benevides", "Catanant"],
+    "ausentes": [],
+    "observacoes": ["11ª Reunião Deliberativa de 2024. A fala de abertura cita 30 de julho; a data do vídeo (upload) é 31/07/2024.", "Dois itens: um retirado de pauta com renovação de prazo e um recurso administrativo de multa/cassação julgado por unanimidade."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:03:26",
+      "processo": "", "interessado": "Icara e Turismo Táxi Aéreo (nome incerto na legenda)",
+      "assunto": "Recurso administrativo contra decisão de segunda instância em julgamento de auto de infração",
+      "tema": ["recursos administrativos", "fiscalização e sanções"],
+      "relator": "Tiago Pereira",
+      "resultado": "retirado de pauta com renovação de prazo por 30 dias",
+      "resumo_voto": "O relator pediu a retirada de pauta para avaliar um ponto específico e trazer o processo de volta com renovação de prazo por 30 dias; sem objeção dos demais diretores.",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "pede retirada de pauta", "ts": "0:03:50", "justificativa": "Solicitou retirada de pauta para avaliar um ponto específico, com renovação do prazo por 30 dias.", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:04:19",
+      "processo": "", "interessado": "Gabriel Dias Maciel (piloto)",
+      "assunto": "Recurso administrativo contra decisão de primeira instância em auto de infração por 41 lançamentos irregulares de voo na CIV (134h21min), com multa e cassação de licenças",
+      "tema": ["recursos administrativos", "fiscalização e sanções", "licenças de pilotos", "regulação responsiva"],
+      "relator": "Luiz Ricardo",
+      "resultado": "provimento parcial do recurso; multa de R$ 10.958,63 (já com 50% de desconto) e suspensão de todas as licenças e habilitações por 20 dias, em lugar da cassação; aprovado por unanimidade",
+      "resumo_voto": "Mantém o desconto de 50% do arbitramento sumário, afasta a atenuante de exclusão dos registros (feita após cautelar), mas afasta a cassação por desproporcional, com base na regulação responsiva: primeira providência contra o autuado, reconhecimento da autoria, nova licença verificada sem irregularidade pela área técnica. Aplica suspensão de 20 dias.",
+      "votos": [
+        {"diretor": "Luiz Ricardo", "voto": "relator, provimento parcial", "ts": "0:09:06", "justificativa": "Reforma a decisão: multa com desconto de 50% e suspensão de 20 dias no lugar da cassação, pela postura colaborativa do autuado e regulação responsiva (art. 35, par. 2, da Res. 472).", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:18:50", "justificativa": "Acompanhou o relator.", "confianca": "media"},
+        {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:18:58", "justificativa": "Acompanhou o relator.", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:19:00", "justificativa": "Voto do presidente da sessão, inferido pela proclamação de unanimidade; não dito explicitamente.", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": ["Item 1 (Icara e Turismo Táxi Aéreo), retirado pelo relator Tiago Pereira com renovação de prazo por 30 dias"],
+  "limites_da_analise": [
+    "Presidente não nomeado na legenda; a abertura soa como Tiago Pereira (Diretor-Presidente), também identificado como relator do item 1. Inferência.",
+    "Nomes na legenda: «Rogério Benevides» e «Ricardo Catan» mapeados para Benevides e Catanant da lista da agência.",
+    "Número de processo não citado na fala; interessado do item 1 incerto («Icara e Turismo Táxi Aéreo LTVA»).",
+    "Votos de Benevides, Catanant e do presidente são aproximados; o voto do presidente não foi dito explicitamente.",
+    "Valores e números de resolução vêm de legenda automática e podem conter erros (multa inicial de 1ª instância, 8.223,63 e 16.447,27 na legenda)."
+  ]
+}

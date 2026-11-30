@@ -1,0 +1,63 @@
+{
+  "meta": {"video_id": "JBhTPoAZzOY", "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados para quem só acompanha", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "18", "data": "2023-11-21", "formato": "presencial (interessado e advogado por videoconferência/presença na sessão)",
+    "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente substituto)",
+    "diretores_presentes": ["Tiago Pereira", "Benevides", "Luiz Ricardo", "Catanant"],
+    "ausentes": ["Diretor-Presidente titular (ausência justificada)"],
+    "observacoes": ["Sessão de cerca de 1h20; 3 itens: 1 retirado de pauta por pedido de vista, 2 deliberados.", "Item 1 teve sustentação oral do próprio interessado; item 2 do advogado William Melo."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:03:35",
+      "processo": "não informado", "interessado": "Bruno de Camargo Penteado (piloto)",
+      "assunto": "Recurso administrativo contra decisão de primeira instância em auto de infração por lançamento indevido de horas de voo na CIV Digital (cassação de licenças e habilitações, multa reduzida; Azul Linhas Aéreas empregadora)",
+      "tema": ["fiscalização e sanções", "recursos administrativos", "fraude em CIV / horas de voo", "licenças de pilotos"],
+      "relator": "Benevides", "resultado": "retirado de pauta por pedido de vista do relator",
+      "resumo_voto": "Após leitura do relatório e sustentação oral do piloto (pediu proporcionalidade e vista), Tiago Pereira e Luiz Ricardo destacaram o efeito sistêmico da fraude; o relator Benevides pediu vista e retirada de pauta para aprofundar o caso e a Presidência concordou, pedindo celeridade.",
+      "votos": [
+        {"diretor": "Benevides", "voto": "relator, pede vista e retirada de pauta", "ts": "0:37:02", "justificativa": "considerar o conjunto de fatos trazido na sustentação para decisão mais adequada possível", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "concorda com a retirada de pauta", "ts": "0:37:42", "justificativa": "pediu que o tema seja tratado o mais rápido possível; destacou o efeito sistêmico da fraude e a quebra de confiança do sistema", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "sem voto; manifestação sobre o rito", "ts": "0:35:00", "justificativa": "garantiu que o processo é bem estudado; fraude em CIV não será tolerada no sistema", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:38:22",
+      "processo": "não informado (auto de infração 169/2021)", "interessado": "Mateus Cavalcante Tigre (piloto; Gol Linhas Aéreas)",
+      "assunto": "Recurso administrativo: 153 lançamentos fraudulentos de voos na CIV (cerca de 286h36); primeira instância aplicou multa de R$ 23.396 e cassação das habilitações",
+      "tema": ["fiscalização e sanções", "recursos administrativos", "fraude em CIV / horas de voo", "regulação responsiva"],
+      "relator": "Luiz Ricardo", "resultado": "recurso conhecido; multa mantida; cassação afastada e substituída por suspensão de 20 dias",
+      "resumo_voto": "Horas irregulares não foram usadas para obter licenças nem requisito de experiência (caso semelhante ao processo 65009); cassação afastada e substituída por suspensão de 20 dias (base 60 dias menos 40 por duas atenuantes); sem desconto da suspensão cautelar; multa mantida pela dosimetria de decaimento exponencial.",
+      "votos": [
+        {"diretor": "Luiz Ricardo", "voto": "relator, conhece; mantém multa; troca cassação por suspensão de 20 dias", "ts": "0:59:48", "justificativa": "fundamentação da cassação insuficiente pois as horas não serviram para obter licença; suspensão mais adequada; manteve a gravidade da conduta", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "1:09:15", "justificativa": "vantagens obtidas e reenquadramento de cassação para suspensão, mantendo a multa", "confianca": "alta"},
+        {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "1:09:38", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "1:09:50", "justificativa": "não identificado trecho explícito; voto do presidente da sessão inferido", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "3", "ts": "1:10:15",
+      "processo": "não informado (nota técnica 52/2023 da SPO)", "interessado": "Aeroclube de Voo a Vela do CTA",
+      "assunto": "Pedido de isenção do RBAC 91 (item 91.207(a)(5), transmissores localizadores de emergência) para planadores; proposta de emenda ao RBAC 91 enviada a processo apartado",
+      "tema": ["regulação normativa", "isenção de requisito", "RBAC 91", "planadores / aeroclubes", "seguranca_certificacao"],
+      "relator": "Luiz Ricardo", "resultado": "aprovado: isenção parcial deferida; emenda ao RBAC 91 em processo administrativo apartado",
+      "resumo_voto": "Deferimento parcial para planadores em treinamento local e monoplace; negada a parte de biplace fora de treinamento e aviões rebocadores, com determinação à área técnica de aprofundar na revisão do RBAC 91; alteração do 91.207 não dispensa AIR, consulta pública e análise da procuradoria (IN 154/2020).",
+      "votos": [
+        {"diretor": "Luiz Ricardo", "voto": "relator, defere parcialmente a isenção", "ts": "1:12:47", "justificativa": "área técnica favorável; revisão normativa deve seguir rito próprio (AIR, consulta pública)", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "1:19:30", "confianca": "media"},
+        {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "1:19:47", "justificativa": "ressaltou que o ideal é alterar o requisito para abarcar todas as aeronaves e demais interessados", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "de acordo, acompanha o relator", "ts": "1:20:20", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "1", "processo": "Bruno de Camargo Penteado", "motivo": "pedido de vista do relator Benevides após sustentação oral"}
+  ],
+  "limites_da_analise": [
+    "Data: título do vídeo indica 22/11/2023, mas a abertura fala em 21 de novembro; adotada 21/11/2023.",
+    "Presidente da sessão: Tiago Pereira como Diretor-Presidente substituto, citado na abertura; voto atribuído com confianca media.",
+    "Nomes na legenda: Benevides (Rogério Benevides), Catanant (Ricardo Catanant), Luiz Ricardo (Nascimento); a atribuição de falantes a Catanant no item 1 e 2 é inferida.",
+    "Item 2: votos de Catanant e Tiago Pereira não são audíveis na legenda; só Benevides votou explicitamente; os demais inferidos como acompanhando (confianca baixa/media).",
+    "Item 1: números do processo e valores aproximados pela legenda automática."
+  ]
+}

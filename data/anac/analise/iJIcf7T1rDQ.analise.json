@@ -1,0 +1,169 @@
+{
+ "meta": {
+  "video_id": "iJIcf7T1rDQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "16",
+  "data": "2024-10-25",
+  "formato": "presencial/videoconferência (não esclarecido)",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente interino)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Mariana Altoé",
+   "Luiz Ricardo",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "16ª Reunião Deliberativa de 2024; 3 itens deliberados. Na abertura fala-se em 24 de outubro; data do vídeo/título: 25/10/2024.",
+   "Encerrada às 10:48."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:02:26",
+   "processo": "Contrato de concessão 003/ANAC/2012 (SBKP)",
+   "interessado": "Aeroportos Brasil Viracopos S.A. (ABV)",
+   "assunto": "Cálculo da indenização por investimentos em bens reversíveis não amortizados no processo de relicitação do Aeroporto Internacional de Viracopos (Campinas)",
+   "tema": [
+    "aeroportos e concessões",
+    "relicitação",
+    "indenização de bens reversíveis",
+    "Viracopos (Campinas)",
+    "TCU"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovou o cálculo da SRA, com montante de cerca de R$ 2,459 bilhões (data-base 31/12/2022; valor lido pela legenda de forma imprecisa), rejeitou a perícia pedida pela concessionária por considerar desnecessária, adotou as análises técnicas da SRA e determinou notificação da concessionária, atualização dos cálculos, contratação de auditoria independente e envio ao TCU. Autos redistribuídos ao relator após fim do mandato do diretor Rogério Benevides.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova o cálculo da indenização",
+     "ts": "0:15:21",
+     "confianca": "alta",
+     "justificativa": "Procedimentos conformes à Lei 13.448/2017, Decreto 9.957/2019 e Resolução ANAC 533/2019; perícia desnecessária pois a agência tem corpo técnico qualificado; adota as análises da SRA como razão de decidir."
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "voto": "acompanha o relator",
+     "ts": "0:16:16",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:16:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:16:23",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:16:41",
+   "processo": "Processo administrativo sancionador (autos de infração de 05/07/2023)",
+   "interessado": "Alisson Perez Maia",
+   "assunto": "Recurso administrativo contra decisão de primeira instância que aplicou multa e cassação de licenças de piloto por lançamentos irregulares de horas de voo na CIV Digital e declaração de instrução falsa",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "segurança da aviação civil",
+    "licenças de pilotos",
+    "fraude em horas de voo"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "recurso conhecido e desprovido; decisão de primeira instância mantida; aprovado por unanimidade (3 votos, com impedimento de Mariana Altoé)",
+   "resumo_voto": "Comprovado que cerca de 90% das horas exigidas não foram voadas e a declaração de instrução era falsa; rejeitada a alegação de inexperiência, pois os lançamentos usaram login e senha pessoais; rejeitada a prescrição; cassação de todas as licenças e habilitações mantida, e a dosimetria da multa também.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, nega provimento ao recurso",
+     "ts": "0:29:57",
+     "confianca": "alta",
+     "justificativa": "Fraude atinge a relação de confiança entre regulador e regulado e a segurança da aviação civil; a penalidade pode abarcar todas as licenças do infrator; caso gravíssimo."
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "voto": "declara-se impedida",
+     "ts": "0:30:05",
+     "confianca": "alta",
+     "justificativa": "Processo instaurado e instruído na SPL quando era titular da unidade; impedimento nos termos do art. 20 da IN 166."
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:30:31",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:30:33",
+     "confianca": "media",
+     "justificativa": "Inferido: presidente da sessão, vota por último."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:30:49",
+   "processo": "não identificado",
+   "interessado": "SPO / SAF (área técnica)",
+   "assunto": "Proposta de resolução que fixa interpretação sobre o recolhimento de TFAC em processos de certificação (RBAC 121 e 135) iniciados antes da vigência da Resolução 653/2021",
+   "tema": [
+    "taxas de fiscalização (TFAC)",
+    "regulação normativa",
+    "certificação",
+    "casos omissos"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Em regra a TFAC deve corresponder ao serviço prestado; para casos em que já foi recolhida a etapa mais expressiva no modelo anterior, a cobrança complementar se dá no nível de complexidade imediatamente inferior do anexo da Res. 653/2021, desde que o valor não seja inferior ao da tabela vigente. Acolhe a proposta da SPO após diligência.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, aprova a proposta da área técnica",
+     "ts": "0:39:32",
+     "confianca": "alta",
+     "justificativa": "Proporcionalidade entre o valor cobrado e a atividade estatal; sem nova cobrança pelo mesmo fato gerador já ocorrido; competência da Diretoria para casos omissos."
+    },
+    {
+     "diretor": "Mariana Altoé",
+     "voto": "acompanha o relator",
+     "ts": "0:39:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:40:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:40:02",
+     "confianca": "media",
+     "justificativa": "Inferido: presidente da sessão, vota por último."
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Nome do presidente da sessão não aparece na legenda; inferido como Tiago Pereira (Diretor-Presidente interino em 2024, relator do item 1 e quem conduz a votação).",
+  "Número do processo dos itens 2 e 3 ilegível na legenda; item 3 sem número.",
+  "Valores e números da legenda automática são incertos (indenização lida como 2.459.127.094,75).",
+  "O voto de Tiago Pereira nos itens 2 e 3 é a fala «Eu também acompanho» após os demais.",
+  "Rogério Benevides citado apenas como ex-diretor (mandato encerrado em 07/08/2024), não votou.",
+  "Data: a fala de abertura diz 24 de outubro; o título e o upload dizem 25/10/2024."
+ ]
+}

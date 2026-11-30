@@ -1,0 +1,60 @@
+{
+  "meta": {"video_id": "GWb8wSUPW6c", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "926", "data": "2025-01-30", "formato": "presencial/híbrido (não informado)",
+    "presidente_da_sessao": "Ana Carolina Argolo (Diretora-Presidente)",
+    "diretores_presentes": ["Ana Carolina Argolo", "Marco Neves", "Marcelo Medeiros", "Nazareno Araújo"],
+    "ausentes": [],
+    "observacoes": ["Reunião deliberativa ordinária 926, em 30/01/2025 (cabeçalho do vídeo traz 31/01). Ata da 925 (14/01) aprovada. Sem itens extrapauta nem sustentação oral. 3 itens, todos aprovados por unanimidade.", "Debate conexo no item 3: Marcelo Medeiros e Ana Carolina Argolo alertam para o prazo do leilão de reserva de capacidade (até 16/02; meta interna 14/02); dos 9 empreendimentos, 4 já recebidos, faltam 5 por dependerem de informações de terceiros."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:13:44",
+      "processo": "02100.005052/2024", "interessado": "Governo do Estado da Bahia / Companhia de Engenharia Hídrica e de Saneamento da Bahia (CERB; legenda: serb)",
+      "assunto": "Certificado de Avaliação da Sustentabilidade da Obra Hídrica (CERTOH) da barragem Rio da Caixa, rio Paramirim, município de Rio do Pires (BA)",
+      "tema": ["CERTOH / sustentabilidade de obra hídrica", "barragem", "segurança hídrica", "abastecimento de água"],
+      "relator": "Marco Neves", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relator favorável à emissão do certificado: obra com recursos da União (termo de compromisso com o MDR, valor superior a 10 milhões), CERB responsável por operação e manutenção com recursos previstos, outorga do Inema, monitoramento previsto; parecer técnico 1/2025 e parecer jurídico da PFE favoráveis.",
+      "votos": [
+        {"diretor": "Marco Neves", "voto": "relator, aprova emissão do certificado", "ts": "0:30:00", "justificativa": "documentação atendida, sustentabilidade operacional e hídrica demonstradas, parecer jurídico favorável", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha o relator", "ts": "0:30:20", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "acompanha o relator", "ts": "0:30:25", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator (presidente da sessão; declara aprovado)", "ts": "0:30:29", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:30:47",
+      "processo": "02501.003961/2024", "interessado": "Mateus Supermercados S.A.",
+      "assunto": "Outorga de direito de uso de recursos hídricos de domínio da União para lançamento de efluente tratado no rio Espinharas, município de Patos (PB)",
+      "tema": ["outorga", "lançamento de efluentes", "rio intermitente / semiárido"],
+      "relator": "Marco Neves", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relator favorável à outorga por 10 anos, com base no parecer técnico de análise 1740/2024 da SRE; rio intermitente sem vazão de referência, sem balanço hídrico; PFE não precisou ser ouvida (art. 24 da Res. 1938/2017).",
+      "votos": [
+        {"diretor": "Marco Neves", "voto": "relator, aprova", "ts": "0:36:40", "justificativa": "fundamento nas manifestações das áreas técnicas competentes", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha o relator", "ts": "0:37:30", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "acompanha o relator", "ts": "0:37:36", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator (presidente da sessão; declara aprovado)", "ts": "0:37:40", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:37:46",
+      "processo": "02501.000835/2019 (número parcial na legenda)", "interessado": "Copel Geração e Transmissão S.A.",
+      "assunto": "Alteração de outorga da UHE Governador Ney Aminthas de Barros Braga (Segredo), rio Iguaçu, Reserva do Iguaçu e Mangueirinha (PR): vazão máxima turbinada de 1.400 para 2.853 m3/s (repotenciação de 1.260 para cerca de 2.526 MW) e vigência até 2054, para o leilão de reserva de capacidade 2025",
+      "tema": ["outorga", "setor elétrico / hidrelétrica", "repotenciação", "leilão de reserva de capacidade", "operação em cascata"],
+      "relator": "Marco Neves", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relator favorável: viabilidade hidráulica confirmada por SOE e ONS, recomendações acatadas, vazão de 2.853 m3/s só vale após aditivo ao contrato de concessão (mantém 1.400 se não houver êxito no leilão); impacto socioambiental baixo por usar estruturas existentes.",
+      "votos": [
+        {"diretor": "Marco Neves", "voto": "relator, aprova", "ts": "0:55:00", "justificativa": "importância dos empreendimentos para ampliar a oferta de energia na ponta, baixo impacto socioambiental, menor acionamento de termelétricas, cláusula cobrindo caso sem êxito no leilão", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha o relator", "ts": "0:55:36", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "acompanha o relator", "ts": "0:55:42", "justificativa": "antes do voto alertou para o prazo curto do leilão (até 16/02) e para informações pendentes de outros órgãos", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator (presidente da sessão; declara aprovado)", "ts": "0:55:45", "justificativa": "destacou o esforço interno para cumprir o prazo do leilão e processos parados aguardando outros órgãos", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão: a legenda não a nomeia no cabeçalho, mas Marcelo Medeiros se dirige à «diretora Presidente Ana Carolina»; voto dela atribuído com confiança media (declara o resultado após os demais).",
+    "ts de itens e votos de quem só acompanha são aproximados; minutos de votos derivados da transcrição com margem de cerca de 1 minuto.",
+    "Legenda automática: nomes (CERB grafado serb/sbia; Ney Aminthas), números de processo e valores podem estar errados. Número do processo do item 3 incompleto na legenda."
+  ]
+}

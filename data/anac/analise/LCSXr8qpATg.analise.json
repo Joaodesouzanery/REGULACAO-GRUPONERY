@@ -1,0 +1,297 @@
+{
+ "meta": {
+  "video_id": "LCSXr8qpATg",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "17",
+  "data": "2023-11-14",
+  "formato": "presencial/híbrido (não explícito)",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Luiz Ricardo",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Iniciada às 14h05 e encerrada às 15h09 (fala de encerramento).",
+   "6 itens (dois julgados em bloco); item 1 com voto-vista de Tiago Pereira; itens 1, 2 e 3 decididos por 3 a 1."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:03:04",
+   "processo": "0063 7737 2022 47 (auto de infração 2724/2022)",
+   "interessado": "Luiz Felipe Antunes da Silva Alves (aeronauta)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância em auto de infração (registros em CIV digital em desconformidade com diário de bordo); apresentação de voto-vista, julgado em bloco com o item 2",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "aeronauta / licença de piloto",
+    "CIV digital"
+   ],
+   "relator": "Ricardo Catanant (voto-vista: Tiago Pereira)",
+   "resultado": "voto-vista aprovado por maioria (3 a 1): recurso provido, afastadas multa e suspensão",
+   "resumo_voto": "Relator original (Catanant) mantinha multa cumulada com cassação; voto-vista de Pereira deu provimento ao recurso, afastando multa e suspensão, por ausência de materialidade e ausência de má-fé, seguindo precedente de voto de Luiz Ricardo (nov/2022); determinou retificar registros da CIV.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "voto-vista: provimento ao recurso",
+     "ts": "0:09:20",
+     "justificativa": "afasta infrações por ausência de indícios de materialidade; voos efetivamente ocorridos conforme sistema DECOLAGEM CERTA/DESERTA; não houve inserção maliciosa; segue precedentes da diretoria; piloto deve retificar a CIV",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "mantém voto original: multa cumulada com cassação (vencido)",
+     "ts": "0:23:40",
+     "justificativa": "mantém fundamentos do voto anterior; gravidade e dimensão dos fatos apurados",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "retifica voto e acompanha o voto-vista",
+     "ts": "0:24:47",
+     "justificativa": "alinhamento com o voto-vista, que referenciou voto seu anterior",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "revisita voto e acompanha o voto-vista",
+     "ts": "0:25:37",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:03:04",
+   "processo": "0065 0541 2023 75 (auto de infração 290I/2023)",
+   "interessado": "Luiz Felipe Antunes da Silva Alves (aeronauta)",
+   "assunto": "Pedido de revisão contra decisão de primeira instância (multa de R$ 13.717,144 cumulada com cassação de licenças), conexo ao item 1",
+   "tema": [
+    "fiscalização e sanções",
+    "pedido de revisão",
+    "aeronauta / licença de piloto",
+    "CIV digital",
+    "prescrição e decadência"
+   ],
+   "relator": "Tiago Pereira (Diretor-Presidente substituto)",
+   "resultado": "voto do relator aprovado por maioria (3 a 1), divergente Catanant: pedido conhecido e provido, afastadas multa e cassação",
+   "resumo_voto": "Pereira conheceu o pedido (primeira instância agravou sanção sem notificação prévia), reconheceu prescrição quinquenal (Lei 9.873/99) e decadência (art. 54 Lei 9.784/99), afastou multa e cassação e determinou restabelecer a licença PCM.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provimento do pedido de revisão",
+     "ts": "0:09:20",
+     "justificativa": "ausência de má-fé; prescrição quinquenal da pretensão punitiva; decadência para anular a licença PCM; sucessivas renovações atestam proficiência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "diverge: conhece, mas mantém infrações, multa recalculada somando horas dos dois processos e cassação (vencido)",
+     "ts": "0:23:40",
+     "justificativa": "gravidade e dimensão dos fatos; metodologia já adotada pela diretoria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:24:47",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:25:37",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:26:24",
+   "interessado": "Charlie Aeronautical Training Center Ltda",
+   "assunto": "Pedido de isenção de requisitos das seções 91.5 e 91.205 do RBAC 91 para operação IFR noturna da aeronave Piper PA-28-140 (PT-DCW, grafia incerta)",
+   "tema": [
+    "segurança operacional / certificação",
+    "isenção de requisito regulatório",
+    "RBAC 91",
+    "instrução de voo IFR"
+   ],
+   "relator": "Ricardo Catanant",
+   "resultado": "aprovado por maioria (3 a 1) o voto divergente de Luiz Ricardo: isenção permanente, estendida às demais aeronaves do modelo; recomendação à SPL aprovada por unanimidade",
+   "resumo_voto": "Catanant propôs isenção temporária de 5 anos só para a aeronave e recomendou à SPL estudos para melhorar e baratear a formação de pilotos. Luiz Ricardo divergiu: isenção permanente e extensiva às 26 aeronaves do modelo. Benevides e Pereira acompanharam Luiz Ricardo.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator: isenção temporária de 5 anos para a aeronave (vencido na temporalidade e abrangência)",
+     "ts": "0:31:00",
+     "justificativa": "benefício público na formação de pilotos; condiciona ao cumprimento dos demais requisitos; propõe estudos da SPL sobre atualização de programas de instrução e frota",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "diverge: isenção parcial e permanente, estendida a todas as aeronaves do modelo (voto vencedor)",
+     "ts": "0:35:50",
+     "justificativa": "temporalidade desnecessária; aeronave antiga com condições técnicas; falta só formalidade de certificação; processo demorado (quase um ano); 26 outras aeronaves",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha Luiz Ricardo: sem restrição de temporalidade e para todas as aeronaves",
+     "ts": "0:38:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha Luiz Ricardo",
+     "ts": "0:39:10",
+     "justificativa": "estender e não limitar a data, seguindo proposta da SPO",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:40:23",
+   "interessado": "ANAC (SAF); programa Portas Abertas / Asas para Todos",
+   "assunto": "Proposta de resolução para autorizar uso de áreas e edifícios da ANAC para fomento ao ensino aeroviário por entidades públicas ou privadas (projeto Portas Abertas)",
+   "tema": [
+    "regulação normativa",
+    "ensino aeronáutico",
+    "autorização de uso de bem público"
+   ],
+   "relator": "Ricardo Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovada a resolução (autorização de uso sem ônus, a título precário), com ajuste da ementa a ser feito pela Astec; baixo impacto ao setor.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "0:42:06",
+     "justificativa": "contribuição social do Decreto-Lei 1.305/74 destinada ao ensino aeronáutico; parecer favorável da procuradoria; baixo impacto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:45:44",
+     "justificativa": "parabeniza a SAF; pede regulamentação pouco restritiva para atender o máximo de participantes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:46:30",
+     "justificativa": "retribuir ao setor parte da arrecadação do fundo aeroviário em formação e fomento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "aprova (conduz a sessão)",
+     "ts": "0:47:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:47:39",
+   "interessado": "SPO (área técnica); operadores RBAC 121",
+   "assunto": "Instauração de consulta pública (45 dias) sobre proposta de emenda ao RBAC 121 (comunicação bilateral avião-solo; tema 18 da agenda regulatória 2023/2024)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "agenda regulatória",
+    "RBAC 121",
+    "empresas aéreas"
+   ],
+   "relator": "Ricardo Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Alinhar o RBAC 121 ao padrão ICAO (SARPs), exigindo apenas equipamento de comunicação com o controle de tráfego aéreo, reduzindo custos dos operadores; não altera ETOPS nem operações sobre grandes extensões de água.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova consulta pública de 45 dias",
+     "ts": "0:49:30",
+     "justificativa": "proposta suficientemente fundamentada; regra brasileira mais exigente que ICAO, EASA e FAA",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:52:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:53:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:53:12",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:53:24",
+   "interessado": "Felipe de Oliveira Gomes Alves (piloto)",
+   "assunto": "Pedido de revisão contra decisão de primeira instância (multa de R$ 19.200 e suspensão de habilitações por 40 dias; 12 infrações de voos inexistentes na CIV digital)",
+   "tema": [
+    "fiscalização e sanções",
+    "pedido de revisão",
+    "aeronauta / licença de piloto",
+    "CIV digital"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade: pedido de revisão não conhecido, mantida a decisão de primeira instância",
+   "resumo_voto": "Ausência de fatos novos ou circunstâncias relevantes (art. 65 Lei 9.784/99); nova dosimetria não retroage a casos com trânsito em julgado administrativo (LINDB, art. 24); parcelamento assinado com renúncia a contestação.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, não conhece do pedido de revisão",
+     "ts": "0:55:30",
+     "justificativa": "revisão é excepcional; decisão da diretoria em outro caso posterior ao trânsito em julgado não é fato novo; vedada retroação de novo entendimento; segurança jurídica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:06:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:06:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:06:50",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Data: título do vídeo/upload indica 2023-11-15; a fala de abertura cita 14 de novembro (legenda garbled); adotado 2023-11-14.",
+  "Presidente da sessão não nomeado na legenda como tal; identificado como Tiago Pereira (Diretor-Presidente substituto, citado na fala da secretária e na pauta); voto atribuído com confiança media.",
+  "Nomes na legenda: Catan/Catanant = Ricardo Catanant (relator); Luiz Ricardo Nascimento = Luiz Ricardo; Rogério Benevides = Benevides.",
+  "Números de processos, valores (ex.: multa R$ 13.717,144; 4.61 74) e matrícula da aeronave PT-DCW estão corrompidos pela legenda automática; números omitidos nos itens 3 a 6.",
+  "Itens 1 e 2: no item 1 o processo julgado é de relatoria de Catanant com voto-vista de Pereira; a legenda confunde as contagens, mas o fecho indica 3 a 1 em ambos (divergente Catanant).",
+  "Minutos (ts) estimados por posição na legenda; os dos votos de quem só acompanha são aproximados."
+ ]
+}

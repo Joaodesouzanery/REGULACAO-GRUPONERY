@@ -1,0 +1,778 @@
+{
+ "meta": {
+  "video_id": "85Yar3W_miA",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3",
+  "data": "2024-03-05",
+  "formato": "presencial/híbrida (sessão com público no auditório e transmissão no YouTube)",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente interino, inferido)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Luiz Ricardo",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "3ª Reunião Deliberativa de 2024, aberta às 15h15 e encerrada às 19h01 de 05/03/2024.",
+   "17 itens de pauta contados pelo Diretor-Presidente (16 + 1 extrapauta); itens 2 a 4 e 5 a 12 apreciados em blocos; um voto por diretor repetido por item.",
+   "Sessão suspensa por cerca de 10 min (1:29:34) por problema técnico na transmissão durante o voto de Catanant no item 13.",
+   "No fim: homenagem ao procurador-geral Gustavo Albuquerque (exonerado), indicação de Alice Serpa Braga e manifestação conjunta sobre valorização das carreiras de servidores das agências (Ofício do Coaf de 22/02)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:05:15",
+   "processo": "(parcial)",
+   "interessado": "Thiago José de Souza (aeronauta)",
+   "assunto": "Recurso administrativo contra decisão de 1ª instância (SPL): multa de R$ 19.375 e cassação das licenças de piloto por 64 lançamentos irregulares na caderneta digital de voo (CIV digital), 93 voos / 192 h",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "licenças de pilotos / fraude em horas de voo",
+    "regulação responsiva"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por maioria (3 x 1): multa mantida, cassação convertida em suspensão de 30 dias",
+   "resumo_voto": "Provimento parcial: mantém a multa de 1ª instância e troca a cassação por suspensão de 30 dias de todas as licenças e habilitações; infração gravíssima, mas recorrente confessou, colaborou, atuou só em aviação agrícola, primeira providência administrativa e risco limitado; precedentes de cassação reservados a casos com provas falsas.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provimento parcial (cassação vira suspensão de 30 dias)",
+     "ts": "0:07:38",
+     "justificativa": "juízo de proporcionalidade pela regulação responsiva: confissão, colaboração, primeira providência, exposição a risco restrita (aviação agrícola)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:16:44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:16:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "diverge: mantém integralmente a decisão de 1ª instância (cassação)",
+     "ts": "0:17:01",
+     "justificativa": "vota por acompanhar integralmente a decisão de primeira instância",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:17:38",
+   "processo": "0067.0058.../2023 (parcial)",
+   "interessado": "Rima Rio Madeira Aerotáxi Ltda.",
+   "assunto": "Recurso administrativo da Rima Rio Madeira Aerotáxi Ltda. (apreciação em bloco dos itens 2, 3 e 4, mesma ação fiscal de 31/10/2019, transporte aeromédico na região amazônica): operar aeronave sem condições de aeronavegabilidade (uso do sistema CAVOK)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "táxi aéreo / transporte aeromédico",
+    "infração continuada",
+    "regulação responsiva"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por maioria (3 x 1): voto divergente de Luiz Ricardo vence; multa mantida (infração continuada, total cerca de R$ 799 mil nos três processos) sem suspensão do COA",
+   "resumo_voto": "Relator Catanant: provimento parcial, aplica infração continuada, afasta agravantes (súmula 2/2019) e fixa multa cumulada com suspensão única de 60 dias do COA. Voto vencedor de Luiz Ricardo: concorda com a multa, afasta a suspensão por interesse público (transporte aéreo/aeromédico na Amazônia, histórico recente de conformidade).",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, multa (infração continuada) cumulada com suspensão de 60 dias do COA; vencido na suspensão",
+     "ts": "0:21:10",
+     "justificativa": "histórico de conformidade e perfil do regulado justificam infração continuada; suspensão única de 60 dias; elogia equipe técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "diverge: acolhe a multa e afasta a suspensão (vencedor)",
+     "ts": "0:41:08",
+     "justificativa": "suspensão desestruturaria rede de transporte na região amazônica (aeromédico); histórico recente de busca de conformidade; auditoria do SGSO mostra evolução no uso do CAVOK",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha a divergência de Luiz Ricardo",
+     "ts": "0:46:31",
+     "justificativa": "empresa presta papel relevante na região, sanção pecuniária reflete o passado e a suspensão não traria benefício direto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha a divergência de Luiz Ricardo",
+     "ts": "0:49:09",
+     "justificativa": "empresa melhorou desempenho, apresentou termo de substituição de sanção e acordo judicial; importância do transporte aéreo para a região norte",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:17:38",
+   "processo": "0058.0055.../2020 (parcial)",
+   "interessado": "Rima Rio Madeira Aerotáxi Ltda.",
+   "assunto": "Recurso administrativo da Rima Rio Madeira Aerotáxi Ltda. (apreciação em bloco dos itens 2, 3 e 4, mesma ação fiscal de 31/10/2019, transporte aeromédico na região amazônica): operar organização de manutenção em violação ao certificado (RBAC 145) e tarefas de manutenção vencidas (7 + 410 condutas)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "táxi aéreo / transporte aeromédico",
+    "infração continuada",
+    "regulação responsiva"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por maioria (3 x 1): voto divergente de Luiz Ricardo vence; multa mantida (infração continuada, total cerca de R$ 799 mil nos três processos) sem suspensão do COA",
+   "resumo_voto": "Relator Catanant: provimento parcial, aplica infração continuada, afasta agravantes (súmula 2/2019) e fixa multa cumulada com suspensão única de 60 dias do COA. Voto vencedor de Luiz Ricardo: concorda com a multa, afasta a suspensão por interesse público (transporte aéreo/aeromédico na Amazônia, histórico recente de conformidade).",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, multa (infração continuada) cumulada com suspensão de 60 dias do COA; vencido na suspensão",
+     "ts": "0:21:10",
+     "justificativa": "histórico de conformidade e perfil do regulado justificam infração continuada; suspensão única de 60 dias; elogia equipe técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "diverge: acolhe a multa e afasta a suspensão (vencedor)",
+     "ts": "0:41:08",
+     "justificativa": "suspensão desestruturaria rede de transporte na região amazônica (aeromédico); histórico recente de busca de conformidade; auditoria do SGSO mostra evolução no uso do CAVOK",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha a divergência de Luiz Ricardo",
+     "ts": "0:46:31",
+     "justificativa": "empresa presta papel relevante na região, sanção pecuniária reflete o passado e a suspensão não traria benefício direto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha a divergência de Luiz Ricardo",
+     "ts": "0:49:09",
+     "justificativa": "empresa melhorou desempenho, apresentou termo de substituição de sanção e acordo judicial; importância do transporte aéreo para a região norte",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:17:38",
+   "processo": "0058.0257.../2020 (parcial)",
+   "interessado": "Rima Rio Madeira Aerotáxi Ltda.",
+   "assunto": "Recurso administrativo da Rima Rio Madeira Aerotáxi Ltda. (apreciação em bloco dos itens 2, 3 e 4, mesma ação fiscal de 31/10/2019, transporte aeromédico na região amazônica): explorar modalidade de serviço aéreo sem autorização (aeronaves fora das especificações operativas; 461 + 155 voos aeromédicos)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "táxi aéreo / transporte aeromédico",
+    "infração continuada",
+    "regulação responsiva"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por maioria (3 x 1): voto divergente de Luiz Ricardo vence; multa mantida (infração continuada, total cerca de R$ 799 mil nos três processos) sem suspensão do COA",
+   "resumo_voto": "Relator Catanant: provimento parcial, aplica infração continuada, afasta agravantes (súmula 2/2019) e fixa multa cumulada com suspensão única de 60 dias do COA. Voto vencedor de Luiz Ricardo: concorda com a multa, afasta a suspensão por interesse público (transporte aéreo/aeromédico na Amazônia, histórico recente de conformidade).",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, multa (infração continuada) cumulada com suspensão de 60 dias do COA; vencido na suspensão",
+     "ts": "0:21:10",
+     "justificativa": "histórico de conformidade e perfil do regulado justificam infração continuada; suspensão única de 60 dias; elogia equipe técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "diverge: acolhe a multa e afasta a suspensão (vencedor)",
+     "ts": "0:41:08",
+     "justificativa": "suspensão desestruturaria rede de transporte na região amazônica (aeromédico); histórico recente de busca de conformidade; auditoria do SGSO mostra evolução no uso do CAVOK",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha a divergência de Luiz Ricardo",
+     "ts": "0:46:31",
+     "justificativa": "empresa presta papel relevante na região, sanção pecuniária reflete o passado e a suspensão não traria benefício direto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha a divergência de Luiz Ricardo",
+     "ts": "0:49:09",
+     "justificativa": "empresa melhorou desempenho, apresentou termo de substituição de sanção e acordo judicial; importância do transporte aéreo para a região norte",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:51:49",
+   "processo": "(parcial)",
+   "interessado": "Gilberto Cheffer (piloto da Rima; nome pela legenda)",
+   "assunto": "Recurso administrativo de piloto da Rima Rio Madeira por deixar de registrar discrepâncias técnicas no diário de bordo (apreciado em bloco, itens 5 a 12; processos sobrestados desde a 15ª reunião de 2022)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "diário de bordo",
+    "táxi aéreo / transporte aeromédico"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade: multa recalculada, suspensão das licenças afastada",
+   "resumo_voto": "Provimento parcial: mantém infração, afasta agravantes (súmula 2/2019), recalcula multa e afasta a suspensão de 80 dias das licenças, dada a sanção mais grave já imposta à empresa e o histórico recente de conformidade.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, provimento parcial (afasta suspensão)",
+     "ts": "0:52:00",
+     "justificativa": "sanção mais grave da empresa absorve a imputação aos pilotos; histórico recente de conformidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "1:06:59",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:07:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:07:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:51:49",
+   "processo": "(parcial)",
+   "interessado": "Carlos Eduardo da Silva Cardoso (piloto da Rima; nome pela legenda)",
+   "assunto": "Recurso administrativo de piloto da Rima Rio Madeira por deixar de registrar discrepâncias técnicas no diário de bordo (apreciado em bloco, itens 5 a 12; processos sobrestados desde a 15ª reunião de 2022)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "diário de bordo",
+    "táxi aéreo / transporte aeromédico"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade: multa recalculada, suspensão das licenças afastada",
+   "resumo_voto": "Provimento parcial: mantém infração, afasta agravantes (súmula 2/2019), recalcula multa e afasta a suspensão de 80 dias das licenças, dada a sanção mais grave já imposta à empresa e o histórico recente de conformidade.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, provimento parcial (afasta suspensão)",
+     "ts": "0:52:00",
+     "justificativa": "sanção mais grave da empresa absorve a imputação aos pilotos; histórico recente de conformidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "1:06:59",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:07:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:07:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:51:49",
+   "processo": "(parcial)",
+   "interessado": "Carlos Augusto Moreira Maia (piloto da Rima; nome pela legenda)",
+   "assunto": "Recurso administrativo de piloto da Rima Rio Madeira por deixar de registrar discrepâncias técnicas no diário de bordo (apreciado em bloco, itens 5 a 12; processos sobrestados desde a 15ª reunião de 2022)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "diário de bordo",
+    "táxi aéreo / transporte aeromédico"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade: multa recalculada, suspensão das licenças afastada",
+   "resumo_voto": "Provimento parcial: mantém infração, afasta agravantes (súmula 2/2019), recalcula multa e afasta a suspensão de 80 dias das licenças, dada a sanção mais grave já imposta à empresa e o histórico recente de conformidade.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, provimento parcial (afasta suspensão)",
+     "ts": "0:52:00",
+     "justificativa": "sanção mais grave da empresa absorve a imputação aos pilotos; histórico recente de conformidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "1:06:59",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:07:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:07:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:51:49",
+   "processo": "(parcial)",
+   "interessado": "Francisco Lopes da Silva Lima (piloto da Rima; nome pela legenda)",
+   "assunto": "Recurso administrativo de piloto da Rima Rio Madeira por deixar de registrar discrepâncias técnicas no diário de bordo (apreciado em bloco, itens 5 a 12; processos sobrestados desde a 15ª reunião de 2022)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "diário de bordo",
+    "táxi aéreo / transporte aeromédico"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade: multa recalculada, suspensão das licenças afastada",
+   "resumo_voto": "Provimento parcial: mantém infração, afasta agravantes (súmula 2/2019), recalcula multa e afasta a suspensão de 80 dias das licenças, dada a sanção mais grave já imposta à empresa e o histórico recente de conformidade.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, provimento parcial (afasta suspensão)",
+     "ts": "0:52:00",
+     "justificativa": "sanção mais grave da empresa absorve a imputação aos pilotos; histórico recente de conformidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "1:06:59",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:07:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:07:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:51:49",
+   "processo": "(parcial)",
+   "interessado": "José Ivo Viana da Silva Neto (piloto da Rima; nome pela legenda)",
+   "assunto": "Recurso administrativo de piloto da Rima Rio Madeira por deixar de registrar discrepâncias técnicas no diário de bordo (apreciado em bloco, itens 5 a 12; processos sobrestados desde a 15ª reunião de 2022)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "diário de bordo",
+    "táxi aéreo / transporte aeromédico"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade: multa recalculada, suspensão das licenças afastada",
+   "resumo_voto": "Provimento parcial: mantém infração, afasta agravantes (súmula 2/2019), recalcula multa e afasta a suspensão de 80 dias das licenças, dada a sanção mais grave já imposta à empresa e o histórico recente de conformidade.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, provimento parcial (afasta suspensão)",
+     "ts": "0:52:00",
+     "justificativa": "sanção mais grave da empresa absorve a imputação aos pilotos; histórico recente de conformidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "1:06:59",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:07:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:07:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:51:49",
+   "processo": "(parcial)",
+   "interessado": "Estevão Braga Rodrigues Vieira (piloto da Rima; nome pela legenda)",
+   "assunto": "Recurso administrativo de piloto da Rima Rio Madeira por deixar de registrar discrepâncias técnicas no diário de bordo (apreciado em bloco, itens 5 a 12; processos sobrestados desde a 15ª reunião de 2022)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "diário de bordo",
+    "táxi aéreo / transporte aeromédico"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade: multa recalculada, suspensão das licenças afastada",
+   "resumo_voto": "Provimento parcial: mantém infração, afasta agravantes (súmula 2/2019), recalcula multa e afasta a suspensão de 80 dias das licenças, dada a sanção mais grave já imposta à empresa e o histórico recente de conformidade.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, provimento parcial (afasta suspensão)",
+     "ts": "0:52:00",
+     "justificativa": "sanção mais grave da empresa absorve a imputação aos pilotos; histórico recente de conformidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "1:06:59",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:07:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:07:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "0:51:49",
+   "processo": "(parcial)",
+   "interessado": "Carlos da Silva Nascimento (piloto da Rima; nome pela legenda)",
+   "assunto": "Recurso administrativo de piloto da Rima Rio Madeira por deixar de registrar discrepâncias técnicas no diário de bordo (apreciado em bloco, itens 5 a 12; processos sobrestados desde a 15ª reunião de 2022)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "diário de bordo",
+    "táxi aéreo / transporte aeromédico"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade: multa recalculada, suspensão das licenças afastada",
+   "resumo_voto": "Provimento parcial: mantém infração, afasta agravantes (súmula 2/2019), recalcula multa e afasta a suspensão de 80 dias das licenças, dada a sanção mais grave já imposta à empresa e o histórico recente de conformidade.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, provimento parcial (afasta suspensão)",
+     "ts": "0:52:00",
+     "justificativa": "sanção mais grave da empresa absorve a imputação aos pilotos; histórico recente de conformidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "1:06:59",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:07:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:07:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "0:51:49",
+   "processo": "(parcial)",
+   "interessado": "Caio Lou Badra (piloto da Rima; nome pela legenda)",
+   "assunto": "Recurso administrativo de piloto da Rima Rio Madeira por deixar de registrar discrepâncias técnicas no diário de bordo (apreciado em bloco, itens 5 a 12; processos sobrestados desde a 15ª reunião de 2022)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "diário de bordo",
+    "táxi aéreo / transporte aeromédico"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade: multa recalculada, suspensão das licenças afastada",
+   "resumo_voto": "Provimento parcial: mantém infração, afasta agravantes (súmula 2/2019), recalcula multa e afasta a suspensão de 80 dias das licenças, dada a sanção mais grave já imposta à empresa e o histórico recente de conformidade.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, provimento parcial (afasta suspensão)",
+     "ts": "0:52:00",
+     "justificativa": "sanção mais grave da empresa absorve a imputação aos pilotos; histórico recente de conformidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "1:06:59",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:07:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:07:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "1:07:30",
+   "processo": "(parcial) Tema 19 da Agenda Regulatória 2023/2024",
+   "interessado": "Projeto prioritário de regulação responsiva (ANAC); apresentação de Laí Alencar (gerente do projeto)",
+   "assunto": "Proposta de revisão da Resolução 472/2018 (providências administrativas e fiscalização) e resolução de tipificação infracional: abertura de consulta pública por 60 dias e audiência pública mista",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "audiência pública",
+    "regulação responsiva",
+    "fiscalização e sanções",
+    "dosimetria de multas"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova consulta pública de 60 dias e audiência pública: novas ferramentas (advertência, obrigações de fazer e não fazer), multa entre 20% e 300% do valor base por porte e perfil, manutenção do TCC, aperfeiçoamento processual; mais de 250 contribuições internas. Sessão suspensa por cerca de 10 min por problema técnico na transmissão.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova consulta e audiência públicas",
+     "ts": "1:29:00",
+     "justificativa": "diretor patrocinador; incentivo à conformidade, maior caixa de ferramentas sem abandonar comando e controle",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator (aprova 100%)",
+     "ts": "1:49:23",
+     "justificativa": "projeto prioritário, será game changer para a aviação civil",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:50:30",
+     "justificativa": "cooperação regulador-regulado, novo patamar de segurança",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:51:30",
+     "justificativa": "consulta de 60 dias (a lei exige 45) e audiência para interação com o setor",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "1:53:36",
+   "processo": "(parcial)",
+   "interessado": "Valdir Gonçalves (mecânico; sustentação oral da Dra. Cainã Mangolini, nome pela legenda)",
+   "assunto": "Recurso contra multa de R$ 2.800 e cassação da licença de mecânico (MMA) por informação inconsistente em registros de manutenção (inspeção de 12 anos e troca de pás do rotor, helicóptero R44)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "manutenção aeronáutica / registros",
+    "sustentação oral"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade: cassação substituída por suspensão de 60 dias; multa reduzida",
+   "resumo_voto": "Rejeita as nulidades e a decadência, mantém a infração; reforma a dosimetria: afasta a cassação, aplica suspensão de 60 dias, retira a agravante de vantagem e fixa multa na casa de R$ 1.600 (valor pela legenda, incerto).",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, provimento parcial",
+     "ts": "2:30:00",
+     "justificativa": "infração comprovada pelos documentos, mas sem outro auto, operador não sofreu suspensão e prazo decorrido tornam a cassação desproporcional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "2:43:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "2:43:39",
+     "justificativa": "processo seguiu os trâmites da Lei 9.784 e da legislação interna",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "2:43:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "2:44:06",
+   "processo": "(parcial)",
+   "interessado": "Salis Táxi Aéreo Ltda.",
+   "assunto": "Recurso contra multa de R$ 498.000 e suspensão do COA por 60 dias por explorar táxi aéreo (51 contratos, 2014 a 2017) sem certificação RBAC 135",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "táxi aéreo",
+    "infração continuada",
+    "certificação RBAC 135"
+   ],
+   "relator": "Benevides",
+   "resultado": "suspenso por pedido de vista do Diretor-Presidente",
+   "resumo_voto": "Relator: mantém a infração, reconhece infração continuada e desconto de 50%, fixa multa em cerca de R$ 58,6 mil (valor pela legenda) e afasta a suspensão do COA. Luiz Ricardo e Catanant acompanharam; Tiago Pereira pediu vista por dúvida pontual.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, provimento parcial (multa reduzida, sem suspensão)",
+     "ts": "2:46:00",
+     "justificativa": "operar sem certificado é inadmissível mesmo com certificação demorada; infração continuada; operador regularizou-se e sanção pecuniária basta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "3:03:44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "3:03:49",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "pede vista",
+     "ts": "3:03:59",
+     "justificativa": "dúvida pontual no processo",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "3:04:15",
+   "processo": "0058.0495.../2022 e 0058.0495.../2023 (parcial)",
+   "interessado": "Estoco Aviação Ltda. (organização de manutenção, Goiás)",
+   "assunto": "Recurso contra multa de R$ 16.000 e cassação do certificado de organização de manutenção por executar manutenção com o certificado suspenso (ação policial coordenada com a ANAC em 07/06/2023)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "organização de manutenção (RBAC 145)",
+    "cassação de certificado"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade: mantidas multa e cassação do certificado",
+   "resumo_voto": "Não provimento: relatório de fiscalização com fotos prova serviços de manutenção em curso (pintura, reparo extensivo) com o certificado suspenso pela Portaria de 12/12/2023; ação policial não afasta o dever de fiscalizar.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, nega provimento",
+     "ts": "3:05:00",
+     "justificativa": "robusto conjunto probatório; violação de decisão da diretoria que suspendeu o certificado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "3:12:16",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "3:12:24",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "3:12:26",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "17 (extrapauta)",
+   "ts": "3:13:08",
+   "processo": "(parcial)",
+   "interessado": "Gabriel Dias Maciel (piloto; sustentação oral pelo próprio interessado)",
+   "assunto": "Extrapauta (art. 39 da IN 166, pedido de manifestação verbal em deliberativa eletrônica): recurso contra multa e cassação de licenças por 41 lançamentos irregulares na caderneta de voo (134 h inexistentes) usados para obter licença de piloto comercial e IFR",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "licenças de pilotos / fraude em horas de voo",
+    "sustentação oral"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "retirado de pauta pelo relator para diligências (prazo de mais 30 dias)",
+   "resumo_voto": "Após a fala do interessado (arrependimento, refez o curso e as horas), o relator retira o processo para verificar dúvidas sobre a quantidade de horas e a rapidez com que foram feitas. O Diretor-Presidente registrou postura de tolerância zero da diretoria com fraude em horas de voo.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, retira de pauta para diligências",
+     "ts": "3:30:59",
+     "justificativa": "dúvidas sobre as horas refeitas e a rapidez; confiança é essencial no sistema de aviação",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "17 (extrapauta): recurso de Gabriel Dias Maciel (fraude em horas de voo)",
+   "relator": "Luiz Ricardo",
+   "motivo": "diligências sobre as horas refeitas; volta em até 30 dias (IN 166)",
+   "ts": "3:30:59"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes de interessados, números de processo e valores de multa podem estar errados; números de processo parciais.",
+  "Presidente da sessão não é nomeado na legenda: inferido como Tiago Pereira (Diretor-Presidente interino em 2024, conforme mandatos); ele também é relator do item 1. Votos dele nos demais itens com confiança media.",
+  "Nomes pela legenda: Catanant (Ricardo Catan), Luiz Ricardo (Luiz Ricardo Nascimento), Benevides (Rogério Benevides); nomes de pilotos e da advogada Cainã Mangolini incertos.",
+  "Ts de votos de seguidores aproximados (itens 5-12, 13, 14, 16); ts de abertura de relatores aproximado.",
+  "Itens 5 a 12: ordem dos pilotos conforme leitura da pauta; sem distinção individual de resultado (voto único conjunto).",
+  "Itens 2 a 4: valores de multa individuais ilegíveis na legenda; total aproximado de R$ 799 mil. Id do processo 14: multa final R$ 1.600 incerta."
+ ]
+}

@@ -1,0 +1,470 @@
+{
+ "meta": {
+  "video_id": "x_-uZwqedEk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "14",
+  "data": "2023-09-12",
+  "formato": "presencial/videoconferência (advogada e advogado em sustentação por tela)",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Benevides",
+   "Luiz Ricardo",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "14ª Reunião Deliberativa da Diretoria Colegiada de 2023; aberta às 15h10 e encerrada às 17h26 (segundo a fala).",
+   "Itens 2 a 4 são apresentações de voto-vista; item 1 é referendo de decisão ad referendum.",
+   "Item 7 teve pedido de vista (Benevides); item 8 com sustentação oral e impedimento do presidente; item 10 com sustentação oral."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:04:34",
+   "processo": null,
+   "interessado": "ANAC (referendo)",
+   "assunto": "Referendo da deliberação ad referendum do Diretor-Presidente substituto: instauração de consulta pública sobre emendas aos RBAC 107, 108 e 110 e alteração da Resolução 499/2018 (Aviso de Consulta Pública 11/2023)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "segurança operacional / auditoria USAP"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "referendado por unanimidade",
+   "resumo_voto": "Pereira destaca a importância da deliberação rápida, pois as alterações normativas disciplinam matérias a serem apreciadas na auditoria USAP da OACI no ano seguinte; demais diretores ratificam.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator (decisão ad referendum), ratificada",
+     "ts": "0:05:00",
+     "justificativa": "ressalta a importância da deliberação rápida por causa da auditoria USAP no ano seguinte",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "ratifica a decisão",
+     "ts": "0:05:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:05:47",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "aprova a decisão",
+     "ts": "0:05:51",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:06:01",
+   "processo": null,
+   "interessado": "Concessionária do Bloco Central S.A. (CCR); denunciante Incate Indústria e Comércio de Laticínios; aeroporto de Petrolina (Senador Nilo Coelho)",
+   "assunto": "Voto-vista de Tiago Pereira: recurso administrativo da concessionária contra decisão da SRA que barrou a majoração da remuneração pela cessão de hangar no aeroporto de Petrolina (Resolução 302/2014)",
+   "tema": [
+    "aeroportos",
+    "concessão de aeroporto",
+    "recursos administrativos",
+    "áreas aeroportuárias / hangar",
+    "remuneração por cessão de área",
+    "resolução de conflitos"
+   ],
+   "relator": "Benevides",
+   "resultado": "voto-vista de Tiago Pereira aprovado por unanimidade (provimento parcial; revogada a decisão da SRA e arquivada a denúncia)",
+   "resumo_voto": "Relator Benevides havia votado na 13ª RD (29/08/2023) por negar provimento. Vista coletiva de Pereira e Catanant. Pereira: não vê prática abusiva ou discriminatória; metodologia objetiva e não discriminatória; valor por m2 ligeiramente inferior ao anterior; pátio pavimentado exclusivo pode ser computado; consulta prévia é exigida nos contratos a partir da 4ª rodada para revisões de critérios/tabelas futuras. Benevides reconsidera e acompanha.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "voto-vista: provimento parcial do recurso, revoga decisão da SRA e arquiva",
+     "ts": "0:22:00",
+     "justificativa": "sem indício de abusividade ou discriminação; metodologia de precificação objetiva; pátio exclusivo construído pela própria denunciante pode compor a área cedida",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:22:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "relator: reconsidera o voto e acompanha o voto-vista",
+     "ts": "0:23:58",
+     "justificativa": "o aprofundamento do voto-vista antecipa a solução do caso e atende à economicidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:24:08",
+     "justificativa": "para ele não resta dúvida do uso exclusivo da área pela empresa; elogia o aprofundamento do caso concreto",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:24:34",
+   "processo": null,
+   "interessado": "Nelson Mantovani Filho (aeronauta)",
+   "assunto": "Voto-vista coletivo de Benevides e Tiago Pereira: recurso administrativo em auto de infração por horas de voo inexistentes lançadas na CIV digital (voos de 22/09/2018, 9h12)",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração",
+    "recursos administrativos",
+    "licenças de pilotos / CIV digital",
+    "segurança operacional"
+   ],
+   "relator": "Catanant",
+   "resultado": "voto-vista aprovado por 3 votos a 1 (vencido o relator, que manteve o voto)",
+   "resumo_voto": "Relator Catanant votara na 13ª RD pelo provimento parcial. Benevides, no voto-vista, concorda com a gravidade da conduta e fixa a multa por 4 infrações continuadas (horas/3), fator F 2,5, multa de cerca de 5.335,63 (valor da legenda incerto) cumulada com suspensão de 20 dias de todas as licenças e habilitações, mantendo a acumulação aplicada na origem.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "voto-vista: provimento parcial, multa recalculada cumulada com suspensão de 20 dias",
+     "ts": "0:25:13",
+     "justificativa": "horas falsas na CIV para obter licença de piloto de linha aérea sem as 250 horas como piloto em comando exigidas pelo RBAC 61; preservar a segurança das operações",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:30:11",
+     "justificativa": "pediu vista conjunta com Benevides",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "relator: mantém seu voto (vencido)",
+     "ts": "0:30:29",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:30:37",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:30:50",
+   "processo": null,
+   "interessado": "Concessionária Aeroporto Rio de Janeiro S.A. (RIOgaleão); aeroporto do Galeão",
+   "assunto": "Voto-vista coletivo de Luiz Ricardo e Benevides: revisão extraordinária do contrato de concessão por efeitos da pandemia de covid-19 no ano de 2022 (contrato 001/ANAC/2014)",
+   "tema": [
+    "aeroportos",
+    "concessão de aeroporto",
+    "reequilíbrio econômico-financeiro",
+    "revisão extraordinária",
+    "covid-19",
+    "relicitação"
+   ],
+   "relator": "Catanant",
+   "resultado": "voto-vista de Luiz Ricardo aprovado por unanimidade (com valores atualizados)",
+   "resumo_voto": "Relator votara em 07/02/2023 pela aprovação. Luiz Ricardo acompanha o direito ao reequilíbrio e a forma de recomposição (incorporação ao cálculo da indenização na relicitação em curso), mas incorpora a Nota Técnica 116/2022 da SRA com o fluxo de caixa marginal revisado com dados realizados de dezembro de 2022; valor do desequilíbrio revisto de cerca de R$ 412,9 milhões para cerca de R$ 402,6 milhões (valores da legenda incertos). Rejeita a tarifa extraordinária.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "voto-vista: aprova a revisão extraordinária com valores atualizados, recomposição via indenização na relicitação",
+     "ts": "0:31:26",
+     "justificativa": "adota a nota técnica da SRA com valores realizados; despesas menores e receita maior que o projetado reduziram o desequilíbrio",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:36:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "relator: mantém o voto, com correção dos valores, e acompanha o voto-vista",
+     "ts": "0:36:33",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "não identificado voto individual (presidente da sessão; resultado proclamado unânime)",
+     "ts": "0:36:53",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:37:04",
+   "processo": null,
+   "interessado": "Sérgio Henrique Feger (aeronauta)",
+   "assunto": "Recurso administrativo em auto de infração: 113 lançamentos irregulares na CIV digital (202h36 de voo)",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração",
+    "recursos administrativos",
+    "licenças de pilotos / CIV digital"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade (voto do relator)",
+   "resumo_voto": "Provimento parcial: afasta alegações de vício formal e de bis in idem; multa reformada por decaimento exponencial (art. 37-B da Res. 472/2018; 68 ocorrências, fator F 2), cerca de R$ 23.889,39 (valor da legenda incerto), cumulada com suspensão punitiva de 60 dias das habilitações (IN 8/2008, art. 60).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provimento parcial",
+     "ts": "0:41:30",
+     "justificativa": "primeira instância fixou multa baixa demais para cumprir a função da sanção; modular pelo método de decaimento exponencial sem inviabilizar a carreira do piloto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:44:31",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:44:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:44:39",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:44:53",
+   "processo": null,
+   "interessado": "Aeroclube de Pará de Minas (aeródromo SNPA)",
+   "assunto": "Pedido de isenção do porte de diário de bordo/PED (art. 8 par. 3 da Res. 457/2017 e RBAC 91.203(a)(4)) para uso de diário de bordo eletrônico",
+   "tema": [
+    "aviação geral",
+    "aeroclubes",
+    "diário de bordo eletrônico",
+    "isenção de requisitos",
+    "inovação regulatória",
+    "segurança operacional"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade, isenção temporária de 2 anos renovável, com ressalvas dos diretores",
+   "resumo_voto": "Pereira adota o parecer da SPO, altera os parágrafos terceiro e quarto (permite dispositivos equivalentes ao PED na sede e diário atualizado antes da decolagem seguinte em aeródromo alternativo) e propõe prazo de 2 anos para avaliação, com possibilidade de renovação até isenção permanente e eventual extensão a outros aeroclubes via alteração normativa.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova com emendas de redação e isenção temporária",
+     "ts": "0:49:00",
+     "justificativa": "incentiva o EDB com custo menor; temporariedade para avaliar procedimentos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:53:35",
+     "justificativa": "pede que a área técnica estude ampliar o alcance ou mudar a regulação para outros aeroclubes; inovação e redução de custos (mais de 20 equipamentos portáteis)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:56:21",
+     "justificativa": "inovação; recomenda temporalidade e acompanhamento para garantir controle operacional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:57:40",
+     "justificativa": "preocupação em não apenas trocar a mídia papel por meio eletrônico fora da aeronave; informação deve estar em nuvem, confiável e auditável",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:00:42",
+   "processo": null,
+   "interessado": "Luiz Felipe Antônio da Silva Alves (aeronauta)",
+   "assunto": "Recurso administrativo em auto de infração: 431 lançamentos irregulares na CIV digital (704h10 de voo)",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração",
+    "recursos administrativos",
+    "licenças de pilotos / CIV digital",
+    "agravamento de sanção"
+   ],
+   "relator": "Catanant",
+   "resultado": "pedido de vista de Benevides (sem conclusão na sessão)",
+   "resumo_voto": "Relator propõe agravar a sanção: cassação de todas as licenças e habilitações de avião (sem convalidação de licenças obtidas no exterior) e multa recalculada de cerca de R$ 42.923,19 (235 ocorrências, fator F 2; valor da legenda incerto), em vez da suspensão de 40 dias. Luiz Ricardo acompanha; Benevides pede vista.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, provimento parcial com agravamento (cassação)",
+     "ts": "1:03:00",
+     "justificativa": "fraude em requisito essencial de experiência de voo, falta de idoneidade profissional; art. 64 da Lei 9.784 permite agravar com notificação prévia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:10:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "pede vista",
+     "ts": "1:10:57",
+     "justificativa": "para tirar algumas dúvidas",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:11:21",
+   "processo": null,
+   "interessado": "Aeroportos Brasil Viracopos S.A. (Viracopos, Campinas); sustentação oral de Liana Cajal",
+   "assunto": "Recurso administrativo contra despacho decisório da SRA que fixou multa diária (cerca de 225,75 mil URTs, entre 14/08/2018 e 11/12/2020) pelo atraso do novo terminal de passageiros e vias terrestres (fase 1-B, PEA)",
+   "tema": [
+    "aeroportos",
+    "concessão de aeroporto",
+    "fiscalização e sanções",
+    "multa contratual",
+    "arbitragem",
+    "relicitação",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "Catanant",
+   "resultado": "voto do relator (nega provimento) acompanhado por unanimidade; Tiago Pereira declarou-se impedido",
+   "resumo_voto": "Recorrente alega nulidade por afronta ao compromisso arbitral, impossibilidade de cobrança administrativa durante a relicitação e inadequação metodológica (5 pontos). Relator nega provimento: trata-se de liquidação de multa já aplicada, a decisão administrativa definitiva é requisito da arbitrabilidade, constituição do crédito não se confunde com cobrança. Procurador-Geral Gustavo Albuquerque esclarece tratativas embrionárias de autocomposição, sem recomendar paralisar o processo.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:29:00",
+     "justificativa": "arbitragem não impede a continuidade da apuração administrativa; apuração e constituição do crédito diferem de cobrança; recurso não contesta entregas nem período de inadimplência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:36:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:36:21",
+     "justificativa": "por dever de ofício os processos administrativos devem seguir; mesmo com a relicitação em andamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "declara-se impedido (não vota)",
+     "ts": "1:16:41",
+     "justificativa": "assinou atos relativos ao processo na condição de superintendente",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:42:16",
+   "processo": null,
+   "interessado": "Franklin Leandro de Souza (aeronauta)",
+   "assunto": "Recurso administrativo em auto de infração: 100 lançamentos irregulares na CIV digital (235h de voo) para obter licença de piloto comercial e habilitação IFR",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração",
+    "recursos administrativos",
+    "licenças de pilotos / CIV digital",
+    "agravamento de sanção"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade (voto do relator)",
+   "resumo_voto": "Provimento parcial: multa recalculada por decaimento exponencial (79 infrações, F 2,15), cerca de R$ 2.378,56 segundo a legenda (valor incerto), cumulada com cassação das licenças e habilitações do aeronauta, em vez de suspensão de 20 dias.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, provimento parcial com cassação",
+     "ts": "1:46:00",
+     "justificativa": "finalidade de obter licença de piloto comercial e IFR eleva o risco à segurança; sem elementos que abonem a conduta",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:50:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:50:40",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:50:53",
+   "processo": null,
+   "interessado": "Mateus Amaral Mendes de Oliveira (aeronauta); sustentação oral do advogado Rodrigo Duarte",
+   "assunto": "Recurso administrativo em auto de infração: 468 lançamentos irregulares na CIV digital (138h24, incluindo simulador); alegação de fraude por terceiros",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração",
+    "recursos administrativos",
+    "licenças de pilotos / CIV digital",
+    "agravamento de sanção",
+    "sustentação oral"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade (voto do relator)",
+   "resumo_voto": "Relator rejeita a tese de vítima de fraude (boletim de ocorrência unilateral, ônus da prova do autuado, primeiro lançamento 12 meses antes do BO, só 11 lançamentos após a alteração de e-mail), reforma para cassação das licenças e habilitações de avião por 2 anos de inabilitação e recalcula a multa por horas (347 ocorrências, F 2), cerca de R$ 52,18 mil (valor da legenda incerto).",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, provimento parcial com cassação",
+     "ts": "2:04:06",
+     "justificativa": "gravidade: horas fraudadas para licença de PLA, 24 pilotos em formação endossados como instrutor; regulação responsiva exige lealdade e boa-fé",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "2:19:06",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "2:19:10",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Data: cabeçalho do título indica 2023-09-13, mas a abertura fala em 12 de setembro; adotada 2023-09-12.",
+  "Presidente da sessão: Tiago Pereira, Diretor-Presidente substituto (citado pela própria sessão); não vota nos itens 4, 7, 9 e 10 de forma audível (item 4 resultado proclamado unânime); no item 8 declarou impedimento.",
+  "Numeração do processo (SEI) não legível na legenda; omitida. Nomes e valores monetários da legenda automática podem estar errados (Catanant = Ricardo Catan; Benevides = Rogério Benevides; Luiz Ricardo = Luiz Ricardo Nascimento).",
+  "ts de votos de quem acompanha o relator e de votos longos do relator são aproximados.",
+  "Item 8: justificativa e ts do voto do relator aproximados."
+ ]
+}
