@@ -4,7 +4,7 @@
     "numero": "951", "data": "2026-03-17", "formato": "presencial/híbrida (não explicitado)",
     "presidente_da_sessao": "Ana Carolina Argolo (diretora-presidente interina)",
     "diretores_presentes": ["Ana Carolina Argolo", "Larissa Rêgo", "Cristiane Battiston"],
-    "ausentes": ["Leonardo Silva (diretor-presidente titular, citado como Leonardo Gois na legenda; não chegou à reunião)"],
+    "ausentes": ["Leonardo Góes (diretor-presidente titular, citado como Leonardo Gois na legenda; não chegou à reunião)"],
     "observacoes": ["Reunião deliberativa ordinária 951, 17/03/2026; ata da 950 aprovada; sem comunicados nem sustentações orais.", "Incluído extrapauta o processo 02502004318/2025 (outorga preventiva Cajepa), aprovado pelas diretoras como DLB5.", "Pauta reordenada: DLB2 (relatoria de Leonardo) foi para o fim e retirado de pauta pela segunda vez, por ausência do relator."]
   },
   "itens": [
@@ -65,7 +65,7 @@
       "processo": "(não informado na transcrição)", "interessado": "(não informado)",
       "assunto": "Item de relatoria do diretor-presidente Leonardo (Silva), retirado de pauta pela ausência do relator; segunda retirada",
       "tema": ["retirada de pauta"],
-      "relator": "Leonardo Silva", "resultado": "retirado de pauta (aprovado pelas diretoras presentes)",
+      "relator": "Leonardo Góes", "resultado": "retirado de pauta (aprovado pelas diretoras presentes)",
       "resumo_voto": "Secretário-geral ofereceu suspender a sessão ou retirar o item; Ana Carolina Argolo sugeriu retirada; Larissa Rêgo pediu esclarecimento regimental por ser a segunda retirada; secretário disse que é permitido se aprovado pela Diretoria; ambas acompanharam.",
       "votos": [
         {"diretor": "Ana Carolina Argolo", "voto": "propõe a retirada de pauta", "ts": "0:59:34", "justificativa": "relator ausente", "confianca": "alta"},
@@ -75,12 +75,12 @@
     }
   ],
   "retirados": [
-    {"id": "DLB2", "relator": "Leonardo Silva", "motivo": "ausência do relator; segunda retirada de pauta", "ts": "0:59:12"}
+    {"id": "DLB2", "relator": "Leonardo Góes", "motivo": "ausência do relator; segunda retirada de pauta", "ts": "0:59:12"}
   ],
   "limites_da_analise": [
     "Legenda automática: nomes (Cajepa/Cagepa, Cutrale, Caern), números de processo e valores podem estar errados; processo do DLB1 lido como 0250188 de 2026 (incompleto).",
     "Marcador de falante {Christianne Dias} em 0:25:18 é erro de inferência: quem fala é o secretário-geral (Mateus); Christianne Dias não participou.",
-    "O diretor ausente aparece como «Leonardo Gois/Góes» na legenda; mapeado para Leonardo Silva pelo alias do config.",
+    "O diretor ausente aparece como «Leonardo Gois/Góes» na legenda; mapeado para Leonardo Góes pelo alias do config.",
     "Quem preside é Ana Carolina Argolo (diretora-presidente interina); os ts dos votos dela e de Cristiane em itens de simples concordância são aproximados.",
     "Tempos da legenda iniciam em 0:14:13; DLB5 e DLB1 têm relato longo sem voto separado marcado, ts do voto estimado.",
     "Nenhum item sigiloso; sem sustentações orais; o conteúdo do DLB2 não foi descrito."

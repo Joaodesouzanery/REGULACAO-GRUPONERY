@@ -5,7 +5,7 @@
  "playlists": [],
  "atas_url": "",
  "diretores": [
-  "Leonardo Silva",
+  "Leonardo Góes",
   "Larissa Rêgo",
   "Cristiane Battiston",
   "Ana Fioreze",
@@ -25,11 +25,10 @@
   "Nazareno Araújo"
  ],
  "alias": {
-  "Leonardo Silva": "Leonardo\\b.{0,30}Silva|Silva|Góes|Leonardo\\b.{0,30}Góes",
   "Larissa Rêgo": "Larissa\\b.{0,30}Rêgo|Rego",
   "Cristiane Battiston": "Battiston|Cristiane\\b.{0,30}Battiston",
   "Ana Fioreze": "Ana\\b.{0,30}Fioreze|Fioreze|Fioreze|Paula\\b.{0,30}Fioreze",
-  "Christianne Dias": "Dias|Christianne\\b.{0,30}Dias",
+  "Christianne Dias": "Christianne\\b.{0,20}Dias|Christianne",
   "Ney Maranhão": "Maranhão",
   "Oscar Cordeiro": "Cordeiro|Oscar\\b.{0,30}Cordeiro",
   "Ricardo Andrade": "Andrade|Ricardo\\b.{0,30}Andrade",
@@ -42,9 +41,10 @@
   "Mauricio Abijaodi": "Abijaodi|Mauricio\\b.{0,30}Abijaodi",
   "Marcelo Medeiros": "Medeiros|Marcelo\\b.{0,30}Medeiros",
   "Marco Neves": "Neves|Marco\\b.{0,30}Neves",
-  "Nazareno Araújo": "Araújo|Nazareno\\b.{0,30}Araújo"
+  "Nazareno Araújo": "Araújo|Nazareno\\b.{0,30}Araújo",
+  "Leonardo Góes": "G[óo][ie]s|Leonardo\\b.{0,30}G[óo][ie]s"
  },
- "rx_nomes": "Abijaodi|Andrade|Araújo|Argolo|Battiston|Cordeiro|Cruz|Dias|Fioreze|Gondim|Góes|Maranhão|Medeiros|Neves|Rêgo|Saback|Sampaio|Silva|Sánchez",
+ "rx_nomes": "Abijaodi|Andrade|Araújo|Argolo|Battiston|Cordeiro|Cruz|Dias|Fioreze|Gondim|Góes|Maranhão|Medeiros|Neves|Rêgo|Saback|Sampaio|Góes|Sánchez",
  "temas": [
   [
    "saneamento",
