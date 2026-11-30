@@ -8,7 +8,13 @@ cd "$(dirname "$0")/.." || exit 1
 if [ -n "$(git -C "$(cd "$(dirname "$0")/.." && pwd)" diff --name-only --diff-filter=U)" ] || [ -d "$(cd "$(dirname "$0")/.." && pwd)/.git/rebase-merge" ] || [ -f "$(cd "$(dirname "$0")/.." && pwd)/.git/MERGE_HEAD" ]; then
   echo "PARE: o git está com merge/rebase pela metade. Rode:"; echo "  git rebase --abort; git merge --abort; git fetch origin; git merge -X theirs origin/claude/antt-directors-speeches-analysis-93r9hi -m sincroniza; git push"; exit 1; fi
 
-TOTAL=0; ARGS=(); PROX=""; for x in "$@"; do if [ "$PROX" = d ]; then export DESDE="$x"; PROX=""; elif [ "$x" = "--desde" ]; then PROX=d; elif [ "$x" = "--total" ]; then TOTAL=1; else ARGS+=("$x"); fi; done; set -- "${ARGS[@]}"   # --desde 2018: só baixa vídeos desse ano em diante
+TOTAL=0; SO_INV=0; TIPOS="todos"; ARGS=(); PROX=""
+for x in "$@"; do
+  if [ "$PROX" = d ]; then export DESDE="$x"; PROX=""; elif [ "$PROX" = t ]; then TIPOS="$x"; PROX=""
+  elif [ "$x" = "--desde" ]; then PROX=d; elif [ "$x" = "--tipos" ]; then PROX=t
+  elif [ "$x" = "--total" ]; then TOTAL=1; elif [ "$x" = "--so-inventario" ]; then SO_INV=1; else ARGS+=("$x"); fi
+done; set -- "${ARGS[@]}"   # --desde 2018 · --tipos diretoria,audiencia · --so-inventario (só lista o canal, não baixa legenda)
+case "${1:-antt}" in *" "*|*/*|*:*) echo "PARE: sigla inválida «$1». Use: bash pipeline/coletar_tudo_e_enviar.sh <sigla> <canal> (sigla e canal separados, ex.: anatel @Anatel)"; exit 1;; esac   # --desde 2018: só baixa vídeos desse ano em diante
 [ "$(date +%d)" = "01" ] && TOTAL=1   # dia 1: inventário completo; nos outros dias, modo rápido (só o recente)
 REPO="$(pwd)"; SIG="${1:-antt}"; CANAL="${2:-@canalANTT}"; T0=$(date +%s)
 if [ "$SIG" != "antt" ]; then bash pipeline/ag.sh "$SIG" true; cd "data/$SIG/.raiz" || exit 1; ALVO="data/$SIG"; else ALVO="data"; fi
@@ -23,9 +29,11 @@ if [ $TOTAL = 1 ]; then echo "=== 1/3 Inventário TOTAL do canal ($SIG) ==="; ex
 RUN pipeline/01_coletar.py "$CANAL" 0 | tail -12; T1=$(date +%s)
 python3 pipeline/cobertura.py >/dev/null 2>&1; enviar "inventario total do canal (todos os anos, abas e playlists)"
 echo "=== 2/3 Transcrições (todas as faltantes, em lotes) ==="
+[ $SO_INV = 1 ] && { echo "Só inventário: $(wc -l < data/videos.jsonl) vídeos listados. Avise o Claude para conferir os títulos."; exit 0; }
 for ciclo in $(seq 1 80); do
   echo "--- lote $ciclo $(date '+%d/%m %H:%M') ---"
-  RUN pipeline/02_transcrever.py --tipos todos --max 12 --pausa 45 | tail -16; rc=${PIPESTATUS[0]}
+  RUN pipeline/02_transcrever.py --tipos "$TIPOS" --max 12 --pausa 45 | tail -16; rc=${PIPESTATUS[0]}
+  if [ ! -f pipeline/02_transcrever.py ]; then echo "PARE: pipeline não encontrado (pasta errada)."; exit 1; fi
   python3 pipeline/cobertura.py >/dev/null 2>&1; enviar "transcricoes (lote $ciclo)"
   [ $rc -eq 0 ] && break
   if [ $rc -eq 3 ]; then echo "YouTube limitou (429). Dormindo $((ESPERA/3600))h (deixe o Mac ligado)..."; sleep "$ESPERA"; elif [ $rc -eq 2 ]; then sleep 60; else sleep 600; fi

@@ -1,0 +1,13 @@
+{
+ "sigla": "anatel",
+ "nome": "Agência Nacional de Telecomunicações",
+ "canal": "Anatel",
+ "playlists": [],
+ "atas_url": "",
+ "diretores": [],
+ "alias": {},
+ "rx_nomes": "",
+ "temas": [],
+ "_preencher": "diretores/alias/rx_nomes via pesquisador-mandatos; temas do setor (ver exemplos em data/antaq e data/anm)",
+ "excluir_titulo": "^item \\d+|resumo"
+}
