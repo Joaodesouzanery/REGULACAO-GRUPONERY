@@ -9,9 +9,9 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2026 | diretoria | 13 | 12 | 0 |
 | 2026 | audiencia | 4 | 0 | 0 |
 | 2025 | workshop | 2 | 0 | 0 |
-| 2025 | diretoria | 12 | 0 | 0 |
+| 2025 | diretoria | 12 | 11 | 0 |
 | 2024 | workshop | 5 | 0 | 0 |
-| 2024 | diretoria | 11 | 0 | 0 |
+| 2024 | diretoria | 11 | 1 | 0 |
 | 2024 | audiencia | 2 | 0 | 0 |
 | 2023 | workshop | 12 | 0 | 0 |
 | 2023 | diretoria | 12 | 0 | 0 |
@@ -58,3 +58,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2026-04-09 · 952nd Meeting of the Board of Directors, April 9, 2026 · `0iqQ5i0pumc`
 - 2026-03-12 · 951ª Reunião do Conselho Diretor, de 12/03/2026 · `Fh_-jKvscgY`
 - 2026-02-12 · 950ª Reunião do Conselho Diretor, de 12/02/2026 · `FrSB9x3Ny7g`
+- 2025-12-04 · 949ª Reunião do Conselho Diretor, de 04/12/2025 · `wJuA9RJxT4Q`
+- 2025-11-04 · 948ª Reunião do Conselho Diretor, de 04/11/2025 · `PmWsThheccg`
+- 2025-10-13 · 947ª Reunião do Conselho Diretor, de 13/10/2025 · `cMmSDFGTjnE`
+- 2025-09-11 · 946ª Reunião do Conselho Diretor, de 11/09/2025 · `4UgxLOs4JPw`
+- 2025-08-07 · 945ª Reunião do Conselho Diretor, de 07/08/2025 · `QFMG_h_zZWc`
+- 2025-06-12 · 944ª Reunião do Conselho Diretor, de 12/06/2025 · `7D7mnMuek-A`
+- 2025-05-15 · 943ª Reunião do Conselho Diretor, de 15/05/2025 · `TtK1CE4bGK8`
+- 2025-04-25 · 28ª Reunião Extraordinária do Conselho Diretor, de 25/04/2025 · `94Id7WD6fE8`
+- 2025-04-03 · 942ª Reunião do Conselho Diretor, de 03/04/2025 · `IDqJ1plBSyY`
+- 2025-03-13 · 941ª Reunião do Conselho Diretor, de 13/03/2025 · `zDE0uFmvY8M`
+- 2025-02-13 · 940ª Reunião do Conselho Diretor, de 13/02/2025 · `TAkG2liRPko`
+- 2024-12-05 · 939ª Reunião do Conselho Diretor, de 05/12/2024 · `K1XX47SkkrU`
+
+Vídeos sem legenda registrados: 1 (ver `data/sem_legenda.jsonl`).
