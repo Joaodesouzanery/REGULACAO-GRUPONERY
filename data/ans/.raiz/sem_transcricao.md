@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **332** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/diretoria: 2; 2026/audiencia: 9; 2025/diretoria: 29; 2025/audiencia: 13; 2024/diretoria: 30; 2024/audiencia: 9; 2023/diretoria: 22; 2023/audiencia: 14; 2022/workshop: 2; 2022/diretoria: 36; 2022/audiencia: 9; 2021/diretoria: 29; 2021/audiencia: 3; 2020/diretoria: 33; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 19; 2019/audiencia: 2; 2018/diretoria: 19; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
+Total: **320** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/audiencia: 9; 2025/diretoria: 19; 2025/audiencia: 13; 2024/diretoria: 30; 2024/audiencia: 9; 2023/diretoria: 22; 2023/audiencia: 14; 2022/workshop: 2; 2022/diretoria: 36; 2022/audiencia: 9; 2021/diretoria: 29; 2021/audiencia: 3; 2020/diretoria: 33; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 19; 2019/audiencia: 2; 2018/diretoria: 19; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
 
 - 2109-12-02 · diretoria · 520ª Reunião da Diretoria Colegiada - 02/12/2109 · https://www.youtube.com/watch?v=zL7CWqK8-YI · **legenda desativada/inexistente no YouTube**
 - 2026-11-17 · audiencia · Public Hearing No. 71 · https://www.youtube.com/watch?v=5VPSNQefe5Y · **ainda não baixado (rodar a coleta no Mac)**
@@ -17,22 +17,10 @@ Total: **332** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/d
 - 2026-04-18 · audiencia · Public Hearing No. 65 · https://www.youtube.com/watch?v=Sp-EsW7YSP8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-03-21 · audiencia · Audiência Pública nº 64 · https://www.youtube.com/watch?v=BVjYbkntwz0 · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-02-27 · audiencia · Audiência Pública nº 63 · https://www.youtube.com/watch?v=kqhiOytxQNg · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-01-31 · diretoria · 632nd Meeting of the Board of Directors · https://www.youtube.com/watch?v=o1-OqPuT8bo · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-01-27 · diretoria · 1ª Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=kjVTvQP87Lc · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-12-20 · diretoria · 15ª Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=fi2CdUQ_7cg · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-12-06 · diretoria · 631ª Reunião Ordinária de Diretoria Colegiada · https://www.youtube.com/watch?v=HxvMy0ujehA · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-11-25 · diretoria · 14ª Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=pJ-PRA8p3oA · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-11-20 · audiencia · Audiência Pública nº 61 · https://www.youtube.com/watch?v=oGNNf6W1cdo · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-11-01 · diretoria · 630ª Reunião Ordinária de Diretoria Colegiada · https://www.youtube.com/watch?v=K8_fHdKf4WI · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-10-18 · audiencia · Audiência Pública nº 60 · https://www.youtube.com/watch?v=QaScR68u1g4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-10-07 · diretoria · 629ª Reunião Ordinária de Diretoria Colegiada · https://www.youtube.com/watch?v=GF_OuisKBWk · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-09-20 · audiencia · Audiência Pública nº 59 · https://www.youtube.com/watch?v=GYWwEMxfg-Q · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-09-16 · diretoria · 628ª Reunião Ordinária de Diretoria Colegiada · https://www.youtube.com/watch?v=q9dzHs780fQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-09-07 · diretoria · 13ª Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=jel7l9K59hw · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-09-03 · diretoria · 12ª Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=jdHa8DjN1Ng · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-08-29 · audiencia · Audiência Pública nº 58 · https://www.youtube.com/watch?v=Kpe1jLMLgHc · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-08-26 · diretoria · 627ª Reunião Ordinária de Diretoria Colegiada · https://www.youtube.com/watch?v=15P5zHVt0s4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-08-09 · diretoria · 11ª Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=fobxA6CFdqw · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-08-05 · diretoria · 626º Reunião Ordinária de Diretoria Colegiada · https://www.youtube.com/watch?v=3gk6oHBfgvA · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-07-29 · diretoria · 10ª Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=ad16p7mK-is · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-07-19 · audiencia · Audiência Pública nº57 · https://www.youtube.com/watch?v=Cu_j5RjHhso · **ainda não baixado (rodar a coleta no Mac)**
