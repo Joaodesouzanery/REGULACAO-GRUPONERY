@@ -17,8 +17,8 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2022 | diretoria | 43 | 43 | 0 |
 | 2022 | audiencia | 1 | 0 | 0 |
 | 2021 | workshop | 1 | 0 | 0 |
-| 2021 | diretoria | 47 | 40 | 0 |
-| 2020 | diretoria | 32 | 0 | 0 |
+| 2021 | diretoria | 47 | 47 | 0 |
+| 2020 | diretoria | 32 | 5 | 0 |
 | 2019 | diretoria | 76 | 0 | 0 |
 | 2019 | audiencia | 8 | 0 | 0 |
 | 2018 | diretoria | 19 | 0 | 0 |
@@ -176,5 +176,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2021-03-25 · 2021 - 5ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `1msD6xX8hKo`
 - 2021-03-17 · 2021 - 4ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - · `pCmEKPt_qnk`
 - 2021-03-11 · 2021 - 4ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - · `HTWUTnBwgrI`
+- 2021-03-11 · 2021 - 4ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `d5xsYS6vtrs`
+- 2021-03-03 · 2021 - 3ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - · `w75Ikl1b7-A`
+- 2021-02-23 · 2021 - 3ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `lQO8Lf4RQmQ`
+- 2021-02-09 · 2021 - 2ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `bPe_u5a5lP8`
+- 2021-01-26 · 2021 - 1ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `8O6cN6I8Zbs`
+- 2021-01-22 · 2021 - 2ª Reunião extraordinária Pública da Diretoria Colegiada da Anv · `CigZhWJJcVA`
+- 2021-01-17 · 2021 - 1ª Reunião extraordinária Pública da Diretoria Colegiada da Anv · `sqzWHBN8Imo`
+- 2020-12-16 · 2020 - 23ª Reunião Ordinária Pública da Diretoria Colegiada - 3ª parte · `HKQ-YmVo2Xc`
+- 2020-12-15 · 2020 - 23ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `cWRcnuEwzoE`
+- 2020-12-15 · 2020 -  23ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `37L-EbaIbYg`
+- 2020-12-10 · 2020 - 11ª Reunião Extraordinária Pública da Diretoria Colegiada da An · `J9PN4yDxIc0`
+- 2020-12-01 · 2020 - 22ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `By5dlvE-ItQ`
 
 Vídeos sem legenda registrados: 5 (ver `data/sem_legenda.jsonl`).
