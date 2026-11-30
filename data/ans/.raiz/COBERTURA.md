@@ -11,9 +11,9 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2026 | audiencia | 9 | 0 | 0 |
 | 2025 | diretoria | 29 | 29 | 0 |
 | 2025 | audiencia | 13 | 0 | 0 |
-| 2024 | diretoria | 30 | 29 | 0 |
+| 2024 | diretoria | 30 | 30 | 0 |
 | 2024 | audiencia | 9 | 0 | 0 |
-| 2023 | diretoria | 22 | 0 | 0 |
+| 2023 | diretoria | 22 | 11 | 0 |
 | 2023 | audiencia | 14 | 0 | 0 |
 | 2022 | workshop | 2 | 0 | 0 |
 | 2022 | diretoria | 36 | 0 | 0 |
@@ -106,5 +106,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2024-03-06 · 1ª Reunião Extraordinária da Diretoria Colegiada · `Fv_iiJ8gwjQ`
 - 2024-02-27 · 602ª Reunião da Diretoria Colegiada · `A19b59F3eCQ`
 - 2024-02-08 · 601ª Reunião Ordinária de Diretoria Colegiada · `nB25gYO38ME`
+- 2024-01-16 · 600ª Reunião da Diretoria Colegiada · `YqICeC8yuF8`
+- 2023-12-19 · 599ª Reunião da Diretoria Colegiada · `Q5XO8x4Cq7g`
+- 2023-12-09 · 10ª Reunião Extraordinária de Diretoria Colegiada · `2-VsVUJur5Q`
+- 2023-11-28 · 598ª Reunião da Diretoria Colegiada · `zUeVub0Gy_o`
+- 2023-11-07 · 597ª Reunião da Diretoria Colegiada · `mePrTkPaRRI`
+- 2023-10-17 · 596ª Reunião da Diretoria Colegiada · `EAABFBoyiYI`
+- 2023-10-03 · 9ª Reunião Extraordinária da Diretoria Colegiada · `h8-3zSfhEik`
+- 2023-09-26 · 595ª Reunião da Diretoria Colegiada · `EAhXKmAA57Y`
+- 2023-09-05 · 594ª Reunião da Diretoria Colegiada · `r7_hXfF515s`
+- 2023-08-31 · 7ª Reunião Extraordinária da Diretoria Colegiada · `btzlh6bM7j4`
+- 2023-08-08 · 6ª Reunião Extraordinária de Diretoria Colegiada · `sTHR-vKkkVk`
+- 2023-07-25 · 592ª Reunião da Diretoria Colegiada · `FzGqwx8JJH4`
 
 Vídeos sem legenda registrados: 1 (ver `data/sem_legenda.jsonl`).
