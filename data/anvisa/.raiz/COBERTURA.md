@@ -19,9 +19,9 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2021 | workshop | 1 | 0 | 0 |
 | 2021 | diretoria | 47 | 47 | 0 |
 | 2020 | diretoria | 32 | 30 | 0 |
-| 2019 | diretoria | 76 | 71 | 0 |
+| 2019 | diretoria | 76 | 74 | 0 |
 | 2019 | audiencia | 8 | 0 | 0 |
-| 2018 | diretoria | 19 | 0 | 0 |
+| 2018 | diretoria | 19 | 9 | 0 |
 | 2017 | diretoria | 11 | 0 | 0 |
 | 2016 | workshop | 2 | 0 | 0 |
 | 2016 | diretoria | 41 | 0 | 0 |
@@ -283,6 +283,18 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2019-02-20 · 2018 - 19ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `2yzk3YXJUIo`
 - 2019-02-19 · 2018 - 2ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - · `9PnfiyGalig`
 - 2019-02-19 · 2018 - 1ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa-  · `MvytNSc6ZxY`
+- 2019-02-14 · 2019 - 4ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `nmCe_b2GHvA`
 - 2019-02-14 · 2018 - 1ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - · `gRKoNln_sbk`
+- 2019-02-06 · 2019 - 1ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `q0Ztp85Rvzc`
+- 2019-01-17 · 2018 - 10ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `CLEFAbvf5-0`
+- 2018-11-29 · 2018 -4 ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - · `jBlqtJsZ4so`
+- 2018-11-29 · 2018 - 4ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - · `G0DL8AwPocI`
+- 2018-11-29 · 2018 - 10ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `WRwU_oL-ppQ`
+- 2018-11-29 · 2018 - 10ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `HJdbr5dPNfo`
+- 2018-11-14 · 2018 - 7ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - · `tAStGb5Va1g`
+- 2018-11-14 · 2018 - 7ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - · `h7gKUznfAP8`
+- 2018-10-30 · 2013 - 9ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - · `MiY_xDQQKP0`
+- 2018-10-30 · 2013 - 9ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `okmOVin_2wI`
+- 2018-10-23 · 2018 - 23ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `hdY_05E_wFQ`
 
-Vídeos sem legenda registrados: 8 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 9 (ver `data/sem_legenda.jsonl`).
