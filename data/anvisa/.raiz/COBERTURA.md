@@ -14,7 +14,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2023 | workshop | 2 | 0 | 0 |
 | 2023 | diretoria | 29 | 24 | 0 |
 | 2023 | audiencia | 2 | 0 | 0 |
-| 2022 | diretoria | 43 | 23 | 0 |
+| 2022 | diretoria | 43 | 35 | 0 |
 | 2022 | audiencia | 1 | 0 | 0 |
 | 2021 | workshop | 1 | 0 | 0 |
 | 2021 | diretoria | 47 | 0 | 0 |
@@ -116,5 +116,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2022-07-06 · 2022 - 12ª Reunião ordinária Pública da Diretoria Colegiada da Anvisa · `OIXKthJUZXU`
 - 2022-07-06 · 2022 -  10ª Reunião Extraordinária Pública da Diretoria Colegiada da A · `qqCQVGQVt-A`
 - 2022-06-30 · 2022 -  9ª Reunião Extraordinária Pública da Diretoria Colegiada da An · `bhHs8F9NoCY`
+- 2022-06-21 · 2022 -  8ª Reunião extraordinária Pública da Diretoria Colegiada da An · `OziPSzNt0iU`
+- 2022-05-12 · 2022 -  8ª Reunião ordinária Pública da Diretoria Colegiada da Anvisa · `SmtItDk0eKA`
+- 2022-05-12 · 2022 -  7ª Reunião ordinária Pública da Diretoria Colegiada da Anvisa · `Il5rZQHwSrk`
+- 2022-05-04 · 2022 -  7ª Reunião extraordinária Pública da Diretoria Colegiada da An · `MMNcGqCxRQ0`
+- 2022-04-28 · 2022 - 7ª Reunião ordinária Pública da Diretoria Colegiada da Anvisa · `kwqwp5R4N8M`
+- 2022-04-27 · 2022 -  7ª Reunião ordinária Pública da Diretoria Colegiada da Anvisa · `-h5sT-eZWos`
+- 2022-03-30 · 2022 -  6ª Reunião extraordinária Pública da Diretoria Colegiada da An · `8sPar_pfefY`
+- 2022-03-23 · 2022 - 5ª Reunião ordinária Pública da Diretoria Colegiada da Anvisa · `AOLZkwMcYXM`
+- 2022-03-09 · 2022 - 4ª Reunião ordinária Pública da Diretoria Colegiada da Anvisa · `K9pMO15xlT4`
+- 2022-02-24 · 2022 - 5ª Reunião Extraordinária Pública da Diretoria Colegiada da Anv · `oFKyK6BXjFw`
+- 2022-02-23 · 2022 - 3ª Reunião ordinária Pública da Diretoria Colegiada da Anvisa · `e39zKblYPv4`
+- 2022-02-18 · 2022   2ª Reunião extraordinária Pública da Diretoria Colegiada da Anv · `RBhKEwzuObQ`
 
 Vídeos sem legenda registrados: 5 (ver `data/sem_legenda.jsonl`).
