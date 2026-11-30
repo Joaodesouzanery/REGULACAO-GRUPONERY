@@ -1,0 +1,90 @@
+{
+  "meta": {"video_id": "PTMPzYJDM1I", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "881", "data": "2023-07-03", "formato": "presencial/transmitida pelo YouTube",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente; inferido)",
+    "diretores_presentes": ["Veronica Sánchez", "Ana Carolina Argolo", "Mauricio Abijaodi", "Luis André Muniz"],
+    "ausentes": [],
+    "observacoes": ["Reunião deliberativa ordinária; abertura informa quatro membros da diretoria presentes. Ata da 880 (22/06/2023) aprovada.", "Comunicados: visita ao programa Produtor de Água (nascente do São Francisco, MG); apresentação da ANA na Comissão de Infraestrutura do Senado; 45 anos da OTCA; adesão do Mato Grosso ao Pacto pela Governança das Águas (sexto estado).", "Sem pedidos de sustentação oral. 5 itens deliberados; o 1 foi voto-vista de Mauricio Abijaodi."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:23:00",
+      "processo": "42/28/2019 (número transcrito como «42 28 de 2019»; incerto)", "interessado": "Maria Cacilda (Arroio), Fazenda Singular, PCH Machado Mineiro, Ninheira (MG)",
+      "assunto": "Renovação da outorga 1760/2019 de captação para irrigação de 150 ha de café, bacia do Rio Pardo (MG); voto-vista",
+      "tema": ["outorga de uso de recursos hídricos", "irrigação", "marco regulatório da Bacia do Rio Pardo", "bacia crítica", "voto-vista"],
+      "relator": "Ana Carolina Argolo", "resultado": "aprovado, seguindo o voto-vista de Mauricio Abijaodi (renovação para 150 ha); relatora vencida",
+      "resumo_voto": "Relatora propunha renovação em duas etapas (50 ha agora; demais 100 ha na prioridade 5 do marco regulatório). Abijaodi divergiu: houve ruptura do encadeamento das outorgas em 2014, a outorga segue vigente pelo art. 13 §1º da Res. ANA 1941/2017, boa-fé do usuário e implantação em curso; renovar os 150 ha (prioridade 2, Res. 101/2021) com comprovação da implantação total até o fim do ano. Relatora manteve o voto. Presidente e Luis André acompanharam Abijaodi.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relatora, renovação em duas etapas; mantém o voto; vencida", "ts": "0:50:29", "justificativa": "o marco regulatório em bacia crítica reduz a discricionariedade e dá tecnicidade às análises; nenhum elemento do voto-vista deixou de ser considerado", "confianca": "alta"},
+        {"diretor": "Mauricio Abijaodi", "voto": "voto-vista: diverge da relatora, renova 150 ha", "ts": "0:23:20", "justificativa": "houve interrupção do encadeamento das outorgas em 2014; outorga prorrogada até decisão (art. 13 §1º Res. 1941/2017); boa-fé e esforços de implantação; imagens de satélite mostram cerca de 100 ha implantados e 50 ha em preparo", "tom": "técnico, cordial", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o voto-vista (renovação para 150 ha)", "ts": "0:50:49", "justificativa": "ambas as propostas são pela renovação; acompanha Abijaodi para 150 ha", "confianca": "media"},
+        {"diretor": "Luis André Muniz", "voto": "acompanha o voto-vista", "ts": "0:52:00", "justificativa": "área é de café, cuja prática de troca das plantas pode explicar imagens de satélite sem plantio; diligências de Abijaodi trouxeram evidências; enquadramento original deveria ser grupo 2", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:55:00",
+      "processo": "3/87/2022 (transcrito como «3,87 de 2022»; incerto)", "interessado": "ANEEL (solicitante); Rodrigo Pedroso Energia Ltda. (projetista); PCH Paraoquena, Rio Pomba, Palma (MG)",
+      "assunto": "Declaração de reserva de disponibilidade hídrica (DRDH) para a PCH Paraoquena (13,9 MW)",
+      "tema": ["declaração de reserva de disponibilidade hídrica", "aproveitamento hidrelétrico (PCH)", "bacia do Paraíba do Sul"],
+      "relator": "Ana Carolina Argolo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Favorável à emissão da DRDH conforme minuta do parecer técnico 36/2023 da SRE; operação a fio d'água, sem trecho de vazão reduzida; condicionantes de vazão remanescente no enchimento e monitoramento de descarga sólida.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relatora, aprova", "ts": "0:55:00", "justificativa": "instrução em conformidade com os normativos e presunção de fidedignidade; favorável conforme minuta anexa", "confianca": "alta"},
+        {"diretor": "Luis André Muniz", "voto": "acompanha a relatora", "ts": "1:06:30", "confianca": "media"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha a relatora (implícito; unanimidade declarada)", "ts": "1:06:30", "confianca": "baixa"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha a relatora (proclama unanimidade)", "ts": "1:06:50", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "1:07:07",
+      "processo": "1099/2022", "interessado": "ANEEL (solicitante); Hidrelétrica Santa Luzia Ltda.; PCH Santa Luzia, Rio Juína, Comodoro (MT)",
+      "assunto": "DRDH para a PCH Santa Luzia (13,4 MW)",
+      "tema": ["declaração de reserva de disponibilidade hídrica", "aproveitamento hidrelétrico (PCH)", "bacia do Amazonas / Tapajós"],
+      "relator": "Ana Carolina Argolo", "resultado": "aprovado por unanimidade dos presentes",
+      "resumo_voto": "Favorável à DRDH conforme parecer técnico 43/2023; ANA poderá estabelecer de ofício vazão remanescente no trecho de vazão reduzida (8,9 km), limitada à Q95 de 25,5 m3/s mais vazão ambiental.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relatora, aprova", "ts": "1:17:30", "justificativa": "instrução conforme normativos e presunção de fidedignidade das informações", "confianca": "alta"},
+        {"diretor": "Luis André Muniz", "voto": "acompanha a relatora", "ts": "1:18:20", "confianca": "media"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha a relatora (implícito)", "ts": "1:18:20", "confianca": "baixa"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha a relatora (proclama unanimidade)", "ts": "1:18:40", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4", "ts": "1:19:52",
+      "processo": "3708/2022", "interessado": "Baguari I Geração de Energia Elétrica S.A.; UHE Baguari, Rio Doce, Governador Valadares (MG)",
+      "assunto": "Alteração da outorga (Res. ANA 682/2008): prorrogação da vigência até 20/03/2046 conforme aditamento da concessão",
+      "tema": ["outorga de uso de recursos hídricos", "aproveitamento hidrelétrico (UHE)", "bacia do Rio Doce", "prorrogação de concessão"],
+      "relator": "Ana Carolina Argolo", "resultado": "aprovado por unanimidade dos presentes",
+      "resumo_voto": "Favorável à alteração conforme parecer técnico 37/2023; correção de dados técnicos (altura da barragem, área e volume do reservatório, coordenadas) e atualização das séries de vazões e usos consuntivos.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relatora, aprova", "ts": "1:24:50", "justificativa": "instrução conforme normativos; deliberação cabe à diretoria por se tratar de hidrelétrica acima de 5.000 kW", "confianca": "alta"},
+        {"diretor": "Luis André Muniz", "voto": "acompanha a relatora", "ts": "1:25:20", "confianca": "media"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha a relatora (implícito)", "ts": "1:25:20", "confianca": "baixa"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha a relatora (proclama unanimidade)", "ts": "1:25:40", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "5", "ts": "1:26:45",
+      "processo": "615/2021 (transcrito como «06 15 de 2021»; incerto)", "interessado": "Itapebi Geração de Energia S.A.; UHE Itapebi, Rio Jequitinhonha, Itapebi (BA)",
+      "assunto": "Outorga de direito de uso de recursos hídricos para a UHE Itapebi (462 MW), com vazão mínima defluente e níveis operativos ajustados",
+      "tema": ["outorga de uso de recursos hídricos", "aproveitamento hidrelétrico (UHE)", "vazão mínima defluente", "bacia do Jequitinhonha"],
+      "relator": "Luis André Muniz", "resultado": "aprovado por unanimidade dos presentes",
+      "resumo_voto": "Favorável à emissão da outorga, concessão até 31/08/2035; vazão mínima defluente de 40 m3/s sugerida pela área técnica; condicionantes de operação com ONS, monitoramento e segurança de barragem.",
+      "votos": [
+        {"diretor": "Luis André Muniz", "voto": "relator, aprova", "ts": "1:34:30", "justificativa": "com fundamento nas manifestações das áreas técnicas competentes", "confianca": "alta"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator", "ts": "1:35:00", "confianca": "media"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator (implícito)", "ts": "1:35:00", "confianca": "baixa"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator (proclama unanimidade)", "ts": "1:35:48", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "A presidente da sessão não é nomeada na legenda; atribuída a Veronica Sánchez (Diretora-Presidente em 2023, conforme mandatos.json), confiança media.",
+    "Quatro diretores presentes inferidos: Veronica Sánchez, Ana Carolina Argolo, Mauricio Abijaodi e Luis André Muniz; a legenda grafa «Felipe», «Luiz André», «abijald» e «Carolina».",
+    "Numeração de processos (42/28/2019, 3/87/2022, 615/2021) vem da legenda automática e pode estar errada.",
+    "Nos itens 2 a 5 a legenda não separa as falas dos seguidores; os ts e votos de acompanhamento são aproximados, e os votos de Abijaodi e Ana Carolina nos itens em que não foram relatores são inferidos pela declaração de unanimidade.",
+    "O trecho inicial da legenda começa em 0:18:02 (transmissão sem o começo)."
+  ]
+}

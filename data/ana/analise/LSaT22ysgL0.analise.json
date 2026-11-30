@@ -1,0 +1,64 @@
+{
+ "meta": {"video_id": "LSaT22ysgL0", "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "904", "data": "2024-03-25", "formato": "híbrido (presencial e remoto)",
+  "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente)",
+  "diretores_presentes": ["Veronica Sánchez", "Filipe Sampaio", "Marcelo Medeiros", "Nazareno Araújo", "Ana Carolina Argolo"],
+  "ausentes": [],
+  "observacoes": ["Nazareno Araújo e Ana Carolina Argolo participaram remotamente.", "Presidente retornou de licença-maternidade; ata da 903 aprovada.", "3 itens deliberados, todos aprovados por unanimidade; sem extrapauta."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:13:20",
+   "processo": "02501.004911/2023", "interessado": "empreendedores de barragens (usuários de recursos hídricos)",
+   "assunto": "Prorrogação do prazo de preenchimento do extrato da Inspeção de Segurança Regular (ISR) de barragens referente a 2023 e dos prazos de condicionantes e outorgas, em função do ataque cibernético aos sistemas da ANA (altera Resolução ANA 170/2023)",
+   "tema": ["segurança de barragens", "regulação normativa (resolução)", "outorga", "prazos / ataque cibernético"],
+   "relator": "Ana Carolina Argolo", "resultado": "aprovado por unanimidade, com alteração do art. 1º da Res. 170/2023",
+   "resumo_voto": "Novo prazo do extrato ISR 2023 coincidente com o de 2024 (31/12/2024), pois o sistema antigo não pode ser restaurado e o novo será no SNISB. Acolhendo sugestão de Nazareno Araújo, o art. 1º passa a prorrogar por 180 dias, a contar de 18/12/2023 (retorno do Regla), prazos de condicionantes e vigências de DRDH, outorgas preventivas e outorgas de direito de uso. Presidente sugeriu explicitar a data limite (cerca de 18 de junho).",
+   "votos": [
+    {"diretor": "Ana Carolina Argolo", "voto": "relatora, aprova com acréscimo da alteração do art. 1º", "ts": "0:24:00", "justificativa": "área técnica não consegue restaurar sistema antigo; adequar prazos ao retorno do Regla em 18/12/2023", "confianca": "alta"},
+    {"diretor": "Nazareno Araújo", "voto": "acompanha a relatora; sugeriu tratar também prazos do art. 1º", "ts": "0:21:00", "justificativa": "dar clareza aos usuários sobre as datas", "confianca": "media"},
+    {"diretor": "Marcelo Medeiros", "voto": "acompanha a relatora, favorável às duas alterações de data", "ts": "0:25:01", "confianca": "alta"},
+    {"diretor": "Filipe Sampaio", "voto": "acompanha a relatora", "ts": "0:25:29", "confianca": "media"},
+    {"diretor": "Veronica Sánchez", "voto": "acompanha a relatora; sugere explicitar a data limite", "ts": "0:26:00", "justificativa": "clareza na comunicação aos usuários", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:26:41",
+   "processo": "02501.001636/2020", "interessado": "Furnas Centrais Elétricas S.A. (UHE Marimbondo, Rio Grande, Fronteira/MG)",
+   "assunto": "Alteração da outorga de direito de uso de recursos hídricos da UHE Marimbondo para adequar vigência ao novo contrato de concessão (até 17/06/2052)",
+   "tema": ["outorga", "hidrelétrica", "bacia do Rio Grande"],
+   "relator": "Nazareno Araújo", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Emissão de novo ato de outorga em nome de Furnas, revogando a anterior (Res. 1414/2020, vigência até 2042), com vigência alinhada à concessão (2052), atualização de usos consuntivos a montante, área e volume do reservatório e série de vazões 2015-2023.",
+   "votos": [
+    {"diretor": "Nazareno Araújo", "voto": "relator, aprova a emissão da outorga", "ts": "0:30:00", "justificativa": "manifestações das áreas técnicas; alinhar outorga ao contrato de concessão", "confianca": "alta"},
+    {"diretor": "Marcelo Medeiros", "voto": "acompanha o relator", "ts": "0:31:26", "confianca": "alta"},
+    {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:31:35", "confianca": "baixa"},
+    {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:31:42", "confianca": "alta"},
+    {"diretor": "Veronica Sánchez", "voto": "aprova (preside; proclama unanimidade)", "ts": "0:31:51", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:31:58",
+   "processo": "904/2024 (número conforme legenda; incerto)", "interessado": "Águas Industriais do Açu S.A. (Porto do Açu, São João da Barra/RJ)",
+   "assunto": "Outorga preventiva de uso de recursos hídricos para captação no rio Paraíba do Sul, finalidade indústria, para o Porto do Açu e distrito industrial associado",
+   "tema": ["outorga preventiva", "indústria", "Porto do Açu", "rio Paraíba do Sul"],
+   "relator": "Marcelo Medeiros", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Parecer técnico 274 da SRE recomenda a emissão; mesmo ponto de captação da outorga de 2020 (expirada em 2023), comprometimento individual 1,23 e coletivo 3,47 em 3 anos, baixo por estar próximo à foz com grande disponibilidade; pedido feito pela subsidiária responsável pela captação.",
+   "votos": [
+    {"diretor": "Marcelo Medeiros", "voto": "relator, favorável à emissão da outorga preventiva", "ts": "0:34:30", "justificativa": "grande disponibilidade hídrica e baixo comprometimento no trecho", "confianca": "alta"},
+    {"diretor": "Nazareno Araújo", "voto": "acompanha o relator", "ts": "0:35:20", "confianca": "alta"},
+    {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:35:25", "confianca": "media"},
+    {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:35:30", "confianca": "alta"},
+    {"diretor": "Veronica Sánchez", "voto": "aprova (preside; proclama unanimidade)", "ts": "0:35:40", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeada na legenda: atribuída a Veronica Sánchez (Diretora-Presidente, mandato 2022-2026 em data/ana/mandatos.json; retorno de licença-maternidade mencionado) com confiança média.",
+  "Legenda automática: sem timestamps por fala no .md (bloco único); ts de votos de seguidores aproximados a partir da transcrição bruta.",
+  "Número do processo do item 3 lido como 904/2024 pode ser erro de legenda (coincide com o nº da reunião).",
+  "Votos de Ana Carolina no item 2 e dos seguidores têm trecho incompleto na legenda (áudio remoto instável)."
+ ]
+}

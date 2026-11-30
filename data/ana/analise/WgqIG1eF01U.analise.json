@@ -1,0 +1,71 @@
+{
+  "meta": {"video_id": "WgqIG1eF01U", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "907", "data": "2024-05-20", "formato": "reunião deliberativa ordinária da Diretoria Colegiada",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente, inferido)",
+    "diretores_presentes": ["Veronica Sánchez", "Marcelo Medeiros", "Marco Neves"],
+    "ausentes": [],
+    "observacoes": ["Aprovadas as atas da 906ª reunião e da 27ª extraordinária (13/05).", "Antes da pauta, a Diretoria autorizou de ofício a prorrogação por 6 meses, a partir de 31/12/2024, das outorgas do Rio Grande do Sul que vencem em 2024 (cerca de 62), por causa da calamidade no estado.", "3 itens deliberados, todos unânimes. Sem pedidos de sustentação oral."]
+  },
+  "itens": [
+    {
+      "id": "extrapauta", "ts": "0:09:30",
+      "processo": "", "interessado": "Usuários de outorga do Rio Grande do Sul",
+      "assunto": "Prorrogação de ofício por 6 meses, a partir de 31/12/2024, das outorgas emitidas pela ANA no Rio Grande do Sul com vencimento em 2024 (62 segundo levantamento preliminar da SRE), em razão da calamidade",
+      "tema": ["outorga", "calamidade Rio Grande do Sul", "irrigação"],
+      "relator": "Veronica Sánchez (proponente, inferido)", "resultado": "autorizado por unanimidade (consulta informal, registro em ata)",
+      "resumo_voto": "Proposta do presidente da sessão; SRE fará a prorrogação. Usuários que queiram podem pedir renovação no rito normal.",
+      "votos": [
+        {"diretor": "Veronica Sánchez", "voto": "propõe a prorrogação", "ts": "0:10:05", "justificativa": "calamidade afeta 85% dos municípios e redes de comunicação, dificultando pedidos de prorrogação", "confianca": "media"},
+        {"diretor": "Marco Neves", "voto": "de acordo", "ts": "0:11:28", "justificativa": "oportuno e resposta da agência à situação do estado; atos de outorga estão na governabilidade da ANA", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "de acordo", "ts": "0:12:15", "justificativa": "agência não deve onerar o usuário por prazo meramente administrativo", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "1", "ts": "0:15:18",
+      "processo": "1073/2020", "interessado": "Semig Geração Itutinga S.A.",
+      "assunto": "Alteração da outorga de direito de uso de recursos hídricos da UHE Itutinga (Rio Grande, Itutinga/MG), prorrogando a vigência até 3/1/2053 e atualizando usos consuntivos, curvas cota-área-volume, série de vazões e referências normativas",
+      "tema": ["outorga", "hidrelétrica", "Rio Grande", "Minas Gerais"],
+      "relator": "Marcelo Medeiros", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Favorável à alteração da outorga conforme minuta anexa ao parecer técnico da SRE; prazo decorre do segundo termo aditivo da concessão.",
+      "votos": [
+        {"diretor": "Marcelo Medeiros", "voto": "relator, aprova", "ts": "0:20:10", "justificativa": "alteração de prazo da outorga e ajustes técnicos recomendados pela área técnica", "confianca": "alta"},
+        {"diretor": "Marco Neves", "voto": "acompanha o relator", "ts": "0:20:30", "justificativa": "dentro dos procedimentos corriqueiros da ANA", "confianca": "media"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:20:45", "justificativa": "favorável à prorrogação e às recomendações das áreas técnicas", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:21:17",
+      "processo": "199/2024", "interessado": "Leila Rosane de Souza Fraga",
+      "assunto": "Outorga (renovação) para captação no Arroio São Miguel, Santa Vitória do Palmar/RS, para irrigação de arroz, prazo de 10 anos",
+      "tema": ["outorga", "irrigação", "arroz", "Rio Grande do Sul", "corpo hídrico transfronteiriço"],
+      "relator": "Marco Neves", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Favorável à outorga conforme minuta; análise no SSD Outorga indica disponibilidade hídrica (comprometimento individual 1,5% e coletivo 2,39%).",
+      "votos": [
+        {"diretor": "Marco Neves", "voto": "relator, aprova", "ts": "0:29:00", "justificativa": "demanda compatível com o porte; há disponibilidade hídrica; relevante na calamidade do RS", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "acompanha o relator", "ts": "0:29:40", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:29:50", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:30:13",
+      "processo": "4936/2023", "interessado": "Codevasf; APAC (Pernambuco); COGERH (Ceará)",
+      "assunto": "Revisão do Plano de Gestão Anual 2024 do PISF (Projeto de Integração do Rio São Francisco com as Bacias do Nordeste Setentrional), apenas quanto ao pedido de Pernambuco",
+      "tema": ["PISF", "plano de gestão anual", "regulação normativa", "Pernambuco", "Ceará"],
+      "relator": "Marco Neves", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Ceará retirou o pedido (boa quadra chuvosa); revisão atende só à APAC, com alteração de pequeno vulto e sem impacto tarifário; troca no texto da minuta de «reunião administrativa ordinária» para «reunião deliberativa ordinária».",
+      "votos": [
+        {"diretor": "Marco Neves", "voto": "relator, aprova", "ts": "0:39:43", "justificativa": "pedido atende à Resolução 168/2023 e foi validado pelo MDR e Codevasf", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "acompanha o relator", "ts": "0:40:28", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:40:35", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não é nomeado na legenda; atribuído a Veronica Sánchez (Diretora-Presidente em 2024, citada como «diretora Verônica» pelos colegas), confiança media.",
+    "O primeiro marcador do texto é 0:08:11; ts dos votos de seguidores são aproximados.",
+    "A deliberação da prorrogação das outorgas do RS foi feita por consulta oral, sem número de processo; registrada como item extrapauta.",
+    "Nome do interessado do item 1 (Semig/Cemig) e valores numéricos vêm de legenda automática e podem conter erros."
+  ]
+}

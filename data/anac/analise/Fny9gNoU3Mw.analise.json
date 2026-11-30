@@ -1,0 +1,181 @@
+{
+ "meta": {
+  "video_id": "Fny9gNoU3Mw",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1ª Extraordinária de 2023",
+  "data": "2023-06-30",
+  "formato": "presencial com participação remota de Benevides",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Luiz Ricardo",
+   "Benevides"
+  ],
+  "ausentes": [
+   "Catanant (ausência justificada, afastamento oficial)"
+  ],
+  "observacoes": [
+   "Sessão curta (encerrada às 15h41); 3 itens deliberados e 1 retirado de pauta.",
+   "A fala de abertura cita 29 de junho; a data do vídeo/título é 30/06/2023."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:09:02",
+   "processo": "Edital de leilão nº 01/2023",
+   "interessado": "Aeroporto de São Gonçalo do Amarante (relicitação)",
+   "assunto": "Referendo da homologação e adjudicação do resultado do leilão do Edital 01/2023, decidido pelo Presidente substituto após a última reunião deliberativa",
+   "tema": [
+    "concessão de aeroporto",
+    "relicitação",
+    "leilão",
+    "referendo"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado (referendado)",
+   "resumo_voto": "Pereira dispensou a leitura da decisão e abriu a votação; os demais referendaram.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, autor do ato referendado",
+     "ts": "0:09:02",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "ratifica",
+     "ts": "0:09:45",
+     "justificativa": "«eu ratifico»",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "de acordo (referenda)",
+     "ts": "0:09:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:10:08",
+   "processo": "não identificado",
+   "interessado": "Inframérica Concessionária do Aeroporto de São Gonçalo do Amarante S.A.",
+   "assunto": "Revisão do fluxo de caixa marginal aprovado pela Decisão 594/2022 (reequilíbrio pós-covid 2022): desequilíbrio revisto para R$ 12.287.375,83 (dez/2022), alta de 8,23%",
+   "tema": [
+    "concessão de aeroporto",
+    "reequilíbrio econômico-financeiro",
+    "relicitação",
+    "São Gonçalo do Amarante",
+    "Inframérica"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Valores realizados em 2022 (despesas maiores, receita menor) atualizados pela SRA; montante integra a indenização da relicitação (IPCA e taxa de 9,08%); celeridade necessária por causa da relicitação em curso.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "0:15:40",
+     "justificativa": "valores deverão compor a indenização da relicitação; processos devem tramitar com celeridade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:15:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:15:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:15:59",
+   "processo": "00058014.549/2023-11 e 00058014.592/2023-86 (legenda imprecisa)",
+   "interessado": "Terra Nova Trading Ltda. e Rafael Garavelo Soares (piloto)",
+   "assunto": "Recurso administrativo contra medidas cautelares (impedimento da aeronave e suspensão de habilitação do piloto) aplicadas pela SFI em fiscalização de 9/3/2023",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "medida cautelar",
+    "segurança operacional",
+    "TCC"
+   ],
+   "relator": "Catanant (ausente; relatório e voto lidos por Tiago Pereira, art. 19 §2º IN 166/2020)",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Recurso do piloto conhecido e provido, afastando a cautelar por não restar risco iminente desde 23/6/2023 (piloto identificado, documentos apresentados, aeronave regularizada); recurso da empresa prejudicado por perda de objeto; caso encaminhado ao projeto de regulação responsiva; condutas seguem em processos sancionadores.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "vota com o relator (leu o voto de Catanant)",
+     "ts": "0:34:30",
+     "justificativa": "cautelar cumpriu objetivo; TCC não mais pertinente",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:32:45",
+     "justificativa": "acompanha, mas considera grave a evasão da fiscalização, a ser julgada no processo sancionador",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:33:40",
+     "justificativa": "retirada da cautelar oportuna; continuidade do processo sancionador",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:34:38",
+   "processo": "não identificado",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Indenização de investimentos em bens reversíveis não amortizados no processo de relicitação",
+   "tema": [
+    "concessão de aeroporto",
+    "relicitação",
+    "bens reversíveis",
+    "indenização",
+    "retirado de pauta"
+   ],
+   "relator": "Benevides",
+   "resultado": "retirado de pauta pelo relator, com renovação de prazo",
+   "resumo_voto": "Havia pedido de sustentação oral do representante da interessada; Benevides pediu a retirada de pauta com renovação de prazo para deliberação.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "pede retirada de pauta",
+     "ts": "0:35:09",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "4",
+   "processo": "Viracopos, indenização de bens reversíveis",
+   "motivo": "retirada de pauta pelo relator Benevides, com renovação de prazo"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números imprecisos (ex.: Catanant aparece como «katanan»; Benevides citado como «Rogério Benevides»).",
+  "Presidente da sessão: Tiago Pereira, Presidente substituto, citado na própria fala; voto atribuído por inferência.",
+  "Votos de Luiz Ricardo e Benevides no item 1 e de Benevides nos itens 2 e 3 são breves e aproximados; no item 3 a fala de Benevides é pouco clara.",
+  "Catanant ausente; não votou.",
+  "Número dos processos e do item 2 não estão claros na legenda."
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "meta": {
+  "video_id": "U_SlJzvhYh8",
+  "fonte": "legenda automática do YouTube; falantes pouco identificados; ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "8",
+  "data": "2023-05-09",
+  "formato": "presencial/híbrida",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Catanant",
+   "Luiz Ricardo",
+   "Benevides"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "8ª reunião deliberativa de 2023; a fala de abertura diz 9 de maio, às 15h, e o encerramento ocorre às 17h11; o título do vídeo traz 10/05/2023 (data de upload).",
+   "6 itens: 3 aprovados (1 por maioria), 3 com ou sem resultado final: item 4 e 6 com pedido de vista."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:24:20",
+   "processo": "autos de infração 0022/2021 e 0022-57/2021 (números parcialmente ilegíveis na legenda)",
+   "interessado": "Paulo Sérgio Orsi e Tiago Martins Gomes (aeronauta)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância em autos de infração (voos remunerados de passageiros sem licença de piloto comercial, falsos registros no diário de bordo, ocultação de acidente); retorno de voto-vista do Diretor-Presidente substituto Tiago Pereira",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "segurança operacional",
+    "transporte aéreo clandestino"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por maioria (3 a 1); prevaleceu o voto-vista de Tiago Pereira; relator vencido",
+   "resumo_voto": "Na 7ª reunião deliberativa eletrônica (27-28/03/2023) o relator votou pela reforma da decisão de primeira instância. O voto-vista diverge: mantém 52 infrações (33 de natureza do voo indevida e 19 da parte 2 do diário de bordo), multa solidária de cerca de R$ 30,7 mil e cassação de todas as licenças e habilitações do aeronauta (agravamento da suspensão de 180 dias, após notificação), com base no art. 289 do CBA e na regulação responsiva.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "voto-vista: nega provimento ao recurso, reforma a decisão de primeira instância (multa solidária e cassação das licenças)",
+     "ts": "0:24:48",
+     "justificativa": "voos remunerados clandestinos sem licença, ocultação de acidente aeronáutico, fraude no diário de bordo, risco aos passageiros; regulação responsiva",
+     "tom": "firme",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "relator, mantém o voto original (vencido)",
+     "ts": "0:34:45",
+     "justificativa": "manteve o voto apresentado na reunião eletrônica anterior",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:35:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:35:35",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:36:07",
+   "processo": "auto de infração 7402/2019",
+   "interessado": "Aeroportos Brasil Viracopos S.A. (concessionária)",
+   "assunto": "Recurso administrativo contra multa por não renovar a garantia de execução contratual do Contrato de Concessão 3/2012 (cláusula 3.1.66), de maio/2018 a dez/2020; sustentação oral do representante da concessionária",
+   "tema": [
+    "aeroportos e concessões",
+    "aeroporto de Viracopos",
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "garantia de execução contratual",
+    "relicitação"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade; provimento parcial, multa reduzida",
+   "resumo_voto": "Rejeitou preliminares de impedimento (o relator só foi superintendente à época da lavratura, sem ter lavrado o auto), bis in idem com caducidade, cerceamento de defesa e prova pericial. Reduziu o critério danos para 0,55 e vantagens para 0,443%; multa diária de 0,993% do teto por 931 dias: 924.483 URTs (cerca de R$ 25,9 milhões). Primeira instância fixara 1.983.855 URTs (cerca de R$ 83 milhões, valores da legenda incertos).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, dá provimento parcial ao recurso",
+     "ts": "0:57:47",
+     "justificativa": "gravidade menor que a ausência sem processo de caducidade, maior que casos paradigmas; proporcionalidade entre multa e vantagem auferida",
+     "tom": "firme",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:09:29",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:09:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:10:00",
+   "processo": "não identificado",
+   "interessado": "SPL (área técnica); setor de aviação geral e pilotos",
+   "assunto": "Proposta de emenda ao RBAC 61 (habilitações de tipo de pilotos; ampliação de 12 para 24 meses do prazo de treinamento/exame de proficiência em aeronaves do RBAC 91 exceto subparte K; Tema 11 da agenda regulatória 2021-22; Programa Voo Simples): nova consulta pública de 20 dias e audiência pública",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "audiência pública",
+    "agenda regulatória",
+    "habilitação de pilotos",
+    "aviação geral",
+    "simuladores",
+    "Voo Simples"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade (nova consulta pública de 20 dias e audiência pública híbrida)",
+   "resumo_voto": "Propõe ajustes de redação (recuperação de experiência recente, uso de diário de bordo eletrônico) e, pela mudança relevante em relação ao texto submetido a consulta, nova consulta pública de 20 dias e audiência pública (art. 10 da Lei 13.848). Cita estudos para ampliar o parque de simuladores com uso do fundo aeroviário.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova nova consulta pública e audiência pública",
+     "ts": "1:10:14",
+     "justificativa": "participação ampla do setor; mudanças novas em relação à primeira consulta",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:18:48",
+     "justificativa": "enfatiza importância do treinamento em simulador para emergências e reconhece que os parâmetros são novos e passíveis de mudança",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator, com ressalva de segurança operacional acima de custo",
+     "ts": "1:21:02",
+     "justificativa": "safety é princípio básico; consulta pública para dimensionar flexibilizações",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:23:00",
+     "justificativa": "preocupação com incentivos à nascente indústria nacional de simuladores; elogia atuação da procuradoria",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:25:50",
+   "processo": "IS 119-004 e proposta de emenda ao RBAC 135 (ação 7.1 do Voo Simples)",
+   "interessado": "SPO (área técnica); operadores de táxi aéreo",
+   "assunto": "Proposta de consulta pública sobre emenda ao RBAC 135 (critérios diferenciados para pequenos operadores: grupos A, B, C e D por porte e complexidade); retirado de pauta em 28/02/2023 e reapresentado",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "segurança operacional",
+    "táxi aéreo",
+    "Voo Simples",
+    "pequenos operadores"
+   ],
+   "relator": "Benevides",
+   "resultado": "pedido de vista (Luiz Ricardo); vista concedida; sem deliberação final",
+   "resumo_voto": "O relator votou contra a submissão imediata à consulta pública e por devolver à SPO com recomendações: mínimo de dois pilotos nos grupos C e D, SGSO ou modelo de gestão de risco equiparado, manual e treinamento simplificados, ambiente de experimentação regulatória, pesquisa de interesse dos operadores e ferramenta análoga ao FAA SAFO.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, devolve à área técnica sem aprovar a consulta pública",
+     "ts": "1:33:00",
+     "justificativa": "risco de adesão massiva (cerca de 3.500 aeronaves potenciais no grupo D), 76% dos acidentes em monomotores a pistão ou turboeixo; necessidade de dois pilotos e SGSO",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "pede vista",
+     "ts": "1:48:46",
+     "justificativa": "esteve fora da agência e não teve tempo de analisar as novas ideias; promete voto-vista rápido",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:50:52",
+   "processo": "auto de infração 679/2022",
+   "interessado": "Jimmy Eric de Andrade (piloto privado; nome incerto na legenda)",
+   "assunto": "Recurso administrativo contra multa de R$ 14.400 e suspensão de 40 dias por lançamento inconsistente de 9 voos (16h54) na caderneta digital, sem correspondência com diários de bordo",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "segurança operacional",
+    "registro de horas de voo"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade; provimento parcial",
+   "resumo_voto": "Mantém a autoria (responsabilidade pessoal e intransferível da senha do aeronauta), reduz a multa para R$ 1.600 por razoabilidade e proporcionalidade (menor gravidade, sem histórico) e mantém a suspensão de 40 dias, restrita às habilitações de piloto (excluindo a licença de mecânico).",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, dá provimento parcial",
+     "ts": "1:53:00",
+     "justificativa": "proporcionalidade da multa; suspensão limitada ao âmbito de piloto",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "2:01:58",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "2:02:12",
+   "processo": "Tema 13 da agenda regulatória 2021-22; revisão da IS ANAC",
+   "interessado": "SPO; operadores aeroagrícolas (RBAC 137)",
+   "assunto": "Proposta de emenda ao RBAC 137 (operadores aeroagrícolas) e revisão de instrução suplementar, após consulta pública com 118 contribuições",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "aviação agrícola",
+    "SGSO",
+    "segurança operacional"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "pedido de vista; sem deliberação final",
+   "resumo_voto": "O relator votou favoravelmente à emenda ao RBAC 137 com ajustes, mas contra a retirada do SGSO (revisão da IS desfavorável); pede estudo sobre SGSO, ações de orientação aos operadores, articulação com o DECEA sobre o §137.213(b) com vacância de um ano.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, aprova a emenda com ajustes e rejeita a revisão da IS",
+     "ts": "2:04:00",
+     "justificativa": "SGSO não deve ser tratado como fardo; falta de dados estatísticos e recomendações do SIPAER pesam por postura conservadora",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator, com dúvida sobre exigir SGSO a toda a categoria",
+     "ts": "2:18:23",
+     "justificativa": "defende manuais e guias rápidos como alternativa; SGSO equilibrado e efetivo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "pede vista",
+     "ts": "2:21:03",
+     "justificativa": "dúvidas sobre o setor aeroagrícola, com peculiaridades operacionais; promete trazer o mais rápido possível",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processo e valores podem estar errados (ex.: Catanant aparece como katanan; Benevides como Rogério Benevides).",
+  "A transcrição só traz marcador de falantes no início; quem fala em cada trecho foi inferido pelo contexto.",
+  "Item 2: voto de Benevides não aparece na legenda, embora o resultado seja unânime.",
+  "Item 3: relator inferido como Benevides (Luiz Ricardo diz «como o senhor bendice no seu voto»); o terceiro voto é de falante não identificado; voto de Tiago Pereira inferido (baixa).",
+  "Item 5: votos de Luiz Ricardo e do presidente não captados.",
+  "Item 6: o pedido de vista é atribuído a Tiago Pereira (presidente que encerra a sessão), confiança baixa; Catanant não aparece votando.",
+  "Data: a fala de abertura cita 9 de maio de 2023; o título do vídeo 10/05/2023.",
+  "ts de itens e votos dos seguidores são aproximados."
+ ]
+}

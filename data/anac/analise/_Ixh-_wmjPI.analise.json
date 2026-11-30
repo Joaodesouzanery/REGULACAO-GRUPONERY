@@ -1,0 +1,397 @@
+{
+ "meta": {
+  "video_id": "_Ixh-_wmjPI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "2",
+  "data": "2023-02-07",
+  "formato": "presencial",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Tiago Pereira",
+   "Benevides",
+   "Luiz Ricardo",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão de 15h19 a 16h43; 7 itens: 5 aprovados, 1 em vista conjunta (item 6), todos com votos registrados.",
+   "No encerramento, Noman comenta possível ida à Secretaria Nacional de Aviação Civil e agradece equipes."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:31",
+   "processo": "",
+   "interessado": "Wagner Gentil (aeronauta)",
+   "assunto": "Voto-vista de Catanant em recurso administrativo contra decisão de primeira instância em auto de infração (fraude em declaração de instrução e na Civ digital); multa e suspensão de 90 dias",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "fraude em caderneta de voo (CIV digital)",
+    "pessoal da aviação civil"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade (provimento parcial, com determinação de apuração pela SPL)",
+   "resumo_voto": "Em voto-vista, Catanant acompanhou o relator na íntegra e determinou à SPL apurar possível nova autuação (cassação de licenças) pelos fatos do processo original, respeitando contraditório e prescrição.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provimento parcial do recurso (voto lido em reunião anterior)",
+     "ts": "0:00:41",
+     "justificativa": "Multas de R$ 2.800 por quatro infrações, totalizando R$ 11.200, cumuladas com suspensão de 90 dias das habilitações.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "voto-vista: acompanha o relator na íntegra",
+     "ts": "0:02:40",
+     "justificativa": "Concorda com a violação do dever de lealdade e boa-fé e com o afastamento da sanção pela declaração de instrução (não constava do auto); determina apuração pela SPL de eventual autuação relativa à fraude na prova de proficiência, atentando à prescrição.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:06:32",
+     "justificativa": "Já havia votado acompanhando o relator em 2022.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:06:41",
+     "justificativa": "Concordância com o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:06:48",
+     "justificativa": "Acompanha o relator; aprovado por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:07:01",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Voto-vista de Luiz Ricardo sobre proposta de RBAC 63 (licença de comissário de voo) e emendas aos RBAC 121 e 141",
+   "tema": [
+    "regulação normativa (RBAC)",
+    "formação de comissários de voo",
+    "exame teórico ANAC",
+    "centros de instrução (CIAC)",
+    "avaliação de resultado regulatório"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por maioria, conforme voto-vista de Luiz Ricardo (manutenção do exame teórico, vacância até 31/12/2023, avaliação de resultado regulatório em 4 anos)",
+   "resumo_voto": "Relator manteve voto original (fim do exame teórico e do curso em CIAC). Luiz Ricardo divergiu parcialmente: manter o exame teórico da ANAC, vacatio legis de 1 ano, reestruturar banco de questões, AIR em 4 anos e inclusão na agenda regulatória. Pereira acompanhou o relator no mérito mas sugeriu vigência em 1º/1/2024 e avaliação de resultado; Benevides acompanhou o voto-vista; Catanant acompanhou o relator com as sugestões de Pereira.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, mantém voto original; vencido no mérito",
+     "ts": "0:19:10",
+     "justificativa": "Manteve a posição do voto original (extinção do exame teórico); depois acompanhou a decisão final com vacância até 31/12 e AIR.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "voto-vista: diverge parcialmente do relator",
+     "ts": "0:07:01",
+     "justificativa": "Mantém exame teórico aplicado pela ANAC; exige vacatio de 1 ano; exame prático não basta; impactos nos CIAC e custos aos operadores; pede avaliação de resultado regulatório em 4 anos e atualização do banco de questões.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator no mérito, com sugestões",
+     "ts": "0:19:18",
+     "justificativa": "Sugere vigência a partir de 1º de janeiro do ano seguinte, com vacância até 31/12, e não se opõe à avaliação de resultado regulatório proposta no voto-vista.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:21:40",
+     "justificativa": "Abordagem paulatina é melhor; manutenção do exame teórico e um ano de transição para sustentabilidade dos centros de instrução; comissários são agentes de segurança de voo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator com as sugestões de Tiago Pereira",
+     "ts": "0:24:42",
+     "justificativa": "Vacância até 31/12 e avaliação de resultado regulatório.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:25:28",
+   "processo": "",
+   "interessado": "Concessionária Inframérica (aeroporto de São Gonçalo do Amarante)",
+   "assunto": "Relicitação do contrato de concessão 001/2011 do aeroporto Governador Aluízio Alves (São Gonçalo do Amarante/RN): aprovação do edital, minuta de contrato, anexos e manual de procedimentos do leilão (B3), leilão em 19/05/2023",
+   "tema": [
+    "concessão de aeroporto",
+    "relicitação",
+    "edital de leilão",
+    "TCU",
+    "aeroportos_concessoes"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator aprovou publicação do edital e anexos após acórdão 8/2023 do TCU e parecer da Procuradoria; primeira relicitação do país. Todos acompanharam, com elogios às equipes.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova",
+     "ts": "0:28:20",
+     "justificativa": "Documentos jurídicos regulares, atende determinações do TCU, aprova edital, contrato e manual do leilão; leilão em 19/05/2023.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:32:50",
+     "justificativa": "Elogia equipes; menciona que o leilão cai em seu aniversário.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:33:05",
+     "justificativa": "Primeira relicitação do país; parabeniza as equipes.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:36:30",
+     "justificativa": "Relicitação completa o ciclo da concessão de aeroportos, permitindo devolução amigável e estruturada.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:37:10",
+     "justificativa": "Parabeniza técnicos e Procuradoria pelo trabalho sólido.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:39:22",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Emenda ao RBAC 61 (licenças, habilitações e certificados de pilotos), Voo Simples: fim da validade de habilitações (TEFAC), treinamento de piloto segundo em comando; vigência em 03/04/2023",
+   "tema": [
+    "regulação normativa (RBAC)",
+    "Voo Simples",
+    "pilotos",
+    "simplificação",
+    "seguranca_certificacao"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator aprova emenda reduzindo burocracia sem alterar nível de segurança; os demais acompanham. Catanant pede campanha de esclarecimento aos pilotos.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova",
+     "ts": "0:43:20",
+     "justificativa": "Extingue validade de habilitações e a taxa TEFAC (~18 mil processos por ano); explicita opção de treinamento para copiloto.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:43:48",
+     "justificativa": "Destaca economia ao piloto menos experiente e evolução da cultura do Voo Simples.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:46:15",
+     "justificativa": "Voo Simples: simplificar focando na segurança que importa.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:46:30",
+     "justificativa": "Destaca simplificação, segurança e economicidade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:47:10",
+     "justificativa": "Pede que a agência faça campanhas de esclarecimento aos pilotos.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:47:43",
+   "processo": "",
+   "interessado": "Leonardo Antonieto Dager (instrutor)",
+   "assunto": "Recurso administrativo contra multa de R$ 9.600 e suspensão de 40 dias por declaração de instrução com dados inexatos",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "fraude em caderneta de voo (CIV digital)",
+    "non bis in idem"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade (provimento; afastadas multa e suspensão, com determinação de apuração pela SPL)",
+   "resumo_voto": "Relator deu provimento para afastar as sanções, seguindo o paradigma da 23ª RD de 2021 (evitar bis in idem, pois o fato já foi punido em outro processo), e determinou apuração de outras irregularidades de instrução.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, dá provimento",
+     "ts": "0:50:00",
+     "justificativa": "Fraudes na CIV não são infrações menores, mas segue o entendimento de contexto infracional único e evita dupla punição; manda a SPL apurar outros voos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:57:50",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:57:54",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:58:00",
+     "justificativa": "Ressalta que o entendimento sobre CIV e voos será aplicado com todo o rigor.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:58:11",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:58:19",
+   "processo": "",
+   "interessado": "Aeroporto Rio de Janeiro S.A. (concessionária do Galeão)",
+   "assunto": "Revisão extraordinária do contrato de concessão por efeitos da pandemia de COVID-19 em 2022: desequilíbrio de R$ 12.875.085,73 incorporado ao cálculo da indenização da relicitação",
+   "tema": [
+    "concessão de aeroporto",
+    "reequilíbrio econômico-financeiro",
+    "COVID-19",
+    "relicitação",
+    "aeroportos_concessoes"
+   ],
+   "relator": "Catanant",
+   "resultado": "pedido de vista (Luiz Ricardo, depois vista conjunta com Benevides); sem decisão",
+   "resumo_voto": "Relator votou por aprovar a revisão extraordinária no valor de R$ 12.875.085,73, com recomposição via indenização na relicitação, rejeitando majoração tarifária e sobrestamento. Luiz Ricardo pediu vista para entender melhor a forma de recomposição pedida pela concessionária; Benevides pediu vista conjunta ao final.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "1:01:40",
+     "justificativa": "Risco do poder concedente (item 5.2.8); segue a SRA: incorporar ao cálculo da indenização (termo aditivo 6, item 3.34), evitar litígio com tarifa extraordinária; revisão do fluxo de caixa marginal em 2023.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "pede vista",
+     "ts": "1:08:38",
+     "justificativa": "Quer entender melhor a forma de recomposição solicitada pela concessionária.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "pede vista (conjunta com Luiz Ricardo)",
+     "ts": "1:20:03",
+     "justificativa": "Solicitou vista conjunta ao final da reunião.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:09:03",
+   "processo": "",
+   "interessado": "Márcio Benedito Pedroso da Silva (piloto)",
+   "assunto": "Recurso administrativo contra multa e suspensão de CHT por 60 dias por declarações de instrução com informações inexatas",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "fraude em caderneta de voo (CIV digital)",
+    "non bis in idem"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade (provimento; afastadas multa e suspensão, arquivamento)",
+   "resumo_voto": "Relator deu provimento para afastar sanções, entendendo contexto infracional único com o processo da CIV digital (paradigma da 23ª RD de 2021) e evitando bis in idem; determinou restituição dos valores pagos.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, dá provimento",
+     "ts": "1:11:40",
+     "justificativa": "Declaração de instrução apenas consolida informações da CIV; princípio do non bis in idem.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:19:42",
+     "justificativa": "Voto com o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:19:46",
+     "justificativa": "Com o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:19:49",
+     "justificativa": "Também com o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:19:51",
+     "justificativa": "Também vota com o relator.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática erra nomes: Ricardo Catanã/«Diretor Ricardo» = Catanant; Rogério Benevides = Benevides; Thago/Thiago = Tiago Pereira; Luís Ricardo Nascimento = Luiz Ricardo.",
+  "Números de processo não ditos na sessão; campo vazio.",
+  "Minutos de quem só acompanha o relator são aproximados.",
+  "Noman e Pereira não votam no item 6 (vista antes da votação). Voto de Noman no item 2 após a decisão não ficou explícito; aprovado conforme voto-vista por maioria.",
+  "Valores e nomes de interessados podem estar errados na legenda (ex.: Wagner Gentil/Gentilim, Dager).",
+  "Presidente da sessão: Noman, identificado também pela fala de abertura."
+ ]
+}

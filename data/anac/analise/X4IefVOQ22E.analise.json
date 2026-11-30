@@ -1,0 +1,60 @@
+{
+  "meta": {"video_id": "X4IefVOQ22E", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "11", "data": "2022-06-28", "formato": "presencial/híbrida (não informado)",
+    "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+    "diretores_presentes": ["Juliano Noman", "Catanant", "Benevides", "Luiz Ricardo"],
+    "ausentes": ["Tiago Pereira (ausência justificada)"],
+    "observacoes": ["11ª Reunião Deliberativa de 2022, iniciada às 15h20 e encerrada às 15h38.", "3 itens: 1 referendo do manual do leilão da 7ª rodada (unânime), 1 proposta de RBAC 63 com pedido de vista de Luiz Ricardo, 1 recurso da Fraport Brasil (Fortaleza) provido parcialmente por unanimidade."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:02:49",
+      "processo": "", "interessado": "ANAC / 7ª rodada de concessões aeroportuárias",
+      "assunto": "Referendo da decisão 539/2022 (21/06/2022) que aprovou o Anexo 1 ao Edital de Leilão nº 01/2022 (manual de procedimentos do leilão) e alterações de itens do edital; leilão da 7ª rodada em 18 de agosto",
+      "tema": ["aeroportos_concessoes", "leilão / 7ª rodada", "referendo"],
+      "relator": "Juliano Noman", "resultado": "aprovado por unanimidade (referendo)",
+      "resumo_voto": "Procedimento corriqueiro adotado em todas as rodadas de concessão; dispensada a leitura do relatório e voto, previamente disponibilizados.",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, referenda a decisão", "ts": "0:03:35", "justificativa": "procedimento corriqueiro em todas as rodadas de concessão", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha", "ts": "0:03:47", "confianca": "baixa"},
+        {"diretor": "Benevides", "voto": "acompanha", "ts": "0:03:52", "confianca": "media"},
+        {"diretor": "Catanant", "voto": "aprova", "ts": "0:03:58", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:04:06",
+      "processo": "", "interessado": "SPL (Superintendência de Pessoal da Aviação Civil)",
+      "assunto": "Proposta de edição do RBAC 63 (licenças e habilitações de comissários e mecânicos de voo, em substituição ao RBHA 63) e ajustes nos RBAC 121 e 141; entrada em vigor sugerida em 1º/12/2022",
+      "tema": ["regulação normativa", "seguranca_certificacao", "licenças de tripulantes", "consulta pública"],
+      "relator": "Juliano Noman", "resultado": "pedido de vista (Luiz Ricardo); julgamento adiado",
+      "resumo_voto": "Processo aberto em 2010, audiência pública em 2011, nova consulta pública com 1.848 contribuições; alinhamento à OACI (anexos 1 e 6), remoção de barreiras à entrada de comissários e redução de custos. Relator vota pela aprovação. Luiz Ricardo, diretor mais novo, pautado havia uma semana, pede vista para estudar melhor, citando recomendação de segurança do Cenipa.",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, aprova a minuta", "ts": "0:08:12", "justificativa": "alinhamento à OACI, racionalidade normativa, mais segurança operacional e menos barreiras de entrada", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "pede vista", "ts": "0:09:46", "justificativa": "chegou há pouco tempo, processo antigo e extenso; requisito surgiu de recomendação de segurança do Cenipa e precisa se debruçar mais; promete não demorar", "tom": "cordial, pede desculpas à área técnica", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:10:06",
+      "processo": "", "interessado": "Fraport Brasil S.A. Aeroporto de Fortaleza",
+      "assunto": "Recurso administrativo contra a decisão 497/2021 (17/12/2021) que aprovou a revisão extraordinária do contrato de concessão por efeitos da covid-19 em 2021; pedido de reconsideração",
+      "tema": ["aeroportos_concessoes", "reequilíbrio econômico-financeiro", "recursos administrativos", "Fortaleza", "covid-19"],
+      "relator": "Catanant", "resultado": "provimento parcial do recurso, aprovado por unanimidade",
+      "resumo_voto": "Mantida a rejeição da análise de mercado e da elasticidade-renda propostas pela concessionária (subjetivas, sem elementos objetivos); acolhida a proposta de ajustar a redução de 7,4% apenas sobre a parcela variável das receitas não tarifárias, pois a parcela fixa é ancorada em contratos. Desequilíbrio de 2021 passa a ser de R$ 82,27 milhões (valor da legenda: 82 milhões 266 mil..., a valores de 31/12/2021).",
+      "votos": [
+        {"diretor": "Catanant", "voto": "relator, provimento parcial do recurso", "ts": "0:10:39", "justificativa": "técnica correta quanto às premissas de demanda; ajuste apenas na parcela variável das receitas não tarifárias", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:19:34", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:19:36", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:19:40", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros; relator do item 3 aparece como «Ricardo Catan/catalã» e foi mapeado para Catanant.",
+    "O presidente não é nomeado na legenda: atribuído a Juliano Noman (Diretor-Presidente em 2022, conforme mandatos/nota_presidente) com confiança media. Na legenda aparece «Albuquerque/senhora na moto» para a secretária.",
+    "Item 1: ordem e autoria dos votos incertas (legenda confusa); «Rogério» no item 3 interpretado como Benevides. Números de processo não ditos na sessão.",
+    "Item 2: apenas o relator e o pedido de vista de Luiz Ricardo foram registrados; os demais não votaram por causa da vista.",
+    "Valores do item 3 conforme legenda, possivelmente imprecisos."
+  ]
+}

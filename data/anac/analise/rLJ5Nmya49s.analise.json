@@ -1,0 +1,259 @@
+{
+ "meta": {
+  "video_id": "rLJ5Nmya49s",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados para quem só acompanha",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "6ª Reunião Deliberativa 2022",
+  "data": "2022-04-05",
+  "formato": "presencial/híbrida (não informado)",
+  "presidente_da_sessao": "Tiago Pereira (substituto do Diretor-Presidente ausente)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Catanant",
+   "Benevides",
+   "Luiz Ricardo"
+  ],
+  "ausentes": [
+   "Juliano Noman (Diretor-Presidente, ausência justificada)"
+  ],
+  "observacoes": [
+   "Início 15:08, encerramento 16:44 de 05/04/2022.",
+   "4 itens de pauta mais 1 extrapauta; item 2 com vista coletiva."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:40",
+   "processo": "(não informado)",
+   "interessado": "Concessionária do Aeroporto Internacional de Guarulhos S.A. (GRU Airport)",
+   "assunto": "Recurso administrativo contra indeferimento do pedido de reprogramação da contribuição fixa do contrato de concessão (Portaria MInfra 139/2021; Lei 13.499/2017), com sustentação oral da representante da concessionária",
+   "tema": [
+    "aeroportos_concessoes",
+    "contribuição fixa / outorga",
+    "reprogramação de pagamento",
+    "recursos administrativos",
+    "aeroporto de Guarulhos"
+   ],
+   "relator": "Catanant",
+   "resultado": "recurso conhecido e desprovido, por unanimidade (decisão com efeitos suspensos por liminar em mandado de segurança)",
+   "resumo_voto": "Mantém o indeferimento: prazo legal da Portaria 139/2021 se esgotou (vencimento em 18/12/2021) e a concessionária estava inadimplente; sem violação a devido processo, legalidade ou boa-fé, pois a agência alertou que a aprovação dependia de análises e não era automática. Cumprimento da decisão fica sujeito à liminar judicial.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:16:16",
+     "justificativa": "expectativa de direito não é direito líquido e certo; agência observou estritamente critérios e prazos dos arts. 3º e 4º da Portaria 139; sem quebra de boa-fé; PFE concluiu pela possibilidade de análise do recurso respeitada a decisão judicial",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator, com acréscimo",
+     "ts": "0:27:46",
+     "justificativa": "art. 5º da Portaria 139 prevê que o indeferimento não altera o equilíbrio do contrato; área técnica disse que o ato dependia de deliberação; prazo de 18/12/2021 não foi possível cumprir",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:28:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator (presidente da sessão; anuncia aprovação por unanimidade)",
+     "ts": "0:29:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:29:10",
+   "processo": "(não informado)",
+   "interessado": "Rubic Balões Indústria e Comércio Ltda.",
+   "assunto": "Recurso administrativo contra indeferimento de pedido de isenção de requisitos do RBAC 141 (item 141.45(d)(1) e (2), aeronaves com certificado de aeronavegabilidade em CIAC) e do RBAC 61 (item 61.29, horas de voo) para certificação de Centro de Instrução de balonismo",
+   "tema": [
+    "seguranca_certificacao",
+    "isenção de requisito RBAC",
+    "balonismo / aeronaves experimentais",
+    "CIAC",
+    "recursos administrativos"
+   ],
+   "relator": "Benevides",
+   "resultado": "pedido de vista coletiva (Catanant e Tiago Pereira); não deliberado",
+   "resumo_voto": "Relator propõe conceder isenção temporária por 24 meses aos itens 141.45(d)(1) e (2) e 61.29, condicionada a informar os alunos da natureza experimental dos balões e obter declaração de ciência, com uso de balões em processo de certificação na ANAC; extensível a casos análogos. Luiz Ricardo acompanha. Catanant elogia, mas pede vista para reouvir a Superintendência (mudanças desde o pedido inicial); Tiago Pereira também pede vista, concedida vista coletiva.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, concede isenção por 24 meses com condicionantes",
+     "ts": "0:33:54",
+     "justificativa": "MP 1.089 (Voa Simples) reduziu a TFAC; balonismo ativo com balões experimentais; isenção traz segurança ao inserir formação em CIAC certificado; isonomia com outros pedidos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator na integralidade",
+     "ts": "0:49:16",
+     "justificativa": "não cria insegurança: formação já ocorre em aeronaves não certificadas; alunos serão alertados da assimetria de informação; empresa iniciou certificação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "pede vista",
+     "ts": "0:53:06",
+     "justificativa": "considera importante, pela governança, ouvir novamente a Superintendência diante das mudanças desde o pedido inicial; compromete-se a trazer em prazo breve",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "pede vista (vista coletiva)",
+     "ts": "0:53:23",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:53:39",
+   "processo": "(não informado)",
+   "interessado": "Concessionária do Aeroporto Internacional de Confins S.A.",
+   "assunto": "Recurso administrativo contra indeferimento de pedido de revisão extraordinária por efeitos de longo prazo da pandemia de covid-19 (pleito de R$ 306 milhões, 2021 a 2044; contrato 002/ANAC/2014-SBCF)",
+   "tema": [
+    "aeroportos_concessoes",
+    "reequilíbrio econômico-financeiro",
+    "pandemia covid-19 / risco de demanda",
+    "recursos administrativos",
+    "aeroporto de Confins"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "recurso conhecido e desprovido, por unanimidade",
+   "resumo_voto": "Mantém o indeferimento: parecer da PFE aponta que o contrato aloca o risco de demanda à concessionária (cláusulas 5.4 e 5.6); motivação por remissão a parecer é permitida (Lei 9.784, art. 50); não há autovinculação pelas projeções do estudo de viabilidade; recomenda revisões extraordinárias com corte anual.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:57:20",
+     "justificativa": "risco de demanda é da concessionária; sem consenso sobre impacto de longo prazo; precedentes dos votos de Tiago Pereira (Brasília) e Catanant",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:13:31",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:13:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator (presidente da sessão; anuncia aprovação por unanimidade)",
+     "ts": "1:13:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:13:53",
+   "processo": "(não informado; ação judicial 00164 47 24/2016...)",
+   "interessado": "Concessionária do Aeroporto Internacional de Confins S.A.; União",
+   "assunto": "Proposta de acordo judicial para extinção de ação sobre reequilíbrio por inadimplemento de obras do poder público (anexo 3 do contrato); concessionária desiste do remanescente (valor estimado pela área técnica R$ 31,4 milhões)",
+   "tema": [
+    "aeroportos_concessoes",
+    "acordo judicial / solução consensual",
+    "reequilíbrio econômico-financeiro",
+    "aeroporto de Confins"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade (autoriza celebração; eficácia depende de SAC e demais autoridades)",
+   "resumo_voto": "Autoriza a celebração do acordo e o retorno dos autos à PFE: perda parcial do objeto pelo Termo Aditivo 006/2020, renúncia a custas e honorários, viabilidade jurídica atestada, solução consensual deve ser privilegiada.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, autoriza o acordo",
+     "ts": "1:20:43",
+     "justificativa": "área técnica e PFE favoráveis; solução consensual de conflitos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:24:17",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:24:23",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator (presidente da sessão)",
+     "ts": "1:24:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extra-1",
+   "ts": "1:24:47",
+   "processo": "(não informado)",
+   "interessado": "Concessionária do Aeroporto Internacional de Confins S.A.",
+   "assunto": "Extrapauta: revisão extraordinária do contrato 002/2014 pelos impactos da pandemia no ano de 2021 (reequilíbrio de R$ 69,87 milhões)",
+   "tema": [
+    "aeroportos_concessoes",
+    "reequilíbrio econômico-financeiro",
+    "pandemia covid-19",
+    "contribuição extraordinária / fixa / variável",
+    "aeroporto de Confins"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade; encaminhar ao Ministério da Infraestrutura (art. 18 §1º Decreto 7.624/2011)",
+   "resumo_voto": "Aprova o reequilíbrio nos termos da área técnica (cerca de R$ 69,9 milhões), esclarecendo que não precisa refazer fluxo de caixa com valores realizados; recomposição por desconto das contribuições, abatendo primeiro a parcela de 2021 da contribuição extraordinária (termo aditivo 03/2019) e o saldo nas demais devidas.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, aprova",
+     "ts": "1:30:02",
+     "justificativa": "processo conduzido de forma escorreita; adota análises da SRA; forma de recomposição por abatimento das contribuições",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:35:26",
+     "justificativa": "agência cumpre seu papel de ajudar a alavancar o setor afetado pela pandemia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:35:57",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator (presidente da sessão)",
+     "ts": "1:36:10",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: o Diretor-Presidente ausente aparece como Juliana Lohmann; inferido Juliano Noman (presidente em 2020-2023 conforme config).",
+  "Nomes na legenda: Ricardo Catanant aparece como Ricardo catalã/Caetano/Canaã; Rogério Benevides como Benedito; Luiz Ricardo Nascimento. Nomes canônicos pela lista do config (Catanant, Benevides, Luiz Ricardo, Tiago Pereira).",
+  "Presidente da sessão Tiago Pereira inferido pelos falantes e pelo config (substituto); seus votos em itens unânimes não são ditos explicitamente, confiança media.",
+  "Números de processo não ditos; valores e números de ação judicial podem estar errados pela legenda.",
+  "Item 1 relator é o diretor citado como Ricardo Catanant; ts dos votos de quem acompanha são aproximados."
+ ]
+}

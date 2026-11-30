@@ -1,0 +1,40 @@
+{
+ "meta": {"video_id": "VIhtGgdoqjE", "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "901",
+  "data": "2024-02-26",
+  "formato": "presencial, transmitida pelo YouTube",
+  "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente)",
+  "diretores_presentes": ["Veronica Sánchez", "Filipe Sampaio", "Marcelo Medeiros", "Nazareno Araújo"],
+  "ausentes": [],
+  "observacoes": "901ª Reunião Deliberativa Ordinária (a legenda diz 91 e depois 901). Ata da 900ª aprovada sem leitura. Um único item deliberado. Comunicado sobre o primeiro encontro dos órgãos fiscalizadores de segurança de barragens (21/02/2024, 33 instituições)."
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:04:42",
+   "processo": "xxxxx.005124/2023",
+   "interessado": "Agência Nacional de Águas e Saneamento Básico (SGH, com SRE e outras áreas)",
+   "assunto": "Abertura do processo de elaboração de ato normativo regulatório sobre condições, deveres e procedimentos para instalação e operação de estações de monitoramento hidrológico por usuários titulares de outorgas emitidas pela ANA (conveniência e oportunidade)",
+   "tema": ["regulação normativa (ato normativo, AIR, agenda regulatória 2022-2024)", "outorga", "monitoramento hidrológico", "dados hidrológicos (SNIRH, Hidroweb)"],
+   "relator": "Filipe Sampaio",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Aprovada a abertura do processo regulatório sobre monitoramento hidrológico pelos outorgados, com tomada de subsídios interna e externa; relator pediu à área técnica que fundamente melhor a base legal.",
+   "votos": [
+    {"diretor": "Filipe Sampaio", "voto": "relator, aprova", "ts": "0:17:05", "justificativa": "Favorável com base nas manifestações das áreas competentes, incluindo as etapas de tomada de subsídio e o ofício às instituições listadas na nota técnica; solicita que a área técnica fundamente adequadamente a base legal do ato.", "confianca": "alta"},
+    {"diretor": "Marcelo Medeiros", "voto": "acompanha o relator", "ts": "0:17:42", "justificativa": "De acordo com o voto do relator; antes, comentou que a norma dá ao outorgado um guia de monitoramento e amplia dados no Hidroweb, na segurança hídrica e na prevenção de desastres.", "confianca": "media"},
+    {"diretor": "Nazareno Araújo", "voto": "acompanha o relator", "ts": "0:17:47", "justificativa": "Aprova a oportunidade e a conveniência do exame de ato sobre monitoramento hidrológico; vota com o relator.", "confianca": "alta"},
+    {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:18:02", "justificativa": "Declara aprovado o item; voto inferido por ser a presidente da sessão.", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Só há marcador explícito de tempo no início; ts do item e dos votos são aproximados a partir de data/transcricoes (item em 0:04:42; votos em 17:05-18:02).",
+  "Presidente da sessão não nomeada na legenda: inferida como Veronica Sánchez (Diretora-Presidente em 2024, tratada como «senhora Presidente»); voto atribuído com confiança media.",
+  "O falante 'Marcelo' foi atribuído a Marcelo Medeiros (diretor interino desde 26/01/2024).",
+  "Número do processo na legenda: «5124 de 2023»; prefixo do protocolo não identificado.",
+  "A legenda também atribui o comunicado sobre barragens a falante não identificado; não gera voto."
+ ]
+}

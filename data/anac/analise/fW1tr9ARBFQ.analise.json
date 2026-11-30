@@ -1,0 +1,340 @@
+{
+ "meta": {
+  "video_id": "fW1tr9ARBFQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "5",
+  "data": "2023-03-28",
+  "formato": "presencial/videoconferência (não informado)",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Tiago Pereira",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [
+   "Luiz Ricardo"
+  ],
+  "observacoes": [
+   "5ª Reunião Deliberativa de 2023; 7 itens; encerrada por volta das 18h05, após início às 16h."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:09:40",
+   "processo": "não identificado",
+   "interessado": "Edital de leilão nº 01/2023 (aeroportos)",
+   "assunto": "Referendo da Decisão nº 604, de 22/03/2023, que alterou o edital de leilão nº 01/2023",
+   "tema": [
+    "aeroportos e concessões",
+    "licitação / leilão",
+    "referendo"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Diretor-Presidente apresenta a deliberação de referendo e dispensa a leitura; demais diretores aprovam.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova",
+     "ts": "0:09:55",
+     "confianca": "media",
+     "justificativa": "Referendo de decisão adotada por ele após a reunião anterior; dispensa a leitura e vai direto ao voto."
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "aprova",
+     "ts": "0:10:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "aprova",
+     "ts": "0:10:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "aprova",
+     "ts": "0:10:32",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:10:50",
+   "processo": "não identificado",
+   "interessado": "Proposta de resolução sobre RPA Classe 2 (aplicação de agrotóxicos, fertilizantes, sementes etc.)",
+   "assunto": "Voto-vista do diretor Benevides sobre proposta de resolução (RBAC-E 94) para operações de aplicação agrícola com aeronaves remotamente pilotadas (drones) Classe 2",
+   "tema": [
+    "regulação normativa (resolução)",
+    "drones / RPA",
+    "aviação agrícola",
+    "segurança operacional"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por maioria, voto do relator com a alteração de tornar o seguro não obrigatório",
+   "resumo_voto": "Relator Catanant (extrapauta em 24/01/2023) propôs maior flexibilização; o voto-vista de Benevides divergiu parcialmente (energia cinética, autorização autodeclaratória acima de 150 kg, limite de 200 pés, CMA só recomendação, registros limitados a eventos de segurança). Relator ratificou o voto, acolhendo a dispensa de seguro contra terceiros e corrigindo item do RBAC-E 94 e a exclusão de drones de pulverização da resolução 659 (outorga).",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "voto-vista: diverge parcialmente do relator",
+     "ts": "0:11:28",
+     "confianca": "media",
+     "justificativa": "Defende solução intermediária: peso/energia cinética, projeto autodeclaratório acima de 150 kg, limite de 200 pés AGL, CMA ou CNH como recomendação, seguro por decisão das partes, registros limitados a eventos de segurança; revisão em curto prazo. Sua posição final na votação não foi dita expressamente."
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "relator, ratifica o voto original com ajustes",
+     "ts": "0:22:10",
+     "confianca": "alta",
+     "justificativa": "Escolha regulatória de maior desregulação, baixo risco, comitê técnico de RPAs agrícolas; concorda com o vista em não exigir seguro contra terceiros e faz correções materiais."
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:26:33",
+     "confianca": "alta",
+     "justificativa": "Mercado dinâmico e inovador; abordagem mais flexível; concorda com a alteração do seguro; área técnica continua acompanhando."
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:29:13",
+     "confianca": "media",
+     "justificativa": "Tema revolucionário, equilíbrio entre desenvolvimento e segurança; proposta aderente ao momento; concorda em tornar o seguro não obrigatório."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:31:13",
+   "processo": "não identificado",
+   "interessado": "Rubik Balões Indústria e Comércio Ltda",
+   "assunto": "Voto-vista do diretor Tiago Pereira em recurso administrativo contra indeferimento de isenção de requisitos dos RBAC 141 e 61 (aeronaves experimentais na instrução de balão livre)",
+   "tema": [
+    "recursos administrativos",
+    "isenção de requisitos",
+    "balonismo",
+    "certificação / instrução (CIAC)"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Isenção concedida à Rubik por 60 meses (relator propunha 24), estendida às associações credenciadas pelo RBAC 183, com condicionantes de informar alunos sobre o caráter experimental das aeronaves; sugestão de câmara técnica de balonismo.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "voto-vista: aprova a isenção com ampliação",
+     "ts": "0:31:56",
+     "confianca": "alta",
+     "justificativa": "Prazo de 60 meses, extensão às associações RBAC 183, transição pela ausência de oficinas RBAC 145 e câmara técnica com o setor."
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:41:07",
+     "confianca": "alta",
+     "justificativa": "Concorda com o vista; destaca a câmara técnica e o diálogo com o setor."
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aceita as sugestões do vista",
+     "ts": "0:43:12",
+     "confianca": "alta",
+     "justificativa": "Considera a proposta consolidada ampla e necessária para fomentar o balonismo."
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "aprova",
+     "ts": "0:44:57",
+     "confianca": "media",
+     "justificativa": "Aprova a isenção conforme relatada com as sugestões de Pereira e Catanant."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:45:14",
+   "processo": "não identificado",
+   "interessado": "Superintendência de Aeronavegabilidade (SAR)",
+   "assunto": "Instauração de consulta pública (45 dias) sobre propostas de emenda aos RBAC 21 e 01 e RBAC 61: dados de certificação de projeto relevantes para o ambiente operacional (Master MEL e avaliação operacional) - agenda regulatória",
+   "tema": [
+    "regulação normativa (consulta pública, RBAC)",
+    "certificação de projeto",
+    "agenda regulatória"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Consulta pública por 45 dias, modelo europeu com escopo reduzido (Master MEL e avaliação operacional), vacatio de seis meses com início em 2024.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "0:47:10",
+     "confianca": "alta",
+     "justificativa": "Modelo europeu com maior flexibilidade, ANAC deixa de disponibilizar MMEL aos fabricantes; convida a comentar prazo de vacatio."
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:51:00",
+     "confianca": "media",
+     "justificativa": "Acompanha e ressalta a necessidade de manifestação pública."
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:51:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:51:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:51:37",
+   "processo": "não identificado",
+   "interessado": "Superintendência de Administração e Finanças (SAF)",
+   "assunto": "Alteração da Resolução nº 520/2019 (processo administrativo eletrônico): intimação por meios não digitais e cadastro obrigatório de pessoas jurídicas no protocolo eletrônico",
+   "tema": [
+    "regulação normativa (resolução)",
+    "processo administrativo eletrônico",
+    "institucional"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Alterações pontuais sem consulta pública; permite intimação física fundamentada e esclarece cadastro obrigatório de pessoas jurídicas; recomenda divulgação ampla.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova",
+     "ts": "0:53:02",
+     "confianca": "media",
+     "justificativa": "Intimação por outras vias em casos urgentes, parecer da Procuradoria confirma que não há obrigatoriedade da via digital."
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:56:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:56:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:56:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:56:39",
+   "processo": "não identificado",
+   "interessado": "Assessoria de Segurança Operacional (ASSOP)",
+   "assunto": "Resolução da política de proteção de dados e informações de segurança operacional e resolução que aprova o programa de notificação de desvios (PND)",
+   "tema": [
+    "regulação normativa (resolução)",
+    "segurança operacional",
+    "proteção de dados e informações"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova ambas as normas após consulta pública nº 4/2022 (14 contribuições); prazo de comunicação de desvio passa de 72 horas para três dias úteis; PND entra em vigor 180 dias após publicação.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova",
+     "ts": "0:58:47",
+     "confianca": "alta",
+     "justificativa": "Princípio da proteção e da exceção; cultura positiva e confiança mútua com os regulados."
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:03:43",
+     "confianca": "alta",
+     "justificativa": "Parabeniza a equipe técnica."
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:03:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:03:59",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:04:07",
+   "processo": "não identificado",
+   "interessado": "Asas Manutenção e Recuperação de Aeronaves MTV Ltda (grafia incerta na legenda)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância em auto de infração (art. 299, I, CBA) por manutenção irregular e manutenção durante suspensão cautelar do certificado RBAC 145",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração)",
+    "recursos administrativos",
+    "manutenção aeronáutica (RBAC 145)",
+    "segurança operacional"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Provimento parcial: afasta infrações em três aeronaves, mantém duas, multa reduzida de R$ 28 mil para R$ 20 mil, mantém a cassação do certificado de organização de manutenção e determina a não aceitação do gestor responsável por cinco anos (RBAC 145.151).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova (provimento parcial do recurso)",
+     "ts": "1:07:57",
+     "confianca": "alta",
+     "justificativa": "Materialidade comprovada em duas aeronaves; agravantes de exposição a risco e recusa em reparar; reincidência em deficiências do controle de qualidade justifica a cassação."
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:25:21",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:25:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:25:30",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: atribuído a Juliano Noman pelo mandato em 2023 e pela menção ao diretor Presidente Juliano; confiança media.",
+  "Legenda grafa Catanant como katanan/Catarana; Benevides é chamado Rogério; Pereira aparece como Thiago. Mapeados pelo contexto.",
+  "Item 2: o voto final de Benevides (autor do vista) não é dito expressamente; resultado é por maioria, mas a legenda não identifica quem ficou vencido.",
+  "Item 5: relator inferido como Benevides (Pereira e Catanant são consultados como seguidores).",
+  "Números de processo não ditos; ts de votos de seguidores aproximados; a legenda tem erros de nomes e números."
+ ]
+}

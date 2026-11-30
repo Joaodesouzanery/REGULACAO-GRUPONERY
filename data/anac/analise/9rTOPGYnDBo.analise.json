@@ -1,0 +1,49 @@
+{
+ "meta": {"video_id": "9rTOPGYnDBo", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "12", "data": "2022-07-12", "formato": "presencial/híbrido (não informado)",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente substituto)",
+  "diretores_presentes": ["Tiago Pereira", "Benevides", "Luiz Ricardo"],
+  "ausentes": ["Juliano Noman (Diretor-Presidente, ausência justificada)", "Catanant (ausência justificada)"],
+  "observacoes": ["12ª Reunião Deliberativa de 2022, iniciada às 14h30 e encerrada às 15h11.", "5 itens: 1 referendo, 3 aprovados, 1 retirado de pauta."]
+ },
+ "itens": [
+  {"id": "1", "ts": "0:03:14", "processo": "Decisão nº 546 de 01/07/2022 (referendo)", "interessado": "ANAC / leilão de aeroportos", "assunto": "Referendo de decisão do Diretor-Presidente que alterou o edital do leilão nº 01/2022 e o anexo 24 (data da sessão de esclarecimento em 22/07/2022 e correção de erro material no item 5.29)", "tema": ["aeroportos concessões", "leilão de aeroportos (blocos Aviação Geral, Norte 2, SP/MS/PA/MG)", "referendo"], "relator": "Tiago Pereira (leitura da decisão como Diretor-Presidente substituto)", "resultado": "aprovado por unanimidade", "resumo_voto": "Referendada a decisão que ajustou o edital do leilão nº 01/2022 em dois pontos: data da sessão pública de esclarecimento e correção de erro material no anexo 24.",
+   "votos": [
+    {"diretor": "Luiz Ricardo", "voto": "aprova o referendo", "ts": "0:05:30", "justificativa": "aprova a decisão de referendo", "confianca": "alta"},
+    {"diretor": "Benevides", "voto": "aprova o referendo", "ts": "0:05:42", "justificativa": "de acordo com a aprovação do ato de referendo", "confianca": "alta"},
+    {"diretor": "Tiago Pereira", "voto": "aprova o referendo", "ts": "0:05:52", "justificativa": "também aprova a decisão de referendo", "confianca": "media"}
+   ]},
+  {"id": "2", "ts": "0:06:05", "processo": "", "interessado": "SPO (Superintendência de Padrões Operacionais)", "assunto": "Proposta de resolução que regulamenta o diário de bordo das aeronaves civis brasileiras (substitui a Resolução 457/2017) e instauração de consulta pública de 45 dias", "tema": ["regulação normativa", "consulta pública", "AIR", "fiscalização e sanções (multas, dosimetria)", "diário de bordo", "aviação geral"], "relator": "Benevides", "resultado": "aprovado por unanimidade", "resumo_voto": "Relator vota pela consulta pública de 45 dias da proposta, com correção no campo de ocorrência 9 do anexo; proposta estratifica operadores em quatro grupos e baseia multas no custo-hora de manutenção, buscando proporcionalidade e regulação responsiva, com incentivo ao diário de bordo eletrônico.",
+   "votos": [
+    {"diretor": "Benevides", "voto": "relator, aprova consulta pública de 45 dias", "ts": "0:17:53", "justificativa": "multas anteriores eram desproporcionais ao bem tutelado; proposta traz proporcionalidade, regulação responsiva e incentivo à transformação digital", "confianca": "alta"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:18:30", "justificativa": "parabeniza a área técnica; enfatiza incentivos à adoção do diário de bordo eletrônico e o grande número de infrações recebidas pela diretoria", "confianca": "alta"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:19:34", "confianca": "media"}
+   ]},
+  {"id": "3", "ts": "0:19:42", "processo": "", "interessado": "Concessionária do Aeroporto Internacional do Rio de Janeiro (RIOgaleão)", "assunto": "Pedido de revisão extraordinária do contrato de concessão em razão dos efeitos da pandemia de covid-19 em 2020", "tema": ["aeroportos concessões", "reequilíbrio econômico-financeiro", "Aeroporto do Galeão (Rio de Janeiro)"], "relator": "Tiago Pereira", "resultado": "retirado de pauta (renovação do prazo de relatoria)", "resumo_voto": "O relator solicitou a retirada de pauta com renovação do prazo de relatoria; o representante da interessada, que pedira manifestação verbal, não chegou a falar.",
+   "votos": []},
+  {"id": "4", "ts": "0:20:45", "processo": "", "interessado": "SAR (Superintendência de Aeronavegabilidade)", "assunto": "Proposta de emenda ao RBAC 01 e ao RBAC 21 sobre aeronaves leves esportivas (ALE), tema 1 da agenda regulatória 2021/2022, vigência em 1º/10/2022", "tema": ["regulação normativa", "agenda regulatória", "certificação e aeronavegabilidade", "aeronaves leves esportivas", "aviação geral"], "relator": "Luiz Ricardo", "resultado": "aprovado por unanimidade", "resumo_voto": "Aprova emendas que ampliam a categoria ALE (estol até 61 nós, MTOW até 1361 kg/1531 kg hidro, até 4 assentos, 180 nós) e trocam normas consensuais por normas aceitas pela ANAC, após consulta pública e tomada de subsídios.",
+   "votos": [
+    {"diretor": "Luiz Ricardo", "voto": "relator, aprova", "ts": "0:27:44", "justificativa": "reduz custos e burocracia, estimula renovação da frota e da indústria nacional; recomenda novo estudo considerando o projeto MOSAIC da FAA", "confianca": "alta"},
+    {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:28:10", "justificativa": "iniciativa deve ser constante para acompanhar a evolução tecnológica das aeronaves de pequeno porte", "confianca": "alta"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:30:03", "justificativa": "elogia a superintendência; cita que um ALE já foi vendido a uma escola de aviação, ajudando a renovar a frota de aeroclubes", "confianca": "media"}
+   ]},
+  {"id": "5", "ts": "0:31:33", "processo": "", "interessado": "SPO (Superintendência de Padrões Operacionais)", "assunto": "Proposta de emenda ao RBAC 121 sobre requisitos de informações meteorológicas na seleção de aeródromos de alternativa, para viabilizar operações em aeródromos sem informação meteorológica", "tema": ["regulação normativa", "operações aéreas regulares (RBAC 121)", "segurança operacional", "meteorologia aeronáutica", "transporte aéreo regional"], "relator": "Luiz Ricardo", "resultado": "aprovado por unanimidade", "resumo_voto": "Aprova emenda ao RBAC 121 com mitigações (mínimos mais restritivos, dois alternativos, aprovação prévia da ANAC, limite de frequências); ressalva que o debate sobre meteorologia em tempo real não se encerra e recomenda abrir diálogo com empresas aéreas, DECEA e demais atores.",
+   "votos": [
+    {"diretor": "Luiz Ricardo", "voto": "relator, aprova", "ts": "0:42:19", "justificativa": "avanço para localidades sem serviço aéreo, mantendo segurança operacional; ressalta que persistem restrições e propõe canais de diálogo para alinhar-se às melhores práticas (FAR 121)", "confianca": "alta"},
+    {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:42:50", "justificativa": "flexibilidade com manutenção dos níveis de segurança é a missão; parabeniza o voto e a área técnica", "confianca": "alta"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:43:37", "confianca": "media"}
+   ]}
+ ],
+ "retirados": [
+  {"id": "3", "assunto": "Revisão extraordinária do contrato de concessão do Aeroporto do Galeão (efeitos da covid-19)", "motivo": "retirada de pauta pelo relator Tiago Pereira, com renovação do prazo de relatoria"}
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados; o rótulo de falantes inferidos incluía Botelho, que não participou (ex-diretor).",
+  "Presidente da sessão: Tiago Pereira, Diretor-Presidente substituto (Noman ausente); inferido da fala de abertura e da relatoria do item 3, que a legenda grafa Thiago Pereira. Seus votos têm confiança media.",
+  "A legenda cita Rogério Benevides e Luis Ricardo Nascimento; mapeados para Benevides e Luiz Ricardo da lista canônica.",
+  "A ausente Juliana Lohmann (legenda) corresponde provavelmente a Juliano Noman; Ricardo Catan(ant) é Catanant.",
+  "Números de processo não ditos na reunião ficaram em branco.",
+  "No item 4, o ts do voto de Tiago Pereira (0:30:03 vs 0:31:21) é aproximado."
+ ]
+}

@@ -1,0 +1,34 @@
+{
+  "meta": {"video_id": "BncXMPIZJm4", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "882", "data": "2023-07-24", "formato": "presencial/transmitida pelo YouTube",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente)",
+    "diretores_presentes": ["Veronica Sánchez", "Luis André Muniz", "Ana Carolina Argolo", "Filipe Sampaio"],
+    "ausentes": [],
+    "observacoes": ["Ata da 881ª aprovada. Comunicado: assinatura da adesão de São Paulo ao Pacto pela Governança da Água em 25/07, com visitas posteriores a RJ e MG.", "Um único item deliberado, aprovado por unanimidade dos presentes."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:03:40",
+      "processo": "02501.000030/2019 (legenda: «30 e 19 2019»; número incerto)", "interessado": "Hidrelétrica Braço Sul Ltda.",
+      "assunto": "Conversão da Declaração de Reserva de Disponibilidade Hídrica (DRH 1487/2021) em outorga de direito de uso de recursos hídricos para a PCH Braço Sul (9,5 MW), rio Braço Sul, Guarantã do Norte (MT), válida até 20/03/2058.",
+      "tema": ["outorga", "aproveitamento hidrelétrico (PCH)", "reserva de disponibilidade hídrica", "rio Braço Sul / bacia do Amazonas, MT"],
+      "relator": "Luis André Muniz",
+      "resultado": "aprovado por unanimidade dos presentes",
+      "resumo_voto": "Com base nas manifestações das áreas técnicas (SRE), o relator vota pela emissão da outorga em favor da Hidrelétrica Braço Sul Ltda., substituindo a DRH 1487/2021.",
+      "votos": [
+        {"diretor": "Luis André Muniz", "voto": "relator, aprova", "ts": "0:09:21", "justificativa": "Favorável à emissão da outorga conforme minuta anexa, com fundamento nas manifestações das áreas técnicas; alterações do projeto básico não interferem na análise e não há atividade turística na área.", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:10:09", "justificativa": "Conduz a sessão e proclama a aprovação por unanimidade dos presentes.", "confianca": "media"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:10:09", "justificativa": "Sem manifestação registrada; aprovação por unanimidade.", "confianca": "media"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:10:09", "justificativa": "Sem manifestação registrada; aprovação por unanimidade.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeada na legenda; atribuída a Veronica Sánchez (Diretora-Presidente em 2023 conforme mandatos.json), confiança media.",
+    "Diretores presentes inferidos das saudações («Luiz André», «Carolina», «Felipe»); votos de quem só acompanha têm ts aproximado (momento da proclamação).",
+    "Número do processo e valores técnicos da legenda estão confusos; não conferidos.",
+    "Data no título do vídeo (25/07) difere da fala de abertura (24/07/2023); usada 24/07."
+  ]
+}

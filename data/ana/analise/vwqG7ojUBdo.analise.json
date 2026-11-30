@@ -1,0 +1,85 @@
+{
+  "meta": {"video_id": "vwqG7ojUBdo", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:06); ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "908", "data": "2024-06-04", "formato": "presencial com transmissão pelo YouTube",
+    "presidente_da_sessao": "Ana Carolina Argolo (inferido; não nomeada na legenda)",
+    "diretores_presentes": ["Ana Carolina Argolo", "Filipe Sampaio", "Marcelo Medeiros", "Marco Neves"],
+    "ausentes": ["Veronica Sánchez (não aparece na sessão; presença não confirmada)"],
+    "observacoes": ["Reunião deliberativa ordinária iniciada às 14h40 e encerrada às 15h40 de 04/06/2024 (data do título: 05/06).", "Ata da reunião 907 (20/05/2024) aprovada; comunicados: aumento do prêmio do programa Qualiágua fase 2, relatório da OCDE sobre o desempenho da ANA e instalação do Conselho Latino-Americano da Água (10º Fórum Mundial da Água).", "5 itens deliberados, todos aprovados sem divergência registrada. Sem sustentação oral."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:13:08",
+      "processo": "02501.00161/2024", "interessado": "Superintendências de Estudos Hídricos e Socioeconômicos e de Regulação de Usos de Recursos Hídricos",
+      "assunto": "Dispensa de AIR e meio de participação social (consultas interna e pública) sobre minuta de ato normativo com critérios e procedimentos para definição de classe transitória de qualidade da água em trechos ainda não enquadrados de corpos d'água superficiais de domínio da União (voto-vista)",
+      "tema": ["regulação normativa (resolução, consulta pública, AIR)", "enquadramento de corpos d'água", "outorga de lançamento de efluentes de ETE", "saneamento"],
+      "relator": "Marcelo Medeiros (voto-vista; relator original Filipe Sampaio)", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Após diligências às superintendências, vista estimou universo restrito (20 pedidos de outorga negados ou sobrestados; 416 ETEs existentes em rios sem enquadramento e 1157 previstas até 2035, segundo dados de 2013) e incorporou ajustes de redação; votou pela dispensa de AIR e pela submissão da minuta às consultas interna e pública.",
+      "votos": [
+        {"diretor": "Marcelo Medeiros", "voto": "voto-vista: favorável à dispensa de AIR e às consultas interna e pública", "ts": "0:29:20", "justificativa": "proposta bem estruturada, orienta casos em que a classe tácita impede regularizar ou instalar ETEs; aplicação limitada com base em dados de qualidade da água; cobrança contínua de eficiência das ETEs", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "mantém o voto (favorável)", "ts": "0:29:58", "justificativa": "já havia votado como relator original; mesma linha do voto-vista", "confianca": "alta"},
+        {"diretor": "Marco Neves", "voto": "acompanha o voto-vista", "ts": "0:30:12", "justificativa": "no comentário, ressaltou o universo restrito de pedidos e que corpos hídricos de pequena vazão dificilmente alcançariam a classe tácita mesmo com ETE eficiente; tema relevante para o saneamento", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "favorável (preside; declara aprovado)", "ts": "0:30:31", "justificativa": "reforçou que a estimativa de beneficiados fundamenta a dispensa de AIR, que o tema já estava na agenda regulatória e que a competência do CNRH é mantida", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:30:38",
+      "processo": "02501.000876/2022-08 (número parcial na legenda)", "interessado": "Norte Energia S.A.",
+      "assunto": "Alteração da outorga de direito de uso de recursos hídricos da UHE Belo Monte (Rio Xingu, Vitória do Xingu/PA): redução dos níveis mínimos normais dos reservatórios do Xingu (de 96,7 m para 95,5 m) e intermediário (de 94,76 m para 92,1 m)",
+      "tema": ["outorga de uso de recursos hídricos", "geração hidrelétrica", "operação de reservatórios", "fiscalização (SFI)", "articulação ANEEL/MME"],
+      "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Pedido surgiu de desconformidades operativas apuradas pela fiscalização em 2022; áreas técnicas (SRE, SOI) favoráveis, com novos parágrafos na outorga 1815/2020 e atualização de referências normativas; ANEEL e MME ouvidos (possível impacto em garantia física).",
+      "votos": [
+        {"diretor": "Filipe Sampaio", "voto": "relator, aprova", "ts": "0:47:00", "justificativa": "fundamentado nas manifestações das áreas técnicas", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "aprova (preside; vota após o relator)", "ts": "0:47:20", "justificativa": "parabenizou o trabalho conjunto das áreas; pediu que a SRE informe a nova outorga à ANEEL para avaliar ajustes nos contratos de concessão", "confianca": "media"},
+        {"diretor": "Marcelo Medeiros", "voto": "acompanha o relator", "ts": "0:47:58", "confianca": "media"},
+        {"diretor": "Marco Neves", "voto": "acompanha o relator", "ts": "0:48:04", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:48:13",
+      "processo": "02501.00xxx/2024 (número incompleto na legenda)", "interessado": "Furnas Centrais Elétricas S.A.",
+      "assunto": "Alteração da outorga da UHE Porto Colômbia (Rio Grande, Planura/MG): extensão do prazo de validade até 2052, compatível com o novo contrato de concessão ANEEL 3/2022, com atualização de usos consuntivos, curva cota-área-volume e referências normativas",
+      "tema": ["outorga de uso de recursos hídricos", "geração hidrelétrica", "prazo de outorga"],
+      "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Pleito restrito à extensão de prazo; SRE sugeriu detalhar usos consuntivos até 2052 e atualizar a curva cota-área-volume; favorável.",
+      "votos": [
+        {"diretor": "Filipe Sampaio", "voto": "relator, aprova", "ts": "0:55:32", "justificativa": "fundamentado nas manifestações das áreas competentes", "confianca": "alta"},
+        {"diretor": "Marco Neves", "voto": "acompanha o relator", "ts": "0:55:40", "confianca": "media"},
+        {"diretor": "Marcelo Medeiros", "voto": "acompanha o relator", "ts": "0:55:45", "confianca": "media"},
+        {"diretor": "Ana Carolina Argolo", "voto": "aprova (preside)", "ts": "0:55:54", "justificativa": "comentou que o ponto mais relevante é a atualização da curva cota-área-volume", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:56:09",
+      "processo": "02501.055926 (número parcial na legenda)", "interessado": "Jorge Coutinho Schmit e outros",
+      "assunto": "Renovação e alteração de titularidade de outorga de captação na Lagoa Mirim (Santa Vitória do Palmar/RS) para irrigação de arroz, 5.000 ha, vigência de 20 anos",
+      "tema": ["outorga de uso de recursos hídricos", "irrigação (arroz)", "Lagoa Mirim", "crise hídrica/RS"],
+      "relator": "Marco Neves", "resultado": "aprovado (votos dos demais diretores não aparecem na legenda)",
+      "resumo_voto": "Análise de disponibilidade (comprometimento coletivo de 23,4% da Q95 e individual de 0,69%) indicou viabilidade; condicionante de interromper a captação em nível mínimo nas réguas de Santa Isabel e Santa Vitória do Palmar; análise da diretoria por vazão superior a 9000 m3/h.",
+      "votos": [
+        {"diretor": "Marco Neves", "voto": "relator, favorável à outorga", "ts": "1:03:53", "justificativa": "disponibilidade hídrica confirmada; conforme minuta anexa", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "5", "ts": "1:04:01",
+      "processo": "não identificado", "interessado": "Termogás S.A.",
+      "assunto": "Outorga preventiva de uso de recursos hídricos para captação de água com finalidade industrial na bacia de Marajó (terminal de GNL com navio regaseificador, região de Vila do Conde/PA), vigência proposta de 3 anos",
+      "tema": ["outorga preventiva", "gás natural liquefeito (GNL)", "uso industrial da água"],
+      "relator": "não identificado", "resultado": "aprovado",
+      "resumo_voto": "Comprometimento coletivo de 0,01% e individual de 0,18%, sem comprometimento a jusante; área técnica recomendou aprovação; análise da diretoria por vazão superior a 9000 m3/h.",
+      "votos": [
+        {"diretor": "Marcelo Medeiros", "voto": "de acordo, acompanha o relator", "ts": "1:06:56", "confianca": "media"},
+        {"diretor": "Ana Carolina Argolo", "voto": "aprova (preside; declara aprovado)", "ts": "1:07:01", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeado na legenda: inferido como Ana Carolina Argolo (comenta, conduz a coleta de votos e é citada nominalmente pelos colegas; a Diretora-Presidente titular Veronica Sánchez não aparece). Confiança media a baixa.",
+    "Falantes inferidos pela legenda são pouco confiáveis; atribuição de relatos e votos por contexto.",
+    "Há lacuna de legenda entre os itens 4 e 5: votos dos demais diretores no item 4, identificação do relator, número do processo e abertura do item 5 não estão no texto. Relator e processo do item 5 ficaram «não identificado».",
+    "Número do processo dos itens 2, 3 e 4 incompleto ou truncado pela legenda automática; valores técnicos (cotas, vazões, percentuais) podem conter erros.",
+    "Minutos dos votos de quem só acompanha o relator são aproximados."
+  ]
+}

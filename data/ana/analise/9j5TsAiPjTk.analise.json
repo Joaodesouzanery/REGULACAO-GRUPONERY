@@ -1,0 +1,33 @@
+{
+  "meta": {"video_id": "9j5TsAiPjTk", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "879", "data": "2023-06-12", "formato": "presencial/transmitida pelo YouTube",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente, inferido por mandatos.json)",
+    "diretores_presentes": ["Veronica Sánchez", "Ana Carolina Argolo", "Mauricio Abijaodi", "Luis André Muniz"],
+    "ausentes": [],
+    "observacoes": ["Reunião Deliberativa Ordinária 879, 12/06/2023 (título do vídeo traz 13/06). Ata da 878 aprovada. Comunicados sobre a Jornada de Inovação da ANA, pacto pela governança das águas (Amazonas) e Profiágua (500 dissertações). 1 item deliberado; sem pedido de sustentação oral."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:13:28",
+      "processo": "", "interessado": "SRB (sigla conforme legenda); Codevasf, MDR e estados receptores do PISF",
+      "assunto": "Dispensa de AIR e proposta de participação social (consulta pública de 45 dias e audiência pública) para revisão da Resolução ANA 233/2017, sobre prestação de serviços de adução de água bruta no Projeto de Integração do Rio São Francisco (PISF) com as bacias do Nordeste Setentrional",
+      "tema": ["regulação normativa (AIR, consulta pública)", "adução de água bruta", "transposição do Rio São Francisco (PISF)", "agenda regulatória"],
+      "relator": "Ana Carolina Argolo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Favorável à dispensa de AIR (art. 4º, incisos II, III e VII, Decreto 10.411/2020), à consulta pública de 45 dias com audiência pública e à submissão da minuta, com ajustes de redação sugeridos pela procuradoria antes da consulta.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relator, aprova dispensa de AIR, consulta e audiência públicas", "ts": "0:33:32", "justificativa": "processo instruído conforme o manual de atos regulatórios; alterações disciplinam dispositivos de norma superior, baixo impacto e reduzem exigências; ajustes de redação da procuradoria antes da consulta", "confianca": "alta"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator", "ts": "0:34:05", "justificativa": "voto de acompanhamento (a legenda não permite atribuir com certeza os comentários anteriores a cada diretor)", "confianca": "baixa"},
+        {"diretor": "Luis André Muniz", "voto": "acompanha o relator", "ts": "0:34:05", "justificativa": "voto de acompanhamento", "confianca": "baixa"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator (inferido: presidente declara aprovado por unanimidade)", "ts": "0:34:10", "justificativa": "parabeniza a relatora; ressalta consulta pública, coerência e coesão dos atos normativos da transposição (atribuição inferida pela condução da sessão)", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda sem identificação de falantes: os três comentários após o relato (medidores roubados/depredados; agenda regulatória e operação comercial do PISF; coerência normativa) não foram atribuídos com certeza; os dois votos de acompanhamento antes do encerramento têm ts aproximado.",
+    "Presidente da sessão inferido (Veronica Sánchez) por mandatos.json; Ana Carolina, Maurício e Luiz André citados na abertura.",
+    "Número do processo não mencionado; sigla SRB conforme legenda; Resolução ANA 233/2017 (legenda traz 2333).",
+    "Filipe Sampaio não citado na abertura; considerado ausente do quadro de presentes (não confirmado)."
+  ]
+}

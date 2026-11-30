@@ -1,0 +1,147 @@
+{
+ "meta": {"video_id": "yLLAVjSgw_g", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "14", "data": "2022-08-23", "formato": "presencial (reunião deliberativa)",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": ["Juliano Noman", "Tiago Pereira", "Benevides", "Catanant", "Luiz Ricardo"],
+  "ausentes": [],
+  "observacoes": ["Sessão iniciada às 15h10 e encerrada às 16h22 de 23/08/2022.", "Itens deliberados: referendo, voto-vista (Galeão, aprovado por maioria), Fator X (consulta pública), RBAC 135, revisão extraordinária Galeão (covid 2021) e RBAC 137; vários processos retirados de pauta."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:05:17", "processo": "", "interessado": "empresas de táxi aéreo",
+   "assunto": "Referendo de deliberação do Diretor-Presidente: alteração de resolução sobre prorrogação de prazo de permissão de venda de assentos por empresas de táxi aéreo (resolução citada na legenda como 687/2022)",
+   "tema": ["empresas aéreas", "regulação normativa", "táxi aéreo", "referendo"],
+   "relator": "Juliano Noman", "resultado": "referendado por unanimidade",
+   "resumo_voto": "Decisão adotada pelo Diretor-Presidente após a reunião anterior prorrogou o prazo da permissão de venda de assentos por duas empresas de táxi aéreo; demais diretores ratificaram.",
+   "votos": [
+    {"diretor": "Juliano Noman", "voto": "relator, decisão referendada", "ts": "0:05:50", "justificativa": "prorroga prazo da permissão de venda de assentos de duas empresas de táxi aéreo", "confianca": "media"},
+    {"diretor": "Catanant", "voto": "ratifica a decisão", "ts": "0:06:15", "confianca": "media"},
+    {"diretor": "Tiago Pereira", "voto": "ratifica a decisão", "ts": "0:06:18", "confianca": "media"},
+    {"diretor": "Benevides", "voto": "ratifica a decisão", "ts": "0:06:21", "confianca": "media"},
+    {"diretor": "Luiz Ricardo", "voto": "ratifica a decisão", "ts": "0:06:24", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:06:32", "processo": "", "interessado": "Concessionária do Aeroporto Internacional do Rio de Janeiro (Galeão)",
+   "assunto": "Voto-vista coletiva (Catanant e Noman): revisão extraordinária do contrato de concessão por falta de atualização anual das tarifas mínimas (tabelas 8, 9, 10 e 12 do Anexo 4); discussão da prescrição quinquenal",
+   "tema": ["aeroportos e concessões", "reequilíbrio econômico-financeiro", "tarifas aeroportuárias", "prescrição", "Galeão"],
+   "relator": "Benevides", "resultado": "voto do relator prevaleceu por maioria",
+   "resumo_voto": "Relator reconheceu direito à revisão extraordinária desde o início da concessão (ago/2014), defendendo contagem do prazo prescricional a partir da fixação do entendimento da agência em 2020 (actio nata). Voto-vista de Catanant concordou com a revisão extraordinária, mas divergiu quanto à prescrição quinquenal (Decreto 20.910/1932; parecer da Procuradoria), limitando o reajuste ao quinquênio anterior ao protocolo (31/05/2021) até a Portaria 171/2020, e propôs consulta ao Ministério da Infraestrutura. Prevaleceu o relator.",
+   "votos": [
+    {"diretor": "Benevides", "voto": "relator, aprova revisão extraordinária com apuração desde ago/2014", "ts": "0:20:30", "justificativa": "descumprimento contratual por falta de reajuste das tarifas mínimas; prescrição deve contar da ciência da lesão (actio nata), boa-fé e segurança jurídica", "confianca": "alta"},
+    {"diretor": "Catanant", "voto": "voto-vista: diverge do relator quanto à prescrição", "ts": "0:07:30", "justificativa": "prescrição quinquenal incide; limitar o pagamento ao quinquênio anterior ao requerimento; isonomia e boa-fé não afastam a prescrição; ouvir o Ministério da Infraestrutura", "tom": "técnico", "confianca": "alta"},
+    {"diretor": "Juliano Noman", "voto": "acompanha o voto-vista (diverge do relator)", "ts": "0:20:05", "justificativa": "voto-vista apresentado em conjunto", "confianca": "baixa"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:29:40", "justificativa": "caso concreto, não jurisprudência geral", "confianca": "media"},
+    {"diretor": "Tiago Pereira", "voto": "ratifica voto, acompanha o relator", "ts": "0:30:15", "justificativa": "já havia acompanhado o relator na sessão anterior", "confianca": "alta"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:30:30", "processo": "", "interessado": "Wagner Gentilin (pessoa física)",
+   "assunto": "Voto-vista de Catanant em recurso administrativo contra auto de infração (fraude em lançamento de horas de voo para licenças); solicitada retirada de pauta para uniformização de jurisprudência",
+   "tema": ["fiscalização e sanções", "recursos administrativos", "licenças de pilotos"],
+   "relator": "Tiago Pereira", "resultado": "retirado de pauta",
+   "resumo_voto": "Catanant propôs uniformizar a jurisprudência sobre fraudes em horas de voo e medidas regulatórias, pedindo retirada deste e de outros processos semelhantes por ao menos uma sessão.",
+   "votos": [
+    {"diretor": "Catanant", "voto": "voto-vista: solicita retirada de pauta", "ts": "0:31:08", "justificativa": "uniformizar jurisprudência e avaliar se as sanções coíbem a prática", "confianca": "alta"}
+   ]
+  },
+  {
+   "id": "4-5", "ts": "0:33:34", "processo": "", "interessado": "Mateus Camargo; Leonardo Antonietto",
+   "assunto": "Dois outros recursos administrativos em auto de infração por fraude em horas de voo, retirados de pauta com o item 3",
+   "tema": ["fiscalização e sanções", "recursos administrativos"],
+   "relator": "não identificado", "resultado": "retirados de pauta",
+   "resumo_voto": "Retirada solicitada por Catanant para análise conjunta de jurisprudência.",
+   "votos": []
+  },
+  {
+   "id": "6", "ts": "0:33:38", "processo": "", "interessado": "concessionárias dos aeroportos de Brasília, Campinas, Guarulhos, Fortaleza, Florianópolis, Salvador e Porto Alegre",
+   "assunto": "Segunda revisão dos parâmetros da concessão (Brasília, Campinas, Guarulhos) e primeira revisão (Fortaleza, Florianópolis, Salvador, Porto Alegre): Fator X para 2023 a 2027; abertura de consulta pública de 45 dias",
+   "tema": ["aeroportos e concessões", "Fator X", "revisão de parâmetros", "consulta pública", "regulação normativa", "tarifas aeroportuárias"],
+   "relator": "Catanant", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova consulta pública de 45 dias adotando fórmula paramétrica para o Fator X (em vez do índice de Törnqvist, defendido pelas concessionárias de Brasília, Campinas e Guarulhos); recomenda incluir na agenda regulatória 2023/2024 estudo de metodologias alternativas, inclusive proposta apoiada entre operadores e companhias aéreas.",
+   "votos": [
+    {"diretor": "Catanant", "voto": "relator, aprova abertura de consulta pública", "ts": "0:44:28", "justificativa": "fórmula paramétrica reduz discricionariedade e percepção de risco; proposta apoiada como melhoria futura", "confianca": "alta"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:44:55", "confianca": "media"},
+    {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:45:00", "justificativa": "ressalta necessidade de intensa participação dos aeroportos concedidos na consulta", "confianca": "media"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:45:05", "confianca": "baixa"},
+    {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:45:12", "confianca": "baixa"}
+   ]
+  },
+  {
+   "id": "7", "ts": "0:45:22", "processo": "", "interessado": "operadores de transporte aéreo público (programa Voo Simples)",
+   "assunto": "Proposta de emenda ao RBAC 135 (ação 07.04 do Voo Simples): requisitos de informações meteorológicas para pequenos operadores (aeronaves até 19 assentos ou 3.400 kg)",
+   "tema": ["segurança operacional", "RBAC 135", "regulação normativa", "Voo Simples", "informações meteorológicas"],
+   "relator": "Benevides", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Consulta pública (45 dias) sem contribuições; ajustes pontuais da Procuradoria; permite despacho com informação meteorológica temporariamente indisponível e método alternativo de desempenho, sujeito a aprovação da ANAC; ressalva a posição do diretor Luiz Ricardo sobre tema análogo no RBAC 121.",
+   "votos": [
+    {"diretor": "Benevides", "voto": "relator, aprova a emenda", "ts": "0:48:00", "justificativa": "viabiliza voo sem degradar a segurança operacional", "confianca": "alta"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:51:17", "confianca": "media"},
+    {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:51:20", "confianca": "media"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:51:22", "confianca": "baixa"},
+    {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:51:24", "confianca": "baixa"}
+   ]
+  },
+  {
+   "id": "8", "ts": "0:51:30", "processo": "", "interessado": "Concessionária do Aeroporto do Rio de Janeiro (Galeão)",
+   "assunto": "Revisão extraordinária do contrato de concessão (CCA 001/ANAC/2014-SBGL) por efeitos da pandemia de covid-19 em 2021; montante apurado de cerca de R$ 428 milhões (data-base 31/12/2021; valor exato incerto na legenda)",
+   "tema": ["aeroportos e concessões", "reequilíbrio econômico-financeiro", "covid-19", "Galeão", "indenização"],
+   "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Pandemia é caso fortuito/força maior, risco do poder concedente (cláusula 5.2.8) limitado à demanda com nexo causal; análise limitada a 2021, com 2022 tratado em processo à parte; reequilíbrio por abatimento das contribuições fixa e variável, e consulta à concessionária sobre integrar os valores ao cálculo de indenização antes de enviar ao Ministério da Infraestrutura.",
+   "votos": [
+    {"diretor": "Tiago Pereira", "voto": "relator, aprova revisão extraordinária", "ts": "0:56:00", "justificativa": "requisitos técnicos e legais atendidos; análise anual dos efeitos da pandemia", "confianca": "alta"},
+    {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "1:02:06", "confianca": "media"},
+    {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "1:02:10", "confianca": "media"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "1:02:12", "confianca": "baixa"},
+    {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "1:02:14", "confianca": "baixa"}
+   ]
+  },
+  {
+   "id": "9", "ts": "1:02:20", "processo": "auto de infração 9772/2019", "interessado": "Cléber Aires Bonfim",
+   "assunto": "Recurso administrativo contra decisão de primeira instância em auto de infração",
+   "tema": ["fiscalização e sanções", "recursos administrativos"],
+   "relator": "Tiago Pereira", "resultado": "retirado de pauta, com renovação do prazo de relatoria",
+   "resumo_voto": "Relator pediu a retirada de pauta.",
+   "votos": [
+    {"diretor": "Tiago Pereira", "voto": "relator, solicita retirada de pauta", "ts": "1:02:45", "confianca": "alta"}
+   ]
+  },
+  {
+   "id": "10", "ts": "1:03:00", "processo": "auto de infração 76/2022 (número incerto)", "interessado": "Jean Carlos Franco Macuco",
+   "assunto": "Recurso administrativo contra decisão de primeira instância em auto de infração",
+   "tema": ["fiscalização e sanções", "recursos administrativos"],
+   "relator": "Luiz Ricardo", "resultado": "retirado de pauta, com renovação do prazo de relatoria",
+   "resumo_voto": "Relator pediu a retirada para harmonizar decisão com processos semelhantes.",
+   "votos": [
+    {"diretor": "Luiz Ricardo", "voto": "relator, solicita retirada de pauta", "ts": "1:03:31", "justificativa": "alinhar decisão mais harmônica entre casos semelhantes", "confianca": "alta"}
+   ]
+  },
+  {
+   "id": "11", "ts": "1:03:53", "processo": "", "interessado": "operadores aeroagrícolas",
+   "assunto": "Proposta de emenda ao RBAC 137 (tema 13 da agenda regulatória 2021/2022: revisão da atuação regulatória em relação aos operadores aeroagrícolas); abertura de consulta pública de 45 dias",
+   "tema": ["segurança operacional", "RBAC 137", "aviação agrícola", "regulação responsiva", "consulta pública", "agenda regulatória", "SGSO"],
+   "relator": "Luiz Ricardo", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a consulta pública; simplificação (fim do registro no MAPA, cadastro do operador em 30 dias, fim da obrigatoriedade de SGSO) com recomendações: dosimetria de sanções responsiva, guias de boas práticas, orientação e treinamento, possível inspeção prévia, operações noturnas, interlocução com o DECEA e alinhamento à convenção da OACI/CSO citada na legenda.",
+   "votos": [
+    {"diretor": "Luiz Ricardo", "voto": "relator, aprova consulta pública", "ts": "1:12:46", "justificativa": "simplificar e desburocratizar com regulação responsiva e ações orientativas", "confianca": "alta"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "1:12:55", "justificativa": "parabeniza a área pela inovação alinhada à regulação responsiva e ao Voo Simples", "confianca": "alta"},
+    {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "1:13:17", "justificativa": "aproximar a agência do setor para flexibilizar a regulação e aumentar a segurança", "confianca": "alta"},
+    {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "1:14:00", "justificativa": "regulação mais colaborativa, menos comando e controle", "confianca": "alta"},
+    {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "1:15:30", "justificativa": "anos de estudo e diálogo com o setor", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [
+  {"id": "3", "interessado": "Wagner Gentilin", "motivo": "uniformização de jurisprudência (Catanant)"},
+  {"id": "4-5", "interessado": "Mateus Camargo; Leonardo Antonietto", "motivo": "mesma razão do item 3"},
+  {"id": "9", "interessado": "Cléber Aires Bonfim", "motivo": "pedido do relator Tiago Pereira"},
+  {"id": "10", "interessado": "Jean Carlos Franco Macuco", "motivo": "pedido do relator Luiz Ricardo"}
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; nomes de diretores corrigidos pelo contexto: Benevides (Rogério Benevides), Catanant (Ricardo Catanant, legenda: catalã), Luiz Ricardo (Luiz Ricardo Nascimento), Tiago Pereira.",
+  "Presidente da sessão não nomeado na legenda; inferido Juliano Noman (Diretor-Presidente 2020-2023, citado no item 1); votos dele com confiança media/baixa.",
+  "Item 2: a quem pertence a frase 'também acompanha o voto de vista' é inferido como Noman (voto-vista coletiva); confiança baixa. Os votos de Luiz Ricardo e Tiago Pereira em favor do relator vêm de falas identificadas por contexto.",
+  "Numeração dos itens 4 e 5 (retirados) inferida; relator desses itens não identificado. Números de processo e valores monetários ilegíveis na legenda foram omitidos ou marcados como aproximados.",
+  "Minutos de votos de quem apenas acompanha são aproximados."
+ ]
+}

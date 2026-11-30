@@ -1,0 +1,76 @@
+{
+  "meta": {"video_id": "Sfcx220Hf1E", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "8", "data": "2022-05-03", "formato": "reunião deliberativa da Diretoria Colegiada",
+    "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+    "diretores_presentes": ["Juliano Noman", "Tiago Pereira", "Benevides", "Luiz Ricardo", "Catanant"],
+    "ausentes": [],
+    "observacoes": ["Sessão aberta às 15h06 e encerrada às 15h37 de 03/05/2022.", "4 itens: 1 retirado de pauta (voto-vista coletivo), 3 aprovados por unanimidade."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:06:15",
+      "processo": "", "interessado": "Rubic Balões Indústria e Comércio Ltda",
+      "assunto": "Apresentação de voto-vista coletivo (Tiago Pereira e Catanant): recurso administrativo contra indeferimento de pedido de isenção de cumprimento de requisitos de RBAC 91 / norma aplicável (leitura da legenda incerta)",
+      "tema": ["recursos administrativos", "isenção de requisitos", "balões"],
+      "relator": "Benevides", "resultado": "retirado de pauta, com renovação do prazo para apresentação do voto-vista",
+      "resumo_voto": "Na 6ª reunião (05/04/2022) o relator votou por dar provimento ao recurso, concedendo a isenção por 24 meses com condicionantes, acompanhado por Luiz Ricardo. Tiago Pereira pediu a retirada de pauta com renovação do prazo do voto-vista.",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "pede retirada de pauta e renovação do prazo do voto-vista", "ts": "0:07:20", "justificativa": "solicita retirada de pauta com renovação do prazo para apresentar o voto-vista", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:07:42",
+      "processo": "", "interessado": "ANAC / Superintendência de Infraestrutura Aeroportuária (SIA)",
+      "assunto": "Proposta de emenda aos RBAC 107 e 108 (segurança da aviação civil contra interferência ilícita, operador de aeródromo e operador aéreo; legenda diz 67 e 68), revisão da instrução suplementar 108-001 e edição da IS 107-002, com padrões mínimos de desempenho para testes de segurança (AVSEC)",
+      "tema": ["regulação normativa", "segurança da aviação civil (AVSEC)", "RBAC", "regulação responsiva", "aeroportos"],
+      "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Padrão mínimo de desempenho avaliado sobre o conjunto de testes do ciclo (não por protocolo), só para operadores de aeródromo por ora; intervalo mínimo de 30 dias entre conjuntos de testes mantido; consulta pública de 45 dias com 12 contribuições; postura de apoio aos regulados antes de sanção (regulação responsiva).",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "relator, aprova", "ts": "0:13:41", "justificativa": "estabelece padrão mínimo de desempenho do conjunto de testes, avaliação holística pelo baixo número de repetições por protocolo; área técnica deve atuar de forma proativa e responsiva antes de sancionar", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:14:04", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:14:10", "justificativa": "aprimoramento continuado da segurança da aviação civil; início de requisitos mínimos para testes, passo inovador", "confianca": "media"},
+        {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:15:12", "justificativa": "concorda com a regulação responsiva; observou na consulta pública a necessidade de flexibilidade e de avaliar se os critérios estão bem calibrados", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:16:35", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:16:46",
+      "processo": "", "interessado": "Superintendência de Tecnologia da Informação (STI)",
+      "assunto": "Proposta de alteração da Resolução 458/2017 (registro e guarda de informações digitais, diário de bordo eletrônico) para permitir outras tecnologias além do blockchain, via API e banco de dados relacional sob guarda da ANAC",
+      "tema": ["regulação normativa", "diário de bordo digital", "tecnologia da informação", "blockchain", "dispensa de consulta pública"],
+      "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Mais uma opção ao blockchain (Resolução 511/2019), sem mudar a lógica regulatória; consulta pública dispensada (art. 30 da IN 154/2020) com parecer favorável da Procuradoria; migração facultativa; recomenda incentivos pelas áreas técnicas para adesão.",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "relator, aprova", "ts": "0:23:52", "justificativa": "proposta oferece alternativa consolidada ao blockchain, mantém segurança das informações, traz simplificação e redução de custos aos operadores", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha na integralidade", "ts": "0:24:14", "justificativa": "fomento ao mercado; sinaliza estudar tornar o diário de bordo digital obrigatório no futuro", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "acompanha na integralidade", "ts": "0:25:51", "justificativa": "apoia as palavras de Luiz Ricardo sobre implantação sistêmica", "confianca": "alta"},
+        {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:26:20", "justificativa": "concorda com os colegas: estamos no caminho e o momento de avançar chegará", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "acompanha (aprovação por unanimidade proclamada)", "ts": "0:26:35", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:26:40",
+      "processo": "00058.018005/2019-41 e 00058.010821/2019-51 (numeração da legenda, incerta)", "interessado": "Fraport Brasil (aeroportos de Porto Alegre e Fortaleza)",
+      "assunto": "Aditamento aos contratos de concessão 001/ANAC/2017 (Porto Alegre) e 004/ANAC/2017 (Fortaleza) para alterar a seção de arbitragem, nos moldes da minuta do edital da 6ª Rodada",
+      "tema": ["concessão aeroportuária", "arbitragem", "aditamento contratual", "aeroportos", "mediação/arbitragem"],
+      "relator": "Luiz Ricardo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Cláusula arbitral atualizada, padronização e tratamento isonômico entre concessionárias; concessionária de acordo; parecer da Procuradoria (49/2022) pela viabilidade; adota, quanto a controvérsias não judicializadas, o entendimento do voto do diretor Catanant no aditivo de Salvador (exclui só as demandas judiciais em andamento).",
+      "votos": [
+        {"diretor": "Luiz Ricardo", "voto": "relator, aprova", "ts": "0:34:53", "justificativa": "arbitragem dá celeridade e tecnicidade, moderniza contratos e atrai investidores ao setor aeroportuário", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:35:29", "confianca": "baixa"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:35:33", "confianca": "baixa"},
+        {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:35:40", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "acompanha (aprovação por unanimidade proclamada)", "ts": "0:35:44", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": ["Item 1: recurso da Rubic Balões (relator Benevides), retirado de pauta a pedido de Tiago Pereira com renovação do prazo do voto-vista coletivo."],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeado na legenda: atribuído a Juliano Noman (Diretor-Presidente 2020-2023, conforme mandatos.json), confiança média/baixa; a legenda cita Presidente 'Gustavo Albuquerque' como interlocutor da secretária (provável erro de legenda).",
+    "Legenda grafa 'Rogério Benevides', 'Ricardo patah nam/Ricardo Catanant' e 'Luiz Ricardo Nascimento'; mapeados para Benevides, Catanant e Luiz Ricardo.",
+    "No item 3, a ordem das falas é ambígua: Catanant atribuído ao 'eu também acompanho' após Benevides; voto do presidente não explícito no item 3 e no item 4.",
+    "No item 4 as manifestações de Tiago Pereira e Benevides ('acompanha') são inferidas da proclamação de unanimidade; legenda truncada.",
+    "Números de processo, RBAC (legenda diz 67/68; contexto indica 107/108) e do item 1 não confiáveis; processo do item 1 não identificado."
+  ]
+}

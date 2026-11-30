@@ -1,0 +1,47 @@
+{
+  "meta": {"video_id": "06ggYgXMhis", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "887", "data": "2023-08-28", "formato": "presencial/transmitida pelo YouTube",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente, inferido por mandatos.json)",
+    "diretores_presentes": ["Veronica Sánchez", "Mauricio Abijaodi", "Filipe Sampaio", "Luis André Muniz"],
+    "ausentes": [],
+    "observacoes": ["Reunião Deliberativa Ordinária 887, 28/08/2023 (título do vídeo traz 29/08). Ata da 886 aprovada. Comunicados dos diretores sobre o INCOBI (pacto pela governança da água), Fórum Latino-Americano da Água, Expo Fruit, avaliação da OCDE e medição de vazão do Amazonas.", "2 itens deliberados; sem pedido de sustentação oral."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:23:12",
+      "processo": "5035/2022", "interessado": "SRE/SSB (Superintendência de Regulação de Saneamento Básico)",
+      "assunto": "Relatório de AIR e meio de participação social da minuta de Norma de Referência sobre matriz de riscos para contratos de prestação de serviços de abastecimento de água e esgotamento sanitário; abertura de consulta pública (mín. 45 dias) e audiência pública",
+      "tema": ["saneamento", "norma de referência", "matriz de riscos", "regulação normativa (AIR, consulta pública)", "contratos de concessão/programa"],
+      "relator": "Mauricio Abijaodi", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova o relatório de AIR (alternativa 2: matriz de riscos com possibilidade de alteração motivada com anuência da ERI) e a submissão da minuta à consulta e audiência públicas, com retirada do art. 27 da minuta (remissão à futura ação mediadora da agência, art. 4º-A, §5º, Lei 9.984).",
+      "votos": [
+        {"diretor": "Mauricio Abijaodi", "voto": "relator, aprova AIR e consulta pública, com retirada do art. 27 da minuta", "ts": "0:45:26", "justificativa": "AIR cumpriu etapas e identificou omissão/incompletude contratual na alocação de riscos; alternativa 2 não invade competência municipal; art. 27 retirado porque a norma de ação mediadora já tratará do procedimento", "confianca": "alta"},
+        {"diretor": "Luis André Muniz", "voto": "acompanha o relator", "ts": "0:47:40", "justificativa": "aprova o relatório de AIR e a consulta e audiência públicas; conclama participação", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator, com os apontamentos feitos por ele", "ts": "0:49:37", "justificativa": "parabeniza o relator e a área técnica; segurança jurídica e previsibilidade com a matriz de riscos", "confianca": "media"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator (inferido: presidente declara item aprovado)", "ts": "0:49:51", "justificativa": "matriz de riscos reduz assimetrias de informação e traz previsibilidade tarifária; norma de referência relevante ao saneamento", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:50:57",
+      "processo": "483/2022", "interessado": "Companhia de Água e Esgoto da Paraíba (Cagepa)",
+      "assunto": "Outorga de direito de uso de recursos hídricos para lançamento de efluentes tratados no Rio Espinharas, para esgotamento sanitário no município de Patos (PB)",
+      "tema": ["outorga", "lançamento de efluentes", "esgotamento sanitário", "Rio Espinharas (PB)", "rio intermitente"],
+      "relator": "Luis André Muniz", "resultado": "aprovado (deferimento da outorga)",
+      "resumo_voto": "Deferimento da outorga: regularização de sistema existente (lagoas), vazão estimada 104 m³/h, DBO 39 mg/L, carga 97,34 kg/dia, rio intermitente sem análise de disponibilidade; prazo ajustado ao fim do contrato de concessão (18/05/2024, conforme discussão).",
+      "votos": [
+        {"diretor": "Luis André Muniz", "voto": "relator, favorável ao deferimento", "ts": "0:50:57", "justificativa": "SRE recomenda deferimento; Cagepa tem contrato de concessão e capacidade econômico-financeira", "confianca": "alta"},
+        {"diretor": "Mauricio Abijaodi", "voto": "favorável à emissão da outorga", "ts": "0:54:27", "justificativa": "observa que o prazo da outorga acompanha a vigência do contrato (18/05/2024), integrando políticas e regularizando lançamentos em rios intermitentes", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: nomes e números podem estar errados (ex.: «abijald» = Abijaodi).",
+    "Presidente da sessão não nomeado na legenda: atribuído a Veronica Sánchez (Diretora-Presidente em 28/08/2023 segundo mandatos.json), confiança media.",
+    "No item 1, a ordem de Filipe Sampaio e da presidente é inferida; no item 2 os votos de Filipe Sampaio e da presidente não são explícitos na legenda e não foram registrados; a atribuição do voto favorável a Mauricio Abijaodi é inferida.",
+    "Ana Carolina Argolo participou online do INCOBI (comunicados); presença na sessão não confirmada e sem voto registrado.",
+    "Resultado do item 2 não declarado expressamente; inferido pelo encerramento sem contestação.",
+    "Data: sessão em 28/08/2023 (fala de abertura); título do vídeo indica 29/08."
+  ]
+}

@@ -1,0 +1,243 @@
+{
+ "meta": {
+  "video_id": "uDnEkDlMXDc",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3ª Reunião Deliberativa 2023",
+  "data": "2023-02-28",
+  "formato": "presencial/híbrido",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Benevides",
+   "Luiz Ricardo",
+   "Catanant"
+  ],
+  "ausentes": [
+   "Juliano Noman (ausência justificada)"
+  ],
+  "observacoes": [
+   "Sessão de 15h14 a 16h; 5 itens, sendo 1 retirado de pauta.",
+   "Itens 3 e 4 com sustentação oral conjunta da representante da Fraport."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:10",
+   "processo": "não informado",
+   "interessado": "Passaredo Transportes Aéreos S.A.",
+   "assunto": "Voto-vista do diretor Ricardo Catanant sobre pedido de reconhecimento de capacidade/experiência operacional para fins de cessão de slots (Res. 682/2022, art. 15 par. 2)",
+   "tema": [
+    "slots / aeroportos coordenados",
+    "empresas aéreas",
+    "regulação normativa",
+    "Congonhas"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "voto do relator vence o voto-vista por 4 a 1",
+   "resumo_voto": "Relator (voto de 24/01) entende que operações anteriores à Res. 682/2022 podem ser consideradas para a experiência operacional. Catanant, em vista, nega o pedido: a experiência de 2019-22 não basta para o art. 15 par. 2, e sugere revisitar a norma.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "voto-vista: nega o pedido (vencido)",
+     "ts": "0:02:13",
+     "confianca": "media",
+     "justificativa": "Slots devem ser vinculados a históricos de operação; barreira de saída contra empresas especulativas; experiência de 2019-22 não atende ao art. 15 par. 2; recomenda revisão da norma"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, mantém o voto de 24/01",
+     "ts": "0:08:46",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o voto original do relator",
+     "ts": "0:09:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator (voto proferido em 24/01)",
+     "ts": "0:09:00",
+     "confianca": "media",
+     "justificativa": "Voto já proferido na reunião de 24/01; mantido"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator (voto proferido em 24/01; ausente nesta sessão)",
+     "ts": "0:09:20",
+     "confianca": "baixa",
+     "justificativa": "Voto computado da reunião anterior, conforme resultado 4 a 1"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:09:46",
+   "processo": "não informado",
+   "interessado": "Lucas Delgado Fernandes",
+   "assunto": "Recurso administrativo contra multa (R$ 1.600) e suspensão de habilitação por 40 dias, art. 299 V do CBA, por voos lançados na CIV digital sem correspondência no diário de bordo",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "habilitação de pilotos",
+    "segurança operacional"
+   ],
+   "relator": "Benevides",
+   "resultado": "recurso provido; aprovado por unanimidade",
+   "resumo_voto": "Relator entende que as mesmas sanções por fatos conexos (lançamento dos voos e declaração de instrução) não devem ser acumuladas (bis in idem); provê o recurso, afasta multa e suspensão e arquiva, recomendando foco na apuração de outros 97 voos.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, provê o recurso",
+     "ts": "0:15:22",
+     "confianca": "alta",
+     "justificativa": "Evidências robustas contra o piloto, mas dupla punição pelos mesmos voos; TAC não oportuno"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:23:51",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:23:58",
+     "confianca": "media",
+     "justificativa": "Há outros fatos em investigação contra o mesmo recorrente"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:24:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:25:04",
+   "processo": "não informado",
+   "interessado": "Fraport Brasil S.A. (Aeroporto de Fortaleza)",
+   "assunto": "Recurso administrativo contra a Decisão 566/2022, revisão extraordinária do contrato de concessão por efeitos da covid-19 em 2022 (desequilíbrio de R$ 57,3 milhões); sustentação oral da concessionária",
+   "tema": [
+    "aeroportos concessões",
+    "reequilíbrio econômico-financeiro",
+    "covid-19",
+    "recursos administrativos",
+    "Fortaleza"
+   ],
+   "relator": "Benevides",
+   "resultado": "recurso conhecido, decisão mantida; aprovado por unanimidade",
+   "resumo_voto": "Mantida a premissa de crescimento do PIB de 1% com elasticidades de 2021; argumentos já enfrentados pela área técnica; PIB de 2,5% da licitação tem finalidade distinta.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:38:00",
+     "confianca": "alta",
+     "justificativa": "Corrobora a área técnica; sem informações novas que separem efeitos da pandemia"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:42:41",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:42:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:43:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:43:05",
+   "processo": "não informado",
+   "interessado": "Fraport Brasil S.A. (Aeroporto de Porto Alegre)",
+   "assunto": "Recurso administrativo contra decisão que recompôs R$ 86,0 milhões por efeitos da covid-19 em 2022 (concessionária pede R$ 110,7 milhões)",
+   "tema": [
+    "aeroportos concessões",
+    "reequilíbrio econômico-financeiro",
+    "covid-19",
+    "recursos administrativos",
+    "Porto Alegre"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "recurso conhecido, decisão mantida; aprovado por unanimidade",
+   "resumo_voto": "Mantém PIB de 1% e elasticidades de 2021; separar efeitos da pandemia é difícil; agência foi tempestiva frente a outras agências.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:51:00",
+     "confianca": "alta",
+     "justificativa": "Alegações já examinadas; Focus 2023 prevê 0,84%; razoabilidade da metodologia"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:51:49",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:51:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:52:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:52:10",
+   "processo": "não informado",
+   "interessado": "ANAC (área técnica)",
+   "assunto": "Reabertura de consulta pública sobre proposta de emenda ao RBAC 135 (ação 07.01 do Programa Voo Simples)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "RBAC 135",
+    "Voo Simples"
+   ],
+   "relator": "não identificado",
+   "resultado": "retirado de pauta pelo relator, com renovação do prazo de relatoria",
+   "resumo_voto": "Relator pediu a retirada dada a complexidade do tema e a necessidade de discussões adicionais.",
+   "votos": []
+  }
+ ],
+ "retirados": [
+  {
+   "id": "5",
+   "assunto": "Consulta pública RBAC 135 (Voo Simples 07.01)",
+   "motivo": "complexidade, retirado pelo relator"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e valores podem estar errados (ex.: Rogério Benevides e Ricardo Catanant grafados de formas variadas).",
+  "Numeração dos itens segue a ordem de pauta falada; números de processo não ditos.",
+  "Item 1: voto de Noman e a parte do relator/Benevides referem-se à reunião de 24/01, computados no 4 a 1; Noman ausente nesta sessão.",
+  "Presidente da sessão inferido: Tiago Pereira, presidente substituto, citado na fala.",
+  "Relator do item 5 não dito claramente; falante que retirou o item não identificado (confiança baixa).",
+  "ts de quem apenas acompanha são aproximados."
+ ]
+}

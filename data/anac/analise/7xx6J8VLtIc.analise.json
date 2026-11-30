@@ -1,0 +1,47 @@
+{
+  "meta": {"video_id": "7xx6J8VLtIc", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:29); ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "6", "data": "2023-04-11", "formato": "presencial/videoconferência (não informado)",
+    "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente substituto/interino)",
+    "diretores_presentes": ["Tiago Pereira", "Luiz Ricardo", "Benevides", "Catanant"],
+    "ausentes": [],
+    "observacoes": ["6ª Reunião Deliberativa de 2023, iniciada às 15h e encerrada às 16h10 de 11/04/2023.", "1 item de pauta (revisão do reequilíbrio covid da Aeroeste, bloco Centro-Oeste) e 1 item extrapauta (emenda ao RBAC 153), ambos aprovados por unanimidade."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:00",
+      "processo": "(não citado na legenda)", "interessado": "Aeroeste Aeroportos S.A. (concessionária do bloco Centro-Oeste: Cuiabá, Sinop, Rondonópolis e Alta Floresta)",
+      "assunto": "Pedido de revisão de decisão da Diretoria sobre a revisão extraordinária do contrato de concessão por efeitos da pandemia de covid-19 em 2020 e 2021 (postergação da fase 1-B e substituição de aumentos tarifários)",
+      "tema": ["aeroportos / concessões", "reequilíbrio econômico-financeiro", "tarifa de embarque", "covid-19", "bloco Centro-Oeste", "aeroporto de Cuiabá"],
+      "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade (provimento parcial do pleito)",
+      "resumo_voto": "Provimento parcial: prorrogar a fase 1-B até 31/12/2023 em substituição aos aumentos tarifários das decisões 517/2022 e 603/2023, mantendo apenas parcela extraordinária de R$ 4,15 (redução imediata de cerca de R$ 8 na tarifa teto de embarque de Cuiabá); SRA deve apresentar em 30 dias minuta de termo aditivo com o valor do reequilíbrio em favor do poder concedente, compensado com o saldo covid 2020/2021; dar ciência ao Ministério de Portos e Aeroportos.",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "relator, provimento parcial", "ts": "0:02:30", "justificativa": "solução singular, com amparo legal e contratual, reduz o tempo de majoração tarifária para os passageiros e recupera o caixa da concessionária no curto prazo", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:19:30", "justificativa": "caminho dentro da legalidade que minimiza o impacto da tarifa de embarque para passageiros de região que depende dos aeroportos", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:20:34", "justificativa": "desoneração das tarifas de embarque do reequilíbrio covid, garantia das obras da fase 1-B e remuneração do poder público pela postergação", "confianca": "alta"},
+        {"diretor": "Catanant", "voto": "acompanha os colegas e o relator", "ts": "0:21:55", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "extrapauta-1", "ts": "0:22:18",
+      "processo": "(não citado; tema 9 da agenda regulatória 2021/2022)", "interessado": "SIA/área técnica; proprietários e operadores de aeródromos privados",
+      "assunto": "Proposta de emenda ao RBAC 153 (aeródromos: operação, manutenção e resposta à emergência) e instruções suplementares, após consulta pública; classificação por uso público/privativo e definição de operador de aeródromo no RBAC 01",
+      "tema": ["regulação normativa", "RBAC 153", "aeródromos privados", "segurança operacional", "regulação responsiva", "fiscalização e sanções"],
+      "relator": "Catanant", "resultado": "aprovado por unanimidade, com ressalvas do relator",
+      "resumo_voto": "Aprova a emenda ao RBAC 153 com alterações: incorporar definição de operador de aeródromo ao RBAC 01; esclarecer que a Resolução 576/2020 vale para operações aéreas e não só operadores; aeródromos de uso privativo podem comportar serviços aéreos especializados, exceto os que envolvam público em geral a bordo; uso público limitado a transporte regular; ajustes de consistência textual; divulgação do modelo responsivo de fiscalização e workshops com proprietários de aeródromos privados.",
+      "votos": [
+        {"diretor": "Catanant", "voto": "relator, aprova com ressalvas", "ts": "0:22:50", "justificativa": "proporcionalidade entre exigência regulatória e exposição a risco; fiscalização responsiva; ampliar a aplicabilidade a aeródromos privados", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator, com esclarecimentos", "ts": "0:40:02", "justificativa": "classificação pelo uso e não pela propriedade; uso privativo sem restrição além do transporte regular de passageiros e carga", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:42:54", "justificativa": "passo para viabilizar investimento privado e ampliar o número de aeródromos operados (hoje cerca de 3.500 no país)", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:45:42", "justificativa": "equalizar exposição a risco e requisitos de segurança; concorda com as alterações do relator e a limitação do uso público a operações regulares", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeado na legenda: atribuído a Tiago Pereira (interino da presidência em 2023, conforme mandatos.json) com confiança média; o relatório do item 1 diz «diretor presidente substituto Tiago Pereira».",
+    "Item 1: Catanant inferido como o diretor que diz «acompanho os meus colegas» (ts ~0:21:55) pois é o único presente sem outro voto; legenda não o nomeia. A legenda também grafa «Rogério Benedito/Benevides» e «Luiz Ricardo Nascimento»; normalizados para Benevides e Luiz Ricardo.",
+    "Número do processo não citado na legenda em nenhum item; valores (R$ 4,15; 3,90; 16,5 mi; 11,5 mi) são da legenda automática e podem estar errados.",
+    "Ts dos votos de seguidores aproximados."
+  ]
+}

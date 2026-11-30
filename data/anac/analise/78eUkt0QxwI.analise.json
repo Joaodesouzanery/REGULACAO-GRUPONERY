@@ -1,0 +1,63 @@
+{
+ "meta": {"video_id": "78eUkt0QxwI", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de quem só acompanha são aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "4", "data": "2023-03-14", "formato": "presencial/transmitida",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": ["Juliano Noman", "Tiago Pereira", "Luiz Ricardo", "Ricardo Bezerra", "Benevides"],
+  "ausentes": [],
+  "observacoes": ["4ª Reunião Deliberativa de 2023; início 15h, encerramento 15h47.", "Dois itens de pauta e um extrapauta (recurso Aeroeste com voto-vista do presidente).", "A legenda grafa o relator Catanant como «katanan»; diretor Benevides aparece como «Rogério Benevides»; Ricardo = Catanant no contexto de relatoria do item 1."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:02:11", "processo": "", "interessado": "Superintendência de Padrões Operacionais (SPO)",
+   "assunto": "Submissão a consulta pública de proposta de alteração da Resolução 659/2022 (exploração de serviços aéreos por empresas brasileiras): ajuste do art. 2º (pessoas naturais, Lei do Voo Simples, art. 193-A do CBA) e revogação do art. 3º (comprovação de regularidade fiscal, previdenciária e trabalhista)",
+   "tema": ["regulação normativa", "consulta pública", "serviços aéreos", "simplificação / redução de custo regulatório", "dispensa de AIR"],
+   "relator": "Catanant", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator vota pela submissão a consulta pública: alinhamento ao CBA alterado pela lei do Voo Simples e simplificação (fim da exigência de certidões negativas), com dispensa de AIR e respaldo da procuradoria. Houve questionamento de utilidade efetiva da consulta, mas todos acompanharam.",
+   "votos": [
+    {"diretor": "Catanant", "voto": "relator, aprova", "ts": "0:02:30", "justificativa": "alinhamento à alteração do CBA (Voo Simples) e simplificação, redução do custo regulatório, com manifestação da procuradoria", "confianca": "media"},
+    {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:07:25", "justificativa": "refletiu sobre a necessidade da consulta e a dificuldade de identificar contribuições úteis, mas acompanha o relator que estudou o processo", "tom": "cético quanto à utilidade da consulta", "confianca": "media"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:07:00", "confianca": "baixa"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:07:40", "confianca": "baixa"},
+    {"diretor": "Juliano Noman", "voto": "acompanha o relator (presidente)", "ts": "0:08:05", "justificativa": "proclama aprovação por unanimidade", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:08:11", "processo": "", "interessado": "Marlim Azul Comércio e Transporte de Petróleo e Derivados Ltda (recorrente); concessionária Infra (heliporto Farol de São Tomé, Campos dos Goytacazes/RJ)",
+   "assunto": "Recurso administrativo contra arquivamento de denúncia de restrição de acesso para atividade de distribuição de combustível de aviação no heliporto Farol de São Tomé (Campos dos Goytacazes, RJ)",
+   "tema": ["restrição de acesso a áreas aeroportuárias", "abastecimento de aeronaves", "concorrência / verticalização", "Resolução 302/2014", "recurso administrativo", "heliporto"],
+   "relator": "Luiz Ricardo", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator conhece e dá provimento parcial: o operador não demonstrou escassez de área nem enviou justificativa/medidas (art. 9º, §2º da Res. 302/2014); anuência de obras não afasta o poder de polícia da ANAC; processo desarquivado e devolvido à área técnica para medidas que permitam a outros interessados prestar serviço em igualdade de condições.",
+   "votos": [
+    {"diretor": "Luiz Ricardo", "voto": "relator, provimento parcial do recurso", "ts": "0:10:00", "justificativa": "livre acesso é a regra e restrição exceção comprovada; operador não apresentou justificativa nem medidas; ANAC mantém poder-dever de fiscalizar o cumprimento da Res. 302", "confianca": "alta"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:20:02", "justificativa": "caso flagrante de fechamento de mercado com indício de verticalização; critica que a área técnica não tenha feito cumprir a Res. 302; convênio de delegação obriga o delegatário a cumprir normas da agência", "tom": "crítico à área técnica", "confianca": "alta"},
+    {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:21:00", "justificativa": "espírito da Res. 302 é manter concorrência e competitividade; caso flagrante com impacto e verticalização na atividade de abastecimento; apoia reabertura e análise do mérito", "confianca": "alta"},
+    {"diretor": "Catanant", "voto": "acompanha na integralidade", "ts": "0:22:57", "justificativa": "parabeniza o relator; agência vigilante para promover competição e atender o usuário final", "confianca": "alta"},
+    {"diretor": "Juliano Noman", "voto": "acompanha o relator (presidente)", "ts": "0:23:20", "justificativa": "proclama aprovação por unanimidade", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "extrapauta-1", "ts": "0:24:21", "processo": "", "interessado": "SPE Concessionária Aeroeste Aeroportos S.A. (Aeroporto de Cuiabá/região Centro-Oeste, conforme contexto; legenda: «centro-oeste»)",
+   "assunto": "Recurso administrativo (pedido de reconsideração) contra a Decisão 541, que aprovou revisão extraordinária do contrato de concessão por efeitos da covid-19 no ano de 2021; voto-vista do Diretor-Presidente com proposta alternativa de reequilíbrio por postergação da fase 1B",
+   "tema": ["reequilíbrio econômico-financeiro", "concessão de aeroporto", "covid-19", "tarifa extraordinária", "recurso administrativo", "voto-vista", "extrapauta"],
+   "relator": "Benevides", "resultado": "por maioria (mantida a criação de tarifa extraordinária proposta pelo relator; voto-vista do presidente vencido)",
+   "resumo_voto": "Relator (16ª RD de 20/09/2022, acompanhado por Luiz Ricardo, Tiago Pereira e Catanant) deu provimento parcial criando tarifa extraordinária adicional (R$ 3,90 para R$ 7,79). Presidente, em voto-vista, propôs reequilíbrio alternativo via prorrogação das obrigações da fase 1B até gerar o desequilíbrio da decisão 541 (limitado a 31/12/2023), indeferindo o desequilíbrio por aumento de custos de obra. Maioria manteve a tarifa extraordinária, com sugestão de que a área técnica e a procuradoria avaliem a proposta nova.",
+   "votos": [
+    {"diretor": "Juliano Noman", "voto": "voto-vista: provimento parcial com postergação da fase 1B; vencido", "ts": "0:25:18", "justificativa": "prorrogar obrigações reduz recomposição de cerca de sete anos para seis meses e evita mais tarifa em aeroporto com das maiores tarifas do Brasil; indeferiu o pleito de custos de obra (item 3) por incerteza do nexo, em linha com voto de Luiz Ricardo no caso Porto Alegre", "tom": "defende solução tempestiva e menos onerosa ao passageiro", "confianca": "media"},
+    {"diretor": "Luiz Ricardo", "voto": "mantém o voto de setembro (tarifa extraordinária); sugere análise da proposta pela área técnica e procuradoria", "ts": "0:33:39", "justificativa": "fato novo apresentado em 10/03 sem tempo hábil para apreciar; quer garantir o reequilíbrio já reconhecido e que a proposta seja avaliada tecnicamente", "confianca": "media"},
+    {"diretor": "Benevides", "voto": "relator, mantém o voto (tarifa extraordinária)", "ts": "0:36:58", "justificativa": "adendo tem legitimidade, mas o recurso deve ser julgado sobre o pedido original; recomenda avaliação pela área técnica e procuradoria antes de deliberar, dado o impacto contratual", "confianca": "alta"},
+    {"diretor": "Tiago Pereira", "voto": "muda o voto para acompanhar o voto-vista", "ts": "0:39:16", "justificativa": "contrato com pouca outorga e formas de recomposição limitadas; postergar a fase 1B por seis meses evita novo aumento tarifário e paga o reequilíbrio mais rápido; sugere ciência ao Ministério de Portos e Aeroportos", "tom": "muda de posição diante do fato novo", "confianca": "alta"},
+    {"diretor": "Catanant", "voto": "mantém o voto anterior (tarifa extraordinária); proposta a ser avaliada pela área técnica e pelo Ministério", "ts": "0:42:34", "justificativa": "prazo da fase 1B foi definido pelo Ministério setorial, que deve avaliar conveniência da postergação", "confianca": "alta"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes truncados («katanan» = Catanant; «Rogério Benevides» = Benevides); números e valores podem estar errados.",
+  "Presidente da sessão não identificado na legenda como votante; referido como «Presidente Juliano» no texto; voto atribuído a Juliano Noman (Diretor-Presidente em 2023) com confiança média.",
+  "Nos itens 1 e 2, votos de Tiago Pereira, Luiz Ricardo e do presidente que apenas acompanham não aparecem na legenda: inferidos de «aprovado por unanimidade»; ts aproximados.",
+  "Ordem de falas no extrapauta inferida; atribuição da fala de 0:33:39 a Luiz Ricardo é inferência pela pergunta do presidente.",
+  "Números de processo não ditos na legenda; interessado do extrapauta é a Aeroeste Aeroportos (aeroporto não confirmado na legenda).",
+  "Relator do item 1 e o autor do voto do 'processo' estão ligados a Catanant pela fala «diretor Ricardo katanan»."
+ ]
+}

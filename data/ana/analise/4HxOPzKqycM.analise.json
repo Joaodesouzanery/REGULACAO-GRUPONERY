@@ -1,0 +1,59 @@
+{
+  "meta": {"video_id": "4HxOPzKqycM", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:07); ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "905", "data": "2024-04-08", "formato": "presencial/transmitida pelo YouTube",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente, inferido)",
+    "diretores_presentes": ["Veronica Sánchez", "Filipe Sampaio", "Nazareno Araújo", "Marcelo Medeiros"],
+    "ausentes": [],
+    "observacoes": ["Reunião Deliberativa Ordinária 905, em 08/04/2024 (vídeo com data 2024-04-09). Ata da 904 aprovada.", "Comunicado: recebimento dos comitês de bacias hidrográficas interestaduais na ANA.", "3 itens: DB1 aprovado por unanimidade; DB2 com pedido de vista; DB3 aprovado por unanimidade.", "Marcelo Medeiros e Nazareno Araújo atuam como diretores substitutos/interinos no período (mandatos.json)."]
+  },
+  "itens": [
+    {
+      "id": "DB1", "ts": "0:09:18",
+      "processo": "02501 (número incompleto na legenda)", "interessado": "DESO - Companhia de Saneamento de Sergipe",
+      "assunto": "Outorga de direito de uso de recursos hídricos para captação no rio São Francisco, município de Propriá (SE), para abastecimento público (Adutora do São Francisco, Aracaju e região metropolitana)",
+      "tema": ["outorga", "saneamento", "abastecimento público", "perdas de água", "rio São Francisco", "empresa de saneamento"],
+      "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade dos presentes",
+      "resumo_voto": "Nova outorga de 9.200 m3/h, 24 h/dia, com vigência de 10 anos (e não até 2049, fim da concessão) e condicionante para a DESO reduzir perdas na distribuição (51,91%) ao limite de 33% do Plansab para o Nordeste; incorporar condicionante de automonitoramento conforme a Resolução ANA 8/2024.",
+      "votos": [
+        {"diretor": "Filipe Sampaio", "voto": "relator, aprova", "ts": "0:18:10", "justificativa": "condicionante de redução de perdas sugerida pela área técnica é pertinente; também a de automonitoramento, com atualização da fundamentação pela SRE à luz da Resolução ANA 8/2024", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha o relator", "ts": "0:18:27", "justificativa": "sugeriu ajustar a condicionante de monitoramento de volumes à nova resolução de automonitoramento; voto com o relator", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "de acordo, acompanha o relator", "ts": "0:18:18", "justificativa": "de acordo com a aprovação da outorga", "confianca": "media"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator (inferido)", "ts": "0:18:34", "justificativa": "comentou que 33% ainda é média elevada e que a condicionante de perdas é recomendação saudável a ser monitorada; resultado proclamado por unanimidade", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "DB2", "ts": "0:18:37",
+      "processo": "02501.001161/2022 (número aproximado pela legenda)", "interessado": "Superintendências SRE, SHE e SFI (ANA)",
+      "assunto": "Dispensa de AIR e de participação social sobre minuta de ato normativo com diretrizes, critérios e procedimentos para análise e definição de classe transitória de qualidade da água em trechos não enquadrados de corpos d'água superficiais da União (lançamento de efluentes de ETE)",
+      "tema": ["regulação normativa", "AIR", "consulta pública", "enquadramento de corpos d'água", "outorga de lançamento de efluentes", "saneamento", "esgotamento sanitário"],
+      "relator": "Filipe Sampaio", "resultado": "pedido de vista (Marcelo Medeiros); votação adiada",
+      "resumo_voto": "Relator votou favoravelmente à edição da resolução de classe transitória (art. 15 da Res. CNRH 91/2008), com dispensa de AIR (art. 4º, VII, Decreto 10.411/2020) e consulta interna de 5 dias e consulta pública de 45 dias pelo sistema de participação social. A assessoria de qualidade regulatória divergiu quanto à dispensa de consulta pública; Procuradoria concluiu pela possibilidade jurídica.",
+      "votos": [
+        {"diretor": "Filipe Sampaio", "voto": "relator, favorável à edição da resolução; consulta interna (5 dias) e pública (45 dias)", "ts": "0:39:20", "justificativa": "fundamento nas manifestações das áreas técnicas; classe transitória permite aplicar a outorga onde não há enquadramento e estimula regularização e implantação de ETEs", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "pede vista", "ts": "0:40:13", "justificativa": "há questões a explorar com as áreas técnicas para formar melhor decisão do colegiado", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "DB3", "ts": "0:40:42",
+      "processo": "02501.002932/2023 (número aproximado pela legenda)", "interessado": "Operadora Federal e operadoras estaduais do PISF; Ministério da Integração e do Desenvolvimento Regional",
+      "assunto": "Ato normativo que aprova receitas requeridas e tarifas do serviço de adução de água bruta do PISF (Projeto de Integração do Rio São Francisco) para 2024",
+      "tema": ["tarifas", "regulação econômica", "PISF", "adução de água bruta", "rio São Francisco", "regulação normativa"],
+      "relator": "Nazareno Araújo", "resultado": "aprovado por unanimidade dos presentes",
+      "resumo_voto": "Receita requerida de cerca de R$ 273 milhões; tarifa de disponibilidade R$ 0,302 e de consumo R$ 0,208 por m3; vigência na publicação; determinou que a revisão do modelo tarifário do PISF seja prioridade da SRB no próximo exercício e que a tarifa reajustada conste no plano de gestão anual seguinte. Enquanto não há contratos com as operadoras estaduais, a tarifa é paga pela União.",
+      "votos": [
+        {"diretor": "Nazareno Araújo", "voto": "relator, aprova", "ts": "0:47:30", "justificativa": "base nas manifestações da área técnica; determina priorizar a revisão do modelo de regulação tarifária do PISF", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "acompanha o relator", "ts": "0:48:57", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:49:00", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator (inferido)", "ts": "0:49:02", "justificativa": "destacou que, sem contratos assinados, a tarifa é paga integralmente pela União via MIDR (compasso de espera)", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não é nomeada na legenda; inferida como Veronica Sánchez (Diretora-Presidente em 2024, mandatos.json; Marcelo Medeiros a trata por «Senhora Diretora»). Votos dela com confianca media.",
+    "«Diretor Marcelo» identificado como Marcelo Medeiros (interino em 2024), não Marcelo Cruz (mandato terminou em 2022).",
+    "Números de processo, valores (ex.: R$ 273 milhões) e datas lidos de legenda automática; podem conter erros. Parcelas fixa/variável do PISF ilegíveis e omitidas.",
+    "ts de votos de seguidores aproximados; ordem dos votos no DB3 inferida da legenda (Marcelo, Filipe, e a Presidente por último)."
+  ]
+}

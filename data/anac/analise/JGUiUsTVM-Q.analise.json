@@ -1,0 +1,328 @@
+{
+ "meta": {
+  "video_id": "JGUiUsTVM-Q",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "18",
+  "data": "2022-11-01",
+  "formato": "presencial/transmitida (não informado)",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente, inferido)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [
+   "Tiago Pereira",
+   "Luiz Ricardo"
+  ],
+  "observacoes": [
+   "18ª Reunião Deliberativa da Diretoria Colegiada de 2022; aberta às 16h08 e encerrada às 17h13.",
+   "8 itens: 6 deliberados (todos unânimes) e 2 retirados de pauta pelo relator (itens 1 e 4).",
+   "Itens 7 e 8: relator Luiz Ricardo ausente; Presidente leu relatório e voto."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:40",
+   "processo": "(não informado)",
+   "interessado": "Superintendência / setor de drones agrícolas",
+   "assunto": "Proposta de resolução com critérios para operações de aeronaves remotamente pilotadas (drones agrícolas)",
+   "tema": [
+    "regulação normativa",
+    "aeronaves remotamente pilotadas (drones)",
+    "simplificação regulatória"
+   ],
+   "relator": "Catanant",
+   "resultado": "retirado de pauta pelo relator, com renovação do prazo de relatoria",
+   "resumo_voto": "Relator pediu retirada para ponderar melhor o alinhamento entre requisitos propostos e risco avaliado, para que benefícios justifiquem custos regulatórios.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, pede retirada de pauta",
+     "ts": "0:01:10",
+     "confianca": "alta",
+     "justificativa": "necessidade de ponderar mais alguns dias o alinhamento dos requisitos ao risco; benefícios devem justificar custos"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "concorda com a retirada (presidente da sessão)",
+     "ts": "0:01:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:02:21",
+   "processo": "(não informado)",
+   "interessado": "Flyer Indústria Aeronáutica",
+   "assunto": "Termo de compromisso/regularização de 8 aeronaves fabricadas no programa IBR 2020 (emissão de certificado de autorização de voo experimental, RBAC 21.191 g-1)",
+   "tema": [
+    "certificação / aeronavegabilidade",
+    "aviação experimental / construção amadora",
+    "empresa: Flyer",
+    "programa IBR 2020"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Caso excepcional restrito às 8 aeronaves (contratos de 2018, kits importados em 2019); área técnica verificou construção; compradores assinaram declaração de ciência; Flyer custeará treinamento de 10 mecânicos; PFE apontou regularidade e dispensou consulta pública.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova emissão do certificado",
+     "ts": "0:04:00",
+     "confianca": "alta",
+     "justificativa": "solução regulatória adequada ao caso concreto, sem mudar a política de limites da construção amadora"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "ratifica as observações do relator; aprova",
+     "ts": "0:11:10",
+     "confianca": "alta",
+     "justificativa": "fomento da aviação civil sem abrir mão da segurança de voo"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:11:53",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:12:04",
+   "processo": "(não informado)",
+   "interessado": "Concessionária do Aeroporto Internacional de Confins (BH Airport)",
+   "assunto": "Revisão extraordinária do contrato de concessão por efeitos do Termo Aditivo 3/2019 (adiamento da segunda pista); recomposição parcial (valor incontroverso)",
+   "tema": [
+    "aeroportos e concessões",
+    "reequilíbrio econômico-financeiro",
+    "empresa: BH Airport",
+    "aeroporto: Confins"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Recomposição da parte incontroversa (R$ 342,8 milhões, data-base dez/2020) via 24 parcelas fixas de contribuição extraordinária, parcela de 2021 diluída em 2022-2025, início de pagamento em 2022; evita duas parcelas no mesmo ano. Depende de anuência do Ministério da Infraestrutura.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "0:20:00",
+     "confianca": "alta",
+     "justificativa": "obrigação contratual da segunda pista deveria estar em andamento; recomposição breve evita danos ao erário"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "ratifica o relator",
+     "ts": "0:33:00",
+     "confianca": "alta",
+     "justificativa": "contratos de longo prazo exigem flexibilidade com sustentabilidade para ambas as partes, mas com prazos céleres"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:33:36",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:34:17",
+   "processo": "(não informado)",
+   "interessado": "Concessionária do Aeroporto de Confins (BH Airport)",
+   "assunto": "Revisão extraordinária do contrato de concessão por efeitos da covid-19 em 2022",
+   "tema": [
+    "aeroportos e concessões",
+    "reequilíbrio econômico-financeiro",
+    "covid-19",
+    "aeroporto: Confins"
+   ],
+   "relator": "Catanant",
+   "resultado": "retirado de pauta, com renovação do prazo de relatoria",
+   "resumo_voto": "Relator pediu retirada para tratar em conjunto com o reequilíbrio do ano 2021.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, pede retirada de pauta",
+     "ts": "0:34:30",
+     "confianca": "media",
+     "justificativa": "trazer em conjunto com o reequilíbrio 2021"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:35:00",
+   "processo": "(não informado)",
+   "interessado": "Fraport Brasil (Aeroporto de Fortaleza)",
+   "assunto": "Revisão extraordinária do contrato de concessão por efeitos da covid-19 em 2022",
+   "tema": [
+    "aeroportos e concessões",
+    "reequilíbrio econômico-financeiro",
+    "covid-19",
+    "empresa: Fraport Brasil",
+    "aeroporto: Fortaleza"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Desequilíbrio de 2022 de R$ 57,3 milhões (pedido inicial R$ 74 milhões), recomposto por revisão das contribuições fixa e variável e aumento temporário das tarifas de embarque e conexão, mantido o aumento de 10% do reequilíbrio 2021; consulta ao Ministério da Infraestrutura.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "0:37:00",
+     "confianca": "alta",
+     "justificativa": "pandemia é risco do poder concedente (item 5.2.8 do contrato); adota análise da SRE"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:42:06",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:42:11",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:42:19",
+   "processo": "(não informado)",
+   "interessado": "Fraport Brasil (Aeroporto Internacional de Porto Alegre)",
+   "assunto": "Revisão extraordinária do contrato de concessão por efeitos da covid-19 em 2022",
+   "tema": [
+    "aeroportos e concessões",
+    "reequilíbrio econômico-financeiro",
+    "covid-19",
+    "empresa: Fraport Brasil",
+    "aeroporto: Porto Alegre"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Desequilíbrio de R$ 86,03 milhões (pedido R$ 116,5 milhões) via isenção de outorga variável e fixa e aumento das tarifas de embarque e conexão até zerar o saldo; consulta ao Ministério da Infraestrutura.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova",
+     "ts": "0:43:30",
+     "confianca": "alta",
+     "justificativa": "reconhece evento em 2022; ajustes técnicos de demanda (1%) e receitas não tarifárias (37,44%)"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:49:41",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:49:42",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:49:50",
+   "processo": "(não informado)",
+   "interessado": "Concessionária do Aeroporto Internacional de Guarulhos (SBGR)",
+   "assunto": "Revisão extraordinária do contrato de concessão por efeitos da covid-19 em 2022",
+   "tema": [
+    "aeroportos e concessões",
+    "reequilíbrio econômico-financeiro",
+    "covid-19",
+    "aeroporto: Guarulhos"
+   ],
+   "relator": "Luiz Ricardo (ausente; relatório e voto lidos pelo Diretor-Presidente, art. 19 §2º da IN 166/2020)",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Desequilíbrio de 2022 de R$ 304,2 milhões (pedido R$ 508,2 milhões), recomposto por abatimento das contribuições fixa e variável, com anuência do Ministério da Infraestrutura.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "lê relatório e voto em substituição ao relator ausente; aprova",
+     "ts": "0:50:30",
+     "confianca": "media",
+     "justificativa": "adota a análise técnica da SRE e parecer da PFE"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:58:14",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:58:19",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:58:32",
+   "processo": "(não informado)",
+   "interessado": "Inframérica (Aeroporto Internacional de Brasília, SBBR)",
+   "assunto": "Revisão extraordinária do contrato de concessão por efeitos da covid-19 em 2022",
+   "tema": [
+    "aeroportos e concessões",
+    "reequilíbrio econômico-financeiro",
+    "covid-19",
+    "aeroporto: Brasília"
+   ],
+   "relator": "Luiz Ricardo (ausente; relatório e voto lidos pelo Diretor-Presidente, art. 19 §2º da IN 166/2020)",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Desequilíbrio de 2022 de R$ 70,73 milhões (pedido R$ 110,8 milhões), recomposto por abatimento das contribuições fixa e variável, com anuência do Ministério da Infraestrutura.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "lê relatório e voto em substituição ao relator ausente; aprova",
+     "ts": "1:01:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:05:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:05:39",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "1",
+   "assunto": "Resolução sobre drones agrícolas",
+   "relator": "Catanant"
+  },
+  {
+   "id": "4",
+   "assunto": "Revisão extraordinária Confins covid-19 2022",
+   "relator": "Catanant"
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: Juliano Noman inferido pelo config (Diretor-Presidente 2020-2023); voto dele com confianca media.",
+  "Legenda automática erra nomes: Catanant aparece como katanan/Catarin; Benevides como «Rogério»/«Rogério Benevides» (o relator da fala é referido como diretor Rogério). Identificação por contexto.",
+  "Números de processo não ditos; valores monetários podem conter erros da legenda.",
+  "Minutos de votos de quem apenas acompanha são aproximados; ts de votos dos relatores são estimados dentro do bloco de leitura do voto.",
+  "Quem votou em cada item inferido pela sequência da chamada; ordem sugere Benevides e depois o Presidente."
+ ]
+}

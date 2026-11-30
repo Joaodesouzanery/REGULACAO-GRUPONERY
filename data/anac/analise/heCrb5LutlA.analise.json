@@ -1,0 +1,34 @@
+{
+  "meta": {"video_id": "heCrb5LutlA", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "2ª Extraordinária de 2022", "data": "2022-05-25", "formato": "presencial/videoconferência (não informado)",
+    "presidente_da_sessao": "Juliano Noman (Diretor-Presidente; inferido)",
+    "diretores_presentes": ["Rogério Benevides (relator; nome canônico Benevides)", "Tiago Pereira", "Juliano Noman", "diretor Ricardo (não identificado)"],
+    "ausentes": [],
+    "observacoes": ["Sessão iniciada às 16h28 e encerrada às 16h48 de 25/05/2022.", "Um único item deliberado: pedido de relicitação do contrato de concessão do Aeroporto Internacional do Rio de Janeiro/Galeão (SBGL).", "Aparentemente aprovado por todos os que votaram; resultado formal não lido de forma explícita na legenda."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:51",
+      "processo": "", "interessado": "Concessionária Aeroporto Rio de Janeiro S.A. (RIOgaleão)",
+      "assunto": "Requerimento de relicitação do contrato de concessão do Aeroporto Internacional do Rio de Janeiro/Galeão (Contrato 001/ANAC/2014-SBGL): declaração de viabilidade técnica e jurídica, nos termos da Lei 13.448/2017 e do Decreto 9.957/2019",
+      "tema": ["aeroportos / concessões", "relicitação de contrato de concessão", "reequilíbrio / contribuições fixa e variável", "Aeroporto do Galeão (SBGL)"],
+      "relator": "Benevides", "resultado": "aprovado (declarada a viabilidade técnica e jurídica da relicitação); resultado formal não lido explicitamente",
+      "resumo_voto": "Relator vota pela declaração de viabilidade técnica e jurídica do requerimento, conforme a área técnica (SRA) e a Procuradoria, e recomenda a qualificação do empreendimento, sem prejuízo da análise do Ministério da Infraestrutura e do CPPI, especialmente quanto à suspensão do pagamento das contribuições e ao tratamento dos valores de outorga reprogramados (termo aditivo 01/2017). Não vê óbice à suspensão da garantia de execução contratual; a contribuição fixa pode ser suspensa na formalização do aditivo; a variável segue sendo paga. Processo segue ao Ministério.",
+      "votos": [
+        {"diretor": "Benevides", "voto": "relator, aprova a declaração de viabilidade técnica e jurídica da relicitação", "ts": "0:04:30", "justificativa": "requerimento atende Lei 13.448/2017 e Decreto 9.957/2019; pareceres técnico e jurídico favoráveis; relicitação preserva o interesse público sem litígio da caducidade; decisão política cabe ao Ministério e ao CPPI", "confianca": "alta"},
+        {"diretor": "não identificado", "voto": "acompanha o relator (provável; legenda cita apenas «diretor Ricardo»)", "ts": "0:18:17", "justificativa": "", "confianca": "baixa"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator: vota pela declaração de viabilidade técnica e jurídica", "ts": "0:18:28", "justificativa": "ratifica a nota técnica da área e o tratamento dado aos valores de contribuição reprogramados, sem prejuízo da análise dos órgãos competentes sobre a suspensão de pagamentos", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator: vota pela declaração de viabilidade técnica e jurídica", "ts": "0:19:43", "justificativa": "nos termos da instrução processual e das peças da área técnica e da Procuradoria; agradece a celeridade do relator", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda muito ruidosa; nomes e números trechos podem estar errados. O relator é dito «Rogério benevix» (Rogério Benevides, canônico: Benevides).",
+    "Presidente não nomeado: atribuído a Juliano Noman (Diretor-Presidente desde 05/11/2020, mandatos.json) com confiança media; o falante rotulado «Luiz Ricardo» na abertura é inferência automática e não foi adotado.",
+    "O diretor chamado «Ricardo» (ts 0:18:17) pode ser Ricardo Catanant ou Luiz Ricardo; registrado como «não identificado».",
+    "Aos 0:19:02 a legenda traz «eu não acompanho o voto do diretor-relator», provável erro de transcrição, pois o voto seguinte ratifica a viabilidade; não registrado divergência. Quem fala nesse trecho é incerto (Tiago Pereira ou outro diretor).",
+    "Número do processo não lido na legenda (citado como 58.04590/2021-33 apenas para outro pleito de pandemia). Quórum exato não verbalizado."
+  ]
+}

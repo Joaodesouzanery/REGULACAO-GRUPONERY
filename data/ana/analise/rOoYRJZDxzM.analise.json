@@ -1,0 +1,35 @@
+{
+  "meta": {"video_id": "rOoYRJZDxzM", "fonte": "legenda automática do YouTube; falantes inferidos (rótulo Larissa Rêgo na legenda não confere com mandatos); ts = tempo do vídeo", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "888", "data": "2023-09-04", "formato": "presencial (transmitida no YouTube)",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente)",
+    "diretores_presentes": ["Veronica Sánchez", "Mauricio Abijaodi", "Filipe Sampaio", "Luis André Muniz"],
+    "ausentes": [],
+    "observacoes": ["Sessão aberta às 10h33 e encerrada às 11h03 de 04/09/2023 (título do vídeo traz 05/09 como data de publicação).", "Quórum de quatro diretores. Ata da reunião 887 (28/08/2023) aprovada sem objeção.", "Único item: classificação transitória do rio Saia Velha, com sustentação oral da Saneago; relator votou contra, houve pedido de vista de 30 dias."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:03:56",
+      "processo": "Deliberação sobre proposta de resolução (LB 43/2023); processo de outorga da Saneago nº 4162/2021 citado como motivação",
+      "interessado": "Saneago (Saneamento de Goiás); SRHE e demais superintendências proponentes",
+      "assunto": "Proposta de resolução que dispõe sobre a classificação transitória (classe 3) do trecho do rio Saia Velha, da confluência com o Ribeirão Mangal até a foz no rio São Bartolomeu (bacia do Paranaíba, GO), para viabilizar outorga de lançamento da ETE Saia Velha",
+      "tema": ["enquadramento de corpos d'água", "classificação transitória", "outorga de lançamento de esgoto", "saneamento", "regulação normativa", "sustentação oral", "rio Saia Velha / bacia do Paranaíba", "agenda regulatória"],
+      "relator": "Mauricio Abijaodi",
+      "resultado": "vista concedida a Filipe Sampaio por 30 dias; item sem deliberação final",
+      "resumo_voto": "Relator votou contrário à resolução: faltam elementos básicos do enquadramento (usos preponderantes atuais e futuros, metas, atendimento aos padrões da CONAMA 357); proposta de 2013 do comitê está em revisão; risco de a classe 3 transitória virar definitiva depois da obra; falta regulamentação na agência de procedimento de enquadramento transitório (meta 1.9 da agenda regulatória 2022-2024). Sugere aguardar nova proposta do comitê e deliberação do CNRH. Filipe Sampaio pediu vista antes dos demais votos.",
+      "votos": [
+        {"diretor": "Mauricio Abijaodi", "voto": "relator, contrário à proposta de resolução", "ts": "0:24:43", "justificativa": "ausência de detalhes básicos do enquadramento (usos, metas, padrões CONAMA 357); proposta de enquadramento do comitê em revisão; risco de caráter definitivo da classe 3; falta de regulamentação de procedimentos na agência", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "pede vista", "ts": "0:31:11", "justificativa": "magnitude da importância dos autos e do que está previsto; vista concedida por 30 dias", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "A legenda rotula o falante inicial como Larissa Rêgo, que não consta como diretora na data; a condução da sessão foi atribuída à Diretora-Presidente Veronica Sánchez pelo mandatos.json (confiança media). Ela não registrou voto no item.",
+    "Luis André Muniz e Veronica Sánchez estavam presentes, mas não votaram no item (vista pediu interrupção); nenhum voto deles registrado. O diretor chamado Luiz André foi mapeado para Luis André Muniz.",
+    "O pedido de vista é atribuído ao diretor Filipe (Filipe Sampaio) a partir da fala da presidente concedendo a vista ao diretor Felipe; a legenda não identifica o falante do pedido.",
+    "Nome da sustentação oral na legenda: Camila Roncato (superintendente de Meio Ambiente e Recursos Hídricos da Saneago) e Bruno (superintendente de projetos); grafias incertas.",
+    "Números e siglas (LB 43/2023, 127% de comprometimento, R$ 350 milhões, 176 mil habitantes) vêm de legenda automática e podem estar errados.",
+    "Minutos de ts aproximados (início do relato ~0:03:56; voto ~0:24:43; vista ~0:31:11)."
+  ]
+}

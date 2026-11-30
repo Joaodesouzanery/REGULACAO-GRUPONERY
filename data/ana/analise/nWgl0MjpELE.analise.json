@@ -1,0 +1,62 @@
+{
+ "meta": {"video_id": "nWgl0MjpELE", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de quem acompanha são aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "903", "data": "2024-03-18", "formato": "presencial com transmissão online",
+  "presidente_da_sessao": "Ana Carolina Argolo (conduz a sessão, chamada de «Presidente» pela secretária-geral)",
+  "diretores_presentes": ["Ana Carolina Argolo", "Filipe Sampaio", "Marcelo Medeiros", "Nazareno Araújo"],
+  "ausentes": [],
+  "observacoes": ["Aberta às 14:52 e encerrada às 15:50 de 18/03/2024. A legenda diz «reunião de número 93» na abertura e 903 no encerramento; o título do vídeo confirma 903ª. A ata aprovada foi a da 902ª (05/03/2024).", "3 itens deliberados, todos aprovados por unanimidade. No item 3 houve sustentação oral de André Gonçalves (usuário, via Teams) sobre limites de monitoramento na bacia do Rio Quaraí."]
+ },
+ "itens": [
+  {
+   "id": "DLB 1", "ts": "0:04:41",
+   "processo": "02501.000167/2022", "interessado": "Superintendência de Regulação de Saneamento Básico (SSB)",
+   "assunto": "Relatório de análise de contribuições (RAC) da Audiência Pública 1/2023 e Consulta Pública 1/2023 sobre a norma de referência de condições gerais para prestação direta ou mediante concessão dos serviços de limpeza urbana e manejo de resíduos sólidos urbanos",
+   "tema": ["saneamento básico", "resíduos sólidos / limpeza urbana", "norma de referência", "regulação normativa (consulta e audiência pública)"],
+   "relator": "Ana Carolina Argolo", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora (que havia pedido vista na 897ª RDO, 21/12/2023) relata que a norma foi aprovada na 899ª RDO (29/01/2024) com sugestões do diretor Filipe Sampaio; a área técnica incorporou as alterações e traz a versão final do RAC. Vota pela aprovação da versão final e determina a publicidade do RAC e da norma.",
+   "votos": [
+    {"diretor": "Ana Carolina Argolo", "voto": "relator, aprova a versão final do RAC", "ts": "0:08:30", "justificativa": "instrução em conformidade com normativos internos; alterações já aprovadas pela diretoria colegiada na 899ª RDO foram incorporadas", "confianca": "alta"},
+    {"diretor": "Marcelo Medeiros", "voto": "a favor, aprova o RAC e a nova norma", "ts": "0:09:08", "confianca": "alta"},
+    {"diretor": "Nazareno Araújo", "voto": "aprova o RAC", "ts": "0:09:21", "confianca": "alta"},
+    {"diretor": "Filipe Sampaio", "voto": "favorável ao RAC", "ts": "0:09:30", "confianca": "alta"}
+   ]
+  },
+  {
+   "id": "DLB 2", "ts": "0:09:59",
+   "processo": "02501.001730/2023", "interessado": "Companhia Estadual de Águas e Esgotos do Rio de Janeiro (CEDAE); Prefeitura de Barra do Piraí (RJ)",
+   "assunto": "Revogação de outorga de direito de uso de recursos hídricos (Resolução ANA 97/2016, captações no rio Paraíba do Sul para abastecimento de Barra do Piraí-RJ) por desistência do usuário, com efeitos retroativos a 23/08/2022",
+   "tema": ["outorga de recursos hídricos", "revogação de outorga por desistência", "cobrança pelo uso de recursos hídricos", "fiscalização", "bacia do Paraíba do Sul"],
+   "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Falha no sistema REGLA fez a revogação alcançar só 2 dos 6 pontos de captação; a SRE propõe revogar toda a Res. 97/2016 retroagindo a 23/08/2022 (primeira comunicação), evitando ônus financeiro à CEDAE na bacia com cobrança. Relator vota favorável e determina que a SRE documente nos processos de desistência as tratativas para transferência de titularidade ou notifique a SFI, e que a decisão seja levada à SRE, SAF e SFI.",
+   "votos": [
+    {"diretor": "Filipe Sampaio", "voto": "relator, favorável à revogação total com data de referência 23/08/2022", "ts": "0:27:52", "justificativa": "não havia registro de tratativas de transferência para a prefeitura nem aviso à SFI antes da revogação; a falha no REGLA não deve gerar ônus à CEDAE; usos irregulares devem ser acompanhados pela fiscalização", "confianca": "alta"},
+    {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator (aprova)", "ts": "0:29:00", "justificativa": "declara aprovado o item na condução; apenas conduziu a sessão, sem voto explícito na legenda", "confianca": "baixa"},
+    {"diretor": "Marcelo Medeiros", "voto": "favorável à revogação das seis outorgas, com o complemento do voto do relator", "ts": "0:28:27", "justificativa": "antes do voto, alertou que a data da revogação deve preservar direitos do usuário (cobrança e eventual ressarcimento) e que a prefeitura, ao ignorar ofícios, fica em captação irregular e devedora da cobrança, preocupando pelo uso prioritário (abastecimento público) e pela água voltar ao estoque regulatório", "confianca": "alta"},
+    {"diretor": "Nazareno Araújo", "voto": "acompanha o relator", "ts": "0:28:40", "justificativa": "antes do voto, observou que a revogação deve gerar os direitos devidos quanto à cobrança e que a data de revogação precisa ser considerada", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "DLB 3", "ts": "0:28:52",
+   "processo": "02501.000128/2023", "interessado": "Superintendência de Fiscalização (SFI); sustentação oral de André Gonçalves (usuário, bacia do Rio Quaraí)",
+   "assunto": "Resolução que define critérios de obrigatoriedade do automonitoramento do uso da água por usuários outorgados em corpos de água de domínio da União; relatório de análise de contribuições da Consulta Pública 9/2023 e da consulta interna 11/2023",
+   "tema": ["automonitoramento do uso da água", "outorga de recursos hídricos", "telemetria", "regulação normativa (consulta pública, AIR, agenda regulatória)", "fiscalização", "bacia do Rio Quaraí / UGRH Uruguai"],
+   "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Nova resolução revoga normativos dispersos e fixa obrigatoriedade de automonitoramento para usuários prioritários, com telemetria para grandes usuários (alternativa 4 da AIR). 98 contribuições na consulta pública (66 aproveitadas). Usuário pediu equiparar o limite sem telemetria no Quaraí a 4.000 m3/h (proposto 3.000); a SFI explicou a metodologia nacional (cerca de 50% da vazão outorgada por unidade) e que o limite afeta 9 empreendimentos. Relator aprova e recomenda atender recomendações formais da Procuradoria (ano de referência e vacatio legis).",
+   "votos": [
+    {"diretor": "Filipe Sampaio", "voto": "relator, favorável à aprovação", "ts": "0:55:00", "justificativa": "reflete o aprimoramento da regulação, supre lacunas e amplia o conhecimento sobre o uso efetivo da água pelos outorgados; consulta interna acrescentou limite de lançamento em reservatórios", "confianca": "alta"},
+    {"diretor": "Marcelo Medeiros", "voto": "acompanha o relator", "ts": "0:55:40", "confianca": "alta"},
+    {"diretor": "Nazareno Araújo", "voto": "aprova a resolução nos termos propostos, após esclarecimentos da área técnica", "ts": "0:55:53", "confianca": "alta"},
+    {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:56:05", "justificativa": "considera que a área técnica esclareceu bem as dúvidas do usuário", "confianca": "alta"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática; nomes e números podem estar errados (ex.: «Marcelo Medeiro», «Maurício abigal» = Maurício Abijaodi, citado como relator anterior do item 1, não presente na sessão).",
+  "Presidente da sessão: chamada de «Presidente» e conduz a sessão; inferida como Ana Carolina Argolo pela relatoria do item 1 e pela fala «diretora Carolina» no item 3. Confirmar com mandatos (a ANA tinha Veronica Sánchez como Diretora-Presidente em 2024, mas a legenda não a cita; atribuição com confiança média).",
+  "Item 2: o voto de Ana Carolina Argolo como presidente da sessão não aparece explícito na legenda (só declara aprovado); registrado com confiança baixa. Ts dos votos de Marcelo Medeiros e Nazareno Araújo no item 2 são aproximados.",
+  "Número do processo do item 1 (02501.000167/2022) e do item 2 podem ter erro de legenda («0251 00167 de2022», «02501 00 1730 de 2023»).",
+  "Ts dos votos de quem acompanha o relator no item 3 aproximados."
+ ]
+}

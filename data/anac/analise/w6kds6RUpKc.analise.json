@@ -1,0 +1,50 @@
+{
+  "meta": {"video_id": "w6kds6RUpKc", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "3ª Reunião Deliberativa Extraordinária de 2022", "data": "2022-06-06", "formato": "presencial/híbrido (não informado)",
+    "presidente_da_sessao": "Juliano Noman (Diretor-Presidente; inferido por mandatos.json, não nomeado na legenda)",
+    "diretores_presentes": ["Juliano Noman", "Tiago Pereira", "Luiz Ricardo", "Benevides", "Catanant"],
+    "ausentes": [],
+    "observacoes": ["Sessão aberta às 11:38 e encerrada às 13:04 de 06/06/2022.", "2 itens deliberados: 7ª rodada de concessões aeroportuárias (unânime) e resolução de coordenação de aeroportos/slots (por maioria, Benevides vencido)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:30",
+      "processo": "", "interessado": "Superintendência de Regulação Econômica de Aeroportos; SAC; Ministério da Infraestrutura; Infraero",
+      "assunto": "Desestatização dos aeroportos da 7ª rodada de concessões aeroportuárias: aprovação de edital, minuta de contrato e anexos; leilão previsto para 18/08/2022",
+      "tema": ["concessão de aeroportos", "7ª rodada", "edital e minuta de contrato", "TCU", "PPI"],
+      "relator": "Juliano Noman", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "TCU considerou atendidos os requisitos sem recomendações ou determinações; PPI aprovou a modelagem em 02/06/2022; Procuradoria apontou regularidade. Relator vota pela publicação do edital, minuta e anexos, com ajuste do cronograma (leilão em 18/08/2022). Demais diretores acompanham e elogiam as equipes.",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, aprova", "ts": "0:02:50", "justificativa": "Maturidade e robustez do processo; aprovação do TCU sem recomendações ou determinações; regularidade atestada pela Procuradoria.", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:06:02", "justificativa": "Destaca a maturidade do processo e a evolução regulatória; parabeniza as equipes. Identificação do votante incerta (legenda: «diretor preço de carro»).", "confianca": "baixa"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:06:39", "justificativa": "Acompanha e elogia superintendências, procuradoria e equipe do Ministério da Infraestrutura.", "confianca": "media"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:07:00", "justificativa": "Acompanha o relator, endossando os elogios.", "confianca": "media"},
+        {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:07:16", "justificativa": "Acompanha o relator; destaca a maturidade das instituições e o amadurecimento do processo. Identificação incerta (legenda: «diretor Ricardo»).", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:08:47",
+      "processo": "", "interessado": "Superintendência de Acompanhamento de Serviços Aéreos (SAS); empresas aéreas; aeroportos coordenados (Congonhas, Guarulhos, Santos Dumont, Recife, Pampulha)",
+      "assunto": "Resolução de coordenação de aeroportos e regras de alocação e monitoramento do uso da infraestrutura aeroportuária (slots), substituindo a Res. 338/2014, e declarações de aeroporto coordenado (Congonhas, Guarulhos, Santos Dumont, Recife, Pampulha)",
+      "tema": ["slots", "coordenação de aeroportos", "Congonhas", "mercado secundário de slots", "concorrência", "regulação normativa", "AIR", "consulta pública", "empresas aéreas", "WASG/IATA"],
+      "relator": "Tiago Pereira", "resultado": "aprovado por maioria nos termos do relator",
+      "resumo_voto": "Relator vota pela aprovação com ajustes na proposta da área técnica: carência para retorno ao banco de slots após cessão cai de 10 para 3 temporadas; teto de 45% em Congonhas aplicado também a fusões, ressalvada a competência do Cade (novos parágrafos 9 e 10 do art. 15); critérios de habilitação reduzidos (2% do RPK no último ano ou 1% nos dois anos); regra de habilitação não se aplica a slots do mercado secundário; entrante em Congonhas passa de 6 para 18 slots por dia; regularidade em Congonhas de 85% para 80%; consultation com empresas na declaração de capacidade (art. 6, par. 3). Eficácia a partir da temporada Summer 2023. Benevides diverge (não aprovar agora, ampliar a discussão); Catanant acompanha com duas ressalvas.",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "relator, aprova", "ts": "0:13:00", "justificativa": "Mantém alinhamento ao WASG com três níveis e regras locais só para Congonhas; mercado secundário com remédios contra especulação; critérios para evitar empresas aventureiras; mais slots por entrante para viabilizar malha competitiva em mercado doméstico.", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:56:59", "justificativa": "Acompanha na integralidade; destaca o trabalho da área técnica, a consultation, o incentivo a aeronaves mais sustentáveis e o fato de Congonhas não ser aeroporto para paper company.", "confianca": "media"},
+        {"diretor": "Benevides", "voto": "diverge", "ts": "1:01:17", "justificativa": "Vota pela não aprovação agora, antes de uma discussão mais ampla; defende maior aderência ao WASG/IATA, distribuição isonômica entre entrantes sem priorização nem controle de market share; elogia o mercado secundário e o trabalho do relator.", "confianca": "alta"},
+        {"diretor": "Catanant", "voto": "acompanha o relator com ressalvas", "ts": "1:08:51", "justificativa": "Acompanha quase integralmente; diverge em pontos específicos: mantém critérios de participação de mercado, mas excluiria o critério do inciso I (4 aeronaves por 3 anos) e manteria 6 slots por dia para entrantes (alternativamente 16 em vez de 18). Defende autorregulação e coordenador independente no futuro.", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "1:17:54", "justificativa": "Acompanha integralmente; WASG não pode ser norma soberana para aeroportos como Congonhas; remédios contra concentração e empresas de papel; elogia o trabalho de Tiago Pereira.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Número de processo não citado na legenda.",
+    "Atribuição dos votos de seguidores ao Luiz Ricardo, Catanant e Benevides no item 1 é inferida pela ordem de votação e por menções («diretor Rogério», «diretor Ricardo»); confiança baixa. Nomes completos: Rogério Benevides; Luiz Ricardo Nascimento.",
+    "Presidente da sessão (Juliano Noman) não nomeado na legenda; inferido de mandatos.json (Diretor-Presidente 2020-2023), confiança media.",
+    "Legenda automática com muitos erros no voto de Benevides e no voto de Catanant (partes ininteligíveis); ressalvas de Catanant reconstruídas a partir do esclarecimento do presidente (~1:19:00) e podem estar imprecisas.",
+    "Participação final do Procurador-Chefe (registro sobre qualidade regulatória) não é voto."
+  ]
+}

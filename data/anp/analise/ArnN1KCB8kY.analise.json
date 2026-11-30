@@ -1,0 +1,491 @@
+{
+ "meta": {
+  "video_id": "ArnN1KCB8kY",
+  "fonte": "legenda automática do YouTube; falantes inferidos; transcrição com um único marcador de tempo, ts conferidos pelo arquivo data/transcricoes/ArnN1KCB8kY.json; ts de quem só acompanha o relator são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1143",
+  "data": "2024-08-22",
+  "formato": "híbrido (presencial e remoto, transmitido pelo YouTube)",
+  "presidente_da_sessao": "Saboia (Diretor-Geral Rodolfo Saboia)",
+  "diretores_presentes": [
+   "Saboia",
+   "Symone Araújo",
+   "Daniel Maia",
+   "Fernando Moura",
+   "Bruno Caselli"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão regulatória com 9 itens na pauta; 7 deliberados (itens 2, 3, 4, 5, 6, 8 e 9, todos por unanimidade) e 2 sobrestados por pedido de vista (item 1, Daniel Maia; item 7, Fernando Moura).",
+   "Ata e resoluções da 112ª reunião e dos circuitos deliberativos 440 a 461/2024 aprovadas por todos antes da sessão regulatória (0:01:19 a 0:03:54).",
+   "Transmissão interrompida por alguns minutos entre os itens 8 e 9 (≈2:43:45 a 2:45:10).",
+   "No encerramento Fernando Moura informou o início do PMQ Biodiesel (cinco laboratórios credenciados, sem custo para a ANP) e a avaliação do novo modelo do PMQ; Symone Araújo falou sobre a campanha Agosto Lilás."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:04:00",
+   "processo": "48610.000776/2001",
+   "interessado": "SBQ (Superintendência de Biocombustíveis e Qualidade de Produtos)",
+   "assunto": "Revisão da Resolução ANP 16/2008, que estabelece a especificação do gás natural e as obrigações de controle de qualidade dos agentes que o comercializam (minuta para consulta e audiência públicas)",
+   "tema": [
+    "gás natural",
+    "especificação e qualidade de produtos",
+    "regulação normativa",
+    "consulta pública / audiência pública",
+    "pedido de vista"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "pedido de vista de Daniel Maia concedido; item não deliberado nesta reunião",
+   "resumo_voto": "Daniel Maia anunciou pedido de vista para, junto ao relator e à área técnica, avaliar duas sugestões de ajuste à minuta antes de ela ir a consulta e audiência públicas, evitando que sugestões pertinentes ficassem fora do objeto da consulta.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "pede vista",
+     "ts": "0:04:24",
+     "justificativa": "queria tratar duas sugestões à minuta com o relator e a SBQ antes da consulta/audiência pública, para que fossem objeto da consulta; fará as tratativas nas duas semanas seguintes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "submete o item ao pedido de vista",
+     "ts": "0:06:00",
+     "justificativa": "Diretor-Geral registra que o item foi submetido ao pedido de vista de Daniel Maia",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator; sem voto (item sobrestado por vista)",
+     "ts": "0:04:24",
+     "justificativa": "relator; mencionou tratativas prévias com Daniel Maia segundo a fala do vistante",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:06:32",
+   "processo": "48610.228856/2023",
+   "interessado": "operadora do campo de Riacho da Sesmaria (nome da empresa varia na legenda: «Petróleo Óleo e Gás Ltda»/«Petroil»), bacia do Recôncavo, SDP",
+   "assunto": "Resultado da análise do pleito de anulação do processo licitatório do campo de Riacho da Sesmaria (3ª rodada de áreas inativas com acumulações marginais) e do contrato de concessão 48610.001998/2016",
+   "tema": [
+    "exploração e produção",
+    "rodada de licitações / áreas inativas com acumulações marginais",
+    "contrato de concessão",
+    "programa de trabalho inicial (PTI)",
+    "garantia financeira",
+    "dívida ativa da União",
+    "Bacia do Recôncavo"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Negar provimento ao pleito de anulação da licitação e do contrato (risco é inerente à concessão; a atual operadora adquiriu o campo por cessão; ANP disponibilizou os dados da Petrobras), determinar a continuidade da inscrição do débito em dívida ativa (multa de cerca de R$ 700 mil por inadimplemento do PTI) e que a SDP diligencie o cumprimento das obrigações remanescentes.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, nega provimento ao pleito de anulação",
+     "ts": "0:16:18",
+     "justificativa": "contrato de concessão é aleatório e o risco é do concessionário; exoneração só nos casos previstos no contrato; ANP forneceu os dados disponíveis",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o relator",
+     "ts": "0:16:51",
+     "justificativa": "instrução muito bem feita pela SDP e pela procuradoria; contrato de risco, obrigações devem ser integralmente cumpridas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:17:21",
+     "justificativa": "total concordância com as análises da área técnica; destacou o pleito como surpreendente e bem historiado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:18:23",
+     "justificativa": "elogiou a linha do tempo dos fatos e o contraditório assegurado; transparência da agência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o voto do relator",
+     "ts": "0:19:24",
+     "justificativa": "Diretor-Geral; vota por último; atribuição por ser o presidente da sessão",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:19:56",
+   "processo": "48610.204763/2021",
+   "interessado": "Petrobras (pedido de reconsideração); SSO",
+   "assunto": "Poços órfãos: pedido da Petrobras de reconsideração da RD 356/2024 (abandono dos poços 1-PBA-1-AL, 3-PIA-23-AL e 1-RSF-1-AL do campo de Piaçabuçu, AL; ANP sem responsabilidade pelo ressarcimento)",
+   "tema": [
+    "poços órfãos",
+    "abandono de poços e responsabilidade ambiental",
+    "recurso administrativo / pedido de reconsideração",
+    "exploração e produção",
+    "Petrobras"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (cinco votos): reconsideração conhecida e não provida",
+   "resumo_voto": "Conhecer o pedido de reconsideração e, no mérito, negar provimento, ratificando integralmente a RD 356/2024: Petrobras deve realizar o abandono dos poços e a ANP não ressarce valores.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, conhece e nega provimento à reconsideração",
+     "ts": "0:27:17",
+     "justificativa": "responsabilidade ambiental objetiva da Petrobras; ANP não deve ressarcir o abandono; Petrobras não era órgão da União mas sociedade por ações",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o relator",
+     "ts": "0:27:48",
+     "justificativa": "importante tema das consequências da atividade petrolífera; áreas técnicas e procuradoria sustentaram bem a posição",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:28:19",
+     "justificativa": "recurso e análise só reforçam a posição que já havia proferido na decisão recorrida (foi relator da decisão original, segundo sua fala)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:28:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:29:22",
+     "justificativa": "Diretor-Geral; vota por último; atribuição por ser o presidente da sessão",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:29:30",
+   "processo": "48610.240223/2023",
+   "interessado": "Petrobras (pedido de reconsideração); SSO",
+   "assunto": "Poços órfãos: pedido da Petrobras de reconsideração da RD 357/2024 (poço 2-PE-1-SP, Presidente Epitácio/SP, ação civil pública do MPF; ANP sem responsabilidade pelo ressarcimento)",
+   "tema": [
+    "poços órfãos",
+    "abandono de poços e responsabilidade ambiental",
+    "recurso administrativo / pedido de reconsideração",
+    "exploração e produção",
+    "Petrobras"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (cinco votos): reconsideração conhecida e não provida",
+   "resumo_voto": "Conhecer e negar provimento, ratificando a RD 357/2024; análise da SSO 2/2024 e parecer de força executória da procuradoria: não há responsabilidade da ANP/DNPM na ação civil pública e a responsabilidade ambiental objetiva é da Petrobras.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, conhece e nega provimento à reconsideração",
+     "ts": "0:38:16",
+     "justificativa": "responsabilidade ambiental objetiva da Petrobras; ANP não deve ressarcir o abandono; Petrobras não era órgão da União mas sociedade por ações",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o relator",
+     "ts": "0:38:49",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:38:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:39:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:39:15",
+     "justificativa": "Diretor-Geral; vota por último; atribuição por ser o presidente da sessão",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:39:20",
+   "processo": "48612.598588/2023",
+   "interessado": "Petrobras (pedido de reconsideração); SSO",
+   "assunto": "Poços órfãos: pedido da Petrobras de reconsideração da RD 358/2024 (poços perfurados na área do Parque Nacional dos Lençóis Maranhenses; ressarcimento de serviços de coleta e destinação de resíduos)",
+   "tema": [
+    "poços órfãos",
+    "abandono de poços e responsabilidade ambiental",
+    "recurso administrativo / pedido de reconsideração",
+    "exploração e produção",
+    "Petrobras"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (cinco votos): reconsideração conhecida e não provida",
+   "resumo_voto": "Conhecer e negar provimento, ratificando a RD 358/2024: sem fatos novos; ANP não ressarce serviços de abandono/recuperação ambiental; responsabilidade objetiva e solidária de quem se beneficiou da atividade.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, conhece e nega provimento à reconsideração",
+     "ts": "0:44:30",
+     "justificativa": "responsabilidade ambiental objetiva da Petrobras; ANP não deve ressarcir o abandono; Petrobras não era órgão da União mas sociedade por ações",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o relator",
+     "ts": "0:45:01",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:45:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:45:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:45:34",
+     "justificativa": "Diretor-Geral; vota por último; atribuição por ser o presidente da sessão",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:45:40",
+   "processo": "48610.222112/2023",
+   "interessado": "Instituto Combustível Legal (ICL); SDL",
+   "assunto": "Recurso administrativo do ICL, que requereu instauração de processo para anular ou revogar parte do art. 2º da Resolução ANP 858/2021 (fim da tutela à bandeira nos postos bandeirados; hoje Res. 948/2023); retorno de pedido de vista",
+   "tema": [
+    "abastecimento",
+    "distribuição e revenda de combustíveis",
+    "fim da tutela à bandeira / bomba branca",
+    "recurso administrativo",
+    "regulação normativa",
+    "análise de resultado regulatório (ARR) / agenda regulatória",
+    "fiscalização (SFI)",
+    "defesa do consumidor"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos), com pedidos de vista anteriores de Bruno Caselli (e de outro diretor, segundo a fala do Diretor-Geral)",
+   "resumo_voto": "Receber a peça do ICL como complemento ao pleito inicial (não como recurso, sem anular o ofício da SDL); negar provimento ao pedido de anular ou revogar o dispositivo sobre fim da tutela à bandeira (preclusão, regularidade do rito, AIR e consulta/audiência públicas feitas, manifestação da Senacon); negar a inclusão imediata na agenda de ARR, orientando a SDL a considerar o pleito na nova agenda regulatória e no plano de gestão; orientar a SFI a reforçar a fiscalização do cumprimento do dever de informar o consumidor (art. 20 §2º e art. 27 da Res. 948/2023). Acolheu sugestões de Bruno Caselli.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, vota por receber a peça como complemento, negar provimento, não incluir já na ARR e orientar a SFI",
+     "ts": "1:30:15",
+     "justificativa": "competência da diretoria; preclusão administrativa; rito regular com AIR, consulta e audiência públicas; Senacon não viu prejuízo ao consumidor; não converter a MP não retira a competência da ANP; defende informar também a origem do produtor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:33:24",
+     "justificativa": "agradeceu ao relator por acolher suas ponderações como vistante; matérias técnicas devem ficar no órgão regulador; cautela com pedidos de anulação para preservar segurança jurídica; conexão com a agenda regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:40:43",
+     "justificativa": "pleito é do colegiado; rito cumprido; ICL traz subsídios válidos; ARR é instrumento adequado no tempo certo; SFI deve incluir o acompanhamento em suas ações",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:47:01",
+     "justificativa": "agradeceu os pedidos de vista que aperfeiçoaram a decisão; tutela à bandeira era atividade estranha à regulação (relação contratual privada); defesa do consumidor preservada; ARR e consulta da agenda como próximas oportunidades",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha na íntegra o voto do relator",
+     "ts": "1:55:01",
+     "justificativa": "removeu barreiras desnecessárias; ARR com dados da SFI; esclareceu que a decisão trata da regularidade do rito, não da conveniência da norma nem de defender a «bomba branca»; antecipou como supervisor da SDL que encaixará o tema na agenda da SDL",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "2:12:19",
+   "processo": "48610.216393/2022",
+   "interessado": "Raízen Combustíveis e Impasa Agroindustrial S.A. (nomes conforme legenda); SDL",
+   "assunto": "Recurso administrativo contra indeferimento de homologação de cessão de espaço entre as empresas Raízen Combustíveis e Impasa Agroindustrial",
+   "tema": [
+    "abastecimento",
+    "cessão de espaço em instalação de armazenagem",
+    "distribuição de combustíveis",
+    "recurso administrativo",
+    "pedido de vista"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "pedido de vista de Fernando Moura concedido; item sobrestado para a próxima reunião",
+   "resumo_voto": "Fernando Moura pediu vista para aprofundar os conceitos e retomar a discussão na reunião seguinte.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "pede vista",
+     "ts": "2:12:50",
+     "justificativa": "aprofundar os conceitos trazidos e voltar à discussão na próxima reunião",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "submete o item ao pedido de vista",
+     "ts": "2:12:50",
+     "justificativa": "Diretor-Geral registra o item como objeto de pedido de vista de Fernando Moura",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "2:13:22",
+   "processo": "48610.207786/2022",
+   "interessado": "Petróleo Sabá S.A. e Blueway Trading Importação e Exportação S.A. (Grupo Raízen, conforme legenda); SDL",
+   "assunto": "Recurso administrativo contra decisão da SDL que negou a cessão de espaço em base de distribuição (São Luís/MA) para agente de comércio exterior",
+   "tema": [
+    "abastecimento",
+    "cessão de espaço em base de distribuição",
+    "agente de comércio exterior (importador)",
+    "armazenagem de combustíveis",
+    "recurso administrativo",
+    "agenda regulatória / AIR",
+    "terminais aquaviários"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Não conhecer o recurso por intempestivo (interposto 4 dias após o prazo de 10 dias) e, no mérito, manter a decisão da SDL; negar também a medida cautelar subsidiária (por analogia à Res. 922/2023); apontou erro procedimental da SDL; já solicitou à SDL incluir o tema da cessão de espaço em armazenagem na consulta prévia da agenda regulatória 2024-25, para análise sistêmica com AIR.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, não conhece o recurso (intempestivo) e mantém a decisão da SDL",
+     "ts": "2:39:28",
+     "justificativa": "recurso fora do prazo; erro procedimental da SDL; tema relevante exige AIR, consulta e audiência públicas; propõe visão sistêmica da armazenagem na agenda regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o relator",
+     "ts": "2:40:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:40:40",
+     "justificativa": "necessidade de tratar a cessão de espaço de forma uniforme entre os elos da cadeia na próxima agenda regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:41:32",
+     "justificativa": "apoia visão sistêmica do armazenamento (ação regulatória em curso sobre a Res. 852/2021 sob sua supervisão)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator (voto a favor)",
+     "ts": "2:43:36",
+     "justificativa": "Diretor-Geral; vota por último; atribuição por ser o presidente da sessão",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "2:45:16",
+   "processo": "48610.221923/2023",
+   "interessado": "Raízen S.A. e Raízen Energia S.A. (nomes conforme legenda); SDL",
+   "assunto": "Requerimento para suprimir os dispositivos que vedam o exercício concomitante de produção de biocombustíveis e distribuição de combustíveis pela mesma pessoa jurídica (Res. ANP 734/2018, art. 4º §2º, V; Res. 43/2009, hoje Res. 944/2023, art. 2º, parágrafo único, VII), com pedido de medida cautelar regulatória",
+   "tema": [
+    "abastecimento",
+    "biocombustíveis / etanol",
+    "verticalização / integração vertical",
+    "distribuição e revenda de combustíveis",
+    "liberdade econômica / abuso de poder regulatório",
+    "medida cautelar regulatória",
+    "AIR",
+    "defesa da concorrência (SDC)"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Não acolher o pleito (nem cautelar, nem anulação, nem revogação): não houve nulidade nem derrogação automática pela Lei de Liberdade Econômica; qualquer alteração exige AIR; a vedação garante rastreabilidade e transparência; SDC realizará estudo sobre integração vertical no downstream (previsto para 2025); mantidos em vigor os dispositivos.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, não acolhe o pleito e mantém os dispositivos",
+     "ts": "3:02:51",
+     "justificativa": "adota os fundamentos da SDL, SDC, SPC e da procuradoria; rastreabilidade das operações e transparência de preços; mudança exige AIR e estudos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o relator",
+     "ts": "3:05:00",
+     "justificativa": "a dimensão concorrencial é transversal; exigir CNPJ distinto não veda verticalização e permite ao regulador acompanhar as informações de cada elo; reduz assimetria de informação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:07:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:07:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o voto do relator na íntegra",
+     "ts": "3:08:08",
+     "justificativa": "Diretor-Geral; vota por último; atribuição por ser o presidente da sessão",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão nomeado na abertura como «diretor geral Rodolfo Saboia»; o nome canônico da lista é «Saboia». Os votos dele (sempre por último) foram atribuídos com confiança media.",
+  "A legenda grafa «Simone Araújo»; interpretado como Symone Araújo (lista do config).",
+  "Numeração do item 6 não aparece na legenda (garbled); inferida pela sequência 5 -> 6 -> 7.",
+  "Nomes de empresas e números de processos vêm da legenda automática e podem estar errados (campo de Riacho da Sesmaria/operadora; Raízen/Impasa; Petróleo Sabá; Blueway).",
+  "Item 6: segundo Saboia e Symone Araújo, dois diretores fizeram pedido de vista; só Bruno Caselli é identificado na transcrição (o vistante inicial de outra reunião não aparece).",
+  "Votos de Fernando Moura e Daniel Maia nos itens 3 a 5 e 8 a 9 são curtos; ts aproximados.",
+  "No item 1 a ordem do voto de Fernando Moura (relator) não é registrada; relator não manifestou voto por conta da vista.",
+  "Falas finais de Fernando Moura e Daniel Maia sobre o PMQ e de Symone Araújo sobre Agosto Lilás não são itens deliberativos."
+ ]
+}
