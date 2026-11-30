@@ -1,0 +1,520 @@
+{
+ "meta": {
+  "video_id": "FpdGvynNi7k",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de quem só acompanha o relator é aproximado",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "4",
+  "data": "2022-03-08",
+  "formato": "não informado",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Catanant",
+   "Benevides",
+   "Tiago Pereira",
+   "Luiz Ricardo"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão das 15h13 às 17h06 de 08/03/2022; abertura com homenagem ao Dia Internacional da Mulher.",
+   "8 itens de pauta (1 retirado, 1 com pedido de vista coletiva) e 3 extrapauta (1 retirado)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:05:55",
+   "processo": "(NI 2/2021, número parcial na legenda)",
+   "interessado": "Aeroportos do Nordeste do Brasil S.A. (concessionária)",
+   "assunto": "Apresentação de voto-vista: recurso administrativo contra decisão de primeira instância no julgamento de notificação de infração",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (notificação de infração)",
+    "concessão aeroportuária"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade (negado provimento ao recurso)",
+   "resumo_voto": "Na 3ª reunião deliberativa (15/02/2022, sem o diretor-presidente) o relator, acompanhado por Luiz Ricardo e Benevides, negou provimento. Pereira pediu vista para avaliar a conexão com outros processos da concessionária e a dosimetria, e segue integralmente o relator; Noman acompanha.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "voto-vista: acompanha integralmente o relator",
+     "ts": "0:08:47",
+     "justificativa": "após analisar conexão com outros processos e dosimetria, concorda com toda a análise do relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:09:06",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:09:16",
+   "processo": "(não informado)",
+   "interessado": "Concessionária do Aeroporto Internacional de Guarulhos S.A. (GRU Airport)",
+   "assunto": "Recurso administrativo contra decisão de indeferimento (pedido); retirado de pauta",
+   "tema": [
+    "recursos administrativos",
+    "concessão aeroportuária",
+    "Guarulhos"
+   ],
+   "relator": "Catanant",
+   "resultado": "retirado de pauta (prazo de relatoria renovado)",
+   "resumo_voto": "Relator pediu retirada de pauta para avaliar a repercussão de liminar judicial obtida pela concessionária, discutida com a Procuradoria Federal; sem objeção dos diretores.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, pede retirada de pauta",
+     "ts": "0:09:49",
+     "justificativa": "avaliar repercussão de ação judicial/liminar da concessionária no julgamento",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:10:18",
+   "processo": "(não informado)",
+   "interessado": "José Torres de Meneses (piloto aerodesportivo; nome conforme legenda)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância em auto de infração: manobra arriscada (desligamento do motor em voo com passageiro); suspensão de 60 dias do certificado de habilitação",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (auto de infração, suspensão)",
+    "segurança operacional",
+    "regulação responsiva"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade — recurso conhecido e provido para suprimir a suspensão, mantida a multa de R$ 1.750 já paga",
+   "resumo_voto": "Suspensão cautelar não se confunde com a punitiva, mas o caso concreto (piloto reconhecido, multa paga) não exige a suspensão; sem abertura de novo processo sancionador pela falta de diário de bordo, com alerta de que reincidência levará a instrumentos mais severos (regulação responsiva).",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, conhece e reforma: suprime a suspensão, mantém a multa",
+     "ts": "0:15:00",
+     "justificativa": "multa já paga basta; regulação responsiva: escalar sanções se houver reincidência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:16:31",
+     "justificativa": "elogia o esforço do relator em buscar solução; regulação responsiva como método",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:17:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:18:10",
+     "justificativa": "segurança é responsabilidade de todos; relator equilibrou o caso concreto",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:18:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:19:41",
+   "processo": "(não informado)",
+   "interessado": "Superintendência de Aeronavegabilidade (SAR)",
+   "assunto": "Proposta de resolução sobre operações de aplicação de agrotóxicos, fertilizantes, sementes etc. com RPA Classe 2 (25 a 150 kg), com consulta pública de 45 dias",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, AIR)",
+    "aeronaves remotamente pilotadas (RPA/drones)",
+    "agricultura"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade — instauração de consulta pública por 45 dias",
+   "resumo_voto": "AIR escolheu a opção de regras específicas para RPA Classe 2; simplifica autorização de projeto, regras de voo e treinamento; resolução e portaria submetidas juntas à consulta; ajustes nos itens 2.8 e 2.9; convite ao MAPA e ao comando da aeronáutica.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova consulta pública por 45 dias",
+     "ts": "0:23:49",
+     "justificativa": "proposta reduz requisitos em todas as frentes, alinhada às contribuições do setor e às demonstrações em campo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:24:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:24:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:24:18",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:24:25",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:24:35",
+   "processo": "(não informado)",
+   "interessado": "Concessionária do Aeroporto Internacional do Rio de Janeiro (RIOgaleão)",
+   "assunto": "Pedido de revisão extraordinária do contrato 001/ANAC/2014: falta de atualização anual das tarifas e cobranças mínimas (tabelas 8, 9, 10 e 12 do Anexo 4); sustentação oral",
+   "tema": [
+    "concessão aeroportuária",
+    "reequilíbrio econômico-financeiro",
+    "tarifas aeroportuárias (armazenagem e capatazia)",
+    "sustentação oral",
+    "Galeão"
+   ],
+   "relator": "Benevides",
+   "resultado": "pedido de vista coletiva (Catanant e Noman); sem resultado nesta sessão",
+   "resumo_voto": "Relator vota por aprovar a revisão extraordinária: omissão da ANAC em reajustar as tarifas mínimas, período de apuração ago/2014 a dez/2019 conforme a área técnica (desequilíbrio de cerca de R$ 1,14 milhão em jul/2021), com consulta ao Ministério da Infraestrutura. A concessionária (Patrícia Sampaio) pediu todo o período e taxa de desconto de 9,08% (subsidiariamente 6,81%); a Procuradoria recomendou limitar pelo prazo prescricional.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova a revisão extraordinária",
+     "ts": "0:51:25",
+     "justificativa": "reajuste é obrigação do poder concedente; boa-fé, confiança legítima e segurança jurídica; período ago/2014 a dez/2019",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:52:16",
+     "justificativa": "peso do cumprimento do contrato na relação regulado-regulador",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:52:51",
+     "justificativa": "taxa de desconto: a área técnica segue a resolução 528 e a taxa da época do fato",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "pede vista",
+     "ts": "0:53:39",
+     "justificativa": "não tem dúvida do mérito, mas quer analisar a extensão do período pelo apontamento da Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "pede vista coletiva",
+     "ts": "0:54:04",
+     "justificativa": "dúvidas sobre prazos e apontamentos da Procuradoria",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:54:59",
+   "processo": "(não informado)",
+   "interessado": "Superintendência de Padrões Operacionais (SPO)",
+   "assunto": "Proposta de emenda ao RBAC 135 (informações meteorológicas, alternativa de decolagem, desempenho) com consulta pública de 45 dias",
+   "tema": [
+    "regulação normativa (RBAC, consulta pública, AIR)",
+    "segurança operacional",
+    "táxi aéreo / operadores RBAC 135",
+    "Programa Voo Simples"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade — consulta pública por 45 dias",
+   "resumo_voto": "Alinhamento parcial com o Anexo 6 da OACI: despacho com informações meteorológicas indisponíveis mediante dois aeródromos alternativos, método alternativo de desempenho, aeródromo de alternativa; recomenda ampla divulgação aos operadores.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova consulta pública por 45 dias",
+     "ts": "1:03:48",
+     "justificativa": "benefícios aos operadores e usuários; atende à ação do Voo Simples",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:04:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:04:22",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:04:26",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:04:28",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:05:04",
+   "processo": "(não informado)",
+   "interessado": "Inframérica Concessionária do Aeroporto de Brasília S.A.",
+   "assunto": "Recurso administrativo contra indeferimento de pedido de revisão extraordinária por efeitos de longo prazo da pandemia de covid-19 (contrato 001/ANAC/2012)",
+   "tema": [
+    "concessão aeroportuária",
+    "reequilíbrio econômico-financeiro",
+    "covid-19",
+    "risco de demanda",
+    "Brasília"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade — recurso conhecido e negado provimento",
+   "resumo_voto": "Risco de demanda é da concessionária; só restrições operacionais decorrentes de decisão do poder público são risco do concedente; dano de longo prazo presumido não é comprovável nem consensual na literatura; a ANAC já aprovou mais de R$ 3 bilhões em reequilíbrios pela pandemia, com comprovação de nexo; estudos da 6ª rodada são meramente indicativos.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:10:31",
+     "justificativa": "matriz de riscos, ausência de comprovação do prejuízo e do nexo causal, indicação do TCU sobre projeções da 6ª rodada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:24:34",
+     "justificativa": "parabeniza a fundamentação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:24:50",
+     "justificativa": "ratifica os fundamentos; o poder concedente segue atento a reequilíbrios com prejuízo efetivo comprovado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:26:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:26:43",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:26:56",
+   "processo": "(não informado)",
+   "interessado": "Aero Técnica Ltda. (organização de manutenção; interessado conforme legenda: José Carlos de Oliveira Souza)",
+   "assunto": "Recurso administrativo contra decisão monocrática de 2ª instância em auto de infração: 97 infrações (informação inexata, art. 299, V, CBA) e serviços de manutenção durante suspensão cautelar (art. 302, IV, b, CBA); multa de R$ 330.400",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (auto de infração, multa)",
+    "manutenção aeronáutica / OM",
+    "segurança operacional"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade — provimento parcial: multa reduzida a R$ 226.400",
+   "resumo_voto": "Rejeita as nulidades (DVD, supressão de instância, falta de sustentação oral e decisão monocrática, cabível para multa individual abaixo de R$ 10 mil); mantém 36 infrações de manutenção durante a suspensão; reduz as inexatidões a 35; multa mínima por infração (R$ 4.000 e R$ 2.400) com atenuante e sem agravantes.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provimento parcial",
+     "ts": "1:40:16",
+     "justificativa": "nulidades sem prejuízo demonstrado; documentação farta prova serviços durante a suspensão; dosimetria no mínimo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:40:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:40:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:40:58",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:41:04",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "EP1",
+   "ts": "1:42:04",
+   "processo": "(não informado)",
+   "interessado": "Aeroporto Internacional de Viracopos (Campinas/SP), nova concessão (relicitação)",
+   "assunto": "Extrapauta: envio ao TCU de edital, minuta de contrato e anexos, EVTEA e relatório de contribuições da consulta pública 12/2021",
+   "tema": [
+    "concessão aeroportuária / relicitação",
+    "Viracopos",
+    "TCU",
+    "carga aérea (preços de referência)"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclui desapropriação pela concessionária, incorporação de áreas vizinhas, sub-rogação de contratos e preços de referência para áreas de processamento de carga (ajuste da seção 3 do capítulo 11) para estimular concorrência ao terminal de cargas.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova",
+     "ts": "1:45:00",
+     "justificativa": "preços de referência de carga aumentam a concorrência e o risco de preço abusivo; requisitos legais atendidos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator, com registro",
+     "ts": "1:48:11",
+     "justificativa": "ressalva de preocupação com segurança: retirada de pedido da ANAC de ampliar a RESA nas cabeceiras; sem questionar o processo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:50:09",
+     "justificativa": "segunda relicitação encaminhada ao TCU; corrige contratos antigos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:50:50",
+     "justificativa": "contratos de concessão evoluem a cada rodada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:51:30",
+     "justificativa": "compartilha a preocupação de Luiz Ricardo",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "EP2",
+   "ts": "1:51:59",
+   "processo": "(auto de infração 3275/2018, número conforme legenda)",
+   "interessado": "Infraero",
+   "assunto": "Extrapauta: recurso administrativo contra multa de R$ 180 mil por não corrigir não conformidades do plano de ação corretiva (aeroporto de Recife); sustentação oral não realizada",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa)",
+    "Infraero",
+    "aeroportos (Recife, Aracaju, Maceió)"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "retirado de pauta (falha de conexão do representante; volta na próxima reunião)",
+   "resumo_voto": "Relator resumiu: nove multas mínimas de R$ 20 mil; TAC não interrompeu a apuração. O advogado Rômulo Prudêncio não conseguiu se conectar; o presidente sugeriu suspender e trazer na próxima reunião.",
+   "votos": []
+  },
+  {
+   "id": "EP3",
+   "ts": "1:57:20",
+   "processo": "(CP 01/2022)",
+   "interessado": "IATA (pedido)",
+   "assunto": "Extrapauta: prorrogação do prazo da consulta pública 01/2022 (revisão de parâmetros das concessões de Salvador, Florianópolis, Porto Alegre e Fortaleza) de 09/03 para 31/03/2022",
+   "tema": [
+    "regulação normativa (consulta pública)",
+    "concessão aeroportuária",
+    "IATA"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade — prazo prorrogado até 31/03/2022",
+   "resumo_voto": "Com o aval da área técnica, o relator vota pela prorrogação.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova prorrogação",
+     "ts": "1:58:26",
+     "justificativa": "aval da área técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:58:35",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:58:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:58:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:58:53",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2",
+   "assunto": "Recurso da concessionária de Guarulhos, retirado a pedido do relator por liminar judicial"
+  },
+  {
+   "id": "EP2",
+   "assunto": "Recurso da Infraero (AI 3275/2018), retirado por falha de conexão do advogado"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números inexatos (processos quase todos sem número legível).",
+  "Presidente não nomeado na legenda: voto atribuído a Juliano Noman (Diretor-Presidente 2020-2023, mandatos.json) com confiança media; Noman é citado como diretor-presidente/Juliano na fala da sustentação.",
+  "Nomes de diretores na legenda: Ricardo Catanant (Catanant), Rogério Benevides (Benevides), Tiago Pereira, Luiz Ricardo (Ricardo Nascimento na legenda); a ordem de votação foi inferida e as atribuições individuais dos que só acompanham são aproximadas (itens 3, 6, 8, EP1, EP3).",
+  "Item 1: votos de Catanant, Benevides e Luiz Ricardo ocorreram na 3ª reunião (15/02/2022), fora deste vídeo.",
+  "Item 5: sem resultado final; voto-vista coletivo pendente.",
+  "Item 3: nome do interessado e do piloto incerto na legenda; item 8: interessado como na legenda."
+ ]
+}
