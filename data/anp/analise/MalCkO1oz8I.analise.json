@@ -1,0 +1,782 @@
+{
+ "meta": {
+  "video_id": "MalCkO1oz8I",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1190",
+  "data": "2026-09-04",
+  "formato": "videoconferência (Teams)",
+  "presidente_da_sessao": "Artur Neto (Diretor-Geral)",
+  "diretores_presentes": [
+   "Artur Neto",
+   "Pietro Mendes",
+   "Symone Araújo",
+   "Daniel Maia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Encerrada por volta de 3:41 de vídeo; 16 itens regulatórios deliberados, todos aprovados por unanimidade dos presentes, mais 1 extrapauta com pedido de vista (retirada).",
+   "Quatro diretores presentes: Artur Neto (Diretor-Geral), Pietro Mendes, Symone Araújo e Daniel Maia.",
+   "Encerramento: homenagem a Mariana França (ex-servidora), campanha Banco Vermelho, missão à Noruega (Symone Araújo e Pietro Mendes) e um ano de mandato de Pietro Mendes e Artur Neto (29/8)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:32",
+   "processo": "48610.213363/2025",
+   "interessado": "STM (Superintendência de Tecnologia e Meio Ambiente)",
+   "assunto": "Revisão da Resolução ANP 791/2019 (RenovaBio): metas individuais de redução de GEE para distribuidores no 1º e 2º ano de atuação (Lei 15.082/2024); aprova AIR, dispensa consulta prévia do relatório de AIR, consulta pública de 45 dias seguida de audiência pública, vigência a partir de 1/1/2027",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, AIR)",
+    "RenovaBio / CBIOs",
+    "distribuição de combustíveis",
+    "biocombustíveis"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Fecha a brecha de novos distribuidores sem meta no 1º ano (entrada e saída oportunistas), ajusta metas dos demais para preservar a meta nacional do CNPE e detalha a revogação da autorização por inadimplência (30 dias para aposentar CBIOs). Alternativas 1 e 2 da AIR descartadas por insegurança jurídica.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:01:55",
+     "justificativa": "adota a apresentação da STM como relatório; evita vantagem competitiva e entra/sai de distribuidores sem meta; segurança jurídica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "0:13:41",
+     "justificativa": "instrução robusta; medida relevante no combate à fraude no setor de combustíveis",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:14:29",
+     "justificativa": "esforço regulatório consistente de dar concretude ao RenovaBio e proteger a concorrência na distribuição; destaca a sobrecarga da STM",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (Diretor-Geral)",
+     "ts": "0:18:48",
+     "justificativa": "fechar portas a comportamentos oportunistas e promover competição justa",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:19:57",
+   "processo": "48610.208613/2026",
+   "interessado": "SDL e SPC",
+   "assunto": "Alteração das resoluções de autorização de agentes (revenda, distribuição, produção) para incluir capital social mínimo integralizado (revenda R$ 1 mi, distribuidores R$ 10 mi, produtores com valor citado na legenda de forma incerta), comprovação de origem lícita dos recursos por parecer de auditor independente registrado na CVM e identificação do titular efetivo (LC 225/2026, Código de Defesa do Contribuinte); dispensa de AIR e audiência pública de 45 dias",
+   "tema": [
+    "regulação normativa (resolução, audiência pública, AIR)",
+    "distribuição de combustíveis",
+    "revenda de combustíveis",
+    "capital social / combate a fraudes"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Transição de 2 anos para agentes já autorizados (afeta mais de 45 mil agentes); para distribuidores mantém o prazo da Res. 950/2023 (fim de 2026); possibilidade de convênios com bancos e órgãos públicos para checar a origem dos recursos; dispensa de AIR por serem temas taxativos da lei complementar.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:19:57",
+     "justificativa": "cumprimento de comando legal; prazo de transição e ajuste redacional no art. 26-A",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "0:26:34",
+     "justificativa": "iniciativa de regulamentação da lei do devedor contumaz; cita a luta da ANP pelo acesso às notas fiscais (PLP 109)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:27:32",
+     "justificativa": "combate a ações irregulares no setor de combustíveis; destaca trabalho colaborativo do colegiado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (Diretor-Geral)",
+     "ts": "0:29:10",
+     "justificativa": "defesa da legalidade, da concorrência e de capitais sociais mínimos comprovados",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:29:30",
+   "processo": "48610.203154/2025",
+   "interessado": "SGE (Superintendência de Governança e Estratégia)",
+   "assunto": "Minuta de resolução sobre ambientes regulatórios experimentais (sandbox regulatório, projeto piloto e regulação piloto; comitê e comissões de regulação experimental); dispensa de AIR (art. 4º, II e VII, Decreto 10.411/2020) e consulta pública de 45 dias seguida de audiência pública",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, AIR)",
+    "regulação experimental / sandbox",
+    "inovação",
+    "institucional / governança"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Resolução guarda-chuva facultativa; diretoria decide todas as etapas; relatora acompanha a SGE pela celeridade, mas pede aprofundar na consulta o modelo de governança (comitê e comissões por projeto). Workshop da regulação experimental em 17/9 (FGV).",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova (dispensa de AIR; consulta e audiência pública)",
+     "ts": "0:51:07",
+     "justificativa": "inovação com segurança jurídica; cautela quanto a uma comissão por projeto em substituição à coordenação pela superintendência afeta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora, com ressalva",
+     "ts": "1:00:11",
+     "justificativa": "tem bastante restrição a comissões para temas específicos de uma só área; fluxograma complexo pode emperrar processos; cita o fim do CAP",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora, com ressalvas",
+     "ts": "1:03:19",
+     "justificativa": "padrão deve ser muleta e não camisa de força; pede clareza sobre o papel dos comitês e cuidado com projetos em andamento (ex.: biometano veicular)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora (Diretor-Geral)",
+     "ts": "1:10:34",
+     "justificativa": "consulta dará feedback; atenção à transição e para que a regulação experimental não pareça direito da parte em matéria já regulada",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:13:00",
+   "processo": "48610.210070/2025",
+   "interessado": "SFI (Superintendência de Fiscalização)",
+   "assunto": "Revisão da Resolução ANP 759/2018: tratamento diferenciado de ME e EPP em ações de fiscalização (exceção à dupla visita para infrações graves de segurança operacional em revendas de GLP e para adulteração com solventes na gasolina C; prazo de regularização); aprova nota técnica 4/2026 com posição final sobre as contribuições",
+   "tema": [
+    "fiscalização e sanções",
+    "regulação normativa (resolução, consulta pública, AIR)",
+    "microempresas e empresas de pequeno porte",
+    "revenda de GLP",
+    "qualidade de combustíveis"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "AIR, consulta e audiência já realizadas e contribuições incorporadas; proteção do consumidor quanto à qualidade e à adulteração com solventes.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova",
+     "ts": "1:14:05",
+     "justificativa": "norma desatualizada; evitar dupla visita em infrações graves e perigo direto; incluir solventes no rol de exceções",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:16:58",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:17:06",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (Diretor-Geral)",
+     "ts": "1:17:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:17:45",
+   "processo": "48610.217645/2025",
+   "interessado": "Concessionária do campo de Morro do Barro (nome citado como Creative Energy; legenda incerta)",
+   "assunto": "Pedido de postergação do prazo de 12 meses para retomada da produção paralisada do campo de Morro do Barro",
+   "tema": [
+    "exploração e produção",
+    "prazo contratual / força maior",
+    "licenciamento ambiental"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade dos presentes (deferido: acréscimo de 228 dias)",
+   "resumo_voto": "SDP rejeitou o argumento do sistema de medição (empresa não diligente), mas, com base na STM e na Procuradoria, reconheceu atraso do INEMA em licença ambiental como causa similar a força maior (cláusulas 32.1, 32.4, 32.6): 228 dias adicionais.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, dá provimento (228 dias)",
+     "ts": "1:17:45",
+     "justificativa": "atraso ambiental equiparado a força maior contratual",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "1:19:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:19:52",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (Diretor-Geral)",
+     "ts": "1:19:58",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:20:31",
+   "processo": "48610.221488/2025",
+   "interessado": "Grupo Ubuntu (nome incerto na legenda), operadora e única concessionária dos contratos PAR-198 e PAR-218 (12ª rodada)",
+   "assunto": "Pedido de suspensão por até 18 meses e de prorrogação de prazo para ingresso no 2º período exploratório e apresentação de garantias (licenciamento ambiental na CETESB; incidente do STJ sobre fraturamento hidráulico)",
+   "tema": [
+    "exploração e produção",
+    "prazo contratual / período exploratório",
+    "licenciamento ambiental",
+    "fraturamento hidráulico"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade dos presentes (suspensão indeferida; restituição de 368 dias)",
+   "resumo_voto": "Indeferido o pedido de suspensão (pedidos de licença ainda não protocolados), mas reconhecido atraso imputável ao órgão ambiental na definição de tipologia e orientações do RAP: restituição de 368 dias; 1º período exploratório passa a 6/2/2027 e o 2º a 6/2/2029.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, indefere suspensão e restitui 368 dias",
+     "ts": "1:20:31",
+     "justificativa": "parecer 3/2026 da STM; parecer da Procuradoria 178/2026",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:25:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:25:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (Diretor-Geral)",
+     "ts": "1:25:23",
+     "justificativa": "registra que a ANP acompanha o incidente de assunção de competência do STJ sobre fraturamento hidráulico",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:26:43",
+   "processo": "48610.215485/2026",
+   "interessado": "Petro Recôncavo (bloco POT-T-702, bacia Potiguar, 2º ciclo da Oferta Permanente)",
+   "assunto": "Pedido de prorrogação por 18 meses do período exploratório (inicialmente 2 anos)",
+   "tema": [
+    "exploração e produção",
+    "prazo contratual / período exploratório",
+    "oferta permanente"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade dos presentes (pedido indeferido)",
+   "resumo_voto": "SEP: sem PAD em curso nem poço em perfuração; estudos e reprocessamento sísmico não configuram caso fortuito ou força maior; Res. ANP 878/2022 exige pedido com 90 dias de antecedência, não observado. Procuradoria sem óbice.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, indefere a prorrogação",
+     "ts": "1:26:43",
+     "justificativa": "ausência de força maior ou causa similar; prazo da Res. 878/2022 não cumprido",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:30:59",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:31:07",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (Diretor-Geral)",
+     "ts": "1:31:11",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:31:48",
+   "processo": "48610.741 (número incompleto na legenda)",
+   "interessado": "Trident Energy (campo de Bicudo)",
+   "assunto": "Pedido de prorrogação da interrupção da produção do campo de Bicudo até 31/12/2030 (5 anos)",
+   "tema": [
+    "exploração e produção",
+    "interrupção da produção",
+    "plano de desenvolvimento",
+    "campo de Bicudo / Pampo e Enchova"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade dos presentes (provido em parte)",
+   "resumo_voto": "Indefere o prazo até 2030; aprova a interrupção até 1/10/2026, com reconexão do poço 4-BRSA-793-RJS à plataforma PPM-1 (Pampo) até set/2026 e dos outros quatro poços à PCE-1 (Enchova) com retorno da produção até o 1º trimestre de 2027. Prorrogação limitada ao estritamente necessário (SDP).",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova em parte",
+     "ts": "1:31:48",
+     "justificativa": "gargalos reais (compressão de gás, desmobilização da P-65), mas prazo de 5 anos não justificado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator (fala não captada na legenda; inferido do anúncio de unanimidade)",
+     "ts": "1:37:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:37:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (Diretor-Geral)",
+     "ts": "1:37:16",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:37:30",
+   "processo": "48610.230/2025 (número incompleto na legenda)",
+   "interessado": "Empresa de gamaespectrometria (nome incerto na legenda)",
+   "assunto": "Fator de conversão de gamaespectrometria para abatimento do Programa Exploratório Mínimo (2º, 3º e 5º ciclos da Oferta Permanente): correção de erro material nos editais",
+   "tema": [
+    "exploração e produção",
+    "programa exploratório mínimo",
+    "oferta permanente",
+    "gamaespectrometria"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Fatores terrestres: 0,216 UT/km (2º ciclo), 0,21 (3º ciclo) e 0,18 (5º ciclo). SPL concluiu tratar-se de erro material, não de lacuna; Procuradoria sem óbice.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova",
+     "ts": "1:37:30",
+     "justificativa": "correção de erro material, parâmetros originais dos estudos dos editais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:41:54",
+     "justificativa": "comenta que é arqueologia contratual",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:42:28",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (Diretor-Geral)",
+     "ts": "1:42:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:42:35",
+   "processo": "48610.213401/2026",
+   "interessado": "SAG (Superintendência de Avaliação Geológica e Econômica)",
+   "assunto": "Indicação de 24 blocos exploratórios na porção terrestre da bacia Potiguar para eventual inclusão na Oferta Permanente de Concessão",
+   "tema": [
+    "exploração e produção",
+    "oferta permanente",
+    "bacia Potiguar",
+    "blocos exploratórios"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Etapa inicial; depende de manifestação conjunta MMA e MME; critérios das notas técnicas conjuntas 8/2024 e 20/2025; incentiva empresas de pequeno e médio porte.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova",
+     "ts": "1:43:19",
+     "justificativa": "amplia conhecimento geológico e atrai pequenas e médias empresas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:45:23",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:45:32",
+     "justificativa": "importância de incluir blocos continuamente nos ciclos da Oferta Permanente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (Diretor-Geral)",
+     "ts": "1:46:04",
+     "justificativa": "lembra que a tramitação ambiental também é necessária",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:46:04",
+   "processo": "48610.226251/2025",
+   "interessado": "Ats Distribuidora de Petróleo S.A. e Nave Amazônia Navegação Ltda. (nomes conforme legenda)",
+   "assunto": "Reclassificação de base de distribuição em terminal aquaviário em Itaituba (PA) e outorga de autorização de operação à Nave Amazônia, com prazo de 180 dias para licença de operação e regularização do contrato de adesão com a autoridade portuária, e revogação das autorizações anteriores",
+   "tema": [
+    "abastecimento / logística",
+    "terminal aquaviário",
+    "infraestrutura e movimentação",
+    "estiagem na região Norte",
+    "licenciamento ambiental"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Aplicação excepcional, por analogia, das Res. 960/2023 e 852/2021 (protocolo de regularização); impasse entre órgão ambiental e Ministério dos Portos, que exigem a outorga prévia da ANP; urgência pela estiagem 2026 (El Niño forte).",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova (ato único)",
+     "ts": "1:47:00",
+     "justificativa": "segurança do abastecimento da região Norte; solução por analogia e excepcional, com 180 dias para documentação definitiva",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora",
+     "ts": "2:02:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora, com comentários",
+     "ts": "2:02:12",
+     "justificativa": "considera absurda a interpretação literal que paralisa a autorização (órgão ambiental exige autorização da ANP e a ANP exige a licença); defende autorização precária",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora (Diretor-Geral)",
+     "ts": "2:06:42",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "2:06:42",
+   "processo": "48610.226253/2025",
+   "interessado": "Ats Distribuidora de Petróleo S.A. e Nave Amazônia Navegação Ltda.",
+   "assunto": "Reclassificação da base de distribuição em terminal aquaviário em Belém (PA) e outorga à Nave Amazônia (mesmos fundamentos do item 11); remessa do processo de Santarém a circuito deliberativo",
+   "tema": [
+    "abastecimento / logística",
+    "terminal aquaviário",
+    "infraestrutura e movimentação",
+    "estiagem na região Norte"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Adota a fundamentação do item 11; 180 dias para documentação definitiva; revoga as autorizações 815/2023 e 879/2023 unificando-as; processo de Santarém (48610.226249/2025) irá a circuito deliberativo (art. 54, II, IN ANP 24/2026). Pede publicação no DOU com urgência.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova (ato único)",
+     "ts": "2:07:15",
+     "justificativa": "mesma razão de decidir do item 11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora",
+     "ts": "2:15:06",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora",
+     "ts": "2:15:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora (Diretor-Geral)",
+     "ts": "2:15:19",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "2:15:19",
+   "processo": "48610.215355/2026",
+   "interessado": "Intertec Brasil Inspeções (unidade de Santos); área CPT",
+   "assunto": "Autorização excepcional e temporária para ensaio de teor de enxofre em QAV pelo método ASTM D5453 na unidade de Santos, sem acreditação específica (Res. ANP 859/2021)",
+   "tema": [
+    "qualidade de combustíveis",
+    "laboratórios acreditados",
+    "querosene de aviação"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade dos presentes (pleito deferido; resultado não declarado expressamente na legenda)",
+   "resumo_voto": "UFMG indisponível e laboratório alternativo com preços considerados irrazoáveis; condicionantes: comprovação da indisponibilidade, responsabilidade técnica, identificação no certificado, comunicação carga a carga, providências para acreditação; prazo de 120 dias prorrogável.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, defere em caráter excepcional",
+     "ts": "2:16:00",
+     "justificativa": "situação exige medida excepcional; transitória e sem afastar a Res. 859",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "2:20:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:20:29",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (Diretor-Geral; resultado não declarado)",
+     "ts": "2:20:34",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "2:20:34",
+   "processo": "48610.441/2026 (número incompleto na legenda)",
+   "interessado": "Associação Brasileira das Empresas de Transporte de Gasoduto (ATGás) ",
+   "assunto": "Pedido de reconsideração da Decisão de Diretoria 835/2025 (custo médio ponderado de capital WACC de 7,63% real ao ano, ciclo tarifário 2026-2030 das transportadoras de gás natural): estrutura de capital 40/60, janela de dívida 2023-2025, tratamento tributário, deflator, piso de 8%",
+   "tema": [
+    "gás natural",
+    "tarifa de transporte / revisão tarifária",
+    "WACC / taxa de retorno",
+    "recursos administrativos"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade dos presentes (conhecido; negado provimento)",
+   "resumo_voto": "Mantém 7,63%; inclusão da 8ª emissão da NTS reduziria para 7,62% (0,01 p.p.), registrada como subsídio técnico e reservada a processo próprio, por estabilidade, rito e proporcionalidade; alegação de reformatio in pejus prejudicada; indeferidos piso de 8%, 30/70, janela 2018-2025, deflator de 3% e nova consulta pública; SIM incorpora aperfeiçoamentos da NT 7/2026.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "2:21:30",
+     "justificativa": "metodologia e valor não afastados; estabilidade e previsibilidade em setor de investimentos afundados; efeito de 0,01 p.p. imaterial; transmissão elétrica com 39,77% de dívida como referência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora, com críticas ao recurso",
+     "ts": "2:56:28",
+     "justificativa": "recurso mobilizou a SIM por diferença de 0,01%; empresas pediam previsibilidade e não o valor; risco regulatório do gás não é maior que o elétrico; transportadoras são alavancadas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora",
+     "ts": "3:01:48",
+     "justificativa": "elogia a profundidade técnica das análises de regulação econômica do gás, comparável à da ANEEL",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora (Diretor-Geral)",
+     "ts": "3:08:45",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "3:08:45",
+   "processo": "48610.205890/2026",
+   "interessado": "Gás Verde Seropédica S.A. e Ecometano Empreendimentos S.A.",
+   "assunto": "Pedido de reconsideração da Decisão de Diretoria 406/2026 (estudo técnico sobre fungibilidade do SEGOB, certificado de garantia de origem do biometano)",
+   "tema": [
+    "biometano / biocombustíveis",
+    "certificado de garantia de origem",
+    "sandbox regulatório",
+    "recursos administrativos"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade dos presentes (não conhecido)",
+   "resumo_voto": "Não conhecimento por ausência de interesse de agir (art. 19, VI, regimento interno): a decisão apenas aprovou estudo técnico, sem gravame; segue possível pleito individual sob a Lei do Combustível do Futuro (Lei 14.993/2024), Decreto 12.614/2025 e Res. ANP 996/2026.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, não conhece do pedido",
+     "ts": "3:09:21",
+     "justificativa": "ausência de interesse de agir; NT 228/2026 da STM e parecer 212/2026 da Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora",
+     "ts": "3:15:21",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora",
+     "ts": "3:15:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora (Diretor-Geral)",
+     "ts": "3:15:36",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "3:15:36",
+   "processo": "48610.2005/2026 (número incompleto na legenda)",
+   "interessado": "Nion Energia S.A. (contrato POT-T-741, 13ª rodada)",
+   "assunto": "Recurso contra o despacho SEP 693/2026 que indeferiu a prorrogação (cláusula 5.4) e pedido alternativo de suspensão (cláusula 31.4) do contrato de concessão",
+   "tema": [
+    "exploração e produção",
+    "recursos administrativos",
+    "extinção de contrato de concessão",
+    "licenciamento ambiental"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade dos presentes (recurso desprovido; contrato encerrado)",
+   "resumo_voto": "Não houve início da perfuração do poço Beleza antes do fim do 2º período exploratório; sem atraso imputável exclusivamente ao órgão ambiental; recuperação extrajudicial e cessão do ativo não justificam; declarado encerrado o contrato desde 9/1/2026.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "3:16:06",
+     "justificativa": "requisitos das cláusulas 5.4 e 31.4 não atendidos; parecer 101/2026 da Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "3:22:07",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:22:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator (Diretor-Geral)",
+     "ts": "3:22:24",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "ts": "0:00:05",
+   "processo": "(extrapauta; não identificado na legenda)",
+   "interessado": "Não identificado",
+   "assunto": "Matéria extrapauta, com pedido de vista da diretora Symone Araújo (tratativas com a área técnica sobre o conteúdo de uma resolução); não apregoada ao final",
+   "tema": [
+    "regulação normativa (resolução)",
+    "extrapauta",
+    "pedido de vista"
+   ],
+   "relator": "não identificado",
+   "resultado": "retirado de pauta por pedido de vista (nenhum diretor aderiu)",
+   "resumo_voto": "Antes da pauta, o Diretor-Geral informa a matéria extrapauta com pedido de vista de Symone Araújo, que confirma; ao final (3:22:24) pergunta se algum diretor adere à vista: Pietro Mendes não adere; a matéria fica retirada de pauta.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "pede vista",
+     "ts": "0:00:05",
+     "justificativa": "realizar tratativas com a área técnica sobre o conteúdo da resolução",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "não adere à vista",
+     "ts": "3:23:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "registra o pedido de vista e retira de pauta",
+     "ts": "3:23:12",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "17",
+   "assunto": "Matéria extrapauta com pedido de vista de Symone Araújo",
+   "motivo": "vista; nenhum diretor aderiu; retirada de pauta (3:23:12)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes de empresas, números de processo, valores e siglas podem estar errados (ex.: Artur Neto aparece como Artur OT; Symone Araújo como Simone; Ubuntu, Creative Energy, Ats, Nave Amazônia e ATGás conforme a legenda).",
+  "Rótulos de falantes inferidos errados em muitos trechos; os votos foram atribuídos pelo conteúdo e pela sequência de chamadas do Diretor-Geral.",
+  "Votos de Artur Neto (Diretor-Geral) e dos que só acompanham têm ts aproximado (confiança média/baixa quando indicado).",
+  "Item 8: voto de Daniel Maia não aparece na legenda; inferido do anúncio de unanimidade. Item 13: resultado não declarado expressamente.",
+  "Item 17 (extrapauta): processo e assunto não identificados na transcrição.",
+  "Números de processo incompletos nos itens 8, 9, 14 e 16 por erro de legenda.",
+  "Item 2: valor do capital mínimo dos produtores não aparece legível."
+ ]
+}

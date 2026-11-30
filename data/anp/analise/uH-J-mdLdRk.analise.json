@@ -1,0 +1,272 @@
+{
+ "meta": {
+  "video_id": "uH-J-mdLdRk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1189",
+  "data": "2026-08-21",
+  "formato": "presencial",
+  "presidente_da_sessao": "Artur Neto (Diretor-Geral)",
+  "diretores_presentes": [
+   "Artur Neto",
+   "Pietro Mendes",
+   "Fernando Moura",
+   "Symone Araújo"
+  ],
+  "ausentes": [
+   "Daniel Maia"
+  ],
+  "observacoes": [
+   "Sessão regulatória com 4 itens (1 a 4) e, após intervalo, 1 item da pauta administrativa trazido para a sessão pública (item 5, reestruturação organizacional), a pedido de Pietro Mendes.",
+   "Encerrada em ~2:50 de vídeo. Procurador-geral Daniel Ribeiro, ouvidora interina Úrsula Barcelos e superintendente da SGE Rafael Moura presentes.",
+   "Daniel Maia aparentemente em missão internacional (mencionado por Pietro Mendes); a legenda também cita Daniel Maia no item 5 como autor de destaque anterior (1/7).",
+   "Fala final de Pietro Mendes sobre visita a hub de biometano em Minas Gerais."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:04",
+   "processo": "48610.210/2025 (número lido pela legenda: 48 610 210 de 2025; incerto)",
+   "interessado": "SDL (Superintendência de Distribuição e Logística)",
+   "assunto": "Consulta e audiência públicas sobre minuta que altera as Resoluções ANP 857/2021 e 729/2018 para implementar o art. 68-G da Lei 9.478/1997 (Lei 15.082/2024; Decreto 12.437/2025): balanço mensal de massas de biodiesel pelos distribuidores, lista de bloqueio de fornecimento de diesel, acesso diário da ANP aos XML das notas fiscais eletrônicas e custeio da solução tecnológica; aprova também o relatório de AIR 2/2026 da SDL",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "AIR",
+    "mistura obrigatória de biodiesel",
+    "fiscalização do abastecimento",
+    "distribuição de combustíveis",
+    "notas fiscais eletrônicas / acesso a dados fiscais",
+    "agenda regulatória"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade nos termos do voto do relator (consulta pública de 45 dias, seguida de audiência pública); a diretora Symone Araújo juntou voto escrito com sugestões, sem divergência",
+   "resumo_voto": "Relator aprova a AIR e autoriza consulta pública de 45 dias e audiência pública sobre a minuta; modelo escolhido: acesso diário às NF-e para balanço de massas tempestivo, lista de bloqueio e desbloqueio em até 5 dias úteis. Houve discussão de registro: Symone Araújo esclareceu que seu voto não é divergente, apenas recomendações (critérios de balanço inconsistente, metodologia e procedimento de bloqueio, regra de transição, oitiva de outras áreas).",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova",
+     "ts": "0:01:07",
+     "confianca": "alta",
+     "justificativa": "combate à fraude na mistura de biodiesel no diesel; nova lei e decreto exigem meios de verificação tempestiva; AIR escolheu acesso diário às notas fiscais; parecer da Procuradoria sem óbices"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:25:33",
+     "confianca": "alta",
+     "justificativa": "passo importante, acesso às notas fiscais é demanda antiga; mistura é problema recorrente quando há volatilidade de preço; corte de fornecimento é ferramenta adequada, com cuidados quanto ao abastecimento"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator (com voto escrito de sugestões, não divergente)",
+     "ts": "0:30:13",
+     "confianca": "alta",
+     "justificativa": "apoia a participação social; sugere definir critérios de balanço inconsistente, detalhar metodologia e procedimento de bloqueio, prever regra de transição e ouvir SPC, SFI, SDC e STM"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "0:46:23",
+     "confianca": "alta",
+     "justificativa": "destaca a importância do acesso às notas fiscais; proclama aprovação por unanimidade"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:46:23",
+   "processo": "48610.002983 (número lido pela legenda: 48610 002 983; ano não identificado)",
+   "interessado": "3R Petroleum Offshore S.A. (concessionária do contrato BM-S-21, 6a rodada); SEP/CEP (unidade autora)",
+   "assunto": "Pedido de postergação da declaração de comercialidade do Plano de Avaliação de Descoberta do poço 1-BRSA-983-ES (PAD Malombe, bloco 414, contrato BM-S-21): 17 meses a contar de 1/2/2026, até 1/7/2027 (cláusula 7.2.1; pedido original de 2 anos e 6 meses)",
+   "tema": [
+    "exploração e produção",
+    "postergação de declaração de comercialidade",
+    "gás natural",
+    "contrato de concessão (6a rodada)",
+    "3R Petroleum"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (prazo de 17 meses, até 1/7/2027)",
+   "resumo_voto": "Relatora acolhe parecer técnico 162/2026 da CEP: prazo menor que o pedido, pois as ações regulatórias de tarifa e acesso a infraestrutura de escoamento/processamento de gás devem concluir em dezembro de 2026, mais 6 meses para a concessionária avaliar. Pietro Mendes aproveitou para fazer panorama da agenda regulatória do gás natural.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova",
+     "ts": "0:46:23",
+     "confianca": "alta",
+     "justificativa": "incertezas do mercado de gás justificam postergação contratual (cláusula 7.2.1); aguardar regulações em curso; prazo reduzido a 17 meses; Procuradoria sem óbices"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente, sem ressalvas",
+     "ts": "1:01:39",
+     "confianca": "alta",
+     "justificativa": "elogia a instrução da CEP; rebate críticas sobre agenda regulatória do gás (infraestrutura, escoamento, GNL, release de gás) e há demanda reprimida; espera declaração de comercialidade ao fim do prazo"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a relatora",
+     "ts": "1:09:46",
+     "confianca": "alta",
+     "justificativa": "acompanha sem considerações maiores"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora",
+     "ts": "1:09:54",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:10:49",
+   "processo": "48610.005386/2014 (legenda: 48610 005386 de 2014)",
+   "interessado": "Petróleo Brasileiro S.A. (Petrobras), operadora com 100% do contrato BM-P-17 (7a rodada; blocos POTM-M-853/855); CEP",
+   "assunto": "Pedido de postergação da declaração de comercialidade do PAD Tupi/Pitu (poço 1-BRSA-1205-RNS), por 2 anos, até abril de 2028 (cláusula 7.5 do contrato; possível desenvolvimento conjunto com a oportunidade Mãe de Ouro)",
+   "tema": [
+    "exploração e produção",
+    "postergação de declaração de comercialidade",
+    "contrato de concessão (7a rodada)",
+    "Petrobras",
+    "petróleo"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (2 anos, até abril de 2028; data exata lida como 22/4/2028)",
+   "resumo_voto": "Relatora aprova o pleito conforme parecer técnico 121/2026 da CEP e parecer 177/2026 da PFNP: volume do reservatório inviável isoladamente, desenvolvimento conjunto com áreas adjacentes recomendável; prazo abaixo do máximo contratual. Item foi inicialmente pulado pelo Diretor-Geral e retomado.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova",
+     "ts": "1:10:49",
+     "confianca": "alta",
+     "justificativa": "atividades firmes cumpridas; RFAD atende à Res. 845/2021; acumulação sem viabilidade standalone, avaliação de desenvolvimento conjunto"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acolhe integralmente relato e voto",
+     "ts": "1:18:47",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:19:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora",
+     "ts": "1:19:10",
+     "confianca": "media",
+     "justificativa": "proclama aprovação por unanimidade (ts aproximado)"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:19:49",
+   "processo": "48610.220367/2024 (legenda: 48 610 220 367 de 2024)",
+   "interessado": "Brasil Refinarias Ltda. (concessionária do campo de Jacumirim); SDP",
+   "assunto": "Pedido de reconsideração contra a Decisão de Diretoria 56/2026 (26/1/2026), que determinou o início da extinção da concessão do campo de Jacumirim e o descomissionamento",
+   "tema": [
+    "recursos administrativos",
+    "extinção de concessão",
+    "descomissionamento",
+    "exploração e produção",
+    "campo de Jacumirim"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "pedido conhecido e não provido; decisão mantida; unanimidade",
+   "resumo_voto": "Relator, conforme nota técnica 21/2026 da SDP e parecer 117/2026 da Procuradoria: não houve retomada da produção nem transferência do direito no prazo; argumentos repisados (sistema de medição, dificuldades operacionais, cessão); contraditório assegurado; nega provimento por insuficiência de fundamentos.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, nega provimento",
+     "ts": "1:19:49",
+     "confianca": "alta",
+     "justificativa": "pedido repisa argumentos já analisados, sem fatos novos; contraditório e ampla defesa assegurados"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:22:58",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:23:11",
+     "confianca": "alta",
+     "justificativa": "agradece a objetividade do relator"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "1:23:25",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:30:33",
+   "processo": "48610.214364/2026 (legenda: 48 610 214 364 de 2026)",
+   "interessado": "SGE (Superintendência de Governança e Estratégia); item da sessão administrativa trazido para a sessão pública a pedido de Pietro Mendes (art. 27, par. 4, do regimento)",
+   "assunto": "Implementação da reestruturação organizacional da ANP em fases: transferência de autorização de infraestrutura de combustíveis líquidos da SIM para a SDL; segurança operacional de SIM e SPC para a SSO; SAG integral e meio ambiente da STM para a SPL; prazos para alteração do regimento interno e organogramas",
+   "tema": [
+    "institucional",
+    "reestruturação organizacional",
+    "regimento interno",
+    "superintendências",
+    "downstream",
+    "oferta permanente"
+   ],
+   "relator": "Artur Neto",
+   "resultado": "aprovado por 3 votos a 1 o voto parcialmente divergente de Pietro Mendes (acompanhado por Fernando Moura e Symone Araújo); voto do relator Artur Neto vencido quanto a prazos e forma",
+   "resumo_voto": "As três fases são consensuais. Relator propunha prazos: SDL ate 25/9, SSO a partir de 20/10, SPL a partir de 20/11, propostas à diretoria ate 25/9, 15/10 e 15/11. Voto divergente: SGE entrega por CD urgente ate 18/9/2026 (efeitos 25/9), SSO efeitos 20/10, SPL efeitos 20/11, SGP entrega organogramas ate 21/9/2026; a decisão é de execução, sem nova oitiva.",
+   "votos": [
+    {
+     "diretor": "Artur Neto",
+     "voto": "relator; voto vencido (divergência apenas de forma e cronograma)",
+     "ts": "1:30:33",
+     "confianca": "alta",
+     "justificativa": "propõe reestruturação faseada, com as três fases já maduras e prazos mais longos; promoveu publicidade do processo"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "diverge parcialmente do relator (voto prevalecente)",
+     "ts": "1:50:24",
+     "confianca": "alta",
+     "justificativa": "concorda com o mérito das três mudanças, mas pede prazos mais curtos e determinação clara de execução; foco do gás natural na SIM, harmonização de autorização de terminais e bases, concentração da segurança operacional, sinergia pré-contrato de licitações"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a divergência de Pietro Mendes",
+     "ts": "2:05:20",
+     "confianca": "alta",
+     "justificativa": "converge com o histórico e o mérito do relator; diverge só na forma, com prazos objetivos e escalonados, que dão clareza às áreas"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o voto parcialmente divergente de Pietro Mendes",
+     "ts": "2:28:04",
+     "confianca": "alta",
+     "justificativa": "compromisso de melhoria da agência, estrutura pesada no upstream, necessidade de eficiência e pouso suave; as três fases estão maduras"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números de processos, pareceres e prazos podem estar errados (ex.: Artur 'Wat' = Artur Neto; Simone Araújo = Symone Araújo; datas do contrato 'dezembro de 2026' e 'posse de 2014' ilegíveis).",
+  "Falantes inferidos pela legenda com tags erradas; atribuição dos votos conferida pelo contexto da fala.",
+  "Ts dos votos de Artur Neto nos itens 3 e 4 aproximados (só proclama o resultado).",
+  "No item 5 a contagem de 3 a 1 foi dita pelo Diretor-Geral; Daniel Maia ausente, logo 4 votantes.",
+  "Números de processo dos itens 1 e 2 incertos na legenda."
+ ]
+}

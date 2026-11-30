@@ -1,0 +1,379 @@
+{
+ "meta": {
+  "video_id": "F7NPcPvumEs",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximado para quem só acompanha o relator",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "946",
+  "data": "2025-11-18",
+  "formato": "reunião deliberativa ordinária da Diretoria Colegiada",
+  "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente, inferido)",
+  "diretores_presentes": [
+   "Veronica Sánchez",
+   "Leonardo Silva",
+   "Larissa Rêgo",
+   "Cristiane Battiston",
+   "Ana Carolina Argolo"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Ata da 945 aprovada; sem pedidos de sustentação oral; 7 itens deliberados, todos aprovados por unanimidade.",
+   "Comunicados: COP 30, BR Hidro, Fórum de PPPs, encontro da ABAR e 25 anos da ANA em 02/12."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:02:22",
+   "processo": "02501842/2023",
+   "interessado": "Superintendência de Regulação de Saneamento Básico (SSB)",
+   "assunto": "Relatório de análise das contribuições (RAC) e minuta de resolução que aprova a norma de referência sobre estrutura tarifária e tarifa social para os serviços públicos de abastecimento de água e esgotamento sanitário (inclui cofaturamento de resíduos sólidos)",
+   "tema": [
+    "saneamento",
+    "regulação normativa (norma de referência)",
+    "tarifas e tarifa social",
+    "cofaturamento de resíduos sólidos",
+    "AIR/consulta pública"
+   ],
+   "relator": "Ana Carolina Argolo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova o RAC preliminar e anexos e a minuta da norma, com as revisões indicadas em tabela do voto; estrutura tarifária com parcela fixa e variável (consumo mínimo ou tarifa básica, com transição para a tarifa básica), capítulo de tarifa social (Lei 14.898/2024) e de cofaturamento. Houve 579 contribuições nas CP 3 e 6/2025 e 15 na AP 2/2025; determina publicidade das versões finais.",
+   "votos": [
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "relatora, aprova",
+     "ts": "0:41:33",
+     "confianca": "alta",
+     "justificativa": "aderência ao manual de elaboração de atos regulatórios, parecer favorável da Procuradoria, amplo processo de participação social"
+    },
+    {
+     "diretor": "Leonardo Silva",
+     "voto": "acompanha a relatora",
+     "ts": "0:43:31",
+     "confianca": "alta",
+     "justificativa": "registrou preocupação com o possível incentivo ao consumo e com o reequilíbrio tarifário decorrentes da Lei 14.898/2024, mas elogiou a norma"
+    },
+    {
+     "diretor": "Cristiane Battiston",
+     "voto": "favorável, nos termos dos ajustes propostos pela relatora",
+     "ts": "0:43:37",
+     "confianca": "media",
+     "justificativa": "elogiou a participação social e a equipe da SSB"
+    },
+    {
+     "diretor": "Larissa Rêgo",
+     "voto": "acompanha a relatora",
+     "ts": "0:43:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha a relatora",
+     "ts": "0:43:46",
+     "confianca": "alta",
+     "justificativa": "destacou que são três normas em uma (estrutura tarifária, tarifa social, cofaturamento) e a demanda do PPI"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:44:14",
+   "processo": "02501004269/2021",
+   "interessado": "ANEEL (PCH Laje do Prata, rio da Prata, Aporé/GO)",
+   "assunto": "Renovação da declaração de reserva de disponibilidade hídrica (DRDH 2381/2022) em nome da ANEEL para a PCH Laje do Prata (8 MW)",
+   "tema": [
+    "outorga/DRDH",
+    "hidrelétrica (PCH)"
+   ],
+   "relator": "Larissa Rêgo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Renovação mantendo condições originais; exclusão da exigência de vazão mínima remanescente de 18,37 m3/s no enchimento e manutenção das condicionantes de remanso.",
+   "votos": [
+    {
+     "diretor": "Larissa Rêgo",
+     "voto": "relatora, favorável à renovação",
+     "ts": "0:47:46",
+     "confianca": "alta",
+     "justificativa": "condições técnicas e operacionais originais mantidas"
+    },
+    {
+     "diretor": "Leonardo Silva",
+     "voto": "favorável (voto não captado com clareza)",
+     "ts": "0:48:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiane Battiston",
+     "voto": "voto favoravelmente",
+     "ts": "0:48:31",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha a relatora",
+     "ts": "0:48:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha; proclama aprovação por unanimidade",
+     "ts": "0:48:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:48:50",
+   "processo": "02501719/2024",
+   "interessado": "ANEEL (PCH São Domingos, rio Sapucaí, Miguelópolis e Guaíra/SP; Total Energy e Flor de Lótus)",
+   "assunto": "Solicitação de DRDH em nome da ANEEL para aproveitamento hidrelétrico da PCH São Domingos (8,3 MW)",
+   "tema": [
+    "outorga/DRDH",
+    "hidrelétrica (PCH)"
+   ],
+   "relator": "Leonardo Silva",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Emissão da DRDH conforme parecer técnico 71/2025; transformação em outorga condicionada a projeto básico atualizado. Antes do item, Leonardo Silva propôs esforço da ANA junto aos órgãos estaduais para evitar outorga de água subterrânea onde há rede pública de abastecimento.",
+   "votos": [
+    {
+     "diretor": "Leonardo Silva",
+     "voto": "relator, favorável à emissão",
+     "ts": "1:05:33",
+     "confianca": "alta",
+     "justificativa": "DRDH não confere direito de uso nem trata de questões ambientais; análises técnicas favoráveis"
+    },
+    {
+     "diretor": "Cristiane Battiston",
+     "voto": "voto favoravelmente, acompanha o relator",
+     "ts": "1:07:27",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Larissa Rêgo",
+     "voto": "favorável ao deferimento, acompanha o relator",
+     "ts": "1:07:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha o relator",
+     "ts": "1:07:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o relator",
+     "ts": "1:07:50",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:08:01",
+   "processo": "025021516225 (número como ouvido na legenda)",
+   "interessado": "Governo do Estado da Bahia, por meio da SEAGRI (Projeto de Irrigação de Paulo Afonso, UHE Paulo Afonso 4, rio São Francisco)",
+   "assunto": "Outorga de direito de uso de recursos hídricos para captação no espelho d'água da UHE Paulo Afonso 4, com finalidade de irrigação (cerca de 650 ha; 2.927,5 m3/h)",
+   "tema": [
+    "outorga",
+    "irrigação",
+    "inadimplência/cobrança pelo uso",
+    "regulação normativa (Res. ANA 236/2024)"
+   ],
+   "relator": "Larissa Rêgo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Defere a outorga após a SEAGRI quitar débitos e sair do cadastro de inadimplentes; recomenda à SRE propor na próxima reunião adequação do §6º do art. 7º da Res. ANA 236/2024 para vedar nova outorga a titular de outorga vencida inadimplente.",
+   "votos": [
+    {
+     "diretor": "Larissa Rêgo",
+     "voto": "relatora, defere a outorga",
+     "ts": "1:12:33",
+     "confianca": "alta",
+     "justificativa": "adimplência regularizada e manifestações técnicas; propõe ajuste normativo por coerência administrativa"
+    },
+    {
+     "diretor": "Leonardo Silva",
+     "voto": "acompanha a relatora",
+     "ts": "1:15:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Battiston",
+     "voto": "acompanha a relatora",
+     "ts": "1:15:18",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha a relatora",
+     "ts": "1:15:19",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha a relatora e as recomendações do voto",
+     "ts": "1:15:20",
+     "confianca": "media",
+     "justificativa": "na pauta, destacou a importância de avaliar a adimplência dos usuários"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:15:32",
+   "processo": "02502003619/2025",
+   "interessado": "Associação dos Usuários do Perímetro Irrigado de Tourão (Juazeiro/BA, rio São Francisco)",
+   "assunto": "Alteração de outorga de direito de uso de recursos hídricos para irrigação no Perímetro Irrigado de Tourão (área de 15.493,6 ha)",
+   "tema": [
+    "outorga",
+    "irrigação",
+    "cobrança pelo uso"
+   ],
+   "relator": "Leonardo Silva",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Alteração amplia a área irrigada mas reduz o volume anual captado, com superação da meta de eficiência de 75%; alerta para quitação de débitos de cobrança antes da renovação (vigência até 19/01/2027).",
+   "votos": [
+    {
+     "diretor": "Leonardo Silva",
+     "voto": "relator, favorável à alteração",
+     "ts": "1:19:42",
+     "confianca": "alta",
+     "justificativa": "maior eficiência no uso da água e parecer técnico 1576"
+    },
+    {
+     "diretor": "Cristiane Battiston",
+     "voto": "acompanha o relator",
+     "ts": "1:21:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Larissa Rêgo",
+     "voto": "acompanha o relator (voto não captado)",
+     "ts": "1:21:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha o relator (voto não captado)",
+     "ts": "1:21:56",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o relator",
+     "ts": "1:21:58",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:21:58",
+   "processo": "0250150/2024 (número como ouvido na legenda)",
+   "interessado": "Governo do Estado da Bahia, por meio da CERB (barragem de Morrinhos, rio Gavião, Piripá e Presidente Jânio Quadros/BA)",
+   "assunto": "Certificado de Avaliação da Sustentabilidade da Obra Hídrica (CERTOH) para a barragem de Morrinhos",
+   "tema": [
+    "CERTOH",
+    "segurança de barragens/obra hídrica",
+    "abastecimento público"
+   ],
+   "relator": "Larissa Rêgo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Documentação integral atendida; viabilidade jurídica atestada pela Procuradoria; barragem garante abastecimento a mais de 56 mil habitantes.",
+   "votos": [
+    {
+     "diretor": "Larissa Rêgo",
+     "voto": "relatora, favorável à emissão do certificado",
+     "ts": "1:25:23",
+     "confianca": "alta",
+     "justificativa": "atendimento da documentação e manifestações das áreas técnicas"
+    },
+    {
+     "diretor": "Leonardo Silva",
+     "voto": "favorável ao deferimento",
+     "ts": "1:26:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Battiston",
+     "voto": "acompanha a relatora (voto não captado)",
+     "ts": "1:26:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha a relatora (voto não captado)",
+     "ts": "1:26:21",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha a relatora",
+     "ts": "1:26:22",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:26:22",
+   "processo": "025015041/2022",
+   "interessado": "Superintendência de Operações e Eventos Críticos (SOE/SOI)",
+   "assunto": "Avaliação de resultado regulatório (ARR) das Resoluções ANA 140, 141 e 142/2022 do plano de contingência para recomposição dos reservatórios das bacias dos rios Paranaíba e Grande no período úmido 2022-2023",
+   "tema": [
+    "avaliação de resultado regulatório",
+    "operação de reservatórios",
+    "segurança hídrica",
+    "setor elétrico (ONS)"
+   ],
+   "relator": "Leonardo Silva",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Medidas efetivas nos quatro reservatórios (ganhos de 28 a 50% do volume útil, todos acima de 70%); Res. 142 (Jupiá e Porto Primavera) não pôde ser implementada; recomenda regras operativas perenes (Res. 193 e 194/2024 e proposta para Jupiá/Porto Primavera).",
+   "votos": [
+    {
+     "diretor": "Leonardo Silva",
+     "voto": "relator, aprova o relatório de ARR",
+     "ts": "1:37:25",
+     "confianca": "alta",
+     "justificativa": "atuação regulatória foi crucial na recomposição dos reservatórios"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o relator",
+     "ts": "1:41:00",
+     "confianca": "media",
+     "justificativa": "destacou a importância das medidas na crise hidroenergética e impacto em tarifas de energia"
+    },
+    {
+     "diretor": "Cristiane Battiston",
+     "voto": "acompanha o relator",
+     "ts": "1:40:23",
+     "confianca": "alta",
+     "justificativa": "parabenizou a equipe da SOI"
+    },
+    {
+     "diretor": "Larissa Rêgo",
+     "voto": "acompanha o relator",
+     "ts": "1:40:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ana Carolina Argolo",
+     "voto": "acompanha o relator",
+     "ts": "1:41:00",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processo e valores podem estar errados; Leonardo Góes foi mapeado para Leonardo Silva (nome da lista) e Ana Carolina Argulo para Ana Carolina Argolo.",
+  "Rótulos de falante {Christianne Dias} em 0:00:51 e 0:53:01 parecem erro de inferência (o primeiro é provavelmente a presidente; o segundo é o relato do Leonardo Silva); {Larissa Rêgo} em 0:44:14 é a presidente lendo a pauta.",
+  "Presidência da sessão inferida pelo contexto (Veronica citada nominalmente no item 7).",
+  "Vários votos de seguidores não aparecem na legenda (falas sobrepostas); atribuídos por ordem de chamada, confiança baixa ou média.",
+  "No item 1 o voto 'favoravelmente nos termos dos ajustes' pode ser de Cristiane ou Larissa; atribuições aproximadas."
+ ]
+}

@@ -1,0 +1,627 @@
+{
+ "meta": {
+  "video_id": "XsalpKlgYFA",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1191",
+  "data": "2026-10-02",
+  "formato": "presencial/híbrida (formato não explicitado)",
+  "presidente_da_sessao": "Artur Neto (Diretor-Geral)",
+  "diretores_presentes": [
+   "Artur Neto",
+   "Pietro Mendes",
+   "Symone Araújo",
+   "Daniel Maia",
+   "Fernando Moura"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Daniel Maia saiu após o item 9 (antes do almoço, cerca de 3:30) e esteve ausente na parte da tarde; no item 6 votou antecipadamente.",
+   "Itens numerados conforme a pauta falada (o DG chamou o segundo item de 'item três' por engano; a ordem real é 1, 2, 3...).",
+   "Item 6: Artur Neto pediu vista, Daniel Maia também sinalizou pedido de vista e retirou; Artur retirou o pedido e votou com ressalva.",
+   "Itens 13, 14 e item 1 da pauta reservada retirados de pauta para a RD de 9/10.",
+   "Item 9 (TRR Perim) foi votado antes do almoço, depois do item 6, e item 7 retornou após retirada da RD 1188."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:06",
+   "processo": "48610.227300/2025",
+   "interessado": "SDT",
+   "assunto": "Revisão da Resolução ANP 889/2022 (aquisição, processamento e acesso a dados técnicos de E&P): aprovação do relatório de posicionamento final sobre consulta e audiência públicas e da minuta final",
+   "tema": [
+    "regulação normativa (resolução, consulta e audiência públicas)",
+    "dados técnicos de E&P",
+    "hidrogênio natural / CCS / estocagem subterrânea de gás"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Regime próprio para aquisição de dados não exclusivos por perfuração de poços em áreas não contratadas, regime de consórcios (EAD líder), dispensa de autorização prévia para universidades/instituições de pesquisa, informe de operações de comercialização e comunicação ao titular de área adjacente; pedido de ampliação do prazo de sigilo (Petrobras, IBP) não acatado por ora, por falta de tempo de análise.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova a minuta e o relatório final",
+     "ts": "0:02:00",
+     "confianca": "alta",
+     "justificativa": "adequa a norma às novas competências da ANP (hidrogênio natural, CCS, estocagem subterrânea) e incorpora contribuições da consulta (39) e audiência (17)"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "0:06:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:07:20",
+     "confianca": "alta",
+     "justificativa": "destaca a proatividade da SDT ao incorporar as novas atribuições (CCS, hidrogênio)"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:08:29",
+     "confianca": "alta",
+     "justificativa": "cita as leis 14.948/2024, 14.993/2024 e 14.134/2021 e elogia a SDT"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator; proclama aprovado por unanimidade",
+     "ts": "0:10:34",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:11:28",
+   "processo": "48610.205330/2021",
+   "interessado": "SSO",
+   "assunto": "Aprovação da minuta de resolução e do aviso de nova consulta e audiência públicas sobre a revisão e consolidação da estrutura regulatória de segurança operacional na E&P (novo SGSO; ação 1.14 da agenda regulatória 2025/2026) e prorrogação da ação para 30/07/2027",
+   "tema": [
+    "regulação normativa (resolução, consulta e audiência públicas)",
+    "segurança operacional (SGSO)",
+    "agenda regulatória"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Consolida cinco regulamentos técnicos em um só (cerca de 524 requisitos); diagnóstico da prática de gestão 11 passa a poder ser feito por equipe independente da operação (não só terceira parte); positiva a delegação à SSO para suspender DSO; dispensa de nova permissão para empresas com o mesmo sistema de gestão; vacatio legis de 1 ano. Nova consulta/audiência de 90 dias e prorrogação do prazo da ação 1.14 de 26/02/2027 para 30/07/2027.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova nova consulta e audiência públicas (90 dias) e prorrogação da agenda",
+     "ts": "0:20:29",
+     "confianca": "alta",
+     "justificativa": "adota a apresentação da SSO como relatório; nova rodada decorre da quantidade e profundidade das contribuições (quase 1000 na primeira rodada)"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:23:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:23:39",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente a proposta",
+     "ts": "0:23:53",
+     "confianca": "alta",
+     "justificativa": "prazo de participação social, quase o dobro do legal, reflete a complexidade; elogia a continuidade e a evolução da minuta que relatou antes"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha; proclama aprovado por unanimidade",
+     "ts": "0:27:37",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:27:37",
+   "processo": "48610.002921/2016",
+   "interessado": "Norte Óleo Exploração e Produção S.A. (antiga UTC Óleo e Gás); SEP",
+   "assunto": "Requerimento administrativo de afastamento das sanções contratuais pelo descumprimento do primeiro período do PEM (11ª rodada) e suspensão da execução das garantias",
+   "tema": [
+    "fiscalização e sanções",
+    "contrato de concessão (11ª rodada)",
+    "garantias financeiras / seguro-garantia",
+    "decisão arbitral"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade dos votantes",
+   "resumo_voto": "Conhece o requerimento e nega provimento (contratos extintos em 2016; Res. 708/2017 não retroage; sentença arbitral do caso Nova Petróleo não vincula a ANP); determina à SEP que se abstenha de atos executivos sobre as garantias até manifestação da Procuradoria sobre as decisões judiciais vigentes.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, conhece e nega provimento; SEP não executa garantias até manifestação da PF",
+     "ts": "0:35:00",
+     "confianca": "alta",
+     "justificativa": "inadimplemento por falta de planejamento e diligência; contratos extintos antes da Res. 708/2017; decisão arbitral sem caráter vinculante; efeito suspensivo judicial impede execução por ora"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:36:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:36:28",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:36:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator e os pareceres da área técnica e da Procuradoria",
+     "ts": "0:36:43",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:36:43",
+   "processo": "48610.231215/2023",
+   "interessado": "SEP; Petrobras (50%), BP (50%), PPSA",
+   "assunto": "Revisão do Plano de Avaliação de Descoberta do poço 1-BRSA-1383-RJS (PAD Alto de Cabo Frio Central Noroeste), bloco Alto de Cabo Frio Central, contrato de partilha, com prorrogação da fase de exploração",
+   "tema": [
+    "exploração e produção",
+    "partilha de produção",
+    "plano de avaliação de descoberta",
+    "prorrogação de fase de exploração",
+    "bacia de Campos"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova revisão do PAD: inclusão da porção sul do bloco, novo compromisso firme de reprocessamento sísmico, dois compromissos contingentes de poços de extensão, pontos de decisão em 2027 e 2029, término das atividades em 22/08/2030 e prorrogação da fase de exploração até a inativação do PAD. Parecer SEP 127/2026 e PF 202/2026 sem óbices.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova a revisão do PAD e a prorrogação",
+     "ts": "0:44:50",
+     "confianca": "alta",
+     "justificativa": "conforme Res. 845/2021; resultados abaixo das expectativas não permitem concluir contra o potencial; cronograma compatível"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator, sem considerações",
+     "ts": "0:45:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:45:51",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:46:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "0:46:06",
+     "confianca": "alta",
+     "justificativa": "oportunidade de avançar em área adjacente de prospecto hoje não econômico isoladamente"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:46:06",
+   "processo": "48610.209702/2025",
+   "interessado": "SAG",
+   "assunto": "Atualização do conjunto de setores exploratórios da margem equatorial (plataforma continental estendida): novos setores, ajuste de três setores existentes e 501 novos blocos, classificados como nova fronteira",
+   "tema": [
+    "exploração e produção",
+    "margem equatorial",
+    "setores e blocos exploratórios",
+    "plataforma continental estendida (CLPC/Leplac)",
+    "oferta permanente"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a inclusão de novos setores (a relatora cita 11 na ementa e fala em 11/12 setores; número incerto na legenda), ajuste de SF-Z-AP4, SPAL-AP1 e SPAL-AP2, configuração de 501 blocos (cerca de 380 mil km2, lâmina d'água acima de 3.000 m) e classificação como nova fronteira exploratória. Natureza técnica e preparatória: não implica inclusão automática em oferta permanente, que depende de AAAS ou manifestação conjunta MME/MMA.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova",
+     "ts": "0:47:26",
+     "confianca": "alta",
+     "justificativa": "alinhado à política energética (Res. CNPE 10/2025) e à segurança energética; ressalva que a oferta segue rito próprio e depende da avaliação ambiental de área sedimentar ou manifestação conjunta MME/MMA, principal desafio"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:02:23",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a relatora",
+     "ts": "1:02:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora",
+     "ts": "1:02:46",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora; proclama aprovado por unanimidade",
+     "ts": "1:02:56",
+     "confianca": "media",
+     "justificativa": "destaca o trabalho do governo brasileiro na CLPC da ONU e o apoio da ANP, inclusive na margem sudeste"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:03:30",
+   "processo": "48610.209490/2025",
+   "interessado": "SIM; transportadoras Gasoeste (Gom), TSB, TBG, NTS e TAG",
+   "assunto": "Conclusão da segunda fase do plano de ação do ciclo tarifário 2026/2030 do transporte de gás natural: BRA de abertura e tratamento dos investimentos das cinco transportadoras (consultas públicas 3/2026 e 11/2026) e prosseguimento para a terceira fase",
+   "tema": [
+    "gás natural",
+    "tarifas de transporte",
+    "base regulatória de ativos (BRA)",
+    "método do capital recuperado (RCM)",
+    "consulta pública",
+    "revisão tarifária"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade dos votantes (Fernando Moura votou após retirada do pedido de vista; Artur Neto com ressalva)",
+   "resumo_voto": "Adota o RCM para os contratos legados (malha Sudeste NTS e malha Nordeste TAG), com saldos econômicos negativos (cerca de -R$1,4 bi e -R$128,8 mi) e parcela zero na BRA de abertura; aprova BRA/tratamento para TSB, Gasoeste, TBG (R$2,649 bi), NTS (Gasig R$163 mi) e TAG (Gasfor 2 R$874 mi); classificações aprovação, aprovação condicional, projeto contingente, glosa etc.; aprova respostas às consultas, declara concluída a segunda fase e aprova o plano de ação da terceira fase (RMP e tarifas até dezembro). Valores segundo legenda automática, sujeitos a erro.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova",
+     "ts": "1:05:37",
+     "confianca": "alta",
+     "justificativa": "BRA de abertura define capital prudente ainda não recuperado (art. 7, IV, Res. 991/2026); isonomia exige mesmos critérios de seleção, não o mesmo método; saldo negativo não gera BRA negativa nem crédito; cronograma da terceira fase muito apertado; preocupação com TBG e Acórdão TCU 727/2026"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator (voto antecipado)",
+     "ts": "2:16:23",
+     "confianca": "alta",
+     "justificativa": "preparado e confortável para votar após estudar o tema e reunir-se com os agentes; SIM analisou objetivamente cada contribuição; não estará no retorno de eventual vista"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator (votou depois da retirada do pedido de vista)",
+     "ts": "3:10:35",
+     "confianca": "alta",
+     "justificativa": "objeções dos agentes (retroatividade, isonomia, confiança legítima, ausência de AIR, taxas históricas) foram enfrentadas pela instrução; RCM não reabre pagamentos nem altera contratos legados"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator (voto longo)",
+     "ts": "2:22:11",
+     "confianca": "alta",
+     "justificativa": "relatora da Res. 991/2026; BRA não é a tarifa; não há hierarquia entre CHCI, CRN e RCM; CRN mede valor de reposição, não capital ainda não recuperado; evitar dupla remuneração; cita Banco Mundial, Comissão Europeia, Austrália e FERC"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "pede vista; depois retira o pedido e acompanha o relator com ressalva",
+     "ts": "2:15:05",
+     "confianca": "alta",
+     "justificativa": "ressalva: ao avaliar retrospectivamente a recuperação do capital, deveriam ser usados índices de correção condizentes com o contrato da época contratual, e não o IPCA na nominalização; cedeu pela colegialidade e urgência do cronograma",
+     "tom": "firme"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "3:25:52",
+   "processo": "48610.226/2025 (número parcial na legenda)",
+   "interessado": "Transporte de Petróleo Perim Ltda. (TRR); SDL",
+   "assunto": "Recurso administrativo contra decisão da SDL que revogou a autorização de TRR e a autorização de operação das instalações",
+   "tema": [
+    "abastecimento",
+    "TRR (transportador-revendedor-retalhista)",
+    "recurso administrativo",
+    "revogação de autorização",
+    "segurança operacional"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (recurso conhecido e desprovido)",
+   "resumo_voto": "Base sem operar há mais de 3 anos, indício de arrendamento sem comunicação, ausência de equipamentos de segurança e pendências de licença ambiental; histórico de quatro décadas sem acidentes não afasta a exigência permanente dos requisitos; empresa pode pedir nova autorização.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "3:26:22",
+     "confianca": "alta",
+     "justificativa": "acompanha SDL e Procuradoria; pendências envolvem segurança e conformidade operacional, não só formalidades"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:30:10",
+     "confianca": "media",
+     "justificativa": "atribuição pela ordem de chamada; legenda confunde nomes"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:30:19",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator, sem comentários",
+     "ts": "3:30:26",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator; proclama aprovado por unanimidade",
+     "ts": "3:30:32",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "3:31:44",
+   "processo": "48610.231723/2025",
+   "interessado": "Metagás Biogás e Energia S.A.; Ecourbis Ambiental; SBQ",
+   "assunto": "Autorização excepcional para fornecimento de biometano fora de especificação (PCS e índice de Wobbe) para frota de caminhões de coleta de resíduos em São Paulo, até 31/03/2027 (retorno após retirada de pauta da RD 1188)",
+   "tema": [
+    "biometano",
+    "especificação de combustíveis",
+    "autorização excepcional",
+    "distribuição e abastecimento"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade dos presentes (Daniel Maia ausente à tarde)",
+   "resumo_voto": "Autoriza em caráter excepcional e exclusivo o fornecimento até 31/03/2027, observados limites de PCS 34.000 kJ/m3 e Wobbe 45.000 kJ/m3 (região Norte), condicionado à obtenção das autorizações de instalação de abastecimento e de comercialização; determina à SDL analisar o pleito. Testes de 11.970 km sem falhas; nova unidade de purificação prevista para março de 2027; Res. ANP 1006 revogou a 886.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, autoriza em caráter excepcional e determina à SDL analisar o pleito",
+     "ts": "3:32:30",
+     "confianca": "alta",
+     "justificativa": "sem óbices técnicos (NT 4/2026 da SBQ); temporário até nova unidade de purificação; operação depende de autorizações de ponto de abastecimento e comercialização"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "3:41:19",
+     "confianca": "alta",
+     "justificativa": "preocupação em destravar autorizações excepcionais; nota técnica conjunta para procedimento transitório"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:42:07",
+     "confianca": "alta",
+     "justificativa": "defende regra transitória e priorizar a revisão da resolução de ponto de abastecimento, envelhecida para o biometano"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator; proclama aprovado por unanimidade dos presentes",
+     "ts": "3:42:48",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "3:42:48",
+   "processo": "48610.228541/2025",
+   "interessado": "Petrobras; SBQ",
+   "assunto": "Pedido de autorização especial (art. 11 da Res. ANP 982/2025) para flexibilizar o limite mínimo de metano (80%) e máximo de etano (15%) do gás natural da rota 3 processado na UTG de Itaboraí (Complexo Boaventura)",
+   "tema": [
+    "gás natural",
+    "especificação do gás",
+    "autorização especial",
+    "pré-sal",
+    "Itaboraí / Rota 3"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade dos presentes (pedido indeferido)",
+   "resumo_voto": "Indefere os pedidos: unidade tem capacidade técnica para atingir os limites; o gargalo é a destinação do etano; soluções (mix com gás de Cabiúnas, envio à REDUC) mitigam; solução estrutural (unidades de hidrogênio) prevista para 2S2028 a 2T2029; impactos do indeferimento administráveis; sem impossibilidade técnica exigida pelo art. 11.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, indefere",
+     "ts": "3:44:30",
+     "confianca": "alta",
+     "justificativa": "não há impossibilidade técnica de atendimento; acompanha a recomendação da SBQ"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:53:16",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator pelo indeferimento",
+     "ts": "3:53:27",
+     "confianca": "alta",
+     "justificativa": "capacidade técnica e solução estruturante até 2T2029; prazo pleiteado já exaurido (perda superveniente da finalidade); esclarece que a ANP não anui à reinjeção até 2029 e que gás não enquadrado deve ser informado a transportadores e usuários"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator e as áreas técnicas; proclama aprovado por unanimidade dos presentes",
+     "ts": "4:02:19",
+     "confianca": "alta",
+     "justificativa": "questionou a hipótese de reinjeção do gás até 2029 e aceitou os esclarecimentos"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "4:02:55",
+   "processo": "48610.2029/2026 (número parcial na legenda)",
+   "interessado": "Velox Distribuidora de Combustíveis Ltda.; SDL",
+   "assunto": "Recurso administrativo contra indeferimento de autorização para exercício da atividade de distribuidor de combustíveis líquidos (exceto aviação), Res. ANP 950/2023",
+   "tema": [
+    "distribuição de combustíveis",
+    "recurso administrativo",
+    "autorização de distribuidor",
+    "interesse público",
+    "base de tancagem (MS)"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade dos presentes (recurso conhecido e desprovido)",
+   "resumo_voto": "Mantém o indeferimento por falta de interesse público: empresa anteriormente revogada, usa base de tancagem que não opera (MS) para cumprir requisito da Res. 950, movimentação pouco aderente a distribuidora (vendas entre congêneres, poucos meses do ano); autorização é discricionária e precária; sem impedimento permanente a novo pedido. Procuradoria concordou. Nome da base (Guatemi) conforme legenda.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "4:14:16",
+     "confianca": "alta",
+     "justificativa": "adota a apresentação do coordenador Márcio Garcia (SDL); parecer 269/2026 da PF"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "4:15:34",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator, sem comentários",
+     "ts": "4:15:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator; proclama aprovado por unanimidade dos presentes",
+     "ts": "4:15:48",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "4:15:48",
+   "processo": "48610.217748/2025",
+   "interessado": "TEGÁS (Associação das Empresas de Transporte de Gás Natural por Gasoduto); TRSP; NTS; SIM",
+   "assunto": "Pedido de reconsideração da TEGÁS contra a Decisão de Diretoria 407/2026 (autorização de construção do ponto de recebimento do terminal de GNL de São Paulo e interconexão ao Gasan 1 em Cubatão)",
+   "tema": [
+    "gás natural",
+    "GNL / regaseificação",
+    "classificação de gasoduto (gasoduto de transporte x acessório)",
+    "pedido de reconsideração",
+    "Subida da Serra / ACO 3688 STF"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade dos presentes (reconsideração conhecida e desprovida)",
+   "resumo_voto": "Conhece o pedido (tempestivo, legitimidade pelo art. 58, III, da Lei 9.784/99) e nega provimento, mantendo a DD 407/2026: a autorização não revisa nem antecipa juízo sobre a classificação do gasoduto Subida da Serra nem sobre a ACO 3688; reclassificação do trecho de cerca de 8 km e notificação à EPE extrapolam o objeto; a própria recorrente declarou não se opor ao projeto.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "4:15:48",
+     "confianca": "alta",
+     "justificativa": "não há erro, omissão ou falta de motivação; questões poderiam ir por outros canais; economia processual; PF 272/2026 e DPD 10/2026 da SIM"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "4:37:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a relatora",
+     "ts": "4:37:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora; proclama aprovado por unanimidade dos presentes",
+     "ts": "4:37:22",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "4:37:22",
+   "processo": "48610.205614/2022",
+   "interessado": "Petrobras, Eneva e Braget (nome pela legenda); SIM",
+   "assunto": "Pedidos de reconsideração contra a Resolução ANP 1003/2026 (acesso negociado de terceiros a terminais de GNL)",
+   "tema": [
+    "gás natural",
+    "GNL / acesso de terceiros a terminais",
+    "pedido de reconsideração",
+    "regulação normativa"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade dos presentes (pedidos não conhecidos)",
+   "resumo_voto": "Não conhece os pedidos: ato normativo geral e abstrato não admite recurso (art. 19, III, do Regimento Interno; Lei 9.784/99; parecer PF). Instrução complementar não achou efeitos concretos adversos; preferência do proprietário, financiabilidade e segurança energética são riscos prospectivos. Prazos dos arts. 41, 42, 43 e 46 foram prorrogados na DD 710 de 29/09 em processo à parte (relator Daniel Maia).",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, não conhece e indefere os pedidos",
+     "ts": "4:37:59",
+     "confianca": "alta",
+     "justificativa": "resolução é ato geral e abstrato; sem evidência de dano; competência da ANP pela Lei do Gás e Decreto 10.712/2021"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "4:45:51",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "4:45:59",
+     "confianca": "alta",
+     "justificativa": "alerta que pedidos assim podem virar protelatórios; prorrogação dos prazos (DD 710/2026, circuito deliberativo) não contradiz o não conhecimento"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator; proclama aprovado por unanimidade dos presentes; encerra a sessão",
+     "ts": "4:49:04",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "13 e 14 da pauta e item 1 da pauta reservada (conteúdo não detalhado na transcrição)",
+   "relator": "Pietro Mendes",
+   "motivo": "retirados pelo relator para a próxima RD (9/10), evitando pedido de vista de Symone Araújo no item 13",
+   "ts": "4:02:55"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo parciais e nomes distorcidos (Simone/Symone Araújo, Artur Wats/Neto).",
+  "Nomes citados: Artur Neto (Diretor-Geral), Pietro Mendes, Symone Araújo, Daniel Maia, Fernando Moura; Raphael Moura aparece como rótulo de falante inferido, mas é o superintendente Rafael Moura de governança, não diretor.",
+  "No item 7 a ordem de chamada e a legenda (nomes trocados) tornam a atribuição de Pietro e Fernando aproximada.",
+  "Item 6: valores monetários e números de notas técnicas da legenda podem estar errados; ts do voto de Fernando e Artur no item 6 são do trecho principal.",
+  "Item 5: número de novos setores (11 ou 12) inconsistente na legenda.",
+  "Item 10: nome da base (Guatemi/MS) incerto.",
+  "Sem itens sigilosos nesta sessão; sessão reservada retirada."
+ ]
+}
