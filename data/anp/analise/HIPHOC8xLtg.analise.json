@@ -1,0 +1,60 @@
+{
+  "meta": {"video_id": "HIPHOC8xLtg", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1088", "data": "2022-05-12", "formato": "videoconferência",
+    "presidente_da_sessao": "Cláudio Jorge (Diretor-Geral substituto)",
+    "diretores_presentes": ["Cláudio Jorge", "Daniel Maia", "Fernando Moura"],
+    "ausentes": [],
+    "observacoes": ["Aprovadas as atas da 1087ª reunião e resoluções de circuitos deliberativos.", "3 itens deliberados (todos aprovados por 3 votos a 0) e 1 retirado de pauta (PA 275/2022).", "Nos agradecimentos finais, homenagem ao ex-ministro de Minas e Energia e boas-vindas ao novo ministro."]
+  },
+  "itens": [
+    {
+      "id": "2", "ts": "0:07:26",
+      "processo": "48610.206226/2020 (legenda incerta)", "interessado": "Superintendência de Desenvolvimento e Produção (SDP)",
+      "assunto": "Proposta de Ação 130/2022: minuta de resolução sobre definição e enquadramento de campos e acumulações de petróleo e gás natural de economicidade marginal ou produção marginal",
+      "tema": ["exploração e produção", "campos marginais", "regulação normativa (resolução)", "consulta e audiência pública"],
+      "relator": "Daniel Maia", "resultado": "aprovado por 3 votos a 0",
+      "resumo_voto": "Aprova a resolução após consulta e audiência públicas (nov/2021): critério passa a ser só a produção total do campo; inclusão da fase de exploração (comercialidade postergada) e de acumulações de águas profundas com alto teor de CO2; enquadramento de ofício para campos e por solicitação para acumulações; primeira análise em até 90 dias. Contribuições intempestivas de ABPIP e IBP já haviam sido analisadas. Trata só do enquadramento, não de incentivos. Parecer da Procuradoria sem óbices.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, aprova a resolução", "ts": "0:27:30", "justificativa": "critérios objetivos, alinhamento com resoluções do CNPE e programas de revitalização; parecer jurídico sem óbice", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha o relator", "ts": "0:27:57", "justificativa": "parabeniza a equipe da SDP pela apresentação objetiva", "confianca": "alta"},
+        {"diretor": "Cláudio Jorge", "voto": "acompanha o relator", "ts": "0:28:07", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:29:01",
+      "processo": "48610.2062xx/2020 (legenda incerta)", "interessado": "Superintendência de Desenvolvimento e Produção (SDP); Ministério de Minas e Energia",
+      "assunto": "Proposta de Ação 256/2022 (numeração incerta): relatório do grupo de trabalho para avaliar a implementação de eventuais incentivos a campos e acumulações de economicidade marginal; envio ao MME",
+      "tema": ["exploração e produção", "campos marginais", "incentivos", "royalties", "institucional / MME"],
+      "relator": "Daniel Maia", "resultado": "aprovado por 3 votos a 0",
+      "resumo_voto": "Considera concluídos os trabalhos do GT (Portaria 58/2021) e autoriza o envio do relatório ao MME para conhecimento. O relatório mapeia ações em andamento: prorrogação de prazo de contratos de concessão, revisão da Res. 17/2015 (plano de desenvolvimento), proposta de agenda para redução de royalties de campos marginais sem produção e AIR para os que já produzem, revisão da Res. 71/2014 (acervo de dados), novo regulamento de segurança operacional e revisão do regulamento de medição.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, aprova o envio do relatório", "ts": "0:34:10", "justificativa": "decorrência lógica do item anterior; levantamento inicial de incentivos que subsidiará a agência, o MME e o CNPE", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "de acordo com o relator", "ts": "0:36:56", "confianca": "alta"},
+        {"diretor": "Cláudio Jorge", "voto": "de acordo com o relator", "ts": "0:37:20", "justificativa": "parabeniza Daniel Maia e o grupo de trabalho", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:37:36",
+      "processo": "48610.2475x/2022 (legenda incerta)", "interessado": "Clicar F&A (legenda incerta), operadora dos campos de Lagoa Bonita e Fazenda São Jorge (bacia do Espírito Santo)",
+      "assunto": "Proposta de Ação 213/2022: anexação da área de desenvolvimento do campo de Lagoa Bonita ao campo de Fazenda São Jorge, com termo aditivo e resilição do contrato de Lagoa Bonita",
+      "tema": ["exploração e produção", "anexação de áreas / campos", "contrato de concessão", "bacia do Espírito Santo"],
+      "relator": "Daniel Maia", "resultado": "aprovado por 3 votos a 0",
+      "resumo_voto": "Aprova anexação (cerca de 4,5 km2) com base na Res. 38/2016: ganho de eficiência e economicidade, pequena acumulação, menor custo de gestão contratual; Procuradoria sem óbices, exigindo plano de desenvolvimento; será apresentada revisão do plano do campo Fazenda São Jorge. Sem participação especial devida.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, aprova a anexação", "ts": "0:41:00", "justificativa": "eficiência, economicidade e parecer jurídico sem óbices", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "de acordo com o relator", "ts": "0:42:19", "confianca": "alta"},
+        {"diretor": "Cláudio Jorge", "voto": "de acordo com o relator", "ts": "0:42:25", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "1", "ts": "0:05:05", "processo": "48610.2078x/2022 (legenda incerta)", "assunto": "Proposta de Ação 275/2022: tomada pública de contribuições sobre instrumentos regulatórios para os procedimentos de apuração da participação especial (SPG)", "motivo": "Retirada de pauta pelo Diretor-Geral substituto, com base no art. 32 §2º da IN 30/2020 (legenda), por necessidade de melhor instrução; sem objeção, 3 votos a 0 (Fernando Moura e Daniel Maia concordam).", "ts_votacao": "0:06:19"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros; números de processo e de proposta de ação incertos, valores e percentuais podem estar errados.",
+    "Presidente da sessão identificado pelo próprio texto: Cláudio Jorge, Diretor-Geral substituto; vota por último (confiança media).",
+    "ts de votos de seguidores aproximados (item 3: a ordem entre Fernando Moura e Cláudio Jorge inferida).",
+    "Nome da empresa do item 4 incerto na legenda (Clicar F&A?)."
+  ]
+}
