@@ -4,9 +4,9 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
-| 2026 | diretoria | 14 | 12 | 0 |
+| 2026 | diretoria | 14 | 14 | 0 |
 | 2025 | workshop | 1 | 0 | 0 |
-| 2025 | diretoria | 18 | 0 | 0 |
+| 2025 | diretoria | 18 | 10 | 0 |
 | 2025 | audiencia | 2 | 0 | 0 |
 | 2024 | workshop | 4 | 0 | 0 |
 | 2024 | diretoria | 5 | 0 | 0 |
@@ -44,3 +44,15 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2026-04-15 · 6ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · `FvftL02fGMI`
 - 2026-04-01 · 5ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · `QAI1uqLl1x4`
 - 2026-03-24 · 4ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · `cytBM8JPlIs`
+- 2026-02-11 · 2ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · `bwwLDMXS7y4`
+- 2026-01-28 · 1ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · `P23Ig88vx_k`
+- 2025-12-17 · 21ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `FGtp3TqBfgk`
+- 2025-12-10 · 20ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `TlrBdbdRIPI`
+- 2025-11-19 · 19ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `P1PCeUixPZA`
+- 2025-11-07 · 18ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `FzmDc4qkHpI`
+- 2025-10-29 · 17ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `N_DXK-9L7WY`
+- 2025-10-08 · 16ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `jW-lzFh8r4s`
+- 2025-09-24 · 15ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `66ruM-b-7Uk`
+- 2025-08-25 · 13ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `QrUn9HnMNZc`
+- 2025-08-14 · 12ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `Q0mIWcR3tns`
+- 2025-07-28 · 11ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `YzsOemkWC80`
