@@ -2,27 +2,15 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **461** · 2025/workshop: 1; 2025/diretoria: 8; 2025/audiencia: 2; 2024/workshop: 4; 2024/diretoria: 5; 2024/audiencia: 4; 2023/workshop: 2; 2023/diretoria: 29; 2023/audiencia: 2; 2022/diretoria: 43; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 47; 2020/diretoria: 32; 2019/diretoria: 76; 2019/audiencia: 8; 2018/diretoria: 19; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
+Total: **449** · 2025/workshop: 1; 2025/audiencia: 2; 2024/workshop: 4; 2024/diretoria: 1; 2024/audiencia: 4; 2023/workshop: 2; 2023/diretoria: 29; 2023/audiencia: 2; 2022/diretoria: 43; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 47; 2020/diretoria: 32; 2019/diretoria: 76; 2019/audiencia: 8; 2018/diretoria: 19; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
 
 - 2025-07-07 · audiencia · Diálogo sobre a Consulta Pública CMED 1/2025 · https://www.youtube.com/watch?v=fTejyNtgyjQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-06-30 · diretoria · 10ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · https://www.youtube.com/watch?v=v0VwIyZKOjg · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-06-04 · diretoria · 8ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · https://www.youtube.com/watch?v=UAWz4-aqMuY · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-05-14 · diretoria · 7ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · https://www.youtube.com/watch?v=Z7HOjvkwIL0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-05-01 · diretoria · 1ª Reunião Extraordinária Pública da Diretoria Colegiada - 2025 · https://www.youtube.com/watch?v=5wzlS3hUY7c · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-04-16 · diretoria · 6ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · https://www.youtube.com/watch?v=wVb8K1NkDgc · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-04-10 · diretoria · 5ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · https://www.youtube.com/watch?v=Sb7yP9vRhv8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-03-26 · diretoria · 4ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · https://www.youtube.com/watch?v=KlH1Km6FSAk · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-03-17 · diretoria · 3ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · https://www.youtube.com/watch?v=ZIYtheTTOJ4 · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-02-09 · audiencia · Audiência pública para discussão e atualização do marco regulatório de fitoteráp · https://www.youtube.com/watch?v=YQx8cy-SMzM · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-01-28 · workshop · Webinar - Exploring Topics from the Call for Proposals for the 1st Anvisa Sandbo · https://www.youtube.com/watch?v=A4VpBwmzRnY · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-12-11 · diretoria · Continuação da Reunião Pública da Dicol 23 · https://www.youtube.com/watch?v=fNVOqZopn_c · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-12-05 · audiencia · AUDIÊNCIA PÚBLICA MODERNIZAÇÃO DO REGIMENTO INTERNO · https://www.youtube.com/watch?v=PP4ktX4z4Zw · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-10-18 · audiencia · Audiência Publica · https://www.youtube.com/watch?v=1xatyvJyLQs · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-10-10 · diretoria · 19ª Reunião Ordinária Pública da Diretoria Colegiada - 2024 · https://www.youtube.com/watch?v=mg4Mt-eoy34 · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-06-27 · diretoria · 11ª Reunião Publica da Diretoria Colegiada da Anvisa 2024 · https://www.youtube.com/watch?v=uaoE27ipWPk · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-06-23 · workshop · Workshop “25 anos de Regulação de Medicamentos: Celebrando as Conquistas e Plane · https://www.youtube.com/watch?v=W280NyWYnvc · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-05-24 · audiencia · Webinar "Consulta Pública da revisão da RDC 09/2015, relativa a pesquisa clínica · https://www.youtube.com/watch?v=AJM0sXeE1Ic · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-05-06 · diretoria · Reservada - 18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - 202 · https://www.youtube.com/watch?v=H1-4deDSKGY · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-05-06 · diretoria · 2023 - 2ª Reunião Ordinária Pública da Diretoria Colegiada. - Sessão Reservada · https://www.youtube.com/watch?v=QUVXEFIoKAU · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-04-18 · workshop · Workshop Evidências de Mundo Real e Regulação Sanitária · https://www.youtube.com/watch?v=E-ShYyMsJDc · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-04-08 · audiencia · Farmacopeia Brasileira   Consulta Pública nº 1 233 e 1239, de 2024   Plantas Med · https://www.youtube.com/watch?v=uGnF2-RJb88 · **ainda não baixado (rodar a coleta no Mac)**

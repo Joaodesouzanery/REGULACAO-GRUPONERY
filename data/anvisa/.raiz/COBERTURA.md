@@ -6,10 +6,10 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 |---|---|---|---|---|
 | 2026 | diretoria | 14 | 14 | 0 |
 | 2025 | workshop | 1 | 0 | 0 |
-| 2025 | diretoria | 18 | 10 | 0 |
+| 2025 | diretoria | 18 | 18 | 0 |
 | 2025 | audiencia | 2 | 0 | 0 |
 | 2024 | workshop | 4 | 0 | 0 |
-| 2024 | diretoria | 5 | 0 | 0 |
+| 2024 | diretoria | 5 | 4 | 0 |
 | 2024 | audiencia | 4 | 0 | 0 |
 | 2023 | workshop | 2 | 0 | 0 |
 | 2023 | diretoria | 29 | 0 | 0 |
@@ -56,3 +56,15 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2025-08-25 · 13ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `QrUn9HnMNZc`
 - 2025-08-14 · 12ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `Q0mIWcR3tns`
 - 2025-07-28 · 11ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `YzsOemkWC80`
+- 2025-06-30 · 10ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `v0VwIyZKOjg`
+- 2025-06-04 · 8ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `UAWz4-aqMuY`
+- 2025-05-14 · 7ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `Z7HOjvkwIL0`
+- 2025-05-01 · 1ª Reunião Extraordinária Pública da Diretoria Colegiada - 2025 · `5wzlS3hUY7c`
+- 2025-04-16 · 6ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `wVb8K1NkDgc`
+- 2025-04-10 · 5ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `Sb7yP9vRhv8`
+- 2025-03-26 · 4ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `KlH1Km6FSAk`
+- 2025-03-17 · 3ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `ZIYtheTTOJ4`
+- 2024-12-11 · Continuação da Reunião Pública da Dicol 23 · `fNVOqZopn_c`
+- 2024-10-10 · 19ª Reunião Ordinária Pública da Diretoria Colegiada - 2024 · `mg4Mt-eoy34`
+- 2024-06-27 · 11ª Reunião Publica da Diretoria Colegiada da Anvisa 2024 · `uaoE27ipWPk`
+- 2024-05-06 · Reservada - 18ª Reunião Ordinária Pública da Diretoria Colegiada da An · `H1-4deDSKGY`
