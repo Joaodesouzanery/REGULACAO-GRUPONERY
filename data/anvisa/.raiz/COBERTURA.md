@@ -12,9 +12,9 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2024 | diretoria | 5 | 5 | 0 |
 | 2024 | audiencia | 4 | 0 | 0 |
 | 2023 | workshop | 2 | 0 | 0 |
-| 2023 | diretoria | 29 | 23 | 0 |
+| 2023 | diretoria | 29 | 24 | 0 |
 | 2023 | audiencia | 2 | 0 | 0 |
-| 2022 | diretoria | 43 | 0 | 0 |
+| 2022 | diretoria | 43 | 11 | 0 |
 | 2022 | audiencia | 1 | 0 | 0 |
 | 2021 | workshop | 1 | 0 | 0 |
 | 2021 | diretoria | 47 | 0 | 0 |
@@ -92,5 +92,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2023-01-23 · 2019 - Corte 30ª Reunião Ordinária Pública da Diretoria Colegiada da A · `Wgi-En1P1VU`
 - 2023-01-11 · 2022 -18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `wPXCXAoM54U`
 - 2023-01-11 · 2022 - 20ª Reunião Ordinária Pública da Diretoria Colegiada. sig · `BfW8MsXFgtQ`
+- 2023-01-11 · 2020 - Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `fIE3ajpiNc0`
+- 2022-12-23 · 2022 - 24ª Reunião Ordinária Pública da Diretoria Colegiada. · `CTr06bJ0RXw`
+- 2022-12-08 · 2022 - 23ª Reunião Ordinária Pública da Diretoria Colegiada. · `G13ndWvRUXs`
+- 2022-12-07 · 2022 - 23ª Reunião Ordinária Pública da Diretoria Colegiada. · `-wGEdWZIBAo`
+- 2022-12-07 · 2022 - 22ª Reunião Ordinária Pública da Diretoria Colegiada. · `ZH9eVgam5i8`
+- 2022-11-23 · 2022 - 22ª Reunião Ordinária Pública da Diretoria Colegiada. · `T3dlgY3aY2M`
+- 2022-11-23 · 2022 - 16ª Reunião Ordinária Pública da Diretoria Colegiada. · `0cSBb4cnfI8`
+- 2022-11-03 · 2022 - 15ª Reunião Ordinária Pública da Diretoria Colegiada. · `y3bRTo-bfO8`
+- 2022-10-26 · 2022 - 20ª Reunião Ordinária Pública da Diretoria Colegiada. · `wY-4pggnEN8`
+- 2022-10-26 · 2022 - 20ª Reunião Ordinária Pública da Diretoria Colegiada. · `g6rkAfBxM4U`
+- 2022-10-11 · 2022 - 19ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `oPP3bN1Mce0`
+- 2022-09-29 · 2022 - 14ª Reunião Extraordinária Pública da Diretoria Colegiada da An · `ZBVBzx5D5Cg`
 
-Vídeos sem legenda registrados: 1 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 5 (ver `data/sem_legenda.jsonl`).
