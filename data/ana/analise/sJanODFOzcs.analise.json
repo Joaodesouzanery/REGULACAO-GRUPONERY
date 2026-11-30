@@ -1,0 +1,63 @@
+{
+  "meta": {"video_id": "sJanODFOzcs", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "28 (extraordinária)", "data": "2024-06-20", "formato": "presencial/transmitida pelo YouTube",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente; inferido por mandato, não nomeada na legenda)",
+    "diretores_presentes": ["Veronica Sánchez", "Filipe Sampaio", "Marco Neves", "Marcelo Medeiros", "Ana Carolina Argolo"],
+    "ausentes": [],
+    "observacoes": ["Ata da 908ª reunião ordinária aprovada. Comunicados de Filipe Sampaio (1º Encontro Nacional de Contadores do setor de saneamento; webinar de drenagem em 21/06) e de Marco Neves (seminário da Política Nacional de Recursos Hídricos, MIDR).", "Sem pedido de sustentação oral. 3 itens deliberados, todos unânimes. O item 2 foi votado, e depois o presidente voltou a ele porque a relatora não havia lido o voto; os diretores reconfirmaram o voto."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:05:32",
+      "processo": "02100.176/2020", "interessado": "Semig Geração Camargos S.A.",
+      "assunto": "Alteração da outorga de direito de uso de recursos hídricos (extensão do prazo de validade, de 05/01/2046 para 03/01/2053) da UHE Camargos, Rio Grande, Itutinga (MG)",
+      "tema": ["outorga de direito de uso de recursos hídricos", "aproveitamento hidrelétrico", "UHE Camargos / Rio Grande (MG)"],
+      "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Pedido apenas de extensão do prazo da outorga 827/2020, em função do segundo termo aditivo ao contrato de concessão; áreas técnicas favoráveis, com atualização de referências normativas e usos consuntivos até 2053.",
+      "votos": [
+        {"diretor": "Filipe Sampaio", "voto": "relator, aprova", "ts": "0:12:10", "justificativa": "favorável com base nas manifestações das áreas competentes", "confianca": "alta"},
+        {"diretor": "Marco Neves", "voto": "acompanha o relator", "ts": "0:12:25", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "de acordo, acompanha o relator", "ts": "0:12:30", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "de acordo, acompanha o relator", "ts": "0:12:35", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "de acordo com o relator", "ts": "0:12:40", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:12:59",
+      "processo": "02501.004585/2023", "interessado": "ANA / Superintendência de Regulação de Serviços Hídricos e Segurança de Barragens",
+      "assunto": "Aprovação do Relatório de Segurança de Barragens 2023 (RSB 2023) e do texto de apresentação",
+      "tema": ["segurança de barragens", "relatório anual / transparência", "Política Nacional de Segurança de Barragens"],
+      "relator": "Ana Carolina Argolo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relatório consolida dados dos 32 órgãos fiscalizadores (5.943 barragens cadastradas em 2023, 271 prioritárias, 25 acidentes e 25 incidentes); relatora favorável ao relatório e ao texto de apresentação. Lançamento antecipado para 27/06.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relatora, aprova", "ts": "0:42:00", "justificativa": "processo instruído conforme normativos internos; aprova texto de apresentação e relatório, com pequenas alterações previamente repassadas aos gabinetes (voto lido após a rodada, em retorno ao item)", "confianca": "alta"},
+        {"diretor": "Marco Neves", "voto": "acompanha a relatora", "ts": "0:43:20", "justificativa": "sugeriu abordar com a CNA a capacitação sobre barramentos de irrigação e dessedentação animal, muito numerosos e de construção simplificada", "confianca": "alta"},
+        {"diretor": "Marcelo Medeiros", "voto": "de acordo, acompanha a relatora", "ts": "0:43:25", "justificativa": "ressaltou o esforço da ANA (superintendência própria, capacitações, evolução do sistema com dados da ANM a pedido do TCU) e a preocupação de refletir isso nos fiscalizadores estaduais", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "de acordo, aprova", "ts": "0:43:35", "justificativa": "destacou a importância estratégica do relatório para transparência e aperfeiçoamento da gestão; informou lançamento em 27/06", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "de acordo, aprova", "ts": "0:44:00", "justificativa": "relatório aprimorado em 13 anos da política; ainda há passos para cadastro homogêneo e decisões de alocação de recursos", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:36:30",
+      "processo": "02501.005560/2023", "interessado": "Superintendência de Fiscalização (SFI)",
+      "assunto": "Meio de participação social (consulta pública) sobre a minuta de alteração da Resolução ANA 24/2020 (procedimentos de fiscalização do uso de recursos hídricos e da segurança de barragens), em razão das Leis 14.026/2020 e 14.066/2020",
+      "tema": ["regulação normativa", "consulta pública", "fiscalização e sanções", "agenda regulatória (itens 6.1 e 6.2)", "dosimetria de multa"],
+      "relator": "Marcelo Medeiros", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Autoriza consulta pública da minuta consolidada após consulta interna (13 contribuições, pequenas alterações); item 6.2 da agenda atendido e 6.1 parcialmente, com prazo postergado para 2027 (dosimetria, consultoria, FGV).",
+      "votos": [
+        {"diretor": "Marcelo Medeiros", "voto": "relator, aprova consulta pública", "ts": "0:42:00", "justificativa": "consulta interna reduziu discricionariedade e tornou a proposta mais objetiva", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha, com proposta de que o ato seja disponibilizado em forma unificada/consolidada na consulta", "ts": "0:41:28", "justificativa": "facilitar contribuições da sociedade", "confianca": "media"},
+        {"diretor": "Marco Neves", "voto": "acompanha o relator", "ts": "0:42:15", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:42:20", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:42:25", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeada na legenda: atribuído a Veronica Sánchez (Diretora-Presidente em jun/2024 pelo mandatos.json), confiança media.",
+    "ts de votos de seguidores e do item 3 são aproximados; o voto da relatora do item 2 foi lido depois, em retorno ao item.",
+    "Numeração do processo 1 transcrita da legenda (021001 76/2020), possivelmente 02100.000176/2020; nomes e números de normas podem estar errados na legenda automática."
+  ]
+}

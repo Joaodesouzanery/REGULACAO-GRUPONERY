@@ -1,0 +1,77 @@
+{
+  "meta": {"video_id": "o2oQlDcNtaA", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "911", "data": "2024-07-15", "formato": "presencial e remoto (Ana Carolina Argolo participou remotamente)",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente)",
+    "diretores_presentes": ["Veronica Sánchez", "Marco Neves", "Nazareno Araújo", "Ana Carolina Argolo"],
+    "ausentes": [],
+    "observacoes": ["Ata da 910ª reunião (1º/07) aprovada sem ressalvas.", "Marco Neves agradeceu a passagem como diretor interino até a sexta-feira anterior (término do mandato do titular); Nazareno Araújo assume como diretor interino.", "4 itens deliberados, todos de relatoria de Marco Neves, todos aprovados por unanimidade dos presentes; sem extrapauta nem sustentação oral."]
+  },
+  "itens": [
+    {
+      "id": "DLB 1", "ts": "0:02:53",
+      "processo": "02501.001378/2022", "interessado": "Secretaria de Estado de Agricultura, Pecuária e Abastecimento de Goiás",
+      "assunto": "Alteração de outorga de direito de uso de recursos hídricos de domínio da União, captação no Lago do Brito para irrigação (963 ha, arroz), São Miguel do Araguaia/GO, vigência até 03/04/2034",
+      "tema": ["outorga", "irrigação", "recursos hídricos"],
+      "relator": "Marco Neves", "resultado": "aprovado por unanimidade dos presentes",
+      "resumo_voto": "Alteração trata-se na prática de nova outorga: passa a duas safras de arroz (sem soja, melancia e abóbora), área praticamente igual (963 ha), volume anual maior e vazão de 0,31 para 0,41 L/s/ha. Parecer técnico 864/2024 da SRE; comprometimento coletivo máximo de 12,5%, há disponibilidade. Vai à Diretoria por vazão instantânea acima de 9.000 m3/h (Resolução 98/2024).",
+      "votos": [
+        {"diretor": "Marco Neves", "voto": "relator, aprova a alteração da outorga", "ts": "0:11:58", "justificativa": "área técnica atestou compatibilidade e disponibilidade hídrica; ajustes aceitos pelo usuário", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha o relator", "ts": "0:12:28", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:12:30", "justificativa": "de acordo com a alteração solicitada", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha (proclama aprovação por unanimidade)", "ts": "0:12:46", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "DLB 2", "ts": "0:12:57",
+      "processo": "02501.003924/2022", "interessado": "Agência Nacional de Energia Elétrica (ANEEL) - PCH Maria Beatriz (antiga PCH Assungui 2B)",
+      "assunto": "Declaração de reserva de disponibilidade hídrica (DRDH) para a PCH Maria Beatriz, Rio Assungui, Rio Branco do Sul/PR",
+      "tema": ["declaração de reserva de disponibilidade hídrica", "geração hidrelétrica (PCH)", "usos múltiplos", "assoreamento", "condicionantes"],
+      "relator": "Marco Neves", "resultado": "aprovado por unanimidade dos presentes, com alteração do inciso 8 do art. 2º e inclusão de listagem de localidades e infraestruturas afetadas",
+      "resumo_voto": "Renovação de DRDH vencida em 2023, projeto inalterado; PCH a fio d'água, 12 MW, vazão mínima de 5,16 m3/s no enchimento (11 a 34 dias); remanso de 9,9 km; condicionantes de realocação ou proteção de áreas urbanas (TR 50 anos) e infraestruturas (TR 100 anos). Relator alterou o inciso 8 (assoreamento) para considerar todos os usos, conforme Res. CNRH 37/2024. Diretores Nazareno e Ana Carolina questionaram a destinação das condicionantes (licenciamento ambiental, resolução conjunta ANA/IBAMA) e pediram listar as infraestruturas já identificadas; relator acatou.",
+      "votos": [
+        {"diretor": "Marco Neves", "voto": "relator, aprova a DRDH com alteração do inciso 8", "ts": "0:46:00", "justificativa": "assoreamento deve ser acompanhado para todos os usos, não só geração; empreendedor deve internalizar custos de realocação ou proteção antes do licenciamento", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "voto com o relator, condicionado à inclusão da listagem", "ts": "0:47:35", "justificativa": "pediu clareza na condicionante, listando infraestruturas e localidades da mancha de inundação para exame no licenciamento", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "voto com o relator", "ts": "0:47:43", "justificativa": "dúvida sobre a quem se dirige a condicionante (órgão licenciador x ANEEL); apoiou a listagem", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha (proclama aprovação por unanimidade)", "ts": "0:48:02", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "DLB 3", "ts": "0:48:07",
+      "processo": "02501.050722/2023 (número parcialmente legível na legenda)", "interessado": "União, por intermédio do Ministério da Integração e do Desenvolvimento Regional (MIDR)",
+      "assunto": "Outorga preventiva de uso de recursos hídricos, captação na UHE Boa Esperança (estação de bombeamento Norte, Etapa 2 do Projeto Público de Irrigação Platôs de Guadalupe), 6.757 ha, Guadalupe/PI",
+      "tema": ["outorga preventiva", "irrigação", "PPI / concessão", "recursos hídricos"],
+      "relator": "Marco Neves", "resultado": "aprovado por unanimidade dos presentes",
+      "resumo_voto": "Projeto qualificado no PPI, leilão estimado para dezembro de 2024; vigência de 3 anos; parecer técnico 632/2024; vazão máxima 30.12 (legenda) e comprometimento coletivo de 12,3 a 17,4%, com folga. Ana Carolina lembrou que pedido anterior (2016) foi negado por falta de perspectiva de implantação, e que a qualificação como prioritária muda o cenário.",
+      "votos": [
+        {"diretor": "Marco Neves", "voto": "relator, aprova a outorga preventiva", "ts": "0:59:20", "justificativa": "demandas compatíveis, disponibilidade hídrica, horizonte factível com leilão previsto", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha o relator", "ts": "0:59:36", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:59:39", "justificativa": "projeto prioritário no PPI desde 2021", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha (proclama aprovação por unanimidade)", "ts": "0:59:50", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "DLB 4", "ts": "0:59:56",
+      "processo": "02501.000537/2024", "interessado": "União, por intermédio do MIDR",
+      "assunto": "Outorga preventiva de uso de recursos hídricos, captação na UHE Boa Esperança (estação de bombeamento Sul, Etapa 2 do PPI Platôs de Guadalupe), 3.837 ha, Guadalupe/PI",
+      "tema": ["outorga preventiva", "irrigação", "PPI / concessão", "recursos hídricos"],
+      "relator": "Marco Neves", "resultado": "aprovado por unanimidade dos presentes",
+      "resumo_voto": "Mesmo relato do item anterior, mudando apenas a estação de bombeamento (Sul) e a área (3.837 ha).",
+      "votos": [
+        {"diretor": "Marco Neves", "voto": "relator, aprova a outorga preventiva", "ts": "1:00:55", "justificativa": "mesmos fundamentos do item anterior", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "voto com o relator", "ts": "1:01:20", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "voto com o relator", "ts": "1:01:25", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha (proclama aprovação por unanimidade)", "ts": "1:01:44", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: números de processo, áreas e vazões podem estar errados (ex.: processo do DLB 3 e vazão máxima).",
+    "A presidente da sessão (Veronica Sánchez, tratada como «diretora Presidente Verônica» na fala do relator) não vota explicitamente: proclama o resultado; voto atribuído por inferência, confiança media.",
+    "A legenda marca como falantes possíveis «Larissa Rêgo» e outros, mas a sessão tem apenas Veronica Sánchez, Marco Neves, Nazareno Araújo e Ana Carolina Argolo (esta remota); Larissa Rêgo não foi considerada.",
+    "O título do vídeo traz 15/07/2024 (marcador 2024-07-16 é data de publicação); data da reunião 15/07/2024.",
+    "Marco Neves e Nazareno Araújo atuam como diretores interinos; nome «diretor iros» citado na abertura (diretor interino anterior) não identificado.",
+    "Minutos de votos de seguidores são aproximados."
+  ]
+}

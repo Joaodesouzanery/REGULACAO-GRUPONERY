@@ -1,0 +1,389 @@
+{
+ "meta": {
+  "video_id": "iyrLrQbRFTU",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:09); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1158",
+  "data": "2025-04-24",
+  "formato": "reunião de diretoria colegiada (transmitida)",
+  "presidente_da_sessao": "Patricia Baran (Diretora-Geral interina)",
+  "diretores_presentes": [
+   "Patricia Baran",
+   "Symone Araújo",
+   "Daniel Maia",
+   "Fernando Moura"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "8 itens deliberados, todos aprovados por 4 votos a 0.",
+   "Boas-vindas ao novo procurador-geral Fabrício Braga e homenagens, ao final, ao servidor Carlos Orlando (aposentado)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:10:20",
+   "processo": "48610.218565/2020-41",
+   "interessado": "Superintendência de Dados Técnicos (SDT)",
+   "assunto": "Revisão da Seção 3 do Capítulo 3 da Resolução ANP 880/2022 (dados digitais de poço) e do padrão ANP-8 (testes de formação e de longa duração); aprovação do relatório final da CP/AP 5/2024",
+   "tema": [
+    "regulação normativa (resolução, consulta pública)",
+    "exploração e produção",
+    "dados técnicos de poço",
+    "simplificação regulatória"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "Relator adota a apresentação da SDT como relatório; aprova relatório final e tabela de controle de alterações da Consulta/Audiência Pública 5/2024 e a minuta de revisão. Consolida sete padrões técnicos em uma resolução, reduz reprovação de dados e backlog de avaliação da SDT.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:29:22",
+     "justificativa": "adota apresentação como relatório; destaca ganho de simplificação e redução do estoque de análises pendentes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:31:00",
+     "justificativa": "esforço de simplificação normativa; reduz retrabalho e burocracia interna",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:32:09",
+     "justificativa": "norma mais acessível e simples sem abrir mão da regulação; dados chegavam com 20 a 25% de erros",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha o relator",
+     "ts": "0:37:05",
+     "justificativa": "entrega à sociedade: simplificação, menor custo regulatório, flexibilização de exigências",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:38:17",
+   "processo": "48610.225848/2022-10",
+   "interessado": "BW Offshore (concessionária do campo de Maromba)",
+   "assunto": "Resultado da análise do Plano de Desenvolvimento (PD) de Maromba, Bacia de Campos; reprovação da revisão do PD",
+   "tema": [
+    "exploração e produção",
+    "plano de desenvolvimento",
+    "descumprimento contratual",
+    "retomada de produção (Res. CNPE 5/2022)"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "Reprova a revisão do PD de Maromba apresentada em 31/08/2022 (desatualizado após sucessivas mudanças de projeto e adiamentos) e determina à SDP notificar o operador para restabelecer a produção em 12 meses (Res. CNPE 5/2022). Diverge da área técnica ao não fixar nova data para novo PD. SDP também abriu processo sobre perda de eficácia da prorrogação contratual. Sem parecer da Procuradoria (sem controvérsia jurídica).",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, reprova o PD",
+     "ts": "0:45:03",
+     "justificativa": "descumprimento dos compromissos de investimento e produção; não cabe fixar novo prazo; aplica art. 3º da Res. CNPE 5/2022",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:45:50",
+     "justificativa": "inadimplemento contratual (cláusula 9.3); defende incluir redução de royalties para campos de economicidade marginal na agenda regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:48:54",
+     "justificativa": "medida proporcional; empresa apresentou versões diferentes; faz sentido não fixar novo limite",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha o relator",
+     "ts": "0:52:06",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:52:17",
+   "processo": "48610 (número incompleto na legenda)",
+   "interessado": "3R RNCE S.A. (3R Potiguar; campo de Carcará, Bacia Potiguar)",
+   "assunto": "Solicitação de prazo adicional à Res. CNPE 5/2022 para retomada da produção do campo de Carcará",
+   "tema": [
+    "exploração e produção",
+    "retomada de produção (Res. CNPE 5/2022)",
+    "medição da produção"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "Prorroga o prazo de retomada da produção para até 20 dias após a emissão da autorização dos sistemas de medição pelo núcleo de fiscalização da medição (NFP); empresa foi diligente e o atraso depende de prazos internos da ANP.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova prorrogação",
+     "ts": "0:55:30",
+     "justificativa": "empresa diligente; operador não controla prazos internos da agência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator, com ressalva",
+     "ts": "0:56:56",
+     "justificativa": "razoável pelos prazos do NFP; reforça que o contrato (cláusula 10.9) já veda paralisação sem aprovação da ANP e que a agência deve fazer cumprir contratos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:00:33",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha o relator",
+     "ts": "1:00:47",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:00:55",
+   "processo": "48610.230735/2029-0 (número incompleto na legenda)",
+   "interessado": "Petrobras",
+   "assunto": "Aprovação de garantias financeiras de descomissionamento: 26 termos para assegurar obrigações de descomissionamento (127 campos de produção)",
+   "tema": [
+    "descomissionamento",
+    "garantias financeiras (Res. ANP 854/2021)",
+    "exploração e produção",
+    "Petrobras"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "Aprova os 26 termos de garantia de 2024 (valor acumulado de cerca de R$ 2 bilhões segundo a legenda; confirmar), equivalentes a cerca de 19% do patrimônio líquido (limite de 30%); ajustes pendentes em Berbigão/Sururu e anexações de áreas a serem feitos na próxima atualização anual. Sem consulta à Procuradoria (análise técnica).",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "1:02:00",
+     "justificativa": "Petrobras assegurou 100% do valor atribuído pelo MAP 2024; garantias dentro do limite de 30% do patrimônio líquido",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:07:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:07:33",
+     "justificativa": "destaca a importância da decisão: 26 instrumentos, 127 campos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha o relator",
+     "ts": "1:08:09",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:08:18",
+   "processo": "48610.218740/2019-7 (número incompleto na legenda)",
+   "interessado": "Petrobras (campo de Tartaruga Verde, Bacia de Campos)",
+   "assunto": "Devolução parcial da área do campo de Tartaruga Verde; resilição parcial do contrato de concessão",
+   "tema": [
+    "exploração e produção",
+    "devolução de área",
+    "resilição contratual",
+    "Petrobras"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "Aprova a resilição parcial do contrato e a assinatura do termo; Petrobras mantém porção nordeste (novo ring fence) para estudo de viabilidade com marco de decisão em dezembro de 2025; áreas devolvidas sem instalações passíveis de abandono; SSM sem óbice; Procuradoria sem óbice (parecer 310/2024).",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "1:12:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:13:09",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:13:13",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha o relator",
+     "ts": "1:13:20",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:13:26",
+   "processo": "48610.20756/2022-5 (número incompleto na legenda)",
+   "interessado": "Petróleo (Petróia) Óleo e Gás Ltda. e Tecnograss (blocos REC-T-109 e REC-T-120, 14ª Rodada)",
+   "assunto": "Pedido de prorrogação da fase de exploração dos contratos dos blocos REC-T-109 e REC-T-120; indeferido",
+   "tema": [
+    "exploração e produção",
+    "prorrogação de fase exploratória",
+    "14ª Rodada",
+    "Bacia do Recôncavo"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por 4 votos a 0 (indeferimento do pleito)",
+   "resumo_voto": "Indefere a prorrogação: PEM já cumprido; duas prorrogações já concedidas (27 meses, com fim em 29/04/2025) cobrem a pandemia; Procuradoria (parecer 92/2025) não vê fundamento contratual nem caso fortuito/força maior.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, indefere",
+     "ts": "1:16:30",
+     "justificativa": "sem fundamento contratual nem força maior; prorrogações anteriores já cobriram dificuldades da covid",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:17:52",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:17:59",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha o relator",
+     "ts": "1:18:07",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:18:17",
+   "processo": "48610.226994/2024-16",
+   "interessado": "Superintendência de Tecnologia e Meio Ambiente (STM)",
+   "assunto": "Enquadramento de projetos de PD&I relacionados ao armazenamento geológico de CO2 (Res. ANP 918/2023); publicidade da Nota Técnica 3/2024",
+   "tema": [
+    "PD&I",
+    "captura e armazenamento de carbono (CCS/CCUS)",
+    "regulação normativa",
+    "descarbonização",
+    "transição energética"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "Em vez de aprovar a nota técnica ou editar súmula (Procuradoria entendeu que alteraria a norma), dá publicidade à NT 3/2024 e anexos e orienta a STM a avaliar os aprimoramentos regulatórios na revisão da Res. 918/2023 (agenda regulatória), sem prejuízo de soluções caso a caso. Matéria já retirada de pauta pelo relator em 14/11/2024.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "1:24:00",
+     "justificativa": "regulação clara e previsível; nota técnica reflete decisões já tomadas em casos concretos; mudanças via rito regulatório",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:43:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:44:05",
+     "justificativa": "solução prudente; lastro para revisão da Res. 918 na agenda 2025-2026 e para regulação experimental/sandbox; relevância após a Lei do Combustível do Futuro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha o relator",
+     "ts": "1:49:58",
+     "justificativa": "cumprimenta a condução e o relato",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:50:16",
+   "processo": "48610.238392/2023-21",
+   "interessado": "Gás Verde S.A. (fornecimento de biometano à L'Oréal Brasil; transporte pela Urca)",
+   "assunto": "Pedido de autorização excepcional para comercialização de biometano comprimido (GNC) para abastecimento da frota da L'Oréal em centro de distribuição; aprovação de termo de compromisso autorizativo",
+   "tema": [
+    "biometano / gás natural",
+    "abastecimento",
+    "autorização excepcional / regulação experimental",
+    "descarbonização"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "Aprova o termo de compromisso autorizativo (vigência de 24 meses, critérios de segurança da SIM/SPC, universo de clientes restrito) e autoriza usar seus requisitos técnicos como paradigma; na sessão ajusta o item 2 para que a análise de pleitos futuros semelhantes volte à diretoria colegiada em vez de delegação à SDL.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "2:03:45",
+     "justificativa": "soluções experimentais para tecnologias novas e descarbonização; caso como paradigma, com deliberação da diretoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:06:38",
+     "justificativa": "regulação experimental/sandbox; normativo em elaboração com a SGE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:10:30",
+     "justificativa": "elogia o ajuste que mantém os casos na diretoria; tratar semelhantes como semelhantes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha o relator",
+     "ts": "2:15:59",
+     "justificativa": "pede que as áreas encaminhem entendimentos de competência (GNL, GNC, GNV) para a instrução normativa de competências",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números de processos incompletos ou errados (itens 3 a 6); valor de garantias do item 4 pode estar errado.",
+  "Legenda grafa Simone/Simôia para Symone Araújo e Patrícia Barã para Patricia Baran.",
+  "Presidente da sessão: a legenda diz diretora-geral interina Patrícia Baran; voto dela atribuído na ordem final, confiança alta pela fala direta.",
+  "Minutos de votos de quem apenas acompanha o relator são aproximados.",
+  "Item 6: nome da operadora na legenda é Petróia/Petróleo; não identificado com certeza (provável Petrolia?), por isso mantido como dito."
+ ]
+}
