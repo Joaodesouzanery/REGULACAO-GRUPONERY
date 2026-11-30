@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **354** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/audiencia: 4; 2025/workshop: 2; 2025/diretoria: 1; 2024/workshop: 5; 2024/audiencia: 2; 2023/workshop: 12; 2023/audiencia: 2; 2022/workshop: 1; 2022/diretoria: 1; 2022/audiencia: 2; 2021/workshop: 1; 2021/diretoria: 1; 2020/workshop: 4; 2020/diretoria: 1; 2020/audiencia: 2; 2019/workshop: 3; 2019/diretoria: 2; 2019/audiencia: 5; 2018/workshop: 15; 2018/diretoria: 17; 2018/audiencia: 5; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
+Total: **342** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/audiencia: 4; 2025/workshop: 2; 2025/diretoria: 1; 2024/workshop: 5; 2024/audiencia: 2; 2023/workshop: 12; 2023/audiencia: 2; 2022/workshop: 1; 2022/diretoria: 1; 2022/audiencia: 2; 2021/workshop: 1; 2021/diretoria: 1; 2020/workshop: 4; 2020/diretoria: 1; 2020/audiencia: 2; 2019/workshop: 3; 2019/diretoria: 2; 2019/audiencia: 5; 2018/workshop: 15; 2018/diretoria: 5; 2018/audiencia: 5; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
 
 - 2026-12-03 · diretoria · 960ª Reunião do Conselho Diretor, de 03/12/2026 · https://www.youtube.com/watch?v=6SUZmxE4seM · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-11-26 · audiencia · Public Hearing | Public Consultation No. 37/2026 – 6 GHz Band Licensing · https://www.youtube.com/watch?v=wVTBXJanqvU · **ainda não baixado (rodar a coleta no Mac)**
@@ -78,23 +78,11 @@ Total: **354** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2026/a
 - 2018-10-04 · workshop · Workshop Banda Larga via Satélite: Oportunidades e Desafios · https://www.youtube.com/watch?v=iupS2_fOHLA · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-10-03 · workshop · IV Workshop de Competição | O Novo Ecossistema Digital: A Sustentabilidade Dos M · https://www.youtube.com/watch?v=a3OtpZdULPk · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-10-03 · workshop · IV Workshop de Competição | O Novo Ecossistema Digital: A Sustentabilidade Dos M · https://www.youtube.com/watch?v=GWKU5nk3iFA · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-20 · diretoria · 858ª Reunião do Conselho Diretor, de 20/09/2018 · https://www.youtube.com/watch?v=K9szJKOJpnI · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-09-11 · audiencia · PERT | 4ª Audiência Pública sobre o Plano Estrutural de Redes de Telecomunicaçõe · https://www.youtube.com/watch?v=_c2d5-TqPks · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-09-05 · audiencia · PERT | 3ª Audiência Pública sobre o Plano Estrutural de Redes de Telecomunicaçõe · https://www.youtube.com/watch?v=nVUb0Z4-50w · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-09-04 · audiencia · PERT | 2ª Audiência Pública sobre o Plano Estrutural de Redes de Telecomunicaçõe · https://www.youtube.com/watch?v=5unNZYXkjTY · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-08-23 · diretoria · 857ª Reunião do Conselho Diretor, de 23/08/2018 · https://www.youtube.com/watch?v=kuTkIRoIT1c · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-08-09 · diretoria · 856ª Reunião do Conselho Diretor, de 09/08/2018 · https://www.youtube.com/watch?v=nE5nVUPg1lU · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-08-03 · audiencia · PERT | 1ª Audiência Pública sobre o Plano Estrutural de Redes de Telecomunicaçõe · https://www.youtube.com/watch?v=K2TxD-MbpBA · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-07-26 · diretoria · 855ª Reunião do Conselho Diretor, de 26/07/2018 · https://www.youtube.com/watch?v=8YMMS8EFHi0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-07-12 · diretoria · 854ª Reunião do Conselho Diretor, de 12/07/2018 · https://www.youtube.com/watch?v=0QtWlFanves · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-06-28 · diretoria · 853ª Reunião do Conselho Diretor, de 28/06/2018 · https://www.youtube.com/watch?v=fgIdNjw6krE · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-06-14 · workshop · Workshop Novo Modelo de Qualidade dos Serviços de Telecomunicações | Abertura · https://www.youtube.com/watch?v=inZbFman0yM · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-06-07 · diretoria · 852ª Reunião do Conselho Diretor, de 07/06/2018 · https://www.youtube.com/watch?v=3hdYVo6jiaQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-17 · diretoria · 851ª Reunião do Conselho Diretor, de 17/05/2018 · https://www.youtube.com/watch?v=o2RGm6uU5jE · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-03 · diretoria · 850ª Reunião do Conselho Diretor, de 03/05/2018 · https://www.youtube.com/watch?v=RCSgExIo3WM · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-04-25 · diretoria · 849ª Reunião do Conselho Diretor, de 25/04/2018 · https://www.youtube.com/watch?v=PrrAjYsIuvk · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-04-19 · diretoria · 848ª Reunião do Conselho Diretor, de 19/04/2018 · https://www.youtube.com/watch?v=2dayumFY85w · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-04-05 · diretoria · 847ª Reunião do Conselho Diretor, de 05/04/2018 · https://www.youtube.com/watch?v=PCceHezXiIM · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-03-23 · workshop · Workshop Novo Modelo de Qualidade dos Serviços de Telecomunicações no Brasil · https://www.youtube.com/watch?v=nyVZAkTEH8c · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-03-22 · diretoria · 846ª Reunião do Conselho Diretor, de 22/03/2018 · https://www.youtube.com/watch?v=fQNGSqbc7sg · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-03-08 · diretoria · 845ª Reunião do Conselho Diretor, de 08/03/2018 · https://www.youtube.com/watch?v=zT9gDQD5DJM · **ainda não baixado (rodar a coleta no Mac)**

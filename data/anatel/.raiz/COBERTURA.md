@@ -28,7 +28,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | diretoria | 17 | 15 | 0 |
 | 2019 | audiencia | 5 | 0 | 0 |
 | 2018 | workshop | 15 | 0 | 0 |
-| 2018 | diretoria | 23 | 6 | 0 |
+| 2018 | diretoria | 23 | 18 | 0 |
 | 2018 | audiencia | 5 | 0 | 0 |
 | 2017 | diretoria | 24 | 0 | 0 |
 | 2017 | audiencia | 4 | 0 | 0 |
@@ -166,5 +166,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-11-01 · 861ª Reunião do Conselho Diretor, de 01/11/2018 · `SofSAAqZ9uE`
 - 2018-10-25 · 860ª Reunião do Conselho Diretor, de 25/10/2018 · `NCDMS-7vyCI`
 - 2018-10-04 · 859ª Reunião do Conselho Diretor, de 04/10/2018 · `QwOcHvnENio`
+- 2018-09-20 · 858ª Reunião do Conselho Diretor, de 20/09/2018 · `K9szJKOJpnI`
+- 2018-08-23 · 857ª Reunião do Conselho Diretor, de 23/08/2018 · `kuTkIRoIT1c`
+- 2018-08-09 · 856ª Reunião do Conselho Diretor, de 09/08/2018 · `nE5nVUPg1lU`
+- 2018-07-26 · 855ª Reunião do Conselho Diretor, de 26/07/2018 · `8YMMS8EFHi0`
+- 2018-07-12 · 854ª Reunião do Conselho Diretor, de 12/07/2018 · `0QtWlFanves`
+- 2018-06-28 · 853ª Reunião do Conselho Diretor, de 28/06/2018 · `fgIdNjw6krE`
+- 2018-06-07 · 852ª Reunião do Conselho Diretor, de 07/06/2018 · `3hdYVo6jiaQ`
+- 2018-05-17 · 851ª Reunião do Conselho Diretor, de 17/05/2018 · `o2RGm6uU5jE`
+- 2018-05-03 · 850ª Reunião do Conselho Diretor, de 03/05/2018 · `RCSgExIo3WM`
+- 2018-04-25 · 849ª Reunião do Conselho Diretor, de 25/04/2018 · `PrrAjYsIuvk`
+- 2018-04-19 · 848ª Reunião do Conselho Diretor, de 19/04/2018 · `2dayumFY85w`
+- 2018-04-05 · 847ª Reunião do Conselho Diretor, de 05/04/2018 · `PCceHezXiIM`
 
 Vídeos sem legenda registrados: 6 (ver `data/sem_legenda.jsonl`).
