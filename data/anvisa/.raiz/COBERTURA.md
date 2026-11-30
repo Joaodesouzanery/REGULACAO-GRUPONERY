@@ -17,7 +17,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2022 | diretoria | 43 | 43 | 0 |
 | 2022 | audiencia | 1 | 0 | 0 |
 | 2021 | workshop | 1 | 0 | 0 |
-| 2021 | diretoria | 47 | 4 | 0 |
+| 2021 | diretoria | 47 | 16 | 0 |
 | 2020 | diretoria | 32 | 0 | 0 |
 | 2019 | diretoria | 76 | 0 | 0 |
 | 2019 | audiencia | 8 | 0 | 0 |
@@ -140,5 +140,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2021-12-21 · 2021 - 25ª Reunião Ordinária Pública  da Diretoria Colegiada da Anvisa · `sq0co8Bck3E`
 - 2021-12-17 · 2021 - 25ª Reunião Ordinária Pública  da Diretoria Colegiada da Anvisa · `1hITeIy1kYo`
 - 2021-12-08 · 2021 - 19ª Reunião extraordinária Pública da Diretoria Colegiada da An · `VdFVTMRNIrE`
+- 2021-12-08 · 2021 - 19ª Reunião Extraordinária Pública  da Diretoria Colegiada da A · `k7L2IY0HJ8M`
+- 2021-12-01 · 2021 - 24ª Reunião Ordinária Pública  da Diretoria Colegiada da Anvisa · `3kNM8pbFkXs`
+- 2021-11-25 · 2021 - 23ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `CfV622pBaPk`
+- 2021-11-25 · 2021 - 23ª Reunião Ordinária Pública  da Diretoria Colegiada da Anvisa · `by0YqNuIWgg`
+- 2021-11-24 · 2021 - 18ª Reunião Extraordinária Pública  da Diretoria Colegiada da A · `sOueayywHV0`
+- 2021-11-22 · 2021 -  22ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `bOLO8a-b7kk`
+- 2021-11-10 · 2021 - 22ª Reunião Ordinária Pública  da Diretoria Colegiada da Anvisa · `d8N_GgfDIig`
+- 2021-10-29 · 2021 - 17ª Reunião Extraordinária Pública  da Diretoria Colegiada da A · `zMB5UF1KbDs`
+- 2021-10-27 · 2021 - 21ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `mEcJu541x0A`
+- 2021-10-14 · 2021 - 20ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `3nX-yDvghHA`
+- 2021-09-29 · 2021 - 19ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `Q-kkGJHn7Xc`
+- 2021-09-15 · 2021 - 18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `z3qhxsNwNyc`
 
 Vídeos sem legenda registrados: 5 (ver `data/sem_legenda.jsonl`).
