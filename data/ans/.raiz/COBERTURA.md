@@ -13,10 +13,10 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2025 | audiencia | 13 | 0 | 0 |
 | 2024 | diretoria | 30 | 30 | 0 |
 | 2024 | audiencia | 9 | 0 | 0 |
-| 2023 | diretoria | 22 | 11 | 0 |
+| 2023 | diretoria | 22 | 22 | 0 |
 | 2023 | audiencia | 14 | 0 | 0 |
 | 2022 | workshop | 2 | 0 | 0 |
-| 2022 | diretoria | 36 | 0 | 0 |
+| 2022 | diretoria | 36 | 1 | 0 |
 | 2022 | audiencia | 9 | 0 | 0 |
 | 2021 | diretoria | 29 | 0 | 0 |
 | 2021 | audiencia | 3 | 0 | 0 |
@@ -118,5 +118,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2023-08-31 · 7ª Reunião Extraordinária da Diretoria Colegiada · `btzlh6bM7j4`
 - 2023-08-08 · 6ª Reunião Extraordinária de Diretoria Colegiada · `sTHR-vKkkVk`
 - 2023-07-25 · 592ª Reunião da Diretoria Colegiada · `FzGqwx8JJH4`
+- 2023-07-03 · 591ª Reunião da Diretoria Colegiada · `QlGELPMhx6s`
+- 2023-06-12 · 590ª Reunião da Diretoria Colegiada · `eM2Q9FEexzk`
+- 2023-05-27 · 3ª Reunião Extraordinária da DICOL · `PkyfyfZAg8c`
+- 2023-05-23 · 589ª Reunião da Diretoria Colegiada - DICOL · `EXQ4W9xX4E8`
+- 2023-05-03 · 588ª Reunião da Diretoria Colegiada · `Tk-Lcp6foKQ`
+- 2023-04-10 · 587ª DICOL · `pSsd4WGWHTQ`
+- 2023-03-31 · 1ª Reunião Extraordinária da Diretoria Colegiada · `IE-dcS8jEFg`
+- 2023-03-20 · 586ª Reunião da Diretoria Colegiada · `qyrqKbOpM40`
+- 2023-02-27 · 585ª Reunião da Diretoria Colegiada · `4VGIUPPUHs0`
+- 2023-02-06 · 584ª Reunião da Diretoria Colegiada · `CodOa1j_j0c`
+- 2023-01-16 · 583ª Reunião da Diretoria Colegiada · `mkPmAX8E-zw`
+- 2022-12-19 · 22ª Reunião Extraordinária da Diretoria Colegiada · `0dgHMISQohg`
 
 Vídeos sem legenda registrados: 1 (ver `data/sem_legenda.jsonl`).
