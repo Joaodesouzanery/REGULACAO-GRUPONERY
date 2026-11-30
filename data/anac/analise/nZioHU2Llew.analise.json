@@ -1,0 +1,54 @@
+{
+  "meta": {"video_id": "nZioHU2Llew", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "17", "data": "2022-10-18", "formato": "presencial/transmitida (não explícito)",
+    "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente substituto)",
+    "diretores_presentes": ["Tiago Pereira", "Luiz Ricardo", "Benevides"],
+    "ausentes": ["Juliano Noman", "Catanant"],
+    "observacoes": ["17ª Reunião Deliberativa de 2022; início às 15h e encerramento às 15h18.", "Ausência justificada do Diretor-Presidente Juliano Noman e do diretor Ricardo Catanant; Tiago Pereira presidiu como substituto.", "3 itens na pauta: 1 retirado de pauta e 2 consultas públicas aprovadas por unanimidade."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:03:15",
+      "processo": "", "interessado": "Kleber Ayres Bonfim",
+      "assunto": "Recurso administrativo contra decisão de primeira instância em julgamento de auto de infração",
+      "tema": ["fiscalização e sanções", "recursos administrativos"],
+      "relator": "Tiago Pereira", "resultado": "retirado de pauta",
+      "resumo_voto": "O relator solicitou a retirada de pauta com pedido de renovação do prazo de relatoria.",
+      "votos": []
+    },
+    {
+      "id": "2", "ts": "0:03:34",
+      "processo": "", "interessado": "Superintendência de Pessoal da Aviação Civil (SPL)",
+      "assunto": "Proposta de emenda ao RBAC 141 (centros de instrução de aviação civil): aproveitamento de estudos e experiência prévia na transferência de alunos entre CIAC (seção 141.77); consulta pública de 45 dias; dispensa de AIR (Decreto 10.411/2020)",
+      "tema": ["regulação normativa", "consulta pública", "RBAC 141", "centros de instrução", "segurança operacional"],
+      "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Instaurar consulta pública de 45 dias; pede à SPL ações de boas práticas (guias, webinários, vigilância continuada) e atenção aos itens 2.3 e 2.4 do voto.",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "relator, aprova", "ts": "0:08:00", "justificativa": "Racionaliza limites da regulação atual; CIAC de origem já certificados com MIP e programa aprovados; exige ações de boas práticas da área técnica para não prejudicar a formação dos alunos.", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:09:44", "justificativa": "Ratifica a importância das ações de boas práticas e a análise caso a caso pelo CIAC receptor, sem esquecer a segurança; iniciativa inovadora em prol do setor.", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:10:24", "justificativa": "Vota com o relator, ressaltando os pontos do presidente substituto e de Luiz Ricardo.", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:10:45",
+      "processo": "", "interessado": "Superintendência de Operações (SPO)",
+      "assunto": "Proposta de revisão do RBAC 121: treinamento de prevenção e recuperação de perda de controle de aeronave (UPRT) para pilotos de linha aérea; consulta pública de 45 dias",
+      "tema": ["regulação normativa", "consulta pública", "RBAC 121", "segurança operacional", "empresas aéreas", "treinamento de pilotos"],
+      "relator": "Luiz Ricardo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Instaurar consulta pública de 45 dias; pede que a SPO, na versão final, contemple o procedimento para operadores que, ao fim da transição, não consigam cumprir por falta de simuladores qualificados (item 2.9).",
+      "votos": [
+        {"diretor": "Luiz Ricardo", "voto": "relator, aprova", "ts": "0:12:30", "justificativa": "Alinhado à missão de segurança da ANAC; cita acidentes de perda de controle (2009, Air France 447) e recomendações do CENIPA; ponto de atenção para frota sem simuladores qualificados.", "confianca": "alta"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:17:50", "justificativa": "Destaca a qualidade do voto e a necessidade de observação pela SPO.", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:18:00", "justificativa": "Vota com o relator.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": ["Item 1: recurso administrativo de Kleber Ayres Bonfim (auto de infração), retirado a pedido do relator Tiago Pereira com renovação de prazo."],
+  "limites_da_analise": [
+    "Nenhum número de processo foi dito na leitura da pauta.",
+    "O diretor chamado «Rogério» na legenda foi identificado como Benevides (Rogério Benevides Carvalho, conforme mandatos.json); inferência com confiança média.",
+    "Tiago Pereira presidiu como Diretor-Presidente substituto (explícito na fala); voto dele no item 3 vem por último, ts aproximado.",
+    "ts dos votos de quem acompanha são aproximados; a legenda erra nomes e siglas (ex.: URBS 141 = RBAC 141)."
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "meta": {"video_id": "ltg1VMan1cA", "fonte": "legenda automática do YouTube; falantes não marcados no texto (só um marcador de tempo); ts obtidos por busca de frases em transcricoes/ltg1VMan1cA.json; ts de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1125", "data": "2023-10-26", "formato": "videoconferência/híbrido (diretoria colegiada)",
+    "presidente_da_sessao": "Saboia (Diretor-Geral Rodolfo Saboia)",
+    "diretores_presentes": ["Saboia", "Symone Araújo", "Daniel Maia", "Fernando Moura"],
+    "ausentes": [],
+    "observacoes": ["Locutor lê o número como 115 e 1024ª reunião; o título do vídeo diz 1125.", "4 itens regulatórios (2 retirados a pedido de vista) e 2 itens administrativos aprovados por 4 votos.", "Comunicados finais: diesel verde (lacuna na Res. 58/2014), decisão judicial de Uberlândia sobre delivery e bandeira branca, fórum internacional de reguladores offshore, seminário de GLP (Daniel Maia); congresso ABAR e iniciativa Brasil sem Misoginia (Symone Araújo)."]
+  },
+  "itens": [
+    {
+      "id": "R1", "ts": "0:06:00",
+      "processo": "48610.211420/2022 (número lido com ruído)", "interessado": "SDL",
+      "assunto": "Minuta de resolução que altera as Resoluções ANP 777/2019 e 857/2021 e regulamenta a importação de biodiesel",
+      "tema": ["regulação normativa", "biodiesel", "importação"],
+      "relator": "Daniel Maia", "resultado": "retirado de pauta por pedido de vista de Fernando Moura",
+      "resumo_voto": "Antes do relato, Fernando Moura pediu vista com base no regimento para aprofundar o entendimento da matéria; o Diretor-Geral retirou o item.",
+      "votos": [
+        {"diretor": "Fernando Moura", "voto": "pede vista", "ts": "0:06:30", "justificativa": "Pediu vista para aprofundar um pouco mais o entendimento sobre a matéria.", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "R2", "ts": "0:06:46",
+      "processo": "48610.203053/2021", "interessado": "SBQ",
+      "assunto": "Revisão da Resolução ANP 758/2018: certificação da produção eficiente de biocombustíveis e credenciamento de firmas inspetoras no RenovaBio; consulta pública (45 dias), audiência pública e relatório de AIR",
+      "tema": ["regulação normativa", "consulta pública", "AIR", "RenovaBio", "biocombustíveis", "firmas inspetoras", "sanções"],
+      "relator": "Fernando Moura", "resultado": "aprovado por unanimidade (4 votos)", "unanime": true,
+      "resumo_voto": "Aprova consulta pública por 45 dias e audiência pública sobre a minuta revisora da Res. 758/2018 e o respectivo relatório de AIR (rastreabilidade da cadeia de custódia, revisão de sanções, requisitos de credenciamento, novas unidades produtoras, habilitação de produtor estrangeiro e certificação de importador).",
+      "votos": [
+        {"diretor": "Fernando Moura", "voto": "relator, aprova", "ts": "0:07:00", "justificativa": "Propõe aprovar a consulta e audiência públicas e o relatório de AIR; destaca ampla participação social e acatamento das recomendações da Procuradoria.", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "0:14:35", "justificativa": "Parabeniza o relator; destaca a consolidação em uma única norma e a retirada de comandos regulatórios de informes técnicos para a resolução.", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "0:18:30", "justificativa": "Destaca rastreabilidade (integração ao mercado de carbono), revisão de sanções, novas unidades produtoras e certificação de importador; fala em ciclo regulatório completo.", "confianca": "media"},
+        {"diretor": "Saboia", "voto": "acompanha o relator", "ts": "0:24:42", "justificativa": "Acompanha na integralidade o voto do relator.", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "R3", "ts": "0:24:49",
+      "processo": "48610.206795/2023", "interessado": "SDP; concessionário do campo de Carmópolis (Carmo Energy, citada)",
+      "assunto": "Resultado da análise de revisão do plano de desenvolvimento da prorrogação contratual da fase de produção do campo de Carmópolis (Bacia de Sergipe)",
+      "tema": ["exploração e produção", "prorrogação contratual", "plano de desenvolvimento", "Carmópolis"],
+      "relator": "Fernando Moura", "resultado": "retirado de pauta por pedido de vista de Daniel Maia",
+      "resumo_voto": "Daniel Maia pediu vista para entender o que já foi investido em 2023 e o desenvolvimento do campo desde a cessão da Petrobras (dez/2022); relator não viu problema.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "pede vista", "ts": "0:25:30", "justificativa": "Quer analisar com calma a prorrogação e entender o que foi feito em 2023 frente ao investimento estimado de cerca de R$ 2 bilhões entre 2023 e 2029; sem urgência para o relator.", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "R4", "ts": "0:26:52",
+      "processo": "48610.2546/2023 (número lido com ruído)", "interessado": "GNR Fortaleza Valorização de Biogás Ltda; Companhia de Gás do Ceará (Cegás); SBQ",
+      "assunto": "Autorização especial para projeto piloto de 6 meses de comercialização de biometano fora da especificação (IW e PCS) à Cegás",
+      "tema": ["biometano", "projeto piloto", "sandbox regulatório", "especificação de qualidade", "gás natural", "autorização especial"],
+      "relator": "Fernando Moura", "resultado": "aprovado por unanimidade (4 votos)", "unanime": true,
+      "resumo_voto": "Aprova projeto piloto de 6 meses e a comercialização do biometano à Cegás, com monitoramento da mistura no citygate e intertravamento que corta o biometano em caso de não conformidade. Superintendente Carlos Orlando (SBQ) apresentou a proposta.",
+      "votos": [
+        {"diretor": "Fernando Moura", "voto": "relator, aprova", "ts": "0:27:03", "justificativa": "Piloto permitirá avaliar a segurança do arranjo e subsidiar revisão da Res. 886/2022 sem prejuízo ao consumidor.", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "0:51:56", "justificativa": "Vê o piloto como sandbox regulatório; sugere canal aberto na SBQ para contribuições de consumidores e alerta para a necessidade de laboratórios de gás no CPT.", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "0:58:30", "justificativa": "Elogia o sandbox como segunda experiência da agência, destaca a proteção ao consumidor e apoia laboratórios de gás no CPT.", "confianca": "media"},
+        {"diretor": "Saboia", "voto": "acompanha o relator", "ts": "1:04:00", "justificativa": "Acompanha o voto do relator.", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "A1", "ts": "1:04:28",
+      "processo": "48610.224170/2021", "interessado": "SGA",
+      "assunto": "Alteração da Instrução Normativa ANP 10/2022 (diárias e passagens, uso do SCDP; prazo mínimo e viagens terrestres)",
+      "tema": ["institucional", "administrativo", "diárias e passagens", "simplificação administrativa"],
+      "relator": "Saboia", "resultado": "aprovado por unanimidade (4 votos), com complemento proposto por Daniel Maia", "unanime": true,
+      "resumo_voto": "Aprova a alteração da IN 10/2022; incorpora a proposta de Daniel Maia de novo parágrafo no art. 7º permitindo que diretores subdelegem aos chefes de gabinete ou assessores a análise de conveniência e oportunidade dos pedidos.",
+      "votos": [
+        {"diretor": "Saboia", "voto": "relator, aprova", "ts": "1:04:40", "justificativa": "Prazo de 15 dias dificultava fiscalizações urgentes da SFI; PGF favorável após ajustes.", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "aprova, com complemento", "ts": "1:08:00", "justificativa": "Propõe positivar a prática de delegar a conveniência e oportunidade a chefes de gabinete e assessores, em linha com a simplificação administrativa.", "confianca": "media"},
+        {"diretor": "Fernando Moura", "voto": "acompanha o relator", "ts": "1:13:22", "justificativa": "Positiva uma prática já em andamento; acompanha com a contribuição de Daniel Maia.", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "1:13:50", "justificativa": "Acompanha a proposta original e a complementação de Daniel Maia.", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "A2", "ts": "1:14:19",
+      "processo": "48610.26014/2023 (número lido com ruído)", "interessado": "Diretoria 2; STM",
+      "assunto": "Alteração do Regimento Interno (art. 113-A, Portaria 265/2020): competência sobre a cláusula de PD&I (credenciamento de instituições, autorização prévia de projetos e consulta de enquadramento) passa à Diretoria Colegiada",
+      "tema": ["institucional", "regimento interno", "PD&I", "cláusula de pesquisa e desenvolvimento", "competências"],
+      "relator": "Daniel Maia", "resultado": "aprovado por unanimidade (4 votos)", "unanime": true,
+      "resumo_voto": "Realoca à Diretoria Colegiada, instruída pela STM, as decisões sobre credenciamento, autorização de projetos e enquadramento de mérito da cláusula de PD&I (obrigação de R$ 4,4 bilhões em 2022); decisão estratégica, sem mudar regras de aplicação.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, aprova", "ts": "1:14:30", "justificativa": "Diretoria colegiada não dá orientação estratégica sobre vultosos recursos de PD&I; só 10% dos projetos passam por autorização prévia, mas com volume relevante; mecanismos de circuito deliberativo e referendo garantem agilidade.", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha o relator", "ts": "1:38:23", "justificativa": "Parabeniza o relator; julga conveniente e oportuno trazer parte das decisões ao colegiado e pretende fazer exercício análogo nas áreas que supervisiona.", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "1:41:05", "justificativa": "Diretoria Colegiada é instância máxima e deve exercer papel estratégico; cita relevância do PRH para Norte e Nordeste e a margem equatorial; admite experimentar e depois discernir o que é estratégico.", "confianca": "alta"},
+        {"diretor": "Saboia", "voto": "acompanha o relator", "ts": "1:50:39", "justificativa": "Acompanha o voto do relator.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "R1", "motivo": "pedido de vista de Fernando Moura (biodiesel, importação)"},
+    {"id": "R3", "motivo": "pedido de vista de Daniel Maia (Carmópolis)"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática: o texto não traz falantes marcados (apenas um marcador inicial); nomes, números de processo e valores podem estar errados.",
+    "Ts de R2, R4, A1 e A2 para quem só acompanha o relator são aproximados (confiança media).",
+    "Presidente da sessão: o Diretor-Geral Rodolfo Saboia se identifica na abertura; nome canônico da lista: Saboia. Symone Araújo aparece como Simone na legenda.",
+    "Número da reunião: falado como 115, título do vídeo 1125.",
+    "Comunicados finais (diesel verde, decisão judicial de Uberlândia, IFR offshore, seminário de GLP, ABAR, Brasil sem Misoginia) não são itens deliberativos e não geram votos."
+  ]
+}

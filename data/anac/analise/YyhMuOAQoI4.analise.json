@@ -1,0 +1,467 @@
+{
+ "meta": {
+  "video_id": "YyhMuOAQoI4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "9",
+  "data": "2023-06-08",
+  "formato": "presencial/híbrido (não informado)",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Luiz Ricardo",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "9ª Reunião Deliberativa 2023; a abertura cita 7 de junho, enquanto a data do vídeo é 2023-06-08 (mantida a do vídeo).",
+   "8 itens de pauta mais 4 extrapauta."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:07:24",
+   "processo": "(não identificado)",
+   "interessado": "Superintendência de Padrões Operacionais; operadores aeroagrícolas",
+   "assunto": "Proposta de emenda ao RBAC 137 (aviação agrícola) e revisão da PSY/ANAC; voto-vista de Tiago Pereira (relator Luiz Ricardo; tema 13 da agenda regulatória 2021/2022)",
+   "tema": [
+    "regulação normativa (RBAC)",
+    "segurança operacional / SGSO",
+    "aviação agrícola"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade (voto-vista acolhido)",
+   "resumo_voto": "Vista de Tiago Pereira: o requisito 137.215 já traz mecanismos de gerenciamento de risco suficientes para substituir o SGSO nos operadores agrícolas; troca SGSO por «mecanismos de gerenciamento de risco» na recomendação 3.3.1, ajusta a 3.3.2 para escalabilidade proporcional ao porte e risco, inclui sanção no apêndice B e prioriza promoção de boas práticas antes de sanção. Relator e demais acompanham o voto-vista.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "voto-vista: aprova a proposta com ajustes (mecanismos de gerenciamento de risco em vez de SGSO obrigatório)",
+     "ts": "0:08:30",
+     "confianca": "alta",
+     "justificativa": "SGSO puramente burocrático para o segmento; escalabilidade proporcional ao risco; sanção como último recurso"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator: acompanha o voto-vista",
+     "ts": "0:13:30",
+     "confianca": "alta",
+     "justificativa": "parabeniza a construção do voto-vista; reforça a promoção da cultura de segurança"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha (aprova)",
+     "ts": "0:15:43",
+     "confianca": "alta",
+     "justificativa": "segurança operacional mantida na plenitude, com ferramentas escaladas e adaptadas"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:17:30",
+     "confianca": "media",
+     "justificativa": "operadores mais maduros podem continuar adotando SGSO como prática recomendada"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:18:47",
+   "processo": "(não identificado)",
+   "interessado": "Superintendência de Regulação Econômica de Aeroportos; distribuidoras de combustível; empresas aéreas; aeroportos de Guarulhos e Galeão",
+   "assunto": "Alteração das Resoluções 302/2014 (locação e remuneração de áreas aeroportuárias; acesso a parques de abastecimento de aeronaves) e 116/2009; voto-vista de Tiago Pereira (tema 15 da agenda regulatória; vista coletiva com Catanant)",
+   "tema": [
+    "aeroportos: regulação econômica / áreas aeroportuárias",
+    "combustíveis de aviação / facilidades essenciais",
+    "aeroportos delegados",
+    "regulação normativa (resolução)"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade (voto-vista acolhido); destaque de Benevides apenas sobre o parágrafo único do art. 1º-B, vencido na redação",
+   "resumo_voto": "Regime diferenciado de livre acesso para as infraestruturas essenciais de abastecimento de Guarulhos e Galeão; entes delegatários podem adotar critérios distintos desde que motivados, com interesse público e consulta prévia aos usuários; ANAC mantém supervisão por ameaça (parágrafo único do art. 1º-B). Benevides, relator, pedia retirar o parágrafo único por entender que a competência da ANAC já existe; ficou vencido nesse ponto de redação, sem divergência de mérito.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator: acompanha o voto-vista, mas diverge quanto ao parágrafo único do art. 1º-B",
+     "ts": "0:37:00",
+     "confianca": "alta",
+     "justificativa": "a supervisão da ANAC já é competência da agência; explicitá-la seria desnecessário e poderia desincentivar a negociação",
+     "tom": "moderado"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "voto-vista: aprova com ajustes (arts. 1º-A e 1º-B, aplicação a Guarulhos e Galeão, prazo de contratos)",
+     "ts": "0:20:30",
+     "confianca": "alta",
+     "justificativa": "mantém autonomia dos entes delegatários com contrapesos (motivação e consulta) e supervisão da ANAC em caso de fuga dos contrapesos"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o voto-vista, inclusive o parágrafo único",
+     "ts": "0:41:30",
+     "confianca": "alta",
+     "justificativa": "norma mais clara para os entes; regulação por ameaça; palavra-chave: interesse público"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha integralmente o voto-vista; mantém o parágrafo único",
+     "ts": "0:46:00",
+     "confianca": "media",
+     "justificativa": "diferença é sutileza redacional; ANAC deve manter a supervisão"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:53:34",
+   "processo": "(não identificado)",
+   "interessado": "Inframérica Concessionária do Aeroporto de São Gonçalo do Amarante S.A.",
+   "assunto": "Recurso/pedido de reconsideração sobre o cálculo da indenização por investimentos em bens reversíveis não amortizados na relicitação do aeroporto de São Gonçalo do Amarante (valor aprox. R$ 555 milhões, data-base 31/12/2022)",
+   "tema": [
+    "concessão de aeroporto: relicitação",
+    "indenização de bens reversíveis",
+    "TCU"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator ratifica cálculo da área técnica, validado sem ressalvas pela PwC; acolhe só parcialmente a reconsideração (erro formal de 0,94% na curva de passageiros; rejeita ajustes de elasticidade e efeitos da pandemia). Determina envio dos autos ao TCU. Valor final sujeito a atualização IPCA e encontro de contas.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator: aprova o cálculo e determina encaminhamento ao TCU",
+     "ts": "0:54:30",
+     "confianca": "alta",
+     "justificativa": "cálculo validado por auditoria independente; pandemia tratada em processos próprios de reequilíbrio"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:03:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:03:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:04:35",
+   "processo": "(não identificado)",
+   "interessado": "Rodrigo Serra Exposito Schmidt (aeronauta)",
+   "assunto": "Recurso administrativo contra multa de R$ 137.600 cumulada com suspensão de 40 dias por 86 lançamentos irregulares na CIV digital",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "pessoal de aviação civil (licenças)"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade — provimento parcial",
+   "resumo_voto": "Rejeita bis in idem e a alegação de limite do auto; adota decaimento exponencial do art. 37-B da Res. 472 contando ocorrências como um terço das horas fraudadas; apenas 7 lançamentos comprovados (8,1 h, 3 infrações); multa reformada para R$ 4.849,72, mantida suspensão de 40 dias.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator: provimento parcial; multa de R$ 4.849,72 + suspensão de 40 dias",
+     "ts": "1:05:00",
+     "confianca": "alta",
+     "justificativa": "regulação responsiva e proporcionalidade; multa não pode ser confiscatória nem irrisória"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:17:00",
+     "confianca": "media",
+     "justificativa": "lamenta a perda de emprego do profissional, mas considera a suspensão adequada"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:18:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:18:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:13:46",
+   "processo": "(não identificado)",
+   "interessado": "Carvalho Feitosa (nome incerto)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância em auto de infração (conteúdo não captado na legenda)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "não identificado",
+   "resumo_voto": "A legenda não registra relatório nem votos deste processo; a pauta o anuncia e o texto segue para o item 6.",
+   "votos": []
+  },
+  {
+   "id": "6",
+   "ts": "1:19:08",
+   "processo": "(não identificado)",
+   "interessado": "Felipe Augusto Rodrigues Martins (aeronauta)",
+   "assunto": "Recurso administrativo contra multa de R$ 92.800 e suspensão de 40 dias por 58 lançamentos divergentes na CIV digital e declaração de treinamento negada pelo emissor",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "pessoal de aviação civil (licenças)"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado (resultado e votos dos demais não captados; agravamento para cassação)",
+   "resumo_voto": "Rejeita prescrição e cerceamento; mantém gravidade (declaração falsa para obter licença de piloto comercial e IFR) e agrava a sanção restritiva para cassação das licenças; reduz multa para R$ 20.775,36 pelo decaimento exponencial do art. 37-B com horas lançadas divididas por 3 (55 ocorrências).",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator: provimento parcial; multa de R$ 20.775,36 + cassação das licenças e habilitações",
+     "ts": "1:20:00",
+     "confianca": "alta",
+     "justificativa": "conduta temerária; multa menor, compatível com a renda do profissional, acumulada com cassação"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:27:50",
+   "processo": "004051/2021 (auto de infração)",
+   "interessado": "Rodrigo Rodrigues da Silva de Oliveira (aeronauta)",
+   "assunto": "Recurso administrativo contra multa de R$ 113.600 e suspensão de 20 dias por 70 lançamentos irregulares (183h50) e declaração de instrução ideologicamente falsa",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "pessoal de aviação civil (licenças)"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Mantém suspensão de 20 dias e agrava com cassação da licença e habilitação técnica de avião, inabilitação mínima de 2 anos, preservando as de helicóptero; multa reduzida para valor próximo de R$ 19 mil (62 ocorrências, fator 2,15) pela metodologia aprovada nos itens anteriores.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator: provimento parcial; multa reduzida + suspensão + cassação de licença de avião",
+     "ts": "1:28:30",
+     "confianca": "alta",
+     "justificativa": "fraude para obter licença; quebra de boa-fé na regulação responsiva; multa excessiva inviabilizaria quitação"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha integralmente; manifesta dúvida se caberia cassar também as licenças de helicóptero",
+     "ts": "1:40:30",
+     "confianca": "alta",
+     "justificativa": "parabeniza jurisprudência; recomenda canal para pilotos regularizarem situações semelhantes de forma responsiva"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha (inferido de aprovação unânime)",
+     "ts": "1:41:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha (inferido de aprovação unânime)",
+     "ts": "1:41:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:42:44",
+   "processo": "(não identificado)",
+   "interessado": "Superintendência de Padrões Operacionais; TAM/LATAM e GOL (isenções)",
+   "assunto": "Proposta de consulta pública de 45 dias sobre emenda ao RBAC 121 (ressuscitador manual Ambu em silicone e máscaras pediátrica, jovem e adulta)",
+   "tema": [
+    "regulação normativa (RBAC)",
+    "consulta pública",
+    "segurança operacional"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "consulta pública aprovada (resultado e votos dos demais não explicitados na legenda)",
+   "resumo_voto": "Relator acompanha a opção regulatória 4 da área técnica: um ressuscitador por aeronave independentemente de assentos, obrigatório também em voos curtos com menos de cem passageiros e um comissário, com três máscaras; alinhamento à OACI/FAA e abertura a ajustes pela consulta.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator: aprova submissão a consulta pública por 45 dias",
+     "ts": "1:43:30",
+     "confianca": "alta",
+     "justificativa": "regulamentação brasileira não deve ser mera tradução, mas desvios devem ser motivados"
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "ts": "1:51:07",
+   "processo": "contrato 002/ANAC/2019",
+   "interessado": "Aeroeste Aeroportos S.A. (aeroporto de Mato Grosso)",
+   "assunto": "Extrapauta: referendo de decisão sobre alteração do contrato de concessão (postergação da fase 1; 2º termo aditivo, 2023)",
+   "tema": [
+    "concessão de aeroporto",
+    "reequilíbrio / aditivo contratual",
+    "referendo"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "referendado (aprovado, sem divergência registrada)",
+   "resumo_voto": "Presidente substituto resume: postergação da fase 1 do contrato, com um mês para assinatura do aditivo com o valor do reequilíbrio; concessionária já assinou.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator: referenda a decisão",
+     "ts": "1:51:30",
+     "confianca": "alta",
+     "justificativa": "concessionária já concordou e assinou o aditivo"
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "ts": "1:52:22",
+   "processo": "revisão da decisão 382/2021",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Extrapauta: revisão da Decisão 382/2021 (revisão extraordinária por não reajuste das tarifas mínimas de armazenagem e capatazia, tabelas 8, 9, 10 e 12) após Acórdão 971/2023 do TCU",
+   "tema": [
+    "concessão de aeroporto",
+    "reequilíbrio econômico-financeiro",
+    "TCU / prescrição (actio nata)",
+    "Viracopos"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Marco inicial passa a ser o protocolo do pedido (7/8/2019, efeitos desde 7/8/2014); desequilíbrio de R$ 10,5 milhões; após abatimento de compensações liminares, saldo de cerca de R$ 1,49 milhão a favor da concessionária, a recompor via contribuição ao Fnac após anuência do ministério.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator: aprova a revisão",
+     "ts": "1:53:30",
+     "confianca": "alta",
+     "justificativa": "adequar a decisão ao acórdão do TCU, dentro do prazo fixado"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "1:58:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "1:58:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:58:50",
+     "confianca": "media",
+     "justificativa": "ressalta a postura da agência: uniformidade da decisão inicial e correção rápida após a posição do TCU"
+    }
+   ]
+  },
+  {
+   "id": "E3",
+   "ts": "1:59:28",
+   "processo": "revisão da decisão 554/2022",
+   "interessado": "Concessionária Aeroporto Rio de Janeiro S.A. (Galeão)",
+   "assunto": "Extrapauta: revisão da Decisão 554/2022 (revisão extraordinária por ausência de reajuste das tarifas mínimas) após determinação do TCU; pedido da concessionária de retirar de pauta por prazo de divulgação",
+   "tema": [
+    "concessão de aeroporto",
+    "reequilíbrio econômico-financeiro",
+    "TCU / prescrição (actio nata)",
+    "Galeão"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Período limitado a 1/6/2016 até a Portaria 171/2020; valor de desequilíbrio atualizado de cerca de R$ 973 mil (data-base julho/2021); concessionária ainda deve contribuição mensal residual; pedido de retirada de pauta rejeitado por urgência, preservados contraditório e ampla defesa.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator: aprova a revisão extraordinária",
+     "ts": "2:00:30",
+     "confianca": "alta",
+     "justificativa": "cumprimento da determinação do TCU; urgência justifica a tramitação; concessionária pode contestar valores depois"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "2:08:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "2:08:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "2:08:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "E4",
+   "ts": "2:09:09",
+   "processo": "contrato 001/ANAC/2019",
+   "interessado": "Aeroportos do Nordeste do Brasil S.A. (Aena Brasil, aeroporto do Recife)",
+   "assunto": "Extrapauta: aditamento ao contrato de concessão para estender em seis meses o prazo de parte dos investimentos da fase 1B (licenças ambientais e sistema de inspeção de bagagens)",
+   "tema": [
+    "concessão de aeroporto",
+    "aditivo contratual",
+    "licenciamento ambiental",
+    "Recife"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atraso de cerca de 14 meses na licença ambiental justifica a extensão de seis meses; solução contingencial para inspeção de bagagens (RBAC 108/DVC 4/21) aceita pela área de segurança; sem óbice da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator: aprova o aditamento",
+     "ts": "2:10:00",
+     "confianca": "alta",
+     "justificativa": "concessionária diligente; prazo pedido razoável frente ao atraso do licenciamento"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "2:18:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "2:18:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "2:18:50",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; nomes de partes e valores podem estar errados.",
+  "Item 5 (Carvalho Feitosa, relator Tiago Pereira) sem relatório nem votos na legenda; numeração 5-7 inferida da sequência (a pauta cita 8 itens).",
+  "Item 6 (Felipe Augusto Rodrigues Martins): votos dos demais diretores e resultado formal não aparecem na legenda.",
+  "Votos de seguidores e seus minutos são aproximados; ordem de votação em E2/E3/E4 inferida; atribuição de falas a Benevides, Luiz Ricardo e Catanant nos itens 1, 2 e 4 é incerta.",
+  "Tiago Pereira presidiu como Diretor-Presidente substituto (inferido do relatório e do config); Diretor «Luiz Ricardo» = Luiz Ricardo Nascimento; «Benevides» = Rogério Benevides; «Catanant» = Ricardo Catanant.",
+  "No item 3, apenas Luiz Ricardo e Benevides aparecem votando; Catanant não registrado.",
+  "Item 8: resultado não dito explicitamente; a sessão passa às matérias extrapauta."
+ ]
+}

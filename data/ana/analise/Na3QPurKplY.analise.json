@@ -1,0 +1,55 @@
+{
+ "meta": {"video_id": "Na3QPurKplY", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "892", "data": "2023-11-14", "formato": "presencial, transmitida pelo YouTube",
+  "presidente_da_sessao": "Filipe Sampaio (Diretor-Presidente interino)",
+  "diretores_presentes": ["Filipe Sampaio", "Nazareno Araújo", "Ana Carolina Argolo"],
+  "ausentes": [],
+  "observacoes": ["Reunião deliberativa ordinária 892 da Diretoria Colegiada da ANA, aberta às 17h35 de 14/11/2023 e encerrada às 18h11 (o título do vídeo traz 15/11).", "Ata da reunião 891 (6/11/2023) aprovada por unanimidade.", "Sem item extrapauta nem sustentação oral.", "Comunicado da Diretora Ana Carolina sobre o 25º Simpósio Brasileiro de Recursos Hídricos (Aracaju) e o 1º Fórum Latino-Americano da Água (21 e 22/11), com reunião itinerante da Diretoria.", "3 itens: 2 deliberados por unanimidade e 1 retirado de pauta pelo relator."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:06:08", "processo": "4032/2023", "interessado": "SRB (Superintendência de Regulação de Serviços Hídricos e Segurança de Barragens); MIDR; Codevasf",
+   "assunto": "Avaliação de conveniência e oportunidade para elaboração de ato normativo sobre o acesso à água do Projeto de Integração do Rio São Francisco (PISF) por usuários independentes",
+   "tema": ["regulação normativa", "agenda regulatória", "conveniência e oportunidade", "PISF / São Francisco", "usuário independente", "outorga / recursos hídricos"],
+   "relator": "Ana Carolina Argolo", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Favorável à continuidade da elaboração do regulamento; recomenda à SRB avaliar a revisão da meta na revisão ordinária do planejamento institucional, pois o cronograma (conclusão em março de 2024) diverge da agenda regulatória 2022-2024.",
+   "votos": [
+    {"diretor": "Ana Carolina Argolo", "voto": "relatora, aprova", "ts": "0:15:53", "justificativa": "processo instruído conforme o manual de atos regulatórios (Resolução ANA 102/2021); regulamento traz segurança jurídica e hídrica ao usuário independente; recomenda revisar a meta da agenda regulatória", "confianca": "alta"},
+    {"diretor": "Nazareno Araújo", "voto": "acompanha a relatora", "ts": "0:16:35", "justificativa": "destacou a importância da primeira etapa, segurança jurídica e atratividade para novos empreendimentos nos eixos Norte e Leste do PISF; citou cumprimento de 23% da agenda regulatória", "confianca": "media"},
+    {"diretor": "Filipe Sampaio", "voto": "acompanha a relatora", "ts": "0:16:37", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:16:58", "processo": "1625/2022", "interessado": "SSB (Superintendência de Saneamento Básico)",
+   "assunto": "Análise de Impacto Regulatório e modalidade de participação social da Norma de Referência sobre condições gerais de prestação do serviço: atendimento ao público, medição, faturamento e cobrança de água e esgoto",
+   "tema": ["saneamento", "norma de referência", "regulação normativa", "AIR", "consulta pública", "medição faturamento e cobrança", "atendimento ao público"],
+   "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade (AIR e abertura de consulta pública)",
+   "resumo_voto": "Aprova o AIR com a alternativa 4 (conjunto abrangente de requisitos para as normas das ERIs) e abre a consulta pública da minuta; pede à SSB tratativas com a STI sobre recepção de dados, manuais e guias, estratégia de comunicação e alinhamento de conceitos com as NRs já editadas.",
+   "votos": [
+    {"diretor": "Filipe Sampaio", "voto": "relator, aprova", "ts": "0:34:00", "justificativa": "alternativa 4 foi a melhor pontuada na análise multicritério (AHP); solicita consulta pública, estruturação de dados com a STI, manuais e guias e plano de comunicação", "confianca": "alta"},
+    {"diretor": "Nazareno Araújo", "voto": "acompanha o relator, aprova AIR e participação social", "ts": "0:35:55", "justificativa": "elogiou a evolução da qualidade das AIRs da ANA", "confianca": "alta"},
+    {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:36:04", "justificativa": "destacou o avanço de qualidade das AIRs feitas pela SSB", "confianca": "alta"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:36:33", "processo": "4911/2023", "interessado": "usuários outorgados (sistema Reg-la / sistema federal de outorgas)",
+   "assunto": "Proposta de prorrogação dos prazos de condicionantes e vigências de outorga devido ao ataque cibernético aos sistemas da ANA",
+   "tema": ["outorga / recursos hídricos", "ataque cibernético", "prazos de condicionantes"],
+   "relator": "Filipe Sampaio", "resultado": "retirado de pauta pelo relator",
+   "resumo_voto": "O relator pediu a retirada por entender que a matéria exige discussão interna e que decidir antes de saber quando o sistema de outorgas volta seria frágil; sinalizou que a agência busca solução para não prejudicar os outorgados.",
+   "votos": [
+    {"diretor": "Filipe Sampaio", "voto": "relator, retira de pauta", "ts": "0:37:50", "justificativa": "matéria carece de discussão interna; sem retorno exato do sistema, qualquer decisão seria frágil", "confianca": "alta"}
+   ]
+  }
+ ],
+ "retirados": [
+  {"id": "3", "processo": "4911/2023", "motivo": "retirada de pauta pelo relator Filipe Sampaio para discussão interna", "ts": "0:37:50"}
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados (Argolo aparece como «agolo»; Reg-la grafado «regla»).",
+  "Presidente da sessão: Filipe Sampaio, identificado como Diretor-Presidente interino na leitura da pauta; conferir com mandatos.json.",
+  "Minuto dos votos de quem acompanha o relator é aproximado; o voto de Nazareno e o de Sampaio no item 1 vêm da mesma passagem da legenda (confiança média).",
+  "Item 1: a legenda grafa PIS e PISP; interpretado como PISF."
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "meta": {"video_id": "SBp3RxM79ho", "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "1ª Extraordinária de 2022",
+  "data": "2022-02-23",
+  "formato": "não informado",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": ["Juliano Noman", "Tiago Pereira", "Catanant", "Benevides", "Luiz Ricardo"],
+  "ausentes": [],
+  "observacoes": ["1ª Reunião Deliberativa Extraordinária de 2022; 1 item, aprovado por unanimidade; aberta 11:44 e encerrada 11:54."]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:45",
+   "processo": "não identificado",
+   "interessado": "Desestatização dos aeroportos da 7ª rodada de concessões (blocos Aviação Geral: Campo de Marte e Jacarepaguá; Norte II: Belém e Macapá; SP-MS-PA-MG: Congonhas, Campo Grande, Corumbá, Ponta Porã, Marabá, Parauapebas, Santarém, Altamira, Uberlândia, Montes Claros)",
+   "assunto": "Aprovação do edital de leilão, minuta de contrato e anexos da 7ª rodada de concessões aeroportuárias, reagrupados após a retirada do Santos Dumont conforme novas diretrizes da SAC, com envio ao TCU",
+   "tema": ["aeroportos e concessões", "desestatização / leilão", "institucional/TCU"],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto favorável à aprovação do edital, minuta de contrato e anexos com ajustes do reagrupamento; sem alteração do modelo regulatório já aprovado, dispensa nova consulta pública; documentos e estudos de viabilidade seguem ao TCU (art. 3º da IN 81/2018).",
+   "votos": [
+    {"diretor": "Juliano Noman", "voto": "relator, aprova", "ts": "0:01:45", "confianca": "media", "justificativa": "mudanças decorrem das novas diretrizes e do agrupamento, sem alterar o modelo regulatório; PFE considerou o processo apto; dispensa nova consulta pública"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:05:51", "confianca": "media", "justificativa": "parabeniza os envolvidos no processo"},
+    {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:06:02", "confianca": "baixa", "justificativa": "parabeniza a equipe técnica; vê possibilidade de negócio e desenvolvimento, aviação mais sustentável e conectividade"},
+    {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:06:53", "confianca": "media", "justificativa": "destaca a complexidade de modelar aeroportos muito diferentes, modelagem dinâmica aperfeiçoada a cada rodada e a importância de Congonhas"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:09:19", "confianca": "baixa", "justificativa": "parabeniza as equipes pelo trabalho complexo e em prazo exíguo"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes dos diretores pouco claros. Chamados como «diretor Tiago», «diretor Ricardo» (duas vezes) e «diretor Rogério»; Rogério atribuído a Benevides (Rogério Benevides Carvalho).",
+  "Os dois «Ricardo» (Catanant e Luiz Ricardo) não se distinguem na legenda; a ordem de atribuição (primeiro Catanant, depois Luiz Ricardo) é inferida, confiança baixa.",
+  "Presidente da sessão e relator não nomeados na legenda; inferidos como Juliano Noman (Diretor-Presidente na data, segundo mandatos.json). A legenda diz «Juliano numa».",
+  "Número do processo não citado."
+ ]
+}

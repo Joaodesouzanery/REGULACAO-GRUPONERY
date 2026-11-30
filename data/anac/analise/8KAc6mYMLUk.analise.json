@@ -1,0 +1,46 @@
+{
+  "meta": {"video_id": "8KAc6mYMLUk", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "15", "data": "2022-09-06", "formato": "reunião deliberativa",
+    "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+    "diretores_presentes": ["Juliano Noman", "Luiz Ricardo", "Catanant", "Benevides", "Tiago Pereira"],
+    "ausentes": [],
+    "observacoes": ["15ª Reunião Deliberativa de 2022, aberta às 15h14 e encerrada às 15h23.", "Parabéns ao diretor Benevides pelo aniversário na abertura.", "Item de vista retirado de pauta; um bloco de 8 processos sancionatórios sobrestado."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:00",
+      "processo": "", "interessado": "",
+      "assunto": "Apresentação de voto-vista sobre proposta de edição do RBAC 63 e emendas aos RBAC 121 e 141",
+      "tema": ["regulação normativa", "certificação / RBAC"],
+      "relator": "Juliano Noman", "resultado": "retirado de pauta; prazo de relatoria renovado",
+      "resumo_voto": "Luiz Ricardo, autor do pedido de vista, disse ter recebido informação de um setor que não havia considerado e pediu mais tempo ou a retirada de pauta. Retirado, com renovação do prazo. Na 11ª reunião (28/06/2022) o relator votou pela aprovação do RBAC 63 e das emendas.",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator; defere retirada de pauta e renova prazo", "ts": "0:02:00", "justificativa": "Ok, então retirado de pauta, renovado prazo de relatoria.", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "pede mais tempo / retirada de pauta (voto-vista não lido)", "ts": "0:01:50", "justificativa": "Recebeu informação de um setor não considerada e pediu mais tempo para analisar os fatos ou a retirada de pauta.", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:02:50",
+      "processo": "", "interessado": "Rio Madeira Aviação (empresa); oito pilotos",
+      "assunto": "Oito processos administrativos sancionatórios conexos contra pilotos (omissão de registro de discrepâncias técnicas no diário de bordo, Resolução 457/2017; operação Mendace): sobrestamento até decisão nos processos da empresa",
+      "tema": ["fiscalização e sanções", "recursos administrativos", "auto de infração", "segurança operacional"],
+      "relator": "Catanant", "resultado": "aprovado (proposta do relator acompanhada pelos diretores presentes)",
+      "resumo_voto": "Relator propôs sobrestar os processos dos pilotos até decisão de primeira instância nos autos da empresa (aeronavegabilidade), reunir os processos da empresa para julgamento conjunto, considerar o histórico do regulado na pirâmide de fiscalização e atribuir à assessoria de julgamento o controle, atento à prescrição.",
+      "votos": [
+        {"diretor": "Catanant", "voto": "relator, propõe sobrestamento", "ts": "0:02:50", "justificativa": "Decisão de mérito depende em larga medida do julgamento em primeira instância contra a empresa; evita julgamentos conflitantes.", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:06:44", "justificativa": "Considera prudente a ação; é preciso levantar todos os fatores, favoráveis ou não.", "confianca": "baixa"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:07:07", "justificativa": "Concorda com o encaminhamento proposto.", "confianca": "media"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:07:11", "justificativa": "Reforça que processos complexos exigem considerar melhoria contínua da empresa, acordos, importância regional e segurança operacional.", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:09:00", "justificativa": "Concorda com a proposta do relator.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": ["Item 1 (voto-vista RBAC 63 / emendas RBAC 121 e 141) retirado de pauta, prazo de relatoria renovado"],
+  "limites_da_analise": [
+    "Legenda automática: nomes errados (Luis Ricardo Nascimento, Ricardo Catan/canal, Jerry/Rogério Benevides, Juliana Lohmann = Juliano Noman, Thiago = Tiago Pereira).",
+    "Presidente da sessão não nomeado na legenda; Juliano Noman inferido pelo mandato (Diretor-Presidente em 2022), confiança media.",
+    "Quem falou em cada intervenção do item 2 é inferido; Luiz Ricardo (Prudente) com confiança baixa; Moreira aparece na lista de falantes inferidos mas sem fala identificável, não incluído.",
+    "Nomes dos oito pilotos e números de processo não legíveis; omitidos."
+  ]
+}

@@ -1,0 +1,553 @@
+{
+ "meta": {
+  "video_id": "66uVC26Lmc4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:04:54); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1121",
+  "data": "2023-08-17",
+  "formato": "videoconferência/híbrida (Symone Araújo remota de Sergipe)",
+  "presidente_da_sessao": "Saboia (Diretor-Geral Rodolfo Saboya)",
+  "diretores_presentes": [
+   "Saboia",
+   "Symone Araújo",
+   "Cláudio Jorge",
+   "Daniel Maia",
+   "Fernando Moura"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão regulatória (10 itens, 2 retirados) e sessão administrativa (1 item); encerrada ~3h04 (11102 s).",
+   "Itens 1 e 4 retirados de pauta pelos relatores; itens 7 a 9 lidos em conjunto e votados em seguida.",
+   "Todos os itens deliberados aprovados por cinco votos.",
+   "Item 2: revogação da autorização da Grampetro, com a atividade permitida até 02/10/2023."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:09:00",
+   "processo": "48610.203053/2021",
+   "interessado": "SBQ (Superintendência de Biocombustíveis e de Qualidade de Produtos)",
+   "assunto": "Minuta de revisão da Resolução ANP 758/2018 (credenciamento de firmas inspetoras e certificação de biocombustíveis no RenovaBio)",
+   "tema": [
+    "regulação normativa",
+    "RenovaBio / biocombustíveis",
+    "certificação"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "retirado de pauta a pedido do relator",
+   "resumo_voto": "Relator pediu retirada com base no art. 32, §2º, da IN 3/2020, para nova passagem pela Procuradoria por ponto identificado; sem relação com o mérito.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "retira de pauta",
+     "ts": "0:09:00",
+     "confianca": "alta",
+     "justificativa": "nova passagem pela procuradoria por ponto identificado, sem relação com o mérito técnico"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:09:30",
+   "processo": "48620.00801/2018 e outros 34 processos (lista lida, numeração garbled na legenda)",
+   "interessado": "Grampetro Distribuidora de Combustíveis Ltda.",
+   "assunto": "Julgamento de 35 recursos administrativos em segunda instância contra penalidades por fornecer combustível a posto com bandeira de outra distribuidora; revogação da autorização para distribuição de combustíveis líquidos, com prazo até 02/10/2023, e rejeição de acordo",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "distribuição de combustíveis",
+    "revogação de autorização",
+    "bandeira / fidelidade",
+    "abastecimento e concorrência"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Nega provimento a 2 recursos; provimento parcial aos demais 33 para afastar agravamentos (capacidade econômica, gravidade, vantagem), mantendo multas no total de R$ 3,762 mi para 32 processos e as penas não pecuniárias; revogação da autorização de distribuição de combustíveis líquidos a partir de 2/10/2023; não vê vantajosidade em acordo (contraproposta de R$ 1,8 mi em 60 parcelas para 90 processos); prazo de 60 dias para adequar responsáveis quanto às demais atividades (QAV/GLP).",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, nega provimento a 2 recursos e dá provimento parcial aos demais; revoga a autorização",
+     "ts": "0:38:00",
+     "confianca": "alta",
+     "justificativa": "impactos não significativos no abastecimento e na concorrência; acordo sem vantajosidade comprovada; isonomia com outras distribuidoras"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:40:33",
+     "confianca": "alta",
+     "justificativa": "destaca reincidência expressiva, afasta o princípio do tempo rege o ato, concorda com o afastamento dos agravantes e elogia o prazo até 2/10 (princípio da não surpresa); acordo sem vantagem demonstrada"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "1:00:56",
+     "confianca": "media",
+     "justificativa": "de acordo, parabeniza o relator pelo caso complexo"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:01:02",
+     "confianca": "media",
+     "justificativa": "fez comentários sobre diligência, transparência e segurança jurídica; já havia relatado o tema na SFI"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:04:46",
+     "confianca": "media",
+     "justificativa": "presidente da sessão; cumprimenta o relator e a equipe; proposta aprovada por cinco votos"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:05:58",
+   "processo": "48610.208574/2022",
+   "interessado": "Shell Brasil Petróleo Ltda. (concessionária; blocos CM-713 R16 e CM-659 R16)",
+   "assunto": "Solicitação de reconsideração de parecer e despacho da SEP sobre o fator de redução do dado não exclusivo 0326 3D TGS Campos 1, para abatimento do Programa Exploratório Mínimo",
+   "tema": [
+    "exploração e produção",
+    "16ª rodada de licitações",
+    "programa exploratório mínimo",
+    "recursos administrativos",
+    "dados sísmicos"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Não conhecer o pedido (intempestivo); no mérito, em atenção ao poder de autotutela, nada a modificar quanto ao fator de redução, que conta do término da coleta em campo.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, não conhece (intempestivo) e mantém a decisão no mérito",
+     "ts": "1:12:10",
+     "confianca": "alta",
+     "justificativa": "edital e contrato definem a data de término do levantamento; pedido feito mais de dois anos depois; PFE opinou pelo não recebimento"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:12:59",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:13:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:13:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:13:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:13:42",
+   "processo": "48610.215828/2021",
+   "interessado": "SAG (Superintendência de Avaliação Geológica e Econômica)",
+   "assunto": "Indicação de conclusão de blocos exploratórios da Oferta Permanente de Concessão (OPC): campos produtores e blocos em concessão em bacias sedimentares terrestres maduras",
+   "tema": [
+    "oferta permanente de concessão",
+    "exploração e produção",
+    "bacias maduras"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "retirado de pauta por questão de ordem do relator",
+   "resumo_voto": "Retirado para a SAG adequar a instrução processual (art. 32, §2º, IN 3/2020).",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "retira de pauta",
+     "ts": "1:13:50",
+     "confianca": "alta",
+     "justificativa": "necessidade de adequar a instrução processual"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:14:44",
+   "processo": "48610.226158/2023",
+   "interessado": "SAG",
+   "assunto": "Estudos geocientíficos como subsídio para outorga de autorização de estocagem subterrânea de gás natural em áreas não produtoras e não contratadas; instituição do Programa de Estudos Geocientíficos para Armazenamento de Gás (PAG)",
+   "tema": [
+    "estocagem subterrânea de gás natural",
+    "Nova Lei do Gás",
+    "regulação normativa",
+    "regimento interno"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Institui o PAG conduzido pela SAG, com plano de trabalho em até 60 dias, e determina à SGE iniciar a revisão do regimento interno para incluir a competência na SAG. Sem consulta à PFE por ser tema técnico.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, aprova",
+     "ts": "1:22:20",
+     "confianca": "alta",
+     "justificativa": "lacuna regulatória em estocagem de gás natural; SAG tem expertise e competência técnica"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:22:39",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:22:55",
+     "confianca": "alta",
+     "justificativa": "SAG tem expertise (art. 106 do regimento); a adequação regimental deixa clara a alocação da competência"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:26:40",
+     "confianca": "media",
+     "justificativa": "importância do gás para empregar e da estocagem; atenção à reestruturação da agência"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:29:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:29:08",
+   "processo": "48610.219140/2022",
+   "interessado": "SSO (Superintendência de Segurança Operacional); Petrobras (plataforma P-19)",
+   "assunto": "Relatório de investigação do acidente com fatalidade na plataforma P-19 (Bacia de Campos, campo de Marlim): acionamento espúrio do sistema de CO2; recomendações de segurança operacional e alteração dos arts. 18 e 19 da IN 6/2021",
+   "tema": [
+    "segurança operacional",
+    "acidente com fatalidade",
+    "investigação de incidentes",
+    "regulação normativa",
+    "petróleo e gás offshore"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Emite as recomendações de segurança operacional aos regulados, determina publicação do relatório e divulgação interna, e altera a IN 6/2021 para que relatórios de investigação passem pela diretoria (RD quando houver recomendações; circuito deliberativo nos demais).",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "1:48:20",
+     "confianca": "alta",
+     "justificativa": "cinco causas raiz e 16 recomendações; diretoria deve deliberar sobre relatórios de incidentes graves"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:50:50",
+     "confianca": "alta",
+     "justificativa": "apoia a ideia e as recomendações; favorável a deliberar em circuito"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "1:51:40",
+     "confianca": "media",
+     "justificativa": "parabeniza o relator e a SSO; plenamente de acordo"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:52:50",
+     "confianca": "alta",
+     "justificativa": "ficou sem ouvir parte do voto por problema de conexão (participava remotamente de Sergipe); confirmou o entendimento e a competência da diretoria"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:59:10",
+     "confianca": "media",
+     "justificativa": "preserva a competência técnica das áreas e vê importância de análise pela diretoria; pede que circule o voto"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "2:03:05",
+   "processo": "48610.225?05/2023 e 48610.202786/2023 (numeração incerta na legenda)",
+   "interessado": "Vibra Energia S.A. e Volkswagen Truck & Bus",
+   "assunto": "Autorização excepcional para comercialização de diesel verde (200 m3, julho a dezembro de 2023) para testes de validação veicular; convalida autorização anterior (trio elétrico no carnaval de Salvador, 10 m3)",
+   "tema": [
+    "comercialização excepcional de combustíveis",
+    "diesel verde",
+    "distribuição de combustíveis"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Homologa os pleitos e convalida a homologação dos pleitos anteriormente deferidos pela SDL; itens 7, 8 e 9 relatados em conjunto.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, homologa e convalida",
+     "ts": "2:10:00",
+     "confianca": "alta",
+     "justificativa": "SDL sem atribuição regimental para autorizações fora do art. 29 da Resolução 58/2014"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:11:21",
+     "confianca": "alta",
+     "justificativa": "importante trazer ao colegiado as autorizações especiais sobre combustíveis mais limpos"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "2:12:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:12:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "2:13:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "2:13:20",
+   "processo": "48610.2207?/2023; 48610.209938/2020; 48610.209439/2021; 48610.224386/2021 (numeração incerta)",
+   "interessado": "Vibra Energia S.A. e John Deere Brasil Ltda.",
+   "assunto": "Autorização excepcional para aquisição de diesel S10 sem biodiesel (15 m3, set. a out. 2023) para exportação de máquinas agrícolas à Rússia (ponto de entupimento de filtro a frio); convalida autorizações anteriores 2020-2021",
+   "tema": [
+    "comercialização excepcional de combustíveis",
+    "diesel S10 sem biodiesel",
+    "distribuição de combustíveis"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Homologa o pleito e convalida autorizações anteriores da SDL.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, homologa e convalida",
+     "ts": "2:10:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:13:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "2:13:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:13:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "2:13:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "2:13:45",
+   "processo": "48610.2?/2021; 48610.201960/2021; 48610.232084/2022 (numeração incerta)",
+   "interessado": "Vibra Energia S.A. e Instituto Mauá de Tecnologia",
+   "assunto": "Autorização excepcional para aquisição de diesel S10 sem biodiesel (15 m3, jul. a ago. 2023) para avaliação de bicos injetores (FPT Industrial); convalida autorizações anteriores 2021-2023",
+   "tema": [
+    "comercialização excepcional de combustíveis",
+    "diesel S10 sem biodiesel",
+    "distribuição de combustíveis",
+    "pesquisa e ensaios"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Homologa o pleito e convalida autorizações anteriores da SDL.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, homologa e convalida",
+     "ts": "2:10:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:13:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "2:13:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:13:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "2:14:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "2:14:39",
+   "processo": "48610.223290/2023",
+   "interessado": "SGE (Superintendência de Governança e Estratégia)",
+   "assunto": "Agenda Regulatória 2022-2023: relatório consolidado do 1º semestre de 2023 (terceiro ponto de controle); inclusão das ações 2.15 e 3.8 e exclusão das ações 4.9 e 4.25",
+   "tema": [
+    "agenda regulatória",
+    "regulação normativa",
+    "institucional / planejamento"
+   ],
+   "relator": "Saboia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Aprova inclusão das ações 2.15 (critérios para gasodutos de transporte) e 3.8 (redução da meta individual de distribuidor com contratos de longo prazo de etanol), exclusão das ações 4.9 (monitoramento da qualidade de lubrificantes) e 4.25 (revisão da Resolução 790), aprova o relatório consolidado e determina sua publicação. Execução global da agenda em 54%.",
+   "votos": [
+    {
+     "diretor": "Saboia",
+     "voto": "relator, aprova",
+     "ts": "2:23:00",
+     "confianca": "alta",
+     "justificativa": "agenda como instrumento de transparência e previsibilidade; superintendente Sérgio Trigo apresentou"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:24:00",
+     "confianca": "alta",
+     "justificativa": "3.8 decorre de lei recente; 4.25 perde prioridade com o novo PMQC"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "2:26:00",
+     "confianca": "media",
+     "justificativa": "destaca desafio de escassez de pessoal e recursos e a necessidade de priorizar"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "2:29:30",
+     "confianca": "baixa",
+     "justificativa": "plenamente de acordo"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:31:33",
+     "confianca": "alta",
+     "justificativa": "agenda como instrumento de previsibilidade ao mercado"
+    }
+   ]
+  },
+  {
+   "id": "A1",
+   "ts": "2:33:17",
+   "processo": "48610.011536/2016 (numeração garbled)",
+   "interessado": "SGP; SGA (Superintendência de Gestão Administrativa e Aquisições)",
+   "assunto": "Sessão administrativa: reestruturação e nomeação de cargos comissionados na SGA (extingue 3 CCT3 e 1 CCT1, cria 2 CCT4 no DF, nomeações e exoneração)",
+   "tema": [
+    "institucional / gestão de pessoas",
+    "cargos comissionados",
+    "regimento interno"
+   ],
+   "relator": "Saboia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Reenquadra coordenadores do DF a CCT4, usa saldo de cargos da ANP; alterações dos anexos 1 a 3 do regimento interno.",
+   "votos": [
+    {
+     "diretor": "Saboia",
+     "voto": "relator, aprova",
+     "ts": "2:36:40",
+     "confianca": "alta",
+     "justificativa": "adequar estrutura da SGA à política de pessoal da ANP"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:37:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "2:37:40",
+     "confianca": "alta",
+     "justificativa": "matéria administrativa já submetida a circuito; dúvidas respondidas pela SGP"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "mantém voto dado no circuito deliberativo (acompanha)",
+     "ts": "2:38:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "mantém voto dado no circuito deliberativo (acompanha)",
+     "ts": "2:38:53",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "1",
+   "assunto": "Revisão da Resolução ANP 758/2018 (RenovaBio)",
+   "relator": "Fernando Moura",
+   "motivo": "nova passagem pela Procuradoria"
+  },
+  {
+   "id": "4",
+   "assunto": "Conclusão de blocos exploratórios da OPC em bacias maduras",
+   "relator": "Cláudio Jorge",
+   "motivo": "adequar instrução processual"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: numeração de processos, valores e nomes podem estar errados; processos dos itens 7, 8, 9 e A1 têm numeração incerta.",
+  "Presidente da sessão: o Diretor-Geral Rodolfo Saboya se identifica na abertura (nome canônico: Saboia). Votos dele nos itens de seguimento são inferidos (aprovação por cinco votos) e ts aproximados.",
+  "Atribuição das falas de voto entre diretores é inferida pela ordem de votação e pelo conteúdo; ts de seguidores aproximados. Itens 5 e 6: autoria das falas longas atribuída a Symone Araújo (Sergipe) e Saboia com confiança média.",
+  "Itens 8 e 9: votos individuais não detalhados na legenda; registrados como acompanha o relator pelo resultado de cinco votos.",
+  "Item 2 lista cerca de 35 processos; a numeração completa não foi transcrita."
+ ]
+}

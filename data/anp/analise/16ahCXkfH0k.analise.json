@@ -1,0 +1,607 @@
+{
+ "meta": {
+  "video_id": "16ahCXkfH0k",
+  "fonte": "legenda automática do YouTube; falantes inferidos; a legenda tem um único marcador de tempo, minutos obtidos da transcrição bruta (t em segundos); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1140",
+  "data": "2024-07-11",
+  "formato": "presencial e remoto (transmissão)",
+  "presidente_da_sessao": "Saboia (Diretor-Geral)",
+  "diretores_presentes": [
+   "Saboia",
+   "Symone Araújo",
+   "Daniel Maia",
+   "Fernando Moura",
+   "Patricia Baran"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Encerrada ao fim da sessão regulatória (~1:34:00 do vídeo); considerações finais dos diretores.",
+   "Itens deliberados: 1 (ata), 1 regulatória, 11, 3, 5, 6, 7, 9, 8. Retirados a pedido do relator: 2, 4 e 10.",
+   "Item 11 foi relatado logo após o item 1 para a diretora Symone Araújo pegar voo; item 9 relatado antes do 8 por engano do DG.",
+   "Despedida do servidor Nils Costa (aposentadoria compulsória aos 75 anos) e apelo dos diretores Daniel Maia e Saboia por fidelidade da agenda regulatória."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:07:09",
+   "processo": null,
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação da ata da 1139ª reunião e das resoluções de diretoria dos circuitos deliberativos 290 a 296, 298 a 300, 302 a 327 e 329 a 371 de 2024",
+   "tema": [
+    "institucional",
+    "ata e circuitos deliberativos"
+   ],
+   "relator": "Saboia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ata e RDs dos circuitos deliberativos aprovadas com o acordo expresso de todos os cinco diretores.",
+   "votos": [
+    {
+     "diretor": "Patricia Baran",
+     "voto": "de acordo",
+     "ts": "0:07:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "de acordo",
+     "ts": "0:08:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "de acordo",
+     "ts": "0:08:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "de acordo",
+     "ts": "0:08:55",
+     "confianca": "alta",
+     "justificativa": "agradece aos colegas pela antecipação do item 11, sob sua relatoria"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "de acordo, proclama aprovação",
+     "ts": "0:09:20",
+     "confianca": "media",
+     "justificativa": "presidente da sessão, vota por último"
+    }
+   ]
+  },
+  {
+   "id": "1 (regulatória)",
+   "ts": "0:10:16",
+   "processo": "48610.xxxx/2022 (número truncado na legenda)",
+   "interessado": "Superintendência de Conteúdo Local (SCL)",
+   "assunto": "Consulta e audiência pública sobre minuta de resolução que altera as Resoluções ANP 870/2022 (participação especial) e 871/2022 (relatórios de conteúdo local, RGT e RCL), conforme AIR nº 1/2023 da SCL",
+   "tema": [
+    "regulação normativa",
+    "consulta pública / audiência pública",
+    "conteúdo local",
+    "exploração e produção",
+    "participação especial",
+    "agenda regulatória (ação 1.4)"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova consulta pública de 45 dias seguida de audiência pública; prevê RCL para partilha, equiparação de prazos RGT/RCL em 7 meses, interpretação binária (100% ou 0% nacional) com transição de 360 dias, certificado de conteúdo local no RGT.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova consulta (45 dias) e audiência públicas",
+     "ts": "0:11:12",
+     "confianca": "alta",
+     "justificativa": "AIR 1/2023; pareceres favoráveis da SPG, SGE e Procuradoria (PF-ANP 122/2024) com recomendação de participação social"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha integralmente",
+     "ts": "0:23:35",
+     "confianca": "alta",
+     "justificativa": "parabeniza a relatora e a área técnica pelo processo robusto"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente",
+     "ts": "0:23:55",
+     "confianca": "alta",
+     "justificativa": "cumprimenta relatora e área técnica"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "de acordo",
+     "ts": "0:24:10",
+     "confianca": "alta",
+     "justificativa": "parabeniza relatora e unidade"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:24:25",
+     "confianca": "media",
+     "justificativa": "presidente da sessão; anuncia aprovação pelos cinco votos"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "0:25:07",
+   "processo": "48610.215608/2023",
+   "interessado": "Refinaria de Petróleos de Manguinhos S.A. (em recuperação judicial); Superintendência de Produção de Combustíveis (SPC)",
+   "assunto": "Recurso administrativo contra decisão (Ofício 674/2023-SPC) que vedou armazenagem de biocombustíveis em instalação produtora de derivados (art. 26-A da Res. ANP 852/2021); cessão de espaço para a Flagler Combustíveis em Duque de Caxias (RJ)",
+   "tema": [
+    "recursos administrativos",
+    "abastecimento / armazenamento",
+    "biocombustíveis",
+    "refinaria",
+    "medida cautelar",
+    "agenda regulatória"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 votos); recurso conhecido e desprovido",
+   "resumo_voto": "Conhece o recurso e nega provimento; registra entendimento consolidado e recomenda que casos de mesmo objeto sejam decididos em circuito deliberativo. Cautelar da RD 725/2023 mantém contratos existentes sem novos contratos de biocombustíveis.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "0:25:30",
+     "confianca": "alta",
+     "justificativa": "art. 26-A restringe a derivados de petróleo e gás; cautelar RD 725/2023; parecer da PF-ANP"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha a relatora",
+     "ts": "0:29:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha",
+     "ts": "0:29:40",
+     "confianca": "alta",
+     "justificativa": "matéria importante; lembra que a Res. 852 está em revisão"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha, com ressalva sobre cronograma",
+     "ts": "0:30:00",
+     "confianca": "alta",
+     "justificativa": "concorda com a decisão à luz da RD 725/2023; faz ressalva sobre prolongamento da cautelar e cronograma da agenda regulatória (Res. 852) alterado sem passar pela diretoria colegiada, previsto agora para abril de 2025; previsibilidade ao mercado"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:32:30",
+     "confianca": "media",
+     "justificativa": "presidente da sessão; proclama aprovação pelos cinco votos"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:42:13",
+   "processo": "48610.xxxx/2024 (número truncado)",
+   "interessado": "Superintendência de Distribuição e Logística (SDL)",
+   "assunto": "Minuta de resolução que altera as Resoluções ANP 944/2023 e 950/2023 para atendimento ao Decreto 10.139/2019",
+   "tema": [
+    "regulação normativa",
+    "distribuição de combustíveis",
+    "revisão e consolidação normativa"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "retirado de pauta a pedido do relator",
+   "resumo_voto": "Relator retira de pauta para ajustes apontados pela diretora Symone Araújo, com concordância da SDL; retorna depois à diretoria.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "retira de pauta",
+     "ts": "0:42:35",
+     "confianca": "alta",
+     "justificativa": "ajustes em pontos sinalizados pela diretora Symone Araújo"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:42:54",
+   "processo": "48610.205332/2024",
+   "interessado": "Superintendência de Distribuição e Logística (SDL)",
+   "assunto": "Minuta de resolução que altera as Resoluções ANP 933, 935, 936, 937, 938, 945, 948, 950, 955, 956, 957, 958 e 959, todas de 5/10/2023, para adequação ao art. 10 da Lei 9.847/1999 (revogação de autorização impede também os responsáveis pela pessoa jurídica por 5 anos)",
+   "tema": [
+    "regulação normativa",
+    "fiscalização e sanções",
+    "revogação de autorização",
+    "distribuição de combustíveis",
+    "refino",
+    "consumidor industrial de solventes"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Insere nas resoluções a vedação que a lei já prevê: sócios e responsáveis por empresa com autorização revogada nos últimos 5 anos não podem compor outra autorizada; sem necessidade de AIR ou consulta pública; SDL faz revisão de ofício das autorizações dos últimos 5 anos.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova minuta",
+     "ts": "0:43:10",
+     "confianca": "alta",
+     "justificativa": "mera adequação a previsão taxativa de lei; pareceres favoráveis da SGE e da Procuradoria (136/2024)"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha integralmente",
+     "ts": "0:48:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha",
+     "ts": "0:49:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:49:15",
+     "confianca": "alta",
+     "justificativa": "sem comentários adicionais"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:49:30",
+     "confianca": "media",
+     "justificativa": "presidente da sessão"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:49:34",
+   "processo": "48610.202777/2022 (número aproximado na legenda)",
+   "interessado": "Refinaria de Mataripe S.A. (Refmat); Superintendência de Distribuição e Logística (SDL)",
+   "assunto": "Requerimento administrativo da Refmat sobre alienação fiduciária de estoques mínimos obrigatórios",
+   "tema": [
+    "abastecimento / estoques mínimos",
+    "refino",
+    "alienação fiduciária",
+    "regulação normativa"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "retirado de pauta a pedido do relator",
+   "resumo_voto": "Relator pede retirada para analisar com a Procuradoria e a SDL; tem dúvidas sobre estoque de terceiros e comercialização na execução da garantia, e sobre a eficácia de estoques mínimos estáticos.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "retira de pauta",
+     "ts": "0:50:00",
+     "confianca": "alta",
+     "justificativa": "precisa aprofundar a análise de alienação fiduciária (propriedade plena, estoque de terceiros) com Procuradoria e SDL"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "registra a retirada (sem voto de mérito)",
+     "ts": "0:53:50",
+     "confianca": "media",
+     "justificativa": "menciona circuito deliberativo anterior do diretor Fernando Moura sobre penhor em óleo no upstream; anuncia retirada"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:54:04",
+   "processo": "48610.201341/2024 (número aproximado na legenda)",
+   "interessado": "Superintendência de Avaliação Geológica e Econômica (SAG)",
+   "assunto": "Calendário estratégico de avaliações geológicas e econômicas vinculado ao Sistema de Oferta Permanente de Concessão (OPC); publicidade das NTs 2/2024 e 14/2024-SAG",
+   "tema": [
+    "exploração e produção",
+    "oferta permanente",
+    "avaliação geológica e econômica",
+    "agenda regulatória",
+    "bacias sedimentares"
+   ],
+   "relator": "Patricia Baran",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova o calendário 2024 (prioridade: Pelotas e sul de Santos) com extensão para 2025 (Margem Equatorial, reavaliação de Campos/Espírito Santo e Sergipe-Alagoas, bacias terrestres); torna públicas as NTs e manda publicar cronograma atualizado em 30 dias de 2025. Processo retirado da pauta em abril para colher subsídios de outras áreas.",
+   "votos": [
+    {
+     "diretor": "Patricia Baran",
+     "voto": "relatora, aprova",
+     "ts": "0:54:30",
+     "confianca": "alta",
+     "justificativa": "calendário robustecido após contribuições de SDP, SPL, STM; cerca de 1.800 blocos na carteira"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a relatora",
+     "ts": "1:00:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "de acordo",
+     "ts": "1:00:45",
+     "confianca": "alta",
+     "justificativa": "agradece à relatora a retirada anterior e as reuniões com outras áreas"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha igualmente",
+     "ts": "1:01:15",
+     "confianca": "alta",
+     "justificativa": "agradece o amadurecimento do tema com a contribuição de outras áreas"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "de acordo",
+     "ts": "1:01:45",
+     "confianca": "media",
+     "justificativa": "presidente da sessão; aprovação pelos cinco votos"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:01:30",
+   "processo": "48610.239304/2023 (número aproximado na legenda)",
+   "interessado": "Eneva S.A.; Superintendência de Exploração (CEP)",
+   "assunto": "Plano de Avaliação de Descoberta (PAD) do poço 1-ENV-44-MA (PAD Colinas), blocos PNT-102-A e PNT-103, bacia do Parnaíba; prorrogação da fase de exploração do contrato PNT-103",
+   "tema": [
+    "exploração e produção",
+    "plano de avaliação de descoberta",
+    "gás natural",
+    "bacia do Parnaíba",
+    "prorrogação de fase de exploração"
+   ],
+   "relator": "Patricia Baran",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova PAD com 2 poços de extensão firmes e 3 contingentes, término até 29/05/2026 se todos assumidos; prorroga a fase de exploração do contrato PNT-103 até a inativação do PAD; PF-ANP sem óbices.",
+   "votos": [
+    {
+     "diretor": "Patricia Baran",
+     "voto": "relatora, aprova",
+     "ts": "1:01:56",
+     "confianca": "alta",
+     "justificativa": "parecer técnico 4/2024-CEP; cronogramas coerentes; PAD próximo aos campos Gavião (modelo análogo)"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha",
+     "ts": "1:07:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "de acordo",
+     "ts": "1:07:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "1:07:30",
+     "confianca": "alta",
+     "justificativa": "sem outros comentários"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha a relatora",
+     "ts": "1:07:55",
+     "confianca": "media",
+     "justificativa": "presidente da sessão"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:08:20",
+   "processo": "48610.223154/2023 (número aproximado na legenda)",
+   "interessado": "Petrobras, Shell, Repsol Sinopec, PPSA; Superintendência de Desenvolvimento e Produção (SDP)",
+   "assunto": "Revisão do Plano de Desenvolvimento da jazida compartilhada de Sapinhoá e Entorno de Sapinhoá, bacia de Santos",
+   "tema": [
+    "exploração e produção",
+    "plano de desenvolvimento",
+    "jazida compartilhada",
+    "individualização da produção",
+    "bacia de Santos"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova a revisão do PD da jazida compartilhada, com apresentações anuais de informações conforme NT 205/2023-SDP; sem novos projetos, apenas atualização de modelos e curvas após o 4º aditivo do AIP e primeira redeterminação. Não houve consulta à Procuradoria (tema técnico).",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "1:08:30",
+     "confianca": "alta",
+     "justificativa": "atualização de modelos geológicos e de fluxo; aprovação conforme IN 11/2022"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha integralmente",
+     "ts": "1:11:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "de acordo",
+     "ts": "1:12:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:12:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:12:50",
+     "confianca": "media",
+     "justificativa": "presidente da sessão"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:13:02",
+   "processo": "48610.221797/2022 (número aproximado na legenda)",
+   "interessado": "Petrobras; Superintendência de Biocombustíveis e Qualidade de Produtos (SBQ)",
+   "assunto": "Autorização para comercialização continuada de óleo combustível marítimo (bunker) com 24% em volume de biodiesel; inclusão da revisão da Res. ANP 903/2022 na agenda regulatória",
+   "tema": [
+    "biocombustíveis",
+    "navegação / combustível marítimo",
+    "bunker",
+    "sustentabilidade / descarbonização",
+    "agenda regulatória"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Autoriza a Petrobras a comercializar bunker B24 e inclui a revisão da Res. 903/2022 no próximo ciclo da agenda; testes mostraram redução de GEE de 17 a 19% com 24% de biodiesel; autorização vale até a revisão da norma; sem consulta à Procuradoria. Relato ocorreu antes do item 8 por engano do Diretor-Geral, corrigido.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "1:13:20",
+     "confianca": "alta",
+     "justificativa": "testes sem anormalidades nos motores; estratégia IMO de redução de emissões; ISO 8217 (2024) admite biodiesel"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha integralmente",
+     "ts": "1:20:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "concorda",
+     "ts": "1:20:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:20:30",
+     "confianca": "media",
+     "justificativa": "cumprimenta o relator pela sagacidade ao seguir o item 9"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:20:50",
+     "confianca": "media",
+     "justificativa": "presidente da sessão"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:21:30",
+   "processo": "48610.105753/2023 (número aproximado na legenda)",
+   "interessado": "TotalEnergies (operadora); Superintendência de Desenvolvimento e Produção (SDP)",
+   "assunto": "Resultado da análise da revisão 3 do Plano de Desenvolvimento do campo de Lapa, bacia de Santos",
+   "tema": [
+    "exploração e produção",
+    "plano de desenvolvimento",
+    "bacia de Santos",
+    "campo de Lapa"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Aprova a revisão 3 do PD de Lapa (fases 2 e 3: Nordeste e Sudoeste, primeiro óleo da área Sudoeste previsto para agosto de 2025; produção acumulada de cerca de 277 milhões de boe até 2036); sem consulta à Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "1:21:40",
+     "confianca": "alta",
+     "justificativa": "tema técnico; IN 11/2022; NT 18-SDP"
+    },
+    {
+     "diretor": "Patricia Baran",
+     "voto": "acompanha o relator",
+     "ts": "1:27:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "de acordo",
+     "ts": "1:27:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:28:00",
+     "confianca": "media",
+     "justificativa": "sem outros comentários"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:28:20",
+     "confianca": "media",
+     "justificativa": "presidente da sessão"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:27:00",
+   "processo": "48610.013975/2016 (número aproximado na legenda)",
+   "interessado": "Petrobras; Superintendência de Tecnologia e Meio Ambiente (STM)",
+   "assunto": "Recurso da Petrobras contra decisão administrativa em processo de fiscalização dos investimentos em PD&I, ciclo 2015-2018 (165 projetos avaliados)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "PD&I / cláusula de investimento",
+    "petróleo e gás"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "retirado de pauta a pedido do relator",
+   "resumo_voto": "Relator retira de pauta para ajustar o voto (explicar por que acolhe parte do recurso e outra não) e trazer na próxima reunião.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "retira de pauta",
+     "ts": "1:27:10",
+     "confianca": "alta",
+     "justificativa": "ajustes no voto, não na instrução; processo denso"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2",
+   "processo": "minuta que altera Res. ANP 944/2023 e 950/2023 (Decreto 10.139/2019)",
+   "relator": "Daniel Maia",
+   "motivo": "ajustes apontados pela diretora Symone Araújo"
+  },
+  {
+   "id": "4",
+   "processo": "Refmat: alienação fiduciária de estoques mínimos",
+   "relator": "Daniel Maia",
+   "motivo": "aprofundar análise com Procuradoria e SDL"
+  },
+  {
+   "id": "10",
+   "processo": "Recurso Petrobras, fiscalização de PD&I 2015-2018",
+   "relator": "Daniel Maia",
+   "motivo": "ajustar o voto e trazer na próxima reunião"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo, de resoluções e valores podem estar errados; números de processo marcados como aproximados ou truncados.",
+  "Os itens 1 (ata) e 1 (regulatória) têm o mesmo número na pauta (ata e item regulatório 1); diferenciados aqui.",
+  "Presidente da sessão é o Diretor-Geral Rodolfo Saboia (nome da lista: Saboia); seus votos foram inferidos pela fala de proclamação final de cada item (confiança media). A legenda grafa 'Simone Araújo' e 'Patrícia Bar' para Symone Araújo e Patricia Baran.",
+  "Minutos dos votos de seguidores são aproximados (interpolados entre o início do item e a proclamação do resultado); ts dos inícios de itens vêm da transcrição bruta.",
+  "Número do processo do item 1 regulatório truncado na legenda (48610.xxxx/2022).",
+  "Item 4: o número do item aparece como '4ro' na legenda; número do processo aproximado."
+ ]
+}

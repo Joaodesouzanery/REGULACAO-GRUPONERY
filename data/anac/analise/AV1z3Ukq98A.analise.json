@@ -1,0 +1,87 @@
+{
+ "meta": {"video_id": "AV1z3Ukq98A", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "7", "data": "2023-04-26", "formato": "presencial (formato não explícito na legenda)",
+  "presidente_da_sessao": "Tiago Pereira (Diretor-Presidente substituto)",
+  "diretores_presentes": ["Tiago Pereira", "Benevides", "Catanant", "Luiz Ricardo"],
+  "ausentes": [],
+  "observacoes": ["7ª Reunião Deliberativa de 2023; encerrada às 16h.", "A gravação começa no meio do relatório do primeiro item (consulta pública sobre reportes obrigatórios de segurança operacional).", "Itens: 1 reportes obrigatórios (RBAC 121/135/145/175), 2 revisão extraordinária Aeroportos do Nordeste (covid 2022), 3 resoluções 302/116 (parques de abastecimento), pedido de vista coletiva, 4 acordo judicial Guarulhos, extrapauta: referendo de alteração do edital do leilão 1/2023 e isenção RBAC 139."],
+  "ausencias_nota": "Composição presente inferida pelas falas; Juliano Noman não aparece."
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:00:00", "processo": "(não informado na legenda)", "interessado": "operadores aéreos, operadores de aeródromos (consulta pública com 196 contribuições)",
+   "assunto": "Proposta de resolução que institui reportes obrigatórios de ocorrências de segurança operacional (SDCPS, anexo 19 da OACI), com alterações nos RBAC 121, 135, 145 e 175",
+   "tema": ["regulação normativa", "segurança operacional / reportes obrigatórios", "consulta pública", "RBAC"],
+   "relator": "não identificado", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator modernizar o sistema de reportes, atende pendência da auditoria da OACI de 2018; vacatio legis de 18 meses para sanções, providências administrativas preventivas antes de penalidade, sunset clause de até cinco anos (art. 12); suprime os itens 1.1.4.14 e 5.1.9 (interrupção de voo) e 1.2.2.7 e 5.2.3 (reporte agregado de embandeiramento de hélices).",
+   "votos": [
+    {"diretor": "não identificado", "voto": "relator, aprova com supressões de itens", "ts": "0:02:15", "justificativa": "reporte confiável fomenta cultura de segurança; vacatio de 18 meses e sunset de cinco anos", "confianca": "baixa"},
+    {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:08:14", "justificativa": "ação faz parte de conjunto de medidas de confiança e colaboração que elevam a segurança da aviação", "confianca": "alta"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:09:20", "processo": "(não informado na legenda)", "interessado": "Concessionária Aeroportos do Nordeste do Brasil S.A. (bloco Nordeste, contrato 001/ANAC/2019)",
+   "assunto": "Revisão extraordinária do contrato de concessão por impactos remanescentes da covid-19 em 2022; recomposição de cerca de R$ 38,39 milhões (data-base 31/12/2022)",
+   "tema": ["aeroportos / concessões", "reequilíbrio econômico-financeiro", "covid-19", "Recife, Maceió, Aracaju, João Pessoa"],
+   "relator": "Luiz Ricardo", "resultado": "aprovado (resultado não dito expressamente na legenda)",
+   "resumo_voto": "Risco da pandemia é do poder concedente (item 5.2.8 do contrato); recomposição por continuidade do adicional tarifário nos quatro aeroportos e por abatimento da contribuição variável a partir de 2024, após anuência do Ministério de Portos e Aeroportos (art. 18 §1º do Decreto 7.624/2011).",
+   "votos": [
+    {"diretor": "Luiz Ricardo", "voto": "relator, aprova a revisão extraordinária", "ts": "0:10:53", "justificativa": "risco do poder concedente; análise técnica da SRA; forma de recomposição coincide com o pedido da concessionária", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:14:04", "processo": "(não informado na legenda)", "interessado": "operadores aeroportuários, distribuidoras de combustível e prestadores de serviços auxiliares (citados: entre outros, Raízen, Vibra)",
+   "assunto": "Alteração das resoluções 302/2014 (áreas aeroportuárias e acesso aos parques de abastecimento de aeronaves; Guarulhos e Galeão) e 116/2009 (serviços auxiliares ao transporte aéreo); item da agenda regulatória 2021-2022; CP 9/2022 com 120 contribuições",
+   "tema": ["regulação normativa", "aeroportos / áreas aeroportuárias", "combustível de aviação / parques de abastecimento", "consulta pública", "aeródromos delegados"],
+   "relator": "Benevides", "resultado": "pedido de vista coletiva",
+   "resumo_voto": "Relator vota favoravelmente: mantém a regra federal para aeródromos delegados com estados e municípios como primeira instância de mediação, exige submissão prévia de contratos de dutos e hidrantes, acesso compartilhado em Guarulhos e Galeão (capítulo 3A), remuneração por custos não amortizados; recomenda nova consulta pública para as mudanças na resolução 116. Pedido de vista coletiva sobretudo pelos aeródromos delegados.",
+   "votos": [
+    {"diretor": "Benevides", "voto": "relator, aprova com ajustes (itens 2.10, 2.16 e 2.30/2.32)", "ts": "0:17:42", "justificativa": "aperfeiçoa alocação e remuneração de áreas e acesso ao parque de abastecimento; mudanças na res. 116 devem passar por escrutínio público", "confianca": "alta"},
+    {"diretor": "não identificado", "voto": "pede vista coletiva", "ts": "0:36:21", "justificativa": "modificações trazidas pelo relator, sobretudo quanto aos aeroportos delegados; dois diretores pediram vista, sem identificação na legenda", "confianca": "baixa"}
+   ]
+  },
+  {
+   "id": "4", "ts": "0:36:42", "processo": "(não informado na legenda)", "interessado": "Concessionária do Aeroporto Internacional de Guarulhos",
+   "assunto": "Acordo judicial sobre a contribuição fixa de 2021 (reprogramação, Portaria 139/2021; mandado de segurança no TRF-1); acordo com efeitos retroativos a 11/11/2022 e valor de cerca de R$ 14,2 milhões devido à ANAC (multa e juros)",
+   "tema": ["aeroportos / concessões", "acordo judicial", "contribuição fixa", "Guarulhos", "solução consensual"],
+   "relator": "Benevides", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Sem óbices técnicos ou jurídicos; solução consensual vantajosa; autoriza a celebração do acordo com a sugestão da concessionária e retorno à Procuradoria; saldo de crédito a compensar com a contribuição variável vencendo em 15/05/2023.",
+   "votos": [
+    {"diretor": "Benevides", "voto": "relator, autoriza o acordo", "ts": "0:43:16", "justificativa": "meios consensuais devem ser favorecidos; segurança jurídica; elogia a Procuradoria", "confianca": "alta"},
+    {"diretor": "Tiago Pereira", "voto": "acompanha o relator (anuncia aprovação por unanimidade)", "ts": "0:50:10", "confianca": "baixa"},
+    {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:50:10", "confianca": "baixa"},
+    {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:50:10", "confianca": "baixa"}
+   ]
+  },
+  {
+   "id": "EP1", "ts": "0:50:41", "processo": "Leilão 1/2023 (infraestrutura aeroportuária)", "interessado": "Comissão Especial de Licitação",
+   "assunto": "Referendo da Decisão 608 (19/04/2023) do Diretor-Presidente substituto: correção de erros materiais nos itens 5.5.28 e 5.5.29 do anexo 23 (minuta do contrato) do edital do leilão 1/2023 (extrapauta)",
+   "tema": ["referendo", "licitação / edital de leilão", "aeroportos / concessões"],
+   "relator": "Tiago Pereira", "resultado": "submetido a referendo; resultado não audível na legenda",
+   "resumo_voto": "Correções sem impacto na formulação de propostas nem ônus adicional; urgência justificou decisão ad referendum (art. 6º do Regimento, Res. 381/2016; art. 30 da Res. 166/2020).",
+   "votos": [
+    {"diretor": "Tiago Pereira", "voto": "relator, submete a decisão ad referendum à confirmação", "ts": "0:51:50", "justificativa": "erros materiais; urgência e relevância", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "EP2", "ts": "0:54:43", "processo": "(não informado na legenda)", "interessado": "Concessionária dos Aeroportos da Amazônia S.A. e outros aeródromos (12: Porto Velho, Boa Vista, Rio Branco, Cruzeiro do Sul, Tabatinga, Corumbá, Macapá, Parnaíba, Pelotas, Ribeirão Preto, São José dos Campos, São Roque)",
+   "assunto": "Isenção temporária (até 01/05/2025) do requisito do RBAC 139 (parágrafo 139.1(a)) para aeródromos com status internacional sem certificado operacional (extrapauta)",
+   "tema": ["seguranca / certificação", "RBAC 139", "aeroportos", "isenção de requisito"],
+   "relator": "Catanant", "resultado": "voto favorável do relator; resultado não dito expressamente na legenda",
+   "resumo_voto": "Concede a isenção aos 5 aeroportos da concessionária e estende aos outros 7; determina que a SIA apresente proposta de regramento específico para aeroportos com voos internacionais esporádicos (diferenciando dos designados pela Res. 181/2011), a ser apreciada tempestivamente.",
+   "votos": [
+    {"diretor": "Catanant", "voto": "relator, concede isenção e estende a sete aeroportos", "ts": "0:57:03", "justificativa": "baixo ou nenhum movimento internacional; mitigação do risco; retirar o status prejudicaria o planejamento na Amazônia; precedentes europeus", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com erros; não há números de processo na legenda.",
+  "O relator do item 1 não foi identificado (a gravação começa no meio do relatório); voto atribuído a «não identificado».",
+  "Relator do item 2 inferido como Luiz Ricardo pela fala «diretor Ricardo, o voto» (confiança media); em Catanant o nome aparece como «Ricardo katanan».",
+  "Tiago Pereira presidiu como Diretor-Presidente substituto (dito na sessão); votos de seguidores no item 4 inferidos de «aprovado por unanimidade», sem fala individual.",
+  "Os pedidos de vista coletiva no item 3 não identificam os diretores; resultados dos itens extrapauta (referendo e isenção) não aparecem na legenda.",
+  "Nome «Rogério Benevides» na legenda mapeado para Benevides; Noman não aparece na sessão."
+ ]
+}

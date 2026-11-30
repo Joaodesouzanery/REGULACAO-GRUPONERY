@@ -1,0 +1,993 @@
+{
+ "meta": {
+  "video_id": "AJNa6iA07GE",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1129",
+  "data": "2023-12-21",
+  "formato": "videoconferência/híbrido (não confirmado)",
+  "presidente_da_sessao": "Saboia (Diretor-Geral Rodolfo Saboia)",
+  "diretores_presentes": [
+   "Saboia",
+   "Symone Araújo",
+   "Cláudio Jorge",
+   "Daniel Maia",
+   "Fernando Moura"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Última reunião do ano e última de Cláudio Jorge, cujo mandato terminou em 21/12/2023; despedidas a partir de ~3:46:00 e encerramento às ~4:13:01.",
+   "Pauta: ata e resoluções (extrapauta), itens 1 a 17 e extrapautas 18 e 19; itens 3 e 10 não foram deliberados (vista e retirada); itens 9, 11-13 e 14-17 votados em bloco.",
+   "Cláudio Jorge cita 1 ano, 10 meses e 21 dias de mandato e balanço de 326 documentos, 1056 processos e 50 propostas relatadas."
+  ]
+ },
+ "itens": [
+  {
+   "id": "ata",
+   "ts": "0:04:57",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação da ata da 1128ª reunião e das resoluções de diretoria dos circuitos deliberativos 550 a 559, 561 a 570, 572 a 574 e 576 a 581 de 2023 (extrapauta)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Saboia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Todos os diretores presentes manifestaram acordo com a ata e as resoluções.",
+   "votos": [
+    {
+     "diretor": "Saboia",
+     "voto": "propõe e declara aprovada",
+     "ts": "0:04:57",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "de acordo",
+     "ts": "0:05:23",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "de acordo",
+     "ts": "0:05:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "de acordo",
+     "ts": "0:06:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "de acordo",
+     "ts": "0:06:24",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "0:07:19",
+   "processo": "48610.002893/2022 (número pela legenda)",
+   "interessado": "SPG - Superintendência de Participações Governamentais",
+   "assunto": "Revisão da Resolução ANP 874/2022 (preço de referência do petróleo para participações governamentais): nova audiência pública precedida de consulta pública de 45 dias sobre nova minuta (troca do derivado pesado de referência de óleo combustível 3,5% S para 0,5% S FOB Rotterdam, vacância de 180 dias e implementação gradual em 12 meses)",
+   "tema": [
+    "preço de referência do petróleo",
+    "participações governamentais / royalties",
+    "regulação normativa (resolução, consulta e audiência pública, AIR)",
+    "exploração e produção",
+    "comandos temporais / vacância"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Nova consulta (45 dias) e audiência pública porque a minuta mudou materialmente (cotação Platts do derivado pesado e comandos temporais: vacância de 180 dias e escalonamento de 25% a cada 4 meses); impacto estimado de 5,4% na arrecadação de royalties contra 6,5% da proposta anterior.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova nova consulta e audiência pública",
+     "ts": "0:34:35",
+     "justificativa": "mudanças de mérito na minuta (derivado pesado e comandos temporais) exigem nova participação social; escalonamento mitiga impacto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "0:34:39",
+     "justificativa": "nova consulta é oportuna porque a minuta 2 difere de forma significativa da inicial; escalonamento de 25% a cada 4 meses dá equilíbrio e transparência; destaca a análise jurídica da Procuradoria após a participação social",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "de acordo com a proposta",
+     "ts": "0:38:19",
+     "justificativa": "os comandos temporais, por si, justificam nova rodada; carência de 180 dias e escada de 4 em 4 meses têm base na Res. CNPE 5/2017 e na capacidade operacional da ANP; rejeita fixar periodicidade mínima na norma (estabilidade vem do rito regulatório e da autonomia da agência); comenta a ação do RJ/ES no STF",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "de acordo",
+     "ts": "0:57:39",
+     "justificativa": "medidas mitigam impacto sobre estados e municípios; consulta nova é fundamental porque a mudança altera o fundamento da minuta; lembra que preço de referência serve a royalties e não a preço de venda",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "segue o voto da relatora",
+     "ts": "0:59:36",
+     "justificativa": "caso difícil por haver mérito nas razões de todas as partes; elogia a busca de modulação pelas melhores práticas e interesse público; após a votação comenta a externalidade do preço de referência sobre o modelo tributário e o refino",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "1:01:55",
+   "processo": "48610.226080/2023 (número pela legenda)",
+   "interessado": "SBQ - Superintendência de Biocombustíveis e Qualidade de Produtos",
+   "assunto": "Revisão da Resolução ANP 791/2019 (metas individuais do RenovaBio): consulta pública de 45 dias seguida de audiência pública e aprovação da AIR para permitir redução da meta individual do distribuidor com contratos de fornecimento superiores a 1 ano com empresas comercializadoras de etanol (Lei 14.592/2023)",
+   "tema": [
+    "RenovaBio / CBIOs",
+    "biocombustíveis",
+    "distribuição de combustíveis",
+    "regulação normativa (resolução, consulta e audiência pública, AIR)"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "A Lei 14.592/2023 passou a prever contratos com comercializadoras de etanol (de produtor com certificado de produção eficiente); minuta inclui a hipótese, com AIR e consulta de 45 dias.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova consulta pública e AIR",
+     "ts": "1:02:38",
+     "justificativa": "adequar a regulação à nova redação do art. 8 da Lei 13.576/2017",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha",
+     "ts": "1:09:48",
+     "justificativa": "parabeniza a AIR; a nota técnica explica a demora",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "de acordo",
+     "ts": "1:10:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:11:00",
+     "justificativa": "implementação do RenovaBio passo a passo; participação social dá segurança ao programa, com credibilidade do lastro",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:12:26",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:12:35",
+   "processo": "48610.2564/2022 (número pela legenda)",
+   "interessado": "SIM - Superintendência de Infraestrutura e Movimentação",
+   "assunto": "Aprovação do relatório de AIR do grupo de trabalho sobre acesso negociado e não discriminatório de terceiros a gasodutos de escoamento, instalações de tratamento ou processamento de gás natural e terminais de GNL (art. 28 da Lei 14.134/2021 e art. 16 do Decreto 10.712/2021)",
+   "tema": [
+    "gás natural",
+    "acesso de terceiros / gasodutos de escoamento",
+    "terminais de GNL",
+    "regulação normativa (AIR)"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "retirado de pauta por pedido de vista",
+   "resumo_voto": "Antes do relato, Daniel Maia pediu vista por dúvidas sobre as alternativas do relatório; consultará a Procuradoria e a área técnica.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "pede vista",
+     "ts": "1:13:25",
+     "justificativa": "dúvidas sobre alternativas constantes do relatório; fará consulta à Procuradoria e à área",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:13:56",
+   "processo": "48610.23866/2023 (número pela legenda)",
+   "interessado": "SAG - Superintendência de Avaliação Geológica e Econômica",
+   "assunto": "Calendário estratégico de avaliação geológica e econômica do polígono do pré-sal (solicitação do MME, Ofício 101/2022 SPG/MME): aprovar o primeiro calendário (4 projetos, cerca de 32.000 km2, 5 a 6 meses cada), tornar pública a nota técnica 26/2023 e determinar que a SAG apresente no 1º trimestre de 2024 o calendário para áreas da oferta permanente de concessão",
+   "tema": [
+    "exploração e produção",
+    "pré-sal / polígono",
+    "oferta permanente",
+    "estudos geológicos e econômicos",
+    "previsibilidade"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Proposta inédita de publicar calendário de estudos para dar previsibilidade e atrair investimento; segue ao CNPE a eventual inclusão de áreas na oferta permanente.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, aprova",
+     "ts": "1:14:16",
+     "justificativa": "previsibilidade e transparência dos estudos para atrair investimentos e mitigar riscos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha",
+     "ts": "1:19:51",
+     "justificativa": "mais um instrumento de previsibilidade; definição de rodadas é competência do CNPE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha",
+     "ts": "1:20:26",
+     "justificativa": "pede coerência entre áreas (SDP, SCP, contratos); oferece acompanhar os aspectos ambientais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:23:04",
+     "justificativa": "propõe que o colegiado avance para diretrizes estratégicas na colocação de blocos, considerando transição energética, meio ambiente e povos originários",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:27:34",
+     "justificativa": "previsibilidade reduz risco dos operadores (dados sísmicos e licenciamento); importante que áreas de meio ambiente acompanhem",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:30:34",
+   "processo": "48610.230932/2023 (número pela legenda)",
+   "interessado": "SFI - Superintendência de Fiscalização do Abastecimento",
+   "assunto": "Aprovação do Plano Anual de Fiscalização 2024 da SFI e da nova metodologia e premissas (notas técnicas 4, 5 e 6/2023): metas de 14.000 ações em campo e 19.000 ações gerais, com direcionadores qualitativos e quantitativos",
+   "tema": [
+    "fiscalização e sanções",
+    "abastecimento / combustíveis",
+    "plano anual de fiscalização",
+    "inteligência de dados"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Plano baseado em três documentos (demanda ideal, capacidade de execução e direcionamento por núcleo regional); apresentado pelo superintendente adjunto Carlos Neri; piloto no núcleo de São Paulo.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "1:30:57",
+     "justificativa": "modernizar a fiscalização com dados e prioridades definidas pelo colegiado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "de acordo, com satisfação",
+     "ts": "1:53:31",
+     "justificativa": "direcionadores qualitativos e uso de dados são inovadores; julgamento tempestivo é parte essencial da fiscalização; atuação integrada com SPC, SBQ e SDL",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "de acordo",
+     "ts": "2:01:01",
+     "justificativa": "marco de mudança de paradigma, com inteligência e ações mais assertivas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "de acordo",
+     "ts": "2:02:22",
+     "justificativa": "plano sinaliza a prioridade da fiscalização, a face da ANP junto ao consumidor; integração entre áreas e comitê de downstream",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha",
+     "ts": "2:06:57",
+     "justificativa": "saúda a nova abordagem com uso racional de inteligência e dados",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "2:07:33",
+   "processo": "48620.000897/2018 (número pela legenda)",
+   "interessado": "Revendedor varejista de GLP (José Adolfo Filho Gás, microempresa)",
+   "assunto": "Julgamento de pedido de revisão em segunda instância administrativa (revendedor de GLP autuado em 2008 por condições de segurança, informações ao consumidor e ausência de balança aferida): declarar nula a decisão da primeira instância que reenquadrou a infração e restabelecer a RD 439/2020",
+   "tema": [
+    "fiscalização e sanções",
+    "GLP / revenda varejista",
+    "recursos administrativos",
+    "lei de penalidades (Lei 9.847/1999, art. 3)",
+    "pedido de revisão"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Primeira instância decidiu pedido de revisão de decisão da Diretoria, sem competência (art. 65 do regimento); Procuradoria apontou nulidade e risco de efeito multiplicador; relator proporá enunciado sobre perigo direto e iminente (Portaria 159/2020).",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, declara nula a decisão e restabelece a RD 439/2020",
+     "ts": "2:07:51",
+     "justificativa": "nulidade por incompetência do julgador de primeira instância; não há fato novo para a revisão; matéria sobre perigo direto e iminente merece enunciado vinculante",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha",
+     "ts": "2:20:15",
+     "justificativa": "vício de competência atestado pela Procuradoria; sugere controles internos (checklist) na recepção de recursos e uniformizar o enquadramento do inciso VIII",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha",
+     "ts": "2:25:37",
+     "justificativa": "a lei é igual para todos; apoia consultar a área de segurança operacional e considerar o efeito social",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator integralmente",
+     "ts": "2:27:58",
+     "justificativa": "uniformizar o entendimento traz economia processual",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha também o voto do relator",
+     "ts": "2:28:42",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "2:28:50",
+   "processo": "48610.216044/2020 (número pela legenda)",
+   "interessado": "FECOMBUSTÍVEIS (Federação Nacional do Comércio de Combustíveis e Lubrificantes)",
+   "assunto": "Recurso da Fecombustíveis contra a metodologia de divulgação de preços de distribuição declarados no SIMP (fim da divulgação granular por posto); estudo da GO Associados refutado pela nota técnica 53/2023 SDC: conhecer e negar provimento",
+   "tema": [
+    "defesa da concorrência",
+    "preços de distribuição de combustíveis",
+    "transparência de preços / SIMP",
+    "distribuição de combustíveis",
+    "recursos administrativos"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (5 votos); recurso conhecido e negado",
+   "resumo_voto": "Divulgação granular de preços de distribuição poderia facilitar colusão; posição da SDC corroborada pelo CADE e pela OCDE.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:29:11",
+     "justificativa": "base técnica da SDC (nota técnica 53/2023) refuta os argumentos da GO Associados; risco concorrencial da divulgação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha",
+     "ts": "2:38:46",
+     "justificativa": "acompanha sem maiores detalhes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha",
+     "ts": "2:38:59",
+     "justificativa": "análise robusta da SDC para este tipo de dado; faz ressalvas próprias sobre outras manifestações da SDC",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:39:26",
+     "justificativa": "sem outros comentários",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "segue o voto do relator",
+     "ts": "2:40:16",
+     "justificativa": "qualidade e rubustez da área técnica mostram que é a melhor prática quanto aos impactos da divulgação",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "2:40:25",
+   "processo": "48610.205182/2023 (número pela legenda)",
+   "interessado": "Petrobras",
+   "assunto": "Pedido de reconsideração da Petrobras contra a RD 455/2023 (TAC de conteúdo local, Res. ANP 848/2021: mão de obra técnica própria e itens em estoque no relatório de execução do TAC): receber a carta como pedido de reconsideração, conforme parecer da Procuradoria e análise da SCL",
+   "tema": [
+    "conteúdo local",
+    "TAC / termo de ajustamento de conduta",
+    "exploração e produção",
+    "recursos administrativos"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Relatora vota por receber a carta GPP/EEP 3/2023 como pedido de reconsideração (e não recurso), em linha com a Procuradoria e a SCL, que recomendavam manter a RD 455/2023 e negavam regra de transição; texto da legenda não deixa explícito o dispositivo de manutenção.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, recebe como pedido de reconsideração",
+     "ts": "2:40:50",
+     "justificativa": "SCL e Procuradoria concluíram que os argumentos repetem os já decididos; sem respaldo para regra de transição",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a relatora",
+     "ts": "2:54:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha",
+     "ts": "2:54:28",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha a relatora",
+     "ts": "2:54:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha a relatora",
+     "ts": "2:54:39",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "2:56:09",
+   "processo": "48610.005379/2024 (número pela legenda; ano duvidoso)",
+   "interessado": "UFRJ / NUCAT",
+   "assunto": "Atualização de credenciamento (extensão de escopo) da unidade de pesquisa NUCAT, núcleo de catálise da UFRJ (cláusula de PD&I; Res. ANP 917/2023; votado em bloco com 9, 11, 12 e 13)",
+   "tema": [
+    "PD&I / cláusula de investimento em pesquisa",
+    "credenciamento de unidades de pesquisa",
+    "exploração e produção"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (5 votos, em bloco)",
+   "resumo_voto": "Parecer da STM: unidade tem infraestrutura, equipe e experiência compatíveis com as linhas de pesquisa; recomendação de deferimento.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "2:56:27",
+     "justificativa": "atende à Res. 917/2023 conforme parecer da STM",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:02:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "3:02:19",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:02:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "3:02:33",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "2:56:09",
+   "processo": "",
+   "interessado": "Unilab / IEDS",
+   "assunto": "Credenciamento da unidade de pesquisa IEDS (Instituto de Engenharias e Desenvolvimento Sustentável) da Unilab, Redenção (CE) (cláusula de PD&I; Res. ANP 917/2023; votado em bloco com 9, 11, 12 e 13)",
+   "tema": [
+    "PD&I / cláusula de investimento em pesquisa",
+    "credenciamento de unidades de pesquisa",
+    "exploração e produção"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (5 votos, em bloco)",
+   "resumo_voto": "Parecer da STM: unidade tem infraestrutura, equipe e experiência compatíveis com as linhas de pesquisa; recomendação de deferimento.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "2:56:27",
+     "justificativa": "atende à Res. 917/2023 conforme parecer da STM",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:02:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "3:02:19",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:02:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "3:02:33",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "2:56:09",
+   "processo": "",
+   "interessado": "USP",
+   "assunto": "Credenciamento do Laboratório de Fisiologia e Genética de Corais, Centro de Biologia Marinha da USP (cláusula de PD&I; Res. ANP 917/2023; votado em bloco com 9, 11, 12 e 13)",
+   "tema": [
+    "PD&I / cláusula de investimento em pesquisa",
+    "credenciamento de unidades de pesquisa",
+    "exploração e produção"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (5 votos, em bloco)",
+   "resumo_voto": "Parecer da STM: unidade tem infraestrutura, equipe e experiência compatíveis com as linhas de pesquisa; recomendação de deferimento.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "2:56:27",
+     "justificativa": "atende à Res. 917/2023 conforme parecer da STM",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:02:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "3:02:19",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:02:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "3:02:33",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "2:56:09",
+   "processo": "",
+   "interessado": "UFRGS",
+   "assunto": "Credenciamento do Laboratório de Matemática Aplicada e Oceanografia Computacional da UFRGS (cláusula de PD&I; Res. ANP 917/2023; votado em bloco com 9, 11, 12 e 13)",
+   "tema": [
+    "PD&I / cláusula de investimento em pesquisa",
+    "credenciamento de unidades de pesquisa",
+    "exploração e produção"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (5 votos, em bloco)",
+   "resumo_voto": "Parecer da STM: unidade tem infraestrutura, equipe e experiência compatíveis com as linhas de pesquisa; recomendação de deferimento.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "2:56:27",
+     "justificativa": "atende à Res. 917/2023 conforme parecer da STM",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:02:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "3:02:19",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:02:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "3:02:33",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "2:55:25",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Item 10 da pauta (assunto não anunciado na legenda), retirado de pauta a pedido do relator após alerta da diretora Symone Araújo",
+   "tema": [
+    "retirado de pauta"
+   ],
+   "relator": "Saboia",
+   "resultado": "retirado de pauta a pedido do relator",
+   "resumo_voto": "Relator quis analisar com mais calma pontos apontados por Symone Araújo.",
+   "votos": []
+  },
+  {
+   "id": "14",
+   "ts": "3:02:54",
+   "processo": "",
+   "interessado": "CNC Brasil Petróleo e Gás / Laboratório de Nanotecnologia Supercrítica da UFBA",
+   "assunto": "Autorização de projeto com recursos de PD&I: melhoria de infraestrutura laboratorial (cerca de R$ 2,1 milhões; captura de CO2 de gás associado do pré-sal) (Res. ANP 918/2013, art. 59; votado em bloco com 14 a 17)",
+   "tema": [
+    "PD&I / cláusula de investimento em pesquisa",
+    "infraestrutura laboratorial",
+    "exploração e produção"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (5 votos, em bloco)",
+   "resumo_voto": "Pareceres da STM (243, 260, 261 e 266/2023) concluem que os projetos atendem ao regulamento.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "3:02:54",
+     "justificativa": "pareceres da STM atestam atendimento ao regulamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente",
+     "ts": "3:09:13",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha",
+     "ts": "3:09:20",
+     "justificativa": "brinca sobre a leitura de termos de geologia",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:09:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "3:10:13",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "3:02:54",
+   "processo": "",
+   "interessado": "ExxonMobil Exploração Brasil / NUCAT-UFRJ",
+   "assunto": "Autorização de projeto com recursos de PD&I: infraestrutura laboratorial (cerca de R$ 3,5 milhões; biocombustíveis de 2ª a 4ª geração, etanol a oxigenados na faixa do diesel) (Res. ANP 918/2013, art. 59; votado em bloco com 14 a 17)",
+   "tema": [
+    "PD&I / cláusula de investimento em pesquisa",
+    "infraestrutura laboratorial",
+    "exploração e produção"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (5 votos, em bloco)",
+   "resumo_voto": "Pareceres da STM (243, 260, 261 e 266/2023) concluem que os projetos atendem ao regulamento.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "3:02:54",
+     "justificativa": "pareceres da STM atestam atendimento ao regulamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente",
+     "ts": "3:09:13",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha",
+     "ts": "3:09:20",
+     "justificativa": "brinca sobre a leitura de termos de geologia",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:09:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "3:10:13",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "3:02:54",
+   "processo": "",
+   "interessado": "ExxonMobil Exploração Brasil / LABEST-UFRJ",
+   "assunto": "Autorização de projeto com recursos de PD&I: aquisição de equipamentos (cerca de R$ 1 milhão; pasta de cimentação resistente a CO2 para armazenamento de carbono) (Res. ANP 918/2013, art. 59; votado em bloco com 14 a 17)",
+   "tema": [
+    "PD&I / cláusula de investimento em pesquisa",
+    "infraestrutura laboratorial",
+    "exploração e produção"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (5 votos, em bloco)",
+   "resumo_voto": "Pareceres da STM (243, 260, 261 e 266/2023) concluem que os projetos atendem ao regulamento.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "3:02:54",
+     "justificativa": "pareceres da STM atestam atendimento ao regulamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente",
+     "ts": "3:09:13",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha",
+     "ts": "3:09:20",
+     "justificativa": "brinca sobre a leitura de termos de geologia",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:09:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "3:10:13",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "ts": "3:02:54",
+   "processo": "",
+   "interessado": "Petrobras / Laboratório de Geologia Sedimentar e Ambiental da UFPE",
+   "assunto": "Autorização de projeto com recursos de PD&I: microscópio e equipamentos (cerca de R$ 4 milhões; micropaleontologia, ostracodes) (Res. ANP 918/2013, art. 59; votado em bloco com 14 a 17)",
+   "tema": [
+    "PD&I / cláusula de investimento em pesquisa",
+    "infraestrutura laboratorial",
+    "exploração e produção"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (5 votos, em bloco)",
+   "resumo_voto": "Pareceres da STM (243, 260, 261 e 266/2023) concluem que os projetos atendem ao regulamento.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "3:02:54",
+     "justificativa": "pareceres da STM atestam atendimento ao regulamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente",
+     "ts": "3:09:13",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha",
+     "ts": "3:09:20",
+     "justificativa": "brinca sobre a leitura de termos de geologia",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:09:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "3:10:13",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "ts": "3:10:31",
+   "processo": "48610.238965/2023 (número pela legenda)",
+   "interessado": "NTS - Nova Transportadora do Sudeste",
+   "assunto": "Extrapauta: consulta pública de 45 dias sobre a proposta tarifária da NTS para contratação de capacidade de transporte firme de gás natural em 2024 a 2028 (nota técnica 10/2023 SIM; Lei 14.134/2021, art. 9)",
+   "tema": [
+    "gás natural",
+    "transporte de gás / tarifa de transporte",
+    "chamada pública de capacidade",
+    "consulta pública",
+    "regulação tarifária"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (5 votos)",
+   "resumo_voto": "Pela PGF não cabe parecer sobre tema técnico tarifário; prazo de 90 dias da Res. ANP 15/2014 recomenda submeter já a consulta.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, aprova consulta pública de 45 dias",
+     "ts": "3:11:05",
+     "justificativa": "cumprir o art. 9 da Lei 14.134/2021 e o prazo regimental para a contratação firme de 2024",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "3:16:13",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha",
+     "ts": "3:16:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:16:29",
+     "justificativa": "todas as contribuições serão analisadas pela área técnica; agora se aprova apenas a consulta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "3:17:27",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "ts": "3:17:36",
+   "processo": "48610.233159/2022 (número pela legenda)",
+   "interessado": "Refina Brasil (pleito de ampliação citado); refinarias com contratos de cessão de espaço",
+   "assunto": "Extrapauta: prorrogação da vigência da medida regulatória cautelar da Res. ANP 922/2023 (armazenagem em instalações produtoras de derivados; arts. 26-A e 42 da Res. 852/2021) até a conclusão da ação regulatória 3.6 da agenda, com adendo de Daniel Maia explicitando o alcance (sem novos contratos de cessão de espaço para biocombustíveis; prorrogação dos contratos vigentes permitida)",
+   "tema": [
+    "armazenagem em instalações produtoras / refinarias",
+    "medida regulatória cautelar",
+    "refino",
+    "biocombustíveis",
+    "regulação normativa (AIR, agenda regulatória)"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 votos), com texto complementar de Daniel Maia",
+   "resumo_voto": "Prorroga-se só o prazo (até a conclusão da AIR); adendo esclarece que a cautelar não permite novos contratos de cessão de espaço para biocombustíveis, mas permite prorrogar os já celebrados e novos contratos para derivados de petróleo produzidos por terceiros; pleito da Refina Brasil de ampliação fica para depois.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova prorrogação (aceita o adendo de Daniel Maia)",
+     "ts": "3:17:57",
+     "justificativa": "prazo vence em 01/01/2024; AIR em curso; só prazo, sem mudar o conteúdo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "propõe texto complementar e aprova a prorrogação",
+     "ts": "3:27:40",
+     "justificativa": "explicitar o alcance da cautelar sem inovar, evitando dúvidas de agentes e áreas; ampliação fica para a AIR ou processo próprio",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a proposta de Daniel Maia",
+     "ts": "3:34:04",
+     "justificativa": "texto traz clareza sobre o escopo e o alcance da cautelar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "de acordo",
+     "ts": "3:35:33",
+     "justificativa": "pediu esclarecimentos sobre biocombustíveis; defende celeridade da AIR pelo impacto em refinarias privadas, emprego e interior",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "a favor da proposta de Daniel Maia",
+     "ts": "3:45:50",
+     "justificativa": "nova redação explicita, sem inovar, o propósito original da cautelar",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3",
+   "motivo": "pedido de vista de Daniel Maia"
+  },
+  {
+   "id": "10",
+   "motivo": "retirado a pedido do relator (Saboia)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo, resoluções e valores podem estar errados; números de processo marcados (número pela legenda) são aproximados.",
+  "Nome Simone na legenda = Symone Araújo; Saboia = Diretor-Geral Rodolfo Saboia (nome citado na abertura), que vota por último.",
+  "Votos de quem apenas acompanha o relator têm ts aproximado e confiança media; nos itens em bloco (9, 11-13 e 14-17) o voto de cada diretor vale para todos os itens do bloco.",
+  "Item 10 não teve assunto anunciado; item 9 foi tratado no bloco apesar de confusão verbal do DG sobre quais itens foram retirados (a votação em bloco abrange 9, 11, 12 e 13).",
+  "Item 8: o dispositivo final do voto na legenda é apenas receber a carta como pedido de reconsideração; a manutenção da RD 455/2023 é inferida do parecer da Procuradoria e da SCL.",
+  "No item 4, a longa fala após o voto de Saboia (sobre sísmica e previsibilidade) foi atribuída ao DG por inferência; pode ser de Cláudio Jorge.",
+  "Item 1: a fala do Daniel Maia sobre o STF refere-se à ação civil originária do RJ/ES.",
+  "Falas de agradecimento do fim da sessão (Fernando Moura, Daniel Maia, Symone Araújo, Saboia e Cláudio Jorge) não geram votos."
+ ]
+}

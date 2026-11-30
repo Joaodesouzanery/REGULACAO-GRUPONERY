@@ -1,0 +1,33 @@
+{
+  "meta": {"video_id": "IwYVK2gIE_0", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "900", "data": "2024-02-06", "formato": "presencial com transmissão pelo YouTube",
+    "presidente_da_sessao": "Ana Carolina Argolo (Diretora-Presidente)",
+    "diretores_presentes": ["Ana Carolina Argolo", "Marcelo Medeiros", "Filipe Sampaio", "Nazareno Araújo"],
+    "ausentes": [],
+    "observacoes": ["Reunião deliberativa ordinária de 06/02/2024 (título do vídeo traz 2024-02-07 como data de publicação), iniciada 14h35 e encerrada 15h18.", "Ata da 899 dispensada de leitura e aprovada.", "Pauta com item único: processo 843/2023 (classificação transitória do trecho do rio Saia Velha), voto-vista de Filipe Sampaio; nova vista pedida pela Diretora-Presidente."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:05:00",
+      "processo": "843/2023", "interessado": "Saneago (Saneamento de Goiás S.A.); CBH Paranaíba; SRE e SHE da ANA",
+      "assunto": "Classificação transitória como classe 3 do trecho do rio Saia Velha (GO), da confluência do Ribeirão Mangal até a foz no rio São Bartolomeu, bacia do Paranaíba; voto-vista",
+      "tema": ["outorga", "enquadramento de corpos de água", "classe transitória", "saneamento / esgotamento sanitário", "regulação normativa (resolução, agenda regulatória meta 1.9)", "Saneago", "bacia do rio Paranaíba", "Cidade Ocidental, Valparaíso e Luziânia (GO)"],
+      "relator": "Filipe Sampaio (relator de vista; relator original Mauricio Abijaodi, mandato encerrado em 15/01/2024)",
+      "resultado": "Nova vista concedida pela Diretora-Presidente Ana Carolina Argolo; processo retorna à pauta, sem deliberação final. Filipe Sampaio incluiu em seu voto prazo de 30 dias para SRE e SHE apresentarem minuta de ato normativo sobre procedimento de classe transitória.",
+      "resumo_voto": "Filipe Sampaio (vista pedida na RDO 888, 04/09/2023) apresentou relato e voto favorável à resolução de classe 3 transitória, citando fatos novos: deliberação 146/2023 do CBH Paranaíba, nota técnica 45/2023 da SHE, manifestação da PFE, atualização do plano da bacia em curso e benefício a cerca de 180 mil pessoas e investimento de cerca de 270 milhões. A Diretora-Presidente pediu vista, sem análise de mérito, para aguardar o ato normativo.",
+      "votos": [
+        {"diretor": "Filipe Sampaio", "voto": "voto-vista: aprova a classificação transitória como classe 3", "ts": "0:45:02", "justificativa": "Entende que a classe transitória é etapa do planejamento rumo ao rio que podemos ter; a decisão beneficia cerca de 180 mil pessoas, atende metas de universalização do marco legal do saneamento e fatos novos (deliberação 146 do CBH Paranaíba, nota técnica 45/2023) aclararam as ressalvas do relator anterior. Determina que SRE e SHE apresentem minuta de ato normativo em 30 dias.", "tom": "enfático, urgência social", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "pede vista", "ts": "0:46:00", "justificativa": "Pede vista, sem análise de mérito, por haver fatos novos e para que o ato normativo de procedimentos de enquadramento transitório esteja pronto, tornando a decisão mais segura; compromete-se a retornar o assunto à pauta dentro do prazo de 30 dias.", "tom": "cauteloso", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente não nomeada na legenda: a sessão é conduzida pela Diretora-Presidente, citada como «Carolina»; atribuída a Ana Carolina Argolo por inferência (confiança media).",
+    "Marcelo Medeiros e Nazareno Araújo estiveram presentes, mas não votaram: o pedido de vista suspendeu a deliberação.",
+    "Legenda automática com erros (ex.: «Maurício abalde» = Mauricio Abijaodi; «Marcelo diretor» = Marcelo Medeiros); minutos do pedido de vista aproximados.",
+    "Hora de abertura na legenda aparece truncada («14 11:35»); considerada aproximada.",
+    "Primeiro ts do item (0:05:00) é aproximado; apresentação do item em ~0:05:00 e pedido de vista da RDO 888 em ~0:07:14."
+  ]
+}

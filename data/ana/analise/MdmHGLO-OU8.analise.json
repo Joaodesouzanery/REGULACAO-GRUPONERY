@@ -1,0 +1,69 @@
+{
+  "meta": {"video_id": "MdmHGLO-OU8", "fonte": "legenda automática do YouTube; falantes não identificados no texto (só um marcador de tempo); ts de votos aproximados via transcricoes/MdmHGLO-OU8.json", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "880", "data": "2023-06-22", "formato": "presencial, transmitida no YouTube",
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente)",
+    "diretores_presentes": ["Veronica Sánchez", "Ana Carolina Argolo", "Luis André Muniz", "Mauricio Abijaodi", "Filipe Sampaio"],
+    "ausentes": [],
+    "observacoes": ["Reunião deliberativa ordinária; ata da 879 aprovada; diretoria completa; sem pedido de sustentação oral.", "Comunicados: webinar ANA-USACE sobre galgamento de barragens (23/06), seminário de salas de situação (28-29/06), missão da OCDE (avaliação de governança regulatória), pacto pela governança das águas (Tocantins e Piauí), aplicativo Águas Brasil.", "3 itens deliberados, todos aprovados por unanimidade."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:19:10",
+      "processo": "31/2022 (numeração conforme legenda)", "interessado": "ANA / CNRH",
+      "assunto": "Relatório de Segurança de Barragens do exercício de 2022 (23.977 barragens cadastradas; 122 barragens que preocupam)",
+      "tema": ["seguranca_barragens", "relatório anual", "institucional"],
+      "relator": "Ana Carolina Argolo",
+      "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relatora aprova o relatório, condicionado ao cumprimento dos ajustes de fonte e diagramação, e recomenda contratar consultoria de diagramação e incluir no próximo relatório as providências tomadas sobre acidentes de anos anteriores.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relator, aprova", "ts": "0:29:00", "justificativa": "Favorável à aprovação nos termos da minuta, condicionada aos itens 17 e 18 (fontes e diagramação); recomenda consultoria de diagramação e acrescentar providências sobre acidentes anteriores.", "confianca": "alta"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:29:29", "justificativa": "Sugeriu avaliar, na edição de 2024, as providências tomadas sobre acidentes e falhas de anos anteriores e distinguir falhas documentais de riscos estruturais; diz que o relatório cumpriu prazos.", "confianca": "media"},
+        {"diretor": "Luis André Muniz", "voto": "acompanha o relator", "ts": "0:33:19", "justificativa": "Acompanha a relatora e parabeniza o relatório.", "confianca": "media"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator", "ts": "0:33:19", "justificativa": "Legenda só diz «o outro diretor de acordo»; atribuição inferida pela unanimidade declarada.", "confianca": "baixa"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:33:19", "justificativa": "Atribuição inferida pela unanimidade declarada.", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:33:31",
+      "processo": "0001 (número truncado na legenda)", "interessado": "Ministério da Integração e do Desenvolvimento Regional (MIDR) / Projeto de Integração do Rio São Francisco (PISF)",
+      "assunto": "Alteração da Resolução ANA 411/2005 (outorga do PISF): prorrogação do prazo da condicionante de início de operação da primeira fase, para 30/11/2023",
+      "tema": ["outorga", "recursos hídricos", "projeto de integração do rio São Francisco", "regulação de adução de água bruta", "revisão da Resolução ANA 2336/2017 (233/2017)"],
+      "relator": "Ana Carolina Argolo",
+      "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relatora aprova ampliar o prazo até 30/11/2023, considerando a revisão da resolução de água bruta prevista para 19/09/2023 e margem para casos fortuitos; separa outorga (uso) de regulação do serviço de adução.",
+      "votos": [
+        {"diretor": "Ana Carolina Argolo", "voto": "relator, aprova", "ts": "0:45:00", "justificativa": "Favorável ao mérito de prorrogar a condicionante do inciso III do art. 4º da Res. 411/2005 até 30/11/2023, aguardando a nova resolução (19/09/2023) e tempo para deliberar a atualização da outorga.", "confianca": "alta"},
+        {"diretor": "Luis André Muniz", "voto": "acompanha o relator", "ts": "0:46:30", "justificativa": "Prazo até 30/11 suficiente para a revisão da resolução; espera apoio dos atores envolvidos.", "confianca": "media"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator", "ts": "0:48:43", "justificativa": "Considera acertada a decisão anterior de prorrogar por prazos curtos; distingue competência de regulação de adução de água bruta (MP 437/2008) da outorga; destaca consulta interna e externa sobre a Resolução 233.", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:52:00", "justificativa": "Fala atribuída por inferência (legenda sem nome): importância de separar os dois instrumentos (outorga e condições de prestação do serviço) e da consulta pública.", "confianca": "baixa"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:55:00", "justificativa": "Encerra os votos acompanhando o voto da relatora; unanimidade proclamada.", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:55:47",
+      "processo": "1098/2022 (conforme legenda)", "interessado": "Agência Nacional de Energia Elétrica (ANEEL); Hidrelétrica Santa Luzia Ltda. (titular do projeto básico)",
+      "assunto": "Declaração de Reserva de Disponibilidade Hídrica (DRDH) para a PCH Santo Antônio, rio Juína, Comodoro (MT)",
+      "tema": ["outorga", "declaração de reserva de disponibilidade hídrica", "PCH / hidrelétrica", "Rio Juína, Mato Grosso"],
+      "relator": "Luis André Muniz",
+      "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relator favorável à emissão da DRDH à ANEEL, por 3 anos, com vazão de referência Q95 de 27,6 m3/s e usos consuntivos a montante ajustados (3,49 m3/s até 2058), dispensados estudos de remanso e de qualidade da água.",
+      "votos": [
+        {"diretor": "Luis André Muniz", "voto": "relator, aprova", "ts": "1:05:00", "justificativa": "Favorável à emissão da DRDH conforme minuta de ato anexa.", "confianca": "media"},
+        {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator", "ts": "1:05:29", "justificativa": "Trecho da legenda ininteligível («dores André acompanha o voto do relator»); atribuição inferida.", "confianca": "baixa"},
+        {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "1:05:37", "justificativa": "Diz acompanhar.", "confianca": "media"},
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "1:05:45", "justificativa": "De acordo com o voto apresentado pelo diretor Luiz André; proclama aprovação unânime.", "confianca": "media"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "1:05:29", "justificativa": "Voto não audível na legenda; inferido pela unanimidade declarada.", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "A legenda traz um único marcador de tempo e nenhum falante identificado; autoria de falas e votos foi inferida pelo contexto e pela ordem de votação.",
+    "Presidente da sessão (Diretora-Presidente Veronica Sánchez, tratada por «diretora Verônica» no texto) conferida em mandatos.json; seus votos têm confiança média.",
+    "Relator do item 3 inferido como Luis André Muniz (a presidente cita «voto apresentado pelo diretor Luiz André»); legenda dilacerada no trecho de votação.",
+    "Votos de Mauricio Abijaodi e Filipe Sampaio no item 1, e de Filipe Sampaio no item 2 e de Ana Carolina no item 3, inferidos pela unanimidade; ts aproximados.",
+    "Números de processo truncados ou errados na legenda (31/2022, 0001, 1098/2022); valores e numerações de resoluções (233/2017 aparece como 2336/2017) podem estar incorretos.",
+    "Nomes ditos: «Luiz André» = Luis André Muniz; «Felipe» = Filipe Sampaio; «Maurício abijald» = Mauricio Abijaodi."
+  ]
+}

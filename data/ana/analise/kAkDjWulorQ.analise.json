@@ -1,0 +1,59 @@
+{
+  "meta": {"video_id": "kAkDjWulorQ", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "898", "data": "2024-01-10", "formato": "presencial/transmitida (reunião deliberativa ordinária)",
+    "presidente_da_sessao": "Ana Carolina Argolo (inferida)",
+    "diretores_presentes": ["Ana Carolina Argolo", "Nazareno Araújo", "Mauricio Abijaodi"],
+    "ausentes": ["Filipe Sampaio"],
+    "observacoes": ["Aberta às 14h42 de 10/01/2024 com quórum de três diretores; ata da 897ª (21/12/2023) aprovada.", "Três itens deliberados, todos aprovados com o relator Mauricio Abijaodi: NR de governança das EIRIs, Pró-Saneamento (pauta invertida) e NR de matriz de riscos.", "Última reunião deliberativa do primeiro mandato do diretor Mauricio Abijaodi, com homenagens e discurso de despedida ao final (comunicados deixados para o final)."]
+  },
+  "itens": [
+    {
+      "id": "DLB 1", "ts": "0:05:03",
+      "processo": "02501.001481/2022", "interessado": "Superintendência de Regulação de Saneamento Básico (SSB); entidades reguladoras infranacionais (EIRIs)",
+      "assunto": "Norma de referência sobre governança regulatória das entidades reguladoras infranacionais do saneamento básico (aprovação final, após CP 6/2023 e AP 5/2023)",
+      "tema": ["saneamento", "regulação normativa (norma de referência)", "governança regulatória", "mandato de dirigentes de EIRIs", "consulta pública"],
+      "relator": "Mauricio Abijaodi", "resultado": "aprovado por unanimidade, com regra de transição para mandatos em curso",
+      "resumo_voto": "Aprova a NR com 36 artigos (217 contribuições; 104 acatadas de alguma forma). Pontos do relator: vedação de recondução de dirigentes (mandato de até 5 anos, simetria com agências federais), deliberação por maioria absoluta com voto de qualidade do presidente, controle interno e ouvidoria sem exigir unidade exclusiva, EIRIs atuando preferencialmente em mais de um componente. Após sugestão de Nazareno Araújo, acolheu regra de transição para quem já está no mandato exercê-lo na íntegra, cabendo à EIRI regulamentar.",
+      "votos": [
+        {"diretor": "Mauricio Abijaodi", "voto": "relator, aprova com anexos limpo e com controle de alterações", "ts": "0:07:00", "justificativa": "NR estruturante para fortalecer as EIRIs; vedar recondução evita captura e dá simetria com o âmbito federal; a palavra final sobre a norma é do colegiado, não da consulta pública", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha o relator, com sugestão de regra de transição", "ts": "0:38:06", "justificativa": "propôs regra de transição para dirigentes com mandato em curso, para dar previsibilidade e segurança jurídica, lembrando o trauma da Lei 9.986 no âmbito federal", "confianca": "media"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:38:11", "justificativa": "elogiou o trabalho da SSB e do relator; considerou salutar a regra de transição", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "DLB 3", "ts": "0:39:17",
+      "processo": "02501.004937/2023", "interessado": "Superintendência de Regulação de Saneamento Básico (SSB); EIRIs",
+      "assunto": "Resolução que institui o Pró-Saneamento, programa de incentivo ao fortalecimento da governança regulatória do saneamento básico (pauta invertida: apreciado antes do DLB 2)",
+      "tema": ["saneamento", "regulação normativa (resolução)", "governança regulatória", "programa de incentivo / pagamento por resultados", "assistência técnica e capacitação"],
+      "relator": "Mauricio Abijaodi", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Institui o programa com incentivos financeiros (pagamento por resultados) e não financeiros, assistência técnica e capacitação às EIRIs; elegibilidade com requisitos cumulativos; metas em 12 meses após adesão. Procuradoria sem óbice após diligência sobre fontes orçamentárias; recursos da CFURH não poderão financiar o programa.",
+      "votos": [
+        {"diretor": "Mauricio Abijaodi", "voto": "relator, aprova", "ts": "0:57:00", "justificativa": "coerente com a estratégia de implementação da NR de governança e com programas como Pró-Gestão e Qualiágua; recursos da compensação financeira pelo uso de recursos hídricos não podem ser usados", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha o relator", "ts": "0:58:15", "justificativa": "ressaltou que o programa é parte da estratégia de implementação da NR, em atuação conjunta com as infranacionais", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:58:19", "justificativa": "reforçou a importância do programa como primeiro passo", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "DLB 2", "ts": "0:38:26",
+      "processo": "02501.005035/2022", "interessado": "Superintendência de Regulação de Saneamento Básico (SSB); titulares, EIRIs e prestadores de água e esgoto",
+      "assunto": "Norma de referência sobre matriz de riscos para contratos de prestação de serviço público de abastecimento de água e esgotamento sanitário (etapa 3, aprovação final, após CP 5/2023)",
+      "tema": ["saneamento", "regulação normativa (norma de referência)", "matriz de riscos", "contratos de concessão e de programa", "equilíbrio econômico-financeiro", "consulta pública"],
+      "relator": "Mauricio Abijaodi", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova NR com 24 artigos e matriz de 31 riscos, aplicável a contratos futuros licitados e a contratos existentes não licitados (programa); riscos alocados ao titular, ao prestador ou compartilhados; riscos residuais; EIRIs devem editar ato normativo e informar contratos à ANA. CP 5/2023 teve 314 contribuições, cerca de 23% acatadas total ou parcialmente segundo a fala do relator.",
+      "votos": [
+        {"diretor": "Mauricio Abijaodi", "voto": "relator, aprova com anexos limpo e com controle de alterações", "ts": "1:08:00", "justificativa": "NR busca solucionar a insegurança jurídica e o incremento de custos pela omissão ou inadequação contratual na alocação de riscos", "confianca": "alta"},
+        {"diretor": "Nazareno Araújo", "voto": "acompanha o relator", "ts": "1:09:03", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "1:09:06", "justificativa": "destacou que a reunião tratou basicamente de saneamento, cumprindo a agenda regulatória", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeado na legenda: inferido como Ana Carolina Argolo (três diretores presentes: ela, Nazareno Araújo e Mauricio Abijaodi; Veronica Sánchez, Diretora-Presidente no mandato, não aparece; Filipe Sampaio citado como ausente). Votos dela com confianca media.",
+    "Legenda automática confunde nomes (Mauricio Abijaodi aparece como «Maurício abalde/abjaud»); números, percentuais e numeração de processos podem estar errados; processos transcritos de forma aproximada.",
+    "Ordem dos itens: DLB 3 (Pró-Saneamento) foi apreciado antes do DLB 2 por pedido do relator.",
+    "Minutos dos votos de relator e de quem acompanha são aproximados.",
+    "Comunicados e homenagens ao diretor Mauricio Abijaodi no final não são deliberações."
+  ]
+}

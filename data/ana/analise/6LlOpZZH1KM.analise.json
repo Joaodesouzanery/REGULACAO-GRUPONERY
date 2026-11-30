@@ -1,0 +1,60 @@
+{
+ "meta": {"video_id": "6LlOpZZH1KM", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:27); ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "899", "data": "2024-01-29", "formato": "presencial/transmitida",
+  "presidente_da_sessao": "Ana Carolina Argolo (Diretora-Presidente)",
+  "diretores_presentes": ["Ana Carolina Argolo", "Filipe Sampaio", "Nazareno Araújo", "Marcelo Medeiros"],
+  "ausentes": [],
+  "observacoes": ["Reunião deliberativa ordinária, 3 itens; encerrada às 15h43 de 29/01/2024.", "Estreia do diretor Marcelo Medeiros, que declarou não participar da votação do item 2.", "Comunicados iniciais: concurso com 40 vagas, edital de patrocínio, audiência pública de 01/02 sobre norma de referência de indicadores, Dia Mundial da Água, relatório Conjuntura 2023."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:34:03",
+   "processo": "4854/2023", "interessado": "Superintendência de Saneamento Básico (SSB)",
+   "assunto": "Referendo de decisão da Diretora-Presidente (24/01/2024) sobre realização de audiência pública na proposta de ato normativo de procedimentos para resolução de conflitos entre titulares, agências reguladoras e prestadores de saneamento por ação mediadora",
+   "tema": ["mediação/arbitragem", "saneamento básico", "audiência pública", "regulação normativa"],
+   "relator": "Nazareno Araújo", "resultado": "referendado por unanimidade",
+   "resumo_voto": "Relator favorável à audiência pública com base no art. 4º, §4º, da Lei 9.984 e à urgência pelo encerramento da consulta em 01/02/2024 e prazos da Lei 13.848; submetido ad referendum.",
+   "votos": [
+    {"diretor": "Nazareno Araújo", "voto": "relator, favorável ao referendo", "ts": "0:36:30", "justificativa": "lei prevê consultas e audiências no processo de elaboração de normas de saneamento (transparência e publicidade); prazos exigiram decisão ad referendum", "confianca": "alta"},
+    {"diretor": "Marcelo Medeiros", "voto": "concorda com o relator", "ts": "0:37:00", "justificativa": "importância muito alta da audiência pública", "confianca": "alta"},
+    {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:37:15", "justificativa": "a lei é clara quanto à consulta e à audiência pública", "confianca": "alta"},
+    {"diretor": "Ana Carolina Argolo", "voto": "referenda (decisão própria ad referendum)", "ts": "0:37:34", "justificativa": "proclama referendado", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:37:43",
+   "processo": "02501.001067/2022", "interessado": "Superintendência de Regulação de Saneamento Básico (SRE)",
+   "assunto": "Norma de referência sobre condições gerais de prestação do serviço de limpeza urbana e manejo de resíduos sólidos urbanos (voto-vista; relator original Mauricio Abijaodi, mandato encerrado em 15/01/2024)",
+   "tema": ["norma de referência", "resíduos sólidos", "saneamento básico", "regulação normativa", "voto-vista"],
+   "relator": "Ana Carolina Argolo (relatora de vista)", "resultado": "aprovado",
+   "resumo_voto": "Relatora de vista manteve a estrutura da minuta do relator original, com ajustes só redacionais, sem mudança de mérito; área técnica sem oposição e sem necessidade de nova análise da Procuradoria.",
+   "votos": [
+    {"diretor": "Ana Carolina Argolo", "voto": "voto-vista, aprova a resolução nos termos da minuta ajustada", "ts": "0:38:23", "justificativa": "ajustes de redação eliminam redundâncias; norma construída em esforço conjunto com a área técnica", "confianca": "alta"},
+    {"diretor": "Marcelo Medeiros", "voto": "não participa da votação", "ts": "0:43:34", "justificativa": "recém-empossado", "confianca": "media"},
+    {"diretor": "Nazareno Araújo", "voto": "acompanha a relatora", "ts": "0:43:36", "confianca": "media"},
+    {"diretor": "Filipe Sampaio", "voto": "acompanha a relatora", "ts": "0:43:40", "justificativa": "conforme combinado previamente à reunião", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:43:56",
+   "processo": "02501.004945/2021", "interessado": "Superintendência de Regulação de Saneamento Básico (SRE)",
+   "assunto": "Norma de referência sobre modelos de regulação tarifária dos serviços de abastecimento de água e esgotamento sanitário e relatório de análise de contribuições (voto-vista de Nazareno Araújo; relator original Filipe Sampaio)",
+   "tema": ["norma de referência", "regulação tarifária", "água e esgoto", "PPP", "saneamento básico", "voto-vista", "grupo de trabalho"],
+   "relator": "Filipe Sampaio (relator original); Nazareno Araújo (relator de vista)", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovados o relatório de contribuições e a norma, com ajuste de Filipe Sampaio ao parágrafo único do art. 11 (retirada do trecho sobre técnica e preço), supressão dos incisos I a III do art. 37 e do artigo sobre contabilização de ativos em PPPs; Nazareno propôs GT de 180 dias sobre regulação de PPPs.",
+   "votos": [
+    {"diretor": "Filipe Sampaio", "voto": "relator, favorável com ressalva de redação do art. 11", "ts": "0:44:38", "justificativa": "recomendação de considerar redução da tarifa de referência sem vedar técnica e preço; pediu juntar atas de reuniões com outros órgãos ao processo", "confianca": "alta"},
+    {"diretor": "Nazareno Araújo", "voto": "voto-vista, favorável; acata ajuste do art. 11 e propõe GT sobre PPPs", "ts": "0:47:00", "justificativa": "versão final fundamentada em evidências técnicas; GT com ANA, ministério, associações e academia, 180 dias", "confianca": "alta"},
+    {"diretor": "Marcelo Medeiros", "voto": "acompanha integralmente o voto-vista e o ajuste do art. 11", "ts": "1:00:00", "justificativa": "valorização da participação social (mais de 500 contribuições)", "confianca": "alta"},
+    {"diretor": "Ana Carolina Argolo", "voto": "acompanha o voto de Nazareno Araújo; proclama aprovado", "ts": "1:03:43", "justificativa": "elogia o GT proposto e a área técnica", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeada na legenda; atribuída a Ana Carolina Argolo (Diretora-Presidente em 01/2024, referida como diretora Presidente; única diretora além de quatro presentes) com confiança media.",
+  "No item 3, o voto de Filipe Sampaio como relator foi lido antes do voto-vista; o voto de Filipe após Marcelo Medeiros (aprovação do GT) aparece em ~1:01-1:03 sem ts exato.",
+  "ts de vários votos são aproximados; a legenda tem nomes distorcidos (ex.: Abijaodi grafado abalico)."
+ ]
+}

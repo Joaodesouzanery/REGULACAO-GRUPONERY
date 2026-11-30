@@ -1,0 +1,373 @@
+{
+ "meta": {
+  "video_id": "ZRRFxN4s6uc",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1126",
+  "data": "2023-11-09",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Fernando Moura (diretor-geral substituto)",
+  "diretores_presentes": [
+   "Fernando Moura",
+   "Daniel Maia",
+   "Cláudio Jorge"
+  ],
+  "ausentes": [
+   "Rodolfo Saboia (diretor-geral, voto escrito)"
+  ],
+  "observacoes": [
+   "Abertura aprova ata da RD 1125 e resoluções de circuitos deliberativos 453 a 457/2023.",
+   "O diretor-geral Rodolfo Saboia deixou voto escrito (art. 35 da IN 3/2020) para o item 8, mas quem relatou foi Fernando Moura; Daniel Maia pediu vista.",
+   "Itens 9 e 10 relatados em conjunto (art. 30, par. 2, IN 3/2020).",
+   "Informes finais: visita de Cláudio Jorge ao núcleo de fiscalização de Manaus; ANP finalista do concurso de inovação da Enap com a Resolução 854 (garantias financeiras para descomissionamento)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:05:50",
+   "processo": "48610.221420/2022-81",
+   "interessado": "SDL",
+   "assunto": "Minuta de resolução que altera as Resoluções ANP 777/2019 e 857/2021 e regulamenta a importação de biodiesel (retorno de pedido de vista)",
+   "tema": [
+    "regulação normativa",
+    "biodiesel",
+    "importação de biocombustíveis"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "pedido de vista concedido a Cláudio Jorge",
+   "resumo_voto": "Retornava de vista de Fernando Moura; Cláudio Jorge pediu nova vista com base no art. 43 da IN ANP 3/2020 para aprofundar a análise.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "pede vista",
+     "ts": "0:06:15",
+     "justificativa": "aprofundar a análise do tema (art. 43 da IN ANP 3/2020)",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:06:26",
+   "processo": "48610.261795/2021-14",
+   "interessado": "Carmo Energy S.A.",
+   "assunto": "Revisão do plano de desenvolvimento e prorrogação contratual da fase de produção do campo de Carmópolis (Bacia de Sergipe), contrato 4800.0038.47-7, até 5/8/2052 (retorno de vista de Daniel Maia)",
+   "tema": [
+    "exploração e produção",
+    "plano de desenvolvimento",
+    "prorrogação contratual",
+    "campo maduro",
+    "Bacia de Sergipe"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (3 votos)",
+   "resumo_voto": "Aprova a revisão do PD e a prorrogação da fase de produção do campo de Carmópolis até 5/8/2052; determina cronograma de perfuração na porção sudoeste ou adequação da área de desenvolvimento.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "0:06:26",
+     "justificativa": "investimento previsto de cerca de R$ 1,9 bi (2023-2029), maturidade do campo, reservas até 2052; exige no PAT cronograma de poços na porção sudoeste ou redução da área",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:14:30",
+     "justificativa": "durante a vista recebeu dados da SDP e do operador: salto de poços em operação e produção de cerca de 8,6 mil bbl/dia em set/2023",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "de acordo",
+     "ts": "0:16:45",
+     "justificativa": "campo histórico, investimento próximo de R$ 2 bi e aumento da produção",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:17:56",
+   "processo": "",
+   "interessado": "SPEE Tieta Ltda.",
+   "assunto": "Pedido de exoneração do programa exploratório mínimo dos blocos REC-T-117 e REC-T-118 com extinção dos contratos de concessão",
+   "tema": [
+    "exploração e produção",
+    "devolução de blocos",
+    "retirado de pauta"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "retirado de pauta a pedido do relator",
+   "resumo_voto": "Relator pediu retirada (art. 32, par. 2, IN ANP 3/2020) por novas informações no processo, para reanálise pela SEP.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "retira de pauta",
+     "ts": "0:18:00",
+     "justificativa": "recebimento de novas informações no processo",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:19:09",
+   "processo": "48610.007295/2018-51",
+   "interessado": "Refinaria de Petróleo Riograndense S.A.",
+   "assunto": "Auditoria da subvenção econômica à comercialização do óleo diesel: impacto de notas canceladas, devolvidas e complementares e exclusão de volumes de diesel não rodoviário; restituição à União",
+   "tema": [
+    "subvenção ao diesel",
+    "auditoria",
+    "restituição à União",
+    "defesa da concorrência"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (3 votos)",
+   "resumo_voto": "Determina restituição à União de valores pagos a maior (1º e 2º períodos da 2ª fase) com atualização pela Selic, por exclusão do diesel não rodoviário; recomenda que casos análogos sigam por circuito deliberativo.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, aprova",
+     "ts": "0:39:00",
+     "justificativa": "programa limitado ao diesel rodoviário; parecer PFE 430/2021; objeto com entendimento consolidado, próximos casos por circuito deliberativo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "0:39:25",
+     "justificativa": "MP 839/2018 (crédito extraordinário) já previa diesel de uso rodoviário desde a 1ª fase, sem autorização orçamentária para outros usos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:43:15",
+     "justificativa": "acompanha integralmente o voto do relator",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:43:23",
+   "processo": "48610.226158/2021",
+   "interessado": "SAG",
+   "assunto": "Plano de trabalho do programa de estudos geocientíficos para armazenamento de gás (CCS)",
+   "tema": [
+    "estudos geocientíficos",
+    "armazenamento de gás",
+    "retirado de pauta"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "retirado de pauta a pedido do relator",
+   "resumo_voto": "Retirada para revisão do plano de trabalho pela SAG e reencaminhamento ao colegiado.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "retira de pauta",
+     "ts": "0:43:50",
+     "justificativa": "revisão do plano de trabalho pela SAG",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:44:14",
+   "processo": "48610.2302/2023",
+   "interessado": "SDC",
+   "assunto": "Proposta do plano de estudos econômicos estratégicos",
+   "tema": [
+    "estudos econômicos",
+    "retirado de pauta"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "retirado de pauta a pedido do relator",
+   "resumo_voto": "Retirada para revisão do plano e reencaminhamento ao colegiado.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "retira de pauta",
+     "ts": "0:44:20",
+     "justificativa": "revisão do plano antes de nova deliberação",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:44:19",
+   "processo": "48610.2302/2022-81",
+   "interessado": "SDT",
+   "assunto": "Difusão gratuita de dados pré-stack de levantamentos sísmicos 2D e 3D públicos de áreas com campos maduros marítimos (PROMAR)",
+   "tema": [
+    "dados técnicos",
+    "sísmica pré-stack",
+    "campos maduros marítimos",
+    "PROMAR",
+    "acesso gratuito a dados"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (3 votos)",
+   "resumo_voto": "Libera gratuitamente dados pré-stack de 635 levantamentos (284 2D e 351 3D) em nove bacias; beneficiários devem processar e devolver resultados à ANP em 12 meses, prorrogável pela SDT.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "0:45:19",
+     "justificativa": "gratuidade ampliou acessos (de 0,7 TB para 353 TB, 13 mil novos usuários); alinhada à Res. CNPE 10/2020; PFE sem óbices",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "de acordo, aprova",
+     "ts": "0:57:02",
+     "justificativa": "sucesso do REATE e do PROMAR; melhora do fator de recuperação dos campos maduros",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:58:15",
+     "justificativa": "acompanha o voto do relator, cumprimenta a SDT",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:00:17",
+   "processo": "48610.214795/2021-12",
+   "interessado": "Procuradoria Federal junto à ANP",
+   "assunto": "Autorização para a Procuradoria questionar perante o STF a constitucionalidade de atos legais estaduais",
+   "tema": [
+    "institucional",
+    "STF",
+    "competência estadual",
+    "pedido de vista"
+   ],
+   "relator": "Rodolfo Saboia (ausente; relatado pelo diretor-geral substituto Fernando Moura)",
+   "resultado": "pedido de vista concedido a Daniel Maia; retorna na próxima RD",
+   "resumo_voto": "Daniel Maia pediu vista por formalismo procedimental, adiantando concordar com o mérito; é a segunda vez que a matéria vai a deliberação.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "pede vista",
+     "ts": "1:01:15",
+     "justificativa": "formalismo procedimental; já antecipa concordância com o mérito",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:01:53",
+   "processo": "48620.004008/2020-81 (aprox.)",
+   "interessado": "Autoposto Vitória Ltda.",
+   "assunto": "Recurso administrativo em 2ª instância: fraude por metanol em gasolina C e etanol hidratado e bomba baixa",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "metanol",
+    "adulteração de combustíveis",
+    "bomba baixa",
+    "revendedor varejista"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (3 votos); recurso desprovido",
+   "resumo_voto": "Nega provimento ao recurso e mantém a multa de primeira instância, agravada em 2ª instância (de cerca de R$ 1,1 mil para R$ 1,12 milhão, segundo fala de Daniel Maia, valores incertos), com envio ao MPF.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, nega provimento",
+     "ts": "1:21:56",
+     "justificativa": "laudo pericial do fabricante dos lacres apontou violação das amostras de contraprova; metanol de risco à saúde pública",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:23:56",
+     "justificativa": "parabeniza a SFI; poder de polícia; índice de conformidade dos combustíveis; agravamento em 2ª instância com contraditório",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "1:43:17",
+     "justificativa": "parabeniza a SFI pela fiscalização e punição de desvios, em especial metanol",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:01:53",
+   "processo": "48610.218524/2020-55; 48620.023376/2020-55; 48611.001912/2016-13",
+   "interessado": "Luna 1 Combustíveis São Gonçalo Ltda.; Posto de Combustíveis Deb Ltda.; Carlos Berg Freire do Nascimento",
+   "assunto": "Recursos e pedido de revisão em 2ª instância: combustível fora de especificação (metanol, etanol, biodiesel) e descumprimento de notificação",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "pedido de revisão",
+    "metanol",
+    "revendedor varejista"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (3 votos); recursos e revisão desprovidos",
+   "resumo_voto": "Nega provimento aos recursos de Luna 1 e Deb e ao pedido de revisão de Carlos Berg, mantendo as multas (R$ 45 mil, R$ 576 mil e R$ 44 mil, valores segundo a legenda).",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, nega provimento",
+     "ts": "1:21:56",
+     "justificativa": "manutenção das decisões de primeira instância; relatado em conjunto com o item 9, matéria que poderia ir a circuito deliberativo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:23:56",
+     "justificativa": "vota de acordo com todos os processos relatados em conjunto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "1:43:17",
+     "justificativa": "vota conforme nos dois itens relatados pelo diretor Fernando",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3",
+   "assunto": "Exoneração do PEM dos blocos REC-T-117/118 (SPEE Tieta)",
+   "motivo": "pedido do relator Cláudio Jorge"
+  },
+  {
+   "id": "5",
+   "assunto": "Plano de trabalho de estudos geocientíficos para armazenamento de gás",
+   "motivo": "pedido do relator Cláudio Jorge"
+  },
+  {
+   "id": "6",
+   "assunto": "Plano de estudos econômicos estratégicos",
+   "motivo": "pedido do relator Cláudio Jorge"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processo e valores (multas, CNPJs) podem estar errados; processos dos itens 5, 6, 7 e 9 estão aproximados ou incompletos.",
+  "Nome do presidente da sessão consta na fala de abertura (Fernando Moura, diretor-geral substituto); ts dos votos de quem só acompanha são aproximados.",
+  "Rodolfo Saboia não consta no config como Rodolfo; mapeado apenas como ausente, sem voto registrado.",
+  "Item 1: ts aproximado; vista de Cláudio Jorge.",
+  "Item 6: relator e numeração inferidos da leitura da legenda."
+ ]
+}

@@ -1,0 +1,790 @@
+{
+ "meta": {
+  "video_id": "k0ZqLCoDJCo",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:09:06); ts de votos de seguidores aproximados (marcadores a cada ~1 min)",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1144",
+  "data": "2024-09-05",
+  "formato": "presencial e videoconferência",
+  "presidente_da_sessao": "Rodolfo Saboia (Diretor-Geral)",
+  "diretores_presentes": [
+   "Saboia",
+   "Symone Araújo",
+   "Daniel Maia",
+   "Fernando Moura",
+   "Bruno Caselli"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Encerrada às 4:45:35 do vídeo; sessão de aprox. 4h40.",
+   "Anunciadas duas matérias extrapauta: aprovação da ata/resoluções e, provavelmente, os itens 13 e 14 (a legenda marca extrapauta antes do item 13).",
+   "14 itens numerados mais a ata; item 4 retirado por vista de Bruno Caselli; itens 9 e 10 relatados em conjunto.",
+   "Todos os itens deliberados foram unânimes (cinco votos)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta-ata",
+   "ts": "0:09:06",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação da ata e das resoluções de Diretoria da 1143ª reunião e das resoluções referentes aos circuitos deliberativos 462 a 464, 466 a 470 e 472 a 475 de 2024",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "Saboia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Diretor-Geral consulta cada diretor; todos manifestam estar de acordo.",
+   "votos": [
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "de acordo",
+     "ts": "0:10:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "de acordo",
+     "ts": "0:10:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "de acordo",
+     "ts": "0:10:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "de acordo",
+     "ts": "0:11:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "de acordo, aprova",
+     "ts": "0:11:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "0:12:09",
+   "processo": "48610.220836/2024",
+   "interessado": "SGE (Superintendência de Governança e Estratégia)",
+   "assunto": "Consulta prévia, por 45 dias, sobre a nova agenda regulatória da ANP (73 ações regulatórias)",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "consulta prévia",
+    "participação social",
+    "institucional"
+   ],
+   "relator": "Saboia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Primeira consulta prévia da agenda regulatória da ANP, baseada em benchmarking com outras agências e na Res. ANP 846/2021; 73 ações (21 novas), formulário eletrônico em dois blocos; consolidação pela SGE entre outubro e novembro e nova deliberação da diretoria sobre o conteúdo final.",
+   "votos": [
+    {
+     "diretor": "Saboia",
+     "voto": "relator, aprova a consulta prévia",
+     "ts": "0:24:26",
+     "confianca": "alta",
+     "justificativa": "consulta prévia aproxima a agenda do escrutínio público, prática já adotada pelas demais agências reguladoras"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o relator",
+     "ts": "0:25:00",
+     "confianca": "alta",
+     "justificativa": "sugere que a diretoria tenha papel de priorização e diretrizes no pós-consulta; cada proposta será avaliada por conveniência e oportunidade; agenda compatível com a capacidade das áreas"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente o voto",
+     "ts": "0:30:30",
+     "confianca": "alta",
+     "justificativa": "agenda é o principal instrumento de comunicação entre regulador e regulado; construção pública e transparente"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha",
+     "ts": "0:32:36",
+     "confianca": "alta",
+     "justificativa": "destaca que só 21 das 73 ações são novas (backlog), restrições orçamentárias e de pessoal; cita ações transversais (armazenagem, novos combustíveis, integração vertical, metano, PDI) e que alguns temas seriam mais regulamentação interna do que ato normativo"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente",
+     "ts": "0:49:01",
+     "confianca": "alta",
+     "justificativa": "agenda precisa ser viável, crível e previsível; abertura a críticas e sugestões é relevante; visão sistêmica da regulação (armazenagem)"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:53:09",
+   "processo": "48610.00776/2001",
+   "interessado": "SBQ (Superintendência de Biocombustíveis e Qualidade de Produtos)",
+   "assunto": "Revisão da Resolução ANP 16/2008 (especificação do gás natural e controle de qualidade): aprovação do relatório de AIR da segunda etapa e realização de consulta (45 dias) e audiência públicas; retorno de vista do diretor Daniel Maia",
+   "tema": [
+    "regulação normativa",
+    "qualidade do gás natural",
+    "consulta e audiência pública",
+    "AIR",
+    "gás natural do pré-sal"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Segunda etapa da revisão: análise diária em linha, limitação do gás fora de especificação a uso industrial e termelétrico com acordo entre partes, restrição a partículas, ponto de orvalho e autorização especial para gás do pré-sal (metano e etano). Sugestões da vista de Daniel Maia incorporadas.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova AIR e consulta/audiência públicas",
+     "ts": "1:00:20",
+     "confianca": "alta",
+     "justificativa": "ação prioritária da agenda; mudanças de baixa complexidade e reduzido impacto, participação social assegurada por consulta e audiência"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o relator",
+     "ts": "1:00:50",
+     "confianca": "alta",
+     "justificativa": "parabeniza SBQ pelas duas AIRs"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "1:01:20",
+     "confianca": "alta",
+     "justificativa": "sugeriu na vista termo de aceite sem análise prévia pela ANP e poder de exigir informações adicionais do produtor para reduzir assimetria de informação"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:07:30",
+     "confianca": "alta",
+     "justificativa": "ação das 12 prioritárias; valoriza a participação social e a redução da assimetria de informações; tema difícil de alocação de custos"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:09:50",
+     "confianca": "media",
+     "justificativa": "reconhece a complexidade do tema e a iniciativa do relator"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:10:34",
+   "processo": "48610.218565/2020",
+   "interessado": "SDT (Superintendência de Dados Técnicos)",
+   "assunto": "Revisão da seção 3 da Resolução ANP 880/2022 (dados digitais de poço) e do padrão ANP-8 (testes de formação): AIR, minuta e consulta e audiência públicas por 45 dias",
+   "tema": [
+    "regulação normativa",
+    "dados técnicos de poço",
+    "consulta e audiência pública",
+    "AIR",
+    "simplificação regulatória"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Apresentação do superintendente adjunto da SDT adotada como relato: incorpora o padrão ANP-8 à Res. 880, define dado íntegro e completo, flexibiliza exigências (cores nos perfis de acompanhamento geológico) e atualiza o envio ao BDEP.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "1:19:47",
+     "confianca": "alta",
+     "justificativa": "acolhe as três recomendações da SDT: aprovar AIR, minuta e consulta/audiência por 45 dias"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o relator",
+     "ts": "1:20:30",
+     "confianca": "alta",
+     "justificativa": "matéria bem instruída pela SDT"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente",
+     "ts": "1:20:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:21:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:21:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:21:49",
+   "processo": "48610.216473/2024",
+   "interessado": "STM (Superintendência de Tecnologia e Meio Ambiente); Petrobras",
+   "assunto": "Autorização de projeto de apoio à instalação laboratorial de PDI com recursos da Petrobras",
+   "tema": [
+    "pesquisa, desenvolvimento e inovação (PDI)",
+    "Petrobras"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "retirado de pauta por pedido de vista de Bruno Caselli",
+   "resumo_voto": "Bruno Caselli pede vista com base no art. 34, par. 4, da IN 3/2020; item retirado.",
+   "votos": [
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "pede vista",
+     "ts": "1:21:55",
+     "confianca": "alta",
+     "justificativa": "pedido de vista nos termos do art. 34 par. 4 da IN 3/2020"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:22:30",
+   "processo": "48610.216393/2022",
+   "interessado": "Raízen Combustíveis S.A. (cedente) e Impaz Agroindustrial S.A. (cessionária)",
+   "assunto": "Recurso administrativo contra indeferimento de homologação de cessão de espaço em base de distribuição para produtor de etanol hidratado; retorno de vista do diretor Fernando Moura",
+   "tema": [
+    "recursos administrativos",
+    "cessão de espaço em base de distribuição",
+    "armazenagem",
+    "distribuição de combustíveis",
+    "etanol hidratado",
+    "segurança jurídica"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos): recurso conhecido e não provido",
+   "resumo_voto": "Mantém a decisão da SDL que negou a cessão de espaço em base de distribuição para produtor de biocombustível. Reconhece erro procedimental da SDL (recurso deve subir direto à diretoria), discorda de parte dos fundamentos da SDL e da Procuradoria, mas entende que a Res. 58/2014 (atual 950/2023) não prevê o serviço; nega medida cautelar regulatória; tema deve seguir o rito regulatório (agenda, AIR) e os casos já homologados serão avaliados quanto a segurança jurídica e eventual modulação.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:47:28",
+     "confianca": "alta",
+     "justificativa": "regulamento da distribuição não prevê que distribuidor preste armazenagem a produtor; livre iniciativa não afastada; cautelar do caso das Res. 922/2023 não é similar; análise ampla por AIR"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o relator",
+     "ts": "1:47:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente",
+     "ts": "1:52:34",
+     "confianca": "alta",
+     "justificativa": "vista: reavaliar o remédio regulatório ao longo do tempo; aspectos concorrenciais, tributários e de finalidade da base; casos em curso tratados à parte"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:57:39",
+     "confianca": "alta",
+     "justificativa": "caso a caso; análise sistêmica da armazenagem na revisão da Res. 852"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator (com comentários em debate)",
+     "ts": "1:59:45",
+     "confianca": "media",
+     "justificativa": "em debate, defende reavaliar vedações regulatórias cuja finalidade não é clara e a necessidade de AIR sobre impactos concorrenciais"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:59:50",
+   "processo": "48610.202166/2024",
+   "interessado": "Alberto Marques dos Santos Júnior (sociedade, asfalto)",
+   "assunto": "Recurso administrativo contra revogação de autorização por não comercialização de asfalto em 180 dias",
+   "tema": [
+    "recursos administrativos",
+    "revogação de autorização",
+    "distribuição e logística",
+    "asfalto"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos): recurso conhecido e não provido",
+   "resumo_voto": "Revogação não é sanção, mas desfazimento de ato; alegações de pequeno porte, dupla visita, nulidade da notificação, pandemia e licença ambiental automática rejeitadas; mantida a revogação conforme parecer da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:04:00",
+     "confianca": "alta",
+     "justificativa": "recurso sem fatos novos; filial desativada, licença de operação não cobre a base de combustíveis"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o relator",
+     "ts": "2:04:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha",
+     "ts": "2:04:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:05:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "2:05:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "2:05:30",
+   "processo": "48610.218243/2024",
+   "interessado": "Copap Produtos de Petróleo Ltda.; Transóleos; distribuidora A. (Asa/Arca, nome incerto); SDL, SFI",
+   "assunto": "Avocação pela Diretoria da competência de decisão em processos administrativos sobre a Copap e empresas ligadas (Transóleos, distribuidora e formuladora), com reunião em processo único e revogação cautelar de autorizações",
+   "tema": [
+    "fiscalização e sanções",
+    "avocação de competência",
+    "revogação cautelar",
+    "adulteração e fraude em combustíveis",
+    "distribuição e logística"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Avoca para a diretoria os processos 48611.211108/2024-31 e 48610.219305/2024-17 (e os da Transóleos), reúne em processo único conforme art. 55 par. 3 do CPC, e determina que a SFI envie parecer conclusivo à SDL para submeter à diretoria a confirmação ou não da revogação cautelar, com contraditório e ampla defesa. Cautelar já havia sido decidida pela diretoria (Res. de Diretoria 540/2024, número incerto).",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, avoca competência e reúne processos",
+     "ts": "2:26:10",
+     "confianca": "alta",
+     "justificativa": "evitar decisões conflitantes; segurança jurídica, isonomia e economia processual para a parte; art. 55 par. 3 do CPC, precedente do STJ e doutrina"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o relator",
+     "ts": "2:27:50",
+     "confianca": "alta",
+     "justificativa": "processo bem conduzido pelas áreas técnicas; temas sensíveis, proposta prudente"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha igualmente",
+     "ts": "2:28:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente",
+     "ts": "2:28:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "2:29:00",
+     "confianca": "media",
+     "justificativa": "saúda a iniciativa e o trabalho integrado da SDL, SFI e SPC"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "2:29:11",
+   "processo": "48610.231760/2023",
+   "interessado": "Nova Petróleo (operador); SSO",
+   "assunto": "Relatório de investigação de acidente com fatalidade em sonda de produção terrestre da Nova Petróleo (Alagoinhas, BA, 02/10/2023)",
+   "tema": [
+    "segurança operacional",
+    "investigação de acidente",
+    "onshore",
+    "publicação de relatório"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Aprova a publicação do relatório e as recomendações aos operadores e à própria ANP (ampliar a regulamentação de segurança operacional a sondas terrestres); determina divulgação no site e em redes e apresentação interna. Causas: cultura de segurança inadequada, EPI inadequado, falta de treinamento e supervisão. Informado que o MPF já solicitou o relatório.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "2:44:28",
+     "confianca": "alta",
+     "justificativa": "adota a apresentação da SSO como relato; aprova publicação, recomendações, divulgação e apresentação interna"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha integralmente",
+     "ts": "2:46:40",
+     "confianca": "alta",
+     "justificativa": "sugere encaminhar o relatório às autoridades competentes; acidente evitável"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha",
+     "ts": "2:48:31",
+     "confianca": "alta",
+     "justificativa": "reforça cultura de segurança e transparência do relatório aos agentes"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente",
+     "ts": "2:50:33",
+     "confianca": "alta",
+     "justificativa": "fator humano; recomenda publicação, remessa aos regulados e internalização"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "2:54:30",
+     "confianca": "alta",
+     "justificativa": "importância da divulgação ao mercado para evitar novos eventos"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "2:55:41",
+   "processo": "48611.20365/2009 (número incerto)",
+   "interessado": "Petrobras; SSO; campo de Morro do Barro",
+   "assunto": "Análise do status técnico e jurídico de poços órfãos no contexto da legislação brasileira (campo de Morro do Barro; poços 3-MBX-1-BA e 3-MBX-5-BA): Petrobras deve realizar o abandono",
+   "tema": [
+    "poços órfãos",
+    "abandono de poços",
+    "Petrobras",
+    "responsabilidade ambiental",
+    "segurança operacional"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Determina que a Petrobras realize o abandono e o arrasamento dos poços, autoriza exigir pela via administrativa a obrigação de fazer e registra que a ANP não tem responsabilidade pelo ressarcimento de valores; propõe tratar o tema como entendimento consolidado, apreciável em circuito deliberativo. Julgado em conjunto com o item 10.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "3:10:00",
+     "confianca": "alta",
+     "justificativa": "adota a apresentação do superintendente da SSO; pareceres referenciais da Procuradoria; Petrobras responsável"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha integralmente",
+     "ts": "3:12:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha",
+     "ts": "3:12:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente",
+     "ts": "3:12:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha nas duas propostas",
+     "ts": "3:12:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "2:55:41",
+   "processo": "48610.013105/2013",
+   "interessado": "Petrobras; SSO; concessão de Iraí (programa de descomissionamento)",
+   "assunto": "Análise do status técnico e jurídico de poços órfãos objeto do programa de descomissionamento de instalações da concessão de Iraí",
+   "tema": [
+    "poços órfãos",
+    "descomissionamento",
+    "abandono de poços",
+    "Petrobras",
+    "responsabilidade ambiental objetiva"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Determina que a Petrobras realize o abandono dos poços do programa de desativação aprovado em 2020, com base na responsabilidade ambiental objetiva; ANP não ressarce valores (Petrobras pleiteava cerca de R$ 2,7 milhões); mesmo entendimento consolidado do item 9.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, aprova",
+     "ts": "3:10:50",
+     "confianca": "alta",
+     "justificativa": "responsabilidade ambiental objetiva da Petrobras; parecer referencial 4/2024 da Procuradoria"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha integralmente",
+     "ts": "3:12:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha",
+     "ts": "3:12:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente",
+     "ts": "3:12:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha nas duas propostas",
+     "ts": "3:12:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "3:12:09",
+   "processo": "48610.2125/2022 (número incerto)",
+   "interessado": "CPT/SBQ; grupo de trabalho de hidrogênio",
+   "assunto": "Relatório final de implementação do marco regulatório do hidrogênio de baixa emissão de carbono (Lei 14.948/2024) e ações da estratégia da ANP no Programa Nacional de Hidrogênio (PNH2)",
+   "tema": [
+    "hidrogênio de baixa emissão de carbono",
+    "transição energética",
+    "regulação normativa",
+    "sandbox regulatório",
+    "institucional"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Aprova o relatório e determina: GT mapear acordos de cooperação e recursos necessários; SGP levantar capacitação e revisar o PDP até 06/12/2024; SGE propor ato de ambiente regulatório experimental e alteração do regimento interno.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "3:34:45",
+     "confianca": "alta",
+     "justificativa": "relatório traz usos do hidrogênio, trilha regulatória da ANP e resoluções a alterar; diálogo próximo com o MME sobre o decreto regulamentador"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha o relator",
+     "ts": "3:35:48",
+     "confianca": "alta",
+     "justificativa": "destaca restrição orçamentária e necessidade de recursos, pessoal e sistemas"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha plenamente",
+     "ts": "3:39:00",
+     "confianca": "alta",
+     "justificativa": "relatório é um salto para a regulação; importância de divulgar as ações; portfólio de PDI já tem muitos projetos de hidrogênio"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente",
+     "ts": "3:43:59",
+     "confianca": "alta",
+     "justificativa": "decisão estratégica do colegiado; corte orçamentário e necessidade de capacitação"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha na íntegra",
+     "ts": "3:51:12",
+     "confianca": "media",
+     "justificativa": "tema que define o futuro; agência desassistida frente aos desafios da transição energética"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "3:54:18",
+   "processo": "48610.239391/2023",
+   "interessado": "Gindastes (grafia incerta; Guindastes) Brasil Óleo e Gás Ltda.; contrato SEAL-T-132, Rodada 14, bacia de Sergipe-Alagoas",
+   "assunto": "Cessão compulsória do contrato de concessão SEAL-T-132 (Rodada 14) por apresentação de certidão negativa de débitos federais não autêntica e débitos trabalhistas",
+   "tema": [
+    "cessão compulsória de contrato de concessão",
+    "exploração e produção",
+    "fiscalização e sanções",
+    "Rodada 14",
+    "certidões fiscais"
+   ],
+   "relator": "Bruno Caselli",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Determina a cessão compulsória, com prazo de 90 dias para a concessionária formalizar o pedido de cessão sob pena de resolução contratual, mantendo a suspensão contratual até a conclusão. Receita Federal informou que a certidão apresentada não é autêntica; parecer da Procuradoria entende que cabe cessão compulsória (cláusula 30.4) e não extinção de pleno direito.",
+   "votos": [
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "relator, aprova",
+     "ts": "4:01:30",
+     "confianca": "alta",
+     "justificativa": "empresa não cumpriu obrigação contratual no prazo; aplicar a cláusula 30.4 do contrato; parecer da Procuradoria"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "4:02:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "4:02:45",
+     "confianca": "alta",
+     "justificativa": "sugere remeter o caso ao Ministério Público Federal após a apuração, por possível crime de documento falso"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "4:03:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "4:03:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "4:03:31",
+   "processo": "48610.226107/2021",
+   "interessado": "SPL (Superintendência de Promoção de Licitações); Ministério de Minas e Energia; Petrobras (direito de preferência em Jaspe)",
+   "assunto": "Oferta permanente de partilha de produção: atualização do edital e das minutas de contrato (14 blocos, incluindo 9 da Res. CNPE 112/2023), para consulta e audiência públicas (extrapauta, a confirmar)",
+   "tema": [
+    "oferta permanente de partilha",
+    "licitação de blocos",
+    "conteúdo local",
+    "consulta e audiência pública",
+    "exploração e produção"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Aprova revisão do edital e de duas minutas de contrato (com e sem Petrobras operadora), notas técnicas de parâmetros, envio ao MME e depois ao TCU, publicação e consulta pública de 45 dias seguida de audiência pública, condicionados à aprovação do MME. Petrobras com 40 por cento obrigatórios no bloco de Jaspe (Res. CNPE 6/2024).",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova",
+     "ts": "4:19:00",
+     "confianca": "alta",
+     "justificativa": "adequação ao conteúdo local da Res. CNPE 112/2023 e à Res. ANP 969/2024; PEM com sísmica 3D; práticas de redução de emissões; nove blocos aguardam manifestação conjunta MME/MMA"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha a relatora",
+     "ts": "4:21:30",
+     "confianca": "alta",
+     "justificativa": "congratula SPL e Procuradoria; espera autorização do ministério"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha",
+     "ts": "4:22:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha",
+     "ts": "4:22:20",
+     "confianca": "alta",
+     "justificativa": "a revisão é mais ampla do que a mudança de conteúdo local; incorpora aprendizado de contratos anteriores"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha a relatora",
+     "ts": "4:23:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "4:23:30",
+   "processo": "48610.2266/2021 (número incerto)",
+   "interessado": "Petrobras; SPC; Polo GASLUB (Itaboraí, RJ)",
+   "assunto": "Autorização de operação do módulo 1 (UPGN 1, 10,5 milhões de m3/dia) do Polo de Processamento de Gás Natural GASLUB (antigo Comperj), nos termos da Res. ANP 852/2021 (extrapauta, a confirmar)",
+   "tema": [
+    "processamento de gás natural",
+    "autorização de operação",
+    "produção de derivados",
+    "Petrobras",
+    "GLP"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (cinco votos)",
+   "resumo_voto": "Autoriza a operação do módulo 1; a tancagem de GLP, de 2,64 dias considerando os dois módulos, corresponde a 5,28 dias para o módulo 1, atendendo ao mínimo de 3 dias (art. 6, IX, Res. 852/2021). Licença ambiental: notificação de autorização do INEA equivale à licença de operação, condicionada à apresentação da licença no prazo da NAPO.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova (acolhe parcialmente pareceres da SPC)",
+     "ts": "4:38:26",
+     "confianca": "alta",
+     "justificativa": "esclarecimentos da SPC sobre tancagem para o módulo 1; autorização condicionada à licença de operação do INEA"
+    },
+    {
+     "diretor": "Bruno Caselli",
+     "voto": "acompanha a relatora",
+     "ts": "4:39:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha integralmente",
+     "ts": "4:40:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora",
+     "ts": "4:40:20",
+     "confianca": "alta",
+     "justificativa": "elogia a solução de analisar a tancagem apenas para o módulo 1; Petrobras será notificada quanto ao módulo 2"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha a relatora",
+     "ts": "4:41:10",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "4 — autorização de projeto de apoio à instalação laboratorial de PDI com recursos da Petrobras (proc. 48610.216473/2024)",
+   "relator": "Daniel Maia",
+   "motivo": "pedido de vista de Bruno Caselli",
+   "ts": "1:21:49"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo parciais e nomes distorcidos (ex.: Bruno Celli/Caselli, Simone/Symone Araújo, Sabóia).",
+  "O .md traz inferência de falantes com nomes de diretores que não estavam na reunião; presença conferida pela fala de abertura (Saboia, Symone Araújo, Daniel Maia, Fernando Moura, Bruno Caselli).",
+  "Presidente da sessão nomeado na abertura: Diretor-Geral Rodolfo Saboia (canônico «Saboia»); votos dele como seguidor com ts aproximado.",
+  "Números de processo dos itens 7, 9, 11 e 14 incertos; empresas Asa/Arca/Gindastes com grafia incerta.",
+  "Item 7: número da resolução da cautelar (540/2024) incerto na legenda.",
+  "Itens 13 e 14: condição de extrapauta inferida de uma frase truncada da legenda.",
+  "Votos de seguidores sem justificativa própria registrados como acompanha o relator com confiança media/alta conforme clareza da fala."
+ ]
+}

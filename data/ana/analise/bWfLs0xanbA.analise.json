@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "video_id": "bWfLs0xanbA",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "894",
+  "data": "2023-11-28",
+  "formato": "presencial (reunião deliberativa ordinária)",
+  "presidente_da_sessao": "Filipe Sampaio (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Filipe Sampaio",
+   "Nazareno Araújo",
+   "Mauricio Abijaodi"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Encerrada às 10h43 de 28/11/2023; dois itens deliberados, ambos por unanimidade, sem extrapauta nem sustentação oral.",
+   "Comunicados: Mauricio Abijaodi sobre o evento Produtor de Água e a reunião anterior; Filipe Sampaio sobre reunião em Fortaleza sobre El Niño, seca e segurança de barragens no Nordeste."
+  ]
+ },
+ "itens": [
+  {
+   "id": "DLB 1",
+   "ts": "0:11:49",
+   "processo": "021 4659 (número parcial na legenda)",
+   "interessado": "Governo do Estado de Pernambuco (Secretaria de Recursos Hídricos e Saneamento)",
+   "assunto": "Recurso em segunda instância contra o auto de infração 3510/2023 (COFIS/SFI), por não execução de recomendações para corrigir anomalias detectadas em inspeções de segurança regular na barragem de Inhumas (Pernambuco)",
+   "tema": [
+    "segurança de barragens",
+    "fiscalização e sanções (multa diária, auto de infração)",
+    "recursos administrativos"
+   ],
+   "relator": "Mauricio Abijaodi",
+   "resultado": "recurso conhecido e indeferido; aprovado por unanimidade",
+   "resumo_voto": "Sem fato novo ou relevante que justifique reanálise; anomalias acompanhadas desde 2019 sem correção; mantida a multa diária.",
+   "votos": [
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "relator, conhece do recurso e indefere",
+     "ts": "0:19:30",
+     "justificativa": "Estado notificado desde 2019, problema da barragem persiste e se agrava; recurso apenas alega empenho na licitação da obra e monitoramento pela Compesa; sem fato novo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Nazareno Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:19:51",
+     "justificativa": "Reforçou, antes do voto, a importância da Política Nacional de Segurança de Barragens e do acompanhamento rotineiro e cumprimento das recomendações.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "acompanha o relator (presidente da sessão; voto inferido)",
+     "ts": "0:20:00",
+     "justificativa": "Proclamou três votos favoráveis e aprovação por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "DLB 2",
+   "ts": "0:20:10",
+   "processo": "02501 3227 2022 (número parcial na legenda)",
+   "interessado": "Superintendência de Regulação de Saneamento Básico (SSB)",
+   "assunto": "AIR e meio de participação social sobre proposta de resolução que estabelece procedimentos para resolução de conflitos entre titulares, agências reguladoras e prestadores de saneamento básico por ação mediadora (art. 4-A, par. 5, Lei 9.984/2000, Marco do Saneamento)",
+   "tema": [
+    "mediação/arbitragem",
+    "regulação normativa (resolução, consulta pública, AIR)",
+    "saneamento básico",
+    "agenda regulatória"
+   ],
+   "relator": "Mauricio Abijaodi",
+   "resultado": "aprovada abertura de consulta pública, com dispensa de AIR por baixo impacto; aprovado por unanimidade",
+   "resumo_voto": "Atuação limitada à mediação (arbitragem não regulada por ora); sem caráter experimental/sandbox; dispensa de AIR por baixo impacto; consulta pública; recomendações: revisar citações à arbitragem (art. 2), excluir art. 45 (e art. 44), revisar considerandos e subdivisão do ato.",
+   "votos": [
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "relator, aprova dispensa de AIR e consulta pública",
+     "ts": "0:48:00",
+     "justificativa": "Cenário moderado de atuação, gradualidade das normas de referência; arbitragem futura após experiência com a mediação; incorporou ajustes sugeridos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Filipe Sampaio",
+     "voto": "aprova, com sugestões de redação",
+     "ts": "0:50:31",
+     "justificativa": "Sugeriu inclusão de fundamentado no parágrafo único do art. 16, a serem custeados no inciso II do art. 24, esclarecimento sobre homologação no art. 37 e exclusão do art. 44 e 45 (sandbox).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Nazareno Araújo",
+     "voto": "acompanha o relator, com adequações de redação",
+     "ts": "0:48:47",
+     "justificativa": "Elogiou a gradualidade e a construção do processo regulatório a partir de evidências.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: números de processo parciais e nomes distorcidos (ex.: Maurício Abijaodi aparece como abjd/abalde).",
+  "Presidente da sessão inferido pela fala de abertura (Filipe Sampaio, Diretor-Presidente); ts dos votos de seguidores e do presidente são aproximados.",
+  "O ts do voto do relator no DLB 2 é aproximado (leitura do voto por volta de 0:48).",
+  "Só há um marcador de tempo no .md; minutos conferidos pelo JSON de transcrição."
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "meta": {"video_id": "1H0EaKddxb0", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "26ª Reunião Extraordinária", "data": "2023-10-09", "formato": "videoconferência",
+    "presidente_da_sessao": "Mauricio Abijaodi (Diretor-Presidente)",
+    "diretores_presentes": ["Mauricio Abijaodi", "Filipe Sampaio", "Ana Carolina Argolo", "Luis André Muniz"],
+    "ausentes": [],
+    "observacoes": ["Sessão virtual (ANA sofreu ataque cibernético cerca de 10 dias antes); iniciada às 9h47 e encerrada às 10h39.", "Item único: declaração de situação crítica de escassez quantitativa no Rio Madeira e criação do GTA Amazonas (previsto na minuta de resolução). Aprovado por unanimidade.", "Procurador-Geral Luiz Carlos Martins deu parecer oral favorável; secretário-geral Nazareno Araújo anunciou o item; apresentação técnica por Marco Neves (SRE)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:30",
+      "processo": "02501.0029/2023", "interessado": "Superintendências SRE, SOE, SFI, SGH e SEH (área técnica); setores de geração hidrelétrica e navegação afetados (UHE Santo Antônio, ABAC)",
+      "assunto": "Declaração de situação crítica de escassez quantitativa dos recursos hídricos no Rio Madeira (até 30/11/2023) e criação do Grupo Técnico de Acompanhamento da Amazônia (GTA Amazonas)",
+      "tema": ["escassez hídrica / situação crítica", "Rio Madeira / bacia amazônica", "El Niño / plano de contingência", "operação de reservatórios (UHE Santo Antônio)", "navegação / transporte aquaviário", "regulação normativa (resolução)", "institucional / grupo técnico"],
+      "relator": "Mauricio Abijaodi",
+      "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Declaração com base no art. 4º, XXIII e XXIV, da Lei 9.984 e no art. 46 da Lei 11.445, apoiada em nota técnica conjunta (7/10/2023): déficit de chuvas ligado ao El Niño forte e ao aquecimento do Atlântico, vazões e níveis abaixo da cota de 95% de permanência (Porto Velho abaixo do mínimo de 56 anos), paralisação da UHE Santo Antônio em 1/10 e alerta da ABAC sobre navegação. Risco baixo para usos consuntivos. A declaração permite regras especiais de uso da água e operação de reservatórios, mecanismos tarifários de contingência no saneamento, fiscalização mais ágil e apoio à declaração de emergência por municípios e estados. Criação do GTA Amazonas com os órgãos gestores estaduais (fundamento: Res. 155/2023).",
+      "votos": [
+        {"diretor": "Mauricio Abijaodi", "voto": "relator, aprova declaração e criação do GTA Amazonas", "ts": "0:50:20", "justificativa": "plano de contingência aprovado em junho; níveis mínimos históricos no Madeira; declaração dá instrumentos para regras especiais de uso, tarifas de contingência e fiscalização; proposta de ajustes de redação a encaminhar após aval da Procuradoria", "confianca": "media"},
+        {"diretor": "Luis André Muniz", "voto": "favorável à declaração e à criação do GTA Amazonas", "ts": "0:49:30", "confianca": "alta"},
+        {"diretor": "Ana Carolina Argolo", "voto": "favorável aos dois atos", "ts": "0:50:10", "justificativa": "relato técnico e do presidente embasam a declaração; iniciativa importante para minimizar efeitos do El Niño e do aquecimento do Atlântico", "confianca": "alta"},
+        {"diretor": "Filipe Sampaio", "voto": "favorável à declaração e à criação do GT", "ts": "0:50:26", "justificativa": "como diretor supervisor de regulação de uso, fiscalização e eventos críticos, destacou o El Niño forte até abril de 2024, a paralisação de Santo Antônio, impactos na navegação e possível declaração futura para pontos críticos de dragagem (Amazonas, Tapajós, Solimões)", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: nomes e números podem estar distorcidos (ex.: Luis André aparece como Luiz André; Mauricio como Maurício).",
+    "Ordem de votação: Luis André Muniz, Ana Carolina Argolo, Filipe Sampaio e, por último, o presidente; ts dos votos aproximados (voto de Luis André estimado).",
+    "Voto do Diretor-Presidente Mauricio Abijaodi inferido: ele conduz a sessão e declara a unanimidade, citado como Diretor-Presidente na fala da área técnica; confiança media.",
+    "Joaquim Gondim, Marco Neves, Patrick Thomas e Marcelo Medeiros participaram como superintendentes, não como diretores; sem voto.",
+    "Número do processo (02501.0029/2023) conforme fala do secretário-geral, parcial na legenda."
+  ]
+}

@@ -1,0 +1,248 @@
+{
+ "meta": {
+  "video_id": "uzF3a6TAZL0",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "7",
+  "data": "2022-04-19",
+  "formato": "presencial",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente, inferido)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Luiz Ricardo",
+   "Benevides",
+   "Catanant"
+  ],
+  "ausentes": [
+   "Tiago Pereira"
+  ],
+  "observacoes": [
+   "7ª Reunião Deliberativa de 2022; abertura 15h10, encerramento 15h48 (fala).",
+   "5 itens: 1 referendo, 3 propostas normativas/CP e 1 recurso sancionador."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:06:39",
+   "processo": "",
+   "interessado": "Procuradoria Federal junto à ANAC (autorização para providências)",
+   "assunto": "Referendo da decisão do Diretor-Presidente substituto Tiago Pereira de 6/abr/2022 que autorizou a Procuradoria Federal junto à ANAC a adotar providências",
+   "tema": [
+    "institucional",
+    "referendo"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade (referendo)",
+   "resumo_voto": "Relatório e voto dispensados de leitura; diretores referendam o ato.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o ato (referenda)",
+     "ts": "0:07:26",
+     "confianca": "alta",
+     "justificativa": "acompanha o ato assinado pelo Diretor-Presidente substituto"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:07:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator (aprova o referendo)",
+     "ts": "0:07:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "aprova o referendo",
+     "ts": "0:07:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:08:03",
+   "processo": "",
+   "interessado": "Gol Linhas Aéreas (origem do pedido de isenção)",
+   "assunto": "Proposta de emenda ao RBAC 121 (parágrafo 121.439 e correção do título da seção): experiência recente de tripulação e instrutores; revogação da decisão de isenção",
+   "tema": [
+    "seguranca_certificacao",
+    "regulação normativa (RBAC)",
+    "regulação responsiva"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator aprova a emenda, com ajuste para incluir artigo que revogue a decisão de isenção; convida a área técnica a desenvolver mecanismos de regulação responsiva com requisitos diferenciados conforme histórico dos operadores.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "0:09:30",
+     "confianca": "alta",
+     "justificativa": "vota favoravelmente à emenda ao RBAC 121 e à revogação da isenção após a entrada em vigor; sugere regulação responsiva"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:14:04",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:14:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:14:12",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:14:21",
+   "processo": "",
+   "interessado": "Boeing (contribuição na consulta pública)",
+   "assunto": "Emendas aos RBAC 01, 25 e 33: alinhamento a 14 CFR Parts 25 e 33; publicação do texto em inglês",
+   "tema": [
+    "seguranca_certificacao",
+    "regulação normativa (RBAC)",
+    "aeronavegabilidade"
+   ],
+   "relator": "Benevides",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator aprova as emendas (RBAC 25 emendas 137 a 146; RBAC 33), mantém texto técnico em inglês para evitar distorções de tradução e determina disponibilização de versões consolidadas.",
+   "votos": [
+    {
+     "diretor": "Benevides",
+     "voto": "relator, aprova",
+     "ts": "0:15:00",
+     "confianca": "alta",
+     "justificativa": "aprova; adoção do idioma inglês reduz risco de distorção por tradução; harmonização internacional"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o relator",
+     "ts": "0:22:34",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:22:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:22:44",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:22:53",
+   "processo": "",
+   "interessado": "Concessionárias de Guarulhos, Viracopos, Brasília, Fortaleza, Florianópolis, Porto Alegre e Salvador",
+   "assunto": "Consulta pública (45 dias) sobre alteração da Resolução 528/2019: taxa de desconto do fluxo de caixa marginal na revisão dos parâmetros da concessão (RPC)",
+   "tema": [
+    "aeroportos_concessoes",
+    "reequilíbrio econômico-financeiro",
+    "taxa de desconto",
+    "consulta pública"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator ausente; relatório e voto lidos por outro diretor (provavelmente o presidente da sessão). Aprova consulta pública de 45 dias.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "lê relatório e voto do relator ausente; aprova consulta pública",
+     "ts": "0:24:00",
+     "confianca": "baixa",
+     "justificativa": "favorável à consulta pública por 45 dias; fórmula paramétrica em uso desde 2019"
+    },
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "acompanha o voto lido",
+     "ts": "0:27:04",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:27:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:27:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:27:25",
+   "processo": "",
+   "interessado": "Passaredo Transportes Aéreos",
+   "assunto": "Recurso administrativo em 2ª instância (auto de infração 1156/2020): fita amarrada ao mecanismo de fechamento da porta de carga de ATR-72; multa aplicada (valor incerto na legenda)",
+   "tema": [
+    "fiscalizacao_sancoes",
+    "recurso administrativo",
+    "regulação responsiva",
+    "empresas_aereas"
+   ],
+   "relator": "Luiz Ricardo",
+   "resultado": "recurso provido; multa afastada; aprovado por unanimidade",
+   "resumo_voto": "Relator vota pelo provimento, afastando a multa e arquivando: área técnica confirmou aeronavegabilidade, sem agravantes nem risco, boa-fé da empresa; ressalva atenção ao histórico da Passaredo.",
+   "votos": [
+    {
+     "diretor": "Luiz Ricardo",
+     "voto": "relator, dá provimento ao recurso",
+     "ts": "0:30:00",
+     "confianca": "alta",
+     "justificativa": "multa não razoável nem proporcional; regulação responsiva; sem prejuízo à segurança"
+    },
+    {
+     "diretor": "Benevides",
+     "voto": "acompanha o relator",
+     "ts": "0:42:12",
+     "confianca": "alta",
+     "justificativa": "parabeniza o relator pela abordagem responsiva; ratifica o voto"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:44:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:44:14",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão não é nomeado na legenda: inferido Juliano Noman (Diretor-Presidente em 2022, conforme mandatos); votos dele com confiança média/baixa.",
+  "Item 4: relator Tiago Pereira ausente; quem leu o voto não é claro (provavelmente o presidente da sessão).",
+  "Legenda confunde nomes: Rogério = Benevides; Ricardo catalã = Catanant; Luiz Ricardo; ausente chamado Thiago Pereira. Valor da multa no item 5 incerto (legenda 357 1249 reais e 97 centavos).",
+  "Minutos dos votos de seguidores e de início de voto do relator são aproximados.",
+  "Números de processo não ditos."
+ ]
+}

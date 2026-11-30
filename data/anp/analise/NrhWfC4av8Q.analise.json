@@ -1,0 +1,66 @@
+{
+  "meta": {"video_id": "NrhWfC4av8Q", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1133", "data": "2024-03-07", "formato": "presencial e remota",
+    "presidente_da_sessao": "Saboia (Diretor-Geral)",
+    "diretores_presentes": ["Saboia", "Symone Araújo", "Daniel Maia", "Fernando Moura", "Patricia Baran"],
+    "ausentes": [],
+    "observacoes": ["3 itens deliberados, todos aprovados por unanimidade (5 votos).", "Ata da 132ª RD e resoluções dos circuitos deliberativos 54 a 57 e 59 a 67/2024 aprovadas por todos antes da sessão regulatória.", "Encerramento: Saboia registra apoio da diretoria à pauta de reestruturação das carreiras das agências (mesa setorial do MGI); Symone, Daniel, Fernando e Patricia endossam; falas sobre o Dia Internacional da Mulher e diversidade."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:07:00",
+      "processo": "48610.217931/2021", "interessado": "SBQ (Superintendência de Biocombustíveis e Qualidade de Produtos)",
+      "assunto": "Análise de Impacto Regulatório (AIR) sobre os teores de hidrocarbonetos no gás natural, estabelecidos pela Resolução ANP 16/2008",
+      "tema": ["regulação normativa", "AIR", "especificação / qualidade do gás natural", "gás natural", "agenda regulatória 2023-2024 (item 4.14)"],
+      "relator": "Fernando Moura", "resultado": "aprovado por unanimidade (5 votos)",
+      "resumo_voto": "Aprova a AIR do grupo de trabalho (Portaria ANP 36/2021, com consultoria da ENAP) e a continuidade do rito regulatório; opção 2: manter a especificação da Res. 16/2008 e prever flexibilização, em casos específicos, por autorização da Diretoria (como a Autorização ANP 836/2020 para a Rota 1, com metano mínimo de 80%).",
+      "votos": [
+        {"diretor": "Fernando Moura", "voto": "relator, aprova a AIR e a continuidade do rito regulatório", "ts": "0:19:41", "justificativa": "opção 2 como ponto mediano: mantém a especificação vigente e dá flexibilidade para casos específicos, sem prejuízo da regulação atual; incertezas sobre a Rota 3 e o destino do etano", "confianca": "alta"},
+        {"diretor": "Patricia Baran", "voto": "acompanha integralmente o relator", "ts": "0:22:07", "justificativa": "elogia a condução, a consulta pública e as equipes técnicas", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator, com ressalva de atenção futura", "ts": "0:22:58", "justificativa": "AIR traz elementos suficientes para o presente; alerta que a autorização excepcional tende a virar regra e que a agência precisa de gatilhos para antecipar a decisão e permitir investimentos de produtores e consumidores", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha integralmente o relator", "ts": "0:29:15", "justificativa": "decisão arbitra a alocação de custo de tratamento do gás entre produtor e consumidor; solução intermediária é prudente diante da assimetria de informação; defende gatilhos e prazos na futura resolução", "confianca": "alta"},
+        {"diretor": "Saboia", "voto": "acompanha o relator", "ts": "0:37:07", "justificativa": "destaca o acompanhamento próximo das autorizações para reunir dados de qualidade; voto inferido como Diretor-Geral, que vota por último", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:38:02",
+      "processo": "48610.219286/2022", "interessado": "Refinaria de Mataripe (Acelen); Bahiagás; SIM (Superintendência de Infraestrutura e Movimentação)",
+      "assunto": "Revogação da Autorização de Operação ANP 630/2021 do gasoduto RLAN de 14 polegadas (EDG São Francisco até a Refinaria de Mataripe, 4 km)",
+      "tema": ["gasoduto / dutos", "gás natural", "classificação de duto (transferência x transporte)", "Lei 14.134/2021", "distribuição estadual de gás", "Bahia"],
+      "relator": "Patricia Baran", "resultado": "aprovado por unanimidade (5 votos)",
+      "resumo_voto": "Pela nova Lei do Gás (14.134/2021) o duto não é de transferência nem de transporte: nasce na TAG e termina na refinaria. A empresa informou a incorporação à rede de distribuição da Bahiagás, a AGERBA deferiu e a Procuradoria (Parecer 391/PFN) não viu óbice. Voto por publicar despacho de revogação da autorização.",
+      "votos": [
+        {"diretor": "Patricia Baran", "voto": "relatora, revoga a autorização", "ts": "0:38:37", "justificativa": "duto não se enquadra nas definições da Lei 14.134/2021; incorporação à rede de distribuição; parecer favorável da PFN", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha integralmente a relatora", "ts": "0:44:50", "confianca": "media"},
+        {"diretor": "Daniel Maia", "voto": "de acordo com a proposta", "ts": "0:44:57", "confianca": "media"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o voto da relatora, sem outros comentários", "ts": "0:45:07", "confianca": "media"},
+        {"diretor": "Saboia", "voto": "acompanha o voto da relatora", "ts": "0:45:14", "justificativa": "voto inferido como Diretor-Geral, que vota por último", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:45:22",
+      "processo": "48610.219023/2019", "interessado": "BP Energy do Brasil (operador, 50%) e TotalEnergies (50%); SEP (Superintendência de Exploração)",
+      "assunto": "Apólice de seguro garantia do contrato de concessão BAR-M-346_R11: aceite de endosso de prorrogação no modelo da antiga Circular SUSEP 477/2013, com base na Circular SUSEP 662/2022 (art. 36, parágrafo único)",
+      "tema": ["exploração e produção", "garantia financeira / seguro garantia", "contrato de concessão", "Bacia de Barreirinhas (BAR-M-346)", "SUSEP", "programa exploratório mínimo"],
+      "relator": "Patricia Baran", "resultado": "aprovado por unanimidade (5 votos)",
+      "resumo_voto": "Contrato suspenso até decisão do Ibama sobre a licença de perfuração; o mercado segurador não consegue emitir apólice no modelo da Circular 662/2022 enquanto a ANP e a SUSEP revisam o clausulado. Autoriza a SEP a aceitar o endosso da apólice 7597-003-87900 (Libert Seguros), conforme parecer técnico 277 e parecer 11/PFN.",
+      "votos": [
+        {"diretor": "Patricia Baran", "voto": "relatora, autoriza o aceite do endosso", "ts": "0:45:43", "justificativa": "Circular SUSEP 662/2022 permite endosso de prorrogação sob o clausulado antigo a pedido do segurado; pareceres técnico e jurídico favoráveis", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha novamente o voto da relatora", "ts": "0:49:19", "confianca": "media"},
+        {"diretor": "Daniel Maia", "voto": "acompanha a relatora; sugere tratar casos análogos por circuito deliberativo", "ts": "0:49:26", "justificativa": "a PFN sugeriu avaliar caso a caso; como a Diretoria aprecia a matéria pela segunda vez, propõe considerá-la entendimento consolidado e levar os próximos ao circuito", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha a relatora; apoia a sugestão de Daniel Maia", "ts": "0:50:24", "confianca": "alta"},
+        {"diretor": "Saboia", "voto": "acompanha na íntegra a relatora; concorda com o envio de casos correlatos ao circuito deliberativo", "ts": "0:50:49", "justificativa": "voto inferido como Diretor-Geral, que vota por último; Patricia Baran confirma que poderá encaminhar casos correlatos ao circuito, mantida a prerrogativa do relator de trazer à RD", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "A legenda traz um único marcador de tempo no .md; os ts foram buscados em transcricoes/NrhWfC4av8Q.json e os dos seguidores são aproximados (±1 min).",
+    "Presidente da sessão: Rodolfo Henrique de Saboia, Diretor-Geral, identificado no próprio texto de abertura (legenda grafa Sabóia/Saboia); votos dele por inferência (vota por último), confiança média.",
+    "A legenda grafa «Simone Araújo» para a diretora Symone Araújo, e «Patrícia Barão» para Patricia Baran; normalizados.",
+    "Números de processo e de atos vêm da legenda automática e podem conter erros (ex.: item 2 com numeração truncada em partes).",
+    "Item 3: legenda grafa «item número TR» (item 3) e «CEP» (SEP); processo 48610.219023/2019 inferido da legenda («48610 p2190 23 de 2019»).",
+    "A aprovação da ata/resoluções de circuito não foi registrada como item deliberativo."
+  ]
+}
