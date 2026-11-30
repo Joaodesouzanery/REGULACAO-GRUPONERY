@@ -1,0 +1,34 @@
+{
+  "meta": {"video_id": "1jsQIQjXcrE", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "70 (extraordinária)", "data": "2026-06-30", "formato": "videoconferência",
+    "presidente_da_sessao": "Artur Neto (Diretor-Geral; legenda: Artur Wat)",
+    "diretores_presentes": ["Artur Neto", "Symone Araújo", "Daniel Maia", "Pietro Mendes"],
+    "ausentes": [],
+    "observacoes": ["Pauta única: minutas de resolução sobre critérios de caracterização da elevação abusiva de preços de combustíveis (revendedores varejistas e distribuidores de combustíveis líquidos e GLP), decorrentes das MPs 1340 e 1349 de 2026.", "Aprovada por unanimidade dos quatro diretores presentes."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:04",
+      "processo": "48610.206030/2026 (legenda: 48 610 206 030 de 2026)", "interessado": "Superintendência de Defesa da Concorrência (SDC)",
+      "assunto": "Aprovação de duas minutas de resolução que estabelecem critérios para caracterização da elevação abusiva de preços de combustíveis por revendedores varejistas e por distribuidores de combustíveis líquidos e GLP (infração da Lei 9.847/1999, MPs 1340 e 1349/2026). Consulta pública (8 a 12/6) e audiência pública (15 e 17/6) realizadas; parâmetro de elevação de margem bruta alterado de 10% para 70% e prazo de justificativa de 10 para 30 dias corridos.",
+      "tema": ["regulação normativa (resolução, consulta pública, audiência pública)", "elevação abusiva de preços de combustíveis", "distribuição e revenda de combustíveis", "GLP", "fiscalização e sanções", "defesa da concorrência"],
+      "relator": "Symone Araújo",
+      "resultado": "Aprovado por unanimidade (4 diretores presentes)",
+      "resumo_voto": "Relatora aprova as duas minutas, citando nota técnica 64/2026 da SDC, pareceres 25 e 26/2026 da SGE e parecer da Procuradoria Federal; urgência pelas MPs e decretos 12.875 e 12.876/2026; transparência da metodologia e segurança jurídica à fiscalização. Demais diretores acompanham.",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "relator, aprova", "ts": "0:09:14", "justificativa": "Processo instruído com análise técnica, jurídica e de qualidade regulatória e participação social; matéria urgente; dá transparência à metodologia e segurança jurídica à fiscalização; 10% de margem passou a 70% porque as margens somam cerca de 15% do preço final.", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relator", "ts": "0:20:48", "justificativa": "Elogia o esforço concentrado para produzir a norma em prazo curto e manifesta concordância com o relato e a proposição.", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "0:21:17", "justificativa": "Reconhece a dificuldade técnica e o caráter polêmico da competência nova, mas ressalta a previsão de sanção na lei de penalidades e a necessidade de sinalizar ao mercado; o exercício da fiscalização amadurecerá a norma.", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "0:25:24", "justificativa": "Norma não tabela nem controla preços, apenas dá diretrizes de triagem das margens com contraditório; respeita competências de CADE, Senacon e Procons; agiremos com firmeza contra condutas abusivas comprovadas. Proclama aprovação por unanimidade.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: o diretor-geral aparece como «Artur Wat» e a relatora como «Simone Araújo»; mapeados para Artur Neto e Symone Araújo (lista do config).",
+    "Presidente da sessão inferido pela fala de abertura (diretor-geral); voto de Artur Neto com confiança media.",
+    "Números de processo, MPs e pareceres vêm da legenda e podem conter erros (ex.: parecer PFNP citado como 154/2026 e 142026).",
+    "Superintendente da SDC citado como «Bruno Moura» na legenda; não é diretor."
+  ]
+}

@@ -93,24 +93,26 @@ Fonte: `data/anatel/mandatos.json`.
 
 ## ANVISA
 
-Fonte: tabela IRIS (`data/mandatos_agencias.json`).
+Fonte: `data/anvisa/mandatos.json`.
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
-| Leandro Pinheiro Safatle | Diretor-Presidente | titular | 29/08/2025 | 21/12/2029 | tabela IRIS (link do DOU no original) |
-| Daniel Meirelles Fernandes Pereira | Diretor (4ª Diretoria) | titular | 25/07/2022 | 24/07/2027 | tabela IRIS (link do DOU no original) |
-| Daniela Marreco Cerqueira | Diretora (2ª Diretoria) | titular | 29/08/2025 | 12/12/2029 | tabela IRIS (link do DOU no original) |
-| Thiago Lopes Cardoso Campos | Diretor (5ª Diretoria) | titular | 29/08/2025 | 31/03/2030 | tabela IRIS (link do DOU no original) |
+| Leandro Pinheiro Safatle | Diretor-Presidente | titular | 29/08/2025 | 21/12/2029 | Decretos de 28/08/2025 (DOU 29/08/2025) |
+| Daniel Meirelles Fernandes Pereira | Diretor (3ª, depois 5ª e 2ª diretorias; hoje 4ª Diretoria) | titular | 25/07/2022 | 24/07/2027 | Decretos de 25/04/2022 (DOU) |
+| Daniela Marreco Cerqueira | Diretora (2ª, depois 3ª Diretoria) | titular | 29/08/2025 | 12/12/2029 | Decretos de 28/08/2025 (DOU 29/08/2025) |
+| Thiago Lopes Cardoso Campos | Diretor (5ª Diretoria) | titular | 29/08/2025 | 31/03/2030 | Decretos de 28/08/2025 (DOU 29/08/2025) |
+| Marcelo Mario Matos Moreira | Diretor Interino (2023) e Diretor Substituto (4ª Diretoria desde dez/2025) | substituto | 20/12/2025 | — | não conferido no DOU |
 | *vaga* (ex-Rômison Mota) | 3ª Diretoria | vaga desde 19/12/2025 | — | — | substituto: Marcelo Mario Matos Moreira |
 
 ## ANS
 
-Fonte: tabela IRIS (`data/mandatos_agencias.json`).
+Fonte: `data/ans/mandatos.json`.
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
-| Wadih Nemer Damous Filho | Diretor-Presidente | titular | 02/09/2025 | 22/12/2029 | tabela IRIS (link do DOU no original) |
-| Lenise Barcellos de Mello Secchin | Diretora (DIPRO) | titular | 02/09/2025 | 25/05/2030 | tabela IRIS (link do DOU no original) |
+| Wadih Nemer Damous Filho | Diretor-Presidente | titular | 02/09/2025 | 22/12/2029 | Decretos de 28/08/2025 (DOU 29/08/2025) |
+| Lenise Barcellos de Mello Secchin | Diretora (DIPRO) | titular | 02/09/2025 | 25/05/2030 | Decretos de 28/08/2025 (DOU 29/08/2025) |
+| Celina Maria Ferro de Oliveira | Diretora Interina (DIFIS) | substituto | 25/09/2026 | — | Portaria de Pessoal ANS nº 273, de 25/09/2026 |
 | *vaga* (ex-Mauricio Nunes da Silva) | DIGES | vaga desde 07/09/2025 | — | — | substituto: a confirmar (o ato do DOU conferido designa Carla de Figueiredo Soares para a DIOPE, não para a DIGES) |
 | *vaga* (ex-Jorge Aquino Lopes) | DIOPE | vaga desde 26/08/2026 | — | — | substituto: Carla de Figueiredo Soares (interina) |
 | *vaga* (ex-Eliane Medeiros) | DIFIS | vaga desde 24/09/2026 | — | — | substituto: Celina Maria Ferro de Oliveira (interina) |
