@@ -25,7 +25,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | workshop | 2 | 0 | 0 |
 | 2019 | diretoria | 19 | 18 | 0 |
 | 2019 | audiencia | 2 | 0 | 0 |
-| 2018 | diretoria | 19 | 6 | 0 |
+| 2018 | diretoria | 19 | 18 | 0 |
 | 2017 | workshop | 2 | 0 | 0 |
 | 2017 | diretoria | 23 | 0 | 0 |
 | 2017 | audiencia | 1 | 0 | 0 |
@@ -250,5 +250,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-11-06 · 495ª reunião da Diretoria Colegiada - 2ª parte · `ElPxMiUZQdE`
 - 2018-10-23 · 494ª reunião de Diretoria Colegiada · `pZ9ChuXAxck`
 - 2018-10-08 · 493ª reunião de Diretoria Colegiada · `1VYKWXuwKsQ`
+- 2018-09-24 · 492ª Reunião de Diretoria Colegiada · `856zHrYkd5E`
+- 2018-08-27 · 491ª reunião de Diretoria Colegiada · `c9OHu7cTELc`
+- 2018-07-30 · 490ª Reunião de Diretoria Colegiada - 30/07/2018 · `7_NDy4PNVs4`
+- 2018-07-09 · 489ª reunião de Diretoria Colegiada · `tdJ6Fux9FrU`
+- 2018-06-25 · 488ª Reunião de Diretoria Colegiada - 25/06/2018 · `8CLzdknhkEY`
+- 2018-06-11 · 487ª Reunião de Diretoria Colegiada - 11/06/2018 · `chy-buU0VLc`
+- 2018-05-25 · 486ª Reunião de Diretoria Colegiada - 25/05/2018 · `XEyml2Oj_WE`
+- 2018-04-27 · 485ª Reunião de Diretoria Colegiada - 27/04/2018 · `awOiIdvArAE`
+- 2018-04-11 · 484ª Reunião de Diretoria Colegiada - 11/04/2018 · `GA_7qSnZJ1E`
+- 2018-03-28 · 483ª Reunião de Diretoria Colegiada - 28/03/2018 · `AFGz0sogC0M`
+- 2018-03-16 · 482ª Reunião de Diretoria Colegiada - 16/03/2018 · `fYHlsE3Vx7c`
+- 2018-02-27 · 481ª Reunião de Diretoria Colegiada - 27/02/2018 · `DkLpOZmFHOk`
 
 Vídeos sem legenda registrados: 3 (ver `data/sem_legenda.jsonl`).

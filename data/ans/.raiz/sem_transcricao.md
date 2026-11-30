@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **130** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/audiencia: 9; 2025/audiencia: 13; 2024/audiencia: 9; 2023/audiencia: 14; 2022/workshop: 2; 2022/audiencia: 9; 2021/audiencia: 3; 2020/diretoria: 2; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 2; 2019/audiencia: 2; 2018/diretoria: 13; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
+Total: **118** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/audiencia: 9; 2025/audiencia: 13; 2024/audiencia: 9; 2023/audiencia: 14; 2022/workshop: 2; 2022/audiencia: 9; 2021/audiencia: 3; 2020/diretoria: 2; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 2; 2019/audiencia: 2; 2018/diretoria: 1; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
 
 - 2109-12-02 · diretoria · 520ª Reunião da Diretoria Colegiada - 02/12/2109 · https://www.youtube.com/watch?v=zL7CWqK8-YI · **legenda desativada/inexistente no YouTube**
 - 2026-11-17 · audiencia · Public Hearing No. 71 · https://www.youtube.com/watch?v=5VPSNQefe5Y · **ainda não baixado (rodar a coleta no Mac)**
@@ -77,18 +77,6 @@ Total: **130** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/a
 - 2019-04-08 · audiencia · Audiência Pública Nº14 - 1ª parte · https://www.youtube.com/watch?v=-9pJIhOvU4c · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-01-22 · workshop · Workshop sobre Atualização do Rol de Procedimentos 22/01/2019 - manhã · https://www.youtube.com/watch?v=VkXd3SrIpcc · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-01-22 · workshop · Workshop sobre Atualização do Rol de Procedimentos - 22/01/2019 - Tarde · https://www.youtube.com/watch?v=PRgDdcQVElI · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-09-24 · diretoria · 492ª Reunião de Diretoria Colegiada · https://www.youtube.com/watch?v=856zHrYkd5E · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-08-27 · diretoria · 491ª reunião de Diretoria Colegiada · https://www.youtube.com/watch?v=c9OHu7cTELc · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-07-30 · diretoria · 490ª Reunião de Diretoria Colegiada - 30/07/2018 · https://www.youtube.com/watch?v=7_NDy4PNVs4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-07-09 · diretoria · 489ª reunião de Diretoria Colegiada · https://www.youtube.com/watch?v=tdJ6Fux9FrU · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-06-25 · diretoria · 488ª Reunião de Diretoria Colegiada - 25/06/2018 · https://www.youtube.com/watch?v=8CLzdknhkEY · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-06-11 · diretoria · 487ª Reunião de Diretoria Colegiada - 11/06/2018 · https://www.youtube.com/watch?v=chy-buU0VLc · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-05-25 · diretoria · 486ª Reunião de Diretoria Colegiada - 25/05/2018 · https://www.youtube.com/watch?v=XEyml2Oj_WE · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-04-27 · diretoria · 485ª Reunião de Diretoria Colegiada - 27/04/2018 · https://www.youtube.com/watch?v=awOiIdvArAE · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-04-11 · diretoria · 484ª Reunião de Diretoria Colegiada - 11/04/2018 · https://www.youtube.com/watch?v=GA_7qSnZJ1E · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-03-28 · diretoria · 483ª Reunião de Diretoria Colegiada - 28/03/2018 · https://www.youtube.com/watch?v=AFGz0sogC0M · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-03-16 · diretoria · 482ª Reunião de Diretoria Colegiada - 16/03/2018 · https://www.youtube.com/watch?v=fYHlsE3Vx7c · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-02-27 · diretoria · 481ª Reunião de Diretoria Colegiada - 27/02/2018 · https://www.youtube.com/watch?v=DkLpOZmFHOk · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-02-02 · diretoria · 480ª Reunião de Diretoria Colegiada - 02/02/2018 · https://www.youtube.com/watch?v=mb7P1wBbKXM · **ainda não baixado (rodar a coleta no Mac)**
 - 2017-12-15 · diretoria · 479ª Reunião de Diretoria Colegiada - 15/12/2017 · https://www.youtube.com/watch?v=gPf-TO8Xqv8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2017-12-01 · diretoria · 478ª Reunião de Diretoria Colegiada - 01/12/2017 · https://www.youtube.com/watch?v=zqnziPnNBY8 · **ainda não baixado (rodar a coleta no Mac)**
