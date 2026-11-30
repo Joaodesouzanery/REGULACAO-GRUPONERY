@@ -2,17 +2,18 @@
 
 Gerado por `pipeline/diretorias_hoje.py` a partir de `data/<ag>/mandatos.json` (com DOU onde conferido) e, para agências sem arquivo próprio, da tabela IRIS em `data/mandatos_agencias.json`. Diretor-Geral/Presidente primeiro. **Regerar sempre que um mandato mudar.**
 
-**Termina em até 6 meses:** ANEEL: Ludimila Lima da Silva termina em 08/01/2027; ANM: Mauro Henrique Moreira Sousa termina em 04/12/2026; ANM: Caio Mário Trivellato Seabra Filho termina em 04/12/2026; ANP: Symone Christine de Santana Araújo termina em 27/03/2027; ANTAQ: Alber Furtado de Vasconcelos Neto termina em 13/12/2026; ANTAQ: Wilson Pereira de Lima Filho termina em 18/02/2027; ANTAQ: Alexandre Palmieri Florambel termina em 18/02/2027; ANTT: Felipe Queiroz termina em 18/02/2027; ANTT: Marcelo Cardoso Fonseca termina em 20/02/2027; ANPD: Miriam Wimmer termina em 15/12/2026.
+**Termina em até 6 meses:** ANA: Ana Paula Fioreze termina em 01/01/2027; ANEEL: Ludimila Lima da Silva termina em 08/01/2027; ANM: Mauro Henrique Moreira Sousa termina em 04/12/2026; ANM: Caio Mário Trivellato Seabra Filho termina em 04/12/2026; ANTAQ: Alber Furtado de Vasconcelos Neto termina em 13/12/2026; ANTAQ: Wilson Pereira de Lima Filho termina em 18/02/2027; ANTAQ: Alexandre Palmieri Florambel termina em 18/02/2027; ANTT: Felipe Queiroz termina em 18/02/2027; ANTT: Marcelo Cardoso Fonseca termina em 20/02/2027; ANPD: Miriam Wimmer termina em 15/12/2026.
 
 ## ANA
 
-Fonte: tabela IRIS (`data/mandatos_agencias.json`).
+Fonte: `data/ana/mandatos.json`.
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
-| Larissa Oliveira Rêgo | Diretora | titular | 01/09/2025 | 17/07/2029 | tabela IRIS (link do DOU no original) |
-| Cristiane Collet Battiston | Diretora (Diretora-Presidente interina) | titular | 02/09/2025 | 15/01/2030 | tabela IRIS (link do DOU no original) |
-| Leonardo Góes Silva | Diretor | titular | 09/09/2025 | 15/01/2029 | tabela IRIS (link do DOU no original) |
+| Larissa Oliveira Rêgo | Diretora | titular | 01/09/2025 | 16/07/2029 | Decreto de 28/08/2025 (DOU 29/08/2025) |
+| Cristiane Collet Battiston | Diretora | titular | 02/09/2025 | 15/01/2030 | Decreto de 28/08/2025 (DOU 29/08/2025) |
+| Leonardo Góes Silva | Diretor | titular | 09/09/2025 | 15/01/2029 | Decreto de 28/08/2025 (DOU 29/08/2025) |
+| Ana Paula Fioreze | Diretora interina | substituto | 06/07/2026 | 01/01/2027 | Portaria ANA 270/2026 (DOU) |
 | *vaga* (ex-Veronica Sánchez) | Diretor-Presidente | vaga desde 15/01/2026 | — | — | substituto: Cristiane Collet Battiston (interina) |
 | *vaga* (ex-Ana Carolina Argolo Nascimento de Castro) | Diretoria | vaga desde 05/07/2026 | — | — | substituto: Ana Paula Fioreze (interina 06/07/2026 a 01/01/2027) |
 
@@ -68,13 +69,14 @@ Fonte: `data/anm/mandatos.json`.
 
 ## ANP
 
-Fonte: tabela IRIS (`data/mandatos_agencias.json`).
+Fonte: `data/anp/mandatos.json`.
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
-| Artur Watt Neto | Diretor-Geral | titular | 29/08/2025 | 22/12/2029 | tabela IRIS (link do DOU no original) |
-| Symone Christine de Santana Araújo | Diretora (recondução) | titular | 18/04/2022 | 27/03/2027 | tabela IRIS (link do DOU no original) |
-| Pietro Adamo Sampaio Mendes | Diretor | titular | 29/08/2025 | 22/12/2028 | tabela IRIS (link do DOU no original) |
+| Artur Watt Neto | Diretor-Geral | titular | 29/08/2025 | 22/12/2029 | Decreto de 28/08/2025 (DOU 29/08/2025) |
+| Pietro Adamo Sampaio Mendes | Diretor | titular | 29/08/2025 | 21/12/2028 | Decreto de 28/08/2025 (DOU 29/08/2025) |
+| Julio Cesar Candia Nishida | Diretor substituto | substituto | 13/10/2026 | — | DOU 07/10/2026 |
+| Amanda Duarte Gondim | Diretora substituta | substituto | 10/11/2026 | — | DOU 05/11/2026 |
 | *vaga* (ex-Daniel Maia Vieira) | Diretoria | vaga desde 10/10/2026 | — | — | substituto: Julio Cesar Candia Nishida (desde 13/10/2026) |
 | *vaga* (ex-Fernando Moura Alves) | Diretoria | vaga desde 09/11/2026 | — | — | substituto: Amanda Duarte Gondim (desde 10/11/2026) |
 

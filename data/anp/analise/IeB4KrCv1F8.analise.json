@@ -1,0 +1,93 @@
+{
+  "meta": {"video_id": "IeB4KrCv1F8", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1182", "data": "2026-05-15", "formato": "videoconferência / híbrido (Teams)",
+    "presidente_da_sessao": "Artur Neto (Diretor-Geral)",
+    "diretores_presentes": ["Artur Neto", "Symone Araújo", "Daniel Maia", "Fernando Moura"],
+    "ausentes": ["Pietro Mendes (ausência justificada)"],
+    "observacoes": ["5 itens deliberados, todos por unanimidade; ordem da pauta invertida (1, 5, 3, 4, 6).", "Itens 2 e 7 da pauta retirados e adiados para a próxima reunião ordinária por estarem com vista ao diretor Pietro Mendes, ausente.", "No item 6 houve correção de prazo lida pelo relator: 60 semanas (e não 60 dias) nas alíneas A e B do dispositivo 1."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:50",
+      "processo": "48610.214137/2025", "interessado": "SDP (Superintendência de Desenvolvimento e Produção)",
+      "assunto": "Aprovação do relatório de AIR (ação 1.18 da agenda regulatória 2025-26) e realização de consulta (45 dias) e audiência públicas sobre minuta que altera a periodicidade de apresentação de garantias de descomissionamento (Resolução ANP 854/2021), de anual para trienal",
+      "tema": ["regulação normativa (resolução, consulta pública, AIR)", "descomissionamento e garantias financeiras", "exploração e produção"],
+      "relator": "Symone Araújo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova o AIR (opção trienal, redução de cerca de 65% nos custos administrativos para empresas e ANP, mantido o valor final das garantias) e a consulta pública de 45 dias seguida de audiência pública; excluído o dispositivo de ciclos trienais segmentados após parecer da Procuradoria.",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "relator, aprova AIR e consulta/audiência pública", "ts": "0:01:15", "justificativa": "adota a apresentação técnica da SDP; AIR adequado aos objetivos; pareceres da SGE e da Procuradoria atendidos; opção trienal reduz custos administrativos sem alterar o sistema de garantias", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha a relatora", "ts": "0:19:00", "justificativa": "foi relator da Res. 854/2021; defende rever normas para ganhos administrativos e de eficiência para a área técnica e o mercado", "confianca": "media"},
+        {"diretor": "Daniel Maia", "voto": "acompanha a relatora", "ts": "0:24:29", "justificativa": "destaca a redução de custos para a SDP e a qualidade do trabalho técnico", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha a relatora", "ts": "0:25:33", "justificativa": "parabeniza a área técnica pela modernização das regras de garantias", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "5", "ts": "0:26:10",
+      "processo": "48610.227599/2025", "interessado": "PRIO S.A. (blocos FZA-M-254 e FZA-M-539, Bacia da Foz do Amazonas, 11ª rodada)",
+      "assunto": "Prorrogação por 2 anos do primeiro período exploratório dos contratos de concessão dos blocos FZA-M-254 e FZA-M-539 (SEP/CEP)",
+      "tema": ["exploração e produção", "prorrogação de período exploratório", "Bacia da Foz do Amazonas / margem equatorial", "licenciamento ambiental (IBAMA)"],
+      "relator": "Symone Araújo", "resultado": "aprovado por unanimidade, nos termos do voto da relatora (sem o item 2 da proposta da área técnica)",
+      "resumo_voto": "Prorroga o primeiro período exploratório por 2 anos, mantido o prazo do segundo período; acompanha parcialmente a CEP: admite pedidos semelhantes de contratos anteriores à 14ª rodada, mas não vincula a ambiente ou bacia específica, de modo que o item 2 da proposta original não foi incluído no voto.",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "relator, aprova parcialmente a proposta da área técnica (prorroga 2 anos)", "ts": "0:26:32", "justificativa": "exigências ambientais do IBAMA impactam o cronograma do PEM; prazo de 7 anos já adotado em blocos semelhantes; Procuradoria sem óbice (parecer 38/2026)", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha a relatora", "ts": "0:35:40", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha a relatora", "ts": "0:35:45", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha a relatora", "ts": "0:35:57", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:36:19",
+      "processo": "48610.214127/2024", "interessado": "SDL (Superintendência de Distribuição e Logística)",
+      "assunto": "Aprovação do AIR e consulta pública (45 dias) seguida de audiência pública sobre novo marco regulatório de contratação e estoques de etanol (revogação da Resolução ANP 946/2023, antiga 67/2011), mantida a contratação anual de 90% e fim do estoque regulatório de entressafra",
+      "tema": ["regulação normativa (resolução, consulta pública, AIR)", "abastecimento (etanol)", "distribuição e logística"],
+      "relator": "Daniel Maia", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova o AIR (opção B, novo marco) e a consulta pública de 45 dias seguida de audiência; regra de transição para a safra 2026/27 (lacuna apontada por Symone Araújo) será trazida pela SDL no retorno do processo após a consulta.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, aprova AIR e consulta/audiência pública", "ts": "0:36:41", "justificativa": "adota a apresentação da SDL; simplificação, isonomia e redução de custo regulatório; acolhe sugestão de regra de transição", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha o relator", "ts": "0:46:12", "justificativa": "mérito em simplificar norma complexa e de difícil compreensão", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha totalmente o relator", "ts": "0:47:16", "justificativa": "ressalta a importância de disposições transitórias, em especial a obrigação de estoques para março de 2027; redução de custos administrativos", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "0:49:21", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:50:17",
+      "processo": "48610.210024/2025", "interessado": "SCL (Superintendência de Conteúdo Local)",
+      "assunto": "Consulta prévia de 60 dias sobre o relatório de AIR 1/2026 da SCL (ação 1.3 da agenda regulatória): regulamentação das cláusulas de igualdade de oportunidade e direito de preferência a fornecedores brasileiros em contratos de E&P (Res. CNPE 1/2023), e revisão do cronograma da ação",
+      "tema": ["regulação normativa (resolução, consulta pública, AIR)", "conteúdo local", "exploração e produção", "agenda regulatória"],
+      "relator": "Fernando Moura", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova consulta prévia de 60 dias sobre o AIR e a revisão do cronograma (AIR para agosto/2026, minuta para outubro/2026, consulta pública para janeiro/2027, audiência para abril/2027, publicação em abril/2027); propõe margem de preferência diferenciada (20% em preço e 10% em prazo) para fornecimentos nacionais.",
+      "votos": [
+        {"diretor": "Fernando Moura", "voto": "relator, aprova consulta prévia e revisão do cronograma", "ts": "0:50:26", "justificativa": "comando da Res. CNPE; complexidade da ação e novas medidas de conteúdo local (Lei 15.075/2024) justificam 60 dias e ajuste do cronograma", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "0:57:39", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha integralmente o relator", "ts": "0:57:49", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha integralmente o relator", "ts": "0:58:15", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "6", "ts": "0:58:40",
+      "processo": "48610.22653 (número truncado na legenda)", "interessado": "3R Potiguar S.A. (campo de Lagoa Aroeira); SDP",
+      "assunto": "Pedido de prazo adicional para cumprir condicionantes da revisão do PD do campo de Lagoa Aroeira (aprovado em novembro de 2024), em contexto de produção suspensa e cessão de direitos já aprovada",
+      "tema": ["exploração e produção", "plano de desenvolvimento (PD)", "cessão de direitos", "fiscalização e sanções", "campos maduros (Bacia Potiguar)"],
+      "relator": "Fernando Moura", "resultado": "aprovado por unanimidade, com correção de prazo (60 semanas)",
+      "resumo_voto": "Dá provimento ao pleito: prazo de até 60 semanas, a contar da assinatura dos aditivos da cessão, para implantar a injeção de água (recuperação secundária) e para apresentar no PAT o cronograma de perfuração de novos poços (ou propor adequação à cláusula 9.2 do contrato); alterações do cronograma avaliadas pela SDP no PAT. Evita a perda de eficácia da prorrogação contratual, por proporcionalidade (parecer da Procuradoria 76/2026).",
+      "votos": [
+        {"diretor": "Fernando Moura", "voto": "relator, dá provimento ao pleito de prazo adicional", "ts": "0:58:50", "justificativa": "medida proporcional que preserva o contrato e a transição ao novo operador; prazos factíveis segundo a área técnica", "confianca": "alta"},
+        {"diretor": "Daniel Maia", "voto": "acompanha o relator", "ts": "1:03:02", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "1:03:14", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha o relator", "ts": "1:03:40", "justificativa": "considera salutar a medida alternativa que preserva o contrato e busca a realização das atividades", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "2", "ts": "1:04:29", "assunto": "Item 2 da pauta (não identificado na legenda)", "motivo": "retirado de pauta: processo com vista ao diretor Pietro Mendes, ausente justificadamente; adiado para a próxima reunião ordinária"},
+    {"id": "7", "ts": "1:04:29", "assunto": "Item 7 da pauta (não identificado na legenda)", "motivo": "retirado de pauta: processo com vista ao diretor Pietro Mendes, ausente justificadamente; adiado para a próxima reunião ordinária"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática: nomes e números podem estar errados (ex.: «Simone/Symone Araújo», «Arturo Wat» = Artur Neto/Watt; «Daniel Mao»).",
+    "O Diretor-Geral que preside a sessão se identifica como «Arturo Wat» na legenda; atribuído a Artur Neto (alias Watt/Neto do config), confiança media nos votos.",
+    "Minuto de voto de Fernando Moura no item 1 e de Artur Neto nos itens 4 e 6 é aproximado (falas dentro de blocos longos).",
+    "Número do processo do item 6 truncado na legenda; itens 2 e 7 sem identificação de assunto.",
+    "Valores e números de resoluções/pareceres citados podem conter erros de transcrição."
+  ]
+}

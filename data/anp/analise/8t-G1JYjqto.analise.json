@@ -1,0 +1,660 @@
+{
+ "meta": {
+  "video_id": "8t-G1JYjqto",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1183",
+  "data": "2026-05-29",
+  "formato": "híbrida (presencial e Teams)",
+  "presidente_da_sessao": "Artur Neto (Diretor-Geral)",
+  "diretores_presentes": [
+   "Artur Neto",
+   "Pietro Mendes",
+   "Symone Araújo",
+   "Daniel Maia",
+   "Fernando Moura"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião de Diretoria nº 1183 de 29/05/2026, ≈7h15 de transmissão, com intervalo de almoço (2:02-2:03) e outro de ≈10 min (5:20).",
+   "Inversão de pauta: item 1 da sessão reservada deliberado antes, com transmissão interrompida.",
+   "Itens 9 e 12 retirados de pauta; vistas em itens 2 e 10 (Artur Neto) e 11 (Daniel Maia); item 1 (GLP) retirado e retorna em 12/06.",
+   "Itens 3 a 8 e 13 aprovados por unanimidade; item 6 e item 1 eram retornos de vista (Pietro Mendes e Symone Araújo)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "R1",
+   "ts": "0:00:05",
+   "processo": "não informado",
+   "interessado": "não informado",
+   "assunto": "Item 1 da sessão reservada (sigilo), deliberado antes da sessão pública por inversão de pauta; transmissão interrompida",
+   "tema": [
+    "sessão reservada / sigilo"
+   ],
+   "relator": "não identificado",
+   "resultado": "não transmitido (sigiloso)",
+   "resumo_voto": "Transmissão pública interrompida; sem conteúdo nem votos disponíveis.",
+   "votos": []
+  },
+  {
+   "id": "1",
+   "ts": "0:00:05",
+   "processo": "48610.224247/2025",
+   "interessado": "SDL (Superintendência de Distribuição e Logística)",
+   "assunto": "Audiência/consulta pública sobre minutas de resolução de revisão da regulação do GLP (distribuição, revenda e nova atividade de envasamento avançado; modelo rastreável); retorno de vista de Pietro Mendes e Symone Araújo, com pedido de conversão em diligência da diretora",
+   "tema": [
+    "abastecimento",
+    "GLP",
+    "regulação normativa",
+    "consulta pública",
+    "envasamento avançado / modelo rastreável",
+    "vista"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "retirado de pauta pelo relator; retorna à RD de 12 de junho",
+   "resumo_voto": "Após cronologia do tema, apresentação do superintendente Diogo Valério (SDL) e reforços do relator, Daniel Maia propôs retirar o processo para ajustes na diretoria colegiada, com retorno em 12/06 e inclusão de regulação experimental/projeto piloto para envasamento avançado e modelo rastreável. Pietro, Fernando e Symone concordaram; Symone renunciou ao pedido de conversão em diligência.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, propõe retirada de pauta com retorno em 12 de junho",
+     "ts": "0:35:51",
+     "justificativa": "a proposta da SDL cumpre o que a diretoria aprovou no AIR; ajustes devem ser trabalhados no colegiado, incluindo avaliação de regulação experimental",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "concorda com a retirada de pauta",
+     "ts": "0:50:35",
+     "justificativa": "semana de interações produtivas; busca proposta conjunta, com possível faseamento, para dia 12 de junho",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "concorda com a retirada de pauta",
+     "ts": "0:54:22",
+     "justificativa": "a apresentação pública da SDL permite debate em bases mais claras; enchimento fracionado e de outras marcas ficam endereçados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "concorda com a retirada; renuncia à conversão em diligência",
+     "ts": "0:58:46",
+     "justificativa": "compromisso do relator de tratar envasamento avançado e modelo rastreável como regulação experimental/projeto piloto atende sua diligência; ressalta função social do GLP e proteção ao consumidor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "conduz; declara retorno à pauta de 12 de junho",
+     "ts": "1:22:34",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "1:22:34",
+   "processo": "48610.204824/2026",
+   "interessado": "SDP (Superintendência de Desenvolvimento e Produção)",
+   "assunto": "Consulta e audiência pública sobre minuta de resolução de acesso não discriminatório e negociado de terceiros a gasodutos de escoamento e instalações de tratamento/processamento de gás natural (art. 28 da Lei 14.134/2021; ação regulatória 2.10)",
+   "tema": [
+    "gás natural",
+    "acesso a infraestrutura essencial",
+    "escoamento e processamento",
+    "regulação normativa",
+    "consulta pública"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "pedido de vista do Diretor-Geral; processo sai de pauta",
+   "resumo_voto": "Pietro Mendes votou por aprovar consulta pública de 45 dias e audiência pública virtual. Artur Neto pediu vista (pauta fechada na segunda-feira). Fernando Moura e Symone Araújo anteciparam voto a favor; Daniel Maia não antecipou.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova consulta (45 dias) e audiência pública virtual",
+     "ts": "1:43:24",
+     "justificativa": "fase de participação social é obrigatória; sem juízo definitivo sobre o mérito da minuta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "pede vista",
+     "ts": "1:43:24",
+     "justificativa": "necessidade de análise detalhada; pauta recebida na segunda-feira de fechamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "antecipa voto: acompanha o relator (preliminar, sem prejuízo do retorno de vista)",
+     "ts": "1:44:30",
+     "justificativa": "Petrobras detém cerca de 90% do processamento; custos de escoamento e processamento seriam 46% do preço final do gás; consulta amplia informação e legitimidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "antecipa voto: acompanha o relator",
+     "ts": "1:51:32",
+     "justificativa": "infraestrutura essencial é condição para abertura do mercado de gás; regulação pendente desde a Lei do Gás",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "não antecipou voto",
+     "ts": "1:51:32",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "2:03:45",
+   "processo": "48610.209490/2025",
+   "interessado": "SIM (Superintendência de Infraestrutura e Movimentação); transportadoras NTS (malha Sudeste) e TAG (malha Nordeste); Petrobras/Transpetro",
+   "assunto": "Consulta pública (15 dias) sobre notas técnicas 14 e 15/2026 que aplicam o método do capital recuperado (RCM) à valoração da base regulatória de ativos dos contratos legados NTS e TAG, ciclo tarifário 2026-2030",
+   "tema": [
+    "gás natural",
+    "tarifas de transporte",
+    "base regulatória de ativos (BRA)",
+    "método do capital recuperado (RCM)",
+    "consulta pública"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovação das notas técnicas e abertura de consulta pública de 15 dias, sem decidir ainda o método definitivo de valoração. Preliminar da SIM: malha Sudeste com saldo negativo (cerca de -83,5 milhões, capital recuperado) e malha Nordeste com cerca de 595 milhões a recuperar.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova",
+     "ts": "2:42:16",
+     "justificativa": "RCM evita dupla remuneração em contratos legados com tarifas negociadas; consulta dá transparência, sem adotar o método",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:50:00",
+     "justificativa": "consulta é construção conjunta com o mercado; ressalva limitações de dados e premissas sensíveis do RCM",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "2:59:55",
+     "justificativa": "RCM é adequado ao caso concreto de contratos legados; grande discrepância de valores (NTS: 3,8 bilhões pelo valor de reposição contra negativo; TAG: 5 bilhões contra 600 milhões) justifica consulta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:04:52",
+     "justificativa": "RCM já constava da Res. 991/2026 (nota técnica SIM 12); consulta repete o procedimento feito com o custo de reposição novo; modicidade tarifária",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "3:14:00",
+     "justificativa": "essência do método é evitar dupla cobrança; premissas e planilhas devem ser criticadas na consulta",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "3:19:00",
+   "processo": "48610.205480/2019",
+   "interessado": "SDP; concessionárias Prio (Albacora Leste), Petrobras, Equinor e Repsol Sinopec (Roncador)",
+   "assunto": "Acordo de individualização da produção (AIP) da jazida compartilhada de Arapuçá, entre Albacora Leste e Roncador (Bacia de Campos): definição pela ANP das participações, operador e prazos, diante da ausência de consenso",
+   "tema": [
+    "exploração e produção",
+    "individualização da produção",
+    "jazida compartilhada",
+    "pré-sal",
+    "Bacia de Campos"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Participações entre contratos: 68% Albacora Leste e 32% Roncador; por concessionário: Prio 61,2%, Petrobras 24%, Equinor 8% e Repsol Sinopec 6,8% (afasta os 0% propostos para a Equinor); Prio como operadora; reapresentação do AIP e PD assinados em 60 dias; revisão do PD de Albacora Leste (pré-sal) em 180 dias.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova",
+     "ts": "3:36:48",
+     "justificativa": "lei 12.351/2010 e Res. ANP 867/2022 impõem à ANP definir os direitos sem consenso; PFNP sem óbice (nota 621/2026)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "3:46:43",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a relatora",
+     "ts": "3:47:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora",
+     "ts": "3:47:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora, com ressalvas gerais sobre o regime de AIP",
+     "ts": "3:47:30",
+     "justificativa": "sugere, de lege ferenda, desconectar divergências internas do consórcio sobre PD da análise do AIP, registrar acordos de percentuais distintos entre consorciados e atuar de forma célere em conflitos que paralisem investimentos",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "4:00:50",
+   "processo": "48610.235006/2025",
+   "interessado": "Shell Brasil; contratos de concessão BM-BAR-... (R11) na Bacia de Barreirinhas (números parciais na legenda)",
+   "assunto": "Pleito da Shell de exoneração do Programa Exploratório Mínimo (PEM) do primeiro período exploratório de dois contratos suspensos desde 2019 por atraso no licenciamento ambiental (IBAMA), com extinção contratual, com base na cláusula 31.5 do contrato da OPC5",
+   "tema": [
+    "exploração e produção",
+    "exoneração de PEM",
+    "licenciamento ambiental",
+    "Bacia de Barreirinhas",
+    "contratos de concessão"
+   ],
+   "relator": "Daniel Maia",
+   "resultado": "aprovado por unanimidade (indeferimento do pleito por intempestividade)",
+   "resumo_voto": "Indeferido: apesar da situação equiparada a caso fortuito (demora do IBAMA), a Shell não pediu a exoneração nos 90 dias após completar 5 anos de suspensão (pedido em 29/12/2025, com mais de 6 anos). Acompanha CEP e PFNP.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "relator, indefere por intempestividade",
+     "ts": "4:01:03",
+     "justificativa": "prazo contratual de 90 dias não foi cumprido; participar da discussão do regulamento (Res. 983/2025) não suspende o prazo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "4:07:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha o relator",
+     "ts": "4:07:57",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "4:08:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "4:08:14",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "4:08:14",
+   "processo": "48610.224039/2021",
+   "interessado": "SDP; Petróleo Brasileiro S.A. (Petrobras); campo de Riacho Alazão (nome conforme legenda), Bacia Potiguar, ex-Campo Escola UFRN",
+   "assunto": "Reconhecimento de inadimplemento contratual da Petrobras quanto ao descomissionamento/abandono do poço 1-R-002-RN e autorização para ação judicial de obrigação de fazer; retorno de vista de Pietro Mendes",
+   "tema": [
+    "exploração e produção",
+    "descomissionamento / abandono de poço",
+    "inadimplemento contratual",
+    "Petrobras",
+    "ação judicial"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atesta o inadimplemento da Petrobras no contrato de concessão por não executar o descomissionamento do poço e determina à Procuradoria propor ação judicial para cobrar a execução, com custo estimado em cerca de 754 mil reais (valor cortado na legenda). PFNP ratificou a SDP: a responsabilidade pelo abandono permanece com a Petrobras apesar do projeto Campo Escola.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "4:08:53",
+     "justificativa": "responsabilidade pelo abandono subsiste após a extinção do contrato e o projeto acadêmico; Petrobras não apresentou o plano de descomissionamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relator (retorno de vista)",
+     "ts": "4:14:29",
+     "justificativa": "a vista foi pedida por razões de agenda, não por dúvida sobre o processo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "4:15:13",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "4:15:29",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "4:15:34",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "4:16:00",
+   "processo": "48610.218737/2023",
+   "interessado": "Petrorio (PetroRio S.A.); campo de Wahoo (Bacia de Campos); SDP",
+   "assunto": "Pleito de enquadramento excepcional do campo de Wahoo como de economicidade marginal (art. 15 da Res. ANP 877/2022)",
+   "tema": [
+    "exploração e produção",
+    "campo marginal / economicidade marginal",
+    "royalties",
+    "regulação normativa"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Determina à SDP normatizar em 60 dias critérios, metodologia e procedimentos para enquadramentos excepcionais do art. 15 e sobrestar o pleito da empresa até a vigência da norma. Os dados da empresa não atendem os critérios objetivos; o objetivo é reduzir subjetividade e risco fiscal. Pietro registrou ter pedido ampliação de prazo de 15 dias.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "4:16:00",
+     "justificativa": "art. 15 deixou vácuo normativo; enquadramento marginal tem implicações fiscais (royalties) e não deve depender de estudos produzidos pelos interessados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "4:26:09",
+     "justificativa": "sem parâmetros o art. 15 é inaplicável; elogia a solução e agradece a ampliação do prazo à SDP",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha o relator",
+     "ts": "4:28:51",
+     "justificativa": "busca de objetividade em critério subjetivo; hoje classificação como marginal não gera benefício efetivo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "4:33:07",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "4:33:13",
+     "justificativa": "tema sensível; é preciso dosar incentivo e arrecadação com critérios objetivos e alguma flexibilidade",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "4:35:00",
+   "processo": "48610.2195/2022 (número parcial na legenda)",
+   "interessado": "CPT/SBQ (Centro de Pesquisas e Análises Tecnológicas); Grupo de Trabalho de Hidrogênio (GTH2) e subgrupos",
+   "assunto": "Aprovação dos relatórios finais do GTH2 e subgrupos (mistura H2-gás natural, hidrogênio natural, autorizações, segurança operacional, certificação SBCH2); criação de comitê permanente e adequações do regimento interno",
+   "tema": [
+    "hidrogênio de baixa emissão",
+    "regulação experimental",
+    "institucional",
+    "grupo de trabalho"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova os relatórios finais (encerramento do GT em abril de 2026) e determina à SGE modelo de comitê permanente ou instância equivalente em até 90 dias e análise de alterações do regimento interno. Sugere ao Diretor-Geral avaliar designar diretor para coordenar o hidrogênio como projeto especial (IN 24/2026).",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, aprova",
+     "ts": "4:37:54",
+     "justificativa": "produtos orientativos, sem comando regulatório; evitar perda da sinergia criada pelo GT",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "5:11:06",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha na íntegra",
+     "ts": "5:11:23",
+     "justificativa": "SGE é o encaminhamento oportuno ante a reestruturação em curso",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "5:13:40",
+     "justificativa": "defende hidrogênio como projeto especial com sorteio de diretor (art. 55 da IN 24/2026) e aproveitar a experiência para a regulação experimental",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha integralmente o relator",
+     "ts": "5:19:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "5:35:41",
+   "processo": "48610.004647/2016",
+   "interessado": "SDP",
+   "assunto": "Processo da SDP retirado de pauta pelo relator (assunto não anunciado na legenda)",
+   "tema": [
+    "retirada de pauta"
+   ],
+   "relator": "Fernando Moura",
+   "resultado": "retirado de pauta pelo relator; retorna na próxima sessão",
+   "resumo_voto": "Fernando Moura retirou o item sem prejuízo, para retorno na sessão seguinte.",
+   "votos": [
+    {
+     "diretor": "Fernando Moura",
+     "voto": "relator, retira de pauta",
+     "ts": "5:36:08",
+     "justificativa": "dar tempo ao item importante restante da pauta",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "5:37:18",
+   "processo": "48610.212286/2026",
+   "interessado": "SPC e SDP; Petrobras, PPSA (Pré-Sal Petróleo) e proprietários do CI e CIP (Sistema Integrado de Escoamento e de Processamento da Bacia de Santos)",
+   "assunto": "Atuação de ofício da ANP e comissão especial para verificar controvérsias e indícios de condutas anticoncorrenciais no acesso da PPSA às infraestruturas de escoamento e processamento de gás natural do CI e CIP (art. 16, par. 2, do Decreto 10.712/2021)",
+   "tema": [
+    "gás natural",
+    "acesso a infraestrutura essencial",
+    "gás da União / PPSA",
+    "comissão especial",
+    "defesa da concorrência"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "pedido de vista do Diretor-Geral; votos antecipados de Daniel Maia, Symone Araújo e Fernando Moura favoráveis",
+   "resumo_voto": "Pietro Mendes votou por aprovar a atuação de ofício e a comissão especial (coordenação alterada para Maira Bonafé, a pedido de consenso), com decisão final pela diretoria colegiada. Artur Neto pediu vista (prazo curto, processo mãe 48610.211557/2022 não aberto às diretorias, coordenação por assessora do relator, aviso prévio às partes).",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova atuação de ofício e comissão especial",
+     "ts": "5:38:06",
+     "justificativa": "quatro anos de negociação contra 180 dias do CNPE 3/2022; indícios de recusa de negociação tarifária, capacidades não revisadas e assimetria de custos; decisão final cabe ao colegiado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "pede vista",
+     "ts": "6:06:56",
+     "justificativa": "curto prazo; processo de origem não aberto às diretorias; coordenação por assessora do relator; sugere sinalizar a intervenção para que as estatais tentem acordo antes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "antecipa voto: acompanha o relator",
+     "ts": "6:24:55",
+     "justificativa": "quatro anos de tratativas; indícios de discriminação; caso piloto; defende decisão final no colegiado e concorda em trocar a coordenadora",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "antecipa voto: acompanha o relator",
+     "ts": "6:32:34",
+     "justificativa": "atuação de ofício é urgente para viabilizar o gás da União; precedente de Guamaré",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "antecipa voto: acompanha o relator",
+     "ts": "6:42:49",
+     "justificativa": "necessária solução estruturante; decisão deve ficar com o colegiado; aceita ajuste de nomes para consenso",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "6:45:56",
+   "processo": "não informado",
+   "interessado": "não informado",
+   "assunto": "Item 11 da pauta (assunto não identificado na legenda), relatoria de Symone Araújo",
+   "tema": [
+    "vista"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "pedido de vista de Daniel Maia; sai de pauta",
+   "resumo_voto": "Daniel Maia comunicou que pediria vista; Symone Araújo não antecipou voto e aguardará o retorno.",
+   "votos": [
+    {
+     "diretor": "Daniel Maia",
+     "voto": "pede vista",
+     "ts": "6:45:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, não antecipa voto",
+     "ts": "6:45:56",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "5:36:38",
+   "processo": "não informado",
+   "interessado": "não informado",
+   "assunto": "Item 12 da pauta retirado antecipadamente para evitar interesse externo",
+   "tema": [
+    "retirada de pauta"
+   ],
+   "relator": "não identificado",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Anunciada a retirada logo após a do item 9, sem identificar o assunto.",
+   "votos": []
+  },
+  {
+   "id": "13",
+   "ts": "6:46:50",
+   "processo": "48610.206039/2026",
+   "interessado": "SDC (Superintendência de Defesa da Concorrência), SFI; revendedores e distribuidores de combustíveis",
+   "assunto": "Duas minutas de resolução sobre critérios para caracterizar elevação abusiva de preços de combustíveis (revenda e distribuição), em decorrência das MPs 1340 e 1349/2026: dispensa de AIR, consulta pública de 5 dias e audiência pública",
+   "tema": [
+    "abastecimento",
+    "preços abusivos de combustíveis",
+    "fiscalização e sanções",
+    "regulação normativa",
+    "consulta pública",
+    "dispensa de AIR"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dispensa de AIR por urgência (art. 4, I, Decreto 10.411/2020), consulta pública de 5 dias e posterior audiência pública. Critério central: margem bruta, comparada de D-30 a D-60, com filtro inicial de 10% em situação de conflito geopolítico ou calamidade; notificação, defesa por custos e auto de infração.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova",
+     "ts": "7:06:30",
+     "justificativa": "conduta da MP 1349 exige densificação técnica; adaptação de instrução normativa para resolução conforme parecer da PFNP",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o voto da relatora",
+     "ts": "7:08:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Moura",
+     "voto": "acompanha a relatora",
+     "ts": "7:09:12",
+     "justificativa": "dificuldade de definir abusividade em mercado de preços livres; consulta é oportunidade de acolher contribuições",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Maia",
+     "voto": "acompanha a relatora",
+     "ts": "7:10:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora",
+     "ts": "7:11:14",
+     "justificativa": "atuação decorre dos mandamentos das MPs no contexto de crise internacional",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "1 — revisão da regulação do GLP (proc. 48610.224247/2025)",
+   "relator": "Daniel Maia",
+   "motivo": "ajustes na diretoria colegiada; retorno na RD de 12 de junho",
+   "ts": "0:35:51"
+  },
+  {
+   "item": "9 — proc. 48610.004647/2016 (SDP)",
+   "relator": "Fernando Moura",
+   "motivo": "retirado pelo relator, retorno na próxima sessão",
+   "ts": "5:36:08"
+  },
+  {
+   "item": "12 — não identificado",
+   "relator": "não identificado",
+   "motivo": "retirado de pauta para antecipar eventual interesse externo",
+   "ts": "5:36:38"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números de processo parciais ou distorcidos (ex.: Diretor-Geral grafado Artur Wat; Simone Araújo = Symone Araújo; Pietro Mentes).",
+  "Rótulos de falante {..} do .md são pouco confiáveis; a identificação de quem vota foi feita pela sequência da fala do Diretor-Geral, que passa a palavra a cada diretor.",
+  "O Diretor-Geral Artur Neto preside a sessão (nome dito como Artur Wat); a atribuição ao nome canônico segue config e mandatos.",
+  "Item sigiloso R1 (sessão reservada) sem transmissão: sem conteúdo nem votos.",
+  "Itens 9, 11 e 12: assunto e processo não identificados na legenda; relator do item 12 não identificado; item 11 só tem a relatoria (Symone Araújo) e a vista de Daniel Maia.",
+  "ts de votos que apenas acompanham o relator são aproximados; voto de Artur Neto nos itens 3, 5, 6 e 8 estimado (confiança média).",
+  "Item 5: números dos blocos BM-BAR... incompletos na legenda; item 6: nome do campo (Riacho Alazão) e valor da estimativa (754 mil) incertos.",
+  "Item 8: número do processo truncado na legenda; superintendentes e servidores que apresentaram (Mariana Cavadinha, Alex Medeiros, Diogo Valério, Luciano Veloso, Mário Comfort, Bruno Moura) não votam e não foram registrados como diretores.",
+  "Item 2: voto de Daniel Maia não antecipado (registrado com confiança baixa); data do .md (2026-05-30) é a de publicação, a reunião foi em 29/05/2026."
+ ]
+}

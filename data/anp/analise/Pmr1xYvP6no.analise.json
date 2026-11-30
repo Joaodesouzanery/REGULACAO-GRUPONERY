@@ -1,0 +1,34 @@
+{
+  "meta": {"video_id": "Pmr1xYvP6no", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "69 (extraordinária)", "data": "2026-04-30", "formato": "videoconferência",
+    "presidente_da_sessao": "Artur Neto (Diretor-Geral; dito «Arthur Wadt» na legenda)",
+    "diretores_presentes": ["Artur Neto", "Symone Araújo", "Daniel Maia", "Fernando Moura", "Pietro Mendes"],
+    "ausentes": [],
+    "observacoes": ["Reunião extraordinária com item único: preços de referência da subvenção ao diesel e ao GLP.", "Presentes também o procurador-geral Daniel Ribeiro, a ouvidora interina Úrsula Barcelos e o superintendente Bruno (SDC) que apresentou a proposta.", "Aprovado por unanimidade, com divergência do relator em relação à proposta da área técnica (exclusão do diferencial D-2)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:06",
+      "processo": "48610.206024/2026", "interessado": "SDC (Superintendência de Defesa da Concorrência); agentes beneficiários da subvenção ao diesel e ao GLP",
+      "assunto": "Nova resolução sobre preços de referência da subvenção ao diesel (revisão da Resolução 998/2026 após a CP 4/2026) e ao GLP (MP 1.349/2026), incluindo metodologia para agentes com dupla habilitação (importador e produtor)",
+      "tema": ["abastecimento", "subvenção ao diesel e GLP", "preço de referência", "regulação normativa (resolução, consulta pública)", "importação de diesel"],
+      "relator": "Daniel Maia", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relator acompanha a SDC (parecer da Procuradoria, nota 564/2026, sem óbices) com duas alterações: (1) para o GLP, resolução em vigor de imediato com consulta pública de 5 dias, dispensando AIR e consulta prévia, sem efeitos retroativos negativos aos beneficiários (proposta de Pietro Mendes); (2) exclusão do diferencial D-2 da fórmula do art. 1º, eliminando o desconto de origem e mantendo o diesel do Golfo como única referência (contribuição de Artur Neto e da consulta pública, dadas as dificuldades de importar diesel russo). Aprovada a minuta (SEI 5913508) com a exclusão; GLP ponderado 80% Suape e 20% Santos; parcela compensatória do desconto aplicado ao PR0.",
+      "votos": [
+        {"diretor": "Daniel Maia", "voto": "relator, aprova com divergência parcial da SDC (exclusão do diferencial D-2)", "ts": "0:18:51", "justificativa": "retirar o desconto de origem evita afastar importadores que não operam com diesel russo por embargos e compliance e amplia o abastecimento; consulta pública posterior para o GLP dá celeridade com segurança jurídica", "confianca": "alta"},
+        {"diretor": "Pietro Mendes", "voto": "acompanha o relator", "ts": "0:32:51", "justificativa": "nada a acrescentar; relato completo", "confianca": "alta"},
+        {"diretor": "Fernando Moura", "voto": "acompanha integralmente o relator", "ts": "0:33:08", "justificativa": "consulta pública posterior é caminho virtuoso também para o GLP; retirada do spread de origem responde a contribuições de que a metodologia desincentivava importadores que não operam com diesel russo", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha integralmente o relator", "ts": "0:35:37", "justificativa": "reconhece revisão de posição: a consulta pública mostrou-se produtiva e reforça transparência e participação social; elogia a SDC", "confianca": "alta"},
+        {"diretor": "Artur Neto", "voto": "acompanha integralmente o relator", "ts": "0:39:43", "justificativa": "regulação ágil com consulta posterior sem retroatividade equilibra agilidade e participação; referência do Golfo dá isonomia a todos os importadores", "tom": "institucional, destaca contexto de guerra no Irã e abastecimento", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: nome do Diretor-Geral aparece como «Arthur Wadt»; mapeado para Artur Neto (alias Watt na config). Voto do presidente inferido do encerramento e da condução da sessão (confianca media).",
+    "A legenda grafa «Simone Araújo»; mapeado para Symone Araújo. «Bruno» (superintendente da SDC) não é diretor.",
+    "Valores e números de normativos (Resolução 998, MP 1.340/1.349, decretos 12.878/12.883/12.930, nota 564/2026) conforme a legenda; podem conter erros.",
+    "Atribuições de falante da legenda automática são imprecisas; a ordem de votação foi inferida pelas falas de passagem de palavra."
+  ]
+}
