@@ -16,7 +16,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2023 | diretoria | 22 | 22 | 0 |
 | 2023 | audiencia | 14 | 0 | 0 |
 | 2022 | workshop | 2 | 0 | 0 |
-| 2022 | diretoria | 36 | 1 | 0 |
+| 2022 | diretoria | 36 | 13 | 0 |
 | 2022 | audiencia | 9 | 0 | 0 |
 | 2021 | diretoria | 29 | 0 | 0 |
 | 2021 | audiencia | 3 | 0 | 0 |
@@ -130,5 +130,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2023-02-06 · 584ª Reunião da Diretoria Colegiada · `CodOa1j_j0c`
 - 2023-01-16 · 583ª Reunião da Diretoria Colegiada · `mkPmAX8E-zw`
 - 2022-12-19 · 22ª Reunião Extraordinária da Diretoria Colegiada · `0dgHMISQohg`
+- 2022-12-13 · 582ª Reunião da Diretoria Colegiada · `oG25qjRNFks`
+- 2022-11-30 · 581ª Reunião da Diretoria Colegiada · `JgZXBHfUYHQ`
+- 2022-11-04 · 21a Reunião Extraordinária da Diretoria Colegiada · `MjmfggVhhA8`
+- 2022-10-31 · 580ª Reunião da Diretoria Colegiada · `kDaL6vpHKkk`
+- 2022-10-10 · 579ª Reunião da Diretoria Colegiada da ANS · `8AwsKs7nrbA`
+- 2022-09-30 · 20ª Reunião Extraordinária da Diretoria Colegiada · `i6Jxq11bWkQ`
+- 2022-09-19 · 578ª Reunião da Diretoria Colegiada da ANS · `MjvgB37dO2o`
+- 2022-08-29 · 577ª Reunião da Diretoria Colegiada · `BE_f5hUmi_A`
+- 2022-08-19 · 18ª Reunião Extraordinária de Diretoria Colegiada · `-XSV5H_wll0`
+- 2022-08-08 · 576ª Reunião da Diretoria Colegiada · `wyTe63DHHtg`
+- 2022-08-01 · 17ª Reunião Extraordinária da Diretoria Colegiada · `qbzzv09Azoc`
+- 2022-07-18 · 575ª Reunião da Diretoria Colegiada da ANS · `mEguYL6rLaE`
 
 Vídeos sem legenda registrados: 1 (ver `data/sem_legenda.jsonl`).
