@@ -20,7 +20,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2022 | audiencia | 9 | 0 | 0 |
 | 2021 | diretoria | 29 | 29 | 0 |
 | 2021 | audiencia | 3 | 0 | 0 |
-| 2020 | diretoria | 33 | 8 | 0 |
+| 2020 | diretoria | 33 | 20 | 0 |
 | 2020 | audiencia | 2 | 0 | 0 |
 | 2019 | workshop | 2 | 0 | 0 |
 | 2019 | diretoria | 19 | 0 | 0 |
@@ -202,5 +202,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2020-11-11 · 537ª Reunião Ordinária de Diretoria Colegiada · `mv4erTdxM4k`
 - 2020-10-14 · 536ª Reunião da Diretoria Colegiada · `ID9aBEunN08`
 - 2020-10-06 · Resumo da 535ª Reunião Ordinária Pública da Diretoria Colegiada · `tomN6wiM32Q`
+- 2020-09-23 · Resumo da 534ª Reunião Ordinária Publica da Diretoria Colegiada · `MZpSrd9NkQU`
+- 2020-09-18 · 17a Reuniao Extraordinaria da Diretoria Colegiada resumo 02 · `9R7cbJ_tsLU`
+- 2020-09-14 · 17ª  Reunião Extraordinária da Diretoria Colegiada · `lzQW7EMxj4Q`
+- 2020-09-02 · Resumo da 533ª Reunião Ordinária Publica da Diretoria Colegiada · `NNtOLjpLbrg`
+- 2020-08-21 · 16ª Reunião Extraordinária da Diretoria Colegiada · `5cuxXGVHlIU`
+- 2020-08-20 · Resumo da 532ª Reunião Ordinária da Diretoria Colegiada · `bUNrBNT0ELI`
+- 2020-08-12 · Resumo da 531ª Reunião Ordinária de Diretoria Colegiada · `nGvYDIzJN1U`
+- 2020-08-12 · Resumo da 15ª Reunião Extraordinária da Diretoria Colegiada · `_wlDRMB05KM`
+- 2020-08-04 · 15ª Reunião Extraordinária da Diretoria Colegiada · `OZBqEaoppME`
+- 2020-07-16 · 530ª Reunião da Diretoria Colegiada · `Yk3-6kQmtHw`
+- 2020-06-25 · 529ª Reunião Ordinária de Diretoria Colegiada · `oGnldqbArpo`
+- 2020-06-15 · 14ª Reunião Extraordinária de Diretoria Colegiada da Agência Nacional  · `vi-WW8-9sYg`
 
 Vídeos sem legenda registrados: 1 (ver `data/sem_legenda.jsonl`).
