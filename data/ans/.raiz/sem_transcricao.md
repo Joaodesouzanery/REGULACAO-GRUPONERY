@@ -2,24 +2,12 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **94** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2024/audiencia: 8; 2023/audiencia: 14; 2022/workshop: 2; 2022/audiencia: 9; 2021/audiencia: 3; 2020/diretoria: 2; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 2; 2019/audiencia: 2; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
+Total: **82** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2023/audiencia: 10; 2022/workshop: 2; 2022/audiencia: 9; 2021/audiencia: 3; 2020/diretoria: 2; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 2; 2019/audiencia: 2; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
 
 - 2109-12-02 · diretoria · 520ª Reunião da Diretoria Colegiada - 02/12/2109 · https://www.youtube.com/watch?v=zL7CWqK8-YI · **legenda desativada/inexistente no YouTube**
 - 2026-10-27 · workshop · Collaborative Workshop on Beneficiary Satisfaction Survey - Day 2 · https://www.youtube.com/watch?v=2ePATqkGEu0 · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-10-27 · workshop · Collaborative Workshop on Beneficiary Satisfaction Survey - Day 1 · https://www.youtube.com/watch?v=nbUcj2H6Nyg · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-06-15 · workshop · Workshop sobre a Nova Regulamentação das Autogestões - Impactos da RN n.º 649/20 · https://www.youtube.com/watch?v=QJStJtXalWQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-10-07 · audiencia · Audiência Pública nº 48 - Política de Preços e Reajustes dos Planos de Saúde Pri · https://www.youtube.com/watch?v=XjCje9lNIqI · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-09-13 · audiencia · Audiência Pública nº 47 · https://www.youtube.com/watch?v=tfALglqemwE · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-08-24 · audiencia · Audiência Pública nº 45 · https://www.youtube.com/watch?v=EClldolw6Ow · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-06-29 · audiencia · Audiência Pública nº 43 · https://www.youtube.com/watch?v=BL8N-8YVgkI · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-06-13 · audiencia · Audiência Pública nº 44 · https://www.youtube.com/watch?v=L-HvEefoRBE · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-05-30 · audiencia · Audiência Pública nº 42 · https://www.youtube.com/watch?v=rCKdUwLQlFk · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-04-17 · audiencia · Audiência Pública nº 41 · https://www.youtube.com/watch?v=r7qXuH15KI0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-03-23 · audiencia · Audiência Pública nº 40 · https://www.youtube.com/watch?v=dYFNMvOdwMQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-12-20 · audiencia · Audiência Pública nº 39 · https://www.youtube.com/watch?v=9FiKzwzitzk · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-10-31 · audiencia · Audiência Pública nº38 20231027 090232 Gravação de Reunião · https://www.youtube.com/watch?v=0pzQXxm_BUU · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-10-28 · audiencia · Audiência Pública nº 38 · https://www.youtube.com/watch?v=kv5C75Z6Edg · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-10-25 · audiencia · Audiência Pública nº 37 · https://www.youtube.com/watch?v=GMu9UuXVD5Y · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-10-11 · audiencia · LISTADO Audiencia Pública nº 35 · https://www.youtube.com/watch?v=OdkAjOsaJNU · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-10-11 · audiencia · Audiência Pública nº 36 · https://www.youtube.com/watch?v=sObY6KVk9BE · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-10-11 · audiencia · Audiência Pública nº 35 · https://www.youtube.com/watch?v=pl7StyYxpKM · **ainda não baixado (rodar a coleta no Mac)**
