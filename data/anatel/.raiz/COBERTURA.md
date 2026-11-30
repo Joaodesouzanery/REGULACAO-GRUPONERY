@@ -17,7 +17,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2023 | diretoria | 12 | 12 | 0 |
 | 2023 | audiencia | 2 | 0 | 0 |
 | 2022 | workshop | 1 | 0 | 0 |
-| 2022 | diretoria | 16 | 2 | 0 |
+| 2022 | diretoria | 16 | 14 | 0 |
 | 2022 | audiencia | 2 | 0 | 0 |
 | 2021 | workshop | 1 | 0 | 0 |
 | 2021 | diretoria | 18 | 0 | 0 |
@@ -94,5 +94,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2023-02-02 · 919ª Reunião do Conselho Diretor, de 02/02/2023 · `6cWtxB28BXA`
 - 2022-12-08 · 918ª Reunião do Conselho Diretor, de 08/12/2022 · `vrR_qey1TIM`
 - 2022-11-03 · 917ª Reunião do Conselho Diretor, de 03/11/2022 · `QooHQjHnOO4`
+- 2022-10-06 · 916ª Reunião do Conselho Diretor, de 06/10/2022 · `b-1SolQDno0`
+- 2022-09-01 · 915ª Reunião do Conselho Diretor, de 01/09/2022 · `hHcYrIVqpVk`
+- 2022-08-04 · 914ª Reunião do Conselho Diretor, de 04/08/2022 · `PhHnZCGmu90`
+- 2022-07-05 · 23ª Reunião Extraordinária do Conselho Diretor, de 05/07/2022 · `VnZga6I4UPs`
+- 2022-06-21 · 22ª Reunião Extraordinária do Conselho Diretor, de 21/06/2022 · `xNYYAf8VMi4`
+- 2022-06-02 · 913ª Reunião do Conselho Diretor, de 02/06/2022 · `CE7Et57JPDo`
+- 2022-05-24 · 21ª Reunião Extraordinária do Conselho Diretor, de 24/05/2022 · `dBWlVlrVfk4`
+- 2022-05-05 · 912ª Reunião do Conselho Diretor, de 05/05/2022 · `yom3vRJn_ks`
+- 2022-04-07 · 911ª Reunião do Conselho Diretor, de 07/04/2022 · `XpvUE-FBtvg`
+- 2022-03-10 · 910ª Reunião do Conselho Diretor, de 10/03/2022 · `Z3Xe7Wdlsnc`
+- 2022-02-10 · 909ª Reunião Ordinária do Conselho Diretor, de 10/02/2022 · `8DX-_v3vFuE`
+- 2022-01-31 · 19ª Reunião Extraordinária do Conselho Diretor, de 31/01/2022 · `uXvJIemeKaM`
 
-Vídeos sem legenda registrados: 1 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 2 (ver `data/sem_legenda.jsonl`).
