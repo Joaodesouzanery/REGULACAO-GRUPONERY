@@ -2,20 +2,8 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **485** · 2026/diretoria: 14; 2025/workshop: 1; 2025/diretoria: 18; 2025/audiencia: 2; 2024/workshop: 4; 2024/diretoria: 5; 2024/audiencia: 4; 2023/workshop: 2; 2023/diretoria: 29; 2023/audiencia: 2; 2022/diretoria: 43; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 47; 2020/diretoria: 32; 2019/diretoria: 76; 2019/audiencia: 8; 2018/diretoria: 19; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
+Total: **473** · 2026/diretoria: 2; 2025/workshop: 1; 2025/diretoria: 18; 2025/audiencia: 2; 2024/workshop: 4; 2024/diretoria: 5; 2024/audiencia: 4; 2023/workshop: 2; 2023/diretoria: 29; 2023/audiencia: 2; 2022/diretoria: 43; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 47; 2020/diretoria: 32; 2019/diretoria: 76; 2019/audiencia: 8; 2018/diretoria: 19; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
 
-- 2026-11-25 · diretoria · 22ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · https://www.youtube.com/watch?v=vP6FPwp0NPQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-10-29 · diretoria · 20ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · https://www.youtube.com/watch?v=dhyy7IZcw5I · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-09-30 · diretoria · 18ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · https://www.youtube.com/watch?v=HqqqfGfjK0U · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-09-16 · diretoria · 17ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · https://www.youtube.com/watch?v=mUEasGJvgkk · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-08-19 · diretoria · 15ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · https://www.youtube.com/watch?v=JbszOurEmcE · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-08-05 · diretoria · 14ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · https://www.youtube.com/watch?v=qrmvsK2xbXI · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-07-08 · diretoria · 12ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · https://www.youtube.com/watch?v=tyYahydOJuo · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-06-10 · diretoria · 10ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · https://www.youtube.com/watch?v=34kGzWfgxIU · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-05-06 · diretoria · 7ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · https://www.youtube.com/watch?v=KLo6gMQI824 · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-04-15 · diretoria · 6ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · https://www.youtube.com/watch?v=FvftL02fGMI · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-04-01 · diretoria · 5ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · https://www.youtube.com/watch?v=QAI1uqLl1x4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-03-24 · diretoria · 4ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · https://www.youtube.com/watch?v=cytBM8JPlIs · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-02-11 · diretoria · 2ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · https://www.youtube.com/watch?v=bwwLDMXS7y4 · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-01-28 · diretoria · 1ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · https://www.youtube.com/watch?v=P23Ig88vx_k · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-12-17 · diretoria · 21ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · https://www.youtube.com/watch?v=FGtp3TqBfgk · **ainda não baixado (rodar a coleta no Mac)**

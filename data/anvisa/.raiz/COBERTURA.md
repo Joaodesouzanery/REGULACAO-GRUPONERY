@@ -4,7 +4,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
-| 2026 | diretoria | 14 | 0 | 0 |
+| 2026 | diretoria | 14 | 12 | 0 |
 | 2025 | workshop | 1 | 0 | 0 |
 | 2025 | diretoria | 18 | 0 | 0 |
 | 2025 | audiencia | 2 | 0 | 0 |
@@ -32,3 +32,15 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
+- 2026-11-25 · 22ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · `vP6FPwp0NPQ`
+- 2026-10-29 · 20ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · `dhyy7IZcw5I`
+- 2026-09-30 · 18ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · `HqqqfGfjK0U`
+- 2026-09-16 · 17ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · `mUEasGJvgkk`
+- 2026-08-19 · 15ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · `JbszOurEmcE`
+- 2026-08-05 · 14ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · `qrmvsK2xbXI`
+- 2026-07-08 · 12ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · `tyYahydOJuo`
+- 2026-06-10 · 10ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · `34kGzWfgxIU`
+- 2026-05-06 · 7ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · `KLo6gMQI824`
+- 2026-04-15 · 6ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · `FvftL02fGMI`
+- 2026-04-01 · 5ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · `QAI1uqLl1x4`
+- 2026-03-24 · 4ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · `cytBM8JPlIs`
