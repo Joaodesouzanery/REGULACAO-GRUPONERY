@@ -19,7 +19,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2021 | workshop | 1 | 0 | 0 |
 | 2021 | diretoria | 47 | 47 | 0 |
 | 2020 | diretoria | 32 | 30 | 0 |
-| 2019 | diretoria | 76 | 35 | 0 |
+| 2019 | diretoria | 76 | 47 | 0 |
 | 2019 | audiencia | 8 | 0 | 0 |
 | 2018 | diretoria | 19 | 0 | 0 |
 | 2017 | diretoria | 11 | 0 | 0 |
@@ -248,5 +248,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2019-06-14 · 1ª Reunião da Diretoria Colegiada da Anvisa - 2018 · `bXkWy-C3MGw`
 - 2019-06-13 · Manifestações orais na 14ª reunião pública da Diretoria Colegiada da A · `JIrIfz84-aU`
 - 2019-05-31 · 2019 - 13ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `fAAsFbZGNPM`
+- 2019-05-21 · 2019 - 12ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `fnNdBpW9zdo`
+- 2019-05-21 · 2019 - 12ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `IOqRz-kzxjY`
+- 2019-04-26 · 2019 - 11ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `sM0AxZ4w2ug`
+- 2019-04-25 · 2019 - 11ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `jDBRy-V8jKQ`
+- 2019-04-17 · 2019 - 10ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `pHSxQ5AdonA`
+- 2019-04-01 · 2019 - 9ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - · `hBWZT-998EQ`
+- 2019-04-01 · 2019 - 9ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - · `LUrnRyJ8Cd8`
+- 2019-03-20 · 2019 - 8ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `bXtrSJ8o2WI`
+- 2019-03-20 · 2019 - 7ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - · `ZWKxYFJZMVM`
+- 2019-03-20 · 2019 - 7 ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `qev2WjhO2t4`
+- 2019-03-20 · 2018 - 3ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `Qrc6P0XDSAI`
+- 2019-03-13 · 2019 - 6ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `eWWl4tRM3Fs`
 
 Vídeos sem legenda registrados: 7 (ver `data/sem_legenda.jsonl`).

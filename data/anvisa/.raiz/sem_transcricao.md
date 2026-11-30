@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **274** · 2025/workshop: 1; 2025/audiencia: 2; 2024/workshop: 4; 2024/audiencia: 4; 2023/workshop: 2; 2023/diretoria: 6; 2023/audiencia: 2; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 1; 2020/diretoria: 2; 2019/diretoria: 44; 2019/audiencia: 8; 2018/diretoria: 19; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
+Total: **262** · 2025/workshop: 1; 2025/audiencia: 2; 2024/workshop: 4; 2024/audiencia: 4; 2023/workshop: 2; 2023/diretoria: 6; 2023/audiencia: 2; 2022/audiencia: 1; 2021/workshop: 1; 2021/diretoria: 1; 2020/diretoria: 2; 2019/diretoria: 32; 2019/audiencia: 8; 2018/diretoria: 19; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
 
 - 2025-07-07 · audiencia · Diálogo sobre a Consulta Pública CMED 1/2025 · https://www.youtube.com/watch?v=fTejyNtgyjQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-02-09 · audiencia · Audiência pública para discussão e atualização do marco regulatório de fitoteráp · https://www.youtube.com/watch?v=YQx8cy-SMzM · **ainda não baixado (rodar a coleta no Mac)**
@@ -41,18 +41,6 @@ Total: **274** · 2025/workshop: 1; 2025/audiencia: 2; 2024/workshop: 4; 2024/au
 - 2019-08-02 · audiencia · Audiências Públicas para discussão das Consultas Públicas nº 654 e 655 da Anvisa · https://www.youtube.com/watch?v=15njnx4MbFM · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-08-02 · audiencia · Audiências Públicas para discussão das Consultas Públicas nº 654 e 655 da Anvisa · https://www.youtube.com/watch?v=1-I3iVLr7FI · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-07-31 · audiencia · Audiência pública discute Cannabis medicinal · https://www.youtube.com/watch?v=7R5Sn5FvoJc · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-05-21 · diretoria · 2019 - 12ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - tarde · https://www.youtube.com/watch?v=IOqRz-kzxjY · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-05-21 · diretoria · 2019 - 12ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - manhã · https://www.youtube.com/watch?v=fnNdBpW9zdo · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-04-26 · diretoria · 2019 - 11ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=sM0AxZ4w2ug · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-04-25 · diretoria · 2019 - 11ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=jDBRy-V8jKQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-04-17 · diretoria · 2019 - 10ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=pHSxQ5AdonA · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-04-01 · diretoria · 2019 - 9ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - Tarde · https://www.youtube.com/watch?v=hBWZT-998EQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-04-01 · diretoria · 2019 - 9ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - Manhã · https://www.youtube.com/watch?v=LUrnRyJ8Cd8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-03-20 · diretoria · 2019 - 8ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=bXtrSJ8o2WI · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-03-20 · diretoria · 2019 - 7ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - Manhã · https://www.youtube.com/watch?v=ZWKxYFJZMVM · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-03-20 · diretoria · 2019 - 7 ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - Tarde · https://www.youtube.com/watch?v=qev2WjhO2t4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-03-20 · diretoria · 2018 - 3ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=Qrc6P0XDSAI · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-03-13 · diretoria · 2019 - 6ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=eWWl4tRM3Fs · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-03-07 · diretoria · 2019 - 3ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=Ic0I4mCciV4 · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-03-01 · diretoria · 2018 - 9ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=3M7K8ntgJsE · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-03-01 · diretoria · 2018 - 8ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=chQ794wIoWY · **ainda não baixado (rodar a coleta no Mac)**
