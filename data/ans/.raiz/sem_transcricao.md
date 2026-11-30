@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **308** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/audiencia: 9; 2025/diretoria: 7; 2025/audiencia: 13; 2024/diretoria: 30; 2024/audiencia: 9; 2023/diretoria: 22; 2023/audiencia: 14; 2022/workshop: 2; 2022/diretoria: 36; 2022/audiencia: 9; 2021/diretoria: 29; 2021/audiencia: 3; 2020/diretoria: 33; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 19; 2019/audiencia: 2; 2018/diretoria: 19; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
+Total: **296** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/audiencia: 9; 2025/audiencia: 13; 2024/diretoria: 25; 2024/audiencia: 9; 2023/diretoria: 22; 2023/audiencia: 14; 2022/workshop: 2; 2022/diretoria: 36; 2022/audiencia: 9; 2021/diretoria: 29; 2021/audiencia: 3; 2020/diretoria: 33; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 19; 2019/audiencia: 2; 2018/diretoria: 19; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
 
 - 2109-12-02 · diretoria · 520ª Reunião da Diretoria Colegiada - 02/12/2109 · https://www.youtube.com/watch?v=zL7CWqK8-YI · **legenda desativada/inexistente no YouTube**
 - 2026-11-17 · audiencia · Public Hearing No. 71 · https://www.youtube.com/watch?v=5VPSNQefe5Y · **ainda não baixado (rodar a coleta no Mac)**
@@ -25,24 +25,12 @@ Total: **308** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2026/a
 - 2025-06-28 · audiencia · Audiência Pública nº56 · https://www.youtube.com/watch?v=Lz7od_dyeUk · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-05-22 · audiencia · Audiência Pública Nº55 · https://www.youtube.com/watch?v=NkWbzFlvfgA · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-04-17 · audiencia · Audiência Pública nº 54 · https://www.youtube.com/watch?v=3azsGXU5Xv0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-04-05 · diretoria · 4ª Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=c2kWElcXeE8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-04-01 · diretoria · 620ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=B9NN1KQ92ZM · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-03-21 · audiencia · Audiência Pública nº 53 - Recomendação Preliminar de não Incorporação de Tecnolo · https://www.youtube.com/watch?v=U0WRWPdtTWw · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-03-11 · diretoria · 619ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=PJ8yblA6pUk · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-02-28 · diretoria · 3ª Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=5_aQuGGc7Lk · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-02-27 · audiencia · Audiência Pública nº 51 - Recomendação Preliminar de não Incorporação de Tecnolo · https://www.youtube.com/watch?v=E-SYpzG0r1c · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-02-25 · audiencia · Audiência Pública nº 52 - Sandbox Regulatório · https://www.youtube.com/watch?v=lkEwKfPXFi4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-02-11 · diretoria · 618ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=dA05mCu3Cuk · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-02-04 · diretoria · 2ª Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=n3v_vxMrkW0 · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-01-29 · audiencia · 2º Dia - 50ª Audiência Pública - Política de Preços e Reajuste · https://www.youtube.com/watch?v=RgUkwlH2TLk · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-01-28 · audiencia · 50ª Audiência Pública - Política de Preços e Reajuste · https://www.youtube.com/watch?v=sWVbUY7jW6g · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-01-23 · diretoria · 617ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=wiM4TNLSIyU · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-12-19 · diretoria · 13ª Reunião Extraordinária de Diretoria Colegiada · https://www.youtube.com/watch?v=0YQ9m0mbDHg · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-12-16 · diretoria · 616ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=SoFiyBMaqLQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-12-14 · diretoria · 12ª Reunião Extraordinária de Diretoria Colegiada · https://www.youtube.com/watch?v=Z-xCgL7jMR8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-11-26 · diretoria · 615ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=RGDTx9UgikU · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-11-23 · audiencia · Audiência Pública - Nº 49 · https://www.youtube.com/watch?v=7qDAE-fJTmo · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-11-05 · diretoria · 614ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=Q5LIvEsxsJ0 · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-10-26 · diretoria · 11ª Reunião Extraordinária de Diretoria Colegiada · https://www.youtube.com/watch?v=9mIxykMuEAc · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-10-15 · diretoria · 613ª Reunião Ordinária da Diretoria Colegiada - DICOL · https://www.youtube.com/watch?v=T7HzHAXBvwc · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-10-09 · diretoria · 10ª Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=rEXfuDRUMHw · **ainda não baixado (rodar a coleta no Mac)**
