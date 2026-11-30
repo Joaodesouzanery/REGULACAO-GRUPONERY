@@ -1,0 +1,110 @@
+{
+  "meta": {"video_id": "KXm5uoAx0Wc", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:02:44); ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1060", "data": "2021-08-12", "formato": "videoconferência",
+    "presidente_da_sessao": "Rodolfo Saboia (Diretor-Geral)",
+    "diretores_presentes": ["Saboia", "Symone Araújo", "Dirceu Amorelli", "Cesário Cecchi", "Raphael Moura (diretor substituto)"],
+    "ausentes": [],
+    "observacoes": ["Encerrada ao fim da transmissão (~2:01:57); 6 itens deliberados, todos aprovados por 5 votos a 0.", "Item 6 (ACP de Búzios) tratado como extrapauta, com urgência para aprovar antes de 15/08/2021.", "Aprovação da ata e das resoluções da RD 1059 e do circuito deliberativo feita no início, sem comentários, por todos os diretores."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:05:03",
+      "processo": "48610.204620/2021 (proposta de ação 156/2021; número parcialmente legível)", "interessado": "SPD (Superintendência de Pesquisa e Desenvolvimento Tecnológico)",
+      "assunto": "Consulta e audiência públicas (45 dias) sobre minuta de resolução que altera o Regulamento Técnico ANP nº 3/2015 (cláusulas de PD&I), segunda fase da revisão",
+      "tema": ["regulação normativa", "consulta pública / audiência pública", "pesquisa, desenvolvimento e inovação (cláusula de PD&I)", "transição energética", "AIR"],
+      "relator": "Raphael Moura", "resultado": "aprovado por 5 votos a 0",
+      "resumo_voto": "Quatro eixos: energias renováveis e transição energética (inclui captura de carbono, com trâmite prioritário conforme Resolução CNPE 2/2021), startups e encomenda tecnológica, micro e pequenas empresas, redução de risco e ônus regulatório (consulta prévia para projetos em zona cinza de enquadramento, compra de equipamentos para centros de pesquisa próprios, simplificação de relatório). Aprova o relatório de AIR e a audiência pública precedida de consulta pública de 45 dias. Fundos de investimento em participações ficam para revisão futura, aguardando regulamentação da Lei Complementar 182/2021. Apresentação do superintendente Alfredo Renault.",
+      "votos": [
+        {"diretor": "Raphael Moura", "voto": "relator, aprova AIR e consulta/audiência pública de 45 dias", "ts": "0:24:16", "justificativa": "reduz risco regulatório com enquadramento prévio do mérito do projeto e prevê investimentos em transição energética e descarbonização", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha integralmente o relator", "ts": "0:25:53", "justificativa": "destaca o trâmite processual prioritário como incentivo, a solução de sobreposição regulatória com a ANEEL e a segurança dada ao agente sobre o enquadramento", "confianca": "alta"},
+        {"diretor": "Dirceu Amorelli", "voto": "acompanha integralmente o relator", "ts": "0:30:30", "justificativa": "elogia a evolução na forma de aplicação da verba de PD&I conduzida pela superintendência", "confianca": "media"},
+        {"diretor": "Cesário Cecchi", "voto": "plenamente de acordo com o relator", "ts": "0:32:10", "justificativa": "os quatro eixos estão na vanguarda do debate; menciona mudanças climáticas e a necessidade de limpar passivos do regulamento antigo", "confianca": "media"},
+        {"diretor": "Saboia", "voto": "segue o voto do relator", "ts": "0:37:30", "justificativa": "contribuição para a transição energética e para identificar as vocações do Brasil; presidente inferido pelo cargo de Diretor-Geral", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:38:36",
+      "processo": "48610.208925/2021 (proposta de ação 415/2020; número parcialmente legível)", "interessado": "SDL (Superintendência de Distribuição e Logística)",
+      "assunto": "Consulta e audiência públicas (45 dias) sobre novo modelo de comercialização de biodiesel (contratação direta entre produtores e distribuidores) em substituição aos leilões públicos, nos termos da Resolução CNPE 14/2020",
+      "tema": ["biocombustíveis", "biodiesel", "regulação normativa", "consulta pública / audiência pública", "AIR", "distribuição de combustíveis"],
+      "relator": "Raphael Moura", "resultado": "aprovado por 5 votos a 0",
+      "resumo_voto": "Modelo com meta de contratação de 80% do volume comercializado no mesmo bimestre do ano anterior, sanção por suspensão da comercialização, 20% livre para spot/bolsa/importação; linha de corte alterada para dispensar quem comercializou menos de 2 mil m3 no bimestre do ano anterior (em vez de 5% de market share). Dispensa de consulta prévia da AIR justificada pelo GT e pelo prazo (modelo em vigor em 1/1/2022). Apresentação da superintendente adjunta Patrícia Baran. Relator pediu assinatura do aviso de consulta pelo Diretor-Geral para publicar no DOU no dia seguinte.",
+      "votos": [
+        {"diretor": "Raphael Moura", "voto": "relator, aprova AIR e consulta/audiência pública de 45 dias", "ts": "1:00:30", "justificativa": "modelo preserva liberdade contratual, reduz ingerência regulatória e garante previsibilidade de abastecimento", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "1:06:27", "justificativa": "história do programa de biodiesel; setor maduro para a transição; AIR respeitou os múltiplos olhares do GT; agentes de mercado serão ouvidos na consulta", "confianca": "alta"},
+        {"diretor": "Dirceu Amorelli", "voto": "de acordo, acompanha o relator", "ts": "1:13:30", "justificativa": "assunto já bem explorado; consulta pública é o caminho", "confianca": "media"},
+        {"diretor": "Cesário Cecchi", "voto": "segue o voto do relator", "ts": "1:14:30", "justificativa": "faz suas as palavras da diretora Symone Araújo", "confianca": "media"},
+        {"diretor": "Saboia", "voto": "segue o voto do relator na íntegra", "ts": "1:17:00", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "1:17:23",
+      "processo": "48610.09836/2019 (proposta de ação 359/2021; número parcialmente legível)", "interessado": "Vipetro Petróleo S.A. (concessão Lagoa do Doutor, Bacia do Espírito Santo)",
+      "assunto": "Devolução antecipada da concessão do campo de Lagoa do Doutor e resilição do contrato de concessão",
+      "tema": ["exploração e produção", "devolução de campo / resilição de concessão", "campos marginais"],
+      "relator": "Symone Araújo", "resultado": "aprovado por 5 votos a 0",
+      "resumo_voto": "Campo oriundo da Rodada Zero, arrematado na terceira rodada de áreas com acumulações marginais; resultados aquém do esperado nos testes de produção; plano e relatório final de desativação aprovados pela SSM e pela SDP; Procuradoria sem óbice. Aprova a devolução antecipada e autoriza assinatura do termo de resilição.",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "relatora, aprova a devolução antecipada", "ts": "1:21:00", "justificativa": "desativação aprovada pelas áreas técnicas e minuta do termo de resilição semelhante a outros já aprovados", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "acompanha integralmente a relatora", "ts": "1:22:11", "confianca": "alta"},
+        {"diretor": "Dirceu Amorelli", "voto": "acompanha a relatora integralmente", "ts": "1:22:25", "confianca": "media"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo, acompanha a relatora", "ts": "1:22:38", "confianca": "media"},
+        {"diretor": "Saboia", "voto": "acompanha a relatora", "ts": "1:22:48", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4", "ts": "1:22:59",
+      "processo": "48316.10.21... (proposta de ação 361/2021; número ilegível na legenda)", "interessado": "Petrobras (campos de Mangangá e Pirambu, Bacia de Campos; Acordo do Parque das Baleias)",
+      "assunto": "Postergação, até 10/12/2021, do prazo para envio da revisão dos planos de desenvolvimento dos campos de Mangangá e Pirambu",
+      "tema": ["exploração e produção", "plano de desenvolvimento", "individualização da produção / unitização", "prazos contratuais"],
+      "relator": "Symone Araújo", "resultado": "aprovado por 5 votos a 0",
+      "resumo_voto": "Prazo original (acordo de 2019, cláusula 1.2.1) dependia de avaliação do bloco vizinho e do acordo de individualização da produção; Petrobras alega alta complexidade e inclusão no plano estratégico 2022/2023; considera flexibilização por conta da pandemia; Procuradoria sem óbice. Caso o compromisso de individualização seja postergado, a SDP fica autorizada a aprovar novo prazo para o plano.",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "relatora, aprova a postergação até 10/12/2021", "ts": "1:28:30", "justificativa": "pleito amparado em parecer da Procuradoria e na nota técnica da SDP", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "acompanha o voto da diretora Symone", "ts": "1:29:38", "confianca": "alta"},
+        {"diretor": "Dirceu Amorelli", "voto": "de acordo, sem comentário", "ts": "1:29:48", "confianca": "media"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo com a relatora", "ts": "1:29:55", "confianca": "media"},
+        {"diretor": "Saboia", "voto": "segue o voto da relatora", "ts": "1:30:02", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "5", "ts": "1:30:13",
+      "processo": "48610.211120/2021 (proposta de ação 417/2021; número parcialmente legível)", "interessado": "Cedente: ANP Ecossistemas Energéticos Holding S.A. (nome incerto na legenda); cessionária: Energy Paraná Ltda.; operadora: Imetame Energia Ltda.",
+      "assunto": "Cessão da totalidade das participações (50%) nos contratos de concessão ST-354-R14, ST-373-R14 e ST-477-R14 (14ª Rodada) para Energy Paraná; Imetame segue como operadora com 50%",
+      "tema": ["cessão de contrato de concessão", "exploração e produção", "14ª Rodada", "oferta permanente"],
+      "relator": "Dirceu Amorelli", "resultado": "aprovado por 5 votos a 0",
+      "resumo_voto": "Cessionária qualificada como não operadora (relatório de qualificação, comitê de 22/07/2021 por unanimidade); já concessionária em sete contratos do segundo ciclo da oferta permanente; Procuradoria sem óbice. Aprova o pedido de cessão.",
+      "votos": [
+        {"diretor": "Dirceu Amorelli", "voto": "relator, aprova a cessão", "ts": "1:34:50", "justificativa": "requisitos de qualificação cumpridos e parecer jurídico favorável", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "de acordo, acompanha o relator", "ts": "1:36:08", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha integralmente o relator", "ts": "1:36:18", "confianca": "alta"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo com o relator", "ts": "1:36:30", "confianca": "media"},
+        {"diretor": "Saboia", "voto": "segue o voto do relator", "ts": "1:36:38", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "6 (extrapauta)", "ts": "1:36:53",
+      "processo": "48610.210036/2021 (proposta de ação 472/2021; número parcialmente legível)", "interessado": "Petrobras e União (Pré-Sal Petróleo S.A. como interveniente anuente); campo de Búzios, Bacia de Santos",
+      "assunto": "Aprovação do Acordo de Coparticipação (ACP) de Búzios, entre o contrato de cessão onerosa e o contrato de partilha da produção do volume excedente",
+      "tema": ["cessão onerosa", "partilha de produção", "acordo de coparticipação", "exploração e produção", "Búzios", "Pré-Sal"],
+      "relator": "Symone Araújo", "resultado": "aprovado por 5 votos a 0",
+      "resumo_voto": "ACP é o mecanismo para produzir o volume excedente sem prejudicar os direitos da Petrobras (Portaria MME 265/2019). Valor da compensação e forma de pagamento não são objeto de aprovação da ANP. Aprovação urgente, antes do dia 15/08, para efeitos a partir de 1/9/2021 e impacto na arrecadação de participações. SDP concluiu pela conformidade (notas técnicas 132 e 133); Procuradoria sem óbice. Petrobras deve enviar comprovante de pagamento da compensação e informar a data de início da vigência. O acordo de individualização da produção virá em proposta de ação própria.",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "relatora, aprova o ACP de Búzios", "ts": "1:47:30", "justificativa": "cumprimento do requisito do acordo antes do dia 15 e benefícios de arrecadação e de antecipação da produção para a União", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "acompanha integralmente o voto da relatora", "ts": "1:48:29", "justificativa": "ressalta que compensação não é objeto de aprovação e que o acordo de individualização virá depois; destaca senso de urgência das equipes", "confianca": "alta"},
+        {"diretor": "Dirceu Amorelli", "voto": "de acordo integralmente com a relatora", "ts": "1:49:30", "confianca": "media"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo com a relatora", "ts": "1:50:00", "justificativa": "destaca o ACP como sinalização de seriedade da União ante o leilão da cessão onerosa previsto para dezembro", "confianca": "media"},
+        {"diretor": "Saboia", "voto": "segue integralmente o voto da relatora", "ts": "1:50:40", "justificativa": "cumprimenta a relatora pela celeridade", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros; números de processo parcialmente ilegíveis (item 4 sem número claro).",
+    "Presidente da sessão: Diretor-Geral Rodolfo Saboia (nome canônico «Saboia» na lista), identificado pelo cargo e pela fala de abertura; legenda grafa Saboya.",
+    "Nomes ditos na legenda: «José Cesário» = Cesário Cecchi; «Simone Araújo» = Symone Araújo; «Rafael Moura» = Raphael Moura (diretor substituto); «Dirceu Amorelli» às vezes grafado «de seu amor é».",
+    "ts dos votos de quem acompanha o relator são aproximados (confiança media); o texto trata a ordem de votação como relator, depois os demais diretores, e o Diretor-Geral por último.",
+    "Cedente do item 5 (nome da empresa) incerto na legenda."
+  ]
+}

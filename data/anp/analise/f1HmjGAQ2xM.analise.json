@@ -1,0 +1,249 @@
+{
+ "meta": {
+  "video_id": "f1HmjGAQ2xM",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1080",
+  "data": "2022-02-16",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Rodolfo Saboia (Diretor-Geral)",
+  "diretores_presentes": [
+   "Saboia",
+   "Symone Araújo",
+   "Cláudio Jorge (diretor substituto)",
+   "Marina Abelha (diretora substituta)"
+  ],
+  "ausentes": [
+   "Luiz Henrique Bispo (em viagem internacional representando a ANP)"
+  ],
+  "observacoes": [
+   "Sessão encerrada ao final do vídeo (~1h05).",
+   "Quatro votos em cada item deliberado; Saboia vota por último.",
+   "Duas matérias extrapauta: ata/resoluções e (como item 3) a resolução de estoques."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta-1",
+   "ts": "0:04:41",
+   "processo": "",
+   "interessado": "ANP",
+   "assunto": "Aprovação da ata da 1079ª reunião de diretoria e das resoluções de diretoria dos circuitos deliberativos 1514, 1515, 1518 e 1527 (extrapauta)",
+   "tema": [
+    "institucional",
+    "ata e resoluções"
+   ],
+   "relator": "Rodolfo Saboia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Diretor-Geral consulta os diretores; todos de acordo com a ata e as resoluções.",
+   "votos": [
+    {
+     "diretor": "Marina Abelha",
+     "voto": "de acordo",
+     "ts": "0:05:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "de acordo",
+     "ts": "0:05:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "de acordo",
+     "ts": "0:05:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "de acordo (presidente da sessão)",
+     "ts": "0:05:21",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "0:05:46",
+   "processo": "48610.001348/2018 (numeração da legenda: 4 86 10.0 1348 de 2018)",
+   "interessado": "Superintendência de Dados Técnicos (SBT)",
+   "assunto": "Proposta de ação sobre revisão da Resolução ANP nº 71/2014 (coleta e manejo de amostras de rocha, sedimento e fluidos de poços e levantamentos de superfície e fundo oceânico nas bacias sedimentares); a legenda diz ANTT por erro",
+   "tema": [
+    "regulação normativa",
+    "exploração e produção",
+    "dados técnicos",
+    "retirado de pauta"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "A relatora pediu a retirada de pauta para melhor instrução processual pela superintendência responsável.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, solicita retirada de pauta",
+     "ts": "0:06:38",
+     "confianca": "alta",
+     "justificativa": "melhor instrução processual pela superintendência responsável"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:07:15",
+   "processo": "48610.009900/2018 (legenda imprecisa)",
+   "interessado": "Petrobras",
+   "assunto": "Acompanhamento do desenvolvimento da Petrobras em terra e águas rasas (Proposta de Ação 784/2020): pedidos de prazo para protocolo de termos de cessão dos polos Garoupa e Ceará Mar, dispensa de prazo de desenvolvimento dos campos de Cupiúba e Carapanaúba (Polo Urucum); Carmópolis e Potiguar já com termo protocolado",
+   "tema": [
+    "exploração e produção",
+    "desinvestimento da Petrobras",
+    "cessão de direitos",
+    "devolução voluntária",
+    "extinção contratual",
+    "campos terrestres e águas rasas"
+   ],
+   "relator": "Cláudio Jorge",
+   "resultado": "aprovado por unanimidade (4 votos a 0)",
+   "resumo_voto": "Seguindo a SDP e a PFE: aprovar dispensa de prazo para Cupiúba e Carapanaúba (Polo Urucum); negar prazo adicional para cessão dos polos Garoupa e Ceará Mar; conceder 90 dias para manifestação sobre devolução voluntária dos campos sem produção, interrompível se houver protocolo de cessão; iniciar extinção contratual em caso de ausência de manifestação; Petrobras apresenta relatórios semestrais sobre as negociações.",
+   "votos": [
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "relator, aprova",
+     "ts": "0:19:07",
+     "confianca": "alta",
+     "justificativa": "voto integralmente de acordo com a recomendação da SDP, atualizada com o protocolo de cessão do Polo Potiguar"
+    },
+    {
+     "diretor": "Marina Abelha",
+     "voto": "acompanha o relator",
+     "ts": "0:19:31",
+     "confianca": "alta",
+     "justificativa": "sem comentários adicionais"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:19:36",
+     "confianca": "alta",
+     "justificativa": "parabenizou a solução engenhosa que combina duas políticas públicas (continuidade da produção e desinvestimento) e fecha o ciclo iniciado em 2018"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:21:56",
+     "confianca": "media",
+     "justificativa": "destacou a importância de manter as condições operacionais mínimas das instalações que sejam objeto de cessão de direitos"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta-2 (item 3)",
+   "ts": "0:22:20",
+   "processo": "48610.216786/2021 (legenda imprecisa)",
+   "interessado": "Diretoria-Geral / agentes regulados (distribuidores, TRR, transportadores, produtores)",
+   "assunto": "Resolução sobre procedimentos de envio diário de dados de estoque de combustíveis (PA 52/2022), em cumprimento à Resolução CNPE 12/2020; extrapauta",
+   "tema": [
+    "regulação normativa",
+    "abastecimento de combustíveis",
+    "monitoramento de mercado",
+    "downstream",
+    "consulta e audiência pública",
+    "AIR"
+   ],
+   "relator": "Rodolfo Saboia",
+   "resultado": "aprovado por unanimidade (4 votos a 0)",
+   "resumo_voto": "Aprovar a publicação da resolução; dados enviados até 12h do dia útil seguinte; prazos escalonados de 9 a 12 meses por segmento; AIR, consulta (45 dias) e audiência pública realizadas; PFE sem óbices; assessor Bruno Atalla apresentou o painel de monitoramento.",
+   "votos": [
+    {
+     "diretor": "Saboia",
+     "voto": "relator, aprova",
+     "ts": "0:35:30",
+     "confianca": "alta",
+     "justificativa": "resolução permite monitoramento diário do abastecimento, estratégica diante do desinvestimento da Petrobras"
+    },
+    {
+     "diretor": "Marina Abelha",
+     "voto": "acompanha o relator",
+     "ts": "0:35:49",
+     "confianca": "alta",
+     "justificativa": "iniciativa estratégica; monitoramento diário reduz defasagem de até 15 dias e permite ação preventiva de abastecimento"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha o relator",
+     "ts": "0:37:47",
+     "confianca": "alta",
+     "justificativa": "de acordo; trabalho novo, que pode evoluir com tecnologia e experiência; atende resolução CNPE"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:38:58",
+     "confianca": "alta",
+     "justificativa": "resolução transformadora do acompanhamento do downstream; período de transição de diálogo com o mercado"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:42:48",
+   "processo": "48610.226107/2021 (legenda imprecisa)",
+   "interessado": "Superintendência de Promoção de Licitações (SPL)",
+   "assunto": "Oferta Permanente de Partilha de Produção (OPP): pré-edital e modelos dos contratos de partilha (PA 48/2022); autorização de audiência pública precedida de consulta pública de 25 dias; envio ao MME e ao TCU",
+   "tema": [
+    "exploração e produção",
+    "oferta permanente",
+    "partilha de produção",
+    "licitação",
+    "consulta e audiência pública",
+    "institucional/TCU",
+    "regulação normativa"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (4 votos a 0)",
+   "resumo_voto": "Aprovar pré-edital e modelos de contrato da OPP (habilitação prévia, abertura simultânea de ofertas, qualificação simplificada, ciclo de 150 para 120 dias; ajustes às Resoluções ANP 845/2021 e 854/2021; cláusula penal do PEM); encaminhar ao MME e depois ao TCU; publicar comunicado; audiência pública após consulta de 25 dias.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "0:43:12",
+     "confianca": "alta",
+     "justificativa": "documentos aderentes ao regime de partilha; PFE sem óbice"
+    },
+    {
+     "diretor": "Marina Abelha",
+     "voto": "acompanha a relatora",
+     "ts": "0:55:21",
+     "confianca": "alta",
+     "justificativa": "momento de comemoração: nova modalidade permite blocos em partilha e traz dinamismo à oferta de áreas"
+    },
+    {
+     "diretor": "Cláudio Jorge",
+     "voto": "acompanha a relatora",
+     "ts": "0:56:12",
+     "confianca": "alta",
+     "justificativa": "de acordo; dia de inovação, alinhado aos anseios da sociedade"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha a relatora",
+     "ts": "0:56:35",
+     "confianca": "media",
+     "justificativa": "avanço rumo a condição mais competitiva para investidores; pediu assinatura do encaminhamento ao MME para celeridade"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "Item 1: revisão da Resolução ANP 71/2014 (coleta de amostras), retirado pela relatora Symone Araújo"
+ ],
+ "limites_da_analise": [
+  "Legenda automática com nomes errados: Simone Araújo = Symone Araújo; Rodolfo Saboya = Saboia; Maria na Bíblia = Marina Abelha; ANTT no item 1 é erro por ANP.",
+  "Números de processos, resoluções e prazos da legenda são imprecisos (ex.: prazos 2002 = 2022).",
+  "Transcrição em bloco único; ts obtidos do JSON de legenda e aproximados, sobretudo para quem apenas acompanha.",
+  "Votos do Diretor-Geral nos itens 2 e 4 e na ata têm confiança media (fala atribuída por posição na ordem).",
+  "Assessor Bruno Atalla (DG) fez apresentação no item 3 (fora da lista de diretores)."
+ ]
+}

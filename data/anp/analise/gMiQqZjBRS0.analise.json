@@ -1,0 +1,63 @@
+{
+  "meta": {"video_id": "gMiQqZjBRS0", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1061", "data": "2021-08-26", "formato": "videoconferência",
+    "presidente_da_sessao": "Rodolfo Saboia (Diretor-Geral)",
+    "diretores_presentes": ["Saboia", "Dirceu Amorelli", "Symone Araújo", "Cesário Cecchi"],
+    "ausentes": [],
+    "observacoes": ["Reunião de Diretoria nº 1061; aprovadas as atas da 1060ª reunião e da 63ª extraordinária e as resoluções de circuitos deliberativos.", "Sessão regulatória com 2 itens e sessão administrativa com 1 item; todos aprovados por 4 votos a 0.", "Nas considerações finais: UTC/OTC (feira offshore), workshop da oferta permanente (3º ciclo) e grupo de trabalho do controle de estoque."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:07:35",
+      "processo": "48610.203508/2021 (legenda: 486 10.203 508 de 2021); proposta de ação 489/2020", "interessado": "Diretoria-Geral (unidade autora)",
+      "assunto": "Aprovação do relatório final de Análise de Impacto Regulatório sobre o recebimento dos dados de estoque de combustíveis (envio diário pelos agentes regulados) e elaboração de ato normativo",
+      "tema": ["regulação normativa (AIR)", "abastecimento / estoques de combustíveis", "distribuição e revenda", "desinvestimentos da Petrobras / refino", "resolução CNPE 12/2020"],
+      "relator": "Saboia", "resultado": "aprovado por 4 votos a 0",
+      "resumo_voto": "Aprova o relatório final da AIR e a opção regulatória de envio diário dos dados de estoque pelos agentes regulados, com elaboração de ato normativo; urgência pelos prazos de alienação dos ativos de refino da Petrobras (TCC com o Cade) e pela resolução CNPE 12/2020. Proposta sem submissão prévia à Procuradoria por ser matéria técnica.",
+      "votos": [
+        {"diretor": "Saboia", "voto": "relator, aprova", "ts": "0:12:00", "justificativa": "AIR indicou envios diários como melhor opção; participação social via questionários, reuniões setoriais e workshop; urgência pelo novo cenário de suprimento e desinvestimentos da Petrobras", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha integralmente o relator", "ts": "0:14:49", "justificativa": "resposta rápida às diretrizes do CNPE; elogia o grupo de trabalho e destaca a sugestão do diretor Cesário de realizar o workshop de 27/07, que fechou o ciclo de participação social", "confianca": "alta"},
+        {"diretor": "Dirceu Amorelli", "voto": "de acordo com o relator", "ts": "0:17:20", "justificativa": "parabeniza o relator e a equipe; sem comentários adicionais", "confianca": "media"},
+        {"diretor": "Cesário Cecchi", "voto": "acompanha o relator", "ts": "0:18:09", "justificativa": "instrumento aumenta a capacidade de resposta da ANP ao novo cenário do refino (novos agentes, venda de refinarias como a de Manaus) e de monitorar o abastecimento nacional", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:19:38",
+      "processo": "48610.001722/2018 (legenda: 486 10.00 1722 2018); proposta de ação 418/2021", "interessado": "Recôncavo Energia (operadora, 100%); Superintendência de Exploração (unidade autora)",
+      "assunto": "Novo pedido de prorrogação por 60 dias do primeiro período exploratório do contrato do bloco REC-T-236 (13ª rodada, Bacia do Recôncavo)",
+      "tema": ["exploração e produção", "contrato de concessão / período exploratório", "garantia financeira", "13ª rodada de licitações", "Bacia do Recôncavo"],
+      "relator": "Cesário Cecchi", "resultado": "aprovado por 4 votos a 0 (indeferimento do pedido)",
+      "resumo_voto": "Indefere o novo pedido de prorrogação: sem caso fortuito ou força maior nem fato novo em relação ao pedido já indeferido pela RD 322/2021; a PFN recomendou o indeferimento; o contrato será extinto na notificação caso a garantia financeira não seja apresentada e o segundo período não seja ingressado.",
+      "votos": [
+        {"diretor": "Cesário Cecchi", "voto": "relator, indefere a prorrogação", "ts": "0:22:00", "justificativa": "pedido baseado em fatos abstratos, sem fato novo; operadora vem se aproveitando de prazos sem apresentar garantia financeira; concorda com parecer da PFN (suspensão seria medida excepcional e derradeira)", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "0:31:40", "confianca": "alta"},
+        {"diretor": "Dirceu Amorelli", "voto": "de acordo, sem comentários", "ts": "0:31:55", "confianca": "media"},
+        {"diretor": "Saboia", "voto": "acompanha o relator", "ts": "0:32:05", "justificativa": "voto não explícito na legenda; resultado de 4 a 0 implica seu acompanhamento", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "A1", "ts": "0:32:25",
+      "processo": "48610.21924/2002 (legenda: 486 10. 21924 7/2002; número duvidoso); proposta de ação 392/2021", "interessado": "Superintendência de Governança e Estratégia (unidade autora)",
+      "assunto": "Aprovação do Programa de Governança em Privacidade (PGP) da ANP, plano de ação da LGPD (sessão administrativa)",
+      "tema": ["institucional / governança", "LGPD / proteção de dados", "sessão administrativa"],
+      "relator": "Saboia", "resultado": "aprovado por 4 votos a 0",
+      "resumo_voto": "Aprova o PGP da ANP, elaborado conforme guia do Ministério da Economia, com implementação iterativa e incremental em fases (iniciação, execução, monitoramento) e relatórios semestrais à Diretoria; Procuradoria dispensada (ato administrativo concreto).",
+      "votos": [
+        {"diretor": "Saboia", "voto": "relator, aprova", "ts": "0:34:00", "justificativa": "cumpre a LGPD; estratégia de implementação por etapas diante de limitações de recursos humanos", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha integralmente o relator", "ts": "0:37:55", "justificativa": "iniciativa fundamental para o novo mundo da LGPD em vigência", "confianca": "alta"},
+        {"diretor": "Dirceu Amorelli", "voto": "de acordo", "ts": "0:38:30", "justificativa": "parabeniza o relator pela proposta", "confianca": "media"},
+        {"diretor": "Cesário Cecchi", "voto": "acompanha o relator", "ts": "0:39:01", "justificativa": "parabeniza o superintendente e o Diretor-Geral", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros de nomes e números de processo; números de processo aproximados.",
+    "Legenda dá a sessão como de 2001 (erro); data 26/08/2021 confirmada no cabeçalho.",
+    "Resultado do item A1 aparece na legenda como 4 votos a 3 (erro de reconhecimento); com quatro diretores presentes, entende-se 4 a 0.",
+    "Rodolfo Saboia (Diretor-Geral, conduz a sessão) registrado como Saboia, nome da lista do config; seu voto no item 2 não aparece na legenda e foi inferido pelo resultado 4 a 0, confiança media.",
+    "ts de votos de Amorelli e demais seguidores aproximados (mais ou menos 1 min).",
+    "Cesário Cecchi aparece na legenda como José Cesário; Amorelli como Torre Eiffel Morelli."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "meta": {"video_id": "LmFS4t9Rm24", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1066", "data": "2021-10-06", "formato": "videoconferência",
+    "presidente_da_sessao": "Rodolfo Saboia (Diretor-Geral)",
+    "diretores_presentes": ["Saboia", "Cesário Cecchi", "Dirceu Amorelli", "Symone Araújo", "Raphael Moura (diretor substituto)"],
+    "ausentes": [],
+    "observacoes": ["Aprovação da ata da 1065ª reunião e das resoluções do circuito deliberativo 1271 a 1289: aprovadas sem ressalvas (não é item).", "Três itens deliberados (2 da sessão regulatória, 1 da administrativa), todos aprovados por 5 votos a 0.", "Última reunião de José Cesário Cecchi como diretor: despedida com homenagens dos demais diretores (24 anos de ANP, 4 como diretor)."]
+  },
+  "itens": [
+    {
+      "id": "R1", "ts": "0:05:52",
+      "processo": "48610.207161/2021 (número como transcrito, incerto); Proposta de Ação 584/2021", "interessado": "Superintendência de Conteúdo Local (SCL)",
+      "assunto": "Aprovação do relatório final da Análise de Impacto Regulatório nº 01/2021-SCL para enfrentar problemas regulatórios na aplicação da Resolução ANP nº 19/2013 (critérios e procedimentos de certificação de conteúdo local), após Consulta Pública 10/2021",
+      "tema": ["conteúdo local", "regulação normativa (AIR, consulta pública)", "exploração e produção"],
+      "relator": "Dirceu Amorelli", "resultado": "aprovado por unanimidade (5 a 0)",
+      "resumo_voto": "Aprova o relatório final da AIR 01/2021 SCL, com aprimoramentos da CP 10/2021 (67 contribuições de 11 participantes): revenda de produtos nacionais, valor de sistemas de origem estrangeira sem documentação fiscal, certificação de serviços e conjuntos estrangeiros, método de cálculo de sistemas estrangeiros e variação cambial. Sem necessidade de análise prévia da Procuradoria por ser conteúdo eminentemente técnico.",
+      "votos": [
+        {"diretor": "Dirceu Amorelli", "voto": "relator, aprova o relatório final da AIR", "ts": "0:06:26", "justificativa": "lacunas de abrangência, interpretação e previsibilidade na Res. 19/2013; AIR com participação social subsidia futura resolução", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "acompanha integralmente o relator", "ts": "0:13:51", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "de acordo com o relator", "ts": "0:14:01", "justificativa": "destaca a importância da AIR, que permite à área técnica balizar a proposta por análise custo-benefício antes de resolução, consulta e audiência pública", "confianca": "alta"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo com o relator", "ts": "0:15:18", "confianca": "alta"},
+        {"diretor": "Saboia", "voto": "de acordo com o relator", "ts": "0:15:33", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "R2", "ts": "0:15:40",
+      "processo": "48610.211047/2021 (número como transcrito, incerto); Proposta de Ação 476/2021", "interessado": "Petrom (PetroRio/Petrom Produção de Petróleo e Gás Ltda.), concessionária do campo de Rabo Branco (Bacia de Sergipe); Superintendência de Desenvolvimento e Produção (SDP)",
+      "assunto": "Garantia de descomissionamento na modalidade garantia corporativa para o campo de Rabo Branco, contrato de concessão 48610.0091/98-58 (valor de R$ 1,18 milhão para 2021, no modelo de aporte progressivo)",
+      "tema": ["descomissionamento", "garantia financeira", "cessão de contrato de concessão", "exploração e produção"],
+      "relator": "Symone Araújo", "resultado": "aprovado por unanimidade (5 a 0)",
+      "resumo_voto": "Aprova a modalidade de garantia corporativa como instrumento de garantia financeira de descomissionamento; determina apresentação da garantia em até 30 dias da assinatura do termo aditivo de cessão, no modelo da Resolução ANP 854/2021; atualização anual até 30 de junho pelo aporte progressivo; ANP se reserva revisar ou exigir outras garantias. Parecer da Procuradoria sem óbices.",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "relatora, aprova", "ts": "0:16:30", "justificativa": "NT 130/2021 da SDP e parecer 247/2021 da Procuradoria sem óbice; jurisprudência administrativa da ANP em garantias corporativas", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "acompanha a relatora", "ts": "0:22:29", "confianca": "alta"},
+        {"diretor": "Dirceu Amorelli", "voto": "acompanha a relatora", "ts": "0:22:41", "confianca": "alta"},
+        {"diretor": "Cesário Cecchi", "voto": "acompanha a relatora", "ts": "0:22:55", "confianca": "alta"},
+        {"diretor": "Saboia", "voto": "acompanha a relatora", "ts": "0:23:06", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "A1", "ts": "0:23:25",
+      "processo": "48610.218158/2020; Proposta de Ação 405/2021", "interessado": "Superintendência de Dados Técnicos (SBT); Ministério de Minas e Energia",
+      "assunto": "Adesão da ANP à Infraestrutura Nacional de Dados Espaciais (INDE) e autorização de compartilhamento de dados técnicos de interesse público, ressalvado o sigilo do art. 22 da Lei 9.478/97",
+      "tema": ["dados técnicos / dados geoespaciais", "institucional", "adesão a infraestrutura de dados"],
+      "relator": "Raphael Moura", "resultado": "aprovado por unanimidade (5 a 0)",
+      "resumo_voto": "Aprova o termo de adesão à INDE (Decreto 6.666/2008), a pedido do MME (planejamento espacial marinho), e autoriza compartilhar dados como blocos, campos, infraestrutura de escoamento e levantamentos do fundo oceânico, com ressalva de sigilo. Parecer 276/2021 da Procuradoria sem óbice.",
+      "votos": [
+        {"diretor": "Raphael Moura", "voto": "relator, aprova", "ts": "0:23:47", "justificativa": "decreto torna obrigatório o compartilhamento de dados geoespaciais; NT 76/2021 SBT e parecer da Procuradoria favoráveis", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "de acordo com o relator", "ts": "0:28:32", "confianca": "alta"},
+        {"diretor": "Dirceu Amorelli", "voto": "de acordo", "ts": "0:28:40", "confianca": "alta"},
+        {"diretor": "Cesário Cecchi", "voto": "segue o relator", "ts": "0:28:47", "justificativa": "destaca a contribuição da ANP para a sistematização das bases de dados georreferenciados do Brasil", "confianca": "alta"},
+        {"diretor": "Saboia", "voto": "segue o relator", "ts": "0:28:52", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com erros: o transcrito traz «Rodolfo Saboya», «José Cesário», «Simone Araújo», «Rafael Moura»; mapeados para Saboia, Cesário Cecchi, Symone Araújo e Raphael Moura. «Dirceu Amorelli» aparece como «diretor de seu amor é / Morelli» na legenda.",
+    "Presidente da sessão identificado pela fala de abertura (Diretor-Geral Rodolfo Saboia); votos dele com confiança media por serem seguidores.",
+    "Números de processo e de resoluções transcritos de forma imprecisa pela legenda; ids R1, R2 e A1 são atribuídos pelo analista (R = sessão regulatória, A = administrativa), pois a legenda não traz numeração confiável.",
+    "Na legenda a empresa do item R2 aparece como «PT um / Petrom»; o nome pode estar incorreto.",
+    "Ts de quem apenas acompanha o relator são aproximados; as despedidas a Cesário Cecchi (a partir de ~0:30:00) não são itens deliberativos."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+ "meta": {"video_id": "77vHdLYEB40", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "1047", "data": "2021-05-06", "formato": "videoconferência",
+  "presidente_da_sessao": "Saboia (Diretor-Geral)",
+  "diretores_presentes": ["Saboia", "Cesário Cecchi", "Symone Araújo", "Marcelo Castilho (diretor substituto)"],
+  "ausentes": [],
+  "observacoes": ["Abertura aprova ata e resoluções da reunião anterior (o Diretor-Geral diz por engano 1046 e se corrige no encerramento).", "Item 1 retirado de pauta; itens 2 e 3 aprovados por 4 votos a 0.", "Considerações finais: Symone Araújo cita a Audiência Pública 3/2021 (programa de monitoramento da qualidade do biodiesel); Cesário anuncia o 3º workshop sobre o modelo conceitual do mercado de gás (07/05, 14h)."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:07:25",
+   "processo": "48610.006482/2018 (PA 71/2021)", "interessado": "Superintendência de Exploração (SEP)",
+   "assunto": "Submissão da versão final da proposta de revisão da resolução que regulamenta o Plano de Avaliação de Descoberta (PAD), o Relatório Final de Avaliação de Descoberta (RFAD) e a Declaração de Comercialidade (DC)",
+   "tema": ["regulação normativa", "exploração e produção", "plano de avaliação de descoberta", "declaração de comercialidade"],
+   "relator": "Cesário Cecchi", "resultado": "retirado de pauta",
+   "resumo_voto": "O relator propôs retirar de pauta após reunião com Symone Araújo, Marcelo Castilho e a Procuradoria: embora a proposta tenha robustez técnica e aval jurídico, há preocupação com a sinergia entre os instrumentos (PAD, RFAD, DC e plano de desenvolvimento, este da SDP); devolve à área para ajustes.",
+   "votos": [
+    {"diretor": "Cesário Cecchi", "voto": "relator, propõe retirada de pauta", "ts": "0:08:11", "justificativa": "sinergia entre áreas de exploração e desenvolvimento da produção exige ajustes antes da deliberação", "confianca": "alta"},
+    {"diretor": "Marcelo Castilho", "voto": "de acordo com a retirada", "ts": "0:09:30", "confianca": "media"},
+    {"diretor": "Symone Araújo", "voto": "de acordo com a retirada", "ts": "0:09:45", "justificativa": "agradece a colaboração do relator e destaca a sinergia entre as áreas da ANP", "confianca": "media"},
+    {"diretor": "Saboia", "voto": "retirada de pauta", "ts": "0:10:55", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:11:13",
+   "processo": "48610.005603/2020 (PA 163/2021)", "interessado": "Superintendência de Governança e Estratégia (SGE)",
+   "assunto": "Alteração da resolução ANP nº 836/2020 (novos prazos e procedimentos para agentes de exploração e produção em razão da pandemia de covid-19)",
+   "tema": ["regulação normativa", "exploração e produção", "covid-19", "prazos regulatórios"],
+   "relator": "Saboia", "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "Aprova a minuta que altera a Res. 836/2020, restaurando condições da Res. 816/2020 diante do agravamento sanitário; dispensa consulta e audiência públicas por transitoriedade e por não criar obrigações; vigência condicionada à manutenção das condições sanitárias.",
+   "votos": [
+    {"diretor": "Saboia", "voto": "relator, aprova a minuta", "ts": "0:20:40", "justificativa": "medida transitória, com poder geral de cautela, sem criar novas obrigações", "confianca": "alta"},
+    {"diretor": "Marcelo Castilho", "voto": "acompanha o relator", "ts": "0:16:20", "justificativa": "agradece à equipe da SGE pela celeridade; medida importante para o mercado frente à pandemia", "confianca": "alta"},
+    {"diretor": "Symone Araújo", "voto": "acompanha integralmente o relator", "ts": "0:17:11", "justificativa": "agravamento sanitário em 2021; recomenda que o núcleo de fiscalização da medição emita autorizações específicas para rotinas vencidas no hiato entre a Res. 816 e a nova norma, para segurança jurídica", "confianca": "alta"},
+    {"diretor": "Cesário Cecchi", "voto": "de acordo com o relator", "ts": "0:21:01", "justificativa": "endossa as palavras de Symone sobre fichas de delegação de competências, sugerindo precedente para todas as áreas", "confianca": "alta"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:22:30",
+   "processo": "48610.002040/2020-47 (PA 153/2021)", "interessado": "Superintendência de Governança e Estratégia (SGE)",
+   "assunto": "Minuta de resolução que declara a revogação de 46 atos normativos (Decreto 10.139/2019), submetida a consulta pública de 30 dias",
+   "tema": ["regulação normativa", "estoque regulatório", "revogação de atos normativos", "consulta pública"],
+   "relator": "Saboia", "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "Aprova a submissão a consulta pública por 30 dias da minuta que revoga 46 atos obsoletos ou já tacitamente revogados, em cumprimento ao Decreto 10.139/2019; a ANP já revogou mais de 1.300 atos desde 2014.",
+   "votos": [
+    {"diretor": "Saboia", "voto": "relator, aprova", "ts": "0:34:10", "justificativa": "cumprimento do decreto e gestão do estoque regulatório; participação social via consulta", "confianca": "alta"},
+    {"diretor": "Marcelo Castilho", "voto": "acompanha integralmente o relator", "ts": "0:30:13", "justificativa": "alinhado ao planejamento estratégico: ambiente de negócios e regulação menos onerosa", "confianca": "alta"},
+    {"diretor": "Symone Araújo", "voto": "acompanha integralmente o relator", "ts": "0:31:23", "justificativa": "chama de guilhotina regulatória; a consulta pública dá chance aos agentes de apontar algo não visto", "confianca": "alta"},
+    {"diretor": "Cesário Cecchi", "voto": "plenamente de acordo", "ts": "0:34:01", "confianca": "alta"}
+   ]
+  }
+ ],
+ "retirados": ["Item 1 (PA 71/2021, revisão da regulamentação de PAD, RFAD e declaração de comercialidade), retirado de pauta pelo relator."],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros: a sigla ANP aparece como ANTT/NP/MP e Saboia como Saboya; números de processos e de atos aproximados.",
+  "Diretor-Geral Saboia nomeado na abertura (Rodolfo Saboya); presidente da sessão e relator dos itens 2 e 3.",
+  "Cesário Cecchi aparece na legenda como José Cesário; Marcelo Castilho atua como diretor substituto.",
+  "Marcador de tempo do .md só no início; ts dos itens e votos obtidos do JSON de transcrição e são aproximados (voto de Saboia no item 1 e no item 2 estimado).",
+  "A legenda cita 46 atos normativos no relato e 48 na fala de Symone; mantido 46 (relato e título).",
+  "Sem sigilosos; sessão regulatória curta com 3 itens."
+ ]
+}

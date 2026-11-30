@@ -1,0 +1,344 @@
+{
+ "meta": {
+  "video_id": "kbQeeAq6LMU",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1033",
+  "data": "2021-01-14",
+  "formato": "videoconferência (parte 2 da transmissão)",
+  "presidente_da_sessao": "Saboia (Diretor-Geral, inferido)",
+  "diretores_presentes": [
+   "Saboia",
+   "Dirceu Amorelli",
+   "Marcelo Castilho",
+   "Symone Araújo"
+  ],
+  "ausentes": [
+   "Cesário Cecchi"
+  ],
+  "observacoes": [
+   "Parte 2 da 1033ª reunião (título diz 2020 por erro; data 14/01/2021). Começa no item 8 da pauta, após problemas técnicos na parte 1.",
+   "Primeira reunião presidida por Saboia como Diretor-Geral; Amorelli atua como diretor interino.",
+   "Encerramento com falas finais de Castilho, Symone, Amorelli e Saboia; transmissão cortada."
+  ]
+ },
+ "itens": [
+  {
+   "id": "8",
+   "ts": "0:00:03",
+   "processo": "não identificado",
+   "interessado": "Total E&P do Brasil Ltda; BP; Enauta (citada como nerd)",
+   "assunto": "Cessão de contrato de concessão do bloco BM-132: participação da Total passa a 40%, BP inalterada",
+   "tema": [
+    "exploração e produção",
+    "cessão de contrato de concessão"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado",
+   "resumo_voto": "Relator vota pela aprovação conforme ata do CAP e parecer da Procuradoria (nº 01/2021, despacho 15/2021), sem óbice jurídico; Resolução de Diretoria DMC 32.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:01:46",
+     "justificativa": "Com base na ata do CAP, no parecer 01/2021 e no despacho 15/2021 da Procuradoria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "acompanha o relator",
+     "ts": "0:02:29",
+     "justificativa": "Parabeniza o relator e vota de acordo com o encaminhamento",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:02:38",
+     "justificativa": "Voto também seguindo o relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha (inferido: preside a sessão)",
+     "ts": "0:02:41",
+     "justificativa": "Voto do presidente não ouvido na legenda; inferido pela aprovação proclamada (aprovada)",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:02:47",
+   "processo": "48610.xxx623/2017 (incerto); Proposta de Ação 692/2020 da SPL",
+   "interessado": "Green Consult Consultoria Empresarial Ltda",
+   "assunto": "14ª Rodada de Licitações: assinatura do contrato do bloco SEAL-T-430; recurso administrativo contra desclassificação e execução de garantias (RD 530/2020)",
+   "tema": [
+    "licitação / rodada",
+    "recurso administrativo",
+    "exploração e produção"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado (conhecer e negar provimento ao recurso); o diretor-geral corrigiu depois que a PA não foi rejeitada, está aprovada",
+   "resumo_voto": "Relator conhece o recurso e nega provimento, conforme parecer 56/2020 da SPL e da Procuradoria; mantém desclassificação da Green Consult com execução das garantias.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, nega provimento",
+     "ts": "0:05:44",
+     "justificativa": "Conhecimento do recurso e indeferimento conforme parecer 56/2020 SPL e pareceres jurídicos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:05:51",
+     "justificativa": "Voto conforme a proposta do relator, sem comentários adicionais",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "acompanha o relator",
+     "ts": "0:06:01",
+     "justificativa": "Voto do diretor mal captado pela legenda; aprovação proclamada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha (inferido: preside a sessão)",
+     "ts": "0:06:05",
+     "justificativa": "Voto do presidente não ouvido na legenda; inferido pela aprovação proclamada (aprovada)",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:06:14",
+   "processo": "48610.xxx470/2020 (incerto)",
+   "interessado": "Petra Energia S.A.; Tucano Sul",
+   "assunto": "Minuta de termo de compromisso arbitral entre ANP e Petra para completar a cláusula arbitral de 17 contratos de concessão (arbitragem única na CCI, sede Rio de Janeiro)",
+   "tema": [
+    "mediação/arbitragem",
+    "exploração e produção"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado",
+   "resumo_voto": "Arbitragem consolidada para controvérsia sobre 17 contratos traz economia processual; Procuradoria concluiu favoravelmente (despacho 08/2020). Resultado corrigido às 0:09:11: a PA está aprovada.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:09:02",
+     "justificativa": "Economia processual e eficiência ao tratar numa única arbitragem 17 contratos",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "0:09:36",
+   "processo": "48610.005437/2013 (incerto); PA da SEP",
+   "interessado": "CDGN Logística S.A. (credora pignoratícia); Petra Energia",
+   "assunto": "Manutenção da suspensão dos contratos de concessão (TEUCT-139 e TEUCT-147, R11) até eventual cessão pela CDGN; extinção e execução de garantias se a cessão não ocorrer; relatórios trimestrais",
+   "tema": [
+    "exploração e produção",
+    "cessão de contrato de concessão",
+    "garantia financeira / seguro garantia"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Mantém suspensão, abre prazo para a CDGN indicar cessionário; se não houver cessão, SEP inicia verificação da extinção e execução das garantias do PEM; CDGN informa andamento a cada 3 meses (primeira data 1/2).",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:21:09",
+     "justificativa": "Preserva interesse da credora e da ANP, busca retomar a exploração dos blocos; elogia a SEP (Marina Abelha)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "acompanha o relator",
+     "ts": "0:23:12",
+     "justificativa": "Prioriza a cessão sobre a extinção; destaca a Resolução 785/2019 sobre garantias de direitos emergentes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:25:24",
+     "justificativa": "Elogia a SEP; destaca clareza, transparência e proteção do interesse da União",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha (inferido: preside a sessão)",
+     "ts": "0:27:06",
+     "justificativa": "Voto do presidente não ouvido na legenda; inferido pela aprovação proclamada (aprovado)",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "0:27:13",
+   "processo": "48610.2156xx/2020 (incerto); Proposta de Ação 686/2020 da SEP",
+   "interessado": "Newco Brasil Exploração e Produção de Petróleo Ltda; Petra Energia",
+   "assunto": "Prorrogação do prazo de manifestação da Newco sobre assumir posição da Petra nos contratos PE-PB-M-621 e PE-PB-M-729 (R11), fixado na RD 492/2020",
+   "tema": [
+    "exploração e produção",
+    "cessão de contrato de concessão",
+    "prazo / dilação"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado (não proclamado com clareza na legenda)",
+   "resumo_voto": "SEP reconhece legitimidade do pleito: garantias dos PEMs vencem em 16/03/2021, recurso da Petra negado na RD 1031 e ação cautelar sem decisão; Procuradoria (parecer 379/2020) favorável.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:35:34",
+     "justificativa": "Segue recomendação da SEP e parecer 379/2020 da Procuradoria; elogia a equipe",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "acompanha o relator",
+     "ts": "0:36:02",
+     "justificativa": "Faz suas as palavras do relator e parabeniza o trabalho; trecho truncado pela legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "0:36:21",
+   "processo": "Proposta de Ação 638/2020 da SDP",
+   "interessado": "Petrobras (campo Cidade de Entre Rios, Bacia do Recôncavo)",
+   "assunto": "Prorrogação contratual da fase de produção do campo de Cidade de Entre Rios (cláusula 8.2) e redução de royalties (Resolução 749/2018)",
+   "tema": [
+    "exploração e produção",
+    "campos maduros",
+    "prorrogação de fase de produção",
+    "royalties"
+   ],
+   "relator": "Marcelo Castilho",
+   "resultado": "aprovado",
+   "resumo_voto": "Aprova revisão do plano de desenvolvimento e prorrogação conforme parecer técnico e parecer da Procuradoria; apresentação técnica de Nonato (SDP); nova data contratual 31/12/2035 (incerta na legenda).",
+   "votos": [
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "relator, aprova",
+     "ts": "0:40:31",
+     "justificativa": "Novos investimentos suficientes para a redução de royalties, conforme Resolução 749/2018",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "0:41:57",
+   "processo": "não identificado",
+   "interessado": "Petrobras (campo maduro; nome truncado pela legenda)",
+   "assunto": "Prorrogação da fase de produção por 27 anos de campo da rodada zero e redução de alíquota de royalties",
+   "tema": [
+    "exploração e produção",
+    "campos maduros",
+    "prorrogação de fase de produção",
+    "royalties"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado",
+   "resumo_voto": "Relatora acolhe a prorrogação nos termos da Resolução 749/2018 e a nova data contratual de 31/12/2035; destaca importância de novos investimentos para revitalizar campos maduros.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova",
+     "ts": "0:45:00",
+     "justificativa": "Fundamental haver novos investimentos para revitalizar campos; incentivo da Resolução 749 de redução de royalties",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "acompanha a relatora",
+     "ts": "0:46:04",
+     "justificativa": "Segue a relatora",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "0:46:19",
+   "processo": "48610.211826/2020 (incerto); Proposta de Ação 697/2020 da SDP",
+   "interessado": "Perenco; campos de Pargo, Carapeba e Vermelho, Bacia de Campos",
+   "assunto": "Revisão do plano de desenvolvimento e prorrogação da fase de produção do polo Pargo, Carapeba e Vermelho, com redução de royalties",
+   "tema": [
+    "exploração e produção",
+    "campos maduros",
+    "prorrogação de fase de produção",
+    "royalties"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado",
+   "resumo_voto": "Aprova revisão do PD, prorrogação e redução de alíquota; apresentação por Mariana Cavadinha (SDP) mostra investimentos incrementais e extensão da vida útil dos três campos.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova",
+     "ts": "0:51:00",
+     "justificativa": "Conforme parecer da Procuradoria e nota técnica da SDP; revitalização do polo",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha a relatora",
+     "ts": "0:52:19",
+     "justificativa": "De acordo com a proposta, parabeniza a apresentação de Cavadinha",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "0:53:00",
+   "processo": "Proposta de Ação 730/2020 da SDP",
+   "interessado": "Knorr (nome incerto; operadora de sísmica)",
+   "assunto": "Extensão de levantamento sísmico exclusivo além dos limites das áreas contratadas",
+   "tema": [
+    "exploração e produção",
+    "sísmica / dados geofísicos"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado (deferimento)",
+   "resumo_voto": "SEP não tem competência fora da fase de exploração; SDP pediu esclarecimentos; operadora informou ausência de conflito; nota técnica 276/2020 recomenda deferir.",
+   "votos": [
+    {
+     "diretor": "não identificado",
+     "voto": "relator, defere",
+     "ts": "0:55:26",
+     "justificativa": "Conforme nota técnica 276/2020; não há obstáculos ou conflitos com outras operadoras",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "de acordo",
+     "ts": "0:55:29",
+     "justificativa": "De acordo",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda muito ruidosa: números de processo, nomes de campos e empresas incertos.",
+  "Presidente (Saboia) votou por último, não captado: voto inferido com confiança baixa.",
+  "Itens 10, 12, 13, 14, 15 e 16: votos de seguidores omitidos ou ambíguos na legenda; em 16 relator e votantes não identificados.",
+  "Numeração dos itens 14 a 16 inferida (a legenda diz item 4 e item 15).",
+  "Em 13, uma fala de acordo ao fim (0:41:44) tem autor incerto e não foi atribuída."
+ ]
+}

@@ -1,0 +1,668 @@
+{
+ "meta": {
+  "video_id": "nqX81DB5Hhw",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:30); ts de quem só acompanha são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1074",
+  "data": "2021-12-09",
+  "formato": "transmissão com diretores presentes (formato não explicitado)",
+  "presidente_da_sessao": "Symone Araújo (Diretora-Geral substituta)",
+  "diretores_presentes": [
+   "Symone Araújo",
+   "Marcelo Castilho",
+   "José Gutman",
+   "Raphael Moura"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aprovação da ata da RD 1073 e resoluções de circuito deliberativo antes da pauta.",
+   "14 itens deliberados por unanimidade (4 a 0) e 1 retirado de pauta (item 15, conteúdo local).",
+   "Itens 11 a 14: primeiras concessões de redução de royalties para campos de empresas de pequeno e médio porte (Res. ANP 853/2021); Castilho cita 36 campos nesta reunião e outros 32 em análise.",
+   "Sessão pública encerrada com seguimento em sessão reservada."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:40:12",
+   "processo": "48610.220928/2021 e 48610.221186/2021 (PA 1007/2021; numeração incerta na legenda)",
+   "interessado": "Núcleo de Fiscalização da Medição da Produção (NFP)",
+   "assunto": "Revisão do Regulamento Técnico de Medição de Petróleo e Gás Natural (Resolução Conjunta ANP/Inmetro 1/2013): dispensa de consulta do relatório de AIR, aprovação do AIR e consulta pública de 60 dias seguida de audiência pública",
+   "tema": [
+    "regulação normativa (AIR, consulta e audiência pública)",
+    "medição da produção de petróleo e gás",
+    "ANP/Inmetro"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (4 a 0)",
+   "resumo_voto": "Aprova dispensa de consulta do relatório de AIR, aprova o AIR e a consulta pública por 60 dias com posterior audiência; AIR busca equilibrar custo regulatório e risco metrológico (flexibiliza baixa vazão, reforça alta vazão).",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "0:40:12",
+     "justificativa": "Aprova dispensa de consulta do relatório de AIR, aprova o AIR e a consulta pública por 60 dias com posterior audiência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "acompanha o relator",
+     "ts": "0:42:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator",
+     "ts": "0:42:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha integralmente, com comentário",
+     "ts": "0:42:00",
+     "confianca": "media",
+     "justificativa": "momento oportuno para a consulta, dada a diversificação de operadores em campos terrestres e as instalações compartilhadas"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:42:40",
+   "processo": "48610.204144/2020 (PA 713/2021)",
+   "interessado": "SAG (Superintendência de Avaliação Geológica e Econômica)",
+   "assunto": "Alteração da Resolução ANP 837/2021 (nominação de áreas): permitir nominação por pessoa física ou jurídica estrangeira sem CNPJ (arts. 1º e 6º, II)",
+   "tema": [
+    "regulação normativa (consulta e audiência pública)",
+    "nominação de áreas",
+    "exploração e produção"
+   ],
+   "relator": "José Gutman",
+   "resultado": "aprovado por unanimidade (4 a 0)",
+   "resumo_voto": "Alinha a resolução à Res. 757/2018 (acesso a dados públicos sem distinção de nacionalidade); consulta e audiência públicas sem contribuições; Procuradoria sem óbice.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:48:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "acompanha o relator",
+     "ts": "0:48:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "relator, aprova",
+     "ts": "0:42:40",
+     "justificativa": "Alinha a resolução à Res. 757/2018 (acesso a dados públicos sem distinção de nacionalidade)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:48:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:48:54",
+   "processo": "48610.008924/2015 (PA 730/2021)",
+   "interessado": "Alvopetro (operadora); SEP",
+   "assunto": "Revisão do Plano de Avaliação de Descoberta do poço 1-ALV-8D-BA, bloco REC-T-182 (9ª rodada), operado pela Alvopetro: postergação de 194 dias das datas críticas por caso fortuito (quebra de contrato de locação de sonda)",
+   "tema": [
+    "exploração e produção",
+    "plano de avaliação de descoberta",
+    "prorrogação de prazo / caso fortuito",
+    "Bacia do Recôncavo (BA)"
+   ],
+   "relator": "José Gutman",
+   "resultado": "aprovado por unanimidade (4 a 0)",
+   "resumo_voto": "Defere parcialmente o pleito: 194 dias de postergação das datas críticas e novos prazos; indisponibilidade de sondas configura caso fortuito, com precedentes da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:59:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "acompanha o relator",
+     "ts": "0:59:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "relator, aprova",
+     "ts": "0:48:54",
+     "justificativa": "Defere parcialmente o pleito: 194 dias de postergação das datas críticas e novos prazos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:59:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:59:50",
+   "processo": "48610.014454/2017 e 48610.000008/2019 (PA 196/2021)",
+   "interessado": "Petrobras (operadora), consórcio de Libra, PPSA; SDP",
+   "assunto": "Acordo de Individualização da Produção (AIP) e Plano de Desenvolvimento da jazida compartilhada de Mero (partilha, Bacia de Santos), com apresentação técnica da SDP",
+   "tema": [
+    "exploração e produção",
+    "individualização da produção",
+    "plano de desenvolvimento",
+    "partilha de produção",
+    "pré-sal (Bacia de Santos)"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (4 a 0)",
+   "resumo_voto": "Aprova AIP e Plano de Desenvolvimento de Mero (96,5% no campo, 3,5% em área não contratada), com condicionantes de relatórios sobre equipamentos, descomissionamento e aproveitamento de gás.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "0:59:50",
+     "justificativa": "Aprova AIP e Plano de Desenvolvimento de Mero (96,5% no campo, 3,5% em área não contratada), com condicionantes de relatórios sobre equipamentos, descomissionamento e aproveitamento de gás",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "acompanha integralmente",
+     "ts": "1:16:00",
+     "confianca": "media",
+     "justificativa": "parabeniza a apresentação do coordenador de campos marítimos"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "de acordo",
+     "ts": "1:16:00",
+     "confianca": "media",
+     "justificativa": "parabeniza a apresentação da SDP, objetiva"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:16:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:16:20",
+   "processo": "PA 606/2021",
+   "interessado": "Equinor (operadora); SDP",
+   "assunto": "Acordo de Individualização da Produção da jazida compartilhada de Bacalhau (campos de Bacalhau e Bacalhau Norte, Bacia de Santos)",
+   "tema": [
+    "exploração e produção",
+    "individualização da produção",
+    "pré-sal (Bacia de Santos)"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (4 a 0)",
+   "resumo_voto": "Aprova o AIP; Procuradoria sem óbice desde que atendidos requisitos, depois cumpridos (NT 224/2021 da SDP).",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "1:16:20",
+     "justificativa": "Aprova o AIP",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "acompanha o relator",
+     "ts": "1:23:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator",
+     "ts": "1:23:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:23:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:23:31",
+   "processo": "48610.202435/2021 (PA 668/2021)",
+   "interessado": "PetroRecôncavo; SDP",
+   "assunto": "Modalidades de garantia financeira de descomissionamento (carta de crédito e penhor de petróleo e gás) dos campos do Polo Remanso (Bacia do Recôncavo), cessão da Petrobras à PetroRecôncavo",
+   "tema": [
+    "descomissionamento",
+    "garantias financeiras",
+    "cessão de contrato",
+    "Bacia do Recôncavo (BA)"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (4 a 0)",
+   "resumo_voto": "Aprova garantias pelo modelo de aporte progressivo (valores na legenda: carta de crédito mínima de cerca de R$ 14,9 milhões e penhor de cerca de R$ 63,9 milhões), condição para os termos aditivos de cessão.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "1:23:31",
+     "justificativa": "Aprova garantias pelo modelo de aporte progressivo (valores na legenda: carta de crédito mínima de cerca de R$ 14,9 milhões e penhor de cerca de R$ 63,9 milhões), condição para os termos aditivos de cessão",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "acompanha integralmente",
+     "ts": "1:32:10",
+     "confianca": "media",
+     "justificativa": "aprovação destrava a assinatura dos termos aditivos da cessão; deseja sucesso à nova operadora na revitalização dos ativos"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator",
+     "ts": "1:32:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:32:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:32:20",
+   "processo": "48610.219902/2021 (PA 716/2021)",
+   "interessado": "Petrogal Brasil, BP Energy do Brasil, Petrobras; SPL",
+   "assunto": "Cessão do contrato de concessão do bloco BM-POT-17 (7ª rodada): Petrogal Brasil e BP Energy do Brasil cedem 20% e 40% à Petrobras, que passa a deter 100%",
+   "tema": [
+    "cessão de contrato de concessão",
+    "exploração e produção",
+    "Bacia Potiguar"
+   ],
+   "relator": "Marcelo Castilho",
+   "resultado": "aprovado por unanimidade (4 a 0)",
+   "resumo_voto": "Aprova cessão sem condicionantes; CAP unânime (ata 32/2021) e parecer jurídico sem óbice.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:38:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "relator, aprova",
+     "ts": "1:32:20",
+     "justificativa": "Aprova cessão sem condicionantes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator",
+     "ts": "1:38:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:38:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:38:32",
+   "processo": "48610.217542/2021 (PA 707/2021)",
+   "interessado": "Petrogal Brasil, 3R Macau; SPL",
+   "assunto": "Cessão do contrato de concessão do bloco BM-POT-32 (6ª rodada): Petrogal cede 50% à 3R Macau, que passa a deter 100%",
+   "tema": [
+    "cessão de contrato de concessão",
+    "exploração e produção"
+   ],
+   "relator": "Marcelo Castilho",
+   "resultado": "aprovado por unanimidade (4 a 0)",
+   "resumo_voto": "Aprova cessão sem condicionantes; CAP unânime (ata 31/2021).",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:43:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "relator, aprova",
+     "ts": "1:38:32",
+     "justificativa": "Aprova cessão sem condicionantes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator",
+     "ts": "1:43:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:43:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:43:31",
+   "processo": "48610.219797/2021 (PA 746/2021)",
+   "interessado": "Cowan Petróleo e Gás, BGM, Campo Petróleo e Gás; SPL",
+   "assunto": "Cessão dos contratos de concessão ES-T-506 e ES-T-516 (11ª rodada): Cowan cede 55% à BGM Petróleo e Gás (operadora) e 45% à Campo Petróleo e Gás",
+   "tema": [
+    "cessão de contrato de concessão",
+    "exploração e produção",
+    "Espírito Santo"
+   ],
+   "relator": "Marcelo Castilho",
+   "resultado": "aprovado por unanimidade (4 a 0)",
+   "resumo_voto": "Aprova cessão sem condicionantes; CAP unânime (ata 33/2021); Campo é nova entrante em E&P.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:49:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "relator, aprova",
+     "ts": "1:43:31",
+     "justificativa": "Aprova cessão sem condicionantes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator",
+     "ts": "1:49:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:49:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:49:50",
+   "processo": "48610.218033/2021 (PA 747/2021)",
+   "interessado": "Imetame Energia, EMP, Imetame Lagoa Parda; SPL",
+   "assunto": "Cessão dos contratos de concessão ES-T-441 e ES-T-487 (14ª rodada): Imetame Energia e EMP Ecossistemas Energéticos cedem 100% à Imetame Energia Lagoa Parda",
+   "tema": [
+    "cessão de contrato de concessão",
+    "exploração e produção",
+    "Espírito Santo"
+   ],
+   "relator": "Marcelo Castilho",
+   "resultado": "aprovado por unanimidade (4 a 0)",
+   "resumo_voto": "Aprova cessão sem condicionantes; CAP unânime (ata 34/2021).",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:55:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "relator, aprova",
+     "ts": "1:49:50",
+     "justificativa": "Aprova cessão sem condicionantes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator",
+     "ts": "1:55:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha o relator",
+     "ts": "1:55:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:55:57",
+   "processo": "48610.213612/2021 e 48610.219818/2021 (PA 654/2021)",
+   "interessado": "Potiguar E&P; SPG",
+   "assunto": "Redução da alíquota de royalties para 7,5% em 31 campos terrestres operados pela Potiguar E&P (média empresa), Res. ANP 853/2021",
+   "tema": [
+    "royalties",
+    "redução de alíquota",
+    "empresa de médio porte",
+    "campos maduros (Bacia Potiguar)"
+   ],
+   "relator": "Marcelo Castilho",
+   "resultado": "aprovado por unanimidade (4 a 0)",
+   "resumo_voto": "Aprova redução para 7,5%; empresa enquadrada como médio porte, adimplente e com certidões regulares.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:02:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "relator, aprova",
+     "ts": "1:55:57",
+     "justificativa": "Aprova redução para 7,5%",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator",
+     "ts": "2:02:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:02:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "2:02:15",
+   "processo": "48610.213612/2021 (PA 738/2021; processos incertos na legenda)",
+   "interessado": "Operadora de Rabo Branco (nome incerto); SPG",
+   "assunto": "Redução da alíquota de royalties de 10% para 5% no campo de Rabo Branco, operado por empresa de pequeno porte (nome incerto na legenda), Res. ANP 853/2021",
+   "tema": [
+    "royalties",
+    "redução de alíquota",
+    "empresa de pequeno porte",
+    "campos maduros"
+   ],
+   "relator": "Marcelo Castilho",
+   "resultado": "aprovado por unanimidade (4 a 0)",
+   "resumo_voto": "Aprova redução para 5%; pequeno porte e adimplência atestados pela SPG.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:07:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "relator, aprova",
+     "ts": "2:02:15",
+     "justificativa": "Aprova redução para 5%",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator",
+     "ts": "2:07:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:07:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "2:07:18",
+   "processo": "48610.213612/2021 (PA 740/2021)",
+   "interessado": "Imetame Energia Lagoa Parda; SPG",
+   "assunto": "Redução da alíquota de royalties para 5% nos campos Lagoa Parda, Lagoa Piabanha e Lagoa Parda Norte, operados pela Imetame Energia Lagoa Parda (pequeno porte)",
+   "tema": [
+    "royalties",
+    "redução de alíquota",
+    "empresa de pequeno porte",
+    "campos maduros",
+    "Espírito Santo"
+   ],
+   "relator": "Marcelo Castilho",
+   "resultado": "aprovado por unanimidade (4 a 0)",
+   "resumo_voto": "Aprova redução para 5%; requisitos da Res. 853/2021 atendidos.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:12:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "relator, aprova",
+     "ts": "2:07:18",
+     "justificativa": "Aprova redução para 5%",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator",
+     "ts": "2:12:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:12:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "2:12:41",
+   "processo": "PA 742/2021",
+   "interessado": "Energias do Brasil (grafia incerta); SPG",
+   "assunto": "Redução da alíquota de royalties de 9,3% para 5% no campo de Santana, operado por Energias do Brasil (pequeno porte; grafia incerta)",
+   "tema": [
+    "royalties",
+    "redução de alíquota",
+    "empresa de pequeno porte",
+    "campos maduros"
+   ],
+   "relator": "Marcelo Castilho",
+   "resultado": "aprovado por unanimidade (4 a 0)",
+   "resumo_voto": "Aprova redução para 5%; requisitos da Res. 853/2021 atendidos.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:17:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "relator, aprova",
+     "ts": "2:12:41",
+     "justificativa": "Aprova redução para 5%",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "José Gutman",
+     "voto": "acompanha o relator",
+     "ts": "2:17:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha o relator",
+     "ts": "2:17:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "2:17:20",
+   "processo": "48610.207518/2021 (PA 771/2021)",
+   "interessado": "Superintendência de Conteúdo Local",
+   "assunto": "Isenção de conteúdo local em contrato de fretamento de sonda marítima: análise de mérito dos pedidos",
+   "tema": [
+    "conteúdo local",
+    "isenção",
+    "exploração e produção"
+   ],
+   "relator": "Marcelo Castilho",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator pediu retirada de pauta, por questão de ordem, para melhor instrução processual.",
+   "votos": [
+    {
+     "diretor": "Marcelo Castilho",
+     "voto": "retira de pauta",
+     "ts": "2:17:56",
+     "justificativa": "melhor instrução processual",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "15",
+   "processo": "PA 771/2021",
+   "motivo": "retirada pelo relator Marcelo Castilho para melhor instrução processual"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros de nomes, siglas e números de processo; números de processo e valores são aproximados.",
+  "Item 1: o relator nominal é a presidente da sessão, Symone Araújo (diretora-geral substituta, citada no início); ela vota por último em itens de outros relatores, mas aparece como relatora em itens 1, 4, 5 e 6.",
+  "Itens de relatoria de Gutman, Castilho e Symone: ts de votos de seguidores são aproximados (fim do item), confiança média.",
+  "Nome do diretor Raphael Moura aparece na legenda como Rafael Moura; Marcelo Castilho e José Gutman conforme cabeçalho da sessão.",
+  "Item 12: nome da operadora de Rabo Branco incerto; processos incertos.",
+  "Item 13/14: grafia de empresas incerta.",
+  "A reunião começa em ~0:30:26 do vídeo; anúncio do item 1 em ~0:31 a 0:40."
+ ]
+}

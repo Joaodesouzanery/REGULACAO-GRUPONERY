@@ -1,0 +1,509 @@
+{
+ "meta": {
+  "video_id": "_GkEFhtg_mI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "984",
+  "data": "2019-07-11",
+  "formato": "presencial, transmitida; sessão reservada não transmitida",
+  "presidente_da_sessao": "Décio Oddone (Diretor-Geral)",
+  "diretores_presentes": [
+   "Décio Oddone",
+   "Dirceu Amorelli",
+   "Cesário Cecchi",
+   "Felipe Kury"
+  ],
+  "ausentes": [
+   "Aurélio Amaral (férias)"
+  ],
+  "observacoes": [
+   "Sessão regulatória e administrativa; itens 2 e 3 da sessão administrativa passaram à sessão reservada, não transmitida."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:06",
+   "processo": "Ata da 983ª reunião; RDs 418-A a 437/2019; RDs 438 e 439/2019 (circuito deliberativo nº 171)",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação da ata e ciência de resoluções",
+   "tema": [
+    "institucional",
+    "ata"
+   ],
+   "relator": "Décio Oddone",
+   "resultado": "aprovada",
+   "resumo_voto": "Amorelli esclarece que, no item 5 da ata (PA 393/2019, prorrogação de prazo), a antecipação do PALIO foi solicitada pela própria SEP e não pela operadora (Petrobras); ata aprovada.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "esclarece e aprova",
+     "ts": "0:00:30",
+     "justificativa": "Pede apenas esclarecer que a solicitação de antecipação foi feita pela própria SEP, não pela operadora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "aprova (presidente da sessão)",
+     "ts": "0:01:00",
+     "justificativa": "Conduz a votação da ata; sem objeção.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:05:20",
+   "processo": "Proposta de Ação 506/2019 (SPG)",
+   "interessado": "Superintendência de Participações Governamentais; Imetame Energia (campo Cardeal do Nordeste, Bacia do Recôncavo)",
+   "assunto": "Segunda revisão do Anexo 2 da Resolução ANP 703/2017 (especificação das correntes de petróleo para cálculo do preço de referência), com criação da corrente Cardeal do Nordeste",
+   "tema": [
+    "regulação normativa (resolução)",
+    "participações governamentais",
+    "preço de referência do petróleo",
+    "Bacia do Recôncavo"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado, sem divergência",
+   "resumo_voto": "Cria a corrente de condensado Cardeal do Nordeste a pedido da Imetame; efeitos a partir da produção de julho de 2019; sem consulta à Procuradoria por ser assunto técnico.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:05:50",
+     "justificativa": "Recomenda a criação da corrente conforme relatório 45/2019 da SPG; assunto eminentemente técnico, sem dúvida jurídica.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (presidente)",
+     "ts": "0:08:00",
+     "justificativa": "Acompanha, sem comentários.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:08:00",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:08:00",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:08:30",
+   "processo": "Proposta de Ação (número transcrito de forma incerta, aprox. 316/2019) (SPG)",
+   "interessado": "Superintendência de Participações Governamentais",
+   "assunto": "Delegação ao superintendente da SPG da competência para publicar os preços de referência do petróleo e do gás natural e revisar as correntes de petróleo; alteração das Resoluções ANP 40/2009 e 703/2017",
+   "tema": [
+    "regulação normativa (resolução)",
+    "delegação de competência",
+    "participações governamentais",
+    "preço de referência",
+    "transparência"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado, com ressalva de divulgação",
+   "resumo_voto": "Ato de cálculo mecânico, sem discricionariedade; delegar simplifica, reduz custo e agiliza. Aprovado com a condição de que os diretores sejam informados do cálculo antes da publicação e de divulgação transparente e imediata (simuladores de royalties e participação especial já no site).",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "0:10:00",
+     "justificativa": "Ato meramente protocolar; delegação desburocratiza, reduz estoque regulatório; recomenda comunicar os diretores quando o cálculo terminar; propôs apresentação pública do cálculo em próxima reunião.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "aprova com ressalva",
+     "ts": "0:14:00",
+     "justificativa": "Concorda com a delegação, com contrapartida de exposição dos atos praticados e divulgação maior.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo, com ressalva",
+     "ts": "0:15:00",
+     "justificativa": "De acordo com a delegação, desde que a divulgação mensal seja imediata e transparente; lembra os simuladores e o uso do preço de referência por prefeituras.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:17:00",
+     "justificativa": "De acordo; observa que o estudo da Secretaria Executiva deve abranger todas as áreas e priorizar temas relevantes.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:19:37",
+   "processo": "Proposta de Ação 504/2019 (SEP); retifica a RD 392/2019",
+   "interessado": "Superintendência de Exploração; Eneva (bloco PNT-48, Bacia do Parnaíba, poço 1-MA-?? Tianguá)",
+   "assunto": "Retificação da RD 392/2019 (plano de avaliação de descoberta): retirar a expressão sobre estimulação em intervalos não convencionais, mantendo estimulação contingente no poço firme",
+   "tema": [
+    "contrato de concessão",
+    "exploração e produção",
+    "plano de avaliação de descoberta",
+    "Bacia do Parnaíba",
+    "retificação de ato"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado, sem divergência",
+   "resumo_voto": "Redação corrigida para evitar confusão com atividade não coberta pela licença ambiental; sem passar pela Procuradoria (primeira vez) por ser retificação técnica.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:20:00",
+     "justificativa": "Segue o parecer técnico 91/2019 da SEP; ajuste apenas de clareza.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (presidente)",
+     "ts": "0:24:00",
+     "justificativa": "Sem comentários.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:24:00",
+     "justificativa": "Sem comentários.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:24:00",
+     "justificativa": "Sem comentários.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:24:40",
+   "processo": "Proposta de Ação 457/2019 (SIM)",
+   "interessado": "Companhia Mato-grossense de Gás (MT Gás)",
+   "assunto": "Recurso administrativo contra multa de R$ 40 mil por atraso no envio de relatório mensal de importação de gás natural (art. 3º, VI, Lei 9.847/1999)",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "recursos administrativos",
+    "gás natural",
+    "importação"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "provimento parcial: multa reduzida a R$ 20 mil",
+   "resumo_voto": "Recurso tempestivo; sem efeito suspensivo (multa); redução ao mínimo legal por condição econômica da empresa; Procuradoria concorda.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, provimento parcial",
+     "ts": "0:25:00",
+     "justificativa": "Acompanha SIM e parecer da PF: reduzir ao mínimo legal de R$ 20 mil dada a situação financeira da empresa; alegações não afastam a infração.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (presidente)",
+     "ts": "0:30:00",
+     "justificativa": "Sem comentários.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:30:00",
+     "justificativa": "Sem comentários.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:30:00",
+     "justificativa": "Sem comentários.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:29:50",
+   "processo": "Proposta de Ação 505/2019 (Secretaria Executiva); Portaria ANP 89/2019",
+   "interessado": "Secretaria Executiva; superintendências de upstream, midstream e downstream",
+   "assunto": "Relatório final do grupo de trabalho sobre segurança operacional: plano de ação, regulação de midstream/downstream mantida nas áreas atuais, SSM ouvida nas normas",
+   "tema": [
+    "segurança operacional",
+    "institucional",
+    "regulação normativa",
+    "fiscalização"
+   ],
+   "relator": "Décio Oddone",
+   "resultado": "aprovado, sem divergência",
+   "resumo_voto": "Diretoria toma conhecimento do relatório, determina cronograma em 60 dias e mantém a regulação nas unidades atuais, com oitiva da SSM. Oddone sugere trazer indicador de segurança a cada reunião.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "relator, aprova",
+     "ts": "0:30:30",
+     "justificativa": "Relata as seis recomendações do GT; propõe indicador de segurança em cada reunião.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:33:00",
+     "justificativa": "Parabeniza o trabalho do GT e a Secretaria Executiva; vê atendida a preocupação com controle operacional.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:34:00",
+     "justificativa": "De acordo; sugere apresentação do grupo em reunião pública; parabeniza o trabalho.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:35:00",
+     "justificativa": "Parabeniza e aguarda os próximos passos em 60 dias.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:36:30",
+   "processo": "Apresentação da SDP (continuação da reunião anterior)",
+   "interessado": "Superintendência de Desenvolvimento da Produção; Superintendência de Produção de Combustíveis; Petrobras (consórcio Rota 2 / UTG Cabiúnas)",
+   "assunto": "Esclarecimentos sobre a vazão máxima de 20 milhões m3/dia do gasoduto Rota 2 e a capacidade de tratamento na UTG Cabiúnas",
+   "tema": [
+    "gás natural",
+    "infraestrutura de escoamento",
+    "pré-sal",
+    "Rota 2",
+    "Cabiúnas"
+   ],
+   "relator": "Marcelo Castilho (superintendente, apresenta)",
+   "resultado": "apresentação, sem deliberação",
+   "resumo_voto": "Sem votação; expõe consórcio, capacidade das unidades e autorização de operação de março de 2019 elevando a coleta de 15,9 para 20 milhões m3/dia; Castilho pergunta quando se chegará a 20 milhões.",
+   "votos": []
+  },
+  {
+   "id": "8",
+   "ts": "0:55:28",
+   "processo": "Proposta de Ação 517/2019",
+   "interessado": "Comissão de acompanhamento da avaliação de desempenho",
+   "assunto": "Metas globais da ANP para o ciclo de avaliação 2019/2020 (1/8/2019 a 31/7/2020)",
+   "tema": [
+    "institucional",
+    "gestão de pessoas",
+    "avaliação de desempenho"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado, sem divergência",
+   "resumo_voto": "Mantém metodologia dos ciclos anteriores (Decreto 7.133/2010).",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (presidente)",
+     "ts": "0:57:00",
+     "justificativa": "Sem comentários.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:57:00",
+     "justificativa": "Sem comentários.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:57:00",
+     "justificativa": "Sem comentários.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:57:00",
+     "justificativa": "Sem comentários.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:57:44",
+   "processo": "Proposta de Ação 512/2019",
+   "interessado": "Superintendência de Tecnologia da Informação",
+   "assunto": "Nomeação interina de Davi Fernandes França como superintendente de TI (15 a 26/7/2019)",
+   "tema": [
+    "institucional",
+    "gestão de pessoas",
+    "nomeação interina"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado, sem divergência",
+   "resumo_voto": "Interinidade durante férias da titular, sem acúmulo de vencimentos.",
+   "votos": [
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (presidente)",
+     "ts": "0:59:00",
+     "justificativa": "Sem comentários.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:59:00",
+     "justificativa": "Sem comentários.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "de acordo",
+     "ts": "0:59:00",
+     "justificativa": "Sem comentários.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "0:59:00",
+     "justificativa": "Sem comentários.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:59:19",
+   "processo": "Proposta de Ação 522/2019 (extrapauta)",
+   "interessado": "Superintendência de Exploração",
+   "assunto": "Exoneração de Rafael Neves Moura e nomeação de Marina Abelha Ferreira como superintendente de Exploração a partir de 25/7/2019",
+   "tema": [
+    "institucional",
+    "gestão de pessoas",
+    "nomeação de superintendente"
+   ],
+   "relator": "Cesário Cecchi",
+   "resultado": "aprovado, sem divergência",
+   "resumo_voto": "Rodízio na superintendência; nomeação atende o Decreto 9.727/2019. Diretores elogiam Marina Abelha e Rafael Moura.",
+   "votos": [
+    {
+     "diretor": "Cesário Cecchi",
+     "voto": "relator, aprova",
+     "ts": "0:59:30",
+     "justificativa": "Propõe a nomeação de Marina Abelha, de acordo com o Decreto 9.727/2019.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "de acordo (presidente)",
+     "ts": "1:00:30",
+     "justificativa": "Parabeniza a escolha e a nomeada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "1:00:00",
+     "justificativa": "Agradece a contribuição de Rafael Moura e parabeniza Marina Abelha.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Felipe Kury",
+     "voto": "de acordo",
+     "ts": "1:01:00",
+     "justificativa": "Felicita Marina pela nomeação.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:01:40",
+   "processo": "Exposição de assunto 52/2019 (SDP); TPC nº 8/2018",
+   "interessado": "Superintendência de Desenvolvimento da Produção; Coordenadoria de Áreas Terrestres; IBP; ABPIP",
+   "assunto": "Resultado da tomada pública de contribuições sobre incentivos para áreas e campos marginais (44 contribuições) e workshop com o IBP",
+   "tema": [
+    "exploração e produção",
+    "campos marginais",
+    "garantias de desativação e abandono",
+    "royalties",
+    "regulação normativa (TPC)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "exposição, sem deliberação",
+   "resumo_voto": "Prioridade zero: regulamento de garantias de desativação e abandono (fundo de provisionamento etc.); depois articulação com órgãos ambientais, definição de campo marginal e incentivos. Diretores pedem celeridade; Oddone sugere incluir o MME para levar o tema ao CNPE.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, apoia",
+     "ts": "1:01:40",
+     "justificativa": "Convida a equipe da SDP para expor; pede celeridade porque garantias afetam a decisão de investidores na oferta permanente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Décio Oddone",
+     "voto": "apoia",
+     "ts": "1:20:00",
+     "justificativa": "Sugere incorporar o MME ao grupo para que o CNPE delibere sobre incentivos a campos marginais.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:24:33",
+   "processo": "Exposição de assunto 56/2019 (SBT)",
+   "interessado": "Superintendência de Definição de Blocos; empresas de sísmica",
+   "assunto": "Concessão de 15 autorizações de levantamento não exclusivos de dados geofísicos e geoquímicos",
+   "tema": [
+    "exploração e produção",
+    "dados técnicos",
+    "levantamentos sísmicos"
+   ],
+   "relator": "Felipe Kury",
+   "resultado": "exposição, sem deliberação",
+   "resumo_voto": "Ato administrativo rotineiro: autorizações marinhas, terrestre/marinha e aéreo/marinha; SBT trabalha na simplificação e em nova arquitetura de dados em nuvem.",
+   "votos": [
+    {
+     "diretor": "Felipe Kury",
+     "voto": "relator, apresenta",
+     "ts": "1:24:33",
+     "justificativa": "Apresenta as autorizações e o trabalho de simplificação e disponibilização de dados na nuvem.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: inferido Décio Oddone (Diretor-Geral na data) com confiança media/baixa; legenda não identifica quem fala em cada comentário, por isso a maioria dos votos de acompanhamento são aproximados (baixa).",
+  "Os ts dos itens 3, 7, 8, 9, 11 e dos votos são aproximados.",
+  "Relator dos itens 3, 6, 8 e 9 inferido do contexto; itens 8 e 9 sem relator identificado.",
+  "Números de PA do item 3 e nomes (poço, Eneva/Inerva) incertos na legenda.",
+  "Item 7 e exposições 11 e 12 não têm votação.",
+  "Itens da sessão reservada não transmitidos e não analisados.",
+  "Kury aparece como Felipe na legenda; Castilho nesta data é superintendente, não diretor."
+ ]
+}

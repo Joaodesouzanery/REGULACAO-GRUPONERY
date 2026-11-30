@@ -1,0 +1,316 @@
+{
+ "meta": {
+  "video_id": "b_hrJS3KXB8",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1069",
+  "data": "2021-11-04",
+  "formato": "videoconferência/híbrido",
+  "presidente_da_sessao": "Saboia (Diretor-Geral Rodolfo Saboya; inferido da fala de abertura)",
+  "diretores_presentes": [
+   "Saboia",
+   "Symone Araújo",
+   "Dirceu Amorelli",
+   "Raphael Moura"
+  ],
+  "ausentes": [
+   "José Gutman (diretor substituto, de férias; enviou mensagem lida na sessão)"
+  ],
+  "observacoes": [
+   "Última reunião de Dirceu Amorelli no mandato (termina em 10/11/2021); sessão com despedida e exposição de assunto sobre seu relatório de gestão 2017-2021.",
+   "5 processos deliberados (4 propostas de ação na sessão regulatória/administrativa, todas aprovadas por 4 votos a 0), mais ata/resoluções e uma exposição de assunto sem votação.",
+   "Raphael Moura atua como diretor substituto."
+  ]
+ },
+ "itens": [
+  {
+   "id": "ata",
+   "ts": "0:04:35",
+   "processo": "(ata)",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação da ata e das resoluções de diretoria da 1068ª reunião e dos circuitos deliberativos 1333 a 1351",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Saboia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Todos de acordo, sem comentários.",
+   "votos": [
+    {
+     "diretor": "Raphael Moura",
+     "voto": "de acordo",
+     "ts": "0:05:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "de acordo",
+     "ts": "0:06:13",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "0:06:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "de acordo",
+     "ts": "0:06:28",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "0:06:55",
+   "processo": "48610.202271/2021",
+   "interessado": "Superintendência de Biocombustíveis e Qualidade de Produtos (SBQ)",
+   "assunto": "Proposta de Ação 562/2021: revisão da Resolução ANP 45/2014 (especificação do biodiesel); aprova AIR e consulta pública de 45 dias e audiência pública",
+   "tema": [
+    "biodiesel",
+    "especificação / qualidade de combustíveis",
+    "regulação normativa (AIR, consulta pública)",
+    "sustentabilidade"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "Mudanças nos contaminantes (monoglicerídeos, sódio+potássio, cálcio+magnésio, fósforo), ácido linolênico, estabilidade à oxidação e teste de filtração a frio, visando mistura B15 e Proconve P8 a partir de 2022.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova AIR e consulta/audiência pública",
+     "ts": "0:08:00",
+     "justificativa": "qualidade do biodiesel precisa evoluir com o aumento do teor na mistura (B13 a B15); participação de produtores, distribuidores e revendedores; PFANP sem óbice",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha a relatora, integralmente de acordo",
+     "ts": "0:17:43",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha a relatora, com destaques",
+     "ts": "0:17:53",
+     "justificativa": "destaca a importância da AIR e que a especificação deve acompanhar o aumento do biodiesel no diesel; biodiesel tem apelo ambiental",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha a relatora",
+     "ts": "0:20:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:21:03",
+   "processo": "48610.219435/2020",
+   "interessado": "Superintendência de Exploração (SEP)",
+   "assunto": "Proposta de Ação 621/2021: dispensa de AIR para resolução de prorrogação da fase de exploração de contratos de concessão e partilha (Resolução CNPE 12/2021, 18 meses); determina avaliação de resultado regulatório em até 3 anos",
+   "tema": [
+    "exploração e produção",
+    "prorrogação de fase de exploração",
+    "regulação normativa (dispensa de AIR)",
+    "covid-19"
+   ],
+   "relator": "Raphael Moura",
+   "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "Urgência (art. 4, I, Decreto 10.411/2020) pela iminência de extinção de contratos e perda de investimentos; ARR em até 3 anos; parecer PFANP 332/2021 sem óbice.",
+   "votos": [
+    {
+     "diretor": "Raphael Moura",
+     "voto": "relator, aprova dispensa de AIR e determina ARR",
+     "ts": "0:25:40",
+     "justificativa": "urgência e risco de extinção de contratos e judicialização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:27:50",
+     "justificativa": "uso inteligente da dispensa de AIR com avaliação de resultado; rapidez atrai investimento e mitiga efeitos da pandemia",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "0:28:02",
+     "justificativa": "AIR é análise custo-benefício; se a necessidade já é conhecida não há por que postergar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:28:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:29:30",
+   "processo": "48610.213297/2021",
+   "interessado": "Total Energies EP Brasil Ltda. (campo de Berbigão; consórcio Petrobras/Shell/Total/Petrogal)",
+   "assunto": "Proposta de Ação 523/2021: compensação de crédito de royalties de R$ 1.270.935,50 a favor da Total, por recolhimento a maior da produção de maio/2021 no campo de Berbigão",
+   "tema": [
+    "participações governamentais (royalties)",
+    "exploração e produção",
+    "campo de Berbigão"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "SPG apurou pagamento a maior; valor acima da alçada de R$ 1 milhão da SPG, exige deliberação da Diretoria; compensação em futuro recolhimento corrigida pelo IPCA-E (fala indica atualização monetária); parecer PFANP 305/2021 sem óbice. Valores da legenda incertos.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova compensação",
+     "ts": "0:34:00",
+     "justificativa": "superintendência sem competência para créditos acima de R$ 1 milhão; parecer jurídico favorável",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha o relator",
+     "ts": "0:35:01",
+     "justificativa": "sem comentários",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:35:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:35:19",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:36:09",
+   "processo": "48610.019063/2020",
+   "interessado": "Superintendência de Distribuição e Logística (SDL)",
+   "assunto": "Proposta de Ação 575/2021 (extrapauta): revisão das Resoluções ANP 41/2013 (revenda varejista), 58/2014 (distribuição) e 8/2007 (TRR); fim da tutela de fidelidade à bandeira (MP 1.063/2021), delivery de combustíveis, preço com duas casas decimais, ruptura de lacre como infração, TRR podendo vender gasolina C",
+   "tema": [
+    "revenda varejista de combustíveis",
+    "distribuição de combustíveis",
+    "TRR",
+    "delivery de combustíveis",
+    "fidelidade à bandeira",
+    "regulação normativa (consulta e audiência pública 7/2021)",
+    "fiscalização do abastecimento"
+   ],
+   "relator": "Raphael Moura",
+   "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "Minuta alinhada à MP 1.063/2021 (prazo de 90 dias da MP, até 10/11/2021); delivery só por posto autorizado, no município, com gasolina C e etanol hidratado, com rastreio GPS, baseado em projeto piloto; preços em duas casas decimais (180 dias); ruptura de lacre como prática vedada; parecer PFANP 296/2021 sem óbice. Superintendente César apresentou os pontos.",
+   "votos": [
+    {
+     "diretor": "Raphael Moura",
+     "voto": "relator, aprova a minuta de resolução",
+     "ts": "0:55:32",
+     "justificativa": "alinhamento à MP 1.063/2021, consulta e audiência pública analisadas, piloto de delivery sem incidentes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:56:00",
+     "justificativa": "revisão profunda do marco da revenda; incorporação da experiência do piloto; lacre dá eficácia à fiscalização sem prejudicar ampla defesa",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "acompanha o relator",
+     "ts": "1:01:07",
+     "justificativa": "destaca modernização, poder à fiscalização contra má-fé (lacre) e que o delivery vinculado ao posto evita concorrência predatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:08:00",
+     "justificativa": "destaca modernização do marco regulatório e fim da tutela à bandeira",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:08:52",
+   "processo": "48610.001248/2014",
+   "interessado": "Superintendência de Gestão de Pessoas e do Conhecimento (SGP); servidor Renato Lopes Silveira (SPL)",
+   "assunto": "Proposta de Ação 674/2021 (sessão administrativa): apostilamento de cargo comissionado; permanência do superintendente de Promoção de Licitações após atingir 75 anos, como nomeado sem vínculo, e correção de erro material (número de processo) em proposta anterior",
+   "tema": [
+    "gestão de pessoas",
+    "institucional",
+    "licitações (SPL)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "Garantir continuidade das rodadas de licitação, em especial a segunda rodada de volumes excedentes da cessão onerosa em dezembro; matéria administrativa sem controvérsia jurídica.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:11:00",
+     "justificativa": "continuidade das licitações; competência e liderança do servidor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha o relator, após pedir esclarecimento sobre o erro material",
+     "ts": "1:12:10",
+     "justificativa": "perguntou qual era o erro material; esclarecido que era o número do processo na referência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:13:24",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:13:47",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "EA-54/2021",
+   "ts": "1:14:21",
+   "processo": "48610.222130/2021",
+   "interessado": "Diretoria 3 (Dirceu Amorelli)",
+   "assunto": "Exposição de Assunto 54/2021: conhecimento do relatório de gestão do diretor Dirceu Amorelli (2017-2021); sem votação; seguida de despedida e mensagem de José Gutman",
+   "tema": [
+    "institucional",
+    "prestação de contas",
+    "exploração e produção (rodadas de licitação)"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "apresentada (sem deliberação); homenagens dos diretores",
+   "resumo_voto": "Balanço de 4 anos: 394 propostas de ação relatadas, 60 resoluções, 30 audiências públicas; rodadas de licitação e oferta permanente, prorrogações contratuais, resoluções sobre royalties para pequenas empresas, refino e TAC de conteúdo local.",
+   "votos": []
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros de nomes e números; números de processos e valores são aproximados.",
+  "Presidente da sessão nomeado na fala de abertura como Rodolfo Saboya (Diretor-Geral); mapeado para «Saboia» da lista do config, com confiança media.",
+  "Raphael Moura (Rafael Moura na legenda) é diretor substituto; José Gutman ausente (férias), só mensagem.",
+  "Minutos de votos de seguidores aproximados; item 4 teve voto do Diretor-Geral aproximado.",
+  "Itens sem sigilo identificado."
+ ]
+}

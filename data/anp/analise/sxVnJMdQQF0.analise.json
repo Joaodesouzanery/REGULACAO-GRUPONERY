@@ -1,0 +1,245 @@
+{
+ "meta": {
+  "video_id": "sxVnJMdQQF0",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1065",
+  "data": "2021-09-30",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Rodolfo Saboia (Diretor-Geral, grafado Saboya na legenda)",
+  "diretores_presentes": [
+   "Saboia",
+   "Raphael Moura",
+   "Dirceu Amorelli",
+   "Symone Araújo"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Symone Araújo chegou atrasada (vinha de inauguração da UTE GNA no Porto do Açu) e entrou a partir do item 4; por isso o item 1 foi votado por 3.",
+   "Ordem de deliberação: itens 1, 4, 2, 3, 5.",
+   "Aprovação da ata da 1064 e das resoluções dos circuitos deliberativos 1256 a 1266 e 1270, com ciência dos circuitos 1234 e 1238, de acordo de todos (0:04:44).",
+   "Raphael Moura atuou como diretor substituto."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:06:56",
+   "processo": "48610.012036/2020; 48610.010150/2018 (grafia da legenda incerta)",
+   "interessado": "Superintendência de Dados Técnicos (SDT)",
+   "assunto": "Proposta de Ação 380/2021: revisão do padrão ANP 1-B (formatação e entrega de dados sísmicos ao BDEP); AIR aprovada e audiência pública precedida de consulta pública de 45 dias",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, AIR)",
+    "dados sísmicos / BDEP",
+    "exploração e produção"
+   ],
+   "relator": "Raphael Moura",
+   "resultado": "aprovado por 3 votos a 0 (Symone Araújo ainda ausente)",
+   "resumo_voto": "Padrão defasado desde 2005 (Resolução ANP 9/2005); novas regras reduzem obrigações de entrega (ex.: levantamento de Libra de ~600 TB para ~200 TB), controle de qualidade pela empresa antes do envio, entrega por link dedicado/FTP. Aprova o relatório de AIR e a realização de audiência pública precedida de consulta pública por 45 dias.",
+   "votos": [
+    {
+     "diretor": "Raphael Moura",
+     "voto": "relator, aprova",
+     "ts": "0:18:39",
+     "confianca": "alta",
+     "justificativa": "AIR aprovada; PFE sem óbice; minuta vai a consulta e audiência públicas"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo, aprova",
+     "ts": "0:21:20",
+     "confianca": "media",
+     "justificativa": "elogia a modernização e a equipe da SDT"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:22:21",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:22:58",
+   "processo": "48610.209061/2020 (grafia da legenda incerta)",
+   "interessado": "Superintendência de Distribuição e Logística (SDL)",
+   "assunto": "Proposta de Ação 542/2021: revisão da Resolução ANP 43/2009; venda direta de etanol hidratado e empresa comercializadora de etanol; alterações nas Resoluções 8/2007, 43/2009, 41/2013 e 734/2018 após MPs 1063 e 1069/2021; audiência pública precedida de consulta de 45 dias sobre a empresa comercializadora",
+   "tema": [
+    "abastecimento (etanol hidratado, venda direta)",
+    "regulação normativa",
+    "distribuição e revenda de combustíveis"
+   ],
+   "relator": "Raphael Moura (diretor substituto)",
+   "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "Revoga restrições à compra direta de etanol hidratado por revendedor e TRR junto ao produtor, em adequação às MPs 1063/1069 de 2021; propõe audiência pública precedida de consulta de 45 dias sobre a figura da empresa comercializadora de etanol, com avaliação prévia sobre necessidade de AIR.",
+   "votos": [
+    {
+     "diretor": "Raphael Moura",
+     "voto": "relator, aprova",
+     "ts": "0:34:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "de acordo integral com o relator",
+     "ts": "0:37:50",
+     "confianca": "alta",
+     "justificativa": "urgência em face das MPs; fecha ciclo da venda direta e abre consulta sobre a empresa comercializadora"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo com a proposta",
+     "ts": "0:39:00",
+     "confianca": "alta",
+     "justificativa": "marco importante para o downstream diante do desinvestimento da Petrobras em refinarias"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "0:39:51",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:40:21",
+   "processo": "48610.206226/2020 (grafia da legenda incerta)",
+   "interessado": "Superintendência de Desenvolvimento e Produção (SDP); apresentação de Mariana Cavadinha (superintendente adjunta)",
+   "assunto": "Proposta de Ação 488/2021: minuta de resolução sobre definição e enquadramento de campos e acumulações com economicidade marginal; audiência pública precedida de consulta de 45 dias; grupo de trabalho sobre incentivos; dispensa de AIR",
+   "tema": [
+    "exploração e produção (campos marginais)",
+    "regulação normativa (consulta pública, dispensa de AIR)",
+    "campos maduros / revitalização"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "Critérios objetivos por ambiente (terra, águas rasas, águas profundas): vazão total e por poço, gás natural/alto RGO, grau API, BSW e temporalidade; cerca de 60% dos campos seriam enquadrados, ~4% da produção. Autoriza audiência pública com consulta de 45 dias, cria GT para incentivos (Resolução CNPE 4/2020), inclui o tema na agenda regulatória 2022-23 e aprova a dispensa de AIR.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "0:58:00",
+     "confianca": "media",
+     "justificativa": "tema nasceu da TPC 8/2018; alinha-se aos programas REATE e PROMAR; dispensa de AIR com base no art. 22 do Decreto 10.411/2020"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "de acordo integral com a relatora",
+     "ts": "1:00:20",
+     "confianca": "alta",
+     "justificativa": "proposta atingiu maturidade para consulta"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo",
+     "ts": "1:02:00",
+     "confianca": "alta",
+     "justificativa": "parabeniza a equipe técnica"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha a relatora",
+     "ts": "1:02:52",
+     "confianca": "alta",
+     "justificativa": "destaca atratividade do setor e critérios objetivos"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:03:29",
+   "processo": "48610.216783/2021 (grafia da legenda incerta)",
+   "interessado": "Superintendência de Biocombustíveis e Qualidade de Produtos (SBQ)",
+   "assunto": "Proposta de Ação 516/2021: alteração da Resolução ANP 802/2019 (lastro para CBIOs) para incluir a venda de etanol hidratado de produtor/importador a revendedor varejista e TRR; dispensa de AIR; consulta pública de 15 dias seguida de audiência",
+   "tema": [
+    "biocombustíveis (RenovaBio, CBIO)",
+    "abastecimento (etanol hidratado)",
+    "regulação normativa"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "Inclui as novas operações de comercialização de etanol entre as geradoras de lastro para CBIOs após as MPs 1063 e 1069/2021; dispensa de AIR (art. 4º, II do Decreto 10.411/2020); consulta pública reduzida a 15 dias (art. 9º, §2º, Lei 13.848/2019) seguida de audiência pública.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relator, aprova",
+     "ts": "1:04:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "de acordo integral com a relatora",
+     "ts": "1:14:03",
+     "confianca": "alta",
+     "justificativa": "parabeniza a agilidade da área técnica"
+    },
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "de acordo integral com a relatora",
+     "ts": "1:15:04",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha a relatora",
+     "ts": "1:15:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:15:25",
+   "processo": "48610.013904/2017; 48610.203592/2020 (grafia da legenda incerta)",
+   "interessado": "Great Energy S.A. (operadora dos blocos REC-T-107 e REC-T-108; parceiras Grade 108 e Grave 42 com 49%)",
+   "assunto": "Proposta de Ação 528/2021: pedido de revisão dos Planos de Avaliação de Descoberta (PAD) dos poços 1-GOP-1-BA e 1-GRN-1-BA, blocos REC-T-107 e REC-T-108; unificação dos PADs, substituição de reprocessamento sísmico por levantamento magnetotelúrico e exoneração de poço de extensão",
+   "tema": [
+    "exploração e produção (plano de avaliação de descoberta)",
+    "contratos de concessão",
+    "Bacia de Recôncavo/Sergipe"
+   ],
+   "relator": "Dirceu Amorelli",
+   "resultado": "aprovado por 4 votos a 0",
+   "resumo_voto": "Exonera o compromisso firme de perfuração do poço de extensão no REC-T-107, aprova a unificação dos PADs com novo cronograma de atividades firmes e contingentes (TFR, TLD, MT, sísmica 3D) e fixa a inativação do PAD 60 dias após o término das atividades; prazo de 9 meses pedido para o MT não acolhido, apenas 2 meses.",
+   "votos": [
+    {
+     "diretor": "Dirceu Amorelli",
+     "voto": "relator, aprova",
+     "ts": "1:21:30",
+     "confianca": "media",
+     "justificativa": "análise técnica da SEP consistente; PFE sem óbice"
+    },
+    {
+     "diretor": "Raphael Moura",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:27:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "inteiramente de acordo com o relator",
+     "ts": "1:28:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Saboia",
+     "voto": "acompanha o relator",
+     "ts": "1:28:17",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: números de processo, de notas técnicas e pareceres estão com grafia incerta.",
+  "Voto do Diretor-Geral Saboia (Rodolfo Saboya) e dos que só acompanham têm ts aproximado (confiança media).",
+  "Nome do relator do item 5 e dos votos inferido pelo fluxo da fala (Dirceu Amorelli grafado «diretor de seu amor»); ts de início do relato de Symone Araújo nos itens 2 e 3 estimados.",
+  "Presidente da sessão identificado na fala de abertura (Rodolfo Saboya), mapeado ao nome canônico «Saboia» da lista do config.",
+  "Sessão sem itens sigilosos."
+ ]
+}

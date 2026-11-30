@@ -1,0 +1,112 @@
+{
+  "meta": {"video_id": "5K8SPHSnmug", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "130", "data": "2020-12-03", "formato": "videoconferência (híbrida, transmissão remota)",
+    "presidente_da_sessao": "Raphael Moura (Diretor-Geral interino)",
+    "diretores_presentes": ["Raphael Moura", "Cesário Cecchi", "Symone Araújo"],
+    "ausentes": [],
+    "observacoes": ["Título do vídeo diz 1030; na abertura fala-se em reunião 130/2020 (usado 130).", "Reunião conduzida pelos superintendentes de governança José Gutman e Sérgio Trigo (leitura de pauta), com o Diretor-Geral interino chamado de «diretor Rafael».", "5 itens regulatórios deliberados, todos unânimes, mais 1 administrativo; aprovação de ata e circuitos deliberativos no início.", "Encerramento menciona a Rio Oil and Gas 100% digital e o segundo ciclo da Oferta Permanente em 04/12/2020."]
+  },
+  "itens": [
+    {
+      "id": "ata", "ts": "0:00:25",
+      "processo": "(ata da 129ª reunião e circuitos deliberativos 773, 775 a 778, 784, 785 e 787; ciência dos circuitos expositivos 761 e 764)", "interessado": "ANP (interno)",
+      "assunto": "Aprovação da ata e das resoluções de diretoria da reunião anterior e dos circuitos deliberativos",
+      "tema": ["institucional"],
+      "relator": "Raphael Moura", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Diretoria de acordo com a ata, as resoluções e a ciência dos circuitos expositivos.",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "de acordo", "ts": "0:01:20", "confianca": "alta"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo", "ts": "0:01:50", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "aprova a ata", "ts": "0:02:10", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "1", "ts": "0:03:10",
+      "processo": "48610.203578/2020 (Proposta de Ação 580/2020)", "interessado": "Trident Energy do Brasil Ltda. (Polos Pampo e Enchova, Bacia de Campos)",
+      "assunto": "Prorrogação por 30 dias do prazo para apresentação da garantia de descomissionamento (RD 285/2020), com aprovação de cláusulas do contrato de fundo de provisionamento",
+      "tema": ["contrato de concessão", "descomissionamento / garantia financeira", "exploração e produção"],
+      "relator": "Symone Araújo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Sem óbices técnicos (NT 202/2020 da SDP) nem jurídicos (Parecer 359/2020 da PF/ANP); dilação de 30 dias adicionais, aprovação das cláusulas do contrato do fundo, aditivo para incluir referência aos campos em até 30 dias, adaptação ao modelo resultante da consulta/audiência pública em curso e reserva do direito de revisar a garantia. Depósito já feito pela empresa em 28/08/2020.",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "relatora, aprova", "ts": "0:03:50", "justificativa": "razoabilidade: sem óbices técnicos e jurídicos à dilação e às alterações contratuais", "confianca": "alta"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo com a proposta de ação", "ts": "0:15:26", "justificativa": "princípio da razoabilidade da área técnica e da diretoria", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "de acordo com a relatora", "ts": "0:15:45", "justificativa": "esclareceu que a decisão altera RD anterior, por isso exige resolução de diretoria", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:16:30",
+      "processo": "48610.207583/2020 (Proposta de Ação 649/2020)", "interessado": "Eagle Exploração de Óleo e Gás Ltda. (Polo Tucano Sul: campos de Conceição, Fazenda Matinha, Fazenda Santa Rosa e Quererá)",
+      "assunto": "Análise da proposta de garantia de descomissionamento na modalidade seguro garantia",
+      "tema": ["contrato de concessão", "descomissionamento / garantia financeira", "exploração e produção"],
+      "relator": "Symone Araújo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprovada a modalidade seguro garantia conforme NT 239/2020 da SDP (valor do primeiro ano de cerca de 56% do total, em torno de R$ 12,9 milhões segundo a legenda, incerto); apresentação do seguro em até 30 dias da assinatura do aditivo de cessão; atualização anual até 30 de junho pelo modelo de aporte progressivo; adaptação ao modelo da audiência pública de 27/11/2020; PF/ANP sem óbices (Parecer 371/2020).",
+      "votos": [
+        {"diretor": "Symone Araújo", "voto": "relatora, aprova", "ts": "0:17:10", "justificativa": "modelo de seguro garantia em consonância com a minuta de resolução em audiência pública e com a circular SUSEP 477/2013", "confianca": "alta"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo com a relatora", "ts": "0:24:33", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "de acordo com o encaminhamento da relatora", "ts": "0:24:45", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:25:08",
+      "processo": "48610.002379/2018 (Proposta de Ação 629/2020)", "interessado": "Trajetória Petróleo e Gás do Brasil Ltda. (contratos CT 118, 143, 154 e 155, Rodada 12)",
+      "assunto": "Pedido de reconsideração contra a RD 495/2020 (restituição de prazo do período exploratório, 454 dias, em cumprimento de decisão judicial); pedido de restituição integral (3 anos) e efeito suspensivo",
+      "tema": ["recursos administrativos", "contrato de concessão", "exploração e produção", "rodada de licitações"],
+      "relator": "Cesário Cecchi", "resultado": "aprovado por unanimidade: recurso conhecido, provimento negado; efeito suspensivo negado; prazo de 454 dias conta de 09/10/2020",
+      "resumo_voto": "Seguiu parecer técnico 247/2020 da SEP e Parecer 363/2020 da PF/ANP: sem fatos novos; devolução integral duplicaria período já disponível à operadora e daria vantagem competitiva; contagem dos 454 dias a partir do recebimento da notificação (09/10/2020), com correção de erro material.",
+      "votos": [
+        {"diretor": "Cesário Cecchi", "voto": "relator, conhece e nega provimento", "ts": "0:25:35", "justificativa": "sem fatos novos; restituição integral extrapolaria o contrato e daria vantagem competitiva", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "0:31:30", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "acompanha o relator", "ts": "0:32:01", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:32:45",
+      "processo": "48610.204264/2020 (Proposta de Ação 524/2020; chamada pública 1/2019)", "interessado": "TBG (Transportadora Brasileira Gasoduto Bolívia-Brasil) e Petrobras; SIM/ANP",
+      "assunto": "Procedimento relativo à definição da tarifa original do Gasoduto Bolívia-Brasil e aprovação da base regulatória de ativos (BRA) para a chamada pública 1/2019",
+      "tema": ["gás natural", "transporte de gás / tarifa", "base regulatória de ativos", "novo mercado de gás", "regulação normativa (Resolução ANP 15/2014)"],
+      "relator": "Cesário Cecchi", "resultado": "aprovado por unanimidade: BRA pelo custo histórico corrigido pela inflação, descontada a depreciação (NTs 7/2018 e 13/2019)",
+      "resumo_voto": "Apresentação do superintendente Hélio Bisaggio e de Luciano Veloso (SIM). Análise não encontrou elementos que justificassem alterar a valoração; mudança de depreciação em 2003 não implica dupla remuneração; Petrobras tinha conhecimento; cálculo tarifário é prospectivo, não cabe ajuste retrospectivo; excluídos ativos pré-pagos (trecho Sul) e 40% da BRA ligados aos contratos TCO/TCX; PF/ANP sem óbices (Parecer 304/2020).",
+      "votos": [
+        {"diretor": "Cesário Cecchi", "voto": "relator, aprova", "ts": "0:47:33", "justificativa": "estabilidade regulatória e atração de investimentos; Resolução ANP 15/2014; dados contábeis auditados como fonte mais fidedigna", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator", "ts": "0:55:58", "justificativa": "decisão relevante para o novo mercado de gás e próximas chamadas públicas; boas práticas internacionais, previsibilidade, critérios claros e informações verificáveis; metodologia já aplicada em outros casos (Malhas Nordeste/Sudeste, Urucu-Coari-Manaus, Lateral Cuiabá)", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "acompanha o relator", "ts": "1:06:00", "justificativa": "previsibilidade e estabilidade regulatória fortalecem o investimento em transporte de gás", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "5", "ts": "1:07:29",
+      "processo": "48610.217719/2020 e outros três (Proposta de Ação 666/2020)", "interessado": "Logum Logística S.A.; produtores São Martinho S.A., Usinas Batatais S.A. e Usina Bunge Açúcar e Bioenergia S.A.",
+      "assunto": "Autorização excepcional para venda de 8.000 m3 de etanol hidratado combustível por produtores ao transportador dutoviário Logum, para composição de lastro",
+      "tema": ["abastecimento", "etanol", "dutos / transporte dutoviário", "regulação normativa (caso omisso, Res. ANP 734/2018 e 35/2012)"],
+      "relator": "Cesário Cecchi", "resultado": "aprovado por unanimidade, com determinação de revisão normativa pela SPC (agenda regulatória) para contemplar aquisição de etanol para lastro",
+      "resumo_voto": "Volumes: São Martinho 3.000, Batatais 2.000 e Bunge 3.000 m3. Caso omisso do art. 35 da Res. 734/2018; Res. 35/2012 já permite ao transportador adquirir produto para uso próprio; SPC e SIM sem óbices; sem consulta à PF por não haver dúvida jurídica. Raphael Moura sugeriu, com anuência do relator, que a SPC coordene estudo para evitar deliberar caso a caso.",
+      "votos": [
+        {"diretor": "Cesário Cecchi", "voto": "relator, aprova; aceita a sugestão", "ts": "1:07:29", "justificativa": "caso omisso supre-se por explicitação na Res. 734 em revisão futura; simplifica o processo", "confianca": "alta"},
+        {"diretor": "Raphael Moura", "voto": "acompanha o relator, com sugestão de grupo de estudo coordenado pela SPC", "ts": "1:17:30", "justificativa": "evitar deliberação caso a caso; incorporar instrumento regulatório", "confianca": "media"},
+        {"diretor": "Symone Araújo", "voto": "acompanha o relator, endossa recomendação de revisão da Res. 734/2018", "ts": "1:19:30", "justificativa": "atuação diligente e proativa da agência sem obstar a atividade econômica; harmonizar a regulação", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "6", "ts": "1:22:43",
+      "processo": "48610.204122/2020 (Proposta de Ação 641/2020)", "interessado": "SGP/ANP (Superintendência de Gestão de Pessoas e do Conhecimento)",
+      "assunto": "Alteração da Portaria ANP 70/2020 (período de transição do plano de desmobilização do trabalho remoto durante a pandemia de covid-19)",
+      "tema": ["institucional", "administrativo / pessoal", "covid-19"],
+      "relator": "Raphael Moura", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Período de transição só inicia após: revogação da Portaria MS 188 (emergência em saúde), adequação das instalações físicas e regulamentação do teletrabalho na agência. NT 67/2020 da SGP; Parecer 366/2020 da PF/ANP sem óbices.",
+      "votos": [
+        {"diretor": "Raphael Moura", "voto": "relator, aprova", "ts": "1:23:30", "justificativa": "proteger a saúde de servidores e colaboradores e manter a continuidade do serviço", "confianca": "alta"},
+        {"diretor": "Symone Araújo", "voto": "acompanha integralmente o relator", "ts": "1:29:25", "justificativa": "recomenda diligência na regulamentação do trabalho remoto e adequação da agência", "confianca": "alta"},
+        {"diretor": "Cesário Cecchi", "voto": "de acordo completamente", "ts": "1:30:57", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: nomes, números de processos e valores podem estar errados (ex.: 48610.203578/2020, valores da garantia, nomes de empresas).",
+    "Presidente da sessão: o Diretor-Geral interino é chamado de «diretor Rafael» na legenda; atribuído a Raphael Moura (mandatos: DG interino na data), confiança media nos votos dele.",
+    "Número da reunião: título do vídeo 1030, fala de abertura 130/2020.",
+    "Falante José Gutman (e Sérgio Trigo) são superintendentes de governança, não diretores; não votam.",
+    "ts dos votos de quem acompanha o relator são aproximados.",
+    "Item 'ata': minutos dos votos aproximados."
+  ]
+}
