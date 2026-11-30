@@ -1,8 +1,8 @@
 """Radar de Previsibilidade Regulatória — monitoramento contínuo de um cliente (1–2 páginas + resumo para e-mail).
 Quatro sinais + agenda, só FATOS com fonte (skill previsibilidade-regulatoria):
   0. Agenda: próximas reuniões e itens de pauta que tocam os temas/empresas do cliente.
-  1. Retiradas de pauta e vistas nos últimos 30 dias (temas/empresas do cliente) + taxa do relator.
-  2. Sucessão de diretoria: mandatos que vencem em 180 dias e vagas abertas.
+  1. Retiradas de pauta e vistas nos últimos 30 dias (temas/empresas do cliente), com a frase dita na sessão + taxa do relator.
+  2. Sucessão de diretoria: mandatos que vencem em 180 dias, vagas abertas e sabatinas marcadas (data/sabatinas.json).
   3. Prazo real × esperado dos processos do cliente (ou dos itens do tema sem decisão).
   4. Consultas públicas abertas no setor (data/<ag>/consultas.json, coletado no Mac).
 Config pública (sem dado sigiloso): data/radar/<slug>.json = {nome, marca, agencias, temas:{ag: regex}, empresas:{ag: regex}, processos:{ag:[nº]}, emails}
@@ -17,6 +17,14 @@ fmtd = lambda s: datetime.date.fromisoformat(str(s)[:10]).strftime("%d/%m/%Y") i
 ld = lambda p, x: json.load(open(p)) if os.path.exists(p) else x
 Dd = lambda ag: "data" if ag == "antt" else f"data/{ag}"
 ALERTAS, BLOCOS, MD = [], [], [f"# Radar de Previsibilidade · {CFG['nome']} · {fmtd(H)}", ""]
+def motivo(c, r):  # frase dita na sessão perto do minuto do item que explica a retirada/vista
+    s = r["ts"]; s = sum(int(float(x)) * 60 ** k for k, x in enumerate(reversed(str(s).split(":")))) if s and re.match(r"^[\d:.]+$", str(s)) else None
+    if s is None: return None
+    for t_, tx in c.execute("select t, texto from trechos where video_id=? and t between ? and ? order by t", (r["video_id"], s - 60, s + 900)):
+        m = re.search(r"[^.]{0,140}\b(retir|vista|diligên|sobrest|adi[ao])\w*[^.]{0,160}", tx, re.I)
+        if m: return t_, m.group(0).strip()
+    return None
+SAB = ld("data/sabatinas.json", [])  # [{ag, nome, cargo, data, fonte}] — preenchido à mão ou pelo Mac (Senado)
 desde30 = (HOJE - datetime.timedelta(days=30)).isoformat(); ate180 = (HOJE + datetime.timedelta(days=180)).isoformat()
 
 for ag in CFG["agencias"]:
@@ -41,13 +49,16 @@ for ag in CFG["agencias"]:
     lin, med = retiradas.por_diretor(ag); taxa = {a: (n, t, x) for a, n, t, x, m, v, s in lin}
     if rec: ALERTAS.append(f"{ag.upper()}: {len(rec)} retirada(s)/vista(s) no seu tema nos últimos 30 dias")
     ret_html = d.tabela(["Sessão", "Assunto", "O que aconteceu", "Relator (retiradas ÷ itens relatados)"], [[f"{fmtd(r['data'])} · {r['numero']}ª", E((r['assunto'] or '')[:120]),
-                         f"{E((r['resultado'] or '')[:90])} <a href='{mapa_tema.link(r['video_id'], r['ts'])}'>▶ minuto</a>", E(r["relator"] or "—") + (f" ({taxa[r['relator']][0]} ÷ {taxa[r['relator']][1]})" if r["relator"] in taxa else "")] for r in rec]) if rec else "<p>Nenhuma retirada ou vista no seu tema nos últimos 30 dias.</p>"
+                         f"{E((r['resultado'] or '')[:90])}" + ((lambda mt: f"<br><i>«{E(mt[1][:200])}»</i> <a href='{mapa_tema.link(r['video_id'], str(datetime.timedelta(seconds=int(mt[0]))))}'>▶ minuto</a>" if mt else f" <a href='{mapa_tema.link(r['video_id'], r['ts'])}'>▶ minuto</a>")(motivo(c, r))), E(r["relator"] or "—") + (f" ({taxa[r['relator']][0]} ÷ {taxa[r['relator']][1]})" if r["relator"] in taxa else "")] for r in rec]) if rec else "<p>Nenhuma retirada ou vista no seu tema nos últimos 30 dias.</p>"
     # 2. sucessão
     ms = [m for m in ld(f"{Dd(ag)}/mandatos.json", []) if m.get("situacao") == "titular" and H <= (m.get("fim_legal") or m.get("fim") or "0") <= ate180]
     vag = [v for v in ld(f"{Dd(ag)}/vacancias.json", []) if not v.get("fim")]
+    sab = [s for s in SAB if s.get("ag") == ag and (s.get("data") or "") >= H]
+    if sab: ALERTAS.append(f"{ag.upper()}: sabatina no Senado em " + ", ".join(f"{fmtd(s['data'])} ({s.get('nome', 'indicado')})" for s in sab))
     if ms or vag: ALERTAS.append(f"{ag.upper()}: " + ", ".join([f"mandato de {m['diretor']} vence em {fmtd(m.get('fim_legal') or m.get('fim'))}" for m in ms] + [f"cadeira vaga desde {fmtd(v.get('inicio'))} ({v.get('cadeira', '').split('(')[0].strip()}), ocupada por substituto" for v in vag]))
     suc_html = ("".join(f"<p>• Mandato de <b>{E(m['diretor'])}</b> ({E(m.get('cargo', ''))}) vence em <b>{fmtd(m.get('fim_legal') or m.get('fim'))}</b>.</p>" for m in ms)
-                + "".join(f"<p>• Cadeira vaga: {E(v.get('cadeira', ''))} desde {fmtd(v.get('inicio'))}.</p>" for v in vag)) or "<p>Nenhum mandato vencendo em 180 dias e nenhuma vaga aberta.</p>"
+                + "".join(f"<p>• Cadeira vaga: {E(v.get('cadeira', ''))} desde {fmtd(v.get('inicio'))}.</p>" for v in vag)
+                + "".join(f"<p>• Sabatina no Senado: <b>{E(s.get('nome', ''))}</b> em {fmtd(s['data'])} (<a href='{s.get('fonte', '')}'>fonte</a>).</p>" for s in sab)) or "<p>Nenhum mandato vencendo em 180 dias e nenhuma vaga aberta.</p>"
     # 3. prazo real × esperado
     DUR = prazos.duracoes(ag); procs = [prazos.chave(p) for p in CFG.get("processos", {}).get(ag, [])]
     alvo = [k for k in procs if k in DUR] if procs else []
