@@ -31,6 +31,9 @@ GERAVEIS = [  # (grupo, documento, o que traz, comando, skill)
     ("Comercial", "Demo de prospecção (4 páginas)", "gancho com dado público da empresa-alvo", "demo_empresa.py", "demo-prospect"),
     ("Comercial", "Prévia completa gratuita", "versão cheia para converter prospect", "previa_completa.py", "proposta-comercial"),
     ("Comercial", "Posts/carrossel", "números agregados por setor", "—", "post-setor"),
+    ("Comercial", "Stories 1080×1920 (palavra gigante com foto)", "Radar, agências, setores, sinais, verbos", "post_story.py", "post-setor"),
+    ("Cliente (contínuo)", "Fato urgente (1 página, no mesmo dia)", "o que aconteceu, por que importa, o que fazer, evidência", "— (texto) + alerta_pauta.py", "fato-urgente"),
+    ("Agência (público)", "Demo de agência", "diretoria, temas, prazos, retiradas, falas no minuto", "relatorio_agencia.py", "demo-agencia"),
     ("Comercial", "Planilha de prospects com contatos", "empresas-alvo, motivo, contato institucional", "contatos_xlsx.py", "prospeccao"),
     ("Contratos", "Minuta parceiro / cliente final / DPA", "cláusulas e checklist", "documentos/contratos/", "contratos"),
 ]
@@ -70,7 +73,7 @@ def inventario():
 
 out = [f"# Todos os documentos — o que temos e o que podemos fazer", "",
        f"*Gerado por `python3 pipeline/inventario_documentos.py` em {HOJE}. Toda entrega pergunta a marca antes (IRIS, Circle ou só Grupo Nery) e passa por auditar_falas + auditor-respostas + conferente-final.*", "",
-       "## 1. Documentos que sabemos gerar", "", "| Grupo | Documento | O que traz | Script (`pipeline/`) | Skill |", "|---|---|---|---|---|"]
+       "## 1. Documentos que sabemos gerar", "", "Guias passo a passo: `documentos/jornada/` (Abordagem → Diagnóstico → Piloto → Contrato mensal → Fato urgente) e `documentos/pacote/` (um guia por documento), gerados por `pipeline/guias_documentos.py`.", "", "| Grupo | Documento | O que traz | Script (`pipeline/`) | Skill |", "|---|---|---|---|---|"]
 out += [f"| {g} | **{d}** | {o} | `{c}` | {s} |" for g, d, o, c, s in GERAVEIS]
 out += ["", "## 2. Possibilidades de documentos novos", "", "| Documento | Para quem | O que já temos | O que falta |", "|---|---|---|---|"]
 out += [f"| **{d}** | {p} | {t} | {f} |" for d, p, t, f in POSSIBILIDADES]

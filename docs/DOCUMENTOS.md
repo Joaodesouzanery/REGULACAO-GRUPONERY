@@ -1,8 +1,10 @@
 # Todos os documentos — o que temos e o que podemos fazer
 
-*Gerado por `python3 pipeline/inventario_documentos.py` em 29/11/2026. Toda entrega pergunta a marca antes (IRIS, Circle ou só Grupo Nery) e passa por auditar_falas + auditor-respostas + conferente-final.*
+*Gerado por `python3 pipeline/inventario_documentos.py` em 30/11/2026. Toda entrega pergunta a marca antes (IRIS, Circle ou só Grupo Nery) e passa por auditar_falas + auditor-respostas + conferente-final.*
 
 ## 1. Documentos que sabemos gerar
+
+Guias passo a passo: `documentos/jornada/` (Abordagem → Diagnóstico → Piloto → Contrato mensal → Fato urgente) e `documentos/pacote/` (um guia por documento), gerados por `pipeline/guias_documentos.py`.
 
 | Grupo | Documento | O que traz | Script (`pipeline/`) | Skill |
 |---|---|---|---|---|
@@ -32,6 +34,9 @@
 | Comercial | **Demo de prospecção (4 páginas)** | gancho com dado público da empresa-alvo | `demo_empresa.py` | demo-prospect |
 | Comercial | **Prévia completa gratuita** | versão cheia para converter prospect | `previa_completa.py` | proposta-comercial |
 | Comercial | **Posts/carrossel** | números agregados por setor | `—` | post-setor |
+| Comercial | **Stories 1080×1920 (palavra gigante com foto)** | Radar, agências, setores, sinais, verbos | `post_story.py` | post-setor |
+| Cliente (contínuo) | **Fato urgente (1 página, no mesmo dia)** | o que aconteceu, por que importa, o que fazer, evidência | `— (texto) + alerta_pauta.py` | fato-urgente |
+| Agência (público) | **Demo de agência** | diretoria, temas, prazos, retiradas, falas no minuto | `relatorio_agencia.py` | demo-agencia |
 | Comercial | **Planilha de prospects com contatos** | empresas-alvo, motivo, contato institucional | `contatos_xlsx.py` | prospeccao |
 | Contratos | **Minuta parceiro / cliente final / DPA** | cláusulas e checklist | `documentos/contratos/` | contratos |
 
@@ -56,7 +61,7 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 
 ## 3. Inventário de arquivos no repositório
 
-### Documentos prontos (comercial, contratos, agências, produto, marketing) — `documentos/` (56 arquivos)
+### Documentos prontos (comercial, contratos, agências, produto, marketing) — `documentos/` (102 arquivos)
 
 - `documentos/`: README.md
 - `documentos/agencias/aneel/`: panorama_aneel.html, panorama_aneel.pdf
@@ -68,15 +73,23 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 - `documentos/contratos/`: checklist_contrato.md, clausulas_cliente_final.md, clausulas_parceiro.md, dpa_lgpd.md
 - `documentos/dashboard/`: index.html
 - `documentos/exemplos/`: dashboard_exemplo_santos_brasil.html
+- `documentos/jornada/`: 01_abordagem.md, 02_diagnostico.md, 03_piloto.md, 04_contrato_mensal.md, 05_fato_urgente.md, README.md
 - `documentos/marketing/`: carrossel_cs_portos.md, post_grupo_nery.md, posts_inteligencia_regulatoria.md, posts_servicos.md
+- `documentos/marketing/stories/agencias/`: 01_antaq.jpg, 02_antt.jpg, 03_aneel.jpg, 04_anm.jpg, 05_anp.jpg
+- `documentos/marketing/stories/radar/`: 01_radar.jpg, 02_retirada.jpg, 03_sucessao.jpg, 04_prazo.jpg, 05_consulta.jpg
+- `documentos/marketing/stories/setores/`: 01_portos.jpg, 02_energia.jpg, 03_rodovias.jpg, 04_mineracao.jpg
+- `documentos/marketing/stories/sinais/`: 01_retirada.jpg, 02_sucessao.jpg, 03_prazo.jpg, 04_consulta.jpg
+- `documentos/marketing/stories/verbos/`: 01_monitorar.jpg, 02_analisar.jpg, 03_antecipar.jpg
+- `documentos/pacote/`: README.md, agenda_comparativa.md, alerta_pre_pauta.md, boletim_mensal.md, dashboard.md, demo_agencia.md, demo_empresa.md, diretoria_comparador.md, dossie_ativo.md, dossie_entidade.md, fato_urgente.md, monitoramento_8_blocos.md, pacote_mensal.md, panorama_agencias.md, radar_previsibilidade.md, raio_x_processos.md, relatorio_empresa.md, relatorio_escritorio.md, stories_posts.md
 - `documentos/produto/`: README.md, catalogo_entregas.md, como_comecar.md, conhecimento.md, modelo_comercial.md, novas_agencias.md, operacao.md, publico_alvo.md, roadmap.md, situacao_dados.md
 
-### Documentação interna (roteiro, métodos, Mac, lotes, leis) — `docs/` (148 arquivos)
+### Documentação interna (roteiro, métodos, Mac, lotes, leis) — `docs/` (151 arquivos)
 
 - `docs/`: AUDITORIA.md, AUDITORIA_dados.json, AUDITORIA_respostas.md, BAIXAR_DOU_NO_MAC.md, CONTINUAR.md, DOCUMENTOS.md, HISTORICO_E_DECISOES.md, LEVAR_PARA_OUTRA_CONTA.md, MAC_COMANDOS.md, MAPA.md, OUTRAS_AGENCIAS.md, PRODUTO_CONSULTORIA.md, checagem_mensal.md, lotes.md, metodologia.md, perguntas_modelo.md, tarefa_semanal.txt
 - `docs/leis/`: README.md, dl-4657-1942-lindb.md, lei-10233-2001.md, lei-12527-2011-lai.md, lei-12813-2013.md, lei-12815-2013.md, lei-12846-2013.md, lei-13575-2017.md, lei-13709-2018-lgpd.md, lei-13848-2019.md, lei-9427-1996.md, lei-9478-1997.md, lei-9784-1999.md, lei-9986-2000.md
 - `docs/lotes/`: analise-lote-aneel.js, aneel_fila_2026-11-16.json, aneel_lote3.json, aneel_lote4.json, aneel_lote5.json, aneel_restante.json, reanalise-lote-aneel-opus.js, wf_73310614-164.json
 - `docs/marca/circle/`: logo_circle_branco.png, logo_circle_preto.png
+- `docs/marca/fontes/`: anton-latin-400-normal.woff2, oswald-latin-400-normal.woff2, oswald-latin-700-normal.woff2
 - `docs/marca/grupo_nery/`: logo_azul.png, logo_branco.png, logo_preto.png, simbolo_branco.png, simbolo_lilas.png
 - `docs/marca/iris/`: logo_iris_azul.png, logo_iris_branco.png
 - `docs/marca/`: logo_grupo_nery.png

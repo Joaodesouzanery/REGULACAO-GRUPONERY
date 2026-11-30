@@ -52,3 +52,4 @@ Sempre commit e push no branch de trabalho; não abra PR sem pedido. Não versio
 - `docs/MAPA.md` é gerado: `python3 pipeline/mapa.py` (o `checar_integridade.py` avisa quando está velho).
 - **Diretorias hoje** (na ponta da língua): `documentos/agencias/diretorias_hoje.md`, gerado por `python3 pipeline/diretorias_hoje.py`; regerar sempre que um mandato mudar, com o ato do DOU (`ato_dou`) no `mandatos.json`.
 - **Todos os documentos** (o que temos, o que geramos e possibilidades): `docs/DOCUMENTOS.md`, gerado por `python3 pipeline/inventario_documentos.py`.
+- **Jornada do cliente** (Abordagem → Diagnóstico → Piloto → Contrato mensal → Fato urgente): `documentos/jornada/` e `documentos/pacote/`, gerados por `python3 pipeline/guias_documentos.py`; skills **jornada-cliente**, **fato-urgente**, **demo-agencia**. Stories: `python3 pipeline/post_story.py`.
