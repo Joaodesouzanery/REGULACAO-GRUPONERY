@@ -2,24 +2,12 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **82** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2023/audiencia: 10; 2022/workshop: 2; 2022/audiencia: 9; 2021/audiencia: 3; 2020/diretoria: 2; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 2; 2019/audiencia: 2; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
+Total: **70** · sem /audiencia: 1; 2109/diretoria: 1; 2026/workshop: 3; 2022/workshop: 2; 2022/audiencia: 7; 2021/audiencia: 3; 2020/diretoria: 2; 2020/audiencia: 2; 2019/workshop: 2; 2019/diretoria: 2; 2019/audiencia: 2; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
 
 - 2109-12-02 · diretoria · 520ª Reunião da Diretoria Colegiada - 02/12/2109 · https://www.youtube.com/watch?v=zL7CWqK8-YI · **legenda desativada/inexistente no YouTube**
 - 2026-10-27 · workshop · Collaborative Workshop on Beneficiary Satisfaction Survey - Day 2 · https://www.youtube.com/watch?v=2ePATqkGEu0 · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-10-27 · workshop · Collaborative Workshop on Beneficiary Satisfaction Survey - Day 1 · https://www.youtube.com/watch?v=nbUcj2H6Nyg · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-06-15 · workshop · Workshop sobre a Nova Regulamentação das Autogestões - Impactos da RN n.º 649/20 · https://www.youtube.com/watch?v=QJStJtXalWQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-10-11 · audiencia · LISTADO Audiencia Pública nº 35 · https://www.youtube.com/watch?v=OdkAjOsaJNU · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-10-11 · audiencia · Audiência Pública nº 36 · https://www.youtube.com/watch?v=sObY6KVk9BE · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-10-11 · audiencia · Audiência Pública nº 35 · https://www.youtube.com/watch?v=pl7StyYxpKM · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-09-23 · audiencia · Audiência Pública nº 34 - Incorporação ao Rol de teste molecular para nódulos de · https://www.youtube.com/watch?v=22i6GS-2fjs · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-07-28 · audiencia · Audiência Pública nº 33 - Recomendação Preliminar de não Incorporação ao Rol de  · https://www.youtube.com/watch?v=5avkubptrOA · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-06-23 · audiencia · Audiência Pública Nº32 · https://www.youtube.com/watch?v=LMjMVWACoQg · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-06-17 · audiencia · Audiência Pública Nº31 · https://www.youtube.com/watch?v=t_GDuZRndag · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-05-13 · audiencia · Audiência Pública nº30 · https://www.youtube.com/watch?v=jjhfc0QBsUI · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-04-21 · audiencia · Audiência Pública nº29 · https://www.youtube.com/watch?v=gzF1-Q-EfMQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-03-10 · audiencia · Audiência Pública nº 28 · https://www.youtube.com/watch?v=9JV6VsHc85c · **ainda não baixado (rodar a coleta no Mac)**
-- 2022-12-13 · audiencia · Audiência Pública nº 26 - Agenda Regulatória 2023-2025 · https://www.youtube.com/watch?v=QiD_LXu4dbg · **ainda não baixado (rodar a coleta no Mac)**
-- 2022-12-09 · audiencia · Audiência Pública nº 27 - Incorporação ao Rol de Procedimentos e Eventos em Saúd · https://www.youtube.com/watch?v=dYwOzNaAyn4 · **ainda não baixado (rodar a coleta no Mac)**
 - 2022-11-30 · audiencia · Audiência Pública nº 26  - Agenda Regulatória 2023-2025 · https://www.youtube.com/watch?v=FNMrvgkIxw8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2022-10-07 · workshop · Webinar - SANDBOX Regulatório Prudencial  na Saúde Suplementar · https://www.youtube.com/watch?v=TT4QJKfneU4 · **ainda não baixado (rodar a coleta no Mac)**
 - 2022-10-06 · workshop · PRIV Webinar - SANDBOX Regulatório Prudencial  na Saúde Suplementar · https://www.youtube.com/watch?v=wD6EbYHiWGM · **ainda não baixado (rodar a coleta no Mac)**
