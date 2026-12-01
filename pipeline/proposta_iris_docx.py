@@ -15,11 +15,10 @@ HORA, USD = 220, 5.50
 brl = lambda v: f"R$ {v:,.0f}".replace(",", ".")
 
 # Infraestrutura do serviço (preço de lista mensal), usada por todos os associados atendidos
-FERR = [("Modelo de IA para leitura e extração das reuniões (Anthropic Claude, plano Max + API para lotes)", 350, "US$"),
-        ("Hospedagem e geração dos relatórios (Vercel Pro)", 20, "US$"),
+FERR = [("Hospedagem e geração dos relatórios (Vercel Pro)", 20, "US$"),
         ("Transcrição por áudio de reuniões sem legenda (Whisper, processamento local: energia e equipamento)", 180, "R$"),
-        ("E-mail dos envios e domínio (Google Workspace + envio transacional)", 40, "US$"),
-        ("Armazenamento e cópia de segurança do acervo (vídeos, transcrições, base de decisões)", 25, "US$")]
+        ("Armazenamento e cópia de segurança do acervo de documentos (Google One 2 TB)", 35, "R$"),
+        ("Armazenamento de objetos para vídeos, transcrições e base de decisões", 25, "US$")]
 FERR_BRL = [(n, v * USD if m == "US$" else v) for n, v, m in FERR]
 TOTAL_FERR = sum(v for _, v in FERR_BRL)
 ASSOC = 10  # associados atendidos considerados para dividir a infraestrutura
@@ -59,14 +58,33 @@ COTAS = [
                ("Mensal", "Monitoramento em 8 blocos dos processos", "visão geral, mapeamento, prazo, agenda, agência, busca, comparativa, visão do cliente")],
          extra="Fato urgente (1 página) no mesmo dia + alerta pré-pauta", nota="Inclui todo o conteúdo do Ouro, para até 5 agências e 5 processos."),
 ]
-PRECO_TOKEN = (15 * 0.6 + 3 * 0.4) / 1e6 * USD
+PRECO = {"Opus 5.5": dict(inp=4.0, out=20.0, cache=0.20), "Sonnet 5.5": dict(inp=2.0, out=10.0, cache=0.10)}  # US$ por milhão de tokens (preço de lista)
+REUN_AG = 8  # reuniões de diretoria lidas por agência por mês (média)
+def etapas(c):
+    """(etapa, modelo, quantidade, tokens de entrada, de cache, de saída por unidade) — base medida nos lotes reais (~56 mil tokens por reunião)"""
+    R = REUN_AG * c["ag"]
+    return [("1ª leitura e extração das reuniões", "Sonnet 5.5", R, 48_000, 0, 8_000),
+            ("2ª leitura independente (dupla checagem dos votos)", "Opus 5.5", R, 48_000, 0, 8_000),
+            ("Produção de cada documento (redação e montagem)", "Opus 5.5", c["n_docs"], 400_000, 3_400_000, 200_000),
+            ("Revisão final em esforço máximo de cada documento", "Opus 5.5", c["n_docs"], 150_000, 800_000, 50_000),
+            ("Conferência cega por amostra (por agência)", "Sonnet 5.5", c["ag"], 130_000, 0, 20_000),
+            ("Orquestração mensal (indexação, comparação das leituras, checagens)", "Opus 5.5", 1 + 0.3 * (c["ag"] - 1), 800_000, 6_800_000, 400_000)]
+def custo_ia(c):
+    linhas, tot = [], 0
+    for nome, mod, q, i, k, o in etapas(c):
+        p = PRECO[mod]; usd = q * (i * p["inp"] + k * p["cache"] + o * p["out"]) / 1e6; tot += usd
+        linhas.append([nome, mod, f"{q:g}", f"{q * (i + k + o) / 1e6:.2f} M", f"US$ {usd:.2f}"])
+    return linhas, tot
 for c in COTAS:
+    c["n_docs"] = len(c["docs"])
+    c["ia_linhas"], c["ia_usd"] = custo_ia(c)
+    c["c_ia"] = round(c["ia_usd"] * USD / 10) * 10
+    c["tokens_m"] = sum(float(l[3].split()[0]) for l in c["ia_linhas"])
     c["c_ferr"] = round(TOTAL_FERR / ASSOC * c["peso"] / 10) * 10
-    c["c_ia"] = round(c["tokens_m"] * 1e6 * PRECO_TOKEN / 10) * 10
     c["gestao"] = round(c["total"] * 0.10 / 10) * 10
     c["c_exec"] = c["total"] - c["gestao"] - c["c_ferr"] - c["c_ia"]
+    assert c["c_exec"] > 0, c["nome"]
     c["horas"] = c["c_exec"] / HORA
-    c["n_docs"] = len(c["docs"])
 
 
 def sombrear(cel, cor):
@@ -126,9 +144,11 @@ for k, c in enumerate(COTAS, 1):
     tabela(doc, ["Componente", "Base de cálculo", "Valor"],
            [["Execução técnica do serviço", f"{c['horas']:.1f} h × {brl(HORA)}/h: processamento das reuniões, conferência e produção dos documentos", brl(c["c_exec"])],
             ["Infraestrutura do serviço", f"parcela do custo mensal de {brl(TOTAL_FERR)} (seção 5)", brl(c["c_ferr"])],
-            ["Inteligência artificial", f"≈ {c['tokens_m']:g} milhões de tokens/mês (leitura, extração e conferência das reuniões)", brl(c["c_ia"])],
+            ["Inteligência artificial (créditos da API Anthropic)", f"≈ {c['tokens_m']:.0f} milhões de tokens/mês: dupla leitura das reuniões, produção e revisão dos documentos, conferência (detalhe abaixo)", brl(c["c_ia"])],
             ["Taxa de gestão Grupo Nery", "coordenação, qualidade e responsabilidade técnica (10%)", brl(c["gestao"])],
             ["Total do serviço", f"{c['n_docs']} documentos · {brl(c['total'] / c['n_docs'])} por documento", brl(c["total"])]], [4.5, 8.5, 3], destaque_ultima=True)
+    par(doc, "Como chegamos ao custo de IA desta cota (preço de lista da API Anthropic):", b=True, tam=10)
+    tabela(doc, ["Etapa", "Modelo", "Qtd./mês", "Tokens", "Custo"], c["ia_linhas"] + [["Total", "", "", f"{c['tokens_m']:.0f} M", f"US$ {c['ia_usd']:.2f} ≈ {brl(c['c_ia'])}"]], [6.5, 2.3, 1.8, 2.2, 3.2], destaque_ultima=True)
 
 h(doc, "4. Monitoramento em 8 blocos: o que entra no documento")
 tabela(doc, ["Bloco", "No documento", "Observação"],
@@ -144,9 +164,15 @@ tabela(doc, ["Bloco", "No documento", "Observação"],
 h(doc, "5. Infraestrutura do serviço (custo mensal de referência)")
 tabela(doc, ["Item", "Preço de lista", "Em reais"], [[n, (f"US$ {v:g}" if m == "US$" else brl(v)), brl(vb)] for (n, v, m), (_, vb) in zip(FERR, FERR_BRL)] + [["Total mensal", "", brl(TOTAL_FERR)]], [10, 3, 3], destaque_ultima=True)
 par(doc, f"Câmbio de referência US$ 1 = R$ {USD:.2f}. A infraestrutura atende todos os associados; cada cota responde por uma parcela proporcional ao volume (agências e processos). "
-         "Tokens estimados pelo volume de reuniões lidas e conferidas por mês.", i=True, tam=10)
+         "Todo o uso de modelos de IA está na linha de IA de cada cota (créditos da API), não aqui.", i=True, tam=10)
 
-h(doc, "6. Condições")
+h(doc, "6. Preços da API Anthropic usados no cálculo")
+tabela(doc, ["Modelo", "Entrada", "Cache (leitura)", "Saída"], [[m, f"US$ {p['inp']:g}", f"US$ {p['cache']:g}", f"US$ {p['out']:g}"] for m, p in PRECO.items()], [4, 3.5, 3.5, 3.5])
+par(doc, "Valores por milhão de tokens. Base medida nos lotes reais do serviço: cerca de 56 mil tokens por reunião lida. "
+         "O gasto efetivo é comprovável todo mês pelo relatório de uso e custo do Console da Anthropic (chave de API própria do serviço). "
+         "O envio dos documentos usa o e-mail já existente do Grupo Nery, sem custo adicional.", i=True, tam=10)
+
+h(doc, "7. Condições")
 for x in ["Serviço mensal em PDF, iniciado no mês seguinte à adesão; cancelamento com 30 dias de aviso.",
           "Fontes públicas (reuniões gravadas, pautas, Diário Oficial) e informações do próprio associado, tratadas conforme a LGPD.",
           "Prazos e previsões são estimativas baseadas em casos passados, sempre com a amostra informada.",
