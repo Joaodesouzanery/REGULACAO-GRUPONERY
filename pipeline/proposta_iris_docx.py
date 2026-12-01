@@ -141,8 +141,12 @@ for k, c in enumerate(COTAS, 1):
     if c["nota"]: par(doc, c["nota"], i=True, tam=10, cor=OURO)
     tabela(doc, ["Quando", "Documento (PDF)", "O que traz"], [[a, b, d or "—"] for a, b, d in c["docs"]], [2.3, 6.5, 7.2])
     if c.get("extra"): par(doc, "Além dos documentos: " + c["extra"] + ".", tam=10)
-    tabela(doc, ["Serviço Grupo Nery na cota", "Documentos no mês", "Valor por documento", "Total mensal"],
-           [[f"Cota {c['nome']}", str(c["n_docs"]), brl(c["total"] / c["n_docs"]), brl(c["total"])]], [6, 3, 3.5, 3.5])
+    par(doc, "Composição do valor mensal do serviço:", b=True)
+    tabela(doc, ["Componente", "Base de cálculo", "Valor"],
+           [["Inteligência artificial (créditos da API Anthropic)", f"≈ {c['tokens_m']:.0f} milhões de tokens/mês: leitura e extração das reuniões, produção e revisão dos documentos, conferência", brl(c["c_ia"])],
+            ["Infraestrutura do serviço", f"parcela do custo mensal de {brl(TOTAL_FERR)} (seção 5)", brl(c["c_ferr"])],
+            ["Operação e gestão Grupo Nery", "curadoria, conferência, produção dos documentos, coordenação e responsabilidade técnica", brl(c["total"] - c["c_ia"] - c["c_ferr"])],
+            ["Total do serviço", f"{c['n_docs']} documentos · {brl(c['total'] / c['n_docs'])} por documento", brl(c["total"])]], [4.5, 8.5, 3], destaque_ultima=True)
 
 h(doc, "4. Monitoramento em 8 blocos: o que entra no documento")
 tabela(doc, ["Bloco", "No documento", "Observação"],
@@ -155,12 +159,10 @@ tabela(doc, ["Bloco", "No documento", "Observação"],
         ["7. Comparativa", "Casos semelhantes, padrões e possíveis contradições", "Contradição apresentada como inferência, com as duas justificativas"],
         ["8. Visão do cliente", "Página-resumo: processos, marcos, prazo, responsáveis, ações", "—"]], [3.2, 7.3, 5.5])
 
-h(doc, "5. O que sustenta o serviço")
-for x in ["Leitura de todas as reuniões públicas de diretoria das agências cobertas, com registro do voto de cada diretor.",
-          "Base histórica de decisões desde 2018, com conferência de qualidade por amostra.",
-          "Produção, revisão final e conferência de cada documento antes do envio.",
-          "Transcrição por áudio das reuniões sem legenda e acervo de vídeos, transcrições e documentos."]:
-    doc.add_paragraph(x, style="List Bullet")
+h(doc, "5. Infraestrutura do serviço (custo mensal de referência)")
+tabela(doc, ["Item", "Preço de lista", "Em reais"], [[n, (f"US$ {v:g}" if m == "US$" else brl(v)), brl(vb)] for (n, v, m), (_, vb) in zip(FERR, FERR_BRL)] + [["Total mensal", "", brl(TOTAL_FERR)]], [10, 3, 3], destaque_ultima=True)
+par(doc, f"Câmbio de referência US$ 1 = R$ {USD:.2f}. A infraestrutura atende todos os associados; cada cota responde por uma parcela proporcional ao volume (agências e processos). "
+         "O uso de IA é cobrado pela API da Anthropic a preço de lista (Opus 5.5: US$ 4 entrada / US$ 20 saída por milhão de tokens; Sonnet 5.5: US$ 2 / US$ 10) e comprovável pelo relatório mensal de uso.", i=True, tam=10)
 
 h(doc, "6. Condições")
 for x in ["Serviço mensal em PDF, iniciado no mês seguinte à adesão; cancelamento com 30 dias de aviso.",
