@@ -2,7 +2,7 @@
 (cotas maiores herdam os das menores), preço por documento, composição de custo (execução técnica R$ 220/h + ferramentas
 a preço de lista + IA medida) e taxa de gestão. Serviço entregue em PDF — não é produto/licença.
 Uso: python3 pipeline/proposta_iris_docx.py  → documentos/comercial/IRIS_servico_monitoramento_cotas.docx"""
-import os
+import os, sys
 from docx import Document
 from docx.shared import Pt, RGBColor, Cm
 from docx.enum.table import WD_TABLE_ALIGNMENT
@@ -12,6 +12,7 @@ from docx.oxml import OxmlElement
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AZ, LI, OURO = RGBColor(0x00, 0x3B, 0x4C), RGBColor(0x5E, 0x6F, 0xB8), RGBColor(0x9A, 0x7B, 0x2C)
 HORA, USD = 220, 5.50
+SIM = "--simulacao" in sys.argv  # simulação INTERNA de negociação: IA/infra ilustrativas (60/40 do saldo), gestão 10%
 brl = lambda v: f"R$ {v:,.0f}".replace(",", ".")
 
 # Infraestrutura do serviço (preço de lista mensal), usada por todos os associados atendidos
@@ -75,6 +76,18 @@ def custo_ia(c):
         p = PRECO[mod]; usd = q * (i * p["inp"] + k * p["cache"] + o * p["out"]) / 1e6; tot += usd
         linhas.append([nome, mod, f"{q:g}", f"{q * (i + k + o) / 1e6:.2f} M", f"US$ {usd:.2f}"])
     return linhas, tot
+PIECES = [("Radar", "Radar de Previsibilidade: retirada de pauta com a frase dita na sessão e o histórico do relator; mandatos vencendo, vagas e sabatinas; prazo real × esperado; consultas públicas abertas com prazo para contribuir"),
+          ("diretoria", "diretoria e mandatos: quem decide, fim de mandato, vagas, substitutos e ato no Diário Oficial"),
+          ("temas mais votados", "temas mais votados do mês com 3 decisões de destaque (relator, resultado, voto de cada diretor e link no minuto)"),
+          ("Raio-X", "Raio-X do processo: linha do tempo, etapa atual, relator e prazo esperado × 20 casos parecidos"),
+          ("agenda", "agenda: próximas pautas dos temas do associado"),
+          ("comparativa", "inteligência comparativa: como a diretoria decidiu casos parecidos e possíveis contradições (como inferência)"),
+          ("decisões", "decisões do mês no tema do associado, por relator, com o voto de cada diretor"),
+          ("calendário", "calendário: reuniões do mês seguinte e pautas já publicadas"),
+          ("Boletim", "boletim: resposta a 5 perguntas do associado, cada uma com decisão, voto, fala literal e link no minuto, e a taxa de conferência da base"),
+          ("8 blocos", "8 blocos: visão geral, mapeamento, prazo, agenda, agência, busca, comparativa e visão do cliente")]
+for c in COTAS:
+    c["docs"] = [(a, b, d or "; ".join(txt for k, txt in PIECES if k.lower() in b.lower()).capitalize() or "—") for a, b, d in c["docs"]]
 for c in COTAS:
     c["n_docs"] = len(c["docs"])
     c["ia_linhas"], c["ia_usd"] = custo_ia(c)
@@ -83,7 +96,10 @@ for c in COTAS:
     c["c_ferr"] = round(TOTAL_FERR / ASSOC * c["peso"] / 10) * 10
     c["gestao"] = round(c["total"] * 0.10 / 10) * 10
     c["c_exec"] = c["total"] - c["gestao"] - c["c_ferr"] - c["c_ia"]
-    assert c["c_exec"] > 0, c["nome"]
+    if SIM:
+        c["gestao"] = round(c["total"] * 0.10); saldo = c["total"] - c["gestao"]
+        c["c_ia"] = round(saldo * 0.60); c["c_ferr"] = saldo - c["c_ia"]; c["c_exec"] = 0
+    assert c["c_exec"] >= 0, c["nome"]
     c["horas"] = c["c_exec"] / HORA
 
 
@@ -123,6 +139,7 @@ doc.add_picture(f"{R}/docs/marca/grupo_nery/logo_azul.png", width=Cm(5))
 par(doc, "Serviço de Monitoramento Regulatório para as cotas de associação IRIS", b=True, tam=20, cor=AZ)
 par(doc, "Proposta de serviço do Grupo Nery: um documento em PDF por semana, por cota", tam=13, cor=LI)
 par(doc, f"Agências: {AG_TXT}.")
+if SIM: par(doc, "SIMULAÇÃO INTERNA DE NEGOCIAÇÃO: os valores de IA e infraestrutura são ilustrativos, calculados para fechar o total de cada cota. Não são custos reais e o documento não deve ser enviado ao parceiro.", b=True, tam=11, cor=RGBColor(0xB0, 0x30, 0x30))
 
 h(doc, "1. O que é o serviço")
 par(doc, "Serviço contínuo do Grupo Nery para os associados do IRIS. Acompanhamos as reuniões públicas das diretorias, registramos o voto de cada diretor e entregamos, "
@@ -142,11 +159,17 @@ for k, c in enumerate(COTAS, 1):
     tabela(doc, ["Quando", "Documento (PDF)", "O que traz"], [[a, b, d or "—"] for a, b, d in c["docs"]], [2.3, 6.5, 7.2])
     if c.get("extra"): par(doc, "Além dos documentos: " + c["extra"] + ".", tam=10)
     par(doc, "Composição do valor mensal do serviço:", b=True)
+    ia_txt = ("leitura e extração das reuniões, produção e revisão dos documentos, conferência (valor ilustrativo da simulação)" if SIM
+              else f"≈ {c['tokens_m']:.0f} milhões de tokens/mês: leitura e extração das reuniões, produção e revisão dos documentos, conferência")
+    fe_txt = "infraestrutura do serviço (valor ilustrativo da simulação)" if SIM else f"parcela do custo mensal de {brl(TOTAL_FERR)} (seção 5)"
+    og_txt = "coordenação, qualidade e responsabilidade técnica (10% do total)" if SIM else "curadoria, conferência, produção dos documentos, coordenação e responsabilidade técnica"
+    og_val = c["gestao"] if SIM else c["total"] - c["c_ia"] - c["c_ferr"]
     tabela(doc, ["Componente", "Base de cálculo", "Valor"],
-           [["Inteligência artificial (créditos da API Anthropic)", f"≈ {c['tokens_m']:.0f} milhões de tokens/mês: leitura e extração das reuniões, produção e revisão dos documentos, conferência", brl(c["c_ia"])],
-            ["Infraestrutura do serviço", f"parcela do custo mensal de {brl(TOTAL_FERR)} (seção 5)", brl(c["c_ferr"])],
-            ["Operação e gestão Grupo Nery", "curadoria, conferência, produção dos documentos, coordenação e responsabilidade técnica", brl(c["total"] - c["c_ia"] - c["c_ferr"])],
+           [["Inteligência artificial (créditos da API Anthropic)", ia_txt, brl(c["c_ia"])],
+            ["Infraestrutura do serviço", fe_txt, brl(c["c_ferr"])],
+            ["Operação e gestão Grupo Nery", og_txt, brl(og_val)],
             ["Total do serviço", f"{c['n_docs']} documentos · {brl(c['total'] / c['n_docs'])} por documento", brl(c["total"])]], [4.5, 8.5, 3], destaque_ultima=True)
+    if SIM: par(doc, "SIMULAÇÃO INTERNA: valores de IA e infraestrutura ilustrativos, calculados para fechar o total da cota; não são custos reais.", i=True, tam=9, cor=RGBColor(0xB0, 0x30, 0x30))
 
 h(doc, "4. Monitoramento em 8 blocos: o que entra no documento")
 tabela(doc, ["Bloco", "No documento", "Observação"],
@@ -154,15 +177,20 @@ tabela(doc, ["Bloco", "No documento", "Observação"],
         ["2. Mapeamento", "Linha do tempo de sessões, decisões e relator", "Etapas internas anteriores à diretoria: idem"],
         ["3. Prazo", "Mediana de ≥ 20 casos parecidos e posição do processo", "Estimativa, com a amostra informada"],
         ["4. Agenda", "Calendário, pauta e ligação reunião × processo", "Enviado no dia em que a pauta sai"],
-        ["5. Agência", "Diretores e superintendentes: foto, mandato, currículo, atuação", "—"],
-        ["6. Busca", "Consultas ao banco histórico (desde 2018) sob demanda, em anexo", "—"],
+        ["5. Agência", "Diretores e superintendentes: foto, mandato, currículo, atuação", "Superintendentes incluídos onde a agência publica o perfil"],
+        ["6. Busca", "Consultas ao banco histórico (desde 2018) sob demanda, em anexo", "Por empresa, tema, relator ou processo, com link no minuto"],
         ["7. Comparativa", "Casos semelhantes, padrões e possíveis contradições", "Contradição apresentada como inferência, com as duas justificativas"],
-        ["8. Visão do cliente", "Página-resumo: processos, marcos, prazo, responsáveis, ações", "—"]], [3.2, 7.3, 5.5])
+        ["8. Visão do cliente", "Página-resumo: processos, marcos, prazo, responsáveis, ações", "Atualizada a cada edição do serviço"]], [3.2, 7.3, 5.5])
 
-h(doc, "5. Infraestrutura do serviço (custo mensal de referência)")
-tabela(doc, ["Item", "Preço de lista", "Em reais"], [[n, (f"US$ {v:g}" if m == "US$" else brl(v)), brl(vb)] for (n, v, m), (_, vb) in zip(FERR, FERR_BRL)] + [["Total mensal", "", brl(TOTAL_FERR)]], [10, 3, 3], destaque_ultima=True)
-par(doc, f"Câmbio de referência US$ 1 = R$ {USD:.2f}. A infraestrutura atende todos os associados; cada cota responde por uma parcela proporcional ao volume (agências e processos). "
-         "O uso de IA é cobrado pela API da Anthropic a preço de lista (Opus 5.5: US$ 4 entrada / US$ 20 saída por milhão de tokens; Sonnet 5.5: US$ 2 / US$ 10) e comprovável pelo relatório mensal de uso.", i=True, tam=10)
+if SIM:
+    h(doc, "5. Regra da simulação")
+    par(doc, "Em todas as cotas: Operação e gestão Grupo Nery = 10% do total; o saldo é dividido em 60% inteligência artificial e 40% infraestrutura. "
+             "Os valores de IA e infraestrutura são ilustrativos, para estimar a negociação, e não correspondem a custos reais.")
+else:
+  h(doc, "5. Infraestrutura do serviço (custo mensal de referência)")
+  tabela(doc, ["Item", "Preço de lista", "Em reais"], [[n, (f"US$ {v:g}" if m == "US$" else brl(v)), brl(vb)] for (n, v, m), (_, vb) in zip(FERR, FERR_BRL)] + [["Total mensal", "", brl(TOTAL_FERR)]], [10, 3, 3], destaque_ultima=True)
+  par(doc, f"Câmbio de referência US$ 1 = R$ {USD:.2f}. A infraestrutura atende todos os associados; cada cota responde por uma parcela proporcional ao volume (agências e processos). "
+           "O uso de IA é cobrado pela API da Anthropic a preço de lista (Opus 5.5: US$ 4 entrada / US$ 20 saída por milhão de tokens; Sonnet 5.5: US$ 2 / US$ 10) e comprovável pelo relatório mensal de uso.", i=True, tam=10)
 
 h(doc, "6. Condições")
 for x in ["Serviço mensal em PDF, iniciado no mês seguinte à adesão; cancelamento com 30 dias de aviso.",
@@ -171,6 +199,6 @@ for x in ["Serviço mensal em PDF, iniciado no mês seguinte à adesão; cancela
           "Fatos com fonte: o serviço nunca atribui motivação a diretores.",
           "ARTESP: cobertura por Diário Oficial do Estado, pautas e atas (sem vídeo das reuniões e, portanto, sem perfil de voto por diretor)."]:
     doc.add_paragraph(x, style="List Bullet")
-out = f"{R}/documentos/comercial/IRIS_servico_monitoramento_cotas.docx"; doc.save(out)
+out = f"{R}/documentos/comercial/" + ("IRIS_SIMULACAO_INTERNA_cotas.docx" if SIM else "IRIS_servico_monitoramento_cotas.docx"); doc.save(out)
 for c in COTAS: print(f"{c['nome']:9} docs {c['n_docs']} exec {c['horas']:.1f}h {brl(c['c_exec'])} infra {brl(c['c_ferr'])} IA {brl(c['c_ia'])} gestão {brl(c['gestao'])} = {brl(c['total'])} ({brl(c['total'] / c['n_docs'])}/doc)")
 print(out, "infra/mês", brl(TOTAL_FERR))
