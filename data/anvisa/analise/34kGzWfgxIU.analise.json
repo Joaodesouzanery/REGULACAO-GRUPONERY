@@ -1,0 +1,642 @@
+{
+ "meta": {
+  "video_id": "34kGzWfgxIU",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "10",
+  "data": "2026-06-10",
+  "formato": "presencial/transmitida ao vivo",
+  "presidente_da_sessao": "Leandro Safatle (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Leandro Safatle",
+   "Daniela Marreco",
+   "Thiago Campos",
+   "Marcelo Moreira",
+   "Daniel Meirelles"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "10ª Reunião Ordinária Pública da Diretoria Colegiada de 2026, aberta às 10h04 e encerrada às 12h29.",
+   "Pauta pública: item extrapauta 1.1 (informe), itens 2.1 a 2.5 (normativos, todos unânimes) e 4.5.2.2 (recurso, vista). Requerimentos de sigilo deliberados antes da pauta.",
+   "Itens 3.2.2.1, 3.3.2.1, 4.3.2.2 e 4.5.2.1 julgados em sessão reservada; demais itens por circuito deliberativo de 5 dias úteis.",
+   "Falas iniciais sobre suspensão cautelar da vacina da dengue do Butantan, ICH no Rio, selos de boas práticas regulatórias."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1.1 (extrapauta)",
+   "ts": "1:08:47",
+   "processo": "",
+   "interessado": "GGBIO / Gerência Geral de Produtos Biológicos",
+   "assunto": "Informe: nota técnica 60/2026 sobre intercambialidade entre produto biológico comparador e biossimilares (via de desenvolvimento por comparabilidade)",
+   "tema": [
+    "biossimilares",
+    "intercambialidade",
+    "registro de medicamentos biológicos",
+    "informe"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "informe apresentado, sem votação",
+   "resumo_voto": "Nota técnica 60/2026 atualiza o entendimento: a alternância entre biológico comparador e biossimilar, nas condições aprovadas em bula, não modifica de forma clinicamente significativa segurança, eficácia e imunogenicidade; planejamento e documentação das alternâncias são importantes para a farmacovigilância. Demais diretores apenas parabenizaram.",
+   "votos": []
+  },
+  {
+   "id": "3.2.2.1 (sigilo)",
+   "ts": "0:56:44",
+   "processo": "",
+   "interessado": "recorrente (empresa não identificada na legenda)",
+   "assunto": "Requerimento de sigilo no recurso contra infração sanitária (corpo estranho em medicamento injetável)",
+   "tema": [
+    "recursos administrativos",
+    "sigilo de julgamento",
+    "fiscalização e sanções (infração sanitária)",
+    "medicamento injetável"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "sigilo aprovado por maioria",
+   "resumo_voto": "Relator acata o pedido; Thiago Campos indefere por interesse público sanitário e princípio da publicidade (risco de classe, sem segredo industrial).",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, acata o pedido de sigilo",
+     "ts": "0:57:47",
+     "justificativa": "Relator; manifesta acatamento.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acata o pedido de sigilo",
+     "ts": "0:57:56",
+     "justificativa": "Acata os pedidos de sigilo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "diverge: indefere o sigilo",
+     "ts": "0:58:11",
+     "justificativa": "Caso de corpo estranho em injetável, risco grave; não vê segredo industrial; interesse público sanitário impõe máxima transparência e publicidade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "0:59:21",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator; declara aprovado",
+     "ts": "0:59:25",
+     "justificativa": "Presidente da sessão (inferido de mandatos.json: Diretor-Presidente desde 2025-08-29); vota por último e proclama o resultado.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.2.1 (sigilo)",
+   "ts": "0:59:25",
+   "processo": "",
+   "interessado": "recorrente (empresa não identificada na legenda)",
+   "assunto": "Requerimento de sigilo no recurso (alteração de local de fabricação sem anuência prévia, fabricação sem conclusão de validações de processo, penalidade)",
+   "tema": [
+    "recursos administrativos",
+    "sigilo de julgamento",
+    "fiscalização e sanções (infração sanitária)",
+    "boas práticas de fabricação"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "sigilo aprovado por maioria",
+   "resumo_voto": "Relatora acata sigilo; Thiago Campos indefere: matéria regulatória e sancionatória, sujeita à publicidade.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, acata o pedido de sigilo",
+     "ts": "0:59:55",
+     "justificativa": "Relatora acata o pedido.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:00:03",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "diverge: indefere o sigilo",
+     "ts": "1:00:05",
+     "justificativa": "Controvérsia envolve interpretação de normas sanitárias, validade de atos, prescrição e reincidência; matérias que devem observar o princípio da publicidade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:01:10",
+     "justificativa": "Segue a relatoria.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator; declara aprovado",
+     "ts": "1:01:12",
+     "justificativa": "Presidente da sessão (inferido de mandatos.json: Diretor-Presidente desde 2025-08-29); vota por último e proclama o resultado.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.3.2.2 (sigilo)",
+   "ts": "1:01:12",
+   "processo": "",
+   "interessado": "recorrente (empresa não identificada na legenda)",
+   "assunto": "Requerimento de sigilo no recurso (medidas sanitárias por irregularidades em inspeção; riscos de produtos no mercado)",
+   "tema": [
+    "recursos administrativos",
+    "sigilo de julgamento",
+    "fiscalização e sanções (infração sanitária)"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "sigilo aprovado por maioria",
+   "resumo_voto": "Relatora acata sigilo; Thiago Campos indefere por ausência de circunstâncias concretas que justifiquem mitigar a publicidade.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, acata o pedido de sigilo",
+     "ts": "1:01:33",
+     "justificativa": "Relatora acata o pedido.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:01:40",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "diverge: indefere o sigilo",
+     "ts": "1:01:46",
+     "justificativa": "Sigilo é excepcional e exige demonstração de circunstâncias concretas; controvérsia centrada na adequação das medidas sanitárias.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:02:34",
+     "justificativa": "Sigo o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator; declara aprovado",
+     "ts": "1:02:42",
+     "justificativa": "Presidente da sessão (inferido de mandatos.json: Diretor-Presidente desde 2025-08-29); vota por último e proclama o resultado.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.5.2.1 (sigilo)",
+   "ts": "1:03:11",
+   "processo": "",
+   "interessado": "recorrente (empresa não identificada na legenda)",
+   "assunto": "Requerimento de sigilo no recurso (inspeção de preparações magistrais estéticas, controles de qualidade)",
+   "tema": [
+    "recursos administrativos",
+    "sigilo de julgamento",
+    "farmácia de manipulação",
+    "fiscalização e sanções"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "sigilo aprovado por maioria",
+   "resumo_voto": "Relator favorável ao sigilo (também para 4.5.2.2 e 3.5.11.1); Thiago Campos indefere: LGPD pode ser tratada por tratamento específico de documentos sem sigilo do julgamento.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, favorável ao sigilo",
+     "ts": "1:03:11",
+     "justificativa": "Favorável ao julgamento em sigilo de 4.5.2.1.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "diverge: indefere o sigilo",
+     "ts": "1:05:34",
+     "justificativa": "Elementos (inspeção de preparações magistrais estéticas) não justificam sigilo excepcional; documentos com dados pessoais (LGPD) podem ter tratamento específico sem comprometer a publicidade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "1:06:31",
+     "justificativa": "Resposta não captada na legenda; maioria declarada e ela consultada nessa ordem; inferido.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator nos três itens",
+     "ts": "1:06:36",
+     "justificativa": "Declara acompanhar o relator nos três itens de sigilo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator; declara aprovado",
+     "ts": "1:06:41",
+     "justificativa": "Presidente da sessão (inferido de mandatos.json: Diretor-Presidente desde 2025-08-29); vota por último e proclama o resultado.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.5.11.1 (sigilo)",
+   "ts": "1:16:07",
+   "processo": "",
+   "interessado": "servidora (dados pessoais nos autos)",
+   "assunto": "Requerimento de sigilo por presença de dados pessoais de servidora (LGPD)",
+   "tema": [
+    "sigilo de julgamento",
+    "LGPD",
+    "recursos administrativos"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "sigilo aprovado por unanimidade",
+   "resumo_voto": "Relator pediu o sigilo com base na LGPD; todos acompanharam.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, favorável ao sigilo",
+     "ts": "1:03:11",
+     "justificativa": "Pede apreciação em sigilo pela presença de dados pessoais de servidora, com base na LGPD.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "1:16:34",
+     "justificativa": "Acompanha o relator pela fundamentação e preocupação com exposição de dados; autoria da fala inferida.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "1:17:27",
+     "justificativa": "Agradecido pelo voto pelo presidente; conteúdo não captado.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:17:38",
+     "justificativa": "Já havia acompanhado o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator; declara aprovado",
+     "ts": "1:17:42",
+     "justificativa": "Presidente da sessão (inferido de mandatos.json: Diretor-Presidente desde 2025-08-29); vota por último e proclama o resultado.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "1:18:00",
+   "processo": "",
+   "interessado": "GGFIS (Gerência Geral de Inspeção e Fiscalização Sanitária)",
+   "assunto": "Abertura de processo administrativo de regulação e proposta de IN para alterar a IN 292/2024 (autoridades reguladoras estrangeiras equivalentes; procedimento otimizado de análise/reliance para CBPF)",
+   "tema": [
+    "regulação normativa (instrução normativa)",
+    "confiança regulatória (reliance)",
+    "certificação de boas práticas de fabricação",
+    "inspeção sanitária",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dispensa de AIR e CP (baixo impacto); inclusão da Jordânia no anexo 1; autoridades descentralizadas; anexo 2 para reconhecimento mútuo (ainda sem autoridades); petição de procedimento otimizado vira aditamento ao processo de CBPF (art. 11).",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova (voto 176/2026)",
+     "ts": "1:25:00",
+     "justificativa": "Aprimoramento pontual: evita indeferimentos formais, acomoda autoridades descentralizadas, dá previsibilidade; PGF sem óbices; dispensa de AIR e CP por baixo impacto.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:38:50",
+     "justificativa": "Avanço de simplificação administrativa; segurança jurídica; o aditamento no art. 11 elimina indeferimentos por óbices formais.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "1:40:30",
+     "justificativa": "Confiança regulatória preserva autonomia técnica; ressalta que a convergência não é plenamente recíproca (anexo 2 vazio).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "1:44:49",
+     "justificativa": "Reliance moderna alinhada a boas práticas; fluidez e redução de prazos de CBPF, com efeito nos registros.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator; declara aprovado",
+     "ts": "1:47:26",
+     "justificativa": "Presidente da sessão (inferido de mandatos.json: Diretor-Presidente desde 2025-08-29); vota por último e proclama o resultado.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "1:49:33",
+   "processo": "",
+   "interessado": "GGALI/GGAL (Gerência Geral de Alimentos)",
+   "assunto": "Proposta de IN para alterar a IN 367/2025 (listas de constituintes, limites de uso e alegações para fórmulas infantis, nutrição enteral, dietoterápicas e alimentos de transição)",
+   "tema": [
+    "regulação normativa (instrução normativa)",
+    "alimentos para fins especiais",
+    "fórmulas infantis",
+    "atualização periódica"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 167/2026: novas fontes de 2'FL, LNT, DHA e probióticos (B. lactis, L. rhamnosus) com limites; baixo impacto, dispensa de AIR/CP; PGF regular.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova (voto 167/2026)",
+     "ts": "1:49:33",
+     "justificativa": "Atualização pontual, fundamentada em avaliações técnico-científicas, sem flexibilização indevida de padrões sanitários.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha a relatora",
+     "ts": "1:55:50",
+     "justificativa": "Amplia alternativas tecnológicas com segurança comprovada e precaução.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha a relatora",
+     "ts": "1:56:30",
+     "justificativa": "Atualização periódica (tema 3.35 da agenda 2026/2027) dá previsibilidade; diálogo com o setor.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha a relatora",
+     "ts": "1:59:12",
+     "justificativa": "Sigo na íntegra o voto da relatoria.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator; declara aprovado",
+     "ts": "1:59:18",
+     "justificativa": "Presidente da sessão (inferido de mandatos.json: Diretor-Presidente desde 2025-08-29); vota por último e proclama o resultado.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "2:00:14",
+   "processo": "",
+   "interessado": "GGAL",
+   "assunto": "Proposta de IN para alterar a IN 211/2023 (funções tecnológicas, limites e condições de uso de aditivos e coadjuvantes de tecnologia em alimentos)",
+   "tema": [
+    "regulação normativa (instrução normativa)",
+    "aditivos alimentares",
+    "atualização periódica"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 164/2026 (NT 28/2026): extensão de uso do etanol como carreador, neoesperidina em suplementos, gluconato ferroso em conservas, fosfatos em suplementos, ajustes editoriais; sem análise jurídica (minuta padronizada).",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova (voto 164/2026)",
+     "ts": "2:00:38",
+     "justificativa": "Atualização tecnicamente consistente, mantendo limites e restrições de uso.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha a relatora",
+     "ts": "2:05:59",
+     "justificativa": "Importância dos aditivos para estabilidade e conservação; consistência da instrução.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha a relatora",
+     "ts": "2:06:40",
+     "justificativa": "Acompanha na íntegra.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha a relatora",
+     "ts": "2:06:56",
+     "justificativa": "Sigo na íntegra o voto da relatoria.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator; declara aprovado",
+     "ts": "2:07:05",
+     "justificativa": "Presidente da sessão (inferido de mandatos.json: Diretor-Presidente desde 2025-08-29); vota por último e proclama o resultado.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "2:08:08",
+   "processo": "",
+   "interessado": "GGAL",
+   "assunto": "Proposta de IN para alterar a IN 28/2018 (constituintes, limites, alegações e rotulagem complementar de suplementos alimentares)",
+   "tema": [
+    "regulação normativa (instrução normativa)",
+    "suplementos alimentares",
+    "probióticos",
+    "atualização periódica"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 166/2026 (tema 3.30): cinco novos constituintes (incluindo três probióticos), ampliação de uso de um probiótico, correção do requisito de EPA e DHA de 1500 mg para 250 mg (NT 30/2026); advertências para populações sensíveis.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova (voto 166/2026)",
+     "ts": "2:08:30",
+     "justificativa": "Atualização com cautela regulatória; caráter saneador na correção de EPA/DHA.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha a relatora",
+     "ts": "2:12:39",
+     "justificativa": "Limita-se a parabenizar a equipe e acompanhar.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha a relatora",
+     "ts": "2:13:10",
+     "justificativa": "Acompanha na íntegra.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha a relatora",
+     "ts": "2:13:32",
+     "justificativa": "Acompanha na íntegra o voto da relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator; declara aprovado",
+     "ts": "2:13:50",
+     "justificativa": "Presidente da sessão (inferido de mandatos.json: Diretor-Presidente desde 2025-08-29); vota por último e proclama o resultado.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "ts": "2:14:04",
+   "processo": "",
+   "interessado": "GGCOS (Gerência Geral de Cosméticos e Saneantes)",
+   "assunto": "Duas propostas de RDC: lista de substâncias que cosméticos não devem conter exceto com restrições (Res. Mercosul GMC 6/2025) e alteração do anexo da RDC 529/2021 (lista de substâncias proibidas, Res. GMC 7/2025)",
+   "tema": [
+    "regulação normativa (RDC)",
+    "cosméticos e produtos de higiene pessoal",
+    "internalização de norma Mercosul",
+    "substâncias proibidas e restritas"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 77/2026: 13 novas substâncias proibidas, quatro excluídas (passam a restritas); prazo de 18 meses para butilfenil metilpropional (lilial) e liral; metil eugenol reclassificado como restrito; CP 1304 e 1305; PGF sem irregularidades.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova (voto 77/2026)",
+     "ts": "2:14:04",
+     "justificativa": "Harmonização com o Mercosul evita defasagem e barreiras comerciais e protege a saúde.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:26:15",
+     "justificativa": "Alinhamento regulatório com o Mercosul, previsibilidade ao setor e proteção da saúde.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "2:27:35",
+     "justificativa": "Acompanha na íntegra.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "2:27:49",
+     "justificativa": "Sigo na íntegra o voto da relatoria.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator; declara aprovado",
+     "ts": "2:27:54",
+     "justificativa": "Presidente da sessão (inferido de mandatos.json: Diretor-Presidente desde 2025-08-29); vota por último e proclama o resultado.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.5.2.2",
+   "ts": "2:28:56",
+   "processo": "(RE 885/2026 / circuito deliberativo 365/2026)",
+   "interessado": "Octalab Farmácia de Manipulação (Santo André/SP); sustentação oral da advogada Cláudia de Luca Mano",
+   "assunto": "Recurso contra a RE 885/2026 (apreensão e suspensão de manipulação, comércio e uso de tirzepatida); decisão sobre retirada do efeito suspensivo; retorno de vista de Thiago Campos",
+   "tema": [
+    "recursos administrativos",
+    "farmácia de manipulação",
+    "fiscalização e sanções (medida cautelar)",
+    "tirzepatida / análogos de GLP-1",
+    "efeito suspensivo",
+    "sustentação oral"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "vista concedida a Daniel Meirelles; julgamento adiado para próxima reunião",
+   "resumo_voto": "Relator (voto 85/2026) pela retirada do efeito suspensivo, mantido após a sustentação; Thiago Campos (retorno de vista, voto 128/2026) acompanha: indícios de produção em escala de 1500 a 6000 frascos, sem individualização, fornecedores sem AFE e risco em injetável; Daniela Marreco acompanha; Daniel Meirelles pede vista para checar prazos apontados pela advogada.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, mantém voto pela retirada do efeito suspensivo",
+     "ts": "2:38:13",
+     "justificativa": "Mantém o voto proferido na RDC 6 (circuito deliberativo), apesar da sustentação oral.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "voto-vista: acompanha o relator (retirada do efeito suspensivo)",
+     "ts": "2:38:40",
+     "justificativa": "Descaracterização da atividade magistral (lotes de 1500 a 6000 frascos, estoques e remessas a clínicas sem identificação de usuários), deficiências em área asséptica e fornecedores sem AFE; princípio da precaução; efeito suspensivo deveria ser exceção; contraditório preservado.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "2:44:03",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "pede vista",
+     "ts": "2:44:13",
+     "justificativa": "Verificar a questão dos prazos apontados pela advogada; retorno na próxima reunião.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "concede a vista",
+     "ts": "2:44:31",
+     "justificativa": "Presidente da sessão (inferido de mandatos.json); concede a vista; não vota.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "4.1.2.3",
+   "motivo": "Adiado para a próxima reunião pública em razão de solicitações da recorrente."
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: atribuído a Leandro Safatle (Diretor-Presidente desde 2025-08-29, mandatos.json), confiança media.",
+  "O diretor 'Daniel Pereira' da legenda e do cerimonial foi mapeado a Daniel Meirelles (cargo e nome citados pelo relator da IN 292 como Daniel Meireles); rótulos de falantes automáticos aparecem trocados (ex.: Alex Campos, Alessandra Soares), ignorados. Alessandra Soares não identificada como diretora aqui: é a fala da secretária-geral Kenia Lucas.",
+  "Itens sigilosos (3.2.2.1, 3.3.2.1, 4.3.2.2, 4.5.2.1, 3.5.11.1): só a deliberação do sigilo está no vídeo; mérito em sessão reservada. Relator do sigilo inferido pela ordem de consulta.",
+  "Votos de Daniela Marreco em 4.5.2.1 e Thiago Campos/Daniela em 3.5.11.1 não captados com clareza; inferidos pelo resultado declarado.",
+  "Legenda automática: nomes de empresa, números de processo e valores podem estar errados."
+ ]
+}

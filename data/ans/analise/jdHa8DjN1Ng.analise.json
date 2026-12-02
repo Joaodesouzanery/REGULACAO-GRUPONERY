@@ -1,0 +1,33 @@
+{
+ "meta": {"video_id": "jdHa8DjN1Ng", "fonte": "legenda automática do YouTube; falantes pouco identificados; ts = tempo do vídeo", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "12ª extraordinária", "data": "2025-09-03", "formato": "presencial",
+  "presidente_da_sessao": "Wadih Damous (Diretor-Presidente; inferido por mandatos.json)",
+  "diretores_presentes": ["Wadih Damous", "Jorge Aquino", "Lenise Secchin", "Maurício Nunes", "Eliane Medeiros"],
+  "ausentes": [],
+  "observacoes": ["Pauta única: designação da diretora recém-empossada Lenise Secchin para a diretoria DIPRO (Diretoria de Normas e Habilitação dos Produtos).", "Sessão curta (cerca de 11 minutos); cumprimentos formais adiados para a próxima reunião ordinária."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:02:41",
+   "processo": "", "interessado": "Diretoria Colegiada da ANS",
+   "assunto": "Designação da diretora Lenise Secchin, recém-empossada, para a diretoria DIPRO (Normas e Habilitação dos Produtos)",
+   "tema": ["institucional", "designação de diretoria"],
+   "relator": "Wadih Damous", "resultado": "aprovada a designação (votos favoráveis dos que se manifestaram; sem divergência)",
+   "resumo_voto": "Presidente abre a sessão e colhe os votos dos diretores sobre a designação de Lenise Secchin para a DIPRO; todos os que votaram são favoráveis.",
+   "votos": [
+    {"diretor": "Jorge Aquino", "voto": "vota pela designação da diretora Lenise Secchin para a Dipro", "ts": "0:03:51", "justificativa": "boas-vindas à colega; expectativa de bom trabalho sob a presidência atual", "confianca": "alta"},
+    {"diretor": "não identificado", "voto": "vota pela designação da diretora Lenise na diretoria de normas e habilitação dos produtos", "ts": "0:05:53", "justificativa": "desejou sucesso à nova diretora", "confianca": "baixa"},
+    {"diretor": "Lenise Secchin", "voto": "acompanha a própria designação para a DIPRO", "ts": "0:06:51", "justificativa": "agradece a recepção; destaca a colaboração de todos para uma saúde suplementar que entregue o que o cidadão precisa", "confianca": "media"},
+    {"diretor": "Wadih Damous", "voto": "aprova a designação", "ts": "0:07:51", "justificativa": "boas-vindas; missão da cidadania e da lei; quadro técnico qualificado", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não nomeia a diretora Lenise Secchin corretamente (aparece como Denise Marcelo Nelo Ferrinho, Elenisa Sequim, Lice); identificada pelo contexto da DIPRO e por mandatos.json (posse 2025-09-02).",
+  "Presidente não nomeado: atribuído a Wadih Damous (Diretor-Presidente desde 2025-09-02 em mandatos.json), confiança media.",
+  "Voto do 0:05:53 sem falante identificado (Eliane Medeiros ou Maurício Nunes, ambos citados como presentes); Eliane Medeiros e Maurício Nunes não têm voto distinguível na legenda.",
+  "Falas finais (0:10:11 a 0:10:56) truncadas/ruins; legenda diz 12ª reunião ordinária por engano."
+ ]
+}

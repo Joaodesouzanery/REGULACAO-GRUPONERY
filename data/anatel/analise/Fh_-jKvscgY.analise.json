@@ -1,0 +1,107 @@
+{
+ "meta": {"video_id": "Fh_-jKvscgY", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (vídeos institucionais até ~0:15:20; sessão começa ~0:15:26); ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "951",
+  "data": "2026-03-12",
+  "formato": "híbrido (presencial e virtual)",
+  "presidente_da_sessao": "Baigorri (Presidente)",
+  "diretores_presentes": ["Baigorri", "Alexandre Freire", "Edson Holanda", "Octavio Pieranti"],
+  "ausentes": ["Nilo Pasquali (em férias; convocado como substituto, segundo o presidente)"],
+  "observacoes": [
+   "Reunião ordinária 951 de 12/03/2026; ata da 950 (12/02/2026) submetida sem comentários.",
+   "Presidente agradece Cristiana Camarate (encerrou interinidade) e o corregedor Silvio Andrade (fim de mandato). Próxima reunião: 09/04/2026.",
+   "Itens 1 a 6, 8 a 10, 12, 14, 16 a 18, 20 e 21 e pedidos de vista 1 a 9 e 12 aprovados por unanimidade em bloco, sem discussão; destaques: 11, 13, 19, pedidos de vista 10 e 11 (apregoados juntos); retiradas: itens 7 e 15 e pedido de vista 13.",
+   "Em 3 itens destacados (11, 13 e 19) houve pedido de vista; só o pedido de vista 10/11 (TIM, tráfego involuntário) foi decidido, por 3 votos a 1 nesta sessão."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta-1", "ts": "0:18:48", "processo": "", "interessado": "Conselho Diretor / RNP / Gered",
+   "assunto": "Extrapauta do conselheiro Pieranti: boas-vindas a Nilo Pasquali e agradecimento a Cristiana Camarate; resultado das obrigações de fazer (universidades e institutos federais, lista de 118 para 195 unidades); apresentação dos resultados do Gered (desligamento da TV analógica, TV 3.0) e prorrogação até 2027",
+   "tema": ["informe / extrapauta", "obrigações de fazer", "conectividade de universidades (RNP)", "radiodifusão / TV digital e TV 3.0", "Gered"],
+   "relator": "Octavio Pieranti", "resultado": "informe, sem deliberação",
+   "resumo_voto": "Pieranti apresenta números do Gered (mais de 14 mil canais analógicos desligados, 20 mil digitais, 5.570 municípios) e o acréscimo de 77 unidades à lista de 195 elegíveis às obrigações de fazer.",
+   "votos": []
+  },
+  {
+   "id": "extrapauta-2", "ts": "0:28:57", "processo": "", "interessado": "Gabinete do conselheiro Edson Holanda / Gaesp (Brasil Antenado)",
+   "assunto": "Extrapauta do conselheiro Holanda: homenagem às mulheres do gabinete (Dia da Mulher) e apresentação do projeto Brasil Antenado",
+   "tema": ["informe / extrapauta", "inclusão digital", "radiodifusão"],
+   "relator": "Edson Holanda", "resultado": "informe, sem deliberação",
+   "resumo_voto": "Holanda homenageia a equipe do gabinete; o presidente elogia o projeto Brasil Antenado, importante para a região Norte.",
+   "votos": []
+  },
+  {
+   "id": "bloco-unanimidade", "ts": "0:35:57", "processo": "", "interessado": "vários",
+   "assunto": "Itens aprovados por unanimidade em bloco: pauta Freire itens 1 a 6; pauta Pieranti itens 8 a 10, 12 e 14; pauta Holanda itens 16 a 18, 20 e 21; pedidos de vista 1 a 9 e 12 (prorrogação de prazo de vista por 120 dias)",
+   "tema": ["aprovação em bloco", "pedido de vista (prorrogação de prazo)"],
+   "relator": "vários", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Matérias anunciadas pela secretária sem discussão; teor não declarado na sessão.",
+   "votos": []
+  },
+  {
+   "id": "11", "ts": "0:36:36", "processo": "535540017592020 (conforme legenda)", "interessado": "Max Telecomunicações Ltda.",
+   "assunto": "Recurso contra despacho decisório 333/2025 da Superintendência de Controle de Obrigações, que reconheceu a procedência de lançamentos de créditos tributários do Fust (CIDE FUST)",
+   "tema": ["recursos administrativos", "Fust / créditos tributários", "fiscalização e sanções"],
+   "relator": "Octavio Pieranti", "resultado": "pedido de vista (Alexandre Freire)",
+   "resumo_voto": "Relator propôs conhecer e negar provimento: fato gerador ocorreu e a decisão apurou corretamente os valores. Freire pediu vista.",
+   "votos": [
+    {"diretor": "Octavio Pieranti", "voto": "relator, conhece e nega provimento", "ts": "0:37:08", "justificativa": "verificou-se a ocorrência do fato gerador da CIDE FUST e a decisão recorrida apurou corretamente valores devidos ao erário", "confianca": "alta"},
+    {"diretor": "Alexandre Freire", "voto": "pede vista", "ts": "0:37:29", "justificativa": "peço vênia ao relator", "confianca": "alta"},
+    {"diretor": "Baigorri", "voto": "concede o pedido de vista", "ts": "0:37:33", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "13", "ts": "0:37:43", "processo": "535001034682025 (conforme legenda)", "interessado": "Agência (proposta interna)",
+   "assunto": "Proposta de consulta pública para criar o Comitê de Implementação de Políticas Públicas (CIPP), transformando em comitê permanente o grupo de trabalho existente",
+   "tema": ["regulação normativa (consulta pública)", "institucional", "políticas públicas"],
+   "relator": "Octavio Pieranti", "resultado": "pedido de vista (Edson Holanda)",
+   "resumo_voto": "Relator apresentou resultados do GT e a proposta; Freire elogiou a iniciativa; Holanda pediu vista.",
+   "votos": [
+    {"diretor": "Octavio Pieranti", "voto": "relator, propõe consulta pública", "ts": "0:38:00", "justificativa": "apresentou resultados do GT e a proposta de comitê permanente", "confianca": "alta"},
+    {"diretor": "Alexandre Freire", "voto": "acompanha o relator", "ts": "0:47:51", "justificativa": "iniciativa virtuosa focada em avaliação e divulgação de políticas públicas; espaço de produção de direito administrativo informacional", "confianca": "alta"},
+    {"diretor": "Edson Holanda", "voto": "pede vista", "ts": "0:51:33", "confianca": "alta"},
+    {"diretor": "Baigorri", "voto": "acompanha o relator; concede vista", "ts": "0:51:36", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "19", "ts": "0:51:47", "processo": "53560055742020 (conforme legenda)", "interessado": "Videomar Rede Nordeste S.A.",
+   "assunto": "Recurso contra despacho decisório 314/2025 (Superintendência de Controle de Obrigações) que reconheceu a procedência de lançamentos de créditos tributários do Fust, exercício 2019",
+   "tema": ["recursos administrativos", "Fust / créditos tributários", "fiscalização e sanções"],
+   "relator": "Edson Holanda", "resultado": "pedido de vista (Alexandre Freire)",
+   "resumo_voto": "Relator expôs o recurso (anulação do lançamento por vícios formais e suspensão da exigibilidade); Freire pediu vista.",
+   "votos": [
+    {"diretor": "Edson Holanda", "voto": "relator", "ts": "0:52:20", "justificativa": "instrução transcorreu conforme o Decreto 70.235; voto de mérito não captado integralmente na leitura", "confianca": "media"},
+    {"diretor": "Alexandre Freire", "voto": "pede vista", "ts": "0:54:00", "confianca": "media"},
+    {"diretor": "Baigorri", "voto": "concede o pedido de vista", "ts": "0:54:04", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "PV-10/11", "ts": "0:54:13", "processo": "53500075536/2021 e 53500055783/2018 (conforme legenda)", "interessado": "TIM S.A.",
+   "assunto": "Recursos contra despachos decisórios 291/2025 e 428/2022 que aplicaram multas por descumprimento do RGC (cobrança de tráfego de dados móveis involuntário, fenômeno «quat off» / LTE); pedidos de vista 10 e 11 julgados em conjunto",
+   "tema": ["recursos administrativos", "fiscalização e sanções (multa)", "direitos do consumidor (RGC)", "dados móveis / cobrança indevida", "ressarcimento"],
+   "relator": "Alexandre Freire", "resultado": "provido (descaracterização das infrações), voto de qualidade/desempate do presidente",
+   "resumo_voto": "Relator: dar provimento e descaracterizar as infrações. Pieranti (vista) divergiu: culpa exclusiva de terceiros não afasta a infração. Holanda divergiu parcialmente: afasta a multa mas não enfrenta o dever de ressarcimento, que tramita em processo próprio. Presidente desempata com o relator.",
+   "votos": [
+    {"diretor": "Edson Holanda", "voto": "diverge parcialmente (afasta a multa, não enfrenta o ressarcimento)", "ts": "0:55:05", "justificativa": "fenômeno ligado à arquitetura LTE/3GPP, sem prova de autoria da TIM, afasta a sanção; ressarcimento corre em processo autônomo na superintendência e julgá-lo aqui seria avocação (ultra/extra petita)", "tom": "técnico, conciliador", "confianca": "alta"},
+    {"diretor": "Alexandre Freire", "voto": "relator, mantém voto: conhece e dá provimento", "ts": "1:02:30", "justificativa": "reafirma os pressupostos fáticos e jurídicos do voto de descaracterização das infrações", "confianca": "alta"},
+    {"diretor": "Octavio Pieranti", "voto": "diverge (voto-vista, mantém posição)", "ts": "1:17:13", "justificativa": "não é possível descaracterizar a infração por culpa exclusiva de terceiros: aparelhos não se conectam sozinhos à rede; prestadora não adotou medidas de contorno nem alertou clientes por mais de 5 anos (1.850 dias)", "confianca": "alta"},
+    {"diretor": "Baigorri", "voto": "acompanha o relator (desempate)", "ts": "1:20:17", "justificativa": "após o debate, todos mantiveram posição; conhece o recurso e dá provimento para descaracterizar as infrações", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [
+  {"item": "Item 7 da pauta do conselheiro Alexandre Freire (destaque para retirada de pauta)", "relator": "Alexandre Freire", "motivo": "retirada de pauta a pedido do gabinete; assunto não identificado", "ts": "0:35:04"},
+  {"item": "Item 15 da pauta do conselheiro Edson Holanda (retirada de pauta)", "relator": "Edson Holanda", "motivo": "retirada de pauta a pedido do gabinete; assunto não identificado", "ts": "0:35:04"},
+  {"item": "Pedido de vista 13 (retirada de pauta)", "relator": "não identificado", "motivo": "solicitada retirada de pauta", "ts": "0:35:04"}
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo e nomes distorcidos («Edson Olinda/Olanda» = Edson Holanda; «Otávio Perante» = Pieranti).",
+  "Os primeiros ~15 minutos são vídeos institucionais (25 anos da Anatel, dicas de segurança), sem deliberação.",
+  "Presidente da sessão não é nomeado de forma explícita na legenda; atribuído a Baigorri (Presidente desde 13/04/2022 em mandatos.json), confiança media.",
+  "Itens do bloco unânime (1 a 6, 8 a 10, 12, 14, 16 a 18, 20, 21 e vistas 1 a 9 e 12) não têm assunto nem processo identificados na sessão; não detalhados.",
+  "No PV-10/11 o conselheiro Vicente Aquino votou em reunião anterior (acompanhando o relator, segundo o presidente) e não estava presente; Pieranti já havia votado como autor do voto-vista. Votos de Vicente e a contagem final não aparecem nesta sessão.",
+  "Nilo Pasquali citado como substituto em férias; sem voto nesta reunião.",
+  "Ts de votos de seguidores/presidente aproximados; ts de pedido de vista de Freire no item 19 (0:54:00) estimado."
+ ]
+}

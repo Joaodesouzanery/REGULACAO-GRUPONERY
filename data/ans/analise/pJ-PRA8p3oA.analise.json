@@ -1,0 +1,72 @@
+{
+  "meta": {"video_id": "pJ-PRA8p3oA", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:10:41); ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "14ª Reunião Extraordinária", "data": "2025-11-25", "formato": "videoconferência/híbrido (não confirmado)",
+    "presidente_da_sessao": "Wadih Damous (Diretor-Presidente, inferido por mandatos.json)",
+    "diretores_presentes": ["Wadih Damous", "Lenise Secchin", "Carla Soares"],
+    "ausentes": [],
+    "observacoes": ["4 itens, todos aprovados por unanimidade; sessão de ≈ 1 hora.", "Itens 1 a 3 sob relatoria de Lenise Secchin (DIPRO); item 4 relatado pelo Diretor-Presidente.", "Encerramento cita próxima reunião no dia 5 (dezembro)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:10:41",
+      "processo": "33910.006470/2024-59", "interessado": "DIPRO / COSAÚDE",
+      "assunto": "Atualização do Rol de Procedimentos e Eventos em Saúde: nota técnica de recomendação preliminar das UAT 76 e 77 (anti-beta 2 glicoproteína 1 IgG/IgM para trombofilia em gestantes; RT-PCR quantitativo para leucemia mieloide crônica e leucemia linfoblástica aguda); consulta pública de 20 dias (4 a 23/12)",
+      "tema": ["rol de procedimentos", "regulação normativa (RN, consulta pública)", "incorporação de tecnologias", "planos de saúde"],
+      "relator": "Lenise Secchin", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Acolhe a nota técnica 33/2025; aprova a nota de impacto regulatório (art. 7º §2º, Decreto 10.411), a minuta de RN que altera a RN 465 para as UAT 76 e 77 e a consulta pública por 20 dias, com exclusão do prazo de 7 dias previsto na RN.",
+      "votos": [
+        {"diretor": "Lenise Secchin", "voto": "relatora, aprova", "ts": "0:19:16", "justificativa": "tecnologias do grupo anterior à MP 1067/2021 tratadas como demanda interna; impacto orçamentário estimado de R$ 121 mil a R$ 587 mil ao ano (UAT 76) e cerca de R$ 3,1 milhões médios ao ano (UAT 77)", "confianca": "alta"},
+        {"diretor": "Carla Soares", "voto": "acompanha integralmente a relatora", "ts": "0:20:43", "confianca": "alta"},
+        {"diretor": "Wadih Damous", "voto": "acompanha integralmente a relatora", "ts": "0:20:53", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:21:17",
+      "processo": "33910/2025-91", "interessado": "DIPRO / COSAÚDE (proponentes das UAT 160 e 166)",
+      "assunto": "Recomendação final no Rol: UAT 160 (implante de válvula aórtica transcateter, TAVI, para baixo risco cirúrgico) e UAT 166 (dupilumabe para DPOC grave com eosinofilia), com versão final da RN",
+      "tema": ["rol de procedimentos", "incorporação de tecnologias", "medicamento / termo de compromisso de desconto", "regulação normativa (RN)", "planos de saúde"],
+      "relator": "Lenise Secchin", "resultado": "aprovado por unanimidade: UAT 160 não incorporada (desfavorável); UAT 166 incorporada (favorável)",
+      "resumo_voto": "UAT 160 mantida desfavorável por incertezas (durabilidade das válvulas, conduta após falha, eficácia e segurança a longo prazo), com nova análise como demanda interna. UAT 166 revertida para favorável, restrita a DPOC grave (GOLD 3) com diretriz de utilização, com base em desconto oferecido pelo proponente (5% no valor e 10% comercial) via termo de compromisso inédito e pedido à CMED; impacto estimado em cerca de R$ 98 milhões ao ano.",
+      "votos": [
+        {"diretor": "Lenise Secchin", "voto": "relatora, acolhe a nota técnica 47: UAT 160 desfavorável, UAT 166 favorável", "ts": "0:37:05", "justificativa": "necessidade de saúde não atendida em DPOC grave, população reduzida, desconto pactuado em termo de compromisso; incerteza clínica na UAT 160", "confianca": "alta"},
+        {"diretor": "Carla Soares", "voto": "acompanha integralmente a relatora", "ts": "0:41:58", "justificativa": "parabeniza a equipe; vê na negociação de preço um novo rumo do processo de incorporação, agora com segurança jurídica e técnica", "confianca": "alta"},
+        {"diretor": "Wadih Damous", "voto": "acompanha integralmente a relatora", "ts": "0:43:34", "justificativa": "associa-se aos cumprimentos; declara UAT 160 rejeitada e UAT 166 acolhida", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:44:09",
+      "processo": "33910.006079/2025-90 (legenda: 33910 006 79/2005 90)", "interessado": "DIPRO / CONITEC",
+      "assunto": "Atualização do Rol com tecnologias recomendadas pela CONITEC (incorporação automática, Lei 14.307, art. 10 §10 da Lei 9.656): larotrectinibe e teste de mutação NTRK, detecção de antígeno de histoplasma na urina, ajuste da DUT 124 (nirsevimabe/VSR); sem providência para os relatórios 1034, 1035, 1038, 1039, 1045 e postergação do 1040 (rituximabe)",
+      "tema": ["rol de procedimentos", "incorporação automática CONITEC", "regulação normativa (RN 465, anexos 1 e 2)", "planos de saúde", "oncologia pediátrica"],
+      "relator": "Lenise Secchin", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Acolhe a nota técnica 43/2025; dispensa AIR (art. 4º, II, Decreto 10.411), análise de impacto orçamentário e participação social por comando legal; não incorpora os relatórios sem providência; aprova a RN que altera os anexos 1 e 2 da RN 465 (DUT 64, nova DUT 172 NTRK, detecção de antígeno histoplasma urina, DUT 124).",
+      "votos": [
+        {"diretor": "Lenise Secchin", "voto": "relatora, aprova", "ts": "0:56:01", "justificativa": "incorporação automática em até 60 dias por força de lei; agradece à equipe da DIPRO e a Carla Soares, que participou como diretora adjunta", "confianca": "media"},
+        {"diretor": "Carla Soares", "voto": "acompanha integralmente a relatora", "ts": "1:00:50", "confianca": "media"},
+        {"diretor": "Wadih Damous", "voto": "acompanha a relatora", "ts": "1:01:35", "justificativa": "aprovam-se inovações que melhoram a realidade dos beneficiários; parabeniza a equipe", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4", "ts": "1:02:30",
+      "processo": "não informado na transcrição", "interessado": "SESI (Serviço Social da Indústria) / DIDES / PRESI",
+      "assunto": "Celebração de acordo de cooperação técnica entre a ANS e o SESI (intercâmbio de informações sobre saúde do trabalhador, transparência e qualidade da atenção no setor)",
+      "tema": ["acordo de cooperação técnica", "institucional", "planos coletivos empresariais", "transparência"],
+      "relator": "Wadih Damous", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Novo acordo substitui o anterior encerrado; reduz assimetria de informação com contratantes de planos coletivos; fundamentado em notas técnicas e no parecer PROGE 0095/2025, cujas observações foram acatadas.",
+      "votos": [
+        {"diretor": "Wadih Damous", "voto": "relator, aprova a celebração do acordo", "ts": "1:02:30", "justificativa": "contratantes de planos coletivos sem canal com a ANS; iniciativa já adotada com a ABRH e espaço do contratante no site", "confianca": "media"},
+        {"diretor": "Lenise Secchin", "voto": "acompanha integralmente o voto do presidente", "ts": "1:09:05", "justificativa": "cerca de 80% do setor são contratos coletivos; diálogo com os contratantes é essencial", "confianca": "media"},
+        {"diretor": "Carla Soares", "voto": "acompanha integralmente o voto do presidente", "ts": "1:09:47", "justificativa": "renova experiência bem-sucedida do acordo anterior", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não é nomeado na legenda; atribuído a Wadih Damous (Diretor-Presidente desde 2025-09-02 em mandatos.json), confiança media.",
+    "A legenda rotula erradamente algumas falas como {Carla Soares}; no item 3 a fala das 0:56:01 é da relatora Lenise Secchin. Lenise aparece grafada como Lení/Lenise Sequim/Barcelos de Melo (legenda).",
+    "O diretor que vota por último é inferido como o presidente; ts dos votos de quem só acompanha são aproximados.",
+    "Número do processo do item 4 não é legível; número do item 3 (33910.006079/2025-90) é reconstruído da legenda e incerto.",
+    "Valores, siglas (UAT, TAVI) e nomes de medicamentos vêm da legenda automática e podem estar errados."
+  ]
+}

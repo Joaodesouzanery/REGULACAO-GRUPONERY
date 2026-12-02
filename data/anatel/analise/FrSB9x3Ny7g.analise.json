@@ -1,0 +1,1428 @@
+{
+ "meta": {
+  "video_id": "FrSB9x3Ny7g",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "950",
+  "data": "2026-02-12",
+  "formato": "presencial/híbrida (Brasília)",
+  "presidente_da_sessao": "Baigorri (Presidente; inferido por mandatos.json)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Alexandre Freire",
+   "Octavio Pieranti",
+   "Edson Holanda",
+   "Cristiana Camarate"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária com cerca de 75 itens; inversão de pauta para manifestações orais (itens 6 e 44).",
+   "Extra pauta: Pieranti (precarização do trabalho, art. 43 Res. 777/2025; fim da TV analógica e GIRED), Cristiana (consensualidade e mediação), Freire (obrigações de fazer; revisitar termo de consensualidade da Oi).",
+   "ODFs de conectividade em universidades públicas (RNP): TIM, Telefônica e Sky aprovadas por unanimidade; Telefônica e Claro nos itens vista 2 e 3."
+  ]
+ },
+ "itens": [
+  {
+   "id": "6",
+   "ts": "0:44:39",
+   "processo": "53500.158/2023 (legenda)",
+   "interessado": "recorrente não identificado na legenda (taxa de fiscalização de funcionamento, Minas Gerais)",
+   "assunto": "Recurso voluntário contra despacho decisório 338/2024 (gerência regional de MG) sobre lançamento de créditos da TFF, com multa de mora; sustentação oral do procurador Guilherme Picinin",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "TFF / taxa de fiscalização",
+    "processo administrativo fiscal"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado por unanimidade: conhece e nega provimento",
+   "resumo_voto": "Recurso conhecido e desprovido: extinção parcial do PAF quanto a matéria judicializada (art. 38 par. único Lei 6.830/80, art. 52 Lei 9.784/99, enunciado 1 CAF); lançamento sem nulidade; multa de mora é interrompida, não cancelada, durante liminar (art. 63 par. 2 Lei 9.430/96); PFE opinou pelo desprovimento.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:48:32",
+     "justificativa": "sem nulidade por falta de fundamentação ou segregação de valores; liminar interrompe a multa de mora (art. 63 §2º Lei 9.430/96); mérito da TFF judicializado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator",
+     "ts": "0:56:39",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator",
+     "ts": "0:56:49",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator",
+     "ts": "0:56:52",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "0:57:22",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "44",
+   "ts": "0:57:40",
+   "processo": "53500.008897/2025 (legenda: 5350080 897/2025)",
+   "interessado": "Conselho Digital do Brasil, Mercado Livre (ebazar.com.br), Câmara Brasileira da Economia Digital, Associação Brasileira de Data Center",
+   "assunto": "Pedidos de anulação de ato normativo e suspensão cautelar contra o acórdão 184/2025 que aprovou a Resolução 780/2025 (marketplaces e data centers na certificação de produtos); manifestação oral da Dra. Thais Gentil (ABDC)",
+   "tema": [
+    "regulação normativa (resolução)",
+    "marketplaces",
+    "data centers",
+    "infraestrutura crítica",
+    "homologação de produtos",
+    "anulação de ato normativo"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "aprovado por unanimidade nos termos do relator (indefere anulações e suspensão cautelar; declara data centers de redes de telecom infraestruturas críticas; suspende de ofício a exigibilidade do art. 6º da Res. 780/2025 até reexame)",
+   "resumo_voto": "Relator indefere os pedidos de anulação e a cautelar, rejeita ingresso da Brascom como terceira interessada, recebe a petição da Câmara Inet como pedido de anulação e indefere; declara data centers integrantes de redes de telecom infraestruturas críticas; por precaução, suspende de ofício o art. 6º da Res. 780/2025 até reexame (MP 1.318/2025, CP 48/2025).",
+   "votos": [
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, indefere anulações; suspende de ofício art. 6º",
+     "ts": "1:11:33",
+     "justificativa": "competência da Anatel por impacto na rede; marketplaces respondem por venda de produtos não homologados; fatos novos (MP 1.318/2025, CP 48/2025) justificam suspensão precaucional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:21:17",
+     "justificativa": "elogia o diálogo entre gabinetes e a solução ponderada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:23:06",
+     "justificativa": "regulação como calibre, não binária; competência por impacto e função (marketplace, data center)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:26:59",
+     "justificativa": "gesto de diálogo institucional; espera manifestação na consulta pública",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:27:59",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "45",
+   "ts": "0:58:31",
+   "processo": "petição da Câmara Inet (legenda sem número)",
+   "interessado": "Câmara Brasileira da Economia Digital (Câmara Inet); Conexis Brasil Digital; Brascom",
+   "assunto": "Petição da Câmara Inet contra a Res. 780/2025 apresentada como recurso com efeito suspensivo; pedido da Conexis de prorrogar por 60 dias o prazo do art. 85 §1º; ingresso da Brascom como terceira interessada (apreciado em conjunto com o item 44)",
+   "tema": [
+    "regulação normativa (resolução)",
+    "data centers",
+    "marketplaces",
+    "anulação de ato normativo"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "aprovado por unanimidade: petição não conhecida como recurso, recebida como pedido de anulação e indeferida; pedido da Conexis prejudicado por perda de objeto; ingresso da Brascom indeferido",
+   "resumo_voto": "Intempestividade do recurso (prazo de 10 dias) e descabimento contra ato normativo; petição recebida como pedido de anulação e indeferida; pedido de prorrogação da Conexis perde objeto diante da CP 48/2025.",
+   "votos": [
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator",
+     "ts": "1:11:33",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator",
+     "ts": "1:21:17",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator",
+     "ts": "1:23:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha integralmente o relator nos dois processos",
+     "ts": "1:26:59",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "1:27:59",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista 1",
+   "ts": "1:27:59",
+   "processo": "53500.252125 (legenda: 53500252125)",
+   "interessado": "Anatel (superintendência de planejamento e regulamentação)",
+   "assunto": "Proposta de consulta pública da minuta de edital de licitação de radiofrequências nas faixas de 850 MHz, 2,3 GHz, 2,5 GHz e 3,5 GHz (item 6 da agenda regulatória); pedido de vista de Alexandre Freire na 946ª reunião",
+   "tema": [
+    "leilão / licitação de espectro",
+    "radiofrequência 850 MHz, 2,3, 2,5 e 3,5 GHz",
+    "consulta pública",
+    "competição no SMP",
+    "Oi"
+   ],
+   "relator": "Vicente Aquino (ex-conselheiro; relatoria original)",
+   "resultado": "deliberação convertida em diligência",
+   "resumo_voto": "Freire elogia o voto de Aquino mas pede esclarecimentos: qual porção da subfaixa de 850 MHz para condicionantes, risco de descontinuidade do SMP se nova entrante adquirir lotes ocupados, manutenção da priorização de localidades atendidas só pela Oi; propõe diligência à SPR (arts. 19 e 20 do RI). Sem oposição.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: converte em diligência",
+     "ts": "1:27:59",
+     "justificativa": "pontos sensíveis demandam informações complementares da SPR; decisão tem de ser segura, proporcional e alinhada ao interesse público",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "sem oposição à conversão em diligência",
+     "ts": "1:35:38",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "sem oposição; promulga a conversão em diligência",
+     "ts": "1:35:38",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "26",
+   "ts": "1:35:54",
+   "processo": "53500.487215 (legenda: 53500487215)",
+   "interessado": "Cabo Serviços de Telecomunicações Ltda.",
+   "assunto": "Recurso contra lançamento de contribuição ao FUST (apregoado em conjunto com o item 27)",
+   "tema": [
+    "recursos administrativos",
+    "contribuição FUST",
+    "fiscalização e sanções"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "vista concedida a Alexandre Freire",
+   "resumo_voto": "Relator propõe conhecer e negar provimento: fato gerador do FUST ocorreu e a decisão apurou corretamente os valores. Freire sinalizou vista.",
+   "votos": [
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:36:33",
+     "justificativa": "fato gerador do FUST ocorrido; valores apurados corretamente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "pede vista",
+     "ts": "1:36:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede a vista",
+     "ts": "1:36:54",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "27",
+   "ts": "1:35:54",
+   "processo": "53501676/26 (legenda)",
+   "interessado": "BIC do Brasil Soluções em Tecnologia Ltda. (nome pela legenda)",
+   "assunto": "Recurso contra lançamento de contribuição ao FUST (apregoado em conjunto com o item 26)",
+   "tema": [
+    "recursos administrativos",
+    "contribuição FUST",
+    "fiscalização e sanções"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "vista concedida a Alexandre Freire",
+   "resumo_voto": "Relator propõe conhecer e negar provimento: fato gerador do FUST ocorreu e a decisão apurou corretamente os valores. Freire sinalizou vista.",
+   "votos": [
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:36:33",
+     "justificativa": "fato gerador do FUST ocorrido; valores apurados corretamente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "pede vista",
+     "ts": "1:36:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede a vista",
+     "ts": "1:36:54",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "38",
+   "ts": "1:37:51",
+   "processo": "53500.076795/2024 (legenda: 5350076795 2024)",
+   "interessado": "Unifique Telecomunicações S.A., Liga Telecomunicações S.A. e Sercomtel S.A. Telecomunicações",
+   "assunto": "Recurso contra o despacho decisório 130/2024 (superintendência de competição) que não homologou contrato de credenciamento de MVNO em áreas em que a recorrente já tem autorização própria de SMP",
+   "tema": [
+    "MVNO / rede virtual",
+    "SMP",
+    "competição",
+    "recursos administrativos"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "vista concedida ao presidente (Baigorri)",
+   "resumo_voto": "Relator propõe conhecer e negar provimento: sobreposição de autorização própria e atuação virtual na mesma área enfraquece incentivos à infraestrutura e distorce a concorrência; contrato não é provisório (12 meses com renovação automática); roaming/exploração industrial é o instrumento adequado.",
+   "votos": [
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:37:51",
+     "justificativa": "sobreposição enfraquece investimento em infraestrutura e isonomia entre regionais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista",
+     "ts": "1:39:31",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "vista 2",
+   "ts": "1:39:41",
+   "processo": "53500.282219/2019 (legenda: 535002822/219)",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso contra o despacho decisório 55/2024 da SCO (advertência e multa por descumprimento do RGC e do CDC); vista de Otávio Pieranti na 948ª reunião",
+   "tema": [
+    "fiscalização e sanções",
+    "RGC / direitos do consumidor",
+    "obrigação de fazer (ODF)",
+    "acordo de investimento",
+    "conectividade de universidades (RNP)"
+   ],
+   "relator": "Vicente Aquino (ex-conselheiro; relatoria original)",
+   "resultado": "vista concedida a Edson Holanda",
+   "resumo_voto": "Pieranti diverge do relator original: infração não é procedimental, recálculo pela área técnica, multa total de R$ 60.594.250,79 convertida em obrigação de fazer (conectividade de instituições públicas de ensino superior à RNP, prazo de 60 dias para indicar unidades). Freire muda de posição e o acompanha; Cristiana não vota (relatoria original de Aquino); Edson pede vista.",
+   "votos": [
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "voto-vista: diverge do relator, dá provimento parcial e aplica ODF",
+     "ts": "1:40:13",
+     "justificativa": "área técnica apontou erros no recálculo; infração não procedimental; ODF de conectividade de IES à rede RNP com base na multa de R$ 60,59 mi",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha integralmente o voto-vista de Pieranti (antes acompanhava o relator)",
+     "ts": "1:46:44",
+     "justificativa": "solução criativa e de alto impacto social (acordo de investimento)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "pede vista",
+     "ts": "1:48:31",
+     "justificativa": "autuação de R$ 135 mi; relator original propunha ~R$ 19 mi e o vistor R$ 60 mi; quer analisar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede a vista",
+     "ts": "1:49:03",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "não participa (impedida: matéria relatada originalmente por Vicente Aquino)",
+     "ts": "1:46:44",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista 3",
+   "ts": "1:49:41",
+   "processo": "53500.527/2029? (legenda: 53500527/29)",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso contra o despacho decisório 131/2023 da SCO (advertência e multa por descumprimento do RGC, art. 64 caput e parágrafo único); vistas de Edson Holanda (946ª) e Otávio Pieranti (948ª)",
+   "tema": [
+    "fiscalização e sanções",
+    "RGC / direitos do consumidor",
+    "SVA não contratado",
+    "aglutinação de infrações",
+    "obrigação de fazer (ODF)",
+    "conectividade de universidades (RNP)"
+   ],
+   "relator": "Vicente Aquino (ex-conselheiro; relatoria original)",
+   "resultado": "aprovado por maioria: provimento parcial, sanção de R$ 8.671.320,49 convertida em ODF (infrações desaglutinadas); Edson e Baigorri vencidos quanto à aglutinação",
+   "resumo_voto": "Aquino propôs reduzir a multa de ~R$ 27,9 mi para R$ 8.671.320,49 (duas infrações, art. 64 caput e par. único). Edson divergiu: tipo único, R$ 8.659.209,31. Pieranti acompanhou o relator (duas condutas) e aplicou ODF de conectividade RNP; Freire acompanhou; Edson e Baigorri ficaram vencidos quanto à aglutinação mas acompanharam a ODF.",
+   "votos": [
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "voto-vista: acompanha o relator (duas condutas) e aplica ODF",
+     "ts": "1:49:51",
+     "justificativa": "caput veda cobrança de SVA não contratado; parágrafo único trata do dever de guarda dos contratos: duas condutas descritas no ato de instauração",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o voto-vista de Pieranti",
+     "ts": "1:55:26",
+     "justificativa": "análise caso a caso; duas condutas distintas comprovadas; evita automatismos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "diverge: infração única (R$ 8.659.209,31); vencido na aglutinação; acompanha a ODF",
+     "ts": "1:55:19",
+     "justificativa": "defende tratamento uniforme, não casuísmo; norma composta com caput e critério probatório",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "vencido quanto à aglutinação (infração única), junto com Edson; acompanha a ODF",
+     "ts": "2:00:14",
+     "justificativa": "estrutura legística (inciso sob caput) não indica infração única; defende uniformidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "não participa (matéria originalmente relatada por Aquino)",
+     "ts": "1:54:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "59",
+   "ts": "2:04:42",
+   "processo": "53500.079952/2027? (legenda: 535007995/27)",
+   "interessado": "Cabo Serviços de Telecomunicações Ltda.",
+   "assunto": "Recurso contra lançamento de contribuição ao FUST (exercícios 2014 a 2016) (apregoado em conjunto com o item 60)",
+   "tema": [
+    "recursos administrativos",
+    "contribuição FUST",
+    "SVA / provimento de acesso à internet",
+    "fiscalização e sanções"
+   ],
+   "relator": "Edson Holanda",
+   "resultado": "vista concedida a Alexandre Freire",
+   "resumo_voto": "Relator acompanha a área técnica: receitas de provimento de acesso à internet interligado ao SCM/SMP corretamente classificadas na base do FUST; propõe conhecer e negar provimento.",
+   "votos": [
+    {
+     "diretor": "Edson Holanda",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:05:19",
+     "justificativa": "classificação das receitas correta; SVA prestado sobre rede de telecom regular",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "pede vista",
+     "ts": "2:07:46",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede a vista",
+     "ts": "2:07:46",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "60",
+   "ts": "2:04:42",
+   "processo": "53500.078206? (legenda: 5350078206)",
+   "interessado": "Cabo Serviços de Telecomunicações Ltda.",
+   "assunto": "Recurso contra lançamento de contribuição ao FUST (exercícios 2014 a 2016) (apregoado em conjunto com o item 59)",
+   "tema": [
+    "recursos administrativos",
+    "contribuição FUST",
+    "SVA / provimento de acesso à internet",
+    "fiscalização e sanções"
+   ],
+   "relator": "Edson Holanda",
+   "resultado": "vista concedida a Alexandre Freire",
+   "resumo_voto": "Relator acompanha a área técnica: receitas de provimento de acesso à internet interligado ao SCM/SMP corretamente classificadas na base do FUST; propõe conhecer e negar provimento.",
+   "votos": [
+    {
+     "diretor": "Edson Holanda",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:05:19",
+     "justificativa": "classificação das receitas correta; SVA prestado sobre rede de telecom regular",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "pede vista",
+     "ts": "2:07:46",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede a vista",
+     "ts": "2:07:46",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "61",
+   "ts": "2:08:17",
+   "processo": "",
+   "interessado": "Anatel",
+   "assunto": "Proposta de revisão da Agenda Regulatória 2025/2026 (de 31 para 39 iniciativas e 3 ARRs; CIP, Centro de Mediação, edital de 450 MHz, cabos submarinos)",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "consensualidade / mediação",
+    "cabos submarinos",
+    "participação social"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "aprovado por unanimidade, com acréscimos de Alexandre Freire (iniciativa de cabos submarinos)",
+   "resumo_voto": "Aprova a revisão da agenda 2025/2026, ajustes de cronograma, novas iniciativas (CIP, centro de mediação, 450 MHz, RQAL, regimentos do Conselho Consultivo e do CEDUST); incorpora projeto de consolidação do marco de cabos submarinos com prioridade, AIR no 2º semestre de 2026 e tomada de subsídios no 1º semestre. Edson registra ressalva de que regimento interno não amplia competências do Conselho Consultivo.",
+   "votos": [
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "relatora, aprova",
+     "ts": "2:08:23",
+     "justificativa": "atualização das metas, previsibilidade e participação social",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha integralmente, com proposta de iniciativa sobre cabos submarinos",
+     "ts": "2:22:53",
+     "justificativa": "consolidar e atualizar instrumentos dispersos; infraestrutura crítica; hub de aterrissagem",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha a relatora",
+     "ts": "2:32:38",
+     "justificativa": "destaca CIP e participação social",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha, com ressalva sobre competência do Conselho Consultivo",
+     "ts": "2:34:56",
+     "justificativa": "regimento interno não pode ampliar competências fixadas em lei e decreto; participação social institucionalizada, sem populismo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha",
+     "ts": "2:46:47",
+     "justificativa": "competências definidas por lei e decreto; a análise registrará que a revisão deve observar a legislação",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "69",
+   "ts": "2:48:39",
+   "processo": "5356300.../29/26 (legenda: 5356300 29/26)",
+   "interessado": "Cabo Serviços de Telecomunicações Ltda.",
+   "assunto": "Recurso contra lançamento de contribuição ao FUST (apregoado em conjunto com os itens 69, 70, 71 e 75)",
+   "tema": [
+    "recursos administrativos",
+    "contribuição FUST",
+    "fiscalização e sanções"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "vista concedida a Alexandre Freire",
+   "resumo_voto": "Relatora propõe conhecer e negar provimento: fato gerador do FUST ocorrido e valores corretamente apurados.",
+   "votos": [
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "2:48:39",
+     "justificativa": "fato gerador do FUST verificado; decisão apurou corretamente os valores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "pede vista",
+     "ts": "2:50:14",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede a vista",
+     "ts": "2:50:16",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "70",
+   "ts": "2:48:39",
+   "processo": "53500.008018 (legenda: 535008018)",
+   "interessado": "MTN SAT Brasil Ltda.",
+   "assunto": "Recurso contra lançamento de contribuição ao FUST (apregoado em conjunto com os itens 69, 70, 71 e 75)",
+   "tema": [
+    "recursos administrativos",
+    "contribuição FUST",
+    "fiscalização e sanções"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "vista concedida a Alexandre Freire",
+   "resumo_voto": "Relatora propõe conhecer e negar provimento: fato gerador do FUST ocorrido e valores corretamente apurados.",
+   "votos": [
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "2:48:39",
+     "justificativa": "fato gerador do FUST verificado; decisão apurou corretamente os valores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "pede vista",
+     "ts": "2:50:14",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede a vista",
+     "ts": "2:50:16",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "71",
+   "ts": "2:48:39",
+   "processo": "53560.0581/2020 (legenda: 535600581/2020)",
+   "interessado": "Tecnet Provedor de Acesso e Comunicação Ltda.",
+   "assunto": "Recurso contra lançamento de contribuição ao FUST (apregoado em conjunto com os itens 69, 70, 71 e 75)",
+   "tema": [
+    "recursos administrativos",
+    "contribuição FUST",
+    "fiscalização e sanções"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "vista concedida a Alexandre Freire",
+   "resumo_voto": "Relatora propõe conhecer e negar provimento: fato gerador do FUST ocorrido e valores corretamente apurados.",
+   "votos": [
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "2:48:39",
+     "justificativa": "fato gerador do FUST verificado; decisão apurou corretamente os valores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "pede vista",
+     "ts": "2:50:14",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede a vista",
+     "ts": "2:50:16",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "75",
+   "ts": "2:48:39",
+   "processo": "53500.209313/2015 (legenda)",
+   "interessado": "Luís Gustavo Zucoloto de Assis",
+   "assunto": "Recurso contra lançamento de contribuição ao FUST (apregoado em conjunto com os itens 69, 70, 71 e 75)",
+   "tema": [
+    "recursos administrativos",
+    "contribuição FUST",
+    "fiscalização e sanções"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "vista concedida a Alexandre Freire",
+   "resumo_voto": "Relatora propõe conhecer e negar provimento: fato gerador do FUST ocorrido e valores corretamente apurados.",
+   "votos": [
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "2:48:39",
+     "justificativa": "fato gerador do FUST verificado; decisão apurou corretamente os valores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "pede vista",
+     "ts": "2:50:14",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede a vista",
+     "ts": "2:50:16",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1-5",
+   "ts": "0:18:39",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens 1-5 da pauta, pauta de Alexandre Freire, aprovados por unanimidade em bloco sem debate (assuntos nao detalhados na transcricao)",
+   "tema": [
+    "aprovação em bloco"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Anunciados pela secretária como aprovados por unanimidade; sem leitura de voto na gravação.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, aprova",
+     "ts": "0:18:39",
+     "justificativa": "item aprovado por unanimidade em bloco, sem debate",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7-9",
+   "ts": "0:18:39",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens 7-9 da pauta, pauta de Alexandre Freire, aprovados por unanimidade em bloco sem debate (assuntos nao detalhados na transcricao)",
+   "tema": [
+    "aprovação em bloco"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Anunciados pela secretária como aprovados por unanimidade; sem leitura de voto na gravação.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, aprova",
+     "ts": "0:18:39",
+     "justificativa": "item aprovado por unanimidade em bloco, sem debate",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:19:21",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Processo de averiguação de descumprimento de regulamento de consumidor encerrado com obrigação de fazer (acordo de investimento) em vez de multa; aprovado por unanimidade (item 10)",
+   "tema": [
+    "fiscalização e sanções",
+    "obrigação de fazer (ODF)",
+    "acordo de investimento",
+    "RGC / direitos do consumidor",
+    "conectividade de universidades (RNP)"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Freire destaca que a ODF foi construída com diálogo prévio com a prestadora, antecipa metas do edital do 5G em localidades sensíveis; no extra pauta pede revisitar o termo de consensualidade da Oi.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, aprova",
+     "ts": "0:19:21",
+     "justificativa": "acordo de investimento privilegia consensualidade e inclusão digital",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "0:19:21",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Processo de averiguação de descumprimento de regulamento de consumidor encerrado com obrigação de fazer (acordo de investimento) em vez de multa; aprovado por unanimidade (item 11)",
+   "tema": [
+    "fiscalização e sanções",
+    "obrigação de fazer (ODF)",
+    "acordo de investimento",
+    "RGC / direitos do consumidor",
+    "conectividade de universidades (RNP)"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Freire destaca que a ODF foi construída com diálogo prévio com a prestadora, antecipa metas do edital do 5G em localidades sensíveis; no extra pauta pede revisitar o termo de consensualidade da Oi.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, aprova",
+     "ts": "0:19:21",
+     "justificativa": "acordo de investimento privilegia consensualidade e inclusão digital",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "0:19:21",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Processo de averiguação de descumprimento de regulamento de consumidor encerrado com obrigação de fazer (acordo de investimento) em vez de multa; aprovado por unanimidade (item 13)",
+   "tema": [
+    "fiscalização e sanções",
+    "obrigação de fazer (ODF)",
+    "acordo de investimento",
+    "RGC / direitos do consumidor",
+    "conectividade de universidades (RNP)"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Freire destaca que a ODF foi construída com diálogo prévio com a prestadora, antecipa metas do edital do 5G em localidades sensíveis; no extra pauta pede revisitar o termo de consensualidade da Oi.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, aprova",
+     "ts": "0:19:21",
+     "justificativa": "acordo de investimento privilegia consensualidade e inclusão digital",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "12 e 14-21",
+   "ts": "0:18:39",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens 12 e 14-21 da pauta, pauta de Alexandre Freire, aprovados por unanimidade em bloco sem debate (assuntos nao detalhados na transcricao)",
+   "tema": [
+    "aprovação em bloco"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Anunciados pela secretária como aprovados por unanimidade; sem leitura de voto na gravação.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, aprova",
+     "ts": "0:18:39",
+     "justificativa": "item aprovado por unanimidade em bloco, sem debate",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "22-25",
+   "ts": "0:18:39",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens 22-25 da pauta, pauta de Otávio Pieranti, aprovados por unanimidade em bloco sem debate (assuntos nao detalhados na transcricao)",
+   "tema": [
+    "aprovação em bloco"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Anunciados pela secretária como aprovados por unanimidade; sem leitura de voto na gravação.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, aprova",
+     "ts": "0:18:39",
+     "justificativa": "item aprovado por unanimidade em bloco, sem debate",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "28-37",
+   "ts": "0:18:39",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens 28-37 da pauta, pauta de Otávio Pieranti, aprovados por unanimidade em bloco sem debate (assuntos nao detalhados na transcricao)",
+   "tema": [
+    "aprovação em bloco"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Anunciados pela secretária como aprovados por unanimidade; sem leitura de voto na gravação.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, aprova",
+     "ts": "0:18:39",
+     "justificativa": "item aprovado por unanimidade em bloco, sem debate",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "39-42",
+   "ts": "0:18:39",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens 39-42 da pauta, pauta de Otávio Pieranti, aprovados por unanimidade em bloco sem debate (assuntos nao detalhados na transcricao)",
+   "tema": [
+    "aprovação em bloco"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Anunciados pela secretária como aprovados por unanimidade; sem leitura de voto na gravação.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, aprova",
+     "ts": "0:18:39",
+     "justificativa": "item aprovado por unanimidade em bloco, sem debate",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "43",
+   "ts": "0:18:39",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Conferência de direito de exploração de satélites estrangeiros não geoestacionários (item 43); Freire junta voto complementar",
+   "tema": [
+    "satélites não geoestacionários",
+    "direito de exploração de satélite estrangeiro",
+    "sustentabilidade de espectro e órbita"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovado por unanimidade; Freire juntou voto acompanhando integralmente o relator, reiterando preocupações com sustentabilidade de espectro e órbita (alerta regulatório do acórdão 9125).",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha integralmente, juntando voto complementar",
+     "ts": "0:16:35",
+     "confianca": "alta",
+     "justificativa": "reforça a sustentabilidade de espectro e órbita, domínios concorrencial e soberania digital"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, aprova",
+     "ts": "0:18:39",
+     "justificativa": "item aprovado por unanimidade em bloco, sem debate",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "46",
+   "ts": "0:18:39",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Conferência de direito de exploração de satélites estrangeiros não geoestacionários (item 46); Freire junta voto complementar",
+   "tema": [
+    "satélites não geoestacionários",
+    "direito de exploração de satélite estrangeiro",
+    "sustentabilidade de espectro e órbita"
+   ],
+   "relator": "Edson Holanda",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovado por unanimidade; Freire juntou voto acompanhando integralmente o relator, reiterando preocupações com sustentabilidade de espectro e órbita (alerta regulatório do acórdão 9125).",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha integralmente, juntando voto complementar",
+     "ts": "0:16:35",
+     "confianca": "alta",
+     "justificativa": "reforça a sustentabilidade de espectro e órbita, domínios concorrencial e soberania digital"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "relator, aprova",
+     "ts": "0:18:39",
+     "justificativa": "item aprovado por unanimidade em bloco, sem debate",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "47-48",
+   "ts": "0:18:39",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens 47-48 da pauta, pauta de Edson Holanda, aprovados por unanimidade em bloco sem debate (assuntos nao detalhados na transcricao)",
+   "tema": [
+    "aprovação em bloco"
+   ],
+   "relator": "Edson Holanda",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Anunciados pela secretária como aprovados por unanimidade; sem leitura de voto na gravação.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "relator, aprova",
+     "ts": "0:18:39",
+     "justificativa": "item aprovado por unanimidade em bloco, sem debate",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "50-58",
+   "ts": "0:18:39",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens 50-58 da pauta, pauta de Edson Holanda, aprovados por unanimidade em bloco sem debate (assuntos nao detalhados na transcricao)",
+   "tema": [
+    "aprovação em bloco"
+   ],
+   "relator": "Edson Holanda",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Anunciados pela secretária como aprovados por unanimidade; sem leitura de voto na gravação.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "relator, aprova",
+     "ts": "0:18:39",
+     "justificativa": "item aprovado por unanimidade em bloco, sem debate",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "62-68",
+   "ts": "0:18:39",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens 62-68 da pauta, pauta de Cristiana Camarate, aprovados por unanimidade em bloco sem debate (assuntos nao detalhados na transcricao)",
+   "tema": [
+    "aprovação em bloco"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Anunciados pela secretária como aprovados por unanimidade; sem leitura de voto na gravação.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "relator, aprova",
+     "ts": "0:18:39",
+     "justificativa": "item aprovado por unanimidade em bloco, sem debate",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "72-74",
+   "ts": "0:18:39",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens 72-74 da pauta, pauta de Cristiana Camarate, aprovados por unanimidade em bloco sem debate (assuntos nao detalhados na transcricao)",
+   "tema": [
+    "aprovação em bloco"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Anunciados pela secretária como aprovados por unanimidade; sem leitura de voto na gravação.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "relator, aprova",
+     "ts": "0:18:39",
+     "justificativa": "item aprovado por unanimidade em bloco, sem debate",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (aprovação em bloco)",
+     "ts": "0:18:39",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "49",
+   "motivo": "destacado pelo gabinete de Edson Holanda para retirada de pauta"
+  },
+  {
+   "id": "vistas 4 a 8",
+   "motivo": "itens em pedido de vista retirados de pauta"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processo e valores podem estar errados; processos marcados com legenda no campo processo são incertos.",
+  "A secretária (Dra. Letícia Seabra) anunciou como unanimes os itens 1-5, 7-21, 22-25, 28-37, 39-43, 45, 46-48, 50-58, 62-68, 72-74 sem leitura de voto; esses itens estão agrupados em blocos com confiança baixa e sem processo/assunto detalhado. Dos blocos, só 10, 11, 13 (obrigações de fazer de consumidor) e 43/46 (satélites) têm comentário.",
+  "O presidente Baigorri não é nomeado na legenda (aparece como Bigorre/Baigor); atribuído por mandatos.json (presidente desde 13/04/2022) com confiança media nos votos sem nome.",
+  "Cristiana Camarate (conselheira substituta) é a relatora da pauta própria; nos itens vista 2 e vista 3 declarada sem participação por matéria originalmente relatada por Vicente Aquino.",
+  "Vicente Aquino não está mais na Diretoria (relator original dos itens em vista 1 a 3), conforme falas de saudade na sessão.",
+  "No vista 3 o resultado por maioria foi inferido: Pieranti e Freire na maioria; Edson e Baigorri vencidos quanto à aglutinação; a legenda é confusa nesse trecho (2:00 a 2:02).",
+  "Item 45 aparece na lista de unânimes e foi apreciado com o 44; votos de Pieranti, Freire, Edson e Baigorri no 45 inferidos do 44 (confiança media).",
+  "Rótulos de falante da legenda ({Suzana Rodrigues, Otavio Rodrigues, Juarez Quadros, Moisés Moreira, Vicente Aquino}) são erros de inferência: nao participaram.",
+  "Item vista 1 (editais 850 MHz etc.): só Edson e o presidente registraram anuência à diligência; Pieranti e Cristiana não aparecem na legenda.",
+  "A data da reunião no áudio (2 de fevereiro / 12 de março de 2016) é erro de legenda; título e vídeo indicam 12/02/2026."
+ ]
+}

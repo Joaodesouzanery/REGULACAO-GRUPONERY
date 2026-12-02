@@ -1,0 +1,59 @@
+{
+ "meta": {"video_id": "jel7l9K59hw", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "13ª Extraordinária", "data": "2025-09-07", "formato": "presencial com transmissão",
+  "presidente_da_sessao": "Wadih Damous (Diretor-Presidente)",
+  "diretores_presentes": ["Wadih Damous", "Lenise Secchin", "Eliane Medeiros", "Maurício Nunes"],
+  "ausentes": [],
+  "observacoes": ["Três itens, todos de atualização do Rol de Procedimentos e Eventos em Saúde (UATs 168, 173, 165 e 158), relatados pela diretora da DIPRO.", "Presidente não nomeado na legenda: atribuído a Wadih Damous por mandatos.json (Diretor-Presidente desde 02/09/2025)."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:02:42", "processo": "Nota Técnica 34/2025 (UAT 168 e UAT 173)", "interessado": "GGRAS/DIPRO",
+   "assunto": "Atualização do Rol: recomendação preliminar desfavorável para balão intragástrico (UAT 168, obesidade) e alectinibe (UAT 173, câncer de pulmão ALK+ adjuvante); consulta pública de 20 dias (10 a 29/09/2025) e audiência pública em 19/09/2025",
+   "tema": ["atualização do rol de procedimentos", "incorporação de tecnologias", "consulta pública", "audiência pública", "AIR"],
+   "relator": "Lenise Secchin", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a NT 34/2025 com recomendação preliminar desfavorável às UATs 168 e 173, a AIR, a audiência pública em 19/09/2025 e a consulta pública de 20 dias.",
+   "votos": [
+    {"diretor": "Lenise Secchin", "voto": "relatora, aprova", "ts": "0:12:08", "justificativa": "aprova a recomendação preliminar desfavorável (evidência de baixa certeza; impacto orçamentário e custo elevados), a AIR, a audiência e a consulta pública", "confianca": "media"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha a relatora", "ts": "0:14:08", "confianca": "media"},
+    {"diretor": "Maurício Nunes", "voto": "acompanha a relatora", "ts": "0:14:49", "justificativa": "motivos expostos de forma consistente", "confianca": "media"},
+    {"diretor": "Wadih Damous", "voto": "acompanha a relatora (presidente)", "ts": "0:14:49", "justificativa": "inferido: presidente da sessão; voto não aparece na legenda neste item", "confianca": "baixa"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:15:04", "processo": "Nota Técnica 38/2025 (UAT 165)", "interessado": "GGRAS/DIPRO",
+   "assunto": "Atualização do Rol: recomendação final desfavorável para lenalidomida com tafasitamabe em linfoma difuso de grandes células B (UAT 165)",
+   "tema": ["atualização do rol de procedimentos", "incorporação de tecnologias", "recomendação final"],
+   "relator": "Lenise Secchin", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acolhe integralmente a NT 38/2025, aprecia o relatório de consolidação da participação social e o relatório final da COSAÚDE, e delibera pela recomendação final desfavorável.",
+   "votos": [
+    {"diretor": "Lenise Secchin", "voto": "relatora, acolhe integralmente", "ts": "0:23:30", "justificativa": "evidência frágil (fase 2 sem comparador, risco crítico de viés), incertezas econômicas, já analisada desfavoravelmente em 2024", "confianca": "media"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha a relatora", "ts": "0:24:44", "confianca": "media"},
+    {"diretor": "Maurício Nunes", "voto": "acompanha a relatora", "ts": "0:24:55", "confianca": "media"},
+    {"diretor": "Wadih Damous", "voto": "acompanha integralmente a relatora", "ts": "0:25:08", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:15:04", "processo": "Nota Técnica 35/2025 (UAT 158)", "interessado": "GGRAS/DIPRO",
+   "assunto": "Atualização do Rol: recomendação final desfavorável para fremanezumabe em enxaqueca refratária (UAT 158)",
+   "tema": ["atualização do rol de procedimentos", "incorporação de tecnologias", "recomendação final"],
+   "relator": "Lenise Secchin", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acolhe integralmente a NT 35/2025 e delibera pela recomendação final desfavorável (impacto orçamentário estimado em cerca de R$ 4,3 bilhões, população elegível de 400 mil).",
+   "votos": [
+    {"diretor": "Lenise Secchin", "voto": "relatora, acolhe integralmente", "ts": "0:23:30", "justificativa": "etapas de participação social não trouxeram elementos novos; seguimento curto e impacto elevado", "confianca": "media"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha a relatora", "ts": "0:24:44", "confianca": "media"},
+    {"diretor": "Maurício Nunes", "voto": "acompanha a relatora", "ts": "0:24:55", "confianca": "media"},
+    {"diretor": "Wadih Damous", "voto": "acompanha integralmente a relatora", "ts": "0:25:08", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros: números de UATs (168/173, 165, 158), valores e nomes de medicamentos podem estar errados.",
+  "Presidente da sessão não nomeado: atribuído a Wadih Damous via mandatos.json (confiança média); no item 1 o voto do presidente não aparece na legenda e foi inferido (baixa).",
+  "Relatora identificada como Lenise Secchin (DIPRO) pela fala de liderar a DIPRO; legenda a grafa como Denise/Enit.",
+  "Eliane Medeiros identificada por saudação 'Diretora Eliane' e pela ordem de votação; Maurício Nunes citado na legenda.",
+  "Data 2025-09-07 vem do título; Maurício Nunes tem fim de mandato registrado nessa data."
+ ]
+}
