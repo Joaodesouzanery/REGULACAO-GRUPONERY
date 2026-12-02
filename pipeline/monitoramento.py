@@ -83,7 +83,7 @@ ITEM_PROC = MAN.get("_item_processo", {})
 grupos = collections.OrderedDict()
 for i in its:
     k = ITEM_PROC.get(str(i["id"])) or prazos.chave(i["processo"]); k = ALI.get(k, k) if k else k
-    k = k or f"sem nº · {i['assunto'][:40]}"
+    k = k or "nº não identificado na legenda" + (f" ({i['data'][:10]}, item {i['item']})")
     grupos.setdefault(k, []).append(i)
 for k in PJ:
     grupos.setdefault(k, [])
@@ -116,7 +116,7 @@ if MODO == "raio_x":
     for n, (k, lst) in enumerate(foco, 2):
         pj = PJ.get(k, {})
         ev = [(a["data"], "SEI (cliente)", a["texto"], None) for a in pj.get("andamentos", [])]
-        ev += [(i["data"], f"{i['numero']}ª reunião · item {i['item']}", f"{i['assunto'][:120]}: {(i['resultado'] or '')[:80]} ({des(i['id'])})", mapa_tema.link(i["video_id"], i["ts"])) for i in lst]
+        ev += [(i["data"], f"{i['numero']}ª reunião · item {i['item']}", f"{dz.corte(i['assunto'], 140)}: {dz.corte(i['resultado'] or '', 140)} ({des(i['id'])})", mapa_tema.link(i["video_id"], i["ts"])) for i in lst]
         ev.sort()
         tl = "".join(f'<div class="vt"><span class="vd">{fmtd(d)}</span><i style="background:{AC if "reunião" in o else AC2}"></i><div><b>{E(o)}</b> {E(t)} {f"<a href={chr(34)}{lk}{chr(34)}>▶</a>" if lk else ""}</div></div>' for d, o, t, lk in ev)
         st = status(lst); d = DUR.get(k); e = prazos.estatistica(DUR, d[1]) if d else None
@@ -127,7 +127,7 @@ if MODO == "raio_x":
             pz = f'<div class="pz">{"Decidido na 1ª sessão da diretoria (sem vista ou retirada); não entra na comparação de prazo." if d[3] else f"{d[0]} dias corridos entre a 1ª sessão e a emissão ({HOJE:%d/%m/%Y}); ainda sem decisão."} Referência ({E(d[1].replace("_", " "))}, n={e["n"]}): mediana {e["mediana"]:.0f} dias, faixa {e["p25"]:.0f}–{e["p75"]:.0f}.</div>'
         else: pz = '<div class="pz">Prazo: sem base comparável suficiente (menos de 5 processos semelhantes com mais de uma sessão).</div>'
         prox = (f"Sem retorno à pauta até {fmtd(ULT_BASE)} (última reunião analisada); sem previsão de data. Pode ter sido decidido em circuito deliberativo, que não é coberto.") if st != "decidido" else "Decidido. Próximo passo: cumprimento/recurso, se houver (acompanhar publicação do acórdão)."
-        S.append(f'''<section class="pg">{top(n, "Mapeamento do processo")}<h2>{E(k)} · {E(status(lst))}</h2><p class="lead">{E((pj.get("titulo") or (lst[-1]["assunto"] if lst else ""))[:200])}</p>
+        S.append(f'''<section class="pg">{top(n, "Mapeamento do processo")}<h2>{E(k)} · {E(status(lst))}</h2><p class="lead">{E((pj.get("titulo") or (lst[-1]["assunto"] if lst else ""))[:400])}</p>
 <div class="g2"><div class="card"><h3>Linha do tempo</h3><div class="vtl">{tl or "<p class=nt>Sem sessões na diretoria ainda.</p>"}</div></div>
 <div class="col"><div class="card"><h3>Prazo (inteligência de prazo)</h3>{pz}<p class="nt">Medido da 1ª sessão da diretoria até a decisão final, só para processos com mais de uma sessão. Se o cliente informar as datas do SEI, a medida pode ir da entrada até a decisão.</p></div>
 <div class="card"><h3>Próximos passos e alertas</h3><p>{E(prox)}</p><p class="nt">Etapa no SEI: {E(pj.get("etapa_sei") or "disponível na versão contratada")} · área: {E(pj.get("area") or "a informar")}</p></div></div></div>
@@ -182,15 +182,15 @@ else:
                     op.append((a, b)); usados |= {a["id"], b["id"]}
         def just(i):
             r = c.execute("select justificativa from votos where item_id=? and eh_relator=1", (i["id"],)).fetchone()
-            return (r[0] if r and r[0] else (i["resumo"] or ""))[:120]
-        ct = "".join(f'<div class="ctr"><div><b>{fmtd(a["data"])} · {a["numero"]}ª</b> {E(a["assunto"][:80])} → <span style="color:{CORES[des(a["id"])]}">{des(a["id"])}</span><br><i>{E(just(a))}</i> <a href="{mapa_tema.link(a["video_id"], a["ts"])}">▶</a></div>'
-                     f'<div><b>{fmtd(b["data"])} · {b["numero"]}ª</b> {E(b["assunto"][:80])} → <span style="color:{CORES[des(b["id"])]}">{des(b["id"])}</span><br><i>{E(just(b))}</i> <a href="{mapa_tema.link(b["video_id"], b["ts"])}">▶</a></div></div>' for a, b in op[-3:])
-        prec = "".join(f'<li><b>{fmtd(i["data"])} · {i["numero"]}ª</b> {E(i["assunto"][:100])} → <span style="color:{CORES.get(des(i["id"]), "#999")}">{des(i["id"])}</span> · relator {E((i["relator"] or "").strip(" ,;") or "não identificado")} <a href="{mapa_tema.link(i["video_id"], i["ts"])}">▶</a></li>' for i in [x for x in itsm if x in decid][-6:][::-1])
+            return (r[0] if r and r[0] else (i["resumo"] or ""))[:400]
+        ct = "".join(f'<div class="ctr"><div><b>{fmtd(a["data"])} · {a["numero"]}ª</b> {E(dz.corte(a["assunto"], 90))} → <span style="color:{CORES[des(a["id"])]}">{des(a["id"])}</span><br><i>{E(just(a))}</i> <a href="{mapa_tema.link(a["video_id"], a["ts"])}">▶</a></div>'
+                     f'<div><b>{fmtd(b["data"])} · {b["numero"]}ª</b> {E(dz.corte(b["assunto"], 90))} → <span style="color:{CORES[des(b["id"])]}">{des(b["id"])}</span><br><i>{E(just(b))}</i> <a href="{mapa_tema.link(b["video_id"], b["ts"])}">▶</a></div></div>' for a, b in op[-3:])
+        prec = "".join(f'<li><b>{fmtd(i["data"])} · {i["numero"]}ª</b> {E(dz.corte(i["assunto"], 110))} → <span style="color:{CORES.get(des(i["id"]), "#999")}">{des(i["id"])}</span> · relator {E((i["relator"] or "").strip(" ,;") or "não identificado")} <a href="{mapa_tema.link(i["video_id"], i["ts"])}">▶</a></li>' for i in [x for x in itsm if x in decid][-6:][::-1])
         S.append(f'''<section class="pg">{top(n, "Inteligência comparativa")}<h2>{E(re.sub(r"^\w\)\s*", "", tc["titulo"]).split(":")[0])}</h2>
 <div class="g3"><div class="card"><h3>Padrão da agência (3 anos)</h3><div class="big">{unan:.0f}%</div><p>decididos sem divergência ({m["unanimes"]} de {m_dec} decisões{f"; {m_pend} itens eram vista/retirada" if m_pend else ""})</p>
 <p><b>Desfecho dos {len(itsm)} itens do tema:</b> {E(" · ".join(f"{k} {v}" for k, v in desf.most_common()))}</p><p><b>Quem relata ({sum(relc.values())} de {len(itsm)} itens com relator identificado):</b> {E(" · ".join(f"{k} {v}" for k, v in relc.most_common()))}</p></div>
 <div class="card"><h3>Casos semelhantes mais recentes</h3><ul class="lst">{prec}</ul></div>
-<div class="card"><h3>Possíveis contradições <span class="est">inferência</span></h3>{ct or "<p>Nenhum par com desfechos opostos em menos de 24 meses neste tema.</p>"}<p class="nt">Pares do mesmo tema com desfecho oposto; podem ter fatos diferentes. Leia as justificativas antes de usar.</p></div></div>
+<div class="card"><h3>Possíveis contradições <span class="est">inferência</span></h3>{(ct + '<p class="nt">Pares do mesmo tema com desfecho oposto; podem ter fatos diferentes. Leia as justificativas antes de usar.</p>') if ct else "<p>Nenhum par com desfechos opostos em menos de 24 meses neste tema.</p>"}</div></div>
 <div class="card mt"><h3>O que a diretoria disse nos casos semelhantes</h3>{falas([x for x in itsm if x in decid][::-1] + [x for x in its if x not in itsm][::-1], 6 - min(len([x for x in itsm if x in decid][-6:]), 6) // 2)}</div></section>''')
     # busca e banco
     n += 1

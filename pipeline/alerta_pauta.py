@@ -16,7 +16,7 @@ D = "data" if AG == "antt" else f"data/{AG}"
 NOME = AG.upper()
 E = html.escape
 hoje = datetime.date.today().isoformat()
-fmtd = lambda s: datetime.date.fromisoformat(str(s)[:10]).strftime("%d/%m/%Y") if s else "a confirmar"
+fmtd = lambda s: datetime.date.fromisoformat(str(s)[:10]).strftime("%d/%m/%Y") if s else "data ainda não divulgada"
 b64 = lambda p, t="png": f"data:image/{t};base64," + base64.b64encode(open(p, "rb").read()).decode() if p and os.path.exists(p) else ""
 RX = re.compile("|".join(EMP["aliases"]), re.I)
 MAN = json.load(open(f"{P}/desfechos_manuais.json")) if os.path.exists(f"{P}/desfechos_manuais.json") else {}
@@ -71,8 +71,9 @@ sim = [x for x in similares.similares(AG, base_txt, 12 if not ESTRITO else 60, "
 if ESTRITO:  # só precedentes da entidade (mesma regra do dossiê)
     _ent = {i["id"] for i in RE_.itens(c, EMP)}
     sim = [x for x in sim if x["id"] in _ent] or [dict(i, link=mapa_tema.link(i["video_id"], i["ts"]), desfecho=__import__("desfecho").desfecho_item(c, i["id"])) for i in RE_.itens(c, EMP)[::-1][:6]]
-sim = sim[:6]
-simh = "".join(f'<li><b>{fmtd(s["data"])} · {s["numero"]}ª item {E(str(s["item"]))}</b> {E(_dz.corte(s["assunto"], 120))} — {E(MAN.get(str(s["id"]), {}).get("desfecho") or s["desfecho"])} · relator {E(s["relator"] or "—")} <a href="{s["link"]}">▶</a></li>' for s in sim)
+sim = sorted(sim[:6], key=lambda x: x.get("data") or "", reverse=True)  # ordem-cronologica: mais recentes primeiro
+_ult = c.execute("select max(data) from reunioes").fetchone()[0]
+simh = "".join(f'<li><b>{fmtd(s["data"])} · {(str(s["numero"]) + "ª RPO " + str(s["data"])[:4]) if str(s["numero"]).isdigit() else E(str(s["numero"]))}, item {E(str(s["item"]))}</b> {E(_dz.corte(s["assunto"], 120))} — {E(MAN.get(str(s["id"]), {}).get("desfecho") or s["desfecho"])} · relator {E(s["relator"] or "não identificado na transcrição")} <a href="{s["link"]}">▶</a></li>' for s in sim)
 
 LOGO_P = b64(__import__("os").environ.get("LOGO_PARCEIRO_P", "docs/marca/circle/logo_circle_preto.png")); NERY = b64("docs/marca/grupo_nery/logo_preto.png"); CLI = b64(EMP.get("logo"))
 pauta_txt = f'<a href="{alvo["pauta"]}">pauta publicada</a>' if alvo.get("itens") else ("pauta ainda não publicada; itens abaixo vêm da última reunião e dos processos da entidade" if ESTRITO else "pauta ainda não publicada — itens abaixo vêm da última reunião e dos temas do cliente")
@@ -84,13 +85,13 @@ ul{{margin:0;padding-left:1.1em;font-size:8.8pt;line-height:1.42}}li{{margin-bot
 .o-cliente .tg,.o-entidade .tg{{background:#FFF3D2;color:#8A6400}}.pv{{font-size:8pt;color:#3A3833;margin-top:2px}}a{{color:#B08600;font-weight:700;text-decoration:none}}h3{{font-size:11pt;margin:0 0 .08in}}
 .cal{{background:#F5F3EE;border-radius:10px;padding:.12in .16in;font-size:9pt;margin-bottom:.16in}}.rod{{position:absolute;left:.55in;right:.55in;bottom:.18in;font-size:7.3pt;color:#6E6A63}}
 </style></head><body><section class="pg"><div class="top">{f'<img src="{LOGO_P}">' if LOGO_P else ""}<span style="font-size:8pt;color:#6E6A63">em parceria com</span>{f'<img src="{NERY}">' if NERY else "Grupo Nery"}{f'<img class="cli" src="{CLI}">' if CLI else ""}</div>
-<div class="eb">Alerta pré-pauta · {NOME} · {E(EMP["nome"].split("(")[0].strip())}</div><h1>{E(str(alvo["reuniao"]))}ª reunião · {fmtd(alvo.get("data"))} · {E(alvo.get("formato") or "")}</h1>
-<div class="sub">{pauta_txt}. Emitido em {fmtd(hoje)}.</div>
-<div class="duas"><div><h3>O que acompanhar</h3><ul>{blocos or ("<li>Nenhum item da entidade na pauta nem na última reunião analisada.</li>" if ESTRITO else "<li>Nenhum item do cliente identificado.</li>")}</ul></div>
+<div class="eb">Alerta pré-pauta · {NOME} · {E(EMP["nome"].split("(")[0].strip())}</div><h1>{" · ".join(x for x in [E(str(alvo["reuniao"])) + "ª reunião" if str(alvo["reuniao"]).isdigit() else E(str(alvo["reuniao"])) + " reunião", fmtd(alvo.get("data")) if alvo.get("data") else "data ainda não divulgada pela agência", E(alvo.get("formato") or "")] if x)}</h1>
+<div class="sub">{pauta_txt}. Base até a reunião de {fmtd(_ult)}; reuniões posteriores ainda não analisadas. Emitido em {fmtd(hoje)}.</div>
+<div class="duas"><div><h3>O que acompanhar</h3><ul>{blocos or (f"<li>Nenhum item da entidade na pauta nem na última reunião analisada ({fmtd(_ult)}).</li>" if ESTRITO else "<li>Nenhum item do cliente identificado.</li>")}</ul></div>
 <div><div class="cal"><b>Calendário oficial:</b> {E(str(alvo["reuniao"]))}ª em {fmtd(alvo.get("data"))} ({E(alvo.get("formato") or "")}){f" · {E(seg['reuniao'])}ª em {fmtd(seg.get('data'))} ({E(seg.get('formato') or '')})" if seg else ""}.<br>
 {"Reunião virtual: sem transmissão; resultado só em ata." if (alvo.get("formato") or "") == "virtual" else "Reunião transmitida: resultado com link no minuto no dia seguinte."}</div>
-<h3>Precedentes mais parecidos</h3><ul>{simh}</ul></div></div>
-<div class="rod">Fontes públicas (vídeos oficiais, pauta e calendário da agência). Previsões são estimativas a partir do histórico de votos (prior 97%) e não substituem a publicação oficial nem orientação jurídica. Legenda automática pode errar nomes e números.</div></section></body></html>'''
+<h3>Precedentes mais parecidos <span style="font-weight:400;font-size:8pt">(mais recentes primeiro; desfecho em relação à entidade)</span></h3><ul>{simh}</ul></div></div>
+<div class="rod">Fontes públicas (vídeos oficiais, pauta e calendário da agência). Desfechos e status vêm da análise das gravações e não substituem a publicação oficial nem orientação jurídica. Legenda automática pode errar nomes e números.</div></section></body></html>'''
 base = f"{P}/alerta_{AG}_{re.sub(r'\\W', '', str(alvo['reuniao']))}"
 open(base + ".html", "w").write(leve_html(H))
 js = f"const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage();await p.goto('file://{os.path.abspath(base)}.html',{{waitUntil:'networkidle'}});await p.pdf({{path:'{os.path.abspath(base)}.pdf',width:'13.333in',height:'7.5in',printBackground:true}});await b.close();}})();"

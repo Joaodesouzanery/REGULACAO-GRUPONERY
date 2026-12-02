@@ -10,10 +10,9 @@ def overlay(w, h, capa):
     cv.setFillColor(Color(1, 1, 1)); cv.rect(w / 2 - 210, 0, 420, 13, stroke=0, fill=1)  # faixa própria: não encavala na nota de fonte
     cv.setFillColor(Color(0.85, 0.1, 0.1, alpha=0.9)); cv.setFont("Helvetica-Bold", 7.5)
     cv.drawCentredString(w / 2, 4, "DEMONSTRAÇÃO · dados públicos · processos citados são exemplo · nenhum dado de cliente")
-    if capa:
-        cv.saveState(); cv.translate(150, 60); cv.rotate(6)  # canto inferior esquerdo: não cobre as logos do topo
-        cv.setStrokeColor(Color(0.85, 0.1, 0.1)); cv.setLineWidth(2.5); cv.roundRect(-115, -18, 230, 40, 6)
-        cv.setFont("Helvetica-Bold", 22); cv.drawCentredString(0, -6, "DEMONSTRAÇÃO"); cv.restoreState()
+    if capa:  # selo da capa numa faixa própria no topo-centro da margem (não cobre números, tabelas nem logos)
+        cv.setFillColor(Color(1, 1, 1)); cv.rect(w / 2 - 90, h - 15, 180, 15, stroke=0, fill=1)
+        cv.setFillColor(Color(0.85, 0.1, 0.1)); cv.setFont("Helvetica-Bold", 11); cv.drawCentredString(w / 2, h - 11.5, "DEMONSTRAÇÃO")
     cv.save(); b.seek(0); return PdfReader(b).pages[0]
 
 for f in sys.argv[1:]:

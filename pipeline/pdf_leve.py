@@ -54,9 +54,18 @@ def marca_ex(t):
             t = re.sub(re.escape(n) + r"(?![\w ]*\(ex-)(?!\s*\(ex-)", n + f" ({r})", t)
     return t
 
+_NOME = r"[A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-záéíóúâêôãõç]+(?: (?:d[aeo]s? )?[A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-záéíóúâêôãõç]+){1,3}"
+def privacidade(t):
+    """LGPD + regra de não atribuir motivo: tira nome de advogado/representante privado e troca sentimento por fato."""
+    t = re.sub(r"(sustenta[çc][ãa]o oral|sustentou oralmente)( d[oae]s?| de)? (?:(?:Dr|Dra)\.? |doutora? )?" + _NOME, r"\1 do representante da parte", t)
+    t = re.sub(r"\b(?:Dr|Dra)\. " + _NOME, "[advogado da parte]", t)
+    t = re.sub(r"[Ii]ncomodad[oa] em (pagar|aceitar|aprovar)", r"levantou dúvida jurídica sobre \1", t)
+    t = re.sub(r"\b([Ii])ncomodad[oa] com", lambda m: ("R" if m.group(1) == "I" else "r") + "egistrou preocupação com", t)
+    return t
+
 def limpa_texto(h):
     partes = re.split(r"(<script.*?</script>|<style.*?</style>|<title>.*?</title>|<[^>]+>)", h, flags=re.S)
-    out = [p if (p.startswith("<") or not p) else marca_ex(_texto(p)) for p in partes]
+    out = [p if (p.startswith("<") or not p) else privacidade(marca_ex(_texto(p))) for p in partes]
     h = "".join(out)
     return re.sub(r"\*\*([^*<]{1,200})\*\*", r"<b>\1</b>", h)
 

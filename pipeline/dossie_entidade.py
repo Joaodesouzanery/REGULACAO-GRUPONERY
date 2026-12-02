@@ -118,7 +118,12 @@ _maio = lambda t: bool(re.search(r"maioria|vencid", t or "", re.I))
 dec_dep = [i for i in IT if DEP.get(i["id"])]
 div_dep = [i for i in dec_dep if _maio(DEP[i["id"]]["resultado"])]
 dec = dec + dec_dep; div = div + div_dep
+def _div_regra(v):
+    _r = (RESV.get(v["item_id"]) or "").lower() if "RESV" in globals() else ""
+    if v["categoria"] in ("revisor_diverge", "diverge") and re.search(r"voto-vista|voto vista|nos termos do voto", _r) and not re.search(r"voto-vista[^.;]{0,40}vencid", _r): return False  # mesma regra nos cartões da seção 01 e na tabela da seção 04
+    return (v["categoria"] in ("vencido", "revisor_diverge", "diverge") or "vencid" in (v["voto"] or "").lower()) 
 FINAL = {i["id"]: (desfecho_item(c, DEP[i["id"]]["id"]) if DEP.get(i["id"]) else DES[i["id"]]) for i in IT}
+N_PEND = sum(1 for x in FINAL.values() if x == "pendente")
 numr = lambda i: (f"{i['numero']}ª RPO {i['data'][:4]}" if str(i["numero"]).isdigit() else num(i["numero"]))
 GRUPOS = [("Operação do sistema, perturbações e resposta da demanda", r"perturba[cç][aã]o|blecaute|apag[aã]o|sandbox|resposta (da|de) demanda|acionamento intermediado"), ("Indisponibilidade e parcela variável", r"indisponib|parcela vari[aá]vel|\bPVI\b|desligament"), ("RAP, receitas e tarifas de transmissão", r"(?<!An[aá]lise de Perturba[cç][aã]o )(?<!Perturba[cç][aã]o \()\bRAP\b(?! \d+/\d{4})|receita anual|TUST|tarifa"),
           ("Outorgas, reforços e ampliações", r"refor[cç]o|amplia[cç]|outorga|autoriza|leil[aã]o|concess"), ("Acesso e conexão", r"acesso|conex|\bCUST\b|\bCCT\b"),
@@ -142,7 +147,7 @@ _eh_sub = lambda n: any(x["diretor"] == n and "substitut" in (x.get("situacao", 
 N_SUB = sum(1 for n in board if _eh_sub(n)); N_TIT = len(board) - N_SUB
 S = [d.capa(KIT["capa"], "50% 55%", f"Dossiê completo · {d.NOME_AG.get(AG, AG.upper())}", TIT, arg("--subtitulo", "Diretoria, processos e decisões que afetam a entidade"),
             f"Reuniões públicas da diretoria de {DESDE[:4]} a {fmtd(ult)}. Só fontes públicas.",
-            [(len(IT), "itens no tema desde " + DESDE[:4]), (f"{len(dec) - len(div)} de {len(dec)}", f"decididos sem voto divergente ({len(dec)} decididos; {len(IT) - len(dec)} sem decisão)"), (len(vist), "itens com pedido de vista"), (f"{N_TIT} + {N_SUB}", f"{N_TIT} titulares + {N_SUB} substitut{'a' if N_SUB == 1 else 'os'} em exercício")], logo_cliente=arg("--logo"))]
+            [(len(IT), "itens no tema desde " + DESDE[:4]), (f"{len(dec) - len(div)} de {len(dec)}", f"decididos na sessão sem voto divergente ({len(IT) - N_PEND} decididos no total; {N_PEND} sem decisão)"), (len(vist), "itens com pedido de vista"), (f"{N_TIT} + {N_SUB}", f"{N_TIT} titulares + {N_SUB} substitut{'a' if N_SUB == 1 else 'os'} em exercício")], logo_cliente=arg("--logo"))]
 
 # 1. diretoria atual
 def ficha(nome):
@@ -160,7 +165,7 @@ def ficha(nome):
     ASTER.add(nome) if _ast else None
     linhas = [_m,
               f"<b>Formação:</b> {E(corte(p.get('formacao') or '—', 230))}", E(corte(" ".join(f for f in re.split(r"(?<=[.;])\s+", p.get("minibio") or "Minibio em preparação.") if not (OMIT and OMIT.search(f))), 340)),
-              f"<b>Nos itens do tema:</b> {len(V)} voto{'s' if len(V) != 1 else ''}{' (n baixo)' if len(V) < 20 else ''}, relatou {sum(1 for v in V if v['eh_relator'])}, divergiu {sum(1 for v in V if v['categoria'] in ('vencido', 'revisor_diverge', 'diverge'))}, pediu vista {sum(1 for v in V if v['categoria'] == 'vista')}"]
+              f"<b>Nos itens do tema:</b> {len(V)} voto{'s' if len(V) != 1 else ''}{' (n baixo)' if len(V) < 20 else ''}, relatou {sum(1 for v in V if v['eh_relator'])}, divergiu ou vencido {sum(1 for v in V if not v['eh_relator'] and _div_regra(v))}, pediu vista {sum(1 for v in V if v['categoria'] == 'vista')}"]
     vg = next((x for x in VAC if x.get("fim") is None and nome in str(x.get("interinos", ""))), None)
     if vg:
         ant = re.search(r"mandato de ([^,)]+)", vg["cadeira"]); ant = ant.group(1).strip() if ant else ""
@@ -178,7 +183,7 @@ anos = sorted({i["data"][:4] for i in IT}); cnt = collections.Counter((grupo(i),
 gs = [g for g, _ in GRUPOS] + ["Outros temas de transmissão"]
 tab = d.tabela(["Tema"] + anos + ["Total"], [[E(g)] + [cnt[(g, a)] or "" for a in anos] + [sum(cnt[(g, a)] for a in anos)] for g in gs if any(cnt[(g, a)] for a in anos)])
 S.append(d.tecnica("02 · Processos", "Itens da diretoria que envolvem a entidade, por tema e ano", tab + d.grade(d.conceito("", "Desfechos (situação final de cada item)", "", texto=d.barras([(k, v, "itens") for k, v in collections.Counter(FINAL.values()).most_common()])),
-                   d.conceito("", "Como ler", "", texto=f"<p>{len(IT)} itens desde {DESDE[:4]} citam a entidade em tema de transmissão; {len(dec) - sum(1 for i in IT if DEP[i["id"]])} foram decididos na própria sessão; {sum(1 for i in IT if DEP[i["id"]])} ficaram em vista, retirada ou diligência e foram decididos depois; {len(IT) - len(dec)} seguem sem decisão posterior na base. O recorte é transmissão (linhas, subestações, RAP, CUST/MUST, parcela variável); itens da entidade em geração, multas de outros temas ou comercialização não entram. Os {len(vist)} itens com pedido de vista (inclui os ainda pendentes) estão contados entre os decididos quando foram decididos depois. O voto de quem só acompanhou o relator é aproximado. Qualidade da base (conferência cega por amostra): voto por diretor 85% (2018–2023) e 87% (2024–2026); mede consistência, não verdade absoluta.</p>"), cols=2), AG,
+                   d.conceito("", "Como ler", "", texto=f"<p>{len(IT)} itens desde {DESDE[:4]} citam a entidade em tema de transmissão; {len(dec) - sum(1 for i in IT if DEP[i["id"]])} foram decididos na própria sessão; {sum(1 for i in IT if DEP[i["id"]])} ficaram em vista, retirada ou diligência e foram decididos depois; {N_PEND} {"segue" if N_PEND == 1 else "seguem"} sem decisão posterior na base. O recorte é transmissão (linhas, subestações, RAP, CUST/MUST, parcela variável); itens da entidade em geração, multas de outros temas ou comercialização não entram. Os {len(vist)} itens com pedido de vista (inclui os ainda pendentes) estão contados entre os decididos quando foram decididos depois. O voto de quem só acompanhou o relator é aproximado. Qualidade da base (conferência cega por amostra): voto por diretor 85% (2018–2023) e 87% (2024–2026); mede consistência, não verdade absoluta.</p>"), cols=2), AG,
                    "Classificação por tema feita por palavras do assunto; um item entra no primeiro tema que casar."))
 rec = [i for i in reversed(IT) if i["data"] >= (datetime.date.today() - datetime.timedelta(days=730)).isoformat()][:5]
 n2 = sum(1 for i in IT if i["data"] >= (datetime.date.today() - datetime.timedelta(days=730)).isoformat())
@@ -248,7 +253,10 @@ if MENC:
 rows = []
 for n in board:
     V = [v for i in IT for v in VOT[i["id"]] if v["diretor"] == n]
-    rows.append([E(n), len(V), sum(1 for v in V if v["eh_relator"]), sum(1 for v in V if v["categoria"] in ("acompanha", "revisor_acompanha")), sum(1 for v in V if (v["categoria"] in ("vencido", "revisor_diverge", "diverge") or "vencid" in (v["voto"] or "").lower()) and not _vv_vence(v)), sum(1 for v in V if v["categoria"] == "vista"), sum(1 for v in V if not v["eh_relator"] and v["categoria"] not in ("acompanha", "revisor_acompanha", "vencido", "revisor_diverge", "diverge", "vista"))])
+    _rl = [v for v in V if v["eh_relator"]]; _ot = [v for v in V if not v["eh_relator"]]
+    _dv = [v for v in _ot if _div_regra(v)]; _ac = [v for v in _ot if v not in _dv and v["categoria"] in ("acompanha", "revisor_acompanha")]
+    _vi = [v for v in _ot if v not in _dv and v not in _ac and v["categoria"] == "vista"]
+    rows.append([E(n), len(V), len(_rl), len(_ac), len(_dv), len(_vi), len(_ot) - len(_dv) - len(_ac) - len(_vi)])  # colunas exclusivas: somam o total
 DUR = prazos.duracoes(AG, desde=DESDE); ks = {prazos.chave(i["processo"]) for i in IT} - {None}
 st = sorted(v[0] for k, v in DUR.items() if k in ks and v[2] > 1 and v[3])
 pz = (f"<p>Mediana de <b>{statistics.median(st):.0f} dias</b> entre a 1ª sessão e a decisão (intervalo interquartil {st[len(st) // 4]}–{st[3 * len(st) // 4]} dias), só processos deste recorte que passaram por mais de uma sessão desde {DESDE[:4]} (n = {len(st)}{'; indicativo' if len(st) < 10 else ''}).</p>" if len(st) >= 3 else f"<p>Só {len(st)} processo(s) do recorte passaram por mais de uma sessão; sem mediana.</p>")
