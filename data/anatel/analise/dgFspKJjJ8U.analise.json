@@ -1,0 +1,123 @@
+{
+  "meta": {"video_id": "dgFspKJjJ8U", "fonte": "legenda automática do YouTube; falantes inferidos pela legenda (rótulos frequentemente trocados); ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "959", "data": "2026-11-04", "formato": "presencial (casa cheia), reunião ordinária",
+    "presidente_da_sessao": "Baigorri (Diretor-Presidente; último dia de mandato)",
+    "diretores_presentes": ["Baigorri", "Alexandre Freire", "Octavio Pieranti", "Edson Holanda", "Suzana Rodrigues"],
+    "ausentes": [],
+    "observacoes": ["Vídeo começa com ~8 min de vinhetas institucionais; sessão abre em 0:08:08.", "Último dia de mandato do presidente Baigorri (fim legal 04/11/2026); Nilo Pasquali volta ao conselho no dia seguinte, segundo Pieranti.", "Após a pauta: homenagens ao presidente, cerimônia do Prêmio Anatel Mérito Concorrencial 2026 e inauguração de exposição de memória (sem deliberação).", "Pauta de 51 itens: maioria aprovada em bloco por unanimidade; pedidos de vista de recursos do FUST convertidos em debate sobre SVA; retiradas de pauta."]
+  },
+  "itens": [
+    {
+      "id": "extrapauta-1", "ts": "0:09:26",
+      "processo": "", "interessado": "GIRED / EAD (recursos do leilão de 700 MHz)",
+      "assunto": "Extrapauta: prestação de contas das ações do GIRED no período de defesa (excedente de cerca de R$ 46 milhões dividido entre telecomunicações e radiodifusão; novo leilão reverso previsto para dezembro; R$ 23 milhões para plataforma Mais BR de TV 3.0)",
+      "tema": ["outorga e espectro", "radiodifusão / TV 3.0", "institucional"],
+      "relator": "Octavio Pieranti", "resultado": "apresentação informativa, sem deliberação",
+      "resumo_voto": "Apresentação por transparência das ações do GIRED; 235 localidades contempladas no primeiro leilão, cumprimento atestado pelo Conselho.",
+      "votos": [
+        {"diretor": "Octavio Pieranti", "voto": "apresenta extrapauta (informe)", "ts": "0:09:26", "justificativa": "retomar por transparência a apresentação não feita durante o período de defesa", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "extrapauta-2", "ts": "0:25:23",
+      "processo": "", "interessado": "GAISP / TCU",
+      "assunto": "Extrapauta: recomendação do TCU sobre governança e publicidade nas contratações do GAISP, já antecipada pela agência (regulamento de fiscalização e regulamento parametral)",
+      "tema": ["institucional/TCU", "governança"],
+      "relator": "Edson Holanda", "resultado": "informe, sem deliberação",
+      "resumo_voto": "Agência respondeu ao TCU que já havia atendido a recomendação dois meses antes.",
+      "votos": [
+        {"diretor": "Edson Holanda", "voto": "apresenta extrapauta (informe)", "ts": "0:25:23", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "bloco-unanimidade", "ts": "0:30:45",
+      "processo": "", "interessado": "diversos",
+      "assunto": "Itens aprovados em bloco por unanimidade: pauta Freire itens 1 a 6 e 8 a 13; pauta Pieranti itens 14 a 20; pauta Edson itens 21 a 24, 26 e 28 a 34; pauta Susana itens 38 a 43, 45, 46 e 48 a 51; pedidos de vista 1, 3, 7, 32 e 33 (prorrogação de vistas por 120 dias)",
+      "tema": ["deliberação em bloco"],
+      "relator": "diversos", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Itens sem destaque aprovados conjuntamente; matérias disponíveis no site após a reunião. Edson Holanda e outros agradeceram a aprovação de projetos adicionais do GAISP (relatora Susana Rodrigues).",
+      "votos": [
+        {"diretor": "Baigorri", "voto": "aprova (em bloco)", "ts": "0:30:45", "confianca": "media"},
+        {"diretor": "Alexandre Freire", "voto": "aprova (em bloco)", "ts": "0:30:45", "confianca": "media"},
+        {"diretor": "Octavio Pieranti", "voto": "aprova (em bloco)", "ts": "0:30:45", "confianca": "media"},
+        {"diretor": "Edson Holanda", "voto": "aprova (em bloco)", "ts": "0:30:45", "confianca": "media"},
+        {"diretor": "Suzana Rodrigues", "voto": "aprova (em bloco)", "ts": "0:30:45", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "PV-FUST", "ts": "0:34:56",
+      "processo": "", "interessado": "prestadoras de SCM/provedores (recursos contra lançamento de crédito tributário do FUST)",
+      "assunto": "Pedidos de vista 2, 4, 5, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 22, 23, 24, 29 e 31 (pauta do presidente): recursos contra decisão da Superintendência de Controle de Obrigações sobre lançamentos da contribuição ao FUST; voto-vista do presidente sobre serviço de valor adicionado (SVA/SCI) e base de cálculo",
+      "tema": ["FUST / contribuição", "serviço de valor adicionado (SVA/SCI)", "fiscalização e sanções", "recursos administrativos"],
+      "relator": "diversos (vários relatores; vistor: Baigorri)", "resultado": "convertido em diligência (oitiva da PFE) e concedida vista a Edson Holanda; sem decisão de mérito",
+      "resumo_voto": "Baigorri, em voto-vista, propôs rever o alcance da Análise 5/2019 (SCI absorvido pelo SCM), reconhecer possibilidade jurídica de atividades autônomas (ex.: livro digital), com parâmetro de presunção: se telecom for mais da metade do preço, verificação simplificada; se SVA for metade ou mais, exame aprofundado; acompanha desprovimento dos recursos (parcial nos PV5 e PV12) divergindo parcialmente das fundamentações. Procurador-geral Cássio Cavalcanti pediu diligência à PFE. Edson Holanda pediu vista.",
+      "votos": [
+        {"diretor": "Baigorri", "voto": "voto-vista: propõe nova tese sobre SVA e acompanha resultado dos relatores, divergindo parcialmente das fundamentações", "ts": "0:35:37", "justificativa": "Lei Geral: SVA não é telecomunicação; necessidade de comprovar efetiva disponibilização e correspondência fiscal e contábil; casos com 85% a 98% do preço atribuído ao SCI exigem demonstração", "tom": "técnico e didático", "confianca": "alta"},
+        {"diretor": "Octavio Pieranti", "voto": "diverge da proposta do presidente; mantém posição e acompanha os relatores; acolhe sugestão de determinar à fiscalização simplificar e aperfeiçoar a fiscalização de receitas", "ts": "0:49:26", "justificativa": "tese de autonomia do SVA exorbita o escopo dos casos concretos; ausência de estudo de impacto, consulta pública e parecer da Procuradoria; aplicar só a fatos geradores futuros", "confianca": "media"},
+        {"diretor": "Alexandre Freire", "voto": "não antecipa voto; retirará de pauta processo de sua relatoria", "ts": "0:54:49", "justificativa": "em deferência à tese do presidente e ao estudo do vistor Edson Holanda", "confianca": "alta"},
+        {"diretor": "Edson Holanda", "voto": "pede vista", "ts": "0:55:27", "justificativa": "relator da Norma 4/95; presunção relativa, necessidade de organização contábil e notas segregadas; ressalva que consulta à procuradoria não deve virar condicionante habitual", "confianca": "alta"},
+        {"diretor": "Suzana Rodrigues", "voto": "aguarda manifestação da procuradoria e do vistor", "ts": "0:58:38", "justificativa": "mantém votos já dados; prefere aguardar", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "34-35", "ts": "0:59:01",
+      "processo": "53500.110830/2026 e 53500.110813/2026 (numeração parcial pela legenda)", "interessado": "TIM S.A. (terceiras interessadas: Claro, Telefônica, Arqia, Telcomp; titulares primárias Unifique e Amazônia 5G)",
+      "assunto": "Pedidos de vista 34 e 35: uso de radiofrequências em caráter secundário nas subfaixas 708-718 MHz e 763-773 MHz (faixa de 700 MHz), em municípios do Sul e de São Paulo, por 5 anos",
+      "tema": ["autorização de uso secundário de radiofrequência", "exploração industrial de radiofrequência", "faixa de 700 MHz", "GT Consensualidade"],
+      "relator": "Octavio Pieranti", "resultado": "aprovado o voto-vista de Edson Holanda (defere uso secundário); relator vencido; pedido de diligência do procurador-geral não acatado",
+      "resumo_voto": "Relator propôs indeferir por entender que o pedido seria exploração industrial vedada pelo edital (item 2.2) e art. 41 §3 do RUE, em arranjo comercial mais amplo. Edson (vistor) divergiu no mérito: uso secundário (art. 19 RUE, ato unilateral, precário) difere de exploração industrial (contrato entre prestadoras); defere, com organização da coexistência entre as interessadas. Reconhecida competência, deferido ingresso das terceiras e indeferido prazo adicional.",
+      "votos": [
+        {"diretor": "Edson Holanda", "voto": "voto-vista: diverge em parte do relator, defere uso secundário", "ts": "0:59:59", "justificativa": "distinção entre uso secundário (art. 19) e exploração industrial; acompanha o relator nas preliminares", "tom": "técnico", "confianca": "alta"},
+        {"diretor": "Octavio Pieranti", "voto": "relator, mantém indeferimento (vencido)", "ts": "1:15:36", "justificativa": "operação integra arranjo comercial mais amplo com titulares primárias; conclusão da área técnica; desvia da política do Ministério das Comunicações; GT sem competência regimental", "confianca": "alta"},
+        {"diretor": "Alexandre Freire", "voto": "acompanha a divergência (voto-vista)", "ts": "1:27:44", "justificativa": "semelhança com o caso Unit; GT Consensualidade como espaço de experimento institucional", "confianca": "media"},
+        {"diretor": "Suzana Rodrigues", "voto": "acompanha o voto-vista", "ts": "1:31:56", "justificativa": "dúvida sobre contrato de compartilhamento foi endereçada pelo vistor; faz coro às observações de Freire sobre o GT Consensualidade", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "acompanha o voto-vista", "ts": "1:32:32", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "35", "ts": "1:32:59",
+      "processo": "53500.072943/2023", "interessado": "operadoras de SMP; Ministério das Comunicações",
+      "assunto": "Proposta de nova resolução sobre obrigações relativas à itinerância no SMP em municípios de pequeno porte, localidades não sede e rodovias",
+      "tema": ["itinerância (roaming) SMP", "conectividade em rodovias", "regulação normativa"],
+      "relator": "Suzana Rodrigues", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova a resolução; elogios à articulação com o Ministério das Comunicações e à área técnica.",
+      "votos": [
+        {"diretor": "Suzana Rodrigues", "voto": "relatora, aprova", "ts": "1:33:22", "confianca": "media"},
+        {"diretor": "Alexandre Freire", "voto": "acompanha integralmente a relatora", "ts": "1:45:46", "justificativa": "sintonia com a política do Ministério das Comunicações; foi relator da consulta pública", "confianca": "alta"},
+        {"diretor": "Octavio Pieranti", "voto": "acompanha integralmente", "ts": "1:47:02", "confianca": "alta"},
+        {"diretor": "Edson Holanda", "voto": "acompanha integralmente", "ts": "1:47:21", "justificativa": "conectividade como insumo transversal; déficit de 45-50% em rodovias", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "acompanha integralmente a relatora", "ts": "1:48:06", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "47", "ts": "1:49:23",
+      "processo": "53500.011497/2026", "interessado": "Anatel (SPR)",
+      "assunto": "Proposta de Agenda Regulatória para o biênio 2027-2028 (32 iniciativas regulamentares e 5 avaliações de resultado regulatório; CP 25/2026)",
+      "tema": ["agenda regulatória", "regulação normativa", "consulta pública"],
+      "relator": "Suzana Rodrigues", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova a agenda; iniciativas concluídas antes da publicação são excluídas da versão definitiva.",
+      "votos": [
+        {"diretor": "Suzana Rodrigues", "voto": "relatora, aprova", "ts": "1:49:38", "justificativa": "instrumento de previsibilidade, transparência e priorização com recursos limitados (Lei 13.848/2019)", "confianca": "alta"},
+        {"diretor": "Alexandre Freire", "voto": "acompanha a relatora", "ts": "1:55:50", "confianca": "media"},
+        {"diretor": "Octavio Pieranti", "voto": "acompanha integralmente", "ts": "1:58:41", "justificativa": "primeira agenda é de 2015; ferramenta de previsibilidade e boas práticas", "confianca": "alta"},
+        {"diretor": "Edson Holanda", "voto": "acompanha integralmente", "ts": "1:59:56", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "acompanha a relatora", "ts": "2:00:13", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "36, 37, 44", "ts": "1:49:07", "motivo": "Susana Rodrigues retirou de pauta recursos do FUST (destacados por Edson Holanda) diante das discussões do tema, com anuência do presidente"},
+    {"id": "7 (pauta Freire)", "ts": "0:59:01", "motivo": "retirada de pauta a pedido do relator Alexandre Freire"},
+    {"id": "25 e 27 (pauta Edson)", "ts": "0:29:19", "motivo": "destaque de Edson Holanda para retirada de pauta"},
+    {"id": "PV 6, 8, 12, 14, 20, 21, 25, 26, 27, 28 e 30", "ts": "0:29:19", "motivo": "pedidos de vista retirados de pauta (apregoados no início)"}
+  ],
+  "limites_da_analise": [
+    "Rótulos de falante da legenda estão frequentemente trocados (ex.: Vicente Aquino e Nilo Pasquali aparecem como falantes, mas são apenas citados ou ausentes); identidade dos votos inferida pelo conteúdo.",
+    "Presidente da sessão = Baigorri, inferido por mandatos.json (Diretor-Presidente com fim em 04/11/2026) e pela fala de abertura; confiança media nos votos dele.",
+    "Autor do voto de 0:49:26 (diverge do presidente no FUST) atribuído a Octavio Pieranti por inferência; incerto.",
+    "Voto de Alexandre Freire em 1:27:44 e de Pieranti em 1:15:36 atribuídos pelo conteúdo; legenda os rotula errado.",
+    "Números de processo parciais ou possivelmente errados na legenda; os numerosos itens do FUST e do bloco de unanimidade não têm assunto individual na transcrição.",
+    "Falas de homenagem (2:01 a 2:50) e cerimônia de premiação (2:50 a 3:16) não têm deliberação e não foram itemizadas."
+  ]
+}

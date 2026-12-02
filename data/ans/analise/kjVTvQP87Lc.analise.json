@@ -1,0 +1,32 @@
+{
+ "meta": {"video_id": "kjVTvQP87Lc", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "1ª Reunião Extraordinária", "data": "2026-01-27", "formato": "presencial/híbrida",
+  "presidente_da_sessao": "Wadih Damous (Diretor-Presidente)",
+  "diretores_presentes": ["Wadih Damous", "Lenise Secchin", "Eliane Medeiros", "Carla Soares"],
+  "ausentes": [],
+  "observacoes": ["Reunião extraordinária para deliberar um item do Rol de Procedimentos (UAT 176, momelotinibe para mielofibrose). Item único, aprovado por unanimidade."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:04:12",
+   "processo": "UAT 176 (Nota Técnica 2/2026)", "interessado": "Diretoria de Normas e Habilitação dos Produtos (DIPRO) / GGRAS",
+   "assunto": "Atualização do Rol de Procedimentos e Eventos em Saúde: inclusão do medicamento oral momelotinibe para mielofibrose de risco intermediário e alto com anemia (DUT 64; altera o Anexo II da RN 465), recomendação final favorável da Cosaúde",
+   "tema": ["regulação normativa", "rol de procedimentos e eventos em saúde", "incorporação de tecnologia", "planos de saúde", "participação social (consulta pública 163/2025, audiência pública 61/2025)"],
+   "relator": "Lenise Secchin", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora acolhe a Nota Técnica 2/2026, aprecia o relatório de consolidação da participação social e o relatório final da Cosaúde, e aprova a minuta de RN que inclui o momelotinibe no Rol com DUT 64, cobertura obrigatória nos dois critérios (primeira linha com hemoglobina menor que 10 e refratários ou intolerantes ao ruxolitinibe). Impacto orçamentário apresentado pela área técnica: cerca de R$ 3,4 milhões/ano.",
+   "votos": [
+    {"diretor": "Lenise Secchin", "voto": "relatora, aprova", "ts": "0:11:07", "justificativa": "análise técnica e científica baseada em evidências, DUT definida na Cosaúde, relevância para pacientes com doença crônica rara; destaca falta de pessoal e cumprimento de prazos", "confianca": "media"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha integralmente o relator", "ts": "0:15:54", "justificativa": "destaca a participação social como garantia de direitos e a decisão baseada em evidência científica", "confianca": "alta"},
+    {"diretor": "Carla Soares", "voto": "acompanha integralmente o voto da relatora", "ts": "0:17:24", "justificativa": "reforça a excelência da análise técnica", "confianca": "alta"},
+    {"diretor": "Wadih Damous", "voto": "acompanha integralmente o voto da relatora", "ts": "0:17:57", "justificativa": "decidir com base em evidência científica e sensibilidade social; contraponto a ataques à democracia", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: o marcador {Eliane Medeiros} em 0:11:07 está na fala da relatora Lenise Secchin (voto lido); o marcador {Carla Soares} em 0:17:17 refere-se ao fim da fala de Eliane e à fala do presidente; atribuições inferidas pelo contexto.",
+  "Presidente não nomeado na legenda: voto de Wadih Damous (Diretor-Presidente desde 2025-09-02, conforme mandatos.json) atribuído por inferência, confiança media.",
+  "Nomes e termos médicos da legenda podem estar errados (momelotinibe, ruxolitinibe)."
+ ]
+}

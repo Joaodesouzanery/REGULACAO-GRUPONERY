@@ -1,0 +1,746 @@
+{
+ "meta": {
+  "video_id": "HqqqfGfjK0U",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (a sessão pública começa por volta de 0:54); ts de quem só acompanha são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "18ª Reunião Ordinária Pública (HOP 18/2026)",
+  "data": "2026-09-30",
+  "formato": "presencial, transmitida ao vivo",
+  "presidente_da_sessao": "Leandro Safatle (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Leandro Safatle",
+   "Daniel Meirelles",
+   "Daniela Marreco",
+   "Thiago Campos",
+   "Marcelo Moreira"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aberta às 10h30 de 30/09/2026 e encerrada às 16h05; abertura com informes dos diretores (missão à China e memorando com Hong Kong, produtividade da CAJIS, melhores empregadores, SNCR e receita eletrônica, IMDRF, fila zero de saneantes).",
+   "Itens 3.1.7.3, 3.1.7.4, 3.2.1.1, 3.2.3.2 e 3.5.4 tiveram requerimentos de sigilo votados no início, todos rejeitados.",
+   "Itens de recurso restantes: sessão reservada (3.5.7.1 e 4.5.2.1) ou circuito deliberativo de 5 dias."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.1.7.3 (sigilo)",
+   "ts": "1:35:00",
+   "processo": "",
+   "interessado": "recorrente de produto de tabaco de uso oral",
+   "assunto": "Requerimento de sigilo do item 3.1.7.3 (recurso sobre produto de tabaco de uso oral e a expressão mascado, sugado ou ingerido)",
+   "tema": [
+    "recursos administrativos",
+    "requerimento de sigilo",
+    "produtos fumígenos derivados do tabaco"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "pedido de sigilo rejeitado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Relator não acata o sigilo: tema administrativo e regulatório compatível com publicidade.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, não acata o sigilo",
+     "ts": "1:35:00",
+     "confianca": "media",
+     "justificativa": "natureza administrativa e regulatória compatível com publicidade"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:36:44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator, indefere o sigilo",
+     "ts": "1:36:50",
+     "confianca": "alta",
+     "justificativa": "a discussão é interpretação da norma sanitária, não exige revelar processo de fabricação ou formulação; interesse público evidente; recorrente juntou decisão judicial pública"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "1:37:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha, não acata o sigilo",
+     "ts": "1:37:57",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.1.7.4 (sigilo)",
+   "ts": "1:38:06",
+   "processo": "",
+   "interessado": "recorrente de produto de tabaco de uso oral",
+   "assunto": "Requerimento de sigilo do item 3.1.7.4 (mesmo tema do 3.1.7.3)",
+   "tema": [
+    "recursos administrativos",
+    "requerimento de sigilo",
+    "produtos fumígenos derivados do tabaco"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "pedido de sigilo rejeitado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Relator não acata pelos mesmos motivos do item anterior.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, não acata o sigilo",
+     "ts": "1:38:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:38:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha pelas mesmas razões",
+     "ts": "1:38:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "1:38:49",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha (não consta fala clara)",
+     "ts": "1:38:55",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.2.1.1 (sigilo)",
+   "ts": "1:38:58",
+   "processo": "",
+   "interessado": "recorrente (alteração pós-registro em processo clone; RDC 954/2024)",
+   "assunto": "Requerimento de sigilo do item 3.2.1.1 (cancelamento de registro por não replicar alteração pós-registro do processo matriz no processo clone em 30 dias)",
+   "tema": [
+    "recursos administrativos",
+    "requerimento de sigilo",
+    "registro de medicamentos"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "pedido de sigilo rejeitado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Relator vê ausência de informações sensíveis; transparência.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, não acata o sigilo",
+     "ts": "1:39:15",
+     "confianca": "media",
+     "justificativa": "não vê informações sensíveis a ponto de justificar sigilo"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:39:24",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator, indefere o sigilo",
+     "ts": "1:39:33",
+     "confianca": "alta",
+     "justificativa": "datas, expedientes e a resolução de cancelamento já são públicos; dossiê do insumo não está em julgamento"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "1:40:01",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "1:40:04",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3.2 (sigilo)",
+   "ts": "1:40:10",
+   "processo": "",
+   "interessado": "NOS Neuroortopédic Surgeries (comércio, importação e exportação de material cirúrgico)",
+   "assunto": "Requerimento de sigilo do item 3.2.3.2 (auto de infração por divergência dimensional de prótese de disco cervical na importação)",
+   "tema": [
+    "recursos administrativos",
+    "requerimento de sigilo",
+    "produtos para saúde",
+    "fiscalização e sanções"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "pedido de sigilo rejeitado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Relator pelo não acatamento, sem informação sensível ou restrita.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, não acata o sigilo",
+     "ts": "1:40:21",
+     "confianca": "alta",
+     "justificativa": "regra da transparência; nenhuma informação sensível"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:40:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator, indefere o sigilo",
+     "ts": "1:40:39",
+     "confianca": "alta",
+     "justificativa": "divergência apurada por conferência documental e visual; dimensão do produto registrado é informação pública"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "1:41:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "1:41:07",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.5.4.1 a 3.5.4.5 (sigilo)",
+   "ts": "1:41:10",
+   "processo": "",
+   "interessado": "Farmoquímica S.A. (linha Varicel)",
+   "assunto": "Requerimento de sigilo dos itens 3.5.4.1 a 3.5.4.5 (cancelamento de notificações de cosméticos por rotulagem e marca)",
+   "tema": [
+    "recursos administrativos",
+    "requerimento de sigilo",
+    "alimentos e cosméticos"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "pedido de sigilo rejeitado por unanimidade (a legenda do anúncio diz maioria, corrigido em seguida)",
+   "unanime": true,
+   "resumo_voto": "Mantida a decisão do relator da reunião anterior de não acatar o sigilo.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, mantém decisão de não acatar o sigilo",
+     "ts": "1:41:30",
+     "confianca": "alta",
+     "justificativa": "pedido já deliberado na reunião anterior"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha, indefere o sigilo",
+     "ts": "1:41:44",
+     "confianca": "alta",
+     "justificativa": "objeto é rotulagem e marca, matéria já submetida à agência, sem segredo"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "1:42:13",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:42:23",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "1:42:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1.1",
+   "ts": "1:43:26",
+   "processo": "",
+   "interessado": "advertências sanitárias e mensagens em embalagens e expositores de fumígenos derivados do tabaco (HOP 17, voto 183/2026)",
+   "assunto": "Informe e sorteio de relator dos dois processos regulatórios sobre advertências sanitárias de produtos fumígenos (propostas de IN em consulta pública de 45 dias aprovadas na HOP 17)",
+   "tema": [
+    "produtos fumígenos derivados do tabaco",
+    "regulação normativa",
+    "sorteio de relatoria"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "relator sorteado: Marcelo Moreira, para ambos os processos",
+   "unanime": true,
+   "resumo_voto": "Marcelo Moreira informa que não houve deliberação de inclusão como tema de atualização periódica, exigindo sorteio (RDC 585/2021, Portaria 162/2021); sugere um só relator; presidente concorda e os demais dizem de acordo.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "informe, sugere relator único",
+     "ts": "1:44:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "de acordo, conduz o sorteio",
+     "ts": "1:47:43",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "1:48:30",
+   "processo": "25351.933079/2021 (legenda: 25351933079/2021)",
+   "interessado": "ASREG (assessoria de melhoria da qualidade regulatória)",
+   "assunto": "Relatório de AIR sobre modelo de ambiente regulatório experimental (sandbox regulatório) para a Anvisa e proposta de consulta pública de RDC (voto 331/2026)",
+   "tema": [
+    "regulação normativa",
+    "sandbox regulatório",
+    "análise de impacto regulatório",
+    "inovação",
+    "consulta pública"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "aprovado por unanimidade; consulta pública de 60 dias; relator sorteado para a etapa seguinte: Thiago Campos",
+   "unanime": true,
+   "resumo_voto": "Aprova a AIR e abre consulta pública de 60 dias da minuta de RDC (10 capítulos, 39 artigos): escopo restrito, entrada programada, participação de empresas ainda não regularizadas sob salvaguardas, participação social ampliada, governança em três instâncias. Apresentação técnica por Fernanda Vieira e Thiago Carvalho.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, aprova AIR e CP de 60 dias",
+     "ts": "2:05:11",
+     "confianca": "alta",
+     "justificativa": "IR conduziu a proposta com benchmark nacional e de 26 países, participação social (397 argumentos) e piloto de cosméticos personalizados; salvaguardas contra flexibilização indiscriminada"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o voto",
+     "ts": "2:23:00",
+     "confianca": "media",
+     "justificativa": "apoia o sandbox, alinhado às melhores práticas internacionais; destaca o piloto de cosméticos personalizados"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha, aprova AIR e CP de 60 dias (voto 269/2026)",
+     "ts": "2:25:32",
+     "confianca": "alta",
+     "justificativa": "sandbox não pode ser atalho de acesso ao mercado; nova norma não pode criar obstáculos aos ciclos já aprovados (ex.: cannabis, RDC 1014/2026); condução dos ciclos deve respeitar a diretoria supervisora; pede avaliar como resultados são incorporados; defende reconhecer a Anvisa como ICT"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "2:31:27",
+     "confianca": "alta",
+     "justificativa": "inovação regulatória deve ser proporcional, simples e não flexibilizar o essencial"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "segue na íntegra o voto da relatoria",
+     "ts": "2:34:34",
+     "confianca": "alta",
+     "justificativa": "iniciou o piloto de cosméticos personalizados na DIRE3; experimentação controlada gera aprendizado"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "2:35:30",
+   "processo": "",
+   "interessado": "Coordenação da Farmacopeia (COFAR)",
+   "assunto": "Proposta de IN para atualizar a lista de Denominações Comuns Brasileiras (DCB), alterando a IN 342/2024; inclusão de 24 novas DCB (voto 289/2026)",
+   "tema": [
+    "registro de medicamentos",
+    "farmacopeia",
+    "DCB",
+    "regulação normativa"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Aprova a IN; para a vacina de chicungunha recombinante adota nome harmonizado com a lista brasileira, sem seguir a DCI da OMS (RDC 955/2025, art. 25).",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "2:36:39",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "2:39:38",
+     "confianca": "alta",
+     "justificativa": "destaca a relevância da Farmacopeia Brasileira"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra",
+     "ts": "2:41:10",
+     "confianca": "alta",
+     "justificativa": "ressalva que a nomenclatura da vacina de chicungunha foge da referência da OMS, mas considera irrelevante"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "2:42:30",
+     "confianca": "alta",
+     "justificativa": "importante manter o padrão brasileiro de denominação de vacinas para evitar confusão"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator, declara aprovado",
+     "ts": "2:43:22",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "2:43:50",
+   "processo": "",
+   "interessado": "Gerência Geral de Alimentos (GGALI)",
+   "assunto": "Abertura de processo e consulta pública de RDC para alterar as RDC 88/2016 e 90/2016 (materiais, embalagens e equipamentos celulósicos em contato com alimentos; convergência com o Mercosul, silicones) (voto 253/2026)",
+   "tema": [
+    "alimentos",
+    "regulação normativa",
+    "Mercosul",
+    "consulta pública"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade; consulta pública de 45 dias; relator sorteado: Marcelo Moreira",
+   "unanime": true,
+   "resumo_voto": "Atualiza as listas positivas conforme as resoluções GMC Mercosul 40 e 42/2015 revisadas; CP de 45 dias.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "2:44:34",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha a relatora",
+     "ts": "2:51:08",
+     "confianca": "alta",
+     "justificativa": "harmonização favorece a atuação coordenada dos países da região"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra",
+     "ts": "2:51:47",
+     "confianca": "alta",
+     "justificativa": "proposta madura para participação social"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha integralmente",
+     "ts": "2:52:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha na íntegra, declara aprovado",
+     "ts": "2:52:49",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "2:54:00",
+   "processo": "",
+   "interessado": "Alanac (Henrique Tada) e Sindusfarma (Luciana Carvalho Carrasco), com manifestação oral",
+   "assunto": "Abertura de processo, dispensa de AIR e de CP e RDC para revogar o art. 111 da RDC 742/2022 e alterar a RDC 749/2022 (bioequivalência e bioisenção de semissólidos tópicos com corticoides) (voto 254/2026)",
+   "tema": [
+    "registro de medicamentos",
+    "bioequivalência",
+    "corticoides tópicos",
+    "regulação normativa",
+    "dispensa de AIR e de consulta pública"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Substitui a exigência uniforme do estudo farmacodinâmico para corticoides tópicos por abordagem proporcional com bioisenção (RDC 749), mantendo a possibilidade de exigir o ensaio de vasoconstrição.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "3:00:12",
+     "confianca": "alta",
+     "justificativa": "alinhado a referenciais internacionais; evita risco de desabastecimento (210 registros alcançados, apenas um estudo protocolado)"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha a relatora",
+     "ts": "3:34:54",
+     "confianca": "alta",
+     "justificativa": "medida alinhada às melhores práticas, reduz custos sem comprometer segurança, qualidade e eficácia"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha integralmente",
+     "ts": "3:36:21",
+     "confianca": "alta",
+     "justificativa": "não se abandona a equivalência; permite exigir estudo in vivo quando necessário"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "3:38:14",
+     "confianca": "alta",
+     "justificativa": "proporcionalidade e abordagem baseada em risco; dispensa de CP adequada por ser simplificação"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora, declara aprovado",
+     "ts": "3:39:58",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "ts": "3:42:30",
+   "processo": "",
+   "interessado": "GGTES (Gerência Geral de Tecnologia em Serviços de Saúde)",
+   "assunto": "Abertura de processo e RDC para alterar pontualmente a RDC 978/2025 (serviços de exames de análises clínicas): coleta itinerante por posto de coleta e supervisão remota em centrais de distribuição",
+   "tema": [
+    "serviços de saúde",
+    "exames de análises clínicas",
+    "regulação normativa"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Permite que posto de coleta (serviço tipo 2) mantenha serviço itinerante e admite supervisão remota do pessoal técnico em centrais que só manipulam embalagem secundária ou terciária; incluir indicadores na avaliação de resultado regulatório, garantir participação do Conselho Nacional de Saúde e publicar documentos de fundamentação.",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, aprova",
+     "ts": "5:03:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o voto",
+     "ts": "5:12:17",
+     "confianca": "alta",
+     "justificativa": "medida aderente à realidade operacional, amplia acesso e segurança jurídica"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha integralmente",
+     "ts": "5:13:47",
+     "confianca": "alta",
+     "justificativa": "regulação que se aperfeiçoa pela experiência de implementação"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "segue na íntegra a relatoria",
+     "ts": "5:15:32",
+     "confianca": "alta",
+     "justificativa": "norma em permanente construção; ampliação de serviço exige contraprestação de controle de qualidade"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator, declara aprovado",
+     "ts": "5:17:39",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.7",
+   "ts": "5:18:43",
+   "processo": "",
+   "interessado": "GGCOS (cosméticos e saneantes); manifestação em vídeo de Peter Paiva (sabão artesanal)",
+   "assunto": "RDC para regulamentar o art. 27, par. 2º da Lei 6.360/1976 (Lei 15.154/2025) e IN com lista de grupos de produtos de higiene pessoal, cosméticos e perfumes produzidos de maneira artesanal (voto 213/2026)",
+   "tema": [
+    "cosméticos",
+    "produtos artesanais",
+    "regulação normativa",
+    "simplificação regulatória"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Requisitos técnicos e procedimentos simplificados para cosméticos artesanais, com AIR e duas consultas públicas (mais de 600 contribuições, mais de 50% acolhidas).",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova RDC e IN",
+     "ts": "5:22:44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "5:46:06",
+     "confianca": "alta",
+     "justificativa": "risco mínimo e acompanhamento dos resultados da simplificação"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "5:52:18",
+     "confianca": "alta",
+     "justificativa": "simplificação proporcional ao risco, sem perder responsabilidade sanitária"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "segue na íntegra",
+     "ts": "5:54:44",
+     "confianca": "alta",
+     "justificativa": "lei já aprovada pelo Congresso; norma traz barreira sanitária"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator, declara aprovado",
+     "ts": "5:55:56",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3.2",
+   "ts": "5:57:41",
+   "processo": "",
+   "interessado": "NOS Neuroortopédic Surgeries, comércio, importação e exportação de material cirúrgico (sustentação oral: Érica Rodrigues)",
+   "assunto": "Recurso contra multa por divergência dimensional (17 mm informados contra 16 mm registrados) de prótese de disco cervical na licença de importação (voto 295/2026)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "produtos para saúde",
+    "importação"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "recurso conhecido e desprovido; multa mantida; unânime",
+   "unanime": true,
+   "resumo_voto": "Mantém a penalidade de multa com atualização monetária (valor ilegível na legenda).",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "6:04:36",
+     "confianca": "alta",
+     "justificativa": "argumentos da recorrente sem fundamentos fáticos, técnicos ou normativos capazes de reformar a decisão"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "6:12:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra",
+     "ts": "6:12:08",
+     "confianca": "alta",
+     "justificativa": "relator refutou a tese da recorrente"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "6:12:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "segue o relator, declara aprovado",
+     "ts": "6:12:40",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.5.4.1 a 3.5.4.5",
+   "ts": "6:13:02",
+   "processo": "",
+   "interessado": "Farmoquímica S.A. (linha Varicel; notificações de cosméticos canceladas, RE 3373/2024)",
+   "assunto": "Recursos contra cancelamento de notificações de cosméticos por alegações terapêuticas e nome comercial; retorno de vista da HOP 21/2025",
+   "tema": [
+    "recursos administrativos",
+    "cosméticos",
+    "rotulagem e alegações terapêuticas",
+    "fiscalização e sanções"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "novo pedido de vista (Daniela Marreco); sem decisão na sessão",
+   "unanime": false,
+   "resumo_voto": "Na HOP 21/2025 o então relator Rômison Mota votou por conhecer e negar provimento; vista a Daniel Meirelles e Thiago Campos. Hoje Daniel Meirelles propõe provimento parcial (retorno à GGCOS para reavaliar as alterações de rotulagem) e Thiago Campos nega provimento; Daniela Marreco pede vista.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator (sucede Rômison Mota); voto próprio não captado, presume manter negar provimento",
+     "ts": "6:13:02",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "voto-vista: conhece e dá provimento parcial, devolve à gerência para reavaliar",
+     "ts": "6:14:19",
+     "confianca": "alta",
+     "justificativa": "reconhece irregularidade das alegações originais, mas as alterações de rotulagem feitas durante o efeito suspensivo merecem análise; afasta o fundamento de que a marca Varicel isoladamente induz a erro"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "voto-vista (voto 268/2026): conhece e nega provimento, mantém o cancelamento",
+     "ts": "6:26:35",
+     "confianca": "alta",
+     "justificativa": "dizeres prometem alívio dos sintomas da insuficiência venosa; marca evoca tratamento de varizes (art. 5 da Lei 6.360 e RDC 907/2024); Varicel materna contradiz produtos irmãos; validade aferida na data do ato; notificação é autodeclaratória; recomenda monitorar produtos para pernas e levar ao comitê de enquadramento"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "pede vista",
+     "ts": "6:32:52",
+     "confianca": "alta",
+     "justificativa": "concorda com aspectos de ambos os votos; quer aprofundar, inclusive a discussão de marca guarda-chuva (umbrella branding)"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.5",
+   "motivo": "retirado de pauta pelo diretor relator (3:41:44)"
+  },
+  {
+   "id": "3.2.1.2",
+   "motivo": "transferido para a próxima reunião pública a pedido da recorrente"
+  },
+  {
+   "id": "3.1.7.3 e 3.1.7.4",
+   "motivo": "recursos sobre produto de tabaco de uso oral, com manifestações em vídeo; sigilo rejeitado, mas julgamento do mérito não aparece na sessão pública (provável circuito deliberativo)"
+  },
+  {
+   "id": "3.5.7.1 e 4.5.2.1",
+   "motivo": "julgamento em sessão reservada"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda chama Daniel Meirelles de Daniel Pereira; mapeado para Daniel Meirelles (diretor com voto em vista citado como Daniel Meirelles na fala de Thiago Campos).",
+  "Leandro Safatle presidiu e é nomeado na legenda; seus votos de seguidor têm ts aproximado e confiança media.",
+  "Números de processo quase todos ausentes na legenda; só o 2.1 tem número parcial.",
+  "Item 1.1: respostas De acordo de outros diretores sem identificação de falante.",
+  "Item 3.5.4: voto de Marcelo Moreira como relator e posição do presidente não captados; Daniela pediu vista, resultado final inferido.",
+  "Valor da multa no 3.2.3.2 ilegível. Salto de ts entre 3:41 e 5:03 na legenda (pausa para almoço); ts do 2.6 e seguintes seguem a legenda.",
+  "Sessões reservada e circuito deliberativo não fazem parte do vídeo."
+ ]
+}

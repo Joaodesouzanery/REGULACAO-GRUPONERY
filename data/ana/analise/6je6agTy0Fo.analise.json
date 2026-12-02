@@ -1,0 +1,248 @@
+{
+ "meta": {
+  "video_id": "6je6agTy0Fo",
+  "fonte": "data/ana/transcricoes/6je6agTy0Fo.json",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "816",
+  "data": "2021-03-01",
+  "formato": "deliberativa ordinária, híbrida (Teams)",
+  "presidente_da_sessao": "Cristiane Battiston",
+  "diretores_presentes": [
+   "Cristiane Battiston",
+   "Vitor Saback",
+   "Ricardo Andrade",
+   "Marcelo Cruz",
+   "Oscar Cordeiro"
+  ],
+  "ausentes": [],
+  "observacoes": "Intervalo de 5 min após o item 3. Item 3 originalmente portaria, convertida em resolução por orientação do procurador."
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:04:39",
+   "processo": "1648/2020",
+   "interessado": "Furnas e Mascarenhas de Moraes (UHEs, Rio Grande); ONS",
+   "assunto": "Referendo de resolução que estabelece condições de operação dos reservatórios de Furnas e Mascarenhas de Moraes para recuperação de volumes ao fim do período chuvoso 2021",
+   "tema": [
+    "outorga",
+    "operação de reservatórios",
+    "usos múltiplos",
+    "hidrelétrica"
+   ],
+   "relator": "Vitor Saback",
+   "resultado": "Aprovado por unanimidade (ratificado o ato ad referendum)",
+   "unanime": true,
+   "resumo_voto": "Relator recomendou aprovar a resolução (cotas 762 m em Furnas e 663 m em Mascarenhas como referência; descargas limitadas em estado de atenção), dispensada AIR por urgência.",
+   "votos": [
+    {
+     "diretor": "Vitor Saback",
+     "voto": "relator, aprova",
+     "ts": "0:05:07",
+     "justificativa": "Recomenda aprovação da resolução com limites de descarga abaixo das cotas de referência, para recuperar os reservatórios e preservar usos múltiplos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Cruz",
+     "voto": "acompanha o relator",
+     "ts": "0:14:43",
+     "justificativa": "Ratifica o voto e o ato ad referendum.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Oscar Cordeiro",
+     "voto": "acompanha o relator",
+     "ts": "0:14:50",
+     "justificativa": "Acompanha o parecer do relator e a decisão ad referendum.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Andrade",
+     "voto": "acompanha o relator",
+     "ts": "0:14:58",
+     "justificativa": "Acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Battiston",
+     "voto": "acompanha o relator",
+     "ts": "0:15:00",
+     "justificativa": "Conduz a sessão; proclama unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:15:44",
+   "processo": "870/2017",
+   "interessado": "Vale S.A. (barragem do Jacaré, Carajás, Parauapebas/PA)",
+   "assunto": "Outorga de direito de uso de recursos hídricos para reservatório de contenção de sedimentos na barragem do Jacaré, prazo de 35 anos",
+   "tema": [
+    "outorga",
+    "barragem de mineração",
+    "contenção de sedimentos",
+    "Floresta Nacional de Carajás"
+   ],
+   "relator": "Ricardo Andrade",
+   "resultado": "Outorga concedida por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Relator favorável à outorga por 35 anos; segurança da barragem compete à ANM; recomendou atualizar a nomenclatura da ANA no preâmbulo da minuta.",
+   "votos": [
+    {
+     "diretor": "Ricardo Andrade",
+     "voto": "relator, aprova",
+     "ts": "0:32:00",
+     "justificativa": "Favorável à outorga; a ANA avalia o plano de uso da água e usos múltiplos, segurança da barragem é da ANM; ajuste do preâmbulo da minuta.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Cruz",
+     "voto": "acompanha o relator",
+     "ts": "0:33:15",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Oscar Cordeiro",
+     "voto": "acompanha o relator",
+     "ts": "0:33:20",
+     "justificativa": "Havia elogiado o relato como pertinente e pedagógico, destacando a competência da ANA em unidade de conservação federal.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vitor Saback",
+     "voto": "acompanha o relator",
+     "ts": "0:33:10",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiane Battiston",
+     "voto": "acompanha o relator",
+     "ts": "0:33:30",
+     "justificativa": "Conduz a sessão; proclama unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:33:56",
+   "processo": "7698/2019",
+   "interessado": "ANA (GT Saneamento)",
+   "assunto": "Eixo temático 5 (normas de referência de saneamento) e atualização da agenda regulatória 2020/2021, com 23 temas",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "normas de referência de saneamento",
+    "Lei 14.026/2020",
+    "institucional/TCU"
+   ],
+   "relator": "Marcelo Cruz",
+   "resultado": "Aprovado por unanimidade, com implementação gradual condicionada à estrutura (pessoal, cargos, concurso, R$ 10 milhões), comunicado a órgãos e ao site; instrumento passou de portaria a resolução",
+   "unanime": true,
+   "resumo_voto": "Relator aprovou o conteúdo do eixo 5 condicionando a implementação ao provimento de pessoal, cargos, concurso e orçamento; após debate manteve a implementação gradual, com comunicação aos órgãos (MDR, Economia, Casa Civil, CGU, TCU, Congresso) e comunicado no site em vez de artigo na resolução.",
+   "votos": [
+    {
+     "diretor": "Marcelo Cruz",
+     "voto": "relator, aprova",
+     "ts": "0:58:50",
+     "justificativa": "Aprova a agenda; implementação gradual condicionada às estruturas previstas no art. 17-A da Lei 14.026 (movimentação de pessoal, 26 cargos, concurso, R$ 10 mi); mantém condicionante e aceita comunicado em ata, aos órgãos e no site.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vitor Saback",
+     "voto": "acompanha o relator",
+     "ts": "1:48:49",
+     "justificativa": "Defendia consenso e previsibilidade; ficou de acordo com as modificações finais, após reservas sobre condicionar a agenda.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Oscar Cordeiro",
+     "voto": "acompanha o relator",
+     "ts": "1:49:00",
+     "justificativa": "Propôs solução de consenso (ata, ofícios e comunicado) em vez de artigo; acompanha com as modificações.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Andrade",
+     "voto": "acompanha o relator",
+     "ts": "1:59:00",
+     "justificativa": "Elogia a preocupação do relator; reconhece que o processo de estruturação já começou e agenda pode ser revista; acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Battiston",
+     "voto": "acompanha o relator",
+     "ts": "2:00:00",
+     "justificativa": "Conduz a sessão; sugeriu artigo na resolução sobre implementação gradual, depois aceitou ata e comunicado; proclama unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "2:07:18",
+   "processo": "1721/2016",
+   "interessado": "Enel Green Power Paranapanema S.A. (UHE Paranapanema, Rio Paranapanema, Piraju/SP)",
+   "assunto": "Outorga de direito de uso de recursos hídricos para aproveitamento hidrelétrico da UHE Paranapanema (31,5 MW), vigência até 2046",
+   "tema": [
+    "outorga",
+    "hidrelétrica",
+    "Rio Paranapanema",
+    "disponibilidade hídrica"
+   ],
+   "relator": "Marcelo Cruz",
+   "resultado": "Outorga concedida por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Relator favorável à outorga conforme área técnica; recusada inclusão de condicionantes do PIRH Paranapanema pedidas pelo comitê.",
+   "votos": [
+    {
+     "diretor": "Marcelo Cruz",
+     "voto": "relator, aprova",
+     "ts": "2:20:31",
+     "justificativa": "Favorável à outorga conforme minuta e parecer técnico 9/2021.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vitor Saback",
+     "voto": "acompanha o relator",
+     "ts": "2:20:55",
+     "justificativa": "Vota com o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Andrade",
+     "voto": "acompanha o relator",
+     "ts": "2:21:09",
+     "justificativa": "Acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Oscar Cordeiro",
+     "voto": "acompanha o relator",
+     "ts": "2:21:05",
+     "justificativa": "Havia destacado que apenas casos complexos (hidrelétricas acima de 5 MW, barragens acima de 15 m) vão à diretoria.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Battiston",
+     "voto": "acompanha o relator",
+     "ts": "2:21:10",
+     "justificativa": "Conduz a sessão; proclama unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão (diretora-presidente) inferida como Cristiane Battiston pelo mandato e pelos vocativos; confiança média.",
+  "Nome Vitor Saback aparece na legenda como Victor Sabaki/Sambaqui; não consta na lista do config com essa grafia exata, mas há alias Saback.",
+  "Legenda automática com muitos erros; minutos de quem só acompanha o relator são aproximados; o marcador de falantes do .md é inferido.",
+  "Pedido de outorga do item 2 cita datas e números com erros de legenda; omitidos."
+ ]
+}

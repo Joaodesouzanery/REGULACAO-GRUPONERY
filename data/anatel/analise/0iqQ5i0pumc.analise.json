@@ -1,0 +1,94 @@
+{
+  "meta": {"video_id": "0iqQ5i0pumc", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "952", "data": "2026-04-09", "formato": "presencial/híbrida (Holanda conectado do interior do RJ)",
+    "presidente_da_sessao": "Alexandre Freire (presidente em exercício)",
+    "diretores_presentes": ["Alexandre Freire", "Octavio Pieranti", "Edson Holanda", "Nilo Pasquali"],
+    "ausentes": ["Baigorri"],
+    "observacoes": [
+      "Reunião ordinária 952; presidida por Alexandre Freire por licença médica do Diretor-Presidente Carlos Baigorri, que volta na reunião de 7/5/2026.",
+      "Nilo Pasquali (conselheiro substituto, convocado em março) é saudado como novo membro do colegiado.",
+      "Cerca de 1h45 de extrapautas: Pieranti (450 MHz cancelado em circuito deliberativo; balanço GTIP e Gired), Holanda (450 MHz, GAISP/Norte Conectado, Brasil Antenado), Freire (homenagem aos 4 anos de Baigorri, estudo de habilidades digitais, apresentação sobre os TEDs do CADI, Conselho Consultivo e ouvidoria sobre compartilhamento de postes); Holanda esclarece ofício ao CADI sobre planejamento 2026.",
+      "Pauta: 31 itens e 3 em vista; itens 2 (Freire) e 13 (Holanda) destacados para retirada; itens em vista 1, 2 e 3 com prorrogação de 120 dias; itens 10 e 18 destacados por Freire e objeto de pedido de vista.",
+      "Itens aprovados por unanimidade (bloco): Freire 1, 3 e 4; Pieranti 5 a 9 e 11; Holanda 12 e 14 a 17; Pasquali 19 a 31."
+    ]
+  },
+  "itens": [
+    {
+      "id": "ata-951", "ts": "1:44:30",
+      "processo": "", "interessado": "Conselho Diretor",
+      "assunto": "Aprovação da ata da 951ª reunião ordinária (12/3/2026)",
+      "tema": ["institucional"],
+      "relator": "Alexandre Freire", "resultado": "aprovada sem comentários",
+      "resumo_voto": "Ata aprovada sem comentários dos conselheiros.",
+      "votos": [
+        {"diretor": "Alexandre Freire", "voto": "propõe e declara aprovada a ata", "ts": "1:44:30", "justificativa": "não havendo comentários, declarada aprovada", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "5", "ts": "1:46:45",
+      "processo": "", "interessado": "Superintendências SPR e SCP",
+      "assunto": "Submissão à consulta pública da proposta de simplificação e consolidação do regulamento de remuneração pelo uso de redes (STFC, Res. 588/2012; SMP, Res. 438/2006), incluindo disposições do SCM; item 32 da agenda regulatória 2025/2026",
+      "tema": ["regulação normativa", "consulta pública", "agenda regulatória", "remuneração pelo uso de redes", "telecom"],
+      "relator": "Octavio Pieranti", "resultado": "aprovado por unanimidade (bloco de itens consensuais)",
+      "resumo_voto": "Pieranti registra a aprovação unânime da consulta pública; revisão torna o ambiente regulatório mais eficiente e consolida processo gradual, com operacionalização do uso da numeração em linha com parâmetros da UIT; parabeniza Nilo Pasquali (então superintendente da SPR) e a SCP pela liderança do projeto.",
+      "votos": [
+        {"diretor": "Octavio Pieranti", "voto": "relator, aprova", "ts": "1:46:45", "justificativa": "regulação mais eficiente e aderente ao setor, consolidação tecnicamente fundamentada, alinhada à UIT", "confianca": "alta"},
+        {"diretor": "Alexandre Freire", "voto": "acompanha o relator (unanimidade)", "ts": "1:48:37", "confianca": "media"},
+        {"diretor": "Edson Holanda", "voto": "acompanha o relator (unanimidade)", "ts": "1:48:37", "confianca": "media"},
+        {"diretor": "Nilo Pasquali", "voto": "acompanha o relator (unanimidade)", "ts": "1:48:37", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "bloco-unanimidade", "ts": "1:48:37",
+      "processo": "", "interessado": "diversos",
+      "assunto": "Itens aprovados por unanimidade sem destaque: Freire 1, 3, 4; Pieranti 5 a 9 e 11; Holanda 12 e 14 a 17; Pasquali 19 a 31; e os itens em pedido de vista 1, 2 e 3 (prorrogação de 120 dias)",
+      "tema": ["institucional", "pauta consensual"],
+      "relator": "vários", "resultado": "aprovados por unanimidade",
+      "resumo_voto": "Secretária do Conselho lê os itens aprovados por unanimidade; assuntos individuais não detalhados na transmissão (item 5 tratado à parte).",
+      "votos": [
+        {"diretor": "Alexandre Freire", "voto": "aprova (unanimidade)", "ts": "1:48:37", "confianca": "baixa"},
+        {"diretor": "Octavio Pieranti", "voto": "aprova (unanimidade)", "ts": "1:48:37", "confianca": "baixa"},
+        {"diretor": "Edson Holanda", "voto": "aprova (unanimidade)", "ts": "1:48:37", "confianca": "baixa"},
+        {"diretor": "Nilo Pasquali", "voto": "aprova (unanimidade)", "ts": "1:48:37", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "10", "ts": "1:49:26",
+      "processo": "", "interessado": "Desktop Internet Ltda.",
+      "assunto": "Recurso contra Despacho Decisório 545/2025 da Superintendência de Controle de Obrigações, que reconheceu a procedência de lançamentos de créditos tributários da contribuição ao FUST",
+      "tema": ["recursos administrativos", "FUST", "fiscalização e créditos tributários"],
+      "relator": "Octavio Pieranti", "resultado": "pedido de vista (Alexandre Freire)",
+      "resumo_voto": "Relator propõe conhecer e negar provimento: ocorreu o fato gerador da contribuição ao FUST e a decisão recorrida apurou corretamente valores devidos ao erário. Freire pede vista.",
+      "votos": [
+        {"diretor": "Octavio Pieranti", "voto": "relator, conhece e nega provimento", "ts": "1:50:00", "justificativa": "fato gerador ocorrido; valores devidos ao erário corretamente apurados", "confianca": "alta"},
+        {"diretor": "Alexandre Freire", "voto": "pede vista", "ts": "1:50:18", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "18", "ts": "1:50:36",
+      "processo": "", "interessado": "TV Alphaville Sistema de Televisão por Assinatura Ltda.",
+      "assunto": "Recurso contra Despacho Decisório 456/2025 da SCO, que reconheceu a procedência de lançamentos da contribuição ao FUST e multa de ofício (exercício 2010)",
+      "tema": ["recursos administrativos", "FUST", "fiscalização e sanções", "TV por assinatura"],
+      "relator": "Nilo Pasquali", "resultado": "pedido de vista (Alexandre Freire)",
+      "resumo_voto": "Recurso tempestivo e admissível; receitas incluídas na base de cálculo corretamente (tese em discussão em outros processos); relator sugere provimento parcial para corrigir erro material nos redutores legais (ICMS, PIS e Cofins) no cálculo da multa. Freire pede vista.",
+      "votos": [
+        {"diretor": "Nilo Pasquali", "voto": "relator, conhece e dá provimento parcial", "ts": "1:51:12", "justificativa": "base de cálculo correta, mas erro material nos redutores inflou a multa", "confianca": "alta"},
+        {"diretor": "Alexandre Freire", "voto": "pede vista", "ts": "1:52:53", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "2", "ts": "1:45:49", "motivo": "destaque de Alexandre Freire para retirada de pauta"},
+    {"id": "13", "ts": "1:45:49", "motivo": "destaque de Edson Holanda para retirada de pauta"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática: nomes e números podem estar errados (Pieranti aparece como Pierante/Perante; Pasquali como Pascoal; Baigorri como Baigor; Anatel como Natel).",
+    "Presidente da sessão inferido: Alexandre Freire, citado como presidente em exercício na legenda; Baigorri em licença médica.",
+    "Números de processo dos itens 5, 10 e 18 não aparecem de forma confiável na legenda e foram omitidos.",
+    "Votos do item 5 e do bloco de unanimidade dependem da leitura da secretária (1:48:37); minuto aproximado, confiança media/baixa.",
+    "Itens em vista 1, 2 e 3 e demais itens do bloco não têm assunto identificado na transmissão.",
+    "Minuto da aprovação da ata aproximado (lacuna entre 1:32 e 1:45:49 sem marcador).",
+    "Atribuição de falantes nas extrapautas (Pieranti, Holanda, Freire) é inferida do conteúdo; marcadores de falante da legenda estão trocados."
+  ]
+}

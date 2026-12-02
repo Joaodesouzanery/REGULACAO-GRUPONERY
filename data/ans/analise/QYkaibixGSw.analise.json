@@ -1,0 +1,28 @@
+{
+ "meta": {"video_id": "QYkaibixGSw", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "3ª Reunião Extraordinária", "data": "2026-02-14", "formato": "híbrido (presencial e videoconferência)",
+  "presidente_da_sessao": "Wadih Damous (Diretor-Presidente, inferido por mandatos.json)",
+  "diretores_presentes": ["Lenise Secchin", "Eliane Medeiros", "Jorge Aquino", "Carla Soares", "Wadih Damous"],
+  "ausentes": [],
+  "observacoes": ["Item único: Rol de Procedimentos, NTRF 4/2026 das UAT 179 e 182, ambas com recomendação final desfavorável, mantida por unanimidade.", "Carla Soares critica iniciativas parlamentares que contornam o rol em ano eleitoral."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:01:12", "processo": "NTRF 4/2026 (UAT 179 e UAT 182)", "interessado": "DIPRO / GCITS; proponentes dos medicamentos cabozantinibe e enzalutamida",
+   "assunto": "Atualização do Rol de Procedimentos e Eventos em Saúde: retorno da consulta pública (CP 16) e audiência pública 62; aprovação da nota técnica de recomendação final. UAT 179 cabozantinibe (tumores neuroendócrinos) e UAT 182 enzalutamida + TPA (câncer de próstata). Ambas desfavoráveis à incorporação.",
+   "tema": ["regulação normativa", "rol de procedimentos", "incorporação de tecnologia em saúde", "planos de saúde", "câncer"],
+   "relator": "Lenise Secchin", "resultado": "Aprovada a NTRF; incorporação não aprovada (recomendação desfavorável mantida), por unanimidade",
+   "resumo_voto": "Relatora acolheu integralmente a NTRF 4/2026: UAT 182 sem proposta de desconto da farmacêutica; impacto estimado em cerca de 54 milhões/ano (UAT 179) e 95 milhões/ano (UAT 182), segundo a apresentação.",
+   "votos": [
+    {"diretor": "Lenise Secchin", "voto": "relatora, aprova a NTRF (desfavorável à incorporação)", "ts": "0:13:16", "justificativa": "Acolhe integralmente a nota técnica; na UAT 182 a empresa não ofereceu desconto no preço, mantendo a recomendação negativa.", "confianca": "alta"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha a relatora", "ts": "0:15:44", "justificativa": "Voto não nítido na legenda; resultado unânime.", "confianca": "baixa"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha a relatora", "ts": "0:16:10", "justificativa": "Acompanha integralmente o voto da relatora.", "confianca": "alta"},
+    {"diretor": "Carla Soares", "voto": "acompanha a relatora", "ts": "0:16:49", "justificativa": "Destaca o rigor técnico-científico da ANS na incorporação de tecnologias e critica iniciativas parlamentares que contornam o rol.", "confianca": "alta"},
+    {"diretor": "Wadih Damous", "voto": "acompanha a relatora", "ts": "0:18:30", "justificativa": "Voto não explícito na legenda; resultado anunciado como unânime.", "confianca": "baixa"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": ["Presidente não nomeado na legenda: atribuído a Wadih Damous (Diretor-Presidente desde 2025-09-02 em mandatos.json), confiança baixa.", "Voto de Eliane Medeiros ininteligível na legenda; deduzido do anúncio de unanimidade.", "Números de impacto e nomes técnicos vêm da legenda automática e podem estar errados."]
+}

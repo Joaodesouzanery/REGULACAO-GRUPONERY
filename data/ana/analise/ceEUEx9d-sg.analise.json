@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "video_id": "ceEUEx9d-sg",
+  "fonte": "data/ana/analise/ceEUEx9d-sg.md",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "813",
+  "data": "2021-01-18",
+  "formato": "Reunião deliberativa ordinária pública",
+  "presidente_da_sessao": "Ricardo Andrade",
+  "diretores_presentes": [
+   "Ricardo Andrade",
+   "Oscar Cordeiro",
+   "Vitor Saback"
+  ],
+  "ausentes": [
+   "Christianne Dias (férias)",
+   "Marcelo Cruz (COVID-19)"
+  ],
+  "observacoes": "Primeira reunião deliberativa de Vitor Saback. Dois itens ad referendum de atos da diretora-presidente Christianne Dias."
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:08:45",
+   "processo": "256/2021 (numeração citada na legenda; incerta)",
+   "interessado": "Departamento de Águas e Energia Elétrica do Estado de São Paulo (DAEE)",
+   "assunto": "Ato ad referendum: outorga de direito de uso de recursos hídricos para o barramento Duas Pontes no rio Camanducaia (Amparo/SP), reservatório, prazo de 35 anos",
+   "tema": [
+    "outorga",
+    "barragem",
+    "rio Camanducaia",
+    "bacia PCJ",
+    "qualidade da água / fósforo",
+    "ação civil pública",
+    "ato ad referendum"
+   ],
+   "relator": "Oscar Cordeiro",
+   "resultado": "aprovado por unanimidade (referendo)",
+   "unanime": true,
+   "resumo_voto": "Relator votou favoravelmente à outorga ao DAEE, com condicionantes (vazão remanescente de 2,8 m³/s, cota máxima 644 m, comprovação de remoção de fósforo antes do enchimento, monitoramento). Pedido tramitava desde 2016 e já fora indeferido; judicializado pelos MPs. Presidente sugeriu avaliar as delegações de competência (DAEE, Adasa, Cogerh).",
+   "votos": [
+    {
+     "diretor": "Oscar Cordeiro",
+     "voto": "relator, aprova",
+     "ts": "0:38:52",
+     "justificativa": "Favorável com base na análise técnica da SRE e parecer da Procuradoria; submete a referendo ato da diretora-presidente; contribui para andamento da ação civil pública.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vitor Saback",
+     "voto": "acompanha o relator",
+     "ts": "0:40:06",
+     "justificativa": "Parabenizou o relator e reconheceu a evolução da proposta, em especial a estação de tratamento no rio Camanducaia.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Andrade",
+     "voto": "acompanha o relator",
+     "ts": "0:40:11",
+     "justificativa": "Parabenizou a equipe técnica pela independência e rigor; declarou aprovado por unanimidade; sugeriu avaliar as delegações de outorga.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:46:20",
+   "processo": "310020",
+   "interessado": "Codevasf (operadora federal do PISF); estados CE, PB, PE",
+   "assunto": "Ato ad referendum: resolução que aprova o Plano de Gestão Anual (PGA) 2021 do Projeto de Integração do Rio São Francisco (PISF)",
+   "tema": [
+    "PISF",
+    "transposição do São Francisco",
+    "plano de gestão anual",
+    "águas endógenas",
+    "tarifa de consumo",
+    "reservatório Atalho/Porcos",
+    "ato ad referendum"
+   ],
+   "relator": "Oscar Cordeiro",
+   "resultado": "aprovado por unanimidade (referendo)",
+   "unanime": true,
+   "resumo_voto": "Relator aprovou o PGA 2021 com ajustes: artigo específico liberando águas endógenas do reservatório Atalho sem tarifa de consumo (até 600 L/s, jul-dez 2021); prazo de 60 dias (em vez de 30) para a operadora atender demandas acima da vazão média mínima; recomendou discussão em 2021 sobre regulamentação das águas endógenas.",
+   "votos": [
+    {
+     "diretor": "Oscar Cordeiro",
+     "voto": "relator, aprova",
+     "ts": "1:23:53",
+     "justificativa": "Favorável conforme ajustes da sua minuta; urgência pela vigência do PGA em 1º de janeiro e envio tardio pela Codevasf em 14/12/2020.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vitor Saback",
+     "voto": "acompanha o relator",
+     "ts": "1:25:42",
+     "justificativa": "Parabenizou o relator e a equipe (Flávia Barros); destacou sustentabilidade econômico-financeira e que as águas endógenas serão tratadas só no PGA 2021.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Andrade",
+     "voto": "acompanha o relator",
+     "ts": "1:25:48",
+     "justificativa": "Pediu ao relator explicar o PGA em linguagem popular; declarou aprovado por unanimidade o ato ad referendum.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:26:12",
+   "processo": "1755/2020",
+   "interessado": "Associação de Irrigação Passo Magno e Poço Negro",
+   "assunto": "Pedido de outorga para captação no rio Mampituba, irrigação de arroz em São João do Sul/SC (72 ha); relatoria por prevenção",
+   "tema": [
+    "outorga",
+    "irrigação",
+    "rio Mampituba",
+    "indisponibilidade hídrica",
+    "indeferimento"
+   ],
+   "relator": "Oscar Cordeiro",
+   "resultado": "indeferido por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Relator votou pelo indeferimento por indisponibilidade hídrica (comprometimento coletivo de 98,3% sem o pedido) e vazão solicitada incompatível; requerente pode apresentar novo pedido.",
+   "votos": [
+    {
+     "diretor": "Oscar Cordeiro",
+     "voto": "relator, indefere",
+     "ts": "1:46:00",
+     "justificativa": "Indeferimento conforme parecer técnico da COUT/SRE, por falta de disponibilidade hídrica no trecho.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vitor Saback",
+     "voto": "acompanha o relator",
+     "ts": "1:46:23",
+     "justificativa": "Disse que o não da administração deve ser bem embasado e que o processo está bem instruído; interessado pode reapresentar pedido.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Andrade",
+     "voto": "acompanha o relator",
+     "ts": "1:46:26",
+     "justificativa": "Observou erro material nos volumes e que indeferimento não é proibição de uso; declarou indeferimento aprovado por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeado na legenda; inferido como Ricardo Andrade (tratado como presidente, Christianne Dias em férias), confiança media.",
+  "Minutos de quem só acompanha o relator são aproximados (ts dos votos do relator estimados).",
+  "Número do processo do item 1 incerto na legenda; ts dos inícios de item aproximados.",
+  "Legenda automática erra nomes (Vittor Sabaque = Vitor Saback)."
+ ]
+}

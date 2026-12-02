@@ -1,0 +1,558 @@
+{
+ "meta": {
+  "video_id": "gZxADP3hmDw",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "956",
+  "data": "2026-08-06",
+  "formato": "presencial/transmitida (Conselho Diretor)",
+  "presidente_da_sessao": "Baigorri (Diretor-Presidente; inferido por mandatos.json)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Alexandre Freire",
+   "Edson Holanda",
+   "Octavio Pieranti"
+  ],
+  "ausentes": [
+   "Nilo Pasquali (férias)"
+  ],
+  "observacoes": [
+   "Sessão de ≈ 2h12; próxima reunião ordinária em 03/09/2026; aprovada a ata da 955 (02/07/2026).",
+   "Informe extrapauta de Octavio Pieranti sobre GIRED/GTIP sem detalhes por causa do período eleitoral.",
+   "Itens aprovados por unanimidade sem debate (anunciados pela secretária, pautas de Freire 1,2,4,5,6,10,11,12; Pieranti 16,18,20 a 23; Holanda 24 a 27) não têm assunto/processo identificados na legenda e não foram registrados como itens.",
+   "Ordem da sessão invertida para manifestações orais (itens 9 e 19). Relatores Vicente Aquino e Cristiana Camarate não estavam presentes (mandatos encerrados), sendo seus votos anteriores citados.",
+   "Baigorri deixa o cargo em 04/11/2026."
+  ]
+ },
+ "itens": [
+  {
+   "id": "9",
+   "ts": "0:03:16",
+   "processo": "53524.000423/2021 (número transcrito aproximado)",
+   "interessado": "Giga+ Fibra Telecomunicações S.A.",
+   "assunto": "Recurso contra despacho decisório 416/2025 da SCO que reconheceu a procedência de lançamentos de crédito tributário da contribuição ao FUST (exercício 2019); sustentação oral do advogado Bernardo Fenelon sobre base de cálculo (SVA, colocation, locação de modem)",
+   "tema": [
+    "FUST / contribuição ao fundo de universalização",
+    "recursos administrativos",
+    "fiscalização e sanções (crédito tributário)",
+    "sustentação oral",
+    "pedido de vista"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "pedido de vista do Diretor-Presidente; sem deliberação",
+   "resumo_voto": "Relator vota por conhecer e negar provimento: lançamento válido, sem nulidade, ônus da prova da recorrente, multa de ofício e Selic corretas, instância administrativa não afasta lei por inconstitucionalidade. Presidente pede vista para buscar encaminhamento diverso.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:14:22",
+     "justificativa": "notificação de lançamento válida (art. 142 CTN); base do FUST restrita a receitas de telecomunicações; cabe ao recorrente provar; multa de ofício sem cumulação com multa de mora; FUST, FUNTEL e PIS/COFINS sem bis in idem",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista",
+     "ts": "0:20:50",
+     "justificativa": "quer se debruçar sobre tema antigo da agência e buscar com os pares encaminhamento diverso do dos que analisaram o processo; presidente da sessão, voto atribuído por inferência",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "ts": "0:21:33",
+   "processo": "53500.014039/2010",
+   "interessado": "TINSA",
+   "assunto": "Recurso contra despacho decisório 320/2025 da SCO que reconheceu lançamentos da contribuição para o fomento da radiodifusão pública (CFRP), exercícios 2009 e 2010; manifestação oral do advogado José Gabriel Paraíso",
+   "tema": [
+    "CFRP / radiodifusão pública",
+    "recursos administrativos",
+    "fiscalização e sanções (crédito tributário)",
+    "sustentação oral"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "aprovado por unanimidade: conhece e nega provimento",
+   "resumo_voto": "Relator rejeita alegações de vício material, falta de referibilidade, erro no número de estações e violação da anterioridade (confusão com irretroatividade, parecer PFE).",
+   "votos": [
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:24:21",
+     "justificativa": "contribuinte é a prestadora de telecomunicações; CIDE não exige benefício direto; dados de estações vêm do licenciamento da própria prestadora; anterioridade respeitada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator",
+     "ts": "0:29:14",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator",
+     "ts": "0:29:57",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "0:30:11",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV1",
+   "ts": "0:30:35",
+   "processo": "53500.076795/2024 (número transcrito aproximado)",
+   "interessado": "Unifique Telecomunicações S.A., Liga Telecomunicações S.A. e Sercontel S.A. Telecomunicações",
+   "assunto": "Recurso contra despacho decisório 130/2024 da SCP sobre homologação de contrato de credenciamento de MVNO (SMP por rede virtual)",
+   "tema": [
+    "SMP / rede virtual (MVNO)",
+    "recursos administrativos",
+    "homologação de contrato"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "aprovado por unanimidade: dá provimento ao recurso e homologa o contrato",
+   "resumo_voto": "Vista do Diretor-Presidente com proposta de provimento por fato superveniente (transferência das autorizações e fim da sobreposição de outorgas SMP/MVNO), preservando os fundamentos do relator, que adere.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "voto-vista: dá provimento e homologa integralmente o contrato",
+     "ts": "0:31:10",
+     "justificativa": "fato superveniente eliminou a sobreposição de outorgas que fundamentava o óbice; mantém fundamentos jurídicos do relator",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, adere ao voto-vista (ratifica fundamentos e aceita os acréscimos)",
+     "ts": "0:33:58",
+     "justificativa": "cenário diverso do da relatoria original",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator com os acréscimos do presidente",
+     "ts": "0:34:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "adere ao voto do relator com os acréscimos",
+     "ts": "0:34:59",
+     "justificativa": "tema discutido previamente; fatos supervenientes e aplicação subsidiária do CPC",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3/7/8",
+   "ts": "0:35:24",
+   "processo": "vários (não lidos)",
+   "interessado": "várias prestadoras",
+   "assunto": "Itens 3, 7 e 8 (relator Freire), apregoados em conjunto: recursos contra despachos da SCO sobre lançamentos da contribuição ao FUST",
+   "tema": [
+    "FUST / contribuição ao fundo de universalização",
+    "recursos administrativos",
+    "fiscalização e sanções (crédito tributário)",
+    "pedido de vista"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "pedido de vista do Diretor-Presidente",
+   "resumo_voto": "Relator propõe conhecer e negar provimento: fato gerador do FUST ocorreu e valores foram corretamente apurados.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:36:20",
+     "justificativa": "ocorrência do fato gerador do FUST; decisão recorrida apurou corretamente os valores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista",
+     "ts": "0:37:04",
+     "justificativa": "pede vista da mesma matéria (incidência do FUST sobre serviços de valor adicionado e delimitação entre serviços), debatida há tempo na agência; presidente da sessão, voto atribuído por inferência",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV2",
+   "ts": "0:37:04",
+   "processo": "não lido",
+   "interessado": "MC e TV do Brasil (nome transcrito aproximado)",
+   "assunto": "Pedido de anulação de ato que fixou o preço público pelo direito de uso de radiofrequência (PPDU) da autorização de TVA adaptada para SEAC; discussão sobre prescrição",
+   "tema": [
+    "preço público de radiofrequência (PPDU)",
+    "TV por assinatura / SEAC",
+    "prescrição",
+    "pedido de vista"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "pedido de vista de Edson Holanda; sem deliberação",
+   "resumo_voto": "Vista de Freire acompanha o relator e nega provimento: prescrição decenal do Código Civil, contagem iniciada em 2018 quando a obrigação se tornou líquida (actio nata, art. 199 CC), parecer da PFE; petição das 12h15 do dia não traz fato novo (enunciado 21).",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: acompanha a relatora, conhece e nega provimento",
+     "ts": "0:37:04",
+     "justificativa": "prescrição de 10 anos fluindo só da liquidez em 2018; adesão ciente das partes à fixação posterior do preço",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "pede vista",
+     "ts": "0:45:11",
+     "justificativa": "pede vista dos dois processos; propõe trazer em reunião seguinte, antes do fim do mandato do presidente em 4 de novembro",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV3",
+   "ts": "0:37:04",
+   "processo": "53500.063992/2768 (número transcrito aproximado)",
+   "interessado": "MC televisão (nome transcrito aproximado)",
+   "assunto": "Pedido de anulação de ato de PPDU de TVA adaptada para SEAC; prescrição",
+   "tema": [
+    "preço público de radiofrequência (PPDU)",
+    "TV por assinatura / SEAC",
+    "prescrição",
+    "pedido de vista"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "pedido de vista de Edson Holanda; sem deliberação",
+   "resumo_voto": "Mesmos fundamentos do PV2; relator mantém o voto; Freire acompanha.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: acompanha o relator, nega provimento",
+     "ts": "0:37:04",
+     "justificativa": "mesmos fundamentos do PV2",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, mantém o voto",
+     "ts": "0:44:46",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "pede vista",
+     "ts": "0:45:11",
+     "justificativa": "ver PV2",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV4",
+   "ts": "0:45:51",
+   "processo": "53500.002521/2025 (número transcrito aproximado)",
+   "interessado": "Superintendência de Planejamento e Regulamentação",
+   "assunto": "Proposta de edital de licitação de radiofrequências nas faixas de 850 MHz, 2,3, 2,5 e 3,5 GHz (consulta pública)",
+   "tema": [
+    "licitação de espectro",
+    "edital",
+    "TCU (acórdão 276/2026)",
+    "diligência"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por unanimidade: converte a deliberação em diligência (15 dias)",
+   "resumo_voto": "Vista de Freire propõe diligência à SPR para manifestação sobre aderência às recomendações 9.2 e 9.3 do Acórdão 276/2026-TCU (precificação assimétrica, cobertura 5G rural).",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: converte em diligência, 15 dias",
+     "ts": "0:46:18",
+     "justificativa": "sobreveio acórdão do TCU após o voto do relator; falta manifestação técnica expressa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o voto-vista (diligência)",
+     "ts": "0:49:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha (diligência)",
+     "ts": "0:49:23",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha, promulga conversão em diligência",
+     "ts": "0:49:26",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV5",
+   "ts": "0:49:33",
+   "processo": "53500.005615/2020 (número transcrito aproximado)",
+   "interessado": "Telcomp, Abramulti, Aronet, Internet Sul, Rede Telesul e Abrinte",
+   "assunto": "Embargos e pedidos de reconsideração contra o Acórdão 247/2025 (revisão do PGMC), roaming permanente e sanções",
+   "tema": [
+    "PGMC / competição",
+    "roaming permanente",
+    "IoT / M2M",
+    "regulação normativa",
+    "diligência"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por unanimidade: converte em diligência (90 dias)",
+   "resumo_voto": "Vista de Freire: nova diligência para incorporar a Tomada de Subsídios 3/2026 sobre M2M/IoT antes de decidir o regime sancionatório do roaming permanente; prazo de 90 dias.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: converte em diligência, 90 dias",
+     "ts": "0:50:03",
+     "justificativa": "evitar decisão desarticulada da base empírica em construção; não decorre de falha do informe 108",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha",
+     "ts": "0:56:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha",
+     "ts": "0:56:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha, promulga",
+     "ts": "0:56:48",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV6-PV24",
+   "ts": "0:56:48",
+   "processo": "19 processos (não lidos)",
+   "interessado": "diversas empresas",
+   "assunto": "Pedidos de vista 6 a 24 (relatores diversos), apregoados em conjunto: recursos contra decisões da SCO sobre lançamentos da contribuição ao FUST",
+   "tema": [
+    "FUST / contribuição ao fundo de universalização",
+    "recursos administrativos",
+    "fiscalização e sanções (crédito tributário)",
+    "pedido de vista"
+   ],
+   "relator": "não identificado (relatores diversos)",
+   "resultado": "pedido de vista do Diretor-Presidente",
+   "resumo_voto": "Vista de Freire acompanha os relatores (negar provimento): elementos probatórios confirmam natureza de telecomunicação e recorrentes não cumpriram o ônus.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: acompanha os relatores",
+     "ts": "0:57:27",
+     "justificativa": "serviços de natureza de telecomunicação; ônus da prova não cumprido; pareceres técnicos fundamentados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista",
+     "ts": "0:58:20",
+     "justificativa": "pede vista da mesma matéria (incidência do FUST sobre serviços de valor adicionado e delimitação entre serviços), debatida há tempo na agência; presidente da sessão, voto atribuído por inferência",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "ts": "0:58:45",
+   "processo": "53500.034675/2018 (número transcrito aproximado)",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso contra despacho decisório 832/2025 da SCO que não conheceu manifestação como recurso e manteve a correção de erro material da multa do PGMU (diferença cobrada de R$ 11.584.511,46 com desconto de 25%)",
+   "tema": [
+    "PGMU / universalização",
+    "fiscalização e sanções (multa)",
+    "recursos administrativos",
+    "TAC / autocomposição"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "pedido de vista do Diretor-Presidente",
+   "resumo_voto": "Relator vota por conhecer e negar provimento: correção de erro material não é revisão de mérito, sem prejuízo à defesa, mantido desconto de 25%; inclusão no termo de autocomposição inviável; memorial extemporâneo conhecido e indeferido.",
+   "votos": [
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:00:00",
+     "justificativa": "erro material (soma da multa); sem violação a contraditório ou boa-fé; autocomposição inviável pela equação econômico-financeira",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "antecipa voto: acompanha o relator",
+     "ts": "1:07:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "aguarda o pedido de vista",
+     "ts": "1:07:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista",
+     "ts": "1:07:31",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "28",
+   "ts": "1:07:42",
+   "processo": "53500.056145/2024 (número transcrito aproximado)",
+   "interessado": "Proserver Telecomunicações S.A.",
+   "assunto": "Recurso contra decisão da SCO sobre lançamento de crédito tributário do FUST",
+   "tema": [
+    "FUST / contribuição ao fundo de universalização",
+    "recursos administrativos",
+    "fiscalização e sanções (crédito tributário)",
+    "pedido de vista"
+   ],
+   "relator": "Edson Holanda",
+   "resultado": "pedido de vista do Diretor-Presidente",
+   "resumo_voto": "Relator propõe conhecer e negar provimento (fato gerador ocorrido, valores corretos).",
+   "votos": [
+    {
+     "diretor": "Edson Holanda",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:08:09",
+     "justificativa": "fato gerador do FUST ocorrido; valores corretamente apurados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista",
+     "ts": "1:08:31",
+     "justificativa": "quarta vez que pede vista sobre a mesma matéria com os mesmos argumentos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "antecipa voto: acompanha o relator",
+     "ts": "1:08:56",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "PV25",
+   "ts": "1:09:14",
+   "processo": "53500.073224/2024 (número transcrito aproximado)",
+   "interessado": "Winity II Telecomunicações Ltda. (legenda: Vinit / Winit)",
+   "assunto": "Recurso contra despacho decisório 23/2025 da SCO: advertência por descumprimento do item 10.1 do anexo 4 do edital 1/2021 (5G, 700 MHz) após renúncia às outorgas 9 dias antes da primeira meta; notificação da seguradora e execução da garantia de compromissos",
+   "tema": [
+    "licitação 5G / compromissos de abrangência",
+    "execução de garantia",
+    "renúncia de outorga",
+    "fiscalização e sanções (multa, advertência)",
+    "recursos administrativos",
+    "TCU/PFE"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "conhece e nega provimento; reforma de ofício para notificar a seguradora apenas quanto às metas 3.1.1 e 3.2.1 (execução parcial); maioria apertada com três propostas divergentes",
+   "resumo_voto": "Relator (ausente, voto já lido anteriormente): nega provimento, mantém advertência e restringe a notificação aos compromissos vencidos até a renúncia. Edson (vista): multa de cerca de R$ 1,64 mi com atenuante de 90% e execução só indireta da garantia. Pieranti: nega provimento com execução integral. Baigorri via inexistência de infração; acompanhou a via do relator só para formar deliberação.",
+   "votos": [
+    {
+     "diretor": "Edson Holanda",
+     "voto": "voto-vista, diverge: multa de R$ 1.639.324,9 (atenuante 90%) e execução indireta da garantia",
+     "ts": "1:09:14",
+     "justificativa": "renúncia não apaga infração; obrigação de resultado; inadimplemento antecipado; garantia não pode virar penalidade sem quantificação (casos ANEEL e acórdão 66/2023 anulado judicialmente); vencido",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "diverge: nega provimento com execução integral da garantia",
+     "ts": "1:25:22",
+     "justificativa": "edital fala em compromissos assumidos; prejuízo quantificado no desenho do edital (625 localidades e 31.416 km de rodovias); rejeita multa e atenuante; vencido",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator Vicente Aquino (execução parcial)",
+     "ts": "1:38:41",
+     "justificativa": "proporcionalidade e parecer PFE 221/2024: garantia só quanto às metas vencidas até a renúncia (22/12/2023)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (decide em favor da via do relator para haver deliberação)",
+     "ts": "2:05:44",
+     "justificativa": "pessoalmente entende que não houve infração nem inadimplemento e que execução seria injusta; cede por colegialidade",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV26",
+   "ts": "2:08:17",
+   "processo": "53500.002822/2029 (número transcrito aproximado; verificar)",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso contra despacho decisório 55/2024 da SCO: advertência e multa de cerca de R$ 135 mi por descumprimento do RGC e do CDC (cobrança, contestação e ressarcimento no SMP)",
+   "tema": [
+    "direitos do consumidor / RGC",
+    "fiscalização e sanções (multa)",
+    "recursos administrativos",
+    "diligência"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por unanimidade: converte o julgamento em diligência (30 dias)",
+   "resumo_voto": "Voto-vista de Edson sem mérito: quatro quantificações díspares (R$ 135 mi, 19 mi, 60 mi, 0,6 mi proposto pela empresa); diligência à SCO sobre base de usuários afetados e vantagem auferida.",
+   "votos": [
+    {
+     "diretor": "Edson Holanda",
+     "voto": "voto-vista: converte em diligência, 30 dias",
+     "ts": "2:08:17",
+     "justificativa": "controvérsia metodológica: universo de usuários e apuração da vantagem; dados reprocessados após a decisão",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "de acordo com a diligência",
+     "ts": "2:12:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha",
+     "ts": "2:12:07",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha, promulga",
+     "ts": "2:12:10",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "13, 14 e 15",
+   "assunto": "Itens da pauta de Pieranti destacados para retirada de pauta (sem detalhes na legenda)"
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeado na legenda: votos atribuídos a Baigorri (Diretor-Presidente por mandatos.json) com confiança media, por inferência.",
+  "Números de processo e nomes de empresas transcritos aproximadamente pela legenda automática (ex. Winity/Vinit, MC e TV do Brasil); verificar.",
+  "Falantes inferidos; falas de Edson e Pieranti em ts 0:49:15 a 0:49:23 e 1:07:15 a 1:07:31 podem estar trocadas. Votos de PV2/PV3 de Freire dados em bloco (0:37:04).",
+  "O bloco PV6-PV24 reúne 19 itens (Baigorri citou 18 processos) sem processos individuais; itens 3, 7 e 8 e o item 9 são do mesmo tema FUST.",
+  "PV25: voto de Vicente Aquino (relator, ausente) e Edson (voto-vista) são resumidos pelos colegas; Aquino não consta como voto por não estar presente.",
+  "Os ts de Baigorri nos pedidos de vista são aproximados."
+ ]
+}

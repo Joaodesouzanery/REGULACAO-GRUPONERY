@@ -1,0 +1,71 @@
+{
+ "meta": {"video_id": "VZ0xvm7jMbo", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "957 (ordinária) e 32 (extraordinária)", "data": "2026-09-03", "formato": "presencial na sede, com transmissão",
+  "presidente_da_sessao": "Baigorri (Diretor-Presidente)",
+  "diretores_presentes": ["Baigorri", "Alexandre Freire", "Octavio Pieranti", "Edson Holanda", "Suzana Rodrigues"],
+  "ausentes": [],
+  "observacoes": ["Vídeo único com a 957ª reunião ordinária e a 32ª extraordinária, no mesmo dia.", "Posse da conselheira substituta Suzana Rodrigues (sucede Nilo Pasquali, ex-conselheiro); período de defesa eleitoral.", "Extrapauta: Freire e Pieranti (aprovação da primeira fase da alteração do regimento interno), Holanda (crítica ao uso de circuito deliberativo; informe anual do GAISP), Suzana Rodrigues (agradecimentos).", "Aprovados por unanimidade em bloco (sem leitura): pauta Freire itens 2, 3, 7, 8 e 9; pauta Pieranti itens 11 a 18; pauta Holanda itens 19 a 26, 29 e 30; pedidos de vista 1 a 25 (prazo prorrogado por 60 dias) e 26 e 27 (120 dias).", "Ata da 956ª reunião (06/08/2026) aprovada."]
+ },
+ "itens": [
+  {
+   "id": "10", "ts": "0:50:23",
+   "processo": "53500.007725/2014", "interessado": "BCMG Internet Ltda.",
+   "assunto": "Recurso administrativo contra decisão da Superintendência de Administração e Finanças (despacho decisório 194/2019) que reconheceu a procedência de lançamentos de créditos tributários da contribuição ao Fust",
+   "tema": ["recursos administrativos", "fiscalização e sanções", "Fust / créditos tributários"],
+   "relator": "Alexandre Freire", "resultado": "vista concedida ao Presidente (Baigorri)",
+   "resumo_voto": "Relator propôs conhecer o recurso e negar provimento, mantendo a decisão já ajustada por retratação parcial. Presidente pediu vista, como tem feito nos processos de cobrança do Fust.",
+   "votos": [
+    {"diretor": "Alexandre Freire", "voto": "relator, conhece e nega provimento", "ts": "0:51:03", "justificativa": "restou configurado o fato gerador e a decisão recorrida apurou corretamente os valores devidos", "confianca": "alta"},
+    {"diretor": "Baigorri", "voto": "pede vista", "ts": "0:51:45", "justificativa": "tem pedido vista dos processos administrativos de cobrança do Fust nas últimas reuniões", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "20", "ts": "0:52:09",
+   "processo": "53500.206842/2015", "interessado": "WVE Assessoria em Serviços de Informática e Telecomunicações Ltda.",
+   "assunto": "Recurso contra decisão da Superintendência de Controle de Obrigações (despacho decisório 364/25) que reconheceu a procedência de lançamentos de créditos tributários da contribuição ao Fust",
+   "tema": ["recursos administrativos", "fiscalização e sanções", "Fust / créditos tributários"],
+   "relator": "Edson Holanda", "resultado": "vista concedida ao Presidente (Baigorri)",
+   "resumo_voto": "Relator propôs conhecer e negar provimento. Presidente pediu vista pelo mesmo motivo do item 10.",
+   "votos": [
+    {"diretor": "Edson Holanda", "voto": "relator, conhece e nega provimento", "ts": "0:52:42", "justificativa": "verificada a ocorrência do fato gerador e a apuração correta dos valores devidos ao erário", "confianca": "alta"},
+    {"diretor": "Baigorri", "voto": "pede vista", "ts": "0:53:03", "justificativa": "mesmo motivo do item anterior (cobrança do Fust)", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "28", "ts": "0:53:16",
+   "processo": "53500.103468/2025", "interessado": "Conselho Diretor (GAP / Ministério das Comunicações)",
+   "assunto": "Proposta de criação do Comitê de Implementação de Políticas Públicas (CPP), em atendimento a determinação do Conselho Diretor (reunião 951); item em vista",
+   "tema": ["institucional", "regulação normativa", "governança de colegiados"],
+   "relator": "Octavio Pieranti", "resultado": "convertido em diligência de 10 dias ao Ministério das Comunicações",
+   "resumo_voto": "Voto-vista de Holanda propõe diligenciar o Ministério para saber se o entendimento dado ao GAP, com base em decreto presidencial, se aplica também ao GAISP e ao GIRED. Pieranti perguntou se o tema volta na próxima reunião; Holanda concordou.",
+   "votos": [
+    {"diretor": "Edson Holanda", "voto": "voto-vista: converte em diligência por 10 dias", "ts": "0:53:35", "justificativa": "o decreto tem amplitude maior que o GAP e pode atingir GAISP e GIRED; o ministério já respondeu sobre o GAP", "confianca": "alta"},
+    {"diretor": "Octavio Pieranti", "voto": "relator, concorda com a diligência", "ts": "0:55:09", "justificativa": "perguntou apenas se o tema retorna à pauta da próxima reunião", "confianca": "media"},
+    {"diretor": "Baigorri", "voto": "acompanha a conversão em diligência", "ts": "0:55:37", "confianca": "baixa"}
+   ]
+  },
+  {
+   "id": "EXT-32-1", "ts": "0:57:58",
+   "processo": "53500.095414/2026", "interessado": "Método Telecomunicações e Comércio Ltda.; Oi Serviços Telefônicos S.A. (Oi S.A. em recuperação judicial)",
+   "assunto": "Anuência prévia para transferência do controle societário da Oi Serviços Telefônicos (operação de voz fixa/STFC da Oi) para a Método Telecomunicações",
+   "tema": ["anuência prévia / transferência de controle", "STFC / voz fixa", "recursos de numeração", "termo de autocomposição", "falência da Oi"],
+   "relator": "Edson Holanda", "resultado": "aprovado por unanimidade, com condicionantes",
+   "resumo_voto": "Operação é transferência de controle e não de outorga (acompanha a área técnica; PFE divergia). Condicionada a: aditivo ao termo de autocomposição com assunção dos compromissos de continuidade (COLR, tridígitos, interconexão), garantia financeira autônoma em favor da Anatel, plano de migração de recursos de numeração e cumprimento das exigências da falência da Oi. Sem preocupação concorrencial; novo termo único de autorização.",
+   "votos": [
+    {"diretor": "Edson Holanda", "voto": "relator, concede anuência prévia com condicionantes", "ts": "0:57:58", "justificativa": "preserva compromissos de continuidade do serviço e garantias; falência impõe cautelas adicionais", "confianca": "alta"},
+    {"diretor": "Alexandre Freire", "voto": "acompanha o relator", "ts": "1:09:11", "confianca": "alta"},
+    {"diretor": "Octavio Pieranti", "voto": "acompanha o relator", "ts": "1:09:15", "confianca": "alta"},
+    {"diretor": "Suzana Rodrigues", "voto": "acompanha o relator", "ts": "1:09:19", "confianca": "alta"},
+    {"diretor": "Baigorri", "voto": "acompanha o relator", "ts": "1:09:21", "justificativa": "destacou a celeridade e a profundidade do voto e o fim de um assunto de cerca de 10 anos", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": ["Itens 1, 4, 5 e 6 da pauta de Alexandre Freire (destaque para retirada de pauta)", "Item 27 da pauta de Edson Holanda (destaque para retirada de pauta)"],
+ "limites_da_analise": [
+  "Presidente nao nomeado na legenda; atribuido a Baigorri (Diretor-Presidente ate 04/11/2026 segundo mandatos.json), confianca media. A legenda grafa «Baigor», «Bigor».",
+  "Nomes na legenda confusos: «Natel» = Anatel; «Pierante/Perante» = Octavio Pieranti; «Susana Rodrigues» = Suzana Rodrigues; «Fuxe/Fuxh/SID Fust» = Fust. Numero do processo do item 10 (53500.007725/2014) e do item 20 reconstruido da legenda, incerto.",
+  "Itens aprovados em bloco por unanimidade nao tem processo nem votos individuais na transcricao; nao detalhados.",
+  "Item 28: voto de Baigorri inferido da promulgacao (baixa). Falas de Pieranti e Alexandre Freire sobre regimento interno, e de Holanda sobre circuito deliberativo (critica a votos complementares fora da reunião), eram extrapauta e nao constituem itens."
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "meta": {
+  "video_id": "0ywd9o8Hzso",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "809",
+  "data": "2020-12-01",
+  "formato": "deliberativa ordinária (videoconferência)",
+  "presidente_da_sessao": "Christianne Dias (Diretora-Presidente)",
+  "diretores_presentes": [
+   "Christianne Dias",
+   "Rodrigo Flecha",
+   "Marcelo Cruz",
+   "Oscar Cordeiro",
+   "Ricardo Andrade"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aberta 14:37, encerrada ~15:31. Ata anterior aprovada (um diretor não votou por não ter participado).",
+   "Comunicados de Oscar Cordeiro: anúncio do Prêmio ANA e fim de três consultas públicas (124, 52 e 55 contribuições).",
+   "Inclusão do processo 25084 em extrapauta (urgência, pass through de Aimorés) deferida por unanimidade."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:15:50",
+   "processo": "25000.0257/xxxx (número ilegível na legenda)",
+   "interessado": "Superintendência de Apoio ao SINGREH (SAS); entidades delegatárias; Caixa Econômica Federal",
+   "assunto": "Resolução que regulamenta a modalidade chamamento público de projetos (art. 7º, Res. ANA 122/2019) para financiamento reembolsável com recursos da cobrança pelo uso de recursos hídricos",
+   "tema": [
+    "regulação normativa (resolução)",
+    "cobrança pelo uso de recursos hídricos",
+    "financiamento reembolsável",
+    "consulta pública"
+   ],
+   "relator": "Oscar Cordeiro",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Favorável; resolução com valor mínimo de R$ 1 milhão por operação e até 7,5% para custeio das delegatárias (conforme relato).",
+   "votos": [
+    {
+     "diretor": "Oscar Cordeiro",
+     "voto": "relator, aprova",
+     "ts": "0:35:20",
+     "justificativa": "Favorável à aprovação com base nas manifestações das áreas; marco por regulamentar o financiamento reembolsável previsto na Lei 9.433/97.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Flecha",
+     "voto": "favorável",
+     "ts": "0:35:44",
+     "justificativa": "Favorável; considerou a resolução grande avanço que atende à demanda dos usuários pagadores nas bacias com cobrança.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Cruz",
+     "voto": "acompanha o relator",
+     "ts": "0:35:47",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Andrade",
+     "voto": "acompanha o relator",
+     "ts": "0:35:55",
+     "justificativa": "Acompanhou o relator (voto por 'Eu também acompanho', áudio do diretor com falhas).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Christianne Dias",
+     "voto": "acompanha o relator",
+     "ts": "0:36:00",
+     "justificativa": "Declarou aprovação por unanimidade; voto inferido como da presidente da sessão.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:36:15",
+   "processo": "25018.xxxx/2019 (número ilegível; legenda traz 2501 2162 2019)",
+   "interessado": "Luzia Miranda de Castro (rio Bezerra, Cabeceira Grande, MG)",
+   "assunto": "Alteração de ofício de outorga (Res. ANA 1315/2013): redução da área irrigada de 200 ha para 140 ha por descumprimento do prazo de 6 anos",
+   "tema": [
+    "outorga",
+    "alteração de ofício",
+    "irrigação",
+    "rio Bezerra",
+    "fiscalização e sanções"
+   ],
+   "relator": "Marcelo Cruz",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Favorável à alteração de ofício, nos termos da minuta; SFI havia questionado a alteração sem pedido do usuário, PF considerou legal.",
+   "votos": [
+    {
+     "diretor": "Marcelo Cruz",
+     "voto": "relator, aprova",
+     "ts": "0:46:30",
+     "justificativa": "Favorável à alteração de ofício da outorga, nos termos da minuta, com base nas manifestações técnicas e no parecer da PF (suspensão parcial, art. 15, I, Lei 9.433/97).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Flecha",
+     "voto": "acompanha o relator",
+     "ts": "0:47:50",
+     "justificativa": "Acompanhou o relator (áudio falho).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Oscar Cordeiro",
+     "voto": "acompanha o relator",
+     "ts": "0:48:00",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Andrade",
+     "voto": "acompanha o relator",
+     "ts": "0:48:05",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Christianne Dias",
+     "voto": "acompanha o relator",
+     "ts": "0:48:10",
+     "justificativa": "Declarou unanimidade; voto inferido como da presidente da sessão.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3 (extrapauta)",
+   "ts": "0:48:24",
+   "processo": "25018.xxxx/2014 (legenda: 25084)",
+   "interessado": "Aliança Geração de Energia (UHE Aimorés, rio Doce, MG/ES)",
+   "assunto": "Resolução que permite operação de pass through no reservatório da UHE Aimorés em caráter excepcional até 31/03/2021",
+   "tema": [
+    "outorga",
+    "regulação normativa (resolução)",
+    "reservatório",
+    "sedimentos",
+    "rio Doce",
+    "pass through"
+   ],
+   "relator": "Rodrigo Flecha",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Favorável (relator interino por urgência, Res. 38/2020); rebaixamento até cota 89 ou 88,5 conforme vazões afluentes; vigência imediata.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Flecha",
+     "voto": "relator, aprova",
+     "ts": "1:02:07",
+     "justificativa": "Favorável, como diretor interino relator, com base nas manifestações técnicas; operação de pass through urgente, ligada a vazões do período chuvoso e à proteção de Resplendor (MG).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Cruz",
+     "voto": "acompanha o relator",
+     "ts": "1:02:20",
+     "justificativa": "Acompanhou o relator (áudio falho).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Oscar Cordeiro",
+     "voto": "acompanha o relator",
+     "ts": "1:02:25",
+     "justificativa": "Acompanhou o relator; antes ressaltou a necessidade periódica da operação pelo transporte de sedimentos do Rio Doce.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Andrade",
+     "voto": "acompanha o relator",
+     "ts": "1:02:30",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Christianne Dias",
+     "voto": "acompanha o relator",
+     "ts": "1:02:35",
+     "justificativa": "Proclamou aprovação; voto inferido como da presidente da sessão.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: números de processo ilegíveis; nomes e valores podem estar errados.",
+  "Áudio dos diretores Rodrigo Flecha, Ricardo Andrade e Marcelo Cruz com falhas ('sem som').",
+  "Presidente da sessão não nomeada na legenda; inferida como Christianne Dias (Diretora-Presidente em mandatos.json), voto com confianca media.",
+  "Rodrigo Flecha atua como diretor interino; presente na lista do config.",
+  "Timestamps dos votos de seguidores e de itens 1 e 3 aproximados; só item 1 e 2 têm referência direta na transcrição (itens 1: ~0:35:44 a 0:35:55; 2: ~0:47:00)."
+ ]
+}
