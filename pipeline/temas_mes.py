@@ -24,6 +24,9 @@ if EMP:  # recorte por entidade; mês sem item da entidade: último mês em que 
     IT = sorted(IT, key=lambda i: (i["data"], i["id"]), reverse=True)
 else:
     IT = RE_.dedup(sorted(IT, key=lambda i: (i["data"], i["id"])))[::-1]
+RET = lambda i: bool(re.search(r"retirad[oa]s? de pauta|retirou de pauta|\badiad[oa]\b|sobrestad", i["resultado"] or "", re.I)) and not re.search(r"\b(aprovad|negad|deferid|indeferid|provid)", i["resultado"] or "", re.I)
+RETIRADOS = [i for i in IT if RET(i)]
+IT = [i for i in IT if not RET(i)]  # retirado de pauta / adiado não é decisão: fora das contagens e dos casos (vai em nota)
 IT = [i for i in IT if not d.eh_bloco(i)]  # bloco (votos disponibilizados previamente) não é item: não entra em contagem nem em caso
 TEM = collections.defaultdict(list)
 for i in IT:
@@ -39,7 +42,7 @@ S = [d.capa(KIT["capa"], "50% 55%", f"Temas do mês · {NAG}", (f"{NENT} na dire
             [(len(IT), "itens no mês"), (len(rank), "temas com decisão"), (sum(1 for i in IT if DIV(i)), "itens com voto divergente"), (len(reun), "reuniões")], logo_cliente=arg("--logo"))]
 S.append(d.tecnica("01 · Ranking", "Temas mais votados no mês", d.tabela(["Tema", "Itens", "Com divergência", "Com vista", "Sem divergência nem vista", "Relatores"],
          [[E(rot(t)), len(v), sum(1 for i in v if DIV(i)), sum(1 for i in v if VIS(i)), sum(1 for i in v if not DIV(i) and not VIS(i)), E(", ".join(f"{n} ({k})" for n, k in collections.Counter(i["relator"] or "—" for i in v).most_common(3)))] for t, v in rank[:12]], ["24%", "7%", "12%", "9%", "14%", "34%"])
-         + "<p>Reuniões do mês: " + E("; ".join(f"{fmtd(a)} ({n})" for a, n in reun)) + f". Um item pode ter mais de um tema{f' (a soma da coluna Itens, {sum(len(v) for v in TEM.values())}, é maior que o total de itens do mês, {len(IT)})' if sum(len(v) for v in TEM.values()) > len(IT) else ''}; itens votados em bloco não contam; pedido de vista não conta como divergência.</p>", AG, "Temas atribuídos na análise de cada item; legenda automática pode errar nomes e números."))
+         + "<p>Reuniões do mês: " + E("; ".join(f"{fmtd(a)} ({n})" for a, n in reun)) + f". Um item pode ter mais de um tema{f' (a soma da coluna Itens, {sum(len(v) for v in TEM.values())}, é maior que o total de itens do mês, {len(IT)})' if sum(len(v) for v in TEM.values()) > len(IT) else ''}; itens votados em bloco não contam; pedido de vista não conta como divergência" + (f"; {len(RETIRADOS)} item(ns) retirado(s) de pauta ou adiado(s) no mês não conta(m) como decisão" if RETIRADOS else "") + ".</p>", AG, "Temas atribuídos na análise de cada item; legenda automática pode errar nomes e números."))
 rows = []; USADOS = set()
 for t, v in rank:
     if len(rows) >= 8: break

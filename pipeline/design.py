@@ -85,6 +85,7 @@ def kit(setor):
     k = json.load(open("docs/marca/setores/kit.json")) if os.path.exists("docs/marca/setores/kit.json") else {}
     s = k.get(setor, {})
     capa = s.get("capa") or f"docs/marca/setores/recortes/{setor}_capa.jpg"
+    if os.environ.get("FOTO_CAPA") and os.path.exists(os.environ["FOTO_CAPA"]): capa = os.environ["FOTO_CAPA"]  # foto da entidade (ex.: ONS = linha de transmissão, não eólica)
     divs = s.get("divisores") or [f"docs/marca/setores/recortes/{setor}_painel.jpg", capa]
     return {"capa": capa, "divisores": divs, "icone": s.get("icone"), "foco": s.get("foco", {})}
 

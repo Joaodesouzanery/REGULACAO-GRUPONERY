@@ -43,7 +43,7 @@ KIT = dz.kit(EMP.get("setor") or dz.SETOR_AG.get(AG, "portos")); FOTOP = EMP.get
 def capa(titulo, sub, blocos, kps):
     S.append(dz.capa(FOTOP, FOCO, f"Monitoramento de processos · {NOME}", titulo, f"{nome_curto} · {sub}", f"Emitido em {HOJE:%d/%m/%Y} · fontes públicas · estimativas não são certeza",
                     [(re.sub("<[^>]+>", "", str(a)), t) for a, t in kps][:4], EMP.get("logo")))
-    S.append(dz.sumario([(re.sub(r"^\d+ · ", "", b), "") for b in blocos], KIT["divisores"][0]))
+    # sem página de sumário: com o CSS deste gerador ela saía encoberta pela foto (só «03»/«04» visíveis); os blocos já estão na capa
 
 
 def falas(lista, n=5):
@@ -153,7 +153,7 @@ else:
     pautas = {str(x.get("reuniao")): x for x in (ld(f, {}) for f in __import__("glob").glob(f"{D}/pautas/*.json"))}
     ag_h = "".join(f'<tr><td><b>{x["reuniao"]}ª</b></td><td>{fmtd(x["data"])}</td><td>{E(x.get("formato", ""))}</td><td>{("<a href=" + chr(34) + pautas[x["reuniao"]]["pauta"] + chr(34) + ">pauta publicada</a>") if pautas.get(x["reuniao"], {}).get("itens") else "pauta a publicar"}</td><td>{"sem transmissão; resultado em ata" if x.get("formato") == "virtual" else "transmitida (link no minuto no dia seguinte)"}</td></tr>' for x in cal)
     ult = c.execute("select id, numero, data, video_id from reunioes order by data desc limit 1").fetchone()
-    res = "".join(f'<li><b>Item {E(str(i["item"]))}</b> {E(dz.corte(i["assunto"], 110))}: <i>{E(dz.corte(i["resultado"], 70))}</i> <a href="{mapa_tema.link(ult["video_id"], i["ts"])}">▶</a></li>' for i in RE_.dedup([dict(x, data=ult["data"]) for x in c.execute("select * from itens where reuniao_id=?", (ult["id"],))]) if RE_.da_entidade(EMP, i["interessado"], i["assunto"], i["resumo"]) or str(i["item"]) in map(str, EMP.get("itens_acompanhar", [])))
+    res = "".join(f'<li><b>Item {E(str(i["item"]))}</b> {E(dz.corte(i["assunto"], 110))}: <i>{E(dz.corte(i["resultado"], 70))}</i> <a href="{mapa_tema.link(i["video_id"], i["ts"])}">▶</a></li>' for i in RE_.dedup([dict(x, data=ult["data"]) for x in c.execute("select i.*, r.video_id from itens i join reunioes r on r.id=i.reuniao_id where r.data=?", (ult["data"],))]) if any(j["id"] == i["id"] for j in its) or RE_.da_entidade(EMP, i["interessado"], i["assunto"], i["resumo"]) or str(i["item"]) in map(str, EMP.get("itens_acompanhar", [])))  # mesma regra do recorte (its) e todas as gravações da data: sem «nenhum item» contradito abaixo
     DU2 = sorted({str(x["data"])[:10] for x in its})[-2:]  # as duas últimas DATAS reais (o nº da reunião recomeça a cada ano)
     S.append(f'''<section class="pg">{top(1, "Agenda regulatória")}<h2>Próximas reuniões e resultado da última</h2><div class="g2"><div class="card"><h3>Calendário oficial</h3><table class="tb"><tr><th>Reunião</th><th>Data</th><th>Formato</th><th>Pauta</th><th>Resultado</th></tr>{ag_h}</table>
 <p class="nt">Calendário aprovado pela diretoria (fonte oficial em data/{AG}/calendario.json). O alerta pré-pauta sai quando a pauta é publicada.</p></div>

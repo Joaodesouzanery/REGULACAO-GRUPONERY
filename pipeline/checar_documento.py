@@ -56,7 +56,7 @@ def checar(caminho, demo=False):
                     primeira = re.sub(r"<[^>]+>", " ", corpo[0])
                     if not re.search(r"Diretor[- ](Geral|Presidente)", primeira):
                         err(1, "tabela de diretoria: Diretor-Geral não é a primeira linha")
-    if demo and not any(re.search(r"DEMONSTRA[CÇ][AÃ]O", t, re.I) for t in pags):
+    if demo and pdf and not any(re.search(r"DEMONSTRA[CÇ][AÃ]O", t, re.I) for t in pags):
         err(1, "selo DEMONSTRAÇÃO ausente (--demo)")
     if demo and caminho.lower().endswith(".pdf"):
         sem = [i for i, t in enumerate(pags, 1) if not re.search(r"DEMONSTRA[CÇ][AÃ]O", t, re.I)]

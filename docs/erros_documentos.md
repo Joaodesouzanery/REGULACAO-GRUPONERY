@@ -30,3 +30,10 @@ Regra geral: nenhum documento sai sem `checar_documento.py` (exit 0) + `conferen
 ## Integração
 - `pipeline/pacote_demo.sh` termina com `checar_documento.py --demo` (falha = exit 1, não envia).
 - `dossies.sh` (scratchpad da sessão) idem para os dossiês Axia/ONS.
+
+## Correções de 02/12/2026 (pacote Axia/ONS)
+- Reuniões ANEEL gravadas duas vezes (mesmo nº e data, títulos «… ANEEL – data» × «… da Diretoria»): 45 vídeos marcados `duplicata_de` em `data/aneel/videos.jsonl` e `data/aneel/duplicatas_manuais.json`; análises duplicadas tiradas da base.
+- `recorte_entidade.py`: regex da entidade com `\b` («Caxias» casava «Axia» → Heineken/RT1 no Doc1); parte só no núcleo do interessado (parênteses como «(Furnas)» = citada); mesma sessão com nº lido diferente pela legenda = duplicata.
+- `temas_mes.py`: retirado de pauta/adiado não conta como decisão. `monitoramento.py`: «resultado da última reunião» usa todas as gravações da data e o mesmo recorte (sem «Nenhum item» contradito); sem página de sumário (saía encoberta pela foto).
+- `pdf_leve.py`: diretor substituto em exercício leva «(substituta/o)» em todo texto; «Dr. Prenome» vira «[advogado da parte]».
+- Capa: `foto_capa` no empresa.json → `FOTO_CAPA` (ONS = linha de transmissão). `05_indexar.py`: «vencida» também é vencido.

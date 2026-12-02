@@ -9,6 +9,7 @@ P=clientes/_prospeccao/$SLUG/demo_pacote
 [ -f "$P/empresa.json" ] || { echo "falta $P/empresa.json"; exit 1; }
 LOGO=$(python3 -c "import json;print(json.load(open('$P/empresa.json')).get('logo',''))")
 export MARCA_PARCEIRO=$MARCA
+FC=$(python3 -c "import json;print(json.load(open('$P/empresa.json')).get('foto_capa',''))"); [ -n "$FC" ] && export FOTO_CAPA=$FC  # capa da entidade (kit do setor se vazio)
 if [ "$MARCA" != "circle" ]; then
   export LOGO_PARCEIRO_B=docs/marca/$MARCA/logo_${MARCA}_branco.png LOGO_PARCEIRO_P=docs/marca/$MARCA/logo_${MARCA}_azul.png
 fi

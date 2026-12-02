@@ -12,8 +12,20 @@ BLOCO = re.compile(r"\bdiversos\b|circuito deliberativo|^\s*bloco", re.I)
 
 def regras(emp):
     ent = emp.get("regex_entidade") or "|".join(re.escape(a) for a in emp.get("aliases", [])) or r"$^"
-    return (re.compile(ent, re.I), re.compile(emp["regex_tema"], re.I) if emp.get("regex_tema") else None,
+    return (re.compile(r"\b(?:" + ent + r")\b", re.I), re.compile(emp["regex_tema"], re.I) if emp.get("regex_tema") else None,
             re.compile(emp["regex_excluir"], re.I) if emp.get("regex_excluir") else None, bool(emp.get("regex_entidade")))
+
+
+ORGAO = re.compile(r"^\s*(S[A-Z]{2,3}|Procuradoria( Federal)?( junto à ANEEL)?|ANEEL|Diretoria|área técnica)(\s*/ANEEL)?\s*$", re.I)
+
+
+def nucleo(t):
+    """Núcleo do campo interessado (mesma regra do dossie_entidade.py): sem sustentações, sem «afetados», sem parênteses
+    (ex.: «LT 230 kV Rondonópolis-Rio Verde (Furnas)» não faz de Furnas parte) e sem órgãos da ANEEL."""
+    t = ";".join(x for x in re.split(r";", t or "") if not re.search(r"\bafetad", x, re.I))
+    t = re.sub(r"[;,]?\s*sustenta[cç](?:[aã]o|[oõ]es)[^;)]*", "", t, flags=re.I)
+    while re.search(r"\([^()]*\)", t): t = re.sub(r"\([^()]*\)", "", t)
+    return "; ".join(x.strip() for x in re.split(r";", t) if x.strip() and not ORGAO.match(x))
 
 
 def da_entidade(emp, interessado, assunto, resumo=""):
@@ -24,12 +36,24 @@ def da_entidade(emp, interessado, assunto, resumo=""):
     if BLOCO.search(f"{interessado} {assunto}"): return False
     if EXC and EXC.search(f"{assunto} {interessado}"): return False
     if RXT and not RXT.search(RAP_PERT.sub("", f"{assunto} {resumo}")): return False
-    return bool(RXE.search(interessado or assunto))
+    return bool(RXE.search(nucleo(interessado) if interessado else assunto))  # parte, não só citada
 
 
 def chave_sessao(i):
     k = prazos.chave(i["processo"]) if "processo" in i.keys() else None
     return (str(i["data"])[:10], k or re.sub(r"\W+", " ", (i["assunto"] or "").lower()).strip()[:80])
+
+
+def _w(s): return set(re.findall(r"\w{5,}", (s or "").lower()))
+
+
+def _parecido(a, b):
+    """Mesmo assunto com outro nº de processo (legenda leu o número diferente, ex.: 000846 × 008462): Jaccard ≥ 0,6."""
+    sa = re.search(r"/\d{4}-\d{2}", a["processo"] or "") if "processo" in a.keys() else None
+    sb = re.search(r"/\d{4}-\d{2}", b["processo"] or "") if "processo" in b.keys() else None
+    if sa and sb and sa.group() == sb.group() and str(a["data"])[:10] == str(b["data"])[:10]: return True  # mesmo ano e dígito, mesma sessão
+    A, B = _w(a["assunto"]), _w(b["assunto"])
+    return bool(A | B) and len(A & B) / len(A | B) >= 0.6
 
 
 def dedup(lst):
@@ -40,7 +64,8 @@ def dedup(lst):
         d, k = chave_sessao(i)
         di = datetime.date.fromisoformat(d)
         j = next((n for n, x in enumerate(out) if (chave_sessao(x) == (d, k)) or (re.match(r"\d", k) and chave_sessao(x)[1] == k
-                  and abs((datetime.date.fromisoformat(chave_sessao(x)[0]) - di).days) <= 2)), None)
+                  and abs((datetime.date.fromisoformat(chave_sessao(x)[0]) - di).days) <= 2)
+                  or (abs((datetime.date.fromisoformat(chave_sessao(x)[0]) - di).days) <= 2 and _parecido(x, i))), None)
         if j is None: out.append(i)
         else: out[j] = i
     return out
