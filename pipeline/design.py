@@ -9,6 +9,15 @@ E = html.escape
 AZUL, AZUL2, LILAS, TINTA, CINZA, FIO, NEVOA = "#003B4C", "#0F5468", "#BCCFFF", "#0B1A20", "#6B7780", "#D5DCE0", "#F2F5F7"
 TONS = ["#003B4C", "#2E6475", "#5E8C9A", "#93B3BE", "#C7D6DC", "#E6EDF0"]  # escala monocromática para gráficos
 SETOR_AG = {"antaq": "portos", "antt": "rodovias", "anm": "mineracao", "aneel": "energia", "ana": "agua", "anp": "petroleo_gas"}
+def corte(t, n):
+    """corta no fim de frase (se houver depois de 60% do limite) ou de palavra, com reticências; fecha parênteses abertos."""
+    t = str(t or "")
+    if len(t) <= n: return t
+    a = t[:n]; m = max(a.rfind(". "), a.rfind("; "))
+    a = a[:m + 1] if m >= n * 0.6 else a.rsplit(" ", 1)[0].rstrip(",;:( ") + "…"
+    return a + ")" * max(0, a.count("(") - a.count(")"))
+
+
 def eh_bloco(i):
     """Linha de «itens em bloco» / aprovação de ata: não é item de pauta e não entra em contagens."""
     it, a = str(i["item"] or "").lower(), str(i["assunto"] or "")

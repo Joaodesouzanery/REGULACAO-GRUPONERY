@@ -92,12 +92,12 @@ for t, _ in temas.most_common(5):
     for i in its:
         usados.add(i["id"])
         cards += f'''<div class="cd"><div class="tg">{E(t.replace("_", " "))}</div><div class="cd-t">RD {E(i["numero"])} · {fmtd(i["data"])} · item {E(str(i["item"] or ""))}</div>
-<p><b>{E((i["assunto"] or "")[:150])}</b></p><p>{E((i["resultado"] or "")[:110])}{" · relator " + E(i["relator"]) if i["relator"] else ""}</p><p class="rs">{E((i["resumo"] or "")[:230])}</p><a href="{yt(i["video_id"], i["ts"])}">▶ ver no vídeo</a></div>'''
+<p><b>{E(_dz.corte(i["assunto"], 150))}</b></p><p>{E(_dz.corte(i["resultado"], 110))}{" · relator " + E(i["relator"]) if i["relator"] else ""}</p><p class="rs">{E(_dz.corte(i["resumo"], 230))}</p><a href="{yt(i["video_id"], i["ts"])}">▶ ver no vídeo</a></div>'''
 S.append(f'<section class="pg cinza">{top(2, "Decisões por tema")}<h2>Principais decisões, por tema</h2><div class="cgrid3">{cards}</div><div class="rod">Um destaque por tema entre os 5 temas mais frequentes do mês. ▶ abre o vídeo no minuto (legenda automática: confira nomes e valores).</div></section>')
 # 3 divergências
 dv = [v for v in VT if v["categoria"] in ("vencido", "revisor_diverge", "vista")]
 lin = "".join(f'<tr><td>RD {E(v["numero"])}<br>{fmtd(v["data"])[:5]}</td><td>{E(v["diretor"])}</td><td>{E("renovou vista (revisor)" if v["categoria"] == "revisor_diverge" and re.search(r"vista", v["resultado"] or "", re.I) else {"vencido": "vencido", "revisor_diverge": "divergiu (revisor)", "vista": "pediu vista"}[v["categoria"]])}</td>'
-              f'<td>{E((v["assunto"] or "")[:80])}</td><td>{E((v["justificativa"] or v["voto"] or "")[:150])}</td><td><a href="{yt(v["video_id"], v["ts"])}">▶</a></td></tr>' for v in dv[:9])
+              f'<td>{E(_dz.corte(v["assunto"], 80))}</td><td>{E((v["justificativa"] or v["voto"] or "")[:150])}</td><td><a href="{yt(v["video_id"], v["ts"])}">▶</a></td></tr>' for v in dv[:9])
 S.append(f'<section class="pg">{top(3, "Divergências e vistas")}<h2>Quem divergiu ou pediu vista — e por quê</h2>'
          + (f'<table><tr><th>Reunião</th><th>Diretor</th><th>O quê</th><th>Assunto</th><th>Justificativa registrada</th><th></th></tr>{lin}</table>' if lin else '<p class="vazio">Nenhuma divergência ou vista registrada no mês: todos os itens deliberados seguiram o relator.</p>')
          + f'<div class="rod">{len(dv)} registro(s) no mês{" (mostrando 9)" if len(dv) > 9 else ""}. Justificativa resumida a partir da fala; tom não é inferido aqui.</div></section>')
@@ -115,7 +115,7 @@ S.append(f'<section class="pg cinza">{top(5, "Diretoria")}<h2>Diretoria: quem vo
          f'<div class="bx"><h3>Vagas abertas</h3><ul>{vl}</ul><h3>Mandatos que vencem em até 120 dias</h3><ul>{ml}</ul></div></div>'
          f'<div class="rod">Fontes: mandatos.json e vacancias.json (Senado, DOU, portarias), conferidos na checagem do dia 1. Posse não confirmada no DOU é indicada como tal na base.</div></section>')
 # 6 eventos
-evh = "".join(f'<div class="cd"><div class="tg">{E(e["tipo"])}</div><div class="cd-t">{fmtd(e["data"])}</div><p><b>{E((e["titulo"] or "")[:110])}</b></p><p class="rs">{E((e["resumo"] or e["objeto"] or "")[:260])}</p><a href="https://www.youtube.com/watch?v={e["video_id"]}">▶ vídeo</a></div>' for e in EV[:6]) or '<p class="vazio">Sem eventos no mês.</p>'
+evh = "".join(f'<div class="cd"><div class="tg">{E(e["tipo"])}</div><div class="cd-t">{fmtd(e["data"])}</div><p><b>{E(_dz.corte(e["titulo"], 110))}</b></p><p class="rs">{E((e["resumo"] or e["objeto"] or "")[:260])}</p><a href="https://www.youtube.com/watch?v={e["video_id"]}">▶ vídeo</a></div>' for e in EV[:6]) or '<p class="vazio">Sem eventos no mês.</p>'
 S.append(f'<section class="pg">{top(6, "Eventos públicos")}<h2>Audiências, participativas e workshops</h2><div class="cgrid3">{evh}</div>'
          f'<div class="rod">A maioria das audiências não tem fala de diretor; o resumo cobre janelas da sessão, não a íntegra.</div></section>')
 # 7 o que esperar

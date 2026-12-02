@@ -218,7 +218,9 @@ REL = sorted({i["id"]: i for i in (_div + _parte)[:8]}.values(), key=lambda i: (
 MENC = [i for i in reversed(IT) if i.get("_cit") and i not in REL][:8]
 GR, cur = [], []
 for i in REL:
-    if cur and len(VOT[cur[0]["id"]]) + len(VOT[i["id"]]) + len(intr(cur[0]) + intr(i)) // 120 > 4: GR.append(cur); cur = []
+    # orçamento de linhas por página: cabeçalho do caso (≈5 linhas) + texto longo + linhas de voto; acima de 15 vai para a página seguinte
+    _alt = lambda x: 5 + len(intr(x) + (x["assunto"] or "") + (x["resultado"] or "")) // 160 + max(1, len(VOT[x["id"]]))
+    if cur and _alt(cur[0]) + _alt(i) > 15: GR.append(cur); cur = []
     cur.append(i)
     if len(cur) == 2: GR.append(cur); cur = []
 if cur: GR.append(cur)

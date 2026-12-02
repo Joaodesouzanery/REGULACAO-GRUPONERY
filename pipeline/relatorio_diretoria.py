@@ -47,6 +47,9 @@ mand = ld(f"{D}/mandatos.json", [])
 import design as _dz; board = _dz.ordem_diretoria(board, mand)  # Diretor-Geral primeiro (skill ordem-diretoria)
 vac = [v for v in ld(f"{D}/vacancias.json", []) if not v.get("fim")]
 sups = ld(f"{D}/superintendentes.json", [])
+for _s in sups:  # bio canônica em data/<ag>/dirigentes/ (skill perfis-dirigentes) prevalece
+    _f = f"{D}/dirigentes/{slug(_s.get('nome', ''))}.json"
+    if os.path.exists(_f): _s.update({k: v for k, v in json.load(open(_f)).items() if v and k in ("nome", "cargo", "formacao", "minibio", "foto")})
 desde = (datetime.date.fromisoformat(ult) - datetime.timedelta(days=3 * 365)).isoformat()
 
 
@@ -118,19 +121,19 @@ for k, q in enumerate(PERG):
         elif m == "desfecho": tot = sum(s["des"].values()) or 1; big, lab = f"{100*s['des']['desfavorável']/tot:.0f}%", f"desfavorável à empresa quando relata ({s['des']['desfavorável']} de {sum(s['des'].values())} relatorias)"; extra = " · ".join(f"{a} {b}" for a, b in s["des"].most_common(4)) or "—"
         else: big, lab = s["n"], f"votos no tema · {s['rel']} relatorias"; extra = f"divergiu {s['dv']} · vista {s['vista']} · acompanhou {s['ac']}"
         r = s["ev"]
-        evh = f'<div class="ev"><b>RD {E(str(r["numero"]))} · {fmtd(r["data"])}</b> {E((r["assunto"] or "")[:70])} — <i>{E((r["voto"] or "")[:60])}</i> <a href="{yt(r)}">▶</a></div>' if r else '<div class="ev">Sem votos no recorte.</div>'
+        evh = f'<div class="ev"><b>RD {E(str(r["numero"]))} · {fmtd(r["data"])}</b> {E(_dz.corte(r["assunto"], 70))} — <i>{E(_dz.corte(r["voto"], 60))}</i> <a href="{yt(r)}">▶</a></div>' if r else '<div class="ev">Sem votos no recorte.</div>'
         cols += f'''<div class="cc">{foto(d, bios.get(d))}<div class="cc-n">{E(d)}</div><div class="big">{big}</div><div class="lab">{E(lab)}</div><div class="ex">{extra}</div>{evh}</div>'''
     S.append(f'''<section class="pg comp"><header class="top"><span class="num">{k+2:02d}</span><span>Comparador · {NOME}{" · tema " + E(q["tema"].replace("_"," ")) if q.get("tema") else ""}</span>{f"<img src='{LOGO_P}' class='logo-p'>" if LOGO_P else ""}</header>
 <h2>{E(q["titulo"])}</h2><div class="cgrid" style="grid-template-columns:repeat({len(board)},1fr)">{cols}</div>
 <div class="rod">Últimos 3 anos ({fmtd(desde)}–{fmtd(ult)}). Mesmos indicadores para todos os diretores em exercício; ▶ abre o vídeo no minuto. Legenda automática pode errar nomes e valores.</div></section>''')
 sc = "".join(f'''<div class="sc">{foto(s["nome"], s)}<div><div class="dc-n">{E(s["nome"])}</div><div class="dc-c">{E(s.get("superintendencia") or s.get("cargo") or "")}</div>
-<div class="dc-f"><b>Formação:</b> {E(s.get("formacao") or "não informada")}</div><p>{E((s.get("minibio") or "")[:180])}</p></div></div>''' for s in sups[:12]) or '<p class="vazio">Lote de superintendentes ainda não levantado para esta agência.</p>'
+<div class="dc-f"><b>Formação:</b> {E(_dz.corte(s.get("formacao") or "não informada", 90))}</div><p>{E(_dz.corte(s.get("minibio"), 125))}</p></div></div>''' for s in sups[:12]) or '<p class="vazio">Lote de superintendentes ainda não levantado para esta agência.</p>'
 S.append(f'''<section class="pg quad"><header class="top"><span class="num">{len(PERG)+2:02d}</span><span>Superintendentes · {NOME}</span>{f"<img src='{LOGO_P}' class='logo-p'>" if LOGO_P else ""}</header>
 <h2>Superintendentes</h2><div class="sgrid">{sc}</div><div class="rod">Fonte: páginas oficiais de composição (gov.br) e DOU; superintendentes não votam na diretoria — aparecem em eventos e na instrução dos processos.</div></section>''')
 cob = E(subprocess.run(["python3", "pipeline/cobertura_resposta.py", AG], capture_output=True, text=True).stdout.strip()).replace("\n", "<br>")
 S.append(f'''<section class="pg fim">{f'<img class="logo" src="{LOGO}">' if LOGO else ''}<h2>Como ler e cobertura</h2><div class="fimc">{cob}</div></section>''')
 if MIOLO: S = S[1:-1]
-TOT = len(S)
+TOT = int(os.environ.get("PAG_TOTAL") or 0) or len(S)  # pacote demo: numeração contínua com o raio-X
 S = [s if MIOLO else s.replace("</section>", f'<div class="pag">{i+1:02d} / {TOT:02d}</div></section>', 1) if i else s for i, s in enumerate(S)]
 CSS = """@page{size:13.333in 7.5in;margin:0}*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#0B0B0B;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .pg{width:13.333in;height:7.5in;position:relative;overflow:hidden;page-break-after:always;padding:.38in .5in}h1,h2{font-family:Rubik,Inter,sans-serif;margin:0}
@@ -146,7 +149,7 @@ h2{font-size:21pt;margin:.12in 0 .16in}.qgrid{display:grid;grid-template-columns
 .comp{background:#F5F3EE}.cgrid{display:grid;gap:.12in}.cc{background:#fff;border-radius:12px;border:1px solid #E3DFD6;padding:.16in .12in;display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0}
 .cc .ft{width:1.05in;height:1.05in}.cc-n{font-family:Rubik;font-size:11pt;font-weight:600;margin:.08in 0 .02in}.big{font-family:Rubik;font-size:34pt;font-weight:500;color:#0B0B0B;line-height:1.1}.lab{font-size:8pt;color:#6E6A63;min-height:.32in}
 .ex{font-size:8.2pt;line-height:1.35;margin:.08in 0;color:#2B2925}.ev{font-size:7.6pt;line-height:1.35;color:#5E5A52;border-top:1px solid #E3DFD6;padding-top:.06in;margin-top:auto;text-align:left}.ev a{color:#C99A06;font-weight:700;text-decoration:none}
-.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:.14in}.sc{display:flex;gap:.12in;background:#fff;border:1px solid #E3DFD6;border-radius:10px;padding:.1in}.sc .ft{width:.75in;height:.75in}.sc p{font-size:7.8pt;margin:.03in 0;line-height:1.3}.vazio{color:#6E6A63}
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:.1in}.sc{display:flex;gap:.12in;background:#fff;border:1px solid #E3DFD6;border-radius:10px;padding:.1in}.sc .ft{width:.6in;height:.6in;font-size:14pt}.sc .dc-n{font-size:10pt}.sc p{font-size:7.8pt;margin:.03in 0;line-height:1.3}.vazio{color:#6E6A63}
 .fim{background:#0B0B0B;color:#fff;padding:.6in .8in}.fim h2{font-size:26pt;margin:.3in 0 .25in}.fimc{font-size:9.5pt;line-height:1.55;color:#CFCAC0}"""
 H = f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{NOME} diretoria</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Rubik:wght@500;600&display=swap" rel="stylesheet"><style>{CSS}{MARCA_CSS}</style></head><body>{"".join(S)}</body></html>'
 open(f"{OUT}/diretoria_{AG}.html", "w").write(leve_html(H))

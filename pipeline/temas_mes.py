@@ -47,7 +47,7 @@ for t, v in rank:
     if i is None: continue
     USADOS.add(i["id"]); rel = next((x for x in VOT[i["id"]] if x["eh_relator"] and x["trecho"]), None)
     lk = f' <a href="{mapa_tema.link(i["video_id"], (rel["ts"] if rel else None) or i["ts"], rel["trecho_t"] if rel else None)}">▶ minuto</a>'
-    rows.append([E(rot(t)), f"{fmtd(i['data'])} · item {E(str(i['item']))}", E((i["assunto"] or "")[:150].rsplit(" ", 1)[0]), E(i["relator"] or "—"), E((i["resultado"] or "")[:90].rsplit(" ", 1)[0]) + lk])
+    rows.append([E(rot(t)), f"{fmtd(i['data'])} · item {E(str(i['item']))}", E(d.corte(i["assunto"], 150).rsplit(" ", 1)[0]), E(i["relator"] or "—"), E(d.corte(i["resultado"], 90).rsplit(" ", 1)[0]) + lk])
 S.append(d.tecnica("02 · Casos", "O item mais recente de cada tema, sem repetir item (exemplo)", d.tabela(["Tema", "Sessão", "Assunto (processo público, exemplo)", "Relator", "Resultado"], rows, ["16%", "12%", "40%", "12%", "20%"]), AG,
                    "Processos públicos citados apenas como exemplo. Minuto do link aproximado para quem só acompanhou o relator."))
 S.append(d.fim("Feito só com fontes públicas: reuniões gravadas da diretoria e pautas oficiais.", "Grupo Nery · inteligência regulatória", KIT["capa"]))

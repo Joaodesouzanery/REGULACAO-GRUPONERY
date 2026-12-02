@@ -13,7 +13,12 @@ if [ "$MARCA" != "circle" ]; then
   export LOGO_PARCEIRO_B=docs/marca/$MARCA/logo_${MARCA}_branco.png LOGO_PARCEIRO_P=docs/marca/$MARCA/logo_${MARCA}_azul.png
 fi
 python3 pipeline/relatorio_diretoria.py "$AG" "$P"
-python3 pipeline/monitoramento.py "$P" raio_x
+# Doc1 = diretoria + raio-X com capa única e numeração contínua (2 passadas: conta, depois numera)
+N1=$(python3 -c "from pypdf import PdfReader;print(len(PdfReader('$P/diretoria_$AG.pdf').pages))")
+SEM_CAPA=1 PAG_INICIO=$N1 python3 pipeline/monitoramento.py "$P" raio_x
+N2=$(python3 -c "from pypdf import PdfReader;print(len(PdfReader('$P/raio_x_processos.pdf').pages))")
+PAG_TOTAL=$((N1+N2)) python3 pipeline/relatorio_diretoria.py "$AG" "$P"
+SEM_CAPA=1 PAG_INICIO=$N1 PAG_TOTAL=$((N1+N2)) python3 pipeline/monitoramento.py "$P" raio_x
 python3 pipeline/monitoramento.py "$P" agenda
 python3 pipeline/temas_mes.py "$AG" "$MES" "$P" --marca "$MARCA" ${LOGO:+--logo "$LOGO"} --empresa "$P/empresa.json"
 python3 pipeline/radar.py "$P/radar.json" --saida "$P" >/dev/null

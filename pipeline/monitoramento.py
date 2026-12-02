@@ -53,8 +53,8 @@ def falas(lista, n=5):
         for v in c.execute("select * from votos where item_id=? and trecho is not null and trecho!='' order by eh_relator desc, id limit 3", (i["id"],)):
             if v["trecho"][:60] in vistos: continue
             vistos.add(v["trecho"][:60])
-            rows.append(f'<tr><td class="pn">{fmtd(i["data"])}<br>{i["numero"]}ª, item {E(str(i["item"]))}</td><td><b>{E(v["diretor"])}</b>{" (relator)" if v["eh_relator"] else ""}<br><span class="pn">{E((v["justificativa"] or v["voto"] or "")[:110])}</span></td>'
-                        f'<td><i>«{E(v["trecho"][:220])}»</i> <a href="{mapa_tema.link(i["video_id"], v["ts"] or i["ts"], v["trecho_t"])}">▶ minuto</a></td></tr>')
+            rows.append(f'<tr><td class="pn">{fmtd(i["data"])}<br>{i["numero"]}ª, item {E(str(i["item"]))}</td><td><b>{E(v["diretor"])}</b>{" (relator)" if v["eh_relator"] else ""}<br><span class="pn">{E(dz.corte(v["justificativa"] or v["voto"], 110))}</span></td>'
+                        f'<td><i>«{E(dz.corte(v["trecho"], 220))}»</i> <a href="{mapa_tema.link(i["video_id"], v["ts"] or i["ts"], v["trecho_t"])}">▶ minuto</a></td></tr>')
             if len(rows) >= n: break
         if len(rows) >= n: break
     return ('<table class="tb"><tr><th style="width:12%">Sessão</th><th style="width:30%">Quem e o voto</th><th>O que foi dito (trecho literal da legenda)</th></tr>' + "".join(rows) + "</table>") if rows else ""
@@ -143,7 +143,7 @@ if MODO == "raio_x":
     bars = "".join(f'<div class="pb"><span class="bl">{E(t.replace("_", " "))}</span><span class="bt"><i class="iqr" style="left:{100 * e["p25"] / mx:.0f}%;width:{100 * (e["p75"] - e["p25"]) / mx:.0f}%"></i><i class="md" style="left:{100 * e["mediana"] / mx:.0f}%"></i></span><b>{e["mediana"]:.0f} d</b><em>n={e["n"]}</em></div>' for t, e in sorted(est, key=lambda x: x[1]["mediana"]))
     S.append(f'''<section class="pg">{top(n, "Inteligência de prazo")}<h2>Quanto tempo a diretoria leva, por tipo de processo</h2><div class="card"><div class="lgx"><i class="iqr"></i>faixa típica (25%–75%) <i class="md"></i>mediana</div>{bars}
 <p class="nt">Processos que passaram por mais de uma sessão da diretoria (vista, retirada, retorno), desde 2018; n = processos na conta. Durações de 0–1 dia (mesma sessão em partes, ou registro duplicado) ficam fora da mediana. Estimativa: não inclui o tempo na área técnica antes da pauta.</p></div>
-<div class="card mt"><h3>Quando um processo da empresa demorou: vistas e retiradas, com o que foi dito</h3>{falas([i for i in its if re.search("vista|retirad", (i["resultado"] or "").lower())][::-1], 4) or "<p>Nenhum processo da empresa teve vista ou retirada.</p>"}</div></section>''')
+<div class="card mt"><h3>Quando um processo da empresa demorou: vistas e retiradas, com o que foi dito</h3>{falas([i for i in its if re.search("vista|retirad", (i["resultado"] or "").lower())][::-1], 3) or "<p>Nenhum processo da empresa teve vista ou retirada.</p>"}</div></section>''')
     out = f"{P}/raio_x_processos"
 else:
     temas = EMP.get("temas_consultoria", [])
@@ -153,7 +153,7 @@ else:
     pautas = {str(x.get("reuniao")): x for x in (ld(f, {}) for f in __import__("glob").glob(f"{D}/pautas/*.json"))}
     ag_h = "".join(f'<tr><td><b>{x["reuniao"]}ª</b></td><td>{fmtd(x["data"])}</td><td>{E(x.get("formato", ""))}</td><td>{("<a href=" + chr(34) + pautas[x["reuniao"]]["pauta"] + chr(34) + ">pauta publicada</a>") if pautas.get(x["reuniao"], {}).get("itens") else "pauta a publicar"}</td><td>{"sem transmissão; resultado em ata" if x.get("formato") == "virtual" else "transmitida (link no minuto no dia seguinte)"}</td></tr>' for x in cal)
     ult = c.execute("select id, numero, data, video_id from reunioes order by data desc limit 1").fetchone()
-    res = "".join(f'<li><b>Item {E(str(i["item"]))}</b> {E((i["assunto"] or "")[:110])}: <i>{E((i["resultado"] or "")[:70])}</i> <a href="{mapa_tema.link(ult["video_id"], i["ts"])}">▶</a></li>' for i in RE_.dedup([dict(x, data=ult["data"]) for x in c.execute("select * from itens where reuniao_id=?", (ult["id"],))]) if RE_.da_entidade(EMP, i["interessado"], i["assunto"], i["resumo"]) or str(i["item"]) in map(str, EMP.get("itens_acompanhar", [])))
+    res = "".join(f'<li><b>Item {E(str(i["item"]))}</b> {E(dz.corte(i["assunto"], 110))}: <i>{E(dz.corte(i["resultado"], 70))}</i> <a href="{mapa_tema.link(ult["video_id"], i["ts"])}">▶</a></li>' for i in RE_.dedup([dict(x, data=ult["data"]) for x in c.execute("select * from itens where reuniao_id=?", (ult["id"],))]) if RE_.da_entidade(EMP, i["interessado"], i["assunto"], i["resumo"]) or str(i["item"]) in map(str, EMP.get("itens_acompanhar", [])))
     DU2 = sorted({str(x["data"])[:10] for x in its})[-2:]  # as duas últimas DATAS reais (o nº da reunião recomeça a cada ano)
     S.append(f'''<section class="pg">{top(1, "Agenda regulatória")}<h2>Próximas reuniões e resultado da última</h2><div class="g2"><div class="card"><h3>Calendário oficial</h3><table class="tb"><tr><th>Reunião</th><th>Data</th><th>Formato</th><th>Pauta</th><th>Resultado</th></tr>{ag_h}</table>
 <p class="nt">Calendário aprovado pela diretoria (fonte oficial em data/{AG}/calendario.json). O alerta pré-pauta sai quando a pauta é publicada.</p></div>
@@ -204,8 +204,13 @@ else:
 
 S.append(dz.fim("Fontes públicas: vídeos oficiais das reuniões, pautas e calendário da agência. Informações do cliente (etapa no SEI, andamentos) aparecem identificadas. Legenda automática pode errar nomes e números. Prazos, previsões e «possíveis contradições» são estimativas e inferências: não substituem a publicação oficial nem orientação jurídica.",
                  EMP.get("contato", "Circle Consultoria em parceria com Grupo Nery"), KIT["divisores"][0]))
-TOT = len(S)
-S = [s.replace("</section>", f'<div class="pag">{k + 1:02d} / {TOT:02d}</div></section>', 1) if 1 < k < TOT - 1 else s for k, s in enumerate(S)]
+# Doc1 do pacote demo: SEM_CAPA=1 tira a capa (o documento já abre com a capa da diretoria) e PAG_INICIO/PAG_TOTAL dão numeração contínua
+_sem_capa = bool(os.environ.get("SEM_CAPA"))
+if _sem_capa: S = S[1:]
+_ini, TOT = int(os.environ.get("PAG_INICIO") or 0), len(S)
+_tot = int(os.environ.get("PAG_TOTAL") or 0) or TOT + _ini
+_pula = 0 if _sem_capa else 1
+S = [s.replace("</section>", f'<div class="pag">{_ini + k + 1:02d} / {_tot:02d}</div></section>', 1) if _pula < k < TOT - 1 else s for k, s in enumerate(S)]
 CSS = dz.CSS + f"""@page{{size:13.333in 7.5in;margin:0}}*{{box-sizing:border-box}}body{{margin:0;font-family:'Inter Display',Inter,system-ui,sans-serif;color:{dz.TINTA};-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 .pg:not(.capa):not(.sum):not(.fim):not(.div){{background:#fff;padding:.45in .6in .4in}}h1,h2,h3{{margin:0;font-weight:500}}a{{color:{AC};font-weight:500;text-decoration:none}}
 .hd{{display:flex;align-items:center;gap:12px;border-top:1px solid {dz.TINTA};padding-top:.1in;margin-bottom:.2in;font-size:7.6pt;letter-spacing:.14em;text-transform:uppercase;color:{dz.CINZA}}}.num{{color:{dz.AZUL2};font-weight:600}}.sp{{flex:1}}.hcli{{height:.22in}}.hl{{height:.2in}}
