@@ -1,0 +1,62 @@
+{
+  "meta": {"video_id": "2jOfWyCcQmU", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "825", "data": "2021-06-28", "formato": "presencial/híbrido (não explícito)",
+    "presidente_da_sessao": "Christianne Dias (Diretora-Presidente)",
+    "diretores_presentes": ["Christianne Dias", "Ricardo Andrade", "Marcelo Cruz"],
+    "ausentes": ["Oscar Cordeiro", "Vitor Saback"],
+    "observacoes": ["Reunião deliberativa ordinária aberta às 14h35; 3 processos deliberativos, sem extra-pauta.", "Oscar Cordeiro (relator do item 1) ausente; relatório e voto lidos por Ricardo Andrade. Vitor Saback de licença (citado no debate do item 2).", "Item 2 retirado de pauta por unanimidade, com diligência à área técnica.", "Encerramento: homenagem a Ricardo Andrade, cujo mandato termina em 6 de julho de 2021."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:06:35",
+      "processo": "02500.001228/2016 (número lido na legenda como 1228/2016; incerto)", "interessado": "Operador Nacional do Sistema / setor elétrico; UHE Ilha Solteira (hidrovia Tietê-Paraná)",
+      "assunto": "Referendo de resolução que autoriza operação excepcional do reservatório da UHE Ilha Solteira (nível mínimo igual ou superior a 325 m) de 1º de julho a 6 de agosto de 2021, em situação hidroenergética crítica na região hidrográfica do Paraná",
+      "tema": ["referendo", "operação de reservatório", "escassez hídrica", "hidrovia Tietê-Paraná", "setor elétrico"],
+      "relator": "Oscar Cordeiro",
+      "resultado": "Aprovado por unanimidade (referendo)",
+      "resumo_voto": "Relator ausente; voto lido por Ricardo Andrade: favorável ao referendo da resolução, com recomendação de avaliação de resultado regulatório (ARR) após o fim da vigência, dada a dispensa de AIR por urgência.",
+      "votos": [
+        {"diretor": "Oscar Cordeiro", "voto": "relator, aprova (voto lido por Ricardo Andrade)", "ts": "0:22:00", "justificativa": "Favorável à edição da resolução conforme minuta; urgência e necessidade de manifestação tempestiva; recomenda ARR após a vigência.", "confianca": "media"},
+        {"diretor": "Marcelo Cruz", "voto": "aprova o referendo", "ts": "0:28:33", "justificativa": "Aprovo a proposta de referendo com base no relato e voto do diretor Oscar Cordeiro.", "confianca": "alta"},
+        {"diretor": "Ricardo Andrade", "voto": "acompanha o relator", "ts": "0:29:00", "justificativa": "Parabenizou a equipe técnica e o relator pela clareza do relato; acompanha o voto.", "confianca": "alta"},
+        {"diretor": "Christianne Dias", "voto": "acompanha o relator", "ts": "0:29:24", "justificativa": "Acompanha o voto do relator e proclama a aprovação por unanimidade.", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:29:52",
+      "processo": "2315/2020 (legenda; número completo incerto)", "interessado": "Jussara Márcia Rezende",
+      "assunto": "Alteração de outorga de direito de uso de recursos hídricos para captação no rio Paranaíba (irrigação de café, 98 ha, mudança de pivô central para gotejamento), Rio Paranaíba/MG; comprometimento hídrico coletivo de 107% a 115%",
+      "tema": ["outorga", "irrigação", "balanço hídrico", "bacia crítica rio Paranaíba", "articulação com IGAM/Minas Gerais"],
+      "relator": "Marcelo Cruz",
+      "resultado": "Retirado de pauta por unanimidade, com diligência à área técnica (estimativa de prazo para balanço hídrico e plano com o IGAM); voltaria em reunião seguinte",
+      "resumo_voto": "Relator votou pelo sobrestamento do processo até a área técnica apresentar planejamento efetivo, junto com Minas Gerais, para equacionar o balanço hídrico, sem prejuízo à usuária, que mantém a outorga original. Após debate sobre prazo vago, o colegiado optou por retirar de pauta.",
+      "votos": [
+        {"diretor": "Marcelo Cruz", "voto": "relator, sobrestamento do processo (depois aceita retirada de pauta)", "ts": "0:44:39", "justificativa": "Usuária mais eficiente usa menos água e mantém outorga vigente até 2023; bacia com 115% de comprometimento; sobrestamento evita precedente e abre avaliação com o IGAM.", "confianca": "alta"},
+        {"diretor": "Ricardo Andrade", "voto": "questiona o sobrestamento; concorda com retirada de pauta", "ts": "0:50:00", "justificativa": "Receio de a usuária perder direito de renovação em 2023 se o balanço não estiver pronto; sugeriu data limite e prorrogação de outorgas até conclusão do estudo; desconforto com diligência sem prazo.", "confianca": "media"},
+        {"diretor": "Christianne Dias", "voto": "sugere retirada de pauta; acolhe proposta híbrida", "ts": "1:23:00", "justificativa": "Não se sentiu confortável em aprovar a alteração dada a capacidade da bacia; propôs retirada de pauta para consulta técnica sobre prazos e proclamou retirada por unanimidade.", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "1:26:42",
+      "processo": "2222/2017 (legenda)", "interessado": "Cleiton da Costa Mesquita",
+      "assunto": "Revogação de ofício de outorga (Resolução ANA 2275/2017) para captação no rio Urucuia, Buritis/MG, por descumprimento do prazo de início de implantação (art. 5º, I, Lei 9.984/2000)",
+      "tema": ["outorga", "revogação de outorga", "irrigação", "fiscalização e sanções", "rio Urucuia"],
+      "relator": "Marcelo Cruz",
+      "resultado": "Aprovado por unanimidade",
+      "resumo_voto": "Favorável à revogação por não implantação do empreendimento, destacando a importância do monitoramento do uso efetivo das outorgas.",
+      "votos": [
+        {"diretor": "Marcelo Cruz", "voto": "relator, aprova revogação", "ts": "1:32:00", "justificativa": "Importância do monitoramento do uso efetivo para o balanço hídrico no Rio Urucuia; usuário concordou com a revogação.", "confianca": "alta"},
+        {"diretor": "Ricardo Andrade", "voto": "acompanha o relator", "ts": "1:32:05", "justificativa": "Acompanha o relator.", "confianca": "media"},
+        {"diretor": "Christianne Dias", "voto": "acompanha o relator", "ts": "1:32:10", "justificativa": "Também acompanha e proclama aprovação por unanimidade.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [{"id": "2", "motivo": "Retirado de pauta por unanimidade para diligência técnica (processo de alteração de outorga no rio Paranaíba)"}],
+  "limites_da_analise": [
+    "Legenda automática: números de processos, valores e datas podem estar errados (ex.: período do item 1 aparece como 2028/2001 na legenda).",
+    "Presidente da sessão não nomeada na legenda: inferida como Christianne Dias (Diretora-Presidente em 2021 pelo mandatos.json; citada como Doutora Cristiane); confiança media.",
+    "Falas de Marcelo Cruz, Ricardo Andrade e Christianne Dias misturadas na legenda; atribuição no debate do item 2 é inferida e ts aproximados.",
+    "Oscar Cordeiro ausente; voto atribuído por leitura de Ricardo Andrade; ts aproximado."
+  ]
+}

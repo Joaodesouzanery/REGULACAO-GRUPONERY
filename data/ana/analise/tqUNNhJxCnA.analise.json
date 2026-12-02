@@ -1,0 +1,34 @@
+{
+ "meta": {"video_id": "tqUNNhJxCnA", "fonte": "legenda automática do YouTube; falantes inferidos (rótulos da legenda não confiáveis); ts = tempo do vídeo; ts de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {"numero": "818", "data": "2021-03-29", "formato": "reunião deliberativa ordinária", "presidente_da_sessao": "Christianne Dias (Diretora-Presidente)",
+  "diretores_presentes": ["Christianne Dias", "Vitor Saback", "Marcelo Cruz", "Oscar Cordeiro", "Ricardo Andrade"], "ausentes": [],
+  "observacoes": ["Aberta às 14h31. Ata anterior aprovada por unanimidade.", "Dois processos de outorga na bacia do rio São Marcos (a montante da UHE Batalha), ambos indeferidos por unanimidade com recomendação de não conceder alterações que elevem o comprometimento hídrico até a revisão do marco regulatório (Resolução ANA 562/2010).", "Ao final Oscar Cordeiro explica que, como supervisor da área de regulação, não relata processos dessa área (princípio de não relatar processo da área que supervisiona)."]},
+ "itens": [
+  {"id": "1", "ts": "0:04:32", "processo": "5027/2020", "interessado": "Augusto Urias da Cruz (irrigação, UHE Batalha, Cristalina-GO)",
+   "assunto": "Alteração de outorga de direito de uso de recursos hídricos para captação na UHE Batalha (irrigação de 104 ha), bacia do rio São Marcos; ampliação do período de captação (acréscimo de 12% no volume anual); anulação do ato de outorga 191/2021 publicado por autoridade incompetente",
+   "tema": ["outorga", "irrigação", "bacia do rio São Marcos", "UHE Batalha", "marco regulatório Resolução ANA 562/2010", "anulação de ato"],
+   "relator": "Ricardo Andrade", "resultado": "unânime: pedido de alteração indeferido, ato 191/2021 anulado, restabelecida a outorga 691/2018",
+   "resumo_voto": "Embora a área irrigada não aumente, a Res. 562/2010 visa limitar a vazão média anual consumida; houve aumento de 12% no volume, em reservatório e bacia em conflito. Indefere, anula o ato 191/2021 (competência da Diretoria Colegiada, publicado sem deliberação), restabelece as condições da outorga 691/2018 e recomenda não conceder alterações que elevem o comprometimento hídrico até a revisão do marco regulatório.",
+   "votos": [
+    {"diretor": "Ricardo Andrade", "voto": "relator, indefere e anula o ato", "ts": "0:27:49", "justificativa": "o critério determinante é a vazão média anual consumida, não só a área irrigada; houve aumento de 12% no volume; bacia em conflito e revisão do marco em curso", "confianca": "alta"},
+    {"diretor": "Vitor Saback", "voto": "acompanha o relator", "ts": "0:31:20", "confianca": "media"},
+    {"diretor": "Marcelo Cruz", "voto": "acompanha o relator", "ts": "0:31:43", "justificativa": "atenção à bacia do São Marcos; elogia a clareza do relato", "confianca": "alta"},
+    {"diretor": "Oscar Cordeiro", "voto": "acompanha o relator, na íntegra e na recomendação", "ts": "0:32:18", "justificativa": "interpretação do espírito da Res. 562/2010 (limite da vazão média anual); perguntou sobre compensação mensal e ficou satisfeito com o esclarecimento de aumento total do volume", "confianca": "alta"},
+    {"diretor": "Christianne Dias", "voto": "acompanha o relator", "ts": "0:36:30", "justificativa": "esclarecimento satisfatório; acompanha em todos os aspectos (indeferimento, anulação, restabelecimento e recomendação)", "confianca": "media"}
+   ]},
+  {"id": "2", "ts": "0:37:36", "processo": "3120/2017", "interessado": "Júlio Gato (irrigação, barragem no córrego do Pântano, Unaí-MG)",
+   "assunto": "Alteração da outorga 1241/2018 para aumentar o volume anual captado (cerca de 22%) e dias de captação (de 119 para 145), sem aumento de área irrigada; bacia do rio São Marcos",
+   "tema": ["outorga", "irrigação", "bacia do rio São Marcos", "UHE Batalha", "marco regulatório Resolução ANA 562/2010"],
+   "relator": "Vitor Saback", "resultado": "unânime: pedido de alteração indeferido",
+   "resumo_voto": "Caso muito similar ao anterior; bacia com comprometimento hídrico próximo de 100% e revisão do marco regulatório em curso (AIR, consulta pública 5/2020). Indefere e recomenda não conceder alterações que elevem o comprometimento hídrico até a conclusão da revisão.",
+   "votos": [
+    {"diretor": "Vitor Saback", "voto": "relator, indefere", "ts": "0:54:00", "justificativa": "coerência com o processo anterior e com o AIR; recomenda não alterar outorgas que elevem o comprometimento até o novo marco", "confianca": "alta"},
+    {"diretor": "Marcelo Cruz", "voto": "acompanha o relator", "ts": "0:56:04", "justificativa": "acompanha o voto e a recomendação de ambos os relatores", "confianca": "alta"},
+    {"diretor": "Oscar Cordeiro", "voto": "acompanha o relator", "ts": "0:56:50", "confianca": "media"},
+    {"diretor": "Ricardo Andrade", "voto": "acompanha o relator no indeferimento e na recomendação", "ts": "0:57:09", "justificativa": "o principal critério é a vazão média anual; o limite de área irrigada é maneira simplificada de entendê-lo", "confianca": "alta"},
+    {"diretor": "Christianne Dias", "voto": "acompanha o relator", "ts": "0:58:00", "confianca": "media"}
+   ]}
+ ],
+ "retirados": [],
+ "limites_da_analise": ["Legenda automática muito ruidosa; nomes (ex.: Vitor Saback aparece como «Victor Sábado/Sá Back») e valores numéricos podem estar errados.", "Rótulos de falante da legenda (Larissa Rêgo etc.) não são confiáveis; a presidência da sessão é de Christianne Dias, Diretora-Presidente conforme mandatos.json, inferida (confiança média nos votos dela, que vota por último).", "ts de votos de seguidores aproximados; não foi localizado nome do secretário-geral nem do procurador."]
+}

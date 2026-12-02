@@ -1,0 +1,26 @@
+{
+ "meta": {"video_id": "dRRy2kE62lg", "fonte": "legenda automática do YouTube; falantes inferidos; ts de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {"numero": "846", "data": "2022-05-17", "formato": "híbrido (presencial e online)", "presidente_da_sessao": "Christianne Dias (Diretora-Presidente, inferido)", "diretores_presentes": ["Christianne Dias", "Filipe Sampaio", "Veronica Sánchez", "Ana Carolina Argolo", "Mauricio Abijaodi", "Vitor Saback"], "ausentes": [], "observacoes": ["Reunião ordinária iniciada 14h38 e encerrada 15h15; ata da 845 aprovada.", "3 itens: 1 aprovado por unanimidade, 1 com pedido de vista, 1 aprovado por unanimidade."]},
+ "itens": [
+  {"id": "1", "ts": "0:02:41", "processo": "2932/2018", "interessado": "Codevasf / Estados receptores do PISF", "assunto": "Voto-vista da Diretora-Presidente: tarifas do serviço de adução de água bruta do PISF (Rio São Francisco) para 2022", "tema": ["tarifa PISF", "saneamento / água bruta", "regulação normativa"], "relator": "Filipe Sampaio", "resultado": "aprovado por unanimidade", "resumo_voto": "Vista pedida por dúvidas sobre o custo de energia (R$ 341,60/MWh, última compra da Codevasf, out/2021) frente ao mercado; área técnica esclareceu (despacho SRE, nota técnica 8/2022) e manteve a tarifa; receita fixa e variável conforme minuta.", "votos": [
+   {"diretor": "Christianne Dias", "voto": "voto-vista: mantém a tarifa proposta pela área técnica", "ts": "0:03:30", "justificativa": "esclarecimentos sobre data e valor da compra de energia foram suficientes; PLD varia e compra é no ambiente livre", "confianca": "media"},
+   {"diretor": "Vitor Saback", "voto": "acompanha o relator", "ts": "0:08:30", "justificativa": "louvou a vista como encaminhamento para reduzir custos do PISF", "confianca": "media"},
+   {"diretor": "Filipe Sampaio", "voto": "relator, aprova", "ts": "0:13:20", "confianca": "media"},
+   {"diretor": "Veronica Sánchez", "voto": "favorável", "ts": "0:13:30", "justificativa": "importância da matéria e linha do relato", "confianca": "media"},
+   {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:13:50", "confianca": "media"},
+   {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator, com os esclarecimentos da presidente", "ts": "0:14:00", "confianca": "media"}
+  ]},
+  {"id": "2", "ts": "0:14:28", "processo": "5439/2020", "interessado": "Vale S.A.", "assunto": "Outorga de uso de recursos hídricos para barragem de rejeitos (mina do Alemão) no Ribeirão Águas Claras, Parauapebas/PA, bacia do Tocantins, 35 anos", "tema": ["outorga", "segurança de barragens", "mineração"], "relator": "Filipe Sampaio", "resultado": "pedido de vista concedido", "resumo_voto": "Relator apresentou parecer técnico favorável à outorga por 35 anos. Debate sobre outorga preventiva e necessidade de manifestação da ANM sobre afogamento da barragem antiga; pedido de vista por um diretor não identificado na legenda.", "votos": [
+   {"diretor": "Filipe Sampaio", "voto": "relator, apresenta proposta de outorga", "ts": "0:15:00", "confianca": "media"},
+   {"diretor": "não identificado", "voto": "pede vista", "ts": "0:32:30", "justificativa": "buscar manifestação da ANM e avaliar outorga preventiva ou condicionada", "confianca": "baixa"}
+  ]},
+  {"id": "3", "ts": "0:33:14", "processo": "4971/2021", "interessado": "Agropecuária Valente Faria Ltda.", "assunto": "Outorga para captação no Rio Araguaia para irrigação (3.149,40 ha), Jussara/GO, 20 anos", "tema": ["outorga", "irrigação"], "relator": "Ana Carolina Argolo", "resultado": "aprovado por unanimidade", "resumo_voto": "Parecer técnico 509/2022 com comprometimento hídrico de 4,45% indica disponibilidade; deferimento por 20 anos; procuradoria dispensada.", "votos": [
+   {"diretor": "Ana Carolina Argolo", "voto": "relator, favorável à outorga", "ts": "0:36:40", "justificativa": "processo instruído conforme normativos; presunção de fidedignidade", "confianca": "alta"},
+   {"diretor": "Filipe Sampaio", "voto": "acompanha a relatora", "ts": "0:37:20", "confianca": "media"},
+   {"diretor": "Mauricio Abijaodi", "voto": "de acordo com a relatora", "ts": "0:37:30", "confianca": "media"},
+   {"diretor": "Christianne Dias", "voto": "aprova (declara unanimidade)", "ts": "0:37:40", "confianca": "media"}
+  ]}
+ ],
+ "retirados": [],
+ "limites_da_analise": ["Presidente não nomeada na legenda: atribuída a Christianne Dias (Diretora-Presidente em 2022) por inferência, confiança media.", "Legenda cita Filipe/Felipe Melo: tratado como Filipe Sampaio.", "Quem pediu vista no item 2 não está claro; Veronica Sánchez e Vitor Saback no item 1 e votos de seguidores têm ts aproximado.", "Votos de Veronica, Vitor e Mauricio nos itens 2 e 3 (exceto os registrados) não aparecem na legenda."]
+}

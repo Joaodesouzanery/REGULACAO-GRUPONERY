@@ -1,0 +1,71 @@
+{
+ "meta": {"video_id": "haCPtNVUF6w", "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "833", "data": "2021-10-13", "formato": "híbrida (presencial e remota)",
+  "presidente_da_sessao": "Oscar Cordeiro (inferido)",
+  "diretores_presentes": ["Oscar Cordeiro", "Marcelo Cruz", "Joaquim Gondim"],
+  "ausentes": [],
+  "observacoes": ["Sessão aberta às 14h09 e encerrada às 15h20; quórum de três diretores.", "Ata da 832ª aprovada por unanimidade com dispensa de leitura.", "Comunicados de Joaquim Gondim (comunicado conjunto ANA/INEA/IGAM/DAEE sobre transposição Jaguari-Cantareira a pedido da Sabesp) e do presidente da sessão (11ª reunião do GT da região hidrográfica do Paraná sobre escassez hídrica).", "4 itens deliberados, todos unânimes; item 1 teve sustentação oral."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:07:45",
+   "processo": "31/122017 (numeração incerta na legenda)", "interessado": "Júlio Gato (produtor; advogada Débora Lopes Luciano)",
+   "assunto": "Pedido de revisão de ato administrativo de indeferimento de alteração de outorga para captação na barragem do Córrego do Pântano, Unaí/MG (bacia do Rio São Marcos)",
+   "tema": ["outorga", "recursos administrativos", "bacia do Rio São Marcos", "irrigação", "marco regulatório"],
+   "relator": "Oscar Cordeiro", "resultado": "aprovado por unanimidade — indeferido o pedido de revisão; mantido o indeferimento",
+   "resumo_voto": "Em consonância com a decisão da 818ª reunião (voto 25/2021, relator Vitor Saback), não devem ser concedidas alterações de outorga que elevem o comprometimento hídrico da bacia do São Marcos até a revisão do marco regulatório (Res. 562/2010). Aumento de volume altera o comprometimento mesmo sem aumento de área ou vazão. Procuradoria recomendou não conhecer (intempestivo) e, no mérito, manter o indeferimento; área técnica havia sugerido atender. Sustentação oral da advogada pediu exceção por ser barramento particular.",
+   "votos": [
+    {"diretor": "Oscar Cordeiro", "voto": "relator, indefere o pedido de revisão", "ts": "0:39:21", "justificativa": "equidade entre usuários, bem público de uso comum e conflito de uso na bacia; marco regulatório em revisão", "confianca": "alta"},
+    {"diretor": "Joaquim Gondim", "voto": "acompanha o relator", "ts": "0:39:30", "confianca": "media"},
+    {"diretor": "Marcelo Cruz", "voto": "acompanha o relator", "ts": "0:39:35", "justificativa": "o limite da resolução refere-se a volumes, não só área irrigada; reforçou o entendimento da diretoria colegiada", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:40:35",
+   "processo": "1655/2021 (numeração incerta)", "interessado": "Augusto Urias da Cruz",
+   "assunto": "Recurso contra indeferimento de alteração de outorga (ponto de captação 2, UHE Batalha, Cristalina/GO, irrigação por pivô, 104 ha)",
+   "tema": ["outorga", "recursos administrativos", "bacia do Rio São Marcos", "irrigação"],
+   "relator": "Marcelo Cruz", "resultado": "aprovado por unanimidade — recurso negado; mantido o indeferimento",
+   "resumo_voto": "Alteração aumentaria o volume anual (de cerca de 691 mil para 770 mil m³) e impactaria o comprometimento hídrico; mantida a isonomia com as decisões do colegiado até a revisão do marco regulatório. Recomenda que a SRF corrija as coordenadas do ponto de captação (infração por uso em desacordo com a outorga, Lei 9.433, art. 49, IV). Indeferimento original por delegação de Oscar Cordeiro.",
+   "votos": [
+    {"diretor": "Marcelo Cruz", "voto": "relator, nega o recurso", "ts": "0:53:57", "justificativa": "coerência com decisões do colegiado, aumento de vazão captada e comprometimento da bacia", "confianca": "alta"},
+    {"diretor": "Joaquim Gondim", "voto": "acompanha o relator", "ts": "0:54:05", "confianca": "alta"},
+    {"diretor": "Oscar Cordeiro", "voto": "acompanha o relator", "ts": "0:54:08", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:54:22",
+   "processo": "1656/2021 (numeração incerta)", "interessado": "Augusto Urias da Cruz",
+   "assunto": "Recurso contra indeferimento de alteração de outorga (ponto de captação 3, UHE Batalha, Cristalina/GO, 88 ha)",
+   "tema": ["outorga", "recursos administrativos", "bacia do Rio São Marcos", "irrigação"],
+   "relator": "Joaquim Gondim", "resultado": "aprovado por unanimidade — recurso negado",
+   "resumo_voto": "Pedido de alteração aumentaria o volume captado (de cerca de 557 mil para 652 mil m³/ano), elevando o comprometimento da bacia; acompanha o indeferimento emitido por Oscar Cordeiro e a decisão da 818ª reunião; recomenda corrigir as coordenadas do ponto de captação.",
+   "votos": [
+    {"diretor": "Joaquim Gondim", "voto": "relator, nega o recurso", "ts": "1:05:00", "justificativa": "aumento de volume, andamento da revisão do marco regulatório e decisão da 818ª reunião", "confianca": "alta"},
+    {"diretor": "Marcelo Cruz", "voto": "acompanha o relator", "ts": "1:06:10", "confianca": "media"},
+    {"diretor": "Oscar Cordeiro", "voto": "acompanha o relator", "ts": "1:06:20", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "4", "ts": "1:06:47",
+   "processo": "2805/2021 (numeração incerta)", "interessado": "Pedra Agroindustrial S.A. (usina; cana-de-açúcar)",
+   "assunto": "Outorga preventiva de uso de recursos hídricos para captação no Rio Pardo, Serra Azul/SP, irrigação por pivô central (2.491 ha; 33 milhões m³/ano)",
+   "tema": ["outorga", "outorga preventiva", "irrigação", "Rio Pardo"],
+   "relator": "Joaquim Gondim", "resultado": "aprovado por unanimidade — outorga preventiva concedida",
+   "resumo_voto": "Vazão superior a 2,5 m³/s exige deliberação da diretoria colegiada; análise técnica pelo sistema de suporte à decisão indicou disponibilidade hídrica (comprometimento coletivo cerca de 24,9%); voto favorável conforme minuta e parecer técnico.",
+   "votos": [
+    {"diretor": "Joaquim Gondim", "voto": "relator, aprova", "ts": "1:10:00", "justificativa": "demandas compatíveis, disponibilidade hídrica atestada, processo regular", "confianca": "alta"},
+    {"diretor": "Marcelo Cruz", "voto": "acompanha o relator", "ts": "1:11:30", "confianca": "media"},
+    {"diretor": "Oscar Cordeiro", "voto": "acompanha o relator", "ts": "1:11:33", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; números de processo e valores de volume são aproximados.",
+  "Presidente da sessão não nomeado: inferido como Oscar Cordeiro (conduz a sessão, saúda Gondim e Cruz, vota por último; Vitor Saback, Diretor-Presidente à época, não estava presente). Voto atribuído com confiança media.",
+  "Ts de votos de seguidores e de início de itens são aproximados (item 1 ancorado em 0:07:45).",
+  "Menções ao diretor Vitor Saback referem-se ao voto 25/2021 da 818ª reunião, não a presença nesta sessão."
+ ]
+}

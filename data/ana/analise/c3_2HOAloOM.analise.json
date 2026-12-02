@@ -1,0 +1,40 @@
+{
+  "meta": {"video_id": "c3_2HOAloOM", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "835", "data": "2021-11-16", "formato": "presencial e remota",
+    "presidente_da_sessao": "Oscar Cordeiro (inferido)",
+    "diretores_presentes": ["Oscar Cordeiro", "Joaquim Gondim", "Marcelo Cruz"],
+    "ausentes": [],
+    "observacoes": ["Aberta às 14h36 e encerrada às 15h13; quórum de três diretores.", "Ata da reunião 834 aprovada por unanimidade.", "Comunicados: Gondim (visita da secretaria de recursos hídricos e escassez hídrica); Oscar Cordeiro (reunião ministerial dos BRICS sobre água e participação da ANA no congresso da ABAR em Foz do Iguaçu).", "Sem extrapauta, sem sustentação oral, sem alteração da ordem da pauta."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:05:51",
+      "processo": "4263/2021", "interessado": "SOY / operador ONS; reservatórios de Emborcação e Itumbiara (rio Paranaíba)",
+      "assunto": "Proposta de ato normativo sobre condições temporárias de operação dos reservatórios de Emborcação e Itumbiara, rio Paranaíba, de dezembro/2021 a abril/2022, com dispensa de AIR e de consulta pública e vigência em 1º/12/2021",
+      "tema": ["regulação normativa (resolução)", "operação de reservatórios", "escassez hídrica", "plano de contingência", "dispensa de AIR e consulta pública"],
+      "relator": "Oscar Cordeiro", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Primeira medida efetiva do plano de contingência de recuperação de reservatórios do SIN: vazões defluentes máximas (Emborcação 140 m3/s; Itumbiara 490 ou 734 m3/s conforme a cota) para favorecer o enchimento no período úmido. Aprovadas a dispensa de AIR por urgência (Decreto 10.411/2020, art. 4º), a dispensa de consulta pública e a vigência em 1º/12/2021.",
+      "votos": [
+        {"diretor": "Oscar Cordeiro", "voto": "relator, aprova", "ts": "0:20:04", "justificativa": "manifestações das áreas técnicas, da PF e da gerência de estratégia; urgência justifica dispensa de AIR e de participação social", "confianca": "media"},
+        {"diretor": "Joaquim Gondim", "voto": "acompanha o relator", "ts": "0:20:30", "justificativa": "destacou ser a primeira medida efetiva do plano de contingência", "confianca": "media"},
+        {"diretor": "Marcelo Cruz", "voto": "acompanha o relator", "ts": "0:20:39", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:20:55",
+      "processo": "3387/2019 (número lido pela legenda; incerto)", "interessado": "Veredas do Urucuia Agropecuária Ltda.",
+      "assunto": "Revogação de ofício de outorga de direito de uso de recursos hídricos (irrigação por pivô central, rio Urucuia, São Romão/MG) por descumprimento dos prazos da Lei 9.433/97 art. 15 II e Lei 9.984/2000 art. 5º II",
+      "tema": ["outorga", "revogação de outorga", "irrigação", "rio Urucuia", "fiscalização e sanções"],
+      "relator": "Marcelo Cruz", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Ausência de uso por três anos consecutivos e prazo de seis anos para conclusão do empreendimento descumprido, contados da outorga original de 2014; usuário confirmou que não implantou o projeto. Relator propôs ainda que revogações de ofício em corpos d'água críticos, como o Urucuia, passem à Diretoria Colegiada, apesar do art. 4º da Resolução ANA 26/2020.",
+      "votos": [
+        {"diretor": "Marcelo Cruz", "voto": "relator, aprova revogação", "ts": "0:35:11", "justificativa": "descumprimento de prazos legais confirmado pelo próprio usuário; isonomia da instância decisória em bacias críticas", "confianca": "alta"},
+        {"diretor": "Joaquim Gondim", "voto": "acompanha o relator, inclusive na sugestão de remeter esses casos à diretoria colegiada", "ts": "0:36:25", "confianca": "media"},
+        {"diretor": "Oscar Cordeiro", "voto": "acompanha o relator e sua recomendação", "ts": "0:36:31", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": ["Presidente da sessão não nomeado na legenda: inferido como Oscar Cordeiro (conduz, é relator do item 1 e vota por último); confiança media.", "Número do processo do item 2 e nomes de empresas (Veredas do Urucuia/Urucum, SOY/ONS) podem estar errados na legenda.", "Minutos dos votos de quem acompanha o relator são aproximados."]
+}

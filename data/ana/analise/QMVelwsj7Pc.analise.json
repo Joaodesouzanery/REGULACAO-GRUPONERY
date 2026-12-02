@@ -1,0 +1,79 @@
+{
+ "meta": {"video_id": "QMVelwsj7Pc", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "845", "data": "2022-05-03", "formato": "presencial",
+  "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente)",
+  "diretores_presentes": ["Veronica Sánchez", "Vitor Saback", "Filipe Sampaio", "Ana Carolina Argolo", "Mauricio Abijaodi"],
+  "ausentes": [],
+  "observacoes": ["Reunião deliberativa ordinária de 03/05/2022; primeira deliberativa da nova composição da diretoria. Ata da 844 aprovada (só Saback presente na ocasião).", "4 itens: 1 outorga preventiva (aprovada), 2 alteração da Res. ANA 236/2017 sobre segurança de barragens (aprovada), 3 recurso da Light (indeferido, Abijaodi vencido na preliminar), 4 tarifas do PISF 2022 (vista de Abijaodi).", "No encerramento a presidente comunica resultado do plano de contingência de reservatórios (cerca de 70% de enchimento) e a posse dos novos diretores no dia seguinte."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:12:20",
+   "processo": "14/2022 (número parcial na legenda)", "interessado": "Thiago Ferraz de Moraes Coelho",
+   "assunto": "Outorga preventiva de uso de recursos hídricos para irrigação (pivô central, cerca de 9.964 ha) com captação no rio São Francisco, em Sítio do Mato (BA)",
+   "tema": ["outorga de recursos hídricos", "irrigação", "rio São Francisco"],
+   "relator": "Vitor Saback", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Disponibilidade hídrica confirmada (comprometimento de 77%), demandas compatíveis com o porte do empreendimento; prazo de 3 anos; recomenda conferir o nome do signatário no preâmbulo do ato.",
+   "votos": [
+    {"diretor": "Vitor Saback", "voto": "relator, favorável", "ts": "0:16:50", "justificativa": "disponibilidade hídrica e demandas compatíveis com tipo e porte do empreendimento", "confianca": "alta"},
+    {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:17:45", "confianca": "media"},
+    {"diretor": "Filipe Sampaio", "voto": "favorável", "ts": "0:17:50", "confianca": "media"},
+    {"diretor": "Mauricio Abijaodi", "voto": "favorável", "ts": "0:17:55", "confianca": "media"},
+    {"diretor": "Veronica Sánchez", "voto": "favorável (proclama resultado unânime)", "ts": "0:18:06", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:18:29",
+   "processo": "1711/2016", "interessado": "Superintendência de Regulação (SRE)",
+   "assunto": "Alteração da Resolução ANA 236/2017 (periodicidade, responsáveis técnicos, conteúdo mínimo do Plano de Segurança de Barragem e do PAE), para compatibilizar com a Lei 14.066/2020",
+   "tema": ["segurança de barragens", "regulação normativa", "consulta pública", "AIR (dispensa)"],
+   "relator": "Vitor Saback", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Etapa 3 de análise do ato normativo após consulta pública (90 contribuições de 15 atores); inclui PAE para dano potencial médio e articulação com a defesa civil. Abijaodi questionou a dispensa de AIR; o relator e outros diretores justificaram tratar-se de atualização por mudança legal, com participação social garantida.",
+   "votos": [
+    {"diretor": "Vitor Saback", "voto": "relator, favorável à minuta final", "ts": "0:25:00", "justificativa": "manifestações técnicas e legais e processo de participação social; dispensa de AIR por mera atualização à lei", "confianca": "alta"},
+    {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:25:15", "confianca": "media"},
+    {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:25:20", "confianca": "media"},
+    {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator", "ts": "0:25:25", "justificativa": "antes questionou a dispensa de AIR; ficou satisfeito com a justificativa", "confianca": "media"},
+    {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:25:35", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:30:15",
+   "processo": "3963/2021", "interessado": "Light Energia S.A.",
+   "assunto": "Recurso em segunda instância contra auto de infração (advertência) por vazão bombeada em Santa Cecília (rio Paraíba do Sul para o Guandu) abaixo do limite mínimo da Resolução Conjunta 1382",
+   "tema": ["fiscalização e sanções", "recursos administrativos", "operação de reservatórios", "bacia do Paraíba do Sul / Guandu"],
+   "relator": "Vitor Saback", "resultado": "recurso indeferido (unanimidade no mérito); Abijaodi vencido na preliminar de não conhecimento",
+   "resumo_voto": "Manter a advertência: infração recorrente (descumprimento do limite de 119 m3/s com tolerância de 5%), formalização dos critérios de controle de cheias só em jan/2022; pede reavaliação urgente das regras operativas da Res. 1382 e análise de outro possível descumprimento pela fiscalização. Abijaodi divergiu na preliminar: recurso de primeira instância intempestivo não deveria ser conhecido; no mérito acompanhou.",
+   "votos": [
+    {"diretor": "Vitor Saback", "voto": "relator, indeferimento do recurso", "ts": "0:57:40", "justificativa": "infração verificada; advertência de caráter educativo, proporcional; recomenda revisão das regras operativas do sistema Paraíba do Sul", "confianca": "alta"},
+    {"diretor": "Ana Carolina Argolo", "voto": "acompanha o relator", "ts": "0:58:10", "confianca": "media"},
+    {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:58:15", "confianca": "media"},
+    {"diretor": "Mauricio Abijaodi", "voto": "diverge na preliminar (não conhecer do recurso por intempestivo; vencido); no mérito acompanha o relator", "ts": "0:58:40", "justificativa": "norma clara sobre prazos, conhecer recurso intempestivo abre precedente; pena de advertência proporcional; sugere discutir com a procuradoria a postura da diretoria sobre casos pretéritos", "tom": "firme", "confianca": "alta"},
+    {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "1:01:10", "justificativa": "recurso conhecido em primeira instância por boa-fé; voto do relator adequado; registra as colocações de Abijaodi para avaliação futura", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "4", "ts": "1:05:12",
+   "processo": "2932/2018", "interessado": "Codevasf (operadora federal do PISF)",
+   "assunto": "Resolução que aprova as tarifas do serviço de adução de água bruta do Projeto de Integração do Rio São Francisco (PISF) para 2022",
+   "tema": ["tarifas", "PISF", "regulação normativa", "energia elétrica", "rio São Francisco"],
+   "relator": "Filipe Sampaio", "resultado": "pedido de vista (Mauricio Abijaodi); sem deliberação nesta reunião",
+   "resumo_voto": "Relator apresentou a proposta de tarifas 2022 (parcela fixa cerca de R$ 185,7 milhões; parcela variável cerca de R$ 146,2 milhões, conforme legenda). Abijaodi questionou a premissa da energia (R$ 341,60/MWh, última compra da Codevasf, acima do mercado) e pediu vista.",
+   "votos": [
+    {"diretor": "Filipe Sampaio", "voto": "relator (apresentou relatório; voto não colhido)", "ts": "1:05:12", "confianca": "media"},
+    {"diretor": "Mauricio Abijaodi", "voto": "pede vista", "ts": "1:21:04", "justificativa": "premissa de preço de energia muito acima do mercado spot; energia é cerca de 50% do custo da tarifa", "confianca": "alta"},
+    {"diretor": "Vitor Saback", "voto": "sem voto (elogiou o relator)", "ts": "1:17:00", "confianca": "baixa"},
+    {"diretor": "Ana Carolina Argolo", "voto": "sem voto (comentários sobre o PISF)", "ts": "1:18:00", "confianca": "baixa"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática muito ruim: nomes (ex. 'Victor Sambaqui', 'Maurício Giraldi', 'Felipe') e números errados; ts de votos de seguidores e de Saback/Argolo no item 3 são aproximados.",
+  "Presidente da sessão inferida pelos mandatos (Veronica Sánchez, Diretora-Presidente desde 13/04/2022), confiança media; o rótulo de falante da legenda atribui a abertura a Filipe Sampaio, o que parece erro.",
+  "Atribuição do pedido de vista no item 4 a Mauricio Abijaodi inferida: foi ele quem questionou a premissa de energia e logo em seguida pediu vista (legenda sem falante claro).",
+  "Número do processo do item 1 incompleto na legenda (14/2022). Quem pronunciou cada comentário elogioso no item 4 (Saback, Argolo) é inferido.",
+  "Secretário-geral Rogério Menescal e procurador Luiz Carlos participam sem voto."
+ ]
+}

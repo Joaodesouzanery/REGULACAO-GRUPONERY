@@ -1,0 +1,53 @@
+{
+ "meta": {"video_id": "QxuTJuth14U", "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "822", "data": "2021-05-24", "formato": "reunião deliberativa da Diretoria Colegiada",
+  "presidente_da_sessao": "Cristiane Battiston (Diretora-Presidente)",
+  "diretores_presentes": ["Cristiane Battiston", "Oscar Cordeiro", "Marcelo Cruz", "Ricardo Andrade"],
+  "ausentes": ["Vitor Saback"],
+  "observacoes": ["Sessão aberta às 14:36. Ata da reunião anterior aprovada por unanimidade.", "Comunicados de Oscar Cordeiro: seminário sobre segurança e emergência de barragens (19/05) e 3º workshop Ana-CIDR (25 a 28/05, governança do Rio Piancó-Piranhas-Açu).", "Itens deliberativos 4 e 5 (relatoria Vitor Saback, ausente por imprevisto) adiados para a reunião seguinte; não apregoados."]
+ },
+ "itens": [
+  {"id": "1", "ts": "0:08:26", "processo": "909/2014", "interessado": "Operador Nacional do Sistema Elétrico (ONS); usinas Caconde e Limoeiro (Rio Pardo, SP; concessão Aes Tietê)",
+   "assunto": "Proposta de ato normativo para redução temporária da descarga mínima dos reservatórios das UHEs Caconde e Limoeiro, Rio Pardo (SP)",
+   "tema": ["outorga", "operação de reservatórios", "crise hídrica", "regulação normativa"],
+   "relator": "Oscar Cordeiro", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Redução das vazões mínimas (10 e 13 m3/s) até 31/12/2021, com vigência em 01/06/2021, dispensa de AIR por urgência, e recomendações: análise de resultado regulatório após o término, inclusão do tema na agenda regulatória e estudo de vazões sazonais ligadas ao volume do reservatório.",
+   "votos": [
+    {"diretor": "Oscar Cordeiro", "voto": "relator, aprova", "ts": "0:22:00", "justificativa": "reservatório de Caconde no menor nível histórico; urgência; recomenda ARR, agenda regulatória e vazões sazonais", "confianca": "alta"},
+    {"diretor": "Marcelo Cruz", "voto": "acompanha o relator, parabeniza pela recomendação", "ts": "0:24:24", "confianca": "alta"},
+    {"diretor": "Ricardo Andrade", "voto": "acompanha o relator, inclusive nas recomendações", "ts": "0:24:40", "justificativa": "iminente crise hídrica; sem a medida os reservatórios entrariam em colapso no terceiro trimestre", "confianca": "alta"},
+    {"diretor": "Cristiane Battiston", "voto": "acompanha o relator, com ressalvas", "ts": "0:25:30", "justificativa": "importância da avaliação a posteriori e da inclusão na agenda regulatória, pois medidas temporárias estão se tornando comuns", "confianca": "media"}
+   ]},
+  {"id": "2", "ts": "0:26:47", "processo": "4965/2020", "interessado": "José Mauro de Rezende (Rio Parnaíba, São Félix de Balsas/MA)",
+   "assunto": "Outorga de direito de uso de recursos hídricos para irrigação de soja por pivô central (2.400 ha) no Rio Parnaíba",
+   "tema": ["outorga", "irrigação"],
+   "relator": "Marcelo Cruz", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Outorga por 20 anos, com condicionantes (eficiência mínima de 85%, relatório quinquenal); modalidade alterada de preventiva para direito de uso.",
+   "votos": [
+    {"diretor": "Marcelo Cruz", "voto": "relator, aprova", "ts": "0:30:50", "justificativa": "fundamentado nas manifestações técnicas; demanda compatível e disponibilidade hídrica", "confianca": "alta"},
+    {"diretor": "Oscar Cordeiro", "voto": "acompanha o relator", "ts": "0:31:20", "confianca": "media"},
+    {"diretor": "Ricardo Andrade", "voto": "acompanha o relator", "ts": "0:31:25", "confianca": "media"},
+    {"diretor": "Cristiane Battiston", "voto": "acompanha o relator", "ts": "0:31:30", "confianca": "media"}
+   ]},
+  {"id": "3", "ts": "0:32:44", "processo": "293/2013", "interessado": "Santa Casa de Misericórdia de Pelotas (Rio Jaguarão, Pedras Altas/RS)",
+   "assunto": "Revogação de outorga para irrigação de arroz por ausência de uso e não implantação do empreendimento",
+   "tema": ["outorga", "revogação de outorga", "fiscalização e sanções", "irrigação"],
+   "relator": "Marcelo Cruz", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Revogação por descumprimento do art. 15 da Lei 9.433/97 (3 anos sem uso) e do prazo de 6 anos da Lei 9.984; usuário concordou; libera água em bacia com escassez.",
+   "votos": [
+    {"diretor": "Marcelo Cruz", "voto": "relator, aprova revogação", "ts": "0:37:29", "justificativa": "ausência de uso por três anos e não implantação no prazo", "confianca": "alta"},
+    {"diretor": "Oscar Cordeiro", "voto": "acompanha o relator", "ts": "0:38:00", "confianca": "media"},
+    {"diretor": "Ricardo Andrade", "voto": "acompanha o relator", "ts": "0:38:10", "justificativa": "parabeniza a área técnica; água liberada para novos usuários em bacia com escassez", "confianca": "alta"},
+    {"diretor": "Cristiane Battiston", "voto": "acompanha o relator", "ts": "0:39:20", "justificativa": "fiscalização e outorga caminham juntas", "confianca": "media"}
+   ]}
+ ],
+ "retirados": [
+  {"id": "4 e 5", "motivo": "Relatoria de Vitor Saback, ausente por imprevisto; adiados para a próxima reunião deliberativa (cerca de 15 dias); processos não identificados na legenda"}
+ ],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeada na legenda; inferida como Cristiane Battiston (Diretora-Presidente em 2021), confiança media; nomes de Larissa Rêgo e outros no cabeçalho de falantes são inferências automáticas e foram ignorados.",
+  "Legenda automática com erros (nomes, números); ts de seguidores aproximados.",
+  "Sem sustentações orais nem pedidos de vista."
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "meta": {"video_id": "PLTkvwZkw1M", "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {"numero": "841", "data": "2022-02-08", "formato": "presencial/híbrida", "presidente_da_sessao": "Vitor Saback (Diretor-Presidente interino)",
+  "diretores_presentes": ["Vitor Saback", "Patrick Thomas", "Rogério Menescal", "Luis André Muniz"], "ausentes": [],
+  "observacoes": ["Reunião deliberativa ordinária com 3 itens, todos aprovados por unanimidade; sem extrapauta nem sustentação oral.", "Primeira reunião com a composição interina após o fim dos mandatos de Christianne Dias, Oscar Cordeiro e Marcelo Cruz."]},
+ "itens": [
+  {"id": "1", "ts": "0:08:10", "processo": "1172/2021", "interessado": "Secretaria de Estado do Meio Ambiente e dos Recursos Hídricos de Alagoas (Semarh)", "assunto": "Renovação de outorga de direito de uso de recursos hídricos para captação na UHE Paulo Afonso IV (Apolônio Sales/Moxotó), canal do Sertão Alagoano, Delmiro Gouveia (AL), para irrigação, abastecimento público e criação animal",
+   "tema": ["outorga de direito de uso de recursos hídricos", "canal do Sertão Alagoano", "Rio São Francisco"], "relator": "Vitor Saback", "resultado": "aprovado por unanimidade", "unanime": true,
+   "resumo_voto": "Relator favorável à renovação da outorga: comprometimento hídrico coletivo de 17,7%, demandas compatíveis e impacto positivo para a população local.",
+   "votos": [
+    {"diretor": "Vitor Saback", "voto": "relator, aprova", "ts": "0:15:12", "justificativa": "Sem indisponibilidade hídrica (comprometimento coletivo de 17,7%), demandas compatíveis com a finalidade e impacto positivo para a população local.", "confianca": "media"},
+    {"diretor": "Patrick Thomas", "voto": "acompanha o relator", "ts": "0:16:00", "justificativa": "", "confianca": "alta"},
+    {"diretor": "Rogério Menescal", "voto": "acompanha o relator", "ts": "0:16:05", "justificativa": "", "confianca": "media"},
+    {"diretor": "Luis André Muniz", "voto": "acompanha o relator", "ts": "0:16:09", "justificativa": "", "confianca": "alta"}]},
+  {"id": "2", "ts": "0:16:30", "processo": "1810/2001", "interessado": "Codevasf", "assunto": "Outorga preventiva de uso de recursos hídricos para captação na UHE Paulo Afonso IV, fase 1 do canal do Xingó (BA/SE)",
+   "tema": ["outorga preventiva", "canal do Xingó", "Rio São Francisco"], "relator": "Luis André Muniz", "resultado": "aprovado por unanimidade", "unanime": true,
+   "resumo_voto": "Relator favorável à outorga preventiva da fase 1, com comprometimento coletivo de 13,10% e disponibilidade física; instrução presumida fidedigna.",
+   "votos": [
+    {"diretor": "Luis André Muniz", "voto": "relator, aprova", "ts": "0:20:45", "justificativa": "Processo instruído conforme normas da agência, presunção de fidedignidade das informações técnicas; favorável à outorga preventiva da fase 1.", "confianca": "alta"},
+    {"diretor": "Patrick Thomas", "voto": "acompanha o relator", "ts": "0:21:35", "justificativa": "", "confianca": "media"},
+    {"diretor": "Rogério Menescal", "voto": "acompanha o relator", "ts": "0:21:40", "justificativa": "", "confianca": "media"},
+    {"diretor": "Vitor Saback", "voto": "acompanha o relator", "ts": "0:21:42", "justificativa": "", "confianca": "media"}]},
+  {"id": "3", "ts": "0:21:52", "processo": "4397/2021", "interessado": "Codevasf", "assunto": "Resolução que aprova o Plano de Gestão Anual (PGA) 2022 do Projeto de Integração do Rio São Francisco (PISF)",
+   "tema": ["PISF", "plano de gestão anual", "regulação normativa", "tarifas"], "relator": "Rogério Menescal", "resultado": "aprovado por unanimidade, com recomendações do relator", "unanime": true,
+   "resumo_voto": "Relator favorável à minuta com ajustes de forma no anexo 1 e recomendações: modelo de gestão das águas do PISF, monitoramento de vazões, integração de sistemas com a Codevasf e prazos do PGA; tarifas em resolução específica.",
+   "votos": [
+    {"diretor": "Rogério Menescal", "voto": "relator, aprova", "ts": "0:41:10", "justificativa": "Aprova a minuta com ajustes no anexo 1 e recomenda discutir o modelo de gestão e delegação de fiscalização aos estados, monitoramento de vazões e revisão do PGA com a chegada das águas à PB e RN.", "confianca": "alta"},
+    {"diretor": "Patrick Thomas", "voto": "acompanha o relator", "ts": "0:41:40", "justificativa": "Acompanha incluindo as recomendações; destaca o PISF como primeiro pedido de outorga da agência.", "confianca": "alta"},
+    {"diretor": "Luis André Muniz", "voto": "acompanha o relator", "ts": "0:42:57", "justificativa": "", "confianca": "alta"},
+    {"diretor": "Vitor Saback", "voto": "acompanha o relator", "ts": "0:43:00", "justificativa": "Em debate destacou a importância do PISF e os desafios de governança e fiscalização.", "confianca": "media"}]}
+ ],
+ "retirados": [],
+ "limites_da_analise": ["Vitor Saback atribuído como presidente e relator do item 1 por inferência (legenda: «diretor vidros apac»); confiança média.", "Item 3: número do processo na legenda confuso (43/97 de 2021); registrado como 4397/2021, incerto.", "ts de votos de seguidores aproximados; item 1 e 3 com minutos estimados.", "Legenda automática com muitos erros de nomes e números."]
+}

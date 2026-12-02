@@ -1,0 +1,114 @@
+{
+ "meta": {
+  "video_id": "KJtLB7jCAmw",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "847",
+  "data": "2022-06-07",
+  "formato": "reunião deliberativa ordinária",
+  "presidente_da_sessao": "Veronica Sánchez",
+  "diretores_presentes": [
+   "Veronica Sánchez",
+   "Vitor Saback",
+   "Mauricio Abijaodi",
+   "Filipe Sampaio",
+   "Ana Carolina Argolo"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Ata da 846 aprovada; comunicados sobre evento da CNI, delegação de países latino-americanos e aniversário de 70 anos (saneamento). Encerrada às 17h10."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:10:17",
+   "processo": "56/2018 (número parcial na legenda)",
+   "interessado": "Fabiano Roney Chemelo (nome incerto)",
+   "assunto": "Revogação de outorga de direito de uso de recursos hídricos (Resolução 2325/2019) por ausência de uso por três anos consecutivos, Rio Pardo",
+   "tema": [
+    "outorga",
+    "revogação de outorga",
+    "ausência de uso",
+    "irrigação",
+    "Rio Pardo",
+    "uniformização de entendimento"
+   ],
+   "relator": "Vitor Saback",
+   "resultado": "Aprovado por unanimidade: revogação da outorga",
+   "resumo_voto": "Relator vota pela revogação: prazo de 3 anos conta da outorga original (Res. 814/2015), descontado o período de restrição de uso (Res. 1570); área técnica e PFE concluíram pela inércia do usuário (1.288 dias). Recomenda adotar o entendimento em processos semelhantes.",
+   "votos": [
+    {
+     "diretor": "Vitor Saback",
+     "voto": "relator, aprova (revogação)",
+     "ts": "0:21:00",
+     "justificativa": "Art. 15 da Lei 9.433/97; contagem do prazo a partir da outorga original, descontada a restrição de uso; uniformizar decisões em casos semelhantes.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "acompanha o relator",
+     "ts": "0:23:28",
+     "justificativa": "Sem observações; acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o relator",
+     "ts": "0:23:31",
+     "justificativa": "Voto sem justificativa; presidente inferido.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:23:40",
+   "processo": "4016/2021",
+   "interessado": "Agência Nacional de Energia Elétrica (ANEEL)",
+   "assunto": "Renovação de Declaração de Reserva de Disponibilidade Hídrica (DRDH) para a PCH Toco Preto (6,2 MW), rio Mosquito, Campos Belos (GO) e Lavandeira (TO)",
+   "tema": [
+    "DRDH",
+    "aproveitamento hidrelétrico / PCH",
+    "rio Mosquito",
+    "regulação de recursos hídricos"
+   ],
+   "relator": "Mauricio Abijaodi",
+   "resultado": "Aprovado conforme o voto do relator (emissão da DRDH)",
+   "resumo_voto": "Favorável à emissão da DRDH em nome da ANEEL conforme parecer técnico da superintendência: operação a fio d'água, vazão mínima de 16,4 m3/s no enchimento, monitoramento. Relator sugere versões mais enxutas de voto no futuro.",
+   "votos": [
+    {
+     "diretor": "Mauricio Abijaodi",
+     "voto": "relator, aprova",
+     "ts": "0:42:00",
+     "justificativa": "Análise em hidrologia, características do empreendimento e usos múltiplos; conclusão pela emissão da DRDH.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vitor Saback",
+     "voto": "acompanha o relator",
+     "ts": "0:42:30",
+     "justificativa": "Sem considerações; de acordo com o relato e o voto.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Veronica Sánchez",
+     "voto": "acompanha o relator",
+     "ts": "0:43:00",
+     "justificativa": "Proclama o resultado conforme o voto do relator; presidente inferido.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeada na legenda: inferida como Veronica Sánchez (Diretora-Presidente desde 13/04/2022 em mandatos.json), confianca media. A legenda atribui falas a Abijaodi no início, mas o texto indica que ele é consultado como diretor.",
+  "Sampaio e Argolo aparecem nos comunicados; não há voto individual identificável deles nos itens, por isso não registrados.",
+  "Nomes de interessados e números de processo da legenda são incertos (ex.: Fabiano Roney Chemelo; processo 56/2018 truncado).",
+  "Minutos de relator no item 2 e dos seguidores são aproximados; data dita na fala como 'sete de julho' é erro, título indica 07/06/2022.",
+  "Em 'Vitor Saback' a legenda traz Victor Sawaki/Saba."
+ ]
+}

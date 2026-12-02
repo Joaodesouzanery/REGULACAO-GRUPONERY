@@ -1,0 +1,48 @@
+{
+ "meta": {"video_id": "RQi3tFeJ3AA", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "820", "data": "2021-04-26", "formato": "reunião deliberativa ordinária (videoconferência)",
+  "presidente_da_sessao": "Christianne Dias (Diretora-Presidente)",
+  "diretores_presentes": ["Christianne Dias", "Marcelo Cruz", "Oscar Cordeiro", "Vitor Saback"],
+  "ausentes": [],
+  "observacoes": ["Abriu com três diretores; Vitor Saback chegou atrasado (~0:14:00) e votou nos itens 3 e 4.", "Itens 1 e 2 deliberados em bloco.", "Ata da 819ª aprovada por unanimidade; sem comunicados nem extrapauta."]
+ },
+ "itens": [
+  {"id": "1-2", "ts": "0:05:30", "processo": "3913/2020 e 9014/2020 (numeração incerta na legenda)", "interessado": "Bordon Silvério e Silva Martins (irrigação, rio São Francisco, São Francisco/MG)",
+   "assunto": "Dois requerimentos de outorga de direito de uso de recursos hídricos para captação no rio São Francisco: irrigação de 2.500 ha de soja e 2.500 ha de milho por pivô central; deliberados em bloco",
+   "tema": ["outorga", "irrigação", "rio São Francisco"], "relator": "Marcelo Cruz", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Favorável à emissão das outorgas conforme pareceres da SRE; comprometimento hídrico coletivo de 42,4% e 39,7%; condicionantes de monitoramento de volumes, declaração anual e eficiência mínima de 85%. Vão à diretoria por vazão igual ou superior a 2,5 m3/s.",
+   "votos": [
+    {"diretor": "Marcelo Cruz", "voto": "relator, aprova as outorgas", "ts": "0:13:20", "justificativa": "fundamento nas manifestações técnicas da SRE e condicionantes", "confianca": "alta"},
+    {"diretor": "Oscar Cordeiro", "voto": "acompanha o relator", "ts": "0:14:30", "confianca": "media"},
+    {"diretor": "Christianne Dias", "voto": "acompanha o relator", "ts": "0:14:40", "justificativa": "esclareceu que só outorgas de maior impacto vêm à diretoria", "confianca": "media"}
+   ]},
+  {"id": "3", "ts": "0:14:59", "processo": "919/2014", "interessado": "AES Brasil Energia / AES Tietê (UHE Caconde, rio Pardo/SP)",
+   "assunto": "Resolução que autoriza até 31/12/2021 a redução da descarga mínima defluente da UHE Caconde de 32 m3/s para 20 m3/s",
+   "tema": ["regulação normativa", "operação de reservatórios", "escassez hídrica", "energia hidrelétrica"], "relator": "Marcelo Cruz", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Favorável à redução temporária; reservatório poderia chegar a 3% em novembro; condicionantes: suspensão se usuários a jusante forem afetados, ampla divulgação, sem dispensar licenças. Relator e Oscar Cordeiro notaram que a medida deixa de ser excepcional e pedem solução definitiva.",
+   "votos": [
+    {"diretor": "Marcelo Cruz", "voto": "relator, aprova", "ts": "0:33:30", "justificativa": "estiagem e risco de esvaziamento precoce; medida temporária, não definitiva", "confianca": "alta"},
+    {"diretor": "Vitor Saback", "voto": "acompanha o relator", "ts": "0:34:00", "confianca": "media"},
+    {"diretor": "Oscar Cordeiro", "voto": "acompanha o relator", "ts": "0:34:10", "justificativa": "medida cada vez mais frequente; defende caminho para solução definitiva", "confianca": "media"},
+    {"diretor": "Christianne Dias", "voto": "acompanha o relator, com ressalvas", "ts": "0:35:00", "justificativa": "articulação com ONS, competência da ANA sobre secas, divulgação e licenças ambientais", "confianca": "media"}
+   ]},
+  {"id": "4", "ts": "0:36:27", "processo": "2315/2020", "interessado": "Jussara Márcia Rezende (irrigação de café, rio Paranaíba/MG)",
+   "assunto": "Proposta de indeferimento de alteração de outorga (Res. ANA 1342/2013, validade até 08/11/2023): 98 ha por gotejamento; comprometimento hídrico coletivo de 107%",
+   "tema": ["outorga", "balanço hídrico", "irrigação", "rio Paranaíba"], "relator": "Vitor Saback", "resultado": "retirado de pauta por unanimidade para diligências da área técnica",
+   "resumo_voto": "SRE propôs indeferir por falta de disponibilidade hídrica. Relator questionou o indeferimento, sugeriu ações para o alto Paranaíba (delimitar trecho, suspensão de outorgas inativas, vazão de referência, regras com Minas Gerais) e, após debate, pediu retirada de pauta. Debate sobre manter outorga original até 2023 e eventual compensação de prazo pela eficiência.",
+   "votos": [
+    {"diretor": "Vitor Saback", "voto": "relator, pede retirada de pauta para diligências", "ts": "1:21:20", "justificativa": "indeferimento por disponibilidade hídrica inadequado no momento; direito da usuária resguardado; conflito regulatório a equacionar", "confianca": "alta"},
+    {"diretor": "Oscar Cordeiro", "voto": "de acordo com a retirada de pauta", "ts": "1:21:50", "justificativa": "caso paradigmático; uso mais eficiente da água; balanço hídrico com Minas Gerais", "confianca": "alta"},
+    {"diretor": "Marcelo Cruz", "voto": "de acordo com a retirada de pauta", "ts": "1:21:45", "justificativa": "apoia incentivar eficiência; ressalvou que o pleito só trata do prazo", "confianca": "alta"},
+    {"diretor": "Christianne Dias", "voto": "de acordo com a retirada de pauta", "ts": "1:21:55", "justificativa": "propôs compensar prazo pela economia de água; preocupação com o tempo do balanço", "confianca": "media"}
+   ]}
+ ],
+ "retirados": [{"item": "4", "processo": "2315/2020", "motivo": "retirada de pauta pelo relator para diligências da área técnica (balanço hídrico no alto Paranaíba)"}],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; nomes e numeração de processos (itens 1 e 2) incertos.",
+  "Presidente não nomeada na legenda: atribuído a Christianne Dias (Diretora-Presidente em 2021 segundo mandatos.json), confiança média; a legenda traz «Cristiane» e «diretora-presidente».",
+  "Vitor Saback aparece como «Victor Sambaqui/Sabaki» na legenda; mapeado a Vitor Saback.",
+  "Ts de votos de seguidores aproximados."
+ ]
+}
