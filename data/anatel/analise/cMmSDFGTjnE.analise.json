@@ -1,0 +1,126 @@
+{
+  "meta": {"video_id": "cMmSDFGTjnE", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "947", "data": "2025-10-13", "formato": "híbrida (conselheiros na bancada e alguns remotos)",
+    "presidente_da_sessao": "Baigorri (Diretor-Presidente, inferido)",
+    "diretores_presentes": ["Baigorri", "Vicente Aquino", "Alexandre Freire", "Octavio Pieranti", "Edson Holanda"],
+    "ausentes": [],
+    "observacoes": [
+      "Reunião ordinária 947 de 13/10/2025; transmissão iniciada em 0:11:07 (antes, vídeos institucionais).",
+      "Extrapauta: Alexandre Freire apresentou o white paper sobre data centers (CINT) e propôs elogio funcional aos servidores (aceito pelo presidente); Otávio Pieranti fez informes (Lei 15.211, Guardião Cibernético, conectividade em universidades); Vicente Aquino anunciou que catalogará cautelares das superintendências.",
+      "Ata da reunião 946 (11/09/2025) aprovada. Inversão de pauta para sustentações orais dos itens 24 e 25.",
+      "Itens aprovados por unanimidade em bloco (a secretária leu): Vicente Aquino itens 2 a 4; Alexandre Freire itens 6 a 14, 16, 18 a 20; Otávio Pieranti itens 22, 23, 26 a 28; Edson Holanda itens 29 a 34; e os itens em pedido de vista. Só os itens 2 (relator Vicente) e 1 foram detalhados na gravação; os demais do bloco não têm discussão.",
+      "Gabinetes pediram prorrogação de vista dos pedidos de vista 1 e 2 por 120 dias e 3 e 4 por 30 dias.",
+      "Reunião de despedida iminente do decano Vicente Aquino; próxima reunião ordinária presencial em 04/11/2025."
+    ]
+  },
+  "itens": [
+    {
+      "id": "24", "ts": "0:42:28",
+      "processo": "53500.006399/2027 (número da legenda incerto)", "interessado": "MCI Televisão S.A. (TV por assinatura, Curitiba)",
+      "assunto": "Pedido de anulação de ato administrativo (ato SOR 6751/2018) que fixou o preço público pela prorrogação do direito de uso de radiofrequências (PPDUR) vinculado à adaptação da outorga de TVA para SEAC; tese de prescrição (art. 205 do Código Civil)",
+      "tema": ["preço público pelo direito de uso de radiofrequências (PPDUR)", "TV por assinatura / SEAC", "prescrição", "recursos administrativos", "sustentação oral", "região metropolitana de Curitiba"],
+      "relator": "Octavio Pieranti", "resultado": "pedido de vista (Vicente Aquino); sem conclusão do julgamento",
+      "resumo_voto": "Relator votou por conhecer o pedido de anulação e, no mérito, negar provimento: o prazo prescricional só começa quando a obrigação se torna líquida e exigível (2018), conforme parecer PFE 44/2025 e informe da área técnica; petição extemporânea conhecida e indeferida. Vicente Aquino pediu vista por ter processo idêntico sob sua relatoria e para manter coerência.",
+      "votos": [
+        {"diretor": "Octavio Pieranti", "voto": "relator, conhece e nega provimento ao pedido de anulação", "ts": "0:52:36", "justificativa": "não houve prescrição, pois o prazo conta da liquidez e exigibilidade do crédito (2018); lançamentos observaram a legislação e os marcos decisórios do Conselho Diretor", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "pede vista", "ts": "0:56:15", "justificativa": "tem processo idêntico sob sua relatoria e quer manter coerência com ele; trará na próxima sessão", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "25", "ts": "0:57:47",
+      "processo": "53542.007062/2022 (número da legenda incerto)", "interessado": "Ebazar.com.br Ltda. (Mercado Livre)",
+      "assunto": "Recurso contra despacho decisório da SCO que negou provimento a recurso e reviu de ofício a multa por comercialização de produtos não homologados pela Anatel em marketplace; multa elevada de cerca de R$ 2,6 mil para R$ 6.272.013,32",
+      "tema": ["fiscalização e sanções (multa)", "produtos não homologados / homologação", "marketplace / responsabilidade de plataforma", "dosimetria de multa (resolução interna 161/2022)", "recursos administrativos", "sustentação oral"],
+      "relator": "Octavio Pieranti", "resultado": "aprovado por unanimidade (recurso conhecido e desprovido; petição extemporânea conhecida e indeferida; multa revista de ofício para R$ 6.272.013,32)",
+      "resumo_voto": "Relator: Anatel tem competência (LGT art. 19, XIII e XIV) para fiscalizar e sancionar também marketplaces; citou o STF (temas 533 e 987); metodologia nova aplicável por razoabilidade e proporcionalidade; confissão do recorrente sobre volume vendido (12.750) somada ao estoque (94.747) elevou a multa a R$ 58,35 por equipamento. Procurador do Mercado Livre alegou retroatividade, falta de verdade material, quebra de isonomia e confissão usada como agravante.",
+      "votos": [
+        {"diretor": "Octavio Pieranti", "voto": "relator, conhece e nega provimento; revê de ofício a multa", "ts": "1:14:40", "justificativa": "competência da Anatel sobre marketplaces; metodologia de dosimetria aplicável para garantir proporcionalidade; estoque informado pela própria empresa; valor por equipamento inferior ao preço unitário", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "acompanha o relator na íntegra", "ts": "1:25:23", "justificativa": "elogiou a sustentação oral; voto do relator convincente quanto à reprovabilidade da conduta; espera efeito pedagógico sobre marketplaces", "confianca": "media"},
+        {"diretor": "Alexandre Freire", "voto": "acompanha o relator na íntegra", "ts": "1:28:03", "justificativa": "reafirma competência da Anatel e responsabilidade do marketplace (CDC); multa proporcional e razoável; comentou excesso de linguagem da tribuna; eficácia imediata das teses do STF em repercussão geral", "confianca": "media"},
+        {"diretor": "Edson Holanda", "voto": "acompanha o relator integralmente", "ts": "1:38:09", "justificativa": "histórico não indica postura conciliatória do Mercado Livre; sem penalização haveria desestímulo a quem se adequa; revisão do valor decorreu de informação prestada pela própria empresa", "confianca": "media"},
+        {"diretor": "Baigorri", "voto": "acompanha o relator na íntegra", "ts": "1:40:44", "justificativa": "afasta alegação de arbitrariedade e falta de diálogo (plano de conformidade de adesão voluntária que o Mercado Livre não aderiu); dosimetria não é vinculante, deve ser afastada se desproporcional; R$ 58 por equipamento é razoável", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "1", "ts": "1:46:20",
+      "processo": "53500.015131/2021", "interessado": "Anatel (Superintendência de Controle de Obrigações)",
+      "assunto": "Proposta final de revisão da metodologia de cálculo do valor base das sanções de multa por uso irregular do espectro de radiofrequências (substitui a Portaria 787/2014)",
+      "tema": ["fiscalização e sanções (multa)", "uso irregular de radiofrequência / espectro", "regulação normativa (resolução interna)", "metodologia de dosimetria"],
+      "relator": "Vicente Aquino", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Metodologia com cinco fatores (efeito da interferência prejudicial, tipo de infrator, serviço utilizado, capacidade econômico-financeira e gravidade), tratamento mais brando a entidades sem fins lucrativos e órgãos públicos, harmonização com RGO/RASA e agravamento para risco à vida e serviços críticos.",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "relator, aprova a metodologia", "ts": "1:47:58", "justificativa": "seis motivos: entidades de menor receita, harmonia regulatória, avaliação da capacidade econômica, dano por interferência, grupo limitado e número significativo de usuários, risco iminente à vida", "confianca": "alta"},
+        {"diretor": "Alexandre Freire", "voto": "acompanha integralmente o relator", "ts": "1:56:10", "justificativa": "metodologia moderna, equilibrada, que traz segurança jurídica e previsibilidade", "confianca": "alta"},
+        {"diretor": "Octavio Pieranti", "voto": "acompanha o relator", "ts": "1:58:57", "justificativa": "critérios objetivos, razoáveis e exequíveis que reduzem risco de judicialização", "confianca": "alta"},
+        {"diretor": "Edson Holanda", "voto": "acompanha o relator", "ts": "2:00:20", "justificativa": "sancionamento é aproximação da realidade; metodologia criteriosa e estruturada com contribuições dos gabinetes", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "acompanha integralmente o relator", "ts": "2:00:59", "justificativa": "metodologia dá norte ao decisor de primeira instância; dosimetria é aproximação, pode ser afastada no caso concreto", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:34:55",
+      "processo": "não informado na gravação", "interessado": "Anatel",
+      "assunto": "Submissão à consulta pública (45 dias) da proposta de alteração do regulamento de restituição e compensação de receitas administradas pela Anatel (pagamentos indevidos ou a maior, como PPDUR e PPDS)",
+      "tema": ["regulação normativa (consulta pública)", "restituição e compensação de receitas", "preço público"],
+      "relator": "Vicente Aquino", "resultado": "aprovado por unanimidade (bloco de itens sem destaque)",
+      "resumo_voto": "Simplificar procedimentos e eliminar exigência de documentos desnecessários; área técnica identificou 5.263 pagamentos indevidos entre 2018 e 2023.",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "relator, aprova", "ts": "0:34:55", "justificativa": "alinha o texto às legislações atualizadas e acelera devoluções; convida à participação na consulta pública", "confianca": "alta"},
+        {"diretor": "Alexandre Freire", "voto": "acompanha o relator (aprovação em bloco)", "ts": "0:34:25", "confianca": "media"},
+        {"diretor": "Octavio Pieranti", "voto": "acompanha o relator (aprovação em bloco)", "ts": "0:34:25", "confianca": "baixa"},
+        {"diretor": "Edson Holanda", "voto": "acompanha o relator (aprovação em bloco)", "ts": "0:34:25", "confianca": "baixa"},
+        {"diretor": "Baigorri", "voto": "acompanha o relator (aprovação em bloco)", "ts": "0:34:25", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "15", "ts": "2:02:57",
+      "processo": "53500.0557832 (número da legenda incerto)", "interessado": "TIM S.A.",
+      "assunto": "Recurso contra despacho decisório SCO 428/2022 que sancionou por descumprimento do Regulamento Geral de Direitos do Consumidor (cobrança de tráfego de dados involuntário no SMP 4G); julgado em conjunto com o item 17",
+      "tema": ["fiscalização e sanções (PADO/multa)", "direitos do consumidor (RGC)", "SMP 4G / tráfego involuntário de dados", "recursos administrativos", "responsabilidade do fabricante do terminal"],
+      "relator": "Alexandre Freire", "resultado": "pedido de vista (Octavio Pieranti); sem conclusão",
+      "resumo_voto": "Relator votou por conhecer e dar provimento, descaracterizando a infração: o tráfego involuntário é vício do terminal, responsabilidade do fabricante/importador; a prestadora adotou medidas de mitigação (franquia de 200 KB, scripts, oferta específica, página informativa, firewall, monitoramento) e arquivamento dos PADOs.",
+      "votos": [
+        {"diretor": "Alexandre Freire", "voto": "relator, dá provimento aos recursos e arquiva os PADOs", "ts": "2:05:26", "justificativa": "defeito do terminal (CDC arts. 12 e 14), operadora não integra a cadeia do produto e adotou medidas mitigatórias; princípio do cheapest cost avoider aponta o fabricante", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "acompanha o relator na íntegra", "ts": "2:15:50", "justificativa": "responsabilidade pelo defeito recai sobre o fabricante do aparelho", "confianca": "alta"},
+        {"diretor": "Octavio Pieranti", "voto": "pede vista", "ts": "2:16:41", "justificativa": "para melhor analisar o processo", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "17", "ts": "2:02:57",
+      "processo": "53500.0756 (número da legenda incerto)", "interessado": "TIM S.A.",
+      "assunto": "Recurso contra despacho decisório SCO 291/2025 (mesma conduta do item 15, período diverso: cobrança de tráfego involuntário no SMP 4G); julgado em conjunto com o item 15",
+      "tema": ["fiscalização e sanções (PADO/multa)", "direitos do consumidor (RGC)", "SMP 4G / tráfego involuntário de dados", "recursos administrativos"],
+      "relator": "Alexandre Freire", "resultado": "pedido de vista (Octavio Pieranti); sem conclusão",
+      "resumo_voto": "Mesmo voto do item 15: dar provimento ao recurso e arquivar o PADO.",
+      "votos": [
+        {"diretor": "Alexandre Freire", "voto": "relator, dá provimento e arquiva o PADO", "ts": "2:05:26", "justificativa": "mesmos fundamentos do item 15 (responsabilidade do fabricante do terminal)", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "acompanha o relator na íntegra", "ts": "2:15:50", "confianca": "alta"},
+        {"diretor": "Octavio Pieranti", "voto": "pede vista", "ts": "2:16:41", "justificativa": "para melhor analisar o processo", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "21", "ts": "2:17:02",
+      "processo": "53500.002771/2025 (número da legenda incerto)", "interessado": "Anatel (SPR)",
+      "assunto": "Proposta de edição de súmula sobre dispensa de licenciamento de estações máquina a máquina (M2M), art. 162, par. 4º, da LGT",
+      "tema": ["regulação normativa (súmula)", "M2M / Internet das Coisas", "licenciamento de estações (RGL)", "TFF, CFRP e TFI (tributação)", "Ministério das Comunicações (portaria 17.456/2025)"],
+      "relator": "Octavio Pieranti", "resultado": "pedido de vista (Edson Holanda); sem conclusão",
+      "resumo_voto": "Relator propôs aprovar a súmula (estações M2M dispensadas de licenciamento), determinar à SPR a harmonização do RGL na agenda regulatória 2025/2026, dar ciência ao Ministério das Comunicações e à SAF (retomada de TFF e CFRP em 2026 salvo nova lei) e tornar públicas as peças restritas.",
+      "votos": [
+        {"diretor": "Octavio Pieranti", "voto": "relator, aprova a edição da súmula", "ts": "2:21:10", "justificativa": "lei 14.108/2020 criou dispensa permanente de licenciamento; inconsistência com o RGL exige interpretação administrativa; portaria do Ministério das Comunicações determinou providências", "confianca": "alta"},
+        {"diretor": "Edson Holanda", "voto": "pede vista", "ts": "2:25:55", "justificativa": "precisa clarear o entendimento sobre o tema, que ouviu de várias vertentes", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "5", "ts": "0:33:26", "motivo": "destaque do conselheiro Vicente Aquino para retirada de pauta (item 5)"}
+  ],
+  "limites_da_analise": [
+    "Presidente da sessão não é nomeado na legenda: atribuído a Baigorri (Diretor-Presidente na data), com confiança media; ele é citado como presidente Carlos Baigorri/Bigorre na fala de Freire e do advogado.",
+    "A leitura inicial da pauta tem vários itens aprovados por unanimidade em bloco (itens 2 a 4, 6 a 14, 16, 18 a 20, 22, 23, 26 a 34 e os itens em vista) sem discussão; só o item 2 teve fala do relator, e os demais não foram analisados por falta de conteúdo na gravação.",
+    "Votos de seguidores nos itens 24, 25 e 1 têm ts aproximado; os votos do item 2 de Pieranti, Holanda e Baigorri vêm só da aprovação em bloco (confiança baixa/media).",
+    "A legenda atribui falantes de forma imprecisa (ex.: em 1:25:23 e 1:28:03 o bloco de falas foi reatribuído por conteúdo a Vicente Aquino e Alexandre Freire); revisar se necessário.",
+    "Números de processo 24, 25, 15, 17 e 21 podem estar incorretos na legenda automática; o do item 1 (53500.015131/2021) é o mais claro.",
+    "No item 24, o tema do pedido de vista de Vicente Aquino cita processo idêntico sob sua relatoria que seria votado na sessão seguinte (a última dele).",
+    "Valores monetários (R$ 6.272.013,32; R$ 58,35; 94.747 em estoque) vêm da legenda e podem conter erros."
+  ]
+}
