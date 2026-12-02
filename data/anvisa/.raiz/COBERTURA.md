@@ -7,10 +7,10 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | sem data | diretoria | 16 | 0 | 0 |
 | 2026 | diretoria | 14 | 14 | 0 |
 | 2025 | workshop | 1 | 1 | 0 |
-| 2025 | diretoria | 20 | 18 | 0 |
+| 2025 | diretoria | 20 | 20 | 0 |
 | 2025 | audiencia | 2 | 2 | 0 |
 | 2024 | workshop | 4 | 4 | 0 |
-| 2024 | diretoria | 18 | 5 | 0 |
+| 2024 | diretoria | 18 | 15 | 0 |
 | 2024 | audiencia | 4 | 3 | 0 |
 | 2023 | workshop | 2 | 2 | 0 |
 | 2023 | diretoria | 28 | 23 | 0 |
@@ -65,8 +65,20 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2025-04-10 · 5ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `Sb7yP9vRhv8`
 - 2025-03-26 · 4ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `KlH1Km6FSAk`
 - 2025-03-17 · 3ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `ZIYtheTTOJ4`
+- 2025-02-19 · 2ª Reunião Ordinária Pública da Dicol - 2025 · `8oHRDEnwh_w`
+- 2025-02-05 · 1ª Reunião Ordinária Pública da Dicol - 2025 · `gBV0W7-RBBQ`
+- 2024-12-19 · 25ª Reunião Ordinária Pública da Dicol · `dK1yBipxvH0`
 - 2024-12-11 · Continuação da Reunião Pública da Dicol 23 · `fNVOqZopn_c`
+- 2024-12-11 · 24ª Reunião Ordinária Pública da Dicol · `tSS2UDJ_9sA`
+- 2024-11-27 · 23ª Reunião Ordinária Pública da Dicol - 2024 · `HycLldtiHy8`
+- 2024-11-13 · 22ª Reunião Ordinária Pública da Dicol · `JCwyteDK-Fo`
+- 2024-10-31 · 21ª Reunião Ordinária Pública da Dicol · `nOmUP0lt18M`
+- 2024-10-16 · 20ª Reunião Ordinária Pública da Dicol · `nm1JHti502o`
 - 2024-10-10 · 19ª Reunião Ordinária Pública da Diretoria Colegiada - 2024 · `mg4Mt-eoy34`
+- 2024-10-03 · 18ª Reunião Ordinária da Dicol 2024 · `EjJsNTgeZyg`
+- 2024-09-18 · 17ª Reunião Ordinária da Dicol 2024 · `L-RbyI0qjSY`
+- 2024-09-05 · 16ª Reunião Ordinária Pública da Dicol 2024 · `TSSKPHhUR7M`
+- 2024-08-22 · 15ª Reunião Ordinária Pública da Dicol 2024 · `h-bMg_XxWJY`
 - 2024-06-27 · 11ª Reunião Publica da Diretoria Colegiada da Anvisa 2024 · `uaoE27ipWPk`
 - 2024-05-06 · Reservada - 18ª Reunião Ordinária Pública da Diretoria Colegiada da An · `H1-4deDSKGY`
 - 2024-05-06 · 2023 - 2ª Reunião Ordinária Pública da Diretoria Colegiada. - Sessão R · `QUVXEFIoKAU`

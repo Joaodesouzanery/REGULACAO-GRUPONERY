@@ -2,21 +2,9 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **220** · sem /diretoria: 16; 2025/diretoria: 2; 2024/diretoria: 13; 2024/audiencia: 1; 2023/diretoria: 6; 2021/diretoria: 1; 2020/diretoria: 2; 2019/diretoria: 2; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
+Total: **208** · sem /diretoria: 16; 2024/diretoria: 3; 2024/audiencia: 1; 2023/diretoria: 6; 2021/diretoria: 1; 2020/diretoria: 2; 2019/diretoria: 2; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
 
-- 2025-02-19 · diretoria · 2ª Reunião Ordinária Pública da Dicol - 2025 · https://www.youtube.com/watch?v=8oHRDEnwh_w · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-02-05 · diretoria · 1ª Reunião Ordinária Pública da Dicol - 2025 · https://www.youtube.com/watch?v=gBV0W7-RBBQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-12-19 · diretoria · 25ª Reunião Ordinária Pública da Dicol · https://www.youtube.com/watch?v=dK1yBipxvH0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-12-11 · diretoria · 24ª Reunião Ordinária Pública da Dicol · https://www.youtube.com/watch?v=tSS2UDJ_9sA · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-12-05 · audiencia · AUDIÊNCIA PÚBLICA MODERNIZAÇÃO DO REGIMENTO INTERNO · https://www.youtube.com/watch?v=PP4ktX4z4Zw · **legenda desativada/inexistente no YouTube**
-- 2024-11-27 · diretoria · 23ª Reunião Ordinária Pública da Dicol - 2024 · https://www.youtube.com/watch?v=HycLldtiHy8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-11-13 · diretoria · 22ª Reunião Ordinária Pública da Dicol · https://www.youtube.com/watch?v=JCwyteDK-Fo · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-10-31 · diretoria · 21ª Reunião Ordinária Pública da Dicol · https://www.youtube.com/watch?v=nOmUP0lt18M · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-10-16 · diretoria · 20ª Reunião Ordinária Pública da Dicol · https://www.youtube.com/watch?v=nm1JHti502o · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-10-03 · diretoria · 18ª Reunião Ordinária da Dicol 2024 · https://www.youtube.com/watch?v=EjJsNTgeZyg · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-09-18 · diretoria · 17ª Reunião Ordinária da Dicol 2024 · https://www.youtube.com/watch?v=L-RbyI0qjSY · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-09-05 · diretoria · 16ª Reunião Ordinária Pública da Dicol 2024 · https://www.youtube.com/watch?v=TSSKPHhUR7M · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-08-22 · diretoria · 15ª Reunião Ordinária Pública da Dicol 2024 · https://www.youtube.com/watch?v=h-bMg_XxWJY · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-08-08 · diretoria · 14ª Reunião Ordinária Pública da Dicol 2024 · https://www.youtube.com/watch?v=BvEEamJ8DBE · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-07-25 · diretoria · 13ª Reunião Ordinária Pública da Dicol 2024 · https://www.youtube.com/watch?v=o6XaUiw5Q60 · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-04-19 · diretoria · Apresentação Stefania para Dicol 19/4/24 · https://www.youtube.com/watch?v=Z2tQ137JGuM · **ainda não baixado (rodar a coleta no Mac)**
