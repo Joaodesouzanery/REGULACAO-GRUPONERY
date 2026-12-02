@@ -89,7 +89,7 @@ ST = {d: stats(d) for d in board}
 LOGO = b64(__import__("os").environ.get("LOGO_PARCEIRO_B", "docs/marca/circle/logo_circle_branco.png")).replace("jpeg", "png"); LOGO_P = b64(__import__("os").environ.get("LOGO_PARCEIRO_P", "docs/marca/circle/logo_circle_preto.png")).replace("jpeg", "png")
 REC = "docs/marca/setores/recortes"
 S = []
-S.append(f'''<section class="pg capa" style="background-image:url({b64(f"{REC}/{SET}_capa.jpg")})"><div class="veu"></div><div class="cartao">{f'<img class="logo" src="{LOGO}">' if LOGO else ''}
+S.append(f'''<section class="pg capa" style="background-image:url({b64(os.environ.get("FOTO_CAPA") or f"{REC}/{SET}_capa.jpg")})"><div class="veu"></div><div class="cartao">{f'<img class="logo" src="{LOGO}">' if LOGO else ''}
 {parceria_html()}<div class="eyebrow">Inteligência regulatória · diretoria</div><h1>{NOME}: quem decide e como</h1><div class="onda"></div>
 <p>Quadro atual da diretoria colegiada, comparação lado a lado de todos os diretores em exercício e superintendentes.</p>
 <div class="meta">{HOJE.strftime("%d/%m/%Y")} · votos de {fmtd(desde)} a {fmtd(ult)} · {TOT_R} reuniões</div></div></section>''')

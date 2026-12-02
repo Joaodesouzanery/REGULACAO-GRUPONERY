@@ -9,6 +9,7 @@ P=clientes/_prospeccao/$SLUG/demo_pacote
 [ -f "$P/empresa.json" ] || { echo "falta $P/empresa.json"; exit 1; }
 LOGO=$(python3 -c "import json;print(json.load(open('$P/empresa.json')).get('logo',''))")
 export MARCA_PARCEIRO=$MARCA
+FC=$(python3 -c "import json;print(json.load(open('$P/empresa.json')).get('foto_capa',''))"); [ -n "$FC" ] && export FOTO_CAPA=$FC  # capa da entidade (kit do setor se vazio)
 if [ "$MARCA" != "circle" ]; then
   export LOGO_PARCEIRO_B=docs/marca/$MARCA/logo_${MARCA}_branco.png LOGO_PARCEIRO_P=docs/marca/$MARCA/logo_${MARCA}_azul.png
 fi
@@ -41,3 +42,5 @@ for nome, fs in docs.items():
     if len(w.pages): w.write(f"{P}/entrega/{nome}")
 PY
 python3 pipeline/selo_demo.py "$P"/entrega/*.pdf
+# Bloqueio: testes automáticos (docs/erros_documentos.md). Falha = não envia.
+python3 pipeline/checar_documento.py --demo "$P"/entrega/*.pdf "$P"/*.html || { echo "checar_documento FALHOU: corrigir antes de enviar"; exit 1; }

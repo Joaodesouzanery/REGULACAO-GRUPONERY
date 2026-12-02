@@ -19,6 +19,7 @@ def _texto(t):
     t = re.sub(r"\b1 (dia|relatoria|tema|reuni[aã]o|próxima reuni[aã]o|item)s\b", lambda m: "1 " + m.group(1), t)
     t = re.sub(r"\b1 reuniões\b", "1 reunião", t); t = re.sub(r"\b1 próximas reuniões\b", "1 próxima reunião", t)
     t = re.sub(r"\b1 temas monitorados\b", "1 tema monitorado", t)
+    t = re.sub(r"\b0 reuni[aã]o gravada\b", "nenhuma reunião gravada", t); t = re.sub(r"\b0 (item|tema|reunião)\b", lambda m: "0 " + {"item": "itens", "tema": "temas", "reunião": "reuniões"}[m.group(1)], t)
     t = re.sub(r"\s*\(\s*\)", "", t)
     t = re.sub(r"⚠️?", "Atenção:", t)
     for k, v in TEMAS.items():
@@ -54,18 +55,45 @@ def marca_ex(t):
             t = re.sub(re.escape(n) + r"(?![\w ]*\(ex-)(?!\s*\(ex-)", n + f" ({r})", t)
     return t
 
+_SUB = None
+def _substitutos():
+    """{regex do nome: 'substituta'} para quem está hoje como diretor(a) substituto(a) (situacao «substitut*» e mandato vigente)."""
+    global _SUB
+    if _SUB is not None: return _SUB
+    import glob, json, os, datetime
+    raiz = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
+    hoje = datetime.date.today().isoformat(); _SUB = {}
+    for f in glob.glob(f"{raiz}/mandatos.json") + glob.glob(f"{raiz}/*/mandatos.json"):
+        try: M = json.load(open(f))
+        except Exception: continue
+        for x in (M if isinstance(M, list) else M.get("mandatos", [])):
+            n = x.get("diretor") or ""
+            if " " not in n or not str(x.get("situacao", "")).startswith("substitut"): continue
+            if str(x.get("saida") or x.get("fim") or x.get("fim_legal") or "9999") < hoje: continue
+            resto = (x.get("nome_completo") or "")[len(n):] if (x.get("nome_completo") or "").startswith(n) else ""
+            rot = "substituta" if str(x.get("cargo", "")).startswith("Diretora") or n.split()[0].endswith("a") else "substituto"
+            _SUB[re.escape(n) + (f"(?:{re.escape(resto)}|(?!{re.escape(resto)}))" if resto else "")] = rot
+    return _SUB
+
+def marca_sub(t):
+    """Diretor(a) substituto(a) em exercício leva «(substituta)» ao lado do nome em todo texto visível."""
+    for rx, rot in _substitutos().items():
+        t = re.sub(r"\b(" + rx + r")\b(?!\s*\(substitut)(?![^(]{0,3}\(substitut)", r"\1 (" + rot + ")", t)
+    return t
+
 _NOME = r"[A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-záéíóúâêôãõç]+(?: (?:d[aeo]s? )?[A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-záéíóúâêôãõç]+){1,3}"
 def privacidade(t):
     """LGPD + regra de não atribuir motivo: tira nome de advogado/representante privado e troca sentimento por fato."""
     t = re.sub(r"(sustenta[çc][ãa]o oral|sustentou oralmente)( d[oae]s?| de)? (?:(?:Dr|Dra)\.? |doutora? )?" + _NOME, r"\1 do representante da parte", t)
     t = re.sub(r"\b(?:Dr|Dra)\. " + _NOME, "[advogado da parte]", t)
+    t = re.sub(r"\b(?:Dr|Dra)\. [A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-záéíóúâêôãõç]+", "[advogado da parte]", t)  # «o Dr. Marcos falou» (só o prenome)
     t = re.sub(r"[Ii]ncomodad[oa] em (pagar|aceitar|aprovar)", r"levantou dúvida jurídica sobre \1", t)
     t = re.sub(r"\b([Ii])ncomodad[oa] com", lambda m: ("R" if m.group(1) == "I" else "r") + "egistrou preocupação com", t)
     return t
 
 def limpa_texto(h):
     partes = re.split(r"(<script.*?</script>|<style.*?</style>|<title>.*?</title>|<[^>]+>)", h, flags=re.S)
-    out = [p if (p.startswith("<") or not p) else privacidade(marca_ex(_texto(p))) for p in partes]
+    out = [p if (p.startswith("<") or not p) else privacidade(marca_sub(marca_ex(_texto(p)))) for p in partes]
     h = "".join(out)
     return re.sub(r"\*\*([^*<]{1,200})\*\*", r"<b>\1</b>", h)
 
