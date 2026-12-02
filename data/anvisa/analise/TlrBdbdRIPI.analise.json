@@ -1,0 +1,713 @@
+{
+ "meta": {
+  "video_id": "TlrBdbdRIPI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:12); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "20",
+  "data": "2025-12-10",
+  "formato": "presencial/híbrido (reunião ordinária pública)",
+  "presidente_da_sessao": "Leandro Safatle (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Leandro Safatle",
+   "Rômison Mota",
+   "Daniel Meirelles",
+   "Daniela Marreco",
+   "Thiago Campos"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "20ª Reunião Ordinária Pública de 2025; aberta às 10h22 e encerrada às 19h37.",
+   "Privilégio de pauta para itens de regulação do relator Rômison Mota (penúltima reunião dele) e 6.1.1.",
+   "Sustentações orais limitadas a 5 minutos; muitas manifestações em itens 2.2, 2.4, 2.5, 2.6, 2.7."
+  ]
+ },
+ "itens": [
+  {
+   "id": "sigilo 3.2.4.1 a 3.2.4.5",
+   "ts": "0:30:38",
+   "processo": "",
+   "interessado": "Farmoquímica S.A. (recorrente)",
+   "assunto": "Requerimento de sigilo para apreciação dos recursos 3.2.4.1 a 3.2.4.5",
+   "tema": [
+    "sigilo",
+    "recursos administrativos"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "rejeitado por unanimidade (sigilo negado)",
+   "resumo_voto": "Relator não identificou itens que justificassem o sigilo.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, nega o sigilo",
+     "ts": "0:30:38",
+     "confianca": "alta",
+     "justificativa": "não identificou itens que justificassem o pedido de sigilo"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "0:30:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "0:31:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "segue o relator",
+     "ts": "0:31:06",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "segue o relator",
+     "ts": "0:31:07",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "sigilo 3.5.2.2",
+   "ts": "0:31:32",
+   "processo": "",
+   "interessado": "recorrente (não identificado)",
+   "assunto": "Requerimento de sigilo do item 3.5.2.2",
+   "tema": [
+    "sigilo",
+    "recursos administrativos"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "aprovado por unanimidade (sigilo concedido)",
+   "resumo_voto": "Relator acata o pedido de sigilo.",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, acata o pedido de sigilo",
+     "ts": "0:31:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "0:31:34",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "0:31:41",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:31:46",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "0:31:51",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "0:32:32",
+   "processo": "",
+   "interessado": "GPCOM (Gerência de Produtos Controlados); manifestações: Saúde Digital Brasil, Movimento Inovação Digital, MEMED",
+   "assunto": "Proposta de RDC sobre requisitos de controle para notificações de receita, receitas de controle especial e receitas sujeitas à retenção emitidas em meio eletrônico (SNCR, altera Portaria SVS 344/98)",
+   "tema": [
+    "prescrição eletrônica",
+    "medicamentos controlados",
+    "regulação normativa (RDC)",
+    "SNCR",
+    "saúde digital"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 321/2025: RDC com SNCR como numeração única nacional, assinaturas eletrônicas, registro de dispensação; início de uso do SNCR até 1º/06/2026; exclui derivados de cannabis; GLP-1 incluídos.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "0:44:02",
+     "confianca": "alta",
+     "justificativa": "segurança, rastreabilidade e combate a fraudes na prescrição e dispensação de controlados; Lei 14.063/2020"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "1:16:52",
+     "confianca": "alta",
+     "justificativa": "voto 216/2025 da DIR5; norma moderniza e fortalece o controle sanitário, APIs com conselhos profissionais"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "1:20:16",
+     "confianca": "alta",
+     "justificativa": "integra planejamento estratégico 2024-2027; alerta que o SNCR ainda não está plenamente efetivo e exige acompanhamento"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:22:40",
+     "confianca": "alta",
+     "justificativa": "norma acaba com controle arcaico em papel; pede atenção às remissões internas na publicação"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha, aprova",
+     "ts": "1:24:31",
+     "confianca": "media",
+     "justificativa": "passo importante para a transformação digital da saúde"
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "ts": "1:24:31",
+   "processo": "",
+   "interessado": "Associações do setor (Pró Genéricos, Abifina, Interfarma, Sindusfarma, Biored, Lanac)",
+   "assunto": "Proposta de RDC sobre enquadramento na categoria prioritária de petições de registro, pós-registro, anuência prévia em ensaios clínicos e certificação de BPF de medicamentos e IFA (revisão da RDC 204/2017)",
+   "tema": [
+    "priorização de análise",
+    "registro de medicamentos",
+    "regulação normativa (RDC)",
+    "filas regulatórias"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade, com acréscimo de avaliação de resultado regulatório",
+   "resumo_voto": "Mantém critério técnico de priorização; genéricos só de grupo econômico distinto do referência; retira critérios de ensaios clínicos no Brasil e nova planta; prazo de exigência de 30 para 60 dias; exclusão do artigo de preço (tema 1234 STF); comercialização em 365 dias prorrogável uma vez; prioridade por pedido do Ministro da Saúde; fitoterápico inédito nacional.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "1:59:37",
+     "confianca": "alta",
+     "justificativa": "redução de priorização excessiva e direcionamento dos esforços da agência a petições de maior impacto"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:21:02",
+     "confianca": "alta",
+     "justificativa": "voto 212/2025 da DIR5; ligação com plano de enfrentamento das filas; prioridade pelo Ministro reforça governança do SUS"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "2:24:41",
+     "confianca": "alta",
+     "justificativa": "norma deve ser viva e reavaliada quando as filas normalizarem; recurso à Diretoria mitiga risco de cancelamento por não comercialização"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra, com acréscimo",
+     "ts": "2:29:34",
+     "confianca": "alta",
+     "justificativa": "cerca de 90% de processos priorizados mostra que a lógica falhou; propõe incluir avaliação de resultado regulatório da norma"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha na íntegra",
+     "ts": "2:32:56",
+     "confianca": "alta",
+     "justificativa": "norma deve evoluir com o cenário de filas; soma-se à proposta de avaliação posterior"
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "ts": "2:38:22",
+   "processo": "",
+   "interessado": "Entidades do setor de cannabis medicinal e conselhos",
+   "assunto": "Proposta de RDC sobre autorização sanitária para fabricação e importação de produtos de cannabis para uso medicinal humano (revisão da RDC 327/2019; limita importação da RDC 660/2022 quando houver produto regularizado)",
+   "tema": [
+    "cannabis medicinal",
+    "regulação normativa (RDC)",
+    "importação"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "pedido de vista (Thiago Campos)",
+   "resumo_voto": "Relator apresenta a revisão da RDC 327 incluindo vias sublingual, bucal e inalatória, manutenção da vedação de manipulação e restrição da importação via RDC 660 com vigência após 12 meses.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, propõe aprovação",
+     "ts": "3:33:15",
+     "confianca": "media",
+     "justificativa": "ampliar acesso a produtos regularizados e restringir importação sem registro quando houver equivalente"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "pede vista",
+     "ts": "4:18:48",
+     "confianca": "alta",
+     "justificativa": "complexidade da matéria; compromete-se a devolver em tempo oportuno"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "5:09:11",
+   "processo": "",
+   "interessado": "Conselho Federal de Odontologia; ABIMO; Sociedade Brasileira de Anestesia e Sedação em Odontologia; GGTES",
+   "assunto": "Proposta de RDC sobre requisitos de boas práticas de funcionamento para serviços de assistência odontológica",
+   "tema": [
+    "serviços de saúde",
+    "odontologia",
+    "boas práticas",
+    "regulação normativa (RDC)"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a RDC com exclusão do artigo que obrigava esterilização de canetas de alta rotação a cada uso, a ser tratado em processo apartado; prazo de adequação de 360 dias.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, aprova com exclusão da esterilização obrigatória das canetas de alta rotação",
+     "ts": "5:31:00",
+     "confianca": "media",
+     "justificativa": "impactos da exigência precisam ser melhor explorados; tema irá a processo regulatório apartado"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha integralmente",
+     "ts": "6:10:00",
+     "confianca": "media",
+     "justificativa": "norma traz qualidade e segurança à assistência odontológica"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "6:14:28",
+     "confianca": "alta",
+     "justificativa": "voto 217/2025 da DIR3; processo modelo de participação social; relação com o item 2.17 sobre IRAS"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "6:19:12",
+     "confianca": "alta",
+     "justificativa": "norma moderna e segura para serviço relevante"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "6:20:36",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.7",
+   "ts": "6:21:10",
+   "processo": "",
+   "interessado": "ABIMO; GGFIS/GIPS; entidades de servidores (Univisa, Sinagências)",
+   "assunto": "Abertura de processo regulatório e proposta de consulta pública para alterar a RDC 687/2022 (certificação de BPF de dispositivos médicos), tornando obrigatório o MDSAP para fabricantes internacionais, com dispensa de AIR",
+   "tema": [
+    "dispositivos médicos",
+    "MDSAP",
+    "certificação de boas práticas de fabricação",
+    "abertura de processo regulatório",
+    "AIR"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "abertura aprovada por unanimidade; por maioria, AIR antes da consulta pública, sem consulta pública agora e sem envio prévio à procuradoria",
+   "resumo_voto": "Voto 307/2025: MDSAP obrigatório só para empresas internacionais; relator propunha consulta pública já com dispensa de AIR.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova abertura com consulta pública e dispensa de AIR (vencido na condição processual)",
+     "ts": "6:54:39",
+     "confianca": "media",
+     "justificativa": "convergência regulatória, otimização de recursos e redução de assimetria entre fabricantes nacionais e estrangeiros"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "aprova a abertura; diverge da dispensa de AIR e da consulta pública imediata",
+     "ts": "7:11:50",
+     "confianca": "alta",
+     "justificativa": "tema estruturante exige AIR prévio e parecer da procuradoria; questiona legalidade e custos; ofício 257/2025 dos servidores"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "aprova a abertura; diverge quanto à condição processual (AIR antes da CP)",
+     "ts": "7:29:07",
+     "confianca": "alta",
+     "justificativa": "voto 219/2025 da DIR3; mantém preocupação com controle sanitário e custos ao setor"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "aprova a abertura; diverge quanto ao momento do AIR (concomitante à CP) e quanto às limitações ao relator (vencido)",
+     "ts": "7:33:17",
+     "confianca": "alta",
+     "justificativa": "não vê ilegalidade na delegação da fiscalização material; AIR pode ser concomitante; prerrogativa do relator conduzir o processo"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "aprova só a abertura, com AIR antecipado à consulta pública",
+     "ts": "7:39:33",
+     "confianca": "alta",
+     "justificativa": "exige avaliação de impacto antes da proposição de texto; procuradoria no momento regular do rito"
+    }
+   ]
+  },
+  {
+   "id": "6.1.1",
+   "ts": "7:51:52",
+   "processo": "",
+   "interessado": "DICOL",
+   "assunto": "Retorno de vista do diretor Thiago Campos: proposta de calendário de reuniões da Diretoria Colegiada para 2026",
+   "tema": [
+    "institucional",
+    "calendário de reuniões"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Em 19/11/2025 (ROP 19/2025) Mota, Meirelles e Marreco acompanharam o relator e Thiago pediu vista; agora Thiago acompanha o relator.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, aprova",
+     "ts": "7:51:52",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "7:52:50",
+     "confianca": "media",
+     "justificativa": "após conversa com a secretaria-geral, entendeu ser a agenda possível (28/01 e 04/02 sem interstício de 15 dias)"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "7:53:35",
+   "processo": "",
+   "interessado": "ASREG",
+   "assunto": "Proposta de portaria para aprovar a Agenda Regulatória da Anvisa 2026/2027",
+   "tema": [
+    "agenda regulatória",
+    "regulação normativa"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Lista preliminar submetida à sociedade (647 formulários, o triplo da agenda anterior); aprovada a agenda 2026-2027.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, aprova",
+     "ts": "8:02:09",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "8:13:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha",
+     "ts": "8:13:30",
+     "confianca": "alta",
+     "justificativa": "agenda é ferramenta de governança, previsibilidade e transparência"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha",
+     "ts": "8:16:28",
+     "confianca": "media",
+     "justificativa": "processo construtivo e participativo"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra",
+     "ts": "8:17:11",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.8",
+   "ts": "8:18:17",
+   "processo": "",
+   "interessado": "GIFAC/GGFIS (alimentos)",
+   "assunto": "Abertura de processo regulatório e consulta pública (90 dias) para revisão dos requisitos higiênico-sanitários e de BPF de estabelecimentos produtores de alimentos (voto 320/2025)",
+   "tema": [
+    "alimentos",
+    "boas práticas de fabricação",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade, consulta pública de 90 dias",
+   "resumo_voto": "Aprova relatório de AIR e proposta de consulta pública; sorteio de relatoria para a consulta (resultado confuso na legenda, aparentemente Daniel Meirelles).",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "8:19:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "8:29:34",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "8:29:47",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "8:30:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "aprova relatório de AIR e consulta pública de 90 dias",
+     "ts": "8:30:04",
+     "confianca": "media",
+     "justificativa": "consulta deve explorar custos, prazos e a obrigatoriedade de CBPF para fórmulas de erros inatos do metabolismo"
+    }
+   ]
+  },
+  {
+   "id": "2.9",
+   "ts": "8:31:32",
+   "processo": "",
+   "interessado": "GGFIS e demais áreas com fiscalização",
+   "assunto": "Proposta de consulta pública (60 dias) de RDC sobre diretrizes e critérios para a fiscalização responsiva na Anvisa (voto 330/2025)",
+   "tema": [
+    "fiscalização e sanções",
+    "fiscalização responsiva",
+    "processo administrativo sanitário",
+    "consulta pública"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade, consulta pública de 60 dias",
+   "resumo_voto": "Medidas cautelares e regulação responsiva conforme o risco sanitário (tema 1.11 da agenda 2024-2025). Meirelles propôs agregar este processo aos de recursos e de PAS sob mesmo relator; sorteio: Daniela Marreco.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "8:33:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha integralmente",
+     "ts": "8:52:38",
+     "confianca": "alta",
+     "justificativa": "ineficiência do modelo tradicional; iniciativa estratégica de modernização"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha",
+     "ts": "8:59:18",
+     "confianca": "media",
+     "justificativa": "processo bem conduzido e instruído"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra, com proposta de agregação dos três processos (fiscalização responsiva, recursos e PAS)",
+     "ts": "9:00:15",
+     "confianca": "alta",
+     "justificativa": "evitar incoerências entre normas relacionadas"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha",
+     "ts": "9:04:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "9:05:24",
+   "processo": "",
+   "interessado": "SEBRAE (pedido de prorrogação); GGCOS",
+   "assunto": "Referendo da decisão ad referendum que reabriu por 90 dias o prazo das consultas públicas 1352/2025 e 1353/2025 (cosméticos e higiene pessoal artesanais)",
+   "tema": [
+    "cosméticos",
+    "consulta pública",
+    "referendo",
+    "produção artesanal"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "aprovado por unanimidade (referendado)",
+   "resumo_voto": "Despachos 129 e 130 de 26/11/2025 reabriram prazo a pedido do SEBRAE.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, referenda",
+     "ts": "9:06:49",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "9:10:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "9:11:07",
+     "confianca": "alta",
+     "justificativa": "prorrogação importante em período de recesso"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "9:11:29",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "9:11:36",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.13",
+   "ts": "9:12:07",
+   "processo": "",
+   "interessado": "GGALI (alimentos)",
+   "assunto": "Abertura de processo e proposta de RDC para alterar a RDC 976/2025 (fórmulas infantis e alimentos para fins especiais) corrigindo erros e inconsistências (voto 287/2025)",
+   "tema": [
+    "alimentos",
+    "fórmulas infantis",
+    "regulação normativa (RDC)",
+    "correção de norma"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ajustes pontuais (maltodextrina, L-carnitina etc.) após questionamentos de indústria e OMC.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "9:12:07",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "9:16:51",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "9:17:07",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto",
+     "ts": "9:17:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "9:17:22",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.16",
+   "ts": "9:17:42",
+   "processo": "",
+   "interessado": "GGALI; Mercosul (SGT 3)",
+   "assunto": "Proposta de consulta pública (60 dias) de IN para alterar a IN 111/2023 (aditivos e coadjuvantes em leites líquidos, bebidas lácteas e creme de leite) (voto 209/2025)",
+   "tema": [
+    "alimentos",
+    "aditivos alimentares",
+    "Mercosul",
+    "consulta pública"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade, consulta pública de 60 dias",
+   "resumo_voto": "Resulta de negociação no SGT 3 do Mercosul (tema 3.14 da agenda 2024-2025).",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "9:18:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha a relatora",
+     "ts": "9:26:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "segue na íntegra",
+     "ts": "9:26:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "9:26:41",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "aprova",
+     "ts": "9:26:41",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.10, 2.11, 2.12 e 2.14",
+   "motivo": "retirados de pauta pelo relator Daniel Meirelles",
+   "ts": "0:19:03"
+  },
+  {
+   "id": "2.15 e 2.17",
+   "motivo": "retirados de pauta pela relatora Daniela Marreco (voltam na reunião de 17/12)",
+   "ts": "9:11:49"
+  },
+  {
+   "id": "3.2.4.1 a 3.2.4.5",
+   "motivo": "recursos (Farmoquímica) retirados de pauta pelo relator Rômison Mota, que não trouxe o voto",
+   "ts": "8:18:17"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números e valores podem estar errados; o falante inferido na legenda é pouco confiável e foi conferido pelo conteúdo.",
+  "O diretor Daniel Meirelles é chamado de Daniel Pereira na legenda; mapeado para o nome canônico Daniel Meirelles.",
+  "O Diretor-Presidente Leandro Safatle se identifica na abertura; seus votos como último a votar têm ts aproximado e confiança media/baixa.",
+  "Itens 2.6 (relato e vista) e 2.2 (ts de Safatle e Thiago): ts aproximados. Item 2.9: voto de Safatle inferido da declaração final.",
+  "Em 2.7, a posição de Mota sobre a condição processual é inferida (relator propunha CP com dispensa de AIR; maioria decidiu AIR prévio).",
+  "Itens restantes foram deliberados por circuito deliberativo (5 dias úteis), fora da transmissão. Sigilo concedido em 3.5.2.2: conteúdo não público.",
+  "Relatórios de longos votos escritos foram lidos de forma parcial; justificativas resumidas."
+ ]
+}
