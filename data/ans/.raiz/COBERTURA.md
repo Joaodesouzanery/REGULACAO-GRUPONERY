@@ -6,11 +6,10 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 |---|---|---|---|---|
 | sem data | diretoria | 1 | 1 | 0 |
 | sem data | audiencia | 1 | 0 | 0 |
-| 2109 | diretoria | 2 | 1 | 0 |
 | 2026 | workshop | 3 | 3 | 0 |
-| 2026 | diretoria | 12 | 12 | 0 |
+| 2026 | diretoria | 12 | 12 | 12 |
 | 2026 | audiencia | 9 | 9 | 0 |
-| 2025 | diretoria | 29 | 29 | 0 |
+| 2025 | diretoria | 29 | 29 | 1 |
 | 2025 | audiencia | 13 | 13 | 0 |
 | 2024 | diretoria | 30 | 30 | 0 |
 | 2024 | audiencia | 9 | 9 | 0 |
@@ -24,7 +23,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2020 | diretoria | 23 | 22 | 0 |
 | 2020 | audiencia | 2 | 2 | 0 |
 | 2019 | workshop | 2 | 2 | 0 |
-| 2019 | diretoria | 19 | 18 | 0 |
+| 2019 | diretoria | 21 | 19 | 0 |
 | 2019 | audiencia | 2 | 2 | 0 |
 | 2018 | diretoria | 19 | 19 | 0 |
 | 2017 | workshop | 2 | 0 | 0 |
@@ -35,20 +34,6 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
-- 2109-11-14 · 519ª Reunião da Diretoria Colegiada - 14/11/2109 · `gK9RDQLelig`
-- 2026-11-04 · 645th Collegiate Board Meeting · `TsGBV2itF5M`
-- 2026-10-10 · 644th Collegiate Board Meeting · `Iur33pIHFhk`
-- 2026-09-19 · 643rd Collegiate Board Meeting · `7kPYHWQABGI`
-- 2026-07-18 · 640ª Reunião Ordinária da Diretoria Colegiada - DICOL · `6A_bd4LeMsQ`
-- 2026-06-27 · 639th Collegiate Board Meeting - Starts at 10:30 AM · `SetOBSI0c7o`
-- 2026-05-16 · 637ª Reunião de Diretoria Colegiada · `eai06AoT9KI`
-- 2026-03-14 · 634ª Reunião da Diretoria Colegiada · `ih689mUhJfo`
-- 2026-03-04 · 4ª Reunião Extraordinária da Diretoria Colegiada · `O2cXdUJ2ld8`
-- 2026-02-24 · 633ª Reunião da Diretoria Colegiada · `q_qhaf9Bb_M`
-- 2026-02-14 · 3ª Reunião Extraordinária da Diretoria Colegiada · `QYkaibixGSw`
-- 2026-02-07 · 2ª Reunião Extraordinária de Diretoria Colegiada · `i-N54T-WDhY`
-- 2026-01-27 · 1ª Reunião Extraordinária da Diretoria Colegiada · `kjVTvQP87Lc`
-- 2025-12-20 · 15ª Reunião Extraordinária da Diretoria Colegiada · `fi2CdUQ_7cg`
 - 2025-12-06 · 631ª Reunião Ordinária de Diretoria Colegiada · `HxvMy0ujehA`
 - 2025-11-25 · 14ª Reunião Extraordinária da Diretoria Colegiada · `pJ-PRA8p3oA`
 - 2025-11-01 · 630ª Reunião Ordinária de Diretoria Colegiada · `K8_fHdKf4WI`
@@ -191,6 +176,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2020-03-04 · 523° Reunião da Diretoria Colegiada - 04/03/2020 · `7fRjJ1rtVq4`
 - 2020-02-12 · 522° Reunião da Diretoria Colegiada - 12/02/2020 · `NO3yXrtBg0E`
 - 2019-12-17 · 521ª Reunião de Diretoria Colegiada - 17/12/2019 · `bDgVw_PVrR0`
+- 2019-11-14 · 519ª Reunião da Diretoria Colegiada - 14/11/2109 · `gK9RDQLelig`
 - 2019-10-31 · 518ª Reunião da Diretoria Colegiada - 31/10/2019 · `YLeTJwtn8tw`
 - 2019-09-30 · 516ª Reunião de Diretoria Colegiada - 30/09/2019 · `-jF207j4XJs`
 - 2019-09-16 · 515° Reunião da Diretoria Colegiada - 16/09/2019 · `oe0t25FQWGY`

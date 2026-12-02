@@ -2,11 +2,11 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **49** · sem /audiencia: 1; 2109/diretoria: 1; 2020/diretoria: 2; 2019/diretoria: 2; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
+Total: **49** · sem /audiencia: 1; 2020/diretoria: 2; 2019/diretoria: 3; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
 
-- 2109-12-02 · diretoria · 520ª Reunião da Diretoria Colegiada - 02/12/2109 · https://www.youtube.com/watch?v=zL7CWqK8-YI · **legenda desativada/inexistente no YouTube**
 - 2020-09-18 · diretoria · 17a Reuniao Extraordinaria da Diretoria Colegiada resumo 02 · https://www.youtube.com/watch?v=9R7cbJ_tsLU · **transcrição sem fala útil (1440 caracteres; só música/ruído)**
 - 2020-03-16 · diretoria · 3 Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=bhN0ApmlnD4 · **legenda desativada/inexistente no YouTube**
+- 2019-12-02 · diretoria · 520ª Reunião da Diretoria Colegiada - 02/12/2109 · https://www.youtube.com/watch?v=zL7CWqK8-YI · **legenda desativada/inexistente no YouTube**
 - 2019-10-10 · diretoria · 517° Reunião de Diretoria Colegiada - 10/10/2019 · https://www.youtube.com/watch?v=jecIK4_GPyU · **legenda desativada/inexistente no YouTube**
 - 2019-09-30 · diretoria · 516ª Reunião de Diretoria Colegiada - 30/09/2019 · https://www.youtube.com/watch?v=-jF207j4XJs · **transcrição sem fala útil (92 caracteres; só música/ruído)**
 - 2017-12-15 · diretoria · 479ª Reunião de Diretoria Colegiada - 15/12/2017 · https://www.youtube.com/watch?v=gPf-TO8Xqv8 · **ainda não baixado (rodar a coleta no Mac)**
