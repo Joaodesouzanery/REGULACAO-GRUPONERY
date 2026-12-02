@@ -4,10 +4,70 @@
  "canal": "@ANSreguladoraoficial",
  "playlists": [],
  "atas_url": "",
- "diretores": [],
- "alias": {},
- "rx_nomes": "",
- "temas": [],
- "_preencher": "diretores/alias/rx_nomes via pesquisador-mandatos; temas do setor (ver exemplos em data/antaq e data/anm)",
- "excluir_titulo": "^resumo|cosa[úu]de|reuni[ãa]o t[ée]cnica"
+ "diretores": [
+  "Karla Coelho",
+  "Leandro Fonseca",
+  "Simone Freire",
+  "Rodrigo Aguiar",
+  "Rogério Scarabel",
+  "Paulo Rebello",
+  "Maurício Nunes",
+  "Bruno Rodrigues",
+  "Cesar Serra",
+  "Eliane Medeiros",
+  "Alexandre Fioranelli",
+  "Jorge Aquino",
+  "Carla Soares",
+  "Wadih Damous",
+  "Lenise Secchin",
+  "Celina Oliveira"
+ ],
+ "alias": {
+  "Karla Coelho": "Coelho|Karla\\b.{0,30}Coelho",
+  "Leandro Fonseca": "Fonseca|Leandro\\b.{0,30}Fonseca",
+  "Simone Freire": "Freire|Simone\\b.{0,30}Freire",
+  "Rodrigo Aguiar": "Aguiar|Rodrigo\\b.{0,30}Aguiar",
+  "Rogério Scarabel": "Scarabel|Rogério\\b.{0,30}Scarabel",
+  "Paulo Rebello": "Rebello|Paulo\\b.{0,30}Rebello",
+  "Maurício Nunes": "Nunes|Maurício\\b.{0,30}Nunes",
+  "Bruno Rodrigues": "Rodrigues|Bruno\\b.{0,30}Rodrigues",
+  "Cesar Serra": "Serra|Cesar\\b.{0,30}Serra",
+  "Eliane Medeiros": "Medeiros|Eliane\\b.{0,30}Medeiros",
+  "Alexandre Fioranelli": "Fioranelli|Alexandre\\b.{0,30}Fioranelli",
+  "Jorge Aquino": "Aquino|Jorge\\b.{0,30}Aquino",
+  "Carla Soares": "Soares|Carla\\b.{0,30}Soares",
+  "Wadih Damous": "Damous|Wadih\\b.{0,30}Damous",
+  "Lenise Secchin": "Secchin|Lenise\\b.{0,30}Secchin",
+  "Celina Oliveira": "Oliveira|Celina\\b.{0,30}Oliveira"
+ },
+ "rx_nomes": "Aguiar|Aquino|Coelho|Damous|Fioranelli|Fonseca|Freire|Medeiros|Nunes|Oliveira|Rebello|Rodrigues|Scarabel|Secchin|Serra|Soares",
+ "temas": [
+  [
+   "planos_saude",
+   "operadora|plano de sa[uú]de|benefici[aá]rio|cobertura|rol de procedimentos"
+  ],
+  [
+   "reajuste",
+   "reajuste|mensalidade|faixa et[aá]ria"
+  ],
+  [
+   "regime_especial",
+   "direcao fiscal|dire[cç][aã]o fiscal|liquida[cç][aã]o|regime especial|alienação|aliena[cç][aã]o"
+  ],
+  [
+   "regulamentacao",
+   "RN|resolu[cç][aã]o normativa|consulta p[uú]blica|agenda regulat[oó]ria|rol"
+  ],
+  [
+   "fiscalizacao_sancoes",
+   "auto de infra|multa|penalidade|processo administrativo sancionador|recurso"
+  ],
+  [
+   "ressarcimento",
+   "ressarcimento ao SUS|ressarcimento"
+  ]
+ ],
+ "_preencher": "revisar aliases de legenda após o lote de teste",
+ "excluir_titulo": "^resumo|cosa[úu]de|reuni[ãa]o t[ée]cnica",
+ "nota_presidente": "Quem preside e vota por último sem ser nomeado: consulte data/ans/mandatos.json para saber o Diretor-Presidente (ou substituto/interino) na data da reunião; atribua com confianca media e registre em limites_da_analise."
 }

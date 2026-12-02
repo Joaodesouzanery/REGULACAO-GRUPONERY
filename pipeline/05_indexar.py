@@ -46,6 +46,7 @@ def categoria(v, relator):
     if re.search(r"não votou|nao votou|sem voto", s) and "voto-vista" not in s: return "nao_votou"
     if "vencido" in s: return "vencido"
     if re.search(r"acompanha o (revisor|voto-vista)", s) and "relator" not in s[:8]: return "revisor_acompanha"
+    if re.search(r"n[ãa]o acompanha|n[ãa]o tenho como acompanhar|^diverge|diverg[eê]ncia (do|ao) relator", s) and "voto-vista" not in s and "revisor" not in s: return "diverge"
     if "voto-vista" in s or "revisor" in s:
         return "revisor_diverge" if "diverg" in s else "revisor_acompanha"
     if "relator" in s and canon(v["diretor"]) == relator and not s.startswith("acompanha"): return "relator"

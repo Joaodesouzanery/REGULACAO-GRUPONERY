@@ -7,3 +7,5 @@ Regras: um item por processo deliberado (inclua extrapauta, referendos, votos-vi
 Se uma reunião estiver curta/sem conteúdo deliberativo, ainda assim escreva o JSON com os itens que houver e explique em limites_da_analise.
 No final responda em 3 linhas: ids concluídos, nº de itens por reunião, pendências/dúvidas.
 Sua lista de video_ids:
+
+PRESIDENTE NÃO NOMEADO NA LEGENDA: quem conduz a sessão e vota por último é o Diretor-Presidente (ou o substituto) na data da reunião. Consulte data/anvisa/mandatos.json e o campo nota_presidente do config, atribua o voto a essa pessoa com confianca "media" e registre a inferência em limites_da_analise. Use «não identificado» só se mandatos.json não resolver.

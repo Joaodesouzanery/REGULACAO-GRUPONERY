@@ -4,10 +4,74 @@
  "canal": "Anatel",
  "playlists": [],
  "atas_url": "",
- "diretores": [],
- "alias": {},
- "rx_nomes": "",
- "temas": [],
- "_preencher": "diretores/alias/rx_nomes via pesquisador-mandatos; temas do setor (ver exemplos em data/antaq e data/anm)",
- "excluir_titulo": "^item \\d+|resumo"
+ "diretores": [
+  "Leonardo Euler",
+  "Emmanoel Campelo",
+  "Juarez Quadros",
+  "Otavio Rodrigues",
+  "Aníbal Diniz",
+  "Moisés Moreira",
+  "Vicente Aquino",
+  "Baigorri",
+  "Artur Coimbra",
+  "Alexandre Freire",
+  "Edson Holanda",
+  "Octavio Pieranti",
+  "Raphael Garcia",
+  "Wilson Wellisch",
+  "Nilo Pasquali",
+  "Cristiana Camarate",
+  "Daniel Albuquerque",
+  "Suzana Rodrigues"
+ ],
+ "alias": {
+  "Leonardo Euler": "Euler|Leonardo\\b.{0,30}Euler",
+  "Emmanoel Campelo": "Campelo|Emmanoel\\b.{0,30}Campelo",
+  "Juarez Quadros": "Quadros|Juarez\\b.{0,30}Quadros",
+  "Otavio Rodrigues": "Rodrigues|Otavio\\b.{0,30}Rodrigues",
+  "Aníbal Diniz": "Diniz|Aníbal\\b.{0,30}Diniz",
+  "Moisés Moreira": "Moreira|Moisés\\b.{0,30}Moreira",
+  "Vicente Aquino": "Aquino|Vicente\\b.{0,30}Aquino",
+  "Baigorri": "Baigorri|Baigorri\\b.{0,30}Baigorri",
+  "Artur Coimbra": "Coimbra|Artur\\b.{0,30}Coimbra",
+  "Alexandre Freire": "Freire|Alexandre\\b.{0,30}Freire",
+  "Edson Holanda": "Holanda|Edson\\b.{0,30}Holanda",
+  "Octavio Pieranti": "Pieranti|Octavio\\b.{0,30}Pieranti",
+  "Raphael Garcia": "Garcia|Raphael\\b.{0,30}Garcia",
+  "Wilson Wellisch": "Wellisch|Wilson\\b.{0,30}Wellisch",
+  "Nilo Pasquali": "Pasquali|Nilo\\b.{0,30}Pasquali",
+  "Cristiana Camarate": "Camarate|Cristiana\\b.{0,30}Camarate",
+  "Daniel Albuquerque": "Albuquerque|Daniel\\b.{0,30}Albuquerque",
+  "Suzana Rodrigues": "Rodrigues|Suzana\\b.{0,30}Rodrigues"
+ },
+ "rx_nomes": "Albuquerque|Aquino|Baigorri|Camarate|Campelo|Coimbra|Diniz|Euler|Freire|Garcia|Holanda|Moreira|Pasquali|Pieranti|Quadros|Rodrigues|Wellisch",
+ "temas": [
+  [
+   "telecom_outorga",
+   "outorga|autoriza[cç][aã]o|radiofrequ[eê]ncia|espectro|leil[aã]o|licen[cç]a"
+  ],
+  [
+   "tarifas_planos",
+   "tarifa|plano de servi[cç]o|STFC|banda larga|SMP|SCM"
+  ],
+  [
+   "fiscalizacao_sancoes",
+   "PADO|multa|san[cç][aã]o|processo administrativo|recurso|obriga[cç][aã]o"
+  ],
+  [
+   "regulamentacao",
+   "regulamento|resolu[cç][aã]o|consulta p[uú]blica|agenda regulat[oó]ria"
+  ],
+  [
+   "compartilhamento_infra",
+   "compartilhamento|infraestrutura|poste|torre|5G"
+  ],
+  [
+   "satelite_radiodifusao",
+   "sat[eé]lite|radiodifus|TV por assinatura|SeAC"
+  ]
+ ],
+ "_preencher": "revisar aliases de legenda após o lote de teste",
+ "excluir_titulo": "^item \\d+|resumo",
+ "nota_presidente": "Quem preside e vota por último sem ser nomeado: consulte data/anatel/mandatos.json para saber o Diretor-Presidente (ou substituto/interino) na data da reunião; atribua com confianca media e registre em limites_da_analise."
 }

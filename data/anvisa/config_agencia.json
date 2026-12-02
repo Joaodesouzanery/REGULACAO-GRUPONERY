@@ -4,10 +4,74 @@
  "canal": "@AnvisaOficial",
  "playlists": [],
  "atas_url": "",
- "diretores": [],
- "alias": {},
- "rx_nomes": "",
- "temas": [],
- "_preencher": "diretores/alias/rx_nomes via pesquisador-mandatos; temas do setor (ver exemplos em data/antaq e data/anm)",
- "excluir_titulo": "manifesta[çc][õo]es orais|grava[çc][ãa]o de reuni[ãa]o|conex[ãa]o PAF|\\bitem \\d+\\b"
+ "diretores": [
+  "Jarbas Barbosa",
+  "Fernando Garcia",
+  "William Dib",
+  "Renato Porto",
+  "Alessandra Soares",
+  "Antonio Barra Torres",
+  "Meiruze Freitas",
+  "Rômison Mota",
+  "Marcus Aurelio Araújo",
+  "Alex Campos",
+  "Cristiane Gomes",
+  "Daniel Meirelles",
+  "Danitza Buvinich",
+  "Frederico Fernandes",
+  "Marcelo Moreira",
+  "Leandro Safatle",
+  "Daniela Marreco",
+  "Thiago Campos"
+ ],
+ "alias": {
+  "Jarbas Barbosa": "Barbosa|Jarbas\\b.{0,30}Barbosa",
+  "Fernando Garcia": "Garcia|Fernando\\b.{0,30}Garcia",
+  "William Dib": "William|William\\b.{0,30}William",
+  "Renato Porto": "Porto|Renato\\b.{0,30}Porto",
+  "Alessandra Soares": "Soares|Alessandra\\b.{0,30}Soares",
+  "Antonio Barra Torres": "Torres|Antonio\\b.{0,30}Torres",
+  "Meiruze Freitas": "Freitas|Meiruze\\b.{0,30}Freitas",
+  "Rômison Mota": "Mota|Rômison\\b.{0,30}Mota",
+  "Marcus Aurelio Araújo": "Araújo|Marcus\\b.{0,30}Araújo",
+  "Alex Campos": "Campos|Alex\\b.{0,30}Campos",
+  "Cristiane Gomes": "Gomes|Cristiane\\b.{0,30}Gomes",
+  "Daniel Meirelles": "Meirelles|Daniel\\b.{0,30}Meirelles",
+  "Danitza Buvinich": "Buvinich|Danitza\\b.{0,30}Buvinich",
+  "Frederico Fernandes": "Fernandes|Frederico\\b.{0,30}Fernandes",
+  "Marcelo Moreira": "Moreira|Marcelo\\b.{0,30}Moreira",
+  "Leandro Safatle": "Safatle|Leandro\\b.{0,30}Safatle",
+  "Daniela Marreco": "Marreco|Daniela\\b.{0,30}Marreco",
+  "Thiago Campos": "Campos|Thiago\\b.{0,30}Campos"
+ },
+ "rx_nomes": "Araújo|Barbosa|Buvinich|Campos|Dib|Fernandes|Freitas|Garcia|Gomes|Marreco|Meirelles|Moreira|Mota|Porto|Safatle|Soares|Torres",
+ "temas": [
+  [
+   "registro_medicamentos",
+   "registro|medicamento|gen[eé]rico|similar|bula|anuente|fabricante"
+  ],
+  [
+   "alimentos_cosmeticos",
+   "alimento|cosm[eé]tic|sanean|rotulagem|suplemento"
+  ],
+  [
+   "produtos_saude",
+   "dispositivo m[eé]dico|produto para sa[uú]de|equipamento"
+  ],
+  [
+   "vigilancia_sanitaria",
+   "vigil[aâ]ncia|inspe[cç][aã]o|boas pr[aá]ticas|BPF|farmac[eê]utic"
+  ],
+  [
+   "regulamentacao",
+   "RDC|resolu[cç][aã]o|consulta p[uú]blica|agenda regulat[oó]ria"
+  ],
+  [
+   "fiscalizacao_sancoes",
+   "auto de infra|multa|penalidade|processo administrativo sancionador|recurso"
+  ]
+ ],
+ "_preencher": "revisar aliases de legenda após o lote de teste",
+ "excluir_titulo": "manifesta[çc][õo]es orais|grava[çc][ãa]o de reuni[ãa]o|conex[ãa]o PAF|\\bitem \\d+\\b",
+ "nota_presidente": "Quem preside e vota por último sem ser nomeado: consulte data/anvisa/mandatos.json para saber o Diretor-Presidente (ou substituto/interino) na data da reunião; atribua com confianca media e registre em limites_da_analise."
 }
