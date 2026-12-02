@@ -4,7 +4,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
-| sem data | diretoria | 16 | 9 | 0 |
+| sem data | diretoria | 16 | 15 | 0 |
 | 2026 | diretoria | 14 | 14 | 0 |
 | 2025 | workshop | 1 | 1 | 0 |
 | 2025 | diretoria | 20 | 20 | 0 |
@@ -312,7 +312,13 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 -  · 7ª Reunião Ordinária Pública da Dicol 2024 · `W7OdYxl-2i8`
 -  · 4ª Reunião Ordinária Pública da Dicol 2024 · `k8wV-GiuqMM`
 -  · 3ª Reunião Ordinária Pública da Dicol 2024 · `AiUVVcouYY8`
+-  · 2ª Reunião Ordinária Pública da Dicol 2024 · `qxCAtEUnOG4`
+-  · 1ª Reunião Ordinária Pública da Dicol 2024 · `glpEZzJch8k`
+-  · 13ª Reunião Ordinária Pública da Dicol 2023 · `qpcMrt3H4H0`
 -  · 12ª Reunião Ordinária Pública da Dicol 2024 · `88uscK3TsDo`
+-  · 12ª Reunião Ordinária Pública da Dicol 2023 · `U-wyAR27HeE`
+-  · 11ª Reunião Ordinária Pública da Dicol 2023 · `F84CJUgxIrc`
 -  · 10ª Reunião Ordinária Pública da Dicol 2024 · `bd8VrgGy0pA`
+-  · 10ª Reunião Ordinária Pública da Dicol 2023 · `Lqx555i8MDw`
 
-Vídeos sem legenda registrados: 10 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 11 (ver `data/sem_legenda.jsonl`).
