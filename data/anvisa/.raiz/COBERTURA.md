@@ -1,25 +1,26 @@
-# Cobertura da base (atualizado em 2026-11-30)
+# Cobertura da base (atualizado em 2026-12-02)
 
 Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de diretoria com votos estruturados ou evento com resumo/falas estruturados.
 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
+| sem data | diretoria | 16 | 0 | 0 |
 | 2026 | diretoria | 14 | 14 | 0 |
 | 2025 | workshop | 1 | 1 | 0 |
-| 2025 | diretoria | 18 | 18 | 0 |
+| 2025 | diretoria | 20 | 18 | 0 |
 | 2025 | audiencia | 2 | 2 | 0 |
 | 2024 | workshop | 4 | 4 | 0 |
-| 2024 | diretoria | 5 | 5 | 0 |
+| 2024 | diretoria | 18 | 5 | 0 |
 | 2024 | audiencia | 4 | 3 | 0 |
 | 2023 | workshop | 2 | 2 | 0 |
-| 2023 | diretoria | 29 | 24 | 0 |
-| 2023 | audiencia | 2 | 2 | 0 |
+| 2023 | diretoria | 28 | 23 | 0 |
+| 2023 | audiencia | 1 | 1 | 0 |
 | 2022 | diretoria | 43 | 43 | 0 |
 | 2022 | audiencia | 1 | 1 | 0 |
 | 2021 | workshop | 1 | 1 | 0 |
 | 2021 | diretoria | 47 | 47 | 0 |
 | 2020 | diretoria | 32 | 30 | 0 |
-| 2019 | diretoria | 76 | 74 | 0 |
+| 2019 | diretoria | 60 | 58 | 0 |
 | 2019 | audiencia | 8 | 8 | 0 |
 | 2018 | diretoria | 19 | 19 | 0 |
 | 2017 | diretoria | 11 | 0 | 0 |
@@ -88,7 +89,6 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2023-03-01 · 2023 - 2ª Reunião Ordinária Pública da Diretoria Colegiada. · `8qEWVx970ik`
 - 2023-02-16 · 2023 - 1ª Reunião Ordinária Pública da Diretoria Colegiada. · `uMchDQFvMGg`
 - 2023-02-15 · 2023 - 1ª Reunião Ordinária Pública da Diretoria Colegiada. · `kMskuI_jzHk`
-- 2023-01-23 · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da A · `AluQ6omBw0o`
 - 2023-01-23 · 2019 - Corte 30ª Reunião Ordinária Pública da Diretoria Colegiada da A · `Wgi-En1P1VU`
 - 2023-01-11 · 2022 -18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `wPXCXAoM54U`
 - 2023-01-11 · 2022 - 20ª Reunião Ordinária Pública da Diretoria Colegiada. sig · `BfW8MsXFgtQ`
@@ -220,33 +220,17 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2019-11-19 · 2019 - 27ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `KGpPhnNWi_c`
 - 2019-11-05 · 2019 - 26ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `fZmH0CjjRHE`
 - 2019-10-21 · Reunião Pública para discussão das contribuições recebidas da consulta · `BDgnNs1Mj7g`
-- 2019-10-17 · Manifestações Orais na 23ª Reunião Pública da Diretoria Colegiada - It · `LITYdlb6OSs`
 - 2019-10-17 · 2019 - 23ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `qT9Z4AK2Z74`
 - 2019-10-11 · Manifestação Oral da 22º Reunião Ordinária Publica da Diretoria Colegi · `qW47_7gPyjU`
 - 2019-10-10 · 2019 - 22ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `EWBWfUfNnMI`
 - 2019-10-01 · 2019 - 21ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `mVvR9RLCFaI`
-- 2019-09-24 · Manifestações Orais da 20º Reunião Ordinária Publica da Diretoria Cole · `us3QqsYQnAg`
-- 2019-09-24 · Manifestações Orais da 20º Reunião Ordinária Publica da Diretoria Cole · `Cdry2j9ZeXc`
-- 2019-09-23 · Manifestações Orais da 20º Reunião Ordinária Publica da Diretoria Cole · `WoKQuq35mKU`
-- 2019-08-22 · Manifestações Orais da 19º Reunião Ordinária Publica da Diretoria Cole · `yvJQCOExiCs`
-- 2019-08-22 · Manifestações Orais da 19º Reunião Ordinária Publica da Diretoria Cole · `SDon6sxFvzw`
-- 2019-08-22 · Manifestações Orais da 19º Reunião Ordinária Publica da Diretoria Cole · `LN8jW-vRWd0`
 - 2019-08-21 · 2019 - 19ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `Aau0yyMDft8`
 - 2019-08-21 · 2019 - 19ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `43_xk7oKMjQ`
-- 2019-08-12 · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da A · `avY0yRgvTLU`
-- 2019-08-12 · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da A · `Ux76ByIP8fI`
-- 2019-08-12 · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da A · `P3GpV0VuaCY`
-- 2019-08-12 · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da A · `JJsDe-aRDIk`
-- 2019-08-12 · Manifestações orais na 18ª reunião pública da Diretoria Colegiada da A · `Agucul_HsH4`
-- 2019-08-12 · Manifestações orais na 18ª reunião pública  Diretoria Colegiada Anvisa · `2MV61ZDbA48`
 - 2019-08-09 · 2019 - 18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `6VhIaoqrsM4`
 - 2019-07-25 · 2019 - 13ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `QpRMsh8peQQ`
 - 2019-07-24 · 2019 - 15ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `7L_YCMg4JtM`
 - 2019-07-24 · 2019 - 14ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `CJ5fMMYOU8Q`
-- 2019-07-12 · Manifestações orais na 16ª reunião pública da Diretoria Colegiada da A · `s3CC4ExaTgs`
-- 2019-07-12 · Manifestações orais na 16ª reunião pública da Diretoria Colegiada da A · `flIh1GSlY0Q`
 - 2019-06-14 · 1ª Reunião da Diretoria Colegiada da Anvisa - 2018 · `bXkWy-C3MGw`
-- 2019-06-13 · Manifestações orais na 14ª reunião pública da Diretoria Colegiada da A · `JIrIfz84-aU`
 - 2019-05-31 · 2019 - 13ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `fAAsFbZGNPM`
 - 2019-05-21 · 2019 - 12ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `fnNdBpW9zdo`
 - 2019-05-21 · 2019 - 12ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `IOqRz-kzxjY`
