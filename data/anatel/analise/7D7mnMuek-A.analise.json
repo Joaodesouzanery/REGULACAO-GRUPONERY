@@ -1,0 +1,453 @@
+{
+ "meta": {
+  "video_id": "7D7mnMuek-A",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "944",
+  "data": "2025-06-12",
+  "formato": "híbrida (Aquino e Freire parte remotos)",
+  "presidente_da_sessao": "Baigorri",
+  "diretores_presentes": [
+   "Baigorri",
+   "Vicente Aquino",
+   "Alexandre Freire",
+   "Cristiana Camarate",
+   "Daniel Albuquerque"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária 944; pauta de 37 itens, com inversão para manifestações orais nos itens 17, 20, 24 e 35.",
+   "Extrapautas: desagravo ao conselheiro Freire e laboratório de inovação.",
+   "Item 24 em vista (Aquino)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extra-1",
+   "ts": "0:13:15",
+   "processo": "",
+   "interessado": "Alexandre Freire (conselheiro); IDEC",
+   "assunto": "Extrapauta: desagravo institucional em favor do conselheiro Alexandre Freire, alvo de representação do IDEC à Comissão de Ética Pública da Presidência (suposto conflito de interesse no processo do RGC)",
+   "tema": [
+    "institucional",
+    "regulamento geral de consumidores",
+    "participação social"
+   ],
+   "relator": "Baigorri",
+   "resultado": "manifestações de desagravo de todos os conselheiros; PFE se coloca à disposição para medidas de defesa",
+   "resumo_voto": "Presidente e demais conselheiros manifestam desagravo; Freire responde com esclarecimentos; procurador-geral oferece apoio da PFE.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "desagravo institucional",
+     "ts": "0:13:15",
+     "justificativa": "Diz que a participação social não vincula o Conselho Diretor; a decisão do RGC foi aprovada por quatro conselheiros; estranha levar o mérito a outros fóruns.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "manifestação pública (esclarecimentos)",
+     "ts": "0:20:00",
+     "justificativa": "Defende sua conduta ética e imparcialidade, rejeita a acusação de parcialidade por vínculos acadêmicos e reafirma confiança nas instituições.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "adere ao desagravo",
+     "ts": "0:26:00",
+     "justificativa": "Diz que a suspeição não tem seriedade, elogia o cuidado e a transparência de Freire e repudia a representação.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "adere ao desagravo",
+     "ts": "0:31:00",
+     "justificativa": "Diz que desacordo com decisões colegiadas não deve virar ataque público a indivíduos.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Albuquerque",
+     "voto": "adere ao desagravo",
+     "ts": "0:32:00",
+     "justificativa": "Diz que a Anatel atua com transparência e imparcialidade e que ataques pessoais não devem virar moda quando ideias não são aceitas.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extra-2",
+   "ts": "0:37:15",
+   "processo": "",
+   "interessado": "Superintendências SFI e SGI",
+   "assunto": "Extrapauta: lançamento do Laboratório de Inovação e Tecnologias Emergentes da Anatel (fiscalização de produtos não certificados em marketplaces, CDRs, monitoração de espectro, constelações de satélites)",
+   "tema": [
+    "institucional",
+    "fiscalização",
+    "inovação",
+    "homologação de equipamentos"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "informe, sem deliberação",
+   "resumo_voto": "Freire apresenta o laboratório; Camarate parabeniza depois a iniciativa.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "informe",
+     "ts": "0:38:09",
+     "justificativa": "Laboratório de experimentação para ampliar a efetividade da fiscalização, sob governança da SFI com a SGI.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "parabeniza",
+     "ts": "1:12:00",
+     "justificativa": "Parabeniza Freire e as superintendências pela atuação contra produtos não homologados.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "ata-943",
+   "ts": "0:44:31",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Aprovação da ata da 943ª reunião ordinária (15/5/2025)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovada sem comentários",
+   "resumo_voto": "Ata aprovada, sem comentários.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "propõe e declara aprovada a ata",
+     "ts": "0:44:31",
+     "justificativa": "Sem comentários dos pares, ata aprovada.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "0:47:11",
+   "processo": "",
+   "interessado": "Prestadoras de STFC; Conexis Brasil Digital (peticionária)",
+   "assunto": "Faseamento da implementação da nova regra de áreas locais do STFC (Res. 768/2024, vigência 1/1/2026), aprovado por unanimidade e convertido em diligência de 45 dias com tomada de subsídios pela SPR",
+   "tema": [
+    "telefonia fixa STFC",
+    "regulação normativa",
+    "áreas locais",
+    "tomada de subsídios"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado por unanimidade (bloco); convertido em diligência de 45 dias, sem alterar a data de vigência",
+   "resumo_voto": "Freire comenta o item aprovado em bloco: a SPR recomendou cronograma escalonado, mas ele quer ouvir mais de 500 prestadoras e a sociedade antes de definir; data de 1/1/2026 mantida.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, aprova (comentário sobre o item)",
+     "ts": "0:47:42",
+     "justificativa": "Faseamento é conveniente, mas exige escuta qualificada; converte em diligência (art. 192 do regimento) com tomada de subsídios.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "bloco-unanimidade",
+   "ts": "0:45:57",
+   "processo": "",
+   "interessado": "Diversos",
+   "assunto": "Itens aprovados por unanimidade em bloco: pauta Aquino itens 1 a 8; Freire 11, 12, 14 a 16, 18, 19; Camarate 21 a 23, 25, 27; Albuquerque 28 a (34?) e 37",
+   "tema": [
+    "institucional",
+    "itens em bloco"
+   ],
+   "relator": "vários",
+   "resultado": "aprovados por unanimidade",
+   "resumo_voto": "Conteúdo dos itens do bloco não foi detalhado na sessão.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "aprova (bloco)",
+     "ts": "0:45:57",
+     "justificativa": "Aprovação em bloco por unanimidade.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "aprova (bloco)",
+     "ts": "0:45:57",
+     "justificativa": "Aprovação em bloco por unanimidade.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "aprova (bloco)",
+     "ts": "0:45:57",
+     "justificativa": "Aprovação em bloco por unanimidade.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "aprova (bloco)",
+     "ts": "0:45:57",
+     "justificativa": "Aprovação em bloco por unanimidade.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Daniel Albuquerque",
+     "voto": "aprova (bloco)",
+     "ts": "0:45:57",
+     "justificativa": "Aprovação em bloco por unanimidade.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "ts": "0:54:31",
+   "processo": "53500.419/2015 (legenda: 53500 419/215)",
+   "interessado": "Claro S.A. (sucessora da NET Serviços e Vivax)",
+   "assunto": "Recurso administrativo da Claro e recurso de ofício contra despacho da SAF que julgou procedentes lançamentos de multa de ofício sobre a contribuição ao FUST, exercícios 2005 e 2006; sustentação oral da Dra. Camila Gomes",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "FUST",
+    "multa de ofício",
+    "contribuição tributária"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "conhece e nega provimento ao recurso da Claro; não conhece o recurso de ofício; mantém a multa de ofício; unânime",
+   "resumo_voto": "Freire mantém o lançamento: contraditório assegurado, ônus da prova do recorrente, multa de 75% legítima (súmula 27), inconstitucionalidade fora da alçada administrativa.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, conhece e nega provimento; não conhece o recurso de ofício",
+     "ts": "0:59:30",
+     "justificativa": "Requisitos de admissibilidade presentes; a recorrente não apresentou provas; multa de 75% proporcional e sem cumulação; constitucionalidade não cabe à administração.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:07:12",
+     "justificativa": "Não há o que reparar na decisão técnica; faltou documentação para afastar a tributação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:08:50",
+     "justificativa": "Acompanha o relator no mérito.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Albuquerque",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:09:28",
+     "justificativa": "Agradece a sustentação e acompanha a proposta.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:09:50",
+     "justificativa": "Acompanha o voto e promulga o resultado.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "ts": "1:10:17",
+   "processo": "53500.052644/2024 (legenda: 5350052 644 2024)",
+   "interessado": "Carrefour Comércio e Indústria Ltda (recorrente; pauta cita Americanas); Câmara Brasileira da Economia Digital (pedido de amicus curiae)",
+   "assunto": "Recurso contra cautelar (despacho decisório 5657/2024) que impôs a plataformas de comércio eletrônico medidas contra a venda de celulares não homologados, com graus de conformidade e sanções progressivas; pedido de ingresso da Câmara como amicus curiae; sustentação oral do Dr. João Paulo Fernandes de Carvalho; destinatárias: Amazon, Americanas, Carrefour, Mercado Livre, Casas Bahia, Magazine Luiza, Shopee",
+   "tema": [
+    "homologação de equipamentos",
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "comércio eletrônico / marketplaces",
+    "combate à pirataria",
+    "medida cautelar"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "conhece e nega provimento ao recurso; nega ingresso da Câmara como amicus curiae e recebe a petição como direito de petição, indeferindo os pedidos; não conhece a petição 1383076 (súmula 21/2017); unânime",
+   "resumo_voto": "Camarate afasta as preliminares, diz que a cautelar apenas faz cumprir a obrigação de comercializar produtos homologados, que o dever de correspondência código-produto é da recorrente e que a dosimetria é regular dado o incentivo econômico das comissões.",
+   "votos": [
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:44:34",
+     "justificativa": "Cautelar não cria obrigação nova; recorrente deve cruzar códigos GETIM; sanções só alcançam entidades não conformes; amicus curiae incabível; marketplaces não amparados pelo art. 19 do Marco Civil.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:08:39",
+     "justificativa": "Produtos não homologados trazem risco ao consumidor; plataformas lucram e devem ser responsabilizadas; rejeita o ingresso da Câmara.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha a relatora",
+     "ts": "2:13:33",
+     "justificativa": "Elogia o voto; reconhece a competência da Anatel e cita a maioria do STF no art. 19 do Marco Civil; decisão do TRF3 tem efeito interpartes e não transitou.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Albuquerque",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:20:02",
+     "justificativa": "Ressalta o plano de conformidade de cinco anos sem resultado e a regulação responsiva; decisão protege consumidores e indústria nacional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:23:35",
+     "justificativa": "Relata histórico do tema, cita o parecer PFE 453/2021 e diz que o pedido é apenas exigir o número de certificação nos anúncios.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "ts": "2:36:55",
+   "processo": "53500.000997/2017 (legenda: 53500 997/2017)",
+   "interessado": "MCI TV do Brasil Ltda",
+   "assunto": "Pedido de anulação do ato que fixou o preço público pelo direito de uso de radiofrequência (PPDUR, cerca de R$ 9 milhões) na adaptação da TVA para SeAC; alegação de decadência e violação da segurança jurídica; sustentação oral da Dra. Simone Lobão",
+   "tema": [
+    "outorga",
+    "preço público PPDUR",
+    "radiofrequência",
+    "TV por assinatura SeAC",
+    "decadência / prescrição",
+    "recursos administrativos"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "pedido de vista concedido ao conselheiro Vicente Aquino",
+   "resumo_voto": "Camarate propõe conhecer e indeferir (sem decadência ou prescrição) e reinscrever o crédito em dívida ativa; Aquino pede vista por considerar a prescrição controvertida (caso análogo no TRF2/STJ).",
+   "votos": [
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "relator, conhece e indefere o pedido de anulação",
+     "ts": "2:53:30",
+     "justificativa": "Não houve prescrição ou decadência conforme parecer PFE 592/2024; precificação segue precedentes.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "2:55:30",
+     "justificativa": "Matéria de decadência e prescrição é controvertida; caso similar relatado por ele no TRF2 e STJ; quer analisar possíveis semelhanças fáticas.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede vista",
+     "ts": "2:57:35",
+     "justificativa": "Promulga a concessão da vista a Aquino.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "35",
+   "ts": "2:57:52",
+   "processo": "53500.003713/2025 (legenda: 535003713 2025)",
+   "interessado": "Associação NEO; Abrint (Associação Brasileira de Provedores de Internet e Telecomunicações); terceiros: Lares, GSMA, Internet Sul",
+   "assunto": "Pedidos de anulação do Acórdão 396/2024 (PDFF e RCOM, Res. 772/773), e do despacho ordinatório que mandou preparar consulta pública e edital de licitação da faixa de 6.425 a 7.125 MHz (6 GHz, SMP/IMT), decididos em circuito deliberativo em 31/12/2024; sustentações orais de Abrint e da Lares",
+   "tema": [
+    "espectro 6 GHz",
+    "Wi-Fi / uso não licenciado",
+    "SMP / IMT",
+    "circuito deliberativo",
+    "pedido de anulação",
+    "outorga / licitação de radiofrequência",
+    "regulação normativa"
+   ],
+   "relator": "Daniel Albuquerque",
+   "resultado": "defere o ingresso da GSMA e da Internet Sul como terceiros interessados e indefere os pedidos de anulação; unânime",
+   "resumo_voto": "Albuquerque conclui que o circuito deliberativo era cabível (matéria relevante e urgente, prazo da agenda regulatória), que o despacho é mero expediente e que as requerentes tentam rediscutir o mérito do PDFF.",
+   "votos": [
+    {
+     "diretor": "Daniel Albuquerque",
+     "voto": "relator, defere ingresso de terceiros e indefere anulações",
+     "ts": "3:33:53",
+     "justificativa": "Rito regimental seguido, AIR e consulta pública 10/2024 com 178 contribuições; despacho ordinatório sem carga decisória; edital terá nova consulta pública.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator (voto antecipado, saiu por compromisso)",
+     "ts": "3:32:33",
+     "justificativa": "Diz que a matéria tem natureza processual e se alinha ao voto que seria lido por Albuquerque.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:58:29",
+     "justificativa": "Despacho não é ato normativo nem decisório; não houve vício formal; destinação de 6 GHz traz benefícios.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha integralmente o relator",
+     "ts": "4:00:44",
+     "justificativa": "Voto fundamentado, alinhado a precedentes, área técnica e procurador-geral; acompanha com as considerações de Aquino.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "4:01:52",
+     "justificativa": "Saúda o relator pelo voto detalhado e promulga o resultado.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "9",
+   "ts": "0:45:11",
+   "motivo": "destaque de Vicente Aquino para retirada de pauta"
+  },
+  {
+   "id": "10",
+   "ts": "0:45:11",
+   "motivo": "destaque de Vicente Aquino para retirada de pauta"
+  },
+  {
+   "id": "13",
+   "ts": "0:45:11",
+   "motivo": "destaque de Alexandre Freire para retirada de pauta"
+  },
+  {
+   "id": "26",
+   "ts": "0:45:16",
+   "motivo": "destaque de Cristiana Camarate para retirada de pauta"
+  },
+  {
+   "id": "36",
+   "ts": "0:45:31",
+   "motivo": "destaque de Daniel Albuquerque para retirada de pauta"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: Anatel aparece como Natel, Baigorri como Baigorre/Bargorre, Albuquerque como Buquerque; números de processo e valores podem estar errados.",
+  "Presidente da sessão: Carlos Baigorri (nomeado na fala e em mandatos.json como Diretor-Presidente); votos dele com confiança media. Rótulo de falantes do cabeçalho do .md (Otavio Rodrigues, Suzana Rodrigues) é inferência errada, não estavam na sessão.",
+  "Sessão 944 de 12/6/2025 com cinco membros: Baigorri, Aquino, Freire, Camarate e Albuquerque (substituto).",
+  "Trecho de 1:27 a 1:44 é o sobrestamento da transmissão (vídeos institucionais), sem deliberação.",
+  "Minutos de quem só acompanha o relator ou de falas extrapauta (item 2) são aproximados.",
+  "Item 24: Freire, Camarate (n/a) e Albuquerque não votaram o mérito por causa da vista de Aquino.",
+  "Itens 1 a 8, 11, 12, 14 a 19 (exceto o 17), 21 a 23, 25, 27, 28 em diante e 37 aprovados em bloco sem detalhe; faixa exata do bloco de Albuquerque (28 a 34?) incerta na legenda. Itens 9, 10, 13, 26 e 36 destacados para retirada; desfecho não explicitado.",
+  "Camarate saiu da sessão no item 35 e antecipou seu voto."
+ ]
+}

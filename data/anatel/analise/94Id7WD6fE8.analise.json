@@ -1,0 +1,48 @@
+{
+  "meta": {"video_id": "94Id7WD6fE8", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (vídeo traz vinhetas institucionais até ~0:14:30; sessão começa ~0:14:48)", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "28 (extraordinária)", "data": "2025-04-25", "formato": "presencial/transmissão ao vivo",
+    "presidente_da_sessao": "Baigorri (Carlos Manuel Baigorri, Presidente)",
+    "diretores_presentes": ["Baigorri", "Vicente Aquino", "Alexandre Freire", "Daniel Albuquerque", "Vinícius Caram (conselheiro substituto)"],
+    "ausentes": [],
+    "observacoes": ["Reunião extraordinária convocada por ofícios dos conselheiros Vinícius Caram (ofício 33) e Alexandre Freire (ofício 62); sem itens extrapauta.", "Item sobre regulamento de roaming (home) foi retirado de pauta (anúncio ao redor de 0:16:00).", "Único item deliberativo: PGMC (2ª revisão), relator Vinícius Caram; Alexandre Freire pediu vista; Vicente Aquino aguardará a vista.", "Após o item, extrapauta de despedida de Vinícius Caram (interinidade termina em 4/5, segundo o presidente); próxima reunião ordinária em 15/05/2025."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:16:04",
+      "processo": "53500.005515/2020", "interessado": "Superintendência de Competição (área técnica); setor de telecomunicações (grupos com PMS, PPPs, MVNOs)",
+      "assunto": "Proposta de reavaliação da regulamentação de mercados relevantes, em especial o Plano Geral de Metas de Competição (PGMC, segunda revisão), item 15 da agenda regulatória 2025-2026",
+      "tema": ["regulação normativa", "competição / PGMC", "poder de mercado significativo (PMS)", "prestadoras de pequeno porte (PPP)", "roaming nacional", "exploração industrial de radiofrequência", "MVNO / operação virtual", "IoT / M2M", "agenda regulatória"],
+      "relator": "Vinícius Caram",
+      "resultado": "pedido de vista (Alexandre Freire); sem deliberação final",
+      "resumo_voto": "Relator apresentou voto pela aprovação do PGMC com ajustes: mantém conceito unificado de PPP e exclui o conceito de microprestador; defende LRIC bottom-up; exclui transporte de dados de alta capacidade como mercado relevante de atacado; roaming nacional com LRIC+bottom-up, roaming intra-área restrito a regionais do SMP até 2030, exclusividade vedada exceto 5G standalone, volta da cobrança de mensalidade M2M/IoT a partir de set/2027; exploração industrial de radiofrequência com prazo de 18 meses, leilão (PPDU) e livre negociação em mercados competitivos; MVNO com retail minus, piso de desconto de 25% (rejeita 44%), oferta de escopo nacional. Alexandre Freire pediu vista para análise aprofundada; Vicente Aquino disse que aguardará a vista e complementará depois; Daniel Albuquerque apoiou o tempo adicional.",
+      "votos": [
+        {"diretor": "Vinícius Caram", "voto": "relator, apresenta voto pela aprovação com ajustes", "ts": "0:16:32", "justificativa": "PGMC como instrumento ex ante de promoção da competição; manutenção do conceito de PPP; microprestador dispensável; LRIC bottom-up como padrão; transporte de dados em alta capacidade sem necessidade de regulação assimétrica", "confianca": "alta"},
+        {"diretor": "Alexandre Freire", "voto": "pede vista", "ts": "1:11:21", "justificativa": "relevância do tema, eventual redefinição do mercado e complexidade do PGMC; não para adiar o desfecho, mas para análise mais aprofundada e escuta de perspectivas; elogia a proposta do relator e o trabalho da área técnica", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "aguarda a vista; cumprimenta o voto do relator, complementações depois", "ts": "1:13:56", "justificativa": "dirá suas complementações quando o voto-vista for trazido", "confianca": "alta"},
+        {"diretor": "Daniel Albuquerque", "voto": "apoia o pedido de vista (tempo adicional para debate)", "ts": "1:15:46", "justificativa": "matéria complexa; o período adicional contribui para o debate; elogia o trabalho do relator", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "concede a vista ao conselheiro Alexandre Freire", "ts": "1:22:34", "justificativa": "parabeniza o relator e a área técnica; decisões baseadas em evidências", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "extrapauta", "ts": "1:22:45",
+      "processo": "", "interessado": "Vinícius Caram",
+      "assunto": "Despedida do conselheiro substituto Vinícius Caram (fim da interinidade)",
+      "tema": ["institucional"],
+      "relator": "Vinícius Caram", "resultado": "manifestação sem deliberação",
+      "resumo_voto": "Caram agradece, cita como legado a atualização do PDFF, a consulta pública Prisma RF, o PGMC e a ampliação do escopo do projeto adicional do Gired. O presidente agradece e informa que ele volta à superintendência.",
+      "votos": []
+    }
+  ],
+  "retirados": [
+    {"id": "1 (pauta original)", "assunto": "Item relacionado ao regulamento de roaming (home), retirado de pauta por decisão do conselheiro Alexandre Freire", "ts": "0:15:20"}
+  ],
+  "limites_da_analise": [
+    "Vinícius Caram (conselheiro substituto) não consta na lista canônica de diretores do config; registrado como dito (legenda grafa Carã/Carã). Nome completo não confirmado em mandatos.json.",
+    "Presidente da sessão: Baigorri (Presidente desde 13/04/2022 segundo mandatos.json), nomeado na legenda como «presidente Carlos Baigorre»; sua posição sobre o item não foi manifestada, apenas a concessão da vista (confianca media).",
+    "Daniel Albuquerque grafado «Alburquerque/Duberque» na legenda; Vicente Aquino e Alexandre Freire identificados por nome na fala.",
+    "Minutos de Baigorri e de reações aproximados; legenda sem marcação de falante, alternância inferida pelo contexto.",
+    "Vídeo contém vinhetas institucionais (acessibilidade, golpes) nos primeiros ~14 min e um trecho final não relacionado; não são deliberações.",
+    "Números do voto (percentuais, prazos, valores) vêm de legenda automática e podem estar incorretos."
+  ]
+}

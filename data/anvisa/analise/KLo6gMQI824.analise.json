@@ -1,0 +1,175 @@
+{
+  "meta": {"video_id": "KLo6gMQI824", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:38); ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "7", "data": "2026-05-06", "formato": "presencial, transmitida ao vivo no YouTube",
+    "presidente_da_sessao": "Leandro Safatle (Diretor-Presidente)",
+    "diretores_presentes": ["Leandro Safatle", "Daniela Marreco", "Thiago Campos", "Marcelo Moreira", "Daniel Meirelles"],
+    "ausentes": [],
+    "observacoes": [
+      "7ª Reunião Ordinária Pública da Diretoria Colegiada de 2026; aberta às 10h29 e encerrada às 16h09 de 06/05/2026 (intervalo para almoço, retorno às 14h).",
+      "Item 2.1 (IN sobre IFAs agonistas de GLP-1 para manipulação magistral): voto do relator Daniel Meirelles lido, 11 manifestações orais, e pedido de vista por diretor não identificado na legenda; sem votação.",
+      "Itens 2.2 a 2.8 aprovados por unanimidade; item 4.3.2.1 retirado de pauta pela diretora Daniela Marreco; itens 3.5.1.1 (sigilo aprovado) e 3.5.2.1 julgados em sessão reservada ao final; demais itens por circuito deliberativo.",
+      "Presidente cita o diretor como Daniel Pereira na legenda; no config da agência o nome canônico é Daniel Meirelles."
+    ]
+  },
+  "itens": [
+    {
+      "id": "1.1", "ts": "1:18:52",
+      "processo": "", "interessado": "Quinta Diretoria / Gerência Geral de Monitoramento (GGMON), Rede Sentinela, Rede HU Brasil",
+      "assunto": "Informe sobre o plano de farmacovigilância ativa dos medicamentos agonistas de GLP-1",
+      "tema": ["farmacovigilância", "medicamentos agonistas de GLP-1 (semaglutida, tirzepatida)", "informe"],
+      "relator": "Thiago Campos", "resultado": "informe apresentado, sem deliberação",
+      "resumo_voto": "Thiago Campos apresentou plano de farmacovigilância ativa com hospitais da rede sentinela e rede HU Brasil, a partir de 2.965 notificações de eventos adversos entre 2018 e março de 2026; demais diretores parabenizaram a iniciativa.",
+      "votos": [
+        {"diretor": "Thiago Campos", "voto": "relator, apresenta o informe", "ts": "1:18:58", "justificativa": "limites das notificações passivas; farmacovigilância ativa com dados do mundo real para decisões regulatórias mais céleres e proporcionais", "confianca": "alta"},
+        {"diretor": "Leandro Safatle", "voto": "parabeniza o informe (sem votação)", "ts": "1:28:50", "justificativa": "plano integra o plano de ação do GLP-1 divulgado em 6 de abril; busca estruturada junto aos serviços de saúde", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.5.1.1 (sigilo)", "ts": "1:17:10",
+      "processo": "", "interessado": "recurso item 3.5.1.1 (partes não identificadas)",
+      "assunto": "Requerimento de sigilo para apreciação do item 3.5.1.1 (recurso), solicitado pelo diretor Marcelo Moreira",
+      "tema": ["recursos administrativos", "sigilo", "institucional"],
+      "relator": "Marcelo Moreira", "resultado": "sigilo aprovado por unanimidade; item julgado em sessão reservada",
+      "resumo_voto": "Marcelo Moreira propôs que o item 3.5.1.1 fosse apreciado em sessão sigilosa; os demais acompanharam.",
+      "votos": [
+        {"diretor": "Marcelo Moreira", "voto": "relator, propõe sigilo", "ts": "1:16:50", "confianca": "media"},
+        {"diretor": "Thiago Campos", "voto": "acompanha o relator", "ts": "1:17:15", "confianca": "alta"},
+        {"diretor": "Daniela Marreco", "voto": "acompanha o relator", "ts": "1:17:25", "confianca": "alta"},
+        {"diretor": "Daniel Meirelles", "voto": "acompanha o relator", "ts": "1:17:36", "confianca": "alta"},
+        {"diretor": "Leandro Safatle", "voto": "acompanha o relator, declara aprovado por unanimidade", "ts": "1:17:40", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2.1", "ts": "1:31:35",
+      "processo": "", "interessado": "GGFIS; importadores e farmácias de manipulação; Sindusfarma, Eli Lilly, Interfarma, ProGenéricos, Alanac, CFF, SBEM, SBD, Abifina, Anfarmag e outros",
+      "assunto": "Abertura de processo de regulação e instrução normativa sobre importação, qualificação de fornecedores, controle de qualidade, distribuição, farmacovigilância de preparações magistrais e IFAs agonistas de GLP-1 e coagonistas GLP-1/GIP (com dispensa de AIR e consulta pública por urgência sanitária)",
+      "tema": ["regulação normativa (instrução normativa)", "farmácia de manipulação / preparação magistral", "medicamentos agonistas de GLP-1 (semaglutida, tirzepatida)", "importação de IFA", "INCQS/Fiocruz", "dispensa de AIR e consulta pública"],
+      "relator": "Daniel Meirelles", "resultado": "pedido de vista (diretor não identificado na legenda); sem deliberação",
+      "resumo_voto": "Voto 120/2026: aprova abertura do processo com dispensa de AIR e CP (urgência), IN com avaliação prévia por lote pelo INCQS, CBPF e CBPDA, vigência em 30 dias e adequação em 180 dias, plano de implementação e de monitoramento, inclusão na agenda de ARR. Entidades pediram proibição da manipulação (indústria, sociedades médicas) ou criticaram as exigências (Anfarmag, CFF).",
+      "votos": [
+        {"diretor": "Daniel Meirelles", "voto": "relator, aprova (voto 120/2026)", "ts": "2:33:25", "justificativa": "risco sanitário concreto: 3.043 notificações (95,9% graves), 11 inspeções com 8 interdições, 1,3 milhão de unidades estéreis apreendidas, 120 kg de tirzepatida importados sob termo de guarda; princípio da precaução; nota técnica 200 insuficiente", "confianca": "media"},
+        {"diretor": "não identificado", "voto": "pede vista", "ts": "3:19:43", "justificativa": "matéria carece de aperfeiçoamento; ponto central é o rito do processo regulatório (dispensa de AIR/CP) e o prazo para entrada em vigor", "confianca": "baixa"},
+        {"diretor": "Leandro Safatle", "voto": "concede a vista", "ts": "3:19:55", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2.2", "ts": "4:23:14",
+      "processo": "", "interessado": "Interfarma; GGMED e GGBIO",
+      "assunto": "Abertura de processo e instrução normativa para alterar a IN 289/2024 (procedimento otimizado de análise com uso de avaliações de autoridade regulatória estrangeira equivalente, reliance) em registro e pós-registro de medicamentos, biológicos, vacinas e CADIFA",
+      "tema": ["regulação normativa (instrução normativa)", "reliance / confiança regulatória", "registro de medicamentos", "redução de filas", "dispensa de AIR e consulta pública"],
+      "relator": "Daniela Marreco", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Voto 123/2026: novos anexos em formato comparativo, prazo do art. 18 ampliado de 6 para 18 meses; relatório de diferenças só se houver diferença entre dossiês (ajuste após fala da Interfarma); dispensa de AIR e CP.",
+      "votos": [
+        {"diretor": "Daniela Marreco", "voto": "relatora, aprova (voto 123/2026)", "ts": "4:28:13", "justificativa": "aperfeiçoar o reliance, reduzir duplicidades e filas sem abrir mão do rigor técnico; mudanças procedimentais", "confianca": "alta"},
+        {"diretor": "Marcelo Moreira", "voto": "acompanha a relatora na íntegra", "ts": "4:34:20", "justificativa": "reliance ainda pouco explorado no mundo; avanço procedimental", "confianca": "alta"},
+        {"diretor": "Thiago Campos", "voto": "acompanha na íntegra o voto da relatora", "ts": "4:36:03", "justificativa": "aperfeiçoamentos pontuais, sem alterar a estrutura do modelo de reliance", "confianca": "alta"},
+        {"diretor": "Daniel Meirelles", "voto": "segue na íntegra o voto da relatora", "ts": "4:37:21", "confianca": "alta"},
+        {"diretor": "Leandro Safatle", "voto": "acompanha a relatora, declara aprovado por unanimidade", "ts": "4:38:30", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2.3", "ts": "4:39:05",
+      "processo": "", "interessado": "Sindusfarma, Farma Brasil, Interfarma, ProGenéricos, Alanac, Acessa, Sindifar-GO; GGMED e GGBIO",
+      "assunto": "Abertura de processo e RDC para alterar a RDC 997/2025 (medidas excepcionais para a fila de anuência em pesquisa clínica, registro e pós-registro): reduzir de 120 para 60 dias o prazo de cumprimento de exigências, até dezembro de 2026",
+      "tema": ["regulação normativa (RDC)", "registro de medicamentos", "redução de filas", "prazo de cumprimento de exigência", "dispensa de AIR e consulta pública"],
+      "relator": "Daniela Marreco", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Voto 126/2026: redução temporária do prazo para 60 dias; retirado o termo improrrogáveis e o dispositivo passa a art. 11A, conforme pedido do setor; Marcelo Moreira propôs monitoramento pela assessoria de planejamento visando alterar a RDC 204/2005.",
+      "votos": [
+        {"diretor": "Daniela Marreco", "voto": "relatora, aprova (voto 126/2026)", "ts": "4:58:41", "justificativa": "meta de reduzir o passivo de GGMED/GGBIO; medida temporária e excepcional; setor regulado amadureceu e deve responder mais rápido", "confianca": "alta"},
+        {"diretor": "Marcelo Moreira", "voto": "acompanha integralmente a relatora, com proposta de monitoramento", "ts": "5:03:56", "justificativa": "120 dias era prazo excessivo; teste até dezembro de 2026 para avaliar mudança permanente da RDC 204", "confianca": "alta"},
+        {"diretor": "Thiago Campos", "voto": "acompanha na íntegra o voto da relatora", "ts": "5:07:59", "justificativa": "fila é ordenação democrática; tempo de análise deve ser razoável; defende razoabilidade em casos justificados", "confianca": "alta"},
+        {"diretor": "Daniel Meirelles", "voto": "segue na íntegra o voto da relatora", "ts": "5:10:41", "justificativa": "esforço compartilhado; dossiê completo é analisado mais rápido", "confianca": "alta"},
+        {"diretor": "Leandro Safatle", "voto": "vota com a relatora, declara aprovado por unanimidade", "ts": "5:13:00", "justificativa": "responsabilidade compartilhada com o setor regulado; submeter processos completos", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2.4", "ts": "5:15:10",
+      "processo": "", "interessado": "Interfarma, Alanac, Abiquifi; Coordenação de registro de IFA (COIFA)",
+      "assunto": "Abertura de processo e instrução normativa para instituir o projeto piloto de avaliação técnica otimizada online (ATOL) de dossiês de IFA em petições de CADIFA",
+      "tema": ["regulação normativa (instrução normativa)", "CADIFA / insumo farmacêutico ativo", "projeto piloto", "redução de filas", "dispensa de AIR e consulta pública"],
+      "relator": "Daniela Marreco", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Voto 124/2026: piloto voluntário por convite, interação estruturada Anvisa e empresa; comunicação será feita com os detentores/solicitantes de CADIFA, não direto com fabricantes; possível ampliação a IFAs nacionais e de medicamentos novos se houver sucesso.",
+      "votos": [
+        {"diretor": "Daniela Marreco", "voto": "relatora, aprova (voto 124/2026)", "ts": "5:25:16", "justificativa": "reduzir idas e vindas processuais, tempo total e exigências sucessivas; adesão voluntária", "confianca": "alta"},
+        {"diretor": "Marcelo Moreira", "voto": "acompanha integralmente o voto da relatora", "ts": "5:29:49", "justificativa": "replica projeto exitoso da GGBIO; previsibilidade e segurança jurídica", "confianca": "alta"},
+        {"diretor": "Thiago Campos", "voto": "acompanha na íntegra o voto da relatora", "ts": "5:31:26", "justificativa": "modelo ágil sem perda de rigor técnico; critérios claros e isonomia", "confianca": "alta"},
+        {"diretor": "Daniel Meirelles", "voto": "segue na íntegra o voto da relatora", "ts": "5:32:28", "justificativa": "alinha eficiência da fila com segurança jurídica via norma", "confianca": "alta"},
+        {"diretor": "Leandro Safatle", "voto": "vota com a relatora, declara aprovado por unanimidade", "ts": "5:33:40", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2.5", "ts": "5:34:09",
+      "processo": "", "interessado": "Gerência Geral de Alimentos (GGALI); Mercosul",
+      "assunto": "Abertura de processo de regulação para revisar a norma sobre monômeros, substâncias iniciadoras e polímeros autorizados em embalagens e equipamentos plásticos em contato com alimentos (reciclagem avançada e retirada do bisfenol A da lista positiva)",
+      "tema": ["alimentos", "materiais em contato com alimentos", "bisfenol A", "harmonização Mercosul", "abertura de processo regulatório (consulta pública de 60 dias, dispensa de AIR)"],
+      "relator": "Daniela Marreco", "resultado": "aprovado por unanimidade; relatoria do processo sorteada para Thiago Campos",
+      "resumo_voto": "Voto 119/2026: consulta pública de 60 dias (prazo a ser definido pelo relator sorteado), dispensa de AIR por convergência Mercosul; permite substâncias de reciclagem avançada e prevê plano de adequação para retirar o BPA.",
+      "votos": [
+        {"diretor": "Daniela Marreco", "voto": "relatora, aprova (voto 119/2026)", "ts": "5:34:32", "justificativa": "evidências científicas recentes sobre BPA, economia circular e redução de barreiras técnicas no Mercosul", "confianca": "alta"},
+        {"diretor": "Marcelo Moreira", "voto": "acompanha a relatora", "ts": "5:38:13", "confianca": "alta"},
+        {"diretor": "Thiago Campos", "voto": "acompanha a relatora", "ts": "5:38:18", "confianca": "alta"},
+        {"diretor": "Daniel Meirelles", "voto": "acompanha a relatora", "ts": "5:38:24", "confianca": "alta"},
+        {"diretor": "Leandro Safatle", "voto": "acompanha a relatora, declara aprovado por unanimidade", "ts": "5:38:28", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2.6", "ts": "5:39:15",
+      "processo": "", "interessado": "GGBIO",
+      "assunto": "Instrução normativa para alterar a IN 408/2025, atualizando a composição das vacinas influenza sazonais (hemisfério norte 2026-2027; tetravalentes transitórias em 2026 e trivalentes a partir de 2027)",
+      "tema": ["vacinas", "influenza sazonal", "regulação normativa (instrução normativa)", "dispensa de AIR e consulta pública"],
+      "relator": "Daniela Marreco", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Voto 121/2026: incorpora a recomendação da OMS de 27/02/2026; vacinas do hemisfério norte destinadas à região Norte e às campanhas do PNI; sem inclusão da linhagem B/Yamagata; dispensa de AIR e CP.",
+      "votos": [
+        {"diretor": "Daniela Marreco", "voto": "relatora, aprova (voto 121/2026)", "ts": "5:39:34", "justificativa": "atualização técnica tempestiva alinhada à OMS e ao PNI; sazonalidade distinta na região Norte", "confianca": "alta"},
+        {"diretor": "Marcelo Moreira", "voto": "acompanha integralmente o voto da relatora", "ts": "5:48:15", "justificativa": "vacinas do hemisfério norte são exclusivas das campanhas do PNI", "confianca": "alta"},
+        {"diretor": "Thiago Campos", "voto": "acompanha na íntegra o voto da relatora", "ts": "5:51:15", "confianca": "alta"},
+        {"diretor": "Daniel Meirelles", "voto": "segue na íntegra o voto da relatoria", "ts": "5:52:34", "confianca": "alta"},
+        {"diretor": "Leandro Safatle", "voto": "vota pela aprovação, declara aprovado por unanimidade", "ts": "5:54:32", "justificativa": "manter o arcabouço atualizado e vacinas seguras, eficazes e alinhadas à OMS", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2.7", "ts": "5:54:45",
+      "processo": "SEI 25351.911351/2026-36 (conforme legenda, número incerto)", "interessado": "Farmacêutica Life Science (exportação de canabidiol), Abiquifi, Abifina, CFF",
+      "assunto": "Abertura de processo para alterar as RDC 1013/2026 e 1015/2026 e RDC de atualização do anexo I da Portaria SVS/MS 344/98: harmoniza com a nova norma de cannabis, inclui item 17 na lista E (exportação de insumos de cannabis com THC até 0,3%) e regra de transição para esgotar estoque",
+      "tema": ["cannabis medicinal", "portaria 344/98 (controlados)", "exportação de insumos", "regulação normativa (RDC)", "dispensa de AIR e consulta pública"],
+      "relator": "Thiago Campos", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Voto 97/2026 DIRE5: harmonização com a RDC 1015/2026 (em vigor desde 4 de maio), exportação de insumos derivados da planta sob controle sanitário, transição para produtos já fabricados com THC até 0,2% e embalagem tarja preta, dispensa de AIR e CP por simplificação.",
+      "votos": [
+        {"diretor": "Thiago Campos", "voto": "relator, aprova (voto 97/2026)", "ts": "6:07:31", "justificativa": "coerência normativa, segurança jurídica e continuidade do acesso dos pacientes", "confianca": "alta"},
+        {"diretor": "Marcelo Moreira", "voto": "acompanha o relator", "ts": "6:11:24", "confianca": "alta"},
+        {"diretor": "Daniela Marreco", "voto": "acompanha na íntegra o voto do relator", "ts": "6:11:40", "justificativa": "harmonização da 344 com a RDC 1015; incentivo às exportações", "confianca": "alta"},
+        {"diretor": "Leandro Safatle", "voto": "acompanha o relator, declara aprovado por unanimidade", "ts": "6:12:09", "justificativa": "exportação previsível, fomenta cadeias lícitas; transição evita desperdício e protege pacientes", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2.8", "ts": "6:14:25",
+      "processo": "", "interessado": "Gerência Geral de Toxicologia (GGTOX)",
+      "assunto": "Instrução normativa para alterar a IN 103/2021 (relação de ingredientes ativos de agrotóxicos, saneantes, desinfestantes e preservativos de madeira): inclusão da monografia do ingrediente ativo icafolina-metílica",
+      "tema": ["agrotóxicos", "toxicologia", "regulação normativa (instrução normativa)", "consulta pública 1383/2026"],
+      "relator": "Marcelo Moreira", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Voto 90/2026: inclusão da monografia; consulta pública sem contribuições, texto igual ao da CP 1383/2026.",
+      "votos": [
+        {"diretor": "Marcelo Moreira", "voto": "relator, aprova (voto 90/2026)", "ts": "6:15:12", "justificativa": "sem contribuições na consulta pública; texto idêntico ao submetido", "confianca": "alta"},
+        {"diretor": "Thiago Campos", "voto": "acompanha na íntegra o voto do relator", "ts": "6:17:20", "confianca": "alta"},
+        {"diretor": "Daniela Marreco", "voto": "acompanha na íntegra o voto do relator", "ts": "6:17:47", "confianca": "alta"},
+        {"diretor": "Leandro Safatle", "voto": "acompanha na íntegra o relator, declara aprovado por unanimidade", "ts": "6:17:58", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "4.3.2.1", "ts": "0:58:07", "retirado_por": "Daniela Marreco", "motivo": "retirado de pauta pela diretora na abertura; confirmado no encerramento (6:18)"},
+    {"id": "3.5.2.1", "ts": "1:20:00", "retirado_por": "", "motivo": "recurso com sigilo já aprovado na ROP 5 (01/04/2026); julgado em sessão reservada ao final da reunião, sem conteúdo na transmissão"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática: nomes, números e siglas podem estar errados (ex.: INCS/INCQS, Cadifa/CADIF, tirzepatida/tixepatida).",
+    "Presidente da sessão nomeado na abertura (Leandro Pinheiro Safatle); votos do presidente em itens aprovados com ts aproximados e confiança media.",
+    "A legenda traz o diretor Daniel Meirelles como Daniel Pereira; mapeado ao nome canônico do config (Daniel Meirelles).",
+    "Item 2.1: o diretor que pediu vista não é identificado na legenda (fala sem saudação nominal); registrado como não identificado.",
+    "Item 2.1: a legenda 'Daniela Pereira' no item 2.3 e 'Marcelo Medeiros' no item 2.6 são erros de transcrição para Daniel Meirelles e Marcelo Moreira.",
+    "No item 1.1 as falas de elogio de três diretores não são atribuídas individualmente pela legenda; só o encerramento do presidente foi registrado.",
+    "Nos itens 2.7 e 2.8 não há voto registrado de Daniel Meirelles na transmissão (possível saída antecipada); nos itens 2.5 a 2.8 votos de seguidores têm ts aproximados.",
+    "Itens 3.5.1.1 (sigiloso) e 3.5.2.1 foram julgados em sessão reservada sem transmissão; demais itens de circuito deliberativo não constam do vídeo.",
+    "Número do processo SEI do item 2.7 ilegível na legenda; demais itens sem número de processo citado."
+  ]
+}

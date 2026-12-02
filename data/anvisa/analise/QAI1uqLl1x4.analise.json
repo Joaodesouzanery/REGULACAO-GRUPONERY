@@ -1,0 +1,824 @@
+{
+ "meta": {
+  "video_id": "QAI1uqLl1x4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão pública começa ~0:17:50); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "5",
+  "data": "2026-04-01",
+  "formato": "presencial, transmitida ao vivo (sessão pública)",
+  "presidente_da_sessao": "Leandro Safatle (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Leandro Safatle",
+   "Daniel Meirelles",
+   "Daniela Marreco",
+   "Thiago Campos",
+   "Marcelo Moreira"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "5ª Reunião Ordinária Pública de 2026, aberta às 9h50 e encerrada às 13h52 de 01/04/2026.",
+   "Itens 2.1 a 2.11 deliberados em público; 3.1.10.1 a 3.1.10.4 (vista do relator) e 3.5.5.2 (vista de Thiago Campos) tiveram sustentação oral; demais itens do bloco 3 e 4 foram julgados em sessão reservada ou por circuito deliberativo (sem conteúdo na transmissão).",
+   "Retirados de pauta anunciados: item 3.3.3.1 (Daniela Marreco) e item 4.5.2.2 (Marcelo Moreira).",
+   "A legenda chama Daniel Meirelles de «Daniel Pereira» (nome completo Daniel Meirelles Fernandes Pereira) e grafa Safatle de várias formas."
+  ]
+ },
+ "itens": [
+  {
+   "id": "SIG-1",
+   "ts": "0:46:37",
+   "processo": "",
+   "interessado": "recorrentes diversas (itens 3.1.1.1, 3.1.4.1, 3.1.5.1, 3.1.7.1, 3.1.9.1 e 4.1.2.1)",
+   "assunto": "Requerimentos de sigilo de recorrentes nos itens 3.1.1.1, 3.1.4.1, 3.1.5.1, 3.1.7.1, 3.1.9.1 e 4.1.2.1 (apreciação em sessão reservada)",
+   "tema": [
+    "sigilo / sessão reservada",
+    "recursos administrativos"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "sigilo aceito por unanimidade",
+   "resumo_voto": "Relator aceita os requerimentos de sigilo apresentados pelas recorrentes.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, aceita o sigilo",
+     "ts": "0:46:37",
+     "justificativa": "aceita os requerimentos de sigilo apresentados pelas recorrentes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:47:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator (nestes itens)",
+     "ts": "0:49:47",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator (nestes itens)",
+     "ts": "0:49:57",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "segue o relator nos demais itens",
+     "ts": "0:50:23",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "SIG-2",
+   "ts": "0:47:28",
+   "processo": "",
+   "interessado": "Brainfarma Indústria Química e Farmacêutica S.A. (itens 3.1.10.1 a 3.1.10.4)",
+   "assunto": "Requerimentos de sigilo da recorrente Brainfarma nos itens 3.1.10.1 a 3.1.10.4 (restituição de taxa de fiscalização)",
+   "tema": [
+    "sigilo / sessão reservada",
+    "taxa de fiscalização de vigilância sanitária",
+    "recursos administrativos"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "sigilo rejeitado por maioria",
+   "resumo_voto": "Relator aceitava o sigilo; Thiago Campos divergiu (matéria tributária, sem dado sensível nem segredo industrial; primazia da publicidade) e foi seguido por Daniela Marreco e Daniel Meirelles.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, aceita o sigilo (vencido)",
+     "ts": "0:46:37",
+     "justificativa": "aceita os requerimentos de sigilo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:47:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "diverge: nega o sigilo",
+     "ts": "0:47:28",
+     "justificativa": "matéria estritamente tributária; art. 13 par. 2 do regimento só admite sigilo para intimidade, privacidade, dignidade; sem dados sensíveis nem segredo industrial; primazia da publicidade e excepcionalidade do sigilo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha a divergência de Thiago Campos",
+     "ts": "0:49:57",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o voto divergente de Thiago Campos",
+     "ts": "0:50:23",
+     "justificativa": "matéria de taxa de natureza tributária, sem questão pessoal que mereça sigilo",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "SIG-3",
+   "ts": "0:50:54",
+   "processo": "",
+   "interessado": "recorrente do item 3.2.2.1",
+   "assunto": "Requerimento de sigilo no item 3.2.2.1",
+   "tema": [
+    "sigilo / sessão reservada"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "sigilo aceito por unanimidade",
+   "resumo_voto": "Relator acata o sigilo; demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, pelo acatamento",
+     "ts": "0:51:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:51:49",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "0:51:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "0:52:01",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "0:52:03",
+     "justificativa": "declara aprovado por unanimidade",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "SIG-4",
+   "ts": "0:52:03",
+   "processo": "",
+   "interessado": "recorrente do item 3.4.2.2",
+   "assunto": "Requerimento de sigilo no item 3.4.2.2",
+   "tema": [
+    "sigilo / sessão reservada"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "sigilo aceito por unanimidade",
+   "resumo_voto": "Relator acata o sigilo; demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, acata o sigilo",
+     "ts": "0:52:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:52:27",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "0:52:33",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "0:52:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "0:52:50",
+     "justificativa": "declara aprovado por unanimidade",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "SIG-5",
+   "ts": "0:52:35",
+   "processo": "",
+   "interessado": "recorrentes dos itens 3.5.2.1, 3.5.2.2 e 3.5.5.1",
+   "assunto": "Requerimentos de sigilo nos itens 3.5.2.1, 3.5.2.2 e 3.5.5.1",
+   "tema": [
+    "sigilo / sessão reservada"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "sigilo aceito por unanimidade",
+   "resumo_voto": "Relator acata o sigilo; demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, acata o sigilo",
+     "ts": "0:53:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "0:53:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "0:53:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "0:53:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "0:53:22",
+     "justificativa": "declara aprovado por unanimidade",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "1:07:37",
+   "processo": "",
+   "interessado": "GGALI (Gerência Geral de Alimentos)",
+   "assunto": "Instrução normativa que altera a IN 28/2018 (listas de constituintes, limites de uso, alegações e rotulagem complementar de suplementos alimentares)",
+   "tema": [
+    "regulação normativa",
+    "suplementos alimentares",
+    "atualização periódica"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização periódica: cinco novos constituintes (óleo de amêndoa de baru, óleo de microalgas, açaí liofilizado, duas fontes de probióticos), uma associação probiótico e frutooligossacarídeo e seis novas alegações; dispensa de AIR e CP por baixo impacto.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "1:09:24",
+     "justificativa": "alterações consideradas seguras; reduzem barreiras técnicas e estimulam a inovação sem risco à saúde",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha a relatora",
+     "ts": "1:14:18",
+     "justificativa": "intervenção favorável ao setor produtivo e à população",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra o voto da relatora",
+     "ts": "1:14:49",
+     "justificativa": "respaldo em avaliações de segurança; mantém advertências; reduz barreiras e dá previsibilidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "segue na íntegra o voto da relatora",
+     "ts": "1:16:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora",
+     "ts": "1:16:12",
+     "justificativa": "atualização reafirma compromisso com ampliação do acesso a produtos seguros e eficazes",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "1:17:02",
+   "processo": "",
+   "interessado": "GGALI (Gerência Geral de Alimentos)",
+   "assunto": "Instrução normativa que altera a IN 211/2023 (aditivos alimentares e coadjuvantes de tecnologia): 11 substâncias, com prazo de 3 anos para adequação de rotulagem de INS 336 e INS 307",
+   "tema": [
+    "regulação normativa",
+    "aditivos alimentares",
+    "atualização periódica"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Autoriza ou estende uso de 9 aditivos e 2 coadjuvantes; ajustes editoriais de notas; prazo de 3 anos para escoamento de embalagens com a nova identificação de INS 336 e INS 307.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "1:17:26",
+     "justificativa": "atualização técnica de baixo impacto regulatório, com efeitos no cotidiano da população",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha a relatora",
+     "ts": "1:24:45",
+     "justificativa": "condução técnica responsável e diálogo com os atores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha, manifesta concordância",
+     "ts": "1:25:29",
+     "justificativa": "amplia alternativas tecnológicas com clareza e alinhamento internacional, sem prejuízo sanitário; prazo de rotulagem razoável",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "segue na íntegra o voto da relatora",
+     "ts": "1:26:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora",
+     "ts": "1:26:50",
+     "justificativa": "destaca articulação com o Ministério da Agricultura na avaliação da necessidade tecnológica",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "1:26:50",
+   "processo": "",
+   "interessado": "ACESA (Associação Brasileira da Indústria de Produtos para o Autocuidado em Saúde) e movimento Exige a Bula (sustentações orais)",
+   "assunto": "Abertura de processo e proposta de RDC que altera a RDC 768/2022 (rotulagem de medicamentos) para permitir figuras anatômicas na face frontal de embalagens de MIPs, com dispensa de AIR e CP",
+   "tema": [
+    "regulação normativa",
+    "rotulagem de medicamentos",
+    "medicamentos isentos de prescrição (MIP)",
+    "dispensa de AIR e consulta pública",
+    "manifestação oral"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ajuste pontual do art. 18 da RDC 768/2022: figuras anatômicas na face frontal de MIPs apenas para indicar local de ação ou modo de uso, sem prejudicar legibilidade nem induzir a erro. Exige a Bula criticou a dispensa de AIR e a exclusão do meio físico; a relatora disse que a proposta não trata de bula digital.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova a abertura e a minuta",
+     "ts": "1:35:25",
+     "justificativa": "benefícios das figuras anatômicas superam riscos (literatura e práticas internacionais); baixo impacto; tema já discutido na CP 815/2020",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:56:27",
+     "justificativa": "torna a informação mais acessível ao público leigo e reduz erros de uso",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra o voto da relatora",
+     "ts": "1:58:00",
+     "justificativa": "clareza de rotulagem e acesso a informação; relaciona a equidade; considera válidas as dispensas de AIR e CP",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:00:55",
+     "justificativa": "ajuste pontual sem novas obrigações ou custos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora",
+     "ts": "2:01:43",
+     "justificativa": "ressalta que a proposta não trata de bula digital; preserva salvaguardas de legibilidade",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "ts": "2:03:36",
+   "processo": "",
+   "interessado": "GGBIO (Gerência Geral de Produtos Biológicos, Radiofármacos, Sangue, Tecidos, Células, Órgãos e Terapia Avançada)",
+   "assunto": "Abertura de processo e instrução normativa que atualiza a lista de radiofármacos passíveis de dados de literatura (IN 81/2020, RDC 738/2022), de 33 para 57 produtos",
+   "tema": [
+    "regulação normativa",
+    "radiofármacos",
+    "registro de medicamentos",
+    "dispensa de AIR e CP"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Primeira atualização da IN 81/2020 após o fim do monopólio do IPEN (EC 118/2022): 12 medicamentos da consulta dirigida, 9 da pesquisa em agências estrangeiras e 3 ajustes de DCB; fomenta o registro de novos produtos.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "2:04:03",
+     "justificativa": "fomenta registro de novos medicamentos e acesso; baixo impacto, reduz exigências",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha a relatora",
+     "ts": "2:13:23",
+     "justificativa": "alternativa eficiente alinhada à segurança sanitária; mitiga risco de desabastecimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra o voto da relatora",
+     "ts": "2:16:34",
+     "justificativa": "corrige defasagem histórica; liga ao fim da RDC 567/2021 e ao modelo baseado em registro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "segue na íntegra o voto da relatora",
+     "ts": "2:20:16",
+     "justificativa": "cria oportunidade de acelerar registro e estimula entrada de novos agentes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora",
+     "ts": "2:21:38",
+     "justificativa": "complementa o informe sobre a RDC 567/2021 que perdeu efeitos em 31/03",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "ts": "2:23:29",
+   "processo": "",
+   "interessado": "COIFA / GGMED",
+   "assunto": "Abertura de processo e consulta pública (60 dias) de RDC que altera a RDC 359/2020 (dossiê e carta de adequação de insumo farmacêutico ativo, DIFA/CADIFA), com dispensa de AIR",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "insumo farmacêutico ativo (DIFA/CADIFA)",
+    "comércio internacional"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade (conforme declaração do presidente)",
+   "resumo_voto": "Atualiza guias ICH, torna facultativo o resumo geral da qualidade, racionaliza revisões e permite uso de uma CADIFA por outra; CP de 60 dias por impacto no comércio internacional. Relatoria da CP sorteada para Daniel Meirelles.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "2:24:02",
+     "justificativa": "ajustes pontuais que reduzem retrabalho e podem ajudar nas filas de análise",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha a relatora",
+     "ts": "2:35:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha a proposta de abertura da consulta pública",
+     "ts": "2:35:34",
+     "justificativa": "amplia participação de fabricantes de IFA, setor farmacêutico e especialistas; preocupações da instrução foram enfrentadas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora",
+     "ts": "2:36:47",
+     "justificativa": "eficiência e previsibilidade com alinhamento a práticas internacionais",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.7",
+   "ts": "2:38:38",
+   "processo": "",
+   "interessado": "SBMN (Sociedade Brasileira de Medicina Nuclear), IPEN, GGFIS e GGBIO",
+   "assunto": "Abertura de processo e instrução normativa que altera a IN 1/2014 para incluir isofenina e macroagregado de albumina sérica na lista de medicamentos de importação excepcional",
+   "tema": [
+    "regulação normativa",
+    "radiofármacos",
+    "importação excepcional",
+    "desabastecimento",
+    "dispensa de AIR e CP"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Resposta focalizada ao desabastecimento de dois radiofármacos do IPEN sem alternativa registrada, após o fim da RDC 567/2021; dispensa de AIR (Dec. 10.411) e de CP (art. 39 da Portaria 162/2021).",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, aprova",
+     "ts": "2:38:59",
+     "justificativa": "medida pontual e proporcional; exige acompanhamento do cenário pelas áreas técnicas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "2:54:21",
+     "justificativa": "desburocratiza a importação e assegura continuidade do abastecimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra o voto do relator",
+     "ts": "2:55:49",
+     "justificativa": "medidas conjuntas com a IN do item 2.5 garantem abastecimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "2:56:39",
+     "justificativa": "estratégia complementar para ampliar acesso a medicamentos essenciais indisponíveis",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.8",
+   "ts": "2:57:25",
+   "processo": "",
+   "interessado": "GPCON (Gerência de Produtos Controlados)",
+   "assunto": "RDC que atualiza o Anexo I da Portaria SVS/MS 344/1998: protodesnitazeno (F1), fenibut (F4), NMDMSB e desalquilgidazepam (F2)",
+   "tema": [
+    "regulação normativa",
+    "substâncias controladas (Portaria 344)",
+    "novas substâncias psicoativas",
+    "atualização periódica"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclusão nominal de quatro novas substâncias psicoativas identificadas via Sistema de Alerta Rápido e apreensões; sem uso terapêutico aprovado.",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, aprova",
+     "ts": "2:57:25",
+     "justificativa": "risco à saúde pública, sobretudo de jovens; apoio de laboratórios universitários e Polícia Federal",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "3:16:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra o voto do relator",
+     "ts": "3:16:59",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "3:17:21",
+     "justificativa": "revisão periódica acompanha evolução científica e perfis de uso e desvio",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.9",
+   "ts": "3:17:21",
+   "processo": "",
+   "interessado": "GGCOS (Gerência Geral de Cosméticos e Saneantes)",
+   "assunto": "Instrução normativa que altera a IN 103/2021 (monografias de ingredientes ativos de saneantes): Sophora flavescens e clotianidina",
+   "tema": [
+    "regulação normativa",
+    "saneantes / agrotóxicos",
+    "monografias de ingredientes ativos",
+    "atualização periódica"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Três pleitos deferidos e submetidos à CP 1350 (sete manifestações); a transflutrina já tinha sido aprovada ad referendum (IN 421).",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova",
+     "ts": "3:18:37",
+     "justificativa": "atualização técnica após consulta pública",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "3:22:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra o voto do relator",
+     "ts": "3:22:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "3:22:37",
+     "justificativa": "monografias fixam parâmetros de segurança de uso",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.10",
+   "ts": "3:22:37",
+   "processo": "",
+   "interessado": "GGALI (Gerência Geral de Alimentos)",
+   "assunto": "RDC e instrução normativa sobre silicones em contato com alimentos (internaliza a Resolução Mercosul 34/2025), com inclusão do tema na lista de atualização periódica",
+   "tema": [
+    "regulação normativa",
+    "materiais em contato com alimentos",
+    "silicone",
+    "Mercosul",
+    "atualização periódica"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Requisitos sanitários, listas positivas de substâncias e métodos analíticos para silicones; silicone responde por cerca de 1/3 das petições de novas substâncias em contato com alimentos; reduzirá petições individuais.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova as duas propostas e a inclusão em atualização periódica",
+     "ts": "3:23:00",
+     "justificativa": "setor aguarda definição desde 2017; simplifica atualizações",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra",
+     "ts": "3:35:18",
+     "justificativa": "voto rico e detalhado; tema de grande relevância",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra o voto do relator",
+     "ts": "3:35:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator, aprova também a atualização periódica",
+     "ts": "3:36:10",
+     "justificativa": "avanço regulatório, harmonização com o Mercosul e proteção ao público infantil",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.11",
+   "ts": "3:38:11",
+   "processo": "",
+   "interessado": "GGTOX (Gerência Geral de Toxicologia)",
+   "assunto": "Instrução normativa que altera a IN 103/2021: 21 monografias de ingredientes ativos de agrotóxicos, saneantes e preservativos de madeira",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos / saneantes",
+    "monografias de ingredientes ativos",
+    "atualização periódica"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização periódica de 21 monografias; uma contribuição recebida na CP, acatada pela área técnica.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova",
+     "ts": "3:38:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra o voto do relator",
+     "ts": "3:41:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra o relator",
+     "ts": "3:41:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "3:41:46",
+     "justificativa": "matéria técnica, rito estabelecido com participação social",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.1.10.1 a 3.1.10.4",
+   "ts": "3:42:26",
+   "processo": "expedientes 0286952, 0286841, 0287046 e outro (numeração incerta na legenda)",
+   "interessado": "Brainfarma Indústria Química e Farmacêutica S.A.",
+   "assunto": "Recursos administrativos (4 medicamentos: Vertigum, Bactrol, Diazep e Omesartana) contra o indeferimento de restituição de taxa de fiscalização (TFVS) após encerramento das petições de renovação pela RDC 731/2022",
+   "tema": [
+    "recursos administrativos",
+    "taxa de fiscalização de vigilância sanitária",
+    "restituição de taxa",
+    "registro de medicamentos",
+    "sustentação oral"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "vista pelo relator (julgamento adiado)",
+   "resumo_voto": "Relator vota por conhecer e negar provimento (início da análise caracteriza fato gerador, Parecer da Procuradoria); em seguida pede vista dos processos do bloco. Os demais diretores não votaram.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, voto por conhecer e negar provimento; ao final pede vista",
+     "ts": "3:46:35",
+     "justificativa": "a análise já iniciada configura exercício do poder de polícia e fato gerador, mesmo com mudança normativa posterior; pediu vista pela complexidade da matéria e pelos argumentos da sustentação",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.5.5.2",
+   "ts": "3:59:37",
+   "processo": "expediente 0289901/25-1",
+   "interessado": "Do Terra do Brasil Ltda.",
+   "assunto": "Recurso administrativo contra o cancelamento da notificação do cosmético Correct X Creme Essencial (alegação terapêutica); item transferido para a reunião pública a pedido da recorrente",
+   "tema": [
+    "recursos administrativos",
+    "cosméticos",
+    "notificação de cosméticos",
+    "alegação terapêutica",
+    "sustentação oral"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "pedido de vista por Thiago Campos (vista concedida)",
+   "resumo_voto": "Relator conhece e nega provimento: alegação de aliviar irritações da pele é terapêutica; reconhece que a Anvisa não fiscaliza site português, mas a rotulagem nacional basta. Thiago Campos pede vista.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "4:04:07",
+     "justificativa": "rotulagem nacional traz alegação terapêutica incompatível com cosmético e induz a erro (Lei 6.360, RDC 752/2022); acolhe só o argumento sobre site estrangeiro, sem alterar o mérito",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "pede vista",
+     "ts": "4:18:30",
+     "justificativa": "desconforto em votar sem análise mais criteriosa, com dois processos em sequência",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3.3.3.1",
+   "retirado_por": "Daniela Marreco",
+   "ts": "0:29:28"
+  },
+  {
+   "item": "4.5.2.2",
+   "retirado_por": "Marcelo Moreira",
+   "ts": "0:39:25"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processo e expedientes podem estar errados.",
+  "Diretor chamado de «Daniel Pereira» na legenda foi mapeado para Daniel Meirelles (Daniel Meirelles Fernandes Pereira, citado como relator no item 2.1).",
+  "Nos itens 2.6 a 2.11 a legenda não registra voto de Daniel Meirelles, embora o presidente declare unanimidade; o voto dele foi omitido, não inferido.",
+  "Os rótulos de falantes da transmissão são inferidos e pouco confiáveis; as atribuições de voto seguem a ordem de chamada do presidente.",
+  "O presidente da sessão (Leandro Safatle) é nomeado na abertura; seus votos como seguidor têm ts aproximado.",
+  "Itens sigilosos (3.1.1.1, 3.1.4.1, 3.1.5.1, 3.1.7.1, 3.1.9.1, 3.1.10.x em parte, 3.2.1/3.2.2.1, 3.4.2.2, 3.5.2.1, 3.5.2.2, 3.5.5.1, 4.1.2.1) foram julgados em sessão reservada; só os requerimentos de sigilo aparecem aqui (itens SIG-1 a SIG-5).",
+  "Demais itens das pautas 3 e 4 foram julgados por circuito deliberativo e não aparecem na transmissão.",
+  "No bloco de sigilo dos itens 3.1.10.x, a fala de Daniela Marreco é ambígua na legenda; resultado (rejeitado por maioria) e fala posterior indicam que acompanhou a divergência de Thiago Campos.",
+  "No item 2.4 o ts do voto de Thiago Campos é aproximado (dentro do bloco de 1:56:27)."
+ ]
+}

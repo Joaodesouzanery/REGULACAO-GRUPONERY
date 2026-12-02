@@ -1,0 +1,244 @@
+{
+  "meta": {"video_id": "PmWsThheccg", "fonte": "legenda automática do YouTube; falantes inferidos (rótulos {..} da legenda frequentemente trocados); ts = tempo do vídeo (sessão começa ~0:02:25); ts de votos de quem só acompanha ou pede vista são aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "948", "data": "2025-11-04", "formato": "presencial (sede da Anatel, Brasília)",
+    "presidente_da_sessao": "Baigorri (Diretor-Presidente)",
+    "diretores_presentes": ["Baigorri", "Vicente Aquino", "Alexandre Freire", "Edson Holanda", "Octavio Pieranti"],
+    "ausentes": [],
+    "observacoes": [
+      "Última reunião de Vicente Aquino (decano, fim do mandato em 04/11/2025), com homenagem e relatório de gestão entregue ao colegiado (3:34:43 a 4:37:09).",
+      "Primeira reunião presencial com os cinco conselheiros; Edson Holanda e Octavio Pieranti tomaram posse em set/2025.",
+      "A fala de abertura menciona reunião 947, mas o presidente corrige para 948 (4 de novembro de 2025).",
+      "Itens extrapauta: Alexandre Freire (balanço e white paper do combate à pirataria), Octavio Pieranti (GIRED, tomada de subsídios de conectividade em universidades) e Edson Holanda (GAIPE, CN Cyber, marketplaces).",
+      "Ata da 947ª reunião (03/10/2025) aprovada sem ressalvas (0:35:20).",
+      "Pauta: itens aprovados por unanimidade em bloco (itens 4, 6 a 8, 9 a 11, 13 a 16, 17 a 20, 21 a 26 e prorrogação de vista nº 8 de Holanda por 120 dias); item 12 (Alexandre Freire) retirado de pauta.",
+      "Dos itens destacados e em vista, nenhum foi concluído com votação final na sessão, exceto o pedido de vista nº 6 (Claro, aprovado). Todos os demais terminaram com novo pedido de vista.",
+      "Os vídeos de abertura (0:00 a 2:25) são institucionais (25 anos da Anatel), sem deliberação."
+    ]
+  },
+  "itens": [
+    {
+      "id": "EXTRA-1", "ts": "0:03:31",
+      "processo": "(extrapauta)", "interessado": "Anatel (plano de ação de combate à pirataria)",
+      "assunto": "Extrapauta de Alexandre Freire: relatório de 12 meses como patrocinador do combate à pirataria (nov/2024 a nov/2025) e apresentação do white paper de combate à pirataria; passagem do tema a Edson Holanda (marketplaces) e Octavio Pieranti (pirataria audiovisual)",
+      "tema": ["fiscalização e sanções", "produtos não homologados / pirataria", "marketplaces", "institucional"],
+      "relator": "Alexandre Freire", "resultado": "registro sem deliberação",
+      "resumo_voto": "13 grandes operações em 12 meses (com Receita Federal, portos, centros de distribuição de marketplaces); Regulatron (IA da própria agência) analisou mais de 23 mil anúncios, só 3.678 com código de homologação válido; acordo técnico com a Ancine (maio/2025); bloqueios de IPs e URLs; defende as medidas cautelares sobre exibição do código de homologação e afirma que as ações são baseadas em evidências da área técnica.",
+      "votos": [
+        {"diretor": "Alexandre Freire", "voto": "apresenta relatório e white paper (sem votação)", "ts": "0:03:31", "justificativa": "ações de fiscalização pautadas em evidências, alinhadas à superintendência e à presidência; competência da agência já chancelada pelo STF", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "elogia e encaminha registro de elogios nos assentamentos funcionais (sem votação)", "ts": "0:29:52", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "EXTRA-2", "ts": "0:30:41",
+      "processo": "(extrapauta)", "interessado": "Anatel (GIRED; tomada de subsídios 9/2025 sobre conectividade em universidades)",
+      "assunto": "Extrapauta de Octavio Pieranti: presidência do GIRED (redistribuição e digitalização de canais de TV e RTV) e tomada de subsídios sobre conectividade em universidades e institutos federais (contribuições até 10/11)",
+      "tema": ["radiodifusão", "conectividade", "institucional"],
+      "relator": "Octavio Pieranti", "resultado": "registro sem deliberação",
+      "resumo_voto": "Agradece a indicação para presidir o GIRED; cita TV 3.0, Brasil Digital e leilões reversos; divulga a tomada de subsídios para diagnóstico da conectividade em universidades.",
+      "votos": [
+        {"diretor": "Octavio Pieranti", "voto": "registro (sem votação)", "ts": "0:30:41", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "EXTRA-3", "ts": "0:32:44",
+      "processo": "(extrapauta)", "interessado": "Anatel (GAIPE, CN Cyber, marketplaces)",
+      "assunto": "Extrapauta de Edson Holanda: assunção do GAIPE e do CN Cyber; continuidade da atuação sobre marketplaces",
+      "tema": ["cibersegurança", "marketplaces", "produtos não homologados / pirataria", "institucional"],
+      "relator": "Edson Holanda", "resultado": "registro sem deliberação",
+      "resumo_voto": "Agradece a confiança do conselho; destaca desafios de interdependência físico-digital e déficit de mão de obra em cibersegurança; diz que debate sobre competência da agência sobre marketplaces em evento em Salvador teria surtido efeito em processo judicial do Mercado Livre.",
+      "votos": [
+        {"diretor": "Edson Holanda", "voto": "registro (sem votação)", "ts": "0:32:44", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "BLOCO-UNANIME", "ts": "0:36:34",
+      "processo": "(itens 4, 6 a 8, 9 a 11, 13 a 16, 17 a 20, 21 a 26 e vista nº 8)", "interessado": "diversos (não detalhados na sessão)",
+      "assunto": "Bloco de itens aprovados por unanimidade, sem destaque, incluindo a prorrogação por 120 dias do pedido de vista nº 8 de Edson Holanda",
+      "tema": ["bloco de itens sem destaque"],
+      "relator": "diversos (pautas de Vicente Aquino, Alexandre Freire, Octavio Pieranti e Edson Holanda)", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Itens anunciados pela secretária do Conselho; o conteúdo de cada um não foi lido na sessão. Item 12 retirado de pauta por Alexandre Freire.",
+      "votos": [
+        {"diretor": "Baigorri", "voto": "aprova (unanimidade)", "ts": "0:36:34", "confianca": "media"},
+        {"diretor": "Vicente Aquino", "voto": "aprova (unanimidade)", "ts": "0:36:34", "confianca": "media"},
+        {"diretor": "Alexandre Freire", "voto": "aprova (unanimidade)", "ts": "0:36:34", "confianca": "media"},
+        {"diretor": "Edson Holanda", "voto": "aprova (unanimidade)", "ts": "0:36:34", "confianca": "media"},
+        {"diretor": "Octavio Pieranti", "voto": "aprova (unanimidade)", "ts": "0:36:34", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "RASA", "ts": "0:37:11",
+      "processo": "(número não citado)", "interessado": "Anatel (Regulamento de Aplicação de Sanções Administrativas, Res. 589/2012)",
+      "assunto": "Alteração do RASA, aprovada na unanimidade, com comentários do relator Octavio Pieranti (versão anterior sob relatoria de Cristiana Camarate)",
+      "tema": ["regulação normativa", "fiscalização e sanções", "agenda regulatória"],
+      "relator": "Octavio Pieranti", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Fator de redução de 30% por não litigância para obrigação de fazer (multa segue em 25%); prazo para renúncia ao recurso; 30 dias para pagamento como prazo mínimo; metodologias de cálculo de multa aprovadas pelo Conselho com consulta pública prévia; preferência pela obrigação de fazer em segunda instância (desconto de 5%); clareza sobre trânsito em julgado administrativo.",
+      "votos": [
+        {"diretor": "Octavio Pieranti", "voto": "relator, aprova", "ts": "0:37:11", "justificativa": "atualizar o RASA diante do Regulamento de Fiscalização Regulatória de 2021, eliminar assimetrias de incentivo e dar eficiência processual", "confianca": "alta"},
+        {"diretor": "Alexandre Freire", "voto": "aprova, elogia o relator", "ts": "0:40:55", "justificativa": "elogia o diálogo e a transparência de Pieranti na construção do texto", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "aprova (unanimidade)", "ts": "0:42:44", "confianca": "media"},
+        {"diretor": "Vicente Aquino", "voto": "aprova (unanimidade)", "ts": "0:36:34", "confianca": "media"},
+        {"diretor": "Edson Holanda", "voto": "aprova (unanimidade)", "ts": "0:36:34", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "R1", "ts": "0:43:01",
+      "processo": "53500.608/2020 (número incompleto na legenda)", "interessado": "Telefônica Brasil S.A. e TIM S.A.",
+      "assunto": "Anuência prévia a aditivos dos contratos de compartilhamento de infraestrutura de acesso por radiofrequências (RAN sharing) entre TIM e Telefônica: contrato 2G e contrato 3G/4G",
+      "tema": ["compartilhamento de infraestrutura / RAN sharing", "competição", "anuência prévia", "edital do 5G", "espectro"],
+      "relator": "Vicente Aquino", "resultado": "pedido de vista (Edson Holanda)",
+      "resumo_voto": "Relator vota por anuir com condicionantes: 2G limitado a 2.049 municípios, vigência até 31/12/2030; 3G/4G limitado a 265 municípios de frente de expansão, vigência até 04/05/2030; vedação de novos acordos de RAN sharing nas faixas de 2,3 e 3,5 GHz em cidades até 100 mil habitantes até 31/12/2030; análise de 12 meses dos acordos anuídos desde 2013; envio ao CADE. Cita os riscos concorrenciais de poder de mercado, coordenação tácita e exclusão de entrantes.",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "relator, anui com condicionantes", "ts": "0:43:29", "justificativa": "ampliação expressiva do 3G/4G aumenta o poder de mercado das operadoras e reduz a contestabilidade; preservar entrantes do edital do 5G", "tom": "cauteloso", "confianca": "alta"},
+        {"diretor": "Edson Holanda", "voto": "pede vista", "ts": "0:57:08", "justificativa": "relevância do tema, que já passou pelo CADE; pretende retornar em breve com posição", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "R2", "ts": "0:57:23",
+      "processo": "53500.055615/2020 (legenda incerta)", "interessado": "Telcomp, Abramulti, Apronet, Internet Sul, Rede Telesul, NEO e Abrint",
+      "assunto": "Pedidos de reconsideração contra o Acórdão 247/2025, que aprovou a revisão do PGMC (Plano Geral de Metas de Competição)",
+      "tema": ["regulação normativa", "competição", "PGMC", "roaming nacional", "operadoras virtuais (MVNO)", "pequenos provedores", "recursos administrativos"],
+      "relator": "Vicente Aquino", "resultado": "pedido de vista (Alexandre Freire)",
+      "resumo_voto": "Relator conhece como reconsideração os pedidos das associações e dá provimento parcial apenas para dar proporcionalidade às sanções do roaming permanente (multa escalonada, rescisão só após 9 meses, banimento de 1 ano somente com concordância da Anatel); mantém a decisão de não impor assimetria a MVNO e exploração industrial de radiofrequência; determina monitoramento da SCP e oferta de referência de MVNO no sistema de ofertas de atacado em 30 dias.",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "relator, provimento parcial", "ts": "0:58:07", "justificativa": "sanções do roaming permanente devem ser progressivas e proporcionais; ausência de assimetria ex ante é mantida pela mínima intervenção e dados da superintendência de competição", "confianca": "alta"},
+        {"diretor": "Alexandre Freire", "voto": "pede vista", "ts": "1:22:55", "justificativa": "dúvidas pontuais sobre a gradação das sanções e os ciclos de 90 dias; compromete-se a devolver em dezembro, sem anunciar divergência", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "R3", "ts": "1:34:06",
+      "processo": "53500.047732/2024", "interessado": "Winit Telecom Ltda.",
+      "assunto": "Recurso contra o Despacho Decisório 23/2025 (SCO), que aplicou advertência por descumprimento do item 10.1 do anexo 4 do edital do 5G (Edital 1/2021) e determinou notificar a seguradora sobre expectativa de sinistro da apólice",
+      "tema": ["edital do 5G", "fiscalização e sanções", "garantias / seguro", "renúncia de outorga", "recursos administrativos"],
+      "relator": "Vicente Aquino", "resultado": "pedido de vista (Edson Holanda)",
+      "resumo_voto": "Relator nega provimento ao recurso e reforma de ofício a decisão para restringir a notificação da seguradora aos compromissos de abrangência não cumpridos até 31/12/2023; considera que a renúncia (22/12/2023) não exime obrigações nem garante restituição integral da garantia; cita o precedente Neco e o edital dos 700 MHz.",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "relator, nega provimento e reforma de ofício", "ts": "1:34:06", "justificativa": "execução de garantia é salvaguarda do interesse público; renúncia produz efeitos só a partir de sua formalização; concorda parcialmente com a Procuradoria", "confianca": "alta"},
+        {"diretor": "Edson Holanda", "voto": "pede vista", "ts": "1:55:45", "justificativa": "tem mais dúvidas do que certezas; distinção entre cumprimento material e formal; receio de nulidade e judicialização; pode ajustar ou divergir", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "R5", "ts": "1:57:13",
+      "processo": "53500.002822/2019 (legenda incerta)", "interessado": "Telefônica Brasil S.A.",
+      "assunto": "Recurso contra o Despacho Decisório 55/2024 (SCO), que aplicou advertência e multa por descumprimento do RGC (Regulamento Geral de Direitos do Consumidor) e do CDC",
+      "tema": ["direitos do consumidor", "RGC", "fiscalização e sanções", "ressarcimento em dobro", "recursos administrativos"],
+      "relator": "Vicente Aquino", "resultado": "pedido de vista (Octavio Pieranti)",
+      "resumo_voto": "Provimento parcial: descaracteriza infração ao art. 81 caput; aglutina infrações aos §§ 1º e 2º do art. 81; afasta natureza sistêmica; reduz o universo de usuários; rejeita agravar a multa proposta pela área técnica (vantagem auferida ainda não apurada, PAC sobrestado); fixa a multa em R$ 19.637.204,63 (valor conforme legenda).",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "relator, provimento parcial", "ts": "1:57:52", "justificativa": "descaracteriza uma infração por falta de materialidade, saneia duplicidades nos registros e rejeita a tese de máfé como requisito do ressarcimento em dobro", "confianca": "alta"},
+        {"diretor": "Octavio Pieranti", "voto": "pede vista", "ts": "2:09:25", "justificativa": "quer examinar alguns pontos específicos; compromete-se a trazer em breve", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "PV1", "ts": "2:09:44",
+      "processo": "53500.003992/2017 (legenda incerta)", "interessado": "MCI Televisão S.A.",
+      "assunto": "Pedido de anulação do Ato 6751/2018 (SOR) que fixou o preço público (PPDUR) pela prorrogação do direito de uso de radiofrequências associado à TV por assinatura (adaptação para SEAC); prazo prescricional de 5 ou 10 anos (julgado em conjunto com PV2)",
+      "tema": ["preço público pelo direito de uso de radiofrequência (PPDUR)", "prescrição", "TV por assinatura / SEAC", "anulação de ato administrativo"],
+      "relator": "Octavio Pieranti", "resultado": "pedido de vista (Alexandre Freire)",
+      "resumo_voto": "Relator (voto anterior, segundo o relato do vistor) negou provimento por entender de 10 anos o prazo prescricional (relação contratual). Vicente Aquino, em voto-vista, diverge: PPDUR é receita pública não tributária vinculada ao Fistel, prazo de 5 anos (Decreto 20.910/1932); acolhe a prescrição e anula os atos.",
+      "votos": [
+        {"diretor": "Octavio Pieranti", "voto": "relator, nega provimento ao pedido de anulação (voto anterior)", "ts": "2:10:57", "justificativa": "PPDUR decorre de relação contratual, sujeito a prescrição decenal; não transcorreram 10 anos entre 2010 e 2018", "confianca": "media"},
+        {"diretor": "Vicente Aquino", "voto": "voto-vista: diverge, acolhe a prescrição quinquenal e anula os atos", "ts": "2:10:57", "justificativa": "receita pública não tributária vinculada ao Fistel, regida por direito público; jurisprudência do STJ e do TRF-2; segurança jurídica", "tom": "técnico, deferente aos relatores", "confianca": "alta"},
+        {"diretor": "Alexandre Freire", "voto": "pede vista", "ts": "2:18:30", "justificativa": "diante de três argumentações poderosas, duas alinhadas e uma divergência inaugurada por Vicente", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "PV2", "ts": "2:09:44",
+      "processo": "(número incerto na legenda)", "interessado": "MCI TV do Brasil Ltda.",
+      "assunto": "Pedido de anulação do Ato 6756/2018 (SOR), mesma controvérsia de PV1 (prazo prescricional do PPDUR); relatoria originária de Cristiana Camarate (já fora do cargo)",
+      "tema": ["preço público pelo direito de uso de radiofrequência (PPDUR)", "prescrição", "TV por assinatura / SEAC", "anulação de ato administrativo"],
+      "relator": "Cristiana Camarate", "resultado": "pedido de vista (Alexandre Freire)",
+      "resumo_voto": "Mesma estrutura de PV1: a relatora originária negou provimento (prazo decenal); Vicente Aquino diverge pela prescrição quinquenal; Freire pede vista dos dois processos.",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "voto-vista: diverge, acolhe a prescrição quinquenal e anula o ato", "ts": "2:10:57", "justificativa": "idem PV1: receita pública não tributária, Decreto 20.910/1932", "confianca": "alta"},
+        {"diretor": "Alexandre Freire", "voto": "pede vista", "ts": "2:18:30", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "PV3", "ts": "2:18:30",
+      "processo": "53500.094512/2024 (legenda incerta)", "interessado": "Vital Rede Neutra de Telecomunicações S.A.",
+      "assunto": "Recurso contra o Despacho Decisório 13/2024, que aprovou o Manual de Acompanhamento e Fiscalização (MAF) dos compromissos do termo de autocomposição para adaptação das concessões de STFC para autorização: panorama inicial do compromisso e uso de recursos de terceiros (data centers e cabos submarinos)",
+      "tema": ["autocomposição / solução consensual (TCU)", "adaptação de concessão STFC", "data centers", "cabos submarinos", "fiscalização de compromissos", "recursos administrativos"],
+      "relator": "Vicente Aquino", "resultado": "pedido de vista (Edson Holanda)",
+      "resumo_voto": "Voto-vista de Alexandre Freire diverge em dois pontos; o relator acolhe ambos: (1) retirar do item 11.2 do MAF a ressalva para infraestruturas inexistentes (comprovação negativa inviável); (2) admitir recursos de terceiros também para data centers. Pieranti acompanha o primeiro ponto e diverge do segundo (silêncio do termo seria vedação). Holanda pede vista antes da votação dos quesitos.",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "relator, reajusta o voto para acolher as duas divergências de Freire", "ts": "2:40:54", "justificativa": "confia na razoabilidade da fiscalização quanto à prova impossível; ausência de vedação explícita no termo permite recursos de terceiros em data centers", "confianca": "alta"},
+        {"diretor": "Alexandre Freire", "voto": "voto-vista: diverge pontualmente (retirar ressalva do 11.2; permitir capital de terceiros em data centers) e acompanha o relator nos demais pontos (~95%)", "ts": "2:19:30", "justificativa": "projetos greenfield; o panorama inicial verifica inexistência de infraestrutura prévia; a cláusula 8.3 do termo e a flexibilidade para SPEs admitem capital de terceiros; vedar só para data centers seria assimétrico", "tom": "construtivo, dialoga com o relator", "confianca": "alta"},
+        {"diretor": "Octavio Pieranti", "voto": "acompanha a retirada da ressalva (11.2) e diverge quanto a recursos de terceiros em data centers", "ts": "2:44:00", "justificativa": "termo permite capital de terceiros expressamente para cabos submarinos mas não para data centers; silêncio não significa concordância, mas vedação", "confianca": "media"},
+        {"diretor": "Edson Holanda", "voto": "pede vista", "ts": "2:51:14", "justificativa": "dúvida se a Anatel não estaria também inovando em relação ao termo do TCU e se o fórum competente não seria o TCU; execução dos compromissos não é suspensa; Freire não se opõe à vista", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "PV4", "ts": "2:53:55",
+      "processo": "(PADO, número incerto na legenda)", "interessado": "TIM S.A. (legenda: Tinsa/TIM)",
+      "assunto": "Recurso contra o Despacho Decisório 428/2022 (SCO), multa por descumprimento do RGC: cobranças indevidas por conexões 4G involuntárias no plano Pague quando usar (julgado em conjunto com PV5)",
+      "tema": ["direitos do consumidor", "RGC", "fiscalização e sanções", "culpa exclusiva de terceiros", "obrigação de fazer (conversão de multa)", "recursos administrativos"],
+      "relator": "Alexandre Freire", "resultado": "pedido de vista (Edson Holanda)",
+      "resumo_voto": "Relator (voto anterior) deu provimento e descaracterizou as infrações por culpa exclusiva de terceiros (fabricantes). Vistor Pieranti diverge: responsabilidade objetiva da prestadora, inércia de mais de 1.850 dias, receita indevida estimada em mais de R$ 60 milhões; nega a excludente, descaracteriza de ofício infração ao art. 3º, refaz parâmetros do art. 85, fixa multas de R$ 10.33x.316,39 e R$ 8.471.821,82 (valores conforme legenda), converte em obrigação de fazer (conectividade de universidades, alternativamente cobertura 4G até fev/2026) e manda apurar petição com inciso de lei inexistente.",
+      "votos": [
+        {"diretor": "Alexandre Freire", "voto": "relator, dá provimento e descaracteriza as infrações (voto da reunião 947)", "ts": "2:53:55", "justificativa": "falha decorreria de vício oculto/característica inerente do aparelho e da tecnologia 4G, responsabilidade primária do fabricante", "confianca": "media"},
+        {"diretor": "Octavio Pieranti", "voto": "voto-vista: diverge, nega a culpa exclusiva de terceiros, reforma multa e converte em obrigação de fazer", "ts": "2:54:30", "justificativa": "TIM sabia do problema desde 2014, não alertou consumidores, franquia livre de 50 KB insuficiente; só em dez/2019 resolveu; responsabilidade objetiva", "tom": "firme", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "acompanha integralmente o relator", "ts": "3:11:54", "justificativa": "o precedente invocado por Pieranti (Vivo internet diária) não tem fundamentos jurídicos nem fatos coincidentes", "confianca": "alta"},
+        {"diretor": "Edson Holanda", "voto": "pede vista", "ts": "3:15:03", "justificativa": "separar penalização de ressarcimento, que teriam nexos causais distintos; pode aderir a qualquer dos votos", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "PV5", "ts": "2:53:55",
+      "processo": "(PADO, número incerto na legenda)", "interessado": "TIM S.A.",
+      "assunto": "Recurso contra o Despacho Decisório 291/2025 (SCO), multa por descumprimento do RGC: mesmo tema de PV4 (conexões 4G involuntárias, Pague quando usar)",
+      "tema": ["direitos do consumidor", "RGC", "fiscalização e sanções", "culpa exclusiva de terceiros", "obrigação de fazer (conversão de multa)", "recursos administrativos"],
+      "relator": "Alexandre Freire", "resultado": "pedido de vista (Edson Holanda)",
+      "resumo_voto": "Idem PV4; o voto-vista de Pieranti propõe, para este processo, multa de R$ 8.471.821,82 (conforme legenda) e conversão em obrigação de fazer.",
+      "votos": [
+        {"diretor": "Alexandre Freire", "voto": "relator, dá provimento (voto da reunião 947)", "ts": "2:53:55", "confianca": "media"},
+        {"diretor": "Octavio Pieranti", "voto": "voto-vista: diverge, reforma multa e converte em obrigação de fazer", "ts": "2:54:30", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "acompanha integralmente o relator", "ts": "3:11:54", "confianca": "alta"},
+        {"diretor": "Edson Holanda", "voto": "pede vista", "ts": "3:15:03", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "PV6", "ts": "3:16:23",
+      "processo": "53500.009253/2023 (legenda)", "interessado": "Claro S.A.",
+      "assunto": "Recurso contra o Despacho Decisório 161/2024 (SCO), sanção por descumprimento do Regulamento de Gestão da Qualidade do SMP (RGQ)",
+      "tema": ["qualidade do serviço móvel", "fiscalização e sanções", "recursos administrativos"],
+      "relator": "Vicente Aquino", "resultado": "aprovado por unanimidade: provimento parcial, reforma de ofício da decisão da SCO e ratificação do valor da multa",
+      "resumo_voto": "Edson Holanda, que havia pedido vista, adere integralmente ao relator; demais mantêm os votos anteriores.",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "relator, provimento parcial", "ts": "3:16:23", "confianca": "media"},
+        {"diretor": "Edson Holanda", "voto": "voto-vista: adere integralmente ao relator", "ts": "3:16:23", "justificativa": "para ser objetivo, já avançada a hora", "confianca": "alta"},
+        {"diretor": "Octavio Pieranti", "voto": "mantém o voto (acompanha o relator)", "ts": "3:17:08", "confianca": "media"},
+        {"diretor": "Alexandre Freire", "voto": "mantém o voto (acompanha o relator)", "ts": "3:17:28", "confianca": "media"},
+        {"diretor": "Baigorri", "voto": "acompanha o relator", "ts": "3:17:34", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "PV7", "ts": "3:17:50",
+      "processo": "53500.052227/2019 (legenda incerta)", "interessado": "Claro S.A.",
+      "assunto": "Recurso contra o Despacho Decisório 131/2023 (SCO): advertência e multa de R$ 27.902.524,34 por descumprimento do RGC (art. 64 caput e parágrafo único: cobrança de serviços de valor adicionado sem autorização do consumidor)",
+      "tema": ["direitos do consumidor", "RGC", "fiscalização e sanções", "serviço de valor adicionado", "concurso de infrações (bis in idem)", "recursos administrativos"],
+      "relator": "Vicente Aquino", "resultado": "pedido de vista (Octavio Pieranti)",
+      "resumo_voto": "Relator mantém duas infrações autônomas (caput e parágrafo único do art. 64) e corrige erro material na multa (R$ 8.671.320,49, no lugar de R$ 8.803.107,48). Vistor Holanda diverge: infração única, parágrafo é instrumental (ônus da prova); propõe multa de R$ 8.659.209,31. Freire acompanha o relator pela segurança jurídica e respeito aos precedentes; Pieranti pede vista.",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "relator, mantém o voto (duas infrações) com retificação material da multa", "ts": "3:24:43", "justificativa": "independência entre o caput e o parágrafo único; alinhado à jurisprudência (processo de 2018 e reunião 945)", "confianca": "alta"},
+        {"diretor": "Edson Holanda", "voto": "voto-vista: diverge, infração única (aglutina caput e parágrafo único)", "ts": "3:18:21", "justificativa": "parágrafo único é regra procedimental acessória; técnica legislativa; razoabilidade, proporcionalidade e vedação ao bis in idem", "confianca": "alta"},
+        {"diretor": "Alexandre Freire", "voto": "acompanha o relator, de espírito livre para evolução futura", "ts": "3:24:43", "justificativa": "respeito aos precedentes da agência e segurança jurídica; mudança de entendimento exige razões jurídicas e fáticas e método", "confianca": "alta"},
+        {"diretor": "Octavio Pieranti", "voto": "pede vista", "ts": "3:29:28", "justificativa": "quer entender melhor a tese de Holanda; vê tendência à unidade de infração quando o parágrafo é instrumental e busca entendimento unânime; cederia se vencido", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "sem voto formal; opina que no art. 64 parece tratar-se da mesma infração, sem tese geral sobre caputs e parágrafos", "ts": "3:31:45", "justificativa": "avaliar caso a caso; não se pode penalizar duas vezes um dever instrumental", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "12", "processo": "(não citado)", "motivo": "retirado de pauta pelo gabinete de Alexandre Freire; segundo Edson Holanda (3:29:52) tratava da aglutinação de caput e inciso do art. 38 do RGC, mesma tese discutida em PV7"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática: rótulos de falantes {..} estão frequentemente trocados e nomes saem deformados (Baigorre, Pierante, Tinsa, Natel, Hanhar/Rancher etc.). Atribuição dos votos feita pelo contexto (quem relata, quem pede vista).",
+    "Presidente da sessão (Baigorri) não é nomeado como tal pela legenda; identificado pelo contexto e por mandatos.json (Diretor-Presidente desde 13/04/2022). Seus votos têm confiança media quando inferidos.",
+    "Números de processos e valores de multa saem truncados ou distorcidos na legenda (R1, R2, R5, PV1, PV2, PV3, PV4, PV5, PV7); os marcados como incertos não foram conferidos.",
+    "Itens do bloco unânime (4, 6 a 8, 9 a 11, 13 a 16, 17 a 20, 21 a 26) não foram lidos na sessão; o RASA é identificado pelo comentário de Pieranti, mas o número do item não é dito.",
+    "Estrutura em item/relatoria: a secretária anuncia pauta por conselheiro (relatorias 1, 2, 3, 5), pedidos de vista numerados (1 a 8). Os ids R1.. e PV1.. seguem essa numeração da sessão.",
+    "Cristiana Camarate (relatora originária de PV2) e outros ex-conselheiros são citados, mas não estavam presentes; não tiveram voto na sessão.",
+    "Vicente Aquino aparece como último a votar em alguns itens por ordem de antiguidade; ts de quem apenas mantém voto são aproximados.",
+    "A legenda do segmento em 2:18:30 funde o relatório inicial de Vicente (PV3) com o voto-vista de Freire; o ts 2:19:30 do voto de Freire é aproximado.",
+    "Os ts de início de fala de Pieranti em PV3 (2:44:00) e PV4 (2:54:30) são aproximados, pois a legenda os insere dentro de segmentos longos."
+  ]
+}
