@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "video_id": "_T6lVoL2fSI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "815",
+  "data": "2021-02-08",
+  "formato": "presencial/videoconferência",
+  "presidente_da_sessao": "Christianne Dias (Diretora-Presidente)",
+  "diretores_presentes": [
+   "Christianne Dias",
+   "Vitor Saback",
+   "Oscar Cordeiro",
+   "Ricardo Andrade"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião deliberativa; aprovada a ata anterior; comunicados do diretor Oscar Cordeiro (municípios do PISF, prazos do Relatório de Segurança de Barragens); sem itens extrapauta; encerrada após o item único.",
+   "Presidente não nomeada na legenda: inferida como Christianne Dias (Diretora-Presidente em mandatos.json)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:04:50",
+   "processo": "2643/2018",
+   "interessado": "Rio Paranapanema Energia S.A. (grupo CTG Brasil)",
+   "assunto": "Pedido de outorga de direito de uso de recursos hídricos para o aproveitamento hidrelétrico UHE Jurumirim, rio Paranapanema (SP)",
+   "tema": [
+    "outorga de direito de uso de recursos hídricos",
+    "aproveitamento hidrelétrico",
+    "rio Paranapanema",
+    "usos múltiplos da água"
+   ],
+   "relator": "Vitor Saback",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Outorga deferida com base nas manifestações favoráveis das superintendências técnicas (SOE, SPR, SRE); procedimento compatível com o adotado para Salto Grande e Xavantes.",
+   "votos": [
+    {
+     "diretor": "Vitor Saback",
+     "voto": "relator, aprova",
+     "ts": "0:15:00",
+     "justificativa": "Com fundamento nas manifestações das áreas técnicas competentes, favorável à aprovação da proposta de outorga.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Oscar Cordeiro",
+     "voto": "acompanha o relator",
+     "ts": "0:15:24",
+     "justificativa": "Acompanha o relator; destacou antes os usos múltiplos da água e a possibilidade futura de abastecimento da região metropolitana de São Paulo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Andrade",
+     "voto": "acompanha o relator",
+     "ts": "0:15:28",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Christianne Dias",
+     "voto": "acompanha o relator",
+     "ts": "0:15:35",
+     "justificativa": "Declarou o resultado por unanimidade; voto inferido como presidente da sessão.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com nomes e números imprecisos (siglas das superintendências e nome do relator Saback incertos).",
+  "Só há um marcador de tempo no texto preparado; ts dos votos aproximados a partir de transcricoes/_T6lVoL2fSI.json.",
+  "Voto do relator e do presidente inferidos; presidente não nomeada na legenda."
+ ]
+}

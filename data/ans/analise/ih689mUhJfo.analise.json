@@ -1,0 +1,104 @@
+{
+ "meta": {"video_id": "ih689mUhJfo", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "634", "data": "2026-03-14", "formato": "presencial/híbrida (ordinária)",
+  "presidente_da_sessao": "Wadih Damous (Diretor-Presidente)",
+  "diretores_presentes": ["Wadih Damous", "Eliane Medeiros", "Jorge Aquino", "Lenise Secchin", "Carla Soares"],
+  "ausentes": [],
+  "observacoes": ["Reunião ordinária 634 da Diretoria Colegiada; homenagens ao Dia do Consumidor e ao Dia da Mulher no início.", "9 itens (2 informes), todos aprovados por unanimidade; o item 6 foi lido em conjunto com o 5."]
+ },
+ "itens": [
+  {"id": "1", "ts": "0:07:27", "processo": "", "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação das atas da 3ª extraordinária (13/02/2026), da 633ª ordinária (23/02/2026) e da 4ª extraordinária (03/03/2026)",
+   "tema": ["institucional", "atas"], "relator": "Wadih Damous", "resultado": "aprovado por unanimidade, com retificação",
+   "resumo_voto": "Eliane Medeiros pediu que a ata da 4ª extraordinária espelhasse a redação da portaria do DOU de 06/03 (flexibilização restrita a operadoras com sede em Juiz de Fora/MG e Matias Barbosa/MG, sem afastar deveres assistenciais de urgência e emergência). Retificação acolhida.",
+   "votos": [
+    {"diretor": "Eliane Medeiros", "voto": "propõe retificação da ata", "ts": "0:08:36", "justificativa": "alinhar a ata à portaria publicada no DOU", "confianca": "media"},
+    {"diretor": "Wadih Damous", "voto": "aprova atas com alterações", "ts": "0:20:45", "confianca": "media"}
+   ]},
+  {"id": "2", "ts": "0:21:28", "processo": "33910.060457/2025-26", "interessado": "DIFIS",
+   "assunto": "Informe: divulgação das metas de excelência e de redução do IGR trimestral, 2º ciclo avaliativo da RN 623/2024",
+   "tema": ["fiscalização e sanções", "IGR", "regulação normativa"], "relator": "Eliane Medeiros", "resultado": "informe, sem deliberação",
+   "resumo_voto": "Média do IGR no 4º trimestre de 2025: 47,97 (médico-hospitalares) e 0,90 (odontológicas); meta de excelência até 2,4 e 0,6; inaugura-se a meta de redução e a possibilidade de circunstâncias agravantes.",
+   "votos": []},
+  {"id": "3", "ts": "0:26:02", "processo": "33910.008275/2020-44 (conforme legenda; numeração incerta)", "interessado": "Grupo Hapvida",
+   "assunto": "Informe: indeferimento do pedido de desistência do pleito de reconsideração do grupo Hapvida (programa Desenrola, demonstrações contábeis de 2024)",
+   "tema": ["recursos administrativos", "regime econômico-financeiro"], "relator": "não identificado (DIDES)", "resultado": "informe, sem deliberação",
+   "resumo_voto": "Desistência apresentada tardiamente, durante o julgamento; Procuradoria concluiu pela extemporaneidade e interesse público no prosseguimento; DIDES não acolhe.",
+   "votos": []},
+  {"id": "4", "ts": "0:29:00", "processo": "33910.000171/2025-91 (conforme legenda)", "interessado": "DIDES",
+   "assunto": "Relatório de ARR, dispensa de AIR e abertura de consulta pública para unificar as regras de contratualização operadoras-prestadores (substitui RNs 503 e 512)",
+   "tema": ["regulação normativa", "consulta pública", "contratualização operadoras e prestadores", "ARR/AIR"], "relator": "Wadih Damous (DIDES, inferido)", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Contrato eletrônico, inclusão/exclusão de planos, indicadores de qualidade, valores em moeda nacional, transparência no reajuste e autocomposição. Eliane pediu que DIFIS e DIRES conversem em paralelo por convergência com a RN 623; acolhido.",
+   "votos": [
+    {"diretor": "Wadih Damous", "voto": "relator, aprova", "ts": "0:34:23", "justificativa": "proposição atualiza norma de mais de 10 anos", "confianca": "media"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha integralmente, com observação", "ts": "0:34:47", "justificativa": "DIFIS e DIPRO devem alinhar com a consulta pública por questões convergentes à RN 623", "confianca": "alta"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:35:07", "confianca": "alta"},
+    {"diretor": "Lenise Secchin", "voto": "acompanha o relator", "ts": "0:35:13", "justificativa": "norma precisava ser revisada; DIPRO disponível para contribuir", "confianca": "alta"},
+    {"diretor": "Carla Soares", "voto": "acompanha o relator", "ts": "0:35:36", "confianca": "alta"}
+   ]},
+  {"id": "5", "ts": "0:35:43", "processo": "33902.096580/2017-74", "interessado": "Defensoria Pública do Estado de Alagoas",
+   "assunto": "Acordo de cooperação técnica ANS e Defensoria Pública de Alagoas (programa Parceiros da Cidadania), 36 meses, sem repasse de recursos",
+   "tema": ["acordo de cooperação técnica", "institucional"], "relator": "Eliane Medeiros", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Parecer da Procuradoria sem óbice jurídico; vigência de 36 meses; sem transferência financeira.",
+   "votos": [
+    {"diretor": "Eliane Medeiros", "voto": "relatora, aprova", "ts": "0:36:45", "confianca": "alta"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha a relatora", "ts": "0:38:17", "confianca": "alta"},
+    {"diretor": "Lenise Secchin", "voto": "acompanha a relatora", "ts": "0:38:26", "confianca": "alta"},
+    {"diretor": "Carla Soares", "voto": "acompanha o voto", "ts": "0:38:37", "confianca": "media"},
+    {"diretor": "Wadih Damous", "voto": "aprova", "ts": "0:38:56", "confianca": "media"}
+   ]},
+  {"id": "6", "ts": "0:36:23", "processo": "33902.078630/2017-31", "interessado": "Ministério Público do Estado de Pernambuco",
+   "assunto": "Acordo de cooperação técnica ANS e Ministério Público de Pernambuco (Parceiros da Cidadania), 36 meses, sem repasse",
+   "tema": ["acordo de cooperação técnica", "institucional"], "relator": "Eliane Medeiros", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Lido em conjunto com o item 5; mesmo objeto e parecer da Procuradoria sem óbice.",
+   "votos": [
+    {"diretor": "Eliane Medeiros", "voto": "relatora, aprova", "ts": "0:36:45", "confianca": "alta"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha a relatora", "ts": "0:38:17", "confianca": "alta"},
+    {"diretor": "Lenise Secchin", "voto": "acompanha a relatora", "ts": "0:38:26", "confianca": "alta"},
+    {"diretor": "Carla Soares", "voto": "acompanha o voto", "ts": "0:38:37", "confianca": "media"},
+    {"diretor": "Wadih Damous", "voto": "aprova", "ts": "0:38:56", "confianca": "media"}
+   ]},
+  {"id": "7", "ts": "0:39:59", "processo": "33910.011545/2023-32 (conforme legenda)", "interessado": "DIPRO",
+   "assunto": "Proposta de resolução normativa sobre a visita técnico-assistencial (revoga a IN DIPRO 53/2017)",
+   "tema": ["regulação normativa", "fiscalização", "visita técnico-assistencial"], "relator": "Lenise Secchin", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Simplifica o fluxo, amplia para no mínimo 15 dias o aviso à operadora e fixa 10 dias para entrega de informações; Procuradoria sem óbices; nota técnica 9/2026.",
+   "votos": [
+    {"diretor": "Lenise Secchin", "voto": "relatora, aprova", "ts": "0:45:03", "confianca": "alta"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha a relatora", "ts": "0:46:04", "confianca": "alta"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha a relatora", "ts": "0:46:36", "confianca": "alta"},
+    {"diretor": "Carla Soares", "voto": "acompanha a relatora", "ts": "0:46:43", "confianca": "alta"},
+    {"diretor": "Wadih Damous", "voto": "adere ao voto da relatora", "ts": "0:47:20", "confianca": "media"}
+   ]},
+  {"id": "8", "ts": "0:47:20", "processo": "33910.000122/2026-30 (conforme legenda)", "interessado": "DIPRO / Conitec",
+   "assunto": "Extrapauta: tecnologias recomendadas positivamente pela Conitec (nota técnica 10/2026): ausência de providências; postergação quanto ao DIU de levonorgestrel até publicação do PCDT",
+   "tema": ["rol de procedimentos", "incorporação de tecnologias", "Conitec", "dispensa de AIR"], "relator": "Lenise Secchin", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Vacinas pneumocócicas fora da cobertura obrigatória; exames, implante de esfíncter e medicamento antineoplásico já cobertos; ácido tranexâmico é exclusão legal; DIU LNG postergado (art. 33 da RN 555). Dispensa de AIR e de impacto orçamentário.",
+   "votos": [
+    {"diretor": "Lenise Secchin", "voto": "relatora, aprova", "ts": "0:56:36", "confianca": "alta"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha a relatora", "ts": "0:59:28", "confianca": "alta"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha a relatora", "ts": "0:59:46", "confianca": "alta"},
+    {"diretor": "Carla Soares", "voto": "acompanha na integralidade a relatora", "ts": "1:00:05", "confianca": "alta"},
+    {"diretor": "Wadih Damous", "voto": "adere ao voto da relatora", "ts": "1:00:14", "confianca": "media"}
+   ]},
+  {"id": "9", "ts": "1:00:14", "processo": "198 processos (Corex e Cesex)", "interessado": "diversos",
+   "assunto": "Blocão: 198 processos administrativos (134 sancionadores, 57 de ressarcimento ao SUS, 1 de doença/lesão preexistente, 6 de parcelamento de ressarcimento)",
+   "tema": ["fiscalização e sanções", "ressarcimento ao SUS", "processo administrativo sancionador"], "relator": "Wadih Damous (leitura)", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Cada diretor aprovou os processos em que não tinha impedimento.",
+   "votos": [
+    {"diretor": "Eliane Medeiros", "voto": "aprova os sem impedimento", "ts": "1:00:57", "confianca": "alta"},
+    {"diretor": "Jorge Aquino", "voto": "aprova os sem impedimento", "ts": "1:01:05", "confianca": "alta"},
+    {"diretor": "Lenise Secchin", "voto": "aprova os sem impedimento", "ts": "1:01:12", "confianca": "media"},
+    {"diretor": "Carla Soares", "voto": "aprova os sem impedimento", "ts": "1:01:19", "confianca": "media"},
+    {"diretor": "Wadih Damous", "voto": "aprova na integralidade", "ts": "1:01:25", "confianca": "media"}
+   ]}
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: falantes mal atribuídos (Jorge Aquino aparece como falante de falas de outras pessoas); atribuição por contexto das perguntas «como vota».",
+  "Presidente Wadih Damous nomeado pela fala («diretor presidente Wadi»); seus votos com confiança media.",
+  "Relator do item 4 inferido como o presidente (DIDES); relator do item 3 não identificado.",
+  "Nomes na legenda variam (Lenise Seki/Sequin = Lenise Secchin; Elenice = Eliane Medeiros). Números de processo podem estar errados.",
+  "Data 2026-03-14 conforme cabeçalho do .md."
+ ]
+}

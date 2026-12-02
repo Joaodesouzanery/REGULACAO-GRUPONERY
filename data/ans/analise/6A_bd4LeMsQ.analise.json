@@ -1,0 +1,450 @@
+{
+ "meta": {
+  "video_id": "6A_bd4LeMsQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "640",
+  "data": "2026-07-17",
+  "formato": "presencial com participação remota (Lenise Secchin)",
+  "presidente_da_sessao": "Wadih Damous (Diretor-Presidente, inferido)",
+  "diretores_presentes": [
+   "Wadih Damous",
+   "Eliane Medeiros",
+   "Jorge Aquino",
+   "Carla Soares",
+   "Lenise Secchin"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "640ª Reunião Ordinária da DICOL; título do vídeo traz 18/07/2026, mas a fala de Eliane Medeiros diz que hoje é 17; adotada 17/07/2026.",
+   "Itens 7 e 6 deliberados fora de ordem (7 antes de 6).",
+   "Itens 5 e 9 foram informes sem votação."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:16:20",
+   "assunto": "Aprovação da minuta de ata da reunião anterior",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Wadih Damous",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Sem observações; ata aprovada por unanimidade.",
+   "votos": []
+  },
+  {
+   "id": "2",
+   "ts": "0:16:50",
+   "processo": "33910581/202052",
+   "interessado": "DIOPE / Operadoras (Peona SUS)",
+   "assunto": "Aprovação de relatório técnico que define os seis trimestres do período de cálculo do fator individual de Peona SUS e do fator teto de Peona SUS (RN 574/2023)",
+   "tema": [
+    "ressarcimento ao SUS",
+    "provisões técnicas (Peona SUS)",
+    "regulação normativa"
+   ],
+   "relator": "Jorge Aquino",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Janela passa de 4T21-1T23 para 2T22-3T23; fator teto cai de 71% para 58%; 57,7% das operadoras terão redução de exigência, 26,6% aumento; redução de cerca de R$ 32,2 milhões (3,5%) no setor.",
+   "votos": [
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "relator, aprova",
+     "ts": "0:27:39",
+     "confianca": "alta",
+     "justificativa": "dados do ressarcimento estáveis e previsíveis; adequação anual do cálculo atuarial; cumpre itens 1, 4 e 6 do anexo da RN 574/2023"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:28:25",
+     "confianca": "alta",
+     "justificativa": "parabeniza a equipe da DIOPE pelo aperfeiçoamento da metodologia"
+    },
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "acompanha o relator",
+     "ts": "0:32:34",
+     "confianca": "alta",
+     "justificativa": "processo evolutivo contínuo, regulação assertiva; participou remotamente"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:33:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "acompanha o relator",
+     "ts": "0:33:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:34:00",
+   "processo": "RPS 9105974/2026 (conforme legenda)",
+   "interessado": "DIPRO / operadoras",
+   "assunto": "Proposta de alteração da RN 585/2023 e da IN ANS 28/2022 para alterar nome comercial de produto por fluxo eletrônico; Sistema de Alteração de Produtos (antes sistema de alteração de rede)",
+   "tema": [
+    "regulação normativa",
+    "registro de produtos",
+    "simplificação / desburocratização"
+   ],
+   "relator": "Lenise Secchin",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova proposta de RN que altera a RN 585 e de IN da DIPRO que altera a IN 28/2022; solução digital a partir de agosto.",
+   "votos": [
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "relator, aprova",
+     "ts": "0:38:16",
+     "confianca": "alta",
+     "justificativa": "alinhamento a novo sistema, desburocratização e oferta de serviços simplificados; despacho 463/2026"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha a relatora",
+     "ts": "0:39:27",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha a relatora",
+     "ts": "0:39:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha a relatora",
+     "ts": "0:39:54",
+     "confianca": "alta",
+     "justificativa": "desburocratização e serviço mais célere ao ente regulado"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "acompanha a relatora",
+     "ts": "0:40:18",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:40:33",
+   "processo": "33910792/202572 (conforme legenda)",
+   "interessado": "Presidência",
+   "assunto": "Aprovação da proposta de Agenda Regulatória da ANS 2026-2028",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "institucional/TCU",
+    "reajuste",
+    "ressarcimento ao SUS"
+   ],
+   "relator": "Wadih Damous",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a agenda 2026-2028 (temas regulatórios em três eixos, AIRs e estudos preliminares), com monitoramento periódico; incorpora recomendações do Acórdão 1120/2026 do TCU.",
+   "votos": [
+    {
+     "diretor": "Wadih Damous",
+     "voto": "relator, aprova",
+     "ts": "0:53:42",
+     "confianca": "media",
+     "justificativa": "agenda como instrumento oficial de planejamento regulatório do triênio; acompanhamento estratégico pela presidência"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:55:00",
+     "confianca": "alta",
+     "justificativa": "conformidade com o art. 21 da Lei das Agências; destaca ARRs e estudo preliminar da DIFIS (TCAC, RN 623/2024, registro de reclamações)"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:59:00",
+     "confianca": "media",
+     "justificativa": "destaca norma de autorização de funcionamento e governança; acompanha integralmente"
+    },
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "acompanha o relator",
+     "ts": "1:02:51",
+     "confianca": "alta",
+     "justificativa": "DIPRO lidera seis dos 14 projetos regulatórios; agenda como governança e transparência"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:05:04",
+     "confianca": "alta",
+     "justificativa": "DIGES dá suporte transversal à execução da agenda"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:06:30",
+   "assunto": "Extrapauta DIDES: informe sobre prevenção das consequências sanitárias do fenômeno El Niño 2026",
+   "tema": [
+    "institucional",
+    "informe",
+    "saúde e clima"
+   ],
+   "relator": "Andrei Correa (diretor adjunto da DIDES)",
+   "resultado": "informe, sem deliberação",
+   "resumo_voto": "DIDES articula mais de 22 hospitais de referência como hub de comunicação; materiais sobre dengue, água contaminada e saúde mental; webinário previsto. Eliane Medeiros, Lenise Secchin e Carla Soares colocaram suas diretorias à disposição.",
+   "votos": []
+  },
+  {
+   "id": "7",
+   "ts": "1:14:50",
+   "assunto": "Extrapauta DIPRO: tecnologias recomendadas pela CONITEC para incorporação ao Rol (NT 30/2026; relatórios de recomendação 1089 a 2001/2026) e dispensa de AIR (NT 9/2026)",
+   "tema": [
+    "rol de procedimentos",
+    "CONITEC",
+    "regulação normativa",
+    "incorporação de tecnologias"
+   ],
+   "relator": "Lenise Secchin",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Sem providências para cinco relatórios; atualiza a DUT 158 (testosterona injetável) no anexo 2 da RN 465, vigência 3/8/2026; dispensa AIR e participação social.",
+   "votos": [
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "relator, aprova",
+     "ts": "1:25:39",
+     "confianca": "alta",
+     "justificativa": "incorporação automática em até 60 dias (art. 10, par. 10, Lei 9.656); dispensa de AIR com base no Decreto 10.411"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha a relatora",
+     "ts": "1:29:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha a relatora",
+     "ts": "1:29:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha a relatora",
+     "ts": "1:29:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "acompanha a relatora",
+     "ts": "1:29:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:29:30",
+   "processo": "33910763/2026 (número incerto na legenda)",
+   "interessado": "DIPRO",
+   "assunto": "Extrapauta DIPRO: atualização do Rol, recomendação preliminar favorável da UAT 2011 (broncoscopia com criobiópsia em doença pulmonar intersticial), abertura de consulta pública de 20 dias (23/07 a 11/08/2026) (NT 31/2026; AIR 8/2026)",
+   "tema": [
+    "rol de procedimentos",
+    "consulta pública",
+    "regulação normativa",
+    "incorporação de tecnologias"
+   ],
+   "relator": "Lenise Secchin",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova NT 31/2026, proposta de RN que altera a RN 465, AIR e consulta pública de 20 dias, com exclusão do prazo de 7 dias da RN 548.",
+   "votos": [
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "relator, aprova",
+     "ts": "1:34:14",
+     "confianca": "alta",
+     "justificativa": "evidência de desempenho diagnóstico equivalente à biópsia cirúrgica com menos eventos adversos e potencial de economia"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha a relatora",
+     "ts": "1:36:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha a relatora",
+     "ts": "1:36:33",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha a relatora",
+     "ts": "1:36:20",
+     "confianca": "baixa",
+     "justificativa": "voto de Jorge Aquino não é claro na legenda; inferido pela unanimidade declarada"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "acompanha a relatora",
+     "ts": "1:36:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:37:00",
+   "processo": "33910/202621 (número incompleto na legenda)",
+   "interessado": "DIPRO",
+   "assunto": "Extrapauta DIPRO: retorno da consulta pública do Rol; recomendação final das UATs 187 (ablação por cateter de campo pulsado, favorável), 188 (bimequizumabe, hidradenite, desfavorável) e 198 (capivasertibe, câncer de mama, desfavorável) (NT 32/2026); CP 172, AP 66",
+   "tema": [
+    "rol de procedimentos",
+    "consulta pública",
+    "audiência pública",
+    "incorporação de tecnologias"
+   ],
+   "relator": "Lenise Secchin",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclui no Rol a UAT 187; mantém recomendação desfavorável às UATs 188 e 198, que podem ser reapresentadas com melhores evidências.",
+   "votos": [
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "relator, aprova",
+     "ts": "1:49:39",
+     "confianca": "alta",
+     "justificativa": "análises baseadas em evidências científicas, muitas de baixa certeza; tecnologias desfavoráveis podem voltar com novas evidências"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha a relatora",
+     "ts": "1:52:13",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha a relatora",
+     "ts": "1:52:24",
+     "confianca": "baixa",
+     "justificativa": "ordem de manifestação inferida"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha a relatora",
+     "ts": "1:52:31",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "acompanha a relatora",
+     "ts": "1:52:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:52:50",
+   "processo": "33910752/202659",
+   "interessado": "DIOPE / Unimed do Brasil",
+   "assunto": "Informe da DIOPE sobre início de tratativas para acordo de cooperação técnica com a Unimed do Brasil (supervisão de segunda camada)",
+   "tema": [
+    "acordo de cooperação técnica",
+    "cooperativas médicas (sistema Unimed)",
+    "regulação responsiva",
+    "institucional"
+   ],
+   "relator": "Jorge Aquino",
+   "resultado": "informe, sem deliberação; processo será circularizado às diretorias e à Procuradoria",
+   "resumo_voto": "Jorge Aquino apresenta problema regulatório (risco sistêmico), parecer AGU 2/2026 e plano de trabalho; Carla Soares e Eliane Medeiros apoiam a inovação; o presidente considera o pontapé promissor e que deve seguir.",
+   "votos": [
+    {
+     "diretor": "Carla Soares",
+     "voto": "favorável a formas inovadoras de regulação",
+     "ts": "2:06:06",
+     "confianca": "alta",
+     "justificativa": "regulação responsiva e inovadora dentro dos limites jurídicos"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha as colocações de Carla Soares",
+     "ts": "2:07:28",
+     "confianca": "media",
+     "justificativa": "proposta inicial, haverá rito e análise pelas diretorias"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "favorável a seguir",
+     "ts": "2:07:58",
+     "confianca": "media",
+     "justificativa": "sistema Unimed é o que mais gera reclamações e crises; governança é preocupação correta; deve seguir após amplo debate"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "2:10:30",
+   "assunto": "Bloco de processos administrativos: 306 processos (221 sancionadores, 69 de ressarcimento ao SUS, 7 de taxa de saúde suplementar, 9 de parcelamento de ressarcimento ao SUS)",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "recursos administrativos",
+    "taxa de saúde suplementar"
+   ],
+   "relator": "vários",
+   "resultado": "aprovados por unanimidade (em bloco)",
+   "resumo_voto": "Cada diretor aprova os processos em que não tenha impedimento.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova em bloco, exceto impedimentos",
+     "ts": "2:11:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova em bloco, exceto impedimentos",
+     "ts": "2:11:54",
+     "confianca": "media",
+     "justificativa": "ordem inferida"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "aprova em bloco, exceto impedimentos",
+     "ts": "2:12:01",
+     "confianca": "media",
+     "justificativa": "ordem inferida"
+    },
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "aprova em bloco, exceto impedimentos",
+     "ts": "2:12:06",
+     "confianca": "baixa",
+     "justificativa": "ordem inferida; remota"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "aprova em bloco",
+     "ts": "2:12:20",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: voto atribuído a Wadih Damous (Diretor-Presidente desde 2025-09-02 em mandatos.json) com confianca media.",
+  "Lenise Secchin aparece na legenda como Lení Sequim/Serpim; Carla Soares e Eliane Medeiros como ditas.",
+  "Andrei Correa (diretor adjunto DIDES) não consta da lista de diretores; registrado como relator do informe, sem voto.",
+  "Números de processos e de relatórios incertos pela legenda; ts de quem acompanha o relator são aproximados.",
+  "Sem lista nominal de impedimentos no bloco final."
+ ]
+}

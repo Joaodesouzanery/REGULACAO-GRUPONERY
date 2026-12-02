@@ -1,0 +1,956 @@
+{
+ "meta": {
+  "video_id": "dhyy7IZcw5I",
+  "fonte": "legenda automática do YouTube; falantes inferidos (tags da legenda são pouco confiáveis); ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "20ª Reunião Ordinária Pública de 2026",
+  "data": "2026-10-29",
+  "formato": "presencial, transmitida ao vivo",
+  "presidente_da_sessao": "Leandro Safatle (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Leandro Safatle",
+   "Daniel Meirelles",
+   "Marcelo Moreira",
+   "Thiago Campos",
+   "Daniela Marreco"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão aberta às 10h16 e encerrada às 15h41 de 29/10/2026, com intervalo de almoço.",
+   "Abertura com manifestações de solidariedade à diretora Daniela Marreco após ataques recebidos por causa do caso da polilaminina; Daniela fez relato dos fatos do caso.",
+   "Pauta alterada por unanimidade: Daniela Marreco retirou o item 2.1; Thiago Campos pediu retirada do item 3.4.1.1 e incluiu extrapauta (SNCR, item 2.7).",
+   "Itens 3.1.1.1, 3.2.1.3 e 3.5.1.1 foram para sessão reservada; demais itens (inclusive 3.2.1.1, 3.2.1.2, 3.2.2.1, 3.4.2.2 e 3.4.7.1) seguem por circuito deliberativo.",
+   "Manifestação oral de Thiago Vicente (PróGenéricos) em solidariedade a Daniela Marreco."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.1.2.1-sigilo",
+   "ts": "1:38:07",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Requerimento de sigilo do julgamento do item 3.1.2.1 (recurso da Nossa Drogaria de Caxias)",
+   "tema": [
+    "sigilo",
+    "publicidade da sessão",
+    "recursos administrativos"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "pedido de sigilo rejeitado por unanimidade",
+   "resumo_voto": "Relator não acata o sigilo pedido pela recorrente.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, indefere sigilo",
+     "ts": "1:38:07",
+     "justificativa": "Informou que não acata o requerimento de sigilo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:38:26",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "1:38:31",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "1:38:38",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:38:40",
+     "justificativa": "Acompanha o presidente.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.1.1-sigilo",
+   "ts": "1:38:46",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Requerimento de sigilo do julgamento do item 3.2.1.1",
+   "tema": [
+    "sigilo",
+    "publicidade da sessão",
+    "recursos administrativos"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "sigilo mantido; apreciação em sigilo aprovada por unanimidade",
+   "resumo_voto": "Relator vota por manter o sigilo para resguardar informações empresariais sensíveis, sem benefício regulatório ao interesse público e com risco de prejuízo concreto à recorrente.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, defere sigilo",
+     "ts": "1:39:07",
+     "justificativa": "Resguardar informações empresariais sensíveis, cuja divulgação não traria benefício regulatório nem interesse público e poderia causar prejuízo concreto à recorrente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:39:26",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "1:39:28",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "1:39:38",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "1:39:38",
+     "justificativa": "Acompanha o relator e declara aprovado por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.1.2-sigilo",
+   "ts": "1:39:38",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Requerimento de sigilo do julgamento do item 3.2.1.2",
+   "tema": [
+    "sigilo",
+    "publicidade da sessão",
+    "recursos administrativos"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "sigilo deferido; apreciação em sigilo aprovada por unanimidade",
+   "resumo_voto": "Relator defere sigilo pela coerência com a tramitação sigilosa da deliberação sobre efeito suspensivo e por haver informações técnicas e comerciais sobre composição do produto (segredo industrial).",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, defere sigilo",
+     "ts": "1:39:38",
+     "justificativa": "Coerência com a tramitação em sigilo do efeito suspensivo; informações sobre composição do produto e segredo industrial.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:40:32",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "1:40:35",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "1:40:42",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "1:40:44",
+     "justificativa": "Acompanha o relator e declara aprovado.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.2.1-sigilo",
+   "ts": "1:40:44",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Requerimento de sigilo do julgamento do item 3.2.2.1",
+   "tema": [
+    "sigilo",
+    "publicidade da sessão",
+    "recursos administrativos"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "sigilo deferido por maioria (Thiago Campos divergiu)",
+   "resumo_voto": "Relator defere sigilo pela coerência com a tramitação sigilosa do efeito suspensivo. Thiago Campos diverge: objeto já público por força de lei (resolução no DOU, acórdão da GGREC e extrato da deliberação no site da agência).",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, defere sigilo",
+     "ts": "1:40:44",
+     "justificativa": "Manter a coerência do entendimento do colegiado sobre o efeito suspensivo, tramitado em sigilo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:41:20",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "diverge (indefere sigilo)",
+     "ts": "1:41:29",
+     "justificativa": "O objeto já é público: a resolução foi publicada no DOU, o acórdão da GGREC e o extrato da deliberação sobre efeito suspensivo estão no site; a medida produz efeitos perante terceiros (uso, distribuição, comercialização) e a informação interessa a profissionais, distribuidores e pacientes.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "1:42:16",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "1:42:23",
+     "justificativa": "Acompanha o relator e declara aprovado por maioria.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.2.1-sigilo",
+   "ts": "1:42:44",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Requerimento de sigilo do julgamento do item 3.4.2.1 (recurso da Aspen Farma)",
+   "tema": [
+    "sigilo",
+    "publicidade da sessão",
+    "recursos administrativos"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "pedido de sigilo rejeitado por unanimidade",
+   "resumo_voto": "Relator indefere: a LAI protege apenas pesquisa imprescindível à segurança da sociedade e do Estado, a empresa não indicou qual segredo, risco à imagem não é hipótese legal e a decisão já foi publicada no DOU.",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, indefere sigilo",
+     "ts": "1:42:44",
+     "justificativa": "Pedido não preenche requisitos legais; risco à imagem não é hipótese de sigilo; decisão já publicada no DOU; a leitura não trará detalhes da investigação interna.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:43:32",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "1:43:38",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:43:44",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "1:43:50",
+     "justificativa": "Acompanha o relator e declara rejeitado.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.5.2.1-sigilo",
+   "ts": "1:44:08",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Requerimento de sigilo do julgamento do item 4.5.2.1 (recurso da RCA Labs)",
+   "tema": [
+    "sigilo",
+    "publicidade da sessão",
+    "recursos administrativos"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "pedido de sigilo rejeitado por unanimidade",
+   "resumo_voto": "Relator não acata o pedido de sigilo da recorrente.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, indefere sigilo",
+     "ts": "1:44:08",
+     "justificativa": "Não acata o pedido de sigilo apresentado pela recorrente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "1:44:12",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "1:44:20",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:44:25",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "1:44:31",
+     "justificativa": "Acompanha o relator e declara rejeitado.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "1:50:18",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Proposta de instrução normativa para alterar a IN 211/2023 (funções tecnológicas, limites máximos e condições de uso de aditivos alimentares e coadjuvantes de tecnologia); voto 256/2026",
+   "tema": [
+    "regulação normativa",
+    "alimentos",
+    "aditivos alimentares",
+    "instrução normativa"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclusão e ampliação de uso de cerca de 20 aditivos/coadjuvantes com manifestação favorável da GEARE e correção editorial da nota da mistura concentrada de tocoferóis (INS 307B) nas categorias de fórmulas infantis; baixo impacto.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "1:50:55",
+     "justificativa": "Atualização técnica baseada em evidências, amplia alternativas tecnológicas sem aumento de risco à saúde.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:55:17",
+     "justificativa": "Proposta tecnicamente consistente; amplia alternativas aos fabricantes sem aumento expressivo de custos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "1:56:03",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:56:22",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "1:56:26",
+     "justificativa": "Destaca a articulação com o MAPA nas petições de bebidas e produtos de origem animal; declara aprovado por unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "1:57:21",
+   "processo": "",
+   "interessado": "Abrapalma",
+   "assunto": "Proposta de instrução normativa para alterar a IN 87/2021 (espécies vegetais, composição de ácidos graxos, acidez e peróxidos de óleos e gorduras vegetais); voto 257/2026",
+   "tema": [
+    "regulação normativa",
+    "alimentos",
+    "óleo de palma",
+    "instrução normativa"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Amplia pontualmente limites de ácidos graxos do óleo de palma e derivados a pleito da Abrapalma, com base em nota técnica da Embrapa; diálogo setorial de 27/08/2026; ato de baixo impacto.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "1:57:49",
+     "justificativa": "Ajustes pontuais, tecnicamente fundamentados, sem novos requisitos nem restrição de faixas vigentes; maior segurança jurídica aos produtores nacionais.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "2:03:36",
+     "justificativa": "Atualização fundamentada em dados técnicos robustos e amplo diálogo setorial.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:04:21",
+     "justificativa": "Normas atualizadas pela evidência, preservando a verificação de identidade e autenticidade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "2:05:15",
+     "justificativa": "Destaca a interlocução com MAPA, Abrapalma, VISAs e laboratórios.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "2:05:15",
+     "justificativa": "Acompanha a relatora e declara aprovado.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "2:05:15",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Abertura de processo de regulação com dispensa de AIR e consulta pública (60 dias) para revisar a IN 298/2024 (roteiro de inspeção em centros de equivalência farmacêutica); voto 275/2026",
+   "tema": [
+    "regulação normativa",
+    "medicamentos",
+    "equivalência farmacêutica",
+    "consulta pública",
+    "dispensa de AIR"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade; relatoria da matéria sorteada ao diretor Marcelo Moreira",
+   "resumo_voto": "Roteiro cai de 318 para 249 itens; retira a obrigatoriedade de independência física entre controle de qualidade e P&D, atualiza ensaios microbiológicos e inclui seção de transdérmicos; CP de 60 dias.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "2:05:15",
+     "justificativa": "Alterações técnicas e organizacionais; dispensa de AIR por reduzir exigências, com transparência assegurada pela CP.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "2:14:27",
+     "justificativa": "Atualiza requisitos e elimina redundâncias sem comprometer a qualidade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:15:24",
+     "justificativa": "Espera que a CP esclareça se os controles garantem independência com estrutura física compartilhada e se os requisitos por escopo exigem adequações.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "2:16:15",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "2:16:15",
+     "justificativa": "Acompanha, declara aprovado com CP de 60 dias e sorteia a relatoria a Marcelo Moreira.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "ts": "2:18:17",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Proposta de instrução normativa sobre a composição das vacinas influenza sazonais (temporada 2027, hemisfério sul); voto 268/2026",
+   "tema": [
+    "regulação normativa",
+    "vacinas",
+    "influenza",
+    "produtos biológicos"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualiza a IN 440/2026 conforme recomendação da OMS/MS de 25/09/2026 (composição trivalente); dispensa de AIR e consulta pública por não criar obrigações.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "2:18:32",
+     "justificativa": "Atualização estratégica de saúde pública, alinhada à OMS, sem novas obrigações.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "2:22:34",
+     "justificativa": "Alinhada à OMS e à evidência epidemiológica; reforça a vacinação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:24:00",
+     "justificativa": "Reforça o recado de vacinação.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "2:26:24",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "2:27:08",
+     "justificativa": "Destaca o Dia Nacional de Vacinação; declara aprovado por unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "ts": "2:27:08",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Abertura de processo de regulação e RDC que revoga a RDC 184/2017 (procedimento simplificado de avaliação toxicológica de agrotóxicos) com regras de transição; voto 217/2026",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos",
+    "toxicologia",
+    "CISPA",
+    "dispensa de AIR e CP"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Migra os processos para os fluxos ordinários, extingue o sistema CPTox e consolida o CISPA (Lei 14.785/2023) como plataforma única; dispensa de AIR e CP.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova",
+     "ts": "2:29:26",
+     "justificativa": "Maior eficiência, transparência e previsibilidade, com alinhamento entre Anvisa, MAPA e Ibama.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:42:12",
+     "justificativa": "Sugere webinar para apresentar o fluxo de transição ao setor regulado.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "2:43:23",
+     "justificativa": "Reforça o webinar e o diálogo com o setor.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "2:43:55",
+     "justificativa": "Elogia a GGTOX e a gerente-geral.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "2:45:00",
+     "justificativa": "Destaca a articulação Anvisa, MAPA e Ibama na implementação do CISPA.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.7",
+   "ts": "2:45:00",
+   "processo": "25351.921428/2020-91 (conforme legenda, incerto)",
+   "interessado": "",
+   "assunto": "Item extrapauta: abertura de processo de regulação e RDC que altera a RDC 1000/2025 (receitas eletrônicas de controle especial e SNCR), prorrogando o prazo do art. 18 para 3 de março de 2027; voto 294/2026 da DIR 5",
+   "tema": [
+    "regulação normativa",
+    "medicamentos controlados",
+    "SNCR",
+    "receituário eletrônico",
+    "extrapauta",
+    "dispensa de AIR e CP"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorroga a transição da numeração SNCR de RCE e RET (prazo vencia em 30/10/2026); receitas emitidas sem numeração até 3/03/2027 continuam válidas no prazo de validade. Urgência, fora da agenda regulatória.",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, aprova",
+     "ts": "2:46:00",
+     "justificativa": "Medida técnica, preventiva e proporcional; migração gradual e segura sem prejuízo à assistência aos pacientes.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "3:03:36",
+     "justificativa": "Traz previsibilidade a prescritores, estabelecimentos, plataformas e pacientes.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "3:05:31",
+     "justificativa": "Elogia a sensibilidade às manifestações recebidas.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "3:05:50",
+     "justificativa": "Prorrogação bem-vinda e tempestiva.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "3:06:44",
+     "justificativa": "Declara aprovado por unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.1.2.1",
+   "ts": "3:07:28",
+   "processo": "",
+   "interessado": "Nossa Drogaria de Caxias Ltda.",
+   "assunto": "Recurso administrativo da Nossa Drogaria de Caxias Ltda. contra multa (R$ 10.000, dobrada para R$ 20.000 por reincidência) por não colaborar no recolhimento do medicamento Nicovac (mapa de distribuição)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "multa",
+    "recolhimento de medicamento",
+    "reincidência"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "recurso conhecido e não provido, por unanimidade (multa mantida)",
+   "resumo_voto": "Relator nega provimento: obrigação de colaborar alcança os receptores; reincidência comprovada por certidão; dosimetria regular; sem prescrição. Houve sustentação oral da recorrente.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, nega provimento",
+     "ts": "4:48:48",
+     "justificativa": "Mantém a multa de R$ 10.000 dobrada para R$ 20.000 por reincidência, com atualização monetária; rejeita a prescrição.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "4:59:52",
+     "justificativa": "Acompanha integralmente o voto do presidente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "5:00:04",
+     "justificativa": "Acompanha e acrescenta que o dever alcança os receptores e que não houve prescrição, dada a sucessão de atos de impulso.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "5:05:14",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "5:05:32",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.4.2.1",
+   "ts": "5:05:42",
+   "processo": "",
+   "interessado": "Aspen Farma Indústria Farmacêutica Ltda.",
+   "assunto": "Recurso administrativo da Aspen Farma Indústria Farmacêutica Ltda. contra multas por desvios de qualidade do medicamento Audosterin (espironolactona): comprimidos quebrados e blísteres sem comprimido; voto 255/2026 da DIR 5",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "multa",
+    "desvio de qualidade",
+    "reincidência"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "recurso conhecido e parcialmente provido, por unanimidade",
+   "resumo_voto": "Reduz a base da multa de R$ 45.000 para R$ 40.000; com dobra por reincidência fica em R$ 80.000, com atualização desde 10/08/2021; mantém o restante e rejeita o desconto de 20% do art. 21 da Lei 6.437 após recurso.",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, parcial provimento",
+     "ts": "5:11:11",
+     "justificativa": "Desvios confirmados, risco médio, grande porte e reincidência justificam a sanção pecuniária; desconto de 20% é só para quem paga sem recorrer.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "5:20:05",
+     "justificativa": "Correção confere maior adequação à dosimetria.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "5:21:01",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "5:21:13",
+     "justificativa": "Destaca o reequilíbrio do valor; declara aprovado.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "5:22:02",
+     "justificativa": "Voltou à sala e acompanha o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.5.3.2",
+   "ts": "5:22:17",
+   "processo": "",
+   "interessado": "Elevações Portuárias S.A.",
+   "assunto": "Recurso administrativo da Elevações Portuárias S.A. contra multa de R$ 200.000 por condições sanitárias precárias (roedores, pombos, carcaças e fezes em áreas de armazenagem de alimentos); voto 220/2026; apreciação iniciada no circuito deliberativo 358/2026 e trazida à reunião a pedido de Thiago Campos",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "multa",
+    "dosimetria",
+    "portos e fronteiras"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "suspenso por pedido de vista do Diretor-Presidente; sem resultado na sessão",
+   "resumo_voto": "Relator Marcelo Moreira nega provimento e mantém multa de R$ 200.000. Thiago Campos acompanha em tudo menos na dosimetria e propõe R$ 150.000, declarando erro material no despacho 126/2026 da GGREC (infração grave). Daniela Marreco acompanha essa divergência; Daniel Meirelles segue o relator; Safatle pede vista.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, nega provimento",
+     "ts": "5:22:17",
+     "justificativa": "Mantém a multa de R$ 200.000 com juros e atualização; ações corretivas posteriores à fiscalização não configuram a atenuante do art. 7º da Lei 6.437.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "diverge (dosimetria)",
+     "ts": "5:34:27",
+     "justificativa": "Concorda com a infração grave e a agravante, mas o grau máximo da faixa exige fundamentação individualizada robusta, ausente; propõe R$ 150.000 e declara o erro material no despacho 126/2026.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "diverge (dosimetria)",
+     "ts": "5:39:49",
+     "justificativa": "Acompanha o relator quanto ao mérito, mas acompanha a divergência de Thiago Campos na dosimetria, pela primariedade da empresa e pelo erro material no despacho.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "5:40:09",
+     "justificativa": "Entende que a primeira instância fundamentou a dosimetria (porte, risco, primariedade, agravante do art. 8º, V) e não vê motivo de reparo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "pede vista",
+     "ts": "5:41:11",
+     "justificativa": "Pede vista para entender melhor a dosimetria e promete trazer o voto rapidamente.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4.5.2.1",
+   "ts": "5:41:32",
+   "processo": "",
+   "interessado": "RCA Labs Ltda.",
+   "assunto": "Pedido de retirada de efeito suspensivo do recurso da RCA Labs Ltda. contra a RE 3244/2026 (recolhimento e suspensão de comercialização, fabricação e uso dos suplementos Shark Pro); voto 224/2026",
+   "tema": [
+    "recursos administrativos",
+    "efeito suspensivo",
+    "suplementos alimentares",
+    "fiscalização sanitária",
+    "medida cautelar"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "efeito suspensivo retirado, por unanimidade; RE 3244/2026 mantida até o mérito",
+   "resumo_voto": "Medida preventiva se sobrepõe ao prejuízo alegado, pelo princípio da precaução (denúncia no Fala.BR e inspeção da VISA de Capivari/SP). Houve manifestação oral da recorrente.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, retira efeito suspensivo",
+     "ts": "5:45:43",
+     "justificativa": "Dano à saúde pode ser irreparável; evidências da VISA municipal mostram fabricação sem comprovação de qualidade e segurança.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "5:57:49",
+     "justificativa": "Mantém a RE 3244/2026 até a deliberação do mérito.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "5:58:10",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "5:58:15",
+     "justificativa": "Acompanha, sem divergência, e cobra da GGREC o cumprimento do art. 17, par. 3º da RDC 266/2019 (recurso volta à GGREC para o mérito).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "5:59:27",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6.3.1",
+   "ts": "5:59:43",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Edital de chamamento para selecionar até oito dossiês de insumo farmacêutico ativo (DIFA) fabricados no Brasil para avaliação não associada a petições de registro ou pós-registro; voto 261/2026",
+   "tema": [
+    "regulação normativa",
+    "insumo farmacêutico ativo",
+    "complexo econômico-industrial da saúde",
+    "edital de chamamento",
+    "produção nacional"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Usa o art. 4º da RDC 359/2020 (DIFA e CADIFA) para fortalecer a produção nacional de IFA e a segurança do abastecimento.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "6:00:08",
+     "justificativa": "Relevância estratégica da produção nacional de IFA e previsibilidade regulatória.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "6:08:09",
+     "justificativa": "Contribui para o fortalecimento do complexo produtivo da saúde; seleção em sintonia com associações do setor (ABIFINA).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "6:09:32",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "6:09:46",
+     "justificativa": "Traz segurança jurídica e previsibilidade a quem aposta na produção nacional de IFA.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "6:10:11",
+     "justificativa": "Considera o mecanismo do edital adequado ao complexo econômico da saúde; declara aprovado.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.1",
+   "motivo": "Retirado de pauta pela relatora Daniela Marreco",
+   "ts": "1:37:44"
+  },
+  {
+   "id": "3.4.1.1",
+   "motivo": "Retirado de pauta a pedido de Thiago Campos",
+   "ts": "1:12:11"
+  }
+ ],
+ "limites_da_analise": [
+  "A legenda chama o diretor Daniel Meirelles de 'Daniel Pereira' (Daniel Meirelles Fernandes Pereira); mapeado para Daniel Meirelles por ser o único Daniel da lista e da diretoria presente. Inferência.",
+  "As tags de falante da legenda (ex.: Alex Campos, Frederico Fernandes) são inferidas e erradas; os votos foram atribuídos pela ordem de chamada do presidente.",
+  "Presidente da sessão: Leandro Safatle, nomeado na abertura. Quando é relator (3.1.2.1) quem consulta continua sendo ele.",
+  "Voto de Daniel Meirelles em 3.4.2.1 (5:22:02): voz não nomeada que retornou à sala; atribuição por exclusão, confiança média.",
+  "Itens 3.2.1.1, 3.2.1.2, 3.2.2.1, 3.4.2.2 e 3.4.7.1 só aparecem na sessão como pedidos de sigilo ou manifestações em vídeo; o mérito não foi deliberado em público. Itens sigilosos foram registrados como pseudo-itens de sigilo.",
+  "Numeração do processo SNCR do item 2.7 ilegível na legenda.",
+  "Trechos longos de leitura de voto foram lidos em parte; resumo baseado no que foi dito em sessão.",
+  "Voto sobre a alteração de pauta (1:37) não registrado como item."
+ ]
+}

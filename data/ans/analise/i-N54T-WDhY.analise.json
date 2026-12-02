@@ -1,0 +1,46 @@
+{
+ "meta": {"video_id": "i-N54T-WDhY", "fonte": "legenda automática do YouTube; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {"numero": "2ª Extraordinária de 2026", "data": "2026-02-07", "formato": "híbrido/videoconferência", "presidente_da_sessao": "Wadih Damous (Diretor-Presidente)",
+  "diretores_presentes": ["Wadih Damous", "Lenise Secchin", "Eliane Medeiros", "Carla Soares", "Jorge Aquino"], "ausentes": [],
+  "observacoes": ["Jorge Aquino participou remotamente (em deslocamento, em Portugal) e adiantou o voto de acompanhar integralmente a relatora nos itens, consignado pelo presidente.", "Três itens deliberados, todos unânimes."]},
+ "itens": [
+  {"id": "1", "ts": "0:03:19", "processo": "33910.000998/2026-18", "interessado": "DIPRO / GGRAIS (UAT 186, 189 e 190)",
+   "assunto": "Atualização do Rol de Procedimentos e Eventos em Saúde: notas técnicas de recomendação preliminar das UATs 186 (encorafenibe, desfavorável), 189 (osimertinibe, favorável) e 190 (talazoparibe com enzalutamida, desfavorável); abertura de consulta pública (10/02 a 01/03/2026) e audiência pública para UAT 186 e 190",
+   "tema": ["regulamentação", "rol de procedimentos", "planos de saúde", "consulta pública", "AIR"],
+   "relator": "Lenise Secchin", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acolhe a nota técnica 7/2026; recomendação desfavorável para UAT 186 e 190, favorável para UAT 189; aprova a AIR, autoriza audiência pública e consulta pública de 20 dias, com exclusão do prazo de 7 dias do art. 22 da RN 548.",
+   "votos": [
+    {"diretor": "Lenise Secchin", "voto": "relator, aprova", "ts": "0:12:56", "justificativa": "acolhe a nota técnica; desfavorável a UAT 186 e 190 por evidências frágeis e alto impacto orçamentário, favorável a UAT 189", "confianca": "alta"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:05:52", "justificativa": "já havia lido os votos e adiantou acompanhamento integral por problemas de conexão", "confianca": "alta"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:16:00", "justificativa": "parabeniza a equipe da DIPRO", "confianca": "alta"},
+    {"diretor": "Carla Soares", "voto": "acompanha o relator", "ts": "0:16:46", "justificativa": "acompanha na integralidade", "confianca": "alta"},
+    {"diretor": "Wadih Damous", "voto": "acompanha o relator", "ts": "0:16:59", "justificativa": "proclama aprovado por unanimidade", "confianca": "media"}
+   ]},
+  {"id": "2", "ts": "0:17:00", "processo": "33910.022/2025-82", "interessado": "DIPRO / GGRAIS (UAT 172, risanquizumabe)",
+   "assunto": "Atualização do Rol, retorno da consulta pública: recomendação final favorável à UAT 172 (risanquizumabe, retocolite ulcerativa moderada a grave) e resolução normativa com vigência em 04/05/2026, condicionada ao termo de compromisso do desconto",
+   "tema": ["regulamentação", "rol de procedimentos", "planos de saúde", "incorporação de tecnologia", "desconto"],
+   "relator": "Lenise Secchin", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acolhe a nota técnica 6/2026; mudança de preliminar desfavorável para final favorável por desconto oferecido (15% e 7%); aprovação condicionada à formalização do compromisso; retificação de redação no item 4.11 (vigência em 04/05/2026).",
+   "votos": [
+    {"diretor": "Lenise Secchin", "voto": "relator, aprova condicionado ao termo de compromisso", "ts": "0:22:46", "justificativa": "desconto oferecido pela proponente viabiliza a incorporação; exige formalização e comprovação nos autos", "confianca": "alta"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:25:20", "confianca": "alta"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:25:25", "justificativa": "voto já consignado", "confianca": "media"},
+    {"diretor": "Carla Soares", "voto": "acompanha o relator", "ts": "0:25:30", "justificativa": "destaca que a aprovação é condicionada à apresentação de documentação", "confianca": "alta"},
+    {"diretor": "Wadih Damous", "voto": "acompanha o relator, com a ressalva da condicionalidade", "ts": "0:26:03", "confianca": "media"}
+   ]},
+  {"id": "3", "ts": "0:26:10", "processo": "33910.08937/2005-19 (número incerto na legenda)", "interessado": "UAT 171 (inclisirana)",
+   "assunto": "Suspensão do prazo de conclusão da análise da UAT 171 (inclisirana, hipercolesterolemia primária e dislipidemia mista), prazo legal vencendo em 06/02, com base no poder geral de cautela (art. 45 da Lei 9.784)",
+   "tema": ["regulamentação", "rol de procedimentos", "planos de saúde", "incorporação de tecnologia", "impacto orçamentário"],
+   "relator": "Lenise Secchin", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acolhe o despacho 2/2026; divergências entre proponente e parecerista sobre população elegível e novo ofício de 30/01 impedem medir o impacto orçamentário; Procuradoria Federal reconheceu viabilidade da suspensão excepcional motivada.",
+   "votos": [
+    {"diretor": "Lenise Secchin", "voto": "relator, suspende o prazo", "ts": "0:31:30", "justificativa": "incerteza sobre população e impacto orçamentário; poder geral de cautela; rigor em tecnologia de alta relevância cardiovascular", "confianca": "alta"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:32:03", "confianca": "alta"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:32:08", "justificativa": "reforça a relevância da dislipidemia e das doenças cardiovasculares", "confianca": "media"},
+    {"diretor": "Carla Soares", "voto": "acompanha o relator", "ts": "0:32:20", "justificativa": "sem a suspensão haveria de votar pela não incorporação; cautela traz segurança e oportuniza melhor análise", "confianca": "alta"},
+    {"diretor": "Wadih Damous", "voto": "acompanha o relator", "ts": "0:33:30", "confianca": "media"}
+   ]}
+ ],
+ "retirados": [],
+ "limites_da_analise": ["Presidente não nomeado na legenda: voto atribuído a Wadih Damous (Diretor-Presidente desde 2025-09-02 em mandatos.json), confiança média.", "Legenda automática: números de processos e de notas técnicas incertos (item 3 especialmente).", "Legenda grafa «Jorge será bem» e variantes; interpretado como Jorge Aquino.", "ts de votos de seguidores aproximados."]
+}

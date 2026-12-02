@@ -1,0 +1,70 @@
+{
+  "meta": {"video_id": "ZZe6OMBAs98", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "814", "data": "2021-02-01", "formato": "presencial (inauguração da nova sala de reuniões da Diretoria Colegiada), com participação remota de superintendente",
+    "presidente_da_sessao": "Christianne Dias (Diretora-Presidente)",
+    "diretores_presentes": ["Christianne Dias", "Ricardo Andrade", "Marcelo Cruz", "Oscar Cordeiro", "Vitor Saback"],
+    "ausentes": [],
+    "observacoes": ["Abertura às 15h12 de 01/02/2021, com quórum de três diretores (declarado pela presidente).", "Primeira reunião presencial de Vitor Saback, diretor mais recente.", "2 itens deliberados, ambos unânimes (outorgas). Itens 3 e 4 (plano anual de fiscalização e segurança de barragens 2021 e plano plurianual de fiscalização de usos de recursos hídricos) foram só apresentação, com deliberação reservada à reunião administrativa; a diretoria apenas tomou conhecimento."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:08:17",
+      "processo": "1519/2018", "interessado": "Companhia Riograndense de Saneamento (Corsan)",
+      "assunto": "Outorga de direito de uso de recursos hídricos para captação de água na barragem Vacacaí-Mirim, para abastecimento público de Santa Maria (RS), vazão máxima de 320 L/s, prazo de 10 anos",
+      "tema": ["outorga", "abastecimento público", "reservatório de domínio da União (DNOS)", "redução de perdas", "Corsan / Santa Maria (RS)"],
+      "relator": "Ricardo Andrade", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Uso prioritário e único do reservatório; comprometimento hídrico de 116%, mas disponibilidade estimada pode não refletir a realidade; outorga deferida por 10 anos com condicionantes de redução de perdas e monitoramento diário do nível do reservatório, para reavaliação futura.",
+      "votos": [
+        {"diretor": "Ricardo Andrade", "voto": "relator, aprova a outorga", "ts": "0:22:40", "justificativa": "abastecimento público é uso prioritário e único uso na barragem; condicionantes de monitoramento e metas de redução de perdas", "confianca": "alta"},
+        {"diretor": "Vitor Saback", "voto": "acompanha o relator", "ts": "0:23:33", "justificativa": "parabenizou o relato e destacou a condicionante de redução de perdas", "confianca": "alta"},
+        {"diretor": "Marcelo Cruz", "voto": "acompanha o relator", "ts": "0:23:50", "confianca": "media"},
+        {"diretor": "Oscar Cordeiro", "voto": "acompanha o relator", "ts": "0:24:00", "confianca": "media"},
+        {"diretor": "Christianne Dias", "voto": "acompanha o relator", "ts": "0:24:05", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:24:22",
+      "processo": "1928/2018", "interessado": "Rio Paranapanema Energia S.A.",
+      "assunto": "Outorga de direito de uso de recursos hídricos para a UHE Chavantes (Rio Paranapanema, Chavantes/SP), 404 MW, com vigência até 22/09/2029 (fim da concessão)",
+      "tema": ["outorga", "geração hidrelétrica", "Resolução Conjunta ANA/ANEEL 1305/2015", "Rio Paranapanema"],
+      "relator": "Ricardo Andrade", "resultado": "aprovado por unanimidade (deferimento)",
+      "resumo_voto": "Pedido atende à Resolução Conjunta 1305/2015; outorga mantida pelo prazo da concessão de 1999. Oscar Cordeiro esclareceu que o prazo da outorga costuma acompanhar a concessão, diferentemente do item anterior (10 anos por causa das perdas).",
+      "votos": [
+        {"diretor": "Ricardo Andrade", "voto": "relator, defere a outorga", "ts": "0:32:30", "justificativa": "manutenção da outorga até o fim da concessão", "confianca": "alta"},
+        {"diretor": "Vitor Saback", "voto": "acompanha o relator", "ts": "0:33:20", "confianca": "media"},
+        {"diretor": "Marcelo Cruz", "voto": "acompanha o relator", "ts": "0:33:25", "justificativa": "ressaltou como prudente a manutenção da outorga dentro do prazo da concessão", "confianca": "alta"},
+        {"diretor": "Oscar Cordeiro", "voto": "acompanha o relator", "ts": "0:33:35", "confianca": "media"},
+        {"diretor": "Christianne Dias", "voto": "acompanha o relator", "ts": "0:33:40", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:35:17",
+      "processo": "470/2020", "interessado": "Superintendência de Fiscalização (SFI)",
+      "assunto": "Apresentação do plano anual de fiscalização e segurança de barragens para 2021 (deliberação reservada à reunião administrativa)",
+      "tema": ["seguranca_barragens", "fiscalização e sanções", "Projeto de Integração do Rio São Francisco"],
+      "relator": "não aplicável (apresentação)", "resultado": "tomou conhecimento; sem deliberação",
+      "resumo_voto": "Apresentação técnica; Marcelo Cruz sugeriu ouvir especialistas sobre protocolos de segurança sanitária (covid) nas vistorias de campo; a presidente registrou que os protocolos existentes sejam seguidos.",
+      "votos": [
+        {"diretor": "Marcelo Cruz", "voto": "sem voto; sugestão sobre protocolos de segurança em campo", "ts": "0:55:00", "justificativa": "segurança dos servidores e usuários nas ações de campo", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:55:00",
+      "processo": "469/2020", "interessado": "Superintendência de Fiscalização (SFI)",
+      "assunto": "Apresentação do plano plurianual de fiscalização de usos de recursos hídricos 2020/2023 (deliberação reservada à reunião administrativa)",
+      "tema": ["fiscalização e sanções", "outorga", "regularização de usos"],
+      "relator": "não aplicável (apresentação)", "resultado": "tomou conhecimento; sem deliberação",
+      "resumo_voto": "Apresentação técnica do plano; presidente consignou em ata que a diretoria tomou conhecimento dos dois planos.",
+      "votos": []
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros; trechos das apresentações dos itens 3 e 4 ficaram ininteligíveis.",
+    "Presidente da sessão não é nomeada na legenda; inferida como Christianne Dias (diretora-presidente, tratada por Cris) por ser quem conduz e vota por último; confiança media.",
+    "Atribuição dos votos de Marcelo Cruz, Oscar Cordeiro e Christianne Dias baseada na ordem de chamada; ts aproximados.",
+    "Item 3 e 4: números de processo e minutos aproximados (início do item 4 por volta de 0:55:00); voto de Marcelo Cruz no item 3 é apenas uma sugestão, não voto.",
+    "Nomes de diretores ditos como Victor Sambaqui/Saback na legenda foram normalizados para Vitor Saback."
+  ]
+}

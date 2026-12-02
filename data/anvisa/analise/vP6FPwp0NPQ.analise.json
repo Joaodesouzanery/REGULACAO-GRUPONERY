@@ -1,0 +1,530 @@
+{
+ "meta": {
+  "video_id": "vP6FPwp0NPQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "22ª Reunião Ordinária Pública (ROP 22/2026)",
+  "data": "2026-11-25",
+  "formato": "presencial com transmissão ao vivo",
+  "presidente_da_sessao": "Leandro Safatle (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Leandro Safatle",
+   "Daniela Marreco",
+   "Thiago Campos",
+   "Daniel Meirelles"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão iniciada às 10h01 e encerrada às 16h14; Meirelles não aparece nas votações da tarde (item 3.2.1.1 retirado por ausência do relator).",
+   "Sigilo: 3.1.2.1, 3.1.2.2, 3.1.2.7, 3.1.2.8 e 3.4.10.1 rejeitados por unanimidade; 3.1.2.3 a 3.1.2.6 e 4.2.2.1 e 3.2.1.1 acolhidos.",
+   "Há salto no relógio do vídeo entre 3:14:27 e 5:02:37 (intervalo de almoço)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1",
+   "ts": "0:59:10",
+   "processo": "não informado",
+   "interessado": "GGFIS/COAF (4ª Diretoria)",
+   "assunto": "Abertura de processo de regulação fora da agenda, com dispensa de AIR e consulta pública, e proposta de RDC que altera a RDC 275/2019 (autorização de funcionamento de farmácias e drogarias): exigência de relatório de inspeção prévio para manipulação de medicamentos estéreis, filtro de CNAE e regra de transição",
+   "tema": [
+    "regulação normativa (resolução, dispensa de AIR e CP, urgência sanitária)",
+    "farmácias de manipulação / medicamentos estéreis",
+    "autorização de funcionamento (AF)",
+    "inspeção e fiscalização sanitária",
+    "Sistema Nacional de Vigilância Sanitária"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por maioria quanto ao prazo (transição alterada de 12 meses para 180 dias); demais pontos do voto do relator acompanhados",
+   "resumo_voto": "Relator propôs urgência sanitária, relatório de inspeção emitido em até 12 meses para novos pedidos e transição de 60 dias (licença sanitária) e 12 meses (relatório de inspeção). Thiago Campos divergiu apenas no prazo de transição, propondo 180 dias; Marreco e o presidente acompanharam essa alteração. Sustentações orais de Progenéricos, Sindusfarma, Grupo Farma Brasil, Interfarma e Alanac pediam 30 dias.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova com prazo de transição de 12 meses (vencido no prazo)",
+     "ts": "1:28:08",
+     "justificativa": "urgência sanitária; 59% das inspeções insatisfatórias; 12 meses alinhado com vigilâncias sanitárias; mantém demais pontos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator, diverge quanto ao prazo (180 dias)",
+     "ts": "2:02:24",
+     "justificativa": "prazo de 180 dias razoável e factível diante do risco sanitário; consultou vigilâncias, inclusive SP",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator, com prazo de 180 dias (acompanha Thiago)",
+     "ts": "2:05:55",
+     "justificativa": "risco sanitário e exigência já constante da RDC 67/2007 anexo 4; recursos sem efeito suspensivo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "aprova, diverge quanto ao prazo (180 dias)",
+     "ts": "2:08:39",
+     "justificativa": "acompanha Thiago e Daniela no prazo de 180 dias; equilibra adequação e implementação segura",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "2:12:49",
+   "processo": "não informado",
+   "interessado": "COPEC (pesquisa clínica)",
+   "assunto": "Abertura de processo de regulação (dispensa de AIR e CP) e instrução normativa que revisa os critérios de elegibilidade do procedimento otimizado por reliance (IN 338/2024, RDC 945/2024) em petições de pesquisa clínica",
+   "tema": [
+    "pesquisa clínica",
+    "reliance / confiança regulatória",
+    "regulação normativa (instrução normativa)",
+    "regulação baseada em risco"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Substitui critérios baseados em complexidade por critérios de risco; mantém exclusão de first-in-human, pediátricos menores de 12 anos, gestantes e lactantes; aplica a petições ainda sem primeira manifestação. Sustentação oral do Sindusfarma indicada.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relator, aprova",
+     "ts": "2:14:04",
+     "justificativa": "complexidade não equivale a maior risco; 96 petições seriam enquadradas; alinhado a ICH E6 e Lei 14.874",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra",
+     "ts": "2:25:40",
+     "justificativa": "avanço na racionalização sem flexibilizar segurança",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "2:28:42",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha na íntegra",
+     "ts": "2:29:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "ts": "2:30:18",
+   "processo": "não informado",
+   "interessado": "GGALI/GGAL (alimentos)",
+   "assunto": "Instrução normativa que altera a IN 28/2018 (listas de constituintes, limites de uso, alegações e rotulagem complementar de suplementos alimentares)",
+   "tema": [
+    "suplementos alimentares",
+    "regulação normativa (instrução normativa)",
+    "alimentos"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclui três novos constituintes (extrato de raiz de beterraba, citrato ou similar de magnésio, Bacillus coagulans) e nova alegação funcional para probiótico.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relator, aprova",
+     "ts": "2:30:46",
+     "justificativa": "atualização técnica baseada em evidências, sem flexibilização indevida",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "2:33:54",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra",
+     "ts": "2:34:13",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha na íntegra",
+     "ts": "2:34:25",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.7",
+   "ts": "2:34:48",
+   "processo": "não informado",
+   "interessado": "GGAL (alimentos)",
+   "assunto": "Instrução normativa que altera a IN 367/2025 (constituintes e limites para fórmulas infantis, nutrição enteral e dietoterápicos): inclusão de 2-fucosil-lactose obtido por fermentação",
+   "tema": [
+    "fórmulas infantis",
+    "alimentos",
+    "regulação normativa (instrução normativa)"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclusão do oligossacarídeo 2-fucosil-lactose por processo fermentativo, considerado seguro; sem redução do nível de proteção.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relator, aprova",
+     "ts": "2:35:24",
+     "justificativa": "atualização técnica baseada em evidências",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra",
+     "ts": "2:37:46",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "2:38:01",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha na íntegra",
+     "ts": "2:38:05",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.8",
+   "ts": "2:38:51",
+   "processo": "não informado",
+   "interessado": "GGMON/farmacovigilância; sustentação oral: Horta Baixura Advogados / CPDISA-USP",
+   "assunto": "Relatório de avaliação de resultado regulatório (ARR) da RDC 973/2025 e da IN 306/2025 (retenção de receita e escrituração no SNGPC de agonistas de GLP-1)",
+   "tema": [
+    "avaliação de resultado regulatório",
+    "medicamentos agonistas GLP-1",
+    "retenção de receita / SNGPC",
+    "farmacovigilância"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "pedido de vista (Daniel Meirelles); sem deliberação",
+   "resumo_voto": "Relator votou pela manutenção integral da RDC 973, reclassificação da IN 306 como instrumento de atualização periódica, inclusão dos agonistas duplos GIP/GLP-1, continuidade da fiscalização e nova ARR em 3 anos. Meirelles pediu vista para agregar a visão da fiscalização e discutir o encaminhamento.",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, mantém a RDC 973",
+     "ts": "3:13:47",
+     "justificativa": "problema regulatório persiste: 48% compram sem receita; notificações de uso inadequado de 18,18% contra 4,39% no mundo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "pede vista",
+     "ts": "3:13:56",
+     "justificativa": "agregar a visão da fiscalização sobre esse tipo de produto",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.9",
+   "ts": "3:14:27",
+   "processo": "não informado",
+   "interessado": "GGPAF (5ª Diretoria)",
+   "assunto": "Proposta de consulta pública de RDC sobre importação por pessoa física para uso próprio, com revogação do capítulo 12 da RDC 81/2008",
+   "tema": [
+    "importação de medicamentos por pessoa física",
+    "consulta pública",
+    "regulação normativa (resolução, consulta pública, AIR)",
+    "judicialização da saúde",
+    "portos, aeroportos e fronteiras"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "aprovado por unanimidade (consulta pública de 60 dias)",
+   "resumo_voto": "Consulta pública de 60 dias, com início 7 dias após a publicação no DOU; critérios para caracterizar uso próprio, participação de pessoas jurídicas, decisões judiciais e limite de 3 meses de uso; AIR será complementada. Sustentações orais de pacientes, assessorias e Interfarma/Sindusfarma.",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, aprova",
+     "ts": "5:26:16",
+     "justificativa": "necessidade de clareza e segurança jurídica; antecipar etapa da revisão da RDC 81; consulta pública abre participação social",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "5:49:33",
+     "justificativa": "vale avançar gradualmente; reservou comentários sobre requisitos documentais para a consulta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha na íntegra",
+     "ts": "5:51:40",
+     "justificativa": "consulta pública qualifica a regulação e ouve setores e pacientes",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.1.2.1",
+   "ts": "5:57:42",
+   "processo": "0926796/25-9 (aprox.)",
+   "interessado": "Brainfarma Indústria Química e Farmacêutica S/A",
+   "assunto": "Recurso administrativo sobre plano de mídia e mensagem de alerta em recolhimento voluntário de suplemento alimentar (marca Neugermina); julgado em conjunto com o item 3.1.2.2",
+   "tema": [
+    "recursos administrativos",
+    "recolhimento de produto",
+    "suplementos alimentares",
+    "perda superveniente do objeto"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "recurso extinto/prejudicado por perda superveniente do objeto, por unanimidade",
+   "resumo_voto": "Recolhimentos concluídos e lotes vencidos; decisão não valida nem convalida o plano de mídia; art. 34 da RDC 655/2022 permanece como diretriz.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, extingue por perda do objeto",
+     "ts": "6:02:28",
+     "justificativa": "finalidade da mensagem de alerta exaurida; sem efeito regulatório concreto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha, conhece e julga prejudicado",
+     "ts": "6:07:48",
+     "justificativa": "obrigação de divulgar termina com o recolhimento; ressalva que a exigência de dimensionamento subsiste",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "6:10:27",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.2.2",
+   "ts": "5:57:42",
+   "processo": "0926825/25-9 (aprox.)",
+   "interessado": "Brainfarma Indústria Química e Farmacêutica S/A",
+   "assunto": "Recurso administrativo sobre plano de mídia e mensagem de alerta em recolhimento voluntário de suplemento alimentar (marca Neugermina); julgado em conjunto com o item 3.1.2.1",
+   "tema": [
+    "recursos administrativos",
+    "recolhimento de produto",
+    "suplementos alimentares",
+    "perda superveniente do objeto"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "recurso extinto/prejudicado por perda superveniente do objeto, por unanimidade",
+   "resumo_voto": "Recolhimentos concluídos e lotes vencidos; decisão não valida nem convalida o plano de mídia; art. 34 da RDC 655/2022 permanece como diretriz.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, extingue por perda do objeto",
+     "ts": "6:02:28",
+     "justificativa": "finalidade da mensagem de alerta exaurida; sem efeito regulatório concreto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha, conhece e julga prejudicado",
+     "ts": "6:07:48",
+     "justificativa": "obrigação de divulgar termina com o recolhimento; ressalva que a exigência de dimensionamento subsiste",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "6:10:27",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.2.7",
+   "ts": "6:10:56",
+   "processo": "notificação 0793222/25 (aprox.)",
+   "interessado": "Vida Forte Nutrientes Indústria e Comércio de Produtos Naturais Ltda",
+   "assunto": "Recurso contra decisão da GGREC que não conheceu recurso contra notificação (suplementos Isocrispy Whey e Plant; farinha de arroz); requerimento de sigilo rejeitado",
+   "tema": [
+    "recursos administrativos",
+    "suplementos alimentares",
+    "fiscalização e notificação",
+    "perda superveniente do objeto"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "extinto por perda superveniente do objeto, por unanimidade (com retorno à área técnica sugerido por Marreco)",
+   "resumo_voto": "Investigação arquivada em 01/08/2025 após GGAL concluir pela possibilidade de farinha de arroz; recurso sem utilidade prática.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, extingue por perda do objeto",
+     "ts": "6:19:55",
+     "justificativa": "controvérsia técnica solucionada administrativamente; arquivamento do dossiê",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha, conhece e julga prejudicado",
+     "ts": "6:26:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha, com inclusão do retorno à área técnica para comunicar a empresa",
+     "ts": "6:26:57",
+     "justificativa": "área técnica deve enviar documento expresso à empresa afastando a irregularidade da farinha de arroz, conforme posição da GGAL",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.5.4.1 a 3.5.4.5",
+   "ts": "6:27:32",
+   "processo": "vários (cinco itens julgados em conjunto)",
+   "interessado": "Farmoquímica S/A (linha Varicel)",
+   "assunto": "Recursos contra cancelamento de notificações de cosméticos da linha Varicel por alegações terapêuticas e nome indutor a erro; retorno de vista da diretora Daniela Marreco",
+   "tema": [
+    "recursos administrativos",
+    "cosméticos",
+    "rotulagem e alegações terapêuticas",
+    "fiscalização e sanções"
+   ],
+   "relator": "Rômison Mota (relator original); retorno de vista Daniela Marreco",
+   "resultado": "nova vista pedida pelo presidente Leandro Safatle; sem conclusão",
+   "resumo_voto": "Votos anteriores (reuniões 21/2025 e 18/2026, relatados pela secretária-geral): Mota e Thiago Campos negam provimento; Meirelles dá parcial provimento. Marreco, no voto-vista 293/2026, dá parcial provimento: irregularidade das alegações reconhecida, marca isolada não basta para cancelar, retorno à GGCOS para analisar as novas rotulagens.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "conhece e nega provimento (voto anterior, voto 346/2025)",
+     "ts": "6:27:32",
+     "justificativa": "registrado pela secretária-geral no início do item",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "conhece e nega provimento (voto anterior, voto 268/2026)",
+     "ts": "6:27:32",
+     "justificativa": "registrado pela secretária-geral",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "conhece e dá parcial provimento (voto anterior, voto 297/2026)",
+     "ts": "6:27:32",
+     "justificativa": "registrado pela secretária-geral",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "voto-vista: conhece e dá parcial provimento",
+     "ts": "6:28:42",
+     "justificativa": "proporcionalidade e razoabilidade; marca Varicel isolada não induz a erro; retorno à GGCOS para avaliar rotulagens alteradas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "pede vista",
+     "ts": "6:39:59",
+     "justificativa": "tema exige harmonização e transcende o nome da marca",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.1.2.3 a 3.1.2.6",
+   "ts": "0:54:04",
+   "processo": "não informado",
+   "interessado": "recorrentes não identificados",
+   "assunto": "Recursos administrativos com requerimento de sigilo acatado (composição e formulação de produtos); julgamento em sessão reservada",
+   "tema": [
+    "recursos administrativos",
+    "sigilo empresarial"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "sigilo aprovado por unanimidade; julgamento em sessão reservada (sem conteúdo público)",
+   "resumo_voto": "Apenas a deliberação sobre o sigilo foi pública.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, acata o sigilo",
+     "ts": "0:54:04",
+     "justificativa": "informações técnicas de composição protegidas por sigilo empresarial",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha, defere sessão reservada",
+     "ts": "0:54:38",
+     "justificativa": "a composição quantitativa é o próprio objeto do debate",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha",
+     "ts": "0:55:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha",
+     "ts": "0:55:09",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "2.2",
+   "relator": "Thiago Campos",
+   "motivo": "retirado de pauta pelo diretor relator",
+   "ts": "2:12:49"
+  },
+  {
+   "item": "2.4",
+   "relator": "Daniela Marreco",
+   "motivo": "retirado de pauta pela diretora relatora",
+   "ts": "0:38:39"
+  },
+  {
+   "item": "2.5",
+   "relator": "Daniela Marreco",
+   "motivo": "retirado de pauta pela diretora relatora",
+   "ts": "2:30:18"
+  },
+  {
+   "item": "3.2.1.1",
+   "relator": "Daniel Meirelles",
+   "motivo": "retirado de pauta por ausência do relator; sigilo havia sido acolhido por ele",
+   "ts": "6:39:59"
+  },
+  {
+   "item": "3.1.2.8 (sigilo rejeitado), 3.4.10.1 (sigilo rejeitado) e 4.2.2.1 (sigilo acolhido) e demais itens",
+   "relator": "vários",
+   "motivo": "julgados por circuito deliberativo (prazo de 5 dias úteis)",
+   "ts": "6:39:59"
+  },
+  {
+   "item": "6.1.1 calendário das reuniões ordinárias públicas de 2027",
+   "relator": "Leandro Safatle",
+   "motivo": "pedido, por diretor não identificado na legenda, para adiar para reunião com todos os diretores (colegiado reduzido)",
+   "ts": "6:39:59"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática chama Daniel Meirelles de «Daniel Pereira»; identificado como Daniel Meirelles (4ª Diretoria, voto 297/2026 DIR 4). Rótulos de falante inferidos pelo sistema são pouco confiáveis e foram ignorados.",
+  "Presidente Leandro Safatle identificado pelo nome na abertura; seus votos em itens 2.1 (prazo) e outros têm ts aproximados.",
+  "Números de processo não ditos ou distorcidos pela legenda; marcados como aprox. ou não informado.",
+  "Nos itens 3.5.4.x os votos de Mota, Thiago Campos e Meirelles são de sessões anteriores, citados pela secretária; ts = menção nesta sessão.",
+  "O item 2.1 foi declarado primeiro por unanimidade e depois por maioria quanto ao prazo (2:12:31); resultado interpretado como aprovado, com Meirelles vencido no prazo de 12 meses.",
+  "Nome de diretora Daniela Marreco aparece como «Marec/Danel» em trechos; Alex Campos não está presente (rótulo errado do falante).",
+  "Quem pediu o adiamento do item 6.1.1 não é identificável na legenda."
+ ]
+}

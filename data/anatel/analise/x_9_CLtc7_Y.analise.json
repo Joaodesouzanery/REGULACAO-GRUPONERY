@@ -1,0 +1,549 @@
+{
+ "meta": {
+  "video_id": "x_9_CLtc7_Y",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:11:45); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "958",
+  "data": "2026-10-08",
+  "formato": "híbrido (presencial e virtual)",
+  "presidente_da_sessao": "Baigorri (Carlos Baigorri, Diretor-Presidente)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Alexandre Freire",
+   "Octavio Pieranti",
+   "Edson Holanda",
+   "Suzana Rodrigues"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária 958 do Conselho Diretor; aprovadas ata 957 e da extraordinária 32 (03/09/2026).",
+   "Itens 1 a 9, 11, 13 a 15, 17, 18, 20, 24 a 29, 31, 33 a 37, 39 a 43, 45, 47 e 48 e pedidos de vista 1 e 2 (prorrogação de 120 dias) aprovados por unanimidade em bloco, sem detalhamento no vídeo; não geram itens individuais.",
+   "Registro extrapauta de Pieranti: apoio da Anatel ao TSE no 1º turno; próxima reunião (04/11/2026) presencial, com aniversário da Anatel e despedida de Baigorri da presidência.",
+   "Vicente Aquino, relator dos itens em vista 3, 4 e 5, não participou; Suzana Rodrigues declarou não votar no item 4 por ocupar a vaga do relator original."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3 (em vista)",
+   "ts": "0:17:15",
+   "processo": "53500.002512/2025 (legenda: 535002512025)",
+   "interessado": "Anatel (SPR/SOR)",
+   "assunto": "Proposta de edital de licitação para autorização de uso de radiofrequências nas faixas de 850 MHz, 2,3, 2,5 e 3,5 GHz (submissão à consulta pública); vista de Alexandre Freire na reunião 946",
+   "tema": [
+    "licitação de espectro",
+    "edital",
+    "outorga / radiofrequência",
+    "regulação normativa"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "convertido em diligência por 30 dias",
+   "resumo_voto": "Freire propõe diligência de 30 dias para a SPR, com a SOR, reavaliar a minuta à luz da Resolução 781/2025 (sessões virtuais/híbridas e meios eletrônicos), pois a minuta adota entrega presencial de envelopes físicos. Sem objeções, o presidente converteu em diligência.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: converter em diligência (30 dias)",
+     "ts": "0:17:47",
+     "justificativa": "reavaliar exigência de envelopes físicos e lacração diante da Res. 781/2025 e do processo já tramitar pelo SEI",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "conversão em diligência aprovada (proclamação)",
+     "ts": "0:20:14",
+     "justificativa": "sem manifestação contrária dos demais conselheiros",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "0:20:35",
+   "processo": "53524.001073/2020 (legenda: 53 52400 1073/2020)",
+   "interessado": "Alaris Internet S.A.",
+   "assunto": "Recurso contra decisão da Superintendência de Controle de Obrigações que reconheceu procedência de lançamento de créditos tributários do FUST (apregoado em conjunto com o item 16)",
+   "tema": [
+    "FUST",
+    "recurso administrativo",
+    "fiscalização e sanções"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "pedido de vista do presidente (Baigorri)",
+   "resumo_voto": "Relator propõe conhecer e negar provimento: ocorrência do fato gerador do FUST e valores apurados corretamente. Presidente pede vista.",
+   "votos": [
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, conhecer e negar provimento",
+     "ts": "0:21:18",
+     "justificativa": "fato gerador do FUST verificado e valores devidos ao erário corretamente apurados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista (presidente)",
+     "ts": "0:21:37",
+     "justificativa": "vista dos processos de FUST/PAF; promete trazer voto único sobre a temática na próxima reunião",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "0:20:35",
+   "processo": "5328.009920 (legenda incompleta)",
+   "interessado": "Brasil Tecnopar / Telecomunicações S.A. (legenda)",
+   "assunto": "Recurso contra decisão da Superintendência de Controle de Obrigações que reconheceu procedência de lançamento de créditos tributários do FUST (apregoado em conjunto com o item 12)",
+   "tema": [
+    "FUST",
+    "recurso administrativo",
+    "fiscalização e sanções"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "pedido de vista do presidente (Baigorri)",
+   "resumo_voto": "Relator propõe conhecer e negar provimento: ocorrência do fato gerador do FUST e valores apurados corretamente. Presidente pede vista.",
+   "votos": [
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, conhecer e negar provimento",
+     "ts": "0:21:18",
+     "justificativa": "fato gerador do FUST verificado e valores devidos ao erário corretamente apurados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista (presidente)",
+     "ts": "0:21:37",
+     "justificativa": "vista dos processos de FUST/PAF; promete trazer voto único sobre a temática na próxima reunião",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "ts": "0:21:55",
+   "processo": "53500.008520/2025 (legenda: 53500852025)",
+   "interessado": "Cable Link Radiodifusão Ltda. x Claro S.A.",
+   "assunto": "Recurso contra o Despacho Decisório 12/2026 da Superintendência de Competição (reclamação sobre must-carry no Serviço de Acesso Condicionado - SeAC): carregamento do canal da rede em HD e ordem numérica virtual sequencial",
+   "tema": [
+    "SeAC / TV por assinatura",
+    "must-carry",
+    "recurso administrativo",
+    "competição"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "pedido de vista do presidente (Baigorri)",
+   "resumo_voto": "Relator: conhecer e negar provimento; a lei do SeAC e o RGST não preveem carregamento em HD, não houve prova de discriminação nem de descumprimento da ordem sequencial; Claro atribui a ausência em SP/RJ a pendências da própria recorrente.",
+   "votos": [
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, conhecer e negar provimento",
+     "ts": "0:22:23",
+     "justificativa": "normas não preveem HD; ausência de prova técnica de prejuízo ou discriminação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista (presidente)",
+     "ts": "0:24:25",
+     "justificativa": "vista dos processos de FUST/PAF; promete trazer voto único sobre a temática na próxima reunião",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "ts": "0:24:41",
+   "processo": "53500.110830/2026 (legenda parcial)",
+   "interessado": "TIM S.A.",
+   "assunto": "Pedido de uso de radiofrequência em caráter secundário por 5 anos nas subfaixas de 708-718 MHz e 763-773 MHz (700 MHz), com primários vencedores do leilão 01/2026 (Unifique/Amazônia 5G, segundo a legenda); apregoado em conjunto com o item 23",
+   "tema": [
+    "radiofrequência 700 MHz",
+    "uso secundário",
+    "leilão de espectro",
+    "compartilhamento / exploração industrial",
+    "competição"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "pedido de vista de Edson Holanda",
+   "resumo_voto": "Relator vota indeferir: o arranjo configura exploração industrial com prestadoras com poder de mercado significativo, vedada por 5 anos pelo item 2.2 do anexo 4 do edital 01/2026; admite Claro, Telefônica e Telcomp como terceiras interessadas; indeferimento não impede nova proposta estruturada. Holanda pede vista pela relevância e número de agentes envolvidos.",
+   "votos": [
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, indeferir o pedido",
+     "ts": "0:25:22",
+     "justificativa": "edital veda por 5 anos compartilhamento/exploração industrial com PMS; benefício de eficiência não prevalece sobre texto expresso",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "pede vista",
+     "ts": "0:31:23",
+     "justificativa": "tema relevante, três superintendências e muitos agentes; sem prejulgar nem divergir; pretende voltar na última sessão do presidente",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "ts": "0:24:41",
+   "processo": "53500.110... (legenda parcial)",
+   "interessado": "TIM S.A. (legenda: TSA)",
+   "assunto": "Pedido de uso de radiofrequência em caráter secundário por 5 anos nas subfaixas de 708-718 MHz e 763-773 MHz (700 MHz), com primários vencedores do leilão 01/2026 (Unifique/Amazônia 5G, segundo a legenda); apregoado em conjunto com o item 22",
+   "tema": [
+    "radiofrequência 700 MHz",
+    "uso secundário",
+    "leilão de espectro",
+    "compartilhamento / exploração industrial",
+    "competição"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "pedido de vista de Edson Holanda",
+   "resumo_voto": "Relator vota indeferir: o arranjo configura exploração industrial com prestadoras com poder de mercado significativo, vedada por 5 anos pelo item 2.2 do anexo 4 do edital 01/2026; admite Claro, Telefônica e Telcomp como terceiras interessadas; indeferimento não impede nova proposta estruturada. Holanda pede vista pela relevância e número de agentes envolvidos.",
+   "votos": [
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, indeferir o pedido",
+     "ts": "0:25:22",
+     "justificativa": "edital veda por 5 anos compartilhamento/exploração industrial com PMS; benefício de eficiência não prevalece sobre texto expresso",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "pede vista",
+     "ts": "0:31:23",
+     "justificativa": "tema relevante, três superintendências e muitos agentes; sem prejulgar nem divergir; pretende voltar na última sessão do presidente",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "30",
+   "ts": "0:32:47",
+   "processo": "53500.209121/2015 (legenda: 209121/215)",
+   "interessado": "Matrix Internet Ltda.",
+   "assunto": "Recurso contra decisão da SCO que reconheceu procedência de lançamento de créditos do FUST",
+   "tema": [
+    "FUST",
+    "recurso administrativo",
+    "fiscalização e sanções"
+   ],
+   "relator": "Edson Holanda",
+   "resultado": "pedido de vista do presidente (Baigorri)",
+   "resumo_voto": "Relator: conhecer, negar provimento e determinar que a SCO apure em autos apartados a prestação de SCM sem autorização (item 5.2.2 do relatório de fiscalização). Presidente pede vista.",
+   "votos": [
+    {
+     "diretor": "Edson Holanda",
+     "voto": "relator, conhecer e negar provimento",
+     "ts": "0:33:09",
+     "justificativa": "fato gerador verificado; determina apuração de SCM clandestino em autos apartados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista (presidente)",
+     "ts": "0:33:51",
+     "justificativa": "vista dos processos de FUST/PAF; promete trazer voto único sobre a temática na próxima reunião",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4 (em vista)",
+   "ts": "0:34:19",
+   "processo": "53500.000608/2020 (legenda: 53500608/2020)",
+   "interessado": "Telefônica Brasil S.A. e TIM S.A. (legenda: TAM/TSA)",
+   "assunto": "Anuência prévia a aditivos de contratos de compartilhamento de rede de acesso por rádio (RAN sharing): contrato 2G (2.049 municípios) e single grid 3G/4G; voto-vista de Edson Holanda",
+   "tema": [
+    "compartilhamento de rede (RAN sharing)",
+    "anuência prévia",
+    "competição",
+    "radiofrequência"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado parcialmente nos termos do voto-vista de Edson Holanda",
+   "resumo_voto": "Vista: anuência ao aditivo 2G (2.049 municípios, até 31/12/2030, sem exclusividade); single grid apenas na frente de expansão (265 municípios, até 04/05/2030, com mantença de rede própria da tomadora onde já tem estações e mercado >5%); sem anuência à frente de consolidação (407 municípios); sem vedação prévia a futuros acordos em 2,3/3,5 GHz; direito de adesão de terceiros, transparência, estudo de 6 meses e tomada de subsídios. Presidente proclamou anuência parcial.",
+   "votos": [
+    {
+     "diretor": "Edson Holanda",
+     "voto": "voto-vista: anuência parcial (diverge em parte do relator)",
+     "ts": "0:34:19",
+     "justificativa": "solução que preserva ganhos de compartilhamento e evita consolidação de redes sem instrução e sem aval antitruste (CADE)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator/voto-vista",
+     "ts": "0:53:41",
+     "justificativa": "proposta tecnicamente superior; atende à finalidade do instituto do RAN sharing",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha (de acordo com a solução)",
+     "ts": "0:54:11",
+     "justificativa": "parabeniza a solução e agradece incorporação de sugestão do gabinete",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Suzana Rodrigues",
+     "voto": "manifesta acompanhar; não vota (sucessora do relator original)",
+     "ts": "0:54:25",
+     "justificativa": "declara-se impedida de votar por ocupar a vaga do relator original; enaltece o voto-vista",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha (proclama anuência parcial)",
+     "ts": "0:54:25",
+     "justificativa": "promulgação nos termos do voto-vista",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5 (em vista)",
+   "ts": "0:55:52",
+   "processo": "53500.002822/2029 (legenda: 535002822/29; incerto)",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso contra sanção (Despacho Decisório 55/2024 da SCO) por descumprimento do RGC e do CDC (cobrança indevida, contestação, devolução em dobro); vista de Edson Holanda na reunião 950",
+   "tema": [
+    "recurso administrativo",
+    "sanção / multa",
+    "RGC (consumidor)",
+    "cobrança indevida"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista de Alexandre Freire",
+   "resumo_voto": "Holanda propõe provimento parcial: multa global reduzida a cerca de R$ 135,7 mi para R$ 6,67 mi (valores da legenda, incertos); usa 630.474 contestações como UT no art. 81, par. 1; exclui devoluções em até 30 dias e créditos de fidelização; mantém fraude de subscrição; conversão em obrigação de fazer (conectividade a universidades/IFs; sobra em cobertura móvel no entorno do DF). Pieranti sustenta seu voto 8/2025 e voto complementar 4/2026 com base de contestações maior. Freire pede vista para formar convicção.",
+   "votos": [
+    {
+     "diretor": "Edson Holanda",
+     "voto": "voto-vista: provimento parcial do recurso (diverge do voto de Pieranti na dosimetria)",
+     "ts": "0:55:52",
+     "justificativa": "correção metodológica da base de cálculo e exclusão de devoluções tempestivas e fidelização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "mantém voto 8/2025 e voto complementar 4/2026 (diverge do vistor na base UT)",
+     "ts": "1:22:21",
+     "justificativa": "infração do art. 81 envolve o total de contestações; propõe afastar agravamento de 10%; lista de instituições da RNP atualizada (213 unidades)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "pede vista",
+     "ts": "1:24:27",
+     "justificativa": "necessidade de reavaliar fatos novos e a complexidade da dosimetria; não é juízo antecipado sobre os votos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede vista a Alexandre Freire (proclamação)",
+     "ts": "1:26:19",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6 (em vista)",
+   "ts": "1:26:19",
+   "processo": "53500.103468/2025 (legenda: 53500 103468/2025)",
+   "interessado": "Anatel (Conselho Diretor)",
+   "assunto": "Proposta de criação do Comitê de Implementação de Políticas Públicas (CPP) e submissão à consulta pública; voto-vista de Edson Holanda",
+   "tema": [
+    "institucional",
+    "comitê interno",
+    "políticas públicas",
+    "consulta pública",
+    "governança de compromissos de leilão (GAP, GAIP, GIRED)"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "aprovada a consulta pública nos termos do relator com os acréscimos do voto-vista",
+   "resumo_voto": "Vista: acompanha parcialmente; consulta pública com ajuste prévio para que o CPP não avalie nem proponha ajustes sobre compromissos de leilões com governança própria (Decreto 12.282/2024; GAP, GAIP, GIRED), podendo apenas publicar dados. Relator incorpora a alteração.",
+   "votos": [
+    {
+     "diretor": "Edson Holanda",
+     "voto": "voto-vista: acompanha parcialmente o relator, com delimitação de competências",
+     "ts": "1:26:19",
+     "justificativa": "evitar sobreposição de governança e risco de controle concorrente; parecer da Conjur do Ministério das Comunicações",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator, mantém o voto incorporando a sugestão do vistor",
+     "ts": "1:40:09",
+     "justificativa": "CPP nunca foi concebido como instância de controle; elogia preocupação com conflito de competências",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o vistor (com ressalva)",
+     "ts": "1:43:59",
+     "justificativa": "por colegialidade; ressalva por escrito sobre transparência, accountability e memória institucional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Suzana Rodrigues",
+     "voto": "acompanha o relator com as inserções do vistor",
+     "ts": "1:45:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator com os acréscimos do vistor (promulga aprovação)",
+     "ts": "1:46:16",
+     "justificativa": "parabeniza a convergência",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "32",
+   "ts": "1:46:16",
+   "processo": "53500.008302/2025 (legenda: 53500830 2025)",
+   "interessado": "Anatel",
+   "assunto": "Proposta de resolução da guilhotina regulatória 2025/2026 (revogação e alteração de normativos; item 27 da agenda regulatória)",
+   "tema": [
+    "regulação normativa",
+    "guilhotina regulatória",
+    "agenda regulatória",
+    "TV White Space / TV 3.0"
+   ],
+   "relator": "Suzana Rodrigues",
+   "resultado": "aprovado",
+   "resumo_voto": "Relatora propõe 61 comandos de revogação (55 resoluções), revogação da Res. 747/2021 (TV White Space) e ajustes pontuais; rejeita a proposta da área técnica de excluir o SeAC da obrigação de alertas de emergência.",
+   "votos": [
+    {
+     "diretor": "Suzana Rodrigues",
+     "voto": "relatora, aprova",
+     "ts": "1:47:03",
+     "justificativa": "revisão do estoque normativo; mantém SeAC no regulamento de alertas por ser canal complementar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:56:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "de acordo (elogia a análise, em especial a revogação da Res. 747)",
+     "ts": "1:57:01",
+     "justificativa": "solução equilibrada que não fecha porta a futuras regras técnicas de TV White Space; protege TV 3.0",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:58:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "aprova (promulga)",
+     "ts": "1:58:18",
+     "justificativa": "aprovada a revogação e alteração de normativos",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "44",
+   "ts": "1:58:18",
+   "processo": "53500.013132/2015 (legenda parcial)",
+   "interessado": "Pinternetworks S.A. (Pinter Network)",
+   "assunto": "Recurso contra decisão da SCO que reconheceu procedência de lançamento de créditos do FUST (exercício 2011); apregoado com o item 46",
+   "tema": [
+    "FUST",
+    "recurso administrativo",
+    "SCM / SVA",
+    "fiscalização e sanções"
+   ],
+   "relator": "Suzana Rodrigues",
+   "resultado": "pedido de vista do presidente (Baigorri)",
+   "resumo_voto": "Relatora: conhecer e negar provimento; acesso à internet em rede fixa é SCM, não SVA, e compõe a base do FUST; exclusão exige prova contábil idônea. Presidente pede vista.",
+   "votos": [
+    {
+     "diretor": "Suzana Rodrigues",
+     "voto": "relatora, conhecer e negar provimento",
+     "ts": "1:58:18",
+     "justificativa": "receita de acesso à internet é serviço de telecomunicações; ônus da prova é da recorrente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista (presidente)",
+     "ts": "2:02:17",
+     "justificativa": "vista dos processos de FUST/PAF; promete trazer voto único sobre a temática na próxima reunião",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "46",
+   "ts": "1:58:18",
+   "processo": "53600.003802/2021 (legenda parcial)",
+   "interessado": "Cabo Serviços de Telecomunicações Ltda.",
+   "assunto": "Recurso contra decisão da SCO que reconheceu procedência de lançamento de créditos do FUST (exercício 2020); apregoado com o item 44",
+   "tema": [
+    "FUST",
+    "recurso administrativo",
+    "SCM / SVA",
+    "fiscalização e sanções"
+   ],
+   "relator": "Suzana Rodrigues",
+   "resultado": "pedido de vista do presidente (Baigorri)",
+   "resumo_voto": "Relatora: conhecer e negar provimento; acesso à internet em rede fixa é SCM, não SVA, e compõe a base do FUST; exclusão exige prova contábil idônea. Presidente pede vista.",
+   "votos": [
+    {
+     "diretor": "Suzana Rodrigues",
+     "voto": "relatora, conhecer e negar provimento",
+     "ts": "1:58:18",
+     "justificativa": "receita de acesso à internet é serviço de telecomunicações; ônus da prova é da recorrente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista (presidente)",
+     "ts": "2:02:17",
+     "justificativa": "vista dos processos de FUST/PAF; promete trazer voto único sobre a temática na próxima reunião",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "10 (destaque de Alexandre Freire para retirada de pauta)",
+   "motivo": "retirado de pauta a pedido do gabinete",
+   "ts": "0:14:03"
+  },
+  {
+   "item": "19 (retirada de pauta, pauta de Pieranti)",
+   "motivo": "retirado de pauta",
+   "ts": "0:14:03"
+  },
+  {
+   "item": "38 (retirada de pauta, pauta de Suzana Rodrigues)",
+   "motivo": "retirado de pauta",
+   "ts": "0:14:03"
+  },
+  {
+   "item": "pedidos de vista 7 e 8",
+   "motivo": "retirados de pauta",
+   "ts": "0:14:03"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo, valores e nomes distorcidos (ex.: Pieranti aparece como Pierante/Perante, Baigorri como Baigorre/Bigor); processos marcados como parciais ou incertos.",
+  "Presidente da sessão não nomeado na legenda; atribuído a Baigorri (Presidente desde 13/04/2022, mandato até 04/11/2026 em mandatos.json) pela fala de encerramento sobre sua despedida; votos do presidente com confiança media/baixa.",
+  "Os rótulos de falante da legenda listam Otavio Rodrigues, que não é conselheiro presente; trata-se de Octavio Pieranti (Otávio Pieranti).",
+  "Itens 22 e 23: nomes das empresas primárias do 700 MHz (Unifique, Amazônia 5G) e processo do item 23 incertos na legenda.",
+  "Item 5: valores de multa lidos pelo vistor aparecem truncados na legenda; resumo usa só valores consistentes.",
+  "Item 4: voto de Freire/Pieranti/Suzana inferido das falas curtas; Suzana disse não votar.",
+  "Votos dos conselheiros que não se manifestaram em itens de vista não são registrados."
+ ]
+}

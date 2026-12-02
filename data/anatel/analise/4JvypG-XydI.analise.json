@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "video_id": "4JvypG-XydI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (reunião começa ~0:11:42, após vídeos institucionais)",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "954",
+  "data": "2026-06-12",
+  "formato": "reunião ordinária do Conselho Diretor",
+  "presidente_da_sessao": "Baigorri (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Octavio Pieranti",
+   "Edson Holanda",
+   "Nilo Pasquali"
+  ],
+  "ausentes": [
+   "Alexandre Freire"
+  ],
+  "observacoes": [
+   "Sessão curta: extrapautas (elogio ao estudo sobre postos de trabalho em telecom e radiodifusão, por Nilo Pasquali; destaque do regimento do GT de consensualidade, por Edson Holanda), ata da 953 (7/5/2026) e itens por unanimidade em bloco; só o item 19 foi destacado.",
+   "Alexandre Freire ausente por motivo de força maior: todos os itens de sua pauta retirados."
+  ]
+ },
+ "itens": [
+  {
+   "id": "19",
+   "ts": "0:46:30",
+   "processo": "53500.001497/2026",
+   "interessado": "Anatel / SPR",
+   "assunto": "Submissão a consulta pública da proposta de Agenda Regulatória para o biênio 2027-2028",
+   "tema": [
+    "regulação normativa (agenda regulatória)",
+    "consulta pública"
+   ],
+   "relator": "Nilo Pasquali",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Relator apresenta a proposta de agenda do próximo ciclo (a atual é 2025-2026, com 39 itens); a agenda do ciclo seguinte precisa ser aprovada até dezembro. Demais conselheiros acompanham.",
+   "votos": [
+    {
+     "diretor": "Nilo Pasquali",
+     "voto": "relator, aprova",
+     "ts": "0:46:46",
+     "confianca": "alta",
+     "justificativa": "apresenta a proposta de consulta pública da agenda 2027-2028"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator",
+     "ts": "1:01:57",
+     "confianca": "alta",
+     "justificativa": "apoia na íntegra; se disponível para antecipar metas se houver maturidade do setor"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator",
+     "ts": "1:02:38",
+     "confianca": "alta",
+     "justificativa": "parabeniza a apresentação"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "1:02:50",
+     "confianca": "media",
+     "justificativa": "acompanha na íntegra; promulga o item"
+    }
+   ]
+  },
+  {
+   "id": "bloco-unanimidade",
+   "ts": "0:45:41",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens aprovados por unanimidade em bloco: Pieranti (6, 8, 11, 12); Holanda (13, 14, 16, 17, 18); Pasquali (20 a 22, 24 a 28, 30)",
+   "tema": [
+    "itens em bloco"
+   ],
+   "relator": "vários",
+   "resultado": "aprovados por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Itens sem destaque aprovados em bloco; processos não detalhados na sessão.",
+   "votos": []
+  }
+ ],
+ "retirados": [
+  {
+   "item": "Todos os itens da pauta de Alexandre Freire",
+   "motivo": "ausência do conselheiro"
+  },
+  {
+   "item": "Itens 7, 9 e 10 (Pieranti)",
+   "motivo": "retirada de pauta"
+  },
+  {
+   "item": "Item 15 (Holanda)",
+   "motivo": "retirada de pauta"
+  },
+  {
+   "item": "Itens 23 e 29 (Pasquali)",
+   "motivo": "retirada de pauta"
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente não nomeado pela legenda; identificado como Baigorri (citado como «Presidente Baigorre» por Edson Holanda), voto atribuído com confiança média.",
+  "Falantes inferidos erram: a abertura aparece como Edson Holanda mas é o presidente.",
+  "Itens em bloco por unanimidade sem detalhe de processo; votos individuais não registrados.",
+  "Primeiros 11 minutos são vídeos institucionais, sem deliberação. Número do processo do item 19 lido da legenda (535001 497/2026), incerto."
+ ]
+}

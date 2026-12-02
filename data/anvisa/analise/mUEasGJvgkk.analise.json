@@ -1,0 +1,621 @@
+{
+ "meta": {
+  "video_id": "mUEasGJvgkk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:17); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "17",
+  "data": "2026-09-16",
+  "formato": "presencial/híbrida (reunião ordinária pública)",
+  "presidente_da_sessao": "Leandro Safatle (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Leandro Safatle",
+   "Daniela Marreco",
+   "Thiago Campos",
+   "Marcelo Moreira"
+  ],
+  "ausentes": [
+   "Daniel Meirelles (inferido de fala sobre quórum reduzido)"
+  ],
+  "observacoes": [
+   "Sessão aberta às 9:55 e encerrada às 13:49 de 16/09/2026; demais itens serão julgados em circuito deliberativo (5 dias úteis).",
+   "Retirados: item 2.3 (pelo relator) e item 4.3.2.1 (retirado por Daniela Marreco, a ser deliberado em circuito).",
+   "Itens 3.4.2.3 e 3.4.10.1 foram invertidos na ordem a pedido do recorrente.",
+   "Itens com requerimento de sigilo (3.1.1, 3.1.3.1) deliberados em sigilo e sem conteúdo na transmissão; manifestações orais por vídeo nos itens 2.4, 2.5, 3.1.1.1, 3.1.2.3 e 3.1.2.5."
+  ]
+ },
+ "itens": [
+  {
+   "id": "S-3.1.1",
+   "ts": "0:48:25",
+   "processo": "",
+   "interessado": "Recorrente não identificado (medicamento para ELA associada a GNSOD1)",
+   "assunto": "Requerimento de sigilo da apreciação do item 3.1.1 (pedido de registro de medicamento para esclerose lateral amiotrófica ultra rara)",
+   "tema": [
+    "sigilo",
+    "registro de medicamentos",
+    "recurso administrativo"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "sigilo deferido (a legenda do anúncio do resultado está truncada; todos acompanharam)",
+   "resumo_voto": "Relator acata o pedido de sigilo; Thiago Campos justifica pela natureza preparatória, dados clínicos e informações sensíveis de produto inovador.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, acata o sigilo",
+     "ts": "0:48:25",
+     "justificativa": "relator do item; acata o requerimento",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:48:47",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator, defere o sigilo",
+     "ts": "0:48:52",
+     "justificativa": "publicidade é diretriz, mas há excepcionalidade: dados clínicos, informações sensíveis de produto inovador ainda não no mercado; debates têm natureza preparatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "0:49:54",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "S-3.1.3.1",
+   "ts": "0:49:57",
+   "processo": "",
+   "interessado": "Recorrente não identificado",
+   "assunto": "Requerimento de sigilo da apreciação do item 3.1.3.1",
+   "tema": [
+    "sigilo",
+    "recurso administrativo"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "sigilo deferido por unanimidade",
+   "resumo_voto": "Relator acata o requerimento; Thiago aponta elementos que podem comprometer segurança e dados sensíveis.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, acata o sigilo",
+     "ts": "0:49:57",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:50:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator, defere o sigilo",
+     "ts": "0:50:29",
+     "justificativa": "elementos que podem comprometer a segurança e dados sensíveis",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "0:50:46",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "S-3.1.2.3",
+   "ts": "0:51:05",
+   "processo": "",
+   "interessado": "Recorrente não identificado",
+   "assunto": "Requerimento de sigilo da apreciação do item 3.1.2.3 (item pulado e retomado)",
+   "tema": [
+    "sigilo",
+    "recurso administrativo"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "sigilo rejeitado por unanimidade",
+   "resumo_voto": "Relator não acata o requerimento de sigilo.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, indefere o sigilo",
+     "ts": "0:51:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:51:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "0:52:16",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "0:52:22",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "S-3.4.2.3",
+   "ts": "0:52:47",
+   "processo": "",
+   "interessado": "Biogen Suplementos Nutricionais",
+   "assunto": "Requerimento de sigilo da apreciação do item 3.4.2.3 (recurso Biogen)",
+   "tema": [
+    "sigilo",
+    "fiscalização e sanções",
+    "recurso administrativo"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "sigilo rejeitado por unanimidade",
+   "resumo_voto": "Relator indefere pelos mesmos fundamentos do indeferimento na ROP 12 de 08/07/2026.",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, indefere o sigilo",
+     "ts": "0:52:47",
+     "justificativa": "mesmos fundamentos de indeferimento do pedido de revisão julgado na ROP 12 de 8 de julho de 2026",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:53:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "0:53:29",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "0:53:31",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "0:53:47",
+   "processo": "",
+   "interessado": "Gerência Geral de Alimentos (GGALI); agenda regulatória 2026/2027 tema 3.30",
+   "assunto": "Proposta de instrução normativa que altera a IN 28/2018 (listas de constituintes, limites de uso, alegações e rotulagem complementar de suplementos alimentares). Voto 244/2026",
+   "tema": [
+    "suplementos alimentares",
+    "regulação normativa",
+    "alimentos"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Cinco novos constituintes (um nutriente, quatro bioativos), ampliação de uso de um constituinte como fonte de colina e três novas alegações; fluxo com dispensa de AIR e CP (baixo impacto); sem flexibilização dos padrões sanitários.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relator, aprova",
+     "ts": "0:54:30",
+     "justificativa": "atualização técnica baseada em evidências, reduz barreiras técnicas sem aumento de risco",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha na íntegra",
+     "ts": "0:58:54",
+     "justificativa": "atualização periódica essencial para produtos seguros e avaliados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra",
+     "ts": "0:59:56",
+     "justificativa": "solução regulatória adequada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator, aprova",
+     "ts": "1:00:16",
+     "justificativa": "atualização demonstra atuação qualificada da área técnica e amplia acesso a produtos seguros",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1.1",
+   "ts": "1:01:02",
+   "processo": "",
+   "interessado": "GGMED/COPEC; edital de chamamento",
+   "assunto": "Edital de chamamento para seleção de desenvolvedores de medicamentos inovadores para o projeto de aconselhamento regulatório em ambiente colaborativo (estudos clínicos confirmatórios)",
+   "tema": [
+    "pesquisa clínica",
+    "registro de medicamentos",
+    "inovação",
+    "regulação normativa"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "apresentado e acompanhado pelos diretores; sem declaração formal do resultado na legenda (publicação no DOU prevista para a semana seguinte)",
+   "resumo_voto": "Seleção de oito projetos com prioridade a desenvolvedores nacionais; desenho clínico discutido tem caráter vinculante; não substitui a avaliação nem antecipa aprovação de registro; alinhado à missão 2 da Nova Indústria Brasil.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relator, apresenta o edital",
+     "ts": "1:01:29",
+     "justificativa": "previsibilidade e interlocução precoce, fortalecimento da capacidade nacional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha, elogia a iniciativa",
+     "ts": "1:06:10",
+     "justificativa": "aconselhamento regulatório concilia inovação e proteção da saúde; cita edital de dispositivos médicos com 272 propostas",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha, elogia a iniciativa",
+     "ts": "1:09:40",
+     "justificativa": "parabeniza a diretora; novos mecanismos para encurtar o tempo de análise",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha, elogia a iniciativa",
+     "ts": "1:11:09",
+     "justificativa": "passo importante para as equipes e as filas; inovação e rigor sanitário se fortalecem",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "1:12:20",
+   "processo": "",
+   "interessado": "GGMED; RDC 954/2024 e RDC 31/2014",
+   "assunto": "Abertura de processo administrativo de regulação e minuta de RDC que altera a RDC 954/2024 (registro simplificado de medicamentos clones; transferência de titularidade). Voto 246/2026",
+   "tema": [
+    "registro de medicamentos",
+    "medicamentos clones",
+    "regulação normativa",
+    "transferência de titularidade"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Preserva vínculos clone-matriz constituídos sob a RDC 31/2014 (831 registros) em transferência de titularidade, inclusive entre grupos econômicos distintos em fusão, cisão, incorporação e sucessão; veda perpetuar via mera operação comercial (parágrafo 6º); dispensa AIR e CP, com reunião com o setor em 12/08/2026.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relator, aprova",
+     "ts": "1:12:51",
+     "justificativa": "segurança jurídica, evita cancelamento de registros aptos sem ganho sanitário, reduz ônus à Anvisa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha na íntegra",
+     "ts": "1:27:30",
+     "justificativa": "ajuste pontual que dá previsibilidade e preserva a responsabilidade dos detentores de registro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra, com ressalvas de técnica normativa",
+     "ts": "1:28:50",
+     "justificativa": "direito intertemporal (LINDB arts. 23 e 24): proteger o passado sem perpetuar transferências comerciais entre grupos; pede clareza do alcance dos parágrafos 3º, 4º e 6º",
+     "tom": "analítico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator, aprova",
+     "ts": "1:35:07",
+     "justificativa": "clareza normativa da RDC 954",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4/2.5",
+   "ts": "1:36:00",
+   "processo": "",
+   "interessado": "GGTAB (GGTAB/Gerência de Registro e Fiscalização de Produtos Fumígenos); agenda regulatória 16.2 e 16.3; sustentação oral da Abifumo (Edmilson Alves)",
+   "assunto": "Abertura única de processos administrativos de regulação e consultas públicas (45 dias) de instruções normativas com advertências sanitárias para embalagens (RDC 838/2023, revoga IN 332/2024) e para expositores e mostruários (RDC 840/2023, revoga IN 331/2024) de produtos fumígenos derivados do tabaco. Voto 183/2026",
+   "tema": [
+    "tabaco",
+    "advertências sanitárias",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade (abertura dos processos com dispensa de AIR e consultas públicas de 45 dias)",
+   "resumo_voto": "Novas imagens (câncer de língua e de mama, impotência, aborto), mensagem 'fumar mata' com pictograma e 'procure tratamento no SUS'; atualização periódica para manter a efetividade da comunicação de risco.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova",
+     "ts": "1:50:11",
+     "justificativa": "advertências são instrumento de controle do tabagismo, estimulam cessação e previnem iniciação; Convenção-Quadro da OMS",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra",
+     "ts": "2:01:45",
+     "justificativa": "pede interlocução com o Ministério da Saúde na consulta e testar a compreensão das imagens pelo público",
+     "tom": "técnico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha integralmente",
+     "ts": "2:04:57",
+     "justificativa": "consulta pública ampla e revisão periódica evitam perda do efeito novidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator, aprova",
+     "ts": "2:06:38",
+     "justificativa": "atualização periódica preserva a capacidade de comunicar os danos",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "ts": "2:08:20",
+   "processo": "",
+   "interessado": "GGTOX; ingrediente ativo metoxibiciclona (M56); contribuição da Syngenta (consulta pública 1389/2026)",
+   "assunto": "Proposta de IN para incluir monografia na relação de ingredientes ativos de agrotóxicos, saneantes, desinfestantes e preservativos de madeira (IN 103/2021). Voto 207/2026",
+   "tema": [
+    "agrotóxicos",
+    "toxicologia",
+    "regulação normativa"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Contribuição da empresa acatada (AEOL do operador 0,068 mg/kg/dia); texto sem análise da Procuradoria por ser assunto técnico (OS 117/2022).",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova",
+     "ts": "2:08:48",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra",
+     "ts": "2:12:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "2:12:23",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator, aprova",
+     "ts": "2:12:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.7",
+   "ts": "2:12:30",
+   "processo": "",
+   "interessado": "GGCOS (cosméticos e saneantes); consulta pública 1397/2026 sem contribuições",
+   "assunto": "Proposta de IN para alterar monografia (H08.1, alosulfurom-metílico, grânulo dispersível, jardinagem amadora) na relação da IN 103/2021. Voto 204/2026",
+   "tema": [
+    "agrotóxicos",
+    "saneantes",
+    "regulação normativa"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização periódica; minuta igual à da consulta pública (sem contribuições).",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova",
+     "ts": "2:13:29",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra",
+     "ts": "2:16:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "2:16:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator, aprova",
+     "ts": "2:16:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.8",
+   "ts": "2:16:50",
+   "processo": "253510317/2014-64 (numeração da legenda, incerta)",
+   "interessado": "GGTPS e GGTES; processamento de dispositivos médicos (RDC 156/2006, RE 2605 e 2606)",
+   "assunto": "Retorno de vista do Diretor-Presidente: aprovação do relatório de AIR e abertura de 4 consultas públicas (120 dias) de RDC sobre processamento de dispositivos médicos: boas práticas em serviços de saúde, em empresas processadoras, diretrizes de garantia da qualidade/validação e enquadramento de dispositivos de uso único ou reutilizáveis. Voto-vista 280/2026",
+   "tema": [
+    "dispositivos médicos",
+    "processamento e reuso",
+    "análise de impacto regulatório",
+    "consulta pública",
+    "regulação normativa",
+    "voto-vista"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade, com consultas públicas de 120 dias",
+   "resumo_voto": "Vista pedida em 2020 (ROP 13/2020, voto 129/2020 da então relatora); modelo integrado em quatro eixos, critérios objetivos de reuso proibido, validação, rastreabilidade, autorização de funcionamento para empresas processadoras e tecnovigilância.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "voto-vista: aprova AIR e abertura das quatro consultas públicas (120 dias)",
+     "ts": "2:26:55",
+     "justificativa": "modelo integrado enfrenta fragmentação normativa, lacunas de validação e rastreabilidade; benchmark de 20 países",
+     "tom": "detalhado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, não apresenta novo voto; considera as minutas maduras para consulta pública",
+     "ts": "3:18:08",
+     "justificativa": "voto 129/2020 já proferido nos autos pela relatoria anterior; propõe manter a relatoria, sem novo sorteio",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o voto-vista",
+     "ts": "3:25:52",
+     "justificativa": "propostas amadurecidas, processamento já ocorre no SUS; destaca a tecnovigilância e sugere debater no futuro que a regra seja a reutilização, com o fabricante provando a inviabilidade; levanta questão de ordem sobre o tempo da vista e a relatoria",
+     "tom": "analítico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "3:32:54",
+     "justificativa": "solução integrada reduz lacunas e dá segurança jurídica e sanitária; participação social essencial",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.4.10.1",
+   "ts": "3:41:08",
+   "processo": "4 processos (números ilegíveis na legenda)",
+   "interessado": "Sanofi Medley Farmacêutica (sustentação oral de Ivan Fernandes da Cunha)",
+   "assunto": "Julgamento conjunto de quatro recursos administrativos sobre cobrança de complemento da Taxa de Fiscalização de Vigilância Sanitária (TFVS), Portaria Interministerial 701/2015 e mandado de segurança coletivo. Voto 166/2026",
+   "tema": [
+    "taxa de fiscalização (TFVS)",
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "recursos conhecidos e improvidos; aprovado por unanimidade dos votantes (Marcelo Moreira impedido)",
+   "resumo_voto": "Lançamentos refeitos em 2023 com nova planilha e reabertura de prazo; sem cerceamento de defesa; pagamentos considerados mas sem prova de quitação integral; multa de mora conforme art. 63, par. 2º da Lei 9.430/96.",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, nega provimento aos quatro recursos",
+     "ts": "3:52:12",
+     "justificativa": "sem vício nos lançamentos nem comprovação de quitação integral; mantém as decisões da GGREC",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "impedido",
+     "ts": "3:56:52",
+     "justificativa": "participou do julgamento em instância anterior (arestos de 2023 e 2024)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra o relator",
+     "ts": "3:57:43",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha na íntegra o relator",
+     "ts": "3:57:56",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.2.3",
+   "ts": "3:58:20",
+   "processo": "",
+   "interessado": "Biogen Suplementos Nutricionais Ltda. (sustentação oral de Thiago Pereira)",
+   "assunto": "Recurso contra decisão da GGFIS/GGEC que manteve recolhimento e proibição de comercialização de todos os produtos fabricados até 9/04/2026 por falhas graves de BPF (inspeção de fevereiro de 2026). Voto 248/2026",
+   "tema": [
+    "boas práticas de fabricação",
+    "suplementos alimentares",
+    "recolhimento",
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "parcial provimento, aprovado por unanimidade",
+   "resumo_voto": "Afasta o recolhimento universal; mantém recolhimento e proibições dos produtos com constituinte não autorizado (IN 28/2018); demais produtos voltam condicionados a laudo satisfatório por lote e adequação de rotulagem de alergênicos (RDC 727/2022); comunicação de risco em 30 dias; sigilo genérico indeferido.",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, dá parcial provimento",
+     "ts": "4:05:23",
+     "justificativa": "presunção absoluta de risco sem prova em contrário não é juízo técnico; 314 laudos sem reprovação, reinspeção satisfatória; mantém controle onde há risco de alergênicos e constituintes não autorizados",
+     "tom": "firme",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "4:10:34",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "4:11:02",
+     "justificativa": "voto detalha especificidades de cada produto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "4:11:19",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.3",
+   "motivo": "retirado de pauta pelo diretor relator"
+  },
+  {
+   "id": "4.3.2.1",
+   "motivo": "retirado por Daniela Marreco; seria deliberado em circuito deliberativo"
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente Leandro Safatle atribuído por inferência (preside e vota por último, nome confirmado pelas falas dos demais e por mandatos.json); confiança media nos votos de acompanhamento dele.",
+  "Rótulos de falantes da legenda são inferidos e frequentemente errados (ex.: nomes Frederico Fernandes, Alessandra Soares, Antonio Barra Torres, Renato Porto aparecem só como marcação da legenda; as falas foram atribuídas pelo conteúdo).",
+  "Atribuição de 3:18:08 a Marcelo Moreira e de 3:15:45 e 3:20:32 a Thiago Campos é inferida do conteúdo.",
+  "Itens de sigilo (3.1.1, 3.1.2.3, 3.1.3.1): conteúdo não público; resultado do 3.1.1 truncado na legenda; relatoria atribuída ao presidente pelo texto 'minha relatoria'.",
+  "Itens 2.8 e 3.4.10.1: números de processo ilegíveis na legenda; Marcelo Moreira impedido no 3.4.10.1 por inferência do contexto.",
+  "Item 1.1 (edital): sem declaração formal de resultado na legenda.",
+  "Minutos de quem só acompanha o relator são aproximados; números e nomes de servidores podem estar errados na legenda."
+ ]
+}

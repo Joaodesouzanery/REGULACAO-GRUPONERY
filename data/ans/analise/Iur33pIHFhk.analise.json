@@ -1,0 +1,285 @@
+{
+ "meta": {
+  "video_id": "Iur33pIHFhk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "644",
+  "data": "2026-10-10",
+  "formato": "presencial/híbrido",
+  "presidente_da_sessao": "Wadih Damous (Diretor-Presidente, inferido)",
+  "diretores_presentes": [
+   "Wadih Damous",
+   "Lenise Secchin",
+   "Carla Soares",
+   "Celina Oliveira",
+   "não identificado (Chico Dângel)"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária; sessão começa ~0:06."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:06:16",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Aprovação das atas da reunião ordinária anterior e da 11ª reunião extraordinária de 25/09/2026",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atas aprovadas sem ressalvas.",
+   "votos": []
+  },
+  {
+   "id": "2",
+   "ts": "0:06:40",
+   "processo": "33910.009781/2026 (legenda: 3391009 781/2026)",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Proposta de alteração da Instrução Normativa DIPRO nº 31: monitoramento da garantia de atendimento dos beneficiários; abertura de consulta pública",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "monitoramento da garantia de atendimento",
+    "NIP",
+    "operadoras odontológicas",
+    "suspensão de comercialização de planos"
+   ],
+   "relator": "Lenise Secchin",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova exposição de motivos, nota técnica de dispensa de AIR, proposta de resolução normativa que altera a IN e consulta pública. Suspensão de planos só para operadoras outlier com piora reincidente; operadoras exclusivamente odontológicas seguem monitoradas sem suspensão.",
+   "votos": [
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "relator, aprova",
+     "ts": "0:33:52",
+     "justificativa": "Aprovação da exposição de motivos, da nota técnica de dispensa de AIR (art. 4º Decreto 10.411), da proposta de RN e autorização de consulta pública (RN 548); incorporou contribuições da DIFIS em voto complementar.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:36:28",
+     "justificativa": "Parabeniza a equipe; destaca a importância da consulta pública para colher a percepção do setor e da sociedade; aprova.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:37:55",
+     "justificativa": "Diretor chamado «Chico Dângel» na legenda; nome fora da lista do config",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Celina Oliveira",
+     "voto": "acompanha o relator",
+     "ts": "0:38:01",
+     "justificativa": "Agradece à equipe técnica e acompanha a relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "acompanha o relator",
+     "ts": "0:38:14",
+     "justificativa": "Presidente da sessão (inferido de mandatos.json); vota por último",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:38:14",
+   "processo": "33910.076/2026 (número incerto na legenda)",
+   "interessado": "",
+   "assunto": "Extrapauta: atualização do Rol de Procedimentos e Eventos em Saúde; UAT 21 (broncoscopia com criobiópsia transbrônquica para suspeita de doença pulmonar intersticial); retorno da consulta pública e nota técnica de recomendação final",
+   "tema": [
+    "rol de procedimentos",
+    "incorporação de tecnologia",
+    "avaliação de tecnologia em saúde",
+    "regulação normativa"
+   ],
+   "relator": "Lenise Secchin",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova relatório da participação social (CP 174), relatório final da Cosaúde, nota técnica de recomendação final favorável e RN que inclui a técnica no Rol com DUT.",
+   "votos": [
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "relator, aprova",
+     "ts": "0:45:03",
+     "justificativa": "Destaca a qualidade da ATS da equipe e a gravidade da doença; aprova a inclusão no Rol.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:46:47",
+     "justificativa": "Acompanha integralmente o voto da relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:47:03",
+     "justificativa": "Diretor chamado «Chico Dângel» na legenda; nome fora da lista do config",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Celina Oliveira",
+     "voto": "acompanha o relator",
+     "ts": "0:47:12",
+     "justificativa": "Agradece à equipe e acompanha a relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "acompanha o relator",
+     "ts": "0:47:30",
+     "justificativa": "Presidente da sessão (inferido de mandatos.json); vota por último",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:47:40",
+   "processo": "33910.708/2026 (legenda incerta)",
+   "interessado": "Tribunal Regional Federal da 5ª Região (TRF5)",
+   "assunto": "Acordo de cooperação técnica entre ANS e TRF5, programa Parceiros da Cidadania (vigência 36 meses)",
+   "tema": [
+    "acordo de cooperação técnica",
+    "institucional"
+   ],
+   "relator": "Celina Oliveira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovado o ACT, sem óbices jurídicos da Procuradoria; voto escrito registrado no processo.",
+   "votos": [
+    {
+     "diretor": "Celina Oliveira",
+     "voto": "relator, aprova",
+     "ts": "0:47:40",
+     "justificativa": "Estreitar canais de comunicação e intercâmbio técnico; Procuradoria sem óbices.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "acompanha o relator",
+     "ts": "0:48:57",
+     "justificativa": "Parabeniza a relatora e acompanha integralmente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:49:14",
+     "justificativa": "Acompanha integralmente e reforça o diálogo com parceiros.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:49:39",
+     "justificativa": "Diretor chamado «Chico Dângel» na legenda; nome fora da lista do config",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "acompanha o relator",
+     "ts": "0:49:42",
+     "justificativa": "Presidente da sessão (inferido de mandatos.json); vota por último",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:49:50",
+   "processo": "",
+   "interessado": "Confederação Nacional de Saúde (ofício)",
+   "assunto": "Informe extrapauta: cobertura obrigatória do teste NAT malária por componente hemoterápico (Portaria MS de 30/09/2026)",
+   "tema": [
+    "rol de procedimentos",
+    "cobertura obrigatória",
+    "hemoterapia",
+    "informe"
+   ],
+   "relator": "Lenise Secchin",
+   "resultado": "informe realizado, sem votação",
+   "resumo_voto": "Exame tem cobertura obrigatória; será divulgado comunicado e atualizada a correlação TUSS/Rol. Carla Soares sugeriu parecer técnico fixo na área de pareceres assistenciais, acatado.",
+   "votos": [
+    {
+     "diretor": "Carla Soares",
+     "voto": "sugere parecer técnico",
+     "ts": "0:53:55",
+     "justificativa": "Propõe, além do comunicado, parecer técnico em área fixa para fácil acesso futuro; acatado.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:54:50",
+   "processo": "",
+   "interessado": "Operadoras (processos sancionadores, ressarcimento ao SUS)",
+   "assunto": "Lote de processos administrativos da DIFIS: 322 pautados (226 sancionadores, 92 ressarcimento ao SUS, 2 doença e lesão preexistente, 2 parcelamento de ressarcimento)",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "processo sancionador"
+   ],
+   "relator": "",
+   "resultado": "aprovados, ressalvados os processos com impedimento",
+   "resumo_voto": "Votação em bloco; cada diretor aprova exceto onde há impedimento.",
+   "votos": [
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "aprova",
+     "ts": "0:55:40",
+     "justificativa": "Aprova todos, exceto os de impedimento.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:55:46",
+     "justificativa": "Diretor chamado «Chico Dângel» na legenda; nome fora da lista do config",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "aprova",
+     "ts": "0:55:52",
+     "justificativa": "Aprova em bloco, exceto impedimentos.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Celina Oliveira",
+     "voto": "aprova",
+     "ts": "0:56:00",
+     "justificativa": "Aprova todos sem impedimento.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "acompanha o relator",
+     "ts": "0:56:04",
+     "justificativa": "Aprova todos sem impedimento (fala final sem nome na legenda).",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: atribuído a Wadih Damous (Diretor-Presidente desde 2025-09-02 em mandatos.json), confiança média.",
+  "Diretor chamado «Chico Dângel» na legenda não consta da lista; registrado como não identificado.",
+  "Data do cabeçalho 2026-10-10 (sábado) e numeração (legenda diz 64/644; ata citada como 18 de outubro) incertas; fala de encerramento sugere sexta, 9/10.",
+  "Números de processo e nomes de gerentes distorcidos pela legenda.",
+  "Item 1 sem votos individuais; item 6 votado em bloco; votos de seguidores com ts aproximado.",
+  "Legenda chama a relatora de Lení/Leníse Sequim, mapeada para Lenise Secchin; «Celina Ferro» para Celina Oliveira."
+ ]
+}

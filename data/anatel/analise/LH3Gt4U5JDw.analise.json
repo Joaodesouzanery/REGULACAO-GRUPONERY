@@ -1,0 +1,629 @@
+{
+ "meta": {
+  "video_id": "LH3Gt4U5JDw",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "953",
+  "data": "2026-05-07",
+  "formato": "presencial/híbrida",
+  "presidente_da_sessao": "Baigorri (Presidente)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Alexandre Freire",
+   "Octavio Pieranti",
+   "Edson Holanda",
+   "Nilo Pasquali"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária 953 de 07/05/2026; encerrada com próxima reunião em 11/06/2026.",
+   "Ata da 952 aprovada.",
+   "Itens aprovados em bloco por unanimidade não têm assunto individual na legenda."
+  ]
+ },
+ "itens": [
+  {
+   "id": "EP1",
+   "ts": "0:05:22",
+   "processo": "",
+   "interessado": "Anatel (CINT, Comitê de Espectro e Órbita)",
+   "assunto": "Extrapauta: white paper sobre uso sustentável dos recursos de espectro e órbita (sustentabilidade espacial, constelações não geoestacionárias)",
+   "tema": [
+    "extrapauta",
+    "sustentabilidade espacial",
+    "espectro e órbita",
+    "satélites não geoestacionários",
+    "Starlink"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "apresentado (sem deliberação)",
+   "resumo_voto": "Freire apresenta o white paper, resultado da iniciativa 24 da Agenda Regulatória 2025/2026, agradece equipes e o presidente Baigorri.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "apresenta extrapauta",
+     "ts": "0:05:22",
+     "justificativa": "Apresenta o white paper e a necessidade de avanço regulatório sobre governança de espectro e órbita.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "registra",
+     "ts": "0:28:15",
+     "justificativa": "Elogia o white paper e a premiação de acessibilidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "EP2",
+   "ts": "0:24:51",
+   "processo": "",
+   "interessado": "SPR / SFI",
+   "assunto": "Extrapauta: reconhecimento às áreas técnicas pelo Prêmio Anatel de Acessibilidade (8ª edição)",
+   "tema": [
+    "extrapauta",
+    "acessibilidade",
+    "institucional"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "apresentado (sem deliberação)",
+   "resumo_voto": "Elogio à SPR e à SFI pela condução do prêmio; pedido de registro de elogio no assentamento funcional. Atribuição ao orador pela fala do presidente («dois extrapautas» de Freire); legenda confusa.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "apresenta extrapauta",
+     "ts": "0:24:51",
+     "justificativa": "Registra reconhecimento às equipes da SPR e SFI pelo prêmio de acessibilidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "EP3",
+   "ts": "0:28:46",
+   "processo": "",
+   "interessado": "GT de Políticas Públicas / Gired / Cedust",
+   "assunto": "Extrapauta: balanço das atividades do GT de implementação de políticas públicas e do Gired (leilões reversos, TV 3.0, Brasil Digital)",
+   "tema": [
+    "extrapauta",
+    "políticas públicas",
+    "TV 3.0",
+    "Brasil Digital",
+    "leilão reverso 4G",
+    "radiodifusão pública"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "apresentado (sem deliberação)",
+   "resumo_voto": "Pieranti apresenta resultados mensais: 216 resoluções revogadas desde 2022, alertas de Defesa Civil, 41 canais do Brasil Digital, universalização da TV pública no Amazonas.",
+   "votos": [
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "apresenta extrapauta",
+     "ts": "0:28:46",
+     "justificativa": "Balanço mensal das atividades do GT e do Gired.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "EP4",
+   "ts": "0:38:51",
+   "processo": "",
+   "interessado": "Anatel / Gaispe / Norte Conectado",
+   "assunto": "Extrapauta: entrega das Infovias 03 e 04 do Norte Conectado e defesa da Anatel após o episódio do leilão de 700 MHz",
+   "tema": [
+    "extrapauta",
+    "Norte Conectado",
+    "infovias",
+    "leilão 700 MHz",
+    "institucional",
+    "judicialização"
+   ],
+   "relator": "Edson Holanda",
+   "resultado": "apresentado (sem deliberação)",
+   "resumo_voto": "Holanda registra a entrega das Infovias 03 e 04 e faz defesa firme da Anatel contra ilações sobre o leilão de 700 MHz; Baigorri, o procurador-geral da PFE e Pieranti se associam.",
+   "votos": [
+    {
+     "diretor": "Edson Holanda",
+     "voto": "apresenta extrapauta",
+     "ts": "0:38:51",
+     "justificativa": "Entrega física das infovias e crítica a campanhas de desgaste reputacional após a suspensão do leilão 700 MHz.",
+     "confianca": "alta",
+     "tom": "firme"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "registra apoio",
+     "ts": "0:51:08",
+     "justificativa": "Concorda com Holanda; repudia ilações que colocaram em dúvida a reputação de servidores e da agência.",
+     "confianca": "alta",
+     "tom": "firme"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "registra apoio",
+     "ts": "0:47:38",
+     "justificativa": "Afirma que o edital do 700 MHz foi um sucesso e lamenta ataques a pessoas.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PAUTA-UNAN",
+   "ts": "0:53:46",
+   "processo": "",
+   "interessado": "vários",
+   "assunto": "Itens aprovados por unanimidade em bloco: pauta Freire 1 e 2; Pieranti 4 e 5; Holanda 6 e 8 a 13; Pasquali 14 a 21; prorrogação de prazo de vista (120 dias) dos pedidos de vista 5 e 6",
+   "tema": [
+    "deliberação em bloco",
+    "unanimidade",
+    "obrigação de fazer",
+    "RSAC",
+    "modelo de custos",
+    "consulta pública 24/2024"
+   ],
+   "relator": "vários",
+   "resultado": "aprovados por unanimidade",
+   "resumo_voto": "Itens individuais não detalhados na legenda. Destaques posteriores: Pieranti (nova ODF para conectar universidades e institutos federais, quinta sobre o tema) e Freire (reavaliação do RSAC e da norma de modelo de custos, CP 24/2024).",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "0:53:46",
+     "justificativa": "Aprova em bloco por unanimidade (anúncio da secretária).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator",
+     "ts": "0:53:46",
+     "justificativa": "Aprova em bloco por unanimidade (anúncio da secretária).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator",
+     "ts": "0:53:46",
+     "justificativa": "Aprova em bloco por unanimidade (anúncio da secretária).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator",
+     "ts": "0:53:46",
+     "justificativa": "Aprova em bloco por unanimidade (anúncio da secretária).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Nilo Pasquali",
+     "voto": "acompanha o relator",
+     "ts": "0:53:46",
+     "justificativa": "Aprova em bloco por unanimidade (anúncio da secretária).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV1-2",
+   "ts": "0:58:31",
+   "processo": "5350063997/27 e 535003992/27",
+   "interessado": "MC TV do Brasil e MC Televisão S/A",
+   "assunto": "Pedidos de vista 1 e 2: anulação de ato administrativo sobre preço público (PPDUR) na prorrogação do direito de uso de radiofrequências (TVA adaptado a SeAC)",
+   "tema": [
+    "outorga",
+    "preço público",
+    "SeAC",
+    "TVA",
+    "prescrição",
+    "diligência"
+   ],
+   "relator": "Cristiana Camarate (PV1) e Octavio Pieranti (PV2)",
+   "resultado": "convertido em diligência (PFE, 60 dias)",
+   "resumo_voto": "Vista de Freire: converte em diligência para a PFE esclarecer o regime prescricional do termo inicial da cobrança, por 60 dias (arts. 19 e 20 do regimento).",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: converte em diligência 60 dias à PFE",
+     "ts": "0:59:39",
+     "justificativa": "Questões jurídicas autônomas sobre exigibilidade do preço público e prescrição; instrução insuficiente sem manifestação da PFE.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha",
+     "ts": "1:00:41",
+     "justificativa": "Promulga a conversão em diligência.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator",
+     "ts": "1:00:41",
+     "justificativa": "Acompanha a proposta apresentada (todos de acordo, segundo o presidente).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator",
+     "ts": "1:00:41",
+     "justificativa": "Acompanha a proposta apresentada (todos de acordo, segundo o presidente).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Nilo Pasquali",
+     "voto": "acompanha o relator",
+     "ts": "1:00:41",
+     "justificativa": "Acompanha a proposta apresentada (todos de acordo, segundo o presidente).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV3",
+   "ts": "1:00:41",
+   "processo": "53500556152/0 (legenda parcial)",
+   "interessado": "Telcomp, Aronet, Internet Sul, Ro Telesul e Abrint",
+   "assunto": "Pedido de vista 3: pedidos de reconsideração contra o Acórdão 247/2025 (revisão do PGMC), escalonamento de penalidades para roaming permanente",
+   "tema": [
+    "PGMC",
+    "competição",
+    "roaming nacional",
+    "recurso administrativo",
+    "sanções",
+    "diligência"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "convertido em diligência (SCP com SCO, 60 dias)",
+   "resumo_voto": "Freire converte em diligência de 60 dias: levantamento de desfechos de reclamações sobre roaming/MVNO nos últimos 5 anos e avaliação dos incentivos econômicos do escalonamento (multa, rescisão após 9 meses, vedação de 1 ano).",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: converte em diligência 60 dias",
+     "ts": "1:01:35",
+     "justificativa": "Parâmetros do escalonamento sancionatório sem base empírica suficiente nos autos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha",
+     "ts": "1:05:19",
+     "justificativa": "Todos de acordo com a conversão em diligência.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator",
+     "ts": "1:05:19",
+     "justificativa": "Acompanha a proposta apresentada (todos de acordo, segundo o presidente).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator",
+     "ts": "1:05:19",
+     "justificativa": "Acompanha a proposta apresentada (todos de acordo, segundo o presidente).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Nilo Pasquali",
+     "voto": "acompanha o relator",
+     "ts": "1:05:19",
+     "justificativa": "Acompanha a proposta apresentada (todos de acordo, segundo o presidente).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV4",
+   "ts": "1:05:29",
+   "processo": "5350025212025 (legenda)",
+   "interessado": "Anatel",
+   "assunto": "Pedido de vista 4: consulta pública da minuta de edital de licitação de radiofrequências nas faixas de 850 MHz, 2,3 GHz, 2,5 GHz e 3,5 GHz",
+   "tema": [
+    "leilão de espectro",
+    "edital",
+    "850 MHz",
+    "3,5 GHz",
+    "TCU solução consensual",
+    "consulta pública",
+    "diligência"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "convertido em diligência (SPR, 45 dias)",
+   "resumo_voto": "Freire converte em diligência de 45 dias para a SPR avaliar impactos do Acórdão 90/2026 (solicitação de solução consensual ao TCU sobre prorrogações dos 850 MHz) sobre o edital.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: converte em diligência 45 dias",
+     "ts": "1:05:54",
+     "justificativa": "Desfecho no TCU pode alterar a faixa de 850 MHz, a modelagem de blocos e a precificação; prudência regulatória.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha",
+     "ts": "1:09:14",
+     "justificativa": "Promulga a conversão em diligência.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator",
+     "ts": "1:09:14",
+     "justificativa": "Acompanha a proposta apresentada (todos de acordo, segundo o presidente).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "acompanha o relator",
+     "ts": "1:09:14",
+     "justificativa": "Acompanha a proposta apresentada (todos de acordo, segundo o presidente).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Nilo Pasquali",
+     "voto": "acompanha o relator",
+     "ts": "1:09:14",
+     "justificativa": "Acompanha a proposta apresentada (todos de acordo, segundo o presidente).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "P-OT3",
+   "ts": "1:09:22",
+   "processo": "535240011165/219 (legenda)",
+   "interessado": "Vogel Soluções em Telecomunicações e Informática S/A",
+   "assunto": "Recurso contra despacho decisório 664/2025 da SCO: lançamento de créditos do FUST",
+   "tema": [
+    "FUST",
+    "recurso administrativo",
+    "fiscalização e sanções",
+    "crédito tributário"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "vista concedida a Alexandre Freire",
+   "resumo_voto": "Relator propõe conhecer e negar provimento; Freire pede vista.",
+   "votos": [
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "relator: conhece e nega provimento",
+     "ts": "1:09:54",
+     "justificativa": "Fato gerador do FUST ocorreu e a decisão apurou corretamente os valores devidos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "pede vista",
+     "ts": "1:10:10",
+     "justificativa": "Pede vista com acatamento à fundamentação do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede vista",
+     "ts": "1:10:24",
+     "justificativa": "Promulga a concessão de vista.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "P-HO7",
+   "ts": "1:10:32",
+   "processo": "5352400175/2020 (legenda)",
+   "interessado": "City 10 Telecom Ltda.",
+   "assunto": "Recurso contra despacho decisório 436/2025 da SCO: lançamentos do FUST de 2018 (segregação artificial de receitas como SVA)",
+   "tema": [
+    "FUST",
+    "recurso administrativo",
+    "fiscalização e sanções",
+    "SVA",
+    "multa de ofício"
+   ],
+   "relator": "Edson Holanda",
+   "resultado": "vista concedida a Alexandre Freire",
+   "resumo_voto": "Relator propõe conhecer e dar provimento parcial para prevalecerem os valores originais do relatório de fiscalização, corrigindo erro material no cálculo da multa de ofício; Freire pede vista.",
+   "votos": [
+    {
+     "diretor": "Edson Holanda",
+     "voto": "relator: conhece e dá provimento parcial",
+     "ts": "1:11:04",
+     "justificativa": "Mantém o lançamento principal; só o erro material na memória de cálculo da multa procede.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "pede vista",
+     "ts": "1:12:33",
+     "justificativa": "Pede vista com acatamento ao relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede vista",
+     "ts": "1:12:35",
+     "justificativa": "Promulga a concessão de vista.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV-HO7",
+   "ts": "1:12:42",
+   "processo": "535004732/2024",
+   "interessado": "Winit Telecom Ltda.",
+   "assunto": "Pedido de vista 7: recurso contra despacho decisório 23/2025 da SCO (advertência por descumprimento do item 10.1 do Anexo 4 do edital 1/2021, 5G)",
+   "tema": [
+    "recurso administrativo",
+    "fiscalização e sanções",
+    "edital 5G",
+    "compromissos de abrangência",
+    "seguro",
+    "diligência"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "convertido em diligência (60 dias)",
+   "resumo_voto": "Holanda (vistor) converte em diligência de 60 dias à SCO para avaliar sanção por descumprimento dos compromissos de abrangência, com oitiva prévia da empresa (art. 64, parágrafo único, Lei 9.784/99).",
+   "votos": [
+    {
+     "diretor": "Edson Holanda",
+     "voto": "voto-vista: converte em diligência 60 dias",
+     "ts": "1:13:17",
+     "justificativa": "Evitar nulidade; empresa deve ser ouvida antes de eventual agravamento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha",
+     "ts": "1:14:53",
+     "justificativa": "Promulga a conversão em diligência.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator",
+     "ts": "1:14:53",
+     "justificativa": "Acompanha a proposta apresentada (todos de acordo, segundo o presidente).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator",
+     "ts": "1:14:53",
+     "justificativa": "Acompanha a proposta apresentada (todos de acordo, segundo o presidente).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Nilo Pasquali",
+     "voto": "acompanha o relator",
+     "ts": "1:14:53",
+     "justificativa": "Acompanha a proposta apresentada (todos de acordo, segundo o presidente).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV-HO8",
+   "ts": "1:15:01",
+   "processo": "53500608/2020 (legenda)",
+   "interessado": "Telefônica Brasil S/A e TIM S/A",
+   "assunto": "Pedido de vista 8: anuência prévia a aditivos de contratos de compartilhamento de infraestrutura de acesso e radiofrequências (RAN sharing)",
+   "tema": [
+    "RAN sharing",
+    "compartilhamento de espectro",
+    "anuência prévia",
+    "competição",
+    "diligência"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "convertido em diligência (120 dias)",
+   "resumo_voto": "Holanda converte em diligência de 120 dias para a área técnica analisar a petição das empresas (alegações contra as condicionantes propostas pelo relator), por precaução contra nulidade.",
+   "votos": [
+    {
+     "diretor": "Edson Holanda",
+     "voto": "voto-vista: converte em diligência 120 dias",
+     "ts": "1:15:24",
+     "justificativa": "Apreciar a petição das interessadas dado o nível de judicialização.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha",
+     "ts": "1:18:33",
+     "justificativa": "Promulga a conversão em diligência.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator",
+     "ts": "1:18:33",
+     "justificativa": "Acompanha a proposta apresentada (todos de acordo, segundo o presidente).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator",
+     "ts": "1:18:33",
+     "justificativa": "Acompanha a proposta apresentada (todos de acordo, segundo o presidente).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Nilo Pasquali",
+     "voto": "acompanha o relator",
+     "ts": "1:18:33",
+     "justificativa": "Acompanha a proposta apresentada (todos de acordo, segundo o presidente).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV-HO9",
+   "ts": "1:18:43",
+   "processo": "5350094512/224 (legenda)",
+   "interessado": "Vital Rede Neutra de Telecomunicações S/A",
+   "assunto": "Pedido de vista 9: recurso contra despacho decisório 13/2024 (manual/processo operacional simplificado de acompanhamento dos compromissos do termo de autocomposição de adaptação do STFC; uso de recursos de terceiros em data centers)",
+   "tema": [
+    "termo de autocomposição",
+    "STFC",
+    "adaptação concessão para autorização",
+    "recurso administrativo",
+    "data centers",
+    "TCU",
+    "Ministério das Comunicações"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "recurso conhecido e parcialmente provido nos termos do relator, com divergência de Freire; desmembrado o tema de recursos de terceiros em data centers (processo apartado, oitiva do MCom)",
+   "resumo_voto": "Holanda segue o relator, acompanha Freire para retirar a ressalva do item 11.2 e propõe desmembrar o tema dos recursos de terceiros em data centers para ouvir o Ministério das Comunicações; Freire mantém voto e concorda com B a E; Pieranti ratifica seu voto 5/2025; Pasquali não vota; Baigorri acompanha o vistor.",
+   "votos": [
+    {
+     "diretor": "Edson Holanda",
+     "voto": "voto-vista: segue o relator com ressalvas e desmembramento",
+     "ts": "1:19:17",
+     "justificativa": "Acompanha Freire no item 11.2; desmembra o ponto de data centers por ser interpretação do termo firmado também pelo MCom.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "diverge do relator (voto 9), mantém voto; concorda com solução do vistor",
+     "ts": "1:33:51",
+     "justificativa": "Mantém integralmente seu voto e concorda com os itens B, C, D e E de Holanda.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "acompanha o relator com ajustes",
+     "ts": "1:34:25",
+     "justificativa": "Retira a ressalva do item 11.2; mantém recursos de terceiros para cabos submarinos; sobre data centers aguarda o retorno; acompanha acréscimos de Holanda.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Nilo Pasquali",
+     "voto": "não vota",
+     "ts": "1:34:25",
+     "justificativa": "Não vota por a relatoria ter sido de Vicente Aquino (conforme o presidente).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o vistor (Holanda)",
+     "ts": "1:34:25",
+     "justificativa": "Acompanha mérito e desmembramento propostos por Edson Holanda.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Baigorri identificado como presidente por mandatos.json (Presidente desde 13/04/2022, mandato até 04/11/2026) e pela fala do presidente; votos dele atribuídos com confiança media.",
+  "Vicente Aquino e Cristiana Camarate aparecem só como relatores originais; não estão na bancada de 07/05/2026 (Aquino citado como 'não foi embora, só deixou o abacaxi').",
+  "Números de processo da legenda estão truncados/incertos.",
+  "Extrapauta EP2: atribuição a Freire inferida pela fala do presidente; legenda confusa.",
+  "Fala do procurador-geral da PFE (Cássio) não é voto de diretor; incluída apenas no contexto de EP4.",
+  "Votos de quem apenas acompanha têm minuto aproximado."
+ ]
+}

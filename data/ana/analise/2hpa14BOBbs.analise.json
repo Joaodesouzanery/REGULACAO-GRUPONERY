@@ -1,0 +1,34 @@
+{
+  "meta": {"video_id": "2hpa14BOBbs", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "806", "data": "2020-10-26", "formato": "videoconferência",
+    "presidente_da_sessao": "Christianne Dias (Diretora-Presidente)",
+    "diretores_presentes": ["Christianne Dias", "Marcelo Cruz", "Ricardo Andrade", "Rodrigo Flecha"],
+    "ausentes": [],
+    "observacoes": ["Reunião deliberativa ordinária aberta às 14h36 e encerrada às 15h29. Um único processo deliberado (alocação de água), aprovado por unanimidade com ajuste no artigo 8º.", "Ata da reunião anterior aprovada por unanimidade. Comunicado da presidente: sabatina do novo diretor da ANA aprovada pelo Senado; consulta pública da agenda regulatória de normas de referência do saneamento encerrada com 47 participantes e 154 contribuições."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:02:50",
+      "processo": "50017/2020 (número incerto na legenda; citado como 50 17 22/2019)", "interessado": "Superintendência de Regulação (SRE) / ANA",
+      "assunto": "Proposta de resolução que regulamenta o termo de alocação de água em sistemas hídricos com corpos de água de domínio da União, em substituição à Resolução ANA 78/2019 (revogada para adequação à Resolução 19/2020)",
+      "tema": ["regulação normativa (resolução)", "alocação de água", "termo de alocação de água", "recursos hídricos", "agenda regulatória"],
+      "relator": "Marcelo Cruz",
+      "resultado": "Aprovada por unanimidade, com redação ajustada do artigo 8º",
+      "resumo_voto": "Relator favorável à minuta, dispensada de AIR e de consulta pública por ser reedição de norma revogada sem alteração de mérito. Debate sobre a redação do art. 8º (alocações em sistemas prioritários do PEI ou excepcionalmente em sistema distinto): Ricardo Andrade ressalvou o risco de precedente e de sugerir que a diretoria não age técnica e tempestivamente; a presidente e o procurador sugeriram ajustes. Relator adotou a redação: alocações realizadas ordinariamente em sistemas prioritários do PEI ou excepcionalmente em sistema distinto, desde que técnica e tempestivamente justificado pela área técnica responsável e aprovado pela diretoria colegiada.",
+      "votos": [
+        {"diretor": "Marcelo Cruz", "voto": "relator, aprova", "ts": "0:48:33", "justificativa": "Favorável à minuta com fundamento nas manifestações técnicas, incorporando ao voto a redação do art. 8º construída no debate e mantendo os adjetivos técnica e tempestivamente para dar parâmetro à área técnica.", "confianca": "alta"},
+        {"diretor": "Rodrigo Flecha", "voto": "acompanha o relator", "ts": "0:51:40", "justificativa": "De acordo com a proposta do relator; entende que o conteúdo do art. 8º está resguardado.", "confianca": "alta"},
+        {"diretor": "Ricardo Andrade", "voto": "acompanha o relator", "ts": "0:52:00", "justificativa": "Acompanha o relator, parabenizando-o pela compreensão de seus argumentos sobre o art. 8º (antes questionara o risco de precedente e a mensagem de que a diretoria não age tecnicamente).", "tom": "construtivo", "confianca": "alta"},
+        {"diretor": "Christianne Dias", "voto": "acompanha o relator", "ts": "0:52:20", "justificativa": "Acompanha o relator; proclamou a aprovação por unanimidade com as alterações no art. 8º.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeada na legenda (chamada de Doutora Cristiane / diretora-presidente); inferida como Christianne Dias, Diretora-Presidente em out/2020, voto com confiança media.",
+    "Número do processo incerto na legenda automática.",
+    "Marcelo Cruz é identificado como relator pela apresentação no início do item; o despacho citado é do diretor supervisor (chamado Oscar na legenda, possivelmente Oscar Cordeiro, que não parece presente).",
+    "Minutos dos votos de quem acompanha o relator são aproximados (cerca de 51-53 min)."
+  ]
+}
