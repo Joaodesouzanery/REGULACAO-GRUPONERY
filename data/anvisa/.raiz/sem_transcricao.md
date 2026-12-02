@@ -2,12 +2,9 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **208** · sem /diretoria: 16; 2024/diretoria: 3; 2024/audiencia: 1; 2023/diretoria: 6; 2021/diretoria: 1; 2020/diretoria: 2; 2019/diretoria: 2; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
+Total: **196** · sem /diretoria: 7; 2024/audiencia: 1; 2023/diretoria: 6; 2021/diretoria: 1; 2020/diretoria: 2; 2019/diretoria: 2; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
 
 - 2024-12-05 · audiencia · AUDIÊNCIA PÚBLICA MODERNIZAÇÃO DO REGIMENTO INTERNO · https://www.youtube.com/watch?v=PP4ktX4z4Zw · **legenda desativada/inexistente no YouTube**
-- 2024-08-08 · diretoria · 14ª Reunião Ordinária Pública da Dicol 2024 · https://www.youtube.com/watch?v=BvEEamJ8DBE · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-07-25 · diretoria · 13ª Reunião Ordinária Pública da Dicol 2024 · https://www.youtube.com/watch?v=o6XaUiw5Q60 · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-04-19 · diretoria · Apresentação Stefania para Dicol 19/4/24 · https://www.youtube.com/watch?v=Z2tQ137JGuM · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-01-11 · diretoria · 2022 -18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=LU6XiVYLScs · **legenda desativada/inexistente no YouTube**
 - 2023-01-11 · diretoria · 2022 - 2ª Reunião extraordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=VCrNB2NXVVA · **legenda desativada/inexistente no YouTube**
 - 2023-01-11 · diretoria · 2022 - 2ª Reunião extraordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=da5zNcqs9Qk · **legenda desativada/inexistente no YouTube**
@@ -196,19 +193,10 @@ Total: **208** · sem /diretoria: 16; 2024/diretoria: 3; 2024/audiencia: 1; 2023
 - 2014-05-05 · diretoria · 2014 - 4ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - parte 3 · https://www.youtube.com/watch?v=_Ws5veM4YeY · **ainda não baixado (rodar a coleta no Mac)**
 - 2014-05-05 · diretoria · 2014 - 4ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - parte 2 · https://www.youtube.com/watch?v=yNAcE6xTElw · **ainda não baixado (rodar a coleta no Mac)**
 - 2014-05-05 · diretoria · 2014 - 4ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - parte 1 · https://www.youtube.com/watch?v=eaCBPwgMQkc · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · fala dicol 23 · https://www.youtube.com/watch?v=UprbRSeEelM · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · Dicol 12 · https://www.youtube.com/watch?v=2Tqr3Sr2A8E · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · 9ª Reunião Ordinária Pública da Dicol 2024 · https://www.youtube.com/watch?v=ZEWbMhLlHO0 · **ainda não baixado (rodar a coleta no Mac)**
 - s/data · diretoria · 9ª Reunião Ordinária Pública da Dicol 2023 · https://www.youtube.com/watch?v=uEvW8aBKEzM · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · 8ª Reunião Ordinária Pública da Dicol 2024 · https://www.youtube.com/watch?v=etQxNHNvBRc · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · 7ª Reunião Ordinária Pública da Dicol 2024 · https://www.youtube.com/watch?v=W7OdYxl-2i8 · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · 4ª Reunião Ordinária Pública da Dicol 2024 · https://www.youtube.com/watch?v=k8wV-GiuqMM · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · 3ª Reunião Ordinária Pública da Dicol 2024 · https://www.youtube.com/watch?v=AiUVVcouYY8 · **ainda não baixado (rodar a coleta no Mac)**
 - s/data · diretoria · 2ª Reunião Ordinária Pública da Dicol 2024 · https://www.youtube.com/watch?v=qxCAtEUnOG4 · **ainda não baixado (rodar a coleta no Mac)**
 - s/data · diretoria · 1ª Reunião Ordinária Pública da Dicol 2024 · https://www.youtube.com/watch?v=glpEZzJch8k · **ainda não baixado (rodar a coleta no Mac)**
 - s/data · diretoria · 13ª Reunião Ordinária Pública da Dicol 2023 · https://www.youtube.com/watch?v=qpcMrt3H4H0 · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · 12ª Reunião Ordinária Pública da Dicol 2024 · https://www.youtube.com/watch?v=88uscK3TsDo · **ainda não baixado (rodar a coleta no Mac)**
 - s/data · diretoria · 12ª Reunião Ordinária Pública da Dicol 2023 · https://www.youtube.com/watch?v=U-wyAR27HeE · **ainda não baixado (rodar a coleta no Mac)**
 - s/data · diretoria · 11ª Reunião Ordinária Pública da Dicol 2023 · https://www.youtube.com/watch?v=F84CJUgxIrc · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · 10ª Reunião Ordinária Pública da Dicol 2024 · https://www.youtube.com/watch?v=bd8VrgGy0pA · **ainda não baixado (rodar a coleta no Mac)**
 - s/data · diretoria · 10ª Reunião Ordinária Pública da Dicol 2023 · https://www.youtube.com/watch?v=Lqx555i8MDw · **ainda não baixado (rodar a coleta no Mac)**

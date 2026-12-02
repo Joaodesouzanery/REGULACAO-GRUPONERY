@@ -4,13 +4,13 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
-| sem data | diretoria | 16 | 0 | 0 |
+| sem data | diretoria | 16 | 9 | 0 |
 | 2026 | diretoria | 14 | 14 | 0 |
 | 2025 | workshop | 1 | 1 | 0 |
 | 2025 | diretoria | 20 | 20 | 0 |
 | 2025 | audiencia | 2 | 2 | 0 |
 | 2024 | workshop | 4 | 4 | 0 |
-| 2024 | diretoria | 18 | 15 | 0 |
+| 2024 | diretoria | 18 | 18 | 0 |
 | 2024 | audiencia | 4 | 3 | 0 |
 | 2023 | workshop | 2 | 2 | 0 |
 | 2023 | diretoria | 28 | 23 | 0 |
@@ -79,9 +79,12 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2024-09-18 · 17ª Reunião Ordinária da Dicol 2024 · `L-RbyI0qjSY`
 - 2024-09-05 · 16ª Reunião Ordinária Pública da Dicol 2024 · `TSSKPHhUR7M`
 - 2024-08-22 · 15ª Reunião Ordinária Pública da Dicol 2024 · `h-bMg_XxWJY`
+- 2024-08-08 · 14ª Reunião Ordinária Pública da Dicol 2024 · `BvEEamJ8DBE`
+- 2024-07-25 · 13ª Reunião Ordinária Pública da Dicol 2024 · `o6XaUiw5Q60`
 - 2024-06-27 · 11ª Reunião Publica da Diretoria Colegiada da Anvisa 2024 · `uaoE27ipWPk`
 - 2024-05-06 · Reservada - 18ª Reunião Ordinária Pública da Diretoria Colegiada da An · `H1-4deDSKGY`
 - 2024-05-06 · 2023 - 2ª Reunião Ordinária Pública da Diretoria Colegiada. - Sessão R · `QUVXEFIoKAU`
+- 2024-04-19 · Apresentação Stefania para Dicol 19/4/24 · `Z2tQ137JGuM`
 - 2023-12-08 · 20ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 continuaçã · `1CldF0yynD0`
 - 2023-12-06 · 20ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 · `JoCHzHJWwzg`
 - 2023-12-01 · 19ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - 2023 · `79a7RnldA3M`
@@ -302,5 +305,14 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-09-03 · 2018 - 19ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `1dicMhINuu0`
 - 2018-09-03 · 2018 - 18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `dhQ1Z1Qa2iE`
 - 2018-09-03 · 2018 - 18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa  · `QkoLivA6BG0`
+-  · fala dicol 23 · `UprbRSeEelM`
+-  · Dicol 12 · `2Tqr3Sr2A8E`
+-  · 9ª Reunião Ordinária Pública da Dicol 2024 · `ZEWbMhLlHO0`
+-  · 8ª Reunião Ordinária Pública da Dicol 2024 · `etQxNHNvBRc`
+-  · 7ª Reunião Ordinária Pública da Dicol 2024 · `W7OdYxl-2i8`
+-  · 4ª Reunião Ordinária Pública da Dicol 2024 · `k8wV-GiuqMM`
+-  · 3ª Reunião Ordinária Pública da Dicol 2024 · `AiUVVcouYY8`
+-  · 12ª Reunião Ordinária Pública da Dicol 2024 · `88uscK3TsDo`
+-  · 10ª Reunião Ordinária Pública da Dicol 2024 · `bd8VrgGy0pA`
 
 Vídeos sem legenda registrados: 10 (ver `data/sem_legenda.jsonl`).
