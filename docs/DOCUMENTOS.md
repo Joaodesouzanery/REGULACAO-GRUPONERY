@@ -1,6 +1,6 @@
 # Todos os documentos — o que temos e o que podemos fazer
 
-*Gerado por `python3 pipeline/inventario_documentos.py` em 30/11/2026. Toda entrega pergunta a marca antes (IRIS, Circle ou só Grupo Nery) e passa por auditar_falas + auditor-respostas + conferente-final.*
+*Gerado por `python3 pipeline/inventario_documentos.py` em 02/12/2026. Toda entrega pergunta a marca antes (IRIS, Circle ou só Grupo Nery) e passa por auditar_falas + auditor-respostas + conferente-final.*
 
 ## 1. Documentos que sabemos gerar
 
@@ -61,7 +61,7 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 
 ## 3. Inventário de arquivos no repositório
 
-### Documentos prontos (comercial, contratos, agências, produto, marketing) — `documentos/` (108 arquivos)
+### Documentos prontos (comercial, contratos, agências, produto, marketing) — `documentos/` (111 arquivos)
 
 - `documentos/`: README.md
 - `documentos/agencias/aneel/`: panorama_aneel.html, panorama_aneel.pdf
@@ -69,7 +69,7 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 - `documentos/agencias/antaq/`: panorama_antaq.html, panorama_antaq.pdf
 - `documentos/agencias/antt/`: panorama_antt.html, panorama_antt.pdf
 - `documentos/agencias/`: auditoria_mandatos.md, diretorias_hoje.md, faltantes.md, transparencia_agencias.md, vacancia_12_agencias.md
-- `documentos/comercial/`: apresentacao_grupo_nery.html, apresentacao_grupo_nery.pdf, casos_detalhados.md, concorrentes.md, contatos_escritorios_associacoes.csv, contatos_portos_energia_mineracao.csv, contatos_rodovias_aviacao.csv, emails.md, estrategia.md, exemplos_de_valor.md, one_pager_grupo_nery.html, one_pager_grupo_nery.pdf, pesquisa_dados_alto_impacto.md, plano_clientes_circle.md, precos.md, produto_compliance_regulatorio.md, produtos_empresas_reguladas.md, prospects.csv, prospects.xlsx, prospects_contatos.xlsx, prospects_painel.xlsx, referencia_palantir.md, valor_e_produtos.md
+- `documentos/comercial/`: IRIS_SIMULACAO_INTERNA_cotas.docx, IRIS_pacotes_processos_agencias.docx, IRIS_servico_monitoramento_cotas.docx, apresentacao_grupo_nery.html, apresentacao_grupo_nery.pdf, casos_detalhados.md, concorrentes.md, contatos_escritorios_associacoes.csv, contatos_portos_energia_mineracao.csv, contatos_rodovias_aviacao.csv, emails.md, estrategia.md, exemplos_de_valor.md, one_pager_grupo_nery.html, one_pager_grupo_nery.pdf, pesquisa_dados_alto_impacto.md, plano_clientes_circle.md, precos.md, produto_compliance_regulatorio.md, produtos_empresas_reguladas.md, prospects.csv, prospects.xlsx, prospects_contatos.xlsx, prospects_painel.xlsx, referencia_palantir.md, valor_e_produtos.md
 - `documentos/contratos/`: checklist_contrato.md, clausulas_cliente_final.md, clausulas_parceiro.md, dpa_lgpd.md
 - `documentos/dashboard/demo/`: index.html, index_circle.html, index_iris.html
 - `documentos/dashboard/`: index.html
@@ -99,9 +99,11 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 - `docs/marca/setores/opcoes/`: barragens_1.jpg, barragens_2.jpg, barragens_3.jpg, barragens_r2_1.jpg, barragens_r2_2.jpg, barragens_r2_3.jpg, energia_1.jpg, energia_2.jpg, ferrovias_1.jpg, ferrovias_2.jpg, ferrovias_3.jpg, folha_r2.jpg, mineracao_1.jpg, mineracao_2.jpg, mineracao_3.jpg, mineracao_r2_1.jpg, mineracao_r2_2.jpg, mineracao_r2_3.jpg, navegacao_1.jpg, navegacao_2.jpg, navegacao_3.jpg, onibus_1.jpg, onibus_2.jpg, onibus_3.jpg, onibus_r2_1.jpg, onibus_r2_2.jpg, portos_1.jpg, portos_2.jpg, portos_3.jpg, rodovias_1.jpg, rodovias_2.jpg, rodovias_3.jpg, rodovias_r2_1.jpg, rodovias_r2_2.jpg, rodovias_r2_3.jpg
 - `docs/marca/setores/recortes/`: barragens_capa.jpg, barragens_cartao.jpg, barragens_painel.jpg, energia_capa.jpg, energia_cartao.jpg, energia_painel.jpg, ferrovias_capa.jpg, ferrovias_cartao.jpg, ferrovias_painel.jpg, mineracao_capa.jpg, mineracao_cartao.jpg, mineracao_painel.jpg, navegacao_capa.jpg, navegacao_cartao.jpg, navegacao_painel.jpg, onibus_capa.jpg, onibus_cartao.jpg, onibus_painel.jpg, portos_capa.jpg, portos_cartao.jpg, portos_painel.jpg, rodovias_capa.jpg, rodovias_cartao.jpg, rodovias_painel.jpg
 
-### Árvore organizada por agência (exportações, diretores, temas) — `agencias/` (102 arquivos)
+### Árvore organizada por agência (exportações, diretores, temas) — `agencias/` (108 arquivos)
 
 - `agencias/`: README.md, VACANCIA_AGENCIAS.md
+- `agencias/ana/qualidade/`: conferencia_ana_teste.csv, conferencia_ana_teste.md
+- `agencias/anac/qualidade/`: conferencia_anac_teste.csv, conferencia_anac_teste.md
 - `agencias/aneel/`: COBERTURA.md, README.md, inventario.jsonl, mandatos.json, sem_transcricao.md
 - `agencias/aneel/exportacoes/`: falas_audiencias.csv, itens.csv, reunioes.csv, votos.csv, votos_diretores.xlsx
 - `agencias/aneel/mandatos/`: README.md, vacancias.csv
@@ -114,6 +116,7 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 - `agencias/anm/exportacoes/`: falas_audiencias.csv, itens.csv, reunioes.csv, votos.csv, votos_diretores.xlsx
 - `agencias/anm/mandatos/`: README.md, vacancias.csv
 - `agencias/anm/qualidade/`: README.md, conferencia_anm_2019_2026.csv, conferencia_anm_2019_2026.md, conferencia_eventos_trechos.csv, cruzamento_atas.csv, cruzamento_atas.md
+- `agencias/anp/qualidade/`: conferencia_anp_teste.csv, conferencia_anp_teste.md
 - `agencias/antaq/`: COBERTURA.md, README.md, inventario.jsonl, mandatos.json, sem_transcricao.md
 - `agencias/antaq/boletins/`: boletim_antaq_2026-10.html, boletim_antaq_2026-10.pdf
 - `agencias/antaq/diretoria/`: diretoria_antaq.html, diretoria_antaq.pdf

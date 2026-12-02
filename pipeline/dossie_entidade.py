@@ -38,7 +38,7 @@ def citada_no_debate(i, RXE):
     if k not in CITA:
         w = _janela(i); CITA[k] = sum(1 for m in DEB.finditer(w) if not DEB_FORA.search(w[max(0, m.start() - 120):m.end() + 120])) >= 2
     return CITA[k]
-intr = lambda i: limpa(i["interessado"]) + (f" (menção à {NOME_CITADA or 'empresa'} na discussão do item; não é parte)" if i.get("_cit") else "")
+intr = lambda i: limpa(i["interessado"]) + (f" (menção {arg('--artigo', 'à')} {NOME_CITADA or 'empresa'} na discussão do item; não é parte)" if i.get("_cit") else "")
 _NOME = r"[A-ZÁÉÍÓÚÂÊÔ][a-záéíóúâêôãõç]+(?:\s+(?:de|da|do|dos)?\s*[A-ZÁÉÍÓÚÂÊÔ][a-záéíóúâêôãõç]+)+"
 semnome = lambda s: re.sub(r"\b(Dr|Dra|doutora?)\.?\s+" + _NOME, r"\1 […]", re.sub(_NOME + r"(?=,?\s+(?:pela|da|na)\s+sustenta)", "[…]", s or ""))
 def filtrar(RXE, RXT, DESDE):
@@ -149,7 +149,7 @@ peso = lambda i: (3 if i in div else 0) + (2 if i in vist else 0) + (1 if re.sea
 REL = sorted([i for i in sorted(IT, key=peso, reverse=True) if peso(i) > 0 and i["data"] >= arg("--casos-desde", "2022-01-01")][:8], key=lambda i: i["data"], reverse=True)  # mais recentes primeiro (skill ordem-cronologica)
 GR, cur = [], []
 for i in REL:
-    if cur and len(VOT[cur[0]["id"]]) + len(VOT[i["id"]]) + len(intr(cur[0]) + intr(i)) // 120 > 6: GR.append(cur); cur = []
+    if cur and len(VOT[cur[0]["id"]]) + len(VOT[i["id"]]) + len(intr(cur[0]) + intr(i)) // 120 > 5: GR.append(cur); cur = []
     cur.append(i)
     if len(cur) == 2: GR.append(cur); cur = []
 if cur: GR.append(cur)
