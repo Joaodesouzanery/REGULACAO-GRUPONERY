@@ -73,7 +73,10 @@ if ESTRITO:  # só precedentes da entidade (mesma regra do dossiê)
     sim = [x for x in sim if x["id"] in _ent] or [dict(i, link=mapa_tema.link(i["video_id"], i["ts"]), desfecho=__import__("desfecho").desfecho_item(c, i["id"])) for i in RE_.itens(c, EMP)[::-1][:6]]
 sim = sorted(sim[:6], key=lambda x: x.get("data") or "", reverse=True)  # ordem-cronologica: mais recentes primeiro
 _ult = c.execute("select max(data) from reunioes").fetchone()[0]
-simh = "".join(f'<li><b>{fmtd(s["data"])} · {(str(s["numero"]) + "ª RPO " + str(s["data"])[:4]) if str(s["numero"]).isdigit() else E(str(s["numero"]))}, item {E(str(s["item"]))}</b> {E(_dz.corte(s["assunto"], 120))} — {E(MAN.get(str(s["id"]), {}).get("desfecho") or s["desfecho"])} · relator {E(s["relator"] or "não identificado na transcrição")} <a href="{s["link"]}">▶</a></li>' for s in sim)
+def _rtx(iid):  # relator nulo: usa o texto do relator gravado na análise (relator_texto)
+    try: r = c.execute("select relator_texto from itens where id=?", (iid,)).fetchone(); return (r[0] or "").strip() if r else ""
+    except Exception: return ""
+simh = "".join(f'<li><b>{fmtd(s["data"])} · {(str(s["numero"]) + "ª RPO " + str(s["data"])[:4]) if str(s["numero"]).isdigit() else E(re.sub(r"(\d+)ª Reunião Pública Ordinária de (\d{4})", r"\1ª RPO \2", str(s["numero"])))}, item {E(str(s["item"]))}</b> {E(_dz.corte(s["assunto"], 120))} — {E(MAN.get(str(s["id"]), {}).get("desfecho") or s["desfecho"])} · relator {E(s["relator"] or _rtx(s["id"]) or "não identificado na transcrição")} <a href="{s["link"]}">▶</a></li>' for s in sim)
 
 LOGO_P = b64(__import__("os").environ.get("LOGO_PARCEIRO_P", "docs/marca/circle/logo_circle_preto.png")); NERY = b64("docs/marca/grupo_nery/logo_preto.png"); CLI = b64(EMP.get("logo"))
 pauta_txt = f'<a href="{alvo["pauta"]}">pauta publicada</a>' if alvo.get("itens") else ("pauta ainda não publicada; itens abaixo vêm da última reunião e dos processos da entidade" if ESTRITO else "pauta ainda não publicada — itens abaixo vêm da última reunião e dos temas do cliente")

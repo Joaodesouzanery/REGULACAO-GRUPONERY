@@ -19,7 +19,10 @@ EMP = json.load(open(arg("--empresa"))) if arg("--empresa") else None
 NENT = EMP["nome"].split("(")[0].strip() if EMP else None
 if EMP:  # recorte por entidade; mês sem item da entidade: último mês em que ela passou pela diretoria
     TODOS = RE_.itens(c, EMP, "2018-01-01")
-    IT = [i for i in TODOS if i["data"].startswith(MES)] or ([i for i in TODOS if i["data"].startswith(TODOS[-1]["data"][:7])] if TODOS else [])
+    _RET0 = lambda i: bool(re.search(r"retirad[oa]s? de pauta|retirou de pauta|\badiad[oa]\b|sobrestad", i["resultado"] or "", re.I)) and not re.search(r"\b(aprovad|negad|deferid|indeferid|provid)", i["resultado"] or "", re.I)
+    TODOS = [i for k, i in enumerate(TODOS) if not any(j["data"][:10] == i["data"][:10] and str(j["item"]) == str(i["item"]) for j in TODOS[:k])]  # mesmo (data, item) gravado duas vezes: um só
+    _DEC = [i for i in TODOS if not _RET0(i) and not d.eh_bloco(i)]
+    IT = [i for i in TODOS if i["data"].startswith(MES)] if any(i["data"].startswith(MES) for i in _DEC) else ([i for i in TODOS if i["data"].startswith(_DEC[-1]["data"][:7])] if _DEC else [])  # mês sem decisão da entidade: último mês com decisão (não só retirada)
     if IT: MES = IT[0]["data"][:7]
     IT = sorted(IT, key=lambda i: (i["data"], i["id"]), reverse=True)
 else:
@@ -36,13 +39,14 @@ VOT = {i["id"]: list(c.execute("select * from votos where item_id=?", (i["id"],)
 DIV = lambda i: any(v["categoria"] in ("vencido", "diverge", "revisor_diverge") for v in VOT[i["id"]])  # pedido de vista NÃO é divergência
 VIS = lambda i: any(v["categoria"] == "vista" for v in VOT[i["id"]])
 rank = sorted(TEM.items(), key=lambda kv: -len(kv[1]))
-reun = sorted({(i["data"], i["numero"]) for i in IT}, reverse=True)
+reun = sorted({(r[0], r[1]) for r in c.execute("select substr(data,1,10), numero from reunioes where data like ?", (MES + "%",))}, reverse=True)  # todas as reuniões gravadas do mês, não só as com item da entidade
+ULT = c.execute("select max(data) from reunioes").fetchone()[0]
 S = [d.capa(KIT["capa"], "50% 55%", f"Temas do mês · {NAG}", (f"{NENT} na diretoria da {NAG}: temas de {MES[5:]}/{MES[:4]}" if EMP else f"O que a diretoria da {NAG} mais decidiu em {MES[5:]}/{MES[:4]}"),
-            ("Só itens em que a entidade é parte (recorte do dossiê): temas, votos, divergências e o caso mais recente" if EMP else "Ranking de temas, votos, divergências e o caso mais recente de cada tema"), f"{len(reun)} reunião(ões) gravada(s) no mês; só fontes públicas.",
+            ("Só itens em que a entidade é parte (recorte do dossiê): temas, votos, divergências e o caso mais recente" if EMP else "Ranking de temas, votos, divergências e o caso mais recente de cada tema"), (f"{len(reun)} {'reunião gravada' if len(reun) == 1 else 'reuniões gravadas'} no mês" if reun else "nenhuma reunião gravada no mês") + f"; base até a reunião de {fmtd(ULT)}; só fontes públicas.",
             [(len(IT), "itens no mês"), (len(rank), "temas com decisão"), (sum(1 for i in IT if DIV(i)), "itens com voto divergente"), (len(reun), "reuniões")], logo_cliente=arg("--logo"))]
 S.append(d.tecnica("01 · Ranking", "Temas mais votados no mês", d.tabela(["Tema", "Itens", "Com divergência", "Com vista", "Sem divergência nem vista", "Relatores"],
          [[E(rot(t)), len(v), sum(1 for i in v if DIV(i)), sum(1 for i in v if VIS(i)), sum(1 for i in v if not DIV(i) and not VIS(i)), E(", ".join(f"{n} ({k})" for n, k in collections.Counter(i["relator"] or "—" for i in v).most_common(3)))] for t, v in rank[:12]], ["24%", "7%", "12%", "9%", "14%", "34%"])
-         + "<p>Reuniões do mês: " + E("; ".join(f"{fmtd(a)} ({n})" for a, n in reun)) + f". Um item pode ter mais de um tema{f' (a soma da coluna Itens, {sum(len(v) for v in TEM.values())}, é maior que o total de itens do mês, {len(IT)})' if sum(len(v) for v in TEM.values()) > len(IT) else ''}; itens votados em bloco não contam; pedido de vista não conta como divergência" + (f"; {len(RETIRADOS)} item(ns) retirado(s) de pauta ou adiado(s) no mês não conta(m) como decisão" if RETIRADOS else "") + ".</p>", AG, "Temas atribuídos na análise de cada item; legenda automática pode errar nomes e números."))
+         + (f"<p><b>Amostra pequena (n={len(IT)} {'item' if len(IT) == 1 else 'itens'}): o ranking descreve o mês, não indica padrão.</b></p>" if len(IT) < 5 else "") + "<p>" + ("Reuniões do mês: " + E("; ".join(f"{fmtd(a)} ({n})" for a, n in reun)) + ". " if reun else "") + f"Um item pode ter mais de um tema{f' (a soma da coluna Itens, {sum(len(v) for v in TEM.values())}, é maior que o total de itens do mês, {len(IT)})' if sum(len(v) for v in TEM.values()) > len(IT) else ''}; itens votados em bloco não contam; pedido de vista não conta como divergência" + (f"; {len(RETIRADOS)} item(ns) retirado(s) de pauta ou adiado(s) no mês não conta(m) como decisão" if RETIRADOS else "") + ".</p>", AG, "Temas atribuídos na análise de cada item; legenda automática pode errar nomes e números."))
 rows = []; USADOS = set()
 for t, v in rank:
     if len(rows) >= 8: break
@@ -50,7 +54,7 @@ for t, v in rank:
     if i is None: continue
     USADOS.add(i["id"]); rel = next((x for x in VOT[i["id"]] if x["eh_relator"] and x["trecho"]), None)
     lk = f' <a href="{mapa_tema.link(i["video_id"], (rel["ts"] if rel else None) or i["ts"], rel["trecho_t"] if rel else None)}">▶ minuto</a>'
-    rows.append([E(rot(t)), f"{fmtd(i['data'])} · item {E(str(i['item']))}", E(d.corte(i["assunto"], 150).rsplit(" ", 1)[0]), E(i["relator"] or "—"), E(d.corte(i["resultado"], 90).rsplit(" ", 1)[0]) + lk])
+    rows.append([E(rot(t)), f"{fmtd(i['data'])} · item {E(str(i['item']))}", E(d.corte(i["assunto"], 170)), E(i["relator"] or "—"), E(d.corte(i["resultado"], 140)) + " · " + lk])
 S.append(d.tecnica("02 · Casos", "O item mais recente de cada tema, sem repetir item (exemplo)", d.tabela(["Tema", "Sessão", "Assunto (processo público, exemplo)", "Relator", "Resultado"], rows, ["16%", "12%", "40%", "12%", "20%"]), AG,
                    "Processos públicos citados apenas como exemplo. Minuto do link aproximado para quem só acompanhou o relator."))
 S.append(d.fim("Feito só com fontes públicas: reuniões gravadas da diretoria e pautas oficiais.", "Grupo Nery · inteligência regulatória", KIT["capa"]))

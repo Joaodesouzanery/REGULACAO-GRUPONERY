@@ -106,7 +106,12 @@ def _topo():
 
 # ---------------- páginas ----------------
 def capa(foto, foco, eyebrow, titulo, subtitulo, linha_fina, numeros, logo_cliente=None):
-    nums = "".join(f'<div class="cn"><b>{E(str(a))}</b><span>{E(t)}</span></div>' for a, t in numeros)
+    def _conc(a, t):  # concordância do rótulo com o número do KPI: «1 item no mês», «1 tema monitorado», «1 próxima reunião»
+        if str(a).strip() != "1": return t
+        for pl, sg in (("itens", "item"), ("temas", "tema"), ("reuniões", "reunião"), ("próximas", "próxima"), ("monitorados", "monitorado"), ("decisões", "decisão"), ("relatorias", "relatoria"), ("divergentes", "divergente"), ("dias", "dia"), ("oficiais", "oficial")):
+            t = re.sub(rf"\b{pl}\b", sg, t, count=1) if t.split()[0:1] and re.match(rf"\s*(\w+\s+)?{pl}\b", t) else t
+        return t
+    nums = "".join(f'<div class="cn"><b>{E(str(a))}</b><span>{E(_conc(a, t))}</span></div>' for a, t in numeros)
     return f'''<section class="pg capa"><div class="cf" style="background-image:url({assada(foto, 8.433, 6.15, foco, grad_in=1.2)})"></div>
 <div class="ctop">{_topo()}</div>
 <div class="cbody"><div class="eb">{E(eyebrow)}</div>{f'<div class="lcli{" lclib" if str(logo_cliente).endswith("_branco.png") else ""}"><img src="{b64(logo_cliente)}"></div>' if logo_cliente else ''}<h1>{E(titulo)}</h1><div class="cs">{E(subtitulo)}</div><div class="cl">{E(linha_fina)}</div></div>

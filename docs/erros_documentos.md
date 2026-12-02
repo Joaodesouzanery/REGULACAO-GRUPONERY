@@ -37,3 +37,19 @@ Regra geral: nenhum documento sai sem `checar_documento.py` (exit 0) + `conferen
 - `temas_mes.py`: retirado de pauta/adiado não conta como decisão. `monitoramento.py`: «resultado da última reunião» usa todas as gravações da data e o mesmo recorte (sem «Nenhum item» contradito); sem página de sumário (saía encoberta pela foto).
 - `pdf_leve.py`: diretor substituto em exercício leva «(substituta/o)» em todo texto; «Dr. Prenome» vira «[advogado da parte]».
 - Capa: `foto_capa` no empresa.json → `FOTO_CAPA` (ONS = linha de transmissão). `05_indexar.py`: «vencida» também é vencido.
+
+## Tipos novos (auditoria de 02/12/2026, 2ª rodada: auditor-respostas + conferente-final nos 14 PDFs)
+| # | Erro | Exemplo | Causa | Correção no gerador | Quem pega |
+|---|---|---|---|---|---|
+| 22 | Totais que não fecham entre capa, «Como ler» e seção 04 | «95 de 105 … 104 decididos»; 92+13+3=108 com 107 itens | decididos na sessão e «decididos depois» contados com sobreposição; pendente calculado por outra regra | `dossie_entidade.py`: decididos = sessão (sem decisão posterior) + depois; pendentes = itens − decididos; capa diz «N na sessão + M depois; P sem decisão» | **conferente-contagens** |
+| 23 | Vista ligada à decisão errada | RBSE 21/05/2024 item 10 ligado ao item 5 (REH 2.846, Mosna) em vez do item 6 de 10/06/2025 | `depois()` pegava o primeiro candidato parecido | candidatos da 1ª sessão posterior; vence processo igual, depois maior semelhança | **auditor-respostas** |
+| 24 | Mesmo processo em dois cartões (vista e decisão) | AI 6/2022 de Furnas em 24/05 e 26/07/2022 | a sessão de decisão também passava no recorte | sessão de decisão absorvida no cartão da vista («→ decidido depois, em …») e fora das contagens | **conferente-contagens** |
+| 25 | Parêntese órfão no interessado | «Furnas Centrais Elétricas)» | `limpa()` tira «(… S.A.» e deixa «)» | `_bal()` remove «)» sem par | `checar_documento.py` |
+| 26 | Entidade fora do grupo/recorte | Eletronuclear (Angra 2) como «Axia é parte» | regex «Eletrobras» pega a ex-controlada | `--excluir Eletronuclear|Angra` no dossiê da Axia | **conferente-recorte** |
+| 27 | «data não informada» em sessão recente | 24ª e 25ª RPO 2026 | vídeo sem data no inventário | «após <última reunião> (data a confirmar na pauta)» | `checar_documento.py` |
+| 28 | Doc2 vazio / mês só com retirada | Axia 06/2026: 0 itens, ranking vazio, «Reuniões do mês: .» | mês escolhido = último com qualquer item, mesmo retirado; reuniões contadas só com item da entidade | mês = último com decisão da entidade; reuniões do mês vêm de `reunioes`; frase some se vazia; aviso n &lt; 5; capa diz até que reunião vai a base | **conferente-contagens** |
+| 29 | Concordância de número em KPI | «1 itens no mês», «1 temas monitorados», «0 reunião gravada» | rótulo fixo no plural | `design.capa` concorda o rótulo com 1; `pdf_leve` trata 0 | `checar_documento.py` |
+| 30 | Resultado cortado com o link colado | «consulta pública de 19/11/2026 a ▶ minuto» | `corte(...).rsplit(" ",1)` tirava a última palavra | `temas_mes.py` usa só `corte` (fecha parênteses) e separa o link com «·» | `checar_documento.py` |
+| 31 | Desfecho do ponto de vista do requerente, não da entidade | cautelar da Samarco/REC Bandeirantes contra o ONS negada = «desfavorável» | `desfecho.py` lê o resultado, não o polo | PENDENTE: desfecho por polo (requerente × requerida × citada) | **auditor-respostas** |
+| 32 | «Divergências» sem o voto «diverge» | Doc1 p.4: só vencido + revisor_diverge | métrica dv antiga em `relatorio_diretoria.py` | PENDENTE: rótulo «votos vencidos» ou incluir «diverge» | **conferente-contagens** |
+| 33 | Relator nulo com relator_texto preenchido | alerta: «relator não identificado» em 5 de 6 precedentes | gerador lê só `relator` | PENDENTE: cair para `relator_texto` | **auditor-respostas** |

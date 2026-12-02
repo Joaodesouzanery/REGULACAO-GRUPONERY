@@ -19,6 +19,7 @@ def _texto(t):
     t = re.sub(r"\b1 (dia|relatoria|tema|reuni[aã]o|próxima reuni[aã]o|item)s\b", lambda m: "1 " + m.group(1), t)
     t = re.sub(r"\b1 reuniões\b", "1 reunião", t); t = re.sub(r"\b1 próximas reuniões\b", "1 próxima reunião", t)
     t = re.sub(r"\b1 temas monitorados\b", "1 tema monitorado", t)
+    t = re.sub(r"\b0 reuni[aã]o gravada\b", "nenhuma reunião gravada", t); t = re.sub(r"\b0 (item|tema|reunião)\b", lambda m: "0 " + {"item": "itens", "tema": "temas", "reunião": "reuniões"}[m.group(1)], t)
     t = re.sub(r"\s*\(\s*\)", "", t)
     t = re.sub(r"⚠️?", "Atenção:", t)
     for k, v in TEMAS.items():
