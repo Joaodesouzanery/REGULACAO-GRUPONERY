@@ -53,7 +53,7 @@ def falas(lista, n=5):
         for v in c.execute("select * from votos where item_id=? and trecho is not null and trecho!='' order by eh_relator desc, id limit 3", (i["id"],)):
             if v["trecho"][:60] in vistos: continue
             vistos.add(v["trecho"][:60])
-            rows.append(f'<tr><td class="pn">{fmtd(i["data"])}<br>{i["numero"]}ª, item {E(str(i["item"]))}</td><td><b>{E(v["diretor"])}</b>{" (relator)" if v["eh_relator"] else ""}<br><span class="pn">{E(dz.corte(v["justificativa"] or v["voto"], 110))}</span></td>'
+            rows.append(f'<tr><td class="pn">{fmtd(i["data"])}<br>{i["numero"]}ª, item {E(str(i["item"]))}</td><td><b>{E(v["diretor"])}</b>{(" (relatora)" if v["diretor"].split()[0] in ("Agnes", "Ludimila", "Camila", "Elisa") else " (relator)") if v["eh_relator"] else ""}<br><span class="pn">{E(dz.corte(v["justificativa"] or v["voto"], 110))}</span></td>'
                         f'<td><i>«{E(dz.corte(v["trecho"], 220))}»</i> <a href="{mapa_tema.link(i["video_id"], v["ts"] or i["ts"], v["trecho_t"])}">▶ minuto</a></td></tr>')
             if len(rows) >= n: break
         if len(rows) >= n: break
@@ -85,6 +85,27 @@ for i in its:
     k = ITEM_PROC.get(str(i["id"])) or prazos.chave(i["processo"]); k = ALI.get(k, k) if k else k
     k = k or "nº não identificado na legenda" + (f" ({i['data'][:10]}, item {i['item']})")
     grupos.setdefault(k, []).append(i)
+_NOMEP = r"[A-ZÁÉÍÓÚÂÊÔ][a-záéíóúâêôãõç]+(?:\s+(?:de|da|do|dos|das)?\s*[A-ZÁÉÍÓÚÂÊÔ][a-záéíóúâêôãõç]+)+"
+semadv = lambda t: re.sub(r"(sustenta[cç][aã]o (?:oral )?)(?:de|do|da)\s+" + _NOMEP + r"(\s*\([^)]*\))?", r"\1de terceiro interessado", t or "", flags=re.I)  # LGPD: sem nome de advogado/representante
+# mesmo processo lido com números diferentes pela legenda, ou «nº não identificado» na mesma sessão: junta pelo assunto parecido
+_wj = lambda a, b: (lambda x, y: len(x & y) / max(1, len(x | y)))(set(re.findall(r"\w{5,}", (a or "").lower())), set(re.findall(r"\w{5,}", (b or "").lower())))
+for k in list(grupos):
+    if k not in grupos: continue
+    for k2 in list(grupos):
+        if k2 == k or k2 not in grupos or k not in grupos: continue
+        a, b = grupos[k], grupos[k2]
+        if any(_wj(x["assunto"], y["assunto"]) >= 0.5 and (x["data"][:10] == y["data"][:10] or "não identificado" in k2 or "não identificado" in k or re.sub(r"\D", "", k)[-6:-4] == re.sub(r"\D", "", k2)[-6:-4]) for x in a for y in b):
+            keep, drop = (k, k2) if "não identificado" not in k else (k2, k)
+            grupos[keep] = sorted({x["id"]: x for x in grupos[keep] + grupos[drop]}.values(), key=lambda x: (x["data"], x["id"])); del grupos[drop]
+# item parado em vista/retirada: procura na base a decisão posterior do mesmo assunto (pode ter outro nº lido pela legenda)
+_POST = list(c.execute("select i.*, r.data, r.numero, r.video_id from itens i join reunioes r on r.id=i.reuniao_id where r.data>='2018-01-01' order by r.data"))
+for k, lst in grupos.items():
+    if not lst or not re.match(r"\s*(retirad|(pedido de |renovação de )?vista|vista renovada)", (lst[-1]["resultado"] or "").lower()): continue
+    u = lst[-1]
+    nx = [j for j in _POST if j["data"] > u["data"] and not re.match(r"\s*(retirad|(pedido de )?vista|sobrestad|adiad)", (j["resultado"] or "").lower())
+          and (prazos.chave(j["processo"]) == prazos.chave(u["processo"]) and prazos.chave(u["processo"]) or _wj(j["assunto"], u["assunto"]) >= 0.45
+               or (set(re.findall(r"\b\d\.\d{3}/\d{4}|\b\d\.\d{3}\b|CP \d+/\d{4}", u["assunto"] or "")) & set(re.findall(r"\b\d\.\d{3}/\d{4}|\b\d\.\d{3}\b|CP \d+/\d{4}", j["assunto"] or "")) and _wj(j["assunto"], u["assunto"]) >= 0.2))]
+    if nx: lst.append(dict(nx[0]))
 for k in PJ:
     grupos.setdefault(k, [])
 DUR = prazos.duracoes(AG)
@@ -107,7 +128,7 @@ if MODO == "raio_x":
         for k, lst in procs[pg0:pg0 + 8]:
             st = status(lst); u = lst[-1] if lst else None; pj = PJ.get(k, {})
             d = DUR.get(k); tema = d[1] if d else (pj.get("tema") or "—")
-            linhas += (f'<tr><td><span class="st st-{st.split()[0]}">{E(st)}</span></td><td class="pn">{E(k)}</td><td>{E(pj.get("titulo") or (u["assunto"] if u else ""))}</td>'
+            linhas += (f'<tr><td><span class="st st-{st.split()[0]}">{E(st)}</span></td><td class="pn">{E(k)}</td><td>{E(semadv(pj.get("titulo") or (u["assunto"] if u else "")))}</td>'
                        f'<td>{E(pj.get("area") or (u["relator"] if u else "") or "—")}</td><td>{E(pj.get("etapa_sei") or "a informar")}</td><td>{fmtd(u["data"]) if u else "—"}</td></tr>')
         S.append(f'''<section class="pg">{top(1, "Visão geral")}<h2>Processos da empresa: onde cada um está{" (continuação)" if pg0 else ""}</h2><div class="card"><table class="tb"><tr><th>Status</th><th>Processo</th><th>Assunto</th><th>Responsável (relator / área)</th><th>Etapa no SEI</th><th>Última sessão</th></tr>{linhas}</table>
     <p class="nt">Status pela última sessão da diretoria. Etapa no SEI e área técnica: disponíveis na versão contratada. Nº do processo vem da legenda; conferir no SEI.</p></div></section>''')
@@ -148,15 +169,15 @@ if MODO == "raio_x":
 else:
     temas = EMP.get("temas_consultoria", [])
     capa("Agenda e Inteligência Comparativa", "o que vem pela frente e como a agência decidiu casos parecidos", ["4 · Agenda regulatória", "7 · Inteligência comparativa", "6 · Busca e banco de dados"],
-         [(len(cal), "próximas reuniões oficiais"), (len(its), "decisões sobre a empresa desde 2018"), (len(temas), "temas monitorados"), ("3 anos", "recorte padrão (contexto desde 2018)")])
+         [(len(cal), "próximas reuniões oficiais"), (len(its), "itens sobre a empresa desde 2018 (interessada no campo de interessados)"), (len(temas), "temas monitorados"), ("3 anos", "recorte padrão (contexto desde 2018)")])
     # agenda
     pautas = {str(x.get("reuniao")): x for x in (ld(f, {}) for f in __import__("glob").glob(f"{D}/pautas/*.json"))}
     ag_h = "".join(f'<tr><td><b>{x["reuniao"]}ª</b></td><td>{fmtd(x["data"])}</td><td>{E(x.get("formato", ""))}</td><td>{("<a href=" + chr(34) + pautas[x["reuniao"]]["pauta"] + chr(34) + ">pauta publicada</a>") if pautas.get(x["reuniao"], {}).get("itens") else "pauta a publicar"}</td><td>{"sem transmissão; resultado em ata" if x.get("formato") == "virtual" else "transmitida (link no minuto no dia seguinte)"}</td></tr>' for x in cal)
     ult = c.execute("select id, numero, data, video_id from reunioes order by data desc limit 1").fetchone()
-    res = "".join(f'<li><b>Item {E(str(i["item"]))}</b> {E(dz.corte(i["assunto"], 110))}: <i>{E(dz.corte(i["resultado"], 70))}</i> <a href="{mapa_tema.link(i["video_id"], i["ts"])}">▶</a></li>' for i in RE_.dedup([dict(x, data=ult["data"]) for x in c.execute("select i.*, r.video_id from itens i join reunioes r on r.id=i.reuniao_id where r.data=?", (ult["data"],))]) if any(j["id"] == i["id"] for j in its) or RE_.da_entidade(EMP, i["interessado"], i["assunto"], i["resumo"]) or str(i["item"]) in map(str, EMP.get("itens_acompanhar", [])))  # mesma regra do recorte (its) e todas as gravações da data: sem «nenhum item» contradito abaixo
+    res = "".join(f'<li><b>Item {E(str(i["item"]))}</b> {E(dz.corte(semadv(i["assunto"]), 110))}: <i>{E(dz.corte(i["resultado"], 70))}</i> <a href="{mapa_tema.link(i["video_id"], i["ts"])}">▶</a></li>' for i in RE_.dedup([dict(x, data=ult["data"]) for x in c.execute("select i.*, r.video_id from itens i join reunioes r on r.id=i.reuniao_id where r.data=?", (ult["data"],))]) if any(j["id"] == i["id"] for j in its) or RE_.da_entidade(EMP, i["interessado"], i["assunto"], i["resumo"]) or str(i["item"]) in map(str, EMP.get("itens_acompanhar", [])))  # mesma regra do recorte (its) e todas as gravações da data: sem «nenhum item» contradito abaixo
     DU2 = sorted({str(x["data"])[:10] for x in its})[-2:]  # as duas últimas DATAS reais (o nº da reunião recomeça a cada ano)
     S.append(f'''<section class="pg">{top(1, "Agenda regulatória")}<h2>Próximas reuniões e resultado da última</h2><div class="g2"><div class="card"><h3>Calendário oficial</h3><table class="tb"><tr><th>Reunião</th><th>Data</th><th>Formato</th><th>Pauta</th><th>Resultado</th></tr>{ag_h}</table>
-<p class="nt">Calendário aprovado pela diretoria (fonte oficial em data/{AG}/calendario.json). O alerta pré-pauta sai quando a pauta é publicada.</p></div>
+<p class="nt">Calendário aprovado pela diretoria (fonte: calendário de reuniões publicado pela agência no gov.br). O alerta pré-pauta sai quando a pauta é publicada.</p></div>
 <div class="card"><h3>Resultado da {ult["numero"]}ª reunião ({fmtd(ult["data"])}) para a empresa</h3><ul class="lst">{res or "<li>Nenhum item da empresa.</li>"}</ul></div></div>
 <div class="card mt"><h3>O que foi dito nas duas últimas reuniões com item da empresa ({" e ".join(fmtd(x) for x in DU2[::-1]) or "nenhuma"})</h3>{falas([i for i in its if i["data"][:10] in DU2][::-1], 6) or "<p>Sem falas registradas.</p>"}</div></section>''')
     # comparativa por tema
@@ -183,12 +204,12 @@ else:
         def just(i):
             r = c.execute("select justificativa from votos where item_id=? and eh_relator=1", (i["id"],)).fetchone()
             return (r[0] if r and r[0] else (i["resumo"] or ""))[:400]
-        ct = "".join(f'<div class="ctr"><div><b>{fmtd(a["data"])} · {a["numero"]}ª</b> {E(dz.corte(a["assunto"], 90))} → <span style="color:{CORES[des(a["id"])]}">{des(a["id"])}</span><br><i>{E(just(a))}</i> <a href="{mapa_tema.link(a["video_id"], a["ts"])}">▶</a></div>'
-                     f'<div><b>{fmtd(b["data"])} · {b["numero"]}ª</b> {E(dz.corte(b["assunto"], 90))} → <span style="color:{CORES[des(b["id"])]}">{des(b["id"])}</span><br><i>{E(just(b))}</i> <a href="{mapa_tema.link(b["video_id"], b["ts"])}">▶</a></div></div>' for a, b in op[-3:])
-        prec = "".join(f'<li><b>{fmtd(i["data"])} · {i["numero"]}ª</b> {E(dz.corte(i["assunto"], 110))} → <span style="color:{CORES.get(des(i["id"]), "#999")}">{des(i["id"])}</span> · relator {E((i["relator"] or "").strip(" ,;") or "não identificado")} <a href="{mapa_tema.link(i["video_id"], i["ts"])}">▶</a></li>' for i in [x for x in itsm if x in decid][-6:][::-1])
+        ct = "".join(f'<div class="ctr"><div><b>{fmtd(a["data"])} · {a["numero"]}ª</b> {E(dz.corte(semadv(a["assunto"]), 90))} → <span style="color:{CORES[des(a["id"])]}">{des(a["id"])}</span><br><i>{E(just(a))}</i> <a href="{mapa_tema.link(a["video_id"], a["ts"])}">▶</a></div>'
+                     f'<div><b>{fmtd(b["data"])} · {b["numero"]}ª</b> {E(dz.corte(semadv(b["assunto"]), 90))} → <span style="color:{CORES[des(b["id"])]}">{des(b["id"])}</span><br><i>{E(just(b))}</i> <a href="{mapa_tema.link(b["video_id"], b["ts"])}">▶</a></div></div>' for a, b in op[-3:])
+        prec = "".join(f'<li><b>{fmtd(i["data"])} · {i["numero"]}ª</b> {E(dz.corte(semadv(i["assunto"]), 110))} → <span style="color:{CORES.get(des(i["id"]), "#999")}">{des(i["id"])}</span> · relator {E((i["relator"] or "").strip(" ,;") or "não identificado")} <a href="{mapa_tema.link(i["video_id"], i["ts"])}">▶</a></li>' for i in [x for x in itsm if x in decid][-6:][::-1])
         S.append(f'''<section class="pg">{top(n, "Inteligência comparativa")}<h2>{E(re.sub(r"^\w\)\s*", "", tc["titulo"]).split(":")[0])}</h2>
-<div class="g3"><div class="card"><h3>Padrão da agência (3 anos)</h3><div class="big">{unan:.0f}%</div><p>decididos sem divergência ({m["unanimes"]} de {m_dec} decisões{f"; {m_pend} itens eram vista/retirada" if m_pend else ""})</p>
-<p><b>Desfecho dos {len(itsm)} itens do tema:</b> {E(" · ".join(f"{k} {v}" for k, v in desf.most_common()))}</p><p><b>Quem relata ({sum(relc.values())} de {len(itsm)} itens com relator identificado):</b> {E(" · ".join(f"{k} {v}" for k, v in relc.most_common()))}</p></div>
+<div class="g3"><div class="card"><h3>Padrão da agência (3 anos)</h3><div class="big">{unan:.0f}%</div><p>decididos sem divergência ({m["unanimes"]} de {m_dec} decisões{f"; {m_pend} itens eram vista/retirada, sem decisão, e ficam fora da conta" if m_pend else ""}{"; amostra pequena" if m_dec < 30 else ""})</p>
+<p><b>Desfecho dos {len(itsm)} itens do tema, para quem fez o pedido (quando a empresa é a parte requerida, pedido negado é favorável a ela; «pendente» = vista ou retirada):</b> {E(" · ".join(f"{k} {v}" for k, v in desf.most_common()))}</p><p><b>Quem relata ({sum(relc.values())} de {len(itsm)} itens com relator identificado):</b> {E(" · ".join(f"{k} {v}" for k, v in relc.most_common()))}</p></div>
 <div class="card"><h3>Casos semelhantes mais recentes</h3><ul class="lst">{prec}</ul></div>
 <div class="card"><h3>Possíveis contradições <span class="est">inferência</span></h3>{(ct + '<p class="nt">Pares do mesmo tema com desfecho oposto; podem ter fatos diferentes. Leia as justificativas antes de usar.</p>') if ct else "<p>Nenhum par com desfechos opostos em menos de 24 meses neste tema.</p>"}</div></div>
 <div class="card mt"><h3>O que a diretoria disse nos casos semelhantes</h3>{falas([x for x in itsm if x in decid][::-1] + [x for x in its if x not in itsm][::-1], 6 - min(len([x for x in itsm if x in decid][-6:]), 6) // 2)}</div></section>''')
@@ -196,9 +217,9 @@ else:
     n += 1
     perg = [l[2:].split("[")[0].strip() for l in open(f"{P}/perguntas/perguntas.md")] if os.path.exists(f"{P}/perguntas/perguntas.md") else []
     tot = c.execute("select count(*), min(r.data) from itens i join reunioes r on r.id=i.reuniao_id where r.data>='2018-01-01'").fetchone()
-    S.append(f'''<section class="pg">{top(n, "Busca e banco de dados")}<h2>O banco à disposição da empresa</h2><div class="g2"><div class="card"><h3>Base consultável</h3><div class="big">{f"{tot[0]:,}".replace(",", ".")}</div><p>decisões da diretoria da {NOME} desde {fmtd(tot[1])}, com voto de cada diretor, relator, resultado, justificativa e link no minuto.</p>
+    S.append(f'''<section class="pg">{top(n, "Busca e banco de dados")}<h2>O banco à disposição da empresa</h2><div class="g2"><div class="card"><h3>Base consultável</h3><div class="big">{f"{tot[0]:,}".replace(",", ".")}</div><p>itens de pauta da diretoria da {NOME} desde {fmtd(tot[1])} (inclui retiradas e vistas; a mesma sessão gravada em partes conta uma vez), com voto de cada diretor, relator, resultado, justificativa e link no minuto.</p>
 <p>Busca por processo, empresa, tema ou diretor; cruzamento com pautas e reuniões; planilha da empresa atualizada todo mês.</p></div>
-<div class="card"><h3>Consultas do mês</h3><ol class="lst">{"".join(f"<li>{E(q)}</li>" for q in perg) or "<li>Envie suas perguntas para a edição do mês.</li>"}</ol><p class="nt">Respostas completas no boletim mensal.</p></div></div>
+<div class="card"><h3>Consultas do mês</h3><ol class="lst">{"".join(f"<li>{E(q)}</li>" for q in perg) or "<li>Quais itens da empresa podem entrar na próxima pauta?</li><li>Como cada diretor votou no último caso parecido?</li>"}</ol><p class="nt">Respostas completas no boletim mensal.</p></div></div>
 <div class="card mt"><h3>Exemplo do que a base devolve: as últimas decisões sobre a empresa, com a fala</h3>{falas([i for i in its if i["numero"] != its[-1]["numero"]][::-1], 5)}</div></section>''')
     out = f"{P}/agenda_comparativa"
 

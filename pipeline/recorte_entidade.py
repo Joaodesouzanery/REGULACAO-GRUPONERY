@@ -24,6 +24,7 @@ def nucleo(t):
     (ex.: «LT 230 kV Rondonópolis-Rio Verde (Furnas)» não faz de Furnas parte) e sem órgãos da ANEEL."""
     t = ";".join(x for x in re.split(r";", t or "") if not re.search(r"\bafetad", x, re.I))
     t = re.sub(r"[;,]?\s*sustenta[cç](?:[aã]o|[oõ]es)[^;)]*", "", t, flags=re.I)
+    t = re.sub(r"((?:transmissoras|empresas|concession[aá]rias|geradoras|distribuidoras|agentes|recorrentes|requerentes|licitadas)[^();]{0,20})\(([^()]*)\)", r"\1, \2", t, flags=re.I)  # «transmissoras (Eletrobras, Chesf…)»: partes
     while re.search(r"\([^()]*\)", t): t = re.sub(r"\([^()]*\)", "", t)
     return "; ".join(x.strip() for x in re.split(r";", t) if x.strip() and not ORGAO.match(x))
 

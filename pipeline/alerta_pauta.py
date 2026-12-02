@@ -73,8 +73,20 @@ if ESTRITO:  # só precedentes da entidade (mesma regra do dossiê)
     sim = [x for x in sim if x["id"] in _ent] or [dict(i, link=mapa_tema.link(i["video_id"], i["ts"]), desfecho=__import__("desfecho").desfecho_item(c, i["id"])) for i in RE_.itens(c, EMP)[::-1][:6]]
 sim = sorted(sim[:6], key=lambda x: x.get("data") or "", reverse=True)  # ordem-cronologica: mais recentes primeiro
 _ult = c.execute("select max(data) from reunioes").fetchone()[0]
+_MANDS = json.load(open(f"{D}/mandatos.json")) if os.path.exists(f"{D}/mandatos.json") else []
+def _canon_rel(t):
+    """Nome canônico (mandatos.json) para o relator escrito pela legenda (ex.: «Efraim Pereira da Cruz» → «Efrain Cruz (ex-diretor)»)."""
+    t = (t or "").strip(); tl = t.split(";")[0].lower().replace("efraim", "efrain")
+    for m in _MANDS:
+        dn = m["diretor"]; w = dn.lower().split()
+        if w and w[0][:5] in tl and w[-1] in tl:
+            ex = max((x.get("fim_legal") or x.get("fim") or "9999") for x in _MANDS if x["diretor"] == dn) < datetime.date.today().isoformat()
+            resto = t[t.index(";") + 1:].strip() if ";" in t else ""
+            if re.search(r"voto-vista", resto, re.I): resto = "voto original vencido; prevaleceu o " + resto
+            return dn + (" (ex-diretor)" if ex else "") + (f"; {resto}" if resto else "")
+    return t
 def _rtx(iid):  # relator nulo: usa o texto do relator gravado na análise (relator_texto)
-    try: r = c.execute("select relator_texto from itens where id=?", (iid,)).fetchone(); return (r[0] or "").strip() if r else ""
+    try: r = c.execute("select relator_texto from itens where id=?", (iid,)).fetchone(); return _canon_rel(re.sub(r"\s*\(ex-diretora?;\s*([^()]*)\)", r"; \1", re.sub(r"\s*\(ex-diretora?\)", "", (r[0] or "").strip()))) if r else ""
     except Exception: return ""
 simh = "".join(f'<li><b>{fmtd(s["data"])} · {(str(s["numero"]) + "ª RPO " + str(s["data"])[:4]) if str(s["numero"]).isdigit() else E(re.sub(r"(\d+)ª Reunião Pública Ordinária de (\d{4})", r"\1ª RPO \2", str(s["numero"])))}, item {E(str(s["item"]))}</b> {E(_dz.corte(s["assunto"], 120))} — {E(MAN.get(str(s["id"]), {}).get("desfecho") or s["desfecho"])} · relator {E(s["relator"] or _rtx(s["id"]) or "não identificado na transcrição")} <a href="{s["link"]}">▶</a></li>' for s in sim)
 

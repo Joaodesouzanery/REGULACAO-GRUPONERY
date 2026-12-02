@@ -80,8 +80,15 @@ db = "data/regulacao.db"
 if os.path.exists(db): os.remove(db)
 c = sqlite3.connect(db); c.executescript(open("pipeline/schema2.sql").read())
 n_it = n_v = 0
+# vídeos marcados como duplicata (mesma reunião em dois vídeos: data/duplicatas_manuais.json ou duplicata_de em videos.jsonl) não entram na base
+_DUPV = set(json.load(open("data/duplicatas_manuais.json"))) if os.path.exists("data/duplicatas_manuais.json") else set()
+if os.path.exists("data/videos.jsonl"):
+    for _l in open("data/videos.jsonl"):
+        _v = json.loads(_l)
+        if _v.get("duplicata_de"): _DUPV.add(_v["id"])
 for f in sorted(glob.glob("data/analise/*.analise.json")):
     d = json.load(open(f)); r = d["reuniao"]
+    if d["meta"]["video_id"] in _DUPV: continue
     cur = c.execute("INSERT INTO reunioes(video_id,numero,data,presidente,formato,observacoes) VALUES(?,?,?,?,?,?)",
         (d["meta"]["video_id"], r["numero"], r["data"], canon(r.get("presidente_da_sessao")), r.get("formato"), " | ".join(r.get("observacoes", []))))
     rid = cur.lastrowid
@@ -111,6 +118,37 @@ for f in sorted(glob.glob("data/analise/*.analise.json")):
                 (iid, dn, v["voto"], cat, v.get("ts"), v.get("justificativa"), v.get("tom"), v.get("confianca"), 1 if dn == rel and cat == "relator" else 0, tr, trt, trt0))
             n_v += 1; just.append(f"{dn}: {v.get('justificativa') or ''}")
         c.execute("INSERT INTO busca VALUES(?,?)", (iid, " ".join(filter(None, [it["assunto"], it.get("interessado"), it.get("resumo_voto"), " ".join(just)]))))
+# itens repetidos: a mesma sessão gravada em partes (manhã/tarde) às vezes foi analisada nas duas partes. Mesma data + mesmo nº de item
+# + assunto parecido (ou mesmo processo) = o mesmo item; fica a linha mais completa (mais votos, resumo maior). Ver docs/erros_documentos.md (tipo «item em dobro»).
+def _pal(t): return {w for w in re.findall(r"[a-zà-ú0-9]{4,}", (t or "").lower())}
+import datetime as _dt
+_grp = {}
+for iid, dt, itn, proc, ass, rsm, nv in c.execute("select i.id, r.data, i.item, coalesce(i.processo,''), i.assunto, coalesce(i.resumo,''), (select count(*) from votos v where v.item_id=i.id) from itens i join reunioes r on r.id=i.reuniao_id").fetchall():
+    if not itn or str(itn).lower().startswith("bloco") or not dt: continue
+    _grp.setdefault(str(itn).strip(), []).append((iid, proc, ass, rsm, nv, dt[:10]))
+_del = set()
+for k, g in _grp.items():  # mesmo nº de item, datas iguais ou vizinhas (sessão em 2 vídeos com data de upload trocada em 1 dia)
+    g.sort(key=lambda x: x[5])
+    for a_i, x in enumerate(g):
+        if x[0] in _del: continue
+        for y in g[a_i + 1:]:
+            if y[0] in _del: continue
+            if (_dt.date.fromisoformat(y[5]) - _dt.date.fromisoformat(x[5])).days > 1: break
+            a, b = _pal(x[2]), _pal(y[2]); sim = len(a & b) / max(1, min(len(a), len(b)))
+            p1 = re.sub(r"\D", "", x[1])[-6:]; p2 = re.sub(r"\D", "", y[1])[-6:]
+            if sim >= 0.4 or (p1 and p1 == p2):
+                perde = y if (x[4], len(x[3])) >= (y[4], len(y[3])) else x
+                _del.add(perde[0])
+                if perde is x: break
+for iid in _del:
+    for t in ("votos", "item_temas"): c.execute(f"DELETE FROM {t} WHERE item_id=?", (iid,))
+    c.execute("DELETE FROM busca WHERE item_id=?", (iid,))
+    c.execute("DELETE FROM itens WHERE id=?", (iid,))
+n_it -= len(_del); print(len(_del), "itens repetidos (mesma data + nº + assunto) removidos")
+# reuniões que ficaram sem item porque eram só a outra parte de uma sessão já registrada
+c.execute("DELETE FROM reunioes WHERE id NOT IN (select reuniao_id from itens) AND id IN (select r2.id from reunioes r2 join reunioes r1 on abs(julianday(r1.data)-julianday(r2.data))<=1 and r1.id<>r2.id and r1.id in (select reuniao_id from itens))")
+c.execute("DELETE FROM presenca WHERE reuniao_id NOT IN (select id from reunioes)")
+c.commit()
 # microtemas (data/microtemas.json: regex sobre assunto+resumo; vários por item) e entidades (data/entidades.json: interessado normalizado)
 c.execute("DROP TABLE IF EXISTS item_microtema"); c.execute("CREATE TABLE item_microtema(item_id INT, microtema TEXT, tema TEXT)")
 if os.path.exists("data/microtemas.json"):

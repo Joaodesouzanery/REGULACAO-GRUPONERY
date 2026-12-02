@@ -59,6 +59,14 @@ def mandato(d):
     return m.get("fim") or m.get("fim_legal") or m.get("fim_mandato"), m.get("cargo") or ""
 
 
+def rot_mand(d, fim):
+    ms = [m for m in mand if m.get("diretor") == d]; m = ms[-1] if ms else {}
+    if "substitut" in (str(m.get("situacao", "")) + str(m.get("cargo", ""))).lower():
+        return f"Substituição até <b>{fmtd(fim)}</b> · {E(m.get('ato_dou') or 'designação')}"
+    inc = " (fim estimado pela lei; o ato não traz a data)" if m.get("verificar") or m.get("confianca") == "media" else ""
+    return f"Mandato até <b>{fmtd(fim)}</b>{inc}"
+
+
 def stats(d, tema=None):
     q = ("select v.categoria, v.eh_relator, v.item_id, v.justificativa, v.voto, v.ts, i.assunto, r.numero, r.data, r.video_id from votos v "
          "join itens i on i.id=v.item_id join reunioes r on r.id=i.reuniao_id where v.diretor=? and r.data>=?")
@@ -69,14 +77,15 @@ def stats(d, tema=None):
     rel = [r for r in R if r["eh_relator"]]
     temas = collections.Counter(t for r in rel for (t,) in c.execute("select tema from item_temas where item_id=?", (r["item_id"],)))
     des = collections.Counter(desfecho_item(c, r["item_id"]) for r in rel)
-    pres = c.execute("select count(distinct i.reuniao_id) from votos v join itens i on i.id=v.item_id join reunioes r on r.id=i.reuniao_id where v.diretor=? and r.data>=?", (d, desde)).fetchone()[0]
-    fora = [r for r in R if r["categoria"] in ("vencido", "revisor_diverge", "vista")]
+    pres = c.execute("select count(distinct r.data) from votos v join itens i on i.id=v.item_id join reunioes r on r.id=i.reuniao_id where v.diretor=? and r.data>=?", (d, desde)).fetchone()[0]
+    fora = [r for r in R if r["categoria"] in ("vencido", "revisor_diverge", "diverge", "vista")]
+    evr = rel[-1] if rel else None; evd = next((r for r in reversed(R) if r["categoria"] in ("vencido", "revisor_diverge", "diverge")), None)
     ev = (fora[-1] if fora else (rel[-1] if rel else (R[-1] if R else None)))
-    return {"n": len(R), "rel": len(rel), "ac": cat["acompanha"] + cat["revisor_acompanha"], "dv": cat["vencido"] + cat["revisor_diverge"], "vista": cat["vista"],
+    return {"n": len(R), "rel": len(rel), "ac": cat["acompanha"] + cat["revisor_acompanha"], "dv": cat["vencido"] + cat["revisor_diverge"] + cat["diverge"], "vista": cat["vista"], "nv": len(R) - len(rel) - (cat["acompanha"] + cat["revisor_acompanha"]) - (cat["vencido"] + cat["revisor_diverge"] + cat["diverge"]) - cat["vista"], "evr": evr, "evd": evd,
             "temas": temas.most_common(3), "des": des, "pres": pres, "ev": ev}
 
 
-TOT_R = c.execute("select count(*) from reunioes where data>=?", (desde,)).fetchone()[0]
+TOT_R = c.execute("select count(distinct data) from reunioes where data>=?", (desde,)).fetchone()[0]
 temas_top = [t for (t,) in c.execute("select tema from item_temas it join itens i on i.id=it.item_id join reunioes r on r.id=i.reuniao_id where r.data>=? group by 1 order by count(*) desc limit 2", (desde,))]
 PERG = ld(sys.argv[sys.argv.index("--perguntas") + 1], None) if "--perguntas" in sys.argv else None
 PERG = PERG or [
@@ -92,13 +101,13 @@ S = []
 S.append(f'''<section class="pg capa" style="background-image:url({b64(os.environ.get("FOTO_CAPA") or f"{REC}/{SET}_capa.jpg")})"><div class="veu"></div><div class="cartao">{f'<img class="logo" src="{LOGO}">' if LOGO else ''}
 {parceria_html()}<div class="eyebrow">Inteligência regulatória · diretoria</div><h1>{NOME}: quem decide e como</h1><div class="onda"></div>
 <p>Quadro atual da diretoria colegiada, comparação lado a lado de todos os diretores em exercício e superintendentes.</p>
-<div class="meta">{HOJE.strftime("%d/%m/%Y")} · votos de {fmtd(desde)} a {fmtd(ult)} · {TOT_R} reuniões</div></div></section>''')
+<div class="meta">{HOJE.strftime("%d/%m/%Y")} · votos de {fmtd(desde)} a {fmtd(ult)} · {TOT_R} sessões (sessões gravadas em partes contam uma vez)</div></div></section>''')
 cards = ""
 for d in board:
     b = bios.get(d, {}); fim, cargo = mandato(d)
     cards += f'''<div class="dc">{foto(d, b)}<div class="dc-b"><div class="dc-n">{E(d)}</div><div class="dc-c">{E((b.get("cargo") or cargo or "Diretor(a)")[:80])}</div>
 <div class="dc-f"><b>Formação:</b> {E(b.get("formacao") or "não informada")}</div><p>{E((b.get("minibio") or "Minibio pendente.")[:230])}</p>
-<div class="dc-m">Mandato até <b>{fmtd(fim)}</b> · {ST[d]["pres"]} de {TOT_R} reuniões</div></div></div>'''
+<div class="dc-m">{rot_mand(d, fim)} · {ST[d]["pres"]} de {TOT_R} sessões</div></div></div>'''
 S.append(f'''<section class="pg quad"><header class="top"><span class="num">01</span><span>Quadro atual da diretoria · {NOME}</span>{f"<img src='{LOGO_P}' class='logo-p'>" if LOGO_P else ""}</header>
 <h2>Diretoria em atividade</h2><div class="qgrid">{cards}</div>
 <div class="vac"><b>Vagas abertas:</b> {E("; ".join(f"{v['cadeira']} (desde {fmtd(v['inicio'])}; interinos: {v.get('interinos') or '—'})" for v in vac) or "nenhuma registrada")}</div>
@@ -116,10 +125,10 @@ for k, q in enumerate(PERG):
     data = {d: (stats(d, q.get("tema")) if q.get("tema") else ST[d]) for d in board}
     for d in board:
         s = data[d]; m = q["metrica"]
-        if m == "relata": big, lab = s["rel"], f"relatorias de {s['n']} votos"; extra = "<br>".join(E({"transmissao": "Transmissão"}.get(t, t.replace("_", " "))) + f" ({n})" for t, n in s["temas"]) or "—"
-        elif m == "diverge": big, lab = s["dv"] + s["vista"], f"divergências ({s['dv']}) + vistas ({s['vista']})"; nr = s['n'] - s['rel']; extra = f"acompanha o relator em {100*s['ac']/max(nr,1):.0f}% ({s['ac']} de {nr}) dos votos em que não relata"
-        elif m == "desfecho": tot = sum(s["des"].values()) or 1; big, lab = f"{100*s['des']['desfavorável']/tot:.0f}%", f"desfavorável à empresa quando relata ({s['des']['desfavorável']} de {sum(s['des'].values())} relatorias)"; extra = " · ".join(f"{a} {b}" for a, b in s["des"].most_common(4)) or "—"
-        else: big, lab = s["n"], f"votos no tema · {s['rel']} relatorias"; extra = f"divergiu {s['dv']} · vista {s['vista']} · acompanhou {s['ac']}"
+        if m == "relata": big, lab = s["rel"], f"relatorias de {s['n']} votos"; s = dict(s, ev=s.get("evr") or s["ev"]); extra = "<br>".join(E({"transmissao": "Transmissão"}.get(t, t.replace("_", " "))) + f" ({n})" for t, n in s["temas"]) or "—"
+        elif m == "diverge": big, lab = s["dv"] + s["vista"], f"divergências e votos vencidos ({s['dv']}) + vistas ({s['vista']})"; nr = s['n'] - s['rel'] - s['nv']; s = dict(s, ev=s.get("evd") or s["ev"]); extra = f"acompanha o relator em {100*s['ac']/max(nr,1):.0f}% ({s['ac']} de {nr}) dos votos em que não relata (sem contar «não votou»)"
+        elif m == "desfecho": tot = sum(v for k_, v in s["des"].items() if k_ != "pendente") or 1; big, lab = f"{100*s['des']['desfavorável']/tot:.0f}%", f"desfavorável à empresa nas relatorias decididas ({s['des']['desfavorável']} de {tot}; {s['des']['pendente']} pendentes){' · n pequeno' if tot < 20 else ''}"; s = dict(s, ev=s.get("evr") or s["ev"]); extra = " · ".join(f"{a} {b}" for a, b in s["des"].most_common()) + f" (= {sum(s['des'].values())} relatorias)" or "—"
+        else: big, lab = s["n"], f"votos no tema · {s['rel']} relatorias"; extra = f"divergiu ou vencido {s['dv']} · vista {s['vista']} · acompanhou {s['ac']} · relatou {s['rel']} · não votou/outro {s['nv']} (= {s['n']})"
         r = s["ev"]
         evh = f'<div class="ev"><b>RD {E(str(r["numero"]))} · {fmtd(r["data"])}</b> {E(_dz.corte(r["assunto"], 70))} — <i>{E(_dz.corte(r["voto"], 60))}</i> <a href="{yt(r)}">▶</a></div>' if r else '<div class="ev">Sem votos no recorte.</div>'
         cols += f'''<div class="cc">{foto(d, bios.get(d))}<div class="cc-n">{E(d)}</div><div class="big">{big}</div><div class="lab">{E(lab)}</div><div class="ex">{extra}</div>{evh}</div>'''
