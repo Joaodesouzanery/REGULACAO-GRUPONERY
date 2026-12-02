@@ -1,0 +1,383 @@
+{
+ "meta": {
+  "video_id": "V8eElqxecd4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "8",
+  "data": "2019-05-07",
+  "formato": "presencial",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Ricardo Fenelon",
+   "Ricardo Bezerra"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão de 10h17 às 11h03 de 07/05/2019.",
+   "Itens 1, 3, 4 e 10 retirados de pauta; 6 itens deliberados, todos unânimes."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:46",
+   "processo": "1000.58150/2017-19 (numeração parcial pela legenda)",
+   "interessado": "Concessionária do Aeroporto Internacional de Viracopos",
+   "assunto": "Alteração unilateral do Anexo 2 do contrato de concessão do Aeroporto Internacional de Viracopos (voto-vista)",
+   "tema": [
+    "aeroportos_concessoes",
+    "alteração unilateral de contrato",
+    "Viracopos"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Diretor com voto-vista pediu a retirada de pauta para analisar melhor alguns pontos; volta na próxima reunião.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "retira de pauta (voto-vista)",
+     "ts": "0:01:15",
+     "confianca": "baixa",
+     "justificativa": "precisa analisar melhor alguns pontos; retorna na próxima reunião"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:01:34",
+   "processo": "1000.580/17489/2018-21 (legenda)",
+   "interessado": "Fluence/Flies Linhas Aéreas Ltda (nome incerto na legenda)",
+   "assunto": "Extinção da concessão para exploração de serviço de transporte aéreo público regular de passageiros e cargas",
+   "tema": [
+    "empresas_aereas",
+    "extinção de concessão",
+    "cassação"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Empresa perdeu o COA, foi notificada, recebeu mais 30 dias e não se manifestou; irregularidade fiscal e trabalhista; extinção com base na Res. 377/2016 art. 18.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova extinção",
+     "ts": "0:03:30",
+     "confianca": "alta",
+     "justificativa": "COA revogado, sem manifestação da empresa, descumprimento das cláusulas contratuais"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:04:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:04:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:04:42",
+   "processo": "1000.66008521/2018-188 (legenda)",
+   "interessado": "Embraer S/A",
+   "assunto": "Pedido de isenção de cumprimento de requisito do RBAC 25",
+   "tema": [
+    "seguranca_certificacao",
+    "isenção de requisito",
+    "RBAC 25"
+   ],
+   "relator": "não identificado (Ricardo, legenda)",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator retirou de pauta para tratar com a área técnica e melhorar o voto.",
+   "votos": []
+  },
+  {
+   "id": "4",
+   "ts": "0:05:29",
+   "processo": "1000.6501593/2018-51 (legenda)",
+   "interessado": "Missão de Lima Barreto (nome incerto)",
+   "assunto": "Recurso administrativo em face de decisão em julgamento de auto de infração",
+   "tema": [
+    "fiscalizacao_sancoes",
+    "recursos administrativos",
+    "auto de infração"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator solicitou retirada de pauta para renovação do prazo de relatoria por mais 30 dias.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "retira de pauta",
+     "ts": "0:05:50",
+     "confianca": "media",
+     "justificativa": "renovação de prazo"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:06:11",
+   "processo": "1000.580402.58/2018-11 (legenda)",
+   "interessado": "Superintendência de Padrões Operacionais (SPO)",
+   "assunto": "Proposta de emenda ao RBAC 137 (validade do certificado de operador aéreo para operador agrícola; revogação automática do COA)",
+   "tema": [
+    "seguranca_certificacao",
+    "regulação normativa",
+    "RBAC 137",
+    "aviação agrícola"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Suprime a regra 137.113 que revoga automaticamente o COA quando vence a autorização para operar; economicidade e eficiência, evita novo processo de certificação; dispensa de audiência pública (art. 27 Lei 11.182/2005).",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova",
+     "ts": "0:11:30",
+     "confianca": "alta",
+     "justificativa": "segue parecer da Procuradoria; fim da revogação automática por razões de economicidade e eficiência"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:11:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:11:42",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:11:45",
+   "processo": "1000.58122171/2015-18 (legenda)",
+   "interessado": "Aeroporto de Belo Horizonte/Pampulha",
+   "assunto": "Alteração da Decisão nº 75/2007 (isenção quanto a obstáculos em faixa de pista, RBAC 154): permitir pouso de turbojatos na cabeceira 31",
+   "tema": [
+    "aeroportos_concessoes",
+    "isenção de requisito",
+    "RBAC 154",
+    "Pampulha"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "PAPI instalado e homologado pelo DECEA na cabeceira 31; restrição da decisão tornou-se desnecessária.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova",
+     "ts": "0:14:15",
+     "confianca": "alta",
+     "justificativa": "PAPI operacional, proibição desnecessária"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:14:17",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:14:19",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:14:19",
+   "processo": "00500.103/1612/2018-16 (legenda)",
+   "interessado": "Infraero (Aeroporto Internacional de Belém)",
+   "assunto": "Isenção temporária dos requisitos 154.207 do RBAC 154 (obstáculos na faixa da pista 02/20) durante obras da pista principal 06/24",
+   "tema": [
+    "aeroportos_concessoes",
+    "isenção temporária",
+    "RBAC 154",
+    "Infraero",
+    "Belém"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Isenção temporária de cerca de 28 meses para operações IMC na pista 02/20 durante obras; proibição de pouso de turbojatos na cabeceira 20 (sem PAPI), alinhando à Decisão 75; Infraero deve verificar os demais aeroportos.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova",
+     "ts": "0:23:20",
+     "confianca": "alta",
+     "justificativa": "curto prazo, riscos mitigados por obra recente, baixa ocorrência de IMC, ausência de histórico de saída lateral"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:23:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:23:28",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:23:34",
+   "processo": "1000.58006964/2018-33 (legenda)",
+   "interessado": "Externa Linhas Aéreas Ltda",
+   "assunto": "Extinção da autorização/concessão para exploração de serviço aéreo público (cargas)",
+   "tema": [
+    "empresas_aereas",
+    "extinção de concessão"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Única aeronave danificada em acidente (out/2016), COA revogado, empresa não regularizou a situação nem se manifestou; descumprimento de cláusula contratual e irregularidade fiscal; extinção (Res. 377/2016, art. 18).",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova extinção",
+     "ts": "0:27:00",
+     "confianca": "alta",
+     "justificativa": "perda da capacidade operacional e ausência de manifestação"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:27:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:27:08",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:27:14",
+   "processo": "1000.58004482/2018-49 (legenda)",
+   "interessado": "Superintendência de Infraestrutura Aeroportuária (SIA)",
+   "assunto": "Emenda ao RBAC 153 e alteração da Resolução 279/2013: incorporação dos requisitos de salvamento e combate a incêndio (SESCINC)",
+   "tema": [
+    "aeroportos_concessoes",
+    "regulação normativa",
+    "RBAC 153",
+    "SESCINC",
+    "agenda regulatória"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Após audiência pública (34 contribuições, 8 incorporadas), desconcentração normativa com material orientativo, fim dos conceitos NPR/NPE, categoria contra incêndio definida pelos recursos existentes e disponíveis, sanções reformuladas no apêndice B, quatro ajustes de texto.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova",
+     "ts": "0:36:50",
+     "confianca": "alta",
+     "justificativa": "racionalização normativa, proporcionalidade, melhores práticas regulatórias"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:36:58",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:37:02",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:37:07",
+   "processo": "1000.58528129/2017-79 (legenda)",
+   "interessado": "não identificado",
+   "assunto": "Edição de resolução que altera a Portaria nº 219/2001 (legenda incerta)",
+   "tema": [
+    "regulação normativa"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator solicitou retirada e prorrogação do prazo de relatoria.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "retira de pauta",
+     "ts": "0:37:20",
+     "confianca": "media",
+     "justificativa": "prorrogação do prazo de relatoria"
+    }
+   ]
+  },
+  {
+   "id": "11 (extrapauta)",
+   "ts": "0:37:59",
+   "processo": "00058.007/2019-91 (legenda)",
+   "interessado": "Superintendência de Infraestrutura Aeroportuária",
+   "assunto": "Alteração da Resolução 207/2011 (segurança da aviação civil contra atos de interferência ilícita nos aeroportos): medidas alternativas de controle de acesso para agentes públicos em áreas restritas",
+   "tema": [
+    "seguranca_certificacao",
+    "regulação normativa",
+    "AVSEC",
+    "Resolução 207"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Decreto 9.704/2019 deu prazo até 10/05/2019; 55 contribuições da audiência pública; prazo de implantação alterado de 90 para 180 dias; ajustes textuais; área técnica deve acompanhar a implementação.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova",
+     "ts": "0:45:15",
+     "confianca": "alta",
+     "justificativa": "atende decreto e avaliação de risco; tratamento isonômico entre agentes públicos"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:45:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:45:25",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "1",
+  "3",
+  "4",
+  "10"
+ ],
+ "limites_da_analise": [
+  "Legenda automática troca nomes: «juliana lohmann» e «juliano» lidos como Juliano Noman; «ricardo fénelon júnior» como Ricardo Fenelon; «ricardo bezerra» como Ricardo Bezerra.",
+  "Presidente inferido: Juliano Noman, Diretor-Presidente em 2019 (nota_presidente do config); votos dele em confianca media quando só acompanha.",
+  "Relator do item 3 (Embraer) não identificado com segurança («ricardo 3º»).",
+  "Quem pediu a retirada do item 1 (voto-vista) inferido como Noman pela fala «diretor juliano»; baixa confiança.",
+  "Números de processo e nomes de interessados são da legenda e podem estar errados.",
+  "Minuto de votos de quem só acompanha é aproximado."
+ ]
+}

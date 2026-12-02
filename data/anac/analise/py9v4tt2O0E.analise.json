@@ -1,0 +1,358 @@
+{
+ "meta": {
+  "video_id": "py9v4tt2O0E",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "5",
+  "data": "2018-03-06",
+  "formato": "presencial",
+  "presidente_da_sessao": "Botelho (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Botelho",
+   "Ricardo Bezerra",
+   "Ricardo Fenelon",
+   "Juliano Noman"
+  ],
+  "ausentes": [
+   "Hélio Paes"
+  ],
+  "observacoes": [
+   "5ª reunião deliberativa de 2018; aberta às 15h03 e encerrada às 16h17 de 06/03/2018.",
+   "Aprovação das atas adiada para a próxima reunião por ausência de um diretor (legenda: «pode baixo giro», lido como Hélio Paes).",
+   "Item 3 (Galeão) teve pedidos de vista de dois diretores; item 2 retirado de pauta; um item extrapauta."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:36:20",
+   "processo": "00058.537380/2017-24",
+   "interessado": "Concessionária do Aeroporto Internacional de Guarulhos S.A. (GRU Airport)",
+   "assunto": "Recurso administrativo contra indeferimento de pleito de revisão extraordinária (reequilíbrio) por adequação do aeroporto a normas preexistentes da ANAC (RBAC 154: obstáculos em faixa de pista e grade do pátio); R$ 9,25 milhões. Houve sustentação oral do representante da concessionária.",
+   "tema": [
+    "aeroportos e concessões",
+    "reequilíbrio econômico-financeiro",
+    "recurso administrativo",
+    "matriz de riscos",
+    "Aeroporto de Guarulhos (GRU)"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade: recurso conhecido, negado provimento",
+   "resumo_voto": "Relator negou provimento: passivo no sentido da cláusula 5.2.3 refere-se a obrigações financeiras já constituídas; não demonstrado descumprimento do RBAC 154 pelo antigo operador (Infraero); riscos de investimentos para cumprir obrigações contratuais são da concessionária; mantém a nota técnica. A sustentação oral argumentou que o certificado operacional concedido pela ANAC à Infraero atestava adequação e que as obrigações do item 8.2.4 se referiam só a novas obras.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, nega provimento ao recurso",
+     "ts": "0:38:00",
+     "confianca": "media",
+     "justificativa": "passivos do item 5.2.3 são obrigações já constituídas; concessionária assumiu os riscos e conhecia o aeroporto na visita prévia; sem comprovação de descumprimento do RBAC 154"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:51:46",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:51:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:51:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:52:05",
+   "processo": "60860.002790/2009-13",
+   "interessado": "Heitor Luiz Pereira Júnior",
+   "assunto": "Pedido de revisão de decisão em julgamento de autos de infração",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator pediu a retirada do processo de pauta antes da leitura; diretores concordaram.",
+   "votos": []
+  },
+  {
+   "id": "3",
+   "ts": "0:52:42",
+   "processo": "00058.526073/2017-18",
+   "interessado": "Concessionária do Aeroporto Internacional do Rio de Janeiro S.A. (RIOgaleão)",
+   "assunto": "Recurso administrativo contra indeferimento de pleito de revisão extraordinária por norma superveniente da Receita Federal (Portaria RFB 1001/2014; pessoal habilitado para operar escâneres; cerca de R$ 17 milhões; evento 3.7)",
+   "tema": [
+    "aeroportos e concessões",
+    "reequilíbrio econômico-financeiro",
+    "recurso administrativo",
+    "Receita Federal / alfandegamento",
+    "Aeroporto do Galeão (GIG)"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "pedido de vista (dois diretores); sem decisão nesta reunião",
+   "resumo_voto": "Relator votou por conhecer e negar provimento: a obrigação já decorria da Portaria RFB 3518/2011 (a de 2014 apenas esclareceu), a Receita confirmou o entendimento e o risco está alocado à concessionária. Após o voto, um diretor pediu vista e outro também.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, nega provimento",
+     "ts": "1:05:00",
+     "confianca": "media",
+     "justificativa": "portaria de 2014 não criou obrigação nova; risco da concessionária; Receita Federal manteve entendimento"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "pede vista",
+     "ts": "1:06:21",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "pede vista",
+     "ts": "1:06:26",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:06:43",
+   "processo": "00058.524342/2016-10",
+   "interessado": "ANAC (Superintendência de Infraestrutura Aeroportuária, SIA)",
+   "assunto": "Emenda ao RBAC 154 (requisitos de projeto de aeródromos): alinhamento a proposta da OACI (código de referência, redução de largura de pistas de 60 para 45 m e de faixas, separações), após audiência pública 19/2017",
+   "tema": [
+    "regulação normativa",
+    "infraestrutura aeroportuária",
+    "RBAC 154",
+    "OACI"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto favorável à emenda: estudos mostram requisitos superdimensionados; impacto neutro em segurança operacional, positivo no meio ambiente e na capacidade; cerca de 80% dos aeródromos código D/E/F em 140 estados poderiam se beneficiar; impactos contratuais avaliados caso a caso.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova emenda",
+     "ts": "1:12:00",
+     "confianca": "baixa",
+     "justificativa": "alinhamento internacional, redução de custos, sem perda de segurança operacional"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:16:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "de acordo com o relator",
+     "ts": "1:16:38",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "de acordo com o relator",
+     "ts": "1:16:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:16:42",
+   "processo": "00066.503784/2017-15",
+   "interessado": "ANAC (Superintendência de Aeronavegabilidade, SAR)",
+   "assunto": "Proposta de audiência pública (30 dias) para emenda ao RBAC 21: certificação de organização de projeto de produto aeronáutico (DOA) e emissão de documentos de exportação por detentores de certificado de produção",
+   "tema": [
+    "regulação normativa",
+    "audiência pública",
+    "certificação aeronáutica",
+    "RBAC 21"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto por audiência pública de 30 dias: nova figura de organização de projeto com responsabilidades de verificação delegadas, permitindo à ANAC concentrar-se nos requisitos mais relevantes; detentores de certificado de produção poderão atestar aeronavegabilidade para exportação de motores, hélices e artigos. Ao final, o presidente parabenizou o superintendente de aeronavegabilidade e a equipe pela certificação do Embraer 190 E2.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova audiência pública",
+     "ts": "1:25:00",
+     "confianca": "baixa",
+     "justificativa": "reduz burocracia, dá autonomia à indústria, melhora alocação de recursos da ANAC"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:29:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "concorda com o relator",
+     "ts": "1:29:44",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "aprova; parabeniza equipe pela certificação do E190-E2",
+     "ts": "1:29:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:30:34",
+   "processo": "00058.002835/2017-80 (número incerto)",
+   "interessado": "Simone Muszynski",
+   "assunto": "Pedido de isenção do requisito do RBAC 61 (61.10 e 61.22?) sobre averbação de proficiência linguística em inglês na licença de piloto",
+   "tema": [
+    "licenças de pilotos",
+    "RBAC 61",
+    "proficiência linguística",
+    "pedido de isenção"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por unanimidade: deferimento parcial",
+   "resumo_voto": "Relator, citando processos idênticos, votou pelo deferimento parcial: substituir a anotação por texto indicando que a proficiência em inglês não foi aferida, sem afetar a segurança operacional e com tratamento isonômico a pleitos análogos.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, defere parcialmente",
+     "ts": "1:31:30",
+     "confianca": "baixa",
+     "justificativa": "preserva a informação de proficiência; isonomia com decisões anteriores"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:33:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:33:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:33:43",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:33:45",
+   "processo": "00058.504044/2017-20",
+   "interessado": "Osvaldo Muniz de Oliveira Júnior",
+   "assunto": "Recurso contra indeferimento de isenção do RBAC 61 (61.215(b)): treinamento para revalidação de habilitação de tipo em centro de treinamento validado, alegando impedimento judicial de sair do país",
+   "tema": [
+    "licenças de pilotos",
+    "RBAC 61",
+    "recurso administrativo",
+    "pedido de isenção"
+   ],
+   "relator": "Juliano Noman (nome ouvido como «juliana lohmann» na legenda)",
+   "resultado": "aprovado por unanimidade: negado provimento",
+   "resumo_voto": "Relator negou provimento: a exigência de treinamento em centro validado é requisito de segurança operacional e impedimentos de ordem pessoal não justificam a isenção; mantém o indeferimento.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, nega provimento",
+     "ts": "1:36:00",
+     "confianca": "media",
+     "justificativa": "requisito de segurança operacional; impedimento pessoal não basta"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "1:38:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "de acordo com o relator",
+     "ts": "1:38:08",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "de acordo com o relator",
+     "ts": "1:38:12",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "ts": "1:38:30",
+   "processo": "(extrapauta, número não citado)",
+   "interessado": "Manaus Aerotáxi Participações Ltda.",
+   "assunto": "Autorização para exploração de serviço aéreo público (táxi aéreo) por 5 anos; inclusão extrapauta (art. 7º da IN 33/2010)",
+   "tema": [
+    "empresas aéreas",
+    "táxi aéreo",
+    "autorização de serviço aéreo",
+    "extrapauta"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Parecer jurídico atesta cumprimento de todos os requisitos regulamentares; voto favorável nos termos do art. 11 da Lei 11.182/2005, por cinco anos.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova",
+     "ts": "1:38:45",
+     "confianca": "media",
+     "justificativa": "empresa cumpriu os requisitos regulamentares"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "aprova",
+     "ts": "1:39:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "aprova",
+     "ts": "1:39:32",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "aprova",
+     "ts": "1:39:34",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2",
+   "assunto": "Pedido de revisão de autos de infração, Heitor Luiz Pereira Júnior",
+   "motivo": "retirado pelo relator Ricardo Bezerra"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros de nomes e números; números de processo aproximados.",
+  "Presidente da sessão não nomeado na legenda: atribuído a Botelho (Diretor-Presidente em 2018, conforme mandatos.json), confiança média.",
+  "Quem votou em cada posição (após o relator) não é dito; a ordem Juliano Noman, outro diretor, presidente é inferência; votos de seguidores com ts aproximado e confiança baixa.",
+  "Ausente inferido como Hélio Paes pela fala «pode baixo giro»; incerto.",
+  "Item 3: não se identifica quais diretores pediram vista.",
+  "Item 4: relator ouvido como «ricardo filó junho», lido como Ricardo Fenelon Júnior.",
+  "Item 7: relator ouvido como «juliana lohmann»; atribuído a Juliano Noman com baixa certeza.",
+  "ts dos votos dos relatores são estimativas dentro do bloco do item."
+ ]
+}

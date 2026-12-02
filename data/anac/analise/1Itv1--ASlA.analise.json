@@ -1,0 +1,46 @@
+{
+  "meta": {"video_id": "1Itv1--ASlA", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "2ª Reunião Deliberativa Extraordinária de 2020", "data": "2020-07-01", "formato": "videoconferência",
+    "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+    "diretores_presentes": ["Juliano Noman", "Tiago Pereira", "Luiz Ricardo"],
+    "ausentes": [],
+    "observacoes": ["Sessão aberta às 10h38 e encerrada às 11h03 de 01/07/2020.", "Dois itens deliberados, ambos aprovados por unanimidade."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:40",
+      "processo": "00058.004913/2020-91 (número aproximado pela legenda)", "interessado": "ANAC / Ministério da Infraestrutura (6ª Rodada de Concessões de Aeroportos)",
+      "assunto": "Desestatização de 22 aeroportos em três blocos (Sul: Curitiba, Foz do Iguaçu, Navegantes, Londrina, Joinville, Bacacheri, Pelotas, Uruguaiana, Bagé; Central: Goiânia, São Luís, Teresina, Palmas, Petrolina, Imperatriz; Norte: Manaus, Porto Velho, Rio Branco, Cruzeiro do Sul, Tabatinga, Tefé, Boa Vista): aprovação de edital de leilão, minuta de contrato e anexos, e do relatório de contribuições da Consulta Pública 03/2020",
+      "tema": ["aeroportos / concessões", "regulação normativa (consulta pública)", "institucional / TCU"],
+      "relator": "Juliano Noman", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova edital, contrato e anexos da 6ª rodada, com ajustes pós-consulta pública (454 contribuições) e diretrizes do Ministério da Infraestrutura. Admite compromisso de contratação de empresa de assistência técnica para demonstrar experiência, mantendo a concessionária como única responsável perante a ANAC; exige experiência em aeroporto com mínimo de passageiros (5 milhões no bloco Sul, 1 milhão nos blocos Central e Norte); retira a preferência a empresas brasileiras em caso de empate (empate improvável em leilão viva-voz); retorna à redação submetida à consulta quanto à fase de expansão de infraestrutura. Documentos seguem ao TCU (IN 81/2018) com pedido de reconsideração de determinação de acórdão anterior sobre preferência a empresas brasileiras.",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, aprova", "ts": "0:01:05", "justificativa": "ampliar o número de participantes no leilão preservando exigência técnica mínima e isonomia; segurança jurídica; remoção da preferência nacional por risco de induzir empresas estrangeiras a abrir sede no Brasil sem benefício real", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha integralmente o relator, destacando as alterações sobre a preferência nacional e o pedido de reconsideração ao TCU", "ts": "0:17:47", "justificativa": "elogia as equipes técnicas, a procuradoria e a celeridade do processo", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator com todas as modificações propostas", "ts": "0:18:56", "justificativa": "registro elogioso ao trabalho técnico que gerou bom resultado", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:20:20",
+      "processo": "00058.00770/2020-57 (número aproximado pela legenda)", "interessado": "Superintendência de Padrões Operacionais (SPO)",
+      "assunto": "Prorrogação por 120 dias da validade de habilitações, certificados, autorizações, averbações, credenciamentos, treinamentos e exames com vencimento em julho, agosto e setembro de 2020, em razão da pandemia de Covid-19",
+      "tema": ["seguranca operacional / certificação", "regulação normativa", "pandemia Covid-19"],
+      "relator": "Tiago Pereira", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Mantém o texto da Decisão 42/2020, alterando apenas a aplicabilidade para vencimentos de julho a setembro de 2020; não concede nova prorrogação a quem já foi beneficiado pela Decisão 42; segue a recomendação da OACI (quick reference guide) de estender prazos por no máximo 120 dias.",
+      "votos": [
+        {"diretor": "Tiago Pereira", "voto": "relator, aprova prorrogação por 120 dias", "ts": "0:25:00", "justificativa": "manter operações aéreas com segurança operacional adequada e menor impacto aos regulados durante a pandemia; alinhamento ao guia da OACI", "confianca": "alta"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:25:19", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:25:25", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática muito ruidosa: números de processo e valores são aproximados.",
+    "Presidente da sessão (Juliano Noman) identificado pela fala «relatoria do diretor-presidente» e pelo mandato (Noman presidente 2020-2023); voto como seguidor no item 2 inferido do contexto.",
+    "Diretor «Tiago» no item 1 atribuído a Tiago Pereira (relator do item 2); diretor «Ricardo» atribuído a Luiz Ricardo (Bezerra e Fenelon já tinham deixado a diretoria em 2020/2019). Inferência, confiança média.",
+    "Número da reunião dado pelo título (2ª extraordinária de 2020); a legenda fala em 2012 no encerramento por erro.",
+    "ts dos votos de seguidores aproximados."
+  ]
+}

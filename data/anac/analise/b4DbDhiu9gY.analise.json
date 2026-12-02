@@ -1,0 +1,84 @@
+{
+  "meta": {"video_id": "b4DbDhiu9gY", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "22ª reunião de diretoria 2018 (citada na fala como 12ª reunião deliberativa; título do vídeo: 22ª)", "data": "2018-11-13", "formato": "presencial",
+    "presidente_da_sessao": "Botelho (Diretor-Presidente, inferido)",
+    "diretores_presentes": ["Botelho", "Ricardo Bezerra", "Ricardo Fenelon", "Juliano Noman", "Luiz Ricardo"],
+    "ausentes": [],
+    "observacoes": ["Sessão iniciada às 15h16; aprovadas as atas da 20ª (16/10) e 21ª (30/10) reuniões.", "A transcrição termina durante a apresentação de um assunto extrapauta (Infraero, recurso administrativo, processo de composição...), sem deliberação registrada."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:02:09",
+      "processo": "00058.005308/2014-02", "interessado": "Infraamérica Concessionária do Aeroporto de Brasília S.A.",
+      "assunto": "Recurso administrativo contra decisão de julgamento de auto de infração e aplicação de penalidade (alagamento no saguão de desembarque e goteiras no check-in, SBBR, 03/06/2014); voto-vista de Ricardo Bezerra",
+      "tema": ["fiscalização e sanções", "recursos administrativos", "aeroportos e concessões", "Aeroporto de Brasília"],
+      "relator": "Juliano Noman", "resultado": "voto-vista de Ricardo Bezerra vencedor por maioria (3 a 2): provimento parcial, multa revista para 0,832 URTA (cerca de R$ 18.054)",
+      "resumo_voto": "Voto-vista reconhece a conduta infracional, mas reduz os usuários atingidos (duração de 2h para 1h e só usuários em desembarque), chegando a 3,6% dos usuários do dia; mantém atenuante de 6%, agravante de 1% e demais quesitos; conhece do recurso e dá provimento parcial. Relator mantém sua posição original.",
+      "votos": [
+        {"diretor": "Ricardo Bezerra", "voto": "voto-vista: provimento parcial, reduz multa para 0,832 URTA", "ts": "0:02:40", "justificativa": "chuva extemporânea mas conduta de falta de vigilância da concessionária; dosimetria revista por razoabilidade e proporcionalidade (redução de 50% duas vezes no número de usuários atingidos)", "confianca": "alta"},
+        {"diretor": "Juliano Noman", "voto": "relator, mantém voto original (vencido)", "ts": "0:15:00", "justificativa": "mantém a posição original, sem acompanhar o voto-vista", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o voto-vista", "ts": "0:15:09", "confianca": "media"},
+        {"diretor": "Ricardo Fenelon", "voto": "mantém voto anterior, acompanha o relator (vencido)", "ts": "0:15:15", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha o voto-vista", "ts": "0:15:26", "justificativa": "declara resultado por maioria", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:15:50",
+      "processo": "00058.016923/2018-55", "interessado": "Concessionária do Aeroporto Internacional de Confins S.A.",
+      "assunto": "Recurso administrativo sobre o cálculo do Fator X no reajuste anual das tarifas aeroportuárias (4º e 5º anos da concessão)",
+      "tema": ["tarifas aeroportuárias", "recursos administrativos", "aeroportos e concessões", "Aeroporto de Confins"],
+      "relator": "Botelho", "resultado": "aprovado por unanimidade: recurso não conhecido (intempestivo)",
+      "resumo_voto": "Recurso protocolado em 07/06/2018 contra a Decisão 50 (publicada no DOU em 11/05/2018); prazo de 10 dias da Lei 9.784/99 art. 59 contado da divulgação oficial; mesmo contando do recebimento do ofício (16/05) seria intempestivo. Voto pelo não conhecimento.",
+      "votos": [
+        {"diretor": "Botelho", "voto": "relator, não conhece do recurso", "ts": "0:21:55", "justificativa": "intempestividade", "confianca": "alta"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:22:03", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:22:05", "confianca": "media"},
+        {"diretor": "Ricardo Fenelon", "voto": "acompanha o relator", "ts": "0:22:07", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "0:22:10", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:22:15",
+      "processo": "00066.001999/2018-3 (número incerto na legenda)", "interessado": "Azul Linhas Aéreas Brasileiras S.A.",
+      "assunto": "Renovação da outorga de concessão para exploração de serviço de transporte aéreo público regular de passageiros, carga e mala postal",
+      "tema": ["empresas aéreas", "outorga de transporte aéreo"],
+      "relator": "Ricardo Fenelon", "resultado": "retirado de pauta",
+      "resumo_voto": "Relator solicitou a retirada: faltava uma última diligência à Procuradoria.",
+      "votos": []
+    },
+    {
+      "id": "4", "ts": "0:23:02",
+      "processo": "00066.503784/2017", "interessado": "Superintendência de Aeronavegabilidade (SAR)",
+      "assunto": "Edição de emenda ao RBAC 21: certificação de organização de projeto de produto aeronáutico (COPJ) e revisão de requisitos de produção e exportação (DLA, componente de interface, gestor responsável)",
+      "tema": ["regulação normativa", "segurança e certificação", "RBAC 21", "aeronavegabilidade"],
+      "relator": "Ricardo Fenelon", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Após audiência pública (77 contribuições) e análise da Procuradoria sem óbices, aprova a emenda: maior autonomia da indústria (modelo da EASA e alinhamento à FAA), com a ANAC mantendo responsabilidade e supervisão pela segurança.",
+      "votos": [
+        {"diretor": "Ricardo Fenelon", "voto": "relator, aprova a emenda", "ts": "0:30:47", "justificativa": "maior eficiência e menos burocracia, com referência em práticas internacionais e ANAC mantendo a supervisão", "confianca": "alta"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:30:51", "confianca": "media"},
+        {"diretor": "Luiz Ricardo", "voto": "acompanha o relator", "ts": "0:30:53", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "0:30:55", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "0:30:58", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "extrapauta-1", "ts": "0:31:20",
+      "processo": "00058.51825/26 (número ilegível na legenda)", "interessado": "Infraero",
+      "assunto": "Assunto diverso extrapauta: recurso administrativo da Infraero no âmbito de processo de composição (transcrição termina antes do conteúdo)",
+      "tema": ["recursos administrativos", "Infraero"],
+      "relator": "não identificado", "resultado": "não consta na transcrição (cortada)",
+      "resumo_voto": "A legenda termina logo após a introdução do assunto.",
+      "votos": []
+    }
+  ],
+  "retirados": ["Azul Linhas Aéreas Brasileiras: renovação de outorga (retirado a pedido do relator Ricardo Fenelon, falta diligência da Procuradoria)"],
+  "limites_da_analise": [
+    "Transcrição cortada em ~0:31:40, durante o assunto extrapauta da Infraero; sem resultado nem votos.",
+    "Presidente da sessão não é nomeado; inferido como Botelho (lê o voto do item 2 como relator, é chamado diretor-presidente); votos dele com confiança media.",
+    "«Diretor Par de Barros» na legenda interpretado como Luiz Ricardo (nome incerto).",
+    "No item 1 a fala de Fenelon («mantenho meu voto... acompanhando o relator») é inferida; resultado por maioria declarado pelo presidente.",
+    "Números de processo e do item 3 podem estar errados pela legenda automática; ts de seguidores aproximados.",
+    "Numeração da reunião: título 22ª, fala cita 12ª deliberativa."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "meta": {"video_id": "ILD1zgUsd2g", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1ª Reunião Deliberativa Extraordinária de 2020", "data": "2020-02-14", "formato": "presencial (parte da diretoria em São Paulo)",
+    "presidente_da_sessao": "Botelho (Diretor-Presidente, inferido)",
+    "diretores_presentes": ["Juliano Noman", "Tiago Pereira", "Catanant", "Botelho"],
+    "ausentes": ["Ricardo Bezerra (ausência justificada)"],
+    "observacoes": ["Sessão iniciada às 9h40 e encerrada às 10h24 de 14/02/2020.", "Um único item deliberado: submissão à consulta pública da 6ª rodada de concessões de aeroportos; aprovado por maioria (quatro diretores, sem divergência registrada)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:20",
+      "processo": "00058.004913/2020-91 (número lido na legenda de forma incerta)", "interessado": "ANAC / SRA (Superintendência de Regulação Econômica de Aeroportos); Ministério da Infraestrutura",
+      "assunto": "Desestatização de aeroportos da 6ª rodada de concessões (Bloco Sul: Curitiba, Foz do Iguaçu, Navegantes, Londrina, Joinville, Bacacheri, Pelotas, Uruguaiana, Bagé; Bloco Central: Goiânia, São Luís, Teresina, Palmas, Petrolina, Imperatriz; Bloco Norte: Manaus, Porto Velho, Rio Branco, Cruzeiro do Sul, Tabatinga, Tefé, Boa Vista): minutas de edital, contrato e anexos e estudos de viabilidade para consulta pública de 45 dias e audiências públicas em Manaus, Curitiba, Goiânia e Brasília",
+      "tema": ["concessão de aeroportos", "6ª rodada de concessões", "consulta pública", "audiência pública", "arbitragem", "regulação econômica de aeroportos", "proposta apoiada", "revisão tarifária (RPC / fator X)"],
+      "relator": "Juliano Noman", "resultado": "aprovado por maioria (4 diretores; ausência justificada de Ricardo Bezerra)",
+      "resumo_voto": "Voto favorável ao envio das minutas e estudos à consulta pública por 45 dias e às audiências públicas, com ajustes: retirada de parâmetros mínimos de dimensionamento de terminais, supressão da análise do anteprojeto pela ANAC, vedação de proposta apoiada sobre investimentos obrigatórios das fases I-A/I-B, exclusão da negociação prévia obrigatória à arbitragem e da arbitragem ad hoc, uso de árbitro de emergência para cautelares; aprova prorrogação do prazo de publicação dos relatórios de audiência pública.",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, aprova com ajustes", "ts": "0:27:26", "justificativa": "regulação baseada em desempenho; propõe ajustes às minutas para alinhar à diretriz do ministério e ao decreto 10.025/2019 (arbitragem institucional, sem etapa obrigatória de negociação prévia); participação social via consulta e audiências", "confianca": "alta"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:44:05", "justificativa": "ressalta o comprometimento da agência com a política de concessões e a celeridade da área técnica e da diretoria; elogia o modelo, reconhecido por investidores e órgãos de controle", "confianca": "alta"},
+        {"diretor": "Catanant", "voto": "acompanha o relator integralmente", "ts": "0:44:11", "justificativa": "de acordo com as modificações propostas; elogia a área técnica pelo aprimoramento do modelo a cada rodada", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "0:45:34", "justificativa": "faz suas as palavras dos colegas; destaca o trabalho em colegiado, o reconhecimento do modelo, a área técnica, o relator e a análise rápida da procuradoria; declara aprovação por maioria", "tom": "elogioso", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeado na legenda: atribuído a Botelho (Diretor-Presidente até 19/03/2020 segundo data/anac/mandatos.json); confiança media. O terceiro diretor a falar após o relator é identificado só por «catan» na legenda (Catanant, da lista do config).",
+    "Número do processo lido de forma incerta na legenda automática.",
+    "Falantes inferidos: Tiago Pereira identificado por «diretor tiago como vota»; ts dos votos de seguidores aproximados.",
+    "Valores (contribuições iniciais mínimas, taxa de desconto 9,08%) e números de cláusulas vêm da legenda automática e podem estar errados; omitidos do resumo.",
+    "Mesa de abertura menciona que o procurador-geral estava com os demais diretores em São Paulo."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "meta": {"video_id": "3Ze9Hl-YweE", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "10", "data": "2018-05-15", "formato": "presencial (Parte 02 da 10ª Reunião Deliberativa; começa no fim do 3º item)",
+    "presidente_da_sessao": "Botelho (Diretor-Presidente)",
+    "diretores_presentes": ["Botelho", "Hélio Paes", "Juliano Noman", "Luiz Ricardo"],
+    "ausentes": [],
+    "observacoes": ["Encerrada às 15h58 de 15/05/2018.", "Parte 02: o vídeo abre no fim da deliberação do 3º item (RBAC 155 Heliponto e Emenda 4 ao RBAC 154 Projeto de aeródromos).", "Item 4 retirado de pauta pelo relator; item 5 aprovado com audiência pública de 30 dias; 2 processos extrapauta referendados (tetos tarifários de Galeão e Confins)."]
+  },
+  "itens": [
+    {
+      "id": "3 (final)", "ts": "0:00:00",
+      "processo": "(início fora desta parte)", "interessado": "ANAC (regulamentação)",
+      "assunto": "Edição do RBAC 155 (Heliponto) e da Emenda 4 ao RBAC 154 (Projeto de aeródromos), vigência após 180 dias da publicação; cláusula de revisão em 3 anos para avaliar estender o escopo a aeródromos privados",
+      "tema": ["regulação normativa", "aeroportos", "aeródromos privados / heliportos"],
+      "relator": "não identificado", "resultado": "aprovado",
+      "resumo_voto": "Diretor questiona a cláusula de parada técnica de três anos para avaliar a aplicabilidade e o impacto de estender a norma a aeródromos privados; esclarece-se que é cláusula de revisão análoga à do RBAC 400; parabeniza-se a área técnica e o relator; aprovado.",
+      "votos": [
+        {"diretor": "Botelho", "voto": "acompanha o relator; proclama aprovado", "ts": "0:01:10", "justificativa": "parabeniza a área técnica e o relator", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "5", "ts": "0:02:33",
+      "processo": "60800.068543/2009-87", "interessado": "SPO (Superintendência de Padrões Operacionais)",
+      "assunto": "Edição do RBAC 141 (centros de instrução de aviação civil, CIAC): instauração de audiência pública por 30 dias",
+      "tema": ["regulação normativa", "audiência pública", "formação de pilotos e mecânicos / CIAC", "segurança operacional"],
+      "relator": "Juliano Noman", "resultado": "aprovado (audiência pública de 30 dias, com ajustes determinados à superintendência)",
+      "resumo_voto": "Processo iniciado em 2009 (duas audiências públicas, 2009 e 2012, workshop em 2016 e 12 consultas à Procuradoria); proposta unifica três regulamentos (RBAC 141, 63 e 65) em um só, dispensa certificação para cursos não requeridos, cria sistema de manuais (MPI, MGSO, MGQ) e gradua requisitos por tipo de CIAC (1, 2 e 3). Como a última audiência foi em 2012 e a proposta mudou muito, vota pela nova audiência pública de 30 dias e determina à SPO oito ajustes e esclarecimentos antes da instauração, incluindo previsão de autorização da ANAC para voos de instrução por CIAC tipos 2 e 3.",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, aprova audiência pública de 30 dias", "ts": "0:09:28", "justificativa": "atende ao interesse público; simplifica procedimentos mantendo segurança e qualidade da instrução; tempo decorrido desde a última audiência e mudanças na proposta exigem nova participação", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha o relator; proclama aprovado", "ts": "0:10:45", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "extrapauta 1", "ts": "0:11:40",
+      "processo": "001058069/2018 (parcial)", "interessado": "Concessionária do Aeroporto Internacional Antônio Carlos Jobim (Galeão), Rio de Janeiro",
+      "assunto": "Referendo do reajuste dos tetos das tarifas aeroportuárias do contrato de concessão do Aeroporto do Galeão (ato decorrente da Decisão 49 de 2018)",
+      "tema": ["aeroportos_concessoes", "tarifas aeroportuárias", "reajuste", "referendo", "Aeroporto do Galeão"],
+      "relator": "Botelho", "resultado": "aprovado (referendado)",
+      "resumo_voto": "Processo incluído extrapauta (art. 7º da IN 33/2010) pelo Diretor-Presidente; ato já publicado, submetido a referendo do colegiado.",
+      "votos": [
+        {"diretor": "Botelho", "voto": "relator, submete a referendo", "ts": "0:12:00", "confianca": "baixa"},
+        {"diretor": "Hélio Paes", "voto": "aprovado, acompanha o relator", "ts": "0:12:32", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "extrapauta 2", "ts": "0:12:39",
+      "processo": "1000580 6923/2018 (parcial)", "interessado": "Concessionária do Aeroporto Internacional Tancredo Neves (Confins), Confins/Lagoa Santa (MG)",
+      "assunto": "Referendo do reajuste dos tetos das tarifas aeroportuárias do contrato de concessão do Aeroporto de Confins (ato decorrente da Decisão 50 de 10/05/2018)",
+      "tema": ["aeroportos_concessoes", "tarifas aeroportuárias", "reajuste", "referendo", "Aeroporto de Confins"],
+      "relator": "Botelho", "resultado": "aprovado (referendado)",
+      "resumo_voto": "Segundo processo extrapauta de reajuste de tetos tarifários, deliberado em conjunto com o anterior; confirmado pelo colegiado.",
+      "votos": [
+        {"diretor": "Botelho", "voto": "relator, submete a referendo", "ts": "0:12:39", "confianca": "baixa"},
+        {"diretor": "Hélio Paes", "voto": "aprovado, confirma", "ts": "0:12:50", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"item": "4 — Edição de resolução que estabelece as providências administrativas decorrentes do exercício das atividades de fiscalização (proc. 00058.5850190/2016-98, parcial)", "relator": "Hélio Paes", "motivo": "questionamentos sobre pontos da minuta, em especial da assessoria do Diretor-Presidente; relator retira de pauta para reavaliar e trazer novamente; Diretor-Presidente concorda", "ts": "0:02:09"}
+  ],
+  "limites_da_analise": [
+    "Reunião em duas partes: este vídeo (Parte 02) começa no fim do 3º item; o início e as votações individuais do RBAC 155/154 não estão aqui, e o relator desse item não é identificado.",
+    "Legenda automática: números de processo parciais e nomes distorcidos; o relator do item 5 aparece como «juliana lohmann» e foi inferido como Juliano Noman (único Juliano da diretoria); inferência.",
+    "Presidente da sessão inferido como Botelho (Diretor-Presidente, citado como José Ricardo Botelho nos extrapautas). Falantes não são nomeados na legenda; votos dos demais diretores (Luiz Ricardo, Noman nos extrapautas) não aparecem de forma identificável; ts de seguidores aproximados.",
+    "Nos extrapautas o relator foi atribuído a Botelho por ter incluído os processos; os votos são confianca baixa."
+  ]
+}

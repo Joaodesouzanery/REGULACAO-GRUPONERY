@@ -1,0 +1,322 @@
+{
+ "meta": {
+  "video_id": "-1jjA1svN9c",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "19ª reunião deliberativa 2019",
+  "data": "2019-12-17",
+  "formato": "presencial (fórum)",
+  "presidente_da_sessao": "Botelho (Diretor-Presidente; inferido de mandatos.json, não nomeado na legenda)",
+  "diretores_presentes": [
+   "Botelho",
+   "Ricardo Bezerra",
+   "Juliano Noman"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aberta às 15h11 e encerrada às 16h03 de 17/12/2019.",
+   "Ata da 18ª reunião (03/12/2019) aprovada sem ressalvas.",
+   "8 itens: 7 da pauta e 1 extrapauta."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:52",
+   "processo": "1000 5800 8583/2015-?? (número parcialmente ilegível na legenda)",
+   "interessado": "Agre Center Aviação Agrícola Ltda. (Ponta Porã/MS)",
+   "assunto": "Recurso administrativo contra decisão em auto de infração (notas fiscais de serviço aéreo sem marcas de nacionalidade e matrícula das aeronaves, art. 22 das instruções reguladoras de táxi aéreo, Portaria 190/GC-5)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "empresas aéreas (táxi aéreo / serviço aéreo especializado)",
+    "dosimetria de multa"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "pedido de vista; julgamento adiado para a reunião de 22/01/2020",
+   "resumo_voto": "Relator reconhece a infração e a admissibilidade, mas aplica a atenuante de reconhecimento da prática (art. 22, §1º, I, Res. ANAC 25/2008) e propõe provimento parcial, reduzindo a multa para o mínimo de R$ 4 mil por infração, total R$ 36 mil (9 notas fiscais). Um diretor pede vista antes do fim da votação.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, acolhimento parcial do recurso (multa de R$ 36 mil)",
+     "ts": "0:11:00",
+     "justificativa": "atenuante de reconhecimento da infração; mínimo de R$ 4 mil por nota fiscal, 9 notas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:12:16",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "pede vista",
+     "ts": "0:12:24",
+     "justificativa": "avaliar a questão da atenuante; compromete-se a trazer o voto-vista na reunião de 22 de janeiro (atribuição ao presidente é inferência; legenda confusa)",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:12:42",
+   "processo": "1000 5802820/2019-?? (número parcial na legenda)",
+   "interessado": "Inframérica (São Gonçalo do Amarante); concessionárias de Confins (BH Airport) e Galeão (Rio Galeão)",
+   "assunto": "Primeira revisão dos parâmetros da concessão (RPC) dos aeroportos de Confins e Galeão e segunda RPC de São Gonçalo do Amarante: fator X dos reajustes tarifários 2020-2023",
+   "tema": [
+    "aeroportos e concessões",
+    "reequilíbrio / revisão de parâmetros",
+    "tarifas aeroportuárias (fator X)",
+    "regulação normativa (resolução, audiência pública 9/2019)"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado",
+   "resumo_voto": "Fator X de -0,52% (Confins), -0,70% (Galeão), por metodologia paramétrica aprimorada após a Audiência Pública 9/2019, e -0,8% para São Gonçalo do Amarante (Törnqvist, cesta de aeroportos da Infraero da 1ª RPC, excluídas rubricas contábeis exógenas e mantida a série 2013-2018).",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova a resolução",
+     "ts": "0:16:40",
+     "justificativa": "metodologia paramétrica; exclusão de custos exógenos da série contábil da Infraero para SGA; continuidade da série temporal entre a 1ª e 2ª RPC; limite máximo do fator X reduzido",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:32:16",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:32:18",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:32:22",
+   "processo": "00066.011419/2019-?? (número parcial na legenda)",
+   "interessado": "Embraer (EMB-505 Phenom 300)",
+   "assunto": "Condição especial na base de certificação do projeto de tipo do EMB-505 e outras aeronaves, para sistema de tração automática (auto-throttle)",
+   "tema": [
+    "segurança e certificação",
+    "condição especial (RBAC 21)"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado",
+   "resumo_voto": "Condição especial equivalente à já adotada pela FAA para aeronave semelhante (Eclipse 500), mantendo níveis de segurança; notas técnicas 17/2019 e 65/2019.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova",
+     "ts": "0:34:48",
+     "justificativa": "manutenção do nível de segurança; harmonização com a FAA",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:35:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:35:53",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:35:59",
+   "processo": "00058.52607/2017-18 (parcial na legenda)",
+   "interessado": "Concessionária Porto Rio de Janeiro (aeroporto Galeão, conforme legenda: «porto rio de janeiro»)",
+   "assunto": "Pedido de reequilíbrio econômico-financeiro (evento 3.7, revisão extraordinária por legislação superveniente da Receita Federal); retorno do cálculo feito pela SRA após provimento parcial anterior",
+   "tema": [
+    "aeroportos e concessões",
+    "reequilíbrio econômico-financeiro"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado",
+   "resumo_voto": "Segundo o cálculo da SRA, o montante ao longo da concessão é de cerca de R$ 16,5 milhões (legenda: 16.502.137,67); relator confere memória de cálculo e vota pelo reequilíbrio nos termos da SRA.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova",
+     "ts": "0:36:40",
+     "justificativa": "memória de cálculo conferida; segue análise da área técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:37:42",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:37:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:37:48",
+   "processo": "00058.030428/2009-30 (parcial na legenda)",
+   "interessado": "Fraport Brasil (Aeroporto de Fortaleza)",
+   "assunto": "Isenção temporária de requisito de faixa de pista (RBAC 154, 154.207) devido a equipamento de auxílio à navegação (shelter) na faixa",
+   "tema": [
+    "aeroportos e concessões",
+    "segurança e certificação",
+    "isenção de requisito (RBAC 154)"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado (isenção por 3 anos)",
+   "resumo_voto": "Estudo aeronáutico e análise de risco da SIA indicam risco baixo; isenção por 3 anos (e não 5 como pedido); SRA deve avaliar reflexos no contrato de concessão.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova (3 anos)",
+     "ts": "0:40:00",
+     "justificativa": "risco tão baixo quanto razoavelmente praticável; substituição do shelter pelo COMAER até 2021",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:42:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:42:54",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:43:07",
+   "processo": "00058.044922/2019-81 (parcial na legenda)",
+   "interessado": "ANAC (SPI)",
+   "assunto": "Alteração da Resolução 472/2018 para regulamentar a infração continuada; audiência pública de 45 dias",
+   "tema": [
+    "fiscalização e sanções",
+    "regulação normativa (resolução, audiência pública)",
+    "infração continuada"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado (submissão a audiência pública por 45 dias)",
+   "resumo_voto": "Res. 472/2018 prevê a infração continuada sem regras de aplicação; propõe-se defini-la e disciplinar mecanismos, com audiência pública de 45 dias.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova",
+     "ts": "0:44:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "concorda",
+     "ts": "0:45:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "concorda",
+     "ts": "0:45:28",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:45:37",
+   "processo": "00058.035401/2019-33 (parcial na legenda)",
+   "interessado": "Embraer",
+   "assunto": "Revogação da Decisão 28/2014 (isenção permanente de requisitos RBAC 61 e 91 para pilotos estrangeiros em voos de demonstração e aceitação de aeronaves novas), já incorporada em autorização específica da SPO (Portaria 3.625/2019)",
+   "tema": [
+    "segurança e certificação",
+    "isenção de requisito",
+    "revogação de decisão"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado",
+   "resumo_voto": "RBAC 61 passou a prever autorização específica pela SPO; a Portaria 3.625/2019 incorporou o conteúdo da Decisão 28/2014, que perde objeto e é revogada.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova",
+     "ts": "0:47:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:48:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:48:48",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8 (extrapauta)",
+   "ts": "0:48:52",
+   "processo": "00058.043537/2019-17 (parcial na legenda)",
+   "interessado": "Job Center (operação de drones para a Prefeitura de Salvador)",
+   "assunto": "Inclusão extrapauta e isenção temporária do requisito RBAC-E 94.107(b) para operação simultânea de cerca de 300 drones, de 17/12/2019 a 01/01/2020",
+   "tema": [
+    "segurança e certificação",
+    "drones (RBAC-E 94)",
+    "isenção temporária de requisito"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "inclusão aprovada por todos; isenção aprovada",
+   "resumo_voto": "SPO concluiu nível aceitável de segurança, seguindo precedente (Rock in Rio 2017), com plano do operador e distância de 30 m de não envolvidos; urgência para as operações de fim de ano.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova inclusão e isenção",
+     "ts": "0:50:00",
+     "justificativa": "precedente Rock in Rio 2017; plano e mitigadores do operador; urgência de fim de ano",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "de acordo com a inclusão e acompanha o relator",
+     "ts": "0:49:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "de acordo com a inclusão e acompanha o relator",
+     "ts": "0:51:54",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com nomes e números de processo parciais ou errados; números marcados como parcial.",
+  "Presidente da sessão não nomeado: Botelho (Diretor-Presidente até 19/03/2020) inferido de mandatos.json; seus votos têm confiança media/baixa.",
+  "Item 1: pedido de vista confuso na legenda; atribuição a Botelho é inferência (confiança baixa); o relator Bezerra e Noman acompanham apenas por inferência.",
+  "Presença de apenas três diretores deduzida de mandatos (vagas de Paes e Fenelon); a legenda cita nomes ininteligíveis ('cadu', 'elton', 'toffoli', 'salvador') que não correspondem à lista.",
+  "Ts de votos de quem só acompanha o relator são aproximados, pois a legenda não separa falantes.",
+  "Item 4: interessado conforme legenda «porto rio de janeiro»; provavelmente concessionária do Galeão (RIOgaleão), não confirmado."
+ ]
+}

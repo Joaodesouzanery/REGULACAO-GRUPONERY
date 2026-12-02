@@ -1,0 +1,460 @@
+{
+ "meta": {
+  "video_id": "D1-EnFwckvc",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "21",
+  "data": "2020-10-27",
+  "formato": "videoconferência (inferido)",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente, inferido)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Catanant",
+   "Tiago Pereira"
+  ],
+  "ausentes": [
+   "Rafael Botelho (citado como ausente; nome fora da lista)"
+  ],
+  "observacoes": [
+   "21ª Reunião Deliberativa; início 15:08 e encerramento 16:11.",
+   "Atas das 19ª e 20ª reuniões adiadas por ausência do diretor Rafael Botelho.",
+   "10 itens de pauta mais 1 extrapauta; 2 retirados de pauta (itens 3 e 10)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:07",
+   "processo": null,
+   "interessado": "Reinaldo Silvério (nome incerto na legenda)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância em auto de infração nº 3667/2018 (dados inexatos na ficha de avaliação de piloto; multa e suspensão de certificados)",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração)",
+    "recursos administrativos",
+    "licenças de pilotos"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "Recurso conhecido e desprovido; agravamento da sanção (multa de R$ 4 mil, suspensão de 120 dias e anulação das horas de voo); aprovado por unanimidade",
+   "resumo_voto": "Não reconheceu a desistência do recurso (Res. ANAC 472/2018, após notificação de agravamento); negou provimento, reformando para agravar a sanção por duas agravantes (vantagem obtida e risco à segurança de voo); remessa ao MPF.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, nega provimento (agrava a sanção)",
+     "ts": "0:01:07",
+     "justificativa": "Atos praticados por despachante com a senha do interessado são de responsabilidade dele; suspensão cautelar não compensa a sanção; duas circunstâncias agravantes.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:10:39",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:10:43",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:10:56",
+   "processo": null,
+   "interessado": "Aeroportos Brasil Viracopos S.A. (em recuperação judicial)",
+   "assunto": "Recurso administrativo: manutenção da obrigação de pagar a contribuição variável de 2018 (R$ 11.338,80 contestados), multa moratória de 2% e juros SELIC",
+   "tema": [
+    "concessão de aeroporto",
+    "contribuição variável / outorga",
+    "recuperação judicial",
+    "recursos administrativos"
+   ],
+   "relator": "Catanant",
+   "resultado": "Recurso conhecido e desprovido; unanimidade",
+   "resumo_voto": "Obrigação contratual (cláusulas 2.10, 2.14 e 2.16); recuperação judicial não impede a cobrança administrativa nesta fase; receitas canceladas não entram na base de cálculo.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, nega provimento",
+     "ts": "0:11:30",
+     "justificativa": "Contrato é claro quanto ao pagamento; parecer da PFE afasta obstáculo da recuperação judicial; receitas canceladas excluídas da base conforme nota técnica.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:16:45",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:16:50",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:17:04",
+   "processo": null,
+   "interessado": "Ranger Táxi Aéreo Ltda",
+   "assunto": "Recurso administrativo em auto de infração nº 1592/2017",
+   "tema": [
+    "fiscalização e sanções (auto de infração)",
+    "recursos administrativos",
+    "táxi aéreo"
+   ],
+   "relator": "Catanant",
+   "resultado": "Retirado de pauta a pedido do relator, com renovação do prazo de relatoria",
+   "resumo_voto": "Relator pediu retirada para analisar pontos do processo.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "pede retirada de pauta",
+     "ts": "0:17:28",
+     "justificativa": "Para análise de alguns pontos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "de acordo com a retirada",
+     "ts": "0:17:38",
+     "justificativa": "Concordou.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "de acordo com a retirada",
+     "ts": "0:17:40",
+     "justificativa": "Concordou com a retirada e a renovação do prazo.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:17:55",
+   "processo": null,
+   "interessado": "Jailson de Lima Barreto (nome incerto na legenda)",
+   "assunto": "Pedido de revisão/reconsideração de decisão da Diretoria sobre cassação de licenças (autos de infração 4355, 4356 e 4357/2018, página falsificada em diário de bordo)",
+   "tema": [
+    "fiscalização e sanções (cassação de licença)",
+    "pedido de revisão",
+    "art. 65 Lei 9.784"
+   ],
+   "relator": "Catanant",
+   "resultado": "Pedido de revisão não conhecido; decisão mantida; unanimidade",
+   "resumo_voto": "Documentos não são fatos novos nem circunstâncias relevantes (art. 65 Lei 9.784); o comandante confirma que as assinaturas não são suas; sanção proporcional.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, não conhece do pedido",
+     "ts": "0:18:20",
+     "justificativa": "Ausência de fatos novos ou circunstâncias relevantes; infração confirmada pela própria documentação trazida.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:23:48",
+     "justificativa": "Votou com o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:23:52",
+     "justificativa": "Votou com o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:24:03",
+   "processo": null,
+   "interessado": "ANAC (SIA / área técnica)",
+   "assunto": "Prorrogação de isenção temporária do requisito de equipe de resgate do serviço de salvamento e combate a incêndio em aeródromos (RBAC 153) na pandemia de covid-19",
+   "tema": [
+    "regulação normativa",
+    "segurança operacional",
+    "aeródromos",
+    "covid-19",
+    "SCI/resgate"
+   ],
+   "relator": "Catanant",
+   "resultado": "Aprovado por unanimidade",
+   "resumo_voto": "Isenção escalonada até 2021 por classe de aeródromo, condicionada a medidas compensatórias; abordagem equilibrada entre risco operacional e saúde dos profissionais.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "0:24:40",
+     "justificativa": "Proposta equilibrada de riscos, com fundamento nos arts. 11 e 15 da Lei 11.182.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:29:15",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:29:20",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:29:28",
+   "processo": null,
+   "interessado": "Aeroportos Brasil Viracopos S.A. (em recuperação judicial)",
+   "assunto": "Recurso administrativo: contribuição fixa de 2019 (R$ 181,6 milhões, vencida em 11/07/2019) com multa de 2% e juros SELIC; contrato 003/ANAC/2012-SBKP",
+   "tema": [
+    "concessão de aeroporto",
+    "contribuição fixa / outorga",
+    "recuperação judicial",
+    "recursos administrativos"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "Recurso conhecido e desprovido; unanimidade",
+   "resumo_voto": "Processo similar ao item 2; fase de constituição do crédito, sem óbice pela recuperação judicial; oficiar a seguradora após o julgamento.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, nega provimento",
+     "ts": "0:30:15",
+     "justificativa": "Alegações não prosperam; cobrança é etapa posterior; colegiado já decidiu caso análogo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:35:10",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:35:12",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:35:15",
+   "processo": null,
+   "interessado": "Passaredo Transportes Aéreos S.A.",
+   "assunto": "Recurso administrativo contra lançamento de TFAC (inspeção de vigilância de voo em 28/11/2019, R$ 1.343,57)",
+   "tema": [
+    "taxas (TFAC)",
+    "empresas aéreas",
+    "recursos administrativos"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "Recurso conhecido e desprovido; unanimidade",
+   "resumo_voto": "A taxa decorre de inspeção prevista na Lei 11.182/2005 (art. 29), não é multa; fato gerador demonstrado.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, nega provimento",
+     "ts": "0:36:00",
+     "justificativa": "Taxa alusiva a inspeção do programa de vigilância continuada, com respaldo legal; empresa reconheceu e apresentou plano de ações corretivas.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:40:00",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:40:05",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:40:10",
+   "processo": null,
+   "interessado": "Passaredo Transportes Aéreos S.A.",
+   "assunto": "Recurso administrativo contra lançamento de TFAC (auditoria de segurança contra atos de interferência ilícita, 2017; R$ 12.752,54)",
+   "tema": [
+    "taxas (TFAC)",
+    "segurança da aviação civil (AVSEC)",
+    "recursos administrativos"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "Recurso conhecido e desprovido; unanimidade",
+   "resumo_voto": "Súmula administrativa 003/2020 (Res. 589) pacificou que auditoria AVSEC é fato gerador da TFAC.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, nega provimento",
+     "ts": "0:41:00",
+     "justificativa": "Aplicou a súmula administrativa 003/2020; recurso admitido considerando data de postagem.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:44:40",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:44:45",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:44:59",
+   "processo": null,
+   "interessado": "Aeroportos Brasil Viracopos S.A. / Infraero",
+   "assunto": "Atualização do inventário de bens: 12º termo aditivo unilateral ao termo de aceitação definitiva e permissão de uso de ativos (áreas desapropriadas, SBKP)",
+   "tema": [
+    "concessão de aeroporto",
+    "inventário de bens / desapropriação",
+    "aditivo unilateral"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "Aprovado por unanimidade",
+   "resumo_voto": "Assinatura unilateral do 12º aditivo (cláusula 2.4 do contrato) e adoção do procedimento para casos de recusa imotivada, dispensando nova submissão à Diretoria.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "0:45:50",
+     "justificativa": "Dever contratual de transferir a posse; recusa da concessionária sem amparo; PFE admite procedimento unilateral.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:52:00",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:52:05",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:52:16",
+   "processo": null,
+   "interessado": "ANAC",
+   "assunto": "Intenção de emenda ao RBAC 91, 119 e 142",
+   "tema": [
+    "regulação normativa (RBAC)"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "Retirado de pauta com renovação do prazo de relatoria de 30 dias",
+   "resumo_voto": "Relator fazia diligências para dirimir dúvidas.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "pede retirada de pauta",
+     "ts": "0:52:30",
+     "justificativa": "Diligências junto às áreas para trazer a matéria mais concreta.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "de acordo com a retirada",
+     "ts": "0:53:00",
+     "justificativa": "Concordou.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "de acordo com a retirada",
+     "ts": "0:53:05",
+     "justificativa": "Concordou (presidente conduziu a votação).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11 (extrapauta)",
+   "ts": "0:53:23",
+   "processo": null,
+   "interessado": "ANAC / SIA; Polícia Federal e Receita Federal",
+   "assunto": "Alteração da Resolução 515/2019 sobre inspeção de segurança de agentes públicos no acesso às áreas restritas de segurança aeroportuárias",
+   "tema": [
+    "regulação normativa (resolução)",
+    "segurança da aviação civil (AVSEC)",
+    "aeroportos"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "Aprovado por unanimidade",
+   "resumo_voto": "Dispensa de inspeção de agentes públicos com prerrogativa de porte de arma, com mitigação por credenciamento e controle; urgência pela exigência de 100% de inspeção a partir de 01/11/2020.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "0:54:30",
+     "justificativa": "Proposta conjunta da PF e Receita; equilíbrio entre facilitação e segurança; evita conflitos nos aeroportos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:02:30",
+     "justificativa": "Acompanhou e parabenizou as áreas envolvidas pelo diálogo com PF e Receita.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:02:45",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "Item 3: Ranger Táxi Aéreo Ltda (auto de infração 1592/2017), retirado a pedido do relator Catanant",
+  "Item 10: intenção de emenda ao RBAC 91, 119 e 142, retirado pelo relator Tiago Pereira, prazo de 30 dias renovado"
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros de nomes, números e valores; interessados dos itens 1 e 4 incertos.",
+  "Presidente não nomeado na legenda: voto de Juliano Noman atribuído por inferência (mandato 2020-2023), confiança média; ele também lê o relatório e voto do item 1.",
+  "Relator 'Ricardo catalã/Carton' interpretado como Ricardo Catanant (registrado como Catanant); quem relata o item 1 é o diretor-presidente.",
+  "Rafael Botelho citado como ausente, fora da lista canônica (Botelho).",
+  "Minutos de votos 'acompanha o relator' são aproximados; ts de itens a partir da transcrição.",
+  "Número do item 11 (extrapauta) sem numeração na fala."
+ ]
+}

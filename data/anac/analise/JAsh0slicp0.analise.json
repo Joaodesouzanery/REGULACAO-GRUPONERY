@@ -1,0 +1,448 @@
+{
+ "meta": {
+  "video_id": "JAsh0slicp0",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "18",
+  "data": "2019-12-03",
+  "formato": "presencial (sessão deliberativa)",
+  "presidente_da_sessao": "não identificado (Diretor-Presidente ausente)",
+  "diretores_presentes": [
+   "Ricardo Bezerra",
+   "Juliano Noman",
+   "não identificado"
+  ],
+  "ausentes": [
+   "Botelho (Diretor-Presidente, citado como ausente)"
+  ],
+  "observacoes": [
+   "18ª Reunião Deliberativa da Diretoria Colegiada da ANAC, aberta ~10h10 e encerrada 11h19.",
+   "Ata da 17ª RD (05/11/2019) aprovada sem ressalvas.",
+   "Item 7 invertido para primeiro por tradução em Libras.",
+   "6 itens retirados de pauta; 10 itens deliberados ou apreciados (7 votados com unanimidade, 1 sem proclamação por quórum)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "7",
+   "ts": "0:01:08",
+   "processo": "1000.5800522/2016-84 (legenda: 1000 5800 5221 2016 traz 84)",
+   "interessado": "Processo de iniciativa interna (pedido de inclusão de pilotos surdos)",
+   "assunto": "Emendas aos RBAC 61 e 67: licenças de piloto privado e comercial e CMA para pilotos com surdez, com restrições (sem IFR, sem transporte remunerado de passageiros, sem voo em locais com comunicação por rádio indispensável). Item invertido para o primeiro lugar por causa da interpretação em Libras.",
+   "tema": [
+    "regulação normativa (RBAC)",
+    "pessoas com deficiência / inclusão",
+    "licenciamento de pessoal",
+    "segurança operacional"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Após audiência pública (12 contribuições, só uma sobre o tema, não acatada) e voto-vista coletivo anterior (jun/2019) que alterou a minuta, relator aprova as emendas; Brasil seria o segundo país, após os EUA, a incluir pilotos surdos.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova",
+     "ts": "0:01:40",
+     "confianca": "alta",
+     "justificativa": "convenção sobre direitos da pessoa com deficiência; estudos técnicos mostram que o risco não é inaceitável com as mitigações; manifestações técnicas da SPO"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:11:55",
+     "confianca": "media",
+     "justificativa": "parabenizou a área técnica pelo estudo e pela condução, em razão da inclusão na aviação civil"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:12:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:15:11",
+   "processo": "1000.6600745/2019-65 (legenda parcial)",
+   "interessado": "Pilatus Aircraft Ltda.",
+   "assunto": "Condição especial a incorporar à base de certificação de tipo do avião Pilatus PC-24, aplicável ao sistema de controle eletrônico do motor (FADEC), motores Williams FJ44-4A",
+   "tema": [
+    "certificação de aeronave / aeronavegabilidade",
+    "regulação normativa (condição especial)",
+    "segurança operacional",
+    "indústria aeronáutica"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Condição especial já passara por audiência pública (13ª RD); matéria técnica sem dúvida jurídica; garante nível de segurança equivalente ao RBAC 21; notas técnicas 10/2019 e 23/2019.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova",
+     "ts": "0:21:08",
+     "confianca": "alta",
+     "justificativa": "nível de segurança equivalente ao das normas de regência, conforme SAR/GCP"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:21:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:21:13",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:21:17",
+   "processo": "1000.5800383/2019-85 (legenda parcial)",
+   "interessado": "Interesse geral (operadores de aeródromos)",
+   "assunto": "Emenda ao RBAC 161 (Plano de Zoneamento de Ruído): desregulamentação para aeródromos privados; submissão à consulta pública por 45 dias",
+   "tema": [
+    "regulação normativa (RBAC 161)",
+    "ruído aeronáutico / zoneamento",
+    "aeródromos privados",
+    "consulta pública",
+    "agenda regulatória"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade (submissão a consulta pública, 45 dias)",
+   "resumo_voto": "Proposta da área técnica (NT 30/2019): PZR obrigatório só para aeródromos públicos; privados dispensados, reduzindo custo regulatório; estudo comparativo com EUA, Canadá e Austrália.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova submissão à consulta pública",
+     "ts": "0:23:00",
+     "confianca": "alta",
+     "justificativa": "desproporcional proteger aeródromo privado em detrimento do município; redução de encargo administrativo"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:29:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:29:54",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:31:00",
+   "processo": "1000.6502799/2019-06 (legenda parcial)",
+   "interessado": "Infraero",
+   "assunto": "Recurso administrativo contra certificado de descumprimento parcial de TAC (multa diária nº 004/2019): atraso de 11 dias em comprovar comunicação a municípios sobre o PZR do aeroporto de Boa Vista",
+   "tema": [
+    "fiscalização e sanções (TAC)",
+    "recursos administrativos",
+    "zoneamento de ruído",
+    "Infraero",
+    "aeroporto de Boa Vista"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado; recurso conhecido e desprovido (multa de R$ 25 mil mantida)",
+   "resumo_voto": "Obrigações do TAC têm caráter autônomo e penalidade própria; TAC foi construído por ambas as partes; proporcionalidade das penalidades confere; pedido de redução para valor diário (R$ 3,96 mil) indevido.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:36:00",
+     "confianca": "alta",
+     "justificativa": "atraso incontroverso; sem razões para reforma; multa de R$ 25 mil prevista no quadro do TAC"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "declara que não se pronunciará (aparente impedimento)",
+     "ts": "0:37:31",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:37:39",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:37:52",
+   "processo": "001058511825/2016-65 (legenda parcial)",
+   "interessado": "Infraero (companhias aéreas)",
+   "assunto": "Pedido de reconsideração (recebido em lugar de embargos de declaração) contra decisão que manteve o impedimento de implantação compulsória de check-in compartilhado (CUTE/kiosk) em Congonhas, Curitiba e Santos",
+   "tema": [
+    "recursos administrativos",
+    "check-in compartilhado",
+    "Infraero",
+    "empresas aéreas",
+    "processo administrativo (revisão, Lei 9.784)"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "não proclamado: falta de quórum (impedimento de diretor); voto do relator pelo não conhecimento, com um acompanhamento",
+   "resumo_voto": "Embargos não cabem; recebidos como pedido de reconsideração, mas processo já julgado em instância final e sem fato novo (art. 65 da Lei 9.784): não conhecimento, por estabilidade regulatória.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, não conhece",
+     "ts": "0:41:30",
+     "confianca": "alta",
+     "justificativa": "ausência de fatos novos; segurança jurídica e estabilidade regulatória"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator; declara impedimento e adia proclamação por falta de quórum",
+     "ts": "0:42:20",
+     "confianca": "baixa",
+     "justificativa": "necessidade de finalização adequada dos processos e estabilidade jurídica"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "0:43:39",
+   "processo": "1000.5803254/2019-38 (legenda parcial)",
+   "interessado": "Concessionária do Aeroporto Internacional de Florianópolis",
+   "assunto": "Isenção permanente de requisitos do RBAC 107 (barreira contra arremesso de objetos) para o terraço panorâmico do terminal",
+   "tema": [
+    "segurança da aviação civil (AVSEC)",
+    "RBAC 107",
+    "isenção de requisito",
+    "aeroporto de Florianópolis"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "SIA concluiu que, com controles adicionais e análise de risco, o terraço mantém segurança equivalente; defere isenção permanente.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, defere",
+     "ts": "0:46:42",
+     "confianca": "alta",
+     "justificativa": "nível de segurança equivalente ao do regulamento, conforme análise da SIA"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:47:04",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:47:06",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "0:47:11",
+   "processo": "1000.5801672/2019-17 (legenda parcial)",
+   "interessado": "Concessionárias de Confins, Galeão e São Gonçalo do Amarante",
+   "assunto": "Primeira revisão dos parâmetros da concessão (RPC): indicadores de qualidade de serviço (fator Q) e metodologia do fator X; alteração da Resolução 372/2015",
+   "tema": [
+    "concessão de aeroportos",
+    "revisão de parâmetros da concessão",
+    "fator Q / indicadores de qualidade",
+    "regulação econômica",
+    "Confins",
+    "Galeão",
+    "São Gonçalo do Amarante"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Audiência pública teve 47 contribuições; parecer da procuradoria sem óbices; critérios contratuais atendidos.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova",
+     "ts": "0:51:30",
+     "confianca": "alta",
+     "justificativa": "requisitos contratuais e de competência atendidos; alterações pós-audiência deixaram texto mais claro"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:51:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:51:38",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "0:51:49",
+   "processo": "1000.5801991/2019-xx (legenda parcial)",
+   "interessado": "Concessionárias de Confins, Galeão e São Gonçalo do Amarante",
+   "assunto": "Primeira revisão dos parâmetros da concessão: taxa de desconto do fluxo de caixa marginal, fixada em 9,08%",
+   "tema": [
+    "concessão de aeroportos",
+    "taxa de desconto / fluxo de caixa marginal",
+    "regulação econômica",
+    "Confins",
+    "Galeão",
+    "São Gonçalo do Amarante"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Fórmula paramétrica (constante de 5,07% como em Brasília, Guarulhos e Viracopos; médias de Selic e IPCA em 5 anos) substitui o WACC; reduz discricionariedade; contribuições do Galeão e da SEAE não acatadas.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova taxa de 9,08%",
+     "ts": "0:58:00",
+     "confianca": "alta",
+     "justificativa": "estabilidade regulatória, menor discricionariedade e maior previsibilidade"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:58:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:58:02",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "ts": "0:58:30",
+   "processo": "1000.5803979/2019-30 (legenda parcial)",
+   "interessado": "Assessoria Internacional (ASINT) / Ministério da Infraestrutura",
+   "assunto": "Extrapauta: projeto Aeródromos Sustentáveis (índice de desempenho ambiental, edital de chamamento público, adesão voluntária, piloto 2020)",
+   "tema": [
+    "sustentabilidade",
+    "gestão ambiental de aeródromos",
+    "chamamento público",
+    "institucional"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade (inclusão extrapauta também aprovada)",
+   "resumo_voto": "Mecanismo de incentivo não regulatório e autodeclaratório; resultados públicos; reconhecimento válido por um ano.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova",
+     "ts": "1:02:50",
+     "confianca": "alta",
+     "justificativa": "diagnóstico de gestão ambiental, controle social e atrativo a investidores"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:02:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "1:02:58",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "ts": "1:03:02",
+   "processo": "1000.6601472/2019 (legenda parcial)",
+   "interessado": "MAP Linhas Aéreas",
+   "assunto": "Extrapauta: extensão do TAC/medida cautelar (aprovada na 14ª RD para Passaredo) para operações da MAP em aeródromos de Parintins, Barcelos e outros da região Norte, para manter a continuidade do serviço público",
+   "tema": [
+    "empresas aéreas",
+    "TAC",
+    "continuidade do serviço público",
+    "aeródromos regionais (Norte)",
+    "segurança operacional"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado",
+   "resumo_voto": "Área técnica (SPO) explicou: mesmos critérios da decisão para a Passaredo (medidas mitigadoras, monitoramento, interrupção se houver degradação); análise de inclusão nas EO concluída até sexta-feira.",
+   "votos": [
+    {
+     "diretor": "não identificado",
+     "voto": "propõe inclusão e aprova",
+     "ts": "1:03:02",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "aprova",
+     "ts": "1:08:28",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "aprova",
+     "ts": "1:08:34",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "1 — voto-vista coletivo de Juliano Noman e do Diretor-Presidente: recurso da Infraero contra certificado de descumprimento parcial de TAC (multa diária 001/2019)",
+   "relator": "Ricardo Bezerra",
+   "motivo": "Diretor-Presidente quer consultar a procuradoria",
+   "ts": "0:13:20"
+  },
+  {
+   "item": "2 — voto-vista coletivo: recurso da Infraero, certificado de descumprimento parcial de TAC (2018-25, parcial)",
+   "relator": "Ricardo Bezerra",
+   "motivo": "mesma consulta à procuradoria",
+   "ts": "0:13:32"
+  },
+  {
+   "item": "3 — recurso da Infraero contra certificado de descumprimento integral de TAC (multa diária 005/2019)",
+   "relator": "Ricardo Bezerra",
+   "motivo": "aguardar mais",
+   "ts": "0:14:10"
+  },
+  {
+   "item": "4 — alteração do contrato de concessão do aeroporto de Confins",
+   "relator": "Ricardo Bezerra",
+   "motivo": "dúvida surgida; nova consulta à área técnica",
+   "ts": "0:14:28"
+  },
+  {
+   "item": "8 — recurso da Infraero, certificado de descumprimento parcial de TAC (multa diária 003/2019)",
+   "relator": "Juliano Noman",
+   "motivo": "aguardar consulta da presidência à procuradoria",
+   "ts": "0:29:56"
+  },
+  {
+   "item": "11 — Concessionária do Aeroporto do Rio de Janeiro (Galeão): recurso contra indeferimento de revisão extraordinária (ocupação de áreas por massa falida)",
+   "relator": "Juliano Noman",
+   "motivo": "dúvidas na revisão final; esclarecimento com a área técnica",
+   "ts": "0:43:30"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; números de processo parciais ou imprecisos (processo do item 14 incompleto).",
+  "Quem conduz a sessão não é nomeado na legenda e o Diretor-Presidente (Botelho) estava ausente; presidente substituto não resolvido por mandatos.json (só Botelho, Bezerra e Noman titulares em dez/2019); votos atribuídos a «não identificado». O marcador {Luiz Ricardo} do arquivo é falso (Luiz Ricardo só assumiu em 2021).",
+  "Nos itens 9 e 10 há declaração de impedimento de um diretor que a legenda não permite identificar; item 10 sem proclamação final por falta de quórum.",
+  "Item 7: atribuição do voto de Noman e do presidente da sessão incerta; no extrapauta E2 os votos dos demais são inferidos de aprovações genéricas.",
+  "A numeração dos itens segue a pauta; itens deliberados citados como 7, 5, 6, 9, 10, 12, 13, 14 e extrapauta."
+ ]
+}

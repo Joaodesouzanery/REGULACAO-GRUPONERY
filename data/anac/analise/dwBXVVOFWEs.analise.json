@@ -1,0 +1,33 @@
+{
+  "meta": {"video_id": "dwBXVVOFWEs", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "2ª Reunião Deliberativa Extraordinária", "data": "2019-07-25", "formato": "presencial",
+    "presidente_da_sessao": "Botelho (Diretor-Presidente; inferido)",
+    "diretores_presentes": ["Botelho", "Juliano Noman", "Ricardo Fenelon", "Ricardo Bezerra"],
+    "ausentes": [],
+    "observacoes": ["Sessão iniciada às 16h21 e encerrada às 16h47 de 25/07/2019.", "Um único item deliberado, aprovado por unanimidade."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:35",
+      "processo": "0058.026533/2019-74", "interessado": "Aeroporto de São Paulo/Congonhas (SBSP); slots retomados da Avianca (Oceanair Linhas Aéreas)",
+      "assunto": "Edição de decisão que declara coordenado o aeroporto de São Paulo/Congonhas - Deputado Freitas Nobre (SBSP), com novos parâmetros de coordenação e distribuição temporária dos slots retomados da Avianca",
+      "tema": ["aeroportos / slots", "coordenação de aeroporto", "concorrência no transporte aéreo", "Resolução ANAC 338/2014", "agenda regulatória", "Avianca", "Congonhas"],
+      "relator": "Juliano Noman", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Declara coordenado o aeroporto de Congonhas: 100% do banco de slots à distribuição inicial para entrantes; entrante passa a ser a empresa com até 54 slots/dia (10% do aeroporto); slots da Avianca formam banco próprio, de locação provisória, só integrando o banco geral após a revisão da Res. 338; inclusão da revisão da Res. 338 na agenda regulatória com prazo máximo de 1 ano; recomendações à SAS (distribuir apenas novas solicitações, prazo exíguo para devolução, operação imediata após distribuição).",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, aprova", "ts": "0:09:50", "justificativa": "redução da oferta e da concorrência elevou tarifas (alta de 39,5% nas rotas da Avianca); parâmetros ordinários da Res. 338 não desconcentram mercados saturados; alocação temporária, 100% a entrantes e patamar de 54 slots (10%), em linha com CADE, SEAE, SAC, MPF e Senacon", "confianca": "alta"},
+        {"diretor": "Ricardo Fenelon", "voto": "acompanha o relator", "ts": "0:25:18", "justificativa": "considera os argumentos do relator, a análise da SAS (nota técnica SAS 10/2019) e as manifestações do CADE, SEAE, Senacon e SAC", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "0:25:53", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha o relator em sua integralidade", "ts": "0:25:59", "justificativa": "considera tudo o que foi apresentado", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeado na legenda: atribuído a Botelho (Diretor-Presidente até 03/2020, conforme mandatos.json); o último voto («Eu também... acompanho o relator em sua integralidade») é inferido como dele, confiança média.",
+    "Legenda automática: nomes (Guliano/Finalum/Fenelon), siglas (SAS, CADE, SEAE, SAC) e números podem estar errados; número do processo aproximado.",
+    "Quem diz «acompanha diretor Bezerra com o relator» é inferido como Bezerra; ts dos votos de seguidores é aproximado.",
+    "Número oficial da reunião não consta na legenda."
+  ]
+}

@@ -1,0 +1,299 @@
+{
+ "meta": {
+  "video_id": "Fvs1CgbDqHs",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3",
+  "data": "2018-02-06",
+  "formato": "presencial (não confirmado)",
+  "presidente_da_sessao": "não identificado (Diretor-Presidente Botelho ausente)",
+  "diretores_presentes": [
+   "Ricardo Bezerra",
+   "Ricardo Fenelon",
+   "Hélio Paes"
+  ],
+  "ausentes": [
+   "Botelho",
+   "Juliano Noman"
+  ],
+  "observacoes": [
+   "3ª Reunião Deliberativa de 2018; aberta às 15h02 (fala de abertura) e encerrada às 16h45.",
+   "Ata da 2ª reunião (23/01/2018) adiada por ausência do Diretor-Presidente José Ricardo Botelho e de Juliano Noman.",
+   "7 itens, todos aprovados por todos os presentes; sem divergência, vista ou retirada."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:29:56",
+   "processo": "(número ilegível na legenda; processo de 2013-14)",
+   "interessado": "ANAC / SRA; aeroclubes e administradores aeroportuários (DAESP citada)",
+   "assunto": "Audiência pública (30 dias) sobre a declaração de inaplicabilidade das Portarias 5/GM5 (1975) e 495/GM5 (1977) (aeroclubes) e alteração da Resolução 432/2017 (inclusão de dispositivo: sem tarifa de permanência para aeronaves guardadas em áreas cedidas a aeroclubes)",
+   "tema": [
+    "aeroportos",
+    "tarifas aeroportuárias",
+    "regulação normativa (resolução, audiência pública)",
+    "aeroclubes"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por todos os presentes",
+   "resumo_voto": "Isenção de preço específico para aeroclubes gera distorção concorrencial frente a aeroportos e outros agentes (oficinas, escolas); portarias sem amparo legal; submeter proposta à audiência pública por 30 dias e devolver à SRA.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova",
+     "ts": "0:32:07",
+     "justificativa": "isenção causa distorção concorrencial; aeroclubes devem pagar pelo uso do espaço como outros arrendatários",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:40:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "0:40:08",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:40:11",
+   "processo": "(número ilegível na legenda; processo 2016/…)",
+   "interessado": "SAR / SIA (aeronavegabilidade); setor de manutenção aeronáutica",
+   "assunto": "Emendas aos RBAC 119 e 145: requisitos de aceitação do responsável técnico e do diretor de manutenção de empresas de transporte aéreo (agenda regulatória 2017-2018)",
+   "tema": [
+    "certificação / aeronavegabilidade",
+    "regulação normativa (RBAC)",
+    "manutenção aeronáutica",
+    "agenda regulatória"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por todos os presentes",
+   "resumo_voto": "Após audiência pública 10/2017 (25 contribuições), aprova as emendas: harmonização com OACI, FAA e CONFEA; sem exigência de experiência prévia para diretor de manutenção; vigência em 180 dias para o requisito de experiência recente e 30 dias para as demais regras.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova",
+     "ts": "0:47:35",
+     "justificativa": "alinhamento com OACI e FAA, proporcionalidade dos requisitos e atribuições mínimas em instrução suplementar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "0:47:51",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:47:53",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:48:36",
+   "processo": "(número ilegível na legenda; 2016)",
+   "interessado": "Concessionária do Aeroporto Internacional de Confins S.A. (BH Airport); sustentação oral do representante da concessionária",
+   "assunto": "Recurso administrativo contra indeferimento de revisão extraordinária do contrato de concessão por nova regulamentação da Receita Federal (Portaria RFB 1001/2014, operadores de scanner). Julgado em conjunto com o item 4",
+   "tema": [
+    "concessão de aeroporto",
+    "reequilíbrio econômico-financeiro",
+    "recursos administrativos",
+    "Receita Federal / scanners",
+    "aeroportos_concessoes"
+   ],
+   "relator": "Hélio Paes",
+   "resultado": "recurso não acolhido; mantida decisão da SRA; aprovado por todos os presentes",
+   "resumo_voto": "Portaria RFB 1001/2014 apenas esclareceu obrigação já prevista na Portaria 3518/2011; Receita Federal reiterou o entendimento em nova diligência; PGF não viu óbice; não cabe à ANAC interpretar de modo diverso; risco não alocado ao poder concedente (cláusula 5.2.2). Voto pelo não acolhimento.",
+   "votos": [
+    {
+     "diretor": "Hélio Paes",
+     "voto": "relator, aprova",
+     "ts": "1:04:45",
+     "justificativa": "Receita manteve que a operação dos scanners já estava prevista desde 2011; nada de inovação normativa; sem fato novo nas diligências",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "1:20:58",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:21:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:48:36",
+   "processo": "(número ilegível na legenda; 2016)",
+   "interessado": "Inframérica Concessionária do Aeroporto de Brasília S.A.; sustentação oral da representante da concessionária",
+   "assunto": "Recurso administrativo contra indeferimento de revisão extraordinária por nova regulamentação da Receita Federal (operadores de scanner). Julgado em conjunto com o item 3",
+   "tema": [
+    "concessão de aeroporto",
+    "reequilíbrio econômico-financeiro",
+    "recursos administrativos",
+    "Receita Federal / scanners",
+    "aeroportos_concessoes"
+   ],
+   "relator": "Hélio Paes",
+   "resultado": "recurso não acolhido; aprovado por todos os presentes",
+   "resumo_voto": "Mesmos fundamentos do item 3 (Confins), aplicados a Brasília; sustentação da concessionária de que a Receita só solicitou operadores a partir de 2014 não alterou o voto.",
+   "votos": [
+    {
+     "diretor": "Hélio Paes",
+     "voto": "relator, aprova",
+     "ts": "1:04:45",
+     "justificativa": "mesmos fundamentos do item 3",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "1:20:58",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:21:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:21:04",
+   "processo": "(número ilegível na legenda; 2016)",
+   "interessado": "Concessionária do Aeroporto Internacional de Guarulhos S.A. (GRU Airport)",
+   "assunto": "Segundo termo aditivo ao contrato de concessão 002/ANAC/2012: uniformização da cláusula 11.1.5 (contratos com terceiros em caso de extinção antecipada, inclusive caducidade e encampação; aprovação do Ministério dos Transportes, Portos e Aviação Civil, ouvida a ANAC)",
+   "tema": [
+    "concessão de aeroporto",
+    "aditivo contratual",
+    "aeroportos_concessoes",
+    "Guarulhos"
+   ],
+   "relator": "Hélio Paes",
+   "resultado": "aprovado por todos os presentes",
+   "resumo_voto": "Harmoniza a redação com contratos da terceira rodada (Galeão, Confins, Porto Alegre, Salvador, Florianópolis, Fortaleza); MTPA e concessionária sem óbice; PGF favorável.",
+   "votos": [
+    {
+     "diretor": "Hélio Paes",
+     "voto": "relator, aprova",
+     "ts": "1:27:21",
+     "justificativa": "harmonização contratual e coerência regulatória; manifestação favorável do MTPA e da PGF",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "1:27:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:27:58",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:28:03",
+   "processo": "(número ilegível na legenda; 2003-46)",
+   "interessado": "Infraero",
+   "assunto": "Termo de Ajustamento de Conduta (TAC 01/2018, Res. ANAC 199/2011) para o registro dos planos específicos de zoneamento de ruído (RBAC 161) de 24 aeródromos; 24 anexos",
+   "tema": [
+    "fiscalização e sanções (TAC)",
+    "ruído aeronáutico / zoneamento (RBAC 161)",
+    "Infraero",
+    "fiscalizacao_sancoes"
+   ],
+   "relator": "Hélio Paes",
+   "resultado": "aprovado por todos os presentes",
+   "resumo_voto": "Infraero descumpriu prazos do RBAC 161 (autuações somam cerca de R$ 480 mil, acima de R$ 100 mil: competência da Diretoria); TAC não suspende os processos sancionadores (cláusula 6.2); busca engajar municípios na compatibilização do uso do solo; aeroportos concedidos foram excluídos e outros incluídos.",
+   "votos": [
+    {
+     "diretor": "Hélio Paes",
+     "voto": "relator, aprova",
+     "ts": "1:44:00",
+     "justificativa": "TAC adequado ao interesse público; compromissos além da correção das faltas; sem suspender sanções",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "1:45:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:45:32",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:45:39",
+   "processo": "(número ilegível na legenda; 2016)",
+   "interessado": "Concessionária do Aeroporto Rio de Janeiro S.A. (RIOgaleão)",
+   "assunto": "Pedido de isenção temporária do requisito do RBAC 154 (154.207 delta) sobre auxílios à navegação não frangíveis na faixa de pista das pistas 15/33 e 10/28 do Galeão; reflexo no contrato de concessão (item 8.3.5 do PEA)",
+   "tema": [
+    "segurança operacional",
+    "isenção de requisito RBAC",
+    "concessão de aeroporto",
+    "Galeão",
+    "seguranca_certificacao"
+   ],
+   "relator": "Hélio Paes",
+   "resultado": "aprovado por todos os presentes: isenção temporária até 31/12/2018 e prazo de 120 dias para a SIA revisar o MPS 200",
+   "resumo_voto": "Nota técnica da SIA favorável; mitigadoras aceitas pelas empresas aéreas; equipamentos serão substituídos pelo comando da Aeronáutica até o fim de 2018; SRA entende cumprido o requisito contratual; sem infração contratual no caso concreto.",
+   "votos": [
+    {
+     "diretor": "Hélio Paes",
+     "voto": "relator, aprova",
+     "ts": "2:03:59",
+     "justificativa": "segurança operacional mantida em nível aceitável; sem impacto na capacidade; substituição dos equipamentos até fim de 2018",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "2:05:18",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "2:05:20",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; números de processo ilegíveis, por isso não informados.",
+  "Presidente da sessão não nomeado; Botelho e Noman foram declarados ausentes. O marcador de falantes da legenda (Botelho, Luiz Ricardo) é inconsistente e foi desconsiderado. Presença de apenas três diretores inferida: Bezerra, Fenelon e Paes (relatores dos 7 itens); quem presidiu fica não identificado e, por inferência, os votos de seguidores foram atribuídos aos dois diretores restantes em cada item, com confiança média.",
+  "Cada diretor segue o relator em fala curta sem nome; ts dos seguidores aproximados (em alguns casos o diretor que preside também vota por último).",
+  "Itens 3 e 4 julgados em conjunto, com sustentações orais de representantes das concessionárias de Confins e Brasília.",
+  "Ts dos votos dos relatores aproximados pelo início da leitura do voto."
+ ]
+}

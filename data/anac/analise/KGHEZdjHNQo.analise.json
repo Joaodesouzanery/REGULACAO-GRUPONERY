@@ -1,0 +1,108 @@
+{
+  "meta": {"video_id": "KGHEZdjHNQo", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:52); ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "4", "data": "2018-02-20", "formato": "presencial",
+    "presidente_da_sessao": "Botelho (Diretor-Presidente; inferido, não nomeado na legenda)",
+    "diretores_presentes": ["Botelho", "Ricardo Bezerra", "Hélio Paes", "Juliano Noman"],
+    "ausentes": ["Ricardo Fenelon"],
+    "observacoes": ["4ª Reunião Deliberativa de 2018; aberta às 15h15 e encerrada às 17h32 de 20/02/2018.", "Atas da 2ª e 3ª reuniões adiadas por ausência do diretor Ricardo Fenelon.", "Pauta: 4 itens; o 1º foi pulado a pedido do relator e retomado depois. Dois itens extrapauta (voto-vista e pedido de reconsideração) incluídos nos termos do art. 7º da IN 33/2010.", "Todos os itens aprovados sem divergência registrada."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:53:14",
+      "processo": "1000 66 54 681/2007-8 (número como na legenda, incerto)", "interessado": "ACT Transportes Aéreos S.A. (nome incerto na legenda)",
+      "assunto": "Revogação da autorização operacional para exploração de serviço de transporte aéreo público não regular de carga e mala postal",
+      "tema": ["empresas aéreas", "autorização de transporte aéreo", "fiscalização e sanções"],
+      "relator": "Ricardo Bezerra", "resultado": "aprovado por unanimidade — autorização revogada",
+      "resumo_voto": "Item pulado no início a pedido do relator e retomado após o item 2. Certificado de operador aéreo da empresa já revogado (Portaria 3.159/2017) após suspensão de 6 meses expirada; área técnica (parecer 711/2017) propôs extinção da autorização; contraditório assegurado com prazo de 20 dias; art. 18 da Res. ANAC 377/2016.",
+      "votos": [
+        {"diretor": "Ricardo Bezerra", "voto": "relator, aprova a revogação", "ts": "1:05:12", "justificativa": "revogação do certificado de operador aéreo implica extinção da autorização; manifestação da área técnica", "confianca": "alta"},
+        {"diretor": "Hélio Paes", "voto": "acompanha o relator", "ts": "1:07:15", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "1:07:17", "confianca": "baixa"},
+        {"diretor": "Botelho", "voto": "acompanha o relator (aprovado)", "ts": "1:07:18", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:54:05",
+      "processo": "1000 50 2453/2017-83 (número incerto na legenda)", "interessado": "Aeroportos Brasil Viracopos S.A.",
+      "assunto": "Recurso administrativo contra decisão que manteve a exigibilidade do pagamento da 5ª parcela da contribuição fixa (vencida em 11/07/2017) do contrato de concessão do Aeroporto de Campinas/Viracopos, com multa moratória e juros Selic",
+      "tema": ["aeroportos e concessões", "recursos administrativos", "contribuição ao sistema (FNAC)", "relicitação", "Viracopos"],
+      "relator": "Hélio Paes", "resultado": "aprovado por unanimidade — recurso conhecido e desprovido",
+      "resumo_voto": "Cláusulas 2.10 e 2.11 do contrato 003/ANAC/2012-SBKP; sem novos argumentos em relação à defesa; ausência de nulidade (sem prejuízo à ampla defesa); a adesão à relicitação (Lei 13.448/2017) não suspende a obrigação, pois a relicitação depende também da vontade do poder público (parecer da Procuradoria).",
+      "votos": [
+        {"diretor": "Hélio Paes", "voto": "relator, conhece e nega provimento", "ts": "0:57:00", "justificativa": "recurso repete a defesa já apreciada; relicitação não é direito subjetivo nem suspende obrigação contratual; sem prejuízo à ampla defesa", "confianca": "alta"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "1:00:59", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "1:01:06", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha o relator (aprovado)", "ts": "1:01:10", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "3", "ts": "1:07:24",
+      "processo": "1000 580 64047/2014-40 (número incerto na legenda); AI 1.072/2014", "interessado": "Aeroportos Brasil Viracopos S.A.",
+      "assunto": "Recurso administrativo contra penalidade por descumprimento da cláusula 2.32 do contrato de concessão (não conclusão dos investimentos da Fase I-B até 11/05/2014 — novo terminal, acesso viário/estacionamento e pátio); com sustentação oral do advogado da concessionária; segunda deliberação após anulação da 1ª decisão em 20/09/2016",
+      "tema": ["aeroportos e concessões", "fiscalização e sanções", "multa contratual", "recursos administrativos", "Viracopos"],
+      "relator": "Hélio Paes", "resultado": "aprovado por unanimidade — preliminares afastadas; recurso conhecido; decisão de 1ª instância reformada para reduzir a multa",
+      "resumo_voto": "Sustentação oral da concessionária pediu nova anulação (prova pericial/testemunhal negada, 4 anos de tramitação) ou reforma da dosimetria (≈ 90% das obras concluídas, excludentes de responsabilidade, multa base de ≈ R$ 97 milhões e diária > R$ 300 milhões acumulada). Relator afastou as duas preliminares (cerceamento de defesa; legalidade das formas/Res. 25/2008), manteve a configuração do inadimplemento e rejeitou os excludentes de responsabilidade, reconhecendo como atenuantes o estacionamento provisório e as alterações normativas da Receita Federal (12% sobre a pena base). Reformou a dosimetria: usuários atingidos (31,59% em vez de 100% do critério) e vantagem auferida (34,19%), fixando multa de 29,75% da pena máxima (≈ R$ 60 milhões, valores como na legenda) e multa diária de ≈ R$ 600 mil por dia de atraso desde 11/05/2014.",
+      "votos": [
+        {"diretor": "Hélio Paes", "voto": "relator, conhece; afasta as duas preliminares; no mérito nega a tese da concessionária mas reforma a dosimetria (reduz a multa)", "ts": "1:42:25", "justificativa": "contrato exige entrega até 11/05/2014; riscos alocados à concessionária; critérios de usuários atingidos e vantagem auferida ajustados com proporcionalidade", "tom": "técnico, minucioso", "confianca": "alta"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator nas preliminares e no mérito", "ts": "1:58:09", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator; elogia o voto (razoabilidade e proporcionalidade)", "ts": "2:49:40", "justificativa": "voto consistente, tratou preliminares, excludentes e atenuantes; elogiou o relator", "confianca": "alta"},
+        {"diretor": "Botelho", "voto": "acompanha o relator (aprovado)", "ts": "2:50:17", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "4", "ts": "2:50:24",
+      "processo": "1000 58 000 4019/2018-06 (número incerto na legenda)", "interessado": "Guilherme de Oliveira Garrido",
+      "assunto": "Pedido de isenção do requisito do RBAC 61 (§ 61.5 / 61.11 conforme legenda): retirada da observação em inglês na licença de piloto para conversão de licença pela FAA",
+      "tema": ["segurança operacional e certificação", "licenças de pilotos (RBAC 61)", "isenção de requisito"],
+      "relator": "Hélio Paes", "resultado": "aprovado por unanimidade — deferimento parcial",
+      "resumo_voto": "Mesmo objeto de processos recentes (decisões de 2017); em vez de retirar a anotação em inglês, substituí-la pela inscrição em inglês indicando que não teve proficiência linguística avaliada; isonomia e sem risco à segurança de voo; reitera recomendação de concluir o estudo sobre o tema.",
+      "votos": [
+        {"diretor": "Hélio Paes", "voto": "relator, defere parcialmente", "ts": "2:52:03", "justificativa": "isonomia com decisões anteriores; interesse público; sem comprometer a segurança de voo; nota técnica 8/2018", "confianca": "alta"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "2:54:01", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "de acordo com o relator", "ts": "2:54:07", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha o relator (aprovado)", "ts": "2:54:09", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "extrapauta-1", "ts": "2:55:22",
+      "processo": "1000 5806 8254/2003-92 (número incerto na legenda)", "interessado": "Superintendência de Regulação Econômica de Aeroportos (SRA) / operadores aeroportuários",
+      "assunto": "Edição de resolução que regulamenta a apresentação de informações relativas à movimentação aeroportuária (apresentação do voto-vista do diretor Ricardo Bezerra); extrapauta",
+      "tema": ["regulação normativa (resolução)", "aeroportos", "dados e informações do regulado", "voto-vista"],
+      "relator": "Ricardo Fenelon (ausente; voto-vista apresentado por Ricardo Bezerra)", "resultado": "aprovado por unanimidade — minuta de resolução aprovada, com determinação adicional",
+      "resumo_voto": "Bezerra havia pedido vista em 21/02/2017 (prorrogada em abril e julho/2017) para avaliar aperfeiçoamento e alinhamento ao projeto de governança de dados da ANAC. Notas técnicas SRA 2/2018 e SPI 8/2018 convergentes; mudança pós-audiência é mero aperfeiçoamento formal (transposição de obrigações da RS 153). Vota favoravelmente e determina, em 60 dias, levantamento coordenado pela SPI das normas que pedem dados aos regulados para integrar e organizar os pedidos de informação.",
+      "votos": [
+        {"diretor": "Ricardo Bezerra", "voto": "voto-vista: favorável à minuta de resolução, com determinação de levantamento em 60 dias", "ts": "3:00:00", "justificativa": "eficiência e economicidade; alinhamento ao projeto de governança de dados; reduzir redundância dos pedidos de informação aos regulados", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o voto-vista (alterações não mudam o conteúdo já aprovado)", "ts": "3:05:11", "confianca": "media"},
+        {"diretor": "Hélio Paes", "voto": "acompanha", "ts": "3:05:22", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha (aprovado)", "ts": "3:05:25", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "extrapauta-2", "ts": "3:06:04",
+      "processo": "1000 5815/2017-31 (número incerto na legenda)", "interessado": "Aeroportos Brasil Viracopos S.A.",
+      "assunto": "Pedido de reconsideração da decisão de 09/01/2018 que confirmou a inadimplência da contribuição variável de 2016 (cláusulas 2.14 e 2.15 do contrato); extrapauta",
+      "tema": ["aeroportos e concessões", "recursos administrativos (pedido de reconsideração)", "contribuição variável", "relicitação", "Viracopos"],
+      "relator": "Juliano Noman", "resultado": "aprovado por unanimidade — pedido indeferido",
+      "resumo_voto": "Pedido não tem natureza recursal e esgotou a esfera administrativa; sem efeito suspensivo; o alegado fato novo (iminência de regulamentação da Lei 13.448/2017 por decreto, segundo notícias) já foi enfrentado no voto de segunda instância; mantém a decisão por seus fundamentos.",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, indefere o pedido", "ts": "3:08:21", "justificativa": "sem natureza recursal; sem fato novo; argumento da licitação/relicitação já enfrentado", "confianca": "alta"},
+        {"diretor": "Hélio Paes", "voto": "acompanha o relator", "ts": "3:09:50", "confianca": "baixa"},
+        {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "3:09:52", "confianca": "baixa"},
+        {"diretor": "Botelho", "voto": "acompanha o relator (aprovado)", "ts": "3:09:54", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [
+    "Item 1 da pauta (revogação de autorização, ACT Transportes Aéreos) foi pulado no início a pedido do relator e deliberado após o item 2."
+  ],
+  "limites_da_analise": [
+    "Legenda automática: nomes, números de processo, valores e unidades (ex.: UFIR/«urts») podem estar errados; valores da multa do item 3 devem ser conferidos na decisão.",
+    "O presidente da sessão não é nomeado na legenda; atribuído a Botelho (Diretor-Presidente 2015–2020, mandatos.json) com confiança baixa/media; voto de Botelho em cada item é inferido pelo fecho «aprovado» e o ts é aproximado.",
+    "Juliano Noman identificado pelo tratamento «diretor Juliano» na legenda e pela relatoria do item extrapauta 2; os marcadores de falantes da legenda (Luiz Ricardo) estão errados para 2018, pois Luiz Ricardo só assumiu em 2021; falas de «diretor Ricardo» atribuídas a Ricardo Bezerra.",
+    "Ordem exata de quem acompanhou o relator nos itens 1, 2, 4 e extrapauta é aproximada; ts de seguidores aproximados.",
+    "ts de Hélio Paes (item 2, relator), de Bezerra (extrapauta 1) e de Noman/Paes/Bezerra no item 3 são estimados a partir do trecho do voto.",
+    "Ausência do diretor Ricardo Fenelon registrada na abertura; atas da 2ª e 3ª reuniões adiadas.",
+    "Primeiros ~52 min do vídeo antes da abertura sem conteúdo deliberativo."
+  ]
+}

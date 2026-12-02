@@ -1,0 +1,446 @@
+{
+ "meta": {
+  "video_id": "pKnYp7cs2oQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "20",
+  "data": "2020-10-13",
+  "formato": "reunião deliberativa (ordinária)",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Tiago Pereira",
+   "Botelho"
+  ],
+  "ausentes": [
+   "Catanant"
+  ],
+  "observacoes": [
+   "Ata da 19ª reunião adiada por ausência do diretor Ricardo Catanant.",
+   "9 itens de pauta mais 2 extrapauta; 2 retirados (itens 2 e 7)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:10",
+   "processo": "Edição de emenda RBAC 61 (referendo; Consulta Pública 24/2020)",
+   "interessado": "ANAC (Diretor-Presidente)",
+   "assunto": "Referendo de deliberação ad referendum: emenda 01 ao RBAC 61 e aviso da Consulta Pública nº 24/2020 (ação do programa de desburocratização)",
+   "tema": [
+    "regulação normativa",
+    "referendo",
+    "consulta pública",
+    "licenças de pessoal / RBAC 61"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade (referendado)",
+   "resumo_voto": "Referendo de decisão adotada pelo Diretor-Presidente que produziu o aviso da Consulta Pública 24/2020; relatório e voto dispensados de leitura.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova referendo",
+     "ts": "0:01:30",
+     "confianca": "media",
+     "justificativa": "ação acompanhada por assessorias; dispensou leitura do relatório"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "aprova",
+     "ts": "0:02:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "aprova",
+     "ts": "0:02:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:02:23",
+   "processo": "auto de infração nº 2344/2016 (número incerto na legenda)",
+   "interessado": "Concessionária do Aeroporto Internacional de Guarulhos S.A.",
+   "assunto": "Recurso administrativo contra decisão de primeira instância em julgamento de auto de infração; relator pediu retirada de pauta e sobrestamento (art. 1º da Resolução 583/2001)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "aeroportos concessões",
+    "aeroporto de Guarulhos"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "retirado de pauta (sobrestamento)",
+   "resumo_voto": "Relator constatou que o processo não se enquadra nas hipóteses excepcionadas da suspensão de julgamentos por causa da pandemia e pediu retirada com sobrestamento.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "retira de pauta, pede sobrestamento",
+     "ts": "0:02:55",
+     "confianca": "media",
+     "justificativa": "processo não se enquadra nas exceções à suspensão de julgamentos durante a pandemia de covid-19"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "concorda com a retirada",
+     "ts": "0:03:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:03:41",
+   "processo": "TFAC código 5348; NFLD nº 36/2017",
+   "interessado": "Passaredo Transportes Aéreos S.A.",
+   "assunto": "Recurso administrativo contra manutenção do lançamento da Taxa de Fiscalização da Aviação Civil (TFAC), auditoria de segurança contra interferência ilícita (AVSEC) de 29 e 30/08/2017, R$ 12.752,54",
+   "tema": [
+    "taxas / TFAC",
+    "empresas aéreas",
+    "recursos administrativos",
+    "segurança da aviação civil (AVSEC)"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade - recurso conhecido e desprovido",
+   "resumo_voto": "Fato gerador confirmado pela Súmula Administrativa 003/2020 (Res. 589/2020), com cobrança retroativa sem gravames; valor conforme Portaria Interministerial 52/2017; mantida a decisão de primeira instância.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:09:00",
+     "confianca": "alta",
+     "justificativa": "súmula administrativa 003/2020 define o fato gerador da TFAC para auditorias AVSEC; valor conforme portaria interministerial"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:09:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:09:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:09:49",
+   "processo": "Isenção do requisito RBAC 154 (154.201(d))",
+   "interessado": "Infraero",
+   "assunto": "Pedido de isenção permanente do requisito de largura da pista de pouso e decolagem (42 m em vez de 45 m, código 4) no Aeroporto Santos Dumont (SBRJ)",
+   "tema": [
+    "isenção de requisito / RBAC 154",
+    "aeroportos",
+    "segurança operacional",
+    "aeroporto Santos Dumont"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade - isenção permanente concedida",
+   "resumo_voto": "Defesas existentes (acostamentos de 7,5 m, auxílios visuais, CPA, estação meteorológica, procedimentos de aproximação) e evolução das aeronaves permitem operação segura; requisitos formais do RBAC 11 atendidos.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova isenção",
+     "ts": "0:17:15",
+     "confianca": "alta",
+     "justificativa": "modernização das aeronaves e medidas mitigadoras mantêm nível aceitável de segurança operacional"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:17:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:17:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:17:34",
+   "processo": "Isenção do requisito RBAC 154 (154.201(d))",
+   "interessado": "Secretaria de Infraestrutura do Estado da Bahia (Seinfra)",
+   "assunto": "Pedido de isenção temporária (cinco anos) da largura de pista (30 m em vez de 45 m) no aeródromo privado Hotel Transamérica Comandatuba (SBTC), para aeronaves código 4C",
+   "tema": [
+    "isenção de requisito / RBAC 154",
+    "aeródromos",
+    "segurança operacional",
+    "Comandatuba (BA)"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade - isenção temporária concedida",
+   "resumo_voto": "Isenção condicionada a medidas mitigadoras para operadores aéreos (procedimentos de pista estreita) e para o operador do aeródromo (sinalização, PAPI, pavimento, faixa preparada); referência à prática da autoridade australiana.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova isenção temporária",
+     "ts": "0:25:40",
+     "confianca": "alta",
+     "justificativa": "dados de operação mostram desvios mínimos; medidas mitigadoras condicionam a isenção"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:25:44",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:25:47",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:26:00",
+   "processo": "Contrato de concessão 003/ANAC/2012-SBKP",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso administrativo contra manutenção da obrigação de pagar a contribuição mensal residual de 2017 (jul a dez), com multa e juros",
+   "tema": [
+    "aeroportos concessões",
+    "Viracopos",
+    "contribuição mensal / outorga",
+    "recursos administrativos"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade - recurso conhecido e desprovido",
+   "resumo_voto": "Argumentos repetem a defesa anterior; sem óbice judicial; mantida a obrigação de depósito no Fnac com multa moratória de 2% e juros Selic.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:33:45",
+     "confianca": "alta",
+     "justificativa": "sem fundamento novo; nota técnica 39/2018 e parecer PF 179/2020 sustentam a decisão"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:33:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:33:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:34:00",
+   "processo": "auto de infração nº 734/2012",
+   "interessado": "Secretaria de Infraestrutura do Estado da Bahia (Seinfra)",
+   "assunto": "Pedido de revisão contra decisão de segunda instância em julgamento de auto de infração; relator retirou de pauta",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos"
+   ],
+   "relator": "Botelho",
+   "resultado": "retirado de pauta (renovação do prazo de relatoria)",
+   "resumo_voto": "Relator retirou o processo por dúvidas pendentes, para voltar em reunião seguinte.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "retira de pauta",
+     "ts": "0:34:25",
+     "confianca": "media",
+     "justificativa": "dúvidas pendentes de solução"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "concorda",
+     "ts": "0:34:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "concorda; renova prazo de relatoria",
+     "ts": "0:34:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:34:51",
+   "processo": "RBHA/RBAC 61 (isenção; despacho decisório nº 9)",
+   "interessado": "Plena Alimentos S.A. (por escritório de direito aeronáutico)",
+   "assunto": "Pedido de reconsideração de decisão em segunda instância (SPO) sobre isenção de requisitos do RBAC 61 para treinamento em aeronave Cessna 550 (pilotos habilitado e não habilitado) durante a pandemia",
+   "tema": [
+    "isenção de requisito / RBAC 61",
+    "pilotos e habilitações",
+    "aviação executiva",
+    "covid-19"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade - indeferimento do pedido de isenção",
+   "resumo_voto": "Treinamento em simulador é mais seguro; portaria 1539/2020 admite exceção só para revalidação em centros de acesso restrito, não para concessão; indeferida a isenção para o piloto não habilitado e para a renovação do outro piloto.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, indefere",
+     "ts": "0:44:10",
+     "confianca": "alta",
+     "justificativa": "simuladores cobrem emergências não simuláveis em voo; exceção da portaria 1539 não se estende à concessão de habilitação"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:45:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:45:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:45:30",
+   "processo": "Resolução 544/2020 (alteração)",
+   "interessado": "ANAC / Superintendência de Aeronavegabilidade",
+   "assunto": "Alteração da Resolução 544/2020 para prever regra de transição do CAVE para aeronaves de construção amadora importadas prontas antes da vigência (RBAC 21, 45 e 91)",
+   "tema": [
+    "regulação normativa",
+    "aeronavegabilidade",
+    "aeronaves de construção amadora",
+    "resolução"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Explicita a transição: certificado experimental permitido para aeronaves comprovadamente importadas antes da vigência da Res. 544/2020; sem impacto novo ao regulado.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova",
+     "ts": "0:48:00",
+     "confianca": "alta",
+     "justificativa": "proposta apenas explicita a transição, sem alterar o conteúdo"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:49:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:49:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "ts": "0:49:20",
+   "processo": "extrapauta (NBR/RBAC 153)",
+   "interessado": "ANAC / SIA",
+   "assunto": "Extrapauta: prorrogação da isenção de especialização de bombeiro de aeródromo (motorista/operador de CCI e chefe de equipe de serviço) por causa da pandemia",
+   "tema": [
+    "regulação normativa",
+    "bombeiros de aeródromo / RBAC 153",
+    "isenção",
+    "covid-19",
+    "extrapauta"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Risco da interação presencial nos cursos justifica nova prorrogação dos prazos (nota técnica 96); data final exata incerta na legenda.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova prorrogação",
+     "ts": "0:54:10",
+     "confianca": "alta",
+     "justificativa": "pandemia prejudica capacitação presencial exigida"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:54:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:54:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "ts": "0:54:40",
+   "processo": "Contrato de concessão 003/ANAC/2012-SBKP; parecer PF 001/2020",
+   "interessado": "Aeroportos Brasil Viracopos S.A. em recuperação judicial",
+   "assunto": "Extrapauta: termo aditivo de relicitação do contrato de concessão do Aeroporto de Viracopos (Lei 13.448/2017; Decretos 9.957/2019 e 10.427/2020)",
+   "tema": [
+    "aeroportos concessões",
+    "Viracopos",
+    "relicitação",
+    "recuperação judicial",
+    "extrapauta"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Formalização do termo aditivo que rege as relações durante a relicitação; prazo do decreto vence em 15/10/2020; sem aceite formal da concessionária até o momento; parecer jurídico favorável.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova formalização do termo aditivo",
+     "ts": "1:06:30",
+     "confianca": "alta",
+     "justificativa": "tratativas e nota técnica 34/2020; prazo do decreto 10.427/2020 exige urgência; PF opinou pela juridicidade"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:06:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:06:37",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2",
+   "assunto": "Recurso Concessionária de Guarulhos (auto de infração)",
+   "motivo": "sobrestamento"
+  },
+  {
+   "id": "7",
+   "assunto": "Pedido de revisão Seinfra-BA (auto 734/2012)",
+   "motivo": "dúvidas pendentes do relator"
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: Juliano Noman inferido como Diretor-Presidente em 2020 (nota_presidente do config), confianca media.",
+  "Legenda automática grava nomes de forma errada (Thiago Faria/Thiago Pereira; Rafael Botelho, Ricardo catalã = Catanant); item 1 sem relator formal, atribuído ao Diretor-Presidente que leu a decisão.",
+  "Ts de votos aproximados (interpolados pelo tempo da legenda); item 2 relator inferido como Tiago Pereira.",
+  "Números de processos, valores e datas finais de prorrogação podem estar errados na legenda."
+ ]
+}

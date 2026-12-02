@@ -1,0 +1,33 @@
+{
+  "meta": {"video_id": "6OUmb-2kpGI", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "3ª Reunião Deliberativa Extraordinária de 2020", "data": "2020-08-10", "formato": "videoconferência",
+    "presidente_da_sessao": "não identificado (conduz a sessão um diretor que abre às 12h23 e encerra às 12h36; pelo mandatos.json Juliano Noman era presidente substituto até 05/11/2020, mas a legenda não permite confirmar)",
+    "diretores_presentes": ["Juliano Noman", "Tiago Pereira"],
+    "ausentes": [],
+    "observacoes": ["Sessão curta (≈ 13 min) com um único item: 6ª Rodada de Concessões de Aeroportos (blocos Sul, Central e Norte), consulta pública complementar de 12 dias sobre alterações nas minutas de edital e contrato.", "Aprovado por unanimidade; houve elogio do diretor Tiago à rapidez da área técnica diante da crise da covid-19."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:36",
+      "processo": "", "interessado": "Secretaria Nacional de Aviação Civil (diretrizes); área técnica da ANAC (SRA)",
+      "assunto": "Desestatização dos aeroportos da 6ª Rodada de concessões (bloco Sul: Curitiba, Foz do Iguaçu, Navegantes, Londrina, Joinville, Bacacheri, Pelotas, Uruguaiana, Bagé; bloco Central: Goiânia, São Luís, Teresina, Palmas, Petrolina, Imperatriz; bloco Norte: Manaus, Porto Velho, Rio Branco, Cruzeiro do Sul, Tabatinga, Tefé, Boa Vista): submissão a consulta pública complementar, por 12 dias, dos dispositivos alterados nas minutas de edital, contrato e estudos de viabilidade",
+      "tema": ["aeroportos_concessoes", "concessão de aeroportos / 6ª Rodada", "regulação normativa", "consulta pública", "risco tributário Zona Franca de Manaus", "TCU"],
+      "relator": "Juliano Noman", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relator vota pela consulta pública complementar de 12 dias apenas sobre os dispositivos alterados: compartilhamento automático de risco com o poder concedente no bloco Norte (alteração na legislação tributária que afete a carga do aeroporto de Manaus), esclarecimento da indenização em extinção prematura, exclusão da exigência de atestado de viabilidade da proposta econômica por instituição financeira e extensão para 72 meses do prazo de integralização do capital social do bloco Sul; demais partes já passaram por 45 dias de consulta e audiências. Nota técnica nº 25/2020 da área técnica.",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, aprova consulta pública complementar de 12 dias", "ts": "0:10:20", "justificativa": "mudanças pontuais e de impacto reduzido; demais disposições já tiveram 45 dias de consulta e audiências; ajustes decorrem de novas diretrizes do Ministério/SAC e da pandemia", "confianca": "media"},
+        {"diretor": "não identificado", "voto": "acompanha o relator", "ts": "0:11:29", "justificativa": "", "confianca": "baixa"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:11:33", "justificativa": "parabeniza os envolvidos pela rapidez e tempestividade na adequação dos documentos diante da crise da covid-19", "confianca": "media"},
+        {"diretor": "não identificado", "voto": "acompanha o relator", "ts": "0:11:50", "justificativa": "", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática muito ruidosa; o processo (número) não foi dito na legenda.",
+    "A legenda traz «diretor-presidente e Juliano» como relator; atribuído a Juliano Noman, mas a identidade de quem preside e dos votantes não está clara.",
+    "O diretor chamado para votar primeiro aparece como «Rafael» (provável erro de legenda); o terceiro seguidor aparece como «o diretor Eu»; ambos registrados como não identificado.",
+    "O voto do relator foi lido sem marcador de fim claro; ts aproximado. Valores e nomes de aeroportos podem conter erros de legenda."
+  ]
+}

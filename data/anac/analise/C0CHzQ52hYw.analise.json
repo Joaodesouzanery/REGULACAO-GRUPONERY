@@ -1,0 +1,47 @@
+{
+  "meta": {"video_id": "C0CHzQ52hYw", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "4ª Reunião Deliberativa Extraordinária de 2020", "data": "2020-11-17", "formato": "não informado",
+    "presidente_da_sessao": "Botelho (Diretor-Presidente substituto)",
+    "diretores_presentes": ["Botelho", "Benevides", "Catanant", "Tiago Pereira"],
+    "ausentes": [],
+    "observacoes": ["Sessão iniciada às 17h08 e encerrada às 17h25 de 17/11/2020.", "Boas-vindas ao novo diretor Rogério Benevides, em sua primeira reunião.", "2 itens: 1 relicitação (termo aditivo SBSG) e 1 extrapauta (prorrogação da CP 24/2020)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:30",
+      "processo": "contrato de concessão 001/ANAC/2011 (SBSG)", "interessado": "Inframérica Concessionária do Aeroporto de São Gonçalo do Amarante S.A.",
+      "assunto": "Termo aditivo ao contrato de concessão no âmbito da relicitação do aeroporto de São Gonçalo do Amarante (RN)",
+      "tema": ["aeroportos / concessão", "relicitação", "termo aditivo", "indenização por bens reversíveis", "arbitragem"],
+      "relator": "Catanant", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova a formalização do termo aditivo (Lei 13.448/2017, Decreto 9.957/2019). Acolhe a área técnica (SRA, NT 37/2020): a parcela de outorga reprogramada deve ser descontada da indenização à concessionária; compromisso arbitral mantido restrito ao aditivo; inclui responsabilidade da União em caso de complementação da indenização; mecanismo de conta garantia e menção ao FINAC não incluídos, conforme Ministério da Infraestrutura. Prazo do decreto 10.472 vencia em 23/11/2020.",
+      "votos": [
+        {"diretor": "Catanant", "voto": "relator, aprova o termo aditivo", "ts": "0:08:00", "justificativa": "interesse público: manter a prestação do serviço durante a relicitação; desconto da outorga reprogramada evita vantagem econômica à concessionária; compromisso arbitral restrito ao aditivo", "confianca": "media"},
+        {"diretor": "Benevides", "voto": "acompanha o relator", "ts": "0:10:39", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:10:46", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "0:10:50", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "extrapauta-1", "ts": "0:11:00",
+      "processo": "prorrogação de prazo da Consulta Pública 24/2020 (emenda ao RBAC 61)", "interessado": "Escola Paranaense de Aviação (EPA) e CAE South America Flight Training do Brasil",
+      "assunto": "Extrapauta: dilação por mais 45 dias do prazo de contribuições da CP 24/2020 (RBAC 61: licenças, habilitações e certificados de pilotos)",
+      "tema": ["regulação normativa", "consulta pública", "RBAC 61", "licenças e habilitações de pilotos"],
+      "relator": "Botelho", "resultado": "aprovado por unanimidade, com as considerações de Benevides",
+      "resumo_voto": "Inclusão extrapauta aceita pelos diretores. Prorroga em 45 dias o prazo da CP 24/2020 (encerraria em 23/11), com parecer favorável da SPL, em razão da complexidade do tema e da participação social (IN 154, art. 33; Decreto 10.411/2020).",
+      "votos": [
+        {"diretor": "Botelho", "voto": "relator, aprova a prorrogação por 45 dias", "ts": "0:13:40", "justificativa": "complexidade e repercussão do tema; boas práticas de AIR e ampla participação social; próxima reunião só depois do fim do prazo", "confianca": "media"},
+        {"diretor": "Benevides", "voto": "acompanha o relator, com recomendação", "ts": "0:16:37", "justificativa": "recomenda verificar, com a área finalista, evento adicional de esclarecimento aos usuários do sistema", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:16:21", "confianca": "media"},
+        {"diretor": "Catanant", "voto": "acompanha o relator", "ts": "0:16:30", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: nomes errados (ex.: «Ricardo Catan», «Rafael Botelho», «Rogério Benevides»); mapeados a Catanant, Botelho e Benevides da lista do config.",
+    "O diretor chamado «Thiago» foi atribuído a Tiago Pereira (diretor em 2020) por inferência; confiança media.",
+    "Botelho conduz como Diretor-Presidente substituto (dito na sessão) e foi relator do item extrapauta.",
+    "Minutos de todos os votos são aproximados; o minuto exato do início de cada item não foi localizado na legenda."
+  ]
+}

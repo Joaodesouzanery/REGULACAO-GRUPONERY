@@ -1,0 +1,434 @@
+{
+ "meta": {
+  "video_id": "DmWDwvXIqJ8",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "13ª reunião deliberativa 2020",
+  "data": "2020-07-08",
+  "formato": "videoconferência (sessão retomada após problema técnico no dia anterior)",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente; inferido de mandatos.json, não nomeado na legenda)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Botelho",
+   "Tiago Pereira",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Gravação cobre só a parte final da 13ª reunião, a partir do item 14 da pauta (retomada às 9h34), com encerramento às 10h07 de 08/07/2020.",
+   "Itens 15 a 19 votados em bloco; registrados como 5 itens com os mesmos votos.",
+   "3 itens extrapauta."
+  ]
+ },
+ "itens": [
+  {
+   "id": "14",
+   "ts": "0:00:28",
+   "processo": "00058.015483/2019-?? (número aproximado na legenda)",
+   "interessado": "ANAC (iniciativa normativa, tema 14 da agenda regulatória 2019/2020)",
+   "assunto": "Proposta de emenda ao RBAC 145 (organizações de manutenção): consulta pública de 45 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "agenda regulatória",
+    "RBAC 145",
+    "desburocratização"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade, com exclusão da seção 145.12 da proposta",
+   "resumo_voto": "Relator vota favoravelmente à consulta pública de 45 dias, excluindo a seção 145.12 (lista de fraudes/falsificações) por interface com o Código Penal e Código Brasileiro de Aeronáutica e risco de interpretação restritiva.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova com alteração",
+     "ts": "0:03:30",
+     "justificativa": "excluir a seção 145.12 por interface com o código penal e risco de limitar o alcance da norma",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:04:47",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:04:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:04:58",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "0:05:22",
+   "processo": "número não identificado com segurança na legenda",
+   "interessado": "Sky Dreams Escola de Pilotagem Ltda",
+   "assunto": "Isenção do requisito 141.45 do RBAC 141 para uso de aeronave experimental na instrução de candidatos a piloto de aeronave desportiva (CPA); julgado em bloco com os itens 15 a 19",
+   "tema": [
+    "isenção de requisito",
+    "certificação",
+    "centro de instrução de aviação civil",
+    "aeronave experimental",
+    "RBAC 141"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade (isenção em caráter geral por seis meses, com condicionantes)",
+   "resumo_voto": "Relator defere a isenção do requisito 141.45 por seis meses, em caráter geral e exclusivo para formação de piloto desportivo, com condicionantes (uso só no curso prático de CPA; ciência do aluno sobre a natureza experimental da aeronave) e exigência de estudo regulatório pela SPO em processo normativo apartado.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova",
+     "ts": "0:14:18",
+     "justificativa": "isenção geral por seis meses; condicionantes e estudo regulatório em processo apartado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:14:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:14:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:14:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "0:05:22",
+   "processo": "número não identificado com segurança na legenda",
+   "interessado": "Nacional Escola de Ultraleves Ltda",
+   "assunto": "Isenção do requisito 141.45 do RBAC 141 para uso de aeronave experimental na instrução de candidatos a piloto de aeronave desportiva (CPA); julgado em bloco com os itens 15 a 19",
+   "tema": [
+    "isenção de requisito",
+    "certificação",
+    "centro de instrução de aviação civil",
+    "aeronave experimental",
+    "RBAC 141"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade (isenção em caráter geral por seis meses, com condicionantes)",
+   "resumo_voto": "Relator defere a isenção do requisito 141.45 por seis meses, em caráter geral e exclusivo para formação de piloto desportivo, com condicionantes (uso só no curso prático de CPA; ciência do aluno sobre a natureza experimental da aeronave) e exigência de estudo regulatório pela SPO em processo normativo apartado.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova",
+     "ts": "0:14:18",
+     "justificativa": "isenção geral por seis meses; condicionantes e estudo regulatório em processo apartado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:14:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:14:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:14:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "ts": "0:05:22",
+   "processo": "número não identificado com segurança na legenda",
+   "interessado": "Águia Escola de Aviação Civil Ltda",
+   "assunto": "Isenção do requisito 141.45 do RBAC 141 para uso de aeronave experimental na instrução de candidatos a piloto de aeronave desportiva (CPA); julgado em bloco com os itens 15 a 19",
+   "tema": [
+    "isenção de requisito",
+    "certificação",
+    "centro de instrução de aviação civil",
+    "aeronave experimental",
+    "RBAC 141"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade (isenção em caráter geral por seis meses, com condicionantes)",
+   "resumo_voto": "Relator defere a isenção do requisito 141.45 por seis meses, em caráter geral e exclusivo para formação de piloto desportivo, com condicionantes (uso só no curso prático de CPA; ciência do aluno sobre a natureza experimental da aeronave) e exigência de estudo regulatório pela SPO em processo normativo apartado.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova",
+     "ts": "0:14:18",
+     "justificativa": "isenção geral por seis meses; condicionantes e estudo regulatório em processo apartado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:14:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:14:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:14:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "ts": "0:05:22",
+   "processo": "número não identificado com segurança na legenda",
+   "interessado": "Doce Aérea Centro de Instruções Aéreas (nome incerto na legenda)",
+   "assunto": "Isenção do requisito 141.45 do RBAC 141 para uso de aeronave experimental na instrução de candidatos a piloto de aeronave desportiva (CPA); julgado em bloco com os itens 15 a 19",
+   "tema": [
+    "isenção de requisito",
+    "certificação",
+    "centro de instrução de aviação civil",
+    "aeronave experimental",
+    "RBAC 141"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade (isenção em caráter geral por seis meses, com condicionantes)",
+   "resumo_voto": "Relator defere a isenção do requisito 141.45 por seis meses, em caráter geral e exclusivo para formação de piloto desportivo, com condicionantes (uso só no curso prático de CPA; ciência do aluno sobre a natureza experimental da aeronave) e exigência de estudo regulatório pela SPO em processo normativo apartado.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova",
+     "ts": "0:14:18",
+     "justificativa": "isenção geral por seis meses; condicionantes e estudo regulatório em processo apartado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:14:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:14:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:14:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "ts": "0:05:22",
+   "processo": "número não identificado com segurança na legenda",
+   "interessado": "Aeroclube de Planadores de São Miguel do Oeste",
+   "assunto": "Isenção do requisito 141.45 do RBAC 141 para uso de aeronave experimental na instrução de candidatos a piloto de aeronave desportiva (CPA); julgado em bloco com os itens 15 a 19",
+   "tema": [
+    "isenção de requisito",
+    "certificação",
+    "centro de instrução de aviação civil",
+    "aeronave experimental",
+    "RBAC 141"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade (isenção em caráter geral por seis meses, com condicionantes)",
+   "resumo_voto": "Relator defere a isenção do requisito 141.45 por seis meses, em caráter geral e exclusivo para formação de piloto desportivo, com condicionantes (uso só no curso prático de CPA; ciência do aluno sobre a natureza experimental da aeronave) e exigência de estudo regulatório pela SPO em processo normativo apartado.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova",
+     "ts": "0:14:18",
+     "justificativa": "isenção geral por seis meses; condicionantes e estudo regulatório em processo apartado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:14:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:14:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:14:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extra-1",
+   "ts": "0:14:42",
+   "processo": "00058.102289/2015-?? (número aproximado)",
+   "interessado": "Aero Rio Táxi Aéreo Ltda",
+   "assunto": "Renovação de autorização para exploração de serviço aéreo público (táxi aéreo), por cinco anos",
+   "tema": [
+    "autorização operacional",
+    "táxi aéreo",
+    "empresas aéreas",
+    "Resolução 377/2016"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator considera cumpridos os requisitos da Res. 377/2016 e Portaria 616/2016 e vota pela renovação por cinco anos.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "0:18:00",
+     "justificativa": "empresa cumpre requisitos da Res. 377/2016 e da Portaria 616/2016",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:18:38",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:18:44",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:18:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extra-2",
+   "ts": "0:18:58",
+   "processo": "00001.801.062/2020-?? (número incerto)",
+   "interessado": "ANAC / SIA (certificações de bombeiros de aeródromo, RBAC 153 e Res. 279/2013)",
+   "assunto": "Nova prorrogação da validade de certificações profissionais (bombeiro de aeródromo) no contexto da pandemia de covid-19",
+   "tema": [
+    "covid-19",
+    "certificação profissional",
+    "bombeiro de aeródromo",
+    "infraestrutura aeroportuária",
+    "prorrogação de prazo"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator prorroga por mais 30 dias as certificações já prorrogadas pela Decisão 43 e por 120 dias as que vencem entre julho e setembro de 2020 (cerca de 8 mil), conforme proposta da SIA, dadas as medidas de contenção da pandemia.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "0:22:30",
+     "justificativa": "medidas de combate à pandemia impedem cumprir os requisitos; prorrogação de 120 dias e mais 30 dias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:23:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:23:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:23:32",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extra-3",
+   "ts": "0:23:38",
+   "processo": "00066.003377/2014-60",
+   "interessado": "Passaredo Transportes Aéreos S.A.",
+   "assunto": "Recurso administrativo em segunda instância contra auto de infração nº 93/2014 (19 autos por manutenção em bases não incluídas nas especificações operativas); voto-vista coletivo",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "dosimetria de multa",
+    "infração continuada",
+    "Resolução 472",
+    "empresas aéreas"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado conforme voto-vista de Botelho, por maioria (relator vencido)",
+   "resumo_voto": "Relator original (9ª reunião, 12/05/2020) aplicara duas multas de R$ 7 mil, considerando a demora de nove meses da agência. Botelho, em voto-vista, deu provimento parcial: com a Res. 566/2020 (infração continuada, art. 37), aplicou o fator 1,85 sobre 19 multas de R$ 7 mil, totalizando R$ 34.380,82 (valor da legenda), e remeteu à JIM.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "diverge do voto-vista; mantém voto inicial (vencido)",
+     "ts": "0:30:33",
+     "justificativa": "demora de nove meses da agência na inclusão das bases; infração decorre do início da operação nas bases, não da quantidade de operações; infração continuada não se aplica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "voto-vista: provimento parcial, multa de R$ 34.380,82",
+     "ts": "0:24:22",
+     "justificativa": "Res. 566/2020 permite caracterizar infração continuada; fator 1,85 sobre 19 multas de R$ 7 mil; sem agravantes ou atenuantes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o voto-vista de Botelho",
+     "ts": "0:32:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o voto-vista de Botelho",
+     "ts": "0:32:44",
+     "justificativa": "presidente da sessão; voto inferido pelo resultado por maioria",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Vídeo começa no item 14; itens 1 a 13 não estão neste vídeo.",
+  "Presidente não nomeado: atribuído a Juliano Noman (presidente 2020-2023) com confiança media.",
+  "Diretor chamado só de Ricardo foi atribuído a Catanant (nomeado como relator do extrapauta 1); Ricardo Bezerra não aparece na sessão.",
+  "Relator dos itens 15 a 19 não é nomeado; inferido como Botelho por eliminação (os demais votaram como seguidores), confiança media.",
+  "Em itens sem fala do presidente identificada, o voto dos seguidores é aproximado (acompanham o relator).",
+  "Números de processo e valor da multa (R$ 34.380,82) da legenda podem estar errados; nome Doce Aérea incerto."
+ ]
+}

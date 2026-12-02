@@ -1,0 +1,339 @@
+{
+ "meta": {
+  "video_id": "ySspbDynSJo",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados; ts de quem acompanha o relator são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "4",
+  "data": "2020-03-03",
+  "formato": "presencial/videoconferência (Catanant em São Paulo)",
+  "presidente_da_sessao": "Ricardo Bezerra (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Ricardo Bezerra",
+   "Tiago Pereira",
+   "Catanant"
+  ],
+  "ausentes": [
+   "Botelho (férias)",
+   "Juliano Noman (férias)"
+  ],
+  "observacoes": [
+   "Início 15:15, encerramento 16:20 de 03/03/2020.",
+   "Procurador-Geral Gustavo Albuquerque homenageou Botelho, cuja saída marca a última reunião do colegiado atual."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:59",
+   "processo": "00066.002178/2008-86",
+   "interessado": "Omni Táxi Aéreo S.A.",
+   "assunto": "Referendo à decisão do Diretor-Presidente (Decisão nº 34, de 21/02/2020) que deferiu isenção de requisitos do RBAC 121 (estação meteorológica, operações em Manaus)",
+   "tema": [
+    "empresas aéreas",
+    "segurança operacional",
+    "RBAC 121",
+    "referendo"
+   ],
+   "relator": "Diretor-Presidente Botelho (ato ad referendum); leitura por Ricardo Bezerra",
+   "resultado": "referendado",
+   "resumo_voto": "Isenção deferida pelo Diretor-Presidente ad referendum; colegiado ratifica.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator da leitura; ratifica",
+     "ts": "0:01:40",
+     "justificativa": "Já foram dadas isenções semelhantes; localidade sem estação meteorológica.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "ratifica (implícito)",
+     "ts": "0:02:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "ratifica (implícito)",
+     "ts": "0:02:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:03:45",
+   "processo": "00065.039657/2019-21",
+   "interessado": "Infraero (sustentação oral de representante)",
+   "assunto": "Recurso administrativo contra certificado de descumprimento integral do TAC 2/2018 e multa diária (cerca de R$ 7,8 milhões), atraso de 72 dias em obra de balizamento/sinalização da pista do aeroporto Zumbi dos Palmares; voto-vista de Tiago Pereira",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC",
+    "aeroportos",
+    "recurso administrativo",
+    "Infraero",
+    "dosimetria de multa"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "sem resultado final; parcial 2 a 1 (voto-vista Pereira com Catanant vs relator); aguarda votos dos demais diretores na próxima reunião",
+   "resumo_voto": "Relator: desconstituir descumprimento integral e reduzir multa proporcionalmente (5 de 6 etapas cumpridas; cerca de R$ 600 mil). Vista de Pereira: acompanha relator quanto ao descumprimento integral, mas multa de R$ 2,4 milhões (2/3 de R$ 3,6 milhões, atenuante de 1/3 por adimplemento substancial, conforme precedentes).",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, mantém voto",
+     "ts": "0:18:58",
+     "justificativa": "Razoabilidade e proporcionalidade; etapas quantitativas definidas pela própria ANAC (5 de 6 cumpridas); multa alta para obra de cerca de R$ 700 mil desproporcional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "voto-vista: acompanha relator no descumprimento integral; diverge na dosimetria (R$ 2,4 milhões)",
+     "ts": "0:09:00",
+     "justificativa": "Metodologia de dosimetria já adotada pela diretoria em casos análogos; descrição do avanço da obra qualitativa e sem proporcionalidade aritmética.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha relator no principal e o voto-vista na dosimetria",
+     "ts": "0:22:20",
+     "justificativa": "Mantém coerência com decisão anterior do colegiado; contexto histórico do TAC e cronograma pactuado pela Infraero.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:23:17",
+   "processo": "00058.002909/2018-56",
+   "interessado": "não informado",
+   "assunto": "Emendas aos RBAC 21 e 141 e alteração do RBHA 91; voto-vista de Tiago Pereira",
+   "tema": [
+    "regulação normativa",
+    "certificação",
+    "RBAC"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado (3 a 0)",
+   "resumo_voto": "Vista de Pereira acompanha integralmente o relator.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova",
+     "ts": "0:23:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "voto-vista: acompanha integralmente o relator",
+     "ts": "0:23:50",
+     "justificativa": "Pediu vista por falta de tempo de avaliar após semana conturbada (assembleia de credores de Viracopos).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha",
+     "ts": "0:24:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:24:57",
+   "processo": "00058.004849/2018-24",
+   "interessado": "Iracema Holdbac (nome incerto na legenda)",
+   "assunto": "Pedido de revisão de julgamento de auto de infração nº 3522/2018 (aeronave PT-RHM; falta de registro em diário de bordo/acidente); multa de R$ 2.000",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração",
+    "recurso administrativo",
+    "registro aeronáutico"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "revisão não acolhida; multa mantida (3 a 0)",
+   "resumo_voto": "Transferência de propriedade só se efetiva com inscrição no RAB; vendedora não comunicou venda; sem fato novo para revisão (art. 65 da Lei 9.784/99).",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, não acolhe a revisão",
+     "ts": "0:27:30",
+     "justificativa": "Propriedade só transfere com inscrição no RAB (CBA art. 115/116; Res. 293/2013).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:33:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:33:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:33:48",
+   "processo": "00058.003860/2000-91",
+   "interessado": "Aerotáxi Abaeté Ltda.",
+   "assunto": "Outorga de concessão para serviço de transporte aéreo público regular de passageiros, carga e mala postal, doméstico e internacional",
+   "tema": [
+    "empresas aéreas",
+    "outorga de concessão",
+    "transporte aéreo regular"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado (3 a 0)",
+   "resumo_voto": "Empresa cumpre requisitos; consonância com art. 8º da Lei 11.182; relator reforça necessidade de rever o modelo de contrato de concessão.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "0:34:30",
+     "justificativa": "Requisitos atendidos; parecer da Procuradoria sem óbices.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:35:59",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:36:02",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:36:25",
+   "processo": "00058.005701/2019-98",
+   "interessado": "Sideral Linhas Aéreas Ltda.",
+   "assunto": "Outorga de concessão de transporte aéreo público regular de carga e mala postal e autorização de serviço não regular de passageiros",
+   "tema": [
+    "empresas aéreas",
+    "outorga de concessão",
+    "transporte aéreo de carga"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado (3 a 0)",
+   "resumo_voto": "Requisitos cumpridos; art. 8º da Lei 11.182; sem óbices jurídicos.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "0:37:25",
+     "justificativa": "Requisitos atendidos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:38:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:38:22",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:38:39",
+   "processo": "00058.001932/2018-98",
+   "interessado": "não informado",
+   "assunto": "Proposta de emenda ao RBAC 120 (prevenção do uso indevido de substâncias psicoativas na aviação civil) e submissão a consulta pública de 45 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "segurança operacional",
+    "RBAC 120",
+    "desregulamentação"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado (3 a 0); segue para consulta pública",
+   "resumo_voto": "Reduz aplicabilidade, delimita atividades críticas, elimina declaração de conformidade e validade do programa, insere tabela de sanções; estratégia prudente e coleta de informações na consulta pública.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova consulta pública",
+     "ts": "0:41:00",
+     "justificativa": "Regulamento prescritivo e oneroso; áreas técnicas optaram por estratégia conservadora e coleta de dados na audiência.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:45:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:45:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:45:30",
+   "processo": "00058.043019/2019-81",
+   "interessado": "empresas aéreas (programa IOSA/IATA)",
+   "assunto": "Revogação da Resolução nº 18/2008 e Decisão nº 38/2010 (obrigatoriedade de adesão ao IOSA) e consulta pública de 45 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "segurança operacional",
+    "IOSA",
+    "barreiras à entrada",
+    "empresas aéreas"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "parcial 2 a 1 favorável; aguarda votos dos demais diretores na próxima reunião",
+   "resumo_voto": "IOSA deixa de ser obrigatório e passa a recomendado; relator pede incentivos (fast track, vigilância diferenciada) na consulta pública.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova consulta pública",
+     "ts": "0:49:00",
+     "justificativa": "Obrigatoriedade pode ser barreira à entrada; ANAC já certifica; recomenda incentivos à adesão voluntária.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:54:46",
+     "justificativa": "Concorda com observações do relator; reconhece importância do certificado e da vigilância continuada.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "vencido; contra",
+     "ts": "0:55:37",
+     "justificativa": "Contra reduzir requisito de segurança operacional; processo mal instruído (custo da certificação IOSA não consta).",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; nomes de processos e interessados incertos (ex.: Iracema Holdbac, números de processo).",
+  "O diretor 'Ricardo Catalã/Catanant' aparece grafado de várias formas; usado Catanant.",
+  "Presidente da sessão: Bezerra foi inferido como presidente substituto, pois Botelho (Diretor-Presidente) estava de férias; votos dele ao final.",
+  "Itens 2 e 8 sem resultado final por falta de votos dos demais diretores (Botelho e Noman ausentes).",
+  "Votos de seguidores têm ts aproximados; item 1 votos implícitos (ratificação), confiança baixa.",
+  "Atribuição do voto contrário do item 8 a Bezerra é inferida pela ordem de votação (relator, Catanant, presidente)."
+ ]
+}
