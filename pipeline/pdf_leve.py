@@ -23,11 +23,40 @@ def _texto(t):
     t = re.sub(r"⚠️?", "Atenção:", t)
     for k, v in TEMAS.items():
         t = re.sub(r"\b" + k + r"\b", v, t, flags=re.I) if k.count(" ") else t
+    t = re.sub(r"\b[Tt]ransmissao\b", lambda m: m.group(0)[0] + "ransmissão", t)
+    t = re.sub(r"\b[Cc]omercializacao\b", lambda m: m.group(0)[0] + "omercialização", t)
+    return t
+
+_EX = None
+def _ex_diretores():
+    """{nome curto: 'ex-diretor(a)'} para quem tem todos os mandatos encerrados (data/**/mandatos.json)."""
+    global _EX
+    if _EX is not None: return _EX
+    import glob, json, os, datetime
+    raiz = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
+    hoje = datetime.date.today().isoformat(); fim, fem = {}, {}
+    for f in glob.glob(f"{raiz}/mandatos.json") + glob.glob(f"{raiz}/*/mandatos.json"):
+        try: M = json.load(open(f))
+        except Exception: continue
+        for x in (M if isinstance(M, list) else M.get("mandatos", [])):
+            n = x.get("diretor") or ""
+            if not n or " " not in n: continue
+            f_ = str(x.get("saida") or x.get("fim") or x.get("fim_legal") or "9999")
+            fim[n] = max(fim.get(n, ""), f_ if len(f_) >= 7 else "9999")
+            fem[n] = fem.get(n) or str(x.get("cargo", "")).startswith("Diretora")
+    _EX = {n: "ex-diretora" if fem[n] else "ex-diretor" for n, f_ in fim.items() if f_ < hoje}
+    return _EX
+
+def marca_ex(t):
+    """Todo ex-diretor citado no texto visível leva «(ex-diretor)» (regra do pacote: não confundir com quem está no cargo)."""
+    for n, r in _ex_diretores().items():
+        if n in t:
+            t = re.sub(re.escape(n) + r"(?![\w ]*\(ex-)(?!\s*\(ex-)", n + f" ({r})", t)
     return t
 
 def limpa_texto(h):
-    partes = re.split(r"(<script.*?</script>|<style.*?</style>|<[^>]+>)", h, flags=re.S)
-    out = [p if (p.startswith("<") or not p) else _texto(p) for p in partes]
+    partes = re.split(r"(<script.*?</script>|<style.*?</style>|<title>.*?</title>|<[^>]+>)", h, flags=re.S)
+    out = [p if (p.startswith("<") or not p) else marca_ex(_texto(p)) for p in partes]
     h = "".join(out)
     return re.sub(r"\*\*([^*<]{1,200})\*\*", r"<b>\1</b>", h)
 

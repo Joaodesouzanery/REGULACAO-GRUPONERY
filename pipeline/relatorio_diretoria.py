@@ -113,9 +113,9 @@ for k, q in enumerate(PERG):
     data = {d: (stats(d, q.get("tema")) if q.get("tema") else ST[d]) for d in board}
     for d in board:
         s = data[d]; m = q["metrica"]
-        if m == "relata": big, lab = s["rel"], f"relatorias de {s['n']} votos"; extra = "<br>".join(E(t.replace("_", " ")) + f" ({n})" for t, n in s["temas"]) or "—"
-        elif m == "diverge": big, lab = s["dv"] + s["vista"], f"divergências ({s['dv']}) + vistas ({s['vista']})"; extra = f"acompanha o relator em {100*s['ac']/max(s['n']-s['rel'],1):.0f}% dos votos em que não relata"
-        elif m == "desfecho": tot = sum(s["des"].values()) or 1; big, lab = f"{100*s['des']['desfavorável']/tot:.0f}%", f"desfavorável à empresa quando relata (n={sum(s['des'].values())})"; extra = " · ".join(f"{a} {b}" for a, b in s["des"].most_common(4)) or "—"
+        if m == "relata": big, lab = s["rel"], f"relatorias de {s['n']} votos"; extra = "<br>".join(E({"transmissao": "Transmissão"}.get(t, t.replace("_", " "))) + f" ({n})" for t, n in s["temas"]) or "—"
+        elif m == "diverge": big, lab = s["dv"] + s["vista"], f"divergências ({s['dv']}) + vistas ({s['vista']})"; nr = s['n'] - s['rel']; extra = f"acompanha o relator em {100*s['ac']/max(nr,1):.0f}% ({s['ac']} de {nr}) dos votos em que não relata"
+        elif m == "desfecho": tot = sum(s["des"].values()) or 1; big, lab = f"{100*s['des']['desfavorável']/tot:.0f}%", f"desfavorável à empresa quando relata ({s['des']['desfavorável']} de {sum(s['des'].values())} relatorias)"; extra = " · ".join(f"{a} {b}" for a, b in s["des"].most_common(4)) or "—"
         else: big, lab = s["n"], f"votos no tema · {s['rel']} relatorias"; extra = f"divergiu {s['dv']} · vista {s['vista']} · acompanhou {s['ac']}"
         r = s["ev"]
         evh = f'<div class="ev"><b>RD {E(str(r["numero"]))} · {fmtd(r["data"])}</b> {E((r["assunto"] or "")[:70])} — <i>{E((r["voto"] or "")[:60])}</i> <a href="{yt(r)}">▶</a></div>' if r else '<div class="ev">Sem votos no recorte.</div>'

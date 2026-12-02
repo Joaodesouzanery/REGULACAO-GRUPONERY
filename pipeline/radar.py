@@ -83,7 +83,7 @@ for ag in CFG["agencias"]:
     if cp: ALERTAS.append(f"{ag.upper()}: {len(cp)} consulta(s) pública(s) aberta(s) no seu tema")
     cp_html = d.tabela(["Consulta", "Tema", "Prazo para contribuir", "Link"], [[E(x.get("numero", "")), E(x.get("titulo", "")[:120]), fmtd(x.get("fim")), f"<a href='{x.get('url', '')}'>abrir</a>"] for x in cp]) if cp else ("<p>Nenhuma consulta aberta no seu tema.</p>" if os.path.exists(f"{Dd(ag)}/consultas.json") else "<p>Consultas públicas desta agência ainda não coletadas (Mac).</p>")
     corpo = d.grade(d.conceito("", "Agenda", "", texto=ag_html), d.conceito("", "Sucessão de diretoria", "", texto=suc_html), cols=2) + "<h3>Retiradas de pauta e vistas (30 dias)</h3>" + ret_html + "<h3>Prazo real × esperado</h3>" + pr_html + "<h3>Consultas públicas abertas</h3>" + cp_html
-    BLOCOS.append(d.tecnica(f"Radar · {fmtd(H)}", f"{ag.upper()}: o que mudou e o que vem", corpo, ag, "Só fatos com fonte: pautas, calendário, reuniões gravadas e Diário Oficial. Prazos: mediana dos processos parecidos que passaram por mais de uma sessão."))
+    BLOCOS.append(d.tecnica(f"Radar · {fmtd(H)}", f"{ag.upper()}: o que mudou e o que vem", corpo, ag, "Só fatos com fonte: pautas, calendário, reuniões gravadas e Diário Oficial. Prazos: mediana dos processos parecidos que passaram por mais de uma sessão (durações de 0–1 dia, mesma sessão ou duplicata, ficam fora; n = processos na conta)."))
 
 MD += (["**Alertas:**"] + [f"- {a}" for a in ALERTAS]) if ALERTAS else ["Sem novidade que exija ação nesta semana."]
 MD += ["", "PDF anexo. Fatos com fonte (pautas, reuniões gravadas, Diário Oficial); legenda automática pode errar nomes e números."]

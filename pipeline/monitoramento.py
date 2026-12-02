@@ -142,22 +142,23 @@ if MODO == "raio_x":
     mx = max([e["p75"] for _, e in est] + [1])
     bars = "".join(f'<div class="pb"><span class="bl">{E(t.replace("_", " "))}</span><span class="bt"><i class="iqr" style="left:{100 * e["p25"] / mx:.0f}%;width:{100 * (e["p75"] - e["p25"]) / mx:.0f}%"></i><i class="md" style="left:{100 * e["mediana"] / mx:.0f}%"></i></span><b>{e["mediana"]:.0f} d</b><em>n={e["n"]}</em></div>' for t, e in sorted(est, key=lambda x: x[1]["mediana"]))
     S.append(f'''<section class="pg">{top(n, "Inteligência de prazo")}<h2>Quanto tempo a diretoria leva, por tipo de processo</h2><div class="card"><div class="lgx"><i class="iqr"></i>faixa típica (25%–75%) <i class="md"></i>mediana</div>{bars}
-<p class="nt">Processos que passaram por mais de uma sessão da diretoria (vista, retirada, retorno), desde 2018. Estimativa: não inclui o tempo na área técnica antes da pauta.</p></div>
+<p class="nt">Processos que passaram por mais de uma sessão da diretoria (vista, retirada, retorno), desde 2018; n = processos na conta. Durações de 0–1 dia (mesma sessão em partes, ou registro duplicado) ficam fora da mediana. Estimativa: não inclui o tempo na área técnica antes da pauta.</p></div>
 <div class="card mt"><h3>Quando um processo da empresa demorou: vistas e retiradas, com o que foi dito</h3>{falas([i for i in its if re.search("vista|retirad", (i["resultado"] or "").lower())][::-1], 4) or "<p>Nenhum processo da empresa teve vista ou retirada.</p>"}</div></section>''')
     out = f"{P}/raio_x_processos"
 else:
     temas = EMP.get("temas_consultoria", [])
-    capa("Agenda e Inteligência Comparativa", "o que vem pela frente e como a agência decidiu casos parecidos", ["4 · Agenda regulatória", "6 · Busca e banco de dados", "7 · Inteligência comparativa"],
+    capa("Agenda e Inteligência Comparativa", "o que vem pela frente e como a agência decidiu casos parecidos", ["4 · Agenda regulatória", "7 · Inteligência comparativa", "6 · Busca e banco de dados"],
          [(len(cal), "próximas reuniões oficiais"), (len(its), "decisões sobre a empresa desde 2018"), (len(temas), "temas monitorados"), ("3 anos", "recorte padrão (contexto desde 2018)")])
     # agenda
     pautas = {str(x.get("reuniao")): x for x in (ld(f, {}) for f in __import__("glob").glob(f"{D}/pautas/*.json"))}
     ag_h = "".join(f'<tr><td><b>{x["reuniao"]}ª</b></td><td>{fmtd(x["data"])}</td><td>{E(x.get("formato", ""))}</td><td>{("<a href=" + chr(34) + pautas[x["reuniao"]]["pauta"] + chr(34) + ">pauta publicada</a>") if pautas.get(x["reuniao"], {}).get("itens") else "pauta a publicar"}</td><td>{"sem transmissão; resultado em ata" if x.get("formato") == "virtual" else "transmitida (link no minuto no dia seguinte)"}</td></tr>' for x in cal)
     ult = c.execute("select id, numero, data, video_id from reunioes order by data desc limit 1").fetchone()
     res = "".join(f'<li><b>Item {E(str(i["item"]))}</b> {E((i["assunto"] or "")[:110])}: <i>{E((i["resultado"] or "")[:70])}</i> <a href="{mapa_tema.link(ult["video_id"], i["ts"])}">▶</a></li>' for i in RE_.dedup([dict(x, data=ult["data"]) for x in c.execute("select * from itens where reuniao_id=?", (ult["id"],))]) if RE_.da_entidade(EMP, i["interessado"], i["assunto"], i["resumo"]) or str(i["item"]) in map(str, EMP.get("itens_acompanhar", [])))
+    DU2 = sorted({str(x["data"])[:10] for x in its})[-2:]  # as duas últimas DATAS reais (o nº da reunião recomeça a cada ano)
     S.append(f'''<section class="pg">{top(1, "Agenda regulatória")}<h2>Próximas reuniões e resultado da última</h2><div class="g2"><div class="card"><h3>Calendário oficial</h3><table class="tb"><tr><th>Reunião</th><th>Data</th><th>Formato</th><th>Pauta</th><th>Resultado</th></tr>{ag_h}</table>
 <p class="nt">Calendário aprovado pela diretoria (fonte oficial em data/{AG}/calendario.json). O alerta pré-pauta sai quando a pauta é publicada.</p></div>
 <div class="card"><h3>Resultado da {ult["numero"]}ª reunião ({fmtd(ult["data"])}) para a empresa</h3><ul class="lst">{res or "<li>Nenhum item da empresa.</li>"}</ul></div></div>
-<div class="card mt"><h3>O que foi dito nas duas últimas reuniões sobre os itens da empresa</h3>{falas([i for i in its if i["numero"] in sorted({x["numero"] for x in its})[-2:]][::-1], 6) or "<p>Sem falas registradas.</p>"}</div></section>''')
+<div class="card mt"><h3>O que foi dito nas duas últimas reuniões com item da empresa ({" e ".join(fmtd(x) for x in DU2[::-1]) or "nenhuma"})</h3>{falas([i for i in its if i["data"][:10] in DU2][::-1], 6) or "<p>Sem falas registradas.</p>"}</div></section>''')
     # comparativa por tema
     n = 1
     for tc in temas:
@@ -165,9 +166,9 @@ else:
         if EMP.get("regex_entidade"):  # recorte por entidade: só casos do tema em que a entidade é parte
             _ids = {i["id"] for i in its}; itsm = RE_.dedup([i for i in itsm if i["id"] in _ids])
         decid = [i for i in itsm if des(i["id"]) != "pendente" and not re.match(r"\s*(retirad|(pedido de )?vista|vista renovada)", (i["resultado"] or "").lower())]
-        ndiv = sum(1 for i in decid if c.execute("select 1 from votos where item_id=? and categoria in ('vencido','revisor_diverge')", (i["id"],)).fetchone())
+        ndiv = sum(1 for i in decid if c.execute("select 1 from votos where item_id=? and categoria in ('vencido','diverge','revisor_diverge')", (i["id"],)).fetchone())  # vista não é divergência
         unan = 100 * (len(decid) - ndiv) / max(len(decid), 1); m["unanimes"] = len(decid) - ndiv; m_dec = len(decid); m_pend = len(itsm) - len(decid)
-        relc = collections.Counter(i["relator"] for i in itsm if i["relator"])
+        relc = collections.Counter(i["relator"].strip(" ,;") for i in itsm if (i["relator"] or "").strip(" ,;"))
         desf = collections.Counter(des(i["id"]) for i in itsm)
         # possíveis contradições: desfechos opostos no mesmo tema em < 24 meses
         mt = lambda i: {t for (t,) in c.execute("select microtema from item_microtema where item_id=?", (i["id"],))}
@@ -184,10 +185,10 @@ else:
             return (r[0] if r and r[0] else (i["resumo"] or ""))[:120]
         ct = "".join(f'<div class="ctr"><div><b>{fmtd(a["data"])} · {a["numero"]}ª</b> {E(a["assunto"][:80])} → <span style="color:{CORES[des(a["id"])]}">{des(a["id"])}</span><br><i>{E(just(a))}</i> <a href="{mapa_tema.link(a["video_id"], a["ts"])}">▶</a></div>'
                      f'<div><b>{fmtd(b["data"])} · {b["numero"]}ª</b> {E(b["assunto"][:80])} → <span style="color:{CORES[des(b["id"])]}">{des(b["id"])}</span><br><i>{E(just(b))}</i> <a href="{mapa_tema.link(b["video_id"], b["ts"])}">▶</a></div></div>' for a, b in op[-3:])
-        prec = "".join(f'<li><b>{fmtd(i["data"])} · {i["numero"]}ª</b> {E(i["assunto"][:100])} → <span style="color:{CORES.get(des(i["id"]), "#999")}">{des(i["id"])}</span> · relator {E(i["relator"] or "—")} <a href="{mapa_tema.link(i["video_id"], i["ts"])}">▶</a></li>' for i in [x for x in itsm if x in decid][-6:][::-1])
+        prec = "".join(f'<li><b>{fmtd(i["data"])} · {i["numero"]}ª</b> {E(i["assunto"][:100])} → <span style="color:{CORES.get(des(i["id"]), "#999")}">{des(i["id"])}</span> · relator {E((i["relator"] or "").strip(" ,;") or "não identificado")} <a href="{mapa_tema.link(i["video_id"], i["ts"])}">▶</a></li>' for i in [x for x in itsm if x in decid][-6:][::-1])
         S.append(f'''<section class="pg">{top(n, "Inteligência comparativa")}<h2>{E(re.sub(r"^\w\)\s*", "", tc["titulo"]).split(":")[0])}</h2>
 <div class="g3"><div class="card"><h3>Padrão da agência (3 anos)</h3><div class="big">{unan:.0f}%</div><p>decididos sem divergência ({m["unanimes"]} de {m_dec} decisões{f"; {m_pend} itens eram vista/retirada" if m_pend else ""})</p>
-<p><b>Desfecho:</b> {E(" · ".join(f"{k} {v}" for k, v in desf.most_common()))}</p><p><b>Quem relata:</b> {E(" · ".join(f"{k} {v}" for k, v in relc.most_common()))}</p></div>
+<p><b>Desfecho dos {len(itsm)} itens do tema:</b> {E(" · ".join(f"{k} {v}" for k, v in desf.most_common()))}</p><p><b>Quem relata ({sum(relc.values())} de {len(itsm)} itens com relator identificado):</b> {E(" · ".join(f"{k} {v}" for k, v in relc.most_common()))}</p></div>
 <div class="card"><h3>Casos semelhantes mais recentes</h3><ul class="lst">{prec}</ul></div>
 <div class="card"><h3>Possíveis contradições <span class="est">inferência</span></h3>{ct or "<p>Nenhum par com desfechos opostos em menos de 24 meses neste tema.</p>"}<p class="nt">Pares do mesmo tema com desfecho oposto; podem ter fatos diferentes. Leia as justificativas antes de usar.</p></div></div>
 <div class="card mt"><h3>O que a diretoria disse nos casos semelhantes</h3>{falas([x for x in itsm if x in decid][::-1] + [x for x in its if x not in itsm][::-1], 6 - min(len([x for x in itsm if x in decid][-6:]), 6) // 2)}</div></section>''')

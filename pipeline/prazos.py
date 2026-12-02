@@ -42,10 +42,13 @@ def duracoes(ag, desde="2018-01-01"):
 
 
 def estatistica(dur, tema=None):
-    xs = sorted(d for d, t, n, ok in dur.values() if ok and n > 1 and (tema is None or t == tema))
+    """Mediana e faixa típica. Durações de 0–1 dia são a mesma sessão (parte 1/parte 2, tarde) ou duplicata de
+    registro e NÃO entram; «n» é o número de processos que entraram, «descartados» os de 0–1 dia."""
+    todos = [d for d, t, n, ok in dur.values() if ok and n > 1 and (tema is None or t == tema)]
+    xs = sorted(d for d in todos if d > 1)
     if len(xs) < 5: return None
     q = statistics.quantiles(xs, n=4)
-    return {"n": len(xs), "mediana": statistics.median(xs), "p25": q[0], "p75": q[2], "max": xs[-1]}
+    return {"n": len(xs), "descartados": len(todos) - len(xs), "mediana": statistics.median(xs), "p25": q[0], "p75": q[2], "max": xs[-1]}
 
 
 def processo(ag, proc):
@@ -61,4 +64,4 @@ if __name__ == "__main__":
     print(f"{ag.upper()}: {len(d)} processos com nº legível desde 2018")
     for t in sorted(por):
         e = estatistica(d, t)
-        if e: print(f"  {t}: n={e['n']} · mediana {e['mediana']:.0f} dias · faixa típica {e['p25']:.0f}–{e['p75']:.0f} dias")
+        if e: print(f"  {t}: n={e['n']} (fora {e['descartados']} de 0–1 dia) · mediana {e['mediana']:.0f} dias · faixa típica {e['p25']:.0f}–{e['p75']:.0f} dias")

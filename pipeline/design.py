@@ -9,6 +9,19 @@ E = html.escape
 AZUL, AZUL2, LILAS, TINTA, CINZA, FIO, NEVOA = "#003B4C", "#0F5468", "#BCCFFF", "#0B1A20", "#6B7780", "#D5DCE0", "#F2F5F7"
 TONS = ["#003B4C", "#2E6475", "#5E8C9A", "#93B3BE", "#C7D6DC", "#E6EDF0"]  # escala monocromática para gráficos
 SETOR_AG = {"antaq": "portos", "antt": "rodovias", "anm": "mineracao", "aneel": "energia", "ana": "agua", "anp": "petroleo_gas"}
+def eh_bloco(i):
+    """Linha de «itens em bloco» / aprovação de ata: não é item de pauta e não entra em contagens."""
+    it, a = str(i["item"] or "").lower(), str(i["assunto"] or "")
+    return bool(re.search(r"bloco|^ata", it) or re.match(r"(Itens (do|de|\d+ a \d+).*bloco|Vota[cç][aã]o em bloco|Aprova[cç][aã]o da ata)", a, re.I))
+
+
+def rotulo_tema(t):
+    """Rótulo de tema com acento (comercializacao → Comercialização)."""
+    from pdf_leve import TEMAS
+    k = t.replace("_", " ").lower()
+    return TEMAS.get(k) or k.capitalize()
+
+
 NOME_AG = {"antaq": "ANTAQ", "antt": "ANTT", "anm": "ANM", "aneel": "ANEEL", "ana": "ANA", "anp": "ANP"}
 
 

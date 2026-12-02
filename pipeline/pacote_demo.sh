@@ -25,7 +25,7 @@ from pypdf import PdfWriter
 P, AG, MES = sys.argv[1:]
 R = sorted(glob.glob(f"{P}/radar_*.pdf"))[-1]
 docs = {"Doc1_diretoria_e_raio_x.pdf": [f"{P}/diretoria_{AG}.pdf", f"{P}/raio_x_processos.pdf"],
-        "Doc2_temas_do_mes.pdf": [f"{P}/temas_mes_{AG}_{MES}.pdf"], "Doc3_agenda_comparativa.pdf": [f"{P}/agenda_comparativa.pdf"],
+        "Doc2_temas_do_mes.pdf": sorted(glob.glob(f"{P}/temas_mes_{AG}_*.pdf"), key=os.path.getmtime)[-1:], "Doc3_agenda_comparativa.pdf": [f"{P}/agenda_comparativa.pdf"],
         "Doc4_radar_e_calendario.pdf": [R], "Boletim_mensal.pdf": [f"{P}/boletim_{AG}_{MES}.pdf"],
         "Alerta_pre_pauta.pdf": sorted(glob.glob(f"{P}/alerta_{AG}_*.pdf"))[-1:]}
 os.makedirs(f"{P}/entrega", exist_ok=True)
