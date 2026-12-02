@@ -26,3 +26,5 @@ Script do workflow: `docs/lotes/analise-lote-aneel.js`. Fila completa de 16/11: 
 | 30/11/2026 | ANP/ANA/ANAC | lote 1 de ~6 | 100 (34 ANP, 33 ANA, 33 ANAC; fila em docs/lotes/fila_anp_ana_anac_2026-11-30.json, mais recentes primeiro) | analise-lote.js | iniciado. Teste (60) aprovado na conferência cega: ANP 100/100/100%, ANA 94/100/94%, ANAC 100/87/100% (relator/resultado/votos) |
 | 30/11/2026 | ANP/ANA/ANAC | lote 2 | 100 (34/33/33) | analise-lote.js | iniciado; lote 1 concluído: 100/100 válidas |
 | 30/11/2026 | ANP/ANA/ANAC | lote 3 | 100 (34/33/33) | analise-lote.js | iniciado; lote 2 concluído 100/100 |
+| 02/12/2026 | ANA | lote final | 44 (as que faltavam) | analise-lote.js | iniciado |
+| 02/12/2026 | ANVISA/ANS/ANATEL | lote de teste | 60 (20 por agência, mais recentes) | analise-lote.js | iniciado; fila completa em `docs/lotes/fila_anvisa_ans_anatel_2026-12-02.json`; depois conferência cega e lotes de 63 |
