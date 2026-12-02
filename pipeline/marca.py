@@ -7,7 +7,7 @@ def _b64(p):
 NERY_B = "docs/marca/grupo_nery/logo_branco.png"; NERY_P = "docs/marca/grupo_nery/logo_preto.png"
 def parceiro_logo(claro=True):
     if "--parceiro" in sys.argv: return _b64(sys.argv[sys.argv.index("--parceiro") + 1])
-    return _b64("docs/marca/circle/logo_circle_branco.png" if claro else "docs/marca/circle/logo_circle_preto.png")
+    return _b64(__import__("os").environ.get("LOGO_PARCEIRO_B", "docs/marca/circle/logo_circle_branco.png") if claro else __import__("os").environ.get("LOGO_PARCEIRO_P", "docs/marca/circle/logo_circle_preto.png"))
 def parceria_html(fundo_escuro=True):
     n = _b64(NERY_B if fundo_escuro else NERY_P)
     return f'<div class="parc"><span>em parceria com</span>{f"<img src={chr(34)}{n}{chr(34)}>" if n else "Grupo Nery"}</div>'

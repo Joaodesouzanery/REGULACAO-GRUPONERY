@@ -66,7 +66,7 @@ base_txt = " ".join(re.sub(r"^\w\)\s*|:.*$", "", t["titulo"]) for t in TEMAS) or
 sim = [x for x in similares.similares(AG, base_txt, 12, "|".join(EMP["aliases"])) if "não lido" not in (x["assunto"] or "")][:6]
 simh = "".join(f'<li><b>{fmtd(s["data"])} · {s["numero"]}ª item {E(str(s["item"]))}</b> {E((s["assunto"] or "")[:120])} — {E(MAN.get(str(s["id"]), {}).get("desfecho") or s["desfecho"])} · relator {E(s["relator"] or "—")} <a href="{s["link"]}">▶</a></li>' for s in sim)
 
-LOGO_P = b64("docs/marca/circle/logo_circle_preto.png"); NERY = b64("docs/marca/grupo_nery/logo_preto.png"); CLI = b64(EMP.get("logo"))
+LOGO_P = b64(__import__("os").environ.get("LOGO_PARCEIRO_P", "docs/marca/circle/logo_circle_preto.png")); NERY = b64("docs/marca/grupo_nery/logo_preto.png"); CLI = b64(EMP.get("logo"))
 pauta_txt = f'<a href="{alvo["pauta"]}">pauta publicada</a>' if alvo.get("itens") else "pauta ainda não publicada — itens abaixo vêm da última reunião e dos temas do cliente"
 H = f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Alerta {NOME}</title><style>
 @page{{size:13.333in 7.5in;margin:0}}body{{margin:0;font-family:Inter,system-ui,sans-serif;color:#0B0B0B}}.pg{{width:13.333in;height:7.5in;padding:.4in .55in;box-sizing:border-box;position:relative;overflow:hidden}}

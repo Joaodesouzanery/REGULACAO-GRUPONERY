@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import previsao, mapa_tema, prazos, retiradas, design as d
 from desfecho import desfecho_item
 E = d.E; HOJE = datetime.date.today(); H = HOJE.isoformat()
-CFG = json.load(open(f"data/radar/{sys.argv[1]}.json")); d.MARCA = CFG.get("marca", "nery")
+CFG = json.load(open(sys.argv[1] if sys.argv[1].endswith(".json") else f"data/radar/{sys.argv[1]}.json"))  # aceita caminho de config (ex.: demo em clientes/); d.MARCA = CFG.get("marca", "nery")
 fmtd = lambda s: datetime.date.fromisoformat(str(s)[:10]).strftime("%d/%m/%Y") if s and len(str(s)) >= 10 else (s or "—")
 ld = lambda p, x: json.load(open(p)) if os.path.exists(p) else x
 Dd = lambda ag: "data" if ag == "antt" else f"data/{ag}"
@@ -83,7 +83,7 @@ for ag in CFG["agencias"]:
 MD += (["**Alertas:**"] + [f"- {a}" for a in ALERTAS]) if ALERTAS else ["Sem novidade que exija ação nesta semana."]
 MD += ["", "PDF anexo. Fatos com fonte (pautas, reuniões gravadas, Diário Oficial); legenda automática pode errar nomes e números."]
 if "--novidades" in sys.argv and not ALERTAS: print("sem novidades"); sys.exit(3)
-out = f"clientes/{sys.argv[1]}/radar"; os.makedirs(out, exist_ok=True)
+out = sys.argv[sys.argv.index("--saida") + 1] if "--saida" in sys.argv else f"clientes/{sys.argv[1]}/radar"; os.makedirs(out, exist_ok=True)
 pdf = d.documento(BLOCOS, f"Radar · {CFG['nome']}", f"{out}/radar_{H}")
 open(f"{out}/radar_{H}.md", "w").write("\n".join(MD) + "\n")
 print("\n".join(MD)); print(pdf)

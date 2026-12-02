@@ -1,6 +1,6 @@
 """PDF «Diretoria» de uma agência: quadro atual (foto, formação, minibio, mandato) + comparador (cada página = 1 pergunta
 com TODOS os diretores lado a lado) + lote de superintendentes + cobertura. Só PDF (16:9, identidade Circle).
-Uso: python3 pipeline/relatorio_diretoria.py <antt|anm|antaq> [saida_dir] [--perguntas arquivo.json]
+Uso: python3 pipeline/relatorio_diretoria.py <antt|anm|antaq|aneel> [saida_dir] [--perguntas arquivo.json]
 perguntas.json (opcional): [{"titulo": "...", "tema": "concessoes_rodoviarias"|null, "metrica": "relata|diverge|desfecho|tema"}]"""
 import sys, os, re, json, html, base64, sqlite3, datetime, subprocess, collections, unicodedata
 sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
@@ -15,8 +15,8 @@ OUT = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith("--") else
 MIOLO = "--miolo" in sys.argv  # só quadro + comparador + superintendentes, sem capa/fim/paginação (para encaixar no relatório de 10 perguntas)
 os.makedirs(OUT, exist_ok=True)
 D = "data" if AG == "antt" else f"data/{AG}"
-NOME = {"antt": "ANTT", "anm": "ANM", "antaq": "ANTAQ"}[AG]
-SET = {"antt": "rodovias", "anm": "mineracao", "antaq": "portos"}[AG]
+NOME = {"antt": "ANTT", "anm": "ANM", "antaq": "ANTAQ", "aneel": "ANEEL"}.get(AG, AG.upper())
+SET = {"antt": "rodovias", "anm": "mineracao", "antaq": "portos", "aneel": "energia"}.get(AG, "energia")
 E = html.escape
 HOJE = datetime.date.today()
 ld = lambda p, d: json.load(open(p)) if os.path.exists(p) else d
@@ -82,7 +82,7 @@ PERG = PERG or [
 ] + [{"titulo": f"Em «{t.replace('_', ' ')}», como cada diretor vota?", "tema": t, "metrica": "tema"} for t in temas_top]
 if MIOLO and "--perguntas" not in sys.argv: PERG = PERG[:2]  # no relatório de 10 perguntas: quem relata + quem diverge
 ST = {d: stats(d) for d in board}
-LOGO = b64("docs/marca/circle/logo_circle_branco.png").replace("jpeg", "png"); LOGO_P = b64("docs/marca/circle/logo_circle_preto.png").replace("jpeg", "png")
+LOGO = b64(__import__("os").environ.get("LOGO_PARCEIRO_B", "docs/marca/circle/logo_circle_branco.png")).replace("jpeg", "png"); LOGO_P = b64(__import__("os").environ.get("LOGO_PARCEIRO_P", "docs/marca/circle/logo_circle_preto.png")).replace("jpeg", "png")
 REC = "docs/marca/setores/recortes"
 S = []
 S.append(f'''<section class="pg capa" style="background-image:url({b64(f"{REC}/{SET}_capa.jpg")})"><div class="veu"></div><div class="cartao">{f'<img class="logo" src="{LOGO}">' if LOGO else ''}

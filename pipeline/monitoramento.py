@@ -24,7 +24,7 @@ fmtd = lambda s: datetime.date.fromisoformat(str(s)[:10]).strftime("%d/%m/%Y") i
 c = previsao.conn(AG)
 des = lambda iid: (MAN.get(str(iid)) or {}).get("desfecho") or desfecho_item(c, iid)
 CORES = {"favorável": dz.TONS[0], "parcial": dz.TONS[2], "neutro": dz.TONS[4], "desfavorável": dz.TINTA, "pendente": dz.LILAS}
-LOGO_B, LOGO_P = b64("docs/marca/circle/logo_circle_branco.png"), b64("docs/marca/circle/logo_circle_preto.png")
+LOGO_B, LOGO_P = b64(__import__("os").environ.get("LOGO_PARCEIRO_B", "docs/marca/circle/logo_circle_branco.png")), b64(__import__("os").environ.get("LOGO_PARCEIRO_P", "docs/marca/circle/logo_circle_preto.png"))
 NERY_B, CLI, FOTO = b64("docs/marca/grupo_nery/logo_branco.png"), b64(EMP.get("logo")), b64(EMP.get("foto_capa"))
 nome_curto = EMP["nome"].split("(")[0].strip()
 cal = [x for x in ld(f"{D}/calendario.json", []) if x["data"] >= HOJE.isoformat()][:3]
@@ -33,7 +33,7 @@ S = []
 
 def top(n, t):
     return (f'<header class="hd"><span class="num">{n:02d}</span><span>{E(NOME)} · {E(t)}</span><span class="sp"></span>'
-            + (f'<img src="{CLI}" class="hcli"></header><div class="tpe"><img src="{dz.img("circle_p")}" class="pc"><span>em parceria com</span><img src="{dz.img("nery_a")}" class="pn"></div>' if CLI else f'<img src="{dz.img("circle_p")}" class="hcp"><img src="{dz.img("nery_a")}" class="hl"></header>'))
+            + (f'<img src="{CLI}" class="hcli"></header><div class="tpe"><img src="{dz.img(dz.MARCA + "_p")}" class="pc"><span>em parceria com</span><img src="{dz.img("nery_a")}" class="pn"></div>' if CLI else f'<img src="{dz.img(dz.MARCA + "_p")}" class="hcp"><img src="{dz.img("nery_a")}" class="hl"></header>'))
 
 
 KIT = dz.kit(EMP.get("setor") or dz.SETOR_AG.get(AG, "portos")); FOTOP = EMP.get("foto_capa") or KIT["capa"]; FOCO = EMP.get("foco", "50% 55%")

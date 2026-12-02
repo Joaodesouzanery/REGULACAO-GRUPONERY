@@ -67,7 +67,7 @@ def kit(setor):
     return {"capa": capa, "divisores": divs, "icone": s.get("icone"), "foco": s.get("foco", {})}
 
 
-MARCA = "circle"  # parceiro na capa/cabeçalho: "iris", "circle" ou "nery" (só Grupo Nery). Perguntar ao usuário antes de cada documento.
+MARCA = os.environ.get("MARCA_PARCEIRO", "circle")  # parceiro na capa/cabeçalho: "iris", "circle" ou "nery" (só Grupo Nery). Perguntar ao usuário antes de cada documento.
 MARCAS = {"iris_b": "docs/marca/iris/logo_iris_branco.png", "iris_p": "docs/marca/iris/logo_iris_azul.png", "circle_b": "docs/marca/circle/logo_circle_branco.png", "circle_p": "docs/marca/circle/logo_circle_preto.png",
           "nery_b": "docs/marca/grupo_nery/logo_branco.png", "nery_a": "docs/marca/grupo_nery/logo_azul.png", "simbolo": "docs/marca/grupo_nery/simbolo_lilas.png"}
 _cache = {}

@@ -65,7 +65,7 @@ vids = c.execute("select id, titulo, tipo from videos where data between ? and ?
 todos = {x for (x,) in c.execute("select video_id from reunioes")}
 sem = [v for v in vids if v["tipo"] == "diretoria" and v["id"] not in todos]
 
-LOGO = b64("docs/marca/circle/logo_circle_branco.png", "png"); LOGO_P = b64("docs/marca/circle/logo_circle_preto.png", "png")
+LOGO = b64(__import__("os").environ.get("LOGO_PARCEIRO_B", "docs/marca/circle/logo_circle_branco.png"), "png"); LOGO_P = b64(__import__("os").environ.get("LOGO_PARCEIRO_P", "docs/marca/circle/logo_circle_preto.png"), "png")
 REC = "docs/marca/setores/recortes"
 top = lambda n, t: f'<header class="top"><span class="num">{n:02d}</span><span>{E(t)} · {NOME} · {MESN}</span>{f"<img src={LOGO_P} class=logo-p>" if LOGO_P else ""}</header>'
 S = []
