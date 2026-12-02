@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **50** · sem /diretoria: 1; sem /audiencia: 1; 2109/diretoria: 1; 2020/diretoria: 2; 2019/diretoria: 2; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
+Total: **49** · sem /audiencia: 1; 2109/diretoria: 1; 2020/diretoria: 2; 2019/diretoria: 2; 2017/workshop: 2; 2017/diretoria: 23; 2017/audiencia: 1; 2016/diretoria: 15; 2016/audiencia: 2
 
 - 2109-12-02 · diretoria · 520ª Reunião da Diretoria Colegiada - 02/12/2109 · https://www.youtube.com/watch?v=zL7CWqK8-YI · **legenda desativada/inexistente no YouTube**
 - 2020-09-18 · diretoria · 17a Reuniao Extraordinaria da Diretoria Colegiada resumo 02 · https://www.youtube.com/watch?v=9R7cbJ_tsLU · **transcrição sem fala útil (1440 caracteres; só música/ruído)**
@@ -53,4 +53,3 @@ Total: **50** · sem /diretoria: 1; sem /audiencia: 1; 2109/diretoria: 1; 2020/d
 - 2016-05-04 · diretoria · 443ª Reunião da Diretoria Colegiada da ANS - 04/05/16 · https://www.youtube.com/watch?v=P63r0PSKrtk · **ainda não baixado (rodar a coleta no Mac)**
 - 2016-04-20 · diretoria · 442ª Reunião da Diretoria Colegiada da ANS - 20/04/16 · https://www.youtube.com/watch?v=Ddf5h4-kEsU · **ainda não baixado (rodar a coleta no Mac)**
 - s/data · audiencia · Audiência Pública nº 72 · https://www.youtube.com/watch?v=Gk7ElK9Xi1E · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · 593ª DICOL · https://www.youtube.com/watch?v=InsWVteGaxM · **ainda não baixado (rodar a coleta no Mac)**

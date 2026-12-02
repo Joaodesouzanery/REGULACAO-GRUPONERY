@@ -4,7 +4,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
-| sem data | diretoria | 1 | 0 | 0 |
+| sem data | diretoria | 1 | 1 | 0 |
 | sem data | audiencia | 1 | 0 | 0 |
 | 2109 | diretoria | 2 | 1 | 0 |
 | 2026 | workshop | 3 | 3 | 0 |
@@ -227,5 +227,6 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-03-16 · 482ª Reunião de Diretoria Colegiada - 16/03/2018 · `fYHlsE3Vx7c`
 - 2018-02-27 · 481ª Reunião de Diretoria Colegiada - 27/02/2018 · `DkLpOZmFHOk`
 - 2018-02-02 · 480ª Reunião de Diretoria Colegiada - 02/02/2018 · `mb7P1wBbKXM`
+-  · 593ª DICOL · `InsWVteGaxM`
 
 Vídeos sem legenda registrados: 3 (ver `data/sem_legenda.jsonl`).
