@@ -84,6 +84,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `prospects_painel.py` | Painel de prospecção otimizado: documentos/comercial/prospects_painel.xlsx Junta prospects.csv + prospects_contatos.xlsx e calcula PRIORIDADE com dado da base: itens na diretoria nos últimos 24 meses… |
 | `radar.py` | Radar de Previsibilidade Regulatória — monitoramento contínuo de um cliente (1–2 páginas + resumo para e-mail). Quatro sinais + agenda, só FATOS com fonte (skill previsibilidade-regulatoria): 0.… |
 | `raio_x.py` | Atalho: python3 pipeline/raio_x.py clientes/<x>/<pasta> (= pipeline/monitoramento.py <pasta> raio_x) |
+| `recorte_entidade.py` | Recorte por entidade para os documentos do pacote (raio-X, agenda, temas do mês, radar, alerta), com a mesma regra do dossie_entidade.py: entidade no INTERESSADO (ou, sem interessado, no assunto),… |
 | `relatorio.py` | Relatório da consultoria (PDF, identidade Grupo Nery) a partir de uma pasta de semana do cliente. Uso: python3 pipeline/relatorio.py clientes/<cliente>/<AAAA-semNN> [--titulo "..."] [--agencia antt]… |
 | `relatorio_agencia.py` | Relatório de apresentação de uma agência (PDF Grupo Nery), montado da base. Uso: python3 pipeline/relatorio_agencia.py antt/anm Gera agencias/<ag>/apresentacao/{perguntas.md, respostas/,… |
 | `relatorio_diretoria.py` | PDF «Diretoria» de uma agência: quadro atual (foto, formação, minibio, mandato) + comparador (cada página = 1 pergunta com TODOS os diretores lado a lado) + lote de superintendentes + cobertura. Só… |

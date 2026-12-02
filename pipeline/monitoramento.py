@@ -7,7 +7,7 @@ Dados do cliente (opcional, fora do git): <pasta>/processos.json
 Sem processos.json: usa os processos que já passaram pela diretoria e marca «etapa no SEI: a informar»."""
 import sys, os, re, json, html, base64, datetime, subprocess, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import design as dz, previsao, mapa_tema, similares, prazos
+import design as dz, previsao, mapa_tema, similares, prazos, recorte_entidade as RE_
 from desfecho import desfecho_item
 from pdf_leve import leve_html, leve_pdf
 
@@ -76,7 +76,7 @@ def semelhantes(lst, n=3):
 
 
 # processos do cliente
-its = [i for i in previsao.itens_empresa(c, EMP["aliases"]) if i["data"] >= "2018-01-01"]
+its = RE_.itens(c, EMP, "2018-01-01")  # mesma regra do dossie_entidade.py (entidade no interessado, tema, exclusões, sem duplicatas)
 PJ = {prazos.chave(x["processo"]): x for x in ld(f"{P}/processos.json", []) if prazos.chave(x.get("processo"))}
 ALI = MAN.get("_processos_alias", {})  # números lidos de forma diferente pela legenda → mesmo processo
 ITEM_PROC = MAN.get("_item_processo", {})
@@ -97,18 +97,20 @@ if MODO == "raio_x":
         if re.match(r"\s*((pedido de |renovação de |renovacao de )?vista|vista renovada|convertido.*dilig)", r): return "com vista"
         return "decidido"
     procs = sorted(grupos.items(), key=lambda kv: (kv[1][-1]["data"] if kv[1] else "9999"), reverse=True)
+    if EMP.get("limite_raio_x"): procs = procs[:int(EMP["limite_raio_x"])]  # pacote Ouro: só os N processos mais recentes da entidade
     ativos = [kv for kv in procs if status(kv[1]) != "decidido"]
     capa("Raio-X dos Processos", "status, linha do tempo e prazo de cada processo", ["1 · Visão geral", "2 · Mapeamento do processo", "3 · Inteligência de prazo", "8 · Visão do cliente"],
-         [(len(procs), "processos monitorados"), (len(ativos), "em aberto (vista, retirado ou em instrução)"), (sum(1 for k in grupos if k in PJ), "com etapa do SEI informada"), (len(cal), "próximas reuniões oficiais")])
+         [(len(procs), f"processos monitorados (os {len(procs)} mais recentes)" if EMP.get("limite_raio_x") else "processos monitorados"), (len(ativos), "em aberto (vista, retirado ou em instrução)"), (sum(1 for k in grupos if k in PJ), "com etapa do SEI informada"), (len(cal), "próximas reuniões oficiais")])
     # visão geral
-    linhas = ""
-    for k, lst in procs[:11]:
-        st = status(lst); u = lst[-1] if lst else None; pj = PJ.get(k, {})
-        d = DUR.get(k); tema = d[1] if d else (pj.get("tema") or "—")
-        linhas += (f'<tr><td><span class="st st-{st.split()[0]}">{E(st)}</span></td><td class="pn">{E(k)}</td><td>{E(pj.get("titulo") or (u["assunto"] if u else ""))}</td>'
-                   f'<td>{E(pj.get("area") or (u["relator"] if u else "") or "—")}</td><td>{E(pj.get("etapa_sei") or "a informar")}</td><td>{fmtd(u["data"]) if u else "—"}</td></tr>')
-    S.append(f'''<section class="pg">{top(1, "Visão geral")}<h2>Processos da empresa: onde cada um está</h2><div class="card"><table class="tb"><tr><th>Status</th><th>Processo</th><th>Assunto</th><th>Responsável (relator / área)</th><th>Etapa no SEI</th><th>Última sessão</th></tr>{linhas}</table>
-<p class="nt">Status pela última sessão da diretoria. Etapa no SEI e área técnica: disponíveis na versão contratada. Nº do processo vem da legenda; conferir no SEI.</p></div></section>''')
+    for pg0 in range(0, min(len(procs), 15) or 1, 8):  # 8 processos por página (até 15 no pacote Ouro)
+        linhas = ""
+        for k, lst in procs[pg0:pg0 + 8]:
+            st = status(lst); u = lst[-1] if lst else None; pj = PJ.get(k, {})
+            d = DUR.get(k); tema = d[1] if d else (pj.get("tema") or "—")
+            linhas += (f'<tr><td><span class="st st-{st.split()[0]}">{E(st)}</span></td><td class="pn">{E(k)}</td><td>{E(pj.get("titulo") or (u["assunto"] if u else ""))}</td>'
+                       f'<td>{E(pj.get("area") or (u["relator"] if u else "") or "—")}</td><td>{E(pj.get("etapa_sei") or "a informar")}</td><td>{fmtd(u["data"]) if u else "—"}</td></tr>')
+        S.append(f'''<section class="pg">{top(1, "Visão geral")}<h2>Processos da empresa: onde cada um está{" (continuação)" if pg0 else ""}</h2><div class="card"><table class="tb"><tr><th>Status</th><th>Processo</th><th>Assunto</th><th>Responsável (relator / área)</th><th>Etapa no SEI</th><th>Última sessão</th></tr>{linhas}</table>
+    <p class="nt">Status pela última sessão da diretoria. Etapa no SEI e área técnica: disponíveis na versão contratada. Nº do processo vem da legenda; conferir no SEI.</p></div></section>''')
     # mapeamento: linha do tempo dos processos em aberto + 3 mais recentes
     foco = (ativos + [kv for kv in procs if kv not in ativos])[:3]
     for n, (k, lst) in enumerate(foco, 2):
@@ -151,8 +153,7 @@ else:
     pautas = {str(x.get("reuniao")): x for x in (ld(f, {}) for f in __import__("glob").glob(f"{D}/pautas/*.json"))}
     ag_h = "".join(f'<tr><td><b>{x["reuniao"]}ª</b></td><td>{fmtd(x["data"])}</td><td>{E(x.get("formato", ""))}</td><td>{("<a href=" + chr(34) + pautas[x["reuniao"]]["pauta"] + chr(34) + ">pauta publicada</a>") if pautas.get(x["reuniao"], {}).get("itens") else "pauta a publicar"}</td><td>{"sem transmissão; resultado em ata" if x.get("formato") == "virtual" else "transmitida (link no minuto no dia seguinte)"}</td></tr>' for x in cal)
     ult = c.execute("select id, numero, data, video_id from reunioes order by data desc limit 1").fetchone()
-    RX = re.compile("|".join(map(re.escape, EMP["aliases"])), re.I)
-    res = "".join(f'<li><b>Item {E(str(i["item"]))}</b> {E((i["assunto"] or "")[:110])}: <i>{E((i["resultado"] or "")[:70])}</i> <a href="{mapa_tema.link(ult["video_id"], i["ts"])}">▶</a></li>' for i in c.execute("select * from itens where reuniao_id=?", (ult["id"],)) if RX.search(f"{i['interessado'] or ''} {i['assunto'] or ''}") or str(i["item"]) in map(str, EMP.get("itens_acompanhar", [])))
+    res = "".join(f'<li><b>Item {E(str(i["item"]))}</b> {E((i["assunto"] or "")[:110])}: <i>{E((i["resultado"] or "")[:70])}</i> <a href="{mapa_tema.link(ult["video_id"], i["ts"])}">▶</a></li>' for i in RE_.dedup([dict(x, data=ult["data"]) for x in c.execute("select * from itens where reuniao_id=?", (ult["id"],))]) if RE_.da_entidade(EMP, i["interessado"], i["assunto"], i["resumo"]) or str(i["item"]) in map(str, EMP.get("itens_acompanhar", [])))
     S.append(f'''<section class="pg">{top(1, "Agenda regulatória")}<h2>Próximas reuniões e resultado da última</h2><div class="g2"><div class="card"><h3>Calendário oficial</h3><table class="tb"><tr><th>Reunião</th><th>Data</th><th>Formato</th><th>Pauta</th><th>Resultado</th></tr>{ag_h}</table>
 <p class="nt">Calendário aprovado pela diretoria (fonte oficial em data/{AG}/calendario.json). O alerta pré-pauta sai quando a pauta é publicada.</p></div>
 <div class="card"><h3>Resultado da {ult["numero"]}ª reunião ({fmtd(ult["data"])}) para a empresa</h3><ul class="lst">{res or "<li>Nenhum item da empresa.</li>"}</ul></div></div>
@@ -161,6 +162,8 @@ else:
     n = 1
     for tc in temas:
         n += 1; m = mapa_tema.mapear(AG, tc["regex"], TRES); itsm = m["itens"]
+        if EMP.get("regex_entidade"):  # recorte por entidade: só casos do tema em que a entidade é parte
+            _ids = {i["id"] for i in its}; itsm = RE_.dedup([i for i in itsm if i["id"] in _ids])
         decid = [i for i in itsm if des(i["id"]) != "pendente" and not re.match(r"\s*(retirad|(pedido de )?vista|vista renovada)", (i["resultado"] or "").lower())]
         ndiv = sum(1 for i in decid if c.execute("select 1 from votos where item_id=? and categoria in ('vencido','revisor_diverge')", (i["id"],)).fetchone())
         unan = 100 * (len(decid) - ndiv) / max(len(decid), 1); m["unanimes"] = len(decid) - ndiv; m_dec = len(decid); m_pend = len(itsm) - len(decid)

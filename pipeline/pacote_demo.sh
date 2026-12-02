@@ -15,7 +15,7 @@ fi
 python3 pipeline/relatorio_diretoria.py "$AG" "$P"
 python3 pipeline/monitoramento.py "$P" raio_x
 python3 pipeline/monitoramento.py "$P" agenda
-python3 pipeline/temas_mes.py "$AG" "$MES" "$P" --marca "$MARCA" ${LOGO:+--logo "$LOGO"}
+python3 pipeline/temas_mes.py "$AG" "$MES" "$P" --marca "$MARCA" ${LOGO:+--logo "$LOGO"} --empresa "$P/empresa.json"
 python3 pipeline/radar.py "$P/radar.json" --saida "$P" >/dev/null
 python3 pipeline/boletim.py "$AG" "$MES" "$P"
 python3 pipeline/alerta_pauta.py "$P" --agencia "$AG" || echo "alerta: sem pauta; ver modelo"
