@@ -1,0 +1,86 @@
+{
+  "meta": {"video_id": "Fw4mE4I15HQ", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "15", "data": "2019-08-27", "formato": "presencial",
+    "presidente_da_sessao": "Botelho (Diretor-Presidente, inferido por mandatos.json)",
+    "diretores_presentes": ["Botelho", "Ricardo Bezerra", "Juliano Noman"],
+    "ausentes": [],
+    "observacoes": ["15ª Reunião Deliberativa da Diretoria; aberta às 15h37 e encerrada às 16h19 de 27/08/2019.", "Aprovada a ata da 14ª reunião (13/08/2019).", "4 itens de pauta e 1 extrapauta (autorização de funcionamento da Get Smart)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:51",
+      "processo": "00058.500830/2017", "interessado": "SRA (regulação econômica de aeroportos)",
+      "assunto": "Resolução que revoga e substitui a Resolução 355/2015: procedimentos e taxas de desconto dos fluxos de caixa marginais em revisões extraordinárias de contratos de concessão aeroportuária",
+      "tema": ["aeroportos / concessões", "revisão extraordinária", "regulação normativa (resolução)"],
+      "relator": "Ricardo Bezerra", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Novo ato normativo: conceito de alteração relevante, preclusão administrativa após cinco anos (como no TCU), prazo recursal de 10 dias para todos os regulados.",
+      "votos": [
+        {"diretor": "Ricardo Bezerra", "voto": "relator, aprova a resolução", "ts": "0:06:35", "justificativa": "qualidade regulatória da proposta da SRA após audiência pública e ajustes do relator", "confianca": "alta"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:07:10", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "0:07:12", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:07:20",
+      "processo": "00058.021765/2019", "interessado": "Superintendência de fiscalização / ANAC",
+      "assunto": "Alteração da Resolução 472/2018 (sanções pecuniárias específicas para transporte aéreo clandestino, TACA, e manutenção aeronáutica clandestina, MACA); submissão à audiência pública por 45 dias",
+      "tema": ["fiscalização e sanções", "segurança operacional", "regulação normativa (audiência pública)"],
+      "relator": "Ricardo Bezerra", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Multas atuais incompatíveis com a gravidade e a vantagem auferida; proposta alinhada ao PL 3635/2019 que criminaliza o transporte aéreo irregular; ajustes nos títulos das tabelas de infrações.",
+      "votos": [
+        {"diretor": "Ricardo Bezerra", "voto": "relator, aprova envio à audiência pública por 45 dias", "ts": "0:13:53", "justificativa": "corroem a segurança operacional; sanções vigentes baixas", "confianca": "alta"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator, com proposta", "ts": "0:14:20", "justificativa": "propõe que, retornando com as contribuições, o processo não suba à diretoria sem passar antes pelas áreas; relator aceita", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "0:14:27", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:15:00",
+      "processo": "00058.103027/2014", "interessado": "Concessionária do Aeroporto Internacional de Guarulhos (GRU Airport)",
+      "assunto": "Recurso administrativo contra decisão de não instaurar novo processo de revisão extraordinária (complementação de pedido protocolada em 14/01/2019); sustentação oral",
+      "tema": ["aeroportos / concessões", "revisão extraordinária", "recursos administrativos"],
+      "relator": "Ricardo Bezerra", "resultado": "recurso não conhecido (intempestividade), por unanimidade",
+      "resumo_voto": "Decisão sobre o primeiro pedido transitou em julgado administrativamente (ciência em 10/12/2018, sem recurso); complementação protocolada fora do prazo; concessionária pode apresentar novo pedido observando contrato e a nova norma.",
+      "votos": [
+        {"diretor": "Ricardo Bezerra", "voto": "relator, não conhece do recurso", "ts": "0:24:45", "justificativa": "intempestividade; mantém decisão da nota técnica 22/2019 SRA", "confianca": "alta"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator, não conhece", "ts": "0:26:00", "justificativa": "intempestividade", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha, não conhece em razão da intempestividade", "ts": "0:26:05", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:26:11",
+      "processo": "00058.092399/2016", "interessado": "Concessionária do Aeroporto Rio de Janeiro S.A. (Galeão)",
+      "assunto": "Recurso contra decisão que aplicou penalidade por auto de infração 004183/2016 (acesso de veículos ao meio-fio de desembarque, cláusula do contrato 001/ANAC/2014-SBGL)",
+      "tema": ["aeroportos / concessões", "fiscalização e sanções", "recursos administrativos"],
+      "relator": "Ricardo Bezerra", "resultado": "recurso provido; auto de infração anulado",
+      "resumo_voto": "Ofício 223/2015 impreciso sobre a determinação (retirada de placas de acesso restrito); vício insanável do objeto do auto; pouquíssimas reclamações de usuários; não foi possível identificar o descumprimento.",
+      "votos": [
+        {"diretor": "Ricardo Bezerra", "voto": "relator, conhece e dá provimento, anulando o auto", "ts": "0:34:00", "justificativa": "imprecisão do ofício e ausência de descumprimento identificável", "confianca": "alta"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator (cogitou pedir vista, acaba acompanhando)", "ts": "0:36:55", "justificativa": "questionou a procuradoria e o refazimento do auto; disse que pediria vista mas acompanha", "confianca": "baixa"},
+        {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "0:37:00", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "E1", "ts": "0:37:22",
+      "processo": "(extrapauta)", "interessado": "Get Smart (empresa argentina, subsidiária da chilena; fundo Indigo Partners)",
+      "assunto": "Extrapauta: autorização de funcionamento da Get Smart para operar transporte aéreo regular no Brasil (low cost)",
+      "tema": ["empresas aéreas", "abertura de mercado / capital estrangeiro"],
+      "relator": "Botelho", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Pedido com urgência para não esperar nova reunião em cerca de 15 dias; área técnica (SAS) apresentou o parecer; documentação em ordem; será a quarta low cost no Brasil.",
+      "votos": [
+        {"diretor": "Botelho", "voto": "propõe o item extrapauta e aprova", "ts": "0:42:00", "justificativa": "urgência e benefício à sociedade com mais competição", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "aprova", "ts": "0:41:50", "justificativa": "parabeniza a área; abrir mercado a novas empresas torna o setor mais competitivo", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "aprova", "ts": "0:41:55", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: abertura diz «27 de agosto 2014» (erro; é 2019); processos e números podem estar errados.",
+    "Falantes não identificados na legenda: Botelho inferido como Diretor-Presidente (mandatos.json, fim em 19/03/2020) e Noman como o diretor que vota logo após o relator; atribuição com confiança media/baixa.",
+    "Ricardo Fenelon saiu em ago/2019; não aparece na sessão. Três diretores presentes pelo que se infere do texto.",
+    "Item 4: o diretor que fala em pedir vista e depois acompanha não é identificado com certeza (atribuído a Noman).",
+    "Item extrapauta: ordem e autoria dos votos de aprovação incertas; minutos de votos de seguidores aproximados.",
+    "Item 3: sustentação oral de Eduardo Stein Silva Souza (GRU Airport), cerca de 15 minutos."
+  ]
+}

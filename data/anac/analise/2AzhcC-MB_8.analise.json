@@ -1,0 +1,144 @@
+{
+  "meta": {"video_id": "2AzhcC-MB_8", "fonte": "legenda automática do YouTube (sem marcação de falantes confiável); ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "7", "data": "2018-04-03", "formato": "presencial",
+    "presidente_da_sessao": "Botelho (Diretor-Presidente; inferido por mandatos.json)",
+    "diretores_presentes": ["Botelho", "Ricardo Bezerra", "Hélio Paes", "Juliano Noman", "Ricardo Fenelon"],
+    "ausentes": [],
+    "observacoes": ["Aberta às 15h09 e encerrada às 17h07; 7ª reunião deliberativa de 2018.", "9 itens: 6 deliberados (1, 2, 3, 5, 8, 9) e 3 retirados de pauta (Brasília, Guarulhos áreas ocupadas, Guarulhos edifício SCI).", "Sustentações orais de concessionárias em quatro itens (Galeão, Brasília, Guarulhos x3)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:00",
+      "processo": "legenda: 60 865 02 79 2/2009-03 e 608 6000 5 640/2009-54 (números incertos)", "interessado": "Pessoa física (piloto; nome incerto na legenda, algo como Bertoldo Luiz Pereira Júnior)",
+      "assunto": "Pedido de revisão de decisão de julgamento de autos de infração (operação por piloto com habilitação técnica vencida, art. 302 do CBA); dois processos analisados em conjunto",
+      "tema": ["fiscalização e sanções", "revisão de processo sancionador"],
+      "relator": "Ricardo Bezerra", "resultado": "pedido de revisão não acolhido; decisões de primeira instância mantidas",
+      "resumo_voto": "Recursos foram intempestivos e créditos inscritos em dívida ativa, com execução fiscal em curso. Sem fato novo nem relevante (declaração de empresa sem qualificação do subscritor, conta de telefone de período posterior). Mérito já discutido no Judiciário; princípios da eficiência e da segurança jurídica.",
+      "votos": [
+        {"diretor": "Ricardo Bezerra", "voto": "relator, não acolhe os pedidos de revisão", "ts": "0:12:00", "justificativa": "ausência de fato novo e relevante (art. 65 da Lei 9.784/99); mérito já levado ao Judiciário", "confianca": "alta"},
+        {"diretor": "Hélio Paes", "voto": "acompanha o relator, com consideração própria", "ts": "0:12:30", "justificativa": "indefere no mérito por conta do atraso na entrada processual do processo na agência", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:12:50", "confianca": "baixa"},
+        {"diretor": "Ricardo Fenelon", "voto": "acompanha o relator", "ts": "0:12:50", "confianca": "baixa"},
+        {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "0:12:56", "justificativa": "presidente da sessão; voto inferido pela proclamação de aprovação (legenda diz «aprovado pela maioria presente»)", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:13:41",
+      "processo": "legenda: 001 06 50 35 734/2015-12 (número incerto)", "interessado": "Superintendência de Padrões Operacionais (área técnica)",
+      "assunto": "Proposta de emenda aos RBAC 175, 121 e 135 (transporte de artigos perigosos em aeronaves); submissão a audiência pública por 30 dias",
+      "tema": ["regulação normativa", "audiência pública", "segurança operacional", "artigos perigosos"],
+      "relator": "Ricardo Bezerra", "resultado": "aprovado por unanimidade (audiência pública de 30 dias)",
+      "resumo_voto": "Proposta baseada nos Anexos 6 e 18 da Convenção de Chicago e no Doc 9284 da OACI; complementa o RBAC 175 e dá submissão a audiência pública de 30 dias.",
+      "votos": [
+        {"diretor": "Ricardo Bezerra", "voto": "relator, aprova", "ts": "0:16:50", "justificativa": "normas da OACI sobre artigos perigosos; necessidade de ouvir a sociedade", "confianca": "alta"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:17:21", "confianca": "media"},
+        {"diretor": "Hélio Paes", "voto": "acompanha o relator", "ts": "0:17:25", "confianca": "media"},
+        {"diretor": "Ricardo Fenelon", "voto": "acompanha o relator", "ts": "0:17:30", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "0:17:35", "justificativa": "voto inferido pela proclamação de aprovação por todos os presentes", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:17:40",
+      "processo": "legenda: 10 00 58 5 647 94/2017-30 (número incerto)", "interessado": "Concessionária Aeroporto Rio de Janeiro S.A. (RIOgaleão)",
+      "assunto": "Recurso administrativo contra indeferimento de revisão extraordinária por passivos ambientais (posto avançado de combate a incêndio, descomissionamento de incinerador, central diesel de emergência); cerca de R$ 4 milhões; sustentação oral da concessionária",
+      "tema": ["aeroportos concessões", "reequilíbrio econômico-financeiro", "passivo ambiental", "recurso administrativo", "aeroporto do Galeão (Rio de Janeiro)", "sustentação oral"],
+      "relator": "Ricardo Fenelon", "resultado": "recurso conhecido e não provido; decisão da SRA mantida; aprovado por todos os presentes",
+      "resumo_voto": "Edital (itens 1.16 e 1.33) atribui às proponentes a análise direta das condições do aeroporto; estimativas do EVTEA não vinculam; matriz de risco não se rediscute; passivos constavam do EVTEA e foram assumidos pela concessionária (cláusula 5.2.3 do contrato). Procuradoria opinou pela regularidade. Concessionária sustentou que passivos eram desconhecidos e alocados ao poder concedente (cláusulas 5.2.1.15).",
+      "votos": [
+        {"diretor": "Ricardo Fenelon", "voto": "relator, nega provimento", "ts": "0:40:10", "justificativa": "argumentos não trazem fato novo; passivos constavam do EVTEA; risco assumido voluntariamente pela concessionária; matriz de risco pactuada", "confianca": "alta"},
+        {"diretor": "Hélio Paes", "voto": "acompanha o relator, com observação", "ts": "0:40:30", "justificativa": "todos os concorrentes tiveram os mesmos prazos para averiguar riscos; R$ 4 milhões devem estar embutidos nos cerca de R$ 19 bilhões da concessão de 25 anos", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "0:40:57", "confianca": "baixa"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:40:57", "confianca": "baixa"},
+        {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "0:41:05", "justificativa": "voto inferido pela proclamação de aprovação por todos os presentes", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:41:10",
+      "processo": "legenda: 10 00 58 07 07 34/2014-02 (número incerto)", "interessado": "Concessionária do Aeroporto Internacional de Brasília (Infraero / Inframérica citadas na legenda)",
+      "assunto": "Recurso administrativo contra penalidade de advertência por não encaminhamento do cronograma de pesquisa de satisfação de passageiros (junho e julho de 2013); sustentação oral da concessionária",
+      "tema": ["aeroportos concessões", "fiscalização e sanções", "recurso administrativo", "aeroporto de Brasília", "pesquisa de satisfação", "sustentação oral"],
+      "relator": "Ricardo Fenelon", "resultado": "retirado de pauta pelo relator (ajustes pendentes); sem voto; sustentação oral e relatório foram feitos mesmo assim",
+      "resumo_voto": "Relator pediu retirada para ajustes; a sustentação ocorreu mesmo assim. Concessionária alegou que cumpriu a obrigação ao enviar programação anual e que não houve solicitação formal anterior a agosto de 2013.",
+      "votos": [
+        {"diretor": "Ricardo Fenelon", "voto": "relator, retira de pauta", "ts": "0:42:12", "justificativa": "faltaram alguns ajustes; traz na próxima reunião", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "5", "ts": "0:51:12",
+      "processo": "legenda: 1000 5852 1918/2016-89 (número incerto)", "interessado": "Prefeitura do Município de Chapecó (SC) — aeroporto Serafim Enoss Bertaso",
+      "assunto": "Isenção temporária de requisitos da Resolução 279/2013 (SESCINC) para elevar o nível de proteção contra incêndio do aeródromo de 5 para 6, quanto à habilitação de bombeiros de aeródromo",
+      "tema": ["aeroportos e aeródromos", "segurança operacional", "isenção temporária", "SESCINC", "aeroporto de Chapecó"],
+      "relator": "Ricardo Fenelon", "resultado": "aprovado por todos os presentes (isenção temporária concedida)",
+      "resumo_voto": "Pedido atende à seção 11.31 do RBAC e à IN 107/2016; operador firmou convênio com Corpo de Bombeiros militar; profissionais não habilitados terão no mínimo 20 anos de experiência e treinamento previsto no primeiro semestre de 2018; parecer favorável da área técnica.",
+      "votos": [
+        {"diretor": "Ricardo Fenelon", "voto": "relator, aprova a isenção temporária", "ts": "0:59:00", "justificativa": "requisitos formais atendidos, sem prejuízo à segurança; tolerância transitória prevista na própria resolução", "confianca": "alta"},
+        {"diretor": "Hélio Paes", "voto": "acompanha o relator", "ts": "0:59:16", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "0:59:20", "confianca": "baixa"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:59:20", "confianca": "baixa"},
+        {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "0:59:25", "justificativa": "voto inferido pela proclamação de aprovação por todos os presentes", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "6", "ts": "0:59:42",
+      "processo": "legenda: 10 00 58 53 4 906/2017-14 (número incerto)", "interessado": "Concessionária do Aeroporto Internacional de Guarulhos S.A. (GRU Airport)",
+      "assunto": "Recurso contra indeferimento de revisão extraordinária: desapropriações, áreas ocupadas irregularmente e áreas comerciais com constrição judicial (lucros cessantes); preliminares de contraditório e incompetência; sustentação oral",
+      "tema": ["aeroportos concessões", "reequilíbrio econômico-financeiro", "aeroporto de Guarulhos", "recurso administrativo", "sustentação oral"],
+      "relator": "Hélio Paes", "resultado": "retirado de pauta pelo relator, com prazo maior para aprofundar estudos",
+      "resumo_voto": "Relator citou complexidade e diversidade das circunstâncias; pediu retirada para aprofundar os estudos. Concessionária sustentou que a área não foi entregue livre, que a ANAC tinha ciência das medidas e pediu reequilíbrio.",
+      "votos": [
+        {"diretor": "Hélio Paes", "voto": "relator, retira de pauta", "ts": "1:16:20", "justificativa": "complexidade das circunstâncias e particularidades do sítio aeroportuário; precisa aprofundar os estudos", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "7", "ts": "1:16:40",
+      "processo": "legenda: 1000 585 3755 3/2007-12 (número incerto)", "interessado": "Concessionária do Aeroporto Internacional de Guarulhos S.A. (GRU Airport)",
+      "assunto": "Recurso contra indeferimento de revisão extraordinária por divergência de bens integrantes da concessão (edifício da seção contra incêndio em área militar); sustentação oral",
+      "tema": ["aeroportos concessões", "reequilíbrio econômico-financeiro", "aeroporto de Guarulhos", "SCI", "recurso administrativo", "sustentação oral"],
+      "relator": "Juliano Noman", "resultado": "retirado de pauta pelo relator, para voto na próxima sessão",
+      "resumo_voto": "Após a sustentação e perguntas, o relator retirou o processo para confirmar hipóteses antes de votar.",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, retira de pauta", "ts": "1:32:31", "justificativa": "retirou para confirmar hipóteses antes do voto", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "8", "ts": "1:32:55",
+      "processo": "legenda: 1000 5800 3 917/2018-38 (número incerto)", "interessado": "Concessionária do Aeroporto Internacional de Guarulhos S.A. (GRU Airport)",
+      "assunto": "Recurso contra indeferimento de revisão extraordinária por adequação do aeroporto a normas preexistentes (RBAC 139 e 154, retirada de obstáculos em faixa de pista, cerca de R$ 20,6 milhões); sustentação oral",
+      "tema": ["aeroportos concessões", "reequilíbrio econômico-financeiro", "aeroporto de Guarulhos", "RBAC 154", "recurso administrativo", "sustentação oral"],
+      "relator": "Juliano Noman", "resultado": "recurso conhecido e não provido; aprovado por todos os presentes",
+      "resumo_voto": "Não há obrigação formalmente constituída e não cumprida pela Infraero; cláusula 5.2.3 do contrato não abrange o caso; entendimento coerente com decisão de 06/03/2018 (5ª reunião) sobre custos de obstáculos posteriores a 30/10/2014; riscos de investimentos adicionais cabem à concessionária (cláusula 5.4.5). Parecer da Procuradoria pela legalidade.",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, nega provimento", "ts": "1:53:08", "justificativa": "retirada de obstáculos não é passivo; pretensão alargaria a alocação de riscos ao poder concedente", "confianca": "alta"},
+        {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "1:53:16", "confianca": "baixa"},
+        {"diretor": "Hélio Paes", "voto": "acompanha o relator", "ts": "1:53:16", "confianca": "baixa"},
+        {"diretor": "Ricardo Fenelon", "voto": "acompanha o relator", "ts": "1:53:16", "confianca": "baixa"},
+        {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "1:53:20", "justificativa": "voto inferido pela proclamação de aprovação por todos os presentes", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "9", "ts": "1:53:45",
+      "processo": "legenda: 10 00 58 15 01 15 37/2017 (número incerto)", "interessado": "Área técnica (proposta de emenda ao RBAC 43)",
+      "assunto": "Emenda ao RBAC 43: mecânico habilitado em célula e grupo motopropulsor poderá executar manutenção e aprovar para retorno ao serviço planadores e motoplanadores; instaurar audiência pública por 30 dias",
+      "tema": ["regulação normativa", "audiência pública", "manutenção aeronáutica", "RBAC 43", "planadores"],
+      "relator": "Juliano Noman", "resultado": "aprovado por todos os presentes (audiência pública de 30 dias)",
+      "resumo_voto": "Amplia a oferta de serviços de manutenção para planadores e motoplanadores, aeronaves de baixo risco, em linha com a opção adotada para aeronaves leves esportivas.",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, aprova", "ts": "1:56:30", "justificativa": "baixo risco de operação, tarefas simples, aumento da oferta de manutenção", "confianca": "alta"},
+        {"diretor": "Ricardo Fenelon", "voto": "acompanha o relator", "ts": "1:56:47", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "1:56:50", "confianca": "baixa"},
+        {"diretor": "Hélio Paes", "voto": "acompanha o relator", "ts": "1:56:50", "confianca": "baixa"},
+        {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "1:56:55", "justificativa": "voto inferido pela proclamação de aprovação por todos os presentes", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": ["4 (Brasília, pesquisa de satisfação)", "6 (Guarulhos, áreas ocupadas)", "7 (Guarulhos, edifício SCI)"],
+  "limites_da_analise": [
+    "Legenda automática sem marcação de falantes confiável; a lista de falantes do cabeçalho (Tiago Pereira, Luiz Ricardo) é ruído e foi descartada; presentes inferidos: Botelho, Bezerra, Paes, Noman, Fenelon.",
+    "Presidente da sessão não nomeado na legenda; atribuído a Botelho (Diretor-Presidente em 2018, mandatos.json) com confiança baixa/média.",
+    "Votos dos seguidores são inferidos da proclamação «aprovado por todos os presentes»; ts aproximados; nomes dos diretores por vezes distorcidos na legenda (Paes Barros, Castellón, Fénelon).",
+    "Números de processo e valores distorcidos pela legenda; nome do interessado do item 1 incerto.",
+    "No item 1 a legenda diz «aprovado pela maioria presente», possível erro de legenda; tratado como aprovado.",
+    "Item 4: a retirada de pauta foi anunciada, mas houve relatório e sustentação oral na sequência."
+  ]
+}

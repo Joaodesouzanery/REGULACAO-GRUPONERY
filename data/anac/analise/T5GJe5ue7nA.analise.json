@@ -1,0 +1,928 @@
+{
+ "meta": {
+  "video_id": "T5GJe5ue7nA",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "10ª Reunião Deliberativa da Diretoria Colegiada de 2020",
+  "data": "2020-05-26",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Botelho",
+   "Tiago Pereira",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão iniciada às 15h10 e encerrada às 18h02 de 26/05/2020; ata da 9ª RD (12/05) aprovada.",
+   "21 itens: 18 de pauta (4 retirados: 5, 11, 17 e vista coletiva no 18) e 3 extrapauta (consulta pública 8/2020, relicitações de São Gonçalo do Amarante e Viracopos).",
+   "Item 15 teve sustentação oral de Eduardo Stênio Silva Souza (GRU Airport).",
+   "Tiago Pereira declarou impedimento nos itens 4 e 15 (atuou como superintendente)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:01",
+   "processo": "",
+   "interessado": "ANAC (decisão ad referendum)",
+   "assunto": "Referendo da autorização excepcional e temporária de pouso e decolagem de helicópteros em local não cadastrado durante a pandemia de covid-19 (Resolução nº 55x de 18/05/2020)",
+   "tema": [
+    "referendo",
+    "covid-19",
+    "operações de helicóptero",
+    "regulação normativa"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Decisão ad referendum do Diretor-Presidente, compartilhada com os diretores, referendada sem debate.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator (ad referendum), aprova",
+     "ts": "0:01:10",
+     "justificativa": "lê a decisão",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "aprova",
+     "ts": "0:01:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "aprova",
+     "ts": "0:01:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "aprova",
+     "ts": "0:02:00",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:02:14",
+   "processo": "",
+   "interessado": "ANAC (decisão ad referendum)",
+   "assunto": "Referendo da autorização excepcional e temporária de alterações em aeronaves para transporte de passageiros com dispositivos de isolamento/separação cockpit-cabine (Resolução nº 560 de 18/05/2020)",
+   "tema": [
+    "referendo",
+    "covid-19",
+    "certificação / aeronavegabilidade",
+    "regulação normativa"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Decisão ad referendum compartilhada com os diretores e referendada.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator (ad referendum), aprova",
+     "ts": "0:02:35",
+     "justificativa": "lê a decisão",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "aprova",
+     "ts": "0:03:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "aprova",
+     "ts": "0:03:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "aprova",
+     "ts": "0:03:25",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:03:34",
+   "processo": "00058.006777/2019-49",
+   "interessado": "Corpo de Bombeiros Militar de Minas Gerais",
+   "assunto": "Pedido de isenção temporária do requisito 90.23(a)(6) do RBAC 90 (experiência mínima de piloto em comando em unidade aérea pública); relator original Ricardo Bezerra, voto-vista de Juliano Noman",
+   "tema": [
+    "isenção de requisito",
+    "RBAC 90",
+    "operações aéreas públicas",
+    "segurança operacional",
+    "voto-vista"
+   ],
+   "relator": "Ricardo Bezerra (voto computado da 13ª RD de 2019); voto-vista de Juliano Noman",
+   "resultado": "aprovado (deferimento parcial) por 3 votos; Botelho não votou (ocupa vaga de Bezerra)",
+   "resumo_voto": "Voto-vista de Noman: após complemento técnico, a isenção atende ao interesse público com nível aceitável de segurança; defere parcialmente, identificando os pilotos alcançados, exigindo experiência operacional sob supervisão (seção 90.211 do RBAC 90) e vedando operação de helicóptero em IMC e de avião em área não cadastrada para piloto em comando com menos de 500 h na categoria.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, defere (voto da 13ª RD, computado)",
+     "ts": "0:04:20",
+     "justificativa": "voto proferido em 2019 pelo deferimento do pedido, contado conforme art. 16 da IN 33/2010",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "voto-vista: defere parcialmente",
+     "ts": "0:07:26",
+     "justificativa": "complementação instrutória pela área técnica; segurança em nível aceitável; condicionantes de experiência supervisionada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:07:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:07:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "não vota",
+     "ts": "0:04:00",
+     "justificativa": "ocupante da vaga decorrente do fim do mandato do relator original",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:08:10",
+   "processo": "",
+   "interessado": "Aeroportos Brasil Viracopos S.A. (latam como denunciante)",
+   "assunto": "Recurso administrativo contra decisão da SRA que determinou interromper a cobrança de preço específico de uso de infraestrutura para trânsito de cargas domésticas movimentadas por empresas aéreas ou terceiros em benefício próprio (Aeroporto de Viracopos)",
+   "tema": [
+    "aeroportos concessões",
+    "preço específico / tarifas aeroportuárias",
+    "recurso administrativo",
+    "Viracopos"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "recurso conhecido e não provido, por 3 votos (Pereira impedido)",
+   "resumo_voto": "Não há cessão de área exclusiva nem prestação de serviço pela concessionária quando a empresa aérea opera em área comum com equipamentos e pessoal próprios; despesas de manutenção do sítio já remuneradas; casos de Guarulhos e Galeão não são equivalentes; preliminar de falta de motivação afastada (Lei 9.784/99).",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:12:00",
+     "justificativa": "cobrança de preço específico exige cessão de área ou serviço prestado; não demonstrado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:16:01",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:16:04",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "impedido",
+     "ts": "0:11:51",
+     "justificativa": "declarou impedimento por ter sido superintendente à época da instauração do processo",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:16:18",
+   "processo": "",
+   "interessado": "ANAC",
+   "assunto": "Alteração de resolução (nº 47/2018, segundo a legenda) — processo retirado de pauta",
+   "tema": [
+    "regulação normativa"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator pediu retirada para aproveitar pequenas oportunidades de melhoria, com renovação do prazo; promete trazer na próxima reunião.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "retira de pauta",
+     "ts": "0:16:40",
+     "justificativa": "oportunidades de melhoria surgidas em conversa com assessores",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:17:13",
+   "processo": "00058.0774/2015 (parcial)",
+   "interessado": "Parintins Táxi Aéreo Ltda.",
+   "assunto": "Recurso administrativo contra decisão de segunda instância em auto de infração nº 449/2015 (operação de aeronave com instrumentos inoperantes sem MEL aprovada; 52 voos)",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração",
+    "recurso administrativo",
+    "manutenção / aeronavegabilidade"
+   ],
+   "relator": "Catanant",
+   "resultado": "recurso conhecido e não provido; unânime",
+   "resumo_voto": "Mantida a multa de R$ 4 mil por infração (R$ 208 mil no total); empresa operou 52 voos sabendo das panes registradas, sem MEL nem permissão especial; sem fundamento a alegação de infração continuada; multa já no patamar mais brando (atenuante de 12 meses sem sanção).",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:21:00",
+     "justificativa": "descumprimento patente; ciência das falhas e opção por aguardar a revisão",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:25:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:25:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:25:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:25:35",
+   "processo": "00058.018304/2018-03 (parcial)",
+   "interessado": "Paulo César Machado (mecânico de manutenção)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância no auto de infração nº 4799/2018: multas de R$ 55 mil (11 infrações) e cassação da licença de MMA por assinar ordens de serviço como executante/inspetor quando estava fora do país",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração",
+    "recurso administrativo",
+    "licença de mecânico",
+    "segurança operacional"
+   ],
+   "relator": "Catanant",
+   "resultado": "recurso conhecido e não provido; unânime",
+   "resumo_voto": "Preliminares de falta de fundamentação e prescrição afastadas (Lei 9.873/99); conduta deliberada de atestar serviços não executados por ele, com datas retroativas; cassação proporcional, efeitos desde a decisão de primeira instância; regulação responsiva exige boa-fé do regulado.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:35:17",
+     "justificativa": "assinatura de documentos sem presença, falta de idoneidade, risco à segurança de voo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:35:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:35:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:35:52",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:35:54",
+   "processo": "00058.092308/2016-14 (parcial)",
+   "interessado": "Lúcio Pereira de Souza (piloto)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância no auto de infração nº 5643/2016: voo rasante em manobra a baixa altura sobre pessoas (RBHA 91), multa de R$ 1.750 e suspensão de 40 dias dos certificados",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração",
+    "recurso administrativo",
+    "segurança de voo",
+    "suspensão de licença"
+   ],
+   "relator": "Catanant",
+   "resultado": "recurso conhecido e não provido; unânime",
+   "resumo_voto": "Vídeo nos autos mostra voo rasante próximo a pessoas; risco a terceiros, não só ao piloto; ausência de penalidade anterior já considerada na dosimetria; sanção simétrica a caso análogo já aprovado pela Diretoria.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:41:00",
+     "justificativa": "exposição ao risco de pessoas na superfície; simetria com caso análogo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:41:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:41:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:41:26",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:41:30",
+   "processo": "00018.020001/2019-58 (parcial)",
+   "interessado": "SAF (Superintendência de Administração e Finanças)",
+   "assunto": "Proposta de resolução sobre controle e arrecadação da Taxa de Fiscalização da Aviação Civil (TFAC) e processo administrativo fiscal: submissão a consulta pública por 45 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "taxa de fiscalização (TFAC)",
+    "institucional"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade, com considerações",
+   "resumo_voto": "Preenche lacuna normativa interna sobre arrecadação, restituição e parcelamento da TFAC; necessidade de consulta pública; questões de fundo sobre fatos geradores e valores das taxas não são objeto, mas precisam ser tratadas.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova consulta pública de 45 dias",
+     "ts": "0:44:55",
+     "justificativa": "dar clareza às competências e ao procedimento de arrecadação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:45:23",
+     "justificativa": "pede ampla divulgação, principalmente interna aos servidores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:45:41",
+     "justificativa": "pede que a minuta volte à Diretoria para deliberação final e que a área traga dados quantitativos para avaliar impacto e implementação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:46:11",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:46:26",
+   "processo": "00058.018306/2018-1x (parcial)",
+   "interessado": "Afonso Celso (mecânico de manutenção, Horus Aero Táxi)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância no auto de infração nº 4800/2018: oito multas de R$ 5 mil (R$ 40 mil) e cassação da licença de MMA por aprovar retorno ao serviço de aeronaves sem execução/inspeção efetiva (caso conexo ao item 7)",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração",
+    "recurso administrativo",
+    "licença de mecânico",
+    "segurança operacional"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "recurso conhecido e não provido; unânime",
+   "resumo_voto": "Registros ideologicamente falsos em ordens de serviço; aprovação de retorno ao serviço sem a inspeção do responsável (ausente do país); multa máxima por duas agravantes (vantagem e exposição ao risco) e uma atenuante; sem infração continuada; cassação com efeitos desde a primeira instância; comunicar à Polícia Federal.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:12:56",
+     "justificativa": "conduta intencional, falta de lealdade e boa-fé, risco à segurança",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:13:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:13:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:13:40",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:13:50",
+   "processo": "00058.004189/2019-62 (parcial)",
+   "interessado": "ANAC",
+   "assunto": "Proposta sobre inspeção de segurança de bagagem de mão em voos domésticos (tema 18 da agenda regulatória 2019/2020) — retirado de pauta",
+   "tema": [
+    "regulação normativa",
+    "segurança da aviação civil",
+    "agenda regulatória"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator pediu retirada com renovação de prazo para tirar dúvidas sobre a proposta apresentada pela área técnica.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "retira de pauta",
+     "ts": "1:14:00",
+     "justificativa": "esclarecer dúvidas sobre a proposta",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:14:46",
+   "processo": "00058.018306/2018-94 (parcial)",
+   "interessado": "SPO / ANAC",
+   "assunto": "Emenda ao RBAC 145: revogação do item 145.51(a)(1), que exige comprovar posse do terreno da organização de manutenção na certificação (agenda regulatória, tema 14)",
+   "tema": [
+    "regulação normativa",
+    "RBAC 145",
+    "desburocratização",
+    "organizações de manutenção"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Requisito não existe na FAA e é mera recomendação da OACI; reduz barreira, pois entes federados não fornecem comprovante; dispensada audiência pública; recomenda à SPO avaliar a mesma cobrança dos operadores RBAC 121/135.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "1:18:30",
+     "justificativa": "reduz barreira burocrática sem afetar segurança",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:20:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:20:36",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:20:40",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "1:20:49",
+   "processo": "00065.049832/2019-31 (parcial)",
+   "interessado": "SPO",
+   "assunto": "Emenda ao RBAC 103 (ultraleves e balões livres): porte obrigatório de documentos em meio físico ou digital; instauração de consulta pública de 45 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "RBAC 103",
+    "aerodesporto"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Esclarece inconsistência entre item 103.7 e instrução suplementar; facilita fiscalização em locais sem cobertura de celular; baixo impacto aos regulados.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova consulta pública de 45 dias",
+     "ts": "1:24:00",
+     "justificativa": "harmonização e clareza dos requisitos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:24:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:24:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:24:35",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "1:24:41",
+   "processo": "00080.014820/2019 (parcial)",
+   "interessado": "SAR / SPO",
+   "assunto": "Emendas aos RBACs 43, 121, 135 e 145 (tema 13 da agenda regulatória): ampliar a manutenção realizada por operadores aéreos, harmonização parcial com a FAA; consulta pública de 45 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "manutenção de aeronaves",
+    "empresas aéreas",
+    "agenda regulatória"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Conceito de manutenção de linha pouco claro; modelo FAA permite ao operador manter a própria frota ou contratar; operadores de até 9 assentos só podem prestar manutenção a terceiros se cumprirem regras de 10+ assentos; exige instruções suplementares antes da deliberação final.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova consulta pública",
+     "ts": "1:32:20",
+     "justificativa": "harmonização regulatória baseada em risco; ressalta necessidade de instruções complementares",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:33:10",
+     "justificativa": "destaca instruções suplementares e qualidade regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:33:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:33:40",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "1:33:51",
+   "processo": "",
+   "interessado": "Concessionária do Aeroporto Internacional de Guarulhos (GRU Airport)",
+   "assunto": "Recurso administrativo contra indeferimento de pleito de revisão extraordinária (reequilíbrio) por despesas de R$ 2,13 milhões com adequação de balcões de check-in às normas do Ministério do Trabalho; sustentação oral de Eduardo Stênio Silva Souza",
+   "tema": [
+    "aeroportos concessões",
+    "reequilíbrio econômico-financeiro",
+    "matriz de riscos",
+    "recurso administrativo",
+    "Guarulhos",
+    "sustentação oral"
+   ],
+   "relator": "Botelho",
+   "resultado": "recurso conhecido e não provido, por 3 votos (Pereira impedido)",
+   "resumo_voto": "Passivo pré-existente do operador anterior não se enquadra na cláusula 5.2.14 nem na matriz de riscos do poder concedente; tema já decidido duas vezes pela Diretoria; concessionária deveria levantar informações na licitação.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:52:50",
+     "justificativa": "adequações a normas do MTE não são passivo nem risco do poder concedente; sem elementos novos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "impedido",
+     "ts": "1:52:45",
+     "justificativa": "declarou impedimento por atos praticados como superintendente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:58:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:58:41",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "2:00:00",
+   "processo": "",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso administrativo contra decisão de primeira instância (advertência) no auto de infração nº 114/2017: não comprovar, 30 dias antes do vencimento (31/05/2014), a renovação do seguro de riscos de engenharia (cláusula 3.1.1.61 do contrato)",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração",
+    "contrato de concessão",
+    "seguros",
+    "recurso administrativo",
+    "Viracopos"
+   ],
+   "relator": "Botelho",
+   "resultado": "recurso conhecido e não provido; unânime",
+   "resumo_voto": "Comprovação só em 03/06/2014; ausência de regulamento sancionador específico não impede aplicação; acúmulo instrução/julgamento na SRA é regular; sanção de advertência adequada à gravidade leve e à ausência de reincidência.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:10:20",
+     "justificativa": "infração leve, advertência razoável e proporcional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "2:10:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "2:10:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "2:10:49",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "ts": "2:10:59",
+   "processo": "00018.015561/2020 (parcial)",
+   "interessado": "ANAC",
+   "assunto": "Ampliação do prazo para cumprimento de dispositivo do RBAC 120 para o exercício de 2020 — retirado de pauta",
+   "tema": [
+    "regulação normativa",
+    "retirado de pauta"
+   ],
+   "relator": "Botelho",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator pediu retirada para estudar alternativas mais benéficas apontadas pela assessoria no dia anterior; traz na próxima reunião.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "retira de pauta",
+     "ts": "2:11:20",
+     "justificativa": "novas alternativas elencadas pela assessoria",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "ts": "2:12:04",
+   "processo": "00068.001543/2014 (parcial)",
+   "interessado": "Elite Táxi Aéreo Ltda. (grafia incerta)",
+   "assunto": "Autorização operacional para exploração de serviço aéreo público (apresentada na 14ª RD eletrônica de 11-12/05/2020, com voto do relator pela aprovação acompanhado por Noman)",
+   "tema": [
+    "empresas aéreas",
+    "autorização operacional",
+    "serviço aéreo público",
+    "pedido de vista"
+   ],
+   "relator": "Botelho",
+   "resultado": "vista coletiva (Tiago Pereira e Catanant)",
+   "resumo_voto": "Pedido de vista motivado por informações supervenientes recebidas da empresa, para diligência técnica antes da decisão final.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator (voto anterior pela aprovação)",
+     "ts": "2:12:15",
+     "justificativa": "na 14ª RD eletrônica votou pela aprovação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanhou o relator na 14ª RD eletrônica",
+     "ts": "2:12:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "pede vista",
+     "ts": "2:13:01",
+     "justificativa": "informações supervenientes da empresa; diligência às áreas técnicas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "pede vista (coletiva)",
+     "ts": "2:13:22",
+     "justificativa": "acompanha o pedido de vista",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "ts": "2:14:46",
+   "processo": "00065.009650/2010-15 e 00058.060333/2015-68 (parcial)",
+   "interessado": "SPO / CIAC",
+   "assunto": "Extrapauta: prorrogação do prazo da Consulta Pública nº 8/2020 (RBAC 63, licenças de mecânicos e comissários de voo; emendas aos RBAC 121 e 141) até 03/07/2020",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "covid-19",
+    "extrapauta"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Emergência de saúde pública (covid-19) e pedidos do setor justificam dilação; boa prática de consulta à sociedade (art. 9º da Lei 13.848/2019).",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova prorrogação",
+     "ts": "2:17:00",
+     "justificativa": "dificuldades da pandemia e boas práticas regulatórias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "2:17:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "2:17:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "2:17:24",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "ts": "2:17:37",
+   "processo": "00058.009130/2020 (parcial)",
+   "interessado": "Inframérica Concessionária do Aeroporto de São Gonçalo do Amarante S.A.",
+   "assunto": "Extrapauta: requerimento de relicitação do contrato de concessão 001/ANAC/2011 (SBSG) — declaração de viabilidade técnica e jurídica (Lei 13.448/2017, Decreto 9.957/2019)",
+   "tema": [
+    "aeroportos concessões",
+    "relicitação",
+    "São Gonçalo do Amarante",
+    "extrapauta",
+    "contrato de concessão"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade (viabilidade técnica e jurídica)",
+   "resumo_voto": "SRA e Procuradoria atestam viabilidade; garantia de execução deve ser mantida; suspensão de outorga e interrupção da torre de controle fogem à competência da ANAC (SAC, SFPP/ME, DECEA); consultar a Superintendência de Infraestrutura nas próximas relicitações.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, declara viabilidade técnica e jurídica",
+     "ts": "2:32:37",
+     "justificativa": "requisitos objetivos do art. 14 da Lei 13.448/2017 atendidos; ressalvas de competência de outros órgãos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "2:33:44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "2:33:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "2:33:56",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "E3",
+   "ts": "2:34:04",
+   "processo": "00058.010447/2015-109 (parcial)",
+   "interessado": "Aeroportos Brasil Viracopos S.A. em recuperação judicial",
+   "assunto": "Extrapauta: requerimento de relicitação do contrato de concessão 003/ANAC/2012 (SBKP) — declaração de viabilidade técnica e jurídica",
+   "tema": [
+    "aeroportos concessões",
+    "relicitação",
+    "Viracopos",
+    "recuperação judicial",
+    "extrapauta"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade (viabilidade técnica e jurídica)",
+   "resumo_voto": "Assunção do saldo devedor de financiamentos e sub-rogação de contratos são decisões do Executivo (SAC, SFPP/ME), a serem tratadas com atenção e tempestivamente para o sucesso da relicitação.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, declara viabilidade técnica e jurídica",
+     "ts": "2:47:31",
+     "justificativa": "pedido regular; pontos de dívida e sub-rogação fora da competência da agência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "2:48:00",
+     "justificativa": "parabeniza a celeridade; defende que a assunção da dívida reduz risco de crédito para infraestrutura e é legalmente possível",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "2:50:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "2:51:22",
+     "justificativa": "parabeniza equipe, SRA e Procuradoria; lembra que o governo ainda decidirá pontos centrais",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "5 — alteração de resolução (nº 47/2018, segundo a legenda)",
+   "relator": "Juliano Noman",
+   "motivo": "oportunidades de melhoria; volta na próxima reunião",
+   "ts": "0:16:18"
+  },
+  {
+   "item": "11 — inspeção de segurança de bagagem de mão em voos domésticos (tema 18 da agenda regulatória)",
+   "relator": "Tiago Pereira",
+   "motivo": "dúvidas sobre a proposta da área técnica; renovação de prazo",
+   "ts": "1:14:00"
+  },
+  {
+   "item": "17 — ampliação de prazo de dispositivo do RBAC 120 para 2020",
+   "relator": "Botelho",
+   "motivo": "estudar alternativas mais benéficas",
+   "ts": "2:10:59"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo parciais ou omitidos (campo processo vazio ou com «(parcial)»); nomes e valores podem estar distorcidos.",
+  "O diretor chamado Rafael na fala é Rafael Botelho de Faria (diretor substituto), registrado como «Botelho» conforme a lista do config; o Botelho titular José Ricardo (ex-presidente) já havia saído e é citado só como ex-presidente no item 3.",
+  "O diretor chamado Tiago é Tiago Pereira e o chamado Ricardo é Catanant (relator das fls. chamadas «ricardo catan», «carton»); identificação por contexto, não confirmada por mandatos.json (que traz início em 11/2020 para ambos).",
+  "Juliano Noman presidiu a sessão (tratado como Diretor-Presidente na fala); no mandatos.json ele consta como Diretor-Presidente apenas desde 05/11/2020.",
+  "Item 3: voto de Ricardo Bezerra foi proferido na 13ª RD de 2019 e computado; quem pediu a vista com o então presidente foi inferido como Noman (autor do voto-vista); quem votou como «voto-vista» e «meu voto mais dois votos» ambíguo.",
+  "Item 18: nome da empresa incerto; quem acompanha o pedido de vista é inferido como Catanant. Ts de votos de seguidores aproximados (±30s). Itens 9 e 16: início estimado.",
+  "Nomes dos relatores nos itens 6 a 9 inferidos pela legenda («ricardo catan»); item 10 relator Tiago Pereira cita explicitamente o voto do colega do item 7."
+ ]
+}

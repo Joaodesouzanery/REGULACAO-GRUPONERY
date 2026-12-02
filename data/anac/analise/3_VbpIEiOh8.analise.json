@@ -1,0 +1,354 @@
+{
+ "meta": {
+  "video_id": "3_VbpIEiOh8",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "19",
+  "data": "2020-09-29",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Juliano Noman (inferido)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Botelho",
+   "Tiago Pereira",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão iniciada às 15h22 e encerrada às 15h54 de 29/09/2020.",
+   "Botelho declarou-se impedido no recurso da Passaredo."
+  ]
+ },
+ "itens": [
+  {
+   "id": "0",
+   "ts": "0:00:36",
+   "processo": null,
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação da ata da 18ª Reunião Deliberativa (15/09/2020)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Ata aprovada sem considerações.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "aprova a ata",
+     "ts": "0:00:36",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "0:00:47",
+   "processo": null,
+   "interessado": "ANAC (Diretoria)",
+   "assunto": "Referendo de decisão ad referendum: prorrogação do prazo para contribuições da Consulta Pública nº 18/2020 (aviso de prorrogação)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "referendo"
+   ],
+   "relator": "Juliano Noman (inferido: decisão tomada pelo presidente)",
+   "resultado": "referendado por unanimidade",
+   "resumo_voto": "Referendo da decisão que prorrogou o prazo da CP 18/2020.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, referenda",
+     "ts": "0:01:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "aprova (referenda)",
+     "ts": "0:01:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "aprova (referenda)",
+     "ts": "0:01:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "aprova (referenda)",
+     "ts": "0:01:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:02:11",
+   "processo": null,
+   "interessado": "Passaredo Transportes Aéreos S.A.",
+   "assunto": "Recurso administrativo contra manutenção de lançamento da Taxa de Fiscalização da Aviação Civil (TFAC, código 348 - vistoria de empresas aéreas) referente a auditoria de segurança contra atos de interferência ilícita (AVSEC); cobrança retroativa de 5 anos",
+   "tema": [
+    "recursos administrativos",
+    "taxa de fiscalização (TFAC)",
+    "fiscalização e sanções",
+    "segurança da aviação civil (AVSEC)",
+    "empresas aéreas"
+   ],
+   "relator": "Catanant",
+   "resultado": "recurso conhecido e não provido, por unanimidade (Botelho impedido)",
+   "resumo_voto": "Conhecer o recurso e negar provimento, mantendo a cobrança da TFAC 348; auditoria AVSEC é atividade complexa de fiscalização (poder de polícia) e vistoria cobre o fato gerador; lançamento dentro do prazo decadencial. Recomenda delegar à assessoria de julgamento de segunda instância a competência para decidir recursos de crédito de TFAC.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, nega provimento",
+     "ts": "0:04:59",
+     "confianca": "media",
+     "justificativa": "auditoria é exercício do poder de polícia e fato gerador da TFAC; divergência de termos (vistoria x auditoria) não afasta a cobrança; sem decadência"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "impedido",
+     "ts": "0:04:43",
+     "confianca": "alta",
+     "justificativa": "declarou-se impedido por atos praticados no processo quando ocupava função anterior (superintendência)"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:08:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:08:13",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "0:08:30",
+   "processo": null,
+   "interessado": "ANAC (Diretoria)",
+   "assunto": "Extrapauta/proposta: edição de súmula uniformizando o entendimento de que auditorias técnicas em empresas aéreas de transporte regular geram lançamento da TFAC (vistoria de empresa aérea)",
+   "tema": [
+    "fiscalização e sanções",
+    "taxa de fiscalização (TFAC)",
+    "regulação normativa"
+   ],
+   "relator": "Catanant (inferido: proponente da súmula)",
+   "resultado": "aprovada por unanimidade (sujeita a refinamento pela assessoria técnica)",
+   "resumo_voto": "Proposta de súmula para evitar novos recursos sobre a distinção vistoria x auditoria; texto ainda passa por refinamento.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "propõe a súmula",
+     "ts": "0:08:35",
+     "confianca": "media",
+     "justificativa": "economicidade e transparência: evitar processos repetitivos com o mesmo argumento"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "concorda",
+     "ts": "0:10:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "concorda",
+     "ts": "0:10:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "concorda",
+     "ts": "0:10:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:10:41",
+   "processo": null,
+   "interessado": "Oceanair Linhas Aéreas S.A.",
+   "assunto": "Extinção da concessão para exploração de transporte aéreo público regular de passageiros e carga (recuperação judicial; concessão suspensa cautelarmente em jun/2019; certificado revogado; falência decretada em 14/07/2020)",
+   "tema": [
+    "empresas aéreas",
+    "extinção de concessão",
+    "falência/recuperação judicial"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Extinção da outorga por descumprimento dos requisitos técnico-operacionais e de segurança, no interesse público.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, extinção da concessão",
+     "ts": "0:13:42",
+     "confianca": "alta",
+     "justificativa": "empresa deixou de atender requisitos para continuidade das operações; interesse público"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:14:58",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:15:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:15:03",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:15:14",
+   "processo": null,
+   "interessado": "SPO (Superintendência de Padrões Operacionais) / regulados",
+   "assunto": "Resolução de prorrogação de validade de habilitações, certificados, autorizações, averbações, credenciamentos, treinamentos e exames com vencimento em out-dez/2020 (covid-19)",
+   "tema": [
+    "regulação normativa",
+    "covid-19",
+    "certificação",
+    "segurança operacional"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Prorrogação por 120 dias da validade, nas condições propostas pela SPO, devido à pandemia e restrições a treinamentos e exames.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova prorrogação de 120 dias",
+     "ts": "0:17:00",
+     "confianca": "alta",
+     "justificativa": "pandemia é força maior; restrições impedem cursos e exames; manutenção do transporte aéreo é de interesse público"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:18:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:18:47",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:18:49",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:18:59",
+   "processo": null,
+   "interessado": "SPO / operadores (Infraero, Sata, aeroportos)",
+   "assunto": "Prorrogação da validade de certificações de profissionais (RBAC 110 e 153, Res. 279/2013) e dos prazos de testes e exercícios de controle de qualidade AVSEC (RBAC 107 e 108)",
+   "tema": [
+    "regulação normativa",
+    "covid-19",
+    "segurança da aviação civil (AVSEC)",
+    "certificação"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Estender prazo dos testes de controle de qualidade até fevereiro de 2021 e dos exercícios até 17/05/2021, conforme nota técnica da área.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova prorrogação",
+     "ts": "0:23:35",
+     "confianca": "alta",
+     "justificativa": "dificuldade de agendas, risco da interação presencial; necessidade de prorrogação demonstrada na nota técnica"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:24:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:25:01",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:25:04",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:25:20",
+   "processo": null,
+   "interessado": "SIA/ANAC (RBAC 107 e 108)",
+   "assunto": "Extrapauta: proposta de emenda aos RBAC 107 (aeródromo), 108 (operador aéreo) e 110 sobre segurança contra atos de interferência ilícita, com consulta pública de 45 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "segurança da aviação civil (AVSEC)",
+    "auditoria ICAO/USAP"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Realizar consulta pública de 45 dias; recomenda buscar solução de compromisso nos critérios de outorga e avaliar versão oficial do RBAC 108 em inglês e espanhol.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova consulta pública de 45 dias",
+     "ts": "0:27:49",
+     "confianca": "alta",
+     "justificativa": "responde a plano de ações corretivas da auditoria ICAO 2019; alinhado ao plano estratégico; relevância da participação social"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:31:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:31:19",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:31:21",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeado na legenda: atribuído a Juliano Noman por inferência (nota_presidente do config), confianca media; mandatos.json o lista como Diretor-Presidente só desde 05/11/2020, então a identificação do presidente em 29/09/2020 é incerta.",
+  "'Ricardo' foi mapeado para Catanant (a legenda cita 'diretor Ricardo catalã' na extrapauta), mas mandatos.json dá início de Catanant em 23/11/2020 e de Tiago Pereira em 03/11/2020, posteriores à reunião; podem ter atuado como substitutos ou a identificação estar errada.",
+  "'Rafael Botelho' mapeado para o canônico 'Botelho' da lista (mandatos.json tem Rafael Botelho de Faria, diretor substituto 2020).",
+  "Números de processo não aparecem na legenda; campo processo vazio.",
+  "Legenda muito ruidosa (nomes e números trocados); relatores dos itens 1 e 2.1 inferidos. Ts de seguidores aproximados."
+ ]
+}

@@ -1,0 +1,36 @@
+{
+  "meta": {"video_id": "hcplgRhE-NU", "fonte": "legenda automática do YouTube; falantes inferidos; sessão curta com um único item; ts dos votos dos demais diretores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1ª Extraordinária 2019",
+    "data": "2019-05-22",
+    "formato": "presencial",
+    "presidente_da_sessao": "Botelho (Diretor-Presidente José Ricardo Botelho)",
+    "diretores_presentes": ["Botelho"],
+    "ausentes": ["Ricardo Bezerra"],
+    "observacoes": ["Sessão iniciada às 16h43 de 22/05/2019 (a legenda diz 2009, erro de reconhecimento).", "Item colocado em pauta pela presidência por urgência, em razão da vigência da Medida Provisória 863/2018 (fim da restrição ao capital estrangeiro em empresas aéreas).", "Ausência justificada do diretor Ricardo Bezerra, por razão de serviço.", "Demais diretores presentes não são nomeados na legenda; ao menos três outros diretores manifestaram-se."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:50",
+      "processo": "00066.011959/2019-24 (numeração da legenda: 1000 660 11 959/2019, incerta)", "interessado": "Globália Linhas Aéreas Ltda. (grupo Globália, controladora da Air Europa)",
+      "assunto": "Outorga de concessão para exploração de serviços de transporte aéreo público regular de passageiros, carga e mala postal",
+      "tema": ["empresas aéreas", "outorga de concessão de transporte aéreo regular", "capital estrangeiro (MP 863/2018)", "concorrência", "regulação normativa"],
+      "relator": "Botelho", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relator vota favoravelmente à concessão (Lei 7.565/86 art. 180-181 com redação da MP 863/2018; Lei 11.182/2005; Res. ANAC 377), com pareceres favoráveis da SAS, SPO e Procuradoria. Mantida a exigência de certificado de operador aéreo (RBAC 119/121) antes do início da operação, cláusula contratual. Destaca nova entrada com experiência internacional, aumento de concorrência, oferta, empregos e investimentos.",
+      "votos": [
+        {"diretor": "Botelho", "voto": "relator, aprova a concessão", "ts": "0:01:20", "justificativa": "requisitos da Res. 377 cumpridos; pareceres técnicos e jurídicos favoráveis; ampliação da oferta, concorrência e investimentos; certificação operacional continua exigida antes da operação", "confianca": "alta"},
+        {"diretor": "não identificado", "voto": "acompanha o relator, elogia a equipe técnica", "ts": "0:07:10", "justificativa": "trabalho de muitos órgãos; espera que seja a primeira de muitas empresas; confia na aprovação da MP pelo Senado", "confianca": "baixa"},
+        {"diretor": "não identificado", "voto": "acompanha integralmente o voto do relator", "ts": "0:08:00", "justificativa": "momento histórico; a regulação defendida pela ANAC por anos (sem limitação ao capital estrangeiro) mostrou-se correta; a empresa será brasileira", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros; data lida como 2009, corrigida para 22/05/2019 pelo título e pela referência à MP 863/2018.",
+    "Número do processo incerto na legenda.",
+    "Os diretores que votaram após o relator não são nomeados na legenda; registrados como não identificado. Pelo header de falantes inferidos poderiam incluir Luiz Ricardo e Juliano Noman, sem confirmação. Um deles diz estar há 14 anos na agência.",
+    "Presidente da sessão: Botelho (relator se identifica como diretor-presidente José Ricardo Botelho).",
+    "Os ts dos votos dos demais diretores são aproximados (texto da legenda sem marcadores intermediários).",
+    "Ausência de Ricardo Bezerra declarada na abertura (razão de serviço); trecho final da legenda sugere acompanhamento por ele, mas é ininteligível."
+  ]
+}

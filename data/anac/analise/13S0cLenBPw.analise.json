@@ -1,0 +1,375 @@
+{
+ "meta": {
+  "video_id": "13S0cLenBPw",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "6ª Reunião Deliberativa 2020",
+  "data": "2020-03-31",
+  "formato": "videoconferência (pandemia)",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Tiago Pereira",
+   "Rafael Botelho de Faria",
+   "Ricardo (não identificado)"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Primeira reunião deliberativa do diretor Rafael (Botelho de Faria); encerrada às 15h45.",
+   "8 itens: 2 referendos, 5 processos e 1 assunto diverso; no item 8 menção ao primeiro diário de bordo digital aprovado pela SPO em 12/03."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:56",
+   "processo": "00050.012609/2020-21 (legenda)",
+   "interessado": "ANAC / agentes do setor",
+   "assunto": "Referendo da Decisão 53/2020 (20/03/2020): isenção temporária de bombeiros de aeródromo em especialização de chefe de equipe/motorista, conforme RBAC 153",
+   "tema": [
+    "isenção de requisito",
+    "segurança operacional / aeroportos",
+    "pandemia covid-19",
+    "referendo"
+   ],
+   "relator": "Juliano Noman (Diretor-Presidente substituto, referendo)",
+   "resultado": "aprovado por unanimidade (referendo)",
+   "resumo_voto": "Referendo de decisão adotada pelo Diretor-Presidente substituto em medida emergencial (pandemia de covid-19); sem debate.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, referenda (Decisão 53/2020)",
+     "ts": "0:01:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rafael Botelho de Faria",
+     "voto": "de acordo / aprova",
+     "ts": "0:01:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "aprova",
+     "ts": "0:01:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "aprova (Ricardo; nome não resolvido)",
+     "ts": "0:02:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:02:17",
+   "processo": "00058.010 11270/2020 (legenda; número incerto)",
+   "interessado": "ANAC / agentes do setor",
+   "assunto": "Referendo da Decisão 54/2020: prorrogação da validade das credenciais/licenças e habilitações previstas no RBAC (legenda confusa)",
+   "tema": [
+    "prorrogação de validade",
+    "pandemia covid-19",
+    "referendo"
+   ],
+   "relator": "Juliano Noman (Diretor-Presidente substituto, referendo)",
+   "resultado": "aprovado por unanimidade (referendo)",
+   "resumo_voto": "Referendo de decisão adotada pelo Diretor-Presidente substituto em medida emergencial (pandemia de covid-19); sem debate.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, referenda (Decisão 54/2020)",
+     "ts": "0:02:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rafael Botelho de Faria",
+     "voto": "aprova",
+     "ts": "0:03:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "aprova",
+     "ts": "0:03:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "aprova (Ricardo; nome não resolvido)",
+     "ts": "0:03:12",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:03:23",
+   "processo": "00015.850826/2016-?? (legenda confusa)",
+   "interessado": "Concessionária do Aeroporto Internacional do Rio de Janeiro (RIOgaleão)",
+   "assunto": "Pedido de revisão extraordinária e reequilíbrio econômico-financeiro por frustração de receita não tarifária (evento 3.1) devido ao atraso das obras do PS1 (estacionamento)",
+   "tema": [
+    "aeroportos / concessão",
+    "reequilíbrio econômico-financeiro",
+    "Aeroporto do Galeão (RJ)"
+   ],
+   "relator": "Juliano Noman (Diretor-Presidente substituto)",
+   "resultado": "deferimento parcial; aprovado por unanimidade (Tiago Pereira impedido)",
+   "resumo_voto": "Recomposição de cerca de R$ 4,51 milhões (valor da legenda, data-base atualizada por IPCA dez/2019; proposta da SRE de R$ 2,37 milhões na data-base ago/2014), apenas nos prejuízos comprovados; depende de prévia aprovação do Ministério da Infraestrutura (cláusula 6.22.4 do contrato).",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, defere parcialmente",
+     "ts": "0:06:30",
+     "confianca": "media",
+     "justificativa": "evento enquadrado como risco do poder concedente; valor calculado pela área técnica; equilíbrio só na medida dos prejuízos comprovados"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "impedido",
+     "ts": "0:05:45",
+     "confianca": "alta",
+     "justificativa": "atuou no tema como superintendente de regulação econômica de aeroportos"
+    },
+    {
+     "diretor": "Rafael Botelho de Faria",
+     "voto": "acompanha o relator",
+     "ts": "0:07:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator (Ricardo; nome não resolvido)",
+     "ts": "0:07:55",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:08:26",
+   "processo": "00050.025960/2019-?? (legenda)",
+   "interessado": "Concessionária do Aeroporto de Guarulhos (GRU Airport) e Raízen Combustíveis",
+   "assunto": "Recurso administrativo contra medida cautelar da SRA (aeroporto) sobre áreas dos lotes C2 e C3 de abastecimento de aeronaves, por suposto regime de exclusividade que restringe a concorrência",
+   "tema": [
+    "aeroportos / concessão",
+    "abastecimento de aeronaves / combustíveis",
+    "medida cautelar",
+    "recursos administrativos",
+    "concorrência"
+   ],
+   "relator": "Juliano Noman (Diretor-Presidente substituto)",
+   "resultado": "recurso não conhecido; no mérito, improvido; aprovado por unanimidade (Tiago Pereira não votou)",
+   "resumo_voto": "Há competência da ANAC para cautelar; termo de cessão limita número de prestadores sem demonstrar falta de capacidade (fumus) e há risco de investimentos de difícil reversão e fechamento de mercado (periculum in mora).",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, não conhece e nega provimento",
+     "ts": "0:14:30",
+     "confianca": "media",
+     "justificativa": "cautelar adequada para evitar barreiras à entrada de outras distribuidoras"
+    },
+    {
+     "diretor": "Rafael Botelho de Faria",
+     "voto": "acompanha o relator",
+     "ts": "0:14:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator (Ricardo; nome não resolvido)",
+     "ts": "0:15:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "não vota (impedimento declarado)",
+     "ts": "0:15:11",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:15:23",
+   "processo": "00058.010786/2018-21 (legenda: 1000 0810 1786)",
+   "interessado": "ANAC (SAS/SPO; agenda regulatória)",
+   "assunto": "Revogação da Instrução de Aviação Segura 704 (IAC/IS 704, envio de dados de alterações de voos regulares) e adequação da Resolução 218 (percentuais de atrasos e cancelamentos)",
+   "tema": [
+    "regulação normativa",
+    "dados de voos / VRA",
+    "simplificação / eficiência regulatória",
+    "transporte aéreo regular"
+   ],
+   "relator": "não identificado (Diretor Ricardo)",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "VRA passa a ser elaborado a partir dos dados de voos planejados (HOTRAN) e realizados (Res. 191), eliminando redundância; só restavam as justificativas de atraso/cancelamento, dispensáveis; sem novas obrigações, dispensada audiência pública (parecer da Procuradoria favorável).",
+   "votos": [
+    {
+     "diretor": "não identificado",
+     "voto": "relator, aprova revogação",
+     "ts": "0:21:30",
+     "confianca": "baixa",
+     "justificativa": "elimina redundância na captação de dados; ganho de eficiência regulatória; sem novos ônus aos regulados"
+    },
+    {
+     "diretor": "Rafael Botelho de Faria",
+     "voto": "acompanha o relator",
+     "ts": "0:22:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:22:03",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:22:07",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:22:29",
+   "processo": "00058.046005/2019-?? (legenda)",
+   "interessado": "Infraero (Aeroporto de Navegantes/SC)",
+   "assunto": "Isenção temporária do requisito 153.417(a)(3) do RBAC 153 (curso de especialização para bombeiro de aeródromo) até 30/11/2020",
+   "tema": [
+    "isenção de requisito",
+    "aeroportos / segurança operacional",
+    "Infraero"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Profissional com vasta experiência (instrutor), completa dois anos de experiência em nov/2020; não se enquadra nas disposições transitórias, daí a isenção; requisitos formais do RBAC 11 atendidos; SIA/área técnica favorável.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova isenção",
+     "ts": "0:26:00",
+     "confianca": "media",
+     "justificativa": "experiência comprovada; prazo até 30/11/2020; requisitos formais atendidos"
+    },
+    {
+     "diretor": "Rafael Botelho de Faria",
+     "voto": "favorável, acompanha",
+     "ts": "0:27:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator (Ricardo; nome não resolvido)",
+     "ts": "0:27:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:27:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:27:24",
+   "processo": "00058.018709/2018 (legenda)",
+   "interessado": "Cláudio Luiz Pátio (piloto)",
+   "assunto": "Pedido de revisão de decisão em auto de infração (transporte remunerado de passageiros em aeronave de serviços aéreos privados): multa de R$ 6 mil e suspensão de habilitação por 80 dias",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração",
+    "pedido de revisão",
+    "aviação privada"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "pedido de revisão não acolhido; aprovado por unanimidade",
+   "resumo_voto": "Contraditório e ampla defesa observados; trânsito em julgado em 07/05/2019; peça revisional repete argumentos já analisados, sem fatos novos ou circunstâncias relevantes; mantida decisão de primeira instância.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, não acolhe a revisão",
+     "ts": "0:34:30",
+     "confianca": "media",
+     "justificativa": "sem fato novo; regularidade processual"
+    },
+    {
+     "diretor": "Rafael Botelho de Faria",
+     "voto": "acompanha o relator",
+     "ts": "0:35:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator (Ricardo; nome não resolvido)",
+     "ts": "0:35:34",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:35:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:36:00",
+   "processo": "00058.025354/2019-10 (legenda)",
+   "interessado": "SIA / SRA (projeto de remodelagem dos serviços aéreos)",
+   "assunto": "Assuntos diversos: proposta de não deliberar ato normativo e devolver o processo à superintendência para incorporar os gatilhos do projeto de remodelagem do serviço aéreo, além da terminologia",
+   "tema": [
+    "regulação normativa",
+    "remodelagem de serviços aéreos",
+    "assuntos diversos"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovada a sugestão de devolver os autos à área técnica",
+   "resumo_voto": "Área atualizou terminologias mas não incorporou os gatilhos aprovados pela diretoria; processo retorna para ajuste.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, propõe devolver à área técnica",
+     "ts": "0:36:30",
+     "confianca": "media",
+     "justificativa": "incorporar gatilhos aprovados no projeto"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "de acordo (Ricardo; nome não resolvido)",
+     "ts": "0:38:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rafael Botelho de Faria",
+     "voto": "de acordo; parabeniza a área",
+     "ts": "0:38:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "aprova a sugestão",
+     "ts": "0:38:50",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente: Juliano Noman como Diretor-Presidente substituto (inferido do texto da legenda e do config); votos dele atribuídos com confianca media.",
+  "«Diretor Rafael» identificado como Rafael Botelho de Faria (diretor substituto, mandatos.json), nome fora da lista do config.",
+  "«Diretor Ricardo» (relator do item 5 e votante) não resolvido: Ricardo Bezerra, Catanant e Luiz Ricardo não são claramente do período; registrado como não identificado.",
+  "Tiago Pereira declarou impedimento no item 3 (ex-superintendente de regulação econômica) e não votou no item 4.",
+  "Números de processo da legenda truncados/incertos; valores do item 3 conforme legenda.",
+  "Minutos de votos de seguidores aproximados."
+ ]
+}

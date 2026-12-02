@@ -1,0 +1,171 @@
+{
+  "meta": {"video_id": "TGz0WUlW1Pk", "fonte": "legenda automática do YouTube; falantes não identificados na legenda; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "10", "data": "2019-06-18", "formato": "presencial",
+    "presidente_da_sessao": "Botelho (Diretor-Presidente José Ricardo Botelho; inferido: lê voto-vista e conduz a pauta)",
+    "diretores_presentes": ["Botelho", "Juliano Noman", "Ricardo Bezerra"],
+    "ausentes": ["Ricardo Fenelon"],
+    "observacoes": ["Sessão encerrada às 16h43 de 18/06/2019 (vídeo ≈ 1h28).", "O vídeo começa no fim do item anterior (aprovação de acordo/chamamento), sem deliberação identificável.", "Muitos itens são votos-vista coletivos de Botelho e Noman sobre processos lidos em reuniões anteriores (a legenda grafa 2009 onde é 2019).", "Relator Ricardo Fenelon ausente: seus processos (Viracopos anexo 2, Brasília) ficaram com resultado condicionado ao seu voto; a RPC de Confins/Galeão/ASGA foi relatada pelo presidente em substituição."]
+  },
+  "itens": [
+    {
+      "id": "2", "ts": "0:00:32",
+      "processo": "00058.005221/2016-84 (número aproximado na legenda)", "interessado": "Requerente João Paulo Marinho dos Santos (piloto com surdez completa)",
+      "assunto": "Voto-vista coletivo sobre emenda aos RBAC 61 e 67 (licença de piloto privado e comercial e CMA para candidatos com surdez completa), para audiência pública de 30 dias",
+      "tema": ["certificação e licenças de pessoal", "regulação normativa (RBAC, audiência pública)", "inclusão / pessoas com deficiência"],
+      "relator": "Ricardo Bezerra", "resultado": "aprovado com as alterações propostas no voto-vista; segue para audiência pública de 30 dias",
+      "resumo_voto": "Voto-vista (Noman e Botelho) acompanha o relator na audiência pública, mas propõe: exame prático especial por modelo de aeronave no RBAC 61 (por causa dos alarmes sonoros da base de certificação) e retirada dos parágrafos que tratam de restrições em espaço aéreo controlado e comunicação por rádio, por extrapolar a competência da ANAC (art. 8º, XXI da Lei 11.182/2005; matéria do DECEA).",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "voto-vista (coletivo com Botelho): acompanha o relator na audiência pública, com alterações", "ts": "0:00:40", "justificativa": "alarmes sonoros fazem parte da base de certificação: exigir exame prático por modelo; restrições de espaço aéreo e rádio são competência do DECEA", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "voto-vista coletivo: acompanha o relator com alterações", "ts": "0:08:34", "justificativa": "mesmos argumentos do voto-vista coletivo", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "relator, aceita o complemento proposto", "ts": "0:09:00", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:09:19",
+      "processo": "00058.5850400/2017-19 (número aproximado na legenda)", "interessado": "Aeroportos Brasil Viracopos S/A",
+      "assunto": "Voto-vista coletivo sobre alteração unilateral do anexo 2 do contrato de concessão de Viracopos: obrigação de implantar RESA de 240 m x 150 m nas duas cabeceiras (prazo 31/12/2018); sustentação oral da concessionária (15 min)",
+      "tema": ["aeroportos_concessoes", "alteração contratual / equilíbrio econômico-financeiro", "segurança operacional (RESA)"],
+      "relator": "Ricardo Fenelon", "resultado": "sem proclamação: relator ausente; processo volta na próxima reunião para o voto do relator",
+      "resumo_voto": "Concessionária pediu para manter a RESA da cabeceira 33 em 90 x 90 m, pois ampliar exigiria encurtar a única pista e prejudicaria cargueiros. Voto-vista (Noman) vota pela alteração unilateral do item 8.1.4.1 do anexo 2, nos termos da concessionária, com apuração de desequilíbrio pela área técnica; Botelho acompanha o voto-vista.",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "voto-vista: altera unilateralmente o anexo 2 (mantém RESA 90 x 90 na cabeceira 33)", "ts": "0:25:17", "justificativa": "redução da única pista prejudica cargueiros e as projeções do aeroporto; memorando da SIA mostra conformidade de segurança; investimento ineficiente não atende ao interesse público", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha o voto-vista (voto coletivo com Noman)", "ts": "0:26:04", "justificativa": "já havia votado com o diretor que pediu vista", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "já havia votado (posição não clara na legenda)", "ts": "0:26:04", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:26:29",
+      "processo": "00058.048404/2015 (número aproximado na legenda)", "interessado": "Aeroportos Brasil Viracopos S/A",
+      "assunto": "Recurso contra advertência por não comprovar com 30 dias de antecedência a renovação do seguro de riscos operacionais (cláusula 3.1.1.6.1 do contrato); voto-vista de Botelho",
+      "tema": ["aeroportos_concessoes", "fiscalizacao_sancoes", "recursos administrativos", "seguros contratuais"],
+      "relator": "Ricardo Bezerra", "resultado": "retirado de pauta; Botelho propôs trazer juntos os três processos de apólices para decisão única",
+      "resumo_voto": "Botelho vota com o relator para manter a advertência, mas entende que a obrigação é única, independentemente do número de apólices que vencem na mesma data; para evitar decisões contraditórias ou bis in idem, propõe retirar de pauta e julgar em conjunto os demais processos.",
+      "votos": [
+        {"diretor": "Botelho", "voto": "voto-vista: acompanha o relator (mantém advertência), com tese de obrigação única; pede retirada de pauta", "ts": "0:39:36", "justificativa": "cláusula 3.1.1.6.1 gera uma só obrigação por data de vencimento; evitar bis in idem entre três processos", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "concorda com a tese (retirada de pauta)", "ts": "0:41:35", "confianca": "baixa"},
+        {"diretor": "Ricardo Bezerra", "voto": "relator, aceita a retirada", "ts": "0:41:29", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "5", "ts": "0:42:08",
+      "processo": "00058.021497/2018 (número aproximado na legenda)", "interessado": "Concessionária do Aeroporto de Brasília S/A",
+      "assunto": "Recurso contra indeferimento de revisão extraordinária por aumento imprevisível de custos (bombeiros); voto-vista de Botelho",
+      "tema": ["aeroportos_concessoes", "reequilíbrio econômico-financeiro", "recursos administrativos"],
+      "relator": "Ricardo Fenelon", "resultado": "relator manteve indeferimento (tese vencedora acompanhada por Noman e Bezerra); Botelho vencido",
+      "resumo_voto": "Botelho lembra que já havia votado contra a tese do relator e a favor da concessionária; Noman e Bezerra acompanham o relator; Botelho pede registro em ata de que foi vencido.",
+      "votos": [
+        {"diretor": "Botelho", "voto": "diverge do relator (favorável à concessionária); vencido", "ts": "0:43:46", "justificativa": "já manifestado em reunião anterior a favor da concessionária", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:43:32", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "0:43:36", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "6", "ts": "0:44:12",
+      "processo": "00066.010073/2018 (número aproximado na legenda)", "interessado": "Flyer Indústria Aeronáutica",
+      "assunto": "Pedido de reconsideração da Resolução 506/2019 (programa E-BR 2020, prazos de certificação de projeto de aeronave de pequeno porte)",
+      "tema": ["seguranca_certificacao", "recursos administrativos", "programa E-BR 2020"],
+      "relator": "Ricardo Bezerra", "resultado": "aprovado: nega provimento ao pedido de reconsideração",
+      "resumo_voto": "Recurso tempestivo, mas sem fatos novos: parecer da SAR concluiu que o novo cronograma não demonstra capacidade técnica e financeira, dado o histórico de pedidos de prorrogação; mantida a decisão de 18/02/2019.",
+      "votos": [
+        {"diretor": "Ricardo Bezerra", "voto": "relator, nega provimento", "ts": "0:50:04", "justificativa": "ausência de elementos técnicos novos; histórico de prorrogações; riscos na venda de aeronaves não certificadas", "confianca": "alta"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:50:19", "confianca": "alta"},
+        {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "0:50:22", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "7", "ts": "0:50:30",
+      "processo": "00066.008521/2018 (número aproximado na legenda)", "interessado": "Embraer S.A.",
+      "assunto": "Pedido de isenção do requisito 25.813(e) do RBAC 25 para instalação de porta de lavatório acionada eletricamente (Embraer 550), sem audiência pública",
+      "tema": ["seguranca_certificacao", "isenção de requisito", "aeronavegabilidade"],
+      "relator": "Ricardo Bezerra", "resultado": "aprovado",
+      "resumo_voto": "Nota técnica da GCP aponta interesse público e mitigações (critérios de desempenho da isenção, porta mantida aberta em pouso e decolagem); precedente de isenção de 2013; audiência pública desnecessária por efeito pontual (art. 27 da Lei 11.182).",
+      "votos": [
+        {"diretor": "Ricardo Bezerra", "voto": "relator, aprova a isenção", "ts": "0:55:42", "justificativa": "mantém nível de segurança; efeito pontual; respaldo em nota técnica", "confianca": "alta"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:56:14", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "0:56:16", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "8", "ts": "0:56:25",
+      "processo": "00058.057421/2016 (número aproximado na legenda)", "interessado": "Aeroporto da Pampulha (Belo Horizonte/MG)",
+      "assunto": "Revogação das decisões 26/2018 e 121/2018 sobre a coordenação (slots) do aeroporto da Pampulha",
+      "tema": ["aeroportos_concessoes", "slots / coordenação aeroportuária", "empresas_aereas"],
+      "relator": "Ricardo Bezerra", "resultado": "aprovado: mantida a coordenação da Pampulha, a reavaliar na próxima temporada",
+      "resumo_voto": "A área técnica via ausência de motivação para a coordenação, dada a vocação regional; mas, com a revogação da cautelar do TCU (Acórdão 464/2019) que reabre a discussão da política pública, o relator recomenda manter a coordenação e reavaliar na próxima temporada.",
+      "votos": [
+        {"diretor": "Ricardo Bezerra", "voto": "relator, mantém a coordenação (contra a revogação proposta pela área técnica)", "ts": "1:02:16", "justificativa": "decisão do TCU pode reabrir o debate sobre a política pública para o aeroporto", "confianca": "alta"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "1:02:25", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "1:02:28", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "9", "ts": "1:02:38",
+      "processo": "00058.103027/2014 (número aproximado na legenda)", "interessado": "Concessionária do Aeroporto Internacional de Guarulhos",
+      "assunto": "Recurso contra instauração de novo processo de revisão extraordinária",
+      "tema": ["aeroportos_concessoes", "reequilíbrio econômico-financeiro", "recursos administrativos"],
+      "relator": "Ricardo Bezerra", "resultado": "retirado de pauta para diligência",
+      "resumo_voto": "Retirado de pauta a pedido do relator para diligência e esclarecimentos.",
+      "votos": [
+        {"diretor": "Ricardo Bezerra", "voto": "relator, retira de pauta", "ts": "1:03:18", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "10", "ts": "1:03:24",
+      "processo": "00058.036370/2018 (número aproximado na legenda)", "interessado": "André Ribeiro Vilela (piloto)",
+      "assunto": "Recurso contra multa e suspensão de 90 dias do certificado de habilitação (voo rasante e toque na água da represa de Jurumirim, art. 299 do CBA)",
+      "tema": ["fiscalizacao_sancoes", "recursos administrativos", "segurança operacional"],
+      "relator": "Ricardo Bezerra", "resultado": "aprovado: nega provimento, mantida a decisão de primeira instância",
+      "resumo_voto": "Auto bem descrito; decisão motivada e dentro do limite do art. 301 do CBA; a suspensão provisória do CMA não é sanção, logo sem compensação.",
+      "votos": [
+        {"diretor": "Ricardo Bezerra", "voto": "relator, nega provimento", "ts": "1:16:58", "justificativa": "operação descuidada e negligente com risco a terceiros; suspensão do CMA não é penalidade", "confianca": "alta"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "1:17:08", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "1:17:11", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "11", "ts": "1:17:42",
+      "processo": "00065.106908/2014 (número aproximado na legenda)", "interessado": "Aeroclube de Uberaba",
+      "assunto": "Recurso contra julgamento de autos de infração e aplicação de penalidade",
+      "tema": ["fiscalizacao_sancoes", "recursos administrativos"],
+      "relator": "Ricardo Bezerra", "resultado": "retirado de pauta para novas diligências",
+      "resumo_voto": "Relator pede retirada de pauta para novas diligências.",
+      "votos": [
+        {"diretor": "Ricardo Bezerra", "voto": "relator, retira de pauta", "ts": "1:17:53", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "12", "ts": "1:18:07",
+      "processo": "00058.016726/2019 (número aproximado na legenda)", "interessado": "Concessionárias de Confins, Galeão e São Gonçalo do Amarante (ASGA)",
+      "assunto": "Primeira revisão dos parâmetros (RPC) das concessões de Confins e Galeão e segunda RPC de São Gonçalo do Amarante (fator Q e indicadores de qualidade de serviço) e alteração da Resolução 372/2015; instauração de audiência pública de 30 dias",
+      "tema": ["aeroportos_concessoes", "regulação normativa (audiência pública)", "qualidade de serviço / fator Q", "Confins", "Galeão", "São Gonçalo do Amarante"],
+      "relator": "Ricardo Fenelon (ausente; relatório e voto lidos pelo presidente Botelho em substituição)", "resultado": "aprovado: audiência pública de 30 dias",
+      "resumo_voto": "Contratos exigem a RPC de cinco em cinco anos com ampla discussão pública; a nota técnica 11/2019 propõe mudar o cálculo do fator Q de discreto para contínuo e reduzir indicadores do anexo 2; requisitos de competência e contratuais atendidos.",
+      "votos": [
+        {"diretor": "Botelho", "voto": "relator em substituição, aprova a audiência pública", "ts": "1:25:59", "justificativa": "metodologia aderente a boas práticas internacionais; requisitos contratuais cumpridos", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "1:26:30", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "1:26:34", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "13", "ts": "1:26:44",
+      "processo": "00058.048399/2015 (número aproximado na legenda)", "interessado": "Aeroportos Brasil Viracopos S/A",
+      "assunto": "Recurso contra julgamento de auto de infração e penalidade (mesma matéria do item 4: seguros)",
+      "tema": ["aeroportos_concessoes", "fiscalizacao_sancoes", "recursos administrativos"],
+      "relator": "Juliano Noman", "resultado": "retirado de pauta e encaminhado para apensamento ao processo do item 4",
+      "resumo_voto": "Em razão da deliberação do item 4, o relator sugere retirar de pauta e apensar ao processo julgado no item 4.",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, retira de pauta para apensar", "ts": "1:27:15", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": ["Item 4 (Viracopos, seguros; retirado para decisão conjunta)", "Item 9 (Guarulhos; diligência)", "Item 11 (Aeroclube de Uberaba; diligência)", "Item 13 (Viracopos; apensar ao item 4)"],
+  "limites_da_analise": [
+    "Legenda automática sem falantes identificados; votos de quem só acompanha o relator têm ts aproximado e confiança media/baixa.",
+    "Números de processo e de itens são aproximados (legenda erra dígitos); a legenda grafa 2009 onde o correto é 2019.",
+    "Presidente da sessão inferido como Botelho (leitura de voto-vista e condução da pauta); Luiz Ricardo, da lista do config, não aparece como diretor nesta sessão.",
+    "Item 3: resultado não proclamado (relator Fenelon ausente); posição de Bezerra não clara. Item 4: posição de Noman e Bezerra incerta.",
+    "O vídeo começa no fim do item 1 (aprovação de acordo/chamamento), sem conteúdo identificável.",
+    "Nome do relator do item 12 e do interessado do item 13 podem estar trocados pela legenda."
+  ]
+}

@@ -65,6 +65,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `monitorar.sh` | Monitor (Mac, sábado 08:00 pelo agendamento): coleta rápida de TODAS as agências da fila + pautas/calendários/consultas (bruto) e envia ao GitHub. Uso manual: bash pipeline/monitorar.sh Agendar: bash… |
 | `notas_cliente.py` | Notas «O que observar» para o cliente (skill notas-ao-cliente) e placar de cada decisão. Regra: só aparece o que se aplica aos processos/agenda daquele cliente; no máximo 5 notas, ordenadas por… |
 | `organizar.py` | — |
+| `pacote_demo.sh` | Pacote DEMO (Ouro) para uma entidade — skill pacote-demo. Saída em clientes/_prospeccao/<slug>/demo_pacote/ (fora do git). Uso: bash pipeline/pacote_demo.sh <slug> <ag> <AAAA-MM> [iris/circle/nery]… |
 | `pacote_mensal.sh` | Pacote mensal do cliente (skill pacote-mensal): 4 PDFs + checagens + cópia para entrega/. Uso: bash pipeline/pacote_mensal.sh clientes/<x>/<pasta> AAAA-MM |
 | `painel_dados.py` | Gera os JSONs do painel web (Painel ANTT · ANM) a partir dos bancos. Uso: python3 pipeline/painel_dados.py [pasta_saida] Depois: subir cada JSON como asset do artifact e atualizar… |
 | `pautas.py` | Pautas futuras e calendário (Proposta 2, bloco 4 · Agenda). Só fontes públicas; nada de contornar bloqueio. Uso: python3 pipeline/pautas.py <ag> [--proximas 3] - Calendário oficial:… |
@@ -83,6 +84,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `prospects_painel.py` | Painel de prospecção otimizado: documentos/comercial/prospects_painel.xlsx Junta prospects.csv + prospects_contatos.xlsx e calcula PRIORIDADE com dado da base: itens na diretoria nos últimos 24 meses… |
 | `radar.py` | Radar de Previsibilidade Regulatória — monitoramento contínuo de um cliente (1–2 páginas + resumo para e-mail). Quatro sinais + agenda, só FATOS com fonte (skill previsibilidade-regulatoria): 0.… |
 | `raio_x.py` | Atalho: python3 pipeline/raio_x.py clientes/<x>/<pasta> (= pipeline/monitoramento.py <pasta> raio_x) |
+| `recorte_entidade.py` | Recorte por entidade para os documentos do pacote (raio-X, agenda, temas do mês, radar, alerta), com a mesma regra do dossie_entidade.py: entidade no INTERESSADO (ou, sem interessado, no assunto),… |
 | `relatorio.py` | Relatório da consultoria (PDF, identidade Grupo Nery) a partir de uma pasta de semana do cliente. Uso: python3 pipeline/relatorio.py clientes/<cliente>/<AAAA-semNN> [--titulo "..."] [--agencia antt]… |
 | `relatorio_agencia.py` | Relatório de apresentação de uma agência (PDF Grupo Nery), montado da base. Uso: python3 pipeline/relatorio_agencia.py antt/anm Gera agencias/<ag>/apresentacao/{perguntas.md, respostas/,… |
 | `relatorio_diretoria.py` | PDF «Diretoria» de uma agência: quadro atual (foto, formação, minibio, mandato) + comparador (cada página = 1 pergunta com TODOS os diretores lado a lado) + lote de superintendentes + cobertura. Só… |
@@ -95,8 +97,10 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `revisar_portugues.py` | Revisão de português dos documentos (skill revisao-portugues): acentuação, crase óbvia, espaços, aspas e travessão. Não altera falas literais da legenda (entre «»). Uso: python3… |
 | `screenshots_relatorio.js` | — |
 | `secoes_consultoria.py` | Seções de consultoria do relatório (lidas de empresa.json), usadas por relatorio_empresa.py: - temas_consultoria: [{"titulo", "regex", "agencia"?, "desde"?}] → 1 página por assunto: como cada diretor… |
+| `selo_demo.py` | Carimba «DEMONSTRAÇÃO» num PDF pronto: selo grande na capa (página 1) e faixa no rodapé de todas as páginas. Uso: python3 pipeline/selo_demo.py arquivo.pdf [...] (sobrescreve o arquivo; usado por… |
 | `similares.py` | Casos semelhantes (Proposta 2, bloco 7): os N itens da base mais parecidos com um texto (assunto de pauta, resumo de processo), por busca textual ponderada (FTS5/bm25) + bônus por tema e empresa.… |
 | `split.py` | — |
+| `temas_mes.py` | Documento «Temas mais votados do mês» de uma agência (doc 2 do pacote demo/Ouro): ranking de temas decididos no mês, votos e divergências por tema, e o item mais recente de cada tema com relator,… |
 | `transparencia.py` | Quadro comparativo de transparência e facilidade das agências (skill transparencia-agencias). Lê data/<ag>/transparencia.json (notas do agente auditor-transparencia) + números da base e escreve… |
 | `triagem_eventos.py` | Triagem de eventos (audiências, workshops, participativas) por prioridade de análise (skill triagem-eventos). alta = audiência/consulta pública, tomada de subsídios, esclarecimento de leilão, revisão… |
 | `vacancias.py` | Estatísticas de vacância de cadeira titular a partir de data/vacancias.json. Uso: python3 pipeline/vacancias.py [agencia] Gera agencias/<agencia>/mandatos/{README.md,vacancias.csv}. |
@@ -148,6 +152,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | **nova-agencia** | Checklist para iniciar (ou retomar) uma nova agência reguladora no projeto — raiz virtual, config, inventário do canal, coleta no Mac, análise por subagentes, conferência, atas, mandatos, vacância,… |
 | **ordem-cronologica** | Em todo documento de cliente ou prospect, decisões, casos, linhas do tempo de acompanhamento e listas de processos vêm das MAIS RECENTES para as mais antigas, e o documento diz até que reunião a base… |
 | **ordem-diretoria** | Ordem fixa da diretoria em qualquer documento, tabela ou ficha — Diretor-Geral (ou Diretor-Presidente) primeiro, depois titulares por início de mandato, substitutos por último. Use sempre que listar… |
+| **pacote-demo** | Gera o pacote DEMO (Ouro) para um prospect de qualquer agência — Doc1 diretoria e mandatos + Raio-X, Doc2 temas mais votados do mês, Doc3 agenda e inteligência comparativa, Doc4 Radar + calendário,… |
 | **pacote-mensal** | Gera o pacote mensal completo de um cliente (1 relatório da empresa, 2 boletim, 3 raio-X, 4 agenda comparativa + planilha) com todas as checagens (densidade, falas, auditor, guardião) e copia para… |
 | **pagina-cheia** | Regra de densidade e escrita de TODOS os documentos de cliente (relatório da empresa, boletim, raio-X, agenda comparativa, demo) — nenhuma página técnica com espaço sobrando; o espaço livre vira… |
 | **perfis-dirigentes** | Perfis de diretores e superintendentes (foto oficial, formação, minibio, mandato) guardados no repositório em data/<ag>/dirigentes/ e prontos para qualquer relatório; atualiza quando alguém entra ou… |

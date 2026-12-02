@@ -1,0 +1,662 @@
+{
+ "meta": {
+  "video_id": "8tCH0yDlMbI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "2",
+  "data": "2019-02-12",
+  "formato": "presencial",
+  "presidente_da_sessao": "Botelho (Diretor-Presidente; inferido)",
+  "diretores_presentes": [
+   "Botelho",
+   "Ricardo Bezerra",
+   "Ricardo Fenelon",
+   "Juliano Noman"
+  ],
+  "ausentes": [
+   "Hélio Paes (deixou a diretoria em dez/2018; relator original do item 2)"
+  ],
+  "observacoes": [
+   "2ª reunião deliberativa de 2019, aberta às 15h09 de 12/02/2019 (a legenda diz 2009).",
+   "15 itens (11 a 13 julgados em bloco); sustentações orais nos itens 5 e 11 a 13; suspensão de 5 min por volta de 2:16.",
+   "A legenda termina em 2:41:14, sem a votação formal do item 15 nem o encerramento."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:14",
+   "processo": "00058.040250/2018-54 (numeração aproximada pela legenda)",
+   "interessado": "Infraero / Inframérica (Aeroporto de Brasília)",
+   "assunto": "Pedido de isenção temporária de cumprimento do requisito 3.5.4(3) do anexo à Resolução 279/2013 (validade de um ano do certificado CAP-BEA dos bombeiros de aeródromo, aeroportos classe 4); voto-vista de Ricardo Bezerra",
+   "tema": [
+    "segurança operacional",
+    "aeroportos",
+    "isenção temporária de requisito",
+    "bombeiros de aeródromo (CAP-BEA)",
+    "Brasília"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado, por maioria de votos no mérito do relator (extensão da isenção a outros aeroportos proposta no voto-vista não acolhida)",
+   "resumo_voto": "Isenção temporária concedida à operadora do aeroporto de Brasília até 31/07/2019 diante da transição normativa (proposta de validade de dois anos do CAP-BEA em curso). O voto-vista de Bezerra concordava com o relator e propunha estender a isenção aos demais aeroportos classe 4 que demonstrassem nível aceitável de segurança; o relator manteve o voto original.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, mantém o voto (isenção só para o operador do aeroporto de Brasília)",
+     "ts": "0:09:45",
+     "justificativa": "prefere analisar caso a caso, sem estender a isenção a aeroportos ainda desconhecidos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "voto-vista: concorda com o relator e propõe estender a isenção; sugestão não aceita, depois vota com o relator",
+     "ts": "0:02:00",
+     "justificativa": "prudência na transição normativa, indisponibilidade do interesse público (segurança operacional) e custos regulatórios; pede atuação da superintendência nos aeroportos fora do padrão",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:10:18",
+     "justificativa": "dificuldade em estender a isenção a casos ainda não conhecidos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "0:11:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:11:26",
+   "processo": "00058.503277/2016-08 (aprox.)",
+   "interessado": "Superintendência de Padrões Operacionais",
+   "assunto": "Emenda ao RBAC 61 (habilitações e certificados de pilotos); voto-vista de Ricardo Fenelon",
+   "tema": [
+    "regulação normativa",
+    "RBAC 61",
+    "habilitação de pilotos",
+    "segurança operacional"
+   ],
+   "relator": "Hélio Paes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Fenelon, após diligência, esclareceu que a concessão inicial da habilitação multimotor também revalida a habilitação monomotor (item 61.197), sem perda de nível de segurança; acompanhou o relator pela aprovação da emenda.",
+   "votos": [
+    {
+     "diretor": "Hélio Paes",
+     "voto": "relator, aprova (voto proferido na 19ª reunião de 2018; ausente nesta sessão)",
+     "ts": "0:11:26",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "voto-vista: acompanha o relator, aprova a emenda",
+     "ts": "0:11:40",
+     "justificativa": "coerência do texto; sem alteração do nível atual de segurança operacional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator (já votou)",
+     "ts": "0:13:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:13:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "0:13:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:14:06",
+   "processo": "00065.052518/2018-79 (aprox.)",
+   "interessado": "Concessionária do Aeroporto Internacional de Confins (BH Airport / CSA)",
+   "assunto": "Alteração do contrato de concessão (item 8.1.4.1 do PEA): adiamento da data de conclusão da segunda pista (31/12/2020), mantendo só o gatilho de 198 mil movimentos anuais; termo aditivo bilateral",
+   "tema": [
+    "aeroportos concessões",
+    "contrato de concessão",
+    "termo aditivo",
+    "Confins",
+    "investimentos / segunda pista",
+    "reequilíbrio econômico-financeiro"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto favorável à celebração de termo aditivo bilateral na forma proposta pela SRA, aceito pela concessionária e com anuência do financiador; SRA fica incumbida de formalizar.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova termo aditivo",
+     "ts": "0:16:30",
+     "justificativa": "concessionária e financiador de acordo; proposta ajustada conforme recomendação da procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:17:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:17:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "0:17:22",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:17:25",
+   "processo": "00058.047957/2015-49 (aprox.)",
+   "interessado": "Concessionária do Aeroporto Internacional de Guarulhos (GRU Airport)",
+   "assunto": "Recurso administrativo contra indeferimento de pedido de isenção da cláusula 8.4.1 do anexo 2 do contrato (alargamento da pista 09L/27R para código F até 31/12/2016); pedido de vista",
+   "tema": [
+    "aeroportos concessões",
+    "contrato de concessão",
+    "recurso administrativo",
+    "Guarulhos",
+    "alargamento de pista / investimento obrigatório",
+    "reequilíbrio econômico-financeiro"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "pedido de vista (Juliano Noman); julgamento adiado",
+   "resumo_voto": "Relator votou por conhecer o recurso e negar provimento (não reconhece a impraticabilidade da obra; precificada no leilão, vinculação ao edital e isonomia) e por celebrar termo aditivo substituindo o alargamento pela adequação dos acostamentos, com recomposição do equilíbrio econômico-financeiro em favor do poder concedente.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator: conhece e nega provimento; propõe termo aditivo com reequilíbrio",
+     "ts": "0:43:30",
+     "justificativa": "obra executável, impactos operacionais superáveis e precificada no leilão; vinculação ao instrumento convocatório; interesse público na adequação dos acostamentos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "pede vista",
+     "ts": "0:44:41",
+     "justificativa": "assunto delicado e complexo; precisa de análise mais detalhada",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:45:26",
+   "processo": "00066.010073/2018-82 (aprox.)",
+   "interessado": "Flyer Indústria Aeronáutica Ltda e outra empresa participante do programa",
+   "assunto": "Alteração de prazos da Resolução 345/2014 (programa de fomento à certificação de projetos de aviões de pequeno porte, PFC/ebr 2020); sustentação oral de Luiz Cláudio Gonçalves (Flyer)",
+   "tema": [
+    "certificação de aeronaves",
+    "regulação normativa",
+    "programa de fomento / aviação experimental",
+    "taxas (TFAC)",
+    "sustentação oral"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator votou por adiar por um ano as tarefas remanescentes, manter a contrapartida em 31/12/2020 e condicionar o usufruto da contrapartida ao cumprimento integral da tarefa 7.4.5, afastando a suspensão das empresas. A Flyer pediu prazo maior (adiar a taxa TFAC, dificuldades da crise econômica).",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova adiamento de um ano com condição ao usufruto da contrapartida",
+     "ts": "1:10:30",
+     "justificativa": "interesse público e segurança operacional; empresas cumpriram as entregas técnicas; suspende usufruto até o cumprimento integral da tarefa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:11:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "1:11:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "1:11:24",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:11:37",
+   "processo": "00058.150401/2007-09 (aprox.)",
+   "interessado": "Concessionária do Aeroporto Internacional de Viracopos",
+   "assunto": "Alteração unilateral do anexo 2 do contrato de concessão de Viracopos",
+   "tema": [
+    "aeroportos concessões",
+    "contrato de concessão",
+    "Viracopos"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "retirado de pauta a pedido do relator (mais prazo)",
+   "resumo_voto": "Relator solicitou a retirada de pauta para ter mais prazo; diretoria aprovou.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "retirada de pauta",
+     "ts": "1:11:59",
+     "justificativa": "pedido de mais prazo",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:12:10",
+   "processo": "00058.005359/2014-11 (aprox.)",
+   "interessado": "Superintendência de Regulação Econômica de Aeroportos (SRA)",
+   "assunto": "Instauração de audiência pública (30 dias) sobre resolução de informações contábeis dos administradores aeroportuários (tema 7 da agenda regulatória 2019/2020)",
+   "tema": [
+    "regulação normativa",
+    "audiência pública",
+    "informações contábeis / contabilidade regulatória",
+    "administradores aeroportuários",
+    "agenda regulatória"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto por nova audiência pública de 30 dias sobre a minuta que exige demonstrações contábeis e relatórios auxiliares das concessionárias e de aeroportos com mais de 50 mil movimentos anuais; ganho de previsibilidade e tratamento isonômico.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova audiência pública de 30 dias",
+     "ts": "1:16:30",
+     "justificativa": "acompanhamento da saúde financeira das concessionárias; previsibilidade e isonomia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:17:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:17:02",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "1:17:04",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:17:06",
+   "processo": "00058.307528/2018-69 (aprox.)",
+   "interessado": "Superintendência de Aeronavegabilidade",
+   "assunto": "Audiência pública (30 dias) para emenda ao RBAC 26 (aeronavegabilidade continuada de aviões categoria transporte): correção de erro material (parágrafos 26.21(c)(3) e (c)(4))",
+   "tema": [
+    "regulação normativa",
+    "audiência pública",
+    "RBAC 26",
+    "aeronavegabilidade continuada",
+    "certificação"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Correção de supressão não intencional de dois parágrafos na emenda de 2013, mantendo a harmonização com o regulamento americano (14 CFR part 26).",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova audiência pública de 30 dias",
+     "ts": "1:19:30",
+     "justificativa": "harmonização regulatória e correção de erro material",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:19:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:19:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "1:19:58",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:20:18",
+   "processo": "00058.504830/2016-66 (aprox.)",
+   "interessado": "Não informado",
+   "assunto": "Edição de emendas aos RBAC 43 e 137 (tema 23 da agenda regulatória 2017/2018)",
+   "tema": [
+    "regulação normativa",
+    "RBAC 43",
+    "RBAC 137",
+    "agenda regulatória"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "não claro na legenda (provável retirada ou não deliberação; o texto passa direto ao item 10)",
+   "resumo_voto": "Legenda ininteligível; não há voto identificável.",
+   "votos": []
+  },
+  {
+   "id": "10",
+   "ts": "1:20:46",
+   "processo": "00058.508688/2017-62 (aprox.)",
+   "interessado": "Superintendência (não identificada)",
+   "assunto": "Declaração de inaplicabilidade da IAC 2318-0788 (helipontos em clareiras), sem audiência pública",
+   "tema": [
+    "regulação normativa",
+    "revogação de norma",
+    "helipontos",
+    "estoque regulatório"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Revogação não causa prejuízo, pois os aspectos já constam em normativos vigentes (RBAC 91, 133 e 155); dispensa de audiência pública.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova declaração de inaplicabilidade",
+     "ts": "1:22:00",
+     "justificativa": "aspectos já cobertos em normativos vigentes; sem necessidade de audiência pública",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:22:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:22:22",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "1:22:24",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:22:48",
+   "processo": "00058.525616/2017-80 (aprox.)",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso administrativo contra decisão de julgamento de auto de infração e aplicação de multa diária (fase 1-B, Viracopos): componente novo terminal de passageiros e vias terrestres associadas; multa diária apurada até 14/08/2018; julgado em bloco com os itens 11 a 13; sustentação oral do advogado José Cardoso Dutra Júnior (cerca de 20 min)",
+   "tema": [
+    "aeroportos concessões",
+    "fiscalização e sanções",
+    "multa contratual diária",
+    "recurso administrativo",
+    "Viracopos",
+    "sustentação oral",
+    "devido processo legal"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "recurso conhecido e não provido por unanimidade (multas mantidas; ao todo cerca de R$ 324,46 milhões até 14/08/2018, segundo a legenda)",
+   "resumo_voto": "Preliminares de cerceamento de defesa e alteração do objeto (pontes de embarque) rejeitadas; mantidas as decisões da SRA: despachos decisórios 6, 7 e 10 (reconsideração no estacionamento). A multa do terminal de passageiros segue sendo apurada enquanto durar a inadimplência.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, conhece e nega provimento ao recurso, mantendo as multas",
+     "ts": "2:15:21",
+     "justificativa": "tramitação regular (coisa julgada administrativa na dosimetria; contraditório garantido); mora constituída pelo termo contratual (art. 397 do Código Civil); multa diária distinta da multa por evento; entregas parciais já reduzem o percentual faltante",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator (preliminares e mérito)",
+     "ts": "2:04:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator (preliminares e mérito)",
+     "ts": "2:04:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "2:16:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:23:16",
+   "processo": "00058.525617/2017-24 (aprox.)",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso administrativo contra decisão de julgamento de auto de infração e aplicação de multa diária (fase 1-B, Viracopos): componente área de pátio para aeronaves; julgado em bloco com os itens 11 a 13; sustentação oral do advogado José Cardoso Dutra Júnior (cerca de 20 min)",
+   "tema": [
+    "aeroportos concessões",
+    "fiscalização e sanções",
+    "multa contratual diária",
+    "recurso administrativo",
+    "Viracopos",
+    "sustentação oral",
+    "devido processo legal"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "recurso conhecido e não provido por unanimidade (multas mantidas; ao todo cerca de R$ 324,46 milhões até 14/08/2018, segundo a legenda)",
+   "resumo_voto": "Preliminares de cerceamento de defesa e alteração do objeto (pontes de embarque) rejeitadas; mantidas as decisões da SRA: despachos decisórios 6, 7 e 10 (reconsideração no estacionamento). A multa do terminal de passageiros segue sendo apurada enquanto durar a inadimplência.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, conhece e nega provimento ao recurso, mantendo as multas",
+     "ts": "2:15:21",
+     "justificativa": "tramitação regular (coisa julgada administrativa na dosimetria; contraditório garantido); mora constituída pelo termo contratual (art. 397 do Código Civil); multa diária distinta da multa por evento; entregas parciais já reduzem o percentual faltante",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator (preliminares e mérito)",
+     "ts": "2:04:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator (preliminares e mérito)",
+     "ts": "2:04:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "2:16:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "1:23:40",
+   "processo": "00058.525618/2017-79 (aprox.)",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso administrativo contra decisão de julgamento de auto de infração e aplicação de multa diária (fase 1-B, Viracopos): componente estacionamento de veículos (edifício-garagem); julgado em bloco com os itens 11 a 13; sustentação oral do advogado José Cardoso Dutra Júnior (cerca de 20 min)",
+   "tema": [
+    "aeroportos concessões",
+    "fiscalização e sanções",
+    "multa contratual diária",
+    "recurso administrativo",
+    "Viracopos",
+    "sustentação oral",
+    "devido processo legal"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "recurso conhecido e não provido por unanimidade (multas mantidas; ao todo cerca de R$ 324,46 milhões até 14/08/2018, segundo a legenda)",
+   "resumo_voto": "Preliminares de cerceamento de defesa e alteração do objeto (pontes de embarque) rejeitadas; mantidas as decisões da SRA: despachos decisórios 6, 7 e 10 (reconsideração no estacionamento). A multa do terminal de passageiros segue sendo apurada enquanto durar a inadimplência.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, conhece e nega provimento ao recurso, mantendo as multas",
+     "ts": "2:15:21",
+     "justificativa": "tramitação regular (coisa julgada administrativa na dosimetria; contraditório garantido); mora constituída pelo termo contratual (art. 397 do Código Civil); multa diária distinta da multa por evento; entregas parciais já reduzem o percentual faltante",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator (preliminares e mérito)",
+     "ts": "2:04:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator (preliminares e mérito)",
+     "ts": "2:04:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "2:16:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "2:30:19",
+   "processo": "00058.002995/2019-04 (aprox.)",
+   "interessado": "Superintendência de Tecnologia da Informação (STI)",
+   "assunto": "Alteração da Resolução 458/2017 (sistemas informatizados para registro e guarda de informações): admitir bancos de dados em blockchain da ANAC; audiência pública de 15 dias com webinar no YouTube",
+   "tema": [
+    "regulação normativa",
+    "audiência pública",
+    "tecnologia da informação / blockchain",
+    "diário de bordo digital",
+    "segurança da informação"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Proposta simplifica a aceitação de sistemas ao permitir registro em blockchain disponibilizado pela ANAC, com portarias futuras sobre acesso e uso; voto por audiência pública de 15 dias e webinar.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova audiência pública de 15 dias com webinar",
+     "ts": "2:34:00",
+     "justificativa": "solução mais segura para guarda de informações; amplia opções do regulado; interesse público",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "2:35:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "2:35:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "2:35:14",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "2:35:30",
+   "processo": "00800.518041/2018-19 (aprox.)",
+   "interessado": "Companhias aéreas (concessão de linhas aéreas)",
+   "assunto": "Extrapauta: alteração da Resolução 377/2016 para retirar o prazo máximo dos contratos de concessão das empresas aéreas (retirado de pauta na reunião anterior por falta de quórum)",
+   "tema": [
+    "empresas aéreas",
+    "regulação normativa",
+    "concessão de transporte aéreo",
+    "prazo contratual",
+    "extrapauta"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "deliberação em curso no fim do trecho disponível; resultado não captado na legenda",
+   "resumo_voto": "Relator manteve o voto (retirar o prazo máximo). Um diretor defendeu que deveria haver prazo (sugeriu 30 anos, como a área técnica); outro lembrou que o procedimento se parece mais com autorização e que o TCU aplica a lei de concessões apenas no que couber; a procuradoria não vê óbice a nenhuma das opções. Discutiu-se publicar apenas extrato do contrato. A transcrição termina antes da votação formal.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, mantém o voto (retirar prazo máximo)",
+     "ts": "2:35:40",
+     "justificativa": "procedimento difere da Lei 8.987 e se aproxima de autorização; procuradoria sem óbice",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "diverge do relator: defende prazo de 30 anos",
+     "ts": "2:37:10",
+     "justificativa": "na administração pública não existe contrato sem prazo; área técnica também sugeriu 30 anos",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "2:37:40",
+     "justificativa": "TCU aplica a lei de concessões só no que couber; sem reequilíbrio nesse tipo de contrato",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "2:38:08",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "6",
+   "assunto": "Alteração unilateral do anexo 2 do contrato de Viracopos",
+   "motivo": "retirada a pedido do relator Ricardo Fenelon (mais prazo)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processo e valores podem estar errados (números de processo marcados aprox.).",
+  "Nomes de diretores muito deturpados pela legenda (ex.: «juliana lohmann» = Juliano Noman; «diretor fernandão» = Ricardo Fenelon; «ricardo ferreira júnior» = Fenelon); atribuições inferidas pelo contexto.",
+  "Presidente da sessão não nomeado: inferido Botelho (Diretor-Presidente em 2019, conforme mandatos.json); votos dele com confiança baixa.",
+  "Item 1: relator da legenda como «juliana lohmann» interpretado como Juliano Noman; item 2: relator Hélio Paes, que não estava mais na diretoria.",
+  "Item 9 ininteligível na legenda; item 15: transcrição termina antes da votação; autoria dos três votos de seguidores/divergente não identificada.",
+  "Minutos de votos de quem acompanha o relator são aproximados."
+ ]
+}

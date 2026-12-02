@@ -1,0 +1,686 @@
+{
+ "meta": {
+  "video_id": "_I_3HYH_acY",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "12",
+  "data": "2019-07-17",
+  "formato": "presencial",
+  "presidente_da_sessao": "Botelho (Diretor-Presidente; inferido pelo mandatos.json)",
+  "diretores_presentes": [
+   "Botelho",
+   "Ricardo Bezerra",
+   "Ricardo Fenelon",
+   "Juliano Noman"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "12ª Reunião Deliberativa da Diretoria; início 17h11; atas das reuniões 8 a 11 e da 1ª extraordinária aprovadas.",
+   "Item 8 da pauta (Viracopos) foi antecipado por inversão de pauta.",
+   "Itens retirados: Infraero (TAC 001/2019), recurso revisão extraordinária 4.3.3, Infraero (TAC 003/2019) e item 16."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:36",
+   "processo": "1000.5804840/2015 (número aproximado pela legenda)",
+   "interessado": "Concessionária Aeroportos Brasil Viracopos (ABV)",
+   "assunto": "Voto-vista do diretor Ricardo Fenelon em recurso administrativo contra decisão em auto de infração e penalidade (obrigação de comprovar renovação de seguro); relatoria original de Ricardo Bezerra",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "concessão de aeroporto",
+    "seguros contratuais"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "voto-vista acompanha o voto-vista do Diretor-Presidente; SRA reavaliará casos semelhantes (art. 65 da Lei 9.784/99)",
+   "resumo_voto": "Fenelon acompanhou na íntegra o voto-vista do Diretor-Presidente (já acompanhado por Bezerra e Noman): obrigação de comprovar renovação do seguro surge a cada apólice a vencer, sendo única mesmo com várias apólices na mesma data. Determinou que a SRA avalie casos semelhantes já julgados e os submeta ao colegiado para reanálise.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "voto-vista: acompanha o voto do Diretor-Presidente",
+     "ts": "0:01:50",
+     "justificativa": "obrigação de renovação do seguro é única por vencimento; coerência das decisões do colegiado; determina reanálise de casos semelhantes pela SRA",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "de acordo com a determinação (já acompanhava o voto-vista do presidente)",
+     "ts": "0:03:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "de acordo (já acompanhava o voto-vista do presidente)",
+     "ts": "0:03:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "voto-vista original acompanhado; de acordo",
+     "ts": "0:03:43",
+     "justificativa": "autor do voto-vista acompanhado; presidente da sessão (inferido)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1.1",
+   "ts": "0:04:00",
+   "processo": "1000.5804840/2015-70 (número incerto na legenda)",
+   "interessado": "Concessionária (processo ligado ao anterior)",
+   "assunto": "Retirada de pauta do processo e anexação ao processo do item anterior, para providências cabíveis",
+   "tema": [
+    "recursos administrativos",
+    "concessão de aeroporto"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator pediu retirada e anexação ao processo anterior; colegiado concordou.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "pede retirada de pauta e anexação",
+     "ts": "0:03:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:04:33",
+   "processo": "1000.5853634/2017 (número aproximado)",
+   "interessado": "Aeroportos Brasil Viracopos (ABV) — aeroporto de Viracopos/Campinas",
+   "assunto": "Recurso administrativo contra indeferimento de pedido de revisão extraordinária por desapropriação de áreas não realizada pelo poder concedente (frustração de receitas não tarifárias e custos de arrendamento para duplicação de acesso); apreciado como 8º item da pauta, por inversão; sustentação oral do advogado da concessionária (Gustavo Salgueiro)",
+   "tema": [
+    "concessão de aeroporto",
+    "reequilíbrio econômico-financeiro / revisão extraordinária",
+    "sustentação oral",
+    "desapropriação de áreas",
+    "receitas não tarifárias"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por unanimidade (recurso conhecido; mantido indeferimento quanto à receita não tarifária, deferido quanto ao custo de arrendamento)",
+   "resumo_voto": "Voto: conhecer o recurso, manter o indeferimento da frustração de receitas não tarifárias por falta de comprovação do desequilíbrio (queda do PIB, projeções do próprio PGI), deferir o reequilíbrio dos custos de arrendamento das áreas de acesso; SRA avalia contratos de arrendamento e casos semelhantes (Guarulhos); sobrestamento do processo sancionador negado.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, nega parcialmente provimento",
+     "ts": "0:28:30",
+     "justificativa": "reconhece descumprimento do poder concedente, mas o reequilíbrio exige comprovação do prejuízo (Res. ANAC 355/2015; cláusula 6.20); concessionária não comprovou; coerência com outras decisões",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator (parabeniza o voto)",
+     "ts": "0:43:30",
+     "justificativa": "cabe à concessionária provar o desequilíbrio; área técnica não precisa propor cálculo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "0:43:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (presidente, inferido)",
+     "ts": "0:43:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:44:13",
+   "processo": "1000.6506098/2018-68 (aprox.)",
+   "interessado": "Infraero",
+   "assunto": "Recurso contra manutenção de certificado de descumprimento parcial de TAC (multa diária 001/2019)",
+   "tema": [
+    "recursos administrativos",
+    "TAC",
+    "fiscalização e sanções",
+    "Infraero"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator pediu retirada por dúvidas surgidas no debate; retorno em 30 dias.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "pede retirada de pauta",
+     "ts": "0:44:57",
+     "justificativa": "dúvidas surgidas entre os diretores",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:45:10",
+   "processo": "1000.5802182/2019-98 (aprox.)",
+   "interessado": "Concessionárias de Confins, Galeão e São Gonçalo do Amarante (ASGA)",
+   "assunto": "1ª revisão dos parâmetros da concessão (RPC) de Confins e Galeão e 2ª RPC de São Gonçalo do Amarante, quanto ao fator X: submissão a audiência pública",
+   "tema": [
+    "concessão de aeroporto",
+    "tarifas aeroportuárias / fator X",
+    "revisão dos parâmetros da concessão",
+    "audiência pública"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado",
+   "resumo_voto": "Aprovar submissão a audiência pública (IN 18/2019, mínimo 30 dias) da metodologia paramétrica do fator X e da minuta de resolução aplicável aos reajustes tarifários (NT 51/2019).",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova audiência pública",
+     "ts": "0:46:00",
+     "justificativa": "ouvir a sociedade; metodologia paramétrica do fator X (NT 51/2019)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:49:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:49:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:49:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:49:37",
+   "processo": "1000.5801130/2019-66 (aprox.)",
+   "interessado": "ABEAR (proponente); setor de transporte aéreo regular",
+   "assunto": "Proposta de emenda ao RBAC 121 (seção 121.645, combustível de contingência de 10% para 5%): submissão a duas audiências públicas de 30 dias",
+   "tema": [
+    "regulação normativa",
+    "RBAC 121",
+    "combustível de contingência",
+    "harmonização com anexo 6 da Convenção de Chicago",
+    "audiência pública"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado",
+   "resumo_voto": "Duas audiências: uma só para reduzir contingência de 10% para 5% (pedido da ABEAR) e outra para harmonizar com o Anexo 6 da Convenção de Chicago; alinhamento internacional, redução de emissões e custos; instrução suplementar sobre despacho.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova duas audiências públicas",
+     "ts": "0:50:30",
+     "justificativa": "harmonização internacional, redução de consumo/CO2 e custos; separar mudança pontual da revisão ampla",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator, com sugestão de diligência à área técnica",
+     "ts": "1:01:10",
+     "justificativa": "pede esclarecimento sobre por que não seguir a FAA; sugestão que não impede a aprovação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "1:02:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:02:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:02:57",
+   "processo": "1000.6550167/2016-37 (aprox.)",
+   "interessado": "PUC-RS (Faculdade de Ciências Aeronáuticas); alunos",
+   "assunto": "Resolução que revoga a Portaria 78/DGAC de 19/02/1999, que autorizava exames teóricos de piloto pela PUC-RS, com prazo de adaptação até 31/12/2019 (data aproximada)",
+   "tema": [
+    "regulação normativa",
+    "licenças de pessoal",
+    "revogação de portaria",
+    "isonomia"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado",
+   "resumo_voto": "Não há previsão legal para delegar elaboração e correção dos exames; sem critérios objetivos para estender a outras escolas (isonomia); revogar com prazo de adaptação.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova revogação",
+     "ts": "1:03:30",
+     "justificativa": "ausência de previsão legal para delegação; isonomia; parecer da PFE 77/2018",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "1:07:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:07:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:07:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:08:00",
+   "processo": "1000.6600373/2019-13 (aprox.)",
+   "interessado": "Elite Aviation Táxi Aéreo Ltda",
+   "assunto": "Pedido de isenção temporária do requisito 135.152(a) do RBAC 135 (gravador de dados de voo FDR) para aeronave Gulfstream G-IV",
+   "tema": [
+    "isenção de requisito",
+    "RBAC 135",
+    "táxi aéreo",
+    "segurança operacional"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado (indeferido o pedido de isenção)",
+   "resumo_voto": "Indeferimento: empresa não comprovou intenção de cumprir (sem nota de compra, sem STC, sem medidas mitigatórias); casos paradigmas (Passaredo etc.) não guardam relação; pode requerer novamente.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, indefere a isenção",
+     "ts": "1:08:30",
+     "justificativa": "falta de elementos que comprovem a intenção de cumprimento; paradigmas distintos; risco à segurança",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:15:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "1:15:12",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:15:14",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:15:16",
+   "processo": "1000.5806069/2019-16 (aprox.)",
+   "interessado": "Concessionária de aeroporto (nome não identificado na legenda)",
+   "assunto": "Recurso contra indeferimento de revisão extraordinária (evento 4.3.3, ocupação de áreas por massa falida)",
+   "tema": [
+    "recursos administrativos",
+    "reequilíbrio econômico-financeiro / revisão extraordinária",
+    "concessão de aeroporto"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Retirado: autos devolvidos à superintendência para notificar a concessionária sobre as motivações da decisão de 1ª instância, conforme recomendação da procuradoria.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "pede retirada de pauta",
+     "ts": "1:15:54",
+     "justificativa": "restituição à superintendência para notificação, por recomendação da PFE",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:16:28",
+   "processo": "1000.5851332/2016-24 (aprox.)",
+   "interessado": "Luiz Antônio da Silva (piloto)",
+   "assunto": "Pedido de isenção do requisito 67.113(c)(6) do RBAC 67 para obter CMA de 2ª classe, com visão monocular",
+   "tema": [
+    "isenção de requisito",
+    "RBAC 67",
+    "certificado médico aeronáutico",
+    "licenças de pessoal"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado (isenção concedida)",
+   "resumo_voto": "Concede isenção; piloto com CMA de 4ª classe há mais de 15 anos; verificar possibilidade de exigir teste de proficiência em voo.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, concede isenção",
+     "ts": "1:17:00",
+     "justificativa": "previsão no RBAC 67.11; experiência comprovada; caso a caso; requisitos da IN 107/2016 atendidos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:19:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:19:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:19:56",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:20:10",
+   "processo": "1000.5800535/2014-11 (aprox.)",
+   "interessado": "Concessionárias e administradores de aeroportos; ALEAN (pedido de retirada de pauta)",
+   "assunto": "Resolução sobre informações contábeis e societárias a serem apresentadas por administradores de aeroportos, com dispensa do relatório de alocação de custos mediante requerimento",
+   "tema": [
+    "regulação normativa",
+    "informações contábeis",
+    "concessão de aeroporto",
+    "fator X"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado (preliminar de retirada de pauta rejeitada)",
+   "resumo_voto": "Preliminar: pedido de retirada de pauta da associação rejeitado. Mérito: aprova resolução com inclusão de dispositivo que permite dispensa do relatório de alocação de custos mediante requerimento fundamentado.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova com inclusão de dispositivo",
+     "ts": "1:34:00",
+     "justificativa": "reduz assimetria de informação, comparabilidade, acompanhamento econômico-financeiro; flexibiliza art. 10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator (e rejeita a retirada de pauta na preliminar)",
+     "ts": "1:21:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:38:25",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:38:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:38:57",
+   "processo": "1000.5800221/2016-93 (aprox.)",
+   "interessado": "Setor de transporte aéreo público; ABEAR; Embraer (citada)",
+   "assunto": "Projeto prioritário de remodelagem dos serviços de transporte aéreo público: emendas aos RBAC 119, 121 e 135 e revogação da IAC 2021-001 (extinção das espécies de operação e das linhas aéreas sistemáticas)",
+   "tema": [
+    "regulação normativa",
+    "RBAC 119/121/135",
+    "certificação de empresas aéreas",
+    "linhas aéreas sistemáticas",
+    "remodelagem do transporte aéreo público"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova com ressalva: manter o limite entre RBAC 135 e 121 em 19 assentos e carga paga máxima de 3.400 kg (rejeitando PMD de 8.618 kg proposto pela equipe, por impacto em 40 aeronaves e 24 empresas); extinção das espécies de operação e das LAS; transição em até 3 anos; vigência em 120 dias; encaminhamentos à SPI e superintendências.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova com ressalva (mantém 3.400 kg)",
+     "ts": "1:39:30",
+     "justificativa": "modelo menos prescritivo e baseado em características da operação; impacto do PMD na frota e empresas sem ganho de segurança",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator (elogia o relator)",
+     "ts": "2:05:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "2:05:59",
+     "justificativa": "parabeniza o relator e a equipe do projeto",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator; cogitou vista mas desistiu",
+     "ts": "2:07:00",
+     "justificativa": "tinha dúvida esclarecida; parabeniza equipe (inferido como presidente)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "2:07:34",
+   "processo": "1000.5802535/2019-10 (aprox.)",
+   "interessado": "SIA — Superintendência de Infraestrutura Aeroportuária",
+   "assunto": "Revisão pontual dos RBAC 107, 108 e 139 e da Resolução 255/2012 (harmonização conceitual), complementar ao item anterior: audiência pública de 15 dias",
+   "tema": [
+    "regulação normativa",
+    "RBAC 107/108/139",
+    "segurança da aviação civil / aeroportos",
+    "audiência pública"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado",
+   "resumo_voto": "Leitura dispensada; harmonização conceitual sem ônus; submissão a audiência pública de 15 dias.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova audiência pública",
+     "ts": "2:08:00",
+     "justificativa": "harmonização conceitual sem alterar requisitos técnicos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "2:09:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "2:09:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "2:09:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "2:09:47",
+   "processo": "1000.5804307/2019-41 (aprox.)",
+   "interessado": "Inframérica, concessionária do aeroporto de São Gonçalo do Amarante (ASGA)",
+   "assunto": "Recurso contra indeferimento de revisão extraordinária por obras do poder concedente (anexo 3 do contrato; eventos 4.6, anexos 7 a 11, 15 a 18, e anexo 12, acesso viário)",
+   "tema": [
+    "concessão de aeroporto",
+    "reequilíbrio econômico-financeiro / revisão extraordinária",
+    "recursos administrativos",
+    "Infraero",
+    "São Gonçalo do Amarante"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado (recursos conhecidos e não providos)",
+   "resumo_voto": "Concessionária não comprovou o cabimento do pleito nem observou as cláusulas 2.34 a 2.36 e 6.25 do contrato e a Res. 355/2015 (não pediu autorização para assumir obras, não apresentou cronograma nem as built); não provimento.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:10:00",
+     "justificativa": "falta de suporte probatório; descumprimento de cláusulas 2.34-2.36 e 6.25; Res. ANAC 355",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "2:23:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "2:23:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "2:23:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "2:23:15",
+   "processo": "1000.6500783/2019 (aprox.)",
+   "interessado": "Infraero",
+   "assunto": "Recurso contra manutenção de certificado de cumprimento parcial de TAC (multa diária 003/2019)",
+   "tema": [
+    "recursos administrativos",
+    "TAC",
+    "fiscalização e sanções",
+    "Infraero"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Retirado pelo relator para ajustes.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "pede retirada de pauta",
+     "ts": "2:23:56",
+     "justificativa": "ajustes pendentes",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "14.1",
+   "ts": "2:24:00",
+   "processo": "não identificado (item 16 da pauta)",
+   "interessado": "não identificado",
+   "assunto": "Item 16 da pauta retirado (assunto e processo não identificáveis na legenda), junto com o item 15",
+   "tema": [
+    "retirado de pauta"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Retirado a pedido do relator, sem detalhes na legenda.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "pede retirada de pauta",
+     "ts": "2:24:06",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "2:24:12",
+   "processo": "1000.5802061/2018-19 (aprox.)",
+   "interessado": "Concessionárias de aeroportos (contratos de concessão)",
+   "assunto": "Resolução sobre metodologia de cálculo da indenização de bens reversíveis não amortizados em caso de extinção antecipada (relicitação, caducidade, falência): submissão a audiência pública de 30 dias",
+   "tema": [
+    "regulação normativa",
+    "bens reversíveis",
+    "extinção antecipada / relicitação / caducidade",
+    "concessão de aeroporto",
+    "audiência pública"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado",
+   "resumo_voto": "Aprova audiência pública de 30 dias para a minuta, que exclui encampação; busca viabilizar indenização de investimentos prudentes, previsibilidade e equilíbrio contratual (Leis 11.182/2005, 13.448/2017).",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova audiência pública",
+     "ts": "2:28:00",
+     "justificativa": "previsibilidade ao mercado; indenização de investimentos prudentes nos bens reversíveis",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "2:28:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "2:28:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "2:28:55",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "Item 1.1 (anexação de processo 1000.5804840/2015-70)",
+  "Infraero TAC 001/2019",
+  "Revisão extraordinária 4.3.3 (massa falida)",
+  "Infraero TAC 003/2019",
+  "Item 16 da pauta"
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo aproximados; nomes de diretores distorcidos (ex.: 'ricardo fenômeno junho' = Ricardo Fenelon Júnior; 'juliano numã' = Juliano Noman).",
+  "Votos de quem apenas acompanha o relator têm ts aproximado.",
+  "O presidente da sessão (Botelho) não é nomeado na legenda; atribuição inferida de mandatos.json (Diretor-Presidente em jul/2019), confiança media/baixa.",
+  "A numeração dos itens segue a ordem de deliberação, não a da pauta oficial (divergente por inversão e retiradas).",
+  "Item 1: o voto-vista original foi proferido na 10ª reunião (18/06/2019) e não está neste vídeo; Noman e Bezerra já o haviam acompanhado.",
+  "Interessado do item 8 (retirado) não identificado.",
+  "Item 10: ts do voto de Noman refere-se à preliminar (rejeição do pedido de retirada de pauta)."
+ ]
+}

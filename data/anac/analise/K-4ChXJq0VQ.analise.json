@@ -1,0 +1,187 @@
+{
+ "meta": {
+  "video_id": "K-4ChXJq0VQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~1:11:10); ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "16",
+  "data": "2018-08-07",
+  "formato": "presencial",
+  "presidente_da_sessao": "Ricardo Bezerra (Diretor-Presidente substituto, inferido)",
+  "diretores_presentes": [
+   "Ricardo Bezerra",
+   "Ricardo Fenelon",
+   "Hélio Paes"
+  ],
+  "ausentes": [
+   "Juliano Noman (provável; citado como se tivesse ressalva à ata)"
+  ],
+  "observacoes": [
+   "16ª reunião deliberativa de 2018, aberta às 15h10 e encerrada às 15h55; 4 itens, todos aprovados; aprovação da ata da 15ª reunião (24/07/2018) sem voto individual.",
+   "Vídeo começa em ~1:11:10 (trecho anterior não transcrito)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "1:12:30",
+   "processo": "00058.700302/2018-22",
+   "interessado": "SAR (Superintendência de Aeronavegabilidade)",
+   "assunto": "Proposta de emenda 09 ao RBAC 35 (requisitos de aeronavegabilidade: hélices)",
+   "tema": [
+    "regulação normativa",
+    "segurança / certificação de aeronavegabilidade",
+    "harmonização com FAA/EASA"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por todos os presentes",
+   "resumo_voto": "Sem contribuições na audiência pública; emenda harmoniza o RBAC 35 com o 14 CFR parte 35 (FAA) e requisitos europeus, mantendo ou elevando o nível de segurança.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova",
+     "ts": "1:16:00",
+     "confianca": "alta",
+     "justificativa": "harmonização com FAA e EASA, sem contribuições externas, mantém nível de segurança"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "1:16:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha (inferido; aprovado por todos os presentes)",
+     "ts": "1:16:35",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "1:16:49",
+   "processo": "00058.021028/2018-52",
+   "interessado": "Concessionária do Aeroporto Internacional de Brasília (Inframérica)",
+   "assunto": "Recurso administrativo contra indeferimento de pleito de revisão extraordinária (receitas não tarifárias e obras de saguão de embarque/desembarque; ~R$ 92 milhões)",
+   "tema": [
+    "aeroportos / concessão",
+    "reequilíbrio econômico-financeiro",
+    "recursos administrativos",
+    "matriz de risco",
+    "Aeroporto de Brasília"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "recurso conhecido e desprovido; aprovado por todos os presentes",
+   "resumo_voto": "Negou provimento: praça de alimentação não conta para a metragem mínima do saguão (anexo 2); não é obrigação superveniente; risco assumido pela concessionária (cláusula 5.3); parecer da Procuradoria favorável à decisão da SRA.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, nega provimento",
+     "ts": "1:18:00",
+     "confianca": "alta",
+     "justificativa": "não há fato novo; projeto executado de forma diversa; riscos alocados à concessionária; ausência de alteração unilateral"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "1:27:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "1:27:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:28:00",
+   "processo": "00058.541050/2017-33",
+   "interessado": "SAR",
+   "assunto": "Audiência pública (30 dias) para edição do RBAC 38 (emissões de CO2) e emenda ao RBAC 34 e aos RBAC 11 e 21",
+   "tema": [
+    "regulação normativa",
+    "consulta/audiência pública",
+    "meio ambiente / emissões",
+    "ICAO anexo 16"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por todos os presentes",
+   "resumo_voto": "Adoção por referência dos volumes 2 e 3 do anexo 16 da Convenção de Chicago (OACI); audiência pública por 30 dias.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova audiência pública",
+     "ts": "1:29:00",
+     "confianca": "alta",
+     "justificativa": "alinhar regulamento brasileiro a padrões OACI de emissões"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "aprova com ressalva",
+     "ts": "1:34:57",
+     "confianca": "media",
+     "justificativa": "documentos da OACI em inglês e de difícil acesso; atentar às contribuições na audiência"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:36:03",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:36:14",
+   "processo": "00058.017330/2018-14",
+   "interessado": "Concessionária do Aeroporto Internacional de Brasília (Inframérica)",
+   "assunto": "Recurso administrativo contra indeferimento de revisão extraordinária por perda de receita com eliminação das restrições de voos diretos em Congonhas (Resolução 378/2015); pleito ~R$ 73,3 milhões; houve sustentação oral",
+   "tema": [
+    "aeroportos / concessão",
+    "reequilíbrio econômico-financeiro",
+    "recursos administrativos",
+    "risco de demanda",
+    "Aeroporto de Brasília",
+    "Congonhas",
+    "sustentação oral"
+   ],
+   "relator": "Hélio Paes",
+   "resultado": "recurso conhecido e desprovido; aprovado por todos os presentes",
+   "resumo_voto": "Risco de demanda é da concessionária (cláusula 5.4.3); resolução não altera especificação do serviço (5.2.2); teoria da imprevisão inaplicável a concessão; parecer 151/2018 da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Hélio Paes",
+     "voto": "relator, nega provimento",
+     "ts": "1:45:00",
+     "confianca": "alta",
+     "justificativa": "risco de demanda alocado à concessionária; sem nexo causal comprovado; teoria da imprevisão não se aplica"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "1:54:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "1:54:40",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Quem preside não é nomeado na legenda; atribuído a Ricardo Bezerra como Diretor-Presidente substituto (fala «diretor presidente substituto» logo antes da leitura do item 1), confiança media.",
+  "Relator do item 3 aparece como «ricardo ferreira júnior»; interpretado como Ricardo Fenelon (Júnior).",
+  "Votos de seguidores de Bezerra nos itens 2 e 4 e de Fenelon no item 1 inferidos de «aprovado por todos os presentes»; confiança baixa.",
+  "Número dos processos transcrito de legenda (dígitos incertos); minutos de votos de seguidores aproximados.",
+  "Sustentação oral no item 4 por advogada da concessionária (nome incerto na legenda)."
+ ]
+}

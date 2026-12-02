@@ -1,0 +1,807 @@
+{
+ "meta": {
+  "video_id": "vUfEsk8Ek5c",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts em segundos do vídeo convertidos de data/transcricoes; ts de quem só acompanha o relator é aproximado",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "9",
+  "data": "2020-05-12",
+  "formato": "videoconferência (sessão virtual)",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Botelho",
+   "Catanant",
+   "Tiago Pereira"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "9ª Reunião Deliberativa de 2020, iniciada às 15h11 e encerrada às 17h53 de 12/05/2020.",
+   "20 itens da pauta (itens 9-11 votados em bloco e 12-13 retirados juntos) mais assunto diverso (avocação de processo da Azul).",
+   "Tiago Pereira declarou-se impedido nos itens 2, 4, 5 e 18 (atos como superintendente de regulação econômica de aeroportos).",
+   "Primeira sustentação oral em reunião virtual (item 14).",
+   "Item 15 (Passaredo): pedido de vista coletivo por Botelho e Catanant."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:01",
+   "processo": "00001.108026/2019-21 (aprox.; legenda)",
+   "interessado": "ANAC (ato ad referendum do Diretor-Presidente)",
+   "assunto": "Referendo da Resolução nº 553/2020, que alterou a Resolução nº 515/2019 (implantação de inspeção de segurança de agentes públicos / medidas de segurança no contexto da pandemia)",
+   "tema": [
+    "referendo de ato do Diretor-Presidente",
+    "regulação normativa",
+    "segurança da aviação civil"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Referendada a decisão ad referendum adotada pelo Diretor-Presidente; relatado em contexto de medidas de segurança acompanhadas durante o período.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, referenda",
+     "ts": "0:01:10",
+     "confianca": "media",
+     "justificativa": "decisão ad referendum adotada por ele; lê a decisão"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "aprova",
+     "ts": "0:02:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "aprova",
+     "ts": "0:02:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "aprova",
+     "ts": "0:02:12",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:02:51",
+   "processo": "00058.016069/2019-16 (aprox.; legenda)",
+   "interessado": "Concessionária do Aeroporto Internacional do Rio de Janeiro (Galeão)",
+   "assunto": "Recurso administrativo contra indeferimento de pedido de revisão extraordinária (item 4.3.3, ocupação de áreas por massa falida: Varig, VASP/Varig Log e SATA)",
+   "tema": [
+    "aeroportos concessões",
+    "reequilíbrio econômico-financeiro",
+    "recurso administrativo",
+    "Galeão"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade (Tiago Pereira impedido)",
+   "resumo_voto": "Conhece do recurso e nega provimento: sem comprovação cabal de que a constrição judicial das áreas causou o não arrendamento; risco suportável pela concessionária; estado das áreas conhecido (edital 1.33); cláusula 6.21 exige prova do prejuízo.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:12:10",
+     "confianca": "alta",
+     "justificativa": "ausência de prova do prejuízo; riscos assumidos pela concessionária; parecer da Procuradoria"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:12:14",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:12:22",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "impedido",
+     "ts": "0:07:20",
+     "confianca": "alta",
+     "justificativa": "declarou-se impedido por atos praticados como superintendente"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:12:57",
+   "processo": "00058.510535/2017-85 (aprox.; legenda)",
+   "interessado": "ANAC (SPO)",
+   "assunto": "Alteração do RBAC 91 e revogação da Instrução de Aviação Civil IAC 3206/2002 (transporte aéreo de restos mortais)",
+   "tema": [
+    "regulação normativa",
+    "RBAC",
+    "desregulamentação",
+    "transporte aéreo de restos mortais"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a emenda ao RBAC 91 e revoga a IAC 3206-0602; transfere ao operador aéreo o cumprimento das exigências de outros órgãos; tema submetido a consulta pública de 45 dias.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova emenda e revogação",
+     "ts": "0:19:06",
+     "confianca": "alta",
+     "justificativa": "racionalidade normativa, qualidade regulatória e Lei 13.726/2018"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:19:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:19:14",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:19:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:19:48",
+   "processo": "00058.xxxxx/2013 (número ilegível na legenda)",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso administrativo contra multa por atraso de 10 dias na comprovação de renovação de seguros (AI 4461/2016; cláusula 3.1.1.61, valor R$ 3.000,78)",
+   "tema": [
+    "aeroportos concessões",
+    "fiscalização e sanções",
+    "seguros contratuais",
+    "recurso administrativo",
+    "Viracopos"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade (Tiago Pereira impedido)",
+   "resumo_voto": "Nega provimento: a comprovação tempestiva da renovação dos seguros é instrumento de gestão de risco e não mero formalismo; processo sancionador regular; dosimetria já mínima (0,137 da multa diária máxima).",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:27:20",
+     "confianca": "alta",
+     "justificativa": "cláusula tem função de controle de riscos; atraso de fato ocorreu; multa já reduzida"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:27:39",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:27:44",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "impedido",
+     "ts": "0:27:42",
+     "confianca": "alta",
+     "justificativa": "impedimento por atos como superintendente"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:28:07",
+   "processo": "00058.0847x/2018 (aprox.; legenda)",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso administrativo contra decisão que manteve obrigação de pagar a contribuição variável das receitas brutas de 2017, com multa moratória de 2% e juros Selic",
+   "tema": [
+    "aeroportos concessões",
+    "contribuição variável",
+    "recuperação judicial",
+    "recurso administrativo",
+    "Viracopos"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade (Tiago Pereira impedido)",
+   "resumo_voto": "Nega provimento: recuperação judicial e pleitos de reequilíbrio não suspendem a exigibilidade; contrato prevê multa e juros.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:34:30",
+     "confianca": "alta",
+     "justificativa": "cobrança administrativa não é obstada pela recuperação judicial; pleitos de reequilíbrio incertos"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:34:43",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:34:47",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "impedido",
+     "ts": "0:31:59",
+     "confianca": "alta",
+     "justificativa": "impedimento por atos como superintendente de regulação econômica"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:34:58",
+   "processo": "00058.127xxx/2015 (aprox.; legenda)",
+   "interessado": "Departamento Aeroviário do Estado de São Paulo (DAESP) - aeroporto de Ribeirão Preto",
+   "assunto": "Recurso administrativo contra decisão de 2ª instância que somou três multas (AIs 793, 794 e 795/2015; R$ 105 mil) por deixar de implementar medidas do programa de controle de qualidade de segurança da aviação civil (AVSEC)",
+   "tema": [
+    "fiscalização e sanções",
+    "segurança da aviação civil (AVSEC)",
+    "aeroportos",
+    "recurso administrativo"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade (provimento parcial)",
+   "resumo_voto": "Provimento parcial: reforma a decisão de 2ª instância para considerar uma única infração e fixar a multa em R$ 35 mil (Resolução 25/2008, item 14 da tabela 3).",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, provimento parcial",
+     "ts": "0:41:20",
+     "confianca": "alta",
+     "justificativa": "o item da tabela trata de medidas no plural; unicidade do contexto fiscalizatório; precedente análogo"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:41:34",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:41:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:41:39",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:41:46",
+   "processo": "00065.0946x/2018 (aprox.; legenda)",
+   "interessado": "Jamerson de Lima Barreto (piloto)",
+   "assunto": "Pedido de revisão contra decisão da Diretoria que manteve a cassação de licenças e inabilitação por 2 anos (AI 4355/2018; apresentação de página falsificada de diário de bordo)",
+   "tema": [
+    "fiscalização e sanções",
+    "licenças de pilotos",
+    "fraude documental",
+    "pedido de revisão"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Não conhece do pedido de revisão: ausência de fatos novos ou circunstâncias relevantes (art. 65 da Lei 9.784); sem efeito suspensivo previsto.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:47:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:47:46",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:47:52",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:48:39",
+   "processo": "00058.047651/2019 (aprox.; legenda)",
+   "interessado": "ANAC (operadores aeroagrícolas)",
+   "assunto": "Emenda ao RBAC 137 (certificação e requisitos operacionais de operações aeroagrícolas): deixar de listar marcas de nacionalidade e matrícula nas especificações operativas",
+   "tema": [
+    "regulação normativa",
+    "RBAC",
+    "aviação agrícola",
+    "simplificação regulatória",
+    "agenda regulatória"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a emenda, dispensada consulta/audiência pública; retira a ANAC do caminho crítico da inclusão de aeronaves, sem prejuízo à segurança (item da agenda regulatória 2019/2020).",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova a emenda",
+     "ts": "0:51:30",
+     "confianca": "alta",
+     "justificativa": "desburocratização, alinhamento ao anexo 6 da OACI, ausência de impacto em segurança"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:51:44",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:51:49",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:51:58",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9-11",
+   "ts": "0:52:17",
+   "processo": "00058.012370/2020; 00058.012417/2020; 00058.012438/2020 (aprox.; legenda)",
+   "interessado": "Concessionárias dos aeroportos de Guarulhos, Brasília (Inframérica) e Viracopos",
+   "assunto": "Termos aditivos bilaterais aos contratos de concessão (2ª rodada) para prorrogar o pagamento das contribuições fixa e variável de 2020 até 18/12/2020, conforme MP 925/2020; contribuição variável corrigida pelo IPCA de maio a novembro",
+   "tema": [
+    "aeroportos concessões",
+    "covid-19 / medidas emergenciais",
+    "contribuição fixa e variável",
+    "termo aditivo",
+    "MP 925/2020"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade (três processos votados em bloco)",
+   "resumo_voto": "Aprova a celebração dos termos aditivos; incorpora recomendações da Procuradoria (citar a MP 925 e o processo). Concessionárias aceitaram a correção por IPCA.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "0:58:20",
+     "confianca": "alta",
+     "justificativa": "mitigar dificuldades financeiras de curto prazo na pandemia, na forma da MP 925"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:58:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:58:58",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:59:03",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12-13",
+   "ts": "0:59:11",
+   "processo": "00068.500710/2016 e 00068.500711/2016 (aprox.; legenda)",
+   "interessado": "Bolsa Aero Aviação Agrícola Ltda.",
+   "assunto": "Recursos administrativos contra decisões de 2ª instância (AIs 5832/2016 e 5833/2016)",
+   "tema": [
+    "fiscalização e sanções",
+    "aviação agrícola",
+    "recurso administrativo"
+   ],
+   "relator": "Botelho",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "O relator pediu retirada de pauta dos dois processos correlatos, por dúvidas surgidas, com recolocação em prazo de 30 dias; aceito.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, pede retirada de pauta",
+     "ts": "1:00:00",
+     "confianca": "alta",
+     "justificativa": "dúvidas e questionamentos surgidos no momento final"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "concorda com a retirada",
+     "ts": "1:00:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "1:01:07",
+   "processo": "00050.115005/2018-82 (aprox.; legenda)",
+   "interessado": "Marcos Ferreira Bezerra Filho (piloto)",
+   "assunto": "Recurso administrativo contra multa de R$ 2.800 e suspensão de 90 dias de licenças de helicóptero por uso de ficha de avaliação de piloto (FAP) ideologicamente falsa; sustentação oral do advogado Paulo Roberto Lima de Souza",
+   "tema": [
+    "fiscalização e sanções",
+    "licenças de pilotos",
+    "fraude documental",
+    "sustentação oral",
+    "recurso administrativo"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade (agravamento da sanção)",
+   "resumo_voto": "Nega provimento e reforma a decisão de 1ª instância em prejuízo do recorrente: multa de R$ 4.000 e suspensão por 120 dias; dá ciência ao MPF; reconhece duas agravantes (vantagem obtida e exposição ao risco).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, nega provimento e agrava sanção",
+     "ts": "1:23:27",
+     "confianca": "alta",
+     "justificativa": "FAP e diploma falsos; login pessoal usado; confiança no sistema; agravantes da vantagem e do risco à segurança"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:35:19",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:35:24",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:35:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "1:35:55",
+   "processo": "00066.003377/2014 (aprox.; legenda)",
+   "interessado": "Passaredo Transportes Aéreos",
+   "assunto": "Recurso administrativo contra 19 multas de R$ 7 mil (R$ 133 mil) por inspeções de manutenção em bases (São José do Rio Preto e Fortaleza) sem constar nas especificações operativas (AI 93/2014)",
+   "tema": [
+    "fiscalização e sanções",
+    "manutenção de aeronaves",
+    "empresas aéreas",
+    "recurso administrativo"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "pedido de vista coletivo (sem resultado)",
+   "resumo_voto": "Relator votou por provimento parcial: individualizar as multas por aeroporto (duas multas), citando proporcionalidade, demora de nove meses da ANAC em incluir as bases e art. 14 da Lei 13.848/2019. Dois diretores pediram vista.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provimento parcial",
+     "ts": "1:45:30",
+     "confianca": "alta",
+     "justificativa": "desproporção da punição; pedidos de inclusão anteriores à auditoria; demora da agência; adequação entre meios e fins"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "pede vista",
+     "ts": "1:47:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "pede vista",
+     "ts": "1:47:26",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "1:47:45",
+   "processo": "00058.015509/2020-43 (aprox.; legenda)",
+   "interessado": "ANAC / operadores aéreos brasileiros",
+   "assunto": "Alteração da Resolução nº 496/2018 (monitoramento, relato e verificação de emissões de CO2 da aviação internacional - CORSIA): adia o envio do relatório anual de emissões verificado para o fim de outubro de 2020 por causa da pandemia",
+   "tema": [
+    "regulação normativa",
+    "CORSIA / emissões de CO2",
+    "covid-19",
+    "sustentabilidade"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a prorrogação do prazo e pequenas alterações redacionais, mantendo a expressão peso máximo de decolagem certificado; vigência na publicação.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "1:53:00",
+     "confianca": "alta",
+     "justificativa": "ausência de verificador credenciado no Brasil e pandemia impedem deslocamento de verificadores estrangeiros"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:53:11",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:53:17",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:53:22",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "ts": "1:53:30",
+   "processo": "00058.013240/2020 (aprox.; legenda)",
+   "interessado": "ANAC / empresas aéreas (ABEAR, Gol)",
+   "assunto": "Flexibilização temporária e excepcional da Resolução nº 400/2016 (condições gerais de transporte aéreo) por causa da pandemia de covid-19",
+   "tema": [
+    "regulação normativa",
+    "direitos do passageiro",
+    "covid-19",
+    "empresas aéreas",
+    "Resolução 400"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade (com ressalva dos arts. 5º e 6º)",
+   "resumo_voto": "Aprova a flexibilização (prazo de comunicação de 72 para 24 horas, assistência material, reacomodação, atendimento ao consumidor, modalidade alternativa), ressalvados os arts. 5º e 6º da minuta, enviados à Procuradoria, com sobrestamento de processos sancionadores correlatos.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova com ressalva dos arts. 5º e 6º",
+     "ts": "2:03:10",
+     "confianca": "alta",
+     "justificativa": "queda de mais de 90% do tráfego, risco de insolvência das empresas, caso fortuito/força maior; equilíbrio com proteção do consumidor"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "concorda; acompanha o relator",
+     "ts": "2:03:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "2:03:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator; propõe consulta à Procuradoria sobre a data de adoção do entendimento",
+     "ts": "2:04:16",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "ts": "2:04:25",
+   "processo": "00058.025591/2018 (aprox.; legenda)",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso administrativo contra decisão que manteve a obrigação de pagar a sexta parcela da contribuição fixa de 2018 (R$ 179 milhões, vencida em 11/06/2018), com multa de 2% e juros Selic",
+   "tema": [
+    "aeroportos concessões",
+    "contribuição fixa",
+    "recuperação judicial",
+    "reequilíbrio",
+    "recurso administrativo",
+    "Viracopos"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por 3 votos (Tiago Pereira impedido)",
+   "resumo_voto": "Nega provimento: recuperação judicial não suspende a cobrança administrativa; pleitos de reequilíbrio não tornam o crédito ilíquido; oficiar a seguradora do resultado.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:19:25",
+     "confianca": "alta",
+     "justificativa": "crédito líquido, certo e exigível; reequilíbrio incerto e processo autônomo"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "2:19:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "2:20:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "impedido",
+     "ts": "2:11:16",
+     "confianca": "alta",
+     "justificativa": "declarou-se impedido por atos como superintendente"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "ts": "2:20:29",
+   "processo": "00066.028944/2019 (aprox.; legenda)",
+   "interessado": "Bombardier Aviation",
+   "assunto": "Isenção parcial do requisito 25.901(c) do RBAC 25 para a aeronave BD-700-2A12 (falha simples e vento cruzado intenso)",
+   "tema": [
+    "certificação de aeronaves",
+    "RBAC 25",
+    "isenção",
+    "segurança operacional"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Concede a isenção parcial, condicionada ao cumprimento de documento técnico da área (FICHA); sem consulta pública (efeito restrito ao solicitante, FAA já concedeu isenção equivalente).",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, concede a isenção parcial com condicionante",
+     "ts": "2:25:00",
+     "confianca": "alta",
+     "justificativa": "tratamento técnico adequado; isenção já existente na FAA; sem complexidade que exija consulta pública"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "2:25:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "2:26:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "2:26:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "ts": "2:26:38",
+   "processo": "00065.015216/2012 (aprox.; legenda)",
+   "interessado": "Já Destaque Aéreo Ltda. (nome incerto)",
+   "assunto": "Pedido de revisão de decisão monocrática de 2ª instância (nº 196) por não aplicação da atenuante de reconhecimento da prática de infração em 44 autos (aeronave operada com carga em cabine de passageiros sem aprovação)",
+   "tema": [
+    "fiscalização e sanções",
+    "empresas aéreas",
+    "pedido de revisão",
+    "atenuantes"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Não acolhe o pedido de revisão: sem fatos novos ou circunstâncias relevantes; a interpretação da Res. 25 à época não vinculava o desconto; súmula posterior não retroage (LINDB art. 24).",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, não acolhe a revisão",
+     "ts": "2:35:00",
+     "confianca": "alta",
+     "justificativa": "revisão é medida excepcional; segurança jurídica e irretroatividade da nova interpretação"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "2:35:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "2:35:32",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "2:35:38",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "Diversos",
+   "ts": "2:36:12",
+   "processo": "não informado",
+   "interessado": "Azul Linhas Aéreas",
+   "assunto": "Proposta de avocação de processo sancionador (recurso contra multa de R$ 560 mil, AI 5512/2018, reacomodação de 16 passageiros no voo Maceió-Belo Horizonte) para julgamento conjunto com o processo conexo (AI 5511/2018)",
+   "tema": [
+    "fiscalização e sanções",
+    "direitos do passageiro",
+    "empresas aéreas",
+    "avocação / conexão de processos"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade (avocação)",
+   "resumo_voto": "Aprovada a avocação do processo conexo para decisão conjunta pelo mesmo relator, evitando decisões conflitantes; submetida ao colegiado por governança.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, propõe avocação",
+     "ts": "2:36:12",
+     "confianca": "alta",
+     "justificativa": "conexão dos fatos, razoabilidade, celeridade, economia processual e risco de decisões conflitantes"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "concorda",
+     "ts": "2:38:20",
+     "confianca": "media",
+     "justificativa": "traz o tema ao colegiado por governança, em vez de decidir monocraticamente"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "concorda",
+     "ts": "2:40:00",
+     "confianca": "media",
+     "justificativa": "processos conexos; julgamento conjunto é adequado"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "aprova",
+     "ts": "2:42:00",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "12-13",
+   "processo": "00068.500710/2016 e 00068.500711/2016",
+   "interessado": "Bolsa Aero Aviação Agrícola Ltda.",
+   "motivo": "relator Botelho pediu retirada de pauta por dúvidas; recolocação em 30 dias"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes de diretores, números de processo e valores podem estar errados; números de processo marcados (aprox.; legenda) são reconstituições incertas.",
+  "Há apenas um marcador de tempo no .md; os ts foram calculados a partir de data/transcricoes/vUfEsk8Ek5c.json por busca de frases; ts de quem acompanha o relator são aproximados.",
+  "Diretor Rafael da legenda foi mapeado para Botelho (Rafael Botelho, relator nos itens 12-13, 18-20); diretor Ricardo/Ricardo Catalã para Catanant. Ricardo Bezerra aparece citado apenas como ex-diretor (mandato encerrado). Presidente Juliano Noman identificado pela fala do relator e por nota_presidente do config (Noman 2020-2023), confiança media quando só acompanha.",
+  "Item 7 (Jamerson de Lima Barreto): relator não identificado na legenda; Noman não aparece votando nominalmente, por isso não consta voto dele.",
+  "Item 15: o presidente não é citado no pedido de vista; a legenda diz vista coletiva para os dois diretores que pediram.",
+  "Item 1: número do processo ilegível; resolução referendada citada como 553/2020 (provável, legenda).",
+  "Votos de Catanant, Tiago e Noman nos itens 17 e Diversos têm ts e justificativas aproximados (áudio ruim e falas sobrepostas); trecho de sustentação oral do item 14 ininteligível na legenda."
+ ]
+}

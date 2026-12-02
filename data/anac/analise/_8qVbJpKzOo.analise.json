@@ -1,0 +1,625 @@
+{
+ "meta": {
+  "video_id": "_8qVbJpKzOo",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "13ª reunião deliberativa 2020 (Parte I)",
+  "data": "2020-07-08",
+  "formato": "remoto (videoconferência)",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente; inferido de mandatos.json e do relato do item 2, nome grafado como «juliana lohmann» na legenda)",
+  "diretores_presentes": [
+   "Botelho",
+   "Tiago Pereira",
+   "Catanant",
+   "Juliano Noman"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aberta às 15h06; a legenda diz 07/07/2020 e 10ª reunião, mas o título do vídeo indica 13ª reunião e 2020-07-08; mantida a data do título.",
+   "Aprovadas as atas da 12ª reunião deliberativa (23/06) e da 2ª extraordinária (01/07).",
+   "Item 14 não votado: reunião suspensa e retomada no dia seguinte às 9h30 (provável Parte II em outro vídeo).",
+   "Itens 8 e 9 julgados em conjunto."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:12",
+   "processo": "00072.000109/2015-?? (parcialmente ilegível na legenda)",
+   "interessado": "Stilus Táxi Aéreo Ltda. (grafia incerta; Belém/PA)",
+   "assunto": "Voto-vista do diretor Tiago Pereira em recurso administrativo contra decisão de 2ª instância em auto de infração nº 1648/2014 (58 operações com aeronaves fora das especificações operativas, ago-set/2010; multa de R$ 406 mil)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "infração continuada (Res. ANAC 472/2018, art. 37-A)",
+    "empresas aéreas (táxi aéreo)",
+    "dosimetria de multa"
+   ],
+   "relator": "Botelho",
+   "resultado": "relator original mantido por 2 a 2, com voto de minerva do Diretor-Presidente; recurso decidido conforme o voto do relator Botelho",
+   "resumo_voto": "Voto-vista (Tiago Pereira): atenuante cabível para as 58 operações e aplicação da infração continuada (f = 2), multa total de R$ 53.310,41, provimento parcial. Relator Botelho manteve o voto: sem norma vigente à época e, mesmo se houvesse, a conduta foi intencional (operou sabendo da regularização pendente), violando lealdade e boa-fé. Empate em 2 a 2; procurador confirmou o voto de qualidade do presidente (art. 7º da Lei das Agências).",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, mantém o voto original (contra a infração continuada)",
+     "ts": "0:07:00",
+     "justificativa": "inexistência de norma à época e, ainda que houvesse, intencionalidade e afronta ao dever de lealdade e boa-fé; mantém o voto proferido na reunião anterior",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "voto-vista: provimento parcial, aplica infração continuada, multa de R$ 53.310,41",
+     "ts": "0:01:30",
+     "justificativa": "atenuante cabível às 58 operações (documentação postada antes de 20/08/2010); nova resolução 472 em vigor desde 01/07/2020 permite infração continuada, sem conduta fraudulenta (f = 2)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o voto-vista (diverge do relator)",
+     "ts": "0:09:13",
+     "justificativa": "mesmo com a infração continuada, o valor alcançado é suficiente para punir e desencorajar prática corriqueira por esta e outras operadoras",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator original; voto de minerva no desempate de 2 a 2",
+     "ts": "0:10:42",
+     "justificativa": "isonomia, coerência regulatória e estabilidade das normas; processo antigo, agência amadurecendo sua jurisprudência (atribuição ao presidente é inferência)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:12:28",
+   "processo": "00058.040873/2018-27",
+   "interessado": "Rodrigues Sanches (grafia incerta)",
+   "assunto": "Pedido de revisão contra decisão em auto de infração (art. 302 do CBA c/c art. 60 da Res. 293: uso de aeronave privada em transporte remunerado de passageiros); notificação da decisão de 1ª instância assinada por terceiro em endereço desatualizado",
+   "tema": [
+    "fiscalização e sanções",
+    "pedido de revisão",
+    "nulidade de intimação",
+    "processo administrativo"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade; pedido de revisão acolhido, atos posteriores à decisão de 1ª instância anulados",
+   "resumo_voto": "Relator conhece e acolhe o pedido de revisão: anula os atos posteriores à decisão de 29/03/2019, devolve o prazo recursal com nova notificação, mantém efeito suspensivo até o fim da via administrativa e, por sugestão do procurador, remete os autos à procuradoria ao final para consolidar o entendimento sobre amplitude da nulidade. Rejeita a nulidade pela falta de manifestação sobre documentos da SFI (sem prejuízo demonstrado).",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:24:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:24:54",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:24:58",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, acolhe o pedido de revisão",
+     "ts": "0:15:00",
+     "justificativa": "vício de intimação (assinada por terceiro, em endereço diverso do cadastrado; interessado residente em Portugal) causou prejuízo ao direito de recurso; demais nulidades afastadas pela instrumentalidade das formas",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:25:12",
+   "processo": "00068.000358/2016-23",
+   "interessado": "Agrototal Aero Agrícola Ltda.",
+   "assunto": "Recurso administrativo contra decisão de 2ª instância em auto de infração nº 84/2016",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "aviação agrícola"
+   ],
+   "relator": "Catanant",
+   "resultado": "retirado de pauta a pedido do relator",
+   "resumo_voto": "Relator Catanant pediu a retirada de pauta para alinhar o caso com a jurisprudência de outros julgados da diretoria, com renovação do prazo de relatoria; sem objeção dos demais.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, pede retirada de pauta",
+     "ts": "0:25:40",
+     "justificativa": "alinhamento com a jurisprudência de casos já julgados pelo colegiado",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:26:26",
+   "processo": "1000.580141/2020-35 (grafia incerta)",
+   "interessado": "Superintendência de Padrões Operacionais (proposta normativa)",
+   "assunto": "Emenda ao RBAC 121: permitir início do treinamento operacional antes da aprovação inicial do programa de treinamento",
+   "tema": [
+    "regulação normativa (RBAC)",
+    "consulta pública",
+    "certificação de empresas aéreas",
+    "treinamento em simulador"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade; instauração de consulta pública",
+   "resumo_voto": "Relator vota pela consulta pública com a proposta alternativa da SPO: o detentor do certificado só poderá iniciar o treinamento antes da aprovação inicial se isso for autorizado expressamente pela ANAC (regra clara no regulamento, não por flexibilização informal); simuladores têm disponibilidade limitada no país.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:31:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:31:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova consulta pública com redação alternativa da SPO",
+     "ts": "0:28:30",
+     "justificativa": "a exigência da aprovação inicial deve constar na regra com possibilidade expressa de dispensa; análise da SPO leva em média 22 dias; escassez de simuladores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:31:44",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:31:54",
+   "processo": "00018.003232/2019-85 (grafia incerta)",
+   "interessado": "Superintendência responsável (proposta normativa)",
+   "assunto": "Edição do RBAC 161: planos de zoneamento de ruído de aeródromos; exclusão dos aeródromos privados (tema 16 da agenda regulatória 2019/2020)",
+   "tema": [
+    "regulação normativa (RBAC)",
+    "agenda regulatória",
+    "AIR",
+    "zoneamento de ruído",
+    "aeródromos privados"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade; emenda aprovada",
+   "resumo_voto": "Relator aprova a emenda: exclusão dos aeródromos privados da exigência do plano de zoneamento de ruído (sem interesse público na proteção do entorno), apoiada em AIR, consulta pública (09/12/2019 a 23/01/2020) e parecer da procuradoria; o tema continua em andamento para aeródromos públicos.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:35:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:35:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova a emenda ao RBAC 161",
+     "ts": "0:33:00",
+     "justificativa": "exclusão dos aeródromos privados reduz custos regulatórios ineficientes; respaldo em consulta pública, AIR e parecer da procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:35:16",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:35:31",
+   "processo": "00065.016353/2013-07",
+   "interessado": "Empresa de aerotáxi (nome ilegível na legenda; «Loc... Aerotáxi Ltda.»)",
+   "assunto": "Recurso administrativo contra decisão de 2ª instância (auto de infração: engajar aeronave em operação comercial fora das especificações operativas, RBAC 135; 80 voos, mar-mai/2013; multa de R$ 560 mil)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "infração continuada (Res. ANAC 472/2018, art. 37-A)",
+    "empresas aéreas (táxi aéreo)",
+    "dosimetria de multa"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade nos termos do voto do relator",
+   "resumo_voto": "Relator nega provimento ao recurso quanto à responsabilidade (o distrato só foi registrado no RAB em 24/03/2014), mas reforma a decisão para aplicar a infração continuada (f = 1,85), reduzindo a multa para R$ 74.178,70 (valor lido na legenda como 74 1781; incerto).",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:42:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, não provimento do recurso e reforma da decisão para aplicar infração continuada, multa de cerca de R$ 74 mil",
+     "ts": "0:37:30",
+     "justificativa": "empresa seguia responsável no RAB até 24/03/2014; nova Res. 472 permite a infração continuada; risco menor que operações não aprovadas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:42:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:42:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:42:37",
+   "processo": "00068.500535/2016-77",
+   "interessado": "Pelópidas Bernardi Aviação Agrícola e Cia. Ltda.",
+   "assunto": "Recurso administrativo contra decisão de 2ª instância (auto de infração nº 5638/2016: diário de bordo sem registro de dados em 77 voos; multa agravada para R$ 308 mil)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "nulidade processual",
+    "contraditório e ampla defesa",
+    "aviação agrícola"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade; decisão de 2ª instância anulada e autos devolvidos",
+   "resumo_voto": "Relator anula a decisão de 2ª instância por falta de intimação para alegações finais antes do agravamento da sanção (art. 44, §3º, Res. 472), com retorno dos autos à ASJIN para nova instrução e decisão.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:48:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, anulação da decisão de 2ª instância e retorno dos autos",
+     "ts": "0:44:30",
+     "justificativa": "não consta dos autos a intimação para alegações finais em caso de possível agravamento da sanção; garantia do contraditório e da ampla defesa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:48:41",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:49:18",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:49:38",
+   "processo": "00068.500710/2016-26",
+   "interessado": "Bolzaer Aviação Agrícola Ltda. (grafia incerta)",
+   "assunto": "Recurso administrativo contra decisão de 2ª instância (auto de infração nº 5032/2016: diário de bordo sem locais de pouso em 376 operações aeroagrícolas); julgado em conjunto com o item 9 (conexão)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "infração continuada (Res. ANAC 472/2018, art. 37-A)",
+    "diário de bordo",
+    "aviação agrícola",
+    "dosimetria de multa"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade; provimento parcial, multa reduzida (julgado em conjunto com o item 9)",
+   "resumo_voto": "Relator dá provimento parcial: infração continuada com f = 2, falha de controle medida por páginas do diário de bordo (41 páginas, nota técnica SPO 13/2016, válida só para este caso), sem dolo nem aumento de risco; multa total de R$ 44.821,87 para os dois processos (valor como lido, grafia incerta). Esclareceu que as multas somadas dos dois processos eram de R$ 1.993 mil.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:03:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provimento parcial e reforma da decisão para multa total de R$ 44.821,87",
+     "ts": "0:51:00",
+     "justificativa": "conduta sistemática sem dolo ou má-fé, sem incremento de risco à segurança de voo; razoabilidade e proporcionalidade; infração continuada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:03:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:03:43",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:49:38",
+   "processo": "00068.500711/2016-61",
+   "interessado": "Bolzaer Aviação Agrícola Ltda. (grafia incerta)",
+   "assunto": "Recurso administrativo contra decisão de 2ª instância (auto de infração nº 5833/2016, conexo ao item 8); distribuído ao diretor Catanant, apreciado em conjunto por prevenção",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "infração continuada (Res. ANAC 472/2018, art. 37-A)",
+    "diário de bordo",
+    "aviação agrícola"
+   ],
+   "relator": "Catanant (distribuição); apresentado por Tiago Pereira em conjunto com o item 8",
+   "resultado": "aprovado por unanimidade; provimento parcial, multa reduzida (julgado em conjunto com o item 9)",
+   "resumo_voto": "Apreciado em conjunto com o item 8, com o mesmo resultado (provimento parcial; multa total para os dois processos de R$ 44.821,87). Sem fala própria do diretor Catanant, que acompanhou o relator do item 8.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:03:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provimento parcial, conjunto com o item 8",
+     "ts": "0:51:00",
+     "justificativa": "ver item 8",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:03:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:03:43",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:04:31",
+   "processo": "00061.500917/2017-81",
+   "interessado": "Bolzaer Aviação Agrícola Ltda. (Restinga Seca/RS; grafia incerta)",
+   "assunto": "Recurso administrativo contra decisão de 1ª instância (manutenção de aeronave por pessoa não autorizada no hangar, RBAC 137.203; multa de R$ 7 mil e suspensão de 60 dias do certificado de operador aeroagrícola)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "suspensão de certificado",
+    "manutenção de aeronaves",
+    "aviação agrícola"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade; não provimento com reforma da dosimetria",
+   "resumo_voto": "Relator nega provimento (a aeronave estava em manutenção, com motor, hélice e painéis retirados), afasta as agravantes (hangar com acesso controlado) e reconhece atenuante: multa reduzida ao mínimo de R$ 4 mil, mantida a suspensão por 60 dias.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:13:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, não provimento e reforma da dosimetria: multa de R$ 4 mil e suspensão de 60 dias",
+     "ts": "1:06:30",
+     "justificativa": "aeronave comprovadamente em intervenção de manutenção; sem agravantes; atenuante por ausência de multa no último ano",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:13:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:13:16",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:13:30",
+   "processo": "00080.014566/2019-?? (grafia incerta)",
+   "interessado": "Superintendência de Administração e Finanças (SAF)",
+   "assunto": "Resolução sobre o parcelamento de créditos de contratos administrativos, cessão de uso, sanções pecuniárias do CBA e de contratos de concessão aeroportuária, TFAC e indenizações ao erário; instauração de consulta pública de 45 dias",
+   "tema": [
+    "regulação normativa (resolução)",
+    "consulta pública",
+    "parcelamento de créditos",
+    "concessão de infraestrutura aeroportuária",
+    "taxa de fiscalização da aviação civil"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade; consulta pública de 45 dias",
+   "resumo_voto": "Relator aprova a consulta pública: a proposta uniformiza o parcelamento administrativo (antes só havia o da Res. 472), evita esperar a inscrição em dívida ativa e preserva a saúde financeira dos regulados, com parecer favorável da procuradoria.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:20:04",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova a instauração de consulta pública de 45 dias",
+     "ts": "1:16:00",
+     "justificativa": "ausência de procedimento atrasa recebimento e regularização; benefício a regulados com valores elevados; parecer favorável da procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:20:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:20:12",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:20:12",
+   "processo": "00065.507559/2016-87",
+   "interessado": "MAP Transportes Aéreos Ltda. (grafia incerta)",
+   "assunto": "Recurso administrativo contra decisão de 2ª instância (auto de infração nº 5444/2016: 50 funcionários sem treinamento em transporte aéreo de artigos perigosos; multa agravada para R$ 350 mil)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "infração continuada (Res. ANAC 472/2018, art. 37-A)",
+    "artigos perigosos",
+    "empresas aéreas",
+    "dosimetria de multa"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade nos termos do voto do relator",
+   "resumo_voto": "Relator reconhece a infração continuada (Res. 566/2020, em vigor desde 01/07/2020) com f = 1,85 e reduz a multa de R$ 350 mil para R$ 58.004,32. A sessão repetiu a leitura do relatório por falha de áudio.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, conhece o recurso e reforma a decisão: multa de R$ 58.004,32",
+     "ts": "1:25:00",
+     "justificativa": "50 infrações idênticas apuradas na mesma ação fiscal configuram infração continuada; f = 1,85; sem atenuantes ou agravantes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:29:11",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:29:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:29:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "1:29:30",
+   "processo": "00065.068353/2016-28",
+   "interessado": "Azul S.A. (ex-Trip Linhas Aéreas)",
+   "assunto": "Recurso administrativo contra decisão de 2ª instância (autos de infração nºs 264 e 265/2015: 119 voos com discrepância técnica sem ação corretiva; multa de R$ 840 mil)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "infração continuada (Res. ANAC 472/2018, art. 37-A)",
+    "manutenção de aeronaves",
+    "empresas aéreas",
+    "dosimetria de multa"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator conhece o recurso e reforma a decisão: aplica a infração continuada aos 119 voos (f = 1,85), multa de R$ 99.686,25 (valor lido na legenda como 99 1686 e 25; incerto), mantendo R$ 7 mil no AI 264.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, conhece e reforma: infração continuada para os 119 voos, f = 1,85",
+     "ts": "1:32:00",
+     "justificativa": "condutas idênticas, mesmo enquadramento e mesma oportunidade fiscalizatória; Res. 566/2020 em vigor desde 01/07/2020",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:36:33",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:36:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:36:41",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "1:36:51",
+   "processo": "00018.015423/2019-08 (grafia incerta)",
+   "interessado": "Superintendência responsável (proposta normativa)",
+   "assunto": "Emenda ao RBHA 145 (tema 14 da agenda regulatória 2019/2020): desburocratização; deliberação prévia sobre consulta pública de 45 dias",
+   "tema": [
+    "regulação normativa (RBHA)",
+    "agenda regulatória",
+    "consulta pública",
+    "oficinas de manutenção"
+   ],
+   "relator": "Botelho",
+   "resultado": "não concluído; reunião suspensa por problemas técnicos e retomada no dia seguinte às 9h30",
+   "resumo_voto": "Relator concluiu a leitura do relatório (25 tópicos, 21 com alteração normativa; diligência sobre SGSO e fraudes; possibilidade de destacar a seção 145.12). A reunião foi suspensa por problemas de conexão antes da votação.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator (relatório lido; sem voto até a suspensão)",
+     "ts": "1:41:00",
+     "justificativa": "apresentou apenas o relatório",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "processo": "00068.000358/2016-23",
+   "interessado": "Agrototal Aero Agrícola Ltda.",
+   "motivo": "pedido de retirada pelo relator Catanant (alinhamento com jurisprudência)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros de nomes e números; números de processo e valores de multa reconstruídos, marcados como incertos.",
+  "Dois diretores em exercício tratados como Botelho (Rafael Botelho de Faria, diretor substituto, não o ex-Presidente José Ricardo Botelho) e Tiago Pereira (substituto em jul/2020; mandato titular só desde nov/2020).",
+  "«Diretor Ricardo» na votação foi atribuído a Catanant (Ricardo Catanant, relator dos itens 3 a 5): Ricardo Bezerra saiu em 03/2020. Inferência.",
+  "O presidente é grafado «juliana lohmann» na legenda; atribuído a Juliano Noman por mandatos.json.",
+  "Votos de quem acompanha o relator têm ts aproximado; confiança media.",
+  "Item 1: ordem e minutos dos votos aproximados; atribuição de cada voto (Noman com Botelho; Tiago e Catanant com o voto-vista) é inferida do relato de 2 a 2.",
+  "Item 9: sem número/valor próprio claro; resultado inferido do julgamento conjunto."
+ ]
+}

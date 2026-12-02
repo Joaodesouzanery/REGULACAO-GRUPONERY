@@ -1,0 +1,528 @@
+{
+ "meta": {
+  "video_id": "Q4ltwLL-NDs",
+  "fonte": "legenda automática do YouTube; sem marcadores de falante no trecho; ts = tempo do vídeo (sessão começa ~1:08:42); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "2",
+  "data": "2018-01-23",
+  "formato": "presencial",
+  "presidente_da_sessao": "Botelho (Diretor-Presidente; inferido)",
+  "diretores_presentes": [
+   "Botelho",
+   "Ricardo Bezerra",
+   "Ricardo Fenelon",
+   "Hélio Paes",
+   "Juliano Noman"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "2ª Reunião Deliberativa de 2018, iniciada às 15h15 e encerrada às 17h02; ata da 1ª RD (9/1) aprovada.",
+   "Itens 5, 6 e 8 da pauta (dois processos de Viracopos e um de Guarulhos, relator Hélio Paes) retirados de pauta.",
+   "Numeração dos itens segue a pauta falada; o item 9 (SAEG-GO) não teve número dito."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "1:09:26",
+   "processo": "00058.015988/2017-77 (número parcial)",
+   "interessado": "SAS (Superintendência de Acompanhamento de Serviços Aéreos)",
+   "assunto": "Revisão das Resoluções 338/2014 e 25/2008 (alocação de horários de chegada e partida em aeroportos coordenados, slots): submissão da proposta a audiência pública por 30 dias",
+   "tema": [
+    "empresas aéreas",
+    "slots / aeroportos coordenados",
+    "regulação normativa (resolução, audiência pública)"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator favorável à revisão normativa e à submissão da proposta a audiência pública por 30 dias; voto-vista de Ricardo Fenelon acompanha o relator.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova revisão e audiência pública de 30 dias",
+     "ts": "1:10:16",
+     "justificativa": "favorável à revisão normativa e à consulta pública após análise dos autos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "1:10:01",
+     "justificativa": "leitura do voto-vista; esclarecidas as dúvidas, acompanha o relator",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:10:43",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "1:10:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido: presidente vota por último; aprovado)",
+     "ts": "1:10:47",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "1:10:47",
+   "processo": "00058.071228/2014-22 (número parcial)",
+   "interessado": "Concessionária do Aeroporto Internacional de Guarulhos S.A. (GRU Airport)",
+   "assunto": "Recurso administrativo contra decisão que aplicou multa de R$ 3.037.528,07 (600 URTA) por atraso de 120 dias na entrega do Plano de Qualidade de Serviço (PQS) de 2014; sustentação oral da concessionária",
+   "tema": [
+    "aeroportos e concessões",
+    "fiscalização e sanções (multa, auto de infração)",
+    "recursos administrativos",
+    "qualidade de serviço (PQS)",
+    "Guarulhos (GRU)"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade — recurso não provido, multa mantida",
+   "resumo_voto": "Relator nega provimento: contrato (cláusulas 6.5 e anexo 2 item 10.1) exigia o PQS 30 dias antes do reajuste tarifário (11/07/2014); entregue só em 09/10/2014 (120 dias de atraso); multa de 5 URTA/dia (metade do máximo contratual) proporcional; Res. 372/2015 apenas ratificou entendimento preexistente; parecer PFE 302/2017. Concessionária alegou ambiguidade contratual, irretroatividade e desproporcionalidade (multa por formalidade, sem prejuízo ao usuário).",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, nega provimento ao recurso",
+     "ts": "1:30:30",
+     "justificativa": "atraso de 120 dias comprometeu a fiscalização da qualidade; interpretação contratual já era a da agência; sanção proporcional",
+     "tom": "técnico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator (fez pergunta sobre se a divergência surgiu antes ou depois do prazo; autor da pergunta não identificado com certeza)",
+     "ts": "1:32:28",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "1:34:04",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "1:34:06",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "1:34:08",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:34:10",
+   "processo": "00058.061038/2016-39 (número parcial)",
+   "interessado": "SIA (Superintendência de Infraestrutura Aeroportuária) / Polícia Federal",
+   "assunto": "Edição de resolução sobre embarque e desembarque de passageiros armados, despacho de armas de fogo e munição e transporte de passageiros sob custódia em aeronaves civis (substitui a IAC 107-1005, de acesso restrito), com emenda ao RBAC 175; vigência em 180 dias",
+   "tema": [
+    "segurança da aviação civil",
+    "regulação normativa (resolução)",
+    "transporte de armas e munições",
+    "artigos perigosos (RBAC 175)",
+    "Polícia Federal"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Regra geral passa a ser o não porte de arma a bordo; embarque armado restrito a agentes da ativa com comprovada necessidade (escolta, custódia, vigilância, deslocamento a serviço); até duas armas curtas e munição limitada; fuzil de precisão apenas despachado; norma de acesso livre com anexo de sanções; 247 contribuições na audiência pública (54 aceitas, 55 parcialmente, 138 não acatadas); validada pelo diretor-geral da PF.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova resolução e emenda ao RBAC 175",
+     "ts": "1:57:30",
+     "justificativa": "regra atual incompatível com o Anexo 17 de Chicago e o PNAVSEC; maior segurança e transparência; coordenação com a PF",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:57:51",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:57:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "1:57:57",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "1:58:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:58:02",
+   "processo": "00058.015106/2017-62 (número parcial)",
+   "interessado": "SAR (Superintendência de Aeronavegabilidade)",
+   "assunto": "Proposta de audiência pública (30 dias) para emenda ao RBAC 23 sobre requisitos de aeronavegabilidade para sistemas de visão com display transparente no campo de visão do piloto (head-up display), harmonizando com a FAA/EASA",
+   "tema": [
+    "segurança e certificação",
+    "aeronavegabilidade (RBAC 23)",
+    "regulação normativa (audiência pública)"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Harmonização com norma da FAA facilita o comércio internacional, mantém a segurança, reduz custos de certificação e a necessidade de condições especiais; audiência pública de 30 dias.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova audiência pública",
+     "ts": "2:00:30",
+     "justificativa": "harmonização internacional sem custos adicionais e com redução de condições especiais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "2:01:21",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "2:01:22",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "2:01:23",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "2:01:24",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "2:03:56",
+   "processo": "00058.502364/2017-11 (número parcial)",
+   "interessado": "BH Airport (Concessionária do Aeroporto Internacional de Confins S.A.)",
+   "assunto": "Recurso administrativo contra o cálculo do Fator Q aplicado ao reajuste tarifário de 2017 (bonificação de 0,46% fixada pela ANAC vs. 1,6% pretendida; arredondamento em uma casa decimal pela Res. 372/2015); sustentação oral",
+   "tema": [
+    "aeroportos e concessões",
+    "tarifas aeroportuárias (Fator Q)",
+    "reequilíbrio econômico-financeiro",
+    "recursos administrativos",
+    "Confins (CNF)"
+   ],
+   "relator": "Hélio Paes",
+   "resultado": "aprovado por unanimidade — recurso conhecido e não provido",
+   "resumo_voto": "Prática da agência desde o primeiro reajuste é usar uma casa decimal para comparar indicadores com metas; Res. 372/2015 é norma geral que não altera valores de meta, apenas disciplina a comparação, logo sem desequilíbrio econômico-financeiro. Concessionária sustentou que a regra é superveniente ao contrato de 2014 e afeta o equilíbrio.",
+   "votos": [
+    {
+     "diretor": "Hélio Paes",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:08:00",
+     "justificativa": "Res. 372/2015 aplica-se a todas as concessões; metas contratuais inalteradas; área técnica e parecer da PFE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "2:16:49",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "2:16:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "2:16:59",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "2:17:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "2:17:23",
+   "processo": "00058.254/2007 (número parcial)",
+   "interessado": "Superintendência do Serviço Aéreo do Estado de Goiás (SAEG)",
+   "assunto": "Pedido de isenção temporária (prorrogação por 180 dias) da validade de habilitações de tipo de quatro pilotos (RBAC 61, 61.19), por dificuldades orçamentárias",
+   "tema": [
+    "segurança e certificação",
+    "licenças e habilitações de pilotos (RBAC 61)",
+    "isenção de requisito regulamentar",
+    "operador de aviação pública estadual"
+   ],
+   "relator": "Hélio Paes",
+   "resultado": "aprovado por unanimidade — isenção negada",
+   "resumo_voto": "Relator vota contra: pedido fora do prazo de 120 dias de antecedência (RBAC 11), sem identificação completa dos requisitos nem demonstração de que a isenção não afetaria a segurança; questão orçamentária não cabe ao colegiado; há centros de treinamento aprovados para o tipo. Área técnica havia proposto deferimento (minuta de decisão).",
+   "votos": [
+    {
+     "diretor": "Hélio Paes",
+     "voto": "relator, vota contrariamente à isenção",
+     "ts": "2:23:45",
+     "justificativa": "pedido intempestivo, sem demonstração de segurança operacional equivalente; razão orçamentária fora do escopo técnico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "2:24:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "2:24:12",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "2:24:13",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "2:24:16",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "2:24:30",
+   "processo": "00058.031831/2015-17 (número parcial)",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recursos administrativos contra a Decisão 190/2016 (primeira revisão extraordinária do contrato de concessão) e contra decisões que declararam intempestivo recurso; incidente prévio: pedido da concessionária de retirada de pauta para sustentação oral, indeferido",
+   "tema": [
+    "aeroportos e concessões",
+    "reequilíbrio econômico-financeiro (revisão extraordinária)",
+    "recursos administrativos",
+    "Viracopos (VCP)"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade — pedido de retirada de pauta indeferido; recurso de 28/07/2017 não conhecido (intempestivo); recursos de 11 e 16/08/2017 conhecidos e não providos",
+   "resumo_voto": "Relator adota o parecer PFE 12/2017: prazo recursal de 10 dias (art. 59 da Lei 9.784/99) esgotado (13 meses desde decisão sobre P14-001/002 e 7 meses desde a Decisão 190/2016); anuência do MTPA só condiciona a forma do reequilíbrio, não a eficácia; prazo de 30 dias da Res. 355/2015 não é prazo recursal; não há exigência de indicar prazo na comunicação.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, indefere retirada de pauta; não conhece 1º recurso e nega provimento aos demais",
+     "ts": "2:27:00",
+     "justificativa": "inexistência de razão de fato para ausência de todos os patronos; preclusão administrativa e segurança jurídica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator (inclusive no indeferimento do adiamento)",
+     "ts": "2:27:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator (concorda integralmente quanto ao adiamento)",
+     "ts": "2:27:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator (quanto ao adiamento: sem empecilho)",
+     "ts": "2:27:56",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "2:45:24",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "2:45:30",
+   "processo": "00058.009637/2017-26 (número parcial)",
+   "interessado": "SAS (Superintendência de Acompanhamento de Serviços Aéreos)",
+   "assunto": "Resolução sobre designação e utilização de frequências para serviços aéreos regulares internacionais de empresas brasileiras (revisão das Res. 26/2008 e 57/2008): instauração de audiência pública por 45 dias, com sessão presencial",
+   "tema": [
+    "empresas aéreas",
+    "frequências internacionais",
+    "regulação normativa (audiência pública)"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Elimina alocação de frequências em mercados com livre determinação de capacidade, simplifica consultas, altera critérios de alocação, utilização e perda de frequências e de publicação; item da agenda regulatória 2015/16 prorrogado.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova audiência pública de 45 dias",
+     "ts": "2:49:00",
+     "justificativa": "celeridade e racionalização do processo de alocação de frequências internacionais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "2:49:35",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "2:49:37",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "2:49:38",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "2:49:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "2:49:42",
+   "processo": "00058.538364/2017-05 (número parcial)",
+   "interessado": "Tio Táxi Aéreo Ltda. (nome pela legenda, incerto)",
+   "assunto": "Outorga de concessão para exploração de serviço de transporte aéreo público regular de passageiros e carga por 10 anos",
+   "tema": [
+    "empresas aéreas",
+    "outorga de concessão de serviço aéreo",
+    "regulação normativa (revisão da Res. 377/2016)"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Pareceres técnicos e da PFE favoráveis; empresa regular; relator propõe também avaliar em 90 dias revisão da Res. 377/2016 para que o prazo de outorga seja compatível com o planejamento e investimento do setor.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova outorga por 10 anos e propõe avaliar revisão da Res. 377/2016 em 90 dias",
+     "ts": "2:53:00",
+     "justificativa": "requisitos legais e técnicos atendidos; prazo de outorga deve refletir ciclo de investimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "2:54:18",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "2:54:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "2:54:22",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "2:54:25",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta",
+   "ts": "2:54:27",
+   "processo": "não informado",
+   "interessado": "Ocean Air Linhas Aéreas S.A. (Avianca)",
+   "assunto": "Referendo de decisão ad referendum sobre concessão para exploração de serviço de transporte aéreo público regular de passageiros e carga",
+   "tema": [
+    "empresas aéreas",
+    "outorga de concessão de serviço aéreo",
+    "referendo"
+   ],
+   "relator": "Diretor-Presidente (não identificado com certeza)",
+   "resultado": "aprovado por unanimidade (referendo)",
+   "resumo_voto": "Processo extrapauta (art. 7º da IN 33/2010) recebido pelo Diretor-Presidente; colegiado ratifica a decisão; diretor lembra que as considerações sobre o prazo da concessão valem como no processo anterior.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "propõe referendo; aprovado",
+     "ts": "2:54:53",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "de acordo (referenda)",
+     "ts": "2:55:21",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "5 — Aeroportos Brasil Viracopos: recurso contra decisão em auto de infração",
+   "relator": "Hélio Paes",
+   "motivo": "necessidade de maiores esclarecimentos para instrução; prorrogação do prazo de relatoria por 30 dias",
+   "ts": "2:02:00"
+  },
+  {
+   "item": "6 — Aeroportos Brasil Viracopos: recurso sobre manutenção de obrigação contratual e pagamento de parcela da contribuição fixa 2017",
+   "relator": "Hélio Paes",
+   "motivo": "idem",
+   "ts": "2:02:00"
+  },
+  {
+   "item": "8 — Concessionária do Aeroporto Internacional de Guarulhos: recurso contra indeferimento de revisão extraordinária (áreas ocupadas)",
+   "relator": "Hélio Paes",
+   "motivo": "idem",
+   "ts": "2:02:00"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática sem marcadores de falante; votos de seguidores têm ts aproximado e confianca media/baixa; a ordem Noman, Fenelon, Bezerra, Paes e Botelho nos seguimentos é inferida.",
+  "Presidente (Botelho) não é nomeado; atribuição por mandatos.json (Diretor-Presidente em 2018) com baixa confiança; o relator do referendo Ocean Air não foi identificado.",
+  "Nomes distorcidos pela legenda: Ricardo Fenelon aparece como 'ricardo ferreira júnior'; Juliano Noman como 'juliana lohmann'/'juliano numã'. Números de processo parciais; valor da multa (R$ 3.037.528,07) inferido da legenda confusa (13 milhões/três milhões).",
+  "Item 1: o texto sugere voto-vista de Fenelon, mas a ordem das falas é ambígua.",
+  "Item 10: votos sobre o adiamento e sobre o mérito foram agrupados; o mérito só tem 'acompanha' genérico no minuto 2:45:24.",
+  "Item 12: nome da empresa (Tio Táxi Aéreo) incerto; extrapauta Ocean Air: legenda sem detalhes.",
+  "Diretor 'Luiz Ricardo' aparece apenas como etiqueta de falante inferido; não considerado presente."
+ ]
+}

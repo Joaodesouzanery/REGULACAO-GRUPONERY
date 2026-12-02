@@ -9,10 +9,10 @@ Config pública (sem dado sigiloso): data/radar/<slug>.json = {nome, marca, agen
 Uso: python3 pipeline/radar.py <slug> [--novidades]   (--novidades: imprime só se houver alerta; código de saída 3 = sem novidade)"""
 import sys, os, re, json, datetime, statistics
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import previsao, mapa_tema, prazos, retiradas, design as d
+import previsao, mapa_tema, prazos, retiradas, recorte_entidade as RE_, design as d
 from desfecho import desfecho_item
 E = d.E; HOJE = datetime.date.today(); H = HOJE.isoformat()
-CFG = json.load(open(f"data/radar/{sys.argv[1]}.json")); d.MARCA = CFG.get("marca", "nery")
+CFG = json.load(open(sys.argv[1] if sys.argv[1].endswith(".json") else f"data/radar/{sys.argv[1]}.json"))  # aceita caminho de config (ex.: demo em clientes/); d.MARCA = CFG.get("marca", "nery")
 fmtd = lambda s: datetime.date.fromisoformat(str(s)[:10]).strftime("%d/%m/%Y") if s and len(str(s)) >= 10 else (s or "—")
 ld = lambda p, x: json.load(open(p)) if os.path.exists(p) else x
 Dd = lambda ag: "data" if ag == "antt" else f"data/{ag}"
@@ -25,18 +25,21 @@ def motivo(c, r):  # frase dita na sessão perto do minuto do item que explica a
         if m: return t_, m.group(0).strip()
     return None
 SAB = ld("data/sabatinas.json", [])  # [{ag, nome, cargo, data, fonte}] — preenchido à mão ou pelo Mac (Senado)
+_ej = CFG.get("empresa_json") or (os.path.join(os.path.dirname(sys.argv[1]), "empresa.json") if sys.argv[1].endswith(".json") else "")
+EMP = json.load(open(_ej)) if _ej and os.path.exists(_ej) and json.load(open(_ej)).get("regex_entidade") else None  # recorte por entidade (regra do dossiê)
 desde30 = (HOJE - datetime.timedelta(days=30)).isoformat(); ate180 = (HOJE + datetime.timedelta(days=180)).isoformat()
 
 for ag in CFG["agencias"]:
     c = previsao.conn(ag); rx = re.compile(CFG["temas"].get(ag, "$^") + ("|" + CFG["empresas"][ag] if CFG.get("empresas", {}).get(ag) else ""), re.I)
     toca = lambda t: bool(rx.search(t or ""))
+    toca_it = (lambda interessado, assunto, resumo="": RE_.da_entidade(EMP, interessado, assunto, resumo)) if EMP and ag in EMP.get("agencias", [ag]) else (lambda interessado, assunto, resumo="": toca(f"{assunto} {interessado}"))
     # 0. agenda
     cal = [x for x in ld(f"{Dd(ag)}/calendario.json", []) if x["data"] >= H][:2]
     pautas = []
     for x in cal:
         p = ld(f"{Dd(ag)}/pautas/{x['reuniao']}.json", {})
         for it in p.get("itens", []):
-            if toca(" ".join(str(it.get(k, "")) for k in ("assunto", "interessado", "processo"))): pautas.append((x, it))
+            if toca_it(str(it.get("interessado", "")), f'{it.get("assunto", "")} {it.get("processo", "")}'): pautas.append((x, it))
     ag_html = d.agenda_cards(cal, 2) if cal else "<p>Calendário oficial ainda não coletado para esta agência.</p>"
     if pautas:
         ALERTAS.append(f"{ag.upper()}: {len(pautas)} item(ns) do seu tema na pauta de {fmtd(pautas[0][0]['data'])}")
@@ -44,8 +47,9 @@ for ag in CFG["agencias"]:
     elif cal:
         ag_html += "<p>Pauta publicada sem item do seu tema, ou pauta ainda não publicada.</p>"
     # 1. retiradas e vistas recentes
-    rec = [r for r in c.execute("select i.id, i.assunto, i.interessado, i.resultado, i.relator, i.ts, r.data, r.numero, r.video_id from itens i join reunioes r on r.id=i.reuniao_id where r.data>=?", (desde30,))
-           if toca(f"{r['assunto']} {r['interessado']}") and re.match(r"\s*(retirad|pedido de vista|vista|sobrestad|adiad)", r["resultado"] or "", re.I)]
+    rec = [r for r in c.execute("select i.id, i.processo, i.assunto, i.interessado, i.resumo, i.resultado, i.relator, i.ts, r.data, r.numero, r.video_id from itens i join reunioes r on r.id=i.reuniao_id where r.data>=?", (desde30,))
+           if toca_it(r["interessado"], r["assunto"], r["resumo"]) and re.match(r"\s*(retirad|pedido de vista|vista|sobrestad|adiad)", r["resultado"] or "", re.I)]
+    rec = RE_.dedup(rec)
     lin, med = retiradas.por_diretor(ag); taxa = {a: (n, t, x) for a, n, t, x, m, v, s in lin}
     if rec: ALERTAS.append(f"{ag.upper()}: {len(rec)} retirada(s)/vista(s) no seu tema nos últimos 30 dias")
     ret_html = d.tabela(["Sessão", "Assunto", "O que aconteceu", "Relator (retiradas ÷ itens relatados)"], [[f"{fmtd(r['data'])} · {r['numero']}ª", E((r['assunto'] or '')[:120]),
@@ -64,7 +68,8 @@ for ag in CFG["agencias"]:
     alvo = [k for k in procs if k in DUR] if procs else []
     if not procs:
         _, AP = prazos.aparicoes(ag)
-        alvo = [k for k, v in DUR.items() if not v[3] and any(toca(f"{x['assunto']}") for x in AP[k]) and v[0] < 3 * 365]
+        ENTK = {prazos.chave(i["processo"]) for i in RE_.itens(c, EMP)} if EMP else None
+        alvo = [k for k, v in DUR.items() if not v[3] and (k in ENTK if ENTK is not None else any(toca(f"{x['assunto']}") for x in AP[k])) and v[0] < 3 * 365]
     pr_rows = []
     for k in alvo[:6]:
         dias, tema, n, dec = DUR[k]; e = prazos.estatistica(DUR, tema)
@@ -74,16 +79,19 @@ for ag in CFG["agencias"]:
         pr_rows.append([k, tema.replace("_", " "), f"{dias} dias" + (" (decidido)" if dec else ""), f"{e['mediana']:.0f} dias (faixa {e['p25']:.0f}–{e['p75']:.0f}; n = {e['n']})", "acima do normal" if acima else "dentro do normal"])
     pr_html = d.tabela(["Processo", "Tipo", "Tempo na diretoria", "Mediana dos parecidos", "Situação"], pr_rows) if pr_rows else "<p>Sem processo do cliente cadastrado nesta agência e sem item do tema parado.</p>"
     # 4. consultas públicas
-    cp = [x for x in ld(f"{Dd(ag)}/consultas.json", []) if (x.get("fim") or "") >= H and toca(f"{x.get('titulo', '')} {x.get('tema', '')}")]
+    cp = [x for x in ld(f"{Dd(ag)}/consultas.json", []) if (x.get("fim") or "") >= H and (toca_it(x.get("interessado", ""), f"{x.get('titulo', '')} {x.get('tema', '')}") if EMP else toca(f"{x.get('titulo', '')} {x.get('tema', '')}"))]
     if cp: ALERTAS.append(f"{ag.upper()}: {len(cp)} consulta(s) pública(s) aberta(s) no seu tema")
-    cp_html = d.tabela(["Consulta", "Tema", "Prazo para contribuir", "Link"], [[E(x.get("numero", "")), E(x.get("titulo", "")[:120]), fmtd(x.get("fim")), f"<a href='{x.get('url', '')}'>abrir</a>"] for x in cp]) if cp else ("<p>Nenhuma consulta aberta no seu tema.</p>" if os.path.exists(f"{Dd(ag)}/consultas.json") else "<p>Consultas públicas desta agência ainda não coletadas (Mac).</p>")
-    corpo = d.grade(d.conceito("", "Agenda", "", texto=ag_html), d.conceito("", "Sucessão de diretoria", "", texto=suc_html), cols=2) + "<h3>Retiradas de pauta e vistas (30 dias)</h3>" + ret_html + "<h3>Prazo real × esperado</h3>" + pr_html + "<h3>Consultas públicas abertas</h3>" + cp_html
-    BLOCOS.append(d.tecnica(f"Radar · {fmtd(H)}", f"{ag.upper()}: o que mudou e o que vem", corpo, ag, "Só fatos com fonte: pautas, calendário, reuniões gravadas e Diário Oficial. Prazos: mediana dos processos parecidos que passaram por mais de uma sessão."))
+    cp_html = d.tabela(["Consulta", "Tema", "Prazo para contribuir", "Link"], [[E(x.get("numero", "")), E(d.corte(x.get("titulo", ""), 120)), fmtd(x.get("fim")), f"<a href='{x.get('url', '')}'>abrir</a>"] for x in cp]) if cp else ("<p>Nenhuma consulta aberta no seu tema.</p>" if os.path.exists(f"{Dd(ag)}/consultas.json") else "<p>Consultas públicas: acompanhamento ainda não disponível nesta demonstração.</p>")
+    # retiradas e consultas lado a lado: nada passa do pé da página
+    corpo = (d.grade(d.conceito("", "Agenda", "", texto=ag_html), d.conceito("", "Sucessão de diretoria", "", texto=suc_html), cols=2)
+             + d.grade("<div><h3>Retiradas de pauta e vistas (30 dias)</h3>" + ret_html + "</div>", "<div><h3>Consultas públicas abertas</h3>" + cp_html + "</div>", cols=2)
+             + "<h3>Prazo real × esperado</h3>" + pr_html)
+    BLOCOS.append(d.tecnica(f"Radar · {fmtd(H)}", f"{ag.upper()}: o que mudou e o que vem", corpo, ag, "Só fatos com fonte: pautas, calendário, reuniões gravadas e Diário Oficial. Prazos: mediana dos processos parecidos que passaram por mais de uma sessão (durações de 0–1 dia, mesma sessão ou duplicata, ficam fora; n = processos na conta)."))
 
 MD += (["**Alertas:**"] + [f"- {a}" for a in ALERTAS]) if ALERTAS else ["Sem novidade que exija ação nesta semana."]
 MD += ["", "PDF anexo. Fatos com fonte (pautas, reuniões gravadas, Diário Oficial); legenda automática pode errar nomes e números."]
 if "--novidades" in sys.argv and not ALERTAS: print("sem novidades"); sys.exit(3)
-out = f"clientes/{sys.argv[1]}/radar"; os.makedirs(out, exist_ok=True)
+out = sys.argv[sys.argv.index("--saida") + 1] if "--saida" in sys.argv else f"clientes/{sys.argv[1]}/radar"; os.makedirs(out, exist_ok=True)
 pdf = d.documento(BLOCOS, f"Radar · {CFG['nome']}", f"{out}/radar_{H}")
 open(f"{out}/radar_{H}.md", "w").write("\n".join(MD) + "\n")
 print("\n".join(MD)); print(pdf)

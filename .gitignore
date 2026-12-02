@@ -21,3 +21,10 @@ agencias/aneel/exportacoes/regulacao.db.gz
 data/anp/regulacao.db
 data/ana/regulacao.db
 data/anac/regulacao.db
+# material de cliente/referência solto na raiz (repositório público)
+/Relatorio*.pdf
+/RELAT*.pdf
+/CLIPPING*
+/IDEIAS DE RELATORIO/
+.DS_Store
+interno/

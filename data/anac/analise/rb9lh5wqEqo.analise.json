@@ -1,0 +1,385 @@
+{
+ "meta": {
+  "video_id": "rb9lh5wqEqo",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "16",
+  "data": "2020-08-18",
+  "formato": "reunião deliberativa (16ª RD 2020)",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Botelho",
+   "Tiago Pereira",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aprovação das atas da 15ª RD e da 3ª RD extraordinária (4 e 10/08/2020). Sessão de 15:09 às 16:05.",
+   "8 itens, todos unânimes; Tiago Pereira impedido nos itens 2 e 6."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:50",
+   "processo": "(não citado)",
+   "interessado": "Requerente de isenção de requisito dos RBAC 91 (91.700 e 91.3x5) e RBAC 61 (61.10), números parciais pela legenda",
+   "assunto": "Referendo de decisão (Decisão nº 141, de 06/08/2020) sobre pedido de isenção de cumprimento de requisito dos RBAC 91 e 61",
+   "tema": [
+    "regulação normativa",
+    "segurança operacional / certificação",
+    "referendo",
+    "isenção de requisito"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade (referendo)",
+   "resumo_voto": "Ato ad referendum adotado pelo Diretor-Presidente; relatório e voto dispensados de leitura; diretores aprovam.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "aprova",
+     "ts": "0:02:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "aprova",
+     "ts": "0:02:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "aprova",
+     "ts": "0:02:14",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, adotou o ato ad referendum; aprova",
+     "ts": "0:02:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:02:19",
+   "processo": "(não citado)",
+   "interessado": "Aeroportos Brasil Viracopos S.A. (em recuperação judicial)",
+   "assunto": "Pedido de reconsideração de decisão da Diretoria em recurso administrativo: contribuição variável de 2017 (vencida 15/05/2018), multa moratória de 2% e juros; alegação de compensação com indenização (Lei 13.448/2017) e plano de recuperação judicial",
+   "tema": [
+    "aeroportos / concessões",
+    "Viracopos",
+    "contribuição variável",
+    "recursos administrativos",
+    "relicitação"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade, não conhecimento do pedido (Tiago Pereira impedido)",
+   "resumo_voto": "Parecer da PFE: não há previsão de pedido de reconsideração contra decisão de última instância; recebido como direito de petição; sem fatos novos; apuração e constituição do crédito prosseguem, cobrança é etapa posterior; não há omissão. Voto pelo não conhecimento.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, não conhece do pedido de reconsideração",
+     "ts": "0:04:55",
+     "confianca": "alta",
+     "justificativa": "sem fato novo; parecer da PFE; constituição definitiva do crédito antecede cobrança/constrição"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "declara-se impedido",
+     "ts": "0:04:43",
+     "confianca": "alta",
+     "justificativa": "atos praticados quando estava na superintendência de regulação econômica"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:08:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:09:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:09:24",
+   "processo": "(auto de infração nº 1051/2017)",
+   "interessado": "Aeronauta (nome ininteligível na legenda; Régis ...)",
+   "assunto": "Recurso administrativo contra decisão de primeira instância (SFI): multa de R$ 132.300 e suspensão de 60 dias do certificado, por operar com habilitação de classe monomotor (MNTE) vencida desde 30/10/2016",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "habilitação de pilotos",
+    "RBAC 61 / RBAC 91"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade, provimento do recurso e afastamento das sanções",
+   "resumo_voto": "Piloto fez exame de proficiência em 22/10/2015 com validade para a habilitação; erro do sistema na formalização sem alerta da agência; sanção desarrazoada; reforma total da decisão.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, dá provimento e afasta as sanções",
+     "ts": "0:18:55",
+     "confianca": "alta",
+     "justificativa": "exame de proficiência cumprido; falha do sistema da ANAC sem alerta ao piloto; penalidade desarrazoada"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:19:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator, parabeniza o relator",
+     "ts": "0:19:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:19:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:19:38",
+   "processo": "(não citado)",
+   "interessado": "SIA (Superintendência de Infraestrutura Aeroportuária)",
+   "assunto": "Consulta pública (45 dias) sobre emenda ao RBAC 153 para incorporar o gerenciamento do risco da fauna ao SGSO e revogar o RBAC 164 (tema 17 da agenda regulatória 2019/2020)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "segurança operacional / risco da fauna",
+    "RBAC 153",
+    "aeroportos"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade, abertura de consulta pública por 45 dias",
+   "resumo_voto": "Proposta madura; menos restritiva, com requisitos em instrução suplementar; sugere que a área técnica considere diretrizes do projeto de regulação responsiva no valor das multas na audiência pública; elogia a diferenciação por porte de aeródromo.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova instauração da consulta pública",
+     "ts": "0:26:20",
+     "confianca": "alta",
+     "justificativa": "amadurecimento do tema; regulação menos restritiva; sugestão sobre multas e regulação responsiva"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:26:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:26:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:27:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:27:11",
+   "processo": "(não citado)",
+   "interessado": "Infraero (Aeroporto Internacional de Curitiba, SBCT)",
+   "assunto": "Revogação da Decisão nº 77/2016 (isenção parcial de requisito do RBAC 154 sobre distância entre pista de táxi e pista de pouso)",
+   "tema": [
+    "aeroportos",
+    "regulação normativa",
+    "isenção de requisito",
+    "RBAC 154",
+    "Curitiba"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade, revogação",
+   "resumo_voto": "Com a emenda 6 do RBAC 154 a distância mínima passou a ser atendida, tornando a isenção inócua e desatualizada; nível equivalente de segurança tratado por portaria da superintendência.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova a revogação",
+     "ts": "0:30:40",
+     "confianca": "alta",
+     "justificativa": "isenção desatualizada após nova regra"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:31:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:31:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:31:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:31:30",
+   "processo": "(não citado)",
+   "interessado": "Aeroportos Brasil Viracopos S.A. (em recuperação judicial)",
+   "assunto": "Pedido de reconsideração de decisão da Diretoria em recurso: sexta parcela da contribuição fixa de 2017 (vencida 11/07/2018), contrato de concessão",
+   "tema": [
+    "aeroportos / concessões",
+    "Viracopos",
+    "contribuição fixa",
+    "recursos administrativos",
+    "relicitação"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade, não conhecimento (Tiago Pereira impedido)",
+   "resumo_voto": "Idêntico ao item 2: nota técnica 36/2020 da PFE; sem fatos novos; reabertura de questão decidida não cabe; não conhecimento. Relatoria por sorteio após impedimento de Tiago Pereira.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, não conhece do pedido",
+     "ts": "0:38:00",
+     "confianca": "alta",
+     "justificativa": "sem fato novo ou ilegalidade; entendimento da PFE"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "declara-se impedido",
+     "ts": "0:34:43",
+     "confianca": "alta",
+     "justificativa": "atos praticados como superintendente"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:38:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:38:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:38:30",
+   "processo": "(auto de infração nº 3694/2018, pela legenda)",
+   "interessado": "Asas do Cerrado Aviação Agrícola Ltda.",
+   "assunto": "Recurso contra decisão de segunda instância: multa de R$ 216 mil por não registrar 54 operações no diário de bordo (art. 302, III, a, CBA); infração continuada",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "aviação agrícola",
+    "diário de bordo",
+    "infração continuada"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade, recurso provido e multa reduzida a cerca de R$ 16.107,53",
+   "resumo_voto": "Aplica o instituto da infração continuada (seis condutas, 54 registros em 6 páginas), valor intermediário de R$ 7 mil e atenuantes (reconhecimento da infração, sem penalidade no último ano), resultando em ~R$ 16,1 mil.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, reforma a decisão e reduz a multa",
+     "ts": "0:46:50",
+     "confianca": "alta",
+     "justificativa": "infração continuada; atenuantes; empresa reconheceu os fatos"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator, com ressalva sobre o enquadramento",
+     "ts": "0:47:10",
+     "confianca": "alta",
+     "justificativa": "segue o entendimento de infração continuada; diferença para reunião anterior em que a empresa negou o fato"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:47:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:48:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:48:25",
+   "processo": "(não citado)",
+   "interessado": "Embraer (EMB-190 / modelo 190 K, pela legenda)",
+   "assunto": "Condição especial na base de certificação de tipo do Embraer 190 (EVS, Enhanced Vision System no head-up display), aplicável também a futuras certificações com concordância do peticionário",
+   "tema": [
+    "certificação",
+    "segurança operacional",
+    "RBAC 25",
+    "Embraer",
+    "condição especial"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "RBAC 25 não prevê o sistema; FAA já incorporou requisito; Embraer concorda; dispensa consulta pública por caráter específico; extensão a futuras certificações sem nova deliberação da Diretoria.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova a condição especial e dispensa consulta pública",
+     "ts": "0:55:00",
+     "confianca": "alta",
+     "justificativa": "alinhamento internacional; requisito de maior segurança; peticionário concorda"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:55:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:55:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:55:40",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: Juliano Noman (Diretor-Presidente em 2020, conforme nota_presidente do config) inferido, confiança media.",
+  "Nomes na legenda: «Rafael Botelho» interpretado como Botelho; «Thiago/Tiago» como Tiago Pereira; «Ricardo» e «Catanant/cata» como Catanant. Identificação por contexto, sem confirmação visual.",
+  "Números de processo não ditos; interessados e números de regulamentos com erros de legenda (ex.: nome do aeronauta no item 3; Embraer 190 no item 8).",
+  "Minutos de votos de quem apenas acompanha são aproximados."
+ ]
+}

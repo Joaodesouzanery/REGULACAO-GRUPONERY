@@ -1,0 +1,70 @@
+{
+  "meta": {"video_id": "csgE-wGLJ4o", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "21", "data": "2018-10-30", "formato": "presencial",
+    "presidente_da_sessao": "Ricardo Bezerra (inferido; presidente substituto na ausência de Botelho)",
+    "diretores_presentes": ["Ricardo Bezerra", "Ricardo Fenelon", "Hélio Paes"],
+    "ausentes": ["Botelho", "Juliano Noman"],
+    "observacoes": ["21ª reunião deliberativa de 2018, aberta às 15h09 de 30/10/2018; Botelho (diretor-presidente) e Juliano Noman em missão oficial.", "Aprovação de atas adiada por falta de todos os diretores.", "Item 1 (recurso BH Airport, fator X) retirado de pauta após sustentação oral; itens 2, 3 e 4 aprovados por unanimidade dos presentes."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:01",
+      "processo": "0058.016923/2018-55", "interessado": "Concessionária do Aeroporto Internacional de Confins S.A. (BH Airport)",
+      "assunto": "Recurso administrativo (pedido de reconsideração) sobre o cálculo do fator X no reajuste anual das tarifas aeroportuárias entre o 4º e o 5º ano da concessão; sustentação oral do representante da concessionária",
+      "tema": ["aeroportos e concessões", "tarifas aeroportuárias (fator X)", "recursos administrativos", "sustentação oral", "aeroporto de Confins"],
+      "relator": "Botelho (ausente; relatório lido pelo presidente da sessão)", "resultado": "retirado de pauta pelo presidente da sessão para melhor análise; retorna na próxima reunião",
+      "resumo_voto": "Concessionária pede recálculo do fator X (0,2491% aplicado) alegando bis in idem com processo sancionador da fase 1B, ausência de previsão contratual e entrega efetiva de 14 pontes de embarque em 2016. Após a sustentação oral, o presidente da sessão retirou o processo de pauta.",
+      "votos": []
+    },
+    {
+      "id": "2", "ts": "0:10:46",
+      "processo": "0058.539457/2017-09", "interessado": "ANAC (SIA)",
+      "assunto": "Audiência pública de 30 dias para emenda ao RBAC 154 (infraestrutura de aeródromos: pistas de pouso, decolagem e táxi), tema 2 da Agenda Regulatória 2017/2018",
+      "tema": ["regulação normativa", "audiência pública", "RBAC 154", "infraestrutura aeroportuária", "agenda regulatória"],
+      "relator": "Ricardo Fenelon", "resultado": "aprovado por unanimidade dos presentes",
+      "resumo_voto": "Harmonização com o Anexo 14 da Convenção de Chicago; substituição de requisitos prescritivos por requisitos de desempenho; destaque para faixa preparada de 105 m deixar de ser obrigatória; redução de não conformidades em certificação e de custos.",
+      "votos": [
+        {"diretor": "Ricardo Fenelon", "voto": "relator, aprova audiência pública de 30 dias", "ts": "0:16:00", "justificativa": "alinhamento ao Anexo 14 da OACI, realidade operacional brasileira, redução de custos e de não conformidades", "confianca": "alta"},
+        {"diretor": "Hélio Paes", "voto": "acompanha o relator", "ts": "0:16:54", "confianca": "alta"},
+        {"diretor": "Ricardo Bezerra", "voto": "também aprova", "ts": "0:17:00", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:17:08",
+      "processo": "0058.007139/2014", "interessado": "Inframérica Concessionária do Aeroporto de Brasília S.A.",
+      "assunto": "Recurso administrativo contra decisão de aplicação de multa (617,7 URTs) por atraso na entrega do Plano de Qualidade de Serviço (PQS) - auto de infração 1169/2014",
+      "tema": ["aeroportos e concessões", "fiscalização e sanções", "recursos administrativos", "plano de qualidade de serviço (PQS)", "aeroporto de Brasília"],
+      "relator": "Hélio Paes", "resultado": "preliminares afastadas por unanimidade; recurso conhecido e não provido, multa mantida, por unanimidade dos presentes",
+      "resumo_voto": "Afastadas as preliminares (capitulação e prazo de alegações finais: o interessado se defende dos fatos; 18 meses sem manifestação). No mérito, cláusulas 10.1 e 10.8 do Anexo 2 devem ser lidas em conjunto (RQS integra o PQS, entrega 30 dias antes do reajuste); multa a 51% do máximo contratual, dosimetria isonômica com casos de 2013 (Brasília) e 2014 (Guarulhos); efetivo prejuízo à fiscalização; não se aceita alegação de dúvida.",
+      "votos": [
+        {"diretor": "Hélio Paes", "voto": "relator, afasta preliminares e nega provimento", "ts": "0:37:40", "justificativa": "regularidade processual, ampla defesa assegurada, interpretação contratual clara, dosimetria proporcional e isonômica", "confianca": "alta"},
+        {"diretor": "Ricardo Fenelon", "voto": "de acordo com as preliminares; acompanha o relator no mérito", "ts": "0:37:47", "confianca": "alta"},
+        {"diretor": "Ricardo Bezerra", "voto": "de acordo com as preliminares; acompanha o relator no mérito", "ts": "0:37:50", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:38:00",
+      "processo": "0058.004482/2018-49", "interessado": "ANAC (SIA)",
+      "assunto": "Audiência pública de 30 dias: alteração da Resolução 279/2013 e emenda ao RBAC 153 (operação, manutenção e resposta à emergência em aeródromos; serviço de prevenção, salvamento e combate a incêndio - SCI), com 14 minutas de IS",
+      "tema": ["regulação normativa", "audiência pública", "RBAC 153", "combate a incêndio em aeródromos", "agenda regulatória"],
+      "relator": "Hélio Paes", "resultado": "aprovado por unanimidade dos presentes",
+      "resumo_voto": "Integração dos requisitos do SREA em um normativo; desconcentração (RBAC x instruções suplementares); harmonização com Anexo 14; foco em desempenho na disposição de veículos CCI; simplificação de requisitos da SCI; compatibilização com a Resolução 440/2017; sanções proporcionais à classe do aeródromo; admissibilidade do TAF.",
+      "votos": [
+        {"diretor": "Hélio Paes", "voto": "relator, aprova audiência pública de 30 dias", "ts": "0:51:00", "justificativa": "racionalidade normativa e melhoria da qualidade regulatória; menor custo para aeródromos menores", "confianca": "alta"},
+        {"diretor": "Ricardo Fenelon", "voto": "acompanha o relator", "ts": "0:51:13", "confianca": "alta"},
+        {"diretor": "Ricardo Bezerra", "voto": "também vota com o relator", "ts": "0:51:15", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "1", "processo": "0058.016923/2018-55", "interessado": "BH Airport (Confins)", "motivo": "retirado de pauta pelo presidente da sessão após a sustentação oral, para melhor análise; volta na próxima reunião"}
+  ],
+  "limites_da_analise": [
+    "A legenda não nomeia o presidente da sessão; como Botelho e Noman estavam ausentes e os três presentes eram Fenelon, Hélio Paes e Ricardo Bezerra, atribuiu-se a presidência e os votos 'também aprovo/acompanho' a Ricardo Bezerra por inferência (confiança media). Fica incerto se o presidente substituto era outra pessoa.",
+    "Hélio Pais de Barros Júnior da legenda = Hélio Paes; Ricardo Fenel Júnior = Ricardo Fenelon.",
+    "Item 1: ts de votos inexistentes (retirado de pauta); relatório lido pelo presidente da sessão em nome do relator Botelho (ausente).",
+    "ts dos votos de quem acompanha o relator são aproximados; numeração dos itens é a da pauta (1 a 4).",
+    "Legenda automática com erros (por exemplo pontes de embarque lidas como pontos/pontas; URTs como urtas)."
+  ]
+}

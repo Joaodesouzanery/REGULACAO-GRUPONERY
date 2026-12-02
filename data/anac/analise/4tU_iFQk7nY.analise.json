@@ -1,0 +1,283 @@
+{
+ "meta": {
+  "video_id": "4tU_iFQk7nY",
+  "fonte": "legenda automatica do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3",
+  "data": "2019-02-26",
+  "formato": "presencial",
+  "presidente_da_sessao": "Botelho (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Botelho",
+   "Ricardo Bezerra",
+   "Juliano Noman"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Terceira reuniao deliberativa de 2019, iniciada as 15h09. Itens na ordem tratada: 1, 4 (retirado), 2, 3, 5, 6, 7. Nenhum item extrapauta."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:36",
+   "processo": "1000.5804354/2018-93 (numero lido pela legenda; incerto)",
+   "interessado": "ANAC (Diretoria)",
+   "assunto": "Alteracao do edital do leilao no 1/2018 (concessao de aeroportos), ato decorrente de decisao de 13/02/2019; procedimento de referendo",
+   "tema": [
+    "aeroportos_concessoes",
+    "leilao de aeroportos",
+    "edital"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade (procedimento referendado)",
+   "unanime": true,
+   "resumo_voto": "Presidente lembra que o procedimento ja e conhecido de todos e colhe a posicao dos diretores; aprovado.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova",
+     "ts": "0:00:36",
+     "justificativa": "Conduz o item e pergunta a posicao dos diretores sobre o procedimento ja publicado.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "aprova",
+     "ts": "0:01:09",
+     "justificativa": "Responde «aprovado e eu tambem concordo, sem problema».",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:01:58",
+   "processo": "1000.651239/2015-7 (numero incerto na legenda)",
+   "interessado": "ANAC",
+   "assunto": "Edicao do RBAC no 117 (regulamento brasileiro da aviacao civil), pauta invertida",
+   "tema": [
+    "regulacao normativa",
+    "RBAC",
+    "seguranca_certificacao"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "retirado de pauta pelo relator",
+   "unanime": null,
+   "resumo_voto": "Ricardo Bezerra retira o processo de pauta considerando as discussoes da manha sobre o tema.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "retira de pauta",
+     "ts": "0:01:58",
+     "justificativa": "Considerando as discussoes da manha sobre o tema, tira o processo de pauta.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:02:54",
+   "processo": "1000.58040466/2018-22 (numero incerto na legenda)",
+   "interessado": "America Concessionaria do Aeroporto de Sao Goncalo do Amarante (Inframerica)",
+   "assunto": "Recurso administrativo contra indeferimento de pleitos de revisao extraordinaria do contrato de concessao do aeroporto de Sao Goncalo do Amarante (RN): subestacao de 69 kV e rede de tensao, sinalizacao vertical e iluminacao da rotatoria da BR-406, ETA e ETE",
+   "tema": [
+    "aeroportos_concessoes",
+    "recurso administrativo",
+    "reequilibrio economico-financeiro",
+    "matriz de riscos"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "recurso conhecido e nao provido (decisoes mantidas); aprovado",
+   "unanime": null,
+   "resumo_voto": "Relator vota por conhecer e negar provimento: os eventos (anexos 5, 6, 13, 14, 20 e 21) nao configuram omissao do ente publico; obras eram obrigacao da concessionaria (PEA, matriz de riscos 5.2). Demais diretores acompanham.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, nega provimento",
+     "ts": "0:23:00",
+     "justificativa": "Sem omissao do poder publico: subestacao rebaixadora e responsabilidade do consumidor do grupo A (Res. ANEEL 414/2010); sinalizacao e iluminacao de interesse da concessionaria (manual do DNIT); agua e esgoto ja eram obrigacoes do PEA.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:24:40",
+     "justificativa": "Presidente da sessao; aprovacao proclamada apos a manifestacao dos diretores (atribuicao por inferencia).",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:24:45",
+   "processo": "(numero ilegivel na legenda)",
+   "interessado": "Departamento Aeroviario do Estado de Sao Paulo (DAESP)",
+   "assunto": "Pedido de isencao do requisito 164.xx(b)(2) do RBAC 164 (gerenciamento do risco da fauna) para o aeroporto Mario Pereira Lopes, Sao Carlos (SP)",
+   "tema": [
+    "seguranca_certificacao",
+    "RBAC 164",
+    "risco de fauna",
+    "isencao"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado: isencao temporaria por 5 anos",
+   "unanime": null,
+   "resumo_voto": "Relator vota por deferir isencao temporaria (5 anos) do IPF e do PGRF, com retorno a area tecnica para adequar a proposta de ato normativo ao prazo de cinco anos; tema ja na agenda regulatoria 2019-2020.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova",
+     "ts": "0:25:00",
+     "justificativa": "Baixo movimento, so tres colisoes com fauna em cinco anos, norma em revisao; isencao por cinco anos, ciclo do IPF.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:32:30",
+     "justificativa": "Aprovacao proclamada apos o voto do relator (inferencia).",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:32:32",
+   "processo": "1000.58005221/2016-84 (numero incerto)",
+   "interessado": "ANAC (SPO/SPGO); demandante externo: Joao Paulo Marinho dos Santos",
+   "assunto": "Emendas aos RBACs 61 e 67: pilotagem por pilotos surdos; submissao a audiencia publica de 30 dias",
+   "tema": [
+    "regulacao normativa",
+    "RBAC 61",
+    "RBAC 67",
+    "audiencia publica",
+    "inclusao de pessoas com deficiencia",
+    "licenca de pilotos"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "pedido de vista (Juliano Noman); julgamento adiado",
+   "unanime": null,
+   "resumo_voto": "Relator vota por submeter as propostas de RBAC 61 e 67 a audiencia publica por 30 dias (voo visual, sem operacoes remuneradas com passageiros, espaco aereo classe G). Noman parabeniza e pede vista por duvidas sobre pontos especificos, prometendo rapidez; outro diretor tambem tem duvidas e a vista fica coletiva.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova (audiencia publica de 30 dias)",
+     "ts": "0:36:45",
+     "justificativa": "Parabeniza a area tecnica; cita DECEA, FAA, OACI e a Convencao sobre direitos das pessoas com deficiencia; risco nao difere de piloto que atende requisitos auditivos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "pede vista",
+     "ts": "0:55:32",
+     "justificativa": "Parabeniza relator e area tecnica, mas fica com duvidas pela sensibilidade do tema e pede vista, prometendo trazer rapidamente.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:55:55",
+   "processo": "1000.58032355/2018-30 (numero incerto)",
+   "interessado": "Infraero; Parte Logistica e Garagem Ltda (PAC Log); Aeroportos Brasil Viracopos",
+   "assunto": "Recurso administrativo contra decisao da SRA de nao cobranca de taxa administrativa de importacao, exportacao e movimentacao (cargas em transito/TECA) em Curitiba, Navegantes, Manaus e Viracopos",
+   "tema": [
+    "aeroportos_concessoes",
+    "tarifas aeroportuarias",
+    "armazenagem e capatazia",
+    "terminal de cargas",
+    "recurso administrativo",
+    "precos especificos"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "Viracopos nao conhecido (intempestivo); recursos de Infraero e PAC Log conhecidos e nao providos; pedido de retirada de pauta e memorial de PAC Log nao conhecidos; aprovado",
+   "unanime": true,
+   "resumo_voto": "Rejeita memorial de PAC Log pedindo retirada de pauta e instrucao probatoria; afasta preliminares (cerceamento, isonomia, ultra petita); no merito, servicos administrativos sao etapas inerentes a armazenagem e capatazia, ja remunerados pela tarifa; cobranca irregular.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, nega provimento",
+     "ts": "1:00:00",
+     "justificativa": "Servicos indissociaveis da armazenagem/capatazia; preco especifico seria dupla cobranca e burla ao teto tarifario; recurso de Viracopos intempestivo (art. 59 e 63 da Lei 9.784/99).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:13:00",
+     "justificativa": "Um diretor concorda com o nao conhecimento do memorial e acompanha o relator (identificacao por inferencia).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:13:00",
+     "justificativa": "Presidente da sessao; aprovacao proclamada (inferencia).",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:13:00",
+   "processo": "1000.58038539/2008-xx (numero incerto)",
+   "interessado": "Concessionaria do Aeroporto Internacional de Confins (BH Airport)",
+   "assunto": "Recurso administrativo contra decisao da SRA que suspendeu cobranca por movimentacao e carregamento de cargas em transito (TC 4) no TECA de Confins; sustentacao oral do advogado Alvaro Lima Silveira Menezes",
+   "tema": [
+    "aeroportos_concessoes",
+    "tarifas aeroportuarias",
+    "terminal de cargas",
+    "armazenagem e capatazia",
+    "servicos auxiliares ao transporte aereo",
+    "sustentacao oral",
+    "recurso administrativo",
+    "Confins"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "recurso conhecido e nao provido; aprovado",
+   "unanime": true,
+   "resumo_voto": "Preliminar de competencia da SRA superada. No merito, ao instituir exclusividade, a concessionaria torna a cobranca condicao inerente ao servico tarifado; so seria regular se houvesse acesso do usuario a carga para autosservico ou terceiros.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, nega provimento",
+     "ts": "1:27:00",
+     "justificativa": "Cobranca so e regular se o usuario puder acessar a carga (autosservico ou outros prestadores); do contrario, e condicao indissociavel do servico tarifado.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:33:00",
+     "justificativa": "Concorda com a preliminar e acompanha o relator (identificacao por inferencia).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:33:06",
+     "justificativa": "Presidente da sessao; aprovacao proclamada (inferencia).",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "4",
+   "assunto": "RBAC 117",
+   "relator": "Ricardo Bezerra",
+   "motivo": "discussoes da manha sobre o tema"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automatica ruim: numeros de processo e valores incertos.",
+  "Presidente nao nomeado: atribuido a Botelho (Diretor-Presidente em 2019, mandatos.json); voto dele com confianca baixa/media por inferencia.",
+  "Os demais diretores que apenas acompanham nao sao nomeados na legenda; os outros diretores titulares da epoca (Fenelon, Hélio Paes) nao aparecem identificados; atribuicoes de acompanhamento a Bezerra nos itens 6 e 7 sao inferencia. Legenda cita «diretor Roque», «cadu», «Ricardo Fernando Junior» (provavel Ricardo Bezerra/Fenelon), nomes nao resolvidos.",
+  "Item 5: um segundo diretor diz ter duvidas e a vista fica coletiva; nao identificado.",
+  "Item 3: numero do processo e requisito exatos ilegiveis."
+ ]
+}

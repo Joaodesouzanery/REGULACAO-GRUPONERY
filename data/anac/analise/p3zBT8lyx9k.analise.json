@@ -1,0 +1,428 @@
+{
+ "meta": {
+  "video_id": "p3zBT8lyx9k",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "17",
+  "data": "2019-11-05",
+  "formato": "presencial",
+  "presidente_da_sessao": "Botelho (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Botelho",
+   "Ricardo Bezerra",
+   "Juliano Noman"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aprovação da ata da 16ª RD (10/09/2019).",
+   "Três diretores presentes; Botelho (Diretor-Presidente) preside e vota por último.",
+   "Dois itens extrapauta incluídos (resolução 515/2019 e bens reversíveis)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:01",
+   "processo": "(parcial) 00058.xxxxxx/2019",
+   "interessado": "ANAC (Diretor-Presidente)",
+   "assunto": "Referendo da medida cautelar do Diretor-Presidente (Decisão 148, de 29/10/2019) que suspendeu cautelarmente a aplicação do art. 54 da Resolução 472/2018",
+   "tema": [
+    "regulação normativa",
+    "medida cautelar / referendo",
+    "fiscalização e sanções"
+   ],
+   "relator": "Botelho",
+   "resultado": "pedido de vista (Juliano Noman); sem deliberação",
+   "resumo_voto": "Botelho submeteu a cautelar a referendo, lembrando que a decisão já fora publicada. Noman disse ter dúvidas e pediu vista para estudar melhor.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, submete referendo",
+     "ts": "0:01:01",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "pede vista",
+     "ts": "0:01:55",
+     "confianca": "alta",
+     "justificativa": "tem dúvidas e quer estudar melhor o processo"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "não manifestado",
+     "ts": "0:02:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "Galeão-vista",
+   "ts": "0:04:00",
+   "processo": "1000580 9 2399/2016 (parcial)",
+   "interessado": "Concessionária do Aeroporto Internacional do Rio de Janeiro (Galeão) S.A.",
+   "assunto": "Voto-vista de Noman em recurso administrativo contra penalidade de advertência do auto de infração 483/2016 (acesso de veículos particulares ao meio-fio de desembarque; cláusula 3.1.2 do contrato de concessão)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "aeroportos concessão",
+    "auto de infração",
+    "Galeão / RIOgaleão"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "sem resultado declarado: empate de posições entre três diretores, sem unanimidade; exige voto qualificado",
+   "resumo_voto": "Bezerra (relator, voto de 21/08) dera provimento por vício no auto (ofício não mencionava placas). Noman, em vista, conheceu e negou provimento, mantendo a advertência com base em parecer da Procuradoria e na falta de argumento que afaste a obrigação de manter o meio-fio acessível. Bezerra manteve o voto. Botelho declarou que, sendo três diretores e sem unanimidade, deixava de declarar o resultado.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, mantém voto (provê o recurso)",
+     "ts": "0:10:20",
+     "confianca": "alta",
+     "justificativa": "o ofício inicial não se referia a placas; placas só apareceram no auto, 6 meses depois, sem chance de defesa; auto viciado"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "voto-vista: conhece e nega provimento (diverge do relator)",
+     "ts": "0:04:30",
+     "confianca": "alta",
+     "justificativa": "Procuradoria ratificou regularidade da notificação; concessionária entendeu que se tratava de placas; penalidade mantida"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "não declara resultado (aguarda voto qualificado)",
+     "ts": "0:10:40",
+     "confianca": "baixa",
+     "justificativa": "sem unanimidade entre três diretores"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:11:18",
+   "processo": "1000660 1605 BA 2019 380 (parcial)",
+   "interessado": "Aeroportos Brasil Viracopos S.A. (concessionária de Viracopos)",
+   "assunto": "Recurso contra decisão da SRA que mandou aplicar a Tabela 9 do Anexo 4 do contrato (tarifas de armazenagem e capatazia para cargas culturais em admissão temporária; denúncia do MASP)",
+   "tema": [
+    "tarifas aeroportuárias",
+    "armazenagem e capatazia",
+    "recursos administrativos",
+    "aeroportos concessão",
+    "Viracopos"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade — recurso conhecido e não provido",
+   "resumo_voto": "Mantida a decisão da SRA: diretriz de política pública (Resolução CONAC 2/2018) e portarias anteriores fixam a interpretação de carga cívico-cultural; Tabela 9 se aplica.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:11:18",
+     "confianca": "alta",
+     "justificativa": "regulamentação histórica há décadas e contrato exigem aplicação da Tabela 9 do Anexo 4"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:17:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:17:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:17:16",
+   "processo": "0005803197/2010 (parcial)",
+   "interessado": "ANAC (área técnica)",
+   "assunto": "Revogação da Instrução de Aviação Civil IAC 1502-0699 (procedimentos de cálculo de regularidade, pontualidade e eficiência de empresas aéreas) e portaria 366/DGAC de 1999",
+   "tema": [
+    "regulação normativa",
+    "revogação de norma",
+    "empresas aéreas",
+    "transporte aéreo regular"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Norma obsoleta, só trata de cálculo interno de índices, matéria já tratada por normas mais recentes; sem prejuízo. Alinhada à IN 107/2016 e à Lei de criação da ANAC.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova revogação",
+     "ts": "0:17:16",
+     "confianca": "alta",
+     "justificativa": "IAC trata apenas de procedimentos internos de cálculo; matéria já normatizada de forma mais completa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:21:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:21:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:21:46",
+   "processo": "1000585 21 304/2016 (parcial)",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso contra penalidade de advertência do auto de infração 154/2017 (113 medições de tempo de fila de inspeção de segurança não realizadas em maio/2017; Res. 372/2015)",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração",
+    "recursos administrativos",
+    "aeroportos concessão",
+    "Viracopos",
+    "qualidade de serviço"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade — recurso conhecido e não provido",
+   "resumo_voto": "Preliminares (ausência de regulamento sancionatório, atipicidade) rejeitadas; adimplemento substancial afastado; advertência mantida conforme SRA e Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:21:46",
+     "confianca": "alta",
+     "justificativa": "prerrogativa sancionatória decorre da Lei 8.987/95; sem fato novo; adimplemento substancial não aplicável"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha preliminar e o relator",
+     "ts": "0:26:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:28:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "0:28:56",
+   "processo": "1000580 26 394/2019 (parcial)",
+   "interessado": "Concessionária do Aeroporto Internacional de Guarulhos S.A. (GRU Airport)",
+   "assunto": "Recurso contra indeferimento de revisão extraordinária (reequilíbrio) por custos de supressão vegetal na aproximação da cabeceira 09; cláusulas 5.2.1 e 5.2.3 do contrato; sustentação oral",
+   "tema": [
+    "reequilíbrio econômico-financeiro",
+    "revisão extraordinária",
+    "recursos administrativos",
+    "aeroportos concessão",
+    "Guarulhos",
+    "matriz de riscos",
+    "sustentação oral"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado — recurso conhecido e não provido (acompanhado pelos demais)",
+   "resumo_voto": "Fato de obrigação do operador anterior (Infraero) não está na matriz de riscos do poder concedente; interpretação restritiva do item 5.2.1/5.2.3 consolidada em decisões anteriores. Sustentação oral da concessionária pediu revisão da interpretação do termo «outros».",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:30:30",
+     "confianca": "alta",
+     "justificativa": "evento não se enquadra nos riscos alocados ao poder concedente; nota técnica SRA e Procuradoria; entendimento consolidado"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:41:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:41:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "ts": "0:42:06",
+   "processo": "1000660 13835/2019 (parcial)",
+   "interessado": "Gol Linhas Aéreas S.A.",
+   "assunto": "Renovação da outorga de concessão para exploração de serviço de transporte aéreo público regular de passageiros, carga e mala postal",
+   "tema": [
+    "empresas aéreas",
+    "outorga / renovação de concessão",
+    "transporte aéreo regular",
+    "Gol"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Pareceres técnicos e da Procuradoria atestam regularidade jurídica, econômica, técnica e operacional; renovação concedida.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova renovação",
+     "ts": "0:42:10",
+     "confianca": "alta",
+     "justificativa": "pareceres favoráveis das áreas técnicas e da Procuradoria"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:43:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:43:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "ts": "0:43:50",
+   "processo": "1000580 14 967/2018 (parcial)",
+   "interessado": "ANAC (área técnica)",
+   "assunto": "Revogação das IACs 2504-0388 e 2505-08 (embarque de servidores públicos armados e escolta de passageiros sob custódia); dispensa de consulta pública",
+   "tema": [
+    "regulação normativa",
+    "revogação de norma",
+    "segurança da aviação civil",
+    "embarque de armados"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Resolução 461/2018 já cobre a matéria, sem lacuna regulatória; embarque antecipado de autoridades já não tem previsão em decreto; consulta pública dispensada.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova revogação",
+     "ts": "0:43:55",
+     "confianca": "alta",
+     "justificativa": "sem vazio regulatório; Res. 461/2018 cobre o tema"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:46:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:46:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "Extra-1",
+   "ts": "0:48:16",
+   "processo": "1000580 10 683/2019 (parcial)",
+   "interessado": "Operadores de aeródromos (Infraero, Aeroportos Brasil, Fraport e outros)",
+   "assunto": "Extrapauta: alteração do art. 19 da Resolução 515/2019 prorrogando o prazo (de 6/11/2019 para 5/5/2020) para inspeção randômica de agentes públicos e medidas de segurança para policiais",
+   "tema": [
+    "regulação normativa",
+    "segurança da aviação civil",
+    "controle de acesso",
+    "aeroportos"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorrogação por seis meses sem aumento de risco (Nota Técnica SIA); dispensada audiência pública por não afetar direitos de agentes econômicos ou usuários.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova prorrogação",
+     "ts": "0:48:20",
+     "confianca": "alta",
+     "justificativa": "operadores precisam de tempo para investimentos e adequação; sem aumento de risco"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:54:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:54:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "Extra-2",
+   "ts": "0:54:47",
+   "processo": "00058.020601/2018 (parcial)",
+   "interessado": "ANAC (GCON/SRA)",
+   "assunto": "Extrapauta: resolução sobre metodologia de cálculo da indenização de bens reversíveis não amortizados em extinção antecipada de concessões de aeroportos (caducidade, falência, licitação), após audiência pública",
+   "tema": [
+    "regulação normativa",
+    "bens reversíveis",
+    "indenização",
+    "concessões de aeroportos",
+    "extinção antecipada"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Minuta aprimorada pelo relator: indenizar só investimentos prudentes e indispensáveis à continuidade do serviço; permitir laudo para bens com vida útil distinta; metodologia de custo histórico corrigido.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova com ajustes",
+     "ts": "0:55:00",
+     "confianca": "alta",
+     "justificativa": "reduz incertezas, incentiva investimentos eficientes, afasta risco de interrupção do serviço"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:03:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:03:17",
+     "confianca": "media",
+     "justificativa": "encerrou parabenizando as áreas técnicas pela antecipação da agenda regulatória"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "Itens da pauta retirados a pedido de relatores (numeração ininteligível na legenda: algo como 2, 3, 10, 11, 12, 13, 15, 16)",
+   "relator": "Noman / Bezerra",
+   "motivo": "extensão de prazo de relatoria; processos entraram em pauta por decurso de prazo",
+   "ts": "0:02:10"
+  },
+  {
+   "item": "Item 6 (processo KLM, multa) — não retirado, mas redistribuído por dependência de processos semelhantes",
+   "relator": "Ricardo Bezerra",
+   "motivo": "juntar com processos dependentes sobre o mesmo fato; novas diligências",
+   "ts": "0:11:00"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: números de processo parciais, datas distorcidas (2009 por 2019) e nomes errados (Noman lido como «Numã», «Juliano numã»).",
+  "Falantes inferidos na legenda («Luiz Ricardo» etc.) ignorados; só três diretores presentes (Botelho, Bezerra, Noman).",
+  "Presidente da sessão identificado como Botelho pela fala do secretário (Diretor-Presidente José Ricardo Botelho) e por mandatos.json; votos dele aproximados, confiança media.",
+  "Numeração dos itens da pauta e lista de retirados incertas; itens sem número foram identificados pelo assunto.",
+  "Item Galeão: resultado não declarado por falta de unanimidade/voto qualificado; ts de votos de Botelho e Bezerra estimados.",
+  "Minuto dos votos de quem só acompanha o relator é aproximado."
+ ]
+}

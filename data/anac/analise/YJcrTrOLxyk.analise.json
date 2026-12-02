@@ -1,0 +1,51 @@
+{
+  "meta": {"video_id": "YJcrTrOLxyk", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:36:50); ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "10", "data": "2018-05-15", "formato": "presencial",
+    "presidente_da_sessao": "Botelho (Diretor-Presidente, inferido por mandatos.json)",
+    "diretores_presentes": ["Botelho", "Hélio Paes", "Luiz Ricardo"],
+    "ausentes": ["Ricardo Bezerra"],
+    "observacoes": ["Parte 01 do vídeo; o texto preparado termina no meio do relatório do item 3 (RBAC 155), sem o voto.", "Sessão aberta às 15h03 de 15/05/2018. Ata da 9ª reunião adiada por ausência de Ricardo Bezerra (férias); o presidente cita ausências de diretores por férias regulares.", "Item 1 foi referendo de decisão ad referendum do presidente."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:37:48",
+      "processo": "1000 65035 724/2015 (legenda imprecisa)", "interessado": "ANAC",
+      "assunto": "Referendo da prorrogação do prazo de contribuições da Audiência Pública nº 6/2018",
+      "tema": ["regulação normativa (audiência pública)", "institucional"],
+      "relator": "Botelho", "resultado": "aprovado (referendado)",
+      "resumo_voto": "Decisão ad referendum do Diretor-Presidente sobre aviso de prorrogação da AP 6/2018, já publicada e conhecida pelos diretores; submetida a referendo e aprovada.",
+      "votos": [
+        {"diretor": "Botelho", "voto": "relator, submete a referendo; aprovado", "ts": "0:38:20", "justificativa": "decisão já publicada e do conhecimento dos diretores", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:38:27",
+      "processo": "60800.001975/2013-85 (legenda imprecisa)", "interessado": "Superintendência de Padrões Operacionais (SPO)",
+      "assunto": "Edição do RBAC 65 (licenças e habilitações de despachante operacional de voo e mecânico de manutenção aeronáutica, em substituição ao RBHA 65) e da Emenda nº 5 ao RBAC 121",
+      "tema": ["regulação normativa (RBAC)", "licenças e habilitações de pessoal", "segurança operacional"],
+      "relator": "Hélio Paes", "resultado": "aprovado",
+      "resumo_voto": "Audiência pública de 2014 (63 contribuições); minuta não difere na essência, sem nova AP; reduz burocracia: exame prático também por examinadores credenciados, experiência de 36 para 18 meses (uma habilitação) ou 30 meses (mais de uma), tratamento isonômico às três forças, vedação de substâncias psicoativas em qualquer quantidade, alinhamento parcial ao FAR 65 e ao Anexo 1 da OACI, revogação do item 121.463(a). Aprovado ao final.",
+      "votos": [
+        {"diretor": "Hélio Paes", "voto": "relator, aprova o RBAC 65 e a Emenda 5 ao RBAC 121", "ts": "0:48:20", "justificativa": "maior eficiência e racionalidade, desburocratização na emissão de licenças e certificados", "confianca": "alta"},
+        {"diretor": "Botelho", "voto": "acompanha o relator (aprovado)", "ts": "0:48:38", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:48:43",
+      "processo": "60800.065500/2007-42 (legenda imprecisa)", "interessado": "Superintendência de Infraestrutura Aeroportuária (SIA)",
+      "assunto": "Edição do RBAC 155 (heliportos) e emenda ao RBAC 154 (projeto de aeródromos)",
+      "tema": ["regulação normativa (RBAC)", "infraestrutura aeroportuária", "heliportos"],
+      "relator": "Hélio Paes", "resultado": "não consta no trecho (relatório interrompido ao fim da Parte 01)",
+      "resumo_voto": "Relatório: retorno da AP 9/2017 (90 contribuições, 8 por ofício); preenche lacuna após revogação da Portaria 18/GM5; alinhamento ao Anexo 14 vol. 2 da OACI; mantém FATO em 1,5 vez a maior dimensão; distinção heliponto público/privado e elevado/ao nível do solo; dosimetria de sanções. Voto não consta no material.",
+      "votos": []
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Texto preparado cobre só a Parte 01 e termina no meio do relatório do item 3; resultado e votos do item 3 e eventuais itens seguintes estão na Parte 02.",
+    "Presidente da sessão (Botelho) inferido de mandatos.json (Diretor-Presidente até 2020); não nomeado na legenda; confiança media.",
+    "Falantes inferidos listaram Ricardo Bezerra e Luiz Ricardo; a fala de abertura diz que Bezerra está ausente. Presença de Luiz Ricardo não confirmada; ele não tem voto registrado.",
+    "Votos de Botelho nos itens 2 e 3 como seguidor são aproximados. Números de processo e siglas da legenda são imprecisos."
+  ]
+}

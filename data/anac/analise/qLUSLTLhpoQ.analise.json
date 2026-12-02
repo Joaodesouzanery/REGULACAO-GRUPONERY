@@ -1,0 +1,329 @@
+{
+ "meta": {
+  "video_id": "qLUSLTLhpoQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de quem só acompanha o relator aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "7",
+  "data": "2019-04-24",
+  "formato": "presencial",
+  "presidente_da_sessao": "Botelho (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Botelho",
+   "Ricardo Bezerra",
+   "Ricardo Fenelon",
+   "Juliano Noman"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Título do vídeo: 7ª Reunião Deliberativa da Diretoria, 2019-04-24; a fala de abertura cita 23 de abril de 2019 (provável erro de legenda).",
+   "Aprovada a ata da 5ª reunião de março antes da pauta.",
+   "Itens 2, 6 e 8 (Viracopos) apreciados no fim, com sustentação oral; pedido de vista conjunto."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:00",
+   "processo": "00058.015078/2018-09 (numeração da legenda: 1000 580 15 078/2018-09)",
+   "interessado": "Infraero",
+   "assunto": "Primeiro termo aditivo ao TAC nº 2/2018 com a Infraero: inclusão de anexos de aeroportos adicionais (Belém, Campo Grande, Manaus, Petrolina, Goiânia, Curitiba) ao plano de ações corretivas da certificação operacional (RBAC 139)",
+   "tema": [
+    "fiscalização e sanções (TAC)",
+    "certificação operacional de aeroportos (RBAC 139)",
+    "Infraero",
+    "aeroportos"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aditivo traz correções textuais e seis novos anexos; aeroportos já leiloados (João Pessoa, Vitória, Recife e outros) retirados do objeto; concessionárias não assumem passivo do TAC.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova",
+     "ts": "0:01:30",
+     "confianca": "alta",
+     "justificativa": "Processo fundamentado; aeroportos leiloados saem do aditivo; preserva segurança operacional e a certificação (RBAC 139)"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:09:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:09:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "aprovado (presidente da sessão)",
+     "ts": "0:09:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:36:43",
+   "processo": "00058.048404/2015-11 (legenda)",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso administrativo contra penalidade de advertência por descumprimento da cláusula 3.1.61 do contrato de concessão (comprovação de renovação de seguro 30 dias antes do vencimento)",
+   "tema": [
+    "concessão de aeroporto",
+    "fiscalização e sanções (auto de infração, advertência)",
+    "recursos administrativos",
+    "seguros",
+    "aeroporto de Viracopos",
+    "sustentação oral"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "pedido de vista (conjunto dos três processos)",
+   "resumo_voto": "Seguro de riscos operacionais. Sustentação oral da concessionária (Dra. Patrícia Valente): interpretação sistemática do contrato, três autos para uma conduta, art. 20 da LINDB. Relator conhece e nega provimento, mantendo a advertência: declaração de mera intenção da seguradora não comprova renovação incondicional; autos distintos por apólice distinta. Noman e Fenelon acompanham; vista pedida para os três processos.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, nega provimento",
+     "ts": "1:04:00",
+     "confianca": "alta",
+     "justificativa": "Intenção de renovar não equivale a comprovação; três apólices, três infrações; penalidade proporcional"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:21:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "1:21:49",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "pede vista (dos três processos)",
+     "ts": "1:22:34",
+     "confianca": "baixa",
+     "justificativa": "Quer aprofundar o efeito da nova LINDB (art. 20); compromete-se a trazer na próxima reunião deliberativa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:10:20",
+   "processo": "00058.031612/2018-16 (numeração da legenda incerta)",
+   "interessado": "Infraero",
+   "assunto": "Pedido de isenção temporária de cumprimento de requisitos do RBAC 154 (itens 154.205 e 154.207, parte) pela Infraero",
+   "tema": [
+    "isenção temporária",
+    "Infraero",
+    "aeroportos"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator solicitou retirada de pauta por diligência na superintendência de infraestrutura aeroportuária.",
+   "votos": []
+  },
+  {
+   "id": "4",
+   "ts": "0:11:27",
+   "processo": "00058.021497/2018-71 (legenda)",
+   "interessado": "Inframérica (concessionária do Aeroporto de Brasília)",
+   "assunto": "Recurso administrativo contra indeferimento de revisão extraordinária por aumento do efetivo de bombeiros do CRS (Res. ANAC 279/2013)",
+   "tema": [
+    "concessão de aeroporto",
+    "reequilíbrio econômico-financeiro",
+    "recursos administrativos",
+    "bombeiros de aeródromo (SESCINC)",
+    "aeroporto de Brasília"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "pedido de vista",
+   "resumo_voto": "Relator nega provimento: a Res. 279/2013 apenas confirmou exigência anterior de cinco bombeiros; risco assumido pela concessionária (cláusula 5.3). Bezerra diverge: a exigência não era clara na Res. 115/2009, seria risco do poder concedente (cláusula 5.2.2) e defere o reequilíbrio. Vista pedida em seguida.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:12:00",
+     "confianca": "alta",
+     "justificativa": "Pleito fora da matriz contratual; risco voluntariamente assumido pela concessionária"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "diverge; defere o pleito de reequilíbrio",
+     "ts": "0:14:44",
+     "confianca": "alta",
+     "justificativa": "Res. 115/2009 não fixava efetivo mínimo; Res. 279/2013 trouxe exigência nova, evento de risco do poder concedente"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "pede vista",
+     "ts": "0:19:32",
+     "confianca": "baixa",
+     "justificativa": "Autor do pedido de vista não é nomeado na legenda; atribuído ao presidente que vota por último"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:19:46",
+   "processo": "00058.005719/2019-90 (legenda incerta)",
+   "interessado": "Concessionária do Aeroporto Internacional de Guarulhos S.A.",
+   "assunto": "Recurso administrativo contra indeferimento de revisão extraordinária por alegada alteração unilateral do Fator Q (IQS 17 e casas decimais, Res. 372/2015), pleito de cerca de R$ 195 milhões",
+   "tema": [
+    "concessão de aeroporto",
+    "reequilíbrio econômico-financeiro",
+    "Fator Q",
+    "recursos administrativos",
+    "aeroporto de Guarulhos"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por unanimidade (nega provimento)",
+   "resumo_voto": "Tabela 2 do contrato é taxativa e a tabela 3 só exemplificativa; Res. 372/2015 apenas complementou o contrato, sem alteração unilateral; mantido o indeferimento.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, nega provimento",
+     "ts": "0:20:30",
+     "confianca": "alta",
+     "justificativa": "Não houve alteração unilateral; Res. 372/2015 só esclareceu a aplicação do Fator Q"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:25:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:25:51",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "aprovado (presidente da sessão)",
+     "ts": "0:25:54",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:36:55",
+   "processo": "00058.048401/2015-77 (legenda)",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso administrativo contra penalidade de advertência por descumprimento da cláusula 3.1.61 do contrato de concessão (comprovação de renovação de seguro 30 dias antes do vencimento)",
+   "tema": [
+    "concessão de aeroporto",
+    "fiscalização e sanções (auto de infração, advertência)",
+    "recursos administrativos",
+    "seguros",
+    "aeroporto de Viracopos",
+    "sustentação oral"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "pedido de vista (conjunto dos três processos)",
+   "resumo_voto": "Seguro de responsabilidade civil geral; voto do relator não lido separadamente (processo similar ao item 2); vista pedida para os três processos.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "pede vista (dos três processos)",
+     "ts": "1:22:34",
+     "confianca": "baixa",
+     "justificativa": "Vista comum aos itens 2, 6 e 8; autoria atribuída ao presidente"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:25:54",
+   "processo": "00058.006854/2009-87 (legenda)",
+   "interessado": "ANAC (regulamentação)",
+   "assunto": "Edição do RBAC 141 (centros de instrução de aviação civil, CIAC), em substituição ao RBHA 141 e RBHA 140 (aeroclubes)",
+   "tema": [
+    "regulação normativa (RBAC)",
+    "certificação de pessoal / instrução",
+    "aeroclubes",
+    "desburocratização"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Regramento único para CIAC tipos 1, 2 e 3, certificado sem prazo de validade; examinador credenciado exige 500 h (avião) e 250 h (helicóptero), suprimida a alternativa de 50 endossos de voo solo; prazo de um ano para a SPO substituir manuais de curso.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova com alterações",
+     "ts": "0:26:30",
+     "confianca": "alta",
+     "justificativa": "Simplifica procedimentos mantendo qualidade e segurança; suprime comprovação de experiência por endossos por falta de justificativa técnica"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:36:08",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:36:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (presidente da sessão)",
+     "ts": "0:36:12",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:37:08",
+   "processo": "00058.048399/2015-39 (legenda)",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso administrativo contra penalidade de advertência por descumprimento da cláusula 3.1.61 do contrato de concessão (comprovação de renovação de seguro 30 dias antes do vencimento)",
+   "tema": [
+    "concessão de aeroporto",
+    "fiscalização e sanções (auto de infração, advertência)",
+    "recursos administrativos",
+    "seguros",
+    "aeroporto de Viracopos",
+    "sustentação oral"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "pedido de vista (conjunto dos três processos)",
+   "resumo_voto": "Seguro de responsabilidade civil aeroportuária; voto do relator não lido separadamente; vista pedida para os três processos.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "pede vista (dos três processos)",
+     "ts": "1:22:34",
+     "confianca": "baixa",
+     "justificativa": "Vista comum aos itens 2, 6 e 8; autoria atribuída ao presidente"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3",
+   "assunto": "Isenção temporária RBAC 154 da Infraero",
+   "motivo": "retirada pelo relator Ricardo Fenelon para diligência"
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: atribuído a Botelho (Diretor-Presidente em 2019 segundo mandatos.json), confiança media.",
+  "Autor do pedido de vista nos itens 4 e 2/6/8 não é identificado na legenda; atribuído a Botelho (presidente, vota por último), confiança baixa.",
+  "Numerações de processos vêm da legenda e podem estar erradas.",
+  "Item 4: votos de Noman e Botelho não distinguíveis além do pedido de vista; item 5: voto de Bezerra incerto.",
+  "Itens 6 e 8: votos dos relatores não aparecem separados; nenhum voto de relator registrado.",
+  "Legenda omite nomes (Hélio Paes e Luiz Ricardo constam como falantes inferidos, mas Paes saiu em dez/2018; provavelmente erro de inferência).",
+  "Marcos de tempo aproximados."
+ ]
+}

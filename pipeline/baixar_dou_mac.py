@@ -39,7 +39,7 @@ for b in BUSCAS:
             for nm in z.namelist():
                 if not nm.endswith(".xml"): continue
                 x = z.read(nm).decode("utf-8", "ignore"); txt = html.unescape(re.sub(r"<[^>]+>", " ", x))
-                if alvo in norm(txt) and re.search(r"ag[eê]ncia nacional de (transportes terrestres|minera)", norm(txt)):
+                if alvo in norm(txt) and re.search(r"agencia nacional d[eao]|diretor|conselho diretor|presidente da republica", norm(txt)):
                     base = f"{OUT}/{d}_{alvo.split()[-1]}_{os.path.basename(nm)[:-4]}"
                     open(base + ".xml", "w").write(x); open(base + ".txt", "w").write(re.sub(r"\s+", " ", txt).strip())
                     tipo = next((t for t in ("nomear", "nomeia", "exonerar", "exonera", "posse", "renuncia", "designar", "convoca", "dispensar", "reconduzir") if t in norm(txt)), "outro")

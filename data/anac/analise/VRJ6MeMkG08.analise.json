@@ -1,0 +1,76 @@
+{
+  "meta": {"video_id": "VRJ6MeMkG08", "fonte": "legenda automática do YouTube; falantes inferidos (rótulo Luiz Ricardo na legenda é erro: não era diretor em 2020); ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "14", "data": "2020-07-21", "formato": "reunião deliberativa (ordinária) da Diretoria Colegiada",
+    "presidente_da_sessao": "Juliano Noman (Diretor-Presidente substituto, inferido)",
+    "diretores_presentes": ["Juliano Noman", "Rafael Botelho de Faria", "Tiago Pereira", "Ricardo Bezerra"],
+    "ausentes": [],
+    "observacoes": ["Aberta às 15h09 e encerrada às 15h36 de 21/07/2020. Ata da 13ª reunião (07/07) aprovada sem ressalvas.", "3 recursos administrativos em 2ª instância (todos com parcial provimento, multa recalculada por infração continuada, art. 37-B da Res. 472/2018) e 1 item extrapauta (isenção de bombeiros de aeródromo, RBAC 153), todos por unanimidade."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:04",
+      "processo": "00068.00350?/2016-83 (número truncado pela legenda)", "interessado": "Agrototal Aero Agrícola Ltda.",
+      "assunto": "Recurso administrativo (decisão de 2ª instância), auto de infração 42??/2016: não registro, no diário de bordo, da localidade da área de pouso agrícola em 29 voos (13/11/2015 a 10/03/2016), art. 302, III, e, do CBA",
+      "tema": ["fiscalização e sanções", "recursos administrativos", "aviação agrícola", "infração continuada"],
+      "relator": "Juliano Noman", "resultado": "aprovado por unanimidade — conhecimento e provimento parcial",
+      "resumo_voto": "Conduta não representa incremento de risco nem vantagem à empresa; afasta o critério de uma infração por voo (29 x R$ 4 mil) e aplica infração continuada (art. 37-B da Res. 472/2018), com uma atenuante e sem agravantes (F=2); multa reformada para R$ 12.124,36; intimações aos procuradores.",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, conhece e dá provimento parcial", "ts": "0:01:04", "justificativa": "falha de registro sem aumento de risco; proporcionalidade e razoabilidade; infração continuada em vez de multa por voo; rejeita multa singular", "confianca": "media"},
+        {"diretor": "Rafael Botelho de Faria", "voto": "acompanha o relator", "ts": "0:09:20", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:09:25", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "0:09:30", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:09:42",
+      "processo": "00058.00939?/2019-36 (número parcial)", "interessado": "Passaredo Transportes Aéreos S.A.",
+      "assunto": "Recurso administrativo (decisão de 2ª instância), auto de infração 78??/2019: não oferecer assistência material (hospedagem) a 3 passageiros após cancelamento de voo em 20/06/2018 (Aeroporto de Rondonópolis), Res. 400/2016; multa original R$ 105 mil",
+      "tema": ["fiscalização e sanções", "recursos administrativos", "direitos do passageiro / assistência material", "empresas aéreas", "infração continuada"],
+      "relator": "Juliano Noman", "resultado": "aprovado por unanimidade — conhecimento e provimento parcial",
+      "resumo_voto": "Mantém responsabilidade do transportador pela assistência material (Res. 400/2016); reacomodação em voo do dia seguinte não a dispensa; aplica infração continuada (F=1,85, patamar médio R$ 35 mil), multa reformada para cerca de R$ 63 mil (valor exato incerto na legenda).",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, conhece e dá provimento parcial", "ts": "0:09:42", "justificativa": "defesa repisa argumentos; venda do voo pela Gol e reacomodação não afastam a obrigação; adota infração continuada", "confianca": "media"},
+        {"diretor": "Rafael Botelho de Faria", "voto": "acompanha o relator", "ts": "0:14:45", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:14:50", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "0:14:55", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:15:03",
+      "processo": "00065.06?.???/2015-?? (número ilegível)", "interessado": "Gilson Jerônimo da Silva (mecânico de manutenção aeronáutica, empresa NOAR Linhas Aéreas)",
+      "assunto": "Recurso administrativo (decisão de 2ª instância), auto de infração 286/2015: 52 anotações de discrepâncias em registro não previsto no regulamento, liberando a aeronave PR-RN? ao serviço (RBHA 43, 43.5 a)",
+      "tema": ["fiscalização e sanções", "recursos administrativos", "manutenção aeronáutica", "segurança operacional", "infração continuada"],
+      "relator": "Juliano Noman", "resultado": "aprovado por unanimidade — conhecimento e provimento parcial",
+      "resumo_voto": "Afasta a agravante de exposição a risco (já inerente ao tipo infracional); nega redução de 50% (só cabível em rito sumário) e cálculo por dia de operação; aplica infração continuada (patamar R$ 3.500, uma atenuante, F=2); multa reformada para cerca de R$ 25 mil (valor exato incerto).",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, conhece e dá provimento parcial", "ts": "0:15:03", "justificativa": "agravante configuraria bis in idem; infração continuada traz razoabilidade e proporcionalidade", "confianca": "media"},
+        {"diretor": "Rafael Botelho de Faria", "voto": "acompanha o relator", "ts": "0:25:35", "confianca": "baixa"},
+        {"diretor": "Tiago Pereira", "voto": "acompanha o relator", "ts": "0:25:40", "confianca": "baixa"},
+        {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "0:25:45", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "extrapauta-1", "ts": "0:26:05",
+      "processo": "1000650126?/2020-?? (número parcial)", "interessado": "ANAC (Superintendência; RBAC 153)",
+      "assunto": "Extrapauta (art. 19 §1º, Regimento Interno, Res. 33/2010): prorrogação da validade da isenção de bombeiros de aeródromo de terem especialização em bombeiro motorista (RBAC 153); decisão 7?? de 17/07/2020 por deliberação eletrônica (ad referendum)",
+      "tema": ["regulação normativa", "aeroportos", "segurança operacional", "RBAC 153", "referendo"],
+      "relator": "Juliano Noman", "resultado": "aprovado (referendado) por unanimidade",
+      "resumo_voto": "Processo já discutido amplamente entre os diretores e assessorias; submetido a referendo sem debate.",
+      "votos": [
+        {"diretor": "Juliano Noman", "voto": "relator, aprova o referendo", "ts": "0:26:10", "confianca": "media"},
+        {"diretor": "Rafael Botelho de Faria", "voto": "aprova", "ts": "0:27:20", "confianca": "media"},
+        {"diretor": "Tiago Pereira", "voto": "aprova", "ts": "0:27:25", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "aprova, de acordo com a decisão", "ts": "0:27:30", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática muito ruidosa: números de processo, autos e valores de multa podem estar errados; valores citados são aproximados.",
+    "Presidente da sessão não é nomeado na legenda: o relator é chamado de diretor-presidente; atribuído a Juliano Noman (presidente substituto desde 20/03/2020, nomeado em 05/11/2020) conforme mandatos.json. Confiança média.",
+    "O rótulo de falante Luiz Ricardo na legenda é inferência errada (Luiz Ricardo só assumiu em 12/2021); quem abre a sessão é provavelmente o presidente da sessão.",
+    "Diretores que votam são citados só pelo primeiro nome: Rafael = Rafael Botelho de Faria (diretor substituto, fora da lista do config), Tiago = Tiago Pereira, Ricardo = Ricardo Bezerra (Catanant só entrou em 11/2020). Inferência.",
+    "Os minutos dos votos dos seguidores são aproximados (marcadores de ~558s, 884s, ~1548s e 1639s); o voto do item 3 não aparece com marcador próprio claro."
+  ]
+}

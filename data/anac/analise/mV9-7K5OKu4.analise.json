@@ -1,0 +1,636 @@
+{
+ "meta": {
+  "video_id": "mV9-7K5OKu4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de quem só acompanha o relator é aproximado",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "7",
+  "data": "2020-04-14",
+  "formato": "videoconferência (pandemia)",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Botelho",
+   "Tiago Pereira",
+   "Ricardo Bezerra"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão de 15h09 a 16h35; ata da 6ª reunião aprovada por unanimidade.",
+   "12 itens de pauta (um retirado) e 2 extrapauta."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:56",
+   "processo": "00058.012890/2020-99 (numeração da legenda incerta)",
+   "interessado": "Operadores de aeródromos (RBAC 160)",
+   "assunto": "Referendo de decisão do Diretor-Presidente (Decisão nº 67, de 2 de abril de 2020) sobre pontos de controle de acesso de uso exclusivo de funcionários, tripulantes e pessoal de serviço (RBAC 160)",
+   "tema": [
+    "referendo",
+    "segurança da aviação civil (AVSEC)",
+    "aeroportos",
+    "regulação normativa"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Referendo da decisão adotada pelo presidente na 6ª reunião; processo previamente circulado, sem dúvidas.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova referendo",
+     "ts": "0:01:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "aprova",
+     "ts": "0:02:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "aprova",
+     "ts": "0:02:03",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "aprova",
+     "ts": "0:02:08",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:02:24",
+   "processo": "00058.510304/2017-?? (numeração ilegível na legenda)",
+   "interessado": "Concessionária do Aeroporto Internacional de Confins (BH Airport)",
+   "assunto": "Pedido de revisão extraordinária / reequilíbrio econômico-financeiro por norma superveniente da Receita Federal (scanners e pessoal de apoio); reconsideração de decisão de 2018",
+   "tema": [
+    "aeroportos concessões",
+    "reequilíbrio econômico-financeiro",
+    "concessão de aeroporto",
+    "Confins / BH Airport",
+    "Receita Federal"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Fato novo (resposta da Infraero: passou a disponibilizar operadores de scanner só após a Portaria RFB 1001/2014) justifica rever decisão de 2018; acolhe o pedido e reconhece o direito ao reequilíbrio na forma proposta pela área técnica (desequilíbrio da ordem de R$ 10,7 milhões, valor da legenda a confirmar, atualizado pelo IPCA de nov/2019 e taxa de desconto de 6,31%), condicionado à anuência do ministério e recomposição preferencialmente pela contribuição fixa.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, acolhe o pedido de revisão",
+     "ts": "0:09:00",
+     "justificativa": "fato novo trazido aos autos; risco alocado ao poder concedente; recomposição por dedução da contribuição mensal, sujeita à anuência ministerial",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:11:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:11:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:11:18",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:11:26",
+   "processo": "00058.053033/2013-10 (legenda)",
+   "interessado": "Aeroportos Brasil Viracopos",
+   "assunto": "Proposta de termo aditivo ao Termo de Aceitação Definitiva de uso de ativos (Anexo 8 do contrato de concessão)",
+   "tema": [
+    "aeroportos concessões",
+    "Viracopos",
+    "concessão de aeroporto"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Relator pediu retirada de pauta por dúvidas surgidas na revisão final; nova contagem de prazos acordada.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, retira de pauta",
+     "ts": "0:11:40",
+     "justificativa": "pequenas dúvidas surgidas na revisão final do voto",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:12:30",
+   "processo": "00058.028160/2019-56 (legenda)",
+   "interessado": "Cabo Frio Airport",
+   "assunto": "Pedido de isenção do requisito de faixa de pista de 140 m do RBAC 154 (código de referência 4B), aeroporto de Cabo Frio",
+   "tema": [
+    "segurança operacional",
+    "aeroportos",
+    "isenção regulatória",
+    "RBAC 154",
+    "Cabo Frio"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Defere isenção permanente: 95% das operações são de asa rotativa; análise de risco mostra nível tão baixo quanto razoavelmente praticável; reavaliação periódica ou ao atingir 10 mil operações/ano de asa fixa.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova isenção permanente",
+     "ts": "0:14:50",
+     "justificativa": "análise de risco aceita pela área técnica; mitigadoras; reavaliar a cada 10 mil operações de asa fixa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:16:04",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:16:23",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:16:28",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:16:36",
+   "processo": "00065.009650/2010-15 (legenda)",
+   "interessado": "ANAC (superintendência de padrões operacionais)",
+   "assunto": "Audiência pública sobre nova edição do RBAC 63 (comissários e mecânicos de voo) e revisão dos RBAC 121 e 141, por 60 dias",
+   "tema": [
+    "regulação normativa",
+    "audiência pública",
+    "licenças e habilitações",
+    "segurança operacional",
+    "agenda regulatória"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Proposta na agenda regulatória 2019/2020; harmoniza com Anexos 1 e 6 da OACI; extensas alterações exigem nova consulta; aprova audiência por 60 dias.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova audiência pública de 60 dias",
+     "ts": "0:19:00",
+     "justificativa": "harmonização com OACI, racionalidade normativa e ganho de segurança operacional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:19:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:20:04",
+     "justificativa": "parabeniza o relator pela melhoria do documento, regulação mais moderna focada em requisitos que agreguem segurança",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:20:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:20:35",
+   "processo": "00060.289573/1974 (legenda incerta)",
+   "interessado": "Bombardier (Global 7500)",
+   "assunto": "Pedido de isenção parcial do requisito de proteção contra ignição em tanques de combustível por descarga atmosférica (RBAC 25, 25.981); quarto pedido de isenção desta aeronave",
+   "tema": [
+    "certificação de aeronave",
+    "isenção regulatória",
+    "RBAC 25",
+    "aeronavegabilidade"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Defere isenção parcial aplicando política FAA de condições especiais; dispensa consulta pública (art. 14 IN 107/2016); condicionantes citadas por referência ao documento técnico, não incorporadas ao ato; recomenda à SPI/áreas técnicas estudar instrumento para padronizar decisões recorrentes.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova isenção parcial",
+     "ts": "0:24:30",
+     "justificativa": "coerência com decisão da autoridade americana e economia processual; recomenda padronizar posicionamentos em instrumento normativo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:26:32",
+     "justificativa": "apoia a recomendação de estudar a padronização das decisões",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:26:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:26:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:27:03",
+   "processo": "00058.012706/2015-17 (legenda)",
+   "interessado": "DAESP (Departamento Aeroviário do Estado de São Paulo)",
+   "assunto": "Recurso administrativo contra decisão de segunda instância em auto de infração (exercícios simulados de ameaça de bomba e apoderamento ilícito não realizados, aeroporto de Ribeirão Preto)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "multa",
+    "segurança da aviação civil (AVSEC)",
+    "Ribeirão Preto"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Provimento parcial: afasta agravamento feito em segunda instância (duas infrações, R$ 141 mil) e restabelece uma única infração, com multa de R$ 71 mil (valores da legenda), pela redação ambígua da norma (conectivo e/ou), realização conjunta dos exercícios e precedente da ANAC.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, provimento parcial",
+     "ts": "0:36:00",
+     "justificativa": "norma ambígua; exercícios feitos de forma conjunta; decisão consistente com processo análogo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:37:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:37:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:37:33",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:37:42",
+   "processo": "00058.509360/2016-56 (legenda)",
+   "interessado": "Rodrigo Maia Jacinto (piloto)",
+   "assunto": "Pedido de revisão/recurso em auto de infração por voo rasante em formação perto de pessoas; suspensão de habilitações por 40 dias",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "suspensão de habilitação",
+    "aviação geral"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade (nega provimento)",
+   "resumo_voto": "Nega provimento, mantendo suspensão de 40 dias; multa já paga com desconto de 50%; infração expôs pessoas a risco (RBHA 91, CBA art. 299, II).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, nega provimento",
+     "ts": "0:45:00",
+     "justificativa": "risco a pessoas na superfície; dosimetria adequada; cita dados do CENIPA sobre indisciplina de voo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:45:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:45:43",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:45:46",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:45:55",
+   "processo": "00058.002335/2019-96 (legenda)",
+   "interessado": "ANAC (superintendência de infraestrutura aeroportuária)",
+   "assunto": "Audiência/consulta pública de 45 dias sobre emenda ao RBAC 153 (avaliação funcional de pavimento, ISOP/AISO, simplificação processual)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "aeroportos",
+    "RBAC 153",
+    "pavimentos"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Cobre lacuna regulatória, simplifica exigências de difícil fiscalização; instruções suplementares abertas conjuntamente; PCI não prescritivo, conforme recomendação do colegiado.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova consulta pública de 45 dias",
+     "ts": "0:51:00",
+     "justificativa": "ganho de segurança e clareza normativa; trabalho técnico robusto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:51:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:51:26",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:51:28",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:51:38",
+   "processo": "00058.003026/2020 (legenda: processo de 2024 improvável)",
+   "interessado": "Operadores aeroportuários, TSA (EUA)",
+   "assunto": "Alteração da Resolução ANAC 515/2019 (inspeção de segurança): líquidos, aerossóis e géis comprados em free shops ou a bordo em conexões internacionais",
+   "tema": [
+    "regulação normativa",
+    "segurança da aviação civil (AVSEC)",
+    "aeroportos",
+    "líquidos em conexão internacional",
+    "pandemia COVID-19"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a alteração; equipamento de inspeção facultativo ao operador aeroportuário; vigência 1/6/2020 acordada com a TSA. Relator propõe que a área técnica gestione com a autoridade americana possível prorrogação diante da crise da COVID-19.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "0:57:00",
+     "justificativa": "atende acordo com autoridade americana e OACI; opção facultativa evita custo excessivo; propõe avaliar adiamento por causa da pandemia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:00:00",
+     "justificativa": "concorda com a gestão de prorrogação da vigência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator, com a recomendação",
+     "ts": "1:00:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:00:42",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:00:53",
+   "processo": "00058.003119/2000-21 (legenda)",
+   "interessado": "ANAC (superintendência de infraestrutura aeroportuária)",
+   "assunto": "Declaração de inaplicabilidade da IAC 2050-0287 (medidas de segurança para helicópteros contra atos de interferência ilícita) e portaria de 1987",
+   "tema": [
+    "regulação normativa",
+    "revogação de norma obsoleta",
+    "segurança da aviação civil (AVSEC)",
+    "helicópteros"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Matéria já tratada em normas da ANAC e do Comando da Aeronáutica; sem vácuo regulatório; revogação expressa exigida pelo Decreto 10.139; dispensa consulta pública; notificar o Comando da Aeronáutica.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova declaração de inaplicabilidade",
+     "ts": "1:04:30",
+     "justificativa": "evita normas obsoletas, dá segurança jurídica; sem impacto aos agentes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:05:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:05:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:05:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:05:38",
+   "processo": "00018.031257/2019-66 (legenda)",
+   "interessado": "Polícia Federal, ANVISA, empresas aéreas",
+   "assunto": "Consulta pública de 45 dias sobre alteração da Resolução ANAC 255/2012: dados antecipados de passageiros (API/PNR, inclusive CPF) em voos domésticos, com Anexos 3 e 4",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "segurança da aviação civil (AVSEC)",
+    "dados de passageiros",
+    "vigilância epidemiológica / ANVISA",
+    "agenda regulatória"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova consulta pública por 45 dias (prazo legal da Lei 13.848/2019, em vez de 30 propostos pela área técnica) dada a crise do setor; proposta atende pedido da PF e interesse da ANVISA.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova consulta pública de 45 dias",
+     "ts": "1:10:00",
+     "justificativa": "legalidade demonstrada; ampliação do prazo para análise em contexto de crise; benefício à segurança e vigilância epidemiológica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:15:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator, com sugestão",
+     "ts": "1:15:50",
+     "justificativa": "sugere que a superintendência coordene outras áreas para evitar sobreposição de bases de dados e unificar coleta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:16:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extra 1",
+   "ts": "1:17:20",
+   "processo": "00058.010912/2019-42 (legenda)",
+   "interessado": "ANAC",
+   "assunto": "Reabertura da Consulta Pública nº 2/2020 por 30 dias (pedidos de prorrogação por causa da pandemia)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "pandemia COVID-19"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade (extrapauta)",
+   "resumo_voto": "Relator ampliou de 15 dias propostos pela área técnica para 30 dias.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova reabertura por 30 dias",
+     "ts": "1:18:10",
+     "justificativa": "pedidos de prorrogação em razão da pandemia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "concorda com o relator",
+     "ts": "1:18:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "concorda com o relator",
+     "ts": "1:18:38",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "concorda",
+     "ts": "1:18:42",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extra 2",
+   "ts": "1:18:52",
+   "processo": "00058.015435/2020-94 (legenda)",
+   "interessado": "Operadores aéreos de carga",
+   "assunto": "Diretrizes para transporte exclusivo de cargas na cabine de passageiros durante a emergência da COVID-19 (ato normativo temporário e excepcional)",
+   "tema": [
+    "regulação normativa",
+    "transporte aéreo de carga",
+    "aeronavegabilidade",
+    "pandemia COVID-19",
+    "empresas aéreas"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade (extrapauta)",
+   "resumo_voto": "Autoriza excepcionalmente e com requisitos mínimos de segurança (operador com aprovação de transporte de carga, vedação de cargas perigosas) enquanto durar a emergência; harmonizado com FAA, EASA e Canadá.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova ato normativo temporário",
+     "ts": "1:23:00",
+     "justificativa": "facilita transporte de insumos contra a pandemia e aproveita frota ociosa; limitado à vigência da emergência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:25:49",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:25:55",
+     "justificativa": "parabeniza a área técnica pela celeridade sem perder consistência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:26:00",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3",
+   "processo": "Viracopos, termo aditivo ao Termo de Aceitação Definitiva (Anexo 8)",
+   "motivo": "dúvidas na revisão final; retirado pelo relator"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo, valores e nomes podem estar errados; números marcados como legenda são aproximados.",
+  "Falantes e nomes: legenda cita «Rafael» para Botelho e «Ricardo» para Ricardo Bezerra; atribuição inferida pelo contexto e por mandatos.json.",
+  "Presidente da sessão (voto por último, 'eu também acompanho') atribuído a Juliano Noman, Diretor-Presidente substituto citado na abertura; confiança media.",
+  "Ata da 6ª reunião aprovada por unanimidade no início, não registrada como item.",
+  "Mandatos.json registra fim de Botelho e Ricardo Bezerra em 19/03/2020, mas ambos aparecem votando em 14/04/2020; manter e verificar.",
+  "Minutos de votos de seguidores são aproximados."
+ ]
+}

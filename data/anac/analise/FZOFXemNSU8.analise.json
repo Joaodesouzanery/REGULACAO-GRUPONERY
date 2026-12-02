@@ -1,0 +1,600 @@
+{
+ "meta": {
+  "video_id": "FZOFXemNSU8",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3ª reunião deliberativa 2020",
+  "data": "2020-02-18",
+  "formato": "presencial",
+  "presidente_da_sessao": "Botelho (Diretor-Presidente; inferido de mandatos.json, apelidado «brigadeiro»)",
+  "diretores_presentes": [
+   "Botelho",
+   "Ricardo Bezerra",
+   "Juliano Noman",
+   "Tiago Pereira",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aberta às 10h09 e encerrada às 11h32 de 18/02/2020.",
+   "13 itens: 12 deliberados e 1 retirado de pauta."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:55",
+   "processo": "0005801130 2/2019 (parcial; legenda)",
+   "interessado": "Regulamentados do RBAC 121 (operadores aéreos)",
+   "assunto": "Voto-vista coletivo (Noman e Botelho) sobre emenda ao RBAC 121: cálculo prévio de combustível, combustível de contingência (10%, reduzível a 5% com programa de monitoramento)",
+   "tema": [
+    "regulação normativa (RBAC 121)",
+    "segurança operacional",
+    "combustível de contingência"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado (acompanham o relator com ajustes de redação do voto-vista coletivo)",
+   "resumo_voto": "Voto-vista coletivo preserva o modelo da área técnica e faz ajustes de coerência textual na regra de combustível; os demais acompanham o relator.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "voto-vista coletivo, aprova com ajustes de redação",
+     "ts": "0:01:30",
+     "justificativa": "aperfeiçoamento da coerência textual preservando o modelo de intervenção da área técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova com os ajustes do voto-vista",
+     "ts": "0:04:45",
+     "justificativa": "concorda com os pequenos ajustes de redação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:04:57",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator (de acordo com as modificações)",
+     "ts": "0:05:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "voto-vista coletivo, aprova",
+     "ts": "0:04:34",
+     "justificativa": "ratifica integralmente o voto coletivo; presidente inferido",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:05:08",
+   "processo": "00065 0057 83/2019-81 (parcial; legenda)",
+   "interessado": "Infraero (aeroporto Zumbi dos Palmares, Maceió)",
+   "assunto": "Voto-vista do diretor Ricardo Bezerra em recurso contra manutenção de certificado de descumprimento parcial de TAC e multa diária 003/2019",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC",
+    "recurso administrativo",
+    "dosimetria de multa",
+    "infraero"
+   ],
+   "relator": "Juliano Noman (legenda diz «diretora juliana lohmann»)",
+   "resultado": "aprovado por maioria (multa de 4 dias, metodologia de dosimetria do relator mantida)",
+   "resumo_voto": "Bezerra diverge do relator só na contagem: 4 dias de atraso na etapa de licitação (fim de semana), multa de R$ 200 mil a R$ 50 mil/dia, mantida a metodologia. Voto de provimento parcial.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "voto-vista: provimento parcial, diverge quanto ao valor (R$ 200 mil)",
+     "ts": "0:05:48",
+     "justificativa": "atraso efetivo de 4 dias e não 6; mantém a metodologia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aceita reduzir para 4 dias mantendo a metodologia",
+     "ts": "0:08:50",
+     "justificativa": "pede apenas corrigir a contagem dos dias, mantendo o critério original",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator com a redução para 4 dias",
+     "ts": "0:09:31",
+     "justificativa": "reduz a 4 dias mantendo a dosimetria votada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:09:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:09:55",
+     "justificativa": "presidente inferido; resultado «por maioria» sem divergente identificado",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:10:07",
+   "processo": "00065 0396 57/2019-21",
+   "interessado": "Infraero (aeroporto Zumbi dos Palmares, Maceió)",
+   "assunto": "Recurso contra multa de R$ 7,8 mi por mora de 56 dias na etapa de obras do TAC 002/2018 e certificado de descumprimento integral (multa de R$ 5 mi)",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC",
+    "recurso administrativo",
+    "proporcionalidade da multa",
+    "infraero"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "pedido de vista (Tiago Pereira); julgamento adiado",
+   "resumo_voto": "Relator vota pelo provimento parcial: afasta a multa de R$ 5 mi por descumprimento integral (5/6 do serviço cumpridos no prazo) e reduz a multa da etapa de obras para R$ 600 mil, com base em razoabilidade e proporcionalidade. Contraditório oferecido à Infraero, ausente.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, provimento parcial (R$ 600 mil, afasta multa de R$ 5 mi)",
+     "ts": "0:33:38",
+     "justificativa": "proporcionalidade e razoabilidade; 5/6 da obra concluídos no prazo; não houve inércia da Infraero",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "pede vista",
+     "ts": "0:34:31",
+     "justificativa": "analisar melhor os argumentos da interessada, da área técnica e do relator",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:34:45",
+   "processo": "00065 0075 87/2018-61 (parcial)",
+   "interessado": "Infraero",
+   "assunto": "Pedido de TAC sobre declaração de conformidade do programa de prevenção ao uso indevido de substâncias psicoativas (RBAC 120)",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC",
+    "infraero"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "indeferido o pedido de TAC; aprovado; encaminhamento: áreas técnicas só submeterão à diretoria propostas de deferimento de TAC",
+   "resumo_voto": "Relator indefere o TAC: multa total estimada (R$ 84 mil) não inviabiliza a empresa, cronograma de menos de 4 meses só repete a norma e o custo administrativo do TAC é alto. Tiago Pereira propõe recomendar às áreas técnicas que só levem à diretoria os TAC com proposta de deferimento (alteração do art. 79 da Res. 472 pode ser necessária).",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, indefere o TAC",
+     "ts": "0:36:23",
+     "justificativa": "TAC desnecessário, custo administrativo alto, multa não inviabiliza a empresa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator e propõe encaminhamento",
+     "ts": "0:39:06",
+     "justificativa": "áreas técnicas só enviam propostas de deferimento, como em isenção e reequilíbrio",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator e o encaminhamento",
+     "ts": "0:41:59",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator e o encaminhamento",
+     "ts": "0:42:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator e o encaminhamento",
+     "ts": "0:42:14",
+     "justificativa": "presidente inferido",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:42:33",
+   "processo": "00058 0465 99/2019-81",
+   "interessado": "Concessionária do Aeroporto Internacional de Florianópolis S.A.",
+   "assunto": "Isenção temporária do requisito RBAC 153.417(b)(2) (curso de bombeiros de aeródromo) até 01/07/2020",
+   "tema": [
+    "isenção de requisito",
+    "segurança operacional",
+    "aeroportos concessões",
+    "Florianópolis"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado (deferida a isenção temporária)",
+   "resumo_voto": "Deferimento: curso já contratado com empresa certificada, restando agenda; programa de treinamento recorrente mitiga o risco; precedente de Brasília.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, defere",
+     "ts": "0:45:50",
+     "justificativa": "mitigação via treinamento recorrente; precedente do aeroporto de Brasília",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:46:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:46:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:46:14",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:46:16",
+     "justificativa": "presidente inferido",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:46:21",
+   "processo": "00058 02090 9/2016-18 (parcial)",
+   "interessado": "Aeronaves de construção amadora e leves esportivas usadas",
+   "assunto": "Emendas aos RBAC 21 e 141 e ao RBHA 91: proibição de importação de aeronaves de construção amadora e leves esportivas usadas (AP 17/2019)",
+   "tema": [
+    "regulação normativa (RBAC 21/141)",
+    "agenda regulatória",
+    "AIR",
+    "audiência pública"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "pedido de vista (Tiago Pereira)",
+   "resumo_voto": "Relator vota pela aprovação das emendas, acolhendo nota técnica 66/2019 e parecer da Procuradoria 242/2019; rebate questionamentos da Secretaria de Advocacia da Concorrência do Ministério da Economia (risco de segurança, assimetria de informação).",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova as emendas",
+     "ts": "0:54:40",
+     "justificativa": "segurança operacional e interesse público; análise de impacto regulatório e parecer da Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "pede vista",
+     "ts": "0:54:53",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:55:09",
+   "processo": "00065 10401 9/2012 (parcial)",
+   "interessado": "Secretaria de Infraestrutura da Bahia (Seinfra), aeroporto de Valente",
+   "assunto": "Recurso (pedido de exame) contra multa de R$ 140 mil por falta de marcação na pista",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "atenuante"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado (multa reduzida a R$ 80 mil)",
+   "resumo_voto": "Provimento parcial: reconhece a atenuante de reconhecimento da infração, conforme a súmula administrativa 1/2019, reduzindo a multa a R$ 80 mil.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, provimento parcial (R$ 80 mil)",
+     "ts": "0:58:50",
+     "justificativa": "atenuante de reconhecimento da prática; precedente unânime",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:58:58",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:59:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:59:02",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:59:05",
+     "justificativa": "presidente inferido",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:59:10",
+   "processo": "00058 01082 0 4/2019-50 (parcial)",
+   "interessado": "Concessionária do Aeroporto de Salvador S.A.",
+   "assunto": "Aditamento ao contrato de concessão para incluir cláusula de arbitragem",
+   "tema": [
+    "arbitragem",
+    "aeroportos concessões",
+    "Salvador"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado",
+   "resumo_voto": "Voto favorável ao aditivo (cláusulas 17 e seguintes), com base na Lei 13.448/2017, Decreto 10.025/2019 e parecer favorável da Procuradoria; exclui controvérsias já judicializadas.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "1:02:50",
+     "justificativa": "Lei 13.448/2017, Decreto 10.025/2019, parecer da Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:03:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:03:12",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:03:14",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:03:16",
+     "justificativa": "presidente inferido",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:03:24",
+   "processo": "00058 em 78 39/2019-56 (parcial)",
+   "interessado": "Fraport Brasil S.A. (Aeroporto de Fortaleza)",
+   "assunto": "Aditamento ao contrato de concessão: redefinição da área do aeroporto para transferir terreno ao Estado do Ceará (alça de viaduto)",
+   "tema": [
+    "aeroportos concessões",
+    "Fortaleza",
+    "aditivo contratual"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado",
+   "resumo_voto": "Voto favorável: anuência da concessionária, manifestação do DOP e parecer favorável da Procuradoria; item 4.2 prevê renúncia a pleitos de reequilíbrio.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "1:06:40",
+     "justificativa": "anuência da concessionária; renúncia a reequilíbrio; parecer da Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:07:25",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:07:31",
+     "justificativa": "presidente inferido; legenda não separa Noman e Bezerra",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:07:49",
+   "processo": "00058 3860 /2020-91 (parcial)",
+   "interessado": "Mata Aerotáxi Abaeté Ltda.",
+   "assunto": "Outorga de concessão para transporte aéreo público regular e não regular",
+   "tema": [
+    "empresas aéreas",
+    "outorga"
+   ],
+   "relator": "Catanant",
+   "resultado": "retirado de pauta (parecer da Procuradoria não concluído; possível votação extraordinária)",
+   "resumo_voto": "Relator retira o processo por falta de parecer da Procuradoria.",
+   "votos": []
+  },
+  {
+   "id": "11",
+   "ts": "1:09:02",
+   "processo": "00058 0128 98/2019-11 (parcial)",
+   "interessado": "Grupo Brasileiro de Segurança da Aviação Civil contra Atos de Interferência Ilícita (BAGET)",
+   "assunto": "Resolução que institui o grupo",
+   "tema": [
+    "regulação normativa (resolução)",
+    "segurança contra atos ilícitos (AVSEC)"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado",
+   "resumo_voto": "Formaliza fórum existente desde junho de 2018; sem afetação de direitos econômicos, dispensa consulta pública.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova",
+     "ts": "1:10:30",
+     "justificativa": "fórum perene que aprimora a coordenação entre regulador e regulados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "aprova, parabeniza a área técnica",
+     "ts": "1:11:30",
+     "justificativa": "presidente inferido",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:11:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:11:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:11:42",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:11:44",
+   "processo": "00065 0276 05/2018-21 (parcial)",
+   "interessado": "Socicam (aeroporto de Comandatuba)",
+   "assunto": "Revogação da Decisão 142/2018 (isenção de área de segurança de fim de pista, RBAC 154)",
+   "tema": [
+    "isenção de requisito",
+    "segurança operacional",
+    "aeroportos"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado (decisão revogada)",
+   "resumo_voto": "Com a emenda 6 do RBAC 154 (RESA mínima de 90 m) e área existente superior, a isenção deixou de se justificar; operador pediu a revogação.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova a revogação",
+     "ts": "1:13:30",
+     "justificativa": "isenção não se justifica mais; aeroporto cumpre o requisito",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:14:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:14:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:14:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:14:36",
+     "justificativa": "presidente inferido",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "1:14:41",
+   "processo": "00068 500342/2016-16 (parcial)",
+   "interessado": "Goldener Aerotáxi Ltda.",
+   "assunto": "Pedido de revisão (art. 65 Lei 9.784) de decisão em auto de infração: falta de registro de sobreaviso de tripulante",
+   "tema": [
+    "fiscalização e sanções",
+    "pedido de revisão",
+    "táxi aéreo"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado (pedido de revisão não conhecido)",
+   "resumo_voto": "Sem fatos novos ou circunstâncias relevantes que justifiquem a revisão; multa de R$ 8 mil mantida; determina padronizar a admissibilidade de pedidos de revisão nas áreas técnicas.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, não conhece o pedido de revisão",
+     "ts": "1:20:00",
+     "justificativa": "ausência de fatos novos ou circunstâncias relevantes (art. 65 Lei 9.784; art. 50 Res. 472)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:22:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:22:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:22:15",
+     "justificativa": "presidente inferido",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "10",
+   "processo": "Mata Aerotáxi Abaeté",
+   "motivo": "parecer da Procuradoria Federal não concluído"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com nomes e números de processo parciais ou errados.",
+  "Presidente não nomeado: Botelho (Diretor-Presidente até 19/03/2020) inferido de mandatos.json e do apelido «brigadeiro»; votos dele com confiança media/baixa.",
+  "Legenda cita «juliana lohmann» como relator/voto-vista (item 1 e 2); interpretado como Juliano Noman; incerto. Item 2 relator atribuído a Noman por inferência.",
+  "«ricardo catan» interpretado como Catanant; «thiago» como Tiago Pereira.",
+  "Votos de quem só acompanha o relator têm ts aproximados; legenda não separa falantes; item 2 resultado «por maioria» sem divergente identificado.",
+  "Fala de encerramento diz «2022», mas título e contexto indicam 2020.",
+  "Item 3: Infraero chamada a se manifestar, sem representante presente."
+ ]
+}

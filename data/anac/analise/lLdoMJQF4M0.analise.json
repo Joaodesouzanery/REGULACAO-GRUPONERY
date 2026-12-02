@@ -1,0 +1,89 @@
+{
+ "meta": {"video_id": "lLdoMJQF4M0", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "16", "data": "2019-09-10", "formato": "presencial",
+  "presidente_da_sessao": "Botelho (Diretor-Presidente)",
+  "diretores_presentes": ["Botelho", "Ricardo Bezerra", "Juliano Noman"],
+  "ausentes": [],
+  "observacoes": ["Sessão das 15h03 às 16h20 de 10/09/2019; procuradora Renata Motta representa a Procuradoria.", "Itens 1 e 2 (recursos da Infraero, multas de TAC) com sustentação oral do diretor jurídico da Infraero e pedido de vista coletiva; item 3 retirado de pauta para diligência.", "Item 7 é referendo de decisão tomada por Juliano Noman como Diretor-Presidente substituto."]
+ },
+ "itens": [
+  {"id": "1", "ts": "0:01:11", "processo": "00065.067098/2018-68", "interessado": "Infraero (aeroporto Zumbi dos Palmares, Maceió)",
+   "assunto": "Recurso administrativo contra manutenção de certificado de descumprimento parcial do TAC 02/2018 (multa diária 001/2019 de R$ 1,45 milhão; itens 1, 4 e 5 do PAC: nivelamento entre acostamento e faixa preparada, selamento de trincas, remoção de borrachas)",
+   "tema": ["fiscalização e sanções", "TAC", "recursos administrativos", "aeroporto de Maceió", "Infraero"],
+   "relator": "Ricardo Bezerra", "resultado": "pedido de vista coletiva (adiado)",
+   "resumo_voto": "Relator vota por prover o recurso e desconstituir a multa: objetivo do PAC alcançado com obra concluída no prazo, etapa intermediária de licitação atrasada 29 dias após licitação fracassada, proporcionalidade (Lei 13.848/2019 art. 4º, LINDB art. 20). Infraero sustentou que a multa (cerca do dobro do valor da obra de R$ 764 mil) pune obrigação acessória de informar. Diretoria decidiu por vista coletiva de itens 1 e 2.",
+   "votos": [
+    {"diretor": "Ricardo Bezerra", "voto": "relator, voto pelo provimento do recurso e desconstituição da multa", "ts": "0:43:22", "justificativa": "obra concluída no prazo; proporcionalidade e razoabilidade; consequências práticas (LINDB art. 20); adequação entre meios e fins (Lei 13.848/2019)", "confianca": "alta"},
+    {"diretor": "Botelho", "voto": "vista coletiva", "ts": "0:48:28", "confianca": "baixa"},
+    {"diretor": "Juliano Noman", "voto": "vista coletiva", "ts": "0:48:28", "confianca": "baixa"}
+   ]},
+  {"id": "2", "ts": "0:01:39", "processo": "00065.065090/2018-76", "interessado": "Infraero (aeroporto Gilberto Freyre, Recife)",
+   "assunto": "Recurso administrativo contra manutenção de certificado de descumprimento parcial do TAC 02/2018 (multa diária 002/2019 de R$ 1,15 milhão; itens 10, 15, 18 e 19 do PAC: juntas de pavimento, etc.)",
+   "tema": ["fiscalização e sanções", "TAC", "recursos administrativos", "aeroporto de Recife", "Infraero"],
+   "relator": "Ricardo Bezerra", "resultado": "pedido de vista coletiva (adiado)",
+   "resumo_voto": "Caso análogo ao item 1, atraso menor (23 dias) e obra contratada por cerca de R$ 1,2 milhão; relator adota as mesmas razões e vota por prover o recurso, desconstituindo a multa.",
+   "votos": [
+    {"diretor": "Ricardo Bezerra", "voto": "relator, voto pelo provimento do recurso e desconstituição da multa", "ts": "0:45:30", "justificativa": "mesmas razões do item 1", "confianca": "media"},
+    {"diretor": "Botelho", "voto": "vista coletiva", "ts": "0:48:28", "confianca": "baixa"},
+    {"diretor": "Juliano Noman", "voto": "vista coletiva", "ts": "0:48:28", "confianca": "baixa"}
+   ]},
+  {"id": "3", "ts": "0:02:06", "processo": "00065.057783/2019-18", "interessado": "Infraero",
+   "assunto": "Recurso administrativo contra manutenção de certificado de descumprimento parcial do TAC (multa diária 003/2019)",
+   "tema": ["fiscalização e sanções", "TAC", "recursos administrativos", "Infraero"],
+   "relator": "Juliano Noman", "resultado": "retirado de pauta por 30 dias para diligência à área técnica",
+   "resumo_voto": "Relator informa que a obra ainda não estava concluída e não há informação nos autos; pede retirada de pauta e diligência.",
+   "votos": [
+    {"diretor": "Juliano Noman", "voto": "relator, pede retirada de pauta (30 dias) e diligência", "ts": "0:06:10", "justificativa": "obra não concluída; falta de informação nos autos sobre o item do TAC", "confianca": "alta"},
+    {"diretor": "Botelho", "voto": "de acordo com a retirada de pauta", "ts": "0:06:33", "confianca": "media"},
+    {"diretor": "Ricardo Bezerra", "voto": "de acordo com a retirada de pauta", "ts": "0:06:35", "confianca": "baixa"}
+   ]},
+  {"id": "4", "ts": "0:49:32", "processo": "00065.0xxxxx/2017", "interessado": "Infraero (aeroporto Internacional de Navegantes)",
+   "assunto": "Pedido de isenção temporária (3 anos) do requisito RBAC 154.207(d) (objetos na faixa de pista) para a pista 07/25",
+   "tema": ["regulação normativa", "isenção de requisito", "segurança operacional", "aeroporto de Navegantes", "Infraero"],
+   "relator": "Juliano Noman", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "ANAC/SIA recomendou deferir com medida adicional de não autorizar pushback simultâneo a pousos e decolagens de código 3 ou 4 em IMC; prazo de 3 anos até novo operador (sexta rodada de concessões).",
+   "votos": [
+    {"diretor": "Juliano Noman", "voto": "relator, defere a isenção por 3 anos", "ts": "0:54:11", "justificativa": "análise de risco com medidas mitigadoras; interesse público com nível de segurança adequado", "confianca": "alta"},
+    {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "0:54:29", "confianca": "media"},
+    {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "0:54:31", "confianca": "media"}
+   ]},
+  {"id": "5", "ts": "0:54:34", "processo": "1000.5800.5650/2019", "interessado": "SIA (área técnica)",
+   "assunto": "Emenda ao RBAC 154 (pátio, sinalização, indicador de vento, código de referência, dimensões de RESA)",
+   "tema": ["regulação normativa", "RBAC 154", "infraestrutura aeroportuária", "segurança operacional"],
+   "relator": "Juliano Noman", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Flexibiliza requisitos prescritivos por padrões de desempenho, alinha ao Anexo 14 da OACI; audiência pública (maio-junho 2019) recebeu uma contribuição.",
+   "votos": [
+    {"diretor": "Juliano Noman", "voto": "relator, aprova a emenda", "ts": "0:59:38", "justificativa": "reduz barreiras ao desenvolvimento aeroportuário mantendo segurança; alinhamento à OACI", "confianca": "alta"},
+    {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "1:00:00", "confianca": "baixa"},
+    {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "1:00:00", "confianca": "baixa"}
+   ]},
+  {"id": "6", "ts": "1:00:03", "processo": "1000.5802.2730/2019", "interessado": "área técnica (SPO/SIA)",
+   "assunto": "Submissão a audiência pública (45 dias) de proposta de alteração dos RBAC 119 e 145 e da Resolução 293/2013 (CPF como documento, vedação de números de CTPS e de conselhos, conselho dos técnicos industriais, apostilamento de documentos estrangeiros)",
+   "tema": ["regulação normativa", "audiência pública", "RBAC 119", "RBAC 145", "simplificação administrativa"],
+   "relator": "Juliano Noman", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Mudanças decorrem de decretos e leis; por afetar agentes do setor, relator propõe audiência pública de 45 dias.",
+   "votos": [
+    {"diretor": "Juliano Noman", "voto": "relator, aprova submissão a audiência pública", "ts": "1:05:04", "justificativa": "atos decorrem de lei e decretos; colher subsídios dos interessados", "confianca": "alta"},
+    {"diretor": "Botelho", "voto": "voto com o relator", "ts": "1:05:24", "confianca": "media"},
+    {"diretor": "Ricardo Bezerra", "voto": "voto com o relator", "ts": "1:05:29", "confianca": "media"}
+   ]},
+  {"id": "7", "ts": "1:05:34", "processo": "1000.5803.2101/2019", "interessado": "Get Smart Airlines SpA",
+   "assunto": "Referendo de decisão (Decisão 129 de 04/09/2019) que autorizou empresa estrangeira a funcionar no Brasil como empresa de transporte aéreo internacional regular de passageiros, carga e mala postal",
+   "tema": ["empresas aéreas", "autorização de empresa estrangeira", "referendo", "concorrência"],
+   "relator": "Juliano Noman", "resultado": "referendado por unanimidade",
+   "resumo_voto": "Decidido em urgência por Noman como Diretor-Presidente substituto, por interesse público em maior oferta e concorrência; processo simples e conforme regulamentos.",
+   "votos": [
+    {"diretor": "Juliano Noman", "voto": "relator, pede referendo", "ts": "1:06:14", "justificativa": "interesse público, mais oferta e concorrência; permitir início rápido das operações", "confianca": "alta"},
+    {"diretor": "Botelho", "voto": "concorda", "ts": "1:07:30", "confianca": "media"},
+    {"diretor": "Ricardo Bezerra", "voto": "concorda", "ts": "1:07:32", "confianca": "media"}
+   ]}
+ ],
+ "retirados": ["Item 3 (recurso Infraero, multa diária 003/2019): retirado por 30 dias, diligência."],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados (processos, valores, datas aparecem trocados em trechos, ex. 2009 por 2019; número do processo do item 4 e dos itens 5-7 reconstruídos com incerteza).",
+  "Presidente da sessão: Botelho inferido de mandatos.json (Diretor-Presidente 2015-2020); a legenda não o nomeia com clareza. Em 10/09/2019 constam apenas Botelho, Bezerra e Noman na diretoria; o falante Luiz Ricardo atribuído pela legenda é provavelmente erro.",
+  "Itens 1 e 2: vista coletiva; quem a propôs e se foi pedido por todos não está claro na legenda; votos de Botelho e Noman registrados como vista com confiança baixa.",
+  "Votos de seguidores (itens 4 a 7) têm ts e atribuição aproximados."
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "meta": {
+  "video_id": "ZVxaFww_AmU",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "18",
+  "data": "2020-09-15",
+  "formato": "reunião deliberativa (videoconferência)",
+  "presidente_da_sessao": "Botelho (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Botelho",
+   "Tiago Pereira",
+   "Ricardo Bezerra"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "18ª Reunião Deliberativa da Diretoria Colegiada, iniciada 15h08 e encerrada 15h58 de 15/09/2020.",
+   "Aprovada ata da 17ª reunião (01/09/2020).",
+   "4 itens de pauta mais 1 extrapauta, todos unânimes."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:57",
+   "processo": "580/2210/2018 e correlatos (autos de infração 5144/2018, 5142/2018, 7489/2019, 2740385/2019, 2739005/2019)",
+   "interessado": "Mato Grosso do Sul Taxi Aéreo Ltda (MS Táxi Aéreo)",
+   "assunto": "Recursos administrativos contra decisões de primeira instância em autos de infração (operar táxi aéreo durante suspensão do certificado, aeronave não aeronavegável, aeronave registrada como privada em transporte público); multa mais cassação do certificado de operador aéreo",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "táxi aéreo",
+    "cassação de certificado de operador aéreo",
+    "segurança operacional"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "recursos conhecidos e desprovidos; mantidas multas e cassação do certificado; aprovado por unanimidade",
+   "resumo_voto": "Relator vê infrações comprovadas por depoimentos à polícia civil, notas fiscais e laudo (voos fretados durante a suspensão, aeronave sem condições de aeronavegabilidade); afasta infração continuada; mantém penalidade dual (multa e cassação, art. 35 §2º da resolução de processo sancionador e art. 289 do CBA).",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, nega provimento aos recursos",
+     "ts": "0:03:00",
+     "justificativa": "gravidade das infrações cometidas durante suspensão do certificado, falta de idoneidade, acidente que vitimou piloto; afasta infração continuada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:19:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (presidente da sessão, vota por último)",
+     "ts": "0:19:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:20:04",
+   "processo": null,
+   "interessado": "Superintendência de Aeronavegabilidade",
+   "assunto": "Consulta pública (45 dias) para emendas aos RBAC 21 (certificação de produtos aeronáuticos) e RBAC 36 (requisitos de ruído), harmonização com 14 CFR parts 21 e 36 da FAA e Anexo 16 da OACI (ruído estágio 3 helicópteros, estágio 5 aviões)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "certificação de produto aeronáutico",
+    "ruído de aeronaves",
+    "harmonização internacional"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator vota pela instauração de consulta pública de 45 dias; harmonização beneficia comércio internacional e proteção ambiental; recomenda avaliar na consulta o ganho de editar o texto em português e inglês, com a Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova consulta pública de 45 dias",
+     "ts": "0:23:00",
+     "justificativa": "harmonização com FAA/OACI facilita comercialização e melhora proteção ambiental; avaliar tradução para o português na consulta",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:25:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:25:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:25:54",
+   "processo": null,
+   "interessado": "Superintendência de Infraestrutura Aeroportuária",
+   "assunto": "Emenda ao RBAC 153 (aeródromos: operação, manutenção e resposta a emergência) após consulta pública: manutenção de pavimentos, obras em aeroportos, informativo de obras, avaliação de pavimento (IS 153.205-001, IS 153.200-001)",
+   "tema": [
+    "regulação normativa",
+    "infraestrutura aeroportuária",
+    "segurança operacional",
+    "regulação responsiva"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator aprova a emenda; matéria técnica migra para instruções suplementares; defende regulação responsiva, baseada em desempenho; contribuições da consulta foram analisadas e justificadas; sem óbice da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova",
+     "ts": "0:29:00",
+     "justificativa": "regulação responsiva e baseada em desempenho; rito cumprido com participação dos regulados",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:32:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:32:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:32:31",
+   "processo": null,
+   "interessado": "Superintendência de Padrões Operacionais",
+   "assunto": "Resolução que autoriza condições especiais para treinamentos e exames previstos no RBAC 61 para revalidação de habilitação de tipo, em razão da pandemia de covid-19 (fechamento de fronteiras dos EUA a brasileiros)",
+   "tema": [
+    "regulação normativa",
+    "covid-19",
+    "licenças e habilitações de pilotos",
+    "segurança operacional"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Medida emergencial e temporária (prazo até fim de novembro de 2020) para manter operações aéreas com segurança operacional adequada e evitar pedidos de isenção; alinhada a proposta de emenda ao RBAC 61.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova",
+     "ts": "0:35:00",
+     "justificativa": "manter continuidade das operações aéreas com segurança e menor impacto aos regulados durante a pandemia",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:38:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:38:10",
+     "justificativa": "parabenizou os envolvidos pela instrução",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5 (extrapauta)",
+   "ts": "0:38:26",
+   "processo": null,
+   "interessado": "Superintendência de Regulação Econômica de Aeroportos (SRA); Ministério da Infraestrutura; TCU",
+   "assunto": "Desestatização da 6ª rodada de concessões de aeroportos (blocos Sul, Central e Norte): aprovação das minutas atualizadas de edital e contrato, encaminhamento ao TCU e relatório de contribuições da Consulta Pública 20/2020",
+   "tema": [
+    "aeroportos e concessões",
+    "desestatização",
+    "6ª rodada",
+    "consulta pública",
+    "institucional/TCU",
+    "aeroporto de Manaus",
+    "Zona Franca de Manaus",
+    "compartilhamento de risco de demanda de carga"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova minutas de edital e contrato com ajuste proposto pelo relator: mecanismo automático de compartilhamento de risco de redução de demanda de carga em Manaus (Zona Franca) pode prever outras medidas de compensação além da contribuição variável e a receita bruta de referência passa a garantir 70% da receita de carga projetada; aprova relatório de contribuições; documentos seguem ao TCU.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova com ajuste ao item 17.3.2 da minuta",
+     "ts": "0:40:00",
+     "justificativa": "pandemia exigiu reavaliação das premissas; risco de carga em Manaus não pode ficar limitado à contribuição variável",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:49:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:49:35",
+     "justificativa": "elogiou Procuradoria e assessorias",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; números de processos e valores incertos, por isso omitidos ou parciais.",
+  "Presidente da sessão não é nomeado: inferido como Botelho (Diretor-Presidente até nov/2020; relator do item 4 e quem pergunta os votos); confianca media.",
+  "O relator dos itens 1 e 5 não é nomeado com clareza: item 1 é «diretor Ricardo», lido como Ricardo Bezerra (Luiz Ricardo só assume em 2021); item 5 atribuído a Botelho (presidente recebeu o processo extrapauta).",
+  "Tiago Pereira consta no mandatos.json com início 03/11/2020, mas é citado como relator em 15/09/2020; verificar mandato.",
+  "Ordem e minutos dos votos de seguidores são aproximados; Juliano Noman, diretor à época, não aparece na sessão (ausência não confirmada).",
+  "Número dos processos dos itens 2 a 5 não é dito na legenda."
+ ]
+}

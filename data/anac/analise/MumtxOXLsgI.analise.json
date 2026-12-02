@@ -1,0 +1,417 @@
+{
+ "meta": {
+  "video_id": "MumtxOXLsgI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "9ª reunião deliberativa 2018",
+  "data": "2018-05-02",
+  "formato": "presencial",
+  "presidente_da_sessao": "Botelho (Diretor-Presidente; inferido de mandatos.json, não nomeado na legenda)",
+  "diretores_presentes": [
+   "Ricardo Bezerra",
+   "Ricardo Fenelon",
+   "Hélio Paes",
+   "Juliano Noman",
+   "Botelho"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aberta às 15h12 e encerrada às 17h37 de 02/05/2018; ata da 8ª reunião (17/04/2018) aprovada.",
+   "8 itens: 1 retirado de pauta (item 2)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:54:44",
+   "processo": "1000 5800 6580/2018-11 (número aproximado pela legenda)",
+   "interessado": "Concessionária do Aeroporto Internacional de Guarulhos S.A.",
+   "assunto": "Recurso administrativo contra indeferimento de pleito de revisão extraordinária por atraso na liberação do local de obras (evento 2.2.3.5; pátio Lima / PR-Alfa)",
+   "tema": [
+    "concessão de aeroporto",
+    "reequilíbrio econômico-financeiro",
+    "recurso administrativo",
+    "matriz de risco",
+    "Guarulhos"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "recurso negado; aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Relator nega provimento e mantém a decisão (notas técnicas 50/2017 e 19/2018): o risco não estava alocado ao poder concedente e a ocupação da PR-Alfa era fato conhecido na proposta.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, nega provimento ao recurso",
+     "ts": "0:55:08",
+     "justificativa": "nega provimento: risco de atraso na liberação da área (PR-Alfa/pátio Lima) era conhecido e alocado à concessionária pela matriz de risco; edital atribui à concessionária a verificação das informações",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "1:04:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "1:04:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:04:46",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:04:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "1:04:59",
+   "processo": "1000 5804 7957/2015 (número aproximado pela legenda)",
+   "interessado": "Concessionária do Aeroporto Internacional de Guarulhos S.A.",
+   "assunto": "Recurso administrativo contra indeferimento de pedido de isenção de cumprimento da cláusula 8.4 do Anexo 2 do contrato de concessão",
+   "tema": [
+    "concessão de aeroporto",
+    "recurso administrativo",
+    "Guarulhos"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "retirado de pauta a pedido do relator (prazo adicional de 30 dias)",
+   "resumo_voto": "Relator diz ter dúvidas e pede a retirada de pauta com mais 30 dias para análise; sem votação.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "retira de pauta (pede mais 30 dias)",
+     "ts": "1:05:26",
+     "justificativa": "ainda tem dúvidas sobre o processo",
+     "confianca": "alta"
+    }
+   ],
+   "unanime": true
+  },
+  {
+   "id": "3",
+   "ts": "1:05:44",
+   "processo": "1000 5853 6470/2017-?? (número aproximado pela legenda)",
+   "interessado": "Concessionária Aeroporto Rio de Janeiro S.A. (Galeão)",
+   "assunto": "Recurso administrativo contra indeferimento de revisão extraordinária por revogação da isenção de PIS/COFINS sobre receitas financeiras (evento 3.9)",
+   "tema": [
+    "concessão de aeroporto",
+    "reequilíbrio econômico-financeiro",
+    "tributos (PIS/COFINS)",
+    "recurso administrativo",
+    "matriz de risco",
+    "sustentação oral",
+    "Galeão"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "recurso negado; aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Após sustentação oral da concessionária (impacto aproximado de R$ 4 milhões; art. 9º, §3º, Lei 8.987/95), relator nega provimento: a alteração tributária não se enquadra na cláusula 5.2.1.7 e riscos não alocados ao poder concedente cabem à concessionária (parecer PFE 43/2018; NT 79/2017).",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, nega provimento ao recurso",
+     "ts": "1:06:15",
+     "justificativa": "nega provimento: alteração de PIS/COFINS sobre receitas financeiras não está na matriz de risco do poder concedente (cláusula 5.2.1.7 cobre custos de obra, operação e manutenção); receitas financeiras não integram a remuneração contratual",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "1:21:49",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "1:21:49",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:21:48",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:21:49",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:22:06",
+   "processo": "1000 6502 734/2016-61 (número aproximado pela legenda)",
+   "interessado": "ANAC (processo normativo)",
+   "assunto": "Emenda 1 ao RBAC 142 (centros de treinamento de aviação civil), retorno da audiência pública 22/2017",
+   "tema": [
+    "regulação normativa",
+    "RBAC 142",
+    "certificação / treinamento",
+    "audiência pública"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Aprova a emenda nos termos da minuta, suprimindo 142.25(f) e ajustando texto (NT 31/2018; parecer PFE 38/2018).",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova",
+     "ts": "1:22:06",
+     "justificativa": "aprova a emenda 1 ao RBAC 142: suprime o parágrafo 142.25(f), que impunha contrato com o fabricante como único método e se tornou inviável; alinha ao RBAC 61; sem impacto regulatório; retorno da AP 22/2017",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "1:28:36",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "1:28:36",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:28:36",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:28:36",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:28:44",
+   "processo": "1000 5807 0734/2014-?? (número aproximado pela legenda)",
+   "interessado": "Inframérica Concessionária do Aeroporto de Brasília S.A.",
+   "assunto": "Recurso administrativo contra julgamento de auto de infração (pesquisa de satisfação de passageiros; cronograma de coleta apresentado fora do prazo) com advertência",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "concessão de aeroporto",
+    "competência delegada (SRA/SRE)",
+    "Brasília"
+   ],
+   "relator": "não identificado (legenda: «recado foi em junho»)",
+   "resultado": "recurso conhecido e desprovido; advertência mantida; aprovado",
+   "unanime": true,
+   "resumo_voto": "Relator rejeita a preliminar de incompetência (delegação regimental à gerência/SRA) e mantém a advertência; diretores debatem se preliminar recorrente exigiria súmula; preliminar superada e mérito aprovado por todos.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:37:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "1:37:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "1:34:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:35:59",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:37:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:37:06",
+   "processo": "1000 5815 048/2016-66 (número aproximado pela legenda)",
+   "interessado": "ANAC / SAR (processo normativo)",
+   "assunto": "Instalação de audiência pública sobre emendas aos RBACs 43, 61, 91, 137 e 145 (tema 23 da agenda regulatória 2017-2018: manutenção preventiva por pilotos)",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "manutenção de aeronaves / aeronavegabilidade",
+    "audiência pública"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Piloto proprietário (aeronaves até 2.730 kg, sem motor a reação, sem atividade remunerada) e pilotos contratados via oficina certificada poderão fazer manutenção preventiva; audiência por 45 dias.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:46:07",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova (audiência de 45 dias; sem alterar RBAC 61)",
+     "ts": "1:37:32",
+     "justificativa": "aprova audiência pública de 45 dias (em vez de 30) para emendas aos RBACs 43, 61, 91, 137 e 145 sobre manutenção preventiva por pilotos; contra emendar o RBAC 61; exige minuta da instrução suplementar antes da deliberação final",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "1:46:07",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:46:07",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:46:07",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:46:17",
+   "processo": "1000 5852 0874/2016-?? (número aproximado pela legenda)",
+   "interessado": "Infraero",
+   "assunto": "Audiência pública sobre resolução do regime tarifário (embarque, conexão, pouso e permanência) dos aeroportos da Infraero; revisão da Res. 350/2014 e revogação da Portaria 1.592/GM5/1984 (tema 35 da agenda regulatória)",
+   "tema": [
+    "tarifas aeroportuárias",
+    "regulação normativa",
+    "agenda regulatória",
+    "audiência pública",
+    "Infraero"
+   ],
+   "relator": "Hélio Paes",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Aeroportos com mais de 5 milhões de passageiros em receita-teto, de 1 a 5 milhões em preço-teto, até 1 milhão em liberdade tarifária monitorada; reajuste por inflação corrigida pelo fator X.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "1:59:22",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "1:59:22",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "relator, aprova",
+     "ts": "1:46:17",
+     "justificativa": "aprova submissão a audiência pública por 30 dias do novo regime tarifário da Infraero (receita-teto, preço-teto, liberdade tarifária com monitoramento; fator X) e revogação da Portaria 1.592/84",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:59:22",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:59:22",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:59:33",
+   "processo": "1000 5850 7380/2017-?? (número aproximado pela legenda)",
+   "interessado": "ABEAR (comunicação da associação) / ANAC",
+   "assunto": "Emenda 4 ao RBAC 121: equipamento de emergência para operação sobre terreno desabitado (conjuntos de sobrevivência na selva e no mar)",
+   "tema": [
+    "regulação normativa",
+    "RBAC 121",
+    "segurança operacional",
+    "empresas aéreas"
+   ],
+   "relator": "Hélio Paes",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Rejeita o pleito de inexigência do kit de selva, mas adota a proposta técnica de alinhamento ao 14 CFR 121 e transfere o detalhamento a instrução suplementar; dispensa audiência pública (art. 27 Lei 11.182).",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "2:19:16",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "2:19:16",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "relator, aprova",
+     "ts": "2:00:00",
+     "justificativa": "aprova a emenda 4 ao RBAC 121 (conjuntos de sobrevivência): alinha 121.339/121.353 ao 14 CFR part 121, move conteúdo do apêndice C para instrução suplementar e revoga apêndices; sem audiência pública; nega o argumento da ABEAR de inexigência do kit de selva",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "2:19:16",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "2:19:16",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "Item 2: processo Guarulhos (cláusula 8.4 do Anexo 2), retirado pelo relator Ricardo Bezerra por 30 dias."
+ ],
+ "limites_da_analise": [
+  "Legenda muito ruidosa; números de processo aproximados.",
+  "Presença e voto de Botelho (presidente, inferido, confiança media) e de Ricardo Fenelon (relator do item 6 pela legenda «ricardo franco júnior»; presença inferida) não são nomeados nos votos dos seguidores; votos dos que acompanham são atribuídos por inferência (confiança baixa).",
+  "Item 3: legenda traz «juliano e não acompanha o relator», lido como acompanha, pois o resultado foi unanimidade.",
+  "Item 5: relator não identificado na legenda; houve debate sobre preliminar com falantes não identificados.",
+  "Minutos dos 'acompanha' aproximados."
+ ]
+}

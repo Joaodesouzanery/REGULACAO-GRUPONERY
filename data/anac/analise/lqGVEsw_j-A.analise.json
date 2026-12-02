@@ -1,0 +1,334 @@
+{
+ "meta": {
+  "video_id": "lqGVEsw_j-A",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "18ª Reunião Deliberativa (2018)",
+  "data": "2018-09-04",
+  "formato": "presencial/transmitida",
+  "presidente_da_sessao": "Botelho (Diretor-Presidente, inferido)",
+  "diretores_presentes": [
+   "Botelho",
+   "Ricardo Bezerra",
+   "Hélio Paes",
+   "Juliano Noman"
+  ],
+  "ausentes": [
+   "Ricardo Fenelon"
+  ],
+  "observacoes": [
+   "Início 15h07; Fenelon em missão oficial no exterior.",
+   "7 itens deliberados; sem itens extrapauta (encerramento sem matéria extra)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:39",
+   "processo": "10058.5277/2017-76 (aprox., número truncado na legenda)",
+   "interessado": "ANAC (SPO/GTNO)",
+   "assunto": "Edição do RBAC 136 (certificação e requisitos operacionais para voos panorâmicos): submissão a audiência pública por 30 dias",
+   "tema": [
+    "regulação normativa (RBAC, audiência pública)",
+    "voos panorâmicos / serviços aéreos especializados",
+    "segurança operacional"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado; unânime",
+   "resumo_voto": "Voo panorâmico tratado como serviço aéreo especializado separado do ensino; requisitos com SGSO simplificado, validade limitada da certificação, briefing de segurança; voto pela audiência pública de 30 dias.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova",
+     "ts": "0:08:00",
+     "confianca": "alta",
+     "justificativa": "Separa o passeio turístico das atividades de instrução; mitiga riscos com manuais, SGSO simplificado e vigilância continuada; audiência pública de 30 dias."
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:09:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "0:09:50",
+     "confianca": "media",
+     "justificativa": "Pede que a SPO elabore plano de vigilância continuada específico para a atividade, inclusive para evitar táxi aéreo clandestino."
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:11:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:12:05",
+   "processo": "10000.58014481/2018-11 (número aprox.)",
+   "interessado": "Infraero e concessionária do Aeroporto de Brasília (Inframérica)",
+   "assunto": "Isenção temporária (12 meses) do requisito RBAC 153.35(c) quanto ao curso de SGSO do gestor de segurança operacional do aeródromo",
+   "tema": [
+    "isenção de requisito (RBAC)",
+    "aeroportos / segurança operacional",
+    "concessão aeroportuária"
+   ],
+   "relator": "Hélio Paes",
+   "resultado": "aprovado; unânime",
+   "resumo_voto": "Isenção temporária condicionada à matrícula do gestor no próximo curso da ANAC; isenções similares já deferidas a Porto Alegre, Florianópolis, Salvador e São Gonçalo do Amarante.",
+   "votos": [
+    {
+     "diretor": "Hélio Paes",
+     "voto": "relator, aprova",
+     "ts": "0:16:55",
+     "confianca": "alta",
+     "justificativa": "Pedido formalizado conforme RBAC 11; área técnica (SIA) favorável; sem violação legal ou técnica; precedentes similares."
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:17:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:17:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:17:13",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:17:17",
+   "processo": "10000.66004719/2018-92 (número aprox.)",
+   "interessado": "Airbus",
+   "assunto": "Isenção permanente parcial de requisitos do RBAC 25 (25.841(a)(2) e (3)) para os A330-800 e A330-900 em despressurização por falha não contida de motor",
+   "tema": [
+    "isenção de requisito (RBAC)",
+    "certificação de aeronaves",
+    "segurança operacional"
+   ],
+   "relator": "Hélio Paes",
+   "resultado": "aprovado; unânime",
+   "resumo_voto": "Impossibilidade prática de demonstrar o requisito; medidas mitigadoras na ficha de controle (verificação do sistema de oxigênio, limitação de nível de voo, procedimentos de descida de emergência); evento extremamente remoto.",
+   "votos": [
+    {
+     "diretor": "Hélio Paes",
+     "voto": "relator, aprova",
+     "ts": "0:21:40",
+     "confianca": "alta",
+     "justificativa": "Impossibilidade prática demonstrada pelo fabricante, probabilidade extremamente remota do evento e medidas adicionais de segurança."
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:21:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:21:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:21:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:21:53",
+   "processo": "10000.66014596/2018-06 (número aprox.)",
+   "interessado": "Omni Táxi Aéreo",
+   "assunto": "Isenção parcial e temporária (até 30 meses ou próximo cheque C) do requisito RBAC 121.344(d) (gravação de parâmetros 12, 13, 14) para o ATR-72-500 MSN 554",
+   "tema": [
+    "isenção de requisito (RBAC)",
+    "empresas aéreas / transporte aéreo",
+    "aeronavegabilidade"
+   ],
+   "relator": "Hélio Paes",
+   "resultado": "aprovado; unânime",
+   "resumo_voto": "Parâmetros não gravados obteníveis por cálculo (comandos por cabos); precedente Passaredo; condições: relatório de evidências 6 meses antes do fim e comprovação após modificação.",
+   "votos": [
+    {
+     "diretor": "Hélio Paes",
+     "voto": "relator, aprova",
+     "ts": "0:30:15",
+     "confianca": "alta",
+     "justificativa": "Notas técnicas favoráveis, precedente já concedido, sem comprometer a segurança de voo; condicionantes de prazo e comprovação."
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:30:22",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:30:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:30:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:30:38",
+   "processo": "10000.58100396/2018-13 (número aprox.)",
+   "interessado": "Inframérica, concessionária do Aeroporto de Brasília",
+   "assunto": "Recurso administrativo contra indeferimento de revisão extraordinária por custos adicionais com contratação de mais APACs (R$ 5,73 milhões)",
+   "tema": [
+    "recursos administrativos",
+    "reequilíbrio econômico-financeiro",
+    "concessão aeroportuária",
+    "segurança da aviação civil (APAC)"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "recurso conhecido e não provido; unânime",
+   "resumo_voto": "Não demonstrado nexo causal entre a norma de inspeção aleatória e a contratação de APACs; norma contemporânea flexibilizou obrigações (redução de 4 para 3 agentes por módulo), compensável conforme Res. 355/2015.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:41:00",
+     "confianca": "alta",
+     "justificativa": "Ausência de nexo causal; flexibilização simultânea reduziu custos; possível compensação entre normas (art. 3, par. 1, Res. 355/2015)."
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "0:41:25",
+     "confianca": "alta",
+     "justificativa": "Serviços de inspeção são intrínsecos à operação aeroportuária e a criticidade varia; não cabe reequilíbrio atrelado ao contrato."
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:41:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:41:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:42:25",
+   "processo": "10000.58009737/2016-06 (número aprox.)",
+   "interessado": "Empresas brasileiras de transporte aéreo",
+   "assunto": "Resolução sobre designação e utilização de frequências para serviços aéreos regulares internacionais (revoga Res. 26/2008 e 57/2008)",
+   "tema": [
+    "regulação normativa (resolução, agenda regulatória)",
+    "empresas aéreas / transporte aéreo",
+    "frequências internacionais"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado; unânime",
+   "resumo_voto": "Simplifica a alocação de frequências, elimina alocação em mercados com livre capacidade e altera critérios de alocação e perda; 16 contribuições na audiência pública.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova",
+     "ts": "0:47:40",
+     "confianca": "alta",
+     "justificativa": "Reduz tempo de tramitação e elimina etapas desnecessárias, conforme agenda regulatória e diretrizes de qualidade regulatória."
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "0:47:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:47:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:47:53",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:47:55",
+   "processo": "10000.58501537/2007-18 (número aprox.)",
+   "interessado": "Planadores e motoplanadores",
+   "assunto": "Emenda nº 2 ao RBAC 43 (manutenção de planadores e motoplanadores por mecânico habilitado)",
+   "tema": [
+    "regulação normativa (RBAC)",
+    "aviação geral",
+    "manutenção aeronáutica"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado; unânime",
+   "resumo_voto": "Mecânico habilitado em célula (planadores) ou célula e GMP (motoplanadores) pode executar manutenção e aprovar retorno ao serviço, dispensando organização de manutenção; 6 contribuições na audiência pública.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova",
+     "ts": "0:54:20",
+     "confianca": "alta",
+     "justificativa": "Aeronaves simples; amplia oferta de manutenção sem prejuízo à segurança; coerente com opção adotada para aeronaves leves esportivas."
+    },
+    {
+     "diretor": "Hélio Paes",
+     "voto": "acompanha o relator",
+     "ts": "0:54:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:54:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:54:30",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa; números de processo aproximados.",
+  "Relatora das itens 5-7 citada como «Juliana Lohmann»: interpretada como Juliano Noman (legenda); inferência.",
+  "Presidente não nomeado: Botelho (Diretor-Presidente até 2020) inferido, confiança media; ele vota por último.",
+  "Ausente citado como «Ricardo Fillon»: interpretado como Ricardo Fenelon.",
+  "Minutos de votos de quem acompanha o relator são aproximados; item 1: 'de ano acompanhado' interpretado como Noman acompanhando.",
+  "Item 5: atribuição do voto de Paes (acompanha e comenta) por inferência do contexto."
+ ]
+}

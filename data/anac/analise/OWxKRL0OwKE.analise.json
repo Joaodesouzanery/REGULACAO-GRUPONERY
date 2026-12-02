@@ -1,0 +1,490 @@
+{
+ "meta": {
+  "video_id": "OWxKRL0OwKE",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados para quem acompanha o relator",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "13",
+  "data": "2019-07-30",
+  "formato": "presencial",
+  "presidente_da_sessao": "Botelho (Diretor-Presidente José Ricardo Botelho)",
+  "diretores_presentes": [
+   "Botelho",
+   "Juliano Noman",
+   "Ricardo Bezerra",
+   "Ricardo Fenelon"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão de ~1h10 (15h14 às 16h26); aprovada a ata da 12ª reunião.",
+   "Última reunião do diretor Ricardo Fenelon (deixa o cargo em 07/08/2019); homenagens e discurso de despedida ao final.",
+   "Itens 7 e 8 retirados de pauta pelo relator Fenelon."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:51",
+   "processo": "00058.048404/2015-?? (apensados 00058.048399/2015 e 00058.048401/2015)",
+   "interessado": "Concessionária Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso administrativo contra decisão de auto de infração e penalidade por não comprovar com 30 dias de antecedência a renovação do seguro de riscos operacionais (cláusula 3.1.16 do contrato de concessão 003/2012); apensados dois outros processos",
+   "tema": [
+    "aeroportos_concessoes",
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "Viracopos"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Conforme o voto-vista aprovado em reuniões anteriores, a obrigação de comprovar a renovação do seguro é única por data de vencimento, independentemente do número de apólices. Relator vota por reformar as decisões recorridas, considerando obrigação única, mantendo a advertência, e determina à SRA avaliar revisão de ofício de casos análogos (art. 65 da Lei 9.784/99).",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova reforma e mantém advertência",
+     "ts": "0:02:30",
+     "justificativa": "obrigação única de comprovar renovação; evitar decisões contraditórias; revisão de ofício de casos análogos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:06:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:06:58",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha (não explícito na legenda)",
+     "ts": "0:07:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:07:10",
+   "processo": "1000 580 1997 2/2009 (trânsito 21, número parcial)",
+   "interessado": "Concessionária do Aeroporto Rio de Janeiro S.A. (Galeão)",
+   "assunto": "Recurso administrativo contra indeferimento de pedido de revisão extraordinária (deterioração e exigências de alfandegamento do TECA)",
+   "tema": [
+    "aeroportos_concessoes",
+    "recursos administrativos",
+    "revisão extraordinária",
+    "Galeão"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade — recurso não conhecido",
+   "resumo_voto": "Recurso protocolado 20 dias após a ciência da decisão; área técnica e procuradoria apontaram intempestividade (art. 63, I, Lei 9.784/99); voto pelo não conhecimento.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, não conhece o recurso por intempestividade",
+     "ts": "0:08:00",
+     "justificativa": "intempestividade; art. 63, I da Lei 9.784/99",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:10:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:10:58",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (aprovado)",
+     "ts": "0:11:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:11:06",
+   "processo": "1000 580 6777/2019 (trânsito 49, número parcial)",
+   "interessado": "Corpo de Bombeiros Militar de Minas Gerais (CBMMG)",
+   "assunto": "Pedido de isenção temporária (60 meses) do requisito 90.23(a)(6) do RBAC 90 (experiência mínima do piloto em comando)",
+   "tema": [
+    "regulação normativa",
+    "isenção temporária",
+    "RBAC 90",
+    "aviação pública",
+    "segurança operacional"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "pedido de vista coletiva",
+   "resumo_voto": "Relator votou pelo deferimento com condicionantes da nota técnica 65/2019 (sem a isenção, o quadro cairia de 16 para 12 pilotos). Vista coletiva pedida na sequência.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, defere a isenção temporária",
+     "ts": "0:18:00",
+     "justificativa": "nota técnica 65/2019 recomenda com medidas mitigatórias; continuidade do serviço público",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "pede vista (coletiva)",
+     "ts": "0:18:50",
+     "justificativa": "dúvidas sobre o pedido",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "pede vista coletiva junto com Noman (atribuição inferida)",
+     "ts": "0:18:57",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "registra a vista coletiva",
+     "ts": "0:19:05",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:19:10",
+   "processo": "1000 6600 7454/2019-65 (número parcial)",
+   "interessado": "Pilatus Aircraft Ltd.",
+   "assunto": "Condição especial para a base de certificação de tipo do Pilatus PC-24 (sistema de controle eletrônico do motor, FADEC)",
+   "tema": [
+    "seguranca_certificacao",
+    "condição especial",
+    "regulação normativa",
+    "audiência pública"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade — audiência pública de 30 dias",
+   "resumo_voto": "Relator entende justificada tecnicamente a condição especial e, apesar de a área técnica propor dispensa, defende audiência pública (art. 27 da Lei 11.182/2005) por 30 dias.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova submissão a audiência pública por 30 dias",
+     "ts": "0:26:00",
+     "justificativa": "condição especial pode afetar direitos de terceiros; participação social",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:26:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:26:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (aprovado)",
+     "ts": "0:26:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:26:43",
+   "processo": "1000 6508 7277/2001-?? (número parcial)",
+   "interessado": "ANAC (SPO)",
+   "assunto": "Emendas aos RBAC 121 e 135 sobre transporte de concentradores portáteis de oxigênio a bordo, para audiência pública",
+   "tema": [
+    "regulação normativa",
+    "RBAC 121",
+    "RBAC 135",
+    "audiência pública",
+    "empresas_aereas",
+    "passageiros"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade — audiência pública de 30 dias",
+   "resumo_voto": "Proposta decorrente de reclamações de passageiros e alinhada à FAA; prazo de 90 dias para vigência; relator vota pela audiência pública por 30 dias.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova audiência pública",
+     "ts": "0:29:30",
+     "justificativa": "participação da sociedade na edição normativa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:29:42",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:29:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (aprovado)",
+     "ts": "0:29:47",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:29:47",
+   "processo": "1000 5800 3831/2001-18 (número parcial)",
+   "interessado": "ANAC (SAR/SPO)",
+   "assunto": "Emenda 64 ao RBAC 23 (aeronavegabilidade, aviões categoria normal) e emendas aos RBAC 21, 35, 43, 91, 121 e 135",
+   "tema": [
+    "seguranca_certificacao",
+    "regulação normativa",
+    "RBAC 23",
+    "harmonização com FAA/EASA"
+   ],
+   "relator": "Ricardo Bezerra",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Harmonização com FAA (14 CFR parte 23) e EASA (CS-23 emenda 5); 32 contribuições na audiência pública; ajustes de tradução e reorganização de texto no RBAC 43.",
+   "votos": [
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "relator, aprova a emenda",
+     "ts": "0:35:10",
+     "justificativa": "harmonização internacional; contribuições da audiência incorporadas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:35:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:35:24",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (aprovado)",
+     "ts": "0:35:26",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:37:31",
+   "processo": "1000 5804 6296/2018-?? (número parcial)",
+   "interessado": "ANAC (SPO)",
+   "assunto": "Emendas aos RBAC 91, 119 e 142 e nova parte (RBAC 91 subparte K) sobre operação de aeronaves em propriedade compartilhada, para audiência pública",
+   "tema": [
+    "regulação normativa",
+    "propriedade compartilhada de aeronaves",
+    "RBAC 91",
+    "audiência pública",
+    "aviação geral"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado por unanimidade — audiência pública de 30 dias",
+   "resumo_voto": "Nova figura do administrador do programa de propriedade compartilhada; mitigar assimetria de informação dos cotistas; segurança jurídica; ajustes: possível incorporação ao RBAC 91 e esclarecer duração mínima de contrato (12 anos).",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova audiência pública por 30 dias",
+     "ts": "0:44:50",
+     "justificativa": "mitiga assimetria de informação, segurança jurídica e operacional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:45:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:45:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator (aprovado)",
+     "ts": "0:45:14",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:45:20",
+   "processo": "1000 6027 1333/2009-36 (número parcial)",
+   "interessado": "ANAC (SPO)",
+   "assunto": "Emenda ao RBAC 01 sobre definição de área congestionada ou densamente povoada: sobrestamento até avaliação de diligências das áreas técnicas",
+   "tema": [
+    "regulação normativa",
+    "RBAC 01",
+    "RBAC 91",
+    "sobrestamento"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado — sobrestamento",
+   "resumo_voto": "Relator propõe sobrestar o processo até as áreas técnicas avaliarem as questões diligenciadas após pleito da AOPA, pedindo prazo razoável.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, propõe sobrestamento",
+     "ts": "0:46:30",
+     "justificativa": "aguardar manifestação das áreas técnicas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "concorda",
+     "ts": "0:46:44",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "concorda",
+     "ts": "0:46:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "concorda",
+     "ts": "0:46:46",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "0:47:26",
+   "processo": "1000 580 1991 3/2009 (trânsito 52, número parcial)",
+   "interessado": "Concessionárias de Confins, Galeão e São Gonçalo do Amarante",
+   "assunto": "1ª revisão dos parâmetros da concessão de Confins e Galeão e 2ª de São Gonçalo do Amarante: metodologia paramétrica da taxa de desconto do fluxo de caixa marginal (9,08%)",
+   "tema": [
+    "aeroportos_concessoes",
+    "revisão dos parâmetros da concessão",
+    "taxa de desconto",
+    "audiência pública",
+    "Confins",
+    "Galeão",
+    "São Gonçalo do Amarante"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado por unanimidade — audiência pública de 30 dias",
+   "resumo_voto": "Substituição do WACC por fórmula paramétrica (constante 5,07, Selic 10,7%, IPCA 6,14%), resultando em 9,08%; vigência 1/1/2020; supressão da menção a Guarulhos, Viracopos e Brasília na minuta; audiência pública por 30 dias.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova audiência pública por 30 dias",
+     "ts": "0:55:30",
+     "justificativa": "reduzir insegurança jurídica e aumentar previsibilidade; mesma fórmula da 1ª RPC de BSB, GRU e VCP",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "acompanha o relator",
+     "ts": "0:56:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:56:03",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:56:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta",
+   "ts": "0:56:11",
+   "processo": "(não identificado)",
+   "interessado": "Consórcio constituído por Socicam Terminais Rodoviários e Representações Ltda. e Sinart (leilão 01/2019)",
+   "assunto": "Referendo de decisão de 25/07/2019 que prorrogou até 07/08/2019 o prazo para comprovar obrigações prévias à celebração do contrato de concessão (bloco central)",
+   "tema": [
+    "concessão",
+    "referendo",
+    "prazo de obrigações prévias"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade (referendo)",
+   "resumo_voto": "Matéria extrapauta incluída por exigência do regimento interno; apenas prorrogação do prazo já decidida e publicada.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "aprova o referendo",
+     "ts": "0:57:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "aprova",
+     "ts": "0:57:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Bezerra",
+     "voto": "aprova",
+     "ts": "0:57:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "aprova",
+     "ts": "0:57:30",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "7",
+   "ts": "0:35:30",
+   "processo": "00106.509467/2018-14 (aprox.)",
+   "interessado": "Viação Lima Barreto (nome segundo a legenda)",
+   "assunto": "Recurso administrativo contra decisão de julgamento de autos de infração",
+   "relator": "Ricardo Fenelon",
+   "motivo": "nova intimação do interessado (art. 40, parágrafo único, Res. ANAC 472/2018) após diligência da superintendência de ação fiscal"
+  },
+  {
+   "id": "8",
+   "ts": "0:36:33",
+   "processo": "000580194/72/2018-14 e 00065015939/2018-51 (números incertos)",
+   "assunto": "Itens 8 e processo relacionado retirados na mesma fala",
+   "relator": "Ricardo Fenelon",
+   "motivo": "mesmo motivo do item 7"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; números de processos parciais ou incertos.",
+  "Presidente da sessão: Botelho identificado como Diretor-Presidente pelo texto (relator do item 1); votos por último atribuídos a ele com confiança media.",
+  "Voto de Ricardo Fenelon no item 1 e atribuição do pedido de vista coletivo ao Fenelon no item 3 são inferências (legenda não nomeia).",
+  "Falantes: não há marcadores de tempo por voto; ts de seguidores aproximados.",
+  "Numeração dos itens segue a pauta falada; itens 7 e 8 retirados; item 9 é propriedade compartilhada; item 10 RBAC 01.",
+  "Relator do referendo extrapauta não identificado; nome do diretor que pediu vista junto com Noman é inferido."
+ ]
+}

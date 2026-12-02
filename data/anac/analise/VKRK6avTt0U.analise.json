@@ -1,0 +1,258 @@
+{
+ "meta": {
+  "video_id": "VKRK6avTt0U",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "9ª reunião deliberativa 2019",
+  "data": "2019-05-21",
+  "formato": "não informado",
+  "presidente_da_sessao": "Botelho (Diretor-Presidente; inferido de mandatos.json e do relato do item 1, pois a legenda não o nomeia)",
+  "diretores_presentes": [
+   "Botelho",
+   "Ricardo Fenelon",
+   "Juliano Noman"
+  ],
+  "ausentes": [
+   "Ricardo Bezerra"
+  ],
+  "observacoes": [
+   "Aberta às 15h09 de 21/05/2019, com quórum, ausência do diretor Ricardo Bezerra.",
+   "6 itens da pauta; 1 retirado de pauta (item 3).",
+   "Legenda termina em 0:37:12 (pergunta sobre outros assuntos); não há encerramento."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:04",
+   "processo": "00058.043543/2018-93 (numeração parcial na legenda)",
+   "interessado": "Comissão Especial de Licitação; vencedores: Aena Desarrollos Internacional (bloco Nordeste), Consórcio Aeroeste (Socicam e outras; bloco Centro-Oeste), Zurich Airport Latin America (bloco Sudeste)",
+   "assunto": "Homologação e adjudicação do resultado do leilão do Edital 1/2018 (concessão dos blocos de aeroportos Nordeste, Centro-Oeste e Sudeste)",
+   "tema": [
+    "aeroportos_concessoes",
+    "concessão de aeroportos",
+    "leilão",
+    "homologação e adjudicação"
+   ],
+   "relator": "Botelho",
+   "resultado": "aprovado",
+   "resumo_voto": "Atos da comissão obedeceram ao edital e à lei; sem recursos contra a habilitação, antecipou-se a homologação sem prejuízo do cronograma; homologa o leilão e adjudica os blocos às vencedoras; item 5.3.8 do edital será alterado para incluir prazos conforme a data da publicação da homologação.",
+   "votos": [
+    {
+     "diretor": "Botelho",
+     "voto": "relator, aprova",
+     "ts": "0:01:20",
+     "confianca": "media",
+     "justificativa": "homologação regular, processo instruído e dentro da legalidade; leilão realizado em 15/03/2019 sem incidentes"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:06:35",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:06:35",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:06:43",
+   "processo": "00058.020752/2018-69 (numeração aproximada na legenda)",
+   "interessado": "Superintendência de Aeronavegabilidade (SAR)",
+   "assunto": "Emenda ao RBAC 26 (requisitos de aeronavegabilidade continuada para aviões categoria transporte; correção de erro material, harmonização com a emenda 26-5 da FAA, parágrafos 26.21 c3 e c4)",
+   "tema": [
+    "seguranca_certificacao",
+    "regulação normativa",
+    "RBAC",
+    "aeronavegabilidade continuada"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "aprovado",
+   "resumo_voto": "Corrige lapso de 2013 na incorporação dos parágrafos 26.21 (c)(3) e (c)(4); sem consequências práticas até aqui, mas necessária para futuros requerentes não certificados por autoridades estrangeiras; audiência pública de 30 dias sem contribuições; PFE sem óbices.",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "relator, aprova",
+     "ts": "0:07:00",
+     "confianca": "media",
+     "justificativa": "corrige lapso para cumprir integralmente a prevenção ao dano generalizado por fadiga"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:10:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:10:52",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:10:54",
+   "processo": "00066.524035/2017-xx (numeração aproximada na legenda)",
+   "interessado": "Aeroportos Brasil Viracopos S/A",
+   "assunto": "Pedido de reconsideração de decisão que indeferiu revisão extraordinária por omissão da Receita Federal em tarifa de armazenagem e capatazia sobre cargas em perdimento",
+   "tema": [
+    "aeroportos_concessoes",
+    "reequilíbrio",
+    "tarifa de armazenagem e capatazia",
+    "Viracopos",
+    "recurso administrativo"
+   ],
+   "relator": "Ricardo Fenelon",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "O relator solicitou a retirada de pauta antes da leitura do relatório; legenda confusa sobre prazo (renovação de prazo de um ano?).",
+   "votos": [
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "retira de pauta",
+     "ts": "0:11:45",
+     "confianca": "baixa",
+     "justificativa": "pediu retirada de pauta; motivo não claro na legenda"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:11:54",
+   "processo": "00058.005650/2019-02",
+   "interessado": "Superintendência de Infraestrutura Aeroportuária (SIA)",
+   "assunto": "Audiência pública de 30 dias para proposta de emenda ao RBAC 154 (pátio, complexo aeroportuário e área de segurança de fim de pista - RESA)",
+   "tema": [
+    "aeroportos_concessoes",
+    "regulação normativa",
+    "RBAC 154",
+    "audiência pública",
+    "segurança operacional",
+    "RESA"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado",
+   "resumo_voto": "Flexibiliza requisitos mandatórios do RBAC 154 alinhando ao Anexo 14 da OACI; RESA com dimensões mínimas recomendadas pelo Anexo 14, mantida a prerrogativa da agência de exigir mais; ajuste para valer a qualquer pista; minuta a contemplar a emenda 5 do RBAC; autos voltam à área para adequação.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova audiência pública",
+     "ts": "0:12:10",
+     "confianca": "media",
+     "justificativa": "atende ao interesse público, reduz barreiras ao desenvolvimento de aeroportos mantendo segurança operacional e alinha à regulação internacional"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:17:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:17:57",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:18:00",
+   "processo": "00058.528129/2017-79 (numeração aproximada na legenda)",
+   "interessado": "Superintendência de Regulação Econômica de Aeroportos (SRA); operadores aeroportuários, beneficiários da isenção (órgãos públicos, Ministério da Saúde, Anvisa, Defesa)",
+   "assunto": "Resolução que altera o art. 20 da Portaria 219/GC5/2001: reduz de 30 para 5 dias úteis o prazo de fruição da isenção de armazenagem e capatazia",
+   "tema": [
+    "aeroportos_concessoes",
+    "tarifas aeroportuárias",
+    "armazenagem e capatazia",
+    "regulação normativa",
+    "isenção tarifária"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado",
+   "resumo_voto": "Competência da ANAC para fixar o parâmetro temporal (a SAC aquiesceu); 65% das cargas não isentas saem em até 5 dias; período de 30 dias reduz eficiência dos terminais de carga; vigência dilatada para 60 dias após a publicação; SRA comunica órgãos afetados e examina impacto nos contratos de concessão. Havia sido retirado de pauta na 8ª reunião (07/05).",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova",
+     "ts": "0:19:00",
+     "confianca": "media",
+     "justificativa": "medida de eficiência no uso de infraestrutura escassa, alinhada à PNAC, com respaldo da SAC; prazo de entrada em vigor ampliado para 60 dias"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:30:06",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:30:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:30:12",
+   "processo": "00058.053579/2017-52 (numeração aproximada na legenda)",
+   "interessado": "Fraport Brasil S.A. (Aeroporto de Fortaleza)",
+   "assunto": "Termo aditivo ao contrato de concessão para readequação do prazo das obras da Fase 1-B (embargo judicial de cerca de 240 dias), novo termo final em abril de 2020/2021 (legenda diverge)",
+   "tema": [
+    "aeroportos_concessoes",
+    "aditivo contratual",
+    "Fortaleza",
+    "Fraport",
+    "prazo de obras"
+   ],
+   "relator": "Juliano Noman",
+   "resultado": "aprovado",
+   "resumo_voto": "Embargo judicial desconhecido da concessionária comprometeu projetos e contratações; concessionária pediu devolução de apenas 168 dos mais de 240 dias; fundamento no art. 23, V da Lei 8.987/95; afastada a motivação por art. 65 da Lei 8.666 e matriz de risco, pois não é revisão extraordinária; investimentos não afetados (pista) mantêm prazo.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator, aprova termo aditivo",
+     "ts": "0:30:30",
+     "confianca": "media",
+     "justificativa": "alteração decorre de condições fáticas alheias às partes (embargo judicial) que impediram o cumprimento tempestivo"
+    },
+    {
+     "diretor": "Ricardo Fenelon",
+     "voto": "acompanha o relator",
+     "ts": "0:37:04",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:37:06",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3",
+   "assunto": "Pedido de reconsideração Viracopos (revisão extraordinária, armazenagem e capatazia)",
+   "relator": "Ricardo Fenelon",
+   "motivo": "retirado de pauta a pedido do relator; motivo não claro"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática erra números de processo, datas e nomes; numerações marcadas como aproximadas.",
+  "Transcrição cortada em 0:37:12; não se sabe se houve extrapauta depois.",
+  "Presidência da sessão atribuída a Botelho por inferência (relator do item 1 como Diretor-Presidente); votos de Botelho nos itens 2 a 6 e dos demais seguidores têm confiança baixa/media, ts aproximado.",
+  "Rótulo Luiz Ricardo nos falantes do início é erro de inferência; não tratado como diretor.",
+  "Prazo final do item 6 aparece como 2020 e 2021 na legenda; não confirmado."
+ ]
+}

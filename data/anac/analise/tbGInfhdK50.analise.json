@@ -1,0 +1,36 @@
+{
+  "meta": {"video_id": "tbGInfhdK50", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "20", "data": "2018-10-16", "formato": "presencial",
+    "presidente_da_sessao": "Botelho (Diretor-Presidente, inferido)",
+    "diretores_presentes": ["Botelho", "Ricardo Fenelon", "Juliano Noman", "Hélio Paes", "Ricardo Bezerra"],
+    "ausentes": [],
+    "observacoes": ["20ª reunião deliberativa de 2018, iniciada às 15h06; ata da 19ª reunião (2/10/2018) aprovada sem ressalvas.", "1 item deliberado (aprovado por unanimidade) e 1 retirado de pauta (RBAC 60)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:01:06",
+      "processo": "00058.018602/2018-95", "interessado": "SAS (Superintendência de Acompanhamento de Serviços Aéreos); Infraero, Fraport, Zurich Airport, VINCI Airports",
+      "assunto": "Decisões que alteram o período de coordenação de slots nos aeroportos de Belém, Cuiabá, Curitiba, Florianópolis, Fortaleza, Foz do Iguaçu, Goiânia, Maceió, Manaus, Porto Alegre e Vitória e declaram coordenado o aeroporto de Recife",
+      "tema": ["aeroportos / slots", "coordenação de aeroportos", "transporte aéreo", "regulação normativa"],
+      "relator": "Ricardo Fenelon", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Prorroga por mais uma temporada (até verão 2019) a coordenação nos aeroportos da Infraero; cancela a coordenação em Fortaleza, Porto Alegre (Fraport) e Florianópolis (Zurich) a partir de 28/10 (inverno 2018), pois a situação que motivou a declaração não persiste (NT 15/2018); declara coordenado Recife a partir do verão 2019 por limitação de capacidade (art. 6º, I, Res. 338/2014).",
+      "votos": [
+        {"diretor": "Ricardo Fenelon", "voto": "relator, aprova", "ts": "0:03:10", "justificativa": "Segue a proposta da superintendência: coordenação opcional conforme a capacidade operacional dos aeroportos de cumprir a Res. 440/2017; Infraero coordenada por mais uma temporada; Recife coordenado por limitações de capacidade.", "confianca": "media"},
+        {"diretor": "Juliano Noman", "voto": "acompanha o relator", "ts": "0:07:43", "justificativa": "Acompanha o relator.", "confianca": "media"},
+        {"diretor": "Hélio Paes", "voto": "acompanha o relator", "ts": "0:07:45", "justificativa": "Com o relator.", "confianca": "media"},
+        {"diretor": "Ricardo Bezerra", "voto": "acompanha o relator", "ts": "0:07:47", "justificativa": "De acordo com o relator.", "confianca": "media"},
+        {"diretor": "Botelho", "voto": "acompanha o relator", "ts": "0:07:48", "justificativa": "Também de acordo com o relator; proclama aprovado. Presidente inferido por mandatos.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "2", "ts": "0:07:53", "processo": "00065.097284/2014-06", "assunto": "Edição do Regulamento Brasileiro da Aviação Civil nº 60 (RBAC 60)", "relator": "Juliano Noman", "motivo": "O relator pediu retirada de pauta e extensão do prazo de análise, pois o processo entrou em pauta automática e há pontos a discutir melhor; retirado com prazo de mais 30 dias."}
+  ],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeado na legenda; atribuído a Botelho (Diretor-Presidente em 2018, conforme mandatos.json) com confiança média.",
+    "Relator transcrito como «Ricardo Felão Júnior» e «Diretor Pais»; interpretados como Ricardo Fenelon e Hélio Paes. «Juliano Numan» = Juliano Noman.",
+    "Minutos dos votos de seguidores são aproximados (bloco por volta de 7:43). Nomes de aeroportos e operadores (Fraporte, Zuric, Vanc) corrigidos de modo aproximado; número do processo pode conter erro da legenda.",
+    "Reunião sem ID de numeração no vídeo além de 20ª de 2018."
+  ]
+}

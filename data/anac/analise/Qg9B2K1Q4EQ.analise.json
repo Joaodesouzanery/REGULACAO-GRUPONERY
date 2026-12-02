@@ -1,0 +1,740 @@
+{
+ "meta": {
+  "video_id": "Qg9B2K1Q4EQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de itens por busca no JSON de transcrição; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "15",
+  "data": "2020-08-04",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Juliano Noman (Diretor-Presidente substituto, inferido)",
+  "diretores_presentes": [
+   "Juliano Noman",
+   "Rafael Botelho",
+   "Tiago Pereira",
+   "Catanant"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "15ª Reunião Deliberativa da Diretoria Colegiada; início 15h08, encerramento às 16h53 de 04/08/2020.",
+   "Aprovação da ata da 14ª reunião (21/07) e 2 referendos de decisões do presidente, seguidos de 14 processos; todos aprovados por unanimidade (Rafael Botelho impedido no item 1).",
+   "Sustentação oral do representante da concessionária de Guarulhos no item 14."
+  ]
+ },
+ "itens": [
+  {
+   "id": "R1",
+   "ts": "0:01:03",
+   "processo": "0.5.8.0.1289.0/1999 (número incerto na legenda)",
+   "interessado": "operadores de aeródromo (isenção temporária, controle de acesso, RDC 77)",
+   "assunto": "Referendo de decisão adotada pelo Diretor-Presidente: prorrogação da isenção temporária de operadores de aeródromo quanto a dispositivos de controle de acesso de funcionários, tripulantes e pessoal de serviço (RDC 77), em razão da pandemia",
+   "tema": [
+    "referendo de decisão",
+    "pandemia de covid-19",
+    "segurança da aviação civil / aeroportos",
+    "isenção temporária de requisito"
+   ],
+   "relator": "Juliano Noman (Diretor-Presidente em exercício, autor da decisão referendada)",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Decisão ad referendum do presidente, tomada como medida da pandemia, submetida à diretoria; referendada.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator da decisão referendada, aprova",
+     "ts": "0:01:40",
+     "justificativa": "leu a decisão e perguntou aos diretores se havia dúvidas; decisão acompanhada pelas assessorias e alinhada às ações da pandemia",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rafael Botelho",
+     "voto": "aprova",
+     "ts": "0:02:14",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "aprova",
+     "ts": "0:02:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "aprova",
+     "ts": "0:02:22",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "ts": "0:02:33",
+   "processo": "0.0.1.5.0133.0/2000 (número incerto na legenda)",
+   "interessado": "requisito do RBAC 153 (prorrogação de extensão temporária de cumprimento)",
+   "assunto": "Referendo de decisão adotada pelo Diretor-Presidente: prorrogação da validade de extensão temporária de cumprimento de requisito do RBAC 153",
+   "tema": [
+    "referendo de decisão",
+    "pandemia de covid-19",
+    "segurança da aviação civil / aeroportos",
+    "isenção temporária de requisito"
+   ],
+   "relator": "Juliano Noman (autor da decisão referendada)",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Processo semelhante ao anterior; decisão acompanhada pelas assessorias e referendada.",
+   "votos": [
+    {
+     "diretor": "Juliano Noman",
+     "voto": "relator da decisão referendada, aprova",
+     "ts": "0:02:50",
+     "justificativa": "situação semelhante ao primeiro referendo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rafael Botelho",
+     "voto": "aprova",
+     "ts": "0:03:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "aprova",
+     "ts": "0:03:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "aprova",
+     "ts": "0:03:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "0:03:55",
+   "processo": "0.0.5.8.0147.2/ (número ilegível na legenda)",
+   "interessado": "empresa aérea (nome ilegível na legenda; recurso contra cobrança de TFAC/TEFAQ 348)",
+   "assunto": "Recurso administrativo contra cobrança da Taxa de Fiscalização da Aviação Civil (código 348, vistoria de empresas de transporte aéreo regular) por auditoria de segurança contra atos de interferência ilícita realizada em outubro de 2015, com cobrança retroativa de cinco anos (R$ 348 mil, valores incertos)",
+   "tema": [
+    "recurso administrativo",
+    "taxa de fiscalização da aviação civil (TFAC)",
+    "fiscalização e sanções",
+    "segurança contra atos de interferência ilícita"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade (Rafael Botelho declarou-se impedido)",
+   "resumo_voto": "Conhece do recurso e mantém integralmente a decisão de primeira instância: a auditoria decorre do exercício do poder de polícia e é fato gerador (art. 29, §1º, da lei de criação da agência); lançamento feito antes da decadência; a consulta pública 11/2020 é meramente procedimental e não impede a cobrança, pois a lei já define fato gerador, sujeitos e valores.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, conhece e nega provimento (mantém a decisão)",
+     "ts": "0:08:30",
+     "justificativa": "auditoria é atividade complexa e fato gerador; lançamento tempestivo; consulta pública não inova no ordenamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rafael Botelho",
+     "voto": "impedido",
+     "ts": "0:07:47",
+     "justificativa": "declarou-se impedido ao ser indagado sobre impedimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:09:33",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:09:36",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:10:01",
+   "processo": "0.0.6.6.0.3576.9/2016 (número incerto)",
+   "interessado": "Três Corações Alimentos S.A.",
+   "assunto": "Recurso administrativo (2ª instância) contra multas por inconformidades nos registros do diário de bordo de aeronave (julgado em conjunto com o processo vizinho)",
+   "tema": [
+    "recurso administrativo",
+    "fiscalização e sanções",
+    "multa / dosimetria",
+    "infração de natureza continuada",
+    "regulação responsiva"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade (provimento parcial)",
+   "resumo_voto": "Análise conjunta de dois recursos de Três Corações Alimentos S.A. sobre inconformidades nos diários de bordo de aeronave: decisões de 2ª instância haviam agravado multas de R$ 152 mil e R$ 32 mil para R$ 1,152 milhão e R$ 204 mil (valores segundo a legenda). Relator afasta prescrição, reconhece infração de natureza continuada (art. 37-A da Res. 472), sem aumento de risco nem vantagem, empresa sem antecedentes, atenuante presente, e adota 46 páginas como base de incidência (F=2): multa total de R$ 47.476,31, provimento parcial.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, conhece e dá provimento parcial",
+     "ts": "0:17:30",
+     "justificativa": "dosimetria por número de eventos sem critérios de criticidade gera resultado desarrazoado; defende critérios mais amplos e regulação responsiva; infração continuada",
+     "tom": "técnico, defende proporcionalidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rafael Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:18:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:18:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:18:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:10:01",
+   "processo": "0.0.6.6.0.3578.3/2016 (número incerto)",
+   "interessado": "Três Corações Alimentos S.A.",
+   "assunto": "Recurso administrativo (2ª instância) contra multas por inconformidades nos registros do diário de bordo de aeronave (julgado em conjunto com o processo vizinho)",
+   "tema": [
+    "recurso administrativo",
+    "fiscalização e sanções",
+    "multa / dosimetria",
+    "infração de natureza continuada",
+    "regulação responsiva"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade (provimento parcial)",
+   "resumo_voto": "Análise conjunta de dois recursos de Três Corações Alimentos S.A. sobre inconformidades nos diários de bordo de aeronave: decisões de 2ª instância haviam agravado multas de R$ 152 mil e R$ 32 mil para R$ 1,152 milhão e R$ 204 mil (valores segundo a legenda). Relator afasta prescrição, reconhece infração de natureza continuada (art. 37-A da Res. 472), sem aumento de risco nem vantagem, empresa sem antecedentes, atenuante presente, e adota 46 páginas como base de incidência (F=2): multa total de R$ 47.476,31, provimento parcial.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, conhece e dá provimento parcial",
+     "ts": "0:17:30",
+     "justificativa": "dosimetria por número de eventos sem critérios de criticidade gera resultado desarrazoado; defende critérios mais amplos e regulação responsiva; infração continuada",
+     "tom": "técnico, defende proporcionalidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rafael Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:18:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:18:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:18:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:19:02",
+   "processo": "0.0.6.6.0.1467/2020 (número incerto)",
+   "interessado": "TAM Linhas Aéreas S.A. (LATAM)",
+   "assunto": "Pedido de isenção temporária de cumprimento do requisito 121.1117(m) do RBAC 121 (redução de inflamabilidade dos tanques) para aeronaves A320-214 devolvidas pela LATAM após queda de demanda na pandemia",
+   "tema": [
+    "isenção temporária de requisito",
+    "empresas aéreas",
+    "segurança operacional / aeronavegabilidade",
+    "pandemia de covid-19"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Concede a isenção temporária: áreas técnicas favoráveis, matéria já tratada para outras aeronaves, empresa já adotando medidas e procedimentos do manual geral de manutenção mantêm nível adequado de segurança.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, concede a isenção",
+     "ts": "0:21:50",
+     "justificativa": "parecer técnico favorável; precedente para outras aeronaves; interesse público na volta das aeronaves à frota; segurança mantida por procedimentos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rafael Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:22:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:22:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:22:38",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:22:49",
+   "processo": "0.0.6.0.1049.7/2000 (número incerto)",
+   "interessado": "Omni Táxi Aéreo S.A.",
+   "assunto": "Pedido de prorrogação de isenção temporária do requisito 121.344 do RBAC 121 (gravador de dados de voo, FDR) para aeronave ATR-42 (série 554)",
+   "tema": [
+    "isenção temporária de requisito",
+    "empresas aéreas",
+    "segurança operacional / aeronavegabilidade",
+    "pandemia de covid-19"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorroga por um ano a isenção, mantidas as condicionantes da área técnica (relatórios semestrais de evidências); dispensa AIR e consulta pública por se tratar de ato de efeito concreto para um regulado; recomenda à SPO estudar alteração da regra.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, prorroga a isenção por um ano",
+     "ts": "0:27:00",
+     "justificativa": "pandemia afetou fluxo de caixa; ausência de efeito direto sobre segurança; matéria recorrente com decisões pretéritas; recomenda estudos de harmonização da regra",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rafael Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:27:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:27:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:27:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:27:50",
+   "processo": "0.0.6.0.1779.0/2020 (número incerto)",
+   "interessado": "Embraer (EMB-505) — sistema Flight Link/FSQ-510 (nome incerto na legenda)",
+   "assunto": "Estabelecimento de condição especial na base de certificação do projeto de tipo do EMB-505 aplicável à proteção de segurança (ataques cibernéticos) de sistemas e redes da aeronave",
+   "tema": [
+    "certificação de produto aeronáutico",
+    "segurança cibernética",
+    "condição especial",
+    "regulação normativa"
+   ],
+   "relator": "Catanant",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a condição especial com base em special condition da FAA; dispensa consulta pública; permite que a área técnica (gerência geral de certificação) aplique a condição a futuras certificações com concordância do requerente, sem nova passagem pela diretoria, o que não altera norma nem fere isonomia.",
+   "votos": [
+    {
+     "diretor": "Catanant",
+     "voto": "relator, aprova a condição especial",
+     "ts": "0:31:30",
+     "justificativa": "preenche lacuna do RBAC 23 sobre ataques cibernéticos; discutida com o requerente; aplicação a outras certificações por consenso não é alteração normativa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rafael Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:32:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "0:32:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:32:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:32:38",
+   "processo": "0.0.6.8.0035.8/2016 (número incerto)",
+   "interessado": "Agrototal Aero Agrícola Ltda.",
+   "assunto": "Recurso administrativo contra multa por não registrar 29 voos no diário de bordo de aeronave (livro de programação da safra 2015/2016)",
+   "tema": [
+    "recurso administrativo",
+    "fiscalização e sanções",
+    "aviação agrícola",
+    "multa / dosimetria"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade (provimento parcial)",
+   "resumo_voto": "Reconhece a infração (livro de programação da safra não é mera cotação), mas, por ser infração documental, sem aumento de risco ou vantagem, sem agravantes e com atenuante, reduz a multa ao patamar mínimo: R$ 4 mil por infração, três infrações (três páginas do diário), total R$ 12 mil (contra R$ 116 mil da decisão recorrida, segundo a legenda).",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, conhece e dá provimento parcial",
+     "ts": "0:36:40",
+     "justificativa": "contraditório e ampla defesa respeitados; infração configurada; proporcionalidade, sem risco operacional; entendimento restrito ao caso concreto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rafael Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:41:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:41:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:41:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:42:09",
+   "processo": "0.0.6.0.5801/2020 (número incerto)",
+   "interessado": "Concessionária do Aeroporto de Salvador; Infraero (bombeiros de aeródromo)",
+   "assunto": "Pedido de isenção do requisito 5.1.1.13.2(c) do anexo à Resolução 279/2013 (um ano de experiência para matrícula no curso de bombeiro de aeródromo chefe de equipe) para 13 bombeiros civis, após saída dos bombeiros militares da Bahia do aeroporto de Salvador",
+   "tema": [
+    "isenção temporária de requisito",
+    "aeroportos / concessões",
+    "bombeiros de aeródromo (SESCINC)",
+    "segurança operacional"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Defere a isenção conforme a superintendência: a substituição dos bombeiros militares impediu cumprir o requisito de experiência; ações mitigadoras da concessionária garantem segurança; avaliação formal do perfil de cada um.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, defere a isenção",
+     "ts": "0:46:20",
+     "justificativa": "excepcionalidade da situação e tempo necessário à formação; mitigação de riscos pela concessionária",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rafael Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:46:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:46:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:46:41",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:46:50",
+   "processo": "0.0.5.8.0309.0/2015 (número incerto)",
+   "interessado": "Infraero; Aeroporto Internacional de Salvador (nova concessionária)",
+   "assunto": "Revogação da decisão nº 137, de 4/11/2015, que isentou a Infraero do requisito RBAC 154.217(a) no aeroporto de Salvador (distância entre eixos de pista e táxi paralela)",
+   "tema": [
+    "isenção temporária de requisito",
+    "aeroportos / concessões",
+    "infraestrutura aeroportuária",
+    "revogação de ato"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Revoga a isenção: após as obras, o afastamento entre pista 10/28 e táxi passou a 172 m (permite aeronaves até código E/F/G) e o requisito ficou menos exigente; medidas mitigadoras deixam de ser necessárias.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, revoga a decisão",
+     "ts": "0:50:20",
+     "justificativa": "isenção não mais aplicável após adequação da pista",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rafael Botelho",
+     "voto": "acompanha o relator",
+     "ts": "0:50:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "0:50:46",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "0:50:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:51:02",
+   "processo": "0.0.0.5.1328.9/2021 (número incerto)",
+   "interessado": "Associação Brasileira de Aviação Geral (ABAG); operadores de táxi aéreo RBAC 135",
+   "assunto": "Edição de resolução temporária sobre o alcance dos requisitos aplicáveis a operadores do RBAC 135 em operações agendadas: permite venda individual de assentos em até 15 frequências semanais, com consulta pública",
+   "tema": [
+    "regulação normativa (resolução temporária)",
+    "táxi aéreo / aviação regional",
+    "consulta pública",
+    "pandemia de covid-19",
+    "transporte aéreo (venda de assentos)"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a resolução precária com vigência imediata, sem prejuízo de consulta pública de 45 dias; áreas técnicas não viram óbice; objetivo de ampliar a malha aérea e atender cidades sem voos na pandemia, com estudos da SPO a serem acelerados.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova a resolução e consulta pública de 45 dias",
+     "ts": "1:02:30",
+     "justificativa": "segurança jurídica; sem afetar a segurança; novos modelos de negócio e capilaridade na pandemia; transparência via consulta pública",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rafael Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:03:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator, com ressalva",
+     "ts": "1:03:45",
+     "justificativa": "reforça a necessidade de a SPO concluir rapidamente os estudos de diferenciação de requisitos entre operações agendadas e não agendadas",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:04:40",
+     "justificativa": "concorda com o diretor Ricardo; aprovação imediata e estudo aprofundado",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:05:11",
+   "processo": "0.0.0.1.8062.4/2020 (número incerto)",
+   "interessado": "Superintendência de Planejamento Institucional (SPI); RBHA 91, 92, 93 etc.",
+   "assunto": "Edição de resolução que revoga expressamente atos normativos tacitamente revogados (RBHAs e outros), primeira entrega da gestão do estoque regulatório (Decreto 10.139/2019)",
+   "tema": [
+    "regulação normativa (resolução)",
+    "revisão e consolidação de atos normativos",
+    "estoque regulatório",
+    "simplificação"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a revogação expressa (44 atos mais três/seis resoluções identificadas depois), dispensada consulta pública por não haver impacto externo; reduz insegurança jurídica e simplifica o estoque.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova a resolução",
+     "ts": "1:12:50",
+     "justificativa": "atende a pauta de desburocratização do governo; revogação de atos sem efeito reduz insegurança; consulta pública desnecessária",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rafael Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:13:30",
+     "justificativa": "parabeniza o grupo de trabalho pela simplificação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:13:50",
+     "justificativa": "importância da redução do estoque regulatório",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:14:20",
+     "justificativa": "parabeniza os envolvidos",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:14:53",
+   "processo": "0.0.5.8.0242.7/2020 (número incerto)",
+   "interessado": "Zoneamento de ruído (PBZR/PEZR), RBAC 161; agenda regulatória tema 16",
+   "assunto": "Proposta de consulta pública de emenda ao RBAC 161 sobre a efetividade dos planos de zoneamento de ruído (fortalecimento das comissões de gerenciamento de ruído aeronáutico, tabela de sanções, fim da validação de planos pela ANAC)",
+   "tema": [
+    "consulta pública",
+    "regulação normativa (RBAC 161)",
+    "ruído aeronáutico / aeroportos",
+    "agenda regulatória",
+    "fiscalização e sanções (multas)"
+   ],
+   "relator": "Tiago Pereira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova consulta pública de 45 dias; elogia a problematização feita pela área técnica.",
+   "votos": [
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "relator, aprova consulta pública de 45 dias",
+     "ts": "1:20:00",
+     "justificativa": "proposta aberta a debate; qualidade normativa e definição do problema regulatório; regulação responsiva",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rafael Botelho",
+     "voto": "acompanha o relator",
+     "ts": "1:21:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator, com sugestão",
+     "ts": "1:21:30",
+     "justificativa": "sugere que a consulta avalie como opção um valor máximo de multa para o conjunto de normas, em linha com regulação responsiva",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:22:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "1:22:32",
+   "processo": "0.0.0.1.8004/2010 (número incerto)",
+   "interessado": "Jet Táxi Aéreo e Serviços Aéreos Especializados Ltda.",
+   "assunto": "Recurso administrativo sobre restituição de Taxa de Fiscalização da Aviação Civil (certificação de empresa de táxi aéreo, fases 1 e 2)",
+   "tema": [
+    "recurso administrativo",
+    "taxa de fiscalização da aviação civil (TFAC)",
+    "táxi aéreo",
+    "fiscalização e sanções"
+   ],
+   "relator": "Rafael Botelho",
+   "resultado": "aprovado por unanimidade (provimento parcial)",
+   "resumo_voto": "Provimento parcial: restitui R$ 886,73, diferença paga a maior por ter sido recolhida taxa do grupo 2 sendo a empresa do grupo 1; segue a SPO e a SAF.",
+   "votos": [
+    {
+     "diretor": "Rafael Botelho",
+     "voto": "relator, conhece e dá provimento parcial",
+     "ts": "1:26:30",
+     "justificativa": "fato novo: empresa pertence ao grupo 1 e pagou taxa do grupo 2; SPO confirma e opina pela restituição da diferença",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:27:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:27:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:28:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "1:28:37",
+   "processo": "0.0.0.5.8012.3/2020 (número incerto)",
+   "interessado": "Concessionária do Aeroporto Internacional de Guarulhos S.A. (GRU Airport); Receita Federal; Ministério da Infraestrutura",
+   "assunto": "Pedido de revisão extraordinária do contrato de concessão 002/ANAC/2012 por novas exigências de alfandegamento (Portaria RFB 1.001/2014, custo de operadores de scanner); sustentação oral do representante da concessionária",
+   "tema": [
+    "concessão de aeroporto",
+    "reequilíbrio econômico-financeiro / revisão extraordinária",
+    "aeroportos",
+    "sustentação oral",
+    "risco do poder concedente"
+   ],
+   "relator": "Rafael Botelho",
+   "resultado": "aprovado por unanimidade (deferimento parcial)",
+   "resumo_voto": "Reconhece o evento como risco do poder concedente (cláusula 5.2.2) e aprova o reequilíbrio proposto pela SRA: desequilíbrio de cerca de R$ 18,97 milhões até o fim da concessão (data-base ago/2014; valores segundo legenda), parte até 2011 e parte por dedução da contribuição fixa a partir de 2021; exclui os operadores alocados no TECA Courier por ser atividade livre, não regulada; encaminha ao Ministério da Infraestrutura. Sustentação oral da concessionária pedia incluir o TECA Courier.",
+   "votos": [
+    {
+     "diretor": "Rafael Botelho",
+     "voto": "relator, defere parcialmente o pedido (acolhe proposta da área técnica)",
+     "ts": "1:43:30",
+     "justificativa": "evento enquadrado na matriz de risco do poder concedente, com decisões anteriores da diretoria; TECA Courier é atividade comercial livre, fora da regulação da ANAC",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Pereira",
+     "voto": "acompanha o relator",
+     "ts": "1:45:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Catanant",
+     "voto": "acompanha o relator",
+     "ts": "1:45:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juliano Noman",
+     "voto": "acompanha o relator",
+     "ts": "1:45:25",
+     "justificativa": "agradece ao representante da concessionária pela participação",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: números de processo, valores e nomes de empresas são aproximados; números de processo marcados como incertos.",
+  "Presidente da sessão não nomeado na legenda: inferido como Juliano Noman (presidente substituto desde 20/03/2020 segundo mandatos.json; o próprio interlocutor da sustentação o chama de doutor Juliano), confiança media; vota por último.",
+  "«Rafael Botelho» (Rafael Botelho de Faria, diretor substituto) não está na lista canônica do config (a entrada «Botelho» refere-se a José Ricardo Botelho, cujo mandato acabou em 03/2020); registrado como dito. «Catanant» = Ricardo Catanant (dito «diretor Ricardo»).",
+  "Item 1 (TFAC): relator inferido como Catanant, pois o diretor Ricardo lê o voto; nome da empresa ilegível.",
+  "Ata da 14ª reunião aprovada sem registro de voto individual; itens R1 e R2 são referendos de decisões do presidente.",
+  "Itens 2 e 3 (Três Corações) foram relatados e votados em conjunto.",
+  "Minutos de votos de quem apenas acompanha o relator são aproximados."
+ ]
+}
