@@ -71,7 +71,15 @@ sim = [x for x in similares.similares(AG, base_txt, 12 if not ESTRITO else 60, "
 if ESTRITO:  # só precedentes da entidade (mesma regra do dossiê)
     _ent = {i["id"] for i in RE_.itens(c, EMP)}
     sim = [x for x in sim if x["id"] in _ent] or [dict(i, link=mapa_tema.link(i["video_id"], i["ts"]), desfecho=__import__("desfecho").desfecho_item(c, i["id"])) for i in RE_.itens(c, EMP)[::-1][:6]]
-sim = sorted(sim[:6], key=lambda x: x.get("data") or "", reverse=True)  # ordem-cronologica: mais recentes primeiro
+sim = sorted(sim[:8], key=lambda x: x.get("data") or "", reverse=True)  # ordem-cronologica: mais recentes primeiro
+import prazos as _pz
+_vis, _sim = set(), []
+for x in sim:  # mesmo processo em 2 sessões (vista e depois a decisão): fica só a mais recente
+    _k = _pz.chave(x.get("processo") or "") if x.get("processo") else None
+    _w = set(re.findall(r"\w{6,}", (x.get("assunto") or "").lower()))
+    if (_k and _k in _vis) or any(len(_w & v) / max(1, len(_w | v)) >= 0.6 for v in _vis if isinstance(v, frozenset)): continue
+    _vis.add(_k) if _k else None; _vis.add(frozenset(_w)); _sim.append(x)
+sim = _sim[:5]  # 5 precedentes cabem acima do rodapé
 _ult = c.execute("select max(data) from reunioes").fetchone()[0]
 _MANDS = json.load(open(f"{D}/mandatos.json")) if os.path.exists(f"{D}/mandatos.json") else []
 def _canon_rel(t):
@@ -82,13 +90,13 @@ def _canon_rel(t):
         if w and w[0][:5] in tl and w[-1] in tl:
             ex = max((x.get("fim_legal") or x.get("fim") or "9999") for x in _MANDS if x["diretor"] == dn) < datetime.date.today().isoformat()
             resto = t[t.index(";") + 1:].strip() if ";" in t else ""
-            if re.search(r"voto-vista", resto, re.I): resto = "voto original vencido; prevaleceu o " + resto
-            return dn + (" (ex-diretor)" if ex else "") + (f"; {resto}" if resto else "")
+            _fem = any(str(x.get("cargo", "")).startswith("Diretora") for x in _MANDS if x["diretor"] == dn)
+            return dn + ((" (ex-diretora)" if _fem else " (ex-diretor)") if ex else "") + (f"; {resto}" if resto else "")
     return t
 def _rtx(iid):  # relator nulo: usa o texto do relator gravado na análise (relator_texto)
     try: r = c.execute("select relator_texto from itens where id=?", (iid,)).fetchone(); return _canon_rel(re.sub(r"\s*\(ex-diretora?;\s*([^()]*)\)", r"; \1", re.sub(r"\s*\(ex-diretora?\)", "", (r[0] or "").strip()))) if r else ""
     except Exception: return ""
-simh = "".join(f'<li><b>{fmtd(s["data"])} · {(str(s["numero"]) + "ª RPO " + str(s["data"])[:4]) if str(s["numero"]).isdigit() else E(re.sub(r"(\d+)ª Reunião Pública Ordinária de (\d{4})", r"\1ª RPO \2", str(s["numero"])))}, item {E(str(s["item"]))}</b> {E(_dz.corte(s["assunto"], 120))} — {E(MAN.get(str(s["id"]), {}).get("desfecho") or s["desfecho"])} · relator {E(s["relator"] or _rtx(s["id"]) or "não identificado na transcrição")} <a href="{s["link"]}">▶</a></li>' for s in sim)
+simh = "".join(f'<li><b>{fmtd(s["data"])} · {(str(s["numero"]) + "ª RPO " + str(s["data"])[:4]) if str(s["numero"]).isdigit() else E(re.sub(r"(\d+)ª Reunião Pública Ordinária de (\d{4})", r"\1ª RPO \2", str(s["numero"])))}, item {E(str(s["item"]))}</b> {E(_dz.corte(s["assunto"], 120))} — {E(MAN.get(str(s["id"]), {}).get("desfecho") or s["desfecho"])} · {(lambda r: ("relatora " if "(ex-diretora" in r or any(str(m.get("cargo", "")).startswith("Diretora") and r.startswith(m["diretor"]) for m in _MANDS) else "relator ") + E(r))(s["relator"] and _canon_rel(s["relator"]) or _rtx(s["id"]) or "não identificado na transcrição")} <a href="{s["link"]}">▶</a></li>' for s in sim)
 
 LOGO_P = b64(__import__("os").environ.get("LOGO_PARCEIRO_P", "docs/marca/circle/logo_circle_preto.png")); NERY = b64("docs/marca/grupo_nery/logo_preto.png"); CLI = b64(EMP.get("logo"))
 pauta_txt = f'<a href="{alvo["pauta"]}">pauta publicada</a>' if alvo.get("itens") else ("pauta ainda não publicada; itens abaixo vêm da última reunião e dos processos da entidade" if ESTRITO else "pauta ainda não publicada — itens abaixo vêm da última reunião e dos temas do cliente")
@@ -102,7 +110,7 @@ ul{{margin:0;padding-left:1.1em;font-size:8.8pt;line-height:1.42}}li{{margin-bot
 </style></head><body><section class="pg"><div class="top">{f'<img src="{LOGO_P}">' if LOGO_P else ""}<span style="font-size:8pt;color:#6E6A63">em parceria com</span>{f'<img src="{NERY}">' if NERY else "Grupo Nery"}{f'<img class="cli" src="{CLI}">' if CLI else ""}</div>
 <div class="eb">Alerta pré-pauta · {NOME} · {E(EMP["nome"].split("(")[0].strip())}</div><h1>{" · ".join(x for x in [E(str(alvo["reuniao"])) + "ª reunião" if str(alvo["reuniao"]).isdigit() else E(str(alvo["reuniao"])) + " reunião", fmtd(alvo.get("data")) if alvo.get("data") else "data ainda não divulgada pela agência", E(alvo.get("formato") or "")] if x)}</h1>
 <div class="sub">{pauta_txt}. Base até a reunião de {fmtd(_ult)}; reuniões posteriores ainda não analisadas. Emitido em {fmtd(hoje)}.</div>
-<div class="duas"><div><h3>O que acompanhar</h3><ul>{blocos or (f"<li>Nenhum item da entidade na pauta nem na última reunião analisada ({fmtd(_ult)}).</li>" if ESTRITO else "<li>Nenhum item do cliente identificado.</li>")}</ul></div>
+<div class="duas"><div><h3>O que acompanhar</h3><ul>{blocos or (f"<li>Nenhum item da entidade no tema monitorado ({E(EMP.get('recorte_rotulo') or 'recorte do dossiê')}) na pauta nem na última reunião analisada ({fmtd(_ult)}). Itens em que a entidade aparece fora desse tema (ex.: consultas e sandboxes de outros temas) não entram neste alerta.</li>" if ESTRITO else "<li>Nenhum item do cliente identificado.</li>")}</ul></div>
 <div><div class="cal"><b>Calendário oficial:</b> {E(str(alvo["reuniao"]))}ª em {fmtd(alvo.get("data"))} ({E(alvo.get("formato") or "")}){f" · {E(seg['reuniao'])}ª em {fmtd(seg.get('data'))} ({E(seg.get('formato') or '')})" if seg else ""}.<br>
 {"Reunião virtual: sem transmissão; resultado só em ata." if (alvo.get("formato") or "") == "virtual" else "Reunião transmitida: resultado com link no minuto no dia seguinte."}</div>
 <h3>Precedentes mais parecidos <span style="font-weight:400;font-size:8pt">(mais recentes primeiro; desfecho em relação à entidade)</span></h3><ul>{simh}</ul></div></div>

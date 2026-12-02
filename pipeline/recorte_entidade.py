@@ -24,7 +24,9 @@ def nucleo(t):
     (ex.: «LT 230 kV Rondonópolis-Rio Verde (Furnas)» não faz de Furnas parte) e sem órgãos da ANEEL."""
     t = ";".join(x for x in re.split(r";", t or "") if not re.search(r"\bafetad", x, re.I))
     t = re.sub(r"[;,]?\s*sustenta[cç](?:[aã]o|[oõ]es)[^;)]*", "", t, flags=re.I)
-    t = re.sub(r"((?:transmissoras|empresas|concession[aá]rias|geradoras|distribuidoras|agentes|recorrentes|requerentes|licitadas)[^();]{0,20})\(([^()]*)\)", r"\1, \2", t, flags=re.I)  # «transmissoras (Eletrobras, Chesf…)»: partes
+    t = re.sub(r"((?:transmissoras|empresas|concession[aá]rias|geradoras|distribuidoras|agentes|recorrentes|requerentes|licitadas)[^();]{0,50})\(((?:[^()]|\([^()]*\))*)\)", r"\1, \2", t, flags=re.I)
+    # sigla da própria razão social entre parênteses («Companhia Hidro Elétrica do São Francisco (Chesf)»): é a parte, não um ativo citado
+    t = re.sub(r"((?:S\.?A\.?|Ltda\.?|Companhia|Centrais|El[eé]tric[ao]s?|Energia|Transmiss[aã]o|Francisco|Brasil)\s*)\(([A-Za-zÀ-ú][\w .-]{1,25})\)", r"\1 \2 ", t)  # «transmissoras (Eletrobras, Chesf…)»: partes
     while re.search(r"\([^()]*\)", t): t = re.sub(r"\([^()]*\)", "", t)
     return "; ".join(x.strip() for x in re.split(r";", t) if x.strip() and not ORGAO.match(x))
 

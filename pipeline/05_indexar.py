@@ -114,6 +114,7 @@ for f in sorted(glob.glob("data/analise/*.analise.json")):
             if dn == "Marcelo Fonseca" and str(r["data"]) < "2026-08": continue  # antes de ago/2026 era superintendente, não diretor votante
             cat = categoria(v, rel)
             tr, trt, trt0 = trecho_literal(d["meta"]["video_id"], v.get("ts"), cat, it.get("ts"))
+            if tr and re.search(r"\bdiretora?\s+" + re.escape(dn.split()[0]) + r"\b", tr[:80], re.I): tr = trt = trt0 = None  # «Deixa só, diretor Gentil…»: é outra pessoa falando COM o diretor, não fala dele
             c.execute("INSERT INTO votos(item_id,diretor,voto,categoria,ts,justificativa,tom,confianca,eh_relator,trecho,trecho_tipo,trecho_t) VALUES(?,?,?,?,?,?,?,?,?,?,?,?)",
                 (iid, dn, v["voto"], cat, v.get("ts"), v.get("justificativa"), v.get("tom"), v.get("confianca"), 1 if dn == rel and cat == "relator" else 0, tr, trt, trt0))
             n_v += 1; just.append(f"{dn}: {v.get('justificativa') or ''}")
@@ -124,7 +125,7 @@ def _pal(t): return {w for w in re.findall(r"[a-zà-ú0-9]{4,}", (t or "").lower
 import datetime as _dt
 _grp = {}
 for iid, dt, itn, proc, ass, rsm, nv in c.execute("select i.id, r.data, i.item, coalesce(i.processo,''), i.assunto, coalesce(i.resumo,''), (select count(*) from votos v where v.item_id=i.id) from itens i join reunioes r on r.id=i.reuniao_id").fetchall():
-    if not itn or str(itn).lower().startswith("bloco") or not dt: continue
+    if not itn or str(itn).lower().startswith("bloco") or not dt or not re.match(r"\d{4}-\d{2}-\d{2}", dt): continue  # data incompleta («2026-05») não entra no agrupamento
     _grp.setdefault(str(itn).strip(), []).append((iid, proc, ass, rsm, nv, dt[:10]))
 _del = set()
 for k, g in _grp.items():  # mesmo nº de item, datas iguais ou vizinhas (sessão em 2 vídeos com data de upload trocada em 1 dia)

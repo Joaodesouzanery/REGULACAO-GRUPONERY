@@ -70,7 +70,9 @@ def sem_orgao(t):
 def nucleo_int(t):
     t = re.sub(r"[;,]?\s*sustenta[cç](?:[aã]o|[oõ]es)[^;)]*", "", _sem_afet(t), flags=re.I)
     # lista de empresas entre parênteses depois de um coletivo («transmissoras (Eletrobras, Chesf…)», «licitadas (inclui Eletronorte)»): são partes
-    t = re.sub(r"((?:transmissoras|empresas|concession[aá]rias|geradoras|distribuidoras|agentes|recorrentes|requerentes|licitadas)[^();]{0,20})\(([^()]*)\)", r"\1, \2", t, flags=re.I)
+    t = re.sub(r"((?:transmissoras|empresas|concession[aá]rias|geradoras|distribuidoras|agentes|recorrentes|requerentes|licitadas)[^();]{0,50})\(((?:[^()]|\([^()]*\))*)\)", r"\1, \2", t, flags=re.I)
+    # sigla da própria razão social entre parênteses («Companhia Hidro Elétrica do São Francisco (Chesf)»): é a parte, não um ativo citado
+    t = re.sub(r"((?:S\.?A\.?|Ltda\.?|Companhia|Centrais|El[eé]tric[ao]s?|Energia|Transmiss[aã]o|Francisco|Brasil)\s*)\(([A-Za-zÀ-ú][\w .-]{1,25})\)", r"\1 \2 ", t)
     while re.search(r"\([^()]*\)", t): t = re.sub(r"\([^()]*\)", "", t)
     return sem_orgao(t)
 def filtrar(RXE, RXT, DESDE):
@@ -221,7 +223,7 @@ for k in range(0, len(board), 2):
 
 # 2. processos por tema e ano
 anos = sorted({i["data"][:4] for i in IT}); cnt = collections.Counter((grupo(i), i["data"][:4]) for i in IT)
-gs = [g for g, _ in GRUPOS] + ["Outros temas de transmissão"]
+gs = list(dict.fromkeys(g for g, _ in GRUPOS)) + ["Outros temas de transmissão"]  # o mesmo tema pode ter 2 regex: uma linha só
 tab = d.tabela(["Tema"] + anos + ["Total"], [[E(g)] + [cnt[(g, a)] or "" for a in anos] + [sum(cnt[(g, a)] for a in anos)] for g in gs if any(cnt[(g, a)] for a in anos)])
 S.append(d.tecnica("02 · Processos", f"Itens da diretoria que envolvem a entidade, por tema e ano ({sum(1 for i in IT if not i.get('_cit'))} em que é parte, {sum(1 for i in IT if i.get('_cit'))} em que só é citada)", tab + d.grade(d.conceito("", "Desfechos (situação final de cada item)", "", texto=d.barras([(k, v, "itens") for k, v in collections.Counter(FINAL.values()).most_common()])),
                    d.conceito("", "Como ler", "", texto=f"<p>{len(IT)} itens desde {DESDE[:4]} citam a entidade em tema de transmissão; {N_SESS} foram decididos na própria sessão; {len(dec_dep)} ficaram em vista, retirada ou diligência e foram decididos depois; {N_PEND} {"segue" if N_PEND == 1 else "seguem"} sem decisão posterior na base. O recorte é transmissão (linhas, subestações, RAP, CUST/MUST, parcela variável); itens da entidade em geração, multas de outros temas ou comercialização não entram. Os {len(vist)} itens com pedido de vista (inclui os ainda pendentes) estão contados entre os decididos quando foram decididos depois. O voto de quem só acompanhou o relator é aproximado. Qualidade da base (conferência cega por amostra): voto por diretor 85% (2018–2023) e 87% (2024–2026); mede consistência, não verdade absoluta.</p>"), cols=2), AG,

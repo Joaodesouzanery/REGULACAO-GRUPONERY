@@ -53,14 +53,16 @@ def nomed(n):
     if n in _SUB: return f"{n} (substituta)"
     f = _EX.get(n)
     return f"{n} (ex-diretor)" if f and f < fim.isoformat() else n
-_ENTE = re.compile(r"^(TCU|Tribunal|ABRA|ABRADE|Abrace|ABEE|ABSOLAR|ABIAPE|Abrate|Conexis|INFRACOP|associa|consumidores|distribuidoras\b|transmissoras\b|geradoras\b)", re.I)
+_ENTE = re.compile(r"^(TCU|Tribunal|ANATEL|Anatel|ANA\b|ONS\b|Operador Nacional|MME|Minist|ABRA|ABRADE|Abrace|ABEE|ABSOLAR|ABIAPE|Abrate|Conexis|INFRACOP|associa|consumidores|distribuidoras\b|transmissoras\b|geradoras\b)", re.I)
 _INTERNO = re.compile(r"^(S[A-Z]{2,3}|Superintend|CCEE|ANSN|NSN|ANEEL|diversos|v[aá]rios|itens de bloco)|\bSuperintend[eê]ncia\b|^diversos", re.I)
 # empresas citadas: entidades indexadas (ANTT/ANM) ou interessado
 ent = collections.Counter(); entes = collections.Counter()
 for i in IT:
     es = [e for (e,) in c.execute("select coalesce(n.sigla, n.nome, ie.entidade) from item_entidade ie left join entidades n on n.id=ie.entidade where ie.item_id=?", (i["id"],))]
-    for e in (es or ([x.strip() for x in re.split(r";|,(?![^()]*\))", i["interessado"])] if i["interessado"] else [])):
-        e = re.sub(r"\s*\((?:re|d|a legenda|sustenta)[^)]*$", "", e).strip(" .;")
+    for e in (es or ([x.strip() for x in re.split(r";|,(?![^()]*\))(?!\s*(?:\d|e\s|[A-Z]?\d))", i["interessado"])] if i["interessado"] else [])):
+        e = re.sub(r"^\s*(?:interessad[oa]s?|requerentes?|recorrentes?)\s*:\s*", "", e, flags=re.I)  # prefixo do campo, não é empresa
+        e = re.sub(r"\s*\((?:re|d|a legenda|sustenta)[^)]*(?:\)|$)", "", e).strip(" .;")
+        e = re.sub(r"\s*\((?![^)]*(?:S\.?A|Ltda|líder|EPP))[A-ZÁÉÍÓÚ][a-záéíóúãõç]+(?:\s+(?:de|da|do|dos)?\s*[A-ZÁÉÍÓÚ][a-záéíóúãõç]+)+\)", "", e).strip()  # nome de pessoa (orador/advogado) entre parênteses: LGPD
         if not e or len(e) < 3 or _INTERNO.search(e): continue  # superintendências, CCEE/ONS/ANSN, «diversos» não são empresa em pauta
         if _ENTE.search(e): entes[re.sub(r"\s*\(.*$", "", e)] += 1; continue  # órgãos, associações e grupos genéricos não são «empresa»
         if e.count("(") > e.count(")"): e = re.sub(r"\s*\([^)]*$", "", e)
@@ -90,9 +92,9 @@ S.append(f'''<section class="pg capa" style="background-image:url({b64(f"{REC}/{
 <div class="meta">{(lambda n: f"{n} reunião de diretoria" if n == 1 else f"{n} reuniões de diretoria")(len({(r["data"][:10], r["numero"]) for r in R}))}{" (" + ", ".join(f"{r['numero']}ª, {fmtd(r['data'])[:5]}" for r in {(r["data"][:10], r["numero"]): r for r in R}.values()) + (", em " + str(len(R)) + " partes" if len(R) > len({(r["data"][:10], r["numero"]) for r in R}) else "") + ")" if R else ""} · base até {fmtd(c.execute("select max(data) from reunioes").fetchone()[0])}; reuniões posteriores ainda não coletadas · {len(IT)} itens · {len(EV)} eventos públicos · emitido em {datetime.date.today().strftime("%d/%m/%Y")}</div></div></section>''')
 # 1 números
 _RS = sorted({(r["data"][:10], r["numero"]): sum(1 for x in R if x["data"][:10] == r["data"][:10]) for r in R}.items())
-kp = [(len(_RS), "reunião de diretoria" if len(_RS) == 1 else "reuniões de diretoria", ", ".join(f"{n}ª ({fmtd(dt)[:5]}{', em ' + str(k) + ' partes' if k > 1 else ''})" for (dt, n), k in _RS) + f"; base até {fmtd(max(r['data'] for r in R))[:10] if R else '—'}"), (len(IT), "registros de pauta", f"{len(delib)} deliberados + {len(IT) - len(delib)} com vista, retirada ou sigilo; um bloco de itens votados em conjunto conta como 1"),
+kp = [(len(_RS), "reunião de diretoria" if len(_RS) == 1 else "reuniões de diretoria", ", ".join(f"{n}ª ({fmtd(dt)[:5]}{', em ' + str(k) + ' partes' if k > 1 else ''})" for (dt, n), k in _RS) + f"; base até {fmtd(max(r['data'] for r in R))[:10] if R else '—'}"), (len(IT), "registros de pauta", f"{len(delib)} deliberados + {len(IT) - len(delib)} com vista" + ("" if not any(k in res(i) for i in IT for k in ("retirad", "sigilo")) else ", retirada ou sigilo") + "; um bloco de itens votados em conjunto conta como 1" + ("; 1 reunião no mês: contagens não indicam tendência" if len(_RS) == 1 else "")),
       (len(delib) - n_div, "decididos sem divergência", f"{n_div} com voto vencido/divergente"), (n_vista, "pedidos de vista", "devem voltar à pauta"),
-      (n_ret, "retirados de pauta", ""), (n_sig, "itens sigilosos", "sem transmissão")]
+      (n_ret, "retirados de pauta", (f"{n_ret - sum('retirad' in res(i) for i in IT)} dentro do bloco (fora dos {len(IT)} registros)" if n_ret > sum('retirad' in res(i) for i in IT) else "")), (n_sig, "itens sigilosos", "sem transmissão")]
 tb = "".join(f'<div class="kp"><div class="big">{a}</div><div class="lab">{E(b)}</div><div class="ex">{E(x)}</div></div>' for a, b, x in kp)
 tt = "".join(f'<div class="bar"><span>{E(t.replace("_", " "))}</span><i style="width:{100*n/max(temas.values())}%"></i><b>{n}</b></div>' for t, n in temas.most_common(8))
 S.append(f'<section class="pg">{top(1, "O mês em números")}<h2>O mês em números</h2><div class="kgrid">{tb}</div><h3>Temas mais frequentes (itens)</h3><div class="bars">{tt}</div>'
@@ -101,7 +103,8 @@ S.append(f'<section class="pg">{top(1, "O mês em números")}<h2>O mês em núme
 cards = ""
 usados = set()
 for t, _ in temas.most_common(5):
-    its = [i for i in delib if i["id"] not in usados and c.execute("select 1 from item_temas where item_id=? and tema=?", (i["id"], t)).fetchone()][:1]
+    _c = [i for i in delib if i["id"] not in usados and c.execute("select 1 from item_temas where item_id=? and tema=?", (i["id"], t)).fetchone()]
+    its = ([i for i in _c if (c.execute("select tema from item_temas where item_id=? order by rowid limit 1", (i["id"],)).fetchone() or [None])[0] == t] or _c)[:1]  # destaque cujo tema PRINCIPAL é o do cartão
     for i in its:
         usados.add(i["id"])
         cards += f'''<div class="cd"><div class="tg">{E(t.replace("_", " "))}</div><div class="cd-t">RD {E(i["numero"])} · {fmtd(i["data"])} · item {E(str(i["item"] or ""))}</div>
@@ -110,10 +113,10 @@ S.append(f'<section class="pg cinza">{top(2, "Decisões por tema")}<h2>Principai
 # 3 divergências
 dv = [v for v in VT if v["categoria"] in ("vencido", "revisor_diverge", "diverge", "vista")]
 lin = "".join(f'<tr><td>RD {E(v["numero"])}<br>{fmtd(v["data"])[:5]}</td><td>{E(nomed(v["diretor"]))}</td><td>{E("renovou vista (revisor)" if v["categoria"] == "revisor_diverge" and re.search(r"vista", v["resultado"] or "", re.I) else {"vencido": "vencido", "revisor_diverge": "divergiu (revisor)", "diverge": "divergiu" + (" (item ainda sem decisão)" if re.search(r"vista|suspens", v["resultado"] or "", re.I) else ""), "vista": "pediu vista"}[v["categoria"]])}</td>'
-              f'<td>{E(_dz.corte(v["assunto"], 80))}</td><td>{(f"<i>«{E(_dz.corte(re.sub(r"[()]", "", v['trecho']), 150))}»</i> (legenda automática)" if v["trecho"] and v["trecho_tipo"] == "fala_no_minuto" else "a conferir na gravação") + "<br><span style='color:#6E6A63'>resumo: " + E(_dz.corte(re.sub(r"[()]", "", v["justificativa"] or v["voto"] or ""), 110)) + "</span>"}</td><td><a href="{yt(v["video_id"], v["ts"])}">▶</a></td></tr>' for v in dv[:9])
+              f'<td>{E(_dz.corte(v["assunto"], 80))}</td><td>{(f"<i>«{E(_dz.corte(re.sub(r"[()]", "", v['trecho'].split(">>")[0] if v['trecho'].split(">>")[0].strip() else v['trecho']), 150))}»</i> (legenda automática)" if v["trecho"] and v["trecho_tipo"] == "fala_no_minuto" else "a conferir na gravação") + ("<br><span style='color:#6E6A63'>resumo: " + E(_dz.corte(re.sub(r"[()]", "", v["justificativa"] or v["voto"] or ""), 110)) + "</span>" if v["trecho"] and v["trecho_tipo"] == "fala_no_minuto" else "")}</td><td><a href="{yt(v["video_id"], v["ts"])}">▶</a></td></tr>' for v in dv[:10])
 S.append(f'<section class="pg">{top(3, "Divergências e vistas")}<h2>Quem divergiu ou pediu vista — e por quê</h2>'
          + (f'<table><tr><th>Reunião</th><th>Diretor</th><th>O quê</th><th>Assunto</th><th>Justificativa registrada</th><th></th></tr>{lin}</table>' if lin else '<p class="vazio">Nenhuma divergência ou vista registrada no mês: todos os itens deliberados seguiram o relator.</p>')
-         + f'<div class="rod">{len(dv)} registro(s) no mês{" (mostrando 9)" if len(dv) > 9 else ""}. Justificativa resumida a partir da fala; tom não é inferido aqui.</div></section>')
+         + f'<div class="rod">{len(dv)} registro(s) no mês{" (mostrando 10)" if len(dv) > 10 else ""}. Justificativa resumida a partir da fala; tom não é inferido aqui.</div></section>')
 # 4 relatorias + empresas
 rb = "".join(f'<div class="bar"><span>{E(d)}</span><i style="width:{100*n/max(rel.values())}%"></i><b>{n}</b></div>' for d, n in [(nomed(a), b) for a, b in rel.most_common()]) or '<p class="vazio">—</p>'
 eb = "".join(f'<div class="bar"><span>{E(e)}</span><i style="width:{100*n/max(ent.values())}%"></i><b>{n}</b></div>' for e, n in ent.most_common(16)) or '<p class="vazio">Nenhuma empresa identificada.</p>'

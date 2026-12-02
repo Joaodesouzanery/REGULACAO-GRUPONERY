@@ -15,6 +15,7 @@ P, MODO = sys.argv[1].rstrip("/"), sys.argv[2]
 if not os.path.exists(f"{P}/empresa.json"): sys.exit(f"Pasta do cliente sem empresa.json: {P} (a pasta clientes/ fica só no chat, fora do git)")
 EMP = json.load(open(f"{P}/empresa.json")); AG = EMP.get("agencias", ["antaq"])[0]
 D = "data" if AG == "antt" else f"data/{AG}"; NOME = {"antt": "ANTT", "anm": "ANM", "antaq": "ANTAQ", "aneel": "ANEEL"}.get(AG, AG.upper())
+MANDS_ALL = json.load(open(f"{D}/mandatos.json")) if os.path.exists(f"{D}/mandatos.json") else []
 E = html.escape; HOJE = datetime.date.today(); TRES = (HOJE - datetime.timedelta(days=3 * 365)).isoformat()
 ld = lambda p, d: json.load(open(p)) if os.path.exists(p) else d
 MAN = ld(f"{P}/desfechos_manuais.json", {})
@@ -52,9 +53,16 @@ def falas(lista, n=5):
     for i in lista:
         for v in c.execute("select * from votos where item_id=? and trecho is not null and trecho!='' order by eh_relator desc, id limit 3", (i["id"],)):
             if v["trecho"][:60] in vistos: continue
+            _its = re.findall(r"\bitem (\d+)", v["trecho"], re.I)
+            if _its and str(i["item"]).split()[-1] not in _its: continue  # trecho fala de outro item da pauta: não serve de evidência deste
             vistos.add(v["trecho"][:60])
-            rows.append(f'<tr><td class="pn">{fmtd(i["data"])}<br>{i["numero"]}ª, item {E(str(i["item"]))}</td><td><b>{E(v["diretor"])}</b>{(" (relatora)" if v["diretor"].split()[0] in ("Agnes", "Ludimila", "Camila", "Elisa") else " (relator)") if v["eh_relator"] else ""}<br><span class="pn">{E(dz.corte(v["justificativa"] or v["voto"], 110))}</span></td>'
-                        f'<td><i>«{E(dz.corte(v["trecho"], 220))}»</i> <a href="{mapa_tema.link(i["video_id"], v["ts"] or i["ts"], v["trecho_t"])}">▶ minuto</a></td></tr>')
+            _seg = [x.strip() for x in v["trecho"].split(">>") if x.strip()]
+            _tr = _seg[0] if _seg else v["trecho"]  # só a 1ª fala (a seguinte é de outra pessoa: voto de outro diretor ou proclamação)
+            _DIRS = {m["diretor"].split()[0].lower() for m in MANDS_ALL} if "MANDS_ALL" in globals() else set()
+            _tr = re.sub(r"\b(doutora?|Dra?\.?)\s+([A-ZÁÉÍÓÚ][a-záéíóúãõç]+)", lambda m: m.group(0) if m.group(2).lower() in _DIRS else "[representante]", _tr)  # LGPD: sem nome de advogado/orador
+            _fala = v["trecho_tipo"] == "fala_no_minuto"
+            rows.append(f'<tr><td class="pn">{fmtd(i["data"])}<br>{i["numero"]}ª, item {E(str(i["item"]))}</td><td><b>{E(v["diretor"])}</b>{(" (relatora)" if v["diretor"].split()[0] in ("Agnes", "Ludimila", "Camila", "Elisa") else " (relator)") if v["eh_relator"] else ""}<br><span class="pn">{E(dz.corte((v["justificativa"] or v["voto"]) if _fala else (v["voto"] or ""), 110)) + ("" if _fala else " · minuto aproximado (trecho da votação)")}</span></td>'
+                        f'<td><i>«{E(dz.corte(_tr, 220))}»</i> <a href="{mapa_tema.link(i["video_id"], v["ts"] or i["ts"], v["trecho_t"])}">▶ minuto</a></td></tr>')
             if len(rows) >= n: break
         if len(rows) >= n: break
     return ('<table class="tb"><tr><th style="width:12%">Sessão</th><th style="width:30%">Quem e o voto</th><th>O que foi dito (trecho literal da legenda)</th></tr>' + "".join(rows) + "</table>") if rows else ""
@@ -94,7 +102,7 @@ for k in list(grupos):
     for k2 in list(grupos):
         if k2 == k or k2 not in grupos or k not in grupos: continue
         a, b = grupos[k], grupos[k2]
-        if any(_wj(x["assunto"], y["assunto"]) >= 0.5 and (x["data"][:10] == y["data"][:10] or "não identificado" in k2 or "não identificado" in k or re.sub(r"\D", "", k)[-6:-4] == re.sub(r"\D", "", k2)[-6:-4]) for x in a for y in b):
+        if any(_wj(x["assunto"], y["assunto"]) >= 0.5 and (x["data"][:10] == y["data"][:10] or "não identificado" in k2 or "não identificado" in k or (lambda m1, m2: bool(m1 and m2 and m1.group() == m2.group()))(re.search(r"/\d{4}-\d{2}", x["processo"] or ""), re.search(r"/\d{4}-\d{2}", y["processo"] or ""))) for x in a for y in b):
             keep, drop = (k, k2) if "não identificado" not in k else (k2, k)
             grupos[keep] = sorted({x["id"]: x for x in grupos[keep] + grupos[drop]}.values(), key=lambda x: (x["data"], x["id"])); del grupos[drop]
 # item parado em vista/retirada: procura na base a decisão posterior do mesmo assunto (pode ter outro nº lido pela legenda)
@@ -190,7 +198,7 @@ else:
         ndiv = sum(1 for i in decid if c.execute("select 1 from votos where item_id=? and categoria in ('vencido','diverge','revisor_diverge')", (i["id"],)).fetchone())  # vista não é divergência
         unan = 100 * (len(decid) - ndiv) / max(len(decid), 1); m["unanimes"] = len(decid) - ndiv; m_dec = len(decid); m_pend = len(itsm) - len(decid)
         relc = collections.Counter(i["relator"].strip(" ,;") for i in itsm if (i["relator"] or "").strip(" ,;"))
-        desf = collections.Counter(des(i["id"]) for i in itsm)
+        desf = collections.Counter(re.sub(r"\s*\(.*$", "", re.sub(r"^favorável a[oà]? .*", "favorável", re.sub(r"^pedido de vista.*", "pendente", des(i["id"])))).strip() for i in itsm)  # uma categoria por desfecho (detalhe fica no cartão do item)
         # possíveis contradições: desfechos opostos no mesmo tema em < 24 meses
         mt = lambda i: {t for (t,) in c.execute("select microtema from item_microtema where item_id=?", (i["id"],))}
         op, usados = [], set()

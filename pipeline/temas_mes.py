@@ -40,10 +40,18 @@ DIV = lambda i: any(v["categoria"] in ("vencido", "diverge", "revisor_diverge") 
 VIS = lambda i: any(v["categoria"] == "vista" for v in VOT[i["id"]])
 rank = sorted(TEM.items(), key=lambda kv: -len(kv[1]))
 reun = sorted({(r[0], r[1]) for r in c.execute("select substr(data,1,10), numero from reunioes where data like ?", (MES + "%",))}, reverse=True)  # todas as reuniões gravadas do mês, não só as com item da entidade
+import datetime as _dtm
+_rr = []
+for a_, n_ in sorted(reun):  # mesma reunião em 2 vídeos (nº igual, datas a ≤ 2 dias): uma só; rótulo padronizado «Nª RPO AAAA»
+    k_ = (re.match(r"\d+", str(n_) or "") or [None])[0]
+    if k_ and _rr and _rr[-1][2] == k_ and (_dtm.date.fromisoformat(a_) - _dtm.date.fromisoformat(_rr[-1][0])).days <= 2:
+        _rr[-1] = (_rr[-1][0], _rr[-1][1] + " e " + fmtd(a_)[:5] + ", 2 registros", k_); continue
+    _rr.append((a_, (f"{k_}ª RPO {a_[:4]}" if k_ else str(n_)), k_))
+reun = [(a_, n_) for a_, n_, _ in sorted(_rr, reverse=True)]
 ULT = c.execute("select max(data) from reunioes").fetchone()[0]
 S = [d.capa(KIT["capa"], "50% 55%", f"Temas do mês · {NAG}", (f"{NENT} na diretoria da {NAG}: temas de {MES[5:]}/{MES[:4]}" if EMP else f"O que a diretoria da {NAG} mais decidiu em {MES[5:]}/{MES[:4]}"),
             ("Só itens em que a entidade é parte (recorte do dossiê): temas, votos, divergências e o caso mais recente" if EMP else "Ranking de temas, votos, divergências e o caso mais recente de cada tema"), (f"{len(reun)} {'reunião gravada' if len(reun) == 1 else 'reuniões gravadas'} no mês" if reun else "nenhuma reunião gravada no mês") + f"; base até a reunião de {fmtd(ULT)}; só fontes públicas.",
-            [(len(IT), "itens no mês"), (len(rank), "temas com decisão"), (sum(1 for i in IT if DIV(i)), "itens com voto divergente"), (len(reun), "reuniões")], logo_cliente=arg("--logo"))]
+            [(len(IT), "itens no mês"), (len(rank), f"temas ({len(IT)} {'item' if len(IT) == 1 else 'itens'}; um item pode ter vários temas)"), (sum(1 for i in IT if DIV(i)), "itens com voto divergente"), (len(reun), "reuniões")], logo_cliente=arg("--logo"))]
 S.append(d.tecnica("01 · Ranking", "Temas mais votados no mês", d.tabela(["Tema", "Itens", "Com divergência", "Com vista", "Sem divergência nem vista", "Relatores"],
          [[E(rot(t)), len(v), sum(1 for i in v if DIV(i)), sum(1 for i in v if VIS(i)), sum(1 for i in v if not DIV(i) and not VIS(i)), E(", ".join(f"{n} ({k})" for n, k in collections.Counter(i["relator"] or "—" for i in v).most_common(3)))] for t, v in rank[:12]], ["24%", "7%", "12%", "9%", "14%", "34%"])
          + (f"<p><b>Amostra pequena (n={len(IT)} {'item' if len(IT) == 1 else 'itens'}): o ranking descreve o mês, não indica padrão.</b></p>" if len(IT) < 5 else "") + "<p>" + ("Reuniões do mês: " + E("; ".join(f"{fmtd(a)} ({n})" for a, n in reun)) + ". " if reun else "") + f"Um item pode ter mais de um tema{f' (a soma da coluna Itens, {sum(len(v) for v in TEM.values())}, é maior que o total de itens do mês, {len(IT)})' if sum(len(v) for v in TEM.values()) > len(IT) else ''}; itens votados em bloco não contam; pedido de vista não conta como divergência" + (f"; {len(RETIRADOS)} item(ns) retirado(s) de pauta ou adiado(s) no mês não conta(m) como decisão" if RETIRADOS else "") + ".</p>", AG, "Temas atribuídos na análise de cada item; legenda automática pode errar nomes e números."))

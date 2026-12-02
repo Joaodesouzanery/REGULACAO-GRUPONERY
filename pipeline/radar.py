@@ -61,7 +61,7 @@ for ag in CFG["agencias"]:
     if sab: ALERTAS.append(f"{ag.upper()}: sabatina no Senado em " + ", ".join(f"{fmtd(s['data'])} ({s.get('nome', 'indicado')})" for s in sab))
     if ms or vag: ALERTAS.append(f"{ag.upper()}: " + ", ".join([f"mandato de {m['diretor']} vence em {fmtd(m.get('fim_legal') or m.get('fim'))}" for m in ms] + [f"cadeira vaga desde {fmtd(v.get('inicio'))} ({v.get('cadeira', '').split('(')[0].strip()}), ocupada por substituto" for v in vag]))
     suc_html = ("".join(f"<p>• Mandato de <b>{E(m['diretor'])}</b> ({E(m.get('cargo', ''))}) vence em <b>{fmtd(m.get('fim_legal') or m.get('fim'))}</b>.</p>" for m in ms)
-                + "".join(f"<p>• Cadeira vaga: {E(v.get('cadeira', ''))} desde {fmtd(v.get('inicio'))}.</p>" for v in vag)
+                + "".join(f"<p>• Cadeira sem titular desde {fmtd(v.get('inicio'))} ({E(v.get('cadeira', '').replace('Diretoria (', '').rstrip(')'))})" + (f"; exercida interinamente por {E(v['interinos'])}" if v.get("interinos") else "") + f". Fonte: {E(v.get('fonte', 'vacancias.json'))}.</p>" for v in vag)
                 + "".join(f"<p>• Sabatina no Senado: <b>{E(s.get('nome', ''))}</b> em {fmtd(s['data'])} (<a href='{s.get('fonte', '')}'>fonte</a>).</p>" for s in sab)) or "<p>Nenhum mandato vencendo em 180 dias e nenhuma vaga aberta.</p>"
     # 3. prazo real × esperado
     DUR = prazos.duracoes(ag); procs = [prazos.chave(p) for p in CFG.get("processos", {}).get(ag, [])]
@@ -75,8 +75,9 @@ for ag in CFG["agencias"]:
         dias, tema, n, dec = DUR[k]; e = prazos.estatistica(DUR, tema)
         if not e: continue
         acima = dias > e["p75"]
-        if acima and not dec: ALERTAS.append(f"{ag.upper()}: processo {k} há {dias} dias sem decisão (75% dos parecidos decidem em até {e['p75']:.0f})")
-        pr_rows.append([k, tema.replace("_", " "), f"{dias} dias" + (" (decidido)" if dec else ""), f"{e['mediana']:.0f} dias (faixa {e['p25']:.0f}–{e['p75']:.0f}; n = {e['n']})", "acima do normal" if acima else "dentro do normal"])
+        if acima and not dec and n > 1: ALERTAS.append(f"{ag.upper()}: processo {k} há {dias} dias sem decisão (75% dos parecidos decidem em até {e['p75']:.0f})")
+        _um = (not dec) and n <= 1  # só 1 sessão gravada: os dias contam dessa sessão até hoje; a mediana mede processos com ≥ 2 sessões
+        pr_rows.append([k + " (nº da legenda; confirmar no SEI)", tema.replace("_", " "), f"{dias} dias" + (" (decidido)" if dec else (" desde a única sessão gravada, em aberto" if _um else "")), f"{e['mediana']:.0f} dias (faixa {e['p25']:.0f}–{e['p75']:.0f}; n = {e['n']}{', amostra pequena' if e['n'] < 10 else ''})", "não comparável (1 sessão)" if _um else ("acima do normal" if acima else "dentro do normal")])
     pr_html = d.tabela(["Processo", "Tipo", "Tempo na diretoria", "Mediana dos parecidos", "Situação"], pr_rows) if pr_rows else "<p>Sem processo do cliente cadastrado nesta agência e sem item do tema parado.</p>"
     # 4. consultas públicas
     cp = [x for x in ld(f"{Dd(ag)}/consultas.json", []) if (x.get("fim") or "") >= H and (toca_it(x.get("interessado", ""), f"{x.get('titulo', '')} {x.get('tema', '')}") if EMP else toca(f"{x.get('titulo', '')} {x.get('tema', '')}"))]
