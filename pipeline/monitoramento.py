@@ -22,6 +22,7 @@ AC, AC2, GOLD = dz.AZUL, dz.LILAS, dz.AZUL2
 b64 = lambda p: ("data:image/" + p.rsplit(".", 1)[-1].replace("jpg", "jpeg") + ";base64," + base64.b64encode(open(p, "rb").read()).decode()) if p and os.path.exists(p) else ""
 fmtd = lambda s: datetime.date.fromisoformat(str(s)[:10]).strftime("%d/%m/%Y") if s and re.match(r"\d{4}-\d\d-\d\d", str(s)) else str(s or "—")
 c = previsao.conn(AG)
+ULT_BASE = c.execute("select max(data) from reunioes").fetchone()[0][:10]
 des = lambda iid: (MAN.get(str(iid)) or {}).get("desfecho") or desfecho_item(c, iid)
 CORES = {"favorável": dz.TONS[0], "parcial": dz.TONS[2], "neutro": dz.TONS[4], "desfavorável": dz.TINTA, "pendente": dz.LILAS}
 LOGO_B, LOGO_P = b64(__import__("os").environ.get("LOGO_PARCEIRO_B", "docs/marca/circle/logo_circle_branco.png")), b64(__import__("os").environ.get("LOGO_PARCEIRO_P", "docs/marca/circle/logo_circle_preto.png"))
@@ -40,7 +41,7 @@ KIT = dz.kit(EMP.get("setor") or dz.SETOR_AG.get(AG, "portos")); FOTOP = EMP.get
 
 
 def capa(titulo, sub, blocos, kps):
-    S.append(dz.capa(FOTOP, FOCO, f"Monitoramento de processos · {NOME}", titulo, f"{nome_curto} · {sub}", f"Emitido em {HOJE:%d/%m/%Y} · fontes públicas + informações do cliente (identificadas) · estimativas não são certeza",
+    S.append(dz.capa(FOTOP, FOCO, f"Monitoramento de processos · {NOME}", titulo, f"{nome_curto} · {sub}", f"Emitido em {HOJE:%d/%m/%Y} · fontes públicas · estimativas não são certeza",
                     [(re.sub("<[^>]+>", "", str(a)), t) for a, t in kps][:4], EMP.get("logo")))
     S.append(dz.sumario([(re.sub(r"^\d+ · ", "", b), "") for b in blocos], KIT["divisores"][0]))
 
@@ -107,7 +108,7 @@ if MODO == "raio_x":
         linhas += (f'<tr><td><span class="st st-{st.split()[0]}">{E(st)}</span></td><td class="pn">{E(k)}</td><td>{E(pj.get("titulo") or (u["assunto"] if u else ""))}</td>'
                    f'<td>{E(pj.get("area") or (u["relator"] if u else "") or "—")}</td><td>{E(pj.get("etapa_sei") or "a informar")}</td><td>{fmtd(u["data"]) if u else "—"}</td></tr>')
     S.append(f'''<section class="pg">{top(1, "Visão geral")}<h2>Processos da empresa: onde cada um está</h2><div class="card"><table class="tb"><tr><th>Status</th><th>Processo</th><th>Assunto</th><th>Responsável (relator / área)</th><th>Etapa no SEI</th><th>Última sessão</th></tr>{linhas}</table>
-<p class="nt">Status pela última sessão da diretoria. Etapa no SEI e área técnica: informadas pelo cliente (processos.json); sem essa informação aparece «a informar». Nº do processo vem da legenda; conferir no SEI.</p></div></section>''')
+<p class="nt">Status pela última sessão da diretoria. Etapa no SEI e área técnica: disponíveis na versão contratada. Nº do processo vem da legenda; conferir no SEI.</p></div></section>''')
     # mapeamento: linha do tempo dos processos em aberto + 3 mais recentes
     foco = (ativos + [kv for kv in procs if kv not in ativos])[:3]
     for n, (k, lst) in enumerate(foco, 2):
@@ -121,13 +122,13 @@ if MODO == "raio_x":
             pos = "acima" if d[0] > e["p75"] else "abaixo" if d[0] < e["p25"] else "dentro"
             pz = f'<div class="pz"><b>{d[0]} dias</b> na diretoria até {"a decisão" if d[3] else "hoje"} · semelhantes ({E(d[1].replace("_", " "))}, n={e["n"]}): mediana <b>{e["mediana"]:.0f}</b> dias, faixa típica {e["p25"]:.0f}–{e["p75"]:.0f} → <b>{pos}</b> da faixa</div>'
         elif d and d[2] <= 1 and e:
-            pz = f'<div class="pz">{"Decidido na 1ª sessão da diretoria (sem vista ou retirada); não entra na comparação de prazo." if d[3] else f"{d[0]} dias desde a 1ª sessão; a comparação passa a valer se voltar à pauta."} Referência ({E(d[1].replace("_", " "))}, n={e["n"]}): mediana {e["mediana"]:.0f} dias, faixa {e["p25"]:.0f}–{e["p75"]:.0f}.</div>'
+            pz = f'<div class="pz">{"Decidido na 1ª sessão da diretoria (sem vista ou retirada); não entra na comparação de prazo." if d[3] else f"{d[0]} dias corridos entre a 1ª sessão e a emissão ({HOJE:%d/%m/%Y}); ainda sem decisão."} Referência ({E(d[1].replace("_", " "))}, n={e["n"]}): mediana {e["mediana"]:.0f} dias, faixa {e["p25"]:.0f}–{e["p75"]:.0f}.</div>'
         else: pz = '<div class="pz">Prazo: sem base comparável suficiente (menos de 5 processos semelhantes com mais de uma sessão).</div>'
-        prox = ("Próximo passo provável: volta à pauta na " + (f"{cal[0]['reuniao']}ª ({fmtd(cal[0]['data'])}, {cal[0]['formato']}) ou {cal[1]['reuniao']}ª ({fmtd(cal[1]['data'])})" if len(cal) > 1 else "próxima reunião") + " (inferência).") if st != "decidido" else "Decidido. Próximo passo: cumprimento/recurso, se houver (acompanhar publicação do acórdão)."
+        prox = (f"Sem retorno à pauta até {fmtd(ULT_BASE)} (última reunião analisada); sem previsão de data. Pode ter sido decidido em circuito deliberativo, que não é coberto.") if st != "decidido" else "Decidido. Próximo passo: cumprimento/recurso, se houver (acompanhar publicação do acórdão)."
         S.append(f'''<section class="pg">{top(n, "Mapeamento do processo")}<h2>{E(k)} · {E(status(lst))}</h2><p class="lead">{E((pj.get("titulo") or (lst[-1]["assunto"] if lst else ""))[:200])}</p>
 <div class="g2"><div class="card"><h3>Linha do tempo</h3><div class="vtl">{tl or "<p class=nt>Sem sessões na diretoria ainda.</p>"}</div></div>
-<div class="col"><div class="card"><h3>Prazo (inteligência de prazo)</h3>{pz}<p class="nt">Medido da 1ª sessão da diretoria até a decisão final, só para processos com mais de uma sessão. Com as datas do SEI informadas pelo cliente, a medida passa a ir da entrada até a decisão.</p></div>
-<div class="card"><h3>Próximos passos e alertas</h3><p>{E(prox)}</p><p class="nt">Etapa no SEI: {E(pj.get("etapa_sei") or "a informar pelo cliente")} · área: {E(pj.get("area") or "a informar")}</p></div></div></div>
+<div class="col"><div class="card"><h3>Prazo (inteligência de prazo)</h3>{pz}<p class="nt">Medido da 1ª sessão da diretoria até a decisão final, só para processos com mais de uma sessão. Se o cliente informar as datas do SEI, a medida pode ir da entrada até a decisão.</p></div>
+<div class="card"><h3>Próximos passos e alertas</h3><p>{E(prox)}</p><p class="nt">Etapa no SEI: {E(pj.get("etapa_sei") or "disponível na versão contratada")} · área: {E(pj.get("area") or "a informar")}</p></div></div></div>
 {f'<div class="card mt"><h3>O que foi dito na diretoria sobre este processo</h3>{fl}</div>' if (fl := falas(lst[::-1], 4)) else ""}
 {f'<div class="card mt"><h3>Casos semelhantes (ou, sem assunto legível, os outros itens da empresa na mesma sessão), com o que foi dito</h3>{fs}</div>' if (fl.count("<tr>") < 3 and (fs := falas(semelhantes(lst), 4 - fl.count("<tr>") + (1 if not fl else 0)))) else ""}</section>''')
     # prazos por tipo

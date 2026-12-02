@@ -44,6 +44,7 @@ c = previsao.conn(AG)
 board, ult = previsao.colegiado_atual(c, reunioes=3)
 bios = {b["diretor"]: b for b in ld(f"{D}/bios.json", [])}
 mand = ld(f"{D}/mandatos.json", [])
+import design as _dz; board = _dz.ordem_diretoria(board, mand)  # Diretor-Geral primeiro (skill ordem-diretoria)
 vac = [v for v in ld(f"{D}/vacancias.json", []) if not v.get("fim")]
 sups = ld(f"{D}/superintendentes.json", [])
 desde = (datetime.date.fromisoformat(ult) - datetime.timedelta(days=3 * 365)).isoformat()

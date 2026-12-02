@@ -42,7 +42,7 @@ IT = c.execute(f"select i.*, r.numero, r.data, r.video_id from itens i join reun
 VT = c.execute(f"select v.*, i.assunto, i.item, i.resultado, r.numero, r.data, r.video_id from votos v join itens i on i.id=v.item_id join reunioes r on r.id=i.reuniao_id where i.reuniao_id in ({Q})", rid).fetchall()
 res = lambda i: (i["resultado"] or "").lower()
 n_vista = sum("vista" in res(i) for i in IT); n_ret = sum("retirad" in res(i) for i in IT); n_sig = sum("sigilo" in res(i) for i in IT)
-div_items = {v["item_id"] for v in VT if v["categoria"] in ("vencido", "revisor_diverge") and not re.search(r"vista|n[ãa]o deliberad", v["resultado"] or "", re.I)}
+div_items = {v["item_id"] for v in VT if v["categoria"] in ("vencido", "revisor_diverge", "diverge") and not re.search(r"vista|n[ãa]o deliberad", v["resultado"] or "", re.I)} | {i["id"] for i in IT if re.search(r"maioria|vencid", res(i)) and not re.search(r"vista|n[ãa]o deliberad", res(i))}
 delib = [i for i in IT if not any(k in res(i) for k in ("vista", "retirad", "sigilo", "conhecimento"))]
 n_div = len(div_items)
 temas = collections.Counter(t for i in IT for (t,) in c.execute("select tema from item_temas where item_id=?", (i["id"],)))
@@ -57,13 +57,15 @@ EV = c.execute("select * from eventos where data between ? and ? order by data",
 # diretoria
 mand = ld(f"{D}/mandatos.json", []); vac = [v for v in ld(f"{D}/vacancias.json", []) if not v.get("fim")]
 board, _ = previsao.colegiado_atual(c)
+import design as _dz; board = _dz.ordem_diretoria(board, mand)
 lim = fim + datetime.timedelta(days=120)
 venc = [m for m in mand if (m.get("fim_legal") or m.get("fim") or "") and fim.isoformat() < (m.get("fim_legal") or m.get("fim")) <= lim.isoformat()]
 entr = [m for m in mand if (m.get("inicio") or "")[:7] == MES]; sai = [m for m in mand if (m.get("fim") or "")[:7] == MES]
 # canal × texto (cobertura do mês)
-vids = c.execute("select id, titulo, tipo from videos where data between ? and ?", (ini.isoformat(), fim.isoformat())).fetchall()
+vids = c.execute("select id, titulo, tipo, data from videos where data between ? and ?", (ini.isoformat(), fim.isoformat())).fetchall()
 todos = {x for (x,) in c.execute("select video_id from reunioes")}
-sem = [v for v in vids if v["tipo"] == "diretoria" and v["id"] not in todos]
+datas_an = {(x or "")[:10] for (x,) in c.execute("select data from reunioes")}
+sem = [v for v in vids if v["tipo"] == "diretoria" and v["id"] not in todos and (v["data"] or "")[:10] not in datas_an]  # outra parte da mesma sessão já analisada não conta como falta
 
 LOGO = b64(__import__("os").environ.get("LOGO_PARCEIRO_B", "docs/marca/circle/logo_circle_branco.png"), "png"); LOGO_P = b64(__import__("os").environ.get("LOGO_PARCEIRO_P", "docs/marca/circle/logo_circle_preto.png"), "png")
 REC = "docs/marca/setores/recortes"
@@ -74,7 +76,8 @@ S.append(f'''<section class="pg capa" style="background-image:url({b64(f"{REC}/{
 <p>O que a diretoria colegiada decidiu, quem relatou e quem divergiu, empresas em pauta, diretoria e eventos públicos — com o link do vídeo no minuto de cada decisão.</p>
 <div class="meta">{len(R)} reuniões de diretoria · {len(IT)} itens · {len(EV)} eventos públicos · emitido em {datetime.date.today().strftime("%d/%m/%Y")}</div></div></section>''')
 # 1 números
-kp = [(len(R), "reuniões de diretoria", ", ".join(f"{r['numero']}ª ({fmtd(r['data'])[:5]})" for r in R)), (len(IT), "itens em pauta", f"{len(delib)} deliberados"),
+_RS = sorted({(r["data"][:10], r["numero"]): sum(1 for x in R if x["data"][:10] == r["data"][:10]) for r in R}.items())
+kp = [(len(_RS), "reunião de diretoria" if len(_RS) == 1 else "reuniões de diretoria", ", ".join(f"{n}ª ({fmtd(dt)[:5]}{', em ' + str(k) + ' partes' if k > 1 else ''})" for (dt, n), k in _RS) + f"; base até {fmtd(max(r['data'] for r in R))[:10] if R else '—'}"), (len(IT), "itens em pauta", f"{len(delib)} deliberados"),
       (len(delib) - n_div, "decididos sem divergência", f"{n_div} com voto vencido/divergente"), (n_vista, "pedidos de vista", "devem voltar à pauta"),
       (n_ret, "retirados de pauta", ""), (n_sig, "itens sigilosos", "sem transmissão")]
 tb = "".join(f'<div class="kp"><div class="big">{a}</div><div class="lab">{E(b)}</div><div class="ex">{E(x)}</div></div>' for a, b, x in kp)
