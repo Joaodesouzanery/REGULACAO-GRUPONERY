@@ -1,0 +1,571 @@
+{
+ "meta": {
+  "video_id": "qrmvsK2xbXI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "14",
+  "data": "2026-08-05",
+  "formato": "presencial/híbrido (transmitida no YouTube)",
+  "presidente_da_sessao": "Leandro Safatle (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Leandro Safatle",
+   "Daniela Marreco",
+   "Thiago Campos",
+   "Marcelo Moreira",
+   "Daniel Meirelles"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão encerrada às 12h12; itens restantes (incl. 4.1.2.1 e 3.2.3.2) julgados em circuito deliberativo de 5 dias, fora da sessão.",
+   "Abertura com homenagens ao Dia Nacional da Vigilância Sanitária (5/8)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "pauta",
+   "ts": "0:42:50",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Alteração da pauta para inclusão do item 2.10 (sandbox regulatório, extrapauta)",
+   "tema": [
+    "institucional",
+    "regulação normativa"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclusão do item 2.10 na pauta (art. 18, II, RDC 585/2021).",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "vota pela alteração da pauta",
+     "ts": "0:43:13",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "de acordo",
+     "ts": "0:43:21",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "de acordo",
+     "ts": "0:43:23",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "de acordo",
+     "ts": "0:43:26",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "declara aprovado por unanimidade",
+     "ts": "0:43:26",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.1.2.1-sigilo",
+   "ts": "0:43:30",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Requerimento de sigilo da recorrente no item 4.1.2.1 (recurso; debate sobre incidência da RDC 488 a operações de atendimento de demandas custeadas por ente público)",
+   "tema": [
+    "recursos administrativos",
+    "sigilo processual",
+    "institucional"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "sigilo aprovado por maioria (leitura do trecho: «aprovado por maioria a apreciação do item 4.1.2.1 em sigilo»)",
+   "resumo_voto": "Relator acata o sigilo; Thiago Campos diverge por não ver fundamento jurídico (debate é de interpretação da norma, não segredo da empresa); Meirelles segue Thiago.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, acata o pedido de sigilo",
+     "ts": "0:43:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:43:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "diverge: indefere o sigilo",
+     "ts": "0:44:00",
+     "confianca": "alta",
+     "justificativa": "sigilo não protege debates regulatórios; não há fundamento jurídico para excepcionar a publicidade"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "0:47:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "diverge: segue o voto de Thiago Campos",
+     "ts": "0:48:07",
+     "confianca": "media",
+     "justificativa": "debate puramente de legislação; sem informação sensível"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "0:48:59",
+   "processo": "",
+   "interessado": "Abiquim",
+   "assunto": "Referendo de decisão ad referendo: abertura de processo de regulação e proposta de RDC para alterar anexos 1 e 3 da RDC 870/2024 (gases medicinais, rotulagem e folheto)",
+   "tema": [
+    "regulação normativa",
+    "registro de medicamentos",
+    "gases medicinais",
+    "dispensa de AIR e consulta pública",
+    "ad referendo"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "referendado por unanimidade",
+   "resumo_voto": "Ajustes pontuais de rotulagem pedidos pela Abiquim: mantém empresa notificadora e envasadora, torna facultativo o fabricante, exclui código de barras, troca frase padronizada pelo nº do processo de notificação; dispensa de AIR e CP; urgência pela vigência em 1/7/2026.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, aprova referendo",
+     "ts": "0:50:09",
+     "confianca": "alta",
+     "justificativa": "redução de exigências sem perda de rastreabilidade; urgência"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:04:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "1:05:35",
+     "confianca": "alta",
+     "justificativa": "segurança jurídica sem comprometer rastreabilidade"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha integralmente",
+     "ts": "1:06:28",
+     "confianca": "alta",
+     "justificativa": "regulação que acompanha a implementação e ajusta com evidências"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha, favorável ao referendo",
+     "ts": "1:08:37",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "1:09:36",
+   "processo": "",
+   "interessado": "ABERT (ADI 7788)",
+   "assunto": "Abertura de processo de regulação sobre propaganda de alimentos (revisão da RDC 24/2010; inclusão na agenda regulatória 2026-2027; ADI 7788 no STF)",
+   "tema": [
+    "regulação normativa",
+    "propaganda e publicidade",
+    "alimentos",
+    "agenda regulatória",
+    "STF"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Revisão não decorre de vício das normas, mas de atualização (digital, influenciadores); mantém competência da Anvisa; prevê AIR e consulta pública; apreciado em conjunto com 2.3.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "1:10:08",
+     "confianca": "media",
+     "justificativa": "atualizar normas de 15 anos sem renunciar à competência da Anvisa"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:20:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra",
+     "ts": "1:22:56",
+     "confianca": "alta",
+     "justificativa": "competência da Anvisa reconhecida em decisão anterior do STF"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "1:25:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "1:25:36",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "1:09:36",
+   "processo": "",
+   "interessado": "ABERT (ADI 7788)",
+   "assunto": "Abertura de processo de regulação sobre propaganda de medicamentos (revisão da RDC 96/2008; agenda regulatória 2026-2027)",
+   "tema": [
+    "regulação normativa",
+    "propaganda e publicidade",
+    "registro de medicamentos",
+    "agenda regulatória",
+    "STF"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Julgado em conjunto com o item 2.2, mesma fundamentação.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "1:10:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:20:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra",
+     "ts": "1:22:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "1:25:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "1:25:36",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "1:28:54",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Abertura de processo de regulação e minuta de RDC para alterar a RDC 957/2024 (critérios para medicamento de referência e lista de referência)",
+   "tema": [
+    "regulação normativa",
+    "registro de medicamentos",
+    "medicamento de referência",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade (declaração de resultado não literal na legenda)",
+   "resumo_voto": "Ajuste pontual na operacionalização da lista de medicamentos de referência, com dispensa de AIR e CP.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova (voto 214/2026)",
+     "ts": "1:29:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha integralmente",
+     "ts": "1:36:06",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha a relatora",
+     "ts": "1:37:12",
+     "confianca": "alta",
+     "justificativa": "ajuste pontual; dispensa de AIR e CP"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "segue na íntegra a relatora",
+     "ts": "1:39:17",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha na íntegra",
+     "ts": "1:39:31",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "ts": "1:39:59",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Instrução normativa que altera a IN 160/2022 (limites máximos tolerados de contaminantes em alimentos)",
+   "tema": [
+    "regulação normativa",
+    "alimentos",
+    "contaminantes",
+    "Mercosul"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização dos LMT alinhada ao Mercosul/Codex (voto 204/2026).",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "1:40:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha integralmente",
+     "ts": "1:45:46",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha a relatora",
+     "ts": "1:47:03",
+     "confianca": "alta",
+     "justificativa": "proteção sanitária e harmonização com Mercosul/Codex"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha a relatora",
+     "ts": "1:47:34",
+     "confianca": "media",
+     "justificativa": "fortalece proteção e previsibilidade"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora",
+     "ts": "1:47:55",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "ts": "1:48:51",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Consulta pública de IN para alterar a IN 211/2023 (aditivos alimentares e coadjuvantes de tecnologia)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "alimentos",
+    "aditivos alimentares"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "aprovada por unanimidade abertura de consulta pública por 60 dias (legenda cita item 2.5 por engano)",
+   "resumo_voto": "Revisão da lista de aditivos e coadjuvantes (voto 220/2026).",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, aprova consulta pública",
+     "ts": "1:49:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:55:41",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "1:57:06",
+     "confianca": "alta",
+     "justificativa": "importância da participação social"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:57:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "1:57:33",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.7",
+   "ts": "1:58:42",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Item retirado de pauta (sem descrição na legenda)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "",
+   "votos": []
+  },
+  {
+   "id": "2.8",
+   "ts": "1:58:42",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Inclusão de monografia na relação de ingredientes ativos de agrotóxicos, saneantes, desinfestantes e preservativos de madeira (IN 103/2021); voto 181/2026 cobre também o item 2.9",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos",
+    "saneantes",
+    "toxicologia"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclusão de monografia após avaliação toxicológica favorável.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova",
+     "ts": "1:59:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:02:33",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "2:03:21",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "2:03:36",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "2:03:40",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.9",
+   "ts": "2:04:17",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Inclusão de monografia (IN 103/2021), apreciada junto com o item 2.8 pelo mesmo voto 181/2026",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos",
+    "saneantes"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "apreciado junto com o 2.8 (unanimidade)",
+   "resumo_voto": "Contemplado no voto 181/2026.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova (voto conjunto com 2.8)",
+     "ts": "2:04:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.10",
+   "ts": "2:04:52",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Extrapauta: análise detalhada dos projetos habilitados no projeto piloto de sandbox regulatório (higiene pessoal, cosméticos e perfumes personalizados; edital 18/2025)",
+   "tema": [
+    "sandbox regulatório",
+    "cosméticos",
+    "regulação normativa",
+    "inovação"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Seleção de projetos para a etapa seguinte do sandbox (voto 192/2026).",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova",
+     "ts": "2:05:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:16:25",
+     "confianca": "alta",
+     "justificativa": "proteção da saúde com inovação"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra",
+     "ts": "2:18:13",
+     "confianca": "alta",
+     "justificativa": "marco do primeiro sandbox da agência"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "segue na íntegra o relator",
+     "ts": "2:20:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "2:23:30",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.7",
+   "motivo": "retirado de pauta"
+  }
+ ],
+ "limites_da_analise": [
+  "A legenda chama o diretor da 4ª diretoria de «Daniel Pereira»; mapeado para Daniel Meirelles (único Daniel da lista da config), confianca media.",
+  "Presidente da sessão: Leandro Safatle (citado nominalmente como Diretor-Presidente); seus votos aparecem no fim de cada rodada.",
+  "Itens do circuito deliberativo (4.x, 3.2.3.2) não foram debatidos em sessão; só o requerimento de sigilo do 4.1.2.1.",
+  "Resultado do sigilo do 4.1.2.1 ambíguo na legenda; ordem de votos inferida.",
+  "Legenda erra nomes (ex.: «Tarcísio Barreto» = Thiago Campos) e números de RDC; ts de quem só acompanha é aproximado.",
+  "Item 2.9 sem voto próprio (voto 181/2026 do relator cobre 2.8 e 2.9)."
+ ]
+}
