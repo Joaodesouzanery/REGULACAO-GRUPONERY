@@ -13,5 +13,5 @@ description: Gera o pacote DEMO (Ouro) para um prospect de qualquer agência —
 2. Gerar: `bash pipeline/pacote_demo.sh <slug> <ag> <AAAA-MM> <marca>` (ex.: `bash pipeline/pacote_demo.sh ons aneel 2026-11 iris`).
    Roda `relatorio_diretoria.py`, `monitoramento.py raio_x|agenda`, `temas_mes.py`, `radar.py <cfg.json> --saida`, `boletim.py`, `alerta_pauta.py`; junta em `demo_pacote/entrega/Doc1…Doc4, Boletim_mensal, Alerta_pre_pauta` e carimba com `pipeline/selo_demo.py`.
    Marca do parceiro: variáveis `MARCA_PARCEIRO`, `LOGO_PARCEIRO_B/P` (o script define).
-3. Conferir: `auditar_falas.py` nos HTML, agente `auditor-respostas`, `conferente-final`; ver capa de cada PDF (revisor-visual).
+3. Conferir (obrigatório, skill **checklist-documento**; nada é enviado antes): `pacote_demo.sh` já roda `pipeline/checar_documento.py --demo` e para com exit 1 se falhar; depois `auditar_falas.py` nos HTML; agentes **conferente-recorte**, **conferente-contagens**, **conferente-pessoas**, **auditor-respostas** e **conferente-final**; capa de cada PDF (revisor-visual). Qualquer GRAVE → corrigir no gerador e regerar. Catálogo: `docs/erros_documentos.md`.
 4. Sem pauta publicada, o alerta usa o calendário + itens retirados/vista mais recentes (modelo).

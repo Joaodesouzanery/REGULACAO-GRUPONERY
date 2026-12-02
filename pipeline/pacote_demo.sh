@@ -41,3 +41,5 @@ for nome, fs in docs.items():
     if len(w.pages): w.write(f"{P}/entrega/{nome}")
 PY
 python3 pipeline/selo_demo.py "$P"/entrega/*.pdf
+# Bloqueio: testes automáticos (docs/erros_documentos.md). Falha = não envia.
+python3 pipeline/checar_documento.py --demo "$P"/entrega/*.pdf "$P"/*.html || { echo "checar_documento FALHOU: corrigir antes de enviar"; exit 1; }
