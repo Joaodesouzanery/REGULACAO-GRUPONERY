@@ -1,8 +1,8 @@
-# Diretorias hoje (30/11/2026)
+# Diretorias hoje (03/12/2026)
 
 Gerado por `pipeline/diretorias_hoje.py` a partir de `data/<ag>/mandatos.json` (com DOU onde conferido) e, para agências sem arquivo próprio, da tabela IRIS em `data/mandatos_agencias.json`. Diretor-Geral/Presidente primeiro. **Regerar sempre que um mandato mudar.**
 
-**Termina em até 6 meses:** ANA: Ana Paula Fioreze termina em 01/01/2027; ANEEL: Ludimila Lima da Silva termina em 08/01/2027; ANM: Mauro Henrique Moreira Sousa termina em 04/12/2026; ANM: Caio Mário Trivellato Seabra Filho termina em 04/12/2026; ANTAQ: Alber Furtado de Vasconcelos Neto termina em 13/12/2026; ANTAQ: Wilson Pereira de Lima Filho termina em 18/02/2027; ANTAQ: Alexandre Palmieri Florambel termina em 18/02/2027; ANTT: Felipe Queiroz termina em 18/02/2027; ANTT: Marcelo Cardoso Fonseca termina em 20/02/2027; ANPD: Miriam Wimmer termina em 15/12/2026.
+**Termina em até 6 meses:** ANA: Ana Paula Fioreze termina em 01/01/2027; ANEEL: Ludimila Lima da Silva termina em 08/01/2027; ANM: Mauro Henrique Moreira Sousa termina em 04/12/2026; ANM: Caio Mário Trivellato Seabra Filho termina em 04/12/2026; ANP: Symone Christine de Santana Araújo termina em 27/03/2027; ANTAQ: Alber Furtado de Vasconcelos Neto termina em 13/12/2026; ANTAQ: Wilson Pereira de Lima Filho termina em 18/02/2027; ANTAQ: Alexandre Palmieri Florambel termina em 18/02/2027; ANTT: Felipe Queiroz termina em 18/02/2027; ANTT: Marcelo Cardoso Fonseca termina em 20/02/2027; ANPD: Miriam Wimmer termina em 15/12/2026.
 
 ## ANA
 
@@ -51,7 +51,7 @@ Fonte: `data/aneel/mandatos.json`.
 | Agnes Maria de Aragão da Costa | Diretora | titular | 03/12/2022 | 02/12/2028 | Decreto de 18/04/2022 (DOU) |
 | Gentil Nogueira de Sá Júnior | Diretor | titular | 29/08/2025 | 24/05/2030 | Decreto de 29/08/2025 (DOU; o ato não traz a data de fim) |
 | Willamy Moreira Frota | Diretor | titular | 29/08/2025 | 24/05/2029 | Decreto de 29/08/2025 (DOU; o ato não traz a data de fim) |
-| Ludimila Lima da Silva | Diretora substituta (lista tríplice; superintendente SCP) | substituta | 14/08/2026 | 08/01/2027 | Portaria ANEEL 249, de 13/08/2026 (DOU 14/08/2026) |
+| Ludimila Lima da Silva | Diretora substituta (lista tríplice; superintendente SCE) | substituta | 14/08/2026 | 08/01/2027 | Portaria ANEEL 249, de 13/08/2026 (DOU 14/08/2026) |
 | *vaga* (ex-Fernando Mosna) | Diretoria | vaga desde 13/08/2026 | — | — | substituto: Ludimila Lima da Silva (até 08/01/2027) |
 
 ## ANM
@@ -63,7 +63,6 @@ Fonte: `data/anm/mandatos.json`.
 | Mauro Henrique Moreira Sousa | Diretor-Geral | titular | 05/12/2022 | 04/12/2026 | Nomeação: decreto de 25 de abril de 2022 (DOU) |
 | José Fernando de Mendonça Gomes Júnior | Diretor | titular | 01/09/2025 | 04/12/2028 | Nomeação: decreto de 28 de agosto de 2025 (DOU) |
 | Caio Mário Trivellato Seabra Filho | Diretor | afastado por decisão judicial desde set/2025 (ANM não declarou vacância; Despacho DOU 05/08/2026) | 27/12/2023 | 04/12/2026 | Nomeação: decreto de 26 de dezembro de 2023 (DOU) |
-| Fábio Fernando Borges | Diretor substituto | substituto na vaga de Tasso Mendonça Junior | 2025-12 | — | não conferido no DOU |
 | *vaga* (ex-Roger Romão Cabral) | Diretoria | vaga desde 04/12/2025 | — | — | substituto: Luiz Paniago Neves |
 | *vaga* (ex-Tasso Mendonça Junior) | Diretoria | vaga desde 04/12/2025 | — | — | substituto: Fábio Fernando Borges |
 
@@ -73,10 +72,11 @@ Fonte: `data/anp/mandatos.json`.
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
-| Artur Watt Neto | Diretor-Geral | titular | 29/08/2025 | 22/12/2029 | Decreto de 28/08/2025 (DOU 29/08/2025) |
-| Pietro Adamo Sampaio Mendes | Diretor | titular | 29/08/2025 | 21/12/2028 | Decreto de 28/08/2025 (DOU 29/08/2025) |
-| Julio Cesar Candia Nishida | Diretor substituto | substituto | 13/10/2026 | — | DOU 07/10/2026 |
-| Amanda Duarte Gondim | Diretora substituta | substituto | 10/11/2026 | — | DOU 05/11/2026 |
+| Artur Watt Neto | Diretor-Geral | titular | 29/08/2025 | 22/12/2029 | Decreto de 28/08/2025 (DOU 29/08/2025, nº 164, Seção II, p. 2, segundo o Senado) |
+| Symone Christine de Santana Araújo | Diretora | titular | 10/11/2020 | 27/03/2027 | 1º mandato: Decreto de 09/11/2020 (DOU 10/11/2020); recondução: Decreto de 18/04/2022 (DOU 18/04/2022, edição extra) |
+| Pietro Adamo Sampaio Mendes | Diretor | titular | 29/08/2025 | 22/12/2028 | Decreto de 28/08/2025 (DOU 29/08/2025, nº 164, Seção II, p. 2, segundo o Senado) |
+| Julio Cesar Candia Nishida | Diretor substituto (Diretoria 2) | substituto | 13/10/2026 | — | Portaria ANP (número não localizado) no DOU de 07/10/2026, segundo a iNFRA; lista de substituição: Decretos de 10/03/2026 |
+| Amanda Duarte Gondim | Diretora substituta (Diretoria 3) | substituto | 10/11/2026 | — | Portaria ANP nº 387, de 04/11/2026, DOU de 05/11/2026 (segundo a Agência iNFRA; DOU não aberto) |
 | *vaga* (ex-Daniel Maia Vieira) | Diretoria | vaga desde 10/10/2026 | — | — | substituto: Julio Cesar Candia Nishida (desde 13/10/2026) |
 | *vaga* (ex-Fernando Moura Alves) | Diretoria | vaga desde 09/11/2026 | — | — | substituto: Amanda Duarte Gondim (desde 10/11/2026) |
 

@@ -58,7 +58,7 @@ def _bal(t):
             n -= 1
         o.append(ch)
     return "".join(o).strip()
-intr = lambda i: _bal(limpa(re.sub(r"\(\s*\)", "", re.sub(r"[;,]\s*sustenta[cç][aã]o (?:oral )?de [^;)]*", "", sem_orgao(i["interessado"]), flags=re.I)))) + (f" ({NOME_CITADA or 'entidade'} citada, não é interessada" + (f"; {NCIT(i)} menções na discussão)" if NCIT(i) >= 3 else ")") if i.get("_cit") else (f" ({NOME_CITADA or 'entidade'} é parte)" if not globals().get('_dest') or _dest.search(f"{i['interessado']}") else " (item do setor: a empresa em destaque não é nomeada como interessada)"))
+intr = lambda i: _bal(limpa(re.sub(r"\(\s*\)", "", re.sub(r"[;,]\s*sustenta[cç][aã]o (?:oral )?de [^;)]*", "", sem_orgao(i["interessado"]), flags=re.I)))) + (f" ({NOME_CITADA or 'entidade'} citada, não é interessada" + (f"; {NCIT(i)} menções na discussão)" if NCIT(i) >= 3 else ")") if i.get("_cit") else (f" ({NOME_CITADA or 'entidade'} é parte)" if not globals().get('_dest') or _dest.search(f"{i['interessado']}") else " (item do setor)"))
 _NOME = r"[A-ZÁÉÍÓÚÂÊÔ][a-záéíóúâêôãõç]+(?:\s+(?:de|da|do|dos)?\s*[A-ZÁÉÍÓÚÂÊÔ][a-záéíóúâêôãõç]+)+"
 TR = lambda s: "<i>trecho não exibido</i>" if re.search(r"conflito de interesse", s or "", re.I) else f"<i>«{E(corte(semnome(s), 80))}»</i>"
 semnome = lambda s: "trecho não exibido" if re.search(r"conflito de interesse", s or "", re.I) else re.sub(r"\b(Dr|Dra|doutora?)\.?\s+" + _NOME, r"\1 […]", re.sub(_NOME + r"(?=,?\s+(?:pela|da|na)\s+sustenta)", "[…]", s or ""))
@@ -208,7 +208,7 @@ def ficha(nome):
     sit = m.get("situacao") or p.get("status") or ""
     _ast = " *" if (m.get("verificar") or "não conferido" in str(m.get("fonte", ""))) and not m.get("nomeacao_dou") and not m.get("ato_dou") else ""
     if "substitut" in sit:
-        _m = f"<b>Em exercício como substitut{'a' if str(m.get('cargo', '')).startswith('Diretora') else 'o'}</b> desde {fmtd(m.get('inicio') or p.get('mandato_inicio'))} (designação, sem mandato próprio; prazo até {fmtd(m.get('fim_legal') or m.get('fim') or p.get('fim'))}){_ast}"
+        _m = f"<b>Em exercício como substitut{'a' if str(m.get('cargo', '')).startswith('Diretora') else 'o'}</b> desde {fmtd(m.get('inicio') or p.get('mandato_inicio'))} (designação, sem mandato próprio; {'prazo legal de 180 dias, fim do ato não localizado' if not (m.get('fim_legal') or m.get('fim') or p.get('fim')) else 'prazo até ' + fmtd(m.get('fim_legal') or m.get('fim') or p.get('fim'))}){_ast}"
     else:
         _m = f"<b>Mandato:</b> {fmtd(m.get('inicio') or p.get('mandato_inicio'))} a {fmtd(m.get('fim_legal') or m.get('fim') or p.get('fim'))}{_ast}" + (" · fim não confirmado no DOU" if "data de fim" in str(m.get("verificar", "")) + str(m.get("ato_dou", "")) or not m.get("ato_dou") else "")
     ASTER.add(nome) if _ast else None
@@ -244,9 +244,9 @@ tab = d.tabela(["Tema"] + anos + ["Total"], [[E(g)] + [cnt[(g, a)] or "" for a i
 S.append(d.tecnica("02 · Processos", (f"Itens por tema e ano: {len(_dl)} citam {arg('--destaque-nome', 'a empresa')} nominalmente, {len(IT) - len(_dl)} são do setor" if _dest else f"Itens por tema e ano: {sum(1 for i in IT if not i.get('_cit'))} em que é parte, {sum(1 for i in IT if i.get('_cit'))} só citada"), tab + d.grade(d.conceito("", "Desfechos (situação final de cada item)", "", texto=d.barras([(rotulo(k), v, "itens") for k, v in collections.Counter(FINAL.values()).most_common()])),
                    d.conceito("", "Como ler", "", texto=f"<p>{len(IT)} itens desde {DESDE[:4]} citam a entidade em tema de {SETOR}; {N_SESS} foram decididos na própria sessão; {len(dec_dep)} ficaram em vista, retirada ou diligência e foram decididos depois; {N_PEND} {"segue" if N_PEND == 1 else "seguem"} sem decisão posterior na base. {DEST_TXT}{arg('--recorte-texto', 'O recorte é transmissão (linhas, subestações, RAP, CUST/MUST, parcela variável); itens da entidade em geração, multas de outros temas ou comercialização não entram.')} Os {len(vist)} itens com pedido de vista (inclui os ainda pendentes) estão contados entre os decididos quando foram decididos depois. «Sem decisão ainda» = vista, retirada ou diligência sem decisão posterior. Qualidade e limites da base: seção 05.</p>"), cols=2), AG,
                    "Classificação por tema feita por palavras do assunto; um item entra no primeiro tema que casar."))
-rec = [i for i in reversed(IT) if i["data"] >= (datetime.date.today() - datetime.timedelta(days=730)).isoformat()][:5]
+rec = [i for i in reversed(IT) if i["data"] >= (datetime.date.today() - datetime.timedelta(days=730)).isoformat()][:4]
 n2 = sum(1 for i in IT if i["data"] >= (datetime.date.today() - datetime.timedelta(days=730)).isoformat())
-S.append(d.tecnica("02 · Processos", f"Itens de {SETOR} mais recentes (últimos 2 anos: {n2} itens" + (", todos mostrados)" if n2 <= 5 else ", 5 mais recentes)"), d.tabela(["Sessão", "Tema", "Interessados, assunto e motivo de inclusão", "Relator", "Resultado"],
+S.append(d.tecnica("02 · Processos", f"Itens de {SETOR} mais recentes (últimos 2 anos: {n2} itens" + (", todos mostrados)" if n2 <= 4 else ", 4 mais recentes)"), d.tabela(["Sessão", "Tema", "Interessados, assunto e motivo de inclusão", "Relator", "Resultado"],
          [[f"{fmtd(i['data'])} · {numr(i)}", E(grupo(i)), E(intr(i)) + "<br>" + E(corte(limpa(i["assunto"]), 190)), E(nomed(i["relator"] or "—")), E(corte(limpa(res(i)), 130))] for i in rec], ["11%", "16%", "45%", "11%", "17%"]), AG))
 
 # 3. decisões relevantes (divergência, vista, recurso, regra) com votos
