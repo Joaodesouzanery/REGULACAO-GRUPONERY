@@ -249,6 +249,9 @@ def votos_dir(nome):
                 if _sess_div and _div_regra(v): continue
                 out.append(v); _vis.add(v["id"])
     return out
+def relator_ausente(nome):
+    """Itens do recorte em que o diretor é o relator na ata mas está ausente (voto lido por outro diretor): sem linha de voto dele em `votos`, a relatoria não aparece em votos_dir."""
+    return [i for i in IT if _canon(i["relator"] or "") == nome and not re.match(r"\s*retirad", i["resultado"] or "", re.I) and not any(v["diretor"] == nome for v in VOT[i["id"]])]
 def _vv_vence(r):
     """o voto-vista prevaleceu? (resultado diz «nos termos do voto-vista» e não diz que ele foi vencido)"""
     r = (r or "").lower()
@@ -387,7 +390,7 @@ def ficha(nome):
     n_cit = sum(1 for v in V if ORIG.get(v["item_id"], {}).get("_cit"))
     n_vv = sum(1 for i in IT if nome in AUT_VISTA[i["id"]])
     linhas = [_m, f"<b>No recorte:</b> {len(V)} voto{'s' if len(V) != 1 else ''}{' (n baixo)' if len(V) < 20 else ''}"
-              + (f", {n_cit} em itens só citada" if n_cit else "") + f"; relatou {sum(1 for v in V if v['eh_relator'])}, divergiu ou vencido {sum(1 for v in V if _div_regra(v))}, pediu vista {n_vv}"]
+              + (f", {n_cit} em itens só citada" if n_cit else "") + f"; relatou {sum(1 for v in V if v['eh_relator']) + len(relator_ausente(nome))}" + (f" ({len(relator_ausente(nome))} com o relator ausente: voto lido por outro diretor)" if relator_ausente(nome) else "") + f", divergiu ou vencido {sum(1 for v in V if _div_regra(v))}, pediu vista {n_vv}"]
     d0 = min((DTA[v["item_id"]] for v in V if v["item_id"] in DTA), default=None)
     ini_m = str(m.get("posse") or m.get("inicio") or "")[:10]
     ma = m.get("mandato_anterior")
@@ -483,11 +486,12 @@ def _celula_fala(i, v, rv, vis):
     if cat in ("nao_votou", "outro", "nao_captado") or "sessão anterior" in rv or "não confirmado" in rv: return "—"
     if cat == "vista" and not vista_conferida(i, v): return "a conferir na gravação (autoria da vista não confirmada pela ata)"
     if not t: return "a conferir na gravação (sem trecho literal)" if cat in POSICAO else "—"
-    if (v["eh_relator"] or cat == "relator") and (not FALA_VOTO.search(t) or FALA_FORA.search(t)): return "—"
+    if (v["eh_relator"] or cat == "relator") and (not FALA_VOTO.search(corte(semnome(t), 80)) or FALA_FORA.search(t)): return "—"  # o que aparece no documento (80 caracteres) tem de ser fala de voto
     if t in vis: return "trecho comum à votação (mesma passagem da linha acima)"
     vis.add(t)
     lk = f' <a href="{mapa_tema.link(i["video_id"], v["ts"] or i["ts"], v["trecho_t"])}">▶ minuto</a>'
     if cat in POSICAO and v["trecho_tipo"] != "fala_no_minuto": return f"a conferir na gravação (trecho da proclamação do item, não fala dele): {TR(t)}{lk}"
+    if cat in ("acompanha", "revisor_acompanha") and v["trecho_tipo"] != "fala_no_minuto": return f"consta da proclamação do item (sem fala própria; minuto aproximado){lk}"  # o trecho da janela costuma ser a fala de quem preside, não do diretor
     return f"{TR(t)}{lk}"
 def _dep_linha(i):
     """Votos da decisão posterior (relator, voto-vista, vencidos) e outras sessões da mesma matéria, numa linha."""
@@ -533,7 +537,7 @@ for i in REL:
 if cur: GR.append(cur)
 _tit03 = "Divergência, vista, recurso e regra nova (" + ("empresa nomeada primeiro" if MODO_SETOR else "parte primeiro") + "; depois, mais recentes)"
 for g in GR:
-    S.append(d.tecnica("03 · Decisões", _tit03, "".join(_caso_html(i) for i in g), AG, "Quem só acompanhou aparece com o trecho da proclamação; o minuto desses votos é aproximado. «A conferir na gravação» = posição registrada na análise sem fala literal do próprio diretor."))
+    S.append(d.tecnica("03 · Decisões", _tit03, "".join(_caso_html(i) for i in g), AG, "Quem só acompanhou o relator aparece com o link da proclamação do item (sem fala própria); o minuto desses votos é aproximado. «A conferir na gravação» = posição registrada na análise sem fala literal do próprio diretor."))
 
 if MENC:
     _todos3 = all(NCIT(i) >= 3 for i in MENC)
@@ -549,7 +553,8 @@ for n in board:
     ac = [v for v in V if not v["eh_relator"] and v not in dv and v["categoria"] in ("acompanha", "revisor_acompanha")]
     nvv = sum(1 for i in IT if n in AUT_VISTA[i["id"]])
     if os.environ.get("DEBUG_DIV"): print("DIV", n, [(v["item_id"], v["categoria"], (v["voto"] or "")[:60], (RESV.get(v["item_id"]) or "")[:80]) for v in dv], file=sys.stderr)
-    rows.append([E(n), f"{len(V)}" + (" (n baixo)" if len(V) < 20 else ""), len(rl), len(ac), len(dv), nvv, len(V) - len(rl) - len(ac) - len(dv_nr)])
+    aus = len(relator_ausente(n))  # relator ausente, voto lido por outro: conta como relatoria e como participação
+    rows.append([E(n), f"{len(V) + aus}" + (" (n baixo)" if len(V) + aus < 20 else ""), len(rl) + aus, len(ac), len(dv), nvv, len(V) - len(rl) - len(ac) - len(dv_nr)])
 _st = sorted((datetime.date.fromisoformat(DEP[i["id"]]["data"][:10]) - datetime.date.fromisoformat(i["data"][:10])).days for i in dec_dep)
 pz = (f"<p>Dos {len(dec_dep)} itens decididos em sessão posterior, a mediana foi de <b>{statistics.median(_st):.0f} dias</b> entre a 1ª sessão em que o item entrou e a decisão (intervalo interquartil {_st[len(_st) // 4]}–{_st[3 * len(_st) // 4]} dias; n = {len(_st)}{'; indicativo' if len(_st) < 10 else ''}). Itens decididos na própria sessão ({N_SESS}) e itens ainda sem decisão ({N_PEND}) não entram no cálculo.</p>" if len(_st) >= 3
       else f"<p>{'Nenhum item' if not _st else 'Só 1 item' if len(_st) == 1 else f'Só {len(_st)} itens'} do recorte {'foi' if len(_st) <= 1 else 'foram'} decidido{'s' if len(_st) > 1 else ''} em sessão posterior; n pequeno demais para mediana.</p>")
@@ -597,7 +602,7 @@ if IT2:
              d.tabela(["Sessão", "Tema", "Interessados e assunto", "Relator", "Resultado"], [[f"{fmtd(i['data'])} · {numr(i)}", E(grupo(i)), E(intr(i)) + "<br>" + E(corte(limpa(i["assunto"]), 130)), E(nomed(i["relator"] or "—")), E(res(i, 110))] for i in list(reversed(IT2))[:7]], ["10%", "13%", "40%", "14%", "23%"]), AG,
              (f"{len(IT2)} itens no período (todos mostrados)." if len(IT2) <= 7 else f"{len(IT2)} itens no período; mostrados os 7 mais recentes.")))
     for i in [x for x in reversed(IT2) if FINAL[x["id"]] not in DF.SEM_DECISAO][:3]:
-        S.append(d.tecnica("06 · " + XT, "Decisões mais recentes e o voto de cada diretor", _caso_html(i, 220, 200), AG, "Quem só acompanhou aparece com o trecho da proclamação; o minuto desses votos é aproximado."))
+        S.append(d.tecnica("06 · " + XT, "Decisões mais recentes e o voto de cada diretor", _caso_html(i, 220, 200), AG, "Quem só acompanhou o relator aparece com o link da proclamação do item (sem fala própria); o minuto desses votos é aproximado."))
 S.append(d.fim("Dossiê feito só com fontes públicas: reuniões gravadas da diretoria, pautas, Diário Oficial e páginas oficiais da agência.", "Grupo Nery · inteligência regulatória", KIT["capa"]))
 _blocos = [("Quem decide", "Diretoria em exercício, mandato e votos no recorte"), ("Processos", "Itens por tema e ano, mais recentes primeiro"),
            ("Decisões", "Divergência, vista, recurso e regra nova" + ("" if MODO_SETOR else "; menções")), ("Como a diretoria atual vota", "Voto de cada diretor nos itens do recorte"),
