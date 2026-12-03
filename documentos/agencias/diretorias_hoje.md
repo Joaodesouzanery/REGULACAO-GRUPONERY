@@ -2,7 +2,7 @@
 
 Gerado por `pipeline/diretorias_hoje.py` a partir de `data/<ag>/mandatos.json` (com DOU onde conferido) e, para agências sem arquivo próprio, da tabela IRIS em `data/mandatos_agencias.json`. Diretor-Geral/Presidente primeiro. **Regerar sempre que um mandato mudar.**
 
-**Termina em até 6 meses:** ANA: Ana Paula Fioreze termina em 01/01/2027; ANEEL: Ludimila Lima da Silva termina em 08/01/2027; ANM: Mauro Henrique Moreira Sousa termina em 04/12/2026; ANM: Caio Mário Trivellato Seabra Filho termina em 04/12/2026; ANP: Symone Christine de Santana Araújo termina em 27/03/2027; ANTAQ: Alber Furtado de Vasconcelos Neto termina em 13/12/2026; ANTAQ: Wilson Pereira de Lima Filho termina em 18/02/2027; ANTAQ: Alexandre Palmieri Florambel termina em 18/02/2027; ANTT: Felipe Queiroz termina em 18/02/2027; ANTT: Marcelo Cardoso Fonseca termina em 20/02/2027; ANPD: Miriam Wimmer termina em 15/12/2026.
+**Termina em até 6 meses:** ANA: Ana Paula Fioreze termina em 01/01/2027; ANM: Mauro Henrique Moreira Sousa termina em 04/12/2026; ANM: Caio Mário Trivellato Seabra Filho termina em 04/12/2026; ANP: Symone Christine de Santana Araújo termina em 27/03/2027; ANTAQ: Alber Furtado de Vasconcelos Neto termina em 13/12/2026; ANTAQ: Wilson Pereira de Lima Filho termina em 18/02/2027; ANTAQ: Alexandre Palmieri Florambel termina em 18/02/2027; ANTT: Felipe Queiroz termina em 18/02/2027; ANTT: Marcelo Cardoso Fonseca termina em 20/02/2027; ANPD: Miriam Wimmer termina em 15/12/2026.
 
 ## ANA
 
@@ -47,11 +47,11 @@ Fonte: `data/aneel/mandatos.json`.
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
-| Sandoval de Araújo Feitosa Neto | Diretor-Geral | titular | 14/08/2022 | 13/08/2027 | Decreto de 18/04/2022 (DOU) |
+| Sandoval de Araújo Feitosa Neto | Diretor-Geral | titular | 15/08/2022 | 13/08/2027 | Decreto de 18/04/2022 (DOU) |
 | Agnes Maria de Aragão da Costa | Diretora | titular | 03/12/2022 | 02/12/2028 | Decreto de 18/04/2022 (DOU) |
-| Gentil Nogueira de Sá Júnior | Diretor | titular | 29/08/2025 | 24/05/2030 | Decreto de 29/08/2025 (DOU; o ato não traz a data de fim) |
+| Gentil Nogueira de Sá Júnior | Diretor | titular | 29/08/2025 | 24/05/2029 | Decreto de 29/08/2025 (DOU; o ato não traz a data de fim) |
 | Willamy Moreira Frota | Diretor | titular | 29/08/2025 | 24/05/2029 | Decreto de 29/08/2025 (DOU; o ato não traz a data de fim) |
-| Ludimila Lima da Silva | Diretora substituta (lista tríplice; superintendente SCE) | substituta | 14/08/2026 | 08/01/2027 | Portaria ANEEL 249, de 13/08/2026 (DOU 14/08/2026) |
+| Ludimila Lima da Silva | Diretora substituta (lista tríplice; superintendente SCE) | substituta | 14/08/2026 | — | Portaria ANEEL 249, de 13/08/2026 (DOU 14/08/2026) |
 | *vaga* (ex-Fernando Mosna) | Diretoria | vaga desde 13/08/2026 | — | — | substituto: Ludimila Lima da Silva (até 08/01/2027) |
 
 ## ANM

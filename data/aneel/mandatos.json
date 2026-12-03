@@ -6,7 +6,7 @@
   "situacao": "titular",
   "senado": "2022-04-06",
   "posse": "2022-08-15",
-  "inicio": "2022-08-14",
+  "inicio": "2022-08-15",
   "fim": "2027-08-13",
   "fim_legal": "2027-08-13",
   "confianca": "alta",
@@ -18,9 +18,10 @@
   "dou_conferido": "2026-11-29",
   "mandato_anterior": {
    "cargo": "Diretor",
-   "de": "2018",
-   "ate": "2022-08-13",
-   "fonte": "minibio em data/aneel/dirigentes/sandoval-feitosa.json (diretor 2018–2022); 1º voto na base em 30/05/2018; início exato e ato de nomeação de 2018 não conferidos no DOU"
+   "de": "2018-05-30",
+   "ate": "2022-05-24",
+   "fonte": "página oficial gov.br/aneel (início em 30/05/2018, término em 24/05/2022), conferida em 03/12/2026; ato de nomeação de 2018 não conferido no DOU",
+   "obs": "término segundo a página oficial; há votos dele como diretor depois disso, até o mandato de Diretor-Geral"
   }
  },
  {
@@ -39,7 +40,8 @@
   "ato_dou": "Decreto de 18/04/2022 (DOU)",
   "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187",
   "dou_conferido": "2026-11-29",
-  "fim": "2028-12-02"
+  "fim": "2028-12-02",
+  "verificar": "posse e fim do mandato a conferir no DOU (o cadastro traz 6 anos; o prazo legal é de 5)"
  },
  {
   "diretor": "Gentil Nogueira",
@@ -49,7 +51,7 @@
   "senado": "2025-08-19",
   "posse": "2025-09-16",
   "inicio": "2025-08-29",
-  "fim_legal": "2030-05-24",
+  "fim_legal": "2029-05-24",
   "confianca": "media",
   "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos) | conferido no DOU: Decreto de 29/08/2025 (DOU; o ato não traz a data de fim)",
   "fonte_url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2025/gentil-nogueira-e-willamy-frota-sao-empossados-como-diretores-da-aneel-durante-cerimonia-no-mme",
@@ -58,7 +60,7 @@
   "ato_dou": "Decreto de 29/08/2025 (DOU; o ato não traz a data de fim)",
   "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-29-de-agosto-de-2025-652030387",
   "dou_conferido": "2026-11-29",
-  "verificar": "data de fim: decreto não traz; Lei 9.986/2000 art. 6º (5 anos) — confirmar termo de posse"
+  "verificar": "data de fim: o decreto não traz; 24/05/2029 conforme a página oficial da ANEEL (gab-iv), conferida em 03/12/2026, ainda não conferida no DOU"
  },
  {
   "diretor": "Willamy Frota",
@@ -102,20 +104,19 @@
   "cargo": "Diretora substituta (lista tríplice; superintendente SCE)",
   "situacao": "substituta",
   "inicio": "2026-08-14",
-  "fim_legal": "2027-01-08",
   "confianca": "alta",
   "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos) | conferido no DOU: Portaria ANEEL 249, de 13/08/2026 (DOU 14/08/2026)",
   "fonte_url": "https://canalsolar.com.br/ludimila-silva-vaga-mosna-diretoria-aneel/",
   "ato_dou": "Portaria ANEEL 249, de 13/08/2026 (DOU 14/08/2026)",
   "ato_dou_url": "https://www.in.gov.br/web/dou/-/portaria-n-249-de-13-de-agosto-de-2026-725519096",
   "dou_conferido": "2026-11-29",
-  "fim": "2027-01-08",
   "mandato_anterior": {
    "cargo": "Diretora substituta",
    "de": "2025-01-28",
    "ate": null,
    "fonte": "1º voto na base em 28/01/2025 (vaga de diretor sem titular); ato de designação em 2025 não localizado no DOU"
-  }
+  },
+  "fim_nota": "08/01/2027 (canalsolar.com.br) não confere com a Portaria 249; prazo legal de 180 dias; não conferido no DOU"
  },
  {
   "diretor": "Ricardo Tili",

@@ -38,7 +38,7 @@ def rotulo(v): return ROTULO.get(v, v)
 # Classificação pelo campo RESULTADO do item (03/12/2026): é o campo confiável. O resumo e o voto do relator trazem palavras
 # soltas («caducidade», «rejeit», «homolog») que invertem o sentido; por isso os gráficos de desfecho dos dossiês usam só isto.
 # Rótulos factuais (descrevem o que a diretoria fez, sem juízo de ganho ou perda).
-CLASSES = [("unan", "Aprovado por unanimidade"), ("maioria", "Aprovado por maioria"), ("rejeit", "Proposta rejeitada"),
+CLASSES = [("unan", "Aprovado, sem voto divergente registrado"), ("maioria", "Aprovado por maioria"), ("rejeit", "Proposta rejeitada"),
            ("provido", "Pedido ou recurso provido (inclui em parte)"), ("negado", "Pedido ou recurso negado ou não conhecido"),
            ("prejud", "Prejudicado (perda do objeto)"), ("retirado", "Retirado de pauta"), ("adiado", "Adiado (inclui diligência)"),
            ("vista", "Vista concedida (sem decisão ainda)"), ("sem_delib", "Apresentado, sem deliberação"), ("outro", "Outro (ver cartão)")]
@@ -70,13 +70,15 @@ def classe(resultado):
     t_neg = t
     if re.match(r"(aprovad|homologad|autorizad|ratificad|retificad)", t):  # a ata aprova o item; «pedido de X não acolhido» (parênteses ou cláusula à parte) é ressalva, não o desfecho
         t_neg = re.sub(r"\([^)]*n[ãa]o acolh[^)]*\)|[;,]\s*[^;]*\bn[ãa]o acolhid[oa]s?\b[^;]*", " ", t)
+    if re.match(r"aprovad", t) and re.search(r"resolu[cç][aã]o normativa|resolu[cç][aã]o homologat|\bedital\b|portaria|norma\b", t[:140]) and not re.search(r"recurso|reconsidera|pedido d", t[:90]):
+        t_neg = re.sub(r"\([^)]*\)", " ", t_neg)  # aprovação de norma/edital: palavras entre parênteses («deferimento», «provimento») descrevem o conteúdo, não o desfecho de um pedido
     parc, neg, pos = bool(_PARC.search(t)), bool(_NEG.search(t_neg)), bool(_POS.search(t_neg))
     if parc: return "provido"
     if neg and pos: return "provido"            # parte provida, parte negada: «provido em parte»
     if neg and _SUBITENS.search(t): return "outro"  # itens A, C e D de um lado, B de outro: leia o cartão
     if neg: return "negado"
     if pos: return "provido"
-    if re.search(r"por maioria|aprovad\w+ por maioria|maioria dos|vencid[oa]|" + _VOTOS, t) and not re.search(r"un[aâ]nim", t.split("maioria")[0] if "maioria" in t else ""): return "maioria"
+    if re.search(r"por maioria|aprovad\w+ por maioria|maioria dos(?! (votantes|presentes))|vencid[oa]|" + _VOTOS, t) and not re.search(r"un[aâ]nim", t.split("maioria")[0] if "maioria" in t else ""): return "maioria"
     if re.search(r"un[aâ]nim|sem diverg|\b\d votos? a 0\b|\b\d a 0\b|^aprovad|^homolog|^ratific|^retifica", t) or (re.search(r"aprovad|homologad|autorizad", t) and not re.search(r"n[ãa]o aprovad|exceto", t)): return "unan"
     return "outro"
 
