@@ -63,13 +63,31 @@ def citada_no_debate(i, RXE):
         w = _janela(i); CITA[k] = sum(1 for m in DEB.finditer(w) if not DEB_FORA.search(w[max(0, m.start() - 120):m.end() + 120]))
     return CITA[k] >= 3
 NCIT = lambda i: CITA.get((i["id"], DEB.pattern), 0)
+_MENC_FALA = {}
+def mencao(i):
+    """Empresa em destaque nomeada na FALA durante o item (janela do item na transcrição): (n, minuto do 1º trecho, frase literal). Só com --debate-entidade."""
+    if i["id"] not in _MENC_FALA:
+        n, t0, fr = 0, None, ""
+        if DEB.pattern != "$^":
+            a = _seg(i["ts"])
+            if a is not None:
+                prox = [b for b in (_seg(r[0]) for r in c.execute("select ts from itens where reuniao_id=?", (i["reuniao_id"],))) if b is not None and b > a]
+                for t, tx in c.execute("select t, texto from trechos where video_id=? and t>=? and t<? order by t", (i["video_id"], a, min(prox) if prox else a + 3600)):
+                    for m in DEB.finditer(tx):
+                        if DEB_FORA.search(tx[max(0, m.start() - 120):m.end() + 120]): continue
+                        n += 1
+                        if t0 is None: t0, fr = t, tx[max(0, m.start() - 70):m.end() + 70].strip()
+        _MENC_FALA[i["id"]] = (n, t0, fr)
+    return _MENC_FALA[i["id"]]
 def papel_dest(i):
-    """Dossiê de setor: papel da empresa em destaque no item — «parte», «nomeada no interessado», «citada no assunto/resumo» ou None (item do setor)."""
+    """Dossiê de setor: papel da empresa em destaque no item — «parte», «nomeada no interessado», «citada no assunto/discussão/resumo» ou None (item do setor)."""
     if not globals().get("_dest"): return None
     it, a, r = i["interessado"] or "", i["assunto"] or "", i["resumo"] or ""
     if _dest.search(nucleo_int(it)): return "parte"
     if _dest.search(it): return "nomeada no campo interessado (não é parte)"
     if _dest.search(a): return "citada no assunto"
+    n = mencao(i)[0]
+    if n: return f"citada na discussão ({n} menç{'ão' if n == 1 else 'ões'} na fala)"
     if _dest.search(r): return "citada só no resumo (precedente; a parte é outra)"
     return None
 def motivo(i):
@@ -110,6 +128,7 @@ def nucleo_int(t):
     t = re.sub(r"((?:transmissoras|empresas|concession[aá]rias|geradoras|distribuidoras|agentes|recorrentes|requerentes|licitadas)[^();]{0,50})\(((?:[^()]|\([^()]*\))*)\)", r"\1, \2", t, flags=re.I)
     # sigla da própria razão social entre parênteses («Companhia Hidro Elétrica do São Francisco (Chesf)»): é a parte, não um ativo citado
     t = re.sub(r"((?:S\.?A\.?|Ltda\.?|Companhia|Centrais|El[eé]tric[ao]s?|Energia|Transmiss[aã]o|Francisco|Brasil)\s*)\(([A-Za-zÀ-ú][\w .-]{1,25})\)", r"\1 \2 ", t)
+    t = re.sub(r"(?:^|;)[^;]*\bcitad[oa]s?\s*(?=;|$)", "", t, flags=re.I)  # «…; Furnas e TMT citadas», «Amazonas GT e CEEE-GT citadas»: citadas, não são parte
     while re.search(r"\([^()]*\)", t): t = re.sub(r"\([^()]*\)", "", t)
     return sem_orgao(t)
 def filtrar(RXE, RXT, DESDE):
@@ -143,13 +162,13 @@ VOT = {i["id"]: list(c.execute("select * from votos where item_id=? order by eh_
 CL = {i["id"]: DF.classe(i["resultado"]) for i in IT + IT2}  # classe do resultado na PRÓPRIA sessão (só o campo resultado: o resumo e o voto do relator trazem palavras soltas que invertem o sentido)
 pend = lambda i: CL[i["id"]] in DF.SEM_DECISAO  # vista, retirada, adiamento («sem maioria», «mantido em pauta») e «sem deliberação» NÃO são decisão
 RESV = {i["id"]: i["resultado"] or "" for i in IT + IT2}
-ALL = list(c.execute("select i.id, i.processo, i.assunto, i.interessado, i.resultado, i.relator_texto, r.data from itens i join reunioes r on r.id=i.reuniao_id where r.data>=? order by r.data, i.id", (DESDE,)))
+ALL = list(c.execute("select i.id, i.item, i.processo, i.assunto, i.interessado, i.resultado, i.relator_texto, r.data from itens i join reunioes r on r.id=i.reuniao_id where r.data>=? order by r.data, i.id", (DESDE,)))
 def depois(i):
     """Decisão posterior da MESMA matéria (mesmo processo com dígito verificador ou mesmo nº de REH/CP/AP/AI/PA/Despacho); nunca outro assunto
     só porque as palavras se parecem. Procura em todas as sessões posteriores; vale a primeira que decidiu."""
     if not pend(i): return None
     ii = RG.ids_materia(i["assunto"])
-    cand = [j for j in ALL if j["data"][:10] > i["data"][:10] and DF.eh_decisao(j["resultado"]) and RG.mesma_materia(i, j)]
+    cand = [j for j in ALL if j["data"][:10] > i["data"][:10] and str(j["item"]).lower() != "bloco" and DF.eh_decisao(j["resultado"]) and RG.mesma_materia(i, j)]  # «Itens do bloco 9 a 57» agrega dezenas de matérias: não é a decisão de nenhuma
     return min(cand, key=lambda j: (j["data"][:10], -len(ii & RG.ids_materia(j["assunto"])), j["id"])) if cand else None
 DEP = {i["id"]: depois(i) for i in IT + IT2}
 def _funde(lst):
@@ -199,12 +218,20 @@ def vista_conferida(i, v):
     o autor fica «não identificado na gravação» e a vista não é contada para nenhum diretor."""
     nm = [w for w in v["diretor"].split() if len(w) > 3]
     return any(re.search(w, i["resultado"] or "", re.I) for w in nm)
+_NM = r"[A-ZÁÉÍÓÚÂÊÔ][\wÀ-ú]+(?: (?:d[aeo]s? )?[A-ZÁÉÍÓÚÂÊÔ][\wÀ-ú]+)*"
+def vista_no_assunto(i):
+    """Autores de vista nomeados no próprio assunto («retorno de vista de Pietro Mendes e Symone Araújo», «após pedido de vista de …»)."""
+    out = set()
+    for m in re.finditer(rf"(?:retorno de vista|pedido de vista|vista)\s+(?:de|do|da|dos)\s+({_NM}(?:,? e {_NM})*)", i["assunto"] or ""):
+        for p_ in re.split(r",? e |, ", m.group(1)):
+            n = _canon(p_); n and out.add(n)
+    return out
 def pediu_vista(i):
     """Diretores com autoria de vista CONFIRMADA no caso: voto «vista» conferido (ata ou fala com o nome) ou autor do voto-vista. Vista sem autor identificado não é de ninguém."""
     out = {v["diretor"] for v in VOT[i["id"]] if v["categoria"] == "vista" and "identific" not in v["diretor"] and vista_conferida(i, v)}
-    return out | autores_vv(i)
+    return out | autores_vv(i) | vista_no_assunto(i)
 AUT_VISTA = {i["id"]: pediu_vista(i) for i in IT + IT2}
-_tem_vista = lambda i: bool(CL[i["id"]] == "vista" or any(v["categoria"] == "vista" for v in VOT[i["id"]]) or re.search(r"pedido de vista|vista (concedida|solicitada)|prazo de vista|(?<!voto-)(?<!voto )\bvistas? (de|do|da) ", i["resultado"] or "", re.I) or AUT_VISTA[i["id"]])
+_tem_vista = lambda i: bool(CL[i["id"]] == "vista" or any(v["categoria"] == "vista" for v in VOT[i["id"]]) or re.search(r"pedido de vista|vista (concedida|solicitada)|prazo de vista|(?<!voto-)(?<!voto )\bvistas? (de|do|da) ", i["resultado"] or "", re.I) or re.search(r"retorno de vista|ap[óo]s pedido de vista", i["assunto"] or "", re.I) or AUT_VISTA[i["id"]])
 def votos_dir(nome):
     """Votos do diretor no recorte: itens da sessão + a decisão em sessão posterior (vencido/divergência no julgamento final conta);
     relatoria de item retirado de pauta não é decisão e não conta (docs/erros_documentos.md)."""
@@ -214,12 +241,12 @@ def votos_dir(nome):
         for v in VOT[i["id"]]:
             if v["diretor"] != nome: continue
             if re.match(r"\s*retirad", i["resultado"] or "", re.I) and v["categoria"] in ("relator", "outro", "nao_votou"): continue
-            out.append(v); _vis.add(v["id"]); _sess_div = _sess_div or v["categoria"] in ("vencido", "diverge", "revisor_diverge")
+            out.append(v); _vis.add(v["id"]); _sess_div = _sess_div or _div_regra(v)  # vencido, divergência, relator vencido ou voto-vista vencido na 1ª sessão
         j = DEP[i["id"]]
         if j:  # mesmo caso: a divergência na 1ª sessão e o «vencido» no julgamento final contam uma vez só; a mesma decisão posterior não conta duas vezes
             for v in VOT[j["id"]]:
                 if v["diretor"] != nome or v["id"] in _vis or v["categoria"] in ("relator", "acompanha", "revisor_acompanha"): continue
-                if _sess_div and v["categoria"] in ("vencido", "diverge", "revisor_diverge"): continue
+                if _sess_div and _div_regra(v): continue
                 out.append(v); _vis.add(v["id"])
     return out
 def _vv_vence(r):
@@ -277,7 +304,7 @@ GRUPOS = [("Operação do sistema, perturbações e resposta da demanda", r"pert
           ("Recursos, penalidades e fiscalização", r"recurso|multa|auto de infra|penalid|fiscaliza")]
 SETOR = arg("--setor", "transmissão")
 _dest = re.compile(arg("--destaque"), re.I) if arg("--destaque") else None
-_dl = [i for i in IT if _dest and _dest.search(f"{i['interessado']} {i['assunto']} {i['resumo']}")]
+_dl = [i for i in IT if _dest and papel_dest(i)]
 DEST_TXT = (f"<b>{arg('--destaque-nome', 'A entidade em destaque')}</b> aparece nominalmente em {len(_dl)} desses itens" + (" (" + ", ".join(fmtd(i['data']) for i in sorted(_dl, key=lambda x: x['data'], reverse=True)[:4]) + ")" if _dl else "") + "; nos demais, o item é do setor (outras distribuidoras ou regra geral). ") if _dest else ""
 if arg("--grupos"): GRUPOS = [tuple(x) for x in json.load(open(arg("--grupos")))]
 OUTROS = f"Outros temas de {SETOR}"
@@ -317,6 +344,7 @@ ini_base = c.execute("select min(data) from reunioes where data>=?", (DESDE,)).f
 mm_aaaa = lambda s: f"{str(s)[5:7]}/{str(s)[:4]}"
 DESDE_TXT = mm_aaaa(ini_base)
 _n_pend_v = sum(1 for i in vist if FINAL[i["id"]] in DF.SEM_DECISAO)
+_n_ret = sum(1 for i in vist if re.search(r"retorno de vista|ap[óo]s pedido de vista", i["assunto"] or "", re.I) and CL[i["id"]] != "vista" and not any(v["categoria"] == "vista" for v in VOT[i["id"]]))
 S = [d.capa(KIT["capa"], "50% 55%", f"Dossiê completo · {d.NOME_AG.get(AG, AG.upper())}", TIT, arg("--subtitulo", "Diretoria, processos e decisões que afetam a entidade"),
             f"Reuniões públicas da diretoria de {DESDE_TXT} a {fmtd(ult)}. Só fontes públicas.",
             [(len(IT), (f"itens de {SETOR} desde {DESDE_TXT}" + (" (n pequeno)" if len(IT) < 40 else "")) if MODO_SETOR else "itens no tema desde " + DESDE_TXT),
@@ -395,7 +423,7 @@ NOME_EMP = arg("--destaque-nome", "a empresa"); NOME_L = re.sub(r"^(A|O) ", lamb
 _n_cit = sum(1 for i in IT if i.get("_cit")); _n_parte = len(IT) - _n_cit
 _cf = collections.Counter(FINAL.values())
 _barras = d.barras([(DF.ROT_CLASSE[k], n, "") for k, n in _cf.most_common()]).replace('<div class="br">', '<div class="br" style="grid-template-columns:3.1in 1fr .4in 0;margin:2px 0">')  # rótulos longos: coluna larga
-_vtxt = (f"{len(vist)} item teve pedido de vista" if len(vist) == 1 else f"{len(vist)} itens tiveram pedido de vista") + (f" ({_n_pend_v} ainda sem decisão)" if _n_pend_v else " (todos já decididos)") + "."
+_vtxt = (f"{len(vist)} item teve pedido de vista" if len(vist) == 1 else f"{len(vist)} itens tiveram pedido de vista") + (f" ({_n_pend_v} ainda sem decisão)" if _n_pend_v else " (todos já decididos)") + (f"; {_n_ret} deles são retorno de vista, e o pedido original foi feito em sessão fora da base (sem legenda)" if _n_ret else "") + "."
 _pref = f"{len(IT)} itens do setor ({E(SETOR)}) desde {DESDE_TXT}" if MODO_SETOR else f"{len(IT)} itens desde {DESDE_TXT} citam a entidade em tema de {E(SETOR)}"
 _recorte_padrao = ("O recorte é o setor inteiro no tema do foco; a empresa em destaque é mostrada à parte." if MODO_SETOR
                    else "O recorte é transmissão (linhas, subestações, RAP, CUST/MUST, parcela variável); geração, distribuição e comercialização não entram.")
@@ -411,8 +439,8 @@ S.append(d.tecnica("02 · Processos", f"Itens de {SETOR} mais recentes (últimos
 if _dest and _dl:
     _dls = sorted(_dl, key=lambda x: (x["data"], x["id"]), reverse=True)
     S.append(d.tecnica("02 · Processos", f"Onde {NOME_L} é nomeada nos itens do setor ({len(_dl)} itens; {min(len(_dls), 8)} mais recentes)",
-             d.tabela(["Sessão", "Como aparece", "Assunto", "Resultado"], [[f"{fmtd(i['data'])} · {numr(i)}", E(papel_dest(i) or "—"), E(corte(limpa(i["assunto"]), 170)), E(res(i, 160))] for i in _dls[:8]], ["13%", "22%", "38%", "27%"]), AG,
-             "«Parte» = nomeada no núcleo do campo interessado; «nomeada no campo interessado» = consta da lista mas não é a parte principal; «citada no assunto/resumo» = aparece no texto (precedente ou comparação)."))
+             d.tabela(["Sessão", "Como aparece", "Assunto", "Resultado"], [[f"{fmtd(i['data'])} · {numr(i)}", E(papel_dest(i) or "—") + (f'<br><i>«{E(corte(mencao(i)[2], 120))}»</i> <a href="{mapa_tema.link(i["video_id"], i["ts"], mencao(i)[1])}">▶ minuto</a>' if mencao(i)[0] and "discussão" in (papel_dest(i) or "") else ""), E(corte(limpa(i["assunto"]), 170)), E(res(i, 160))] for i in _dls[:8]], ["13%", "22%", "38%", "27%"]), AG,
+             "«Parte» = nomeada no núcleo do campo interessado; «nomeada no campo interessado» = consta da lista mas não é a parte principal; «citada no assunto/resumo» = aparece no texto (precedente ou comparação); «citada na discussão» = nomeada na fala durante o item (frase literal e link no minuto)."))
 
 # 3. decisões relevantes (divergência, vista, recurso, regra) com votos
 _FIMM = {}
@@ -545,7 +573,7 @@ semtx = sorted(((x.get("data") or _data_titulo(x) or "9999-" + x.get("titulo", "
 ult_txt = c.execute("select max(data) from reunioes").fetchone()[0]
 antigas = [x for x in semtx if not str(x[0]).startswith("9999") and str(x[0]) < ult_txt[:4]]
 semtx = [x for x in semtx if x not in antigas]
-_ent_txt = ("O recorte do setor é definido pelo foco (ex.: GLP) no assunto, interessado ou resumo de cada item; a empresa em destaque é localizada pelo nome nesses mesmos campos. " if MODO_SETOR
+_ent_txt = ("O recorte do setor é definido pelo foco (ex.: GLP) no assunto, interessado ou resumo de cada item; a empresa em destaque é localizada pelo nome nesses campos e na fala durante o item (transcrição). " if MODO_SETOR
             else "A entidade é localizada tanto como interessada quanto quando é citada na discussão do item (relator, área técnica ou sustentação). ")
 cob = (f"<p><b>Atualizado até a reunião de {fmtd(ult_txt)}.</b> Desde {DESDE[:4]}, {c.execute('select count(distinct substr(data,1,10)) from reunioes where data>=?', (DESDE,)).fetchone()[0]} reuniões de diretoria (sessões distintas; partes da mesma reunião contadas uma vez) foram lidas item a item; itens repetidos na mesma sessão (mesma data e item ou processo) são contados uma vez. "
        + _ent_txt

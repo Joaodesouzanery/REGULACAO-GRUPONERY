@@ -38,7 +38,7 @@ def rotulo(v): return ROTULO.get(v, v)
 # Classificação pelo campo RESULTADO do item (03/12/2026): é o campo confiável. O resumo e o voto do relator trazem palavras
 # soltas («caducidade», «rejeit», «homolog») que invertem o sentido; por isso os gráficos de desfecho dos dossiês usam só isto.
 # Rótulos factuais (descrevem o que a diretoria fez, sem juízo de ganho ou perda).
-CLASSES = [("unan", "Aprovado por unanimidade"), ("maioria", "Aprovado por maioria"),
+CLASSES = [("unan", "Aprovado por unanimidade"), ("maioria", "Aprovado por maioria"), ("rejeit", "Proposta rejeitada"),
            ("provido", "Pedido ou recurso provido (inclui em parte)"), ("negado", "Pedido ou recurso negado ou não conhecido"),
            ("prejud", "Prejudicado (perda do objeto)"), ("retirado", "Retirado de pauta"), ("adiado", "Adiado (inclui diligência)"),
            ("vista", "Vista concedida (sem decisão ainda)"), ("sem_delib", "Apresentado, sem deliberação"), ("outro", "Outro (ver cartão)")]
@@ -47,7 +47,7 @@ SEM_DECISAO = {"retirado", "adiado", "vista", "sem_delib"}  # não são decisão
 _DECISAO_PALAVRA = r"aprovad|provid|negad|indefer|deferid|un[aâ]nim|acolh|conhecid|nega provimento|negar provimento|\d votos? a \d"
 _PARC = re.compile(r"parcial(mente)?\s+(provimento|provid|deferi|acolh)|(provimento|deferimento|acolhimento)\s+parcial|(provid|deferid|acolhid)[oa]s?\s+(em parte|parcialmente)|dar parcial|em parcial provimento|conhecid[oa] em parte", re.I)
 _NEG = re.compile(r"neg(a|ado|ou|ar)\w* provimento|n[ãa]o provid|n[ãa]o provimento|n[ãa]o dar provimento|desprovid|desprovimento|improvid|n[ãa]o conhec|indefer|\bnegad[oa]s?\b|n[ãa]o acolh|mantid[ao]s? (a |o )?(multa|penalidade|decis|san[cç]|indeferimento)|conhecido e negado", re.I)
-_POS = re.compile(r"(?<!n[ãa]o )(?<!des)(?<!im)\bprovid[oa]s?\b|\bd(ar|ou|á|ado)\s+provimento|(?<!negar )(?<!negado )(?<!nega )(?<!negou )provimento ao (recurso|pedido)|(?<!in)\bdefer(ido|ida|imento|ir)\b|\bacolh(ido|ida|er|e)\b", re.I)
+_POS = re.compile(r"(?<!n[ãa]o )(?<!des)(?<!im)\bprovid[oa]s?\b|\bd(ar|ou|á|ado)\s+provimento|(?<!negar )(?<!negado )(?<!nega )(?<!negou )provimento ao (recurso|pedido)|(?<!in)(?<!n[ãa]o )\bdefer(ido|ida|imento|ir)\b|(?<!n[ãa]o )\bacolh(ido|ida|er|e)\b", re.I)
 _SUBITENS = re.compile(r"\bitens? [A-D]\b(?:,| e )", re.I)
 _VOTOS = r"votos? a [1-9]\b|\b[2-9]\s?x\s?[1-9]\b|\([2-9] a [1-9]\)|por [2-9] a [1-9]\b|formalmente [2-9] a [1-9]"
 
@@ -62,11 +62,15 @@ def classe(resultado):
     _vista0 = r"(pendente:?\s*)?(pedido de vista|pedidos de vista|novo pedido de vista|vistas? (concedid|solicitad|de |do |da )|prazo de vista|posterga|deferid[ao] a prorroga|prorroga|mais \w+ sess[oõ]es concedidas)"
     if re.match(r"(pendente:?\s*)?(adiad|mantid[oa] em pauta|sem maioria|sobrestad|convertid)", t): return "adiado"
     if re.match(_vista0, t): return "vista"
-    if re.match(r"(pendente:?\s*)?suspens", t) or (not decide and re.search(r"adiad|sem maioria|mantid[oa] em pauta|manter em pauta|convertid[oa] em dilig|dilig[eê]ncia", t)): return "adiado"
+    if re.match(r"(pendente:?\s*)?suspens", t) or (re.match(r"julgamento suspens", t) and not re.search(r"vista", t)) or (not decide and re.search(r"adiad|sem maioria|mantid[oa] em pauta|manter em pauta|convertid[oa] em dilig|dilig[eê]ncia", t)): return "adiado"
     if not decide and re.search(r"(?<!voto-)(?<!voto )\bvistas?\b", t): return "vista"
     if re.search(r"retirad[oa] de pauta", t) and not decide: return "retirado"
     if re.match(r"(apresentad|expos|exposi|ci[eê]ncia|informes?\b|n[ãa]o conclu|sess[ãa]o suspensa|sem delibera|sem resultado|n[ãa]o deliberad|empat|permanece empatado|n[ãa]o transmitido|delibera[cç][ãa]o n[ãa]o identificada)", t) or re.search(r"\bsem (delibera[cç][ãa]o|vota[cç][ãa]o)\b", t) and not re.search(r"aprovad|provid|negad|indefer|deferid", t): return "sem_delib"
-    parc, neg, pos = bool(_PARC.search(t)), bool(_NEG.search(t)), bool(_POS.search(t))
+    if re.search(r"\bpropost\w+[^;]{0,60}rejeitad|rejeitad[oa]s? por \d votos? a \d", t): return "rejeit"  # a proposta (em geral do relator) perdeu por N a M
+    t_neg = t
+    if re.match(r"(aprovad|homologad|autorizad|ratificad|retificad)", t):  # a ata aprova o item; «pedido de X não acolhido» (parênteses ou cláusula à parte) é ressalva, não o desfecho
+        t_neg = re.sub(r"\([^)]*n[ãa]o acolh[^)]*\)|[;,]\s*[^;]*\bn[ãa]o acolhid[oa]s?\b[^;]*", " ", t)
+    parc, neg, pos = bool(_PARC.search(t)), bool(_NEG.search(t_neg)), bool(_POS.search(t_neg))
     if parc: return "provido"
     if neg and pos: return "provido"            # parte provida, parte negada: «provido em parte»
     if neg and _SUBITENS.search(t): return "outro"  # itens A, C e D de um lado, B de outro: leia o cartão

@@ -61,10 +61,18 @@ def _regs(t):
     return {(m.group(1), m.group(2)) for m in re.finditer(r"Resolu[cç][aã]o (?:ANP )?(?:n[ºo.]* )?(\d{1,4})/(\d{4})", t or "")}
 
 
+def _proc_distante(i, j):
+    """Processos do mesmo ano com ≥ 4 dígitos diferentes (de 6): outro processo. A legenda troca 1–3 dígitos (000249 × 002429); 001719 × 003353 é outro caso que só cita a mesma consulta."""
+    a, b = proc_partes(i["processo"]), proc_partes(j["processo"])
+    if not a or not b or a[0][-4:] != b[0][-4:]: return False
+    x, y = a[0][6:12].replace(".", ""), b[0][6:12].replace(".", "")
+    return len(x) == len(y) == 6 and sum(1 for p, q in zip(x, y) if p != q) >= 4
+
+
 def mesma_materia(i, j):
     """i = item de origem (vista/retirada); j = candidato posterior. Verdadeiro só se for a mesma matéria."""
     ii, jj = ids_materia(f"{i['assunto']} {i['processo']}"), ids_materia(f"{j['assunto']} {j['processo']}")  # na ANP a «Proposta de Ação nnn/aaaa» vem no campo processo
-    if ii and jj and _liga(ii, jj): return True
+    if ii and jj and _liga(ii, jj): return not _proc_distante(i, j)
     if _regs(i["assunto"]) & _regs(j["assunto"]):  # revisão/consulta da mesma «Resolução ANP n/aaaa» (sem processo na legenda): exige também texto parecido
         A, B = _tok(i["assunto"]), _tok(j["assunto"])
         if A | B and len(A & B) / len(A | B) >= 0.25: return True
