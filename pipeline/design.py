@@ -348,13 +348,15 @@ def densidade(html_path, estrito=False):
           f"await p.goto('file://{os.path.abspath(html_path)}');"
           "const r=await p.evaluate(()=>[...document.querySelectorAll('.pg')].map((g,k)=>{if(/capa|sum|div|fim/.test(g.className.replace('pg','')))return null;"
           "const t=g.getBoundingClientRect();let m=t.top;g.querySelectorAll('*').forEach(e=>{if(e.closest('.trod,.pag,.rod,.wm'))return;const q=e.getBoundingClientRect();if(q.height>0&&q.width>0)m=Math.max(m,q.bottom)});"
-          "return [k+1,(t.bottom-m)/96]}).filter(Boolean));console.log(JSON.stringify(r));await b.close();})();")
+          "const tb=g.querySelector('.tb'),tr=g.querySelector('.trod');let ov=-9;if(tb&&tr){let mb=0;tb.querySelectorAll('*').forEach(e=>{const q=e.getBoundingClientRect();if(q.height>0&&q.width>0)mb=Math.max(mb,q.bottom)});ov=(mb-tr.getBoundingClientRect().top)/96}"
+          "return [k+1,(t.bottom-m)/96,ov]}).filter(Boolean));console.log(JSON.stringify(r));await b.close();})();")
     r = subprocess.run(["node", "-e", js], capture_output=True, text=True, cwd="/tmp")
     try: res = json.loads(r.stdout.strip().splitlines()[-1])
     except Exception: return []
-    ruins = [(k, v) for k, v in res if v > LIMITE_VAZIO]
-    for k, v in res:
+    ruins = [(k, v) for k, v, _o in res if v > LIMITE_VAZIO]
+    for k, v, o in res:
         if v < 0.05: print(f"AVISO estouro: página {k} com conteúdo passando do pé ({v:.2f} pol); reduza ou divida.")
+        if o > 0.02: print(f"AVISO estouro: página {k} com o corpo sobre a nota de rodapé ({o:.2f} pol); reduza ou divida.")
     for k, v in ruins: print(f"AVISO densidade: página {k} com {v:.1f} pol vazias no pé (limite {LIMITE_VAZIO}); preencha com falas, votos ou precedentes (skill pagina-cheia).")
     if estrito and ruins: raise SystemExit("densidade abaixo do padrão")
     return ruins
