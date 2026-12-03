@@ -29,6 +29,7 @@ def _texto(t):
     return t
 
 _EX = None
+EX_ANOS = {}  # opt-in do gerador: {nome: "AAAA–AAAA"}; preenchido, o rótulo vira «ex-diretor, AAAA–AAAA» (dossie_entidade.py; cada página é lida sozinha)
 def _ex_diretores():
     """{nome curto: 'ex-diretor(a)'} para quem tem todos os mandatos encerrados (data/**/mandatos.json)."""
     global _EX
@@ -49,10 +50,12 @@ def _ex_diretores():
     return _EX
 
 def marca_ex(t):
-    """Todo ex-diretor citado no texto visível leva «(ex-diretor)» (regra do pacote: não confundir com quem está no cargo)."""
+    """Todo ex-diretor citado no texto visível leva «(ex-diretor)» (regra do pacote: não confundir com quem está no cargo);
+    com EX_ANOS preenchido pelo gerador, «(ex-diretor, AAAA–AAAA)». Nomes já marcados não são marcados de novo."""
     for n, r in _ex_diretores().items():
         if n in t:
-            t = re.sub(re.escape(n) + r"(?![\w ]*\(ex-)(?!\s*\(ex-)", n + f" ({r})", t)
+            rot = f"{r}, {EX_ANOS[n]}" if n in EX_ANOS else r
+            t = re.sub(re.escape(n) + r"(?![\w ]*\(ex-)(?!\s*\(ex-)", n + f" ({rot})", t)
     return t
 
 _SUB = None

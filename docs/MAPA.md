@@ -51,6 +51,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `documentos_agencia.py` | Documento público da AGÊNCIA (não de empresa): panorama da diretoria, decisões, temas, prazos, relatorias, mandatos/vacância e transparência. Vai para documentos/agencias/<ag>/panorama_<ag>.pdf (pode… |
 | `dossie_ativo.py` | Dossiê de um ATIVO (terminal, arrendamento, concessão): todas as deliberações da diretoria sobre ele, empresas afetadas e voto de cada diretor. Uso: python3 pipeline/dossie_ativo.py <ag> "<regex do… |
 | `dossie_entidade.py` | Dossiê de uma ENTIDADE/EMPRESA num tema da agência (ex.: ONS em transmissão na ANEEL), para prospecção completa (não demo). Uso: python3 pipeline/dossie_entidade.py <ag> "<regex entidade>" "<regex… |
+| `dossie_regras.py` | Regras puras (sem argv, sem banco) do dossie_entidade.py — testáveis à parte. Nasceram da conferência de 03/12/2026 (docs/erros_documentos.md, tipos 39–60): - ids_materia(): números de REH / CP / AP… |
 | `dossies_prospeccao.sh` | — |
 | `faltantes.py` | O que falta coletar/analisar em TODOS os canais: por agência, tipo e ano — no canal / com texto / analisado — e a lista dos vídeos de diretoria sem texto. Uso: python3 pipeline/faltantes.py →… |
 | `guias_documentos.py` | Gera os guias organizados de cada documento e de cada etapa da jornada do cliente: documentos/jornada/<NN_etapa>.md e documentos/pacote/<documento>.md (+ README de cada pasta). Fonte única: as… |

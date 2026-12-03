@@ -15,7 +15,13 @@
   "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026",
   "ato_dou": "Decreto de 18/04/2022 (DOU)",
   "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187",
-  "dou_conferido": "2026-11-29"
+  "dou_conferido": "2026-11-29",
+  "mandato_anterior": {
+   "cargo": "Diretor",
+   "de": "2018",
+   "ate": "2022-08-13",
+   "fonte": "minibio em data/aneel/dirigentes/sandoval-feitosa.json (diretor 2018–2022); 1º voto na base em 30/05/2018; início exato e ato de nomeação de 2018 não conferidos no DOU"
+  }
  },
  {
   "diretor": "Agnes da Costa",
@@ -103,7 +109,13 @@
   "ato_dou": "Portaria ANEEL 249, de 13/08/2026 (DOU 14/08/2026)",
   "ato_dou_url": "https://www.in.gov.br/web/dou/-/portaria-n-249-de-13-de-agosto-de-2026-725519096",
   "dou_conferido": "2026-11-29",
-  "fim": "2027-01-08"
+  "fim": "2027-01-08",
+  "mandato_anterior": {
+   "cargo": "Diretora substituta",
+   "de": "2025-01-28",
+   "ate": null,
+   "fonte": "1º voto na base em 28/01/2025 (vaga de diretor sem titular); ato de designação em 2025 não localizado no DOU"
+  }
  },
  {
   "diretor": "Ricardo Tili",
