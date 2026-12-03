@@ -84,3 +84,10 @@ Regra geral: nenhum documento sai sem `checar_documento.py` (exit 0) + `conferen
 | 54 | Precedente em dobro (vista + decisão) e lista passando do rodapé | CP 13/2020 em 08/09/2021 e 18/01/2022; 6º precedente sobre o rodapé | sem dedup por processo | `alerta_pauta.py`: 1 por processo/assunto, máx. 5; «relatora/ex-diretora» pelo cargo; sem «voto original vencido» inventado | **conferente-final** |
 | 55 | Processos fundidos pelo «20» do ano | 000745/2019 com o assunto do 007490/2019 | comparação `[-6:-4]` dos dígitos | `monitoramento.py` compara «/AAAA-DV» do nº original | **conferente-recorte** |
 | 56 | Prazo de processo com 1 sessão comparado à mediana de ≥ 2 sessões | 925 dias «acima do normal» | bases diferentes | `radar.py`: «desde a única sessão gravada, em aberto» e «não comparável»; nº «da legenda»; vaga com interino e fonte | **conferente-final** |
+
+## Erros novos (03/12/2026)
+34. **«Empresa é parte» em item do setor.** No dossiê da Copa Energia, itens de distribuidoras de GLP saíram com «(Copa Energia é parte)». Regra: em dossiê de setor, `--destaque` define quando a empresa é nomeada; senão «item do setor». (corrigido em `dossie_entidade.py`)
+35. **Nome do diretor diferente entre mandatos e análises** (ANP: «Artur Watt» em `mandatos.json` × «Artur Neto» nas análises) → «Mandato: a, ; fim não confirmado» e Diretor-Geral fora do lugar. Regra: `diretor` em `mandatos.json` = nome usado nas análises; nome oficial em `nome_completo`. Verificar antes de gerar documento de agência nova.
+36. **Fonte pequena demais** (texto 10,6 pt, tabelas 9,2 pt). Regra: texto 12 pt, tabelas 10,5 pt, citações 11 pt, rodapé ≥ 9 pt (`design.py`).
+37. **Rótulos de desfecho que sugerem ganho/perda** («favorável», «neutro»). Regra: usar `desfecho.rotulo()` («Provido ou deferido», «Negado ou indeferido», «Provido em parte», «Sem decisão ainda», «Aprovado (norma ou ato)»).
+38. **Fotos dos diretores espalhadas** por várias páginas. Regra: uma página «Quem decide» (`design.quem_decide`).

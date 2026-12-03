@@ -6,6 +6,8 @@ data/regulacao.db.gz
 
 # dados de clientes da consultoria (nunca versionar)
 clientes/
+!docs/marca/clientes/
+!docs/referencias/
 data/anm/regulacao.db
 data/anm/atas/pdf/
 data/regulacao.db

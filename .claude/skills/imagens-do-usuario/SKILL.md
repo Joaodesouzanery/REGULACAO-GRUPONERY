@@ -1,0 +1,13 @@
+---
+name: imagens-do-usuario
+description: Toda imagem que o usuário manda no chat (logo, foto de rosto oficial, referência de design) vai para o GitHub na hora, no formato original, com uma cópia sem fundo (pipeline/tirar_fundo.py). Use sempre que chegar imagem no chat, antes de gerar qualquer documento que a use.
+---
+# Imagens do usuário → repositório (regra permanente, 03/12/2026)
+
+1. A imagem recebida está em disco: `/tmp/claude-0/.../images/NN.ext` (o caminho aparece no texto da mensagem). **Não peça para o usuário salvar.**
+2. Copie **no formato original, sem recomprimir**: logos em `docs/marca/clientes/<slug>.<ext>`; referências de design em `docs/referencias/<slug>.<ext>`.
+3. **Tire o fundo sempre:** `python3 pipeline/tirar_fundo.py docs/marca/clientes/<slug>.<ext>` gera `<slug>_semfundo.png` (transparente, recorte justo). Confira visualmente sobre fundo escuro e claro. Os geradores usam a `_semfundo.png`; na capa o logo escuro entra na caixa branca (`.lcli`).
+4. Só serve para fundo liso. Foto de pessoa com fundo complexo: avise e peça imagem melhor. Nunca desenhe logo em texto.
+5. **Privacidade (repo público):** sobem apenas logos, retratos oficiais e referências de design. Captura de tela do Mac, terminal ou relatório de cliente **não sobe** (fica fora do git; ver `.gitignore`).
+6. Duas imagens idênticas (`cmp`) → versione uma só.
+7. Commit com `git add docs/marca docs/referencias`; push no branch de trabalho.

@@ -51,6 +51,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `documentos_agencia.py` | Documento público da AGÊNCIA (não de empresa): panorama da diretoria, decisões, temas, prazos, relatorias, mandatos/vacância e transparência. Vai para documentos/agencias/<ag>/panorama_<ag>.pdf (pode… |
 | `dossie_ativo.py` | Dossiê de um ATIVO (terminal, arrendamento, concessão): todas as deliberações da diretoria sobre ele, empresas afetadas e voto de cada diretor. Uso: python3 pipeline/dossie_ativo.py <ag> "<regex do… |
 | `dossie_entidade.py` | Dossiê de uma ENTIDADE/EMPRESA num tema da agência (ex.: ONS em transmissão na ANEEL), para prospecção completa (não demo). Uso: python3 pipeline/dossie_entidade.py <ag> "<regex entidade>" "<regex… |
+| `dossies_prospeccao.sh` | — |
 | `faltantes.py` | O que falta coletar/analisar em TODOS os canais: por agência, tipo e ano — no canal / com texto / analisado — e a lista dos vídeos de diretoria sem texto. Uso: python3 pipeline/faltantes.py →… |
 | `guias_documentos.py` | Gera os guias organizados de cada documento e de cada etapa da jornada do cliente: documentos/jornada/<NN_etapa>.md e documentos/pacote/<documento>.md (+ README de cada pasta). Fonte única: as… |
 | `indexar_leis.py` | Indexa docs/leis/**/*.md em data/leis.db (tabela leis + FTS5 leis_fts), quebrando por artigo. Cabeçalho esperado no .md: linhas «# <nome>» e «URL: <url>». Artigos começam com «Art. N». Uso: python3… |
@@ -102,6 +103,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `similares.py` | Casos semelhantes (Proposta 2, bloco 7): os N itens da base mais parecidos com um texto (assunto de pauta, resumo de processo), por busca textual ponderada (FTS5/bm25) + bônus por tema e empresa.… |
 | `split.py` | — |
 | `temas_mes.py` | Documento «Temas mais votados do mês» de uma agência (doc 2 do pacote demo/Ouro): ranking de temas decididos no mês, votos e divergências por tema, e o item mais recente de cada tema com relator,… |
+| `tirar_fundo.py` | Tira o fundo de logos/imagens (fundo uniforme, em geral branco) e grava <nome>_semfundo.png transparente, recortado justo. Uso: python3 pipeline/tirar_fundo.py docs/marca/clientes/copa-energia.jpg… |
 | `transparencia.py` | Quadro comparativo de transparência e facilidade das agências (skill transparencia-agencias). Lê data/<ag>/transparencia.json (notas do agente auditor-transparencia) + números da base e escreve… |
 | `triagem_eventos.py` | Triagem de eventos (audiências, workshops, participativas) por prioridade de análise (skill triagem-eventos). alta = audiência/consulta pública, tomada de subsídios, esclarecimento de leilão, revisão… |
 | `vacancias.py` | Estatísticas de vacância de cadeira titular a partir de data/vacancias.json. Uso: python3 pipeline/vacancias.py [agencia] Gera agencias/<agencia>/mandatos/{README.md,vacancias.csv}. |
@@ -137,9 +139,11 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | **dados-do-cliente** | Como receber, usar, proteger e apagar dados de processos que o cliente informa (e-mail/planilha → clientes/<x>/<pasta>/processos.json com fonte e sigiloso; raio-X; eliminação no término). Use ao… |
 | **demo-agencia** | Demo de uma AGÊNCIA (não de empresa) para abordagem setorial e associações — diretoria atual com mandatos, temas mais decididos, prazos, retiradas por relator e 3 falas no minuto, só dado público… |
 | **demo-prospect** | Gera o demo de prospecção (4 páginas, só dado público) para uma empresa-alvo com pipeline/demo_empresa.py e a mensagem de LinkedIn que o acompanha. Use quando pedir «demo para a empresa X», «material… |
+| **entrega-em-rodadas** | Roteiro de conferência de documentos em até 3–4 rodadas PEQUENAS (não uma rodada gigante e não 6): R1 teste grátis + 3 conferentes; R2 correção nos geradores + reconferência só dos graves; R3… |
 | **estilo-tabelas-titulos** | Padrão visual de tabelas, títulos e fotos em todos os PDFs (design.py) — cabeçalho azul-claro, linhas alternadas, respiro e espaço depois da tabela; título com número da seção em pílula e fio lilás;… |
 | **fato-urgente** | Comunicado de 1 página no mesmo dia para o cliente quando algo muda — item dele entrou ou saiu de pauta, pedido de vista, resultado da reunião, diretor nomeado/saiu, consulta pública aberta com prazo… |
 | **fotos-oficiais** | Regras para imagens nos relatórios — retratos de diretores/superintendentes de gov.br, Flickr oficial, Agência Senado, Agência Brasil (nessa ordem), recorte quadrado 800×800 a partir da MAIOR versão… |
+| **imagens-do-usuario** | Toda imagem que o usuário manda no chat (logo, foto de rosto oficial, referência de design) vai para o GitHub na hora, no formato original, com uma cópia sem fundo (pipeline/tirar_fundo.py). Use… |
 | **jornada-cliente** | Roteiro do cliente de ponta a ponta — Abordagem → Diagnóstico → Piloto (2–3 processos) → Contrato mensal → Fato urgente — dizendo em cada etapa qual documento gerar, com que comando, e qual o próximo… |
 | **lacunas-agencias** | Fecha as lacunas recorrentes de todas as agências — calendário/pautas, fotos e minibios de superintendentes, mandatos ainda não confirmados no DOU e conferência cega pendente (ANEEL) — usando os… |
 | **lote-mac** | O que fazer quando o Mac do usuário envia um lote novo ao GitHub (legendas da coleta, transcrições Whisper, DOU). Use quando o usuário disser «dei push no Mac», «rodei a coleta», «pode analisar o… |

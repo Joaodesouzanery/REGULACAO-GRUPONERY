@@ -25,3 +25,9 @@ def desfecho_item(c, item_id):
     if re.search(r"vencid[oa] (o |a )?relator|maioria.{0,40}vencid[oa] (o |a )?relator", res or "", re.I):  # relator perdeu: decide pelo resultado
         return desfecho(None, res, resumo)
     return desfecho(rel, res, resumo)
+
+
+# Rótulos mostrados em documentos: descrevem a DECISÃO, sem juízo de ganho/perda. O valor interno (favorável etc.) segue só para contagem.
+ROTULO = {"favorável": "Provido ou deferido", "desfavorável": "Negado ou indeferido", "parcial": "Provido em parte",
+          "pendente": "Sem decisão ainda", "neutro": "Aprovado (norma ou ato)"}
+def rotulo(v): return ROTULO.get(v, v)

@@ -6,7 +6,7 @@ import sys, os, re, json, glob, datetime, collections, statistics, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import previsao, mapa_tema, prazos, design as d
 num = lambda n: f"{n}ª" if str(n).isdigit() else re.sub(r"Reuni[aã]o P[uú]blica Ordin[aá]ria( da Diretoria)?( da ANEEL)?( de)?", "RPO", re.sub(r"Reuni[aã]o P[uú]blica Extraordin[aá]ria( da Diretoria)?( de)?", "RPE", str(n)))
-from desfecho import desfecho_item
+from desfecho import desfecho_item, rotulo
 E = d.E
 arg = lambda k, x=None: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else x
 AG, RXE, RXT, TIT = sys.argv[1].lower(), re.compile(sys.argv[2]), re.compile(sys.argv[3], re.I), sys.argv[4]
@@ -47,7 +47,7 @@ def citada_no_debate(i, RXE):
         w = _janela(i); CITA[k] = sum(1 for m in DEB.finditer(w) if not DEB_FORA.search(w[max(0, m.start() - 120):m.end() + 120]))
     return CITA[k] >= 3
 NCIT = lambda i: CITA.get((i["id"], DEB.pattern), 0)
-motivo = lambda i: (f"citada {NCIT(i)} vezes na discussão" if NCIT(i) >= 3 else "citada (não é interessada)") if i.get("_cit") else "parte"
+motivo = lambda i: (f"citada {NCIT(i)} vezes na discussão" if NCIT(i) >= 3 else "citada (não é interessada)") if i.get("_cit") else ("parte" if not globals().get("_dest") else ("a empresa em destaque é nomeada no item" if _dest.search(f"{i['interessado']} {i['assunto']}") else "item do setor (a empresa em destaque não é nomeada)"))
 def _bal(t):
     """Tira «)» sem par (ex.: «Furnas Centrais Elétricas)» depois de limpar parênteses)."""
     o = []; n = 0
@@ -58,7 +58,7 @@ def _bal(t):
             n -= 1
         o.append(ch)
     return "".join(o).strip()
-intr = lambda i: _bal(limpa(re.sub(r"\(\s*\)", "", re.sub(r"[;,]\s*sustenta[cç][aã]o (?:oral )?de [^;)]*", "", sem_orgao(i["interessado"]), flags=re.I)))) + (f" ({NOME_CITADA or 'entidade'} citada, não é interessada" + (f"; {NCIT(i)} menções na discussão)" if NCIT(i) >= 3 else ")") if i.get("_cit") else f" ({NOME_CITADA or 'entidade'} é parte)")
+intr = lambda i: _bal(limpa(re.sub(r"\(\s*\)", "", re.sub(r"[;,]\s*sustenta[cç][aã]o (?:oral )?de [^;)]*", "", sem_orgao(i["interessado"]), flags=re.I)))) + (f" ({NOME_CITADA or 'entidade'} citada, não é interessada" + (f"; {NCIT(i)} menções na discussão)" if NCIT(i) >= 3 else ")") if i.get("_cit") else (f" ({NOME_CITADA or 'entidade'} é parte)" if not globals().get('_dest') or _dest.search(f"{i['interessado']}") else " (item do setor: a empresa em destaque não é nomeada como interessada)"))
 _NOME = r"[A-ZÁÉÍÓÚÂÊÔ][a-záéíóúâêôãõç]+(?:\s+(?:de|da|do|dos)?\s*[A-ZÁÉÍÓÚÂÊÔ][a-záéíóúâêôãõç]+)+"
 TR = lambda s: "<i>trecho não exibido</i>" if re.search(r"conflito de interesse", s or "", re.I) else f"<i>«{E(corte(semnome(s), 80))}»</i>"
 semnome = lambda s: "trecho não exibido" if re.search(r"conflito de interesse", s or "", re.I) else re.sub(r"\b(Dr|Dra|doutora?)\.?\s+" + _NOME, r"\1 […]", re.sub(_NOME + r"(?=,?\s+(?:pela|da|na)\s+sustenta)", "[…]", s or ""))
@@ -172,7 +172,13 @@ GRUPOS = [("Operação do sistema, perturbações e resposta da demanda", r"pert
           ("Outorgas, reforços e ampliações", r"refor[cç]o|amplia[cç]|outorga|autoriza|leil[aã]o|concess"), ("Acesso e conexão", r"acesso|conex|\bCUST\b|\bCCT\b"),
           ("Procedimentos de Rede e regulação", r"procedimentos de rede|subm[oó]dulo|regulament|resolu[cç][aã]o normativa|consulta p|audi[eê]ncia p"),
           ("Recursos, penalidades e fiscalização", r"recurso|multa|auto de infra|penalid|fiscaliza")]
-grupo = lambda i: next((g for g, rx in GRUPOS if re.search(rx, f"{i['assunto']} {i['resumo']}", re.I)), "Outros temas de transmissão")
+SETOR = arg("--setor", "transmissão")
+_dest = re.compile(arg("--destaque"), re.I) if arg("--destaque") else None
+_dl = [i for i in IT if _dest and _dest.search(f"{i['interessado']} {i['assunto']} {i['resumo']}")]
+DEST_TXT = (f"<b>{arg('--destaque-nome', 'A entidade em destaque')}</b> aparece nominalmente em {len(_dl)} desses itens" + (" (" + ", ".join(fmtd(i['data']) for i in sorted(_dl, key=lambda x: x['data'], reverse=True)[:4]) + ")" if _dl else "") + "; nos demais, o item é do setor (outras distribuidoras ou regra geral). ") if _dest else ""
+if arg("--grupos"): GRUPOS = [tuple(x) for x in json.load(open(arg("--grupos")))]
+OUTROS = f"Outros temas de {SETOR}"
+grupo = lambda i: next((g for g, rx in GRUPOS if re.search(rx, f"{i['assunto']} {i['resumo']}", re.I)), OUTROS)
 board, ult = previsao.colegiado_atual(c)
 MAND = json.load(open(f"{D}/mandatos.json")) if os.path.exists(f"{D}/mandatos.json") else []
 board = d.ordem_diretoria(board, MAND)
@@ -216,21 +222,31 @@ def ficha(nome):
         linhas.insert(1, f"<b>Cadeira:</b> vaga de {E(nc)} (ex-diretor); titular ainda não nomeado em {datetime.date.today().strftime('%m/%Y')}")
     return d.pessoa(fh, p.get("nome_completo") or m.get("nome_completo") or nome, re.sub(r"\s*\([^)]*\)|;.*", "", m.get("cargo") or p.get("cargo") or ""), linhas)
 ASTER = set()
-for k in range(0, len(board), 2):
-    ASTER.clear(); _fs = "".join(ficha(n) for n in board[k:k + 2])
-    S.append(d.tecnica("01 · Quem decide", "Diretoria em exercício" + (" (continua)" if k else ""), _fs, AG,
-                       "Fotos e minibios de fontes oficiais (gov.br)." + (f" * {', '.join(sorted(ASTER))}: datas conforme Senado e imprensa; o ato de nomeação/posse ainda não foi conferido no Diário Oficial." if ASTER else "")))
+def _card(nome):
+    h = ficha(nome)  # html da ficha completa (mantido para o cálculo de ASTER)
+    js = [json.load(open(f)) for f in glob.glob(f"{D}/dirigentes/*.json")]; p = next((x for x in js if x.get("diretor") == nome or x.get("nome_chave") == nome), {})
+    m = next((x for x in MAND if x["diretor"] == nome and (x.get("fim_legal") or x.get("fim") or "9") >= datetime.date.today().isoformat()), {})
+    foto = p.get("foto") if p.get("foto") and os.path.exists(p["foto"]) else None
+    fh = f'<div class="av" style="background-image:url({d.b64(foto)});width:1.05in;height:1.05in;border-radius:50%;background-size:cover;flex:none"></div>' if foto else '<div class="av ini">' + E("".join(w[0] for w in nome.split()[:2])) + "</div>"
+    linhas = re.findall(r"<p>(.*?)</p>", h, re.S)
+    ln = [x for x in linhas if x.startswith("<b>Mandato") or x.startswith("<b>Em exercício") or x.startswith("<b>Cadeira")]
+    ln += [x for x in linhas if x.startswith("<b>Nos itens")]
+    ln = [re.sub(r" \(designação, sem mandato próprio; prazo até", " (até", x) for x in ln]
+    return (fh, p.get("nome_completo") or m.get("nome_completo") or nome, re.sub(r"\s*\([^)]*\)|;.*", "", m.get("cargo") or p.get("cargo") or ""), ln)
+ASTER.clear(); _cards = [_card(n) for n in board]
+S.append(d.tecnica("01 · Quem decide", "Diretoria em exercício (Diretor-Geral primeiro)", d.quem_decide(_cards), AG,
+                   "Fotos de fontes oficiais (gov.br); formação e minibios no quadro da diretoria. Contagens: itens deste recorte." + (f" * {', '.join(sorted(ASTER))}: datas conforme Senado e imprensa; o ato de nomeação/posse ainda não foi conferido no Diário Oficial." if ASTER else "")))
 
 # 2. processos por tema e ano
 anos = sorted({i["data"][:4] for i in IT}); cnt = collections.Counter((grupo(i), i["data"][:4]) for i in IT)
-gs = list(dict.fromkeys(g for g, _ in GRUPOS)) + ["Outros temas de transmissão"]  # o mesmo tema pode ter 2 regex: uma linha só
+gs = list(dict.fromkeys(g for g, _ in GRUPOS)) + [OUTROS]  # o mesmo tema pode ter 2 regex: uma linha só
 tab = d.tabela(["Tema"] + anos + ["Total"], [[E(g)] + [cnt[(g, a)] or "" for a in anos] + [sum(cnt[(g, a)] for a in anos)] for g in gs if any(cnt[(g, a)] for a in anos)])
-S.append(d.tecnica("02 · Processos", f"Itens da diretoria que envolvem a entidade, por tema e ano ({sum(1 for i in IT if not i.get('_cit'))} em que é parte, {sum(1 for i in IT if i.get('_cit'))} em que só é citada)", tab + d.grade(d.conceito("", "Desfechos (situação final de cada item)", "", texto=d.barras([(k, v, "itens") for k, v in collections.Counter(FINAL.values()).most_common()])),
-                   d.conceito("", "Como ler", "", texto=f"<p>{len(IT)} itens desde {DESDE[:4]} citam a entidade em tema de transmissão; {N_SESS} foram decididos na própria sessão; {len(dec_dep)} ficaram em vista, retirada ou diligência e foram decididos depois; {N_PEND} {"segue" if N_PEND == 1 else "seguem"} sem decisão posterior na base. O recorte é transmissão (linhas, subestações, RAP, CUST/MUST, parcela variável); itens da entidade em geração, multas de outros temas ou comercialização não entram. Os {len(vist)} itens com pedido de vista (inclui os ainda pendentes) estão contados entre os decididos quando foram decididos depois. O voto de quem só acompanhou o relator é aproximado. Qualidade da base (conferência cega por amostra): voto por diretor 85% (2018–2023) e 87% (2024–2026); mede consistência, não verdade absoluta.</p>"), cols=2), AG,
+S.append(d.tecnica("02 · Processos", (f"Itens por tema e ano: {len(_dl)} citam {arg('--destaque-nome', 'a empresa')} nominalmente, {len(IT) - len(_dl)} são do setor" if _dest else f"Itens por tema e ano: {sum(1 for i in IT if not i.get('_cit'))} em que é parte, {sum(1 for i in IT if i.get('_cit'))} só citada"), tab + d.grade(d.conceito("", "Desfechos (situação final de cada item)", "", texto=d.barras([(rotulo(k), v, "itens") for k, v in collections.Counter(FINAL.values()).most_common()])),
+                   d.conceito("", "Como ler", "", texto=f"<p>{len(IT)} itens desde {DESDE[:4]} citam a entidade em tema de {SETOR}; {N_SESS} foram decididos na própria sessão; {len(dec_dep)} ficaram em vista, retirada ou diligência e foram decididos depois; {N_PEND} {"segue" if N_PEND == 1 else "seguem"} sem decisão posterior na base. {DEST_TXT}{arg('--recorte-texto', 'O recorte é transmissão (linhas, subestações, RAP, CUST/MUST, parcela variável); itens da entidade em geração, multas de outros temas ou comercialização não entram.')} Os {len(vist)} itens com pedido de vista (inclui os ainda pendentes) estão contados entre os decididos quando foram decididos depois. «Sem decisão ainda» = vista, retirada ou diligência sem decisão posterior. Qualidade e limites da base: seção 05.</p>"), cols=2), AG,
                    "Classificação por tema feita por palavras do assunto; um item entra no primeiro tema que casar."))
 rec = [i for i in reversed(IT) if i["data"] >= (datetime.date.today() - datetime.timedelta(days=730)).isoformat()][:5]
 n2 = sum(1 for i in IT if i["data"] >= (datetime.date.today() - datetime.timedelta(days=730)).isoformat())
-S.append(d.tecnica("02 · Processos", f"Itens de transmissão mais recentes (últimos 2 anos: {n2} itens" + (", todos mostrados)" if n2 <= 5 else ", 5 mais recentes)"), d.tabela(["Sessão", "Tema", "Interessados, assunto e motivo de inclusão", "Relator", "Resultado"],
+S.append(d.tecnica("02 · Processos", f"Itens de {SETOR} mais recentes (últimos 2 anos: {n2} itens" + (", todos mostrados)" if n2 <= 5 else ", 5 mais recentes)"), d.tabela(["Sessão", "Tema", "Interessados, assunto e motivo de inclusão", "Relator", "Resultado"],
          [[f"{fmtd(i['data'])} · {numr(i)}", E(grupo(i)), E(intr(i)) + "<br>" + E(corte(limpa(i["assunto"]), 190)), E(nomed(i["relator"] or "—")), E(corte(limpa(res(i)), 130))] for i in rec], ["11%", "16%", "45%", "11%", "17%"]), AG))
 
 # 3. decisões relevantes (divergência, vista, recurso, regra) com votos
@@ -325,8 +341,8 @@ cob = (f"<p><b>Atualizado até a reunião de {fmtd(ult_txt)}.</b> Desde {DESDE[:
        + (f"As sessões abaixo estão em processamento e entram na próxima edição.</p>" if semtx else "</p>")
        + (f"<p style='font-size:8.5pt'>Sessões antigas sem gravação ou legenda publicada pela agência: {len(antigas)} ({', '.join(fmtd(a) for a, _ in antigas[:6])}).</p>" if antigas else "")
        + (d.tabela(["Data", "Em processamento (mais recentes primeiro)"], [[fmtd(a) if not str(a).startswith("9999") else f"após {fmtd(ult_txt)} (data a confirmar na pauta)", E(corte(t, 90))] for a, t in semtx[:9]]) if semtx else ""))
-cob += "<h3>Glossário</h3><p><b>RAP</b>: Receita Anual Permitida da transmissora. <b>PVI</b>: parcela variável por indisponibilidade (desconto na receita quando a instalação fica indisponível). <b>CUST</b>: contrato de uso do sistema de transmissão; <b>MUST</b>: montante de uso contratado; <b>EUST/ADCUST</b>: encargo e adicional de uso do sistema de transmissão. <b>RBSE</b>: rede básica do sistema existente (indenização das transmissoras). <b>REH</b>: resolução homologatória. <b>PRORET</b>: procedimentos de regulação tarifária. <b>CP</b>: consulta pública. <b>RPO</b>: reunião pública ordinária. <b>Procedimentos de Rede</b>: regras do ONS aprovadas pela ANEEL.</p>"
-S.append(d.tecnica("05 · Base e atualização", "Fontes e atualização desta edição", cob, AG, "Os rótulos de voto dependem da legenda automática. Qualidade da base (conferência cega por amostra): voto por diretor 85% (2018–2023) e 87% (2024–2026) na ANEEL; mede consistência, não verdade absoluta. Legenda automática pode errar nomes e números."))
+cob += (("<h3>Glossário</h3><p>" + open(arg("--glossario")).read().strip() + "</p>") if arg("--glossario") else "<h3>Glossário</h3><p><b>RAP</b>: Receita Anual Permitida da transmissora. <b>PVI</b>: parcela variável por indisponibilidade (desconto na receita quando a instalação fica indisponível). <b>CUST</b>: contrato de uso do sistema de transmissão; <b>MUST</b>: montante de uso contratado; <b>EUST/ADCUST</b>: encargo e adicional de uso do sistema de transmissão. <b>RBSE</b>: rede básica do sistema existente (indenização das transmissoras). <b>REH</b>: resolução homologatória. <b>PRORET</b>: procedimentos de regulação tarifária. <b>CP</b>: consulta pública. <b>RPO</b>: reunião pública ordinária. <b>Procedimentos de Rede</b>: regras do ONS aprovadas pela ANEEL.</p>")
+S.append(d.tecnica("05 · Base e atualização", "Fontes e atualização desta edição", cob, AG, "Os rótulos de voto dependem da legenda automática. Qualidade da base (conferência cega por amostra): " + arg("--qualidade", "voto por diretor 85% (2018–2023) e 87% (2024–2026) na ANEEL") + "; mede consistência, não verdade absoluta. Legenda automática pode errar nomes e números."))
 if IT2:
     XT = arg("--extra-titulo", "Bloco adicional")
     S.append(d.tecnica("06 · " + XT, f"Processos mais recentes (desde {fmtd(arg('--extra-desde', '2025-06-01'))}), do mais novo para o mais antigo",
