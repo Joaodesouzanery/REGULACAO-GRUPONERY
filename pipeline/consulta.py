@@ -8,7 +8,11 @@ Uso:
   consulta.py temas | diretores | mandatos | trecho <texto> [--tipo audiencia|participativa|diretoria|workshop]
   consulta.py lei "pedido de vista"   ← base legal (data/leis.db, gerada por pipeline/indexar_leis.py)"""
 import json, sqlite3, sys, re, collections
-c = sqlite3.connect("data/regulacao.db"); c.row_factory = sqlite3.Row
+if sys.argv[1:2] == ["mandatos"]:  # somente leitura: não cria banco vazio em agência sem base indexada (ex.: anpd, artesp)
+    try: c = sqlite3.connect("file:data/regulacao.db?mode=ro", uri=True)
+    except sqlite3.Error: c = None
+else: c = sqlite3.connect("data/regulacao.db")
+if c is not None: c.row_factory = sqlite3.Row
 def segs(ts):
     if not ts: return None
     p = [int(x) for x in re.findall(r"\d+", ts)][:3]
@@ -275,14 +279,34 @@ if __name__ == "__main__":
         for r in c.execute("select f.*, v.titulo from falas_diretores f join videos v on v.id=f.video_id where f.diretor like ? order by (f.fonte='estruturada') desc, f.video_id, f.t limit 40", (f"%{a[1]}%",)):
             print(f"- {r['tipo_video']}: {r['titulo'][:60]} · [{r['t']//3600}:{r['t']%3600//60:02d}:{r['t']%60:02d}](https://www.youtube.com/watch?v={r['video_id']}&t={r['t']}s) — {('**'+r['resumo']+'** ') if r['resumo'] else ''}«{(r['texto'] or '')[:260]}…» ({r['fonte']})")
     elif a[0] == "mandatos":
-        import datetime
-        d = lambda x: datetime.date.fromisoformat(x[:10]) if x and len(x) >= 10 else None
+        import datetime, os
+        def d(x, fim=False):  # (data, parcial): aceita AAAA-MM-DD, AAAA-MM e AAAA; parcial: início = 1º dia do período, fim = último dia (limite superior); parcial=True marca duração aproximada
+            import calendar
+            mm = re.match(r"^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?", str(x or ""))
+            if not mm: return None, False
+            y, mo = int(mm.group(1)), int(mm.group(2) or (12 if fim else 1))
+            try: return datetime.date(y, mo, int(mm.group(3) or (calendar.monthrange(y, mo)[1] if fim else 1))), not mm.group(3)
+            except (ValueError, calendar.IllegalMonthError): return None, False
         hoje = datetime.date.today()
-        for m in c.execute("select * from mandatos"):
-            i, f = d(m["inicio"]), d(m["fim"]) or hoje
-            dias = f"{(f - i).days} dias (≈ {(f - i).days/365:.1f} anos)" if i else "início anterior a 2023"
-            print(f"- {m['diretor']} · {m['cargo']} · {m['inicio'] or '?'} → {m['fim'] or 'atual'} · {m['situacao']} · {dias} · confiança {m['confianca']} · {m['fonte']}")
+        tem_tab = c is not None and c.execute("select 1 from sqlite_master where type='table' and name='mandatos'").fetchone()
+        if tem_tab: rows = [dict(r) for r in c.execute("select * from mandatos")]
+        else:
+            print("(sem base de votos indexada para esta agência: lendo data/mandatos.json direto, somente leitura)\n")
+            rows = json.load(open("data/mandatos.json", encoding="utf-8")) if os.path.exists("data/mandatos.json") else []
+        for m in rows:
+            (i, pi), (f, pf) = d(m.get("inicio")), d(m.get("fim"), fim=True)
+            aprox = pi or pf or str(m.get("fim_tipo") or "").startswith(("estim", "aprox"))
+            if not m.get("inicio"): dias = "início anterior a 2023"
+            elif i is None: dias = "início não interpretável"
+            elif m.get("fim") and f is None: dias = "duração n/d (fim não interpretável)"  # nunca troca fim preenchido por «hoje»
+            else:
+                dd = ((f or hoje) - i).days
+                dias = "duração n/d (fim anterior ao início)" if dd < 0 else f"{'≈ ' if aprox else ''}{dd} dias (≈ {dd/365:.1f} anos{'; datas parciais/estimadas' if aprox else ''})"
+            print(f"- {m.get('diretor') or m.get('nome')} · {m.get('cargo')} · {m.get('inicio') or '?'} → {m.get('fim') or 'atual'} · {m.get('situacao')} · {dias} · confiança {m.get('confianca')} · {m.get('fonte')}")
         print("\nVacâncias de cadeira titular (estimadas):")
-        for v in json.load(open("data/vacancias.json")):
-            print(f"- {v['inicio']} a {v['fim'] or 'em aberto'} · {v['cadeira']} · preenchida por: {v['preenchida_por']} · interinos: {v['interinos']} · confiança {v['confianca']}")
+        vf = "data/vacancias.json"
+        vs = json.load(open(vf, encoding="utf-8")) if os.path.exists(vf) else []
+        for v in vs:
+            print(f"- {v.get('inicio')} a {v.get('fim') or 'em aberto'} · {v.get('cadeira')} · preenchida por: {v.get('preenchida_por')} · interinos: {v.get('interinos')} · confiança {v.get('confianca')}")
+        if not vs: print("nenhuma vacância registrada")
     elif a[0] == "diretores": print([r[0] for r in c.execute("select distinct diretor from votos")])

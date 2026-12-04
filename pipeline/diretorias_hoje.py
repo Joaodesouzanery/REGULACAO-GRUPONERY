@@ -67,8 +67,10 @@ def ato_celula(d):
 
 def nome_na_vaga(d, textos):
     """O nome (sem acento; todas as partes) aparece como substituto/interino em alguma vaga aberta?"""
-    ps = [p for p in re.split(r"\W+", norm(d.get("diretor"))) if len(p) > 2]
-    return bool(ps) and any(all(p in norm(t) for p in ps) for t in textos)
+    for nome in (d.get("diretor"), d.get("nome_completo")):  # a chave de votos pode ter grafia diferente do ato (ex.: «Luís Paniago» × «Luiz Paniago Neves»)
+        ps = [p for p in re.split(r"\W+", norm(nome)) if len(p) > 2]
+        if ps and any(all(p in norm(t) for p in ps) for t in textos): return True
+    return False
 
 
 def vaga_linha(v):
@@ -104,7 +106,7 @@ for AG in AGS:
         ini_show = (periodo_atual(d) if subst else None) or ini
         pres_interina = bool(PRESID.search(d.get("cargo") or "")) and bool(INTERINO.search((d.get("cargo") or "") + sit))
         linhas.append(dict(dg=dg(d.get("cargo")), pres=pres_interina, subst=subst, ini=ini_show or "9999", nome=d.get("nome_completo") or d["diretor"], cargo=d.get("cargo"),
-                           sit=sit or "situação a confirmar", i=fmt(ini_show) if ini_show else "início não localizado", fim=fim, ato=ato_celula(d), com_ato=bool(d.get("ato_dou")), com_link=bool(d.get("ato_dou") and d.get("ato_dou_url")), posse_nula=("posse" in d and d["posse"] is None and bool(ini))))
+                           sit=sit or "situação a confirmar", i=fmt(ini_show) if ini_show else "início não localizado", fim=fim, ato=ato_celula(d), com_ato=bool(d.get("ato_dou")), com_link=bool(d.get("ato_dou") and d.get("ato_dou_url")), link_lido=bool(d.get("ato_dou") and d.get("ato_dou_url") and dia(d.get("dou_conferido"))), posse_nula=("posse" in d and d["posse"] is None and bool(ini))))
     fonte = f"`{f}`"
     if M is None or not linhas:
         fonte = "tabela IRIS (`data/mandatos_agencias.json`)"
@@ -125,8 +127,8 @@ for AG in AGS:
         for v in vagas_iris:
             vag_rows.append((bool(PRESID.search(v.get("cargo") or "")), f"| *vaga* (ex-{v.get('ex_titular') or '—'}) | {v.get('cargo')} | vaga desde {fmt(v.get('vaga_desde'))} | — | — | substituto: {v.get('substituto') or '—'} |"))
         if vagas_iris: fonte += "; vagas: tabela IRIS"
-    n_ato = sum(l["com_ato"] for l in linhas); n_link = sum(l["com_link"] for l in linhas); resumo.append((AG, len(linhas), n_ato, n_link))
-    out += [f"## {AG}" + (" (estadual)" if AG in EXTRAS else ""), "", f"Fonte: {fonte}. Atos: {n_ato} de {len(linhas)} em exercício com `ato_dou` ({n_link} com link)" + (f"; {len(linhas) - n_ato} a confirmar" if len(linhas) > n_ato else "") + ".", ""]
+    n_ato = sum(l["com_ato"] for l in linhas); n_link = sum(l["com_link"] for l in linhas); n_lido = sum(l.get("link_lido", False) for l in linhas); resumo.append((AG, len(linhas), n_ato, n_link, n_lido))
+    out += [f"## {AG}" + (" (estadual)" if AG in EXTRAS else ""), "", f"Fonte: {fonte}. Atos: {n_ato} de {len(linhas)} em exercício com `ato_dou` ({n_lido} com link lido" + (f", {n_link - n_lido} com link não lido" if n_link > n_lido else "") + ")" + (f"; {len(linhas) - n_ato} a confirmar" if len(linhas) > n_ato else "") + ".", ""]
     if AG in EXTRAS: out += [f"Nota: {EXTRAS[AG]}.", ""]
     out += ["| Nome | Cargo | Situação | Início | Fim | Ato |", "|---|---|---|---|---|---|"]
     if not tem_dg:  # cadeira da presidência sem titular: a vaga vem primeiro, depois quem a exerce
@@ -143,10 +145,10 @@ for AG in AGS:
     # conferências do próprio script: DG/presidência primeiro e nenhuma linha sem situação
     if tem_dg and linhas[0]["dg"] != 0: checks.append(f"{AG}: Diretor-Geral não está na primeira linha")
     if any(not l["sit"].strip() for l in linhas): checks.append(f"{AG}: linha sem situação")
-tot_ato = sum(a for _, _, a, _ in resumo); tot = sum(n for _, n, _, _ in resumo); tot_link = sum(k for _, _, _, k in resumo)
+tot_ato = sum(r[2] for r in resumo); tot = sum(r[1] for r in resumo); tot_link = sum(r[3] for r in resumo); tot_lido = sum(r[4] for r in resumo)
 out[4:4] = [f"**Termina em até 6 meses:** " + ("; ".join(alertas) if alertas else "nenhum") + ".", "",
-            f"**Atos:** {tot_ato} de {tot} em exercício com `ato_dou` ({tot_link} com link do ato); {tot - tot_ato} com **ato a confirmar**." + (f" **Atenção ao gerar:** {'; '.join(checks)}." if checks else ""), ""]
+            f"**Atos:** {tot_ato} de {tot} em exercício com `ato_dou` ({tot_lido} com link lido, {tot_link - tot_lido} com link não lido); {tot - tot_ato} com **ato a confirmar**." + (f" **Atenção ao gerar:** {'; '.join(checks)}." if checks else ""), ""]
 os.makedirs("documentos/agencias", exist_ok=True)
 open("documentos/agencias/diretorias_hoje.md", "w").write("\n".join(out) + "\n")
-print("documentos/agencias/diretorias_hoje.md", len(AGS), "agências;", len(alertas), "fins em 6 meses;", f"{tot_ato}/{tot} com ato_dou ({tot_link} com link)")
+print("documentos/agencias/diretorias_hoje.md", len(AGS), "agências;", len(alertas), "fins em 6 meses;", f"{tot_ato}/{tot} com ato_dou ({tot_lido} com link lido, {tot_link - tot_lido} com link não lido)")
 for c in checks: print("aviso:", c)

@@ -496,7 +496,8 @@
   "situacao": "substituto",
   "senado": null,
   "nomeacao_dou": null,
-  "inicio": "2024-04",
+  "inicio": "2024-04-01",
+  "inicio_tipo": "aproximado (só o mês, 04/2024, é conhecido; dia 1 convencional)",
   "posse": null,
   "fim_legal": null,
   "fim": "2026-03-03",
@@ -516,7 +517,7 @@
   "fonte": "Teletime 24/04/2024 (lista de substitutos por decreto de 23/04/2024, publicada no DOU de 24/04/2024, com Camarate em primeiro; Convergência Digital: Camarate, Daniel Albuquerque e Vinicius Caram), Teletime 17/10/2024, 05/05/2025, 04/11/2025 (retorna a partir de 05/11/2025) e 04/03/2026 (Pasquali entra no lugar dela pela Portaria de Pessoal nº 204/2026); todos via resultado de busca.",
   "fonte_url": null,
   "confianca": "baixa",
-  "verificar": "Substituta, não titular. Data exata de início em 04/2024 e Portaria de convocação não encontradas (inicio null; o cadastro tinha «2024-04»). fim 2026-03-03 é inferência (dia anterior ao início de Pasquali em 04/03/2026), não consta de ato aberto. Período entre 05/05/2025 e 05/11/2025 e seus fins não confirmados.",
+  "verificar": "Substituta, não titular. Data exata de início em 04/2024 e Portaria de convocação não encontradas (início aproximado: só o mês 2024-04 consta do cadastro; normalizado para o dia 1). fim 2026-03-03 é inferência (dia anterior ao início de Pasquali em 04/03/2026), não consta de ato aberto. Período entre 05/05/2025 e 05/11/2025 e seus fins não confirmados.",
   "cadastro_anterior": {
    "cargo": "Conselheira substituta",
    "fonte": "Teletime 24/04/2024, 17/10/2024 (saiu após seis meses), 04/11/2025 (voltou em 05/11/2025) e 04/03/2026 (substituída por Pasquali)",

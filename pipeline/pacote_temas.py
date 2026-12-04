@@ -14,7 +14,10 @@ import design as d, desfecho as DF, mapa_tema, prazos, recorte_entidade as RE_, 
 HOJE = datetime.date.today()
 MESES = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()
 E = d.E
-dt = lambda s: datetime.date.fromisoformat(str(s)[:10])
+def dt(s):
+    """date a partir de «AAAA-MM-DD», «AAAA-MM» ou «AAAA» (datas parciais viram o dia 1)."""
+    t = str(s)[:10]
+    return datetime.date.fromisoformat(t + "-01-01"[len(t) - 4:] if len(t) in (4, 7) else t)
 fmtd = lambda s: dt(s).strftime("%d/%m/%Y") if s and re.match(r"\d{4}-\d\d-\d\d", str(s)) else str(s or "—")
 mes_extenso = lambda m: f"{MESES[int(m[5:7]) - 1]} de {m[:4]}"
 mm_aaaa = lambda s: f"{str(s)[5:7]}/{str(s)[:4]}"
@@ -268,11 +271,11 @@ def classificar(c, its, mes, canon):
 def rot_voto(v):
     """Posição do diretor no item, em palavras factuais."""
     b, cat, t = v["b"], v["categoria"], (v["voto"] or "").lower()
-    if b == "relatou": return "relator(a), vencido(a)" if v["rel_vencida"] else "relator(a)"
+    if b == "relatou": return "relatoria vencida" if v["rel_vencida"] else "relator(a)"
     if b == "vista":
         if cat == "vista": return "pediu vista" if _conferida(v) else "vista (autoria não confirmada pela ata)"
-        return "apresentou o voto-vista"
-    if b == "divergiu": return "vencido(a)" if (cat == "vencido" or "vencid" in t) else "divergiu"
+        return "voto-vista"
+    if b == "divergiu": return "voto vencido" if (cat == "vencido" or "vencid" in t) else "divergiu"
     if b == "acompanhou": return "acompanhou"
     if b == "retirada": return "relator(a) do item retirado"
     if cat == "vista": return "vista registrada (autoria não confirmada pela ata)"
@@ -326,8 +329,10 @@ def fala_propria(v, cue_key, maxlen=210):
             m = re.search(r"\[[^\]]{1,25}\]", frag)
             if m and m.start() < 60: continue
             if m: frag = frag[:m.start()].rstrip(" ,;")
-            m = re.search(r"\d{5}[\s.]*\d{3,}", frag)  # nº de processo falado: a citação para antes dele
-            if m: frag = frag[:m.start()].rstrip(" ,;:")
+            m = re.search(r"(?<![\d.])\d{5,}", frag)  # nº de processo falado (inteiro, com ou sem pontos): a citação para antes dele
+            if m:
+                frag = frag[:m.start()].rstrip(" ,;:")
+                frag = re.sub(r"[,;:]?\s*(?:d?[oa]s? )?(?:processo|process)s?(?:\s+(?:n[ºo°.]|número))?\s*$", "", frag, flags=re.I).rstrip(" ,;:")
             if _ADV.search(frag) or cita_a_si(frag, v["diretor"]) or len(frag) < 40: continue
             q = PV.corte_limpo(frag, maxlen).strip()
             return q.rstrip(".,;:- ") + ("…" if q.endswith("…") and not q.rstrip(".,;:- ").endswith("…") else "") if q else None

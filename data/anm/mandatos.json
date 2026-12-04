@@ -4,7 +4,7 @@
   "nome_completo": "Victor Hugo Froner Bicca",
   "cargo": "Diretor-Geral",
   "situacao": "titular",
-  "senado": "2018-10-31 (CI)",
+  "senado": "2018-10-31",
   "nomeacao_dou": "2018-11-28",
   "posse": null,
   "inicio": "2018-11-28",
@@ -18,7 +18,8 @@
   "obs_pesquisa": "mandato de 4 anos (diretoria inicial escalonada)",
   "fonte": "pesquisa web 07/11/2026 (Senado, Agência iNFRA, imprensa)",
   "verificar": "DOU (posse, fim)",
-  "obs_iris": "fora da composição atual no IRIS; data de fim aproximada (antes da posse de Mauro Sousa em 05/12/2022), confirmar no DOU"
+  "obs_iris": "fora da composição atual no IRIS; data de fim aproximada (antes da posse de Mauro Sousa em 05/12/2022), confirmar no DOU",
+  "senado_obs": "2018-10-31: data da aprovação na Comissão de Infraestrutura (CI) do Senado; Plenário não conferido"
  },
  {
   "diretor": "Tasso Mendonça",
@@ -38,11 +39,12 @@
   ],
   "obs_pesquisa": "3 anos; reconduzido em 2022; saiu no início de dez/2025",
   "fonte": "pesquisa web 07/11/2026 (Senado, Agência iNFRA, imprensa)",
-  "verificar": "DOU (posse, fim)",
+  "verificar": "decreto da 1ª nomeação (2018) e posse não lidos; recondução (25/04/2022) e fim legal conferidos no DOU; data efetiva de saída ≈ dez/2025 (aproximada)",
   "ato_dou": "Recondução: decreto de 25 de abril de 2022 (DOU)",
   "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-25-de-abril-de-2022-394848048",
   "dou_conferido": "2026-11-29",
-  "fim_dou": "4 de dezembro de 2025"
+  "fim_dou": "4 de dezembro de 2025",
+  "fim_tipo": "aproximado (só o mês, dez/2025, sem ato de saída; fim legal do mandato 2025-12-04, texto do DOU lido)"
  },
  {
   "diretor": "Eduardo Leão",
@@ -150,7 +152,7 @@
   ],
   "obs_pesquisa": "busca recondução (out/2026)",
   "fonte": "pesquisa web 07/11/2026 (Senado, Agência iNFRA, imprensa)",
-  "verificar": "DOU (posse, fim)",
+  "verificar": "posse (05/12/2022) vem de notícia gov.br/ANM, não do DOU; nomeação e fim legal (04/12/2026) conferidos no DOU; situação após 04/12/2026 a acompanhar",
   "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026",
   "ato_dou": "Nomeação: decreto de 25 de abril de 2022 (DOU)",
   "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-25-de-abril-de-2022-394848048",
@@ -175,18 +177,19 @@
   ],
   "obs_pesquisa": "",
   "fonte": "pesquisa web 07/11/2026 (Senado, Agência iNFRA, imprensa)",
-  "verificar": "DOU (posse, fim)",
+  "verificar": "posse não confirmada; nomeação (25/04/2022) e fim legal conferidos no DOU; data efetiva de saída ≈ dez/2025 (aproximada)",
   "ato_dou": "Nomeação: decreto de 25 de abril de 2022 (DOU)",
   "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-25-de-abril-de-2022-394848048",
   "dou_conferido": "2026-11-29",
-  "fim_dou": "4 de dezembro de 2025"
+  "fim_dou": "4 de dezembro de 2025",
+  "fim_tipo": "aproximado (só o mês, dez/2025, sem ato de saída; fim legal do mandato 2025-12-04, texto do DOU lido)"
  },
  {
   "diretor": "Caio Seabra",
   "nome_completo": "Caio Mário Trivellato Seabra Filho",
   "cargo": "Diretor",
-  "situacao": "afastado por decisão judicial desde set/2025 (ANM não declarou vacância; Despacho DOU 05/08/2026)",
-  "senado": "2023-12-13 (CI)",
+  "situacao": "ausente das reuniões desde 2025-09-29 (base de presença)",
+  "senado": "2023-12-13",
   "nomeacao_dou": null,
   "posse": "2023-12-27",
   "inicio": "2023-12-27",
@@ -197,14 +200,17 @@
   "fontes_pesquisa_2026_11": [
    "https://www12.senado.leg.br/noticias/materias/2023/12/13/comissao-de-infraestrutura-aprova-seabra-filho-para-direcao-da-anm"
   ],
-  "obs_pesquisa": "afastado após prisão na Operação Rejeito (2025); plenário não confirmado",
+  "obs_pesquisa": "ausente desde 2025-09-29 (base de presença); prisão preventiva em 17/09/2025 (Operação Rejeito), ver fonte_ausencia; aprovação em Plenário do Senado (2023) não confirmada",
   "fonte": "pesquisa web 07/11/2026 (Senado, Agência iNFRA, imprensa)",
-  "verificar": "DOU (posse, fim)",
+  "verificar": "ato de afastamento (se houve) não localizado; nomeação (decreto de 26/12/2023) e fim legal conferidos no DOU; posse (27/12/2023) não vem do DOU",
   "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026",
   "ato_dou": "Nomeação: decreto de 26 de dezembro de 2023 (DOU)",
   "ato_dou_url": "https://www.in.gov.br/web/dou/-/decreto-de-26-de-dezembro-de-2023-533498882",
   "dou_conferido": "2026-11-29",
-  "fim_dou": "4 de dezembro de 2026"
+  "fim_dou": "4 de dezembro de 2026",
+  "senado_obs": "2023-12-13: data da aprovação na Comissão de Infraestrutura (CI) do Senado (notícia Senado 13/12/2023); Plenário não confirmado",
+  "situacao_obs": "Base de presença: 5 ausências registradas (2025-09-29 a 2025-11-26); depois disso a base não registra a presença dele. Na 79ª ROP (2025-11-26) o Diretor-Geral diz: «em razão da ausência determinada pela justiça do diretor [Caio], nós deliberamos pela redistribuição dos processos que estavam com ele, inclusive […] aqueles pedido de vista» (https://www.youtube.com/watch?v=uTZCHK8PV6E&t=8437s; legenda automática). A tabela IRIS (10/11/2026) lista «afastado judicialmente desde set/2025». O ato de afastamento não foi localizado; o Despacho do DOU de 05/08/2026 (despacho-723534419) trata só da nulidade do Voto GG/ANM nº 470 por impedimento do diretor (art. 18 da Lei 9.784), não de afastamento.",
+  "fonte_ausencia": "Agência Brasil, 17/09/2025, «Polícia Federal prende diretor da Agência Nacional de Mineração» (https://agenciabrasil.ebc.com.br/geral/noticia/2025-09/policia-federal-prende-diretor-da-agencia-nacional-de-mineracao): prisão preventiva do diretor em 17/09/2025 na Operação Rejeito (PF e CGU), que apura fraudes em autorizações de exploração de minério de ferro em MG; segundo a matéria, a Justiça Federal determinou o afastamento cautelar dos investigados que ocupam cargos públicos. Investigado; sem condenação registrada na base."
  },
  {
   "diretor": "José Fernando Gomes",
@@ -225,7 +231,7 @@
   ],
   "obs_pesquisa": "",
   "fonte": "pesquisa web 07/11/2026 (Senado, Agência iNFRA, imprensa)",
-  "verificar": "DOU (posse, fim)",
+  "verificar": "posse (01/09/2025) vem de notícia (iNFRA/Senado), não do DOU; nomeação conferida no DOU (decreto de 28/08/2025)",
   "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026",
   "ato_dou": "Nomeação: decreto de 28 de agosto de 2025 (DOU)",
   "ato_dou_url": "https://www.in.gov.br/web/dou/-/decreto-de-28-de-agosto-de-2025-651712105",
@@ -233,24 +239,37 @@
  },
  {
   "diretor": "Cláudio Freire",
-  "nome_completo": "Cláudio Freire",
+  "nome_completo": "Cláudio Roberto Freire",
   "cargo": "Diretor substituto",
   "situacao": "substituto",
   "senado": null,
   "nomeacao_dou": null,
   "posse": null,
-  "inicio": "2025-12",
+  "inicio": "2025-08-04",
   "fim": "2026-11-10",
   "fim_legal": null,
   "confianca": "baixa",
-  "confirmado": "nao",
+  "confirmado": "parcial",
   "fontes_pesquisa_2026_11": [
    "https://agenciainfra.com/blog/anm-claudio-freire-e-fabio-borges-devem-assumir-como-diretores-substitutos/"
   ],
-  "obs_pesquisa": "previsto para vaga de Tasso/Roger",
+  "obs_pesquisa": "designado em 30/01/2025 como 2º substituto da lista de substituição (DOU 31/01/2025); exerceu a diretoria em ago/2025 (voto em 2025-08-22). A previsão da iNFRA de que assumiria a vaga de Tasso/Roger (dez/2025) não se confirmou na base: nessa vaga constam Fábio Borges e Luiz Paniago.",
   "fonte": "pesquisa web 07/11/2026 (Senado, Agência iNFRA, imprensa)",
-  "verificar": "DOU (posse, fim)",
-  "obs_iris": "o IRIS (10/11/2026) traz Luiz Paniago Neves como substituto na vaga de Roger Cabral; Cláudio Freire não aparece. Data de fim = data do IRIS; conferir no DOU"
+  "verificar": "Portaria nº 331/2025 (convocação de ago/2025) não lida no DOU; fim do exercício não localizado (hipótese não confirmada: terminou na posse de José Fernando Gomes, 01/09/2025, se a convocação cobriu a vaga de Guilherme Gomes)",
+  "obs_iris": "o IRIS (10/11/2026) traz Luiz Paniago Neves como substituto na vaga de Roger Cabral; Cláudio Freire não aparece. Data de fim = data do IRIS; conferir no DOU",
+  "inicio_tipo": "convocação por portaria (Portaria nº 331/2025, segundo a Agência iNFRA de 05/08/2025; portaria não lida no DOU); primeiro voto na base: 2025-08-22",
+  "fim_tipo": "estimado (data da tabela IRIS de 10/11/2026, em que ele não consta; fim do exercício não localizado; único registro de voto na base: 2025-08-22)",
+  "periodos": [
+   {
+    "de": "2025-08-04",
+    "ate": "2026-11-10",
+    "tipo": "Diretor substituto (convocação a partir de 04/08/2025, Portaria nº 331/2025, segundo a Agência iNFRA de 05/08/2025; portaria não lida; fim estimado)"
+   }
+  ],
+  "ato_dou": "Decretos de 30/01/2025 (DOU 31/01/2025, Seção 2, designação para a lista de substituição, segundo substituto)",
+  "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-30-de-janeiro-de-2025-610203719",
+  "ato_dou_detalhe": "Decretos de 30/01/2025 (DOU 31/01/2025, Seção 2): DESIGNAR CLÁUDIO ROBERTO FREIRE, servidor da ANM, para compor a lista de substituição da Diretoria Colegiada, como segundo substituto (texto lido em data/auditoria_mandatos/dou/decretos-de-30-de-janeiro-de-2025-610203719.txt). A designação para a lista não é o exercício: a convocação (Portaria nº 331/2025) não foi lida.",
+  "dou_conferido": "2026-11-16"
  },
  {
   "diretor": "Fábio Borges",
@@ -264,18 +283,26 @@
   "fim": null,
   "fim_legal": null,
   "confianca": "baixa",
-  "confirmado": "nao",
+  "confirmado": "parcial",
   "fontes_pesquisa_2026_11": [
    "https://agenciainfra.com/blog/anm-claudio-freire-e-fabio-borges-devem-assumir-como-diretores-substitutos/"
   ],
   "obs_pesquisa": "previsto para vaga de Tasso/Roger",
   "fonte": "pesquisa web 07/11/2026 (Senado, Agência iNFRA, imprensa)",
-  "verificar": "DOU (posse, fim)",
-  "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026"
+  "verificar": "portaria de convocação para a vaga de Tasso Mendonça (dez/2025) e fim do exercício não localizados; decreto de designação para a lista de substituição conferido no DOU",
+  "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026",
+  "inicio_tipo": "aproximado (só o mês; substituto na vaga aberta em 05/12/2025; primeiro voto na base: 2025-12-17; portaria de convocação não localizada)",
+  "ato_dou": "Decretos de 30/01/2025 (DOU 31/01/2025, Seção 2, designação para a lista de substituição, terceiro substituto)",
+  "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-30-de-janeiro-de-2025-610203719",
+  "ato_dou_detalhe": "Decretos de 30/01/2025 (DOU 31/01/2025, Seção 2): DESIGNAR FÁBIO FERNANDO BORGES, servidor da ANM, para compor a lista de substituição da Diretoria Colegiada, como terceiro substituto (texto lido em data/auditoria_mandatos/dou/decretos-de-30-de-janeiro-de-2025-610203719.txt). A convocação para exercer a vaga de Tasso Mendonça (dez/2025) não foi localizada.",
+  "dou_conferido": "2026-11-16"
  },
  {
-  "diretor": "Luiz Paniago",
+  "diretor": "Luís Paniago",
   "nome_completo": "Luiz Paniago Neves",
+  "senado": null,
+  "nomeacao_dou": null,
+  "posse": null,
   "cargo": "Diretor substituto",
   "situacao": "substituto na vaga de Roger Romão Cabral (encerrada 04/12/2025)",
   "inicio": null,
@@ -284,7 +311,7 @@
   "confianca": "media",
   "confirmado": "parcial",
   "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026",
-  "verificar": "data da designação no DOU",
+  "verificar": "portarias de convocação (2025-2026) não lidas no DOU; cadeira ocupada em dez/2025 e início da substituição atual não sustentados por ato (decreto de designação para a lista, 30/01/2025, conferido)",
   "fonte": "PRIMÁRIAS: cópia local do DOU de 31/01/2025 (data/auditoria_mandatos/dou/decretos-de-30-de-janeiro-de-2025-610203719.txt); Ata da 80ª ROP (17/12/2025) com «Diretor Substituto Luiz Paniago Neves» e «Diretor Substituto Fábio Fernando Borges»; página oficial gov.br/ANM do Diretor substituto Luiz Paniago Neves (campo Mandato «03/06/2025 - 30/11/2026»; formação e trajetória). SECUNDÁRIAS: Agência iNFRA 05/08/2025 (Portaria 331/2025 de Cláudio Freire; prazo de Paniago terminou em 29/07/2025), Agência iNFRA 02/12/2026 (convocação de Borges e Paniago, DOU 02/12/2026), Portaria ANM 379/2026 (ANMlegis/Clickpetróleo via busca), análises locais das ROPs 71 e 75.",
   "fonte_url": "https://www.gov.br/anm/pt-br/composicao/diretoria-colegiada/luiz-paniago-neves",
   "ato_dou": "Decretos de 30/01/2025 (DOU 31/01/2025, Seção 2, designação para a lista de substituição, primeiro substituto)",
@@ -295,7 +322,8 @@
    "cargo": "Diretor substituto",
    "obs": "1ª substituição: convocação a partir de ≈ 30/01/2025 (data estimada) até 29/07/2025 (seis meses, segundo a Agência iNFRA de 05/08/2025), na cadeira vaga desde 04/12/2024 (Guilherme Gomes); primeira reunião 2025-02-25 (71ª ROP); ausente da 75ª ROP (31/07/2025). Cláudio Freire foi convocado a partir de 04/08/2025 (Portaria 331/2025). 2ª substituição: na 80ª ROP (17/12/2025) a ata o lista como «Diretor Substituto Luiz Paniago Neves»; convocação de dez/2025 não achada. 3ª: Portaria 379/2026, de 03/06/2026 a 30/11/2026. 4ª: convocação publicada em 02/12/2026."
   },
-  "obs_pesquisa": "Servidor da ANM (ex-Superintendente de Segurança de Barragens de Mineração). Pendências: (1) a página oficial diz «Mandato 03/06/2025 - 30/11/2026», mas a Portaria 379 é de 01/06/2026 e 180 dias a partir de 03/06/2026 terminam em 30/11/2026; o «2025» parece erro de digitação, não confirmado. (2) Início da substituição atual (≈ 2025-12-05, após o fim dos mandatos de Roger e Tasso em 04/12/2025) não sustentado por ato: portaria de dez/2025 não achada. (3) Qual cadeira ocupa: Portaria 379/2026 e IRIS dizem vaga de Roger Cabral (Fábio Borges na de Tasso); a análise da 80ª ROP registra que ele ficou com o gabinete antes ocupado por Tasso (legenda automática); divergência não resolvida. (4) Textos das portarias não lidos no DOU. (5) Convocação de 02/12/2026: número da portaria e data de início não confirmados. A chave «Luís Paniago» (votos/config) corresponde a «Luiz Paniago» (grafia oficial gov.br); mantida uma só chave aqui."
+  "obs_pesquisa": "Servidor da ANM (ex-Superintendente de Segurança de Barragens de Mineração). Pendências: (1) a página oficial diz «Mandato 03/06/2025 - 30/11/2026», mas a Portaria 379 é de 01/06/2026 e 180 dias a partir de 03/06/2026 terminam em 30/11/2026; o «2025» parece erro de digitação, não confirmado. (2) Início da substituição atual (≈ 2025-12-05, após o fim dos mandatos de Roger e Tasso em 04/12/2025) não sustentado por ato: portaria de dez/2025 não achada. (3) Qual cadeira ocupa: Portaria 379/2026 e IRIS dizem vaga de Roger Cabral (Fábio Borges na de Tasso); a análise da 80ª ROP registra que ele ficou com o gabinete antes ocupado por Tasso (legenda automática); divergência não resolvida. (4) Textos das portarias não lidos no DOU. (5) Convocação de 02/12/2026: número da portaria e data de início não confirmados. A chave é «Luís Paniago» (a mesma dos votos, do config e das fichas); a grafia oficial (gov.br e DOU) é «Luiz Paniago Neves».",
+  "nome_alternativo": "Luiz Paniago"
  },
  {
   "diretor": "Guilherme Gomes",
@@ -348,7 +376,7 @@
   }
  },
  {
-  "diretor": "Aline (substituta, sobrenome a confirmar)",
+  "diretor": "Aline Fernandes das Chagas",
   "nome_completo": "Aline Fernandes das Chagas",
   "cargo": "Diretora substituta",
   "situacao": "substituta",
@@ -363,7 +391,7 @@
   "confirmado": "nao",
   "fonte": "Ata da 26ª ROP (24/03/2021): vaga de Eduardo Leão aberta entre a 25ª e a 26ª ROP. Notícia gov.br/ANM 11/08/2021 (Ronaldo Lima assume a vaga de Eduardo Leão). Notícia gov.br/ANM 01/02/2022 «Novos Diretores Substitutos» (Roger e Julio assumem as vagas de Tasso e Débora a partir de 31/01/2022). Agência iNFRA 26/11/2026 (nome e cargo atual: Aline Fernandes das Chagas, superintendente de Gestão e Pessoas). Secundárias via busca: voto SEI/ANM nº 2524185 (26/05/2021), Boletim Insight 45ª ed. (Portaria 350/2021), espelho do DOU 06/12/2021 pg. 59 (alertadiario).",
   "fonte_url": "https://www.gov.br/anm/pt-br/assuntos/noticias/novos-diretores-substitutos-na-anm",
-  "verificar": "Identidade «Aline» = Aline Fernandes das Chagas sustentada por Portaria 350/2021 e voto SEI, que batem com os votos de «Aline» na base (abril/2021 e dez/2021–jan/2022); confirmar o sobrenome em fonte primária. Textos da Portaria 350/2021 e do ato de 31/03/2021 não lidos no DOU. Data de fim da 2ª substituição não achada (estimativa ≈ 2022-01-30). Em 26/11/2026 a Agência iNFRA noticia que o ministro escolheu Aline, Inara Oliveira Barbosa e André Elias Marques como novos substitutos; publicação no DOU não confirmada. Servidora da ANM (Superintendente de Gestão de Pessoas).",
+  "verificar": "Nome completo «Aline Fernandes das Chagas» ouvido na legenda de duas ROPs (cXfuSmk0BVs, Zze8E9AIy2I: «a diretora Aline Fernandes das Chagas») e sustentado por Portaria 350/2021 e voto SEI (via busca); legenda automática: confirmar o sobrenome em ata ou DOU. Textos da Portaria 350/2021 e do ato de 31/03/2021 não lidos no DOU. Data de fim da 2ª substituição não achada (estimativa ≈ 2022-01-30). Em 26/11/2026 a Agência iNFRA noticia que o ministro escolheu Aline, Inara Oliveira Barbosa e André Elias Marques como novos substitutos; publicação no DOU não confirmada. Servidora da ANM (Superintendente de Gestão de Pessoas).",
   "ato_dou": "Portaria ANM nº 350, de 02/12/2021 (DOU, Seção 2, dez/2021, 2ª convocação, segundo o Boletim Insight 45/2021; texto não lido no DOU)",
   "ato_dou_url": null,
   "ato_dou_detalhe": "1ª convocação a partir de 31/03/2021, após a abertura da vaga de Eduardo Leão: ato não identificado (voto SEI/ANM de 26/05/2021 assinado como «Diretora Substituta»; texto visto só em resultado de busca). 2ª: Portaria ANM nº 350, de 02/12/2021 (DOU Seção 2, atos de pessoal, dez/2021), convocação por até 180 dias, vaga decorrente do término do mandato de Tasso Mendonça Júnior (texto via Insight 45/2021 e espelho do DOU; não lido no in.gov.br).",
@@ -371,7 +399,8 @@
   "mandato_anterior": {
    "cargo": "Diretora substituta",
    "obs": "Duas substituições. 1ª: de 31/03/2021 (vaga de Eduardo Leão) até a posse de Ronaldo Lima em 11/08/2021; votos de 2021-04-23 a 2021-07-21 (30ª ROP, última com ela). 2ª: Portaria 350/2021 (vaga de Tasso, mandato terminado em dez/2021); votos de 2021-12-15 a 2022-01-26 (36ª ROP); sucessor na vaga de Tasso, Roger Romão Cabral, convocado a partir de 31/01/2022."
-  }
+  },
+  "nome_alternativo": "Aline (substituta, sobrenome a confirmar)"
  },
  {
   "diretor": "Júlio Rodrigues",

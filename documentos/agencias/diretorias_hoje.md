@@ -4,11 +4,11 @@ Gerado por `pipeline/diretorias_hoje.py` a partir de `data/<ag>/mandatos.json` (
 
 **Termina em até 6 meses:** ANA: Ana Paula Fioreze termina em 01/01/2027; ANM: Mauro Henrique Moreira Sousa termina em 04/12/2026; ANM: Caio Mário Trivellato Seabra Filho termina em 04/12/2026; ANP: Symone Christine de Santana Araújo termina em 27/03/2027; ANTAQ: Alber Furtado de Vasconcelos Neto termina em 13/12/2026; ANTAQ: Wilson Pereira de Lima Filho termina em 18/02/2027; ANTAQ: Alexandre Palmieri Florambel termina em 18/02/2027; ANTT: Felipe Queiroz termina em 18/02/2027; ANTT: Marcelo Cardoso Fonseca termina em 20/02/2027; ANPD: Miriam Wimmer termina em 15/12/2026.
 
-**Atos:** 45 de 58 em exercício com `ato_dou` (36 com link do ato); 13 com **ato a confirmar**.
+**Atos:** 46 de 58 em exercício com `ato_dou` (29 com link lido, 8 com link não lido); 12 com **ato a confirmar**.
 
 ## ANA
 
-Fonte: `data/ana/mandatos.json`; vagas: tabela IRIS. Atos: 4 de 4 em exercício com `ato_dou` (0 com link).
+Fonte: `data/ana/mandatos.json`; vagas: tabela IRIS. Atos: 4 de 4 em exercício com `ato_dou` (0 com link lido).
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Fonte: `data/ana/mandatos.json`; vagas: tabela IRIS. Atos: 4 de 4 em exercício 
 
 ## ANAC
 
-Fonte: `data/anac/mandatos.json`; vagas: `data/anac/vacancias.json`. Atos: 4 de 5 em exercício com `ato_dou` (4 com link); 1 a confirmar.
+Fonte: `data/anac/mandatos.json`; vagas: `data/anac/vacancias.json`. Atos: 4 de 5 em exercício com `ato_dou` (3 com link lido, 1 com link não lido); 1 a confirmar.
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
@@ -37,7 +37,7 @@ Linhas sem posse registrada (campo `posse` vazio): o início é a data do ato ou
 
 ## ANCINE
 
-Fonte: tabela IRIS (`data/mandatos_agencias.json`); vagas: tabela IRIS. Atos: 0 de 2 em exercício com `ato_dou` (0 com link); 2 a confirmar.
+Fonte: tabela IRIS (`data/mandatos_agencias.json`); vagas: tabela IRIS. Atos: 0 de 2 em exercício com `ato_dou` (0 com link lido); 2 a confirmar.
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
@@ -48,7 +48,7 @@ Fonte: tabela IRIS (`data/mandatos_agencias.json`); vagas: tabela IRIS. Atos: 0 
 
 ## ANEEL
 
-Fonte: `data/aneel/mandatos.json`; vagas: `data/aneel/vacancias.json`. Atos: 5 de 5 em exercício com `ato_dou` (5 com link).
+Fonte: `data/aneel/mandatos.json`; vagas: `data/aneel/vacancias.json`. Atos: 5 de 5 em exercício com `ato_dou` (5 com link lido).
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
@@ -61,14 +61,14 @@ Fonte: `data/aneel/mandatos.json`; vagas: `data/aneel/vacancias.json`. Atos: 5 d
 
 ## ANM
 
-Fonte: `data/anm/mandatos.json`; vagas: `data/anm/vacancias.json`. Atos: 4 de 5 em exercício com `ato_dou` (4 com link); 1 a confirmar.
+Fonte: `data/anm/mandatos.json`; vagas: `data/anm/vacancias.json`. Atos: 5 de 5 em exercício com `ato_dou` (5 com link lido).
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
 | Mauro Henrique Moreira Sousa | Diretor-Geral | titular | 05/12/2022 | 04/12/2026 | Nomeação: decreto de 25 de abril de 2022 (DOU) [link DOU](https://www.in.gov.br/web/dou/-/decretos-de-25-de-abril-de-2022-394848048) · texto lido em 29/11/2026 |
 | José Fernando de Mendonça Gomes Júnior | Diretor | titular | 01/09/2025 | 04/12/2028 | Nomeação: decreto de 28 de agosto de 2025 (DOU) [link DOU](https://www.in.gov.br/web/dou/-/decreto-de-28-de-agosto-de-2025-651712105) · texto lido em 29/11/2026 |
-| Caio Mário Trivellato Seabra Filho | Diretor | afastado por decisão judicial desde set/2025 (ANM não declarou vacância; Despacho DOU 05/08/2026) | 27/12/2023 | 04/12/2026 | Nomeação: decreto de 26 de dezembro de 2023 (DOU) [link DOU](https://www.in.gov.br/web/dou/-/decreto-de-26-de-dezembro-de-2023-533498882) · texto lido em 29/11/2026 |
-| Fábio Fernando Borges | Diretor substituto | substituto na vaga de Tasso Mendonça Junior | 12/2025 | — | **ato a confirmar** (ato ainda não registrado em `ato_dou`) |
+| Caio Mário Trivellato Seabra Filho | Diretor | ausente das reuniões desde 2025-09-29 (base de presença) | 27/12/2023 | 04/12/2026 | Nomeação: decreto de 26 de dezembro de 2023 (DOU) [link DOU](https://www.in.gov.br/web/dou/-/decreto-de-26-de-dezembro-de-2023-533498882) · texto lido em 29/11/2026 |
+| Fábio Fernando Borges | Diretor substituto | substituto na vaga de Tasso Mendonça Junior | 12/2025 | — | Decretos de 30/01/2025 (DOU 31/01/2025, Seção 2, designação para a lista de substituição, terceiro substituto) [link DOU](https://www.in.gov.br/web/dou/-/decretos-de-30-de-janeiro-de-2025-610203719) · texto lido em 16/11/2026 |
 | Luiz Paniago Neves | Diretor substituto | substituto na vaga de Roger Romão Cabral (encerrada 04/12/2025) | início não localizado | — | Decretos de 30/01/2025 (DOU 31/01/2025, Seção 2, designação para a lista de substituição, primeiro substituto) [link DOU](https://www.in.gov.br/web/dou/-/decretos-de-30-de-janeiro-de-2025-610203719) · texto lido em 04/12/2026 |
 | *vaga* (ex-Tasso Mendonça) | Diretoria | vaga desde 05/12/2025 | — | — | substituto(s): Fábio Fernando Borges (substituto) |
 | *vaga* (ex-Roger Cabral) | Diretoria | vaga desde 05/12/2025 | — | — | substituto(s): Luiz Paniago Neves (substituto) |
@@ -77,7 +77,7 @@ Linhas sem posse registrada (campo `posse` vazio): o início é a data do ato ou
 
 ## ANP
 
-Fonte: `data/anp/mandatos.json`; vagas: tabela IRIS. Atos: 5 de 5 em exercício com `ato_dou` (0 com link).
+Fonte: `data/anp/mandatos.json`; vagas: tabela IRIS. Atos: 5 de 5 em exercício com `ato_dou` (0 com link lido).
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
@@ -93,7 +93,7 @@ Linhas sem posse registrada (campo `posse` vazio): o início é a data do ato ou
 
 ## ANATEL
 
-Fonte: `data/anatel/mandatos.json`; vagas: `data/anatel/vacancias.json`. Atos: 5 de 5 em exercício com `ato_dou` (5 com link).
+Fonte: `data/anatel/mandatos.json`; vagas: `data/anatel/vacancias.json`. Atos: 5 de 5 em exercício com `ato_dou` (5 com link lido).
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
@@ -109,7 +109,7 @@ Linhas sem posse registrada (campo `posse` vazio): o início é a data do ato ou
 
 ## ANVISA
 
-Fonte: `data/anvisa/mandatos.json`; vagas: tabela IRIS. Atos: 4 de 5 em exercício com `ato_dou` (4 com link); 1 a confirmar.
+Fonte: `data/anvisa/mandatos.json`; vagas: tabela IRIS. Atos: 4 de 5 em exercício com `ato_dou` (0 com link lido, 4 com link não lido); 1 a confirmar.
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
@@ -122,7 +122,7 @@ Fonte: `data/anvisa/mandatos.json`; vagas: tabela IRIS. Atos: 4 de 5 em exercíc
 
 ## ANS
 
-Fonte: `data/ans/mandatos.json`; vagas: tabela IRIS. Atos: 3 de 4 em exercício com `ato_dou` (3 com link); 1 a confirmar.
+Fonte: `data/ans/mandatos.json`; vagas: tabela IRIS. Atos: 3 de 4 em exercício com `ato_dou` (0 com link lido, 3 com link não lido); 1 a confirmar.
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
@@ -136,7 +136,7 @@ Fonte: `data/ans/mandatos.json`; vagas: tabela IRIS. Atos: 3 de 4 em exercício 
 
 ## ANTAQ
 
-Fonte: `data/antaq/mandatos.json`; vagas: `data/antaq/vacancias.json`. Atos: 4 de 5 em exercício com `ato_dou` (4 com link); 1 a confirmar.
+Fonte: `data/antaq/mandatos.json`; vagas: `data/antaq/vacancias.json`. Atos: 4 de 5 em exercício com `ato_dou` (4 com link lido); 1 a confirmar.
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
@@ -151,7 +151,7 @@ Linhas sem posse registrada (campo `posse` vazio): o início é a data do ato ou
 
 ## ANTT
 
-Fonte: `data/mandatos.json`; vagas: `data/vacancias.json`. Atos: 4 de 5 em exercício com `ato_dou` (4 com link); 1 a confirmar.
+Fonte: `data/mandatos.json`; vagas: `data/vacancias.json`. Atos: 4 de 5 em exercício com `ato_dou` (4 com link lido); 1 a confirmar.
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
@@ -164,7 +164,7 @@ Fonte: `data/mandatos.json`; vagas: `data/vacancias.json`. Atos: 4 de 5 em exerc
 
 ## ANPD
 
-Fonte: `data/anpd/mandatos.json`; vagas: `data/anpd/vacancias.json`. Atos: 3 de 3 em exercício com `ato_dou` (3 com link).
+Fonte: `data/anpd/mandatos.json`; vagas: `data/anpd/vacancias.json`. Atos: 3 de 3 em exercício com `ato_dou` (3 com link lido).
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
@@ -178,7 +178,7 @@ Linhas sem posse registrada (campo `posse` vazio): o início é a data do ato ou
 
 ## ARTESP (estadual)
 
-Fonte: `data/artesp/mandatos.json`. Atos: 0 de 5 em exercício com `ato_dou` (0 com link); 5 a confirmar.
+Fonte: `data/artesp/mandatos.json`. Atos: 0 de 5 em exercício com `ato_dou` (0 com link lido); 5 a confirmar.
 
 Nota: agência estadual (SP): atos no DOE-SP e aprovação na ALESP (não DOU/Senado); DOE-SP e ALESP não abrem a partir da nuvem; o fim do mandato é o fim legal informado por notícia ou parecer, não por decreto lido.
 

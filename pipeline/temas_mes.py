@@ -6,7 +6,7 @@ Uso: python3 pipeline/temas_mes.py <ag> AAAA-MM <saida_dir> --marca iris|circle|
 o recorte é a lente (marca ● nos itens do cliente, KPI, prioridade das falas e, se o mês não tem item dele, o último item antes do mês).
 Agnóstico de agência: setor, nome e foto vêm de design.SETOR_AG / NOME_AG e do empresa.json (sem fallback fixo); nenhum número fixo: tudo vem da base.
 Biblioteca de dados: pacote_temas.py (votos: pacote_votos.py). Saída: <saida_dir>/temas_mes_<ag>_<AAAA-MM>.pdf e .html."""
-import sys, os, re, json, datetime, collections
+import sys, os, re, json, math, datetime, collections
 _AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, _AQUI)
 arg = lambda k, x=None: sys.argv[sys.argv.index(k) + 1] if k in sys.argv and sys.argv.index(k) + 1 < len(sys.argv) else x
 if len(sys.argv) < 4 or sys.argv[1].startswith("--"): sys.exit(__doc__)
@@ -75,7 +75,7 @@ d.CSS += f"""
 .sk{{display:flex;height:11px;width:100%;background:{d.NEVOA}}}.sk i{{display:block;height:100%}}.lg{{font-size:9.5pt;color:{d.CINZA};margin-right:.18in;white-space:nowrap}}.lg i{{display:inline-block;width:11px;height:9px;margin-right:5px}}
 .cx{{border-left:3px solid {d.LILAS};background:{d.NEVOA};padding:.08in .14in;font-size:10pt;line-height:1.35}}.cx b{{color:{d.AZUL}}}.cx a,.tt a{{white-space:nowrap}}
 .tc{{font-size:10.5pt;line-height:1.4}}.tc li{{margin:.03in 0}}.q2{{display:grid;grid-template-columns:1fr 1fr;gap:.1in .45in}}.q2 blockquote.q{{font-size:11pt;line-height:1.4;margin:.07in 0}}.q2 blockquote.q cite{{font-size:9.5pt;line-height:1.3}}
-.mk{{color:{d.AZUL};font-weight:700}}.mo{{color:{d.CINZA}}}.chip b{{font-weight:600}}
+.nn{{white-space:nowrap}}.mk{{color:{d.AZUL};font-weight:700}}.mo{{color:{d.CINZA}}}.chip b{{font-weight:600}}
 .mcs{{display:flex;gap:.06in;align-items:flex-end;margin-top:.05in}}.mc{{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;border-bottom:1px solid {d.TINTA};padding-bottom:3px}}.mc b{{font-size:11pt;font-weight:500;color:{d.AZUL}}}.mc i{{display:block;width:55%;background:{d.AZUL2}}}.mc.cur i{{background:{d.AZUL}}}
 .mcl{{display:flex;gap:.06in}}.mcl div{{flex:1;text-align:center;font-size:9.5pt;line-height:1.3}}.mcl small{{display:block;color:{d.CINZA};font-size:9pt}}
 """
@@ -85,7 +85,8 @@ def txt_item(i, n=62): return PV.corte_limpo(re.sub(r"\s+", " ", i["assunto"] or
 def lk(i, rot="▶ item"): return f'<a href="{mapa_tema.link(i["video_id"], i["ts"])}">{rot}</a>'
 def marca_rec(i):
     s, _ = RC.marca(i); return f'<span class="mk">{s}</span> ' if s == "●" else (f'<span class="mo">{s}</span> ' if s else "")
-def nome_rel(i): return E(i["rel"]) if i["rel"] else E(re.sub(r"[()]", "", (i["relator"] or "").strip()) or "relator não identificado")
+NM = lambda n: f'<span class="nn">{E(n)}</span>'  # nome inteiro numa linha só: a marca «(ex-diretor, período)» entra junto e não quebra no meio
+def nome_rel(i): return NM(i["rel"]) if i["rel"] else E(re.sub(r"[()]", "", (i["relator"] or "").strip()) or "relator não identificado")
 def pl_item(n): return tx(n, "item", "itens")
 HAS_O = any(RC.marca(i)[0] == "○" for i in ITS)
 LEG_O = (f"○ {NENT or 'cliente'} citada, ou mesmo tema com outra parte: não conta como item do cliente. " if HAS_O else "")
@@ -126,7 +127,7 @@ leg = d.legenda_visual((NIT, "itens votados no mês"), [(NDEC, "decididos"), (le
 soma_t = sum(len(v) for v in TEMAS.values())
 rel_tema = ""
 if len(TOP) <= 6:  # poucos temas: sobra página; cruza tema × relator (quem relata o quê)
-    rel_tema = "<h3>Quem relatou em cada tema (itens)</h3>" + d.tabela(["Tema", "Relatores"], [[E(T.rotulo_tema(t)), E(", ".join(f"{n} ({k})" for n, k in collections.Counter(i["rel"] or "relator não identificado" for i in v).most_common(4)))] for t, v in RANK[:4]], ["28%", "72%"]).replace('class="tt"', 'class="tt cp"')
+    rel_tema = "<h3>Quem relatou em cada tema (itens)</h3>" + d.tabela(["Tema", "Relatores"], [[E(T.rotulo_tema(t)), ", ".join(f"{NM(n)} ({k})" for n, k in collections.Counter(i["rel"] or "relator não identificado" for i in v).most_common(4))] for t, v in RANK[:3]], ["28%", "72%"]).replace('class="tt"', 'class="tt cp"')
 S.append(d.tecnica("01 · Temas", "Temas mais votados no mês", leg + f'<div class="c2 tm"><div><h3>Itens por tema, com o resultado de cada um</h3>{bar}{rel_tema}</div><div><h3>Item mais recente de cada tema</h3>{cx}</div></div>', AG,
     f"{NIT} itens e {len(RANK)} temas (n baixo): um item pode ter vários temas, por isso as barras somam {soma_t}. Vista, retirada e adiamento não são decisão. Itens votados em bloco ficam fora. " + LEG_O + RODAPE_BASE))
 
@@ -178,14 +179,14 @@ for n in ORD:
     bar3 = '<div class="sk">' + "".join(f'<i style="width:{100 * k / ssum:.1f}%;background:{CORES[b]}"></i>' for b, k in seg if k) + "</div>"
     mand = P._no_mes(n) or {}
     cargo = P.cargo(n) + (f" · mandato até {T.mm_aaaa(T._fim(mand))}" if P.ex(n) and T._fim(mand) != "9999" else "")
-    rows3.append([f'<div class="pc"><span class="ib">{E(P.iniciais(n))}</span><div><b>{E(n)}</b><span class="cg">{E(cargo)}</span></div></div>',
+    rows3.append([f'<div class="pc"><span class="ib">{E(P.iniciais(n))}</span><div><b class="nn">{E(n)}</b><span class="cg">{E(cargo)}</span></div></div>',
                   str(nv), f'{len(rel_i)}' + (f" ({rel_venc} vencido)" if rel_venc else ""), (f"{r['acomp_dec']} de {base}" if base else "—"), (f"{r['div_dec']} de {base}" if base else "—"),
                   str(r["vista"]), str(outro), bar3, E(temas_rel)])
 n_rel_v = sum(1 for v in VOTOS if v["b"] == "relatou"); n_ac = sum(1 for v in VOTOS if v["b"] == "acompanhou")
 leg3 = d.legenda_visual((len(VOTOS), "registros de voto no mês (n)"), [(n_rel_v, "votos do relator no próprio item"), (n_ac, "acompanharam o relator"), (len(VOTOS) - n_rel_v - n_ac, "divergiram, vista ou sem voto")],
                         [tx(len(ORD), "diretor(a) com voto ou relatoria", "diretores com voto ou relatoria"), "n baixo: menos de 20 itens por diretor no mês"])
 legc = "".join(f'<span class="lg"><i style="background:{CORES[b]}"></i>{t}</span>' for b, t in (("relatou", "relatou"), ("acompanhou", "acompanhou"), ("divergiu", "divergiu ou vencido"), ("vista", "vista"), ("outro", "sem voto registrado")))
-tab3 = d.tabela(["Diretor(a)", "Itens (n)", "Relatou", "Acompanhou o relator", "Divergiu ou vencido", "Vista", "Sem voto", "Distribuição", "Temas que relatou"], rows3, ["25%", "7%", "9%", "11%", "11%", "5%", "6%", "11%", "15%"]).replace('class="tt"', 'class="tt cp"')
+tab3 = d.tabela(["Diretor(a)", "Itens (n)", "Relatou", "Acompanhou o relator", "Divergiu ou vencido", "Vista", "Sem voto", "Distribuição", "Temas que relatou"], rows3, ["28%", "7%", "9%", "10%", "10%", "5%", "6%", "10%", "15%"]).replace('class="tt"', 'class="tt cp"')
 sem_linha = [i for i in ITS if i["rel"] and i["rel"] not in {v["diretor"] for v in POR.get(i["id"], [])}]
 vnc = [(v, i) for i in ITS for v in POR.get(i["id"], []) if v["b"] == "outro" and v["categoria"] == "vista"]
 nota3 = "".join(f'<p style="font-size:9.5pt;color:{d.CINZA};margin:.04in 0 0">{t}</p>' for t in (
@@ -196,68 +197,82 @@ S.append(d.tecnica("03 · Diretoria", "Quem relatou e como votou cada diretor", 
 
 # ------------------------------------------------------------------ 04 · divergências, vencidos e vistas
 rv_n = sum(1 for i in ITS if i["rv"]); dv_votos = sum(len(i["dv"]) for i in ITS)
-chips4 = [(f"{len(DIVI)} de {NDEC}" if NDEC else "—", "itens decididos com voto divergente ou vencido")] + ([(dv_votos, "votos divergentes ou vencidos nesses itens")] if DIVI else []) + ([(rv_n, "itens com o relator vencido")] if rv_n else []) + [(len(VISTA), "itens com vista concedida"), (NS, "sessões no mês")]
+chips4 = [(f"{len(DIVI)} de {NDEC}" if NDEC else "—", "itens decididos com voto divergente ou vencido")] + ([(dv_votos, "votos divergentes ou vencidos nesses itens")] if DIVI else []) + ([(rv_n, "itens com o relator vencido")] if rv_n else []) + [(len(VISTA), "itens com vista concedida")]
 chips4 = '<div class="chips" style="margin-top:.02in">' + "".join(f'<span class="chip"><b>{E(str(a))}</b> {E(t if str(a) != "1" else t.replace("itens", "item").replace("votos", "voto").replace("sessões", "sessão"))}</span>' for a, t in chips4) + "</div>"
 SELEC = [i for i in ITS if i["div"] or i["cls"] == "vista" or i["vs"]]
 CAP4 = 7
 def cel_div(i):
-    nm = [f"{v['diretor']} (relator vencido)" for v in i["rv"]] + [f"{v['diretor']} ({T.rot_voto(v)})" for v in i["dv"]]
-    return E("; ".join(nm)) if nm else "—"
+    nm = [f"{NM(v['diretor'])} (relatoria vencida)" for v in i["rv"]] + [f"{NM(v['diretor'])} ({E(T.rot_voto(v))})" for v in i["dv"]]
+    return "; ".join(nm) if nm else "—"
 def cel_vista(i):
     if not i["vs"] and i["cls"] != "vista": return "—"
     if not i["vs"]: return "autoria não confirmada pela ata"
-    return E("; ".join(f"{v['diretor']} ({T.rot_voto(v)})" for v in i["vs"]))
+    return "; ".join(f"{NM(v['diretor'])} ({E(T.rot_voto(v))})" for v in i["vs"])
 rows4 = [[f"{marca_rec(i)}{E(i['sess'])} · {E(str(i['item']))} {lk(i, '▶')}", E(txt_item(i, 70)), nome_rel(i), E(i["rot"]), cel_div(i), cel_vista(i)] for i in SELEC[:CAP4]]
 if rows4:
-    tab4 = d.tabela(["Sessão · item", "Assunto", "Relator(a)", "Resultado", "Divergiu ou vencido", "Vista"], rows4, ["13%", "25%", "13%", "10%", "20%", "19%"]).replace('class="tt"', 'class="tt cp"')
+    tab4 = d.tabela(["Sessão · item", "Assunto", "Relator(a)", "Resultado", "Divergiu ou vencido", "Vista"], rows4, ["15%", "24%", "14%", "10%", "19%", "18%"]).replace('class="tt"', 'class="tt cp"')
     tab4 += (f'<p style="font-size:9.5pt;color:{d.CINZA};margin:0">Mostrados {CAP4} de {len(SELEC)} itens com divergência ou vista.</p>' if len(SELEC) > CAP4 else "")
 else:
     tab4 = f'<div class="cx">Entre os {pl_item(NDEC)} decididos em {E(mes_nome)}, {"nenhum teve" if NDEC else "não houve"} voto divergente ou vencido, e não houve vista na base. Cada item vale pelo próprio resultado na sessão.</div>'
 CTX = T.contexto(c, CANON, MES, 12)
 mnome = lambda m: f"{T.MESES[int(m[5:7]) - 1][:3]}/{m[2:4]}"
-def chart(chave, titulo, den, alt=0.62):
+def chart(chave, titulo, den, alt=0.42):
     mx = max([x[chave] for x in CTX] + [1]); H = alt * 96
     cols = "".join(f'<div class="mc{" cur" if x["mes"] == MES else ""}"><b>{x[chave]}</b><i style="height:{max(2, H * x[chave] / mx):.0f}px"></i></div>' for x in CTX)
     rotc = "".join(f'<div>{mnome(x["mes"])}<small>{x[chave]} de {x[den]}</small></div>' for x in CTX)
     return f'<h3>{titulo}</h3><div class="mcs">{cols}</div><div class="mcl">{rotc}</div>'
 bloco_ctx = chart("div", "Itens decididos com divergência ou vencido, mês a mês (mais recente à esquerda; embaixo: x de y decididos)", "dec")
-if len(rows4) <= 3: bloco_ctx += chart("vista", "Itens com vista concedida, mês a mês (embaixo: x de y itens do mês)", "itens", 0.5)
+if len(rows4) <= 3: bloco_ctx += chart("vista", "Itens com vista concedida, mês a mês (embaixo: x de y itens do mês)", "itens", 0.34)
 S.append(d.tecnica("04 · Divergências e vistas", "Divergências, votos vencidos e vistas do mês", chips4 + tab4 + bloco_ctx, AG,
     "Divergência = item decidido com voto vencido ou divergente, ou com o relator vencido; vista, retirada e adiamento não contam. n baixo: poucos itens decididos por mês. " + LEG_O + RODAPE_BASE))
 
 # ------------------------------------------------------------------ 05 · falas no minuto
-def candidatas():
+def _score(v, i, cue, f):
+    sc = (60 if RC.no_recorte(i) else (30 if RC.papel(i) in ("citada", "tema") else 0)) + {"divergiu": 50, "pediu vista": 45, "voto-vista": 40, "relatou": 0}[cue] + min(len(f), 220) / 10
+    if re.match(r"(Diante do exposto|Eh,? )", f) or re.search(r"\b(\w{2,}) \1\b", f): sc -= 18  # abertura de rotina e gagueira da legenda
+    if len(f) < 70: sc -= 25
+    return sc
+def candidatas(its, votos, extra=0):
     out = []
-    for v in VOTOS:
+    idx = {i["id"]: i for i in its}
+    for v in votos:
         cue = T.cue_do_voto(v)
-        if not cue: continue
-        i = next((x for x in ITS if x["id"] == v["item_id"]), None)
-        if i is None: continue
+        i = idx.get(v["item_id"])
+        if not cue or i is None: continue
         f = T.fala_propria(v, cue, 250)
-        if not f: continue
-        sc = (60 if RC.no_recorte(i) else (30 if RC.papel(i) in ("citada", "tema") else 0)) + {"divergiu": 50, "pediu vista": 45, "voto-vista": 40, "relatou": 0}[cue] + min(len(f), 220) / 10
-        if re.match(r"(Diante do exposto|Eh,? )", f) or re.search(r"\b(\w{2,}) \1\b", f): sc -= 18  # abertura de rotina e gagueira da legenda
-        if len(f) < 70: sc -= 25
-        if re.match(r"Diante do exposto", f) and len(f) < 90: continue  # fórmula de abertura sem conteúdo
-        out.append((sc, v, i, cue, f))
-    return sorted(out, key=lambda x: -x[0])
+        if not f or (re.match(r"Diante do exposto", f) and len(f) < 90): continue  # fórmula de abertura sem conteúdo
+        i.setdefault("sess", T.rotulo_sessao(AG, i["numero"], i["data"]))
+        out.append((_score(v, i, cue, f) + extra, v, i, cue, f))
+    return out
 NF = 8
+cand = candidatas(ITS, VOTOS, 1000)
+if len(cand) < 5:  # mês com poucas falas de posição declarada: completa com os meses anteriores (datas à vista em cada fala)
+    for m in T.meses_com_item(c, MES, 6)[1:]:
+        its_m, _ = T.carregar_itens(c, m); votos_m, _, _ = T.classificar(c, its_m, m, CANON)
+        cand += candidatas(its_m, votos_m)
+cand.sort(key=lambda x: -x[0])
+def _altura(qs):
+    """Altura estimada (pol) da grade de 2 colunas: por linha, a maior fala + a linha de fonte."""
+    h = [math.ceil(len(f) / 70) * 0.19 + 0.58 for _, _, _, f in qs]
+    return sum(max(h[k:k + 2]) for k in range(0, len(h), 2))
 esc5, cd, ci = [], collections.Counter(), collections.Counter()
-for sc, v, i, cue, f in candidatas():
+for sc, v, i, cue, f in cand:
     if cd[v["diretor"]] >= 2 or ci[i["id"]] >= 2 or len(esc5) >= NF: continue
-    cd[v["diretor"]] += 1; ci[i["id"]] += 1; esc5.append((v, i, cue, f))
-esc5.sort(key=lambda x: (x[1]["data"][:10], x[1]["id"]), reverse=True)
+    novo = sorted(esc5 + [(v, i, cue, f)], key=lambda x: (x[1]["data"][:10], x[1]["id"]), reverse=True)
+    if _altura(novo) > 4.7: continue  # não cabe na página: tenta uma fala mais curta
+    cd[v["diretor"]] += 1; ci[i["id"]] += 1; esc5 = novo
 blocos5 = []
 for v, i, cue, f in esc5:
     quem = f"{v['diretor']}, {P.cargo(v['diretor']).lower()}"
     onde = f"{i['sess']}, item {i['item']}, {T.fmtd(i['data'])}: {T.rot_voto(v)}. Assunto: {PV.corte_limpo(re.sub(chr(10), ' ', i['assunto'] or ''), 70)}"
     blocos5.append(d.citacao(f, quem, onde, PV.link(v)))
-n_rec_f = sum(1 for v, i, cue, f in esc5 if RC.no_recorte(i))
+n_mes_f = sum(1 for v, i, cue, f in esc5 if i["data"].startswith(MES)); n_rec_f = sum(1 for v, i, cue, f in esc5 if i["data"].startswith(MES) and RC.no_recorte(i))
 if len(blocos5) >= 2:
     corpo5 = f'<div class="q2">{"".join(blocos5)}</div>'
 else:
-    corpo5 = f'<div class="cx">Fala literal de diretor com posição declarada não localizada nos itens de {E(mes_nome)} na transcrição até {HOJE_FMT}; para ver os votos item a item use a página 03 e abra o vídeo no minuto do item.</div>'
-orig5 = ("" if not (EMP and esc5) else (f"{n_rec_f} de {len(esc5)} falas são de itens do recorte do cliente. " if NREC else "O recorte do cliente não teve item no mês: as falas vêm de outros itens da pauta. "))
+    corpo5 = f'<div class="cx">Fala literal de diretor com posição declarada não localizada nos itens de {E(mes_nome)} (nem nos cinco meses anteriores) na transcrição até {HOJE_FMT}; para ver os votos item a item use a página 03 e abra o vídeo no minuto do item.</div>'
+orig5 = ("" if not esc5 else (f"{n_mes_f} de {len(esc5)} falas são de {mes_nome}; as outras são de meses anteriores (o mês teve poucas falas com posição declarada). " if n_mes_f < len(esc5) else "")
+         + ("" if not EMP else (f"{n_rec_f} de {n_mes_f} falas do mês são de itens do recorte do cliente. " if NREC else "O recorte do cliente não teve item no mês: as falas vêm de outros itens da pauta. ")))
 S.append(d.tecnica("05 · Falas", "O que os diretores disseram ao votar, no minuto", corpo5, AG,
     "Fala do próprio diretor, no minuto em que declarou relato, vista ou divergência; mais recentes primeiro. " + orig5 + RODAPE_BASE))
 

@@ -13,7 +13,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `05_indexar.py` | Carrega data/analise/*.analise.json em data/regulacao.db (tabelas de schema2.sql) e normaliza diretores, temas e categorias de voto. |
 | `07_preparar_eventos.py` | Prepara resumos de leitura (data/analise_eventos/<id>.md) de audiências/participativas/workshops/romeiros: abertura (15 min), janelas ±75 s em torno de falas/menções de diretores e encerramento, com… |
 | `ag.sh` | Roda qualquer comando do pipeline para uma agência. A ANTT (piloto) usa a raiz (data/); as demais usam data/<sigla>/ através de uma «raiz virtual» data/<sigla>/.raiz (data -> ..,… |
-| `agenda_comparativa.py` | Atalho: python3 pipeline/agenda_comparativa.py clientes/<x>/<pasta> (= pipeline/monitoramento.py <pasta> agenda) |
+| `agenda_comparativa.py` | Documento 3 «Agenda e inteligência comparativa» do pacote cliente completo (docs/PACOTE_CLIENTE_SPEC.md, 04/12/2026). PDF AUTÔNOMO de 7 páginas, com capa própria (design.capa), padrão do dossiê… |
 | `alerta_pauta.py` | Alerta pré-pauta (produto D): 1–2 páginas antes da próxima reunião, por cliente. Cruza a pauta publicada (pipeline/pautas.py) com os aliases/temas do cliente; sem pauta publicada, usa o calendário… |
 | `amostra.py` | Conferência por amostra. Uso: amostra.py sortear / comparar sortear: sorteia (semente fixa) 6 reuniões por ano (2019-2024) e 3 itens por reunião; grava data/qualidade/amostra_cega.json (sem votos) e… |
 | `apresentacao_nery.py` | Apresentação institucional do Grupo Nery (comercial), no padrão visual dos relatórios, com densidade de whitepaper. Não cita ferramenta, repositório nem método de coleta. Uso: python3… |
@@ -74,6 +74,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `pacote_mandatos.py` | Mandatos, atos do DOU e cadeiras para os documentos do pacote «cliente completo» (Doc1A diretoria e mandatos; reaproveitável por boletim, radar e dossiês). Sem argv e sem banco: lê data/<ag>/… |
 | `pacote_mensal.sh` | Pacote mensal do cliente (skill pacote-mensal): 4 PDFs + checagens + cópia para entrega/. Uso: bash pipeline/pacote_mensal.sh clientes/<x>/<pasta> AAAA-MM |
 | `pacote_raio_x.py` | Documento 1B «Raio-X dos processos» do pacote cliente completo (docs/PACOTE_CLIENTE_SPEC.md, 04/12/2026). PDF AUTÔNOMO de 7 páginas, com capa própria (design.capa), padrão do dossiê (design.py): capa… |
+| `pacote_temas.py` | Dados do Documento 2 «Temas mais votados do mês» (pacote cliente completo, docs/PACOTE_CLIENTE_SPEC.md, 04/12/2026). Biblioteca sem argv: o gerador de páginas é pipeline/temas_mes.py. Agnóstico de… |
 | `pacote_votos.py` | Votos por diretor para os documentos do pacote «cliente completo» (Doc1A comparadores; reaproveitável por boletim e radar). Mesma regra de divergência do dossie_entidade.py (_div_regra), sem a… |
 | `painel_dados.py` | Gera os JSONs do painel web (Painel ANTT · ANM) a partir dos bancos. Uso: python3 pipeline/painel_dados.py [pasta_saida] Depois: subir cada JSON como asset do artifact e atualizar… |
 | `pautas.py` | Pautas futuras e calendário (Proposta 2, bloco 4 · Agenda). Só fontes públicas; nada de contornar bloqueio. Uso: python3 pipeline/pautas.py <ag> [--proximas 3] - Calendário oficial:… |
@@ -110,13 +111,14 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `senado_indicacoes.py` | Indicações de diretores de agências reguladoras federais ao Senado (MSF = mensagens do Presidente da República). Fonte única: Dados Abertos do Senado (público, abre da nuvem e do Mac): lista do ano… |
 | `similares.py` | Casos semelhantes (Proposta 2, bloco 7): os N itens da base mais parecidos com um texto (assunto de pauta, resumo de processo), por busca textual ponderada (FTS5/bm25) + bônus por tema e empresa.… |
 | `split.py` | — |
-| `temas_mes.py` | Documento «Temas mais votados do mês» de uma agência (doc 2 do pacote demo/Ouro): ranking de temas decididos no mês, votos e divergências por tema, e o item mais recente de cada tema com relator,… |
+| `temas_mes.py` | Documento 2 do pacote «cliente completo»: «Temas mais votados do mês» de uma agência (7 páginas, docs/PACOTE_CLIENTE_SPEC.md). capa com KPIs do mês · 01 temas mais votados (barras, n) · 02 resultado… |
 | `tirar_fundo.py` | Tira o fundo de logos/imagens (fundo uniforme) e grava versões transparentes, recortadas justo: <nome>_semfundo.png logo colorido sem fundo (para páginas claras) [fundo claro/liso: modo padrão]… |
 | `transparencia.py` | Quadro comparativo de transparência e facilidade das agências (skill transparencia-agencias). Lê data/<ag>/transparencia.json (notas do agente auditor-transparencia) + números da base e escreve… |
 | `triagem_eventos.py` | Triagem de eventos (audiências, workshops, participativas) por prioridade de análise (skill triagem-eventos). alta = audiência/consulta pública, tomada de subsídios, esclarecimento de leilão, revisão… |
 | `vacancias.py` | Estatísticas de vacância de cadeira titular a partir de data/vacancias.json. Uso: python3 pipeline/vacancias.py [agencia] Gera agencias/<agencia>/mandatos/{README.md,vacancias.csv}. |
 | `validar.py` | Valida data/analise/*.analise.json: JSON válido e campos mínimos. Uso: validar.py |
 | `validar_evento.py` | Valida data/analise_eventos/*.evento.json. Uso: python3 pipeline/validar_evento.py |
+| `validar_mandatos.py` | Valida data/<ag>/mandatos.json e data/<ag>/vacancias.json (a ANTT fica na raiz: data/mandatos.json, data/vacancias.json). Regras: JSON válido; raiz é lista de objetos; mandatos têm `diretor` ou… |
 | `whisper_mac.sh` | TRANSCRIÇÃO POR ÁUDIO (Whisper) das reuniões SEM legenda utilizável — rodar NO MAC (o YouTube bloqueia download na nuvem). Só rode com aprovação do responsável. Baixa apenas o áudio, transcreve… |
 
 ## Skills (`.claude/skills/`)
