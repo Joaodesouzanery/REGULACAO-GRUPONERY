@@ -29,9 +29,16 @@ def tokens(s, dobrar=False):
 
 
 def segundos(ts):
-    """'h:mm:ss' ou 'mm:ss' → segundos (None/vazio → 0, como o organizar.py sempre fez)."""
+    """'h:mm:ss' ou 'mm:ss' → segundos (None/vazio → 0, como o organizar.py sempre fez). Para montar link use seg_link()."""
     h = [int(x) for x in (ts or "0:0:0").split(":")][-3:]
     return sum(a * b for a, b in zip(reversed(h), (1, 60, 3600)))
+
+
+def seg_link(ts):
+    """Minuto para o &t= do link: segundos de 'h:mm:ss'/'mm:ss', ou None quando o voto não tem minuto (ts vazio/None ou «0:00:00», que é placeholder
+    de «sem minuto» e não o início do vídeo). None → link sem &t= (nunca &t=0s)."""
+    s = segundos(ts) if ts else 0
+    return s or None
 
 
 _ATAS = {}
@@ -51,9 +58,10 @@ def link_ata(video_id, analise_dir=None):
 
 
 def link_video(video_id, seg=None, analise_dir=None):
-    """Link do vídeo no minuto (&t=seg s). Para video_id «ata_*»: URL da ata oficial (ou vazio), sem &t=. Mesma regra de consulta.link()."""
+    """Link do vídeo no minuto (&t=seg s). Para video_id «ata_*»: URL da ata oficial (ou vazio), sem &t=. seg None ou 0 (sem minuto): link do vídeo SEM &t=
+    (nunca &t=0s; mesma ideia de consulta.link())."""
     if str(video_id).startswith("ata_"): return link_ata(video_id, analise_dir)
-    return f"https://www.youtube.com/watch?v={video_id}" + (f"&t={seg}s" if seg is not None else "")
+    return f"https://www.youtube.com/watch?v={video_id}" + (f"&t={seg}s" if seg else "")
 
 
 def _contido(a, b):
@@ -128,32 +136,75 @@ _PAREN_VAZIO = re.compile(r"\s*\(\s*\)")
 _PONTO_SOLTO = re.compile(r"\s*[;,]\s*(?=[.;])|\s*[;,]\s*$")  # «A;.» → «A.»  ·  «A;» → «A»
 
 
+def _grupos(t):
+    """[(i, j)] dos grupos de parênteses de nível 0 em t (t[i] == «(» e t[j-1] == «)»); abertura sem fecho fica de fora."""
+    out, nivel, ini = [], 0, 0
+    for k, ch in enumerate(t):
+        if ch == "(":
+            if nivel == 0: ini = k
+            nivel += 1
+        elif ch == ")" and nivel:
+            nivel -= 1
+            if nivel == 0: out.append((ini, k + 1))
+    return out
+
+
+def _pecas(t):
+    """[(i, j)] das orações de t (separadas por « | » ou por «.»/«;» + espaço), sem separar o que está DENTRO de parênteses."""
+    gs = _grupos(t); out, ini = [], 0
+    for m in re.finditer(r"\s+\|\s+|(?<=[.;])\s+", t):
+        if any(i < m.start() < j for i, j in gs): continue
+        out.append((ini, m.start())); ini = m.end()
+    return out + [(ini, len(t))]
+
+
+def _cortar(t, motivo=True):
+    """Tira de t as orações que citam a tabela IRIS (sempre) ou um motivo de saída/afastamento (só com motivo=True). → (texto, cortou, omitiu_motivo).
+    Parênteses ficam balanceados: se a menção está DENTRO de um parêntese, só a oração de dentro cai e o texto de fora (ex.: o marcador «estimado»,
+    «aproximado») permanece; se o parêntese ficar vazio, ele some. Sem nada a tirar devolve t intacto."""
+    spans = _pecas(t); novas = []; cortou = omit = descartou = False
+    for a, b in spans:
+        p = t[a:b]; gs = _grupos(p)
+        fora = "".join(p[x:y] for x, y in zip([0] + [j for _, j in gs], [i for i, _ in gs] + [len(p)]))  # a oração sem o conteúdo dos parênteses
+        if _IRIS.search(fora): descartou = True; novas.append(None); continue
+        if motivo and _MOT.search(fora): descartou = omit = True; novas.append(None); continue
+        for i, j in reversed(gs):
+            novo, c, o = _cortar(p[i + 1:j - 1], motivo)
+            if not c: continue
+            cortou = True; omit = omit or o
+            p = (p[:i] + f"({novo})" + p[j:]) if novo.strip() else (p[:i].rstrip() + p[j:])
+        novas.append(p)
+    if not (descartou or cortou): return t, False, False
+    if not descartou:  # só orações dentro de parênteses mudaram: os separadores de fora ficam como estavam
+        r, ant = "", 0
+        for (a, b), p in zip(spans, novas): r += t[ant:a] + p; ant = b
+        return r + t[ant:], True, omit
+    fim = t.rstrip().endswith(".")
+    r = "; ".join(x for x in (re.sub(r"[;.\s]+$", "", p.strip()) for p in novas if p is not None) if x)
+    return (r + "." if r and fim else r), True, omit
+
+
 def _limpar_txt(t):
-    """→ (texto sem IRIS e sem motivo, motivo_omitido). Texto com URL pública fica intacto (motivo com fonte visível ao lado).
+    """→ (texto sem IRIS e sem motivo, motivo_omitido). A menção à tabela IRIS cai SEMPRE, inclusive em texto com URL; o filtro de motivo só vale sem URL
+    (texto com URL pública fica com o motivo, com a fonte visível ao lado).
     Ao tirar o motivo tira a oração inteira («na vaga aberta pela renúncia de X (MSF 24/2022)» → «(MSF 24/2022)»), nunca sobra «na vaga aberta» solto."""
-    if not isinstance(t, str) or _URL.search(t): return t, False
-    orig = t
-    while True:
-        n = _PAREN.sub("", t)
-        if n == t: break
-        t = n
-    for r in _TRIM: t = r.sub("", t)
-    t = _VAGA_SOLTA.sub("", t); t = _PAREN_VAZIO.sub("", t); t = _PONTO_SOLTO.sub("", t)
-    while True:
-        n = _PAREN.sub("", t)
-        if n == t: break
-        t = n
-    omit = t != orig
-    pecas = re.split(r"\s+\|\s+|(?<=[.;])\s+", t); manter = []; cortou = False
-    for p in pecas:
-        if _IRIS.search(p): cortou = True; continue
-        if _MOT.search(p): cortou = omit = True; continue
-        manter.append(p.strip())
-    if cortou:
-        fim = t.rstrip().endswith(".")
-        t = "; ".join(x for x in (re.sub(r"[;.\s]+$", "", p) for p in manter) if x)
-        if t and fim: t += "."
-    return t, omit
+    if not isinstance(t, str): return t, False
+    com_url = bool(_URL.search(t)); omit = False
+    if not com_url:
+        orig = t
+        while True:
+            n = _PAREN.sub("", t)
+            if n == t: break
+            t = n
+        for r in _TRIM: t = r.sub("", t)
+        t = _VAGA_SOLTA.sub("", t); t = _PAREN_VAZIO.sub("", t); t = _PONTO_SOLTO.sub("", t)
+        while True:
+            n = _PAREN.sub("", t)
+            if n == t: break
+            t = n
+        omit = t != orig
+    t, _, om = _cortar(t, motivo=not com_url)
+    return t, omit or om
 
 
 def _limpar(v):
@@ -226,11 +277,12 @@ def falas_do_diretor(conexao, nome, limite=40, analise_dir=None):
 
 def votos_csv(conn, nome, analise_dir=None):
     """votos.csv da pessoa (diretores/<ag>/<nome>/ e agencias/<ag>/diretores/<nome>/; organizar.py e diretores_pasta.py usam esta mesma função).
-    Coluna link: vídeo no minuto (&t=segundos); para ata sem vídeo («ata_*») o PDF da ata (meta.url) sem &t=, ou vazio se a análise não tiver url."""
+    Coluna link: vídeo no minuto (&t=segundos); voto sem minuto (ts vazio ou 0:00:00): link do vídeo sem &t=; para ata sem vídeo («ata_*») o PDF da ata (meta.url)
+    sem &t=, ou vazio se a análise não tiver url."""
     import csv, io
     buf = io.StringIO(); w = csv.writer(buf); w.writerow(["data", "reuniao", "item", "relator", "assunto", "voto", "categoria", "ts", "justificativa", "confianca", "link"])
     for r in conn.execute("select r.data, r.numero, i.item, i.relator, i.assunto, v.voto, v.categoria, v.ts, v.justificativa, v.confianca, r.video_id from votos v join itens i on i.id=v.item_id join reunioes r on r.id=i.reuniao_id where v.diretor=? order by r.data", (nome,)):
-        w.writerow([*list(r)[:10], link_video(r[10], segundos(r[7]), analise_dir)])
+        w.writerow([*list(r)[:10], link_video(r[10], seg_link(r[7]), analise_dir)])
     return buf.getvalue()
 
 
@@ -345,26 +397,28 @@ def _periodo_perfil(p):
     return None
 
 
-_FIM_EM_ATO = {"legal", "decreto", "ato", "dou", "lei", "portaria", "oficial", "confirmado"}  # fim_legal_tipo que vale como confirmado em ato
+_FIM_EM_ATO = {"decreto", "ato", "dou", "lei", "portaria", "oficial", "confirmado"}  # fim_legal_tipo que já diz que o fim consta de ato
 
 
 def status_fim_legal(m):
-    """'legal' (fim legal confirmado em ato) · 'estimado' · 'a confirmar'. Só o primeiro autoriza o rótulo «fim legal».
-    Tipo estimado/inferido → estimado; «não confirmado», baixa confiança ou tipo desconhecido → a confirmar. Sem tipo (agências sem fim_legal_tipo):
-    vale se o próprio registro traz o ato (fim_dou; ou confirmado = sim, ou DOU conferido/ato com link e confirmado vazio, desde que a confiança não seja baixa)."""
+    """'legal' · 'prazo' · 'estimado' · 'a confirmar'. Só 'legal' autoriza o rótulo «fim legal»: o fim consta de ato (fim_dou/fim_dou_url) ou o registro está
+    confirmado = sim, sem confiança baixa e sem renúncia. Regras, nesta ordem:
+    tipo estimado/inferido → estimado · tipo «não confirmado»/«a confirmar», renúncia ou confiança baixa → a confirmar ·
+    tipo «legal» (data derivada do prazo legal do mandato): legal só com confirmado = sim, ou com fim_dou e confirmado diferente de não; senão prazo
+    («prazo legal (a confirmar em ato)») · tipo de ato (decreto, portaria…): legal, salvo confirmado = não · sem tipo: confirmado = não → a confirmar;
+    fim_dou presente → legal; confirmado = sim → legal; o resto (inclusive dou_conferido/ato_dou_url, que são da NOMEAÇÃO e não provam o fim) → a confirmar."""
     t = norm(str(m.get("fim_legal_tipo") or "")); conf = norm(str(m.get("confirmado") or ""))
-    if t.startswith(("estimad", "inferid")): return "estimado"
-    if "confirmar" in t or t.startswith("nao"): return "a confirmar"
+    nao, sim = conf.startswith("nao"), conf.startswith("sim")
     fim_dou = bool(m.get("fim_dou") or m.get("fim_dou_url"))
-    if not t and fim_dou: return "legal"  # sem tipo, mas o próprio registro cita o ato do DOU com o fim: vale mesmo com confiança baixa no restante
-    if norm(str(m.get("confianca") or "")) == "baixa": return "a confirmar"
-    if t in _FIM_EM_ATO or t in ("renuncia", "renunciou"): return "legal"
-    if t: return "a confirmar"
-    if conf == "sim" or ((m.get("dou_conferido") or m.get("ato_dou_url")) and not conf): return "legal"
-    return "a confirmar"
+    if t.startswith(("estimad", "inferid")): return "estimado"
+    if "confirmar" in t or t.startswith(("nao", "renunc")) or norm(str(m.get("confianca") or "")) == "baixa": return "a confirmar"
+    if t == "legal": return "legal" if sim or (fim_dou and not nao) else "prazo"
+    if t in _FIM_EM_ATO: return "a confirmar" if nao else "legal"
+    if t or nao: return "a confirmar"
+    return "legal" if fim_dou or sim else "a confirmar"
 
 
-_ROT_FIM = {"legal": "fim legal", "estimado": "fim (estimado)", "a confirmar": "fim (a confirmar)"}
+_ROT_FIM = {"legal": "fim legal", "prazo": "prazo legal (a confirmar em ato)", "estimado": "fim (estimado)", "a confirmar": "fim (a confirmar)"}
 
 
 def rotulo_fim_legal(m): return _ROT_FIM[status_fim_legal(m)]
@@ -402,17 +456,38 @@ def _dou(m):
     return False, (f"ato conferido no DOU em {d}" if d else "ato com link do DOU em mandatos.json") + "; confirmação de posse/fim pendente"
 
 
-def _papeis_votos(perfil, m, votos):
-    """«substituto»/«interino» (de mandatos.json; senão do texto do perfil, marcado «segundo o perfil») e «relator em N itens» → texto para quem não é diretor."""
+def _substituicao(perfil, mandatos):
+    """(papel, fonte) quando mandatos.json (cargo/situacao de qualquer período) ou o texto do perfil (cargo, minibio, mandato_nota, foto_nota) registra
+    substituto/interino: papel «substituto», «interino» ou «substituto e interino»; fonte «mandatos.json», «minibio» ou «perfil, campo <cargo|mandato_nota|foto_nota>». Sem registro → ("", "")."""
     def achar(tx):
-        n = norm(tx); return [w for w, rx in (("substituto", "substitut"), ("interino", "interin")) if re.search(rx, n)]
-    p = perfil or {}; pap = achar(f"{m.get('cargo') or ''} {m.get('situacao') or ''}") if m else []
-    papel = " e ".join(pap)
-    if not pap:
-        pp = achar(" ".join(str(p.get(k) or "") for k in ("cargo", "minibio", "mandato_nota", "foto_nota")))
-        if pp: papel = " e ".join(pp) + " (segundo o perfil)"
-    rel = f"relator em {votos['rel']} itens" if votos and votos.get("rel") else ""
-    return ", ".join(x for x in (papel, rel) if x) or "participante votante em itens"
+        n = norm(tx); return {w for w, rx in (("substituto", "substitut"), ("interino", "interin")) if re.search(rx, n)}
+    ordem = lambda ws: " e ".join(w for w in ("substituto", "interino") if w in ws)
+    pm = set().union(*[achar(f"{m.get('cargo') or ''} {m.get('situacao') or ''}") for m in mandatos]) if mandatos else set()
+    if pm: return ordem(pm), "mandatos.json"
+    p = perfil or {}; achados = [(k, achar(str(p.get(k) or ""))) for k in ("minibio", "cargo", "mandato_nota", "foto_nota")]
+    achados = [(k, w) for k, w in achados if w]
+    if not achados: return "", ""
+    k0 = achados[0][0]  # primeiro campo do perfil que registra a substituição
+    return ordem(set().union(*[w for _, w in achados])), "minibio" if k0 == "minibio" else f"perfil, campo {k0}"
+
+
+_RE_CONVOCACAO = re.compile(r"convoca[çc][ãa]o\s+publicada\s+(?:no\s+DOU\s+)?(?:de|em)\s+(\d{2}/\d{2}/\d{4})", re.I)
+
+
+def _data_br(d):
+    """AAAA-MM-DD → dd/mm/aaaa (outra forma volta como veio)."""
+    r = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", str(d or ""))
+    return f"{r[3]}/{r[2]}/{r[1]}" if r else d
+
+
+def convocacao_publicada(m, apos=None, hoje=None):
+    """Data ISO da convocação mais recente que mandatos.json registra como «convocação publicada em/no DOU de dd/mm/aaaa» (campos ato_dou_detalhe, obs e
+    mandato_anterior.obs do registro), só se for posterior a `apos` (ISO; None = qualquer) e não posterior a `hoje` (ISO). Senão None."""
+    ma = (m or {}).get("mandato_anterior")
+    textos = [str((m or {}).get(k) or "") for k in ("ato_dou_detalhe", "obs")] + [str(ma.get("obs") or "") if isinstance(ma, dict) else str(ma or "")]
+    datas = [_iso_br(x) for t in textos for x in _RE_CONVOCACAO.findall(t)]
+    datas = [d for d in datas if d and (not apos or d > apos) and (not hoje or d <= hoje)]
+    return max(datas) if datas else None
 
 
 def _situacao_mandato(mandatos, perfil, hoje, ultimo_voto):
@@ -462,12 +537,20 @@ def situacao_info(mandatos, perfil, hoje=None, ultimo_voto=None, votos=None):
     bloco, texto = _situacao_mandato(mandatos, perfil, hoje, ultimo_voto)
     ast, nota = _dou(m) if m else (False, "")
     if nota: texto += "; " + nota
+    conv = None
+    if m and bloco == 1:  # encerrado, mas mandatos.json traz convocação publicada depois do fim registrado: não é «ex-dirigente» categórico
+        pp = _periodo_perfil(p); conv = convocacao_publicada(m, _fim_ref(m) or (pp[1] if pp else None), hoje)
+        if conv: texto += f"; nova convocação publicada no DOU de {_data_br(conv)} (fonte secundária; início e portaria a confirmar)"
     if nao_diretor(p) and votos and votos.get("n"):
         cargo = texto_publico(p.get("cargo")) or texto_publico(p.get("unidade")) or p.get("tipo")
         ate = f" entre {votos['primeiro']} e {votos['ultimo']}" if votos.get("primeiro") else ""
-        pre = f"não é diretor: cargo {cargo}; votos registrados como {_papeis_votos(p, m, votos)}{ate}"
+        rel = f"relator em {votos['rel']} itens" if votos.get("rel") else ""
+        papel, fonte = _substituicao(p, mandatos)
+        if papel:  # há registro de substituição/interinidade: não se diz «não é diretor» sem mais
+            pre = f"perfil canônico é de {p.get('tipo')} (cargo {cargo}); atuou como {papel} (fonte: {fonte})" + (f"; {rel}" if rel else "") + f"; votos registrados{ate}"
+        else: pre = f"não é diretor: cargo {cargo}; votos registrados como {rel or 'participante votante em itens'}{ate}"
         texto = pre + (f"; mandatos.json: {texto}" if m else "")
-    return {"bloco": bloco, "texto": texto, "asterisco": ast}
+    return {"bloco": bloco, "texto": texto, "asterisco": ast, "convocacao": conv}
 
 
 def situacao(mandatos, perfil, hoje=None, ultimo_voto=None, votos=None):
@@ -485,10 +568,57 @@ def grupo_ordem(mandatos):
     return 0 if _RE_DG.search(_cab(m.get("cargo"))) else 1
 
 
-def chave_ordem(nome, mandatos, perfil, hoje=None, ultimo_voto=None, primeiro_voto=None, votos=None):
-    """(bloco, grupo, data de início, nome). Data: data_inicio() (inicio → posse → nomeacao_dou → nomeacao → primeiro voto na base); sem nenhuma, vai ao fim do grupo."""
-    d = data_inicio(mandatos[-1] if mandatos else None, primeiro_voto)[0]
-    return (situacao_info(mandatos, perfil, hoje, ultimo_voto, votos)["bloco"], grupo_ordem(mandatos), d or "9", nome)
+_NOMEACAO = ("nomeacao_dou", "nomeacao")
+
+
+def _nomeacao_de_cargo_anterior(m, perfil):
+    """True quando o perfil registra OUTRO grupo de cargo que mandatos.json (ex.: «Diretor» no perfil × «Diretor-Geral» em mandatos.json, o † do índice): a
+    nomeação do DOU é a do cargo anterior, não a do cargo do grupo. Sem perfil ou sem cargo não dá para saber → False."""
+    cp = (perfil or {}).get("cargo")
+    return bool(cp and (m or {}).get("cargo") and _grupo_cargo(cp) != grupo_ordem([m]))
+
+
+def nomeacao_ignorada(mandatos, perfil=None):
+    """True quando a única data de início do último período é uma nomeacao_dou/nomeacao de cargo anterior (ver _nomeacao_de_cargo_anterior) e por isso não vale."""
+    ms = [x for x in _lista(mandatos) if x]; m = ms[-1] if ms else None
+    d, o = data_inicio(m)
+    return bool(d and o in _NOMEACAO and _nomeacao_de_cargo_anterior(m, perfil))
+
+
+def inicio_ordem(mandatos, perfil=None, primeiro_voto=None, base_inicio=None):
+    """Data de início para ORDENAR (não é data oficial). → (data ISO ou None, origem ou None, incerto).
+    1) data_inicio() do último período (inicio → posse → nomeacao_dou → nomeacao), menos a nomeação de cargo anterior (ver _nomeacao_de_cargo_anterior);
+    2) se não houver, o MENOR `inicio` entre os períodos do mesmo grupo de cargo (grupo_ordem);
+    3) por fim, o primeiro voto na base. Se ele coincide com a primeira data da base (base_inicio), a data é censurada pelo início da base:
+       «início anterior ou desconhecido» (incerto=True); o empate entre essas pessoas se resolve pelo fim legal e depois pelo nome (chave_grupo)."""
+    ms = [x for x in _lista(mandatos) if x]; m = ms[-1] if ms else None
+    d, o = (None, None) if nomeacao_ignorada(ms, perfil) else data_inicio(m)
+    if d: return d, o, False
+    if ms:
+        g = grupo_ordem(ms)
+        ini = sorted(i for x in ms for i in [_data_iso(x.get("inicio"))] if i and grupo_ordem([x]) == g)
+        if ini: return ini[0], "inicio (primeiro período do cargo)", False
+    if primeiro_voto: return primeiro_voto, "primeiro voto na base", bool(base_inicio and primeiro_voto <= base_inicio)
+    return None, None, False
+
+
+def _fim_ordem(mandatos):
+    """Fim legal (senão `fim`) do último período, como último dia possível da data (quem saiu antes vem antes); sem fim, depois de todos."""
+    m = mandatos[-1] if mandatos else None
+    f = (m or {}).get("fim_legal") or (m or {}).get("fim")
+    return _ate(f) if f else "9999-12-31"
+
+
+def chave_grupo(mandatos, perfil=None, primeiro_voto=None, base_inicio=None):
+    """(grupo, data de início, fim): a parte da ordem que não depende da situação. Índice (chave_ordem) e design.ordem_diretoria usam esta mesma função."""
+    mandatos = _lista(mandatos)
+    return (grupo_ordem(mandatos), inicio_ordem(mandatos, perfil, primeiro_voto, base_inicio)[0] or "9", _fim_ordem(mandatos))
+
+
+def chave_ordem(nome, mandatos, perfil, hoje=None, ultimo_voto=None, primeiro_voto=None, votos=None, base_inicio=None):
+    """(bloco, grupo, data de início, fim, nome). Início: inicio_ordem(); sem nenhuma data, vai ao fim do grupo. Empate de início: quem saiu antes (fim legal) vem
+    antes e só depois o nome. base_inicio = primeira data de reunião com voto na base da agência (para reconhecer a data censurada)."""
+    return (situacao_info(mandatos, perfil, hoje, ultimo_voto, votos)["bloco"], *chave_grupo(mandatos, perfil, primeiro_voto, base_inicio), nome)
 
 
 def _tipos_cargo(c):
@@ -569,7 +699,9 @@ def ficha_md(perfil, mandatos, ag="", nome="", pasta="", n_votos=None, periodo=N
     if nd:
         L += [f"> {info['texto'][0].upper() + info['texto'][1:]}. O perfil (tipo «{p.get('tipo')}») não o apresenta como diretor titular; a ficha lista os votos porque eles estão na base.", ""]
     elif perfil and p.get("status") == "ativo" and info["bloco"] == 1:
-        L += ["> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.", ""]
+        if info.get("convocacao"):
+            L += [f"> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): conferir; há nova convocação publicada no DOU de {_data_br(info['convocacao'])} (fonte secundária; início e portaria a confirmar).", ""]
+        else: L += ["> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.", ""]
     if div: L += [f"> Cargo diverge: {div}.", ""]
     if mandatos and any(mm.get("duplicata_em_mandatos_json") for mm in mandatos): L += ["> Registro duplicado em `mandatos.json`: campos mais completos usados (ver Mandato abaixo).", ""]
     for h in hipoteses or []: L += [f"> Nomes parecidos, não fundidos: {h}", ""]
@@ -579,9 +711,12 @@ def ficha_md(perfil, mandatos, ag="", nome="", pasta="", n_votos=None, periodo=N
     elif not mandatos: L += ["Sem registro único em `data/<ag>/mandatos.json` para este nome (lacuna de dados, não ausência de mandato; ver `mandato.md`).", ""]
     if mandatos and periodo and periodo[0]:
         d0, o0 = data_inicio(mandatos[0])
-        if d0 and periodo[0] < d0: L += [f"Primeiro voto na base ({periodo[0]}) é anterior ao início do mandato registrado ({d0}, campo `{o0}`): não é erro; a pessoa pode ter votado antes (por exemplo, como diretor antes de assumir a Direção-Geral) ou o período anterior não está em `mandatos.json`. Confira os períodos abaixo.", ""]
+        if d0 and periodo[0] < d0:
+            if grupo_ordem([mandatos[0]]) == 0:  # o exemplo só vale quando o cargo do período é Diretor-Geral/Presidente
+                L += [f"Primeiro voto na base ({periodo[0]}) é anterior ao início do mandato registrado ({d0}, campo `{o0}`): não é erro; a pessoa pode ter votado antes (por exemplo, como diretor antes de assumir a Direção-Geral) ou o período anterior não está em `mandatos.json`. Confira os períodos abaixo.", ""]
+            else: L += [f"Primeiro voto na base ({periodo[0]}) antes do início registrado ({d0}, campo `{o0}`); conferir os períodos em `mandatos.json`.", ""]
     rot = (("cargo", "Cargo"), ("situacao", "Situação"), ("senado", "Senado"), ("nomeacao_dou", "Nomeação (DOU)"), ("posse", "Posse"), ("inicio", "Início"), ("inicio_tipo", "Início (nota)"),
-           ("fim", "Fim"), ("fim_tipo", "Fim (nota)"), ("fim_nota", "Fim (nota)"), ("fim_legal", "Fim legal"), ("fim_legal_tipo", "Fim legal (tipo)"), ("fim_dou", "Fim (DOU)"),
+           ("fim", "Fim"), ("fim_tipo", "Fim (nota)"), ("fim_nota", "Fim (nota)"), ("fim_legal", "Fim legal"), ("fim_legal_tipo", "Origem da data de fim (`fim_legal_tipo`)"), ("fim_dou", "Fim (DOU)"),
            ("confianca", "Confiança"), ("confirmado", "Confirmado"), ("dou_conferido", "DOU conferido"))
     for i, mm0 in enumerate(mandatos, 1):
         mm = registro_publico(mm0)[0]

@@ -1,5 +1,6 @@
 """Pasta por pessoa na raiz: diretores/<agência>/<nome>/ (ficha.md, foto oficial, perfil.md, votos.csv, falas.md, mandato.md) + índices README.
 Uso: python3 pipeline/diretores_pasta.py <antt|anm|antaq|aneel|anp|todas> [--corrigir-agencias]
+DIRETORES_HOJE=AAAA-MM-DD fixa a data da «situação calculada» (padrão: hoje); com a mesma data a regeração é reprodutível.
 Lê o banco (antt: data/regulacao.db; demais: data/<ag>/regulacao.db), data/<ag>/mandatos.json e data/<ag>/dirigentes (antt: data/dirigentes), tudo SÓ para leitura.
 Nunca apaga nada (ex-diretor permanece): só sobrescreve os arquivos que ele mesmo gera; só copia foto que o perfil já traz E que tem foto_fonte registrada (não baixa nada).
 Chave da pessoa = nome_chave do perfil == votos.diretor (exato); quem vota sem perfil ganha ficha mínima. Superintendentes não têm pasta aqui.
@@ -14,7 +15,15 @@ import diretores_lib as L
 REPO = os.environ.get("REPO_ROOT") or ""
 REPO = os.path.realpath(REPO) if REPO and os.path.isabs(REPO) and os.path.isdir(os.path.join(REPO, "pipeline")) else os.path.dirname(HERE)
 AGS = ("antt", "anm", "antaq", "aneel", "anp")
-HOJE = datetime.date.today()
+def _hoje():
+    """Data da «situação calculada»: hoje, ou DIRETORES_HOJE=AAAA-MM-DD (regerar de forma reprodutível)."""
+    v = os.environ.get("DIRETORES_HOJE")
+    if not v: return datetime.date.today()
+    try: return datetime.date.fromisoformat(v)
+    except ValueError: sys.exit(f"DIRETORES_HOJE inválida: {v!r} (use AAAA-MM-DD)")
+
+
+HOJE = _hoje()
 _raizes, _tmp, _escritos = {}, [], []
 
 
@@ -164,7 +173,9 @@ def gerar(ag, st):
         cargo = L.texto_publico((perfil or {}).get("cargo")) or L.texto_publico(achados[-1].get("cargo") if achados else "") or "—"
         cargo_m = L.cargo_mandatos_se_grupo_difere(perfil, achados)  # † no índice: a ordem do grupo vem de mandatos.json e o cargo mostrado vem do perfil
         completo = (perfil or {}).get("nome_completo") or (achados[-1].get("nome_completo") if achados else None) or "—"
-        linhas.append((L.chave_ordem(nome, achados, perfil, HOJE, ult, prim, votos), nome, completo, cargo, cargo_m, sit[1], v[1] if v else 0, sl, perfil is not None))
+        if L.inicio_ordem(achados, perfil, prim, primeira)[2]: st["inicio_incerto"].append(nome)
+        if L.nomeacao_ignorada(achados, perfil): st["nomeacao_ignorada"].append(nome)
+        linhas.append((L.chave_ordem(nome, achados, perfil, HOJE, ult, prim, votos, primeira), nome, completo, cargo, cargo_m, sit[1], v[1] if v else 0, sl, perfil is not None))
         if cargo_m: st["cargo_grupo_difere"].append(f"{nome}: perfil «{cargo}» × mandatos.json «{cargo_m}»")
         st["pastas"] += 1; st["sem_perfil"] += perfil is None; st["assoc_aprox"] += bool(regra and not regra.startswith(("nome_chave igual", "perfil de diretor")))
         if perfil is None: st["sem_perfil_nomes"].append(nome)
@@ -172,12 +183,17 @@ def gerar(ag, st):
         if not achados: st["sem_mandato"].append(nome)
     linhas.sort()
     copia = f"[agencias/{ag}/diretores/](../../agencias/{ag}/diretores/)" if os.path.isdir(f"{REPO}/agencias/{ag}/diretores") else f"`agencias/{ag}/diretores/` (ainda não gerada; rode `organizar.py {ag}`)"
+    fim_de = lambda n, ch: (lambda f: f if f < "9999" else "sem fim registrado")(ch[-2])
     t = [f"# {ag.upper()} — diretores (uma pasta por pessoa)", "",
-         f"Base de {primeira} a {ultima} ({nvotos} votos). {len(linhas)} pessoas: quem tem votos na base (`votos.diretor`) e diretores com perfil canônico. Ordem: em exercício, depois ex-dirigentes, depois sem mandato registrado; em cada bloco, Diretor-Geral primeiro (só pelo cargo, não pelo histórico entre parênteses), titulares por início de mandato e substitutos por último (skill ordem-diretoria). Início do mandato = primeira data disponível entre `inicio`, `posse`, `nomeacao_dou` e `nomeacao` de `mandatos.json` e, por fim, a data do primeiro voto na base; sem nenhuma, vai ao fim do grupo. Situação calculada em {HOJE.isoformat()} a partir de `mandatos.json`.", "",
+         f"Base de {primeira} a {ultima} ({nvotos} votos). {len(linhas)} pessoas: quem tem votos na base (`votos.diretor`) e diretores com perfil canônico. Ordem: em exercício, depois ex-dirigentes, depois sem mandato registrado; em cada bloco, Diretor-Geral primeiro (só pelo cargo, não pelo histórico entre parênteses), titulares por início de mandato e substitutos por último (skill ordem-diretoria). Início do mandato = primeira data disponível entre `inicio`, `posse`, `nomeacao_dou` e `nomeacao` de `mandatos.json` (a `nomeacao_dou` não vale quando o perfil registra outro cargo: ela é a do cargo anterior, marcado †); sem data própria, vale o menor `inicio` dos períodos do mesmo cargo e, por fim, a data do primeiro voto na base; sem nenhuma, vai ao fim do grupo. **Empate de início: quem saiu antes (fim legal; senão fim) vem antes e só depois o nome.** Situação calculada em {HOJE.isoformat()} a partir de `mandatos.json`.", "",
          "| Nome (base) | Nome completo | Cargo | Situação | Votos | Pasta |", "|---|---|---|---|---|---|"]
     for _, nome, completo, cargo, cargo_m, sit, nv, sl, tem in linhas:
         c = corte(cargo) + (f" † Cargo (mandatos.json): {corte(cargo_m, 40)}" if cargo_m else "")
         t.append(f"| {nome} | {corte(completo, 60)} | {c} | {sit} | {nv} | [{sl}/]({sl}/ficha.md){'' if tem else ' (ficha mínima)'} |")
+    inc = [f"{x[1]} (fim {fim_de(x[1], x[0])})" for x in linhas if x[1] in st["inicio_incerto"]]
+    ign = [x[1] for x in linhas if x[1] in st["nomeacao_ignorada"]]
+    if inc: t += ["", f"Empate na primeira data da base ({primeira}) significa «início anterior ou desconhecido»: o primeiro voto na base só limita o início por cima, não é a data de posse. Pessoas nesse caso (ordem final): {', '.join(inc)}. Entre elas, e em qualquer outro empate de início, quem saiu antes vem antes e só depois o nome."]
+    if ign: t += ["", f"A `nomeacao_dou` de {', '.join(ign)} foi ignorada como início: o perfil registra outro cargo (†), então a data é a nomeação do cargo anterior, e não a do cargo do grupo; a ordem usa o menor `inicio` dos períodos do cargo e, sem ele, o primeiro voto na base (limite superior)."]
     if any(x[5].endswith("\\*") for x in linhas): t += ["", "\\* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para o mandato). Com ato conferido e posse/fim ainda por confirmar, a situação diz «ato conferido no DOU em <data>; confirmação de posse/fim pendente»."]
     if any(x[4] for x in linhas): t += ["", "† A ordem do grupo (Diretor-Geral, titulares, substitutos) vem do cargo de `mandatos.json`, que difere do cargo do perfil mostrado na coluna Cargo."]
     t += ["", "Votos de uma pessoa antes do início do mandato registrado (por exemplo, Sandoval Feitosa como Diretor antes de assumir a Direção-Geral da ANEEL) não são erro: a ficha mostra os períodos de `mandatos.json` e o primeiro voto na base.", "",
@@ -226,7 +242,7 @@ def readme_geral():
          "Busca por **pessoa**: `diretores/<agência>/<nome>/`. Busca por **agência** (reuniões, temas, exportações): `agencias/<agência>/`. Esta árvore é gerada do banco e de `mandatos.json` na data da última rodada; a cópia em `agencias/` pode estar defasada até o próximo `organizar.py`. Onde existe, `agencias/<ag>/diretores/` guarda o perfil por tema e aponta para cá.", "",
          "| Agência | Pastas | Base | Índice dos diretores | Cópia (perfil por tema) | Pasta da agência |", "|---|---|---|---|---|---|", *linhas, "",
          "## O que tem em cada pasta", "",
-         "- `ficha.md`: nome completo, cargo, status, situação do mandato (calculada na data indicada na ficha; asterisco = sem ato conferido no DOU; «fim legal» só quando o fim está confirmado em ato, senão «fim (estimado)» ou «fim (a confirmar)»), minibio, formação, mandato com datas e ato do DOU (com link quando há; sem ato, «a confirmar»), fontes e links para a pasta da agência.",
+         "- `ficha.md`: nome completo, cargo, status, situação do mandato (calculada na data indicada na ficha; asterisco = sem ato conferido no DOU; «fim legal» só quando o fim consta de ato do DOU (`fim_dou`) ou o registro está `confirmado: sim`, sem confiança baixa e sem renúncia; prazo legal sem ato (`fim_legal_tipo: legal`) vem como «prazo legal (a confirmar em ato)»; «fim (estimado)» para tipo estimado/inferido; «fim (a confirmar)» para confiança baixa, `confirmado: nao`, renúncia ou sem confirmação; `dou_conferido`/`ato_dou_url` são da nomeação e não confirmam o fim), minibio, formação, mandato com datas e ato do DOU (com link quando há; sem ato, «a confirmar»), fontes e links para a pasta da agência.",
          "- `foto.*`: retrato oficial já guardado no perfil (`data/<ag>/dirigentes/`); quando a fonte (`foto_fonte`) não está registrada a ficha avisa, e também avisa foto abaixo de 600 px. Sem retrato oficial, sem foto.",
          "- `perfil.md`: votos, relatorias, acompanha/diverge/vista, argumentos recorrentes e evidências com link no minuto (`consulta.py perfil`).",
          "- `votos.csv`: todos os votos com justificativa e link do vídeo no minuto. Ata oficial sem vídeo (`ata_*`, ANM): a coluna link traz o PDF da ata (sem minuto) ou fica vazia; nunca um link do YouTube que não existe.",
@@ -235,14 +251,14 @@ def readme_geral():
          "## Regras", "",
          "- Chave: `nome_chave` do perfil igual a `votos.diretor`. Quem vota e não tem perfil ganha ficha mínima (lacuna de dados, não ausência de mandato); correspondência aproximada de perfil (nomes contidos, candidato único) vem marcada na ficha. Nomes parecidos não são fundidos: só entra «hipótese a confirmar» quando há evidência objetiva nos votos.",
          "- Ex-diretores e substitutos permanecem, marcados como na fonte. Superintendentes não têm pasta aqui (perfis em `data/<ag>/dirigentes/`); quem o perfil diz que não é diretor mas vota na base (ex.: secretário que vota como substituto) tem pasta, com «não é diretor: cargo …; votos registrados como … entre <datas>».",
-         "- Ordem do índice: em exercício, ex-dirigentes, sem mandato registrado; em cada bloco, Diretor-Geral/Presidente primeiro (só pelo cargo), titulares por início de mandato, substitutos por último. Início = primeira data disponível entre `inicio`, `posse`, `nomeacao_dou` e `nomeacao` de `mandatos.json` e, por fim, a data do primeiro voto na base. † no índice: a ordem do grupo vem do cargo de `mandatos.json`, que difere do cargo do perfil mostrado.",
+         "- Ordem do índice: em exercício, ex-dirigentes, sem mandato registrado; em cada bloco, Diretor-Geral/Presidente primeiro (só pelo cargo), titulares por início de mandato, substitutos por último. Início = primeira data disponível entre `inicio`, `posse`, `nomeacao_dou` e `nomeacao` de `mandatos.json`; a `nomeacao_dou` não vale quando o perfil registra outro cargo (é a do cargo anterior); sem data própria, o menor `inicio` dos períodos do mesmo cargo e, por fim, a data do primeiro voto na base. Empate na primeira data da base significa «início anterior ou desconhecido» (o primeiro voto só limita o início por cima). Empate de início: quem saiu antes (fim legal; senão fim) vem antes e só depois o nome. † no índice: a ordem do grupo vem do cargo de `mandatos.json`, que difere do cargo do perfil mostrado.",
          "- Votos de uma pessoa antes do início do mandato registrado (por exemplo, Sandoval Feitosa como Diretor antes de assumir a Direção-Geral da ANEEL) não são erro: a ficha mostra os períodos de `mandatos.json` e o primeiro voto na base.",
          "- «Base de <primeira data com voto> a <última data>» nos índices é o intervalo de reuniões com votos no banco da agência.",
          "- A legenda do YouTube é automática: nomes, números e valores podem estar errados; o minuto de quem só acompanha o relator é aproximado.",
          "- `votos.csv` é o gabarito da conferência cega: o conferente nunca abre `diretores/**`.",
          "- Repositório público: só dado público, retratos oficiais e minibios de fonte pública. Motivo de saída ou afastamento de pessoa só aparece com URL pública no próprio texto; sem URL, fica apenas o fato oficial (data e ato). Nada de fonte interna ou de terceiros recebida do usuário.", "",
          "## Regerar", "",
-         "`python3 pipeline/05_indexar.py && python3 pipeline/diretores_pasta.py todas` (ou uma agência: `antt`, `anm`, `antaq`, `aneel`, `anp`). Para agências fora da ANTT o script monta a raiz virtual por conta própria e lê `data/<ag>/regulacao.db`. Com `--corrigir-agencias` também reescreve `mandato.md`, `falas_audiencias.md` e `votos.csv` em `agencias/<ag>/diretores/<nome>/`. A segunda rodada seguida deve reescrever 0 arquivos.", ""]
+         "`python3 pipeline/05_indexar.py && python3 pipeline/diretores_pasta.py todas` (ou uma agência: `antt`, `anm`, `antaq`, `aneel`, `anp`). Para agências fora da ANTT o script monta a raiz virtual por conta própria e lê `data/<ag>/regulacao.db`. Com `--corrigir-agencias` também reescreve `mandato.md`, `falas_audiencias.md` e `votos.csv` em `agencias/<ag>/diretores/<nome>/`. A segunda rodada seguida deve reescrever 0 arquivos. A «situação calculada» usa a data de hoje; para regerar de forma reprodutível fixe `DIRETORES_HOJE=AAAA-MM-DD`.", ""]
     gravar(f"{base}/README.md", "\n".join(t))
 
 
@@ -252,7 +268,7 @@ def main():
     alvo = AGS if a[0] == "todas" else (a[0],)
     for ag in alvo:
         st = {"pastas": 0, "sem_perfil": 0, "assoc_aprox": 0, "fotos": 0, "foto_ausente": [], "foto_sem_fonte": [], "foto_pequena": [], "perfil_igual": [], "perfil_difere": [], "votos_igual": [], "votos_difere": [],
-              "sem_perfil_nomes": [], "assoc_nomes": [], "sem_mandato": [], "mantidas": [], "duplicatas": [], "cargo_diverge": [], "cargo_grupo_difere": []}
+              "sem_perfil_nomes": [], "assoc_nomes": [], "sem_mandato": [], "mantidas": [], "duplicatas": [], "cargo_diverge": [], "cargo_grupo_difere": [], "inicio_incerto": [], "nomeacao_ignorada": []}
         antes = len(_escritos)
         lista, conn, votantes, mand = gerar(ag, st)
         if "--corrigir-agencias" in sys.argv: corrigir_agencia(ag, conn, votantes, mand, st)

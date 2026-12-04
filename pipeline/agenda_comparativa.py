@@ -514,17 +514,17 @@ def _videos():
 # ------------------------------------------------------------------ CSS local (design.py não é editado)
 def _css():
     d.CSS += f"""
-.tt.cmp{{margin-bottom:.06in;table-layout:fixed}}.tt.cmp td{{padding:2px 8px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}.tt.cmp th{{padding:4px 8px}}.tt.cmp.qw td{{white-space:normal}}.tt.cmp tr.cli td{{background:{d.LILAS}33;font-weight:500}}
+.tt.cmp{{margin-bottom:.06in;table-layout:fixed}}.tt.cmp td{{padding:2px 8px;line-height:1.3;white-space:normal}}.tt.cmp th{{padding:4px 8px}}.tt.cmp.qw td{{white-space:normal}}.tt.cmp tr.cli td{{background:{d.LILAS}33;font-weight:500}}
 .tt.cmp td a{{white-space:nowrap}}.tt.cmp td .w{{white-space:normal;display:block;line-height:1.25}}
 .pill{{display:inline-block;font-size:9.5pt;font-weight:600;border-radius:999px;padding:1px 9px;white-space:nowrap;line-height:1.35}}.pill.dec{{background:{d.AZUL};color:#fff}}.pill.abt{{background:{d.LILAS};color:{d.AZUL}}}.pill.sem{{background:{d.FIO};color:{d.TINTA}}}
 .pst{{display:flex;gap:.2in;align-items:baseline;border-top:2px solid {d.LILAS};padding:.05in 0 .04in;margin-bottom:.04in}}.pst b{{font-size:12pt;color:{d.AZUL};font-weight:600;white-space:nowrap}}.pst .est2{{margin:0;align-self:center}}.pst span{{font-size:10.5pt;color:{d.TINTA}}}.pst i{{font-style:normal;font-size:10.5pt;color:{d.CINZA}}}
 .vm{{width:100%;border-collapse:collapse;font-size:10.5pt;table-layout:fixed}}.vm th{{text-align:left;font-weight:500;color:{d.AZUL};font-size:9.5pt;background:#E6EEF5;border-bottom:2px solid {d.AZUL};padding:4px 6px;vertical-align:bottom;line-height:1.2}}.vm th small{{display:block;color:{d.CINZA};font-size:9pt;font-weight:400}}.vm td{{border-bottom:1px solid {d.FIO};padding:3px 6px;vertical-align:top;line-height:1.3}}
 .vm tr.gh td{{background:{d.NEVOA};color:{d.AZUL};font-weight:600;border-bottom:1px solid {d.AZUL2};padding:4px 6px}}.vm td.v{{text-align:center;font-size:10pt}}.vm td.v.r{{font-weight:600;color:{d.AZUL}}}.vm td.v.x{{font-weight:600;color:{d.TINTA};background:{d.LILAS}}}.vm span.mt{{display:block;color:{d.CINZA};font-size:9.5pt}}
-.par{{display:grid;grid-template-columns:1fr 1fr;gap:.25in;border-top:2px solid {d.LILAS};padding:.06in 0 .05in;margin-bottom:.05in}}.par>div{{font-size:10.5pt;line-height:1.3}}.par b.k{{display:block;color:{d.AZUL};font-size:10pt;font-weight:600;letter-spacing:.04em;text-transform:uppercase}}.par span.cz{{display:block;color:{d.CINZA};font-size:9.5pt}}.par i{{font-style:normal}}
-.cmpt{{width:100%;border-collapse:collapse;font-size:10.5pt;table-layout:fixed}}.cmpt th{{text-align:center;font-weight:500;color:{d.AZUL};font-size:9.5pt;background:#E6EEF5;border-bottom:2px solid {d.AZUL};padding:4px 6px}}.cmpt th:first-child,.cmpt td:first-child{{text-align:left}}.cmpt td{{border-bottom:1px solid {d.FIO};padding:3px 8px;text-align:center}}.cmpt tr:nth-child(even) td{{background:#F4F7FA}}.cmpt td.n{{color:{d.CINZA}}}
+.par{{display:grid;grid-template-columns:1fr 1fr;gap:.25in;border-top:2px solid {d.LILAS};padding:.04in 0 .03in;margin-bottom:.03in}}.par>div{{font-size:10.5pt;line-height:1.3}}.par b.k{{display:block;color:{d.AZUL};font-size:10pt;font-weight:600;letter-spacing:.04em;text-transform:uppercase}}.par span.cz{{display:block;color:{d.CINZA};font-size:9.5pt}}.par i{{font-style:normal}}
+.cmpt{{width:100%;border-collapse:collapse;font-size:10.5pt;table-layout:fixed}}.cmpt th{{text-align:center;font-weight:500;color:{d.AZUL};font-size:9.5pt;background:#E6EEF5;border-bottom:2px solid {d.AZUL};padding:4px 6px}}.cmpt th:first-child,.cmpt td:first-child{{text-align:left}}.cmpt td{{border-bottom:1px solid {d.FIO};padding:2px 8px;text-align:center}}.cmpt tr:nth-child(even) td{{background:#F4F7FA}}.cmpt td.n{{color:{d.CINZA}}}
 .est2{{display:inline-block;font-size:9pt;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:{d.LILAS};color:{d.AZUL};padding:1px 8px;margin-left:.1in;vertical-align:middle}}
 .qa2{{display:grid;grid-template-columns:1fr 1fr;gap:.12in .35in}}.qa2 .it{{border-top:2px solid {d.LILAS};padding:.06in 0 .06in}}.qa2 .it b.q{{display:block;font-size:10.5pt;color:{d.AZUL};font-weight:600}}.qa2 .it p{{margin:.03in 0 0;font-size:10.5pt;line-height:1.35}}
-.bt2{{display:grid;grid-template-columns:repeat(3,1fr);gap:.3in;margin:.04in 0 .1in}}.bt2 div{{border-top:2px solid {d.LILAS};padding:.05in 0}}.bt2 b{{font-size:17pt;font-weight:300;color:{d.AZUL};display:block;line-height:1.05}}.bt2 span{{font-size:10.5pt;color:{d.TINTA};line-height:1.3;display:block}}
+.bt2{{display:grid;grid-template-columns:repeat(3,1fr);gap:.3in;margin:.03in 0 .05in}}.bt2 div{{border-top:2px solid {d.LILAS};padding:.05in 0}}.bt2 b{{font-size:15pt;font-weight:300;color:{d.AZUL};display:block;line-height:1.05}}.bt2 span{{font-size:10.5pt;color:{d.TINTA};line-height:1.3;display:block}}
 .tb h3.sm{{margin:.1in 0 .06in}}
 """
 
@@ -550,7 +550,7 @@ def pag_agenda(ctx):
         pa = (f'<a href="{p["pauta"]}">publicada</a>' if p.get("pauta") else "publicada") + f" em {fmtdm(p['pauta_publicada_em'])}, {plural(len(p['itens']), 'item', 'itens')}" if p and p.get("pauta_publicada_em") else (
             (f'<a href="{p["pauta"]}">publicada</a>' if p.get("pauta") else "publicada") + f", {plural(len(p['itens']), 'item', 'itens')}" if p else "não localizada")
         fech = x.get("fechamento_pauta") or {}
-        row = [f"<b>{fmtd(x['data'])}</b>", E(rotulo_reuniao(x)), E(corte(str(x.get("formato") or "não informado"), 34)), E(tx), pa]
+        row = [f"<b>{fmtd(x['data'])}</b>", E(rotulo_reuniao(x)), E(re.split(r"\s+(?:no|na|em|por|com)\s", str(x.get("formato") or "não informado"))[0]), E(tx), pa]  # formato resumido (o cartão traz o texto inteiro)
         if ctx["tem_fech"]: row.append(f"{fmtdm(fech['data'])}, {E(str(fech.get('hora') or ''))}" if fech.get("data") else "—")
         prox_rows.append(row)
     cab = ["Data", "Reunião", "Formato", "Transmissão", "Pauta"] + (["Fecha a pauta"] if ctx["tem_fech"] else [])
@@ -616,23 +616,23 @@ def pag_pauta(ctx):
             partes = [(cnt["parte"], f"{NOME_EMP} é parte"), (cnt["citada"] + cnt["tema"], "citada ou mesmo tema, outra parte"), (len(its_p) - cnt["parte"] - cnt["citada"] - cnt["tema"], "fora do recorte")]
         chips = [f"recorte: {EMP.get('recorte_rotulo') or 'entidade como parte'}", f"pauta de {fmtd(PX['data'])}", ("n baixo: " + plural(len(its_p), "item", "itens") + " na pauta") if len(its_p) < 20 else ""]
         leg = d.legenda_visual((len(its_p), "itens na pauta"), partes, chips)
-        avail -= 1.1 + 0.4
+        avail -= 1.3 + 0.3
         ordem = sorted(its_p, key=lambda it: (0 if it["_papel"] in NO_RECORTE else 1 if it["_papel"] in ("citada", "tema") else 2, it["_k"]))
-        reserva = (0.85 + 0.45) if pk else 0  # a tabela de itens em aberto vale mais do que listar itens de outros
-        rows = []; gasto = 0.35  # cabeçalho
+        reserva = (0.85 + 0.42) if pk else 0  # a tabela de itens em aberto vale mais do que listar itens de outros
+        rows = []; gasto = 0.0
         for it in ordem:
-            pp = it["_papel"]
+            pp = it["_papel"]; dentro = pp in NO_RECORTE
             if n_rec_p == 0 and len(rows) >= 3: break  # nenhum item do cliente: amostra de 3 (a pauta completa está no link)
             rel = canon(it["relator"]) or it["relator"].strip() or "—"
             quem = {"parte": f"{NOME_EMP} é parte", "nomeada": f"{NOME_EMP} nomeada", "par": "par: " + (par_do_setor(it["interessado"], it["assunto"]) or "setor"), "setor": "item do setor", "citada": f"{NOME_EMP} citada", "tema": "mesmo tema, outra parte", "fora": "fora do recorte"}[pp]
-            ntxt = it["assunto"] + ((" (" + it["obs"] + ")") if it["obs"] and pp in NO_RECORTE else "")
-            dentro = pp in NO_RECORTE
-            h = 0.45 if ((dentro and len(ntxt) > cap(36)) or len(nomed(rel)) > cap(14)) else 0.29
-            if rows and gasto + h > avail - reserva - 0.3: break
+            ntxt = it["assunto"] + ((" (" + it["obs"] + ")") if it["obs"] and dentro else "")
+            h = 0.42 if ((dentro and len(ntxt) > cap(34)) or len(nomed(rel)) > cap(13) or len(it["tipo"]) > cap(13)) else 0.27
+            if not (dentro and len(rows) < 8) and rows and gasto + h > avail - reserva - 0.3: break  # itens do recorte sempre entram (até 8); os demais, só se couber
             gasto += h
-            rows.append([f"<b>{E(it['item'])}</b>", E(it["processo"]) or "—", W(nomed(rel)), E(corte(it["tipo"] or "—", cap(13))),
-                         W(corte(ntxt, 120)) if dentro else E(corte(ntxt, cap(36))), E(quem)])
-        tab = d.tabela(["Item", "Processo", "Relator(a)", "Tipo", "Assunto", "Papel no recorte"], rows, ["5%", "13%", "14%", "13%", "36%", "19%"]).replace('class="tt"', 'class="tt cmp"')
+            rows.append([f"<b>{E(it['item'])}</b>", E(it["processo"]) or "—", W(nomed(rel)), W(corte(it["tipo"] or "—", 34)),
+                         W(corte(ntxt, 120)) if dentro else E(corte(ntxt, cap(34))), E(quem)])
+        gasto += 0.35
+        tab = d.tabela(["Item", "Processo", "Relator(a)", "Tipo", "Assunto", "Papel no recorte"], rows, ["5%", "15%", "13%", "13%", "35%", "19%"]).replace('class="tt"', 'class="tt cmp"')
         resto = len(its_p) - len(rows)
         blocos += leg + tab + (f'<p style="font-size:10pt;color:{d.CINZA};margin:.02in 0 .06in">+ {plural(resto, "item", "itens")} da pauta, {"em geral " if n_rec_p else ""}fora do recorte, não mostrados (pauta completa no link acima).</p>' if resto else "")
         avail -= gasto + (0.3 if resto else 0)
@@ -673,7 +673,7 @@ def pag_precedentes(ctx):
     def cab(n):
         m = next((x for x in MAND if x["diretor"] == n and (x.get("fim_legal") or x.get("fim") or "9") >= HOJE.isoformat()), {})
         cargo = re.sub(r"\s*\([^)]*\)|;.*", "", m.get("cargo") or "")
-        return f'<th>{E(n)}<small>{E(cargo)}</small></th>'
+        return f'<th>{E(n)}' + ("" if "substitut" in (n + cargo).lower() else f"<small>{E(cargo)}</small>") + "</th>"
     corpo = ""; usados = set(); n_prec = 0
     for fo, precs in ctx["precs"]:
         cs = [(i, t) for i, t in precs if i["id"] not in usados][:ctx["n_por_foco"]]
@@ -746,8 +746,8 @@ def pag_entendimento(ctx):
             def lado(i):
                 r, k = rot(i); rel = canon(i["relator"] or "") or (i["relator"] or "").strip(" ,;") or "não identificado"
                 f_ = fala(i)
-                q = f'<i>«{E(corte(f_["texto"], 110))}»</i> <a href="{f_["link"]}">▶ minuto</a>' if f_ else f'<a href="{link_item(i)}">▶ ver no vídeo</a>'
-                return (f'<b class="k">{fmtd(i["data"])} · {E(sess(i))}, item {E(str(i["item"])[:10])}: {E(r)}</b>{E(corte(limpa(i["assunto"]), 100))}'
+                q = f'<i>«{E(corte(f_["texto"], 100))}»</i> <a href="{f_["link"]}">▶ minuto</a>' if f_ else f'<a href="{link_item(i)}">▶ ver no vídeo</a>'
+                return (f'<b class="k">{fmtd(i["data"])} · {E(sess(i))}, item {E(str(i["item"])[:10])}: {E(r)}</b>{E(corte(limpa(i["assunto"]), 95))}'
                         f'<span class="cz">relator(a): {E(nomed(rel))} · {q}</span>')
             va, vb = votantes(a), votantes(b)
             so_a, so_b = sorted(va - vb), sorted(vb - va)
@@ -756,7 +756,7 @@ def pag_entendimento(ctx):
             corpo_pares += f'<div class="par"><div>{lado(a)}</div><div>{lado(b)}<span class="cz">{E(comp)} · {liga}</span></div></div>'
     div = ctx["divs"]; blocos_div = ""
     if npool < NMIN_PARES or not fin:  # sem pares: as últimas decisões do tema, com quem divergiu (a evidência que a busca de pares usaria)
-        n_u = max(0, min(7, int((4.75 - (0.35 + 0.27 * len(linhas)) - 0.55 - 0.8) / 0.45)))
+        n_u = max(0, min(7, int((4.75 - (0.3 + 0.25 * len(linhas)) - 0.45 - 0.65) / 0.4)))
         if n_u >= 2:
             rows = []
             for i in recentes(pool, n_u):
@@ -787,14 +787,14 @@ def pag_voto(ctx):
         s = st.get(n)
         m = next((x for x in MAND if x["diretor"] == n and (x.get("fim_legal") or x.get("fim") or "9") >= HOJE.isoformat()), {})
         cargo = re.sub(r"\s*\([^)]*\)|;.*", "", m.get("cargo") or "")
-        nm = f"<b>{E(n)}</b> <span style='color:{d.CINZA};font-size:9.5pt'>{E(cargo)}</span>"
+        nm = f"<b>{E(n)}</b>" + ("" if "substitut" in (n + cargo).lower() else f" <span style='color:{d.CINZA};font-size:9.5pt'>{E(cargo)}</span>")  # o nome de substituto já diz o cargo
         if not s or s["n"] == 0:
             rows.append([nm, "0", "—", "—", "—", "—", "—", f"sem voto no tema: vale o padrão geral ({PRIOR:.0%})"]); continue
         nb = s["base_pos"]
         obs = W("amostra insuficiente (n < 5)") if nb < 5 else ("n baixo (< 20)" if nb < 20 else "n ≥ 20")
         rows.append([nm, str(s["n"]), str(s["relatou"]), f"{s['acomp_dec']} de {nb}" if nb else "—", str(s["div_dec"]) if nb else "—", str(s["vista"]), f"{100 * s['p']:.0f}%".replace(".", ","), obs])
     tab = d.tabela(["Diretor(a)", "Votos no tema", "Relatou", "Acompanhou (decididos)", "Divergiu ou vencido", "Vista", "Estimativa de acompanhar", "Amostra"], rows,
-                   ["29%", "9%", "8%", "14%", "11%", "6%", "12%", "11%"]).replace('class="tt"', 'class="tt cmp"')
+                   ["26%", "9%", "8%", "14%", "11%", "6%", "12%", "14%"]).replace('class="tt"', 'class="tt cmp"')
     ac, nt, un = ctx["bt"]
     bt = (f'<div class="bt2"><div><b>{ac} de {nt}</b><span>acertos da regra «unânime se a estimativa conjunta passa de 50%», de {mm_aaaa(ctx["teste"][0])} a {mm_aaaa(ctx["teste"][1])} (backtest, n={nt}{"; n baixo" if nt < 20 else ""})</span></div>'
           f'<div><b>{un} de {nt}</b><span>decisões do teste sem voto divergente: a regra trivial «sempre unânime» acertaria o mesmo número</span></div>'
@@ -907,11 +907,12 @@ def main(P):
     divs = divergencias(pool)
     # notas «O que observar» (skill notas-ao-cliente): só fatos que existem, no máximo 4, por urgência
     notas = []
-    if PX:
+    n_rec_pauta = sum(1 for x in its_p if x["_papel"] in NO_RECORTE)
+    if PX and (transmissao(PX)[1] is False or n_rec_pauta):  # a nota só entra se acrescenta algo ao que a página já mostra (sem transmissão, ou item do cliente na pauta)
         tx, tv = transmissao(PX)
         pauta_t = (f'pauta publicada com {plural(len(its_p), "item", "itens")}' + (f", {sum(1 for x in its_p if x['_papel'] in NO_RECORTE)} do recorte" if its_p else "")) if PA else f"pauta não localizada em {E(FONTE_CAL)} até {fmtd(COLETA or HOJE)}"
         notas.append((PX["data"], "", f"<b>{fmtd(PX['data'])}</b> · próxima reunião oficial ({E(str(PX.get('formato') or 'formato não informado'))}; {E(tx)}); {pauta_t}." + (" Sem transmissão: o resultado só aparece na ata." if tv is False else "")))
-    else: notas.append(("9", "", f"Próxima reunião oficial: não localizada no calendário oficial ({E(FONTE_CAL)}) até {fmtd(COLETA or HOJE)}."))
+    elif not PX: notas.append(("9", "", f"Próxima reunião oficial: não localizada no calendário oficial ({E(FONTE_CAL)}) até {fmtd(COLETA or HOJE)}."))
     por_rel = collections.OrderedDict()
     for p in pk[:3]:
         rel = canon(p["i"]["relator"] or ""); m = next((x for x in MAND if rel and x["diretor"] == rel), None)

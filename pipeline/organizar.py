@@ -34,7 +34,7 @@ for v in vids:
     shutil.copy(tr, f"{pasta}/transcricao.json")
     for src, dst in ((f"data/analise/{v['id']}.md", "leitura.md"), (an, "analise.json"), (ev, "evento.json"), (f"data/analise_eventos/{v['id']}.md", "leitura_evento.md")):
         if os.path.exists(src): shutil.copy(src, f"{pasta}/{dst}")
-    json.dump({**v, "data_resolvida": d, "link": f"https://www.youtube.com/watch?v={v['id']}", "analisada": os.path.exists(an) or os.path.exists(ev)}, open(f"{pasta}/meta.json", "w"), ensure_ascii=False, indent=1)
+    json.dump({**v, "data_resolvida": d, "link": L.link_video(v["id"], None, "data/analise"), "analisada": os.path.exists(an) or os.path.exists(ev)}, open(f"{pasta}/meta.json", "w"), ensure_ascii=False, indent=1)
     n += 1
 for f in ("COBERTURA.md", "sem_transcricao.md"):
     if os.path.exists(f): shutil.copy(f, f"{R}/{f}")
@@ -51,7 +51,7 @@ csvdump("votos", "select r.data, r.numero as reuniao, r.video_id, i.item, i.rela
 csvdump("falas_audiencias", "select f.*, v.titulo from falas_diretores f join videos v on v.id=f.video_id")
 with gzip.open(f"{R}/exportacoes/trechos.jsonl.gz", "wt") as f:
     for r in c.execute("select t.video_id, t.t, t.texto, v.tipo from trechos t join videos v on v.id=t.video_id"):
-        f.write(json.dumps({"video_id": r[0], "t": r[1], "tipo": r[3], "link": f"https://www.youtube.com/watch?v={r[0]}&t={r[1]}s", "texto": r[2]}, ensure_ascii=False) + "\n")
+        f.write(json.dumps({"video_id": r[0], "t": r[1], "tipo": r[3], "link": L.link_video(r[0], r[1], "data/analise"), "texto": r[2]}, ensure_ascii=False) + "\n")
 import gzip
 with open("data/regulacao.db","rb") as _a, gzip.open(f"{R}/exportacoes/regulacao.db.gz","wb",compresslevel=9) as _b:
     shutil.copyfileobj(_a,_b)
@@ -66,7 +66,7 @@ for (dn,) in c.execute("select diretor from votos group by 1 order by count(*) d
     for t in temas: open(f"{p}/perfil_{t}.md", "w").write(cons("perfil", dn, "--tema", t))
     open(f"{p}/votos.csv", "w", newline="", encoding="utf-8").write(L.votos_csv(c, dn, "data/analise"))  # mesma função do diretores_pasta.py; ata sem vídeo → link da ata (meta.url), nunca watch?v=ata_…
     open(f"{p}/mandato.md", "w").write(L.mandato_md(dn, mand))
-    open(f"{p}/falas_audiencias.md", "w").write(L.falas_do_diretor(c, dn) or L.FALAS_VAZIAS)
+    open(f"{p}/falas_audiencias.md", "w").write(L.falas_do_diretor(c, dn, analise_dir="data/analise") or L.FALAS_VAZIAS)
 open(f"{R}/README.md", "w").write(f"""# {ag.upper()} — dados organizados
 
 Gerado por `pipeline/organizar.py` a partir de `data/` (fonte de trabalho). Não edite aqui: rode `python3 pipeline/05_indexar.py && python3 pipeline/organizar.py {ag}`.

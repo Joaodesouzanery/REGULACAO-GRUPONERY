@@ -72,12 +72,14 @@ def assada(foto, w_in, h_in, foco="50% 50%", grad_in=0.0, opac=1.0, sat=1.0, vel
 
 
 def ordem_diretoria(nomes, mandatos):
-    """Diretor-Geral primeiro, depois titulares por início de mandato, substitutos por último (skill ordem-diretoria)."""
+    """Diretor-Geral primeiro, depois titulares por início de mandato, substitutos por último (skill ordem-diretoria). Mesma regra do índice
+    diretores/<ag>/README.md (diretores_lib.chave_grupo): grupo pelo cargo antes de «(» ou «;», início, fim legal (quem saiu antes vem antes) e nome."""
+    import diretores_lib as L  # pipeline/ (como pdf_leve) já está no sys.path dos geradores
     hoje = datetime.date.today().isoformat()
     def m(n): return next((x for x in mandatos if x.get("diretor") == n and (x.get("fim_legal") or x.get("fim") or "9") >= hoje), {})
     def k(n):
-        x = m(n); cargo = (x.get("cargo") or "").lower(); sub = "substitut" in (x.get("situacao", "") + cargo)
-        return (0 if ("geral" in cargo and not sub and "substitut" not in cargo) else 2 if sub or not x else 1, x.get("inicio") or "9", n)
+        x = m(n)
+        return (*L.chave_grupo([x] if x else []), n)
     return sorted(nomes, key=k)
 
 
