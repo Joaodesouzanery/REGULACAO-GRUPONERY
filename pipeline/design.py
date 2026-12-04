@@ -105,6 +105,16 @@ def _topo():
 
 
 # ---------------- páginas ----------------
+def logo_par(p):
+    """(logo para fundo ESCURO, logo para fundo CLARO) de um cliente. Procura os irmãos gerados por pipeline/tirar_fundo.py:
+    escuro = <base>_claro.png | <base>_branco.png (sem caixa branca na capa); claro = <base>_cor.png | _semfundo.png | o próprio arquivo.
+    Sem versão escura, a capa cai na caixa branca (fallback) e o checar_documento.py avisa."""
+    if not p: return None, None
+    base = re.sub(r"_(semfundo|claro|branco|cor|recorte)?\.(png|jpe?g)$|\.(png|jpe?g)$", "", str(p))
+    ach = lambda *suf: next((f"{base}{x}" for x in suf if os.path.exists(f"{base}{x}")), None)
+    return ach("_claro.png", "_branco.png"), (ach("_cor.png", "_semfundo.png") or p)
+
+
 def capa(foto, foco, eyebrow, titulo, subtitulo, linha_fina, numeros, logo_cliente=None):
     def _conc(a, t):  # concordância do rótulo com o número do KPI: «1 item no mês», «1 tema monitorado», «1 próxima reunião»
         if str(a).strip() != "1": return t
@@ -114,7 +124,7 @@ def capa(foto, foco, eyebrow, titulo, subtitulo, linha_fina, numeros, logo_clien
     nums = "".join(f'<div class="cn"><b>{E(str(a))}</b><span>{E(_conc(a, t))}</span></div>' for a, t in numeros)
     return f'''<section class="pg capa"><div class="cf" style="background-image:url({assada(foto, 8.433, 6.15, foco, grad_in=1.2)})"></div>
 <div class="ctop">{_topo()}</div>
-<div class="cbody"><div class="eb">{E(eyebrow)}</div>{f'<div class="lcli{" lclib" if str(logo_cliente).endswith("_branco.png") else ""}"><img src="{b64(logo_cliente)}"></div>' if logo_cliente else ''}<h1>{E(titulo)}</h1><div class="cs">{E(subtitulo)}</div><div class="cl">{E(linha_fina)}</div></div>
+<div class="cbody"><div class="eb">{E(eyebrow)}</div>{(lambda _e, _c: f'<div class="lcli lclib"><img src="{b64(_e)}"></div>' if _e else f'<div class="lcli"><img src="{b64(_c)}"></div>')(*logo_par(logo_cliente)) if logo_cliente else ''}<h1>{E(titulo)}</h1><div class="cs">{E(subtitulo)}</div><div class="cl">{E(linha_fina)}</div></div>
 <div class="cbar">{nums}</div></section>'''
 
 
@@ -151,7 +161,7 @@ def divisor(n, titulo, texto, foto, foco="50% 50%"):
 
 
 def tecnica(secao, titulo, corpo, ag, rodape="", logo_cliente=None):
-    marca = f'<img src="{b64(logo_cliente)}" class="hcli">' if logo_cliente else (f'<img src="{img(MARCA + "_p")}" class="hcp {MARCA}"><img src="{img("nery_a")}" class="hn">' if MARCA != "nery" else f'<img src="{img("nery_a")}" class="hn">')
+    marca = f'<img src="{b64(logo_par(logo_cliente)[1])}" class="hcli">' if logo_cliente else (f'<img src="{img(MARCA + "_p")}" class="hcp {MARCA}"><img src="{img("nery_a")}" class="hn">' if MARCA != "nery" else f'<img src="{img("nery_a")}" class="hn">')
     pe = f'<div class="tpe">{f'<img src="{img(MARCA + "_p")}" class="pc">' if MARCA != "nery" else ""}<span>em parceria com</span><img src="{img("nery_a")}" class="pn"></div>' if logo_cliente else ""
     return f'''<section class="pg tec">{pe}<header><span class="hs">{E(NOME_AG.get(ag, ag.upper()))} · {E(secao)}</span><span class="hsp"></span>{marca}</header>
 <h2 class="th">{f'<span class="tnum">{E(secao.split(" ")[0])}</span>' if re.match(r"\d", secao) else ""}{E(titulo)}</h2><div class="tb">{corpo}</div>{f'<div class="trod">{rodape}</div>' if rodape else ''}</section>'''
@@ -266,6 +276,14 @@ def numeros(pares):
     return '<div class="nums">' + "".join(f'<div><b>{E(str(a))}</b><span>{E(t)}</span></div>' for a, t in pares) + "</div>"
 
 
+def legenda_visual(total, partes, chips=()):
+    """Legenda visual no lugar do parágrafo «Como ler»: a conta que fecha em números (total = parte + parte + parte) e chips do recorte.
+    total = (número, rótulo); partes = [(número, rótulo), ...]; chips = [texto, ...]. As definições longas ficam no glossário e no rodapé (1 linha)."""
+    cel = lambda n, t, cor: f'<div class="lc" style="border-top-color:{cor}"><b>{E(str(n))}</b><span>{E(t)}</span></div>'
+    corpo = cel(total[0], total[1], AZUL) + '<div class="op">=</div>' + '<div class="op">+</div>'.join(cel(n, t, TONS[k + 1]) for k, (n, t) in enumerate(partes))
+    return f'<div class="leg">{corpo}</div>' + (('<div class="chips">' + "".join(f'<span class="chip">{E(c)}</span>' for c in chips if c) + "</div>") if chips else "")
+
+
 def tabela(cab, linhas, larg=None):
     th = "".join(f'<th{f" style=width:{larg[k]}" if larg else ""}>{E(c)}</th>' for k, c in enumerate(cab))
     tr = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in l) + "</tr>" for l in linhas)
@@ -309,7 +327,7 @@ CSS = f"""@page{{size:13.333in 7.5in;margin:0}}*{{box-sizing:border-box}}body{{m
 .eb{{font-size:9.8pt;letter-spacing:.18em;text-transform:uppercase;color:{LILAS}}}.eb.az{{color:{AZUL2}}}
 .capa{{background:{AZUL};color:#fff}}.cf{{position:absolute;inset:0 0 1.35in 4.9in;background-size:cover}}.cv{{position:absolute;left:4.9in;top:0;width:1.2in;bottom:1.35in;background:linear-gradient(90deg,{AZUL},rgba(0,59,76,0))}}
 .ctop{{position:absolute;left:.6in;top:.5in;display:flex;align-items:center;gap:12px}}.lgc{{height:.32in}}.lgc.iris{{height:.42in}}.hcp.iris{{height:.26in}}.lgn{{height:.24in}}.sep{{width:1px;height:.3in;background:rgba(255,255,255,.35)}}.parc{{font-size:8.6pt;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.65)}}
-.cbody{{position:absolute;left:.6in;top:1.75in;width:4.1in}}.lcli{{background:#fff;display:inline-block;padding:8px 12px;margin:.18in 0 .08in}}.lcli img{{height:.4in;display:block}}.lcli.lclib{{background:none;padding:0}}.lcli.lclib img{{height:1.05in}}.capa h1{{font-size:34pt;font-weight:400;line-height:1.05;margin-top:.1in}}.cs{{font-size:11.5pt;color:{LILAS};margin-top:.1in;font-weight:300}}.cl{{font-size:8.7pt;color:rgba(255,255,255,.6);margin-top:.18in;line-height:1.45}}
+.cbody{{position:absolute;left:.6in;top:1.75in;width:4.1in}}.lcli{{background:#fff;display:inline-block;padding:8px 12px;margin:.18in 0 .08in}}.lcli img{{height:.4in;display:block}}.lcli.lclib{{background:none;padding:0}}.lcli.lclib img{{height:.9in;width:auto;max-width:2.6in;object-fit:contain;object-position:left center}}.capa h1{{font-size:34pt;font-weight:400;line-height:1.05;margin-top:.1in}}.cs{{font-size:11.5pt;color:{LILAS};margin-top:.1in;font-weight:300}}.cl{{font-size:8.7pt;color:rgba(255,255,255,.6);margin-top:.18in;line-height:1.45}}
 .cbar{{position:absolute;left:0;right:0;bottom:0;height:1.35in;background:#fff;display:grid;grid-template-columns:repeat(4,1fr);padding:.28in .6in;gap:.4in;color:{TINTA}}}.cn{{border-top:1px solid {AZUL};padding-top:.1in}}.cn b{{font-size:26pt;font-weight:300;color:{AZUL};display:block;line-height:1}}.cn span{{font-size:9.2pt;color:{CINZA};display:block;margin-top:.06in}}
 .sum{{display:grid;grid-template-columns:4.6in 1fr}}.sf{{background-size:cover}}.sc{{padding:.7in .7in}}.sh{{font-size:24pt;font-weight:300;color:{AZUL};margin:.12in 0 .35in}}.sl{{display:grid;grid-template-columns:1fr 1fr;gap:.28in .5in}}.si{{display:flex;gap:.18in;border-top:1px solid {FIO};padding-top:.12in}}.sn{{font-size:22pt;font-weight:300;color:{AZUL2};line-height:1}}.si b{{display:block;font-weight:500;font-size:11pt}}.si span{{font-size:9.9pt;color:{CINZA};line-height:1.4}}
 .div{{background:{AZUL};color:#fff}}.div img.onda{{position:absolute;left:.3in;bottom:.25in;width:5in!important;height:2.2in!important;display:block}}.sum{{display:block!important;padding:0!important}}.sum .sf{{position:absolute;left:0;right:0;top:0;height:2.6in;background-size:cover}}.sum .sf h1{{position:absolute;left:.6in;bottom:.35in;color:#fff;font-size:34pt;font-weight:300;letter-spacing:.04em;margin:0}}.sum .sg{{position:absolute;left:.6in;right:.6in;top:2.95in;display:grid;grid-template-columns:repeat(3,1fr);gap:.35in .45in}}.sum .sb{{border-top:2px solid {LILAS};padding-top:.1in}}.sum .sn{{font-size:28pt;font-weight:300;color:{AZUL};line-height:1}}.sum .sb b{{display:block;font-size:13pt;color:{AZUL};margin:.06in 0 .03in}}.sum .sb span{{font-size:10pt;color:{CINZA}}}.sum img.onda{{position:absolute;right:0;bottom:0;width:3.8in!important;height:1.6in!important;display:block}}.df{{position:absolute;inset:0 0 0 5.4in;background-size:cover}}.dv{{position:absolute;left:5.4in;top:0;bottom:0;width:1.4in;background:linear-gradient(90deg,{AZUL},rgba(0,59,76,0))}}
@@ -318,7 +336,7 @@ CSS = f"""@page{{size:13.333in 7.5in;margin:0}}*{{box-sizing:border-box}}body{{m
 .th{{font-size:22pt;font-weight:400;color:{AZUL};margin:.2in 0 .22in;max-width:11.5in;padding-bottom:.1in;border-bottom:2px solid {LILAS};display:flex;align-items:center;gap:.14in}}.tnum{{font-size:11.5pt;font-weight:600;color:#fff;background:{AZUL};border-radius:999px;padding:3px 11px;letter-spacing:.04em;flex:none}}.tb h3{{font-size:13.5pt;font-weight:600;color:{AZUL};text-transform:uppercase;letter-spacing:.06em;border-left:3px solid {LILAS};padding-left:8px;margin:.2in 0 .1in}}.tb{{font-size:12pt;line-height:1.45}}.trod{{position:absolute;left:.6in;right:3.2in;bottom:.22in;font-size:9pt;color:{CINZA};border-top:1px solid {FIO};padding-top:.05in}}
 .gd{{display:grid;gap:.25in .45in}}.cc{{border-top:1px solid {FIO};padding-top:.1in}}.ccn{{font-size:13pt;color:{AZUL2};font-weight:400}}.cct{{font-size:13pt;color:{AZUL2};font-weight:400;margin-bottom:.1in}}.ccs{{text-decoration:underline;text-underline-offset:3px;margin-bottom:.1in;font-size:12pt}}
 .cctx p{{margin:0 0 .08in;text-align:justify;hyphens:auto}}ul.arr{{list-style:none;padding:0;margin:0}}ul.arr li{{padding-left:.3in;position:relative;margin:.04in 0}}ul.arr li:before{{content:"→";position:absolute;left:0;color:{AZUL2}}}
-.nums{{display:grid;grid-template-columns:repeat(4,1fr);gap:.3in;margin:.05in 0 .2in}}.nums div{{border-top:1px solid {AZUL};padding-top:.07in}}.nums b{{font-size:22pt;font-weight:300;color:{AZUL};display:block;line-height:1.05}}.nums span{{font-size:10pt;color:{CINZA}}}
+.leg{{display:grid;grid-template-columns:1.05fr auto 1fr auto 1.2fr auto 1fr;align-items:start;gap:.07in;margin:.05in 0 .14in}}.leg .lc{{border-top:3px solid {AZUL};padding-top:.07in}}.leg .lc b{{font-size:22pt;font-weight:300;color:{AZUL};display:block;line-height:1.05}}.leg .lc span{{font-size:9.5pt;color:{CINZA};line-height:1.25;display:block}}.leg .op{{font-size:17pt;color:{CINZA};padding-top:.1in;font-weight:300}}.chips{{display:flex;gap:.1in;flex-wrap:wrap;margin-bottom:.06in}}.chip{{font-size:10pt;color:{AZUL2};border:1px solid {AZUL2};border-radius:999px;padding:2px 11px;white-space:nowrap}}.nums{{display:grid;grid-template-columns:repeat(4,1fr);gap:.3in;margin:.05in 0 .2in}}.nums div{{border-top:1px solid {AZUL};padding-top:.07in}}.nums b{{font-size:22pt;font-weight:300;color:{AZUL};display:block;line-height:1.05}}.nums span{{font-size:10pt;color:{CINZA}}}
 table.tt{{width:100%;border-collapse:collapse;font-size:10.5pt}}.tt th{{text-align:left;font-weight:500;color:{CINZA};font-size:9.5pt;letter-spacing:.06em;text-transform:uppercase;border-bottom:1px solid {TINTA};padding:4px 6px}}.tt td{{border-bottom:1px solid {FIO};padding:4px 8px;vertical-align:top;line-height:1.4}}.tt tr:nth-child(even) td{{background:#F4F7FA}}.tt{{margin-bottom:.22in}}.tt th{{background:#E6EEF5;color:{AZUL};border-bottom:2px solid {AZUL};padding:6px 8px;text-align:left}}.tt + p,.tt + div{{margin-top:.1in}}
 .bb .br{{display:grid;grid-template-columns:1.4in 1fr .45in .9in;gap:8px;align-items:center;font-size:10.5pt;margin:5px 0}}.br i{{height:6px;background:{NEVOA};display:block}}.br em{{display:block;height:100%;background:{AZUL}}}.br b{{font-weight:500}}.br small{{color:{CINZA};font-size:9.5pt}}
 .ro{{display:flex;align-items:center;gap:.16in}}.rt{{font-size:20pt;font-weight:300;fill:{AZUL}}}.rs{{font-size:8pt;fill:{CINZA}}}.rl div{{font-size:10.5pt;display:flex;align-items:center;gap:6px;margin:3px 0}}.rl i{{width:9px;height:9px;display:inline-block}}.rl b{{margin-left:auto;padding-left:10px;font-weight:500}}

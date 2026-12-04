@@ -59,7 +59,17 @@ def perfil(d, tema=None):
                    + (f" · «{r['justificativa']}»" if r["justificativa"] else "") + f" · [vídeo]({link(r['video_id'], r['ts'])}) · resultado: {r['resultado'][:70]}")
     return "\n".join(out)
 import os
-QUAL = ("conferência cega: ≈ 94–95% de concordância nos votos por diretor (2019–2026; 2019 é o ano mais fraco); mede consistência, não verdade absoluta (agencias/antt/qualidade/README.md)" if os.environ.get("AGENCIA", "antt") == "antt" else f"conferência cega: ver agencias/{os.environ.get("AGENCIA", "antt")}/qualidade/README.md (mede consistência, não verdade absoluta)")
+def _qual():
+    import os as _os
+    _ag = _os.environ.get("AGENCIA", "antt")
+    try:
+        sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qualidade_lib
+        _r = qualidade_lib.resumo(_ag, detalhe=False)
+    except Exception:
+        _r = None
+    return (f"conferência cega: {_r}; mede consistência, não verdade absoluta (agencias/{_ag}/qualidade/)" if _r
+            else f"conferência cega: ainda não feita para {_ag.upper()}; mede consistência, não verdade absoluta")
+QUAL = _qual()
 def ficha(d, tema=None, n_ev=5):
     """Ficha fixa: 1 resposta curta · 2 números · 3 evidências com trecho literal · 4 contra-exemplos · 5 falas em eventos · 6 confiança e lacunas."""
     q = "select v.*, i.item, i.assunto, i.resultado, i.unanime, i.relator, i.ts its, r.numero, r.data, r.video_id from votos v join itens i on i.id=v.item_id join reunioes r on r.id=i.reuniao_id where v.diretor=?"

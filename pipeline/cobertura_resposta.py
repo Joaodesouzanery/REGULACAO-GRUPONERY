@@ -22,16 +22,27 @@ for v in V:
     if tx(v) and not an(v): anos_falt[(t, (v.get("data") or "????")[:4])] += 1
     if not tx(v): sem.append(v)
 L = ["**Cobertura desta resposta** (" + ag.upper() + (f", {per}" if per else ", 2018 em diante") + "):"]
+_datas = {t: {(v.get("data") or "")[:10] for v in V if v["tipo"] == ("diretoria" if t.startswith("reuni") else v["tipo"]) and v.get("data")} for t in ("reuniões de diretoria",)}
 for t in ("reuniões de diretoria", "eventos (audiências/participativas/workshops)"):
-    if c[(t, "canal")]: L.append(f"- {t}: {c[(t,'canal')]} no canal · {c[(t,'texto')]} com texto · **{c[(t,'analisado')]} analisadas**")
+    if c[(t, "canal")]:
+        L.append(f"- {t}{' (vídeos)' if t.startswith('reuni') else ''}: {c[(t,'canal')]} no canal · {c[(t,'texto')]} com texto · **{c[(t,'analisado')]} analisados**" + (f" · {len(_datas[t])} datas distintas no canal" if t in _datas and _datas[t] else ""))
 falt = collections.defaultdict(list)
 for (t, a), n in sorted(anos_falt.items()): falt[t].append(f"{a}: {n}")
-for t, xs in falt.items(): L.append(f"- ⚠️ {t} com texto ainda NÃO analisadas — " + ", ".join(xs) + " (a resposta não inclui esses anos/eventos)")
+_vid_ano = collections.Counter(); _dt_ano = collections.defaultdict(set)
+for v in V:
+    if v["tipo"] == "diretoria": _vid_ano[(v.get("data") or "????")[:4]] += 1; _dt_ano[(v.get("data") or "????")[:4]].add((v.get("data") or "")[:10])
+for t, xs in falt.items():
+    L.append(f"- ⚠️ {t} com texto ainda NÃO analisados — " + ", ".join(xs) + " (a resposta não inclui esses anos/eventos)")
+    if t.startswith("reuni"):
+        for x in xs:
+            a_, n_ = x.split(": ")
+            if _dt_ano[a_] and _vid_ano[a_] / len(_dt_ano[a_]) >= 4 and int(n_) >= 20:
+                L.append(f"  ↳ {a_}: a agência publicou ≈ {_vid_ano[a_] / len(_dt_ano[a_]):.0f} vídeos curtos por data (um clipe por item); os {n_} clipes sem análise são **lacuna real**, não sessões inteiras: itens e votos de {a_} estão incompletos e as contagens de {a_} subestimam")
 if sem:
     wh = set()
     for f in glob.glob(f"{D}/sem_legenda.jsonl"):
         wh |= {json.loads(l)["id"] for l in open(f) if l.strip()}
-    L.append(f"- Sem texto: {len(sem)} vídeos (privados, sem legenda ou aguardando Whisper no Mac) — ver sem_transcricao.md")
+    L.append(f"- Sem texto: {len(sem)} vídeo{'s' if len(sem) != 1 else ''} (privados, sem legenda ou aguardando Whisper no Mac) — ver sem_transcricao.md")
 db = "data/regulacao.db" if ag == "antt" else f"{D}/regulacao.db"
 if os.path.exists(db) and dire:
     k = sqlite3.connect(db)
@@ -43,8 +54,10 @@ if os.path.exists(db) and dire:
     up = sum(1 for (o,) in k.execute("select r.video_id from reunioes r join itens i on i.reuniao_id=r.id join votos v on v.item_id=i.id where v.diretor=? group by r.id", [dire])
              if os.path.exists(f"{D}/analise/{o}.analise.json") and re.search(r"upload", json.dumps(json.load(open(f"{D}/analise/{o}.analise.json")).get("reuniao", {}), ensure_ascii=False), re.I))
     if up: L.append(f"- {up} dessas reuniões têm data tirada do upload do vídeo (pode diferir da sessão em dias/semanas)")
-QUAL = {"antt": "voto por diretor ≈ 94–95% (2019 mais fraco), relator/resultado 93–100%",
-        "anm": "voto ≈ 96% em 2021–2026 (2019–2020 só como índice); resultado 97,9% contra as atas oficiais",
-        "antaq": "2019–2026: voto 92,3%, relator e resultado 100%; 2015–2018: voto 96,3%, relator 100%, resultado 95,6%"}
-L.append(f"- Conferência cega: {QUAL.get(ag, 'ainda não feita')} — mede consistência, não verdade absoluta. Legenda automática: nomes e valores podem errar; itens sigilosos e voto escrito completo (SEI) não estão nos vídeos.")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import qualidade_lib
+EXTRA = {"anm": "; cruzamento com as atas oficiais: resultado 97,9% (agencias/anm/qualidade/cruzamento_atas.md)",
+         "antt": "; 2019 é o ano mais fraco (legendas truncadas, 75–92%); eventos: 100% dos trechos literais encontrados, 95% a até 2 min do minuto citado"}
+_q = qualidade_lib.resumo(ag)
+L.append(f"- Conferência cega ({'lida de agencias/' + ag + '/qualidade/' if _q else 'ainda NÃO feita para esta agência'}): " + (_q + EXTRA.get(ag, "") + " — " if _q else "") + "mede consistência entre dois leitores da mesma legenda, não verdade absoluta. Legenda automática: nomes e valores podem errar; itens sigilosos e voto escrito completo (SEI) não estão nos vídeos.")
 print("\n".join(L))
