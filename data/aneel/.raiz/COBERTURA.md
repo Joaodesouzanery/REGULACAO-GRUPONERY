@@ -1,4 +1,4 @@
-# Cobertura da base (atualizado em 2026-11-29)
+# Cobertura da base (atualizado em 2026-12-04)
 
 Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de diretoria com votos estruturados ou evento com resumo/falas estruturados.
 
@@ -6,16 +6,16 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 |---|---|---|---|---|
 | sem data | diretoria | 4 | 0 | 0 |
 | 2026 | workshop | 16 | 16 | 2 |
-| 2026 | diretoria | 49 | 47 | 47 |
+| 2026 | diretoria | 44 | 42 | 42 |
 | 2026 | audiencia | 5 | 5 | 3 |
 | 2025 | workshop | 9 | 8 | 0 |
-| 2025 | diretoria | 97 | 95 | 95 |
+| 2025 | diretoria | 84 | 82 | 82 |
 | 2025 | audiencia | 9 | 9 | 0 |
 | 2024 | workshop | 16 | 14 | 0 |
-| 2024 | diretoria | 103 | 102 | 102 |
+| 2024 | diretoria | 97 | 96 | 96 |
 | 2024 | audiencia | 6 | 6 | 0 |
 | 2023 | workshop | 10 | 10 | 0 |
-| 2023 | diretoria | 110 | 109 | 109 |
+| 2023 | diretoria | 88 | 87 | 87 |
 | 2023 | audiencia | 30 | 29 | 0 |
 | 2022 | workshop | 6 | 6 | 0 |
 | 2022 | diretoria | 79 | 78 | 78 |
@@ -24,13 +24,13 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2021 | diretoria | 84 | 81 | 81 |
 | 2021 | audiencia | 33 | 31 | 0 |
 | 2020 | workshop | 2 | 2 | 0 |
-| 2020 | diretoria | 94 | 89 | 88 |
+| 2020 | diretoria | 94 | 89 | 89 |
 | 2020 | audiencia | 9 | 9 | 0 |
 | 2019 | workshop | 8 | 8 | 0 |
-| 2019 | diretoria | 78 | 74 | 73 |
+| 2019 | diretoria | 78 | 74 | 74 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 407 | 405 | 68 |
+| 2018 | diretoria | 407 | 405 | 81 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
 | 2017 | diretoria | 705 | 0 | 0 |
@@ -43,8 +43,6 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
-- 2020-03-03 · 6ª Reunião Pública Ordinária ANEEL – 03/03/2020 – Parte 1 · `3VGyYjZPRfc`
-- 2019-07-16 · 25ª Reunião Pública Ordinária ANEEL - 16/07/2019 - Parte 2 · `6OyujZxxS-4`
 - 2018-10-09 · Item 5 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `U7Qwfq_CdJ8`
 - 2018-10-09 · Item 4 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `kIY34k7acGw`
 - 2018-10-09 · Item 20 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `ZMn3xbB9Nd4`
@@ -217,9 +215,6 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-06-05 · Item 2 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `T_5llwWMU34`
 - 2018-06-05 · Item 12 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `wQIq1ISWcBs`
 - 2018-06-05 · Item 1 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `ApY-8iBODgw`
-- 2018-05-30 · Item 3 - 4ª Reunião Pública Extraordinária 2018 ANEEL 30/05/2018 · `ggjWCxA96ME`
-- 2018-05-30 · Item 2 - 4ª Reunião Pública Extraordinária 2018 ANEEL 30/05/2018 · `I1HE7fTQOJk`
-- 2018-05-30 · Item 1 - 4ª Reunião Pública Extraordinária 2018 ANEEL 30/05/2018 · `ScseiZPJ7vA`
 - 2018-05-22 · Item 9 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `SH2zsT4odp0`
 - 2018-05-22 · Item 8 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `xPop4e-IrN8`
 - 2018-05-22 · Item 7 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `0wZ2onUtYsk`
@@ -272,7 +267,6 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-04-24 · Item 10  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `mMzicV3m7rc`
 - 2018-04-24 · Item 1 - 3ª Reunião Pública Extraordinária ANEEL 24/04/2018 · `7y_Pxw-ACmA`
 - 2018-04-24 · Item 1 - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `VsM_8PVYc10`
-- 2018-04-20 · Item 1 - 2ª Reunião Pública Extraordinária · `Yd-lWCcU0xk`
 - 2018-04-17 · Item 9 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `bDcc2xymTWU`
 - 2018-04-17 · Item 8 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `uHrZTxDDTa4`
 - 2018-04-17 · Item 7 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `kcGVM5An-Ok`
@@ -339,15 +333,6 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-02-27 · Item 11 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `ldtvYCSrBb4`
 - 2018-02-27 · Item 10 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `1zZHsltyaV8`
 - 2018-02-27 · Item 1 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `_jsbJY-xcws`
-- 2018-02-20 · Item 6  - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `L8o5pwGljmE`
-- 2018-02-20 · Item 5 - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `k1qxl4R7JRQ`
-- 2018-02-20 · Item 4 - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `Y0Xd5y0DjEo`
-- 2018-02-20 · Item 3 - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `1DPM7uUwsTI`
-- 2018-02-20 · Item 2 - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `2wNRTTtQX8c`
-- 2018-02-20 · Item 11 - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `bTeQw-HuINA`
-- 2018-02-20 · Item 10 - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `UkTxDlKB1UM`
-- 2018-02-20 · Item 1 - 4ª Reunião Pública Ordinária ANEEL 20/02/2018 · `O5vaknYyJjo`
-- 2018-02-09 · Item 1 - 1ª Reunião Pública Extraordinária ANEEL 09/02/2018 · `mX-UvE3dUzE`
 - 2018-02-06 · Item 9 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `L5mCSq62vBY`
 - 2018-02-06 · Item 8 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `HkyWE9thqNQ`
 - 2018-02-06 · Item 7 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `3e067o27JiU`

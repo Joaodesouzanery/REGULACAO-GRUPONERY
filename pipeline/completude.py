@@ -3,7 +3,7 @@ processos de clientes e qualidade. Gera COMPLETUDE.md e imprime a tabela. Uso: p
 import os, json, glob, sqlite3, datetime, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 H = datetime.date.today().isoformat(); DESDE = "2018-01-01"
-AGS = [("antt", "data"), ("anm", "data/anm"), ("antaq", "data/antaq"), ("aneel", "data/aneel"), ("anp", "data/anp"), ("ana", "data/ana"), ("anac", "data/anac")]
+AGS = [("antt", "data"), ("anm", "data/anm"), ("antaq", "data/antaq"), ("aneel", "data/aneel"), ("anp", "data/anp"), ("ana", "data/ana"), ("anac", "data/anac"), ("anvisa", "data/anvisa"), ("ans", "data/ans"), ("anatel", "data/anatel")]
 ld = lambda p, d: json.load(open(p)) if os.path.exists(p) else d
 L = [f"# Completude da base — {datetime.date.today():%d/%m/%Y}", "", "Recorte 2018 em diante. Gerado por `python3 pipeline/completude.py` (skill completude).", ""]
 lin = []
