@@ -11,13 +11,13 @@ Aqui ficam os arquivos que o `organizar.py` gera por pessoa (`perfil.md`, `perfi
 | Victor Bicca | [victor-bicca/](victor-bicca/) | [diretores/anm/victor-bicca/](../../../diretores/anm/victor-bicca/ficha.md) |
 | Debora Puccini | [debora-puccini/](debora-puccini/) | [diretores/anm/debora-puccini/](../../../diretores/anm/debora-puccini/ficha.md) |
 | Eduardo Leão | [eduardo-leao/](eduardo-leao/) | [diretores/anm/eduardo-leao/](../../../diretores/anm/eduardo-leao/ficha.md) |
-| Tasso Mendonça | [tasso-mendonca/](tasso-mendonca/) | [diretores/anm/tasso-mendonca/](../../../diretores/anm/tasso-mendonca/ficha.md) |
 | Tomás Filho | [tomas-filho/](tomas-filho/) | [diretores/anm/tomas-filho/](../../../diretores/anm/tomas-filho/ficha.md) |
-| Guilherme Gomes | [guilherme-gomes/](guilherme-gomes/) | [diretores/anm/guilherme-gomes/](../../../diretores/anm/guilherme-gomes/ficha.md) |
+| Tasso Mendonça | [tasso-mendonca/](tasso-mendonca/) | [diretores/anm/tasso-mendonca/](../../../diretores/anm/tasso-mendonca/ficha.md) |
 | Ronaldo Lima | [ronaldo-lima/](ronaldo-lima/) | [diretores/anm/ronaldo-lima/](../../../diretores/anm/ronaldo-lima/ficha.md) |
+| Guilherme Gomes | [guilherme-gomes/](guilherme-gomes/) | [diretores/anm/guilherme-gomes/](../../../diretores/anm/guilherme-gomes/ficha.md) |
 | Roger Cabral | [roger-cabral/](roger-cabral/) | [diretores/anm/roger-cabral/](../../../diretores/anm/roger-cabral/ficha.md) |
 | Carlos Cordeiro | [carlos-cordeiro/](carlos-cordeiro/) | [diretores/anm/carlos-cordeiro/](../../../diretores/anm/carlos-cordeiro/ficha.md) |
-| Aline (substituta, sobrenome a confirmar) | [aline-substituta-sobrenome-a-confirmar/](aline-substituta-sobrenome-a-confirmar/) | [diretores/anm/aline-substituta-sobrenome-a-confirmar/](../../../diretores/anm/aline-substituta-sobrenome-a-confirmar/ficha.md) |
+| Aline Fernandes das Chagas | (ainda não gerada: rode `organizar.py`) | [diretores/anm/aline-fernandes-das-chagas/](../../../diretores/anm/aline-fernandes-das-chagas/ficha.md) |
 | Júlio Rodrigues | [julio-rodrigues/](julio-rodrigues/) | [diretores/anm/julio-rodrigues/](../../../diretores/anm/julio-rodrigues/ficha.md) |
 | Yuri Moraes | [yuri-moraes/](yuri-moraes/) | [diretores/anm/yuri-moraes/](../../../diretores/anm/yuri-moraes/ficha.md) |
 | Luís Paniago | [luis-paniago/](luis-paniago/) | [diretores/anm/luis-paniago/](../../../diretores/anm/luis-paniago/ficha.md) |

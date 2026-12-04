@@ -21,7 +21,7 @@ Primeiro diretor-geral da ANM, aprovado pelo Senado em 31/10/2018.
 
 - Cargo: Diretor-Geral
 - Situação: titular
-- Senado: 2018-10-31 (CI)
+- Senado: 2018-10-31
 - Nomeação (DOU): 2018-11-28
 - Início: 2018-11-28
 - Fim: 2022-12-04

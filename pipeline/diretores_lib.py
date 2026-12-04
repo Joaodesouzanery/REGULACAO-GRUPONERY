@@ -62,10 +62,10 @@ def link_ata(video_id, analise_dir=None):
 
 
 def link_video(video_id, seg=None, analise_dir=None):
-    """Link do vídeo no minuto (&t=seg s). Para video_id «ata_*»: URL da ata oficial (ou vazio), sem &t=. seg None ou 0 (sem minuto): link do vídeo SEM &t=
-    (nunca &t=0s; mesma ideia de consulta.link())."""
+    """Link do vídeo no minuto (&t=seg s). Para video_id «ata_*»: URL da ata oficial (ou vazio), sem &t=. seg None (sem minuto): link do vídeo SEM &t=, como
+    consulta.link(). Para o minuto de um VOTO use seg_link(ts): ts vazio ou 0:00:00 vira None; um trecho/fala que de fato começa em 0 s mantém &t=0s."""
     if str(video_id).startswith("ata_"): return link_ata(video_id, analise_dir)
-    return f"https://www.youtube.com/watch?v={video_id}" + (f"&t={seg}s" if seg else "")
+    return f"https://www.youtube.com/watch?v={video_id}" + (f"&t={seg}s" if seg is not None else "")
 
 
 def _contido(a, b):

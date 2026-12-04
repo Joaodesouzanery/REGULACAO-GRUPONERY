@@ -23,6 +23,7 @@ Diretor da ANM de 2018 a dez/2025; aprovado pelo Senado em 2018 e reconduzido em
 - Situação: titular
 - Senado: 2018-10-17
 - Fim: 2025-12
+- Fim (nota): aproximado (só o mês, dez/2025, sem ato de saída; fim legal do mandato 2025-12-04, texto do DOU lido)
 - Fim legal: 2025-12-04
 - Fim (DOU): 4 de dezembro de 2025
 - Confiança: media
@@ -30,7 +31,7 @@ Diretor da ANM de 2018 a dez/2025; aprovado pelo Senado em 2018 e reconduzido em
 - DOU conferido: 2026-11-29
 - Ato no DOU: [Recondução: decreto de 25 de abril de 2022 (DOU)](https://www.in.gov.br/web/dou/-/decretos-de-25-de-abril-de-2022-394848048)
 - Nota (obs_pesquisa): 3 anos; reconduzido em 2022; saiu no início de dez/2025
-- Nota (verificar): DOU (posse, fim)
+- Nota (verificar): decreto da 1ª nomeação (2018) e posse não lidos; recondução (25/04/2022) e fim legal conferidos no DOU; data efetiva de saída ≈ dez/2025 (aproximada)
 
 Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
 

@@ -32,7 +32,7 @@ Diretor-geral da ANM, aprovado pelo Senado em abr/2022; em 2026 busca reconduç�
 - DOU conferido: 2026-11-29
 - Ato no DOU: [Nomeação: decreto de 25 de abril de 2022 (DOU)](https://www.in.gov.br/web/dou/-/decretos-de-25-de-abril-de-2022-394848048)
 - Nota (obs_pesquisa): busca recondução (out/2026)
-- Nota (verificar): DOU (posse, fim)
+- Nota (verificar): posse (05/12/2022) vem de notícia gov.br/ANM, não do DOU; nomeação e fim legal (04/12/2026) conferidos no DOU; situação após 04/12/2026 a acompanhar
 
 Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
 

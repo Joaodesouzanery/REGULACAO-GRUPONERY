@@ -5,7 +5,7 @@ Busca por **pessoa**: `diretores/<agência>/<nome>/`. Busca por **agência** (re
 | Agência | Pastas | Base | Índice dos diretores | Cópia (perfil por tema) | Pasta da agência |
 |---|---|---|---|---|---|
 | ANTT | 20 | base de 2019-03-12 a 2026-11-09 (9394 votos) | [diretores/antt/](./antt/README.md) | [agencias/antt/diretores/](../agencias/antt/diretores/) | [agencias/antt/](../agencias/antt/) |
-| ANM | 18 | base de 2019-08-20 a 2026-11-04 (16127 votos) | [diretores/anm/](./anm/README.md) | [agencias/anm/diretores/](../agencias/anm/diretores/) | [agencias/anm/](../agencias/anm/) |
+| ANM | 19 | base de 2019-08-20 a 2026-11-04 (16127 votos) | [diretores/anm/](./anm/README.md) | [agencias/anm/diretores/](../agencias/anm/diretores/) | [agencias/anm/](../agencias/anm/) |
 | ANTAQ | 16 | base de 2015-01-28 a 2026-11-13 (16411 votos) | [diretores/antaq/](./antaq/README.md) | [agencias/antaq/diretores/](../agencias/antaq/diretores/) | [agencias/antaq/](../agencias/antaq/) |
 | ANEEL | 21 | base de 2018-01-23 a 2026-11-17 (13099 votos) | [diretores/aneel/](./aneel/README.md) | [agencias/aneel/diretores/](../agencias/aneel/diretores/) | [agencias/aneel/](../agencias/aneel/) |
 | ANP | 22 | base de 2019-02-06 a 2026-11-27 (8334 votos) | [diretores/anp/](./anp/README.md) | ainda não gerada | [agencias/anp/](../agencias/anp/) |

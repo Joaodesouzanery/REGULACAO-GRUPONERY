@@ -32,7 +32,7 @@ Ex-presidente da Cosanpa (PA); diretor da ANM desde set/2025, aprovado pelo Sena
 - Confirmado: sim
 - DOU conferido: 2026-11-29
 - Ato no DOU: [Nomeação: decreto de 28 de agosto de 2025 (DOU)](https://www.in.gov.br/web/dou/-/decreto-de-28-de-agosto-de-2025-651712105)
-- Nota (verificar): DOU (posse, fim)
+- Nota (verificar): posse (01/09/2025) vem de notícia (iNFRA/Senado), não do DOU; nomeação conferida no DOU (decreto de 28/08/2025)
 
 Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
 

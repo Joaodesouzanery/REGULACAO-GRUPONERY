@@ -19,7 +19,7 @@
  ],
  "obs_pesquisa": "",
  "fonte": "pesquisa web 07/11/2026 (Senado, Agência iNFRA, imprensa)",
- "verificar": "DOU (posse, fim)",
+ "verificar": "posse (01/09/2025) vem de notícia (iNFRA/Senado), não do DOU; nomeação conferida no DOU (decreto de 28/08/2025)",
  "ato_dou": "Nomeação: decreto de 28 de agosto de 2025 (DOU)",
  "ato_dou_url": "https://www.in.gov.br/web/dou/-/decreto-de-28-de-agosto-de-2025-651712105",
  "dou_conferido": "2026-11-29"
