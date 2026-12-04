@@ -23,5 +23,10 @@
  "obs_pesquisa": "Auditor do TCU. Decreto de 28/08/2025 (DOU 29/08/2025), vaga de Eduardo Nery. ANTAQ informa mandato 28/08/2025–18/02/2030. 1ª reunião presidida em 04/09/2025; cerimônia de posse 16/09/2025 (termo de posse não localizado).",
  "fonte": "pesquisa web 09/11/2026 (Senado/SGM, gov.br/antaq, DOU, atas ANTAQ, Agência iNFRA via busca)",
  "verificar": "data do termo de posse",
- "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026"
+ "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026",
+ "ato_dou": "Nomeação: Decretos de 28 de agosto de 2025 (DOU)",
+ "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-28-de-agosto-de-2025-651717433",
+ "dou_conferido": "2026-11-29"
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

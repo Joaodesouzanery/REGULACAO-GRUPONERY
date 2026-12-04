@@ -1,0 +1,38 @@
+# Fernando Moura — ANP
+
+| Campo | Informação |
+|---|---|
+| Nome completo | Fernando Wandscheer de Moura Alves |
+| Agência | ANP |
+| Cargo | Diretor |
+| Status no perfil | sem perfil canônico |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2026-11-09) |
+| Votos na base | 738 (2022-04-28 a 2026-11-09) |
+
+> Sem perfil canônico; ver `pesquisador-dirigentes` (skill `perfis-dirigentes`).
+
+## Mandato (mandatos.json)
+
+- Cargo: Diretor
+- Situação: titular
+- Senado: 2022-04-07
+- Nomeação (DOU): 2022-04-18
+- Início: 2022-04-20
+- Fim: 2026-11-09
+- Fim (nota): legal
+- Fim legal: 2026-11-09
+- Confiança: alta
+- Ato no DOU: Decreto de 18/04/2022 (DOU 18/04/2022, edição extra)
+- Fonte: <https://www25.senado.leg.br/web/atividade/materias/-/materia/152585>
+- Nota (observacoes): Fim do mandato por prazo legal, em 09/11/2026. Última reunião na base: 1194 (09/11/2026).
+
+Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
+
+## Nesta pasta
+
+- [perfil.md](perfil.md): votos, relatorias, acompanha/diverge/vista, argumentos recorrentes e evidências
+- [votos.csv](votos.csv): todos os votos com link do vídeo no minuto
+- [falas.md](falas.md): falas em audiências, participativas e workshops
+- [mandato.md](mandato.md): registro de mandato
+
+Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

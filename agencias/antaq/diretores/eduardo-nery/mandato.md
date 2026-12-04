@@ -22,3 +22,5 @@
  "fonte": "pesquisa web 09/11/2026 (Senado/SGM, gov.br/antaq, DOU, atas ANTAQ, Agência iNFRA via busca)",
  "verificar": "termo de posse"
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

@@ -22,5 +22,11 @@
  ],
  "obs_pesquisa": "Vice-almirante; ex-presidente do Tribunal Marítimo. Vaga de Tokarski. Decreto 29/11/2022 (DOU extra 30/11/2022). Agência iNFRA noticiou que assumiria a DG interina em 19/02/2025, mas a Diretoria escolheu Caio Farias.",
  "fonte": "pesquisa web 09/11/2026 (Senado/SGM, gov.br/antaq, DOU, atas ANTAQ, Agência iNFRA via busca)",
- "verificar": "—"
+ "verificar": "—",
+ "ato_dou": "Nomeação: Decreto de 29 de novembro de 2022 (DOU)",
+ "ato_dou_url": "https://www.in.gov.br/web/dou/-/decreto-de-29-de-novembro-de-2022-446942807",
+ "dou_conferido": "2026-11-29",
+ "fim_dou": "18 de fevereiro de 2027"
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

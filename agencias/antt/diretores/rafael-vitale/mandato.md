@@ -24,3 +24,5 @@
  ],
  "obs_pesquisa": "Plenário 07/07 (Agência Senado) ou 08/07 (busca)."
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

@@ -1,8 +1,9 @@
-import os
 """Gera a árvore organizada agencias/<agencia>/ a partir de data/ (fonte de trabalho). Idempotente: apaga e recria (exceto agencias/<ag>/qualidade/).
 Uso: python3 pipeline/organizar.py [antt]   (rodar depois de 05_indexar.py)
-Estrutura: reunioes/<ano>/<tipo>/<data>_<numero>_<id>/ · diretores/<nome>/ · temas/ · exportacoes/ (csv, trechos, banco)"""
+Estrutura: reunioes/<ano>/<tipo>/<data>_<numero>_<id>/ · diretores/<nome>/ · temas/ · exportacoes/ (csv, trechos, banco)
+Depois: python3 pipeline/diretores_pasta.py <ag> --corrigir-agencias (pasta por pessoa em diretores/<ag>/ e índice que este script apaga em agencias/<ag>/diretores/)"""
 import json, os, re, shutil, sqlite3, subprocess, sys, csv, gzip, unicodedata
+import diretores_lib as L  # casamento exato de mandato e falas por nome completo (pipeline/diretores_lib.py)
 ag = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("AGENCIA", "antt")
 R = f"agencias/{ag}"
 PRESERVAR = {"qualidade", "boletins", "diretoria", "apresentacao"}  # pastas mantidas à mão (não geradas aqui)
@@ -58,7 +59,7 @@ if os.path.exists(f"{R}/exportacoes/regulacao.db"): os.remove(f"{R}/exportacoes/
 def cons(*a): return subprocess.run([sys.executable, "-I", "pipeline/consulta.py", *a], capture_output=True, text=True).stdout
 temas = [r[0] for r in c.execute("select tema from item_temas group by 1 having count(*)>=3 order by count(*) desc")]
 for t in temas: open(f"{R}/temas/{t}.md", "w").write(cons("tema", t))
-mand = {m["diretor"]: m for m in json.load(open("data/mandatos.json"))}
+mand = json.load(open("data/mandatos.json"))
 for (dn,) in c.execute("select diretor from votos group by 1 order by count(*) desc"):
     p = f"{R}/diretores/{slug(dn)}"; os.makedirs(p)
     open(f"{p}/perfil.md", "w").write(cons("perfil", dn))
@@ -68,9 +69,8 @@ for (dn,) in c.execute("select diretor from votos group by 1 order by count(*) d
         for r in c.execute("select r.data, r.numero, i.item, i.relator, i.assunto, v.voto, v.categoria, v.ts, v.justificativa, v.confianca, r.video_id from votos v join itens i on i.id=v.item_id join reunioes r on r.id=i.reuniao_id where v.diretor=? order by r.data", (dn,)):
             h = [int(x) for x in (r[7] or "0:0:0").split(":")][-3:]; s = sum(a * b for a, b in zip(reversed(h), (1, 60, 3600)))
             w.writerow([*list(r)[:10], f"https://www.youtube.com/watch?v={r[10]}&t={s}s"])
-    m = next((v for k, v in mand.items() if k.split()[0] in dn or dn.split()[0] in k), None)
-    open(f"{p}/mandato.md", "w").write(f"# Mandato — {dn}\n\n" + (json.dumps(m, ensure_ascii=False, indent=1) if m else "sem registro em mandatos.json") + "\n")
-    open(f"{p}/falas_audiencias.md", "w").write(cons("falas", dn.split()[0]))
+    open(f"{p}/mandato.md", "w").write(L.mandato_md(dn, mand))
+    open(f"{p}/falas_audiencias.md", "w").write(L.falas_do_diretor(c, dn))
 open(f"{R}/README.md", "w").write(f"""# {ag.upper()} — dados organizados
 
 Gerado por `pipeline/organizar.py` a partir de `data/` (fonte de trabalho). Não edite aqui: rode `python3 pipeline/05_indexar.py && python3 pipeline/organizar.py {ag}`.

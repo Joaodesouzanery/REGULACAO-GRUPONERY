@@ -21,3 +21,5 @@
  "verificar": "nome completo, período, ato",
  "obs_iris": "não aparece na composição de 10/11/2026 (IRIS); fim aproximado, conferir"
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

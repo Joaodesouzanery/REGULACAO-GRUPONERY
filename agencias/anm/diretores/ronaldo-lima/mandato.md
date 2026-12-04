@@ -9,7 +9,7 @@
  "nomeacao_dou": null,
  "posse": null,
  "inicio": null,
- "fim": null,
+ "fim": "2022-12-04",
  "fim_legal": null,
  "confianca": "baixa",
  "confirmado": "nao",
@@ -18,5 +18,8 @@
  ],
  "obs_pesquisa": "Caio Seabra ocupou a vaga dele",
  "fonte": "pesquisa web 07/11/2026 (Senado, Agência iNFRA, imprensa)",
- "verificar": "DOU (posse, fim)"
+ "verificar": "DOU (posse, fim)",
+ "obs_iris": "fora da composição atual no IRIS; data de fim aproximada (antes da posse de Mauro Sousa em 05/12/2022), confirmar no DOU"
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

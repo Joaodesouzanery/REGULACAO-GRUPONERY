@@ -19,3 +19,5 @@
  ],
  "obs_pesquisa": "MSF 31/2018, mandato legal até 18/02/2022; renunciou (~mai/2021). | 06/11: saída em 2021 antes do fim (18/02/2022); não confirmado se foi renúncia; vaga para Fábio Rogério (MSF 30/2021)."
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

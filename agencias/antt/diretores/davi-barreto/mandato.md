@@ -22,3 +22,5 @@
  ],
  "obs_pesquisa": "Mandato até 18/02/2023; indicação a DG (2020) retirada em 2021."
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

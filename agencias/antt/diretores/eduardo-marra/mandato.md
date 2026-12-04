@@ -20,3 +20,5 @@
  ],
  "obs_pesquisa": "Aparece como Eduardo José Marra (em exercício) no relatório anual 2020. | 06/11: 3º substituto na lista de 2020."
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

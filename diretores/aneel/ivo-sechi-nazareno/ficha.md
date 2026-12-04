@@ -1,0 +1,41 @@
+# Ivo Sechi Nazareno — ANEEL
+
+![Ivo Sechi Nazareno](foto.jpg)
+
+| Campo | Informação |
+|---|---|
+| Nome completo | Ivo Sechi Nazareno |
+| Agência | ANEEL |
+| Cargo | Secretário de leilões |
+| Status no perfil | ativo |
+| Situação (calculada de mandatos.json) | sem mandato registrado |
+| Votos na base | 41 (2025-07-15 a 2025-08-27) |
+| Formação | Engenharia Elétrica (EFEI); mestrado e doutorado em Engenharia Elétrica (USP); pós-graduação (George Washington University) |
+| Unidade | Secretaria de Leilões (SEL) |
+
+## Minibio
+
+Secretário de Leilões (SEL) da ANEEL. Especialista em regulação da agência há cerca de duas décadas, é engenheiro eletricista com mestrado e doutorado pela USP.
+
+## Mandato (mandatos.json)
+
+Sem registro único em `data/<ag>/mandatos.json` para este nome (ver `mandato.md`).
+
+Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
+
+## Fontes do perfil
+
+- <https://www.gov.br/aneel/pt-br/composicao/outorga-contratacao-servicos-energia/secretaria-executiva-de-leiloes-sel/ivo-sechi-nazareno>
+- <https://www.flickr.com/photos/aneelgovbr/54658436441/>
+- Verificado em 2026-11-15 · confiança alta
+
+Foto: https://www.flickr.com/photos/aneelgovbr/54658436441/ · Flickr oficial ANEEL (aneelgovbr), todos os direitos reservados; uso institucional com crédito ANEEL
+
+## Nesta pasta
+
+- [perfil.md](perfil.md): votos, relatorias, acompanha/diverge/vista, argumentos recorrentes e evidências
+- [votos.csv](votos.csv): todos os votos com link do vídeo no minuto
+- [falas.md](falas.md): falas em audiências, participativas e workshops
+- [mandato.md](mandato.md): registro de mandato
+
+Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

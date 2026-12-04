@@ -45,8 +45,9 @@ cd ~/REGULACAO-GRUPONERY && git pull && caffeinate -i bash pipeline/whisper_mac.
 
 ## 4. Primeiro sábado do mês: Diário Oficial e mandatos (12 agências)
 ```bash
-cd ~/REGULACAO-GRUPONERY && git pull && for ag in antt anm antaq aneel anp ana anac anatel anvisa ans anpd ancine; do python3 pipeline/baixar_dou_mac.py --agencia $ag; done; git add data && git commit -m "DOU mandatos $(date +%d/%m)" && git push
+cd ~/REGULACAO-GRUPONERY && git pull --no-edit && python3 pipeline/baixar_dou_mac.py --todas --dias 35 && git add data && git commit -m "DOU mandatos $(date +%d/%m)" && git pull --no-edit && git push
 ```
+(`--todas` cobre as 12 agências de uma vez; `--dias 35` cobre o mês com folga; o log em `data/fontes_dou/log_execucao.jsonl` diz o que foi baixado e o que ficou sem edição. Ver `docs/BAIXAR_DOU_NO_MAC.md`.)
 Depois, no chat: **«mandei o DOU»**. Eu aplico os atos (`ato_dou`) nos `mandatos.json`, regero `documentos/agencias/diretorias_hoje.md` com os fins de mandato e as vagas, e atualizo o sinal de sucessão do Radar.
 
 ## O que cada passo destrava

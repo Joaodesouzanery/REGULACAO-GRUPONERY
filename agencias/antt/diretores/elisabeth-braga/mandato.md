@@ -18,3 +18,5 @@
  ],
  "obs_pesquisa": "Nomeada ago/2016; Alexandre Porto ocupou a vaga do término do mandato dela."
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

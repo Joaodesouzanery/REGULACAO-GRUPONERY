@@ -20,3 +20,5 @@
  ],
  "obs_pesquisa": "Completou o mandato de Weber Ciloni; saída efetiva não confirmada (votos até jan/2023)."
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

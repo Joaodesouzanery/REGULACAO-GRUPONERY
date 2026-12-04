@@ -1,0 +1,49 @@
+# Tasso Mendonça — ANM
+
+| Campo | Informação |
+|---|---|
+| Nome completo | Tasso Mendonça Júnior |
+| Agência | ANM |
+| Cargo | Diretor (mandato encerrado dez/2025) |
+| Status no perfil | ativo |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-12) |
+| Votos na base | 2942 (2019-08-20 a 2025-12-17) |
+
+## Minibio
+
+Diretor da ANM de 2018 a dez/2025; aprovado pelo Senado em 2018 e reconduzido em 2022.
+
+## Mandato (mandatos.json)
+
+- Cargo: Diretor
+- Situação: titular
+- Senado: 2018-10-17
+- Fim: 2025-12
+- Fim legal: 2025-12-04
+- Confiança: media
+- Confirmado: parcial
+- DOU conferido: 2026-11-29
+- Ato no DOU: [Recondução: decreto de 25 de abril de 2022 (DOU)](https://www.in.gov.br/web/dou/-/decretos-de-25-de-abril-de-2022-394848048)
+- Nota (obs_pesquisa): 3 anos; reconduzido em 2022; saiu no início de dez/2025
+- Nota (verificar): DOU (posse, fim)
+
+Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
+
+## Fontes do perfil
+
+- <https://agenciainfra.com/blog/anm-claudio-freire-e-fabio-borges-devem-assumir-como-diretores-substitutos/>
+- Verificado em 2026-11-11 · confiança media
+
+## Nesta pasta
+
+- [perfil.md](perfil.md): votos, relatorias, acompanha/diverge/vista, argumentos recorrentes e evidências
+- [votos.csv](votos.csv): todos os votos com link do vídeo no minuto
+- [falas.md](falas.md): falas em audiências, participativas e workshops
+- [mandato.md](mandato.md): registro de mandato
+
+## Na pasta da agência
+
+- [agencias/anm/diretores/tasso-mendonca/](../../../agencias/anm/diretores/tasso-mendonca/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/anm/](../../../agencias/anm/): reuniões, temas e exportações
+
+Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

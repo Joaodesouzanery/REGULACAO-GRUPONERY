@@ -20,6 +20,7 @@
 ## Mapa
 - `data/` = fonte de trabalho dos scripts (transcricoes/, analise/*.analise.json, videos.jsonl, mandatos.json, regulacao.db).
 - `agencias/<agencia>/` = árvore organizada gerada (`python3 pipeline/organizar.py antt`): reuniões por ano/tipo, diretores, temas, exportações CSV.
+- `diretores/<ag>/<nome>/` = pasta por pessoa gerada por `python3 pipeline/diretores_pasta.py <ag|todas>` (ficha, foto oficial, perfil, votos, falas, mandato; índice em `diretores/README.md`); `agencias/<ag>/diretores/` continua com a cópia. Rodar depois do `organizar.py`. O `votos.csv` por pessoa é gabarito: o conferente cego nunca abre `diretores/**`.
 - `pipeline/` = 01 coleta, 02 transcrição, 03 preparar leitura, 05 indexar, `validar.py`, `consulta.py`, `cobertura.py`, `organizar.py`, `prompt_analise.txt` (instruções para analisar reuniões, inclusive por subagentes).
 
 ## O que só o Mac do usuário faz

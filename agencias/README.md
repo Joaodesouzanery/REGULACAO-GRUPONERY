@@ -2,6 +2,8 @@
 
 Cada pasta é a vitrine de uma agência: reuniões por ano, diretores, temas, mandatos, exportações (planilha de votos, CSV) e qualidade. Gerado por `python3 pipeline/organizar.py <ag>` (via `bash pipeline/ag.sh <ag> …`).
 
+**Por pessoa:** os diretores também têm pasta própria em [`diretores/<ag>/<nome>/`](../diretores/README.md) (ficha com nome completo, mandato e ato do DOU, foto oficial, perfil, votos, falas e mandato), gerada por `python3 pipeline/diretores_pasta.py <ag>`. Em `agencias/<ag>/diretores/` continua a cópia por agência (com `perfil_<tema>.md`) e um `README.md` que aponta para a pasta por pessoa; depois de rodar `organizar.py`, rode `diretores_pasta.py <ag> --corrigir-agencias` para refazer esse índice.
+
 | Agência | Setor | Reuniões de diretoria analisadas | Itens · votos | Período | Diretoria hoje (titulares + vagas) | Transparência | Pasta |
 |---|---|---|---|---|---|---|---|
 | **ANTT** | Transportes terrestres | 283 | 2.382 · 9.398 | 2019-03-12 a 2026-11-09 | 4 + 1 | 9/16 | [`agencias/antt/`](antt/) |

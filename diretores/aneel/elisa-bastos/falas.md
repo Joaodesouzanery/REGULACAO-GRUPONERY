@@ -1,0 +1,7 @@
+# Falas em audiências, participativas e workshops — Elisa Bastos
+
+- workshop: Workshop de Encerramento · [3:45:27](https://www.youtube.com/watch?v=9AWG8IktkNA&t=13527s) — «buscar eh no voto da diretora Elisa pros casos de eh de reequilíbrio de na distribuição Qual foi o passo a passo nós procuramos seguir esse passo a passo né ter toda essa essa comprovação de diligência de nexo causal de evidência nota fiscal por nota fiscal co…» (heuristica)
+- audiencia: Audiência Pública 014/2022 – Agenda Regulatória 2023-2024 –  · [0:50:50](https://www.youtube.com/watch?v=TzOCzngSXiM&t=3050s) — «incluído no primeiro semestre de 2023 recordamos que o processo já vem tramitando há um tempo na agência antes da relatoria do diretor Élvio guerra estava sobre relatoria da diretora Elisa Bastos bom a título de sugestão o segundo tema na verdade é uma reitera…» (heuristica)
+- workshop: International Workshop on Short-Term Market Price Caps - Par · [0:36:51](https://www.youtube.com/watch?v=tE78_mYww64&t=2211s) — «promovendo uma discussão na manhã de hoje tão relevante aqui nas instalações da fiesp ea revisão do pld conforme disse a nossa diretora elisa consta da agenda regulatória da neo para o biênio 1920 com indicativo de ser deliberado este ano nós já apontamos em p…» (heuristica)
+
+Mostra até 40 falas; a análise cobre janelas do resumo do evento, não a sessão inteira, e a maioria das audiências não tem fala de diretor. Legenda automática.

@@ -24,3 +24,5 @@
  ],
  "obs_pesquisa": "MSF 78/2025; plenário 55 a 1; mandato terminou 18/02/2026."
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

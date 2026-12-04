@@ -22,3 +22,5 @@
  ],
  "obs_pesquisa": "MSF 24/2022; vaga da renúncia de Alexandre Porto."
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

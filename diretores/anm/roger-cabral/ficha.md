@@ -1,0 +1,48 @@
+# Roger Cabral — ANM
+
+| Campo | Informação |
+|---|---|
+| Nome completo | Roger Romão Cabral |
+| Agência | ANM |
+| Cargo | Diretor (mandato encerrado dez/2025) |
+| Status no perfil | ativo |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-12) |
+| Votos na base | 1833 (2022-02-07 a 2026-03-25) |
+
+## Minibio
+
+Diretor da ANM de 2022 a dez/2025, aprovado pelo Senado em abr/2022.
+
+## Mandato (mandatos.json)
+
+- Cargo: Diretor
+- Situação: titular
+- Senado: 2022-04-07
+- Fim: 2025-12
+- Fim legal: 2025-12-04
+- Confiança: media
+- Confirmado: parcial
+- DOU conferido: 2026-11-29
+- Ato no DOU: [Nomeação: decreto de 25 de abril de 2022 (DOU)](https://www.in.gov.br/web/dou/-/decretos-de-25-de-abril-de-2022-394848048)
+- Nota (verificar): DOU (posse, fim)
+
+Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
+
+## Fontes do perfil
+
+- <https://www25.senado.leg.br/web/atividade/materias/-/materia/152594>
+- Verificado em 2026-11-11 · confiança media
+
+## Nesta pasta
+
+- [perfil.md](perfil.md): votos, relatorias, acompanha/diverge/vista, argumentos recorrentes e evidências
+- [votos.csv](votos.csv): todos os votos com link do vídeo no minuto
+- [falas.md](falas.md): falas em audiências, participativas e workshops
+- [mandato.md](mandato.md): registro de mandato
+
+## Na pasta da agência
+
+- [agencias/anm/diretores/roger-cabral/](../../../agencias/anm/diretores/roger-cabral/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/anm/](../../../agencias/anm/): reuniões, temas e exportações
+
+Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

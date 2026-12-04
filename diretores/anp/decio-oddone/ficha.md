@@ -1,0 +1,37 @@
+# Décio Oddone — ANP
+
+| Campo | Informação |
+|---|---|
+| Nome completo | Décio Fabricio Oddone da Costa |
+| Agência | ANP |
+| Cargo | Diretor-Geral |
+| Status no perfil | sem perfil canônico |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2020-03-17) |
+| Votos na base | 450 (2019-02-06 a 2020-01-16) |
+
+> Sem perfil canônico; ver `pesquisador-dirigentes` (skill `perfis-dirigentes`).
+
+## Mandato (mandatos.json)
+
+- Cargo: Diretor-Geral
+- Situação: titular
+- Senado: 2016-12-14
+- Nomeação (DOU): 2016-12-23
+- Início: 2016-12-23
+- Fim: 2020-03-17
+- Fim legal: 2020-12-22
+- Confiança: alta
+- Ato no DOU: Decreto de 22/12/2016 (DOU 23/12/2016)
+- Fonte: <https://www.gov.br/anp/pt-br/acesso-a-informacao/arquivos-rol-de-responsaveis/2020.pdf>
+- Nota (observacoes): Saída antes do fim do mandato (rol: responsabilidade até 17/03/2020; Cecchi foi DG interino de 18 a 27/03/2020). Fim legal = véspera do início de Saboia (23/12/2020). O motivo (renúncia) vem do rascunho, não reconfirmado. DOU (in.gov.br) não acessível nesta sessão; data do ato conferida no Senado (lista de nomeações) e no rol de responsáveis da ANP.
+
+Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
+
+## Nesta pasta
+
+- [perfil.md](perfil.md): votos, relatorias, acompanha/diverge/vista, argumentos recorrentes e evidências
+- [votos.csv](votos.csv): todos os votos com link do vídeo no minuto
+- [falas.md](falas.md): falas em audiências, participativas e workshops
+- [mandato.md](mandato.md): registro de mandato
+
+Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

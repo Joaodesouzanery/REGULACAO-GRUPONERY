@@ -22,3 +22,5 @@
  "fonte": "pesquisa web 09/11/2026 (Senado/SGM, gov.br/antaq, DOU, atas ANTAQ, Agência iNFRA via busca)",
  "verificar": "ato de convocação (DOU 19/02/2026) e data exata de saída"
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

@@ -1,0 +1,7 @@
+# Falas em audiências, participativas e workshops — Efrain Cruz
+
+- workshop: Workshop de Esclarecimentos do Leilão De Transmissão nº 01/2 · [0:13:18](https://www.youtube.com/watch?v=CzvzgVaXIDY&t=798s) — «reguladores de energia do mundo em desenvolvimento da associação ibero americana de reguladores de energia da Aria que engloba 27 entidades reguladoras de 20 países da América Latina e também Portugal e Espanha e anel Preside também a associação internacional …» (heuristica)
+- audiencia: Audiência Pública 13/2019 – Autorização de Pequenas Centrais · [0:04:14](https://www.youtube.com/watch?v=a1tb94aF27M&t=254s) — «aproveito para registrar a presença do diretor efraim veio acompanhar as contribuições da audiência cumprimento a todos na pessoa do diretor diretor daniel josé airosa jackson bem vindo de rosa a mesa diretora desta reunião será composta pelos seguintes membro…» (heuristica)
+- workshop: International Workshop on Short-Term Market Price Caps - Par · [0:21:48](https://www.youtube.com/watch?v=tE78_mYww64&t=1308s) — «controle um pouco mais absoluto então senhores só desejar um bom evento a todos e parabéns doutor e livre-docente realiza pela organização do evento parabéns ao colegiado da agência e ao setor elétrico o que propicia momentos tão importantes como esse convidam…» (heuristica)
+
+Mostra até 40 falas; a análise cobre janelas do resumo do evento, não a sessão inteira, e a maioria das audiências não tem fala de diretor. Legenda automática.

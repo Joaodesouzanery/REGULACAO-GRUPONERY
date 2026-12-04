@@ -23,3 +23,5 @@
  ],
  "obs_pesquisa": "Convocação noticiada em 24/08/2026."
 }
+
+Associação ao mandatos.json: igualdade do campo diretor
