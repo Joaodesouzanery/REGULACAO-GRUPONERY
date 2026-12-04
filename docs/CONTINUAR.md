@@ -97,3 +97,19 @@ Legenda automática (erros de nomes/números), falantes inferidos, minuto aproxi
 ## Pacote por contrato (4 documentos)
 1 Relatório da empresa (`relatorio_painel.py`) · 2 Boletim mensal do cliente (`boletim_cliente.py <pasta> AAAA-MM`) · 3 Raio-X dos Processos (`raio_x.py <pasta>`) · 4 Agenda e Inteligência Comparativa (`agenda_comparativa.py <pasta>`). Demo de prospecção: skill demo-prospect.
 - Diretorias atuais e fins de mandato: `documentos/agencias/diretorias_hoje.md` (`python3 pipeline/diretorias_hoje.py`).
+
+## Pendências: DOU e mandatos (04/12/2026)
+**Fluxo** (tabela completa em `docs/checagem_mensal.md`; passos do Mac em `docs/SABADO.md` seção 4/4b e `docs/BAIXAR_DOU_NO_MAC.md`):
+- Semanal (Radar «Sucessão», Panorama «Diretoria»): principal = `python3 pipeline/senado_indicacoes.py --atualizar` (nuvem, grava `data/sabatinas.json`); conferência = `baixar_dou_mac.py --dias 14` no Mac, manual.
+- Dia 1: principal = DOU do mês anterior (`DO2` + `DO2E`, `--dias 35`, Mac); conferência = gov.br da agência + Senado; fecha vacâncias, substitutos e `cadeiras.json`; depois `python3 pipeline/diretorias_hoje.py`.
+- Regra de ouro: sem ato, `ato_dou` null, `ato_status` `nao_localizado`, `fonte_alternativa` e `verificar`; o documento do cliente diz «ato a confirmar».
+- Da nuvem abrem: Senado (dados abertos e www25), gov.br das agências (HTTP 429: tentar de novo depois) e notícias. Bloqueados: in.gov.br, INLABS, Planalto, DOE-SP, ARTESP, ALESP. Subagente `pesquisador-mandatos` não tem Write: devolve JSON.
+
+**Em aberto:**
+- DOU semanal **sem automação** (nem no `monitorar.sh` nem no agendamento do Mac): hoje é comando manual.
+- Retenção da INLABS **não medida**: rodar `python3 pipeline/baixar_dou_mac.py --teste` no Mac e guardar o resultado do log (`data/fontes_dou/log_execucao.jsonl`).
+- 23 mandatos com `ato_status` `nao_localizado` (contagem de 04/12/2026 em `data/mandatos.json` e `data/*/mandatos.json`: ANATEL 14, ARTESP 7, ANAC 1, ANM 1). Resolver com o DOU baixado no Mac ou com `python3 pipeline/conferir_dou.py` (a ARTESP depende do DOE-SP, não do DOU); ao achar o ato: `ato_dou`, `ato_dou_url`, `dou_conferido`, tirar o `nao_localizado`, regerar `diretorias_hoje.py`.
+- ANAC: Decreto de 10/02/2026 e Portaria de Pessoal nº 190/2026 (texto nunca lido, erro 502); ANATEL: Portarias nº 1.048 e 1.077 de 2026 sem data de publicação (lista completa em `docs/BAIXAR_DOU_NO_MAC.md`, seção 7).
+- ARTESP: nomeação no DOE-SP, fora do DOU e fora do `senado_indicacoes.py` (estadual); conferir por PDF que o usuário mandar.
+- **Boletim e Radar ainda não imprimem a data da última conferência** (`dou_conferido`): só o Doc1A (`pacote_mandatos.ato_info`) e o dossiê de entidade usam o campo. Regra definida, implementação pendente nos geradores.
+- `data/sabatinas.json`: rodar `--atualizar` no início de cada checagem; registros sem `origem` `senado_indicacoes.py` (cadastrados à mão) são preservados pelo script.

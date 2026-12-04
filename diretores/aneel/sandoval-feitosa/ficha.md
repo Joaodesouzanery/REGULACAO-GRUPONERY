@@ -8,10 +8,12 @@
 | Agência | ANEEL |
 | Cargo | Diretor-geral |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício · titular |
+| Situação (calculada de mandatos.json) | em exercício (fim legal 2027-08-13) |
 | Votos na base | 2444 (2018-05-30 a 2026-11-17) |
 | Formação | Engenharia Elétrica (UFMA, 2002); mestrado em Engenharia Elétrica (UnB, 2009); pós-graduação em Administração/Estratégia (FGV, 2017) |
 | Unidade | Diretoria-Geral (GAB-I) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 
 ## Minibio
 
@@ -30,7 +32,6 @@ Especialista em regulação da ANEEL desde 2005; foi superintendente de Transmis
 - DOU conferido: 2026-11-29
 - Ato no DOU: [Decreto de 18/04/2022 (DOU)](https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187)
 - Fonte: <https://www.gov.br/aneel/pt-br/composicao/diretoria/gab-i/sandoval-de-araujo-feitosa-neto-cd-i>
-- Fonte IRIS: IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026
 
 No perfil: mandato de 2022-08-15 a 2027-08-13
 
@@ -43,7 +44,9 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - <https://www.gov.br/aneel/pt-br/assuntos/noticias/2022/comissao-de-infraestrutura-do-senado-aprova-sandoval-feitosa-para-o-cargo-de-diretor-geral-da-aneel/@@images/image-1600-31a3bbce3a706707f23252beec3d556d.jpeg>
 - Verificado em 2026-11-15 · confiança alta
 
-Foto: https://www.gov.br/aneel/pt-br/assuntos/noticias/2022/comissao-de-infraestrutura-do-senado-aprova-sandoval-feitosa-para-o-cargo-de-diretor-geral-da-aneel/@@images/image-1600-31a3bbce3a706707f23252beec3d556d.jpeg · Conteúdo institucional gov.br/ANEEL (reprodução com citação da fonte); sem crédito de fotógrafo na página
+## Foto
+
+- foto: https://www.gov.br/aneel/pt-br/assuntos/noticias/2022/comissao-de-infraestrutura-do-senado-aprova-sandoval-feitosa-para-o-cargo-de-diretor-geral-da-aneel/@@images/image-1600-31a3bbce3a706707f23252beec3d556d.jpeg · Conteúdo institucional gov.br/ANEEL (reprodução com citação da fonte); sem crédito de fotógrafo na página
 
 ## Nesta pasta
 
@@ -54,7 +57,7 @@ Foto: https://www.gov.br/aneel/pt-br/assuntos/noticias/2022/comissao-de-infraest
 
 ## Na pasta da agência
 
-- [agencias/aneel/diretores/sandoval-feitosa/](../../../agencias/aneel/diretores/sandoval-feitosa/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/aneel/diretores/sandoval-feitosa/](../../../agencias/aneel/diretores/sandoval-feitosa/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/aneel/](../../../agencias/aneel/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

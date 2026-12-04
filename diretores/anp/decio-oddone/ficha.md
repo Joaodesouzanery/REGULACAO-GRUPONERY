@@ -6,10 +6,12 @@
 | Agência | ANP |
 | Cargo | Diretor-Geral |
 | Status no perfil | sem perfil canônico |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2020-03-17) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2020-03-17; fim legal 2020-12-22)\* |
 | Votos na base | 450 (2019-02-06 a 2020-01-16) |
 
-> Sem perfil canônico; ver `pesquisador-dirigentes` (skill `perfis-dirigentes`).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Sem perfil canônico: lacuna de dados (perfil ainda não levantado); o mandato vem de `mandatos.json`. Ver `pesquisador-dirigentes` (skill `perfis-dirigentes`).
 
 ## Mandato (mandatos.json)
 
@@ -23,7 +25,7 @@
 - Confiança: alta
 - Ato no DOU: Decreto de 22/12/2016 (DOU 23/12/2016)
 - Fonte: <https://www.gov.br/anp/pt-br/acesso-a-informacao/arquivos-rol-de-responsaveis/2020.pdf>
-- Nota (observacoes): Saída antes do fim do mandato (rol: responsabilidade até 17/03/2020; Cecchi foi DG interino de 18 a 27/03/2020). Fim legal = véspera do início de Saboia (23/12/2020). O motivo (renúncia) vem do rascunho, não reconfirmado. DOU (in.gov.br) não acessível nesta sessão; data do ato conferida no Senado (lista de nomeações) e no rol de responsáveis da ANP.
+- Nota (observacoes): Saída antes do fim do mandato (rol: responsabilidade até 17/03/2020; Cecchi foi DG interino de 18 a 27/03/2020); Fim legal = véspera do início de Saboia (23/12/2020); DOU (in.gov.br) não acessível nesta sessão; data do ato conferida no Senado (lista de nomeações) e no rol de responsáveis da ANP.
 
 Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
 
@@ -33,5 +35,10 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - [votos.csv](votos.csv): todos os votos com link do vídeo no minuto
 - [falas.md](falas.md): falas em audiências, participativas e workshops
 - [mandato.md](mandato.md): registro de mandato
+
+## Na pasta da agência
+
+- `agencias/anp/diretores/` ainda não gerada para esta pessoa (rode `organizar.py anp` e depois `diretores_pasta.py anp --corrigir-agencias`)
+- [agencias/anp/](../../../agencias/anp/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

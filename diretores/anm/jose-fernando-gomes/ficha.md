@@ -8,9 +8,13 @@
 | Agência | ANM |
 | Cargo | Diretor (posse set/2025) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício · titular |
+| Situação (calculada de mandatos.json) | em exercício (fim legal 2028-12-04) |
 | Votos na base | 478 (2025-09-29 a 2026-11-04) |
 | Formação | Graduado em Gestão de Negócios; pós-graduado em Gestão de Pessoas (CESUPA) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
+
+> Nomes parecidos, não fundidos: «Guilherme Gomes» (votos de 2021-08-23 a 2026-03-25) tem o sobrenome «Gomes» em comum com «José Fernando Gomes» (votos de 2025-09-29 a 2026-11-04) e os dois votam na mesma reunião em 2026-03-25 (30 votos de «José Fernando Gomes» e 5 de «Guilherme Gomes»), mas nenhum item tem os dois nomes; a legenda automática pode ter trocado um nome pelo outro. Hipótese a confirmar; os registros não foram fundidos.
 
 ## Minibio
 
@@ -28,7 +32,6 @@ Ex-presidente da Cosanpa (PA); diretor da ANM desde set/2025, aprovado pelo Sena
 - Confirmado: sim
 - DOU conferido: 2026-11-29
 - Ato no DOU: [Nomeação: decreto de 28 de agosto de 2025 (DOU)](https://www.in.gov.br/web/dou/-/decreto-de-28-de-agosto-de-2025-651712105)
-- Fonte IRIS: IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026
 - Nota (verificar): DOU (posse, fim)
 
 Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
@@ -41,7 +44,9 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - <https://www.gov.br/anm/pt-br/composicao/diretoria-colegiada/imagens/josefernando.png/@@images/image>
 - Verificado em 2026-11-11 · confiança alta
 
-Foto: https://www.gov.br/anm/pt-br/composicao/diretoria-colegiada/imagens/josefernando.png/@@images/image
+## Foto
+
+- foto: https://www.gov.br/anm/pt-br/composicao/diretoria-colegiada/imagens/josefernando.png/@@images/image
 
 ## Nesta pasta
 
@@ -52,7 +57,7 @@ Foto: https://www.gov.br/anm/pt-br/composicao/diretoria-colegiada/imagens/josefe
 
 ## Na pasta da agência
 
-- [agencias/anm/diretores/jose-fernando-gomes/](../../../agencias/anm/diretores/jose-fernando-gomes/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/anm/diretores/jose-fernando-gomes/](../../../agencias/anm/diretores/jose-fernando-gomes/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/anm/](../../../agencias/anm/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

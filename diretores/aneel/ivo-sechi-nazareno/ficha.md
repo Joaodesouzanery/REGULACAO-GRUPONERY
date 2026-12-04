@@ -8,10 +8,12 @@
 | Agência | ANEEL |
 | Cargo | Secretário de leilões |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | sem mandato registrado |
+| Situação (calculada de mandatos.json) | sem mandato registrado (lacuna de dados, não ausência de mandato) |
 | Votos na base | 41 (2025-07-15 a 2025-08-27) |
 | Formação | Engenharia Elétrica (EFEI); mestrado e doutorado em Engenharia Elétrica (USP); pós-graduação (George Washington University) |
 | Unidade | Secretaria de Leilões (SEL) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 
 ## Minibio
 
@@ -19,7 +21,7 @@ Secretário de Leilões (SEL) da ANEEL. Especialista em regulação da agência 
 
 ## Mandato (mandatos.json)
 
-Sem registro único em `data/<ag>/mandatos.json` para este nome (ver `mandato.md`).
+Sem registro único em `data/<ag>/mandatos.json` para este nome (lacuna de dados, não ausência de mandato; ver `mandato.md`).
 
 Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
 
@@ -29,7 +31,9 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - <https://www.flickr.com/photos/aneelgovbr/54658436441/>
 - Verificado em 2026-11-15 · confiança alta
 
-Foto: https://www.flickr.com/photos/aneelgovbr/54658436441/ · Flickr oficial ANEEL (aneelgovbr), todos os direitos reservados; uso institucional com crédito ANEEL
+## Foto
+
+- foto: https://www.flickr.com/photos/aneelgovbr/54658436441/ · Flickr oficial ANEEL (aneelgovbr), todos os direitos reservados; uso institucional com crédito ANEEL
 
 ## Nesta pasta
 
@@ -37,5 +41,10 @@ Foto: https://www.flickr.com/photos/aneelgovbr/54658436441/ · Flickr oficial AN
 - [votos.csv](votos.csv): todos os votos com link do vídeo no minuto
 - [falas.md](falas.md): falas em audiências, participativas e workshops
 - [mandato.md](mandato.md): registro de mandato
+
+## Na pasta da agência
+
+- `agencias/aneel/diretores/` ainda não gerada para esta pessoa (rode `organizar.py aneel` e depois `diretores_pasta.py aneel --corrigir-agencias`)
+- [agencias/aneel/](../../../agencias/aneel/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

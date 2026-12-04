@@ -8,9 +8,11 @@
 | Agência | ANTT |
 | Cargo | Diretor (desde set/2025) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício · titular |
+| Situação (calculada de mandatos.json) | em exercício (fim legal 2030-02-18) |
 | Votos na base | 199 (2025-09-02 a 2026-11-09) |
 | Formação | Direito (UEPB); Engenharia Civil (UFCG) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 
 ## Minibio
 
@@ -27,12 +29,12 @@ Diretor da ANTT desde 2025, na vaga de Luciano Lourenço; aprovado pelo Senado e
 - Fim: 2030-02-18
 - Fim (nota): estimado: início + 5 anos
 - Fim legal: 2030-02-18
+- Fim legal (tipo): não confirmado
 - Confiança: media
 - Confirmado: parcial
 - DOU conferido: 2026-11-29
 - Ato no DOU: [Nomeação: decreto de 28 de agosto de 2025 (DOU)](https://www.in.gov.br/web/dou/-/decretos-de-28-de-agosto-de-2025-651758500)
 - Fonte: <https://www12.senado.leg.br/noticias/materias/2025/08/20/ci-aprova-novos-diretores-para-a-antt-e-cobra-modernizacao-da-agencia>
-- Fonte IRIS: IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026
 - Nota (obs_pesquisa): Vaga de Luciano Lourenço; fim 18/02/2030 (escalonado) ou 5 anos da posse. | 06/11: MSF 38/2025 (indicação DOU 13/06/2025; CI 20/08/2025; nomeação DOU 29/08/2025). Término literal não lido: notícia sugere «fevereiro do ano seguinte» (18/02/2026?) mas ele segue votando em out/2026 — conflito em aberto.
 - Nota (verificar): posse (≈ 01/09/2025) e término (≈ 2030)
 
@@ -46,7 +48,9 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - <https://www.gov.br/antt/pt-br/composicao/diretoria-colegiada/Alex-Antonio-de-Azevedo-Cruz/@@images/image>
 - Verificado em 2026-11-11 · confiança media
 
-Foto: https://www.gov.br/antt/pt-br/composicao/diretoria-colegiada/Alex-Antonio-de-Azevedo-Cruz/@@images/image
+## Foto
+
+- foto: https://www.gov.br/antt/pt-br/composicao/diretoria-colegiada/Alex-Antonio-de-Azevedo-Cruz/@@images/image
 
 ## Nesta pasta
 
@@ -57,7 +61,7 @@ Foto: https://www.gov.br/antt/pt-br/composicao/diretoria-colegiada/Alex-Antonio-
 
 ## Na pasta da agência
 
-- [agencias/antt/diretores/alex-azevedo/](../../../agencias/antt/diretores/alex-azevedo/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antt/diretores/alex-azevedo/](../../../agencias/antt/diretores/alex-azevedo/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antt/](../../../agencias/antt/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

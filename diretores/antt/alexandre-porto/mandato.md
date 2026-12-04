@@ -14,13 +14,13 @@
  "senado": "2021-07-08",
  "nomeacao_dou": "2021-07-20",
  "fim_legal": "2025-02-18",
- "fim_legal_tipo": "renuncia",
+ "fim_legal_tipo": "saída antes do fim legal",
  "fontes_pesquisa_2026_11": [
   "https://diariodotransporte.com.br/2021/07/20/bolsonaro-nomeia-nova-diretoria-da-antt/",
   "https://www25.senado.leg.br/web/atividade/materias/-/materia/152590",
   "https://www25.senado.leg.br/web/atividade/materias/-/materia/152590/pdf"
  ],
- "obs_pesquisa": "Renunciou antes de abr/2022; vaga foi para Luciano Lourenço. Plenário 07 ou 08/07/2021. | 06/11: renúncia por volta de ago/2021 (dia não confirmado); Luciano Lourenço entrou na vaga «decorrente da renúncia»."
+ "obs_pesquisa": "vaga foi para Luciano Lourenço; Plenário 07 ou 08/07/2021."
 }
 
 Associação ao mandatos.json: igualdade do campo diretor

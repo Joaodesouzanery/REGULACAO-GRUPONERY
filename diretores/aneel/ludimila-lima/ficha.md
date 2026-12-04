@@ -8,10 +8,12 @@
 | Agência | ANEEL |
 | Cargo | Diretora substituta |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício · substituta |
+| Situação (calculada de mandatos.json) | em exercício (substituto; sem data de fim registrada) |
 | Votos na base | 249 (2025-01-28 a 2026-11-17) |
 | Formação | Engenharia Civil (UnB); mestrado em Gestão Econômica do Meio Ambiente (UnB); pós-graduação (George Washington University); MBA Gestão de Empresas de Energia Elétrica (FGV) |
 | Unidade | GAB-III |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 
 ## Minibio
 
@@ -40,7 +42,9 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - <https://www.flickr.com/photos/aneelgovbr/54293260600/>
 - Verificado em 2026-11-15 · confiança alta
 
-Foto: https://www.flickr.com/photos/aneelgovbr/54293260600/ · Flickr oficial ANEEL (aneelgovbr), todos os direitos reservados; uso institucional com crédito Michel Jesus/ANEEL
+## Foto
+
+- foto: https://www.flickr.com/photos/aneelgovbr/54293260600/ · Flickr oficial ANEEL (aneelgovbr), todos os direitos reservados; uso institucional com crédito Michel Jesus/ANEEL
 
 ## Nesta pasta
 
@@ -51,7 +55,7 @@ Foto: https://www.flickr.com/photos/aneelgovbr/54293260600/ · Flickr oficial AN
 
 ## Na pasta da agência
 
-- [agencias/aneel/diretores/ludimila-lima/](../../../agencias/aneel/diretores/ludimila-lima/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/aneel/diretores/ludimila-lima/](../../../agencias/aneel/diretores/ludimila-lima/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/aneel/](../../../agencias/aneel/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

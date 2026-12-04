@@ -20,7 +20,7 @@
  "fontes_pesquisa_2026_11": [
   "https://www25.senado.leg.br/web/atividade/materias/-/materia/152590"
  ],
- "obs_pesquisa": "MSF 24/2022; vaga da renúncia de Alexandre Porto."
+ "obs_pesquisa": "MSF 24/2022."
 }
 
 Associação ao mandatos.json: igualdade do campo diretor

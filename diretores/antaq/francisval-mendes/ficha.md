@@ -6,8 +6,12 @@
 | Agência | ANTAQ |
 | Cargo | Diretor (2017–2021); DG substituto 2020 |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2021-02-18) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2021-02-18; saída real ~2021-03-10 (último voto 2021-03-10); voto posterior ao fim registrado; conferir)\* |
 | Votos na base | 2099 (2017-06-28 a 2021-03-10) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -24,6 +28,7 @@ Advogado; diretor da ANTAQ de 2017 a 2021 e diretor-geral substituto em 2020.
 - Fim legal: 2021-02-18
 - Confiança: alta
 - Confirmado: sim
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): ANTAQ registra 04/05/2017 como início (DOU 05/05). Relatório de gestão: DG substituto 19/02–28/10/2020 (ANTAQ ex-diretores diz até 02/11/2020).
 - Nota (verificar): posse
 
@@ -43,7 +48,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antaq/diretores/francisval-mendes/](../../../agencias/antaq/diretores/francisval-mendes/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antaq/diretores/francisval-mendes/](../../../agencias/antaq/diretores/francisval-mendes/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antaq/](../../../agencias/antaq/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

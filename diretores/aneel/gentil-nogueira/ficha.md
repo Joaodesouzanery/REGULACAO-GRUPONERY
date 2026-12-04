@@ -8,10 +8,12 @@
 | Agência | ANEEL |
 | Cargo | Diretor |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício · titular |
+| Situação (calculada de mandatos.json) | em exercício (fim legal 2029-05-24) |
 | Votos na base | 304 (2023-11-21 a 2026-11-17) |
 | Formação | Engenharia Mecânica (Unifei, 2001); especializações em Direito Regulatório da Energia Elétrica (2008) e Análise de Impacto Regulatório (2016), UnB |
 | Unidade | GAB-IV |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 
 ## Minibio
 
@@ -29,8 +31,7 @@ Servidor da ANEEL desde 2007; superintendente de Fiscalização da Geração (20
 - DOU conferido: 2026-11-29
 - Ato no DOU: [Decreto de 29/08/2025 (DOU; o ato não traz a data de fim)](https://www.in.gov.br/web/dou/-/decretos-de-29-de-agosto-de-2025-652030387)
 - Fonte: <https://www.gov.br/aneel/pt-br/assuntos/noticias/2025/gentil-nogueira-e-willamy-frota-sao-empossados-como-diretores-da-aneel-durante-cerimonia-no-mme>
-- Fonte: gov.br/aneel composição (++api++), lido em 15/11/2026
-- Fonte IRIS: IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026
+- Fonte: `gov.br/aneel composição (++api++), lido em 15/11/2026`
 - Nota (verificar): data de fim: o decreto não traz; 24/05/2029 conforme a página oficial da ANEEL (gab-iv), conferida em 03/12/2026, ainda não conferida no DOU
 
 No perfil: mandato de 2025-08-29 a 2029-05-24
@@ -44,7 +45,9 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - <https://www.gov.br/aneel/pt-br/assuntos/noticias/2025/comissao-de-infraestrutura-do-senado-aprova-indicados-para-diretoria-da-aneel/@@images/image-4000-06070e932786d0ee9dbc43e263e35b79.jpeg>
 - Verificado em 2026-11-15 · confiança alta
 
-Foto: https://www.gov.br/aneel/pt-br/assuntos/noticias/2025/comissao-de-infraestrutura-do-senado-aprova-indicados-para-diretoria-da-aneel/@@images/image-4000-06070e932786d0ee9dbc43e263e35b79.jpeg · Conteúdo institucional gov.br/ANEEL (reprodução com citação da fonte); sem crédito de fotógrafo na página
+## Foto
+
+- foto: https://www.gov.br/aneel/pt-br/assuntos/noticias/2025/comissao-de-infraestrutura-do-senado-aprova-indicados-para-diretoria-da-aneel/@@images/image-4000-06070e932786d0ee9dbc43e263e35b79.jpeg · Conteúdo institucional gov.br/ANEEL (reprodução com citação da fonte); sem crédito de fotógrafo na página
 
 ## Nesta pasta
 
@@ -55,7 +58,7 @@ Foto: https://www.gov.br/aneel/pt-br/assuntos/noticias/2025/comissao-de-infraest
 
 ## Na pasta da agência
 
-- [agencias/aneel/diretores/gentil-nogueira/](../../../agencias/aneel/diretores/gentil-nogueira/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/aneel/diretores/gentil-nogueira/](../../../agencias/aneel/diretores/gentil-nogueira/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/aneel/](../../../agencias/aneel/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

@@ -6,8 +6,12 @@
 | Agência | ANM |
 | Cargo | Diretora |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2022-12-04) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim registrado 2022-12-04; saída real ~2025-12-17 (último voto 2025-12-17); voto posterior ao fim registrado; conferir)\* |
 | Votos na base | 1159 (2019-08-20 a 2025-12-17) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -21,6 +25,7 @@ Diretora da ANM, aprovada pelo Senado em 27/11/2018.
 - Fim: 2022-12-04
 - Confiança: baixa
 - Confirmado: nao
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): 3 anos
 - Nota (verificar): DOU (posse, fim)
 
@@ -40,7 +45,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/anm/diretores/debora-puccini/](../../../agencias/anm/diretores/debora-puccini/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/anm/diretores/debora-puccini/](../../../agencias/anm/diretores/debora-puccini/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/anm/](../../../agencias/anm/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

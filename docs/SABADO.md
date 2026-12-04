@@ -43,12 +43,22 @@ ANATEL, ANVISA, ANS, ANPD e ANCINE entram assim que você mandar o @ do canal de
 cd ~/REGULACAO-GRUPONERY && git pull && caffeinate -i bash pipeline/whisper_mac.sh aneel 0Vnh3I6Avcc RAkv2BTFm1k BZXASlI3HQ8
 ```
 
-## 4. Primeiro sábado do mês: Diário Oficial e mandatos (12 agências)
+## 4. Dia 1 (ou primeiro sábado do mês): Diário Oficial e mandatos (12 agências)
 ```bash
 cd ~/REGULACAO-GRUPONERY && git pull --no-edit && python3 pipeline/baixar_dou_mac.py --todas --dias 35 && git add data && git commit -m "DOU mandatos $(date +%d/%m)" && git pull --no-edit && git push
 ```
 (`--todas` cobre as 12 agências de uma vez; `--dias 35` cobre o mês com folga; o log em `data/fontes_dou/log_execucao.jsonl` diz o que foi baixado e o que ficou sem edição. Ver `docs/BAIXAR_DOU_NO_MAC.md`.)
 Depois, no chat: **«mandei o DOU»**. Eu aplico os atos (`ato_dou`) nos `mandatos.json`, regero `documentos/agencias/diretorias_hoje.md` com os fins de mandato e as vagas, e atualizo o sinal de sucessão do Radar.
+
+É o DOU **do mês anterior** (`DO2` + `DO2E`): fonte principal da checagem do dia 1. Rode no dia 1; se o Mac não estiver à mão, no primeiro sábado. Até o DOU chegar, a checagem do dia 1 segue com Senado e gov.br e deixa «ato a confirmar» onde falta ato (docs/checagem_mensal.md). As credenciais da INLABS ficam só nas variáveis de ambiente do Terminal (`docs/BAIXAR_DOU_NO_MAC.md`).
+
+## 4b. Toda semana (opcional, manual): conferência do DOU de 14 dias
+```bash
+cd ~/REGULACAO-GRUPONERY && git pull --no-edit && python3 pipeline/baixar_dou_mac.py --todas --dias 14 && git add data && git commit -m "DOU semanal $(date +%d/%m)" && git pull --no-edit && git push
+```
+Não está no `monitorar.sh` nem no agendamento: **sem automação por enquanto**. É só conferência: a fonte principal da semana é o Senado, que a nuvem lê sozinha (`python3 pipeline/senado_indicacoes.py --atualizar` → `data/sabatinas.json`, alimenta o bloco «Sucessão» do Radar e o bloco «Diretoria» do Panorama). A janela de 14 dias se sobrepõe de uma semana para a outra; se a retenção da INLABS for curta (ainda não medida: `python3 pipeline/baixar_dou_mac.py --teste`), esta rodada semanal evita buraco. No chat, depois: **«mandei o DOU»**.
+
+**Sem ato no DOU:** o mandato fica com `ato_dou` null, `ato_status` `nao_localizado`, `fonte_alternativa` e `verificar`; o documento do cliente escreve «ato a confirmar». Nunca se inventa data, ato ou número.
 
 ## O que cada passo destrava
 
@@ -57,4 +67,5 @@ Depois, no chat: **«mandei o DOU»**. Eu aplico os atos (`ato_dou`) nos `mandat
 | 1 | Radar semanal, alerta pré-pauta e fato urgente. Pauta e calendário da ANTT e consultas públicas só abrem no Mac. |
 | 2 | Análise da ANP, ANA e ANAC, depois da lista histórica de diretores. |
 | 3 | Reuniões recentes da ANEEL no dossiê da Axia. |
-| 4 | Mandatos conferidos no DOU e o sinal 2 do Radar (sucessão). |
+| 4 | Mandatos conferidos no DOU (mês anterior) e o sinal 2 do Radar (sucessão); fecha vacâncias, substitutos e `cadeiras.json`. |
+| 4b | Conferência semanal do DOU (14 dias) sobre o que o Senado já mostrou; data da última conferência nos documentos. |

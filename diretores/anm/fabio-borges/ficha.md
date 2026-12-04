@@ -8,9 +8,11 @@
 | Agência | ANM |
 | Cargo | Diretor substituto; superintendente de TI e Inovação |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício · substituto na vaga de Tasso Mendonça Junior |
+| Situação (calculada de mandatos.json) | em exercício (substituto; sem data de fim registrada)\* |
 | Votos na base | 379 (2025-12-17 a 2026-11-04) |
 | Formação | Tecnólogo em Processamento de Dados (ICESP); MBA em Gestão Estratégica de TI; cursando Direito (UniCEUB) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
 
 ## Minibio
 
@@ -23,7 +25,7 @@ Superintendente de TI e Inovação da ANM; diretor substituto desde dez/2025.
 - Início: 2025-12
 - Confiança: baixa
 - Confirmado: nao
-- Fonte IRIS: IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): previsto para vaga de Tasso/Roger
 - Nota (verificar): DOU (posse, fim)
 
@@ -37,7 +39,9 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - <https://www.gov.br/anm/pt-br/acesso-a-informacao/institucional/quem-e-quem/imagens/borgesspe.jpg/@@images/image>
 - Verificado em 2026-11-11 · confiança alta
 
-Foto: https://www.gov.br/anm/pt-br/acesso-a-informacao/institucional/quem-e-quem/imagens/borgesspe.jpg/@@images/image
+## Foto
+
+- foto: https://www.gov.br/anm/pt-br/acesso-a-informacao/institucional/quem-e-quem/imagens/borgesspe.jpg/@@images/image
 
 ## Nesta pasta
 
@@ -48,7 +52,7 @@ Foto: https://www.gov.br/anm/pt-br/acesso-a-informacao/institucional/quem-e-quem
 
 ## Na pasta da agência
 
-- [agencias/anm/diretores/fabio-borges/](../../../agencias/anm/diretores/fabio-borges/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/anm/diretores/fabio-borges/](../../../agencias/anm/diretores/fabio-borges/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/anm/](../../../agencias/anm/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

@@ -8,9 +8,11 @@
 | Agência | ANTT |
 | Cargo | Diretor-Geral (desde 2025) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício · titular |
+| Situação (calculada de mandatos.json) | em exercício (fim legal 2030-02-18) |
 | Votos na base | 1064 (2021-08-03 a 2026-11-09) |
 | Formação | Direito (PUC Minas); mestre em Direito Econômico e Desenvolvimento (IDP); mestrando em Gestão e Políticas Públicas (Univ. Lisboa); especializações em Direito Processual (PUC Minas), Gestão Jurídica (IBMEC-MG) e Gestão Empresarial (FDC) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 
 ## Minibio
 
@@ -27,12 +29,12 @@ Advogado (PUC Minas), ex-chefe de gabinete da Presidência da CNT. Diretor da AN
 - Fim: 2030-02-18
 - Fim (nota): estimado: 5 anos como DG; AGU e Senado divergiram sobre o limite (AGU: fim em fev/2026; Senado: 5 anos cheios)
 - Fim legal: 2030-02-18
+- Fim legal (tipo): inferido
 - Confiança: baixa
 - Confirmado: parcial
 - DOU conferido: 2026-11-29
 - Ato no DOU: [Nomeação: decreto de 28 de agosto de 2025 (DOU)](https://www.in.gov.br/web/dou/-/decretos-de-28-de-agosto-de-2025-651758500)
 - Fonte: <https://www12.senado.leg.br/noticias/materias/2025/08/20/aprovada-indicacao-de-guilherme-sampaio-para-a-diretoria-geral-da-antt>
-- Fonte IRIS: IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026
 - Nota (obs): Diretor desde 2021 (Senado 07/07/2021; mandato até 18/02/2026 na Diretoria 4); DG interino desde fev/2025; aprovado DG em 20/08/2025 (55x1x2); AGU×Senado divergem sobre o limite de mandato como DG.
 - Nota (obs_pesquisa): Diretor: DOU 20/07/2021, mandato até 18/02/2026 (vaga de Vinaud); DG interino desde fev/2025; DG: MSF 53/2025, DOU 29/08/2025; controvérsia AGU x Senado sobre o prazo. | 06/11: AGU defendia que os 5 anos contam a permanência total (DG terminaria em fev/2026); Planalto enviou mensagem substitutiva na vaga de Rafael Vitale com 5 anos; plenário 20/08/2025. Término provável fev/2030 (inferência).
 - Nota (verificar): posse como DG e término
@@ -47,7 +49,9 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - <https://www.gov.br/antt/pt-br/composicao/diretoria-colegiada/guilherme-theo-rodrigues-da-rocha-sampaio/@@images/image>
 - Verificado em 2026-11-11 · confiança alta
 
-Foto: https://www.gov.br/antt/pt-br/composicao/diretoria-colegiada/guilherme-theo-rodrigues-da-rocha-sampaio/@@images/image
+## Foto
+
+- foto: https://www.gov.br/antt/pt-br/composicao/diretoria-colegiada/guilherme-theo-rodrigues-da-rocha-sampaio/@@images/image
 
 ## Nesta pasta
 
@@ -58,7 +62,7 @@ Foto: https://www.gov.br/antt/pt-br/composicao/diretoria-colegiada/guilherme-the
 
 ## Na pasta da agência
 
-- [agencias/antt/diretores/guilherme-sampaio/](../../../agencias/antt/diretores/guilherme-sampaio/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antt/diretores/guilherme-sampaio/](../../../agencias/antt/diretores/guilherme-sampaio/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antt/](../../../agencias/antt/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

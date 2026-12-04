@@ -8,9 +8,11 @@
 | Agência | ANM |
 | Cargo | Diretor substituto (03/06/2025–30/11/2026, segundo a página oficial); ex-superintendente de Segurança de Barragens |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício · substituto na vaga de Roger Romão Cabral (encerrada 04/12/2025) |
+| Situação (calculada de mandatos.json) | período do perfil encerrado em 30/11/2026; conferir (mandatos.json: sem data de fim registrada)\* |
 | Votos na base | 547 (2025-02-25 a 2026-11-04) |
 | Formação | Geólogo e mestre em Geologia Econômica e Prospecção (UnB); especialista em Segurança de Barragens (UFBA) e em Engenharia de Barragens e Geotecnia (PUC Minas) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
 
 ## Minibio
 
@@ -22,7 +24,7 @@ Geólogo, ex-Votorantim Metais; na ANM foi gerente de Segurança de Barragens e 
 - Situação: substituto na vaga de Roger Romão Cabral (encerrada 04/12/2025)
 - Confiança: media
 - Confirmado: parcial
-- Fonte IRIS: IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (verificar): data da designação no DOU
 
 Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
@@ -34,7 +36,9 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - <https://www.gov.br/anm/pt-br/acesso-a-informacao/institucional/quem-e-quem/imagens/paniagodiretor-sbp.jpg/@@images/image>
 - Verificado em 2026-11-11 · confiança alta
 
-Foto: https://www.gov.br/anm/pt-br/acesso-a-informacao/institucional/quem-e-quem/imagens/paniagodiretor-sbp.jpg/@@images/image
+## Foto
+
+- foto: https://www.gov.br/anm/pt-br/acesso-a-informacao/institucional/quem-e-quem/imagens/paniagodiretor-sbp.jpg/@@images/image
 
 ## Nesta pasta
 
@@ -45,7 +49,7 @@ Foto: https://www.gov.br/anm/pt-br/acesso-a-informacao/institucional/quem-e-quem
 
 ## Na pasta da agência
 
-- [agencias/anm/diretores/luis-paniago/](../../../agencias/anm/diretores/luis-paniago/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/anm/diretores/luis-paniago/](../../../agencias/anm/diretores/luis-paniago/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/anm/](../../../agencias/anm/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

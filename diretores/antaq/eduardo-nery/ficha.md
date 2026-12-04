@@ -6,8 +6,12 @@
 | Agência | ANTAQ |
 | Cargo | Diretor-Geral (2020–2025) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-02-18) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2025-02-18)\* |
 | Votos na base | 1525 (2020-12-08 a 2025-02-13) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -25,6 +29,7 @@ Diretor-geral da ANTAQ de nov/2020 a fev/2025 (MSF 64/2020). Formação e carrei
 - Fim legal: 2025-02-18
 - Confiança: alta
 - Confirmado: sim
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): Mandato de 5 anos (vaga de Mário Povia). Posse = início de mandato registrado pela ANTAQ (03/11/2020); Ouvidoria 2020 cita 28/10/2020.
 - Nota (verificar): termo de posse
 
@@ -44,7 +49,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antaq/diretores/eduardo-nery/](../../../agencias/antaq/diretores/eduardo-nery/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antaq/diretores/eduardo-nery/](../../../agencias/antaq/diretores/eduardo-nery/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antaq/](../../../agencias/antaq/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

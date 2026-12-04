@@ -23,4 +23,4 @@ Aqui ficam os arquivos que o `organizar.py` gera por pessoa (`perfil.md`, `perfi
 | Júlio Rodrigues | [julio-rodrigues/](julio-rodrigues/) | [diretores/anm/julio-rodrigues/](../../../diretores/anm/julio-rodrigues/ficha.md) |
 | Yuri Moraes | [yuri-moraes/](yuri-moraes/) | [diretores/anm/yuri-moraes/](../../../diretores/anm/yuri-moraes/ficha.md) |
 
-Depois de `organizar.py anm` (que recria esta pasta), rode `python3 pipeline/diretores_pasta.py anm --corrigir-agencias` para refazer este índice e os arquivos de mandato e falas.
+Esta cópia pode estar defasada até o próximo `organizar.py`. Depois de `organizar.py anm` (que recria esta pasta), rode `python3 pipeline/diretores_pasta.py anm --corrigir-agencias` para refazer este índice e os arquivos de mandato e falas.

@@ -8,9 +8,11 @@
 | Agência | ANTT |
 | Cargo | Diretor substituto (desde ago/2026) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício · substituto |
+| Situação (calculada de mandatos.json) | em exercício (substituto; fim 2027-02-20)\* |
 | Votos na base | 29 (2026-08-27 a 2026-11-09) |
 | Formação | Relações Internacionais (UFRGS); mestre em Administração (UnB); especializações em Planejamento e Orçamento e em Políticas Públicas (ENAP) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
 
 ## Minibio
 
@@ -24,8 +26,10 @@ Integrante da lista tríplice de substitutos, convocado como diretor substituto 
 - Início (nota): Portaria DG nº 190 de 20/08/2026, publicada em 24/08/2026 (gov.br via busca)
 - Fim: 2027-02-20
 - Fim (nota): até 20/02/2027 ou até nomeação de novo titular
+- Fim legal (tipo): estimado
 - Confiança: media
 - Confirmado: parcial
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Fonte: <https://agenciainfra.com/blog/marcelo-fonseca-e-convocado-para-substituir-diretor-na-antt/>
 - Nota (obs_pesquisa): Convocação noticiada em 24/08/2026.
 - Nota (verificar): DOU
@@ -40,7 +44,9 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - <https://www.gov.br/antt/pt-br/composicao/diretoria-colegiada/direitoria04/@@images/image>
 - Verificado em 2026-11-11 · confiança baixa
 
-Foto: https://www.gov.br/antt/pt-br/composicao/diretoria-colegiada/direitoria04/@@images/image
+## Foto
+
+- foto: https://www.gov.br/antt/pt-br/composicao/diretoria-colegiada/direitoria04/@@images/image
 
 ## Nesta pasta
 
@@ -51,7 +57,7 @@ Foto: https://www.gov.br/antt/pt-br/composicao/diretoria-colegiada/direitoria04/
 
 ## Na pasta da agência
 
-- [agencias/antt/diretores/marcelo-fonseca/](../../../agencias/antt/diretores/marcelo-fonseca/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antt/diretores/marcelo-fonseca/](../../../agencias/antt/diretores/marcelo-fonseca/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antt/](../../../agencias/antt/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

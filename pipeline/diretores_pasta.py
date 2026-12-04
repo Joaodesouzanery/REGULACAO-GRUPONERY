@@ -1,11 +1,11 @@
 """Pasta por pessoa na raiz: diretores/<agência>/<nome>/ (ficha.md, foto oficial, perfil.md, votos.csv, falas.md, mandato.md) + índices README.
 Uso: python3 pipeline/diretores_pasta.py <antt|anm|antaq|aneel|anp|todas> [--corrigir-agencias]
 Lê o banco (antt: data/regulacao.db; demais: data/<ag>/regulacao.db), data/<ag>/mandatos.json e data/<ag>/dirigentes (antt: data/dirigentes), tudo SÓ para leitura.
-Nunca apaga nada (ex-diretor permanece): só sobrescreve os arquivos que ele mesmo gera; só copia foto que o perfil já traz (não baixa nada).
+Nunca apaga nada (ex-diretor permanece): só sobrescreve os arquivos que ele mesmo gera; só copia foto que o perfil já traz E que tem foto_fonte registrada (não baixa nada).
 Chave da pessoa = nome_chave do perfil == votos.diretor (exato); quem vota sem perfil ganha ficha mínima. Superintendentes não têm pasta aqui.
 --corrigir-agencias: reescreve SÓ agencias/<ag>/diretores/<nome>/mandato.md e falas_audiencias.md (casamento exato, sem «primeiro nome») e cria agencias/<ag>/diretores/README.md.
 Depois de rodar organizar.py (que recria agencias/<ag>/diretores/), rode este script de novo. Funções em pipeline/diretores_lib.py."""
-import atexit, csv, datetime, glob, io, json, os, shutil, sqlite3, subprocess, sys, tempfile
+import atexit, csv, datetime, glob, io, itertools, json, os, shutil, sqlite3, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.realpath(__file__))
 sys.path.insert(0, HERE)
 import diretores_lib as L
@@ -14,7 +14,7 @@ REPO = os.environ.get("REPO_ROOT") or ""
 REPO = os.path.realpath(REPO) if REPO and os.path.isabs(REPO) and os.path.isdir(os.path.join(REPO, "pipeline")) else os.path.dirname(HERE)
 AGS = ("antt", "anm", "antaq", "aneel", "anp")
 HOJE = datetime.date.today()
-_raizes, _tmp = {}, []
+_raizes, _tmp, _escritos = {}, [], []
 
 
 def caminhos(ag):
@@ -43,11 +43,62 @@ def cons(ag, *a):
 
 
 def gravar(caminho, texto):
-    """Escreve só se mudou; devolve True se gravou."""
+    """Escreve só se mudou; devolve True se gravou (e conta em _escritos: a 2ª rodada seguida deve reescrever 0 arquivos)."""
     if os.path.exists(caminho) and open(caminho, encoding="utf-8", newline="").read() == texto: return False
     os.makedirs(os.path.dirname(caminho), exist_ok=True)
     with open(caminho, "w", encoding="utf-8", newline="") as f: f.write(texto)
+    _escritos.append(caminho)
     return True
+
+
+def dim_imagem(caminho):
+    """(largura, altura) de JPEG/PNG sem dependências; None se não conseguir ler."""
+    try:
+        b = open(caminho, "rb").read()
+    except OSError: return None
+    if b[:8] == b"\x89PNG\r\n\x1a\n": return int.from_bytes(b[16:20], "big"), int.from_bytes(b[20:24], "big")
+    if b[:2] == b"\xff\xd8":
+        i = 2
+        while i < len(b) - 9:
+            if b[i] != 0xFF: i += 1; continue
+            mk = b[i + 1]
+            if mk in (0xD8, 0x01) or 0xD0 <= mk <= 0xD7: i += 2; continue
+            if mk == 0xFF: i += 1; continue
+            if 0xC0 <= mk <= 0xCF and mk not in (0xC4, 0xC8, 0xCC): return int.from_bytes(b[i + 7:i + 9], "big"), int.from_bytes(b[i + 5:i + 7], "big")
+            i += 2 + int.from_bytes(b[i + 2:i + 4], "big")
+    return None
+
+
+def foto_da_pasta(perfil, pasta, st, nome):
+    """Só copia o retrato do perfil se houver foto_fonte registrada. Foto que já existe na pasta fica (nunca apagamos), com aviso se a fonte não está
+    registrada; foto com menos de 600 px também avisa. → (arquivo relativo à pasta ou None, avisos para a ficha)."""
+    p = perfil or {}; avisos = []
+    src = f"{REPO}/{p['foto']}" if p.get("foto") and os.path.exists(f"{REPO}/{p['foto']}") else None
+    existente = sorted(glob.glob(f"{pasta}/foto.*")); arq = None
+    if src and p.get("foto_fonte"):
+        arq = "foto" + os.path.splitext(p["foto"])[1].lower(); os.makedirs(pasta, exist_ok=True)
+        if not os.path.exists(f"{pasta}/{arq}") or open(src, "rb").read() != open(f"{pasta}/{arq}", "rb").read(): shutil.copyfile(src, f"{pasta}/{arq}"); _escritos.append(f"{pasta}/{arq}")
+        st["fotos"] += 1
+    elif existente: arq = os.path.basename(existente[0])
+    elif src: avisos.append("foto: fonte não registrada (retrato do perfil não copiado)"); st["foto_sem_fonte"].append(nome)
+    elif p.get("foto"): st["foto_ausente"].append(nome)
+    if arq:
+        if not p.get("foto_fonte"): avisos.append("foto: fonte não registrada"); st["foto_sem_fonte"].append(nome)
+        d = dim_imagem(f"{pasta}/{arq}")
+        if d and min(d) < 600: avisos.append(f"foto abaixo de 600 px ({d[0]}×{d[1]})"); st["foto_pequena"].append(nome)
+    return arq, avisos
+
+
+def base_info(conn):
+    """(última data de reunião com votos, nº de votos) da base lida."""
+    return conn.execute("select max(r.data) from votos v join itens i on i.id=v.item_id join reunioes r on r.id=i.reuniao_id").fetchone()[0], conn.execute("select count(*) from votos").fetchone()[0]
+
+
+def base_agencia(ag):
+    if not os.path.exists(caminhos(ag)["db"]): return None, 0
+    c = sqlite3.connect(f"file:{caminhos(ag)['db']}?mode=ro", uri=True)
+    try: return base_info(c)
+    finally: c.close()
 
 
 def votos_csv(conn, nome):
@@ -83,16 +134,15 @@ def gerar(ag, st):
     st["superintendentes_ignorados"] = len(sobras) - len(sem_voto)
     slugs = [L.slug(n) for n, _, _ in pessoas]
     assert len(set(slugs)) == len(slugs), f"{ag}: slug repetido {[s for s in slugs if slugs.count(s) > 1]}"
-    base = f"{REPO}/diretores/{ag}"; linhas = []; geradas = set()
+    ultima, nvotos = base_info(conn); st["base"] = (ultima, nvotos)
+    hip = {n: [h for o in nomes if o != n for h in [L.hipotese_nomes(conn, n, o)] if h] for n in nomes}
+    st["hipoteses"] = [n for n, h in hip.items() if h]; st["motivo_omitido"] = L.motivos_omitidos(mand)
+    base = f"{REPO}/diretores/{ag}"; linhas = []; geradas = set(); tem_agencia = os.path.isdir(f"{REPO}/agencias/{ag}")
     for (nome, perfil, regra), sl in zip(pessoas, slugs):
         pasta = f"{base}/{sl}"; geradas.add(sl); v = info.get(nome)
-        achados, _, _ = L.casar_mandatos(nome, mand)
-        foto = None
-        if perfil and perfil.get("foto") and os.path.exists(f"{REPO}/{perfil['foto']}"):
-            foto = "foto" + os.path.splitext(perfil["foto"])[1].lower(); src = f"{REPO}/{perfil['foto']}"; os.makedirs(pasta, exist_ok=True)
-            if not os.path.exists(f"{pasta}/{foto}") or open(src, "rb").read() != open(f"{pasta}/{foto}", "rb").read(): shutil.copyfile(src, f"{pasta}/{foto}")
-            st["fotos"] += 1
-        elif perfil and perfil.get("foto"): st["foto_ausente"].append(nome)
+        achados, _, regra_m = L.casar_mandatos(nome, mand)
+        if "campos completados" in regra_m: st["duplicatas"].append(f"{nome}: {regra_m}")
+        foto, foto_notas = foto_da_pasta(perfil, pasta, st, nome)
         if v:
             perfil_md, csv_txt = cons(ag, "perfil", nome), votos_csv(conn, nome)
             origem = f"{REPO}/agencias/{ag}/diretores/{sl}"
@@ -104,25 +154,29 @@ def gerar(ag, st):
         gravar(f"{pasta}/perfil.md", perfil_md)
         if csv_txt is not None: gravar(f"{pasta}/votos.csv", csv_txt)
         falas = L.falas_do_diretor(conn, nome)
-        gravar(f"{pasta}/falas.md", f"# Falas em audiências, participativas e workshops — {nome}\n\n" + (falas + "\nMostra até 40 falas; a análise cobre janelas do resumo do evento, não a sessão inteira, e a maioria das audiências não tem fala de diretor. Legenda automática.\n" if falas else "Nenhuma fala ou menção registrada na base para este nome.\n"))
+        gravar(f"{pasta}/falas.md", f"# Falas em audiências, participativas e workshops — {nome}\n\n" + (falas + "\nMostra até 40 falas; a análise cobre janelas do resumo do evento, não a sessão inteira, e a maioria das audiências não tem fala de diretor. Legenda automática.\n" if falas else L.FALAS_VAZIAS))
         gravar(f"{pasta}/mandato.md", L.mandato_md(nome, mand))
-        tem_ag = os.path.isdir(f"{REPO}/agencias/{ag}/diretores/{sl}")
-        gravar(f"{pasta}/ficha.md", L.ficha_md(perfil, achados, ag=ag, nome=nome, pasta=sl if tem_ag else "", n_votos=v[1] if v else 0, periodo=(v[2], v[3]) if v else None, regra_perfil=regra, similar=similares.get(nome), foto=foto, hoje=HOJE))
-        sit = L.situacao(achados, perfil, HOJE)
-        cargo = (perfil or {}).get("cargo") or (achados[-1].get("cargo") if achados else "") or "—"
+        tem_ag = os.path.isdir(f"{REPO}/agencias/{ag}/diretores/{sl}"); ult = v[3] if v else None
+        gravar(f"{pasta}/ficha.md", L.ficha_md(perfil, achados, ag=ag, nome=nome, pasta=sl if tem_ag else "", n_votos=v[1] if v else 0, periodo=(v[2], v[3]) if v else None, regra_perfil=regra,
+                                              similar=similares.get(nome), foto=foto, hoje=HOJE, foto_notas=foto_notas, tem_agencia=tem_agencia, hipoteses=hip.get(nome)))
+        sit = L.situacao(achados, perfil, HOJE, ult)
+        if achados and L.cargo_diverge(perfil, achados[-1]): st["cargo_diverge"].append(nome)
+        cargo = L.texto_publico((perfil or {}).get("cargo")) or L.texto_publico(achados[-1].get("cargo") if achados else "") or "—"
         completo = (perfil or {}).get("nome_completo") or (achados[-1].get("nome_completo") if achados else None) or "—"
-        linhas.append((L.chave_ordem(nome, achados, perfil, HOJE), nome, completo, cargo, sit[1], v[1] if v else 0, sl, perfil is not None))
+        linhas.append((L.chave_ordem(nome, achados, perfil, HOJE, ult), nome, completo, cargo, sit[1], v[1] if v else 0, sl, perfil is not None))
         st["pastas"] += 1; st["sem_perfil"] += perfil is None; st["assoc_aprox"] += bool(regra and not regra.startswith(("nome_chave igual", "perfil de diretor")))
         if perfil is None: st["sem_perfil_nomes"].append(nome)
         elif regra and regra.startswith("nomes contidos"): st["assoc_nomes"].append(f"{nome} ↔ {perfil.get('nome_chave')}")
         if not achados: st["sem_mandato"].append(nome)
     linhas.sort()
+    copia = f"[agencias/{ag}/diretores/](../../agencias/{ag}/diretores/)" if os.path.isdir(f"{REPO}/agencias/{ag}/diretores") else f"`agencias/{ag}/diretores/` (ainda não gerada; rode `organizar.py {ag}`)"
     t = [f"# {ag.upper()} — diretores (uma pasta por pessoa)", "",
-         f"{len(linhas)} pessoas: quem tem votos na base (`votos.diretor`) e diretores com perfil canônico. Ordem: em exercício, depois ex-dirigentes, depois sem mandato registrado; em cada bloco, Diretor-Geral primeiro, titulares por início de mandato e substitutos por último (skill ordem-diretoria). Situação calculada em {HOJE.isoformat()} a partir de `mandatos.json`.", "",
+         f"Base até {ultima} ({nvotos} votos). {len(linhas)} pessoas: quem tem votos na base (`votos.diretor`) e diretores com perfil canônico. Ordem: em exercício, depois ex-dirigentes, depois sem mandato registrado; em cada bloco, Diretor-Geral primeiro, titulares por início de mandato e substitutos por último (skill ordem-diretoria). Situação calculada em {HOJE.isoformat()} a partir de `mandatos.json`.", "",
          "| Nome (base) | Nome completo | Cargo | Situação | Votos | Pasta |", "|---|---|---|---|---|---|"]
     for _, nome, completo, cargo, sit, nv, sl, tem in linhas:
         t.append(f"| {nome} | {corte(completo, 60)} | {corte(cargo)} | {sit} | {nv} | [{sl}/]({sl}/ficha.md){'' if tem else ' (ficha mínima)'} |")
-    t += ["", f"Cada pasta: `ficha.md`, `foto.*` (só retrato oficial já guardado no perfil), `perfil.md`, `votos.csv`, `falas.md`, `mandato.md`. Perfil por tema (`perfil_<tema>.md`): [agencias/{ag}/diretores/](../../agencias/{ag}/diretores/). Volta ao [índice geral](../README.md).", ""]
+    if any(x[4].endswith("\\*") for x in linhas): t += ["", "\\* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente em `mandatos.json`)."]
+    t += ["", f"Cada pasta: `ficha.md`, `foto.*` (só retrato oficial já guardado no perfil, com fonte registrada), `perfil.md`, `votos.csv`, `falas.md`, `mandato.md`. Perfil por tema (`perfil_<tema>.md`): {copia}; a cópia em `agencias/` pode estar defasada até o próximo `organizar.py`. Volta ao [índice geral](../README.md).", ""]
     gravar(f"{base}/README.md", "\n".join(t))
     antigas = sorted(d for d in os.listdir(base) if os.path.isdir(f"{base}/{d}") and d not in geradas) if os.path.isdir(base) else []
     st["mantidas"] = antigas
@@ -137,7 +191,7 @@ def corrigir_agencia(ag, conn, votantes, mand, st):
         p = f"{R}/{L.slug(nome)}"
         if not os.path.isdir(p): continue
         n += 1
-        ndiff += gravar(f"{p}/mandato.md", L.mandato_md(nome, mand)) + gravar(f"{p}/falas_audiencias.md", L.falas_do_diretor(conn, nome))
+        ndiff += gravar(f"{p}/mandato.md", L.mandato_md(nome, mand)) + gravar(f"{p}/falas_audiencias.md", L.falas_do_diretor(conn, nome) or L.FALAS_VAZIAS)
     st["agencias"] = f"{n} pastas conferidas, {ndiff} arquivos reescritos"
 
 
@@ -149,7 +203,7 @@ def readme_agencia(ag, lista):
     for sl, nome in lista:
         aqui = f"[{sl}/]({sl}/)" if os.path.isdir(f"{R}/{sl}") else "(ainda não gerada: rode `organizar.py`)"
         t.append(f"| {nome} | {aqui} | [diretores/{ag}/{sl}/](../../../diretores/{ag}/{sl}/ficha.md) |")
-    t += ["", "Depois de `organizar.py {ag}` (que recria esta pasta), rode `python3 pipeline/diretores_pasta.py {ag} --corrigir-agencias` para refazer este índice e os arquivos de mandato e falas.".replace("{ag}", ag), ""]
+    t += ["", "Esta cópia pode estar defasada até o próximo `organizar.py`. Depois de `organizar.py {ag}` (que recria esta pasta), rode `python3 pipeline/diretores_pasta.py {ag} --corrigir-agencias` para refazer este índice e os arquivos de mandato e falas.".replace("{ag}", ag), ""]
     gravar(f"{R}/README.md", "\n".join(t))
 
 
@@ -157,25 +211,29 @@ def readme_geral():
     base = f"{REPO}/diretores"; linhas = []
     for ag in AGS:
         d = f"{base}/{ag}"
-        if os.path.isdir(d): linhas.append(f"| {ag.upper()} | {len(glob.glob(f'{d}/*/ficha.md'))} | [diretores/{ag}/](./{ag}/README.md) | [agencias/{ag}/](../agencias/{ag}/) |")
+        if not os.path.isdir(d): continue
+        ult, nv = base_agencia(ag)
+        copia = f"[agencias/{ag}/diretores/](../agencias/{ag}/diretores/)" if os.path.isdir(f"{REPO}/agencias/{ag}/diretores") else "ainda não gerada"
+        pasta_ag = f"[agencias/{ag}/](../agencias/{ag}/)" if os.path.isdir(f"{REPO}/agencias/{ag}") else "ainda não gerada"
+        linhas.append(f"| {ag.upper()} | {len(glob.glob(f'{d}/*/ficha.md'))} | base até {ult} ({nv} votos) | [diretores/{ag}/](./{ag}/README.md) | {copia} | {pasta_ag} |")
     t = ["# Diretores: uma pasta por pessoa", "",
-         "Busca por **pessoa**: `diretores/<agência>/<nome>/`. Busca por **agência** (reuniões, temas, exportações): `agencias/<agência>/`. As duas árvores são geradas dos mesmos dados e se apontam uma à outra: `agencias/<ag>/diretores/` continua com a cópia (perfil por tema) e traz um índice para cá.", "",
-         "| Agência | Pastas | Índice dos diretores | Pasta da agência |", "|---|---|---|---|", *linhas, "",
+         "Busca por **pessoa**: `diretores/<agência>/<nome>/`. Busca por **agência** (reuniões, temas, exportações): `agencias/<agência>/`. Esta árvore é gerada do banco e de `mandatos.json` na data da última rodada; a cópia em `agencias/` pode estar defasada até o próximo `organizar.py`. Onde existe, `agencias/<ag>/diretores/` guarda o perfil por tema e aponta para cá.", "",
+         "| Agência | Pastas | Base | Índice dos diretores | Cópia (perfil por tema) | Pasta da agência |", "|---|---|---|---|---|---|", *linhas, "",
          "## O que tem em cada pasta", "",
-         "- `ficha.md`: nome completo, cargo, status, situação do mandato, minibio, formação, mandato com datas e ato do DOU (com link quando há), fontes e links para a pasta da agência.",
-         "- `foto.*`: só o retrato oficial que o perfil já traz (`data/<ag>/dirigentes/`); sem retrato oficial, sem foto.",
+         "- `ficha.md`: nome completo, cargo, status, situação do mandato (calculada na data indicada na ficha; asterisco = mandato não conferido no DOU), minibio, formação, mandato com datas e ato do DOU (com link quando há; sem ato, «a confirmar»), fontes e links para a pasta da agência.",
+         "- `foto.*`: só o retrato oficial que o perfil já traz (`data/<ag>/dirigentes/`) com `foto_fonte` registrada; a ficha avisa foto sem fonte ou abaixo de 600 px. Sem retrato oficial, sem foto.",
          "- `perfil.md`: votos, relatorias, acompanha/diverge/vista, argumentos recorrentes e evidências com link no minuto (`consulta.py perfil`).",
          "- `votos.csv`: todos os votos com justificativa e link do vídeo no minuto.",
          "- `falas.md`: falas e menções em audiências, participativas e workshops.",
          "- `mandato.md`: registro de `mandatos.json` associado ao nome completo (não ao primeiro nome); ambíguo ou ausente vem escrito.", "",
          "## Regras", "",
-         "- Chave: `nome_chave` do perfil igual a `votos.diretor`. Quem vota e não tem perfil ganha ficha mínima; correspondência aproximada de perfil (nomes contidos, candidato único) vem marcada na ficha.",
+         "- Chave: `nome_chave` do perfil igual a `votos.diretor`. Quem vota e não tem perfil ganha ficha mínima (lacuna de dados, não ausência de mandato); correspondência aproximada de perfil (nomes contidos, candidato único) vem marcada na ficha. Nomes parecidos não são fundidos: só entra «hipótese a confirmar» quando há evidência objetiva nos votos.",
          "- Ex-diretores e substitutos permanecem, marcados como na fonte. Superintendentes não têm pasta aqui (perfis em `data/<ag>/dirigentes/`).",
          "- A legenda do YouTube é automática: nomes, números e valores podem estar errados; o minuto de quem só acompanha o relator é aproximado.",
          "- `votos.csv` é o gabarito da conferência cega: o conferente nunca abre `diretores/**`.",
-         "- Repositório público: só dado público, retratos oficiais e minibios de fonte pública.", "",
+         "- Repositório público: só dado público, retratos oficiais e minibios de fonte pública. Motivo de saída ou afastamento de pessoa só aparece com URL pública no próprio texto; sem URL, fica apenas o fato oficial (data e ato). Nada de fonte interna ou de terceiros recebida do usuário.", "",
          "## Regerar", "",
-         "`python3 pipeline/05_indexar.py && python3 pipeline/diretores_pasta.py todas` (ou uma agência: `antt`, `anm`, `antaq`, `aneel`, `anp`). Para agências fora da ANTT o script monta a raiz virtual por conta própria e lê `data/<ag>/regulacao.db`. Com `--corrigir-agencias` também reescreve `mandato.md` e `falas_audiencias.md` em `agencias/<ag>/diretores/<nome>/`.", ""]
+         "`python3 pipeline/05_indexar.py && python3 pipeline/diretores_pasta.py todas` (ou uma agência: `antt`, `anm`, `antaq`, `aneel`, `anp`). Para agências fora da ANTT o script monta a raiz virtual por conta própria e lê `data/<ag>/regulacao.db`. Com `--corrigir-agencias` também reescreve `mandato.md` e `falas_audiencias.md` em `agencias/<ag>/diretores/<nome>/`. A segunda rodada seguida deve reescrever 0 arquivos.", ""]
     gravar(f"{base}/README.md", "\n".join(t))
 
 
@@ -184,18 +242,21 @@ def main():
     if not a or (a[0] != "todas" and a[0] not in AGS): sys.exit(__doc__)
     alvo = AGS if a[0] == "todas" else (a[0],)
     for ag in alvo:
-        st = {"pastas": 0, "sem_perfil": 0, "assoc_aprox": 0, "fotos": 0, "foto_ausente": [], "perfil_igual": [], "perfil_difere": [], "votos_igual": [], "votos_difere": [],
-              "sem_perfil_nomes": [], "assoc_nomes": [], "sem_mandato": [], "mantidas": []}
+        st = {"pastas": 0, "sem_perfil": 0, "assoc_aprox": 0, "fotos": 0, "foto_ausente": [], "foto_sem_fonte": [], "foto_pequena": [], "perfil_igual": [], "perfil_difere": [], "votos_igual": [], "votos_difere": [],
+              "sem_perfil_nomes": [], "assoc_nomes": [], "sem_mandato": [], "mantidas": [], "duplicatas": [], "cargo_diverge": []}
+        antes = len(_escritos)
         lista, conn, votantes, mand = gerar(ag, st)
         if "--corrigir-agencias" in sys.argv: corrigir_agencia(ag, conn, votantes, mand, st)
         if os.path.isdir(f"{REPO}/agencias/{ag}/diretores"): readme_agencia(ag, lista)
         conn.close()
-        print(f"{ag}: {st['pastas']} pastas ({st['sem_perfil']} sem perfil canônico, {st['fotos']} com foto) · superintendentes fora: {st['superintendentes_ignorados']}")
+        print(f"{ag}: {st['pastas']} pastas ({st['sem_perfil']} sem perfil canônico, {st['fotos']} com foto) · superintendentes fora: {st['superintendentes_ignorados']} · base até {st['base'][0]} ({st['base'][1]} votos)")
         print(f"   perfil.md igual/difere da cópia em agencias: {len(st['perfil_igual'])}/{len(st['perfil_difere'])} · votos.csv: {len(st['votos_igual'])}/{len(st['votos_difere'])}")
-        for k in ("assoc_nomes", "sem_mandato", "foto_ausente", "mantidas"):
-            if st[k]: print(f"   {k}: {st[k]}")
+        for k in ("assoc_nomes", "sem_mandato", "foto_ausente", "foto_sem_fonte", "foto_pequena", "mantidas", "duplicatas", "cargo_diverge", "hipoteses", "motivo_omitido"):
+            if st.get(k): print(f"   {k}: {st[k]}")
         if "agencias" in st: print(f"   agencias: {st['agencias']}")
-    readme_geral()
+        print(f"   arquivos reescritos nesta rodada ({ag}): {len(_escritos) - antes}")
+    antes = len(_escritos); readme_geral()
+    print(f"total de arquivos reescritos: {len(_escritos)} (índice geral: {len(_escritos) - antes})")
 
 
 if __name__ == "__main__": main()

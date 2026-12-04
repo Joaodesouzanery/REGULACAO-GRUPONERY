@@ -6,8 +6,12 @@
 | Agência | ANTAQ |
 | Cargo | Diretor (2014–2022); DG 2016–2018 |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2022-02-18) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2022-02-18; saída real ~2022-03-23 (último voto 2022-03-23); voto posterior ao fim registrado; conferir)\* |
 | Votos na base | 3277 (2015-01-28 a 2022-03-23) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -26,6 +30,7 @@ Servidor da ANTAQ desde 2006, ex-superintendente de Navegação Interior; direto
 - Fim legal: 2018-02-18
 - Confiança: alta
 - Confirmado: sim
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): 1º mandato. Designado DG em 06/07/2016 (ANTAQ). Ficou fora de 19/02 a 16/05/2018 até a recondução.
 - Nota (verificar): ato de designação a DG (jul/2016)
 
@@ -40,6 +45,7 @@ Servidor da ANTAQ desde 2006, ex-superintendente de Navegação Interior; direto
 - Fim legal: 2022-02-18
 - Confiança: alta
 - Confirmado: sim
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): Recondução. ANTAQ registra início 16/05/2018 (antes da publicação no DOU de 17/05 — possível divergência). Despediu-se em 15/02/2022; vaga ficou sem substituto até mar/2022.
 - Nota (verificar): data de posse; diferença 16 vs 17/05/2018
 
@@ -59,7 +65,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antaq/diretores/adalberto-tokarski/](../../../agencias/antaq/diretores/adalberto-tokarski/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antaq/diretores/adalberto-tokarski/](../../../agencias/antaq/diretores/adalberto-tokarski/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antaq/](../../../agencias/antaq/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

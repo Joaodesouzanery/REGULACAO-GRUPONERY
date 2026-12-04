@@ -1,19 +1,270 @@
-{
- "agencia": "ARTESP",
- "observacao_estrutura": "Diretoria colegiada de 5 membros (1 diretor-presidente + 4 diretores) desde a LC 1.413/2024 (23/09/2024); antes disso havia diretorias setoriais regidas pela LC 914/2002 e LC 918/2002 (revogadas). Novo regimento interno com 10 superintendências temáticas aprovado em 03/2025 (fonte: Agência iNFRA, não confirmada no site oficial por bloqueio de rede nesta sessão).",
- "diretores": [
-  {"nome_completo": "Milton Persoli", "cargo": "Diretor-Presidente (predecessor)", "nomeacao": null, "posse": null, "fim": "2024-06-26 (estimado)", "fonte": "https://diariodotransporte.com.br/2024/10/07/tarcisio-de-freitas-nomeia-andre-isper-para-o-cargo-de-diretor-presidente-da-artesp/", "confianca": "baixa"},
-  {"nome_completo": "Laercio Paulino Simões", "cargo": "Diretor-Presidente", "indicacao_alesp_aprovada": "2024-05-03 (Decreto Legislativo 2548/2024)", "posse_estimada": "2024-06-26", "fim": "2024-10-07 (estimado)", "fonte": ["https://www.al.sp.gov.br/repositorio/legislacao/decreto.legislativo/2024/decreto.legislativo-2548-03.05.2024.html", "https://diariodotransporte.com.br/2024/10/07/tarcisio-de-freitas-nomeia-andre-isper-para-o-cargo-de-diretor-presidente-da-artesp/"], "confianca": "media"},
-  {"nome_completo": "André Isper Rodrigues Barnabé", "cargo": "Diretor-Presidente (titular, a confirmar em 11/2026)", "indicacao_alesp_aprovada": "2024-09 (Decreto Legislativo 2554/2024)", "nomeacao_doe": "2024-10-07", "posse": null, "fim_mandato_legal": "2029-06-30", "fonte": ["https://diariodotransporte.com.br/2024/10/07/tarcisio-de-freitas-nomeia-andre-isper-para-o-cargo-de-diretor-presidente-da-artesp/", "https://al.sp.gov.br/noticia/?id=483605"], "confianca": "media"},
-  {"nome_completo": "Fernanda Esbizaro Rodrigues", "cargo": "Diretora (foco metroferroviário)", "indicacao": "Projeto de Decreto Legislativo 26/2025 (ALESP)", "sabatina_aprovada": "2025-09 (dia exato não confirmado)", "nomeacao_doe": null, "posse": null, "fim": null, "fonte": ["https://www.dgabc.com.br/Noticia/4254003/advogada-assume-diretoria-da-artesp-com-foco-no-setor-metroferroviario", "https://abcdoabc.com.br/fernanda-rodrigues-assume-direcao-da-artesp/"], "confianca": "media"},
-  {"nome_completo": "Guilherme Martins Pellegrini", "cargo": "Diretor", "nomeacao_doe": "2026-10-09", "posse": null, "fim_mandato_legal": "2032-07-01", "fonte": ["https://diariodotransporte.com.br/2026/10/09/guilherme-martins-pellegrini-e-nomeado-diretor-da-artesp-com-mandato-ate-julho-de-2032/"], "confianca": "media"}
- ],
- "lacunas": [
-  "Diretoria colegiada tem 5 assentos; só 2-3 nomes atuais confirmados simultaneamente — faltam 1-2 membros do colegiado vigente.",
-  "Nenhuma data de posse formal (DOE) encontrada para nenhum diretor — só nomeação/indicação/aprovação ALESP.",
-  "Canal oficial da ARTESP no YouTube NÃO localizado; sem evidência de reuniões de diretoria gravadas em vídeo público.",
-  "Página oficial com atas/pautas/calendário não acessada (bloqueio de rede nesta sessão a artesp.sp.gov.br).",
-  "Exemplo concreto de pauta/ata tratando do Metrô-SP/CPTM não localizado."
- ],
- "pesquisado_em": "2026-11-18"
-}
+[
+ {
+  "diretor": "André Isper",
+  "nome_completo": "André Isper Rodrigues Barnabé",
+  "cargo": "Diretor-Presidente",
+  "situacao": "titular",
+  "senado": "2024-09-10",
+  "nomeacao_dou": "2024-10-07",
+  "inicio": "2024-10-07",
+  "posse": null,
+  "fim_legal": "2029-06-30",
+  "fim": null,
+  "ato_dou": null,
+  "ato_dou_url": null,
+  "dou_conferido": false,
+  "mandato_anterior": null,
+  "fonte": "NOTÍCIA (fonte_alternativa ao ato do DOE-SP, não aberto): Diário do Transporte 07/10/2024 (decreto de nomeação publicado no DOE-SP de segunda-feira 07/10/2024; mandato até 30/06/2029). ALESP (via resumo de busca, página não aberta): Decreto Legislativo 2.554 de 10/09/2024 aprova a indicação para Diretor Geral; PDL 36/2024; a Comissão de Transportes e Comunicações (CTC) aprovou a indicação em 04/09/2024 (Agência Alesp, notícia id 483605). Exercício: Portarias ARTESP assinadas como diretor-presidente (ex.: Portaria 282 de 16/06/2026) e Diário do Transporte 14/10/2026 (colegiado autoriza o diretor-presidente a assinar aditamento); Agência iNFRA 09/10/2024 já o apresenta como novo presidente.",
+  "fonte_url": "https://diariodotransporte.com.br/2024/10/07/tarcisio-de-freitas-nomeia-andre-isper-para-o-cargo-de-diretor-presidente-da-artesp/",
+  "confianca": "media",
+  "verificar": "Ato do DOE-SP (tipo, número do decreto) não aberto (DOE-SP bloqueado). Posse formal não encontrada: inicio = data da nomeação, não da posse. Data do DL 2.554 (10/09/2024) vem do endereço do repositório ALESP e de resumo de busca; texto não aberto. Fim legal 30/06/2029 é o que a notícia informa; a regra transitória da LC 1.413/2024 (art. 2) fala em término em 1º de julho (resumo de busca, texto não aberto), então conferir se é 30/06 ou 01/07 no decreto. Cargo na ALESP era 'Diretor Geral'; a notícia de 2024 chama 'Diretor-Presidente'.",
+  "ato_status": "nao_localizado",
+  "fonte_alternativa": {
+   "descricao": "Diário do Transporte 07/10/2024: decreto de nomeação publicado no DOE-SP de 07/10/2024 (ato não aberto)",
+   "url": "https://diariodotransporte.com.br/2024/10/07/tarcisio-de-freitas-nomeia-andre-isper-para-o-cargo-de-diretor-presidente-da-artesp/"
+  },
+  "veiculo_oficial": "DOE-SP (Diário Oficial do Estado de São Paulo; ato estadual, não publicado no DOU)",
+  "aprovacao_legislativa": "ALESP (estadual; campo senado = aprovação da ALESP): Decreto Legislativo 2.554/2024, de 10/09/2024 (PDL 36/2024; CTC aprovou em 04/09/2024)",
+  "ato_complementar": {
+   "ato": "Decreto Legislativo nº 2.554, de 10/09/2024 (ALESP)",
+   "url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto.legislativo/2024/decreto.legislativo-2554-10.09.2024.html",
+   "conferido": null,
+   "obs": "Data e número pelo endereço do repositório ALESP e resumo de busca; texto não aberto."
+  },
+  "fontes_adicionais": [
+   "https://al.sp.gov.br/noticia/?id=483605",
+   "https://www.al.sp.gov.br/repositorio/legislacao/decreto.legislativo/2024/decreto.legislativo-2554-10.09.2024.html"
+  ],
+  "cadastro_anterior": {
+   "cargo": "Diretor-Presidente (titular, a confirmar em 11/2026)",
+   "indicacao_alesp_aprovada": "2024-09 (Decreto Legislativo 2554/2024)",
+   "fonte": [
+    "https://diariodotransporte.com.br/2024/10/07/tarcisio-de-freitas-nomeia-andre-isper-para-o-cargo-de-diretor-presidente-da-artesp/",
+    "https://al.sp.gov.br/noticia/?id=483605"
+   ],
+   "confianca": "media"
+  }
+ },
+ {
+  "diretor": "Diego Zanatto",
+  "nome_completo": "Diego Albert Zanatto",
+  "cargo": "Diretor (nomeado como Diretor de Controle Econômico e Financeiro; nas atas, Diretoria 2 - DIR-DZ)",
+  "situacao": "titular",
+  "senado": null,
+  "nomeacao_dou": "2024-10-07",
+  "inicio": "2024-10-07",
+  "posse": null,
+  "fim_legal": "2030-06-30",
+  "fim": null,
+  "ato_dou": null,
+  "ato_dou_url": null,
+  "dou_conferido": false,
+  "mandato_anterior": null,
+  "fonte": "NOTÍCIA (fonte_alternativa ao ato do DOE-SP, não aberto): Diário do Transporte 07/10/2024 (outro decreto, mesmo dia, nomeia o diretor para Controle Econômico e Financeiro, mandato até 30/06/2030). ALESP (via resumo de busca): Parecer CTC nº 1549/2024 sobre o PDL 30/2024 (Mensagem A-nº 35/2024, LC 918/2002 com redação da LC 1.175/2012); o parecer descreve a pessoa como economista formada pela UNICAMP e UNIARA, chefe da divisão de controle econômico-financeiro da CMCP/SP. Atas do Conselho Diretor (resumos de busca da publicação no DOE-SP, não abertas) o listam como Diretoria 2 (DIR-DZ) e registram ausência justificada por férias na 1.206ª reunião ordinária.",
+  "fonte_url": "https://diariodotransporte.com.br/2024/10/07/tarcisio-de-freitas-nomeia-andre-isper-para-o-cargo-de-diretor-presidente-da-artesp/",
+  "confianca": "media",
+  "verificar": "Decreto legislativo do plenário que aprovou o PDL 30/2024 (número e data) não localizado: senado fica null. Ato do DOE-SP não aberto. Posse não encontrada. Fim legal 30/06/2030 só pela notícia (ver dúvida 30/06 x 01/07 na entrada de André Isper). Atas do Conselho Diretor citadas via resumo de busca, não conferidas.",
+  "ato_status": "nao_localizado",
+  "fonte_alternativa": {
+   "descricao": "Diário do Transporte 07/10/2024: decreto de nomeação (Controle Econômico e Financeiro) publicado no DOE-SP de 07/10/2024, mandato até 30/06/2030 (ato não aberto)",
+   "url": "https://diariodotransporte.com.br/2024/10/07/tarcisio-de-freitas-nomeia-andre-isper-para-o-cargo-de-diretor-presidente-da-artesp/"
+  },
+  "veiculo_oficial": "DOE-SP (Diário Oficial do Estado de São Paulo; ato estadual, não publicado no DOU)",
+  "aprovacao_legislativa": "ALESP: PDL 30/2024 e Parecer CTC nº 1549/2024 (Mensagem A-nº 35/2024); decreto legislativo de plenário (número/data) não localizado"
+ },
+ {
+  "diretor": "Fernanda Rodrigues",
+  "nome_completo": "Fernanda Esbízaro Rodrigues Rudnik",
+  "cargo": "Diretora (nas atas, Diretoria 3 - DIR-FR; foco metroferroviário)",
+  "situacao": "titular",
+  "senado": null,
+  "nomeacao_dou": null,
+  "inicio": null,
+  "posse": null,
+  "fim_legal": null,
+  "fim": null,
+  "ato_dou": null,
+  "ato_dou_url": null,
+  "dou_conferido": false,
+  "mandato_anterior": null,
+  "fonte": "NOTÍCIA (sem ato oficial aberto): Agência Alesp 27-28/08/2025 e DGABC/ABC do ABC/Revista Ferroviária (ago/2025): a Comissão de Transportes e Comunicações aprovou por unanimidade, em 27/08/2025 após sabatina, o PDL 26/2025 (indicação pelo governador, art. 27 da LC 1.413/2024), foco metroferroviário; transcrição CTC 27.08.2025 no site da ALESP (al.sp.gov.br/spl/2025/09/Transcricao/1000630229_1000779758_Transcricao.pdf). Antes: chefe de gabinete da presidência da ARTESP desde 09/2024 e Secretária Executiva (Portaria ARTESP nº 53, de 23/05/2025, publicada em 26/05/2025). Exercício como diretora: apenas resumos de busca de atas do Conselho Diretor (Diretoria 3 - DIR-FR; 222ª reunião extraordinária em out/2025, 235ª extraordinária), não abertas.",
+  "fonte_url": "https://www.dgabc.com.br/Noticia/4254003/advogada-assume-diretoria-da-artesp-com-foco-no-setor-metroferroviario",
+  "confianca": "baixa",
+  "verificar": "NÃO encontrados: decreto legislativo do plenário (o DL 2.563/2025 é de Raquel Carneiro; 2.564 e 2.565/2025 são do TCE; 2.566/2025 são as contas de 2024), decreto de nomeação no DOE-SP, posse e fim de mandato. A data 27/08/2025 é aprovação em COMISSÃO, não aprovação final da ALESP, por isso senado = null (o cadastro anterior dizia 'sabatina 2025-09'; a notícia da Alesp indica 27/08/2025). Confirmar no DOE-SP e na tramitação do PDL 26/2025 se houve votação em plenário e quando a pessoa passou a atuar como diretora. Um resumo de busca atribuiu 'mandato até 01/07/2031' a esta pessoa, mas o documento correspondente é de 05/2025 (Raquel Carneiro): NÃO usar para esta entrada.",
+  "ato_status": "nao_localizado",
+  "fonte_alternativa": {
+   "descricao": "Agência Alesp 27-28/08/2025 e DGABC (ago/2025): CTC aprovou por unanimidade, em 27/08/2025 após sabatina, o PDL 26/2025 (indicação para Diretora da ARTESP); sem decreto de nomeação localizado",
+   "url": "https://www.dgabc.com.br/Noticia/4254003/advogada-assume-diretoria-da-artesp-com-foco-no-setor-metroferroviario"
+  },
+  "veiculo_oficial": "DOE-SP (Diário Oficial do Estado de São Paulo; ato estadual, não publicado no DOU)",
+  "nome_alternativo": "Fernanda Esbizaro Rodrigues",
+  "aprovacao_legislativa": "ALESP, somente em COMISSÃO (CTC, 27/08/2025, PDL 26/2025); votação de plenário e decreto legislativo não localizados",
+  "fontes_adicionais": [
+   "https://abcdoabc.com.br/fernanda-rodrigues-assume-direcao-da-artesp/"
+  ],
+  "cadastro_anterior": {
+   "cargo": "Diretora (foco metroferroviário)",
+   "indicacao": "Projeto de Decreto Legislativo 26/2025 (ALESP)",
+   "sabatina_aprovada": "2025-09 (dia exato não confirmado)",
+   "fonte": [
+    "https://www.dgabc.com.br/Noticia/4254003/advogada-assume-diretoria-da-artesp-com-foco-no-setor-metroferroviario",
+    "https://abcdoabc.com.br/fernanda-rodrigues-assume-direcao-da-artesp/"
+   ],
+   "confianca": "media",
+   "obs": "Corrigido pela pesquisa de 12/2026: aprovação em comissão em 27/08/2025 (não 'set/2025'); confiança rebaixada por falta de ato oficial e de decreto legislativo."
+  }
+ },
+ {
+  "diretor": "Raquel Carneiro",
+  "nome_completo": "Raquel França Carneiro",
+  "cargo": "Diretora (nas atas, Diretoria 4 - DIR-RC)",
+  "situacao": "titular",
+  "senado": "2025-05-14",
+  "nomeacao_dou": null,
+  "inicio": null,
+  "posse": null,
+  "fim_legal": "2031-07-01",
+  "fim": null,
+  "ato_dou": null,
+  "ato_dou_url": null,
+  "dou_conferido": false,
+  "mandato_anterior": null,
+  "fonte": "ALESP, Decreto Legislativo nº 2.563, de 14/05/2025 (art. 1º: nos termos do art. 27 da LC 1.413/2024 fica aprovada a indicação para o cargo de Diretora da ARTESP), lido via resumo de busca da página do repositório; PDL 9/2025 e Parecer CTC nº 165/2025 (mandato até 1º de julho de 2031, via resumo de busca de documento da ALESP de 05/2025); notícia da Alesp 'Plenário da Alesp aprova nomeação de nova diretora da Artesp' (14/05/2025). Exercício: atas do Conselho Diretor (Diretoria 4 - DIR-RC; 222ª e 235ª extraordinárias) por resumo de busca.",
+  "fonte_url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto.legislativo/2025/decreto.legislativo-2563-14.05.2025.html",
+  "confianca": "media",
+  "verificar": "Decreto de nomeação do governador (DOE-SP) NÃO encontrado: sem data de nomeação, início e posse. O fim 01/07/2031 vem do parecer da comissão (indicação); o decreto de nomeação é que fixa o término (LC 1.413/2024, art. 2 das disposições transitórias), então conferir. Esta pessoa não constava de data/artesp/mandatos.json. Texto do DL e do parecer não abertos (ALESP bloqueada): conferir à mão. Um evento da SPI (parceriaseminvestimentos.sp.gov.br) cita 'Raquel Carneiro, diretora da Artesp' sem data confirmada.",
+  "ato_status": "nao_localizado",
+  "fonte_alternativa": {
+   "descricao": "ALESP: Decreto Legislativo nº 2.563, de 14/05/2025 (aprova a indicação para Diretora da ARTESP) e notícia da Agência Alesp de 14/05/2025; decreto de nomeação do governador (DOE-SP) não localizado",
+   "url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto.legislativo/2025/decreto.legislativo-2563-14.05.2025.html"
+  },
+  "veiculo_oficial": "DOE-SP (Diário Oficial do Estado de São Paulo; ato estadual, não publicado no DOU)",
+  "aprovacao_legislativa": "ALESP (plenário): Decreto Legislativo 2.563/2025, de 14/05/2025 (PDL 9/2025; Parecer CTC 165/2025)",
+  "ato_complementar": {
+   "ato": "Decreto Legislativo nº 2.563, de 14/05/2025 (ALESP)",
+   "url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto.legislativo/2025/decreto.legislativo-2563-14.05.2025.html",
+   "conferido": null,
+   "obs": "Lido apenas via resumo de busca da página do repositório; texto não aberto (ALESP bloqueada)."
+  }
+ },
+ {
+  "diretor": "Guilherme Pellegrini",
+  "nome_completo": "Guilherme Martins Pellegrini",
+  "cargo": "Diretor",
+  "situacao": "titular",
+  "senado": null,
+  "nomeacao_dou": "2026-10-09",
+  "inicio": "2026-10-09",
+  "posse": null,
+  "fim_legal": "2032-07-01",
+  "fim": null,
+  "ato_dou": null,
+  "ato_dou_url": null,
+  "dou_conferido": false,
+  "mandato_anterior": null,
+  "fonte": "NOTÍCIA, não o ato (fonte_alternativa): Diário do Transporte 09/10/2026 (governador nomeia diretor da ARTESP, mandato até 01/07/2032; decreto nomeia apenas como diretor, sem presidência nem área; a publicação oficial não informa a posse). Pessoa descrita como procuradora/procurador do Estado de SP, graduação PUC-SP e mestrado em Direito dos Negócios FGV-SP, e já identificada em 03/2023 como chefe da Consultoria Jurídica da ARTESP (via resumo de busca). Exercício: resumo de busca da ata da 254ª reunião extraordinária do Conselho Diretor (30/11/2026, publicada no DOE-SP) lista a pessoa entre os diretores presentes; não aberta.",
+  "fonte_url": "https://diariodotransporte.com.br/2026/10/09/guilherme-martins-pellegrini-e-nomeado-diretor-da-artesp-com-mandato-ate-julho-de-2032/",
+  "confianca": "media",
+  "verificar": "ato do DOE-SP não aberto (tipo e número do decreto desconhecidos). Posse não informada: inicio = data da nomeação. Aprovação da ALESP (art. 27 da LC 1.413/2024) NÃO encontrada: nenhum PDL 2026 ou notícia de sabatina localizado, por isso senado = null. Não se sabe qual assento ou antecessor (nenhuma fonte diz). A página do Diário do Transporte não abriu nesta sessão (host não resolve); o conteúdo veio de resumos da busca. Ata de 30/11/2026 não conferida.",
+  "ato_status": "nao_localizado",
+  "fonte_alternativa": {
+   "descricao": "Diário do Transporte 09/10/2026: governador nomeia diretor da ARTESP, mandato até 01/07/2032 (publicação no DOE-SP de 09/10/2026; decreto não aberto)",
+   "url": "https://diariodotransporte.com.br/2026/10/09/guilherme-martins-pellegrini-e-nomeado-diretor-da-artesp-com-mandato-ate-julho-de-2032/"
+  },
+  "veiculo_oficial": "DOE-SP (Diário Oficial do Estado de São Paulo; ato estadual, não publicado no DOU)",
+  "aprovacao_legislativa": "ALESP: aprovação (art. 27 da LC 1.413/2024) não localizada",
+  "cadastro_anterior": {
+   "nomeacao_doe": "2026-10-09",
+   "fim_mandato_legal": "2032-07-01",
+   "fonte": [
+    "https://diariodotransporte.com.br/2026/10/09/guilherme-martins-pellegrini-e-nomeado-diretor-da-artesp-com-mandato-ate-julho-de-2032/"
+   ],
+   "confianca": "media"
+  }
+ },
+ {
+  "diretor": "Laercio Simões",
+  "nome_completo": "Laercio Paulino Simões",
+  "cargo": "Diretor-Presidente (Diretor Geral no regime anterior à LC 1.413/2024)",
+  "situacao": "ex-titular",
+  "senado": "2024-05-03",
+  "nomeacao_dou": null,
+  "inicio": "2024-06-26",
+  "posse": null,
+  "fim_legal": null,
+  "fim": "2024-10-07",
+  "ato_dou": null,
+  "ato_dou_url": null,
+  "dou_conferido": false,
+  "mandato_anterior": null,
+  "fonte": "NOTÍCIA: Diário do Transporte 07/10/2024 (André Isper substitui o presidente Laercio Paulino Simões, no cargo desde 26/06/2024; Simões entrou no lugar de Milton Persoli). ALESP: Decreto Legislativo 2.548 de 03/05/2024 (data pelo endereço do repositório e por data/artesp/mandatos.json; texto não aberto).",
+  "fonte_url": "https://diariodotransporte.com.br/2024/10/07/tarcisio-de-freitas-nomeia-andre-isper-para-o-cargo-de-diretor-presidente-da-artesp/",
+  "confianca": "media",
+  "verificar": "Nomeação no DOE-SP, posse e exoneração não encontradas. inicio 2024-06-26 é 'no cargo desde' segundo uma única notícia; fim 2024-10-07 é ESTIMADO (data do DOE que nomeia o sucessor), não data de exoneração. Conteúdo do DL 2.548/2024 não aberto.",
+  "ato_status": "nao_localizado",
+  "fonte_alternativa": {
+   "descricao": "Diário do Transporte 07/10/2024: Simões está no cargo desde 26/06/2024 e é substituído por André Isper (DOE-SP de 07/10/2024)",
+   "url": "https://diariodotransporte.com.br/2024/10/07/tarcisio-de-freitas-nomeia-andre-isper-para-o-cargo-de-diretor-presidente-da-artesp/"
+  },
+  "veiculo_oficial": "DOE-SP (Diário Oficial do Estado de São Paulo; ato estadual, não publicado no DOU)",
+  "fim_tipo": "estimado",
+  "posse_estimada": "2024-06-26",
+  "aprovacao_legislativa": "ALESP: Decreto Legislativo 2.548/2024, de 03/05/2024 (texto não aberto)",
+  "ato_complementar": {
+   "ato": "Decreto Legislativo nº 2.548, de 03/05/2024 (ALESP)",
+   "url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto.legislativo/2024/decreto.legislativo-2548-03.05.2024.html",
+   "conferido": null,
+   "obs": "Data pelo endereço do repositório ALESP e pelo cadastro anterior; texto não aberto."
+  },
+  "fontes_adicionais": [
+   "https://www.al.sp.gov.br/repositorio/legislacao/decreto.legislativo/2024/decreto.legislativo-2548-03.05.2024.html"
+  ],
+  "cadastro_anterior": {
+   "indicacao_alesp_aprovada": "2024-05-03 (Decreto Legislativo 2548/2024)",
+   "posse_estimada": "2024-06-26",
+   "fim": "2024-10-07 (estimado)",
+   "fonte": [
+    "https://www.al.sp.gov.br/repositorio/legislacao/decreto.legislativo/2024/decreto.legislativo-2548-03.05.2024.html",
+    "https://diariodotransporte.com.br/2024/10/07/tarcisio-de-freitas-nomeia-andre-isper-para-o-cargo-de-diretor-presidente-da-artesp/"
+   ],
+   "confianca": "media"
+  }
+ },
+ {
+  "diretor": "Milton Persoli",
+  "nome_completo": "Milton Roberto Persoli",
+  "cargo": "Diretor Geral (predecessor)",
+  "situacao": "ex-titular",
+  "senado": null,
+  "nomeacao_dou": null,
+  "inicio": null,
+  "posse": null,
+  "fim_legal": null,
+  "fim": "2024-06-26",
+  "ato_dou": null,
+  "ato_dou_url": null,
+  "dou_conferido": false,
+  "mandato_anterior": null,
+  "fonte": "NOTÍCIAS: Agência Alesp (notícia id 409404: plenário aprovou o nome com 65 votos); ABC do ABC 'Milton Persoli assume diretoria geral da ARTESP' (2020, data não visível); Diário do Transporte 07/10/2024 (Simões entrou no lugar de Persoli) e 06/02/2025 (Persoli anunciado presidente da CET-SP pelo prefeito).",
+  "fonte_url": "https://www.al.sp.gov.br/noticia/?id=409404",
+  "confianca": "baixa",
+  "verificar": "Datas de aprovação (provável DL 2.496 de 23/06/2020, não aberto), nomeação, posse e saída NÃO confirmadas. O fim 2024-06-26 é do cadastro anterior (estimado): só se sabe que Laercio Simões está no cargo desde 26/06/2024, logo a saída de Persoli é anterior ou igual a essa data. Incluído só como histórico.",
+  "ato_status": "nao_localizado",
+  "fonte_alternativa": {
+   "descricao": "Agência Alesp (id 409404, plenário aprovou o nome com 65 votos); ABC do ABC (2020); Diário do Transporte 07/10/2024 e 06/02/2025",
+   "url": "https://www.al.sp.gov.br/noticia/?id=409404"
+  },
+  "veiculo_oficial": "DOE-SP (Diário Oficial do Estado de São Paulo; ato estadual, não publicado no DOU)",
+  "fim_tipo": "estimado",
+  "aprovacao_legislativa": "ALESP: aprovação em plenário (65 votos; provável DL 2.496 de 23/06/2020, não aberto)",
+  "fontes_adicionais": [
+   "https://diariodotransporte.com.br/2024/10/07/tarcisio-de-freitas-nomeia-andre-isper-para-o-cargo-de-diretor-presidente-da-artesp/"
+  ],
+  "cadastro_anterior": {
+   "cargo": "Diretor-Presidente (predecessor)",
+   "fim": "2024-06-26 (estimado)",
+   "fonte": "https://diariodotransporte.com.br/2024/10/07/tarcisio-de-freitas-nomeia-andre-isper-para-o-cargo-de-diretor-presidente-da-artesp/",
+   "confianca": "baixa"
+  }
+ }
+]

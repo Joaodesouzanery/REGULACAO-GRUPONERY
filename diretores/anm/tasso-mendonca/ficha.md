@@ -6,8 +6,12 @@
 | Agência | ANM |
 | Cargo | Diretor (mandato encerrado dez/2025) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-12) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-12; fim legal 2025-12-04) |
 | Votos na base | 2942 (2019-08-20 a 2025-12-17) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -20,6 +24,7 @@ Diretor da ANM de 2018 a dez/2025; aprovado pelo Senado em 2018 e reconduzido em
 - Senado: 2018-10-17
 - Fim: 2025-12
 - Fim legal: 2025-12-04
+- Fim (DOU): 4 de dezembro de 2025
 - Confiança: media
 - Confirmado: parcial
 - DOU conferido: 2026-11-29
@@ -43,7 +48,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/anm/diretores/tasso-mendonca/](../../../agencias/anm/diretores/tasso-mendonca/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/anm/diretores/tasso-mendonca/](../../../agencias/anm/diretores/tasso-mendonca/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/anm/](../../../agencias/anm/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

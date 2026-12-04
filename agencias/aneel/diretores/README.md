@@ -26,4 +26,4 @@ Aqui ficam os arquivos que o `organizar.py` gera por pessoa (`perfil.md`, `perfi
 | Romeu Rufino | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/romeu-rufino/](../../../diretores/aneel/romeu-rufino/ficha.md) |
 | Tiago Correia | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/tiago-correia/](../../../diretores/aneel/tiago-correia/ficha.md) |
 
-Depois de `organizar.py aneel` (que recria esta pasta), rode `python3 pipeline/diretores_pasta.py aneel --corrigir-agencias` para refazer este índice e os arquivos de mandato e falas.
+Esta cópia pode estar defasada até o próximo `organizar.py`. Depois de `organizar.py aneel` (que recria esta pasta), rode `python3 pipeline/diretores_pasta.py aneel --corrigir-agencias` para refazer este índice e os arquivos de mandato e falas.

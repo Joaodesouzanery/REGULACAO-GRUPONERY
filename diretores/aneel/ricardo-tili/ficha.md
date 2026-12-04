@@ -6,10 +6,12 @@
 | Agência | ANEEL |
 | Cargo | Diretor |
 | Status no perfil | sem perfil canônico |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-05-24) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2025-05-24; saída real ~2026-01-27 (último voto 2026-01-27); voto posterior ao fim registrado; conferir) |
 | Votos na base | 1147 (2018-02-09 a 2026-01-27) |
 
-> Sem perfil canônico; ver `pesquisador-dirigentes` (skill `perfis-dirigentes`).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
+
+> Sem perfil canônico: lacuna de dados (perfil ainda não levantado); o mandato vem de `mandatos.json`. Ver `pesquisador-dirigentes` (skill `perfis-dirigentes`).
 
 ## Mandato (mandatos.json)
 
@@ -33,7 +35,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/aneel/diretores/ricardo-tili/](../../../agencias/aneel/diretores/ricardo-tili/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/aneel/diretores/ricardo-tili/](../../../agencias/aneel/diretores/ricardo-tili/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/aneel/](../../../agencias/aneel/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

@@ -8,9 +8,11 @@
 | Agência | ANTAQ |
 | Cargo | Diretor-Geral (mandato até 18/02/2030) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício · titular |
+| Situação (calculada de mandatos.json) | em exercício (fim legal 2030-02-18) |
 | Votos na base | 353 (2025-09-11 a 2026-11-13) |
 | Formação | Engenharia Civil (UFMG, 2004) e Direito (IDP, 2017); pós em Controle da Regulação de Infraestrutura (Enap/ISC) e Auditoria Governamental (ISC) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 
 ## Minibio
 
@@ -29,7 +31,6 @@ Engenheiro civil e advogado; auditor do TCU desde 2008 e secretário-geral da Pr
 - Confirmado: parcial
 - DOU conferido: 2026-11-29
 - Ato no DOU: [Nomeação: Decretos de 28 de agosto de 2025 (DOU)](https://www.in.gov.br/web/dou/-/decretos-de-28-de-agosto-de-2025-651717433)
-- Fonte IRIS: IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026
 - Nota (obs_pesquisa): Auditor do TCU. Decreto de 28/08/2025 (DOU 29/08/2025), vaga de Eduardo Nery. ANTAQ informa mandato 28/08/2025–18/02/2030. 1ª reunião presidida em 04/09/2025; cerimônia de posse 16/09/2025 (termo de posse não localizado).
 - Nota (verificar): data do termo de posse
 
@@ -43,7 +44,9 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - <https://www.gov.br/antaq/pt-br/composicao/diretoria/diretoria-geral/frederico-carvalho-dias/@@images/image>
 - Verificado em 2026-11-11 · confiança alta
 
-Foto: https://www.gov.br/antaq/pt-br/composicao/diretoria/diretoria-geral/frederico-carvalho-dias/@@images/image
+## Foto
+
+- foto: https://www.gov.br/antaq/pt-br/composicao/diretoria/diretoria-geral/frederico-carvalho-dias/@@images/image
 
 ## Nesta pasta
 
@@ -54,7 +57,7 @@ Foto: https://www.gov.br/antaq/pt-br/composicao/diretoria/diretoria-geral/freder
 
 ## Na pasta da agência
 
-- [agencias/antaq/diretores/frederico-dias/](../../../agencias/antaq/diretores/frederico-dias/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antaq/diretores/frederico-dias/](../../../agencias/antaq/diretores/frederico-dias/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antaq/](../../../agencias/antaq/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

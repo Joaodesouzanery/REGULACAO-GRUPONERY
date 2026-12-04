@@ -96,7 +96,8 @@ def ficha(d, tema=None, n_ev=5):
     for r in div[-n_ev:] or []:
         L.append(f"- RD {r['numero']} ({r['data']}), item {r['item']} · {r['categoria']}: *{r['voto']}* · «{r['justificativa'] or '—'}» · [vídeo]({link(r['video_id'], r['ts'] or r['its'])})")
     if not div: L.append("- nenhum voto de vista, vencido ou divergente neste recorte.")
-    fal = c.execute("select f.*, v.titulo from falas_diretores f join videos v on v.id=f.video_id where f.diretor like ? and f.fonte='estruturada' order by f.video_id, f.t limit 4", (f"%{d.split()[-1]}%",)).fetchall()
+    import diretores_lib as _DL  # pipeline/ já está no sys.path (inserido abaixo, na carga do módulo); mesma regra de L.falas_do_diretor: igualdade normalizada do nome
+    fal = [f for f in c.execute("select f.*, v.titulo from falas_diretores f join videos v on v.id=f.video_id where f.fonte='estruturada' order by f.video_id, f.t").fetchall() if _DL.norm(f["diretor"]) == _DL.norm(d)][:4]
     L += ["", "**5. Falas em eventos (audiências/participativas):**"] + ([f"- {f['titulo'][:70]} · [{f['t']//60} min](https://www.youtube.com/watch?v={f['video_id']}&t={f['t']}s): {f['resumo'] or ''} «{(f['texto'] or '')[:200]}»" for f in fal] or ["- nenhuma fala estruturada (a maioria das audiências não tem fala de diretor; a análise cobre janelas do resumo)."])
     import subprocess as _sp
     _raiz = os.path.dirname(os.path.dirname(os.path.realpath(__file__))); _m = re.search(r"data/(\w+)/\.raiz", os.getcwd())

@@ -6,8 +6,12 @@
 | Agência | ANTT |
 | Cargo | Diretor-Geral (até 18/02/2025) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-02-18) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2025-02-18)\* |
 | Votos na base | 838 (2021-08-03 a 2025-02-13) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -24,8 +28,10 @@ Engenheiro civil especializado em ferrovias; passou por DNIT, Ministério da Inf
 - Fim: 2025-02-18
 - Fim (nota): mandato de 5 anos terminado em 18/02/2025 (Senado Notícias/Agência iNFRA, via busca)
 - Fim legal: 2025-02-18
+- Fim legal (tipo): legal
 - Confiança: media
 - Confirmado: parcial
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Fonte: <https://www12.senado.leg.br/noticias/materias/2021/07/07/confirmados-em-plenario-dois-diretores-para-a-antt>
 - Nota (obs_pesquisa): Plenário 07/07 (Agência Senado) ou 08/07 (busca).
 - Nota (verificar): data de posse e DOU
@@ -46,7 +52,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antt/diretores/rafael-vitale/](../../../agencias/antt/diretores/rafael-vitale/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antt/diretores/rafael-vitale/](../../../agencias/antt/diretores/rafael-vitale/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antt/](../../../agencias/antt/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

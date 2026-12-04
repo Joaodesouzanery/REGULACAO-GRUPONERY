@@ -6,10 +6,14 @@
 | Agência | ANTT |
 | Cargo | Diretor (nov/2025–fev/2026) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2026-02-18) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2026-02-18; saída real ~2026-02-27 (último voto 2026-02-27); voto posterior ao fim registrado; conferir)\* |
 | Votos na base | 47 (2025-11-25 a 2026-02-27) |
 
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
 > Perfil associado ao nome dos votos por correspondência de nomes (`Severino Medeiros Ramos Neto`): nomes contidos, candidato único (conferir).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -26,8 +30,10 @@ Advogado paraibano (direito público). Diretor da ANTT de nov/2025 a fev/2026.
 - Fim: 2026-02-18
 - Fim (nota): legal: completou mandato da vaga que terminou em 18/02/2026
 - Fim legal: 2026-02-18
+- Fim legal (tipo): legal
 - Confiança: media
 - Confirmado: parcial (Senado+DOU por notícias; posse não confirmada)
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Fonte: <https://www.dgabc.com.br/Noticia/4269085/senado-aprova-severino-neto-para-diretoria-da-antt>
 - Nota (obs_pesquisa): MSF 78/2025; plenário 55 a 1; mandato terminou 18/02/2026.
 - Nota (verificar): data de posse
@@ -48,7 +54,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antt/diretores/severino-medeiros/](../../../agencias/antt/diretores/severino-medeiros/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antt/diretores/severino-medeiros/](../../../agencias/antt/diretores/severino-medeiros/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antt/](../../../agencias/antt/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

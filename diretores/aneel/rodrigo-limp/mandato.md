@@ -8,8 +8,7 @@
  "inicio": "2018-05",
  "fim": "2020-03",
  "confianca": "media",
- "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos; não conferido no DOU)",
- "obs": "renúncia (MME)"
+ "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos; não conferido no DOU)"
 }
 
 Associação ao mandatos.json: igualdade do campo diretor

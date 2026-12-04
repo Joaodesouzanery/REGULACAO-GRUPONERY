@@ -22,7 +22,6 @@
   "https://www12.senado.leg.br/noticias/senado-agora/2022/11/23/diretor-na-antt-1"
  ],
  "obs_pesquisa": "MSF 82/2022, vaga de Fábio Rogério.",
- "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026",
  "ato_dou": "Nomeação: decreto de 6 de dezembro de 2022 (DOU)",
  "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-6-de-dezembro-de-2022-448599384",
  "dou_conferido": "2026-11-29",

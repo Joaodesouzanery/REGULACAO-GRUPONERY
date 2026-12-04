@@ -16,6 +16,13 @@ description: Produto de Monitoramento Contínuo (Radar de Previsibilidade) por c
   3. Para cada `data/radar/*.json`: `python3 pipeline/radar.py <slug>`; conferir; mandar e-mail (conector Gmail) para os dois endereços com o resumo `.md` no corpo e o PDF descrito/anexado.
   4. Commit e push (o PDF fica em `clientes/`, fora do git).
 - **Nuvem, dias úteis 18h (tarefa «Alerta diário»)**: `git pull`; extrair brutos novos; `python3 pipeline/radar.py <slug> --novidades` (código 3 = sem novidade → não manda nada); se houver alerta, e-mail curto com os alertas.
+## Sucessão de diretoria (bloco 2 do Radar) e Diretoria (bloco 4 do Panorama): fonte e cadência
+| Cadência | Fonte principal | Conferência | Quem roda |
+|---|---|---|---|
+| Semanal (sexta, antes do `radar.py`) | `python3 pipeline/senado_indicacoes.py --atualizar` → `data/sabatinas.json` (lido pelo `radar.py`) | DOU dos últimos 7–14 dias, `baixar_dou_mac.py --dias 14` (Mac, manual, **sem automação ainda**) | Senado: nuvem. DOU: usuário no Mac |
+| Dia 1 (checagem mensal) | DOU do mês anterior (`DO2` + `DO2E`) | gov.br da agência + Senado | skill `checagem-mensal` |
+Sem ato lido: `ato_dou` null, `ato_status` `nao_localizado`, `fonte_alternativa`, `verificar`; o documento escreve «ato a confirmar», nunca um ato ou data inventados. O Radar e o boletim repetem a situação da diretoria com a **data da última conferência** (`dou_conferido`; para a sabatina, a data do último `--atualizar`). Hoje esse selo ainda não é impresso por `radar.py` nem por `boletim.py` (pendência em `docs/CONTINUAR.md`). Fontes bloqueadas da nuvem: in.gov.br, INLABS, Planalto, DOE-SP, ARTESP, ALESP.
+
 ## Limites
 - O alerta diário usa pauta, calendário, mandatos e a base atual; a leitura do vídeo novo entra na sexta.
 - Só fatos com fonte; nunca hipótese de motivo para retirada (skill previsibilidade-regulatoria).

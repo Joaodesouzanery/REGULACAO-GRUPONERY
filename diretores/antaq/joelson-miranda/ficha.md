@@ -6,9 +6,13 @@
 | Agência | ANTAQ |
 | Cargo | Diretor interino (2020); superintendente SAF |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2026-02-18) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2026-02-18)\* |
 | Votos na base | 66 (2020-08-27 a 2020-09-30) |
 | Formação | Administração de Empresas (UniDF, 2004); especializações em Administração Pública (IBMEC) e Gestão Estratégica de RH |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -21,6 +25,7 @@ Superintendente de Administração e Finanças da ANTAQ; diretor interino em 202
 - Fim: 2026-02-18
 - Confiança: baixa
 - Confirmado: nao
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): Citado como ex-Diretor Interino na ata ROD 506 (11/08/2021). Período e nome completo não localizados.
 - Nota (verificar): nome completo, período, ato
 
@@ -42,7 +47,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antaq/diretores/joelson-miranda/](../../../agencias/antaq/diretores/joelson-miranda/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antaq/diretores/joelson-miranda/](../../../agencias/antaq/diretores/joelson-miranda/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antaq/](../../../agencias/antaq/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

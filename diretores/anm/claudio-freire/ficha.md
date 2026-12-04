@@ -6,9 +6,13 @@
 | Agência | ANM |
 | Cargo | Diretor substituto; superintendente de Outorga |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2026-11-10) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2026-11-10)\* |
 | Votos na base | 21 (2025-08-22 a 2025-08-22) |
 | Formação | Engenheiro de minas (UFOP), mestre em Geociências (Unicamp), MBA (FGV) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -22,6 +26,7 @@ Engenheiro de minas (UFOP), mestre pela Unicamp; superintendente de Outorga da A
 - Fim: 2026-11-10
 - Confiança: baixa
 - Confirmado: nao
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): previsto para vaga de Tasso/Roger
 - Nota (verificar): DOU (posse, fim)
 
@@ -41,7 +46,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/anm/diretores/claudio-freire/](../../../agencias/anm/diretores/claudio-freire/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/anm/diretores/claudio-freire/](../../../agencias/anm/diretores/claudio-freire/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/anm/](../../../agencias/anm/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

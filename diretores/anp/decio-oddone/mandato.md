@@ -14,7 +14,7 @@
  "fonte": "Senado (lista «Últimas indicações/Histórico» ANP, 06/03/2026) + rol de responsáveis ANP 2020",
  "fonte_url": "https://www.gov.br/anp/pt-br/acesso-a-informacao/arquivos-rol-de-responsaveis/2020.pdf",
  "ato_dou": "Decreto de 22/12/2016 (DOU 23/12/2016)",
- "observacoes": "Saída antes do fim do mandato (rol: responsabilidade até 17/03/2020; Cecchi foi DG interino de 18 a 27/03/2020). Fim legal = véspera do início de Saboia (23/12/2020). O motivo (renúncia) vem do rascunho, não reconfirmado. DOU (in.gov.br) não acessível nesta sessão; data do ato conferida no Senado (lista de nomeações) e no rol de responsáveis da ANP."
+ "observacoes": "Saída antes do fim do mandato (rol: responsabilidade até 17/03/2020; Cecchi foi DG interino de 18 a 27/03/2020); Fim legal = véspera do início de Saboia (23/12/2020); DOU (in.gov.br) não acessível nesta sessão; data do ato conferida no Senado (lista de nomeações) e no rol de responsáveis da ANP."
 }
 
 Associação ao mandatos.json: igualdade do campo diretor

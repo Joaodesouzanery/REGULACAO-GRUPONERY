@@ -8,9 +8,11 @@
 | Agência | ANTAQ |
 | Cargo | Diretor (mandato até 13/12/2026) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício · titular |
+| Situação (calculada de mandatos.json) | em exercício (fim legal 2026-12-13) |
 | Votos na base | 1251 (2023-02-09 a 2026-11-13) |
 | Formação | Engenharia Civil (UFC, 2001); mestrado em Engenharia Hidráulica e Ambiental (UFPR, 2003) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 
 ## Minibio
 
@@ -42,7 +44,9 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - <https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/diretoria-colegiada/FotoDiretorAlber.png/@@images/image>
 - Verificado em 2026-11-11 · confiança baixa
 
-Foto: https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/diretoria-colegiada/FotoDiretorAlber.png/@@images/image
+## Foto
+
+- foto: https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/diretoria-colegiada/FotoDiretorAlber.png/@@images/image
 
 ## Nesta pasta
 
@@ -53,7 +57,7 @@ Foto: https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/diretoria
 
 ## Na pasta da agência
 
-- [agencias/antaq/diretores/alber-vasconcelos/](../../../agencias/antaq/diretores/alber-vasconcelos/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antaq/diretores/alber-vasconcelos/](../../../agencias/antaq/diretores/alber-vasconcelos/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antaq/](../../../agencias/antaq/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

@@ -8,10 +8,12 @@
 | Agência | ANEEL |
 | Cargo | Diretora |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício · titular |
+| Situação (calculada de mandatos.json) | em exercício (fim legal 2028-12-02) |
 | Votos na base | 1117 (2022-04-26 a 2026-11-17) |
 | Formação | Ciências Econômicas (UFRJ); mestrado em Energia (USP) |
 | Unidade | GAB-II |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 
 ## Minibio
 
@@ -29,7 +31,6 @@ Especialista em Políticas Públicas e Gestão Governamental desde 2006; quase 1
 - DOU conferido: 2026-11-29
 - Ato no DOU: [Decreto de 18/04/2022 (DOU)](https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187)
 - Fonte: <https://www.canalenergia.com.br/noticias/53207788/senado-aprova-agnes-da-costa-para-diretoria-da-aneel>
-- Fonte IRIS: IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026
 - Nota (nota_cargo): designação como substituta do DG até 31/12/2026 sem fonte confirmada (pesquisa 28/11/2026); retirado do cargo exibido
 - Nota (verificar): posse e fim do mandato a conferir no DOU (o cadastro traz 6 anos; o prazo legal é de 5)
 
@@ -44,7 +45,9 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - <https://www.flickr.com/photos/aneelgovbr/52563136686/>
 - Verificado em 2026-11-15 · confiança alta
 
-Foto: https://www.flickr.com/photos/aneelgovbr/52563136686/ · Flickr oficial ANEEL (aneelgovbr), todos os direitos reservados; uso institucional com crédito: Michel Jesus/ANEEL
+## Foto
+
+- foto: https://www.flickr.com/photos/aneelgovbr/52563136686/ · Flickr oficial ANEEL (aneelgovbr), todos os direitos reservados; uso institucional com crédito: Michel Jesus/ANEEL
 
 ## Nesta pasta
 
@@ -55,7 +58,7 @@ Foto: https://www.flickr.com/photos/aneelgovbr/52563136686/ · Flickr oficial AN
 
 ## Na pasta da agência
 
-- [agencias/aneel/diretores/agnes-da-costa/](../../../agencias/aneel/diretores/agnes-da-costa/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/aneel/diretores/agnes-da-costa/](../../../agencias/aneel/diretores/agnes-da-costa/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/aneel/](../../../agencias/aneel/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

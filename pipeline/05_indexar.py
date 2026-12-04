@@ -145,7 +145,7 @@ for iid in _del:
     for t in ("votos", "item_temas"): c.execute(f"DELETE FROM {t} WHERE item_id=?", (iid,))
     c.execute("DELETE FROM busca WHERE item_id=?", (iid,))
     c.execute("DELETE FROM itens WHERE id=?", (iid,))
-n_it -= len(_del); print(len(_del), "itens repetidos (mesma data + nº + assunto) removidos")
+n_it -= len(_del); n_v = c.execute("select count(*) from votos").fetchone()[0]; print(len(_del), "itens repetidos (mesma data + nº + assunto) removidos")  # n_v = votos que sobraram (antes contava os removidos)
 # reuniões que ficaram sem item porque eram só a outra parte de uma sessão já registrada
 c.execute("DELETE FROM reunioes WHERE id NOT IN (select reuniao_id from itens) AND id IN (select r2.id from reunioes r2 join reunioes r1 on abs(julianday(r1.data)-julianday(r2.data))<=1 and r1.id<>r2.id and r1.id in (select reuniao_id from itens))")
 c.execute("DELETE FROM presenca WHERE reuniao_id NOT IN (select id from reunioes)")

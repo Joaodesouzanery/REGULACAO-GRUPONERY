@@ -8,9 +8,11 @@
 | Agência | ANM |
 | Cargo | Diretor-Geral (mandato 05/12/2022–04/12/2026) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício · titular |
+| Situação (calculada de mandatos.json) | em exercício (último dia do mandato; fim legal 2026-12-04) |
 | Votos na base | 1881 (2022-12-14 a 2026-11-04) |
 | Formação | Bacharel em Direito (UFRN); especialista em Políticas Públicas e Gestão Governamental nos Setores Energético e Mineral (PUC-Rio) e em Direitos Humanos (Univ. Pablo de Olavide, Sevilha) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 
 ## Minibio
 
@@ -24,11 +26,11 @@ Diretor-geral da ANM, aprovado pelo Senado em abr/2022; em 2026 busca reconduç�
 - Posse: 2022-12-05
 - Início: 2022-12-05
 - Fim legal: 2026-12-04
+- Fim (DOU): 4 de dezembro de 2026
 - Confiança: media
 - Confirmado: parcial
 - DOU conferido: 2026-11-29
 - Ato no DOU: [Nomeação: decreto de 25 de abril de 2022 (DOU)](https://www.in.gov.br/web/dou/-/decretos-de-25-de-abril-de-2022-394848048)
-- Fonte IRIS: IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026
 - Nota (obs_pesquisa): busca recondução (out/2026)
 - Nota (verificar): DOU (posse, fim)
 
@@ -42,7 +44,9 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - <https://www.gov.br/anm/pt-br/composicao/diretoria-colegiada/imagens/mauro.png/@@images/image>
 - Verificado em 2026-11-11 · confiança alta
 
-Foto: https://www.gov.br/anm/pt-br/composicao/diretoria-colegiada/imagens/mauro.png/@@images/image
+## Foto
+
+- foto: https://www.gov.br/anm/pt-br/composicao/diretoria-colegiada/imagens/mauro.png/@@images/image
 
 ## Nesta pasta
 
@@ -53,7 +57,7 @@ Foto: https://www.gov.br/anm/pt-br/composicao/diretoria-colegiada/imagens/mauro.
 
 ## Na pasta da agência
 
-- [agencias/anm/diretores/mauro-sousa/](../../../agencias/anm/diretores/mauro-sousa/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/anm/diretores/mauro-sousa/](../../../agencias/anm/diretores/mauro-sousa/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/anm/](../../../agencias/anm/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

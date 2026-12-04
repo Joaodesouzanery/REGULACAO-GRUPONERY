@@ -10,9 +10,21 @@
   "fim_legal": "2020-03-19",
   "fim": "2020-03-19",
   "confianca": "alta",
-  "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026); fim: Agência iNFRA 13/01/2020 e MSF 46/2015",
-  "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
-  "verificar": "data em que passou a Diretor-Presidente (nomeado Diretor em 2015; vaga de presidente aberta em 2020 consta como «vaga de Botelho»); posse; ato no DOU não aberto"
+  "fonte": "Senado, MSF 46/2015 (https://www25.senado.leg.br/web/atividade/materias/-/materia/122261): Plenário 05/08/2015 (59 sim, 8 não), «Publicado no DOU nº 162 (Seção II), de 25/08/15, pág. 00001», «com mandato até 19 de março de 2020»; lista do Senado (atualizada 02/02/2026). Fim: MSF 69/2020 (Noman «na vaga decorrente do término do mandato de José Ricardo Pataro Botelho de Queiroz»); Panrotas 05/11/2020 (mandato de Botelho encerrado em 19/03/2020).",
+  "fonte_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/122261",
+  "verificar": "Data da designação como Diretor-Presidente (resultado de busca aponta DOU de 13/04/2016, interino desde março/2016 após o fim do mandato de Guaranys): ato não aberto, sem aprovação separada no Senado na lista. inicio = data da nomeação; posse não encontrada. De 20/03/2020 a 05/11/2020 a presidência foi exercida por substituto.",
+  "posse": null,
+  "ato_dou": "Nomeação (DOU 25/08/2015, nº 162, Seção 2, p. 1, segundo o Senado)",
+  "ato_dou_url": null,
+  "ato_dou_detalhe": "DOU nº 162 (Seção 2), 25/08/2015, pág. 1: nomeação como Diretor (vaga de Rubens Carlos Vieira), mandato até 19/03/2020. Designação como Diretor-Presidente: DOU de 13/04/2016 segundo notícia (ato não aberto)",
+  "dou_conferido": null,
+  "mandato_anterior": null,
+  "alerta_base": "A base de votos (data/anac/analise, diretores_presentes) lista «Botelho» em 30 reuniões entre 14/04/2020 e 06/07/2021, depois do fim do mandato (19/03/2020): provável ambiguidade de alias com o substituto Rafael Botelho de Faria; conferir antes de atribuir votos.",
+  "cadastro_anterior": {
+   "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026); fim: Agência iNFRA 13/01/2020 e MSF 46/2015",
+   "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
+   "verificar": "data em que passou a Diretor-Presidente (nomeado Diretor em 2015; vaga de presidente aberta em 2020 consta como «vaga de Botelho»); posse; ato no DOU não aberto"
+  }
  },
  {
   "diretor": "Ricardo Bezerra",
@@ -25,9 +37,26 @@
   "fim_legal": "2020-03-19",
   "fim": "2020-03-19",
   "confianca": "alta",
-  "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 23/2016; 1º mandato desde 29/07/2010); fim: Agência iNFRA 13/01/2020",
-  "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
-  "verificar": "posse; ato no DOU não aberto"
+  "fonte": "Senado, MSF 23/2016 (https://www25.senado.leg.br/web/atividade/materias/-/materia/125184): Plenário 29/03/2016, «Publicada no DOU nº 65 (Seção II), de 06/04/16, pág. 00001», mandato até 19/03/2020. Fim: MSF 66/2020 (Catanant «na vaga decorrente do término do mandato de Ricardo Sérgio Maia Bezerra»).",
+  "fonte_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/125184",
+  "verificar": "Posse não encontrada (uma notícia indexada cita posse de três novos diretores em terça-feira 12/04/2016; texto não aberto). A página do Senado grafa «mandato de 19 de março de 2020»; li como «até».",
+  "posse": null,
+  "ato_dou": "Nomeação (DOU 06/04/2016, nº 65, Seção 2, p. 1, segundo o Senado)",
+  "ato_dou_url": null,
+  "ato_dou_detalhe": "DOU nº 65 (Seção 2), 06/04/2016, pág. 1: nomeação como Diretor, mandato até 19/03/2020",
+  "dou_conferido": null,
+  "mandato_anterior": {
+   "cargo": "Diretor",
+   "senado": "2010-07-07",
+   "nomeacao_dou": "2010-07-29",
+   "obs": "1º mandato: Senado 07/07/2010 (MSF 117/2010), DOU 29/07/2010 (lista do Senado)."
+  },
+  "alerta_base": "A base de votos lista «Ricardo Bezerra» em 7 reuniões entre 14/04/2020 e 14/03/2023, depois do fim do mandato (19/03/2020): provável ambiguidade do alias «Ricardo»; conferir.",
+  "cadastro_anterior": {
+   "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 23/2016; 1º mandato desde 29/07/2010); fim: Agência iNFRA 13/01/2020",
+   "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
+   "verificar": "posse; ato no DOU não aberto"
+  }
  },
  {
   "diretor": "Ricardo Fenelon",
@@ -38,11 +67,24 @@
   "nomeacao_dou": "2015-08-25",
   "inicio": "2015-08-25",
   "fim_legal": "2019-08-07",
-  "fim": "2019-08",
-  "confianca": "media",
-  "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 47/2015); saída em ago/2019: Agência iNFRA 13/01/2020",
-  "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
-  "verificar": "fim_legal inferido (ciclo da cadeira, que terminou em 07/08/2024 com Benevides); se foi renúncia ou fim de mandato; posse"
+  "fim": "2019-08-07",
+  "confianca": "alta",
+  "fonte": "Senado, MSF 47/2015 (https://www25.senado.leg.br/web/atividade/materias/-/materia/122259): Plenário 05/08/2015 (61 sim, 10 não), «com mandato até 7 de agosto de 2019». Fim: MSF 70/2020 (Benevides «na vaga decorrente do término do mandato de Ricardo Fenelon das Neves Júnior») = término de mandato, não renúncia. fim_legal agora tem fonte (antes inferido).",
+  "fonte_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/122259",
+  "verificar": "Data do DOU: a lista do Senado diz 25/08/2015; o texto da página MSF 47/2015 traz «DOU nº 162 (Seção II), de 27/07/15», incoerente com a aprovação de 05/08/2015 (nº 162 é de 25/08/2015 na MSF 46/2015): provável erro de digitação, adotei 25/08/2015. Posse não encontrada.",
+  "posse": null,
+  "ato_dou": "Nomeação (DOU 25/08/2015, segundo a lista do Senado)",
+  "ato_dou_url": null,
+  "ato_dou_detalhe": "Nomeação como Diretor (vaga de Carlos Eduardo Magalhães da Silveira Pellegrino), mandato até 07/08/2019; DOU de 25/08/2015 pela lista do Senado",
+  "dou_conferido": null,
+  "mandato_anterior": null,
+  "cadastro_anterior": {
+   "fim": "2019-08",
+   "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 47/2015); saída em ago/2019: Agência iNFRA 13/01/2020",
+   "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
+   "confianca": "media",
+   "verificar": "fim_legal inferido (ciclo da cadeira, que terminou em 07/08/2024 com Benevides); se foi renúncia ou fim de mandato; posse"
+  }
  },
  {
   "diretor": "Hélio Paes",
@@ -55,25 +97,55 @@
   "fim_legal": "2021-03-19",
   "fim": "2018-12",
   "confianca": "media",
-  "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 22/2016); saída: Agência iNFRA 13/01/2020 (vaga aberta desde dez/2018, foi para a Infraero) e 05/2021 (mandato do sucessor começa em 20/03/2021)",
-  "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
-  "verificar": "data exata da renúncia (dez/2018) no DOU; fim_legal inferido do início do mandato do sucessor"
+  "fonte": "Senado, MSF 22/2016 (https://www25.senado.leg.br/web/atividade/materias/-/materia/125187): Plenário 29/03/2016 (49 sim, 7 não), «Publicada no DOU nº 65 (Seção II), de 06/04/16, pág. 00001», «com mandato até 19 de março de 2021». Renúncia: MSF 71/2020 (Tiago Pereira «decorrente do término do mandato de Hélio Paes de Barros Júnior, que renunciou»). Saída em dez/2018 para a Infraero: iNFRA 13/01/2020 (via cadastro) e notícia indexada.",
+  "fonte_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/125187",
+  "verificar": "Data exata da renúncia não encontrada (estimado: dez/2018); fim_legal 19/03/2021 agora tem fonte (antes inferido do sucessor). Posse não encontrada.",
+  "posse": null,
+  "ato_dou": "Nomeação (DOU 06/04/2016, nº 65, Seção 2, p. 1, segundo o Senado)",
+  "ato_dou_url": null,
+  "ato_dou_detalhe": "DOU nº 65 (Seção 2), 06/04/2016, pág. 1: nomeação como Diretor (vaga de Cláudio Passos Simão), mandato até 19/03/2021",
+  "dou_conferido": null,
+  "mandato_anterior": null,
+  "cadastro_anterior": {
+   "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 22/2016); saída: Agência iNFRA 13/01/2020 (vaga aberta desde dez/2018, foi para a Infraero) e 05/2021 (mandato do sucessor começa em 20/03/2021)",
+   "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
+   "verificar": "data exata da renúncia (dez/2018) no DOU; fim_legal inferido do início do mandato do sucessor"
+  }
  },
  {
   "diretor": "Juliano Noman",
   "nome_completo": "Juliano Alcântara Noman",
   "cargo": "Diretor; Diretor-Presidente desde 05/11/2020",
   "situacao": "titular",
-  "senado": "2016-03-29",
-  "nomeacao_dou": "2016-04-06",
+  "senado": "2020-10-20",
+  "nomeacao_dou": "2020-11-05",
   "inicio": "2016-04-06",
   "fim_legal": "2025-03-19",
   "fim": "2023",
   "confianca": "media",
-  "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 21/2016 diretor; MSF 69/2020 presidente, Senado 20/10/2020, DOU 05/11/2020, mandato até 19/03/2025); renúncia em 2023 p/ Secretaria Nacional de Aviação Civil: Agência iNFRA 30/01/2023 e 06/01/2025",
-  "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
-  "verificar": "data exata da exoneração em 2023 (DOU); presidente substituto de 20/03/2020 até a nomeação em 05/11/2020; posse",
-  "nota": "Diretor (cadeira que depois foi de Luiz Ricardo, mandato até 19/03/2021) de 2016 a 11/2020; Diretor-Presidente de 05/11/2020 até a renúncia."
+  "fonte": "Senado, MSF 69/2020 (https://www25.senado.leg.br/web/atividade/materias/-/materia/145155): Plenário 20/10/2020, «Publicada no DOU nº 211 (Seção II), de 05/11/20, pág. 0001 ... com mandato até 19 de março de 2025». MSF 21/2016 (https://www25.senado.leg.br/web/atividade/materias/-/materia/125183): Plenário 29/03/2016, DOU nº 65 06/04/2016 pág. 1. Posse 23/11/2020: ANAC Informa nov/2020 (resultado de busca; PDF atrás de CAPTCHA, não aberto). Saída: MSF 88/2024 e MSF 28/2021 («que renunciou»); iNFRA 30/01/2023 (indicado para a Secretaria de Aviação Civil).",
+  "fonte_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/145155",
+  "verificar": "Data exata da saída/exoneração em 2023 NÃO encontrada (estimado: 2023; notícia diz nomeado para a SAC em abril/2023; última reunião da base com presença dele: 28/03/2023). Ato de exoneração no DOU não localizado. Posse de 23/11/2020 só por resumo de busca da newsletter da ANAC.",
+  "nota": "Diretor (cadeira que depois foi de Luiz Ricardo, mandato até 19/03/2021) de 2016 a 11/2020; Diretor-Presidente de 05/11/2020 até a renúncia.",
+  "posse": "2020-11-23",
+  "ato_dou": "Nomeação como Diretor-Presidente (DOU 05/11/2020, nº 211, Seção 2, p. 1, segundo o Senado); nomeação como Diretor (DOU 06/04/2016, nº 65, Seção 2, p. 1, segundo o Senado)",
+  "ato_dou_url": null,
+  "ato_dou_detalhe": "Como Diretor-Presidente: DOU nº 211 (Seção 2), 05/11/2020, pág. 1 (vaga de José Ricardo Pataro Botelho de Queiroz), mandato até 19/03/2025. Como Diretor: DOU nº 65 (Seção 2), 06/04/2016, pág. 1, mandato até 19/03/2021",
+  "dou_conferido": null,
+  "mandato_anterior": {
+   "cargo": "Diretor",
+   "senado": "2016-03-29",
+   "nomeacao_dou": "2016-04-06",
+   "obs": "Diretor de 2016-04-06 a 2020-11 (Senado 29/03/2016, MSF 21/2016, vaga de Marcelo Pacheco dos Guaranys; mandato até 19/03/2021). Os campos senado/nomeacao_dou/posse/fim_legal desta entrada referem-se ao mandato de Diretor-Presidente; inicio refere-se ao primeiro mandato."
+  },
+  "fim_tipo": "estimado",
+  "cadastro_anterior": {
+   "senado": "2016-03-29",
+   "nomeacao_dou": "2016-04-06",
+   "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 21/2016 diretor; MSF 69/2020 presidente, Senado 20/10/2020, DOU 05/11/2020, mandato até 19/03/2025); renúncia em 2023 p/ Secretaria Nacional de Aviação Civil: Agência iNFRA 30/01/2023 e 06/01/2025",
+   "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
+   "verificar": "data exata da exoneração em 2023 (DOU); presidente substituto de 20/03/2020 até a nomeação em 05/11/2020; posse"
+  }
  },
  {
   "diretor": "Catanant",
@@ -86,10 +158,24 @@
   "fim_legal": "2025-03-19",
   "fim": "2025-03-19",
   "confianca": "alta",
-  "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 66/2020); posse em 23/11/2020 e fim do mandato: buscas web (Folha Vitória; Agência iNFRA 06/01/2025)",
-  "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
-  "verificar": "posse 23/11/2020 só por notícia (mês deduzido); foi diretor substituto de 01/2020 a 10/2020",
-  "nota": "Diretor substituto (lista tríplice) de jan a out/2020, reconduzido ao encargo em 15/07/2020."
+  "fonte": "Senado, MSF 66/2020 (https://www25.senado.leg.br/web/atividade/materias/-/materia/145149): Plenário 20/10/2020 (37 sim, 5 não), «Publicada no DOU nº 208 (Seção II), de 29/10/20, pág. 0001 ... com mandato até 19 de março de 2025». Fim: iNFRA 06/01/2025 (saída «em março de 2025, em fim de mandato») e MSF 37/2025 («término do mandato de Ricardo Bisinotto Catanant»). Posse 23/11/2020: ANAC Informa nov/2020 (resultado de busca; PDF não aberto).",
+  "fonte_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/145149",
+  "verificar": "Posse 23/11/2020 só por resumo de busca da newsletter da ANAC (PDF atrás de CAPTCHA); ato de nomeação no DOU não aberto (dados vêm do informe do Senado).",
+  "nota": "Diretor substituto (lista tríplice) de jan a out/2020, reconduzido ao encargo em 15/07/2020.",
+  "posse": "2020-11-23",
+  "ato_dou": "Nomeação (DOU 29/10/2020, nº 208, Seção 2, p. 1, segundo o Senado)",
+  "ato_dou_url": null,
+  "ato_dou_detalhe": "DOU nº 208 (Seção 2), 29/10/2020, pág. 1: nomeação como Diretor (vaga de Ricardo Sérgio Maia Bezerra), mandato até 19/03/2025",
+  "dou_conferido": null,
+  "mandato_anterior": {
+   "cargo": "Diretor substituto",
+   "obs": "Diretor substituto (lista de substituição, decreto de janeiro/2020) de jan a out/2020; exonerado em 10/07/2020 e reconduzido ao encargo em 15/07/2020 (iNFRA 16/07/2020; atos não abertos)."
+  },
+  "cadastro_anterior": {
+   "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 66/2020); posse em 23/11/2020 e fim do mandato: buscas web (Folha Vitória; Agência iNFRA 06/01/2025)",
+   "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
+   "verificar": "posse 23/11/2020 só por notícia (mês deduzido); foi diretor substituto de 01/2020 a 10/2020"
+  }
  },
  {
   "diretor": "Benevides",
@@ -102,9 +188,20 @@
   "fim_legal": "2024-08-07",
   "fim": "2024-08-07",
   "confianca": "alta",
-  "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 70/2020); posse em 23/11/2020 (notícia; participou por videoconferência); fim 07/08/2024: buscas web e Agência iNFRA 06/01/2025",
-  "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
-  "verificar": "posse só por notícia (mês deduzido)"
+  "fonte": "Senado, MSF 70/2020 (https://www25.senado.leg.br/web/atividade/materias/-/materia/145156): Plenário 20/10/2020, «Publicada no DOU nº 209 (Seção II), de 03/11/20, pág. 0001 ... com mandato até 7 de agosto de 2024». Panrotas 05/11/2020 («Seu mandato se estenderá até 7 de agosto de 2024»). Fim: MSF 89/2024 («término do mandato de Rogério Benevides Carvalho»). Posse 23/11/2020 por videoconferência: ANAC Informa nov/2020 (resultado de busca).",
+  "fonte_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/145156",
+  "verificar": "Posse 23/11/2020 só por resumo de busca da newsletter da ANAC; ato no DOU não aberto.",
+  "posse": "2020-11-23",
+  "ato_dou": "Nomeação (DOU 03/11/2020, nº 209, Seção 2, p. 1, segundo o Senado)",
+  "ato_dou_url": null,
+  "ato_dou_detalhe": "DOU nº 209 (Seção 2), 03/11/2020, pág. 1: nomeação como Diretor (vaga de Ricardo Fenelon das Neves Júnior), mandato até 07/08/2024",
+  "dou_conferido": null,
+  "mandato_anterior": null,
+  "cadastro_anterior": {
+   "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 70/2020); posse em 23/11/2020 (notícia; participou por videoconferência); fim 07/08/2024: buscas web e Agência iNFRA 06/01/2025",
+   "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
+   "verificar": "posse só por notícia (mês deduzido)"
+  }
  },
  {
   "diretor": "Tiago Pereira",
@@ -113,14 +210,32 @@
   "situacao": "titular",
   "senado": "2020-10-20",
   "nomeacao_dou": "2020-11-03",
-  "inicio": "2020-11-03",
+  "inicio": "2021-03-20",
   "fim_legal": "2026-03-19",
   "fim": "2026-02-11",
-  "confianca": "alta",
-  "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 71/2020, vaga de Hélio Paes; mandato 20/03/2021 a 19/03/2026); renúncia/exoneração em 11/02/2026: Agência iNFRA 12/02/2026; presidência interina: Agência iNFRA 06/01/2025",
-  "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
-  "verificar": "posse (início efetivo como titular); rascunho dizia 20/03/2020, que é a data do ciclo, não da nomeação",
-  "nota": "Diretor substituto de 01/2020 a 11/2020. Mandato do ciclo: 20/03/2021 a 19/03/2026."
+  "confianca": "media",
+  "fonte": "Senado, MSF 71/2020 (https://www25.senado.leg.br/web/atividade/materias/-/materia/145157): Plenário 20/10/2020; ementa «no mandato a iniciar em 20 de março de 2021»; «Publicada no DOU nº 209 (Seção II), de 03/11/20, pág. 0001 ... com mandato até 19 de março de 2026». Panrotas 05/11/2020 («Seu novo mandato se inicia em 20 de março de 2021»). Saída: iNFRA 11/02/2026 (https://agenciainfra.com/blog/?p=36425) e 12/02/2026: exonerado em 11/02/2026 após pedido de renúncia; mandato terminaria em 19/03/2026. Presidência interina: iNFRA 06/01/2025.",
+  "fonte_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/145157",
+  "verificar": "CORREÇÃO: o cadastro tinha inicio 2020-11-03 (data da nomeação); o mandato como titular começa em 2021-03-20 (Senado e Panrotas) e não achei data de posse. O texto do Decreto de 10/02/2026 NÃO foi lido (.txt vazio, HTTP 502): a ligação com a exoneração vem da data e da notícia da iNFRA; fim 2026-02-11 é a data de publicação, não confirmei a data de efeito. IRIS diz vaga desde 2026-02-01, sem fonte. Não apurado se atuou como titular ou substituto entre 03/11/2020 e 19/03/2021.",
+  "nota": "Diretor substituto de 01/2020 a 11/2020. Mandato do ciclo: 20/03/2021 a 19/03/2026.",
+  "posse": null,
+  "ato_dou": "Nomeação (DOU 03/11/2020, nº 209, Seção 2, p. 1, segundo o Senado)",
+  "ato_dou_url": null,
+  "ato_dou_detalhe": "DOU nº 209 (Seção 2), 03/11/2020, pág. 1: nomeação como Diretor (vaga de Hélio Paes de Barros Júnior, que renunciou), mandato até 19/03/2026. Saída: exoneração a pedido, Decreto de 10/02/2026 publicado no DOU de 11/02/2026 (por iNFRA; texto não lido)",
+  "ato_dou_saida": "Decreto de 10/02/2026 (DOU 11/02/2026), exoneração a pedido (segundo iNFRA; texto não lido)",
+  "ato_dou_saida_url": "https://www.in.gov.br/web/dou/-/decreto-de-10-de-fevereiro-de-2026-686560074",
+  "dou_conferido": null,
+  "mandato_anterior": {
+   "cargo": "Diretor substituto",
+   "obs": "Diretor substituto (lista de substituição, decreto de janeiro/2020) de jan/2020 a nov/2020; exonerado em 10/07/2020 e reconduzido em 15/07/2020 (iNFRA 16/07/2020)."
+  },
+  "cadastro_anterior": {
+   "inicio": "2020-11-03",
+   "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 71/2020, vaga de Hélio Paes; mandato 20/03/2021 a 19/03/2026); renúncia/exoneração em 11/02/2026: Agência iNFRA 12/02/2026; presidência interina: Agência iNFRA 06/01/2025",
+   "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
+   "confianca": "alta",
+   "verificar": "posse (início efetivo como titular); rascunho dizia 20/03/2020, que é a data do ciclo, não da nomeação"
+  }
  },
  {
   "diretor": "Luiz Ricardo",
@@ -133,9 +248,21 @@
   "fim_legal": "2026-03-19",
   "fim": "2026-03-19",
   "confianca": "alta",
-  "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 28/2021, vaga de Noman); fim: Agência iNFRA 12/02/2026 e 24/04/2026",
-  "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
-  "verificar": "posse"
+  "fonte": "Senado, MSF 28/2021 (https://www25.senado.leg.br/web/atividade/materias/-/materia/149011): Plenário 30/11/2021 (CI 16 a 3, 1 abst.), «Publicada no DOU nº 234 (Seção II), de 14/12/21, págs. 001 ... com mandato até 19 de março de 2026». Fim: iNFRA 23/03/2026 (mandato «encerrou na última quinta-feira (19)») e iNFRA 24/04/2026.",
+  "fonte_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/149011",
+  "verificar": "Posse não encontrada (inicio = data da nomeação no DOU). Ato no DOU não aberto (dados do informe do Senado).",
+  "posse": null,
+  "ato_dou": "Nomeação (DOU 14/12/2021, nº 234, Seção 2, p. 1, segundo o Senado)",
+  "ato_dou_url": null,
+  "ato_dou_detalhe": "DOU nº 234 (Seção 2), 14/12/2021, pág. 1: nomeação como Diretor (vaga de Juliano Alcântara Noman, que renunciou), mandato até 19/03/2026",
+  "dou_conferido": null,
+  "mandato_anterior": null,
+  "alerta_base": "A base de votos lista «Luiz Ricardo» desde 15/05/2018 (88 reuniões até 06/03/2026), antes da nomeação (14/12/2021): provável ambiguidade do alias «Ricardo»; conferir os votos anteriores a 2021-12-14.",
+  "cadastro_anterior": {
+   "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 28/2021, vaga de Noman); fim: Agência iNFRA 12/02/2026 e 24/04/2026",
+   "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
+   "verificar": "posse"
+  }
  },
  {
   "diretor": "Tiago Faierstein",
@@ -148,9 +275,20 @@
   "fim_legal": "2030-03-19",
   "fim": null,
   "confianca": "alta",
-  "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 88/2024; vaga de Noman); posse 17/09/2025 por notícia (quarta-feira, dia deduzido)",
-  "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
-  "verificar": "data da posse (só notícia); ato no DOU não aberto"
+  "fonte": "Texto do ato lido em data/auditoria_mandatos/dou/decretos-de-28-de-agosto-de-2025-651738086.txt (linha 1 de auditoria_mandatos/anac.json). Senado: MSF 88/2024, aprovada no Plenário em 19/08/2025 (48 sim, 2 não; CI no mesmo dia, 20 a 2), DOU nº 164 Seção II 29/08/2025 pág. 2 (data/fontes_senado/2024.json, coletado 04/12/2026). fim_legal: ementa da MSF 88/2024 («mandato a iniciar em 20 de março de 2025») + 5 anos (lista do Senado: mandatos de 5 anos), igual ao IRIS. Posse: iNFRA 18/09/2025 («Tiago Faierstein foi empossado como diretor-presidente», cerimônia na quarta-feira 17).",
+  "fonte_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166751",
+  "verificar": "O decreto não traz posse nem prazo do mandato: posse 17/09/2025 vem de notícia da cerimônia (iNFRA https://agenciainfra.com/blog/recursos-da-anac-e-da-antaq-estao-garantidos-diz-ministro/); o rol de responsáveis da ANAC (PDF atrás de CAPTCHA, só lido por resumo de busca) parece indicar exercício a partir de 29/08/2025. Termo de posse no DOU/ANAC não encontrado.",
+  "posse": "2025-09-17",
+  "ato_dou": "Decretos de 28/08/2025 (DOU 29/08/2025)",
+  "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-28-de-agosto-de-2025-651738086",
+  "ato_dou_detalhe": "DOU nº 164, Seção 2, 29/08/2025, pág. 2 (pág. pelo Senado): nomear Diretor-Presidente, na vaga decorrente do término do mandato de Juliano Alcântara Noman",
+  "dou_conferido": "2026-11-16",
+  "mandato_anterior": null,
+  "cadastro_anterior": {
+   "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 88/2024; vaga de Noman); posse 17/09/2025 por notícia (quarta-feira, dia deduzido)",
+   "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
+   "verificar": "data da posse (só notícia); ato no DOU não aberto"
+  }
  },
  {
   "diretor": "Rui Mesquita",
@@ -163,12 +301,25 @@
   "fim_legal": "2029-08-07",
   "fim": null,
   "confianca": "alta",
-  "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 89/2024; vaga de Benevides)",
-  "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
-  "verificar": "data da posse (só notícia)"
+  "fonte": "Texto do ato lido em data/auditoria_mandatos/dou/decretos-de-28-de-agosto-de-2025-651738086.txt (linha 2 de auditoria_mandatos/anac.json). Senado: MSF 89/2024, Plenário 19/08/2025 (46 sim, 3 não, 1 abst.; CI 22 a 0), DOU nº 164 Seção II 29/08/2025 pág. 2 (data/fontes_senado/2024.json). fim_legal: Benevides tinha «mandato até 7 de agosto de 2024» (DOU 03/11/2020, informe do Senado na MSF 70/2020) + 5 anos = 07/08/2029; igual ao IRIS. Posse: iNFRA 18/09/2025 («Rui Mesquita e Antonio Mathias tomaram posse como diretores»).",
+  "fonte_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166752",
+  "verificar": "O ato não traz o prazo: 07/08/2029 é derivado do ciclo da cadeira (e confere com IRIS e com o rol da ANAC lido por resumo de busca). Posse 17/09/2025 só por notícia (cerimônia). Termo de posse não encontrado.",
+  "posse": "2025-09-17",
+  "ato_dou": "Decretos de 28/08/2025 (DOU 29/08/2025)",
+  "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-28-de-agosto-de-2025-651738086",
+  "ato_dou_detalhe": "DOU nº 164, Seção 2, 29/08/2025, pág. 2 (pág. pelo Senado): nomear Diretor, na vaga decorrente do término do mandato de Rogério Benevides Carvalho",
+  "dou_conferido": "2026-11-16",
+  "mandato_anterior": {
+   "obs": "Indicado antes em 2020 (MSF 103/2020, mandato a iniciar em 20/03/2021, vaga de Noman); retirada pelo autor em 04/02/2021 e nunca nomeado então (indicação ≠ aprovação). Não é mandato exercido."
+  },
+  "cadastro_anterior": {
+   "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 89/2024; vaga de Benevides)",
+   "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
+   "verificar": "data da posse (só notícia)"
+  }
  },
  {
-  "diretor": "Antonio Mathias",
+  "diretor": "Antonio Moreira",
   "nome_completo": "Antonio Mathias Nogueira Moreira",
   "cargo": "Diretor",
   "situacao": "titular",
@@ -178,13 +329,26 @@
   "fim_legal": "2030-03-19",
   "fim": null,
   "confianca": "alta",
-  "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 37/2025; vaga de Catanant)",
-  "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
-  "verificar": "data da posse (só notícia)"
+  "fonte": "Texto do ato lido em data/auditoria_mandatos/dou/decretos-de-28-de-agosto-de-2025-651738086.txt (linha 3 de auditoria_mandatos/anac.json). Senado: MSF 37/2025 (apresentada em 02/06/2025), Plenário 19/08/2025 (28 sim, 23 não; CI 16 a 6), DOU nº 164 Seção II 29/08/2025 pág. 2 (data/fontes_senado/2025.json). fim_legal: Catanant tinha «mandato até 19 de março de 2025» (DOU 29/10/2020, MSF 66/2020) + 5 anos = 19/03/2030; igual ao IRIS. Posse: iNFRA 18/09/2025.",
+  "fonte_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/169593",
+  "verificar": "NOME CURTO: os votos (data/anac/analise) e config_agencia.json usam «Antonio Moreira»; o cadastro antigo usava «Antonio Mathias» (renomeado nesta aplicação para o join funcionar). O ato não traz posse nem prazo. Posse 17/09/2025 só por notícia; o rol da ANAC (lido por resumo de busca) parece registrar exercício em 01/09/2025, divergente, não conferido.",
+  "posse": "2025-09-17",
+  "ato_dou": "Decretos de 28/08/2025 (DOU 29/08/2025)",
+  "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-28-de-agosto-de-2025-651738086",
+  "ato_dou_detalhe": "DOU nº 164, Seção 2, 29/08/2025, pág. 2 (pág. pelo Senado): nomear Diretor, na vaga decorrente do término do mandato de Ricardo Bisinotto Catanant",
+  "dou_conferido": "2026-11-16",
+  "mandato_anterior": null,
+  "nome_alternativo": "Antonio Mathias",
+  "cadastro_anterior": {
+   "diretor": "Antonio Mathias",
+   "fonte": "Lista «Últimas indicações aprovadas» e histórico do Senado (Secretaria-Geral da Mesa, atualizada 02/02/2026) (MSF 37/2025; vaga de Catanant)",
+   "fonte_url": "https://www25.senado.leg.br/documents/12427/30035/Ag%C3%AAncia%20Nacional%20de%20Avia%C3%A7%C3%A3o%20Civil%20(Anac)/c6ae28b1-2749-4c1e-8636-a6a1940f38ae",
+   "verificar": "data da posse (só notícia)"
+  }
  },
  {
   "diretor": "Rafael Botelho de Faria",
-  "nome_completo": "Rafael Botelho de Faria",
+  "nome_completo": "Rafael José Botelho Faria",
   "cargo": "Diretor substituto",
   "situacao": "substituto",
   "senado": null,
@@ -193,9 +357,22 @@
   "fim_legal": null,
   "fim": "2020",
   "confianca": "baixa",
-  "fonte": "Agência iNFRA 16/07/2020 (lista tríplice, escolhido em 09/01/2020; exonerado em 10/07 e reconduzido em 15/07/2020)",
+  "fonte": "iNFRA 13/02/2020 (https://agenciainfra.com/blog/conheca-os-substitutos-que-vao-compor-as-diretorias-vagas-das-agencias-de-transportes/): 3º substituto da lista, grafado «Rafael José Botelho Faria». iNFRA 16/07/2020 (https://agenciainfra.com/blog/?p=5382): exonerados em 10/07 e reconduzidos em 15/07/2020, cada um em cadeira diferente da anterior.",
   "fonte_url": "https://agenciainfra.com/blog/?p=5382",
-  "verificar": "datas de início e fim; cadeira em cada período"
+  "verificar": "inicio 2020-01-09 é a data do decreto da lista, não do exercício. Datas de início/fim do exercício e a cadeira em cada período não encontradas. Grafia do nome varia entre as matérias (Rafael José Botelho Faria × Rafael Botelho de Faria). Não é titular (substituto ≠ titular).",
+  "posse": null,
+  "ato_dou": "Decreto de 09/01/2020 (lista de substituição, segundo iNFRA)",
+  "ato_dou_url": null,
+  "ato_dou_detalhe": "Decreto de 09/01/2020 (lista de substituição, 3º substituto, segundo iNFRA 13/01/2020 e 13/02/2020); exoneração em 10/07/2020 e reconvocação em 15/07/2020 por portarias (iNFRA 16/07/2020); atos não abertos",
+  "dou_conferido": null,
+  "mandato_anterior": null,
+  "nome_alternativo": "Rafael Botelho de Faria",
+  "alerta_base": "A base de votos registra «Rafael Botelho de Faria» em 3 reuniões entre 31/03/2020 e 20/04/2021 (e «Rafael Botelho» em 04/08/2020), depois do fim 2020 do cadastro; datas de exercício a rever.",
+  "cadastro_anterior": {
+   "nome_completo": "Rafael Botelho de Faria",
+   "fonte": "Agência iNFRA 16/07/2020 (lista tríplice, escolhido em 09/01/2020; exonerado em 10/07 e reconduzido em 15/07/2020)",
+   "verificar": "datas de início e fim; cadeira em cada período"
+  }
  },
  {
   "diretor": "Mariana Altoé",
@@ -206,17 +383,43 @@
   "nomeacao_dou": null,
   "inicio": "2024-08",
   "fim_legal": null,
-  "fim": "2025-02",
+  "fim": "2026-04-24",
   "confianca": "media",
-  "fonte": "Agência iNFRA 12/02/2026 e bio ANAC (substituta de Benevides de 08/2024 a 02/2025; de novo 12/02/2026 na vaga de Tiago Pereira)",
+  "fonte": "iNFRA 12/02/2026 (https://agenciainfra.com/blog/mariana-altoe-e-convocada-para-substituir-tiago-pereira-na-anac/): Portaria de Pessoal nº 95 de 11/02/2026, DOU de 12/02/2026, 180 dias; primeira da lista de substituição; já compôs a diretoria entre agosto/2024 e fevereiro/2025. iNFRA 24/04/2026: lista de substituição (decreto de 23/04/2024) perdeu validade e Ianelli passou a ocupar a cadeira de Pereira.",
   "fonte_url": "https://agenciainfra.com/blog/mariana-altoe-e-convocada-para-substituir-tiago-pereira-na-anac/",
-  "verificar": "datas exatas dos dois períodos (DOU); o 2º período (a partir de 12/02/2026) acabou com a convocação de Ianelli em 24/04/2026",
-  "nota": "Segundo período: 2026-02-12 a ~2026-04-24."
+  "verificar": "Fim do 2º período: estimado 2026-04-24 (inferido porque a convocação de Ianelli para a mesma cadeira saiu no DOU de 24/04/2026); ato de dispensa não encontrado. Texto da Portaria nº 95 não lido. Datas do 1º período só por mês. Não é titular. Convenção: inicio/fim cobrem do 1º ao último período; os dois períodos estão em `periodos`.",
+  "nota": "Segundo período: 2026-02-12 a ~2026-04-24.",
+  "posse": null,
+  "fim_tipo": "estimado",
+  "ato_dou": "Portaria de Pessoal nº 95, de 11/02/2026 (DOU 12/02/2026)",
+  "ato_dou_url": null,
+  "ato_dou_detalhe": "2º período: convoca como Diretora substituta (cadeira de Tiago Sousa Pereira), 180 dias ou até a nomeação de novo diretor. O 1º período (ago/2024 a fev/2025, cadeira de Rogério Benevides) não teve ato localizado.",
+  "dou_conferido": null,
+  "periodos": [
+   {
+    "de": "2024-08",
+    "ate": "2025-02",
+    "tipo": "Diretora substituta (1º período, cadeira de Rogério Benevides; só mês/ano conhecido)"
+   },
+   {
+    "de": "2026-02-12",
+    "ate": "2026-04-24",
+    "tipo": "Diretora substituta (2º período, cadeira de Tiago Pereira; Portaria nº 95, DOU 12/02/2026; fim estimado pela convocação de Ianelli em 24/04/2026)"
+   }
+  ],
+  "mandato_anterior": {
+   "obs": "1º período: agosto/2024 a fevereiro/2025 como substituta na cadeira de Rogério Benevides (datas exatas e atos não encontrados); em 04/02/2025 Adriano Miranda passou a substituto nessa cadeira."
+  },
+  "cadastro_anterior": {
+   "fim": "2025-02",
+   "fonte": "Agência iNFRA 12/02/2026 e bio ANAC (substituta de Benevides de 08/2024 a 02/2025; de novo 12/02/2026 na vaga de Tiago Pereira)",
+   "verificar": "datas exatas dos dois períodos (DOU); o 2º período (a partir de 12/02/2026) acabou com a convocação de Ianelli em 24/04/2026"
+  }
  },
  {
   "diretor": "Adriano Miranda",
   "nome_completo": "Adriano Pinto de Miranda",
-  "cargo": "Diretor substituto; Diretor-Presidente substituto de 30/06/2025 até a posse de Faierstein",
+  "cargo": "Diretor substituto (desde 04/02/2025, cadeira de Benevides); Diretor-Presidente substituto desde 30/06/2025",
   "situacao": "substituto",
   "senado": null,
   "nomeacao_dou": null,
@@ -224,9 +427,21 @@
   "fim_legal": null,
   "fim": "2025-09-17",
   "confianca": "media",
-  "fonte": "Agência iNFRA 30/06/2025 (convocado em 30/06/2025; diretor substituto desde 04/02/2025 na vaga de Benevides)",
+  "fonte": "iNFRA 30/06/2025 (https://agenciainfra.com/blog/adriano-miranda-e-convocado-para-o-cargo-de-diretor-presidente-substituto-da-anac/): diretor substituto desde 4 de fevereiro na vaga aberta com o fim do mandato de Rogério Benevides; convocado DP substituto no DOU de 30/06/2025, sucedendo Roberto Honorato (180 dias).",
   "fonte_url": "https://agenciainfra.com/blog/adriano-miranda-e-convocado-para-o-cargo-de-diretor-presidente-substituto-da-anac/",
-  "verificar": "data de saída (inferida da posse de Faierstein)"
+  "verificar": "Fim estimado em 2025-09-17 (posse de Faierstein; valor do cadastro mantido): a convocação vale «até a nomeação de novo DP» (decreto de 28/08/2025, DOU 29/08/2025); data de dispensa não encontrada. Não é titular.",
+  "posse": null,
+  "fim_tipo": "estimado",
+  "ato_dou": "Portaria de Pessoal nº 350, de 27/06/2025 (DOU 30/06/2025)",
+  "ato_dou_url": null,
+  "ato_dou_detalhe": "Convoca como Diretor-Presidente substituto, 180 dias ou até a nomeação de novo Diretor-Presidente (número vem do endereço do link na matéria da iNFRA; texto não lido)",
+  "dou_conferido": null,
+  "mandato_anterior": null,
+  "cadastro_anterior": {
+   "cargo": "Diretor substituto; Diretor-Presidente substituto de 30/06/2025 até a posse de Faierstein",
+   "fonte": "Agência iNFRA 30/06/2025 (convocado em 30/06/2025; diretor substituto desde 04/02/2025 na vaga de Benevides)",
+   "verificar": "data de saída (inferida da posse de Faierstein)"
+  }
  },
  {
   "diretor": "Roberto Honorato",
@@ -239,9 +454,34 @@
   "fim_legal": null,
   "fim": null,
   "confianca": "media",
-  "fonte": "Agência iNFRA 06/01/2025 (presidente substituto a partir de 01/01/2025, 180 dias) e 24/04/2026 (diretor substituto na vaga de Luiz Ricardo, convocado em 03/2026 e de novo em 24/04/2026)",
-  "fonte_url": "https://agenciainfra.com/blog/anac-convoca-substitutos-apos-lista-triplice-perder-validade/",
-  "verificar": "situação após os 180 dias da convocação de 24/04/2026 (~21/10/2026); fim do 1º período em 29/06/2025"
+  "fonte": "iNFRA 23/03/2026 (https://agenciainfra.com/blog/roberto-honorato-e-convocado-para-cargo-de-diretor-substituto-da-anac/): convocação publicada no DOU de segunda-feira 23/03/2026, 180 dias ou até novo titular, cadeira de Luiz Ricardo (mandato encerrado em 19/03/2026); o número/data da portaria vêm do endereço do link da matéria e do IRIS. iNFRA 24/04/2026: reconvocado no DOU de 24/04/2026 após a lista de substituição (decreto de 23/04/2024, validade de 2 anos) perder validade. iNFRA 06/01/2025: DP substituto a partir de 01/01/2025, 180 dias (DOU 02/01/2025).",
+  "fonte_url": "https://agenciainfra.com/blog/roberto-honorato-e-convocado-para-cargo-de-diretor-substituto-da-anac/",
+  "verificar": "Texto da Portaria nº 190 NÃO lido (.txt vazio; HTTP 502; in.gov.br bloqueado da nuvem): confirmação só por notícia. Número da portaria de 24/04/2026 não localizado. 180 dias da convocação de 24/04/2026 vencem ~21/10/2026: não achei ato de prorrogação, nova convocação nem decreto de nova lista de substituição. Início efetivo (exercício) não confirmado; inicio 2025-01-01 refere-se ao 1º período (iNFRA diz «a partir de 1º de janeiro»; outro resultado de busca diz «desde 2 de janeiro»).",
+  "posse": null,
+  "ato_dou": "Portaria de Pessoal nº 190, de 19/03/2026 (DOU 23/03/2026)",
+  "ato_dou_url": "https://www.in.gov.br/web/dou/-/portaria-de-pessoal-n-190-de-19-de-marco-de-2026-694504360",
+  "ato_dou_detalhe": "Convoca como Diretor substituto, cadeira de Luiz Ricardo de Souza Nascimento, 180 dias ou até novo titular; reconvocado no DOU de 24/04/2026 (portaria sem número localizado). Antes: convocação no DOU de 02/01/2025 como Diretor-Presidente substituto.",
+  "dou_conferido": null,
+  "periodos": [
+   {
+    "de": "2025-01-01",
+    "ate": "2025-06-29",
+    "tipo": "Diretor-Presidente substituto (1º período; fim = véspera da convocação de Adriano Miranda, 30/06/2025)"
+   },
+   {
+    "de": "2026-03-23",
+    "ate": null,
+    "tipo": "Diretor substituto, cadeira de Luiz Ricardo (Portaria nº 190, DOU 23/03/2026; reconvocado no DOU de 24/04/2026)"
+   }
+  ],
+  "mandato_anterior": {
+   "obs": "Períodos documentados: (1) Diretor-Presidente substituto de 2025-01-01 a ~2025-06-29 (180 dias; sucedido por Adriano Miranda em 30/06/2025); (2) Diretor substituto na cadeira de Luiz Ricardo desde a Portaria nº 190 (19/03/2026, DOU 23/03/2026). Entre 30/06/2025 e 19/03/2026: não apurado."
+  },
+  "cadastro_anterior": {
+   "fonte": "Agência iNFRA 06/01/2025 (presidente substituto a partir de 01/01/2025, 180 dias) e 24/04/2026 (diretor substituto na vaga de Luiz Ricardo, convocado em 03/2026 e de novo em 24/04/2026)",
+   "fonte_url": "https://agenciainfra.com/blog/anac-convoca-substitutos-apos-lista-triplice-perder-validade/",
+   "verificar": "situação após os 180 dias da convocação de 24/04/2026 (~21/10/2026); fim do 1º período em 29/06/2025"
+  }
  },
  {
   "diretor": "Cláudio Ianelli",
@@ -254,8 +494,28 @@
   "fim_legal": null,
   "fim": null,
   "confianca": "media",
-  "fonte": "Agência iNFRA 24/04/2026 (convocado no DOU de 24/04/2026 para a cadeira de Tiago Pereira, 180 dias)",
+  "fonte": "Portaria de Pessoal nº 852/2026 lida em data/auditoria_mandatos/dou/portaria-de-pessoal-n-852-de-19-de-outubro-de-2026-739760543.txt (assinada por Tiago Chagas Faierstein; substituição temporária da presidência, não é nomeação). Convocação: iNFRA 24/04/2026 (https://agenciainfra.com/blog/anac-convoca-substitutos-apos-lista-triplice-perder-validade/): superintendente de Inteligência e Ação Fiscal, ocupa a cadeira de Tiago Sousa Pereira.",
   "fonte_url": "https://agenciainfra.com/blog/anac-convoca-substitutos-apos-lista-triplice-perder-validade/",
-  "verificar": "situação após ~21/10/2026; se houve nova indicação ao Senado"
+  "verificar": "O «Decreto de 10/02/2026» da linha 5 do IRIS NÃO designa Ianelli: é a exoneração de Tiago Pereira (iNFRA 11/02/2026; texto não lido). A convocação de Ianelli é a do DOU de 24/04/2026, cujo ato não foi aberto. A Portaria 852 prova só que ele era diretor em 22/10/2026 e continuaria em 08–23/11/2026; os 180 dias de 24/04 vencem ~21/10/2026 e não achei prorrogação/nova convocação. Início efetivo (exercício) não confirmado.",
+  "posse": null,
+  "ato_dou": null,
+  "ato_dou_url": null,
+  "ato_status": "nao_localizado",
+  "fonte_alternativa": {
+   "descricao": "Agência iNFRA 24/04/2026: convocado como Diretor substituto (cadeira de Tiago Sousa Pereira), 180 dias ou até novo titular, no DOU de 24/04/2026; portaria sem número localizado (texto não lido)",
+   "url": "https://agenciainfra.com/blog/anac-convoca-substitutos-apos-lista-triplice-perder-validade/"
+  },
+  "ato_complementar": {
+   "ato": "Portaria de Pessoal nº 852, de 19/10/2026 (DOU 22/10/2026, Seção 2)",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-de-pessoal-n-852-de-19-de-outubro-de-2026-739760543",
+   "conferido": "2026-11-17",
+   "obs": "Texto lido (data/auditoria_mandatos/dou/portaria-de-pessoal-n-852-de-19-de-outubro-de-2026-739760543.txt, assinada por Tiago Chagas Faierstein): designa o «Diretor Claudio Beschizza Ianelli» para assumir a presidência de 8 a 23/11/2026 em virtude do afastamento do Diretor-Presidente. É substituição temporária, não nomeação; prova só que ele era diretor em 22/10/2026. Não é o ato que o convocou como Diretor substituto."
+  },
+  "dou_conferido": null,
+  "mandato_anterior": null,
+  "cadastro_anterior": {
+   "fonte": "Agência iNFRA 24/04/2026 (convocado no DOU de 24/04/2026 para a cadeira de Tiago Pereira, 180 dias)",
+   "verificar": "situação após ~21/10/2026; se houve nova indicação ao Senado"
+  }
  }
 ]

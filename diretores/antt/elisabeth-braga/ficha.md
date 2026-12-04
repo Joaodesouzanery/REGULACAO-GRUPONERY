@@ -6,8 +6,12 @@
 | Agência | ANTT |
 | Cargo | Diretora (até 18/02/2020) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2020-02-18) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2020-02-18)\* |
 | Votos na base | 552 (2019-03-12 a 2020-02-18) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -19,8 +23,10 @@ Economista (CEUB), especialista em finanças públicas; diretora da ANTT de 2016
 - Situação: titular
 - Fim: 2020-02-18
 - Fim legal: 2020-02-18
+- Fim legal (tipo): estimado
 - Confiança: media
 - Confirmado: nao
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): Nomeada ago/2016; Alexandre Porto ocupou a vaga do término do mandato dela.
 - Nota (verificar): DOU
 
@@ -40,7 +46,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antt/diretores/elisabeth-braga/](../../../agencias/antt/diretores/elisabeth-braga/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antt/diretores/elisabeth-braga/](../../../agencias/antt/diretores/elisabeth-braga/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antt/](../../../agencias/antt/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

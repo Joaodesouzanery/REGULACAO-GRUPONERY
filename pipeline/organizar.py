@@ -70,7 +70,7 @@ for (dn,) in c.execute("select diretor from votos group by 1 order by count(*) d
             h = [int(x) for x in (r[7] or "0:0:0").split(":")][-3:]; s = sum(a * b for a, b in zip(reversed(h), (1, 60, 3600)))
             w.writerow([*list(r)[:10], f"https://www.youtube.com/watch?v={r[10]}&t={s}s"])
     open(f"{p}/mandato.md", "w").write(L.mandato_md(dn, mand))
-    open(f"{p}/falas_audiencias.md", "w").write(L.falas_do_diretor(c, dn))
+    open(f"{p}/falas_audiencias.md", "w").write(L.falas_do_diretor(c, dn) or L.FALAS_VAZIAS)
 open(f"{R}/README.md", "w").write(f"""# {ag.upper()} — dados organizados
 
 Gerado por `pipeline/organizar.py` a partir de `data/` (fonte de trabalho). Não edite aqui: rode `python3 pipeline/05_indexar.py && python3 pipeline/organizar.py {ag}`.

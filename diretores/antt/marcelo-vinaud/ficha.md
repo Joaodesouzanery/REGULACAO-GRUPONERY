@@ -4,10 +4,16 @@
 |---|---|
 | Nome completo | Marcelo Vinaud Prado |
 | Agência | ANTT |
-| Cargo | Diretor (até fev/2021) |
+| Cargo | perfil: Diretor (até fev/2021) · mandatos.json: Diretor-Geral (divergem; conferir) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2021-02-18) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2021-02-18; saída real ~2021-04-20 (último voto 2021-04-20); voto posterior ao fim registrado; conferir)\* |
 | Votos na base | 844 (2019-03-12 a 2021-04-20) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
+
+> Cargo diverge: perfil «Diretor (até fev/2021)» × mandatos.json «Diretor-Geral».
 
 ## Minibio
 
@@ -20,8 +26,10 @@ Servidor de carreira da ANTT desde 2005; diretor de 2015 a 2021, inclusive como 
 - Nomeação (DOU): 2017-04-20
 - Fim: 2021-02-18
 - Fim legal: 2021-02-18
+- Fim legal (tipo): estimado
 - Confiança: media
 - Confirmado: nao
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): Recondução DOU 20/04/2017 (resumo de busca); fim inferido pela vaga de Guilherme Sampaio (até 18/02/2026).
 - Nota (verificar): DOU
 
@@ -41,7 +49,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antt/diretores/marcelo-vinaud/](../../../agencias/antt/diretores/marcelo-vinaud/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antt/diretores/marcelo-vinaud/](../../../agencias/antt/diretores/marcelo-vinaud/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antt/](../../../agencias/antt/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

@@ -6,9 +6,13 @@
 | Agência | ANTAQ |
 | Cargo | Diretora substituta (fev–ago/2026); superintendente de ESG e Inovação |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2026-08) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2026-08)\* |
 | Votos na base | 133 (2026-03-24 a 2026-08-21) |
 | Formação | Psicologia (UniCEUB); mestrado em Gestão Social e Trabalho (UnB); doutorado em Administração (UnB) e em Ciência da Gestão (Aix-Marseille III) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -23,6 +27,7 @@ Superintendente de ESG e Inovação da ANTAQ; diretora substituta de fev a ago/2
 - Fim: 2026-08
 - Confiança: media
 - Confirmado: parcial
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): 1ª da lista de substitutos (decreto de 30/01/2025, DOU 31/01/2025). Convocada para a vaga de Flávia Takafashi (convocação publicada 19/02/2026, até 6 meses). Superintendente de ESG e Inovação. Presente como 'Diretora-Substituta' na ROD 615 (03–05/08/2026). Substituída por Florambel em 18/08/2026.
 - Nota (verificar): ato de convocação (DOU 19/02/2026) e data exata de saída
 
@@ -44,7 +49,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antaq/diretores/cristina-castro/](../../../agencias/antaq/diretores/cristina-castro/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antaq/diretores/cristina-castro/](../../../agencias/antaq/diretores/cristina-castro/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antaq/](../../../agencias/antaq/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

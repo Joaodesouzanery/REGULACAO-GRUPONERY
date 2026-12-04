@@ -8,9 +8,11 @@
 | Agência | ANEEL |
 | Cargo | Diretor (2022–2026) |
 | Status no perfil | ex-dirigente (saída 2026-08-13) |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2026-08-13) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2026-08-13) |
 | Votos na base | 1198 (2022-08-16 a 2026-08-11) |
 | Unidade | GAB-III |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 
 ## Minibio
 
@@ -41,7 +43,9 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - <https://www.flickr.com/photos/aneelgovbr/54306784799/>
 - Verificado em 2026-11-15 · confiança media
 
-Foto: https://www.flickr.com/photos/aneelgovbr/54306784799/ · Flickr oficial ANEEL (aneelgovbr), todos os direitos reservados; uso institucional com crédito Michel Jesus/ANEEL
+## Foto
+
+- foto: https://www.flickr.com/photos/aneelgovbr/54306784799/ · Flickr oficial ANEEL (aneelgovbr), todos os direitos reservados; uso institucional com crédito Michel Jesus/ANEEL
 
 ## Nesta pasta
 
@@ -52,7 +56,7 @@ Foto: https://www.flickr.com/photos/aneelgovbr/54306784799/ · Flickr oficial AN
 
 ## Na pasta da agência
 
-- [agencias/aneel/diretores/fernando-mosna/](../../../agencias/aneel/diretores/fernando-mosna/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/aneel/diretores/fernando-mosna/](../../../agencias/aneel/diretores/fernando-mosna/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/aneel/](../../../agencias/aneel/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

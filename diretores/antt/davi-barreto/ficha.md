@@ -6,8 +6,12 @@
 | Agência | ANTT |
 | Cargo | Diretor (até 18/02/2023) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2023-02-16) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2023-02-16; fim legal 2023-02-18)\* |
 | Votos na base | 1032 (2019-07-09 a 2023-02-16) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -22,8 +26,10 @@ Engenheiro (ITA), mestre em Regulação (UnB); ex-auditor do TCU e conselheiro-s
 - Fim: 2023-02-16
 - Fim (nota): estimado: última reunião em 16/02/2023; cadeira ocupada por Lucas Asfor
 - Fim legal: 2023-02-18
+- Fim legal (tipo): legal
 - Confiança: media
 - Confirmado: nao
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): Mandato até 18/02/2023; indicação a DG (2020) retirada em 2021.
 - Nota (verificar): DOU
 
@@ -43,7 +49,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antt/diretores/davi-barreto/](../../../agencias/antt/diretores/davi-barreto/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antt/diretores/davi-barreto/](../../../agencias/antt/diretores/davi-barreto/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antt/](../../../agencias/antt/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

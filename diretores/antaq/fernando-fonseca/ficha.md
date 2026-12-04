@@ -6,8 +6,12 @@
 | Agência | ANTAQ |
 | Cargo | Diretor (2014–2017) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2017-02-18) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2017-02-18; saída real ~2018-10-10 (último voto 2018-10-10); voto posterior ao fim registrado; conferir)\* |
 | Votos na base | 766 (2015-01-28 a 2018-10-10) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -24,6 +28,7 @@ Diretor da ANTAQ de 2014 a 2017 (MSF 19/2014), após atuar como diretor interino
 - Fim legal: 2017-02-18
 - Confiança: alta
 - Confirmado: sim
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): Antes: diretor interino 12/12/2012–04/05/2014. Vaga dele preenchida por Francisval (05/05/2017).
 - Nota (verificar): DOU (posse)
 
@@ -43,7 +48,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antaq/diretores/fernando-fonseca/](../../../agencias/antaq/diretores/fernando-fonseca/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antaq/diretores/fernando-fonseca/](../../../agencias/antaq/diretores/fernando-fonseca/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antaq/](../../../agencias/antaq/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

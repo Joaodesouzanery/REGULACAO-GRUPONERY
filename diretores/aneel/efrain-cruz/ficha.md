@@ -6,10 +6,12 @@
 | Agência | ANEEL |
 | Cargo | Diretor |
 | Status no perfil | sem perfil canônico |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2022-08) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim registrado 2022-08; saída real ~2022-11-29 (último voto 2022-11-29); voto posterior ao fim registrado; conferir)\* |
 | Votos na base | 1415 (2018-10-16 a 2022-11-29) |
 
-> Sem perfil canônico; ver `pesquisador-dirigentes` (skill `perfis-dirigentes`).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Sem perfil canônico: lacuna de dados (perfil ainda não levantado); o mandato vem de `mandatos.json`. Ver `pesquisador-dirigentes` (skill `perfis-dirigentes`).
 
 ## Mandato (mandatos.json)
 
@@ -18,6 +20,7 @@
 - Início: 2018-08
 - Fim: 2022-08
 - Confiança: media
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 
 Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
 
@@ -27,5 +30,10 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - [votos.csv](votos.csv): todos os votos com link do vídeo no minuto
 - [falas.md](falas.md): falas em audiências, participativas e workshops
 - [mandato.md](mandato.md): registro de mandato
+
+## Na pasta da agência
+
+- `agencias/aneel/diretores/` ainda não gerada para esta pessoa (rode `organizar.py aneel` e depois `diretores_pasta.py aneel --corrigir-agencias`)
+- [agencias/aneel/](../../../agencias/aneel/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

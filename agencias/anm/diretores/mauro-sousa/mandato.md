@@ -20,7 +20,6 @@
  "obs_pesquisa": "busca recondução (out/2026)",
  "fonte": "pesquisa web 07/11/2026 (Senado, Agência iNFRA, imprensa)",
  "verificar": "DOU (posse, fim)",
- "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026",
  "ato_dou": "Nomeação: decreto de 25 de abril de 2022 (DOU)",
  "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-25-de-abril-de-2022-394848048",
  "dou_conferido": "2026-11-29",

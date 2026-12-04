@@ -6,12 +6,16 @@
 | Agência | ANTT |
 | Cargo | Diretor (até 18/02/2025) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-02-13) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-02-13; fim legal 2025-02-18)\* |
 | Votos na base | 619 (2022-04-28 a 2025-02-13) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
-Diretor da ANTT de 2022 a fev/2025, na vaga aberta pela renúncia de Alexandre Porto (MSF 24/2022).
+Diretor da ANTT de 2022 a fev/2025, na vaga aberta (MSF 24/2022).
 
 ## Mandato (mandatos.json)
 
@@ -24,9 +28,11 @@ Diretor da ANTT de 2022 a fev/2025, na vaga aberta pela renúncia de Alexandre P
 - Fim: 2025-02-13
 - Fim (nota): estimado: último voto em 13/02/2025; Agência iNFRA: mandato terminou em fev/2025 (vaga ocupada depois por Alex Azevedo)
 - Fim legal: 2025-02-18
+- Fim legal (tipo): legal
 - Confiança: media
 - Confirmado: parcial (Senado+DOU por notícias; posse não confirmada)
-- Nota (obs_pesquisa): MSF 24/2022; vaga da renúncia de Alexandre Porto.
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
+- Nota (obs_pesquisa): MSF 24/2022.
 - Nota (verificar): DOU
 
 Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
@@ -45,7 +51,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antt/diretores/luciano-lourenco/](../../../agencias/antt/diretores/luciano-lourenco/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antt/diretores/luciano-lourenco/](../../../agencias/antt/diretores/luciano-lourenco/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antt/](../../../agencias/antt/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

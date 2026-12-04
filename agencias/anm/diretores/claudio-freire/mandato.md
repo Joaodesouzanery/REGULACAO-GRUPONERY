@@ -18,8 +18,7 @@
  ],
  "obs_pesquisa": "previsto para vaga de Tasso/Roger",
  "fonte": "pesquisa web 07/11/2026 (Senado, Agência iNFRA, imprensa)",
- "verificar": "DOU (posse, fim)",
- "obs_iris": "o IRIS (10/11/2026) traz Luiz Paniago Neves como substituto na vaga de Roger Cabral; Cláudio Freire não aparece. Data de fim = data do IRIS; conferir no DOU"
+ "verificar": "DOU (posse, fim)"
 }
 
 Associação ao mandatos.json: igualdade do campo diretor

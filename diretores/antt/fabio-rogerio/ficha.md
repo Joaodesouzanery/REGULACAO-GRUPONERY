@@ -6,8 +6,12 @@
 | Agência | ANTT |
 | Cargo | Diretor (2021–2022/23) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2023-01) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2023-01; fim legal 2022-02-18)\* |
 | Votos na base | 88 (2021-08-03 a 2021-12-22) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -22,8 +26,10 @@ Advogado (UniCEUB, MBA FGV), ex-tenente do Exército; servidor da ANTT desde 200
 - Início: 2021-08
 - Fim: 2023-01
 - Fim legal: 2022-02-18
+- Fim legal (tipo): legal
 - Confiança: media
 - Confirmado: nao
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): Completou o mandato de Weber Ciloni; saída efetiva não confirmada (votos até jan/2023).
 - Nota (verificar): DOU
 
@@ -43,7 +49,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antt/diretores/fabio-rogerio/](../../../agencias/antt/diretores/fabio-rogerio/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antt/diretores/fabio-rogerio/](../../../agencias/antt/diretores/fabio-rogerio/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antt/](../../../agencias/antt/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

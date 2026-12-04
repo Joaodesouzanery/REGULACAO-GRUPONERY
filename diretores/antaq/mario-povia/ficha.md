@@ -6,8 +6,12 @@
 | Agência | ANTAQ |
 | Cargo | Diretor-Geral (até fev/2020) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2020-02-18) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2020-02-18; saída real ~2020-03-06 (último voto 2020-03-06); voto posterior ao fim registrado; conferir)\* |
 | Votos na base | 2471 (2015-01-28 a 2020-03-06) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -26,6 +30,7 @@ Ex-diretor-geral da ANTAQ (2014–16; 2018–20) e ex-superintendente de Portos;
 - Fim legal: 2016-02-18
 - Confiança: alta
 - Confirmado: sim
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): 1º mandato como DG (Lei 10.233: 4 anos, fim fixo em 18/fev). Fora do período só no início; ativo em 2015. Antes: diretor interino 12/12/2012–05/05/2014 (ANTAQ).
 - Nota (verificar): DOU 05/05/2014 (posse)
 
@@ -40,6 +45,7 @@ Ex-diretor-geral da ANTAQ (2014–16; 2018–20) e ex-superintendente de Portos;
 - Fim legal: 2020-02-18
 - Confiança: alta
 - Confirmado: sim
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): Recondução. O Senado lista como 'Diretor-Geral (recondução)', mas a ANTAQ registra mandato de Diretor 07/07/2016–18/02/2020 e de Diretor-Geral 25/04/2018–18/02/2020 (DG 2016–2018 foi Tokarski). Vaga de 18/02 a 07/07/2016 sem titular.
 - Nota (verificar): quem presidiu de 19/02 a 06/07/2016; ato de designação como DG em abr/2018
 
@@ -59,7 +65,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antaq/diretores/mario-povia/](../../../agencias/antaq/diretores/mario-povia/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antaq/diretores/mario-povia/](../../../agencias/antaq/diretores/mario-povia/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antaq/](../../../agencias/antaq/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

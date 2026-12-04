@@ -6,10 +6,12 @@
 | Agência | ANP |
 | Cargo | Diretor substituto |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício · substituto |
+| Situação (calculada de mandatos.json) | em exercício (substituto; sem data de fim registrada)\* |
 | Votos na base | 34 (2026-10-29 a 2026-11-27) |
 | Formação | Engenharia Mecatrônica (Escola Politécnica da USP); especialização em Segurança de Processos Industriais (PUC-Rio) |
 | Unidade | Diretoria II (DIR 2) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
 
 ## Minibio
 
@@ -45,5 +47,10 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - [votos.csv](votos.csv): todos os votos com link do vídeo no minuto
 - [falas.md](falas.md): falas em audiências, participativas e workshops
 - [mandato.md](mandato.md): registro de mandato
+
+## Na pasta da agência
+
+- `agencias/anp/diretores/` ainda não gerada para esta pessoa (rode `organizar.py anp` e depois `diretores_pasta.py anp --corrigir-agencias`)
+- [agencias/anp/](../../../agencias/anp/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

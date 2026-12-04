@@ -2,16 +2,22 @@
 
 | Campo | Informação |
 |---|---|
-| Nome completo | não informado |
+| Nome completo | José Aires Amaral Filho |
 | Agência | ANTT |
 | Cargo | Diretor substituto (2025) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-11-19) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-11-19)\* |
 | Votos na base | 52 (2025-09-02 a 2025-11-19) |
 | Formação | Engenharia Florestal (UnB) |
 | Unidade | Superintendente de Serviços de Transporte Rodoviário e Multimodal de Cargas |
 
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
 > Perfil associado ao nome dos votos por correspondência de nomes (`José Aires Amaral Filho`): nomes contidos, candidato único (conferir).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
+
+> Registro duplicado em `mandatos.json`: campos mais completos usados (ver Mandato abaixo).
 
 ## Minibio
 
@@ -19,11 +25,20 @@ Servidor da ANTT; atuou na fiscalização de passageiros e cargas, no TRIC e com
 
 ## Mandato (mandatos.json)
 
-- Cargo: Diretor substituto (José Aires Amaral Filho, 1º da lista tríplice de 2025)
+- Cargo: Diretor substituto
 - Situação: substituto
+- Início: 2025-09-02
+- Início (nota): primeira reunião (95ª Ext.)
 - Fim: 2025-11-19
-- Confirmado: parcial
+- Fim (nota): última reunião com voto (RD 1021); elogiado pela passagem na mesma reunião
+- Fim legal (tipo): estimado
+- Confiança: media
+- Confirmado: nao
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Fonte: <https://diariodotransporte.com.br/2025/07/15/decretos-de-lula-definem-lista-triplice-para-diretores-substitutos-da-antt/>
+- Nota (obs_pesquisa): 1º da lista tríplice de substitutos.
+- Nota (verificar): portarias de designação
+- Nota (duplicata_em_mandatos_json): campos completados pelo registro «José Aires Amaral Filho» (mesma pessoa por nomes contidos); unificar os dois registros em mandatos.json
 
 Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
 
@@ -42,7 +57,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antt/diretores/amaral-filho/](../../../agencias/antt/diretores/amaral-filho/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antt/diretores/amaral-filho/](../../../agencias/antt/diretores/amaral-filho/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antt/](../../../agencias/antt/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

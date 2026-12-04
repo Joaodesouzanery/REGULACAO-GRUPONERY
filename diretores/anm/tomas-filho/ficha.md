@@ -6,8 +6,12 @@
 | Agência | ANM |
 | Cargo | Diretor |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2022-12-04) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2022-12-04)\* |
 | Votos na base | 535 (2019-08-20 a 2021-10-20) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -21,6 +25,7 @@ Diretor da primeira diretoria da ANM, aprovado pelo Senado em 17/10/2018.
 - Fim: 2022-12-04
 - Confiança: baixa
 - Confirmado: nao
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): 2 anos
 - Nota (verificar): DOU (posse, fim)
 
@@ -40,7 +45,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/anm/diretores/tomas-filho/](../../../agencias/anm/diretores/tomas-filho/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/anm/diretores/tomas-filho/](../../../agencias/anm/diretores/tomas-filho/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/anm/](../../../agencias/anm/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

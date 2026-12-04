@@ -8,10 +8,12 @@
 | Agência | ANP |
 | Cargo | Diretor |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício · titular |
+| Situação (calculada de mandatos.json) | em exercício (fim legal 2028-12-22)\* |
 | Votos na base | 229 (2025-09-05 a 2026-11-27) |
 | Formação | Doutorado em Ciências (Tecnologia de Processos Químicos e Bioquímicos, UFRJ, 2012); MBA em Gestão Estratégica e Econômica de Negócios (FGV, 2020); pós-graduação em Petróleo e Gás (COPPE, 2008); Direito (Unirio, 2013); Química (UFF, 2004–2005) |
 | Unidade | Diretoria IV (DIR 4) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
 
 ## Minibio
 
@@ -45,7 +47,9 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - <https://www.gov.br/anp/pt-br/centrais-de-conteudo/galeria-fotos/5-9-2025-cerimonia-de-posse-diretor-geral-artur-watt-neto-e-diretor-tecnico-pietro-mendes>
 - Verificado em 2026-12-03 · confiança alta
 
-Foto: https://www.gov.br/anp/pt-br/centrais-de-conteudo/galeria-fotos/5-9-2025-cerimonia-de-posse-diretor-geral-artur-watt-neto-e-diretor-tecnico-pietro-mendes/cerimonia-de-posse-artur-watt-neto-e-pietro-mendes-7/@@images/image · Galeria de fotos oficial da ANP (gov.br/anp), conteúdo institucional; sem crédito de fotógrafo na página; uso com citação da fonte
+## Foto
+
+- foto: https://www.gov.br/anp/pt-br/centrais-de-conteudo/galeria-fotos/5-9-2025-cerimonia-de-posse-diretor-geral-artur-watt-neto-e-diretor-tecnico-pietro-mendes/cerimonia-de-posse-artur-watt-neto-e-pietro-mendes-7/@@images/image · Galeria de fotos oficial da ANP (gov.br/anp), conteúdo institucional; sem crédito de fotógrafo na página; uso com citação da fonte
 
 ## Nesta pasta
 
@@ -53,5 +57,10 @@ Foto: https://www.gov.br/anp/pt-br/centrais-de-conteudo/galeria-fotos/5-9-2025-c
 - [votos.csv](votos.csv): todos os votos com link do vídeo no minuto
 - [falas.md](falas.md): falas em audiências, participativas e workshops
 - [mandato.md](mandato.md): registro de mandato
+
+## Na pasta da agência
+
+- `agencias/anp/diretores/` ainda não gerada para esta pessoa (rode `organizar.py anp` e depois `diretores_pasta.py anp --corrigir-agencias`)
+- [agencias/anp/](../../../agencias/anp/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

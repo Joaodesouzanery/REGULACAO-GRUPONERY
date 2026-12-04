@@ -6,9 +6,13 @@
 | Agência | ANTAQ |
 | Cargo | Diretor substituto (2022); superintendente de Regulação |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2022-09) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim registrado 2022-09; saída real ~2023-04-04 (último voto 2023-04-04); voto posterior ao fim registrado; conferir)\* |
 | Votos na base | 111 (2022-05-13 a 2023-04-04) |
 | Formação | Engenharia Civil (UFSM); mestrado em Geotecnia (UnB); especialização em Direito Marítimo e Portuário (Maritime Law Academy) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -22,6 +26,7 @@ Especialista em regulação da ANTAQ desde 2006; diretor substituto em 2022 e su
 - Fim: 2022-09
 - Confiança: media
 - Confirmado: parcial
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): Currículo oficial: Diretor-Substituto 03/2022–09/2022 (180 dias) na vacância da diretoria (vaga de Tokarski). Superintendente de Regulação.
 - Nota (verificar): ato de convocação; set–dez/2022 (possível outro substituto)
 
@@ -42,7 +47,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antaq/diretores/jose-renato-fialho/](../../../agencias/antaq/diretores/jose-renato-fialho/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antaq/diretores/jose-renato-fialho/](../../../agencias/antaq/diretores/jose-renato-fialho/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antaq/](../../../agencias/antaq/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

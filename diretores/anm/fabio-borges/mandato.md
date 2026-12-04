@@ -18,8 +18,7 @@
  ],
  "obs_pesquisa": "previsto para vaga de Tasso/Roger",
  "fonte": "pesquisa web 07/11/2026 (Senado, Agência iNFRA, imprensa)",
- "verificar": "DOU (posse, fim)",
- "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026"
+ "verificar": "DOU (posse, fim)"
 }
 
 Associação ao mandatos.json: igualdade do campo diretor

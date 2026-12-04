@@ -6,8 +6,12 @@
 | Agência | ANTAQ |
 | Cargo | Diretora interina (2020–2021); superintendente SFC |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2021-07) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim registrado 2021-07; saída real ~2021-11-11 (último voto 2021-11-11); voto posterior ao fim registrado; conferir)\* |
 | Votos na base | 380 (2020-03-06 a 2021-11-11) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -20,6 +24,7 @@ Superintendente de Fiscalização (SFC) da ANTAQ; diretora interina em 2020–20
 - Fim: 2021-07
 - Confiança: baixa
 - Confirmado: parcial
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Nota (obs_pesquisa): Ata ROD 506 (11/08/2021) agradece 'ex-Diretores Interinos Gabriela Costa e Joelson Miranda'; foi relatora/revisora nas RODs 501–505 (2021). Agência iNFRA (fev/2020): 'Gabriela Coelho da Costa' 1ª da lista de substitutos da ANTAQ (2020). Provável ocupação da vaga de Francisval (fev–jul/2021) e/ou 2020.
 - Nota (verificar): período exato e ato de convocação (DOU)
 
@@ -39,7 +44,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antaq/diretores/gabriela-costa/](../../../agencias/antaq/diretores/gabriela-costa/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antaq/diretores/gabriela-costa/](../../../agencias/antaq/diretores/gabriela-costa/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antaq/](../../../agencias/antaq/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

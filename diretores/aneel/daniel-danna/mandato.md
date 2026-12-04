@@ -1,3 +1,3 @@
 # Mandato — Daniel Danna
 
-sem registro em mandatos.json
+sem registro em mandatos.json (lacuna de dados, não ausência de mandato)

@@ -8,9 +8,11 @@
 | Agência | ANTAQ |
 | Cargo | Diretor (mandato até 18/02/2027) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício · titular |
+| Situação (calculada de mandatos.json) | em exercício (fim legal 2027-02-18) |
 | Votos na base | 1160 (2023-02-09 a 2026-11-13) |
 | Formação | Escola Naval (1980); mestrado (1996) e doutorado em Ciências Navais (Escola de Guerra Naval); vice-almirante (RM1) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 
 ## Minibio
 
@@ -25,6 +27,7 @@ Vice-almirante e ex-presidente do Tribunal Marítimo; diretor da ANTAQ desde dez
 - Posse: 2022-12-14
 - Início: 2022-12-14
 - Fim legal: 2027-02-18
+- Fim (DOU): 18 de fevereiro de 2027
 - Confiança: alta
 - Confirmado: sim
 - DOU conferido: 2026-11-29
@@ -42,7 +45,9 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 - <https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/diretoria-colegiada/FotoDiretorLimaFilho.jfif/@@images/image>
 - Verificado em 2026-11-11 · confiança media
 
-Foto: https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/diretoria-colegiada/FotoDiretorLimaFilho.jfif/@@images/image
+## Foto
+
+- foto: https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/diretoria-colegiada/FotoDiretorLimaFilho.jfif/@@images/image
 
 ## Nesta pasta
 
@@ -53,7 +58,7 @@ Foto: https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/diretoria
 
 ## Na pasta da agência
 
-- [agencias/antaq/diretores/lima-filho/](../../../agencias/antaq/diretores/lima-filho/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antaq/diretores/lima-filho/](../../../agencias/antaq/diretores/lima-filho/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antaq/](../../../agencias/antaq/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

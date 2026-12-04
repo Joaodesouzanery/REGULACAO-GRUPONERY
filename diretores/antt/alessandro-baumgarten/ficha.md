@@ -6,9 +6,13 @@
 | Agência | ANTT |
 | Cargo | Diretor substituto (fev–ago/2026); superintendente de Transporte Ferroviário |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2026-08-21) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2026-08-21)\* |
 | Votos na base | 78 (2026-02-27 a 2026-08-14) |
 | Formação | Direito (PUC-Campinas, 1997); pós em Direito Público (PUC Minas); Executive Master em Gestão Global (ISCTE Lisboa); MBA Executivo (FGV) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -23,8 +27,10 @@ Superintendente de Transporte Ferroviário da ANTT (grafia oficial provável: Ba
 - Início (nota): Portaria DG nº 35 de 20/02/2026 (ANTTlegis, via busca)
 - Fim: 2026-08-21
 - Fim (nota): término 21/08/2026 (limite de 180 dias, gov.br via busca)
+- Fim legal (tipo): estimado
 - Confiança: media
 - Confirmado: parcial
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 - Fonte: <https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=CNV&numeroAto=00000035&seqAto=PDG&valorAno=2026&orgao=DG/ANTT/MT&cod_modulo=161&cod_menu=7804>
 - Nota (obs_pesquisa): Convocação no DOU 23/02/2026 (Portaria DG 35); limite de 180 dias.
 - Nota (verificar): portaria
@@ -47,7 +53,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antt/diretores/alessandro-baumgarten/](../../../agencias/antt/diretores/alessandro-baumgarten/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antt/diretores/alessandro-baumgarten/](../../../agencias/antt/diretores/alessandro-baumgarten/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antt/](../../../agencias/antt/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

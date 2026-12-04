@@ -4,10 +4,16 @@
 |---|---|
 | Nome completo | Alexandre Porto Mendes de Souza |
 | Agência | ANTT |
-| Cargo | Diretor (2021–2022) |
+| Cargo | perfil: Diretor (2021–2022) · mandatos.json: Diretor-Geral interino (2021) e diretor (divergem; conferir) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-02-18) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2025-02-18; saída real ~2021-08-24 (último voto 2021-08-24))\* |
 | Votos na base | 386 (2020-03-03 a 2021-08-24) |
+
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
+
+> Cargo diverge: perfil «Diretor (2021–2022)» × mandatos.json «Diretor-Geral interino (2021) e diretor».
 
 ## Minibio
 
@@ -22,9 +28,11 @@ Engenheiro eletricista, servidor da ANTT desde 2009 com passagem pela área ferr
 - Início: 2021-02-18
 - Fim: 2025-02-18
 - Fim legal: 2025-02-18
+- Fim legal (tipo): saída antes do fim legal
 - Confiança: baixa
 - Confirmado: nao
-- Nota (obs_pesquisa): Renunciou antes de abr/2022; vaga foi para Luciano Lourenço. Plenário 07 ou 08/07/2021. | 06/11: renúncia por volta de ago/2021 (dia não confirmado); Luciano Lourenço entrou na vaga «decorrente da renúncia».
+- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
+- Nota (obs_pesquisa): vaga foi para Luciano Lourenço; Plenário 07 ou 08/07/2021.
 - Nota (verificar): DOU; não aparece nas reuniões de 2023 em diante
 
 Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
@@ -43,7 +51,7 @@ Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; esti
 
 ## Na pasta da agência
 
-- [agencias/antt/diretores/alexandre-porto/](../../../agencias/antt/diretores/alexandre-porto/): cópia por agência, com `perfil_<tema>.md` (perfil por tema)
+- [agencias/antt/diretores/alexandre-porto/](../../../agencias/antt/diretores/alexandre-porto/): cópia por agência, com `perfil_<tema>.md` (perfil por tema); pode estar defasada até o próximo `organizar.py`
 - [agencias/antt/](../../../agencias/antt/): reuniões, temas e exportações
 
 Aviso: a legenda do YouTube é automática (nomes, números e valores podem estar errados); o minuto de quem só acompanha o relator é aproximado.

@@ -12,6 +12,8 @@ from desfecho import desfecho_item
 from pdf_leve import leve_html, leve_pdf
 
 P, MODO = sys.argv[1].rstrip("/"), sys.argv[2]
+if MODO == "raio_x":  # Doc 1B «Raio-X dos processos» (PDF autônomo de 7 páginas, capa própria): pipeline/pacote_raio_x.py
+    import pacote_raio_x; sys.exit(pacote_raio_x.main(P))
 if not os.path.exists(f"{P}/empresa.json"): sys.exit(f"Pasta do cliente sem empresa.json: {P} (a pasta clientes/ fica só no chat, fora do git)")
 EMP = json.load(open(f"{P}/empresa.json")); AG = EMP.get("agencias", ["antaq"])[0]
 D = "data" if AG == "antt" else f"data/{AG}"; NOME = {"antt": "ANTT", "anm": "ANM", "antaq": "ANTAQ", "aneel": "ANEEL"}.get(AG, AG.upper())
@@ -119,61 +121,7 @@ for k in PJ:
 DUR = prazos.duracoes(AG)
 
 if MODO == "raio_x":
-    def status(lst):
-        if not lst: return "em instrução (antes da diretoria)"
-        u = lst[-1]; r = (u["resultado"] or "").lower()
-        if re.match(r"\s*(retirad|não lido|nao lido)", r): return "retirado de pauta"
-        if re.match(r"\s*((pedido de |renovação de |renovacao de )?vista|vista renovada|convertido.*dilig)", r): return "com vista"
-        return "decidido"
-    procs = sorted(grupos.items(), key=lambda kv: (kv[1][-1]["data"] if kv[1] else "9999"), reverse=True)
-    if EMP.get("limite_raio_x"): procs = procs[:int(EMP["limite_raio_x"])]  # pacote Ouro: só os N processos mais recentes da entidade
-    ativos = [kv for kv in procs if status(kv[1]) != "decidido"]
-    capa("Raio-X dos Processos", "status, linha do tempo e prazo de cada processo", ["1 · Visão geral", "2 · Mapeamento do processo", "3 · Inteligência de prazo", "8 · Visão do cliente"],
-         [(len(procs), f"processos monitorados (os {len(procs)} mais recentes)" if EMP.get("limite_raio_x") else "processos monitorados"), (len(ativos), "em aberto (vista, retirado ou em instrução)"), (sum(1 for k in grupos if k in PJ), "com etapa do SEI informada"), (len(cal), "próximas reuniões oficiais")])
-    # visão geral
-    for pg0 in range(0, min(len(procs), 15) or 1, 8):  # 8 processos por página (até 15 no pacote Ouro)
-        linhas = ""
-        for k, lst in procs[pg0:pg0 + 8]:
-            st = status(lst); u = lst[-1] if lst else None; pj = PJ.get(k, {})
-            d = DUR.get(k); tema = d[1] if d else (pj.get("tema") or "—")
-            linhas += (f'<tr><td><span class="st st-{st.split()[0]}">{E(st)}</span></td><td class="pn">{E(k)}</td><td>{E(semadv(pj.get("titulo") or (u["assunto"] if u else "")))}</td>'
-                       f'<td>{E(pj.get("area") or (u["relator"] if u else "") or "—")}</td><td>{E(pj.get("etapa_sei") or "a informar")}</td><td>{fmtd(u["data"]) if u else "—"}</td></tr>')
-        S.append(f'''<section class="pg">{top(1, "Visão geral")}<h2>Processos da empresa: onde cada um está{" (continuação)" if pg0 else ""}</h2><div class="card"><table class="tb"><tr><th>Status</th><th>Processo</th><th>Assunto</th><th>Responsável (relator / área)</th><th>Etapa no SEI</th><th>Última sessão</th></tr>{linhas}</table>
-    <p class="nt">Status pela última sessão da diretoria. Etapa no SEI e área técnica: disponíveis na versão contratada. Nº do processo vem da legenda; conferir no SEI.</p></div></section>''')
-    # mapeamento: linha do tempo dos processos em aberto + 3 mais recentes
-    foco = (ativos + [kv for kv in procs if kv not in ativos])[:3]
-    for n, (k, lst) in enumerate(foco, 2):
-        pj = PJ.get(k, {})
-        ev = [(a["data"], "SEI (cliente)", a["texto"], None) for a in pj.get("andamentos", [])]
-        ev += [(i["data"], f"{i['numero']}ª reunião · item {i['item']}", f"{dz.corte(i['assunto'], 140)}: {dz.corte(i['resultado'] or '', 140)} ({des(i['id'])})", mapa_tema.link(i["video_id"], i["ts"])) for i in lst]
-        ev.sort()
-        tl = "".join(f'<div class="vt"><span class="vd">{fmtd(d)}</span><i style="background:{AC if "reunião" in o else AC2}"></i><div><b>{E(o)}</b> {E(t)} {f"<a href={chr(34)}{lk}{chr(34)}>▶</a>" if lk else ""}</div></div>' for d, o, t, lk in ev)
-        st = status(lst); d = DUR.get(k); e = prazos.estatistica(DUR, d[1]) if d else None
-        if e and d and d[2] > 1:
-            pos = "acima" if d[0] > e["p75"] else "abaixo" if d[0] < e["p25"] else "dentro"
-            pz = f'<div class="pz"><b>{d[0]} dias</b> na diretoria até {"a decisão" if d[3] else "hoje"} · semelhantes ({E(d[1].replace("_", " "))}, n={e["n"]}): mediana <b>{e["mediana"]:.0f}</b> dias, faixa típica {e["p25"]:.0f}–{e["p75"]:.0f} → <b>{pos}</b> da faixa</div>'
-        elif d and d[2] <= 1 and e:
-            pz = f'<div class="pz">{"Decidido na 1ª sessão da diretoria (sem vista ou retirada); não entra na comparação de prazo." if d[3] else f"{d[0]} dias corridos entre a 1ª sessão e a emissão ({HOJE:%d/%m/%Y}); ainda sem decisão."} Referência ({E(d[1].replace("_", " "))}, n={e["n"]}): mediana {e["mediana"]:.0f} dias, faixa {e["p25"]:.0f}–{e["p75"]:.0f}.</div>'
-        else: pz = '<div class="pz">Prazo: sem base comparável suficiente (menos de 5 processos semelhantes com mais de uma sessão).</div>'
-        prox = (f"Sem retorno à pauta até {fmtd(ULT_BASE)} (última reunião analisada); sem previsão de data. Pode ter sido decidido em circuito deliberativo, que não é coberto.") if st != "decidido" else "Decidido. Próximo passo: cumprimento/recurso, se houver (acompanhar publicação do acórdão)."
-        S.append(f'''<section class="pg">{top(n, "Mapeamento do processo")}<h2>{E(k)} · {E(status(lst))}</h2><p class="lead">{E((pj.get("titulo") or (lst[-1]["assunto"] if lst else ""))[:400])}</p>
-<div class="g2"><div class="card"><h3>Linha do tempo</h3><div class="vtl">{tl or "<p class=nt>Sem sessões na diretoria ainda.</p>"}</div></div>
-<div class="col"><div class="card"><h3>Prazo (inteligência de prazo)</h3>{pz}<p class="nt">Medido da 1ª sessão da diretoria até a decisão final, só para processos com mais de uma sessão. Se o cliente informar as datas do SEI, a medida pode ir da entrada até a decisão.</p></div>
-<div class="card"><h3>Próximos passos e alertas</h3><p>{E(prox)}</p><p class="nt">Etapa no SEI: {E(pj.get("etapa_sei") or "disponível na versão contratada")} · área: {E(pj.get("area") or "a informar")}</p></div></div></div>
-{f'<div class="card mt"><h3>O que foi dito na diretoria sobre este processo</h3>{fl}</div>' if (fl := falas(lst[::-1], 4)) else ""}
-{f'<div class="card mt"><h3>Casos semelhantes (ou, sem assunto legível, os outros itens da empresa na mesma sessão), com o que foi dito</h3>{fs}</div>' if (fl.count("<tr>") < 3 and (fs := falas(semelhantes(lst), 4 - fl.count("<tr>") + (1 if not fl else 0)))) else ""}</section>''')
-    # prazos por tipo
-    n = len(foco) + 2
-    import statistics
-    por = collections.defaultdict(list)
-    for v in DUR.values(): por[v[1]].append(v)
-    est = [(t, prazos.estatistica(DUR, t)) for t in por]; est = [(t, e) for t, e in est if e]
-    mx = max([e["p75"] for _, e in est] + [1])
-    bars = "".join(f'<div class="pb"><span class="bl">{E(t.replace("_", " "))}</span><span class="bt"><i class="iqr" style="left:{100 * e["p25"] / mx:.0f}%;width:{100 * (e["p75"] - e["p25"]) / mx:.0f}%"></i><i class="md" style="left:{100 * e["mediana"] / mx:.0f}%"></i></span><b>{e["mediana"]:.0f} d</b><em>n={e["n"]}</em></div>' for t, e in sorted(est, key=lambda x: x[1]["mediana"]))
-    S.append(f'''<section class="pg">{top(n, "Inteligência de prazo")}<h2>Quanto tempo a diretoria leva, por tipo de processo</h2><div class="card"><div class="lgx"><i class="iqr"></i>faixa típica (25%–75%) <i class="md"></i>mediana</div>{bars}
-<p class="nt">Processos que passaram por mais de uma sessão da diretoria (vista, retirada, retorno), desde 2018; n = processos na conta. Durações de 0–1 dia (mesma sessão em partes, ou registro duplicado) ficam fora da mediana. Estimativa: não inclui o tempo na área técnica antes da pauta.</p></div>
-<div class="card mt"><h3>Quando um processo da empresa demorou: vistas e retiradas, com o que foi dito</h3>{falas([i for i in its if re.search("vista|retirad", (i["resultado"] or "").lower())][::-1], 3) or "<p>Nenhum processo da empresa teve vista ou retirada.</p>"}</div></section>''')
-    out = f"{P}/raio_x_processos"
+    pass  # Doc 1B do pacote: gerado por pipeline/pacote_raio_x.py (despachado no topo do arquivo; este ramo não é alcançado)
 else:
     temas = EMP.get("temas_consultoria", [])
     capa("Agenda e Inteligência Comparativa", "o que vem pela frente e como a agência decidiu casos parecidos", ["4 · Agenda regulatória", "7 · Inteligência comparativa", "6 · Busca e banco de dados"],
