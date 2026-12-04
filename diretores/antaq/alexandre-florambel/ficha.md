@@ -8,11 +8,11 @@
 | Agência | ANTAQ |
 | Cargo | Diretor substituto (desde ago/2026); superintendente SFC |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício (substituto; fim legal 2027-02-18)\* |
-| Votos na base | 74 (2026-09-24 a 2026-11-13) |
+| Situação (calculada de mandatos.json) | em exercício (substituto; fim (a confirmar) 2027-02-18)\* |
+| Votos na base | 74 (primeiro voto 2026-09-24; último 2026-11-13) |
 | Formação | Ciências Econômicas (UERJ); MBA em Gestão Portuária (FGV); Direito Marítimo (MLaw) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 ## Minibio
 
@@ -24,7 +24,7 @@ Superintendente de Fiscalização da ANTAQ; diretor substituto desde ago/2026 na
 - Situação: substituto
 - Nomeação (DOU): 2026-08-18
 - Início: 2026-08-18
-- Fim legal: 2027-02-18
+- Fim (a confirmar): 2027-02-18
 - Confiança: media
 - Confirmado: parcial
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

@@ -16,14 +16,14 @@ Aqui ficam os arquivos que o `organizar.py` gera por pessoa (`perfil.md`, `perfi
 | Hélvio Guerra | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/helvio-guerra/](../../../diretores/aneel/helvio-guerra/ficha.md) |
 | Ricardo Tili | [ricardo-tili/](ricardo-tili/) | [diretores/aneel/ricardo-tili/](../../../diretores/aneel/ricardo-tili/ficha.md) |
 | Fernando Mosna | [fernando-mosna/](fernando-mosna/) | [diretores/aneel/fernando-mosna/](../../../diretores/aneel/fernando-mosna/ficha.md) |
-| Alessandro Cantarino | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/alessandro-cantarino/](../../../diretores/aneel/alessandro-cantarino/ficha.md) |
-| Camila Bomfim | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/camila-bomfim/](../../../diretores/aneel/camila-bomfim/ficha.md) |
-| Cristiano Vieira | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/cristiano-vieira/](../../../diretores/aneel/cristiano-vieira/ficha.md) |
-| Daniel Danna | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/daniel-danna/](../../../diretores/aneel/daniel-danna/ficha.md) |
-| Giácomo Almeida | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/giacomo-almeida/](../../../diretores/aneel/giacomo-almeida/ficha.md) |
-| Ivo Sechi Nazareno | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/ivo-sechi-nazareno/](../../../diretores/aneel/ivo-sechi-nazareno/ficha.md) |
-| Júlio César Rezende Ferraz | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/julio-cesar-rezende-ferraz/](../../../diretores/aneel/julio-cesar-rezende-ferraz/ficha.md) |
 | Romeu Rufino | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/romeu-rufino/](../../../diretores/aneel/romeu-rufino/ficha.md) |
 | Tiago Correia | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/tiago-correia/](../../../diretores/aneel/tiago-correia/ficha.md) |
+| Júlio César Rezende Ferraz | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/julio-cesar-rezende-ferraz/](../../../diretores/aneel/julio-cesar-rezende-ferraz/ficha.md) |
+| Cristiano Vieira | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/cristiano-vieira/](../../../diretores/aneel/cristiano-vieira/ficha.md) |
+| Camila Bomfim | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/camila-bomfim/](../../../diretores/aneel/camila-bomfim/ficha.md) |
+| Giácomo Almeida | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/giacomo-almeida/](../../../diretores/aneel/giacomo-almeida/ficha.md) |
+| Alessandro Cantarino | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/alessandro-cantarino/](../../../diretores/aneel/alessandro-cantarino/ficha.md) |
+| Daniel Danna | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/daniel-danna/](../../../diretores/aneel/daniel-danna/ficha.md) |
+| Ivo Sechi Nazareno | (ainda não gerada: rode `organizar.py`) | [diretores/aneel/ivo-sechi-nazareno/](../../../diretores/aneel/ivo-sechi-nazareno/ficha.md) |
 
-Esta cópia pode estar defasada até o próximo `organizar.py`. Depois de `organizar.py aneel` (que recria esta pasta), rode `python3 pipeline/diretores_pasta.py aneel --corrigir-agencias` para refazer este índice e os arquivos de mandato e falas.
+Esta cópia pode estar defasada até o próximo `organizar.py`. Depois de `organizar.py aneel` (que recria esta pasta), rode `python3 pipeline/diretores_pasta.py aneel --corrigir-agencias` para refazer este índice e os arquivos de mandato, falas e votos (link de ata no lugar do link inexistente do YouTube).

@@ -6,10 +6,10 @@
 | Agência | ANP |
 | Cargo | Diretor |
 | Status no perfil | sem perfil canônico |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2026-11-09)\* |
-| Votos na base | 738 (2022-04-28 a 2026-11-09) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim (a confirmar) 2026-11-09)\* |
+| Votos na base | 738 (primeiro voto 2022-04-28; último 2026-11-09) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Sem perfil canônico: lacuna de dados (perfil ainda não levantado); o mandato vem de `mandatos.json`. Ver `pesquisador-dirigentes` (skill `perfis-dirigentes`).
 
@@ -22,7 +22,7 @@ Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do p
 - Início: 2022-04-20
 - Fim: 2026-11-09
 - Fim (nota): legal
-- Fim legal: 2026-11-09
+- Fim (a confirmar): 2026-11-09
 - Confiança: alta
 - Ato no DOU: Decreto de 18/04/2022 (DOU 18/04/2022, edição extra)
 - Fonte: <https://www25.senado.leg.br/web/atividade/materias/-/materia/152585>

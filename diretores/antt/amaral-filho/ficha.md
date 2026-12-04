@@ -6,12 +6,12 @@
 | Agência | ANTT |
 | Cargo | Diretor substituto (2025) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-11-19)\* |
-| Votos na base | 52 (2025-09-02 a 2025-11-19) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim (estimado) 2025-11-19)\* |
+| Votos na base | 52 (primeiro voto 2025-09-02; último 2025-11-19) |
 | Formação | Engenharia Florestal (UnB) |
 | Unidade | Superintendente de Serviços de Transporte Rodoviário e Multimodal de Cargas |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Perfil associado ao nome dos votos por correspondência de nomes (`José Aires Amaral Filho`): nomes contidos, candidato único (conferir).
 

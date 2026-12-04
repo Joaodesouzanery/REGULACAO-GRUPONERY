@@ -6,10 +6,10 @@
 | Agência | ANP |
 | Cargo | Diretor |
 | Status no perfil | sem perfil canônico |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2021-10-11; fim legal 2021-10-10)\* |
-| Votos na base | 760 (2019-02-06 a 2021-10-06) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2021-10-11; fim (a confirmar) 2021-10-10)\* |
+| Votos na base | 760 (primeiro voto 2019-02-06; último 2021-10-06) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Sem perfil canônico: lacuna de dados (perfil ainda não levantado); o mandato vem de `mandatos.json`. Ver `pesquisador-dirigentes` (skill `perfis-dirigentes`).
 
@@ -21,7 +21,7 @@ Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do p
 - Nomeação (DOU): 2017-10-11
 - Início: 2017-10-11
 - Fim: 2021-10-11
-- Fim legal: 2021-10-10
+- Fim (a confirmar): 2021-10-10
 - Confiança: alta
 - Ato no DOU: Decreto de 10/10/2017 (DOU 11/10/2017)
 - Fonte: <https://www.gov.br/anp/pt-br/acesso-a-informacao/arquivos-rol-de-responsaveis/2021.pdf>

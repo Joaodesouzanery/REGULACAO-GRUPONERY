@@ -7,9 +7,9 @@
 | Cargo | Diretor-Geral (2020–2025) |
 | Status no perfil | ativo |
 | Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2025-02-18)\* |
-| Votos na base | 1525 (2020-12-08 a 2025-02-13) |
+| Votos na base | 1525 (primeiro voto 2020-12-08; último 2025-02-13) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 

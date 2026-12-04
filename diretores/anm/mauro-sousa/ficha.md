@@ -8,8 +8,8 @@
 | Agência | ANM |
 | Cargo | Diretor-Geral (mandato 05/12/2022–04/12/2026) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício (último dia do mandato; fim legal 2026-12-04) |
-| Votos na base | 1881 (2022-12-14 a 2026-11-04) |
+| Situação (calculada de mandatos.json) | em exercício (último dia do mandato; fim legal 2026-12-04); ato conferido no DOU em 2026-11-29; confirmação de posse/fim pendente |
+| Votos na base | 1881 (primeiro voto 2022-12-14; último 2026-11-04) |
 | Formação | Bacharel em Direito (UFRN); especialista em Políticas Públicas e Gestão Governamental nos Setores Energético e Mineral (PUC-Rio) e em Direitos Humanos (Univ. Pablo de Olavide, Sevilha) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).

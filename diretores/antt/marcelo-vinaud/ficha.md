@@ -6,10 +6,10 @@
 | Agência | ANTT |
 | Cargo | perfil: Diretor (até fev/2021) · mandatos.json: Diretor-Geral (divergem; conferir) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2021-02-18; saída real ~2021-04-20 (último voto 2021-04-20); voto posterior ao fim registrado; conferir)\* |
-| Votos na base | 844 (2019-03-12 a 2021-04-20) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim (estimado) 2021-02-18; último voto na base: 2021-04-20 (depois do fim registrado; conferir))\* |
+| Votos na base | 844 (primeiro voto 2019-03-12; último 2021-04-20) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
@@ -25,7 +25,7 @@ Servidor de carreira da ANTT desde 2005; diretor de 2015 a 2021, inclusive como 
 - Situação: titular
 - Nomeação (DOU): 2017-04-20
 - Fim: 2021-02-18
-- Fim legal: 2021-02-18
+- Fim (estimado): 2021-02-18
 - Fim legal (tipo): estimado
 - Confiança: media
 - Confirmado: nao

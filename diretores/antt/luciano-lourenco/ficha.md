@@ -7,15 +7,15 @@
 | Cargo | Diretor (até 18/02/2025) |
 | Status no perfil | ativo |
 | Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-02-13; fim legal 2025-02-18)\* |
-| Votos na base | 619 (2022-04-28 a 2025-02-13) |
+| Votos na base | 619 (primeiro voto 2022-04-28; último 2025-02-13) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
-Diretor da ANTT de 2022 a fev/2025, na vaga aberta (MSF 24/2022).
+Diretor da ANTT de 2022 a fev/2025 (MSF 24/2022).
 
 ## Mandato (mandatos.json)
 

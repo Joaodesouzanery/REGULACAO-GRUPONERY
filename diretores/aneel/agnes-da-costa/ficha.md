@@ -9,7 +9,7 @@
 | Cargo | Diretora |
 | Status no perfil | ativo |
 | Situação (calculada de mandatos.json) | em exercício (fim legal 2028-12-02) |
-| Votos na base | 1117 (2022-04-26 a 2026-11-17) |
+| Votos na base | 1117 (primeiro voto 2022-04-26; último 2026-11-17) |
 | Formação | Ciências Econômicas (UFRJ); mestrado em Energia (USP) |
 | Unidade | GAB-II |
 
@@ -20,6 +20,8 @@ Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do p
 Especialista em Políticas Públicas e Gestão Governamental desde 2006; quase 18 anos no MME, chefe da Assessoria Especial de Assuntos Regulatórios (2019–2022). Diretora da ANEEL desde dez/2022.
 
 ## Mandato (mandatos.json)
+
+Primeiro voto na base (2022-04-26) é anterior ao início do mandato registrado (2022-12-03, campo `inicio`): não é erro; a pessoa pode ter votado antes (por exemplo, como diretor antes de assumir a Direção-Geral) ou o período anterior não está em `mandatos.json`. Confira os períodos abaixo.
 
 - Cargo: Diretora
 - Situação: titular

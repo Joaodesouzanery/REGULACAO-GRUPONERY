@@ -6,10 +6,10 @@
 | Agência | ANTT |
 | Cargo | Diretor (nov/2025–fev/2026) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2026-02-18; saída real ~2026-02-27 (último voto 2026-02-27); voto posterior ao fim registrado; conferir)\* |
-| Votos na base | 47 (2025-11-25 a 2026-02-27) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2026-02-18; último voto na base: 2026-02-27 (depois do fim registrado; conferir))\* |
+| Votos na base | 47 (primeiro voto 2025-11-25; último 2026-02-27) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Perfil associado ao nome dos votos por correspondência de nomes (`Severino Medeiros Ramos Neto`): nomes contidos, candidato único (conferir).
 

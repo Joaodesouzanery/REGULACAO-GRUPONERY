@@ -6,16 +6,16 @@
 | Agência | ANTT |
 | Cargo | 3º diretor substituto (lista de jan/2020) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2021-08)\* |
-| Votos na base | 243 (2020-06-09 a 2021-08-10) |
+| Situação (calculada de mandatos.json) | não é diretor: cargo Superintendente de Gestão Administrativa; votos registrados como substituto, relator em 40 itens entre 2020-06-09 e 2021-08-10; mandatos.json: ex-dirigente (fim (estimado) 2021-08)\* |
+| Votos na base | 243 (primeiro voto 2020-06-09; último 2021-08-10) |
 | Formação | Bacharel em Direito |
 | Unidade | Superintendente de Gestão Administrativa |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Perfil associado ao nome dos votos por correspondência de nomes (`Eduardo José Marra`): nomes contidos, candidato único (conferir).
 
-> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
+> Não é diretor: cargo Superintendente de Gestão Administrativa; votos registrados como substituto, relator em 40 itens entre 2020-06-09 e 2021-08-10; mandatos.json: ex-dirigente (fim (estimado) 2021-08). O perfil (tipo «superintendente») não o apresenta como diretor titular; a ficha lista os votos porque eles estão na base.
 
 ## Minibio
 

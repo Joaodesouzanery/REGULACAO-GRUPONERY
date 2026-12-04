@@ -7,7 +7,7 @@
 | Cargo | Diretor substituto (2022); superintendente SAF |
 | Status no perfil | ativo |
 | Situação (calculada de mandatos.json) | sem mandato registrado (lacuna de dados, não ausência de mandato) |
-| Votos na base | 89 (2022-09-29 a 2022-12-07) |
+| Votos na base | 89 (primeiro voto 2022-09-29; último 2022-12-07) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 

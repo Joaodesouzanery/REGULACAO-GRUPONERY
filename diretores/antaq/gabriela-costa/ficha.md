@@ -6,10 +6,10 @@
 | Agência | ANTAQ |
 | Cargo | Diretora interina (2020–2021); superintendente SFC |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim registrado 2021-07; saída real ~2021-11-11 (último voto 2021-11-11); voto posterior ao fim registrado; conferir)\* |
-| Votos na base | 380 (2020-03-06 a 2021-11-11) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim registrado 2021-07; último voto na base: 2021-11-11 (depois do fim registrado; conferir))\* |
+| Votos na base | 380 (primeiro voto 2020-03-06; último 2021-11-11) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 

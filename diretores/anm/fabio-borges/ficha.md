@@ -9,10 +9,10 @@
 | Cargo | Diretor substituto; superintendente de TI e Inovação |
 | Status no perfil | ativo |
 | Situação (calculada de mandatos.json) | em exercício (substituto; sem data de fim registrada)\* |
-| Votos na base | 379 (2025-12-17 a 2026-11-04) |
+| Votos na base | 379 (primeiro voto 2025-12-17; último 2026-11-04) |
 | Formação | Tecnólogo em Processamento de Dados (ICESP); MBA em Gestão Estratégica de TI; cursando Direito (UniCEUB) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 ## Minibio
 

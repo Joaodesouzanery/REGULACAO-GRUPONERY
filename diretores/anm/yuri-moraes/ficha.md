@@ -2,20 +2,29 @@
 
 | Campo | Informação |
 |---|---|
-| Nome completo | não informado |
+| Nome completo | Yuri Faria Pontual de Moraes |
 | Agência | ANM |
-| Cargo | não informado |
+| Cargo | Diretor substituto |
 | Status no perfil | sem perfil canônico |
-| Situação (calculada de mandatos.json) | sem mandato registrado (lacuna de dados, não ausência de mandato) |
-| Votos na base | 54 (2023-11-22 a 2023-12-08) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2024-06-28); ato conferido no DOU em 2026-12-04; confirmação de posse/fim pendente |
+| Votos na base | 54 (primeiro voto 2023-11-22; último 2023-12-08) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 
-> Ficha mínima: lacuna de dados (mandato e perfil ainda não levantados), não ausência de mandato. Ver `pesquisador-dirigentes` (skill `perfis-dirigentes`).
+> Sem perfil canônico: lacuna de dados (perfil ainda não levantado); o mandato vem de `mandatos.json`. Ver `pesquisador-dirigentes` (skill `perfis-dirigentes`).
 
 ## Mandato (mandatos.json)
 
-Sem registro único em `data/<ag>/mandatos.json` para este nome (lacuna de dados, não ausência de mandato; ver `mandato.md`).
+- Cargo: Diretor substituto
+- Situação: substituto
+- Fim: 2024-06-28
+- Fim (nota): fim da condição de substituto na lista de substituição (dispensa, DOU 31/01/2025); o exercício na diretoria terminou antes (≈ dez/2023)
+- Confiança: media
+- Confirmado: parcial
+- DOU conferido: 2026-12-04
+- Ato no DOU: [Decretos de 30/01/2025 (DOU 31/01/2025, Seção 2, dispensa da lista de substituição, 2º substituto)](https://www.in.gov.br/web/dou/-/decretos-de-30-de-janeiro-de-2025-610203719)
+- Fonte: <https://www.gov.br/anm/pt-br/acesso-a-informacao/institucional/quem-e-quem/cv_yuri-pontual.pdf>
+- Nota (verificar): Portaria que o convocou para o exercício da vaga em nov/2023 não achada (início estimado ≈ 2023-11-05, dia seguinte ao fim dos 180 dias de Caio; primeira participação documentada 2023-11-22 na 56ª ROP; fim do exercício estimado ≈ 2023-12-27, posse de Caio; última reunião na base: 57ª ROP, 08/12/2023). Texto do Decreto de 04/05/2023 (designação) não lido no DOU. A data em «fim» (2024-06-28) é o fim da condição de substituto na lista, não o fim do exercício na diretoria. A grafia «Iuri» é da legenda automática.
 
 Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
 

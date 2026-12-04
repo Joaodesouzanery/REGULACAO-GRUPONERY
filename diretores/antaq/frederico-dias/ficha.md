@@ -8,8 +8,8 @@
 | Agência | ANTAQ |
 | Cargo | Diretor-Geral (mandato até 18/02/2030) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício (fim legal 2030-02-18) |
-| Votos na base | 353 (2025-09-11 a 2026-11-13) |
+| Situação (calculada de mandatos.json) | em exercício (fim (a confirmar) 2030-02-18); ato conferido no DOU em 2026-11-29; confirmação de posse/fim pendente |
+| Votos na base | 353 (primeiro voto 2025-09-11; último 2026-11-13) |
 | Formação | Engenharia Civil (UFMG, 2004) e Direito (IDP, 2017); pós em Controle da Regulação de Infraestrutura (Enap/ISC) e Auditoria Governamental (ISC) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
@@ -26,7 +26,7 @@ Engenheiro civil e advogado; auditor do TCU desde 2008 e secretário-geral da Pr
 - Nomeação (DOU): 2025-08-29
 - Posse: 2025-09-16
 - Início: 2025-08-28
-- Fim legal: 2030-02-18
+- Fim (a confirmar): 2030-02-18
 - Confiança: alta
 - Confirmado: parcial
 - DOU conferido: 2026-11-29

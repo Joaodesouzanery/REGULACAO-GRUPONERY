@@ -6,10 +6,10 @@
 | Agência | ANTAQ |
 | Cargo | Diretor (2014–2017) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2017-02-18; saída real ~2018-10-10 (último voto 2018-10-10); voto posterior ao fim registrado; conferir)\* |
-| Votos na base | 766 (2015-01-28 a 2018-10-10) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2017-02-18; último voto na base: 2018-10-10 (depois do fim registrado; conferir))\* |
+| Votos na base | 766 (primeiro voto 2015-01-28; último 2018-10-10) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 

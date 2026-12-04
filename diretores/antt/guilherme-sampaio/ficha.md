@@ -8,8 +8,8 @@
 | Agência | ANTT |
 | Cargo | Diretor-Geral (desde 2025) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício (fim legal 2030-02-18) |
-| Votos na base | 1064 (2021-08-03 a 2026-11-09) |
+| Situação (calculada de mandatos.json) | em exercício (fim (estimado) 2030-02-18); ato conferido no DOU em 2026-11-29; confirmação de posse/fim pendente |
+| Votos na base | 1064 (primeiro voto 2021-08-03; último 2026-11-09) |
 | Formação | Direito (PUC Minas); mestre em Direito Econômico e Desenvolvimento (IDP); mestrando em Gestão e Políticas Públicas (Univ. Lisboa); especializações em Direito Processual (PUC Minas), Gestão Jurídica (IBMEC-MG) e Gestão Empresarial (FDC) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
@@ -20,6 +20,8 @@ Advogado (PUC Minas), ex-chefe de gabinete da Presidência da CNT. Diretor da AN
 
 ## Mandato (mandatos.json)
 
+Primeiro voto na base (2021-08-03) é anterior ao início do mandato registrado (2025-08-29, campo `inicio`): não é erro; a pessoa pode ter votado antes (por exemplo, como diretor antes de assumir a Direção-Geral) ou o período anterior não está em `mandatos.json`. Confira os períodos abaixo.
+
 - Cargo: Diretor-Geral (diretor desde 2021)
 - Situação: titular
 - Senado: 2025-08-20
@@ -28,7 +30,7 @@ Advogado (PUC Minas), ex-chefe de gabinete da Presidência da CNT. Diretor da AN
 - Início (nota): DG: nomeação publicada no DOU em 29/08/2025 (MSF 53/2025); já era diretor desde jul/2021
 - Fim: 2030-02-18
 - Fim (nota): estimado: 5 anos como DG; AGU e Senado divergiram sobre o limite (AGU: fim em fev/2026; Senado: 5 anos cheios)
-- Fim legal: 2030-02-18
+- Fim (estimado): 2030-02-18
 - Fim legal (tipo): inferido
 - Confiança: baixa
 - Confirmado: parcial

@@ -8,8 +8,8 @@
 | Agência | ANTT |
 | Cargo | Diretor (mandato até 18/02/2027) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício (fim legal 2027-02-18) |
-| Votos na base | 802 (2023-01-19 a 2026-11-09) |
+| Situação (calculada de mandatos.json) | em exercício (fim legal 2027-02-18); ato conferido no DOU em 2026-11-29; confirmação de posse/fim pendente |
+| Votos na base | 802 (primeiro voto 2023-01-19; último 2026-11-09) |
 | Formação | Geografia (UnB); especialista em Gestão Pública (EBAPE/FGV); mestre em Economia (EPGE/FGV) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).

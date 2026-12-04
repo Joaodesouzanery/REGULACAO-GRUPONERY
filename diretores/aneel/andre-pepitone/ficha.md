@@ -7,13 +7,15 @@
 | Cargo | Diretor-Geral |
 | Status no perfil | sem perfil canônico |
 | Situação (calculada de mandatos.json) | ex-dirigente (fim 2022-08-13)\* |
-| Votos na base | 1191 (2018-02-09 a 2022-05-10) |
+| Votos na base | 1191 (primeiro voto 2018-02-09; último 2022-05-10) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Sem perfil canônico: lacuna de dados (perfil ainda não levantado); o mandato vem de `mandatos.json`. Ver `pesquisador-dirigentes` (skill `perfis-dirigentes`).
 
 ## Mandato (mandatos.json)
+
+Primeiro voto na base (2018-02-09) é anterior ao início do mandato registrado (2018-08, campo `inicio`): não é erro; a pessoa pode ter votado antes (por exemplo, como diretor antes de assumir a Direção-Geral) ou o período anterior não está em `mandatos.json`. Confira os períodos abaixo.
 
 - Cargo: Diretor-Geral
 - Situação: titular

@@ -6,10 +6,10 @@
 | Agência | ANTAQ |
 | Cargo | Diretor-Geral (até fev/2020) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2020-02-18; saída real ~2020-03-06 (último voto 2020-03-06); voto posterior ao fim registrado; conferir)\* |
-| Votos na base | 2471 (2015-01-28 a 2020-03-06) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2020-02-18; último voto na base: 2020-03-06 (depois do fim registrado; conferir))\* |
+| Votos na base | 2467 (primeiro voto 2015-01-28; último 2020-03-06) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 

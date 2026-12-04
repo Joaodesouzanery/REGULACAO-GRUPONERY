@@ -285,7 +285,7 @@ def hipotese_nomes(conexao, a, b):
 
 # ---------- situação, ordem e ficha ----------
 _MES = {"jan": 1, "fev": 2, "mar": 3, "abr": 4, "mai": 5, "jun": 6, "jul": 7, "ago": 8, "set": 9, "out": 10, "nov": 11, "dez": 12}
-_RE_SUB_CARGO = re.compile(r"\bdir(?:etor|etora)\s+substitut", re.I)
+_RE_SUB_CARGO = re.compile(r"\bdir(?:etor|etora)\s+(?:substitut|interin)", re.I)
 _RE_DG = re.compile(r"dir(?:etor|etora)[\s-]+geral(?!\s+(?:substitut|interin))|presidente", re.I)
 INICIO_CAMPOS = ("inicio", "posse", "nomeacao_dou", "nomeacao")  # ordem de preferência da data de início (depois: primeiro voto na base)
 
@@ -351,14 +351,16 @@ _FIM_EM_ATO = {"legal", "decreto", "ato", "dou", "lei", "portaria", "oficial", "
 def status_fim_legal(m):
     """'legal' (fim legal confirmado em ato) · 'estimado' · 'a confirmar'. Só o primeiro autoriza o rótulo «fim legal».
     Tipo estimado/inferido → estimado; «não confirmado», baixa confiança ou tipo desconhecido → a confirmar. Sem tipo (agências sem fim_legal_tipo):
-    vale se o próprio registro traz o ato (fim_dou, confirmado = sim, ou DOU conferido/ato com link e confirmado vazio) e a confiança não é baixa."""
+    vale se o próprio registro traz o ato (fim_dou; ou confirmado = sim, ou DOU conferido/ato com link e confirmado vazio, desde que a confiança não seja baixa)."""
     t = norm(str(m.get("fim_legal_tipo") or "")); conf = norm(str(m.get("confirmado") or ""))
     if t.startswith(("estimad", "inferid")): return "estimado"
     if "confirmar" in t or t.startswith("nao"): return "a confirmar"
+    fim_dou = bool(m.get("fim_dou") or m.get("fim_dou_url"))
+    if not t and fim_dou: return "legal"  # sem tipo, mas o próprio registro cita o ato do DOU com o fim: vale mesmo com confiança baixa no restante
     if norm(str(m.get("confianca") or "")) == "baixa": return "a confirmar"
     if t in _FIM_EM_ATO or t in ("renuncia", "renunciou"): return "legal"
     if t: return "a confirmar"
-    if m.get("fim_dou") or m.get("fim_dou_url") or conf == "sim" or ((m.get("dou_conferido") or m.get("ato_dou_url")) and not conf): return "legal"
+    if conf == "sim" or ((m.get("dou_conferido") or m.get("ato_dou_url")) and not conf): return "legal"
     return "a confirmar"
 
 
@@ -405,12 +407,12 @@ def _papeis_votos(perfil, m, votos):
     def achar(tx):
         n = norm(tx); return [w for w, rx in (("substituto", "substitut"), ("interino", "interin")) if re.search(rx, n)]
     p = perfil or {}; pap = achar(f"{m.get('cargo') or ''} {m.get('situacao') or ''}") if m else []
-    partes = [" e ".join(pap)] if pap else []
+    papel = " e ".join(pap)
     if not pap:
         pp = achar(" ".join(str(p.get(k) or "") for k in ("cargo", "minibio", "mandato_nota", "foto_nota")))
-        if pp: partes.append(" e ".join(pp) + " (segundo o perfil)")
-    if votos and votos.get("rel"): partes.append(f"relator em {votos['rel']} itens")
-    return " e ".join(partes) or "participante votante em itens"
+        if pp: papel = " e ".join(pp) + " (segundo o perfil)"
+    rel = f"relator em {votos['rel']} itens" if votos and votos.get("rel") else ""
+    return ", ".join(x for x in (papel, rel) if x) or "participante votante em itens"
 
 
 def _situacao_mandato(mandatos, perfil, hoje, ultimo_voto):

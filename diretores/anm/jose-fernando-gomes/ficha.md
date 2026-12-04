@@ -9,7 +9,7 @@
 | Cargo | Diretor (posse set/2025) |
 | Status no perfil | ativo |
 | Situação (calculada de mandatos.json) | em exercício (fim legal 2028-12-04) |
-| Votos na base | 478 (2025-09-29 a 2026-11-04) |
+| Votos na base | 478 (primeiro voto 2025-09-29; último 2026-11-04) |
 | Formação | Graduado em Gestão de Negócios; pós-graduado em Gestão de Pessoas (CESUPA) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).

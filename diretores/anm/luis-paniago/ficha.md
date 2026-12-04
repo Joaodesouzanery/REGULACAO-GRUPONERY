@@ -8,11 +8,13 @@
 | Agência | ANM |
 | Cargo | Diretor substituto (03/06/2025–30/11/2026, segundo a página oficial); ex-superintendente de Segurança de Barragens |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | período do perfil encerrado em 30/11/2026; conferir (mandatos.json: sem data de fim registrada)\* |
-| Votos na base | 547 (2025-02-25 a 2026-11-04) |
+| Situação (calculada de mandatos.json) | ex-dirigente (período do perfil encerrado em 30/11/2026; conferir; mandatos.json: sem data de fim registrada); ato conferido no DOU em 2026-12-04; confirmação de posse/fim pendente |
+| Votos na base | 547 (primeiro voto 2025-02-25; último 2026-11-04) |
 | Formação | Geólogo e mestre em Geologia Econômica e Prospecção (UnB); especialista em Segurança de Barragens (UFBA) e em Engenharia de Barragens e Geotecnia (PUC Minas) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
+
+> Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
 ## Minibio
 
@@ -24,7 +26,10 @@ Geólogo, ex-Votorantim Metais; na ANM foi gerente de Segurança de Barragens e 
 - Situação: substituto na vaga de Roger Romão Cabral (encerrada 04/12/2025)
 - Confiança: media
 - Confirmado: parcial
-- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
+- DOU conferido: 2026-12-04
+- Ato no DOU: [Decretos de 30/01/2025 (DOU 31/01/2025, Seção 2, designação para a lista de substituição, primeiro substituto)](https://www.in.gov.br/web/dou/-/decretos-de-30-de-janeiro-de-2025-610203719)
+- Fonte: <https://www.gov.br/anm/pt-br/composicao/diretoria-colegiada/luiz-paniago-neves>
+- Nota (obs_pesquisa): Servidor da ANM (ex-Superintendente de Segurança de Barragens de Mineração); Pendências: (1) a página oficial diz «Mandato 03/06/2025 - 30/11/2026», mas a Portaria 379 é de 01/06/2026 e 180 dias a partir de 03/06/2026 terminam em 30/11/2026; o «2025» parece erro de digitação, não confirmado; (2) Início da substituição atual (≈ 2025-12-05, após o fim dos mandatos de Roger e Tasso em 04/12/2025) não sustentado por ato: portaria de dez/2025 não achada; a análise da 80ª ROP registra que ele ficou com o gabinete antes ocupado por Tasso (legenda automática); divergência não resolvida; (4) Textos das portarias não lidos no DOU; (5) Convocação de 02/12/2026: número da portaria e data de início não confirmados; A chave «Luís Paniago» (votos/config) corresponde a «Luiz Paniago» (grafia oficial gov.br); mantida uma só chave aqui.
 - Nota (verificar): data da designação no DOU
 
 Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.

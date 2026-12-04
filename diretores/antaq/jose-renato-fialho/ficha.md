@@ -6,11 +6,11 @@
 | Agência | ANTAQ |
 | Cargo | Diretor substituto (2022); superintendente de Regulação |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim registrado 2022-09; saída real ~2023-04-04 (último voto 2023-04-04); voto posterior ao fim registrado; conferir)\* |
-| Votos na base | 111 (2022-05-13 a 2023-04-04) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim registrado 2022-09; último voto na base: 2023-04-04 (depois do fim registrado; conferir))\* |
+| Votos na base | 111 (primeiro voto 2022-05-13; último 2023-04-04) |
 | Formação | Engenharia Civil (UFSM); mestrado em Geotecnia (UnB); especialização em Direito Marítimo e Portuário (Maritime Law Academy) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 

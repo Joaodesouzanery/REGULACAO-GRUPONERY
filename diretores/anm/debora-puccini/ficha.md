@@ -6,10 +6,10 @@
 | Agência | ANM |
 | Cargo | Diretora |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim registrado 2022-12-04; saída real ~2025-12-17 (último voto 2025-12-17); voto posterior ao fim registrado; conferir)\* |
-| Votos na base | 1159 (2019-08-20 a 2025-12-17) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim registrado 2022-12-04; último voto na base: 2025-12-17 (depois do fim registrado; conferir))\* |
+| Votos na base | 1135 (primeiro voto 2019-08-20; último 2025-12-17) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 

@@ -8,11 +8,11 @@
 | Agência | ANTT |
 | Cargo | Diretor substituto (desde ago/2026) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício (substituto; fim 2027-02-20)\* |
-| Votos na base | 29 (2026-08-27 a 2026-11-09) |
+| Situação (calculada de mandatos.json) | em exercício (substituto; fim (estimado) 2027-02-20)\* |
+| Votos na base | 29 (primeiro voto 2026-08-27; último 2026-11-09) |
 | Formação | Relações Internacionais (UFRGS); mestre em Administração (UnB); especializações em Planejamento e Orçamento e em Políticas Públicas (ENAP) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 ## Minibio
 

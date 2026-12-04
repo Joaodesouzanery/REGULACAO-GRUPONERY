@@ -6,10 +6,10 @@
 | Agência | ANM |
 | Cargo | Diretor |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2022-12-04)\* |
-| Votos na base | 724 (2021-08-23 a 2022-11-28) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim (a confirmar) 2022-12-04)\* |
+| Votos na base | 723 (primeiro voto 2021-08-23; último 2022-11-28) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
@@ -22,10 +22,14 @@ Diretor da ANM; nome aprovado na Comissão de Infraestrutura do Senado em jul/20
 - Cargo: Diretor
 - Situação: titular
 - Senado: 2021-07-08
+- Nomeação (DOU): 2021-07-30
+- Posse: 2021-08-11
+- Início: 2021-08-11
 - Fim: 2022-12-04
+- Fim (a confirmar): 2022-12-04
 - Confiança: baixa
 - Confirmado: nao
-- Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
+- Ato no DOU: Nomeação (DOU 30/07/2021, nº 143, Seção 2, segundo o Senado, MSF 20/2021)
 - Nota (obs_pesquisa): Caio Seabra ocupou a vaga dele
 - Nota (verificar): DOU (posse, fim)
 

@@ -9,7 +9,7 @@
 | Cargo | Diretor |
 | Status no perfil | ativo |
 | Situação (calculada de mandatos.json) | em exercício (fim legal 2029-05-24) |
-| Votos na base | 304 (2023-11-21 a 2026-11-17) |
+| Votos na base | 304 (primeiro voto 2023-11-21; último 2026-11-17) |
 | Formação | Engenharia Mecânica (Unifei, 2001); especializações em Direito Regulatório da Energia Elétrica (2008) e Análise de Impacto Regulatório (2016), UnB |
 | Unidade | GAB-IV |
 
@@ -20,6 +20,8 @@ Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do p
 Servidor da ANEEL desde 2007; superintendente de Fiscalização da Geração (2019–2023) e secretário nacional de Energia Elétrica do MME (2023–2025). Diretor desde set/2025.
 
 ## Mandato (mandatos.json)
+
+Primeiro voto na base (2023-11-21) é anterior ao início do mandato registrado (2025-08-29, campo `inicio`): não é erro; a pessoa pode ter votado antes (por exemplo, como diretor antes de assumir a Direção-Geral) ou o período anterior não está em `mandatos.json`. Confira os períodos abaixo.
 
 - Cargo: Diretor
 - Situação: titular

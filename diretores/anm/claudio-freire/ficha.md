@@ -7,10 +7,10 @@
 | Cargo | Diretor substituto; superintendente de Outorga |
 | Status no perfil | ativo |
 | Situação (calculada de mandatos.json) | ex-dirigente (fim 2026-11-10)\* |
-| Votos na base | 21 (2025-08-22 a 2025-08-22) |
+| Votos na base | 21 (primeiro voto 2025-08-22; último 2025-08-22) |
 | Formação | Engenheiro de minas (UFOP), mestre em Geociências (Unicamp), MBA (FGV) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
@@ -19,6 +19,8 @@ Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do p
 Engenheiro de minas (UFOP), mestre pela Unicamp; superintendente de Outorga da ANM e diretor substituto desde ago/2025.
 
 ## Mandato (mandatos.json)
+
+Primeiro voto na base (2025-08-22) é anterior ao início do mandato registrado (2025-12, campo `inicio`): não é erro; a pessoa pode ter votado antes (por exemplo, como diretor antes de assumir a Direção-Geral) ou o período anterior não está em `mandatos.json`. Confira os períodos abaixo.
 
 - Cargo: Diretor substituto
 - Situação: substituto

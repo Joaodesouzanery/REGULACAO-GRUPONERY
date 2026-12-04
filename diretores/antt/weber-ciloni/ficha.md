@@ -6,10 +6,10 @@
 | Agência | ANTT |
 | Cargo | Diretor (2018–2021) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2022-02-18; saída real ~2021-06 (último voto 2021-05-11))\* |
-| Votos na base | 865 (2019-03-12 a 2021-05-11) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2022-02-18; saída antes do fim legal registrada em mandatos.json; fim registrado 2021-06; último voto na base: 2021-05-11)\* |
+| Votos na base | 865 (primeiro voto 2019-03-12; último 2021-05-11) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 

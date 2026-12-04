@@ -9,7 +9,7 @@
 | Cargo | Diretor-geral |
 | Status no perfil | ativo |
 | Situação (calculada de mandatos.json) | em exercício (fim legal 2027-08-13) |
-| Votos na base | 2444 (2018-05-30 a 2026-11-17) |
+| Votos na base | 2444 (primeiro voto 2018-05-30; último 2026-11-17) |
 | Formação | Engenharia Elétrica (UFMA, 2002); mestrado em Engenharia Elétrica (UnB, 2009); pós-graduação em Administração/Estratégia (FGV, 2017) |
 | Unidade | Diretoria-Geral (GAB-I) |
 
@@ -20,6 +20,8 @@ Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do p
 Especialista em regulação da ANEEL desde 2005; foi superintendente de Transmissão e de Fiscalização, diretor (2018–2022) e é diretor-geral desde 15/8/2022. Antes, Cemar e Chesf.
 
 ## Mandato (mandatos.json)
+
+Primeiro voto na base (2018-05-30) é anterior ao início do mandato registrado (2022-08-15, campo `inicio`): não é erro; a pessoa pode ter votado antes (por exemplo, como diretor antes de assumir a Direção-Geral) ou o período anterior não está em `mandatos.json`. Confira os períodos abaixo.
 
 - Cargo: Diretor-Geral
 - Situação: titular

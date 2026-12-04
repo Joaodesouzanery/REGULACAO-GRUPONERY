@@ -6,8 +6,8 @@
 | Agência | ANEEL |
 | Cargo | Diretor |
 | Status no perfil | sem perfil canônico |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2024-05-24; saída real ~2025-06-10 (último voto 2025-06-10); voto posterior ao fim registrado; conferir) |
-| Votos na base | 1411 (2020-11-17 a 2025-06-10) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2024-05-24; último voto na base: 2025-06-10 (depois do fim registrado; conferir)) |
+| Votos na base | 1411 (primeiro voto 2020-11-17; último 2025-06-10) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 

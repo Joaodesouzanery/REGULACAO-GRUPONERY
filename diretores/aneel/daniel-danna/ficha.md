@@ -7,7 +7,7 @@
 | Cargo | não informado |
 | Status no perfil | sem perfil canônico |
 | Situação (calculada de mandatos.json) | sem mandato registrado (lacuna de dados, não ausência de mandato) |
-| Votos na base | 82 (2025-05-27 a 2025-08-27) |
+| Votos na base | 82 (primeiro voto 2025-05-27; último 2025-08-27) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 

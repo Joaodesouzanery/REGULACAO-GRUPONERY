@@ -4,16 +4,14 @@
 |---|---|
 | Nome completo | Alexandre Porto Mendes de Souza |
 | Agência | ANTT |
-| Cargo | perfil: Diretor (2021–2022) · mandatos.json: Diretor-Geral interino (2021) e diretor (divergem; conferir) |
+| Cargo | Diretor (2021–2022) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2025-02-18; saída real ~2021-08-24 (último voto 2021-08-24))\* |
-| Votos na base | 386 (2020-03-03 a 2021-08-24) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim (a confirmar) 2025-02-18; saída antes do fim legal registrada em mandatos.json; último voto na base: 2021-08-24)\* |
+| Votos na base | 386 (primeiro voto 2020-03-03; último 2021-08-24) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
-
-> Cargo diverge: perfil «Diretor (2021–2022)» × mandatos.json «Diretor-Geral interino (2021) e diretor».
 
 ## Minibio
 
@@ -21,13 +19,15 @@ Engenheiro eletricista, servidor da ANTT desde 2009 com passagem pela área ferr
 
 ## Mandato (mandatos.json)
 
+Primeiro voto na base (2020-03-03) é anterior ao início do mandato registrado (2021-02-18, campo `inicio`): não é erro; a pessoa pode ter votado antes (por exemplo, como diretor antes de assumir a Direção-Geral) ou o período anterior não está em `mandatos.json`. Confira os períodos abaixo.
+
 - Cargo: Diretor-Geral interino (2021) e diretor
 - Situação: titular
 - Senado: 2021-07-08
 - Nomeação (DOU): 2021-07-20
 - Início: 2021-02-18
 - Fim: 2025-02-18
-- Fim legal: 2025-02-18
+- Fim (a confirmar): 2025-02-18
 - Fim legal (tipo): saída antes do fim legal
 - Confiança: baixa
 - Confirmado: nao

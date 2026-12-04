@@ -9,7 +9,7 @@
 | Cargo | Diretor (2022–2026) |
 | Status no perfil | ex-dirigente (saída 2026-08-13) |
 | Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2026-08-13) |
-| Votos na base | 1198 (2022-08-16 a 2026-08-11) |
+| Votos na base | 1198 (primeiro voto 2022-08-16; último 2026-08-11) |
 | Unidade | GAB-III |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).

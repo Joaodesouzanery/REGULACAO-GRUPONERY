@@ -8,12 +8,14 @@
 | Agência | ANEEL |
 | Cargo | Secretário de leilões |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | sem mandato registrado (lacuna de dados, não ausência de mandato) |
-| Votos na base | 41 (2025-07-15 a 2025-08-27) |
+| Situação (calculada de mandatos.json) | não é diretor: cargo Secretário de leilões; votos registrados como substituto (segundo o perfil), relator em 7 itens entre 2025-07-15 e 2025-08-27 |
+| Votos na base | 41 (primeiro voto 2025-07-15; último 2025-08-27) |
 | Formação | Engenharia Elétrica (EFEI); mestrado e doutorado em Engenharia Elétrica (USP); pós-graduação (George Washington University) |
 | Unidade | Secretaria de Leilões (SEL) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
+
+> Não é diretor: cargo Secretário de leilões; votos registrados como substituto (segundo o perfil), relator em 7 itens entre 2025-07-15 e 2025-08-27. O perfil (tipo «superintendente») não o apresenta como diretor titular; a ficha lista os votos porque eles estão na base.
 
 ## Minibio
 
@@ -21,7 +23,7 @@ Secretário de Leilões (SEL) da ANEEL. Especialista em regulação da agência 
 
 ## Mandato (mandatos.json)
 
-Sem registro único em `data/<ag>/mandatos.json` para este nome (lacuna de dados, não ausência de mandato; ver `mandato.md`).
+Sem registro em `data/<ag>/mandatos.json`: o perfil diz que a pessoa não é diretor (ver a situação acima); `mandatos.json` cobre diretores e substitutos de diretoria (ver `mandato.md`).
 
 Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
 

@@ -64,11 +64,7 @@ for (dn,) in c.execute("select diretor from votos group by 1 order by count(*) d
     p = f"{R}/diretores/{slug(dn)}"; os.makedirs(p)
     open(f"{p}/perfil.md", "w").write(cons("perfil", dn))
     for t in temas: open(f"{p}/perfil_{t}.md", "w").write(cons("perfil", dn, "--tema", t))
-    with open(f"{p}/votos.csv", "w", newline="") as f:
-        w = csv.writer(f); w.writerow(["data", "reuniao", "item", "relator", "assunto", "voto", "categoria", "ts", "justificativa", "confianca", "link"])
-        for r in c.execute("select r.data, r.numero, i.item, i.relator, i.assunto, v.voto, v.categoria, v.ts, v.justificativa, v.confianca, r.video_id from votos v join itens i on i.id=v.item_id join reunioes r on r.id=i.reuniao_id where v.diretor=? order by r.data", (dn,)):
-            h = [int(x) for x in (r[7] or "0:0:0").split(":")][-3:]; s = sum(a * b for a, b in zip(reversed(h), (1, 60, 3600)))
-            w.writerow([*list(r)[:10], f"https://www.youtube.com/watch?v={r[10]}&t={s}s"])
+    open(f"{p}/votos.csv", "w", newline="", encoding="utf-8").write(L.votos_csv(c, dn, "data/analise"))  # mesma função do diretores_pasta.py; ata sem vídeo → link da ata (meta.url), nunca watch?v=ata_…
     open(f"{p}/mandato.md", "w").write(L.mandato_md(dn, mand))
     open(f"{p}/falas_audiencias.md", "w").write(L.falas_do_diretor(c, dn) or L.FALAS_VAZIAS)
 open(f"{R}/README.md", "w").write(f"""# {ag.upper()} — dados organizados

@@ -9,7 +9,7 @@
 | Cargo | Diretor (mandato até 18/02/2027) |
 | Status no perfil | ativo |
 | Situação (calculada de mandatos.json) | em exercício (fim legal 2027-02-18) |
-| Votos na base | 1160 (2023-02-09 a 2026-11-13) |
+| Votos na base | 1160 (primeiro voto 2023-02-09; último 2026-11-13) |
 | Formação | Escola Naval (1980); mestrado (1996) e doutorado em Ciências Navais (Escola de Guerra Naval); vice-almirante (RM1) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).

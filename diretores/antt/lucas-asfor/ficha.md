@@ -8,11 +8,11 @@
 | Agência | ANTT |
 | Cargo | Diretor (mandato até 18/02/2028) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício (fim legal 2028-02-18)\* |
-| Votos na base | 781 (2023-03-09 a 2026-11-09) |
+| Situação (calculada de mandatos.json) | em exercício (fim legal 2028-02-18); ato conferido no DOU em 2026-11-29; confirmação de posse/fim pendente |
+| Votos na base | 781 (primeiro voto 2023-03-09; último 2026-11-09) |
 | Formação | Direito (UFC); especialista em Direito Administrativo e mestre em Ciências Jurídico-Políticas (Univ. Lisboa); doutorando em Direito Processual (USP) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 
 ## Minibio
 

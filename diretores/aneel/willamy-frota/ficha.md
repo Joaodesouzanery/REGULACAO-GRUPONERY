@@ -9,7 +9,7 @@
 | Cargo | Diretor |
 | Status no perfil | ativo |
 | Situação (calculada de mandatos.json) | em exercício (fim legal 2029-05-24) |
-| Votos na base | 295 (2022-04-26 a 2026-11-17) |
+| Votos na base | 295 (primeiro voto 2022-04-26; último 2026-11-17) |
 | Formação | Engenharia Elétrica (UnB); mestrado em Planejamento de Sistemas Energéticos (Unicamp); doutorado em Engenharia Elétrica (UFPA); pós-doutorado (Unicamp); MBA (FGV) |
 | Unidade | GAB-V |
 
@@ -20,6 +20,8 @@ Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do p
 Ex-presidente da Manaus Energia, da Ceam e da Amazonas GT, ex-diretor da Eletronorte e ex-chefe de gabinete no MME. Diretor da ANEEL desde set/2025.
 
 ## Mandato (mandatos.json)
+
+Primeiro voto na base (2022-04-26) é anterior ao início do mandato registrado (2025-08-29, campo `inicio`): não é erro; a pessoa pode ter votado antes (por exemplo, como diretor antes de assumir a Direção-Geral) ou o período anterior não está em `mandatos.json`. Confira os períodos abaixo.
 
 - Cargo: Diretor
 - Situação: titular

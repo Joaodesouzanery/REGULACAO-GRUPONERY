@@ -8,8 +8,8 @@
 | Agência | ANTT |
 | Cargo | Diretor (desde set/2025) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício (fim legal 2030-02-18) |
-| Votos na base | 199 (2025-09-02 a 2026-11-09) |
+| Situação (calculada de mandatos.json) | em exercício (fim (a confirmar) 2030-02-18); ato conferido no DOU em 2026-11-29; confirmação de posse/fim pendente |
+| Votos na base | 199 (primeiro voto 2025-09-02; último 2026-11-09) |
 | Formação | Direito (UEPB); Engenharia Civil (UFCG) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
@@ -28,7 +28,7 @@ Diretor da ANTT desde 2025, na vaga de Luciano Lourenço; aprovado pelo Senado e
 - Início (nota): estimado: posse ≈ 01/09/2025 (95ª Ext., 02/09/2025: segundo dia no cargo); nomeado em 29/08/2025 (MSF 38/2025)
 - Fim: 2030-02-18
 - Fim (nota): estimado: início + 5 anos
-- Fim legal: 2030-02-18
+- Fim (a confirmar): 2030-02-18
 - Fim legal (tipo): não confirmado
 - Confiança: media
 - Confirmado: parcial

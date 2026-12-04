@@ -8,12 +8,12 @@
 | Agência | ANP |
 | Cargo | Diretor-Geral |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício (fim legal 2029-12-22)\* |
-| Votos na base | 240 (2025-09-05 a 2026-11-18) |
+| Situação (calculada de mandatos.json) | em exercício (fim (a confirmar) 2029-12-22)\* |
+| Votos na base | 240 (primeiro voto 2025-09-05; último 2026-11-18) |
 | Formação | Direito (UERJ); especialização em Direito Público (UNIDERP); mestrado em Direito Internacional (UERJ); fellow do Chartered Institute of Arbitration (FCIArb); Energy Law scholar (Universidade de Houston) |
 | Unidade | Diretoria-Geral (DG) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 ## Minibio
 
@@ -28,7 +28,7 @@ Procurador federal da AGU desde 2006: 12 anos na Procuradoria junto à ANP (2010
 - Posse: 2025-09-05
 - Início: 2025-08-29
 - Fim (nota): legal
-- Fim legal: 2029-12-22
+- Fim (a confirmar): 2029-12-22
 - Confiança: alta
 - Ato no DOU: Decreto de 28/08/2025 (DOU 29/08/2025, nº 164, Seção II, p. 2, segundo o Senado)
 - Fonte: <https://www25.senado.leg.br/web/atividade/materias/-/materia/166743>

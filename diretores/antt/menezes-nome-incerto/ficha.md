@@ -7,7 +7,7 @@
 | Cargo | não informado |
 | Status no perfil | sem perfil canônico |
 | Situação (calculada de mandatos.json) | sem mandato registrado (lacuna de dados, não ausência de mandato) |
-| Votos na base | 225 (2020-03-03 a 2021-07-06) |
+| Votos na base | 225 (primeiro voto 2020-03-03; último 2021-07-06) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 

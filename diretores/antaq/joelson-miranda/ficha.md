@@ -7,10 +7,10 @@
 | Cargo | Diretor interino (2020); superintendente SAF |
 | Status no perfil | ativo |
 | Situação (calculada de mandatos.json) | ex-dirigente (fim 2026-02-18)\* |
-| Votos na base | 66 (2020-08-27 a 2020-09-30) |
+| Votos na base | 66 (primeiro voto 2020-08-27; último 2020-09-30) |
 | Formação | Administração de Empresas (UniDF, 2004); especializações em Administração Pública (IBMEC) e Gestão Estratégica de RH |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 

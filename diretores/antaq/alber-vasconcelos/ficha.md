@@ -9,7 +9,7 @@
 | Cargo | Diretor (mandato até 13/12/2026) |
 | Status no perfil | ativo |
 | Situação (calculada de mandatos.json) | em exercício (fim legal 2026-12-13) |
-| Votos na base | 1251 (2023-02-09 a 2026-11-13) |
+| Votos na base | 1251 (primeiro voto 2023-02-09; último 2026-11-13) |
 | Formação | Engenharia Civil (UFC, 2001); mestrado em Engenharia Hidráulica e Ambiental (UFPR, 2003) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).

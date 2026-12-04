@@ -7,9 +7,9 @@
 | Cargo | Diretora interina; Diretora-Geral interina |
 | Status no perfil | sem perfil canônico |
 | Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-08-28)\* |
-| Votos na base | 162 (2024-02-08 a 2025-08-21) |
+| Votos na base | 162 (primeiro voto 2024-02-08; último 2025-08-21) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Sem perfil canônico: lacuna de dados (perfil ainda não levantado); o mandato vem de `mandatos.json`. Ver `pesquisador-dirigentes` (skill `perfis-dirigentes`).
 

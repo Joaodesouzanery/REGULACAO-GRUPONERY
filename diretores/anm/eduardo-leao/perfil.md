@@ -1,11 +1,11 @@
 # Perfil analítico — Eduardo Leão
 
-**Amostra:** presente em 35 das 35 reuniões analisadas em que há registro de presença/ausência; 672 votos; 117 relatorias. Amostra ainda pequena (poucas reuniões): leia como tendência observada, não como regra.
+**Amostra:** presente em 35 das 35 reuniões analisadas em que há registro de presença/ausência; 650 votos; 115 relatorias. Amostra ainda pequena (poucas reuniões): leia como tendência observada, não como regra.
 
-**Votos:** acompanha o relator 526 (94% dos votos em que não era relator) · relator 117 · vista pedida 5 · voto-vista divergente 0 · vencido 1 · outros/não captado 18
-**Como relator:** 109/117 relatorias aprovadas por unanimidade.
+**Votos:** acompanha o relator 506 (94% dos votos em que não era relator) · relator 115 · vista pedida 5 · voto-vista divergente 0 · vencido 1 · outros/não captado 18
+**Como relator:** 107/115 relatorias aprovadas por unanimidade.
 
-**Temas (nº de itens em que votou / relatorias):** outorga_titulos 316/59; recursos_recursais 185/20; outros 148/20; agregados_construcao 123/21; fiscalizacao_sancoes 79/24; garimpo_pla 43/5; cfem_arrecadacao 42/11; institucional 37/3; regulacao_normativa 34/7; ambiental_social 29/6; judicializacao 17/1; barragens_seguranca 12/6; minerais_criticos 9/4; participacao_social 6/0
+**Temas (nº de itens em que votou / relatorias):** outorga_titulos 304/57; recursos_recursais 180/20; outros 143/20; agregados_construcao 120/21; fiscalizacao_sancoes 77/24; garimpo_pla 42/5; cfem_arrecadacao 42/11; institucional 37/3; regulacao_normativa 34/7; ambiental_social 28/6; judicializacao 17/1; barragens_seguranca 12/6; minerais_criticos 9/4; participacao_social 6/0
 **Argumentos recorrentes nas justificativas registradas:** governança/rito (2); eficiência/celeridade (2); segurança viária (1); proporcionalidade (1); segurança jurídica (1); interesse público (1)
 **Tom (inferência da leitura, não métrica):** enfático sobre consequências sociais da 'letra fria da lei' | questionador | propositivo
 
@@ -90,8 +90,6 @@
 - **RD 17 (2020-06-17)**, item 1.3.12 — Cancelamento do grupamento mineiro 176/2001 (grafita, MG), com sustentação oral do gerente de geologia Lairton Oliveira · voto: *relator, aprova* (relator, conf. alta) · [vídeo](https://www.youtube.com/watch?v=y9MYTRVPaqk&t=615s) · resultado: aprovado por unanimidade
 - **RD 17 (2020-06-17)**, item 1.3.13 — Novo grupamento mineiro de nove concessões de lavra de grafita (MG) e instituição de duas servidões minerais · voto: *relator, aprova* (relator, conf. alta) · [vídeo](https://www.youtube.com/watch?v=y9MYTRVPaqk&t=691s) · resultado: aprovado por unanimidade
 - **RD 17 (2020-06-17)**, item 1.3.1 — Caducidade da concessão de lavra de calcário (RN) por abandono, sem defesa desde 2018 · voto: *relator, aprova* (relator, conf. alta) · [vídeo](https://www.youtube.com/watch?v=y9MYTRVPaqk&t=3901s) · resultado: aprovado por unanimidade
-- **RD 17 (2020-06-17)**, item 1.3.2 — Prorrogação do prazo para início da lavra (argila e calcário) para obter licença de operação · voto: *relator, aprova* (relator, conf. alta) · [vídeo](https://www.youtube.com/watch?v=y9MYTRVPaqk&t=4160s) · resultado: aprovado por unanimidade (prorrogação de 1 ano, pedido era de 2)
-- **RD 17 (2020-06-17)**, item 1.3.3 — Prorrogação do prazo para início da lavra de argila (crise econômica) · voto: *relator, aprova* (relator, conf. alta) · [vídeo](https://www.youtube.com/watch?v=y9MYTRVPaqk&t=4240s) · resultado: aprovado por unanimidade
 - **RD 17 (2020-06-17)**, item 1.3.4 a 1.3.10 — Outorga em bloco de 11 portarias de lavra (argila, granito, dolomito, areia, saibro, brita) em SP, PR e RN · voto: *relator, aprova* (relator, conf. alta) · [vídeo](https://www.youtube.com/watch?v=y9MYTRVPaqk&t=4350s) · resultado: aprovado por unanimidade
 - **RD 17 (2020-06-17)**, item 1.3.14 — Grupamento mineiro de duas portarias de lavra de sienito (MG) · voto: *relator, aprova* (relator, conf. alta) · [vídeo](https://www.youtube.com/watch?v=y9MYTRVPaqk&t=4590s) · resultado: aprovado por unanimidade
 - **RD 17 (2020-06-17)**, item 1.3.15 — Aprovação de relatório de reavaliação de reservas de granito para revestimento (Colatina-ES), reserva medida lida como 11,2 milhões t · voto: *relator, aprova* (relator, conf. alta) · [vídeo](https://www.youtube.com/watch?v=y9MYTRVPaqk&t=4670s) · resultado: aprovado por unanimidade

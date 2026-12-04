@@ -6,10 +6,10 @@
 | Agência | ANEEL |
 | Cargo | Diretor |
 | Status no perfil | sem perfil canônico |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim registrado 2022-08; saída real ~2022-11-29 (último voto 2022-11-29); voto posterior ao fim registrado; conferir)\* |
-| Votos na base | 1415 (2018-10-16 a 2022-11-29) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim registrado 2022-08; último voto na base: 2022-11-29 (depois do fim registrado; conferir))\* |
+| Votos na base | 1415 (primeiro voto 2018-10-16; último 2022-11-29) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Sem perfil canônico: lacuna de dados (perfil ainda não levantado); o mandato vem de `mandatos.json`. Ver `pesquisador-dirigentes` (skill `perfis-dirigentes`).
 

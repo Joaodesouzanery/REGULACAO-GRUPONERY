@@ -9,7 +9,7 @@
 | Cargo | Diretora substituta |
 | Status no perfil | ativo |
 | Situação (calculada de mandatos.json) | em exercício (substituto; sem data de fim registrada) |
-| Votos na base | 249 (2025-01-28 a 2026-11-17) |
+| Votos na base | 249 (primeiro voto 2025-01-28; último 2026-11-17) |
 | Formação | Engenharia Civil (UnB); mestrado em Gestão Econômica do Meio Ambiente (UnB); pós-graduação (George Washington University); MBA Gestão de Empresas de Energia Elétrica (FGV) |
 | Unidade | GAB-III |
 
@@ -20,6 +20,8 @@ Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do p
 Especialista em regulação da ANEEL desde 2007; superintendente da SCE desde 2023. Diretora substituta em jan–jul/2025 e de novo desde 14/8/2026, na vaga de Fernando Mosna.
 
 ## Mandato (mandatos.json)
+
+Primeiro voto na base (2025-01-28) é anterior ao início do mandato registrado (2026-08-14, campo `inicio`): não é erro; a pessoa pode ter votado antes (por exemplo, como diretor antes de assumir a Direção-Geral) ou o período anterior não está em `mandatos.json`. Confira os períodos abaixo.
 
 - Cargo: Diretora substituta (lista tríplice; superintendente SCE)
 - Situação: substituta

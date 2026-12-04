@@ -6,10 +6,10 @@
 | Agência | ANTAQ |
 | Cargo | Diretora (2021–2026) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2026-02-18; saída real ~2026-03-24 (último voto 2026-03-24); voto posterior ao fim registrado; conferir)\* |
-| Votos na base | 1478 (2021-08-23 a 2026-03-24) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim (a confirmar) 2026-02-18; último voto na base: 2026-03-24 (depois do fim registrado; conferir))\* |
+| Votos na base | 1478 (primeiro voto 2021-08-23; último 2026-03-24) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 
@@ -25,7 +25,7 @@ Especialista em regulação de carreira da ANTAQ, ex-diretora de Gestão de Cont
 - Nomeação (DOU): 2021-07-20
 - Início: 2021-07-20
 - Fim: 2026-02-18
-- Fim legal: 2026-02-18
+- Fim (a confirmar): 2026-02-18
 - Confiança: alta
 - Confirmado: parcial
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

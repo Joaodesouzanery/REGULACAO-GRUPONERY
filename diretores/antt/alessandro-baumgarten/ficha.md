@@ -6,11 +6,11 @@
 | Agência | ANTT |
 | Cargo | Diretor substituto (fev–ago/2026); superintendente de Transporte Ferroviário |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2026-08-21)\* |
-| Votos na base | 78 (2026-02-27 a 2026-08-14) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim (estimado) 2026-08-21)\* |
+| Votos na base | 78 (primeiro voto 2026-02-27; último 2026-08-14) |
 | Formação | Direito (PUC-Campinas, 1997); pós em Direito Público (PUC Minas); Executive Master em Gestão Global (ISCTE Lisboa); MBA Executivo (FGV) |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
 
 > Status «ativo» no perfil diverge da situação calculada (mandato encerrado em `mandatos.json`): perfil a atualizar.
 

@@ -6,8 +6,8 @@
 | Agência | ANM |
 | Cargo | Diretor (mandato encerrado dez/2025) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-12; fim legal 2025-12-04) |
-| Votos na base | 2942 (2019-08-20 a 2025-12-17) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2025-12-04; último voto na base: 2025-12-17 (depois do fim registrado; conferir)); ato conferido no DOU em 2026-11-29; confirmação de posse/fim pendente |
+| Votos na base | 2918 (primeiro voto 2019-08-20; último 2025-12-17) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 

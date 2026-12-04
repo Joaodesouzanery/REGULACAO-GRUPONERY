@@ -3,7 +3,8 @@ Uso: python3 pipeline/diretores_pasta.py <antt|anm|antaq|aneel|anp|todas> [--cor
 Lê o banco (antt: data/regulacao.db; demais: data/<ag>/regulacao.db), data/<ag>/mandatos.json e data/<ag>/dirigentes (antt: data/dirigentes), tudo SÓ para leitura.
 Nunca apaga nada (ex-diretor permanece): só sobrescreve os arquivos que ele mesmo gera; só copia foto que o perfil já traz E que tem foto_fonte registrada (não baixa nada).
 Chave da pessoa = nome_chave do perfil == votos.diretor (exato); quem vota sem perfil ganha ficha mínima. Superintendentes não têm pasta aqui.
---corrigir-agencias: reescreve SÓ agencias/<ag>/diretores/<nome>/mandato.md e falas_audiencias.md (casamento exato, sem «primeiro nome») e cria agencias/<ag>/diretores/README.md.
+--corrigir-agencias: reescreve SÓ agencias/<ag>/diretores/<nome>/mandato.md, falas_audiencias.md e votos.csv (casamento exato, sem «primeiro nome»; votos.csv com o link
+de ata no lugar do link inexistente do YouTube, mesma função L.votos_csv do organizar.py) e cria agencias/<ag>/diretores/README.md.
 Depois de rodar organizar.py (que recria agencias/<ag>/diretores/), rode este script de novo. Funções em pipeline/diretores_lib.py."""
 import atexit, csv, datetime, glob, io, itertools, json, os, shutil, sqlite3, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.realpath(__file__))
@@ -196,6 +197,7 @@ def corrigir_agencia(ag, conn, votantes, mand, st):
         if not os.path.isdir(p): continue
         n += 1
         ndiff += gravar(f"{p}/mandato.md", L.mandato_md(nome, mand)) + gravar(f"{p}/falas_audiencias.md", L.falas_do_diretor(conn, nome, analise_dir=caminhos(ag)["analise"]) or L.FALAS_VAZIAS)
+        ndiff += gravar(f"{p}/votos.csv", votos_csv(conn, nome, ag))
     st["agencias"] = f"{n} pastas conferidas, {ndiff} arquivos reescritos"
 
 
@@ -207,7 +209,7 @@ def readme_agencia(ag, lista):
     for sl, nome in lista:
         aqui = f"[{sl}/]({sl}/)" if os.path.isdir(f"{R}/{sl}") else "(ainda não gerada: rode `organizar.py`)"
         t.append(f"| {nome} | {aqui} | [diretores/{ag}/{sl}/](../../../diretores/{ag}/{sl}/ficha.md) |")
-    t += ["", "Esta cópia pode estar defasada até o próximo `organizar.py`. Depois de `organizar.py {ag}` (que recria esta pasta), rode `python3 pipeline/diretores_pasta.py {ag} --corrigir-agencias` para refazer este índice e os arquivos de mandato e falas.".replace("{ag}", ag), ""]
+    t += ["", "Esta cópia pode estar defasada até o próximo `organizar.py`. Depois de `organizar.py {ag}` (que recria esta pasta), rode `python3 pipeline/diretores_pasta.py {ag} --corrigir-agencias` para refazer este índice e os arquivos de mandato, falas e votos (link de ata no lugar do link inexistente do YouTube).".replace("{ag}", ag), ""]
     gravar(f"{R}/README.md", "\n".join(t))
 
 
@@ -240,7 +242,7 @@ def readme_geral():
          "- `votos.csv` é o gabarito da conferência cega: o conferente nunca abre `diretores/**`.",
          "- Repositório público: só dado público, retratos oficiais e minibios de fonte pública. Motivo de saída ou afastamento de pessoa só aparece com URL pública no próprio texto; sem URL, fica apenas o fato oficial (data e ato). Nada de fonte interna ou de terceiros recebida do usuário.", "",
          "## Regerar", "",
-         "`python3 pipeline/05_indexar.py && python3 pipeline/diretores_pasta.py todas` (ou uma agência: `antt`, `anm`, `antaq`, `aneel`, `anp`). Para agências fora da ANTT o script monta a raiz virtual por conta própria e lê `data/<ag>/regulacao.db`. Com `--corrigir-agencias` também reescreve `mandato.md` e `falas_audiencias.md` em `agencias/<ag>/diretores/<nome>/`. A segunda rodada seguida deve reescrever 0 arquivos.", ""]
+         "`python3 pipeline/05_indexar.py && python3 pipeline/diretores_pasta.py todas` (ou uma agência: `antt`, `anm`, `antaq`, `aneel`, `anp`). Para agências fora da ANTT o script monta a raiz virtual por conta própria e lê `data/<ag>/regulacao.db`. Com `--corrigir-agencias` também reescreve `mandato.md`, `falas_audiencias.md` e `votos.csv` em `agencias/<ag>/diretores/<nome>/`. A segunda rodada seguida deve reescrever 0 arquivos.", ""]
     gravar(f"{base}/README.md", "\n".join(t))
 
 

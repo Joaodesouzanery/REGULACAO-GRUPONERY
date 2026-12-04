@@ -9,7 +9,7 @@
 | Cargo | Diretor (mandato até 13/12/2027); DG interino 2025 |
 | Status no perfil | ativo |
 | Situação (calculada de mandatos.json) | em exercício (fim legal 2027-12-13) |
-| Votos na base | 1192 (2023-02-09 a 2026-11-13) |
+| Votos na base | 1192 (primeiro voto 2023-02-09; último 2026-11-13) |
 | Formação | Direito (UniCEUB, 2011); especialização em Direito Tributário (IBET); LL.M. em Direito Empresarial e MBA (FGV) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).

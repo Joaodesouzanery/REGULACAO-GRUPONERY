@@ -8,17 +8,19 @@
 | Agência | ANM |
 | Cargo | Diretor (afastado em 2025) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | afastado desde set/2025 (ANM não declarou vacância; Despacho DOU 05/08/2026); último dia do mandato; fim legal 2026-12-04; último voto na base em 2026-03-25, posterior ao afastamento registrado; conferir\* |
-| Votos na base | 1188 (2023-05-10 a 2026-03-25) |
+| Situação (calculada de mandatos.json) | afastado desde set/2025 (ANM não declarou vacância; Despacho DOU 05/08/2026); último dia do mandato; fim legal 2026-12-04; último voto na base em 2026-03-25, posterior ao afastamento registrado; conferir; ato conferido no DOU em 2026-11-29; confirmação de posse/fim pendente |
+| Votos na base | 1188 (primeiro voto 2023-05-10; último 2026-03-25) |
 | Formação | Advogado; mestre em Direito (Minerário e Empresarial); especialista em Direito Ambiental |
 
-Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* mandato não conferido no DOU (`confirmado` = não ou `dou_conferido` ausente).
+Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
 
 ## Minibio
 
 Advogado, mestre em Direito Minerário; diretor da ANM aprovado no Senado em dez/2023; afastado em 2025.
 
 ## Mandato (mandatos.json)
+
+Primeiro voto na base (2023-05-10) é anterior ao início do mandato registrado (2023-12-27, campo `inicio`): não é erro; a pessoa pode ter votado antes (por exemplo, como diretor antes de assumir a Direção-Geral) ou o período anterior não está em `mandatos.json`. Confira os períodos abaixo.
 
 - Cargo: Diretor
 - Situação: afastado desde set/2025 (ANM não declarou vacância; Despacho DOU 05/08/2026)
