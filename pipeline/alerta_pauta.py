@@ -62,7 +62,7 @@ def itens_cliente(p):
 
 def situacao_pauta(it, p, its_base):
     """Item de pauta já realizada: resultado no vídeo (base) pelo número do processo; futura: «em pauta»."""
-    if str(p["data"])[:10] >= AC.HOJE.isoformat(): return "em pauta (reunião ainda não realizada)"
+    if str(p["data"])[:10] >= AC.HOJE.isoformat(): return "em pauta"
     k = prazos.chave(it["processo"]) if it["processo"] else None
     for i in AC.itens_do_dia(its_base, str(p["data"])[:10]):
         if k and prazos.chave(i["processo"]) == k:
@@ -103,7 +103,7 @@ def matriz(precs, st, rel_foco, com_grupo=True):
         if n == rel_foco: est += '<td class="v r">relator(a)</td>'; continue
         if not s or not s["base_pos"]: est += f'<td class="v">{AC.PRIOR:.0%}<span class="mt">sem voto no tema (n=0)</span></td>'; continue
         est += f'<td class="v">{100 * s["p"]:.0f}%<span class="mt">n={s["base_pos"]}{"; amostra insuficiente" if s["base_pos"] < 5 else ""}</span></td>'
-    corpo += f'<tr class="gh"><td colspan="{len(cols) + 3}">Estimativa de acompanhar o relator no tema <span class="est2">inferência</span></td></tr><tr><td colspan="3" style="font-size:9.5pt">3 anos até {fmtd(AC.ULT)}; (acompanhou + {AC.PESO} × {AC.PRIOR:.2f}) ÷ (decididos + {AC.PESO})</td>{est}</tr>' if st else ""
+    corpo += f'<tr><td colspan="3" style="font-size:10pt"><b>Estimativa de acompanhar o relator</b> <span class="est2">inferência</span><span class="mt">n = decididos no tema, 3 anos até {fmtd(AC.ULT)}</span></td>{est}</tr>' if st else ""
     cab_h = f'<tr><th style="width:30%">Caso (data, sessão, item e assunto)</th><th style="width:10%">Resultado</th><th style="width:15%">Relator(a)</th>{"".join(cab(n) for n in cols)}</tr>'
     return f'<table class="vm">{cab_h}{corpo}</table>', n_prec
 
@@ -142,7 +142,7 @@ def main(P):
         for i in sorted([x for x in its if DF.eh_decisao(x["resultado"])], key=lambda x: (x["data"], x["id"]), reverse=True):
             if len(focos) >= 1: break
             focos.append({"kind": "recente", "txt": AC.limpa(i["assunto"]), "rot": f"a decisão mais recente do recorte ({fmtdm(i['data'])}/{i['data'][2:4]}, {sess(i)})", "relator": canon(i["relator"] or "") or (i["relator"] or "").strip(" ,;"), "item": i, "proc": i["processo"]})
-    n_por = 3 if (len(focos) <= 1 and cli) else 2  # layout: 1 página
+    n_por = 2  # layout: 1 página
     precs = [(f_, AC.precedentes(f_, ids_rec, n=n_por)) for f_ in focos]
     ct = collections.Counter()
     for f_, pr in precs:
@@ -154,16 +154,16 @@ def main(P):
     teste = (f"{int(ULT[:4]) - 1}-01-01", ULT)
     bt = AC.backtest(temas, *teste) if temas else (0, 0, 0)
     rel0 = (focos[0]["relator"] if focos else None)
-    rel0 = rel0 if rel0 in AC.BOARD else None
+    rel0 = rel0 if (rel0 in AC.BOARD and PA and cli) else None  # relator só vale para item da pauta; caso de referência não tem relator «de hoje»
     pu, pdv, nv = AC.previsao_item(rel0, st) if st else (None, None, 0)
     nome_t = " e ".join(AC.rtema(t) for t in temas) or "tema do cliente"
     FONTE_CAL = AC.FONTE_CAL; COLETA = AC.COLETA or HOJE
 
     # ---------------------------------------------------------------- notas «O que observar» (máx. 5, por urgência)
     notas = []
-    if X_REF and X_REF["data"] >= hoje:
+    if P_REF and X_REF and X_REF["data"] >= hoje:
         tx, tv = AC.transmissao(X_REF)
-        notas.append((X_REF["data"], f"<b>{fmtd(X_REF['data'])}</b> · {E(rotulo)} ({E(re.split(r' (?:no|na|em|por|com) ', str(X_REF.get('formato') or 'formato não informado'))[0])}; {E(tx)})." + (" Sem transmissão: o resultado só aparece na ata." if tv is False else " Transmitida: o resultado vem com link no minuto no dia seguinte.")))
+        notas.append((X_REF["data"], f"<b>{fmtd(X_REF['data'])}</b> · {E(rotulo)}; {E(tx)}." + (" Sem transmissão: o resultado só aparece na ata." if tv is False else " Transmitida: o resultado vem com link no minuto no dia seguinte.")))
     elif not AC.CAL or all(x["data"] < hoje for x in AC.CAL):
         notas.append(("9", f"Próxima reunião oficial: não localizada em {E(FONTE_CAL)} até {fmtd(COLETA)}; o calendário é recoletado todo dia 1 e quando a agência publica pauta."))
     for it in cli[:3]:
@@ -190,7 +190,7 @@ def main(P):
     pub = f" em {fmtd(P_REF['pauta_publicada_em'])}" if P_REF and P_REF.get("pauta_publicada_em") else ""
     lk = f' · <a href="{P_REF["pauta"]}">pauta oficial</a>' if P_REF and P_REF.get("pauta") else ""
     prox_txt = ""
-    if PX and not (P_REF and str(P_REF["data"])[:10] == PX["data"]):
+    if PX and ref and str(ref["data"])[:10] != PX["data"]:  # com pauta do cliente, a reunião já está na nota «O que observar»
         tx, tv = AC.transmissao(PX)
         prox_txt = f'<div class="pst"><b>Próxima reunião: {fmtd(PX["data"])}</b><span>{E(AC.rotulo_reuniao(PX))}, {E(re.split(r" (?:no|na|em|por|com) ", str(PX.get("formato") or "formato não informado"))[0])}; {E(tx)}{"; resultado só na ata" if tv is False else ""}</span></div>'
     if PA:
@@ -199,9 +199,9 @@ def main(P):
         for it in cli[:3]:
             rel = canon(it["relator"]) or it["relator"].strip() or "—"
             quem = {"parte": f"{NOME} é parte", "nomeada": f"{NOME} nomeada", "par": "par: " + (AC.par_do_setor(it["interessado"], it["assunto"]) or "setor"), "setor": "item do setor"}[it["_papel"]]
-            rows.append([f"<b>{E(it['item'])}</b>", E(it["processo"]) or "—", W(nomed(rel)), W(corte(it["assunto"], 110)), E(quem), situacao_pauta(it, PA, AC.ALL)])
+            rows.append([f"<b>{E(it['item'])}</b>", W(it["processo"] or "—"), W(nomed(rel)), W(corte(it["assunto"], 110)), E(quem), situacao_pauta(it, PA, AC.ALL)])
         resto = len(cli) - len(rows)
-        esq = d.tabela(["Item", "Processo", "Relator(a)", "Assunto", "Papel", "Situação"], rows, ["5%", "17%", "15%", "35%", "13%", "15%"]).replace('class="tt"', 'class="tt cmp"')
+        esq = d.tabela(["Item", "Processo", "Relator(a)", "Assunto", "Papel", "Situação"], rows, ["7%", "22%", "13%", "28%", "12%", "18%"]).replace('class="tt"', 'class="tt cmp"')
         esq += f'<p style="font-size:10pt;margin:0">+ {plural(resto, "item do cliente", "itens do cliente")} na pauta não mostrados (pauta completa no link).</p>' if resto > 0 else ""
     else:
         if ref:
@@ -218,26 +218,26 @@ def main(P):
             t = next((x for x in AC.ITEM_TEMAS.get(i["id"], []) if not AC.PROC.search(x)), None)
             if t: por_t[t].append(i)
         rows = []
-        for t, ls in sorted(por_t.items(), key=lambda kv: (-len(kv[1]), kv[0]))[:4]:
+        for t, ls in sorted(por_t.items(), key=lambda kv: (-len(kv[1]), kv[0]))[:3]:
             u = max(ls, key=lambda x: (x["data"], x["id"])); r, _ = rot(u)
             rows.append([W(AC.rtema(t)), f"{len(ls)}", f"<b>{fmtd(u['data'])}</b> · {E(sess(u))}, item {E(str(u['item'])[:10])}", f'{E(r)} <a href="{AC.link_item(u)}">▶</a>'])
         n3 = sum(len(v) for v in por_t.values())
         if rows:
-            esq = (f'<h3 class="sm">Temas do cliente que historicamente chegam à pauta (últimos 3 anos, n={n3}{"; n baixo" if n3 < 20 else ""})</h3>'
-                   + d.tabela(["Tema", "Itens", "Última vez na pauta", "Resultado"], rows, ["34%", "9%", "33%", "24%"]).replace('class="tt"', 'class="tt cmp"'))
+            esq = (f'<h3 class="sm">Temas do cliente que chegam à pauta (3 anos, n={n3}{"; n baixo" if n3 < 20 else ""})</h3>'
+                   + d.tabela(["Tema", "Itens", "Última vez na pauta", "Resultado"], rows, ["26%", "8%", "36%", "30%"]).replace('class="tt"', 'class="tt cmp"'))
         else:
             esq = f'<p>Nenhum item do recorte nos últimos 3 anos na base até {fmtd(ULT)}: não há tema do cliente com histórico de pauta para mostrar.</p>'
     topo = f'<div class="al3"><div>{esq}</div><div>{d.notas_box(notas)}</div></div>'
     mat, n_prec = matriz(precs, st, rel0, len(focos) > 1) if precs else ("", 0)
     if n_prec:
-        ref_txt = "" if (PA and cli) else ' <span class="est2">referência do tema, não é item da pauta</span>'
+        ref_txt = "" if (PA and cli) else ' <span class="est2">referência do tema; não é item da pauta</span>'
         if pdv is None: pv = ""
         elif bt[1]:
-            pv = (f'<div class="pst"><b>Previsão <span class="est2">inferência</span></b><span>chance de ao menos um voto divergente{" no item " + E(str(cli[0]["item"])) if PA and cli else " num caso do tema"}: <b>{100 * pdv:.0f}%</b> ({nv} diretor(es) de hoje). '
-                  f'Backtest: <b>{bt[0]} de {bt[1]}</b> acertos da regra «unânime se a estimativa conjunta passa de 50%», {mm_aaaa(teste[0])} a {mm_aaaa(teste[1])}{" (n baixo)" if bt[1] < 20 else ""}. Tema: {E(nome_t)}.</span></div>')
+            pv = (f'<div class="pst"><b>Previsão <span class="est2">inferência</span></b><span>chance de ao menos um voto divergente{" no item " + E(str(cli[0]["item"])) if PA and cli else " num caso do tema"}: <b>{100 * pdv:.0f}%</b> ({nv} diretores de hoje). '
+                  f'Backtest: <b>{bt[0]} de {bt[1]}</b> acertos da regra «unânime se a estimativa conjunta passa de 50%», {mm_aaaa(teste[0])} a {mm_aaaa(teste[1])}{" (n baixo)" if bt[1] < 20 else ""}. Tema {E(nome_t)}.</span></div>')
         else:
             pv = f'<div class="pst"><b>Previsão <span class="est2">inferência</span></b><span>backtest com n insuficiente (nenhuma decisão do tema com relator e votos entre {mm_aaaa(teste[0])} e {mm_aaaa(teste[1])}): sem previsão numérica.</span></div>'
-        corpo = status + prox_txt + topo + f'<h3 class="sm">Como cada diretor votou em casos parecidos (mais recentes primeiro){ref_txt}</h3>{mat}{pv}'
+        corpo = status + prox_txt + topo + f'<h3 class="sm">Como cada diretor votou em casos parecidos{ref_txt}</h3>{mat}{pv}'
     else:
         corpo = status + prox_txt + topo + f'<p>Casos parecidos: nenhum caso decidido com ligação de tema e de entidade localizado na base até {fmtd(ULT)}.</p>'
     if PA and cli:
@@ -246,7 +246,7 @@ def main(P):
         tit = f"Alerta pré-pauta: pauta de {fmtdm(ref['data'])}/{ref['data'][2:4]} ({rotulo}) sem item do cliente"
     else:
         tit = "Alerta pré-pauta: pauta ainda não localizada" + (f"; próxima reunião em {fmtd(PX['data'])}" if PX else "")
-    rod = (f"Recorte: {E(corte(EMP.get('recorte_rotulo') or 'entidade como parte', 90))}. Só a pauta oficial define o que será votado. «—» = não votou ou ainda não era diretor; lilás = divergência ou voto vencido. "
+    rod = (f"Recorte: {E(corte(EMP.get('recorte_rotulo') or 'entidade como parte', 90))}. Só a pauta oficial define o que será votado. «—» = não votou ou não era diretor; lilás = divergência ou vencido. "
            f"Base até a reunião de {fmtd(ULT)}. Emitido em {HOJE:%d/%m/%Y}.")
     S = [d.tecnica("01 · Alerta", tit, corpo, AG, rod, logo_cliente=EMP.get("logo"))]
 
@@ -264,7 +264,7 @@ def main(P):
         uc = max(x["data"] for x in AC.CAL)
         falta.append(f"<li><b>Calendário oficial:</b> {len(AC.CAL)} datas de {fmtd(min(x['data'] for x in AC.CAL))} a {fmtd(uc)} ({E(FONTE_CAL)}, coleta de {fmtd(COLETA)})" + (f"; depois de {fmtd(uc)}: não localizado até {fmtd(COLETA)}." if uc < (HOJE + datetime.timedelta(days=45)).isoformat() else ".") + "</li>")
     npa = sum(1 for p in AC.PAUTAS if p.get("itens"))
-    falta.append(f"<li><b>Pauta:</b> " + (f"a de {fmtd(PA['data'])} foi lida e tem item do cliente" if PA else (f"a de {fmtd(ref['data'])} foi lida e não tem item do cliente" if ref else f"nenhuma pauta publicada localizada em {E(FONTE_CAL)} até {fmtd(COLETA)}")) + f"; {plural(npa, 'pauta lida', 'pautas lidas')} no total.</li>")
+    falta.append(f"<li><b>Pauta:</b> " + (f"a de {fmtd(PA['data'])} foi lida e tem item do cliente" if PA else (f"a de {fmtd(ref['data'])} foi lida e não tem item do cliente" if ref else f"nenhuma pauta publicada localizada em {E(FONTE_CAL)} até {fmtd(COLETA)}")) + f".</li>")
     falta.append(f"<li><b>Fora da base:</b> circuitos deliberativos, itens sigilosos e votos escritos (SEI) não estão nos vídeos.</li>")
     fontes = []
     if P_REF and P_REF.get("pauta"): fontes.append(f'<li>Pauta de {fmtd(P_REF["data"])}: <a href="{P_REF["pauta"]}">{E(AC.fonte_curta(P_REF["pauta"], 4))}</a></li>')
@@ -273,7 +273,7 @@ def main(P):
     fontes.append(f"<li>Vídeos oficiais das reuniões no canal da {E(NAG)} (cada caso traz o link no minuto).</li>")
     fontes.append("<li>Mandatos e atos de nomeação: Diário Oficial da União e Senado Federal, conforme <i>mandatos</i> da base.</li>")
     corpo2 = (leg + f'<div class="qa2"><div class="it"><b class="q">Conferência cega (amostra de itens lida por um 2º leitor)</b><p>{E(q)}. Mede a consistência entre dois leitores da mesma legenda, não a verdade absoluta.</p></div>'
-              f'<div class="it"><b class="q">Previsão</b><p>Inferência, com n por diretor, backtest e rótulo; não substitui a publicação oficial nem orientação jurídica. Legenda automática: nomes e números podem estar errados.</p></div></div>'
+              f'<div class="it"><b class="q">Previsão</b><p>Inferência, com n por diretor, backtest e rótulo; não substitui a publicação oficial nem orientação jurídica. Estimativa de acompanhar o relator = (acompanhou + {AC.PESO} × {str(round(AC.PRIOR, 2)).replace('.', ',')}) ÷ (decididos + {AC.PESO}); {str(round(AC.PRIOR * 100))}% = taxa geral. Legenda automática: nomes e números podem estar errados.</p></div></div>'
               f'<div class="al3"><div><h3 class="sm">O que não está coberto</h3><ul class="arr">{lac}{"".join(falta)}</ul></div><div><h3 class="sm">Fontes</h3><ul class="arr fnt">{"".join(fontes)}</ul></div></div>')
     exemplo = "Exemplo com dados públicos. " if ("_prospeccao" in P or EMP.get("demo")) else ""
     S.append(d.tecnica("02 · Cobertura", "Cobertura e fontes: até onde vai a base e o que falta", corpo2, AG,
