@@ -6,7 +6,7 @@
 | Agência | ANTT |
 | Cargo | Diretor (até 18/02/2025) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-02-13; fim legal 2025-02-18)\* |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2025-02-13; prazo legal (a confirmar em ato) 2025-02-18)\* |
 | Votos na base | 619 (primeiro voto 2022-04-28; último 2025-02-13) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
@@ -27,8 +27,8 @@ Diretor da ANTT de 2022 a fev/2025 (MSF 24/2022).
 - Início (nota): estimado: primeiro voto em 28/04/2022
 - Fim: 2025-02-13
 - Fim (nota): estimado: último voto em 13/02/2025; Agência iNFRA: mandato terminou em fev/2025 (vaga ocupada depois por Alex Azevedo)
-- Fim legal: 2025-02-18
-- Fim legal (tipo): legal
+- Prazo legal (a confirmar em ato): 2025-02-18
+- Origem da data de fim (`fim_legal_tipo`): legal
 - Confiança: media
 - Confirmado: parcial (Senado+DOU por notícias; posse não confirmada)
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

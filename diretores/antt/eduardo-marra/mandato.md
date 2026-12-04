@@ -6,6 +6,7 @@
  "situacao": "substituto (provável)",
  "inicio": null,
  "fim": "2021-08",
+ "fim_tipo": "aproximado (só mês/ano conhecido)",
  "fonte": "relatório anual 2021 da ANTT lista como diretor em exercício; Guilherme Sampaio ocupou sua vaga segundo a RD 912",
  "confianca": "media",
  "verificar": "nome completo e datas",

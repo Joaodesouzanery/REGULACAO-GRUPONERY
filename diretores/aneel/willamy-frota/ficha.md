@@ -8,7 +8,7 @@
 | Agência | ANEEL |
 | Cargo | Diretor |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício (fim legal 2029-05-24) |
+| Situação (calculada de mandatos.json) | em exercício (fim (a confirmar) 2029-05-24) |
 | Votos na base | 295 (primeiro voto 2022-04-26; último 2026-11-17) |
 | Formação | Engenharia Elétrica (UnB); mestrado em Planejamento de Sistemas Energéticos (Unicamp); doutorado em Engenharia Elétrica (UFPA); pós-doutorado (Unicamp); MBA (FGV) |
 | Unidade | GAB-V |
@@ -21,14 +21,14 @@ Ex-presidente da Manaus Energia, da Ceam e da Amazonas GT, ex-diretor da Eletron
 
 ## Mandato (mandatos.json)
 
-Primeiro voto na base (2022-04-26) é anterior ao início do mandato registrado (2025-08-29, campo `inicio`): não é erro; a pessoa pode ter votado antes (por exemplo, como diretor antes de assumir a Direção-Geral) ou o período anterior não está em `mandatos.json`. Confira os períodos abaixo.
+Primeiro voto na base (2022-04-26) antes do início registrado (2025-08-29, campo `inicio`); conferir os períodos em `mandatos.json`.
 
 - Cargo: Diretor
 - Situação: titular
 - Senado: 2025-08-19
 - Posse: 2025-09-16
 - Início: 2025-08-29
-- Fim legal: 2029-05-24
+- Fim (a confirmar): 2029-05-24
 - Confiança: media
 - DOU conferido: 2026-11-29
 - Ato no DOU: [Decreto de 29/08/2025 (DOU; o ato não traz a data de fim)](https://www.in.gov.br/web/dou/-/decretos-de-29-de-agosto-de-2025-652030387)

@@ -23,7 +23,7 @@ Economista (CEUB), especialista em finanças públicas; diretora da ANTT de 2016
 - Situação: titular
 - Fim: 2020-02-18
 - Fim (estimado): 2020-02-18
-- Fim legal (tipo): estimado
+- Origem da data de fim (`fim_legal_tipo`): estimado
 - Confiança: media
 - Confirmado: nao
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

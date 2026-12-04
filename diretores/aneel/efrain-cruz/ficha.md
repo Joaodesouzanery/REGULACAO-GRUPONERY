@@ -18,7 +18,9 @@ Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do p
 - Cargo: Diretor
 - Situação: titular
 - Início: 2018-08
+- Início (nota): aproximado (só mês/ano conhecido)
 - Fim: 2022-08
+- Fim (nota): aproximado (só mês/ano conhecido)
 - Confiança: media
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
 

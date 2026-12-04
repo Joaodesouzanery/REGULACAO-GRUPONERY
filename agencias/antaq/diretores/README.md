@@ -6,8 +6,8 @@ Aqui ficam os arquivos que o `organizar.py` gera por pessoa (`perfil.md`, `perfi
 |---|---|---|
 | Frederico Dias | [frederico-dias/](frederico-dias/) | [diretores/antaq/frederico-dias/](../../../diretores/antaq/frederico-dias/ficha.md) |
 | Alber Vasconcelos | [alber-vasconcelos/](alber-vasconcelos/) | [diretores/antaq/alber-vasconcelos/](../../../diretores/antaq/alber-vasconcelos/ficha.md) |
-| Caio Farias | [caio-farias/](caio-farias/) | [diretores/antaq/caio-farias/](../../../diretores/antaq/caio-farias/ficha.md) |
 | Lima Filho | [lima-filho/](lima-filho/) | [diretores/antaq/lima-filho/](../../../diretores/antaq/lima-filho/ficha.md) |
+| Caio Farias | [caio-farias/](caio-farias/) | [diretores/antaq/caio-farias/](../../../diretores/antaq/caio-farias/ficha.md) |
 | Alexandre Florambel | [alexandre-florambel/](alexandre-florambel/) | [diretores/antaq/alexandre-florambel/](../../../diretores/antaq/alexandre-florambel/ficha.md) |
 | Eduardo Nery | [eduardo-nery/](eduardo-nery/) | [diretores/antaq/eduardo-nery/](../../../diretores/antaq/eduardo-nery/ficha.md) |
 | Fernando Fonseca | [fernando-fonseca/](fernando-fonseca/) | [diretores/antaq/fernando-fonseca/](../../../diretores/antaq/fernando-fonseca/ficha.md) |

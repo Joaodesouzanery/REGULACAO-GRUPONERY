@@ -29,7 +29,7 @@ Analista de infraestrutura e ex-secretário nacional de Transportes Terrestres. 
 - Fim: 2027-02-18
 - Fim (nota): legal: vaga de Fábio Rogério (MSF 82/2022), mandato até 18/02/2027
 - Fim legal: 2027-02-18
-- Fim legal (tipo): legal
+- Origem da data de fim (`fim_legal_tipo`): legal
 - Fim (DOU): 18 de fevereiro de 2027
 - Confiança: media
 - Confirmado: parcial (Senado+DOU por notícias; posse não confirmada)

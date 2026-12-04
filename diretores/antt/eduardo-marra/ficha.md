@@ -6,7 +6,7 @@
 | Agência | ANTT |
 | Cargo | 3º diretor substituto (lista de jan/2020) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | não é diretor: cargo Superintendente de Gestão Administrativa; votos registrados como substituto, relator em 40 itens entre 2020-06-09 e 2021-08-10; mandatos.json: ex-dirigente (fim (estimado) 2021-08)\* |
+| Situação (calculada de mandatos.json) | perfil canônico é de superintendente (cargo Superintendente de Gestão Administrativa); atuou como substituto (fonte: mandatos.json); relator em 40 itens; votos registrados entre 2020-06-09 e 2021-08-10; mandatos.json: ex-dirigente (fim (estimado) 2021-08)\* |
 | Votos na base | 243 (primeiro voto 2020-06-09; último 2021-08-10) |
 | Formação | Bacharel em Direito |
 | Unidade | Superintendente de Gestão Administrativa |
@@ -15,7 +15,7 @@ Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do p
 
 > Perfil associado ao nome dos votos por correspondência de nomes (`Eduardo José Marra`): nomes contidos, candidato único (conferir).
 
-> Não é diretor: cargo Superintendente de Gestão Administrativa; votos registrados como substituto, relator em 40 itens entre 2020-06-09 e 2021-08-10; mandatos.json: ex-dirigente (fim (estimado) 2021-08). O perfil (tipo «superintendente») não o apresenta como diretor titular; a ficha lista os votos porque eles estão na base.
+> Perfil canônico é de superintendente (cargo Superintendente de Gestão Administrativa); atuou como substituto (fonte: mandatos.json); relator em 40 itens; votos registrados entre 2020-06-09 e 2021-08-10; mandatos.json: ex-dirigente (fim (estimado) 2021-08). O perfil (tipo «superintendente») não o apresenta como diretor titular; a ficha lista os votos porque eles estão na base.
 
 ## Minibio
 
@@ -26,7 +26,8 @@ Bacharel em Direito, servidor da ANTT desde 2006; foi gerente de processamento d
 - Cargo: 3º diretor substituto (lista de jan/2020)
 - Situação: substituto (provável)
 - Fim: 2021-08
-- Fim legal (tipo): estimado
+- Fim (nota): aproximado (só mês/ano conhecido)
+- Origem da data de fim (`fim_legal_tipo`): estimado
 - Confiança: media
 - Confirmado: nao
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

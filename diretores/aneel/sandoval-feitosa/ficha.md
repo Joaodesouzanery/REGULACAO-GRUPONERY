@@ -8,7 +8,7 @@
 | Agência | ANEEL |
 | Cargo | Diretor-geral |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício (fim legal 2027-08-13) |
+| Situação (calculada de mandatos.json) | em exercício (fim (a confirmar) 2027-08-13) |
 | Votos na base | 2444 (primeiro voto 2018-05-30; último 2026-11-17) |
 | Formação | Engenharia Elétrica (UFMA, 2002); mestrado em Engenharia Elétrica (UnB, 2009); pós-graduação em Administração/Estratégia (FGV, 2017) |
 | Unidade | Diretoria-Geral (GAB-I) |
@@ -29,7 +29,7 @@ Primeiro voto na base (2018-05-30) é anterior ao início do mandato registrado 
 - Posse: 2022-08-15
 - Início: 2022-08-15
 - Fim: 2027-08-13
-- Fim legal: 2027-08-13
+- Fim (a confirmar): 2027-08-13
 - Confiança: alta
 - DOU conferido: 2026-11-29
 - Ato no DOU: [Decreto de 18/04/2022 (DOU)](https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187)

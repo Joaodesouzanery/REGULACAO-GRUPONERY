@@ -1,6 +1,6 @@
 # ANP — diretores (uma pasta por pessoa)
 
-Base de 2019-02-06 a 2026-11-27 (8334 votos). 22 pessoas: quem tem votos na base (`votos.diretor`) e diretores com perfil canônico. Ordem: em exercício, depois ex-dirigentes, depois sem mandato registrado; em cada bloco, Diretor-Geral primeiro (só pelo cargo, não pelo histórico entre parênteses), titulares por início de mandato e substitutos por último (skill ordem-diretoria). Início do mandato = primeira data disponível entre `inicio`, `posse`, `nomeacao_dou` e `nomeacao` de `mandatos.json` e, por fim, a data do primeiro voto na base; sem nenhuma, vai ao fim do grupo. Situação calculada em 2026-12-04 a partir de `mandatos.json`.
+Base de 2019-02-06 a 2026-11-27 (8334 votos). 22 pessoas: quem tem votos na base (`votos.diretor`) e diretores com perfil canônico. Ordem: em exercício, depois ex-dirigentes, depois sem mandato registrado; em cada bloco, Diretor-Geral primeiro (só pelo cargo, não pelo histórico entre parênteses), titulares por início de mandato e substitutos por último (skill ordem-diretoria). Início do mandato = primeira data disponível entre `inicio`, `posse`, `nomeacao_dou` e `nomeacao` de `mandatos.json` (a `nomeacao_dou` não vale quando `mandatos.json` diz Diretor-Geral e o perfil só Diretor, marcado †: ela é a nomeação do cargo anterior); sem data própria, vale o menor `inicio` dos períodos do mesmo cargo e, por fim, a data do primeiro voto na base; sem nenhuma, vai ao fim do grupo. **Empate de início: quem saiu antes (fim legal; senão fim) vem antes e só depois o nome.** Situação calculada em 2026-12-04 a partir de `mandatos.json`.
 
 | Nome (base) | Nome completo | Cargo | Situação | Votos | Pasta |
 |---|---|---|---|---|---|
@@ -21,8 +21,8 @@ Base de 2019-02-06 a 2026-11-27 (8334 votos). 22 pessoas: quem tem votos na base
 | José Gutman | José Gutman | Diretor-Geral interino; diretor substituto | ex-dirigente (fim 2022-01-31)\* | 194 | [jose-gutman/](jose-gutman/ficha.md) (ficha mínima) |
 | Marcelo Castilho | Marcelo Paiva de Castilho Carneiro | Diretor substituto | ex-dirigente (fim 2022-01-31)\* | 261 | [marcelo-castilho/](marcelo-castilho/ficha.md) (ficha mínima) |
 | Raphael Moura | Raphael Neves Moura | Diretor-Geral interino; diretor substituto | ex-dirigente (fim 2021-12-16)\* | 205 | [raphael-moura/](raphael-moura/ficha.md) (ficha mínima) |
-| Luiz Henrique Bispo | Luiz Henrique de Oliveira Bispo | Diretor substituto / interino | ex-dirigente (fim 2024-01-31)\* | 61 | [luiz-henrique-bispo/](luiz-henrique-bispo/ficha.md) (ficha mínima) |
 | Marina Abelha | Marina Abelha Ferreira | Diretora substituta | ex-dirigente (fim 2022-04-19)\* | 49 | [marina-abelha/](marina-abelha/ficha.md) (ficha mínima) |
+| Luiz Henrique Bispo | Luiz Henrique de Oliveira Bispo | Diretor substituto / interino | ex-dirigente (fim 2024-01-31)\* | 61 | [luiz-henrique-bispo/](luiz-henrique-bispo/ficha.md) (ficha mínima) |
 | Patricia Baran | Patricia Huguenin Baran | Diretora interina; Diretora-Geral interina | ex-dirigente (fim 2025-08-28)\* | 162 | [patricia-baran/](patricia-baran/ficha.md) (ficha mínima) |
 | Bruno Caselli | Bruno Conde Caselli | Diretor interino; Diretor-Geral interino | ex-dirigente (fim 2025-08-28)\* | 95 | [bruno-caselli/](bruno-caselli/ficha.md) (ficha mínima) |
 | Mariana Cavadinha | Mariana Cavadinha Costa da Silva | Diretora interina | ex-dirigente (fim 2025-07-24)\* | 61 | [mariana-cavadinha/](mariana-cavadinha/ficha.md) (ficha mínima) |

@@ -122,16 +122,16 @@ chips = [f"base {NAG}: {tx(NS, 'sessão', 'sessões')} em {T.MESES[int(MES[5:7])
 if BLOCOS: chips.append(f"{tx(len(BLOCOS), 'votação em bloco', 'votações em bloco')} fora das contagens" + (f"; {tx(N_RET_BLOCO, 'retirado', 'retirados')} dentro do bloco" if N_RET_BLOCO else ""))
 chips.append(f"{tx(len(EVT), 'evento público analisado', 'eventos públicos analisados')} no mês")
 leg = d.legenda_visual((NIT, "itens votados no mês"), [(NDEC, "decididos"), (len(VISTA), "vista concedida"), (len(OUTROSD), "retirados, adiados ou sem deliberação")], chips)
-TOP = RANK[:7]
+TOP = RANK[:5]
 bar = d.barras([(T.rotulo_tema(t), len(v), det_tema(v)) for t, v in TOP])
 usados, casos = set(), []
 for t, v in RANK:  # decisão mais recente de cada tema (itens já ordenados do mais recente ao mais antigo)
-    if len(casos) >= 4: break
+    if len(casos) >= 2: break
     i = next((x for x in v if x["id"] not in usados and x["dec"]), None)
     if i is None: continue
     usados.add(i["id"]); casos.append((t, i))
 cx = "".join(f'<div style="border-top:1px solid {d.FIO};padding:.03in 0 .05in"><b style="font-size:10.5pt;color:{d.AZUL}">{E(T.rotulo_tema(t))}</b>'
-             f'<div style="font-size:10pt;line-height:1.35">{marca_rec(i)}{E(i["sess"])}, item {E(str(i["item"]))}: {E(txt_item(i, 78))}</div>'
+             f'<div style="font-size:10pt;line-height:1.35">{marca_rec(i)}{E(i["sess"])}, item {E(str(i["item"]))}: {E(txt_item(i, 58))}</div>'
              f'<div style="font-size:9.5pt;color:{d.CINZA}">{E(i["rot"])} · {lk(i)} · relator(a) {nome_rel(i)}</div></div>' for t, i in casos) or '<div class="cx">Nenhum item decidido no mês: só vista, retirada ou adiamento.</div>'
 rows_s = [[E(T.fmtd(a)), E(n), len(por_data[a]), sum(1 for i in por_data[a] if i["dec"]), sum(1 for i in por_data[a] if not i["dec"]), f'<a href="https://www.youtube.com/watch?v={por_data[a][0]["video_id"]}">▶ vídeo</a>'] for a, n in sessoes]
 tab_s = d.tabela(["Data", "Sessão", "Itens", "Decididos", "Vista, retirada ou adiamento", "Vídeo"], rows_s, ["14%", "30%", "10%", "14%", "22%", "10%"]).replace('class="tt"', 'class="tt cp"')
@@ -140,14 +140,14 @@ soma_t = sum(len(v) for v in TEMAS.values())
 S.append(d.tecnica("01 · Mês e temas", f"{mes_nome[0].upper() + mes_nome[1:]} em números e as decisões por tema", leg
     + f'<div class="c2 bt"><div><h3>Itens por tema (n), com o resultado de cada um</h3>{bar}</div><div><h3>Decisão mais recente de cada tema</h3>{cx}</div></div>'
     + f'<h3>Por sessão (mais recente primeiro)</h3>{tab_s}{bloco_txt}', AG,
-    f"{NIT} itens e {len(RANK)} temas (n baixo): as barras somam {soma_t} porque um item pode ter vários temas. Vista, retirada e adiamento não são decisão. " + LEG_REC + RODAPE_BASE))
+    f"n baixo ({NIT} itens): barras somam {soma_t}, um item pode ter vários temas; vista, retirada e adiamento não são decisão. " + LEG_REC + RODAPE_BASE))
 
 # ------------------------------------------------------------------ 02 · divergências e vistas
 rv_n = sum(1 for i in ITS if i["rv"]); dv_votos = sum(len(i["dv"]) for i in ITS)
 chips4 = [(f"{len(DIVI)} de {NDEC}" if NDEC else "—", "itens decididos com voto divergente ou vencido")] + ([(dv_votos, "votos divergentes ou vencidos nesses itens")] if DIVI else []) + ([(rv_n, "itens com o relator vencido")] if rv_n else []) + [(len(VISTA), "itens com vista concedida")]
 chips4 = '<div class="chips" style="margin-top:.02in">' + "".join(f'<span class="chip"><b>{E(str(a))}</b> {E(t if str(a) != "1" else t.replace("itens", "item").replace("votos", "voto"))}</span>' for a, t in chips4) + "</div>"
 SELEC = [i for i in ITS if i["div"] or i["cls"] == "vista" or i["vs"]]
-CAP4 = 6
+CAP4 = 4
 def fala_do_item(i):
     """Primeira fala literal do próprio diretor (divergência, relatoria vencida ou vista) no minuto do voto; None se a transcrição não traz fala identificável."""
     for v in i["dv"] + i["rv"] + i["vs"]:
@@ -179,10 +179,10 @@ if rows4:
     tab4 += (f'<p class="sm3">Mostrados {CAP4} de {len(SELEC)} itens com divergência ou vista, do mais recente ao mais antigo.</p>' if len(SELEC) > CAP4 else "")
 else:
     tab4 = f'<div class="cx">Entre os {tx(NDEC, "item decidido", "itens decididos")} em {E(mes_nome)}, {"nenhum teve" if NDEC else "não houve"} voto divergente ou vencido, e não houve vista na base. Cada item vale pelo próprio resultado na sessão.</div>'
-bloco_ctx = chart("div", "Itens decididos com divergência ou vencido, mês a mês (mais recente à esquerda; embaixo: x de y decididos)", "dec", 0.34 if len(rows4) > 3 else 0.42)
+bloco_ctx = chart("div", "Itens decididos com divergência ou vencido, mês a mês (mais recente à esquerda; embaixo: x de y decididos)", "dec", 0.26 if len(rows4) > 3 else 0.42)
 if len(rows4) <= 3: bloco_ctx += chart("vista", "Itens com vista concedida, mês a mês (embaixo: x de y itens do mês)", "itens", 0.34)
 S.append(d.tecnica("02 · Divergências e vistas", "Divergências, votos vencidos e vistas do mês", chips4 + tab4 + bloco_ctx, AG,
-    "Divergência = item decidido com voto vencido ou divergente, ou com o relator vencido; vista, retirada e adiamento não contam. A fala é do próprio diretor, no minuto do voto. n baixo: poucos itens decididos por mês. " + LEG_REC + RODAPE_BASE))
+    "Divergência = voto vencido ou divergente em item decidido; vista, retirada e adiamento não contam. n baixo. " + LEG_REC + RODAPE_BASE))
 
 # ------------------------------------------------------------------ 03 · quem relatou
 pessoas = set(v["diretor"] for v in VOTOS) | {r for r in REL.values() if r and r in {x["diretor"] for x in MAND}}
@@ -290,7 +290,6 @@ S.append(d.tecnica("04 · Empresas e diretoria", "Empresas em pauta e a diretori
 
 # ------------------------------------------------------------------ 05 · o que esperar
 PROX, FUT_CAL = B.proximas_reunioes(AG, D, f"{MES}-31", 3)
-fim_mes = T.dt(MES, fim=True) if hasattr(T, "dt") else None
 RET = B.retorno_vista(c, MES)
 def transm(x):
     t = x.get("transmitida")
@@ -299,9 +298,10 @@ def rot_reuniao(x):
     r = str(x.get("reuniao") or "").strip(); tp = str(x.get("tipo") or "").lower()
     if r.isdigit(): return (f"RD {r}" if AG == "anp" else f"{r}ª reunião") + (" (extraordinária)" if tp.startswith("extra") else "")
     return {"RPO": "RPO (reunião pública ordinária)", "RPE": "RPE (reunião pública extraordinária)"}.get(r, r or "reunião")
+DATAS_BASE = {r[0] for r in c.execute("select substr(data,1,10) from reunioes") if r[0] and re.match(r'^\d{4}-\d{2}-\d{2}$', r[0])}
 def card(x):
     dt_ = x["data"]; pas = dt_ < HOJE.isoformat(); hoje_ = dt_ == HOJE.isoformat()
-    na_base = any(abs((dtm(dt_) - dtm(a)).days) <= 1 for a in {s[0] for s in [(r[0], 0) for r in c.execute("select substr(data,1,10) from reunioes")]})
+    na_base = any(abs((dtm(dt_) - dtm(a)).days) <= 1 for a in DATAS_BASE)
     p = x.get("_pauta")
     st = ("hoje" if hoje_ else ("já ocorreu; " + ("na base" if na_base else "ainda não coletada na base")) if pas else "próxima reunião")
     pa = (f'pauta publicada em {T.fmtd(p["pauta_publicada_em"])}: {tx(len(B.itens_da_pauta(p)) or (p.get("itens") if isinstance(p.get("itens"), int) else 0), "item", "itens")}' if p and p.get("pauta_publicada_em") else ("pauta publicada" if p else "pauta não localizada até " + HOJE_FMT))

@@ -6,7 +6,7 @@
 | Agência | ANTT |
 | Cargo | Diretor-Geral (até 18/02/2020) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2020-02-18)\* |
+| Situação (calculada de mandatos.json) | ex-dirigente (prazo legal (a confirmar em ato) 2020-02-18)\* |
 | Votos na base | 576 (primeiro voto 2019-03-12; último 2020-02-18) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
@@ -22,8 +22,8 @@ Diretor da ANTT em 2008–2012 e 2016–2020, encerrando como diretor-geral.
 - Cargo: Diretor-Geral
 - Situação: titular
 - Fim: 2020-02-18
-- Fim legal: 2020-02-18
-- Fim legal (tipo): legal
+- Prazo legal (a confirmar em ato): 2020-02-18
+- Origem da data de fim (`fim_legal_tipo`): legal
 - Confiança: media
 - Confirmado: nao
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

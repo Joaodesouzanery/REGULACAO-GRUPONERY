@@ -18,9 +18,13 @@ Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do p
 - Cargo: Diretor
 - Situação: titular
 - Início: 2018-05
+- Início (nota): aproximado (só mês/ano conhecido)
 - Fim: 2020-03
+- Fim (nota): aproximado (só mês/ano conhecido)
 - Confiança: media
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
+- Nota (obs): deixou a diretoria da ANEEL para ser Secretário de Energia Elétrica do MME (Eixos, 17/03/2020: https://eixos.com.br/energia-eletrica/rodrigo-limp-e-nomeado-secretario-de-energia-eletrica-do-ministerio-de-minas-e-energia/)
+- Nota (verificar): ato de saída e data exata não confirmados; só o mês, mar/2020, é conhecido
 
 Registro completo: [mandato.md](mandato.md). Data confirmada só com fonte; estimativa vem marcada como tal na própria fonte.
 

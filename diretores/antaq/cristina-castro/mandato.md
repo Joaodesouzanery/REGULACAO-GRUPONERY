@@ -10,6 +10,7 @@
  "posse": null,
  "inicio": "2026-02-19",
  "fim": "2026-08",
+ "fim_tipo": "aproximado (só mês/ano conhecido)",
  "fim_legal": null,
  "confianca": "media",
  "confirmado": "parcial",

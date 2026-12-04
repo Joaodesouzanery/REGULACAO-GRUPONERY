@@ -10,6 +10,7 @@
  "posse": null,
  "inicio": null,
  "fim": "2021-07",
+ "fim_tipo": "aproximado (só mês/ano conhecido)",
  "fim_legal": null,
  "confianca": "baixa",
  "confirmado": "parcial",

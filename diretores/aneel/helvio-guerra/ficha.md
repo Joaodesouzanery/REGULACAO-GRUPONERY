@@ -6,7 +6,7 @@
 | Agência | ANEEL |
 | Cargo | Diretor |
 | Status no perfil | sem perfil canônico |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2024-05-24; último voto na base: 2025-06-10 (depois do fim registrado; conferir)) |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim (a confirmar) 2024-05-24; último voto na base: 2025-06-10 (depois do fim registrado; conferir)) |
 | Votos na base | 1411 (primeiro voto 2020-11-17; último 2025-06-10) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil).
@@ -19,7 +19,7 @@ Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do p
 - Situação: titular
 - Início: 2020-11-12
 - Fim: 2024-05-24
-- Fim legal: 2024-05-24
+- Fim (a confirmar): 2024-05-24
 - Confiança: alta
 - DOU conferido: 2026-11-29
 - Ato no DOU: [Decreto de 18/04/2022, recondução (DOU)](https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187)

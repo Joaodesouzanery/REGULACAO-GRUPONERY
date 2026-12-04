@@ -22,6 +22,7 @@ Superintendente de Fiscalização (SFC) da ANTAQ; diretora interina em 2020–20
 - Cargo: Diretora interina/substituta
 - Situação: substituto
 - Fim: 2021-07
+- Fim (nota): aproximado (só mês/ano conhecido)
 - Confiança: baixa
 - Confirmado: parcial
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

@@ -23,7 +23,9 @@ Especialista em regulação da ANTAQ desde 2006; diretor substituto em 2022 e su
 - Cargo: Diretor substituto
 - Situação: substituto
 - Início: 2022-03
+- Início (nota): aproximado (só mês/ano conhecido)
 - Fim: 2022-09
+- Fim (nota): aproximado (só mês/ano conhecido)
 - Confiança: media
 - Confirmado: parcial
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

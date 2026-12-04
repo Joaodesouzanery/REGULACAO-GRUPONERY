@@ -26,7 +26,7 @@ Integrante da lista tríplice de substitutos, convocado como diretor substituto 
 - Início (nota): Portaria DG nº 190 de 20/08/2026, publicada em 24/08/2026 (gov.br via busca)
 - Fim: 2027-02-20
 - Fim (nota): até 20/02/2027 ou até nomeação de novo titular
-- Fim legal (tipo): estimado
+- Origem da data de fim (`fim_legal_tipo`): estimado
 - Confiança: media
 - Confirmado: parcial
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

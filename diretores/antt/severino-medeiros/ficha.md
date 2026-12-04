@@ -6,7 +6,7 @@
 | Agência | ANTT |
 | Cargo | Diretor (nov/2025–fev/2026) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2026-02-18; último voto na base: 2026-02-27 (depois do fim registrado; conferir))\* |
+| Situação (calculada de mandatos.json) | ex-dirigente (prazo legal (a confirmar em ato) 2026-02-18; último voto na base: 2026-02-27 (depois do fim registrado; conferir))\* |
 | Votos na base | 47 (primeiro voto 2025-11-25; último 2026-02-27) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
@@ -29,8 +29,8 @@ Advogado paraibano (direito público). Diretor da ANTT de nov/2025 a fev/2026.
 - Início (nota): primeiro voto (97ª Ext., 25/11/2025); Agência iNFRA noticia aprovação do Senado para o cargo (verificar se titular ou substituto)
 - Fim: 2026-02-18
 - Fim (nota): legal: completou mandato da vaga que terminou em 18/02/2026
-- Fim legal: 2026-02-18
-- Fim legal (tipo): legal
+- Prazo legal (a confirmar em ato): 2026-02-18
+- Origem da data de fim (`fim_legal_tipo`): legal
 - Confiança: media
 - Confirmado: parcial (Senado+DOU por notícias; posse não confirmada)
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

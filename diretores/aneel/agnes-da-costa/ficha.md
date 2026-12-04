@@ -8,7 +8,7 @@
 | Agência | ANEEL |
 | Cargo | Diretora |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | em exercício (fim legal 2028-12-02) |
+| Situação (calculada de mandatos.json) | em exercício (fim (a confirmar) 2028-12-02) |
 | Votos na base | 1117 (primeiro voto 2022-04-26; último 2026-11-17) |
 | Formação | Ciências Econômicas (UFRJ); mestrado em Energia (USP) |
 | Unidade | GAB-II |
@@ -21,14 +21,14 @@ Especialista em Políticas Públicas e Gestão Governamental desde 2006; quase 1
 
 ## Mandato (mandatos.json)
 
-Primeiro voto na base (2022-04-26) é anterior ao início do mandato registrado (2022-12-03, campo `inicio`): não é erro; a pessoa pode ter votado antes (por exemplo, como diretor antes de assumir a Direção-Geral) ou o período anterior não está em `mandatos.json`. Confira os períodos abaixo.
+Primeiro voto na base (2022-04-26) antes do início registrado (2022-12-03, campo `inicio`); conferir os períodos em `mandatos.json`.
 
 - Cargo: Diretora
 - Situação: titular
 - Senado: 2022-04-07
 - Início: 2022-12-03
 - Fim: 2028-12-02
-- Fim legal: 2028-12-02
+- Fim (a confirmar): 2028-12-02
 - Confiança: alta
 - DOU conferido: 2026-11-29
 - Ato no DOU: [Decreto de 18/04/2022 (DOU)](https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187)

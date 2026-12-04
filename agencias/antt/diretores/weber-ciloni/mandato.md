@@ -6,6 +6,7 @@
  "situacao": "titular",
  "inicio": null,
  "fim": "2021-06",
+ "fim_tipo": "aproximado (só mês/ano conhecido)",
  "fonte": "substituído por Fábio Rogério; despedida na RD 900 (11/05/2021)",
  "confianca": "media",
  "verificar": "DOU",

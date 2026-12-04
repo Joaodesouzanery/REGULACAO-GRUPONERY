@@ -3,7 +3,11 @@ slug, casamento EXATO e conservador de mandato (sem «primeiro nome»), falas po
 Regras: igualdade normalizada do campo diretor; senão do nome_completo; senão nomes contidos (≥ 2 palavras) com candidato ÚNICO; ambíguo → nada.
 Repositório público: nada de fonte_iris/IRIS nos textos gerados; motivo de saída ou afastamento de pessoa só aparece com URL pública no próprio texto
 (sem URL, o motivo é omitido e fica só o fato oficial: data e ato). A omissão é listada por motivos_omitidos() para o trabalho de dados.
-Links de ata: video_id «ata_*» não é vídeo do YouTube; o link vem de meta.url da análise (PDF da ata) e nunca recebe &t= (link_video).
+Links de ata: video_id «ata_*» não é vídeo do YouTube; o link vem de meta.url da análise (PDF da ata) e nunca recebe &t= (link_video); voto sem minuto (ts vazio/0:00:00)
+também fica sem &t= (seg_link), nunca &t=0s.
+Texto público: a menção à tabela IRIS cai sempre (até em texto com URL); o motivo de saída só é omitido sem URL; parênteses ficam balanceados (_cortar).
+Ordem (chave_ordem/chave_grupo, usada também por design.ordem_diretoria): bloco · grupo (DG, titular, substituto) · início · fim legal · nome. Início: inicio_ordem().
+Rótulo do fim: status_fim_legal() («fim legal» só com fim em ato ou confirmado = sim; «prazo legal (a confirmar em ato)»; «fim (estimado)»; «fim (a confirmar)»).
 Uso: import diretores_lib as L (os scripts põem pipeline/ no sys.path)."""
 import datetime, json, os, re, unicodedata
 
@@ -572,10 +576,10 @@ _NOMEACAO = ("nomeacao_dou", "nomeacao")
 
 
 def _nomeacao_de_cargo_anterior(m, perfil):
-    """True quando o perfil registra OUTRO grupo de cargo que mandatos.json (ex.: «Diretor» no perfil × «Diretor-Geral» em mandatos.json, o † do índice): a
-    nomeação do DOU é a do cargo anterior, não a do cargo do grupo. Sem perfil ou sem cargo não dá para saber → False."""
+    """True quando mandatos.json diz Diretor-Geral/Presidente e o perfil registra só Diretor (ou substituto): a nomeação do DOU é a de Diretor, cargo anterior ao
+    de Direção-Geral (o † do índice), não o início no cargo do grupo. Sem perfil ou sem cargo não dá para saber → False."""
     cp = (perfil or {}).get("cargo")
-    return bool(cp and (m or {}).get("cargo") and _grupo_cargo(cp) != grupo_ordem([m]))
+    return bool(cp and (m or {}).get("cargo") and grupo_ordem([m]) == 0 and _grupo_cargo(cp) != 0)
 
 
 def nomeacao_ignorada(mandatos, perfil=None):

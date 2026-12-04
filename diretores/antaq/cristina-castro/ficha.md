@@ -25,6 +25,7 @@ Superintendente de ESG e Inovação da ANTAQ; diretora substituta de fev a ago/2
 - Nomeação (DOU): 2026-02-19
 - Início: 2026-02-19
 - Fim: 2026-08
+- Fim (nota): aproximado (só mês/ano conhecido)
 - Confiança: media
 - Confirmado: parcial
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

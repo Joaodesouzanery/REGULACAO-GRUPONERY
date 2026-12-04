@@ -6,7 +6,7 @@
 | Agência | ANTT |
 | Cargo | Diretor (até 18/02/2023) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2023-02-16; fim legal 2023-02-18)\* |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2023-02-16; prazo legal (a confirmar em ato) 2023-02-18)\* |
 | Votos na base | 1032 (primeiro voto 2019-07-09; último 2023-02-16) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
@@ -25,8 +25,8 @@ Engenheiro (ITA), mestre em Regulação (UnB); ex-auditor do TCU e conselheiro-s
 - Início (nota): anterior a jan/2021 (primeira reunião analisada: 18/01/2021)
 - Fim: 2023-02-16
 - Fim (nota): estimado: última reunião em 16/02/2023; cadeira ocupada por Lucas Asfor
-- Fim legal: 2023-02-18
-- Fim legal (tipo): legal
+- Prazo legal (a confirmar em ato): 2023-02-18
+- Origem da data de fim (`fim_legal_tipo`): legal
 - Confiança: media
 - Confirmado: nao
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

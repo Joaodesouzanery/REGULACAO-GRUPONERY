@@ -6,7 +6,7 @@
 | Agência | ANTT |
 | Cargo | Diretor (2018–2021) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2022-02-18; saída antes do fim legal registrada em mandatos.json; fim registrado 2021-06; último voto na base: 2021-05-11)\* |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim (a confirmar) 2022-02-18; saída antes do fim legal registrada em mandatos.json; fim registrado 2021-06; último voto na base: 2021-05-11)\* |
 | Votos na base | 865 (primeiro voto 2019-03-12; último 2021-05-11) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
@@ -22,8 +22,9 @@ Engenheiro civil; ex-diretor da Infraero e da CODASP. Diretor da ANTT de 2018 a 
 - Cargo: Diretor
 - Situação: titular
 - Fim: 2021-06
-- Fim legal: 2022-02-18
-- Fim legal (tipo): saída antes do fim legal
+- Fim (nota): aproximado (só mês/ano conhecido)
+- Fim (a confirmar): 2022-02-18
+- Origem da data de fim (`fim_legal_tipo`): saída antes do fim legal
 - Confiança: media
 - Confirmado: nao
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

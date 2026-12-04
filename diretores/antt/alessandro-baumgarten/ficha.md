@@ -27,7 +27,7 @@ Superintendente de Transporte Ferroviário da ANTT (grafia oficial provável: Ba
 - Início (nota): Portaria DG nº 35 de 20/02/2026 (ANTTlegis, via busca)
 - Fim: 2026-08-21
 - Fim (nota): término 21/08/2026 (limite de 180 dias, gov.br via busca)
-- Fim legal (tipo): estimado
+- Origem da data de fim (`fim_legal_tipo`): estimado
 - Confiança: media
 - Confirmado: parcial
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

@@ -21,7 +21,7 @@ Especialista em regulação da ANEEL desde 2007; superintendente da SCE desde 20
 
 ## Mandato (mandatos.json)
 
-Primeiro voto na base (2025-01-28) é anterior ao início do mandato registrado (2026-08-14, campo `inicio`): não é erro; a pessoa pode ter votado antes (por exemplo, como diretor antes de assumir a Direção-Geral) ou o período anterior não está em `mandatos.json`. Confira os períodos abaixo.
+Primeiro voto na base (2025-01-28) antes do início registrado (2026-08-14, campo `inicio`); conferir os períodos em `mandatos.json`.
 
 - Cargo: Diretora substituta (lista tríplice; superintendente SCE)
 - Situação: substituta

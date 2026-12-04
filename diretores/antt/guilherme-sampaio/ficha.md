@@ -31,7 +31,7 @@ Primeiro voto na base (2021-08-03) é anterior ao início do mandato registrado 
 - Fim: 2030-02-18
 - Fim (nota): estimado: 5 anos como DG; AGU e Senado divergiram sobre o limite (AGU: fim em fev/2026; Senado: 5 anos cheios)
 - Fim (estimado): 2030-02-18
-- Fim legal (tipo): inferido
+- Origem da data de fim (`fim_legal_tipo`): inferido
 - Confiança: baixa
 - Confirmado: parcial
 - DOU conferido: 2026-11-29

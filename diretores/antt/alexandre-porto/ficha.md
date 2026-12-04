@@ -19,7 +19,7 @@ Engenheiro eletricista, servidor da ANTT desde 2009 com passagem pela área ferr
 
 ## Mandato (mandatos.json)
 
-Primeiro voto na base (2020-03-03) é anterior ao início do mandato registrado (2021-02-18, campo `inicio`): não é erro; a pessoa pode ter votado antes (por exemplo, como diretor antes de assumir a Direção-Geral) ou o período anterior não está em `mandatos.json`. Confira os períodos abaixo.
+Primeiro voto na base (2020-03-03) antes do início registrado (2021-02-18, campo `inicio`); conferir os períodos em `mandatos.json`.
 
 - Cargo: Diretor-Geral interino (2021) e diretor
 - Situação: titular
@@ -28,7 +28,7 @@ Primeiro voto na base (2020-03-03) é anterior ao início do mandato registrado 
 - Início: 2021-02-18
 - Fim: 2025-02-18
 - Fim (a confirmar): 2025-02-18
-- Fim legal (tipo): saída antes do fim legal
+- Origem da data de fim (`fim_legal_tipo`): saída antes do fim legal
 - Confiança: baixa
 - Confirmado: nao
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

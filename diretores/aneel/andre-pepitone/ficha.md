@@ -20,6 +20,7 @@ Primeiro voto na base (2018-02-09) é anterior ao início do mandato registrado 
 - Cargo: Diretor-Geral
 - Situação: titular
 - Início: 2018-08
+- Início (nota): aproximado (só mês/ano conhecido)
 - Fim: 2022-08-13
 - Confiança: media
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

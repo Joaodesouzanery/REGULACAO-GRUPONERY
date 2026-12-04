@@ -31,7 +31,7 @@ Servidor da ANTT; atuou na fiscalização de passageiros e cargas, no TRIC e com
 - Início (nota): primeira reunião (95ª Ext.)
 - Fim: 2025-11-19
 - Fim (nota): última reunião com voto (RD 1021); elogiado pela passagem na mesma reunião
-- Fim legal (tipo): estimado
+- Origem da data de fim (`fim_legal_tipo`): estimado
 - Confiança: media
 - Confirmado: nao
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

@@ -6,7 +6,7 @@
 | Agência | ANTT |
 | Cargo | Diretor (2021–2022/23) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim 2023-01; fim legal 2022-02-18)\* |
+| Situação (calculada de mandatos.json) | ex-dirigente (fim 2023-01; prazo legal (a confirmar em ato) 2022-02-18)\* |
 | Votos na base | 88 (primeiro voto 2021-08-03; último 2021-12-22) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
@@ -24,9 +24,11 @@ Advogado (UniCEUB, MBA FGV), ex-tenente do Exército; servidor da ANTT desde 200
 - Senado: 2021-07-08
 - Nomeação (DOU): 2021-07-20
 - Início: 2021-08
+- Início (nota): aproximado (só mês/ano conhecido)
 - Fim: 2023-01
-- Fim legal: 2022-02-18
-- Fim legal (tipo): legal
+- Fim (nota): aproximado (só mês/ano conhecido)
+- Prazo legal (a confirmar em ato): 2022-02-18
+- Origem da data de fim (`fim_legal_tipo`): legal
 - Confiança: media
 - Confirmado: nao
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)

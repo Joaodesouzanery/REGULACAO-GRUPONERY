@@ -9,8 +9,8 @@ Aqui ficam os arquivos que o `organizar.py` gera por pessoa (`perfil.md`, `perfi
 | Lucas Asfor | [lucas-asfor/](lucas-asfor/) | [diretores/antt/lucas-asfor/](../../../diretores/antt/lucas-asfor/ficha.md) |
 | Alex Azevedo | [alex-azevedo/](alex-azevedo/) | [diretores/antt/alex-azevedo/](../../../diretores/antt/alex-azevedo/ficha.md) |
 | Marcelo Fonseca | [marcelo-fonseca/](marcelo-fonseca/) | [diretores/antt/marcelo-fonseca/](../../../diretores/antt/marcelo-fonseca/ficha.md) |
-| Marcelo Vinaud | [marcelo-vinaud/](marcelo-vinaud/) | [diretores/antt/marcelo-vinaud/](../../../diretores/antt/marcelo-vinaud/ficha.md) |
 | Mário Rodrigues Junior | [mario-rodrigues-junior/](mario-rodrigues-junior/) | [diretores/antt/mario-rodrigues-junior/](../../../diretores/antt/mario-rodrigues-junior/ficha.md) |
+| Marcelo Vinaud | [marcelo-vinaud/](marcelo-vinaud/) | [diretores/antt/marcelo-vinaud/](../../../diretores/antt/marcelo-vinaud/ficha.md) |
 | Rafael Vitale | [rafael-vitale/](rafael-vitale/) | [diretores/antt/rafael-vitale/](../../../diretores/antt/rafael-vitale/ficha.md) |
 | Elisabeth Braga | [elisabeth-braga/](elisabeth-braga/) | [diretores/antt/elisabeth-braga/](../../../diretores/antt/elisabeth-braga/ficha.md) |
 | Weber Ciloni | [weber-ciloni/](weber-ciloni/) | [diretores/antt/weber-ciloni/](../../../diretores/antt/weber-ciloni/ficha.md) |

@@ -29,7 +29,7 @@ Diretor da ANTT desde 2025, na vaga de Luciano Lourenço; aprovado pelo Senado e
 - Fim: 2030-02-18
 - Fim (nota): estimado: início + 5 anos
 - Fim (a confirmar): 2030-02-18
-- Fim legal (tipo): não confirmado
+- Origem da data de fim (`fim_legal_tipo`): não confirmado
 - Confiança: media
 - Confirmado: parcial
 - DOU conferido: 2026-11-29

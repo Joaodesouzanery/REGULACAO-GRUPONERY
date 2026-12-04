@@ -15,7 +15,7 @@ Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do p
 
 ## Mandato (mandatos.json)
 
-Primeiro voto na base (2019-04-10) é anterior ao início do mandato registrado (2022-04-18, campo `inicio`): não é erro; a pessoa pode ter votado antes (por exemplo, como diretor antes de assumir a Direção-Geral) ou o período anterior não está em `mandatos.json`. Confira os períodos abaixo.
+Primeiro voto na base (2019-04-10) antes do início registrado (2022-04-18, campo `inicio`); conferir os períodos em `mandatos.json`.
 
 - Cargo: Diretor
 - Situação: titular

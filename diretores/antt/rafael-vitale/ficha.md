@@ -6,7 +6,7 @@
 | Agência | ANTT |
 | Cargo | Diretor-Geral (até 18/02/2025) |
 | Status no perfil | ativo |
-| Situação (calculada de mandatos.json) | ex-dirigente (fim legal 2025-02-18)\* |
+| Situação (calculada de mandatos.json) | ex-dirigente (prazo legal (a confirmar em ato) 2025-02-18)\* |
 | Votos na base | 838 (primeiro voto 2021-08-03; último 2025-02-13) |
 
 Situação calculada em 2026-12-04 a partir de `mandatos.json` (e do status do perfil). \* sem ato conferido no DOU (`mandatos.json` não traz `dou_conferido` nem `ato_dou_url` para este mandato).
@@ -27,8 +27,8 @@ Engenheiro civil especializado em ferrovias; passou por DNIT, Ministério da Inf
 - Início (nota): estimado: primeira reunião como DG (RD 911, 03/08/2021); aprovado pelo Senado em jul/2021; cerimônia de posse noticiada em ago/2021
 - Fim: 2025-02-18
 - Fim (nota): mandato de 5 anos terminado em 18/02/2025 (Senado Notícias/Agência iNFRA, via busca)
-- Fim legal: 2025-02-18
-- Fim legal (tipo): legal
+- Prazo legal (a confirmar em ato): 2025-02-18
+- Origem da data de fim (`fim_legal_tipo`): legal
 - Confiança: media
 - Confirmado: parcial
 - Ato no DOU: a confirmar (nenhum ato registrado em `mandatos.json`)
