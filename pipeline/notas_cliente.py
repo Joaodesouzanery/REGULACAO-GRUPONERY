@@ -56,7 +56,7 @@ def notas(ag, emp, its, cal, cadeiras=None, hoje=None, link=None, c=None):
     for i in [i for i in its if i["numero"] == ult]:
         r = (i["resultado"] or "").lower()
         if "retirado" in ativos and "retirad" in r:
-            out.append((prox["data"] if prox else "9", "retirado", f"Item {i['item']} da {ult}ª foi <b>retirado de pauta</b>. Tende a voltar numa sessão transmitida" + (f": a próxima é a {prox['reuniao']}ª, em <b>{FMT(prox['data'])}</b>" if prox else "") + " (inferência)."))
+            out.append((prox["data"] if prox else "9", "retirado", f"Item {i['item']} da {ult}ª foi <b>retirado de pauta</b>; sem data de retorno informada na sessão" + (f". Próxima reunião: {prox['reuniao']}ª, em <b>{FMT(prox['data'])}</b>, sem confirmação de que o item volte" if prox else "") + "."))
         elif "vista" in ativos and re.match(r"\s*(pedido de )?vista", r):
             out.append((prox["data"] if prox else "9", "vista", f"Item {i['item']} da {ult}ª teve <b>pedido de vista</b>: volta em geral em 1 a 2 sessões" + (f" (próxima: {FMT(prox['data'])})" if prox else "") + "."))
     # 3 mandato do relator vence antes da volta

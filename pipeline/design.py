@@ -191,9 +191,9 @@ def agenda_cards(cal, n=3):
     cs = []
     for x in cal[:n]:
         virt = x.get("formato") == "virtual" or x.get("transmitida") is False
-        cs.append(f'<div class="ag{" agv" if virt else ""}"><div class="agd">{nc.periodo(x)}</div><div class="agn">{E(str(x.get("reuniao", "")))}ª reunião da diretoria</div>'
-                  f'<div class="agf">{"● virtual · " + str(len(nc.dias_reuniao(x))) + " dias" if virt else "● " + E(x.get("formato", "") or "presencial")}</div>'
-                  f'<div class="agt">{"sem transmissão: resultado só na ata" if virt else "transmitida: vídeo e link no minuto"}</div></div>')
+        cs.append(f'<div class="ag{" agv" if virt else ""}"><div class="agd">{nc.periodo(x)}</div><div class="agn">{("reunião nº " + E(str(x.get("reuniao", "")))) if str(x.get("reuniao", "")).isdigit() and not x.get("formato") else E(str(x.get("reuniao", ""))) + "ª reunião da diretoria"}</div>'
+                  f'<div class="agf">{"● virtual · " + str(len(nc.dias_reuniao(x))) + " dias" if virt else "● " + E(x.get("formato", "") or "formato a confirmar")}</div>'
+                  f'<div class="agt">{"sem transmissão: resultado só na ata" if virt else ("transmissão e link no minuto, se houver" if not x.get("formato") else "transmitida: vídeo e link no minuto")}</div></div>')
     return '<div class="ags">' + "".join(cs) + "</div>"
 
 

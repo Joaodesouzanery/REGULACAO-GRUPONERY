@@ -98,6 +98,18 @@ def nome_de(chave):
     return (o or {}).get("nome") or chave
 
 
+def _ordem_cadeira(board):
+    """cartões na ordem das cadeiras (Diretoria-Geral, 2, 3, 4, 5); quem não está numa cadeira vai ao fim, mantendo a ordem anterior"""
+    import unicodedata
+    nk = lambda t: unicodedata.normalize("NFKD", (t or "").split("(")[0].lower()).encode("ascii", "ignore").decode().split()
+    pos = {}
+    for k, cd in enumerate(CAD):
+        for o in cd["ocupantes"]:
+            if not o.get("saida"): pos.setdefault((nk(o["nome"]) or [""])[0] + " " + (nk(o["nome"]) or [""])[-1], k)
+    def chave(n):
+        t = nk(nome_de(n)); return pos.get((t[0] + " " + t[-1]) if t else "", 99)
+    return sorted(board, key=chave)
+board = _ordem_cadeira(board)
 def papel(chave):
     cd, o = ATUAIS.get(chave, (None, None))
     if not o: return "Diretor(a)"
