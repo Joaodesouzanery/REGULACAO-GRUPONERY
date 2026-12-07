@@ -1,0 +1,26 @@
+{
+ "antt_rodovias": {
+  "url": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias",
+  "data": "2026-12-07",
+  "status": "ok",
+  "bytes": 251220
+ },
+ "antt_ferrovias": {
+  "url": "https://www.gov.br/antt/pt-br/assuntos/ferrovias/concessionarias",
+  "data": "2026-12-07",
+  "status": "erro",
+  "erro": "HTTP Error 404: Not Found"
+ },
+ "antaq_arrendamentos": {
+  "url": "https://www.gov.br/antaq/pt-br/assuntos/outorgas/arrendamentos",
+  "data": "2026-12-07",
+  "status": "erro",
+  "erro": "HTTP Error 404: Not Found"
+ },
+ "antaq_tup": {
+  "url": "https://www.gov.br/antaq/pt-br/assuntos/outorgas/autorizacoes",
+  "data": "2026-12-07",
+  "status": "erro",
+  "erro": "HTTP Error 404: Not Found"
+ }
+}
