@@ -30,6 +30,10 @@ O YouTube bloqueia IPs de nuvem: **baixar transcrições** só funciona no Mac (
 ## Imagem colada no chat (logo, retrato, referência)
 Skill **imagens-do-usuario**: `python3 pipeline/tirar_fundo.py <arquivo>` (reconstrói sozinha se < 800 px) → `checar_logo.py` grava a folha de contato → **você abre a folha e olha**. Logo de cliente fica em `docs/marca/clientes/`; capturas de documento de cliente nunca sobem ao git.
 
+## Mandatos e quadro das agências (dez/2026)
+- Pergunta de mandato/prazo → skill **mandatos-no-chat** (`consulta.py prazos`, início, fim, dias que faltam; prova em `documentos/agencias/conferencia_mandatos.md`, gerada por `conferir_mandatos.py`).
+- «Temos tudo? o que falta analisar?» → skill **quadro-agencias** (`python3 pipeline/quadro_agencias.py` → `documentos/agencias/quadro_agencias.md`).
+
 ## Commits
 Sempre commit e push no branch de trabalho; não abra PR sem pedido. Não versione o banco a cada lote (engorda o `.git`): só em marcos.
 
