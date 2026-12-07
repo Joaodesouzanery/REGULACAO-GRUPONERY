@@ -2,67 +2,18 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **317** · sem /diretoria: 6; 2026/workshop: 6; 2026/diretoria: 3; 2025/workshop: 2; 2025/diretoria: 1; 2024/workshop: 5; 2023/workshop: 12; 2022/workshop: 1; 2022/diretoria: 1; 2021/workshop: 1; 2021/diretoria: 1; 2020/workshop: 4; 2020/diretoria: 1; 2019/workshop: 3; 2019/diretoria: 2; 2018/workshop: 15; 2018/diretoria: 2; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
+Total: **268** · sem /diretoria: 6; 2026/diretoria: 2; 2025/diretoria: 1; 2022/diretoria: 1; 2021/diretoria: 1; 2020/diretoria: 1; 2019/diretoria: 2; 2018/workshop: 1; 2018/diretoria: 2; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
 
-- 2026-12-03 · diretoria · 960ª Reunião do Conselho Diretor, de 03/12/2026 · https://www.youtube.com/watch?v=6SUZmxE4seM · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-11-04 · diretoria · Board of Directors Meeting, Competitive Merit Award, and Connections of Time Exh · https://www.youtube.com/watch?v=cT14WEpEG_o · **transcrição sem fala útil (1116 caracteres; só música/ruído)**
-- 2026-11-03 · workshop · 🔈🇧🇷 Seminário Pré-COP30 | O Papel do Setor de Telecom e TIC na Ação Climática e  · https://www.youtube.com/watch?v=sYurxjZfY7E · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-11-03 · workshop · Workshop | Desenvolvimento do Ecossistema M2M/IoT no Brasil · https://www.youtube.com/watch?v=uqUYpCX8vHk · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-05-21 · workshop · Workshop Cobrança Extrajudicial · https://www.youtube.com/watch?v=YP02OX0yrTI · **ainda não baixado (rodar a coleta no Mac)**
 - 2026-05-07 · diretoria · Inside the Anatel Board of Directors Meeting · https://www.youtube.com/watch?v=lnrU9wTDLN0 · **transcrição sem fala útil (1477 caracteres; só música/ruído)**
-- 2026-03-04 · workshop · Workshop Técnicas de IA Aplicáveis a Processos Administrativos Sancionadores (TE · https://www.youtube.com/watch?v=aoO7Qi6rMHU · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-02-25 · workshop · 🔊🇬🇧  International Workshop: Experiences with Regulatory Sandboxes in Regulated  · https://www.youtube.com/watch?v=LrJccS6-qGs · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-02-25 · workshop · 🔊🇧🇷  Workshop Internacional: Experiências de Sandbox nos Setores Regulados · https://www.youtube.com/watch?v=Uxd_4XQZt60 · **ainda não baixado (rodar a coleta no Mac)**
-- 2025-08-29 · workshop · 🔈🇧🇷 Seminário Pré-COP30 | O Papel do Setor de Telecom e TIC na Ação Climática e  · https://www.youtube.com/watch?v=SXXKhvg38KE · **ainda não baixado (rodar a coleta no Mac)**
 - 2025-08-22 · diretoria · 30ª Reunião Extraordinária do Conselho Diretor, de 22/08/2025 · https://www.youtube.com/watch?v=hTxa7RPjcN8 · **legenda desativada/inexistente no YouTube**
-- 2025-03-19 · workshop · Workshop: Consensualidade regulatória e eficiência no processo sancionador · https://www.youtube.com/watch?v=cxx3kYdMx1A · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-09-12 · workshop · 🔈🇬🇧 Workshop | Tech Evolution & Digital Transformation as Foundations for Achiev · https://www.youtube.com/watch?v=KIfuH7OGf04 · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-09-12 · workshop · 🔈🇧🇷 Workshop | Evolução Tecnológica e Transformação Digital para alcançar os ODS · https://www.youtube.com/watch?v=691brT8fTR0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-09-03 · workshop · Workshop | Cybersecurity of Artificial Intelligence | 🇬🇧 English · https://www.youtube.com/watch?v=k2oxvubgVh4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-09-02 · workshop · Workshop | Segurança Cibernética da Inteligência Artificial  | 🇧🇷 Português · https://www.youtube.com/watch?v=RZewclr8F9g · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-06-25 · workshop · Workshop de Espectro · https://www.youtube.com/watch?v=4zditoLr3vw · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-11-29 · workshop · Workshop: Além da Conectividade Universal | Tarde · https://www.youtube.com/watch?v=ddaqhCXhpkw · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-11-29 · workshop · Workshop: Além da Conectividade Universal | Manhã · https://www.youtube.com/watch?v=K-KrQGvUGvY · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-11-24 · workshop · Workshop de Segurança Cibernética e Combate à Fraude no Ecossistema Digital | Ta · https://www.youtube.com/watch?v=rymXa1RIKPg · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-11-23 · workshop · Workshop de Segurança Cibernética e Combate à Fraude no Ecossistema Digital | Ma · https://www.youtube.com/watch?v=Wbcxl2TwMfw · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-11-14 · workshop · Webinar | Sandbox Regulatório e Inovação Tecnológica · https://www.youtube.com/watch?v=cNI4DqH9tPw · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-06-07 · workshop · Workshop Regulação & Segurança Cibernética no Setor de Telecomunicações · https://www.youtube.com/watch?v=JQkrEbIEoAM · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" – Eixo 5 · https://www.youtube.com/watch?v=iuezjGdeh6c · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" – Eixo 4 · https://www.youtube.com/watch?v=n0o0iJanYec · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" – Eixo 3 · https://www.youtube.com/watch?v=wZaouHFWMgE · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" – Eixo 2 · https://www.youtube.com/watch?v=rwrpQrOsUl4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" – Eixo 1 · https://www.youtube.com/watch?v=CXZ6JOvVfQM · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" - Abertura · https://www.youtube.com/watch?v=njCnigHawVA · **ainda não baixado (rodar a coleta no Mac)**
 - 2022-04-14 · diretoria · 20ª Reunião Extraordinária do Conselho Diretor, de 14/04/2022 · https://www.youtube.com/watch?v=j_PsitHVlh0 · **legenda desativada/inexistente no YouTube**
-- 2022-03-16 · workshop · Workshop Relações de Consumo no Mundo Digital · https://www.youtube.com/watch?v=vd4c_uKbpQQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-11-18 · workshop · Workshop sobre Regulamento de Uso do Espectro (RUE) · https://www.youtube.com/watch?v=nYGpYl11F0Y · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-02-01 · diretoria · 13ª Reunião Extraordinária do Conselho Diretor · https://www.youtube.com/watch?v=w7WeGc-b5mI · **legenda desativada/inexistente no YouTube**
-- 2020-10-28 · workshop · VI Workshop de Competição | Painel 4 · https://www.youtube.com/watch?v=lRZf5aQxyzI · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-10-22 · workshop · VI Workshop de Competição | Painel 3 · https://www.youtube.com/watch?v=sEvEH_hWhw0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-10-15 · workshop · VI Workshop de Competição | Painel 2 · https://www.youtube.com/watch?v=hj7aGbqdAl0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-10-08 · workshop · VI Workshop de Competição | Painel 1 · https://www.youtube.com/watch?v=QliqS3n7TrQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2020-06-30 · diretoria · Acompanhe as reuniões virtuais do Conselho Diretor da Anatel · https://www.youtube.com/watch?v=SyrJXElWqjA · **transcrição sem fala útil (999 caracteres; só música/ruído)**
-- 2019-11-28 · workshop · Regulação do Espectro: desafios a serem enfrentados na nova era digital | V Work · https://www.youtube.com/watch?v=eh4FWaLOgHM · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-11-28 · workshop · Novos mercados na economia digital | V Workshop de Competição · https://www.youtube.com/watch?v=eGfs0HI5rp4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-11-28 · workshop · Infraestrutura passiva: dificuldades urbanas e competitividade | V Workshop de C · https://www.youtube.com/watch?v=j07EsLC9H48 · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-05-23 · diretoria · 870ª Reunião do Conselho Diretor, de 23/05/2019 · https://www.youtube.com/watch?v=n1ml1m_j59U · **legenda desativada/inexistente no YouTube**
 - 2019-04-25 · diretoria · 869ª Reunião do Conselho Diretor, de 25/04/2019 · https://www.youtube.com/watch?v=81bo3EjTYlo · **legenda desativada/inexistente no YouTube**
 - 2018-12-12 · diretoria · 864ª Reunião do Conselho Diretor, de 12/12/2018 · https://www.youtube.com/watch?v=mGKlc6ReoH4 · **legenda desativada/inexistente no YouTube**
-- 2018-11-30 · workshop · Workshop Módulos para o SEI - e-OUV · https://www.youtube.com/watch?v=NqdXULkZ_3o · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-11-30 · workshop · Workshop Módulos para o SEI - Relacionamento Institucional · https://www.youtube.com/watch?v=mINTia4omDQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-11-30 · workshop · Workshop Módulos para o SEI - Peticionamento e Intimação Eletrônicos · https://www.youtube.com/watch?v=rSQmo5M4Rlk · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-11-30 · workshop · Workshop Módulos para o SEI - Pesquisa Pública · https://www.youtube.com/watch?v=Th40yA5eqb8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-11-30 · workshop · Workshop Módulos para o SEI - Correios · https://www.youtube.com/watch?v=zBVQCPt4VrU · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-11-30 · workshop · Workshop Módulos para o SEI - Controle de Desempenho · https://www.youtube.com/watch?v=yMyc06amfl8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-11-30 · workshop · Workshop Módulos para o SEI - Controle Litigioso · https://www.youtube.com/watch?v=8OziR4Z3ttY · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-11-30 · workshop · Workshop Módulos para o SEI - Barramento/ConectaGov · https://www.youtube.com/watch?v=BWDNR2wivt0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-11-30 · workshop · Workshop Módulos para o SEI - Arquivamento · https://www.youtube.com/watch?v=FLxxPlsIQSA · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-11-30 · workshop · Workshop Módulos para o SEI - Abertura · https://www.youtube.com/watch?v=PXy8dyXYYsI · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-10-04 · workshop · Workshop Banda Larga via Satélite: Oportunidades e Desafios · https://www.youtube.com/watch?v=iupS2_fOHLA · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-10-03 · workshop · IV Workshop de Competição | O Novo Ecossistema Digital: A Sustentabilidade Dos M · https://www.youtube.com/watch?v=a3OtpZdULPk · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-10-03 · workshop · IV Workshop de Competição | O Novo Ecossistema Digital: A Sustentabilidade Dos M · https://www.youtube.com/watch?v=GWKU5nk3iFA · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-06-14 · workshop · Workshop Novo Modelo de Qualidade dos Serviços de Telecomunicações | Abertura · https://www.youtube.com/watch?v=inZbFman0yM · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-03-23 · workshop · Workshop Novo Modelo de Qualidade dos Serviços de Telecomunicações no Brasil · https://www.youtube.com/watch?v=nyVZAkTEH8c · **ainda não baixado (rodar a coleta no Mac)**
+- 2018-10-03 · workshop · IV Workshop de Competição | O Novo Ecossistema Digital: A Sustentabilidade Dos M · https://www.youtube.com/watch?v=a3OtpZdULPk · **legenda desativada/inexistente no YouTube**
 - 2018-03-08 · diretoria · 845ª Reunião do Conselho Diretor, de 08/03/2018 · https://www.youtube.com/watch?v=zT9gDQD5DJM · **legenda desativada/inexistente no YouTube**
 - 2017-12-19 · diretoria · 841ª Reunião do Conselho Diretor, 19/12/2017 · https://www.youtube.com/watch?v=DL5gF2C3r6w · **ainda não baixado (rodar a coleta no Mac)**
 - 2017-12-07 · diretoria · 840ª Reunião do Conselho Diretor, 07/12/2017 · https://www.youtube.com/watch?v=O3l8igr2Hr8 · **ainda não baixado (rodar a coleta no Mac)**

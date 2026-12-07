@@ -1,33 +1,33 @@
-# Cobertura da base (atualizado em 2026-12-02)
+# Cobertura da base (atualizado em 2026-12-06)
 
 Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de diretoria com votos estruturados ou evento com resumo/falas estruturados.
 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
 | sem data | diretoria | 6 | 0 | 0 |
-| 2026 | workshop | 6 | 0 | 0 |
-| 2026 | diretoria | 10 | 9 | 7 |
+| 2026 | workshop | 6 | 6 | 0 |
+| 2026 | diretoria | 10 | 10 | 9 |
 | 2026 | audiencia | 4 | 4 | 0 |
-| 2025 | workshop | 2 | 0 | 0 |
-| 2025 | diretoria | 12 | 11 | 0 |
-| 2024 | workshop | 5 | 0 | 0 |
+| 2025 | workshop | 2 | 2 | 0 |
+| 2025 | diretoria | 12 | 11 | 8 |
+| 2024 | workshop | 5 | 5 | 0 |
 | 2024 | diretoria | 11 | 11 | 0 |
 | 2024 | audiencia | 2 | 2 | 0 |
-| 2023 | workshop | 12 | 0 | 0 |
+| 2023 | workshop | 12 | 12 | 0 |
 | 2023 | diretoria | 12 | 12 | 0 |
 | 2023 | audiencia | 2 | 2 | 0 |
-| 2022 | workshop | 1 | 0 | 0 |
+| 2022 | workshop | 1 | 1 | 0 |
 | 2022 | diretoria | 16 | 15 | 0 |
 | 2022 | audiencia | 2 | 2 | 0 |
-| 2021 | workshop | 1 | 0 | 0 |
+| 2021 | workshop | 1 | 1 | 0 |
 | 2021 | diretoria | 18 | 17 | 0 |
-| 2020 | workshop | 4 | 0 | 0 |
+| 2020 | workshop | 4 | 4 | 0 |
 | 2020 | diretoria | 21 | 21 | 0 |
 | 2020 | audiencia | 2 | 2 | 0 |
-| 2019 | workshop | 3 | 0 | 0 |
+| 2019 | workshop | 3 | 3 | 0 |
 | 2019 | diretoria | 17 | 15 | 0 |
 | 2019 | audiencia | 5 | 5 | 0 |
-| 2018 | workshop | 15 | 0 | 0 |
+| 2018 | workshop | 15 | 14 | 0 |
 | 2018 | diretoria | 23 | 21 | 0 |
 | 2018 | audiencia | 5 | 5 | 0 |
 | 2017 | diretoria | 24 | 0 | 0 |
@@ -46,16 +46,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
-- 2026-03-12 · 951ª Reunião do Conselho Diretor, de 12/03/2026 · `Fh_-jKvscgY`
-- 2026-02-12 · 950ª Reunião do Conselho Diretor, de 12/02/2026 · `FrSB9x3Ny7g`
-- 2025-12-04 · 949ª Reunião do Conselho Diretor, de 04/12/2025 · `wJuA9RJxT4Q`
-- 2025-11-04 · 948ª Reunião do Conselho Diretor, de 04/11/2025 · `PmWsThheccg`
-- 2025-10-13 · 947ª Reunião do Conselho Diretor, de 13/10/2025 · `cMmSDFGTjnE`
-- 2025-09-11 · 946ª Reunião do Conselho Diretor, de 11/09/2025 · `4UgxLOs4JPw`
-- 2025-08-07 · 945ª Reunião do Conselho Diretor, de 07/08/2025 · `QFMG_h_zZWc`
-- 2025-06-12 · 944ª Reunião do Conselho Diretor, de 12/06/2025 · `7D7mnMuek-A`
-- 2025-05-15 · 943ª Reunião do Conselho Diretor, de 15/05/2025 · `TtK1CE4bGK8`
-- 2025-04-25 · 28ª Reunião Extraordinária do Conselho Diretor, de 25/04/2025 · `94Id7WD6fE8`
+- 2026-12-03 · 960ª Reunião do Conselho Diretor, de 03/12/2026 · `6SUZmxE4seM`
 - 2025-04-03 · 942ª Reunião do Conselho Diretor, de 03/04/2025 · `IDqJ1plBSyY`
 - 2025-03-13 · 941ª Reunião do Conselho Diretor, de 13/03/2025 · `zDE0uFmvY8M`
 - 2025-02-13 · 940ª Reunião do Conselho Diretor, de 13/02/2025 · `TAkG2liRPko`
@@ -172,4 +163,4 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-03-08 · 844ª Reunião do Conselho Diretor, de 08/03/2018 (2ª parte) · `sWNpRlbhqMs`
 - 2018-01-18 · 842ª Reunião do Conselho Diretor, 18/01/2018 · `6u4qLAY6SJ4`
 
-Vídeos sem legenda registrados: 13 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 14 (ver `data/sem_legenda.jsonl`).

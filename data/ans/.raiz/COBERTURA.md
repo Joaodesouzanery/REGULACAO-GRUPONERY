@@ -1,4 +1,4 @@
-# Cobertura da base (atualizado em 2026-12-02)
+# Cobertura da base (atualizado em 2026-12-06)
 
 Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de diretoria com votos estruturados ou evento com resumo/falas estruturados.
 
@@ -9,7 +9,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2026 | workshop | 3 | 3 | 0 |
 | 2026 | diretoria | 12 | 12 | 12 |
 | 2026 | audiencia | 9 | 9 | 0 |
-| 2025 | diretoria | 29 | 29 | 1 |
+| 2025 | diretoria | 29 | 29 | 8 |
 | 2025 | audiencia | 13 | 13 | 0 |
 | 2024 | diretoria | 30 | 30 | 0 |
 | 2024 | audiencia | 9 | 9 | 0 |
@@ -34,13 +34,6 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
-- 2025-12-06 · 631ª Reunião Ordinária de Diretoria Colegiada · `HxvMy0ujehA`
-- 2025-11-25 · 14ª Reunião Extraordinária da Diretoria Colegiada · `pJ-PRA8p3oA`
-- 2025-11-01 · 630ª Reunião Ordinária de Diretoria Colegiada · `K8_fHdKf4WI`
-- 2025-10-07 · 629ª Reunião Ordinária de Diretoria Colegiada · `GF_OuisKBWk`
-- 2025-09-16 · 628ª Reunião Ordinária de Diretoria Colegiada · `q9dzHs780fQ`
-- 2025-09-07 · 13ª Reunião Extraordinária da Diretoria Colegiada · `jel7l9K59hw`
-- 2025-09-03 · 12ª Reunião Extraordinária da Diretoria Colegiada · `jdHa8DjN1Ng`
 - 2025-08-26 · 627ª Reunião Ordinária de Diretoria Colegiada · `15P5zHVt0s4`
 - 2025-08-09 · 11ª Reunião Extraordinária da Diretoria Colegiada · `fobxA6CFdqw`
 - 2025-08-05 · 626º Reunião Ordinária de Diretoria Colegiada · `3gk6oHBfgvA`
