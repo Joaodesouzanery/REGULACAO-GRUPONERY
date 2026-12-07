@@ -88,6 +88,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `pautas.py` | Pautas futuras e calendário (Proposta 2, bloco 4 · Agenda). Só fontes públicas; nada de contornar bloqueio. Uso: python3 pipeline/pautas.py <ag> [--proximas 3] - Calendário oficial:… |
 | `pautas_mac.py` | (rodar NO MAC) Baixa as páginas públicas de calendário, pautas e consultas públicas das agências (a nuvem não abre gov.br) e salva o bruto em data/<ag>/brutos/<data>/ para a nuvem extrair… |
 | `pdf_leve.py` | Deixa os PDFs leves para folhear: sem transparência/blur (camadas que o leitor recompõe a cada página), fontes locais (Inter instalada), véus embutidos nas próprias fotos (preparar_fotos.py) e PDF… |
+| `pdf_mandatos.py` | PDF «Diretorias e mandatos» das 12 agências federais, no padrão design.py (16:9), no desenho do PDF IRIS de 10/11/2026. Uso: python3 pipeline/pdf_mandatos.py [--marca iris/circle/nery/iris+circle]… |
 | `pendencias.py` | O que está pendente hoje na operação (usado pelos lembretes). Uso: python3 pipeline/pendencias.py |
 | `planilha_cliente.py` | Planilha do cliente (xlsx): todas as decisões que citam a empresa (2018+) com voto de cada diretor, relator, desfecho e link. Uso: python3 pipeline/planilha_cliente.py clientes/<x>/<pasta>… |
 | `planilha_votos.py` | Planilha Excel de votos por diretor (ANTT), a partir de data/regulacao.db (rode 05_indexar.py antes). Uso: python3 pipeline/planilha_votos.py [saida.xlsx] (padrão:… |

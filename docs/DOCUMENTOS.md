@@ -61,15 +61,15 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 
 ## 3. Inventário de arquivos no repositório
 
-### Documentos prontos (comercial, contratos, agências, produto, marketing) — `documentos/` (115 arquivos)
+### Documentos prontos (comercial, contratos, agências, produto, marketing) — `documentos/` (123 arquivos)
 
 - `documentos/`: README.md
 - `documentos/agencias/aneel/`: panorama_aneel.html, panorama_aneel.pdf
 - `documentos/agencias/anm/`: panorama_anm.html, panorama_anm.pdf
 - `documentos/agencias/antaq/`: panorama_antaq.html, panorama_antaq.pdf
 - `documentos/agencias/antt/`: panorama_antt.html, panorama_antt.pdf
-- `documentos/agencias/`: auditoria_mandatos.md, conferencia_mandatos.md, diretorias_hoje.md, faltantes.md, prazos_mandatos.md, quadro_agencias.csv, quadro_agencias.md, transparencia_agencias.md, vacancia_12_agencias.md
-- `documentos/comercial/`: IRIS_SIMULACAO_INTERNA_cotas.docx, IRIS_pacotes_processos_agencias.docx, IRIS_servico_monitoramento_cotas.docx, apresentacao_grupo_nery.html, apresentacao_grupo_nery.pdf, casos_detalhados.md, concorrentes.md, contatos_escritorios_associacoes.csv, contatos_portos_energia_mineracao.csv, contatos_rodovias_aviacao.csv, emails.md, estrategia.md, exemplos_de_valor.md, one_pager_grupo_nery.html, one_pager_grupo_nery.pdf, pesquisa_dados_alto_impacto.md, plano_clientes_circle.md, precos.md, produto_compliance_regulatorio.md, produtos_empresas_reguladas.md, prospects.csv, prospects.xlsx, prospects_contatos.xlsx, prospects_painel.xlsx, referencia_palantir.md, valor_e_produtos.md
+- `documentos/agencias/`: auditoria_mandatos.md, conferencia_mandatos.md, diretorias_e_mandatos.html, diretorias_e_mandatos.pdf, diretorias_hoje.md, faltantes.md, mandatos_todos.csv, mandatos_todos.md, prazos_mandatos.md, provas_mandatos.csv, provas_mandatos.md, quadro_agencias.csv, quadro_agencias.md, transparencia_agencias.md, vacancia_12_agencias.md
+- `documentos/comercial/`: IRIS_SIMULACAO_INTERNA_cotas.docx, IRIS_pacotes_processos_agencias.docx, IRIS_servico_monitoramento_cotas.docx, apresentacao_grupo_nery.html, apresentacao_grupo_nery.pdf, casos_detalhados.md, concorrentes.md, contatos_escritorios_associacoes.csv, contatos_portos_energia_mineracao.csv, contatos_rodovias_aviacao.csv, emails.md, empresas_por_agencia.csv, empresas_por_agencia.md, estrategia.md, exemplos_de_valor.md, one_pager_grupo_nery.html, one_pager_grupo_nery.pdf, pesquisa_dados_alto_impacto.md, plano_clientes_circle.md, precos.md, produto_compliance_regulatorio.md, produtos_empresas_reguladas.md, prospects.csv, prospects.xlsx, prospects_contatos.xlsx, prospects_painel.xlsx, referencia_palantir.md, valor_e_produtos.md
 - `documentos/contratos/`: checklist_contrato.md, clausulas_cliente_final.md, clausulas_parceiro.md, dpa_lgpd.md
 - `documentos/dashboard/demo/`: index.html, index_circle.html, index_iris.html
 - `documentos/dashboard/`: index.html
@@ -101,18 +101,18 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 - `docs/marca/setores/recortes/`: barragens_capa.jpg, barragens_cartao.jpg, barragens_painel.jpg, energia_capa.jpg, energia_cartao.jpg, energia_painel.jpg, ferrovias_capa.jpg, ferrovias_cartao.jpg, ferrovias_painel.jpg, mineracao_capa.jpg, mineracao_cartao.jpg, mineracao_painel.jpg, navegacao_capa.jpg, navegacao_cartao.jpg, navegacao_painel.jpg, onibus_capa.jpg, onibus_cartao.jpg, onibus_painel.jpg, portos_capa.jpg, portos_cartao.jpg, portos_painel.jpg, rodovias_capa.jpg, rodovias_cartao.jpg, rodovias_painel.jpg
 - `docs/referencias/`: README.md, logistica-folheto-company-profile.avif, logistica-folheto-maritimo-azul.jpg, logistica-site-azul-transport-logistics.jpg, logistica-site-laranja-russo.jpg, logistica-site-verde-logisticexpert.jpg
 
-### Árvore organizada por agência (exportações, diretores, temas) — `agencias/` (115 arquivos)
+### Árvore organizada por agência (exportações, diretores, temas) — `agencias/` (119 arquivos)
 
 - `agencias/`: README.md, VACANCIA_AGENCIAS.md
 - `agencias/ana/qualidade/`: conferencia_ana_teste.csv, conferencia_ana_teste.md
 - `agencias/anac/mandatos/`: README.md, vacancias.csv
 - `agencias/anac/qualidade/`: conferencia_anac_teste.csv, conferencia_anac_teste.md
 - `agencias/anatel/mandatos/`: README.md, vacancias.csv
-- `agencias/anatel/qualidade/`: conferencia_anatel_teste.csv, conferencia_anatel_teste.md
+- `agencias/anatel/qualidade/`: conferencia_anatel_piloto_2021_22.csv, conferencia_anatel_piloto_2021_22.md, conferencia_anatel_teste.csv, conferencia_anatel_teste.md
 - `agencias/aneel/`: COBERTURA.md, README.md, inventario.jsonl, mandatos.json, sem_transcricao.md
 - `agencias/aneel/exportacoes/`: falas_audiencias.csv, itens.csv, reunioes.csv, votos.csv, votos_diretores.xlsx
 - `agencias/aneel/mandatos/`: README.md, vacancias.csv
-- `agencias/aneel/qualidade/`: conferencia_aneel_2018_2023.csv, conferencia_aneel_2018_2023.md, conferencia_aneel_2024_2026.csv, conferencia_aneel_2024_2026.md
+- `agencias/aneel/qualidade/`: conferencia_aneel_2018_2023.csv, conferencia_aneel_2018_2023.md, conferencia_aneel_2024_2026.csv, conferencia_aneel_2024_2026.md, conferencia_aneel_clipes_2018.csv, conferencia_aneel_clipes_2018.md
 - `agencias/anm/`: COBERTURA.md, README.md, inventario.jsonl, mandatos.json, sem_transcricao.md
 - `agencias/anm/apresentacao/`: perguntas.md, relatorio.html, relatorio.pdf
 - `agencias/anm/apresentacao/respostas/`: 01.md, 02.md, 03.md, 04.md, 05.md, 06.md, 07.md, 08.md, 09.md, 10.md, 11.md, 12.md, 13.md
