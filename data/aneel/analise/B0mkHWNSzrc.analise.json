@@ -1,0 +1,53 @@
+{
+ "meta": {
+  "video_id": "B0mkHWNSzrc",
+  "fonte": "legenda automática do YouTube; clipe do item 11 da 28ª RPO ANEEL 07/08/2018; falantes inferidos",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "28ª RPO 2018",
+  "data": "2018-08-07",
+  "formato": "presencial (clipe de um item da reunião pública ordinária)",
+  "presidente_da_sessao": "não identificado",
+  "diretores_presentes": [],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe isolado de um item; a legenda não traz chamada de presença, por isso diretores_presentes fica vazio e só se registram votos nominais explícitos.",
+   "Item chamado antes da ordem por pedido de sustentação oral e preferência."
+  ]
+ },
+ "itens": [
+  {
+   "id": "11",
+   "ts": "0:00:01",
+   "processo": "",
+   "interessado": "Xingu Rio Transmissora de Energia S.A. (contrato de concessão 7/2015; LT 500 kV Terminal Rio – Nova Iguaçu)",
+   "assunto": "Pedido de reconsideração com medida cautelar contra o Despacho 690/2018 (substituição de dois circuitos simples por circuito duplo de 500 kV; redução da RAP)",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "leilões (geração, transmissão, reserva de capacidade)",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado (parcial provimento: dedução da RAP revista de R$ 4.507.191,10 para R$ 4.446.578,89; prazos para aditivo)",
+   "resumo_voto": "Relator conhece e dá parcial provimento, corrigindo a dedução da RAP (erro material) para R$ 4.446.578,89 e não conhece por perda de objeto o pedido da DUP (já atendido pela REA 7.001/2018). Fixa: minuta do aditivo em 3 dias da publicação e 30 dias para assinatura; vencido o prazo sem aditivo, valem as condições originais (circuito simples). Sustentação oral de César Augusto de Magalhães Pereira (Xingu Rio), que pediu RAP reduzida só em R$ 832 mil ou retirada de pauta. Diretores comentaram que o cálculo segue preço do leilão e não custo do projeto executivo.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, conhece e dá parcial provimento",
+     "ts": "0:36:00",
+     "justificativa": "cálculo da RAP pelo modelo teórico do edital (preço, não custo); mantém equilíbrio econômico-financeiro; corrige erro material",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática do YouTube com erros de nomes e números; clipe isolado sem chamada de presença.",
+  "Os demais diretores aparecem na proclamação sem nome individual (frases do tipo «acompanha o relator»); não foram registrados votos nominais deles por não haver nome explícito. O número de votos não fecha com o de presentes por esse motivo.",
+  "Valores monetários e nome da transmissora (legenda: «xingu rio», «xrt») conferir; a relatoria original do despacho 690 foi de Tiago Correia segundo a fala, mas o relator deste recurso é André Pepitone.",
+  "Diretores que comentaram sem nome (incluindo quem sugeriu o ajuste dos prazos) não identificados."
+ ]
+}

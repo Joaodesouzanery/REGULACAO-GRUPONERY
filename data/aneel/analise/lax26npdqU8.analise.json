@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "video_id": "lax26npdqU8",
+  "fonte": "legenda automática do YouTube; clipe de item isolado; falantes inferidos; ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "30ª RPO 2018",
+  "data": "2018-08-21",
+  "formato": "presencial",
+  "presidente_da_sessao": "André Pepitone (Diretor-Geral, primeira reunião no cargo)",
+  "diretores_presentes": [
+   "André Pepitone"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe do item 13 da 30ª Reunião Pública Ordinária de 21/08/2018; presença da diretoria não é chamada no clipe; lista inclui apenas quem aparece nominalmente."
+  ]
+ },
+ "itens": [
+  {
+   "id": "13",
+   "ts": "0:00:00",
+   "processo": "(não identificado)",
+   "interessado": "Setor de geração termelétrica; ANP; CNPE (Resolução CNPE 18/2017)",
+   "assunto": "Resultado da Audiência Pública 23/2018: aprimoramento da regra de penalidade por falha no suprimento de combustível (altera a Resolução Normativa 583/2013), vinculando a penalidade ao preço do combustível e não ao PLD",
+   "tema": [
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)",
+    "comercialização (CCEE, PLD, contratos)",
+    "geração térmica (gás, carvão, combustíveis líquidos)",
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova resolução normativa que altera a REN 583/2013: penalidade só em falha estrutural (gatilho de 10% de indisponibilidade mensal por falta de combustível), valor associado ao preço do combustível (máximo de 30% com rampa; 10% sem rampa para combustíveis líquidos), com isenções (carvão subsidiado pela CDE com estoque estratégico, contratos anteriores a 2006, manutenções coincidentes). Cerca de 40% das contribuições acatadas total ou parcialmente. Apresentação técnica da SRG (superintendente identificado na legenda como «Felipe»).",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova (resolução normativa)",
+     "ts": "0:00:00",
+     "justificativa": "Elimina a incerteza do PLD em contratos térmicos de longa duração, alinha-se às melhores práticas internacionais, reduz risco precificado nos leilões e beneficia o consumidor; preserva estabilidade regulatória ao não aplicar a norma a contratos anteriores a 2006 (usinas do PPT).",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe de item isolado: sem chamada de presença; foram registrados apenas relator e diretores com fala nominal explícita; demais votos (unanimidade proclamada) não atribuídos nominalmente.",
+  "Rótulos de falante da legenda são inferidos e pouco confiáveis; “Ricardo Tili” aparece como secretário-geral que chama os itens (não vota); «daniel» na legenda parece ser erro de «ANEEL» na proclamação.",
+  "Ts: o clipe só tem marcador 0:00:00; ts dos votos são aproximados.",
+  "Número do processo não audível; omitido.",
+  "Houve comentários de outros diretores após a apresentação técnica (sobre incerteza do PLD e estabilidade regulatória), sem nome na legenda: não registrados como votos nominais.",
+  "Relator é o próprio Diretor-Geral na reunião; proclamação feita por ele mesmo."
+ ]
+}

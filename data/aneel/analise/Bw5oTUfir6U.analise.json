@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "video_id": "Bw5oTUfir6U",
+  "fonte": "legenda automática do YouTube; falantes inferidos (rótulos {} pouco confiáveis); ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "27ª RPO 2018",
+  "data": "2018-07-31",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Tiago Correia",
+   "André Pepitone",
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe isolado de um item da 27ª RPO; sem chamada de presença na legenda. Presentes inferidos pelo contexto do item 5 (Romeu, Tiago, André, Rodrigo, Sandoval)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "7",
+   "ts": "0:00:03",
+   "processo": "48500.006619/2017-28 e outros (legenda confusa)",
+   "interessado": "Centrais geradoras eólicas de Itaguaçu da Bahia (Ventos de Santa Luiza, Santa Madalena, Santa Marcelina, Santa Vera, Santo Antônio, São Bento, Juventus, São João, São Rafael, São Cirilo); acionistas Furnas, fundo Salus e Casa dos Ventos; leilão A-5 10/2013; Bahia",
+   "assunto": "Revogação das outorgas das centrais geradoras eólicas de Itaguaçu da Bahia (BA) e aplicação de sanções administrativas às outorgadas",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)",
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)",
+    "leilões (geração, transmissão, reserva de capacidade)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "pedido de vista; julgamento suspenso (relator propôs revogação com multa de 1% do investimento declarado e suspensão de 1 ano para as SPEs e Furnas)",
+   "resumo_voto": "Voto do relator: deferir a revogação das outorgas (WPE em recuperação judicial; descontratação no MCSD 4 mais), multa de 1% do investimento declarado por empreendimento, recolhida em até 10 dias, e suspensão por 1 ano do direito de contratar com a ANEEL das SPEs e de Furnas (não do fundo Salus, por histórico de entrega); execução da garantia só se a multa não for paga. Sustentação oral de Thiago Meira (advogado das centrais) pedindo revogação sem penalidade. Sandoval Feitosa manifestou preocupação com decisões divergentes em casos similares; o Diretor-Geral propôs discutir uniformização com a diretoria. Pedido de vista; relator comprometeu-se a trazer de volta dia 13 (fim do mandato).",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova (revogação com multa 1% e suspensão de 1 ano a SPEs e Furnas)",
+     "ts": "0:11:00",
+     "justificativa": "Defende coerência com decisões anteriores (caso do diretor André) e que a suspensão seja só a quem não entrega sistematicamente; ressalta que precisou trazer processos conclusos pelo fim do mandato.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "sem voto (preocupação com decisões divergentes)",
+     "ts": "0:23:00",
+     "justificativa": "Chama atenção para decisões divergentes em período curto sobre penalizações em revogações de outorga e para a discussão interna sobre quem aplica as penalidades.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "voto com o relator (antes da vista)",
+     "ts": "0:31:38",
+     "justificativa": "Concorda com a preocupação de uniformidade, mas diz votar com o relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "pede vista",
+     "ts": "0:32:00",
+     "justificativa": "Pedido de vista dito ao final; diretor não identificado na legenda (quem tem de devolver o processo no dia 13).",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Quem pediu vista e quem disse votar com o relator não ficam claros na legenda; falas de Sandoval Feitosa, do Diretor-Geral e outro diretor misturadas.",
+  "Números de processo, nomes das usinas e valores da legenda são incertos.",
+  "Procurador (nome não captado) sugeriu prazo de 10 dias para recolhimento da multa, acolhido pelo relator."
+ ]
+}

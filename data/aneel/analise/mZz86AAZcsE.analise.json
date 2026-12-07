@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "video_id": "mZz86AAZcsE",
+  "fonte": "legenda automática do YouTube; falantes inferidos (rótulos {} pouco confiáveis); ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "31ª RPO 2018",
+  "data": "2018-08-28",
+  "formato": "presencial",
+  "presidente_da_sessao": "André Pepitone (Diretor-Geral)",
+  "diretores_presentes": [
+   "Sandoval Feitosa",
+   "Efrain Cruz",
+   "Rodrigo Limp",
+   "Ricardo Tili",
+   "André Pepitone"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe de um item isolado; a legenda não tem chamada de presença. Presentes citados na saudação do item 1 (Parte 1): Pepitone (Diretor-Geral), Sandoval, Efrain, Rodrigo Limp e Ricardo Tili. Registrados apenas votos nominais explícitos (relator e Diretor-Geral que proclama).",
+   "Parte 1: pedido de preferência, sustentação oral, discussão e suspensão da deliberação; retomada na Parte 2 (X3ZhyLAov-I). Presentes na saudação da sustentação oral: Pepitone (DG), Efrain, Sandoval, Rodrigo Limp, Ricardo Tili. Delegação boliviana presente no auditório."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:23",
+   "processo": "48500.003153/2018 (legenda, a confirmar)",
+   "interessado": "Iguaçu Distribuidora de Energia Elétrica Ltda (Iguaçu Energia)",
+   "assunto": "Reajuste tarifário anual 2018 da Iguaçu Energia, a vigorar de 29/08/2018; sustentação oral pedindo R$ 5 milhões adicionais como componente financeiro pelo descasamento do GSF; deliberação suspensa por voto desatualizado",
+   "tema": [
+    "tarifas e revisão tarifária (reajuste de distribuidora)",
+    "comercialização (GSF, risco hidrológico, mercado de curto prazo, CVA)",
+    "sustentação oral"
+   ],
+   "relator": "Sandoval Feitosa",
+   "resultado": "deliberação suspensa (voto lido estava desatualizado: efeito médio correto é 12,29% e não 10,48%); retomada ao final da reunião (Parte 2)",
+   "resumo_voto": "Relator lê voto com efeito médio de 10,48% e componente financeiro de R$ 1.591.196,82 para o curto prazo de junho e julho; superintendente da SGT informa que o efeito correto é 12,29% e rebate a sustentação (bandeiras tarifárias não consideradas; conta bandeiras deve fechar em equilíbrio). Diretor-Geral suspende a deliberação e propõe incluir nos votos o valor arrecadado com bandeiras.",
+   "votos": [
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "relator, propõe homologar (deliberação suspensa)",
+     "ts": "0:18:01",
+     "justificativa": "Lê voto pela homologação do reajuste, incluindo componente financeiro de R$ 1,59 milhão para o curto prazo de junho e julho; voto estava desatualizado.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "suspende a deliberação",
+     "ts": "0:22:23",
+     "justificativa": "Como Diretor-Geral, suspende a deliberação após a informação da SGT; defende modicidade tarifária, correção pela Selic e informar nos votos o montante arrecadado com bandeiras.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processo e valores podem estar errados; rótulos de falante {} pouco confiáveis (aparece Daniel Danna por confusão com «ANEEL»).",
+  "Sem chamada de presença no clipe: votos dos demais diretores não registrados individualmente; nº de votos (2) é menor que o de presentes por esse motivo.",
+  "Quem proclama é o Diretor-Geral, identificado como André Pepitone pela saudação feita na sustentação oral do item 1 da mesma reunião (clipe mZz86AAZcsE).",
+  "Quem suspende e conduz é o Diretor-Geral (Pepitone), inferido pela sustentação oral que o saúda na DG; sustentação oral por advogado (Parisotto, grafia incerta), 0:02:01; houve diálogo entre o sustentante e a mesa.",
+  "Valor do efeito médio inicial lido como 10,48 (legenda); não há votação neste clipe."
+ ]
+}

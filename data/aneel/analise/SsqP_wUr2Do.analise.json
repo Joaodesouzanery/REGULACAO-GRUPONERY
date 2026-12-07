@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "video_id": "SsqP_wUr2Do",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; sem chamada de presença; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "28ª RPO 2018",
+  "data": "2018-08-07",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Item destacado do bloco D; sustentação oral de Rafael Janics (CETEP/ISA)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "32",
+   "ts": "0:00:01",
+   "processo": "48500.002475/2017",
+   "interessado": "Companhia de Transmissão de Energia Elétrica Paulista (CETEP, ISA); linhas Bauru–Cabreúva e Bauru–Santos (440 kV)",
+   "assunto": "Pedido de reconsideração da CETEP contra o Despacho 2.487/2017: desconto de parcela variável por indisponibilidade (PVI) pelo desligamento de 14/01/2014 (alegado caso fortuito/força maior por vento extremo)",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "recursos administrativos"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado por unanimidade dos votantes: conhecido o pedido e negado provimento",
+   "resumo_voto": "Relator acompanhou a SRT (NT 52/2018): ventos de até 113 km/h, abaixo dos 119 km/h previstos no projeto, não configuram caso fortuito ou força maior; mantidos os descontos de PVI.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, nega provimento",
+     "ts": "0:21:20",
+     "justificativa": "Torres construídas para 108 km/h embora o projeto estimasse 119 km/h; laudo novo não conclusivo; evento não era imprevisível.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "suspeito/impedido",
+     "ts": "0:21:27",
+     "justificativa": "Declarou-se impedido por ter se manifestado antes sobre o processo (memorando de 2017 da SFE).",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Diretor que se declarou impedido (por ter se manifestado antes via memorando da SFE) não é identificado na legenda; registrado como não identificado.",
+  "Proclamação diz «unanimidade dos votantes», sem lista nominal.",
+  "Clipe isolado: lista de presentes inferida só pelos nomes citados no trecho; votos individuais só quando explícitos na legenda."
+ ]
+}

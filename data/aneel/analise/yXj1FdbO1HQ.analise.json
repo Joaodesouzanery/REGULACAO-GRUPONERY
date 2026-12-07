@@ -1,0 +1,51 @@
+{
+ "meta": {
+  "video_id": "yXj1FdbO1HQ",
+  "fonte": "legenda automática do YouTube; clipe do item 17 da 28ª RPO ANEEL 07/08/2018; falantes inferidos",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "28ª RPO 2018",
+  "data": "2018-08-07",
+  "formato": "presencial (clipe de um item da reunião pública ordinária)",
+  "presidente_da_sessao": "não identificado",
+  "diretores_presentes": [],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe isolado de um item; a legenda não traz chamada de presença, por isso diretores_presentes fica vazio e só se registram votos nominais explícitos."
+  ]
+ },
+ "itens": [
+  {
+   "id": "17",
+   "ts": "0:00:01",
+   "processo": "48500.004002/2015-84 (parcial, legenda)",
+   "interessado": "Imetame Energia / Imetame Termelétrica Ltda. (UTE Prosperidade I)",
+   "assunto": "Pedido de excludente de responsabilidade por atraso no início do suprimento da UTE Prosperidade I (CCEAR do LEN 4/2015), por demora da ANP na individualização da produção (campo compartilhado com Alvo Petro)",
+   "tema": [
+    "leilões (geração, transmissão, reserva de capacidade)",
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)",
+    "comercialização (CCEE, PLD, contratos)",
+    "sustentação oral"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado (parcial provimento: excludente de 175 dias, de 01/01/2018 a 24/06/2018)",
+   "resumo_voto": "Conhece o pedido e dá parcial provimento: reconhece excludente de responsabilidade de 175 dias (1º/01 a 24/06/2018), entre o pedido de intervenção da ANP em 30/12/2016 e o início formal da arbitragem em 23/06/2017, por não ser imputável ao empreendedor. Sustentação oral de Bruno Karlesso (Imetame). A cautelar anterior (6/02/2018) já suspendera obrigações.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, conhece e dá parcial provimento",
+     "ts": "0:24:00",
+     "justificativa": "atraso da ANP no processo de unitização não imputável à Imetame; art. 19 da Lei 13.360/2016",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática do YouTube com erros de nomes e números; clipe isolado sem chamada de presença.",
+  "Os demais diretores aparecem na proclamação sem nome individual (frases do tipo «acompanha o relator»); não foram registrados votos nominais deles por não haver nome explícito. O número de votos não fecha com o de presentes por esse motivo.",
+  "Nomes, datas e números (ex.: processo, 170 versus 175 dias) vêm de legenda automática; prevalece 175 dias dito na proclamação."
+ ]
+}

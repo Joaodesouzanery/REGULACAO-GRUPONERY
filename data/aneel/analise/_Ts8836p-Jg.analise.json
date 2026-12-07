@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "video_id": "_Ts8836p-Jg",
+  "fonte": "legenda automática do YouTube; clipe do item 15 da 28ª RPO ANEEL 07/08/2018; falantes inferidos",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "28ª RPO 2018",
+  "data": "2018-08-07",
+  "formato": "presencial (clipe de um item da reunião pública ordinária)",
+  "presidente_da_sessao": "não identificado",
+  "diretores_presentes": [],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe isolado de um item; a legenda não traz chamada de presença, por isso diretores_presentes fica vazio e só se registram votos nominais explícitos.",
+   "Último item da pauta; mesa declara encerrada a 28ª RPO."
+  ]
+ },
+ "itens": [
+  {
+   "id": "15",
+   "ts": "0:00:03",
+   "processo": "",
+   "interessado": "Companhia estadual de distribuição de energia (CD; nome truncado na legenda) e CGT",
+   "assunto": "Retificação de decisão: requerimento da distribuidora para anuência a novo contrato de mútuo financeiro com a CGT (quitação de saldo devedor); encaminhamento à SFF",
+   "tema": [
+    "fiscalização e sanções",
+    "institucional/TCU",
+    "comercialização (CCEE, PLD, contratos)"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado (retificação proclamada)",
+   "resumo_voto": "Relator propõe retificar a decisão da semana anterior: o processo vai à SFF para analisar o novo pleito (aditivo ampliando valores financiados), e só retorna à diretoria se for identificada necessidade de afastamento do normativo; caso contrário a área já tem competência. Um diretor declara estar de acordo com o relator e a mesa proclama. Último item da pauta; reunião encerrada.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, propõe retificação",
+     "ts": "0:01:30",
+     "justificativa": "retificação pontual: encaminhamento à diretoria só se houver afastamento do normativo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "de acordo com o relator",
+     "ts": "0:01:37",
+     "justificativa": "",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática do YouTube com erros de nomes e números; clipe isolado sem chamada de presença.",
+  "Os demais diretores aparecem na proclamação sem nome individual (frases do tipo «acompanha o relator»); não foram registrados votos nominais deles por não haver nome explícito. O número de votos não fecha com o de presentes por esse motivo.",
+  "Nome da distribuidora e número do ofício truncados na legenda. O diretor que disse estar de acordo não é identificado.",
+  "Quem preside e proclama não é identificado (a legenda atribui falas a Rodrigo Limp, mas ele é o relator)."
+ ]
+}

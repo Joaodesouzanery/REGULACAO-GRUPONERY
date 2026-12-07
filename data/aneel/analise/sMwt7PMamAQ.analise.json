@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "video_id": "sMwt7PMamAQ",
+  "fonte": "legenda automática do YouTube; clipe de item isolado; falantes inferidos; ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "30ª RPO 2018",
+  "data": "2018-08-21",
+  "formato": "presencial",
+  "presidente_da_sessao": "André Pepitone (Diretor-Geral, primeira reunião no cargo)",
+  "diretores_presentes": [
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe do item 11 da 30ª Reunião Pública Ordinária de 21/08/2018; presença da diretoria não é chamada no clipe; lista inclui apenas quem aparece nominalmente."
+  ]
+ },
+ "itens": [
+  {
+   "id": "11",
+   "ts": "0:00:00",
+   "processo": "48500.002680/2018",
+   "interessado": "Eletrobras Distribuição Piauí (Cepisa)",
+   "assunto": "Requerimento da Eletrobras Distribuição Piauí de revisão do plano de universalização da área rural: instauração de audiência pública por intercâmbio documental (28/08 a 31/10/2018)",
+   "tema": [
+    "universalização do acesso (Luz para Todos)",
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)",
+    "distribuição (qualidade e universalização)",
+    "privatização (Eletrobras distribuidoras)"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Instaura audiência pública exclusivamente por intercâmbio documental para colher contribuições sobre a prorrogação do prazo de universalização rural da Eletrobras Piauí (pleito até 2024; área técnica propõe prorrogar em quatro anos, até 2022); 224 municípios; prazo ampliado por conta da mudança de controle da distribuidora prevista para outubro. Ao final, o relator retifica o item 5 (Cooperaliança).",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, aprova (instaura audiência pública)",
+     "ts": "0:00:00",
+     "justificativa": "Não alterar o ano limite para os 23 municípios já universalizados (consumidores têm direito a compensação); equilibrar universalização com impacto tarifário; prazo de audiência um pouco maior que 45 dias pela mudança de controle.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "comenta favoravelmente; acompanha o relator (pela proclamação de unanimidade)",
+     "ts": "0:00:00",
+     "justificativa": "Prazo dilatado é pertinente; Piauí precisa da universalização e a meta não foi alcançada por dificuldades financeiras da empresa; expectativa de que o prazo até 2022 seja cumprido.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe de item isolado: sem chamada de presença; foram registrados apenas relator e diretores com fala nominal explícita; demais votos (unanimidade proclamada) não atribuídos nominalmente.",
+  "Rótulos de falante da legenda são inferidos e pouco confiáveis; “Ricardo Tili” aparece como secretário-geral que chama os itens (não vota); «daniel» na legenda parece ser erro de «ANEEL» na proclamação.",
+  "Ts: o clipe só tem marcador 0:00:00; ts dos votos são aproximados.",
+  "Quem comentou em seguida (preocupação com a base de remuneração e a tarifa, citando o caso Cemar) é outro diretor não nomeado na legenda; não registrado.",
+  "Retificação do item 5: efeito médio da Cooperaliança é 14,38% e não 14,51%."
+ ]
+}

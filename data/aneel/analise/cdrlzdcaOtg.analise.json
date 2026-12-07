@@ -1,0 +1,52 @@
+{
+ "meta": {
+  "video_id": "cdrlzdcaOtg",
+  "fonte": "legenda automática do YouTube; clipe de item isolado; falantes inferidos; ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "30ª RPO 2018",
+  "data": "2018-08-21",
+  "formato": "presencial",
+  "presidente_da_sessao": "André Pepitone (Diretor-Geral, primeira reunião no cargo)",
+  "diretores_presentes": [
+   "Rodrigo Limp"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe do item 5 da 30ª Reunião Pública Ordinária de 21/08/2018; presença da diretoria não é chamada no clipe; lista inclui apenas quem aparece nominalmente."
+  ]
+ },
+ "itens": [
+  {
+   "id": "5",
+   "ts": "0:00:00",
+   "processo": "48500.003152/2018",
+   "interessado": "Cooperativa Aliança (Cooperaliança)",
+   "assunto": "Reajuste tarifário anual de 2018 da Cooperaliança, a vigorar a partir de 29/08/2018: efeito médio 14,51% no voto lido (alta tensão 17,28%; baixa tensão 12,71%)",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Homologa o reajuste tarifário anual da Cooperaliança (SC, suprida pela Celesc; cerca de 37 mil unidades consumidoras); efeito médio lido de 14,51%, corrigido no item 11 pelo relator para 14,38%.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, aprova (homologa o reajuste)",
+     "ts": "0:00:00",
+     "justificativa": "Parcela A -3,98% no índice; encargos +2,66% (CDE-Uso +12,83% em encargo); transmissão +0,91%; compra de energia -7,55% pelo restabelecimento do desconto na tarifa de suprimento da Celesc; componentes financeiros negativos; evolução da tarifa residencial em dez anos (29,43%) abaixo de IGP-M e IPCA.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe de item isolado: sem chamada de presença; foram registrados apenas relator e diretores com fala nominal explícita; demais votos (unanimidade proclamada) não atribuídos nominalmente.",
+  "Rótulos de falante da legenda são inferidos e pouco confiáveis; “Ricardo Tili” aparece como secretário-geral que chama os itens (não vota); «daniel» na legenda parece ser erro de «ANEEL» na proclamação.",
+  "Ts: o clipe só tem marcador 0:00:00; ts dos votos são aproximados.",
+  "No item 11 da mesma reunião o relator Rodrigo Limp retificou o efeito médio deste item de 14,51% para 14,38% (legenda: «14 mil 38%»)."
+ ]
+}

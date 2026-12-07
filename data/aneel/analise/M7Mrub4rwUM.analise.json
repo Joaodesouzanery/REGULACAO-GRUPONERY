@@ -1,0 +1,51 @@
+{
+ "meta": {
+  "video_id": "M7Mrub4rwUM",
+  "fonte": "legenda automática do YouTube; clipe do item 12 da 28ª RPO ANEEL 07/08/2018; falantes inferidos",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "28ª RPO 2018",
+  "data": "2018-08-07",
+  "formato": "presencial (clipe de um item da reunião pública ordinária)",
+  "presidente_da_sessao": "não identificado",
+  "diretores_presentes": [],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe isolado de um item; a legenda não traz chamada de presença, por isso diretores_presentes fica vazio e só se registram votos nominais explícitos."
+  ]
+ },
+ "itens": [
+  {
+   "id": "12",
+   "ts": "0:00:00",
+   "processo": "48500.004407/2003-24 (parcial, legenda)",
+   "interessado": "Usina Rio Vermelho Energia Ltda. (PCH Rio Natal 1, São Bento do Sul/SC)",
+   "assunto": "Pedido de reconsideração contra o Despacho 741/2018 que indeferiu a alteração do cronograma de implantação da PCH Rio Natal 1",
+   "tema": [
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)",
+    "recursos administrativos",
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)",
+    "sustentação oral"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "negado provimento ao pedido de reconsideração",
+   "resumo_voto": "Relator conhece e nega provimento: operação comercial prevista para 27/05/2019 (pedido de mudar para 15/12/2020); mais de dois anos sem obras, sem contrato de equipamentos nem financiamento; casos análogos citados (Campo Belo, Jardim, Candango) não são semelhantes. Não é revogação de outorga; o empreendedor pode voltar com elementos concretos (financiamento, contratos). Sustentação oral de Frank Bollmann e Leandro Parisotto (Rio Vermelho). Outro diretor concordou e reforçou que o tema pode voltar ao colegiado.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:20:24",
+     "justificativa": "empreendedor sem comprovação de início de obras, contrato de equipamentos ou financiamento; agência evita alterar datas incertas; possível revogação futura",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática do YouTube com erros de nomes e números; clipe isolado sem chamada de presença.",
+  "Os demais diretores aparecem na proclamação sem nome individual (frases do tipo «acompanha o relator»); não foram registrados votos nominais deles por não haver nome explícito. O número de votos não fecha com o de presentes por esse motivo.",
+  "O diretor que comenta após o relator (concordando) não é identificado na legenda."
+ ]
+}

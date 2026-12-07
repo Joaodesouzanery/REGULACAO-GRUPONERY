@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "video_id": "esgIswgjHcY",
+  "fonte": "legenda automática do YouTube; clipe do item 3 da 28ª RPO ANEEL 07/08/2018; falantes inferidos",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "28ª RPO 2018",
+  "data": "2018-08-07",
+  "formato": "presencial (clipe de um item da reunião pública ordinária)",
+  "presidente_da_sessao": "não identificado",
+  "diretores_presentes": [],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe isolado de um item; a legenda não traz chamada de presença, por isso diretores_presentes fica vazio e só se registram votos nominais explícitos."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3",
+   "ts": "0:00:00",
+   "processo": "48500.002693/2018-16 (parcial, legenda)",
+   "interessado": "Centrais Elétricas do Pará S.A. (Celpa)",
+   "assunto": "Reajuste tarifário anual de 2018 da Celpa, vigência a partir de 07/08/2018",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado (homologado reajuste médio de 11,75%)",
+   "resumo_voto": "Homologa o reajuste tarifário anual médio de 11,75% (11,40% alta tensão e 11,86% baixa tensão), fixa tarifas de uso e de energia, aprova as previsões de encargos de sistema e energia de reserva e homologa o repasse mensal da CDE (cerca de R$ 17,25 milhões) à Celpa. Comentário de outro diretor: encargos setoriais pesam menos no Norte; investimentos reduziram DEC/FEC e perdas não técnicas.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova o reajuste",
+     "ts": "0:08:14",
+     "justificativa": "parcela A com CVA de energia de 9,41%; tarifa residencial subiu 110% em dez anos contra IGP-M 71%, explicado por investimento do novo controlador; qualidade melhorou",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática do YouTube com erros de nomes e números; clipe isolado sem chamada de presença.",
+  "Os demais diretores aparecem na proclamação sem nome individual (frases do tipo «acompanha o relator»); não foram registrados votos nominais deles por não haver nome explícito. O número de votos não fecha com o de presentes por esse motivo.",
+  "Valores e número do processo transcritos de legenda automática; confirmar na resolução homologatória."
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "meta": {
+  "video_id": "eLnEE_4SH7k",
+  "fonte": "legenda automática do YouTube; clipe de item isolado; falantes inferidos; ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "30ª RPO 2018",
+  "data": "2018-08-21",
+  "formato": "presencial",
+  "presidente_da_sessao": "André Pepitone (Diretor-Geral, primeira reunião no cargo)",
+  "diretores_presentes": [
+   "Rodrigo Limp"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe do item 4 da 30ª Reunião Pública Ordinária de 21/08/2018; presença da diretoria não é chamada no clipe; lista inclui apenas quem aparece nominalmente."
+  ]
+ },
+ "itens": [
+  {
+   "id": "4",
+   "ts": "0:00:00",
+   "processo": "48500.003148/2018",
+   "interessado": "Energisa Paraíba Distribuidora de Energia (EPB)",
+   "assunto": "Reajuste tarifário anual de 2018 da Energisa Paraíba, a vigorar a partir de 28/08/2018: efeito médio 15,73%",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Homologa o reajuste tarifário anual da EPB (cerca de 1,4 milhão de unidades consumidoras; faturamento ≈ R$ 1,7 bilhão); efeito médio 15,73%; inclui componente financeiro de ≈ R$ 11,8 milhões (0,69%) por antecipação de despesas da liquidação do mercado de curto prazo de junho/2018, a pedido da distribuidora.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, aprova (homologa o reajuste)",
+     "ts": "0:00:00",
+     "justificativa": "Parcela A +8,49 p.p.; encargos +1,52%; compra de energia +7,20%; parcela B +2,63%; componentes financeiros +8,73% (CVA energia); receita de bandeiras evitou aumento médio adicional de 3,54%; tarifa B1 em dez anos +70,4%, entre IGP-M e IPCA.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe de item isolado: sem chamada de presença; foram registrados apenas relator e diretores com fala nominal explícita; demais votos (unanimidade proclamada) não atribuídos nominalmente.",
+  "Rótulos de falante da legenda são inferidos e pouco confiáveis; “Ricardo Tili” aparece como secretário-geral que chama os itens (não vota); «daniel» na legenda parece ser erro de «ANEEL» na proclamação.",
+  "Ts: o clipe só tem marcador 0:00:00; ts dos votos são aproximados.",
+  "A legenda traz percentuais confusos para alta/baixa tensão (16,75% alta; 15,45%/15,41% baixa)."
+ ]
+}

@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "video_id": "WwooKXv-WY4",
+    "fonte": "legenda automática do YouTube; falantes inferidos; clipe de um único item de pauta; ts = tempo do clipe",
+    "versao_esquema": 1
+  },
+  "reuniao": {
+    "numero": "32ª RPO 2018",
+    "data": "2018-09-04",
+    "formato": "presencial",
+    "presidente_da_sessao": "não identificado (provavelmente André Pepitone, Diretor-Geral)",
+    "diretores_presentes": [
+      "Rodrigo Limp",
+      "André Pepitone"
+    ],
+    "ausentes": [],
+    "observacoes": [
+      "Item 6 (último da pauta); sustentação oral da Abrace (Natália Moura de Oliveira); três diretores comentaram o voto sem nome dito.",
+      "Encerramento da 32ª RPO pelo Diretor-Geral."
+    ]
+  },
+  "itens": [
+    {
+      "id": "6",
+      "ts": "0:00:00",
+      "processo": "48500.004583/2017 (número aproximado pela legenda)",
+      "interessado": "CCEE / ANEEL (SGT); sustentação oral da Abrace",
+      "assunto": "Resultado da Audiência Pública 37/2018 e revisão extraordinária do orçamento anual da CDE 2018 (total de R$ 20,053 bilhões; cotas anuais de R$ 14,16 bilhões; suspensão dos repasses às transmissoras por descontos tarifários de set a dez/2018; empréstimos da RGR às distribuidoras designadas)",
+      "tema": [
+        "CDE e encargos setoriais",
+        "regulação normativa (audiência pública)",
+        "tarifas e revisão tarifária",
+        "Roraima / linha Manaus-Boa Vista",
+        "distribuidoras designadas (Eletrobras)",
+        "sustentação oral: Abrace"
+      ],
+      "relator": "Rodrigo Limp",
+      "resultado": "aprovado por unanimidade (proclamação)",
+      "resumo_voto": "Aprova a revisão do orçamento da CDE 2018 após 68 contribuições da AP 37/2018; aumento de 6% nos gastos e 15% nas cotas em relação ao orçamento de dez/2017; redução do Luz para Todos (portaria MME 353/2018), acréscimos de carvão mineral e da CCC (geração térmica em Roraima por risco de falta de suprimento da Venezuela); RGR reduzida a R$ 478 milhões; cotas em quatro parcelas set a dez.",
+      "votos": [
+        {
+          "diretor": "Rodrigo Limp",
+          "voto": "relator, aprova",
+          "ts": "0:37:00",
+          "confianca": "alta",
+          "justificativa": "revisão necessária pelo déficit de recursos; ajustes de carvão, CCC (Roraima) e RGR; alerta sobre custo da não realização da LT Manaus-Boa Vista"
+        },
+        {
+          "diretor": "não identificado",
+          "voto": "acompanha (comentou o voto: eficiência no subsídio, conselhos de consumidores, Roraima e Amapá/CEA)",
+          "ts": "0:39:30",
+          "confianca": "baixa",
+          "justificativa": "concorda com a Abrace sobre racionalização de subsídios; destaca a atuação da ANEEL na CCC e a falta de base legal para RGR à CEA"
+        },
+        {
+          "diretor": "não identificado",
+          "voto": "acompanha (comentou o voto: licenciamento ambiental da linha para Roraima)",
+          "ts": "0:58:00",
+          "confianca": "baixa",
+          "justificativa": "pede interlocução com órgãos ambientais; custo do diesel em Roraima contra o do SIN"
+        },
+        {
+          "diretor": "não identificado",
+          "voto": "acompanha (associou-se ao comentário: sustentabilidade e visão de conjunto dos órgãos licenciadores)",
+          "ts": "1:00:00",
+          "confianca": "baixa",
+          "justificativa": "trocar geração a diesel por geração renovável via interligação"
+        },
+        {
+          "diretor": "André Pepitone",
+          "voto": "acompanha o relator (pela proclamação do Diretor-Geral)",
+          "ts": "1:00:25",
+          "confianca": "media"
+        }
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "A legenda não tem chamada de presença; registrados só os votos nominais explícitos ou decorrentes da proclamação.",
+    "O marcador de falante «Ricardo Tili» na legenda corresponde ao secretário que lê a pauta, e «Daniel Danna» é artefato de «diretoria da ANEEL» na legenda; nenhum dos dois foi tratado como diretor votante.",
+    "Três diretores comentaram sem nome dito; atribuídos a «não identificado». Presença total não verificável (nº de votos pode ser menor que o de presentes)."
+  ]
+}

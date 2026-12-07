@@ -1,0 +1,52 @@
+{
+ "meta": {
+  "video_id": "x0TG9y0lLD0",
+  "fonte": "legenda automática do YouTube; falantes inferidos; clipe de item isolado; ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "29ª RPO 2018",
+  "data": "2018-08-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "não identificado",
+  "diretores_presentes": [],
+  "ausentes": [],
+  "observacoes": [
+   "Último item da pauta; André Pepitone declara ser sua última reunião como diretor da ANEEL."
+  ]
+ },
+ "itens": [
+  {
+   "id": "25",
+   "ts": "0:00:00",
+   "processo": "48500.004852/2007-?? (número incerto na legenda)",
+   "interessado": "Companhia Hidroelétrica do São Francisco (Chesf)",
+   "assunto": "Recomendação ao MME de extinção da concessão da UTE Camaçari (346 MW, Dias d'Ávila/BA, vigência até 2027) com dispensa de reversão dos bens, nos termos do Decreto 9.187/2017",
+   "tema": [
+    "geração térmica",
+    "outorgas de geração",
+    "extinção de concessão",
+    "reversão de bens"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "recomendado ao MME (relator vota; proclamação de unanimidade não audível)",
+   "resumo_voto": "Decreto 9.187/2017 permite extinção com dispensa de reversão quando a usina não presta serviço a custos adequados; SGE e ESFG apontaram custo de operação muito elevado (cerca de R$ 19 mil/MWh citado, valor incerto) e bens inservíveis; relator recomenda extinção, disponibilizando os bens à concessionária.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, recomenda a extinção com dispensa de reversão",
+     "ts": "0:04:34",
+     "confianca": "alta",
+     "justificativa": "bens inservíveis e custo de operação inviável (Decreto 9.187/2017)"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Votos dos demais diretores não explícitos (fala «voto com o relator» sem nome).",
+  "Número do processo incerto na legenda; omitido.",
+  "Clipe de item isolado, sem chamada de presença: diretores_presentes e ausentes não determinados; registrados só votos nominais explícitos.",
+  "Legenda automática com muitos erros de nomes e números; o rótulo de falantes inferidos é pouco confiável."
+ ]
+}

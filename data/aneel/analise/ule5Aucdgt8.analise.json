@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "video_id": "ule5Aucdgt8",
+  "fonte": "legenda automática do YouTube; falantes inferidos; clipe de item isolado; ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "29ª RPO 2018",
+  "data": "2018-08-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "não identificado",
+  "diretores_presentes": [],
+  "ausentes": [],
+  "observacoes": [
+   "O clipe contém dois itens: o 21 (retirado de pauta) e o 26 (PCH Boa Vista 2), relatado por Rodrigo Limp."
+  ]
+ },
+ "itens": [
+  {
+   "id": "26",
+   "ts": "0:02:52",
+   "processo": "48100.002253/1995-32 (aprox.)",
+   "interessado": "PCH Boa Vista 2 Geração de Energia (município de Turvo/PR; rio Marrecos)",
+   "assunto": "Ampliação da potência instalada da PCH Boa Vista 2 de 8 para 24 MW e prorrogação da autorização por 17 anos, 9 meses e 17 dias contados do fim da outorga vigente (4/12/2026 segundo a leitura), condicionada à operação comercial das unidades da ampliação; SRG avalia regulamentar o §7º do art. 26 da Lei 9.427/1996 em 180 dias",
+   "tema": [
+    "outorgas de geração (hidrelétrica/PCH)",
+    "prorrogação de outorga",
+    "regulação normativa"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado por unanimidade (proclamação)",
+   "resumo_voto": "Prorrogação contada do fim da outorga vigente (parecer PGF 325/2018 superou o 124/2018), por prazo de até 20 anos proporcional à amortização (35 anos a partir da ampliação, ponderados pela capacidade adicional: 2/3), resultando em 6.501 dias.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, aprova ampliação e prorrogação proporcional",
+     "ts": "0:19:00",
+     "confianca": "alta",
+     "justificativa": "prorrogação a partir do fim da outorga evita incentivo a postergar ampliações; prazo proporcional à amortização"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator (pela proclamação de unanimidade)",
+     "ts": "0:18:42",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "21",
+   "assunto": "Requerimento do ONS de parcelamento de multas (autos de infração 2014/2017) além de 12 meses",
+   "relator": "Tiago Correia",
+   "motivo": "retirado de pauta: voto dependia da aprovação da alteração da REN 63 (item 1), em vista pelo diretor André Pepitone; relator pede que a secretaria chame o próximo item"
+  }
+ ],
+ "limites_da_analise": [
+  "Item 21 retirado de pauta pelo relator Tiago Correia (comentário no início do clipe).",
+  "Mais de um diretor aparece dizendo «acompanho o relator» sem nome; votos individuais não registrados além da proclamação.",
+  "Clipe de item isolado, sem chamada de presença: diretores_presentes e ausentes não determinados; registrados só votos nominais explícitos.",
+  "Legenda automática com muitos erros de nomes e números; o rótulo de falantes inferidos é pouco confiável."
+ ]
+}

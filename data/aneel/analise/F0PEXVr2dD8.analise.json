@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "video_id": "F0PEXVr2dD8",
+    "fonte": "legenda automática do YouTube; falantes inferidos; clipe de um único item de pauta; ts = tempo do clipe",
+    "versao_esquema": 1
+  },
+  "reuniao": {
+    "numero": "31ª RPO 2018",
+    "data": "2018-08-28",
+    "formato": "presencial",
+    "presidente_da_sessao": "André Pepitone (Diretor-Geral)",
+    "diretores_presentes": [
+      "André Pepitone",
+      "Rodrigo Limp",
+      "Sandoval Feitosa",
+      "Efrain Cruz"
+    ],
+    "ausentes": [],
+    "observacoes": [
+      "Antes do voto, o relator explicou as medidas da ANEEL para GSF, MCSD e reunião com a ESBR."
+    ]
+  },
+  "itens": [
+    {
+      "id": "8",
+      "ts": "0:00:00",
+      "processo": "48500.003454/2018 (número aproximado pela legenda)",
+      "interessado": "Energia Sustentável do Brasil S.A. (UHE Jirau); CCEE; ONS",
+      "assunto": "Requerimento administrativo com pedido de medida cautelar para expurgo de R$ 79 milhões de prejuízos por vertimento turbinável de Jirau na liquidação de agosto da CCEE",
+      "tema": [
+        "comercialização (CCEE, PLD, contratos)",
+        "outorgas de geração (hidrelétrica)",
+        "recursos administrativos",
+        "GSF / MRE / risco hidrológico",
+        "UHE Jirau, Santo Antônio, Belo Monte"
+      ],
+      "relator": "Sandoval Feitosa",
+      "resultado": "cautelar indeferida (conhecer e negar provimento), por unanimidade (proclamação)",
+      "resumo_voto": "Ausentes fumaça do bom direito e perigo da demora; a perda alegada decorre da política operativa do ONS e do modelo setorial (MRE, TEO); a contabilização seguiu o regramento; deferir geraria risco inverso aos demais agentes do MRE.",
+      "votos": [
+        {
+          "diretor": "Sandoval Feitosa",
+          "voto": "relator, nega a cautelar",
+          "ts": "0:14:20",
+          "confianca": "alta",
+          "justificativa": "sem plausibilidade do direito nem risco de dano; MRE e TEO tratam a perda; PFE opina pelo indeferimento"
+        },
+        {
+          "diretor": "Efrain Cruz",
+          "voto": "acompanha o relator",
+          "ts": "0:17:40",
+          "confianca": "media",
+          "justificativa": "pede que a ANEEL repense a modelagem para usinas estruturantes (Jirau, Santo Antônio, Belo Monte) e discuta a questão fora da cautelar"
+        },
+        {
+          "diretor": "Rodrigo Limp",
+          "voto": "acompanha o relator",
+          "ts": "0:20:00",
+          "confianca": "baixa",
+          "justificativa": "cautelar não é o veículo; problema transcende a ANEEL, exige MME e agentes"
+        },
+        {
+          "diretor": "André Pepitone",
+          "voto": "acompanha o relator (proclama o resultado)",
+          "ts": "0:22:38",
+          "confianca": "media"
+        }
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "A legenda não tem chamada de presença; registrados só os votos nominais explícitos ou decorrentes da proclamação.",
+    "O marcador de falante «Ricardo Tili» na legenda corresponde ao secretário que lê a pauta, e «Daniel Danna» é artefato de «diretoria da ANEEL» na legenda; nenhum dos dois foi tratado como diretor votante.",
+    "Presença conforme o clipe de abertura da 31ª RPO (pGgUdacCG04): Pepitone, Limp, Sandoval, Efrain; votos de seguidores pela proclamação, sem nome dito.",
+    "Atribuição das duas falas de comentário a Efrain Cruz e Limp feita por menções cruzadas na própria legenda («diretor Efrain») e confiança media/baixa; Limp inferido por exclusão."
+  ]
+}

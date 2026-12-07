@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "video_id": "PK2SCjVYjko",
+    "fonte": "legenda automática do YouTube; falantes inferidos; clipe de um único item de pauta; ts = tempo do clipe",
+    "versao_esquema": 1
+  },
+  "reuniao": {
+    "numero": "32ª RPO 2018",
+    "data": "2018-09-04",
+    "formato": "presencial",
+    "presidente_da_sessao": "não identificado (provavelmente André Pepitone, Diretor-Geral)",
+    "diretores_presentes": [
+      "Rodrigo Limp",
+      "André Pepitone"
+    ],
+    "ausentes": [],
+    "observacoes": [
+      "Relator em substituição ao diretor Sandoval Feitosa (motivo não dito na legenda)."
+    ]
+  },
+  "itens": [
+    {
+      "id": "4",
+      "ts": "0:00:00",
+      "processo": "48500.002605/2018 (número aproximado pela legenda)",
+      "interessado": "SCT / SEL (ANEEL)",
+      "assunto": "Abertura de audiência pública (por intercâmbio documental, 6/9 a 8/10/2018) sobre a minuta do edital do Leilão de Transmissão 4/2018 (18 lotes, 66 empreendimentos, 43 LTs e 23 SEs, 7.186 km, investimento estimado cerca de R$ 13,5 bi; leilão previsto para 20/12/2018)",
+      "tema": [
+        "leilões (transmissão)",
+        "transmissão (RAP, outorgas, reforços)",
+        "regulação normativa (audiência pública)",
+        "Eletrosul / caducidade e transferência à Xangai (lotes 10 a 13)"
+      ],
+      "relator": "Rodrigo Limp (em substituição a Sandoval Feitosa)",
+      "resultado": "aprovado por unanimidade (proclamação)",
+      "resumo_voto": "Instaura a AP por intercâmbio documental para colher subsídios à minuta do edital do leilão 4/2018; inclusão de procedimentos de REIDI e prioritário; lotes da Eletrosul (caducidade em suspenso) mantidos no leilão, saindo se a transferência da concessão for aprovada; suspensão do art. 1º da REN 709/2016 mantida.",
+      "votos": [
+        {
+          "diretor": "Rodrigo Limp",
+          "voto": "relator, aprova abertura da audiência pública",
+          "ts": "0:07:01",
+          "confianca": "alta",
+          "justificativa": "fomentar a economia e evitar atraso das obras da Eletrosul"
+        },
+        {
+          "diretor": "André Pepitone",
+          "voto": "acompanha o relator (pela proclamação do Diretor-Geral)",
+          "ts": "0:12:00",
+          "confianca": "media"
+        }
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "A legenda não tem chamada de presença; registrados só os votos nominais explícitos ou decorrentes da proclamação.",
+    "O marcador de falante «Ricardo Tili» na legenda corresponde ao secretário que lê a pauta, e «Daniel Danna» é artefato de «diretoria da ANEEL» na legenda; nenhum dos dois foi tratado como diretor votante.",
+    "Presidente da sessão inferido; um diretor (não nomeado) comentou os lotes da Eletrosul antes da votação."
+  ]
+}

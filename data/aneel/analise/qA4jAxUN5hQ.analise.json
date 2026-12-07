@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "qA4jAxUN5hQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos (rótulos {} pouco confiáveis); ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "27ª RPO 2018",
+  "data": "2018-07-31",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Tiago Correia",
+   "André Pepitone",
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe isolado de um item da 27ª RPO; sem chamada de presença na legenda. Presentes inferidos pelo contexto do item 5 (Romeu, Tiago, André, Rodrigo, Sandoval)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "5",
+   "ts": "0:00:06",
+   "processo": "não citado",
+   "interessado": "Distribuidoras (Eletrobras Rondônia, Roraima, Amapá/CEA); Reserva Global de Reversão (RGR)",
+   "assunto": "Suspensão da concessão de novos empréstimos da RGR a distribuidoras (relatório do grupo de trabalho); deliberação suspensa na 9ª RPO de 2018 por falta de três votos convergentes",
+   "tema": [
+    "CDE e encargos setoriais",
+    "institucional/TCU"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "pedido de vista (Rodrigo Limp, atribuição incerta)",
+   "resumo_voto": "Na 9ª RPO Tiago Correia e Romeu Rufino votaram por suspender novos empréstimos da RGR; André Pepitone votou contra acatar o relatório do GT; restam Rodrigo Limp e Sandoval Feitosa. O relator trouxe o item para colher os votos faltantes e propôs vista, citando fatos novos (prorrogação das distribuidoras da Eletrobras, portaria MME 301, edital de privatização com leilão em 30/8, lei 13.360 e incerteza no Amapá). Pedido de vista concedido.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, mantém voto anterior (suspender novos empréstimos); sugere vista",
+     "ts": "0:00:50",
+     "justificativa": "Traz o item para colher votos faltantes por fim de mandato; entende adequado aguardar o leilão e os encaminhamentos pelas incertezas.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "pede vista",
+     "ts": "0:03:54",
+     "justificativa": "Cita as incertezas (portarias, privatização, lei 13.360) como razão da vista; mesa passa ao próximo item.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "não votou (vista)",
+     "ts": "0:03:54",
+     "justificativa": "Apto a votar segundo a mesa; não votou antes da vista.",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Quem pediu vista deduzido da fala (nome sugerido pela transcrição como diretor Limp); confiança baixa.",
+  "Votos anteriores de Romeu Rufino (suspender) e André Pepitone (contra) vêm do relato da mesa, não de fala neste clipe.",
+  "Número do processo não citado."
+ ]
+}

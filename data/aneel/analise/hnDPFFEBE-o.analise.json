@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "video_id": "hnDPFFEBE-o",
+  "fonte": "legenda automática do YouTube; clipe do item 31 da 28ª RPO ANEEL 07/08/2018; falantes inferidos",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "28ª RPO 2018",
+  "data": "2018-08-07",
+  "formato": "presencial (clipe de um item da reunião pública ordinária)",
+  "presidente_da_sessao": "não identificado",
+  "diretores_presentes": [],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe isolado de um item; a legenda não traz chamada de presença, por isso diretores_presentes fica vazio e só se registram votos nominais explícitos.",
+   "Item destacado do bloco; pedido de vista ao final."
+  ]
+ },
+ "itens": [
+  {
+   "id": "31",
+   "ts": "0:00:00",
+   "processo": "48500.004471/2016-58 (número parcial na legenda)",
+   "interessado": "Eletrosul Centrais Elétricas S.A.",
+   "assunto": "Pedido de reconsideração da Eletrosul contra a Resolução Autorizativa 6.688/2017 (reforços em transmissão, terceiro transformador na SE Farroupilha); parcela adicional de RAP; pedido de vista",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "pedido de vista (resultado final não proclamado no clipe)",
+   "resumo_voto": "Relator propõe conhecer e dar parcial provimento, elevando a parcela adicional de RAP de 2.502 mil para 2.582 mil a preços de jun/2017 (custos de comissionamento e socioambientais, transformador de serviços auxiliares, vida útil do módulo de conexão 30 anos); indefere prorrogação do prazo e demais itens. Sustentação oral de Rafael Takasaki Carvalho (Eletrosul), que pediu retirada de pauta. Um diretor discordou do arranjo técnico e do voto, e pediu vista.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, conhece e dá parcial provimento",
+     "ts": "0:20:46",
+     "justificativa": "valores de RAP revistos conforme a SCT; receita é provisória até a revisão periódica; prazo definido pelo planejamento setorial",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "pede vista",
+     "ts": "0:26:54",
+     "justificativa": "disse que não tinha elementos para acompanhar o voto, apesar de achar a exposição bem fundamentada; a questão é a valoração",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com erros; clipe isolado sem chamada de presença.",
+  "Quem pediu vista não é dito com clareza: a fala é «eu peço vista» e logo depois a mesa diz «com isso o doutor Sandoval...»; possível Sandoval Feitosa, mas não confirmado, por isso «não identificado».",
+  "Também há um diretor não identificado que comenta a solução técnica heterodoxa (SE de 1973) e pede à área técnica avaliar padronização; sem nome na legenda.",
+  "Número do processo truncado/incerto na legenda."
+ ]
+}

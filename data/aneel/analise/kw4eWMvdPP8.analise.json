@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "video_id": "kw4eWMvdPP8",
+  "fonte": "legenda automática do YouTube; clipe do item 2 da 28ª RPO ANEEL 07/08/2018; falantes inferidos",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "28ª RPO 2018",
+  "data": "2018-08-07",
+  "formato": "presencial (clipe de um item da reunião pública ordinária)",
+  "presidente_da_sessao": "não identificado",
+  "diretores_presentes": [],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe isolado de um item; a legenda não traz chamada de presença, por isso diretores_presentes fica vazio e só se registram votos nominais explícitos."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2",
+   "ts": "0:00:01",
+   "processo": "48500.002692/2018-53 (parcial, legenda)",
+   "interessado": "EDP Espírito Santo Distribuição de Energia S.A.",
+   "assunto": "Reajuste tarifário anual de 2018 da EDP Espírito Santo, vigência a partir de 07/08/2018",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado (homologado reajuste médio de 15,87%)",
+   "resumo_voto": "Homologa reajuste médio de 15,87% (14,99% alta tensão, 16,30% baixa tensão); componentes: encargos setoriais +2,61 p.p., transmissão -1,32, energia +5,68, distribuição +1,86, financeiros +7,76. Repasse mensal da CDE de cerca de R$ 22,17 milhões. Pleito de reconhecimento de sobrecontratação voluntária não acatado, mas usada previsão mais recente do GSF. Outro diretor comentou o peso da parcela A e a dificuldade de previsão.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova o reajuste",
+     "ts": "0:08:27",
+     "justificativa": "aumento de encargos, energia (Itaipu e dólar) e CVA; pleito de sobrecontratação voluntária negado por falta de enquadramento",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática do YouTube com erros de nomes e números; clipe isolado sem chamada de presença.",
+  "Os demais diretores aparecem na proclamação sem nome individual (frases do tipo «acompanha o relator»); não foram registrados votos nominais deles por não haver nome explícito. O número de votos não fecha com o de presentes por esse motivo.",
+  "O clipe tem dois itens de reajuste mencionados («itens 2 e 3»); apenas o 2 é deliberado aqui. Números e processo da legenda a confirmar."
+ ]
+}

@@ -12,21 +12,23 @@ RODADAS["antaq_2019_2026"] = dict(anos="2019 2020 2021 2022 2023 2024 2025 2026"
 RODADAS["antaq_2015_2018"] = dict(anos="2015 2016 2017 2018", reun=4, seed=20261111, dir="data/qualidade/antaq_2015_2018", rel="conferencia_antaq_2015_2018")
 RODADAS["aneel_2024_2026"] = dict(anos="2024 2025 2026", reun=5, seed=20261117, dir="data/qualidade/aneel_2024_2026", rel="conferencia_aneel_2024_2026")
 RODADAS["aneel_2018_2023"] = dict(anos="2018 2019 2020 2021 2022 2023", reun=2, seed=20261118, dir="data/qualidade/aneel_2018_2023", rel="conferencia_aneel_2018_2023")
+RODADAS["aneel_clipes_2018"] = dict(anos="2018", reun=30, seed=20261207, dir="data/qualidade/aneel_clipes_2018", rel="conferencia_aneel_clipes_2018", minv=1, nitens=1, somente="data/qualidade/aneel_clipes_2018/ids.txt")
 for _a in ("anp", "ana", "anac", "anvisa", "ans", "anatel"): RODADAS[f"{_a}_teste"] = dict(anos="2024 2025 2026", reun=3, seed=20261130, dir=f"data/qualidade/{_a}_teste", rel=f"conferencia_{_a}_teste")
 RD = sys.argv[2] if len(sys.argv) > 2 else "2019_2024"; CFG = RODADAS[RD]; D = CFG["dir"]; os.makedirs(D + "/respostas", exist_ok=True)
 random.seed(CFG["seed"])
 CAT = lambda s: ("relator" if re.match(r"\s*(voto[- ])?relator|\s*relatora|\s*relator[, ]", s or "", re.I) else "nao_votou" if re.search(r"n[ãa]o vot[ao]u|sem voto|ainda n[ãa]o vot|aguarda o voto", s or "", re.I) and not re.search(r"voto[- ]vista", s or "", re.I) else ("diverge" if re.search(r"diverg|vencid|contr[aá]rio", s or "", re.I) else "acompanha") if re.search(r"voto[- ]vista", s or "", re.I) else "vista" if re.search(r"\bpede vista\b|\bpedido de vista\b|\bconcede vista\b", s or "", re.I) else "diverge" if re.search(r"diverg|vencid|contr[aá]rio", s or "", re.I) else "acompanha" if re.search(r"acompanh|de acordo|adere|segue|sigo|voto com|aprov", s or "", re.I) else "outro")
+SOMENTE = set(open(CFG["somente"]).read().split()) if CFG.get("somente") and os.path.exists(CFG["somente"]) else set()
 def sortear():
     EXC = {c["video_id"] for c in json.load(open(CFG["excluir"]))} if CFG.get("excluir") else set()
     por_ano = collections.defaultdict(list)
     for f in glob.glob("data/analise/*.analise.json"):
         d = json.load(open(f)); r = d["reuniao"]; y = (r.get("data") or "")[:4]
-        its = [i for i in d["itens"] if len(i.get("votos", [])) >= 3 and i.get("ts") and re.match(r"\d+:\d\d:\d\d", i["ts"])]
-        if y in CFG["anos"].split() and len(its) >= 3 and d["meta"]["video_id"] not in EXC: por_ano[y].append((d["meta"]["video_id"], r, its))
+        its = [i for i in d["itens"] if len(i.get("votos", [])) >= CFG.get("minv", 3) and i.get("ts") and re.match(r"\d+:\d\d:\d\d", i["ts"])]
+        if y in CFG["anos"].split() and len(its) >= CFG.get("nitens", 3) and d["meta"]["video_id"] not in EXC and (not CFG.get("somente") or d["meta"]["video_id"] in SOMENTE): por_ano[y].append((d["meta"]["video_id"], r, its))
     cego, gab = [], []
     for y in sorted(por_ano):
         for vid, r, its in random.sample(sorted(por_ano[y], key=lambda x: x[0]), min(CFG["reun"], len(por_ano[y]))):
-            for i in random.sample(its, 3):
+            for i in random.sample(its, CFG.get("nitens", 3)):
                 cego.append({"video_id": vid, "reuniao": r.get("numero"), "data": r.get("data"), "item_id": i["id"], "ts_aprox": i["ts"], "assunto": i["assunto"][:160], "diretores_a_conferir": sorted(v["diretor"] for v in i["votos"])})
                 gab.append({"video_id": vid, "item_id": i["id"], "relator": i.get("relator"), "resultado": i.get("resultado"), "votos": {v["diretor"]: {"cat": CAT(v.get("voto")), "voto": v.get("voto"), "ts": v.get("ts")} for v in i["votos"]}})
     json.dump(cego, open(f"{D}/amostra_cega.json", "w"), ensure_ascii=False, indent=1); json.dump(gab, open(f"{D}/amostra_gabarito.json", "w"), ensure_ascii=False, indent=1)

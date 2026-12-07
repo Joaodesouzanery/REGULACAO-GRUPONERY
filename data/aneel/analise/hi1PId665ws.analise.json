@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "video_id": "hi1PId665ws",
+    "fonte": "legenda automática do YouTube; falantes inferidos; clipe de um único item de pauta; ts = tempo do clipe",
+    "versao_esquema": 1
+  },
+  "reuniao": {
+    "numero": "32ª RPO 2018",
+    "data": "2018-09-04",
+    "formato": "presencial",
+    "presidente_da_sessao": "não identificado (provavelmente André Pepitone, Diretor-Geral)",
+    "diretores_presentes": [
+      "Rodrigo Limp",
+      "André Pepitone"
+    ],
+    "ausentes": [],
+    "observacoes": [
+      "O clipe do item 2 contém também o julgamento do item 1 (recurso do consórcio contra a habilitação da Sterlite; sustentação oral no clipe 83LbRLWVBEU): relator Pepitone, voto lido a partir de 0:16:49, Rodrigo Limp acompanha (0:32:11) e a proclamação é por unanimidade (conhecer e negar provimento).",
+      "Sustentações orais no item 2: Celg GT (procurador Daniel Vinicius, nome incerto) e parecer oral da Procuradoria Federal."
+    ]
+  },
+  "itens": [
+    {
+      "id": "2",
+      "ts": "0:00:28",
+      "processo": "48500.006438/2017",
+      "interessado": "Celg Geração e Transmissão S.A. (recorrente); Sterlite Power Grid Ventures (habilitada, lote 12)",
+      "assunto": "Recurso administrativo da Celg GT contra o Despacho 1.793/2018 da CEL que habilitou a Sterlite Power Grid Ventures no lote 12 do Leilão de Transmissão 2/2018 (alegações: falta de autorização de funcionamento no Brasil; declaração de inexistência de documentos equivalentes emitida por integrantes da própria empresa)",
+      "tema": [
+        "leilões (transmissão)",
+        "recursos administrativos",
+        "transmissão (RAP, outorgas, reforços)",
+        "empresa estrangeira (Índia) / habilitação",
+        "sustentação oral: Celg GT e Procuradoria"
+      ],
+      "relator": "André Pepitone",
+      "resultado": "conhecido e não provido, por unanimidade (proclamação)",
+      "resumo_voto": "Mantém a habilitação: Brasil e Índia são signatários da Convenção da Apostila (Decreto 8.660/2016); consulado geral da Índia em São Paulo atestou a inexistência de documentos equivalentes; argumentos do item 1 aplicados; garantia de fiel cumprimento de 5% e regras do edital preservadas.",
+      "votos": [
+        {
+          "diretor": "André Pepitone",
+          "voto": "relator, nega provimento",
+          "ts": "0:16:49",
+          "confianca": "alta",
+          "justificativa": "convenção da apostila; declaração do consulado indiano; parecer da PFE/ANEEL, CEL e B3 pela habilitação"
+        },
+        {
+          "diretor": "Rodrigo Limp",
+          "voto": "acompanha o relator",
+          "ts": "0:32:11",
+          "confianca": "media",
+          "justificativa": "leilão visa o maior número de participantes; razoabilidade da CEL; edital cumprido (fala no julgamento do item 1; no item 2 acompanha pela proclamação)"
+        }
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "A legenda não tem chamada de presença; registrados só os votos nominais explícitos ou decorrentes da proclamação.",
+    "O marcador de falante «Ricardo Tili» na legenda corresponde ao secretário que lê a pauta, e «Daniel Danna» é artefato de «diretoria da ANEEL» na legenda; nenhum dos dois foi tratado como diretor votante.",
+    "Fala «acompanha o voto do relator» do item 2 sem nome; atribuída a Limp por continuidade e pela proclamação, confiança media. Outros diretores presentes não identificados."
+  ]
+}

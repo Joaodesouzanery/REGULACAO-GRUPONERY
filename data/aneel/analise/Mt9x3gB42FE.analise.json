@@ -1,0 +1,72 @@
+{
+ "meta": {
+  "video_id": "Mt9x3gB42FE",
+  "fonte": "legenda automática do YouTube; clipe de item isolado; falantes inferidos; ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "30ª RPO 2018",
+  "data": "2018-08-21",
+  "formato": "presencial",
+  "presidente_da_sessao": "André Pepitone (Diretor-Geral, primeira reunião no cargo)",
+  "diretores_presentes": [
+   "André Pepitone",
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [
+   "Efrain Cruz (ainda não em exercício)"
+  ],
+  "observacoes": [
+   "Clipe do item 3 da 30ª Reunião Pública Ordinária de 21/08/2018; presença da diretoria não é chamada no clipe; lista inclui apenas quem aparece nominalmente."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3",
+   "ts": "0:00:00",
+   "processo": "48500.003146/2018",
+   "interessado": "Companhia Energética do Maranhão (Cemar)",
+   "assunto": "Reajuste tarifário anual de 2018 da Cemar, a vigorar a partir de 28/08/2018: efeito médio 16,94% (17,86% alta tensão; 16,77% baixa tensão)",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "CDE e encargos setoriais",
+    "institucional"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Homologa o reajuste tarifário anual da Cemar (≈ 2,46 milhões de unidades consumidoras; faturamento ≈ R$ 3,06 bilhões), efeito médio 16,94%, puxado por componentes financeiros (CVA de energia, risco hidrológico de cotas e usinas repactuadas). Após o voto, Sandoval Feitosa se despede da direção-geral e Pepitone, novo Diretor-Geral, fala do colegiado; Efrain Cruz entra em exercício na reunião seguinte.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, aprova (homologa o reajuste)",
+     "ts": "0:00:00",
+     "justificativa": "Parcela A +7,32 p.p.; encargos +2,27%; compra de energia +5,5% (cotas da Lei 12.783); parcela B +0,94% no efeito médio; componentes financeiros +10,53% (CVA energia, risco hidrológico); receita das bandeiras evitou +4,41%; tarifa residencial em dez anos +56,56%, abaixo de IGP-M e IPCA.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator; comenta o reajuste (Diretor-Geral, proclama unanimidade)",
+     "ts": "0:00:00",
+     "justificativa": "Destaca encargos setoriais +2,27% com última parcela do empréstimo da CDE de 2013 entrando neste ano; compra de energia (cotas com parcela de melhorias); risco hidrológico em três componentes (cotas, Itaipu, usinas repactuadas) pressionando os financeiros; tarifa abaixo da inflação em dez anos. Pede correção de gráfico com índices equivocados.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "fala de transição (ex-Diretor-Geral); sem voto individual explícito sobre o item",
+     "ts": "0:00:00",
+     "justificativa": "Agradece palavras do relator; diz que começa novo colegiado, com regras claras e estáveis e confiança do mercado; informa que Efrain Cruz entra em exercício a partir da próxima reunião.",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe de item isolado: sem chamada de presença; foram registrados apenas relator e diretores com fala nominal explícita; demais votos (unanimidade proclamada) não atribuídos nominalmente.",
+  "Rótulos de falante da legenda são inferidos e pouco confiáveis; “Ricardo Tili” aparece como secretário-geral que chama os itens (não vota); «daniel» na legenda parece ser erro de «ANEEL» na proclamação.",
+  "Ts: o clipe só tem marcador 0:00:00; ts dos votos são aproximados.",
+  "Atribuição de fala: a fala de posse/boa sorte ao Diretor-Geral é de Sandoval Feitosa (ex-DG, cita «doutor Sandoval» na resposta) e a resposta do novo Diretor-Geral é de André Pepitone (cf. item 2: «diretor geral André»).",
+  "Efrain Cruz ainda não estava em exercício nesta reunião (informado no item); registrado como ausente por não ter tomado posse em exercício."
+ ]
+}

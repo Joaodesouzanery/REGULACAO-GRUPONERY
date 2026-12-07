@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "video_id": "HfbGRZK9BZc",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; sem chamada de presença; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "29ª RPO 2018",
+  "data": "2018-08-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Rodrigo Limp",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Item 12 chamado fora de ordem por haver pedido de sustentação oral."
+  ]
+ },
+ "itens": [
+  {
+   "id": "12",
+   "ts": "0:00:04",
+   "processo": "48500.001552/2018-79 (número aproximado na legenda)",
+   "interessado": "Linhas de Taubaté Transmissora de Energia (LTTE); sustentação oral de Valéria de Souza Rosa (LTTE); manifestação da Procuradoria",
+   "assunto": "Pedido de reconsideração da LTTE contra o Despacho 1.285/2018 (medida cautelar que suspendeu a cobrança da parcela variável por atraso, PVA, do contrato de concessão 20/2011); a empresa pedia recontabilização das parcelas já descontadas",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)",
+    "recursos administrativos"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "conhecido; negado provimento ao pedido de reconsideração (proclamado pelo Diretor-Geral)",
+   "resumo_voto": "Mantida a cautelar como decidida: suspensão das parcelas vincendas sem recontabilizar as já pagas; mérito já negado em 1ª instância pela SCT (Despacho 1.493/2018), o que enfraquece a fumaça do bom direito.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, nega provimento ao pedido de reconsideração",
+     "ts": "0:18:50",
+     "justificativa": "Recorrente não trouxe fatos novos; diretoria já sabia das parcelas pagas e entendeu não haver perigo da demora quanto a elas; mérito já indeferido pela SCT, ainda pendente recurso.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda não deixa claro quem disse «acompanha» ao final; só o relator foi registrado nominalmente.",
+  "Datas e números de despacho com erros de legenda (ex.: 2008 em lugar de 2018).",
+  "Clipe isolado: lista de presentes inferida só pelos nomes citados no trecho; votos individuais só quando explícitos na legenda."
+ ]
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "video_id": "o10CtgedXAY",
+    "fonte": "legenda automática do YouTube; falantes inferidos; clipe de um único item de pauta; ts = tempo do clipe",
+    "versao_esquema": 1
+  },
+  "reuniao": {
+    "numero": "32ª RPO 2018",
+    "data": "2018-09-04",
+    "formato": "presencial",
+    "presidente_da_sessao": "não identificado (provavelmente André Pepitone, Diretor-Geral)",
+    "diretores_presentes": [
+      "André Pepitone"
+    ],
+    "ausentes": [],
+    "observacoes": []
+  },
+  "itens": [
+    {
+      "id": "3",
+      "ts": "0:00:00",
+      "processo": "48500.006438/2017",
+      "interessado": "vencedoras dos 20 lotes do Leilão de Transmissão 2/2018",
+      "assunto": "Homologação do resultado e adjudicação do objeto do Leilão de Transmissão 2/2018 (20 lotes; investimento de cerca de R$ 6 bi; deságio médio de 55,26%; economia estimada de R$ 14,2 bi ao consumidor em 30 anos)",
+      "tema": [
+        "leilões (transmissão)",
+        "transmissão (RAP, outorgas, reforços)"
+      ],
+      "relator": "André Pepitone",
+      "resultado": "aprovado por unanimidade (proclamação)",
+      "resumo_voto": "Homologa o leilão 2/2018 realizado em 28/06/2018 na B3, com 216 propostas (10,8 por lote) e lances a viva voz em três lotes; recursos contra a habilitação dos lotes 3 e 12 já julgados e indeferidos; adjudica os 20 lotes às vencedoras.",
+      "votos": [
+        {
+          "diretor": "André Pepitone",
+          "voto": "relator, aprova",
+          "ts": "0:06:24",
+          "confianca": "alta",
+          "justificativa": "competitividade do leilão e modicidade tarifária"
+        },
+        {
+          "diretor": "não identificado",
+          "voto": "acompanha o relator (pela proclamação; fala individual curta)",
+          "ts": "0:06:48",
+          "confianca": "baixa"
+        }
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "A legenda não tem chamada de presença; registrados só os votos nominais explícitos ou decorrentes da proclamação.",
+    "O marcador de falante «Ricardo Tili» na legenda corresponde ao secretário que lê a pauta, e «Daniel Danna» é artefato de «diretoria da ANEEL» na legenda; nenhum dos dois foi tratado como diretor votante.",
+    "Demais diretores não identificados no clipe."
+  ]
+}

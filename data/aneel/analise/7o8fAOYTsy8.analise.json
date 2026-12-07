@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "video_id": "7o8fAOYTsy8",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "29ª RPO 2018",
+  "data": "2018-08-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Última reunião de Romeu Rufino e Tiago Correia (agradecimento na sustentação oral do item 8)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3",
+   "ts": "0:00:03",
+   "processo": "48500.003150/2018",
+   "interessado": "Celesc Distribuição S.A. (Santa Catarina)",
+   "assunto": "Reajuste tarifário anual 2018 da Celesc, vigência a partir de 22/08/2018, efeito médio 13,86% (alta 15,05%; baixa 13,15%)",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "Sandoval Feitosa",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Homologa o reajuste, fixa TUSD e tarifas de energia, receita de DIT de uso exclusivo, previsões de ESS e EER e repasse mensal da CDE de R$ 53,479 milhões via CCEE.",
+   "votos": [
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "relator, aprova",
+     "ts": "0:08:35",
+     "justificativa": "pesam custo de energia (Itaipu e dólar, cotas, risco hidrológico) e encargos setoriais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:13:17",
+     "justificativa": "proclama a homologação",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item; a legenda não traz chamada de presença, por isso só constam votos nominais explícitos; demais diretores presentes não identificados.",
+  "Dois diretores comentam o voto (energia, dólar, encargos); um deles pode ser Ricardo Tili pela etiqueta; sem nome na fala, não atribuído.",
+  "Número do processo e valor da CDE com divergência de dígitos na legenda (53,479 x 53,489 milhões); usado o valor do voto lido."
+ ]
+}

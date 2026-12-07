@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "video_id": "hPoGuWtwPRY",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; sem chamada de presença; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "29ª RPO 2018",
+  "data": "2018-08-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Sandoval Feitosa",
+   "Rodrigo Limp",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Julgamento suspenso por pedido de vista; sessão interrompida para o almoço (retorno 14h30)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "11",
+   "ts": "0:00:00",
+   "processo": "48500.002310/2017-19 (número aproximado na legenda)",
+   "interessado": "Copel Geração e Transmissão (Copel GT); contrato de concessão 22/2012 (LT 230 kV Londrina–Figueira C2 e Foz do Chopim–Salto Osório C2, PR); Procuradoria (parecer 88/2018)",
+   "assunto": "Pedido de reconsideração da Copel GT contra o Despacho 3.742/2017: alteração do cronograma, recontagem da PVA e prorrogação do prazo da concessão por excludentes de responsabilidade (atraso de licença ambiental do IAP e greve na Eletrosul)",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)",
+    "recursos administrativos"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "pedido de vista (Rodrigo Limp); julgamento suspenso",
+   "resumo_voto": "Relator votou por dar provimento parcial: prorrogar a concessão em 154 dias (Foz do Chopim) e 94 dias (Londrina–Figueira) e mandar o ONS recalcular a PVA; Sandoval levantou preocupação com usar a conclusão do auto de infração para fins de extensão de prazo e PVA, pedindo análise específica do nexo de causalidade.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, dá provimento parcial",
+     "ts": "0:24:40",
+     "justificativa": "Procuradoria e SCT já reconheceram atrasos não imputáveis (licença do IAP e greve); lei 13.360 prevê excludente; decide por análise própria dos fatos.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "ressalva, preocupação com o voto (sem voto final)",
+     "ts": "0:25:10",
+     "justificativa": "Fiscalização não buscava excludentes para prazo contratual/PVA; deveria haver análise específica e nexo de causalidade.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "pede vista",
+     "ts": "0:35:05",
+     "justificativa": "Pedido de vista formal para cumprir formalidade; reunião interrompida para o almoço.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Falantes sem nome na legenda: vários diretores comentam (um deles diz que será o primeiro a votar e que esperava pedir vista); só Sandoval Feitosa é citado nominalmente («concordo, Sandoval»).",
+  "O pedido de vista é atribuído a Rodrigo Limp por leitura de «vista do diretor Limp» na legenda (confiança media).",
+  "Gentil Nogueira aparece no rótulo de falantes mas não há evidência de voto.",
+  "Clipe isolado: lista de presentes inferida só pelos nomes citados no trecho; votos individuais só quando explícitos na legenda."
+ ]
+}

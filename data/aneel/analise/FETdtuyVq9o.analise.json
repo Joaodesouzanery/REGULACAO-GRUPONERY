@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "video_id": "FETdtuyVq9o",
+  "fonte": "legenda automática do YouTube; clipe de item isolado; falantes inferidos; ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "30ª RPO 2018",
+  "data": "2018-08-21",
+  "formato": "presencial",
+  "presidente_da_sessao": "André Pepitone (Diretor-Geral, primeira reunião no cargo)",
+  "diretores_presentes": [
+   "Rodrigo Limp"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe do item 2 da 30ª Reunião Pública Ordinária de 21/08/2018; presença da diretoria não é chamada no clipe; lista inclui apenas quem aparece nominalmente."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2",
+   "ts": "0:00:00",
+   "processo": "48500.003147/2018",
+   "interessado": "Elektro Eletricidade e Serviços S.A.",
+   "assunto": "Reajuste tarifário anual de 2018 da Elektro, a vigorar a partir de 27/08/2018: efeito médio 24,42% (26,75% alta tensão; 23,20% baixa tensão)",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Homologa o reajuste tarifário anual da Elektro (≈ 2,6 milhões de unidades; faturamento ≈ R$ 5,6 bilhões); efeito médio 24,42%, fortemente influenciado por componentes financeiros (+13,39%, CVA de energia e risco hidrológico), dólar (Itaipu) e cotas com parcela de melhorias. Item 12 foi retirado de pauta antes da chamada. Primeira reunião do novo Diretor-Geral André Pepitone.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, aprova (homologa o reajuste)",
+     "ts": "0:00:00",
+     "justificativa": "Parcela A +9,8 p.p. (76,02% dos custos); encargos +3,64% (CDE-Uso +3,14%); transmissão +0,20%; compra de energia +5,96% (cotas e Itaipu); parcela B +1,48%; financeiros +13,39% (CVA energia +10,87%); bandeiras evitaram +4,45%; tarifa B1 residencial em dez anos +79,1%, acima de IGP-M e IPCA. Saúda o novo Diretor-Geral André.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "12",
+   "motivo": "retirado de pauta (anúncio do secretário-geral antes do item 2; processo não identificado)"
+  }
+ ],
+ "limites_da_analise": [
+  "Clipe de item isolado: sem chamada de presença; foram registrados apenas relator e diretores com fala nominal explícita; demais votos (unanimidade proclamada) não atribuídos nominalmente.",
+  "Rótulos de falante da legenda são inferidos e pouco confiáveis; “Ricardo Tili” aparece como secretário-geral que chama os itens (não vota); «daniel» na legenda parece ser erro de «ANEEL» na proclamação.",
+  "Ts: o clipe só tem marcador 0:00:00; ts dos votos são aproximados.",
+  "Após a leitura do voto houve comentário longo de outro diretor (provavelmente o Diretor-Geral André Pepitone: empréstimo da CDE de 2013, dólar/Itaipu, cotas, financeiros revertendo no ano seguinte), sem nome dito na legenda: não registrado como voto nominal.",
+  "Item 12 anunciado como retirado de pauta (ver retirados)."
+ ]
+}

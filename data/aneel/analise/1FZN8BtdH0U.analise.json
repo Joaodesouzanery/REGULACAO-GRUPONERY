@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "video_id": "1FZN8BtdH0U",
+  "fonte": "legenda automática do YouTube; falantes inferidos (rótulos {} pouco confiáveis); ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "30ª RPO 2018",
+  "data": "2018-08-21",
+  "formato": "presencial",
+  "presidente_da_sessao": "André Pepitone (Diretor-Geral)",
+  "diretores_presentes": [
+   "Sandoval Feitosa",
+   "André Pepitone"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe de um item isolado; a legenda não tem chamada de presença. Pepitone é saudado como Diretor-Geral («nova gestão»). Demais presentes não identificáveis."
+  ]
+ },
+ "itens": [
+  {
+   "id": "9",
+   "ts": "0:00:00",
+   "processo": "48500.003??/2015 (legenda ilegível)",
+   "interessado": "Aneel / leilões de transmissão; determinação do TCU (Acórdão 1.039/2018)",
+   "assunto": "Abertura de audiência pública (intercâmbio documental) sobre a estrutura de capital na metodologia de precificação da receita teto dos leilões de transmissão, conforme determinação do TCU",
+   "tema": [
+    "leilões (transmissão)",
+    "transmissão (receita teto, custo de capital, WACC)",
+    "institucional/TCU (Acórdão 1.039/2018)",
+    "regulação normativa (audiência pública)"
+   ],
+   "relator": "Sandoval Feitosa",
+   "resultado": "aprovado por unanimidade: audiência pública por intercâmbio documental de 23/08 a 24/09/2018 (ajustado de 23/09, domingo)",
+   "resumo_voto": "Relator vota pela abertura da audiência em 30 dias, após apresentação técnica da SRM (estrutura de capital média de empresas de transmissão listadas, entre 30% e 60%, com 30% para o próximo leilão). Leilão previsto para dezembro, com cerca de R$ 14 bilhões de investimentos e 71 empreendimentos; consulta pública 15/2018 em paralelo.",
+   "votos": [
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "relator, aprova",
+     "ts": "0:09:33",
+     "justificativa": "Voto por instaurar audiência pública por intercâmbio documental, em atendimento ao Acórdão 1.039/2018 do TCU, diante do menor papel do BNDES no financiamento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:13:58",
+     "justificativa": "Vota com o relator e proclama a unanimidade; prazo ajustado para 24/09 por 23/09 ser domingo.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números e valores podem estar errados; número do processo ilegível (omitido).",
+  "Sem chamada de presença: votos dos demais diretores não registrados; Júlio César Rezende Ferraz aparece só como rótulo inferido (provavelmente o superintendente/área técnica), não registrado como diretor.",
+  "Diretor-Geral na proclamação identificado como André Pepitone pela saudação da área técnica."
+ ]
+}

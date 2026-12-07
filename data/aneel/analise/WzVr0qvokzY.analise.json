@@ -1,0 +1,52 @@
+{
+ "meta": {
+  "video_id": "WzVr0qvokzY",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; sem chamada de presença; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "28ª RPO 2018",
+  "data": "2018-08-07",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Rodrigo Limp"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Antes do item 6 foram anunciados como retirados de pauta os itens 7, 10, 13, 14, 19 e 23."
+  ]
+ },
+ "itens": [
+  {
+   "id": "6",
+   "ts": "0:00:00",
+   "processo": "48500.002799/2018",
+   "interessado": "Abrate (Associação das Empresas Brasileiras de Transmissão)",
+   "assunto": "Requerimento da Abrate para postergar o prazo de adequação das instalações aos requisitos de assistência (teleassistência/assistência local ininterrupta) do submódulo 10.14 dos Procedimentos de Rede",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado (proclamado pelo Diretor-Geral; sem divergência registrada)",
+   "resumo_voto": "Suspender por 12 meses, a contar do fim do prazo atual, a exigência de assistência local ininterrupta (instalações estratégicas) e redundância; novo prazo de 6 meses depois, caso a revisão dos Procedimentos de Rede não seja concluída.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, aprova suspensão de 12 meses",
+     "ts": "0:10:40",
+     "justificativa": "Áreas técnicas (SRT/SRG) não veem óbice; nova versão do submódulo em discussão (CP 06/2018) evitaria custos inoportunos; limita a suspensão a 12 meses para não prolongar período sem requisitos.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O texto do clipe inclui trechos de outros itens (item 9, audiência pública sobre cobertura tarifária de ESS e EER, e outro com declaração de utilidade pública Xingu Rio); só o item 6 foi analisado.",
+  "Votos dos demais diretores não aparecem individualmente; proclamação diz «a diretoria decidiu» sem citar unanimidade.",
+  "Clipe isolado: lista de presentes inferida só pelos nomes citados no trecho; votos individuais só quando explícitos na legenda."
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "meta": {
+  "video_id": "cY2E76XZsJc",
+  "fonte": "legenda automática do YouTube; clipe de item isolado; falantes inferidos; ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "30ª RPO 2018",
+  "data": "2018-08-21",
+  "formato": "presencial",
+  "presidente_da_sessao": "André Pepitone (Diretor-Geral, primeira reunião no cargo)",
+  "diretores_presentes": [
+   "Rodrigo Limp"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe do item 8 da 30ª Reunião Pública Ordinária de 21/08/2018; presença da diretoria não é chamada no clipe; lista inclui apenas quem aparece nominalmente."
+  ]
+ },
+ "itens": [
+  {
+   "id": "8",
+   "ts": "0:00:00",
+   "processo": "48500.003156/2018",
+   "interessado": "Força e Luz João Cesa Ltda.",
+   "assunto": "Reajuste tarifário anual de 2018 da Força e Luz João Cesa, a vigorar a partir de 29/08/2018: efeito médio 8,66% (9,48% alta tensão; 8,51% baixa tensão)",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Homologa o reajuste tarifário anual da João Cesa (SC, suprida pela Celesc; cerca de 3,6 mil unidades consumidoras) com efeito médio de 8,66%; fixa tarifas e valor mensal de recursos da CDE.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, aprova (homologa o reajuste)",
+     "ts": "0:00:00",
+     "justificativa": "Parcela A com 71,55% dos custos (+7,41%); encargos setoriais +3,58% (aumento da CDE-Uso +2,69%); transmissão -12,52%; compra de energia +5,36%; parcela B -0,56% no efeito médio; componentes financeiros +0,61%.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe de item isolado: sem chamada de presença; foram registrados apenas relator e diretores com fala nominal explícita; demais votos (unanimidade proclamada) não atribuídos nominalmente.",
+  "Rótulos de falante da legenda são inferidos e pouco confiáveis; “Ricardo Tili” aparece como secretário-geral que chama os itens (não vota); «daniel» na legenda parece ser erro de «ANEEL» na proclamação.",
+  "Ts: o clipe só tem marcador 0:00:00; ts dos votos são aproximados."
+ ]
+}
