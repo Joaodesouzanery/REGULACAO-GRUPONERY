@@ -3,7 +3,7 @@
 Método: sorteio com semente fixa (10 reuniões por ano, 3 itens por reunião com ≥ 3 votos); subagentes independentes releram a transcrição **sem ver a análise original** e extraíram relator, tipo de resultado e voto por diretor. Concordância:
 
 - Relator: **89.5% (34/38)**
-- Resultado (unânime/maioria/vista/outro): **71.1% (27/38)**
+- Resultado (unânime/maioria/vista/outro): **84.2% (32/38)**
 - Voto por diretor (categoria): **78.8% (123/156)** · não localizado na conferência: 0
 - Itens não encontrados na conferência: 0
 
