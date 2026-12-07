@@ -8,7 +8,7 @@
 |---|---|
 | Entrada | regex do ativo |
 | Como gerar | `python3 pipeline/dossie_ativo.py <ag> "<ativo>" "<título>" --marca …` |
-| Saída | `clientes/_prospeccao/<slug>/dossie.pdf` |
+| Saída | `clientes/_prospeccao/<slug>/DEMO_<EMPRESA>.pdf` (flag `--demo`; sem ela, `dossie.pdf`) |
 | Skill | ordem-cronologica |
 | Cuidado | — |
 

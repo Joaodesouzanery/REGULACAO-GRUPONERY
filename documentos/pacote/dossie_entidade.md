@@ -8,7 +8,7 @@
 |---|---|
 | Entrada | regex da empresa e do tema |
 | Como gerar | `python3 pipeline/dossie_entidade.py <ag> "<empresa>" "<tema>" "<título>" --marca … --nome … --debate-entidade …` |
-| Saída | `clientes/_prospeccao/<slug>/dossie.pdf` |
+| Saída | `clientes/_prospeccao/<slug>/DEMO_<EMPRESA>.pdf` (flag `--demo`; sem ela, `dossie.pdf`) |
 | Skill | ordem-cronologica, marca-relatorio |
 | Cuidado | Conferir falso positivo de «citada na discussão»; excluir temas fora do recorte com `--excluir`. |
 
