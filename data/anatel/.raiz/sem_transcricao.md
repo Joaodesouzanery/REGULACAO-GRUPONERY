@@ -2,23 +2,11 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **305** · sem /diretoria: 6; 2026/diretoria: 2; 2025/diretoria: 1; 2024/workshop: 2; 2023/workshop: 12; 2022/workshop: 1; 2022/diretoria: 1; 2021/workshop: 1; 2021/diretoria: 1; 2020/workshop: 4; 2020/diretoria: 1; 2019/workshop: 3; 2019/diretoria: 2; 2018/workshop: 15; 2018/diretoria: 2; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
+Total: **293** · sem /diretoria: 6; 2026/diretoria: 2; 2025/diretoria: 1; 2023/workshop: 2; 2022/workshop: 1; 2022/diretoria: 1; 2021/workshop: 1; 2021/diretoria: 1; 2020/workshop: 4; 2020/diretoria: 1; 2019/workshop: 3; 2019/diretoria: 2; 2018/workshop: 15; 2018/diretoria: 2; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
 
 - 2026-11-04 · diretoria · Board of Directors Meeting, Competitive Merit Award, and Connections of Time Exh · https://www.youtube.com/watch?v=cT14WEpEG_o · **transcrição sem fala útil (1116 caracteres; só música/ruído)**
 - 2026-05-07 · diretoria · Inside the Anatel Board of Directors Meeting · https://www.youtube.com/watch?v=lnrU9wTDLN0 · **transcrição sem fala útil (1477 caracteres; só música/ruído)**
 - 2025-08-22 · diretoria · 30ª Reunião Extraordinária do Conselho Diretor, de 22/08/2025 · https://www.youtube.com/watch?v=hTxa7RPjcN8 · **legenda desativada/inexistente no YouTube**
-- 2024-09-02 · workshop · Workshop | Segurança Cibernética da Inteligência Artificial  | 🇧🇷 Português · https://www.youtube.com/watch?v=RZewclr8F9g · **ainda não baixado (rodar a coleta no Mac)**
-- 2024-06-25 · workshop · Workshop de Espectro · https://www.youtube.com/watch?v=4zditoLr3vw · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-11-29 · workshop · Workshop: Além da Conectividade Universal | Tarde · https://www.youtube.com/watch?v=ddaqhCXhpkw · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-11-29 · workshop · Workshop: Além da Conectividade Universal | Manhã · https://www.youtube.com/watch?v=K-KrQGvUGvY · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-11-24 · workshop · Workshop de Segurança Cibernética e Combate à Fraude no Ecossistema Digital | Ta · https://www.youtube.com/watch?v=rymXa1RIKPg · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-11-23 · workshop · Workshop de Segurança Cibernética e Combate à Fraude no Ecossistema Digital | Ma · https://www.youtube.com/watch?v=Wbcxl2TwMfw · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-11-14 · workshop · Webinar | Sandbox Regulatório e Inovação Tecnológica · https://www.youtube.com/watch?v=cNI4DqH9tPw · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-06-07 · workshop · Workshop Regulação & Segurança Cibernética no Setor de Telecomunicações · https://www.youtube.com/watch?v=JQkrEbIEoAM · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" – Eixo 5 · https://www.youtube.com/watch?v=iuezjGdeh6c · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" – Eixo 4 · https://www.youtube.com/watch?v=n0o0iJanYec · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" – Eixo 3 · https://www.youtube.com/watch?v=wZaouHFWMgE · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" – Eixo 2 · https://www.youtube.com/watch?v=rwrpQrOsUl4 · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" – Eixo 1 · https://www.youtube.com/watch?v=CXZ6JOvVfQM · **ainda não baixado (rodar a coleta no Mac)**
 - 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" - Abertura · https://www.youtube.com/watch?v=njCnigHawVA · **ainda não baixado (rodar a coleta no Mac)**
 - 2022-04-14 · diretoria · 20ª Reunião Extraordinária do Conselho Diretor, de 14/04/2022 · https://www.youtube.com/watch?v=j_PsitHVlh0 · **legenda desativada/inexistente no YouTube**
