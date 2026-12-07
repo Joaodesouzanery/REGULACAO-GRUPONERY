@@ -136,6 +136,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `validar.py` | Valida data/analise/*.analise.json: JSON válido e campos mínimos. Uso: validar.py |
 | `validar_evento.py` | Valida data/analise_eventos/*.evento.json. Uso: python3 pipeline/validar_evento.py |
 | `validar_mandatos.py` | Valida data/<ag>/mandatos.json e data/<ag>/vacancias.json (a ANTT fica na raiz: data/mandatos.json, data/vacancias.json). Regras: JSON válido; raiz é lista de objetos; mandatos têm `diretor` ou… |
+| `valor_analises.py` | Quanto das análises tem informação útil? Por agência: itens, % com relator, % com voto por diretor (≥2), % com justificativa, % com trecho literal, % procedimentais (informe/retirada/homologação sem… |
 | `whisper_mac.sh` | TRANSCRIÇÃO POR ÁUDIO (Whisper) das reuniões SEM legenda utilizável — rodar NO MAC (o YouTube bloqueia download na nuvem). Só rode com aprovação do responsável. Baixa apenas o áudio, transcreve… |
 
 ## Skills (`.claude/skills/`)

@@ -15,6 +15,7 @@ RODADAS["aneel_2018_2023"] = dict(anos="2018 2019 2020 2021 2022 2023", reun=2, 
 RODADAS["aneel_clipes_2018"] = dict(anos="2018", reun=30, seed=20261207, dir="data/qualidade/aneel_clipes_2018", rel="conferencia_aneel_clipes_2018", minv=1, nitens=1, somente="data/qualidade/aneel_clipes_2018/ids.txt")
 RODADAS["anatel_2021_22_lote"] = dict(mapa_v2=True, anos="2021 2022", reun=10, seed=20261208, dir="data/qualidade/anatel_2021_22_lote", rel="conferencia_anatel_2021_22_lote", minv=3, nitens=2, somente="data/qualidade/anatel_2021_22_lote/ids.txt")
 RODADAS["anatel_2021_22_b"] = dict(mapa_v2=True, anos="2021 2022", reun=20, seed=20261209, dir="data/qualidade/anatel_2021_22_b", rel="conferencia_anatel_2021_22_b", minv=3, nitens=2, somente="data/qualidade/anatel_2021_22_b/ids.txt", excluir="data/qualidade/anatel_2021_22_lote/amostra_cega.json")
+RODADAS["anatel_2021_22_c"] = dict(mapa_v2=True, sem_bloco=True, anos="2021 2022", reun=8, seed=20261210, dir="data/qualidade/anatel_2021_22_c", rel="conferencia_anatel_2021_22_c", minv=3, nitens=2, somente="data/qualidade/anatel_2021_22_b/ids.txt", excluir_itens=["data/qualidade/anatel_2021_22_lote/amostra_cega.json", "data/qualidade/anatel_2021_22_b/amostra_cega.json", "data/qualidade/anatel_piloto_2021_22/amostra_cega.json"])
 RODADAS["anatel_piloto_2021_22"] = dict(anos="2021 2022", reun=8, seed=20261207, dir="data/qualidade/anatel_piloto_2021_22", rel="conferencia_anatel_piloto_2021_22", minv=3, nitens=2, somente="data/qualidade/anatel_piloto_2021_22/ids.txt")
 for _a in ("anp", "ana", "anac", "anvisa", "ans", "anatel"): RODADAS[f"{_a}_teste"] = dict(anos="2024 2025 2026", reun=3, seed=20261130, dir=f"data/qualidade/{_a}_teste", rel=f"conferencia_{_a}_teste")
 RD = sys.argv[2] if len(sys.argv) > 2 else "2019_2024"; CFG = RODADAS[RD]; D = CFG["dir"]; os.makedirs(D + "/respostas", exist_ok=True)
@@ -23,10 +24,11 @@ CAT = lambda s: ("relator" if re.match(r"\s*(voto[- ])?relator|\s*relatora|\s*re
 SOMENTE = set(open(CFG["somente"]).read().split()) if CFG.get("somente") and os.path.exists(CFG["somente"]) else set()
 def sortear():
     EXC = {c["video_id"] for c in json.load(open(CFG["excluir"]))} if CFG.get("excluir") else set()
+    EXI = {(c["video_id"], str(c["item_id"])) for f in CFG.get("excluir_itens", []) for c in json.load(open(f))}  # 07/12: exclui só o item já visto
     por_ano = collections.defaultdict(list)
     for f in glob.glob("data/analise/*.analise.json"):
         d = json.load(open(f)); r = d["reuniao"]; y = (r.get("data") or "")[:4]
-        its = [i for i in d["itens"] if len(i.get("votos", [])) >= CFG.get("minv", 3) and i.get("ts") and re.match(r"\d+:\d\d:\d\d", i["ts"])]
+        its = [i for i in d["itens"] if len(i.get("votos", [])) >= CFG.get("minv", 3) and i.get("ts") and re.match(r"\d+:\d\d:\d\d", i["ts"]) and (d["meta"]["video_id"], str(i["id"])) not in EXI and not (CFG.get("sem_bloco") and (re.search(r"bloco", str(i["id"]) + " " + (i.get("assunto") or "")[:40], re.I) or "," in (i.get("relator") or "")))]
         if y in CFG["anos"].split() and len(its) >= CFG.get("nitens", 3) and d["meta"]["video_id"] not in EXC and (not CFG.get("somente") or d["meta"]["video_id"] in SOMENTE): por_ano[y].append((d["meta"]["video_id"], r, its))
     cego, gab = [], []
     for y in sorted(por_ano):
