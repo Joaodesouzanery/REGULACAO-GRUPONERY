@@ -1,0 +1,71 @@
+{
+  "meta": {"video_id": "mFs6QPCnc90", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "922", "data": "2023-05-04", "formato": "reunião ordinária do Conselho Diretor (transmitida)",
+    "presidente_da_sessao": "Baigorri (Diretor-Presidente)",
+    "diretores_presentes": ["Baigorri", "Moisés Moreira", "Artur Coimbra", "Alexandre Freire"],
+    "ausentes": ["Vicente Aquino"],
+    "observacoes": ["Vicente Aquino não participou por questões de saúde; todos os seus itens foram retirados de pauta.", "Alexandre Freire perdeu a conexão durante o item 19 e votou após a suspensão da sessão por cerca de 10 minutos.", "Próxima reunião ordinária marcada para 01/06/2023.", "Reunião curta: um item destacado votado (19), um convertido em prorrogação de relatoria (29) e o bloco aprovado sem leitura."]
+  },
+  "itens": [
+    {
+      "id": "extrapauta", "ts": "0:09:06", "processo": "", "interessado": "",
+      "assunto": "Itens de extrapauta: comentários de Moisés Moreira (delegação da Anatel à NAB Show em Las Vegas, TV 3.0) e de Alexandre Freire (combate a fake news e PL 2630, faixa de 3,5 GHz em municípios, chamadas abusivas, GAP/Aprender Conectado)",
+      "tema": ["institucional", "TV 3.0 / radiodifusão", "faixa 3,5 GHz / 5G", "chamadas abusivas", "conectividade de escolas"],
+      "relator": "", "resultado": "informe sem deliberação",
+      "resumo_voto": "Comunicações de conselheiros, sem votação.",
+      "votos": []
+    },
+    {
+      "id": "ata-921", "ts": "0:15:32", "processo": "", "interessado": "",
+      "assunto": "Aprovação da ata da 921ª reunião ordinária, de 13/04/2023",
+      "tema": ["institucional"],
+      "relator": "Baigorri", "resultado": "aprovado sem divergência registrada",
+      "resumo_voto": "Sem comentários dos conselheiros consultados; presidente declara a ata aprovada.",
+      "votos": [
+        {"diretor": "Baigorri", "voto": "propõe e declara aprovada", "ts": "0:15:32", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "bloco", "ts": "0:17:17", "processo": "", "interessado": "",
+      "assunto": "Itens aprovados por unanimidade sem leitura: pauta de Moisés Moreira (1 a 3), de Artur Coimbra (16 a 18 e 20 a 23) e de Alexandre Freire (24, 26 a 28, 30 e 31)",
+      "tema": ["bloco de itens sem destaque"],
+      "relator": "", "resultado": "aprovado sem divergência registrada",
+      "resumo_voto": "Itens não destacados aprovados em bloco por unanimidade, conforme anúncio da secretaria; sem votos individuais.",
+      "votos": []
+    },
+    {
+      "id": "19", "ts": "0:17:44", "processo": "53500.307806/2022", "interessado": "Vital Rede Neutra de Telecomunicações S.A. (grupo Oi)",
+      "assunto": "Requerimento administrativo de suspensão cautelar, sem redução de texto, de artigos do Anexo 4 do PGMC e dos atos que definem o grupo Oi como detentor de poder de mercado significativo (linhas dedicadas, infraestrutura passiva dutos e subdutos, transporte de dados em alta capacidade)",
+      "tema": ["regulação de competição / PGMC", "poder de mercado significativo", "rede neutra / separação estrutural", "medidas regulatórias assimétricas", "ofertas de referência de atacado"],
+      "relator": "Artur Coimbra", "resultado": "aprovado sem divergência registrada",
+      "resumo_voto": "Relator indefere a suspensão cautelar (medidas voluntárias da Vital ainda insuficientes: falta identificação e segregação de ativos, compromisso formal de não atuar no varejo e aderência da transparência ao SNOA), conhece e defere parcialmente os pedidos subsidiários (ofertas de referência da Vital apresentadas em separado, mantidas as regras do SNOA; SCP deve considerar as medidas voluntárias nas avaliações e na revisão do PGMC) e arquiva o processo. Proclamado: conhece e dá parcial provimento nos termos do relator.",
+      "votos": [
+        {"diretor": "Artur Coimbra", "voto": "relator, indefere a cautelar e defere parcialmente", "ts": "0:17:48", "justificativa": "separação estrutural é o remédio mais intervencionista, mas as medidas da Vital ainda não garantem neutralidade plena em relação à Oi; mantém dispositivos do PGMC para preservar o ambiente competitivo", "confianca": "alta"},
+        {"diretor": "Moisés Moreira", "voto": "acompanha integralmente o relator", "ts": "0:41:10", "justificativa": "parabeniza o relator; ausência de identificação e separação dos ativos e de compromisso de não atuar no varejo impede o deferimento; permitir ofertas em separado é medida pró-competição que incentiva governança", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "acompanha integralmente o relator", "ts": "0:41:25", "justificativa": "", "confianca": "media"},
+        {"diretor": "Alexandre Freire", "voto": "voto pouco inteligível na legenda; proclamação segue o relator", "ts": "0:57:40", "justificativa": "fala sobre os resultados tangíveis de ampliação de banda e a relação sustentável do grupo Oi com seu poder de mercado e sobre incentivo à desverticalização; legenda truncada", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "29", "ts": "0:41:39", "processo": "", "interessado": "",
+      "assunto": "Item 29 da pauta, de relatoria de Alexandre Freire (destacado por ele): convertido em prorrogação de relatoria até a próxima reunião, devido às condições de conectividade do relator",
+      "tema": ["prorrogação de relatoria"],
+      "relator": "Alexandre Freire", "resultado": "sobrestado/adiado (prorrogação de relatoria até a próxima reunião)",
+      "resumo_voto": "Sem votação; prorrogação de relatoria registrada pela secretaria.",
+      "votos": []
+    }
+  ],
+  "retirados": [
+    {"item": "4 e 5", "motivo": "retirados de pauta pelo conselheiro Moisés Moreira"},
+    {"item": "6, 15 e demais itens de Vicente Aquino", "motivo": "ausência do conselheiro por motivo de saúde; itens retirados e pedidos de vista associados também"},
+    {"item": "25", "motivo": "retirado de pauta pelo conselheiro Alexandre Freire"}
+  ],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeado na legenda; Alexandre Freire cita «presidente Carlos baygov», o que indica Carlos Baigorri (Diretor-Presidente); voto atribuído com confiança média.",
+    "Voto de Alexandre Freire no item 19 truncado e confuso na legenda; resultado registrado como proclamado nos termos do relator, sem divergência explícita.",
+    "Os itens do bloco são citados só por número; assuntos e processos não aparecem na transcrição.",
+    "Numeração exata dos itens retirados de Vicente Aquino não clara na legenda (6, 15 e pedidos de vista).",
+    "Timestamps de quem só acompanha o relator são aproximados."
+  ]
+}

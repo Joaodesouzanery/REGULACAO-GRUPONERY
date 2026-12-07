@@ -1,0 +1,289 @@
+{
+ "meta": {
+  "video_id": "R3y4dfRrbBQ",
+  "fonte": "data/anatel/analise/R3y4dfRrbBQ.md",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "930",
+  "data": "2024-03-07",
+  "formato": "ordinária, híbrida (conselheiros remotos)",
+  "presidente_da_sessao": "Baigorri",
+  "diretores_presentes": [
+   "Baigorri",
+   "Vicente Aquino",
+   "Alexandre Freire",
+   "Artur Coimbra",
+   "Raphael Garcia"
+  ],
+  "ausentes": [
+   "Moisés Moreira (voto registrado antecipadamente no item PV4)"
+  ],
+  "observacoes": "Itens extrapauta (Dia da Mulher, recondução do corregedor, MWC, infraconect, TFF/CFRP, carreiras), aprovação da ata da 929 e bloco de itens aprovados por unanimidade sem leitura. Alexandre Freire participou com conexão instável, de fora do país."
+ },
+ "itens": [
+  {
+   "id": "extrapauta",
+   "ts": "0:04:17",
+   "processo": null,
+   "interessado": null,
+   "assunto": "Itens extrapauta: Dia Internacional da Mulher, recondução do corregedor-geral, MWC 2024, Dia da Advocacia Pública, boletos TFF/CFRP, carreiras das agências, evento infraconect ANTT/Anatel",
+   "tema": [
+    "institucional",
+    "extrapauta"
+   ],
+   "relator": null,
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Manifestações de Vicente Aquino, Alexandre Freire, Artur Coimbra e do presidente, sem votação.",
+   "votos": []
+  },
+  {
+   "id": "ata-929",
+   "ts": "0:27:00",
+   "processo": null,
+   "interessado": null,
+   "assunto": "Aprovação da ata da 929ª reunião ordinária (8/2/2024)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": null,
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Presidente consultou os pares sobre a ata; sem comentários, declarada aprovada.",
+   "votos": []
+  },
+  {
+   "id": "bloco",
+   "ts": "0:28:27",
+   "processo": null,
+   "interessado": null,
+   "assunto": "Itens aprovados por unanimidade sem leitura: pauta Aquino (itens 2 a 8, 10, 12), pauta Coimbra (13 a 15), pauta Freire (16, 17, 19 e 20), pauta Garcia (21 a 23) e pedidos de vista 1, 2, 3 e 5 (prorrogação de prazo de vista por 120 dias)",
+   "tema": [
+    "bloco",
+    "institucional"
+   ],
+   "relator": null,
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Itens anunciados pela secretária do Conselho como aprovados por unanimidade; destaques: item 1 (Aquino), 9 e 11 (Coimbra), 24 (Freire); item 18 destacado por Freire para retirada de pauta.",
+   "votos": []
+  },
+  {
+   "id": "1",
+   "ts": "0:29:40",
+   "processo": "53500.000398/2023",
+   "interessado": "Anatel (proposta própria)",
+   "assunto": "Guilhotina regulatória 2023/2024: proposta de revogação de normativos obsoletos (item 24 da agenda regulatória 2023-2024); submissão à consulta pública por 45 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "estoque regulatório",
+    "guilhotina regulatória"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Submeter à consulta pública por 45 dias minuta que revoga as resoluções 549/2010 e 655/2015 imediatamente, as 155/1999 e 421/2005 a partir de 1/1/2026, além de dispositivos de outras resoluções; mantido o art. 8 do PGA-SMP por revisão em curso; notificar ministérios da Fazenda e do MDIC.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova",
+     "ts": "0:29:40",
+     "justificativa": "Propõe consulta pública da guilhotina regulatória, revogando resoluções ineficazes, e amplia a análise a todas as 746 resoluções.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o relator",
+     "ts": "0:46:30",
+     "justificativa": "Louva a iniciativa de revisão do estoque regulatório e acompanha integralmente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator",
+     "ts": "0:47:30",
+     "justificativa": "Elogia o trabalho do relator e o diálogo com a área técnica; acompanha.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:48:20",
+     "justificativa": "Parabeniza o relator e acompanha integralmente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "0:48:50",
+     "justificativa": "Enaltece a gestão do estoque regulatório e acompanha integralmente; proclama o resultado. Voto do presidente atribuído por inferência.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:47:00",
+   "processo": "53500.002685/2022 (número aproximado, legenda)",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso contra Despacho Decisório 229/2022 da Superintendência de Controle de Obrigações: ônus contratual da prorrogação de radiofrequências do SMP, biênio 2015/2016",
+   "tema": [
+    "recursos administrativos",
+    "ônus contratual",
+    "radiofrequência",
+    "SMP",
+    "Claro"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Artur Coimbra)",
+   "resumo_voto": "Relator propõe conhecer e negar provimento, mantendo o cálculo do ônus (Súmula 13/2012: todas as receitas do SMP entram na base de cálculo). Similar a três recursos da reunião anterior que já estão em vista com Coimbra.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, nega provimento",
+     "ts": "0:47:30",
+     "justificativa": "Receitas de download, billing, interconexão, venda de equipamentos e multas integram a base; sem duplicidade nem erro de cálculo; exclusões de faixas corretas.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "pede vista",
+     "ts": "0:55:30",
+     "justificativa": "Pede vista para conformar entendimento comum com os processos semelhantes em vista.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "ts": "0:56:14",
+   "processo": "53500.113347/2023 (número aproximado, legenda)",
+   "interessado": "TIM S.A., Oi S.A., Telefônica Brasil S.A., Claro S.A.",
+   "assunto": "Pedidos de anulação do novo Regulamento Geral de Direitos do Consumidor (RGC, Resolução 765/2023; Acórdão 300/2023): registro e reajuste de ofertas, migração automática, canais terceirizados, renovação automática, cobrança na suspensão, assimetria PPP",
+   "tema": [
+    "regulação normativa",
+    "RGC",
+    "direitos do consumidor",
+    "anulação de ato normativo",
+    "TIM",
+    "Oi",
+    "Telefônica",
+    "Claro"
+   ],
+   "relator": "Raphael Garcia",
+   "resultado": "pedido de vista (Alexandre Freire)",
+   "resumo_voto": "Relator vota pela improcedência de todos os pedidos de anulação, pelo não conhecimento das petições extemporâneas (parecer do prof. Ricardo Campos) e pelo arquivamento. Item antecipado a pedido de Freire.",
+   "votos": [
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "relator, improcedência dos pedidos",
+     "ts": "1:23:00",
+     "justificativa": "Não há ilegalidade nos dispositivos; ausência de AIR específica não anula; assimetria a PPPs é legítima; petições extemporâneas não conhecidas.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "pede vista",
+     "ts": "1:34:24",
+     "justificativa": "Sucedeu Campelo, relator originário do RGC, e não pôde examinar a maioria dos pontos; precisa de estudo aprofundado.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "PV4",
+   "ts": "1:34:30",
+   "processo": "53500.064601/2023",
+   "interessado": "Anatel (sandbox regulatório)",
+   "assunto": "Projeto piloto de ambiente regulatório experimental (sandbox) para uso temporário de radiofrequências por sistemas satelitais em aplicações direct-to-device",
+   "tema": [
+    "sandbox regulatório",
+    "satélite direct-to-device",
+    "uso temporário de radiofrequência",
+    "regulação normativa"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado por maioria (vencido: Moisés Moreira)",
+   "resumo_voto": "Voto-vista de Freire autoriza o piloto (68 páginas), com determinações a superintendências; relator originário Moisés Moreira propusera indeferimento. Garcia não votou por ter voto de Moisés registrado.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: autoriza o projeto piloto",
+     "ts": "1:34:35",
+     "justificativa": "Autoriza o sandbox para D2D com flexibilização do regulamento de uso temporário, acompanhamento por áreas técnicas, monitoramento de interferência e impacto ao consumidor.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "diverge (vencido): indeferimento, voto registrado",
+     "ts": "1:34:30",
+     "justificativa": "Como relator originário apresentou proposta de indeferimento; voto registrado antecipadamente, sem presença na sessão. Posição inferida da fala de Freire.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o voto-vista",
+     "ts": "1:43:30",
+     "justificativa": "Alinha-se completamente ao voto do conselheiro vistor, destacando a segurança jurídica e o monitoramento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o voto-vista",
+     "ts": "1:44:06",
+     "justificativa": "Com a devida vênia ao relator, segue integralmente o voto-vista.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o voto-vista",
+     "ts": "1:45:30",
+     "justificativa": "Destaca a conexão direta celular-satélite e a liderança do Brasil na CMR; proclama autorização do piloto.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:46:54",
+   "processo": "53500.059860/2021",
+   "interessado": "Zenvia Mobile Serviços Digitais S.A. e Algar Telecom S.A.",
+   "assunto": "Recursos contra Despacho Decisório 217/2022 da Superintendência de Competição: reclamação sobre tráfego de SMS A2P, exigência de empresa intermediária e reajuste de terminação",
+   "tema": [
+    "recursos administrativos",
+    "SMS A2P",
+    "terminação massiva",
+    "competição",
+    "Zenvia",
+    "Algar"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Artur Coimbra)",
+   "resumo_voto": "Relator conhece e nega provimento ao recurso da Algar, indefere petição extemporânea e determina verificar a acessibilidade da tabela de preços no site da Algar.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, nega provimento",
+     "ts": "1:55:57",
+     "justificativa": "A Algar não pode impor contratação de intermediária à Zenvia; reajuste limitado ao IST desde a Lei 13.673/2018; mantém processo de acompanhamento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "pede vista",
+     "ts": "1:58:00",
+     "justificativa": "Afinidade com a análise do relator, mas quer estudar melhor alguns argumentos dos recursos.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "Item 18 (pauta Alexandre Freire): destacado para retirada de pauta, sem leitura nesta transcrição"
+ ],
+ "limites_da_analise": [
+  "Legenda automática; números de processo dos itens 9 e 24 aproximados.",
+  "Timestamps sem marcadores internos: derivados do JSON de transcrição por busca de frases; votos de quem apenas acompanha são aproximados.",
+  "Baigorri preside a sessão, nomeado na fala de abertura; seu voto em itens é inferido pela proclamação, confiança média.",
+  "Moisés Moreira ausente: voto no PV4 inferido de que a proposta original era de indeferimento e de fala de Garcia sobre voto registrado.",
+  "Itens do bloco (2 a 8, 10, 12 a 17, 19 a 23) sem detalhes, e item 18 retirada sem leitura; pedidos de vista 1, 2, 3 e 5 com prazo prorrogado por 120 dias."
+ ]
+}

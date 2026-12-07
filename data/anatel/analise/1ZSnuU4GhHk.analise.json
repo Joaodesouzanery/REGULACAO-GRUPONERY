@@ -1,0 +1,94 @@
+{
+  "meta": {"video_id": "1ZSnuU4GhHk", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (este vídeo é a continuação da 923ª reunião e começa com a sessão já em andamento, ~0:35); ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "923", "data": "2023-06-16", "formato": "videoconferência / híbrido (continuação da reunião)",
+    "presidente_da_sessao": "Carlos Baigorri (Presidente; inferido por mandatos.json)",
+    "diretores_presentes": ["Baigorri", "Moisés Moreira", "Vicente Aquino", "Artur Coimbra", "Alexandre Freire"],
+    "ausentes": [],
+    "observacoes": ["Vídeo cobre apenas a continuação da 923ª reunião do Conselho Diretor (início ~0:35 do vídeo; itens anteriores da pauta não estão neste vídeo).", "Moisés Moreira e Artur Coimbra anunciaram compromisso às 17h30 e se ausentariam antes do fim da sessão.", "Próxima reunião ordinária marcada para 03/08/2023.", "Ouvidor Luciano Godoy, procurador e chefe da secretaria (Letícia) também presentes; sem voto."]
+  },
+  "itens": [
+    {
+      "id": "extrapauta-1", "ts": "0:35:24",
+      "processo": "", "interessado": "",
+      "assunto": "Extrapauta: relato do conselheiro Alexandre Freire sobre missões internacionais (Fórum de Telecom e Mídia América Latina/Caribe, Comunication World em Helsinque, Finlândia, Suécia, Congresso Latino-americano de Transformação Digital, México) e pedido de registro funcional de elogio ao servidor Ronaldo Moura (assessoria internacional)",
+      "tema": ["institucional", "agenda internacional"],
+      "relator": "Alexandre Freire", "resultado": "informe sem deliberação",
+      "resumo_voto": "Relato de agenda internacional; Presidente diz que o registro funcional do elogio será feito.",
+      "votos": []
+    },
+    {
+      "id": "4", "ts": "0:41:57",
+      "processo": "53500.061949/2017", "interessado": "Proposta de revisão do Regulamento Geral de Direitos do Consumidor de Serviços de Telecomunicações (RGC, Resolução 632/2014)",
+      "assunto": "Revisão do RGC; pautado na reunião 916, com vista de Vicente Aquino na 917; relatoria original de Emmanoel Campelo (conforme enunciado); Vicente Aquino propõe converter em diligência",
+      "tema": ["direitos do consumidor", "regulação normativa (RGC)", "prestadoras de pequeno porte (PPPs)", "assimetria regulatória"],
+      "relator": "Emmanoel Campelo (relator original; sucedido na cadeira por Alexandre Freire)", "resultado": "convertido em diligência",
+      "resumo_voto": "Vicente Aquino (vista) propõe converter em diligência por 60 dias (art. 19 do Regimento) para que SPR, com apoio da SRC, esclareça a ampliação das isenções para PPPs (prazos de atendimento, acessibilidade, ofertas digitais, migração entre ofertas, comunicados, contrato e etiqueta, relatório detalhado, créditos pré-pagos, faturamento, rescisão, sanções, ônus da prova) e avalie contribuições da Senacon e da Conexis recebidas na véspera. Moisés Moreira, por receio de não participar da deliberação final (fim de mandato), retifica e consigna voto acompanhando integralmente a minuta 9389461 do relator original. Alexandre Freire, sucessor da cadeira de Campelo, acompanha a diligência por ser questão processual. Convertido em diligência.",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "pede conversão em diligência (60 dias)", "ts": "0:43:18", "justificativa": "muitas indagações sobre as exclusões aplicadas às PPPs e contribuições novas (Senacon, Conexis); equilíbrio entre menor custo regulatório e direitos do consumidor", "tom": "cuidadoso", "confianca": "alta"},
+        {"diretor": "Moisés Moreira", "voto": "retifica e consigna voto: acompanha integralmente a minuta do relator original (mérito)", "ts": "1:14:46", "justificativa": "norma debatida desde 2017, simplificação sem retrocesso; PPPs bem avaliadas em satisfação; receio de não participar da deliberação final por fim de mandato", "confianca": "alta"},
+        {"diretor": "Artur Coimbra", "voto": "acompanha a conversão em diligência", "ts": "1:18:06", "justificativa": "disse estar estudando e de acordo com a proposta de conversão", "confianca": "media"},
+        {"diretor": "Alexandre Freire", "voto": "acompanha a diligência (questão processual)", "ts": "1:18:20", "justificativa": "diligência no processo do antecessor; não é questão de mérito", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "acompanha o conselheiro Vicente Aquino; proclama conversão em diligência", "ts": "1:18:55", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "25", "ts": "1:19:30",
+      "processo": "53500.025466/2019", "interessado": "Claro S.A.",
+      "assunto": "Recurso contra sanção de multa (R$ 1,2 milhão, DD 288/2021 da SCO) por descumprimento do art. 4º §6º da Resolução Conjunta Aneel/Anatel 4/2014 (regularização de pontos de fixação em postes de energia notificada pela Eletropaulo); apregoado em conjunto com o item 26",
+      "tema": ["compartilhamento de postes", "fiscalização e sanções", "recursos administrativos", "dosimetria de multa"],
+      "relator": "Artur Coimbra", "resultado": "pedido de vista (Moisés Moreira)",
+      "resumo_voto": "Relator: conhecer; empresas não demonstraram regularização tempestiva; propõe parcial provimento, pois a SCO afastou a metodologia de cálculo de multas sem fundamentação adequada (art. 18 §4º RASA), devendo prevalecer o valor pela metodologia, em torno de R$ 124 mil (valor ambíguo na legenda). Moisés Moreira pediu vista.",
+      "votos": [
+        {"diretor": "Artur Coimbra", "voto": "relator, conhece e dá parcial provimento (restabelece valor pela metodologia)", "ts": "1:20:00", "justificativa": "descumprimento comprovado, regularização tardia; SCO não fundamentou afastamento da metodologia de cálculo", "confianca": "media"},
+        {"diretor": "Moisés Moreira", "voto": "pede vista", "ts": "1:25:09", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "26", "ts": "1:19:30",
+      "processo": "53500.025623/2019", "interessado": "TIM S.A.",
+      "assunto": "Recurso contra sanção de multa (R$ 1,2 milhão, DD 289/2021 da SCO) por descumprimento do art. 4º §6º da Resolução Conjunta Aneel/Anatel 4/2014; relatado em conjunto com o item 25",
+      "tema": ["compartilhamento de postes", "fiscalização e sanções", "recursos administrativos", "dosimetria de multa"],
+      "relator": "Artur Coimbra", "resultado": "pedido de vista (Moisés Moreira)",
+      "resumo_voto": "Mesmo voto do item 25: conhecer e dar parcial provimento, restabelecendo a multa calculada pela metodologia. Vista concedida a Moisés Moreira para os itens 25 e 26.",
+      "votos": [
+        {"diretor": "Artur Coimbra", "voto": "relator, conhece e dá parcial provimento (restabelece valor pela metodologia)", "ts": "1:20:00", "confianca": "media"},
+        {"diretor": "Moisés Moreira", "voto": "pede vista", "ts": "1:25:09", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "41", "ts": "1:25:39",
+      "processo": "53500.025517/2019", "interessado": "Telefônica Brasil S.A. (Vivo)",
+      "assunto": "Recurso contra sanção de multa de R$ 1,2 milhão (DD 277/2021 da SCO) por descumprimento do art. 4º §6º da Resolução Conjunta Aneel/Anatel 4/2014 (regularização de pontos de fixação em postes da Eletropaulo no prazo de um ano)",
+      "tema": ["compartilhamento de postes", "fiscalização e sanções", "recursos administrativos", "dosimetria de multa", "metodologia de multas / segurança jurídica"],
+      "relator": "Alexandre Freire", "resultado": "pedido de vista (Moisés Moreira)",
+      "resumo_voto": "Relator: conhece; rejeita nulidade (celeridade da instrução) e mantém a infração (prazo de um ano conta da notificação da distribuidora; risco à vida, acidentes com fios); infração grave, sem atenuantes, com antecedentes; mas por segurança jurídica e proteção da confiança legítima deve prevalecer a metodologia de multas por descumprimento de obrigações contratuais. Voto: parcial provimento reduzindo a multa de R$ 1,2 milhão para R$ 263.241,46 e determinar à SCO e à SPR, em 180 dias, proposta de resolução interna com metodologia específica. Moisés Moreira pediu vista. Ouvidor elogiou o voto.",
+      "votos": [
+        {"diretor": "Alexandre Freire", "voto": "relator, conhece e dá parcial provimento (multa para R$ 263.241,46) e determina metodologia em 180 dias", "ts": "2:21:03", "justificativa": "infração grave e mantida, mas mudança brusca de metodologia fere a segurança jurídica e a confiança legítima; Anatel deve observar suas regras institucionalizadas", "tom": "doutrinário", "confianca": "alta"},
+        {"diretor": "Moisés Moreira", "voto": "pede vista", "ts": "2:24:01", "justificativa": "tema de compartilhamento de postes em que a Anatel trabalha regulamento conjunto com a Aneel", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "15-17", "ts": "2:27:01",
+      "processo": "(itens 15, 16 e 17 da pauta; processos não identificados na legenda)", "interessado": "Itens relatados por Vicente Aquino no início da 923ª reunião (matéria de exclusividade, impacto no setor); com vista de Alexandre Freire",
+      "assunto": "Retomada de julgamento após vista de Alexandre Freire (voto de 45 páginas focado em exclusividade); Alexandre pondera ler o voto na mesa, Vicente Aquino (relator) pede mais tempo para preparar o debate, e fica para a próxima ordinária (ou extraordinária)",
+      "tema": ["exclusividade", "regulação normativa"],
+      "relator": "Vicente Aquino", "resultado": "sobrestado/adiado",
+      "resumo_voto": "Alexandre Freire entregou antes seu voto aos gabinetes, mas optou por não ler na sessão para dar tempo a Vicente Aquino, que pediu maturidade no debate; o item volta automaticamente por vista, na próxima ordinária (3 de agosto de 2023) ou em extraordinária. Vicente e Moisés já haviam votado na primeira sessão; podem rever.",
+      "votos": [
+        {"diretor": "Alexandre Freire", "voto": "voto-vista entregue aos gabinetes, sem leitura; deixa para próxima reunião", "ts": "2:29:13", "justificativa": "dar prazo ao relator para estudar o voto e permitir debate maduro", "confianca": "media"},
+        {"diretor": "Vicente Aquino", "voto": "relator; pede mais tempo e sessão dedicada, sem pressão de tempo", "ts": "2:28:00", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Vídeo é continuação da 923ª reunião; itens anteriores (incluindo os votos de Vicente Aquino e Moisés Moreira nos itens 15-17) não estão neste vídeo.",
+    "Presidente da sessão não nomeado na legenda: Baigorri inferido por mandatos.json (Presidente de 13/04/2022 a 04/11/2026); voto atribuído com confiança média.",
+    "Item 4 (RGC): legenda cita Emmanoel Campelo como relator original (mandato findo em 11/2022); Alexandre Freire é o sucessor da cadeira; nomes na legenda são incertos.",
+    "Itens 25 e 26: valores de multa na legenda ilegíveis (cerca de R$ 124 mil a R$ 206 mil); não registrados.",
+    "Itens 15, 16 e 17: números de processo e interessados não aparecem na legenda deste vídeo.",
+    "Minutos de quem só acompanha são aproximados; Artur Coimbra e Moisés Moreira saíram antes do fim.",
+    "Legenda automática pode errar nomes e números."
+  ]
+}

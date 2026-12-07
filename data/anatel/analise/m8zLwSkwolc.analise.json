@@ -1,0 +1,354 @@
+{
+ "meta": {
+  "video_id": "m8zLwSkwolc",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:34); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "921",
+  "data": "2023-04-13",
+  "formato": "videoconferência/híbrido",
+  "presidente_da_sessao": "Baigorri (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Artur Coimbra",
+   "Alexandre Freire"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Moisés Moreira saiu por volta de 3:00 (voo para o NAB Show em Las Vegas) e não participou dos itens seguintes (item 19 e vista 5).",
+   "Presentes também o Procurador-Geral Cássio Cavalcante, o Ouvidor Luciano Godoy e a secretária Letícia Seabra.",
+   "Retirados de pauta: itens 10, 18, 32, 34, 37, 22 e pedido de vista 4; item 19 retirado após sustentação oral; sustentações orais nos itens 12 e 19."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta",
+   "ts": "0:34:26",
+   "processo": "",
+   "interessado": "Conselho Diretor (informes dos conselheiros)",
+   "assunto": "Extrapauta: registros e informes. Artur Coimbra (assembleia da ARCTEL-CPLP em São Tomé, 30-31/03); Alexandre Freire (visita às unidades do RJ e ES, centro de monitoramento de satélites; palestra do CEATEL em 18/04 com o prof. Eduardo Jordão); Baigorri (Prêmio Anatel de Acessibilidade entregue à Claro; reforma da sede)",
+   "tema": [
+    "institucional",
+    "informe"
+   ],
+   "relator": "",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Moisés Moreira não tinha extrapauta; demais conselheiros fizeram registros institucionais sem votação.",
+   "votos": []
+  },
+  {
+   "id": "ata-920",
+   "ts": "0:42:02",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Aprovação da ata da 920ª reunião ordinária (09/03/2023)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Baigorri (presidente da sessão)",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Presidente consultou cada conselheiro; todos de acordo.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "de acordo",
+     "ts": "0:42:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "de acordo",
+     "ts": "0:42:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "de acordo",
+     "ts": "0:42:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "de acordo",
+     "ts": "0:42:33",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "propõe e aprova a ata",
+     "ts": "0:42:02",
+     "justificativa": "presidente propôs a aprovação",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "bloco",
+   "ts": "0:46:05",
+   "processo": "",
+   "interessado": "Diversos",
+   "assunto": "Itens aprovados em bloco sem leitura: pauta de Moisés Moreira (1 a 9 e 11), de Vicente Aquino (13 a 17, 20 e 21), de Artur Coimbra (23 a 31, 33 e 35) e de Alexandre Freire (36, 38 a 42), além dos pedidos de vista 2 e 3 (prorrogação de vista por 120 dias). Os itens 20 e 21 foram depois destacados por Vicente Aquino para registro",
+   "tema": [
+    "bloco",
+    "regulação normativa",
+    "fiscalização e sanções"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (secretaria anunciou como aprovados por unanimidade, em bloco)",
+   "resumo_voto": "Itens sem destaque aprovados sem leitura; lista de relatores conforme a pauta de cada conselheiro (legenda lida pela secretária, números sujeitos a erro).",
+   "votos": []
+  },
+  {
+   "id": "22",
+   "ts": "0:43:59",
+   "processo": "",
+   "interessado": "Claro S.A.",
+   "assunto": "Revisão de multa em torno de R$ 50 milhões aplicada à Claro: retirada de pauta pelo relator por indícios de discrepâncias no processo (possível fraude, clandestinidade ou evasão fiscal)",
+   "tema": [
+    "fiscalização e sanções",
+    "multa",
+    "recursos administrativos"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Moisés Moreira, no último momento, pediu retirada do item 22 após encontrar discrepâncias que indicariam necessidade de investigação mais aprofundada; presidente acolheu.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, pede retirada de pauta",
+     "ts": "0:44:27",
+     "justificativa": "evidências de discrepâncias no processo que podem indicar possível fraude, clandestinidade ou evasão fiscal; necessidade de aprofundar",
+     "tom": "cauteloso",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "0:48:53",
+   "processo": "53500.003230/2022 (número conforme legenda; dígitos finais incertos)",
+   "interessado": "TelComp (legenda: «até o compe») e associação de operadoras móveis virtuais (legenda: «abra atual»); recorrida: TIM S.A.",
+   "assunto": "Recurso administrativo contra o Despacho Decisório 185/2022 da Superintendência de Competição que homologou as ofertas de referência de MVNO (atacado, autorizada e credenciada) da TIM, remédio do acórdão 9/2022 (venda da Oi Móvel); pontos: preços, retail-minus, taxa de instalação, exclusividade e assinatura mensal por dispositivo M2M/IoT. Sustentação oral de Carlos Eduardo Faria Franco (TIM)",
+   "tema": [
+    "regulação normativa",
+    "competição / remédios da venda da Oi Móvel",
+    "MVNO / rede virtual (SMP)",
+    "IoT / M2M",
+    "recursos administrativos",
+    "tarifas / ofertas de referência de atacado"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado por maioria (vencidos parciais: Moisés Moreira quanto à exclusividade e ao prazo da vedação; Artur Coimbra quanto à vedação da assinatura mensal) - provimento parcial ao recurso da TelComp",
+   "resumo_voto": "Maioria: (1) afastar a exclusividade contratual nas ofertas de MVNO (Artur, Vicente, Alexandre, Baigorri); (2) proibir a cobrança de assinatura mensal por dispositivo M2M/IoT por 5 anos, contados da homologação de 27/09/2022 (Vicente, Alexandre, Baigorri); (3) SCP acompanhar a tendência do preço do GB e aprimorar o cálculo do retail-minus. Relator propunha 3 anos e manter exclusividade; Artur admitia a mensalidade. Taxa de instalação e demais pontos mantidos. Manifestação da associação recebida como direito de petição; petição extemporânea da TIM (estudo Divisia) não conhecida (voto do relator).",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator: provimento parcial; suprime assinatura mensal M2M por 3 anos, mantém exclusividade e demais termos",
+     "ts": "1:10:11",
+     "justificativa": "exclusividade seria razoável pelo trade-off entre competição e investimento em rede (acesso à melhor rede sem investir); sem comprovação robusta de custos de sinalização que justifique a mensalidade; mensalidade é barreira a entrantes; retail-minus conforme item 4.19.1 do ACC do CADE",
+     "tom": "técnico, ponderado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "diverge parcialmente: acompanha o relator, mas afasta a exclusividade e mantém a mensalidade",
+     "ts": "1:53:07",
+     "justificativa": "mensalidade é componente intrínseco do equilíbrio da oferta e comum no mercado; exclusividade viola a Resolução 550/2010 (arts. 7 e 34) e restringe a competição entre MVNOs",
+     "tom": "técnico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "diverge: afasta a exclusividade (com Artur) e veda a mensalidade por 5 anos desde 27/09/2022; determina acompanhamento do preço do GB e aprimoramento do retail-minus",
+     "ts": "2:06:38",
+     "justificativa": "remédios formam rede entrelaçada, devendo ser efetivos; exclusividade contraria ACC item 4.18.2, Res. 550/2010 e Acórdão 213/2022; atitudes protelatórias das adquirentes; cogitou abertura de PADO contra a TIM",
+     "tom": "firme, duro com a TIM",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator, com as divergências de Artur (exclusividade) e Vicente (5 anos, marco 27/09/2022)",
+     "ts": "2:52:57",
+     "justificativa": "máxima eficácia dos remédios concorrenciais; sem exclusividade as entrantes alocam melhor investimentos; prazo maior consolida entrantes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha a divergência de Artur (exclusividade) e a de Vicente (prazo de 5 anos), incluindo as determinações à SCP",
+     "ts": "2:57:38",
+     "justificativa": "resumiu a posição de cada conselheiro e proclamou: conhece e dá provimento parcial ao recurso, afastando exclusividade e assinatura mensal por 5 anos",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "ts": "3:01:43",
+   "processo": "",
+   "interessado": "Neco (legenda; empresa que renunciou às faixas do leilão 5G)",
+   "assunto": "Recurso administrativo da empresa pedindo dispensa de aportes para conexão de escolas após renúncia às faixas do leilão 5G; execução das garantias (R$ 53 milhões) mantida para o GAPE. Item aprovado em bloco e destacado por Vicente Aquino para registro; PADO em curso para apurar a conduta",
+   "tema": [
+    "outorga / leilão 5G",
+    "recursos administrativos",
+    "conexão de escolas (GAPE)",
+    "fiscalização e sanções"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada (negado provimento; anunciado como unanimidade em bloco)",
+   "resumo_voto": "Negado provimento; garantias de R$ 53 milhões permanecem destinadas à conectividade de escolas. Vicente alertou para desistências que ameaçam a higidez dos leilões e para apurar se a empresa agiu como «mula» de interesses comerciais.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, nega provimento",
+     "ts": "3:01:43",
+     "justificativa": "desistências colocam em risco a integridade dos leilões; garantias devem financiar conexão de escolas",
+     "tom": "firme",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "ts": "3:07:44",
+   "processo": "",
+   "interessado": "TIM S.A.",
+   "assunto": "Multa de R$ 513.717,04 por descumprimento da cláusula 10.7 do TAC (metas de qualidade do SMP por três meses consecutivos); pedido de arquivamento negado. Item aprovado em bloco e destacado por Vicente (menciona também o item 42 de Alexandre Freire e outro processo sobre TAC)",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC (termo de ajustamento de conduta)",
+    "qualidade do SMP",
+    "multa"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada (anunciado como unanimidade em bloco)",
+   "resumo_voto": "Multa pequena aplicada; Vicente conclamou o colegiado a endurecer o entendimento sobre descumprimento de TAC, citando multa anterior de R$ 121.287,90 (relator Emmanoel Campelo) e outro processo em apuração.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aplica multa",
+     "ts": "3:07:44",
+     "justificativa": "descumprimento de TAC é afronta ao acordo e desrespeito à sociedade; atingiria usuários mais vulneráveis",
+     "tom": "indignado, firme",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "ts": "3:17:39",
+   "processo": "53500.017415/2014 (conforme legenda)",
+   "interessado": "Norpel Indústria Nordestina de Produtos Elétricos Ltda. (Cabedelo/PB)",
+   "assunto": "Recurso contra despacho da SAF sobre lançamento da contribuição ao FISTEL/FUST (legenda: «first/fusca») do exercício 2009 (ICMS na base de cálculo; receitas de SVA). Sustentação oral de Rodrigo Azevedo Greco. Retirado de pauta pelo relator após a sustentação, para reexame na próxima sessão",
+   "tema": [
+    "recursos administrativos",
+    "contribuição FISTEL/FUST",
+    "SCM / SVA"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "sobrestado/adiado (retirado de pauta após sustentação oral; volta na próxima reunião)",
+   "resumo_voto": "Vicente pediu retirada por considerar os argumentos da sustentação muito fortes e possivelmente mudar seu entendimento; presidente concordou, com base no art. 26, §4 do regimento (legenda).",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, pede retirada de pauta",
+     "ts": "3:34:10",
+     "justificativa": "argumentos da sustentação oral (ICMS dedutível; receita de SVA fora do FISTEL) podem alterar seu convencimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concorda com a retirada de pauta",
+     "ts": "3:35:39",
+     "justificativa": "sustentação foi poderosa; abriu o voto para reler",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista-5",
+   "ts": "3:36:10",
+   "processo": "53524.000725/2020 (conforme legenda)",
+   "interessado": "Central TV a Televisão por Assinatura e Radiodifusão Ltda.",
+   "assunto": "Pedido de reconsideração contra o Acórdão 226/2022 (que indeferira adaptação da outorga de TVA para SeAC); voto-vista de Alexandre Freire (vista pedida por Moisés Moreira na 916ª, pautado na 920ª)",
+   "tema": [
+    "outorga / adaptação TVA para SeAC",
+    "TV por assinatura",
+    "recursos administrativos"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada (provido o pedido de reconsideração; adapta a outorga e anula o Despacho 97/2021)",
+   "resumo_voto": "Adaptação é ato vinculado e de competência privativa do Conselho Diretor; despacho 97/2021 nulo por vício de competência, não convalidável; dá provimento à reconsideração e adapta a outorga TVA para SeAC.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, dá provimento ao pedido de reconsideração",
+     "ts": "3:36:30",
+     "justificativa": "adaptação vinculada; requisitos atendidos; competência do Conselho",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "3:37:32",
+     "justificativa": "ato vinculado (LGT art. 131 §1), competência privativa (RI art. 113), art. 11 da Lei 9.784 impede convalidação; Lei 14.453/2022 reforça a adaptação; divergiu de Moisés quanto à exigência de radiofrequência vigente/plano",
+     "tom": "didático",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o voto-vista de Alexandre e o relator",
+     "ts": "4:03:14",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator; proclama: conhece e dá provimento, adapta a outorga e anula o despacho 97/2021",
+     "ts": "4:05:09",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "10",
+   "relator": "Moisés Moreira"
+  },
+  {
+   "id": "18",
+   "relator": "Vicente Aquino"
+  },
+  {
+   "id": "32",
+   "relator": "Artur Coimbra"
+  },
+  {
+   "id": "34",
+   "relator": "Artur Coimbra"
+  },
+  {
+   "id": "37",
+   "relator": "Alexandre Freire"
+  },
+  {
+   "id": "vista-4",
+   "observacao": "pedido de vista 4 retirado de pauta"
+  },
+  {
+   "id": "22",
+   "relator": "Moisés Moreira",
+   "observacao": "retirado em plenário (Claro, multa ~R$ 50 mi)"
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: atribuído a Baigorri (Diretor-Presidente desde 13/04/2022 segundo mandatos.json) com confiança media; fala identificada pelas referências a «Presidente Carlos».",
+  "Os votos de Artur, Vicente e Alexandre nos itens do bloco não constam (aprovados sem leitura); itens 20 e 21 só com o relator.",
+  "Legenda automática erra nomes de associações (TelComp = «até o compe»; «abra atual» pode ser Abramvno), números de processos e valores; conferir no vídeo.",
+  "ts de Artur Coimbra e Baigorri no vista-5 e dos votos na ata são aproximados.",
+  "A legenda do cabeçalho lista Daniel Albuquerque e Vinícius Caram como falantes, mas não votaram; Albuquerque aparece só citado como superintendente da SAF.",
+  "Não foram transcritos os números exatos de itens 1 a 42 e seus assuntos, pois aprovados em bloco sem leitura."
+ ]
+}

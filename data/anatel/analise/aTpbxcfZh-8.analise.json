@@ -1,0 +1,266 @@
+{
+ "meta": {
+  "video_id": "aTpbxcfZh-8",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "935",
+  "data": "2024-08-08",
+  "formato": "presencial/transmitida",
+  "presidente_da_sessao": "Carlos Baigorri (Presidente)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Vicente Aquino",
+   "Artur Coimbra",
+   "Cristiana Camarate"
+  ],
+  "ausentes": [
+   "Alexandre Freire (atestado médico)"
+  ],
+  "observacoes": [
+   "Votações das matérias em bloco sem leitura; manifestações sobre obrigação de fazer da Claro no RS (Vicente), cell broadcast / Defesa Civil Alerta (Cristiana) e combate à pirataria (Artur).",
+   "Reunião sem item extrapauta.",
+   "Encerramento anuncia próxima reunião ordinária em 19/09/2024 (data possivelmente alterada)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco",
+   "ts": "0:04:30",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens aprovados por unanimidade sem leitura: pauta de Vicente Aquino (itens 1, 3, 4, 6, 7 e 8), de Artur Coimbra (itens 10 a 18 e 22) e de Cristiana Camarate (itens 47 a 52 e 54 a 57); inclui multas por comercialização de produtos não certificados (itens 12, 51 e 52, citados por Artur Coimbra)",
+   "tema": [
+    "bloco de itens",
+    "fiscalização e sanções",
+    "produtos não homologados / pirataria"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Itens anunciados pela secretária do Conselho como aprovados por unanimidade; sem leitura de votos.",
+   "votos": []
+  },
+  {
+   "id": "5",
+   "ts": "0:26:57",
+   "processo": "53500.031721/2022",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso contra despacho decisório da Superintendência de Controle de Obrigações (SCO) que aplicou multa por descumprimento do Regulamento do SMP e do Regulamento dos Serviços de Telecomunicações: atraso no cumprimento de ordem judicial de quebra de sigilo telefônico (Vara de Cajazeiras/PB, ação penal por homicídio qualificado)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa, PADO)",
+    "SMP",
+    "quebra de sigilo / ordem judicial",
+    "RASA (gradação da infração)"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por maioria (vencido: Vicente Aquino, relator, quanto à gradação da infração)",
+   "resumo_voto": "Relator conhece e nega provimento, exclui de ofício o agravante de reincidência, aplica atenuante de 50% e reduz a multa, mantendo a infração como grave (risco à vida, art. 9 §3 III do RASA). Artur Coimbra diverge só na gradação: infração leve, multa mantida com valor menor; Cristiana e o Presidente acompanham a divergência. Provimento parcial nos termos do relator com a divergência de Artur Coimbra.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, conhece e nega provimento; mantém infração grave (vencido na gradação)",
+     "ts": "0:34:00",
+     "confianca": "alta",
+     "justificativa": "descumprir ordem judicial em caso de homicídio é grave (risco à vida); exclui reincidência específica, aplica atenuante de 50%; sugere rigor maior no regulamento de sanções"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "diverge: gradação leve, provimento parcial",
+     "ts": "0:44:32",
+     "confianca": "alta",
+     "justificativa": "norma não prevê descumprimento de ordem judicial como grave; não houve risco à vida identificado nem embaraço à fiscalização da agência; multa mantida, com valor menor; discussão para a revisão do RASA"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha a divergência de Artur Coimbra",
+     "ts": "0:52:59",
+     "confianca": "alta",
+     "justificativa": "concorda sob prisma jurídico: o RASA não prevê expressamente o descumprimento de ordem judicial como grave; pretende propor reflexões na revisão do regulamento"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha a divergência de Artur Coimbra",
+     "ts": "0:54:30",
+     "confianca": "media",
+     "justificativa": "partilha a indignação, mas o RASA hoje não prevê a hipótese; prefere concluir o processo e incluir o agravante na revisão do RASA"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "ts": "0:55:32",
+   "processo": "53500.033433/2024",
+   "interessado": "Telefônica Brasil S.A., Claro S.A. e Oi S.A. (em recuperação judicial)",
+   "assunto": "Pedidos de reconsideração contra o Acórdão 141/2024 que indeferiu a suspensão da campanha de divulgação em rádio e TV das metas de universalização do STFC em regime público",
+   "tema": [
+    "recursos administrativos",
+    "STFC / concessão",
+    "universalização",
+    "campanha de divulgação",
+    "adaptação das concessões",
+    "tratamento sigiloso"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "aprovado por maioria (vencido: Vicente Aquino)",
+   "resumo_voto": "Relator dá provimento parcial: prorroga a campanha do segundo semestre de 2024 para janeiro de 2025, manda as áreas avaliarem o calendário de 2025 e indefere sigilo da peça da Oi. Vicente Aquino diverge (nega provimento, mantendo campanha) mas acompanha o indeferimento do sigilo. Promulgação corrigida pelo Presidente: conhece e dá provimento parcial.",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "relator, provimento parcial",
+     "ts": "0:55:32",
+     "confianca": "alta",
+     "justificativa": "adaptação das concessões avança (acordos com Telefônica e Oi); prorrogação é medida excepcional prevista no regulamento e evita frustrar expectativas do consumidor"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "diverge: nega provimento aos pedidos; acompanha indeferimento do sigilo",
+     "ts": "1:03:00",
+     "confianca": "alta",
+     "justificativa": "mantém os motivos do acórdão original; divulgação só em sites não alcança localidades sem internet; suspender retira direito de hipossuficientes"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator",
+     "ts": "1:07:00",
+     "confianca": "alta",
+     "justificativa": "solução pontual e ponderada, permitida pelo regulamento, sem afastar regras nem prejudicar consumidores; antecipa problemas de 2025"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "1:09:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "ts": "1:12:35",
+   "processo": "53500.033571/2022",
+   "interessado": "Anatel (SPR)",
+   "assunto": "Proposta de reavaliação de regras relacionadas à exploração do STFC em regime público (item 4 da Agenda Regulatória 2023-2024; CP 5/2024), com minuta de resolução, alinhamento da área local às áreas de numeração e dever de meios adicionais de divulgação das metas em localidades sem internet",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, agenda regulatória, AIR)",
+    "STFC / concessão",
+    "universalização",
+    "tarifas (reajuste pelo IST)",
+    "área local"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Relator acolhe a posição da área técnica, mantém a área de prestação e acrescenta parágrafo ao art. 12 do regulamento de obrigações de comercialização exigindo meios adicionais de divulgação onde não há internet. Aprovada a proposta nos termos da análise do relator.",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "relator, aprova",
+     "ts": "1:12:35",
+     "confianca": "alta",
+     "justificativa": "regras aplicáveis aos novos contratos pós-2026; área local reduz de 4206 para 67; divulgação por meios adicionais onde não há internet"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:27:00",
+     "confianca": "alta",
+     "justificativa": "transição suave para a nova realidade a partir de 2026"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator",
+     "ts": "1:28:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "1:29:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "21 e 24",
+   "ts": "1:29:30",
+   "processo": "53500.029497/2014; 53500.027740/2024",
+   "interessado": "EAD (Entidade Administradora da Digitalização), GIRED, Edital 2/2014 (700 MHz)",
+   "assunto": "Ateste parcial e definitivo de obrigações da EAD no edital de 700 MHz e dos projetos adicionais (backbone de fibra na Amazônia e digitalização de retransmissoras), e aprovação de seis projetos adicionais com saldo remanescente: SMP em localidades não atendidas (até R$ 250 mi), manutenção do Digitaliza Brasil (até R$ 45 mi), evolução do SBTVD (até R$ 87 mi), TV 3.0 para TVs públicas (até R$ 10 mi), estações experimentais (até R$ 2 mi) e Brasil Digital (até R$ 105 mi); apensamento do processo 027740/2024 ao 029497/2014",
+   "tema": [
+    "faixa de 700 MHz / edital 2/2014",
+    "EAD / GIRED",
+    "TV digital / TV 3.0",
+    "radiodifusão pública",
+    "cobertura móvel em localidades não atendidas",
+    "outorga e obrigações de edital"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Relator propõe apensar os processos, atestar as obrigações e aprovar os seis projetos adicionais com ajustes (estações 4G preparadas para evolução ao 5G). Vicente, Cristiana e o Presidente acompanham integralmente.",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "relator, aprova",
+     "ts": "1:29:30",
+     "confianca": "alta",
+     "justificativa": "EAD cumpriu obrigações; saldo remanescente estimado em R$ 500 mi destinado a seis projetos aderentes às políticas públicas"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:55:08",
+     "confianca": "alta",
+     "justificativa": "projetos em linha com conectividade e radiodifusão moderna"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:57:00",
+     "confianca": "alta",
+     "justificativa": "registra homenagem a Moisés Moreira; saúda ajuste para 4G com transição ao 5G"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "1:58:38",
+     "confianca": "media",
+     "justificativa": "saúda a equipe da SOR, GIRED e EAD"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2 (?)",
+   "motivo": "retirada de pauta no gabinete de Vicente Aquino (numeração incerta na legenda)"
+  },
+  {
+   "id": "10",
+   "motivo": "retirada de pauta no gabinete de Artur Coimbra (numeração incerta; a legenda também lista o 10 a 18 como aprovados)"
+  },
+  {
+   "id": "23",
+   "motivo": "retirada de pauta (destaque do gabinete de Vicente Aquino)"
+  },
+  {
+   "id": "25 a 46",
+   "motivo": "retirados de pauta (gabinete de Alexandre Freire, ausente)"
+  },
+  {
+   "id": "53",
+   "motivo": "retirado de pauta (gabinete de Cristiana Camarate)"
+  },
+  {
+   "id": "pedidos de vista 1 a 3",
+   "motivo": "retirados (pauta de Alexandre Freire)"
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: atribuído a Carlos Baigorri (Diretor-Presidente em 08/2024, conforme config/mandatos); confianca media.",
+  "Numeração do destaque do item 5 (processo Claro) e das retiradas é inferida da legenda, que está confusa.",
+  "Valores de multa ilegíveis/errados na legenda e por isso omitidos.",
+  "Timestamps de Cristiana, Baigorri e Vicente (item 19 e 20) são aproximados.",
+  "Destaque inicial de Vicente sobre obrigação de fazer da Claro (RS) é manifestação, não item deliberado.",
+  "Número do processo do item 5 pode estar impreciso (53500.031721/2022 conforme legenda)."
+ ]
+}

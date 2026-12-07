@@ -1,0 +1,462 @@
+{
+ "meta": {
+  "video_id": "kXj4iOXHYLQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "926",
+  "data": "2023-10-26",
+  "formato": "presencial (reunião ordinária do Conselho Diretor, transmitida)",
+  "presidente_da_sessao": "Carlos Baigorri (Presidente do Conselho Diretor)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Artur Coimbra",
+   "Alexandre Freire"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Última sessão de Moisés Moreira (decano, deixa o cargo); despedida e agradecimentos ao final.",
+   "Extrapauta invertida para o fim da sessão.",
+   "Suspensão de 30 min entre 0:58 e 1:27.",
+   "Itens com mérito lido: 1 (vista Freire), 14 (vista Vicente), 16, 31, processo Winit/Telefônica (em vista), 32 e RGC (em vista); demais itens da pauta (3A a 54) em bloco, sem leitura, ou retirados.",
+   "Pauta destacou itens de Moisés (1, 14, 16), Vicente (31, 32) e processos em vista (Winit, RGC)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco",
+   "ts": "0:12:07",
+   "processo": "vários (itens 3A, 13, 15, 17A a 30, 34 a 41, 43 a 47, 49 a 54 da pauta)",
+   "interessado": "diversos",
+   "assunto": "Itens da pauta aprovados em bloco, sem leitura (anunciados pela secretária do Conselho Diretor como aprovados por unanimidade)",
+   "tema": [
+    "bloco sem destaque",
+    "institucional"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (bloco; a secretaria anuncia aprovação por unanimidade)",
+   "resumo_voto": "Após os destaques, a secretária lista os itens aprovados por unanimidade das pautas de Moisés Moreira (3A, 13, 15), Vicente Aquino (17A a 30), Artur Coimbra (34 a 41) e Alexandre Freire (43 a 47 e 49 a 54). Sem votos individuais; mérito dos itens não consta na legenda.",
+   "votos": []
+  },
+  {
+   "id": "51",
+   "ts": "0:13:30",
+   "processo": "não identificado",
+   "interessado": "pessoa física (circulação de produto não homologado)",
+   "assunto": "Primeiro caso de sanção a pessoa física por circulação de produtos não homologados pela Anatel (combate à pirataria); aprovado no bloco, com fala do relator",
+   "tema": [
+    "fiscalização e sanções",
+    "produtos não homologados / pirataria",
+    "homologação"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado sem divergência registrada (aprovado no bloco; relator fez fala de registro)",
+   "resumo_voto": "Freire registra que é o primeiro caso de sanção a pessoa física por produto não homologado, liga o tema ao combate à pirataria, contrabando e descaminho, e homenageia Moisés Moreira, que foi o principal responsável pelas rotinas de combate à pirataria (processo apresentado na última sessão dele). Baigorri diz que Artur Coimbra deve assumir a liderança do tema.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, aprovado em bloco",
+     "ts": "0:14:00",
+     "justificativa": "destaca o primeiro caso de sanção a pessoa física por produto não homologado e o legado de Moisés Moreira no combate à pirataria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "0:18:55",
+   "processo": "53500.004601/2023 (legenda: 55006 4601 2023; número parcial)",
+   "interessado": "Claro S.A. e TIM S.A. (pedidos de teste); SOR e SPR (área técnica)",
+   "assunto": "Proposta de projeto piloto de ambiente regulatório experimental (sandbox regulatório) para uso temporário de radiofrequências por sistemas satelitais em aplicações direct-to-device, por prazo superior ao do regulamento de UTE (Res. 635)",
+   "tema": [
+    "sandbox regulatório",
+    "satélite direct-to-device",
+    "autorização de uso temporário de radiofrequências (UTE)",
+    "regulação normativa",
+    "espectro"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "pedido de vista (Alexandre Freire)",
+   "resumo_voto": "Relator vota por não aprovar o sandbox: discorda de haver barreira regulatória, pois o RUE (Res. 671/2016) permite RF para fins científicos e experimentais sem prévia atribuição, e os testes podem ser feitos por SEFICE; teme flexibilizar a UTE de forma casuística e prejudicar a estabilidade regulatória; propõe que a SOR avalie e conceda SEFICE. Freire pede vista por ter sob sua relatoria processos sobre sandbox (simplificação regulatória e repetidores em prefeituras) e por webinar do CEAD em 14/11/2023. Vista concedida.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, vota por não aprovar o sandbox (autorização via SEFICE)",
+     "ts": "0:31:16",
+     "justificativa": "a barreira regulatória apontada pela área técnica não existe (RUE permite uso experimental); flexibilizar UTE em sandbox cria precedente casuístico e afeta segurança jurídica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "pede vista",
+     "ts": "0:33:39",
+     "justificativa": "tem dois processos de sandbox na sua relatoria e quer meditar sobre as preocupações de Moisés; webinar do CEAD em 14/11/2023",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "0:35:25",
+   "processo": "53500.031.5319/2022 (legenda: 53500 31 5319 2022; número parcial)",
+   "interessado": "Telefônica Brasil S.A., TIM S.A. e Cosan RJ Infraestrutura e Redes de Telecomunicações S.A. (ex-SPE da Oi Móvel)",
+   "assunto": "Análise do quarto aditivo ao contrato de exploração industrial tipo RAN sharing (cessão recíproca onerosa de meios de rede para o SMP na faixa de 2,5 GHz), para retomar a vigência do contrato tripartite com a saída da Oi Móvel",
+   "tema": [
+    "compartilhamento de infraestrutura",
+    "RAN sharing / exploração industrial",
+    "anuência prévia",
+    "análise concorrencial",
+    "SMP"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator propõe conceder anuência prévia ao quarto aditivo (RST art. 62; RUE arts. 14 e 41), sem óbices concorrenciais (sem alteração na categorização de municípios, sem risco relevante de conluio, sem redução de incentivos a competir) e comunicar a SCO. Vicente pede vista; concedida. Segue suspensão da sessão por 30 minutos.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, concede anuência prévia",
+     "ts": "0:36:00",
+     "justificativa": "contrato já aprovado em 2015 (Acórdão 555); aditivo ajusta anexos após saída da Oi Móvel; ausência de impactos anticoncorrenciais e interesse público na continuidade do SMP",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "0:58:08",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "1:27:00",
+   "processo": "53500.012170/2019 (legenda: 53500 012 170 2019)",
+   "interessado": "Anatel (SPR; Oi S.A. apresentou petição extemporânea; operadores de radioenlaces e segurança pública)",
+   "assunto": "Aprovação final da regulamentação da faixa de 4800 a 4990 MHz (item 18 da agenda regulatória 2023/2024): destina 4830 a 4950 MHz ao SMP/SCM/STFC/SLP em IMT (5G), revoga destinação de 4910 a 4950 MHz ao PPDR e altera o Regulamento de Condições de Uso de Faixas (Res. 757/2022)",
+   "tema": [
+    "espectro 4,9 GHz / 5G (IMT)",
+    "regulação normativa (resolução)",
+    "destinação de radiofrequências",
+    "radioenlaces ponto a ponto",
+    "satélite FSS (convivência)"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Relator mantém 40 MHz para PPDR, banda de guarda de 30 MHz em relação ao FSS e três dos cinco canais ponto a ponto, liberando 120 MHz para o 5G; rejeita pleito de ressarcimento de radioenlaces (secundários) e petição da Oi; determina à SPR notificar a Senasp e entidades, e à SOR elaborar requisitos de convivência com FSS (4500 a 4800 MHz). Demais votam com o relator.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova a resolução",
+     "ts": "1:44:00",
+     "justificativa": "meio-termo que minimiza impactos para PPDR, ponto a ponto e FSS e ainda libera 120 MHz de banda média para 5G; prazo de desocupação até 7/9/2028 é razoável",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator sem reservas",
+     "ts": "1:42:30",
+     "justificativa": "elogia a obtenção de dados atualizados pelo relator e o equilíbrio entre os serviços",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:45:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator",
+     "ts": "1:45:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (aprova)",
+     "ts": "1:46:10",
+     "justificativa": "passa à promulgação acompanhando integralmente o voto do relator",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "31",
+   "ts": "1:46:45",
+   "processo": "53500.005561/2020 (legenda: 53500 0556 115/2020; número incerto)",
+   "interessado": "Anatel (SCP, SPR); operadoras com PMS",
+   "assunto": "Proposta de reavaliação do Plano Geral de Metas de Competição (PGMC): submissão a consulta pública por 60 dias da minuta de resolução e atos, com audiência pública híbrida em Brasília",
+   "tema": [
+    "PGMC / competição",
+    "regulação normativa (consulta pública)",
+    "mercados relevantes",
+    "poder de mercado significativo (PMS)",
+    "MVNO / roaming",
+    "exploração industrial de radiofrequências (EIR)",
+    "ETC / PPP (prestadoras de pequeno porte)"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por maioria (vencido parcialmente: Artur Coimbra, quanto à vedação de mensalidade por dispositivo M2M/IoT)",
+   "resumo_voto": "Relator mantém a metodologia e propõe novos mercados relevantes (exploração industrial de radiofrequências e operação virtual do SMP), inclui caixas de passagem no mercado de dutos, descarta interconexão de dados como mercado relevante, impede até 31/12/2030 acordos de EIR/RAN sharing entre grupos com PMS nas faixas de 2,3 e 3,5 GHz em cidades até 100 mil habitantes e veda mensalidade por dispositivo M2M/IoT; determina estudos à SPR. Artur acompanha exceto o par. 4 do art. 86 e o par. 6 do art. 98 (vedação de mensalidade M2M/IoT). Baigorri promulga submetendo à consulta pública por 60 dias nos termos da análise do relator.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, submete à consulta pública por 60 dias",
+     "ts": "1:47:40",
+     "justificativa": "atualização quadrienal dos mercados relevantes; novos remédios para desconcentrar o SMP e ampliar acesso a espectro e redes móveis",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:13:24",
+     "justificativa": "PGMC inaugurou paradigma de regulação pró-competição; novos mercados reduzem barreiras de acesso ao espectro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o relator, com exceção (diverge parcialmente)",
+     "ts": "2:16:30",
+     "justificativa": "vedação geral de mensalidade por dispositivo M2M/IoT seria precipitada antes dos estudos já determinados (item c.7 do Acórdão 9/2022); propõe excluir par. 4 do art. 86 e par. 6 do art. 98",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha integralmente o relator (com as vênias ao conselheiro Artur Coimbra)",
+     "ts": "2:19:16",
+     "justificativa": "PGMC é intervenção indutora de competição; aponta desconcentração da banda larga fixa e aderência ao SMP",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:22:30",
+     "justificativa": "relevância do PGMC para a competição; destaca PPP como alavanca de concorrência",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "vista-Winit",
+   "ts": "2:25:14",
+   "processo": "53500.033019/2022 (legenda: 53500 33019 2002; número incerto)",
+   "interessado": "Winit (2 Telecom Ltda.) e Telefônica Brasil S.A.",
+   "assunto": "Pedido de anuência prévia para contrato de exploração industrial de radiofrequências (EIR) e contrato de cessão onerosa de meios de rede (RAN sharing) entre Winit e Telefônica (faixa de 700 MHz do 5G); processo em vista (vista de Vicente Aquino na RE 24); inversão de pauta",
+   "tema": [
+    "exploração industrial de radiofrequências",
+    "RAN sharing",
+    "anuência prévia",
+    "chamamento público a PPPs",
+    "roaming",
+    "rede neutra (Winit)",
+    "5G"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado por maioria (vencidos: Alexandre Freire, relator, e Artur Coimbra, na versão do relator com as contribuições de Artur; prevalece o voto de Moisés Moreira)",
+   "resumo_voto": "Vicente (vista) acompanha o relator com os acréscimos de Moisés (voto 10/2023): chamamento público da Winit, hom (roaming) na mesma área de registro, vedação à Telefônica de acordos de RAN sharing com outras PMS nas faixas de 2,3 e 3,5 GHz em cidades até 100 mil habitantes até 31/12/2030; conhece e indefere petições extemporâneas da Telefônica. Artur propõe alterações (chamamento nacional com bloco único para municípios do acordo; excluir fixação de valores de roaming; clareza de preços). Freire incorpora as contribuições de Artur; Moisés mantém seu voto; Vicente mantém acompanhar Moisés; Baigorri desempata acompanhando Moisés. Promulgação: anuência nos termos do voto do relator com os acréscimos do conselheiro Moisés Moreira.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, defere anuência com condicionantes; incorpora as contribuições de Artur Coimbra (vencido)",
+     "ts": "2:44:47",
+     "justificativa": "relator abriu caminho à consensualidade; incorporou propostas de Artur",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "mantém seu voto (voto 10/2023), com ajustes ao relator; voto vencedor",
+     "ts": "2:45:00",
+     "justificativa": "harmonizar a decisão com a ordem econômica e as PPPs: chamamento público da Winit, hom em área de registro e vedação a acordos da Telefônica com PMS até 2030",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha o relator com os acréscimos de Moisés Moreira; conhece e indefere as petições da Telefônica",
+     "ts": "2:26:00",
+     "justificativa": "processo maturado, evoluiu de inviável para anuência com condicionantes; elogia a consensualidade e o voto de Moisés quanto às PPPs",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o relator com alterações (chamamento em bloco único, excluir fixação de valores de roaming, clareza de preços)",
+     "ts": "2:32:30",
+     "justificativa": "chamamento deve abranger todos os municípios, com bloco único para os do acordo nas mesmas condições da Telefônica; evitar interferência excessiva no modelo de negócios da Winit",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "desempata: acompanha Moisés Moreira (anuência com os acréscimos de Moisés)",
+     "ts": "2:45:23",
+     "justificativa": "proclama anuência prévia nos termos do voto do relator com os acréscimos efetuados por Moisés Moreira",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "32",
+   "ts": "2:46:16",
+   "processo": "53500.002178/2019 (legenda: 53500 02178 2019)",
+   "interessado": "Anatel (SOR, SPR)",
+   "assunto": "Proposta de revisão do Regulamento de Uso do Espectro de Radiofrequências (RUE, Res. 671/2016) e da regulamentação de eficiência de uso do espectro: submissão a consulta pública por 60 dias, com duas audiências públicas híbridas (Brasília e Fortaleza)",
+   "tema": [
+    "RUE / espectro",
+    "regulação normativa (consulta pública)",
+    "mercado secundário de espectro",
+    "uso em caráter secundário",
+    "preço público de radiofrequências (PPDUR)",
+    "Lei 13.879/2019"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Incorpora ao novo RUE o regulamento de eficiência (Res. 548/2010) e o de preço público (Res. 695/2018); transferência de titularidade de autorização de RF; uso secundário com prazo mínimo de 60 meses (antes 6); autorização precária em circunstâncias especiais; feriado regulatório para faixas de leilão com compromissos; conversão do que exceder o PPDUR em compromissos. Todos acompanham.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, submete à consulta pública por 60 dias e duas audiências",
+     "ts": "2:47:00",
+     "justificativa": "compatibiliza o RUE com a Lei 13.879/2019 e o Decreto 10.402/2020; amplia acesso de PPPs ao espectro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:09:48",
+     "justificativa": "RUE é o regulamento mais importante para a gestão do espectro; consulta pública abre mercado secundário",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:11:30",
+     "justificativa": "destaca uso eficiente, precificação das prorrogações e audiências híbridas",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha na íntegra o relator",
+     "ts": "3:14:10",
+     "justificativa": "atualização por Lei 13.879/2019, Decreto 10.402/2020 e consolidação de decretos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:18:15",
+     "justificativa": "ponto de atenção: equilíbrio entre direito do detentor primário e uso secundário eficiente do espectro",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "vista-RGC",
+   "ts": "3:23:57",
+   "processo": "53500.061949/2017 (legenda: 53500 061 949 201; número parcial)",
+   "interessado": "Anatel (SRC); consumidores; prestadoras de telecomunicações",
+   "assunto": "Revisão do Regulamento Geral de Direitos do Consumidor de Serviços de Telecomunicações (RGC); relator original Emmanoel Campelo (ex-conselheiro); vista de Vicente Aquino na RO 916",
+   "tema": [
+    "direitos do consumidor",
+    "RGC / regulação normativa",
+    "atendimento presencial e horário de atendimento",
+    "migração automática de ofertas",
+    "assimetria para PPPs",
+    "régua de suspensão por inadimplência",
+    "dark patterns / ESG / obsolescência programada"
+   ],
+   "relator": "Emmanoel Campelo (relator original, já fora do Conselho; não presente)",
+   "resultado": "aprovado por maioria (vencidos por quesito: Moisés Moreira, Artur Coimbra e Baigorri, conforme o ponto)",
+   "resumo_voto": "Voto-vista de Vicente acompanha parcialmente o relator: atendimento humano de 6h às 22h, lojas físicas obrigatórias (simplificadas, por acessos), migração automática para oferta de valor igual ou menor, manter regras atuais para PPPs, prazos de recolhimento de equipamentos, vedação de dark patterns, orientação sobre descarte, GT de índice ESG e estudos (franquia na publicidade, obsolescência programada). Resultado por quesito: horário 6h-22h prevaleceu (Vicente, Artur, Baigorri); lojas facultativas (relator) prevaleceu contra o vistor, com Moisés, Artur e Baigorri; migração e PPPs e prazo de equipamento: prevaleceu o vistor; régua de suspensão: prevaleceu o relator (Vicente), vencidos Artur e Baigorri; temas novos aprovados com o vistor, com Moisés contra a determinação sobre franquia e o representante comercial. Freire, por suceder Campelo, absteve-se de parte do exame e acompanhou o vistor nos quesitos novos.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha parcialmente o relator; propõe horário 6h-22h, lojas obrigatórias, migração e novos temas",
+     "ts": "3:24:28",
+     "justificativa": "redução de custos sem prejudicar os mais vulneráveis (60+ e baixo letramento digital); 23,5 por cento usaram atendimento presencial em 2022; direito à informação e combate a dark patterns",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator (Campelo) nos pontos de divergência; acompanha o vistor nos temas novos, exceto franquia e representante comercial; vencido em horário, lojas parcialmente e migração, PPPs e equipamentos",
+     "ts": "4:27:37",
+     "justificativa": "lojas obrigatórias e corte de 5.000 acessos para PPPs são custosos e pouco efetivos; lojas facultativas que atendam toda demanda são melhores; PPP evita corte por número de acessos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o relator com as alterações do vistor, exceto atendimento presencial e régua de suspensão (diverge; vencido nestes pontos)",
+     "ts": "4:34:37",
+     "justificativa": "dados mostram que a regularização ocorre nos primeiros 45 dias, então suspensão de 30 dias; presencial é oneroso; propõe artigo 76 sobre protesto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o vistor nos quesitos novos; absteve-se de parte do exame por suceder o relator",
+     "ts": "4:51:31",
+     "justificativa": "elogia relator e vistor, reforça atendimento presencial e a agenda ESG",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "decide pela maioria nos quesitos; acompanha o vistor em horário, migração, PPPs e equipamentos; vota com Artur na régua de suspensão (vencido) e com a maioria em lojas facultativas",
+     "ts": "4:43:34",
+     "justificativa": "conduz os quesitos; aprova o RGC nos termos do voto do relator com acréscimos do vistor",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta",
+   "ts": "4:58:32",
+   "processo": "não aplicável",
+   "interessado": "Conselho Diretor",
+   "assunto": "Extrapauta (invertida para o fim): informes de Baigorri (Freire assume o comitê de infraestrutura e a agenda ESG), de Artur Coimbra (Fórum Lateral Summit em Funchal, IGF em Quioto, visitas ao Japão) e despedida de Moisés Moreira (última sessão); encerramento",
+   "tema": [
+    "institucional",
+    "despedida de conselheiro",
+    "agenda ESG",
+    "comitê de infraestrutura"
+   ],
+   "relator": "não aplicável",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Baigorri informa que Freire passa a liderar o comitê de infraestrutura (sustentabilidade e financiamento de redes) e a agenda ESG; Artur relata viagens internacionais (Fórum Lateral Summit, IGF 2023, Japão); Moisés faz balanço dos 5 anos (654 relatorias, 23 vistas, 83 reuniões) e despede-se; Baigorri encerra a reunião e informa a próxima ordinária em 9/11/2023.",
+   "votos": []
+  }
+ ],
+ "retirados": [
+  {
+   "item": "2 — retirado de pauta (pauta de Alexandre Freire/Moisés Moreira; anunciado nos destaques)",
+   "relator": "não identificado",
+   "motivo": "retirada de pauta anunciada pela secretaria; mérito não consta",
+   "ts": "0:12:07"
+  },
+  {
+   "item": "33 — pauta de Artur Coimbra",
+   "relator": "Artur Coimbra",
+   "motivo": "retirada de pauta anunciada pela secretaria",
+   "ts": "0:12:07"
+  },
+  {
+   "item": "42 — pauta de Alexandre Freire",
+   "relator": "Alexandre Freire",
+   "motivo": "retirada de pauta anunciada pela secretaria",
+   "ts": "0:12:07"
+  },
+  {
+   "item": "48 — pauta de Alexandre Freire",
+   "relator": "Alexandre Freire",
+   "motivo": "retirada de pauta anunciada pela secretaria",
+   "ts": "0:12:07"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo, nomes, valores e artigos podem estar errados; processos com número parcial estão assim marcados.",
+  "O .md começa com vídeos institucionais repetidos em loop; a sessão começa por volta de 0:11 (abertura da 926ª RO) e há suspensão de 30 min entre 0:58 e 1:27.",
+  "Presidente da sessão não nomeado pela legenda: Carlos Baigorri (Presidente do Conselho Diretor de 13/04/2022 a 04/11/2026, mandatos.json), citado como «presidente Baigorri»; votos atribuídos a ele com confiança média quando inferidos.",
+  "A lista de falantes inferidos no cabeçalho do .md (Emmanoel Campelo, Vinícius Caram, Raphael Garcia) é falsa: Campelo é citado como ex-conselheiro relator do RGC; Caram e Garcia são só mencionados (superintendente SOR e ex-presidente interino).",
+  "Itens do bloco e retirados (2, 33, 42, 48) não têm mérito na legenda; atribuição de 2, 42 e 48 (quem destacou/retirou) é ambígua na leitura da secretária.",
+  "Atribuição das posições no processo Winit/Telefônica: a legenda não deixa claro quem foi vencido; posição de Baigorri («desempatar») pode ter sido sobre voto de Moisés e Vicente; resultado por maioria é inferência.",
+  "Votos do RGC por quesito foram reconstruídos da fala de Baigorri; Moisés votou oralmente na RO 925 (sem registro aqui) e Freire absteve-se de parte do exame por suceder Campelo.",
+  "A ata da 925ª RO (15/09/2023) foi aprovada sem comentários no início da sessão; não é item deliberativo do esquema."
+ ]
+}

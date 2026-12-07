@@ -1,0 +1,455 @@
+{
+ "meta": {
+  "video_id": "99ygUSS-mJE",
+  "fonte": "legenda automática do YouTube; falantes inferidos; início do vídeo traz vídeos institucionais (sessão começa ~0:20); ts de quem apenas acompanha são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "937",
+  "data": "2024-10-17",
+  "formato": "presencial/transmitida (Conselho Diretor)",
+  "presidente_da_sessao": "Baigorri (Carlos Baigorri, Presidente)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Vicente Aquino",
+   "Artur Coimbra",
+   "Alexandre Freire",
+   "Cristiana Camarate"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Última reunião ordinária de Cristiana Camarate como conselheira substituta; próxima ordinária em 04/11/2024.",
+   "Inversão de pauta do item 45 para sustentação oral. Itens em pedido de vista automaticamente destacados.",
+   "Dois itens ficaram com pedido de vista (45 por Artur Coimbra; 11 por Vicente Aquino)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extra-pauta",
+   "ts": "0:21:17",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Manifestações extrapauta: despedida da conselheira substituta Cristiana Camarate (última reunião ordinária), concurso para 50 especialistas em regulação, Dia do Professor; aprovação da ata da 936ª reunião (25/09/2024)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Alexandre Freire, Vicente Aquino e Artur Coimbra homenageiam Cristiana Camarate, que retorna à Superintendência de Relações com Consumidores; ata da 936ª aprovada sem comentários.",
+   "votos": []
+  },
+  {
+   "id": "7 e 8",
+   "ts": "0:45:33",
+   "processo": "",
+   "interessado": "não identificado na legenda",
+   "assunto": "Processos de infração a direitos dos usuários: multas (mais de R$ 8 milhões no total) convertidas em obrigação de fazer (4G em localidades sem a tecnologia e fibra óptica fora das sedes municipais)",
+   "tema": [
+    "fiscalização e sanções",
+    "obrigação de fazer",
+    "conectividade"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aprovados em bloco por unanimidade (anúncio da secretária); Vicente Aquino destaca a conversão de multas em obrigação de fazer para levar 4G e fibra a populações desconectadas.",
+   "votos": []
+  },
+  {
+   "id": "27",
+   "ts": "0:59:05",
+   "processo": "",
+   "interessado": "não identificado",
+   "assunto": "Sandbox regulatório para scanners corporais na faixa de 71 a 76 GHz (segurança em ambientes fechados)",
+   "tema": [
+    "sandbox regulatório",
+    "espectro",
+    "inovação"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aprovado em bloco por unanimidade; Alexandre Freire destaca o sandbox como instrumento de experimentalismo regulatório e redução de risco, alinhado à lei complementar 182/2021 e aos ODS 9 e 16.",
+   "votos": []
+  },
+  {
+   "id": "29",
+   "ts": "0:56:32",
+   "processo": "",
+   "interessado": "Claro S.A. (grafia incerta na legenda)",
+   "assunto": "Recurso administrativo: provimento parcial, multa arbitrada em cerca de R$ 1,37 milhão convertida em obrigação de fazer (instalação de 4G, preferencialmente em aldeias indígenas e comunidades quilombolas)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "obrigação de fazer",
+    "conectividade"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aprovado em bloco por unanimidade; Freire propôs a conversão da multa em obrigação de fazer, seguindo iniciativa da reunião anterior.",
+   "votos": []
+  },
+  {
+   "id": "46",
+   "ts": "0:49:23",
+   "processo": "",
+   "interessado": "Anatel (regulamento interno)",
+   "assunto": "Revisão do Regulamento de Aplicação de Sanções Administrativas (RASA) para consulta pública: obrigações de fazer, redutor de 30% no cumprimento integral, ESG/ODS, alinhamento ao framework de conectividade significativa",
+   "tema": [
+    "regulação normativa",
+    "fiscalização e sanções",
+    "obrigação de fazer",
+    "ESG"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aprovado em bloco por unanimidade; Camarate destaca incentivos à obrigação de fazer e sustentabilidade socioambiental; Freire elogia a mudança de mentalidade sancionatória para consensual.",
+   "votos": []
+  },
+  {
+   "id": "47",
+   "ts": "0:47:46",
+   "processo": "",
+   "interessado": "FUST / conselho gestor; Ministério das Comunicações",
+   "assunto": "Viabilização de R$ 500 milhões do FUST para conectividade de mais de 16 mil escolas públicas por 24 meses (conexões de até 1 Gbps)",
+   "tema": [
+    "universalização / FUST",
+    "conectividade de escolas"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aprovado em bloco por unanimidade; Camarate destaca o alinhamento com o Ministério das Comunicações.",
+   "votos": []
+  },
+  {
+   "id": "45",
+   "ts": "1:03:06",
+   "processo": "53500.027717/2014",
+   "interessado": "BCMG Internet Ltda.",
+   "assunto": "Recurso administrativo e pedido de reavaliação contra despacho decisório da SAF sobre lançamento de créditos tributários da contribuição ao FUST (exercício 2009); sustentação oral do advogado Basílio Rodrigues Peres",
+   "tema": [
+    "recursos administrativos",
+    "FUST / contribuição",
+    "fiscalização e sanções",
+    "SCM / SVA"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "pedido de vista (Artur Coimbra)",
+   "resumo_voto": "Relatora propõe conhecer e negar provimento ao recurso, receber a petição e dar provimento parcial para revisar o lançamento (valores sob sigilo fiscal). Empresa alega que 95% da receita era serviço de valor adicionado. Vista concedida a Artur Coimbra, que promete trazer na reunião de 04/11/2024.",
+   "votos": [
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "relator: nega provimento ao recurso e dá provimento parcial à petição (revisão do lançamento)",
+     "ts": "1:12:30",
+     "justificativa": "A petição trouxe elementos contábeis que mostraram equívoco de cálculo em parte de 2009; diligência da área técnica reduziu os valores",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "pede vista",
+     "ts": "1:14:58",
+     "justificativa": "dúvidas sobre a base de cálculo, sem tempo de discutir com a equipe",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede vista",
+     "ts": "1:15:12",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:19:14",
+   "processo": "53500.008444/2024",
+   "interessado": "Oi S.A. em recuperação judicial",
+   "assunto": "Anuência prévia para aumento de capital e reestruturação societária (conversão de créditos; credores podem deter até 80% do capital)",
+   "tema": [
+    "anuência prévia",
+    "recuperação judicial",
+    "telecom outorga"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator propõe anuência condicionada à validação da regularidade fiscal pela superintendência, validade de 180 dias prorrogável e envio dos atos em 60 dias; sem risco concorrencial.",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "relator: concede anuência prévia condicionada",
+     "ts": "1:20:00",
+     "justificativa": "necessária à continuidade das operações; sem risco de concentração; condicionada à regularidade fiscal",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:24:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede vista",
+     "ts": "1:24:12",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:24:19",
+   "processo": "53500.010696/2023",
+   "interessado": "Anatel",
+   "assunto": "Plano de ação para ampliação do uso do protocolo IPv6 nas redes de telecomunicações brasileiras (reativação do GT IPv6, atuação junto a provedores de conteúdo, requisitos de certificação)",
+   "tema": [
+    "regulação normativa",
+    "IPv6",
+    "segurança pública"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Plano aprovado; adoção do IPv6 em torno de 50% no Brasil; propõe avaliar guarda de portas lógicas pelos provedores de conteúdo na agenda regulatória.",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "relator, aprova o plano",
+     "ts": "1:24:30",
+     "justificativa": "modernização das redes, segurança cibernética e apoio a investigações (fim do CGNAT)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:32:06",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:33:30",
+     "justificativa": "as cinco ações são igualmente importantes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "vota com o relator",
+     "ts": "1:36:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:36:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista 2",
+   "ts": "1:36:59",
+   "processo": "53504.004847/2013",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso contra multa da SCO (STFC, regulamento de áreas locais; Decreto 6.523/2008): voto-vista de Alexandre Freire converte a multa em duas obrigações de fazer (4G em localidades sem a tecnologia, preferencialmente aldeias indígenas e quilombolas; conectividade em escolas públicas)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "obrigação de fazer",
+    "STFC"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "provido/negado (sem divergência): provimento parcial com conversão da multa em obrigação de fazer",
+   "resumo_voto": "Relatora propunha provimento parcial e revisão de ofício da multa (de R$ 5,5 milhões para cerca de R$ 2,6 milhões, valores da legenda incertos); vista de Freire (reunião 932): não conhece petição extemporânea da Claro (enunciado 21), acompanha o mérito e converte a multa (cerca de R$ 21,5 milhões, valor incerto) em duas obrigações de fazer, construídas em diálogo com a relatora e a operadora.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: acompanha o mérito da relatora e converte a multa em obrigação de fazer",
+     "ts": "1:37:33",
+     "justificativa": "conversão atende melhor o interesse público; parte previamente consultada; alinhamento ao PEST e ao decreto 9.612/2018",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente",
+     "ts": "1:57:54",
+     "justificativa": "importância para inclusão digital; cerca de 200 escolas e 20 mil alunos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha, com ressalva de fundamentação sobre pertinência temática",
+     "ts": "2:00:30",
+     "justificativa": "coerência com posições anteriores; admite alguma pertinência temática neste caso",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha integralmente o voto-vista, como complemento à proposta original",
+     "ts": "2:02:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente",
+     "ts": "2:03:04",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "42",
+   "ts": "2:03:34",
+   "processo": "",
+   "interessado": "Associação Neo e Claro S.A.",
+   "assunto": "Oferta de referência de roaming nacional (ORPA de Roaming) da Claro: critério do roaming permanente",
+   "tema": [
+    "roaming",
+    "competição",
+    "recursos administrativos",
+    "telecom outorga"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Apregoados em conjunto. Roaming permanente caracterizado por registro por mais de 90 dias consecutivos na rede da ofertante, sem desconexão automática, com multa contratual possível; roaming na mesma área de registro em exploração industrial não é roaming permanente; determinações à SPR/SCP (revisão do PGMC e item 26 da agenda regulatória; M2M/IoT); Claro e Vivo devem revisar suas ORPAs.",
+   "votos": [
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "relatora, aprova",
+     "ts": "2:04:23",
+     "justificativa": "remédios do acórdão 9/2022 (venda da Oi); critério de 90 dias consecutivos protege usuários legítimos de alta itinerância",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:26:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha a relatora",
+     "ts": "2:26:45",
+     "justificativa": "critério de 90 dias consecutivos até a conclusão do PGMC e da regulamentação de roaming",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha a relatora",
+     "ts": "2:29:06",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:30:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "43",
+   "ts": "2:03:34",
+   "processo": "53500.002679/2019",
+   "interessado": "Associação Neo e Telefônica Brasil S.A.",
+   "assunto": "Oferta de referência de roaming nacional da Telefônica (Vivo): critério do roaming permanente",
+   "tema": [
+    "roaming",
+    "competição",
+    "recursos administrativos",
+    "telecom outorga"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Apregoados em conjunto. Roaming permanente caracterizado por registro por mais de 90 dias consecutivos na rede da ofertante, sem desconexão automática, com multa contratual possível; roaming na mesma área de registro em exploração industrial não é roaming permanente; determinações à SPR/SCP (revisão do PGMC e item 26 da agenda regulatória; M2M/IoT); Claro e Vivo devem revisar suas ORPAs.",
+   "votos": [
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "relatora, aprova",
+     "ts": "2:04:23",
+     "justificativa": "remédios do acórdão 9/2022 (venda da Oi); critério de 90 dias consecutivos protege usuários legítimos de alta itinerância",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:26:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha a relatora",
+     "ts": "2:26:45",
+     "justificativa": "critério de 90 dias consecutivos até a conclusão do PGMC e da regulamentação de roaming",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha a relatora",
+     "ts": "2:29:06",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:30:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "44",
+   "ts": "2:03:34",
+   "processo": "53500.002674/2019",
+   "interessado": "TIM S.A.",
+   "assunto": "Oferta de referência de roaming nacional da TIM: petição e pedido de tratamento isonômico",
+   "tema": [
+    "roaming",
+    "competição",
+    "recursos administrativos",
+    "telecom outorga"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "aprovado sem divergência registrada (conhece da petição e indefere o pedido)",
+   "resumo_voto": "Apregoados em conjunto. Roaming permanente caracterizado por registro por mais de 90 dias consecutivos na rede da ofertante, sem desconexão automática, com multa contratual possível; roaming na mesma área de registro em exploração industrial não é roaming permanente; determinações à SPR/SCP (revisão do PGMC e item 26 da agenda regulatória; M2M/IoT); Claro e Vivo devem revisar suas ORPAs.",
+   "votos": [
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "relatora, aprova",
+     "ts": "2:04:23",
+     "justificativa": "remédios do acórdão 9/2022 (venda da Oi); critério de 90 dias consecutivos protege usuários legítimos de alta itinerância",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:26:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha a relatora",
+     "ts": "2:26:45",
+     "justificativa": "critério de 90 dias consecutivos até a conclusão do PGMC e da regulamentação de roaming",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha a relatora",
+     "ts": "2:29:06",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:30:30",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda no momento dos votos: atribuído a Baigorri (Presidente do Conselho Diretor em 2024, conforme mandatos.json) com confianca media; Baigorri cita o nome e conduz a sessão.",
+  "A legenda não traz o texto integral da pauta: itens 7, 8, 27, 29, 46 e 47 foram aprovados em bloco por unanimidade (sem leitura) e aparecem sem votos individuais; relatores dos itens 7/8 inferido (Vicente Aquino se diz acompanhado pelos pares) e dos itens 27 e 47 não identificados.",
+  "Numeros de processo parciais ou omitidos quando a legenda estava ilegível; item 42 sem número de processo legível; valores de multa podem estar errados na legenda.",
+  "Minutos de quem apenas acompanha o relator são aproximados.",
+  "Pauta completa (itens 1 a 6, 9, 10, 13 a 26, 28, 30 a 41) não foi lida na gravação e não consta da legenda."
+ ]
+}

@@ -1,0 +1,365 @@
+{
+ "meta": {
+  "video_id": "tMzIu_ETIKQ",
+  "fonte": "legenda automática do YouTube; sem marcadores de tempo no .md, ts obtidos da transcrição em JSON; ts de seguidores aproximados; vídeo inclui ~16 min de vídeos institucionais antes da abertura",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "934",
+  "data": "2024-07-04",
+  "formato": "ordinária, presencial/transmitida",
+  "presidente_da_sessao": "Baigorri (Diretor-Presidente Carlos Baigorri)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Vicente Aquino",
+   "Artur Coimbra",
+   "Alexandre Freire",
+   "Cristiana Camarate"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião 934 de 4/7/2024, aberta em 0:16:31; cerca de 40 min de extrapautas.",
+   "Pauta de 53 itens aprovados em bloco (exceto destaques/retirados) e 5 pedidos de vista (PV1 a PV5), todos de voto-vista de Artur Coimbra.",
+   "Dia de paralisação nacional dos servidores das agências reguladoras.",
+   "Próxima reunião ordinária: 8/8/2024."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta",
+   "ts": "0:16:43",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Manifestações extrapauta dos conselheiros e do Presidente",
+   "tema": [
+    "institucional",
+    "regulação normativa",
+    "sustentabilidade"
+   ],
+   "relator": "Baigorri",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Artur Coimbra: fim da presidência brasileira da ARCTEL-CPLP e apoio à paralisação/valorização dos servidores das agências. Alexandre Freire: homenagem a Coimbra e lançamento do projeto Comunicações Digitais Sustentáveis (módulo ODS no peticionamento do SEI). Cristiana Camarate: manual operacional do RGC concluído em 10/6 e ampliação do uso secundário da faixa de 700 MHz por prestadoras de pequeno porte, com novo edital das sobras até 31/12/2025. Baigorri: aprovação pelo TCU do termo de autocomposição Anatel/Oi (fim das concessões de telefonia fixa) e 22 anos da PGF; fala do procurador Cássio Cavalcante.",
+   "votos": []
+  },
+  {
+   "id": "ata-933",
+   "ts": "0:57:10",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Aprovação da ata da 933ª reunião ordinária (13/6/2024)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Ata aprovada sem comentários dos conselheiros.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "propõe e declara aprovada a ata",
+     "ts": "0:57:10",
+     "justificativa": "não havendo comentários, ata aprovada",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "bloco",
+   "ts": "0:58:10",
+   "processo": "",
+   "interessado": "Diversos (superintendências e prestadoras)",
+   "assunto": "Itens aprovados por unanimidade em bloco, sem leitura: Vicente Aquino itens 1 a 10, 13 a 15; Artur Coimbra 17 a 22; Alexandre Freire 23 a 31, 33 a 38, 40 e 41; Cristiana Camarate 42 a 53. Em destaque posterior de Freire: edital de licitação da concessão do STFC (modalidade local, municípios das categorias 3 e 4, 5 anos prorrogáveis, vencedor = menor uso do FUST), PGO e PGMU; submissão por 45 dias da revisão do Regulamento de Licitação (Res. 65/1998, item 17 da agenda regulatória 2023-2024); revisão do Regulamento de Segurança Cibernética (R-Cyber, Res. 740/2020, item 28)",
+   "tema": [
+    "concessão de STFC",
+    "telefonia fixa (edital)",
+    "FUST / universalização",
+    "regulação normativa",
+    "consulta pública",
+    "segurança cibernética",
+    "licitação de radiofrequência"
+   ],
+   "relator": "vários (Freire relator dos três destacados)",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Bloco aprovado por unanimidade conforme anúncio da secretária do Conselho; sem votos individuais lidos. Freire comentou três itens de sua relatoria (edital STFC, regulamento de licitação, R-Cyber) e divulgou white paper de cibersegurança com missões a nove países.",
+   "votos": []
+  },
+  {
+   "id": "retirados-destaques",
+   "ts": "0:57:34",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Itens destacados para retirada de pauta: Vicente Aquino 11, 12 e 16; Alexandre Freire 32 e 39 (a legenda também menciona pedido de vista, não esclarecido)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Vicente Aquino; Alexandre Freire",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Destaques anunciados pela secretária; sem discussão registrada.",
+   "votos": []
+  },
+  {
+   "id": "PV1",
+   "ts": "1:15:03",
+   "processo": "53500.059860/2021",
+   "interessado": "Zenvia Mobile Serviços Digitais S.A. e Algar Telecom S.A.",
+   "assunto": "Recursos contra o Despacho Decisório 217/2022 da SCP em reclamação administrativa sobre tráfego de SMS A2P; voto-vista de Artur Coimbra (pedido na reunião 930) após as partes informarem solução consensual",
+   "tema": [
+    "recursos administrativos",
+    "competição / SMS A2P",
+    "mediação / solução consensual"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada — acolhido o pedido conjunto de desistência, processo extinto e despacho decisório revogado de ofício",
+   "resumo_voto": "Vistor: com a petição conjunta de 16/5/2024 informando acordo, não há mais interesse público a proteger; propõe deferir o arquivamento (perda de objeto) e revogar de ofício o Despacho 217/2022. Relator Vicente retira sua proposta inicial (negar provimento aos dois recursos) e acolhe integralmente o voto-vista.",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "voto-vista: defere arquivamento por perda de objeto e revoga de ofício o despacho decisório",
+     "ts": "1:15:03",
+     "justificativa": "Lei 9.784/99 e RI arts. 44 e 53: desistência não prejudica o feito se houver interesse público; aqui o conflito é entre empresas e foi autocomposto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, retira sua proposta e acompanha integralmente o voto-vista",
+     "ts": "1:22:50",
+     "justificativa": "a consensualidade surgiu depois do seu voto; a única coisa a aferir era o interesse público, e o vistor o fez",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o voto-vista",
+     "ts": "1:23:55",
+     "justificativa": "elogia relator e vistor; o relator reconheceu a necessidade de evoluir",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o voto-vista de Artur Coimbra",
+     "ts": "1:24:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o voto-vista de Artur Coimbra",
+     "ts": "1:25:07",
+     "justificativa": "proclama acolhimento do pedido de desistência formulado conjuntamente pelas partes",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "PV2",
+   "ts": "1:25:26",
+   "processo": "53500.015717/2016",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso contra decisão da SCO sobre ônus contratual da prorrogação do direito de uso de radiofrequência do SMP (biênio 2015-2016); voto-vista de Artur Coimbra",
+   "tema": [
+    "ônus contratual / radiofrequência (SMP)",
+    "fiscalização e sanções",
+    "recursos administrativos"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado sem divergência registrada — parcial provimento nos termos do relator com acréscimos do vistor",
+   "resumo_voto": "Relator (Moisés Moreira, não presente) dava parcial provimento; vistor acompanha o parcial provimento e acrescenta nova operacionalização do cálculo (fator de proporcionalidade de radiofrequências por município, receita por critério populacional), reconhecendo ônus total e complementar com valores específicos (legenda com números confusos). Apreciação em conjunto com PV3, PV4 e PV5.",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "voto-vista: acompanha o relator, parcial provimento com acréscimos de operacionalização do cálculo",
+     "ts": "1:27:33",
+     "justificativa": "divergência restrita à operacionalização: denominador do fator de proporcionalidade com todas as radiofrequências, cálculo por município, receita pelo critério populacional (IBGE), calculadora em Python; sem aplicação retroativa a processos já deliberados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "reconsidera o voto anterior (que negava provimento) e acolhe a proposta do relator com os ajustes do vistor",
+     "ts": "1:43:37",
+     "justificativa": "acompanha o vistor «de forma alegre»",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator com as contribuições do vistor",
+     "ts": "1:47:58",
+     "justificativa": "parabeniza o vistor; levará processo idêntico de seu gabinete a circuito deliberativo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "não participa da deliberação",
+     "ts": "1:49:02",
+     "justificativa": "declara-se impedida nos termos do art. 5º, §2º do RI por substituir o relator Moisés Moreira",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator com os acréscimos do vistor",
+     "ts": "1:49:48",
+     "justificativa": "promulgação: dá parcial provimento ao recurso",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV3",
+   "ts": "1:25:26",
+   "processo": "53500.002685/2016",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso contra decisão da SCO sobre ônus contratual (prorrogação de radiofrequência do SMP, 2015-2016); voto-vista de Artur Coimbra",
+   "tema": [
+    "ônus contratual / radiofrequência (SMP)",
+    "fiscalização e sanções",
+    "recursos administrativos"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada — parcial provimento com acréscimos do vistor",
+   "resumo_voto": "Relator negava provimento; vistor diverge apenas na operacionalização do cálculo, propondo parcial provimento com novos valores de ônus total e complementar; relator reajusta e acompanha os acréscimos.",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "voto-vista: acompanha parcialmente o relator, parcial provimento divergindo na operacionalização do cálculo",
+     "ts": "1:27:33",
+     "justificativa": "fator de proporcionalidade por município; receita por critério populacional; calculadora automatizada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, reajusta posição e acolhe os acréscimos do vistor",
+     "ts": "1:43:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator com as contribuições do vistor",
+     "ts": "1:47:58",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator com os acréscimos de Artur Coimbra",
+     "ts": "1:48:54",
+     "justificativa": "elogia a ferramenta, já usada por sua equipe para conferir cálculos de processo seu",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator com os acréscimos do vistor",
+     "ts": "1:49:48",
+     "justificativa": "promulgação: dá parcial provimento",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV4",
+   "ts": "1:25:26",
+   "processo": "53500.002614/2016",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso contra decisão da SCO sobre ônus contratual (prorrogação de radiofrequência do SMP, 2015-2016); voto-vista de Artur Coimbra",
+   "tema": [
+    "ônus contratual / radiofrequência (SMP)",
+    "fiscalização e sanções",
+    "recursos administrativos"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada — parcial provimento com acréscimos do vistor",
+   "resumo_voto": "Mesma lógica de PV3: parcial provimento com novos valores de ônus contratual total e complementar (acrescidos de juros e multa), retificação no SIGEC.",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "voto-vista: acompanha parcialmente o relator, parcial provimento",
+     "ts": "1:27:33",
+     "justificativa": "mesma divergência de operacionalização do cálculo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, reajusta posição e acolhe os acréscimos do vistor",
+     "ts": "1:43:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator com as contribuições do vistor",
+     "ts": "1:47:58",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator com os acréscimos de Artur Coimbra",
+     "ts": "1:48:54",
+     "justificativa": "elogia a ferramenta, já usada por sua equipe para conferir cálculos de processo seu",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator com os acréscimos do vistor",
+     "ts": "1:49:48",
+     "justificativa": "promulgação: dá parcial provimento",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV5",
+   "ts": "1:25:26",
+   "processo": "53500.002663/2016",
+   "interessado": "TIM S.A.",
+   "assunto": "Recurso contra decisão da SCO sobre ônus contratual (prorrogação de radiofrequência do SMP); voto-vista de Artur Coimbra",
+   "tema": [
+    "ônus contratual / radiofrequência (SMP)",
+    "fiscalização e sanções",
+    "recursos administrativos"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada — nega provimento ao recurso, com ressalvas e determinações do vistor",
+   "resumo_voto": "Vistor acompanha integralmente o relator (nega provimento), com ressalvas sobre a aplicação da metodologia e determinações: SCO revisar cálculos de processos de ônus do SMP ainda não concluídos com a ferramenta, e SGI estudar a adoção de ferramenta de cálculo. A secretária corrigiu ao final: PV5 nega provimento (PV2 a PV4, parcial provimento).",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "voto-vista: acompanha integralmente o relator, nega provimento, com determinações",
+     "ts": "1:27:33",
+     "justificativa": "ressalva sobre aplicação da metodologia; determina revisão dos cálculos pendentes com a ferramenta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, nega provimento; acolhe o acréscimo do vistor (notificação da superintendência para aplicar a nova metodologia)",
+     "ts": "1:43:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator com as contribuições do vistor",
+     "ts": "1:47:58",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator com os acréscimos de Artur Coimbra",
+     "ts": "1:48:54",
+     "justificativa": "elogia a ferramenta, já usada por sua equipe para conferir cálculos de processo seu",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator com os acréscimos do vistor",
+     "ts": "1:49:48",
+     "justificativa": "promulgação corrigida pela secretária: nega provimento",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "itens 11, 12, 16 (destaque Vicente Aquino) e 32, 39 (destaque Alexandre Freire) retirados de pauta"
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processo e valores em reais muito imprecisos; números de processo de PV2 a PV5 conforme ouvidos, a conferir.",
+  "Presidente da sessão não nomeado na legenda; chamado de «Presidente Carlos Baigorri» por Alexandre Freire. Votos atribuídos a Baigorri (mandatos.json: Presidente até 4/11/2026) com confiança média.",
+  "Cristiana Camarate (conselheira substituta, citada como Cristiana Leão/Camarate) substitui Moisés Moreira; não participa do PV2.",
+  "Moisés Moreira é relator de PV2 mas não está presente (mandato encerrado em 4/11/2023).",
+  "Bloco de 53 itens sem leitura: assuntos detalhados só para os três itens comentados por Freire; destaques 32 e 39 ambíguos (retirada ou vista).",
+  "Minutos de votos de quem apenas acompanha são aproximados; o .md não tem marcadores de tempo além de 0:00:00."
+ ]
+}

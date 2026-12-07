@@ -1,0 +1,37 @@
+{
+  "meta": {"video_id": "9gWJ4dj8tzk", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:34:15)", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "24ª Reunião Extraordinária", "data": "2023-09-01", "formato": "presencial/híbrida (transmissão ao vivo; advogados por tribuna virtual)",
+    "presidente_da_sessao": "Carlos Baigorri (Presidente do Conselho Diretor)",
+    "diretores_presentes": ["Baigorri", "Moisés Moreira", "Vicente Aquino", "Artur Coimbra", "Alexandre Freire"],
+    "ausentes": [],
+    "observacoes": ["Reunião extraordinária com item único (relevância e urgência ratificadas pelo Presidente, Ofício 41/2023 do relator Alexandre Freire); sem item extrapauta; ata da 924ª reunião ordinária aprovada.", "Moisés Moreira deixou a sessão após seu voto (foi ao aeroporto, acompanhou o restante pelo celular).", "Julgamento suspenso por pedido de vista de Vicente Aquino; próxima reunião ordinária anunciada para 15/09/2023.", "Emmanoel Campelo aparece na lista de falantes inferidos da legenda, mas seu mandato terminou em 04/11/2022 e ele não participa; o quinto conselheiro presente é Alexandre Freire."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:35:55",
+      "processo": "53500.003030/2022-19 (número parcial pela legenda)", "interessado": "Winity II Telecom Ltda. (Winity) e Telefônica Brasil S.A. (Vivo); terceiros: Neo TV, Brisanet, Telcomp, Unifique, Brintel e outras prestadoras de pequeno porte (PPPs)",
+      "assunto": "Pedido de anuência prévia para celebração de contrato de exploração industrial de radiofrequência (EIR) e de contrato de compartilhamento de redes e espectro (RAN sharing / roaming) entre Winity e Telefônica, na faixa de 700 MHz arrematada pela Winity no leilão do 5G (lote A1), em cerca de 1.120 municípios",
+      "tema": ["outorga e espectro (faixa de 700 MHz, leilão 5G)", "exploração industrial de radiofrequência", "compartilhamento de redes (RAN sharing)", "competição e prestadoras de pequeno porte", "anuência prévia", "recurso/petições extemporâneas"],
+      "relator": "Alexandre Freire",
+      "resultado": "pedido de vista (Vicente Aquino); julgamento suspenso, sem proclamação de resultado",
+      "resumo_voto": "Relator Alexandre Freire leu relatório complementar e análise: não receber as petições extemporâneas (Brintel e Neo TV, por abuso do direito de petição) e anuir previamente aos dois contratos (compartilhamento de rede/RAN sharing e EIR) com condicionantes: autorização secundária associada, chamamento público da Winity às PPPs (prazo de 30 dias, valores de roaming e BTS explícitos, base nos valores do remédio Oi Móvel), roaming e EIR da Telefônica em condições isonômicas até 31/12/2030, vedação à Telefônica de acordos de EIR/RAN sharing em 2,3 e 3,5 GHz em cidades até 100 mil habitantes com outras prestadoras com PMS até 2030, publicação de resumo do contrato, aditivo e lista final dos 1.120 municípios, acompanhamento pelas áreas técnicas e reavaliação do sigilo. Moisés Moreira divergiu parcialmente: anuência só com condicionantes mais firmes (chamamento de dois blocos 5+5 MHz em todos os municípios da área da Winity, oferta do espectro isolado sem venda casada de infraestrutura, novo chamamento às detentoras de 700 MHz nos municípios remanescentes, roaming em rodovias), por vinculação ao edital do 5G e risco de desequilíbrio competitivo. Vicente Aquino elogiou o voto de Moisés, criticou a falta de diálogo prévio e pediu vista.",
+      "votos": [
+        {"diretor": "Alexandre Freire", "voto": "relator: não conhecer as petições extemporâneas e anuir previamente aos contratos com condicionantes", "ts": "3:30:58", "justificativa": "operação alinhada ao modelo de operador neutro/atacado do edital do 5G e às regras do RUE; riscos competitivos tratados por condicionantes (chamamento público às PPPs, home roaming, vedações até 2030); acesso restrito reavaliado; anuência revogável a qualquer tempo", "tom": "conciliador; agradece aos colegas e destaca construção colegiada", "confianca": "alta"},
+        {"diretor": "Moisés Moreira", "voto": "diverge parcialmente do relator: acompanha o não conhecimento das petições e anui com condicionantes diferentes e mais rígidas", "ts": "3:46:32", "justificativa": "o edital do 5G (vinculação ao instrumento convocatório) restringia o acesso de detentoras de 700 MHz; acordo sem condicionamento desequilibraria a competição em favor da Telefônica nos municípios mais valiosos (80% do PIB, 70% da população); exige chamamento em dois blocos 5+5 MHz em todos os municípios, oferta do espectro sem venda casada de torres, segundo chamamento às detentoras de 700 MHz, roaming em rodovias e vedação de RAN sharing em 2,3 e 3,5 GHz", "tom": "técnico e firme; saiu da sessão após o voto", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "pede vista", "ts": "4:29:04", "justificativa": "não se sentiu confortável por falta de diálogo prévio entre conselheiros; concorda com quase 100% do voto de Moisés Moreira e quer tempo para rever e tentar construir entendimento colegiado; lembra que o Conselho decide também por conveniência e oportunidade", "tom": "crítico ao método do relator, cordial", "confianca": "alta"},
+        {"diretor": "Artur Coimbra", "voto": "não votou (julgamento suspenso por vista)", "ts": "4:30:00", "justificativa": "sem manifestação sobre o mérito registrada na legenda após o pedido de vista", "confianca": "media"},
+        {"diretor": "Baigorri", "voto": "não votou (julgamento suspenso por vista); conduziu a sessão e concedeu a vista", "ts": "4:30:47", "justificativa": "Presidente da sessão; apenas conduziu e concedeu vista a Vicente Aquino", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros; números de processo, valores e siglas parciais (ex.: Winity aparece como Unity, Inite, Winnie).",
+    "Presidente da sessão não nomeado na legenda; identificado como Carlos Baigorri pelo mandato (Presidente de 13/04/2022 a 04/11/2026) e por menção do relator.",
+    "Minuta de ordem: Artur Coimbra não fala durante o item; seu registro de voto é inferido da suspensão por vista.",
+    "Proclamação formal do pedido de vista é dita rapidamente (concede vistas ao Conselheiro Vicente Aquino, ~4:30:47); resultado de mérito não existe nesta sessão.",
+    "Sustentações orais (Caio Mário da Silva Pereira Neto pela Telefônica, ~0:42:36; representante da Winity, ~0:50) e intervalo (~2:51) não geram voto.",
+    "A legenda inclui Emmanoel Campelo entre os falantes inferidos, mas ele não integrava mais o Conselho em 2023."
+  ]
+}

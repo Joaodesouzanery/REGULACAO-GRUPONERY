@@ -1,0 +1,170 @@
+{
+ "meta": {
+  "video_id": "d7AWdtUYInI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "932",
+  "data": "2024-05-23",
+  "formato": "presencial (inauguração da nova sala do Conselho Diretor)",
+  "presidente_da_sessao": "Baigorri (Diretor-Presidente; inferido, não nomeado na legenda)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Vicente Aquino",
+   "Artur Coimbra",
+   "Alexandre Freire",
+   "Cristiana Camarate"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária 932 de 23/05/2024; abertura em 0:15:06 (antes há vídeos institucionais da Anatel).",
+   "Mensagem de solidariedade ao Rio Grande do Sul (enchentes) pelo Presidente; Artur Coimbra apresentou dados de municípios e provedores afetados (informe sem deliberação).",
+   "Ata da 931ª (25/04/2024) aprovada.",
+   "Itens destacados para retirada de pauta: Vicente Aquino 1, 4, 5, 6, 7; Artur Coimbra 11, 12, 16; Alexandre Freire 20, 22; Cristiana Camarate 28, 30, 31, 34. Itens aprovados em bloco por unanimidade (anunciados pela secretária): 2, 3, 8-10, 13-15, 17-19, 21, 23-27, 29, 32, 35, 36.",
+   "Calendário alterado: próxima reunião em 13/06/2024 (originalmente 06/06), matéria 45/456 de 2024 (número incerto na legenda)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco",
+   "ts": "0:23:45",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens de pauta aprovados por unanimidade em bloco, sem leitura: 2, 3, 8 a 10, 13 a 15, 17 a 19, 21, 23 a 27, 29, 32, 35 e 36",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada (bloco, proclamado por unanimidade pela secretária)",
+   "resumo_voto": "Itens sem destaque aprovados em bloco; sem votos individuais.",
+   "votos": []
+  },
+  {
+   "id": "retirados",
+   "ts": "0:23:01",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens retirados de pauta por destaque dos conselheiros: 1, 4-7, 11, 12, 16, 20, 22, 28, 30, 31, 34",
+   "tema": [
+    "retirada de pauta"
+   ],
+   "relator": "",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Retirada de pauta a pedido dos relatores respectivos; sem votos.",
+   "votos": []
+  },
+  {
+   "id": "33",
+   "ts": "0:24:35",
+   "processo": "53504.0048/47/2013 (numeração incerta na legenda)",
+   "interessado": "Claro S.A. (sucessora por incorporação da Embratel)",
+   "assunto": "Recurso administrativo contra Despacho Decisório 19/2020 da Superintendência de Controle de Obrigações, que aplicou multa por descumprimento do Decreto 6.523/2008 (SAC), do Regulamento do STFC (Res. 426/2005) e do Regulamento de Áreas Locais do STFC (Res. 560/2011)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "STFC",
+    "multa",
+    "Claro / Embratel"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "pedido de vista (Alexandre Freire)",
+   "resumo_voto": "A relatora propôs conhecer e dar provimento ao recurso para rever de ofício o valor da multa, de cerca de R$ 52,8 milhões na origem para R$ 21,57 milhões (valores incertos na legenda), rejeitando as teses de perda de objeto por revogação pelo RGC, cerceamento de defesa, insignificância e ausência de prova nas cobranças indevidas; aplicou a ROL da Embratel de 2014 e recalculou a sanção após diligência do conselheiro substituto Nilo Pasquali sobre absorção de infrações. Alexandre Freire pediu vista; o Presidente concedeu.",
+   "votos": [
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "relator, conhece e dá provimento parcial; revê de ofício o valor da multa",
+     "ts": "0:25:07",
+     "confianca": "alta",
+     "justificativa": "rebateu os cinco argumentos da recorrente; absorção de infrações indevida por serem condutas independentes; recálculo da multa pela vantagem auferida e ROL da Embratel 2014"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "pede vista",
+     "ts": "0:33:31",
+     "confianca": "alta",
+     "justificativa": "para apreciar melhor a matéria"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede vista a Alexandre Freire",
+     "ts": "0:33:38",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta",
+   "ts": "0:15:17",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Extrapauta: manifestações sobre a situação das telecomunicações no Rio Grande do Sul após as enchentes",
+   "tema": [
+    "desastres naturais",
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Presidente e Artur Coimbra relataram ações da Anatel e dados de municípios e provedores afetados; sem votação.",
+   "votos": []
+  },
+  {
+   "id": "calendario",
+   "ts": "0:33:47",
+   "processo": "matéria 45/456 de 2024 (incerto)",
+   "interessado": "",
+   "assunto": "Alteração do calendário: próxima reunião de 06/06 para 13/06/2024",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Proposta do Presidente por viagens dos conselheiros; todos de acordo.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "propõe",
+     "ts": "0:33:47",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "de acordo",
+     "ts": "0:34:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "de acordo",
+     "ts": "0:34:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "de acordo",
+     "ts": "0:34:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "de acordo",
+     "ts": "0:34:00",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "itens": "1, 4, 5, 6, 7, 11, 12, 16, 20, 22, 28, 30, 31, 34",
+   "motivo": "destaque para retirada de pauta pelos conselheiros"
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: atribuído a Baigorri (Diretor-Presidente em 2024) por inferência, confianca media.",
+  "Nilo Pasquali citado apenas como conselheiro substituto que fez diligência no processo do item 33; não votou na sessão.",
+  "Número do processo e valores da multa incertos na legenda automática.",
+  "Votos do calendário e ts finais aproximados.",
+  "Itens em bloco e retirados sem identificação de processos na legenda."
+ ]
+}

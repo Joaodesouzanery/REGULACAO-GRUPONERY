@@ -1,0 +1,36 @@
+{
+  "meta": {"video_id": "R3l0Bb2zu0E", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "25ª Reunião Extraordinária", "data": "2023-10-24", "formato": "presencial (extraordinária)",
+    "presidente_da_sessao": "Baigorri (Diretor-Presidente)",
+    "diretores_presentes": ["Baigorri", "Moisés Moreira", "Vicente Aquino", "Artur Coimbra", "Alexandre Freire"],
+    "ausentes": [],
+    "observacoes": ["Reunião extraordinária com item único (relevância e urgência ratificadas pelo Presidente, Ofício 70/2023 do Conselheiro Alexandre Freire); sem extrapauta.", "Os primeiros ~20 minutos do vídeo são vídeos institucionais da Anatel; a sessão começa por volta de 0:19:50.", "Encerramento em ~2:22:00; próxima reunião ordinária em 26/10/2023.", "A etiqueta de falantes inclui Vinícius Caram no cabeçalho, mas ele não aparece na sessão; ignorado."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:20:43",
+      "processo": "53500.000686/2018", "interessado": "Anatel e Aneel; distribuidoras de energia elétrica e prestadoras de telecomunicações (Conexis, Abrint, Telcomp, Via Neutra, Abranet/Abedi, FibraBrasil, System peticionaram)",
+      "assunto": "Reavaliação da regulamentação sobre compartilhamento de postes entre distribuidoras de energia elétrica e prestadoras de telecomunicações (Resolução Conjunta nº 4/2014) e consulta pública de 45 dias sobre metodologia de precificação do ponto de fixação",
+      "tema": ["compartilhamento de infraestrutura / postes", "regulação normativa (resolução conjunta Anatel-Aneel)", "consulta pública", "preços / precificação do ponto de fixação", "Poste Legal (Portaria Interministerial 10.563/2023)", "AIR"],
+      "relator": "Alexandre Freire",
+      "resultado": "aprovado sem divergência registrada (os quatro conselheiros e o Presidente acompanharam o relator; a legenda não traz proclamação explícita de unanimidade)",
+      "resumo_voto": "Relator não recebe as petições extemporâneas (System, Abrint/Telcomp, Via Neutra, Abedi, FibraBrasil, Conexis) por tratarem de mérito e não de esclarecimento de fato; aprova a proposta de reavaliação do regulamento de compartilhamento de postes (minuta de resolução conjunta) com exploradora de infraestrutura, oferta de referência obrigatória em localidades com mais de 30 mil unidades consumidoras e plano de regularização (PRPP); aprova consulta pública de 45 dias sobre a metodologia de precificação do ponto de fixação, sem prejuízo da articulação intersetorial com a Aneel e ministérios (art. 49-A e seguintes da Lei 9.784/99).",
+      "votos": [
+        {"diretor": "Alexandre Freire", "voto": "relator, aprova", "ts": "1:43:38", "justificativa": "mudanças alinhadas à política Poste Legal, AIR cumprida, 840 contribuições na consulta pública analisadas; regulamento reduz ocupação irregular, orienta preços a custos e cria agente neutro; metodologia de preços vai a nova consulta por falta de consenso técnico entre as agências", "confianca": "alta"},
+        {"diretor": "Moisés Moreira", "voto": "acompanha integralmente o relator", "ts": "1:53:00", "justificativa": "decano e líder do tema por 4 anos; orientação a custos mitiga poder de monopólio das detentoras e fim dos conflitos de preço; regras de migração de contratos legados; consulta sobre precificação essencial pois não houve consenso técnico", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "acompanha integralmente o relator", "ts": "2:06:23", "justificativa": "suas preocupações do voto nº 7/2022 (preços de referência e custos do plano de regularização) foram contempladas; pede cautela na homologação das ofertas de referência, em especial na cobrança por caixas de emenda (art. 21) e atenção a pequenas prestadoras", "confianca": "alta"},
+        {"diretor": "Artur Coimbra", "voto": "acompanha integralmente o relator", "ts": "2:11:30", "justificativa": "regulamento cria a exploradora de infraestrutura e o plano de regularização; compensações às distribuidoras na medida da necessidade; sinergia entre Anatel e Aneel", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "acompanha integralmente o relator", "ts": "2:12:06", "justificativa": "voto completo, referências internacionais; destaca o papel de Moisés Moreira e o consenso construído com o setor elétrico, com concessões de ambos os lados; proclama a aprovação", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não é nomeado pela legenda como voto separado; atribuído a Baigorri (Diretor-Presidente na data, conforme mandatos/nota do config) com confiança media; a legenda grafa 'bigorre'.",
+    "ts dos votos de Moisés Moreira, Vicente Aquino e Artur Coimbra são aproximados (início da fala de cada um, a partir de ~6900s, 7048s e 7767s do vídeo).",
+    "Proclamação formal de unanimidade não localizada; a legenda diz apenas que o Presidente aprova o item nos termos da análise do relator; Vicente Aquino disse imaginar aprovação por unanimidade.",
+    "Número do processo na legenda: 53500.0686/2018 (grafia incompleta, provavelmente 53500.000686/2018); minutas e petições SEI com números ruins na legenda.",
+    "Ouvidor Luciano Godói e Procurador-Geral Cássio Cavalcante participaram, mas não votam."
+  ]
+}

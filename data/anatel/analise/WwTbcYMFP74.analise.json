@@ -1,0 +1,537 @@
+{
+ "meta": {
+  "video_id": "WwTbcYMFP74",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:06:13); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "925",
+  "data": "2023-09-15",
+  "formato": "videoconferência e presencial (Presidente remoto; reunião ordinária do Conselho Diretor)",
+  "presidente_da_sessao": "Carlos Baigorri (Presidente)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Artur Coimbra",
+   "Alexandre Freire"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Encerrada após cerca de 3 h (≈ 3:00:35 de vídeo); próxima reunião ordinária em 26/10/2023, presencial em Brasília, para despedida do decano Moisés Moreira.",
+   "Três pedidos de vista (PV7-9) sobre ORPAs de roaming nacional da Telefônica, Claro e TIM decididos em consenso, com Alexandre Freire como vistante.",
+   "Item 27: edição da 22ª súmula da ANATEL (conversão de caducidade).",
+   "Itens 24, 42, 50 e 52 retirados de pauta; PV 5 e 6 com prorrogação de prazo de vista por 120 dias."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta-1",
+   "ts": "0:06:25",
+   "processo": "",
+   "interessado": "ANATEL / ABDI",
+   "assunto": "Informes extrapauta do Presidente: prêmio Redes Privativas (ANATEL e ABDI) e 22º encontro de contadores, ordenadores de despesa e gestores financeiros (Paraná); registro de elogios",
+   "tema": [
+    "institucional",
+    "espectro / redes privativas"
+   ],
+   "relator": "Baigorri",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Presidente parabeniza vencedores do prêmio e equipes da SOR e SAF e solicita registro de elogios nos assentamentos funcionais.",
+   "votos": []
+  },
+  {
+   "id": "extrapauta-2",
+   "ts": "0:08:30",
+   "processo": "",
+   "interessado": "Gerência Regional RS (GR05)",
+   "assunto": "Informe extrapauta do Conselheiro Alexandre Freire: visita à ANATEL do Rio Grande do Sul, apoio da agência após as chuvas no RS e SC e doações da GR05",
+   "tema": [
+    "institucional",
+    "restabelecimento de telecomunicações / defesa civil"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Conselheiro elogia a GR05 e a atuação da agência no restabelecimento dos serviços.",
+   "votos": []
+  },
+  {
+   "id": "ata-24",
+   "ts": "0:11:03",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Aprovação da ata da 24ª reunião extraordinária de 1º/09/2023",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Sem comentários; todos de acordo, ata aprovada pelo Presidente.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "aprova a ata",
+     "ts": "0:11:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "bloco-unanimidade",
+   "ts": "0:12:03",
+   "processo": "",
+   "interessado": "várias pautas",
+   "assunto": "Bloco de itens aprovados por unanimidade sem leitura: pauta Moisés Moreira itens 1 a 17; pauta Vicente Aquino itens 18-23, 25-26, 28-32; pauta Artur Coimbra itens 33-41; pauta Alexandre Freire itens 43-49, 51 e 53-60; e pedidos de vista automaticamente destacados (1 e 6, conforme legenda)",
+   "tema": [
+    "bloco sem leitura"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (bloco aprovado por unanimidade, proclamado pela Secretaria)",
+   "resumo_voto": "Itens aprovados sem debate; matérias disponíveis no site após a reunião.",
+   "votos": []
+  },
+  {
+   "id": "32",
+   "ts": "0:13:00",
+   "processo": "",
+   "interessado": "Telefônica e TelComp (recorrentes)",
+   "assunto": "Item 32 (aprovado em bloco), destacado em comentário: recursos de Telefônica e TelComp contra despacho da Superintendência de Competição sobre a oferta pública de referência de MVNO (rede virtual) da Telefônica",
+   "tema": [
+    "MVNO / rede virtual",
+    "competição",
+    "recursos administrativos",
+    "Telefônica",
+    "Telcomp"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada (comentário do relator sobre item aprovado em bloco; sem votação nominal)",
+   "resumo_voto": "Vicente Aquino registra que propôs adaptação de metodologias de precificação e rateio, vedação de cláusulas de exclusividade e de assinatura mensal para M2M/IoT por 5 anos, e acompanhamento contínuo do preço por gigabyte no SMP; lembra que a oferta de referência de MVNO é remédio imposto às compradoras da operação da Oi Móvel.",
+   "votos": []
+  },
+  {
+   "id": "15",
+   "ts": "0:16:37",
+   "processo": "",
+   "interessado": "ANATEL / setor de telecomunicações",
+   "assunto": "Item 15 (aprovado em bloco), destacado em comentário: projeto de reavaliação das taxas e contribuições aplicáveis ao setor de telecomunicações, estudo encaminhado como subsídio técnico a outros entes de governo",
+   "tema": [
+    "tributação / taxas setoriais",
+    "regulação normativa"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado sem divergência registrada (comentário sobre item aprovado em bloco; sem votação nominal)",
+   "resumo_voto": "Moisés Moreira destaca que a carga de taxas e contribuições é das maiores do mundo e que a proposta técnica de simplificação será encaminhada ao governo; Presidente comenta a reforma tributária.",
+   "votos": []
+  },
+  {
+   "id": "27",
+   "ts": "0:18:16",
+   "processo": "53500.001003/2023",
+   "interessado": "Conselho Diretor (edição de súmula)",
+   "assunto": "Proposta de edição de súmula (22ª): possibilidade de converter sanção de caducidade, por não entrada em operação de sistema de telecomunicações no prazo do edital 2/2015 (faixas 700/800/1900/2500 MHz), em sanção menos gravosa se a infratora renunciar à outorga ou regularizar a conduta antes do trânsito em julgado",
+   "tema": [
+    "súmula",
+    "fiscalização e sanções",
+    "caducidade",
+    "espectro / radiofrequência",
+    "edital 2/2015"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada (súmula aprovada nos termos da análise do relator)",
+   "resumo_voto": "Relator propõe a súmula com base em precedentes unânimes do colegiado (origem em proposta de Alexandre Freire no acórdão 43/2023), arts. 169 e 176 da LGT e art. 24 do RASA; todos acompanham integralmente.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, propõe a súmula",
+     "ts": "0:18:16",
+     "confianca": "alta",
+     "justificativa": "redação sumular fundada em precedentes reiterados, segurança jurídica e celeridade"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:31:44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha integralmente a proposta do relator",
+     "ts": "0:32:00",
+     "confianca": "alta",
+     "justificativa": "maior eficiência, segurança jurídica e previsibilidade"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha integralmente",
+     "ts": "0:35:57",
+     "confianca": "alta",
+     "justificativa": "súmula traz segurança na aplicação do direito; elogia o trabalho do relator"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator; promulga: aprova a súmula",
+     "ts": "0:36:38",
+     "confianca": "media",
+     "justificativa": "consenso colaborativo entre gabinetes; maior segurança e previsibilidade"
+    }
+   ]
+  },
+  {
+   "id": "PV2",
+   "ts": "0:36:48",
+   "processo": "53500.012094/2016",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Pedido de vista 2: recurso administrativo contra despacho decisório 27/2018 da Superintendência de Controle de Obrigações (advertência e multa por descumprimento do regulamento de universalização e do PGMU do STFC); pautado na reunião 920, vista de Vicente Aquino",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "universalização STFC",
+    "obrigação de fazer",
+    "backhaul de fibra óptica",
+    "Telefônica"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "aprovado sem divergência registrada — recurso conhecido e provido parcialmente; multa convertida em obrigação de fazer (backhaul de fibra em localidades não sede) conforme acréscimos do vistante",
+   "resumo_voto": "Relator Artur Coimbra propusera provimento parcial e redução de ofício da multa para cerca de R$ 8,3 milhões; vistante converte a multa em obrigação de fazer de backhaul de fibra (10 Gb) em localidades não sede de município, com pelo menos 60% do valor em áreas do primeiro quartil populacional e 70% disso em Norte e Nordeste; todos aderem.",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "relator, mantém proposta e acompanha os acréscimos do vistante",
+     "ts": "0:55:35",
+     "confianca": "alta",
+     "justificativa": "conversão da multa em obrigação de fazer alinha-se à política pública de expansão de infraestrutura"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha o relator com acréscimos (converte multa em obrigação de fazer)",
+     "ts": "0:36:48",
+     "confianca": "alta",
+     "justificativa": "obrigação de fazer tem caráter pedagógico e benefício tangível à sociedade; propõe ainda discutir incentivos à antecipação de metas"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com os acréscimos do vistante",
+     "ts": "0:54:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator com os acréscimos do vistante",
+     "ts": "0:58:45",
+     "confianca": "alta",
+     "justificativa": "entusiasta da conversão de multa em obrigação de fazer"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator com os acréscimos do vistante; promulga",
+     "ts": "1:02:52",
+     "confianca": "media",
+     "justificativa": "objetivo de levar conectividade às regiões desatendidas e reduzir desigualdades regionais"
+    }
+   ]
+  },
+  {
+   "id": "PV3",
+   "ts": "0:36:48",
+   "processo": "53500.002772/2020",
+   "interessado": "Claro S.A.",
+   "assunto": "Pedido de vista 3: recurso administrativo contra despacho decisório 42/2022 da Superintendência de Controle de Obrigações (advertência e multa por descumprimento do regulamento de gestão de qualidade do SMP); pautado na reunião 920, vista de Vicente Aquino",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "qualidade SMP",
+    "obrigação de fazer",
+    "backhaul de fibra óptica",
+    "Claro"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado sem divergência registrada — recurso conhecido e desprovido; multa convertida em obrigação de fazer conforme acréscimos do vistante",
+   "resumo_voto": "Relator propusera negar provimento e manter a sanção; vistante converte a multa em obrigação de fazer de backhaul de fibra óptica em localidades não sede de município; todos acompanham o relator com os acréscimos.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, vota com os acréscimos do vistante",
+     "ts": "0:54:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha o relator com acréscimos (converte multa em obrigação de fazer)",
+     "ts": "0:36:48",
+     "confianca": "alta",
+     "justificativa": "mesma fundamentação do PV2"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o relator com os acréscimos do vistante",
+     "ts": "0:55:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator com os acréscimos do vistante",
+     "ts": "0:58:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator com os acréscimos do vistante; promulga",
+     "ts": "1:02:52",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV4",
+   "ts": "1:03:19",
+   "processo": "53500.061949/2017",
+   "interessado": "ANATEL (revisão do RGC)",
+   "assunto": "Pedido de vista 4: proposta de revisão do Regulamento Geral de Direitos do Consumidor de Serviços de Telecomunicações (RGC); pautado na reunião 916, vista de Vicente Aquino",
+   "tema": [
+    "regulação normativa",
+    "direitos do consumidor",
+    "RGC",
+    "suspensão por inadimplência",
+    "atendimento presencial"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "convertido em diligência (20 dias, art. 19 do Regimento Interno)",
+   "resumo_voto": "Vistante propõe converter a deliberação em diligência de 20 dias para que as áreas técnicas (SRC, SPR, SCP) analisem petições de prestadoras, Senacon e entidades, revoguem/adequem dispositivos após a guilhotina regulatória, refaçam simulações de densidade de lojas por regiões geográficas imediatas, avaliem parcerias de representação comercial e custos da vedação de cobrança na suspensão.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: propõe converter em diligência por 20 dias",
+     "ts": "1:03:19",
+     "confianca": "alta",
+     "justificativa": "necessidade de instrução adicional sobre custos, regras de atendimento presencial, terminologia (oferta) e práticas de agentes autorizados"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "mantém o voto com o relator original e o retifica para a minuta SEI 9389461; reserva-se a rever se o processo voltar antes de sua saída",
+     "ts": "1:20:53",
+     "confianca": "alta",
+     "justificativa": "prefere minuta mais aderente à simplificação; critica medidas custosas ao setor"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha integralmente a diligência proposta pelo vistante",
+     "ts": "1:24:01",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha a conversão em diligência",
+     "ts": "1:24:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha a diligência; promulga conversão em diligência",
+     "ts": "1:24:29",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV7",
+   "ts": "1:24:46",
+   "processo": "53500.002679/2019",
+   "interessado": "Telefônica Brasil S.A.; Telcomp",
+   "assunto": "Pedido de vista 7: recursos contra despacho decisório 117/2022 da SCP que não homologou a oferta de referência de roaming nacional (ORPA) da Telefônica; vista de Alexandre Freire na reunião 923",
+   "tema": [
+    "regulação / competição SMP",
+    "oferta de referência de roaming nacional",
+    "remédios Oi Móvel (acórdão 9/2022)",
+    "exclusividade em roaming",
+    "recursos administrativos",
+    "Telefônica",
+    "Telcomp"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada (unanimidade proclamada) — pedido da Algar deferido; recursos conhecidos e providos parcialmente, nos termos da análise do relator com complementação e modificações do vistante",
+   "resumo_voto": "Vicente Aquino, relator, nega provimento ou dá provimento parcial aos recursos conforme análises 84/2023, 83/2023 e 85/2023, com análise complementar; vistante Alexandre Freire acompanha o relator exceto quanto à exclusividade, admitida só em roaming sob regime de exploração industrial ou em redes 5G standalone, com avaliação de impacto ex post em 18 meses; relator e demais acolhem.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova com a complementação e acolhe os acréscimos do vistante",
+     "ts": "2:10:27",
+     "confianca": "alta",
+     "justificativa": "acolhe a proposta de Alexandre Freire sobre exclusividade; defende efetividade dos remédios do acórdão 9/2022"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: acompanha o relator exceto quanto à exclusividade (admitida só em roaming de exploração industrial e 5G standalone); depois adere à complementação",
+     "ts": "1:26:37",
+     "confianca": "alta",
+     "justificativa": "exclusividade geral eleva barreiras à entrada e contraria precedentes e o acórdão 9/2022; justificável só onde há eficiência compensatória"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com as alterações do vistante",
+     "ts": "2:49:47",
+     "confianca": "alta",
+     "justificativa": "evita retrocesso em relação às ofertas anteriores à venda da Oi Móvel; exclusividade só onde há eficiências compensatórias"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o relator com os ajustes e o ajuste do vistante sobre exclusividade",
+     "ts": "2:52:23",
+     "confianca": "alta",
+     "justificativa": "trata diferente roaming típico e roaming em exploração industrial; sugere refletir sobre OFERTA autônoma e franquia para M2M"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "vota como relator com a complementação e acréscimos dos vistantes; promulga",
+     "ts": "2:58:04",
+     "confianca": "media",
+     "justificativa": "consenso e unanimidade em torno da efetividade dos remédios do acórdão 9/2022"
+    }
+   ]
+  },
+  {
+   "id": "PV8",
+   "ts": "1:24:46",
+   "processo": "53500.000501/2019",
+   "interessado": "Claro S.A.; Telcomp; Datora Mobile",
+   "assunto": "Pedido de vista 8: recursos contra despacho decisório 162/2022 da SCP que não homologou a ORPA de roaming nacional da Claro; vista de Alexandre Freire na reunião 923",
+   "tema": [
+    "regulação / competição SMP",
+    "oferta de referência de roaming nacional",
+    "remédios Oi Móvel (acórdão 9/2022)",
+    "exclusividade em roaming",
+    "recursos administrativos",
+    "Claro",
+    "Telcomp",
+    "Datora"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada (unanimidade proclamada) — petição da TelExperts deferida parcialmente, pedido da Algar deferido, recurso da Claro e da Telcomp provido parcialmente, recurso da Datora provido",
+   "resumo_voto": "Vicente Aquino, relator, nega provimento ou dá provimento parcial aos recursos conforme análises 84/2023, 83/2023 e 85/2023, com análise complementar; vistante Alexandre Freire acompanha o relator exceto quanto à exclusividade, admitida só em roaming sob regime de exploração industrial ou em redes 5G standalone, com avaliação de impacto ex post em 18 meses; relator e demais acolhem.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova com a complementação e acolhe os acréscimos do vistante",
+     "ts": "2:10:27",
+     "confianca": "alta",
+     "justificativa": "acolhe a proposta de Alexandre Freire sobre exclusividade; defende efetividade dos remédios do acórdão 9/2022"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: acompanha o relator exceto quanto à exclusividade (admitida só em roaming de exploração industrial e 5G standalone); depois adere à complementação",
+     "ts": "1:26:37",
+     "confianca": "alta",
+     "justificativa": "exclusividade geral eleva barreiras à entrada e contraria precedentes e o acórdão 9/2022; justificável só onde há eficiência compensatória"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com as alterações do vistante",
+     "ts": "2:49:47",
+     "confianca": "alta",
+     "justificativa": "evita retrocesso em relação às ofertas anteriores à venda da Oi Móvel; exclusividade só onde há eficiências compensatórias"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o relator com os ajustes e o ajuste do vistante sobre exclusividade",
+     "ts": "2:52:23",
+     "confianca": "alta",
+     "justificativa": "trata diferente roaming típico e roaming em exploração industrial; sugere refletir sobre OFERTA autônoma e franquia para M2M"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "vota como relator com a complementação e acréscimos dos vistantes; promulga",
+     "ts": "2:58:04",
+     "confianca": "media",
+     "justificativa": "consenso e unanimidade em torno da efetividade dos remédios do acórdão 9/2022"
+    }
+   ]
+  },
+  {
+   "id": "PV9",
+   "ts": "1:24:46",
+   "processo": "53500.002674/2019",
+   "interessado": "TIM S.A.; TelExperts; Telcomp",
+   "assunto": "Pedido de vista 9: recursos contra despacho decisório 125/2022 da SCP que não homologou a ORPA de roaming nacional da TIM; vista de Alexandre Freire na reunião 923",
+   "tema": [
+    "regulação / competição SMP",
+    "oferta de referência de roaming nacional",
+    "remédios Oi Móvel (acórdão 9/2022)",
+    "exclusividade em roaming",
+    "recursos administrativos",
+    "TIM",
+    "TelExperts",
+    "Telcomp"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada (unanimidade proclamada) — recursos de TelExperts, Telcomp e TIM providos parcialmente",
+   "resumo_voto": "Vicente Aquino, relator, nega provimento ou dá provimento parcial aos recursos conforme análises 84/2023, 83/2023 e 85/2023, com análise complementar; vistante Alexandre Freire acompanha o relator exceto quanto à exclusividade, admitida só em roaming sob regime de exploração industrial ou em redes 5G standalone, com avaliação de impacto ex post em 18 meses; relator e demais acolhem.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova com a complementação e acolhe os acréscimos do vistante",
+     "ts": "2:10:27",
+     "confianca": "alta",
+     "justificativa": "acolhe a proposta de Alexandre Freire sobre exclusividade; defende efetividade dos remédios do acórdão 9/2022"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: acompanha o relator exceto quanto à exclusividade (admitida só em roaming de exploração industrial e 5G standalone); depois adere à complementação",
+     "ts": "1:26:37",
+     "confianca": "alta",
+     "justificativa": "exclusividade geral eleva barreiras à entrada e contraria precedentes e o acórdão 9/2022; justificável só onde há eficiência compensatória"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com as alterações do vistante",
+     "ts": "2:49:47",
+     "confianca": "alta",
+     "justificativa": "evita retrocesso em relação às ofertas anteriores à venda da Oi Móvel; exclusividade só onde há eficiências compensatórias"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o relator com os ajustes e o ajuste do vistante sobre exclusividade",
+     "ts": "2:52:23",
+     "confianca": "alta",
+     "justificativa": "trata diferente roaming típico e roaming em exploração industrial; sugere refletir sobre OFERTA autônoma e franquia para M2M"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "vota como relator com a complementação e acréscimos dos vistantes; promulga",
+     "ts": "2:58:04",
+     "confianca": "media",
+     "justificativa": "consenso e unanimidade em torno da efetividade dos remédios do acórdão 9/2022"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "24",
+   "assunto": "Item 24 da pauta do Conselheiro Vicente Aquino retirado de pauta",
+   "ts": "0:11:29"
+  },
+  {
+   "id": "42",
+   "assunto": "Item 42 da pauta do Conselheiro Artur Coimbra retirado de pauta",
+   "ts": "0:11:34"
+  },
+  {
+   "id": "50",
+   "assunto": "Itens 50 e 52 da pauta do Conselheiro Alexandre Freire retirados de pauta",
+   "ts": "0:11:40"
+  },
+  {
+   "id": "PV5-PV6",
+   "assunto": "Pedidos de vista 5 e 6: prorrogação do prazo de vista por 120 dias (legenda confusa)",
+   "ts": "0:11:47"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo, valores e nomes distorcidos; minuto de quem apenas acompanha o relator é aproximado.",
+  "Presidente não nomeado na legenda: voto atribuído a Carlos Baigorri (Presidente em 2023), confianca media; inferência.",
+  "Bloco de itens 1-60 aprovado sem leitura e sem votos individuais; itens 15 e 32 aparecem apenas em comentários após o bloco.",
+  "Pedidos de vista 1, 5 e 6: legenda confusa (aprovados por unanimidade e prorrogação de vista por 120 dias), não detalhados; o nº do processo de cada um não aparece.",
+  "Relator do PV4 (RGC) é Emmanoel Campelo, que não participou desta sessão; por isso não há voto dele.",
+  "Moisés Moreira em PV7-9 e demais votos de PV7-9 compartilham o mesmo ts (aproximado); Alexandre Freire declarou ao final aderir integralmente à complementação de Vicente Aquino (2:59:45).",
+  "Processo do item 27 (53500.001003/2023) e demais números conforme legenda; podem conter erro."
+ ]
+}
