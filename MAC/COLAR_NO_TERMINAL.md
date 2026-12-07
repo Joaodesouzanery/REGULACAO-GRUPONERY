@@ -30,8 +30,9 @@ Depois de rodar 0, 1 e 2, avise no chat: **«mandei»**. A nuvem faz o pull, rei
 
 Mais detalhes: `docs/BAIXAR_DOU_NO_MAC.md`, `docs/MAC_COMANDOS.md`, `docs/SABADO.md`.
 
-## 4) Conferir se os links do DOU levam à página certa (provas dos mandatos)
+## 4) Links do DOU: achar o link certo e conferir (provas dos mandatos)
+Os links «pesquisa.in.gov.br/imprensa/…» (visualizador antigo) dão «página não encontrada». O comando abaixo primeiro **resolve** o link novo de cada ato citado (in.gov.br/web/dou/-/…, pela busca oficial) e depois confere nome e data na página. Leva ~15 a 25 min.
 Abre cada link de `documentos/agencias/provas_mandatos.csv` e confere nome e data na página. Só leitura de páginas públicas, sem senha.
 ```bash
-cd ~/REGULACAO-GRUPONERY && git add -A && git commit -qm "Mac: salva local" ; git fetch origin && git merge -X theirs --no-edit origin/claude/antt-directors-speeches-analysis-93r9hi && python3 pipeline/dou_links_mac.py && git add data/fontes_dou && git commit -qm "DOU: conferência dos links dos mandatos" ; git fetch origin && git merge -X theirs --no-edit origin/claude/antt-directors-speeches-analysis-93r9hi && git push origin HEAD
+cd ~/REGULACAO-GRUPONERY && git add -A && git commit -qm "Mac: salva local" ; git fetch origin && git merge -X theirs --no-edit origin/claude/antt-directors-speeches-analysis-93r9hi && python3 pipeline/dou_resolver_mac.py && python3 pipeline/provas_mandatos.py && python3 pipeline/dou_links_mac.py && git add data/fontes_dou documentos/agencias && git commit -qm "DOU: conferência dos links dos mandatos" ; git fetch origin && git merge -X theirs --no-edit origin/claude/antt-directors-speeches-analysis-93r9hi && git push origin HEAD
 ```

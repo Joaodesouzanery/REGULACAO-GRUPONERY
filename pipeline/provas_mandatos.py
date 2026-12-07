@@ -37,8 +37,9 @@ for ag in AGS:
         if not (mm and pdf): continue
         if not re.search(r"nomear|nomeia|exonerar|exonera|designar|reconduzir|reconduz|mandato|posse|renuncia|declarar vag|convoc", norm(t)) or re.search(r"diaria|viagem|ferias|pensao|aposentadoria|auxilio", norm(t[:3000])): continue
         corpo = norm(t)
-        L.append(dict(data=mm.group(1), pag=mm.group(3), tit=(t.split("\n\n", 1)[1][:70].strip() if "\n\n" in t else ""), url=pdf.group(1), corpo=corpo))
+        im = re.search(r"idMateria (\d+)", h[0]); L.append(dict(idm=(im.group(1) if im else ""), data=mm.group(1), pag=mm.group(3), tit=(t.split("\n\n", 1)[1][:70].strip() if "\n\n" in t else ""), url=pdf.group(1), corpo=corpo))
     ATOS[ag] = L
+RES = json.load(open(f"{R}/data/fontes_dou/links_resolvidos.json")) if os.path.exists(f"{R}/data/fontes_dou/links_resolvidos.json") else {}
 VER = json.load(open(f"{R}/data/fontes_dou/links_atos.json")) if os.path.exists(f"{R}/data/fontes_dou/links_atos.json") else {}
 IRIS = json.load(open(f"{R}/data/fontes_dou/iris_2026-11-10.json"))["links"]
 
