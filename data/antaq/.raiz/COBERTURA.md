@@ -8,10 +8,10 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | sem data | participativa | 3 | 3 | 3 |
 | sem data | diretoria | 17 | 16 | 16 |
 | sem data | audiencia | 17 | 17 | 17 |
-| 2026 | workshop | 2 | 1 | 0 |
+| 2026 | workshop | 2 | 2 | 0 |
 | 2026 | participativa | 1 | 1 | 1 |
-| 2026 | diretoria | 6 | 5 | 5 |
-| 2026 | audiencia | 6 | 5 | 5 |
+| 2026 | diretoria | 6 | 6 | 5 |
+| 2026 | audiencia | 6 | 6 | 5 |
 | 2024 | participativa | 2 | 2 | 2 |
 | 2024 | diretoria | 10 | 10 | 10 |
 | 2024 | audiencia | 14 | 14 | 14 |
@@ -37,5 +37,6 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
+- 2026-12-01 · 623ª Reunião Ordinária de Diretoria · `jcwMOmD6Nr4`
 
 Vídeos sem legenda registrados: 44 (ver `data/sem_legenda.jsonl`).
