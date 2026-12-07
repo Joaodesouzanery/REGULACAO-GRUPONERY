@@ -103,7 +103,7 @@ def fala(i, minimo=2):
     vs = [x for x in vs if x[0] >= minimo]
     return max(vs, key=lambda x: x[0])[1] if vs else None
 def sessao(i):
-    n = re.sub(r"Reuni[aã]o P[uú]blica Ordin[aá]ria( de)?", "RPO", str(i["numero"])).replace("Reunião Pública Extraordinária de", "RPE"); return (n if re.search(r"[A-Za-z]", n) else f"{n}ª reunião") + f" · item {i['item']}"
+    n = re.sub(r"Reuni[aã]o P[uú]blica Ordin[aá]ria( de)?", "RPO", str(i["numero"])).replace("Reunião Pública Extraordinária de", "RPE"); n = re.sub(r"^(\d+)\s*\(extraordin[aá]ria\)$", r"Reunião extraordinária nº \1", n); return (n if re.search(r"[A-Za-z]", n) else f"{n}ª reunião") + f" · item {i['item']}"
 def chave_proc(i): return (i["processo"] or "").strip()[:22] or (i["assunto"] or "")[:40]
 decididos = [i for i in ITS if DF.eh_decisao(i["resultado"])]
 ult_por_proc = collections.OrderedDict()
@@ -161,9 +161,24 @@ def renum(h, n, de, para):  # número da pílula e rótulo do cabeçalho da pág
 S.append(renum(F["cadeiras"], 1, "02 · Mandatos", "01 · Controle da diretoria"))
 S.append(renum(F["quem"].replace("Diretoria em exercício em ", "Diretoria na última reunião analisada, "), 2, "01 · Quem decide", "02 · Quem decide"))
 # Painel 01/02/03
+def interessado_txt(i):
+    """linha «Interessado» do item: só quando ajuda o leitor (parte diferente da empresa, citada, ato da agência, grafia incerta)"""
+    it = i["interessado"] or ""
+    if not it: return ""
+    prim = re.sub(r"\s*\([^)]*\)?", "", it.split(";")[0]).strip()
+    rxn = re.compile(r"(?i)" + re.escape(nome_curto.split()[0]))
+    if re.match(r"(?i)(superintend|ag[eê]ncia|diretoria|comiss[aã]o|ger[eê]ncia|procuradoria)", prim): t = f"Ato da {NOME}"
+    elif rxn.search(prim): t = ""
+    elif rxn.search(it): t = f"Interessado: {corta(prim, 40)}; {nome_curto} citada"
+    else: t = f"Interessado: {corta(prim, 40)}"
+    if EMP.get("regex_grafia_incerta") and re.search(EMP["regex_grafia_incerta"], it): t = (t + "; " if t else "") + "grafia do nome na legenda a confirmar"
+    return t
 def linha_dec(i):
     v = fala(i, 3); tr = f'«{E(corta(v["trecho"], 78))}»' if v else ""
-    return [f'{fmtd(i["data"])}<br><span style="color:#6B7780">{E(sessao(i))}</span>', E(corta(i["assunto"], 62)) + (f'<br><span style="color:#6B7780">Interessado: {E(corta(re.sub(r"\s*\([^)]*\)?", "", i["interessado"].split(";")[0]), 40))}</span>' if i["interessado"] and not re.search(r"(?i)" + re.escape(nome_curto.split()[0]), i["interessado"]) else ""), E(nome_rel(i["relator"]) or "—"), f"<b>{E(rot(i))}</b>", (f"<i>{tr}</i> " if tr else "") + f'<a href="{minuto(i, v)}">▶ minuto</a>']
+    extra = interessado_txt(i)
+    if classe(i) in DF.SEM_DECISAO and re.search(r"consulta p[uú]blica", i["assunto"] or "", re.I) and re.search(r"\d\d/\d\d a \d\d/\d\d", i["assunto"] or ""): extra = (extra + "; " if extra else "") + "datas previstas na pauta; abertura não confirmada"
+    if classe(i) in DF.SEM_DECISAO and i["data"] < (HOJE - datetime.timedelta(days=730)).isoformat(): extra = (extra + "; " if extra else "") + f"item de {i['data'][:4]}: desfecho possivelmente fora da base"
+    return [f'{fmtd(i["data"])}<br><span style="color:#6B7780">{E(sessao(i))}</span>', E(corta(i["assunto"], 62)) + (f'<br><span style="color:#6B7780">{E(extra)}</span>' if extra else ""), E(nome_rel(i["relator"]) or "—"), f"<b>{E(rot(i))}</b>", (f"<i>{tr}</i> " if tr else "") + f'<a href="{minuto(i, v)}">▶ minuto</a>']
 cab5 = ["Sessão", "Assunto", "Relator", "Resultado", "Trecho e vídeo"]; l5 = ["17%", "31%", "11%", "11%", "30%"]
 p1 = d.tabela(cab5, [linha_dec(i) for i in decididos[:2]], l5)
 TEMA_ITS = []; TEMA_TAB = ""
@@ -173,10 +188,10 @@ if len(decididos) < 6 and EMP.get("regex_tema"):   # poucos itens da empresa: mo
     TEMA_TAB = (f'<h3 class="h3s">No tema da empresa: decisões recentes da diretoria sobre o assunto (a empresa não é parte)</h3>' + d.tabela(cab5, [linha_dec(x) for x in TEMA_ITS], l5)) if TEMA_ITS else ""
 p2 = d.tabela(cab5, [linha_dec(i) for i in abertos[:2]], l5) if abertos else "<p>Nenhum processo da empresa ficou sem decisão posterior localizada nas reuniões analisadas.</p>"
 if PAUTA:
-    p3 = d.agenda_cards(cal, 2) + d.tabela(["Reunião", "Item", "Assunto", "Relator"], [[f'{E(str(p.get("reuniao")))}ª · {fmtd(p.get("data"))}', E(str(it.get("item"))), E(corta(it.get("assunto"), 130)), E(it.get("relator") or "—")] for p, it in PAUTA[:3]], ["17%", "7%", "60%", "16%"])
+    p3 = d.agenda_cards(cal, 3) + d.tabela(["Reunião", "Item", "Assunto", "Relator"], [[f'{E(str(p.get("reuniao")))}ª · {fmtd(p.get("data"))}', E(str(it.get("item"))), E(corta(it.get("assunto"), 130)), E(it.get("relator") or "—")] for p, it in PAUTA[:3]], ["17%", "7%", "60%", "16%"])
 else:
     ult_cal = max((p for p in ld(f"{D}/calendario.json", [])), key=lambda x: x["data"], default=None)
-    p3 = (d.agenda_cards(cal, 2) if cal else "<p>Calendário das próximas reuniões ainda não divulgado pela agência.</p>") + (f"<p>Pauta com item da empresa: <b>não localizada</b> em {NOME} até {fmtd(HOJE.isoformat())}.</p>" if __import__("glob").glob(f"{D}/pautas/*.json") else "<p>Pauta da próxima reunião ainda não conferida: a agência a publica poucos dias antes.</p>")
+    p3 = (d.agenda_cards(cal, 3) if cal else "<p>Calendário das próximas reuniões ainda não divulgado pela agência.</p>") + (f"<p>Pauta com item da empresa: <b>não localizada</b> em {NOME} até {fmtd(HOJE.isoformat())}.</p>" if __import__("glob").glob(f"{D}/pautas/*.json") else "<p>Pauta da próxima reunião ainda não conferida: a agência a publica poucos dias antes.</p>")
 S.append(d.tecnica("03 · Onde a empresa está hoje na diretoria", "O que decidiu, o que está em aberto e o que vem a seguir",
                    d.whitepaper("", [("O que a diretoria decidiu", '<div class="dense">' + p1 + "</div>"), ("O que está em aberto" + (f" ({min(2, len(abertos))} de {len(abertos)})" if len(abertos) > 2 else ""), '<div class="dense">' + p2 + "</div>"), ("O que vem a seguir", p3)]), AG,
                    "Resultado = o que consta na reunião, sem juízo de ganho ou perda. Em aberto = última etapa é vista, retirada ou adiamento, sem decisão posterior localizada. Legenda automática: nomes e valores podem errar.", LOGO))
@@ -226,7 +241,7 @@ S.append(d.tecnica("05 · O que você recebe depois", "Radar, alerta e boletim: 
                    "Miniaturas montadas com os dados desta empresa. Os documentos do acompanhamento seguem o mesmo padrão de conferência: trechos literais com link no minuto e limites da base."))
 S.append(d.tecnica("06 · Cobertura e conferência", "Até onde vai a base e o que ainda falta",
                    '<div class="dense">' + d.tabela(["Item", "Situação"], [["<b>Itens em que a empresa é parte ou citada</b>", f"{len(ITS)} em {n_reun} datas de reunião, de {fmtd(min(ds))} a {fmtd(max(ds))}; {len(decididos)} com decisão; {len(abertos)} processos sem decisão posterior localizada"],
-                                                 ["<b>Como o recorte foi feito</b>", "empresa como parte (interessado) ou citada no assunto, com regras de exclusão; itens em bloco não entram"],
+                                                 ["<b>Como o recorte foi feito</b>", "empresa como parte (interessado) ou citada no assunto, com regras de exclusão; itens em bloco não entram" + (f"; nome anterior: {EMP['nota_nome_anterior']}" if EMP.get("nota_nome_anterior") else "")],
                                                  ["<b>Conferência</b>", "amostra cega de votos por diretor ≈94–95% de concordância (2019–2026); trechos literais 100% encontrados na transcrição; links testados: minuto a até 15 s da fala"],
                                                  ["<b>Limites</b>", "legenda automática (nomes e valores podem errar); votos escritos completos (SEI) e itens sigilosos não estão nos vídeos; reuniões virtuais não têm vídeo" + (f"; {FALTA} vídeos de reunião da agência (a maioria clipes de 2018) ainda aguardam análise e não entram nos números" if FALTA else "")],
                                                  ["<b>Não incluído nesta peça</b>", "previsão de voto e placar (faz parte do serviço contratado)"]], ["22%", "78%"]) + "</div>" +

@@ -155,12 +155,23 @@ def ficha(n):
     ato = o["ato"]; linhas = []
     if eh_tit(o):
         rec = ", recondução" if o.get("ordem_mandato") and o["ordem_mandato"] > 1 else ""
-        linhas.append(f"<b>Mandato:</b> {fmtd(o['inicio'])} a {fmtd(o['fim_legal'])}{rec}" + (f" <i>(fim a conferir)</i>" if ato.get("nota") else ""))
+        per = [x for x in (m.get("periodos") or []) if x.get("de")]
+        if len(per) >= 2 and re.search(r"recondu", str(per[-1].get("tipo", "")), re.I) and per[-1]["de"] > (per[0].get("ate") or ""):
+            # recondução com intervalo fora do cargo: mostra os dois períodos, sem juntar
+            linhas.append(f"<b>Mandato:</b> recondução desde {fmtd(per[-1]['de'])} a {fmtd(o['fim_legal'])} <i>(1º mandato: {fmtd(per[0]['de'])} a {fmtd(per[0]['ate'])})</i>" + (f" <i>(fim a conferir)</i>" if ato.get("nota") else ""))
+            o = dict(o); o["posse"] = None
+        else:
+            linhas.append(f"<b>Mandato:</b> {fmtd(o['inicio'])} a {fmtd(o['fim_legal'])}{rec}" + (f" <i>(fim a conferir)</i>" if ato.get("nota") else ""))
         if o.get("posse") and o["posse"] != o["inicio"]: linhas[-1] = linhas[-1].replace(f" a {fmtd(o['fim_legal'])}", f" a {fmtd(o['fim_legal'])}, posse {fmtd(o['posse'])}", 1)
     else:
         linhas.append(f"<b>{E(papel(n).split(' ', 1)[1].capitalize())}</b> desde {fmtd(o['inicio'])}"
                       + (f" · <b>Cadeira {E(cd['cadeira'].replace('Diretoria ', ''))}</b> {E(vaga_texto(cd))}" if cd.get("_vaga_desde") else ", sem prazo fixo"))
     linhas.append(f"<b>Ato:</b> {ato_html(ato)}")
+    _md = re.search(r"Decreto de (\d\d)/(\d\d)/(\d{4})", str(m.get("ato_dou") or ""))
+    if _md and eh_tit(o) and o.get("inicio"):
+        _ad = f"{_md.group(3)}-{_md.group(2)}-{_md.group(1)}"
+        if (datetime.date.fromisoformat(o["inicio"]) - datetime.date.fromisoformat(_ad)).days > 60: linhas[-1] += f" <i>(nomeação anterior ao exercício, que começa em {fmtd(o['inicio'])})</i>"
+
     if ato.get("incerto"): ASTER.append((nome_c, ato.get("motivo")))
     if ato.get("nota"): FIMPEND.append((n, fim_motivo(ato["nota"])))
     ant = sorted([(x, c_) for c_ in CAD for x in c_["ocupantes"] if x["nome_chave"] == n and x is not o and x.get("saida")], key=lambda t: t[0]["saida"])
@@ -220,7 +231,10 @@ def pg_cadeiras():
         if atual:
             ato_l = ato_html(atual["ato"]) + (" <i>(fim a conferir)</i>" if atual["ato"].get("nota") else "")
             if atual["ato"].get("incerto"): ast.append(atual["nome"])
-            if eh_tit(atual):
+            _mm = (atual.get("_m") or {}); _per = [x for x in (_mm.get("periodos") or []) if x.get("de")]
+            if eh_tit(atual) and len(_per) >= 2 and re.search(r"recondu", str(_per[-1].get("tipo", "")), re.I) and _per[-1]["de"] > (_per[0].get("ate") or ""):
+                info = f"Titular · recondução desde {fd(_per[-1]['de'])} → {fd(atual['fim_legal'])} (1º mandato {fd(_per[0]['de'])} a {fd(_per[0]['ate'])})"
+            elif eh_tit(atual):
                 info = f"Titular{' · ' + str(atual['ordem_mandato']) + 'º mandato' if atual.get('ordem_mandato') else ''} · mandato {fd(atual['inicio'])} → {fd(atual['fim_legal'])}" + (f" · posse {fd(atual['posse'])}" if atual.get("posse") and atual["posse"] != atual["inicio"] else "")
             else:
                 info = f"{E(vaga_texto(cd).split(',')[0].capitalize())} · designação em {fd(atual['inicio'])}, sem prazo fixo"
