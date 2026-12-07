@@ -1,0 +1,526 @@
+{
+ "meta": {
+  "video_id": "CShtyAKev2I",
+  "fonte": "legenda automática do YouTube; falantes inferidos (rótulos {..} frequentemente trocados); ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "RD 1196",
+  "data": "2026-12-04",
+  "formato": "videoconferência (Teams)",
+  "presidente_da_sessao": "Artur Neto (Diretor-Geral)",
+  "diretores_presentes": [
+   "Artur Neto",
+   "Symone Araújo",
+   "Pietro Mendes",
+   "Julio Nishida",
+   "Amanda Gondim"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião 1196 de 04/12/2026, videoconferência (Teams); 9 itens da sessão regulatória pública; sessão administrativa seguinte não transmitida.",
+   "Diretor-Geral Artur Neto (citado na legenda como Arthur Odht/Geraldo) conduziu a sessão e votou por último, em todos os itens.",
+   "Itens 1 e 9 relatados por Amanda Gondim (diretora substituta); itens 2 a 8 por Symone Araújo.",
+   "Itens 5 e 6 retornaram de pedido de vista; Amanda Gondim disse que a vista foi do diretor Fernando (anterior), por otimização de pauta e não por questão de mérito.",
+   "Symone Araújo com falhas de conexão: interrupções por volta de 1:48:38 (item 5) e 2:20:23 a 2:25:53 (item 7); o voto do item 7 foi retomado.",
+   "Ao final (3:08:23), Julio Nishida fez considerações finais sobre segurança pública, PEC da Segurança Pública (aprovada em 3/12/2026), PLP 109/2025 e PL 399/2025; não é voto."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:05",
+   "processo": "48610 00 35 41 de 2006 (número como dito na legenda; provável 48610.003541/2026, não confirmado)",
+   "interessado": "Superintendência de Biocombustíveis e Qualidade de Produtos (SBQ); agentes do novo PMQC (distribuidores, TRRs, revendas, terminais terrestres e aquaviários, produtores); laboratórios credenciados (UFG no piloto)",
+   "assunto": "Revisão da Resolução ANP 790/2019 (novo PMQC, ação regulatória 4.7 da Agenda 2025/2026): aprovação do relatório de AIR, da minuta (sem alteração do art. 22 da Res. 852/2021 e sem referências a formuladores) e consulta pública de 45 dias seguida de audiência pública, com novo cronograma",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, AIR)",
+    "qualidade de combustíveis / PMQC",
+    "fiscalização do abastecimento",
+    "inadimplência e vedação de comercialização",
+    "terminais e bases compartilhadas"
+   ],
+   "relator": "Amanda Gondim",
+   "resultado": "aprovado por unanimidade (5 a 0)",
+   "resumo_voto": "Aprovados o relatório de AIR (com dispensa de consulta pública na fase anterior, conforme o voto), a minuta de resolução com exclusão dos formuladores (atividade suspensa, objeto de processo próprio), consulta pública de 45 dias (dezembro/2026 a janeiro/2027), audiência em fevereiro e conclusão até junho/2027. Inclui terminais como agentes monitorados, contratação por base, responsável pela contratação do laboratório (administrador da base compartilhada, operador do terminal, proprietário da base individual), vedação de comercializar para inadimplentes e fim do número fixo de coletas.",
+   "votos": [
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "relatora, aprova AIR, minuta ajustada, consulta e audiência públicas",
+     "ts": "0:01:45",
+     "justificativa": "novo PMQC transfere o custeio aos agentes monitorados e cobre regiões sem monitoramento; reforça instrumentos contra inadimplência; exclui formuladores porque a atividade está suspensa; consulta pública permite aprimorar a minuta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha integralmente o voto da relatora",
+     "ts": "0:27:50",
+     "justificativa": "valor duplo do PMQC (retrato da qualidade e vetor de inteligência da fiscalização); sorteio de coletas traz imprevisibilidade; pede que SBQ priorize universidades e instituições de pesquisa na contratação dos laboratórios, em minuta ou editais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relato e o voto da diretora Amanda",
+     "ts": "0:36:05",
+     "justificativa": "programa importante frente a contingenciamento orçamentário; elogia a equipe",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente a proposta da relatora",
+     "ts": "0:37:18",
+     "justificativa": "implantação efetiva do novo PMQC; desafios: laboratórios, inadimplência e aleatoriedade; vedação a inadimplentes traz isonomia com a revenda (Res. 950/2023) sem comprometer o abastecimento; exclusão dos formuladores; participação social corre em paralelo à auditoria do TCU",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora (diretor-geral, proclama aprovação por unanimidade)",
+     "ts": "0:49:45",
+     "justificativa": "fortalecer o PMQC tradicional onde viável e expandir o novo modelo; resolver a inadimplência dos agentes",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:50:30",
+   "processo": "48610 229753 de 2024 (como dito: 48610 229 753 de 2024)",
+   "interessado": "Instituto Brasileiro de Petróleo, Gás e Biocombustíveis (IBP); Superintendência de Pesquisa, Inovação e Transição Energética (SPT); empresas de energia e startups do programa NAVE ANP",
+   "assunto": "Programa ANP de Empreendedorismo (NAVE ANP): acordo de cooperação técnica com o IBP para gestão administrativa e financeira e edital da segunda edição",
+   "tema": [
+    "acordo de cooperação técnica",
+    "pesquisa, desenvolvimento e inovação (cláusula de PDI)",
+    "startups / inovação aberta",
+    "institucional"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 a 0)",
+   "resumo_voto": "Aprovados o ACT com o IBP (sem transferência de recursos entre ANP e IBP), o edital da 2ª edição e anexos, e autorizada a SPT a readequar o calendário (seção 16 do edital). Novidades: duas modalidades por TRL (5 a 7 até R$ 2,5 mi; 7 a 8 até R$ 5 mi), execução de 24 meses, prioridade regional (Norte, Nordeste, Centro-Oeste), 4 macrotemas e 20 desafios, aporte mínimo global de R$ 50 mi (R$ 7,5 mi por petroleira no comitê gestor). A 1ª edição mobilizou R$ 31,5 mi, 262 propostas e 21 startups.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova ACT com o IBP, edital da 2ª edição e readequação do calendário",
+     "ts": "0:52:31",
+     "justificativa": "caráter inovador do NAVE; resultados da 1ª edição; aperfeiçoamentos de TRL, prazo, participação regional e escopo; parecer da Procuradoria condicionado e atendido; ACT permite edições subsequentes sem novo instrumento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:05:34",
+     "justificativa": "construção do edital incorporou lições da 1ª edição; parceria com o IBP consolidada; ecossistema de inovação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha integralmente o voto da diretora Simone",
+     "ts": "1:08:43",
+     "justificativa": "instrumento de fomento que conecta desafios da indústria, startups e instituições científicas, transformando recursos de PDI em soluções",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relato e voto da diretora Simone",
+     "ts": "1:10:13",
+     "justificativa": "NAVE é projeto fantástico; reuniões com selecionados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora (diretor-geral, proclama aprovação por unanimidade)",
+     "ts": "1:10:45",
+     "justificativa": "projeto importante com bons resultados para a comunidade de startups, pesquisa e desenvolvimento",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:11:00",
+   "processo": "48610 219807 de 2025 (como dito: 48610 219 807 2025)",
+   "interessado": "Petrobras (operadora), Repsol Sinopec Brasil, Equinor Brasil Energia e PRI Forte (partes do AIP); Superintendência de Desenvolvimento da Produção (SDP); jazida Arapuá (pré-sal da Bacia de Campos, entre Albacora Leste e Roncador; FPSO Forte)",
+   "assunto": "Aprovação do plano de desenvolvimento (PD) da jazida individualizada de Arapuá e autorização para início da produção de poço antes da aprovação do acordo de individualização da produção (AIP)",
+   "tema": [
+    "exploração e produção",
+    "plano de desenvolvimento",
+    "individualização da produção (AIP) / unitização",
+    "pré-sal / Bacia de Campos"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 a 0)",
+   "resumo_voto": "Aprovado o PD (investimento estimado de US$ 116 milhões, uso de infraestrutura existente, até fim da concessão de Albacora Leste em dez/2031); autorizado o início da produção do poço antes do AIP; determinado o envio, em até 12 meses antes do início da produção do poço, de estudos de viabilidade do projeto contingente (dois produtores e um injetor) e cronograma de novos investimentos; AIP ajustado em 60 dias da notificação.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova PD, autoriza produção antecipada e fixa condicionantes",
+     "ts": "1:11:56",
+     "justificativa": "legislação admite produção antes do AIP com justificativa técnica e interesse público; antecipa participações governamentais e dados de reservatório; medição conforme RTM; AIP com ajustes que a operadora se comprometeu a reapresentar em 60 dias; estudos para ampliar fator de recuperação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha integralmente o voto da diretora Simone",
+     "ts": "1:22:59",
+     "justificativa": "proposta reúne fundamentos técnicos, jurídicos e regulatórios suficientes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha integralmente o voto da diretora Simone Araújo",
+     "ts": "1:23:41",
+     "justificativa": "sem considerações adicionais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relato e voto da diretora Simone Araújo",
+     "ts": "1:23:59",
+     "justificativa": "",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora (diretor-geral, proclama aprovação por unanimidade)",
+     "ts": "1:24:08",
+     "justificativa": "",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:24:20",
+   "processo": "48610 219879 de 2022 (como dito: 48610 219 879 de 2022)",
+   "interessado": "Cegás (Companhia de Gás do Ceará); Petrobras; TAG (Transportadora Associada de Gás); Superintendência de Infraestrutura e Movimentação (SIM)",
+   "assunto": "Dupla cobrança da parcela de transporte nos contratos de compra e venda de gás natural entre Petrobras e Cegás em 2022 e determinação de ressarcimento",
+   "tema": [
+    "gás natural",
+    "transporte de gás / parcela de transporte",
+    "solução de controvérsias entre agentes",
+    "ressarcimento"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 a 0)",
+   "resumo_voto": "Determinado à Petrobras ressarcir a Cegás em R$ 24.806.679 (bruto R$ 27.202.921 menos desconto de R$ 2.396.252 do termo de encerramento de pendências), atualizado conforme a cláusula 6.1.1 do contrato; registrado que o cálculo usa a parcela postal cobrada pela Petrobras sem recálculo e que não há validação formal da metodologia pela ANP. Valores como lidos da legenda.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, determina ressarcimento de R$ 24.806.679 à Cegás",
+     "ts": "1:24:56",
+     "justificativa": "ANP tem competência regulatória para dirimir a controvérsia; receitas de terceiros revertidas à Petrobras via desconto na TAG coincidem com o encargo de capacidade cobrado da Cegás (duplicidade); condicionar ao recálculo da parcela de transporte ampliaria o objeto; sem validação da metodologia da Petrobras",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha integralmente o voto da diretora Simone",
+     "ts": "1:41:53",
+     "justificativa": "de acordo com o valor, critérios de atualização e apuração da área técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha integralmente o voto da diretora relatora",
+     "ts": "1:42:30",
+     "justificativa": "elogia a profundidade técnica da SIM",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relato e voto da diretora Simone",
+     "ts": "1:42:55",
+     "justificativa": "",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora (diretor-geral, proclama aprovação por unanimidade)",
+     "ts": "1:43:02",
+     "justificativa": "",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:43:02",
+   "processo": "48610 215530 de 2026 (como dito: 48610215530 de 2026)",
+   "interessado": "Distribuidora de Combustíveis Sahara S.A. (requerente); Superintendência de Distribuição e Logística (SDL); SFI (fiscalização); Terminal Arujá",
+   "assunto": "Pedido de reconsideração da decisão de diretoria 482/2026 (revogação cautelar de autorização de distribuidora de combustíveis líquidos e de filiais); retorno de pedido de vista da reunião de 29/10/2026",
+   "tema": [
+    "distribuição de combustíveis",
+    "revogação cautelar de autorização",
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "nafta / adulteração de gasolina A",
+    "operação Fluxo Oculto / Carbono Oculto"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 a 0)",
+   "resumo_voto": "Pedido conhecido (tempestivo) e indeferido no mérito, mantida a DD 482/2026; efeito suspensivo não apreciado autonomamente; registrado que os efeitos da cautelar permanecem suspensos enquanto vigente a liminar do TRF-3 (agravo de instrumento), sem prejuízo do processo de revogação definitiva. Item retornou de vista; a vista, dita em reunião anterior por diretor substituído (Fernando Moura), não foi sobre o mérito.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora (retorno de vista), conhece e indefere o pedido de reconsideração",
+     "ts": "1:44:06",
+     "justificativa": "indícios convergentes de desvio de produtos de marcação compulsória para adulterar gasolina A (documentos fiscais, registros logísticos, marcador químico); medida é preventiva; extensão às filiais justificada; contraditório diferido admitido; PFNP pelo indeferimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha integralmente integralmente a relatora",
+     "ts": "1:52:43",
+     "justificativa": "vista anterior foi só por otimização da pauta, sem questão sobre o processo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha integralmente integralmente o voto da relatora",
+     "ts": "1:53:24",
+     "justificativa": "contextualiza a revogação cautelar como desdobramento da operação Fluxo Oculto (2ª fase da Carbono Oculto); PLP 109, projeto PISTA e acordo com a PRF dão ferramentas sistematizadas; decisão respeita a liminar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relato e voto da diretora Simone",
+     "ts": "2:01:44",
+     "justificativa": "concorda também com as explicações de Julio Nishida",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora (diretor-geral, proclama aprovação por unanimidade)",
+     "ts": "2:01:57",
+     "justificativa": "",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "2:02:00",
+   "processo": "48610 215531 de 2026 (como dito: 48610 215 531 de 2026)",
+   "interessado": "Petro Reconcave (grafia incerta na legenda: Petro Rente/Petro Reconcave) Distribuidora de Combustíveis S.A. (requerente); SDL; SFI; terminal em Paulínia",
+   "assunto": "Pedido de reconsideração da decisão de diretoria 483/2026 (revogação cautelar de autorização de distribuição de combustíveis líquidos e de filiais); retorno de vista",
+   "tema": [
+    "distribuição de combustíveis",
+    "revogação cautelar de autorização",
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "nafta / adulteração de gasolina A"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 a 0)",
+   "resumo_voto": "Pedido conhecido e indeferido no mérito, mantida a DD 483/2026; efeito suspensivo não apreciado autonomamente em razão do exame de mérito; defesa e alegações finais asseguradas no processo de revogação definitiva.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, conhece e indefere o pedido de reconsideração",
+     "ts": "2:02:49",
+     "justificativa": "indícios convergentes de desvio (notas fiscais, volumes, motoristas, veículos, rastreamento, marcador químico e não conformidades de enxofre e octanagem em combustível interditado); cautelar é preventiva; alternativas da empresa não demonstradas igualmente eficazes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha integralmente integralmente o voto da diretora Simone",
+     "ts": "2:08:58",
+     "justificativa": "sem nada a acrescentar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha integralmente integralmente o voto da diretora Simone",
+     "ts": "2:09:11",
+     "justificativa": "comentários do item anterior valem também para este",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente o relato e voto",
+     "ts": "2:09:24",
+     "justificativa": "",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora (diretor-geral, proclama aprovação por unanimidade)",
+     "ts": "2:09:28",
+     "justificativa": "",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "2:09:28",
+   "processo": "48610 206024 de 2026 (como dito: 48610 206 024 de 2026)",
+   "interessado": "Petróleo Brasileiro S.A. (Petrobras, requerente); Superintendência de Defesa da Concorrência (SDC)",
+   "assunto": "Pedido de reconsideração da Petrobras contra a decisão de diretoria 490/2026 (manutenção da metodologia do preço de referência da subvenção econômica à importação de GLP, Res. ANP 1000/2026 alterada pela 1002/2026)",
+   "tema": [
+    "GLP",
+    "subvenção econômica à importação",
+    "preço de paridade de importação (PPI)",
+    "recursos administrativos",
+    "regulação de preços de referência"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 a 0)",
+   "resumo_voto": "Pedido conhecido e indeferido, mantida a DD 490/2026. SDC reconheceu que a lei não restringe o PPI às cotações Platts de Suape e Santos, mas concluiu que os custos logísticos adicionais propostos pela Petrobras (cerca de R$ 577/t) poderiam superestimar o custo, com sobreposição ao PPI e premissas inadequadas de transporte rodoviário; baixa execução orçamentária não prova inadequação.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, conhece e indefere o pedido de reconsideração (mantém DD 490/2026)",
+     "ts": "2:10:15",
+     "justificativa": "contraditório assegurado pela disponibilização posterior dos documentos; acolhe a NT 262/2026 da SDC e o parecer da PFNP; risco de superestimar custos de disponibilização do GLP; ausência de elementos de maior representatividade econômica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha integralmente integralmente o voto da diretora Simone",
+     "ts": "2:28:29",
+     "justificativa": "impacta metodologia da subvenção e o abastecimento; consistência da instrução",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha integralmente integralmente o voto da diretora relatora",
+     "ts": "2:29:51",
+     "justificativa": "elogia SDC, sobrecarregada com as subvenções em andamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente integralmente o relato e voto da diretora Simone",
+     "ts": "2:30:20",
+     "justificativa": "acatar o pedido misturaria PPI com agregação de custos e remuneraria ineficiência (falta de terminais de GLP); referências públicas são a decisão técnica mais acertada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora (diretor-geral, proclama aprovação por unanimidade)",
+     "ts": "2:32:05",
+     "justificativa": "",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "2:32:05",
+   "processo": "48610 218862 de 2025 (como dito: 48610 218 862 de 2025)",
+   "interessado": "Resende Bueno e Cia Ltda (recorrente; autorizações SDL 125 e 126 de 2025, produção de óleos lubrificantes acabados industriais; Guaxupé/MG); SDL",
+   "assunto": "Recurso administrativo contra revogação de autorizações (operação de instalações e produção de lubrificantes acabados) por ausência de regularidade ambiental",
+   "tema": [
+    "distribuição e logística",
+    "lubrificantes",
+    "revogação de autorização",
+    "recursos administrativos",
+    "licenciamento ambiental"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (5 a 0)",
+   "resumo_voto": "Recurso conhecido (tempestivo) e não provido, mantida a revogação das autorizações SDL 125 e 126/2025 (art. 19, II, da Res. 960/2023 e Res. 941/2023). A legenda traz «gar-lhe provimento», lido como «negar-lhe provimento» pelo contexto e pelo voto de Amanda Gondim.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, conhece e nega provimento ao recurso",
+     "ts": "2:32:52",
+     "justificativa": "licenças da matriz não contemplam a atividade de lubrificantes; sem protocolo de transferência da licença da filial; boa-fé e impactos econômicos não suprem requisito normativo; sem prazo adicional ou sobrestamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha integralmente integralmente o voto da diretora relatora",
+     "ts": "2:43:12",
+     "justificativa": "ponto central é a ausência de comprovação da regularidade ambiental",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha integralmente integralmente o voto da diretora relatora",
+     "ts": "2:44:21",
+     "justificativa": "robustez da instrução da SDL",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente integralmente o relato e voto da diretora Simone",
+     "ts": "2:44:52",
+     "justificativa": "",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora (diretor-geral, proclama aprovação por unanimidade)",
+     "ts": "2:44:57",
+     "justificativa": "",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "2:44:57",
+   "processo": "48610 227021 de 2025 (como dito: 48610 227 021; legenda traz sufixo «2025-85»)",
+   "interessado": "Transportadora Brasileira Gasoduto Bolívia-Brasil (TBG, recorrente); Petrobras; SIM; SDC; trecho de Garuva (SC) do Gasbol; contratos TCO e contratos legados",
+   "assunto": "Recurso da TBG contra despacho 6/2026 da SIM sobre o rateio do investimento de substituição do trecho de Garuva (mudança de classe de locação) e a cláusula do TCO que isenta a Petrobras",
+   "tema": [
+    "gás natural",
+    "transporte de gás / Gasbol",
+    "remuneração de investimento e base regulatória de ativos",
+    "recursos administrativos",
+    "defesa da concorrência"
+   ],
+   "relator": "Amanda Gondim",
+   "resultado": "aprovado por unanimidade (5 a 0)",
+   "resumo_voto": "Recurso conhecido e não provido, mantido o despacho SIM 6/2026; ciência a TBG e Petrobras. Rateio do investimento entre contratos de entrada/saída e TCO segue o uso da infraestrutura (R$ 39,6 mi aos contratos de entrada e saída e R$ 8,8 mi ao TCO, valores da legenda); cobrança entre as partes cabe ao contrato (negociação e arbitragem); sem repasse aos demais carregadores; sem indício para comunicar ao CADE.",
+   "votos": [
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "relatora, conhece e nega provimento ao recurso da TBG",
+     "ts": "2:45:55",
+     "justificativa": "a ANP definiu o rateio regulatório, mas a cobrança da Petrobras depende do TCO (pré-pagamento de capacidade, negociação e arbitragem); repasse aos demais carregadores faria pagarem acima do uso; sem prova de conduta anticompetitiva nem de prejuízo; remessa ao CADE não se justifica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha integralmente integralmente o voto da diretora relatora",
+     "ts": "3:03:46",
+     "justificativa": "destaca o trabalho da SIM e da relatora",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha integralmente integralmente o relato e o voto da diretora Amanda",
+     "ts": "3:04:06",
+     "justificativa": "com o pré-pagamento do TCO, o risco está dentro do contrato; sem razão para prover",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha integralmente integralmente o voto da relatora",
+     "ts": "3:04:44",
+     "justificativa": "investimento necessário pela classe de locação; negociação entre Petrobras e TBG, sem repassar custos a usuários que não deram causa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora (diretor-geral, proclama aprovação por unanimidade)",
+     "ts": "3:06:07",
+     "justificativa": "separar a questão regulatória (rateio entre carregadores, incluindo o TCO) da disputa comercial entre as partes",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processo e valores podem estar errados. Números de processo foram transcritos como ditos; o do item 1 (48610 00 35 41 de 2006) é provavelmente incorreto na legenda.",
+  "Nomes na legenda: Arthur Odht/Geraldo = Artur Neto; Simone Araújo = Symone Araújo; Julio Nishida também como Neshida/Nishimura/Juliano Chida; Amanda Monteiro/Golde = Amanda Gondim. Rótulos de falante entre chaves são pouco confiáveis; atribuição feita por passagens de palavra e conteúdo.",
+  "Itens 5, 6 e 7 citam anos de documentos como 2016 na legenda (ex.: DD 483/2016, análise 213/2016), lidos como 2026 pelo contexto; a grafia da empresa do item 6 é incerta (Petro Rente / Petro Reconcave).",
+  "Ts de quem apenas acompanha o relator são aproximados (início da fala). Em vários itens a ordem de votação seguiu: relator, Amanda, Julio, Pietro, Artur; no item 9, Simone votou depois de Pietro.",
+  "Item 5: a pessoa que pediu vista em 29/10/2026 (Fernando Moura, segundo a fala de Amanda Gondim) não é diretor atual; vista não identificada com certeza.",
+  "Item 1: a legenda diz que a resolução foi aprovada por unanimidade; houve dispensa de consulta pública na fase de AIR segundo o voto, trecho confuso na legenda.",
+  "Valores em reais e volumes (itens 2, 4, 9) conforme a legenda; conferir no vídeo antes de uso externo.",
+  "Sessão administrativa posterior não transmitida; sem itens sigilosos na parte pública."
+ ]
+}
