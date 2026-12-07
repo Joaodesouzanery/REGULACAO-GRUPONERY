@@ -1,5 +1,7 @@
 # Comandos do Mac (copiar e colar, um bloco por vez)
 
+> **Comandos atuais para colar: `MAC/COLAR_NO_TERMINAL.md`** (a senha do DOU é pedida pelo próprio script; não use `read`/`export`).
+
 Abra o Terminal e entre na pasta do projeto:
 ```bash
 cd ~/REGULACAO-GRUPONERY

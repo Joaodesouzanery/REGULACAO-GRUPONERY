@@ -1,5 +1,7 @@
 # Rotina de sábado de manhã (Mac → GitHub → chat)
 
+> **Comandos atuais para colar: `MAC/COLAR_NO_TERMINAL.md`** (a senha do DOU é pedida pelo próprio script; não use `read`/`export`).
+
 O agendamento roda sozinho todo **sábado às 08:00**, se o Mac estiver ligado. Para instalar ou atualizar o agendamento, uma vez:
 ```bash
 cd ~/REGULACAO-GRUPONERY && git pull && bash pipeline/instalar_agendamento_mac.sh

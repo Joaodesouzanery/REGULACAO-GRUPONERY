@@ -5,6 +5,7 @@ Base de reuniões públicas de diretoria (vídeo, legenda, análise item a item 
 ## Comece por aqui
 | Para | Abra |
 |---|---|
+| **Comandos para colar no Terminal do Mac (coleta rápida e DOU)** | `MAC/COLAR_NO_TERMINAL.md` |
 | **Todos os documentos (comercial, agências, dashboard, contratos)** | `documentos/README.md` |
 | **Cada agência organizada (reuniões, diretores, temas, planilhas)** | `agencias/README.md` |
 | **Cada diretor (uma pasta por pessoa: ficha, foto, perfil, votos, falas, mandato)** | `diretores/README.md` |

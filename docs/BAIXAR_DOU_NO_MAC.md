@@ -1,5 +1,7 @@
 # Baixar o DOU no Mac (INLABS): atos de pessoal das agências
 
+> **Comandos atuais para colar: `MAC/COLAR_NO_TERMINAL.md`** (a senha do DOU é pedida pelo próprio script; não use `read`/`export`).
+
 O in.gov.br e a INLABS bloqueiam IPs de nuvem. Por isso o download do DOU só roda **no Mac**, com `pipeline/baixar_dou_mac.py`. A INLABS (https://inlabs.in.gov.br) é o serviço oficial e gratuito da Imprensa Nacional que entrega cada edição do DOU em ZIP de XML; o cadastro é feito uma vez no site.
 
 O script (versão 3, dez/2026) procura **por agência**, não por pessoa: em cada dia ele abre os atos da Seção 2 (edição normal `DO2` e extra `DO2E`) e guarda os que citam a agência (nome por extenso, sigla ou órgão do cabeçalho) junto com verbo ou cargo de pessoal. As listas por nome de `pipeline/dou_buscas.json` ficam como reforço.

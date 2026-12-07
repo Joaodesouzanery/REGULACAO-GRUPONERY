@@ -3,7 +3,7 @@
 INLABS = serviço oficial e gratuito de download do DOU em XML (https://inlabs.in.gov.br); cadastro uma vez no site.
 
 Uso (padrão: todas as agências, últimos 14 dias):
-  export INLABS_EMAIL='seu@email'; read -rs INLABS_SENHA; export INLABS_SENHA     # só variáveis de ambiente; nada é gravado em arquivo/log/índice
+  python3 pipeline/baixar_dou_mac.py --todas   # pergunta e-mail e senha no Terminal; nada é gravado em arquivo/log/índice
   python3 pipeline/baixar_dou_mac.py                       # = --todas --dias 14 (DO2 + DO2E)
   python3 pipeline/baixar_dou_mac.py --agencia anac --dias 30
   python3 pipeline/baixar_dou_mac.py --de 2026-10-01 --ate 2026-11-15 --todas
@@ -563,6 +563,12 @@ def executar(a, run, estado, hoje, dias_log):
     if a.teste and a.so_cache: print("--teste precisa de rede; não combina com --so-cache"); run["status"] = "argumentos_invalidos"; return 2
     if cliente is None and not a.so_cache:
         email, senha = os.environ.get("INLABS_EMAIL"), os.environ.get("INLABS_SENHA")
+        if not (email and senha) and sys.stdin.isatty():
+            import getpass
+            print("Login na INLABS (cadastro gratuito em https://inlabs.in.gov.br). A senha fica só na memória desta execução.")
+            email = email or input("E-mail da INLABS: ").strip()
+            senha = senha or getpass.getpass("Senha (não aparece enquanto digita; Enter ao terminar): ")
+            if email and senha: os.environ["INLABS_EMAIL"], os.environ["INLABS_SENHA"] = email, senha
         if not (email and senha):
             print("Defina INLABS_EMAIL e INLABS_SENHA (variáveis de ambiente; cadastro gratuito em https://inlabs.in.gov.br). Nada é gravado em arquivo.")
             run["status"] = "sem_credenciais"; return 2

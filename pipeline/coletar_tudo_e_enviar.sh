@@ -15,7 +15,7 @@ for x in "$@"; do
   elif [ "$x" = "--total" ]; then TOTAL=1; elif [ "$x" = "--so-inventario" ]; then SO_INV=1; else ARGS+=("$x"); fi
 done; set -- "${ARGS[@]}"   # --desde 2018 · --tipos diretoria,audiencia · --so-inventario (só lista o canal, não baixa legenda)
 case "${1:-antt}" in *" "*|*/*|*:*) echo "PARE: sigla inválida «$1». Use: bash pipeline/coletar_tudo_e_enviar.sh <sigla> <canal> (sigla e canal separados, ex.: anatel @Anatel)"; exit 1;; esac   # --desde 2018: só baixa vídeos desse ano em diante
-[ "$(date +%d)" = "01" ] && TOTAL=1   # dia 1: inventário completo; nos outros dias, modo rápido (só o recente)
+[ "$(date +%d)" = "01" ] && [ -z "$FORCE_RAPIDO" ] && TOTAL=1   # dia 1: inventário completo; nos outros dias, modo rápido (só o recente)
 REPO="$(pwd)"; SIG="${1:-antt}"; CANAL="${2:-@canalANTT}"; T0=$(date +%s)
 if [ "$SIG" != "antt" ]; then bash pipeline/ag.sh "$SIG" true; cd "data/$SIG/.raiz" || exit 1; ALVO="data/$SIG"; else ALVO="data"; fi
 UV="$HOME/.local/bin/uv"; [ -x "$UV" ] || UV="$(command -v uv)"
