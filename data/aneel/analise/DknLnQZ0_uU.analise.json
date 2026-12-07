@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "video_id": "DknLnQZ0_uU",
+  "fonte": "legenda automática do YouTube (clipe de um item da 35ª RPO ANEEL, 25/09/2018); falantes inferidos pelo script e pouco confiáveis; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "35ª RPO 2018",
+  "data": "2018-09-25",
+  "formato": "presencial",
+  "presidente_da_sessao": "não identificado (Diretor-Geral proclama o resultado; nome não dito no clipe)",
+  "diretores_presentes": [
+   "Rodrigo Limp"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Item 7 retirado do bloco como destaque (de um diretor cujo nome a legenda não registra de forma clara). Discussão com longa fala do Diretor-Geral/presidente sobre fiscalização de faixas de servidão e queimadas (INPE, SIGET)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "7",
+   "ts": "0:00:10",
+   "processo": "48500.003080/2015-35",
+   "interessado": "Companhia Estadual de Geração e Transmissão de Energia Elétrica (CEEE-GT/CGT)",
+   "assunto": "Recurso administrativo contra o Auto de Infração 94/2016 (SFE/SFG), multa de R$ 255.308,30 reduzida em juízo de reconsideração para R$ 205.211,37 (valor lido na legenda com variações) por perturbação de 26/12/2013 na SE Presidente Médici (RS): falha de manutenção de faixa de servidão (vegetação) e descumprimento de instruções de operação",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração)",
+    "transmissão (perturbação, manutenção de faixa de servidão, queimadas)",
+    "recursos administrativos"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado por unanimidade: conhecer e dar provimento parcial, mantendo a multa reduzida pelo juízo de reconsideração da SFE",
+   "resumo_voto": "Procuradoria (parecer 199/2017) pelo não provimento. Não conformidade 1 (manutenção de faixa/vegetação) mantida; sem conversão em advertência (art. 8º da REN 63/2004: sem pequeno potencial ofensivo); não conformidade 2 reenquadrada para grupo 2 (redução já dada pela SFE); base de cálculo é faturamento dos 12 meses anteriores; limite de 2% não atingido. Dispositivo: provimento parcial, mantendo o Despacho de janeiro/2017.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, conhece e dá provimento parcial (mantém multa reduzida)",
+     "ts": "0:17:30",
+     "justificativa": "conduta infringiu cláusulas do contrato; falha humana e de manutenção não aceitas como atenuante; dosimetria aderente à REN 63/2004",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "discussão sem divergência (elogia/analisa o voto do relator e expõe ações da ANEEL sobre queimadas e faixas de servidão; vota com o relator)",
+     "ts": "0:17:49",
+     "justificativa": "queimadas são a principal causa de desligamentos de transmissão no segundo semestre; ações: SIGET/INPE (R$ 750 mil), reuniões com 18 concessionárias, fiscalizações, REN 669 e 729; redução de 44% nos desligamentos por incêndio jul-ago 2018",
+     "tom": "institucional, didático",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator e proclama por unanimidade (pela proclamação)",
+     "ts": "0:25:43",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O clipe não traz chamada de presença nem o nome do Diretor-Geral que proclama o resultado; as etiquetas de falante do .md (ex.: Daniel Danna, Ricardo Tili) são inferência automática e foram desconsideradas. Voto dos demais diretores registrado só pela proclamação (unanimidade), sem nomes: número de votos nominais não fecha com o de presentes. Legenda automática erra números/nomes.",
+  "Quem pediu o destaque e quem fez a longa fala sobre queimadas não é identificado com segurança (legenda ambígua, aparentemente o Diretor-Geral que preside); processo citado aparece truncado na legenda. O diretor Thiago de Barros (Tiago Correia) foi relator anterior do processo (sorteio 2017) e é citado só como histórico, não votou no clipe."
+ ]
+}

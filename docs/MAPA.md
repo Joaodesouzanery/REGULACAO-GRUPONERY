@@ -14,7 +14,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `07_preparar_eventos.py` | Prepara resumos de leitura (data/analise_eventos/<id>.md) de audiências/participativas/workshops/romeiros: abertura (15 min), janelas ±75 s em torno de falas/menções de diretores e encerramento, com… |
 | `ag.sh` | Roda qualquer comando do pipeline para uma agência. A ANTT (piloto) usa a raiz (data/); as demais usam data/<sigla>/ através de uma «raiz virtual» data/<sigla>/.raiz (data -> ..,… |
 | `agenda_comparativa.py` | Documento 3 «Agenda e inteligência comparativa» do pacote cliente completo (docs/PACOTE_CLIENTE_SPEC.md, 04/12/2026). PDF AUTÔNOMO de 7 páginas, com capa própria (design.capa), padrão do dossiê… |
-| `alerta_pauta.py` | Alerta pré-pauta (produto D): 1–2 páginas antes da próxima reunião, por cliente. Cruza a pauta publicada (pipeline/pautas.py) com os aliases/temas do cliente; sem pauta publicada, usa o calendário… |
+| `alerta_pauta.py` | Alerta pré-pauta (produto D) do pacote «cliente completo» (docs/PACOTE_CLIENTE_SPEC.md): 1 a 2 páginas no padrão do dossiê (design.py), sem capa. página 1 item do cliente na pauta publicada (relator,… |
 | `amostra.py` | Conferência por amostra. Uso: amostra.py sortear / comparar sortear: sorteia (semente fixa) 6 reuniões por ano (2019-2024) e 3 itens por reunião; grava data/qualidade/amostra_cega.json (sem votos) e… |
 | `apresentacao_nery.py` | Apresentação institucional do Grupo Nery (comercial), no padrão visual dos relatórios, com densidade de whitepaper. Não cita ferramenta, repositório nem método de coleta. Uso: python3… |
 | `ata_para_analise.py` | Cria análises a partir de atas oficiais para reuniões SEM vídeo analisado. Uso: bash pipeline/ag.sh anm python3 pipeline/ata_para_analise.py Gera data/analise/ata_<TIPO>_<NNN>.analise.json (mesmo… |
@@ -24,18 +24,21 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `baixar_dou_mac.py` | Baixa do DOU (Seção 2 e edições extras, oficial, via INLABS da Imprensa Nacional) os atos de pessoal de cada agência (nomeação, exoneração, recondução, designação/convocação de substituto, vacância,… |
 | `baixar_leis.py` | Baixa do Planalto o texto compilado das leis e converte em docs/leis/<id>.md. O Planalto bloqueia IPs de nuvem (redireciona para gov.br/planalto): RODE NO MAC. Uso: python3 pipeline/baixar_leis.py… |
 | `baixar_tudo.sh` | Baixa TODAS as transcrições pendentes, sozinho: roda em lotes, envia ao GitHub a cada lote e dorme quando o YouTube limita (429). Uso: caffeinate -i bash pipeline/baixar_tudo.sh |
-| `boletim.py` | Boletim mensal da agência (produto à parte): o que a diretoria decidiu no mês, quem divergiu, quem relatou, empresas citadas, diretoria (vagas, mandatos), eventos e «o que esperar». PDF 16:9 leve… |
+| `boletim.py` | Boletim mensal da agência (pacote «cliente completo», docs/PACOTE_CLIENTE_SPEC.md): 7 páginas no padrão de pipeline/design.py. capa com KPIs · 01 o mês em números e as decisões por tema · 02… |
 | `boletim_cliente.py` | Boletim mensal DO CLIENTE (peça 2 do pacote), todo no padrão Grupo Nery (pipeline/design.py): capa · sumário · 01 Na próxima reunião (alerta pré-pauta) · 02 Suas perguntas (uma página por resposta) ·… |
 | `checagem_mensal.py` | Checagem do dia 1 (rodar em outro chat todo mês): o que mudou ou precisa conferir na diretoria de cada agência. Uso: python3 pipeline/checagem_mensal.py [antt anm antaq anpd artesp ...] (sem… |
 | `checar_documento.py` | Testes automáticos de documento de cliente/demo (HTML ou PDF). Exit 1 se algum teste GRAVE falhar. Uso: python3 pipeline/checar_documento.py <arquivo.html/.pdf> [...] [--demo] [--paginas 6-7]… |
 | `checar_integridade.py` | Checagem antes de commit (obrigatória; ver .claude/skills/cuidados-pipeline). Uso: python3 pipeline/checar_integridade.py [--atualizar] Falha (código 1) se: - algum arquivo versionado em pastas… |
+| `checar_logo.py` | Confere logos PNG (sem fundo) antes de entrar em documento e grava a FOLHA DE CONTATO para olhar. Uso: python3 pipeline/checar_logo.py logo_semfundo.png [logo_claro.png ...] GRAVE (código 1): sem… |
 | `cobertura.py` | Gera COBERTURA.md: vídeos publicados x transcritos x analisados, por ano e tipo. Uso: python3 pipeline/cobertura.py |
 | `cobertura_resposta.py` | Bloco «Cobertura desta resposta» — rodar antes de TODA resposta sobre diretor/assunto. Uso: python3 pipeline/cobertura_resposta.py <agencia> [diretor] [tema] [AAAA-AAAA] Diz: o que existe no canal ×… |
 | `coletar_todas.sh` | COMANDO ÚNICO DO MAC: coleta ANTT, ANM e ANTAQ em sequência (só baixa o que falta) e mede o tempo de cada uma. Uso: cd ~/REGULACAO-GRUPONERY && git pull && caffeinate -i bash… |
 | `coletar_tudo_e_enviar.sh` | COLETA TOTAL (rodar no Mac): inventaria TODO o canal (sem corte de ano; videos, streams, shorts e playlists), baixa todas as transcrições que faltam e envia tudo ao GitHub a cada lote. Pode ser… |
 | `completude.py` | Painel de COMPLETUDE de todas as agências (2018+): vídeos, diretoria, mandatos, agenda, prazos, comparativa, processos de clientes e qualidade. Gera COMPLETUDE.md e imprime a tabela. Uso: python3… |
+| `confere_links.py` | Confere se cada link «trecho literal ▶ minuto» cai NA FALA: minuto do link a até 15 s do ponto onde o trecho aparece na transcrição. Uso: python3 pipeline/confere_links.py <documento.html> [--ag… |
 | `conferencia_eventos.py` | Conferência dos eventos (audiências/participativas/workshops). Uso: conferencia_eventos.py trechos -> confere AUTOMATICAMENTE se cada trecho literal de fala de diretor existe na transcrição perto do… |
 | `conferir_dou.py` | Baixa o texto de cada ato do DOU citado numa tabela de mandatos (links extraídos do PDF), para a conferência auditável. Roda NO MAC (o in.gov.br não abre da nuvem). Uso: cd ~/REGULACAO-GRUPONERY &&… |
+| `conferir_mandatos.py` | Confere os mandatos contra uma 2ª fonte (Senado: data/sabatinas.json) e testes internos; grava documentos/agencias/conferencia_mandatos.md. Estados: confirmado_2_fontes (DOU conferido + Senado),… |
 | `consulta.py` | Consulta a base: perfil por diretor/tema, busca de texto e lista de itens com citação (link do YouTube no minuto). Uso: consulta.py perfil "Alex Azevedo" [--tema onibus] consulta.py ficha "Lucas… |
 | `contatos_mac.py` | Completa contatos INSTITUCIONAIS dos prospects abrindo o site oficial de cada empresa (rodar NO MAC: a nuvem é bloqueada). LGPD: guarda só e-mail genérico do domínio da empresa (contato@, ri@,… |
 | `contatos_xlsx.py` | Junta documentos/comercial/contatos_*.csv numa planilha com uma aba por bloco: documentos/comercial/prospects_contatos.xlsx. |
@@ -44,6 +47,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `dashboard_demo.py` | Dashboard DEMO de Monitoramento de Processos Regulatórios (Circle / IRIS / Grupo Nery) — 8 abas, 3 camadas (Monitorar → Analisar → Antecipar). Dado PÚBLICO real da base (ANTT) de um grupo… |
 | `dashboard_geral.py` | Dashboard GERAL de consulta (todas as agências com base de votos, várias empresas ao mesmo tempo) — HTML único, dados públicos, design Grupo Nery. Filtros: agências, empresas (uma ou várias, por… |
 | `demo_empresa.py` | DEMO de prospecção (4 páginas, só dado público): mostra o suficiente para a empresa querer o resto. Uso: python3 pipeline/demo_empresa.py <ag> "<Nome da empresa>" "<alias1/alias2>" [--foto… |
+| `demonstrativo.py` | DEMONSTRATIVO DE INTELIGÊNCIA REGULATÓRIA — documento padrão de 6 páginas (16:9) para empresa nova (skill demonstrativo-regulatorio, comando /demo). Uso: python3 pipeline/demonstrativo.py <slug>… |
 | `desfecho.py` | Desfecho de um item para o interessado (empresa): favorável / desfavorável / parcial / neutro. Usa o texto do voto do RELATOR + resultado + resumo, porque «aprovado por unanimidade» só diz que o voto… |
 | `design.py` | Sistema de design único dos documentos (padrão Grupo Nery, nov/2026). Cores fixas: azul petróleo #003B4C + lilás #BCCFFF + cinzas. No máximo 2 cores por página; status em tons de azul/cinza com… |
 | `diretores_lib.py` | Funções compartilhadas do organizar.py e do diretores_pasta.py (pasta por pessoa diretores/<ag>/<nome>/): slug, casamento EXATO e conservador de mandato (sem «primeiro nome»), falas por nome… |
@@ -70,6 +74,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `monitorar.sh` | Monitor (Mac, sábado 08:00 pelo agendamento): coleta rápida de TODAS as agências da fila + pautas/calendários/consultas (bruto) e envia ao GitHub. Uso manual: bash pipeline/monitorar.sh Agendar: bash… |
 | `notas_cliente.py` | Notas «O que observar» para o cliente (skill notas-ao-cliente) e placar de cada decisão. Regra: só aparece o que se aplica aos processos/agenda daquele cliente; no máximo 5 notas, ordenadas por… |
 | `organizar.py` | Gera a árvore organizada agencias/<agencia>/ a partir de data/ (fonte de trabalho). Idempotente: apaga e recria (exceto agencias/<ag>/qualidade/). Uso: python3 pipeline/organizar.py [antt] (rodar… |
+| `pacote_boletim.py` | Dados do Boletim mensal do pacote «cliente completo» (docs/PACOTE_CLIENTE_SPEC.md, 04/12/2026). Biblioteca sem argv: o gerador de páginas é pipeline/boletim.py. Agnóstico de agência; nenhum número… |
 | `pacote_demo.sh` | Pacote «cliente completo» (Ouro) para uma entidade — skill pacote-demo e docs/PACOTE_CLIENTE_SPEC.md. Saída em clientes/_prospeccao/<slug>/demo_pacote/entrega/DEMO_<EMPRESA>_<NN>_<Titulo>.pdf (fora… |
 | `pacote_mandatos.py` | Mandatos, atos do DOU e cadeiras para os documentos do pacote «cliente completo» (Doc1A diretoria e mandatos; reaproveitável por boletim, radar e dossiês). Sem argv e sem banco: lê data/<ag>/… |
 | `pacote_mensal.sh` | Pacote mensal do cliente (skill pacote-mensal): 4 PDFs + checagens + cópia para entrega/. Uso: bash pipeline/pacote_mensal.sh clientes/<x>/<pasta> AAAA-MM |
@@ -85,12 +90,14 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `planilha_votos.py` | Planilha Excel de votos por diretor (ANTT), a partir de data/regulacao.db (rode 05_indexar.py antes). Uso: python3 pipeline/planilha_votos.py [saida.xlsx] (padrão:… |
 | `post_story.py` | Stories/posts 1080×1920 (Instagram/LinkedIn) do Grupo Nery no formato «palavra gigante com foto dentro das letras». Só número agregado e público; sem cliente, sem método de coleta. Marca: só Grupo… |
 | `prazos.py` | Inteligência de prazo (bloco 3) — processos que passaram por MAIS DE UMA sessão (vista, retirada, retorno): tempo entre a 1ª aparição de um processo na diretoria e a decisão, por tipo/tema. Processo… |
+| `prazos_mandatos.py` | Mandatos das 12 agências: início, fim, dias decorridos e dias que faltam HOJE, com situação da prova (ato do DOU). Uso: python3 pipeline/prazos_mandatos.py [--ag anac,antt] [--nome texto] [--todos]… |
 | `preparar_fotos.py` | Gera os recortes fixos das fotos de setor para os relatórios (sempre as mesmas imagens, sem corte feio). Uso: python3 pipeline/preparar_fotos.py Entrada: docs/marca/setores/<setor>.jpg +… |
 | `previa_completa.py` | Prévia COMPLETA gratuita (10–14 páginas) para prospect, só com dado público: capa, painel com falas, diretoria sem desfoque e controle por cadeira, temas da empresa analisados, agenda e «o que… |
 | `previsao.py` | Previsão de votação por diretor (passado × futuro) — usada no relatório por empresa. Ideia simples e auditável: para cada diretor do colegiado atual, a taxa histórica de acompanhar o relator nos… |
 | `proposta_iris_docx.py` | Proposta de SERVIÇO Grupo Nery × IRIS (cotas de associação), em DOCX: 1 documento por semana, documentos por cota (cotas maiores herdam os das menores), preço por documento, composição de custo… |
 | `proposta_pacotes_docx.py` | Pacotes IRIS por PROCESSOS e AGÊNCIAS (Bronze/Prata/Ouro/Platinum), com preço efetivo por processo e por agência, add-ons, pacotes adicionais, o que sai em cada semana e a justificativa do preço… |
 | `prospects_painel.py` | Painel de prospecção otimizado: documentos/comercial/prospects_painel.xlsx Junta prospects.csv + prospects_contatos.xlsx e calcula PRIORIDADE com dado da base: itens na diretoria nos últimos 24 meses… |
+| `quadro_agencias.py` | QUADRO COMPARATIVO das 12 agências: coleta, texto, análise, o que falta, última coleta, mandatos e calendário. Skill quadro-agencias. Grava documentos/agencias/quadro_agencias.md e .csv… |
 | `qualidade_lib.py` | Taxas da conferência cega lidas dos arquivos agencias/<ag>/qualidade/conferencia_*.md (nada escrito à mão). Usado por cobertura_resposta.py, consulta.py (ficha) e dossie_entidade.py. Formato dos .md:… |
 | `radar.py` | Radar de Previsibilidade Regulatória — monitoramento contínuo de um cliente (1–2 páginas + resumo para e-mail). Quatro sinais + agenda, só FATOS com fonte (skill previsibilidade-regulatoria): 0.… |
 | `raio_x.py` | Atalho: python3 pipeline/raio_x.py clientes/<x>/<pasta> (= pipeline/monitoramento.py <pasta> raio_x) |
@@ -149,6 +156,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | **dados-do-cliente** | Como receber, usar, proteger e apagar dados de processos que o cliente informa (e-mail/planilha → clientes/<x>/<pasta>/processos.json com fonte e sigiloso; raio-X; eliminação no término). Use ao… |
 | **demo-agencia** | Demo de uma AGÊNCIA (não de empresa) para abordagem setorial e associações — diretoria atual com mandatos, temas mais decididos, prazos, retiradas por relator e 3 falas no minuto, só dado público… |
 | **demo-prospect** | Gera o demo de prospecção (4 páginas, só dado público) para uma empresa-alvo com pipeline/demo_empresa.py e a mensagem de LinkedIn que o acompanha. Use quando pedir «demo para a empresa X», «material… |
+| **demonstrativo-regulatorio** | Demonstrativo de Inteligência Regulatória — documento padrão de 6 páginas (16:9) para empresa nova ou prospect, gerado por pipeline/demonstrativo.py com um comando (/demo). Use quando pedirem demo,… |
 | **entrega-em-rodadas** | Roteiro de conferência de documentos em até 3–4 rodadas PEQUENAS (não uma rodada gigante e não 6): R1 teste grátis + 3 conferentes; R2 correção nos geradores + reconferência só dos graves; R3… |
 | **estilo-tabelas-titulos** | Padrão visual de tabelas, títulos e fotos em todos os PDFs (design.py) — cabeçalho azul-claro, linhas alternadas, respiro e espaço depois da tabela; título com número da seção em pílula e fio lilás;… |
 | **fato-urgente** | Comunicado de 1 página no mesmo dia para o cliente quando algo muda — item dele entrou ou saiu de pauta, pedido de vista, resultado da reunião, diretor nomeado/saiu, consulta pública aberta com prazo… |
@@ -157,6 +165,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | **jornada-cliente** | Roteiro do cliente de ponta a ponta — Abordagem → Diagnóstico → Piloto (2–3 processos) → Contrato mensal → Fato urgente — dizendo em cada etapa qual documento gerar, com que comando, e qual o próximo… |
 | **lacunas-agencias** | Fecha as lacunas recorrentes de todas as agências — calendário/pautas, fotos e minibios de superintendentes, mandatos ainda não confirmados no DOU e conferência cega pendente (ANEEL) — usando os… |
 | **lote-mac** | O que fazer quando o Mac do usuário envia um lote novo ao GitHub (legendas da coleta, transcrições Whisper, DOU). Use quando o usuário disser «dei push no Mac», «rodei a coleta», «pode analisar o… |
+| **mandatos-no-chat** | Responde no chat sobre mandatos de diretores de qualquer das 12 agências — nome completo, início, fim, dias decorridos e dias que faltam hoje, titular/substituto, ato do DOU e se a prova está… |
 | **mapa-assunto** | Mapeia como cada diretor vota num assunto (ex.: reequilíbrio de arrendamento, passivo ambiental) — relatorias, acompanha, diverge, vista, vencido — com pipeline/mapa_tema.py e conferência de falso… |
 | **marca-relatorio** | Regra de marca em TODO documento de cliente ou prospect (relatório, demo, radar, alerta, boletim) — perguntar ao usuário qual parceiro vai na capa (IRIS, Circle ou só Grupo Nery) ANTES de gerar;… |
 | **monitoramento-8-blocos** | Gera o documento «Monitoramento de processos — os 8 blocos» (visão geral, mapeamento, prazo, agenda, agência, busca, comparativa, visão do cliente) para 1–3 processos de um cliente com… |
@@ -177,6 +186,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | **previsibilidade-regulatoria** | Radar de Previsibilidade Regulatória — indicador de retirada de pauta (pipeline/retiradas.py), sucessão de diretoria, prazo esperado × real e consultas abertas, por empresa. Use em alertas para… |
 | **proposta-comercial** | Prepara o kit de abordagem de um prospect do Grupo Nery — demo de 4 páginas (demo_empresa.py), e-mails da cadência personalizados (documentos/comercial/emails.md), mensagem de LinkedIn e proposta de… |
 | **prospeccao** | Monta e atualiza a lista de possíveis clientes do Grupo Nery (empresas reguladas, escritórios, associações, investidores) em documentos/comercial/prospects.csv/.xlsx, com motivo de interesse tirado… |
+| **quadro-agencias** | Quadro comparativo das 12 agências (vídeos no canal × com texto × analisados × falta analisar × sem legenda × última coleta × mandatos sem DOU × próxima reunião) e fila de análise por prioridade. Use… |
 | **qualidade-maxima** | Regime de qualidade reforçado para ANEEL e ANP (prioridade comercial, porta grande de mercado) — conferência cega de 30 itens por lote, auditor em toda entrega, fotos oficiais em alta,… |
 | **raio-x-processos** | Gera o documento 3 (raio-X dos processos do cliente — blocos 1, 2, 3 e 8) com pipeline/raio_x.py a partir de clientes/<x>/<pasta>/processos.json e prazos.py. Use quando pedir «raio-X dos processos»,… |
 | **recorte-entidade** | Como decidir se um item de reunião é «da empresa» — classificar parte × citada × fora antes de qualquer dossiê, demo, alerta ou radar; regex de entidade e exclusões; precedentes só com ligação de… |
@@ -230,6 +240,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 |---|---|
 | `/checagem-mensal` | Checagem do dia 1 (diretoria, mandatos, vagas, superintendentes) |
 | `/comparar` | Compara todos os diretores de uma agência numa pergunta |
+| `/demo` | Demonstrativo de Inteligência Regulatória (6 páginas) para uma empresa nova — nome + logo colada [+ agência] |
 | `/diretoria` | PDF do quadro da diretoria + comparador + superintendentes de uma agência |
 | `/lote-mac` | Processa o que o Mac enviou ao GitHub (legendas, Whisper, DOU) |
 | `/pergunta` | Responde uma pergunta sobre diretor/agência com evidência (ficha fixa, trecho literal, link no minuto) |

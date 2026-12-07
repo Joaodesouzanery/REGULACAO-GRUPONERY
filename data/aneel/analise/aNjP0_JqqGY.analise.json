@@ -1,0 +1,78 @@
+{
+ "meta": {
+  "video_id": "aNjP0_JqqGY",
+  "fonte": "legenda automática do YouTube; falantes inferidos; clipe de um item; ts relativos ao clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "36ª RPO 2018",
+  "data": "2018-10-02",
+  "formato": "presencial (clipe de um item da pauta)",
+  "presidente_da_sessao": "André Pepitone (Diretor-Geral)",
+  "diretores_presentes": [
+   "André Pepitone",
+   "Sandoval Feitosa",
+   "Rodrigo Limp",
+   "Efrain Cruz",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe isolado do item 4 da 36ª Reunião Pública Ordinária; ts relativos ao início do clipe (0:00:00).",
+   "Presença dos cinco diretores inferida (relator + vozes de votação na proclamação); a legenda não traz chamada nominal. Ricardo Tili (tag de falante) é o procurador-geral, não diretor; a tag Daniel Danna é erro de legenda para «Aneel»."
+  ]
+ },
+ "itens": [
+  {
+   "id": "4",
+   "ts": "0:00:00",
+   "processo": "48500.002308/2017-31",
+   "interessado": "ANEEL (Programa de Eficiência Energética, REN 556/2013)",
+   "assunto": "Resultado da AP 75/2017 sobre aprimoramento dos procedimentos do PEE; retorno de vista do diretor Sandoval Feitosa com pedido de prazo adicional",
+   "tema": [
+    "regulação normativa (audiência pública)",
+    "eficiência energética (PEE)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "concedido prazo adicional de até três sessões ao diretor Sandoval Feitosa para concluir o voto-vista (vista prorrogada); mérito não deliberado",
+   "resumo_voto": "Sandoval pediu vista de processo relatado por Tiago no fim de seu mandato, com inovação no uso dos recursos de eficiência energética; o voto está praticamente concluído, falta uma avaliação; pede até 3 sessões. Colegiado aprovou.",
+   "votos": [
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "voto-vista pendente; pede prazo adicional de até três sessões",
+     "ts": "0:00:30",
+     "justificativa": "falta concluir uma avaliação antes de trazer o voto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator; favorável à prorrogação",
+     "ts": "0:01:36",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "favorável à prorrogação",
+     "ts": "0:01:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Efrain Cruz",
+     "voto": "favorável à prorrogação",
+     "ts": "0:01:42",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "favorável; proclama prazo concedido",
+     "ts": "0:01:45",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe curto sem deliberação de mérito: apenas pedido de prorrogação de vista. Votos dos demais diretores são sobre a prorrogação, atribuídos por inferência (três «favorável» sem nome)."
+ ]
+}

@@ -352,7 +352,7 @@ def construir(ag, hoje=None, mand=None, vac=None, dirig=None):
     return cad
 
 
-def cadeiras(ag, hoje=None):
+def _cadeiras_bruto(ag, hoje=None):
     """cadeiras.json da agência (modelo ANTAQ) com o link do ato extraído das fontes; sem o arquivo, construída de mandatos.json + vacancias.json."""
     hoje = hoje or datetime.date.today()
     c = carregar(ag)
@@ -369,3 +369,16 @@ def cadeiras(ag, hoje=None):
             out.append({**cd, "ocupantes": oc, "_vaga_desde": None if ab else next((o["saida"] for o in reversed(oc) if o.get("saida") and (o.get("tipo") or "titular").lower().startswith("tit")), None), "_dg": "Geral" in cd.get("cadeira", "")})
         return out
     return construir(ag, hoje, c["mand"], c["vac"], c["dirig"])
+
+
+def cadeiras(ag, hoje=None):
+    """Cadeiras em ORDEM FIXA e nomes padrão em todos os documentos: Diretoria-Geral, Diretoria 2, 3, 4, 5 (regra de 07/12/2026).
+    O nome oficial da agência (ex.: «Diretoria GAB-II», «Diretoria I (DIR 1)») fica em `cadeira_oficial`."""
+    cs = _cadeiras_bruto(ag, hoje)
+    cs = sorted(cs, key=lambda cd: 0 if cd.get("_dg") or "Geral" in cd.get("cadeira", "") else 1)  # sort estável: demais mantêm a ordem
+    n = 2
+    for cd in cs:
+        cd.setdefault("cadeira_oficial", cd.get("cadeira"))
+        if cd.get("_dg") or "Geral" in cd.get("cadeira", ""): cd["cadeira"] = "Diretoria-Geral"
+        else: cd["cadeira"] = f"Diretoria {n}"; n += 1
+    return cs

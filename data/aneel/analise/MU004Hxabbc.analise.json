@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "video_id": "MU004Hxabbc",
+  "fonte": "legenda automática do YouTube (clipe de um item da 35ª RPO ANEEL, 25/09/2018); falantes inferidos pelo script e pouco confiáveis; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "35ª RPO 2018",
+  "data": "2018-09-25",
+  "formato": "presencial",
+  "presidente_da_sessao": "não identificado (Diretor-Geral proclama o resultado; nome não dito no clipe)",
+  "diretores_presentes": [
+   "Rodrigo Limp"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Item 1 (tarifas de permissionárias, aniversário em 30/09/2018)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:10",
+   "processo": "48500.003696/2018-59",
+   "interessado": "Permissionárias de distribuição com aniversário em 30/09/2018 (CERCEL, CERSUL, CERGAL, CERGAPA, CERMOFUL, CERGRAL, COOPERA, COOPERCOCAL, COOPERMITA, CERSEL etc.; nomes truncados na legenda); suprimento Celesc, RGE Sul, Elektro",
+   "assunto": "Homologação das tarifas de energia e de uso do sistema (TE/TUSD) dos processos tarifários anuais de permissionárias, fixação de tarifas de suprimento, quotas CDE/Proinfa e repasses CDE (descontos e baixa densidade de carga); retificação da subvenção da CERMOFUL",
+   "tema": [
+    "tarifas e revisão tarifária (permissionárias, reajuste e revisão)",
+    "CDE e encargos setoriais",
+    "cooperativas de eletrificação rural"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado por unanimidade (resoluções homologatórias)",
+   "resumo_voto": "Efeitos médios divulgados na tabela 9 (ex.: 13,6%, 14,8%, 11,2%; demais cerca de 10%); CERMOFUL e COOPERCOCAL passam por revisão periódica (efeito alta/baixa tensão distinto); componentes financeiros de 2016/2017 equalizados (vigência de 13 e 11 meses); descontos da TUSD das cooperativas reduzidos até a extinção; sub-módulo 8.4 do PRORET; retifica valor da subvenção da CERMOFUL.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, aprova as resoluções homologatórias",
+     "ts": "0:00:30",
+     "justificativa": "cálculos consolidados pela SGT (NT 208/2018); matéria técnica, sem controvérsia jurídica segundo a Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "vota com o relator e proclama por unanimidade (pela proclamação)",
+     "ts": "0:12:15",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O clipe não traz chamada de presença nem o nome do Diretor-Geral que proclama o resultado; as etiquetas de falante do .md (ex.: Daniel Danna, Ricardo Tili) são inferência automática e foram desconsideradas. Voto dos demais diretores registrado só pela proclamação (unanimidade), sem nomes: número de votos nominais não fecha com o de presentes. Legenda automática erra números/nomes.",
+  "Nomes das permissionárias e percentuais afetados por erro de legenda; só os valores 13,6%, 14,8% e 11,2% parecem legíveis; os demais descritos como 10% na leitura."
+ ]
+}

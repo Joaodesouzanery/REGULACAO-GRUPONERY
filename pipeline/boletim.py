@@ -219,7 +219,7 @@ nota3 = "".join(f'<p class="sm3" style="margin:.04in 0 0">{t}</p>' for t in (
     (f"{tx(len(sem_rel), 'item sem relator identificado', 'itens sem relator identificado')} na ata: " + E("; ".join(f"item {i['item']}, {i['sess']}" for i in sem_rel)) + ".") if sem_rel else "",
     ("Em «Sem voto» entra vista com autoria não confirmada pela ata: " + E("; ".join(f"{v['diretor']} (item {i['item']}, {i['sess']})" for v, i in vnc)) + ".") if vnc else "") if t)
 S.append(d.tecnica("03 · Quem relatou", "Quem relatou e como votou cada diretor", leg3 + tab3 + f'<div style="margin-top:.02in">{legc}</div>' + nota3, AG,
-    "Relatou = relator do item na ata (item retirado de pauta não conta). Acompanhou e divergiu: x de y itens decididos em que não foi relator(a); vista não é divergência. Diretor-Geral primeiro; substitutos e ex-diretores marcados. " + RODAPE_BASE))
+    "Relatou = relator do item na ata (item retirado de pauta não conta). Acompanhou e divergiu: x de y itens decididos em que não foi relator(a); vista não é divergência. Substitutos e ex-diretores marcados. " + RODAPE_BASE))
 
 # ------------------------------------------------------------------ 04 · empresas em pauta e diretoria
 EMPR, ENTES = B.empresas(ITS)
@@ -283,7 +283,7 @@ mud = [f'entrou {NM(o["nome"])} ({E(str(o.get("tipo_curto") or o.get("tipo") or 
 mud_txt = "; ".join(mud) if mud else "sem mudança de ocupante registrada em mandatos.json no mês"
 venc_txt = "; ".join(f'{NM(o["nome"])} ({E(cd)}), até {fd(o.get("fim_legal"))}' + (" *" if (o.get("ato") or {}).get("fim_incerto") else "") for cd, o in DIR["vencem"]) if DIR["vencem"] else "nenhum mandato de titular termina em até 120 dias depois do mês"
 cx_d = f'<div class="cx" style="margin-top:.06in"><b>Vagas:</b> {vag_txt}.<br><b>Mudanças em {E(mes_nome)}:</b> {mud_txt}.<br><b>Mandatos que terminam em até 120 dias:</b> {venc_txt}.</div>'
-col_d = f"<div><h3>Diretoria em exercício, por cadeira (Diretor-Geral primeiro)</h3>{tab_d}{cx_d}</div>"
+col_d = f"<div><h3>Diretoria em exercício, por cadeira</h3>{tab_d}{cx_d}</div>"
 S.append(d.tecnica("04 · Empresas e diretoria", "Empresas em pauta e a diretoria: vagas, mandatos e ato do DOU", f'<div class="c2b">{col_e}{col_d}</div>', AG,
     ("* ato citado por fonte secundária, sem link do DOU conferido, ou fim do mandato a confirmar (mandatos.json" + (f", DOU conferido até {T.fmtd(DOU_CONF)}" if DOU_CONF else "") + "). " if ASTER else "")
     + "Substituto: designação com limite de 180 dias ou posse do titular. " + LEG_REC + RODAPE_BASE))

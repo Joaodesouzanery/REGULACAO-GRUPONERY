@@ -5,9 +5,12 @@ Uso:
   consulta.py empresa CONCER | microtema onibus_cassacao [--diretor "Lucas Asfor"] | precedentes "cassação circuito aberto" | relator CONCER
   consulta.py reincidencia | grupo Rumo | sustentacoes | tramitacao
   consulta.py busca "empresa de ônibus cassação"
-  consulta.py temas | diretores | mandatos | trecho <texto> [--tipo audiencia|participativa|diretoria|workshop]
+  consulta.py temas | diretores | mandatos | prazos [--ag X] [--nome Y] [--todos] | trecho <texto> [--tipo audiencia|participativa|diretoria|workshop]
   consulta.py lei "pedido de vista"   ← base legal (data/leis.db, gerada por pipeline/indexar_leis.py)"""
 import json, sqlite3, sys, re, collections
+if sys.argv[1:2] == ["prazos"]:  # início, fim e dias que faltam, 12 agências (pipeline/prazos_mandatos.py); aceita --ag, --nome, --todos
+    import runpy, os; sys.argv = [os.path.join(os.path.dirname(os.path.abspath(__file__)), "prazos_mandatos.py")] + sys.argv[2:]
+    runpy.run_path(sys.argv[0], run_name="__main__"); sys.exit(0)
 if sys.argv[1:2] == ["mandatos"]:  # somente leitura: não cria banco vazio em agência sem base indexada (ex.: anpd, artesp)
     try: c = sqlite3.connect("file:data/regulacao.db?mode=ro", uri=True)
     except sqlite3.Error: c = None

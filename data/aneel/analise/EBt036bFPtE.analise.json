@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "video_id": "EBt036bFPtE",
+    "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos pela legenda e pouco confiáveis; ts = tempo do clipe",
+    "versao_esquema": 1
+  },
+  "reuniao": {
+    "numero": "33ª RPO 2018",
+    "data": "2018-09-11",
+    "formato": "presencial",
+    "presidente_da_sessao": "não identificado (Diretor-Geral; nome não dito no trecho)",
+    "diretores_presentes": [
+      "Rodrigo Limp"
+    ],
+    "ausentes": [],
+    "observacoes": [
+      "Clipe do Item 1 (único) da 33ª RPO (11/09/2018); sessão encerrada ao fim do clipe."
+    ]
+  },
+  "itens": [
+    {
+      "id": "1",
+      "ts": "0:00:00",
+      "processo": "48500.007124/2008",
+      "interessado": "AES Uruguaiana Empreendimentos S.A. (UTE Uruguaiana, RS)",
+      "assunto": "Requerimentos administrativos da AES Uruguaiana: ressarcimento dos custos da operação excepcional e temporária da UTE Uruguaiana em 2014 e dos custos de manutenção da turbina a gás nº 1 após a operação de 2015 (Portarias MME 73/2014 e 28/2015), conta ESS/CCEE",
+      "tema": [
+        "comercialização (CCEE, PLD, contratos)",
+        "CDE e encargos setoriais",
+        "outorgas de geração (térmica a gás)",
+        "recursos administrativos"
+      ],
+      "relator": "Rodrigo Limp",
+      "resultado": "aprovado por unanimidade (proclamação)",
+      "resumo_voto": "Dois atos separados: (1) despacho determinando que a AES Uruguaiana devolva à conta ESS cerca de R$ 3,98 milhões (maio/2014, atualizados pelo IPCA-A/IPC-S) recebidos a maior pela operação de 2014 (custo comprovado cerca de R$ 255,1 milhões vs R$ 259,1 milhões pagos), repassados aos agentes que suportaram o CVU; (2) resolução autorizativa de ressarcimento de R$ 23.154.052,68 (jan/2018) pelos custos de manutenção da turbina 1 em 2015, custeado pelos agentes que suportaram o CVU de fev-mai/2015. Sem encontro de contas, pois credores e devedores diferem em cada operação.",
+      "votos": [
+        {
+          "diretor": "Rodrigo Limp",
+          "voto": "relator, emite despacho (devolução à ESS) e resolução autorizativa (ressarcimento)",
+          "ts": "0:20:33",
+          "justificativa": "superintendências apuraram adequadamente custos comprovados; análises independentes exigem atos separados, inclusive para evitar contaminação em eventual reconsideração",
+          "confianca": "alta"
+        }
+      ],
+      "sustentacao_oral": "não houve"
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Clipe de um único item: presença dos demais diretores não verificável; a legenda não traz o nome do Diretor-Geral nem dos diretores que apenas acompanham, por isso só são registrados votos de quem foi identificado pelo texto; rótulos de falantes da legenda (ex.: Ricardo Tili, Daniel Danna) são erros do reconhecimento automático e foram ignorados; um diretor (não identificado) elogia o voto de Rodrigo Limp e as áreas técnicas e proclama a unanimidade (1619 s); valores monetários da legenda são inconsistentes em alguns trechos (3.982.403,85 vs 3.989.462); o processo aparece como 48500.007124/2008 por leitura aproximada."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "video_id": "hYTCJRvnMC8",
+  "fonte": "legenda automática do YouTube (clipe de um item da 35ª RPO ANEEL, 25/09/2018); falantes inferidos pelo script e pouco confiáveis; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "35ª RPO 2018",
+  "data": "2018-09-25",
+  "formato": "presencial",
+  "presidente_da_sessao": "não identificado (Diretor-Geral proclama o resultado; nome não dito no clipe)",
+  "diretores_presentes": [
+   "Rodrigo Limp"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Último item (13) da pauta; encerramento da 35ª reunião ordinária após a proclamação."
+  ]
+ },
+ "itens": [
+  {
+   "id": "13",
+   "ts": "0:00:05",
+   "processo": "48500.002116/2016 e outros 17 processos (22 outorgas; numeração truncada na legenda)",
+   "interessado": "Centrais geradoras eólicas do Complexo Umburanas (Sento Sé, BA); controladora Brazil Energia Complementar / Renova (transferência de controle para a Índia, citada no item 14); leilão A-5 06/2014",
+   "assunto": "Alteração do cronograma de implantação das centrais geradoras eólicas Umburanas 1 a 25 (consignar nas outorgas os cronogramas já aprovados no Despacho 3.572/2017), mantida a data de início do suprimento do CCER das Umburanas 17, 19, 21, 23 e 25",
+   "tema": [
+    "outorgas de geração (eólica)",
+    "fiscalização e sanções (revogação de outorga sobrestada)",
+    "leilões (geração)"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado por unanimidade (emissão de resoluções autorizativas)",
+   "resumo_voto": "Pedido apenas materializa nos autos cronogramas aprovados em 24/10/2017 (Despacho 3.572, 360 MW). As usinas 1 a 16 e 18 rescindiram contratos no MCSD (sem impacto no ambiente regulado); as 17, 19, 21, 23 e 25 mantêm contratos do leilão A-5/2014 com suprimento em 01/01/2019, sem impacto para consumidores. SCG sem registro de inadimplência; PGE/Procuradoria pela juridicidade. Voto por emitir resoluções autorizativas consignando os cronogramas.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, aprova (emissão de resoluções autorizativas)",
+     "ts": "0:00:34",
+     "justificativa": "alteração apenas formaliza cronogramas já aprovados pela Diretoria; sem afetar o mercado regulado; responsabilidade do gerador permanece",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator, por unanimidade (pela proclamação; discussão feita por diretor sem nome identificado, que esclarece que a alteração não afeta o mercado regulado e a ligação com a transferência de controle da Renova)",
+     "ts": "0:11:30",
+     "justificativa": "mercado regulado preservado: obrigações do leilão A-5/2014 mantidas; mesmo comando legal do processo da Eletrosul deliberado antes",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O clipe não traz chamada de presença nem o nome do Diretor-Geral que proclama o resultado; as etiquetas de falante do .md (ex.: Daniel Danna, Ricardo Tili) são inferência automática e foram desconsideradas. Voto dos demais diretores registrado só pela proclamação (unanimidade), sem nomes: número de votos nominais não fecha com o de presentes. Legenda automática erra números/nomes.",
+  "Números dos processos e das usinas truncados/embaralhados pela legenda; interlocutor da discussão não identificável; a fala sobre o item 14 (bloco) e a Eletrosul refere-se a itens fora do clipe."
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "video_id": "OQ9kySmB_gk",
+  "fonte": "legenda automática do YouTube (clipe de um item da 35ª RPO ANEEL, 25/09/2018); falantes inferidos pelo script e pouco confiáveis; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "35ª RPO 2018",
+  "data": "2018-09-25",
+  "formato": "presencial",
+  "presidente_da_sessao": "não identificado (Diretor-Geral proclama o resultado; nome não dito no clipe)",
+  "diretores_presentes": [
+   "Rodrigo Limp"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Item 2. Menção de que casos análogos (CERON, Eletroacre, Eletrobras Boa Vista) virão em pauta futura."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2",
+   "ts": "0:00:10",
+   "processo": "48500.003698/2018-48",
+   "interessado": "Companhia Energética do Piauí (CEPISA / Eletrobras Distribuição Piauí); vencedora do leilão: Equatorial Energia",
+   "assunto": "Prorrogação da vigência das tarifas de aplicação da CEPISA (Res. Homologatória 2.305/2017) até o reajuste de 2018 (45 dias após a assinatura do novo contrato de concessão), em função da Portaria MME 370/2018; cota CDE mensal R$ 1.655.116,31 e repasse CDE mensal R$ 3.233.367,71",
+   "tema": [
+    "tarifas e revisão tarifária (prorrogação de tarifas)",
+    "leilões (desestatização de distribuidoras Eletrobras)",
+    "CDE e encargos setoriais",
+    "distribuidoras designadas"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado por unanimidade (resolução homologatória)",
+   "resumo_voto": "Evitar dois processos tarifários em curto prazo (28/09 e cerca de 15/12) que frustrariam a expectativa do deságio do leilão; prorroga-se a tarifa vigente até o reajuste de 2018 após a assinatura do contrato (prazo até 30/10). Mantém RAP das instalações e ajusta a subvenção CDE mensal.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, aprova prorrogação",
+     "ts": "0:00:30",
+     "justificativa": "ajuste único da tarifa, refletindo o deságio do leilão e a Portaria MME 371/2018",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator (comentário na discussão: dois processos tarifários em 3 meses causariam efeitos adversos à população)",
+     "ts": "0:08:50",
+     "justificativa": "processo ordinário elevaria tarifa e o de dezembro reduziria; um só processo evita frustração da sociedade local",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "vota com o relator e proclama por unanimidade",
+     "ts": "0:13:10",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O clipe não traz chamada de presença nem o nome do Diretor-Geral que proclama o resultado; as etiquetas de falante do .md (ex.: Daniel Danna, Ricardo Tili) são inferência automática e foram desconsideradas. Voto dos demais diretores registrado só pela proclamação (unanimidade), sem nomes: número de votos nominais não fecha com o de presentes. Legenda automática erra números/nomes.",
+  "Processo e valores sujeitos a erro de legenda; legenda diz «reajuste de 2002/2008» onde provavelmente é 2018. Quem comentou na discussão não é identificado."
+ ]
+}

@@ -13,6 +13,7 @@ import previsao, design as d, desfecho as DF, qualidade_lib as QL, recorte_entid
 import pacote_mandatos as pm, pacote_votos as pv
 
 E = d.E
+_CSS0 = d.CSS
 arg = lambda k, dv=None: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else dv
 AG = sys.argv[1].lower()
 OUT = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith("--") else f"agencias/{AG}/diretoria"
@@ -67,7 +68,7 @@ d.CSS += f""".tt td small{{display:block;color:{d.CINZA};font-size:9pt;line-heig
 .tec .tt td{{padding:3px 8px;font-size:10pt}}.tec .tt th{{padding:5px 8px}}.tec .tt{{margin-bottom:.1in}}
 .qmh,.qr{{grid-template-columns:.9in 4.2in 1fr!important}}.qr{{padding:.065in 0!important}}.qa .av{{width:.54in!important;height:.54in!important}}.qa span{{font-size:9pt!important}}.qa b{{font-size:11pt!important}}.qh{{font-size:9pt!important}}
 .qd{{gap:.12in .35in!important}}.qdc p{{margin:.02in 0 0!important;font-size:10pt!important;line-height:1.27!important}}.qdc b{{font-size:12.5pt!important;line-height:1.2}}.tec .th{{margin:.12in 0 .16in}}
-.mid .tt td{{padding:5px 8px;font-size:10.5pt}}.mid .tt th{{padding:6px 8px}}.roomy .tt td{{padding:7px 8px;font-size:10.5pt}}.roomy .tt th{{padding:7px 8px}}.dense .tt td{{padding:2px 8px;font-size:9.5pt}}.dense .tt th{{padding:3px 8px}}.ln td small{{display:inline;margin:0 0 0 6px}}"""
+.mid .tt td{{padding:5px 8px;font-size:10.5pt}}.mid .tt th{{padding:6px 8px}}.roomy .tt td{{padding:7px 8px;font-size:10.5pt}}.roomy .tt th{{padding:7px 8px}}.dense .tt td{{padding:2px 8px;font-size:9pt;line-height:1.2}}.dense .tt th{{padding:2px 8px}}.ln td small{{display:inline;margin:0 0 0 6px}}"""
 
 
 def leg(total, partes, chips=()):
@@ -176,7 +177,7 @@ def pg_quem():
     notas = ("Fotos: " + "; ".join(f"{k} ({', '.join(v)})" for k, v in cred.items()) + "." if cred else "") + (f" Sem retrato oficial com resolução suficiente (iniciais): {', '.join(ini)}." if ini else "")
     ast = (" * ato sem link do DOU conferido: " + "; ".join(f"{a.split()[0]} {a.split()[-1]}" for a, b in ASTER) + ".") if ASTER else ""
     antes = (" Votos anteriores ao ato (período anterior ainda não cadastrado): " + "; ".join(f"{a.split()[0]} {a.split()[-1]} desde {fmtd(b)}" for a, b in ANTES_VOTOS) + ".") if ANTES_VOTOS else ""
-    return d.tecnica("01 · Quem decide", f"Diretoria em exercício em {fmtd(ULT)} (Diretor-Geral primeiro)", d.quem_decide(cards), AG,
+    return d.tecnica("01 · Quem decide", f"Diretoria em exercício em {fmtd(ULT)}", d.quem_decide(cards), AG,
                      (notas + ast + antes).strip() + f" Votos: registros em itens de pauta de {fmtd(DESDE)} a {fmtd(ULT)}, sem itens em bloco.")
 
 
@@ -458,6 +459,9 @@ def pg_capa():
 
 
 # ------------------------------------------------------------------ montagem
+if arg("--fragmentos"):  # usado por demonstrativo.py: devolve só as páginas «Diretoria em exercício» e «Controle por cadeira» + o CSS extra
+    json.dump({"css": d.CSS[len(_CSS0):], "quem": pg_quem(), "cadeiras": pg_cadeiras(), "board": board, "ult": ULT, "n_tit": N_TIT, "n_sub": N_SUB, "vagas": len(VAGAS)}, open(arg("--fragmentos"), "w", encoding="utf-8"), ensure_ascii=False)
+    print("fragmentos", arg("--fragmentos")); sys.exit(0)
 PERG = ld(arg("--perguntas"), None) if arg("--perguntas") else None
 S = [pg_quem(), pg_cadeiras()]
 if PERG:

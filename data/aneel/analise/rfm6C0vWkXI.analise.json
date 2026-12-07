@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "video_id": "rfm6C0vWkXI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; clipe de um item; ts relativos ao clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "36ª RPO 2018",
+  "data": "2018-10-02",
+  "formato": "presencial (clipe de um item da pauta)",
+  "presidente_da_sessao": "André Pepitone (Diretor-Geral)",
+  "diretores_presentes": [
+   "André Pepitone",
+   "Sandoval Feitosa",
+   "Rodrigo Limp",
+   "Efrain Cruz",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe isolado do item 5 da 36ª Reunião Pública Ordinária; ts relativos ao início do clipe (0:00:00).",
+   "Presença dos cinco diretores inferida (relator + vozes de votação na proclamação); a legenda não traz chamada nominal. Ricardo Tili (tag de falante) é o procurador-geral, não diretor; a tag Daniel Danna é erro de legenda para «Aneel»."
+  ]
+ },
+ "itens": [
+  {
+   "id": "5",
+   "ts": "0:00:00",
+   "processo": "48500.005911/2016-94",
+   "interessado": "ANEEL (SRD/SRM); distribuidoras de energia",
+   "assunto": "Abertura de audiência pública (1ª fase, 4/10 a 3/12/2018, 60 dias) para aprimorar a regulamentação da continuidade do fornecimento na distribuição (DIC/FIC/DMIC, componente Q do Fator X), com AIR",
+   "tema": [
+    "regulação normativa (audiência pública, AIR)",
+    "qualidade do serviço (continuidade, DEC/FEC, compensações)",
+    "distribuição",
+    "tarifas (Fator X)"
+   ],
+   "relator": "Sandoval Feitosa",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Propostas: limites individuais pelo percentil 98 (cerca de 2,5% dos consumidores compensados, contra cerca de 10% hoje, com compensação maior aos mais afetados); base de cálculo só pela parcela B (redução de cerca de 40% da base, segundo a área técnica); compensação só mensal; componente Q do Fator X sem comparação entre empresas e só com DEC (retirado o FEC); discutir considerar só interrupções de origem interna. AP em duas fases (REN 798/2017). Primeira vez em que a AIR vai à AP antes da minuta.",
+   "votos": [
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "relator, vota por instaurar a AP (1ª fase)",
+     "ts": "0:13:20",
+     "justificativa": "sinal de isonomia no atendimento: foco nos consumidores com pior continuidade; ressalva que a distribuidora não fica isenta de buscar soluções no suprimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator; pergunta o efeito da mudança da base de cálculo da compensação e complementa sobre o DEC",
+     "ts": "0:14:00",
+     "justificativa": "preocupação com casos de consumidores até 48 horas sem atendimento; Fator X concentrado no DEC potencializa o sinal da duração",
+     "tom": "tom_questionador",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:20:25",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Efrain Cruz",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:20:27",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:20:29",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Atribuição de falas a diretores específicos é inferida: a legenda não identifica os falantes; votos de seguidores pela proclamação (confiança media/baixa).",
+  "Quem perguntou sobre a base de cálculo e quem complementou (DG ou outro diretor) é inferido; a legenda diz que o processo foi redistribuído a Sandoval após término de mandato do relator anterior (nome na legenda duvidoso)."
+ ]
+}

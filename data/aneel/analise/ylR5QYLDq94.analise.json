@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "video_id": "ylR5QYLDq94",
+  "fonte": "legenda automática do YouTube (clipe de um item da 35ª RPO ANEEL, 25/09/2018); falantes inferidos pelo script e pouco confiáveis; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "35ª RPO 2018",
+  "data": "2018-09-25",
+  "formato": "presencial",
+  "presidente_da_sessao": "não identificado (Diretor-Geral proclama o resultado; nome não dito no clipe)",
+  "diretores_presentes": [
+   "Efrain Cruz",
+   "André Pepitone"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Item 11 tratado por pedido de preferência; houve sustentação oral (advogado da Esperança Transmissora, primeiro após a posse de novos diretores) e manifestação oral da Procuradoria Federal; debate de dois diretores sobre eficácia da parcela variável (PVA/TVA); ao final menção a quatro diretores em exercício e quinto a chegar."
+  ]
+ },
+ "itens": [
+  {
+   "id": "11",
+   "ts": "0:00:10",
+   "processo": "48500.004577/2018-13",
+   "interessado": "Esperança Transmissora de Energia S.A. (contrato de concessão 18/2014, leilão 01/2014; LT 500 kV Quixadá-Açu III, João Câmara, Ceará-Mirim; CE/RN)",
+   "assunto": "Requerimento administrativo com pedido de medida cautelar para afastar a parcela variável por atraso na entrada em operação (PVA) descontada da RAP (10% da RAP; R$ 4,02 mi em 18 parcelas desde abril/2018; atraso de 183 dias na LT 500 kV Quixadá-Açu)",
+   "tema": [
+    "transmissão (RAP, parcela variável, atraso de obras)",
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "licenciamento ambiental (IBAMA)"
+   ],
+   "relator": "Efrain Cruz",
+   "resultado": "aprovado por unanimidade: conhecer do pedido, negar a cautelar (ausentes fumus boni iuris e periculum in mora) e enviar o mérito à SCT",
+   "resumo_voto": "Sustentação oral da concessionária: atraso atribuível ao IBAMA, PVA aplicada sem contraditório, precedentes de suspensão. Procuradoria: opina contra a cautelar (contraditório já ocorreu no processo do cronograma; sem prova de dano irreparável). Relator: contraditório garantido no processo 48500.001212/2015-94 (Despacho 3.890/2017 indeferiu prorrogação do cronograma; fatos iguais; sem fumus); periculum in mora não demonstrado, descontos desde abril/2018. Mérito vai à SCT.",
+   "votos": [
+    {
+     "diretor": "Efrain Cruz",
+     "voto": "relator, nega a cautelar e encaminha o mérito à SCT",
+     "ts": "0:25:00",
+     "justificativa": "ausência de fumus boni iuris (fumus inverso: mesmos fatos já não acolhidos) e de periculum in mora (sem prova de dano; descontos em curso desde abril/2018)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator (concorda com o voto; mantém dúvidas sobre a eficácia da PVA, sugere estudo; menciona outro processo sob relatoria de André que sinaliza ausência de fumaça do bom direito)",
+     "ts": "0:34:40",
+     "justificativa": "para a cautelar é preciso fumus e periculum; fumus ausente; mérito poderá rever a PVA",
+     "tom": "cauteloso, crítico à PVA como instrumento",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator (retoma que a Res. 729/2016 manteve a PVA como incentivo regulatório; cautelar não é mérito; art. 7º §2º da 729 permite recompor a receita; aponta reavaliar o sinal regulatório com a área técnica)",
+     "ts": "0:36:00",
+     "justificativa": "voto aderente à Res. 729; não traz prejuízo irreversível; agência deve amadurecer o tema com novo colegiado",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "vota com o relator e proclama (por unanimidade) negar a cautelar e encaminhar à SCT",
+     "ts": "0:40:30",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O clipe não traz chamada de presença nem o nome do Diretor-Geral que proclama o resultado; as etiquetas de falante do .md (ex.: Daniel Danna, Ricardo Tili) são inferência automática e foram desconsideradas. Voto dos demais diretores registrado só pela proclamação (unanimidade), sem nomes: número de votos nominais não fecha com o de presentes. Legenda automática erra números/nomes.",
+  "Os dois diretores que discutiram não são nomeados no clipe (um se diz recém-chegado e outro cita Rodrigo e Sandoval como oriundos de transmissão); não atribuir nomes sem base. Sustentação oral: advogado da Esperança (primeiro nome citado, Tiago, incerto, não é diretor); parecer oral do procurador também registrado. O sustentador cumprimenta André (Pepitone) e Efrain (Cruz) pela posse recente, o que sugere presença de ambos. Valores e números de processo da legenda podem estar errados."
+ ]
+}

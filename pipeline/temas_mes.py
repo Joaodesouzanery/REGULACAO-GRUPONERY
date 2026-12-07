@@ -193,7 +193,7 @@ nota3 = "".join(f'<p style="font-size:9.5pt;color:{d.CINZA};margin:.04in 0 0">{t
     ("Relatoria sem linha de voto do relator na sessão: " + E("; ".join(f"{i['rel']} (item {i['item']}, {i['sess']})" for i in sem_linha)) + ".") if sem_linha else "",
     ("Em «Sem voto» entra vista com autoria não confirmada pela ata: " + E("; ".join(f"{v['diretor']} (item {i['item']}, {i['sess']})" for v, i in vnc)) + ".") if vnc else "") if t)
 S.append(d.tecnica("03 · Diretoria", "Quem relatou e como votou cada diretor", leg3 + tab3 + f'<div style="margin-top:.02in">{legc}</div>' + nota3, AG,
-    "Relatou = relator do item na ata. Acompanhou e divergiu: x de y itens decididos em que não foi relator(a); vista não é divergência. Diretor-Geral primeiro; substitutos e ex-diretores marcados. " + RODAPE_BASE))
+    "Relatou = relator do item na ata. Acompanhou e divergiu: x de y itens decididos em que não foi relator(a); vista não é divergência. Substitutos e ex-diretores marcados. " + RODAPE_BASE))
 
 # ------------------------------------------------------------------ 04 · divergências, vencidos e vistas
 rv_n = sum(1 for i in ITS if i["rv"]); dv_votos = sum(len(i["dv"]) for i in ITS)
