@@ -23,7 +23,7 @@ for ag in AGS:
     r = {"agencia": ag.upper()}
     if not os.path.exists(vp): r["situacao"] = "sem coleta ainda"; linhas.append(r); continue
     V = [json.loads(l) for l in open(vp) if l.strip()]
-    V = [v for v in V if not v.get("duplicata_de") and v.get("tipo") != "outro" and (not v.get("data") or v["data"] >= DESDE)]
+    V = [v for v in V if not v.get("duplicata_de") and v.get("tipo") != "outro" and (not v.get("data") or v["data"] >= {"aneel": "2019-01-01"}.get(ag, DESDE))]
     tx = lambda v: os.path.exists(f"{d}/transcricoes/{v['id']}.json")
     an = lambda v: os.path.exists(f"{d}/analise/{v['id']}.analise.json") or os.path.exists(f"{d}/analise_eventos/{v['id']}.evento.json")
     sl = {json.loads(l)["id"] for l in open(f"{d}/sem_legenda.jsonl") if l.strip()} if os.path.exists(f"{d}/sem_legenda.jsonl") else set()
