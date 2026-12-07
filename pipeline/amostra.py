@@ -13,7 +13,8 @@ RODADAS["antaq_2015_2018"] = dict(anos="2015 2016 2017 2018", reun=4, seed=20261
 RODADAS["aneel_2024_2026"] = dict(anos="2024 2025 2026", reun=5, seed=20261117, dir="data/qualidade/aneel_2024_2026", rel="conferencia_aneel_2024_2026")
 RODADAS["aneel_2018_2023"] = dict(anos="2018 2019 2020 2021 2022 2023", reun=2, seed=20261118, dir="data/qualidade/aneel_2018_2023", rel="conferencia_aneel_2018_2023")
 RODADAS["aneel_clipes_2018"] = dict(anos="2018", reun=30, seed=20261207, dir="data/qualidade/aneel_clipes_2018", rel="conferencia_aneel_clipes_2018", minv=1, nitens=1, somente="data/qualidade/aneel_clipes_2018/ids.txt")
-RODADAS["anatel_2021_22_lote"] = dict(anos="2021 2022", reun=10, seed=20261208, dir="data/qualidade/anatel_2021_22_lote", rel="conferencia_anatel_2021_22_lote", minv=3, nitens=2, somente="data/qualidade/anatel_2021_22_lote/ids.txt")
+RODADAS["anatel_2021_22_lote"] = dict(mapa_v2=True, anos="2021 2022", reun=10, seed=20261208, dir="data/qualidade/anatel_2021_22_lote", rel="conferencia_anatel_2021_22_lote", minv=3, nitens=2, somente="data/qualidade/anatel_2021_22_lote/ids.txt")
+RODADAS["anatel_2021_22_b"] = dict(mapa_v2=True, anos="2021 2022", reun=20, seed=20261209, dir="data/qualidade/anatel_2021_22_b", rel="conferencia_anatel_2021_22_b", minv=3, nitens=2, somente="data/qualidade/anatel_2021_22_b/ids.txt", excluir="data/qualidade/anatel_2021_22_lote/amostra_cega.json")
 RODADAS["anatel_piloto_2021_22"] = dict(anos="2021 2022", reun=8, seed=20261207, dir="data/qualidade/anatel_piloto_2021_22", rel="conferencia_anatel_piloto_2021_22", minv=3, nitens=2, somente="data/qualidade/anatel_piloto_2021_22/ids.txt")
 for _a in ("anp", "ana", "anac", "anvisa", "ans", "anatel"): RODADAS[f"{_a}_teste"] = dict(anos="2024 2025 2026", reun=3, seed=20261130, dir=f"data/qualidade/{_a}_teste", rel=f"conferencia_{_a}_teste")
 RD = sys.argv[2] if len(sys.argv) > 2 else "2019_2024"; CFG = RODADAS[RD]; D = CFG["dir"]; os.makedirs(D + "/respostas", exist_ok=True)
@@ -52,6 +53,13 @@ def comparar():
             rg = ("unanim" if re.search(r"unanim", _r, re.I) else "maioria" if re.search(r"maioria|vencid|\d\s*x\s*\d|\d\s*a\s*\d", _r, re.I) else "vista" if re.search(r"vista", _r, re.I)
                   else "outro" if re.search(r"retirad|sobrestad|dilig|sigilo|adiad", _r, re.I)
                   else ("maioria" if _div else "unanim") if re.search(r"aprovad|referendad|deferid|indeferid|homologad|nos termos do voto|consenso|sem diverg", _r, re.I) else "outro")
+            if CFG.get("mapa_v2"):   # 07/12/2026: «voto-vista», «provido», «nega provimento», «empate» e «sem deliberação» eram lidos errado
+                _s = re.sub(r"voto[- ]vista|ajustes? do voto[- ]vista", "", _r, flags=re.I)
+                rg = ("vista" if re.search(r"pedido de vista|pede vista|pediu vista|concede vista|vista concedida", _s, re.I)
+                      else "outro" if re.search(r"retirad|sobrestad|dilig|sigilo|adiad|sem delibera|empate|n[ãa]o localizad|n[ãa]o conclu[ií]d", _s, re.I)
+                      else "unanim" if re.search(r"unanim", _s, re.I)
+                      else "maioria" if re.search(r"maioria|vencid|\b\d\s*x\s*\d\b|\b\d\s*a\s*\d\b", _s, re.I) or _div
+                      else "unanim" if re.search(r"aprovad|referendad|deferid|homologad|provid|provimento|conhec|nos termos|decidid|consenso|sem diverg", _s, re.I) else "outro")
             rr = {"unanime": "unanim", "unânime": "unanim"}.get(r.get("resultado_tipo", "outro"), r.get("resultado_tipo", "outro"))
             n["resultado_total"] += 1; n["resultado_ok"] += (rg == rr); rows.append([ano, r["video_id"], r["item_id"], "resultado", rg, rr])
             for dn, gv in g["votos"].items():
