@@ -1,0 +1,244 @@
+{
+ "meta": {
+  "video_id": "vrR_qey1TIM",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:21); ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "918",
+  "data": "2022-12-08",
+  "formato": "presencial/transmitida",
+  "presidente_da_sessao": "Baigorri (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Arthur Coimbra",
+   "Alexandre Freire"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Primeira reunião de Alexandre Freire (posse em 07/12/2022); boas-vindas dos conselheiros, ouvidor e procurador.",
+   "Ata da 917 aprovada.",
+   "Itens sem destaque aprovados por unanimidade (pautas de Moisés Moreira 1 a 6, Vicente Aquino 7 a 13 e 17, Arthur Coimbra 18, 20, 21, 23 e 25): anunciados pela secretária sem número de processo nem texto na legenda, não detalhados aqui.",
+   "Próxima reunião ordinária em 02/02/2023.",
+   "Voto de louvor aos servidores proposto por Vicente Aquino (5G, homenagem no Planalto)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "vista-5",
+   "ts": "0:38:41",
+   "processo": "53500.026720/2020",
+   "interessado": "TV o Dia S.A.",
+   "assunto": "Pedido de vista nº 5: prorrogação de direito de uso de radiofrequências do serviço especial de TV por assinatura (TVA, adaptado ao SeAC), cidade do Rio de Janeiro; julgado em conjunto com a vista nº 6",
+   "tema": [
+    "outorga e prorrogação de radiofrequência",
+    "TV por assinatura / SeAC",
+    "pedido de vista",
+    "Lei 14.453/2022 (fato superveniente)"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "nova vista concedida a Arthur Coimbra; sem decisão de mérito",
+   "resumo_voto": "Vicente Aquino (voto-vista) propôs prorrogar por 15 anos o direito de uso na cidade do Rio de Janeiro, com cálculo do valor devido pela SOR e avaliação de compromissos de investimento, acolhendo parecer da PFE sobre a Lei 14.453/2022 como fato superveniente. Votos anteriores de Campelo, Garcia e Moisés Moreira eram pelo indeferimento. Arthur Coimbra, que ainda não havia votado, obteve vista.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: prorrogar por 15 anos (Rio de Janeiro)",
+     "ts": "0:38:41",
+     "justificativa": "Lei 14.453/2022 permite prorrogações sucessivas e reabriu prazo; outorgas já adaptadas ao SeAC; pedido tempestivo; sem óbice competitivo, sem uso ineficiente de espectro, sem infrações reiteradas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "manifestação ambígua na legenda; processo segue em vista de Arthur Coimbra",
+     "ts": "0:53:13",
+     "justificativa": "Mantém voto anterior contrário (indicado pelo relato do voto-vista); trecho confuso na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Arthur Coimbra",
+     "voto": "pede vista",
+     "ts": "0:55:51",
+     "justificativa": "Ainda não havia votado; vista concedida na sequência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha a concessão de vista",
+     "ts": "0:55:51",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede a vista a Arthur Coimbra",
+     "ts": "0:55:51",
+     "justificativa": "Presidente da sessão; voto próprio de mérito não registrado",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista-6",
+   "ts": "0:38:41",
+   "processo": "53500.026721/2020",
+   "interessado": "Boaventura Empresa de Serviço de Acesso Condicionado Ltda.",
+   "assunto": "Pedido de vista nº 6: prorrogação de radiofrequências de TVA/SeAC nas cidades do Rio de Janeiro, Curitiba, Porto Alegre e São Paulo; julgado em conjunto com a vista nº 5",
+   "tema": [
+    "outorga e prorrogação de radiofrequência",
+    "TV por assinatura / SeAC",
+    "pedido de vista",
+    "Lei 14.453/2022 (fato superveniente)"
+   ],
+   "relator": "Baigorri",
+   "resultado": "colegiado reconheceu fato superveniente e permitiu novo voto; vista concedida a Arthur Coimbra; sem decisão de mérito",
+   "resumo_voto": "Vicente Aquino (voto-vista) propôs excluir São Paulo do objeto (processo 53500.4368/2018 em fase recursal, mesma cidade), desconsiderar os votos anteriores de Baigorri e Rafael Garcia e prorrogar por 15 anos Porto Alegre, Rio de Janeiro e Curitiba. O Presidente (relator original) submeteu ao colegiado se o fato superveniente (Lei 14.453/2022) permitiria novo voto de Arthur Coimbra; Moisés Moreira, Arthur Coimbra e Alexandre Freire concordaram.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: prorrogar por 15 anos (Porto Alegre, Rio de Janeiro, Curitiba); excluir São Paulo",
+     "ts": "0:38:41",
+     "justificativa": "Mesmos fundamentos da vista 5; São Paulo já decidido em outro processo, evitar duplicidade e nulidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "favorável ao afastamento do voto do relator (reabrir votação por fato superveniente)",
+     "ts": "0:42:50",
+     "justificativa": "Disse só se manifestar sobre o mérito se houvesse desconstituição do voto do relator",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Arthur Coimbra",
+     "voto": "favorável à desconstituição do voto do relator; pede vista",
+     "ts": "0:42:51",
+     "justificativa": "Entende haver fato superveniente com a lei que restabeleceu o prazo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "concorda com o reconhecimento de fato superveniente",
+     "ts": "0:42:52",
+     "justificativa": "Não pode impedir o voto de Arthur dada a manifestação dos demais",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "relator; propõe reconhecer fato superveniente e desconstituir o próprio voto contrário",
+     "ts": "0:42:30",
+     "justificativa": "Lei reabriu o prazo para pedido de prorrogação; manteria voto não mais, mas fato novo permite manifestação de Arthur",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "ts": "0:56:08",
+   "processo": "53500.012166/2019",
+   "interessado": "Anatel (SPR)",
+   "assunto": "Revisão do Regulamento de Celebração e Acompanhamento de Termo de Compromisso de Ajustamento de Conduta (RTAC, Resolução 629/2013), item 8 da agenda regulatória 2021-2022, após Consulta Pública 661/2021",
+   "tema": [
+    "regulação normativa",
+    "TAC / termo de ajustamento de conduta",
+    "fiscalização e sanções",
+    "agenda regulatória",
+    "consulta pública"
+   ],
+   "relator": "Arthur Coimbra",
+   "resultado": "vista concedida a Vicente Aquino",
+   "resumo_voto": "Relator propôs aprovar a revisão do RTAC (198 contribuições na CP, oito temas, incluindo pagamento de 10% das multas como condição e vínculo do interesse público a políticas públicas) e determinar estudos sobre ampliação da sanção de obrigação de fazer. Vicente Aquino pediu vista para contribuir, com apoio do conselheiro Alexandre Freire.",
+   "votos": [
+    {
+     "diretor": "Arthur Coimbra",
+     "voto": "relator, propõe aprovar a revisão do regulamento",
+     "ts": "0:56:08",
+     "justificativa": "Aprimoramentos pontuais, procuradoria sem óbices; destaca regulação responsiva e obrigação de fazer",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:04:16",
+     "justificativa": "Entusiasta dos TACs como política pública eficiente; quer estudar e contribuir, com auxílio de Alexandre Freire",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "concede a vista a Vicente Aquino",
+     "ts": "1:05:15",
+     "justificativa": "Comenta a importância de construção robusta de obrigações de fazer como alternativa à sanção pecuniária",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista-7",
+   "ts": "1:05:48",
+   "processo": "53500.012171/2019",
+   "interessado": "Anatel",
+   "assunto": "Pedido de vista nº 7: atualização do Plano de Atribuição, Destinação e Distribuição de Faixas de Frequência no Brasil (PDFF), proposta de regulamento de condições de uso de radiofrequência e resolução sobre normas do Mercosul (GMC), item 17 da agenda regulatória",
+   "tema": [
+    "regulação normativa",
+    "plano de atribuição e destinação de faixas (PDFF)",
+    "gestão do espectro",
+    "TV por assinatura / SeAC faixas 470-698 MHz",
+    "faixa 5850-7075 MHz (Wi-Fi 6)",
+    "Mercosul",
+    "agenda regulatória"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por maioria, votação por quesitos (destinação ao SeAC das faixas 470-608 e 614-698 MHz decidida por 3 a 2; processo de eficiência do espectro 4 a 1); demais quesitos unânimes",
+   "resumo_voto": "Voto-vista de Arthur Coimbra: aprova o PDFF com a destinação das faixas ao SeAC, veda novas autorizações (prorrogações caso a caso), ajusta a faixa 5850-7075 MHz conforme Moisés Moreira, não aprova a minuta do regulamento de condições de uso (absorvido pela Res. 757/2022), aprova a resolução do Mercosul e manda instaurar processo de eficiência do espectro e elaborar requisitos técnicos. Moisés Moreira divergiu quanto à destinação ao SeAC e quer vedar também prorrogações. Relator acolheu a maior parte dos ajustes, mas discordou do processo de eficiência. Votos anteriores de Campelo (com Moisés) contam nos placares.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova PDFF; acolhe quase todos os ajustes; contra o processo de avaliação de eficiência; vencido nesse quesito",
+     "ts": "1:43:47",
+     "justificativa": "Processo seria desnecessário e fora do contexto do PDFF, pois trataria de eventual descumprimento em caso concreto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Arthur Coimbra",
+     "voto": "voto-vista: aprova PDFF com ajustes; destina faixas ao SeAC e veda novas autorizações",
+     "ts": "1:05:48",
+     "justificativa": "Regra formal do RUR exige destinação para uso existente; Lei 14.453/2022 mostra intenção do legislador; prorrogações a avaliar caso a caso; Res. 757/2022 torna a minuta do regulamento desnecessária",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "diverge: contra destinação ao SeAC; quer vedar novas outorgas e prorrogações; vencido nesses quesitos; contra o quesito de requisitos técnicos",
+     "ts": "1:27:53",
+     "justificativa": "Faixa é a única de radiodifusão de sons e imagens, mais eficiente para TV (evolução, TV 3.0), falta de interesse público; sem destinação, autorizações já prorrogadas ficariam irregulares",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha Arthur Coimbra no quesito de requisitos técnicos; não votou o quesito da destinação",
+     "ts": "1:57:50",
+     "justificativa": "Elogia relator e vistas; primeira votação estruturada em quesitos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator na destinação ao SeAC (desempata 3 a 2); acompanha Arthur Coimbra nas demais determinações",
+     "ts": "1:46:30",
+     "justificativa": "Renovações julgadas caso a caso; novas outorgas de SeAC não serão dadas",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "Retirada de pauta dos itens 14, 15 e 16 (pedido de Vicente Aquino) e do item 22 (Arthur Coimbra), conforme anúncio da secretária",
+  "Pedido de prorrogação de vista por 120 dias dos pedidos de vista 1 a 4 (Vicente Aquino)"
+ ],
+ "limites_da_analise": [
+  "Legenda automática com nomes e números imprecisos (ex.: Baigorri aparece como baygore/bigode; Emmanoel Campelo como Emanuel/Manuel).",
+  "Presidente não nomeado na legenda: voto atribuído a Baigorri (Diretor-Presidente desde 13/04/2022, conforme mandatos.json) com confiança média, por inferência.",
+  "Itens unânimes sem destaque não têm assunto nem processo identificáveis; não registrados.",
+  "Moisés Moreira na vista 5: trecho confuso (pode ter dito que Arthur pediria vista); voto marcado com baixa confiança.",
+  "Placar 3 a 2 da destinação ao SeAC inclui votos anteriores de Campelo e Moisés, de reunião anterior; Campelo e Rafael Garcia não estavam presentes.",
+  "Minutos dos votos de quem só acompanha são aproximados.",
+  "Valores/números de processos conforme fala (ex.: 53500.012171/2019 e 53500.004368/2018 podem estar imprecisos)."
+ ]
+}
