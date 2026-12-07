@@ -35,6 +35,7 @@ for ag in AGS:
         mm = re.search(r"DOU (\d{4}-\d\d-\d\d) \| (\w+) \| pág\. (\d+) \| ([^|]*)\|", h[0])
         pdf = re.search(r"(http\S+visualiza\S+)", t)
         if not (mm and pdf): continue
+        if not re.search(r"nomear|nomeia|exonerar|exonera|designar|reconduzir|reconduz|mandato|posse|renuncia|declarar vag|convoc", norm(t)) or re.search(r"diaria|viagem|ferias|pensao|aposentadoria|auxilio", norm(t[:3000])): continue
         corpo = norm(t)
         L.append(dict(data=mm.group(1), pag=mm.group(3), tit=(t.split("\n\n", 1)[1][:70].strip() if "\n\n" in t else ""), url=pdf.group(1), corpo=corpo))
     ATOS[ag] = L
@@ -63,8 +64,8 @@ for ag in AGS:
         dou = [x for x in u2 if x[0] == "DOU"]
         resumo[(ag, nome)] = (len(u2), len(dou))
         em = "em exercício" if (not m.get("fim") or m["fim"] > HOJE) else "encerrado"
-        if not u2: linhas.append([ag.upper(), nome, m.get("cargo"), em, br(m.get("inicio")), br(m.get("fim")), "sem link", "", "", "sem link"])
-        for t, c, u, s in u2: linhas.append([ag.upper(), nome, m.get("cargo"), em, br(m.get("inicio")), br(m.get("fim")), t, c, u, s])
+        if not u2: linhas.append([ag.upper(), nome, m.get("cargo"), em, br(m.get("inicio")), br(m.get("fim_legal") or m.get("fim")), "sem link", "", "", "sem link"])
+        for t, c, u, s in u2: linhas.append([ag.upper(), nome, m.get("cargo"), em, br(m.get("inicio")), br(m.get("fim_legal") or m.get("fim")), t, c, u, s])
 os.makedirs(f"{R}/documentos/agencias", exist_ok=True)
 with open(f"{R}/documentos/agencias/provas_mandatos.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f); w.writerow(["agencia", "nome", "cargo", "situacao", "inicio", "fim", "tipo", "o que sustenta", "url", "status"]); w.writerows(linhas)

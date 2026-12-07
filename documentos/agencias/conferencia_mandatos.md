@@ -7,6 +7,7 @@ Fonte 1: DOU (campo `dou_conferido`, ato citado). Fonte 2: Senado (`data/sabatin
 | ANA | 0 | 0 | 0 | 25 | 0 | 25 |
 | ANAC | 3 | 0 | 0 | 13 | 1 | 17 |
 | ANATEL | 3 | 2 | 4 | 0 | 10 | 19 |
+| ANCINE | 0 | 0 | 0 | 0 | 5 | 5 |
 | ANEEL | 7 | 1 | 4 | 0 | 0 | 12 |
 | ANM | 5 | 4 | 4 | 4 | 1 | 18 |
 | ANP | 0 | 0 | 0 | 22 | 0 | 22 |
@@ -43,6 +44,8 @@ Fonte 1: DOU (campo `dou_conferido`, ato citado). Fonte 2: Senado (`data/sabatin
 - ANAC · Roberto José Silveira Honorato (Diretor-Presidente substituto (2025); Diretor substituto (2026), início 01/01/2025): so agencia
 - ANATEL · Raphael Garcia de Souza (Conselheiro substituto (superintendente de Gestão Interna da Informação), início 05/11/2021): a confirmar
 - ANATEL · Wilson Diniz Wellisch (Presidente substituto (interino), início 31/01/2022): a confirmar
+- ANCINE · Paulo Xavier Alcoforado (Diretor (mandato-tampão, vaga de Mariana Ribas), início 31/10/2023): a confirmar
+- ANCINE · Patrícia Barcelos (Diretora; Diretora-Presidente interina desde 20/10/2026, início 05/09/2025): a confirmar
 - ANP · Artur Watt Neto (Diretor-Geral, início 29/08/2025): so agencia
 - ANP · Symone Christine de Santana Araújo (Diretora, início 10/11/2020): so agencia
 - ANP · Pietro Adamo Sampaio Mendes (Diretor, início 29/08/2025): so agencia
