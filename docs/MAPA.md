@@ -60,6 +60,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `dossie_regras.py` | Regras puras (sem argv, sem banco) do dossie_entidade.py — testáveis à parte. Nasceram da conferência de 03/12/2026 (docs/erros_documentos.md, tipos 39–60): - ids_materia(): números de REH / CP / AP… |
 | `dossies_prospeccao.sh` | — |
 | `dou_links_mac.py` | Confere NO MAC (a nuvem não abre o in.gov.br) se cada link do DOU de documentos/agencias/provas_mandatos.csv leva à página do ato certo: abre a URL, tira o HTML e exige o NOME da pessoa na página… |
+| `dou_resolver_mac.py` | Resolve NO MAC o link CERTO (in.gov.br/web/dou/-/<slug>) de cada ato do DOU salvo em data/fontes_dou/<ag>/*.txt. Por quê: os links «pesquisa.in.gov.br/imprensa/jsp/visualiza…» (visualizador antigo,… |
 | `empresas_por_agencia.py` | Empresas com itens nas reuniões de diretoria, por agência (zero token: só lê os .analise.json). Uso: python3 pipeline/empresas_por_agencia.py [--min 1] Saída pública:… |
 | `faltantes.py` | O que falta coletar/analisar em TODOS os canais: por agência, tipo e ano — no canal / com texto / analisado — e a lista dos vídeos de diretoria sem texto. Uso: python3 pipeline/faltantes.py →… |
 | `guias_documentos.py` | Gera os guias organizados de cada documento e de cada etapa da jornada do cliente: documentos/jornada/<NN_etapa>.md e documentos/pacote/<documento>.md (+ README de cada pasta). Fonte única: as… |
@@ -101,6 +102,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `proposta_iris_docx.py` | Proposta de SERVIÇO Grupo Nery × IRIS (cotas de associação), em DOCX: 1 documento por semana, documentos por cota (cotas maiores herdam os das menores), preço por documento, composição de custo… |
 | `proposta_pacotes_docx.py` | Pacotes IRIS por PROCESSOS e AGÊNCIAS (Bronze/Prata/Ouro/Platinum), com preço efetivo por processo e por agência, add-ons, pacotes adicionais, o que sai em cada semana e a justificativa do preço… |
 | `prospects_painel.py` | Painel de prospecção otimizado: documentos/comercial/prospects_painel.xlsx Junta prospects.csv + prospects_contatos.xlsx e calcula PRIORIDADE com dado da base: itens na diretoria nos últimos 24 meses… |
+| `prototipo_desfechos.py` | PROTÓTIPO (1 página) do novo bloco «Desfechos»: 3 grupos (Decisão tomada · Em aberto · Outros) em barra empilhada, tabela de 1 linha por rótulo com n, % e os 3 processos mais recentes (nº, data, ▶… |
 | `provas_mandatos.py` | Provas dos mandatos: para cada diretor, TODOS os links que sustentam as datas (DOU na página certa, Senado, agência, imprensa, PDF IRIS). Zero token. Saída: documentos/agencias/provas_mandatos.csv e… |
 | `quadro_agencias.py` | QUADRO COMPARATIVO das 12 agências: coleta, texto, análise, o que falta, última coleta, mandatos e calendário. Skill quadro-agencias. Grava documentos/agencias/quadro_agencias.md e .csv… |
 | `qualidade_lib.py` | Taxas da conferência cega lidas dos arquivos agencias/<ag>/qualidade/conferencia_*.md (nada escrito à mão). Usado por cobertura_resposta.py, consulta.py (ficha) e dossie_entidade.py. Formato dos .md:… |
