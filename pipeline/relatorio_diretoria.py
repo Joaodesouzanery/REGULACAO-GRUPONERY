@@ -68,7 +68,7 @@ d.CSS += f""".tt td small{{display:block;color:{d.CINZA};font-size:9pt;line-heig
 .tec .tt td{{padding:3px 8px;font-size:10pt}}.tec .tt th{{padding:5px 8px}}.tec .tt{{margin-bottom:.1in}}
 .qmh,.qr{{grid-template-columns:.9in 4.2in 1fr!important}}.qr{{padding:.065in 0!important}}.qa .av{{width:.54in!important;height:.54in!important}}.qa span{{font-size:9pt!important}}.qa b{{font-size:11pt!important}}.qh{{font-size:9pt!important}}
 .qd{{gap:.12in .35in!important}}.qdc p{{margin:.02in 0 0!important;font-size:10pt!important;line-height:1.27!important}}.qdc b{{font-size:12.5pt!important;line-height:1.2}}.tec .th{{margin:.12in 0 .16in}}
-.mid .tt td{{padding:5px 8px;font-size:10.5pt}}.mid .tt th{{padding:6px 8px}}.roomy .tt td{{padding:7px 8px;font-size:10.5pt}}.roomy .tt th{{padding:7px 8px}}.dense .tt td{{padding:2px 8px;font-size:9.5pt}}.dense .tt th{{padding:3px 8px}}.ln td small{{display:inline;margin:0 0 0 6px}}"""
+.mid .tt td{{padding:5px 8px;font-size:10.5pt}}.mid .tt th{{padding:6px 8px}}.roomy .tt td{{padding:7px 8px;font-size:10.5pt}}.roomy .tt th{{padding:7px 8px}}.dense .tt td{{padding:2px 8px;font-size:9pt;line-height:1.2}}.dense .tt th{{padding:2px 8px}}.ln td small{{display:inline;margin:0 0 0 6px}}"""
 
 
 def leg(total, partes, chips=()):
