@@ -1,0 +1,377 @@
+{
+ "meta": {
+  "video_id": "CC9BxKarau4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "899",
+  "data": "2021-05-06",
+  "formato": "virtual/híbrida (câmera e computador com falhas; áudio de Moreira baixo no início)",
+  "presidente_da_sessao": "Leonardo Euler (Diretor-Presidente, por inferência de mandatos.json)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Baigorri"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária 899 (6/5/2021). Extrapauta: nenhum. Ata da 898 aprovada; Campelo não participa por ausência na 898ª.",
+   "Destaques: item 12 (Campelo), 24 e 26 (Moreira), 29 (retirada, Baigorri), 30 (Sky, adiada na 898ª, Baigorri), 39 (Aquino); pedido de vista nº 1 (Aquino) com prorrogação de 120 dias.",
+   "Próxima reunião ordinária marcada para 27/5/2021."
+  ]
+ },
+ "itens": [
+  {
+   "id": "ata-898",
+   "ts": "0:03:33",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Aprovação da ata da 898ª reunião (15/4/2021)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "aprovada",
+   "resumo_voto": "Presidente consulta os conselheiros, que concordam; ata aprovada. Campelo informa que não participa da aprovação por ter estado ausente da 898ª.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "propõe e declara aprovada a ata",
+     "ts": "0:03:33",
+     "justificativa": "todos de acordo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "de acordo",
+     "ts": "0:03:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "de acordo",
+     "ts": "0:03:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "de acordo",
+     "ts": "0:03:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "não participa da aprovação (ausente na 898ª)",
+     "ts": "0:04:05",
+     "justificativa": "informa que não estava presente na reunião anterior",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "bloco-unanimidade",
+   "ts": "0:05:12",
+   "processo": "",
+   "interessado": "diversos",
+   "assunto": "Itens aprovados por unanimidade sem destaque: Campelo 11, 13 e 21; Moreira 22, 23, 25 e 26; Baigorri 27, 28, 31 e 32; Aquino 33 a 38; e pedido de vista nº 1 (Aquino) com prorrogação por 120 dias",
+   "tema": [
+    "institucional",
+    "pauta consensual"
+   ],
+   "relator": "vários",
+   "resultado": "aprovados por unanimidade",
+   "resumo_voto": "Secretária lê os itens aprovados por unanimidade; matérias não detalhadas na transmissão (item 26 comentado à parte).",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "aprova (unanimidade)",
+     "ts": "0:05:12",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "aprova (unanimidade)",
+     "ts": "0:05:12",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "aprova (unanimidade)",
+     "ts": "0:05:12",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "aprova (unanimidade)",
+     "ts": "0:05:12",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "aprova (unanimidade)",
+     "ts": "0:05:12",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "26",
+   "ts": "0:06:20",
+   "processo": "",
+   "interessado": "Superintendência de Relações com Agentes Externos (inferido); CVC (Comissões Brasileiras de Comunicações)",
+   "assunto": "Consulta pública por 45 dias do regulamento das Comissões Brasileiras de Comunicações (CBC/CVC), decorrente do item 24 da agenda regulatória",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "agenda regulatória",
+    "representação internacional (CBC)",
+    "telecom"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado por unanimidade (consulta pública de 45 dias)",
+   "resumo_voto": "Moreira destaca a aprovação da consulta pública que revisa estrutura e regimento da CBC, mantendo as quatro comissões, aprimorando o planejamento da atuação internacional e ampliando a participação do setor. Presidente elogia a manifestação.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova",
+     "ts": "0:06:20",
+     "justificativa": "revisão da estrutura e do regimento interno das CBC; participação ampliada do setor e do Conselho Diretor nas comissões; coordenação da atuação internacional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "aprova (unanimidade); elogia a manifestação do relator",
+     "ts": "0:08:20",
+     "justificativa": "fundamento da participação qualificada da agência em fóruns internacionais; consulta convida atores a se manifestar",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "aprova (unanimidade)",
+     "ts": "0:05:12",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "aprova (unanimidade)",
+     "ts": "0:05:12",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "aprova (unanimidade)",
+     "ts": "0:05:12",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "0:08:52",
+   "processo": "53500.002170/2019",
+   "interessado": "Superintendência de Outorga e Recursos à Prestação / Planejamento e Regulamentação",
+   "assunto": "Consulta pública por 45 dias da proposta de resolução que altera destinações e aprova regulamento sobre condições de uso da faixa de radiofrequências de 4.800 a 4.990 MHz (item 33 da agenda regulatória 2019/2020)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "agenda regulatória",
+    "espectro / radiofrequência",
+    "faixa de 4,9 GHz",
+    "5G",
+    "segurança pública / PPDR",
+    "rádio enlace",
+    "banda de guarda",
+    "telecom"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado (submetida à consulta pública por 45 dias); sem divergência registrada",
+   "resumo_voto": "Campelo propõe a alternativa de destinação parcial: banda de guarda de 40 MHz (4.800 a 4.840), destinação de 4.840 a 4.940 MHz a SMP/STFC/SCM/SLP (TDD, blocos de 5 MHz, sincronismo), manutenção de 4.940 a 4.990 MHz para PPDR (segurança pública e defesa civil), alinhando-se à UIT e ao 3GPP e protegendo a banda C satelital. Moreira, Aquino e Baigorri elogiam e acompanham.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova",
+     "ts": "0:08:52",
+     "justificativa": "alinhamento com padronização internacional (UIT/WRC-19, 3GPP), uso para 5G; alternativa parcial com bandas de guarda viabiliza convivência com satélite em banda C e rádio enlace",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:21:45",
+     "justificativa": "adiciona espectro para banda larga móvel/5G; reduz PPDR de 80 para 50 MHz e rádio enlace em 70 MHz, mas harmonização gera escala; backhaul já endereçado na Res. 723",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:26:28",
+     "justificativa": "faixa com bom compromisso entre capacidade e cobertura, padronizada para 5G; aperfeiçoamentos em coordenação e sincronismo evitam barreiras de entrada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (elogia o trabalho)",
+     "ts": "0:27:38",
+     "justificativa": "consulta pública é valiosa por o uso futuro da faixa estar aberto; projeto de refarming inserido na agenda regulatória; prazo de 45 dias",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "aprova; submete à consulta pública por 45 dias",
+     "ts": "0:32:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "ts": "0:33:16",
+   "processo": "53500.006981/2020-98 (número parcial na legenda)",
+   "interessado": "Trianon Sistema de Comunicação Ltda. (SeAC, Belo Horizonte)",
+   "assunto": "Recurso contra o Despacho Decisório nº 76/2020 (SOR) que indeferiu a prorrogação da autorização de uso de radiofrequência associada ao serviço de acesso condicionado (adaptado do TVA) em Belo Horizonte",
+   "tema": [
+    "recursos administrativos",
+    "prorrogação de radiofrequência",
+    "SeAC / TV por assinatura (TVA)",
+    "uso eficiente do espectro",
+    "extinção e cassação de outorga",
+    "telecom"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "voto do relator: conhecer, convalidar o despacho e negar provimento; sem divergência registrada (proclamação não audível)",
+   "resumo_voto": "Relator convalida o despacho (vício de competência do gerente), conhece do recurso e nega provimento. Discorda do parecer da PFE que admitia a prorrogação (art. 37, par. 11, da Lei do SeAC como norma especial que veda renovação adicional), mas conclui que a prestadora não cumpre uso racional e eficiente do espectro (declarou 342.913 domicílios, 45% da área, contra 388 mil acessos de TV por assinatura em BH; eficiência relativa de 0,005%) nem o interesse público (canal de 6 MHz poderia ser licitado à radiodifusão). Determina que a SOR instaure processo de cassação da outorga do SeAC.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, nega provimento ao recurso e convalida o despacho",
+     "ts": "0:33:16",
+     "justificativa": "eficiência de uso do espectro de 0,005%, número de acessos informado incompatível, interesse público favorece uso do canal de 6 MHz por radiodifusão; cassação com contraditório",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "30",
+   "ts": "1:04:49",
+   "processo": "",
+   "interessado": "Sky Serviços de Banda Larga Ltda.; terceiros: Telefônica Brasil, Conexis Brasil Digital",
+   "assunto": "Pedido de suspensão cautelar do art. 61, par. 1, e do art. 106 do Regulamento Geral de Direitos do Consumidor (Res. 632/2014), que vedam cobrança antecipada de serviços pós-pagos; deliberação adiada na 898ª por insuficiência de quórum (art. 13, par. 4, do Regimento Interno)",
+   "tema": [
+    "regulação normativa",
+    "direitos do consumidor (RGC)",
+    "cobrança antecipada",
+    "medida cautelar",
+    "desregulamentação",
+    "TV por assinatura (SeAC)",
+    "assimetria regulatória / OTT",
+    "telecom"
+   ],
+   "relator": "Baigorri",
+   "resultado": "cautelar concedida por maioria (3 x 2: Baigorri, Aquino e Euler; contrários Moreira e Campelo); petições extemporâneas de terceiros não conhecidas",
+   "resumo_voto": "Relator concede a cautelar, suspendendo os dispositivos até o novo RGC, com condicionantes de proteção ao consumidor (pagamento proporcional no cancelamento, consentimento prévio, monitoramento e possível revogação), e propõe não conhecer das petições de Telefônica, Sky (reiteração) e Conexis, apresentadas após a pauta e o início do debate. Moreira abriu divergência na 898ª e a manteve; Campelo (ausente na 898ª) vota com a divergência.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "relator, concede a cautelar; não conhece das petições extemporâneas",
+     "ts": "1:05:34",
+     "justificativa": "assimetria concorrencial com OTT; regras de 2013 defasadas; fumaça do bom direito e perigo da demora; desregulamentação até o novo RGC; condicionantes de proteção ao consumidor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator (cautelar e análise complementar)",
+     "ts": "1:17:08",
+     "justificativa": "coerente com a minuta do novo RGC em consulta; Lei de Liberdade Econômica; cautelar funciona como sandbox regulatório com prazo definido; direitos do consumidor resguardados; precedente de suspensão do art. 40 do RGC em dez/2020",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "diverge; mantém voto contrário à cautelar; acompanha o relator só em não conhecer as petições extemporâneas",
+     "ts": "1:41:03",
+     "justificativa": "não vislumbrou requisitos para suspensão cautelar; não é contra o pagamento antecipado, mas a questão deve ser tratada na revisão do RGC, que traz mais segurança ao consumidor; pressão competitiva a ser tratada no PGMC",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "diverge; acompanha integralmente a divergência de Moreira, com acréscimos, e a análise complementar do relator sobre as petições",
+     "ts": "1:24:05",
+     "justificativa": "ausentes fumus boni iuris e periculum in mora; precedentes do Conselho e decisões judiciais pela legalidade dos dispositivos; dispositivos vigentes desde 2014 afastam urgência; fiscalização apontou cobrança antecipada em 71% dos casos e 98% dos novos contratos da Sky; ninguém se beneficia da própria torpeza; desregulamentação deve ocorrer em consulta pública",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (concede a cautelar)",
+     "ts": "1:53:21",
+     "justificativa": "dispositivos tratam de cobrança antecipada, distinta da Lei 13.455 (diferenciação de preços); necessidade de equilibrar a concorrência com streaming e OTT; medidas protetivas ao consumidor; periculum in mora presente porque a regra obstaculiza modelos de negócio; rebate a crítica de que a desregulamentação seria miragem (244 resoluções revogadas)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "39",
+   "ts": "1:57:47",
+   "processo": "53500.025122/2014 (número parcial na legenda)",
+   "interessado": "Telefônica Brasil S.A.; Claro S.A.; TIM; Oi",
+   "assunto": "Pedidos de reconsideração do Acórdão 292/2019 (retificado pelo 329/2019) sobre o uso de solução satelital no cumprimento dos compromissos de abrangência rural da faixa de 450 MHz (edital 4/2012)",
+   "tema": [
+    "recursos administrativos",
+    "compromissos de abrangência",
+    "faixa de 450 MHz / 2,5 GHz",
+    "solução satelital",
+    "escolas rurais",
+    "VPL / reequilíbrio econômico-financeiro",
+    "edital de licitação de radiofrequência",
+    "telecom"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista concedido a Baigorri; deliberação suspensa",
+   "resumo_voto": "Relator (Aquino) propõe conhecer dos pedidos e petições extemporâneas, indeferir ingresso da Rede Telecom como interessada, dar provimento parcial só para ampliar de 45 para 90 dias os prazos dos subitens C2 e C3, esclarecer franquias (Acórdão 151/2016) e migração satelital sem custo e com velocidade e franquia iguais ou superiores, e, de ofício, corrigir o valor do serviço de voz (R$ 30,60 e não 31,60, conforme aviso de licitação 003/2012) e estender o aumento de velocidade e franquia também às 29.347 escolas rurais já atendidas (total de 31.596), declarar perda de objeto dos pedidos de TIM e Telefônica sobre interseção de municípios e acompanhar o voto original de Campelo nos demais pontos. Baigorri pede vista, consignando acompanhar o relator; Campelo agradece a homenagem e aguarda.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, dá provimento parcial",
+     "ts": "1:58:40",
+     "justificativa": "metodologia de VPL neutra e validada pelo TCU; manutenção do reequilíbrio e da SELIC; prazos de 45 dias insuficientes; edital tinha condição resolutiva de ativação em 36 meses; ajustes de ofício para beneficiar mais escolas rurais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista (consigna antecipadamente acompanhar o relator)",
+     "ts": "2:32:05",
+     "justificativa": "não conhece o processo, que não passou por sua área técnica nem pelo Conselho antes de sua posse; compromisso de trazer de volta rapidamente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "sem voto (aguarda; elogia o voto do relator, que mantém a proposta do acórdão 292/2019)",
+     "ts": "2:34:00",
+     "justificativa": "pretende aguardar as contribuições dos demais antes de votar",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "concede vista a Baigorri",
+     "ts": "2:34:56",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "29",
+   "assunto": "Item 29 (pauta do Baigorri) retirado de pauta; assunto não identificado na legenda"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; só há um marcador de falante/tempo no arquivo preparado, então os ts foram obtidos em data/anatel/transcricoes/CC9BxKarau4.json e são aproximados.",
+  "Quem preside é o Diretor-Presidente Leonardo Euler (mandatos.json: presidente até 04/11/2021); voto atribuído por inferência com confiança média. Os falantes da legenda não incluem Euler; os 5 conselheiros presentes são Euler, Campelo, Moreira, Aquino e Baigorri (a lista inicial de falantes inclui nomes incorretos como Otavio Rodrigues, Aníbal Diniz e Vinícius Caram, descartados).",
+  "Item 30: número deduzido da leitura dos destaques (adiamento da 898ª); a legenda não o diz de forma explícita. Item 24: proclamação do resultado não audível; relator vota, sem divergência registrada. Item 29: retirado, assunto não identificado.",
+  "Sky (item 30): a atribuição do voto final ao Presidente (acompanha o relator) e da fala sobre 244 resoluções revogadas é inferida; a legenda mistura os falantes no trecho final. Placar 3x2 inferido. Numeração de processos parcial pela legenda.",
+  "Item 39: apenas Aquino, Baigorri e Campelo se manifestam; Moreira e Euler sem voto registrado. Item 26: relator Moreira por inferência da lista de destaques.",
+  "Bloco de unanimidade: votos individuais não detalhados, confiança baixa."
+ ]
+}
