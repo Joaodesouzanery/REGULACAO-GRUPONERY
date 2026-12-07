@@ -1,0 +1,61 @@
+{
+  "meta": {"video_id": "Yf27gFW1m7A", "fonte": "legenda automática do YouTube (título em inglês; é a única gravação da RD 1046, sem duplicata em português); falantes inferidos; ts = tempo do vídeo (a transcrição só começa em 0:55:48); ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1046", "data": "2026-11-23", "formato": "videoconferência",
+    "presidente_da_sessao": "Guilherme Sampaio (Diretor-Geral)",
+    "diretores_presentes": ["Guilherme Sampaio", "Felipe Queiroz", "Lucas Asfor", "Alex Azevedo", "Marcelo Fonseca"],
+    "ausentes": [],
+    "observacoes": ["Encerrada às 11h47 de 23/11/2026 (segunda-feira).", "Dois processos incluídos extrapauta na abertura: o reservado (solução consensual, TC 007.069/2026-0, contrato 001/2010, JN Venâncio Administração de Imóveis; relatoria do DG) e o CCVA da Autopista Régis Bittencourt (relatoria de Lucas Asfor).", "O processo reservado foi julgado após o fim da transmissão pública (sigiloso; sem voto na gravação).", "Itens 1.1.1 e extrapauta aprovados por unanimidade."]
+  },
+  "itens": [
+    {
+      "id": "extrapauta-reservado", "ts": "0:55:48",
+      "processo": "50500.029864/2026-98", "interessado": "ANTT",
+      "assunto": "Proposta de solução consensual elaborada no âmbito do TC 007.069/2026-0, relativa ao contrato 001/2010 entre a ANTT e a JN Venâncio Administração de Imóveis Ltda. e outro (processo reservado)",
+      "tema": ["judicialização", "solução consensual / TCU", "institucional"],
+      "relator": "Guilherme Sampaio", "resultado": "inclusão extrapauta aprovada; julgamento sigiloso após a sessão pública (sem registro na gravação)",
+      "resumo_voto": "Inclusão em pauta aprovada pelos diretores por urgência e relevância; processo classificado como reservado (IN CGU 14/2018 e art. 48, par. 1, do regimento interno), julgado ao final, com participação restrita à parte e ao procurador.",
+      "votos": [
+        {"diretor": "Alex Azevedo", "voto": "aprova a inclusão extrapauta", "ts": "0:57:33", "justificativa": "relevância e urgência da matéria", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "1.1.1", "ts": "0:57:33",
+      "processo": "50500.037963/2026-43", "interessado": "Ferrovia Transnordestina Logística S.A. (FTL)",
+      "assunto": "Abertura de audiência pública sobre a minuta de termo aditivo ao contrato de concessão da FTL e documentos da proposta de prorrogação contratual (malha Nordeste: Itaqui, Pecém, Mucuripe)",
+      "tema": ["ferrovias", "prorrogação / termo aditivo", "participação social", "solução consensual / TCU", "reequilíbrio contratual"],
+      "relator": "Alex Azevedo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Concessão de 1997 vence em dez/2027; termo de autocomposição aprovado pelo TCU (acórdão 2.906, precedido dos 1.121 e 1.363) prevê devolução de cerca de 3.000 km de trechos não operacionais, reconhecimento de pouco mais de R$ 1,7 bi convertido em investimentos de expansão, descomissionamento e sanções progressivas; modelagem em fluxo de caixa descontado com taxa regulatória de 14,09% a.a.; ajuste da minuta para que a mora da administração suspenda só o prazo, não a obrigação; contribuições por escrito de 02/12 a 15/01 e sessões em São Luís (7/12), Brasília (9/12), Teresina (14/12) e Fortaleza (16/12).",
+      "votos": [
+        {"diretor": "Alex Azevedo", "voto": "relator, aprova abertura da audiência pública", "ts": "0:59:03", "justificativa": "etapa não é mera formalidade: submeter ao escrutínio público contrato que regerá por três décadas infraestrutura essencial; estudos considerados suficientes pela área técnica nesta etapa, sem aceitação definitiva", "confianca": "alta"},
+        {"diretor": "Felipe Queiroz", "voto": "acompanha o relator", "ts": "1:08:22", "justificativa": "tema de relevância nacional; elogia a visita in loco do relator e o trabalho da equipe e da procuradoria", "confianca": "alta"},
+        {"diretor": "Marcelo Fonseca", "voto": "acompanha o relator", "ts": "1:08:59", "justificativa": "reitera a relevância de envergadura nacional do projeto", "confianca": "media"},
+        {"diretor": "Lucas Asfor", "voto": "acompanha integralmente o relator", "ts": "1:09:13", "justificativa": "passo importante para a prorrogação, que equaliza passivos e permite investimentos no próximo período", "confianca": "media"},
+        {"diretor": "Guilherme Sampaio", "voto": "acompanha integralmente o relator", "ts": "1:09:38", "justificativa": "qualidade e clareza do voto, instrução com a SUCOL e alinhamento com o TCU; projeto maduro", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "extrapauta-CCVA", "ts": "1:10:50",
+      "processo": "50500.056034/2025-52", "interessado": "Autopista Régis Bittencourt S.A. (comprador: EPR Participações S.A.; vendedora: Arteris S.A.)",
+      "assunto": "Celebração do contrato de compra e venda de ações (CCVA) da alienação de 100% das ações da Autopista Régis Bittencourt (BR-116/SP-PR), edital de processo competitivo 01/2026; verificação das condições precedentes",
+      "tema": ["concessões rodoviárias", "transferência de controle / alienação de ações", "processo competitivo"],
+      "relator": "Lucas Asfor", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Certame de 23/07/2026 teve a EPR com maior deságio na tarifa básica de pedágio (22,53%); compradora apresentou garantia do CCVA ajustada, aprovação do CAD, anuência dos debenturistas, cartas de fiança, solvência, remuneração da B3 e anuência das seguradoras; SURINF concluiu pela conformidade das fianças e seguros.",
+      "votos": [
+        {"diretor": "Lucas Asfor", "voto": "relator, aprova", "ts": "1:11:18", "justificativa": "condições precedentes do edital cumpridas, conforme análise da SURINF e da Comissão de Processo Competitivo", "confianca": "alta"},
+        {"diretor": "Felipe Queiroz", "voto": "acompanha o relator", "ts": "1:15:06", "justificativa": "voto técnico; embora pareça protocolar, exige estudo e elementos técnicos consistentes nos autos", "confianca": "alta"},
+        {"diretor": "Alex Azevedo", "voto": "acompanha integralmente o relator", "ts": "1:15:31", "justificativa": "voto técnico e objetivo; faz suas as palavras de Felipe Queiroz", "confianca": "media"},
+        {"diretor": "Marcelo Fonseca", "voto": "acompanha integralmente o relator", "ts": "1:15:50", "justificativa": "segue os colegas", "confianca": "media"},
+        {"diretor": "Guilherme Sampaio", "voto": "acompanha integralmente o relator", "ts": "1:15:55", "justificativa": "agradece a celeridade para cumprir o cronograma de assinatura do CCVA e assunção do trecho pela concessionária vencedora", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Transcrição começa em 0:55:48 (vídeo de ≈ 77 min; trecho anterior é espera/pré-transmissão).",
+    "A atribuição de falantes nos votos de seguidores é inferida pela ordem usual de votação (Felipe, Alex, Marcelo, Lucas, DG) e pode estar trocada entre Marcelo Fonseca e Lucas Asfor no item 1.1.1.",
+    "O processo reservado não teve debate nem voto na gravação pública.",
+    "A voz do ouvidor em exercício e do procurador não é voto; nomes de pessoas e números de processo podem estar errados na legenda (ex.: acórdãos citados e número do TC).",
+    "O voto lido por Alex Azevedo no 1.1.1 está truncado ao final da legenda."
+  ]
+}

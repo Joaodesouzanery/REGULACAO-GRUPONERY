@@ -180,7 +180,21 @@ ab_ano = collections.Counter(i["data"][:4] for i in abertos)
 anos = sorted(set(reun_ano) | set(it_ano), reverse=True)   # mais recente primeiro
 tab_ano = d.tabela(["Ano", "Datas de reunião analisadas na agência", "Itens da empresa", "Com decisão", "Vista, retirada ou adiamento", "dos quais sem decisão posterior localizada"],
                    [[a + ("*" if 0 < it_ano.get(a, 0) < 5 else ""), str(reun_ano.get(a, 0)), str(it_ano.get(a, 0)), str(dec_ano.get(a, 0)), str(it_ano.get(a, 0) - dec_ano.get(a, 0)), str(ab_ano.get(a, 0))] for a in anos if a >= "2018"], ["10%", "26%", "16%", "14%", "18%", "16%"])
-S.append(d.tecnica("05 · Cobertura e conferência", "Até onde vai a base e o que ainda falta",
+# ---- 8ª página: o que o cliente recebe depois (miniaturas com dados reais da empresa; sem preço e sem cota)
+_fins = sorted(fins, key=lambda x: x[1]); _ult = ITS[0] if ITS else None; _ret = [i for i in ITS if classe(i) in ("retirado", "adiado", "vista")]
+rd_it = [f"<b>Retirada de pauta, vista e adiamento:</b> {len(_ret)} de {len(ITS)} itens da empresa na base" + (f"; o último em {fmtd(_ret[0]['data'])}" if _ret else ""),
+         "<b>Sucessão da diretoria:</b> " + (f"o primeiro mandato a vencer é o de {E(nome_rel(_fins[0][0]))}, em {fmtd(_fins[0][1])}" if _fins else "mandatos, vagas e substitutos acompanhados cadeira por cadeira"),
+         "<b>Prazo real × esperado:</b> quanto tempo cada processo leva, comparado ao histórico da agência",
+         "<b>Consultas e audiências abertas</b> no setor, com a data limite"]
+al_it = ["<b>No dia em que o item entra em pauta:</b> relator, número da reunião e transmissão",
+         "<b>Casos parecidos:</b> como a diretoria decidiu antes, com o minuto do vídeo",
+         ("<b>Exemplo com o item mais recente:</b> " + f"{fmtd(_ult['data'])}, {E(corta(_ult['assunto'], 70))}: {E(rot(_ult)).lower()}") if _ult else "<b>Exemplo:</b> o item mais recente da empresa"]
+bo_it = ["O que a diretoria decidiu no mês sobre os temas da empresa", "Quem relatou e como cada diretor votou", "O que ficou em aberto e o que vem na pauta", "Mudanças na diretoria e mandatos que vencem", "Cobertura da base e limites da análise"]
+cal_sem = d.tabela(["Quando", "O que chega", "Para que serve"], [["Toda semana", "Radar de Previsibilidade", "ver o que pode mudar antes de acontecer"], ["No dia em que o item entra em pauta", "Alerta pré-pauta", "chegar à reunião sabendo relator e precedentes"], ["Dia 1 de cada mês", "Boletim mensal e checagem da diretoria", "fechar o mês e revisar mandatos"]], ["26%", "30%", "44%"])
+S.append(d.tecnica("05 · O que você recebe depois", "Radar, alerta e boletim: o acompanhamento depois deste documento",
+                   d.grade(d.conceito("Toda semana", "Radar de Previsibilidade", "4 sinais sobre a empresa", rd_it), d.conceito("No dia da pauta", "Alerta pré-pauta", "o que saber antes da reunião", al_it), d.conceito("Todo mês", "Boletim mensal", "5 perguntas respondidas com evidência", bo_it), cols=3) + '<div class="dense" style="margin-top:16px">' + cal_sem + "</div>", AG,
+                   "Miniaturas montadas com os dados desta empresa. Os documentos do acompanhamento seguem o mesmo padrão de conferência: trechos literais com link no minuto e limites da base."))
+S.append(d.tecnica("06 · Cobertura e conferência", "Até onde vai a base e o que ainda falta",
                    '<div class="dense">' + d.tabela(["Item", "Situação"], [["<b>Itens da empresa</b>", f"{len(ITS)} em {n_reun} datas de reunião, de {fmtd(min(ds))} a {fmtd(max(ds))}; {len(decididos)} com decisão; {len(abertos)} processos sem decisão posterior localizada"],
                                                  ["<b>Como o recorte foi feito</b>", "empresa como parte (interessado) ou citada no assunto, com regras de exclusão; itens em bloco não entram"],
                                                  ["<b>Conferência</b>", "amostra cega de votos por diretor ≈94–95% de concordância (2019–2026); trechos literais 100% encontrados na transcrição; links testados: minuto a até 15 s da fala"],
