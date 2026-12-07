@@ -184,7 +184,7 @@ def pg_quem():
     for n in fot:
         p = DIRIG.get(n) or {}
         m_ = re.search(r"cr[eé]dito:?\s*([^;]+)$", p.get("foto_licenca") or "")
-        fonte = "Flickr oficial da " + NOME + (f", crédito {m_.group(1).strip()}" if m_ else "") if "flickr" in (p.get("foto_fonte") or "") else f"gov.br/{AG}"
+        fonte = "Flickr oficial da " + NOME + (f", crédito {m_.group(1).strip()}" if m_ else "") if "flickr" in (p.get("foto_fonte") or "") else "arquivo fornecido pelo Grupo Nery (origem a confirmar)" if "enviada pelo usuário" in (p.get("foto_nota") or "") or "Foto enviada pelo usuário" in (p.get("foto_nota") or "") else f"gov.br/{AG}"
         cred[fonte].append(nome_de(n))
     notas = ("Fotos: " + "; ".join(f"{k} ({', '.join(v)})" for k, v in cred.items()) + "." if cred else "") + (f" Sem retrato oficial com resolução suficiente (iniciais): {', '.join(ini)}." if ini else "")
     ast = (" * ato sem link do DOU conferido: " + "; ".join(f"{a.split()[0]} {a.split()[-1]}" for a, b in ASTER) + ".") if ASTER else ""

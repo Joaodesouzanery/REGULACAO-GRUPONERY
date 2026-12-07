@@ -59,6 +59,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `dossie_entidade.py` | Dossiê de uma ENTIDADE/EMPRESA num tema da agência (ex.: ONS em transmissão na ANEEL), para prospecção completa (não demo). Uso: python3 pipeline/dossie_entidade.py <ag> "<regex entidade>" "<regex… |
 | `dossie_regras.py` | Regras puras (sem argv, sem banco) do dossie_entidade.py — testáveis à parte. Nasceram da conferência de 03/12/2026 (docs/erros_documentos.md, tipos 39–60): - ids_materia(): números de REH / CP / AP… |
 | `dossies_prospeccao.sh` | — |
+| `empresas_por_agencia.py` | Empresas com itens nas reuniões de diretoria, por agência (zero token: só lê os .analise.json). Uso: python3 pipeline/empresas_por_agencia.py [--min 1] Saída pública:… |
 | `faltantes.py` | O que falta coletar/analisar em TODOS os canais: por agência, tipo e ano — no canal / com texto / analisado — e a lista dos vídeos de diretoria sem texto. Uso: python3 pipeline/faltantes.py →… |
 | `guias_documentos.py` | Gera os guias organizados de cada documento e de cada etapa da jornada do cliente: documentos/jornada/<NN_etapa>.md e documentos/pacote/<documento>.md (+ README de cada pasta). Fonte única: as… |
 | `indexar_leis.py` | Indexa docs/leis/**/*.md em data/leis.db (tabela leis + FTS5 leis_fts), quebrando por artigo. Cabeçalho esperado no .md: linhas «# <nome>» e «URL: <url>». Artigos começam com «Art. N». Uso: python3… |
@@ -101,6 +102,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `qualidade_lib.py` | Taxas da conferência cega lidas dos arquivos agencias/<ag>/qualidade/conferencia_*.md (nada escrito à mão). Usado por cobertura_resposta.py, consulta.py (ficha) e dossie_entidade.py. Formato dos .md:… |
 | `radar.py` | Radar de Previsibilidade Regulatória — monitoramento contínuo de um cliente (1–2 páginas + resumo para e-mail). Quatro sinais + agenda, só FATOS com fonte (skill previsibilidade-regulatoria): 0.… |
 | `raio_x.py` | Atalho: python3 pipeline/raio_x.py clientes/<x>/<pasta> (= pipeline/monitoramento.py <pasta> raio_x) |
+| `reclassificar_unanimidade.py` | Reclassifica «unanimidade» sem base na legenda (regra de dez/2026, ANEEL clipes de 2018). Uso: python3 pipeline/reclassificar_unanimidade.py <ag> <lista_ids.txt> [--aplicar] Item cujo resultado diz… |
 | `recorte_entidade.py` | Recorte por entidade para os documentos do pacote (raio-X, agenda, temas do mês, radar, alerta), com a mesma regra do dossie_entidade.py: entidade no INTERESSADO (ou, sem interessado, no assunto),… |
 | `relatorio.py` | Relatório da consultoria (PDF, identidade Grupo Nery) a partir de uma pasta de semana do cliente. Uso: python3 pipeline/relatorio.py clientes/<cliente>/<AAAA-semNN> [--titulo "..."] [--agencia antt]… |
 | `relatorio_agencia.py` | Relatório de apresentação de uma agência (PDF Grupo Nery), montado da base. Uso: python3 pipeline/relatorio_agencia.py antt/anm Gera agencias/<ag>/apresentacao/{perguntas.md, respostas/,… |

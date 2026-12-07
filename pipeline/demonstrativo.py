@@ -8,6 +8,7 @@ Tudo aberto; só a PREVISÃO DE VOTO fica de fora. Rótulos factuais (desfecho.R
 import sys, os, re, json, subprocess, datetime, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(RAIZ)
+os.environ["MARCA_PARCEIRO"] = sys.argv[sys.argv.index("--marca") + 1] if "--marca" in sys.argv else "iris"  # antes do import: design.py lê a marca ao carregar
 import previsao, design as d, desfecho as DF, recorte_entidade as RE, notas_cliente as nc, pacote_mandatos as pm
 from diretores_lib import link_video, seg_link
 E = d.E
@@ -233,4 +234,9 @@ S.append(d.tecnica("06 · Cobertura e conferência", "Até onde vai a base e o q
                    ("* menos de 5 itens no ano: amostra pequena. " if any(0 < v_ < 5 for v_ in it_ano.values()) else "") + f"Reuniões da agência analisadas de {fmtd(ini_base)} a {fmtd(ult_base)}; último item da empresa em {fmtd(max(ds))}. Fontes: vídeos oficiais, pautas e calendário da agência, Senado e Diário Oficial."))
 S.append(d.fim("Demonstrativo com dados públicos. Previsões de voto, alertas no dia da pauta, raio-X dos processos e boletim mensal fazem parte do serviço contratado.", EMP.get("contato", "Grupo Nery"), KIT["capa"]))
 saida = f"{PAST}/demonstrativo/DEMO_{re.sub(r'[^A-Z0-9]+', '_', nome_curto.upper()).strip('_')}_Demonstrativo"
+# páginas opcionais por empresa (empresa.json "sem_pagina": ["desfechos"]): remove e renumera as seções seguintes
+if "desfechos" in (EMP.get("sem_pagina") or []):
+    S = [h for h in S if "04 · Desfechos, falas e calendário" not in h]
+    S = [renum(h, 4, "05 · O que você recebe depois", "04 · O que você recebe depois") if "05 · O que você recebe depois" in h else
+         renum(h, 5, "06 · Cobertura e conferência", "05 · Cobertura e conferência") if "06 · Cobertura e conferência" in h else h for h in S]
 print(d.documento(S, f"Demonstrativo de Inteligência Regulatória: {nome_curto}", saida), len(S), "páginas")

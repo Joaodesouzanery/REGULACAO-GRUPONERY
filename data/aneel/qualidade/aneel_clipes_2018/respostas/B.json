@@ -1,36 +1,180 @@
 [
- {"video_id":"qE70U4PSWww","item_id":"3","relator":"André Pepitone","resultado":"unanim","votos":{
-  "André Pepitone":{"cat":"relator","ts":"0:00:16","evidencia":"diretor relator André Pepitone da Nóbrega"}},
-  "obs":"Proclamação: «a diretoria por unanimidade decidiu instaurar audiência pública» (0:08:59)."},
- {"video_id":"X3ZhyLAov-I","item_id":"1","relator":null,"resultado":"unanim","votos":{
-  "André Pepitone":{"cat":"nao_localizado","ts":"0:04:38","evidencia":"Clipe é a Parte 2; relator não nomeado; «relator também acompanhou o relator e proclama que a diretoria por unanimidade decidiu homologar»"},
-  "Sandoval Feitosa":{"cat":"nao_localizado","ts":"0:04:38","evidencia":"Clipe é a Parte 2; relator não nomeado; votos individuais não identificáveis na legenda"}},
-  "obs":"Relator só seria nomeado na Parte 1 (fora do clipe)."},
- {"video_id":"xwTq8Bs3TJg","item_id":"1","relator":"Romeu Rufino","resultado":"vista","votos":{
-  "Romeu Rufino":{"cat":"relator","ts":"0:00:32","evidencia":"diretor relator Romeu Donizete Rufino"},
-  "não identificado":{"cat":"vista","ts":"0:24:51","evidencia":"por essas razões eu vou pedir um pouco mais a compreensão... diante disso eu peço vista"}},
-  "obs":"Quem pede vista não é nomeado na legenda; segundo orador do item."},
- {"video_id":"lax26npdqU8","item_id":"13","relator":"André Pepitone","resultado":"unanim","votos":{
-  "André Pepitone":{"cat":"relator","ts":"0:00:26","evidencia":"diretor relator André Pepitone"}},
-  "obs":"Proclamação: «a diretoria por unanimidade decidiu aprovar resolução normativa» (0:19:38)."},
- {"video_id":"nejIcR1lklM","item_id":"6","relator":"Sandoval Feitosa","resultado":"unanim","votos":{
-  "André Pepitone":{"cat":"nao_localizado","ts":"0:12:01","evidencia":"«voto o relator... também vota com o relator e proclama que a diretoria por unanimidade decidiu autorizar»; voto individual não atribuído a nome"},
-  "Sandoval Feitosa":{"cat":"relator","ts":"0:00:28","evidencia":"diretor relator Sandoval de Araújo Feitosa Neto"}}},
- {"video_id":"OQ9kySmB_gk","item_id":"2","relator":"Rodrigo Limp","resultado":"unanim","votos":{
-  "Rodrigo Limp":{"cat":"relator","ts":"0:00:26","evidencia":"o diretor relator Rodrigo Limp Nascimento"},
-  "não identificado (1)":{"cat":"acompanha","ts":"0:13:08","evidencia":"também voto com o relator e proclama que a diretoria por unanimidade decidiu"},
-  "não identificado (2)":{"cat":"nao_localizado","ts":"0:08:49","evidencia":"outro diretor discute e apoia a proposta do relator (0:08:49-0:13:04); unanimidade proclamada, mas sem fala de voto atribuível"}}},
- {"video_id":"-RyLE3Obge8","item_id":"18","relator":"Sandoval Feitosa","resultado":"outro","votos":{
-  "Sandoval Feitosa":{"cat":"relator","ts":"0:00:12","evidencia":"diretor relatou Sandoval de Araújo Feitosa Neto; ao final «eu vou retirar o processo de pauta trazendo na próxima reunião deliberativa após análise da procuradoria»"}},
-  "obs":"Item retirado de pauta (0:32:12) para parecer da procuradoria sobre a minuta de contrato; sem votação."},
- {"video_id":"MU004Hxabbc","item_id":"1","relator":"Rodrigo Limp","resultado":"unanim","votos":{
-  "Rodrigo Limp":{"cat":"relator","ts":"0:00:24","evidencia":"diretor relator Rodrigo Limp Nascimento"},
-  "não identificado":{"cat":"acompanha","ts":"0:12:23","evidencia":"relator também vota com o relator e proclama que a diretoria decidiu pela emissão de resoluções homologatórias"}},
-  "obs":"A palavra «unanimidade» não aparece na legenda; sem divergência registrada."},
- {"video_id":"cY2E76XZsJc","item_id":"8","relator":"Rodrigo Limp","resultado":"unanim","votos":{
-  "Rodrigo Limp":{"cat":"relator","ts":"0:00:11","evidencia":"relatou Rodrigo Limp"}},
-  "obs":"Proclamação: «a diretoria por unanimidade decidiu homologar» (0:07:08)."},
- {"video_id":"esgIswgjHcY","item_id":"3","relator":"André Pepitone","resultado":"unanim","votos":{
-  "André Pepitone":{"cat":"relator","ts":"0:00:10","evidencia":"diretor relatou André Pepitone da Nóbrega"}},
-  "obs":"Proclamação: «a diretoria decidiu por homologar» (0:11:40); legenda sem a palavra unanimidade, mas sem divergência."}
+ {
+  "video_id": "qE70U4PSWww",
+  "item_id": "3",
+  "relator": "André Pepitone",
+  "resultado": "unanim",
+  "votos": {
+   "André Pepitone": {
+    "cat": "relator",
+    "ts": "0:00:16",
+    "evidencia": "diretor relator André Pepitone da Nóbrega"
+   }
+  },
+  "obs": "Proclamação: «a diretoria por unanimidade decidiu instaurar audiência pública» (0:08:59).",
+  "resultado_tipo": "unanim"
+ },
+ {
+  "video_id": "X3ZhyLAov-I",
+  "item_id": "1",
+  "relator": null,
+  "resultado": "unanim",
+  "votos": {
+   "André Pepitone": {
+    "cat": "nao_localizado",
+    "ts": "0:04:38",
+    "evidencia": "Clipe é a Parte 2; relator não nomeado; «relator também acompanhou o relator e proclama que a diretoria por unanimidade decidiu homologar»"
+   },
+   "Sandoval Feitosa": {
+    "cat": "nao_localizado",
+    "ts": "0:04:38",
+    "evidencia": "Clipe é a Parte 2; relator não nomeado; votos individuais não identificáveis na legenda"
+   }
+  },
+  "obs": "Relator só seria nomeado na Parte 1 (fora do clipe).",
+  "resultado_tipo": "unanim"
+ },
+ {
+  "video_id": "xwTq8Bs3TJg",
+  "item_id": "1",
+  "relator": "Romeu Rufino",
+  "resultado": "vista",
+  "votos": {
+   "Romeu Rufino": {
+    "cat": "relator",
+    "ts": "0:00:32",
+    "evidencia": "diretor relator Romeu Donizete Rufino"
+   },
+   "não identificado": {
+    "cat": "vista",
+    "ts": "0:24:51",
+    "evidencia": "por essas razões eu vou pedir um pouco mais a compreensão... diante disso eu peço vista"
+   }
+  },
+  "obs": "Quem pede vista não é nomeado na legenda; segundo orador do item.",
+  "resultado_tipo": "vista"
+ },
+ {
+  "video_id": "lax26npdqU8",
+  "item_id": "13",
+  "relator": "André Pepitone",
+  "resultado": "unanim",
+  "votos": {
+   "André Pepitone": {
+    "cat": "relator",
+    "ts": "0:00:26",
+    "evidencia": "diretor relator André Pepitone"
+   }
+  },
+  "obs": "Proclamação: «a diretoria por unanimidade decidiu aprovar resolução normativa» (0:19:38).",
+  "resultado_tipo": "unanim"
+ },
+ {
+  "video_id": "nejIcR1lklM",
+  "item_id": "6",
+  "relator": "Sandoval Feitosa",
+  "resultado": "unanim",
+  "votos": {
+   "André Pepitone": {
+    "cat": "nao_localizado",
+    "ts": "0:12:01",
+    "evidencia": "«voto o relator... também vota com o relator e proclama que a diretoria por unanimidade decidiu autorizar»; voto individual não atribuído a nome"
+   },
+   "Sandoval Feitosa": {
+    "cat": "relator",
+    "ts": "0:00:28",
+    "evidencia": "diretor relator Sandoval de Araújo Feitosa Neto"
+   }
+  },
+  "resultado_tipo": "unanim"
+ },
+ {
+  "video_id": "OQ9kySmB_gk",
+  "item_id": "2",
+  "relator": "Rodrigo Limp",
+  "resultado": "unanim",
+  "votos": {
+   "Rodrigo Limp": {
+    "cat": "relator",
+    "ts": "0:00:26",
+    "evidencia": "o diretor relator Rodrigo Limp Nascimento"
+   },
+   "não identificado (1)": {
+    "cat": "acompanha",
+    "ts": "0:13:08",
+    "evidencia": "também voto com o relator e proclama que a diretoria por unanimidade decidiu"
+   },
+   "não identificado (2)": {
+    "cat": "nao_localizado",
+    "ts": "0:08:49",
+    "evidencia": "outro diretor discute e apoia a proposta do relator (0:08:49-0:13:04); unanimidade proclamada, mas sem fala de voto atribuível"
+   }
+  },
+  "resultado_tipo": "unanim"
+ },
+ {
+  "video_id": "-RyLE3Obge8",
+  "item_id": "18",
+  "relator": "Sandoval Feitosa",
+  "resultado": "outro",
+  "votos": {
+   "Sandoval Feitosa": {
+    "cat": "relator",
+    "ts": "0:00:12",
+    "evidencia": "diretor relatou Sandoval de Araújo Feitosa Neto; ao final «eu vou retirar o processo de pauta trazendo na próxima reunião deliberativa após análise da procuradoria»"
+   }
+  },
+  "obs": "Item retirado de pauta (0:32:12) para parecer da procuradoria sobre a minuta de contrato; sem votação.",
+  "resultado_tipo": "outro"
+ },
+ {
+  "video_id": "MU004Hxabbc",
+  "item_id": "1",
+  "relator": "Rodrigo Limp",
+  "resultado": "unanim",
+  "votos": {
+   "Rodrigo Limp": {
+    "cat": "relator",
+    "ts": "0:00:24",
+    "evidencia": "diretor relator Rodrigo Limp Nascimento"
+   },
+   "não identificado": {
+    "cat": "acompanha",
+    "ts": "0:12:23",
+    "evidencia": "relator também vota com o relator e proclama que a diretoria decidiu pela emissão de resoluções homologatórias"
+   }
+  },
+  "obs": "A palavra «unanimidade» não aparece na legenda; sem divergência registrada.",
+  "resultado_tipo": "unanim"
+ },
+ {
+  "video_id": "cY2E76XZsJc",
+  "item_id": "8",
+  "relator": "Rodrigo Limp",
+  "resultado": "unanim",
+  "votos": {
+   "Rodrigo Limp": {
+    "cat": "relator",
+    "ts": "0:00:11",
+    "evidencia": "relatou Rodrigo Limp"
+   }
+  },
+  "obs": "Proclamação: «a diretoria por unanimidade decidiu homologar» (0:07:08).",
+  "resultado_tipo": "unanim"
+ },
+ {
+  "video_id": "esgIswgjHcY",
+  "item_id": "3",
+  "relator": "André Pepitone",
+  "resultado": "unanim",
+  "votos": {
+   "André Pepitone": {
+    "cat": "relator",
+    "ts": "0:00:10",
+    "evidencia": "diretor relatou André Pepitone da Nóbrega"
+   }
+  },
+  "obs": "Proclamação: «a diretoria decidiu por homologar» (0:11:40); legenda sem a palavra unanimidade, mas sem divergência.",
+  "resultado_tipo": "unanim"
+ }
 ]
