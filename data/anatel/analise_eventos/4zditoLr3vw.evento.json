@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "video_id": "4zditoLr3vw",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop de Espectro",
+  "data": "2024-06-25",
+  "local": "Brasília/DF (sede da Anatel, transmitido no YouTube)",
+  "objeto": "Debate público sobre gestão e destinação de espectro (redes móveis, radiodifusão, satélite, Wi-Fi, TV 3.0, faixas de 600 MHz, 700 MHz e 6 GHz) e próximos leilões",
+  "processo": null,
+  "tema": [
+   "espectro e leilões de radiofrequência",
+   "5G e 700 MHz",
+   "TV 3.0 e radiodifusão",
+   "6 GHz e Wi-Fi",
+   "competição no serviço móvel",
+   "satélites",
+   "regulação normativa"
+  ],
+  "presidiu": "Vinícius Caram (superintendente de Outorga e Recursos à Prestação) conduziu a abertura e o primeiro painel; Nilo (superintendente) moderou o segundo painel (inferido)",
+  "diretores_presentes": [
+   "Carlos Baigorri",
+   "Moisés Moreira"
+  ],
+  "participantes_externos": [
+   "UIT (Bruno Ramos)",
+   "Ministério das Comunicações (Hermano Tércio)",
+   "Ericsson",
+   "Brisanet (Roberto Nogueira)",
+   "Abert",
+   "Telefônica/Vivo",
+   "TIM (Carlos Franco)",
+   "Unifique (Fabiano Busnardo)",
+   "Dynamic Spectrum Alliance",
+   "Conexis",
+   "Sinditelebrasil",
+   "Gebrin/Fórum SBTVD"
+  ],
+  "resumo": "Workshop de cerca de 10 horas com painéis sobre espectro, regulamentação de faixas para SMP, competição, radiodifusão e TV 3.0. Na abertura falaram a UIT, o secretário de Telecomunicações do MCom e, em vídeo remoto, o presidente do Conselho Diretor, Carlos Baigorri. Operadoras de maior e menor porte disputaram a repartição de espectro e a competição, e radiodifusores defenderam espectro para a TV 3.0. O encerramento citou novos leilões e estudo de outras faixas, incluindo valorização da carreira de regulador.",
+  "posicoes": [
+   {
+    "quem": "Entidade de operadora regional (participante do painel de regulamentação e faixas)",
+    "posicao": "Elogia a decisão do Conselho Diretor sobre o 700 MHz para regionais por 18 meses, pede repartição equilibrada do espectro e que a Anatel promova a competição no móvel",
+    "ts": "3:21:25"
+   },
+   {
+    "quem": "Radiodifusão (painel TV 3.0)",
+    "posicao": "Radiodifusão perdeu 45% do espectro em 10-15 anos e quer garantir espaço à TV 3.0 na economia digital",
+    "ts": "1:27:41"
+   },
+   {
+    "quem": "Anatel (encerramento, superintendente Caram)",
+    "posicao": "Estuda cerca de 300 MHz para TV 3.0 e direct-to-device, modela novo leilão para 2025 além do 700 MHz",
+    "ts": "1:55:33"
+   }
+  ],
+  "encaminhamentos": [
+   "Estudos de novas faixas (inclusive 600 MHz e 6 GHz) para próximos leilões",
+   "Novo leilão modelado para 2025, citado no encerramento da manhã"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Carlos Baigorri",
+   "ts": "0:38:24",
+   "tema": [
+    "espectro e leilões de radiofrequência",
+    "participação social"
+   ],
+   "tipo": "abertura",
+   "resumo": "Em vídeo remoto, o presidente do Conselho Diretor saudou os presentes e destacou o espectro como principal ativo das telecomunicações, que a agência administra, e a importância de ouvir a sociedade e as empresas para desenhar alocações, leilões e mudanças de regulamento.",
+   "trecho": "no Brasil o espectro é um ativo mais importante paraas telecomunicações é um ativo que nós da aratel temos a honra e o dever de administrar de forma sempre a garantir o seu uso eficiente",
+   "confianca": "media"
+  }
+ ],
+ "limites_da_analise": [
+  "O nome do presidente aparece como «p gorre»/«bigorre» na legenda; identificado como Carlos Baigorri (presidente do Conselho Diretor em 2024), com a introdução dizendo que teria vídeo remoto.",
+  "O conselheiro Moisés é citado como presente (0:31:35 e ~9:10:00) mas não há fala dele nas janelas lidas.",
+  "A sessão tem cerca de 10 horas e a análise cobre só as janelas do resumo (abertura, algumas menções, encerramento); painéis intermediários não foram lidos integralmente.",
+  "Rótulos de entidades dos painelistas são aproximados pela legenda; trechos de vídeos institucionais repetidos no início não são falas de diretores."
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "meta": {"video_id": "bfdsJLXBjmY", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "900", "data": "2021-05-27", "formato": "remota/virtual (conselheiros por videoconferência)",
+  "presidente_da_sessao": "Leonardo Euler (Diretor-Presidente)",
+  "diretores_presentes": ["Leonardo Euler", "Moisés Moreira", "Vicente Aquino", "Emmanoel Campelo", "Baigorri"],
+  "ausentes": [],
+  "observacoes": [
+   "900ª reunião ordinária do Conselho Diretor; reunião breve. A secretária (Letícia) anunciou os itens por unanimidade em bloco, sem detalhar assuntos: itens de Campelo 1 a 10, Moreira 11 a 18, Baigorri 20 a 25, Aquino 27 a 30; itens em vista 1 e 2 com prorrogação de 120 dias; retirada de pauta de item 19 (a legenda diz 19, número incerto).",
+   "Extrapautas: Moisés Moreira (balanço pessoal: 450 processos recebidos, 429 relatados em 15 ordinárias e 9 extraordinárias, destaques de relatorias) e Baigorri (MP 1018, aprovada no Congresso, que reduz taxas de fiscalização sobre estações VSAT/satelitais; contexto da Res. 676/2017, banda Ka)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "ata-899", "ts": "0:12:37", "processo": "", "interessado": "Conselho Diretor",
+   "assunto": "Aprovação da ata da 899ª reunião (6/5/2021)",
+   "tema": ["institucional"], "relator": "Leonardo Euler", "resultado": "aprovada",
+   "resumo_voto": "Presidente propõe aprovação da ata; conselheiros manifestam acordo.",
+   "votos": [
+    {"diretor": "Leonardo Euler", "voto": "propõe a aprovação da ata", "ts": "0:12:37", "justificativa": "submete a ata aos colegas", "confianca": "media"},
+    {"diretor": "Baigorri", "voto": "de acordo", "ts": "0:12:50", "justificativa": "manifesta acordo verbal (legenda confusa quanto a quem)", "confianca": "baixa"}
+   ]
+  },
+  {
+   "id": "26", "ts": "0:15:16", "processo": "53500.002370/2021", "interessado": "Via Sat Brasil Participações Ltda (representante da Viasat Satellite Holdings Ltd, Reino Unido)",
+   "assunto": "Conferência de direito de exploração no Brasil do satélite estrangeiro ViaSat-3 (posição orbital 69 graus Oeste, banda Ka, 15 anos)",
+   "tema": ["outorga de satélite", "direito de exploração de satélite estrangeiro", "banda Ka", "conectividade / inclusão digital", "Viasat"],
+   "relator": "Baigorri", "resultado": "aprovado por unanimidade: direito de exploração conferido à Via Sat Brasil por 15 anos",
+   "resumo_voto": "Relator propôs conferir à Via Sat Brasil o direito de exploração do satélite estrangeiro ViaSat-3 por 15 anos; preço público de cerca de R$ 102 mil (valor incerto na legenda); todos acompanharam.",
+   "votos": [
+    {"diretor": "Baigorri", "voto": "relator, aprova", "ts": "0:15:16", "justificativa": "Requisitos do art. 12 do regulamento atendidos, parecer técnico e da procuradoria favoráveis, regularidade fiscal, inexigibilidade de licitação (sem exclusividade); satélite amplia cobertura em banda Ka no Brasil profundo.", "confianca": "media"},
+    {"diretor": "Moisés Moreira", "voto": "acompanha o relator", "ts": "0:20:20", "justificativa": "Requisitos objetivos plenamente atendidos; importância do setor satelital para conectividade de áreas remotas; destaca a faixa de 26 GHz e a convivência com redes 5G.", "confianca": "media"},
+    {"diretor": "Vicente Aquino", "voto": "acompanha o relator", "ts": "0:23:45", "justificativa": "Capacidade de satélite é imprescindível para a inclusão digital em um país continental; atende o art. 12; acompanha integralmente.", "confianca": "media"},
+    {"diretor": "Emmanoel Campelo", "voto": "acompanha o relator", "ts": "0:25:12", "justificativa": "Parabeniza o relator; acompanha integralmente a proposta.", "confianca": "baixa"},
+    {"diretor": "Leonardo Euler", "voto": "acompanha o relator", "ts": "0:25:57", "justificativa": "Contexto do setor satelital (renúncias de satélites antigos, novo regulamento geral de satélites); concorda integralmente e proclama o resultado.", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda muito ruidosa; atribuição de falas e ts de votos aproximada, pelo encadeamento dos agradecimentos.",
+  "Presidente da sessão não nomeado na legenda: atribuído a Leonardo Euler (Presidente de 5/11/2018 a 4/11/2021, mandatos.json), confiança média.",
+  "Itens da pauta aprovados por unanimidade em bloco (itens 1 a 30, exceto o 26) não foram discutidos nem identificados na gravação; sem assunto/votos individuais.",
+  "Dúvida: a legenda registra 'falta do Conselheiro Carlos Baigorri' no item 26 (provavelmente destaque/relatoria); ele aparece como relator. Valor do preço público e posição orbital (69 ou 79 graus Oeste) incertos.",
+  "Voto de Campelo breve e confundido com a fala do Presidente na legenda."
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "meta": {
+  "video_id": "8DX-_v3vFuE",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "909",
+  "data": "2022-02-10",
+  "formato": "videoconferência (Conselho Diretor)",
+  "presidente_da_sessao": "Emmanoel Campelo (presidente substituto, inferido)",
+  "diretores_presentes": [
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Baigorri"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária; aprovadas atas das RO 908 e das extraordinárias 17, 18 e 19.",
+   "Pauta de cerca de 40 itens; só 5 itens em destaque lidos e debatidos; os demais aprovados por unanimidade em bloco, sem debate na gravação.",
+   "Baigorri destacou os itens 18 e 21 para retirada de pauta; Moisés Moreira destacou o item 13.",
+   "Pedidos de vista nº 2, 4 e 7 aprovados por unanimidade com prorrogação de 120 dias; próxima reunião ordinária em 10/03/2022."
+  ]
+ },
+ "itens": [
+  {
+   "id": "V1",
+   "ts": "0:20:12",
+   "processo": "53500.025122/2014",
+   "interessado": "Claro S.A., Telefônica Brasil S.A. (e Oi, citada)",
+   "assunto": "Pedido de reconsideração contra o Acórdão de 24/06/2019 sobre uso de solução satelital para cumprir compromissos de abrangência (áreas rurais) do edital de 4G (Edital 4/2012); pautado na RO 901, vista de Emmanoel Campelo",
+   "tema": [
+    "telecom_outorga",
+    "compromissos de abrangência 4G",
+    "solução satelital",
+    "recurso administrativo",
+    "decisão judicial cautelar"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "convertido em diligência por 60 dias, nos termos do voto-vista de Emmanoel Campelo",
+   "resumo_voto": "Campelo, em vista, entende necessário maior aprofundamento: houve decisão judicial cautelar suspendendo a decisão originária e o lapso desde a última atualização dos cálculos de VPL exige nova atualização; propõe diligência de 60 dias para a Superintendência de Competição refazer as revisões apontadas.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: converte em diligência por 60 dias",
+     "ts": "0:22:30",
+     "confianca": "media",
+     "justificativa": "maior aprofundamento por causa da decisão judicial cautelar e da defasagem da atualização dos cálculos de VPL"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator; de acordo com a diligência",
+     "ts": "0:22:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:22:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:22:45",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "0:22:59",
+   "processo": "53500.014780/2020",
+   "interessado": "Anatel (SPR)",
+   "assunto": "Atualização da Agenda Regulatória 2021/2022: revisão de prazos e inclusão de novas iniciativas (revisão da lista de projetos de investimento para adaptação de concessionárias; coleta de dados setoriais do regulamento de qualidade; RRR do Rasa e do Regulamento Geral de Numeração); exclusão do item sobre taxas e contribuições",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "resultado regulatório (RRR)",
+    "adaptação de concessões STFC",
+    "5G / PGMU",
+    "regulamento de sanções (Rasa)",
+    "numeração"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado por unanimidade nos termos do relator",
+   "resumo_voto": "Relator revisa nove metas, inclui duas iniciativas regulamentares e duas análises de resultado regulatório (Rasa e numeração) e exclui o item das taxas e contribuições por ser estudo econômico e não projeto normativo.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova",
+     "ts": "0:23:46",
+     "confianca": "alta",
+     "justificativa": "atualização da agenda sem alterar prazos vencidos; inclusão de iniciativas urgentes e de RRR"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:28:30",
+     "confianca": "alta",
+     "justificativa": "destaca como pauta positiva a inclusão das análises de resultado regulatório (Decreto 10.411/2020) e a escolha do Rasa e do RGN"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:29:40",
+     "confianca": "media",
+     "justificativa": "faz suas as palavras de Vicente sobre as RRR"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:30:00",
+     "confianca": "media",
+     "justificativa": "destaca a inovação das RRR para avaliar se a regulamentação gerou os resultados esperados"
+    }
+   ]
+  },
+  {
+   "id": "V3",
+   "ts": "0:31:07",
+   "processo": "53500.065611/2015",
+   "interessado": "Anatel (fiscalização)",
+   "assunto": "Revisão da metodologia de cálculo do valor base das sanções de multa por execução de serviço de telecomunicações sem outorga ou uso não autorizado de radiofrequência; pautado na RO 904, vista de Moisés Moreira",
+   "tema": [
+    "fiscalização e sanções",
+    "metodologia de multa",
+    "uso não autorizado de radiofrequência",
+    "radiodifusão",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Baigorri",
+   "resultado": "submetida a consulta pública por 45 dias, nos termos do relator com os acréscimos do voto-vista",
+   "resumo_voto": "Voto-vista de Moisés propõe definir número significativo de usuários em 5 mil (analogia ao regulamento do SCM), retirar da metodologia a forma de medição de potência (matéria de procedimento de fiscalização), tratar diferente a radiodifusora operando após outorga mas antes do ato de radiofrequência, e ajustes de redação.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "voto-vista: acompanha o relator com acréscimos; consulta pública de 45 dias",
+     "ts": "0:31:30",
+     "confianca": "alta",
+     "justificativa": "critério de 5 mil usuários, potência fora da metodologia, diferenciação para radiodifusoras com outorga sem ato de RF"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator com os ajustes de Moisés",
+     "ts": "0:36:30",
+     "confianca": "alta",
+     "justificativa": "elogia o relator e os aprimoramentos do voto-vista; concorda com a consulta pública"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "relator, aceita os acréscimos",
+     "ts": "0:38:50",
+     "confianca": "alta",
+     "justificativa": "manifesta apoio total aos ajustes e melhorias trazidos por Moisés"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator com os acréscimos do voto-vista",
+     "ts": "0:39:48",
+     "confianca": "media",
+     "justificativa": "concorda com a questão operacional: medida de potência deve ficar em procedimento de fiscalização"
+    }
+   ]
+  },
+  {
+   "id": "V5",
+   "ts": "0:41:05",
+   "processo": "53500.002720/2020",
+   "interessado": "TVA / TV por assinatura (SeAC) (legenda: «TV o GSA»; incerto)",
+   "assunto": "Pedido de prorrogação de outorgas e de autorização de uso de radiofrequência associada ao serviço de TV por assinatura; pautado na RO 908, vista de Vicente Aquino",
+   "tema": [
+    "telecom_outorga",
+    "prorrogação de outorga",
+    "TV por assinatura (SeAC)",
+    "radiofrequência",
+    "pedido de vista"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "prorrogação do prazo de vista por 30 dias",
+   "resumo_voto": "Vicente, depois de refletir, atende sugestão do relator e pede prorrogação de vista por mais 30 dias; todos de acordo.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede prorrogação de vista por 30 dias",
+     "ts": "0:41:35",
+     "confianca": "alta",
+     "justificativa": "precisa de mais tempo para aclarar pontos, conforme sugestão do relator"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator; de acordo com a prorrogação",
+     "ts": "0:42:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "de acordo",
+     "ts": "0:42:09",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "de acordo",
+     "ts": "0:42:09",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "V6",
+   "ts": "0:42:36",
+   "processo": "53500.004686/2018",
+   "interessado": "Anatel e Aneel; distribuidoras de energia elétrica e prestadoras de telecomunicações",
+   "assunto": "Proposta de consulta pública para reavaliar a Resolução Conjunta nº 4/2014 (Anatel e Aneel) sobre compartilhamento de postes entre distribuidoras de energia e prestadoras de telecomunicações; pautado na RO 908, vista de Vicente Aquino",
+   "tema": [
+    "compartilhamento de infraestrutura",
+    "postes",
+    "regulação conjunta Anatel/Aneel",
+    "consulta pública",
+    "preço de ocupação de pontos de fixação",
+    "5G"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "submetida a consulta pública por 60 dias e audiência pública em Brasília, nos termos do relator, por unanimidade",
+   "resumo_voto": "Vicente acompanha integralmente o relator mas registra preocupações: custos de regularização não devem recair só sobre prestadoras que cumprem as regras, e a fixação do preço só pela Aneel deixa pouco clara a participação da Anatel; pede que sejam aprofundados na consulta. Relator responde que os custos já são proporcionais à irregularidade e que o ato da Aneel seguirá premissas conjuntas (art. 73 da LGT).",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha integralmente o relator, com ressalvas para a consulta pública",
+     "ts": "0:43:14",
+     "confianca": "alta",
+     "justificativa": "custos de regularização proporcionais à responsabilidade de cada agente; participação da Anatel na definição de preços; urgência do 5G"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova",
+     "ts": "0:54:00",
+     "confianca": "alta",
+     "justificativa": "regularização já era obrigação da Res. Conjunta 4/2014; novidade são prazos e priorização; preços por ato da Aneel com premissas conjuntas"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "0:58:37",
+     "confianca": "alta",
+     "justificativa": "saúda Vicente pelos pontos para a consulta pública"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha na íntegra o relator",
+     "ts": "0:59:05",
+     "confianca": "media",
+     "justificativa": "já antecipara o voto; sem alteração na análise do relator"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "itens 18 e 21 da pauta (conteúdo não identificado na legenda)",
+   "relator": "não identificado",
+   "motivo": "destacados por Baigorri para retirada de pauta",
+   "ts": "0:17:55"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processo e siglas distorcidos (ex.: Baigorri aparece como «Vai corre», Vicente Aquino como «Vicente aqui no»).",
+  "Presidente da sessão não nomeado: mandatos.json mostra Euler presidente até 04/11/2021 e novo presidente só em 13/04/2022; Emmanoel Campelo era substituto eventual e é o último a votar e a proclamar; voto atribuído a ele com confiança media (inferência).",
+  "Quatro conselheiros presentes; ts de votos de seguidores são aproximados.",
+  "Itens aprovados em bloco por unanimidade (cerca de 35 itens e pedidos de vista 2, 4 e 7) não são descritos na gravação, por isso não foram registrados como itens.",
+  "No item V1 a legenda não deixa claro se Vicente foi relator votante; votos de Moisés e Baigorri são inferidos do «todos de acordo».",
+  "Item V5: nome do interessado incerto na legenda."
+ ]
+}

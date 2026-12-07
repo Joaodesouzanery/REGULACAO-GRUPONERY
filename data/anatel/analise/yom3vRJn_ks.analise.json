@@ -1,0 +1,53 @@
+{
+  "meta": {"video_id": "yom3vRJn_ks", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "912", "data": "2022-05-05", "formato": "videoconferência (conselheiros conectados remotamente)",
+    "presidente_da_sessao": "Baigorri (Presidente do Conselho Diretor; inferido, não nomeado na legenda)",
+    "diretores_presentes": ["Baigorri", "Emmanoel Campelo", "Moisés Moreira", "Artur Coimbra"],
+    "ausentes": ["Vicente Aquino (ausência justificada por saúde; itens de sua pauta retirados automaticamente)"],
+    "observacoes": ["Primeira reunião após a posse festiva de Baigorri (Presidente) e Artur Coimbra, no mesmo dia.", "Aprovadas as atas da 911ª reunião ordinária (07/04/2022) e da 20ª extraordinária (14/04/2022).", "Itens aprovados por unanimidade sem destaque (Campelo 1 a 5; Moreira 7 e 8; Coimbra 16) não foram lidos na sessão e não constam desta análise.", "Próxima reunião ordinária anunciada para 'dois de julho de 2022' (provável erro da legenda)."]
+  },
+  "itens": [
+    {
+      "id": "6", "ts": "0:09:32",
+      "processo": "", "interessado": "Claro S.A. e Sistema de Comunicação Pantanal Ltda. (reclamante, retransmissora/geradora de TV aberta; também citada Rede Brasil)",
+      "assunto": "Esclarecimento sobre a necessidade de regulamentação das alterações da Lei 14.173/2021 ao parágrafo 15 do art. 32 da Lei 12.485/2011 (SeAC): carregamento obrigatório de retransmissoras de rede nacional por operadoras de TV por assinatura",
+      "tema": ["TV por assinatura / SeAC", "carregamento de canais (must carry)", "regulação normativa", "radiodifusão", "norma autoaplicável x regulamentação"],
+      "relator": "Moisés Moreira", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Considerou o parágrafo 15 do art. 32 da Lei do SeAC dispositivo legal autoaplicável, exigível desde sua vigência, e determinou à SRC (com a superintendência de outorga e recursos à prestação) a atualização, em 90 dias, do Despacho Decisório nº 1/2016 da SPR para incluir a parte final do parágrafo 15 e a lista das estações geradoras e retransmissoras de cada rede. Houve sustentação oral do procurador da Claro (15 min), que defendia a necessidade de regulamentação, prazos razoáveis e a minimização de carga regulatória.",
+      "votos": [
+        {"diretor": "Moisés Moreira", "voto": "relator, aprova", "ts": "0:22:00", "justificativa": "ADIs no STF não suspendem a vigência da lei nem a obrigação da Anatel de aplicá-la; o dispositivo contém todos os parâmetros para aplicação imediata (norma de eficácia plena), a equiparação das retransmissoras a geradoras locais já é regida pelo regulamento do SeAC; recomenda atualizar o despacho decisório de 2016 em 90 dias.", "tom": "técnico-jurídico", "confianca": "alta"},
+        {"diretor": "Emmanoel Campelo", "voto": "acompanha o relator", "ts": "0:34:00", "justificativa": "Existência de ADIn no Supremo afasta a discussão pela Anatel sobre constitucionalidade; só cabe interpretar conforme a Constituição; acompanha integralmente o voto do relator.", "tom": "técnico-jurídico", "confianca": "alta"},
+        {"diretor": "Artur Coimbra", "voto": "acompanha o relator", "ts": "0:36:00", "justificativa": "Discussão abstrata sobre aplicabilidade imediata de lei clara e objetiva; o ato recomendado tem natureza declaratória e não constitutiva, dando transparência, pois o direito já nasce da lei.", "tom": "técnico", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "acompanha o relator", "ts": "0:42:20", "justificativa": "Elogiou a sustentação oral e acompanhou o relator nos termos do voto; voto do presidente atribuído por inferência.", "tom": "", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "Vista 1", "ts": "0:43:20",
+      "processo": "", "interessado": "Brasil Telecom Comunicação Multimídia S.A., Oi Móvel S.A. e Globenet Cabos Submarinos S.A.",
+      "assunto": "Pedido de anuência prévia para operação societária de transferência do controle da Vital/Globenet do grupo Oi para o grupo BTG (controlador da Globenet), em 3 etapas; voto-vista na sequência da 20ª reunião extraordinária",
+      "tema": ["anuência prévia / transferência de controle", "STFC", "sobreposição de outorgas", "operação societária", "voto-vista"],
+      "relator": "Vicente Aquino (ausente nesta sessão)", "resultado": "aprovado por unanimidade, com acréscimos e alterações de fundamentação do voto-vista de Emmanoel Campelo",
+      "resumo_voto": "Concedida anuência prévia à reestruturação societária da Globenet, nos termos da análise do relator, com acréscimos do voto-vista: ata da assembleia geral (art. 17, par. 1, II, do RGO) como condição da anuência da etapa 1, comprovação de regularidade fiscal, validade de 180 dias prorrogável uma vez, cópia dos atos em 60 dias; sobreposição do STFC tratada na etapa 2 (art. 10 do regulamento do STFC), sem condicionar a incorporação (etapa 3) à renúncia da outorga.",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "relator (ausente)", "ts": "0:43:20", "justificativa": "Relator original, ausente por motivo de saúde; propôs aprovação da operação na 20ª reunião extraordinária.", "tom": "", "confianca": "media"},
+        {"diretor": "Emmanoel Campelo", "voto": "voto-vista: concorda com o relator com complementação", "ts": "0:47:00", "justificativa": "Concorda com o relator, mas condiciona a anuência da etapa 1 à apresentação da ata da assembleia (em vez de enviá-la em 60 dias após o registro), fixa validade de 180 dias e propõe fundamento distinto para eliminar a sobreposição de outorgas do STFC (na etapa 2, não na etapa 3).", "tom": "técnico-jurídico", "confianca": "alta"},
+        {"diretor": "Moisés Moreira", "voto": "acompanha o voto-vista", "ts": "0:54:00", "justificativa": "Acompanha o relator com os acréscimos do voto-vista; conexão ruim, fala curta.", "tom": "", "confianca": "media"},
+        {"diretor": "Artur Coimbra", "voto": "acompanha o voto-vista", "ts": "0:55:00", "justificativa": "Segue o relator com as alterações propostas pelo conselheiro Campelo; pediu proclamação precisa por haver mudança de conclusão e de fundamentação.", "tom": "", "confianca": "media"},
+        {"diretor": "Baigorri", "voto": "acompanha o voto-vista", "ts": "0:56:20", "justificativa": "Acompanha o voto do relator com as alterações trazidas por Campelo; proclamação ajustada na sessão (substituição de itens do voto do relator pelos do voto-vista); todos de acordo.", "tom": "", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "17", "assunto": "Item da pauta de Artur Coimbra destacado para retirada de pauta", "motivo": "retirada solicitada pelo conselheiro Artur Coimbra"},
+    {"id": "itens do relator Vicente Aquino", "assunto": "Itens de sua relatoria", "motivo": "ausência justificada (saúde): retirados automaticamente de pauta"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros; trechos finais do item 6 e da Vista 1 pouco inteligíveis.",
+    "Presidente da sessão não nomeado na legenda: atribuído a Baigorri (Presidente desde 13/04/2022, posse 14/04/2022, mandatos.json) com confianca media; os cumprimentos pela nomeação confirmam.",
+    "Números dos processos de ambos os itens ilegíveis na legenda; omitidos.",
+    "Item 17 e a pauta unânime (1 a 5, 7, 8, 16) não foram deliberados em voz alta; fora da análise.",
+    "ts dos votos de seguidores (Campelo, Artur, Baigorri, Moisés) são aproximados; o voto de Baigorri no item 6 foi inferido da fala de Moisés e do encerramento.",
+    "Voto-vista de Campelo ocorreu na 20ª reunião extraordinária (14/04/2022); aqui só houve o voto-vista e a promulgação."
+  ]
+}

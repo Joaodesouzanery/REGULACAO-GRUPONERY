@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "video_id": "6HetFik6rEk",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "audiencia",
+  "numero": null,
+  "titulo": "Audiência Pública: Plano Geral de Metas de Competição (PGMC)",
+  "data": "2023-12-09",
+  "local": "Brasília/DF (híbrido)",
+  "objeto": "Revisão do PGMC (terceira versão), objeto da Consulta Pública nº 64/2023, relator conselheiro Vicente Aquino; prazo da CP até 8 de janeiro de 2024, com pedidos de prorrogação em análise",
+  "processo": null,
+  "tema": [
+   "competição",
+   "PGMC",
+   "pequenos provedores (PPP)",
+   "MVNO",
+   "espectro",
+   "audiência pública"
+  ],
+  "presidiu": "Felipe Roberto (superintendente de Planejamento e Regulamentação)",
+  "diretores_presentes": [
+   "Vicente Aquino",
+   "Nilo Pasquali"
+  ],
+  "participantes_externos": [
+   "Telefônica/Vivo",
+   "Claro",
+   "Telcomp",
+   "Nu Digital (MVNO)",
+   "Oi",
+   "Matarazo Associados",
+   "pequenos provedores (PPP)"
+  ],
+  "resumo": "Audiência híbrida conduzida pela SPR sobre a proposta de revisão do PGMC. O relator Vicente Aquino tentou abrir, mas perdeu a conexão e só falou no encerramento. O superintendente de Competição José Borges e a equipe apresentaram a metodologia de análise estrutural de mercados de varejo e atacado. Telefônica defendeu medidas assimétricas baseadas em falhas de mercado efetivas; Claro criticou o conceito de PPP e a extensão dos remédios do caso Oi Móvel; Telcomp e MVNOs trataram de pequenos operadores. No encerramento, Vicente disse que o mercado precisa de mais competição.",
+  "posicoes": [
+   {
+    "quem": "Telefônica (Anderson Azevedo)",
+    "posicao": "Mercados relevantes de atacado e medidas assimétricas devem se basear em falhas de mercado efetivamente identificadas",
+    "ts": "1:03:44"
+   },
+   {
+    "quem": "Claro",
+    "posicao": "Conceito de PPP não deve ser mantido como proposto; remédios da compra da Oi Móvel não devem ser estendidos ao PGMC sem avaliação",
+    "ts": "1:50:42"
+   },
+   {
+    "quem": "Vicente Aquino (Anatel)",
+    "posicao": "Mercado de quatro operadores é conceito ultrapassado; Anatel deve fomentar competição saudável, com assimetrias para áreas remotas",
+    "ts": "2:39:30"
+   }
+  ],
+  "encaminhamentos": [
+   "Contribuições formais pelo sistema Participa Anatel na CP 64",
+   "Prazo até 8 de janeiro de 2024; decisão do Conselho Diretor sobre prorrogação na semana seguinte (reunião do dia 12)",
+   "Perguntas por e-mail regulamentacao serão respondidas posteriormente"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Vicente Aquino",
+   "ts": "0:06:47",
+   "tema": [
+    "competição",
+    "PGMC"
+   ],
+   "tipo": "abertura",
+   "resumo": "Convidado a abrir como relator, inicia saudações em trânsito; a conexão cai e a abertura não se completa.",
+   "trecho": "eu não posso deixar de de marcar minha presença nesse momento tão especial da Natel",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Vicente Aquino",
+   "ts": "2:38:56",
+   "tema": [
+    "competição",
+    "PGMC"
+   ],
+   "tipo": "encerramento",
+   "resumo": "Rebate o argumento de que o mercado já seria competitivo e diz que precisa de mais competição.",
+   "trecho": "é importante que nós avancemos muito ainda nessa questão de competição e eu creio e acredito que esse mercado precisa ter mais competição",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Vicente Aquino",
+   "ts": "2:39:30",
+   "tema": [
+    "competição",
+    "PGMC",
+    "MVNO"
+   ],
+   "tipo": "crítica",
+   "resumo": "Critica o conceito, citado pela UIT, de que quatro operadoras bastam e diz que deve ser revisto.",
+   "trecho": "nesse mercado de basicamente quatro operadores no mercado eu acho que é um conceito que precisa ser revisto",
+   "confianca": "media"
+  },
+  {
+   "diretor": "Vicente Aquino",
+   "ts": "2:40:56",
+   "tema": [
+    "competição",
+    "pequenos provedores"
+   ],
+   "tipo": "compromisso",
+   "resumo": "Afirma o dever da Anatel de fomentar competição e reconhece a lógica das assimetrias pedidas pelas PPPs.",
+   "trecho": "a Anatel ela tem sim o dever imprescindível inarredável de fomentar um ambiente de competição",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Vicente Aquino",
+   "ts": "2:43:34",
+   "tema": [
+    "PGMC"
+   ],
+   "tipo": "encerramento",
+   "resumo": "Diz estar feliz em ter relatado a matéria e devolve a palavra à mesa.",
+   "trecho": "tô feliz em ter relatado uma matéria de tamanho envergadura de tamanho importância pelo setor de telecomunicações no Brasil",
+   "confianca": "alta"
+  }
+ ],
+ "limites_da_analise": [
+  "A análise cobre as janelas do resumo (abertura, menções a diretores, encerramento), não a sessão inteira; legenda automática com erros de ASR; falantes inferidos por saudações e contexto.",
+  "A data do metadado é 2023-12-09, mas os falantes aludem a uma sexta-feira (8/12/2023) e ao evento RUE como «ontem»; a data real pode ser 2023-12-08. Mantida a do metadado.",
+  "Conselheiro Nilo (Pasquali) é citado como presente (0:17:00), sem fala lida. Alexandre Freire só é citado (gabinete).",
+  "Decisão sobre a PPP e as medidas assimétricas não é do evento: a audiência não delibera, a CP segue aberta."
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Webinar - Regulatory Sandbox on Artificial Intelligence and Data Protection",
+  "data": "2023-11-21",
+  "local": "virtual",
+  "objeto": "Projeto-piloto de sandbox regulatório de IA e proteção de dados da ANPD, com chamada de contribuições aberta em 03/10/2023 e prazo até 01/12/2023",
+  "processo": null,
+  "tema": [
+   "sandbox / inovação",
+   "inteligência artificial",
+   "LGPD",
+   "participação social"
+  ],
+  "presidiu": "Diego Machado (especialista em proteção de dados, Coordenação de Tecnologia e Pesquisa da ANPD), anfitrião e moderador; abertura do diretor Arthur Sabbat",
+  "diretores_presentes": [
+   "Arthur Sabbat"
+  ],
+  "participantes_externos": [
+   "Berkman Klein Center / Network of Centers (Armando Guio)",
+   "Technical University of Munich",
+   "Princeton University",
+   "Dutch Fair initiative (diretora executiva)",
+   "Datatalent"
+  ],
+  "resumo": "Webinar em inglês sobre o piloto de sandbox regulatório de IA da ANPD. O diretor Arthur Sabbat abriu o evento. Armando Guio falou sobre sandboxes e as negociações do AI Act e a ordem executiva dos EUA. Thiago Moraes, coordenador de inovação e pesquisa da ANPD, apresentou a proposta, seguido de painel de especialistas. O moderador encerrou lembrando que a chamada de contribuições vai até 1º de dezembro.",
+  "posicoes": [
+   {
+    "quem": "Armando Guio (Berkman Klein)",
+    "posicao": "Sandboxes geram evidência para formuladores de política; o desafio é traduzir a experiência em evidência útil",
+    "ts": "0:10:08"
+   },
+   {
+    "quem": "Painelista (nome ilegível na legenda)",
+    "posicao": "Disse que o setor privado passou a procurar o regulador com pedidos de sandbox e que a confiança se constrói com exercícios recorrentes",
+    "ts": "1:27:59"
+   }
+  ],
+  "encaminhamentos": [
+   "Chamada de contribuições aberta até 1º de dezembro de 2023; não é preciso responder todas as perguntas"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Arthur Sabbat",
+   "ts": "0:01:37",
+   "tema": [
+    "sandbox / inovação",
+    "inteligência artificial"
+   ],
+   "tipo": "abertura",
+   "resumo": "Abriu o webinar. Disse que a ANPD se posiciona como autoridade coordenadora da governança de IA e que o sandbox busca testar inovação em IA dentro de um marco regulatório estruturado.",
+   "trecho": "today marks a key moment where Innovation meets regulation underscoring the importance of flexible flexible and collaborative approaches in tackling the challenges of the AA AI era",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Arthur Sabbat",
+   "ts": "0:03:12",
+   "tema": [
+    "sandbox / inovação",
+    "participação social"
+   ],
+   "tipo": "abertura",
+   "resumo": "Defendeu a participação de empresas, academia, sociedade civil e governo e inovação de forma responsável e transparente.",
+   "trecho": "the goal is to is to test AI Innovation within a structural regulatory framework in our fastpaced technological era",
+   "confianca": "alta"
+  }
+ ],
+ "limites_da_analise": [
+  "Resumo cobre só abertura e encerramento (0:00-0:15 e 1:27-1:32); o painel do meio não foi lido",
+  "Legenda grafa o diretor como «AK Sabah»/«saah»; identificado como Arthur Sabbat pelo cargo de diretor e pelo contexto, confiança alta mas não confirmada por nome claro",
+  "Nomes dos convidados estão distorcidos pela legenda"
+ ],
+ "meta": {
+  "video_id": "Siu-oa5T6HA",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ }
+}

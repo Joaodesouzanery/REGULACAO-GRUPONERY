@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "video_id": "9n-b0mk7sWc",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "audiencia",
+  "numero": null,
+  "titulo": "Audiência Pública: Regulamento de Uso do Espectro (RUE)",
+  "data": "2023-12-08",
+  "local": "Brasília/DF (híbrido, primeira audiência da Anatel nesse formato)",
+  "objeto": "Revisão do Regulamento de Uso do Espectro de Radiofrequências (Resolução 671), Consulta Pública nº 65/2023, relator conselheiro Vicente Aquino; prazo até 8 de janeiro de 2024",
+  "processo": null,
+  "tema": [
+   "espectro",
+   "mercado secundário de espectro",
+   "regulação normativa",
+   "competição",
+   "audiência pública"
+  ],
+  "presidiu": "Felipe Roberto (superintendente de Planejamento e Regulamentação)",
+  "diretores_presentes": [
+   "Vicente Aquino",
+   "Nilo Pasquali"
+  ],
+  "participantes_externos": [
+   "Oi",
+   "TIM",
+   "Matarazo Associados",
+   "operadoras e entidades do setor"
+  ],
+  "resumo": "Audiência híbrida sobre a proposta de novo RUE, com abertura do relator Vicente Aquino e apresentação do superintendente Vinícius Caram e da gerência de espectro sobre cinco pilares: modelo de gestão, consolidação normativa, mercado de espectro, autorização em caráter secundário e coordenação. A Oi apoiou, com ressalvas, o mercado secundário; a TIM alertou que a proposta esvazia a proteção do detentor primário e criaria um faroeste no espectro; Matarazo lembrou que edital não se sobrepõe à lei e que não há direito adquirido. Discutiu-se também reforçadores de sinal e sandbox regulatório.",
+  "posicoes": [
+   {
+    "quem": "Oi",
+    "posicao": "Saúda o RUE, vê relevância no mercado secundário e defende segurança para o primário e livre pactuação",
+    "ts": "1:14:40"
+   },
+   {
+    "quem": "TIM (Carlos Franco)",
+    "posicao": "A proposta somada ao PGMC inutiliza a proteção do detentor primário e cria risco de faroeste no espectro",
+    "ts": "1:29:06"
+   },
+   {
+    "quem": "Matarazo Associados",
+    "posicao": "Edital é ato administrativo e não se sobrepõe à LGT; sugere diretriz no RUE",
+    "ts": "2:22:15"
+   }
+  ],
+  "encaminhamentos": [
+   "Contribuições pela CP 65 no sistema Participa Anatel até 8 de janeiro de 2024",
+   "Conselho Diretor decide pedidos de prorrogação na semana seguinte",
+   "Respostas escritas às 10 perguntas de Matarazo por e-mail",
+   "Audiência do PGMC no dia seguinte às 9h"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Vicente Aquino",
+   "ts": "0:34:41",
+   "tema": [
+    "espectro",
+    "regulação normativa"
+   ],
+   "tipo": "abertura",
+   "resumo": "Como relator, abre a audiência e lista três pontos da proposta: eficiência do espectro com aspectos sociais, usar ou compartilhar, e simplificações normativas.",
+   "trecho": "Eu me permito listar apenas três pontos de destaque da proposta do novo Rui que certamente serão aí muito bem discutidas",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Vicente Aquino",
+   "ts": "0:35:15",
+   "tema": [
+    "espectro",
+    "aspectos sociais"
+   ],
+   "tipo": "abertura",
+   "resumo": "Diz que o aspecto social do uso eficiente do espectro lhe é caro e que o debateu com o conselheiro Moisés.",
+   "trecho": "eu lembro que debati com Conselheiro Moisés muito tempo",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Vicente Aquino",
+   "ts": "0:35:49",
+   "tema": [
+    "mercado secundário de espectro",
+    "competição"
+   ],
+   "tipo": "abertura",
+   "resumo": "Afirma que a proposta reduz custos de transação no aluguel de espectro e se alinha ao PGMC para facilitar novos entrantes.",
+   "trecho": "a proposta traz boa oportunidade para a redução dos custos de transação no aluguel do espectro",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Vicente Aquino",
+   "ts": "0:37:33",
+   "tema": [
+    "espectro"
+   ],
+   "tipo": "abertura",
+   "resumo": "Declara aberta a audiência e sai logo depois, por agenda.",
+   "trecho": "declaro aí aberta essa audiência pública",
+   "confianca": "alta"
+  }
+ ],
+ "limites_da_analise": [
+  "A análise cobre as janelas do resumo (abertura, menções a diretores, encerramento), não a sessão inteira; legenda automática com erros de ASR; falantes inferidos por saudações e contexto.",
+  "A data do metadado é 2023-12-08, mas a audiência do PGMC (mesmo metadado 12-09) diz que o RUE foi «ontem» e fala em sexta-feira; a data real pode ser 2023-12-07. Mantida a do metadado.",
+  "Nilo (Pasquali) e um «Conselheiro Igor» (nome incerto na legenda) são citados como presentes (0:44:29 e 1:13:53), sem fala lida.",
+  "As falas de Vicente cobrem só a abertura; ele sai antes do debate. As posições de empresas vêm das janelas lidas, não da sessão inteira."
+ ]
+}

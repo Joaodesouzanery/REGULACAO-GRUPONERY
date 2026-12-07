@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "video_id": "8OziR4Z3ttY",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop Módulos para o SEI - Controle Litigioso",
+  "data": "2018-11-30",
+  "local": "Brasília/DF (presencial, com transmissão)",
+  "objeto": "Apresentação técnica dos módulos desenvolvidos pela Anatel para o SEI (Controle Litigioso, peticionamento e intimação eletrônica, relacionamento, barramento, controle de desempenho, arquivamento) a outros órgãos",
+  "processo": null,
+  "tema": [
+   "sistemas internos / SEI",
+   "processo sancionatório",
+   "gestão documental"
+  ],
+  "presidiu": "servidor da Anatel não identificado (apresentador do módulo Controle Litigioso)",
+  "diretores_presentes": [],
+  "participantes_externos": [
+   "CADE",
+   "TRF4",
+   "ANAC",
+   "Ministério do Planejamento",
+   "UnB"
+  ],
+  "resumo": "Workshop técnico de dois dias sobre módulos do SEI. O apresentador da Anatel descreve a programação, a origem do módulo de Controle Litigioso (nascido da necessidade de controlar processos sancionatórios e de cobrança de multas) e como instalar e parametrizar o módulo disponível no portal do software público. No encerramento tratou de banco de dados, integração com arrecadação e eventual webservice de consulta a dispositivos normativos.",
+  "posicoes": [
+   {
+    "quem": "Anatel (servidor)",
+    "posicao": "Módulos são abertos para download, sem termo de cooperação, e devem ser instalados seguindo o rito documentado",
+    "ts": "0:14:07"
+   }
+  ],
+  "encaminhamentos": [
+   "Webservice de consulta a dispositivos normativos como meta, ainda sem prazo firme",
+   "Controle de desempenho previsto para março/abril de 2019",
+   "Vídeos do evento no canal da Anatel e certificado por e-mail"
+  ]
+ },
+ "falas_diretores": [],
+ "limites_da_analise": [
+  "Evento técnico interno sem menções a conselheiros nem presença de diretor; falas_diretores vazio.",
+  "A análise cobre as janelas do resumo (abertura, menções a diretores, encerramento), não a sessão inteira; legenda automática com erros de ASR; falantes inferidos por saudações e contexto.",
+  "Resumo cobre só abertura e encerramento de 1h59; a parte intermediária (CADE, peticionamento, TRF4) não foi lida."
+ ]
+}

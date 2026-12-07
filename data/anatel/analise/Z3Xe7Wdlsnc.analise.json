@@ -1,0 +1,55 @@
+{
+  "meta": {"video_id": "Z3Xe7Wdlsnc", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "910", "data": "2022-03-10", "formato": "ordinária (formato não informado na legenda)",
+    "presidente_da_sessao": "Wilson Wellisch (presidente substituto interino, inferido)",
+    "diretores_presentes": ["Wilson Wellisch", "Emmanoel Campelo", "Moisés Moreira", "Baigorri", "Vicente Aquino"],
+    "ausentes": [],
+    "observacoes": [
+      "Sem itens extrapauta. Ata da 909ª reunião (10/2/2022, dita «2002» na legenda) aprovada sem comentários.",
+      "Itens destacados: pedido de vista item 1 (destaque do Conselheiro Vicente Aquino, retirado de pauta), item 5 (Moisés Moreira, deliberado), item 12 (Baigorri, retirado de pauta).",
+      "Aprovados por unanimidade em bloco (itens 1 a 4 Campelo; 6 Moreira; 11 Baigorri; 13 e 14 Vicente; 15 e 17; numeração aproximada pela legenda), sem leitura nem processo identificável.",
+      "Próxima reunião ordinária anunciada para 7/4/2022."
+    ]
+  },
+  "itens": [
+    {
+      "id": "ata-909", "ts": "0:08:48",
+      "processo": "", "interessado": "Conselho Diretor",
+      "assunto": "Aprovação da ata da 909ª reunião ordinária (10/2/2022)",
+      "tema": ["institucional"],
+      "relator": "Wilson Wellisch", "resultado": "aprovada sem comentários",
+      "resumo_voto": "Presidente propõe aprovação da ata; conselheiros de acordo.",
+      "votos": [
+        {"diretor": "Wilson Wellisch", "voto": "propõe e declara aprovada a ata", "ts": "0:08:48", "justificativa": "conselheiros manifestam acordo", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "5", "ts": "0:11:36",
+      "processo": "53500.050950/2017", "interessado": "Superintendência de Planejamento e Regulamentação (SPR); setor de telecomunicações (SMP, STFC, SCM, SMGS)",
+      "assunto": "Proposta de reavaliação da regulamentação de numeração de redes e serviços de telecomunicações (item 14 da agenda regulatória 2021/2022), com aprovação do novo regulamento de numeração; CP nº 37/2020",
+      "tema": ["regulação normativa (resolução, consulta pública, agenda regulatória, AIR)", "numeração", "SCM", "SMGS", "IoT", "portabilidade", "código de seleção de prestadora (CSP)", "simplificação regulatória"],
+      "relator": "Moisés Moreira", "resultado": "aprovado por unanimidade nos termos do relator",
+      "resumo_voto": "Aprova o regulamento de numeração e o plano de numeração do SCM, condicionando a efetiva atribuição de recursos de numeração ao SCM à revisão do escopo do serviço e dos aspectos de interconexão e remuneração de redes (no projeto de simplificação regulatória); determina à SPR trabalho de conscientização para contribuições via SACP em vez de SEI. Revoga 17 resoluções e 28 dispositivos; cria plano específico (700) para o SMGS; mantém características locais dos números de utilidade pública/número único nacional alterando a atribuição.",
+      "votos": [
+        {"diretor": "Moisés Moreira", "voto": "relator, aprova", "ts": "0:11:36", "justificativa": "Três fases da revisão (Res. 679/2017, 709/2019 e a atual); CP 37/2020 recebeu 190 contribuições, 133 enviadas pelo SEI, o que prejudica a transparência; AIR com sete medidas; plano de numeração para SCM, condicionando a atribuição à revisão do escopo do serviço; plano 700 para SMGS; sem escassez de numeração para IoT.", "tom": "técnico, agradece a área técnica", "confianca": "alta"},
+        {"diretor": "Emmanoel Campelo", "voto": "acompanha o relator", "ts": "0:23:15", "justificativa": "Parabeniza o relator e a equipe pela agilidade (relatou a consulta pública); regulamento atualiza as regras às necessidades e evolução do setor.", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "acompanha o relator", "ts": "0:24:00", "justificativa": "Saúda o relator pelo avanço, especialmente na numeração do SMGS; acompanha integralmente.", "confianca": "baixa"},
+        {"diretor": "Vicente Aquino", "voto": "acompanha o relator", "ts": "0:24:40", "justificativa": "Parabeniza o relator e a área técnica pelo tema importante (recursos de numeração e numeração para SCM), preocupado com impactos para o setor e a sociedade; concorda com as análises.", "confianca": "media"},
+        {"diretor": "Wilson Wellisch", "voto": "acompanha o relator", "ts": "0:25:12", "justificativa": "Declara aprovado o regulamento nos termos da análise do relator e encerra a reunião.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "1", "ts": "0:09:30", "motivo": "pedido de vista (item da pauta do Conselheiro Vicente Aquino) retirado de pauta, conforme leitura da secretária"},
+    {"id": "12", "ts": "0:09:40", "motivo": "retirado de pauta, destaque da pauta do Conselheiro Baigorri (nome na legenda: «Carlos bayerlein»)"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática muito ruidosa: nomes, números de itens e de resoluções podem estar errados (Baigorri como «bayerlein»; ata «2002»; Res. 679/2017 dita «1679»).",
+    "Presidente da sessão não nomeado: inferido Wilson Wellisch (presidente substituto interino em mandatos.json; Baigorri só assume a presidência em 13/4/2022), confiança média.",
+    "Atribuição dos votos de seguidores no item 5 é incerta: legenda não nomeia quem fala; a ordem inferida foi Campelo, Baigorri, Vicente Aquino, presidente; ts aproximados.",
+    "Itens aprovados por unanimidade em bloco não foram lidos e não têm processo identificável; não registrados como itens.",
+    "Processo do item 5 lido como 53500.050950/2017 (legenda: «53.500 0509 950 2017»); incerto.",
+    "Vídeo contém apenas trecho da reunião (começa em 0:08:48)."
+  ]
+}
