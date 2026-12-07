@@ -2,25 +2,14 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **293** · sem /diretoria: 6; 2026/diretoria: 2; 2025/diretoria: 1; 2023/workshop: 2; 2022/workshop: 1; 2022/diretoria: 1; 2021/workshop: 1; 2021/diretoria: 1; 2020/workshop: 4; 2020/diretoria: 1; 2019/workshop: 3; 2019/diretoria: 2; 2018/workshop: 15; 2018/diretoria: 2; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
+Total: **281** · sem /diretoria: 6; 2026/diretoria: 2; 2025/diretoria: 1; 2022/diretoria: 1; 2021/diretoria: 1; 2020/diretoria: 1; 2019/diretoria: 2; 2018/workshop: 14; 2018/diretoria: 2; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
 
 - 2026-11-04 · diretoria · Board of Directors Meeting, Competitive Merit Award, and Connections of Time Exh · https://www.youtube.com/watch?v=cT14WEpEG_o · **transcrição sem fala útil (1116 caracteres; só música/ruído)**
 - 2026-05-07 · diretoria · Inside the Anatel Board of Directors Meeting · https://www.youtube.com/watch?v=lnrU9wTDLN0 · **transcrição sem fala útil (1477 caracteres; só música/ruído)**
 - 2025-08-22 · diretoria · 30ª Reunião Extraordinária do Conselho Diretor, de 22/08/2025 · https://www.youtube.com/watch?v=hTxa7RPjcN8 · **legenda desativada/inexistente no YouTube**
-- 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" – Eixo 1 · https://www.youtube.com/watch?v=CXZ6JOvVfQM · **ainda não baixado (rodar a coleta no Mac)**
-- 2023-03-22 · workshop · Ceatel | 1º workshop "Web 3.0" - Abertura · https://www.youtube.com/watch?v=njCnigHawVA · **ainda não baixado (rodar a coleta no Mac)**
 - 2022-04-14 · diretoria · 20ª Reunião Extraordinária do Conselho Diretor, de 14/04/2022 · https://www.youtube.com/watch?v=j_PsitHVlh0 · **legenda desativada/inexistente no YouTube**
-- 2022-03-16 · workshop · Workshop Relações de Consumo no Mundo Digital · https://www.youtube.com/watch?v=vd4c_uKbpQQ · **ainda não baixado (rodar a coleta no Mac)**
-- 2021-11-18 · workshop · Workshop sobre Regulamento de Uso do Espectro (RUE) · https://www.youtube.com/watch?v=nYGpYl11F0Y · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-02-01 · diretoria · 13ª Reunião Extraordinária do Conselho Diretor · https://www.youtube.com/watch?v=w7WeGc-b5mI · **legenda desativada/inexistente no YouTube**
-- 2020-10-28 · workshop · VI Workshop de Competição | Painel 4 · https://www.youtube.com/watch?v=lRZf5aQxyzI · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-10-22 · workshop · VI Workshop de Competição | Painel 3 · https://www.youtube.com/watch?v=sEvEH_hWhw0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-10-15 · workshop · VI Workshop de Competição | Painel 2 · https://www.youtube.com/watch?v=hj7aGbqdAl0 · **ainda não baixado (rodar a coleta no Mac)**
-- 2020-10-08 · workshop · VI Workshop de Competição | Painel 1 · https://www.youtube.com/watch?v=QliqS3n7TrQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2020-06-30 · diretoria · Acompanhe as reuniões virtuais do Conselho Diretor da Anatel · https://www.youtube.com/watch?v=SyrJXElWqjA · **transcrição sem fala útil (999 caracteres; só música/ruído)**
-- 2019-11-28 · workshop · Regulação do Espectro: desafios a serem enfrentados na nova era digital | V Work · https://www.youtube.com/watch?v=eh4FWaLOgHM · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-11-28 · workshop · Novos mercados na economia digital | V Workshop de Competição · https://www.youtube.com/watch?v=eGfs0HI5rp4 · **ainda não baixado (rodar a coleta no Mac)**
-- 2019-11-28 · workshop · Infraestrutura passiva: dificuldades urbanas e competitividade | V Workshop de C · https://www.youtube.com/watch?v=j07EsLC9H48 · **ainda não baixado (rodar a coleta no Mac)**
 - 2019-05-23 · diretoria · 870ª Reunião do Conselho Diretor, de 23/05/2019 · https://www.youtube.com/watch?v=n1ml1m_j59U · **legenda desativada/inexistente no YouTube**
 - 2019-04-25 · diretoria · 869ª Reunião do Conselho Diretor, de 25/04/2019 · https://www.youtube.com/watch?v=81bo3EjTYlo · **legenda desativada/inexistente no YouTube**
 - 2018-12-12 · diretoria · 864ª Reunião do Conselho Diretor, de 12/12/2018 · https://www.youtube.com/watch?v=mGKlc6ReoH4 · **legenda desativada/inexistente no YouTube**
@@ -28,7 +17,6 @@ Total: **293** · sem /diretoria: 6; 2026/diretoria: 2; 2025/diretoria: 1; 2023/
 - 2018-11-30 · workshop · Workshop Módulos para o SEI - Relacionamento Institucional · https://www.youtube.com/watch?v=mINTia4omDQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-11-30 · workshop · Workshop Módulos para o SEI - Peticionamento e Intimação Eletrônicos · https://www.youtube.com/watch?v=rSQmo5M4Rlk · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-11-30 · workshop · Workshop Módulos para o SEI - Pesquisa Pública · https://www.youtube.com/watch?v=Th40yA5eqb8 · **ainda não baixado (rodar a coleta no Mac)**
-- 2018-11-30 · workshop · Workshop Módulos para o SEI - Correios · https://www.youtube.com/watch?v=zBVQCPt4VrU · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-11-30 · workshop · Workshop Módulos para o SEI - Controle de Desempenho · https://www.youtube.com/watch?v=yMyc06amfl8 · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-11-30 · workshop · Workshop Módulos para o SEI - Controle Litigioso · https://www.youtube.com/watch?v=8OziR4Z3ttY · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-11-30 · workshop · Workshop Módulos para o SEI - Barramento/ConectaGov · https://www.youtube.com/watch?v=BWDNR2wivt0 · **ainda não baixado (rodar a coleta no Mac)**
