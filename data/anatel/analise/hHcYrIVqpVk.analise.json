@@ -1,0 +1,444 @@
+{
+ "meta": {
+  "video_id": "hHcYrIVqpVk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:45); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "915",
+  "data": "2022-09-01",
+  "formato": "reunião ordinária do Conselho Diretor",
+  "presidente_da_sessao": "Baigorri (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Baigorri",
+   "Artur Coimbra"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Encerrada ~4:03 do vídeo; próxima reunião ordinária marcada para 6/10/2022.",
+   "Primeira reunião do procurador-geral Cássio Cavalcante.",
+   "Itens 3 e 4 tratados no início por conter sustentações orais; item 10 (Campelo) teve retirada de pauta destacada.",
+   "Campelo sinaliza que está no fim do mandato e que pode não participar da próxima reunião."
+  ]
+ },
+ "itens": [
+  {
+   "id": "ata-914",
+   "ts": "0:50:18",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Aprovação da ata da 914ª reunião ordinária (4/8/2022)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovada, sem comentários dos conselheiros",
+   "resumo_voto": "Presidente propõe a aprovação; os conselheiros consultados não têm comentários e a ata é declarada aprovada.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "propõe e declara aprovada a ata",
+     "ts": "0:50:18",
+     "justificativa": "nenhum conselheiro apresentou comentários",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta-1",
+   "ts": "0:46:10",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Extra-pauta: boas-vindas ao novo procurador-geral Cássio Cavalcante e registro de Vicente Aquino sobre visita à feira em São Paulo e ao escritório regional da Anatel",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "sem deliberação (registro)",
+   "resumo_voto": "Vicente Aquino relata visita à feira de mídia e entretenimento em São Paulo e elogia a reforma do escritório regional; Baigorri, Moisés Moreira e demais saúdam o procurador-geral em sua primeira reunião.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "registro extra-pauta",
+     "ts": "0:46:30",
+     "justificativa": "elogio às novas instalações do escritório regional de São Paulo e à hospitalidade dos servidores",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:52:53",
+   "processo": "53500.002811/2008 (número aproximado na legenda)",
+   "interessado": "Claro S.A. e Algar Telecom",
+   "assunto": "Recurso administrativo da Algar Telecom contra despacho decisório da Superintendência de Competição (reclamação da Claro sobre roaming nacional permanente e prazo de 90 dias); sustentações orais de Algar e Claro",
+   "tema": [
+    "roaming nacional (home permanente)",
+    "SMP",
+    "competição / atacado",
+    "recursos administrativos",
+    "contratos entre prestadoras",
+    "internet das coisas (M2M)"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "recurso conhecido e desprovido; prazo de 30 dias para aditivo, comunicação aos usuários, Claro autorizada a interromper em 60 dias; petição extemporânea da Algar não conhecida (proclamado pelo Presidente; legenda não diz «por unanimidade»)",
+   "resumo_voto": "Relator nega provimento: o roaming é por natureza transitório e não pode estender artificialmente a área de outorga regional da Algar; a Anatel tem competência para arbitrar o conflito; mantém prazo de 90 dias, fixa 30 dias para aditivo, 60 dias para interrupção pela Claro e aviso aos usuários com rescisão sem multa; indefere retirada de pauta; recomenda abertura de apuração. Os demais conselheiros acompanham integralmente.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:16:22",
+     "justificativa": "roaming permanente é contradição; Algar optou por outorga regional e não pode estender a área via contrato com a Claro; competência da Anatel para compor conflitos (LGT); protege usuários com prazos de 30 e 60 dias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:24:33",
+     "justificativa": "antes do voto fez longa manifestação sobre a história do caso, chamando a conduta de reprovável e o roaming permanente de contradição; declara acompanhar o relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:14:48",
+     "justificativa": "roaming implica visita transitória e não pode ampliar a área de atuação outorgada (comparou a uma visita de dois anos em casa)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:21:40",
+     "justificativa": "despacho adequado; aprimoramentos do relator protegem usuários; Algar poderá aderir à nova oferta de referência da Claro; endurecer postura com operadoras",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:22:28",
+     "justificativa": "razão integral com o relator",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "2:25:27",
+   "processo": "53500.0250xx/2022 (número incompleto na legenda)",
+   "interessado": "Oi S.A. e Telefônica Brasil S.A.",
+   "assunto": "Pedidos de reconsideração contra o Acórdão 229/2022 (metodologia de cálculo do saldo da adaptação das concessões do STFC para autorização e valores econômicos associados); sustentação oral da Oi (Caio Mário da Silva Pereira Neto)",
+   "tema": [
+    "adaptação de concessão do STFC",
+    "bens reversíveis",
+    "telefonia fixa",
+    "recursos administrativos",
+    "TCU"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedidos conhecidos e negado provimento (proclamado pelo Presidente; legenda não diz «por unanimidade»)",
+   "resumo_voto": "Relator trata as petições da Oi como pedidos de reconsideração, rejeita falta de transparência, comparação com valor de mercado da empresa, critério de essencialidade dos bens, fluxo de caixa como método, receitas na base de cálculo, indenização e uso de dados de 2019; mantém a decisão.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:33:30",
+     "justificativa": "petição tratada como reconsideração; acesso aos documentos assegurado com o ato decisório; metodologia legal e igual para todas; RBR é a base legal dos bens reversíveis",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator de forma integral e irrestrita",
+     "ts": "2:49:10",
+     "justificativa": "argumentos da tribuna foram bem postos, mas não há como não acompanhar o relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "2:50:36",
+     "justificativa": "elogia a sustentação oral e o trabalho técnico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:51:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (proclama conhece e nega provimento)",
+     "ts": "2:51:57",
+     "justificativa": "elogia a juridicidade do voto do relator",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "27",
+   "ts": "2:53:00",
+   "processo": "53500.083489/2021 (aproximado na legenda)",
+   "interessado": "Neco Serviços de Comunicações, Entretenimento e Educação Ltda.",
+   "assunto": "Renúncia à autorização de SMP e ao direito de uso de radiofrequência (lote J-32, 26 GHz, edital do 5G); processo em mesa",
+   "tema": [
+    "leilão 5G",
+    "renúncia de outorga",
+    "SMP",
+    "radiofrequência",
+    "conectividade nas escolas (GAPE/EAF)",
+    "fiscalização e sanções"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "renúncia declarada extinta com efeitos desde 11/4/2022; representante da Neco excluído do grupo de acompanhamento; determinada apuração do descumprimento e execução da garantia (proclamado pelo Presidente; legenda não diz «por unanimidade»)",
+   "resumo_voto": "Vicente Aquino reconhece a renúncia (direito previsto na LGT, sem punição pelo ato), mas determina que a superintendência de controle de obrigações apure o descumprimento do aporte de R$ 53,7 milhões, aplique sanção exemplar e execute a garantia; exclui a Neco do grupo de acompanhamento.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova com proposta de encaminhamento",
+     "ts": "3:08:13",
+     "justificativa": "renúncia não afasta compromissos do edital; conduta aventureira pode distorcer o leilão; pede celeridade e sanção exemplar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:11:50",
+     "justificativa": "conduta inédita, deve ser coibida de forma exemplar para evitar uso oportunista de editais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:12:23",
+     "justificativa": "certame licitatório é sério e não há espaço para aventuras",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:13:58",
+     "justificativa": "elogia o trabalho do relator à frente do GAPE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente; proclama o resultado",
+     "ts": "3:15:42",
+     "justificativa": "antecipou concordância; conduta deve ser repreendida de forma exemplar",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "PV1",
+   "ts": "3:16:15",
+   "processo": "53500.026720/2020",
+   "interessado": "TV O Dia (grafia da legenda)",
+   "assunto": "Pedido de vista 1: Pedidos de prorrogação do direito de uso de radiofrequência (TVA adaptada a SeAC); em pauta em conjunto com o PV2; relatores haviam proposto indeferimento, extinção por decurso de prazo e instauração de cassação das outorgas. Julgamento convertido em diligência de 20 dias à Procuradoria Federal Especializada, diante da iminente sanção do PL 33/2020 e do acórdão do TCU recebido durante a sessão",
+   "tema": [
+    "radiofrequência",
+    "TV por assinatura / SeAC",
+    "prorrogação de outorga",
+    "PL 33/2020",
+    "regras regimentais de cômputo de votos"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "convertido em diligência por 20 dias (proclamado pelo Presidente nos termos do voto de Vicente Aquino com acréscimos de Campelo)",
+   "resumo_voto": "Vicente propõe diligência para a PFE esclarecer se o cômputo de votos considera a pessoa ou o mandato e se a sanção do PL é fato superveniente; Moisés reafirma indeferimento por não atender o art. 12 do Decreto 10.402 (eficiência do espectro); Campelo abre mão do voto de relator e acompanha Moisés.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede/propõe conversão em diligência de 20 dias",
+     "ts": "3:36:52",
+     "justificativa": "sanção iminente do PL 33/2020 pode alterar o fundamento dos votos e o cômputo; pede esclarecimentos à PFE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "reafirma voto pelo indeferimento; de acordo com a diligência se mantida",
+     "ts": "3:40:00",
+     "justificativa": "requisitos objetivos do art. 12 do Decreto 10.402 não atendidos: uso eficiente do espectro (zero assinantes) e interesse público",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "não se opõe à diligência; abre mão do voto de relator e acompanha o voto de Moisés",
+     "ts": "3:43:20",
+     "justificativa": "teme que a diligência impeça sua participação no julgamento final por fim de mandato; sugere acrescentar efeitos do acórdão do TCU",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha Vicente Aquino na conversão em diligência",
+     "ts": "3:56:50",
+     "justificativa": "questão de economia processual diante de lei iminente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "proclama conversão em diligência; sem voto novo (voto já consignado pelo presidente substituto na época)",
+     "ts": "4:01:30",
+     "justificativa": "Vicente explicou que o Presidente não poderia votar de novo",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PV2",
+   "ts": "3:16:15",
+   "processo": "53500.026721/2020",
+   "interessado": "Boaventura Empresa de Serviço de Acesso Condicionado Ltda. (grafia da legenda)",
+   "assunto": "Pedido de vista 2: Pedidos de prorrogação do direito de uso de radiofrequência (TVA adaptada a SeAC); em pauta em conjunto com o PV2; relatores haviam proposto indeferimento, extinção por decurso de prazo e instauração de cassação das outorgas. Relator: Baigorri (então conselheiro). Convertido em diligência de 20 dias",
+   "tema": [
+    "radiofrequência",
+    "TV por assinatura / SeAC",
+    "prorrogação de outorga",
+    "PL 33/2020",
+    "regras regimentais de cômputo de votos"
+   ],
+   "relator": "Baigorri",
+   "resultado": "convertido em diligência por 20 dias (proclamado pelo Presidente nos termos do voto de Vicente Aquino com acréscimos de Campelo)",
+   "resumo_voto": "Mesma diligência do PV1; Moisés reafirma indeferimento; Campelo antecipa voto acompanhando Moisés; Coimbra não pode votar no mérito por ter sucedido o relator original.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "propõe conversão em diligência de 20 dias",
+     "ts": "3:36:52",
+     "justificativa": "mesmos fundamentos do PV1",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "reafirma voto pelo indeferimento; de acordo com a diligência se mantida",
+     "ts": "3:40:00",
+     "justificativa": "mesmos fundamentos do PV1",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "antecipa voto acompanhando Moisés Moreira; não se opõe à diligência",
+     "ts": "3:43:20",
+     "justificativa": "ainda não havia votado neste processo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "não vota no mérito (sucedeu o relator original); acompanha a diligência apenas em tese",
+     "ts": "3:57:30",
+     "justificativa": "afirma que no PV2 não poderia votar",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "proclama conversão em diligência; voto de relator já consignado anteriormente",
+     "ts": "4:01:30",
+     "justificativa": "Vicente explicou que não poderia modificar o próprio voto",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "bloco-1",
+   "ts": "0:52:05",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens da pauta de relatoria de Campelo aprovados por unanimidade sem destaque (itens 1,2,5 a 9 e 11 a 13); assuntos não identificados na transmissão",
+   "tema": [
+    "itens sem destaque"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovados por unanimidade (Presidente informa a lista; secretária lê os itens por relator)",
+   "resumo_voto": "Itens sem destaque aprovados em bloco, conforme leitura da secretária do Conselho.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprovado em bloco",
+     "ts": "0:52:08",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "bloco-2",
+   "ts": "0:52:05",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens da pauta de relatoria de Moisés Moreira aprovados por unanimidade sem destaque (itens 14 a 18); assuntos não identificados na transmissão",
+   "tema": [
+    "itens sem destaque"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovados por unanimidade (Presidente informa a lista; secretária lê os itens por relator)",
+   "resumo_voto": "Itens sem destaque aprovados em bloco, conforme leitura da secretária do Conselho.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprovado em bloco",
+     "ts": "0:52:08",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "bloco-3",
+   "ts": "0:52:05",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens da pauta de relatoria de Vicente Aquino aprovados por unanimidade sem destaque (itens 19 a 26 e 28 a 42); assuntos não identificados na transmissão",
+   "tema": [
+    "itens sem destaque"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovados por unanimidade (Presidente informa a lista; secretária lê os itens por relator)",
+   "resumo_voto": "Itens sem destaque aprovados em bloco, conforme leitura da secretária do Conselho.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprovado em bloco",
+     "ts": "0:52:08",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "bloco-4",
+   "ts": "0:52:05",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens da pauta de relatoria de Artur Coimbra aprovados por unanimidade sem destaque (itens 43); assuntos não identificados na transmissão",
+   "tema": [
+    "itens sem destaque"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "aprovados por unanimidade (Presidente informa a lista; secretária lê os itens por relator)",
+   "resumo_voto": "Itens sem destaque aprovados em bloco, conforme leitura da secretária do Conselho.",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "relator, aprovado em bloco",
+     "ts": "0:52:08",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "10",
+   "ts": "0:51:00",
+   "motivo": "destaque de Campelo para retirada de pauta"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números de processo podem estar errados (Moisés Moreira, Campelo aparece como Emanuel/Manoel; Baigorri como baigorri; Arthur como Arthur).",
+  "Presidente da sessão: Baigorri (Presidente desde 13/4/2022 segundo mandatos.json); a legenda não o nomeia na abertura, só confirma na fala sobre o presidente atual; confiança media nos votos dele.",
+  "Critério de unanimidade: só o bloco sem destaque e dito por unanimidade pela legenda; itens 3, 4 e 27 não trazem a palavra unanimidade, embora todos os cinco conselheiros tenham acompanhado o relator.",
+  "Itens 1, 2, 5 a 9, 11 a 26 e 28 a 43 aparecem apenas no bloco por unanimidade; assuntos, processos e votos individuais não aparecem na transmissão; só o relator foi registrado por bloco (item 10 foi retirado).",
+  "Número de processo dos itens 3, 4 e 27 parcialmente ilegível na legenda; PV1/PV2 interessados com grafia incerta (TV O Dia, Boaventura).",
+  "Atribuição de falantes na legenda é inferida e há trechos trocados entre Campelo e Baigorri (item 3); a distribuição dos comentários finais foi feita pelo conteúdo.",
+  "Ts de votos de seguidores (Moisés, Vicente, Arthur) aproximados; PV1/PV2: Arthur e Baigorri com confiança baixa; Raphael Garcia e Vinícius Caram aparecem na lista de falantes mas não votam."
+ ]
+}

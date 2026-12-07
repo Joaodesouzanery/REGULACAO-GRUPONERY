@@ -1,0 +1,425 @@
+{
+ "meta": {
+  "video_id": "b-1SolQDno0",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:34:50); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "916",
+  "data": "2022-10-06",
+  "formato": "presencial/transmitida",
+  "presidente_da_sessao": "Baigorri (Presidente do Conselho Diretor)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Artur Coimbra"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária 916; encerrada ~4:05:20 do vídeo; próxima reunião antecipada para 03/11/2022.",
+   "Itens aprovados por unanimidade em bloco (pauta 13-17, 20, 21-23, 25, 27, 28, 29-32, 34, 35, 37, 38 e 40-47) não foram detalhados na legenda.",
+   "Destaques: item 12 (Campelo), 19 (Campelo), 24 e 26 (Moisés), 1 e 36 (Vicente, relator); pedido de vista do item 1 estava automaticamente destacado.",
+   "Informes extrapauta: viagem de Moisés Moreira e Campelo à Europa (pirataria de conteúdo/bloqueio de IP e segurança cibernética), participação de Artur Coimbra e Baigorri na Plenipotenciária da UIT e eleição de Agostinho Linhares ao RRB; sem deliberação.",
+   "Última reunião de Campelo conforme sua fala (saída prevista antes da 917)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "EP1",
+   "ts": "0:34:56",
+   "processo": "matéria sem número 925/80 (leitura da legenda incerta)",
+   "interessado": "Conselho Diretor",
+   "assunto": "Extrapauta: antecipação da reunião ordinária de 10/11 para 03/11/2022 (alteração do calendário)",
+   "tema": [
+    "institucional",
+    "calendário de reuniões"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovado (todos de acordo)",
+   "resumo_voto": "Presidente propõe antecipar a próxima reunião para 3 de novembro; todos os conselheiros presentes concordam.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "propõe, aprova",
+     "ts": "0:34:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "de acordo",
+     "ts": "0:36:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "de acordo",
+     "ts": "0:36:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "de acordo",
+     "ts": "0:35:57",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "de acordo",
+     "ts": "0:36:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "ATA915",
+   "ts": "0:48:25",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Aprovação da ata da 915ª reunião ordinária (01/09/2022)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovada (todos de acordo)",
+   "resumo_voto": "Todos os conselheiros presentes de acordo; ata aprovada.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "de acordo",
+     "ts": "0:49:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "sem comentários, de acordo",
+     "ts": "0:49:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "de acordo",
+     "ts": "0:51:47",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "de acordo",
+     "ts": "0:51:51",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "0:54:10",
+   "processo": "53500.025122/2014 (legenda parcial)",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Petição da Telefônica pedindo revisão e atualização dos cálculos (VPL, cobertura terrestre) do Acórdão 194/2022 (processo dos 450 MHz, obrigações de cobertura por satélite do edital 4/2012)",
+   "tema": [
+    "radiofrequência",
+    "450 MHz",
+    "obrigações de cobertura",
+    "VPL",
+    "direito de petição",
+    "recurso administrativo"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "vista concedida a Vicente Aquino (sem prazo; retorna à pauta de 3/11 por força do art. 16 do Regimento)",
+   "resumo_voto": "Relator propõe conhecer a petição como direito constitucional de petição e, no mérito, indeferir (acórdão transitou em julgado; recálculo seletivo de um parâmetro não é razoável). Vicente Aquino pede vista para esclarecer a possibilidade de recálculo prevista em sua análise 43/2021.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, conhece da petição e indefere",
+     "ts": "0:54:40",
+     "justificativa": "decisão 194/2022 transitou em julgado; estudos de VPL servem à decisão da época, não a acompanhamento posterior; seguiu a colegialidade apesar de ter ficado vencido na decisão original; lamenta a duração do processo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "sem manifestação de mérito",
+     "ts": "1:06:41",
+     "justificativa": "respondeu que não tinha comentários",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:06:53",
+     "justificativa": "quer aclarar o ponto sobre a possibilidade de recálculo pela superintendência de competição que previu em sua análise 43/2021",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "sem manifestação registrada",
+     "ts": "1:12:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "ts": "1:13:19",
+   "processo": "53500.061949/2017 (legenda parcial)",
+   "interessado": "Anatel (SUE/consumidor)",
+   "assunto": "Proposta de revisão do Regulamento Geral de Direitos do Consumidor de Serviços de Telecomunicações (RGC, Res. 632/2014), com figura da oferta, atendimento digital, telemarketing e lojas",
+   "tema": [
+    "regulação normativa",
+    "direitos do consumidor",
+    "RGC",
+    "telemarketing",
+    "atendimento",
+    "ofertas e planos"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "vista pedida por Vicente Aquino; julgamento adiado",
+   "resumo_voto": "Relator propõe aprovar a revisão do RGC (análise 112/2022) e determinar à SRC acompanhamento por 12 meses das ofertas 100% digitais. Vicente Aquino pede vista para submeter pontos ao CEDUST e se compromete a trazer rápido, antes da saída do relator; Moisés Moreira antecipa seu voto.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova",
+     "ts": "1:13:19",
+     "justificativa": "regulamento aumenta transparência com a figura única da oferta, atendimento digital, direito de não receber telemarketing sem consentimento, manutenção de lojas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:44:21",
+     "justificativa": "tema muito caro como presidente do CEDUST; quer ouvir o comitê em reunião extraordinária e trazer a matéria antes da saída do relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "adianta voto favorável à linha do relator (aguarda vista)",
+     "ts": "1:53:14",
+     "justificativa": "elogia a minuta e a abertura do gabinete do relator; defende regras mais simples mas mantidas onde a autorregulação não trouxe resultados; conteúdo exato do voto antecipado não claro na legenda",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "aguarda a vista",
+     "ts": "1:53:31",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "ts": "1:57:07",
+   "processo": "53500.010136/2022 (legenda parcial)",
+   "interessado": "MCI TV do Brasil Ltda.",
+   "assunto": "Pedido de revisão contra os acórdãos 251/2014 e 604/2020: preço público pela prorrogação do direito de uso de radiofrequências associadas à TVA (VPL x RPPDUR)",
+   "tema": [
+    "TVA",
+    "radiofrequência",
+    "preço público",
+    "VPL",
+    "recurso administrativo",
+    "prorrogação"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "vista concedida a Vicente Aquino",
+   "resumo_voto": "Relator vota por não conhecer do pedido de revisão (cabível só em processos sancionatórios), conhecer a petição extemporânea e indeferir; acompanhado por Campelo; Vicente Aquino pede vista.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, não conhece da revisão; conhece e indefere a petição",
+     "ts": "1:57:07",
+     "justificativa": "pedido de revisão não encontra respaldo no Regimento (aplica-se a processos sancionatórios); tentativa de rediscutir mérito já decidido por unanimidade; intenção protelatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "2:14:41",
+     "justificativa": "expedientes que eternizam processos; metodologia de VPL é a historicamente usada em linha com exigência do TCU",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "2:14:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "sem manifestação, aguarda o retorno",
+     "ts": "2:15:08",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "26",
+   "ts": "2:15:22",
+   "processo": "53524.000743/2020 (legenda parcial)",
+   "interessado": "Central TV a Televisão por Assinatura e Radiodifusão Ltda.",
+   "assunto": "Pedido de reconsideração do Acórdão 113/2022 (negou segunda prorrogação do direito de uso de radiofrequência de TVA; determinou cassação da outorga)",
+   "tema": [
+    "TVA",
+    "SeAC",
+    "radiofrequência",
+    "prorrogação",
+    "uso eficiente do espectro",
+    "TCU",
+    "recurso administrativo"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "vista concedida a Vicente Aquino",
+   "resumo_voto": "Relator vota por conhecer e negar provimento e determinar à SOR reavaliar prorrogações de TVA/SeAC à luz do Acórdão TCU 2001/2022; Campelo acompanha; Vicente pede vista.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:15:22",
+     "justificativa": "afasta a nulidade alegada (empate na questão de ordem na RCD 911); requisitos de uso eficiente do espectro e interesse público não atendidos (7 assinantes em Belo Horizonte); nova lei 14.453/2022 não muda a conclusão",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o relator, com acréscimos de fundamentação",
+     "ts": "2:36:53",
+     "justificativa": "licitação é a regra; sete assinantes não justificam recurso escasso; análise concorrencial insuficiente à luz do TCU",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "2:50:20",
+     "justificativa": "pedido de vista após o voto do relator e de Campelo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "sem manifestação, aguarda",
+     "ts": "2:50:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "2:51:19",
+   "processo": "53500.0121 71/2019 (legenda parcial)",
+   "interessado": "Anatel (SOR)",
+   "assunto": "Atualização do PDFF (plano de atribuição, destinação e distribuição de faixas), regulamento de condições de uso de radiofrequências e incorporação de resoluções do Mercosul; retorno de vista de Moisés Moreira",
+   "tema": [
+    "espectro",
+    "PDFF",
+    "regulação normativa",
+    "SeAC",
+    "TV aberta",
+    "faixas 470-698 MHz",
+    "faixa de 6 GHz"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "nova vista concedida a Artur Coimbra",
+   "resumo_voto": "Voto-vista de Moisés Moreira acompanha parcialmente o relator: diverge quanto à destinação ao SeAC das faixas 470-608 e 614-698 MHz e propõe ajustes na faixa de 5.850-7.075 MHz. Campelo acompanha Moisés; Vicente mantém o voto; Artur Coimbra pede vista.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, mantém seu voto",
+     "ts": "3:43:21",
+     "justificativa": "mantém todas as argumentações do voto; satisfeito com o que manifestou",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "voto-vista: acompanha parcialmente o relator, diverge nas faixas 470-698 MHz e propõe ajustes em 6 GHz",
+     "ts": "2:51:19",
+     "justificativa": "destinação de SeAC nas faixas de TV aberta seria uso ineficiente e contra o interesse público (TV 3.0); sem estudo técnico que a sustente; ajustes em 6 GHz limitam destinações a serviço fixo e fixo por satélite",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o voto-vista de Moisés Moreira",
+     "ts": "3:41:59",
+     "justificativa": "Anatel demonstrou não haver eficiência em novas outorgas de SeAC/TVA nas faixas; ajustes de 6 GHz pertinentes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "pede vista",
+     "ts": "3:45:43",
+     "justificativa": "elementos complexos: parecer da PFE, Acórdão TCU 2001/2022 e Lei 14.453/2022; admite reajustar voto aos ajustes de Moisés e Campelo",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "36",
+   "ts": "3:47:27",
+   "processo": "53524.000725/2020 (legenda parcial)",
+   "interessado": "Central TV a Televisão por Assinatura e Radiodifusão Ltda.",
+   "assunto": "Pedido de reconsideração do Acórdão 226/2022 (indeferiu adaptação da outorga de TVA para SeAC)",
+   "tema": [
+    "TVA",
+    "SeAC",
+    "adaptação de outorga",
+    "recurso administrativo",
+    "radiofrequência"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "vista concedida a Moisés Moreira",
+   "resumo_voto": "Relator vota por dar provimento ao pedido, adaptar a outorga ao SeAC e anular o despacho 97/2021 (autoridade incompetente); Moisés Moreira pede vista.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, dá provimento",
+     "ts": "4:03:41",
+     "justificativa": "outorga de serviço independe da de radiofrequência; autorização é ato vinculado e requisitos foram cumpridos; cassação seria contra economia processual; despacho 97/2021 viciado, não sanável",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede vista",
+     "ts": "4:04:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "sem manifestação registrada",
+     "ts": "4:04:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "sem manifestação registrada",
+     "ts": "4:04:00",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "18 da pauta (retirada a pedido de Vicente Aquino)",
+   "relator": "Vicente Aquino",
+   "motivo": "retirada de pauta pelo relator",
+   "ts": "0:52:05"
+  },
+  {
+   "item": "33 e 39 da pauta (retirada a pedido de Vicente Aquino)",
+   "relator": "Vicente Aquino",
+   "motivo": "retirada de pauta pelo relator",
+   "ts": "0:52:05"
+  },
+  {
+   "item": "48 da pauta (retirada a pedido de Artur Coimbra)",
+   "relator": "Artur Coimbra",
+   "motivo": "retirada de pauta pelo relator",
+   "ts": "0:52:05"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo parciais e nomes distorcidos (Emanuel/Manoel = Campelo; Arthur = Coimbra; Vicente de Aquino = Vicente Aquino).",
+  "Cabeçalho inferido lista Diniz, Garcia e Caram, mas não aparecem na sessão; presentes: Baigorri, Campelo, Moreira, Aquino e Coimbra.",
+  "Presidente (Baigorri) não nomeado como votante; conduz a sessão e não vota nos itens destacados (todos terminaram em vista); atribuído a ele pela data via mandatos.json (Presidente desde 13/04/2022), confiança média.",
+  "Itens aprovados por unanimidade em bloco não detalhados; sem votos atribuídos por item.",
+  "Item 12: trecho sobre quem manteve voto vencido de 2022 (1:08 a 1:11) sem identificação clara do falante; não atribuído.",
+  "ts de quem apenas acompanha ou aguarda são aproximados. Itens com vista não têm resultado final.",
+  "Moisés Moreira no item 19 antecipou voto, mas a legenda não deixa claro o sentido preciso."
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "meta": {
+  "video_id": "VnZga6I4UPs",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:07:59); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "23ª Reunião Extraordinária",
+  "data": "2022-07-05",
+  "formato": "presencial (Conselho Diretor)",
+  "presidente_da_sessao": "Moisés Moreira (presidente em exercício; Carlos Baigorri de férias)",
+  "diretores_presentes": [
+   "Moisés Moreira",
+   "Artur Coimbra",
+   "Vicente Aquino",
+   "Emmanoel Campelo"
+  ],
+  "ausentes": [
+   "Baigorri"
+  ],
+  "observacoes": [
+   "Abertura pelo presidente em exercício, que justifica a ausência do Presidente Baigorri (férias) e a relevância e urgência dos itens (memorando do Conselheiro Artur Coimbra).",
+   "Dois extrapautas informativos antes da pauta (painel de dados do GAPE, por Vicente Aquino; liberação antecipada da faixa de 3,5 GHz no DF, orador não nomeado na legenda), aprovação das atas das reuniões 913 (02/06/2022) e extraordinária 22 (21/06/2022) e 2 itens deliberados, ambos relatados por Artur Coimbra.",
+   "Próxima reunião ordinária marcada para 04/08/2022."
+  ]
+ },
+ "itens": [
+  {
+   "id": "EP-1",
+   "ts": "0:11:51",
+   "processo": "",
+   "interessado": "GAPE / conectividade nas escolas",
+   "assunto": "Extrapauta informativo: participação na audiência pública na Câmara (Comissão de Educação) e apresentação do painel de dados Conectividade nas Escolas do GAPE, a ser aberto ao público em 07/07/2022",
+   "tema": [
+    "conectividade de escolas",
+    "5G (compromissos do edital)",
+    "institucional"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "informe, sem deliberação",
+   "resumo_voto": "Vicente Aquino, presidente do GAPE, apresenta o painel de dados (escolas sem internet por região, UF, escolas indígenas) e as diretrizes de velocidade mínima (50/100/200 Mbps); presidente em exercício, Campelo e Moisés/demais parabenizam.",
+   "votos": []
+  },
+  {
+   "id": "EP-2",
+   "ts": "0:32:43",
+   "processo": "",
+   "interessado": "GAISPI / EAF",
+   "assunto": "Extrapauta informativo: liberação antecipada da faixa de 3,5 GHz (5G) no Distrito Federal a partir de 06/07/2022 e andamento da liberação das capitais até 29/08/2022",
+   "tema": [
+    "5G",
+    "faixa de 3,5 GHz",
+    "interferência / TV parabólica (banda C)",
+    "institucional"
+   ],
+   "relator": "não identificado",
+   "resultado": "informe, sem deliberação",
+   "resumo_voto": "Comunicado da 2ª reunião extraordinária do GAISPI: condições atendidas para uso antecipado da faixa no DF; cautela com mitigação de interferências para que o 5G não precise ser desativado.",
+   "votos": []
+  },
+  {
+   "id": "AT",
+   "ts": "0:36:27",
+   "processo": "",
+   "interessado": "Secretaria do Conselho Diretor",
+   "assunto": "Aprovação das atas da 913ª reunião ordinária (02/06/2022) e da 22ª extraordinária (21/06/2022)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovadas, sem manifestação contrária",
+   "resumo_voto": "Presidente em exercício propõe e declara aprovadas, sem objeção dos presentes.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "propõe a aprovação",
+     "ts": "0:36:27",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "0:37:56",
+   "processo": "53500.023403/2022",
+   "interessado": "SPR (Superintendência de Planejamento e Regulamentação)",
+   "assunto": "Proposta de Agenda Regulatória para o biênio 2023-2024, submetida a consulta pública por 45 dias, e alteração da Agenda 2021-2022 para incluir projeto de edital de licitação para outorga de concessões do STFC",
+   "tema": [
+    "agenda regulatória",
+    "regulação normativa",
+    "consulta pública",
+    "STFC / concessão",
+    "guilhotina regulatória"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "aprovado (sem divergência registrada; unanimidade não declarada na legenda)",
+   "resumo_voto": "Agenda com 20 projetos herdados e 11 novos da SPR mais uma iniciativa do relator (edital de concessão das Teles, com meta antecipada em um semestre para 2023); consulta pública de 45 dias pelo art. 4º da Resolução Interna 8/2021 e alteração imediata da agenda 2021-2022 sem consulta.",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "relator, aprova consulta pública e alteração da agenda",
+     "ts": "0:37:56",
+     "confianca": "alta",
+     "justificativa": "antecipar o projeto do edital de concessão do STFC para encerrar em 2023; boas práticas regulatórias (RIR 8/2021)"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:45:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:45:44",
+     "confianca": "alta",
+     "justificativa": "consulta pública é medida de transparência; elogia a inclusão da reavaliação do STFC em regime público (Res. 450/2006), a guilhotina regulatória e o tratamento das fraudes cibernéticas pela Res. 740/2020"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:48:49",
+     "confianca": "media",
+     "justificativa": "reforça a conclusão da RR do regulamento de sanções administrativas ainda em 2022 (Decreto 10.411/2020, art. 13 §4º); voto atribuído ao presidente em exercício por inferência"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:51:18",
+   "processo": "53500.0250/2022 (número incerto na legenda)",
+   "interessado": "Concessionárias do STFC (Algar, Claro, Brasil Telecom, Telemar, Sercomtel, Telefônica)",
+   "assunto": "Aprovação da metodologia de cálculo do saldo de adaptação das concessões do STFC para autorizações e dos valores econômicos associados, com envio ao TCU",
+   "tema": [
+    "adaptação de concessão STFC",
+    "bens reversíveis",
+    "TCU",
+    "telecom_outorga"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "aprovado (sem divergência registrada; unanimidade não declarada na legenda)",
+   "resumo_voto": "Metodologia (componentes A1, A2, B1, B2 e C) após CP 5/2020 com 104 contribuições; cenário 2 (revalorização de edifícios e terrenos) adotado para bens reversíveis; valores simulados em abril de 2022 por concessionária; aprovação definitiva prevista para dezembro após análise do TCU.",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "relator, aprova metodologia e determina revisão do acervo e envio ao TCU",
+     "ts": "0:51:50",
+     "confianca": "alta",
+     "justificativa": "cenário 2 ratificado pela Procuradoria; lei 13.879/2019 e proporcionalidade de uso dos bens reversíveis"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:22:33",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:22:43",
+     "confianca": "alta",
+     "justificativa": "metodologia robusta e dados confiáveis; garante continuidade do STFC"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:26:15",
+     "confianca": "media",
+     "justificativa": "adaptação expressa maturidade da agência; voto atribuído ao presidente em exercício por inferência"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; números de processo, valores e siglas (GAP/GAPE, GAISPI) incertos.",
+  "Presidente em exercício: a legenda o chama de Conselheiro Moisés ('nosso presidente em exercício'); Baigorri ausente por férias. Voto do presidente atribuído a Moisés Moreira com confiança media.",
+  "Unanimidade não declarada pela legenda; resultado registrado como aprovado sem divergência.",
+  "O orador do extrapauta sobre 3,5 GHz no DF não é nomeado; relator marcado como não identificado.",
+  "ts de quem só acompanha o relator é aproximado; ts dos itens 1 e 2 e do extrapauta 2 estimados pela transcrição."
+ ]
+}
