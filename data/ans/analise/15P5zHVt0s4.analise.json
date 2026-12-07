@@ -1,0 +1,380 @@
+{
+ "meta": {
+  "video_id": "15P5zHVt0s4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:21); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "627",
+  "data": "2025-08-26",
+  "formato": "presencial/híbrida",
+  "presidente_da_sessao": "Carla Soares (Diretora-Presidente interina)",
+  "diretores_presentes": [
+   "Carla Soares",
+   "Eliane Medeiros",
+   "Maurício Nunes",
+   "Jorge Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Última reunião de Maurício Nunes (mandato até 07/09/2025) e provavelmente última de Carla Soares como presidente interina (7 meses); presentes como convidados a futura diretora Lenise Secchin e o novo corregedor.",
+   "Após o bloco de processos, a sessão segue com despedidas e falas finais (Eliane Medeiros, Jorge Aquino, procurador, Maurício Nunes), encerrando em ~1:56:00.",
+   "Eliane Medeiros abre com fala sobre prevenção do suicídio entre idosos (sem deliberação)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:21:10",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação das minutas das atas da 10ª reunião extraordinária, da 626ª reunião ordinária e da 11ª reunião extraordinária",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "Carla Soares",
+   "resultado": "aprovado por unanimidade (Eliane Medeiros ressalvou a ata da 10ª extraordinária, de 28/07, por estar de férias)",
+   "resumo_voto": "Atas aprovadas; Eliane Medeiros aprova exceto a ata da 10ª extraordinária por ausência.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova as atas, exceto a da 10ª extraordinária (férias)",
+     "ts": "0:27:16",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "atas aprovadas",
+     "ts": "0:28:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "atas aprovadas",
+     "ts": "0:29:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "atas aprovadas",
+     "ts": "0:29:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:29:18",
+   "processo": "",
+   "interessado": "DIDES (Diretoria de Desenvolvimento Setorial)",
+   "assunto": "Informe sobre os resultados da Tomada Pública de Subsídios sobre linhas de cuidado prioritárias na saúde suplementar (29 contribuições; dez/2023 a jun/2024)",
+   "tema": [
+    "linhas de cuidado",
+    "saúde mental",
+    "oncologia",
+    "participação social",
+    "planos de saúde"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "sem deliberação (informe)",
+   "resumo_voto": "Apresentação pela gerente Ana Paula Cavalcante: 29 contribuições, maioria de operadoras (16); saúde mental com 6; parceria com o SESI para piloto de linha de cuidado em saúde mental; contribuições usadas na certificação oncológica, Promopreve e atenção à pessoa idosa. Presidente: não há deliberação em informe.",
+   "votos": []
+  },
+  {
+   "id": "3",
+   "ts": "0:37:44",
+   "processo": "",
+   "interessado": "DIPRO (Diretoria de Normas e Habilitação de Produtos)",
+   "assunto": "Item da DIPRO retirado de pauta para retornar conduzido pelo titular da diretoria, após posse do novo Diretor-Presidente e da nova diretora",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Carla Soares",
+   "resultado": "outro (retirado de pauta)",
+   "resumo_voto": "Presidente retira o terceiro item de pauta em razão da proximidade da nomeação do novo diretor-presidente e da nova diretora, para que volte oportunamente.",
+   "votos": []
+  },
+  {
+   "id": "4",
+   "ts": "0:38:22",
+   "processo": "",
+   "interessado": "PRESI; Ministério da Saúde; operadoras de planos de saúde",
+   "assunto": "Referendo da decisão da Presidência que aprovou o edital de chamamento das operadoras para o programa «Agora tem Especialistas» (Ministério da Saúde; ressarcimento)",
+   "tema": [
+    "planos de saúde",
+    "ressarcimento ao SUS",
+    "Ministério da Saúde",
+    "referendo"
+   ],
+   "relator": "Carla Soares",
+   "resultado": "referendado por unanimidade",
+   "resumo_voto": "Decisão ad referendum por urgência: portaria conjunta MS/AGU fixava prazo para o edital quanto ao ressarcimento; edital construído com DIDES, Procuradoria e CONJUR.",
+   "votos": [
+    {
+     "diretor": "Carla Soares",
+     "voto": "relatora, submete a decisão ad referendum",
+     "ts": "0:38:22",
+     "confianca": "alta",
+     "justificativa": "urgência: prazo da portaria conjunta MS/AGU; sem tempo para colegiada ordinária ou extraordinária"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "referendado",
+     "ts": "0:39:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "referendado",
+     "ts": "0:39:58",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "referendado",
+     "ts": "0:40:02",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:40:17",
+   "processo": "",
+   "interessado": "DIDES; operadoras de planos de saúde",
+   "assunto": "Alteração da RN 506/2022 (programa de certificação de boas práticas em atenção à saúde das operadoras) para incluir o manual de certificação em atenção oncológica (Oncorede)",
+   "tema": [
+    "regulação normativa",
+    "oncologia",
+    "certificação de boas práticas",
+    "planos de saúde"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Manual com 6 dimensões e 5 linhas de cuidado (mama, colo do útero, próstata, pulmão, colorretal); níveis básico, intermediário 1 e 2 e pleno; consulta pública dez/2024 a jan/2025; sem orientação especial da Procuradoria. Objetivo: diagnóstico mais rápido, cuidado coordenado e humanizado.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "relator, aprova",
+     "ts": "0:57:30",
+     "confianca": "alta",
+     "justificativa": "fortalecer a efetividade do cuidado oncológico; construção conjunta com entidades médicas, Ministério da Saúde e INCA"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:59:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:00:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:00:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:00:19",
+   "processo": "NT 1/2025 DIDES (CP 141)",
+   "interessado": "DIDES; operadoras e entidades que contribuíram na CP 141",
+   "assunto": "Extrapauta: aprovação do relatório da Consulta Pública 141 (transparência: carteirinha física, cópia contratual, extrato pormenorizado, PIN-SS) e informe sobre o sobrestamento do processo normativo, para conciliar com propostas da DIPRO sobre planos coletivos, reajuste e mecanismos financeiros de regulação",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "transparência",
+    "planos coletivos",
+    "reajuste",
+    "mecanismos financeiros de regulação"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "aprovado por unanimidade (relatório aprovado; sobrestamento informado)",
+   "resumo_voto": "CP 141: 196 contribuições de 25 fontes; maior volume sobre extrato pormenorizado (68) e reembolso/mecanismos financeiros (51). Reponderação do AIR leva ao sobrestamento para evitar duas mudanças seguidas e custo ao regulado.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "relator, aprova o relatório e informa o sobrestamento",
+     "ts": "1:11:20",
+     "confianca": "alta",
+     "justificativa": "sobrestamento já tratado no âmbito de governança, riscos e controle"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:12:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:12:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:12:56",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:13:10",
+   "processo": "",
+   "interessado": "DIPRO; operadoras de planos de saúde",
+   "assunto": "Suspensão do monitoramento da garantia de atendimento (RN 259/2011; IN 31/2022) para ampliar estudos técnicos sobre a metodologia",
+   "tema": [
+    "monitoramento",
+    "garantia de atendimento",
+    "fiscalização e sanções",
+    "regulação normativa",
+    "NIP",
+    "planos de saúde"
+   ],
+   "relator": "Carla Soares",
+   "resultado": "aprovado por unanimidade (com ressalva de Eliane Medeiros a um ponto da motivação)",
+   "resumo_voto": "Suspensão com base na mudança do arcabouço (RN 623/2024, novo modelo fiscalizatório da DIFIS) e para ampliar estudos de metodologia; período de divulgação do resultado exige decisão agora, sem aguardar os novos diretores titulares.",
+   "votos": [
+    {
+     "diretor": "Carla Soares",
+     "voto": "relatora, suspende o monitoramento",
+     "ts": "1:16:35",
+     "confianca": "alta",
+     "justificativa": "mudança do arcabouço regulatório (RN 623/2024), novo modelo de fiscalização, necessidade de eficácia e efetividade do instituto"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator, com divergência pontual da motivação",
+     "ts": "1:16:50",
+     "confianca": "alta",
+     "justificativa": "a RN 623 não mudou a fase pré-processual (RN 483/2022); alterou só valor da multa na fase processual; resultados da autorregulação podem servir de insumo; apoia mais estudos"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:19:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:19:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:20:20",
+   "processo": "",
+   "interessado": "PRESI; Ministério da Saúde (SEIDIGI); Abramed; Hospital das Clínicas FMUSP (Inova HC)",
+   "assunto": "Referendo da decisão da Presidência que aprovou memorando de intenções sobre interoperabilidade de dados entre os setores público e privado (RNDS, LGPD)",
+   "tema": [
+    "interoperabilidade",
+    "LGPD",
+    "cooperação institucional",
+    "referendo",
+    "saúde digital"
+   ],
+   "relator": "Carla Soares",
+   "resultado": "referendado por unanimidade",
+   "resumo_voto": "Memorando sem transferência de recursos e sem natureza vinculante, marco inicial de cooperação; urgência porque o projeto foi apresentado no evento de 21/08.",
+   "votos": [
+    {
+     "diretor": "Carla Soares",
+     "voto": "relatora, submete a decisão ad referendum",
+     "ts": "1:20:20",
+     "confianca": "alta",
+     "justificativa": "urgência; ANS colaboradora relevante; observância da LGPD"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "referenda",
+     "ts": "1:22:45",
+     "confianca": "media",
+     "justificativa": "integração dos dados do setor público e privado é necessária e urgente; parabeniza a iniciativa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "referenda",
+     "ts": "1:24:57",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "referenda",
+     "ts": "1:25:32",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:25:44",
+   "processo": "162 processos administrativos (bloco)",
+   "interessado": "Operadoras de planos de saúde / beneficiários",
+   "assunto": "Bloco de aprovação: 118 processos sancionadores, 27 de ressarcimento ao SUS, 4 de doença e lesão preexistente, 2 de taxa de saúde suplementar e 11 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "processo sancionador",
+    "taxa de saúde suplementar"
+   ],
+   "relator": "Carla Soares",
+   "resultado": "aprovado por unanimidade, exceto processos com impedimento individual",
+   "resumo_voto": "Cada diretor aprova todos os processos nos quais não haja impedimento.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova todos, salvo impedimento",
+     "ts": "1:26:07",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova todos, salvo impedimento",
+     "ts": "1:26:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova todos, salvo impedimento",
+     "ts": "1:26:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "aprova todos, salvo impedimento",
+     "ts": "1:26:23",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3º item da pauta (DIPRO), retirado para voltar conduzido pelo titular da diretoria",
+   "relator": "Diretoria de Normas e Habilitação de Produtos",
+   "motivo": "proximidade da posse do novo Diretor-Presidente e da nova diretora",
+   "ts": "0:37:44"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com erros de nomes e números; o arquivo preparado tem um único marcador de tempo, ts obtidos da transcrição bruta e aproximados para quem acompanha.",
+  "A presidente da sessão não é nomeada na legenda; identificada como Carla Soares (presidente interina por 7 meses, agradecida pelos colegas e citada nominalmente na fala do procurador) com confiança média.",
+  "Data: título do vídeo 2025-08-26; a fala de abertura diz 25 de agosto; adotado 2025-08-26.",
+  "Itens 4 e 8 (referendos): a ordem e a autoria das falas de Eliane, Maurício e Jorge são incertas na legenda; ts e atribuição com confiança média/baixa.",
+  "Item 7: votos de Maurício e Jorge (acompanham) estimados; a fala de ressalva é de Eliane Medeiros (DIFIS) por mencionar a equipe da DIFIS.",
+  "Processos individuais do bloco (162) não detalhados; sem números de processo nos itens.",
+  "Item 3 identificado só como item da DIPRO; assunto não declarado."
+ ]
+}

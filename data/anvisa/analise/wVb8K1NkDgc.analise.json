@@ -1,0 +1,390 @@
+{
+ "meta": {
+  "video_id": "wVb8K1NkDgc",
+  "fonte": "legenda automática do YouTube; falantes inferidos (único marcador no .md); ts localizados em transcricoes/wVb8K1NkDgc.json; sessão começa ~0:30",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "6ª Reunião Ordinária Pública 2025",
+  "data": "2025-04-16",
+  "formato": "presencial na sede (Brasília), transmitida no YouTube",
+  "presidente_da_sessao": "Rômison Mota (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Rômison Mota",
+   "Daniel Meirelles",
+   "Danitza Buvinich"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum reduzido: três diretores; sessão aberta às 14:46 e encerrada às 18:4x (legenda).",
+   "Item 3.3.1.1 adiado para a próxima reunião a pedido da recorrente.",
+   "Demais itens (circuito deliberativo, prazo de 5 dias úteis) não constam do vídeo; itens 3.3.2.1 em sessão reservada após o encerramento."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1",
+   "ts": "0:39:24",
+   "processo": "",
+   "interessado": "GFARM/GGMON (Quinta Diretoria; manifestações orais de Interfarma e Centro de Pesquisa de Direito Sanitário da USP)",
+   "assunto": "Abertura de processo de regulação: alteração parcial da RDC 471/2021 e nova IN (substituindo a IN 244/2023) para incluir os medicamentos agonistas de GLP1 (semaglutida, liraglutida, tirzepatida, dulaglutida) na dispensação com retenção de receita; retorno de voto-vista",
+   "tema": [
+    "registro e controle de medicamentos",
+    "agonistas de GLP1 / retenção de receita",
+    "regulação normativa (RDC, IN)",
+    "farmacovigilância",
+    "manipulação magistral (RDC 67/2007)",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Frederico Fernandes",
+   "resultado": "aprovado por unanimidade quanto à retenção de receita; ARR em até 12 meses aprovado por maioria; atualização da IN pelo rito ordinário (e não simplificado) aprovada por maioria, vencido o relator original",
+   "resumo_voto": "Relator original Frederico Fernandes (então diretor, voto 195/2024, reunião de 13/11/2024) propôs aprovar com dispensa de AIR e consulta pública e atualização da IN 244 pelo rito simplificado. Rômison Mota (voto-vista 126/2025) acompanha o mérito, mas diverge quanto ao rito simplificado de atualização da IN (deve seguir o rito ordinário da Portaria 162/2021), fixa ARR em até 12 meses e determina diligências, incluindo revisão da RDC 67/2007 (manipulação). Danitza Buvinich e Daniel Meirelles acompanham o voto-vista. Manifestações orais: Renato Porto (Interfarma) defendeu medidas de controle sanitário e proibição da manipulação de análogos de GLP1; Tamires Capelo (USP) apresentou pesquisa com Datafolha sobre compra sem prescrição.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "voto-vista: acompanha o relator no mérito (aprova), diverge do rito simplificado para a IN, ARR em até 12 meses",
+     "ts": "0:50:57",
+     "justificativa": "retenção de receita é a única alternativa para a agência obter dados de dispensação via SNGPC; falta de critérios objetivos para a lista justifica o rito ordinário; manipulação e RDC 67/2007 devem ser revistas; diligência às áreas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Danitza Buvinich",
+     "voto": "acompanha o voto-vista (aprova; concorda com rito ordinário da IN e revisão da RDC 67)",
+     "ts": "1:32:49",
+     "justificativa": "uso racional de medicamentos e dados de farmacovigilância (notificações graves, uso off label e pancreatite acima da média global) justificam a retenção; concorda com a divergência do rito",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o voto-vista na íntegra (aprova; rito ordinário para a IN)",
+     "ts": "1:58:02",
+     "justificativa": "dados do Vigimed apontam uso off label muito acima do global; mesmo modelo dos antimicrobianos; setor não apresentou plano de mitigação nem evidência de desproporcionalidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "relator original; propôs rito simplificado para a IN; vencido neste ponto",
+     "ts": "0:50:57",
+     "justificativa": "ausente na sessão (então diretor substituto, voto de 13/11/2024); posição citada pelo presidente",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "2:17:45",
+   "processo": "",
+   "interessado": "GGFIS (Quarta Diretoria); Pró-Genéricos e ALANAC (manifestações orais)",
+   "assunto": "Abertura de processo de regulação e proposta de RDC que altera o art. 372 da RDC 658/2022 (boas práticas de fabricação de medicamentos), dispensando o controle online nas linhas de embalagem mediante justificativa técnica e gerenciamento de risco da qualidade",
+   "tema": [
+    "boas práticas de fabricação de medicamentos",
+    "convergência regulatória (PIC/S)",
+    "regulação normativa (RDC)",
+    "dispensa de AIR e consulta pública",
+    "controle online de embalagem"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (itens 2.2 e 2.3 conjuntos)",
+   "resumo_voto": "Voto 86/2025: processo nasceu de consulta da vigilância sanitária de Minas Gerais; EMA e TGA indicam que o guia PIC/S não exige controle online automatizado; a RDC 658 era mais restritiva; proposta evita risco de desabastecimento de produtos de pequena escala e de doenças raras. Dispensa de AIR e consulta pública. Procuradoria sem óbice (parecer 39/2025). Associações setoriais apoiaram.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova com dispensa de AIR e consulta pública",
+     "ts": "2:25:10",
+     "justificativa": "alinhamento ao guia PIC/S, evitar desabastecimento e custo desproporcional para linhas pequenas, mantendo recomendação do controle online quando possível",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Danitza Buvinich",
+     "voto": "acompanha o relator",
+     "ts": "2:43:56",
+     "justificativa": "parabeniza o trabalho; avaliação de impacto na vida real",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "2:44:17",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "2:17:45",
+   "processo": "",
+   "interessado": "GGFIS (Quarta Diretoria)",
+   "assunto": "Alteração do documento Perguntas e Respostas da RDC 658/2022 (respostas 190 a 198 sobre controle online; perguntas 7, 12 e 27 sobre local de guarda das amostras de retenção, alinhando à IN 139/2022)",
+   "tema": [
+    "boas práticas de fabricação de medicamentos",
+    "amostras de retenção / importação",
+    "regulação normativa (perguntas e respostas)"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (julgado em conjunto com o 2.2)",
+   "resumo_voto": "O Perguntas e Respostas da RDC 658 é aprovado pela Diretoria Colegiada (art. 374). Guarda das amostras de retenção de medicamentos importados pode ser do fabricante, importador ou local de liberação, conforme contrato (arts. 6, 23 e 24 da IN 139/2022), com recomendação de boa prática de guarda pelo importador.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "2:25:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Danitza Buvinich",
+     "voto": "acompanha o relator (votação conjunta com 2.2)",
+     "ts": "2:43:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator (votação conjunta com 2.2)",
+     "ts": "2:44:17",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "3:13:33",
+   "processo": "",
+   "interessado": "GGALI (Gerência-Geral de Alimentos)",
+   "assunto": "Abertura de duas consultas públicas (45 dias): IN com especificações de identidade, pureza e composição de ingredientes autorizados em alimentos; e RDC que altera RDC 243/2018 (suplementos alimentares), RDC 839/2023 (novos alimentos e ingredientes) e a IN de listas de constituintes dos suplementos",
+   "tema": [
+    "alimentos",
+    "suplementos alimentares",
+    "novos alimentos e novos ingredientes",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade, com consulta pública por 45 dias",
+   "resumo_voto": "Voto 91/2025: continuidade da implementação da RDC 839/2023 conforme agenda regulatória 2024/2025 (tema 3.8), com diálogos setoriais de 28/11/2024 e 14/03/2025.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova a abertura das consultas públicas por 45 dias",
+     "ts": "3:14:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Danitza Buvinich",
+     "voto": "acompanha na íntegra o voto do relator",
+     "ts": "3:21:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "3:22:03",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "ts": "3:22:31",
+   "processo": "",
+   "interessado": "GGBIO (produtos biológicos)",
+   "assunto": "Proposta de IN com a composição das vacinas influenza sazonal (hemisférios sul 2025 e norte 2025/2026), revogando a IN 330/2024 e criando anexos",
+   "tema": [
+    "vacinas influenza",
+    "produtos biológicos",
+    "atualização periódica de norma",
+    "dispensa de AIR e participação social"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 89/2025: atualização periódica conforme recomendação da OMS para o hemisfério norte (publicada em 28/02/2025), com dispensa de AIR e participação social por convergência internacional; Procuradoria favorável (parecer 38/2025).",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "3:22:31",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Danitza Buvinich",
+     "voto": "acompanha o relator",
+     "ts": "3:28:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "3:28:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "ts": "3:28:18",
+   "processo": "",
+   "interessado": "GPCON (substâncias controladas)",
+   "assunto": "RDC que atualiza o Anexo I da Portaria SVS/MS 344/1998, incluindo o remimazolam na lista B1 (psicotrópicas sujeitas a notificação de receita B)",
+   "tema": [
+    "medicamentos controlados",
+    "Portaria 344/1998",
+    "registro de medicamento",
+    "atualização periódica de lista"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 84/2025: benzodiazepínico de ação ultracurta com potencial de abuso semelhante ao midazolam; uso restrito a estabelecimentos de saúde (RDC 768/2022).",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "3:28:49",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Danitza Buvinich",
+     "voto": "acompanha o relator",
+     "ts": "3:35:46",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "3:35:49",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta (RDC 971/2025)",
+   "ts": "3:35:54",
+   "processo": "",
+   "interessado": "GGCIP (protocolo de documentos)",
+   "assunto": "Extrapauta: abertura de processo de regulação e referendo da RDC 971/2025 (ad referendum), que suspendeu o art. 13 da RDC 947/2024 (exigência de assinatura eletrônica nos documentos protocolados), com dispensa de AIR e consulta pública",
+   "tema": [
+    "protocolo de documentos",
+    "transformação digital",
+    "referendo",
+    "redução de custos regulatórios",
+    "regulação normativa"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (referendo)",
+   "resumo_voto": "Voto 104/2025: associações do setor apontaram impacto de exigir assinaturas digitais nacionais em documentos estrangeiros no formato CTD; suspensão do art. 13 preserva o protocolo exclusivamente eletrônico; revisão futura pela GGCIP; Procuradoria sem óbice (parecer 32/2025).",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova e referenda",
+     "ts": "3:36:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Danitza Buvinich",
+     "voto": "acompanha na íntegra",
+     "ts": "3:46:21",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra o voto da relatoria",
+     "ts": "3:47:00",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.3.2.1",
+   "ts": "0:38:20",
+   "processo": "",
+   "interessado": "recorrente não identificada (pediu sigilo)",
+   "assunto": "Recurso administrativo apreciado em sessão reservada; aprovado por unanimidade o requerimento de sigilo (conteúdo não transmitido)",
+   "tema": [
+    "recursos administrativos",
+    "sigilo",
+    "fiscalização e sanções"
+   ],
+   "relator": "não identificado",
+   "resultado": "sigilo acatado por unanimidade; mérito em sessão reservada, sem transcrição",
+   "resumo_voto": "Mota consultou os diretores sobre o requerimento de sigilo; Daniel acatou, Danitza e Mota concordaram. Há manifestação oral prevista para o item. Mérito não consta da legenda.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acata o sigilo",
+     "ts": "0:38:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Danitza Buvinich",
+     "voto": "de acordo com o sigilo",
+     "ts": "0:38:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "de acordo, aprova o sigilo",
+     "ts": "0:38:34",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "pauta",
+   "ts": "0:30:53",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação da pauta com retiradas e inclusão do item extrapauta (referendo da RDC 971/2025)",
+   "tema": [
+    "institucional",
+    "pauta"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Mota retirou 3.10 e 3.2.10.4 a 3.2.10.9 e incluiu o referendo da RDC 971. Daniel retirou 3.3.3.1, 3.3.12.1 e 4.3.4.1 (cautelar de interdição do creme dental Colgate Total Clean, por plano de ação apresentado pela empresa) e propôs reunião intermediária antes de 14/05.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "de acordo",
+     "ts": "0:38:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Danitza Buvinich",
+     "voto": "de acordo",
+     "ts": "0:38:04",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "propõe e aprova",
+     "ts": "0:30:53",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3.10; 3.2.10.4 a 3.2.10.9",
+   "por": "Rômison Mota"
+  },
+  {
+   "id": "3.3.3.1; 3.3.12.1",
+   "por": "Daniel Meirelles"
+  },
+  {
+   "id": "4.3.4.1 (cautelar creme dental Colgate Total Clean)",
+   "por": "Daniel Meirelles",
+   "motivo": "plano de ação aditado pela empresa na véspera"
+  },
+  {
+   "id": "3.3.1.1",
+   "por": "recorrente (adiado)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados (Daniel Pereira = Daniel Meirelles; Danitsa Bvinit = Danitza Buvinich; Romson = Rômison Mota).",
+  "Presidente da sessão nomeado na fala como diretor presidente substituto Rômison Mota; sem inferência.",
+  "O .md tem um único marcador de tempo; todos os ts foram obtidos na transcrição bruta e os de votos curtos são aproximados.",
+  "Frederico Fernandes (relator original do 2.1) já não era diretor e não votou; consta como posição registrada, não voto.",
+  "Itens 3.3.2.1 (sigiloso) e demais de circuito deliberativo sem conteúdo; itens 2.2 e 2.3 votados em conjunto (ts de votos compartilhados).",
+  "Itens de pauta e sigilo registrados com confiança media."
+ ]
+}
