@@ -27,7 +27,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2019 | workshop | 3 | 3 | 0 |
 | 2019 | diretoria | 17 | 15 | 0 |
 | 2019 | audiencia | 5 | 5 | 0 |
-| 2018 | workshop | 15 | 1 | 0 |
+| 2018 | workshop | 15 | 13 | 0 |
 | 2018 | diretoria | 23 | 21 | 0 |
 | 2018 | audiencia | 5 | 5 | 0 |
 | 2017 | diretoria | 24 | 0 | 0 |
@@ -163,4 +163,4 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-03-08 · 844ª Reunião do Conselho Diretor, de 08/03/2018 (2ª parte) · `sWNpRlbhqMs`
 - 2018-01-18 · 842ª Reunião do Conselho Diretor, 18/01/2018 · `6u4qLAY6SJ4`
 
-Vídeos sem legenda registrados: 13 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 14 (ver `data/sem_legenda.jsonl`).
