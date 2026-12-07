@@ -36,3 +36,13 @@ Abre cada link de `documentos/agencias/provas_mandatos.csv` e confere nome e dat
 ```bash
 cd ~/REGULACAO-GRUPONERY && git add -A && git commit -qm "Mac: salva local" ; git fetch origin && git merge -X theirs --no-edit origin/claude/antt-directors-speeches-analysis-93r9hi && python3 pipeline/dou_resolver_mac.py && python3 pipeline/provas_mandatos.py && python3 pipeline/dou_links_mac.py && git add data/fontes_dou documentos/agencias && git commit -qm "DOU: conferência dos links dos mandatos" ; git fetch origin && git merge -X theirs --no-edit origin/claude/antt-directors-speeches-analysis-93r9hi && git push origin HEAD
 ```
+
+## 5) Concessões (páginas oficiais da ANTT e ANTAQ; sem senha)
+```bash
+cd ~/REGULACAO-GRUPONERY && git add -A && git commit -qm "Mac: salva local" ; git fetch origin && git merge -X theirs --no-edit origin/claude/antt-directors-speeches-analysis-93r9hi && test -f pipeline/concessoes_mac.py && python3 pipeline/concessoes_mac.py && git add data/concessoes && git commit -qm "Concessões: páginas oficiais do Mac" ; git push origin HEAD
+```
+
+## 6) Mandatos: confere no DOU TODOS os que faltam, de uma vez (sem senha; ~126 pessoas, ~5 min)
+```bash
+cd ~/REGULACAO-GRUPONERY && git add -A && git commit -qm "Mac: salva local" ; git fetch origin && git merge -X theirs --no-edit origin/claude/antt-directors-speeches-analysis-93r9hi && caffeinate -i python3 pipeline/mandatos_mac.py && git add data/fontes_dou documentos/agencias && git commit -qm "Mandatos: atos do DOU conferidos no Mac" ; git push origin HEAD
+```
