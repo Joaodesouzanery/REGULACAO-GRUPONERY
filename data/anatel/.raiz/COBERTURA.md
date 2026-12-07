@@ -5,12 +5,12 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
 | sem data | diretoria | 6 | 0 | 0 |
-| 2026 | workshop | 6 | 0 | 0 |
-| 2026 | diretoria | 10 | 9 | 9 |
+| 2026 | workshop | 6 | 6 | 0 |
+| 2026 | diretoria | 10 | 10 | 9 |
 | 2026 | audiencia | 4 | 4 | 0 |
-| 2025 | workshop | 2 | 0 | 0 |
+| 2025 | workshop | 2 | 2 | 0 |
 | 2025 | diretoria | 12 | 11 | 8 |
-| 2024 | workshop | 5 | 0 | 0 |
+| 2024 | workshop | 5 | 3 | 0 |
 | 2024 | diretoria | 11 | 11 | 0 |
 | 2024 | audiencia | 2 | 2 | 0 |
 | 2023 | workshop | 12 | 0 | 0 |
@@ -46,6 +46,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
+- 2026-12-03 · 960ª Reunião do Conselho Diretor, de 03/12/2026 · `6SUZmxE4seM`
 - 2025-04-03 · 942ª Reunião do Conselho Diretor, de 03/04/2025 · `IDqJ1plBSyY`
 - 2025-03-13 · 941ª Reunião do Conselho Diretor, de 13/03/2025 · `zDE0uFmvY8M`
 - 2025-02-13 · 940ª Reunião do Conselho Diretor, de 13/02/2025 · `TAkG2liRPko`
