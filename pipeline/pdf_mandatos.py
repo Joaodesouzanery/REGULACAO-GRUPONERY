@@ -73,25 +73,25 @@ def linha_html(r, cab):
         resp = " · ".join(f'<b class="am">{E(n)}</b>, {E(p)}' for n, p in r["resp"]) or ""
         sub = (f'{E(r["rot"])} {E(r["ex"])}' if r["ex"].startswith("(") else f'{E(r["rot"])} ({E(r["ex"])}{", " + E(r["nota_ex"]) if r["nota_ex"] else ", " + br(r["desde"])})') + (f' · {resp}' if resp else "") + (f' · {E(r["nota"])}' if r["nota"] else "")
         nome = '<span class="am vg">Vaga em aberto</span>'; ini = "—"
-        fim = f'<b>{br(r["fim"])}</b>'; ant = br(r["ant"]); url = r["url"]
+        fim = f'<span class="sl">prev. {br(r["fim"])}</span>' if r["fim"] else "—"; ant = br(r["ant"]); url = r["url"]
         return [f'{nome}<div class="sb">{sub}</div>', ini, fim, ant, a_dou(url)]
     nome = f'<span class="nm">{E(r["nome"])}</span>'
     sub = E(r["cargo"]) + (f' · {E(r["nota"])}' if r["nota"] else "")
     fim = f'<b{" class=am" if r["venc"] else ""}>{br(r["fim"])}</b>'
     return [f'{nome}<div class="sb">{sub}</div>', br(r["ini"]), fim, br(r["ant"]) if r["ant"] else "—", a_dou(r["url"])]
 
-CSS_EXTRA = f"""<style>.tt td{{vertical-align:middle;padding:11px 8px}}.tt .nm{{font-size:12.5pt;color:{d.TINTA}}}.tt .sb{{font-size:9.2pt;color:{d.CINZA};margin-top:1px;line-height:1.3}}.am{{color:{AMBAR}}}.vg{{font-size:12.5pt}}
+CSS_EXTRA = f"""<style>.tt td{{vertical-align:middle;padding:14px 8px}}.tt .nm{{font-size:12.5pt;color:{d.TINTA}}}.tt .sb{{font-size:9.2pt;color:{d.CINZA};margin-top:1px;line-height:1.3}}.am{{color:{AMBAR}}}.vg{{font-size:12.5pt}}
 a.dou{{color:{d.AZUL2};text-decoration:none;font-weight:600;font-size:9.5pt}}.sl{{color:{d.CINZA};font-size:8.6pt}}.cnt{{display:flex;justify-content:flex-end;gap:.12in;align-items:baseline;margin:-.28in 0 .12in}}.cnt b{{font-size:22pt;color:{d.AZUL}}}.cnt span{{font-size:9pt;color:{d.CINZA}}}
 .tt td:nth-child(n+2),.tt th:nth-child(n+2){{white-space:nowrap}}.crn{{display:grid;gap:.25in}}.crn h4{{margin:0 0 .06in;font-size:12pt;color:{d.AZUL};border-bottom:1px solid {d.TINTA};padding-bottom:3px;display:flex;justify-content:space-between}}.crn h4 small{{color:{d.CINZA};font-size:9pt;font-weight:400}}
-.crl{{display:flex;justify-content:space-between;gap:.1in;font-size:10pt;padding:3px 0;border-bottom:1px solid {d.FIO}}}.crl i{{font-style:normal;color:{d.AZUL2};font-size:9pt;font-weight:600}}.crl b{{font-weight:600;margin-right:.1in}}.crl.pas{{color:{d.CINZA}}}</style>"""
+.crl{{display:flex;justify-content:space-between;gap:.1in;font-size:11.5pt;padding:7px 0;border-bottom:1px solid {d.FIO}}}.crl i{{font-style:normal;color:{d.AZUL2};font-size:9pt;font-weight:600}}.crl b{{font-weight:600;margin-right:.1in}}.crl.pas{{color:{d.CINZA}}}</style>"""
 
 def pg_agencia(ag):
     A, rows, tit, vag = linhas_agencia(ag)
     n_t = len(tit); n_v = len(vag); n_vc = sum(1 for r in tit if r["venc"])
     cab = (A.get("cab") or "Diretor(a) · Cargo").upper()
-    corpo = f'<div class="cnt"><b>{n_t} + {n_v}</b><span>titulares{f" ({n_vc} com mandato legal encerrado, a confirmar)" if n_vc else ""} · {n_v} vaga{"s" if n_v != 1 else ""} em aberto</span></div>'
-    corpo += d.tabela([cab.title(), "Início", "Fim", "Fim ant.", "Ato"], [linha_html(r, cab) for r in rows], ["52%", "11%", "11%", "11%", "9%"])
-    return d.tecnica(A["setor"].title().replace(" E ", " e ").replace(", Gás E ", ", Gás e "), f'{A["nome"]} · {A["completo"]}', CSS_EXTRA + corpo, ag, rodape=E(A["rodape"]))
+    corpo = f'<div class="cnt"><b>{n_t} + {n_v}</b><span>{n_t} titulares{f" ({n_vc} com mandato legal encerrado, a confirmar)" if n_vc else ""} + {n_v} vaga{"s" if n_v != 1 else ""} em aberto</span></div>'
+    corpo += d.tabela([cab.title().replace("(A)", "(a)"), "Início", "Fim", "Fim ant. / saída", "Ato"], [linha_html(r, cab) for r in rows], ["52%", "11%", "11%", "11%", "9%"])
+    return d.tecnica(A["setor"].title().replace(" E ", " e ").replace(", Gás E ", ", Gás e ").replace(" De ", " de "), f'{A["nome"]} · {A["completo"]}', CSS_EXTRA + corpo, ag, rodape=E(A["rodape"]))
 
 def termos():
     out = []
@@ -128,19 +128,19 @@ def pg_vacancia():
     mx = max(p[1]["dias"] for p in por)
     linhas = "".join(f'<div class="vr"><b>{ag}</b><div class="vb"><i style="width:{100 * v["dias"] / mx:.0f}%"></i></div><em>{v["dias"]} d</em><small>{E("titular da DIGES" if v["nome_ex"][0] == "(" else "ex-" + v["nome_ex"])} · desde {br(v["desde"])}{f" · {k} assentos" if k > 1 else ""}</small></div>' for ag, v, k, _ in por)
     barras = f'<style>.vr{{display:grid;grid-template-columns:.8in 1fr .6in;column-gap:.12in;align-items:center;padding:3px 0;border-bottom:1px solid {d.FIO}}}.vr b{{font-size:10.5pt;color:{d.AZUL}}}.vr .vb{{height:9px;background:#E6EDF0;border-radius:5px}}.vr .vb i{{display:block;height:9px;background:{d.AZUL2};border-radius:5px}}.vr em{{font-style:normal;font-weight:600;text-align:right;font-size:10.5pt}}.vr small{{grid-column:2/4;font-size:8.4pt;color:{d.CINZA}}}</style><div style="margin-top:.14in;display:grid;grid-template-columns:1fr 1fr;column-gap:.35in">{linhas}</div>'
-    return d.tecnica("Tempo de vacância", "A demora para nomear o titular definitivo", CSS_EXTRA + kp + barras, "Agências federais", rodape=f"Dias corridos, da saída do titular (ou do fim do mandato) até {br(HOJE.isoformat())}. A média por assento considera as {n} vagas; a média por agência considera só a vaga mais antiga de cada uma (barras). Vaga com substituto designado não é vaga preenchida.")
+    return d.tecnica("Tempo de vacância", "A demora para nomear o titular definitivo", CSS_EXTRA + kp + barras, "Agências federais", rodape=f"Dias corridos, da saída do titular (ou do fim do mandato) até {br(HOJE.isoformat())}. A média por assento considera as {n} vagas; a média por agência considera só a vaga mais antiga de cada uma (barras). A vaga com substituto designado continua em aberto.")
 
 def pg_notas(tot_v, tot_t, venc):
     itens = [
         ("Fontes", "Decretos de nomeação e portarias no Diário Oficial da União (in.gov.br), indicações aprovadas pelo Senado e páginas oficiais das agências. A estrutura de assentos e vagas segue o quadro de 10/11/2026 da IRIS e foi atualizada até a data deste documento."),
-        ("Links do DOU", "Cada linha leva ao ato no in.gov.br (quadro IRIS de 10/11/2026 e base do projeto). A abertura de cada página ainda será testada em lote, com nome e data do ato na página; até lá, o link vale como indicação do ato. Linha sem link aparece como «sem link», nunca inventado."),
-        ("Mandatos vencidos", f"{venc} mandatos completaram o prazo legal e a base não registra ato de saída ou recondução: aparecem como «a confirmar». Não é afirmação de que o diretor saiu."),
-        ("Substitutos", "Substituto ou interino exerce o cargo por designação e não é titular; a linha continua como «Vaga em aberto». Substituto da base sem ato de fim recente fica citado no rodapé da agência, como exercício a confirmar."),
-        ("Fora do documento", "ARTESP (agência estadual, Diário Oficial do Estado de São Paulo): sem ato conferido neste quadro. ANCINE: só mandatos, sem reuniões analisadas."),
-        ("Fim anterior", "Coluna «Fim ant.»: fim do mandato anterior da mesma cadeira (fim atual menos o prazo legal: 5 anos; ANM e ANPD, 4 anos). Cadeiras novas da ANTAQ (Lei 14.465/2022) não têm fim anterior."),
+        ("Links do DOU", "Cada linha leva ao ato no in.gov.br (quadro IRIS de 10/11/2026 e base do projeto). A abertura de cada link ainda será testada em lote, conferindo-se o nome e a data do ato na página aberta; até lá, o link vale como indicação do ato. Linha sem link aparece como «sem link»; o link nunca é inventado."),
+        ("Mandatos vencidos", f"{venc} mandatos completaram o prazo legal e a base não registra ato de saída ou recondução: aparecem como «a confirmar». Isso não significa que os diretores saíram."),
+        ("Substitutos", "Substituto ou interino exerce o cargo por designação e não é titular; a linha continua como «Vaga em aberto». Substituto que consta na base sem ato de fim recente é citado no rodapé da agência, como exercício a confirmar."),
+        ("Limites", "ARTESP (agência estadual; Diário Oficial do Estado de São Paulo): sem ato conferido neste quadro. ANCINE: consta apenas com mandatos; não há reuniões analisadas."),
+        ("Fim e fim anterior", "Titular: «Fim ant.» é o fim do mandato anterior da cadeira (fim atual menos o prazo legal: 5 anos; ANM e ANPD, 4 anos). Vaga: «prev.» é o fim do próximo mandato, se a nomeação seguir a data-base, e a coluna seguinte traz a saída do ex-titular. Cadeiras novas da ANTAQ (Lei 14.465/2022) não têm fim anterior."),
     ]
     corpo = "".join(d.conceito(f"{k + 1:02d}", t, "", texto=E(x)) for k, (t, x) in enumerate(itens))
-    return d.tecnica("Cobertura e limites", "Como ler este quadro", d.grade(*[d.conceito(f"{k + 1:02d}", t, "", texto=E(x)) for k, (t, x) in enumerate(itens)], cols=2), "Agências federais", rodape="")
+    return d.tecnica("Cobertura e limites", "Como ler este quadro", d.grade(*[d.conceito(f"{k + 1:02d}", t, "", texto=E(x)) for k, (t, x) in enumerate(itens)], cols=2), "Agências federais", rodape="Posição em 7 de dezembro de 2026. Mandatos e vacâncias mudam por ato do Executivo e do Senado.")
 
 def main():
     todas = {ag: linhas_agencia(ag) for ag in ORDEM}
