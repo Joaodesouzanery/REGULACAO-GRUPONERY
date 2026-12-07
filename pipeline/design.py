@@ -93,6 +93,9 @@ def kit(setor):
 
 
 MARCA = os.environ.get("MARCA_PARCEIRO", "circle")  # parceiro na capa/cabeçalho: "iris", "circle" ou "nery" (só Grupo Nery). Perguntar ao usuário antes de cada documento.
+def parceiros():
+    """Lista de parceiros na marca: 'iris+circle' -> ['iris','circle']; 'nery' -> []."""
+    return [m for m in MARCA.split("+") if m in ("iris", "circle")]
 MARCAS = {"iris_b": "docs/marca/iris/logo_iris_branco.png", "iris_p": "docs/marca/iris/logo_iris_azul.png", "circle_b": "docs/marca/circle/logo_circle_branco.png", "circle_p": "docs/marca/circle/logo_circle_preto.png",
           "nery_b": "docs/marca/grupo_nery/logo_branco.png", "nery_a": "docs/marca/grupo_nery/logo_azul.png", "simbolo": "docs/marca/grupo_nery/simbolo_lilas.png"}
 _cache = {}
@@ -103,7 +106,8 @@ def img(k):
 
 def _topo():
     if MARCA == "nery": return f'<img src="{img("nery_b")}" class="lgn" style="height:.32in">'
-    return f'<img src="{img(MARCA + "_b")}" class="lgc {MARCA}"><span class="sep"></span><span class="parc">em parceria com</span><img src="{img("nery_b")}" class="lgn">'
+    ps = "<span class=\"sep\"></span>".join(f'<img src="{img(m + "_b")}" class="lgc {m}">' for m in parceiros())
+    return f'{ps}<span class="sep"></span><span class="parc">em parceria com</span><img src="{img("nery_b")}" class="lgn">'
 
 
 # ---------------- páginas ----------------
@@ -163,8 +167,8 @@ def divisor(n, titulo, texto, foto, foco="50% 50%"):
 
 
 def tecnica(secao, titulo, corpo, ag, rodape="", logo_cliente=None):
-    marca = f'<img src="{b64(logo_par(logo_cliente)[1])}" class="hcli">' if logo_cliente else (f'<img src="{img(MARCA + "_p")}" class="hcp {MARCA}"><img src="{img("nery_a")}" class="hn">' if MARCA != "nery" else f'<img src="{img("nery_a")}" class="hn">')
-    pe = f'<div class="tpe">{f'<img src="{img(MARCA + "_p")}" class="pc">' if MARCA != "nery" else ""}<span>em parceria com</span><img src="{img("nery_a")}" class="pn"></div>' if logo_cliente else ""
+    marca = f'<img src="{b64(logo_par(logo_cliente)[1])}" class="hcli">' if logo_cliente else (''.join(f'<img src="{img(m + "_p")}" class="hcp {m}">' for m in parceiros()) + f'<img src="{img("nery_a")}" class="hn">' if MARCA != "nery" else f'<img src="{img("nery_a")}" class="hn">')
+    pe = f'<div class="tpe">{"".join(f'<img src="{img(m + "_p")}" class="pc">' for m in parceiros())}<span>em parceria com</span><img src="{img("nery_a")}" class="pn"></div>' if logo_cliente else ""
     return f'''<section class="pg tec">{pe}<header><span class="hs">{E(NOME_AG.get(ag, ag.upper()))} · {E(secao)}</span><span class="hsp"></span>{marca}</header>
 <h2 class="th">{f'<span class="tnum">{E(secao.split(" ")[0])}</span>' if re.match(r"\d", secao) else ""}{E(titulo)}</h2><div class="tb">{corpo}</div>{f'<div class="trod">{rodape}</div>' if rodape else ''}</section>'''
 
