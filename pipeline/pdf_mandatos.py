@@ -57,7 +57,8 @@ def linhas_agencia(ag):
             venc = bool(fim) and fim < HOJE.isoformat()
             ant = None if s.get("ant") is False else mais(fim, -anos)
             url = link_iris(ag, s["chave"].split()[-1], m["diretor"].split()[-1]) or link_base(m)
-            tit.append(dict(tipo="titular", nome=m.get("nome_completo") or m["diretor"], cargo=s["cargo"], nota=s.get("nota", ""), ini=ini, fim=fim, ant=ant, url=url, venc=venc))
+            nota_t = s.get("nota", "") if m.get("ato_dou") else (s.get("nota", "") + (" · " if s.get("nota") else "") + "ato do DOU a conferir")
+            tit.append(dict(tipo="titular", nome=m.get("nome_completo") or m["diretor"], cargo=s["cargo"], nota=nota_t, ini=ini, fim=fim, ant=ant, url=url, venc=venc))
             out.append(tit[-1])
         else:
             fim = None if s.get("sem_fim") else mais(s["fim_ant"], anos)

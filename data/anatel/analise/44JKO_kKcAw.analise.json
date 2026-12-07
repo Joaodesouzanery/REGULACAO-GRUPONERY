@@ -1,0 +1,93 @@
+{
+  "meta": {"video_id": "44JKO_kKcAw", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "895", "data": "2021-02-04", "formato": "videoconferência",
+    "presidente_da_sessao": "Leonardo Euler (Presidente do Conselho Diretor)",
+    "diretores_presentes": ["Leonardo Euler", "Emmanoel Campelo", "Moisés Moreira", "Baigorri"],
+    "ausentes": ["Vicente Aquino"],
+    "observacoes": ["Vicente Aquino ausente por motivo justificado: seus processos (itens 43 a 53) retirados de pauta nos termos regimentais.", "Aprovação da ata da 894 (17/12/2020) sem objeções.", "Bloco de itens aprovados por unanimidade sem debate; três itens destacados e debatidos (29, 11, 37) mais o pedido de vista 2.", "A legenda e o presidente falam em 24 de fevereiro de 2021; a data do título (04/02/2021) foi mantida; a próxima reunião foi anunciada para 25/02."]
+  },
+  "itens": [
+    {
+      "id": "bloco", "ts": "0:05:10",
+      "processo": "(vários)", "interessado": "diversos (inclui conversão de multa da Claro por metas de qualidade do SMP, destacada por Moisés Moreira)",
+      "assunto": "Itens aprovados em bloco por unanimidade (relatorias de Campelo, Moreira e Baigorri: itens 1, 10, 12, 18, 19, 28, 30, 33, 34, 36, 39, 42) e retirada de pauta dos processos de Vicente Aquino (43 a 53) e dos pedidos de vista; prorrogação por 20 dias do prazo do pedido de vista 1 do Presidente",
+      "tema": ["fiscalização e sanções", "conversão de multa em obrigação de fazer", "SMP / qualidade", "institucional"],
+      "relator": "vários", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Moisés Moreira destacou a conversão da multa de cerca de R$ 7,48 milhões da Claro por descumprimento de metas de qualidade do SMP em obrigação de fazer: estações radiobase 4G em dez localidades de baixa atratividade, manutenção por no mínimo três anos.",
+      "votos": [
+        {"diretor": "Leonardo Euler", "voto": "aprova o bloco", "ts": "0:06:40", "confianca": "media"},
+        {"diretor": "Emmanoel Campelo", "voto": "aprova o bloco", "ts": "0:06:40", "confianca": "media"},
+        {"diretor": "Moisés Moreira", "voto": "aprova o bloco; comenta a conversão de multa da Claro como reparação mais direta ao usuário", "ts": "0:05:30", "justificativa": "conversão de multa em obrigação de fazer proporciona reparação mais direta ao usuário, melhorando o SMP onde as ERBs forem instaladas", "confianca": "media"},
+        {"diretor": "Baigorri", "voto": "aprova o bloco", "ts": "0:06:40", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "29", "ts": "0:07:44",
+      "processo": "53500.028960/2012 (apensado ao 53500.023220/2012)", "interessado": "Falkland Tecnologia em Telecomunicações S.A. (Hypercorp/IPCorp) e Telemar Norte Leste S.A. (Oi); sustentação oral do advogado da Oi",
+      "assunto": "Recurso da Falkland contra o Despacho Decisório 93/2016 (SCP), que considerou tráfego artificial as chamadas da rede Oi para códigos de acesso da recorrente acima de 30 minutos e indevida a remuneração de rede correspondente; devolução de valores à Oi",
+      "tema": ["interconexão / remuneração de rede", "tráfego artificial / fraude", "recursos administrativos", "fiscalização e sanções", "sustentação oral"],
+      "relator": "Moisés Moreira", "resultado": "aprovado por unanimidade: conhece e nega provimento ao recurso",
+      "resumo_voto": "Recurso conhecido e improvido; mantido o despacho decisório 93/2016; determinada comunicação à Procuradoria Federal Especializada em razão de mandado de segurança. Ordem de pauta invertida por causa da sustentação oral do Dr. Bruno Cavalcante (Oi, 15 min), que pediu o não provimento e a ratificação da devolução de valores e do PADO contra a Falkland.",
+      "votos": [
+        {"diretor": "Moisés Moreira", "voto": "relator, conhece e nega provimento", "ts": "0:31:07", "justificativa": "sem violação ao contraditório e ampla defesa; princípio da verdade material permite documentos novos; tráfego artificial é conduta vedada (art. 29 do RGI e art. 152 da LGT), gera sobrecarga e desequilíbrio competitivo, e a remuneração de rede decorrente é indevida", "tom": "técnico", "confianca": "alta"},
+        {"diretor": "Emmanoel Campelo", "voto": "acompanha o relator", "ts": "0:41:00", "confianca": "baixa"},
+        {"diretor": "Baigorri", "voto": "acompanha o relator", "ts": "0:41:10", "confianca": "baixa"},
+        {"diretor": "Leonardo Euler", "voto": "acompanha o relator", "ts": "0:42:31", "justificativa": "análise detida, convalida e robustece os argumentos da área técnica sobre geração de tráfego artificial, prática a ser coibida pela agência", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "11", "ts": "0:43:29",
+      "processo": "53500.056574/2017", "interessado": "Agência (agenda regulatória 2019/2020, item 1); concessionárias do STFC",
+      "assunto": "Regulamento de adaptação das concessões do STFC para autorizações do mesmo serviço e minuta de termo único de autorização (Lei 13.879/2019 e Decreto 10.402/2020)",
+      "tema": ["regulação normativa (resolução, consulta pública)", "STFC / adaptação de concessões", "outorga e autorização", "investimentos em banda larga e cobertura 4G", "garantias"],
+      "relator": "Emmanoel Campelo", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova regulamento e termo de autorização; manutenção do STFC (ou SMP alternativamente) em áreas sem competição adequada; compromissos de investimento prioritariamente em backhaul de fibra óptica e cobertura 4G em rodovias e localidades sem atendimento, em municípios categorias 2, 3 e 4, 50% nas regiões Norte, Nordeste e Centro-Oeste; garantias para manutenção e capex; pedido de adaptação em até 120 dias da aprovação da metodologia de cálculo do saldo (tratada em processo separado); comissão com 60 dias prorrogáveis; determina à SPR avaliar revisão do RASA.",
+      "votos": [
+        {"diretor": "Emmanoel Campelo", "voto": "relator, aprova o regulamento", "ts": "0:43:50", "justificativa": "queda de interesse pelo STFC; cinco consultas públicas; lei e decreto exigem definição de áreas sem competição adequada, compromissos de investimento e garantias; priorizar redução de desigualdades regionais", "tom": "didático", "confianca": "alta"},
+        {"diretor": "Moisés Moreira", "voto": "acompanha o relator integralmente", "ts": "1:02:41", "justificativa": "novo marco nas telecomunicações: abandona a política de expansão da telefonia fixa em prol de móvel e internet; saldo da adaptação aplicado em políticas públicas de expansão da internet", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "acompanha o relator integralmente", "ts": "1:05:30", "justificativa": "elogia a colaboração entre gabinetes e área técnica", "confianca": "alta"},
+        {"diretor": "Leonardo Euler", "voto": "acompanha o relator (faz suas as palavras de Moisés Moreira)", "ts": "1:06:38", "justificativa": "oportunidade para reduzir riscos e incertezas regulatórias, privilegiar interesse público e melhorar a infraestrutura de banda larga em áreas desassistidas; metodologia de cálculo com consultoria contratada", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "PV2", "ts": "1:09:40",
+      "processo": "53500.0232?/2010 (número ilegível na legenda)", "interessado": "Algar Telecom S.A. (antiga CTBC)",
+      "assunto": "Voto-vista (Campelo) em recurso contra o Despacho 2728/2013 (SPV) que aplicou multa por descumprimento do RST, do RGI e do RSTFC (interrupções do serviço); vista concedida na reunião 852",
+      "tema": ["fiscalização e sanções", "multa", "metodologia de dosimetria (Portaria 791/2014)", "interrupções do serviço", "recursos administrativos"],
+      "relator": "Leonardo Euler", "resultado": "aprovado por unanimidade: nega provimento ao recurso e reforma de ofício a multa, com os acréscimos do voto-vista",
+      "resumo_voto": "Voto-vista de Campelo diverge parcialmente apenas quanto à metodologia: aplicar a metodologia de direitos dos usuários e de obrigações gerais da Portaria 791/2014, hoje consolidada em julgados do colegiado; corrige erro material de capitulação (art. 44 §2º para art. 45 §2º da Res. 73/1998); multa reduzida de cerca de R$ 12,15 milhões para cerca de R$ 1,09 milhão (valores pela legenda, incertos) e conversão em advertência das infrações leves sem reincidência específica. Relator acolhe a divergência parcial.",
+      "votos": [
+        {"diretor": "Emmanoel Campelo", "voto": "voto-vista: diverge parcialmente do relator na metodologia da multa", "ts": "1:10:00", "justificativa": "entendimento do colegiado se consolidou após o pedido de vista; razoabilidade e proporcionalidade; possibilidade de converter multa em advertência para infrações leves sem reincidência específica", "confianca": "alta"},
+        {"diretor": "Leonardo Euler", "voto": "relator, acolhe a divergência parcial de Campelo", "ts": "1:18:56", "justificativa": "divergência acertada e consonante com os precedentes do colegiado", "confianca": "alta"},
+        {"diretor": "Moisés Moreira", "voto": "acompanha o relator com os acréscimos do voto-vista", "ts": "1:19:33", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "acompanha o relator com os acréscimos do voto-vista", "ts": "1:19:41", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "37", "ts": "1:20:23",
+      "processo": "53500.026721/2020", "interessado": "Boaventura Empresa de Serviço de Acesso Condicionado Ltda.",
+      "assunto": "Pedido de prorrogação (ou manutenção) de outorgas de uso de radiofrequência associadas ao serviço especial de TV por assinatura (TVA) adaptado para SeAC (Porto Alegre, São Paulo, Rio de Janeiro e Curitiba), com alegação de pandemia de covid-19",
+      "tema": ["outorga e radiofrequência", "SeAC / TV por assinatura", "prorrogação", "extinção por decurso de prazo"],
+      "relator": "Baigorri", "resultado": "pedido de vista do Presidente (Leonardo Euler); sem conclusão",
+      "resumo_voto": "Relator propõe negar a prorrogação extraordinária: prazo de solicitação não respeitado, outorgas já extintas antes do pedido (extinção em 2018, anterior à pandemia), parecer da PFE contrário a prorrogar as não adaptadas, sem excepcionalidade nem interesse público (outros prestadores na área); extinção por decurso de prazo e instauração de processo de cassação das outorgas do SeAC. Moreira e Campelo acompanham; o Presidente pede vista para refletir sobre a motivação.",
+      "votos": [
+        {"diretor": "Baigorri", "voto": "relator, nega a prorrogação", "ts": "1:20:41", "justificativa": "pedido apresentado após a extinção das outorgas; sem excepcionalidade pela pandemia; sem prejuízo ao interesse público", "confianca": "alta"},
+        {"diretor": "Moisés Moreira", "voto": "acompanha o relator integralmente", "ts": "1:25:11", "confianca": "alta"},
+        {"diretor": "Emmanoel Campelo", "voto": "acompanha o relator integralmente", "ts": "1:25:17", "confianca": "alta"},
+        {"diretor": "Leonardo Euler", "voto": "pede vista", "ts": "1:25:35", "justificativa": "quer refletir mais detidamente sobre a motivação; pretende trazer na reunião seguinte, com outros pedidos de vista", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "43 a 53", "assunto": "processos de relatoria de Vicente Aquino, retirados de pauta por ausência justificada do conselheiro", "motivo": "ausência justificada (regimental)"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros; número do processo do pedido de vista 2 (Algar) ilegível; processos 29 e 11 reconstruídos da fala e podem ter dígitos errados; valores de multa são aproximados.",
+    "Presidente Leonardo Euler nomeado pela secretária e por quem faz a sustentação oral; votos de seguidores têm ts aproximado e confiança media/baixa.",
+    "No item 29, as adesões de Campelo e Baigorri ao relator são inferidas da fala do Presidente (cita os dois como já acompanhando) e a legenda está truncada.",
+    "Item 'bloco' agrupa dezenas de itens aprovados sem debate e sem identificação individual; votos individuais genéricos.",
+    "A data da reunião consta como 24 de fevereiro na fala de abertura; adotada a data do título (04/02/2021).",
+    "Nome do conselheiro Baigorri conforme lista do config (Carlos Baigorri)."
+  ]
+}
