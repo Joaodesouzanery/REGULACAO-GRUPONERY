@@ -1,0 +1,99 @@
+{
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop Novo Modelo de Qualidade dos Serviços de Telecomunicações no Brasil",
+  "data": "2018-03-23",
+  "local": "Brasília/DF (inferido)",
+  "objeto": "Proposta de novo regulamento de qualidade dos serviços de telecomunicações, em consulta pública até 8 de abril de 2018",
+  "processo": null,
+  "tema": [
+   "qualidade dos serviços",
+   "regulamentos (consulta/audiência pública)",
+   "direitos do consumidor",
+   "compartilhamento de infraestrutura"
+  ],
+  "presidiu": "Presidente da Anatel (abertura, inferido); Nilo Pasquali conduz o restante (superintendente de planejamento e regulamentação)",
+  "diretores_presentes": [
+   "Juarez Quadros"
+  ],
+  "participantes_externos": [
+   "Ericsson",
+   "Huawei",
+   "Idec",
+   "Telecom",
+   "Superintendência de Planejamento e Regulamentação (Anatel)"
+  ],
+  "resumo": "Workshop sobre o regulamento de qualidade em consulta pública (prazo estendido até 8/4, 120 dias). O presidente da Anatel abre falando de qualidade como disponibilidade, diversidade, preço e atendimento. Depois, painéis com técnicos, entidades e empresas discutem indicadores de continuidade, pequenos provedores e pesquisa de satisfação.",
+  "posicoes": [
+   {
+    "quem": "Idec",
+    "posicao": "papel da sociedade civil no modelo tripartite de colaboração",
+    "ts": "2:44:48"
+   },
+   {
+    "quem": "Prestador (ranking de cidades)",
+    "posicao": "disputa entre cidades pelo ranking de banda larga estimula melhoria; defende compartilhamento de infraestrutura",
+    "ts": "3:45:48"
+   },
+   {
+    "quem": "Superintendente adjunto (Anatel)",
+    "posicao": "indicadores de continuidade priorizados; sem multa para atendimento telefônico/reclamação",
+    "ts": "3:49:41"
+   }
+  ],
+  "encaminhamentos": [
+   "Consulta pública sobre qualidade vai até 8 de abril",
+   "Retomada da programação às 14h20"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Juarez Quadros",
+   "ts": "0:00:53",
+   "tema": [
+    "qualidade dos serviços",
+    "regulamentos (consulta/audiência pública)"
+   ],
+   "tipo": "abertura",
+   "resumo": "Abre o workshop, informa a extensão do prazo da consulta pública do regulamento de qualidade e destaca sua importância para o setor.",
+   "trecho": "o regulamento de qualidade está em consulta pública é termina o prazo agora no próximo dia 8 de abril mesmo foi um prazo estendido",
+   "confianca": "media"
+  },
+  {
+   "diretor": "Juarez Quadros",
+   "ts": "0:05:58",
+   "tema": [
+    "qualidade dos serviços",
+    "direitos do consumidor",
+    "preço"
+   ],
+   "tipo": "outro",
+   "resumo": "Diz que preço e tributos também fazem parte da qualidade percebida pelo consumidor, citando conversa com embaixador sobre o preço alto.",
+   "trecho": "então preço também faz parte da qualidade os tributos e de noel seja porque ele entra como sendo o preço para o consumidor final",
+   "confianca": "media"
+  },
+  {
+   "diretor": "Juarez Quadros",
+   "ts": "0:13:41",
+   "tema": [
+    "regulamentos (consulta/audiência pública)"
+   ],
+   "tipo": "encerramento",
+   "resumo": "Encerra sua participação convidando as contribuições ao regulamento e passa a condução a Nilo.",
+   "trecho": "eu passo então ao nilo pra conduzir aqui a sessão e já isso agradeço a presença dos senhores",
+   "confianca": "media"
+  }
+ ],
+ "limites_da_analise": [
+  "Falante da abertura inferido: a legenda não o nomeia; a fala sobre «a mulher do presidente da anatel» (aos 0:10:36) indica ser o presidente, que em 2018 era Juarez Quadros",
+  "Nilo Pasquali conduz como superintendente, não registrado como diretor",
+  "Janelas cobertas: abertura, 0:53, 2:44 e 3:45; painéis não analisados",
+  "Minuto das falas 2 e 3 aproximado"
+ ],
+ "meta": {
+  "video_id": "nyVZAkTEH8c",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ }
+}

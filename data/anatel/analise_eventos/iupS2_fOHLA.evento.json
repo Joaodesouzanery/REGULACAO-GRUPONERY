@@ -1,0 +1,85 @@
+{
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop Banda Larga via Satélite: Oportunidades e Desafios",
+  "data": "2018-10-04",
+  "local": "Brasília/DF (Anatel, transmitido no YouTube)",
+  "objeto": "Banda larga via satélite (banda Ka), custo do Fistel/TFF sobre estações terminais (VSAT) e políticas públicas de conectividade",
+  "processo": null,
+  "tema": [
+   "satélites",
+   "banda larga via satélite",
+   "Fistel e taxas de fiscalização",
+   "conectividade rural e remota",
+   "pequenos provedores / PGMC"
+  ],
+  "presidiu": "Conselheiro Leonardo Euler (inferido: organizador e quem faz a abertura inicial); abertura oficial passada ao presidente Juarez Quadros",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Juarez Quadros",
+   "Emmanoel Campelo"
+  ],
+  "participantes_externos": [
+   "MCTIC (Artur Coimbra, diretor do departamento de banda larga)",
+   "Samuel Possebon (moderador, imprensa)",
+   "Superintendente de planejamento regulatório da Anatel (Nilo Pasquali, inferido)",
+   "Abrasat",
+   "Telecom regulador de Portugal (Sandro Mendonça, ICP-Anacom)",
+   "operadores de satélite (SAT)"
+  ],
+  "resumo": "Workshop sobre banda larga por satélite. O conselheiro que abre o evento defende a tecnologia satelital para áreas remotas e periferias, cita a destinação de 500 MHz na banda Ka (28 GHz) sob sua relatoria e propõe reduzir o Fistel sobre terminais VSAT (R$ 201 de instalação), com estudo econométrico publicado pelo Ipea e projetos de lei. Exibe-se vídeo sobre exclusão digital. Debatedores do MCTIC e da Anatel apresentam políticas públicas. No encerramento, outro conselheiro elogia a iniciativa e fala do PGMC e dos pequenos provedores.",
+  "posicoes": [
+   {
+    "quem": "Conselheiro (abertura, provável Leonardo Euler)",
+    "posicao": "Fistel sobre terminais satelitais onera a banda larga via satélite; redução ao patamar do SMP elevaria a arrecadação",
+    "ts": "0:08:31"
+   },
+   {
+    "quem": "Conselheiro (encerramento, não identificado)",
+    "posicao": "Anatel deve ouvir o setor antes de regular; pequenos provedores até 5% do mercado exigem adaptar regulamentos",
+    "ts": "2:32:47"
+   }
+  ],
+  "encaminhamentos": [
+   "Projetos de lei sobre Fistel de terminais satelitais já enviados ao Ministério",
+   "Debate com o setor sobre PGMC/regulamentos para pequenos provedores",
+   "Solução para o edital da faixa de 450 MHz citada como desafio do Conselho Diretor"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Leonardo Euler",
+   "ts": "0:05:26",
+   "tema": [
+    "banda larga via satélite",
+    "banda Ka"
+   ],
+   "tipo": "abertura",
+   "resumo": "Diz ter relatado a destinação de 500 MHz em 28 GHz para serviços satelitais e que o estudo mostra o satélite como solução inclusive nas periferias urbanas.",
+   "trecho": "a relatoria da matéria ainda no ano passado que destinou 500 mais 500 megahertz para o serviço fique satelitais em 28 ghz na banda ka",
+   "confianca": "media"
+  },
+  {
+   "diretor": "Leonardo Euler",
+   "ts": "0:08:31",
+   "tema": [
+    "Fistel e taxas de fiscalização"
+   ],
+   "tipo": "crítica",
+   "resumo": "Aponta o valor do Fistel sobre terminais satelitais como limite à expansão e relata estudo próprio e projetos de lei para reduzi-lo.",
+   "trecho": "um aspecto importante e que limita a expansão da banda larga satelital é o valor do fistel aplicado às chamadas de sites",
+   "confianca": "media"
+  }
+ ],
+ "limites_da_analise": [
+  "A legenda não identifica falantes; a abertura foi atribuída a Leonardo Euler por inferência (em 2:32:47 outro conselheiro o elogia como organizador), confiança média.",
+  "Há falas de dois outros conselheiros não identificados (0:39:32, sobre o edital de 450 MHz, e 2:31:13 a 2:35:52, encerramento, sobre PGMC e pequenos provedores) que não foram registradas como falas de diretor para não atribuir nome sem base.",
+  "Análise cobre só janelas do resumo (abertura, menções, encerramento), não as 2h36 inteiras."
+ ],
+ "meta": {
+  "video_id": "iupS2_fOHLA",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "video_id": "zBVQCPt4VrU",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop Módulos para o SEI - Correios",
+  "data": "2018-11-30",
+  "local": "Brasília/DF (presencial; participantes de outros estados)",
+  "objeto": "Módulo Correios do SEI: expedição de documentos, integração com SIGEP/PLP, parametrização por unidade",
+  "processo": null,
+  "tema": [
+   "inovação / sistemas",
+   "módulos do SEI",
+   "expedição de documentos"
+  ],
+  "presidiu": "Rodrigo Viegas (assessor da Anatel e gerente de projeto dos módulos do SEI)",
+  "diretores_presentes": [],
+  "participantes_externos": [
+   "servidores de outros órgãos usuários do SEI (perguntas do público)",
+   "Correios (citado)"
+  ],
+  "resumo": "Rodrigo Viegas apresenta o módulo Correios do SEI, que automatiza e centraliza a expedição de documentos, hoje manual (picos de 4 mil objetos por dia, cerca de 30 terceirizados). Mostra integração com o SIGEP, restrição de serviços por unidade e justificativa para impressão colorida ou mídia. Discute-se a integração com e-Carta e prazos de produção. Evento técnico sem fala de diretor.",
+  "posicoes": [
+   {
+    "quem": "Rodrigo Viegas (Anatel)",
+    "posicao": "Centralização e módulo reduziram custos; intimação eletrônica já cortou cerca de 20% dos contratos de correios",
+    "ts": "0:09:22"
+   },
+   {
+    "quem": "Equipe do módulo",
+    "posicao": "Integração com e-Carta fica fora da versão 1.0; produção prevista para dezembro",
+    "ts": "1:43:46"
+   }
+  ],
+  "encaminhamentos": [
+   "Produção até dezembro (2018); release para comunidade cerca de março; integração e-Carta até meados/setembro de 2019"
+  ]
+ },
+ "falas_diretores": [],
+ "limites_da_analise": [
+  "Nenhum diretor falou nas janelas analisadas; menção a gabinetes de diretores é só exemplo de parametrização.",
+  "Análise cobre só janelas do resumo.",
+  "Legenda automática com erros."
+ ]
+}

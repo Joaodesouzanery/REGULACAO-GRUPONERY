@@ -28,3 +28,9 @@ Script do workflow: `docs/lotes/analise-lote-aneel.js`. Fila completa de 16/11: 
 | 30/11/2026 | ANP/ANA/ANAC | lote 3 | 100 (34/33/33) | analise-lote.js | iniciado; lote 2 concluído 100/100 |
 | 02/12/2026 | ANA | lote final | 44 (as que faltavam) | analise-lote.js | iniciado |
 | 02/12/2026 | ANVISA/ANS/ANATEL | lote de teste | 60 (20 por agência, mais recentes) | analise-lote.js | iniciado; fila completa em `docs/lotes/fila_anvisa_ans_anatel_2026-12-02.json`; depois conferência cega e lotes de 63 |
+
+## Lote 07/12/2026: eventos ANPD (19) e ANATEL (70) + piloto ANATEL 2021–22 (8 reuniões)
+- Eventos: 89 de 89 analisados (analista-evento, 4 por agente, 23 agentes), validados e indexados. ANPD 37 falas de diretor; ANATEL 111. A maioria das audiências/workshops não tem fala de conselheiro (registrado em `limites_da_analise`).
+- **Custo**: declarado ≈0,3 M tokens; medido 1,68 M (≈5,6×, acima do teto de 1,5×; a trava não foi acionada a tempo porque o workflow rodou de uma vez). Lição: em lotes de eventos, rodar primeiro 1 agente e medir.
+- Prompts `prompt_evento.txt` da ANATEL e da ANPD estavam copiados da ANTAQ (nome e lista de diretores errados): corrigidos antes do lote.
+- Piloto: 8 reuniões (895ª, 897ª, 899ª, 900ª, 909ª–912ª; 2021–22), 40–110 mil tokens por reunião; 2–12 itens por reunião (a pauta aprovada em bloco não é descrita na gravação). Votos de «quem só acompanha» e o presidente da sessão são inferidos (legenda ruidosa). Conferência cega: ver `data/anatel/qualidade/anatel_piloto_2021_22/`.

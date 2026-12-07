@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "video_id": "uqUYpCX8vHk",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop Desenvolvimento do Ecossistema M2M/IoT no Brasil",
+  "data": "2026-11-03",
+  "local": "Brasília/DF (mini auditório da sede da Anatel, com transmissão pelo YouTube)",
+  "objeto": "Debate público sobre comunicação máquina a máquina e internet das coisas, em paralelo a uma tomada de subsídios da Anatel, para avaliar a necessidade de tratamento regulatório específico do M2M/IoT",
+  "processo": null,
+  "tema": [
+   "M2M / IoT",
+   "competição",
+   "5G e conectividade",
+   "regulação normativa",
+   "participação social",
+   "tomada de subsídios"
+  ],
+  "presidiu": "José Borges (superintendente de competição) na abertura; mediação por Priscila Honório (Anatel) no painel 1; encerramento por Danilo Caixeta e Fábio Caçote (servidores)",
+  "diretores_presentes": [
+   "Carlos Baigorri"
+  ],
+  "participantes_externos": [
+   "Ana Frazão (UnB, aula magna)",
+   "Tim",
+   "Nubank",
+   "Deit Telecom",
+   "BBTS",
+   "Qualcomm",
+   "Sabesp",
+   "Vero",
+   "BH Iluminação",
+   "Vivo"
+  ],
+  "resumo": "O presidente do Conselho Diretor abriu o workshop e o superintendente de competição apresentou o objetivo: ouvir a cadeia de valor de IoT, que já soma cerca de 30 milhões de acessos, e reduzir a assimetria de informação do regulador. Seguiram-se aula magna sobre concorrência e IoT e painéis com operadoras, plataformas, indústria e usuários (cidades, saneamento, indústria). O encerramento foi feito por servidores da superintendência, que convidaram a participar da tomada de subsídios. A análise cobre abertura, encerramento e janelas ao redor de menções a diretores.",
+  "posicoes": [
+   {
+    "quem": "José Borges (superintendente de competição, Anatel)",
+    "posicao": "Reclamações administrativas trazem demanda por conhecer a cadeia de valor do IoT; busca entender barreiras, exclusividade contratual e insumos essenciais; quer reduzir a assimetria de informação do regulador",
+    "ts": "0:06:27"
+   },
+   {
+    "quem": "Ana Frazão (UnB)",
+    "posicao": "Defendeu diálogo entre regulação e concorrência em interconexão e interoperabilidade, com atenção a posição dominante e insumos essenciais",
+    "ts": "0:11:51"
+   },
+   {
+    "quem": "Fabricante/fornecedor de tecnologia LoRa (falante não identificado na legenda)",
+    "posicao": "Tecnologias não licenciadas devem ser vistas como complemento do portfólio e parte do ecossistema, inclusive para acesso aos fundos setoriais e proteção de espectro",
+    "ts": "7:33:36"
+   }
+  ],
+  "encaminhamentos": [
+   "Participação na tomada de subsídios aberta pela Anatel, incentivada no encerramento (8:42:30)"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Carlos Baigorri",
+   "ts": "0:04:08",
+   "tema": [
+    "M2M / IoT",
+    "regulação normativa"
+   ],
+   "tipo": "abertura",
+   "resumo": "Presidente do Conselho Diretor diz que o M2M não tem regramento nem outorga específicos, mas suas especificidades exigem reflexão da área técnica e do Conselho Diretor.",
+   "trecho": "Apesar hoje do M2m não ter um regramento específico, não ter eh um outorgas específicas e tudo mais, a gente tem percebido cada vez que eh as especificidades desse segmento tem tem chamado a necessidade de reflexões",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Carlos Baigorri",
+   "ts": "0:06:27",
+   "tema": [
+    "reclamações administrativas",
+    "M2M / IoT"
+   ],
+   "tipo": "compromisso",
+   "resumo": "Afirma que é preciso ouvir todos os agentes para decidir de forma qualificada, ligando o tema às reclamações administrativas em análise.",
+   "trecho": "Então é importante a gente ter a visão de todos os agentes para poder tomar a decisão mais assertiva, mais qualificada possível.",
+   "confianca": "alta"
+  }
+ ],
+ "limites_da_analise": [
+  "Análise limitada às janelas do resumo (abertura, menções e encerramento) de um evento de 8h44; painéis intermediários não lidos integralmente.",
+  "Nenhum outro conselheiro aparece como falante nas janelas lidas.",
+  "O superintendente cita «dia 13 de agosto» enquanto os metadados indicam 2026-11-03; a data do metadado foi mantida.",
+  "Nome do presidente grafado na legenda como Baigorre/Baigor; identificação inferida pela fala do mestre de cerimônias.",
+  "Falante da fala sobre LoRa (7:33) não identificado."
+ ]
+}

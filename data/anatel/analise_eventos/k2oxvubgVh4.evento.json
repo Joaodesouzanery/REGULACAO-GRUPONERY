@@ -1,0 +1,77 @@
+{
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop Cybersecurity of Artificial Intelligence",
+  "data": "2024-09-03",
+  "local": "Brasília/DF (Anatel, CAD, transmitido no YouTube; inglês)",
+  "objeto": "Cibersegurança de inteligência artificial; atualização do regulamento de segurança cibernética aplicada ao setor de telecomunicações (Resolução 740/2020)",
+  "processo": null,
+  "tema": [
+   "cibersegurança",
+   "inteligência artificial",
+   "regulamento de segurança cibernética",
+   "cooperação internacional",
+   "formação de pessoas"
+  ],
+  "presidiu": "Conselheiro Alexandre Freire (inferido: abre o evento pelo CAD e relata o regulamento de segurança cibernética)",
+  "diretores_presentes": [
+   "Alexandre Freire",
+   "Vicente Aquino"
+  ],
+  "participantes_externos": [
+   "CAD / Anatel",
+   "Gustavo Santana Borges (superintendente, CN Cyber)",
+   "Sandro Mendonça (ex-conselheiro)",
+   "especialistas e pesquisadores em segurança de IA (Marcelo, Nina)"
+  ],
+  "resumo": "Workshop do Centro de Altos Estudos em Comunicações Digitais com painéis sobre riscos e governança de IA em cibersegurança. A abertura destaca as ações do CAD e a parceria com instituições como o ITA. No encerramento, um conselheiro relata a atualização do regulamento de segurança cibernética (Res. 740/2020), com visitas a Estônia, Suíça (UIT) e Reino Unido, e a importância da segurança nas redes de telecomunicações como infraestrutura crítica.",
+  "posicoes": [
+   {
+    "quem": "Painelistas",
+    "posicao": "Falta de maturidade e de pessoas qualificadas; necessidade de focar em pessoas, processos e tecnologia",
+    "ts": "2:38:26"
+   }
+  ],
+  "encaminhamentos": [
+   "Continuidade da atualização do regulamento de segurança cibernética",
+   "Cooperação e treinamento internacionais em telecomunicações e temas digitais"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Alexandre Freire",
+   "ts": "0:06:20",
+   "tema": [
+    "cibersegurança",
+    "governança"
+   ],
+   "tipo": "abertura",
+   "resumo": "Na abertura agradece a equipe do gabinete e o GT Cyber pela concepção do evento.",
+   "trecho": "E a equipe do meu gabinete minha sem vocês Esse importante evento não a importante participação na concepção deste evento dos membros do GT Cyber",
+   "confianca": "baixa"
+  },
+  {
+   "diretor": "Alexandre Freire",
+   "ts": "3:15:17",
+   "tema": [
+    "regulamento de segurança cibernética",
+    "cooperação internacional"
+   ],
+   "tipo": "encerramento",
+   "resumo": "Relata o processo de atualização do regulamento de segurança cibernética (Res. 740/2020) e interações no Brasil e no exterior.",
+   "trecho": "processo de atualização do regulamento de segurança cibernética aor de Telecomunicações resolução 740 2020 do Conselho de direitor n Anatel realizei muitas interações no Brasil no exterior",
+   "confianca": "media"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda muito degradada (inglês e português misturados); nome do falante não aparece na janela, atribuído a Alexandre Freire por inferência (relator do regulamento, convite citado em 0:18:25).",
+  "A abertura (0:06:20) é a de menor confiança.",
+  "Cobertura só das janelas do resumo."
+ ],
+ "meta": {
+  "video_id": "k2oxvubgVh4",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ }
+}

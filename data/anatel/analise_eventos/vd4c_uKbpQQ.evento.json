@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "video_id": "vd4c_uKbpQQ",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop Relações de Consumo no Mundo Digital",
+  "data": "2022-03-16",
+  "local": "virtual/híbrido",
+  "objeto": "Debate sobre atendimento digital, inclusão e relações de consumo em telecomunicações, organizado por iniciativa do conselheiro Vicente Aquino com o Comitê de Defesa dos Usuários (CDUST)",
+  "processo": null,
+  "tema": [
+   "direitos do consumidor",
+   "atendimento digital",
+   "inclusão digital",
+   "participação social",
+   "regulação em transformação digital"
+  ],
+  "presidiu": "Conselheiro Carlos Baigorri (abertura e encerramento, representando o conselheiro Vicente Aquino); mesas conduzidas por servidor da Anatel (Fábio, nome inferido)",
+  "diretores_presentes": [
+   "Carlos Baigorri",
+   "Vicente Aquino"
+  ],
+  "participantes_externos": [
+   "Procon Brasil / Procon-DF (Marcelo de Souza Nascimento)",
+   "Idec (Diogo Moisés)",
+   "Movimento da Mulher Trabalhadora Rural do Nordeste (Nayara Santana de Jesus)",
+   "Aneel",
+   "Anac",
+   "UnB (Carla Borges)",
+   "IDP (Ricardo Morishita)"
+  ],
+  "resumo": "O conselheiro Baigorri abriu o workshop lendo mensagem do conselheiro Vicente Aquino, que não pôde comparecer, sobre desigualdade digital e dever de não deixar ninguém para trás. Três mesas trataram de atendimento e direitos do consumidor, experiências de Aneel e Anac e abordagem comportamental e corporativa do atendimento. Baigorri fez o fechamento, destacando consumidores hipervulneráveis, o papel das comunidades rurais e a crítica ao atendimento por script.",
+  "posicoes": [
+   {
+    "quem": "Marcelo de Souza Nascimento (Procon Brasil)",
+    "posicao": "Código de Defesa do Consumidor precisa de atualização para o comércio eletrônico; surge vulnerabilidade tecnológica do consumidor",
+    "ts": "0:08:35"
+   },
+   {
+    "quem": "Ricardo Morishita (IDP)",
+    "posicao": "O que importa é a solução e o relacionamento, não o canal; setores regulados em monopólio natural têm zona de conforto ameaçada",
+    "ts": "2:10:43"
+   },
+   {
+    "quem": "Carla Borges (UnB)",
+    "posicao": "Foco do atendimento deve estar na solução bidirecional, não no canal",
+    "ts": "1:55:57"
+   }
+  ],
+  "encaminhamentos": []
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Carlos Baigorri",
+   "ts": "0:00:07",
+   "tema": [
+    "direitos do consumidor"
+   ],
+   "tipo": "abertura",
+   "resumo": "Abre o evento explicando que representa o conselheiro Vicente, ausente por agenda de voos, na abertura e no encerramento.",
+   "trecho": "o conselho Vicente por motivos de agenda de voos não não vai poder participar desse evento hoje e pediu que o representasse na abertura e no encerramento",
+   "confianca": "media"
+  },
+  {
+   "diretor": "Vicente Aquino",
+   "ts": "0:00:53",
+   "tema": [
+    "inclusão digital",
+    "direitos do consumidor"
+   ],
+   "tipo": "abertura",
+   "resumo": "Mensagem escrita do conselheiro, lida por Baigorri: preocupação com a inclusão digital sem discriminação geográfica ou social e com a desigualdade digital como grande desafio da Anatel.",
+   "trecho": "a desigualdade digital nosso país é o nosso grande desafio é o grande desafio da Anatel a luta pela isonomia de acesso a serviços de telecomunicações",
+   "confianca": "media"
+  },
+  {
+   "diretor": "Carlos Baigorri",
+   "ts": "2:27:16",
+   "tema": [
+    "direitos do consumidor",
+    "atendimento digital",
+    "consumidores hipervulneráveis"
+   ],
+   "tipo": "encerramento",
+   "resumo": "No fechamento, destaca consumidores hipervulneráveis (idosos) que preferem atendimento humano e critica o atendimento por leitura de script.",
+   "trecho": "Existem os consumidores hipervulneráveis que não tem condições de desligar",
+   "confianca": "baixa"
+  },
+  {
+   "diretor": "Carlos Baigorri",
+   "ts": "2:30:19",
+   "tema": [
+    "atendimento digital",
+    "direitos do consumidor"
+   ],
+   "tipo": "crítica",
+   "resumo": "Critica a leitura de script no atendimento como falta de respeito que impede credibilidade e conclui agradecendo os mais de 100 participantes.",
+   "trecho": "o exemplo de chegar aqui começar lá ler um texto mostra seria uma Total falta de respeito nesse relacionamento e não se cria credibilidade",
+   "confianca": "media"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda de baixa qualidade nesta gravação (nomes e frases truncados ou trocados).",
+  "Análise cobre abertura, encerramento e janelas do resumo, não a sessão inteira.",
+  "A mensagem de Vicente Aquino é texto lido por Baigorri; atribuída a Vicente com confiança média.",
+  "O fechamento menciona «sexta-feira», enquanto 2022-03-16 foi quarta-feira; data do metadado mantida.",
+  "Nome do moderador (Fábio) inferido."
+ ]
+}
