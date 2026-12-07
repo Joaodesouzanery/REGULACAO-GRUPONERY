@@ -6,8 +6,8 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 |---|---|---|---|---|
 | sem data | diretoria | 3 | 0 | 0 |
 | 2026 | workshop | 16 | 16 | 2 |
-| 2026 | diretoria | 47 | 42 | 42 |
-| 2026 | audiencia | 6 | 5 | 3 |
+| 2026 | diretoria | 47 | 45 | 42 |
+| 2026 | audiencia | 6 | 6 | 3 |
 | 2025 | workshop | 9 | 8 | 0 |
 | 2025 | diretoria | 84 | 82 | 82 |
 | 2025 | audiencia | 9 | 9 | 0 |
@@ -43,6 +43,9 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
+- 2026-12-02 · 24ª Reunião Pública Ordinária ANEEL – 1º/12/2026 – Parte 2 · `RvTXEL-NPH8`
+- 2026-12-02 · 24ª Reunião Pública Ordinária ANEEL – 1°/12/2026 – Parte 1 · `EK9zON8VPiI`
+- 2026-12-01 · 24ª Reunião Pública Ordinária da Diretoria da ANEEL de 2026 · `0Vnh3I6Avcc`
 - 2018-10-09 · Item 5 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `U7Qwfq_CdJ8`
 - 2018-10-09 · Item 4 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `kIY34k7acGw`
 - 2018-10-09 · Item 20 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `ZMn3xbB9Nd4`
