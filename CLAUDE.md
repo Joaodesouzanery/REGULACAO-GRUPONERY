@@ -27,6 +27,9 @@
 **Comandos prontos para colar (coleta rápida das 12 agências e DOU, sem senha na linha): `MAC/COLAR_NO_TERMINAL.md`.** O `baixar_dou_mac.py` pergunta e-mail e senha no Terminal.
 O YouTube bloqueia IPs de nuvem: **baixar transcrições** só funciona no Mac (`caffeinate -i bash pipeline/coletar_todas.sh` = ANTT+ANM+ANTAQ, só o que falta, modo rápido; `--total` ou dia 1 relista o canal inteiro; tempos em `data/tempos_coleta.jsonl`; agendamento: `bash pipeline/instalar_agendamento_mac.sh`). O chat analisa, indexa, organiza e dá push.
 
+## Imagem colada no chat (logo, retrato, referência)
+Skill **imagens-do-usuario**: `python3 pipeline/tirar_fundo.py <arquivo>` (reconstrói sozinha se < 800 px) → `checar_logo.py` grava a folha de contato → **você abre a folha e olha**. Logo de cliente fica em `docs/marca/clientes/`; capturas de documento de cliente nunca sobem ao git.
+
 ## Commits
 Sempre commit e push no branch de trabalho; não abra PR sem pedido. Não versione o banco a cada lote (engorda o `.git`): só em marcos.
 
