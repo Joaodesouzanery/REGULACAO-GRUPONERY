@@ -35,6 +35,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `coletar_todas.sh` | COMANDO ÚNICO DO MAC: coleta ANTT, ANM e ANTAQ em sequência (só baixa o que falta) e mede o tempo de cada uma. Uso: cd ~/REGULACAO-GRUPONERY && git pull && caffeinate -i bash… |
 | `coletar_tudo_e_enviar.sh` | COLETA TOTAL (rodar no Mac): inventaria TODO o canal (sem corte de ano; videos, streams, shorts e playlists), baixa todas as transcrições que faltam e envia tudo ao GitHub a cada lote. Pode ser… |
 | `completude.py` | Painel de COMPLETUDE de todas as agências (2018+): vídeos, diretoria, mandatos, agenda, prazos, comparativa, processos de clientes e qualidade. Gera COMPLETUDE.md e imprime a tabela. Uso: python3… |
+| `confere_links.py` | Confere se cada link «trecho literal ▶ minuto» cai NA FALA: minuto do link a até 15 s do ponto onde o trecho aparece na transcrição. Uso: python3 pipeline/confere_links.py <documento.html> [--ag… |
 | `conferencia_eventos.py` | Conferência dos eventos (audiências/participativas/workshops). Uso: conferencia_eventos.py trechos -> confere AUTOMATICAMENTE se cada trecho literal de fala de diretor existe na transcrição perto do… |
 | `conferir_dou.py` | Baixa o texto de cada ato do DOU citado numa tabela de mandatos (links extraídos do PDF), para a conferência auditável. Roda NO MAC (o in.gov.br não abre da nuvem). Uso: cd ~/REGULACAO-GRUPONERY &&… |
 | `conferir_mandatos.py` | Confere os mandatos contra uma 2ª fonte (Senado: data/sabatinas.json) e testes internos; grava documentos/agencias/conferencia_mandatos.md. Estados: confirmado_2_fontes (DOU conferido + Senado),… |
@@ -46,6 +47,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `dashboard_demo.py` | Dashboard DEMO de Monitoramento de Processos Regulatórios (Circle / IRIS / Grupo Nery) — 8 abas, 3 camadas (Monitorar → Analisar → Antecipar). Dado PÚBLICO real da base (ANTT) de um grupo… |
 | `dashboard_geral.py` | Dashboard GERAL de consulta (todas as agências com base de votos, várias empresas ao mesmo tempo) — HTML único, dados públicos, design Grupo Nery. Filtros: agências, empresas (uma ou várias, por… |
 | `demo_empresa.py` | DEMO de prospecção (4 páginas, só dado público): mostra o suficiente para a empresa querer o resto. Uso: python3 pipeline/demo_empresa.py <ag> "<Nome da empresa>" "<alias1/alias2>" [--foto… |
+| `demonstrativo.py` | DEMONSTRATIVO DE INTELIGÊNCIA REGULATÓRIA — documento padrão de 6 páginas (16:9) para empresa nova (skill demonstrativo-regulatorio, comando /demo). Uso: python3 pipeline/demonstrativo.py <slug>… |
 | `desfecho.py` | Desfecho de um item para o interessado (empresa): favorável / desfavorável / parcial / neutro. Usa o texto do voto do RELATOR + resultado + resumo, porque «aprovado por unanimidade» só diz que o voto… |
 | `design.py` | Sistema de design único dos documentos (padrão Grupo Nery, nov/2026). Cores fixas: azul petróleo #003B4C + lilás #BCCFFF + cinzas. No máximo 2 cores por página; status em tons de azul/cinza com… |
 | `diretores_lib.py` | Funções compartilhadas do organizar.py e do diretores_pasta.py (pasta por pessoa diretores/<ag>/<nome>/): slug, casamento EXATO e conservador de mandato (sem «primeiro nome»), falas por nome… |
@@ -154,6 +156,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | **dados-do-cliente** | Como receber, usar, proteger e apagar dados de processos que o cliente informa (e-mail/planilha → clientes/<x>/<pasta>/processos.json com fonte e sigiloso; raio-X; eliminação no término). Use ao… |
 | **demo-agencia** | Demo de uma AGÊNCIA (não de empresa) para abordagem setorial e associações — diretoria atual com mandatos, temas mais decididos, prazos, retiradas por relator e 3 falas no minuto, só dado público… |
 | **demo-prospect** | Gera o demo de prospecção (4 páginas, só dado público) para uma empresa-alvo com pipeline/demo_empresa.py e a mensagem de LinkedIn que o acompanha. Use quando pedir «demo para a empresa X», «material… |
+| **demonstrativo-regulatorio** | Demonstrativo de Inteligência Regulatória — documento padrão de 6 páginas (16:9) para empresa nova ou prospect, gerado por pipeline/demonstrativo.py com um comando (/demo). Use quando pedirem demo,… |
 | **entrega-em-rodadas** | Roteiro de conferência de documentos em até 3–4 rodadas PEQUENAS (não uma rodada gigante e não 6): R1 teste grátis + 3 conferentes; R2 correção nos geradores + reconferência só dos graves; R3… |
 | **estilo-tabelas-titulos** | Padrão visual de tabelas, títulos e fotos em todos os PDFs (design.py) — cabeçalho azul-claro, linhas alternadas, respiro e espaço depois da tabela; título com número da seção em pílula e fio lilás;… |
 | **fato-urgente** | Comunicado de 1 página no mesmo dia para o cliente quando algo muda — item dele entrou ou saiu de pauta, pedido de vista, resultado da reunião, diretor nomeado/saiu, consulta pública aberta com prazo… |
@@ -237,6 +240,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 |---|---|
 | `/checagem-mensal` | Checagem do dia 1 (diretoria, mandatos, vagas, superintendentes) |
 | `/comparar` | Compara todos os diretores de uma agência numa pergunta |
+| `/demo` | Demonstrativo de Inteligência Regulatória (6 páginas) para uma empresa nova — nome + logo colada [+ agência] |
 | `/diretoria` | PDF do quadro da diretoria + comparador + superintendentes de uma agência |
 | `/lote-mac` | Processa o que o Mac enviou ao GitHub (legendas, Whisper, DOU) |
 | `/pergunta` | Responde uma pergunta sobre diretor/agência com evidência (ficha fixa, trecho literal, link no minuto) |

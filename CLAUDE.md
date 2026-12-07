@@ -34,6 +34,9 @@ Skill **imagens-do-usuario**: `python3 pipeline/tirar_fundo.py <arquivo>` (recon
 - Pergunta de mandato/prazo → skill **mandatos-no-chat** (`consulta.py prazos`, início, fim, dias que faltam; prova em `documentos/agencias/conferencia_mandatos.md`, gerada por `conferir_mandatos.py`).
 - «Temos tudo? o que falta analisar?» → skill **quadro-agencias** (`python3 pipeline/quadro_agencias.py` → `documentos/agencias/quadro_agencias.md`).
 
+## Demonstrativo (comando /demo)
+`/demo <empresa> [agência]` + logo colada → `pipeline/demonstrativo.py` (6 páginas, skill **demonstrativo-regulatorio**). Em TODOS os documentos a diretoria aparece em 5 cadeiras na ordem Diretoria-Geral, 2, 3, 4, 5.
+
 ## Commits
 Sempre commit e push no branch de trabalho; não abra PR sem pedido. Não versione o banco a cada lote (engorda o `.git`): só em marcos.
 

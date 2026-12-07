@@ -13,6 +13,7 @@ import previsao, design as d, desfecho as DF, qualidade_lib as QL, recorte_entid
 import pacote_mandatos as pm, pacote_votos as pv
 
 E = d.E
+_CSS0 = d.CSS
 arg = lambda k, dv=None: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else dv
 AG = sys.argv[1].lower()
 OUT = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith("--") else f"agencias/{AG}/diretoria"
@@ -458,6 +459,9 @@ def pg_capa():
 
 
 # ------------------------------------------------------------------ montagem
+if arg("--fragmentos"):  # usado por demonstrativo.py: devolve só as páginas «Diretoria em exercício» e «Controle por cadeira» + o CSS extra
+    json.dump({"css": d.CSS[len(_CSS0):], "quem": pg_quem(), "cadeiras": pg_cadeiras(), "board": board, "ult": ULT, "n_tit": N_TIT, "n_sub": N_SUB, "vagas": len(VAGAS)}, open(arg("--fragmentos"), "w", encoding="utf-8"), ensure_ascii=False)
+    print("fragmentos", arg("--fragmentos")); sys.exit(0)
 PERG = ld(arg("--perguntas"), None) if arg("--perguntas") else None
 S = [pg_quem(), pg_cadeiras()]
 if PERG:
