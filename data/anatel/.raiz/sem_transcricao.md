@@ -2,7 +2,7 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **269** · sem /diretoria: 6; 2026/diretoria: 2; 2025/diretoria: 1; 2022/diretoria: 1; 2021/diretoria: 1; 2020/diretoria: 1; 2019/diretoria: 2; 2018/workshop: 2; 2018/diretoria: 2; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
+Total: **268** · sem /diretoria: 6; 2026/diretoria: 2; 2025/diretoria: 1; 2022/diretoria: 1; 2021/diretoria: 1; 2020/diretoria: 1; 2019/diretoria: 2; 2018/workshop: 1; 2018/diretoria: 2; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
 
 - 2026-11-04 · diretoria · Board of Directors Meeting, Competitive Merit Award, and Connections of Time Exh · https://www.youtube.com/watch?v=cT14WEpEG_o · **transcrição sem fala útil (1116 caracteres; só música/ruído)**
 - 2026-05-07 · diretoria · Inside the Anatel Board of Directors Meeting · https://www.youtube.com/watch?v=lnrU9wTDLN0 · **transcrição sem fala útil (1477 caracteres; só música/ruído)**
@@ -14,7 +14,6 @@ Total: **269** · sem /diretoria: 6; 2026/diretoria: 2; 2025/diretoria: 1; 2022/
 - 2019-04-25 · diretoria · 869ª Reunião do Conselho Diretor, de 25/04/2019 · https://www.youtube.com/watch?v=81bo3EjTYlo · **legenda desativada/inexistente no YouTube**
 - 2018-12-12 · diretoria · 864ª Reunião do Conselho Diretor, de 12/12/2018 · https://www.youtube.com/watch?v=mGKlc6ReoH4 · **legenda desativada/inexistente no YouTube**
 - 2018-10-03 · workshop · IV Workshop de Competição | O Novo Ecossistema Digital: A Sustentabilidade Dos M · https://www.youtube.com/watch?v=a3OtpZdULPk · **legenda desativada/inexistente no YouTube**
-- 2018-03-23 · workshop · Workshop Novo Modelo de Qualidade dos Serviços de Telecomunicações no Brasil · https://www.youtube.com/watch?v=nyVZAkTEH8c · **ainda não baixado (rodar a coleta no Mac)**
 - 2018-03-08 · diretoria · 845ª Reunião do Conselho Diretor, de 08/03/2018 · https://www.youtube.com/watch?v=zT9gDQD5DJM · **legenda desativada/inexistente no YouTube**
 - 2017-12-19 · diretoria · 841ª Reunião do Conselho Diretor, 19/12/2017 · https://www.youtube.com/watch?v=DL5gF2C3r6w · **ainda não baixado (rodar a coleta no Mac)**
 - 2017-12-07 · diretoria · 840ª Reunião do Conselho Diretor, 07/12/2017 · https://www.youtube.com/watch?v=O3l8igr2Hr8 · **ainda não baixado (rodar a coleta no Mac)**
