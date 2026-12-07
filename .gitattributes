@@ -1,2 +1,4 @@
 *sem_legenda.jsonl merge=union
 *transcricoes_whisper.jsonl merge=union
+data/fontes_dou/log_execucao.jsonl merge=union
+data/tempos_coleta.jsonl merge=union
