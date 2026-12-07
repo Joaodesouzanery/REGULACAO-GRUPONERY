@@ -1,0 +1,624 @@
+{
+ "meta": {
+  "video_id": "jqECwr_5HhU",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "897",
+  "data": "2021-03-25",
+  "formato": "remota/híbrida (não confirmado)",
+  "presidente_da_sessao": "Leonardo Euler",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Baigorri"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária 897ª; pauta de 33 itens e 5 itens em vista; inversão de pauta para itens 9 e 21 (sustentação oral).",
+   "Presidente Leonardo Euler: nome não dito na legenda além de «presidente»; inferido por mandatos.json e pelo contexto."
+  ]
+ },
+ "itens": [
+  {
+   "id": "ata-896",
+   "ts": "0:05:50",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Aprovação da ata da 896ª reunião (25/2/2021; a legenda diz 2020)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "aprovada",
+   "resumo_voto": "Presidente propõe a aprovação da ata; todos de acordo.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "propõe a ata; aprovada",
+     "ts": "0:05:50",
+     "justificativa": "todos de acordo",
+     "confianca": "media"
+    }
+   ],
+   "retirados": []
+  },
+  {
+   "id": "bloco-moreira",
+   "ts": "0:07:50",
+   "processo": "",
+   "interessado": "diversos",
+   "assunto": "Itens da pauta do conselheiro Moisés Moreira aprovados por unanimidade: 1, 2, 4 a 8, 10 a 14 (itens individuais não identificados na legenda)",
+   "tema": [
+    "itens consensuais"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovados por unanimidade (bloco)",
+   "resumo_voto": "Registro em bloco pela secretaria; conteúdo dos itens não debatido.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (unanimidade)",
+     "ts": "0:07:50",
+     "justificativa": "aprovação unânime anunciada pela secretaria; sem manifestação individual",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator (unanimidade)",
+     "ts": "0:07:50",
+     "justificativa": "aprovação unânime anunciada pela secretaria; sem manifestação individual",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova",
+     "ts": "0:07:50",
+     "justificativa": "anuncia o bloco aprovado por unanimidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator (unanimidade)",
+     "ts": "0:07:50",
+     "justificativa": "aprovação unânime anunciada pela secretaria; sem manifestação individual",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (unanimidade)",
+     "ts": "0:07:50",
+     "justificativa": "aprovação unânime anunciada pela secretaria; sem manifestação individual",
+     "confianca": "baixa"
+    }
+   ],
+   "retirados": []
+  },
+  {
+   "id": "bloco-baigorri",
+   "ts": "0:07:50",
+   "processo": "",
+   "interessado": "diversos",
+   "assunto": "Itens da pauta do conselheiro Baigorri aprovados por unanimidade: 16 a 20 e 22 a 25",
+   "tema": [
+    "itens consensuais"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovados por unanimidade (bloco)",
+   "resumo_voto": "Registro em bloco pela secretaria; conteúdo dos itens não debatido.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (unanimidade)",
+     "ts": "0:07:50",
+     "justificativa": "aprovação unânime anunciada pela secretaria; sem manifestação individual",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator (unanimidade)",
+     "ts": "0:07:50",
+     "justificativa": "aprovação unânime anunciada pela secretaria; sem manifestação individual",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator (unanimidade)",
+     "ts": "0:07:50",
+     "justificativa": "aprovação unânime anunciada pela secretaria; sem manifestação individual",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator (unanimidade)",
+     "ts": "0:07:50",
+     "justificativa": "aprovação unânime anunciada pela secretaria; sem manifestação individual",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "relator, aprova",
+     "ts": "0:07:50",
+     "justificativa": "anuncia o bloco aprovado por unanimidade",
+     "confianca": "media"
+    }
+   ],
+   "retirados": []
+  },
+  {
+   "id": "bloco-aquino",
+   "ts": "0:07:50",
+   "processo": "",
+   "interessado": "diversos",
+   "assunto": "Itens da pauta do conselheiro Vicente Aquino aprovados por unanimidade: 27 a 31 e 33 (o 33 traz determinação para a área técnica evitar prescrição da cobrança em obrigações de fazer)",
+   "tema": [
+    "itens consensuais",
+    "fiscalização e sanções",
+    "obrigação de fazer"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovados por unanimidade (bloco)",
+   "resumo_voto": "Registro em bloco; item 33 citado depois como aprovado por unanimidade com determinação de cuidado com prescrição.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (unanimidade)",
+     "ts": "0:07:50",
+     "justificativa": "aprovação unânime anunciada pela secretaria; sem manifestação individual",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator (unanimidade)",
+     "ts": "0:07:50",
+     "justificativa": "aprovação unânime anunciada pela secretaria; sem manifestação individual",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator (unanimidade)",
+     "ts": "0:07:50",
+     "justificativa": "aprovação unânime anunciada pela secretaria; sem manifestação individual",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova",
+     "ts": "0:07:50",
+     "justificativa": "anuncia o bloco aprovado por unanimidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (unanimidade)",
+     "ts": "0:07:50",
+     "justificativa": "aprovação unânime anunciada pela secretaria; sem manifestação individual",
+     "confianca": "baixa"
+    }
+   ],
+   "retirados": []
+  },
+  {
+   "id": "9",
+   "ts": "0:09:17",
+   "processo": "53500.002038/2017",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso administrativo e recurso de ofício: contribuição ao FUST do exercício de 2002, decadência de créditos; sustentação oral do advogado Alberto Moura (Claro)",
+   "tema": [
+    "recursos administrativos",
+    "FUST",
+    "decadência",
+    "sustentação oral",
+    "telecom"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "adiado para a próxima reunião a pedido do relator (art. 26, §4º, do Regimento Interno)",
+   "resumo_voto": "Após relatório e sustentação oral (decadência de jan a jul/2002, STJ e CARF), o relator pediu o adiamento da deliberação; presidência e demais conselheiros concordaram.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede adiamento",
+     "ts": "0:19:28",
+     "justificativa": "pede adiamento nos termos do art. 26, §4º do Regimento após a sustentação oral",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "de acordo com o adiamento",
+     "ts": "0:19:40",
+     "justificativa": "presidência concorda",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "de acordo com o adiamento",
+     "ts": "0:19:40",
+     "justificativa": "sem manifestação própria clara",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "de acordo com o adiamento",
+     "ts": "0:19:40",
+     "justificativa": "sem manifestação própria clara",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "de acordo com o adiamento",
+     "ts": "0:19:40",
+     "justificativa": "sem manifestação própria clara",
+     "confianca": "baixa"
+    }
+   ],
+   "retirados": []
+  },
+  {
+   "id": "26-32",
+   "ts": "0:20:37",
+   "processo": "",
+   "interessado": "pauta do conselheiro Vicente Aquino",
+   "assunto": "Retirada de pauta dos itens 26 e 32 (o 32 foi corrigido por retificação, pois constava como deliberado)",
+   "tema": [
+    "retirada de pauta"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "retirados de pauta",
+   "resumo_voto": "Aquino pediu a retificação do item 32, destacado para retirada de pauta; a secretaria confirmou.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "retirada de pauta",
+     "ts": "0:20:37",
+     "justificativa": "destaque para retirada",
+     "confianca": "media"
+    }
+   ],
+   "retirados": []
+  },
+  {
+   "id": "21",
+   "ts": "0:21:55",
+   "processo": "53500.000319/2010",
+   "interessado": "Oi S.A.",
+   "assunto": "Recurso contra multa por descumprimento do regulamento de áreas locais do STFC (Brusque, Guabiruba, Barracão/SC); agravamento da multa por vantagem auferida x Portaria 791/2014; sustentação oral do advogado Alexandre Vaz",
+   "tema": [
+    "fiscalização e sanções",
+    "multa",
+    "recursos administrativos",
+    "STFC",
+    "áreas locais",
+    "recuperação judicial",
+    "sustentação oral"
+   ],
+   "relator": "Baigorri",
+   "resultado": "recurso conhecido e desprovido; multa revista de ofício para cerca de R$ 1,9 milhão; instauração de PADO de ressarcimento; eficácia da multa suspensa por decisão da recuperação judicial",
+   "resumo_voto": "Baigorri afasta a tese da Oi (precedentes sem vantagem estimável), recalcula a multa pela vantagem auferida até 22/2/2013 com atenuantes, não conhece a petição extemporânea e determina apurar o ressarcimento aos usuários; os demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "relator, nega provimento e revisa a multa de ofício",
+     "ts": "0:33:00",
+     "justificativa": "art. 18, §2º do RASA: dobro da vantagem auferida é base obrigatória; precedentes citados não são paralelos; atenuante de 5% adicional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator integralmente",
+     "ts": "0:49:08",
+     "justificativa": "caso diferente do paradigma, pois a multa pela Portaria 791 ficaria muito inferior ao cobrado indevidamente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator sem ressalvas",
+     "ts": "0:49:50",
+     "justificativa": "adequada a análise; manifesta desconforto com PADOs separados para ressarcimento, a debater depois",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "0:52:00",
+     "justificativa": "casos citados pela Oi não têm paralelo, porque neles não se identificou a vantagem auferida",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (promulga)",
+     "ts": "0:53:00",
+     "justificativa": "promulga o resultado nos termos do relator",
+     "confianca": "media"
+    }
+   ],
+   "retirados": []
+  },
+  {
+   "id": "vista-1",
+   "ts": "0:53:13",
+   "processo": "53572.000884/2013",
+   "interessado": "Telemar Norte Leste S.A. (Oi)",
+   "assunto": "Recurso contra sanção por descumprimento do PGMU (STFC); processo em vista (Campelo, reunião 870; Euler, reunião 877); conversão de multa em obrigação de fazer (backhaul de fibra óptica em 12 localidades)",
+   "tema": [
+    "fiscalização e sanções",
+    "multa",
+    "obrigação de fazer",
+    "PGMU",
+    "STFC",
+    "recursos administrativos",
+    "backhaul fibra óptica"
+   ],
+   "relator": "Aníbal Diniz (relator original, ex-conselheiro)",
+   "resultado": "recurso desprovido; sanção revista de ofício (agravamento por reincidência específica) conforme voto-vista de Campelo e proposta de Euler; sem obrigação de fazer (maioria)",
+   "resumo_voto": "Euler (voto-vista) propôs majorar a multa por reincidência e converter parte em obrigação de fazer (backhaul em 12 municípios de IDH médio 0,49); Campelo manteve voto 32/2019, contra a obrigação de fazer; Moreira e Aquino divergiram da obrigação de fazer, mantendo determinação geral para evitar prescrição.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: agrava a multa e converte em obrigação de fazer",
+     "ts": "0:53:43",
+     "justificativa": "reincidência específica; conveniência da obrigação de fazer (backhaul fibra óptica); aceita lembrança de determinação sobre prescrição",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "diverge parcialmente (voto 32/2019; contra a obrigação de fazer)",
+     "ts": "1:01:20",
+     "justificativa": "mantém posição: Oi em transformação e incerta; já há instrumentos (PGMU e edital 5G) para backhaul",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha Campelo (sem a obrigação de fazer)",
+     "ts": "1:04:02",
+     "justificativa": "acompanha com ajuste; importante a área técnica evitar prescrição em obrigações de fazer (item 33)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto próprio: acompanha relator e Campelo, rejeita obrigação de fazer",
+     "ts": "1:05:00",
+     "justificativa": "concorda com o agravamento por reincidência; não vê conveniência da obrigação de fazer dado o fatiamento da Oi e a recuperação judicial; multa para cerca de R$ 9,85 milhões",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "sem manifestação identificada",
+     "ts": "1:08:00",
+     "justificativa": "não aparece falando neste item; resultado proclamado pela presidência",
+     "confianca": "baixa"
+    }
+   ],
+   "retirados": []
+  },
+  {
+   "id": "vista-2-3-5",
+   "ts": "1:09:47",
+   "processo": "53500.002672/2020 (item 2) e itens 3 e 5",
+   "interessado": "TV O Dia S.A. e outras",
+   "assunto": "Pedido de prorrogação do direito de uso de radiofrequência associado ao TVA (reunião 892, vista de Euler); prorrogações sucessivas após Lei 13.879/2019 e Decreto 10.402/2020; parecer da PFE Anatel",
+   "tema": [
+    "prorrogação de radiofrequência",
+    "TVA",
+    "SeAC",
+    "Lei 13.879",
+    "diligência"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "conversão do julgamento em diligência (instrução complementar pela área técnica, valor da renovação, VPL)",
+   "resumo_voto": "Euler apresenta voto-vista conjunto e propõe diligência; Baigorri sugere definir o valor devido na renovação e checar pagamento da renovação anterior; Moreira e Campelo concordam.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: converte em diligência",
+     "ts": "1:10:00",
+     "justificativa": "novo marco legal, Decreto 10.402 e parecer da PFE exigem instrução complementar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha, com acréscimos à diligência",
+     "ts": "1:20:37",
+     "justificativa": "área técnica deve apontar o valor (VPL) da renovação e a situação do pagamento da renovação anterior",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha a conversão em diligência",
+     "ts": "1:21:30",
+     "justificativa": "aprofundar a análise à luz da Lei 13.879 e do Decreto 10.402",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "de acordo com ambas as proposições",
+     "ts": "1:22:00",
+     "justificativa": "relator concorda com a diligência e os acréscimos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "sem manifestação identificada",
+     "ts": "1:23:00",
+     "justificativa": "",
+     "confianca": "baixa"
+    }
+   ],
+   "retirados": []
+  },
+  {
+   "id": "vista-4",
+   "ts": "1:26:25",
+   "processo": "53500.002472/2019",
+   "interessado": "Anatel (proposta de edital)",
+   "assunto": "Proposta de edital de licitação para conferência de direito de exploração de satélite brasileiro (posições 84, 70, 65 e 61 graus oeste, banda C); processo em vista (reunião 890, Euler)",
+   "tema": [
+    "satélite",
+    "direito de exploração de satélite",
+    "edital de licitação",
+    "regulação normativa",
+    "agenda regulatória"
+   ],
+   "relator": "Raphael Garcia (ex-conselheiro)",
+   "resultado": "arquivamento da proposta de edital (acolhida a análise do relator)",
+   "resumo_voto": "Euler (vista) acompanha o arquivamento: situação excepcional superada e nova regulamentação (Lei 13.879 e regulamento geral de satélites) aproveitará as contribuições; Baigorri não vota; demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: acompanha o relator (arquivamento)",
+     "ts": "1:26:30",
+     "justificativa": "Lei 13.879 permite novo procedimento; contribuições serão aproveitadas no regulamento geral de satélites",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "não vota no processo",
+     "ts": "1:30:00",
+     "justificativa": "registrado que não vota",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "1:30:20",
+     "justificativa": "sem fala detalhada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator, com ressalva de fundamentação",
+     "ts": "1:30:52",
+     "justificativa": "ressalva quanto ao voto da vista, a constar em voto apartado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator (ratifica voto de 17/9/2020)",
+     "ts": "1:31:10",
+     "justificativa": "mantém posição já manifestada",
+     "confianca": "alta"
+    }
+   ],
+   "retirados": []
+  },
+  {
+   "id": "3",
+   "ts": "1:32:00",
+   "processo": "53500.005011/2018",
+   "interessado": "TV O Dia S.A.",
+   "assunto": "Pedido de adaptação da outorga do serviço especial de TV por assinatura (TVA) ao SeAC; documentação jurídica e fiscal irregular; proposta de cassação da outorga",
+   "tema": [
+    "SeAC",
+    "TVA",
+    "adaptação de outorga",
+    "cassação",
+    "outorga"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "pedido de vista concedido a Vicente Aquino",
+   "resumo_voto": "Relator propõe indeferir a adaptação por não atender à Lei 12.485/2011 e instaurar processo de cassação da outorga de TVA, sem indeferir a prorrogação da radiofrequência (processo próprio).",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, indefere a adaptação e determina cassação",
+     "ts": "1:42:00",
+     "justificativa": "documentos societários, fiscais e certidões em desacordo com o art. 5º da Lei do SeAC; prorrogação da radiofrequência analisada em processo específico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:45:42",
+     "justificativa": "pedido de vista (destacou o item)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "concede a vista",
+     "ts": "1:46:00",
+     "justificativa": "vista concedida",
+     "confianca": "media"
+    }
+   ],
+   "retirados": []
+  },
+  {
+   "id": "15",
+   "ts": "1:46:20",
+   "processo": "53500.050638/2017",
+   "interessado": "Anatel (regulamento)",
+   "assunto": "Regulamento de continuidade da prestação do STFC em regime público, alteração dos contratos de concessão e reavaliação do controle de bens reversíveis (CP 19/2020, 115 contribuições); controvérsia sobre reversão da posse x da propriedade (art. 102 LGT)",
+   "tema": [
+    "regulação normativa",
+    "STFC",
+    "bens reversíveis",
+    "concessão",
+    "reversibilidade",
+    "consulta pública"
+   ],
+   "relator": "Baigorri",
+   "resultado": "regulamento aprovado nos termos do relator, com divergência parcial de Campelo (reversão da propriedade) acompanhada por Euler",
+   "resumo_voto": "Baigorri propõe regulamento de continuidade com manual operacional, plano de continuidade, bens de controladas e coligadas e posse como objeto da reversão (art. 102); Campelo diverge (reversão da propriedade, citando exposição de motivos e Decreto 2.338/1997); PFE apoia a tese da propriedade; Euler acompanha Campelo.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "relator, aprova (reversão da posse)",
+     "ts": "1:46:25",
+     "justificativa": "literalidade do art. 102 e art. 210 da LGT; decisão da Sercomtel; continuidade como fim e bens como meio",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "diverge parcialmente (reversão da propriedade)",
+     "ts": "2:12:08",
+     "justificativa": "exposição de motivos da LGT, Decreto 2.338/1997 e doutrina; reversão de posse cria figura inédita e traz riscos na adaptação e indenização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "2:54:00",
+     "justificativa": "acompanha o relator sem estender o debate jurídico",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "2:57:13",
+     "justificativa": "literalidade do art. 102; concessão ultrapassada; elogia análise do relator",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "diverge parcialmente: acompanha Campelo (propriedade)",
+     "ts": "3:09:54",
+     "justificativa": "leitura da posse como etapa transitória; propriedade para os bens reversíveis; promulga aprovação do regulamento",
+     "confianca": "media"
+    }
+   ],
+   "retirados": []
+  }
+ ],
+ "retirados": [
+  {
+   "id": "26",
+   "motivo": "retirada de pauta (pauta Aquino)"
+  },
+  {
+   "id": "32",
+   "motivo": "retirada de pauta (retificado)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; sem marcadores de tempo por turno (usei transcricoes/*.json); ts de votos de seguidores são aproximados.",
+  "Itens da pauta decididos em bloco (1, 2, 4-8, 10-14; 16-20, 22-25; 27-31, 33) sem identificação de processo na legenda.",
+  "Presidente Leonardo Euler atribuído por inferência (mandatos.json: presidente de 05/11/2018 a 04/11/2021), confiança média.",
+  "Aníbal Diniz (mandato até 04/11/2019) e Raphael Garcia (vistos como relatores originais) são ex-conselheiros; não votaram. Baigorri declarado não votante no item 4.",
+  "Item 15: falantes de várias falas não identificados com certeza; a fala de «engrossar» (indenização cabe na posse), ~3:06, não atribuída. Voto de Aquino e Moreira inferido.",
+  "Item 21: Campelo e Euler inferidos. Valor da multa incerto (legenda: 1,93 a 1,98 milhão).",
+  "Item 3: um conselheiro disse «estou de acordo com o voto do relator» sem identificação; não registrado.",
+  "Itens 1 e vista-2-3-5: parte das falas de Baigorri/Aquino aproximada."
+ ]
+}
