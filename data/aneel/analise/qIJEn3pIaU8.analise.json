@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "video_id": "qIJEn3pIaU8",
+    "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos pela legenda e pouco confiáveis; ts = tempo do clipe",
+    "versao_esquema": 1
+  },
+  "reuniao": {
+    "numero": "34ª RPO 2018",
+    "data": "2018-09-18",
+    "formato": "presencial",
+    "presidente_da_sessao": "não identificado (Diretor-Geral; nome não dito no trecho)",
+    "diretores_presentes": [
+      "Sandoval Feitosa"
+    ],
+    "ausentes": [],
+    "observacoes": [
+      "Clipe do Item 1 da 34ª RPO (18/09/2018)."
+    ]
+  },
+  "itens": [
+    {
+      "id": "1",
+      "ts": "0:00:00",
+      "processo": "48500.003578/2018",
+      "interessado": "ANEEL / Ministério de Minas e Energia (Leilões de Energia Existente A-1 e A-2 de 2018, Editais 5/2018 e 6/2018)",
+      "assunto": "Abertura de audiência pública por intercâmbio documental (20/09 a 22/10/2018, retificada de 21/10) sobre as minutas dos editais dos Leilões de Energia Existente A-1 e A-2 de 2018 (Portaria MME 307/2018)",
+      "tema": [
+        "leilões (geração, transmissão, reserva de capacidade)",
+        "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)",
+        "comercialização (CCEE, PLD, contratos)"
+      ],
+      "relator": "Sandoval Feitosa",
+      "resultado": "aprovado por unanimidade (proclamação)",
+      "resumo_voto": "Instaurar audiência pública de 20/09 a 22/10/2018 (32 dias, após retificação do domingo 21/10) para aprimorar as minutas dos editais e CCEARs dos leilões A-1 (suprimento 2019-2020) e A-2 (2020-2021), a serem realizados em 7/12/2018, com termelétricas existentes (biomassa e gás natural), ACR por disponibilidade e por quantidade; minutas reproduzem modelos de 2017.",
+      "votos": [
+        {
+          "diretor": "Sandoval Feitosa",
+          "voto": "relator, aprova abertura da audiência",
+          "ts": "0:06:42",
+          "justificativa": "necessidade de colher contribuições para aprovar editais; minutas seguem modelos dos leilões de 2017",
+          "confianca": "alta"
+        }
+      ],
+      "sustentacao_oral": "não houve"
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Clipe de um único item: presença dos demais diretores não verificável; a legenda não traz o nome do Diretor-Geral nem dos diretores que apenas acompanham, por isso só são registrados votos de quem foi identificado pelo texto; rótulos de falantes da legenda (ex.: Ricardo Tili, Daniel Danna) são erros do reconhecimento automático e foram ignorados; proclamação unânime em 470 s; legenda do voto tem erros de números."
+  ]
+}

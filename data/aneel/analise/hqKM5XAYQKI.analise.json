@@ -1,0 +1,85 @@
+{
+ "meta": {
+  "video_id": "hqKM5XAYQKI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; clipe de um item; ts relativos ao clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "36ª RPO 2018",
+  "data": "2018-10-02",
+  "formato": "presencial (clipe de um item da pauta)",
+  "presidente_da_sessao": "André Pepitone (Diretor-Geral)",
+  "diretores_presentes": [
+   "André Pepitone",
+   "Sandoval Feitosa",
+   "Rodrigo Limp",
+   "Efrain Cruz",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe isolado do item 3 da 36ª Reunião Pública Ordinária; ts relativos ao início do clipe (0:00:00).",
+   "Presença dos cinco diretores inferida (relator + vozes de votação na proclamação); a legenda não traz chamada nominal. Ricardo Tili (tag de falante) é o procurador-geral, não diretor; a tag Daniel Danna é erro de legenda para «Aneel»."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3",
+   "ts": "0:00:00",
+   "processo": "48500.005381/2017-65",
+   "interessado": "CCEE (gestora da CONER); ABRADEE; ABRACE; distribuidoras e consumidores",
+   "assunto": "Resultado da AP 64/2017 e reabertura (nova fase) sobre regras de cálculo do montante da Conta de Energia de Reserva (CONER): redução do fundo de garantia, extinção da receita retida e devolução de excedentes; convalidação de liberação pela CCEE em junho/julho de 2018",
+   "tema": [
+    "comercialização (CCEE, conta de energia de reserva)",
+    "regulação normativa (audiência pública)",
+    "fiscalização e sanções",
+    "encargos setoriais (EER)"
+   ],
+   "relator": "Sandoval Feitosa",
+   "resultado": "aprovado por unanimidade, com alterações no dispositivo: reabrir a AP 64/2017 por intercâmbio documental (prazo ajustado a 10 dias, até 15/10/2018); autorizar CCEE a liberar a receita retida e cobrar EER extraordinário se faltarem recursos do MCP; novo item determinando instauração de processo de fiscalização sobre a conduta da CCEE",
+   "resumo_voto": "Relator dispensou a leitura do voto após apresentação técnica (SRM/SGT, CCEE com simulações dos cenários 3, 4 e 5). Diretor-Geral objetou que a CCEE liberou recursos em junho e julho de 2018 sem anuência nem prerrogativa, apesar de decisão colegiada anterior (Despacho 3.677/2017, contexto de GSF) e propôs fiscalização; os demais concordaram. Debate sobre abrir a AP só por 10 dias e depois aprovar o normativo, mantendo o rito; sugestão de suspender liberações rejeitada (fiscalização já inibiria a prática).",
+   "votos": [
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "relator, vota por reabrir a AP 64/2017 (aceita incluir fiscalização da CCEE e AP de 10 dias)",
+     "ts": "0:15:52",
+     "justificativa": "liquidar os valores disponíveis evita onerar distribuidoras (correção pela Selic) e mantém segurança com cobrança extraordinária se faltar recurso",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator com acréscimo: processo de fiscalização sobre a CCEE; defende audiência de 10 dias e rito correto",
+     "ts": "0:18:29",
+     "justificativa": "a CCEE não tinha prerrogativa de repassar em junho/julho sem anuência da ANEEL, já havendo divergência colegiada em outubro de 2017",
+     "tom": "firme",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator; concorda com a fiscalização",
+     "ts": "0:19:30",
+     "justificativa": "não é admissível decidir sem o comando da ANEEL",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Efrain Cruz",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:35:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:35:35",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Atribuição de falas a diretores específicos é inferida: a legenda não identifica os falantes; votos de seguidores pela proclamação (confiança media/baixa).",
+  "O DG é identificado pelos pares («concordo, diretor-geral»); quem concordou primeiro («concordo totalmente») é de atribuição incerta (Limp?). Texto do prazo da AP corrigido em plenário: 29/9 a 12/11 para 10 dias (até 15/10).",
+  "Clipe é o último item da pauta; termina com o encerramento da 36ª RPO pelo DG."
+ ]
+}

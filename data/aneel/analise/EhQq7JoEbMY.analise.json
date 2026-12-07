@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "video_id": "EhQq7JoEbMY",
+    "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos pela legenda e pouco confiáveis; ts = tempo do clipe",
+    "versao_esquema": 1
+  },
+  "reuniao": {
+    "numero": "34ª RPO 2018",
+    "data": "2018-09-18",
+    "formato": "presencial",
+    "presidente_da_sessao": "não identificado (Diretor-Geral; nome não dito no trecho)",
+    "diretores_presentes": [
+      "Efrain Cruz",
+      "Rodrigo Limp",
+      "Sandoval Feitosa"
+    ],
+    "ausentes": [],
+    "observacoes": [
+      "Clipe do Item 4 da 34ª RPO (18/09/2018); último item da pauta; encerramento da sessão ao final.",
+      "Tiago Correia, relator da decisão original (Despacho 4.210/2017), é citado como ausente na votação anterior; o recurso foi redistribuído a Efrain Cruz."
+    ]
+  },
+  "itens": [
+    {
+      "id": "4",
+      "ts": "0:00:00",
+      "processo": "48500.004161/2017",
+      "interessado": "Paranaíba Transmissora de Energia S.A. (PTE)",
+      "assunto": "Pedido de reconsideração contra o Despacho 4.210/2017 que negou o reequilíbrio econômico-financeiro do Contrato de Concessão 007/2013 (Leilão 007/2012, lote G, SE Pirapora 2, vão da entrada da LT 500 kV Luziânia-Pirapora 2); pleito de ressarcimento de cerca de R$ 5,86 milhões (maio/2014)",
+      "tema": [
+        "transmissão (RAP, outorgas, reforços)",
+        "recursos administrativos",
+        "reequilíbrio econômico-financeiro",
+        "leilões (geração, transmissão, reserva de capacidade)"
+      ],
+      "relator": "Efrain Cruz",
+      "resultado": "pedido de vista (Rodrigo Limp); sem decisão no clipe",
+      "resumo_voto": "Relator vota por conhecer e negar provimento: sem direito a reserva de vão; edital/contrato impõem à transmissora a responsabilidade pela infraestrutura (módulo geral) e pelo projeto; custo extra de 0,6% do investimento (R$ 960 milhões) não desequilibra o contrato; despacho 3743/2012 foi publicado 10 dias após o edital e seis meses antes da assinatura; SPT é do mesmo grupo econômico; escolha do vão vizinho foi ato de gestão da PTE. Sustentação oral do representante da PTE (10 min) alegou omissão de fatos, que o pedido seria de ressarcimento e não de reequilíbrio e que a ANEEL autorizou a SPT às vésperas do leilão; procuradoria opina pelo indeferimento. Na discussão, Rodrigo Limp manifesta dúvidas (se o escopo da entrada de linha estava no edital e o fato de o despacho ser anterior à assinatura) e pede vista.",
+      "votos": [
+        {
+          "diretor": "Efrain Cruz",
+          "voto": "relator, conhece e nega provimento",
+          "ts": "0:49:17",
+          "justificativa": "ausência de direito a reserva de vão; riscos ordinários do negócio assumidos no edital e contrato; magnitude (0,6%) incapaz de desequilibrar; ato de vontade da própria transmissora",
+          "tom": "técnico",
+          "confianca": "alta"
+        },
+        {
+          "diretor": "Rodrigo Limp",
+          "voto": "pede vista",
+          "ts": "1:05:19",
+          "justificativa": "aceita a premissa de que o edital é referência não taxativa, mas tem dúvidas neste caso específico e quer aprofundar a análise; questiona a alteração do vão por despacho da agência após a visita",
+          "tom": "cauteloso",
+          "confianca": "alta"
+        },
+        {
+          "diretor": "Sandoval Feitosa",
+          "voto": "não votou (vista)",
+          "ts": "0:55:00",
+          "justificativa": "possivelmente é o diretor que argumenta em defesa do voto do relator (edital é mero indicativo; só a conexão é garantida; não se pode mudar a regra do leilão); identificação incerta",
+          "confianca": "baixa"
+        }
+      ],
+      "sustentacao_oral": "sim: representante da PTE (João Batista Guimarães Pereira da Silva), 10 min"
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Clipe de um único item: presença dos demais diretores não verificável; a legenda não traz o nome do Diretor-Geral nem dos diretores que apenas acompanham, por isso só são registrados votos de quem foi identificado pelo texto; rótulos de falantes da legenda (ex.: Ricardo Tili, Daniel Danna) são erros do reconhecimento automático e foram ignorados; vários diretores falam na discussão (contribuições a favor do voto do relator e uma lembrança sobre problemas na transmissão da «língua»/Beagle) sem nome atribuível; a atribuição a Sandoval Feitosa é conjectura de baixa confiança; o minuto exato do início do voto do relator é aproximado; nome do relator aparece como «Efraim pereira da Cruz» na legenda e foi mapeado a Efrain Cruz. Pedido de vista de Rodrigo Limp (1:05:19); item continua pendente."
+  ]
+}

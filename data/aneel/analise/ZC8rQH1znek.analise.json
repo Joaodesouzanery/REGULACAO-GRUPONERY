@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "video_id": "ZC8rQH1znek",
+  "fonte": "legenda automática do YouTube; falantes inferidos; clipe de um item; ts relativos ao clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "36ª RPO 2018",
+  "data": "2018-10-02",
+  "formato": "presencial (clipe de um item da pauta)",
+  "presidente_da_sessao": "André Pepitone (Diretor-Geral)",
+  "diretores_presentes": [
+   "André Pepitone",
+   "Sandoval Feitosa",
+   "Rodrigo Limp",
+   "Efrain Cruz",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe isolado do item 8 da 36ª Reunião Pública Ordinária; ts relativos ao início do clipe (0:00:00).",
+   "Presença dos cinco diretores inferida (relator + vozes de votação na proclamação); a legenda não traz chamada nominal. Ricardo Tili (tag de falante) é o procurador-geral, não diretor; a tag Daniel Danna é erro de legenda para «Aneel»."
+  ]
+ },
+ "itens": [
+  {
+   "id": "8",
+   "ts": "0:00:00",
+   "processo": "48500.000477/2017-37",
+   "interessado": "H. Sobrado Geradora de Energia Solar S.A. (UFV Sobrado 1, 30 MW, Bahia; LER 2015); fundos Prisma como novos controladores",
+   "assunto": "Termo de Intimação 1.082/2017 da SFG com proposta de revogação da autorização da UFV Sobrado 1; análise do plano de transferência de controle societário (art. 4º-C da Lei 9.074/1995)",
+   "tema": [
+    "fiscalização e sanções (revogação de outorga)",
+    "outorgas de geração (solar fotovoltaica)",
+    "leilões (energia de reserva)",
+    "transferência de controle"
+   ],
+   "relator": "Sandoval Feitosa",
+   "resultado": "aprovado por unanimidade: aprovado o plano de transferência de controle; processo de revogação suspenso por 60 dias, SFG autorizada a arquivar após comprovação; se não houver transferência, retoma-se a proposta de revogação; com sugestão do dir. Limp incorporada",
+   "resumo_voto": "Área técnica (NT 35/2018) atestou viabilidade: contrato vinculante com novos controladores, capacidade técnica/financeira (EPC e transformador com a WEG, acesso Coelba, licenças, financiamento BNB em busca), prazo proposto de 12 meses, inferior ao cronograma original. Sem alteração do cronograma do contrato de energia de reserva (início de suprimento em 1/11/2018 permanece). Sugestão de Limp: deixar explícito que seguem inalteradas as obrigações do CER; e discussão sobre penalidades contratuais e regulatórias paralelas (SFG pode instruir processo de responsabilização).",
+   "votos": [
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "relator, aprova o plano e suspende por 60 dias",
+     "ts": "0:13:12",
+     "justificativa": "a lei permite o plano de transferência como alternativa à extinção; implantação efetiva da usina atende ao leilão de reserva",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator com sugestão acatada (explicitar manutenção das obrigações do CER)",
+     "ts": "0:25:00",
+     "justificativa": "dúvida sobre suspensão automática de penalidades e sobre o prazo de início do suprimento no CER",
+     "tom": "questionador",
+     "confianca": "media"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator (pela proclamação); elogia a salvação de empreendimentos renováveis",
+     "ts": "0:21:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Efrain Cruz",
+     "voto": "acompanha o relator (pela proclamação); defende mix de fontes e papel das hidrelétricas",
+     "ts": "0:28:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:32:40",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Atribuição de falas a diretores específicos é inferida: a legenda não identifica os falantes; votos de seguidores pela proclamação (confiança media/baixa).",
+  "Falas de elogio/mix de fontes/Tabajara sem nome na legenda; a menção a «diretor Efrain» por um colega indica que Efrain falou, mas a atribuição exata é incerta. Também a fala sobre usina Tabajara (RO, Ibama/Funai) foi de um diretor não identificado.",
+  "Nomes de fundos/empresas conforme legenda (Prisma, Orange Cinveste?): incertos."
+ ]
+}

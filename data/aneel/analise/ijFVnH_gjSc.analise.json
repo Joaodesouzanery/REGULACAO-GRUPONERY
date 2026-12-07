@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "video_id": "ijFVnH_gjSc",
+    "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos pela legenda e pouco confiáveis; ts = tempo do clipe",
+    "versao_esquema": 1
+  },
+  "reuniao": {
+    "numero": "34ª RPO 2018",
+    "data": "2018-09-18",
+    "formato": "presencial",
+    "presidente_da_sessao": "não identificado (Diretor-Geral; nome não dito no trecho)",
+    "diretores_presentes": [
+      "Rodrigo Limp"
+    ],
+    "ausentes": [],
+    "observacoes": [
+      "Clipe do Item 2 da 34ª RPO (18/09/2018)."
+    ]
+  },
+  "itens": [
+    {
+      "id": "2",
+      "ts": "0:00:00",
+      "processo": "48500.003697/2018",
+      "interessado": "Companhia Energética de Alagoas (CEAL)",
+      "assunto": "Reajuste tarifário anual de 2018 da CEAL, vigência a partir de 28/09/2018: efeito médio de 6,68% (alta tensão 6,89%; baixa tensão 6,61%)",
+      "tema": [
+        "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+        "CDE e encargos setoriais",
+        "distribuidora: CEAL (Alagoas)"
+      ],
+      "relator": "Rodrigo Limp",
+      "resultado": "aprovado por unanimidade (proclamação)",
+      "resumo_voto": "Homologa o reajuste tarifário anual da CEAL (cerca de 1,8 milhão de unidades consumidoras, faturamento anual ~R$ 1,5 bilhão): efeito médio 6,68%; encargos setoriais 2,27%, transmissão -0,70%, compra de energia 4,69%, Parcela B -0,03%, componentes financeiros +0,24%; fixa TUSD/TE, receita das DIT de uso exclusivo, ESS/EER e subvenção CDE de baixa renda. Após o voto, um diretor (não identificado, possivelmente o Diretor-Geral) fez reflexão sobre a composição da tarifa (compra de energia ~40%, encargos ~12%, impostos ~26,5%) e o crescimento dos subsídios (fontes incentivadas, irrigação, baixa renda), defendendo avaliar a continuidade do desconto às fontes incentivadas e discussão com o Congresso.",
+      "votos": [
+        {
+          "diretor": "Rodrigo Limp",
+          "voto": "relator, homologa o reajuste",
+          "ts": "0:00:00",
+          "justificativa": "cálculo consolidado pela SGT (NT 207/2018); efeito médio 6,68% com evolução tarifária 2008-2018 abaixo do IGP-M e IPCA",
+          "confianca": "alta"
+        }
+      ],
+      "sustentacao_oral": "não houve"
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Clipe de um único item: presença dos demais diretores não verificável; a legenda não traz o nome do Diretor-Geral nem dos diretores que apenas acompanham, por isso só são registrados votos de quem foi identificado pelo texto; rótulos de falantes da legenda (ex.: Ricardo Tili, Daniel Danna) são erros do reconhecimento automático e foram ignorados; a longa fala sobre subsídios e encargos setoriais (a partir de ~0:12:00) tem autor não identificado (provavelmente o Diretor-Geral ou outro diretor; a legenda cita «o item do rodrigo»); proclamação unânime em 1214 s; valores numéricos da legenda podem conter erros."
+  ]
+}

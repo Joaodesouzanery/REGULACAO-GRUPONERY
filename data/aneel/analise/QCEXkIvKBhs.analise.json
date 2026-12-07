@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "video_id": "QCEXkIvKBhs",
+  "fonte": "legenda automática do YouTube; falantes inferidos; clipe de um item; ts relativos ao clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "36ª RPO 2018",
+  "data": "2018-10-02",
+  "formato": "presencial (clipe de um item da pauta)",
+  "presidente_da_sessao": "André Pepitone (Diretor-Geral)",
+  "diretores_presentes": [
+   "André Pepitone",
+   "Sandoval Feitosa",
+   "Rodrigo Limp",
+   "Efrain Cruz",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe isolado do item 7 da 36ª Reunião Pública Ordinária; ts relativos ao início do clipe (0:00:00).",
+   "Presença dos cinco diretores inferida (relator + vozes de votação na proclamação); a legenda não traz chamada nominal. Ricardo Tili (tag de falante) é o procurador-geral, não diretor; a tag Daniel Danna é erro de legenda para «Aneel»."
+  ]
+ },
+ "itens": [
+  {
+   "id": "7",
+   "ts": "0:00:00",
+   "processo": "48500.001610/2018-36",
+   "interessado": "Distribuidoras designadas (Acre, Rondônia, Amapá) / RGR",
+   "assunto": "Desempenho das distribuidoras designadas no 3º trimestre de 2017; retorno de vista do diretor Rodrigo Limp; pedido de prorrogação do prazo de vista",
+   "tema": [
+    "distribuidoras designadas (Eletrobras)",
+    "RGR e encargos setoriais",
+    "fiscalização e sanções"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "prazo de vista prorrogado em até oito sessões (mérito não deliberado)",
+   "resumo_voto": "Voto do relator propunha suspender repasses da RGR às distribuidoras do Acre, Rondônia e Amapá; desde a vista houve leilão bem-sucedido e, no caso da Ceron/Amapá (legenda confusa), decisão judicial. Limp quer esperar a conclusão da transferência de controle (limite fim de novembro), pede até 8 sessões e se dispõe a votar antes se a transferência ocorrer antes. Colegiado aprovou.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "pede prorrogação de vista por até oito sessões",
+     "ts": "0:00:19",
+     "justificativa": "aguardar a conclusão da transferência de controle antes de apresentar o voto-vista",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "favorável à prorrogação; proclama",
+     "ts": "0:01:50",
+     "justificativa": "há circunstâncias que vão ocorrer nesse lapso; prudente aguardar",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator; favorável à prorrogação (inferido)",
+     "ts": "0:01:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "favorável à prorrogação (inferido pela proclamação)",
+     "ts": "0:01:47",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Efrain Cruz",
+     "voto": "favorável à prorrogação (inferido pela proclamação)",
+     "ts": "0:01:48",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe curto: só pedido de prorrogação; legenda confusa no trecho do voto («favorável, agora não favorável claro») e sobre qual empresa tem decisão judicial.",
+  "Também registrado no clipe: item 9 (48500.001756/2018-07) foi retirado do bloco e não liberado (fora do escopo deste item)."
+ ]
+}

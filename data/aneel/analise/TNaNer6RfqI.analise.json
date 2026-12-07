@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "video_id": "TNaNer6RfqI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; clipe de um item; ts relativos ao clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "36ª RPO 2018",
+  "data": "2018-10-02",
+  "formato": "presencial (clipe de um item da pauta)",
+  "presidente_da_sessao": "André Pepitone (Diretor-Geral)",
+  "diretores_presentes": [
+   "André Pepitone",
+   "Sandoval Feitosa",
+   "Rodrigo Limp",
+   "Efrain Cruz",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe isolado do item 6 da 36ª Reunião Pública Ordinária; ts relativos ao início do clipe (0:00:00).",
+   "Presença dos cinco diretores inferida (relator + vozes de votação na proclamação); a legenda não traz chamada nominal. Ricardo Tili (tag de falante) é o procurador-geral, não diretor; a tag Daniel Danna é erro de legenda para «Aneel»."
+  ]
+ },
+ "itens": [
+  {
+   "id": "6",
+   "ts": "0:00:01",
+   "processo": "48500.004935/2018-98",
+   "interessado": "Enel Distribuição Rio (sustentação oral de representante da Enel)",
+   "assunto": "Requerimento administrativo com pedido de medida cautelar da Enel Rio para não incluir nos indicadores DEC/FEC (venc. 30/9/2018) os efeitos do desligamento emergencial da LT 138 kV Retiro Saudoso/Itatiaia em 22-23/8/2018 (pessoa na torre; bombeiros)",
+   "tema": [
+    "qualidade do serviço (DEC/FEC, compensações)",
+    "recursos administrativos",
+    "distribuição (Enel Rio, Itatiaia/Resende)"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado por unanimidade: conhecer da cautelar e negar provimento; encaminhar à SRD para decisão de mérito",
+   "resumo_voto": "Sem fumaça do bom direito (hipóteses de exclusão do PRODIST Módulo 8 não se enquadram: sem decreto de emergência/calamidade nem CHNE) nem perigo da demora (compensações a clientes de alta tensão podem ser devolvidas; REN 414 art. 113 não limita). Mérito é da SRD (Portaria 4.845/2017). Sustentação oral da Enel (impacto de quase 0,5 em DEC e FEC, compensações perto de R$ 2 milhões, pedidos de tratamento no regulamento de emergência na AP e de não computar a ocorrência durante consulta). Procuradoria opinou pelo indeferimento da cautelar.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, nega a cautelar e encaminha o mérito à SRD",
+     "ts": "0:23:03",
+     "justificativa": "requisitos da cautelar ausentes; mérito cabe à SRD; tema será tratado na AP sobre continuidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator (pela proclamação) e destaca que o tema de regulamentação de emergência será tratado na AP de continuidade (relatoria dele)",
+     "ts": "0:24:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Efrain Cruz",
+     "voto": "acompanha o relator (pela proclamação) (comentário sobre a falta de norma para casos como o da torre; sem prejuízo ao mérito)",
+     "ts": "0:26:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:31:58",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator (pela proclamação); defende que o consumidor deve ser indenizado e a exceção não pode virar regra",
+     "ts": "0:28:00",
+     "justificativa": "cautelar exige fumaça do bom direito e dano irreparável, inexistentes aqui",
+     "tom": "firme",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Atribuição de falas a diretores específicos é inferida: a legenda não identifica os falantes; votos de seguidores pela proclamação (confiança media/baixa).",
+  "Há três falas de comentário sem nome na legenda (uma que «já atuou em distribuição»; outra «consumidor paga tarifa associada à qualidade»); atribuição a Efrain Cruz/Pepitone/Sandoval é inferida e de confiança baixa.",
+  "Procurador e sustentante (Enel) não são diretores."
+ ]
+}

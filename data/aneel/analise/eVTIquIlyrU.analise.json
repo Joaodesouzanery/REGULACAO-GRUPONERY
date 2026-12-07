@@ -1,0 +1,82 @@
+{
+ "meta": {
+  "video_id": "eVTIquIlyrU",
+  "fonte": "legenda automática do YouTube; falantes inferidos; clipe de um item; ts relativos ao clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "36ª RPO 2018",
+  "data": "2018-10-02",
+  "formato": "presencial (clipe de um item da pauta)",
+  "presidente_da_sessao": "André Pepitone (Diretor-Geral)",
+  "diretores_presentes": [
+   "André Pepitone",
+   "Sandoval Feitosa",
+   "Rodrigo Limp",
+   "Efrain Cruz",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe isolado do item 2 da 36ª Reunião Pública Ordinária; ts relativos ao início do clipe (0:00:00).",
+   "Presença dos cinco diretores inferida (relator + vozes de votação na proclamação); a legenda não traz chamada nominal. Ricardo Tili (tag de falante) é o procurador-geral, não diretor; a tag Daniel Danna é erro de legenda para «Aneel»."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2",
+   "ts": "0:00:00",
+   "processo": "48500.002497/2017-42",
+   "interessado": "ANEEL (SGT); município de São Simão (GO) único contribuinte na AP 56/2017",
+   "assunto": "Resultado da Audiência Pública 56/2017: regulamentação da LC 158/2017 (valor adicionado de energia hidrelétrica para repartição do ICMS); preço médio da energia hidráulica (PMH) no Submódulo 6.6 do PRORET v2.0",
+   "tema": [
+    "regulação normativa (resolução, audiência pública)",
+    "tarifas e revisão tarifária (TAR/PMH)",
+    "tributos (ICMS, LC 158/2017)",
+    "geração hidrelétrica (Itaipu)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a revisão 2.0 do Submódulo 6.6 do PRORET, acrescentando o cálculo do preço médio da energia hidráulica (PMH) comprada pelas distribuidoras, incluindo Itaipu (incremento do relator), e fixa o PMH definitivo de 2018 em R$ 136,41/MWh, substituindo o valor provisório da REH 2.342/2017. Procuradoria viu harmonia com a LC 158/2017; SGT rejeitou todas as sugestões do município de São Simão (lei só admite energia hidráulica; sem pesos locais).",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:11:06",
+     "justificativa": "LC 158/2017 manda considerar toda a energia hidráulica comprada pelas distribuidoras; incluir Itaipu dá coerência ao cálculo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator (pela proclamação); elogia a inclusão de Itaipu",
+     "ts": "0:11:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator (pela proclamação); elogia a sensibilidade do relator",
+     "ts": "0:12:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Efrain Cruz",
+     "voto": "acompanha o relator (pela proclamação); observa que só um município contribuiu na AP e que o tema afeta todos os municípios com usinas",
+     "ts": "0:13:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:15:15",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Atribuição de falas a diretores específicos é inferida: a legenda não identifica os falantes; votos de seguidores pela proclamação (confiança media/baixa).",
+  "Relator = Diretor-Geral, que também proclama. Há ao menos 3 manifestações de elogio/observação sem nome na legenda; o DG agradece «ao diretor Rodrigo» e a Sandoval, mas a terceira voz (prefeitos/ICMS) é de atribuição incerta.",
+  "Valor R$ 136,41 conforme a legenda."
+ ]
+}

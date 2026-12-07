@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "video_id": "IZsFe2OE3kk",
+  "fonte": "legenda automática do YouTube (clipe de um item da 35ª RPO ANEEL, 25/09/2018); falantes inferidos pelo script e pouco confiáveis; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "35ª RPO 2018",
+  "data": "2018-09-25",
+  "formato": "presencial",
+  "presidente_da_sessao": "não identificado (Diretor-Geral proclama o resultado; nome não dito no clipe)",
+  "diretores_presentes": [
+   "Efrain Cruz"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Item 3, sem sustentação oral."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3",
+   "ts": "0:00:10",
+   "processo": "48500.001663/2018-74",
+   "interessado": "Eletrobras Distribuição Alagoas (CEAL; distribuidora designada)",
+   "assunto": "Pedido de reconsideração contra o Despacho 1.062/2018, que deferiu antecipação de componentes financeiros diferidos do processo tarifário de 2017 com recursos da RGR (empréstimo de R$ 48,08 mi); pede parcela complementar",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, componentes financeiros)",
+    "CDE e encargos setoriais (RGR)",
+    "distribuidoras designadas",
+    "recursos administrativos"
+   ],
+   "relator": "Efrain Cruz",
+   "resultado": "aprovado por unanimidade: conhecer e dar provimento, concedendo saldo complementar de ~R$ 11,14 milhões do fundo RGR",
+   "resumo_voto": "SFF reconheceu que o Despacho 1.062 usou valor equivocado (R$ 28,5 mi no Despacho 500; valor correto R$ 17,39 mi) e que faltou atualizar a postergação de 30 dias da redução; saldo complementar recalculado em R$ 11.140.704,01. Condição: aceite à CCEE e termo de aceitação; SFF retifica a tabela 2 do Despacho 500/2018.",
+   "votos": [
+    {
+     "diretor": "Efrain Cruz",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "0:00:45",
+     "justificativa": "erro de cálculo do montante já antecipado reconhecido pela própria SFF no juízo de reconsideração; atende condicionante da Portaria MF 122/2018",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator, por unanimidade (pela proclamação; explicação na discussão do cálculo da diferença de R$ 11 mi)",
+     "ts": "0:10:44",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O clipe não traz chamada de presença nem o nome do Diretor-Geral que proclama o resultado; as etiquetas de falante do .md (ex.: Daniel Danna, Ricardo Tili) são inferência automática e foram desconsideradas. Voto dos demais diretores registrado só pela proclamação (unanimidade), sem nomes: número de votos nominais não fecha com o de presentes. Legenda automática erra números/nomes.",
+  "Valores e datas de despachos na legenda estão confusos (ex.: Despacho 1.102 vs 1.062); mantidos os do corpo do voto."
+ ]
+}

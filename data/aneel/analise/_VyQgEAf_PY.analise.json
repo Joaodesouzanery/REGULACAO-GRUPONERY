@@ -1,0 +1,72 @@
+{
+ "meta": {
+  "video_id": "_VyQgEAf_PY",
+  "fonte": "legenda automática do YouTube (clipe de um item da 35ª RPO ANEEL, 25/09/2018); falantes inferidos pelo script e pouco confiáveis; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "35ª RPO 2018",
+  "data": "2018-09-25",
+  "formato": "presencial",
+  "presidente_da_sessao": "não identificado (Diretor-Geral proclama o resultado; nome não dito no clipe)",
+  "diretores_presentes": [
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Relator Sandoval Feitosa; o voto foi lido pelo diretor Rodrigo Limp (leitura em substituição). Caducidade é decisão do poder concedente (MME); a ANEEL recomenda. Menção à reunião anterior (18/09/2018) em que o voto de Sandoval foi acompanhado por todos os diretores e à Resolução 7.303/2018 (legenda)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "5",
+   "ts": "0:00:10",
+   "processo": "48500.005987/2016 (numeração truncada na legenda)",
+   "interessado": "Eletrosul Centrais Elétricas S.A.; Shanghai Electric Power (SPE SCE Transmissora de Energia); contrato de concessão 01/2015, lote A do leilão 04/2014 (RS; 8 LTs 525 kV e 230 kV, 5 SEs; investimento ~R$ 4,1 bi)",
+   "assunto": "Recomendação ao MME de declaração de caducidade do contrato de concessão 01/2015 após não assinatura do 2º termo aditivo de transferência do controle à SPE da Shanghai Electric até 21/09/2018; abertura de processo para execução da garantia de fiel cumprimento",
+   "tema": [
+    "fiscalização e sanções (caducidade)",
+    "transmissão (outorgas, transferência de controle, atraso de obras)",
+    "leilões (transmissão, nº 4/2018 em 20/12/2018)"
+   ],
+   "relator": "Sandoval Feitosa (voto lido por Rodrigo Limp)",
+   "resultado": "aprovado por unanimidade: encaminhar ao MME proposta de caducidade (art. 38 Lei 8.987/95) e determinar à SCT processo para executar a garantia",
+   "resumo_voto": "Inadimplência total da Eletrosul comprovada (RFT 14/2016, TI 1005/2018); plano de transferência aprovado em 24/10/2017 (Despacho 3.577) com prazo estendido em 2018; Shanghai não apresentou garantia e o contrato não foi assinado até 21/09. Procuradoria pela caducidade. Reoferta do lote no leilão de 20/12/2018 (B3).",
+   "votos": [
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "relator, recomenda caducidade (voto lido por Rodrigo Limp)",
+     "ts": "0:00:40",
+     "justificativa": "inadimplência notória; transferência não concretizada; continuidade do serviço e reoferta no leilão de dezembro; atraso afeta RS e escoamento eólico",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "leu o voto do relator (leitura em substituição); acompanha",
+     "ts": "0:00:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator; parabeniza Sandoval e Limp e lamenta o desfecho (primeiro a falar na discussão)",
+     "ts": "0:16:55",
+     "justificativa": "esforços dos diretores na semana anterior para salvar a transferência não tiveram êxito; R$ 4,1 bi de investimentos; prejuízo ao sistema do RS",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator e proclama por unanimidade (fala longa de histórico; sugere aprimorar o rito e exigir garantias em transferências futuras; tratativas com TCU e leilão de 20/12)",
+     "ts": "0:18:20",
+     "justificativa": "agência agiu em paralelo (caducidade e transferência); 2.169 km de LT e 60 municípios; marco: contrato em 03/2015, operação prevista 03/2018",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O clipe não traz chamada de presença nem o nome do Diretor-Geral que proclama o resultado; as etiquetas de falante do .md (ex.: Daniel Danna, Ricardo Tili) são inferência automática e foram desconsideradas. Voto dos demais diretores registrado só pela proclamação (unanimidade), sem nomes: número de votos nominais não fecha com o de presentes. Legenda automática erra números/nomes.",
+  "Dois diretores falaram na discussão sem nome na legenda (um deles aparentemente o Diretor-Geral que preside e proclama, mas não confirmado). Se Sandoval Feitosa estava presente ou só teve o voto lido por Limp não fica claro: o texto fala em substituição. Número do processo truncado."
+ ]
+}
