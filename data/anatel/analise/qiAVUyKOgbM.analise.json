@@ -1,0 +1,123 @@
+{
+ "meta": {
+  "video_id": "qiAVUyKOgbM",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:15:36); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "17 (extraordinária)",
+  "data": "2021-12-20",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Raphael Garcia (inferido; legenda chama o presidente de «Rafael»)",
+  "diretores_presentes": [
+   "Raphael Garcia",
+   "Vicente Aquino",
+   "Emmanoel Campelo",
+   "Moisés Moreira"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião extraordinária por relevância e urgência (memorando do conselheiro Vicente), com apresentação conjunta dos dois processos de satélites não geoestacionários.",
+   "Nenhum item foi votado: Emmanoel Campelo pediu vista dos dois e a presidência concedeu.",
+   "Próxima reunião ordinária anunciada para 10/02/2022."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:16:43",
+   "processo": "53500.003033/2021",
+   "interessado": "Starlink Brasil Holding Ltda.",
+   "assunto": "Conferência de direito de exploração no Brasil do sistema de satélites não geoestacionários Starlink (constelação de 4.408 satélites), com uso de radiofrequências associadas",
+   "tema": [
+    "satélite não geoestacionário",
+    "outorga / direito de exploração de satélite",
+    "banda larga via satélite",
+    "conectividade rural",
+    "regulação de espectro"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "vista concedida a Emmanoel Campelo (sem deliberação final)",
+   "resumo_voto": "Relator propôs conferir o direito de exploração até 28/03/2027 (cinco anos, em vez de 2033 pedido), sem direito à proteção e sem causar interferência prejudicial aos sistemas não geoestacionários da Kepler (banda Ku) e O3b (banda Ka); preço público de R$ 2.677 (RGSat, art. 38). Item não votado: pedido de vista de Emmanoel Campelo.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova (voto lido: conferir direito de exploração)",
+     "ts": "0:33:12",
+     "justificativa": "coordenação prévia (RGSat, Res. 748/2021), autorização na FCC, aderência ao PDFF; prazo de cinco anos por caráter pioneiro e pedidos em análise em outras administrações",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "0:43:54",
+     "justificativa": "pediu vista dos dois processos antes do debate do item 1; concedida pela presidência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "aguarda a vista",
+     "ts": "0:44:50",
+     "justificativa": "disse que aguardará o conselheiro Emmanoel trazer os processos",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:44:37",
+     "justificativa": "declarou acompanhar o conselheiro Vicente; falante não identificado na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:17:04",
+   "processo": "53500.004349/2020",
+   "interessado": "Swarm / Brasil Satélite Ilimitada (Swarm Technologies; sistema Swarm)",
+   "assunto": "Conferência de direito de exploração no Brasil do sistema de satélites não geoestacionários Swarm (150 satélites, IoT) e adequação de faixas com o sistema Orbcomm",
+   "tema": [
+    "satélite não geoestacionário",
+    "internet das coisas (IoT)",
+    "outorga / direito de exploração de satélite",
+    "coordenação de espectro",
+    "petições extemporâneas"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "vista concedida a Emmanoel Campelo (sem deliberação final)",
+   "resumo_voto": "Relator propôs: não conhecer/indeferir petições extemporâneas da Orbcomm e conhecer/deferir a da Swarm (Súmula 21/2017); conferir direito de exploração até 07/09/2035; Orbcomm libera sub-faixas em até seis meses; Swarm opera nas faixas liberadas e, nas não liberadas, sem proteção e cessando se causar interferência; Superintendência adequa direitos após seis meses. Item não votado: vista de Emmanoel Campelo.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova (voto lido: conferir direito de exploração)",
+     "ts": "0:34:34",
+     "justificativa": "faixas já liberadas pela Orbcomm nos EUA; prazo de seis meses para liberar no Brasil (Res. 671/2016, art. 12); convivência Orbcomm e Swarm",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "0:43:54",
+     "justificativa": "pediu vista dos dois processos antes do debate do item 1; concedida pela presidência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "aguarda a vista",
+     "ts": "0:44:50",
+     "justificativa": "disse que aguardará o conselheiro Emmanoel trazer os processos",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; nomes e números de processo parciais (53500.003033/2021 e 53500.004349/2020 reconstruídos).",
+  "Quem preside não é nomeado: a legenda trata o presidente por «Rafael»; atribuído a Raphael Garcia por inferência (mandatos.json não resolve a presidência em 12/2021: mandato de Euler terminou em 04/11/2021 e Baigorri assume em 04/2022). Confiança baixa.",
+  "A legenda cita Baigorri na saudação inicial, mas não há fala identificável dele; não registrado como presente.",
+  "O voto «acompanhando o Conselheiro Vicente» aos 0:44:37 tem falante não identificado (possivelmente Baigorri); registrado como não identificado.",
+  "Moisés Moreira: fala sobre aguardar a vista é inferida de trecho confuso da legenda; confiança baixa.",
+  "Não há «unânime» na legenda; itens sem resultado final por vista."
+ ]
+}

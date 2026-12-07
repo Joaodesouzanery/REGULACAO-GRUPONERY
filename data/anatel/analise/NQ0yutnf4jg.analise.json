@@ -1,0 +1,508 @@
+{
+ "meta": {
+  "video_id": "NQ0yutnf4jg",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "896",
+  "data": "2021-02-25",
+  "formato": "virtual (videoconferência)",
+  "presidente_da_sessao": "Leonardo Euler",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Baigorri"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária 896, com pauta de 48 itens e 3 pedidos de vista; abertura aos 0:08:57 do vídeo.",
+   "Inversão de pauta pela sustentação oral da Vero nos itens 12 e 46; item 29 e vistas 3 e 2 na sequência.",
+   "Item 2 em vista (edital do 5G) ocupa mais de 4 horas, com problemas de áudio e eco (Teams) durante o voto-vista; o ministro do TCU Raimundo Carreiro acompanha a sessão; reunião encerrada tarde da noite, próxima ordinária em 25/3/2021.",
+   "Itens aprovados por unanimidade pelo bloco anunciado: Campelo 1-11; Moreira 13-26; Baigorri 27 e 30-33; Aquino 34-45 e 48; assuntos não detalhados na legenda."
+  ]
+ },
+ "itens": [
+  {
+   "id": "atas-895-e-13ext",
+   "ts": "0:09:30",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Aprovação das atas da 895ª reunião ordinária (4/2/2021) e da 13ª reunião extraordinária (1/2/2021) e da pauta",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "aprovadas (todos de acordo)",
+   "resumo_voto": "Presidente propõe aprovar as atas e a pauta; conselheiros respondem de acordo.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "propõe aprovação das atas e da pauta",
+     "ts": "0:09:30",
+     "justificativa": "todos de acordo",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1-11",
+   "ts": "0:11:48",
+   "processo": "",
+   "interessado": "Conselho Diretor / superintendências",
+   "assunto": "Itens 1 a 11 da pauta do conselheiro Emmanoel Campelo (não detalhados na sessão)",
+   "tema": [
+    "itens consensuais"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado por unanimidade (bloco anunciado pela secretaria)",
+   "resumo_voto": "Aprovados por unanimidade no bloco; assuntos não declarados na legenda.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova (unanimidade anunciada)",
+     "ts": "0:11:48",
+     "justificativa": "item aprovado sem destaque, em bloco",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13-26",
+   "ts": "0:11:48",
+   "processo": "",
+   "interessado": "Conselho Diretor / superintendências",
+   "assunto": "Itens 13 a 26 da pauta do conselheiro Moisés Moreira (exceto comentário sobre o item 24)",
+   "tema": [
+    "itens consensuais"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado por unanimidade (bloco anunciado pela secretaria)",
+   "resumo_voto": "Aprovados por unanimidade no bloco; assuntos não declarados na legenda.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova (unanimidade anunciada)",
+     "ts": "0:11:48",
+     "justificativa": "item aprovado sem destaque, em bloco",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "ts": "0:13:29",
+   "processo": "",
+   "interessado": "Conselho Diretor / superintendências",
+   "assunto": "Revisão da Portaria 927/2015: resolução interna do processo de regulamentação da Anatel, alinhada ao Decreto 10.411/2020, com incorporação da avaliação de resultado regulatório (ARR) à agenda regulatória",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "AIR/ARR",
+    "institucional"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado por unanimidade (bloco anunciado pela secretaria)",
+   "resumo_voto": "Aprovado por unanimidade. Moreira destaca que a resolução interna substitui a portaria, alinha-se ao Decreto 10.411/2020, dá mais robustez e transparência à agenda regulatória e formaliza o monitoramento de eficácia e efetividade.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova (unanimidade anunciada)",
+     "ts": "0:13:29",
+     "justificativa": "resolução interna substitui a portaria 927/2015; incorpora ARR à agenda regulatória e formaliza monitoramento de eficácia; alinhada ao Decreto 10.411/2020",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "27-33",
+   "ts": "0:11:48",
+   "processo": "",
+   "interessado": "Conselho Diretor / superintendências",
+   "assunto": "Itens 27 e 30 a 33 da pauta do conselheiro Baigorri (não detalhados na sessão)",
+   "tema": [
+    "itens consensuais"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovado por unanimidade (bloco anunciado pela secretaria)",
+   "resumo_voto": "Aprovados por unanimidade no bloco; assuntos não declarados na legenda.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "relator, aprova (unanimidade anunciada)",
+     "ts": "0:11:48",
+     "justificativa": "item aprovado sem destaque, em bloco",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "34-45-48",
+   "ts": "0:11:48",
+   "processo": "",
+   "interessado": "Conselho Diretor / superintendências",
+   "assunto": "Itens 34 a 45 (exceto comentário sobre o 44) e 48 da pauta do conselheiro Vicente Aquino",
+   "tema": [
+    "itens consensuais"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por unanimidade (bloco anunciado pela secretaria)",
+   "resumo_voto": "Aprovados por unanimidade no bloco; assuntos não declarados na legenda.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova (unanimidade anunciada)",
+     "ts": "0:11:48",
+     "justificativa": "item aprovado sem destaque, em bloco",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "44",
+   "ts": "0:15:30",
+   "processo": "",
+   "interessado": "Conselho Diretor / superintendências",
+   "assunto": "Inclusão na agenda regulatória 2021-2022 da iniciativa nº 28: reavaliação da regulamentação de aplicação de recursos do FUST (Lei 14.109/2020)",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "FUST",
+    "universalização"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por unanimidade (bloco anunciado pela secretaria)",
+   "resumo_voto": "Aprovado por unanimidade. Aquino destaca que a iniciativa visa viabilizar em nível regulamentar a Lei 14.109/2020, que eliminou a restrição do FUST à telefonia fixa em regime público e permite apoiar banda larga.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova (unanimidade anunciada)",
+     "ts": "0:15:30",
+     "justificativa": "proposta sua acolhida por unanimidade; implementa em nível regulamentar a nova lei do FUST",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "vista-1",
+   "ts": "0:10:45",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Pedido de vista nº 1 da pauta do presidente Leonardo Euler: prorrogação do prazo de vista por 120 dias",
+   "tema": [
+    "pedido de vista",
+    "institucional"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "prorrogação automática do pedido de vista por 120 dias",
+   "resumo_voto": "Secretaria anuncia prorrogação automática por 120 dias; matéria não debatida.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pedido de vista prorrogado (automático)",
+     "ts": "0:10:45",
+     "justificativa": "anúncio da secretaria; sem fala do diretor",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "0:18:14",
+   "processo": "53500.0229?1/2020 (número incompleto na legenda)",
+   "interessado": "Vero S.A. (Lafaete Provedor de Internet e Telecomunicações Ltda.)",
+   "assunto": "Pedido de reconsideração da Vero S.A. (sucessora por incorporação da Lafaete) contra o Acórdão 566/2020, que extinguiu por renúncia as autorizações de uso de radiofrequências (SCM, 2570-2585 e 2585-2620 MHz, lotes H e I, licitação 2/2015); discute se as parcelas vincendas do preço público continuam devidas; com sustentação oral do advogado Tomás Paiva (inversão de pauta, julgado em conjunto com o item 46)",
+   "tema": [
+    "recursos administrativos",
+    "pedido de reconsideração",
+    "preço público pelo direito de uso de radiofrequência",
+    "renúncia de outorga",
+    "SCM",
+    "pequenos prestadores (PPP)",
+    "telecom"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "conhecido e negado provimento ao pedido de reconsideração (mantido o Acórdão 566/2020); alegações adicionais conhecidas nos termos da Súmula 21 e pedidos indeferidos (incluindo o de conexão com o outro processo); julgado em conjunto com o item 46",
+   "resumo_voto": "Campelo: o termo de autorização e o edital 2/2015 (item 5.7) preveem pagamento integral do preço público mesmo em caso de extinção; o art. 15 do regulamento de PPDUR (Res. 695/2018) é posterior ao certame e não retroage (ato jurídico perfeito, vinculação ao edital). Tomás Paiva defendeu nova interpretação com base na proporcionalidade, em cerca de R$ 3 milhões e no papel dos PPPs. Aquino e Moreira acompanham integralmente.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:27:45",
+     "justificativa": "pagamento das parcelas vincendas é devido: obrigação contratual do termo de autorização e do edital; art. 15 do PPDUR não retroage; propõe também indeferir pedido de conexão processual",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator sem ressalva",
+     "ts": "0:54:13",
+     "justificativa": "relator do item 46, de mesma matéria; fundamentos do item 12 se encaixam «como uma luva» no seu",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:54:53",
+     "justificativa": "acompanha integralmente os argumentos do relator reforçados por Aquino; parabeniza o advogado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (proclama resultado)",
+     "ts": "0:56:24",
+     "justificativa": "proclama conhecer e negar provimento nos termos da análise do relator; elogia a sustentação e o trabalho da agência com PPPs",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "46",
+   "ts": "0:52:47",
+   "processo": "",
+   "interessado": "Vero S.A. (sucessora da City 10)",
+   "assunto": "Pedido de reconsideração da Vero em processo análogo ao do item 12 (autorizações de uso de radiofrequência extintas por renúncia, parcelas vincendas); relator Vicente Aquino; a Vero renunciou à segunda sustentação oral; julgado em conjunto com o item 12",
+   "tema": [
+    "recursos administrativos",
+    "pedido de reconsideração",
+    "preço público pelo direito de uso de radiofrequência",
+    "renúncia de outorga",
+    "SCM",
+    "telecom"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "conhecido e negado provimento ao pedido de reconsideração, nos termos da análise do relator",
+   "resumo_voto": "Aquino abre mão de relatar: a deliberação e os fundamentos de Campelo no item 12 são os mesmos do seu item 46.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, conhece e nega provimento (abre mão de ler o voto)",
+     "ts": "0:52:47",
+     "justificativa": "fundamentação de Campelo se encaixa nos fundamentos do seu item; mesma deliberação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha (vota no mesmo sentido do item 12)",
+     "ts": "0:55:50",
+     "justificativa": "mesmo voto do item 12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha os relatores em ambos os casos",
+     "ts": "0:55:58",
+     "justificativa": "acompanha integralmente os relatores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (proclama resultado)",
+     "ts": "0:56:24",
+     "justificativa": "promulgação vale para os itens 12 e 46",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "29",
+   "ts": "0:56:55",
+   "processo": "53500.027376/2020",
+   "interessado": "Superintendência de Outorga e Recursos à Prestação (SOR); setor de equipamentos Wi-Fi",
+   "assunto": "Atualização do Ato 14.448/2017 (requisitos técnicos de avaliação da conformidade de equipamentos de radiocomunicação de radiação restrita) para incluir equipamentos na faixa de 5925 a 7125 MHz (6 GHz, uso não licenciado, Wi-Fi 6E); retorno da consulta pública 82/2020",
+   "tema": [
+    "regulação normativa",
+    "espectro 6 GHz",
+    "Wi-Fi 6",
+    "equipamentos de radiação restrita",
+    "avaliação de conformidade",
+    "telecom"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovado (requisitos técnicos aprovados nos termos da análise do relator; unanimidade não declarada expressamente)",
+   "resumo_voto": "Baigorri mantém a proposta da consulta pública (relatoria original de Campelo): condições de uso para toda a faixa de 1200 MHz, sem limite de canal de 320 MHz, emissões espúrias fora de faixa de -27 dBm/MHz mantidas para equipamentos de muito baixa potência (VLP), e determina monitoramento pela SOR em seis meses, por causa da convivência com sistemas de transporte inteligente (ITS) em 5850-5925 MHz. Demais conselheiros seguem.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "relator, aprova",
+     "ts": "0:57:25",
+     "justificativa": "manter a proposta da consulta pública; faixa inteira para Wi-Fi 6; monitoramento em seis meses dos limites de emissões espúrias do VLP; alinhamento a padrões internacionais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator (antecipa voto)",
+     "ts": "1:07:25",
+     "justificativa": "proposta totalmente aderente ao voto que proferiu na consulta pública",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:07:45",
+     "justificativa": "destaca aplicações de realidade aumentada/virtual e IoT; confia na proposta da área técnica e na padronização dos EUA",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator (aprova)",
+     "ts": "1:12:01",
+     "justificativa": "parabeniza a área técnica e Baigorri; proposta construída com parâmetros internacionais e contribuições devidamente consideradas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (aprova)",
+     "ts": "1:13:43",
+     "justificativa": "complementa o arcabouço para o Wi-Fi 6; destaca o debate amplo (comitê de espectro e órbita, consulta pública); promulga a aprovação",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista-3",
+   "ts": "1:16:37",
+   "processo": "",
+   "interessado": "Superintendência de Controle de Obrigações (SCO)",
+   "assunto": "Pedido de vista nº 3 (vista de Baigorri; relator Emmanoel Campelo): alteração da metodologia de cálculo do valor base das multas por infrações a direitos e garantias dos usuários (Portaria 791/2014); submissão à consulta pública por 45 dias",
+   "tema": [
+    "fiscalização e sanções",
+    "multa",
+    "direitos dos usuários",
+    "metodologia de cálculo de sanção",
+    "consulta pública",
+    "regulação normativa",
+    "telecom"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovada a submissão à consulta pública por 45 dias da proposta de resolução interna, nos termos da análise do relator com os acréscimos do voto-vista de Baigorri",
+   "resumo_voto": "Baigorri (vistante) acompanha a análise 269/2020 de Campelo e acrescenta: infração sistêmica pode atingir só parte da base de usuários, ajustes nos fatores dano e tempo, exclusão da conduta oferta discriminatória da tabela. Campelo acolhe todas as sugestões; Moreira e Aquino acompanham; Euler concorda.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "voto-vista: acompanha o relator com acréscimos",
+     "ts": "1:17:08",
+     "justificativa": "preenche lacunas: infrações sistêmicas com usuários atingidos definidos caso a caso, ajustes em dano e tempo, exclusão de oferta discriminatória, ajuste proporcional do fator tempo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova e acolhe os acréscimos do vistante",
+     "ts": "1:23:38",
+     "justificativa": "sugestões absolutamente aderentes à sua proposta, sem divergência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com os acréscimos do vistante",
+     "ts": "1:24:20",
+     "justificativa": "antecipa voto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator e o vistante",
+     "ts": "1:24:50",
+     "justificativa": "aprova atualização em favor do consumidor; como presidente do CEDUS valoriza a matéria; maior peso a condutas mais danosas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator com os acréscimos (proclama)",
+     "ts": "1:27:30",
+     "justificativa": "manifesta concordância e submete à consulta pública por 45 dias",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2-vista",
+   "ts": "1:28:05",
+   "processo": "",
+   "interessado": "Anatel; operadoras de telecomunicações; pequenos prestadores (PPPs); operadores de satélite (FSS); radiodifusores (TVRO)",
+   "assunto": "Edital de licitação (5G) para autorização de uso de radiofrequências nas faixas de 700 MHz, 2,3 GHz, 3,5 GHz e 26 GHz, com regulamentos de condições de uso de 3,5 GHz (Res. 711/2019) e 24,25-27,5 GHz; relator Baigorri (análise 13/2021); voto-vista do presidente Leonardo Euler (vista pedida na 13ª RE de 1/2/2021); com presença do ministro do TCU Raimundo Carreiro",
+   "tema": [
+    "leilão de espectro 5G",
+    "edital de licitação de radiofrequências",
+    "faixa de 3,5 GHz",
+    "faixa de 700 MHz",
+    "faixa de 26 GHz",
+    "compromissos de abrangência",
+    "5G standalone (NR release 16)",
+    "PAIS / Norte Conectado",
+    "rede privativa da administração pública federal",
+    "TVRO / banda C / banda Ku",
+    "ressarcimento de estações FSS",
+    "competição / PPPs",
+    "regularidade fiscal",
+    "regulação normativa",
+    "TCU",
+    "telecom"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovada a minuta de edital nos termos da análise do relator com os ajustes do voto-vista da presidência (ressarcimento de estações FSS licenciadas, 26 GHz associável apenas ao SCM, regularidade fiscal municipal, ajustes gerais de redação) e do voto de Moisés Moreira (itens 6.3 e 7.4 do Anexo 4 e regionalização de lotes de 700 MHz); aprovadas ainda as alterações da Res. 711/2019 e a proposta de regulamento da faixa de 24,25-27,5 GHz",
+   "resumo_voto": "Euler, em divergência parcial, propôs: PAIS e rede privativa financiados por todas as faixas com distribuição linear e vedação de novos aportes, execução em aporte único em 60 dias com escolha do Ministério em 90 dias; troca de municípios nas metas do 5G por conjuntos de mesma população na mesma macrorregião; padrão 5G NR release 16 só a partir de 1/1/2025; kits de TVRO sem custo de instalação na precificação; antecipação do uso do 3,5 GHz também em áreas delimitadas; quatro lotes de 100 MHz (três nacionais e um regional); fim do limite de dois lotes regionais; manter cláusulas de litigiosidade (hipótese de excluir 3625-3700 MHz); regularidade fiscal municipal; 26 GHz só SCM. Baigorri aceitou os pontos de FSS, fiscal, 26 GHz e redação e os ajustes de Moreira, mantendo o restante (release 16 imediato, cinco lotes de 80 MHz, limite de lotes regionais). Moreira e Aquino seguiram majoritariamente o relator; Campelo seguiu em boa parte o vistante.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "relator: mantém a proposta e acolhe parte do voto-vista e os ajustes de Moreira",
+     "ts": "4:52:52",
+     "justificativa": "política pública deve se sobrepor à lógica de mercado: edital para muitos, com release 16 imediato; acata ressarcimento FSS licenciado, regularidade fiscal, 26 GHz só SCM, redação, itens 6.3, 7.4 e regionalização de 700 MHz",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: diverge parcialmente do relator",
+     "ts": "1:30:10",
+     "justificativa": "insegurança e imprevisibilidade prejudicam o interesse público; release 16 apenas em 2025; quatro lotes de 100 MHz; lotes regionais sem limite; cláusulas de litigiosidade; segue a literalidade da Portaria 1924/2021 para PAIS e rede privativa",
+     "confianca": "alta",
+     "tom": "argumentativo, longo e técnico, com cortesias aos pares"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com ajustes; acompanha o vistante em parte e diverge nos demais pontos",
+     "ts": "4:16:22",
+     "justificativa": "mantém 400 MHz, lotes nacionais e regionais, release 16 imediato, execução pela EAF e supressão das cláusulas de litigiosidade; acompanha vistante em FSS, 26 GHz-SCM e regularidade fiscal; propõe ajustes nos itens 6.3 e 7.4 (31/7/2022) e regionalização do bloco de 700 MHz",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator; acolhe parte do voto-vista e integralmente o voto de Moreira",
+     "ts": "4:58:51",
+     "justificativa": "release 16 pleno, quatro blocos nacionais, bloco regional para PPPs; acompanha vistante em 26 GHz-SCM, licenciamento de estações terrenas, regularidade fiscal e redação; apoia antecipação do cronograma e regionalização de 700 MHz",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator com ressalvas; adota a maior parte do voto-vista; diverge de Moreira em 7.4 e na regionalização de 700 MHz",
+     "ts": "5:12:06",
+     "justificativa": "apoia PAIS/rede privativa em todas as faixas, troca de municípios, quatro lotes de 100 MHz, fim do limite regional, release 16 só em 2025 e cláusula de litigiosidade; acompanha o item 6.3 de Moreira",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "28",
+   "ts": "0:10:45",
+   "motivo": "destaque de Baigorri para retirada de pauta (sem debate na sessão)"
+  },
+  {
+   "id": "47",
+   "ts": "0:10:45",
+   "motivo": "destaque de Vicente Aquino para retirada de pauta (sem debate na sessão)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados (Baigorri aparece como Bigorre/Baig; Campelo como Emanuel/Manuel; Anatel como Natel; Euler como Leonardo de Moraes).",
+  "O marcador de falantes lista Juarez Quadros e Aníbal Diniz, mas seus mandatos já tinham terminado (2018 e 2019); eles foram apenas citados. Presentes: Euler, Campelo, Moreira, Aquino e Baigorri.",
+  "Presidente da sessão inferido pelo conteúdo e por data: Leonardo Euler (Diretor-Presidente de 5/11/2018 a 4/11/2021, mandatos.json); voto de proclamação do presidente com confiança média.",
+  "Itens aprovados em bloco (1-11, 13-26, 27-33, 34-48): só consta o voto do relator do bloco; os demais votaram por unanimidade segundo o anúncio da secretaria, sem atribuição individual nem assunto na legenda.",
+  "Numerações de processo incompletas ou truncadas na legenda (item 12, vista 3, item 46) foram omitidas.",
+  "No item 29 a unanimidade não é declarada com essa palavra; o resultado é aprovação nos termos do relator, e o valor do limite de emissões espúrias (-27 dBm/MHz) é inferido de «menos 7 dbm por MHz» da legenda.",
+  "Item 2 (edital 5G): votos de Moreira, Aquino e Campelo são resumos por pontos; ts dos votos de Moreira e Campelo são do início da fala; o texto do voto-vista foi lido de forma extensa e a legenda tem trechos truncados.",
+  "Áudio com eco e interrupção durante o voto-vista (aprox. 1h50 a 2h); o item 12 foi relido do início após problema técnico."
+ ]
+}

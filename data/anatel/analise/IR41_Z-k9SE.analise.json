@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "video_id": "IR41_Z-k9SE",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; votos de ts aproximado para quem acompanha",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "16ª Extraordinária",
+  "data": "2021-09-24",
+  "formato": "reunião extraordinária do Conselho Diretor",
+  "presidente_da_sessao": "Leonardo Euler (Presidente do Conselho Diretor)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Baigorri"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião extraordinária com item único: aprovação final do edital de licitação do 5G (700 MHz, 2,3 GHz, 3,5 GHz e 26 GHz), após o pedido de vista de Moisés Moreira na 15ª reunião extraordinária (13/09/2021) e o acórdão 2032/2021 do TCU.",
+   "Resultado não unânime por ponto: Euler vencido na margem de 20% da TVRO; Campelo e Euler vencidos na flexibilização da ordem de atendimento (9.2.14); Campelo vencido no prazo de 45 dias da EAF (prevaleceu 70, em acordo com o voto-vista).",
+   "A sessão cita a presença do procurador-geral substituto Igor Ferreira e da secretária do Conselho Diretor, Letícia."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:07:59",
+   "processo": "53500.004083/2018 (número parcialmente legível na legenda)",
+   "interessado": "Anatel / Ministério das Comunicações",
+   "assunto": "Minuta final de edital de licitação para uso de radiofrequências (700 MHz, 2,3 GHz, 3,5 GHz e 26 GHz) para serviços móveis, inclusive 5G, após acórdão 2032/2021 do TCU; voto-vista de Moisés Moreira",
+   "tema": [
+    "leilão de espectro 5G",
+    "edital de licitação",
+    "faixas 700 MHz, 2,3 GHz, 3,5 GHz e 26 GHz",
+    "TCU",
+    "compromissos de cobertura e abrangência",
+    "migração TVRO banda C para banda Ku (EAF)",
+    "conectividade de escolas públicas",
+    "rede privativa da administração pública federal e infovias PAZ",
+    "pequenos provedores e lotes regionais"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado, com acréscimos do voto-vista; sem unanimidade em pontos específicos",
+   "resumo_voto": "Edital aprovado conforme a análise do relator com os acréscimos do voto-vista. Pontos decididos: margem operacional de 20% mantida (Euler vencido); sem flexibilização da ordem de atendimento dos municípios (relator Campelo e Euler vencidos); prazo de 70 dias para constituição da EAF (Campelo vencido); governança própria (GAEC/EACE) para conectividade de escolas na faixa de 26 GHz; novo Anexo 4B sobre PAZ e rede privativa; segundo aporte à EAF e ajustes dos compromissos dos lotes de 20 MHz; documentos até 27/10/2021 e sessão de propostas em 04/11/2021.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "voto-vista: acompanha o relator com ajustes e diverge em pontos",
+     "ts": "0:08:49",
+     "justificativa": "Mantém a margem operacional de 20% na migração da TVRO (saldo remanescente volta ao Tesouro); diverge do relator na flexibilização da ordem de atendimento (9.2.14), no prazo de constituição da EAF (70 dias em vez de 45) e no segundo aporte (120 dias após o primeiro); propõe o GAEC e a EACE para conectividade de escolas (Anexo 4C), novo Anexo 4B (infovias PAZ e rede privativa) e retificação do acórdão 242/2021 sobre saldos dos 700 MHz",
+     "tom": "técnico, longo, colaborativo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova (complementação de análise; vencido em dois pontos)",
+     "ts": "1:16:50",
+     "justificativa": "Acata o novo GAEC/EACE e os ajustes da maior parte do voto-vista; mantém a flexibilização da ordem de atendimento dos municípios (9.2.14: nova entrante, desocupação prévia, preservação de população atendida; argumenta competição e 860 municípios pouco competitivos) e o prazo de 45 dias para a EAF; propõe 27/10/2021 para recebimento de documentos e 04/11/2021 para a sessão de propostas de preço",
+     "tom": "técnico, firme nas divergências, cordial",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o voto-vista (Moisés Moreira) com os ajustes; acompanha o relator nos demais pontos",
+     "ts": "1:52:57",
+     "justificativa": "Defende a não flexibilização para proteger a atratividade dos lotes regionais para provedores de pequeno porte (cidades com menos de 30 mil habitantes); apoia o GAEC e a EACE para escolas; concorda com 04/11",
+     "tom": "enfático, elogioso ao voto-vista",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator com os ajustes do voto-vista (Moisés Moreira)",
+     "ts": "2:19:54",
+     "justificativa": "Manifestação curta; concorda com a data de 04/11 para a sessão de propostas; pela contagem do resultado anunciado, acompanha a divergência do voto-vista na não flexibilização e no prazo da EAF",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator e o voto-vista com ressalvas; vencido na margem de 20%",
+     "ts": "2:20:37",
+     "justificativa": "Diverge e fica vencido ao pedir a exclusão da margem operacional de 20% (acata a recomendação 9.2.15.3 do TCU); na flexibilização da ordem de atendimento e no prazo de 45 dias para a EAF acompanha o relator (vencido na flexibilização); acompanha o voto-vista na postergação de 30 dias, antecipação do uso da faixa e demais ajustes",
+     "tom": "cortês, fundamentado, aborda política pública da TV digital",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros (nomes, siglas EAF/GAISP/GAEC, números e datas); siglas conferidas pelo contexto.",
+  "Número do processo parcialmente legível; resultado foi anunciado por ponto, de forma resumida, pelo Presidente.",
+  "Presidente da sessão não nomeado de forma explícita na legenda: inferido como Leonardo Euler (Presidente do Conselho Diretor até 04/11/2021, mandatos.json), com confiança alta pela fala sobre o próprio mandato como presidente.",
+  "Voto de Baigorri (fala curta) inferido pela contagem do resultado anunciado; confiança media. Unanimidade não declarada na legenda; resultado registrado como aprovado com vencidos parciais.",
+  "Juarez Quadros e Aníbal Diniz aparecem no rótulo de falantes inferidos mas não participaram (Diniz citado como ex-conselheiro); não foram considerados presentes."
+ ]
+}

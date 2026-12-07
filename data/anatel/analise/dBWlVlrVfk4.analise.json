@@ -1,0 +1,35 @@
+{
+  "meta": {"video_id": "dBWlVlrVfk4", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "21ª Reunião Extraordinária", "data": "2022-05-24", "formato": "videoconferência",
+    "presidente_da_sessao": "Baigorri (Presidente do Conselho Diretor)",
+    "diretores_presentes": ["Baigorri", "Artur Coimbra", "Emmanoel Campelo", "Moisés Moreira", "Vicente Aquino"],
+    "ausentes": [],
+    "observacoes": ["Reunião extraordinária com um único item, convocada por urgência para atender ao cronograma apresentado ao TCU (acórdão 3076/2016, item 9.1).", "Próxima reunião ordinária anunciada para 2 de junho de 2022."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:05:07",
+      "processo": "53500.0048xx/2022 (número incompleto na legenda)", "interessado": "Anatel; concessionárias de STFC",
+      "assunto": "Reavaliação pontual do Regulamento de Adaptação das concessões do STFC para autorizações (Resolução 741/2021): consulta pública de 45 dias sobre a minuta de alteração (ampliação do rol de projetos de compromisso de investimento) e sobre a operacionalização do termo único de autorização; determina complemento da AIR pela SPR.",
+      "tema": ["adaptação de concessão STFC para autorização", "compromissos de investimento", "regulação normativa (resolução, consulta pública, AIR)", "termo único de autorização", "institucional/TCU"],
+      "relator": "Artur Coimbra",
+      "resultado": "aprovado: submissão à consulta pública por 45 dias",
+      "resumo_voto": "Relator propõe 10 projetos de investimento (inclui fibra, rede de acesso fixa, SMP em rodovias federais e estaduais, adensamento de ERBs e roaming), faz dois ajustes redacionais no art. 16, dispensa a consulta interna e propõe consultar a sociedade também sobre o termo único (risco de coligadas não transferirem outorgas), com complemento da AIR. Os demais conselheiros acompanham integralmente.",
+      "votos": [
+        {"diretor": "Artur Coimbra", "voto": "relator, aprova", "ts": "0:06:30", "justificativa": "Reduz o risco de insuficiência de projetos para perfazer o valor econômico da adaptação após o PGMU e o leilão do 5G; propõe consulta de 45 dias, ajustes no art. 16 e consulta sobre a operacionalização do termo único.", "confianca": "alta"},
+        {"diretor": "Emmanoel Campelo", "voto": "acompanha o relator", "ts": "0:30:12", "justificativa": "Como relator do regulamento vigente, concorda com ampliar os projetos e com submeter o termo único novamente à sociedade diante das operações societárias e do novo cenário de mercado.", "confianca": "alta"},
+        {"diretor": "Moisés Moreira", "voto": "acompanha o relator", "ts": "0:35:33", "justificativa": "Faz das palavras de Campelo as suas e acompanha o relatório integralmente.", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "acompanha o relator", "ts": "0:35:50", "justificativa": "Elogia a análise; a proposta se espelha na revisão do PERT, de sua relatoria, também a ir à consulta; acompanha integralmente.", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "acompanha o relator", "ts": "0:40:51", "justificativa": "Acompanha o relator integralmente e proclama o resultado.", "tom": "neutro", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática confusa: número do processo incompleto; nome do relator aparece como Arthur/Artur Coimbra.",
+    "Presidente não nomeado na legenda: conduz e vota por último; atribuído a Baigorri (Presidente do Conselho Diretor de 13/04/2022 a 04/11/2026 conforme mandatos.json), confiança média.",
+    "Unanimidade não declarada expressamente na legenda; todos os votos registrados acompanham o relator.",
+    "ts de Moisés Moreira e Vicente Aquino aproximados; a legenda confunde a fala de Vicente."
+  ]
+}

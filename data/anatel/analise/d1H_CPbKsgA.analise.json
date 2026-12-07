@@ -1,0 +1,35 @@
+{
+  "meta": {"video_id": "d1H_CPbKsgA", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:06:45); ts de quem não fala em voto próprio são aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "15ª Reunião Extraordinária", "data": "2021-09-13", "formato": "reunião extraordinária do Conselho Diretor (com acompanhamento do ministro do TCU Raimundo Carreiro)",
+    "presidente_da_sessao": "Leonardo Euler (Presidente do Conselho Diretor)",
+    "diretores_presentes": ["Leonardo Euler", "Emmanoel Campelo", "Moisés Moreira", "Vicente Aquino", "Baigorri"],
+    "ausentes": [],
+    "observacoes": ["Reunião extraordinária convocada por relevância e urgência (memorandos 53 e 54 do gabinete do conselheiro Emmanoel Campelo) para deliberar o edital do 5G após o Acórdão 2032/2021 do TCU.", "Houve pedido de vista de Moisés Moreira; a matéria não foi decidida. Encerramento informa que a próxima reunião do Conselho Diretor é em 30/09/2021.", "Campelo solicitou ao Presidente nova extraordinária no dia seguinte (16h30); Euler propôs antecipar a reunião ordinária de 30/09 para a semana seguinte; Moisés pediu 2 a 3 dias para definir data e disse poder solicitar extraordinária a qualquer momento."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:08:11",
+      "processo": "53500.004483/2018", "interessado": "Anatel (edital de licitação 5G)",
+      "assunto": "Ajustes na minuta do edital de licitação de radiofrequência (700 MHz, 2,3 GHz, 3,5 GHz e 26 GHz) para serviços de telecomunicações, inclusive 5G, em atendimento ao Acórdão 2032/2021 do TCU",
+      "tema": ["telecom_outorga", "leilão 5G", "espectro / radiofrequência", "institucional / TCU", "conectividade de escolas", "migração TVRO (banda C para banda Ku)"],
+      "relator": "Emmanoel Campelo", "resultado": "pedido de vista (Moisés Moreira); sem deliberação nesta sessão",
+      "resumo_voto": "Relator acolheu as 11 determinações do TCU (vedação de outorga direta de lotes desertos sem chamamento público, garantias de execução pela F-1, verificação do spectrum cap após a proponente vencedora, atualização de preços) e recomendações (conectividade de escolas públicas por aporte de 90% das propostas do 26 GHz, antecipação da desocupação do 3,5 GHz em áreas menores que o município, inversão de metas). Divergiu da área técnica ao manter a primeira meta de 5G nas capitais em 31/07/2022; inverteu a ordem de licitação dos lotes remanescentes de 3,5 GHz (nacionais antes dos regionais); no 26 GHz propôs 16 blocos de 200 MHz por 20 anos na 1ª rodada e até 16 blocos por 10 anos na 2ª; datas fixas para prazos de desocupação; prazo de criação da F-1 reduzido de 90 para 45 dias. Moisés Moreira pediu vista; Vicente Aquino e Baigorri manifestaram oposição à flexibilização do cronograma dos lotes nacionais; Euler apresentou divergência pontual sobre a margem operacional de 20% nos custos de migração do TVRO.",
+      "votos": [
+        {"diretor": "Emmanoel Campelo", "voto": "relator, propõe reconsiderar o Acórdão 63/2021 e aprovar o edital ajustado ao TCU", "ts": "0:08:57", "justificativa": "atender as determinações e recomendações do TCU; manter a meta de 5G nas capitais em 31/07/2022; inverter a ordem de licitação (nacionais antes de regionais); reduzir o risco de lote deserto no 26 GHz com outorgas de 20 e 10 anos; celeridade para não frustrar consumidores nem atrasar a competitividade do país", "tom": "firme, defende urgência", "confianca": "alta"},
+        {"diretor": "Moisés Moreira", "voto": "pede vista", "ts": "0:48:21", "justificativa": "cenário merece reflexão mais cautelosa: lotes de 400 MHz, outorga por prazo menor e impacto na arrecadação para escolas, prazo de liberação da faixa de 3,3 a 3,7 GHz e de criação da F-1 (não reduzir), ofícios recentes da área técnica do TCU, falta de tempo hábil para analisar a proposta apresentada na quinta-feira anterior e informações do Ministério das Comunicações; pede vista para trazer voto o mais breve possível", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "diverge do relator na flexibilização do cronograma dos lotes nacionais de 3,5 GHz; aguarda a vista", "ts": "1:01:49", "justificativa": "inverter a ordem de atendimento das cidades reduz a atratividade dos lotes regionais, pois a operação em cidades com menos de 30 mil habitantes é deficitária e o VPL só fica positivo com grandes e médias cidades; risco para 4.396 municípios e cerca de 46 milhões de pessoas e para a concorrência; defende manter a proposta original do edital e da área técnica", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "alinha-se a Vicente Aquino quanto à flexibilização; não antecipa voto, aguarda a vista", "ts": "1:04:15", "justificativa": "reconhece pontos que poderiam ser melhorados com mais tempo (escolas e metas), mas pede brevidade a Moisés; sem posição firmada até a manhã, agora alinhado ao entendimento de Aquino", "confianca": "media"},
+        {"diretor": "Leonardo Euler", "voto": "divergência pontual: exclui a margem operacional de 20% dos custos de migração do TVRO, em acatamento à recomendação do TCU; sem voto final", "ts": "1:07:41", "justificativa": "a margem seria redundante com premissas já conservadoras (valores discrepantes de equipamentos e serviços, não reconhecimento de queda de usuários) e poderia levar à superavaliação; montante englobado no preço mínimo dos lotes nacionais; não questiona a legalidade da proposta da área técnica", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros; o item 1 foi identificado pelo número do processo lido pela secretária (53.500 004 83/2018), valor sujeito a erro.",
+    "Leonardo Euler não é nomeado como falante; atribuído como Presidente do Conselho Diretor em 13/09/2021 por mandatos.json (presidente de 05/11/2018 a 04/11/2021) e pela condução da sessão; confiança media. O falante da divergência sobre margem operacional foi inferido como o Presidente (cumprimenta os demais conselheiros pelo nome).",
+    "O falante que se alinha a Aquino foi lido como Baigorri (legenda: «caso boy»; colega citado como «Carlos Baigorri»); confiança media. Segue o trecho da fala sobre as escolas e o ministro Carreiro.",
+    "Primeira fala da legenda atribui a Euler a abertura; o relator Campelo também é referido como «Manoel/Emanuel».",
+    "Sessão sem votação final; nenhum voto é unânime nem há resultado definitivo."
+  ]
+}

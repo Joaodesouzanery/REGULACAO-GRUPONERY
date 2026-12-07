@@ -1,0 +1,302 @@
+{
+ "meta": {
+  "video_id": "dkNl8mTHWME",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "903",
+  "data": "2021-08-19",
+  "formato": "reunião ordinária do Conselho Diretor",
+  "presidente_da_sessao": "Leonardo Euler (Presidente)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Baigorri"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão abriu ~0:05; encerrou ~1:45; próxima reunião ordinária em 9/9/2021.",
+   "Inversão de pauta para as sustentações orais dos itens 2 (Surftelecom) e 22 (Telcomp).",
+   "Ata da reunião 902 aprovada."
+  ]
+ },
+ "itens": [
+  {
+   "id": "vistas-prorrogacao",
+   "ts": "0:07:22",
+   "processo": null,
+   "interessado": null,
+   "assunto": "Prorrogação do prazo de vista por 120 dias dos pedidos de vista nº 1, 2 e 4",
+   "tema": [
+    "institucional",
+    "pedido de vista"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovada (anunciada com os itens aprovados por unanimidade)",
+   "resumo_voto": "Solicitação de prorrogação de prazo de vista por cento e vinte dias para os pedidos de vista 1, 2 e 4; sem debate na legenda.",
+   "votos": []
+  },
+  {
+   "id": "bloco-unanimes",
+   "ts": "0:08:41",
+   "processo": null,
+   "interessado": null,
+   "assunto": "Itens aprovados por unanimidade em bloco, sem destaque: Campelo (itens 1 e 3), Moisés Moreira (itens 8 a 11), Baigorri (itens 13 a 18), Vicente Aquino (itens 19 a 21)",
+   "tema": [
+    "votação em bloco"
+   ],
+   "relator": "vários",
+   "resultado": "aprovados por unanimidade",
+   "resumo_voto": "A Secretária anunciou os itens por relator; a presidência registrou aprovação por unanimidade. Itens 4 a 7 e 9 e 10 não ficaram claros na legenda.",
+   "votos": []
+  },
+  {
+   "id": "2",
+   "ts": "0:09:24",
+   "processo": "53500.026536/2019",
+   "interessado": "Surftelecom S.A.",
+   "assunto": "Recurso contra Despacho Decisório 169/2020 (SCO) que aplicou multa por descumprimento dos itens 1 e 3 do Despacho Decisório 23/2019 (SCP, medida cautelar no conflito com a Vicky Telecom sobre recargas); sustentação oral de Eduardo Estênio Silva Souza",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "recursos administrativos",
+    "serviço móvel pessoal (MVNO)",
+    "medida cautelar",
+    "sustentação oral"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Vicente Aquino); julgamento adiado",
+   "resumo_voto": "Relator propôs negar provimento e reformar de ofício a multa de R$ 46.779,17 para R$ 77.997,92 (item 1 de R$ 40 mil para R$ 60 mil por contagem de prazo em horas minuto a minuto; item 3 recalculado com receita de 2019). A empresa sustentou que a cautelar mandava desbloquear aplicações e não o app da Vicky, e alegou bis in idem, boa-fé e reformatio in pejus. O Procurador-Geral reforçou a natureza material do prazo de 24 horas.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, nega provimento e reforma de ofício a multa",
+     "ts": "0:36:00",
+     "confianca": "media",
+     "justificativa": "descumprimento intempestivo do item 1 (solução só em 8/2/2019) e do item 3; sem bis in idem; prazo em horas conta-se de minuto em minuto (parecer 391/2021 da PFE)"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "0:42:34",
+     "confianca": "media",
+     "justificativa": "queria refletir mais sobre os argumentos da tribuna"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "ts": "0:42:49",
+   "processo": "53500.024507/2021",
+   "interessado": "Telcomp (recorrente); Claro, Telefônica Brasil, TIM (anuência prévia da UPI Oi Móvel)",
+   "assunto": "Recurso da Telcomp contra Despacho Decisório 17/2021 (SCP) que indeferiu seu ingresso como terceira interessada no processo de anuência prévia 53500.021134/2021 (venda da UPI de ativos móveis da Oi); sustentação oral de Eduardo Caminati Anders",
+   "tema": [
+    "anuência prévia",
+    "terceiro interessado",
+    "recursos administrativos",
+    "competição / concentração (Oi Móvel)",
+    "serviço móvel pessoal",
+    "sustentação oral"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "recurso conhecido e não provido; petições recebidas como direito de petição e SCP determinada a considerá-las",
+   "resumo_voto": "Sem interesse jurídico direto (acórdãos 646/2017, 524/2018, 209/2020); impactos concorrenciais não bastam; precedente Brasil Telecom/Oi era ato de concentração, não anuência prévia; petições recebidas como direito de petição (CF art. 5º, XXXIV) e levadas à análise da SCP.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, conhece e nega provimento; recebe petições como direito de petição",
+     "ts": "1:15:11",
+     "confianca": "alta",
+     "justificativa": "ausência de interesse jurídico direto; preocupações concorrenciais serão analisadas na anuência prévia"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:16:52",
+     "confianca": "media",
+     "justificativa": "mesma tese que defendeu no processo da Algar"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator integralmente",
+     "ts": "1:17:09",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "1:17:26",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator, conhece e nega provimento",
+     "ts": "1:17:43",
+     "confianca": "media",
+     "justificativa": "solução da área técnica é razoável; dever legal da agência de analisar aspectos concorrenciais; CPP tem encaminhado manifestações"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:22:00",
+   "processo": "53500.003997/2021",
+   "interessado": "Anatel (Fust)",
+   "assunto": "Proposta de consulta pública (item 28 da agenda regulatória 2021-2022): reavaliação da regulamentação do Fust após a Lei 14.109/2020, com revogação da Res. 269/2001, alteração do Regimento Interno e da Res. 729/2020; prazo de 45 dias",
+   "tema": [
+    "Fust / universalização",
+    "regulação normativa (consulta pública)",
+    "agenda regulatória",
+    "AIR"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovada consulta pública por 45 dias",
+   "resumo_voto": "Mudanças pontuais para adequar a regulamentação à Lei 14.109/2020; consulta pública de 45 dias.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova consulta pública de 45 dias",
+     "ts": "1:22:30",
+     "confianca": "media",
+     "justificativa": "adequação à Lei 14.109/2020 (finalidade, administração do fundo e competência da Anatel)"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha na íntegra",
+     "ts": "1:25:39",
+     "confianca": "media",
+     "justificativa": "lei promoveu alterações importantes; proposta alinha a regulamentação"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha integralmente",
+     "ts": "1:26:53",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha, aprova consulta pública de 45 dias",
+     "ts": "1:27:37",
+     "confianca": "media",
+     "justificativa": "destaca o papel da Anatel no projeto de revisão da lei do Fust e a expectativa de uso dos recursos em áreas sem atratividade econômica"
+    }
+   ]
+  },
+  {
+   "id": "vista-3",
+   "ts": "1:28:32",
+   "processo": "53500.024887/2021",
+   "interessado": "Algar Telecom (ingresso como terceira interessada); Claro, Telefônica Brasil, TIM",
+   "assunto": "Recurso contra Despacho Decisório 18/2021 (SCP) que indeferiu o ingresso da Algar Telecom como terceira interessada no processo de anuência prévia da venda da UPI Oi Móvel (voto-vista, reunião 902)",
+   "tema": [
+    "anuência prévia",
+    "terceiro interessado",
+    "recursos administrativos",
+    "competição / concentração (Oi Móvel)",
+    "voto-vista"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "recurso conhecido e não provido, com acréscimo de Campelo (delegação à SCP)",
+   "resumo_voto": "Mesma fundamentação do item 22. Campelo sugeriu delegar à SCP a análise de pedidos futuros idênticos, tratados como direito de petição, e os demais concordaram.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, nega provimento; aceita o acréscimo de Campelo",
+     "ts": "1:34:55",
+     "confianca": "baixa",
+     "justificativa": "não vê problema, pois as petições já serão analisadas"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "1:28:32",
+     "confianca": "alta",
+     "justificativa": "recorrente não demonstrou interesse jurídico; impactos concorrenciais cabem à análise da anuência prévia"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator, com sugestão de delegar à SCP os pedidos idênticos",
+     "ts": "1:32:48",
+     "confianca": "alta",
+     "justificativa": "evitar novos pedidos iguais no colegiado, como na delegação dos bens reversíveis"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator e a sugestão de Campelo",
+     "ts": "1:34:30",
+     "confianca": "baixa",
+     "justificativa": "economia processual"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator com o acréscimo de Campelo",
+     "ts": "1:35:20",
+     "confianca": "media",
+     "justificativa": "concorda com a delegação à SCP quanto ao interesse jurídico em pedidos idênticos"
+    }
+   ]
+  },
+  {
+   "id": "vista-5",
+   "ts": "1:36:52",
+   "processo": "53500.007004/2019",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso contra Despacho Decisório 93/2019 (SFI) que manteve multa por operar estações não licenciadas no SMP (voto-vista, reunião 901)",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "licenciamento de estações",
+    "serviço móvel pessoal",
+    "recursos administrativos",
+    "voto-vista"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "recurso provido parcialmente; multa reformada de ofício conforme o relator com o ajuste do voto-vista",
+   "resumo_voto": "Relator: dar provimento parcial para descaracterizar 68 estações licenciadas antes da fiscalização e aplicar atenuante de 5% a 89 estações; multa reformada de ofício de R$ 1.418.374,55 para R$ 1.156.909,61. Voto-vista de Vicente: ajustes pontuais (uma estação irregular a mais, 859 no total, correções de dados) e extensão da atenuante a mais 56 estações, multa em torno de R$ 1,154 milhão (valores da legenda imprecisos).",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: conhece e dá provimento parcial, acompanhando o relator com pequenos ajustes",
+     "ts": "1:37:35",
+     "confianca": "alta",
+     "justificativa": "planilha única da área técnica revelou inconsistências; concorda com 99% do voto do relator"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, acata o ajuste do voto-vista",
+     "ts": "1:43:26",
+     "confianca": "media",
+     "justificativa": "permanece alinhado ao resultado"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com os acréscimos de Vicente",
+     "ts": "1:43:58",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator com os acréscimos de Vicente",
+     "ts": "1:44:07",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator com os acréscimos de Vicente",
+     "ts": "1:44:15",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: voto atribuído a Leonardo Euler (Presidente de 05/11/2018 a 04/11/2021, mandatos.json) com confianca media.",
+  "Ordem e atribuição dos votos de seguidores inferidas pelos agradecimentos do presidente; confianca media/baixa. No item 12 um voto de seguidor ficou como não identificado; Baigorri e Vicente Aquino provavelmente votaram, mas a legenda não permite separar.",
+  "Itens 1, 3 a 11, 13 a 21 e vistas 1, 2, 4 não foram detalhados na legenda (aprovados em bloco por unanimidade); o numeral dos itens citados pela secretária é incerto.",
+  "«Unânime» só registrado onde a legenda diz (bloco). Nos itens 22, vista 3 e vista 5 todos acompanham, mas a legenda não declara unanimidade.",
+  "Item 2: a legenda não identifica com clareza quem pediu vista; atribuído a Vicente Aquino pela concessão registrada em 0:42:34.",
+  "Números de processo, valores de multa e datas vêm de legenda automática e podem estar errados."
+ ]
+}

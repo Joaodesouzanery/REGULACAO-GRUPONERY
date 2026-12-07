@@ -1,0 +1,342 @@
+{
+ "meta": {
+  "video_id": "miyEjWUzQDE",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "908",
+  "data": "2021-12-16",
+  "formato": "videoconferência (problemas de áudio no YouTube no início e no meio)",
+  "presidente_da_sessao": "Raphael Garcia (Presidente substituto)",
+  "diretores_presentes": [
+   "Raphael Garcia",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Baigorri"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão 908 ordinária, encerrada ao final de ~2h32 de vídeo; próxima reunião ordinária em 10/02/2022.",
+   "Antes da pauta (0:05:45 a ~0:23:00) Vicente Aquino faz prestação de contas do seu gabinete (processos relatados em 2021: edital do 5G, white spaces, plano de uso do espectro, FUST, CDUST, GAPE).",
+   "Ata da reunião 907 aprovada (0:23:15).",
+   "Pauta: 3 pedidos de vista com voto de Garcia (V1 a V3), TAC Telefônica (item 2), V4 convertido em diligência, item 5 e item 9 com novo pedido de vista; bloco de itens unânimes sem detalhe."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco",
+   "ts": "0:24:58",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens da pauta aprovados por unanimidade sem debate (itens 1, 3, 4, 6 a 8, 10 a 17, 18 a 22 da numeração da pauta e a prorrogação de vista do pedido de vista nº 5 por 120 dias); legenda não traz os processos",
+   "tema": [
+    "pauta de consenso",
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "aprovados por unanimidade (anunciado pela secretaria)",
+   "resumo_voto": "Secretária lê os itens destacados e os aprovados por unanimidade; nenhum voto individual registrado na legenda.",
+   "votos": []
+  },
+  {
+   "id": "V1",
+   "ts": "0:25:52",
+   "processo": "53524.000743/2020",
+   "interessado": "Central TV a Televisão por Assinatura e Radiodifusão Ltda (Belo Horizonte)",
+   "assunto": "Recurso contra indeferimento de prorrogação de autorização de uso de radiofrequência associada ao serviço especial de TV por assinatura (TVA); pedido de vista nº 1, voto-vista do Presidente substituto Raphael Garcia (vista original de Leonardo Euler, reunião 892)",
+   "tema": [
+    "espectro / prorrogação de direito de uso de radiofrequência",
+    "TV por assinatura (TVA / SeAC)",
+    "recursos administrativos",
+    "Decreto 10.402/2020 e art. 167 da LGT"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista concedido a Emmanoel Campelo",
+   "resumo_voto": "Garcia conhece e nega provimento ao recurso, convalida e retifica de ofício o despacho decisório 113/2020 da SOR (competência do Conselho Diretor; fundamento: não atendimento do art. 12 do Decreto 10.402/2020). Antes, o relator Vicente Aquino comunicou que pretende mudar sua posição em sentido contrário ao voto original. Campelo pediu vista.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator; comunica que pretende reajustar seu voto em sentido diametralmente contrário ao original",
+     "ts": "0:27:50",
+     "confianca": "alta",
+     "justificativa": "questão de ordem: mudou de entendimento no plenário da reunião anterior e quis comunicar a Presidência antes do voto-vista"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "voto-vista: conhece e nega provimento; retifica fundamento do despacho 113/2020",
+     "ts": "0:29:25",
+     "confianca": "alta",
+     "justificativa": "prorrogação sucessiva exige atendimento dos requisitos do art. 12 do Decreto 10.402/2020; competência é do Conselho Diretor; interesse público não demonstrado"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator, com ressalva de fundamento",
+     "ts": "0:44:55",
+     "confianca": "baixa",
+     "justificativa": "ressalva sobre a leitura do art. 37 §11 da Lei do SeAC quanto à possibilidade de prorrogação (legenda confusa)"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "0:45:24",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "V2",
+   "ts": "0:45:43",
+   "processo": "53500.026721/2020",
+   "interessado": "Boaventura Empresa de Serviço de Acesso Condicionado Ltda (Porto Alegre, São Paulo, Rio de Janeiro e Curitiba)",
+   "assunto": "Pedido de prorrogação de autorização de uso de radiofrequência associada a TVA; pedido de vista nº 2, voto-vista de Raphael Garcia (vista original de Leonardo Euler, reunião 895)",
+   "tema": [
+    "espectro / prorrogação de direito de uso de radiofrequência",
+    "TV por assinatura (TVA / SeAC)",
+    "Decreto 10.402/2020"
+   ],
+   "relator": "Carlos Baigorri",
+   "resultado": "pedido de vista concedido (conselheiro não identificado com segurança na legenda)",
+   "resumo_voto": "Garcia vota pelo indeferimento da prorrogação, convergindo na conclusão com o relator mas divergindo na fundamentação: o pedido foi protocolado mais de cinco meses depois do termo, sem manifestação prévia e expressa de interesse (art. 12, caput e inciso I do Decreto 10.402/2020). Houve pedido de vista e um conselheiro antecipou voto acompanhando o relator.",
+   "votos": [
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "voto-vista: indeferimento da prorrogação, com fundamento próprio (inciso I do art. 12 do Decreto 10.402)",
+     "ts": "0:58:35",
+     "confianca": "alta",
+     "justificativa": "falta de manifestação prévia e expressa de interesse antes do termo da autorização"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "pede vista",
+     "ts": "0:59:21",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "antecipa voto: acompanha o relator e o voto-vista",
+     "ts": "0:59:39",
+     "confianca": "baixa",
+     "justificativa": "pelas mesmas razões que expôs no item anterior"
+    }
+   ]
+  },
+  {
+   "id": "V3",
+   "ts": "1:00:08",
+   "processo": "53500.026720/2020",
+   "interessado": "TV Dia S.A. (Rio de Janeiro)",
+   "assunto": "Pedido de prorrogação de autorização de uso de radiofrequência associada a TVA; pedido de vista nº 3, voto-vista de Raphael Garcia (vista original de Leonardo Euler, reunião 892)",
+   "tema": [
+    "espectro / prorrogação de direito de uso de radiofrequência",
+    "TV por assinatura (TVA / SeAC)",
+    "Decreto 10.402/2020"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista concedido a Vicente Aquino",
+   "resumo_voto": "Garcia indefere a prorrogação com a mesma fundamentação do item anterior (inciso I do art. 12 do Decreto 10.402/2020: ausência de manifestação prévia de interesse), divergindo da fundamentação do relator. Vista pedida pelo conselheiro que tem processos correlatos.",
+   "votos": [
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "voto-vista: indeferimento da prorrogação, fundamento no art. 12, I, do Decreto 10.402/2020",
+     "ts": "1:00:52",
+     "confianca": "alta",
+     "justificativa": "pedido protocolado após o vencimento, sem registro prévio de interesse em continuar explorando o recurso"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:05:37",
+     "confianca": "media",
+     "justificativa": "tem processos correlatos sob sua relatoria"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "antecipa voto: acompanha o relator e o voto-vista",
+     "ts": "1:05:56",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "1:06:26",
+   "processo": "53500.038174/2019",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Proposta de celebração de Termo de Ajustamento de Conduta (TAC), temas direitos e garantias dos usuários e qualidade; tema compromissos de abrangência retirado por parecer da PFE/AGU",
+   "tema": [
+    "TAC / termo de ajustamento de conduta",
+    "fiscalização e sanções",
+    "qualidade e direitos dos usuários",
+    "expansão de backbone de fibra óptica (Norte/Nordeste)",
+    "telefonia móvel (SMP) e banda larga"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado; todos os presentes acompanharam o relator (legenda não diz «unânime»)",
+   "resumo_voto": "Campelo propõe aprovar o TAC só com os temas direitos e garantias dos usuários e qualidade, excluindo compromissos de abrangência por já regularizados; valor de referência cerca de R$ 434 milhões (1,04% da receita operacional líquida); compromissos adicionais: 3 rotas de fibra no Nordeste (mais de 1.000 km, 31 cidades), 337 novas ERBs, 1.204 portadoras, melhoria de resiliência e latência, municípios críticos; foco Norte e Nordeste em resposta a críticas do TCU a TAC anterior.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova o TAC com exclusão do tema compromissos de abrangência",
+     "ts": "1:08:00",
+     "confianca": "alta",
+     "justificativa": "exigência de conduta atual a ajustar (parecer PFE/AGU) e foco em Norte e Nordeste, endereçando a crítica do TCU"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente",
+     "ts": "1:29:37",
+     "confianca": "alta",
+     "justificativa": "parabeniza o relator; beneficia usuários de regiões menos favorecidas"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "1:29:52",
+     "confianca": "baixa",
+     "justificativa": "congratula a relatoria; relevância para a política pública e foco Norte/Nordeste (cobrado pelo TCU)"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:34:20",
+     "confianca": "alta",
+     "justificativa": "destaca a transformação de multas em obrigações de fazer, backbone no Nordeste e conexão com o GAPE (escolas)"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha integralmente",
+     "ts": "1:34:45",
+     "confianca": "alta",
+     "justificativa": "parabeniza o relator pela instrução de processo complexo e demorado"
+    }
+   ]
+  },
+  {
+   "id": "V4",
+   "ts": "1:35:35",
+   "processo": "53500.025122/2014",
+   "interessado": "Claro S.A., TIM S.A. e Telefônica Brasil S.A.",
+   "assunto": "Pedido de reconsideração contra o Acórdão 292/2019 sobre uso de solução satelital no cumprimento de compromissos de abrangência do edital 4/2012-SPV (faixa de 450 MHz); pedido de vista nº 4 (vistas de Baigorri, reunião 899, e de Campelo, reunião 901)",
+   "tema": [
+    "compromissos de abrangência (edital 450 MHz)",
+    "recurso / pedido de reconsideração",
+    "solução satelital"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "convertido em diligência por 30 dias, nos termos do voto de Campelo",
+   "resumo_voto": "Campelo, em voto-vista, propõe converter em diligência por 30 dias, por relevância para o deslinde seguro e relação com a anuência da venda da Oi Móvel (também sob sua relatoria). Dois conselheiros declararam estar de acordo.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: converte em diligência por 30 dias",
+     "ts": "1:35:50",
+     "confianca": "alta",
+     "justificativa": "diligência considerada relevante e ligada ao processo de anuência da venda da Oi Móvel"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "proclama a conversão em diligência",
+     "ts": "1:37:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:37:49",
+   "processo": "53520.000725/2020",
+   "interessado": "Central TV a Televisão por Assinatura e Radiodifusão Ltda",
+   "assunto": "Recurso contra o despacho decisório 97/2021 da SOR que indeferiu a adaptação da outorga de TVA para o serviço de acesso condicionado (SeAC)",
+   "tema": [
+    "adaptação de outorga TVA para SeAC",
+    "TV por assinatura",
+    "recursos administrativos",
+    "cassação de outorga"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "pedido de vista concedido a Vicente Aquino",
+   "resumo_voto": "Moreira propõe conhecer e negar provimento, convalidar o despacho 97/2021 e determinar à SOR abertura de processo de cassação da outorga: a autorização de radiofrequência está vencida e, a seu ver, a Lei 12.485 (art. 37 §11) não permite adaptação nem nova prorrogação. Vista pedida; outro conselheiro antecipou voto acompanhando.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator: conhece e nega provimento; propõe cassação",
+     "ts": "1:37:49",
+     "confianca": "alta",
+     "justificativa": "adaptação só poderia ser requerida com autorização de radiofrequência vigente; mantém posição já expressa em processos correlatos"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:52:06",
+     "confianca": "media",
+     "justificativa": "tem relação direta com pedido de vista anterior dele"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "antecipa voto: acompanha integralmente o relator",
+     "ts": "1:52:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:52:45",
+   "processo": "53500.014686/2018",
+   "interessado": "ANATEL e ANEEL (resolução conjunta); Algar Telecom S.A. e Cruz Telecom e Informática Ltda (petições)",
+   "assunto": "Proposta de reavaliação do regulamento de compartilhamento de postes entre distribuidoras de energia e prestadoras de telecomunicações (Resolução Conjunta nº 4/2014); submissão a consulta pública por 60 dias",
+   "tema": [
+    "compartilhamento de postes (energia e telecom)",
+    "consulta pública",
+    "regulação normativa / AIR",
+    "resolução conjunta ANATEL-ANEEL",
+    "preço de referência R$ 4,77 por ponto de fixação",
+    "competição / pequenos provedores"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "pedido de vista concedido a Vicente Aquino",
+   "resumo_voto": "Moreira propõe consulta pública de 60 dias: figura da exploradora de infraestrutura, plano de regularização de postes prioritários (2% a 3% por ano), oferta de referência, preço por ato da autoridade (referência R$ 4,77 até definição por custos); indeferir petições da Algar e da Cruz Telecom, apurar indícios de práticas anticompetitivas em projeto-piloto e disseminar informação. Vicente pediu vista; um conselheiro antecipou voto acompanhando; Baigorri elogiou e aguarda.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator: aprova submissão a consulta pública",
+     "ts": "1:53:53",
+     "confianca": "alta",
+     "justificativa": "diagnóstico de ocupação caótica (cerca de 10 milhões de postes críticos em 46 milhões), 5G e isonomia para pequenos provedores"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "2:26:30",
+     "confianca": "alta",
+     "justificativa": "quer aprofundar alguns pontos peculiares do tema"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "antecipa voto: acompanha o relator",
+     "ts": "2:28:15",
+     "confianca": "baixa",
+     "justificativa": "senso de urgência; deliberação conjunta com a ANEEL já mais avançada"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "sem voto; aguarda manifestação do voto-vista",
+     "ts": "2:31:16",
+     "confianca": "baixa",
+     "justificativa": "congratula o relator; resolução de 2014 não avançou na regularização de postes"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão: legenda não nomeia; Raphael Garcia aparece como Presidente substituto (convocado em 05/11/2021, também confirmado pelo mandatos.json) e redistribuídos a ele os votos-vista de Leonardo Euler; inferência, confiança media.",
+  "Leonardo Euler não participou: mandato encerrado em 04/11/2021; é citado apenas como autor de vistas anteriores.",
+  "A legenda tem trechos muito corrompidos e o rótulo 'falta de' parece ser 'pauta de' (pauta do Conselheiro X); atribuição de quem fala em votos curtos (acompanha, pede vista) é incerta e marcada com confiança baixa ou «não identificado».",
+  "V2: quem pediu vista e a quem foi concedida não ficou claro; no item 5, quem antecipou o voto não ficou claro; no V4 dois conselheiros disseram «de acordo» sem identificação; o bloco de itens unânimes não traz processos.",
+  "Números de processos, valores e nomes de empresas vêm da legenda automática e podem estar errados (processo V3 53500.026720/2020 e item 5 53520.000725/2020 reconstruídos da fala).",
+  "Baigorri não registrou voto audível nos itens V1 e V4; no item 9 declarou que aguarda o voto-vista."
+ ]
+}

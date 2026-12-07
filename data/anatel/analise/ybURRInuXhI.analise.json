@@ -1,0 +1,179 @@
+{
+ "meta": {
+  "video_id": "ybURRInuXhI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "904",
+  "data": "2021-09-09",
+  "formato": "presencial/videoconferência",
+  "presidente_da_sessao": "Leonardo Euler (inferido por mandatos.json)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Baigorri",
+   "Vicente Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Ata da 903ª aprovada; itens aprovados por unanimidade em bloco (1, 3, 5, 10, 11, 14, 17, 18, 20 a 24, 25 a 29, conforme legenda) sem debate; próxima reunião extraordinária em 10/09/2021."
+  ]
+ },
+ "itens": [
+  {
+   "id": "15",
+   "ts": "0:15:03",
+   "processo": "53500.007190/2020",
+   "interessado": "Anatel (área técnica)",
+   "assunto": "Consulta pública: regulamento de tarifação do STFC e revisão quinquenal das áreas locais (modificação de regiões metropolitanas e redes); 137 municípios, áreas locais de 4433 para 4273",
+   "tema": [
+    "regulação normativa (consulta pública)",
+    "STFC",
+    "áreas locais e áreas de tarifação",
+    "equilíbrio econômico-financeiro das concessões",
+    "consolidação normativa"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovado; submetido a consulta pública por 45 dias",
+   "resumo_voto": "Relator propôs consulta pública de 45 dias, manteve competência do Conselho/SPR para áreas de numeração em parte e pediu à área técnica formas de restabelecer o equilíbrio econômico-financeiro para permitir nova redução de áreas locais. Os demais acompanharam; a legenda não diz «por unanimidade» neste item.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "relator, aprova",
+     "ts": "0:15:03",
+     "justificativa": "Propõe consulta pública de 45 dias da minuta de regulamento de tarifação e da revisão das áreas locais; pede que a área técnica estude como restabelecer o equilíbrio econômico-financeiro após a consulta.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator, com encarecimento",
+     "ts": "0:27:16",
+     "justificativa": "Fala de quem acompanha e encarece a proposta, elogiando a simplificação regulatória; ainda persistem mais de 4 mil áreas locais; pede previsibilidade e equilíbrio econômico-financeiro dos contratos.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:28:00",
+     "justificativa": "Diz que o relator resumiu bem e faz suas as palavras dele; acompanha integralmente (atribuição inferida pela ordem das falas).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:29:00",
+     "justificativa": "Elogia o relator e acompanha integralmente (falante da legenda incerto entre Emmanoel Campelo e Moisés Moreira).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "0:29:50",
+     "justificativa": "Presidente da sessão: acompanha integralmente e proclama a aprovação (inferência: presidente por mandatos.json).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "0:30:42",
+   "processo": "53500.006561/2020",
+   "interessado": "Anatel (área técnica)",
+   "assunto": "Proposta de revisão da metodologia de cálculo do valor base de sanção de multa por execução de serviço sem outorga ou uso não autorizado de radiofrequência (Portaria 788/2014)",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "uso não autorizado de espectro",
+    "consulta pública",
+    "repetidores e reforçadores de sinal"
+   ],
+   "relator": "Baigorri",
+   "resultado": "pedido de vista (concedido a Moisés Moreira)",
+   "resumo_voto": "Relator propôs consulta pública de 45 dias com quatro ajustes (porte e abrangência, repetidores/reforçadores com fator restrito, atualização do fator RF após a Res. 695, novo fator de potência para FM). Moisés Moreira pediu vista.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "relator, aprova",
+     "ts": "0:30:42",
+     "justificativa": "Apresenta as quatro alterações da área técnica e propõe consulta pública de 45 dias.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede vista",
+     "ts": "0:34:49",
+     "justificativa": "Solicita vista do processo, concedida pela presidência.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista-1",
+   "ts": "0:34:50",
+   "processo": "53500.050119/2018 (TV Um Dia S.A.)",
+   "interessado": "TV Um Dia S.A.",
+   "assunto": "Voto-vista: adaptação da outorga do serviço especial de TV por assinatura (TVA) para o Serviço de Acesso Condicionado (SeAC)",
+   "tema": [
+    "adaptação de outorga TVA para SeAC",
+    "regularidade fiscal",
+    "uso de radiofrequência",
+    "cassação de outorga"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "novo pedido de vista concedido a Moisés Moreira após voto-vista de Vicente Aquino",
+   "resumo_voto": "Vicente Aquino (voto-vista) diverge do relator nos dois primeiros pontos: defere a adaptação (ato vinculado, art. 131 LGT; RGO revogou o anexo do regulamento do SeAC) e afasta a instauração de processo de cassação; concorda em não indeferir a prorrogação da radiofrequência, já em processo próprio. Moreira concorda com a adaptação independente de RF, mas discorda de adaptar sem radiofrequência vaga; pede nova vista.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: diverge do relator, defere a adaptação",
+     "ts": "0:35:40",
+     "justificativa": "Defere a adaptação (ato vinculado, art. 131 LGT), afasta a cassação, pois o anexo do regulamento do SeAC foi revogado e a documentação apresentada atende ao RGO; concorda com o relator quanto à prorrogação da RF.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator; diverge parcialmente do voto-vista; pede vista",
+     "ts": "0:48:03",
+     "justificativa": "Concorda com a adaptação independente da radiofrequência, mas entende que só se adapta se houver RF vaga; pede vista do voto de Vicente Aquino (inferência: falante e pedido pelo contexto, legenda confusa).",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta",
+   "ts": "0:11:20",
+   "processo": "edital 5G",
+   "interessado": "Anatel",
+   "assunto": "Extrapauta: convocação de reunião extraordinária para decisão final do edital 5G, em 10/09/2021 às 11h15",
+   "tema": [
+    "5G",
+    "edital de licitação",
+    "institucional"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "reunião extraordinária marcada pelo presidente",
+   "resumo_voto": "Relator do edital 5G destacou a urgência e pediu a extraordinária; o presidente a convocou. Não houve deliberação de mérito.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator (solicita reunião extraordinária)",
+     "ts": "0:11:20",
+     "justificativa": "Destaca a relevância e urgência do edital 5G; foi sorteado relator há menos de duas semanas.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "Item 4 (retirada de pauta a pedido de Emmanoel Campelo)",
+  "Item 19 (retirada de pauta)"
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; falantes dos itens 15 e vista-1 inferidos.",
+  "Itens aprovados em bloco por unanimidade não têm detalhe na legenda e não foram individualizados.",
+  "Pedidos de vista nº 2 (prorrogação por 120 dias) e nº 21 mencionados apenas na leitura da pauta.",
+  "Presidente não nomeado na legenda: atribuído a Leonardo Euler (presidente 05/11/2018 a 04/11/2021 em mandatos.json), confiança média.",
+  "No item 15, dois votos de seguidores ficam como não identificado: o falante é Campelo ou Moreira, a legenda não permite distinguir."
+ ]
+}

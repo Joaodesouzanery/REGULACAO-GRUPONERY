@@ -1,0 +1,96 @@
+{
+  "meta": {"video_id": "_F7wz0Clh20", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "18 (extraordinária)", "data": "2022-01-28", "formato": "videoconferência (conselheiros com falhas de conexão)",
+    "presidente_da_sessao": "Baigorri (inferido; ver limites)",
+    "diretores_presentes": ["Emmanoel Campelo", "Moisés Moreira", "Vicente Aquino", "Baigorri"],
+    "ausentes": [],
+    "observacoes": ["Extraordinária por relevância e urgência: itens 2 a 4 (anuências da venda dos ativos móveis da Oi) ligados ao fim da recuperação judicial do grupo Oi em março de 2022.", "Pauta: item 1 (OneWeb, relator Campelo), vistas 1 e 2 (SpaceX/Starlink e Orbcom, relator Aquino, vista de Campelo na 17ª extraordinária) e itens 2 a 4 (Oi, relator Campelo). Itens 3 e 4 foram só apregoados, sem relato por conter informação restrita.", "Itens 2 a 4: Vicente Aquino pediu vista; vista concedida; próxima reunião ordinária em 10/02/2022."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:06:39",
+      "processo": "53500.034436/2018", "interessado": "OneWeb Capacidade Satelital Ltda.",
+      "assunto": "Pedido de revisão da lista de prioridades de coordenação nacional de satélites (data do protocolo do direito de exploração do sistema OneWeb); petição extemporânea; restrição de acesso a documentos",
+      "tema": ["satélites não geoestacionários", "outorga / direito de exploração de satélite", "recursos administrativos", "restrição de acesso"],
+      "relator": "Emmanoel Campelo", "resultado": "decidido nos termos do voto do relator, sem divergência registrada: conhece do pedido de retificação e indefere no mérito; defere restrição de acesso; não conhece da petição extemporânea (Súmula 21)",
+      "resumo_voto": "Empresa pediu falência nos EUA em 27/03/2020 e só retomou o pleito em 20/08/2021; a área técnica entendeu perda de qualificação econômico-financeira e de interesse; relator mantém 20/08/2021 como data de entrada na fila. Petição de 27/01/2022 (após a pauta) não traz fato novo relevante.",
+      "votos": [
+        {"diretor": "Emmanoel Campelo", "voto": "relator, indefere o pedido de revisão", "ts": "0:06:39", "justificativa": "perda de qualificação econômico-financeira e de interesse na continuidade; razoabilidade da fila de coordenação; informe já público antes da petição, logo sem fato novo", "confianca": "alta"},
+        {"diretor": "Moisés Moreira", "voto": "acompanha o relator", "ts": "0:25:11", "confianca": "media"},
+        {"diretor": "Vicente Aquino", "voto": "acompanha o relator", "ts": "0:25:18", "confianca": "media"},
+        {"diretor": "Baigorri", "voto": "acompanha (sem divergência; decide nos termos do voto do relator)", "ts": "0:31:15", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "V1", "ts": "0:33:59",
+      "processo": "53500.003033/2021", "interessado": "Starlink Brasil Holding Ltda. (SpaceX)",
+      "assunto": "Direito de exploração no Brasil do sistema de satélites não geoestacionários Starlink (constelação de 4.408 satélites); voto-vista de Campelo",
+      "tema": ["satélites não geoestacionários", "outorga / direito de exploração de satélite", "banda larga rural", "voto-vista"],
+      "relator": "Vicente Aquino", "resultado": "decidido nos termos do voto do relator, com os acréscimos do voto-vista; sem divergência registrada",
+      "resumo_voto": "Relator concedeu o direito de exploração (Análise 107/2021). Campelo, em vista, acompanha com acréscimos: nova autorização se mudar o número de satélites e informação ao usuário final sobre possível interrupção por interferência. Relator acolhe ambos.",
+      "votos": [
+        {"diretor": "Emmanoel Campelo", "voto": "voto-vista: acompanha o relator com acréscimos", "ts": "0:36:35", "justificativa": "transparência dos instrumentos de outorga; nova autorização se a quantidade de satélites mudar; informação ao usuário sobre interrupção por interferência", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "relator, acolhe os acréscimos do voto-vista", "ts": "0:38:20", "justificativa": "relevância das constelações não geoestacionárias para país de dimensões continentais; direito do usuário à informação", "confianca": "alta"},
+        {"diretor": "Moisés Moreira", "voto": "acompanha o relator com os acréscimos", "ts": "0:44:00", "justificativa": "Anatel deve ficar vigilante sobre a ocupação de órbitas baixas e médias, recurso escasso, sem limitar competição nem usos futuros", "confianca": "media"},
+        {"diretor": "Baigorri", "voto": "acompanha (decide nos termos do voto do relator)", "ts": "0:46:00", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "V2", "ts": "0:33:59",
+      "processo": "53500.004349/2020", "interessado": "Orbcom Comunicações via Satélite Ltda. e Suor Brasil Satélite Ltda. (Swarm Technologies)",
+      "assunto": "Direito de exploração e uso de radiofrequência do sistema de satélites não geoestacionários Swarm (150 satélites, IoT); voto-vista de Campelo",
+      "tema": ["satélites não geoestacionários", "outorga / direito de exploração de satélite", "internet das coisas", "voto-vista"],
+      "relator": "Vicente Aquino", "resultado": "decidido nos termos do voto do relator, com os acréscimos do voto-vista; sem divergência registrada",
+      "resumo_voto": "Julgado em conjunto com V1 (Análise 114/2021), com os mesmos acréscimos do voto-vista de Campelo.",
+      "votos": [
+        {"diretor": "Emmanoel Campelo", "voto": "voto-vista: acompanha o relator com acréscimos", "ts": "0:36:35", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "relator, acolhe os acréscimos do voto-vista", "ts": "0:38:20", "confianca": "alta"},
+        {"diretor": "Moisés Moreira", "voto": "acompanha o relator com os acréscimos", "ts": "0:44:00", "confianca": "media"},
+        {"diretor": "Baigorri", "voto": "acompanha (decide nos termos do voto do relator)", "ts": "0:46:00", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:46:38",
+      "processo": "53500.020134/2021", "interessado": "Claro S.A., Telefônica Brasil S.A., TIM S.A., Oi Móvel S.A. e SPEs (Cozani, Jonava, Garda RJ Infraestrutura e Redes de Telecomunicações)",
+      "assunto": "Anuência prévia para a venda dos ativos móveis do grupo Oi (unidade produtiva isolada) a Claro, Vivo e TIM, com transferência de autorizações de radiofrequência e de controle das SPEs",
+      "tema": ["anuência prévia / transferência de controle", "recuperação judicial Oi", "telefonia móvel (SMP)", "análise concorrencial", "direitos do consumidor", "recursos de espectro"],
+      "relator": "Emmanoel Campelo", "resultado": "pedido de vista de Vicente Aquino, concedido; sem deliberação",
+      "resumo_voto": "Relator propõe transferir as autorizações (preço público de R$ 400 por termo), com condicionantes: regularidade fiscal, plano de numeração, eliminação de sobreposição de espectro em 18 meses, manutenção das metas do PGMU e oferta 4G, garantias, ofertas de referência de roaming e de MVNO, compromissos de uso de espectro e plano de comunicação ao consumidor (portabilidade, sem fidelização automática). Sem transferência de bens reversíveis.",
+      "votos": [
+        {"diretor": "Emmanoel Campelo", "voto": "relator, aprova a anuência com condicionantes", "ts": "0:48:28", "justificativa": "requisitos atendidos; remédios comportamentais (ofertas de referência, uso de espectro) mitigam riscos concorrenciais; operação central para a recuperação judicial", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "pede vista", "ts": "1:06:00", "justificativa": "elogia a análise e as condicionantes, mas quer avaliar com mais detalhe por ter sido designado relator de pedido de anuência para mudança de controle de empresa de fibra ótica de atacado, com possível efeito relevante no mercado", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:46:38",
+      "processo": "53500.040992/2021", "interessado": "Claro S.A., Telefônica Brasil S.A., TIM S.A. e SPEs Cozani e Jonava",
+      "assunto": "Anuência prévia para contrato de exploração industrial (tipo RAN sharing) ligado à venda dos ativos móveis da Oi",
+      "tema": ["anuência prévia", "exploração industrial", "recuperação judicial Oi", "telefonia móvel (SMP)"],
+      "relator": "Emmanoel Campelo", "resultado": "pedido de vista de Vicente Aquino, concedido; não relatado em sessão pública (informação restrita)",
+      "resumo_voto": "Apenas apregoado; sem relato por conter informação de acesso restrito.",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "pede vista", "ts": "1:06:00", "justificativa": "pedido conjunto dos itens 2, 3 e 4", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "4", "ts": "0:46:38",
+      "processo": "53500.017376/2021", "interessado": "Oi S.A. e Oi Móvel S.A.",
+      "assunto": "Anuência prévia para operação societária e transferência de outorgas dentro do grupo econômico Oi",
+      "tema": ["anuência prévia / transferência de controle", "recuperação judicial Oi", "telefonia móvel (SMP)"],
+      "relator": "Emmanoel Campelo", "resultado": "pedido de vista de Vicente Aquino, concedido; não relatado em sessão pública (informação restrita)",
+      "resumo_voto": "Apenas apregoado; sem relato por conter informação de acesso restrito.",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "pede vista", "ts": "1:06:00", "justificativa": "pedido conjunto dos itens 2, 3 e 4", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática muito ruidosa (nomes, números de processo e valores podem estar errados; processos conferidos só pelo texto da legenda).",
+    "Presidente da sessão não é nomeado na legenda: atribuído a Baigorri com confianca baixa/media por inferência (presidiu sessões a partir de nov/2021 como interino; mandatos.json registra a presidência formal só a partir de 13/04/2022). Os votos dele são inferidos de «sem divergência».",
+    "Quatro conselheiros identificados (Campelo, Moreira, Aquino e o presidente); ausência de outros não confirmada.",
+    "Item 1: a legenda traz «não acompanho vossa excelência» sem clareza de quem fala e sobre o quê; adotado o desfecho «sem divergência, decide-se nos termos do voto do relator». Não há declaração de unanimidade na legenda.",
+    "Ids V1 e V2 são os dois processos em voto-vista (chamados «vista 1 e 2» na pauta). Itens 3 e 4 e partes do 2 têm informação restrita e não foram relatados."
+  ]
+}

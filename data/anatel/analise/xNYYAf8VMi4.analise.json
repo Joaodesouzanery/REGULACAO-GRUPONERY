@@ -1,0 +1,356 @@
+{
+ "meta": {
+  "video_id": "xNYYAf8VMi4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "22 (extraordinária)",
+  "data": "2022-06-21",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Baigorri (Presidente)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Artur Coimbra",
+   "Raphael Garcia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião extraordinária convocada por urgência, a pedido de Vicente Aquino e Moisés Moreira.",
+   "Encerrada em torno de 2:44:00 do vídeo; próxima ordinária em 4 de agosto de 2022.",
+   "Itens 2 a 4 e 7 a 13 aprovados em bloco por unanimidade, sem detalhe na legenda."
+  ]
+ },
+ "itens": [
+  {
+   "id": "EP",
+   "ts": "0:05:22",
+   "processo": "(extrapauta)",
+   "interessado": "Vicente Aquino",
+   "assunto": "Registro extrapauta sobre a PEC 47/2021 (inclusão digital como direito fundamental) e o PLP 18 (teto de ICMS sobre telecomunicações)",
+   "tema": [
+    "institucional",
+    "inclusão digital",
+    "tributação / ICMS"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "comunicação, sem deliberação",
+   "resumo_voto": "Congratula o Senado pela PEC 47/2021 e comenta o PLP 18 (teto de alíquotas de ICMS), citando carga tributária de 40,2% no setor; Baigorri, Campelo, Coimbra e Moisés comentam em apoio.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "apresenta extrapauta",
+     "ts": "0:05:22",
+     "confianca": "alta",
+     "justificativa": "inclusão digital como direito fundamental e carga tributária alta no setor de telecomunicações"
+    }
+   ]
+  },
+  {
+   "id": "2-4 e 7-13",
+   "ts": "0:04:57",
+   "processo": "(vários, não detalhados na legenda)",
+   "interessado": "não identificado",
+   "assunto": "Itens aprovados por unanimidade sem destaque: itens 2 a 4 (pauta do conselheiro Moisés Moreira) e 7 a 13 (pauta do conselheiro Vicente Aquino), anunciados pela secretária",
+   "tema": [
+    "itens em bloco"
+   ],
+   "relator": "Moisés Moreira (itens 2 a 4); Vicente Aquino (itens 7 a 13)",
+   "resultado": "aprovados por unanimidade (anunciado pela secretária)",
+   "resumo_voto": "Matérias sem destaque, listadas apenas por número; assuntos não aparecem na legenda.",
+   "votos": []
+  },
+  {
+   "id": "1",
+   "ts": "0:19:37",
+   "processo": "53500.005848/2022",
+   "interessado": "Prestadoras adquirentes da Oi Móvel (TIM, Claro, Telefônica); Telcomp",
+   "assunto": "Atualização dos valores de referência de atacado de roaming nacional (SMP), em cumprimento ao Acórdão 9/2022 da anuência prévia à venda da Oi Móvel",
+   "tema": [
+    "roaming nacional",
+    "valores de referência de atacado",
+    "competição / SMP",
+    "anuência prévia Oi Móvel",
+    "modelo de custos bottom-up"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator adota o modelo de custos bottom-up (LRIC+) proposto pela área técnica, mas diverge quanto ao valor para 2026: fixa os valores de cada ano como teto, sem atualização monetária (2022: 1,84 centavo/min voz; 2023: 1,80), reavaliação em 18 meses; admite condições específicas contra uso desvirtuado do roaming fora da área de registro; não conhece petições de TIM, Claro, Telefônica e da Telcomp.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova a proposta com ajustes",
+     "ts": "0:19:37",
+     "confianca": "alta",
+     "justificativa": "valores do modelo bottom-up como teto por ano, para viabilizar competição sem inviabilizar recuperação dos custos de 5G"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:48:06",
+     "confianca": "alta",
+     "justificativa": "elogia a abertura do relator aos gabinetes"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:49:00",
+     "confianca": "alta",
+     "justificativa": "efetividade dos remédios do Acórdão 9/2022 e celeridade na homologação das ofertas"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:53:23",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:53:37",
+     "confianca": "media",
+     "justificativa": "inferência pela fala do presidente: preside e destaca a decisão unânime em favor da competição"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:56:06",
+   "processo": "53500.002180/2019",
+   "interessado": "Anatel (agenda regulatória 2021-2022, item 26)",
+   "assunto": "Guilhotina regulatória: revogação e alteração de resoluções (44 resoluções, 15,7% das vigentes), com decisões sobre petições da ABTA, Sky e Oi",
+   "tema": [
+    "simplificação regulatória",
+    "guilhotina regulatória",
+    "TV por assinatura (SeAC)",
+    "revogação de normas",
+    "telemarketing",
+    "regulação normativa"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por unanimidade (com acréscimo oral do conselheiro Campelo)",
+   "resumo_voto": "Relator propõe aprovar a resolução de revogações, inclusive a norma 0500 de doações e a lista telefônica obrigatória; defere parcialmente pedidos da ABTA e da Oi e conhece a petição da Sky; determina que a SPR estude a Res. 450/2006. Campelo propõe incluir a revogação da regra que impede cobrar chamadas com menos de 3 segundos (combate ao robocall), acolhida pelo relator.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova",
+     "ts": "1:17:56",
+     "confianca": "alta",
+     "justificativa": "simplificação e transparência regulatória; incorpora a sugestão de Campelo"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator e propõe acréscimo",
+     "ts": "1:36:40",
+     "confianca": "firme",
+     "justificativa": "permitir cobrança de chamadas abaixo de 3 segundos para inibir robocall"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator com os acréscimos",
+     "ts": "1:41:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o relator com os acréscimos",
+     "ts": "1:42:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator com os acréscimos",
+     "ts": "1:49:12",
+     "confianca": "media",
+     "justificativa": "inferência pela fala do presidente"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:51:22",
+   "processo": "53500.002171/2019",
+   "interessado": "Anatel",
+   "assunto": "Atualização do PDFF 2021 (plano de atribuição, destinação e distribuição de faixas de frequência), regulamento de condições de uso de radiofrequência e adoção das resoluções do Mercosul sobre espectro",
+   "tema": [
+    "gestão de espectro",
+    "PDFF",
+    "simplificação regulatória",
+    "Mercosul",
+    "regulação normativa"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "vista concedida a Moisés Moreira por 120 dias",
+   "resumo_voto": "Relator apresenta as três propostas (PDFF, regulamento de condições de uso, resolução Mercosul), com incorporação de resoluções avulsas, revogação de 52 resoluções e 36 atos obsoletos; Moisés pede vista.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova as três minutas",
+     "ts": "1:51:22",
+     "confianca": "alta",
+     "justificativa": "consolidação normativa e atualização conforme CMR-2019"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede vista",
+     "ts": "2:06:45",
+     "confianca": "alta",
+     "justificativa": "analisar se pode contribuir mais; prazo de 120 dias"
+    }
+   ]
+  },
+  {
+   "id": "Vista 1",
+   "ts": "2:07:22",
+   "processo": "53500.004496/2021",
+   "interessado": "Anatel",
+   "assunto": "Metodologia de priorização para fiscalização regulatória (resolução interna); voto-vista de Vicente Aquino (reunião 911)",
+   "tema": [
+    "fiscalização regulatória",
+    "metodologia de priorização",
+    "regulação normativa"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado (acompanharam o relator os conselheiros que votaram)",
+   "resumo_voto": "Vicente Aquino, após estudo, conclui que a proposta do relator está bem fundamentada e acompanha integralmente.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova",
+     "ts": "2:07:33",
+     "confianca": "media",
+     "justificativa": "proposta apresentada na reunião anterior"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha integralmente o relator",
+     "ts": "2:09:42",
+     "confianca": "alta",
+     "justificativa": "argumentos do relator fortes; dúvidas dissipadas após diligência"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:10:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o relator na integralidade",
+     "ts": "2:10:28",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "Vista 2",
+   "ts": "2:10:54",
+   "processo": "53500.050278/2019",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso contra despacho decisório 589/2019 que negou restituição/compensação de TFF e CFRP de sistemas M2M (2015-2018, cerca de R$ 19 milhões); voto-vista de Vicente Aquino (reunião 907)",
+   "tema": [
+    "recurso administrativo",
+    "taxas de fiscalização (TFF)",
+    "M2M",
+    "Fistel",
+    "tributação"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "conhece e nega provimento ao recurso",
+   "resumo_voto": "Vicente Aquino acompanha o relator: CFRP não cabe no período; Decreto 9.854/2019 não retroage; fiscalização não conseguiu quantificar eventuais erros entre mais de 2 milhões de estações.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, nega provimento",
+     "ts": "2:10:54",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha o relator, nega provimento",
+     "ts": "2:17:00",
+     "confianca": "alta",
+     "justificativa": "decreto 9.854/2019 não retroage e erros de classificação não puderam ser quantificados"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:18:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o relator",
+     "ts": "2:18:52",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "Vista 3",
+   "ts": "2:19:20",
+   "processo": "53520.400725/2020",
+   "interessado": "Central TVA (televisão por assinatura em radiodifusão limitada)",
+   "assunto": "Recurso contra despacho decisório 97/2021 que indeferiu a adaptação da outorga do serviço TVA para o SeAC; voto-vista de Vicente Aquino (reunião 908)",
+   "tema": [
+    "recurso administrativo",
+    "TV por assinatura (TVA/SeAC)",
+    "adaptação de outorga",
+    "radiofrequência"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "vencido o voto-vista; conhece e nega provimento ao recurso, convalida o despacho 97/2021 (maioria com o relator)",
+   "resumo_voto": "Relator nega provimento e propõe processo de cassação da outorga; Vicente Aquino diverge em voto-vista: gerente sem competência, ato anulável, outorga de serviço independe da radiofrequência e a autorização é vinculada, deferindo a adaptação. Prevalece o relator.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, nega provimento",
+     "ts": "2:20:09",
+     "confianca": "alta",
+     "justificativa": "adaptação inviável sem radiofrequência vigente; prorrogação foi negada na reunião 911"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: diverge; anula o despacho e defere a adaptação",
+     "ts": "2:23:41",
+     "confianca": "firme",
+     "justificativa": "outorga de serviço distinta da de radiofrequência; SeAC tecnologicamente neutro; autorização é ato vinculado"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:38:21",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "2:39:40",
+     "confianca": "alta",
+     "justificativa": "mantém posição"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o voto-vista de Vicente Aquino",
+     "ts": "2:41:30",
+     "confianca": "alta",
+     "justificativa": "serviço independe da radiofrequência; SeAC agnóstico à tecnologia"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: atribuído a Baigorri (Presidente desde 13/04/2022 pelo mandatos.json), confiança média.",
+  "Legenda automática com muitos erros; numeração de processos e valores podem estar imprecisos.",
+  "Raphael Garcia só aparece com voto identificável na Vista 3; nos demais itens não há voto atribuível a ele na legenda.",
+  "Vista 3: o voto do presidente Baigorri não aparece claramente; não atribuído.",
+  "Vista 1 e 2: voto de Baigorri não registrado na legenda; resultado inferido da promulgação.",
+  "Itens 2-4 e 7-13: assunto e processos não constam na legenda.",
+  "Vinícius Caram aparece na lista de falantes inferidos, mas a fala refere-se a superintendente; não tratado como presente.",
+  "Minutos de quem só acompanha são aproximados."
+ ]
+}

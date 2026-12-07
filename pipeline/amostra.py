@@ -13,6 +13,7 @@ RODADAS["antaq_2015_2018"] = dict(anos="2015 2016 2017 2018", reun=4, seed=20261
 RODADAS["aneel_2024_2026"] = dict(anos="2024 2025 2026", reun=5, seed=20261117, dir="data/qualidade/aneel_2024_2026", rel="conferencia_aneel_2024_2026")
 RODADAS["aneel_2018_2023"] = dict(anos="2018 2019 2020 2021 2022 2023", reun=2, seed=20261118, dir="data/qualidade/aneel_2018_2023", rel="conferencia_aneel_2018_2023")
 RODADAS["aneel_clipes_2018"] = dict(anos="2018", reun=30, seed=20261207, dir="data/qualidade/aneel_clipes_2018", rel="conferencia_aneel_clipes_2018", minv=1, nitens=1, somente="data/qualidade/aneel_clipes_2018/ids.txt")
+RODADAS["anatel_2021_22_lote"] = dict(anos="2021 2022", reun=10, seed=20261208, dir="data/qualidade/anatel_2021_22_lote", rel="conferencia_anatel_2021_22_lote", minv=3, nitens=2, somente="data/qualidade/anatel_2021_22_lote/ids.txt")
 RODADAS["anatel_piloto_2021_22"] = dict(anos="2021 2022", reun=8, seed=20261207, dir="data/qualidade/anatel_piloto_2021_22", rel="conferencia_anatel_piloto_2021_22", minv=3, nitens=2, somente="data/qualidade/anatel_piloto_2021_22/ids.txt")
 for _a in ("anp", "ana", "anac", "anvisa", "ans", "anatel"): RODADAS[f"{_a}_teste"] = dict(anos="2024 2025 2026", reun=3, seed=20261130, dir=f"data/qualidade/{_a}_teste", rel=f"conferencia_{_a}_teste")
 RD = sys.argv[2] if len(sys.argv) > 2 else "2019_2024"; CFG = RODADAS[RD]; D = CFG["dir"]; os.makedirs(D + "/respostas", exist_ok=True)

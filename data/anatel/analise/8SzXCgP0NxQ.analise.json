@@ -1,0 +1,118 @@
+{
+  "meta": {"video_id": "8SzXCgP0NxQ", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "901", "data": "2021-06-17", "formato": "videoconferência",
+    "presidente_da_sessao": "Leonardo Euler (Presidente do Conselho Diretor; inferido de mandatos.json)",
+    "diretores_presentes": ["Leonardo Euler", "Emmanoel Campelo", "Moisés Moreira", "Vicente Aquino", "Baigorri"],
+    "ausentes": [],
+    "observacoes": ["Reunião anunciada como 901 na abertura; a ata aprovada é da reunião de maio de 2021 (número lido como 927 pela legenda, provavelmente 899 ou 900).", "Itens 1, 5, 8, 10, 13, 14, 15 e 23 aprovados em bloco por unanimidade, anunciados pela secretária.", "Vinícius Caram aparece na legenda como superintendente (SOR), não como conselheiro."]
+  },
+  "itens": [
+    {
+      "id": "bloco-unanime", "ts": "0:05:40",
+      "processo": "", "interessado": "",
+      "assunto": "Itens 1, 5 (Campelo), 8 e 10 (Moisés), 13 e 14 (Baigorri), 15 e 23 (Vicente/Euler) aprovados em bloco por unanimidade, sem destaque; matérias disponíveis no site após a reunião",
+      "tema": ["institucional", "aprovação em bloco"],
+      "relator": "vários", "resultado": "aprovados por unanimidade (bloco)",
+      "resumo_voto": "Secretária do Conselho anuncia os itens sem destaque como aprovados por unanimidade; sem deliberação individual na sessão.",
+      "votos": []
+    },
+    {
+      "id": "15", "ts": "0:07:33",
+      "processo": "", "interessado": "Superintendência de Outorga e Recursos à Prestação (SOR)",
+      "assunto": "Plano de uso do espectro 2021/2022, aprovado em bloco; destaque positivo do relator",
+      "tema": ["espectro de radiofrequência", "planejamento regulatório", "regulação normativa"],
+      "relator": "Leonardo Euler", "resultado": "aprovado por unanimidade (bloco)",
+      "resumo_voto": "Presidente, como relator, destaca a importância do planejamento de espectro e sugere que o plano de 2022 dê mais ênfase ao médio e longo prazo, incluindo autorizações de uso de radiofrequência que chegam a termo e reorganização do espectro.",
+      "votos": [
+        {"diretor": "Leonardo Euler", "voto": "relator, aprova", "ts": "0:07:33", "justificativa": "espectro é recurso escasso que exige planejamento estruturado de curto, médio e longo prazo; parabeniza a SOR", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "6", "ts": "0:50:00",
+      "processo": "", "interessado": "",
+      "assunto": "Anunciado como retirada de pauta; relator esclarece tratar-se de prorrogação de relatoria, pois o prazo se esgotava",
+      "tema": ["institucional", "prorrogação de relatoria"],
+      "relator": "Emmanoel Campelo", "resultado": "prorrogação de relatoria (todos de acordo)",
+      "resumo_voto": "Prazo de relatoria prorrogado com concordância dos conselheiros.",
+      "votos": []
+    },
+    {
+      "id": "7", "ts": "0:10:37",
+      "processo": "53504.017004/2013 (legenda: 53 504 01700 4/2013)", "interessado": "Telefônica Brasil S.A.",
+      "assunto": "Recurso contra Despacho Decisório 93/2019 da SFI que aplicou multa por operação de estações não licenciadas (SMP, rádio enlace); reforma de ofício da multa para cerca de R$ 1,16 milhão (valores da legenda incertos)",
+      "tema": ["fiscalização e sanções", "recurso administrativo", "licenciamento de estações", "SMP", "multa"],
+      "relator": "Emmanoel Campelo", "resultado": "pedido de vista concedido a Vicente Aquino; julgamento adiado",
+      "resumo_voto": "Relator vota por conhecer e dar provimento parcial: descaracteriza infração de 68 estações licenciadas antes da fiscalização, aplica atenuante de 5% a 89 estações licenciadas até 25/10/2017, recebe petições como direito de petição e reforma de ofício a multa.",
+      "votos": [
+        {"diretor": "Emmanoel Campelo", "voto": "relator, conhece e dá provimento parcial", "ts": "0:11:05", "justificativa": "infração grave mantida (vantagem indevida pelas taxas não recolhidas); agravamento admitido por reformatio in pejus com contraditório; erros de contagem de estações corrigidos após diligências", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "pede vista", "ts": "0:28:01", "justificativa": "", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "11", "ts": "0:28:16",
+      "processo": "53500.205186/2015 (legenda: 53.500 205 186 2015)", "interessado": "",
+      "assunto": "Proposta de Regulamento de Fiscalização Regulatória (regulação responsiva) e alterações no Regulamento de Aplicação de Sanções Administrativas (Rasa), após Consulta Pública 53/2018",
+      "tema": ["fiscalização e sanções", "regulação normativa", "regulação responsiva", "Rasa", "consulta pública"],
+      "relator": "Moisés Moreira", "resultado": "aprovado; todos os conselheiros presentes acompanharam o relator (legenda não traz a palavra unanimidade)",
+      "resumo_voto": "Relator apresenta fluxo de fiscalização com pirâmide de responsividade: acompanhamento, medidas preventivas ou reparatórias, advertência quando o problema é solucionado e multa sem desconto quando não; descontos de 90, 70 e 50 por cento por cessação, 20 por cento por medidas e 15 por cento por confissão no Rasa. 330 contribuições pelo sistema e 245 por outros meios; cinco audiências.",
+      "votos": [
+        {"diretor": "Moisés Moreira", "voto": "relator, aprova", "ts": "0:29:14", "justificativa": "aplicar a teoria da regulação responsiva, equilibrando diálogo e punição, com maior proporcionalidade das penalidades", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "acompanha o relator", "ts": "0:40:22", "justificativa": "regulamento estruturante da revisão do planejamento estratégico; evolui o modelo de acompanhamento e controle", "confianca": "media"},
+        {"diretor": "Vicente Aquino", "voto": "acompanha integralmente", "ts": "0:41:38", "justificativa": "reforça atuação responsiva e dá ferramentas de proporcionalidade no Rasa; agradece incorporação de suas contribuições", "confianca": "media"},
+        {"diretor": "Emmanoel Campelo", "voto": "acompanha integralmente", "ts": "0:43:30", "justificativa": "elogia a abertura ao diálogo do relator e de sua equipe", "confianca": "media"},
+        {"diretor": "Leonardo Euler", "voto": "acompanha o relator; proclama aprovação", "ts": "0:44:28", "justificativa": "regulação baseada só em comando e controle (punir ou não punir) confina o regulador, gera litigiosidade e custos; defende incentivos e adequação entre meios e fins (art. 4º da lei das agências)", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "12", "ts": "0:50:58",
+      "processo": "53500.003622/2011 (legenda: 53.500 0362 2/2011)", "interessado": "Claro S.A.",
+      "assunto": "Recurso contra decisão da SCO (DD 131/2018) que multou por descumprimento de compromissos de abrangência (itens 4.12.1 b e 4.12.5.2) do edital 2/2007; tema dos polígonos de área urbana definidos pela Anatel em 2010",
+      "tema": ["fiscalização e sanções", "recurso administrativo", "compromissos de abrangência", "edital de licitação", "multa", "SMP"],
+      "relator": "Moisés Moreira", "resultado": "votos antecipados convergentes com o relator; proclamação do resultado não localizada na legenda",
+      "resumo_voto": "Relator conhece e dá provimento parcial: considera tempestivo o cumprimento nas 28 capitais ao contar os 24 meses da ciência dos polígonos (15/10/2010), por mudança de paradigma sem comunicação prévia, princípios da vinculação ao edital e da boa-fé; mantém infração restante e reforma a multa.",
+      "votos": [
+        {"diretor": "Moisés Moreira", "voto": "relator, conhece e dá provimento parcial", "ts": "0:53:00", "justificativa": "a Anatel mudou a forma de aferição e criou polígonos após o vencimento dos compromissos, sem comunicação prévia; devolve o prazo contado da ciência", "confianca": "media"},
+        {"diretor": "não identificado", "voto": "antecipa voto, acompanha o relator", "ts": "1:21:57", "justificativa": "com ressalva sobre a forma como o voto foi apresentado em relação à vista", "confianca": "baixa"},
+        {"diretor": "Vicente Aquino", "voto": "antecipa voto, acompanha o relator", "ts": "1:25:55", "justificativa": "mesma tese do pedido de vista 1: não se exige cumprimento sem conhecimento prévio do elemento essencial", "confianca": "media"},
+        {"diretor": "Baigorri", "voto": "antecipa voto, acompanha o relator", "ts": "1:26:38", "justificativa": "não é razoável exigir cumprimento sem que as condições de contorno estejam definidas; cita metas do PGMU com localidades definidas depois", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "pedido-de-vista-1", "ts": "0:51:25",
+      "processo": "53500.003636/2011 (legenda: 53.500 036 36/2011)", "interessado": "Telefônica Brasil S.A.",
+      "assunto": "Recurso contra DD 181/2018 (SCO), multa por descumprimento de compromissos de abrangência dos editais 1/2007 e 2/2007; voto-vista, pautado na reunião 892",
+      "tema": ["fiscalização e sanções", "recurso administrativo", "compromissos de abrangência", "edital de licitação", "multa", "SMP"],
+      "relator": "Vicente Aquino", "resultado": "votos antecipados convergentes com o voto-vista; proclamação do resultado não localizada na legenda",
+      "resumo_voto": "Moisés Moreira (voto-vista) aplica o mesmo tratamento do item 12: prazo contado da ciência dos polígonos (8 e 19/10/2010) e cumprimento tempestivo em diversas capitais; mantém descumprimento em Juiz de Fora (1.758 dias de atraso), afasta a agravante do inciso 3 do art. 19 do Rasa, aplica a atenuante do inciso 3 do art. 20 e reforma a multa (cerca de R$ 2,49 milhões; valores da legenda incertos), sem converter em obrigação de fazer.",
+      "votos": [
+        {"diretor": "Moisés Moreira", "voto": "voto-vista: acompanha o relator em parte e reforma de ofício", "ts": "1:12:00", "justificativa": "um dos argumentos da prestadora era a definição dos polígonos; trata em conjunto com o item 12 e conclui pela mesma lógica; não vê mais conveniência na obrigação de fazer dada a redução da multa", "confianca": "media"},
+        {"diretor": "Vicente Aquino", "voto": "relator, reajusta o voto para acolher o voto-vista", "ts": "1:22:15", "justificativa": "acolhe as alíneas c e d de Moisés (descaracterizar infração ao inciso 2 da cláusula 4.1 dos termos de autorização) e afasta a obrigação de fazer; reduz a multa para cerca de R$ 2,49 milhões", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "acompanha o voto-vista", "ts": "1:26:38", "justificativa": "mesmo fundamento do item 12", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "pedido-de-vista-2", "ts": "1:28:21",
+      "processo": "53500.025122/2014 (legenda: 53.500 025 122/2014)", "interessado": "Telefônica Brasil S.A., Claro S.A. e TIM",
+      "assunto": "Pedidos de reconsideração contra os acórdãos 292 e 329/2019 sobre uso de solução satelital para cumprir compromissos de abrangência do edital 4/2012 (faixa de 450 MHz); voto-vista após pedido na reunião 899",
+      "tema": ["espectro de radiofrequência", "faixa de 450 MHz", "compromissos de abrangência", "solução satelital", "pedido de reconsideração", "edital de licitação"],
+      "relator": "Vicente Aquino", "resultado": "pedido de vista concedido a Emmanoel Campelo; julgamento adiado",
+      "resumo_voto": "Baigorri (vista) acompanha integralmente a análise 43 do relator, com acréscimo de ofício: prazo de 60 dias para a SOR propor extinção por renúncia das autorizações das subfaixas de 451 a 458 e 461 a 468 MHz onde não houve ativação do serviço no prazo do item 8.2.1 do edital.",
+      "votos": [
+        {"diretor": "Baigorri", "voto": "voto-vista: acompanha o relator com acréscimo", "ts": "1:31:29", "justificativa": "edital claro quanto às obrigações; não cabe tratamento diferenciado entre empresas, e a faixa de 450 MHz é escassa e deve ser usada", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "relator, acolhe o acréscimo de Baigorri", "ts": "1:34:20", "justificativa": "não houve discordância; reajusta parte do voto para incluir o prazo de 60 dias", "confianca": "media"},
+        {"diretor": "Emmanoel Campelo", "voto": "pede vista", "ts": "1:34:57", "justificativa": "", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros de nomes e números (valores de multas e números de processos aproximados).",
+    "Presidente da sessão não nomeado na legenda: atribuído a Leonardo Euler (Presidente do Conselho Diretor de 05/11/2018 a 04/11/2021, mandatos.json), confiança media.",
+    "Votos de Euler, Baigorri, Vicente Aquino e Campelo no item 11 atribuídos pela ordem das falas e por referências cruzadas; confiança media.",
+    "No item 12 um voto antecipado (ts 1:21:57) ficou sem autoria clara: registrado como não identificado.",
+    "Itens do bloco unânime (1, 5, 8, 10, 13, 14, 23) sem assunto na legenda; sem votos individuais atribuídos.",
+    "Resultado final dos itens 12 e vista 1 não é proclamado de forma legível na legenda; ts de itens aproximados a partir das falas.",
+    "Número de reunião (901) conforme abertura; a legenda lê a ata anterior como 927."
+  ]
+}

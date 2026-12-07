@@ -1,0 +1,583 @@
+{
+ "meta": {
+  "video_id": "vJyOoM3d51o",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "907",
+  "data": "2021-11-25",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Raphael Garcia (presidente substituto)",
+  "diretores_presentes": [
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Baigorri",
+   "Raphael Garcia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão conduzida por Raphael Garcia como presidente substituto, pela primeira vez no cargo; encerrada por volta de 4:00:40 do vídeo; próxima ordinária em 16/12/2021.",
+   "Itens 18 e 26 foram retirados de pauta por pedido de destaque (Moisés Moreira e Baigorri).",
+   "Pedido de vista 1 teve prorrogação de 120 dias solicitada por Raphael Garcia."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta",
+   "ts": "0:14:37",
+   "processo": null,
+   "interessado": "Vicente Aquino (comunicação ao colegiado)",
+   "assunto": "Extrapauta com três comunicados: balanço do leilão do 5G (participação de pequenos provedores/PPPs, compromissos de conectividade em escolas, GAP), e anúncio de workshop sobre o regulamento de uso do espectro (RUE) e mercado secundário",
+   "tema": [
+    "leilão 5G",
+    "pequenos provedores (PPPs)",
+    "conectividade em escolas",
+    "uso do espectro / mercado secundário",
+    "comunicado"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "comunicado sem deliberação",
+   "resumo_voto": "Aquino celebra o leilão (15 proponentes, 10 empresas arremataram 43 lotes, cinco novas entrantes), cita a regionalização que defendeu na relatoria da consulta pública do edital e informa ter presidido o grupo de acompanhamento (GAP) da conectividade em escolas; relata o workshop de 18/11 sobre o RUE.",
+   "votos": []
+  },
+  {
+   "id": "ata-906",
+   "ts": "0:26:16",
+   "processo": null,
+   "interessado": null,
+   "assunto": "Aprovação da ata da 906ª reunião (21/10/2021) e anúncio de destaques e itens aprovados por unanimidade em bloco (itens 1, 4, 6, 8, 9, 15, 22, 25, 27, 28, 29 a 37 e pedido de vista 1, com prorrogação de 120 dias a pedido de Raphael Garcia)",
+   "tema": [
+    "institucional",
+    "súmula",
+    "pauta"
+   ],
+   "relator": "não identificado",
+   "resultado": "ata aprovada; bloco aprovado por unanimidade (conforme secretária)",
+   "resumo_voto": "Campelo comenta dois itens do bloco: atualização da súmula 19 (dispensa, como regra, de regularidade fiscal municipal e estadual para autorização de SCI, após Lei 13.879/2019) e súmula sobre a inaplicabilidade do desconto de multa do art. 33 §5º do RASA em novo despacho decisório substitutivo.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "comenta itens do bloco aprovados por unanimidade",
+     "ts": "0:27:50",
+     "confianca": "alta",
+     "justificativa": "súmulas aprovadas por unanimidade; destaca a relevância das duas"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:30:44",
+   "processo": "53500.014143/2009",
+   "interessado": "Oi Móvel S.A.",
+   "assunto": "Recurso contra decisão da SCO (Despacho Decisório 28/2017) que sancionou descumprimento do regulamento do SMP; sustentação oral dispensada pela parte após antecipação da conclusão do voto",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "SMP",
+    "recurso administrativo",
+    "recuperação judicial do grupo Oi"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "provimento parcial ao recurso",
+   "resumo_voto": "Reenquadra a infração; reforma de ofício a multa de R$ 89,6 milhões para R$ 7,8 milhões; suspende a eficácia de parte da sanção em obediência a decisão da 7ª Vara Empresarial do RJ na recuperação judicial do grupo Oi.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, conhece e dá provimento parcial",
+     "ts": "0:33:00",
+     "confianca": "alta",
+     "justificativa": "reenquadramento da infração e redução da multa; cumprimento de decisão judicial da recuperação judicial"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "não pede vista, acompanha o relator",
+     "ts": "0:34:35",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "não pede vista, acompanha integralmente o relator",
+     "ts": "0:34:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:35:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:35:15",
+     "confianca": "baixa",
+     "justificativa": "presidente da sessão; voto inferido"
+    }
+   ],
+   "unanime": true
+  },
+  {
+   "id": "5",
+   "ts": "0:36:06",
+   "processo": "53500.050278/2019",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso contra despacho da SOR que indeferiu restituição/compensação de TFI/TFF supostamente recolhidos a maior sobre dispositivos M2M",
+   "tema": [
+    "taxas de fiscalização (TFI/TFF)",
+    "M2M",
+    "recurso administrativo"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Campelo propõe conhecer e negar provimento: o Decreto 9.854/2019 revogou a definição de M2M do Decreto 8.234/2014, não há fundamento para revisar o lançamento, e a prestadora não forneceu dados suficientes à fiscalização.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, propõe conhecer e negar provimento",
+     "ts": "0:44:00",
+     "confianca": "alta",
+     "justificativa": "ausência de dados da prestadora; revogação do decreto de M2M; vedação de revisão de lançamento por mudança de critério"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "0:45:51",
+     "confianca": "alta",
+     "justificativa": "Presidente concede vista"
+    }
+   ]
+  },
+  {
+   "id": "vista-2",
+   "ts": "0:45:55",
+   "processo": "53500.006981/2018 (número lido pela legenda, incerto)",
+   "interessado": "Trianon Sistemas de Comunicação Ltda. (pedido de vista 2)",
+   "assunto": "Pedido de prorrogação do direito de uso de radiofrequência associada ao serviço de TV por assinatura (TVA) adaptado ao SeAC, e recurso contra o Despacho Decisório 76/2020 que indeferiu a prorrogação",
+   "tema": [
+    "prorrogação de radiofrequência",
+    "TVA / SeAC",
+    "outorga",
+    "eficiência de uso do espectro",
+    "recurso administrativo"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "prorrogação deferida; voto-vista de Vicente Aquino prevaleceu (com ajuste de Campelo); relator vencido",
+   "resumo_voto": "Relator Moreira propunha negar a prorrogação (uso ineficiente, interesse público na destinação à radiodifusão). Voto-vista de Aquino defere por 15 anos a título oneroso. Campelo concorda quanto à possibilidade de prorrogações adicionais (por fundamento cronológico), anula o despacho 76/2020 e propõe deferir; Aquino ajusta seu voto.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, nega a prorrogação; mantém",
+     "ts": "1:34:57",
+     "confianca": "alta",
+     "justificativa": "a prorrogação não guarda relação com a realidade; canal deveria ser licitado pelo Ministério das Comunicações; VPL negativo mostra falta de receita de assinantes"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista, diverge do relator: defere a prorrogação",
+     "ts": "1:35:30",
+     "confianca": "alta",
+     "justificativa": "LGT (Lei 13.879/2019) permite prorrogações sucessivas; uso do espectro não demonstrado como ineficiente; destinação futura é mera possibilidade"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o voto-vista de Aquino com ajuste (anula despacho 76/2020 e defere)",
+     "ts": "1:47:47",
+     "confianca": "alta",
+     "justificativa": "critério cronológico (lex posterior) revogou tacitamente a limitação do SeAC; vício de competência no despacho; recurso fica prejudicado"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o voto de Aquino com os ajustes de Campelo",
+     "ts": "1:48:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator (vencido), pede vênia à maioria",
+     "ts": "1:49:02",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista-3",
+   "ts": "0:45:55",
+   "processo": "53500.040113/2018",
+   "interessado": "MC e TV do Brasil Ltda. (pedido de vista 3)",
+   "assunto": "Pedido de prorrogação do direito de uso de radiofrequência associada ao TVA adaptado ao SeAC",
+   "tema": [
+    "prorrogação de radiofrequência",
+    "TVA / SeAC",
+    "outorga"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "prorrogação deferida na linha do voto-vista de Aquino; relator vencido",
+   "resumo_voto": "Mesma controvérsia da vista 2, sem divergência entre Campelo e Aquino quanto ao dispositivo: prorrogação deferida por 15 anos, a título oneroso.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, mantém o voto (nega a prorrogação)",
+     "ts": "1:49:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista, defere a prorrogação",
+     "ts": "1:49:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha a divergência de Aquino",
+     "ts": "1:49:20",
+     "confianca": "alta",
+     "justificativa": "mesmos fundamentos da vista 2"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha Aquino",
+     "ts": "1:50:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o voto do relator Moreira, pede vênia aos colegas",
+     "ts": "1:50:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "1:51:08",
+   "processo": "53500.007190/2020",
+   "interessado": "Anatel (SCO/área técnica)",
+   "assunto": "Proposta de consulta pública sobre a revisão da regulamentação de bloqueadores de sinais de radiocomunicações (Resolução 308/2002), agenda regulatória 2021-2022, item 21",
+   "tema": [
+    "regulação normativa (consulta pública)",
+    "bloqueador de sinais de radiocomunicações",
+    "segurança pública",
+    "AIR",
+    "agenda regulatória"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado: consulta pública por 45 dias",
+   "resumo_voto": "Moreira discorda da área técnica na alternativa para definir os usuários e os locais de bloqueio (define no regulamento, não em ato do Conselho); mantém o BSR como equipamento de radiação restrita; acata parecer da PFE sobre a exclusão do dispositivo de regularização; propõe cadastro das operações e rótulo de aviso nos equipamentos.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova consulta pública por 45 dias",
+     "ts": "2:40:06",
+     "confianca": "alta",
+     "justificativa": "uso de BSR deve ser o mais restrito possível; lista ampla de órgãos no regulamento; sem outorga nem licenciamento"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "de acordo com o relator",
+     "ts": "2:41:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "2:41:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "2:41:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:41:45",
+     "confianca": "baixa",
+     "justificativa": "presidente da sessão; voto inferido"
+    }
+   ],
+   "unanime": true
+  },
+  {
+   "id": "17",
+   "ts": "2:42:17",
+   "processo": "53500.012166/2019",
+   "interessado": "Anatel (SCO)",
+   "assunto": "Proposta de revisão do regulamento de celebração e acompanhamento de TAC (termos de ajustamento de conduta)",
+   "tema": [
+    "TAC",
+    "regulação normativa (consulta pública)",
+    "fiscalização e sanções"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado: consulta pública por 45 dias",
+   "resumo_voto": "Foco em eficiência: requerimento qualificado, admissão pela comissão de negociação, prazo de 18 meses, marco para entrada/saída de partes, compromissos adicionais mínimos de 80% do valor de referência das multas, prazo de 6 meses para cumprimento de obrigações e previsão de adaptação a mudanças normativas.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova consulta pública por 45 dias",
+     "ts": "2:42:30",
+     "confianca": "alta",
+     "justificativa": "negociações do regulamento de 2013 levaram seis anos e geraram só dois TACs (TIM e Algar); revisão busca ganho de eficiência"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "de acordo com o relator",
+     "ts": "2:48:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "2:48:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "2:48:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:49:05",
+     "confianca": "baixa",
+     "justificativa": "presidente da sessão; voto inferido"
+    }
+   ],
+   "unanime": true
+  },
+  {
+   "id": "19",
+   "ts": "2:49:30",
+   "processo": "53500.051612/2020",
+   "interessado": "Anatel (Documento de Valores de Referência - DVR, regulamento de qualidade R-Qual, Res. 717/2019)",
+   "assunto": "Aprovação do Documento de Valores de Referência (DVR) e do selo de qualidade dos serviços de telecomunicações",
+   "tema": [
+    "qualidade de serviço",
+    "selo de qualidade",
+    "regulação normativa",
+    "SCM / SMP / banda larga"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovado na linha do relator; divergência de Campelo (acompanhada por Moreira) quanto à previsão de ajustes urgentes no DVR, vencida",
+   "resumo_voto": "Baigorri propõe referências de velocidade distintas para fibra e não fibra (25/5 Mbps e 15/1 Mbps), bonificações, faixas do IQS, IQP e IRP, selo A a E por soma de faixas, redução do plano amostral e possibilidade excepcional de ajustes após o primeiro ano.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "relator, aprova o DVR",
+     "ts": "2:49:40",
+     "confianca": "alta",
+     "justificativa": "qualidade medida por IQS, IRP e IQP; transparência e competição por qualidade"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator, exceto na previsão de ajustes urgentes (diverge)",
+     "ts": "3:07:00",
+     "confianca": "alta",
+     "justificativa": "o prazo bienal do R-Qual (art. 24) só poderia ser alterado com o rito regulamentar; relator não demonstrou ajustes urgentes"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha a divergência de Campelo",
+     "ts": "3:17:42",
+     "confianca": "alta",
+     "justificativa": "previsão antecipada de alteração sem demonstrar a urgência poderia equivaler a alteração regulamentar sem o rito"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:19:50",
+     "confianca": "alta",
+     "justificativa": "ajustes excepcionais e de urgência são adequados"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator",
+     "ts": "3:22:10",
+     "confianca": "alta",
+     "justificativa": "considera o debate sem certo e errado e se filia à proposta do relator; presidente da sessão"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "ts": "2:49:30",
+   "processo": "53500.053381/2019",
+   "interessado": "Prestadoras de serviços de telecomunicações (recurso contra Despacho Decisório 24/2021 que aprovou o Manual Operacional do R-Qual)",
+   "assunto": "Recurso contra a aprovação do Manual Operacional (MOP) do regulamento de qualidade, apreciado em conjunto com o item 19",
+   "tema": [
+    "qualidade de serviço",
+    "recurso administrativo",
+    "manual operacional"
+   ],
+   "relator": "Baigorri",
+   "resultado": "provimento aos recursos, por unanimidade",
+   "resumo_voto": "Conhece e dá provimento aos recursos administrativos nos termos da análise do relator (Análise 85/2021).",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "relator, dá provimento aos recursos",
+     "ts": "3:22:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:22:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:23:28",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:23:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator",
+     "ts": "3:23:48",
+     "confianca": "alta",
+     "justificativa": "presidente da sessão"
+    }
+   ],
+   "unanime": true
+  },
+  {
+   "id": "21",
+   "ts": "3:24:06",
+   "processo": "53500.052390/2017",
+   "interessado": "Anatel",
+   "assunto": "Proposta de consulta pública para alteração do Regimento Interno da Anatel (Res. 612/2013)",
+   "tema": [
+    "regimento interno",
+    "institucional",
+    "regulação normativa (consulta pública)",
+    "governança",
+    "serviço postal"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovado: consulta pública por 45 dias, com acréscimo de Campelo ao parágrafo único do art. 15",
+   "resumo_voto": "Cria a Superintendência Executiva, diferencia subordinação funcional e administrativa das unidades descentralizadas, consolida o processo de fiscalização regulatória, cria gerência-geral de radiodifusão, prevê eventual absorção do serviço postal e extingue assessorias. Campelo acrescenta salvaguarda contra retirada de pauta infinita após pedido de vista.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "relator, aprova consulta pública por 45 dias",
+     "ts": "3:24:24",
+     "confianca": "alta",
+     "justificativa": "fortalecer a governança institucional e a gestão integrada"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator com acréscimo ao parágrafo único do art. 15",
+     "ts": "3:37:15",
+     "confianca": "alta",
+     "justificativa": "evitar que o descumprimento do prazo de juntada gere vista por prazo eterno"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator com os acréscimos de Campelo",
+     "ts": "3:41:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha na íntegra o relator e o ajuste de Campelo",
+     "ts": "3:42:30",
+     "confianca": "alta",
+     "justificativa": "terá sugestões na volta da consulta pública"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator com os acréscimos de Campelo",
+     "ts": "3:45:30",
+     "confianca": "alta",
+     "justificativa": "presidente da sessão"
+    }
+   ],
+   "unanime": true
+  },
+  {
+   "id": "vista-4",
+   "ts": "3:46:08",
+   "processo": "53500.026536/2019",
+   "interessado": "Surf Telecom S.A.",
+   "assunto": "Recurso contra multa por descumprimento do regulamento do SMP e de despacho cautelar (Despacho Decisório 23/2019 da SCP), pedido de vista 4",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "SMP",
+    "recurso administrativo",
+    "contagem de prazos em horas"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "recurso conhecido e não provido, com reforma da multa do item 1 para R$ 60 mil e conversão em advertência da multa do item 3 (ajuste de Aquino)",
+   "resumo_voto": "Aquino acompanha Campelo em conhecer, negar provimento e elevar a multa do item 1 de R$ 40 mil para R$ 60 mil (prazo em horas contado minuto a minuto), divergindo apenas para converter a multa do item 3 em advertência (infração leve, sem antecedentes ou agravantes).",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, conhece e nega provimento, reforma a multa do item 1",
+     "ts": "3:46:24",
+     "confianca": "media",
+     "justificativa": "prazo em horas contado minuto a minuto; atraso de seis dias"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista, acompanha o relator com divergência parcial (advertência no item 3)",
+     "ts": "3:47:07",
+     "confianca": "alta",
+     "justificativa": "infração leve do item 3; art. 12 do RASA permite conversão em advertência"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com os ajustes de Aquino",
+     "ts": "3:59:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator com os ajustes de Aquino",
+     "ts": "3:59:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha Aquino",
+     "ts": "3:59:40",
+     "confianca": "media",
+     "justificativa": "presidente da sessão"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "18",
+   "motivo": "retirado de pauta a pedido de Moisés Moreira (destaque para retirada)",
+   "ts": "0:26:44"
+  },
+  {
+   "id": "26",
+   "motivo": "retirado de pauta a pedido de Baigorri (destaque para retirada)",
+   "ts": "0:26:44"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros de nomes, números de processo e valores; números de processo conferem só quando ditos com clareza.",
+  "Presidente da sessão: Raphael Garcia, nomeado como substituto na fala inicial; votos dele atribuídos com confianca media/baixa quando só acompanha.",
+  "Aníbal Diniz aparece na lista inferida de falantes do cabeçalho, mas é citado como ex-conselheiro na extrapauta; não considerado presente.",
+  "Itens 1 a 37 da pauta aprovados em bloco por unanimidade não foram individualizados, pois a legenda não traz o assunto da maioria.",
+  "Votos de quem só acompanha (itens 7, 16, 17, vistas 2, 3 e 4) são aproximados no tempo e a atribuição por falante é incerta em trechos sem pontuação.",
+  "Vista 2 e vista 3: a legenda mistura as interessadas (Trianon e MC e TV do Brasil) e os números de processo; ordem dos votos reconstituída por contexto.",
+  "Item 16: legenda alterna 35 e 45 dias de consulta; usado 45 conforme a proposta do relator.",
+  "Item 19: o voto de Moisés Moreira é lido como alinhado à divergência de Campelo (a legenda fala em acompanhar o relator com os acréscimos de Campelo)."
+ ]
+}

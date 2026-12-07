@@ -1,0 +1,65 @@
+{
+  "meta": {"video_id": "poeSbantPTE", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "902", "data": "2021-07-29", "formato": "reunião do Conselho Diretor",
+    "presidente_da_sessao": "Emmanoel Campelo (inferido; vice-presidente, substitui o Presidente ausente)",
+    "diretores_presentes": ["Emmanoel Campelo", "Moisés Moreira", "Vicente Aquino", "Baigorri"],
+    "ausentes": ["Leonardo Euler"],
+    "observacoes": ["Abertura informa que o Presidente Leonardo Euler justificou ausência e seus itens foram retirados.", "Ata da 901ª reunião (17/06/2021) aprovada.", "Houve inversão de pauta para a sustentação oral do item 13.", "Resultado de cada item do bloco unânime não é legível na legenda; só o item 13 (vista) e o item 6 (vista) têm deliberação detalhada.", "Sessão encerrada ~1h01; próxima reunião ordinária em 19/08/2021."]
+  },
+  "itens": [
+    {
+      "id": "bloco-unanimidade", "ts": "0:06:21",
+      "processo": "", "interessado": "",
+      "assunto": "Itens aprovados por unanimidade sem discussão (pautas dos Conselheiros Campelo, Moisés Moreira, Baigorri e Vicente Aquino); numeração citada na legenda: 1, 5, 7, 12, 14, 15, 16, 24, 25, 32 (incerta)",
+      "tema": ["institucional"],
+      "relator": "vários", "resultado": "aprovados por unanimidade (conforme anúncio da secretaria)",
+      "resumo_voto": "Secretaria anuncia lista de itens aprovados por unanimidade; assuntos não identificáveis na legenda.",
+      "votos": []
+    },
+    {
+      "id": "3-4", "ts": "0:05:48",
+      "processo": "", "interessado": "",
+      "assunto": "Pedidos de vista dos itens 3 e 4 com prorrogação do prazo por 120 dias (item 5 citado como retirada de pauta; legenda confusa). Debate sobre o processo da venda do Parque da Vivo/Oi, prorrogado por 120 dias",
+      "tema": ["institucional", "vista", "telecom_outorga"],
+      "relator": "não identificado", "resultado": "prorrogação de vista por 120 dias",
+      "resumo_voto": "Conselheiros pedem ao detentor da vista que traga a matéria em menos de 120 dias por sua relevância para política pública e consumidor; Vicente Aquino diz que, por padrão, usa 120 dias, mas fará o possível para antecipar e conversará com os gabinetes.",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "mantém vista prorrogada por 120 dias; promete antecipar se possível", "ts": "0:07:30", "justificativa": "prazo padrão de 120 dias; reconhece a importância e se compromete a conversar com os gabinetes", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "13", "ts": "0:10:30",
+      "processo": "53500.0248xx/2002 (numeração truncada na legenda); processo principal da anuência prévia 53500.021134/2021 (incerto)",
+      "interessado": "Algar Telecom (recorrente); Telefônica Brasil, Claro, TIM, Oi (anuência prévia da venda da Oi Móvel)",
+      "assunto": "Recurso da Algar Telecom contra decisão da Superintendência de Competição (Despacho Decisório 18/2021) que indeferiu seu ingresso como terceira interessada no processo de anuência prévia da venda da Oi Móvel; sustentação oral do advogado da Algar",
+      "tema": ["recursos administrativos", "telecom_outorga", "concentração de mercado / competição", "terceiro interessado", "Oi Móvel"],
+      "relator": "Moisés Moreira", "resultado": "pedido de vista (Vicente Aquino); sem decisão",
+      "resumo_voto": "Relator propôs conhecer o recurso e negar provimento (ausência de interesse jurídico da Algar; Anatel persegue o interesse público e a competição), receber as manifestações como direito de petição e determinar à Superintendência de Competição que considere seu teor. Vicente Aquino pediu vista, por ter processo idêntico sobre a mesma venda e por querer aprofundar o conceito de interesse jurídico e os precedentes, sem antecipar voto divergente.",
+      "votos": [
+        {"diretor": "Moisés Moreira", "voto": "relator, nega provimento ao recurso; recebe manifestações como direito de petição", "ts": "0:28:06", "justificativa": "precedentes reiterados do Conselho indeferem terceiros sem interesse jurídico comprovado; preocupações concorrenciais não bastam para habilitação; dever legal da Anatel de preservar a competição na anuência prévia", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "pede vista", "ts": "0:39:41", "justificativa": "tem processo idêntico na mesma venda; quer aprofundar a questão do interesse jurídico do terceiro e dos precedentes; admite possível evolução de entendimento", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "6", "ts": "0:43:42",
+      "processo": "53500.054797/2018", "interessado": "Superintendência de Outorga e Recursos à Prestação (área técnica)",
+      "assunto": "Regulamentação do uso dinâmico do espectro ocioso (TV White Spaces) nas faixas de VHF e UHF: atribuição ao serviço fixo, destinação a SCM/SLTI/SFPC e regulamento de dispositivos de espectro ocioso (radiação restrita)",
+      "tema": ["regulamentação", "telecom_outorga", "espectro", "TV white spaces", "banda larga rural"],
+      "relator": "Emmanoel Campelo", "resultado": "pedido de vista (Vicente Aquino); sem decisão",
+      "resumo_voto": "Relator propôs aprovar a resolução e o regulamento após consulta pública (478 contribuições): uso secundário das faixas ociosas, proteção dos canais de TV, bases de dados de geolocalização, destaque ao interesse da Vale em projetos sociais de banda larga. Vicente Aquino pediu vista; o relator pediu celeridade por haver janela orçamentária do projeto da Vale.",
+      "votos": [
+        {"diretor": "Emmanoel Campelo", "voto": "relator, aprova a minuta de resolução e o regulamento", "ts": "0:43:42", "justificativa": "dispositivos secundários, sem interferir na radiodifusão; amplia conectividade em áreas rurais e remotas; apoio de pequenos provedores; projetos sociais como o da Vale", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "pede vista", "ts": "1:00:31", "justificativa": "complexidade da matéria", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": ["Itens pautados pelo Presidente Leonardo Euler (ausência justificada); item 5 possivelmente retirado de pauta (legenda confusa)"],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros; numeração dos itens do bloco unânime incerta.",
+    "Presidente da sessão não nomeado: Euler ausente; atribuído a Emmanoel Campelo (vice-presidente) como inferência, confiança media. No item 6 Campelo é relator e a condução não é clara.",
+    "Quem solicitou a antecipação do prazo no debate sobre o Parque da Vivo não é identificável; atribuição de vistas 3 e 4 a Vicente Aquino é inferida da fala.",
+    "Votos dos demais diretores (Baigorri, Campelo e Moisés no item 13 em diante) não aparecem na legenda; não atribuídos.",
+    "Processo do item 13 com numeração truncada; sem afirmação de unanimidade onde a legenda não diz."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "meta": {"video_id": "CE7Et57JPDo", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:13:30); ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "913", "data": "2022-06-02", "formato": "videoconferência (presencial e remoto, com Ouvidor presente)",
+    "presidente_da_sessao": "Baigorri (Diretor-Presidente; inferido de mandatos.json, não nomeado na legenda)",
+    "diretores_presentes": ["Baigorri", "Emmanoel Campelo", "Moisés Moreira"],
+    "ausentes": ["Vicente Aquino"],
+    "observacoes": [
+      "Vicente Aquino ausente por motivo de saúde previamente justificado; seus itens de relatoria saíram de pauta, exceto o pedido de vista nº 1, destacado automaticamente (Campelo apresentou o voto-vista).",
+      "Primeira reunião do Ouvidor Luciano Godoy Martins. Extrapauta (0:14): Moisés Moreira apresentou fotos da missão Amazônia Conectada (25 a 27/05/2022), sem deliberação.",
+      "Atas das reuniões ordinária 912 (05/05/2022) e extraordinária 21 (24/05/2022) aprovadas sem comentários (0:22:23).",
+      "Itens 2 a 21 da pauta aprovados em bloco por unanimidade (Campelo 1 a 13; Moreira 14 a 21), lidos pela secretária sem detalhamento; não analisados individualmente. Destaques: pedido de vista nº 1 e item 22.",
+      "Próxima reunião ordinária anunciada para 04/08/2022."
+    ]
+  },
+  "itens": [
+    {
+      "id": "Vista 1", "ts": "0:24:20",
+      "processo": "53500.025122/2014 (número parcial na legenda)", "interessado": "Telefônica Brasil S.A. (Vivo), Claro, TIM e Oi",
+      "assunto": "Pedidos de reconsideração dos Acórdãos 292/2019 e 329/2019 (uso de solução satelital para cumprir compromissos de abrangência rural do edital 4G, licitação 4/2012, faixa de 450 MHz); voto-vista de Emmanoel Campelo",
+      "tema": ["telecom_outorga", "obrigações de abrangência (edital 4G, faixa 450 MHz)", "solução satelital", "recursos administrativos", "fiscalização e sanções", "operadoras de telecomunicações (Telefônica, Claro, TIM, Oi)"],
+      "relator": "Vicente Aquino (ausente); voto-vista de Emmanoel Campelo", "resultado": "pedidos de reconsideração conhecidos e providos em parte, conforme análise do relator com acréscimos do voto-vista; deliberação por quesitos (1 a 3 por consenso dos presentes; quesito 4 sobre a Iasat com divergência, prevalecendo a atualização do VPL sem a Iasat)",
+      "resumo_voto": "Campelo (vista) acompanha o relator e acrescenta: apuração sobre renúncia à faixa de 450 MHz em 60 dias; melhoria de velocidade e franquia estendida a todas as escolas rurais, inclusive as já atendidas; rejeita anistia às vencedoras do certame, com possíveis atenuantes na dosimetria; teto de multa de R$ 50 milhões aplicado por infração, não ao conjunto das obrigações; atualização dos valores de VPL excluindo a Iasat (cenário 2, informe SCP 30/2022). Votação em 4 quesitos: (1) acompanhar o relator, (2) acréscimos do voto-vista anterior de Baigorri, (3) atualização de valores de troca de metas, (4) considerar a Iasat no cálculo do VPL. Decisão final: conhece dos pedidos, dá provimento parcial, não conhece das petições extemporâneas, nega ingresso como interessada da Ricos Telecomunicações, estende melhoria às escolas já atendidas, retifica o item B do Acórdão 292/2019 e determina atualização do VPL nos termos do voto-vista de Campelo.",
+      "votos": [
+        {"diretor": "Emmanoel Campelo", "voto": "voto-vista: acompanha o relator com acréscimos; quesito 4: não (sem a Iasat no VPL)", "ts": "0:51:40", "justificativa": "conhecendo-se os valores do cenário mais próximo do real, não há justificativa para adotar outros; a Iasat não opera mais no mercado e o processo ainda não transitou em julgado administrativo, portanto o cenário pode ser atualizado; o teto de R$ 50 milhões por conjunto de obrigações incentivaria a infração", "tom": "técnico, detalhista", "confianca": "alta"},
+        {"diretor": "Moisés Moreira", "voto": "acompanha o relator nos quesitos 1 a 3; no quesito 4 acompanha Campelo (não)", "ts": "0:51:53", "justificativa": "atualização dos valores é cabível porque o dado só foi trazido na sessão; acompanha o voto-vista", "confianca": "media"},
+        {"diretor": "Baigorri", "voto": "sim nos quesitos 1 a 3 (computado pelo presidente); quesito 4 sem voto claro na legenda", "ts": "0:49:18", "justificativa": "presidiu a votação por quesitos, proclamou o resultado e disse esperar que o processo seja finalmente encerrado", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "22", "ts": "0:56:23",
+      "processo": "53500.059638/2017", "interessado": "Superintendência de Planejamento e Regulamentação (SPR) / setor de telecomunicações",
+      "assunto": "Simplificação da regulamentação de serviços de telecomunicações (item 25 da Agenda Regulatória 2021-2022): consulta pública de 60 dias sobre o Regulamento Geral de Serviços de Telecomunicações (RGST), o Glossário e o Regulamento de Uso Temporário de Radiofrequências",
+      "tema": ["regulamentação", "consulta pública", "agenda regulatória", "AIR", "consolidação de serviços (SMP, SCM, STFC)", "sandbox regulatório", "rede virtual (MVNO)", "spoofing", "tributação de telecom (ICMS/ISS)"],
+      "relator": "Moisés Moreira", "resultado": "aprovado: submissão a consulta pública por 60 dias e audiência pública com participação online (unanimidade não declarada na legenda)",
+      "resumo_voto": "Relator acompanha a SPR quase em todos os temas: unificação futura de serviços móveis em torno do SMP e fixos em torno do SCM (depende de alterações legais); interconexão por área local; mantém SMP para provimento de acesso à internet e propõe, para o SCM, discussão de percentuais SCM/SVA; revisão do SCEE com ambiente de experimentação (sandbox regulatório, precedido de consulta pública); extinção da figura do autorizado de rede virtual (SMP); tratamento regulatório do spoofing com autenticação de tráfego; norma única de serviços e glossário. Determina que a SPR revise a versão final e que a área de consumidores promova edição do Anatel Explica sobre spoofing.",
+      "votos": [
+        {"diretor": "Moisés Moreira", "voto": "relator, aprova submissão à consulta pública", "ts": "0:56:23", "justificativa": "simplificação e unificação das regras, redução do custo regulatório, convergência de redes e serviços, e abertura de espaço de experimentação para inovação", "confianca": "alta"},
+        {"diretor": "Emmanoel Campelo", "voto": "acompanha integralmente o relator", "ts": "1:24:17", "justificativa": "elogia o trabalho e a didática do relator; destaca a tributação do ICMS sobre telecom e a PEC 47/2021 da inclusão digital como direito fundamental, aprovada no Senado no mesmo dia", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "acompanha o relator (presidente, votou por último)", "ts": "1:27:16", "justificativa": "formalizou a proposição: submete à consulta pública por 60 dias os três textos, nos termos do relator", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "Vista 2 a 5", "motivo": "saíram de pauta pela ausência do relator Vicente Aquino (pedidos de vista de 2 a 5 e demais itens de sua relatoria)"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros: 'Carlos Barbosa' no relato do voto-vista é Carlos Baigorri; 'Vicente aqui no' e 'Aquino' = Vicente Aquino; 'Manoel/Emanuel' = Emmanoel Campelo; 'Leonardo de Moraes' = Leonardo Euler de Morais (ex-presidente, citado apenas como voto histórico).",
+    "Cabeçalho da legenda lista Aníbal Diniz e Vinícius Caram como falantes, mas não participaram desta sessão (mandato de Diniz terminou em 2019); ignorados. Presença de Artur Coimbra não confirmada na legenda; não incluído.",
+    "Presidente da sessão não nomeado na legenda: atribuído a Baigorri (Presidente desde 13/04/2022, mandatos.json) com confiança media; inferência.",
+    "No item Vista 1 o relator original (Vicente Aquino) estava ausente; os quesitos citam votos históricos de Aquino, Baigorri (como conselheiro) e Leonardo Euler, que não são votos desta sessão. O voto de Baigorri no quesito 4 hoje não ficou claro na legenda.",
+    "Número do processo do item Vista 1 truncado na legenda; valores (R$ 5,7 bilhões, R$ 4,1 milhões, R$ 50 milhões) vêm de áudio automático e podem estar errados.",
+    "Itens 2 a 21 aprovados por unanimidade em bloco sem identificação na legenda; não analisados.",
+    "Item 22: legenda não afirma unanimidade; só Campelo e o presidente declaram acompanhar o relator."
+  ]
+}

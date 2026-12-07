@@ -13,13 +13,13 @@ Gerado por `python3 pipeline/quadro_agencias.py` (skill **quadro-agencias**). Re
 | ANP | 243 | 240 | 240 | 0 | 3 | 224 | 214 | 0 | 214 | 2026-12-04 | 2026-12-06 | 2026-12-18 | — | 22/22 | ok |
 | ANA | 157 | 153 | 153 | 0 | 4 | 24 | 24 | 0 | 24 | 2026-09-14 | 2026-12-06 | não localizada | — | 25/25 | sem vídeo novo desde 2026-09-14 |
 | ANAC | 199 | 187 | 187 | 0 | 12 | 23 | 23 | 0 | 23 | 2026-08-17 | 2026-12-06 | não localizada | — | 14/17 | sem vídeo novo desde 2026-08-17 |
-| ANATEL | 146 | 133 | 25 | 108 | 13 | 71 | 70 | 70 | 0 | 2026-12-03 | 2026-12-06 | não localizada | 2018,2019,2020,2023,2024 | 14/19 | ok |
+| ANATEL | 146 | 133 | 49 | 84 | 13 | 71 | 70 | 70 | 0 | 2026-12-03 | 2026-12-06 | não localizada | 2018,2019,2020,2023,2024 | 14/19 | ok |
 | ANVISA | 297 | 287 | 20 | 267 | 10 | 24 | 23 | 0 | 23 | 2026-11-25 | 2026-12-06 | não localizada | 2018,2019,2020,2021,2022,2023,2024 | 20/20 | ok |
 | ANS | 196 | 193 | 20 | 173 | 3 | 69 | 68 | 0 | 68 | 2026-11-17 | 2026-12-06 | não localizada | 2018,2019,2020,2021,2022,2023,2024 | 17/17 | ok |
-| ANPD | 0 | 0 | 0 | 0 | 0 | 19 | 19 | 19 | 0 | 2026-10-30 | 2026-12-06 | não localizada | — | 0/7 | ok |
+| ANPD | 0 | 0 | 0 | 0 | 0 | 19 | 19 | 19 | 0 | 2026-10-30 | 2026-12-06 | 2026-12-18 | — | 0/7 | ok |
 | ARTESP | — | — | — | — | — | — | — | — | — | — | — | — | — | —/— | sem coleta ainda |
 
-**Totais:** diretoria 2828 vídeos, 2745 com texto, 1957 analisadas, **788 faltam analisar**, 83 sem texto; eventos 1170, 526 analisados, **596 faltam analisar**.
+**Totais:** diretoria 2828 vídeos, 2745 com texto, 1981 analisadas, **764 faltam analisar**, 83 sem texto; eventos 1170, 526 analisados, **596 faltam analisar**.
 
 ## Fila de análise (prioridade comercial e custo)
 
@@ -31,6 +31,6 @@ Gerado por `python3 pipeline/quadro_agencias.py` (skill **quadro-agencias**). Re
 | 4 | ANTT | 1 | 1 |
 | 5 | ANAC | 0 | 23 |
 | 6 | ANA | 0 | 24 |
-| 7 | ANATEL | 108 | 0 |
+| 7 | ANATEL | 84 | 0 |
 | 8 | ANS | 173 | 68 |
 | 9 | ANVISA | 267 | 23 |
