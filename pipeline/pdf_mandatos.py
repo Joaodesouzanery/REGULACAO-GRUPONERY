@@ -138,10 +138,10 @@ def pg_notas(tot_v, tot_t, venc):
         ("Mandatos vencidos", f"{venc} mandatos completaram o prazo legal e a base não registra ato de saída ou recondução: aparecem como «a confirmar». Isso não significa que os diretores saíram."),
         ("Substitutos", "Substituto ou interino exerce o cargo por designação e não é titular; a linha continua como «Vaga em aberto». Substituto que consta na base sem ato de fim recente é citado no rodapé da agência, como exercício a confirmar."),
         ("Limites", "ARTESP (agência estadual; Diário Oficial do Estado de São Paulo): sem ato conferido neste quadro. ANCINE: consta apenas com mandatos; não há reuniões analisadas."),
-        ("Fim e fim anterior", "Titular: «Fim ant.» é o fim do mandato anterior da cadeira (fim atual menos o prazo legal: 5 anos; ANM e ANPD, 4 anos). Vaga: «prev.» é o fim do próximo mandato, se a nomeação seguir a data-base, e a coluna seguinte traz a saída do ex-titular. Cadeiras novas da ANTAQ (Lei 14.465/2022) não têm fim anterior."),
+        ("Fim e fim anterior", "Titular: «Fim ant.» é o fim do mandato anterior da cadeira (fim atual menos o prazo legal: 5 anos; ANM e ANPD, 4 anos). Vaga: «prev.» é o fim do próximo mandato, se a nomeação seguir a data-base, e a coluna seguinte traz a saída do ex-titular. Cadeiras novas da ANTAQ (Lei 14.465/2022) não têm fim anterior. A data de fim da vaga é calculada (fim anterior + prazo legal); não consta de ato do DOU."),
     ]
     corpo = "".join(d.conceito(f"{k + 1:02d}", t, "", texto=E(x)) for k, (t, x) in enumerate(itens))
-    return d.tecnica("Cobertura e limites", "Como ler este quadro", d.grade(*[d.conceito(f"{k + 1:02d}", t, "", texto=E(x)) for k, (t, x) in enumerate(itens)], cols=2), "Agências federais", rodape="Posição em 7 de dezembro de 2026. Mandatos e vacâncias mudam por ato do Executivo e do Senado.")
+    return d.tecnica("Cobertura e limites", "Como ler este quadro", "<style>.cctx{font-size:9.4pt!important;line-height:1.35}.cc{padding-top:.04in}</style>" + d.grade(*[d.conceito(f"{k + 1:02d}", t, "", texto=E(x)) for k, (t, x) in enumerate(itens)], cols=2), "Agências federais", rodape="Posição em 7 de dezembro de 2026. Mandatos e vacâncias mudam por ato do Executivo e do Senado.")
 
 def main():
     todas = {ag: linhas_agencia(ag) for ag in ORDEM}
