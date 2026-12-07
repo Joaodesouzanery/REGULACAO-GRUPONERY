@@ -1,23 +1,31 @@
 # Comandos para colar no Terminal do Mac
 
-Cole **um bloco por vez** (cada bloco é uma linha só). Nenhum comando leva senha. Funciona em zsh e bash.
+Cole **um bloco por vez** (cada bloco é uma linha só, sem senha). Funciona em zsh e bash. Ordem: **0 → 1 → 2 → escreva «mandei» no chat.**
+
+## 0) Destrava o Mac (cole uma vez; também se aparecer «PUSH FALHOU» ou «rejected»)
+Guarda o que está só no seu Mac, funde com o GitHub (em conflito de dados vale o GitHub) e empurra. Traz de volta os scripts novos.
+```bash
+cd ~/REGULACAO-GRUPONERY && (git merge --abort 2>/dev/null; git rebase --abort 2>/dev/null; true) && git add -A && (git commit -qm "Mac: salva coleta local" || true) && git fetch origin && git merge -X theirs --no-edit origin/claude/antt-directors-speeches-analysis-93r9hi && git push origin HEAD && git log --oneline -1
+```
+Deve terminar mostrando uma linha de commit. Se der erro, mande o texto vermelho no chat.
 
 ## 1) Coleta rápida das 12 agências (últimos 60 vídeos de cada canal, só o que falta)
 ```bash
-cd ~/REGULACAO-GRUPONERY && git pull --no-edit && caffeinate -i bash pipeline/coletar_todas.sh --rapido ; git add data && git commit -m "Coleta rápida das agências" ; git pull --no-edit && git push
+cd ~/REGULACAO-GRUPONERY && caffeinate -i bash pipeline/coletar_todas.sh --rapido
 ```
+Cada lote sobe sozinho ao GitHub (`-> enviado ao GitHub`). Se aparecer `PUSH FALHOU`, ao final cole o bloco 0 de novo.
 
 ## 2) DOU completo (INLABS): mede a retenção e baixa os últimos 35 dias das 12 agências
 ```bash
-cd ~/REGULACAO-GRUPONERY && git pull --no-edit && python3 pipeline/baixar_dou_mac.py --teste && python3 pipeline/baixar_dou_mac.py --todas --dias 35 ; git add data && git commit -m "DOU: atos novos e log" ; git pull --no-edit && git push
+cd ~/REGULACAO-GRUPONERY && python3 pipeline/baixar_dou_mac.py --todas --dias 35 --com-teste ; git add data && git commit -qm "DOU: atos novos e log" ; git fetch origin && git merge -X theirs --no-edit origin/claude/antt-directors-speeches-analysis-93r9hi && git push origin HEAD
 ```
-**Onde digitar a senha:** o próprio script pergunta no Terminal. Vai aparecer `E-mail da INLABS:` (digite e Enter) e `Senha (não aparece enquanto digita; Enter ao terminar):` (digite e Enter; o cursor não anda, é normal). Ela só fica na memória durante a execução e é reaproveitada nas duas etapas do bloco. **Não digite a senha no prompt do Terminal fora dessas perguntas** (foi isso que causou o erro `not an identifier` no zsh).
+**Onde digitar a senha:** só quando o próprio script perguntar. Vai aparecer `E-mail da INLABS:` (digite e Enter) e `Senha (não aparece enquanto digita; Enter ao terminar):` (digite e Enter; o cursor não anda, é normal). São 3 tentativas; a senha só fica na memória e é pedida uma única vez. **Nunca digite a senha fora dessas perguntas**: no zsh vira comando e dá `not an identifier`. Se o login falhar 3 vezes, confira e-mail e senha entrando em https://inlabs.in.gov.br.
 
 ## 3) (opcional) O que ficou sem legenda, para o Whisper
 ```bash
 cd ~/REGULACAO-GRUPONERY && python3 pipeline/cobertura.py | head -80
 ```
 
-Depois de rodar 1 e 2, avise no chat: **«mandei»**. A nuvem faz o pull, reindexa, confere a completude e começa a analisar o que falta.
+Depois de rodar 0, 1 e 2, avise no chat: **«mandei»**. A nuvem faz o pull, reindexa, confere a completude e analisa o que falta (primeiro as reuniões de 17/11/2026 em diante).
 
 Mais detalhes: `docs/BAIXAR_DOU_NO_MAC.md`, `docs/MAC_COMANDOS.md`, `docs/SABADO.md`.

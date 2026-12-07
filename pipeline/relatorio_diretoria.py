@@ -177,7 +177,7 @@ def pg_quem():
     notas = ("Fotos: " + "; ".join(f"{k} ({', '.join(v)})" for k, v in cred.items()) + "." if cred else "") + (f" Sem retrato oficial com resolução suficiente (iniciais): {', '.join(ini)}." if ini else "")
     ast = (" * ato sem link do DOU conferido: " + "; ".join(f"{a.split()[0]} {a.split()[-1]}" for a, b in ASTER) + ".") if ASTER else ""
     antes = (" Votos anteriores ao ato (período anterior ainda não cadastrado): " + "; ".join(f"{a.split()[0]} {a.split()[-1]} desde {fmtd(b)}" for a, b in ANTES_VOTOS) + ".") if ANTES_VOTOS else ""
-    return d.tecnica("01 · Quem decide", f"Diretoria em exercício em {fmtd(ULT)} (Diretor-Geral primeiro)", d.quem_decide(cards), AG,
+    return d.tecnica("01 · Quem decide", f"Diretoria em exercício em {fmtd(ULT)}", d.quem_decide(cards), AG,
                      (notas + ast + antes).strip() + f" Votos: registros em itens de pauta de {fmtd(DESDE)} a {fmtd(ULT)}, sem itens em bloco.")
 
 

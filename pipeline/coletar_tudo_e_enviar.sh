@@ -22,8 +22,16 @@ UV="$HOME/.local/bin/uv"; [ -x "$UV" ] || UV="$(command -v uv)"
 [ -z "$UV" ] && { echo "uv não encontrado. Rode: curl -LsSf https://astral.sh/uv/install.sh | sh"; exit 1; }
 RUN() { "$UV" run --python 3.12 --with "yt-dlp>=2026.1.1" --with youtube-transcript-api python "$@"; }
 BR="$(git branch --show-current)"; [ -z "$BR" ] && { echo "PARE: branch indefinido (merge pendente?)."; exit 1; }
+NAO_SUBIU=0
 enviar() { git -C "$REPO" add "$ALVO" COBERTURA.md sem_transcricao.md >/dev/null 2>&1
-  git -C "$REPO" commit -q -m "[$SIG] $1" >/dev/null 2>&1 && { git -C "$REPO" pull -q --no-rebase -X theirs --no-edit origin "$BR" >/dev/null 2>&1; git -C "$REPO" push -q origin "$BR" && echo "  -> enviado ao GitHub" || echo "  !! PUSH FALHOU (rode git status)"; }; }
+  git -C "$REPO" commit -q -m "[$SIG] $1" >/dev/null 2>&1
+  # sempre funde com o remoto antes de empurrar (o erro aparece na tela; nada de -q nem /dev/null)
+  for tent in 1 2; do
+    git -C "$REPO" fetch -q origin "$BR" || echo "  !! fetch falhou (rede?)"
+    git -C "$REPO" merge --autostash -X theirs --no-edit "origin/$BR" >/dev/null 2>&1 || echo "  !! merge com o remoto falhou: $(git -C "$REPO" status -sb | head -2 | tr '\n' ' ')"
+    if git -C "$REPO" push -q origin "$BR" 2>/dev/null; then echo "  -> enviado ao GitHub"; return 0; fi
+  done
+  NAO_SUBIU=$((NAO_SUBIU+1)); echo "  !! PUSH FALHOU: este lote ficou só no Mac. Depois da coleta, cole o Bloco 0 de MAC/COLAR_NO_TERMINAL.md"; }
 ESPERA=${ESPERA:-10800}
 if [ $TOTAL = 1 ]; then echo "=== 1/3 Inventário TOTAL do canal ($SIG) ==="; export RAPIDO=0; else echo "=== 1/3 Inventário RÁPIDO ($SIG: 60 mais recentes por aba + playlists do config; total no dia 1 ou com --total) ==="; export RAPIDO=1; fi
 RUN pipeline/01_coletar.py "$CANAL" 0 | tail -12; T1=$(date +%s)
@@ -44,4 +52,5 @@ git -C "$REPO" add data/tempos_coleta.jsonl >/dev/null 2>&1; enviar "tempo da co
 echo "Tempo $SIG: inventário $(((T1-T0)/60)) min · transcrições $(((T2-T1)/60)) min · total $(((T2-T0)/60)) min"
 echo "=== 3/3 Resumo ==="
 python3 pipeline/cobertura.py | tail -1; head -6 sem_transcricao.md
+[ "$NAO_SUBIU" -gt 0 ] && echo "ATENÇÃO: $NAO_SUBIU lote(s) não subiram ao GitHub. Cole o Bloco 0 de MAC/COLAR_NO_TERMINAL.md antes de avisar o Claude."
 echo "FIM. Avise o Claude: ele organiza as pastas, analisa e atualiza o GitHub."

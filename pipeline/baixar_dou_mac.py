@@ -452,6 +452,7 @@ def ler_args(argv):
     p.add_argument("--fds", action="store_true", help="pede também o DO2 regular em fins de semana/feriados (por padrão só o DO2E)")
     p.add_argument("--so-cache", action="store_true", help="usa só os ZIPs do cache (sem login e sem rede)")
     p.add_argument("--refazer", action="store_true", help="ignora o cache e baixa de novo")
+    p.add_argument("--com-teste", action="store_true", help="mede a retenção e, na mesma execução (uma só senha), baixa a janela pedida")
     p.add_argument("--teste", action="store_true", help="mede a retenção da INLABS (1 dia por mês, 18 meses); não grava atos")
     p.add_argument("--pausa", type=float, default=1.0, help="segundos entre downloads (padrão 1)")
     p.add_argument("--raiz", help="raiz do repositório (padrão: pasta acima de pipeline/)")
@@ -563,22 +564,30 @@ def executar(a, run, estado, hoje, dias_log):
     if a.teste and a.so_cache: print("--teste precisa de rede; não combina com --so-cache"); run["status"] = "argumentos_invalidos"; return 2
     if cliente is None and not a.so_cache:
         email, senha = os.environ.get("INLABS_EMAIL"), os.environ.get("INLABS_SENHA")
-        if not (email and senha) and sys.stdin.isatty():
-            import getpass
-            print("Login na INLABS (cadastro gratuito em https://inlabs.in.gov.br). A senha fica só na memória desta execução.")
-            email = email or input("E-mail da INLABS: ").strip()
-            senha = senha or getpass.getpass("Senha (não aparece enquanto digita; Enter ao terminar): ")
-            if email and senha: os.environ["INLABS_EMAIL"], os.environ["INLABS_SENHA"] = email, senha
-        if not (email and senha):
-            print("Defina INLABS_EMAIL e INLABS_SENHA (variáveis de ambiente; cadastro gratuito em https://inlabs.in.gov.br). Nada é gravado em arquivo.")
-            run["status"] = "sem_credenciais"; return 2
-        cliente = estado["cliente"] = ClienteInlabs(email, senha, pausa=a.pausa)
-        ok, det = cliente.login()
-        if not ok:
-            print(f"LOGIN NA INLABS FALHOU: {cliente.limpar(det)}. Confira e-mail/senha e se o cadastro está ativo; nada foi baixado.")
-            run["status"] = "login_falhou"; run["detalhe"] = cliente.limpar(det); return 2
+        tentativas = 3 if sys.stdin.isatty() else 1
+        for tent in range(1, tentativas + 1):
+            if not (email and senha) and sys.stdin.isatty():
+                import getpass
+                if tent == 1: print("Login na INLABS (cadastro gratuito em https://inlabs.in.gov.br). A senha fica só na memória desta execução.")
+                email = email or input("E-mail da INLABS: ").strip()
+                senha = getpass.getpass("Senha (não aparece enquanto digita; Enter ao terminar): ")
+            if not (email and senha):
+                print("Defina INLABS_EMAIL e INLABS_SENHA (variáveis de ambiente; cadastro gratuito em https://inlabs.in.gov.br). Nada é gravado em arquivo.")
+                run["status"] = "sem_credenciais"; return 2
+            cliente = ClienteInlabs(email, senha, pausa=a.pausa)
+            ok, det = cliente.login()
+            if ok: break
+            print(f"LOGIN NA INLABS FALHOU ({tent}/{tentativas}): {cliente.limpar(det)}. Confira e-mail/senha e se o cadastro está ativo (teste em https://inlabs.in.gov.br).")
+            run["status"] = "login_falhou"; run["detalhe"] = cliente.limpar(det)
+            if tent == tentativas: print("Nada foi baixado."); return 2
+            os.environ.pop("INLABS_SENHA", None); senha = None   # ignora senha antiga/errada e pergunta de novo
+        estado["cliente"] = cliente
+        os.environ["INLABS_EMAIL"], os.environ["INLABS_SENHA"] = email, senha
         print("login na INLABS: ok")
     if a.teste: return executar_teste(a, cliente, hoje, run)
+    if a.com_teste:
+        try: executar_teste(a, cliente, hoje, dict(run))
+        except Exception as e: print(f"(teste de retenção não concluído: {e}; sigo com a janela)")
 
     de, ate = definir_janela(a, hoje); run["janela"] = [str(de), str(ate)]
     dias = {de + datetime.timedelta(days=i) for i in range((ate - de).days + 1)}

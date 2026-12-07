@@ -441,7 +441,7 @@ def _fotos_nota():
     partes = ([f"gov.br/{AG.upper()} ({', '.join(gov)})"] if gov else []) + [f"Flickr oficial da {AG.upper()}, crédito {k} ({', '.join(v)})" for k, v in flick.items()]
     return "Fotos: " + "; ".join(partes) + "." + (f" Sem retrato oficial com resolução suficiente (iniciais): {', '.join(ini)}." if ini else "") if partes else (f"Sem retrato oficial com resolução suficiente (iniciais): {', '.join(ini)}." if ini else "")
 _cards = [ficha(n) for n in board]
-S.append(d.tecnica("01 · Quem decide", "Diretoria em exercício (Diretor-Geral primeiro)", d.quem_decide(_cards), AG,
+S.append(d.tecnica("01 · Quem decide", "Diretoria em exercício", d.quem_decide(_cards), AG,
                    _fotos_nota() + " Contagens: itens deste recorte." + (f" * {', '.join(sorted(ASTER))}: ato conforme Senado, imprensa ou página oficial (DOU não conferido) ou decreto sem data de fim." if ASTER else "")))
 
 # 2. processos por tema e ano
