@@ -2,8 +2,11 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **37** · sem /audiencia: 5; 2021/diretoria: 1; 2020/diretoria: 1; 2019/diretoria: 1; 2018/workshop: 3; 2018/diretoria: 2; 2017/diretoria: 11; 2016/diretoria: 13
+Total: **36** · sem /diretoria: 1; 2026/workshop: 1; 2026/diretoria: 1; 2026/audiencia: 1; 2021/diretoria: 1; 2020/diretoria: 1; 2019/diretoria: 1; 2018/workshop: 3; 2018/diretoria: 2; 2017/diretoria: 11; 2016/diretoria: 13
 
+- 2026-12-04 · audiencia · Webinar - Public Hearing No. 08/2026 - ANTAQ Resolutions No. 129/2025 and No. 62 · https://www.youtube.com/watch?v=SdmQ-EBCLRg · **ainda não baixado (rodar a coleta no Mac)**
+- 2026-12-01 · workshop · Workshop Perspectivas e Regulação para o Setor de Cruzeiros · https://www.youtube.com/watch?v=S1yrB7C1dcI · **ainda não baixado (rodar a coleta no Mac)**
+- 2026-12-01 · diretoria · 623ª Reunião Ordinária de Diretoria · https://www.youtube.com/watch?v=jcwMOmD6Nr4 · **ainda não baixado (rodar a coleta no Mac)**
 - 2021-06-22 · diretoria · 502ª Reunião Ordinária da Diretoria · https://www.youtube.com/watch?v=9stykwmjzeI · **legenda desativada/inexistente no YouTube**
 - 2020-04-10 · diretoria · 475ª Reunião Ordinária da Diretoria · https://www.youtube.com/watch?v=xli1Kp1oxZU · **legenda desativada/inexistente no YouTube**
 - 2019-03-26 · diretoria · 457ª Reunião Ordinária da Diretoria · https://www.youtube.com/watch?v=gVYIqDwaaj8 · **legenda desativada/inexistente no YouTube**
@@ -36,8 +39,4 @@ Total: **37** · sem /audiencia: 5; 2021/diretoria: 1; 2020/diretoria: 1; 2019/d
 - 2016-02-05 · diretoria · 393a Reunião Ordinária de Diretoria · https://www.youtube.com/watch?v=OLUFx9yT38E · **legenda desativada/inexistente no YouTube**
 - 2016-02-01 · diretoria · 383a Reunião Ordinária de Diretoria · https://www.youtube.com/watch?v=_G7VAIDK6Qk · **legenda desativada/inexistente no YouTube**
 - 2016-01-29 · diretoria · 379a Reunião Ordinária de Diretoria · https://www.youtube.com/watch?v=UWXkN9Prpu8 · **legenda desativada/inexistente no YouTube**
-- s/data · audiencia · NA · https://www.youtube.com/watch?v=1JJAO3a4AFA · **privado**
-- s/data · audiencia · NA · https://www.youtube.com/watch?v=dCnp2izF8FY · **privado**
-- s/data · audiencia · NA · https://www.youtube.com/watch?v=CGzAdM8PMmk · **privado**
-- s/data · audiencia · NA · https://www.youtube.com/watch?v=_hlg9820_vc · **privado**
-- s/data · audiencia · NA · https://www.youtube.com/watch?v=WwDnx9NOjQc · **privado**
+- s/data · diretoria · 625ª Reunião Ordinária de Diretoria · https://www.youtube.com/watch?v=Mm1MYXqudwk · **ainda não baixado (rodar a coleta no Mac)**

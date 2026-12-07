@@ -1,20 +1,20 @@
-# Cobertura da base (atualizado em 2026-11-29)
+# Cobertura da base (atualizado em 2026-12-06)
 
 Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de diretoria com votos estruturados ou evento com resumo/falas estruturados.
 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
-| sem data | audiencia | 5 | 0 | 0 |
-| 2026 | workshop | 2 | 2 | 1 |
+| sem data | workshop | 1 | 1 | 1 |
+| sem data | participativa | 3 | 3 | 3 |
+| sem data | diretoria | 17 | 16 | 16 |
+| sem data | audiencia | 17 | 17 | 17 |
+| 2026 | workshop | 2 | 1 | 0 |
 | 2026 | participativa | 1 | 1 | 1 |
-| 2026 | diretoria | 9 | 9 | 9 |
-| 2026 | audiencia | 10 | 10 | 9 |
-| 2025 | participativa | 2 | 2 | 2 |
-| 2025 | diretoria | 12 | 12 | 12 |
-| 2025 | audiencia | 10 | 10 | 10 |
-| 2024 | participativa | 3 | 3 | 3 |
-| 2024 | diretoria | 11 | 11 | 11 |
-| 2024 | audiencia | 17 | 17 | 17 |
+| 2026 | diretoria | 6 | 5 | 5 |
+| 2026 | audiencia | 6 | 5 | 5 |
+| 2024 | participativa | 2 | 2 | 2 |
+| 2024 | diretoria | 10 | 10 | 10 |
+| 2024 | audiencia | 14 | 14 | 14 |
 | 2023 | workshop | 3 | 3 | 3 |
 | 2023 | participativa | 1 | 1 | 1 |
 | 2023 | diretoria | 12 | 12 | 12 |
@@ -27,7 +27,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2020 | diretoria | 12 | 11 | 11 |
 | 2020 | audiencia | 21 | 21 | 21 |
 | 2019 | workshop | 1 | 1 | 1 |
-| 2019 | diretoria | 20 | 19 | 19 |
+| 2019 | diretoria | 19 | 18 | 18 |
 | 2019 | audiencia | 11 | 11 | 11 |
 | 2018 | workshop | 6 | 3 | 3 |
 | 2018 | diretoria | 19 | 17 | 17 |
