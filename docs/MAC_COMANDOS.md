@@ -47,8 +47,9 @@ Se `git log` mostrar commits seus que não estão no GitHub, o `git push` envia.
 
 ## DOU (posses) — uma vez, com cadastro gratuito em https://inlabs.in.gov.br
 ```bash
-export INLABS_EMAIL='seu@email' INLABS_SENHA='sua_senha'
+export INLABS_EMAIL='seu@email'; read -rs INLABS_SENHA; export INLABS_SENHA
 ```
 ```bash
-python3 pipeline/baixar_dou_mac.py && python3 pipeline/baixar_dou_mac.py --agencia anm && git add data/fontes_dou && git commit -m DOU && git push
+git pull --no-edit && python3 pipeline/baixar_dou_mac.py --todas && git add data && git commit -m "DOU: atos novos e log" && git pull --no-edit && git push
 ```
+O script varre por agência (todas, últimos 14 dias, DO2 e DO2E) e grava um log; como ler o log, o teste de retenção (`--teste`) e as opções: `docs/BAIXAR_DOU_NO_MAC.md`.

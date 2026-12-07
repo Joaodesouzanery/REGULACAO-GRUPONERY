@@ -23,3 +23,5 @@
  "fonte": "pesquisa web 09/11/2026 (Senado/SGM, gov.br/antaq, DOU, atas ANTAQ, Agência iNFRA via busca)",
  "verificar": "portaria de convocação; limite de 180 dias de substituição vs. data 18/02/2027"
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

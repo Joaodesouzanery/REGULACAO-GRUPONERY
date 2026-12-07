@@ -1,8 +1,9 @@
-import os
 """Gera a árvore organizada agencias/<agencia>/ a partir de data/ (fonte de trabalho). Idempotente: apaga e recria (exceto agencias/<ag>/qualidade/).
 Uso: python3 pipeline/organizar.py [antt]   (rodar depois de 05_indexar.py)
-Estrutura: reunioes/<ano>/<tipo>/<data>_<numero>_<id>/ · diretores/<nome>/ · temas/ · exportacoes/ (csv, trechos, banco)"""
+Estrutura: reunioes/<ano>/<tipo>/<data>_<numero>_<id>/ · diretores/<nome>/ · temas/ · exportacoes/ (csv, trechos, banco)
+Depois: python3 pipeline/diretores_pasta.py <ag> --corrigir-agencias (pasta por pessoa em diretores/<ag>/ e índice que este script apaga em agencias/<ag>/diretores/)"""
 import json, os, re, shutil, sqlite3, subprocess, sys, csv, gzip, unicodedata
+import diretores_lib as L  # casamento exato de mandato e falas por nome completo (pipeline/diretores_lib.py)
 ag = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("AGENCIA", "antt")
 R = f"agencias/{ag}"
 PRESERVAR = {"qualidade", "boletins", "diretoria", "apresentacao"}  # pastas mantidas à mão (não geradas aqui)
@@ -33,7 +34,7 @@ for v in vids:
     shutil.copy(tr, f"{pasta}/transcricao.json")
     for src, dst in ((f"data/analise/{v['id']}.md", "leitura.md"), (an, "analise.json"), (ev, "evento.json"), (f"data/analise_eventos/{v['id']}.md", "leitura_evento.md")):
         if os.path.exists(src): shutil.copy(src, f"{pasta}/{dst}")
-    json.dump({**v, "data_resolvida": d, "link": f"https://www.youtube.com/watch?v={v['id']}", "analisada": os.path.exists(an) or os.path.exists(ev)}, open(f"{pasta}/meta.json", "w"), ensure_ascii=False, indent=1)
+    json.dump({**v, "data_resolvida": d, "link": L.link_video(v["id"], None, "data/analise"), "analisada": os.path.exists(an) or os.path.exists(ev)}, open(f"{pasta}/meta.json", "w"), ensure_ascii=False, indent=1)
     n += 1
 for f in ("COBERTURA.md", "sem_transcricao.md"):
     if os.path.exists(f): shutil.copy(f, f"{R}/{f}")
@@ -50,7 +51,7 @@ csvdump("votos", "select r.data, r.numero as reuniao, r.video_id, i.item, i.rela
 csvdump("falas_audiencias", "select f.*, v.titulo from falas_diretores f join videos v on v.id=f.video_id")
 with gzip.open(f"{R}/exportacoes/trechos.jsonl.gz", "wt") as f:
     for r in c.execute("select t.video_id, t.t, t.texto, v.tipo from trechos t join videos v on v.id=t.video_id"):
-        f.write(json.dumps({"video_id": r[0], "t": r[1], "tipo": r[3], "link": f"https://www.youtube.com/watch?v={r[0]}&t={r[1]}s", "texto": r[2]}, ensure_ascii=False) + "\n")
+        f.write(json.dumps({"video_id": r[0], "t": r[1], "tipo": r[3], "link": L.link_video(r[0], r[1], "data/analise"), "texto": r[2]}, ensure_ascii=False) + "\n")
 import gzip
 with open("data/regulacao.db","rb") as _a, gzip.open(f"{R}/exportacoes/regulacao.db.gz","wb",compresslevel=9) as _b:
     shutil.copyfileobj(_a,_b)
@@ -58,19 +59,14 @@ if os.path.exists(f"{R}/exportacoes/regulacao.db"): os.remove(f"{R}/exportacoes/
 def cons(*a): return subprocess.run([sys.executable, "-I", "pipeline/consulta.py", *a], capture_output=True, text=True).stdout
 temas = [r[0] for r in c.execute("select tema from item_temas group by 1 having count(*)>=3 order by count(*) desc")]
 for t in temas: open(f"{R}/temas/{t}.md", "w").write(cons("tema", t))
-mand = {m["diretor"]: m for m in json.load(open("data/mandatos.json"))}
+mand = json.load(open("data/mandatos.json"))
 for (dn,) in c.execute("select diretor from votos group by 1 order by count(*) desc"):
     p = f"{R}/diretores/{slug(dn)}"; os.makedirs(p)
     open(f"{p}/perfil.md", "w").write(cons("perfil", dn))
     for t in temas: open(f"{p}/perfil_{t}.md", "w").write(cons("perfil", dn, "--tema", t))
-    with open(f"{p}/votos.csv", "w", newline="") as f:
-        w = csv.writer(f); w.writerow(["data", "reuniao", "item", "relator", "assunto", "voto", "categoria", "ts", "justificativa", "confianca", "link"])
-        for r in c.execute("select r.data, r.numero, i.item, i.relator, i.assunto, v.voto, v.categoria, v.ts, v.justificativa, v.confianca, r.video_id from votos v join itens i on i.id=v.item_id join reunioes r on r.id=i.reuniao_id where v.diretor=? order by r.data", (dn,)):
-            h = [int(x) for x in (r[7] or "0:0:0").split(":")][-3:]; s = sum(a * b for a, b in zip(reversed(h), (1, 60, 3600)))
-            w.writerow([*list(r)[:10], f"https://www.youtube.com/watch?v={r[10]}&t={s}s"])
-    m = next((v for k, v in mand.items() if k.split()[0] in dn or dn.split()[0] in k), None)
-    open(f"{p}/mandato.md", "w").write(f"# Mandato — {dn}\n\n" + (json.dumps(m, ensure_ascii=False, indent=1) if m else "sem registro em mandatos.json") + "\n")
-    open(f"{p}/falas_audiencias.md", "w").write(cons("falas", dn.split()[0]))
+    open(f"{p}/votos.csv", "w", newline="", encoding="utf-8").write(L.votos_csv(c, dn, "data/analise"))  # mesma função do diretores_pasta.py; ata sem vídeo → link da ata (meta.url), nunca watch?v=ata_…
+    open(f"{p}/mandato.md", "w").write(L.mandato_md(dn, mand))
+    open(f"{p}/falas_audiencias.md", "w").write(L.falas_do_diretor(c, dn, analise_dir="data/analise") or L.FALAS_VAZIAS)
 open(f"{R}/README.md", "w").write(f"""# {ag.upper()} — dados organizados
 
 Gerado por `pipeline/organizar.py` a partir de `data/` (fonte de trabalho). Não edite aqui: rode `python3 pipeline/05_indexar.py && python3 pipeline/organizar.py {ag}`.

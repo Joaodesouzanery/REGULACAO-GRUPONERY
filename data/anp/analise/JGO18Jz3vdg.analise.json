@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "video_id": "JGO18Jz3vdg",
+    "fonte": "legenda automática do YouTube; vídeo de workshop (ANP com FGV Energia), não de reunião de diretoria",
+    "versao_esquema": 1
+  },
+  "reuniao": {
+    "numero": "s/n",
+    "data": "2026-09-17",
+    "formato": "workshop presencial (auditório da FGV, Rio de Janeiro) transmitido pelo YouTube; evento «Regulação do Ambiente Regulatório Experimental na ANP», sem sessão deliberativa",
+    "presidente_da_sessao": "não identificado (workshop conduzido por cerimonial e moderadores; sem presidente de sessão deliberativa)",
+    "diretores_presentes": [],
+    "ausentes": [],
+    "observacoes": [
+      "Não é reunião de Diretoria Colegiada: é o workshop da ANP com a FGV Energia sobre a minuta de resolução de regulação experimental (sandbox regulatório, projeto piloto e regulação piloto). Não há pauta, voto, relator de item nem resultado de deliberação; por isso itens = [] e nenhuma presença/ausência foi registrada (diretores_presentes e ausentes vazios de propósito, para não distorcer as estatísticas de presença das reuniões de diretoria).",
+      "Data: o vídeo e o videos.jsonl não trazem a data (campo nulo). 2026-09-17 vem da RD 1190 de 04/09/2026 (item 3), em que a SGE e a relatora anunciam o workshop presencial na FGV no dia 17/09, e é coerente com a fala de encerramento deste vídeo (consulta pública 18/2026 aberta em 10/09, fecha em 26/10; audiência pública em 12/11). Confiança média: a data é a anunciada, não dita no próprio vídeo.",
+      "Diretores que aparecem (sem voto): Artur Neto, Diretor-Geral (legenda: «Artur Wat»), faz a abertura presencial (≈ 0:08:49 a 0:16:00; saúda Symone Araújo e diz que ela é relatora do processo); Symone Araújo, diretora e relatora do processo, aparece em vídeo gravado (≈ 0:16:06 a 0:20:20) e informa que a diretoria colegiada aprovou recentemente a consulta pública de 45 dias seguida de audiência pública. Nenhum outro diretor (Pietro Mendes, Daniel Maia, Fernando Moura) é citado ou fala na transcrição.",
+      "Programa: abertura (FGV Energia, Artur Neto, vídeo de Symone Araújo); bloco 1 (Rafael Moura, superintendente de Governança e Estratégia da ANP, apresenta a minuta, ≈ 0:20:30 a 0:59:30); bloco 2 painel A (Clarissa Brandão, FGV, e outro palestrante sobre regulação experimental/responsiva, ≈ 0:59:49 a 1:22:00); painel B, casos concretos (FS, projeto BECCS/CCS; e Copa Energia, projeto com a UFMS sobre novos usos do GLP, ≈ 1:23:27 a 2:06:50); bloco 3, mesa redonda com CCS Brasil, Esgás e Begás (≈ 2:09:37 a 3:01:11); encerramento pela superintendente adjunta de Governança e Estratégia, Naiara Ferreira, com próximos passos (≈ 3:02:30).",
+      "Copa Energia: Natália Menezes (especialista de P&D da diretoria de inovação e novas energias da Copa Energia) apresenta o case de ≈ 1:42:08 a 1:50:59: parceria com a UFMS para testar o GLP em geração de energia elétrica (grupos motogeradores; uso vedado, exemplo de pisicultura em Mato Grosso do Sul), autorização da ANP por portaria em fevereiro de 2022 por 12 meses e ampliação do prazo em agosto de 2023. A pergunta de Jader Souza (coordenador executivo de regulação de distribuição e logística da ANP) está em ≈ 2:03:20 e a resposta sobre a esteira de inovação da Copa em ≈ 2:04:24. A Copa Energia aparece como expositora de case, não como interessada em processo deliberado nesta sessão; «Copagaz» não é citada no vídeo.",
+      "Próximos passos anunciados no encerramento (≈ 3:02:30): consulta pública 18/2026 aberta em 10/09 e até 26/10; cadastro para ser ouvinte ou expositor na audiência pública até 30/10; relatório com as contribuições recebidas antes da audiência; audiência pública em 12/11; revisão da minuta, parecer da Procuradoria e decisão da Diretoria Colegiada; estimativa de publicação da resolução em janeiro ou fevereiro de 2027 (Rafael Moura, ≈ 2:58:14: previsto na agenda regulatória até o final de janeiro)."
+    ]
+  },
+  "itens": [],
+  "retirados": [],
+  "limites_da_analise": [
+    "Sem itens deliberados: o vídeo é um workshop, não uma sessão da Diretoria Colegiada. Para registrar falas de diretores e posições de empresas com minuto, o formato adequado é o .evento.json (agente analista-evento); este .analise.json existe apenas porque foi pedido e para deixar registrado que a reunião não tem votos.",
+    "O videos.jsonl classifica este vídeo como tipo «outro» e sem data; nessa classificação o indexador não carrega os trechos literais da transcrição (somente vídeos de tipo diferente de «outro»). Para citar a fala da Copa Energia com link no minuto, o vídeo precisaria ser reclassificado (workshop) e receber a data 2026-09-17.",
+    "O prompt data/anp/prompt_evento.txt está com texto da ANTAQ (cita Agência Nacional de Transportes Aquaviários, diretores e temas de portos); precisa ser corrigido para a ANP antes de analisar este evento ou outros eventos da ANP.",
+    "A legenda automática erra nomes e siglas: «NP» no lugar de ANP, «Artur Wat» (Artur Watt/Neto), «Simone Araújo» (Symone Araújo), «Amanda Gondin», «Jader», «Quemuel/Kemuel» (representante da FS), «Natália Menezes», «Locatele/Locata» (Alessandro Locatelli, Esgás), «Lopomo» (Begás), «Eloía Borges» e «Isabela Morbac/Isa» (CCS Brasil). Sobrenomes e cargos dos palestrantes externos podem estar incorretos.",
+    "Os rótulos de falante do .md preparado (por exemplo {Raphael Moura}, {Pietro Mendes}) são só detecção automática de nomes e estão errados em vários turnos: a abertura de 0:08:49 é de Artur Neto, não de Raphael Moura; o turno de 1:22:21 tem fala do cerimonial e cita o gerente da FS (Quemuel Mendes da Silva), não o diretor Pietro Mendes. Rafael/Raphael Moura aqui é o superintendente de Governança e Estratégia da ANP e Amanda Gondim é superintendente de tecnologia e meio ambiente: nenhum dos dois foi tratado como diretor.",
+    "Durante a apresentação da Natália Menezes (Copa Energia) foi exibido um vídeo do projeto (≈ 1:44 a 1:50); a transcrição desse trecho mistura a narração do vídeo (Copa Energia e UFMS) com a fala dela. O case da Copa Energia e da UFMS (portaria de fevereiro de 2022, prorrogação de agosto de 2023) não foi localizado como item de reunião de diretoria nas análises já feitas da ANP; os itens de GLP em usos vedados da base (RD 08/07/2021 item 9; RD 25/04/2024 item 8) são da Ultragaz e do IPT, e não devem ser confundidos com o projeto da Copa Energia sem conferência na fonte."
+  ]
+}

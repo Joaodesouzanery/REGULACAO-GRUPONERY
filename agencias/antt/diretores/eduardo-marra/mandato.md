@@ -6,6 +6,7 @@
  "situacao": "substituto (provável)",
  "inicio": null,
  "fim": "2021-08",
+ "fim_tipo": "aproximado (só mês/ano conhecido)",
  "fonte": "relatório anual 2021 da ANTT lista como diretor em exercício; Guilherme Sampaio ocupou sua vaga segundo a RD 912",
  "confianca": "media",
  "verificar": "nome completo e datas",
@@ -20,3 +21,5 @@
  ],
  "obs_pesquisa": "Aparece como Eduardo José Marra (em exercício) no relatório anual 2020. | 06/11: 3º substituto na lista de 2020."
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

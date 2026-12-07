@@ -1,4 +1,18 @@
 {
+ "_leia_me": "Entradas por pessoa (nome + periodo) são REFORÇO: o baixar_dou_mac.py varre, em cada ZIP do dia, todos os atos da Seção 2 (DO2 e DO2E) que citam a agência com verbo/cargo de pessoal; os nomes daqui são procurados em todos os dias da janela, e com --com-periodos os dias de 'periodo' entram na janela. Chaves iniciadas por «_» não são agências. Entradas com o campo 'ato' são atos já conhecidos: o log da execução diz se cada um foi encontrado. Nunca inventar data/número: sem fonte, use null e escreva em 'verificar' o que falta.",
+ "_formato": {
+  "nome": "pessoa citada no ato (nome completo, como na base)",
+  "aliases": "(opcional) outras grafias que a legenda do DOU usa",
+  "periodo": "[inicio, fim] dos dias a incluir na janela com --com-periodos; também delimita onde um achado conta para 'ato'",
+  "periodo_derivado": "(opcional) true = período de BUSCA calculado a partir da data do ato (data do ato até alguns dias depois); não é data de publicação",
+  "ato": "(opcional) ato conhecido que este reforço procura; presente = entra no relatório de reforços do log",
+  "ato_data": "(opcional) data do ato (assinatura), AAAA-MM-DD",
+  "data_publicacao_dou": "(opcional) AAAA-MM-DD ou null quando não consta na base",
+  "fonte_data": "(opcional) de onde vem data_publicacao_dou",
+  "fonte_url": "(opcional) link do ato no in.gov.br (só como referência; o script não acessa o in.gov.br)",
+  "resumo_lido": "(opcional) o que o texto do ato diz, SÓ quando o texto foi lido",
+  "verificar": "lista do que falta confirmar"
+ },
  "antt": [
   {
    "nome": "Weber Ciloni",
@@ -313,6 +327,83 @@
     "2025-07-19",
     "2025-10-02"
    ]
+  },
+  {
+   "nome": "Tiago Sousa Pereira",
+   "periodo": [
+    "2026-02-10",
+    "2026-02-20"
+   ],
+   "periodo_derivado": true,
+   "ato": "Decreto de 10/02/2026",
+   "ato_data": "2026-02-10",
+   "data_publicacao_dou": null,
+   "fonte_url": "https://www.in.gov.br/web/dou/-/decreto-de-10-de-fevereiro-de-2026-686560074",
+   "fonte": "linha do IRIS (posição 10/11/2026) em data/mandatos_agencias.json: vaga desde 2026-02-01, ex-titular Tiago Sousa Pereira (o IRIS registra «renúncia»), substituto Cláudio Ianelli; data/anac/mandatos.json: fim em 2026-02-11 (Agência iNFRA 12/02/2026)",
+   "verificar": [
+    "texto do ato nunca lido: o download pelo in.gov.br em 28/11/2026 devolveu página de erro 502 (data/auditoria_mandatos/anac.json)",
+    "data de publicação no DOU",
+    "o que o decreto determina e se cita Tiago Sousa Pereira"
+   ]
+  },
+  {
+   "nome": "Roberto José Silveira Honorato",
+   "aliases": [
+    "Roberto Honorato"
+   ],
+   "periodo": [
+    "2026-03-19",
+    "2026-03-31"
+   ],
+   "periodo_derivado": true,
+   "ato": "Portaria de Pessoal nº 190, de 19/03/2026",
+   "ato_data": "2026-03-19",
+   "data_publicacao_dou": null,
+   "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-de-pessoal-n-190-de-19-de-marco-de-2026-694504360",
+   "fonte": "linha do IRIS (posição 10/11/2026): vaga desde 2026-03-19, ex-titular Luiz Ricardo (Luiz Ricardo de Souza Nascimento), substituto Roberto Honorato; o IRIS liga este ato à linha",
+   "verificar": [
+    "texto do ato nunca lido: o download pelo in.gov.br em 28/11/2026 devolveu página de erro 502",
+    "data de publicação no DOU",
+    "confirmar no texto que o ato convoca Roberto Honorato como substituto na vaga de Luiz Ricardo"
+   ]
+  },
+  {
+   "nome": "Cláudio Beschizza Ianelli",
+   "aliases": [
+    "Claudio Ianelli"
+   ],
+   "periodo": [
+    "2026-04-23",
+    "2026-04-30"
+   ],
+   "periodo_derivado": true,
+   "ato": "Convocação de Cláudio Beschizza Ianelli como diretor substituto (180 dias), cadeira de Tiago Pereira",
+   "ato_data": null,
+   "data_publicacao_dou": "2026-04-24",
+   "fonte_data": "Agência iNFRA 24/04/2026, fonte secundária (data/anac/mandatos.json); texto do ato não lido",
+   "fonte_url": "https://agenciainfra.com/blog/anac-convoca-substitutos-apos-lista-triplice-perder-validade/",
+   "verificar": [
+    "número e data da portaria (a base só tem a data da notícia)",
+    "confirmar a data de publicação no DOU",
+    "a mesma notícia indica nova convocação de Roberto Honorato na mesma data (data/anac/mandatos.json): conferir no texto do ato"
+   ]
+  },
+  {
+   "nome": "Cláudio Beschizza Ianelli",
+   "aliases": [
+    "Claudio Ianelli"
+   ],
+   "periodo": [
+    "2026-10-22",
+    "2026-10-22"
+   ],
+   "ato": "Portaria de Pessoal nº 852, de 19/10/2026",
+   "ato_data": "2026-10-19",
+   "data_publicacao_dou": "2026-10-22",
+   "fonte_data": "cabeçalho da página do in.gov.br lida em 17/11/2026 (data/auditoria_mandatos/dou/portaria-de-pessoal-n-852-de-19-de-outubro-de-2026-739760543.txt)",
+   "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-de-pessoal-n-852-de-19-de-outubro-de-2026-739760543",
+   "resumo_lido": "Designa o Diretor Claudio Beschizza Ianelli para assumir a presidência da Agência de 8 a 23 de novembro de 2026, em virtude do afastamento do Diretor-Presidente (texto lido em 17/11/2026)",
+   "verificar": []
   }
  ],
  "ancine": [
@@ -404,6 +495,58 @@
    "periodo": [
     "2025-07-03",
     "2025-09-16"
+   ]
+  },
+  {
+   "nome": "Suzana Silva Rodrigues",
+   "aliases": [
+    "Suzana Rodrigues"
+   ],
+   "periodo": [
+    "2026-09-01",
+    "2026-09-01"
+   ],
+   "ato": "Portaria de Pessoal nº 846, de 31/08/2026",
+   "ato_data": "2026-08-31",
+   "data_publicacao_dou": "2026-09-01",
+   "fonte_data": "cabeçalho da página do in.gov.br lida em 17/11/2026 (data/auditoria_mandatos/dou/portaria-de-pessoal-n-846-de-31-de-agosto-de-2026-729346535.txt)",
+   "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-de-pessoal-n-846-de-31-de-agosto-de-2026-729346535",
+   "resumo_lido": "Convoca Suzana Silva Rodrigues para exercer o encargo de Conselheira Substituta, no Conselho Diretor da Anatel, a partir de 1º de setembro de 2026 (texto lido em 17/11/2026)",
+   "verificar": []
+  },
+  {
+   "nome": "Nilo Pasquali",
+   "periodo": [
+    "2026-10-23",
+    "2026-11-06"
+   ],
+   "periodo_derivado": true,
+   "ato": "Portaria de Pessoal nº 1.048, de 23/10/2026",
+   "ato_data": "2026-10-23",
+   "data_publicacao_dou": null,
+   "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-de-pessoal-n-1-048-de-23-de-outubro-de-2026-740384729",
+   "resumo_lido": "Convoca Nilo Pasquali para exercer o encargo de Conselheiro Substituto, no Conselho Diretor da Anatel, a partir de 5 de novembro de 2026 (trecho em data/auditoria_mandatos/anatel.json)",
+   "verificar": [
+    "data de publicação no DOU (a base só tem a data do ato)"
+   ]
+  },
+  {
+   "nome": "Alexandre Reis Siqueira Freire",
+   "aliases": [
+    "Alexandre Freire"
+   ],
+   "periodo": [
+    "2026-10-29",
+    "2026-11-06"
+   ],
+   "periodo_derivado": true,
+   "ato": "Portaria de Pessoal nº 1.077, de 29/10/2026 (Presidente da Anatel; ratifica a Portaria de Pessoal nº 1.133, de 28/10/2025)",
+   "ato_data": "2026-10-29",
+   "data_publicacao_dou": null,
+   "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-de-pessoal-n-1-077-de-29-de-outubro-de-2026-741249639",
+   "resumo_lido": "Ratifica a designação do Conselheiro Alexandre Reis Siqueira Freire como Presidente Substituto, para exercer interinamente as funções presidenciais a partir de 5 de novembro de 2026, até a investidura de novo Presidente (trecho em data/auditoria_mandatos/anatel.json)",
+   "verificar": [
+    "data de publicação no DOU (a base só tem a data do ato)"
    ]
   }
  ],
@@ -504,6 +647,42 @@
     "2025-06-30",
     "2025-09-13"
    ]
+  },
+  {
+   "nome": "Iagê Zendron Miola",
+   "aliases": [
+    "Iagê Miola"
+   ],
+   "periodo": [
+    "2026-11-06",
+    "2026-11-06"
+   ],
+   "ato": "Portaria GABPR/ANPD nº 758, de 05/11/2026",
+   "ato_data": "2026-11-05",
+   "data_publicacao_dou": "2026-11-06",
+   "fonte_data": "cabeçalho da página do in.gov.br lida em 16/11/2026 (data/auditoria_mandatos/dou/anpd-n-758-de-5-de-novembro-de-2026-742206619.txt)",
+   "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-gabpr/anpd-n-758-de-5-de-novembro-de-2026-742206619",
+   "resumo_lido": "Designa Iagê Zendron Miola para exercer o encargo de Diretor-Presidente Interino (CCE 1.18) nos afastamentos e impedimentos legais ou regulamentares do titular, bem como na hipótese de vacância do cargo (texto lido em 16/11/2026)",
+   "verificar": [
+    "a base não registra a data em que o cargo de Diretor-Presidente ficou vago (o ato não a traz; assinado por Waldemar Gonçalves Ortunho Junior em 05/11/2026)"
+   ]
   }
- ]
+ ],
+ "_fontes_alternativas": {
+  "artesp": [
+   {
+    "nome": "Guilherme Martins Pellegrini",
+    "ato": "nomeação como Diretor da ARTESP (mandato até julho de 2032, segundo a notícia)",
+    "veiculo": "DOE-SP (Diário Oficial do Estado de São Paulo), não o DOU",
+    "data_publicacao": "2026-10-09",
+    "fonte_data": "data/artesp/mandatos.json (nomeacao_doe) e Diário do Transporte 09/10/2026, fonte secundária",
+    "fonte_url": "https://diariodotransporte.com.br/2026/10/09/guilherme-martins-pellegrini-e-nomeado-diretor-da-artesp-com-mandato-ate-julho-de-2032/",
+    "fonte_alternativa": "O baixar_dou_mac.py só lê o DOU via INLABS; o DOE-SP não tem esse formato de arquivo. Conferir à mão o ato no DOE-SP (doe.sp.gov.br) ou na ALESP (ambos bloqueados a partir da nuvem).",
+    "verificar": [
+     "número e tipo do ato (decreto?) no DOE-SP; a base só tem a data",
+     "data de posse (não confirmada)"
+    ]
+   }
+  ]
+ }
 }

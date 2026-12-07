@@ -1,0 +1,30 @@
+{
+ "sigla": "artesp",
+ "nome": "Agência de Transporte do Estado de São Paulo",
+ "canal": "",
+ "playlists": [],
+ "atas_url": "",
+ "diretores": [
+  "André Isper",
+  "Diego Zanatto",
+  "Fernanda Rodrigues",
+  "Raquel Carneiro",
+  "Guilherme Pellegrini",
+  "Laercio Simões",
+  "Milton Persoli"
+ ],
+ "alias": {
+  "André Isper": "Isper|Andr[eé]\\b.{0,30}Isper",
+  "Diego Zanatto": "Zanatto|Diego\\b.{0,30}Zanatto",
+  "Fernanda Rodrigues": "Rudnik|Fernanda\\b.{0,30}(Rodrigues|Esb[ií]zaro)",
+  "Raquel Carneiro": "Raquel\\b.{0,30}Carneiro",
+  "Guilherme Pellegrini": "Pellegrini|Guilherme\\b.{0,30}Pellegrini",
+  "Laercio Simões": "Sim[õo]es|Laercio\\b.{0,30}Sim[õo]es",
+  "Milton Persoli": "Persoli|Milton\\b.{0,30}Persoli"
+ },
+ "rx_nomes": "",
+ "temas": [],
+ "_sem_canal": "Canal oficial da ARTESP no YouTube NÃO localizado; sem evidência de reuniões de diretoria gravadas em vídeo público (docs/lotes.md, 18/11/2026). Deliberações saem no DOE-SP. Sem vídeos, o método trecho literal + link no minuto não se aplica ainda.",
+ "_preencher": "canal, temas e playlists só se surgir fonte de vídeo; atos oficiais estão no DOE-SP (não no DOU)",
+ "excluir_titulo": ""
+}

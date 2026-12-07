@@ -9,7 +9,7 @@
  "nomeacao_dou": null,
  "posse": null,
  "inicio": null,
- "fim": null,
+ "fim": "2022-12-04",
  "fim_legal": null,
  "confianca": "baixa",
  "confirmado": "nao",
@@ -20,3 +20,5 @@
  "fonte": "pesquisa web 07/11/2026 (Senado, Agência iNFRA, imprensa)",
  "verificar": "DOU (posse, fim)"
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

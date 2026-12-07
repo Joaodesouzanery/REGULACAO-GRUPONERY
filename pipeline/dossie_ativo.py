@@ -1,6 +1,6 @@
 """Dossiê de um ATIVO (terminal, arrendamento, concessão): todas as deliberações da diretoria sobre ele, empresas afetadas e voto de cada diretor.
-Uso: python3 pipeline/dossie_ativo.py <ag> "<regex do ativo>" "<título>" --marca circle|iris|nery [--excluir "<regex>"] [--subtitulo "..."]
-Saída: clientes/_prospeccao/<slug>/dossie.pdf (fora do git). Só dado público; marca perguntada ao usuário (skill marca-relatorio)."""
+Uso: python3 pipeline/dossie_ativo.py <ag> "<regex do ativo>" "<título>" --marca circle|iris|nery [--excluir "<regex>"] [--subtitulo "..."] [--slug <pasta>] [--demo]
+Saída: clientes/_prospeccao/<slug>/dossie.pdf, ou DEMO_<SLUG>.pdf com --demo (fora do git). Só dado público; marca perguntada ao usuário (skill marca-relatorio)."""
 import sys, os, re, datetime, collections, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import previsao, mapa_tema, design as d
@@ -13,7 +13,8 @@ fmtd = lambda s: datetime.date.fromisoformat(str(s)[:10]).strftime("%d/%m/%Y")
 corte = lambda t, n: (t or "") if len(t or "") <= n else (t or "")[:n].rsplit(" ", 1)[0] + "…"
 limpa = lambda t: re.sub(r"\s*\((legenda|inferido)[^)]*\)", "", t or "").strip(" ;")
 slug = lambda s: re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()).strip("-")
-OUT = f"clientes/_prospeccao/{slug(TIT)}"; os.makedirs(OUT, exist_ok=True)
+OUT = f"clientes/_prospeccao/{arg('--slug') or slug(TIT)}"; os.makedirs(OUT, exist_ok=True)
+NOME_ARQ = ("DEMO_" + (arg("--slug") or slug(TIT)).upper().replace("-", "_")) if "--demo" in sys.argv else "dossie"  # só no nome do arquivo
 c = previsao.conn(AG); R = re.compile(RX, re.I); X = re.compile(EXC, re.I) if EXC else None
 IT = [i for i in c.execute("select i.*, r.data, r.numero, r.video_id from itens i join reunioes r on r.id=i.reuniao_id order by r.data, i.id")
       if R.search(f"{i['interessado']} {i['assunto']}") and not (X and X.search(f"{i['interessado']} {i['assunto']}"))]
@@ -78,4 +79,4 @@ S.append(d.tecnica("03 · Quadro de votos", "Como cada diretor votou, deliberaç
                    '<p style="font-size:8.5pt">R = relator(a) · A = acompanhou · A·vv = acompanhou o voto-vista · D·vv = divergiu com voto-vista · V = pediu vista · venc. = vencido(a) · — = não votou naquela sessão · D·vv→A = divergiu no voto-vista e aderiu à proposta única · P = presidiu (concedeu vista ou propôs a solução) · vazio = não estava na sessão.</p>', AG))
 S.append(d.fim("Dossiê feito só com fontes públicas: reuniões gravadas e transmitidas da diretoria, pautas e Diário Oficial. Legenda automática pode errar nomes e números; conferência cega da base: voto por diretor ≈ 94–95% (mede consistência, não verdade absoluta).",
                "Grupo Nery · inteligência regulatória", d.kit(d.SETOR_AG.get(AG, "portos"))["capa"]))
-print(d.documento(S, TIT, f"{OUT}/dossie"), len(S), "páginas")
+print(d.documento(S, TIT, f"{OUT}/{NOME_ARQ}"), len(S), "páginas")

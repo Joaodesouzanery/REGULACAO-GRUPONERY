@@ -23,7 +23,8 @@ description: Regra de densidade e escrita de TODOS os documentos de cliente (rel
 ## Escrita (não parecer IA)
 - **Travessão «—» só onde precisa** (célula vazia de tabela). No texto use vírgula, dois-pontos, ponto ou parênteses.
 - Sem frases genéricas; cada afirmação com reunião, item, trecho e link.
-- Rótulos de desfecho: «a favor da empresa», «em parte», «sem efeito direto», «contra a empresa», «sem decisão ainda», com a definição em nota.
+- Rótulos de desfecho factuais (sem juízo de ganho/perda): «provido», «provido em parte», «negado», «não conhecido», «aprovado», «retirado de pauta», «vista concedida», «sem decisão ainda», com a base (voto do relator + resultado) e o link no minuto.
+- «Como ler» é só legenda visual (`d.legenda_visual`) mais 1 linha de recorte no rodapé; não escrever parágrafo explicativo (ver estilo-tabelas-titulos).
 
 ## Conferência
 - `pdftotext <pdf> - | grep -c "—"`: o resultado deve ser baixo (só tabelas e textos da legenda).

@@ -39,6 +39,7 @@ for sig in sorted({"antt"} | {x for x in os.listdir("data") if os.path.exists(f"
     VV = json.load(open("data/vacancias.json" if sig == "antt" else f"data/{sig}/vacancias.json"))
     for v in VV: v["dias"] = ((d(v["fim"]) if v["fim"] else hoje) - d(v["inicio"])).days + 1
     ds = [v["dias"] for v in VV]; rr = [v for v in VV if v["inicio"] >= "2023-01-01"]
+    if not ds: linhas.append(f"| {sig.upper()} | 0 | — | — | — | 0 | — (vacâncias ainda não levantadas) |"); continue  # arquivo vazio: sem estatística (statistics.mean([]) quebrava o comparativo)
     vg = sum(((d(v["fim"]) if v["fim"] else hoje) - max(d(v["inicio"]), ini)).days + 1 for v in rr)
     linhas.append(f"| {sig.upper()} | {len(ds)} | {statistics.mean(ds):.0f} | {statistics.median(ds):.0f} | {max(ds)} | {sum(1 for v in VV if not v['fim'])} | {100*vg/tot:.1f}% |")
 open("agencias/VACANCIA_AGENCIAS.md", "w").write("\n".join(linhas) + "\n")

@@ -22,13 +22,14 @@
   "Nilo Pasquali",
   "Cristiana Camarate",
   "Daniel Albuquerque",
-  "Suzana Rodrigues"
+  "Suzana Rodrigues",
+  "Vinícius Caram"
  ],
  "alias": {
   "Leonardo Euler": "Euler|Leonardo\\b.{0,30}Euler",
   "Emmanoel Campelo": "Campelo|Emmanoel\\b.{0,30}Campelo",
   "Juarez Quadros": "Quadros|Juarez\\b.{0,30}Quadros",
-  "Otavio Rodrigues": "Rodrigues|Otavio\\b.{0,30}Rodrigues",
+  "Otavio Rodrigues": "Ot[aá]vio\\b.{0,30}Rodrigues",
   "Aníbal Diniz": "Diniz|Aníbal\\b.{0,30}Diniz",
   "Moisés Moreira": "Moreira|Moisés\\b.{0,30}Moreira",
   "Vicente Aquino": "Aquino|Vicente\\b.{0,30}Aquino",
@@ -42,9 +43,10 @@
   "Nilo Pasquali": "Pasquali|Nilo\\b.{0,30}Pasquali",
   "Cristiana Camarate": "Camarate|Cristiana\\b.{0,30}Camarate",
   "Daniel Albuquerque": "Albuquerque|Daniel\\b.{0,30}Albuquerque",
-  "Suzana Rodrigues": "Rodrigues|Suzana\\b.{0,30}Rodrigues"
+  "Suzana Rodrigues": "Su[sz]ana\\b.{0,30}Rodrigues",
+  "Vinícius Caram": "Caram|Vin[ií]cius\\b.{0,30}Caram"
  },
- "rx_nomes": "Albuquerque|Aquino|Baigorri|Camarate|Campelo|Coimbra|Diniz|Euler|Freire|Garcia|Holanda|Moreira|Pasquali|Pieranti|Quadros|Rodrigues|Wellisch",
+ "rx_nomes": "Albuquerque|Aquino|Baigorri|Camarate|Campelo|Caram|Coimbra|Diniz|Euler|Freire|Garcia|Holanda|Moreira|Pasquali|Pieranti|Quadros|Rodrigues|Wellisch",
  "temas": [
   [
    "telecom_outorga",

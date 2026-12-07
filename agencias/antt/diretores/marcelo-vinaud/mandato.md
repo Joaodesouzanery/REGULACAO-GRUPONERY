@@ -1,25 +1,23 @@
 # Mandato — Marcelo Vinaud
 
 {
- "diretor": "Marcelo Fonseca",
- "cargo": "Diretor substituto, Diretoria 4 (Marcelo Cardoso Fonseca)",
- "situacao": "substituto",
- "nomeacao_dou": null,
- "senado": null,
- "inicio": "2026-08-24",
- "fim": "2027-02-20",
- "inicio_tipo": "Portaria DG nº 190 de 20/08/2026, publicada em 24/08/2026 (gov.br via busca)",
- "fim_tipo": "até 20/02/2027 ou até nomeação de novo titular",
- "fonte": "votos; Agência iNFRA",
+ "diretor": "Marcelo Vinaud",
+ "cargo": "Diretor-Geral",
+ "situacao": "titular",
+ "inicio": null,
+ "fim": "2021-02-18",
+ "fonte": "Agência iNFRA: deixou a direção-geral em fev/2021 com o fim do mandato (18/02/2021); nomes na legenda variam (Rennó/Vinor)",
  "confianca": "media",
  "verificar": "DOU",
- "confirmado": "parcial",
- "fonte_url": "https://agenciainfra.com/blog/marcelo-fonseca-e-convocado-para-substituir-diretor-na-antt/",
- "nome_completo": "Marcelo Cardoso Fonseca",
- "fim_legal": null,
+ "confirmado": "nao",
+ "nome_completo": "Marcelo Vinaud Prado",
+ "nomeacao_dou": "2017-04-20",
+ "fim_legal": "2021-02-18",
  "fim_legal_tipo": "estimado",
  "fontes_pesquisa_2026_11": [
-  "https://agenciainfra.com/blog/marcelo-fonseca-e-convocado-para-substituir-diretor-na-antt/"
+  "https://www25.senado.leg.br/documents/12427/30035/"
  ],
- "obs_pesquisa": "Convocação noticiada em 24/08/2026."
+ "obs_pesquisa": "Recondução DOU 20/04/2017 (resumo de busca); fim inferido pela vaga de Guilherme Sampaio (até 18/02/2026)."
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

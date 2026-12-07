@@ -23,5 +23,10 @@
  ],
  "obs_pesquisa": "Cadeira nova (5 anos). Escolhido por unanimidade em RED de 19/02/2025 como DG interino (portaria no DOU prevista para 20/02/2025); presidiu até a posse de Frederico Dias (1ª reunião deste em 04/09/2025).",
  "fonte": "pesquisa web 09/11/2026 (Senado/SGM, gov.br/antaq, DOU, atas ANTAQ, Agência iNFRA via busca)",
- "verificar": "portaria DOU de 20/02/2025 (DG interino)"
+ "verificar": "portaria DOU de 20/02/2025 (DG interino)",
+ "ato_dou": "Nomeação: Decretos de 13 de dezembro de 2022 (DOU)",
+ "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-13-de-dezembro-de-2022-450251524",
+ "dou_conferido": "2026-11-29"
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

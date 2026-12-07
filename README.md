@@ -7,6 +7,7 @@ Base de reuniões públicas de diretoria (vídeo, legenda, análise item a item 
 |---|---|
 | **Todos os documentos (comercial, agências, dashboard, contratos)** | `documentos/README.md` |
 | **Cada agência organizada (reuniões, diretores, temas, planilhas)** | `agencias/README.md` |
+| **Cada diretor (uma pasta por pessoa: ficha, foto, perfil, votos, falas, mandato)** | `diretores/README.md` |
 | Estado atual, comandos e pendências | `docs/CONTINUAR.md` |
 | O que está completo por agência | `COMPLETUDE.md` · `COBERTURA.md` |
 | Lista de todos os scripts, skills e agentes | `docs/MAPA.md` |
@@ -20,6 +21,7 @@ Base de reuniões públicas de diretoria (vídeo, legenda, análise item a item 
 |---|---|
 | `data/` (ANTT) e `data/<ag>/` | transcrições, análises (`analise/*.analise.json`), eventos, mandatos, cadeiras, calendário, dirigentes; bancos `regulacao.db` (reconstruídos com `05_indexar.py`; o da ANEEL fica fora do git) |
 | `agencias/<ag>/` | árvore organizada gerada (`organizar.py`): reuniões por ano, diretores, temas, exportações, qualidade |
+| `diretores/<ag>/<nome>/` | pasta por pessoa gerada por `pipeline/diretores_pasta.py`: `ficha.md` (nome completo, mandato com ato do DOU, minibio, formação, fontes), foto oficial, `perfil.md`, `votos.csv`, `falas.md`, `mandato.md`; `agencias/<ag>/diretores/` continua com a cópia (perfil por tema) e aponta para cá |
 | `pipeline/` | coleta (Mac), análise, indexação, consultas, relatórios em PDF (`design.py` é o padrão visual) |
 | `docs/` | roteiros, metodologia, marca (fotos e logos), leis |
 | `documentos/produto/` | propostas, contratos-modelo, marketing e comercial |
@@ -48,13 +50,14 @@ Limites: legenda automática erra nomes e números; falantes são inferidos pelo
 `python3 pipeline/03_preparar.py` (gera os .md lidos pelo analista) → análise (`*.analise.json`, validar com `pipeline/validar.py`) → `python3 pipeline/05_indexar.py`.
 
 ## Estrutura organizada (para qualquer pessoa/ferramenta que conectar o repositório)
-`agencias/antt/` — veja `agencias/antt/README.md`: reuniões por ano/tipo, diretores (perfil, votos, mandato), temas e exportações (CSV, trechos, banco). `data/` é a fonte de trabalho dos scripts; depois de cada atualização rode `python3 pipeline/05_indexar.py && python3 pipeline/organizar.py antt`.
+`agencias/antt/` — veja `agencias/antt/README.md`: reuniões por ano/tipo, diretores (perfil, votos, mandato), temas e exportações (CSV, trechos, banco). Por pessoa: `diretores/<ag>/<nome>/` (veja `diretores/README.md`; gerado por `python3 pipeline/diretores_pasta.py todas`, depois do `organizar.py`). `data/` é a fonte de trabalho dos scripts; depois de cada atualização rode `python3 pipeline/05_indexar.py && python3 pipeline/organizar.py antt`.
 
 ## Mapa do repositório (nov/2026)
 | Onde | O quê |
 |---|---|
 | `data/` | ANTT (piloto): transcrições, análises de reuniões e eventos, mandatos, vacâncias, `entidades.json` (empresas), `microtemas.json`, `monitor.json` |
 | `data/anm/` | ANM, mesma estrutura + `atas/indice_atas.json` (121 atas oficiais); rodar scripts via `bash pipeline/ag.sh anm …` |
+| `diretores/` | `diretores/<ag>/<nome>/`: ficha, foto oficial, perfil, votos, falas e mandato por pessoa (ANTT, ANM, ANTAQ, ANEEL, ANP), com índice por agência; busca por pessoa |
 | `agencias/antt/`, `agencias/anm/` | Árvore organizada: reuniões por ano, diretores, temas, `mandatos/`, `qualidade/` (conferências e cruzamento com atas), `exportacoes/` (planilha `votos_diretores.xlsx`, CSVs, banco compactado), `apresentacao/relatorio.pdf` |
 | `agencias/VACANCIA_AGENCIAS.md` | Comparativo de vacância entre agências |
 | `pipeline/` | Coleta (Mac), análise, indexação, `consulta.py` (perfil, ficha, empresa, grupo, microtema, precedentes, relator, reincidência, sustentações, tramitação), `relatorio.py` (PDF de cliente), `relatorio_agencia.py` (apresentação), `monitor.py`, `painel_dados.py`, `checar_integridade.py` |

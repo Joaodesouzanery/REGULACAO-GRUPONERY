@@ -8,7 +8,11 @@ Uso:
   consulta.py temas | diretores | mandatos | trecho <texto> [--tipo audiencia|participativa|diretoria|workshop]
   consulta.py lei "pedido de vista"   ← base legal (data/leis.db, gerada por pipeline/indexar_leis.py)"""
 import json, sqlite3, sys, re, collections
-c = sqlite3.connect("data/regulacao.db"); c.row_factory = sqlite3.Row
+if sys.argv[1:2] == ["mandatos"]:  # somente leitura: não cria banco vazio em agência sem base indexada (ex.: anpd, artesp)
+    try: c = sqlite3.connect("file:data/regulacao.db?mode=ro", uri=True)
+    except sqlite3.Error: c = None
+else: c = sqlite3.connect("data/regulacao.db")
+if c is not None: c.row_factory = sqlite3.Row
 def segs(ts):
     if not ts: return None
     p = [int(x) for x in re.findall(r"\d+", ts)][:3]
@@ -59,7 +63,17 @@ def perfil(d, tema=None):
                    + (f" · «{r['justificativa']}»" if r["justificativa"] else "") + f" · [vídeo]({link(r['video_id'], r['ts'])}) · resultado: {r['resultado'][:70]}")
     return "\n".join(out)
 import os
-QUAL = ("conferência cega: ≈ 94–95% de concordância nos votos por diretor (2019–2026; 2019 é o ano mais fraco); mede consistência, não verdade absoluta (agencias/antt/qualidade/README.md)" if os.environ.get("AGENCIA", "antt") == "antt" else f"conferência cega: ver agencias/{os.environ.get("AGENCIA", "antt")}/qualidade/README.md (mede consistência, não verdade absoluta)")
+def _qual():
+    import os as _os
+    _ag = _os.environ.get("AGENCIA", "antt")
+    try:
+        sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import qualidade_lib
+        _r = qualidade_lib.resumo(_ag, detalhe=False)
+    except Exception:
+        _r = None
+    return (f"conferência cega: {_r}; mede consistência, não verdade absoluta (agencias/{_ag}/qualidade/)" if _r
+            else f"conferência cega: ainda não feita para {_ag.upper()}; mede consistência, não verdade absoluta")
+QUAL = _qual()
 def ficha(d, tema=None, n_ev=5):
     """Ficha fixa: 1 resposta curta · 2 números · 3 evidências com trecho literal · 4 contra-exemplos · 5 falas em eventos · 6 confiança e lacunas."""
     q = "select v.*, i.item, i.assunto, i.resultado, i.unanime, i.relator, i.ts its, r.numero, r.data, r.video_id from votos v join itens i on i.id=v.item_id join reunioes r on r.id=i.reuniao_id where v.diretor=?"
@@ -86,7 +100,8 @@ def ficha(d, tema=None, n_ev=5):
     for r in div[-n_ev:] or []:
         L.append(f"- RD {r['numero']} ({r['data']}), item {r['item']} · {r['categoria']}: *{r['voto']}* · «{r['justificativa'] or '—'}» · [vídeo]({link(r['video_id'], r['ts'] or r['its'])})")
     if not div: L.append("- nenhum voto de vista, vencido ou divergente neste recorte.")
-    fal = c.execute("select f.*, v.titulo from falas_diretores f join videos v on v.id=f.video_id where f.diretor like ? and f.fonte='estruturada' order by f.video_id, f.t limit 4", (f"%{d.split()[-1]}%",)).fetchall()
+    import diretores_lib as _DL  # pipeline/ já está no sys.path (inserido abaixo, na carga do módulo); mesma regra de L.falas_do_diretor: igualdade normalizada do nome
+    fal = [f for f in c.execute("select f.*, v.titulo from falas_diretores f join videos v on v.id=f.video_id where f.fonte='estruturada' order by f.video_id, f.t").fetchall() if _DL.norm(f["diretor"]) == _DL.norm(d)][:4]
     L += ["", "**5. Falas em eventos (audiências/participativas):**"] + ([f"- {f['titulo'][:70]} · [{f['t']//60} min](https://www.youtube.com/watch?v={f['video_id']}&t={f['t']}s): {f['resumo'] or ''} «{(f['texto'] or '')[:200]}»" for f in fal] or ["- nenhuma fala estruturada (a maioria das audiências não tem fala de diretor; a análise cobre janelas do resumo)."])
     import subprocess as _sp
     _raiz = os.path.dirname(os.path.dirname(os.path.realpath(__file__))); _m = re.search(r"data/(\w+)/\.raiz", os.getcwd())
@@ -264,14 +279,34 @@ if __name__ == "__main__":
         for r in c.execute("select f.*, v.titulo from falas_diretores f join videos v on v.id=f.video_id where f.diretor like ? order by (f.fonte='estruturada') desc, f.video_id, f.t limit 40", (f"%{a[1]}%",)):
             print(f"- {r['tipo_video']}: {r['titulo'][:60]} · [{r['t']//3600}:{r['t']%3600//60:02d}:{r['t']%60:02d}](https://www.youtube.com/watch?v={r['video_id']}&t={r['t']}s) — {('**'+r['resumo']+'** ') if r['resumo'] else ''}«{(r['texto'] or '')[:260]}…» ({r['fonte']})")
     elif a[0] == "mandatos":
-        import datetime
-        d = lambda x: datetime.date.fromisoformat(x[:10]) if x and len(x) >= 10 else None
+        import datetime, os
+        def d(x, fim=False):  # (data, parcial): aceita AAAA-MM-DD, AAAA-MM e AAAA; parcial: início = 1º dia do período, fim = último dia (limite superior); parcial=True marca duração aproximada
+            import calendar
+            mm = re.match(r"^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?", str(x or ""))
+            if not mm: return None, False
+            y, mo = int(mm.group(1)), int(mm.group(2) or (12 if fim else 1))
+            try: return datetime.date(y, mo, int(mm.group(3) or (calendar.monthrange(y, mo)[1] if fim else 1))), not mm.group(3)
+            except (ValueError, calendar.IllegalMonthError): return None, False
         hoje = datetime.date.today()
-        for m in c.execute("select * from mandatos"):
-            i, f = d(m["inicio"]), d(m["fim"]) or hoje
-            dias = f"{(f - i).days} dias (≈ {(f - i).days/365:.1f} anos)" if i else "início anterior a 2023"
-            print(f"- {m['diretor']} · {m['cargo']} · {m['inicio'] or '?'} → {m['fim'] or 'atual'} · {m['situacao']} · {dias} · confiança {m['confianca']} · {m['fonte']}")
+        tem_tab = c is not None and c.execute("select 1 from sqlite_master where type='table' and name='mandatos'").fetchone()
+        if tem_tab: rows = [dict(r) for r in c.execute("select * from mandatos")]
+        else:
+            print("(sem base de votos indexada para esta agência: lendo data/mandatos.json direto, somente leitura)\n")
+            rows = json.load(open("data/mandatos.json", encoding="utf-8")) if os.path.exists("data/mandatos.json") else []
+        for m in rows:
+            (i, pi), (f, pf) = d(m.get("inicio")), d(m.get("fim"), fim=True)
+            aprox = pi or pf or str(m.get("fim_tipo") or "").startswith(("estim", "aprox"))
+            if not m.get("inicio"): dias = "início anterior a 2023"
+            elif i is None: dias = "início não interpretável"
+            elif m.get("fim") and f is None: dias = "duração n/d (fim não interpretável)"  # nunca troca fim preenchido por «hoje»
+            else:
+                dd = ((f or hoje) - i).days
+                dias = "duração n/d (fim anterior ao início)" if dd < 0 else f"{'≈ ' if aprox else ''}{dd} dias (≈ {dd/365:.1f} anos{'; datas parciais/estimadas' if aprox else ''})"
+            print(f"- {m.get('diretor') or m.get('nome')} · {m.get('cargo')} · {m.get('inicio') or '?'} → {m.get('fim') or 'atual'} · {m.get('situacao')} · {dias} · confiança {m.get('confianca')} · {m.get('fonte')}")
         print("\nVacâncias de cadeira titular (estimadas):")
-        for v in json.load(open("data/vacancias.json")):
-            print(f"- {v['inicio']} a {v['fim'] or 'em aberto'} · {v['cadeira']} · preenchida por: {v['preenchida_por']} · interinos: {v['interinos']} · confiança {v['confianca']}")
+        vf = "data/vacancias.json"
+        vs = json.load(open(vf, encoding="utf-8")) if os.path.exists(vf) else []
+        for v in vs:
+            print(f"- {v.get('inicio')} a {v.get('fim') or 'em aberto'} · {v.get('cadeira')} · preenchida por: {v.get('preenchida_por')} · interinos: {v.get('interinos')} · confiança {v.get('confianca')}")
+        if not vs: print("nenhuma vacância registrada")
     elif a[0] == "diretores": print([r[0] for r in c.execute("select distinct diretor from votos")])

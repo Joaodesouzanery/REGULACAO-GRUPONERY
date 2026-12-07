@@ -1,717 +1,371 @@
-# Cobertura da base (atualizado em 2026-11-16)
+# Cobertura da base (atualizado em 2026-12-04)
 
 Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de diretoria com votos estruturados ou evento com resumo/falas estruturados.
 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
-| sem data | workshop | 1 | 1 | 0 |
-| sem data | diretoria | 36 | 30 | 0 |
-| sem data | audiencia | 5 | 5 | 0 |
-| 2026 | workshop | 15 | 15 | 2 |
-| 2026 | diretoria | 46 | 45 | 45 |
-| 2026 | audiencia | 4 | 4 | 3 |
+| sem data | diretoria | 4 | 0 | 0 |
+| 2026 | workshop | 16 | 16 | 2 |
+| 2026 | diretoria | 44 | 42 | 42 |
+| 2026 | audiencia | 5 | 5 | 3 |
 | 2025 | workshop | 9 | 8 | 0 |
-| 2025 | diretoria | 97 | 95 | 26 |
+| 2025 | diretoria | 84 | 82 | 82 |
 | 2025 | audiencia | 9 | 9 | 0 |
 | 2024 | workshop | 16 | 14 | 0 |
-| 2024 | diretoria | 103 | 102 | 0 |
+| 2024 | diretoria | 97 | 96 | 96 |
 | 2024 | audiencia | 6 | 6 | 0 |
-| 2023 | workshop | 9 | 9 | 0 |
-| 2023 | diretoria | 82 | 82 | 0 |
-| 2023 | audiencia | 26 | 25 | 0 |
+| 2023 | workshop | 10 | 10 | 0 |
+| 2023 | diretoria | 88 | 87 | 87 |
+| 2023 | audiencia | 30 | 29 | 0 |
 | 2022 | workshop | 6 | 6 | 0 |
-| 2022 | diretoria | 79 | 78 | 0 |
-| 2022 | audiencia | 16 | 15 | 0 |
+| 2022 | diretoria | 79 | 78 | 78 |
+| 2022 | audiencia | 17 | 16 | 0 |
 | 2021 | workshop | 4 | 3 | 0 |
-| 2021 | diretoria | 84 | 81 | 0 |
+| 2021 | diretoria | 84 | 81 | 81 |
 | 2021 | audiencia | 33 | 31 | 0 |
 | 2020 | workshop | 2 | 2 | 0 |
-| 2020 | diretoria | 90 | 85 | 0 |
+| 2020 | diretoria | 94 | 89 | 89 |
 | 2020 | audiencia | 9 | 9 | 0 |
 | 2019 | workshop | 8 | 8 | 0 |
-| 2019 | diretoria | 77 | 73 | 0 |
+| 2019 | diretoria | 78 | 74 | 74 |
 | 2019 | audiencia | 19 | 17 | 0 |
 | 2018 | workshop | 8 | 8 | 0 |
-| 2018 | diretoria | 69 | 68 | 0 |
+| 2018 | diretoria | 407 | 405 | 81 |
 | 2018 | audiencia | 58 | 47 | 0 |
 | 2017 | workshop | 6 | 0 | 0 |
-| 2017 | diretoria | 96 | 0 | 0 |
+| 2017 | diretoria | 705 | 0 | 0 |
 | 2017 | audiencia | 2 | 0 | 0 |
-| 2016 | diretoria | 58 | 0 | 0 |
-| 2015 | diretoria | 9 | 0 | 0 |
-| 2014 | diretoria | 9 | 0 | 0 |
-| 2013 | diretoria | 16 | 0 | 0 |
-| 2012 | diretoria | 18 | 0 | 0 |
+| 2016 | diretoria | 768 | 0 | 0 |
+| 2015 | diretoria | 828 | 0 | 0 |
+| 2014 | diretoria | 1062 | 0 | 0 |
+| 2013 | diretoria | 1356 | 0 | 0 |
+| 2012 | diretoria | 1242 | 0 | 0 |
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
-- 2025-09-02 · 32ª Reunião Pública Ordinária ANEEL – 2/9/2025 · `_aQJLY-TcTY`
-- 2025-08-27 · 31ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `2ZQHzwYH8Wo`
-- 2025-08-26 · 31ª Reunião Pública Ordinária ANEEL – 26/8/2025 · `RW_P2yqmtLc`
-- 2025-08-20 · 30ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `FYpqxywKYB0`
-- 2025-08-19 · 30ª Reunião Pública Ordinária ANEEL – 19/8/2025 · `nzi1Tor1OyM`
-- 2025-08-12 · 29ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `-62tkkQ4WnQ`
-- 2025-08-12 · 29ª Reunião Pública Ordinária ANEEL – 12/8/2025 · `WhoJynEFqyc`
-- 2025-08-05 · 28ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `AdNpPVVbALw`
-- 2025-08-05 · 28ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `868VvMd4_14`
-- 2025-07-30 · 27ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `kHfjtGkpNtw`
-- 2025-07-29 · 27ª Reunião Pública Ordinária ANEEL – 29/7/2025 · `ullqdK_ZMcY`
-- 2025-07-23 · 26ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `GM_IqxLh6hQ`
-- 2025-07-22 · 26ª Reunião Pública Ordinária ANEEL – 22/7/2025 · `JvjJzvj6zaY`
-- 2025-07-15 · 25ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `xNOMWDWv4rk`
-- 2025-07-15 · 25ª Reunião Pública Ordinária ANEEL – 15/7/2025 · `2HhttQE-4Ws`
-- 2025-07-02 · 23ª Reunião Pública Ordinária ANEEL – 1º/7/2025 · `mhD9nOeVVXs`
-- 2025-07-01 · 23ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `zwmZqcBj-Tc`
-- 2025-06-25 · 22ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `rE9cGTZyUq0`
-- 2025-06-24 · 22ª Reunião Pública Ordinária ANEEL – 24/6/2025 · `SfiMLmgHrkU`
-- 2025-06-18 · 21ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `y1U5_UdSW0M`
-- 2025-06-17 · 21ª Reunião Pública Ordinária ANEEL – 17/6/2025 · `NoillJWM7zU`
-- 2025-06-10 · 20ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `8lprlQ4WzzM`
-- 2025-06-10 · 20ª Reunião Pública Ordinária ANEEL – 10/6/2025 · `Qc0qQR-ZboE`
-- 2025-06-04 · 19ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `5eiuZxhRRog`
-- 2025-06-03 · 19ª Reunião Pública Ordinária ANEEL – 3/6/2025 · `9Gl5AxXWgV4`
-- 2025-05-27 · 18ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `2iou9kvDuLU`
-- 2025-05-27 · 18ª Reunião Pública Ordinária ANEEL – 27/5/2025 – Parte 2 · `ih1JQ8wVmWY`
-- 2025-05-27 · 18ª Reunião Pública Ordinária ANEEL – 27/5/2025 – Parte 1 · `IZ8gjaXBehM`
-- 2025-05-20 · 17ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `pOwwTTVncx8`
-- 2025-05-20 · 17ª Reunião Pública Ordinária ANEEL – 20/5/2025 – Parte 2 · `EzBQWMoDfwA`
-- 2025-05-20 · 17ª Reunião Pública Ordinária ANEEL – 20/5/2025 – Parte 1 · `QnwsfVPDnAo`
-- 2025-05-13 · 16ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `dCU_qbcJbbs`
-- 2025-05-13 · 16ª Reunião Pública Ordinária ANEEL – 13/5/2025 – Parte 2 · `jy7jE2z1FL0`
-- 2025-05-13 · 16ª Reunião Pública Ordinária ANEEL – 13/5/2025 – Parte 1 · `7LRVRCVyf1g`
-- 2025-05-07 · 15ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `gRV966jc4uQ`
-- 2025-05-06 · 15ª Reunião Pública Ordinária ANEEL – 6/5/2025 · `axrjP4pPqqc`
-- 2025-04-29 · 14ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `688C0NyeQwE`
-- 2025-04-29 · 14ª Reunião Pública Ordinária ANEEL – 29/4/2025 · `iRbtk5tJ7qY`
-- 2025-04-22 · 13ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `QALcvXBScMw`
-- 2025-04-22 · 13ª Reunião Pública Ordinária ANEEL – 22/4/2025 – Parte 2 · `W2SbgEfHLaw`
-- 2025-04-22 · 13ª Reunião Pública Ordinária ANEEL – 22/4/2025 – Parte 1 · `0P5wIP4dyEc`
-- 2025-04-16 · 12ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `Tn67NHP-YrI`
-- 2025-04-15 · 12ª Reunião Pública Ordinária ANEEL – 15/4/2025 · `n025S586cKY`
-- 2025-04-09 · 11ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `qAQu0KE_IxY`
-- 2025-04-08 · 11ª Reunião Pública Ordinária ANEEL – 8/4/2025 · `lyMZQ_IbMnI`
-- 2025-04-02 · 10ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `4StXGD76ubw`
-- 2025-04-01 · 10ª Reunião Pública Ordinária ANEEL – 1º/4/2025 · `x9E5-iEK140`
-- 2025-03-26 · 9ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `GlwbYaDwYMk`
-- 2025-03-25 · 9ª Reunião Pública Ordinária ANEEL – 25/3/2025 · `HZ4_lTM-ONo`
-- 2025-03-19 · 8ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `wvgA5kGgrvM`
-- 2025-03-18 · 8ª Reunião Pública Ordinária ANEEL – 18/3/2025 · `askh9XaOJhg`
-- 2025-03-11 · 7ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `DSy0011X19s`
-- 2025-03-11 · 7ª Reunião Pública Ordinária ANEEL – 11/03/2025 – Parte 2 · `shufch4WY4o`
-- 2025-03-11 · 7ª Reunião Pública Ordinária ANEEL – 11/03/2025 – Parte 1 · `hJmjai6RVwY`
-- 2025-02-25 · 6ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `Dze97mep_bQ`
-- 2025-02-25 · 6ª Reunião Pública Ordinária ANEEL – 25/02/2025 – Parte 2 · `Xa20VHfSGfc`
-- 2025-02-25 · 6ª Reunião Pública Ordinária ANEEL – 25/02/2025 – Parte 1 · `RUe9UhatYxA`
-- 2025-02-18 · 5ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `on4zt4X86Z8`
-- 2025-02-18 · 5ª Reunião Pública Ordinária ANEEL – 18/02/2025 – Parte 2 · `SlKHQxJ0bq8`
-- 2025-02-18 · 5ª Reunião Pública Ordinária ANEEL – 18/02/2025 – Parte 1 · `L6NLXMpzLL8`
-- 2025-02-12 · 4ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `IGPSW33IiHA`
-- 2025-02-11 · 4ª Reunião Pública Ordinária ANEEL – 11/02/2025 · `45Dy0R_hDVc`
-- 2025-02-04 · 3ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `p_V-R366tX0`
-- 2025-02-04 · 3ª Reunião Pública Ordinária ANEEL – 04/02/2025 – Parte 2 · `abtH_9E07rs`
-- 2025-02-04 · 3ª Reunião Pública Ordinária ANEEL – 04/02/2025 – Parte 1 · `LJIWRDCU4jo`
-- 2025-01-29 · 2ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `TVpdGSVRUwY`
-- 2025-01-28 · 2ª Reunião Pública Ordinária ANEEL – 28/01/2025 · `L6ZbLyfEICo`
-- 2025-01-21 · 1ª Reunião Pública Ordinária da Diretoria da ANEEL de 2025 · `71Neujsh560`
-- 2025-01-21 · 1ª Reunião Pública Ordinária ANEEL – 21/01/2025 · `euLHcDHqORw`
-- 2024-12-20 · 4ª Reunião Pública Extraordinária ANEEL – 20/12/2024 · `_mdrVhDeZ2Q`
-- 2024-12-19 · 4ª REUNIÃO PÚBLICA EXTRAORDINÁRIA DA DIRETORIA DE 2024 · `284N2V3luz4`
-- 2024-12-11 · 46ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `X-9QbyXN_yk`
-- 2024-12-10 · 46ª Reunião Pública Ordinária ANEEL – 10/12/2024 – Parte 2 · `OmKQFBnGDBU`
-- 2024-12-10 · 46ª Reunião Pública Ordinária ANEEL – 10/12/2024 – Parte 1 · `WCXtTuoWY2s`
-- 2024-12-03 · 45ª Reunião Pública Ordinária ANEEL – 03/12/2024 – Parte 2 · `Gi124L_SAqY`
-- 2024-12-03 · 45ª Reunião Pública Ordinária ANEEL – 03/12/2024 – Parte 1 · `RyoDhRqXh3A`
-- 2024-12-03 · 45ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `EXzAaDz1x-I`
-- 2024-11-27 · 44ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `wqTy3hVUDi4`
-- 2024-11-26 · 44ª Reunião Pública Ordinária ANEEL – 26/11/2024 – Parte 2 · `JVXwR1HORM0`
-- 2024-11-26 · 44ª Reunião Pública Ordinária ANEEL – 26/11/2024 – Parte 1 · `acM3YWK5vGk`
-- 2024-11-19 · 43ª Reunião Pública Ordinária ANEEL – 19/11/2024 – Parte 2 · `N-RJ3jwax8M`
-- 2024-11-19 · 43ª Reunião Pública Ordinária ANEEL – 19/11/2024 – Parte 1 · `oj-CHdU1rtA`
-- 2024-11-19 · 43ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `eLVLEmlZ-6k`
-- 2024-11-12 · 42ª Reunião Pública Ordinária ANEEL – 12/11/2024 – Parte 2 · `Q7oAYaBJr10`
-- 2024-11-12 · 42ª Reunião Pública Ordinária ANEEL – 12/11/2024 – Parte 1 · `EPab00Apnz8`
-- 2024-11-12 · 42ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `Dn7JfPVjIic`
-- 2024-11-06 · 41ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `YkGKFphChQo`
-- 2024-11-05 · 41ª Reunião Pública Ordinária ANEEL – 5/11/2024 · `15duw39Q4Kw`
-- 2024-10-30 · 40ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `2VQ-LORB5VU`
-- 2024-10-29 · 40ª Reunião Pública Ordinária ANEEL – 29/10/2024 · `XDe2usRj5Q0`
-- 2024-10-22 · 39ª Reunião Publica Ordinária ANEEL – 22/10/2024 · `J-g7FuVM5U8`
-- 2024-10-22 · 39ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `8K2akpHDTts`
-- 2024-10-16 · 38ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `9XGsc3Qhq54`
-- 2024-10-15 · 38ª Reunião Pública Ordinária ANEEL – 15/10/2024 · `tD7gQNBw9xA`
-- 2024-10-09 · 37ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `vy4OAE_meJM`
-- 2024-10-08 · 3ª Reunião Pública Extraordinária ANEEL – 08/10/2024 · `UzkDLoPmQ04`
-- 2024-10-08 · 37ª Reunião Pública Ordinária ANEEL – 08/10/2024 · `5KVYbWD1Vsg`
-- 2024-10-02 · 36ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `_62qcKV2XRI`
-- 2024-10-01 · 36ª Reunião Pública Ordinária ANEEL – 1º/10/2024 · `3qiBtNsJWGY`
-- 2024-09-27 · 2ª Reunião Pública Extraordinária ANEEL – 27/09/2024 · `zoLJ6OGj0eE`
-- 2024-09-27 · 2ª REUNIÃO PÚBLICA EXTRAORDINÁRIA DA DIRETORIA DE 2024 · `EdGyWXxFIs0`
-- 2024-09-25 · 35ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `A3W_exfbB4c`
-- 2024-09-24 · 35ª Reunião Pública Ordinária ANEEL – 24/09/2024 · `tXK9fRz8vcU`
-- 2024-09-18 · 34ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `8kVPPBxd7Rk`
-- 2024-09-11 · 33ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `b1sbw4sFpnM`
-- 2024-09-10 · 33ª Reunião Pública Ordinária ANEEL – 10/09/2024 · `ajea66yqJpY`
-- 2024-09-04 · 32ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `A19KOF7nPqI`
-- 2024-09-03 · 32ª Reunião Pública Ordinária ANEEL – 03/09/2024 · `0YT2fUpwTyE`
-- 2024-08-27 · 31ª Reunião Pública Ordinária ANEEL – 27/08/2024 – Parte 2 · `hR6Oj-lXQ_s`
-- 2024-08-27 · 31ª Reunião Pública Ordinária ANEEL – 27/08/2024 – Parte 1 · `maSjttQyFhI`
-- 2024-08-27 · 31ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `1wEiCk66Vvc`
-- 2024-08-21 · 30ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `-diis1JMQ60`
-- 2024-08-20 · 30ª Reunião Pública Ordinária ANEEL – 20/08/2024 · `gYVnjL9-Y90`
-- 2024-08-14 · 29ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `Se2QRKSGobs`
-- 2024-08-13 · 29ª Reunião Pública Ordinária ANEEL – 13/08/2024 · `uz86LqeSd9U`
-- 2024-08-07 · 28ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024. · `_8L8wpCnelA`
-- 2024-08-06 · 28ª Reunião Pública Ordinária ANEEL – 06/08/2024 · `mq424Glv1YM`
-- 2024-07-31 · 27ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `G6g-OffMr6I`
-- 2024-07-30 · 27ª Reunião Pública Ordinária ANEEL – 30/07/2024 · `98fX2CP7x-Q`
-- 2024-07-23 · 26ª Reunião Pública Ordinária ANEEL – 23/07/2024 · `Oqb_L0K8wp0`
-- 2024-07-23 · 26ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `gcVkwhTOgcE`
-- 2024-07-16 · 25ª Reunião Pública Ordinária ANEEL – 16/07/2024 – Parte 2 · `23teYK_otG8`
-- 2024-07-16 · 25ª Reunião Pública Ordinária ANEEL – 16/07/2024 – Parte 1 · `6mu5123YTI8`
-- 2024-07-16 · 25ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `isgP-31B4-I`
-- 2024-07-09 · 24ª Reunião Pública Ordinária ANEEL – 09/07/2024 – Parte 2 · `-JkXgQlUKdQ`
-- 2024-07-09 · 24ª Reunião Pública Ordinária ANEEL – 09/07/2024 – Parte 1 · `oCvA3wq1Ueg`
-- 2024-07-09 · 24ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `VJKFCjhb-9Q`
-- 2024-07-03 · 23ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `3UEfPTFv5xc`
-- 2024-07-02 · 23ª Reunião Pública Ordinária ANEEL – 02/07/2024 · `VK7QoNG4WJ4`
-- 2024-06-26 · 22ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `bJPeo-xsKpY`
-- 2024-06-25 · 22ª Reunião Pública Ordinária da Diretoria de 2024 · `OCalvLarh-Y`
-- 2024-06-18 · 21ª Reunião Pública Ordinária ANEEL – 18/06/2024 – Parte 2 · `f7xFawthGqo`
-- 2024-06-18 · 21ª Reunião Pública Ordinária ANEEL – 18/06/2024 – Parte 1 · `I5yDzFMQSfM`
-- 2024-06-18 · 21ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `f-oJ73bXC6M`
-- 2024-06-12 · 20ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `b7y5cMXQknE`
-- 2024-06-11 · 20ª Reunião Pública Ordinária ANEEL – 11/06/2024 · `YR-j543K8Fk`
-- 2024-06-04 · 19ª Reunião Pública Ordinária ANEEL – 04/06/2024 · `cnrYN3YLCpo`
-- 2024-06-04 · 19ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `ZuNANb1onO8`
-- 2024-05-28 · 18ª Reunião Pública Ordinária ANEEL – 28/05/2024 – Parte 2 · `0-c-mACpIjw`
-- 2024-05-28 · 18ª Reunião Pública Ordinária ANEEL – 28/05/2024 – Parte 1 · `SON4hNr9oVc`
-- 2024-05-23 · 17ª Reunião Pública Ordinária ANEEL – 23/05/2024 – Parte 5 · `cRbPiug6hJY`
-- 2024-05-22 · 17ª Reunião Pública Ordinária ANEEL – 22/05/2024 – Parte 4 · `1b3nrNU6tcY`
-- 2024-05-22 · 17ª Reunião Pública Ordinária ANEEL – 22/05/2024 – Parte 3 · `8y0jiDFeuts`
-- 2024-05-21 · 17ª Reunião Pública Ordinária ANEEL – 21/05/2024 – Parte 2 · `HJP2bW50mT4`
-- 2024-05-21 · 17ª Reunião Pública Ordinária ANEEL – 21/05/2024 – Parte 1 · `31H0S58EBaY`
-- 2024-05-15 · 16ª Reunião Pública Ordinária ANEEL – 15/05/2024 – Parte 3 · `xEJBkH7P27I`
-- 2024-05-14 · 16ª Reunião Pública Ordinária ANEEL – 14/05/2024 – Parte 2 · `fTuwdfJUHAI`
-- 2024-05-14 · 16ª Reunião Pública Ordinária ANEEL – 14/05/2024 – Parte 1 · `J1wtEuBoYXk`
-- 2024-04-30 · 14ª Reunião Pública Ordinária ANEEL – 30/04/2024 · `umiYb_HRGyE`
-- 2024-04-23 · 13ª Reunião Pública Ordinária ANEEL – 23/04/2024 – Parte 2 · `HXBp8EiNmuo`
-- 2024-04-23 · 13ª Reunião Pública Ordinária ANEEL – 23/04/2024 – Parte 1 · `5yAru8_ZUWA`
-- 2024-04-16 · 12ª Reunião Pública Ordinária ANEEL – 16/04/2024 · `Od2lXz8l758`
-- 2024-04-15 · 1ª Reunião Pública Extraordinária ANEEL – 15/04/2024 · `tvimz86Y_t0`
-- 2024-04-09 · 11ª Reunião Pública Ordinária ANEEL – 09/04/2024 · `UBx99ixlI-g`
-- 2024-04-02 · 10ª Reunião Pública Ordinária ANEEL – 02/04/2024 · `jxiGRf9YR2U`
-- 2024-03-26 · 9ª Reunião Pública Ordinária ANEEL – 26/03/2024  – Parte 2 · `YJ4sIItD6jQ`
-- 2024-03-26 · 9ª Reunião Pública Ordinária ANEEL – 26/03/2024  – Parte 1 · `gTCWJ7UplnI`
-- 2024-03-19 · 8ª Reunião Pública Ordinária ANEEL – 19/03/2024  – Parte 2 · `rOPfqGD4A78`
-- 2024-03-19 · 8ª Reunião Pública Ordinária ANEEL – 19/03/2024  – Parte 1 · `C_yXsuqfFN8`
-- 2024-03-12 · 7ª Reunião Pública Ordinária ANEEL – 12/03/2024  – Parte 2 · `ZfFga5mHzWw`
-- 2024-03-12 · 7ª Reunião Pública Ordinária ANEEL – 12/03/2024  – Parte 1 · `z9pEmZu_6UQ`
-- 2024-03-05 · 6ª Reunião Pública Ordinária ANEEL – 05/03/2024 – Parte 2 · `Az4KANd4osI`
-- 2024-03-05 · 6ª Reunião Pública Ordinária ANEEL – 05/03/2024 – Parte 1 · `pjxzcEeyXNk`
-- 2024-02-27 · 5ª Reunião Pública Ordinária ANEEL – 27/02/2024 · `sjaDVNIdg8w`
-- 2024-02-20 · 4ª Reunião Pública Ordinária ANEEL – 20/02/2024 · `A5gwnqzWGoE`
-- 2024-02-06 · 3ª Reunião Pública Ordinária ANEEL – 06/02/2024 – Parte 2 · `kOZ8fH6i9Ms`
-- 2024-02-06 · 3ª Reunião Pública Ordinária ANEEL – 06/02/2024 – Parte 1 · `FhmaAJXwTrw`
-- 2024-01-31 · 2ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `m9fdrmbhsVw`
-- 2024-01-30 · 2ª Reunião Pública Ordinária ANEEL – 30/01/2024 · `er9N7y5E_R4`
-- 2024-01-23 · 1ª Reunião Pública Ordinária ANEEL – 23/01/2024 · `7dlGPeZ8zYc`
-- 2024-01-23 · 1ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2024 · `6OVaw9iSjBA`
-- 2023-12-22 · 5ª REUNIÃO PÚBLICA EXTRAORDINÁRIA DA DIRETORIA DE 2023 · `1BFX7yuDEAk`
-- 2023-12-21 · 5ª Reunião Pública Extraordinária ANEEL – 21/12/2023 · `uG706mlhT_c`
-- 2023-12-20 · 4ª REUNIÃO PÚBLICA EXTRAORDINÁRIA DA DIRETORIA DE 2023 · `q_mmK_eqcyE`
-- 2023-12-19 · 4ª Reunião Pública Extraordinária ANEEL – 19/12/2023 · `rLrwPYZnJq4`
-- 2023-12-12 · 46ª Reunião Pública Ordinária ANEEL – 12/12/2023 – Parte 2 · `el29fKmpiy0`
-- 2023-12-12 · 46ª Reunião Pública Ordinária ANEEL – 12/12/2023 – Parte 1 · `ZHcd-_6ufIs`
-- 2023-12-12 · 46ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023 · `rpYRLb5eUDE`
-- 2023-12-05 · 45ª Reunião Pública Ordinária ANEEL – 05/12/2023 – Parte 2 · `TthzPNilLa0`
-- 2023-12-05 · 45ª Reunião Pública Ordinária ANEEL – 05/12/2023 – Parte 1 · `Xab_WttfsqA`
-- 2023-12-05 · 45ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023 · `9jUUsuBD4rE`
-- 2023-11-28 · 44ª Reunião Pública Ordinária ANEEL – 28/11/2023 · `tgVkwoSzMOQ`
-- 2023-11-28 · 44ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `mqmy2rGUvJA`
-- 2023-11-21 · 43ª Reunião Pública Ordinária ANEEL – 21/11/2023 – Parte 2 · `3e_Gd7blpbg`
-- 2023-11-21 · 43ª Reunião Pública Ordinária ANEEL – 21/11/2023 – Parte 1 · `NHn4JSrFpQA`
-- 2023-11-21 · 43ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `KkXhKFmU7Mc`
-- 2023-11-14 · 42ª Reunião Pública Ordinária ANEEL – 14/11/2023 – Parte 2 · `WfaQqqjYM6s`
-- 2023-11-14 · 42ª Reunião Pública Ordinária ANEEL – 14/11/2023 – Parte 1 · `7kNt5B5sPOk`
-- 2023-11-14 · 42ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `rmkEJPFufso`
-- 2023-11-08 · 41ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `NpfcAxlaAhU`
-- 2023-11-07 · 41ª Reunião Pública Ordinária ANEEL – 07/11/2023 · `Ewasw5xzwKs`
-- 2023-11-01 · 40ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `VEaoYHoVsaI`
-- 2023-10-31 · 40ª Reunião Pública Ordinária ANEEL – 31/10/2023 · `vMhQuPIMKSA`
-- 2023-10-24 · 39ª Reunião Pública Ordinária ANEEL – 24/10/2023 · `R7mvOZKYEQg`
-- 2023-10-17 · 38ª Reunião Pública Ordinária ANEEL – 17/10/2023 – Parte 2 · `FwdI7J21BHQ`
-- 2023-10-17 · 38ª Reunião Pública Ordinária ANEEL – 17/10/2023 – Parte 1 · `OAIQRXea0eM`
-- 2023-10-10 · 37ª Reunião Pública Ordinária ANEEL – 10/10/2023 · `KMRJSab2b2c`
-- 2023-10-03 · 36ª Reunião Pública Ordinária ANEEL – 03/10/2023 · `c0DkT0alB3Y`
-- 2023-09-26 · 35ª Reunião Pública Ordinária ANEEL – 26/09/2023 – Parte 2 · `uhVd6foI7Fs`
-- 2023-09-26 · 35ª Reunião Pública Ordinária ANEEL – 26/09/2023 – Parte 1 · `t8Uzn0suOCs`
-- 2023-09-19 · 34ª Reunião Pública Ordinária ANEEL – 19/09/2023 – Parte 2 · `rfP1C674eNM`
-- 2023-09-19 · 34ª Reunião Pública Ordinária ANEEL – 19/09/2023 - Parte 1 · `F0sG5EIXLTc`
-- 2023-09-12 · 33ª Reunião Pública Ordinária ANEEL – 12/09/2023 · `KXvlicyfeYI`
-- 2023-09-06 · 32ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `7IftH117gzw`
-- 2023-09-05 · 32ª Reunião Pública Ordinária ANEEL – 05/09/2023 · `VG2GaKZu0Dw`
-- 2023-08-29 · 31ª Reunião Pública Ordinária ANEEL – 29/08/2023 – Parte 2 · `tzbwQ6uOKHM`
-- 2023-08-29 · 31ª Reunião Pública Ordinária ANEEL – 29/08/2023 – Parte 1 · `-6i9wiEHNoM`
-- 2023-08-29 · 31ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023 · `DhyiVL3QaJ0`
-- 2023-08-22 · 30ª Reunião Pública Ordinária ANEEL – 22/08/2023 · `A1i1jbjNGFk`
-- 2023-08-22 · 30ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `QASC5os_QnE`
-- 2023-08-15 · 29ª Reunião Pública Ordinária ANEEL – 15/08/2023 · `Y5p7H1pGJ1k`
-- 2023-08-08 · 28ª Reunião Pública Ordinária ANEEL – 08/08/2023 · `DMIHA7iwd-A`
-- 2023-08-01 · 27ª Reunião Pública Ordinária ANEEL – 01/08/2023 – Parte 2 · `yf76WHhUwpI`
-- 2023-08-01 · 27ª Reunião Pública Ordinária ANEEL – 01/08/2023 – Parte 1 · `J-dXbSEmQEE`
-- 2023-08-01 · 27ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023 · `jU_1Ot1PL-o`
-- 2023-07-25 · 26ª Reunião Pública Ordinária ANEEL – 25/07/2023 · `DNn1ENQpDec`
-- 2023-07-18 · 25ª Reunião Pública Ordinária ANEEL – 18/07/2023 – Parte 2 · `GHEqMu55J9M`
-- 2023-07-18 · 25ª Reunião Pública Ordinária ANEEL – 18/07/2023 – Parte 1 · `0R5cNP3RB3I`
-- 2023-07-11 · 24ª Reunião Pública Ordinária ANEEL – 11/07/2023 · `RIFvnRqI2xo`
-- 2023-07-04 · 23ª Reunião Pública Ordinária ANEEL – 04/07/2023 · `_-3AYtXZ68w`
-- 2023-06-28 · 3ª Reunião Pública Extraordinária ANEEL – 28/06/2023 · `kLmduee1u8k`
-- 2023-06-27 · 2ª Reunião Pública Extraordinária ANEEL – 27/06/2023 · `uMVF1pZGe8U`
-- 2023-06-27 · 22ª Reunião Pública Ordinária ANEEL – 27/06/2023 – Parte 2 · `mpLhc4OrzUg`
-- 2023-06-27 · 22ª Reunião Pública Ordinária ANEEL – 27/06/2023 – Parte 1 · `cT8qMohXKzE`
-- 2023-06-20 · 21ª Reunião Pública Ordinária ANEEL – 20/06/2023 – Parte 2 · `5awSN2vV4sk`
-- 2023-06-20 · 21ª Reunião Pública Ordinária ANEEL – 20/06/2023 – Parte 1 · `ssM448oxGOM`
-- 2023-06-13 · 20ª Reunião Pública Ordinária ANEEL – 13/06/2023 · `9HXMK_GBV5Y`
-- 2023-06-06 · 19ª Reunião Pública Ordinária ANEEL – 06/06/2023 · `uwScFt-FelI`
-- 2023-05-30 · 18ª Reunião Pública Ordinária ANEEL – 30/05/2023 · `fLc6r_feEt8`
-- 2023-05-23 · 17ª Reunião Pública Ordinária ANEEL – 23/05/2023 · `iWDxNN1CNPk`
-- 2023-05-16 · 16ª Reunião Pública Ordinária ANEEL – 16/05/2023 · `qlZX_2G3xQ4`
-- 2023-05-09 · 15ª Reunião Pública Ordinária ANEEL – 09/05/2023 · `8kWc99E-0kU`
-- 2023-05-02 · 14ª Reunião Pública Ordinária ANEEL – 02/05/2023 · `cpM9rx1c2ZM`
-- 2023-04-25 · 13ª Reunião Pública Ordinária ANEEL – 25/04/2023 · `8igqGVndMss`
-- 2023-04-18 · 12ª Reunião Pública Ordinária ANEEL – 18/04/2023 · `oixs1vJ7OPY`
-- 2023-04-11 · 11ª Reunião Pública Ordinária ANEEL – 11/04/2023 · `hxRfJWD2kZA`
-- 2023-04-04 · 10ª Reunião Pública Ordinária ANEEL – 04/04/2023 – Parte 2 · `hO_uDnb1o8Y`
-- 2023-04-04 · 10ª Reunião Pública Ordinária ANEEL – 04/04/2023 – Parte 1 · `9GBjZ4sScXo`
-- 2023-03-28 · 9ª Reunião Pública Ordinária ANEEL – 28/03/2023 · `QupP9pMDDeU`
-- 2023-03-21 · 8ª Reunião Pública Ordinária ANEEL – 21/03/2023 · `EZmbX6XkC1w`
-- 2023-03-14 · 7ª Reunião Pública Ordinária ANEEL – 14/03/2023 – Parte 2 · `_x47hxaXkog`
-- 2023-03-14 · 7ª Reunião Pública Ordinária ANEEL – 14/03/2023 – Parte 1 · `VhUq5-J6s_w`
-- 2023-03-07 · 6ª Reunião Pública Ordinária ANEEL – 07/03/2023 · `luermX3BXaQ`
-- 2023-02-28 · 5ª Reunião Pública Ordinária ANEEL – 28/02/2023 – Parte 2 · `lY7zdy60SMA`
-- 2023-02-28 · 5ª Reunião Pública Ordinária ANEEL – 28/02/2023 – Parte 1 · `E4J1YJtqVWQ`
-- 2023-02-28 · 5ª Reunião Pública Ordinária ANEEL – 28/02/2023 · `C1R1bJZggJE`
-- 2023-02-14 · 4ª Reunião Pública Ordinária ANEEL – 14/02/2023 · `gM0UoWBz-vc`
-- 2023-02-07 · 3ª Reunião Pública Ordinária ANEEL – 07/02/2023 – Parte 2 · `otXqqijJTAM`
-- 2023-02-07 · 3ª Reunião Pública Ordinária ANEEL – 07/02/2023 – Parte 1 · `Ykyzv6AGrQo`
-- 2023-01-31 · 2ª Reunião Pública Ordinária ANEEL – 31/01/2023 – Parte 2 · `_j3EwQBEZrI`
-- 2023-01-31 · 2ª Reunião Pública Ordinária ANEEL – 31/01/2023 – Parte 1 · `GAZLdih1t2k`
-- 2023-01-24 · 1ª Reunião Pública Ordinária ANEEL – 24/01/2023 – Parte 2 · `EO6w05kMrKo`
-- 2023-01-24 · 1ª Reunião Pública Ordinária ANEEL – 24/01/2023 – Parte 1 · `BleYCXFwpVM`
-- 2022-12-29 · 5ª Reunião Pública Extraordinária ANEEL – 29/12/2022 – Parte 2 · `5kjD471xRzQ`
-- 2022-12-29 · 5ª Reunião Pública Extraordinária ANEEL – 29/12/2022 – Parte 1 · `vxccX8X444w`
-- 2022-12-13 · 47ª Reunião Pública Ordinária ANEEL  – 13/12/2022 – Parte 2 · `DaZI4Pc5Tfs`
-- 2022-12-13 · 47ª Reunião Pública Ordinária ANEEL  – 13/12/2022 – Parte 1 · `dh8tsP_lp6g`
-- 2022-12-06 · 46ª Reunião Pública Ordinária ANEEL – 06/12/2022 – Parte 2 · `XGpxZhuirtw`
-- 2022-12-06 · 46ª Reunião Pública Ordinária ANEEL – 06/12/2022 – Parte 1 · `SiuVGbnozZ4`
-- 2022-11-29 · 45ª Reunião Pública Ordinária ANEEL – 29/11/2022 – Parte 2 · `kwl8BNd6RMI`
-- 2022-11-29 · 45ª Reunião Pública Ordinária ANEEL – 29/11/2022 – Parte 1 · `G3DnXbhdnM8`
-- 2022-11-22 · 44ª Reunião Pública Ordinária ANEEL – 22/11/2022 · `_iQVO7TqiXQ`
-- 2022-11-16 · 43ª Reunião Pública Ordinária ANEEL – 16/11/2022 – Parte 2 · `KyRsVxXSneE`
-- 2022-11-16 · 43ª Reunião Pública Ordinária ANEEL – 16/11/2022 – Parte 1 · `PbIMyK7C6lE`
-- 2022-11-08 · 42ª Reunião Pública Ordinária ANEEL – 08/11/2022 – Parte 2 · `cBsffxrYYsI`
-- 2022-11-08 · 42ª Reunião Pública Ordinária ANEEL – 08/11/2022 – Parte 1 · `jWin4zBGBSs`
-- 2022-11-01 · 4ª Reunião Pública Extraordinária ANEEL – 01/11/2022 · `Mpz2KayjjBI`
-- 2022-11-01 · 41ª Reunião Pública Ordinária ANEEL – 01/11/2022 – Parte 2 · `pfe4kheAekg`
-- 2022-11-01 · 41ª Reunião Pública Ordinária ANEEL – 01/11/2022 – Parte 1 · `HvRF1LIxz5c`
-- 2022-10-25 · 40ª Reunião Pública Ordinária ANEEL – 25/10/2022 · `ORinlKcBiT0`
-- 2022-10-18 · 39ª Reunião Pública Ordinária ANEEL – 18/10/2022 · `9NJGPx_daeo`
-- 2022-10-11 · 38ª Reunião Pública Ordinária ANEEL – 11/10/2022 · `4H41-oJ7-ug`
-- 2022-10-04 · 37ª Reunião Pública Ordinária ANEEL – 04/10/2022 – Parte 2 · `23CMyIQ4o1Q`
-- 2022-10-04 · 37ª Reunião Pública Ordinária ANEEL – 04/10/2022 – Parte 1 · `Nu6021tUTj0`
-- 2022-09-27 · 36ª Reunião Pública Ordinária ANEEL – 27/09/2022 – Parte 2 · `W5nUfyVf1tk`
-- 2022-09-27 · 36ª Reunião Pública Ordinária ANEEL – 27/09/2022 – Parte 1 · `o_wn1E8LoRc`
-- 2022-09-20 · 35ª Reunião Pública Ordinária ANEEL – 20/09/2022 – Parte 2 · `s04ZsCds5dE`
-- 2022-09-20 · 35ª Reunião Pública Ordinária ANEEL – 20/09/2022 – Parte 1 · `1eX6JT3g2Ak`
-- 2022-09-13 · 34ª Reunião Pública Ordinária ANEEL – 13/09/2022 – Parte 2 · `ADqqM8GUw_U`
-- 2022-09-13 · 34ª Reunião Pública Ordinária ANEEL – 13/09/2022 – Parte 1 · `F5H2cjt_RxM`
-- 2022-09-06 · 33ª Reunião Pública Ordinária ANEEL – 06/09/2022 · `_9wcCx9SGGo`
-- 2022-08-30 · 32ª Reunião Pública Ordinária ANEEL – 30/08/2022 · `ja-35X92shQ`
-- 2022-08-23 · 31ª Reunião Pública Ordinária ANEEL – 23/08/2022 · `joud2oKgjgg`
-- 2022-08-16 · 30ª Reunião Pública Ordinária ANEEL – 16/08/2022 · `Sqo57UI6FwE`
-- 2022-08-10 · 29ª Reunião Pública Ordinária ANEEL – 10/8/2022 (Parte 3) · `c_PprmCnqG4`
-- 2022-08-09 · 29ª Reunião Pública Ordinária ANEEL – 9/8/2022 (Parte 2) · `A2Z7RGOwcKE`
-- 2022-08-09 · 29ª Reunião Pública Ordinária ANEEL – 9/8/2022 (Parte 1) · `OhNAzDezl6k`
-- 2022-08-02 · 28ª Reunião Pública Ordinária ANEEL – 02/08/2022 · `DCbRzualwXE`
-- 2022-07-26 · 27ª Reunião Pública Ordinária ANEEL – 26/07/2022 · `8WzuKd5URZQ`
-- 2022-07-19 · 26ª Reunião Pública Ordinária ANEEL – 19/07/2022 · `dy6mVoXlU3Q`
-- 2022-07-12 · 25ª Reunião Pública Ordinária ANEEL – 12/07/2022 – Parte 2 · `FN_4C9XOLDk`
-- 2022-07-12 · 25ª Reunião Pública Ordinária ANEEL – 12/07/2022 – Parte 1 · `Gp44MOT6MzI`
-- 2022-07-05 · 24ª Reunião Pública Ordinária ANEEL – 05/07/2022 · `AjWsQotY5ow`
-- 2022-06-28 · 23ª Reunião Pública Ordinária ANEEL – 28/06/2022 – Parte 2 · `jCsJjwim7Es`
-- 2022-06-28 · 23ª Reunião Pública Ordinária ANEEL – 28/06/2022 – Parte 1 · `r6Mov1kkLNQ`
-- 2022-06-21 · 22ª Reunião Pública Ordinária ANEEL –21/06/2022 – Parte 2 · `XhGqYeCFDdg`
-- 2022-06-21 · 22ª Reunião Pública Ordinária ANEEL – 21/06/2022 – Parte 1 · `REUE92DkPto`
-- 2022-06-14 · 21ª Reunião Pública Ordinária ANEEL –14/06/2022 · `LmUZH_YX83Y`
-- 2022-06-07 · 20ª Reunião Pública Ordinária ANEEL –07/06/2022 – Parte 2 · `oHOnDchFKBc`
-- 2022-06-07 · 20ª Reunião Pública Ordinária ANEEL –07/06/2022 – Parte 1 · `iMNC5J7UJZU`
-- 2022-05-31 · 19ª Reunião Pública Ordinária ANEEL –31/05/2022 · `O7Nt2tIGZ2o`
-- 2022-05-24 · 18ª Reunião Pública Ordinária ANEEL –24/05/2022 – Parte 2 · `K7T8hvsYnqw`
-- 2022-05-24 · 18ª Reunião Pública Ordinária ANEEL –24/05/2022 – Parte 1 · `9s4BT7-53nA`
-- 2022-05-17 · 17ª Reunião Pública Ordinária ANEEL – 17/05/2022 – Parte 2 · `_Xd-Vi8BTQA`
-- 2022-05-17 · 17ª Reunião Pública Ordinária ANEEL – 17/05/2022 – Parte 1 · `WQjZnZnWsZY`
-- 2022-05-10 · 16ª Reunião Pública Ordinária ANEEL – 10/05/2022 – Parte 2 · `9WIk0PCrJyo`
-- 2022-05-10 · 16ª Reunião Pública Ordinária ANEEL – 10/05/2022 – Parte 1 · `iFrTsP6Z08c`
-- 2022-05-03 · 15ª Reunião Pública Ordinária ANEEL – 03/05/2022 · `sELCVFvMZwU`
-- 2022-04-26 · 14ª Reunião Pública Ordinária ANEEL – 26/04/2022 – Parte 2 · `bMP69CDw0Vw`
-- 2022-04-26 · 14ª Reunião Pública Ordinária ANEEL – 26/04/2022 – Parte 1 · `rWwJZs5Jnqs`
-- 2022-04-19 · 3ª Reunião Pública Extraordinária ANEEL – 19/04/2022 · `EuMZeYTq2KI`
-- 2022-04-19 · 13ª Reunião Pública Ordinária ANEEL – 19/04/2022 · `FMltaMr_BEo`
-- 2022-04-12 · 12ª Reunião Pública Ordinária ANEEL – 12/04/2022 – Parte 2 · `hx4xoCB0vZo`
-- 2022-04-12 · 12ª Reunião Pública Ordinária ANEEL – 12/04/2022 – Parte 1 · `vPDX_UQ_JB4`
-- 2022-04-05 · 11ª Reunião Pública Ordinária ANEEL – 05/04/2022 · `3vTtcrsGIRQ`
-- 2022-03-29 · 10ª Reunião Pública Ordinária ANEEL – 29/03/2022 – Parte 2 · `VPk7RaafWPw`
-- 2022-03-22 · 9ª Reunião Pública Ordinária ANEEL – 22/03/2022 – Parte 2 · `WSaq7_f0Dv8`
-- 2022-03-22 · 9ª Reunião Pública Ordinária ANEEL – 22/03/2022 – Parte 1 · `Bz_hBtibTTo`
-- 2022-03-15 · 8ª Reunião Pública Ordinária ANEEL – 15/03/2022 – Parte 2 · `DjR6hzw6buw`
-- 2022-03-15 · 8ª Reunião Pública Ordinária ANEEL – 15/03/2022 - Parte 1 · `TsF6XQT7Yl8`
-- 2022-03-15 · 2ª Reunião Pública Extraordinária ANEEL – 15/03/2022 – Parte 2 · `EHQWu4NyDJE`
-- 2022-03-10 · 2ª Reunião Pública Extraordinária ANEEL – 10/03/2022 - Parte 1 · `XGCGj3zdIKM`
-- 2022-03-08 · 7ª Reunião Pública Ordinária ANEEL – 08/03/2022 · `D477iGsNVYs`
-- 2022-02-22 · 6ª Reunião Pública Ordinária ANEEL – 22/02/2022 · `_63pKAZp2cY`
-- 2022-02-15 · 5ª Reunião Pública Ordinária ANEEL – 15/02/2022 – Parte 2 · `yUc5MxpUTTs`
-- 2022-02-15 · 5ª Reunião Pública Ordinária ANEEL – 15/02/2022 – Parte 1 · `DAccbQrtbR8`
-- 2022-02-08 · 4ª Reunião Pública Ordinária ANEEL – 08/02/2022 · `9rKVd-z0sT8`
-- 2022-02-03 · 1ª Reunião Pública Extraordinária ANEEL - 03/02/2022 · `VNPGq-CoQ8g`
-- 2022-02-01 · 3ª Reunião Pública Ordinária ANEEL – 01/02/2022 · `2eAXY6SGAaY`
-- 2022-01-25 · 2ª Reunião Pública Ordinária ANEEL – 25/01/2022 · `JOFDb05TfRY`
-- 2022-01-18 · 1ª Reunião Pública Ordinária ANEEL – 18/01/2022 · `7dGbSjWsFRE`
-- 2021-12-30 · 16ª Reunião Pública Extraordinária ANEEL – 30/12/2021 · `dOe_TEkSfLs`
-- 2021-12-23 · 15ª Reunião Pública Extraordinária ANEEL – 23/12/2021 · `UmA9NRHyhNk`
-- 2021-12-16 · 14ª Reunião Pública Extraordinária ANEEL – 16/12/2021 – Parte 1 · `kfcfcQyFwYY`
-- 2021-12-15 · 47ª Reunião Pública Ordinária ANEEL – 15/12/2021 – Parte 3 · `HZ5q88e2DvM`
-- 2021-12-14 · 47ª Reunião Pública Ordinária ANEEL – 14/12/2021 – Parte 2 · `Y2b-XaKlpUs`
-- 2021-12-14 · 47ª Reunião Pública Ordinária ANEEL – 14/12/2021 – Parte 1 · `4-jAh34dPtg`
-- 2021-12-13 · 13ª Reunião Pública Extraordinária ANEEL – 13/12/2021 · `QhqiYpi71Dk`
-- 2021-12-07 · 46ª Reunião Pública Ordinária ANEEL – 07/12/2021 – Parte 2 · `vBjfvLg3yDc`
-- 2021-12-07 · 46ª Reunião Pública Ordinária ANEEL – 07/12/2021 – Parte 1 · `NyKYohXw2Ys`
-- 2021-11-30 · 45ª Reunião Pública Ordinária ANEEL – 30/11/2021 – Parte 2 · `FL6q4xb5XHA`
-- 2021-11-30 · 45ª Reunião Pública Ordinária ANEEL – 30/11/2021 – Parte 1 · `rsLDQBJk0fA`
-- 2021-11-23 · 44ª Reunião Pública Ordinária ANEEL – 23/11/2021 – Parte 2 · `WDmGHtu0QKc`
-- 2021-11-23 · 44ª Reunião Pública Ordinária ANEEL – 23/11/2021 – Parte 1 · `4mwshUXQePI`
-- 2021-11-16 · 43ª Reunião Pública Ordinária ANEEL – 16/11/2021 · `CMNjzapDoFc`
-- 2021-11-09 · 42ª Reunião Pública Ordinária ANEEL – 09/11/2021 · `MAnl2-5Ro88`
-- 2021-11-06 · 12ª Reunião Pública Extraordinária ANEEL – 06/11/2021 · `HIz7uZdD1J0`
-- 2021-11-03 · 41ª Reunião Pública Ordinária ANEEL – 03/11/2021 · `ELhvYoNDirw`
-- 2021-10-26 · 40ª Reunião Pública Ordinária ANEEL – 26/10/2021 – Parte 2 · `b2gm7ib62jA`
-- 2021-10-26 · 40ª Reunião Pública Ordinária ANEEL – 26/10/2021 – Parte 1 · `3zf1qaetfAQ`
-- 2021-10-21 · 11ª Reunião Pública Extraordinária ANEEL – 21/10/2021 · `6NvIFwg_0Zg`
-- 2021-10-19 · 39ª Reunião Pública Ordinária ANEEL – 19/10/2021 · `2Z_XMSnEu2M`
-- 2021-10-13 · 38ª Reunião Pública Ordinária ANEEL – 13/10/2021 · `PmCpdXdMAn4`
-- 2021-10-08 · 10ª Reunião Pública Extraordinária ANEEL – 08/10/2021 · `nUokBM5VBp4`
-- 2021-10-05 · 37ª Reunião Pública Ordinária ANEEL – 05/10/2021 Parte 2 · `VIESkQpYXN8`
-- 2021-10-05 · 37ª Reunião Pública Ordinária ANEEL – 05/10/2021 Parte 1 · `5qQFuXxGSU0`
-- 2021-09-28 · 36ª Reunião Pública Ordinária ANEEL – 28/09/2021 · `Y3IlWCPiJf4`
-- 2021-09-21 · 35ª Reunião Pública Ordinária ANEEL – 21/09/2021 · `4KoBtXqkhUo`
-- 2021-09-14 · 34ª Reunião Pública Ordinária ANEEL – 14/09/2021 · `RHWyQNP0tT0`
-- 2021-09-10 · 9ª Reunião Pública Extraordinária ANEEL – 10/09/2021 · `mlTPJ-dOt1w`
-- 2021-09-08 · 33ª Reunião Pública Ordinária ANEEL – 08/09/2021 · `EjmmHQhMAWk`
-- 2021-09-01 · 32ª Reunião Pública Ordinária ANEEL – 01/09/2021 · `MLqsesoew_w`
-- 2021-08-31 · 8ª Reunião Pública Extraordinária ANEEL – 31/08/2021 · `sB8PJcFJntM`
-- 2021-08-24 · 31ª Reunião Pública Ordinária ANEEL – 24/08/2021 · `kULXgdMBrxc`
-- 2021-08-17 · 30ª Reunião Pública Ordinária ANEEL – 17/08/2021 – Parte 2 · `q7HBNtF6OfM`
-- 2021-08-17 · 30ª Reunião Pública Ordinária ANEEL – 17/08/2021 – Parte 1 · `ABgXad3_-HQ`
-- 2021-08-10 · 29ª Reunião Pública Ordinária ANEEL – 10/08/2021 – Parte 2 · `456hHrddSdg`
-- 2021-08-06 · 28ª Reunião Pública Ordinária ANEEL – 06/08/2021 – Parte 2 · `3hkkMkBHIFU`
-- 2021-08-03 · 28ª Reunião Pública Ordinária ANEEL – 03/08/2021 – Parte 1 · `BYlZpNUmj38`
-- 2021-07-27 · 27ª Reunião Pública Ordinária ANEEL – 27/07/2021 · `6q-ioV_lqcY`
-- 2021-07-20 · 26ª Reunião Pública Ordinária ANEEL – 20/07/2021 · `V73Dgae3ScM`
-- 2021-07-13 · 25ª Reunião Pública Ordinária ANEEL – 13/07/2021 – Parte 2 · `lhYvl0_lwok`
-- 2021-07-13 · 25ª Reunião Pública Ordinária ANEEL – 13/07/2021 – Parte 1 · `YM-M3D6nLZM`
-- 2021-07-06 · 24ª Reunião Pública Ordinária ANEEL – 06/07/2021 – Parte 2 · `C-YSRPPs8Ag`
-- 2021-07-06 · 24ª Reunião Pública Ordinária ANEEL – 06/07/2021 – Parte 1 · `JYuSXwulkqM`
-- 2021-06-29 · 7ª Reunião Pública Extraordinária ANEEL – 29/06/2021 · `53CweUKn_gc`
-- 2021-06-29 · 23ª Reunião Pública Ordinária ANEEL – 29/06/2021 – Parte 2 · `MWgGagwysco`
-- 2021-06-22 · 22ª Reunião Pública Ordinária ANEEL – 22/06/2021 · `zRVl3QUrpyc`
-- 2021-06-15 · 6ª Reunião Pública Extraordinária ANEEL – 15/06/2021 · `AI-kPZjI1fc`
-- 2021-06-15 · 21ª Reunião Pública Ordinária ANEEL – 15/06/2021 · `-xg92UsslyI`
-- 2021-06-08 · 20ª Reunião Pública Ordinária ANEEL – 08/06/2021 · `EE67dpC1Yuo`
-- 2021-06-01 · 19ª Reunião Pública Ordinária ANEEL – 01/06/2021 · `h0XtnJY2MLo`
-- 2021-05-27 · 5ª Reunião Pública Extraordinária ANEEL – 27/05/2021 · `qNKo7_h7CSA`
-- 2021-05-25 · 18ª Reunião Pública Ordinária ANEEL – 25/05/2021 – Parte 2 · `rRUiG53zHZM`
-- 2021-05-18 · 17ª Reunião Pública Ordinária ANEEL – 18/05/2021 – Parte 2 · `mrwdG0HcSHI`
-- 2021-05-18 · 17ª Reunião Pública Ordinária ANEEL – 18/05/2021 – Parte 1 · `I_9bijz-Z3o`
-- 2021-05-11 · 16ª Reunião Pública Ordinária ANEEL – 11/05/2021 · `OIZRCLYi1wc`
-- 2021-05-04 · 15ª Reunião Pública Ordinária ANEEL – 04/05/2021 · `0ts1wKT53Lg`
-- 2021-04-27 · 14ª Reunião Pública Ordinária ANEEL – 27/04/2021 – Parte 2 · `p3uEGizVtvU`
-- 2021-04-27 · 14ª Reunião Pública Ordinária ANEEL – 27/04/2021 – Parte 1 · `C3VzE85ef5U`
-- 2021-04-22 · 4ª Reunião Pública Extraordinária ANEEL – 22/04/2021 · `Bcjs2jR84cU`
-- 2021-04-20 · 13ª Reunião Pública Ordinária ANEEL – 20/04/2021 · `23sC065xGJk`
-- 2021-04-13 · 12ª Reunião Pública Ordinária ANEEL – 13/04/2021 – Parte 2 · `p1ByAR6aDJo`
-- 2021-04-13 · 12ª Reunião Pública Ordinária ANEEL – 13/04/2021 – Parte 1 · `6e1lSIWYacE`
-- 2021-04-06 · 11ª Reunião Pública Ordinária ANEEL – 06/04/2021 – Parte 2 · `Oz2WXKeTBqY`
-- 2021-04-06 · 11ª Reunião Pública Ordinária ANEEL – 06/04/2021 – Parte 1 · `WTZTNIs69aE`
-- 2021-03-30 · 10ª Reunião Pública Ordinária ANEEL – 30/03/2021 – Parte 2 · `ISaWUvRip_g`
-- 2021-03-30 · 10ª Reunião Pública Ordinária ANEEL – 30/03/2021 – Parte 1 · `F_4DL-hkhdg`
-- 2021-03-26 · 3ª Reunião Pública Extraordinária ANEEL – 26/03/2021 · `wU2Bk_BAFE8`
-- 2021-03-23 · 9ª Reunião Pública Ordinária ANEEL – 23/03/2021 · `Z4oB-qlQPyM`
-- 2021-03-22 · 2ª Reunião Pública Extraordinária ANEEL – 22/03/2021 · `49o8M2KIP5c`
-- 2021-03-19 · 1ª Reunião Pública Extraordinária ANEEL – 19/03/2021 · `f4OqfrBIdXs`
-- 2021-03-16 · 8ª Reunião Pública Ordinária ANEEL – 16/03/2021 · `Z81JMkR-LgM`
-- 2021-03-09 · 7ª Reunião Pública Ordinária ANEEL – 09/03/2021 · `gDHyRIeGDAY`
-- 2021-03-02 · 6ª Reunião Pública Ordinária ANEEL – 02/03/2021 · `5sZSjcBZwC8`
-- 2021-02-23 · 5ª Reunião Pública Ordinária ANEEL – 23/02/2021 · `-TlpzSQLKEo`
-- 2021-02-09 · 4ª Reunião Pública Ordinária ANEEL – 09/02/2021 – Parte 2 · `dP-Kr0iiWzE`
-- 2021-02-09 · 4ª Reunião Pública Ordinária ANEEL – 09/02/2021 – Parte 1 · `g9_4ukGyrSk`
-- 2021-02-02 · 3ª Reunião Pública Ordinária ANEEL – 02/02/2021 · `gRP1Y-FUSj8`
-- 2021-01-26 · 2ª Reunião Pública Ordinária ANEEL – 26/01/2021 – Parte 2 · `d1p87ew3OaI`
-- 2021-01-26 · 2ª Reunião Pública Ordinária ANEEL – 26/01/2021 – Parte 1 · `GmWEv_X_ZcE`
-- 2021-01-19 · 1ª Reunião Pública Ordinária ANEEL – 19/01/2021 · `HRjrpk-dhJc`
-- 2020-12-21 · 15ª Reunião Pública Extraordinária ANEEL – 21/12/2020 · `qCWCMBpRrmw`
-- 2020-12-21 · 14ª Reunião Pública Extraordinária ANEEL – 21/12/2020 · `OjfHeSu_uBw`
-- 2020-12-15 · 47ª Reunião Pública Ordinária ANEEL – 15/12/2020 – Parte 2 · `kTH5jOvq2To`
-- 2020-12-15 · 47ª Reunião Pública Ordinária ANEEL – 15/12/2020 – Parte 1 · `w0cgtpQfhus`
-- 2020-12-09 · 13ª Reunião Pública Extraordinária ANEEL – 09/12/2020 · `K7mXerxTs-8`
-- 2020-12-08 · 46ª Reunião Pública Ordinária ANEEL – 08/12/2020 – Parte 2 · `1vNZXZF0kr8`
-- 2020-12-08 · 46ª Reunião Pública Ordinária ANEEL – 08/12/2020 – Parte 1 · `HdcCHl2glyk`
-- 2020-12-01 · 45ª Reunião Pública Ordinária ANEEL – 01/12/2020 – Parte 2 · `Pb6v8Qlsr1g`
-- 2020-12-01 · 45ª Reunião Pública Ordinária ANEEL – 01/12/2020 - Parte 1 · `BVNx5ixz2wU`
-- 2020-11-30 · 12ª Reunião Pública Extraordinária ANEEL – 30/11/2020 · `FwiCOVeid9U`
-- 2020-11-27 · 11ª Reunião Pública Extraordinária ANEEL – 27/11/2020 · `N4wWfnXwoZY`
-- 2020-11-24 · 44ª Reunião Pública Ordinária ANEEL – 24/11/2020 · `GS-WxldGMm0`
-- 2020-11-24 · 10ª Reunião Pública Extraordinária ANEEL – 24/11/2020 – Parte 2 · `xi9X4-6LFeQ`
-- 2020-11-24 · 10ª Reunião Pública Extraordinária ANEEL – 24/11/2020 – Parte 1 · `0EO-Olz0ieM`
-- 2020-11-17 · 43ª Reunião Pública Ordinária ANEEL – 17/11/2020 – Parte 2 · `mek_ye_ShQA`
-- 2020-11-17 · 43ª Reunião Pública Ordinária ANEEL – 17/11/2020 – Parte 1 · `7g6US8D_r9s`
-- 2020-11-10 · 42ª Reunião Pública Ordinária ANEEL – 10/11/2020 – Parte 2 · `UtLJgtba6Tk`
-- 2020-11-10 · 42ª Reunião Pública Ordinária ANEEL – 10/11/2020 – Parte 1 · `Zen2AH1gcgQ`
-- 2020-11-03 · 41ª Reunião Pública Ordinária ANEEL – 03/11/2020 – Parte 2 · `j2tWcf-EvGs`
-- 2020-11-03 · 41ª Reunião Pública Ordinária ANEEL – 03/11/2020 – Parte 1 · `Tpt2zAfCLh4`
-- 2020-10-27 · 40ª Reunião Pública Ordinária ANEEL – 27/10/2020 · `Lt3hmS1XonQ`
-- 2020-10-26 · 9ª Reunião Pública Extraordinária ANEEL – 26/10/2020 · `33dEQCG5iSU`
-- 2020-10-20 · 39ª Reunião Pública Ordinária ANEEL – 20/10/2020 · `YDuF698Ssz8`
-- 2020-10-13 · 38ª Reunião Pública Ordinária ANEEL – 13/10/2020 – Parte 2 · `1FygINz8xKQ`
-- 2020-10-13 · 38ª Reunião Pública Ordinária ANEEL – 13/10/2020 – Parte 1 · `Naw8g31uX5M`
-- 2020-10-09 · 8ª Reunião Pública Extraordinária ANEEL – 09/10/2020 · `8di0cANtG8w`
-- 2020-10-06 · 37ª Reunião Pública Ordinária ANEEL – 06/10/2020 · `DmixKgHhq88`
-- 2020-09-29 · 36ª Reunião Pública Ordinária ANEEL – 29/09/2020 – Parte 2 · `r7fDWRDEHWU`
-- 2020-09-29 · 36ª Reunião Pública Ordinária ANEEL – 29/09/2020 – Parte 1 · `Z9fgvzatTPQ`
-- 2020-09-22 · 35ª Reunião Pública Ordinária ANEEL – 22/09/2020 – Parte 2 · `eyDOAhw_AMc`
-- 2020-09-22 · 35ª Reunião Pública Ordinária ANEEL – 22/09/2020 – Parte 1 · `j9m4pI4Xwjc`
-- 2020-09-15 · 34ª Reunião Pública Ordinária ANEEL – 15/09/2020 – Parte 2 · `SgRxjjdjWUc`
-- 2020-09-15 · 34ª Reunião Pública Ordinária ANEEL – 15/09/2020 – Parte 1 · `aelU5OWtoFI`
-- 2020-09-08 · 33ª Reunião Pública Ordinária ANEEL – 08/09/2020 · `zmtCSSMunKg`
-- 2020-09-01 · 32ª Reunião Pública Ordinária ANEEL – 01/09/2020 – Parte 2 · `j9gCY5CiD5k`
-- 2020-09-01 · 32ª Reunião Pública Ordinária ANEEL – 01/09/2020 – Parte 1 · `vMcXrF-GEH0`
-- 2020-08-25 · 7ª Reunião Pública Extraordinária ANEEL – 25/08/2020 · `unvpdxlL7Zo`
-- 2020-08-25 · 31ª Reunião Pública Ordinária ANEEL – 25/08/2020 – Parte 2 · `uwDp3yGxEfk`
-- 2020-08-25 · 31ª Reunião Pública Ordinária ANEEL – 25/08/2020 – Parte 1 · `ZPfq2zNcRDo`
-- 2020-08-18 · 30ª Reunião Pública Ordinária ANEEL – 18/08/2020 – Parte 2 · `SPHjxI8c0v0`
-- 2020-08-18 · 30ª Reunião Pública Ordinária ANEEL – 18/08/2020 – Parte 1 · `mRIXSwaTdrg`
-- 2020-08-11 · 29ª Reunião Pública Ordinária ANEEL – 11/08/2020 – Parte 2 · `_mk3irTj5os`
-- 2020-08-11 · 29ª Reunião Pública Ordinária ANEEL – 11/08/2020 – Parte 1 · `ut52-9PKmm0`
-- 2020-08-06 · 6ª Reunião Pública Extraordinária ANEEL - 06/08/2020 · `H63dp067glc`
-- 2020-08-04 · 28ª Reunião Pública Ordinária ANEEL – 04/08/2020 · `ueeIrdAtbDw`
-- 2020-07-28 · 27ª Reunião Pública Ordinária ANEEL – 28/07/2020 – Parte 2 · `NjujRGPd0MI`
-- 2020-07-28 · 27ª Reunião Pública Ordinária ANEEL – 28/07/2020 – Parte 1 · `tP9SlleXecw`
-- 2020-07-21 · 26ª Reunião Pública Ordinária ANEEL – 21/07/2020 – Parte 2 · `QRLX2yGX-GQ`
-- 2020-07-21 · 26ª Reunião Pública Ordinária ANEEL – 21/07/2020 – Parte 1 · `_yezlwl4PLQ`
-- 2020-07-14 · 25ª Reunião Pública Ordinária ANEEL – 14/07/2020 · `R5W8Ci08Kfg`
-- 2020-07-07 · 24ª Reunião Pública Ordinária ANEEL – 07/07/2020 · `zMAaBws0rJ0`
-- 2020-06-30 · 23ª Reunião Pública Ordinária ANEEL – 30/06/2020 – Parte 2 · `Ug8mG7SPZ94`
-- 2020-06-30 · 23ª Reunião Pública Ordinária ANEEL – 30/06/2020 – Parte 1 · `1oZeDVdhzZk`
-- 2020-06-25 · 5ª Reunião Pública Extraordinária ANEEL – 25/06/2020 · `Tk94KcvO6Do`
-- 2020-06-25 · 22ª Reunião Pública Ordinária ANEEL – 25/06/2020 – Parte 3 · `IZ5sZqlbG_U`
-- 2020-06-23 · 22ª Reunião Pública Ordinária ANEEL – 23/06/2020 – Parte 2 · `NTu1yrTdOB8`
-- 2020-06-17 · 21ª Reunião Pública Ordinária ANEEL – 17/06/2020 · `hokGQK7dMD4`
-- 2020-06-15 · 4ª Reunião Pública Extraordinária ANEEL – 15/06/2020 · `adBYrspVRiM`
-- 2020-06-09 · 20ª Reunião Pública Ordinária ANEEL – 09/06/2020 – Parte 2 · `zj3XIXlxFzA`
-- 2020-06-09 · 20ª Reunião Pública Ordinária ANEEL – 09/06/2020 – Parte 1 · `fwt_FoqSxC4`
-- 2020-06-02 · 19ª Reunião Pública Ordinária ANEEL – 02/06/2020 – Parte 2 · `HZYs3Y2h1as`
-- 2020-06-02 · 19ª Reunião Pública Ordinária ANEEL – 02/06/2020 – Parte 1 · `mFUUG_Z1awQ`
-- 2020-05-26 · 18ª Reunião Pública Ordinária ANEEL – 26/05/2020 – Parte 2 · `H8nvf7i5QXQ`
-- 2020-05-26 · 18ª Reunião Pública Ordinária ANEEL – 26/05/2020 – Parte 1 · `kTFnguh9OsE`
-- 2020-05-19 · 17ª Reunião Pública Ordinária ANEEL – 19/05/2020 – Parte 2 · `-MgcEPn0bMg`
-- 2020-05-19 · 17ª Reunião Pública Ordinária ANEEL – 19/05/2020 – Parte 1 · `rO3VsJStQ3E`
-- 2020-05-12 · 16ª Reunião Pública Ordinária ANEEL – 12/05/2020 · `bM5AL4ZTjTI`
-- 2020-05-05 · 15ª Reunião Pública Ordinária ANEEL – 05/05/2020 – Parte 2 · `L-6LOmdVmkk`
-- 2020-05-05 · 15ª Reunião Pública Ordinária ANEEL – 05/05/2020 – Parte 1 · `h6YaG5n1vcE`
-- 2020-04-28 · 14ª Reunião Pública Ordinária ANEEL – 28/04/2020 – Parte 1 · `dkctHCOEoIQ`
-- 2020-04-20 · 13ª Reunião Pública Ordinária ANEEL – 20/04/2020 · `pwUCQXtQB2Y`
-- 2020-04-14 · 12ª Reunião Pública Ordinária ANEEL – 14/04/2020 · `Oh3yn6wlrIg`
-- 2020-04-07 · 11ª Reunião Pública Ordinária ANEEL – 07/04/2020 – Parte 1 · `ye72R3lxpN8`
-- 2020-03-31 · 10ª Reunião Pública Ordinária ANEEL – 31/03/2020 – Parte 2 · `MBenaLtREaE`
-- 2020-03-31 · 10ª Reunião Pública Ordinária ANEEL – 31/03/2020 – Parte 1 · `82-oUVEopzA`
-- 2020-03-24 · 9ª Reunião Pública Ordinária ANEEL – 24/03/2020 · `VlmkVTRNpok`
-- 2020-03-24 · 3ª Reunião Pública Extraordinária ANEEL – 24/03/2020 · `DbnjY2n3aic`
-- 2020-03-17 · 8ª Reunião Pública Ordinária ANEEL – 17/03/2020 · `hsitMcKTWjE`
-- 2020-03-03 · 6ª Reunião Pública Ordinária ANEEL – 03/03/2020 – Parte 2 · `86exZFnxraQ`
-- 2020-02-27 · 2ª Reunião Pública Extraordinária ANEEL – 27/02/2020 · `RWHviyaqsB0`
-- 2020-02-11 · 4ª Reunião Pública Ordinária ANEEL – 11/02/2020 · `y-57e1VqCJo`
-- 2020-02-04 · 3ª Reunião Pública Ordinária ANEEL – 04/02/2020 · `KYFpkgjuo68`
-- 2020-01-28 · 2ª Reunião Pública Ordinária ANEEL 28/01/2020 · `2DKLJGUJ2vs`
-- 2020-01-21 · 1ª Reunião Pública Ordinária ANEEL - 21/01/2020 · `St102RaCDnc`
-- 2020-01-14 · 1ª Reunião Pública Extraordinária ANEEL - 14/01/2020 · `JdzeCBM3IRo`
-- 2019-12-17 · 47ª Reunião Pública Ordinária ANEEL - 17/12/2019 - Parte 2 · `dvzVNjpYZwg`
-- 2019-12-17 · 47ª Reunião Pública Ordinária ANEEL - 17/12/2019 - Parte 1 · `jmA-MoAL-ck`
-- 2019-12-10 · 46ª Reunião Pública Ordinária ANEEL - 10/12/2019 - Parte 2 · `ORDSLPzjNeY`
-- 2019-12-10 · 46ª Reunião Pública Ordinária ANEEL - 10/12/2019 - Parte 1 · `qKqGPosJCY0`
-- 2019-12-03 · 45ª Reunião Pública Ordinária ANEEL - 03/12/2019 - Parte2 · `WiMA4s5slCE`
-- 2019-12-03 · 45ª Reunião Pública Ordinária ANEEL - 03/12/2019 - Parte 1 · `godabJSHypU`
-- 2019-11-26 · 44ª Reunião Pública Ordinária ANEEL – 26/11/2019 · `wKARWQEqGZI`
-- 2019-11-19 · 43ª Reunião Pública Ordinária ANEEL – 19/11/2019 · `GDF5vMxKqTQ`
-- 2019-11-12 · 42ª Reunião Pública Ordinária ANEEL – 12/11/2019 · `13LiIuTYl6U`
-- 2019-11-12 · 15 anos da Reunião Pública da Diretoria da ANEEL - Parte 2 · `oh2rxcsRFoM`
-- 2019-11-12 · 15 anos da Reunião Pública da Diretoria da ANEEL - Parte 1 · `f9TU2FyudKQ`
-- 2019-11-05 · 41ª Reunião Pública Ordinária ANEEL – 05/11/2019 · `kBKF0M035HE`
-- 2019-10-29 · 40ª Reunião Pública Ordinária ANEEL – 29/10/2019 · `pKeBoCqkenQ`
-- 2019-10-22 · 39ª Reunião Pública Ordinária ANEEL – 22/10/2019 – Parte 2 · `XsXtFmAaCMc`
-- 2019-10-22 · 39ª Reunião Pública Ordinária ANEEL – 22/10/2019 - Parte  1 · `NVd7jhmSIDY`
-- 2019-10-15 · 38ª Reunião Pública Ordinária ANEEL – 15/10/2019 - Parte 2 · `aMg6dLjiytI`
-- 2019-10-08 · 15 anos da Reunião Pública da Diretoria da ANEEL · `cB_HqCNs60E`
-- 2019-10-01 · 36ª Reunião Pública Ordinária ANEEL – 01/10/2019 · `fdjpZtxi_eo`
-- 2019-09-24 · 35ª Reunião Pública Ordinária ANEEL – 24/09/2019 · `fqUGMcBuZiY`
-- 2019-09-17 · 34ª Reunião Pública Ordinária ANEEL – 17/09/2019 · `uIkoS1n88Fg`
-- 2019-09-10 · 33ª Reunião Pública Ordinária ANEEL – 10/09/2019 – Parte 2 · `PllWILzLRKA`
-- 2019-09-10 · 33ª Reunião Pública Ordinária ANEEL – 10/09/2019  - Parte 1 · `wnHUJtJ2fIw`
-- 2019-09-03 · 32ª Reunião Pública Ordinária ANEEL – 03/09/2019 – Parte 1 · `Tw-btZzHOXk`
-- 2019-08-27 · 31ª Reunião Pública Ordinária ANEEL – 27/08/2019 · `iFGsddgqymk`
-- 2019-08-20 · 30ª Reunião Pública Ordinária ANEEL – 20/08/2019 – Parte 2 · `f9-A6r5_NEE`
-- 2019-08-20 · 30ª Reunião Pública Ordinária ANEEL – 20/08/2019 – Parte 1 · `xGASmxSa3bE`
-- 2019-08-13 · 29ª Reunião Pública Ordinária ANEEL – 13/08/2019 – Parte 2 · `Ii2zd26NDwA`
-- 2019-08-13 · 29ª Reunião Pública Ordinária ANEEL – 13/08/2019 – Parte 1 · `EdN4Nm-9iPQ`
-- 2019-08-06 · 28ª Reunião Pública Ordinária ANEEL – 06/08/2019 – Parte 2 · `NvfJjY0cb9c`
-- 2019-08-06 · 28ª Reunião Pública Ordinária ANEEL – 06/08/2019 – Parte 1 · `gm5_lvmqMmo`
-- 2019-07-30 · 27ª Reunião Pública Ordinária ANEEL - 30/07/2019 · `d8JDsICD8B8`
-- 2019-07-23 · 26ª Reunião Pública Ordinária ANEEL - 23/07/2019 · `dePrf-yt_Jw`
-- 2019-07-16 · 25ª Reunião Pública Ordinária ANEEL - 16/07/2019 - Parte 1 · `BgfmKO90xe0`
-- 2019-07-09 · 24ª Reunião Pública Ordinária ANEEL - 09/07/2019 · `0w1HhrvY_hA`
-- 2019-07-02 · 23ª Reunião Pública Ordinária ANEEL - 02/07/2019 · `ahAI5yFD8oM`
-- 2019-06-25 · 22ª Reunião Pública Ordinária ANEEL - 25/06/2019 - Parte 2 · `1jI56rPVCC0`
-- 2019-06-25 · 22ª Reunião Pública Ordinária ANEEL - 25/06/2019 - Parte 1 · `fUhyu6iDKjk`
-- 2019-06-18 · 21ª Reunião Pública Ordinária ANEEL – 18/06/2019 · `WfCoi5LbjxM`
-- 2019-06-11 · 20ª Reunião Pública Ordinária ANEEL – 11/06/2019 Parte 1 · `c3rA0C_b6EY`
-- 2019-06-11 · 20ª Reunião Pública Ordinária ANEEL – 11/06/2019 - Parte 2 · `1jyPmdB2G3M`
-- 2019-06-04 · 19ª Reunião Pública Ordinária ANEEL – 04/06/2019 - Parte 2 · `emGd28OiWk4`
-- 2019-06-04 · 19ª Reunião Pública Ordinária ANEEL – 04/06/2019 - Parte 1 · `65kJfi-By-Y`
-- 2019-05-30 · 4ª Reunião Pública Extraordinária ANEEL – 30/05/2019 · `VGpKpmTTq8I`
-- 2019-05-28 · 18ª Reunião Pública Ordinária ANEEL – 28/05/2019 - Parte 2 · `4VG0s3_PUDk`
-- 2019-05-28 · 18ª Reunião Pública Ordinária ANEEL – 28/05/2019 - Parte 1 · `N9WHDXyv9mg`
-- 2019-05-21 · 17ª Reunião Pública Ordinária ANEEL - 21/05/2019 · `56Dbt6syzvY`
-- 2019-05-14 · 16ª Reunião Pública Ordinária ANEEL – 14/05/2019 - Parte 2 · `YZAJkFb0Hu4`
-- 2019-05-14 · 16ª Reunião Pública Ordinária ANEEL – 14/05/2019 - Parte 1 · `qB-af_VETVg`
-- 2019-05-07 · 15ª Reunião Pública Ordinária ANEEL – 07/05/2019 · `c553Ss7-5t4`
-- 2019-04-30 · 14ª Reunião Pública Ordinária ANEEL - 30/04/2019 · `ULiG_zzjAGg`
-- 2019-04-29 · 3ª Reunião Pública Extraordinária ANEEL - 29/04/2019 - Parte 2 · `y2pAYd9O42k`
-- 2019-04-29 · 3ª Reunião Pública Extraordinária ANEEL - 29/04/2019 - Parte 1 · `kReUmftjtv0`
-- 2019-04-23 · 13ª Reunião Pública Ordinária ANEEL - 23/04/2019 - Parte 2 · `L2Qvm81K9wQ`
-- 2019-04-23 · 13ª Reunião Pública Ordinária ANEEL - 23/04/2019 - Parte 1 · `I93VviS0q0Q`
-- 2019-04-16 · 12ª Reunião Pública Ordinária ANEEL – 16/04/2019 · `9fB6bwD2GhE`
-- 2019-04-09 · 11ª Reunião Pública Ordinária ANEEL – 09/04/2019 - Parte 2 · `4HfTwFuZJYo`
-- 2019-04-09 · 11ª Reunião Pública Ordinária ANEEL – 09/04/2019 - Parte 1 · `cDWHz0EBExY`
-- 2019-04-02 · 2ª Reunião Pública Extraordinária ANEEL – 02/04/2019 · `IkK3nwjWxI8`
-- 2019-04-02 · 10ª Reunião Pública Ordinária ANEEL – 02/04/2019 - Parte 2 · `bzGd8SFA4AQ`
-- 2019-04-02 · 10ª Reunião Pública Ordinária ANEEL – 02/04/2019 - Parte 1 · `LeP2dc8Symg`
-- 2019-03-26 · 9ª Reunião Pública Ordinária ANEEL – 26/03/2019 · `DzNDvahbvzc`
-- 2019-03-20 · 1ª Reunião Pública Extraordinária ANEEL - 20/03/2019 · `sW1w4EeZKFI`
-- 2019-03-19 · 8ª Reunião Pública Ordinária ANEEL – 19/03/2019 - Parte 2 · `tdIscAXZDrY`
-- 2019-03-19 · 8ª Reunião Pública Ordinária ANEEL – 19/03/2019 - Parte 1 · `O0iJi5u__nw`
-- 2019-03-12 · 7ª Reunião Pública Ordinária ANEEL – 12/03/2019 - Parte 2 · `a2DKwPelv4Y`
-- 2019-03-12 · 7ª Reunião Pública Ordinária ANEEL – 12/03/2019 - Parte 1 · `TaiFOPNoRRY`
-- 2019-02-26 · 6ª Reunião Pública Ordinária ANEEL – 26/02/2019 - Parte 2 · `Y4Wj_Uv8Qxg`
-- 2019-02-26 · 6ª Reunião Pública Ordinária ANEEL – 26/02/2019 - Parte 1 · `BqI9aJalpjc`
-- 2019-02-19 · 5ª Reunião Pública Ordinária ANEEL – 19/02/2019 · `yN0XUHRZ3kM`
-- 2019-02-12 · 4ª Reunião Pública Ordinária ANEEL – 12/02/2019 · `OUG1MnCEAOg`
-- 2019-02-05 · 3ª Reunião Pública Ordinária ANEEL – 05/02/2019 · `A18pj2IQ298`
-- 2019-01-29 · 2ª Reunião Pública Ordinária ANEEL – 29/01/2019 · `VBKBdjPSOZs`
-- 2019-01-22 · 1ª Reunião Pública Ordinária ANEEL – 22/01/2019 · `JafgQ15GWG4`
-- 2018-12-21 · 10ª Reunião Pública Extraordinária ANEEL – 21/12/2018 · `L4WmePHDXPU`
-- 2018-12-18 · 47ª Reunião Pública Ordinária ANEEL – 18/12/2018 - Parte 2 · `Hylz5zUK-uE`
-- 2018-12-18 · 47ª Reunião Pública Ordinária ANEEL – 18/12/2018 - Parte 1 · `LjkN-zACDXg`
-- 2018-12-11 · 7ª Reunião Pública Extraordinária ANEEL – 11/12/2018 · `lWSMCORvSmM`
-- 2018-12-11 · 46ª Reunião Pública Ordinária ANEEL – 11/12/2018 - Parte 2 · `-Ig_IpJK5z4`
-- 2018-12-11 · 46ª Reunião Pública Ordinária ANEEL – 11/12/2018 - Parte 1 · `tnSPvVE2nTM`
-- 2018-12-04 · 45ª Reunião Pública Ordinária ANEEL – 04/12/2018 · `nmRE9sHe7Ak`
-- 2018-11-27 · 44ª Reunião Pública Ordinária ANEEL – 27/11/2018 · `ZZ4MJ9WCVdk`
-- 2018-11-20 · 43ª Reunião Pública Ordinária ANEEL – 20/11/2018 · `eL8PPNzpJEY`
-- 2018-11-13 · 42ª Reunião Pública Ordinária ANEEL - 13/11/2018 - Parte 2 · `NRg8JAec03Y`
-- 2018-11-13 · 42ª Reunião Pública Ordinária ANEEL - 13/11/2018 - Parte 1 · `GYJ5tJ0Absk`
-- 2018-11-07 · 6ª Reunião Pública Extraordinária ANEEL – 07/11/2018 · `LQu18hxDfEk`
-- 2018-11-06 · 41ª Reunião Pública Ordinária ANEEL – 06/11/2018 · `Vjx59q9ZUQA`
-- 2018-10-30 · 40ª Reunião Pública Ordinária ANEEL – 30/10/2018 - Parte 2 · `1Rke1z0CLjY`
-- 2018-10-30 · 40ª Reunião Pública Ordinária ANEEL – 30/10/2018 - Parte 1 · `DSW6_hGH0PQ`
-- 2018-10-23 · 39ª Reunião Pública Ordinária ANEEL - 23/10/2018 - Parte 2 · `uXPzJ-Pt8Ew`
-- 2018-10-23 · 39ª Reunião Pública Ordinária ANEEL - 23/10/2018 - Parte 1 · `ELBTnzyQuCY`
-- 2018-10-16 · 38ª Reunião Pública Ordinária ANEEL – 16/10/2018 · `EQ337qQHvfE`
-- 2018-10-09 · Bloco 7 à 37 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `ooHScJJ78a8`
-- 2018-10-02 · Bloco 9 à 25 - 36ª Reunião Pública Ordinária 2018 ANEEL 02/10/2018 · `2Qu9VTlHfVo`
-- 2018-09-25 · Itens 6 a 26 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · `vH-EfZC9dtk`
-- 2018-09-25 · Aprovação da Ata da 34ª Reunião Pública Ordinária - 35ª Reunião Públic · `zrv6oksHLZ4`
-- 2018-09-21 · Informativos · `1t-TSYQnAiY`
-- 2018-09-21 · Aprovação da Pauta da 33ª RPO · `VEvoidXB4gI`
-- 2018-09-18 · Bloco 7 à 34 - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · `ZzegMMlKpvI`
-- 2018-09-11 · Itens 2 a 30 - 33ª Reunião Pública Ordinária ANEEL 11/09/2018 · `4ozODOajzDU`
-- 2018-09-11 · Informes - 33ª Reunião Pública Ordinária ANEEL 11/09/2018 · `Rg98WUd_AKM`
-- 2018-09-11 · Aprovação da Ata da 32ª Reunião Pública Ordinária - Reunião Pública Or · `wa09sgoruVY`
-- 2018-09-05 · OBSERVAÇÕES E APROVAÇÃO DA ATA 31ª RPO · `AQ8GSQasmXQ`
-- 2018-09-04 · BLOCO dos Itens de 8 ao 17 - 32ª Reunião Pública Ordinária ANEEL 04/09 · `HHsJNq5lKUs`
-- 2018-08-28 · Itens 10 a 26 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · `saBiuXIHtBA`
-- 2018-08-28 · Boas vindas e avisos - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · `pGgUdacCG04`
-- 2018-08-21 · Bloco da Pauta Itens de 15 ao 27 - 30ª Reunião Pública Ordinária ANEEL · `I9f2Vm_MRow`
-- 2018-08-13 · Itens 27 a 50 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `6yfWAfHiZH0`
-- 2018-08-13 · Itens 13 a 15 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `6H_bmAk-43c`
-- 2018-08-13 · Agradecimentos - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `MNnQPPTstUE`
-- 2018-08-07 · BLOCO DE PROCESSOS - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `FGd8vvrXkC0`
-- 2018-07-31 · Itens 11 a 16 - 27ª Reunião Pública Ordinária ANEEL 31/07/2018 · `vK7I8dH0W2U`
-- 2018-07-24 · Itens 8 a 20 - 26ª Reunião Pública Ordinária ANEEL 24/07/2018 · `5Ui6ooJVSKs`
-- 2018-07-17 · Itens 11 a 22 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `rvaXxZwNJEU`
-- 2018-07-10 · Itens 7 a 18 - 24ª Reunião Pública Ordinária ANEEL 10/07/2018 · `VS3uVtUo_Ds`
-- 2018-07-03 · Itens 12 a 31 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `mRGH-SclUYI`
-- 2018-06-26 · Itens 19 a 53 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `Og_mBrAXHeE`
-- 2018-06-19 · Bloco 12 a 25 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 · `_AOmPU_vM5g`
-- 2018-06-14 · OBS  ATA 17ª RPO ITEM 27 · `lBZPk5TSCXg`
-- 2018-06-12 · Itens 11 a 21 - 20ª Reunião Pública Ordinária ANEEL 12/06/2018 · `lawmUsSFsCQ`
-- 2018-06-05 · BLOCO - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `3AHiFKIq_aY`
-- 2018-05-22 · Retificação do Item 4 da 16ª Reunião Pública Ordinária ANEEL 22/05/201 · `qOlajpnme4o`
-- 2018-05-22 · Retificação do Item 25 da 16ª Reunião Pública Ordinária ANEEL 22/05/20 · `_ipALgAgO6g`
-- 2018-05-22 · Itens 16 a 41 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `7bZ-dvfjOS8`
-- 2018-05-15 · Blocos dos Itens 18 a 42 com retificação - 16ª Reunião Pública Ordinár · `V6GMRIss2rc`
-- 2018-05-03 · Itens 11 a 20 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `V9L1YxeOris`
-- 2018-05-03 · Aprovação de atas - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `mqOBYnYbmBY`
-- 2018-04-27 · Observação ATA 12ªRPO Item 4 · `znGuOJgJkqU`
-- 2018-04-24 · BLOCO DA PAUTA - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `CizoSshKIqc`
-- 2018-04-17 · Retificação - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `KeMcQS5J09o`
-- 2018-04-17 · Itens 13 a 50 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `6RR6a1-Bn1E`
-- 2018-04-03 · Bloco da Pauta Itens de 07 ao 37 - 10ª Reunião Pública Ordinária ANEEL · `g7vhlDCA3kM`
-- 2018-03-27 · Retificação - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `DQKgAf1EKQ8`
-- 2018-03-27 · Bloco dos Itens de 14 ao 51 - 9ª Reunião Pública Ordinária ANEEL 27/03 · `EbYfFfTDGNc`
-- 2018-03-13 · Bloco de 14 a 31 - 7ª Reunião Pública Ordinária ANEEL 13/03/2018 · `bWR1FGfmJ5w`
-- 2018-03-06 · Bloco dos itens de 11 ao 27 - 6ª Reunião Pública Ordinária ANEEL 06/03 · `0QMP9YS4wxw`
-- 2018-02-27 · Itens 14 a 31 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `fC_o9t1frgU`
-- 2018-02-23 · Bloco da Pauta Itens de 7 ao 47 · `fVdLC_-Jp40`
-- 2018-02-06 · Bloco dos Itens de 12 ao 39 - 3ª Reunião Pública Ordinária ANEEL 06/02 · `RDGQbIYpSeE`
-- 2018-01-30 · Retificação da 1ª Reunião Pública Ordinária ANEEL 30/01/2018 · `8p0y1E_QKBA`
-- 2018-01-30 · Itens 11 a 45 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `96TVQGfRjYY`
-- 2018-01-23 · Itens 11 a 47 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `6-11UmwSnDg`
--  · TESTE DA 48ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2020 · `49Ek8O3lqNE`
--  · 8ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `5QW-g7ZBXaw`
--  · 7 ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `ab6YY2k4dZw`
--  · 6ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `tEBK733Zgrc`
--  · 5ª REUNIÃO PÚBLICA EXTRAORDINÁRIA DA DIRETORIA DE 2020. · `w0VYdizbOs0`
--  · 4ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023 · `195jrNlSJ2c`
--  · 3ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023 · `WJc9Wmg_IoA`
--  · 3ª REUNIÃO PÚBLICA EXTRAORDINÁRIA DA DIRETORIA DE 2023 · `GadM58CgTM8`
--  · 2ª Reunião Pública Extraordinária da Diretoria Colegiada · `G0QvS7K94O8`
--  · 29ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023 · `FkcuPd84kbg`
--  · 28ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023 · `MhsOvSI_Y3w`
--  · 26ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023 · `_FotOKAnuWA`
--  · 25ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023 · `sDGHdxgvIuQ`
--  · 24ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023 · `bW9p0mAUux0`
--  · 23ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023 · `rZEEgSSft64`
--  · 22ª Reunião Pública Ordinária da Diretoria Colegiada · `yFO24uLmsiY`
--  · 21ª Reunião Pública Ordinária da Diretoria Colegiada · `uOYMo8RI4ew`
--  · 21ª REUNIÃO PÚBLICA  ORDINÁRIA DE 2020 · `oOax8XLTcpQ`
--  · 20ª Reunião Pública Ordinária da Diretoria Colegiada · `pNLtOLsQMZ4`
--  · 1ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023 · `KJlGWmH9K60`
--  · 19ª Reunião Pública Ordinária da Diretoria Colegiada · `-kS36Ljgo2Y`
--  · 18ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `zYVcFn2Z9kg`
--  · 17ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `eI37OQMScL0`
--  · 16ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `uVEWJgMmnCc`
--  · 15ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `yMZF04UoHCA`
--  · 14ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `wq3qmJOtnNo`
--  · 13ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `gww3SFDuI9o`
--  · 12ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `zjrOYFHfTD0`
--  · 11ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `Qp_czn7vPxY`
--  · 10ª REUNIÃO PÚBLICA ORDINÁRIA DA DIRETORIA DE 2023. · `SwmVyDLxtiI`
+- 2018-10-09 · Item 5 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `U7Qwfq_CdJ8`
+- 2018-10-09 · Item 4 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `kIY34k7acGw`
+- 2018-10-09 · Item 20 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `ZMn3xbB9Nd4`
+- 2018-10-09 · Item 2 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `0eS_C5Fgjwo`
+- 2018-10-09 · Item 19 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `iYU3id1BLfo`
+- 2018-10-09 · Item 1 - 37ª Reunião Pública Ordinária 2018 ANEEL 09/10/2018 · `h4d1ZvCX4xM`
+- 2018-10-02 · Item 8 - 36ª Reunião Pública Ordinária ANEEL 02/10/2018 · `ZC8rQH1znek`
+- 2018-10-02 · Item 7 - 36ª Reunião Pública Ordinária ANEEL 02/10/2018 · `QCEXkIvKBhs`
+- 2018-10-02 · Item 6 - 36ª Reunião Pública Ordinária ANEEL 02/10/2018 · `TNaNer6RfqI`
+- 2018-10-02 · Item 5 - 36ª Reunião Pública Ordinária 2018 ANEEL 02/10/2018 · `rfm6C0vWkXI`
+- 2018-10-02 · Item 4 - 36ª Reunião Pública Ordinária 2018 ANEEL 02/10/2018 · `aNjP0_JqqGY`
+- 2018-10-02 · Item 3 - 36ª Reunião Pública Ordinária 2018 ANEEL 02/10/2018 · `hqKM5XAYQKI`
+- 2018-10-02 · Item 2 - 36ª Reunião Pública Ordinária 2018 ANEEL 02/10/2018 · `eVTIquIlyrU`
+- 2018-10-02 · Item 1 - 36ª Reunião Pública Ordinária 2018 ANEEL 02/10/2018 · `SBqEpSpJKHA`
+- 2018-09-25 · Item 7 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · `DknLnQZ0_uU`
+- 2018-09-25 · Item 5 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · `_VyQgEAf_PY`
+- 2018-09-25 · Item 3 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · `IZsFe2OE3kk`
+- 2018-09-25 · Item 2 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · `OQ9kySmB_gk`
+- 2018-09-25 · Item 13 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · `hYTCJRvnMC8`
+- 2018-09-25 · Item 11 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · `ylR5QYLDq94`
+- 2018-09-25 · Item 1 - 35ª Reunião Pública Ordinária ANEEL 25/09/2018 · `MU004Hxabbc`
+- 2018-09-18 · Item 6  - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · `nTX08IhBhyI`
+- 2018-09-18 · Item 4  - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · `EhQq7JoEbMY`
+- 2018-09-18 · Item 3  - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · `qE70U4PSWww`
+- 2018-09-18 · Item 2  - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · `ijFVnH_gjSc`
+- 2018-09-18 · Item 1 - 34ª Reunião Pública Ordinária ANEEL 18/09/2018 · `qIJEn3pIaU8`
+- 2018-09-11 · Item 1 - 33ª Reunião Pública Ordinária ANEEL 11/09/2018 · `EBt036bFPtE`
+- 2018-09-04 · Item 6 - 32ª Reunião Pública Ordinária ANEEL 04/09/2018 · `WwooKXv-WY4`
+- 2018-09-04 · Item 4 - 32ª Reunião Pública Ordinária ANEEL 04/09/2018 · `PK2SCjVYjko`
+- 2018-09-04 · Item 3 - 32ª Reunião Pública Ordinária ANEEL 04/09/2018 · `o10CtgedXAY`
+- 2018-09-04 · Item 2 - 32ª Reunião Pública Ordinária ANEEL 04/09/2018 · `hi1PId665ws`
+- 2018-09-04 · Item 1 - 32ª Reunião Pública Ordinária ANEEL 04/09/2018 · `83LbRLWVBEU`
+- 2018-08-28 · Item 9 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · `5RZSiH_eg9o`
+- 2018-08-28 · Item 8 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · `F0PEXVr2dD8`
+- 2018-08-28 · Item 7 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · `0McnGMlhN18`
+- 2018-08-28 · Item 6 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · `nejIcR1lklM`
+- 2018-08-28 · Item 5 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · `Jtwr1UovKGg`
+- 2018-08-28 · Item 4 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · `Zd9xYD9sEAg`
+- 2018-08-28 · Item 3 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · `zT8jMSDr4YU`
+- 2018-08-28 · Item 2 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 · `fN0zKpYngds`
+- 2018-08-28 · Item 1 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 (Parte 2) · `X3ZhyLAov-I`
+- 2018-08-28 · Item 1 - 31ª Reunião Pública Ordinária ANEEL 28/08/2018 (Parte 1) · `mZz86AAZcsE`
+- 2018-08-21 · Item 9 - 30ª Reunião Pública Ordinária ANEEL 21/08/2018 · `1FZN8BtdH0U`
+- 2018-08-21 · Item 8 - 30ª Reunião Pública Ordinária ANEEL 21/08/2018 · `cY2E76XZsJc`
+- 2018-08-21 · Item 5 - 30ª Reunião Pública Ordinária ANEEL 21/08/2018 · `cdrlzdcaOtg`
+- 2018-08-21 · Item 4 - 30ª Reunião Pública Ordinária ANEEL 21/08/2018 · `eLnEE_4SH7k`
+- 2018-08-21 · Item 3  - 30ª Reunião Pública Ordinária ANEEL 21/08/2018 · `Mt9x3gB42FE`
+- 2018-08-21 · Item 2 - 30ª Reunião Pública Ordinária ANEEL 21/08/2018 · `FETdtuyVq9o`
+- 2018-08-21 · Item 14 - 30ª Reunião Pública Ordinária ANEEL 21/08/2018 · `B9BZxH76DBI`
+- 2018-08-21 · Item 13 - 30ª Reunião Pública Ordinária ANEEL 21/08/2018 · `lax26npdqU8`
+- 2018-08-21 · Item 11- 30ª Reunião Pública Ordinária ANEEL 21/08/2018 · `sMwt7PMamAQ`
+- 2018-08-21 · Item 10 - 30ª Reunião Pública Ordinária ANEEL 21/08/2018 · `Y4urUkrDNiw`
+- 2018-08-21 · Item 1 - 30ª Reunião Pública Ordinária ANEEL 21/08/2018 · `kf3xY3mXgiE`
+- 2018-08-13 · Item 8 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `02jCw5nhIm8`
+- 2018-08-13 · Item 7 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `EzGoYdDo6iQ`
+- 2018-08-13 · Item 5 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `XowMJHmpyxg`
+- 2018-08-13 · Item 4 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `DzCkPW2Xi24`
+- 2018-08-13 · Item 3 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `7o8fAOYTsy8`
+- 2018-08-13 · Item 26 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `VP1JeCBj4rc`
+- 2018-08-13 · Item 25 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `x0TG9y0lLD0`
+- 2018-08-13 · Item 24 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `_DUGgqc9ZfU`
+- 2018-08-13 · Item 23 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `m9_glI_RBhk`
+- 2018-08-13 · Item 22 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `DqPRivixeko`
+- 2018-08-13 · Item 21 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `ule5Aucdgt8`
+- 2018-08-13 · Item 2 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 (Retificação) · `uos0Xlzof9s`
+- 2018-08-13 · Item 2 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `XvWfgaqQWTw`
+- 2018-08-13 · Item 18 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `-RyLE3Obge8`
+- 2018-08-13 · Item 12 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `HfbGRZK9BZc`
+- 2018-08-13 · Item 11 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `hPoGuWtwPRY`
+- 2018-08-13 · Item 1 - 29ª Reunião Pública Ordinária ANEEL 13/08/2018 · `xwTq8Bs3TJg`
+- 2018-08-07 · Item 8 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `SgDENqnh0Y0`
+- 2018-08-07 · Item 6 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `WzVr0qvokzY`
+- 2018-08-07 · Item 5 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `-LClTeTMGrg`
+- 2018-08-07 · Item 4 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `N4kbnYVrAVw`
+- 2018-08-07 · Item 32 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `SsqP_wUr2Do`
+- 2018-08-07 · Item 31 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `hnDPFFEBE-o`
+- 2018-08-07 · Item 3 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `esgIswgjHcY`
+- 2018-08-07 · Item 2  - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `kw4eWMvdPP8`
+- 2018-08-07 · Item 17 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `yXj1FdbO1HQ`
+- 2018-08-07 · Item 15 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `_Ts8836p-Jg`
+- 2018-08-07 · Item 12 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `M7Mrub4rwUM`
+- 2018-08-07 · Item 11 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `B0mkHWNSzrc`
+- 2018-08-07 · Item 1 - 28ª Reunião Pública Ordinária ANEEL 07/08/2018 · `BTnFCJRriOg`
+- 2018-07-31 · Item 7 - 27ª Reunião Pública Ordinária ANEEL 31/07/2018 · `Bw5oTUfir6U`
+- 2018-07-31 · Item 6 - 27ª Reunião Pública Ordinária ANEEL 31/07/2018 · `MbPQVRUQXLQ`
+- 2018-07-31 · Item 5 - 27ª Reunião Pública Ordinária ANEEL 31/07/2018 · `qA4jAxUN5hQ`
+- 2018-07-31 · Item 4 - 27ª Reunião Pública Ordinária ANEEL 31/07/2018 · `NzZdfFKD1eY`
+- 2018-07-31 · Item 3 - 27ª Reunião Pública Ordinária ANEEL 31/07/2018 · `t-0eWF8D1lA`
+- 2018-07-31 · Item 2 - 27ª Reunião Pública Ordinária ANEEL 31/07/2018 · `wOsK2H9nJ6o`
+- 2018-07-31 · Item 11 - 27ª Reunião Pública Ordinária ANEEL 31/07/2018 · `2EKiwWhAq50`
+- 2018-07-31 · Item 1 - 27ª Reunião Pública Ordinária ANEEL 31/07/2018 · `z3VVVnubrAM`
+- 2018-07-24 · Item 7 - 26ª Reunião Pública Ordinária ANEEL 24/07/2018 · `bCJ0wJVZr7Y`
+- 2018-07-24 · Item 6 - 26ª Reunião Pública Ordinária ANEEL 24/07/2018 · `GrBpJM-kTMw`
+- 2018-07-24 · Item 5 - 26ª Reunião Pública Ordinária ANEEL 24/07/2018 · `qNhuv0t0cbs`
+- 2018-07-24 · Item 4 - 26ª Reunião Pública Ordinária ANEEL 24/07/2018 · `5sPmpTzoV3Q`
+- 2018-07-24 · Item 3 - 26ª Reunião Pública Ordinária ANEEL 24/07/2018 · `hc4oaQDgdPM`
+- 2018-07-24 · Item 2 - 26ª Reunião Pública Ordinária ANEEL 24/07/2018 · `lhsD2ILegPE`
+- 2018-07-24 · Item 10 - 26ª Reunião Pública Ordinária ANEEL 24/07/2018 · `-ArLO8EAxVY`
+- 2018-07-24 · Item 1 - 26ª Reunião Pública Ordinária ANEEL 24/07/2018 · `0Q76Gkpptbw`
+- 2018-07-17 · Item 9 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `je0DcGw4VVQ`
+- 2018-07-17 · Item 8 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `DSJ9429EBeM`
+- 2018-07-17 · Item 6 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `i_GlbPXXkoo`
+- 2018-07-17 · Item 5 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `w8gRf-4_8Ao`
+- 2018-07-17 · Item 4 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `QNLyDyUU7c8`
+- 2018-07-17 · Item 3 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `cz01RePZH2Q`
+- 2018-07-17 · Item 2 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `SOXdRc9sqi8`
+- 2018-07-17 · Item 16 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `UyZpXXzcBQQ`
+- 2018-07-17 · Item 10 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `LxDDi0WgkOg`
+- 2018-07-17 · Item 1 - 25ª Reunião Pública Ordinária ANEEL 17/07/2018 · `ztV8nmxw4cA`
+- 2018-07-10 · Item 6 - 24ª Reunião Pública Ordinária ANEEL 10/07/2018 · `lfGyW0qar8A`
+- 2018-07-10 · Item 5 - 24ª Reunião Pública Ordinária ANEEL 10/07/2018 · `ifT6QtyRN9E`
+- 2018-07-10 · Item 4 - 24ª Reunião Pública Ordinária ANEEL 10/07/2018 · `toxKfNUGtUg`
+- 2018-07-10 · Item 3 - 24ª Reunião Pública Ordinária ANEEL 10/07/2018 · `QFFudTG0HUc`
+- 2018-07-10 · Item 2 - 24ª Reunião Pública Ordinária ANEEL 10/07/2018 · `FWtAXsFoSBM`
+- 2018-07-10 · Item 1 - 24ª Reunião Pública Ordinária ANEEL 10/07/2018 · `fviY2rZzEws`
+- 2018-07-03 · Item 9 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `cgbmoNc7XY4`
+- 2018-07-03 · Item 7 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `hrBJn9Tpcwg`
+- 2018-07-03 · Item 6 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `GKN5UdZHcko`
+- 2018-07-03 · Item 5  - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `CsgFpjCM_j0`
+- 2018-07-03 · Item 4 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `bvJxQldLs9s`
+- 2018-07-03 · Item 3 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `hz1Xj2vs2-Y`
+- 2018-07-03 · Item 2 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `Gupsv4zeKz8`
+- 2018-07-03 · Item 11 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `sYuhudvf0XE`
+- 2018-07-03 · Item 10 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `yiyStRLbLCs`
+- 2018-07-03 · Item 1 - 23ª Reunião Pública Ordinária ANEEL 03/07/2018 · `Gh8O4VVxfaA`
+- 2018-06-26 · Item 9 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `jgUgIJItp_Q`
+- 2018-06-26 · Item 7 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `WuMZNxrMOnc`
+- 2018-06-26 · Item 6 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `8EMlI_ImAe4`
+- 2018-06-26 · Item 5 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `NcLaGSRWZUE`
+- 2018-06-26 · Item 4 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `yhcI1QTkAIM`
+- 2018-06-26 · Item 3 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `nKyq86tsk5k`
+- 2018-06-26 · Item 18 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `T4Wn1yIFfb8`
+- 2018-06-26 · Item 16 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `X2USISUB9Gc`
+- 2018-06-26 · Item 14 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `EPuziAD4_nA`
+- 2018-06-26 · Item 13 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `6gU-J-Erz0M`
+- 2018-06-26 · Item 12 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `aW7YNGEOs4U`
+- 2018-06-26 · Item 11 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `ZueQylZgnQk`
+- 2018-06-26 · Item 10 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `ZOnG9E6HmPM`
+- 2018-06-26 · Item 1 - 5ª Reunião Pública Extraordinária ANEEL 26/06/2018 · `c0rW1jVYqiY`
+- 2018-06-26 · Item 1 - 22ª Reunião Pública Ordinária ANEEL 26/06/2018 · `IOuwGclc81U`
+- 2018-06-19 · Item 9 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 · `SUqS5aqmoik`
+- 2018-06-19 · Item 8 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 · `eLeWWxXqWbg`
+- 2018-06-19 · Item 7 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 · `gVlEu3qi_HM`
+- 2018-06-19 · Item 6 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 · `hBSgTza-Gj8`
+- 2018-06-19 · Item 5 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 - Parte I · `1vxZoekdg6U`
+- 2018-06-19 · Item 5  - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 - Parte II · `9ZbjpABhYiQ`
+- 2018-06-19 · Item 4 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 · `6JCj6PcQfok`
+- 2018-06-19 · Item 3 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 · `AjJNQ3Etw3U`
+- 2018-06-19 · Item 2 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 · `6TzaZTadpPY`
+- 2018-06-19 · Item 11 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 - Parte II · `fQzrhSQmMos`
+- 2018-06-19 · Item 11 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 - Parte I · `apz4dmHBepM`
+- 2018-06-19 · Item 10 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 · `WG_pKbwacog`
+- 2018-06-19 · Item 1 - 21ª Reunião Pública Ordinária ANEEL 19/06/2018 · `J0bIe5QVulc`
+- 2018-06-12 · Item 9 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `KQlDc2YCHnA`
+- 2018-06-12 · Item 8 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `Fw9R_Qilm7w`
+- 2018-06-12 · Item 7 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `5zWcmAvQwc0`
+- 2018-06-12 · Item 6 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `qrNgl1EfOx0`
+- 2018-06-12 · Item 5 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `-ixg9NAJfM4`
+- 2018-06-12 · Item 4 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `UFtBEE8qxcM`
+- 2018-06-12 · Item 3 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `Lqi3W2SqddI`
+- 2018-06-12 · Item 2 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `-h7RiD2Reas`
+- 2018-06-12 · Item 17 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `CgcePZeccDE`
+- 2018-06-12 · Item 10 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `FJM1NAZ_SqE`
+- 2018-06-12 · Item 1 - 20ª Reunião Pública Ordinária ANEEL12/06/2018 · `NmtlsFNizDo`
+- 2018-06-05 · Item 8 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `d0lav_iCl1I`
+- 2018-06-05 · Item 7 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `bXgQxGDagAQ`
+- 2018-06-05 · Item 6 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `voiItbdTvOU`
+- 2018-06-05 · Item 5  - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `AYmODsy0cqo`
+- 2018-06-05 · Item 4 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `tpUdeR9dL7g`
+- 2018-06-05 · Item 2 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `T_5llwWMU34`
+- 2018-06-05 · Item 12 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `wQIq1ISWcBs`
+- 2018-06-05 · Item 1 - 19ª Reunião Pública Ordinária ANEEL 05/06/2018 · `ApY-8iBODgw`
+- 2018-05-22 · Item 9 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `SH2zsT4odp0`
+- 2018-05-22 · Item 8 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `xPop4e-IrN8`
+- 2018-05-22 · Item 7 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `0wZ2onUtYsk`
+- 2018-05-22 · Item 6 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `6ntOPAxqVuk`
+- 2018-05-22 · Item 5 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `hxDVMSUkPa8`
+- 2018-05-22 · Item 4 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `ij54RWZaa3s`
+- 2018-05-22 · Item 3 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `av-I4oRBFUE`
+- 2018-05-22 · Item 2 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `F8lZWsljC_w`
+- 2018-05-22 · Item 15 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `NhkWBxeXOvI`
+- 2018-05-22 · Item 12 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `62SIYWJjCp8`
+- 2018-05-22 · Item 11 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `w_rdu79fJlU`
+- 2018-05-22 · Item 10 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `gWJePwkkUQ4`
+- 2018-05-22 · Item 1 - 17ª Reunião Pública Ordinária ANEEL 22/05/2018 · `pPbrJB3nxGs`
+- 2018-05-15 · Item 9 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `prpOmNEx_30`
+- 2018-05-15 · Item 8 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `iWBQ_NzPGZQ`
+- 2018-05-15 · Item 7 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `ZH2Y96NrW2E`
+- 2018-05-15 · Item 6 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `-442gqCMUI8`
+- 2018-05-15 · Item 5 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `I35lXZRJkhw`
+- 2018-05-15 · Item 4 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `9rfBkrpkSnY`
+- 2018-05-15 · Item 3 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `0iNpke3b4Aw`
+- 2018-05-15 · Item 20 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `rY2QuN23i3I`
+- 2018-05-15 · Item 2 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `JGJqtKRQHg4`
+- 2018-05-15 · Item 17 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `7FNtnNVD6Vk`
+- 2018-05-15 · Item 15 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `9JeAYDhmKuI`
+- 2018-05-15 · Item 1 - 16ª Reunião Pública Ordinária ANEEL 15/05/2018 · `XVSZlI8kJko`
+- 2018-05-03 · Item 9 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `MhpiTdkiuqY`
+- 2018-05-03 · Item 8 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `P70hG4netts`
+- 2018-05-03 · Item 7 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `PL8nXO4i1KA`
+- 2018-05-03 · Item 6 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `afvaVDNwHgI`
+- 2018-05-03 · Item 5 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `L3uZd6cxTY8`
+- 2018-05-03 · Item 4 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `d9NYS5Qe_mA`
+- 2018-05-03 · Item 3 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `9rJgZ0UtnIQ`
+- 2018-05-03 · Item 2 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `2yv28zgSSYY`
+- 2018-05-03 · Item 11 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `vhjjisSolkQ`
+- 2018-05-03 · Item 10 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 · `6MlmXukriZo`
+- 2018-05-03 · Item 1 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 (Parte 2) · `sDuCuAyBnXA`
+- 2018-05-03 · Item 1 - 14ª Reunião Pública Ordinária ANEEL 03/05/2018 (Parte 1) · `7zhHdER16DM`
+- 2018-04-24 · Item 9  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `DDelXSY0f8k`
+- 2018-04-24 · Item 8 - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `hFpD5D_yRBs`
+- 2018-04-24 · Item 6  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `_ltooHsAFQo`
+- 2018-04-24 · Item 5  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `bsI_nUJG2N0`
+- 2018-04-24 · Item 4  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `WrtzvKwFnHc`
+- 2018-04-24 · Item 3  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `SeVCx6VRMQ8`
+- 2018-04-24 · Item 2 - 3ª Reunião Pública Extraordinária ANEEL 24/04/2018 · `sdolJppZ2U8`
+- 2018-04-24 · Item 2  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `itWOoMNcjug`
+- 2018-04-24 · Item 18  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `k1J6mUkml4A`
+- 2018-04-24 · Item 17  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `zunLBoPaxTU`
+- 2018-04-24 · Item 12  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `r_JbMMM9aDg`
+- 2018-04-24 · Item 11 - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `zAHUxkfiUg0`
+- 2018-04-24 · Item 10  - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `mMzicV3m7rc`
+- 2018-04-24 · Item 1 - 3ª Reunião Pública Extraordinária ANEEL 24/04/2018 · `7y_Pxw-ACmA`
+- 2018-04-24 · Item 1 - 13ª Reunião Pública Ordinária ANEEL 24/04/2018 · `VsM_8PVYc10`
+- 2018-04-17 · Item 9 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `bDcc2xymTWU`
+- 2018-04-17 · Item 8 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `uHrZTxDDTa4`
+- 2018-04-17 · Item 7 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `kcGVM5An-Ok`
+- 2018-04-17 · Item 6 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `QRCEX4y5KfM`
+- 2018-04-17 · Item 5 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `vuMxvOvtM30`
+- 2018-04-17 · Item 4 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 (Parte 2) · `px6136E7z7Q`
+- 2018-04-17 · Item 4 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 (Parte 1) · `Pf93ekt3UAY`
+- 2018-04-17 · Item 3 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `nCjsCDuOx5E`
+- 2018-04-17 · Item 2 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `bwgdFZBEb34`
+- 2018-04-17 · Item 14 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `ZJk_4bh1xMc`
+- 2018-04-17 · Item 12 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `27ZH3cUJsn4`
+- 2018-04-17 · Item 11 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 (Relatório) · `4F326J4m5hk`
+- 2018-04-17 · Item 11 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 (Chamada) · `Hn7xbo1R598`
+- 2018-04-17 · Item 10 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `Yd6MKpPCZvE`
+- 2018-04-17 · Item 1 - 12ª Reunião Pública Ordinária ANEEL 17/04/2018 · `45FWqalddks`
+- 2018-04-03 · Item 6 - 10ª Reunião Pública Ordinária ANEEL 03/04/2018 · `UmY297NDYwk`
+- 2018-04-03 · Item 5 - 10ª Reunião Pública Ordinária ANEEL 03/04/2018 · `m5TXkR2LsYI`
+- 2018-04-03 · Item 4 - 10ª Reunião Pública Ordinária ANEEL 03/04/2018 · `cBX_JQdC1_8`
+- 2018-04-03 · Item 3 - 10ª Reunião Pública Ordinária ANEEL 03/04/2018 · `ZSkSMEjiw1o`
+- 2018-04-03 · Item 2 - 10ª Reunião Pública Ordinária ANEEL 03/04/2018 · `xrJriyjzxGc`
+- 2018-04-03 · Item 18 - 10ª Reunião Pública Ordinária ANEEL 03/04/2018 · `olMuQ-zuJrc`
+- 2018-04-03 · Item 1 - 10ª Reunião Pública Ordinária ANEEL 03/04/2018 · `ES9z5dhICso`
+- 2018-03-27 · Item 9 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `zFfLTSYvH34`
+- 2018-03-27 · Item 8 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `rU-TewfLN2o`
+- 2018-03-27 · Item 7 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `UrVT08s4w70`
+- 2018-03-27 · Item 5  - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `aexrF8WxnGU`
+- 2018-03-27 · Item 4 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `Jsz0rgRZNAA`
+- 2018-03-27 · Item 3 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `lEJMuV32PcI`
+- 2018-03-27 · Item 20 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `GFOv1RVLTys`
+- 2018-03-27 · Item 2 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `I7kPMRmnFr4`
+- 2018-03-27 · Item 13 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `MhdWwQbg2PA`
+- 2018-03-27 · Item 12 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `6ZcpNmJSkS8`
+- 2018-03-27 · Item 11 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `V5qPljBVCKE`
+- 2018-03-27 · Item 10 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `BSXur_OalII`
+- 2018-03-27 · Item 1 - 9ª Reunião Pública Ordinária ANEEL 27/03/2018 · `lglcSQnSwQw`
+- 2018-03-13 · Item 9 - 7ª Reunião Pública Ordinária ANEEL 13/03/2018 · `vI6Eub1JYew`
+- 2018-03-13 · Item 8 - 7ª Reunião Pública Ordinária ANEEL 13/03/2018 · `NCwe8L3hsqc`
+- 2018-03-13 · Item 7 - 7ª Reunião Pública Ordinária ANEEL 13/03/2018 · `roKK95d2MT0`
+- 2018-03-13 · Item 5 - 7ª Reunião Pública Ordinária ANEEL 13/03/2018 · `2p6UY6xad1Q`
+- 2018-03-13 · Item 4 - 7ª Reunião Pública Ordinária ANEEL 13/03/2018 · `U_GQcAgr9aM`
+- 2018-03-13 · Item 2 - 7ª Reunião Pública Ordinária ANEEL 13/03/2018 · `Odf2RVDdZmo`
+- 2018-03-13 · Item 13 - 7ª Reunião Pública Ordinária ANEEL 13/03/2018 · `iCKH0vtyvFw`
+- 2018-03-13 · Item 12 - 7ª Reunião Pública Ordinária ANEEL 13/03/2018 · `YRXiu-13C9E`
+- 2018-03-13 · Item 10 - 7ª Reunião Pública Ordinária ANEEL 13/03/2018 · `2PhVUE06uNg`
+- 2018-03-13 · Item 1 - 7ª Reunião Pública Ordinária ANEEL 13/03/2018 · `bSJzWRHgQoU`
+- 2018-03-06 · Item 8 - 6ª Reunião Pública Ordinária ANEEL 06/03/2018 · `vZgMUAiBCks`
+- 2018-03-06 · Item 7 - 6ª Reunião Pública Ordinária ANEEL 06/03/2018 · `cItfD3aeV0I`
+- 2018-03-06 · Item 5 - 6ª Reunião Pública Ordinária ANEEL 06/03/2018 · `2NtkPC1GLiE`
+- 2018-03-06 · Item 4 - 6ª Reunião Pública Ordinária ANEEL 06/03/2018 · `IdSB_JN4Z5k`
+- 2018-03-06 · Item 3 - 6ª Reunião Pública Ordinária ANEEL 06/03/2018 · `zH8vgBb54RQ`
+- 2018-03-06 · Item 2 - 6ª Reunião Pública Ordinária ANEEL 06/03/2018 · `b7ECoLnh3v4`
+- 2018-03-06 · Item 1 - 6ª Reunião Pública Ordinária ANEEL 06/03/2018 · `wiEZ1o5kTpc`
+- 2018-02-27 · Item 9 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `ST7R_GZcvYU`
+- 2018-02-27 · Item 8 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `hpqEJXhShHk`
+- 2018-02-27 · Item 7 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `A-zXr_QjItY`
+- 2018-02-27 · Item 6 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 (Parte 2) · `ZFpW_6stQvQ`
+- 2018-02-27 · Item 6 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 (Parte 1) · `-QTtaSJ9gw8`
+- 2018-02-27 · Item 4 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `A_keMthCj64`
+- 2018-02-27 · Item 3 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `NHNHGamo0L0`
+- 2018-02-27 · Item 2 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `luC7oz31lOQ`
+- 2018-02-27 · Item 15 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `O0ct6wyQAFk`
+- 2018-02-27 · Item 14 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `Phi1TAikW6E`
+- 2018-02-27 · Item 12 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `aYXHUaS-wgA`
+- 2018-02-27 · Item 11 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `ldtvYCSrBb4`
+- 2018-02-27 · Item 10 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `1zZHsltyaV8`
+- 2018-02-27 · Item 1 - 5ª Reunião Pública Ordinária ANEEL 27/02/2018 · `_jsbJY-xcws`
+- 2018-02-06 · Item 9 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `L5mCSq62vBY`
+- 2018-02-06 · Item 8 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `HkyWE9thqNQ`
+- 2018-02-06 · Item 7 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `3e067o27JiU`
+- 2018-02-06 · Item 6 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `CZvXerR6Dh8`
+- 2018-02-06 · Item 5 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `X-DulhEfcoM`
+- 2018-02-06 · Item 4 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `xPtnuo3JhUo`
+- 2018-02-06 · Item 39 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `wOjFflhc8uE`
+- 2018-02-06 · Item 3 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `GYMtNX_iN3g`
+- 2018-02-06 · Item 20 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `toi5TSBW-F0`
+- 2018-02-06 · Item 2 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `UWVbOFStjTM`
+- 2018-02-06 · Item 11 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `6A6fEmqJviY`
+- 2018-02-06 · Item 10 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `arM-3aP89lk`
+- 2018-02-06 · Item 1 - 3ª Reunião Pública Ordinária ANEEL 06/02/2018 · `n_cfgztYHfs`
+- 2018-01-30 · Item 9 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `8opZzrWIJR0`
+- 2018-01-30 · Item 8 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `Rifv-pKsv28`
+- 2018-01-30 · Item 7 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `W0BVz00TsnA`
+- 2018-01-30 · Item 6 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `vRQYfFezFb0`
+- 2018-01-30 · Item 5 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `xoUlx86PW1k`
+- 2018-01-30 · Item 4 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `PBhDEBLVn_s`
+- 2018-01-30 · Item 3 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `6v_KaBkATso`
+- 2018-01-30 · Item 2 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `yhxFOSMah1E`
+- 2018-01-30 · Item 10 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `GWhONnNart8`
+- 2018-01-30 · Item 1 - 2ª Reunião Pública Ordinária ANEEL 30/01/2018 · `xnC85illGYg`
+- 2018-01-23 · Item 9 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 (Parte II) · `grdMq33sNOg`
+- 2018-01-23 · Item 9 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 (Parte I) · `GgX7JouDxOo`
+- 2018-01-23 · Item 8 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `1vhRNEe0s88`
+- 2018-01-23 · Item 7 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `b4VK7cb7nig`
+- 2018-01-23 · Item 6 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `F7jUBixwrII`
+- 2018-01-23 · Item 5 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `Jd8Aq4ywHi8`
+- 2018-01-23 · Item 4 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `CkgyFMB6BlI`
+- 2018-01-23 · Item 3 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `wPSDTPGcsiY`
+- 2018-01-23 · Item 2 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `JO0Bf2l6bPQ`
+- 2018-01-23 · Item 10 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `-pl6KeTHFVM`
+- 2018-01-23 · Item 1 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `lE5eotTSGMg`
 
-Vídeos sem legenda registrados: 48 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 50 (ver `data/sem_legenda.jsonl`).

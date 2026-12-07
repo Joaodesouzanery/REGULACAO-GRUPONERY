@@ -10,6 +10,7 @@
  "posse": null,
  "inicio": null,
  "fim": "2021-07",
+ "fim_tipo": "aproximado (só mês/ano conhecido)",
  "fim_legal": null,
  "confianca": "baixa",
  "confirmado": "parcial",
@@ -21,3 +22,5 @@
  "fonte": "pesquisa web 09/11/2026 (Senado/SGM, gov.br/antaq, DOU, atas ANTAQ, Agência iNFRA via busca)",
  "verificar": "período exato e ato de convocação (DOU)"
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

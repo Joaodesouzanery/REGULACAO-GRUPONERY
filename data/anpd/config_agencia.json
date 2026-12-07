@@ -4,10 +4,27 @@
  "canal": "@anpdgov",
  "playlists": [],
  "atas_url": "",
- "diretores": [],
- "alias": {},
- "rx_nomes": "",
+ "diretores": [
+  "Waldemar Ortunho",
+  "Miriam Wimmer",
+  "Iagê Miola",
+  "Lorena Coutinho",
+  "Arthur Sabbat",
+  "Joacil Rael",
+  "Nairane Rabelo"
+ ],
+ "alias": {
+  "Waldemar Ortunho": "Ortunho|Waldemar\\b.{0,30}Ortunho|Waldemar Gon[çc]alves",
+  "Miriam Wimmer": "Wimmer|Miriam\\b.{0,30}Wimmer",
+  "Iagê Miola": "\\bMiola\\b|Iag[êe]\\b.{0,30}Miola|Iag[êe] Zendron",
+  "Lorena Coutinho": "Coutinho|Lorena\\b.{0,30}Coutinho|Lorena Giuberti",
+  "Arthur Sabbat": "Sabbat|Arthur\\b.{0,30}Sabbat",
+  "Joacil Rael": "\\bRael\\b|Joacil\\b.{0,30}Rael|Joacil Bas[ií]lio",
+  "Nairane Rabelo": "\\bRabelo\\b|Nairane\\b.{0,30}Rabelo|Nairane"
+ },
+ "rx_nomes": "waldemar|ortunho|miriam|wimmer|iag[êe]|miola|lorena|coutinho|arthur|sabbat|joacil|rael|nairane|rabelo",
  "temas": [],
- "_preencher": "diretores/alias/rx_nomes via pesquisador-mandatos; temas do setor (ver exemplos em data/antaq e data/anm)",
- "excluir_titulo": "resumo"
+ "_preencher": "temas do setor (ver exemplos em data/antaq e data/anm); diretores/alias/rx_nomes preenchidos em 04/12/2026",
+ "excluir_titulo": "resumo",
+ "fonte_diretores": "data/anpd/mandatos.json (pesquisa 04/12/2026; textos do DOU em data/auditoria_mandatos/dou; tabela IRIS 10/11/2026 em data/mandatos_agencias.json)"
 }

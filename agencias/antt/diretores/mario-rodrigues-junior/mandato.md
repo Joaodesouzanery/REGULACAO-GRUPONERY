@@ -19,3 +19,5 @@
  ],
  "obs_pesquisa": "Reconduzido em 2016 (MSF 68/2016), mandato até 18/02/2020."
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

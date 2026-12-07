@@ -21,5 +21,10 @@
  ],
  "obs_pesquisa": "Uma das 2 cadeiras novas (diretoria passou de 3 para 5, Decreto 11.284/2022). Mandato de 4 anos (transição Lei 13.848/2019). Termina em 13/12/2026: vacância iminente.",
  "fonte": "pesquisa web 09/11/2026 (Senado/SGM, gov.br/antaq, DOU, atas ANTAQ, Agência iNFRA via busca)",
- "verificar": "sucessor"
+ "verificar": "sucessor",
+ "ato_dou": "Nomeação: Decretos de 13 de dezembro de 2022 (DOU)",
+ "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-13-de-dezembro-de-2022-450251524",
+ "dou_conferido": "2026-11-29"
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

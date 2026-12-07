@@ -1,27 +1,26 @@
 # Mandato — Alexandre Porto
 
 {
- "diretor": "Alex Azevedo",
- "cargo": "Diretor",
+ "diretor": "Alexandre Porto",
+ "cargo": "Diretor-Geral interino (2021) e diretor",
  "situacao": "titular",
- "nomeacao_dou": "2025-08-29",
- "senado": "2025-08-20",
- "inicio": "2025-09-01",
- "fim": "2030-09-01",
- "inicio_tipo": "estimado: posse ≈ 01/09/2025 (95ª Ext., 02/09/2025: segundo dia no cargo); nomeado em 29/08/2025 (MSF 38/2025)",
- "fim_tipo": "estimado: início + 5 anos",
- "fonte": "Agência iNFRA; transcrição da 95ª Ext.",
- "confianca": "media",
- "verificar": "posse (≈ 01/09/2025) e término (≈ 2030)",
- "confirmado": "parcial",
- "fonte_url": "https://www12.senado.leg.br/noticias/materias/2025/08/20/ci-aprova-novos-diretores-para-a-antt-e-cobra-modernizacao-da-agencia",
- "nome_completo": "Alex Antonio de Azevedo Cruz",
- "fim_legal": null,
- "fim_legal_tipo": "não confirmado",
+ "inicio": "2021-02-18",
+ "fim": "2025-02-18",
+ "fonte": "Agência iNFRA: Alexandre Porto Mendes de Souza, DG interino em 2021 e nomeado diretor com mandato até 18/02/2025 (vaga de Elisabeth Braga)",
+ "confianca": "baixa",
+ "verificar": "DOU; não aparece nas reuniões de 2023 em diante",
+ "confirmado": "nao",
+ "nome_completo": "Alexandre Porto Mendes de Souza",
+ "senado": "2021-07-08",
+ "nomeacao_dou": "2021-07-20",
+ "fim_legal": "2025-02-18",
+ "fim_legal_tipo": "saída antes do fim legal",
  "fontes_pesquisa_2026_11": [
-  "https://agenciainfra.com/blog/alex-antonio-de-azevedo-cruz-e-indicado-para-diretoria-da-antt-em-substituicao-a-luciano-lourenco/",
-  "https://www12.senado.leg.br/noticias/materias/2025/08/20/ci-aprova-novos-diretores-para-a-antt-e-cobra-modernizacao-da-agencia",
-  "https://www25.senado.leg.br/web/atividade/materias/-/materia/169594"
+  "https://diariodotransporte.com.br/2021/07/20/bolsonaro-nomeia-nova-diretoria-da-antt/",
+  "https://www25.senado.leg.br/web/atividade/materias/-/materia/152590",
+  "https://www25.senado.leg.br/web/atividade/materias/-/materia/152590/pdf"
  ],
- "obs_pesquisa": "Vaga de Luciano Lourenço; fim 18/02/2030 (escalonado) ou 5 anos da posse. | 06/11: MSF 38/2025 (indicação DOU 13/06/2025; CI 20/08/2025; nomeação DOU 29/08/2025). Término literal não lido: notícia sugere «fevereiro do ano seguinte» (18/02/2026?) mas ele segue votando em out/2026 — conflito em aberto."
+ "obs_pesquisa": "vaga foi para Luciano Lourenço; Plenário 07 ou 08/07/2021."
 }
+
+Associação ao mandatos.json: igualdade do campo diretor

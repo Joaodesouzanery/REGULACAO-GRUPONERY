@@ -99,3 +99,17 @@ def maioria_ou_vencido(resultado):
 def relator_vencido(resultado):
     """A proposta/voto do relator perdeu?"""
     return bool(re.search(r"vencid[oa]s? (o |a )?(relator|relatora)|proposta d[ao] relat\w+ rejeitada|relat\w+ vencid|voto d[ao] relat\w+ vencid|relat\w+ \([^)]*vencid", resultado or "", re.I))
+
+
+# Rótulos CURTOS para tabelas e selos do pacote de documentos (Doc1B Raio-X, Doc2, Doc3, Boletim, Alerta). Factuais: o que a diretoria fez.
+ROT_CURTO = {"unan": "Aprovado", "maioria": "Aprovado por maioria", "rejeit": "Rejeitado", "provido": "Provido", "negado": "Negado",
+             "prejud": "Prejudicado", "retirado": "Retirado de pauta", "adiado": "Adiado", "vista": "Vista concedida",
+             "sem_delib": "Sem deliberação", "outro": "Ver cartão"}
+
+
+def rotulo_item(c, item_id):
+    """(rótulo curto factual, chave da classe) de um item, a partir só do campo resultado. Para qualquer documento de cliente;
+    nunca usar desfecho_item/ROTULO (inferência por palavra-chave, juízo de ganho ou perda) em texto visível."""
+    r = c.execute("select resultado from itens where id=?", (item_id,)).fetchone()
+    k = classe(r[0] if r else "")
+    return ROT_CURTO[k], k

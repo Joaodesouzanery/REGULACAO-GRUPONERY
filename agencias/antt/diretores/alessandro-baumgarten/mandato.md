@@ -23,3 +23,5 @@
  ],
  "obs_pesquisa": "Convocação no DOU 23/02/2026 (Portaria DG 35); limite de 180 dias."
 }
+
+Associação ao mandatos.json: igualdade do campo diretor
