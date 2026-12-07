@@ -4,7 +4,7 @@ Leitura de data/<ag>/mandatos.json (ANTT: data/mandatos.json). Zero token.
 Saída: documentos/agencias/mandatos_todos.csv e .md  (só dado oficial; lacuna = «não localizado»)."""
 import json, csv, os, datetime as dt, collections
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-AGS = ["antt","anm","antaq","aneel","anp","ana","anac","anatel","anvisa","ans","anpd","artesp"]
+AGS = ["antt","anm","antaq","aneel","anp","ana","anac","anatel","anvisa","ans","anpd","artesp","ancine"]
 HOJE = os.environ.get("HOJE", "2026-12-07")
 NL = "não localizado"
 
@@ -29,7 +29,8 @@ def linhas(ag):
     out = []
     for m in carrega(ag):
         fim = m.get("fim"); fl = m.get("fim_legal"); venc = (not fim) and fl and fl[:10] < HOJE
-        ativo = ((not fim) or fim > HOJE) and not venc
+        ativo = ((not fim) or fim > HOJE) and not venc and not m.get("status_override")
+        venc = venc or bool(m.get("status_override"))
         sit = str(m.get("situacao") or "")
         sit = "substituto" if sit.startswith("substitut") else ("titular" if sit.startswith(("titular","ausente")) else sit)
         if m.get("posse"): ent, ent_t = br(m["posse"]), "posse registrada"

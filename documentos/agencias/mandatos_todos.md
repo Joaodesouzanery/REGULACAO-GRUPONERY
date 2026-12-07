@@ -1,6 +1,6 @@
 # Diretores das 12 agências: mandatos, entrada e saída efetivas
 Posição em 07/12/2026. Fonte: `data/<ag>/mandatos.json` (DOU, Senado, agência, imprensa). Lacuna = «não localizado»; nada estimado sem rótulo.
-Total: 201 mandatos/exercícios; 36 com posse registrada; os demais mostram o início do exercício, rotulado.
+Total: 206 mandatos/exercícios; 36 com posse registrada; os demais mostram o início do exercício, rotulado.
 
 ## ANTT (20)
 
@@ -80,7 +80,7 @@ Total: 201 mandatos/exercícios; 36 com posse registrada; os demais mostram o in
 | Agnes Maria de Aragão da Costa | Diretora | titular | não localizado | 07/04/2022 | 03/12/2022 | 03/12/2022 (exercício) | 02/12/2028 | em exercício | [DOU conferido](https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187) |
 | Gentil Nogueira de Sá Júnior | Diretor | titular | não localizado | 19/08/2025 | 29/08/2025 | 16/09/2025 (posse) | 24/05/2029 | em exercício | [DOU conferido](https://www.in.gov.br/web/dou/-/decretos-de-29-de-agosto-de-2025-652030387) |
 | Willamy Moreira Frota | Diretor | titular | não localizado | 19/08/2025 | 29/08/2025 | 16/09/2025 (posse) | 24/05/2029 | em exercício | [DOU conferido](https://www.in.gov.br/web/dou/-/decretos-de-29-de-agosto-de-2025-652030387) |
-| Ludimila Lima da Silva | Diretora substituta (lista tríplice; superintendente SCE) | substituto | não localizado | não localizado | 14/08/2026 | 14/08/2026 (exercício) | não localizado | em exercício | [DOU conferido](https://www.in.gov.br/web/dou/-/portaria-n-249-de-13-de-agosto-de-2026-725519096) |
+| Ludimila Lima da Silva | Diretora substituta (lista tríplice; superintendente SCE) | substituto | não localizado | não localizado | 14/08/2026 | 14/08/2026 (exercício) | 08/01/2027 | em exercício | [DOU conferido](https://www.in.gov.br/web/dou/-/portaria-n-249-de-13-de-agosto-de-2026-725519096) |
 | Fernando Luiz Mosna Ferreira da Silva | Diretor | titular | não localizado | 06/04/2022 | 15/08/2022 | 15/08/2022 (posse) | 13/08/2026 | 13/08/2026 | [DOU conferido](https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187) |
 | Ricardo Lavorato Tili | Diretor | titular | não localizado | não localizado | 25/05/2022 | 25/05/2022 (exercício) | 24/05/2025 | 24/05/2025 | [DOU conferido](https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187) |
 | Hélvio Neves Guerra | Diretor | titular | não localizado | não localizado | 12/11/2020 | 12/11/2020 (exercício) | 24/05/2024 | 24/05/2024 | [DOU conferido](https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187) |
@@ -120,7 +120,7 @@ Total: 201 mandatos/exercícios; 36 com posse registrada; os demais mostram o in
 
 | Nome completo | Cargo | Situação | Nomeação (DOU) | Senado | Início legal | Entrada efetiva | Fim legal | Fim efetivo | Prova |
 |---|---|---|---|---|---|---|---|---|---|
-| Joaquim Guedes Corrêa Gondim Filho | Diretor interino | substituto | 07/07/2021 | não localizado | 07/07/2021 | 07/07/2021 (exercício) | não localizado | em exercício | [ato do DOU citado](https://www.gov.br/ana/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/rol-de-responsaveis/rol-de-responsaveis-2021-1.pdf) |
+| Joaquim Guedes Corrêa Gondim Filho | Diretor interino | substituto | 07/07/2021 | não localizado | 07/07/2021 | 07/07/2021 (exercício) | não localizado | mandato legal vencido; saída efetiva a confirmar | [ato do DOU citado](https://www.gov.br/ana/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/rol-de-responsaveis/rol-de-responsaveis-2021-1.pdf) |
 | Larissa Oliveira Rêgo | Diretora | titular | 29/08/2025 | 19/08/2025 | 01/09/2025 | 01/09/2025 (exercício) | 16/07/2029 | em exercício | [ato do DOU citado](https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-empossa-tres-novos-diretores-e-consolida-maioria-feminina-inedita-em-sua-diretoria-colegiada) |
 | Cristiane Collet Battiston | Diretora | titular | 29/08/2025 | 19/08/2025 | 02/09/2025 | 02/09/2025 (exercício) | 15/01/2030 | em exercício | [ato do DOU citado](https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-empossa-tres-novos-diretores-e-consolida-maioria-feminina-inedita-em-sua-diretoria-colegiada) |
 | Leonardo Góes Silva | Diretor | titular | 29/08/2025 | 19/08/2025 | 09/09/2025 | 09/09/2025 (exercício) | 15/01/2029 | em exercício | [ato do DOU citado](https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-empossa-tres-novos-diretores-e-consolida-maioria-feminina-inedita-em-sua-diretoria-colegiada) |
@@ -176,8 +176,8 @@ Total: 201 mandatos/exercícios; 36 com posse registrada; os demais mostram o in
 | Wilson Diniz Wellisch | Presidente substituto (interino) | substituto | não localizado | não localizado | 31/01/2022 | 31/01/2022 (exercício) | não localizado | em exercício | só agência/imprensa |
 | Nilo Pasquali | Conselheiro substituto (superintendente de Planejamento e Re | substituto | não localizado | não localizado | 04/11/2022 | 04/11/2022 (exercício) | não localizado | em exercício | [DOU conferido](https://www.in.gov.br/web/dou/-/portaria-de-pessoal-n-1.048-de-23-de-outubro-de-2026-740384729) |
 | Alexandre Reis Siqueira Freire | Conselheiro; Presidente substituto (designado pela Portaria  | titular | 30/11/2022 | 23/11/2022 | 08/12/2022 | 07/12/2022 (posse) | 04/11/2027 | em exercício | [DOU conferido](https://www.in.gov.br/web/dou/-/decreto-de-29-de-novembro-de-2022-446942644) |
-| Edson Victor Eugenio de Holanda | Conselheiro | titular | 29/08/2025 | 19/08/2025 | 10/09/2025 | 10/09/2025 (posse) | 04/11/2029 | em exercício | [DOU conferido](https://www.in.gov.br/web/dou/-/decretos-de-28-de-agosto-de-2025-651712128) |
-| Octavio Penna Pieranti | Conselheiro | titular | 29/08/2025 | 19/08/2025 | 10/09/2025 | 10/09/2025 (posse) | 04/11/2028 | em exercício | [DOU conferido](https://www.in.gov.br/web/dou/-/decretos-de-28-de-agosto-de-2025-651712128) |
+| Edson Victor Eugenio de Holanda | Conselheiro | titular | 29/08/2025 | 19/08/2025 | 01/09/2025 | 10/09/2025 (posse) | 04/11/2029 | em exercício | [DOU conferido](https://www.in.gov.br/web/dou/-/decretos-de-28-de-agosto-de-2025-651712128) |
+| Octavio Penna Pieranti | Conselheiro | titular | 29/08/2025 | 19/08/2025 | 01/09/2025 | 10/09/2025 (posse) | 04/11/2028 | em exercício | [DOU conferido](https://www.in.gov.br/web/dou/-/decretos-de-28-de-agosto-de-2025-651712128) |
 | Suzana Silva Rodrigues | Conselheira substituta | substituto | não localizado | não localizado | 01/09/2026 | 01/09/2026 (exercício) | não localizado | em exercício | [DOU conferido](https://www.in.gov.br/web/dou/-/portaria-de-pessoal-n-846-de-31-de-agosto-de-2026-729346535) |
 | Carlos Manuel Baigorri | Presidente do Conselho Diretor (de 13/04/2022 a 04/11/2026); | titular | 13/04/2022 | 07/04/2022 | 28/10/2020 | 14/04/2022 (posse) | 04/11/2026 | 04/11/2026 | [só agência/imprensa](https://legis.senado.leg.br/dadosabertos/processo/8184265) |
 | Cristiana Camarate Silveira Martins Leão Quinalia | Conselheira substituta (superintendente de Direitos do Consu | substituto | não localizado | não localizado | 01/04/2024 | 01/04/2024 (exercício) | não localizado | 03/03/2026 | só agência/imprensa |
@@ -262,3 +262,13 @@ Total: 201 mandatos/exercícios; 36 com posse registrada; os demais mostram o in
 | Guilherme Martins Pellegrini | Diretor | titular | 09/10/2026 | não localizado | 09/10/2026 | 09/10/2026 (exercício) | 01/07/2032 | em exercício | [só agência/imprensa](https://diariodotransporte.com.br/2026/10/09/guilherme-martins-pellegrini-e-nomeado-diretor-da-artesp-com-mandato-ate-julho-de-2032/) |
 | Laercio Paulino Simões | Diretor-Presidente (Diretor Geral no regime anterior à LC 1. | ex-titular | não localizado | 03/05/2024 | 26/06/2024 | 26/06/2024 (exercício) | não localizado | 07/10/2024 | [só agência/imprensa](https://diariodotransporte.com.br/2024/10/07/tarcisio-de-freitas-nomeia-andre-isper-para-o-cargo-de-diretor-presidente-da-artesp/) |
 | Milton Roberto Persoli | Diretor Geral (predecessor) | ex-titular | não localizado | não localizado | não localizado | não localizado | não localizado | 26/06/2024 | [só agência/imprensa](https://www.al.sp.gov.br/noticia/?id=409404) |
+
+## ANCINE (5)
+
+| Nome completo | Cargo | Situação | Nomeação (DOU) | Senado | Início legal | Entrada efetiva | Fim legal | Fim efetivo | Prova |
+|---|---|---|---|---|---|---|---|---|---|
+| Leandro de Sousa Mendes | Diretor substituto (4ª Diretoria, vaga de Vinicius Clay) | substituto | não localizado | não localizado | não localizado | não localizado | não localizado | em exercício | só agência/imprensa |
+| Paulo Xavier Alcoforado | Diretor (mandato-tampão, vaga de Mariana Ribas) | titular | 30/10/2023 | não localizado | 31/10/2023 | 31/10/2023 (exercício) | 24/06/2027 | em exercício | só agência/imprensa |
+| Patrícia Barcelos | Diretora; Diretora-Presidente interina desde 20/10/2026 | titular | 01/09/2025 | não localizado | 05/09/2025 | 05/09/2025 (exercício) | 30/09/2029 | em exercício | só agência/imprensa |
+| Alex Braga Muniz | Diretor-Presidente | ex-titular | não localizado | não localizado | não localizado | não localizado | 19/10/2026 | 19/10/2026 | só agência/imprensa |
+| Vinicius Clay | Diretor (4ª Diretoria) | ex-titular | não localizado | não localizado | não localizado | não localizado | 14/05/2026 | 14/05/2026 | só agência/imprensa |

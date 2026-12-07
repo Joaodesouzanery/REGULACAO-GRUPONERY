@@ -29,3 +29,9 @@ cd ~/REGULACAO-GRUPONERY && python3 pipeline/cobertura.py | head -80
 Depois de rodar 0, 1 e 2, avise no chat: **«mandei»**. A nuvem faz o pull, reindexa, confere a completude e analisa o que falta (primeiro as reuniões de 17/11/2026 em diante).
 
 Mais detalhes: `docs/BAIXAR_DOU_NO_MAC.md`, `docs/MAC_COMANDOS.md`, `docs/SABADO.md`.
+
+## 4) Conferir se os links do DOU levam à página certa (provas dos mandatos)
+Abre cada link de `documentos/agencias/provas_mandatos.csv` e confere nome e data na página. Só leitura de páginas públicas, sem senha.
+```bash
+cd ~/REGULACAO-GRUPONERY && git add -A && git commit -qm "Mac: salva local" ; git fetch origin && git merge -X theirs --no-edit origin/claude/antt-directors-speeches-analysis-93r9hi && python3 pipeline/dou_links_mac.py && git add data/fontes_dou && git commit -qm "DOU: conferência dos links dos mandatos" ; git fetch origin && git merge -X theirs --no-edit origin/claude/antt-directors-speeches-analysis-93r9hi && git push origin HEAD
+```
