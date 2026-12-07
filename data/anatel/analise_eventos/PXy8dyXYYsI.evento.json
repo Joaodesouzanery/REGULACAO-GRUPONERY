@@ -1,0 +1,62 @@
+{
+ "meta": {
+  "video_id": "PXy8dyXYYsI",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop Módulos para o SEI - Abertura",
+  "data": "2018-11-30",
+  "local": "Brasília/DF (sede da Anatel)",
+  "objeto": "Abertura do workshop de módulos do SEI desenvolvidos por órgãos da administração pública, com balanço dos módulos da Anatel e avisos do Ministério do Planejamento sobre o processo eletrônico nacional.",
+  "processo": null,
+  "tema": [
+   "processo eletrônico (SEI)",
+   "governo digital",
+   "módulos de tecnologia da informação",
+   "peticionamento e intimação eletrônica"
+  ],
+  "presidiu": "Presidente do Conselho Diretor da Anatel (nome não citado na legenda), que abre o evento",
+  "diretores_presentes": [
+   "Presidente do Conselho Diretor da Anatel (nome não citado na legenda)"
+  ],
+  "participantes_externos": [
+   "Ministério do Planejamento (Wesley, departamento de logística)",
+   "TRF4 (criador do SEI, agradecido)",
+   "Superintendente de gestão interna da informação da Anatel (Rafael Garcia)"
+  ],
+  "resumo": "O presidente do Conselho Diretor abriu o workshop e destacou a modularização do SEI, o uso dos módulos de peticionamento e intimação eletrônica da Anatel por mais de 20 órgãos e dados do SEI na agência: mais de 30 módulos, 500 mil processos, 3 milhões de documentos, 8.300 usuários externos, 43 mil peticionamentos e 18 mil intimações eletrônicas. O representante do Ministério do Planejamento anunciou o barramento em produção e levantamento de dados do processo eletrônico. O superintendente de gestão interna agradeceu ao Conselho Diretor pelo apoio à iniciativa.",
+  "posicoes": [
+   {
+    "quem": "Ministério do Planejamento",
+    "posicao": "Pede resposta ao formulário de coleta de dados do processo eletrônico, solicitado pela equipe de transição do governo; anuncia barramento em produção e módulo de gestão documental em breve.",
+    "ts": "0:08:33"
+   }
+  ],
+  "encaminhamentos": [
+   "Dois dias de workshop, com início da primeira apresentação logo após a abertura.",
+   "Próximos módulos em homologação: Anatel, Enap e Banco Central no barramento."
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Presidente do Conselho Diretor da Anatel (nome não citado na legenda)",
+   "ts": "0:00:01",
+   "tema": [
+    "processo eletrônico (SEI)",
+    "governo digital"
+   ],
+   "tipo": "abertura",
+   "resumo": "Abre o workshop em nome do Conselho Diretor, destaca o SEI como plataforma modular, os módulos de peticionamento e intimação eletrônica usados por mais de 20 órgãos e os números do SEI na Anatel.",
+   "trecho": "em nome do conselho diretor da anatel é motivo de muita honra muita satisfação em poder receber todos aqui na nossa casa",
+   "confianca": "media"
+  }
+ ],
+ "limites_da_analise": [
+  "O falante de abertura não é nomeado na legenda; foi tratado como presidente porque o representante do Ministério do Planejamento e o superintendente de gestão interna o chamam de «presidente». O nome não foi presumido.",
+  "Evento técnico sobre processo eletrônico, sem posições regulatórias em debate.",
+  "Legenda automática: nomes e números (módulos, processos, usuários) podem estar errados."
+ ]
+}

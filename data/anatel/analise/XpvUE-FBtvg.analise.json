@@ -1,0 +1,303 @@
+{
+ "meta": {
+  "video_id": "XpvUE-FBtvg",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "911",
+  "data": "2022-04-07",
+  "formato": "ordinária (formato não informado na legenda)",
+  "presidente_da_sessao": "Wilson Wellisch (presidente substituto interino, inferido)",
+  "diretores_presentes": [
+   "Wilson Wellisch",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Raphael Garcia"
+  ],
+  "ausentes": [
+   "Baigorri"
+  ],
+  "observacoes": [
+   "Primeira reunião com interpretação em Libras; primeira consulta pública pelo Participa Anatel (item 17). Ata da 910ª aprovada; próxima reunião ordinária em 05/05/2022 (dita «cinco de Mayo»).",
+   "Destaques: Campelo (itens 4 e 5), Moisés Moreira (retirada de pauta dos itens 15, 16 e 22; destaque do item 17), vistas 1 e 2 destacadas automaticamente.",
+   "Aprovados por unanimidade em bloco (itens 1, 2, 3, 12, 13, 14, 18, 21 da pauta de Campelo; 23 e 29 de Vicente; numeração aproximada), sem leitura nem processo identificável.",
+   "Vicente Aquino deixou a reunião por saúde depois do item vista-1.",
+   "Item vista-1: Garcia aparece como voto anterior na RCD 908 (16/12/2021, quando presidente substituto)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "ata-910",
+   "ts": "0:20:00",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Aprovação da ata da 910ª reunião ordinária (10/03/2022)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Wilson Wellisch",
+   "resultado": "aprovada sem comentários",
+   "resumo_voto": "Presidente pergunta se há comentários sobre a ata; nenhum; declarada aprovada.",
+   "votos": [
+    {
+     "diretor": "Wilson Wellisch",
+     "voto": "propõe e declara aprovada",
+     "ts": "0:12:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:13:35",
+   "processo": "53500.044976/2021",
+   "interessado": "Superintendência Executiva (GT de priorização da fiscalização regulatória)",
+   "assunto": "Proposta de metodologia de priorização para fiscalização regulatória (complemento à alínea C do despacho ordinatório SCD de 22/06/2021); minuta de resolução interna",
+   "tema": [
+    "fiscalização e sanções",
+    "regulação normativa",
+    "fiscalização regulatória",
+    "institucional"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Vicente Aquino); concedida",
+   "resumo_voto": "Relator aprova a metodologia em três etapas (priorização objetiva técnica pelas superintendências; priorização objetivo-institucional aplicada pelo Superintendente Executivo; lista submetida ao comitê de governança e plano aprovado pelo Superintendente Executivo), em artigos de resolução interna, divergindo do GT ao atribuir o exame institucional ao Superintendente Executivo (art. 12 do Regulamento de Fiscalização Regulatória) e revogando a metodologia vigente. Urgência: aprovar em abril para iniciar a fiscalização em 2023. Vicente Aquino pediu vista; Moisés Moreira elogiou o voto e disse aguardar o voto de Vicente.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova a metodologia com ajustes de forma e conteúdo",
+     "ts": "0:15:00",
+     "justificativa": "metodologia em artigos dá clareza e permite alteração; exame institucional é atribuição do Superintendente Executivo; urgência para iniciar em 2023",
+     "tom": "tecnico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "0:23:43",
+     "justificativa": "pediu vista da matéria após cumprimentar o relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "não vota; elogia o relato e aguarda o voto do Conselheiro Vicente",
+     "ts": "0:24:30",
+     "justificativa": "voto alinhado ao regulamento que relatou no ano anterior (regulação responsiva)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "não vota (vista concedida)",
+     "ts": "0:25:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Wilson Wellisch",
+     "voto": "concede a vista",
+     "ts": "0:25:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:26:30",
+   "processo": "53500.032135/2021",
+   "interessado": "Superintendência de Controle de Obrigações (SCO)",
+   "assunto": "Proposta de revisão da metodologia de cálculo da multa por infração às normas de avaliação da conformidade e homologação de produtos de telecomunicações (Portaria 789/2014): submissão à consulta pública por 45 dias",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "homologação / pirataria",
+    "regulação normativa",
+    "consulta pública"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado por unanimidade: consulta pública de 45 dias",
+   "resumo_voto": "Fórmula do valor-base da multa com valor unitário, volume (inclusive estoque e oferta), conduta, porte e interferência, além de agravantes e atenuantes; submete a consulta pública por 45 dias e determina à SCO o envio à SRC antes da aprovação final. Seguidores elogiam: multas anteriores desproporcionais (afastadas para micro e pessoas físicas), simulações com dados reais, combate à pirataria (mais de 3 milhões de produtos apreendidos em 2021, ≈ R$ 395 milhões).",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova submissão a consulta pública",
+     "ts": "0:27:30",
+     "justificativa": "revisão necessária; fórmula validada com simulações; combate à pirataria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:32:42",
+     "justificativa": "antigas multas não eram razoáveis nem proporcionais; nova metodologia pondera valor e estoque",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:33:30",
+     "justificativa": "parabeniza o relator e a área técnica",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:33:56",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Wilson Wellisch",
+     "voto": "acompanha o relator",
+     "ts": "0:36:00",
+     "justificativa": "metodologia dá robustez ao combate à pirataria conduzido pela superintendência de fiscalização (onde atuou)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista-1",
+   "ts": "0:38:31",
+   "processo": "53524.007430/2020",
+   "interessado": "Central TV a TV por Assinatura e Radiodifusão Ltda.",
+   "assunto": "Voto-vista: recurso contra o Despacho Decisório 113/2020 (indeferimento da prorrogação da autorização de uso de radiofrequência do serviço TVA, Belo Horizonte/MG); questão de ordem de sobrestamento até decisão sobre adaptação ao SeAC",
+   "tema": [
+    "autorização de uso de radiofrequência (TVA)",
+    "adaptação ao SeAC",
+    "recursos administrativos",
+    "questão de ordem / sobrestamento"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "recurso conhecido e desprovido (prorrogação indeferida; instauração de processo de cassação), por maioria; sobrestamento não acatado",
+   "resumo_voto": "Vicente Aquino (relator, voto-vista) conhece e nega provimento: a prorrogação de radiofrequência pós Lei 13.879/2019 depende da adaptação para SeAC (art. 37 da Lei 12.485/2011), ainda não concluída; determina a SOR instaurar cassação. Antes da deliberação propôs questão de ordem (sobrestar até decidir a adaptação, pedido que estava em seu gabinete). Campelo, Moreira e Garcia (voto anterior) rejeitaram: há outros fundamentos independentes da adaptação (art. 12 do Decreto 10.402, vedação de nova prorrogação) e a vista já se esgotara. Após debate sobre empate na questão de ordem e consulta ao procurador (Dr. Firmeza), concluiu-se que sem três votos o processo segue; proclamado o resultado com os acréscimos dos votos de Raphael Garcia e Campelo.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator (voto-vista): conhece e nega provimento; propõe questão de ordem para sobrestar o julgamento",
+     "ts": "0:42:00",
+     "justificativa": "prorrogação exige adaptação ao SeAC ainda pendente; pondera que o processo de adaptação, em seu gabinete, é prejudicial; admite poder mudar de voto conforme aquele desfecho",
+     "tom": "firme",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "nega provimento e determina cassação; vota contra o sobrestamento",
+     "ts": "1:15:35",
+     "justificativa": "há maioria no mérito; independentemente da adaptação; questão de ordem não pode obstar ato administrativo pronto",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "mantém voto (nega provimento); contra o sobrestamento",
+     "ts": "1:15:37",
+     "justificativa": "vista já vencida sem andamento do processo de adaptação; três fundamentos para o indeferimento independentes da adaptação; sobrestamento sem interesse público",
+     "tom": "firme",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "mantém voto da RCD 908 (nega provimento, com cassação); contra o sobrestamento",
+     "ts": "1:16:00",
+     "justificativa": "voto proferido anteriormente, independente da adaptação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Wilson Wellisch",
+     "voto": "favorável a aguardar a próxima reunião (sobrestamento/desempate); em seguida segue orientação da procuradoria e proclama o resultado de mérito",
+     "ts": "1:16:00",
+     "justificativa": "prudência e colegiado completo; depois da manifestação do procurador, dá prosseguimento à proclamação",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "ts": "1:43:35",
+   "processo": "53500.012170/2019",
+   "interessado": "Superintendência de Outorga e Recursos à Prestação; Ministério da Defesa (manifestação favorável)",
+   "assunto": "Proposta de resolução que altera destinações de faixas e aprova o regulamento de condições de uso da faixa de 4.800 a 4.990 MHz (5G, SMP/SCM; convivência com FSS e segurança pública): nova consulta pública de 45 dias, ampliando a destinação a 160 MHz",
+   "tema": [
+    "espectro / radiofrequência",
+    "5G / IMT",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado por unanimidade: nova consulta pública de 45 dias",
+   "resumo_voto": "Após a CP 23/2021 (38 contribuições; oito contra a destinação), a área técnica propôs ampliar a faixa IMT de 100 para 160 MHz; relator concorda: ganhos de eficiência, competição e preço superam custos; convivência com FSS e PPDR com medidas de transição e apoio do Ministério da Defesa. PFE sem óbice. Será a primeira consulta pública via Participa Anatel.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova submissão a consulta pública",
+     "ts": "1:44:30",
+     "justificativa": "benefícios ao 5G, competição e redução de preços superam custos; faixas remanescentes suficientes para PPDR",
+     "tom": "tecnico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:53:28",
+     "justificativa": "parabeniza o relator e agradece abertura do gabinete",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha na íntegra",
+     "ts": "1:53:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Wilson Wellisch",
+     "voto": "acompanha; anuncia consulta via Participa Anatel",
+     "ts": "1:54:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista-2",
+   "ts": "1:56:20",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Item de vista (pauta do Conselheiro Vicente Aquino), não identificado",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "retirado de pauta (relator se retirou por motivo de saúde); fica para a próxima reunião",
+   "resumo_voto": "Presidente informa que, por Vicente Aquino ter deixado a reunião por saúde, o item sai de pauta e vai à próxima reunião.",
+   "votos": [
+    {
+     "diretor": "Wilson Wellisch",
+     "voto": "retira o item de pauta",
+     "ts": "1:59:00",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "15",
+   "ts": "0:12:40",
+   "motivo": "destaque do Conselheiro Moisés Moreira para retirada de pauta"
+  },
+  {
+   "id": "16",
+   "ts": "0:12:40",
+   "motivo": "destaque do Conselheiro Moisés Moreira para retirada de pauta"
+  },
+  {
+   "id": "22",
+   "ts": "0:12:40",
+   "motivo": "destaque do Conselheiro Moisés Moreira para retirada de pauta"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: nomes, números de processo e de itens podem estar errados; processos 53500.044976/2021, 53500.032135/2021 e 53500.012170/2019 e 53524.007430/2020 reconstruídos da legenda.",
+  "Presidente da sessão não nomeado: inferido Wilson Wellisch (presidente substituto interino em mandatos.json; Baigorri só assume a presidência em 13/4/2022), confiança média.",
+  "Baigorri tratado como ausente (legenda: «estamos sem a presença... Baigorri»); incerto. A legenda lista Vinícius Caram entre os falantes, mas ele não era conselheiro nessa data (erro de inferência de falante).",
+  "Atribuição dos votos de seguidores nos itens 5 e 17 é incerta (legenda não nomeia quem fala); ordem inferida.",
+  "Item vista-1: votos de Campelo, Moreira e Garcia reconstruídos de falas e referências cruzadas; voto de Wellisch inconclusivo (legenda: «eu não voto... presidente substituto Rafael já havia votado»). Questão de ordem teria empate 2x2 segundo o debate; Garcia atribuído por referência.",
+  "Item vista-2 (Vicente Aquino) e itens aprovados em bloco sem identificação de processo."
+ ]
+}

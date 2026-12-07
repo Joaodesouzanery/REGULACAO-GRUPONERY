@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "video_id": "NqdXULkZ_3o",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop Módulos para o SEI - e-OUV",
+  "data": "2018-11-30",
+  "local": "Brasília/DF (sede da Anatel)",
+  "objeto": "Apresentação do módulo de integração entre o sistema de ouvidoria e-OUV e o SEI (importação automática de manifestações como processos), com demonstração e perguntas.",
+  "processo": null,
+  "tema": [
+   "processo eletrônico (SEI)",
+   "ouvidoria",
+   "módulos de tecnologia da informação",
+   "governo digital"
+  ],
+  "presidiu": "Não identificado na legenda (apresentador: Rafael, área de TI da CGU/órgão gestor do e-OUV, segundo a legenda)",
+  "diretores_presentes": [],
+  "participantes_externos": [
+   "CGU (apresentador do módulo e-OUV)",
+   "TJD (pergunta sobre linguagem e bancos de dados)",
+   "Embrapa (citada)"
+  ],
+  "resumo": "Apresentação técnica do módulo que integra o e-OUV ao SEI: um agente agendado consulta o web service do e-OUV e cria processos no SEI com PDF-resumo e anexos, com parametrização de data inicial, unidade, tipos de documento e de-para dos seis tipos de manifestação. O apresentador fez demonstração em ambiente de treinamento e informou que a volta (resposta ao e-OUV) é a próxima etapa. Nas perguntas, tratou de relatórios, da liberação pendente do módulo no SEI e da compatibilidade com os três bancos suportados pelo SEI.",
+  "posicoes": [
+   {
+    "quem": "Apresentador do módulo e-OUV",
+    "posicao": "Pede aos órgãos presentes que ajudem a cobrar a homologação e liberação do módulo no portal do software público.",
+    "ts": "0:31:08"
+   }
+  ],
+  "encaminhamentos": [
+   "Liberação do módulo pelo órgão gestor do SEI após homologação (estimativa de cerca de uma semana depois).",
+   "Futura integração de volta do SEI para o e-OUV."
+  ]
+ },
+ "falas_diretores": [],
+ "limites_da_analise": [
+  "Evento técnico sem fala de diretor da Anatel; falas_diretores vazio.",
+  "Janelas analisadas: 0:00-0:15 e 0:30-0:35; trecho 0:15-0:30 (demonstração e perguntas) não coberto.",
+  "Legenda automática com muitos erros; instituições e nomes do apresentador são inferidos."
+ ]
+}
