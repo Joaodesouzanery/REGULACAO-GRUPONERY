@@ -54,7 +54,7 @@ def corta(t, n):
     if len(t) <= n: return t
     t = t[:n].rsplit(" ", 1)[0]
     if len(t.split()) > 6:  # prefere terminar em palavra comum (evita palavra truncada ou errada da legenda)
-        while len(t.split()) > 6 and len(t.split()[-1]) < 5 and t.split()[-1].lower() not in PREP: t = t.rsplit(" ", 1)[0]
+        while len(t.split()) > 6 and len(t.split()[-1]) < 7 and t.split()[-1].lower() not in PREP: t = t.rsplit(" ", 1)[0]
     if t.count("(") > t.count(")"): t = t[:t.rfind("(")]
     p = t.rstrip(",;:( ").split(" ")
     while len(p) > 1 and p[-1].lower() in PREP: p.pop()
@@ -162,7 +162,7 @@ S.append(renum(F["quem"].replace("Diretoria em exercício em ", "Diretoria na ú
 # Painel 01/02/03
 def linha_dec(i):
     v = fala(i, 3); tr = f'«{E(corta(v["trecho"], 78))}»' if v else ""
-    return [f'{fmtd(i["data"])}<br><span style="color:#6B7780">{E(sessao(i))}</span>', E(corta(i["assunto"], 62)) + (f'<br><span style="color:#6B7780">Interessado: {E(corta(i["interessado"], 34))}</span>' if i["interessado"] and not re.search(r"(?i)" + re.escape(nome_curto.split()[0]), i["interessado"]) else ""), E(nome_rel(i["relator"]) or "—"), f"<b>{E(rot(i))}</b>", (f"<i>{tr}</i> " if tr else "") + f'<a href="{minuto(i, v)}">▶ minuto</a>']
+    return [f'{fmtd(i["data"])}<br><span style="color:#6B7780">{E(sessao(i))}</span>', E(corta(i["assunto"], 62)) + (f'<br><span style="color:#6B7780">Interessado: {E(corta(re.sub(r"\s*\([^)]*\)?", "", i["interessado"].split(";")[0]), 40))}</span>' if i["interessado"] and not re.search(r"(?i)" + re.escape(nome_curto.split()[0]), i["interessado"]) else ""), E(nome_rel(i["relator"]) or "—"), f"<b>{E(rot(i))}</b>", (f"<i>{tr}</i> " if tr else "") + f'<a href="{minuto(i, v)}">▶ minuto</a>']
 cab5 = ["Sessão", "Assunto", "Relator", "Resultado", "Trecho e vídeo"]; l5 = ["17%", "31%", "11%", "11%", "30%"]
 p1 = d.tabela(cab5, [linha_dec(i) for i in decididos[:2]], l5)
 TEMA_ITS = []; TEMA_TAB = ""
