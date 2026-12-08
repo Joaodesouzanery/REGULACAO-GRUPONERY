@@ -186,8 +186,8 @@ p1 = d.tabela(cab5, [linha_dec(i) for i in decididos[:2]], l5)
 TEMA_ITS = []; TEMA_TAB = ""
 if len(decididos) < 6 and EMP.get("regex_tema"):   # poucos itens da empresa: mostra também as últimas decisões da diretoria no TEMA dela (rotulado)
     vistos = {i["id"] for i in ITS}; RXT = re.compile(EMP["regex_tema"], re.I)
-    TEMA_ITS = [i for i in reversed(RE.itens(c, {"regex_entidade": ".*"})) if i["id"] not in vistos and RXT.search(i["assunto"] or "") and DF.eh_decisao(i["resultado"])][:(3 if PERFIL else 2)]
-    TEMA_TAB = (f'<h3 class="h3s">No tema da empresa: decisões recentes da diretoria sobre o assunto (a empresa não é parte)</h3>' + d.tabela(cab5, [linha_dec(x) for x in TEMA_ITS], l5)) if TEMA_ITS else ""
+    TEMA_ITS = [i for i in reversed(RE.itens(c, {"regex_entidade": ".*"})) if i["id"] not in vistos and RXT.search(i["assunto"] or "") and DF.eh_decisao(i["resultado"])][:(1 if PERFIL else 2)]
+    TEMA_TAB = (f'<h3 class="h3s">No tema da empresa (a empresa não é parte)</h3>' + d.tabela(cab5, [linha_dec(x) for x in TEMA_ITS], l5)) if TEMA_ITS else ""
 p2 = d.tabela(cab5, [linha_dec(i) for i in abertos[:2]], l5) if abertos else "<p>Nenhum processo da empresa ficou sem decisão posterior localizada nas reuniões analisadas.</p>"
 if PAUTA:
     p3 = d.agenda_cards(cal, 3) + d.tabela(["Reunião", "Item", "Assunto", "Relator"], [[f'{E(str(p.get("reuniao")))}ª · {fmtd(p.get("data"))}', E(str(it.get("item"))), E(corta(it.get("assunto"), 130)), E(it.get("relator") or "—")] for p, it in PAUTA[:3]], ["17%", "7%", "60%", "16%"])
@@ -196,7 +196,7 @@ else:
     p3 = (d.agenda_cards(cal, 3) if cal else "<p>Calendário das próximas reuniões ainda não divulgado pela agência.</p>") + (f"<p>Pauta com item da empresa: <b>não localizada</b> em {NOME} até {fmtd(HOJE.isoformat())}.</p>" if __import__("glob").glob(f"{D}/pautas/*.json") else "<p>Pauta da próxima reunião ainda não conferida: a agência a publica poucos dias antes.</p>")
 QUEM = (f'<p style="margin:0 0 6px"><b>Quem é:</b> {E(PERFIL.get("atividade",""))}' + (f' · <b>Onde regula:</b> ' + E("; ".join(f'{a["sigla"]} ({a["por_que"]})' for a in PERFIL.get("agencias", [])[:3])) if PERFIL.get("agencias") else "") + "</p>") if PERFIL else ""
 S.append(d.tecnica("03 · Onde a empresa está hoje na diretoria", "O que decidiu, o que está em aberto e o que vem a seguir",
-                   QUEM + d.whitepaper("", [("O que a diretoria decidiu", '<div class="dense">' + p1 + "</div>"), ("O que está em aberto" + (f" ({min(2, len(abertos))} de {len(abertos)})" if len(abertos) > 2 else ""), '<div class="dense">' + p2 + "</div>"), ("O que vem a seguir", p3)]), AG,
+                   d.whitepaper("", [("O que a diretoria decidiu", '<div class="dense">' + p1 + (TEMA_TAB if PERFIL else "") + "</div>"), ("O que está em aberto" + (f" ({min(2, len(abertos))} de {len(abertos)})" if len(abertos) > 2 else ""), '<div class="dense">' + p2 + "</div>"), ("O que vem a seguir", p3)]), AG,
                    "Resultado = o que consta na reunião, sem juízo de ganho ou perda. Em aberto = última etapa é vista, retirada ou adiamento, sem decisão posterior localizada. Legenda automática: nomes e valores podem errar.", LOGO))
 # Desfechos, falas, calendário
 cont = collections.Counter(rot(i) for i in ITS)

@@ -100,7 +100,7 @@ def main():
     pg = None
     if "--paginas" in sys.argv:  # --paginas 6-7
         _a, _b = sys.argv[sys.argv.index("--paginas") + 1].split("-"); pg = (int(_a), int(_b))
-    args = [a for a in sys.argv[1:] if not a.startswith("--") and not re.fullmatch(r"\d+-\d+", a)]
+    args = [a for a in sys.argv[1:] if not a.startswith("--") and not re.fullmatch(r"\d+-\d+", a) and not a.endswith(".json")]
     demo = "--demo" in sys.argv
     if not args: print(__doc__); sys.exit(2)
     falhou = False
