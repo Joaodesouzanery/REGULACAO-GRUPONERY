@@ -1,0 +1,599 @@
+{
+ "meta": {
+  "video_id": "Wgi-En1P1VU",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "30",
+  "data": "2019-12-10",
+  "formato": "presencial (corte do vídeo)",
+  "presidente_da_sessao": "William Dib (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Fernando Garcia",
+   "Alessandra Soares",
+   "Antonio Barra Torres",
+   "William Dib"
+  ],
+  "ausentes": [
+   "Renato Porto"
+  ],
+  "observacoes": [
+   "30ª Reunião Ordinária Pública de 2019; início 10h10, encerrada 12h33.",
+   "Data inferida (a 29ª foi em 05/12/2019, calendário às terças): 2019-12-10; o campo data do vídeo (2023-01-23) é a data de upload.",
+   "Itens 3.1.7.1 e 3.2.5.1 em sigilo (sessão reservada); inclusões extrapauta: decreto 10.139 e duas retiradas de efeito suspensivo."
+  ]
+ },
+ "itens": [
+  {
+   "id": "0.1",
+   "ts": "0:02:43",
+   "processo": "",
+   "interessado": "Dicol",
+   "assunto": "Requerimentos de sigilo para os itens 3.1.7.1 (relatoria William Dib) e 3.2.5.1 (relatoria Fernando Garcia), a serem deliberados em sessão reservada",
+   "tema": [
+    "sigilo / sessão reservada",
+    "institucional"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Sigilo acatado nos dois itens; deliberação na sessão reservada (sem conteúdo no vídeo).",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, acata o sigilo",
+     "ts": "0:02:50",
+     "confianca": "media",
+     "justificativa": "acatamento do pedido de sigilo"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "0:03:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "0:03:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha; relator do 3.2.5.1, acata o sigilo",
+     "ts": "0:03:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1.1",
+   "ts": "0:03:55",
+   "processo": "",
+   "interessado": "Gerência de Monitoramento e Avaliação de Risco (GEMAR/GGTOX)",
+   "assunto": "Informe: resultados do relatório 2017/2018 do Programa de Análise de Resíduos de Agrotóxicos em Alimentos (PARA); 4.616 amostras, 14 alimentos, 77 municípios",
+   "tema": [
+    "agrotóxicos / resíduos em alimentos",
+    "vigilância sanitária",
+    "informe"
+   ],
+   "relator": "William Dib (presidente da sessão)",
+   "resultado": "sem deliberação",
+   "resumo_voto": "Informe sem votação: 49% das amostras sem resíduos, 28% abaixo do limite, 23% com inconformidade (17,3% agrotóxico não permitido para a cultura); nenhum risco crônico; 0,89% das amostras com potencial risco agudo.",
+   "votos": []
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:27:05",
+   "processo": "",
+   "interessado": "GGTES (Gerência-Geral de Tecnologia em Serviços de Saúde)",
+   "assunto": "Proposta de consulta pública (45 dias) para alteração da RDC 7/2010 (requisitos mínimos de UTI): retirar exigências de habilitação/titulação e dimensionamento de equipes por extrapolar competência da Anvisa",
+   "tema": [
+    "regulação normativa",
+    "serviços de saúde / UTI",
+    "consulta pública"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Anvisa não regula exercício profissional (competência dos conselhos) nem assistência (Ministério da Saúde); revisão pontual com equipe multiprofissional dimensionada pelo perfil assistencial; sem vazio regulatório.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova a consulta pública por 45 dias",
+     "ts": "0:27:05",
+     "justificativa": "competência da Anvisa não abrange exercício profissional; texto alinhado ao voto 59/2019 e ao Ministério da Saúde",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:40:00",
+     "justificativa": "clara definição de competência é pedra basilar da atividade regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:40:30",
+     "justificativa": "satisfeita com a definição de competências",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:40:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2",
+   "ts": "0:41:17",
+   "processo": "25351.932048/2019 (aprox.)",
+   "interessado": "GGREG / gerência de regulamentação",
+   "assunto": "Proposta de consulta pública (45 dias) de RDC que dispensa reconhecimento de firma e autenticação cartorária de cópias em normas da Anvisa (Lei 13.460/2017, Decreto 9.094/2017); sem AIR",
+   "tema": [
+    "regulação normativa",
+    "simplificação administrativa / desburocratização",
+    "consulta pública"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Simplificação sem alteração de mérito; AIR dispensada; altera dispositivos de várias RDCs e portarias; autenticação por cotejo pelo servidor.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova a consulta pública por 45 dias",
+     "ts": "0:41:17",
+     "justificativa": "desburocratização e simplificação administrativa; elogio à área técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:55:10",
+     "justificativa": "aliviada com a medida para quem prepara processos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:55:35",
+     "justificativa": "intervenção regulatória para o bem da simplificação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha; anuncia aprovação unânime",
+     "ts": "0:55:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "EP.1",
+   "ts": "0:56:20",
+   "processo": "",
+   "interessado": "Dicol / GT (Portaria 1943/2019) / GGREG",
+   "assunto": "Extrapauta: diretrizes para internalização do Decreto 10.139/2019 (revisão e consolidação de atos normativos) e movimentação temporária de dois servidores, de preferência com formação jurídica, para a equipe da 3ª diretoria",
+   "tema": [
+    "regulação normativa",
+    "consolidação de atos normativos",
+    "institucional / gestão de pessoas"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Três estratégias: guilhotina de normas anteriores à Anvisa (cerca de 4 mil), consolidação de normas já alteradas (cerca de 104), articulação com áreas técnicas; prazos do decreto de abril/2020 a maio/2021.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "propõe e aprova as duas propostas",
+     "ts": "0:56:20",
+     "justificativa": "prazo apertado do decreto; urgência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "aprova as duas propostas",
+     "ts": "1:12:00",
+     "justificativa": "importância da atividade; começar de imediato",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha as duas propostas",
+     "ts": "1:12:30",
+     "justificativa": "preocupação com a movimentação de servidores, mas entende a urgência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha; sugere contratação mais longa em vez de tirar servidores",
+     "ts": "1:12:55",
+     "justificativa": "sugeriu usar contratação (via cooperação técnica) em vez de deslocar servidores",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "EP.2",
+   "ts": "1:18:23",
+   "processo": "",
+   "interessado": "Laboratório Pernambucano Ltda.",
+   "assunto": "Retirada do efeito suspensivo de recurso administrativo contra cancelamento da certificação de Boas Práticas de Fabricação (Resolução RE 3.003/2019; não conformidade crítica de falsificação de documentos; RDC 17/2010)",
+   "tema": [
+    "fiscalização e sanções",
+    "boas práticas de fabricação",
+    "recursos administrativos",
+    "medicamentos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Risco sanitário inerente às não conformidades (inclui falsificação de documentos); tempus regit actum afasta a tese da revogação da RDC 17/2010 pela RDC 301/2019.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, retira o efeito suspensivo",
+     "ts": "1:19:00",
+     "justificativa": "risco sanitário; produção antes de ações corretivas e nova inspeção; princípio tempus regit actum",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "1:23:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "1:23:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha a relatora",
+     "ts": "1:23:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "EP.3",
+   "ts": "1:24:42",
+   "processo": "",
+   "interessado": "Farmácia Majestic Ltda.",
+   "assunto": "Retirada do efeito suspensivo de recurso contra notificação que mandou suspender propaganda de manipulados (fórmulas magistrais), descontos progressivos e programa de fidelização (RDC 96/2008; RDC 67/2007; Lei 6.360/76)",
+   "tema": [
+    "fiscalização e sanções",
+    "propaganda de medicamentos / manipulação",
+    "recursos administrativos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Mandado de segurança estadual não vincula a Anvisa (nota da PF); propaganda de manipulados ao público é vedada e gera risco sanitário.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, retira o efeito suspensivo",
+     "ts": "1:25:00",
+     "justificativa": "risco sanitário da divulgação de manipulados ao público e de descontos progressivos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "1:30:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "1:30:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha a relatora",
+     "ts": "1:30:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.5.1",
+   "ts": "1:31:30",
+   "processo": "25351.9345/2017 (aprox.)",
+   "interessado": "Probiótica Laboratórios Ltda.",
+   "assunto": "Recurso contra a Resolução RE 480/2017 (proibição do lote 823 de suplemento proteico Whey; laudo do LACEN-SC insatisfatório); retomado após sobrestamento na ROP 25/2017 e vista de Jarbas Barbosa",
+   "tema": [
+    "recursos administrativos",
+    "alimentos / suplementos",
+    "fiscalização e sanções"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade (corrigido na sessão; relator havia dito por maioria)",
+   "resumo_voto": "Rever decisão da ROP 25/2017 e conhecer do recurso, declarando a perda de objeto, pois o lote venceu em 2018.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, revê a decisão anterior e declara perda de objeto",
+     "ts": "1:31:40",
+     "justificativa": "lote 823 vencido em 2018",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:33:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:33:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:34:00",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.1.7.2-4",
+   "ts": "1:34:52",
+   "processo": "",
+   "interessado": "Souza Cruz Ltda.",
+   "assunto": "Três recursos contra indeferimento de renovação de registro de produtos fumígenos (Hollywood Maxmint, Double cápsulas, Mentol + Boost mentol) por alterações de composição sem justificativa (art. 11 §§4º e 5º da RDC 226/2018); sustentação oral da empresa",
+   "tema": [
+    "tabaco / produtos fumígenos",
+    "recursos administrativos",
+    "registro de produtos"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade (negado provimento)",
+   "resumo_voto": "Alterações de composição (tipo de tabaco galpão/talo, triacetina, metais) não justificadas; justificativa técnica é documento essencial; indeferimento sumário mantido. Empresa pedia retorno à área técnica e exigência.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:42:00",
+     "justificativa": "alterações significativas e não justificadas; ausência de justificativa implica indeferimento",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:50:30",
+     "justificativa": "acompanha a argumentação da área técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:50:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:50:50",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.1.8",
+   "ts": "1:55:50",
+   "processo": "",
+   "interessado": "PL do Brasil Indústria e Comércio de Insumos Agropecuários",
+   "assunto": "Recurso contra encerramento de pleito de avaliação toxicológica para inclusão de culturas no agrotóxico Game (informe de avaliação toxicológica cancelado em 2013; lufenuron)",
+   "tema": [
+    "agrotóxicos",
+    "recursos administrativos",
+    "avaliação toxicológica"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade (negado provimento)",
+   "resumo_voto": "IAT do produto cancelado, com decisão judicial transitada em julgado em 2015; sem IAT, não havia como processar a inclusão de culturas.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:56:09",
+     "justificativa": "IAT cancelado mantido por decisão judicial transitada em julgado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:07:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:07:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:07:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3.1",
+   "ts": "2:08:20",
+   "processo": "",
+   "interessado": "Empresa autuada (nome ilegível na legenda)",
+   "assunto": "Recurso contra multa de R$ 12 mil (R$ 6 mil dobrada por reincidência) por embarque de midazolam (substância controlada) sem anuência prévia da Anvisa (art. 44 da RDC 350/2005; Portaria 344/98; Lei 6.437/77)",
+   "tema": [
+    "fiscalização e sanções",
+    "importação de substâncias controladas",
+    "recursos administrativos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (negado provimento)",
+   "resumo_voto": "Prescrição intercorrente rejeitada; descumprimento da anuência prévia já implica risco; multa mantida.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:08:30",
+     "justificativa": "materialidade e autoria incontroversas; anuência prévia inibe entrada de produtos não autorizados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:13:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:13:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:13:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.1.2",
+   "ts": "2:14:25",
+   "processo": "",
+   "interessado": "(não identificado)",
+   "assunto": "Recurso administrativo retirado de pauta pelo relator por erro (outro processo sigiloso na mesma sequência)",
+   "tema": [
+    "recursos administrativos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Garcia pediu a retirada do item; aprovada.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, pede retirada de pauta",
+     "ts": "2:14:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.9.1",
+   "ts": "2:15:00",
+   "processo": "",
+   "interessado": "Latin American Solution Importação e Exportação Ltda.",
+   "assunto": "Recurso contra indeferimento sumário de registro de família de material de implante ortopédico (parafusos multifix não canulados) por 13 não conformidades remanescentes (RDC 185/2001, 56/2001, 59/2008, 40/2015)",
+   "tema": [
+    "recursos administrativos",
+    "produtos para saúde / implantes ortopédicos",
+    "registro de produtos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (negado provimento)",
+   "resumo_voto": "Ausência de documentos essenciais; exigência técnica não serve para suprir documento faltante; na fase recursal só cabem esclarecimentos, não documentos imprescindíveis.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:15:10",
+     "justificativa": "indeferimento sumário correto; recurso não pode virar primeira instância",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:19:50",
+     "justificativa": "a processualística permite juntar documentos nas fases próprias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:20:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:20:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.1",
+   "ts": "2:20:55",
+   "processo": "",
+   "interessado": "Dicol",
+   "assunto": "Aprovação do calendário de reuniões ordinárias públicas da Diretoria Colegiada para 2020 (terças-feiras)",
+   "tema": [
+    "institucional",
+    "calendário de reuniões"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Calendário de 2020 só com reuniões ordinárias públicas, mantidas as terças-feiras.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "propõe e aprova",
+     "ts": "2:20:59",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "aprova",
+     "ts": "2:21:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "de acordo",
+     "ts": "2:21:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha",
+     "ts": "2:21:40",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3.4.3 (numeração da legenda: item 343)",
+   "relator": "não identificado",
+   "motivo": "retirado de pauta na abertura",
+   "ts": "0:03:00"
+  },
+  {
+   "item": "3.3.1.2",
+   "relator": "Fernando Garcia",
+   "motivo": "retirado pelo relator por erro",
+   "ts": "2:14:25"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo, itens e nomes distorcidos; numeração dos itens reconstruída da fala.",
+  "Data da reunião inferida (2019-12-10), não confirmada no vídeo.",
+  "Presidente não nomeado na legenda: William Dib atribuído por mandatos.json (Diretor-Presidente até 18/12/2019), confiança media.",
+  "Alessandra Soares é diretora presente (voto como diretora); Renato Porto ausente nesta sessão (inferência).",
+  "Item 3.1.7.2-4 agrupa três recursos da Souza Cruz julgados juntos; 3.1.7.1 e 3.2.5.1 em sigilo sem conteúdo.",
+  "Votos de seguidores têm ts aproximado; relatoria de 3.1.5.1, 3.1.7.x, 3.1.8 e 2.3.1 atribuída ao presidente por 'de minha relatoria'."
+ ]
+}

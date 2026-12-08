@@ -17,7 +17,7 @@ SLUG = sys.argv[1]; HOJE = datetime.date.today()
 PAST = f"clientes/_prospeccao/{SLUG}"; EMP = json.load(open(f"{PAST}/empresa.json", encoding="utf-8"))
 AG = (arg("--ag") or (EMP.get("agencias") or ["aneel"])[0]).lower(); MARCA = arg("--marca") or "iris"
 os.environ["MARCA_PARCEIRO"] = MARCA
-if MARCA != "circle": os.environ["LOGO_PARCEIRO_B"] = f"docs/marca/{MARCA}/logo_{MARCA}_branco.png"; os.environ["LOGO_PARCEIRO_P"] = f"docs/marca/{MARCA}/logo_{MARCA}_azul.png"
+if MARCA in ("iris",): os.environ["LOGO_PARCEIRO_B"] = f"docs/marca/{MARCA}/logo_{MARCA}_branco.png"; os.environ["LOGO_PARCEIRO_P"] = f"docs/marca/{MARCA}/logo_{MARCA}_azul.png"
 NOME = d.NOME_AG.get(AG, AG.upper()); SETOR = d.SETOR_AG.get(AG); D = "data" if AG == "antt" else f"data/{AG}"
 nome_curto = re.sub(r"\s*\(DEMONSTRA[CÇ][AÃ]O\)", "", EMP["nome"]).split("(")[0].strip()
 LOGO = EMP.get("logo") if EMP.get("logo") and os.path.exists(EMP["logo"]) else None
