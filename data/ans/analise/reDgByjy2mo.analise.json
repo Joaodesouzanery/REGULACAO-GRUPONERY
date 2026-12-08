@@ -1,0 +1,37 @@
+{
+  "meta": {"video_id": "reDgByjy2mo", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "9ª Reunião Extraordinária da Diretoria Colegiada (DICOL)",
+    "data": "2024-09-20",
+    "formato": "presencial/transmitida",
+    "presidente_da_sessao": "Jorge Aquino (Diretor-Presidente)",
+    "diretores_presentes": ["Jorge Aquino", "Maurício Nunes", "Alexandre Fioranelli", "Paulo Rebello"],
+    "ausentes": ["Eliane Medeiros (férias)"],
+    "observacoes": ["Pauta de item único da Diretoria de Gestão: resolução administrativa sobre o Programa de Gestão e Desempenho (PGD) da ANS, com vigência prevista a partir de 1º de outubro de 2024 para teste do sistema (prazo do governo: 31/10).", "Título do vídeo indica 2024-09-21; na fala de abertura o presidente cita 20 de setembro de 2024, data adotada."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:02:10",
+      "processo": "", "interessado": "Diretoria de Gestão (DIGES)",
+      "assunto": "Proposta de edição de resolução administrativa sobre o Programa de Gestão e Desempenho (PGD) no âmbito da ANS, com ratificação da revogação da portaria de 24/05/2022",
+      "tema": ["institucional", "programa de gestão e desempenho (PGD)", "regulação normativa interna", "servidores / teletrabalho"],
+      "relator": "Jorge Aquino",
+      "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Apresentação técnica sobre o novo PGD (modalidades presencial e teletrabalho, ciclo trimestral de entregas e plano mensal, regras para exterior, presencial obrigatório para estágio probatório e movimentados, política de consequência). Aprovadas as duas minutas, com ajuste sugerido por Maurício Nunes: servidores designados para acompanhar os novos especialistas devem ser do mesmo cargo (especialistas em regulação).",
+      "votos": [
+        {"diretor": "Jorge Aquino", "voto": "relator, aprova (ratifica revogação da portaria de 2022 e aprova as minutas da resolução administrativa)", "ts": "0:15:21", "justificativa": "norma construída de forma participativa; urgência para testar o sistema em outubro", "confianca": "media"},
+        {"diretor": "Maurício Nunes", "voto": "aprova com sugestão de ajuste", "ts": "0:19:53", "justificativa": "sugeriu que os servidores designados para acompanhar o estágio probatório dos 35 novos especialistas sejam do mesmo cargo, por simetria de competências; a área aceitou incluir no texto", "confianca": "alta"},
+        {"diretor": "Alexandre Fioranelli", "voto": "de acordo, acompanha", "ts": "0:20:25", "confianca": "media"},
+        {"diretor": "Paulo Rebello", "voto": "acompanha o voto do presidente", "ts": "0:20:45", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Número de processo não legível na legenda (citam-se minutas 3072/3047, incerto).",
+    "Presidente da sessão é Jorge Aquino (se identifica ao abrir); voto do presidente identificado pelo contexto, confiança media.",
+    "A fala de Paulo Rebello aparece sem nome na legenda; atribuída pela ordem de votação e saudações; confiança media.",
+    "Data: título 2024-09-21 vs fala de abertura 20/09/2024.",
+    "Apresentador técnico (Carlos) e procurador (Daniel) não são diretores."
+  ]
+}
