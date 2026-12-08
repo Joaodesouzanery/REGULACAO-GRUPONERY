@@ -26,12 +26,6 @@ ASSOC = 10  # associados atendidos considerados para dividir a infraestrutura
 
 AG_TXT = "ANEEL, ANP, ANM, ANTT, ANTAQ (federais) e ARTESP (estadual: Diário Oficial do Estado, pautas e atas)"
 COTAS = [
-    dict(nome="Apoiador", valor=5000, total=1330, publico="Escritórios", ag=1, proc=0, peso=0.5, tokens_m=2.5,
-         docs=[("Semana 1", "Diretoria e mandatos da agência de interesse", "quem decide, fim de mandato, vagas, substitutos, ato no Diário Oficial"),
-               ("Semana 2", "Temas mais votados do mês", "contagem por tema e 3 decisões de destaque com link no minuto"),
-               ("Semana 3", "Decisões do mês no tema do associado", "1 página com cada decisão, relator e resultado"),
-               ("Semana 4", "Agenda do mês seguinte", "reuniões previstas e pautas publicadas")],
-         nota="Cota de entrada para trazer associados ao IRIS: serviço praticamente a preço de custo, com taxa de gestão mínima. Versão reduzida possível (3 documentos/mês), com piso de R$ 1.000."),
     dict(nome="Bronze", valor=10000, total=2150, publico="Escritórios", ag=1, proc=1, peso=0.7, tokens_m=4,
          docs=[("Semana 1", "Diretoria e mandatos + Raio-X do processo", "linha do tempo, etapa atual, relator, prazo esperado × 20 casos parecidos"),
                ("Semana 2", "Temas mais votados + atualização do Raio-X", "o que a diretoria decidiu e o que mudou no processo"),

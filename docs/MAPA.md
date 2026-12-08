@@ -43,6 +43,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `consulta.py` | Consulta a base: perfil por diretor/tema, busca de texto e lista de itens com citação (link do YouTube no minuto). Uso: consulta.py perfil "Alex Azevedo" [--tema onibus] consulta.py ficha "Lucas… |
 | `contatos_mac.py` | Completa contatos INSTITUCIONAIS dos prospects abrindo o site oficial de cada empresa (rodar NO MAC: a nuvem é bloqueada). LGPD: guarda só e-mail genérico do domínio da empresa (contato@, ri@,… |
 | `contatos_xlsx.py` | Junta documentos/comercial/contatos_*.csv numa planilha com uma aba por bloco: documentos/comercial/prospects_contatos.xlsx. |
+| `cotas_produtos.py` | Gera a pasta «COTAS - PRODUTOS/» na raiz: uma subpasta por cota (Bronze, Prata, Ouro, Platinum; sem Apoiador desde 08/12/2026) e um .md por documento entregue (semana 1–4 e mensais), com o que traz e… |
 | `cruzar_atas.py` | Cruza as análises (vídeos) com as atas oficiais. Uso: bash pipeline/ag.sh anm python3 pipeline/cruzar_atas.py Entrada: data/atas/indice_atas.json (tipo ROP/REP, numero, data, itens[id, relator,… |
 | `dashboard.py` | Dashboard HTML (protótipo estático) — Monitoramento de Processos Regulatórios, 8 abas, dados reais embutidos, design Grupo Nery. Uso: python3 pipeline/dashboard.py clientes/<x>/<pasta> →… |
 | `dashboard_demo.py` | Dashboard DEMO de Monitoramento de Processos Regulatórios (Circle / IRIS / Grupo Nery) — 8 abas, 3 camadas (Monitorar → Analisar → Antecipar). Dado PÚBLICO real da base (ANTT) de um grupo… |
