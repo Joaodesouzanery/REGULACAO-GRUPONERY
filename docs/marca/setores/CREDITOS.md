@@ -78,3 +78,6 @@ Novas fotos via Openverse (fonte Wikimedia Commons). Linhas com "=" reutilizam a
 | kit/glp_capa.jpg | Gas cylinder carrier in Hyderabad | Jay.Jarosz | CC BY-SA 4.0 | https://commons.wikimedia.org/w/index.php?curid=143325732 |
 | kit/glp_divisor_1.jpg | Omera 12kg Cylinders | Manjarul.hasan | CC BY-SA 4.0 | https://commons.wikimedia.org/w/index.php?curid=95283773 |
 | kit/glp_divisor_2.jpg | Truck loaded with lpg in narayangonj2 | Wasiul Bahar | CC BY-SA 4.0 | https://commons.wikimedia.org/w/index.php?curid=130634803 |
+| kit/telecom_capa.jpg | Base Transceiver Station | Hasan Iqbal | CC BY 3.0 | https://commons.wikimedia.org/w/index.php?curid=73794000 |
+| kit/telecom_divisor_1.jpg | Telecommunications Tower Leipzig | Tobias Hanf | CC BY-SA 3.0 | https://commons.wikimedia.org/w/index.php?curid=71458212 |
+| kit/telecom_divisor_2.jpg | 139 Server Room 01 | Indrajit Das | CC BY-SA 3.0 | https://commons.wikimedia.org/w/index.php?curid=65122033 |
