@@ -75,3 +75,6 @@ Novas fotos via Openverse (fonte Wikimedia Commons). Linhas com "=" reutilizam a
 | kit/petroleo_gas_capa.jpg | Oil platform P-51 (Brazil) | Divulgação Petrobras / ABr | CC BY 3.0 | https://commons.wikimedia.org/w/index.php?curid=5621984 |
 | kit/petroleo_gas_divisor_1.jpg | ONGC Oil Platform | Nandu Chitnis from Pune, India | CC BY 2.0 | https://commons.wikimedia.org/w/index.php?curid=9347333 |
 | kit/petroleo_gas_divisor_2.jpg | Laika ac Isla Oil Refinery (11693347275) | Laika ac from USA | CC BY-SA 2.0 | https://commons.wikimedia.org/w/index.php?curid=31721345 |
+| kit/glp_capa.jpg | Gas cylinder carrier in Hyderabad | Jay.Jarosz | CC BY-SA 4.0 | https://commons.wikimedia.org/w/index.php?curid=143325732 |
+| kit/glp_divisor_1.jpg | Omera 12kg Cylinders | Manjarul.hasan | CC BY-SA 4.0 | https://commons.wikimedia.org/w/index.php?curid=95283773 |
+| kit/glp_divisor_2.jpg | Truck loaded with lpg in narayangonj2 | Wasiul Bahar | CC BY-SA 4.0 | https://commons.wikimedia.org/w/index.php?curid=130634803 |
