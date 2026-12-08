@@ -5,6 +5,7 @@ Uso: python3 pipeline/demonstrativo.py <slug> [--ag aneel] [--marca iris|circle|
 Páginas: 1 capa + 4 números · 2 Controle da diretoria (5 cadeiras: Diretoria-Geral, 2, 3, 4, 5) · 3 Diretoria em exercício ·
          4 Onde a empresa está hoje (Painel 01 decidiu · 02 em aberto · 03 a seguir) · 5 Desfechos, falas e calendário · 6 Cobertura e conferência.
 Tudo aberto; só a PREVISÃO DE VOTO fica de fora. Rótulos factuais (desfecho.ROT_CURTO), nunca «a favor/contra a empresa». Links: diretores_lib.link_video/seg_link."""
+import unicodedata
 import sys, os, re, json, subprocess, datetime, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(RAIZ)
@@ -203,6 +204,7 @@ S.append(d.tecnica("03 · " + ("O tema da empresa na diretoria (a empresa não �
                    d.whitepaper("", [("O que a diretoria decidiu", '<div class="dense">' + p1 + (TEMA_TAB if PERFIL else "") + "</div>"), ("O que está em aberto" + (f" ({min(2, len(abertos))} de {len(abertos)})" if len(abertos) > 2 else ""), '<div class="dense">' + p2 + "</div>"), ("O que vem a seguir", p3)]), AG,
                    "Resultado = o que consta na reunião, sem juízo de ganho ou perda. Em aberto = última etapa é vista, retirada ou adiamento, sem decisão posterior localizada. Legenda automática: nomes e valores podem errar.", LOGO))
 # Desfechos, falas, calendário
+RANK = (f'<h3 class="h3s">{E(EMP.get("ranking_titulo", "Empresas que mais aparecem"))}</h3>' + d.tabela(["Empresa (interessada)", "Itens na diretoria"], [[E(a), str(b)] for a, b in EMP["ranking"]])) if EMP.get("ranking") else ""
 cont = collections.Counter(rot(i) for i in ITS)
 cand = []
 for i in ITS[:80]:
@@ -220,6 +222,10 @@ S.append(d.tecnica("04 · Desfechos, falas e calendário", ("Como terminam os pr
                            d.conceito("", "O que foi dito", "trechos literais, com link no minuto", texto="".join(falas) or "<p>Nas reuniões analisadas, nenhum diretor comentou estes itens em fala própria (foram votados com o relator). Os links no minuto de cada decisão estão na página anterior.</p>"),
                            d.conceito("", "Datas", "calendário oficial e fins de mandato", texto=datas or "<p>Sem datas futuras registradas.</p>"), cols=3) + TEMA_TAB + notas, AG,
                    "Rótulos são o resultado registrado na reunião; «Aprovado» inclui decisões unânimes. Votos e trechos conferidos por amostra contra a transcrição (≈94–95% de concordância nos votos por diretor).", LOGO))
+if RANK:   # página própria: quem são as empresas do setor (documento setorial)
+    S.append(d.tecnica("04b · Quem são as empresas", EMP.get("ranking_titulo", "Empresas que mais aparecem"), '<div class="dense">' + (d.grade(d.conceito("", "Na diretoria da ANTT", "itens em que a empresa é interessada", texto=d.tabela(["Empresa", "Itens"], [[E(a), str(b)] for a, b in EMP["ranking"]])),
+                       d.conceito("", EMP.get("ranking2_titulo", ""), EMP.get("ranking2_nota", ""), texto=d.tabela(["Grupo", "Mercados"], [[E(a), E(b)] for a, b in EMP["ranking2"]])), cols=2) if EMP.get("ranking2") else d.tabela(["Empresa (interessada)", "Itens na diretoria"], [[E(a), str(b)] for a, b in EMP["ranking"]])) + "</div>", AG,
+                       EMP.get("ranking_nota", "Contagem de itens da diretoria em que a empresa é interessada (legenda automática: grafias podem variar; grupos não somados)."), LOGO))
 # Cobertura
 V_ = [json.loads(l) for l in open(f"{D}/videos.jsonl") if l.strip()]
 FALTA = sum(1 for v in V_ if v.get("tipo") == "diretoria" and not v.get("duplicata_de") and (v.get("data") or "9") >= "2018" and os.path.exists(f"{D}/transcricoes/{v['id']}.json")
@@ -255,7 +261,7 @@ S.append(d.tecnica("06 · Cobertura e conferência", "Até onde vai a base e o q
                    '<h3 class="h3s">Cobertura por ano (do mais recente ao mais antigo)</h3><div class="dense">' + tab_ano + "</div>", AG,
                    ("* menos de 5 itens no ano: amostra pequena. " if any(0 < v_ < 5 for v_ in it_ano.values()) else "") + f"Reuniões da agência analisadas de {fmtd(ini_base)} a {fmtd(ult_base)}; último item da empresa em {fmtd(max(ds))}. Fontes: vídeos oficiais, pautas e calendário da agência, Senado e Diário Oficial."))
 S.append(d.fim("Demonstrativo com dados públicos. Previsões de voto, alertas no dia da pauta, raio-X dos processos e boletim mensal fazem parte do serviço contratado.", EMP.get("contato", "Grupo Nery"), KIT["capa"]))
-saida = f"{PAST}/demonstrativo/DEMO_{re.sub(r'[^A-Z0-9]+', '_', nome_curto.upper()).strip('_')}_Demonstrativo" + (f"_{arg('--versao')}" if arg("--versao") else "")
+saida = f"{PAST}/demonstrativo/DEMO_{re.sub(r'[^A-Z0-9]+', '_', unicodedata.normalize('NFKD', nome_curto.upper()).encode('ascii', 'ignore').decode()).strip('_')}_Demonstrativo" + (f"_{arg('--versao')}" if arg("--versao") else "")
 # páginas opcionais por empresa (empresa.json "sem_pagina": ["desfechos"]): remove e renumera as seções seguintes
 if "desfechos" in (EMP.get("sem_pagina") or []):
     S = [h for h in S if "04 · Desfechos, falas e calendário" not in h]
