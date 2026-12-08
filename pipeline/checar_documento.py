@@ -2,7 +2,7 @@
 """Testes automáticos de documento de cliente/demo (HTML ou PDF). Exit 1 se algum teste GRAVE falhar.
 Uso: python3 pipeline/checar_documento.py <arquivo.html|.pdf> [...] [--demo] [--paginas 6-7]
 Catálogo dos erros: docs/erros_documentos.md."""
-import re, sys, html as H
+import json, re, sys, html as H
 
 def texto_de(caminho):
     if caminho.lower().endswith(".pdf"):
@@ -88,6 +88,12 @@ def checar(caminho, demo=False, paginas=None):
     if demo and caminho.lower().endswith(".pdf"):
         sem = [i for i, t in enumerate(pags, 1) if not re.search(r"DEMONSTRA[CÇ][AÃ]O", t, re.I)]
         if sem: err(sem[0], f"selo ausente em {len(sem)} página(s): {sem[:10]}")
+    # 08/12/2026: setor errado (ex.: Copa Energia é GLP, não geração de energia). --empresa clientes/.../empresa.json com perfil.palavras_proibidas
+    if "--empresa" in sys.argv:
+        _emp = json.load(open(sys.argv[sys.argv.index("--empresa") + 1], encoding="utf-8"))
+        for w in (_emp.get("perfil") or {}).get("palavras_proibidas", []):
+            for i, t in enumerate(pags[:3], 1):
+                if re.search(w, re.sub(r"\s+", " ", t), re.I): err(i, f"setor errado para a empresa: «{w}» (perfil.nao_e)")
     return erros, avisos
 
 def main():
