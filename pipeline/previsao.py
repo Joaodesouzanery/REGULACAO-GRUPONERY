@@ -6,6 +6,7 @@ Uso: python3 pipeline/previsao.py <agencia> "<alias1|alias2>"   (ou importe calc
 import sqlite3, sys, re, datetime, collections
 
 DB = {"antt": "data/regulacao.db", "anm": "data/anm/regulacao.db", "antaq": "data/antaq/regulacao.db", "aneel": "data/aneel/regulacao.db", "anp": "data/anp/regulacao.db"}
+for _a in ("anatel", "anvisa", "ans", "ana", "anac", "anpd"): DB.setdefault(_a, f"data/{_a}/regulacao.db")
 ACOMP = ("acompanha", "revisor_acompanha")
 DIV = ("vencido", "revisor_diverge")
 
