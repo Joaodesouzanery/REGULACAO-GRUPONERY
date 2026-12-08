@@ -144,7 +144,7 @@ def decidido_depois(i):
     return False
 abertos = [i for i in ult_por_proc.values() if classe(i) in DF.SEM_DECISAO and not decidido_depois(i)]
 cal = [x for x in ld(f"{D}/calendario.json", []) if max(nc.dias_reuniao(x)) >= HOJE.isoformat()][:3]
-fins = [(o["nome"], o.get("fim_legal")) for cd in pm.cadeiras(AG, HOJE) for o in cd["ocupantes"] if not o.get("saida") and o.get("fim_legal") and HOJE.isoformat() <= o["fim_legal"] <= (HOJE + datetime.timedelta(days=460)).isoformat()]
+fins = [(o["nome"], o.get("fim_legal")) for cd in pm.cadeiras(AG, HOJE) for o in cd["ocupantes"] if not o.get("saida") and o.get("fim_legal") and HOJE.isoformat() <= o["fim_legal"] <= (HOJE + datetime.timedelta(days=1200)).isoformat()][:4]
 unan = sum(1 for i in decididos if not c.execute("select 1 from votos where item_id=? and categoria in ('vencido','revisor_diverge')", (i["id"],)).fetchone())
 def pauta_da_empresa():
     out = []; semfonte = None
@@ -161,7 +161,7 @@ PERFIL = EMP.get("perfil") or {}   # 08/12/2026: etapa 0 obrigatória (atividade
 if not PERFIL: print("AVISO: empresa.json sem «perfil» (etapa 0 do /demo: agente pesquisador-empresa)")
 S.append(d.capa(os.environ.get("FOTO_CAPA") or KIT["capa"], EMP.get("foco", "50% 55%"), f"Demonstrativo de Inteligência Regulatória · {NOME}", nome_curto, EMP.get("subtitulo") or f"Diretoria e decisões da {NOME} que envolvem a empresa", (E(PERFIL["resumo_capa"]) + " · " if PERFIL.get("resumo_capa") else "") + "Exemplo com dados públicos: reuniões da diretoria, atos do Diário Oficial e páginas oficiais da agência.",
                 [(len(decididos), f"{'decisão' if len(decididos) == 1 else 'decisões'} da diretoria{' no tema da empresa (não é parte)' if SO_TEMA else ''} desde {fmtd(ITS[-1]['data'])[-4:]}" + (" (n baixo)" if len(decididos) < 20 else "")), (f"{100 * unan / max(len(decididos), 1):.0f}%" if len(decididos) >= 5 else f"{unan} de {len(decididos)}", "decididas sem voto divergente" + (f" ({unan} de {len(decididos)})" if len(decididos) >= 5 else "") + (" (n baixo)" if len(decididos) < 20 else "")),
-                 (" · ".join(fmtd(x["data"])[:5] for x in cal) or "a divulgar", "próximas reuniões da diretoria"), (len(abertos), "processos " + ("do tema " if SO_TEMA else "") + "sem decisão posterior localizada (vista, retirada ou adiamento)")], LOGO))
+                 ((" · ".join(fmtd(x["data"])[:5] for x in cal), "próximas reuniões da diretoria") if cal else (fmtd(c.execute("select max(data) from reunioes").fetchone()[0]), "última reunião analisada (base atualizada até ela)")), (len(abertos), "processos " + ("do tema " if SO_TEMA else "") + "sem decisão posterior localizada (vista, retirada ou adiamento)")], LOGO))
 def renum(h, n, de, para):  # número da pílula e rótulo do cabeçalho da página
     return re.sub(r'<span class="tnum">\d+</span>', f'<span class="tnum">{n:02d}</span>', h.replace(de, para), count=1)
 S.append(renum(F["cadeiras"], 1, "02 · Mandatos", "01 · Controle da diretoria"))
@@ -207,7 +207,7 @@ cont = collections.Counter(rot(i) for i in ITS)
 cand = []
 for i in ITS[:80]:
     v = fala(i, 3)
-    if v and RXE.search(v["trecho"]): cand.append((pontos(v, i), i["data"], i, v))
+    if v and (RXE.search(v["trecho"]) or (SO_TEMA and len(v["trecho"]) >= 50)): cand.append((pontos(v, i), i["data"], i, v))
 falas = []
 for _, _, i, v in sorted(cand, key=lambda x: (x[0], x[1]), reverse=True)[:2]:
     falas.append(d.citacao(corta(v["trecho"], 260), v["diretor"], f'{sessao(i)} · {fmtd(i["data"])}', minuto(i, v)))
@@ -217,7 +217,7 @@ try: notas = d.notas_box(nc.notas(AG, EMP, list(reversed(ITS)), cal, pm.cadeiras
 except Exception as e: notas = ""; print("aviso: notas_cliente falhou:", e, file=sys.stderr)
 S.append(d.tecnica("04 · Desfechos, falas e calendário", ("Como terminam os processos do tema da empresa" if SO_TEMA else "Como terminam os processos da empresa") + " e o que vem pela frente",
                    d.grade(d.conceito("", "Desfechos desde " + fmtd(ITS[-1]["data"])[-4:], f"{len(ITS)} {'item' if len(ITS) == 1 else 'itens'} {'no tema da empresa' if SO_TEMA else 'da empresa'}", texto=d.rosca(dict(cont.most_common()), "itens")),
-                           d.conceito("", "O que foi dito", "trechos literais, com link no minuto", texto="".join(falas) or "<p>Sem trecho literal com mais de 80 caracteres nos itens decididos.</p>"),
+                           d.conceito("", "O que foi dito", "trechos literais, com link no minuto", texto="".join(falas) or "<p>Nas reuniões analisadas, nenhum diretor comentou estes itens em fala própria (foram votados com o relator). Os links no minuto de cada decisão estão na página anterior.</p>"),
                            d.conceito("", "Datas", "calendário oficial e fins de mandato", texto=datas or "<p>Sem datas futuras registradas.</p>"), cols=3) + TEMA_TAB + notas, AG,
                    "Rótulos são o resultado registrado na reunião; «Aprovado» inclui decisões unânimes. Votos e trechos conferidos por amostra contra a transcrição (≈94–95% de concordância nos votos por diretor).", LOGO))
 # Cobertura

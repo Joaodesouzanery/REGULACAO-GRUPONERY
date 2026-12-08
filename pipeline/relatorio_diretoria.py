@@ -243,6 +243,9 @@ def pg_cadeiras():
                 info = f"Titular{' · ' + str(atual['ordem_mandato']) + 'º mandato' if atual.get('ordem_mandato') else ''} · mandato {fd(atual['inicio'])} → {fd(atual['fim_legal'])}" + (f" · posse {fd(atual['posse'])}" if atual.get("posse") and atual["posse"] != atual["inicio"] else "")
             else:
                 info = f"{E(vaga_texto(cd).split(',')[0].capitalize())} · designação em {fd(atual['inicio'])}, sem prazo fixo"
+            _outra = next((c2 for c2 in CAD if c2 is not cd for o2 in c2["ocupantes"] if o2["nome"] == atual["nome"] and not o2.get("saida")), None)
+            if _outra:   # mesma pessoa em duas cadeiras (titular numa, interina na outra): diz que acumula, sem parecer duas pessoas
+                info += f" · acumula: {'titular da cadeira ' + _outra['cadeira'] if not eh_tit(atual) else 'interino(a) na ' + _outra['cadeira']}"
             row = re.sub(r'(<div class="qa">.*?<div>)<b>(.*?)</b><span>.*?</span><span>.*?</span><span>.*?</span></div>', lambda m_: f'{m_.group(1)}<b>{m_.group(2)}</b><span>{info}</span><span>{ato_l}</span></div>', row, count=1, flags=re.S)
         else:
             row = row.replace("sem titular em exercício", E(vaga_texto(cd)))
