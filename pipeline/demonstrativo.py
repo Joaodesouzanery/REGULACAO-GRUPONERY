@@ -47,11 +47,13 @@ if EMP.get("incluir_se_parte"):   # empresa nomeada como interessada (intervenie
     _extra = [r for r in c.execute("select i.*, r.numero, r.data, r.video_id from itens i join reunioes r on r.id=i.reuniao_id where r.data>='2018-01-01' and i.interessado is not null order by r.data, i.id")
               if r["id"] not in _ids and _rxe.search(RE.nucleo(r["interessado"]))]
     ITS = RE.dedup(sorted(ITS + _extra, key=lambda r: (r["data"], r["id"])))
-SO_TEMA = False
-if not ITS and EMP.get("regex_tema"):   # empresa nunca é parte: o demo mostra o TEMA dela, rotulado «a empresa não é parte»
+SO_TEMA = False; PARTE = list(ITS)   # itens em que a entidade é parte (podem ser poucos)
+if (not ITS or EMP.get("modo_tema")) and EMP.get("regex_tema"):   # empresa nunca é parte: o demo mostra o TEMA dela, rotulado «a empresa não é parte»
     _RXT = re.compile(EMP["regex_tema"], re.I); SO_TEMA = True
     ITS = [i for i in RE.itens(c, {"regex_entidade": ".*"}) if i["data"] >= EMP.get("tema_desde", "2023-01-01") and _RXT.search(i["assunto"] or "") and not (EMP.get("regex_tema_excluir") and re.search(EMP["regex_tema_excluir"], i["assunto"] or "", re.I))]
+    _ids = {i["id"] for i in ITS}; ITS = sorted(ITS + [i for i in PARTE if i["id"] not in _ids], key=lambda r: (r["data"], r["id"]))
 ITS = list(reversed(ITS))
+NPL = (f"(a entidade é parte de {len(PARTE)} {'item' if len(PARTE) == 1 else 'itens'})" if PARTE else "(a empresa não é parte)")
 if not ITS and not EMP.get("regex_tema"): sys.exit(f"Nenhum item da empresa em {AG}: confira regex_entidade/aliases em empresa.json")
 PREP = {"de", "da", "do", "das", "dos", "e", "a", "o", "as", "os", "para", "por", "em", "na", "no", "nas", "nos", "com", "ao", "à", "que", "ou", "um", "uma", "sobre", "pela", "pelo", "via"}
 def corta(t, n):
@@ -161,7 +163,7 @@ S = []
 PERFIL = EMP.get("perfil") or {}   # 08/12/2026: etapa 0 obrigatória (atividade real da empresa, com fonte)
 if not PERFIL: print("AVISO: empresa.json sem «perfil» (etapa 0 do /demo: agente pesquisador-empresa)")
 S.append(d.capa(os.environ.get("FOTO_CAPA") or KIT["capa"], EMP.get("foco", "50% 55%"), f"Demonstrativo de Inteligência Regulatória · {NOME}", nome_curto, EMP.get("subtitulo") or f"Diretoria e decisões da {NOME} que envolvem a empresa", (E(PERFIL["resumo_capa"]) + " · " if PERFIL.get("resumo_capa") else "") + "Exemplo com dados públicos: reuniões da diretoria, atos do Diário Oficial e páginas oficiais da agência.",
-                [(len(decididos), f"{'decisão' if len(decididos) == 1 else 'decisões'} da diretoria{' no tema da empresa (não é parte)' if SO_TEMA else ''} desde {fmtd(ITS[-1]['data'])[-4:]}" + (" (n baixo)" if len(decididos) < 20 else "")), (f"{100 * unan / max(len(decididos), 1):.0f}%" if len(decididos) >= 5 else f"{unan} de {len(decididos)}", "decididas sem voto divergente" + (f" ({unan} de {len(decididos)})" if len(decididos) >= 5 else "") + (" (n baixo)" if len(decididos) < 20 else "")),
+                [(len(decididos), f"{'decisão' if len(decididos) == 1 else 'decisões'} da diretoria{(' no tema da entidade ' + NPL) if SO_TEMA else ''} desde {fmtd(ITS[-1]['data'])[-4:]}" + (" (n baixo)" if len(decididos) < 20 else "")), (f"{100 * unan / max(len(decididos), 1):.0f}%" if len(decididos) >= 5 else f"{unan} de {len(decididos)}", "decididas sem voto divergente" + (f" ({unan} de {len(decididos)})" if len(decididos) >= 5 else "") + (" (n baixo)" if len(decididos) < 20 else "")),
                  ((" · ".join(fmtd(x["data"])[:5] for x in cal), "próximas reuniões da diretoria") if cal else (fmtd(c.execute("select max(data) from reunioes").fetchone()[0]), "última reunião analisada (base atualizada até ela)")), (len(abertos), "processos " + ("do tema " if SO_TEMA else "") + "sem decisão posterior localizada (vista, retirada ou adiamento)")], LOGO))
 def renum(h, n, de, para):  # número da pílula e rótulo do cabeçalho da página
     return re.sub(r'<span class="tnum">\d+</span>', f'<span class="tnum">{n:02d}</span>', h.replace(de, para), count=1)
@@ -187,21 +189,21 @@ def linha_dec(i):
     if classe(i) in DF.SEM_DECISAO and i["data"] < (HOJE - datetime.timedelta(days=730)).isoformat(): extra = (extra + "; " if extra else "") + f"item de {i['data'][:4]}: desfecho possivelmente fora da base"
     return [f'{fmtd(i["data"])}<br><span style="color:#6B7780">{E(sessao(i))}</span>', E(corta(i["assunto"], 62)) + (f'<br><span style="color:#6B7780">{E(extra)}</span>' if extra else ""), E(nome_rel(i["relator"]) or "—"), f"<b>{E(rot(i))}</b>", (f"<i>{tr}</i> " if tr else "") + f'<a href="{minuto(i, v)}">▶ minuto</a>']
 cab5 = ["Sessão", "Assunto", "Relator", "Resultado", "Trecho e vídeo"]; l5 = ["17%", "31%", "11%", "11%", "30%"]
-p1 = d.tabela(cab5, [linha_dec(i) for i in decididos[:2]], l5)
+p1 = d.tabela(cab5, [linha_dec(i) for i in decididos[:(1 if SO_TEMA and PARTE else 2)]], l5)
 TEMA_ITS = []; TEMA_TAB = ""
 if len(decididos) < 6 and EMP.get("regex_tema") and not SO_TEMA:   # poucos itens da empresa: mostra também as últimas decisões da diretoria no TEMA dela (rotulado)
     vistos = {i["id"] for i in ITS}; RXT = re.compile(EMP["regex_tema"], re.I)
     TEMA_ITS = [i for i in reversed(RE.itens(c, {"regex_entidade": ".*"})) if i["id"] not in vistos and RXT.search(i["assunto"] or "") and DF.eh_decisao(i["resultado"])][:(1 if PERFIL else 2)]
     TEMA_TAB = (f'<h3 class="h3s">No tema da empresa (a empresa não é parte)</h3>' + d.tabela(cab5, [linha_dec(x) for x in TEMA_ITS], l5)) if TEMA_ITS else ""
-p2 = d.tabela(cab5, [linha_dec(i) for i in abertos[:2]], l5) if abertos else "<p>Nenhum processo da empresa ficou sem decisão posterior localizada nas reuniões analisadas.</p>"
+p2 = d.tabela(cab5, [linha_dec(i) for i in abertos[:(1 if SO_TEMA and PARTE else 2)]], l5) if abertos else "<p>Nenhum processo da empresa ficou sem decisão posterior localizada nas reuniões analisadas.</p>"
 if PAUTA:
     p3 = d.agenda_cards(cal, 3) + d.tabela(["Reunião", "Item", "Assunto", "Relator"], [[f'{E(str(p.get("reuniao")))}ª · {fmtd(p.get("data"))}', E(str(it.get("item"))), E(corta(it.get("assunto"), 130)), E(it.get("relator") or "—")] for p, it in PAUTA[:3]], ["17%", "7%", "60%", "16%"])
 else:
     ult_cal = max((p for p in ld(f"{D}/calendario.json", [])), key=lambda x: x["data"], default=None)
     p3 = (d.agenda_cards(cal, 3) if cal else "<p>Calendário das próximas reuniões ainda não divulgado pela agência.</p>") + (f"<p>Pauta com item da empresa: <b>não localizada</b> em {NOME} até {fmtd(HOJE.isoformat())}.</p>" if __import__("glob").glob(f"{D}/pautas/*.json") else "<p>Pauta da próxima reunião ainda não conferida: a agência a publica poucos dias antes.</p>")
 QUEM = (f'<p style="margin:0 0 6px"><b>Quem é:</b> {E(PERFIL.get("atividade",""))}' + (f' · <b>Onde regula:</b> ' + E("; ".join(f'{a["sigla"]} ({a["por_que"]})' for a in PERFIL.get("agencias", [])[:3])) if PERFIL.get("agencias") else "") + "</p>") if PERFIL else ""
-S.append(d.tecnica("03 · " + ("O tema da empresa na diretoria (a empresa não é parte)" if SO_TEMA else "Onde a empresa está hoje na diretoria"), "O que decidiu, o que está em aberto e o que vem a seguir",
-                   d.whitepaper("", [("O que a diretoria decidiu", '<div class="dense">' + p1 + (TEMA_TAB if PERFIL else "") + "</div>"), ("O que está em aberto" + (f" ({min(2, len(abertos))} de {len(abertos)})" if len(abertos) > 2 else ""), '<div class="dense">' + p2 + "</div>"), ("O que vem a seguir", p3)]), AG,
+S.append(d.tecnica("03 · " + ("O tema da entidade na diretoria " + NPL if SO_TEMA else "Onde a empresa está hoje na diretoria"), "O que decidiu, o que está em aberto e o que vem a seguir",
+                   d.whitepaper("", [("O que a diretoria decidiu", '<div class="dense">' + ((f'<p style="margin:0"><b>Onde a entidade é parte</b></p>' + d.tabela(cab5, [linha_dec(x) for x in reversed(PARTE)][:2], l5) + '<p style="margin:.04in 0 0"><b>No tema</b></p>') if SO_TEMA and PARTE else "") + p1 + (TEMA_TAB if PERFIL else "") + "</div>"), ("O que está em aberto" + (f" ({min(2, len(abertos))} de {len(abertos)})" if len(abertos) > 2 else ""), '<div class="dense">' + p2 + "</div>"), ("O que vem a seguir", p3)]), AG,
                    "Resultado = o que consta na reunião, sem juízo de ganho ou perda. Em aberto = última etapa é vista, retirada ou adiamento, sem decisão posterior localizada. Legenda automática: nomes e valores podem errar.", LOGO))
 # Desfechos, falas, calendário
 RANK = (f'<h3 class="h3s">{E(EMP.get("ranking_titulo", "Empresas que mais aparecem"))}</h3>' + d.tabela(["Empresa (interessada)", "Itens na diretoria"], [[E(a), str(b)] for a, b in EMP["ranking"]])) if EMP.get("ranking") else ""
@@ -240,7 +242,7 @@ tab_ano = d.tabela(["Ano", "Datas de reunião analisadas na agência", ("Itens n
                    [[a + ("*" if 0 < it_ano.get(a, 0) < 5 else ""), str(reun_ano.get(a, 0)), str(it_ano.get(a, 0)), str(dec_ano.get(a, 0)), str(it_ano.get(a, 0) - dec_ano.get(a, 0)), str(ab_ano.get(a, 0))] for a in anos if a >= "2018"], ["10%", "26%", "16%", "14%", "18%", "16%"])
 # ---- 8ª página: o que o cliente recebe depois (miniaturas com dados reais da empresa; sem preço e sem cota)
 _fins = sorted(fins, key=lambda x: x[1]); _ult = ITS[0] if ITS else None; _ret = [i for i in ITS if classe(i) in ("retirado", "adiado", "vista")]
-rd_it = [f"<b>Retirada de pauta, vista e adiamento:</b> {len(_ret)} de {len(ITS)} {"itens do tema da empresa (não é parte)" if SO_TEMA else "itens da empresa"} na base" + (f"; o último em {fmtd(_ret[0]['data'])}" if _ret else ""),
+rd_it = [f"<b>Retirada de pauta, vista e adiamento:</b> {len(_ret)} de {len(ITS)} {"itens do tema " + NPL if SO_TEMA else "itens da empresa"} na base" + (f"; o último em {fmtd(_ret[0]['data'])}" if _ret else ""),
          "<b>Sucessão da diretoria:</b> " + (f"o primeiro mandato a vencer é o de {E(nome_rel(_fins[0][0]))}, em {fmtd(_fins[0][1])}" if _fins else "mandatos, vagas e substitutos acompanhados cadeira por cadeira"),
          "<b>Prazo real × esperado:</b> quanto tempo cada processo leva, comparado ao histórico da agência",
          "<b>Consultas e audiências abertas</b> no setor, com a data limite"]
@@ -253,8 +255,8 @@ S.append(d.tecnica("05 · O que você recebe depois", "Radar, alerta e boletim: 
                    d.grade(d.conceito("Toda semana", "Radar de Previsibilidade", "4 sinais sobre a empresa", rd_it), d.conceito("No dia da pauta", "Alerta pré-pauta", "o que saber antes da reunião", al_it), d.conceito("Todo mês", "Boletim mensal", "5 perguntas respondidas com evidência", bo_it), cols=3) + '<div class="dense" style="margin-top:16px">' + cal_sem + "</div>", AG,
                    ("Miniaturas montadas com os dados do tema" if SO_TEMA else "Miniaturas montadas com os dados desta empresa")+". Os documentos do acompanhamento seguem o mesmo padrão de conferência: trechos literais com link no minuto e limites da base."))
 S.append(d.tecnica("06 · Cobertura e conferência", "Até onde vai a base e o que ainda falta",
-                   '<div class="dense">' + d.tabela(["Item", "Situação"], [["<b>" + ("Itens no tema da empresa (ela não é parte de nenhum)" if SO_TEMA else "Itens em que a empresa é parte ou citada") + "</b>", f"{len(ITS)} em {n_reun} datas de reunião, de {fmtd(min(ds))} a {fmtd(max(ds))}; {len(decididos)} com decisão; {len(abertos)} processos sem decisão posterior localizada"],
-                                                 ["<b>Como o recorte foi feito</b>", ("a empresa não é parte de nenhum item; entram as decisões no tema dela (palavras-chave do assunto: homologação e avaliação da conformidade de equipamentos, segurança cibernética, Open RAN), com exclusões" if SO_TEMA else "empresa como parte (interessado) ou citada no assunto, com regras de exclusão; itens em bloco não entram") + (f"; nome anterior: {EMP['nota_nome_anterior']}" if EMP.get("nota_nome_anterior") else "")],
+                   '<div class="dense">' + d.tabela(["Item", "Situação"], [["<b>" + ("Itens no tema " + NPL if SO_TEMA else "Itens em que a empresa é parte ou citada") + "</b>", f"{len(ITS)} em {n_reun} datas de reunião, de {fmtd(min(ds))} a {fmtd(max(ds))}; {len(decididos)} com decisão; {len(abertos)} processos sem decisão posterior localizada"],
+                                                 ["<b>Como o recorte foi feito</b>", (((("a entidade é parte de " + str(len(PARTE)) + " item(ns), incluído(s); ") if PARTE else "a empresa não é parte de nenhum item; ") + EMP.get("recorte_texto", "entram as decisões no tema dela, pelo assunto do item, com exclusões")) if SO_TEMA else "empresa como parte (interessado) ou citada no assunto, com regras de exclusão; itens em bloco não entram") + (f"; nome anterior: {EMP['nota_nome_anterior']}" if EMP.get("nota_nome_anterior") else "")],
                                                  ["<b>Conferência</b>", "amostra cega de votos por diretor ≈94–95% de concordância (2019–2026); trechos literais 100% encontrados na transcrição; links testados: minuto a até 15 s da fala"],
                                                  ["<b>Limites</b>", "legenda automática (nomes e valores podem errar); votos escritos completos (SEI) e itens sigilosos não estão nos vídeos; reuniões virtuais não têm vídeo" + (f"; {FALTA} vídeos de reunião da agência (a maioria clipes de 2018) ainda aguardam análise e não entram nos números" if FALTA else "")],
                                                  ["<b>Não incluído nesta peça</b>", "previsão de voto e placar (faz parte do serviço contratado)"]], ["22%", "78%"]) + "</div>" +
