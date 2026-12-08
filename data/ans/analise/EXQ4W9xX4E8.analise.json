@@ -1,0 +1,87 @@
+{
+ "meta": {"video_id": "EXQ4W9xX4E8", "fonte": "legenda automática do YouTube; texto sem quebra de falantes; ts aproximados (poucos marcadores na legenda)", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "589", "data": "2023-05-22", "formato": "videoconferência/híbrido",
+  "presidente_da_sessao": "Jorge Aquino (Diretor-Presidente; abre e conduz a sessão)",
+  "diretores_presentes": ["Jorge Aquino", "Eliane Medeiros", "Maurício Nunes", "Alexandre Fioranelli"],
+  "ausentes": [],
+  "observacoes": ["Título do vídeo traz 2023-05-23; na fala de abertura o presidente cita 22 de maio de 2023 (segunda-feira); adotada 2023-05-22.", "Minuto de silêncio por dois servidores falecidos.", "Item 7 (DIPRO/DIFIS, processo não identificado) retirado de pauta pela diretora relatora para diligência.", "Bloco de 176 processos administrativos (158 sancionadores, 15 ressarcimento ao SUS, 1 taxa de saúde suplementar, 2 parcelamentos de ressarcimento) aprovado em bloco, com abstenção dos relatores/decisores anteriores."]
+ },
+ "itens": [
+  {"id": "1", "ts": "0:02:30", "processo": "", "interessado": "Diretoria Colegiada", "assunto": "Aprovação da minuta da ata da 588ª reunião ordinária (02/05/2023)", "tema": ["institucional"], "relator": "Jorge Aquino", "resultado": "aprovado", "unanime": true,
+   "resumo_voto": "Ata aprovada por todos.",
+   "votos": [
+    {"diretor": "Eliane Medeiros", "voto": "aprovo", "ts": "0:02:35", "confianca": "alta"},
+    {"diretor": "Maurício Nunes", "voto": "aprovado", "ts": "0:02:50", "confianca": "media"},
+    {"diretor": "Alexandre Fioranelli", "voto": "aprovado", "ts": "0:03:10", "confianca": "media"},
+    {"diretor": "Jorge Aquino", "voto": "aprovado", "ts": "0:03:30", "confianca": "media"}]},
+  {"id": "2", "ts": "0:04:00", "processo": "", "interessado": "Operadoras de planos de saúde; DIOPE/DIGES (apresentação da gerente Celina)", "assunto": "Alteração da RN 530/2022 e anexo e da IN 8/2022: normas para geração e transmissão de dados cadastrais de beneficiários (SIB) e padrão XML", "tema": ["regulamentação", "planos de saúde", "SIB / dados cadastrais", "baixo impacto regulatório"], "relator": "Maurício Nunes", "resultado": "aprovado", "unanime": true,
+   "resumo_voto": "Ajustes de baixo impacto: atualização de referências após revisão do estoque regulatório (RN 543/2022), uniformização de «arquivo CNX especial» e retirada de alíneas que nunca fizeram parte do XML do SIB.",
+   "votos": [
+    {"diretor": "Maurício Nunes", "voto": "relator, aprova", "ts": "0:04:30", "justificativa": "Alteração de baixo impacto para o setor; corrige referências, retira alíneas remanescentes (também por proteção de dados) e corrige a referência ao espaço da operadora.", "confianca": "media"},
+    {"diretor": "Jorge Aquino", "voto": "aprova", "ts": "0:10:20", "confianca": "baixa"},
+    {"diretor": "Eliane Medeiros", "voto": "aprova", "ts": "0:10:20", "confianca": "baixa"},
+    {"diretor": "Alexandre Fioranelli", "voto": "aprova", "ts": "0:10:20", "confianca": "baixa"}]},
+  {"id": "3", "ts": "0:10:33", "processo": "", "interessado": "DIFIS; assessor normativo Gustavo Junqueira", "assunto": "Alteração regimental da DIFIS (organograma: nova gerência de boas práticas, fusão/extinção de unidade, novas coordenadorias) — alteração da Resolução Regimental 21/2022", "tema": ["institucional", "regimento interno", "estrutura organizacional"], "relator": "Eliane Medeiros", "resultado": "aprovado", "unanime": true,
+   "resumo_voto": "Voto 5/2023 da DIFIS pela aprovação; sem aumento de despesa nem transformação de cargos; parecer 24 da PROGE sem óbice; Despacho 221 da GGRH.",
+   "votos": [
+    {"diretor": "Eliane Medeiros", "voto": "relator, aprova", "ts": "0:16:40", "justificativa": "Proposta já apreciada na 587ª reunião; PROGE sem óbice, apontamentos formais tratados; sem aumento de despesa.", "confianca": "media"},
+    {"diretor": "Maurício Nunes", "voto": "acompanha o relator, aprova", "ts": "0:16:50", "confianca": "media"},
+    {"diretor": "Alexandre Fioranelli", "voto": "acompanha, aprova", "ts": "0:17:00", "confianca": "media"},
+    {"diretor": "Jorge Aquino", "voto": "aprova", "ts": "0:17:10", "confianca": "media"}]},
+  {"id": "4", "ts": "0:17:30", "processo": "33910.002108/2023-28", "interessado": "Classe Administradora de Benefício Ltda.", "assunto": "Termo de compromisso: fornecimento de informações sobre número de vidas administradas, para dosimetria de penas (RN 489/2022, arts. 9 e 10; IN DIFIS 1/2022)", "tema": ["fiscalização e sanções", "termo de compromisso", "administradora de benefícios"], "relator": "Eliane Medeiros", "resultado": "aprovado", "unanime": true,
+   "resumo_voto": "Itens 4, 5 e 6 votados em bloco; termos com cláusulas padronizadas, já aprovados em outras oportunidades; despacho 28/2023.",
+   "votos": [
+    {"diretor": "Eliane Medeiros", "voto": "relator, aprova", "ts": "0:17:40", "justificativa": "Cláusulas padronizadas; PROGE sem óbice jurídico.", "confianca": "media"},
+    {"diretor": "Maurício Nunes", "voto": "acompanha a relatora", "ts": "0:19:40", "confianca": "media"},
+    {"diretor": "Alexandre Fioranelli", "voto": "acompanha, de acordo", "ts": "0:19:45", "confianca": "media"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha a integralidade do voto", "ts": "0:19:50", "confianca": "media"}]},
+  {"id": "5", "ts": "0:17:30", "processo": "33910.005275/2023-21", "interessado": "Administradora de Benefícios Ltda. (nome não claro na legenda)", "assunto": "Termo de compromisso (informações sobre vidas administradas), despacho 40/2023", "tema": ["fiscalização e sanções", "termo de compromisso", "administradora de benefícios"], "relator": "Eliane Medeiros", "resultado": "aprovado", "unanime": true,
+   "resumo_voto": "Votado em bloco com os itens 4 e 6.",
+   "votos": [
+    {"diretor": "Eliane Medeiros", "voto": "relator, aprova", "ts": "0:17:40", "confianca": "media"},
+    {"diretor": "Maurício Nunes", "voto": "acompanha a relatora", "ts": "0:19:40", "confianca": "media"},
+    {"diretor": "Alexandre Fioranelli", "voto": "acompanha, de acordo", "ts": "0:19:45", "confianca": "media"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha a integralidade", "ts": "0:19:50", "confianca": "media"}]},
+  {"id": "6", "ts": "0:17:30", "processo": "33910.001721/2023-28", "interessado": "Plural Gestão em Planos de Saúde Ltda.", "assunto": "Termo de compromisso (informações sobre vidas administradas), despacho 48/2023", "tema": ["fiscalização e sanções", "termo de compromisso", "administradora de benefícios"], "relator": "Eliane Medeiros", "resultado": "aprovado", "unanime": true,
+   "resumo_voto": "Votado em bloco com os itens 4 e 5.",
+   "votos": [
+    {"diretor": "Eliane Medeiros", "voto": "relator, aprova", "ts": "0:17:40", "confianca": "media"},
+    {"diretor": "Maurício Nunes", "voto": "acompanha a relatora", "ts": "0:19:40", "confianca": "media"},
+    {"diretor": "Alexandre Fioranelli", "voto": "acompanha, de acordo", "ts": "0:19:45", "confianca": "media"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha a integralidade", "ts": "0:19:50", "confianca": "media"}]},
+  {"id": "7", "ts": "0:20:06", "processo": "", "interessado": "DIPRO (processo não identificado)", "assunto": "Processo retirado de pauta para diligência", "tema": ["retirada de pauta"], "relator": "não identificado", "resultado": "outro", "unanime": false,
+   "resumo_voto": "Retirado de pauta pelo relator para realizar diligência; sem votação.",
+   "votos": []},
+  {"id": "8", "ts": "0:20:20", "processo": "", "interessado": "Eli Lilly do Brasil Ltda.", "assunto": "Recurso administrativo contra decisão que não incorporou ao Rol o medicamento biológico (teriparatida) para osteoporose grave (voto 582/2022, 20ª reunião extraordinária de 30/09/2022; RN 465/2021)", "tema": ["recurso administrativo", "rol de procedimentos", "incorporação de tecnologia", "medicamento"], "relator": "Alexandre Fioranelli", "resultado": "recurso conhecido e não provido", "unanime": true,
+   "resumo_voto": "Conhecimento e não provimento; adota despachos 2 e 8/2023 da GGRAS como motivação; mantém a decisão por exclusão assistencial da Lei 9.656/98 (medicamento de uso domiciliar).",
+   "votos": [
+    {"diretor": "Alexandre Fioranelli", "voto": "relator, conhece e nega provimento", "ts": "0:20:30", "justificativa": "Todos os aspectos já analisados; adota a motivação referenciada (art. 50, §1º, Lei 9.784/99); medicamento de uso domiciliar é exclusão assistencial.", "confianca": "media"},
+    {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:22:40", "confianca": "media"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:22:43", "confianca": "baixa"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:22:45", "confianca": "baixa"}]},
+  {"id": "9", "ts": "0:23:28", "processo": "33902.xxx/2015 (número incerto na legenda)", "interessado": "DIOP / Diretoria de Gestão (liquidações extrajudiciais)", "assunto": "Alteração e consolidação da norma sobre contratação de serviços e outras despesas nas liquidações (RN 524/2022): atualização por IPCA (79,29%, nov/2012 a set/2022) dos valores máximos de remuneração de serviços contábeis e jurídicos (anexos 3 e 4 da RN 189/2009?); consulta pública de 45 dias com dispensa de AIR para alteração da IN 18", "tema": ["regime especial", "liquidação extrajudicial", "regulamentação", "consulta pública", "AIR"], "relator": "Jorge Aquino", "resultado": "aprovado", "unanime": true,
+   "resumo_voto": "Dispensa de AIR e consulta pública por 45 dias; atualiza valores máximos pelo IPCA; texto original e demais anexos mantidos.",
+   "votos": [
+    {"diretor": "Jorge Aquino", "voto": "relator, aprova", "ts": "0:26:07", "justificativa": "Atualização monetária pelo IPCA dos valores máximos de remuneração contábil e jurídica; restante da norma inalterado.", "confianca": "media"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:27:00", "confianca": "media"},
+    {"diretor": "Maurício Nunes", "voto": "acompanha o voto do diretor Jorge", "ts": "0:27:10", "confianca": "media"},
+    {"diretor": "Alexandre Fioranelli", "voto": "acompanha o voto", "ts": "0:27:14", "confianca": "media"}]},
+  {"id": "10", "ts": "0:24:30", "processo": "", "interessado": "Diretoria de Normas e Habilitação das Operadoras (DIOPE)", "assunto": "Extrapauta: referendo de decisão do presidente que prorrogou para 31/05/2023 o prazo de envio do DIOPS do 1º trimestre de 2023, por problemas técnicos nos sistemas da ANS", "tema": ["DIOPS", "prazo", "referendo", "operadoras"], "relator": "Jorge Aquino", "resultado": "aprovado (referendado)", "unanime": true,
+   "resumo_voto": "Presidente decidiu ad referendum e submeteu aos demais; aprovado.",
+   "votos": [
+    {"diretor": "Jorge Aquino", "voto": "relator, decisão ad referendum", "ts": "0:24:30", "justificativa": "Problemas de informática da ANS justificaram prorrogar o prazo do DIOPS.", "confianca": "media"},
+    {"diretor": "Eliane Medeiros", "voto": "aprovado", "ts": "0:25:40", "confianca": "media"},
+    {"diretor": "Maurício Nunes", "voto": "aprova (referenda)", "ts": "0:25:45", "confianca": "baixa"},
+    {"diretor": "Alexandre Fioranelli", "voto": "aprova (referenda)", "ts": "0:25:50", "confianca": "baixa"}]},
+  {"id": "11", "ts": "0:27:29", "processo": "176 processos administrativos (158 sancionadores, 15 ressarcimento ao SUS, 1 taxa de saúde suplementar, 2 parcelamentos de ressarcimento)", "interessado": "Operadoras (diversas)", "assunto": "Bloco de processos administrativos: aprovação de todos os que o diretor não tenha decidido em primeira instância ou relatado em segunda", "tema": ["fiscalização e sanções", "ressarcimento ao SUS", "processo sancionador", "votação em bloco"], "relator": "diversos", "resultado": "aprovado", "unanime": true,
+   "resumo_voto": "Cada diretor aprova todos os processos nos quais não atuou anteriormente (abstenção nos próprios). Ao final, Jorge Aquino avoca de ofício dois processos de ressarcimento ao SUS (33910.031259/2002-11 e 33910.019915/2012-07) apenas para inclusão no fluxo/sistema e cobrança, sem alterar a decisão.",
+   "votos": [
+    {"diretor": "Eliane Medeiros", "voto": "aprova todos, exceto os que decidiu em 1ª instância ou relatou em 2ª", "ts": "0:27:40", "confianca": "media"},
+    {"diretor": "Maurício Nunes", "voto": "aprova todos, exceto os que decidiu ou relatou", "ts": "0:28:00", "confianca": "media"},
+    {"diretor": "Jorge Aquino", "voto": "aprova todos, exceto os que decidiu ou relatou; avoca dois processos de ressarcimento ao SUS para o fluxo de cobrança", "ts": "0:28:20", "confianca": "media"},
+    {"diretor": "Alexandre Fioranelli", "voto": "aprova todos, exceto os que decidiu ou relatou (inferido; fala não nítida)", "ts": "0:28:10", "confianca": "baixa"}]}
+ ],
+ "retirados": [{"id": "7", "motivo": "retirado pela relatora para diligência (processo da DIPRO)"}],
+ "limites_da_analise": ["Legenda sem separação de falantes: atribuição por ordem e contexto; ts de quem só acompanha são aproximados.", "Presidente identificado pelo próprio texto (Jorge Aquino abre e conduz a sessão); os votos dele são inferidos pela ordem de fala (confiança media).", "Trecho «obrigado por Leandro» provavelmente é erro de legenda; Leandro Fonseca não é diretor em 2023 e não foi considerado presente.", "Nomes de empresas e números de processos (itens 5, 9) incertos na legenda.", "Item 7: processo e relator não identificados.", "Item 9: a legenda mistura a abertura do item (consulta pública/AIR, IN 18) com a descrição da norma de liquidações; número da RN 189 incerto.", "Data: título do vídeo diz 23/05/2023, abertura diz 22/05/2023."]
+}

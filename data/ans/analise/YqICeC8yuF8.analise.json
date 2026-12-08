@@ -1,0 +1,270 @@
+{
+ "meta": {
+  "video_id": "YqICeC8yuF8",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:05:50); ts de quem só acompanha são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "600",
+  "data": "2024-01-15",
+  "formato": "videoconferência/híbrida",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Eliane Medeiros",
+   "Maurício Nunes",
+   "Alexandre Fioranelli",
+   "Jorge Aquino",
+   "Paulo Rebello"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Título do vídeo indica 2024-01-16; a fala de abertura diz 15 de janeiro de 2024.",
+   "Primeira reunião do ano; 6 itens, 4 deliberados com votação, 1 retirado e 1 informe."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:06:09",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Ata da 599ª reunião ordinária da Diretoria Colegiada",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "outro",
+   "resumo_voto": "Presidente retira o item de pauta para analisar com mais calma; volta na próxima reunião.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "retira de pauta",
+     "ts": "0:06:09",
+     "confianca": "media",
+     "justificativa": "precisa analisar uma questão com mais calma"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:06:25",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Informe extrapauta da Presidência sobre o Plano Anual de Gestão (PGA) da ANS, aprovado pela Diretoria Colegiada e pelo comitê de governança, riscos e controle; disponível no site",
+   "tema": [
+    "institucional",
+    "planejamento / gestão"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "sem deliberação",
+   "resumo_voto": "Informe sem votação (a legenda cita aprovação em 11/12; ano incerto).",
+   "votos": []
+  },
+  {
+   "id": "3",
+   "ts": "0:07:07",
+   "processo": "",
+   "interessado": "Diretoria de Normas e Habilitação dos Produtos / ANS",
+   "assunto": "Proposta de RN que altera o anexo 8 da RN 574/2023 para atualizar o fator individual da PEA-SUS (já apreciada na 597ª reunião; retornou da Procuradoria; Nota Técnica 932/2023)",
+   "tema": [
+    "regulação normativa",
+    "ressarcimento ao SUS",
+    "planos de saúde"
+   ],
+   "relator": "Jorge Aquino",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator acolhe a nota técnica e vota pela aprovação da RN, com posterior publicação. Houve problema técnico de conexão e o relator repetiu a introdução.",
+   "votos": [
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "relator, aprova",
+     "ts": "0:08:45",
+     "confianca": "media",
+     "justificativa": "acolhe integralmente os termos da nota técnica, sugestões da Procuradoria acatadas"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:10:01",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova",
+     "ts": "0:10:27",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova / acompanha o relator",
+     "ts": "0:10:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:10:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:11:01",
+   "processo": "Nota Técnica 1/2024 GCITS",
+   "interessado": "Gerência de Incorporação de Tecnologias em Saúde / DIPRO",
+   "assunto": "Atualização do Rol: tecnologias recomendadas pela Conitec (31/10 a 21/12/2023); dispensa de AIR e de AIO e de participação social; não incorporação de RR 855/2023 e RR 847/2023 (cladribina oral, carfilzomibe); RN que atualiza o anexo II da RN 465/2021 para incluir PET-CT oncológico para estadiamento de câncer de pulmão de células pequenas (DUT 60)",
+   "tema": [
+    "rol de procedimentos",
+    "regulação normativa",
+    "Conitec / incorporação de tecnologias",
+    "planos de saúde"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto em seis pontos: aprovar a nota técnica, dispensa de AIR (art. 4 Decreto 10.411/2020), dispensa de AIO por força do §10 art. 10 Lei 9.656/98, dispensa de participação social, não incorporar as duas tecnologias (oral e oncológico já coberto) e aprovar RN com o PET-CT.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:15:32",
+     "confianca": "media",
+     "justificativa": "incorporação automática em até 60 dias das tecnologias recomendadas pela Conitec"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:17:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o voto do relator",
+     "ts": "0:17:46",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o voto",
+     "ts": "0:17:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o voto do relator",
+     "ts": "0:18:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:18:06",
+   "processo": "Consulta Pública 121/2022",
+   "interessado": "Operadoras (pedido de prorrogação) / DIFIS",
+   "assunto": "Pedido de prorrogação do prazo da consulta pública sobre regras do serviço de atendimento às solicitações de beneficiários; acolhido parcialmente: +15 dias, até 9/02/2024",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "planos de saúde"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Operadoras pediram 30 dias por causa das festas e férias; relatora concede 15 dias adicionais a partir de 25/01/2024.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relator, acolhe parcialmente",
+     "ts": "0:19:00",
+     "confianca": "media",
+     "justificativa": "festas de fim de ano impactaram a rotina; 15 dias bastam para ampliar a participação social"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o voto",
+     "ts": "0:20:11",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o voto",
+     "ts": "0:20:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha",
+     "ts": "0:20:22",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o voto",
+     "ts": "0:20:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:20:31",
+   "processo": "Bloco de 351 processos (303 sancionadores, 42 de ressarcimento ao SUS e outros)",
+   "interessado": "Operadoras diversas; Administradora IBBC (desistência de recursos)",
+   "assunto": "Blocão de processos administrativos: sancionadores, ressarcimento ao SUS; seis ou sete recursos da administradora IBBC com desistência acatada, seguindo à Procuradoria para inscrição em dívida ativa",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "recursos administrativos"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovados em bloco os processos sem impedimento de cada diretor; desistência dos recursos da administradora acatada.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova em bloco, exceto impedidos",
+     "ts": "0:22:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova os que não decidiu em primeira instância",
+     "ts": "0:22:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova os sem impedimento",
+     "ts": "0:22:44",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova os sem impedimento",
+     "ts": "0:22:51",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova os sem impedimento",
+     "ts": "0:22:56",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "1",
+   "assunto": "Ata da 599ª reunião",
+   "motivo": "retirada pelo presidente para análise"
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: inferido como Paulo Rebello (Diretor-Presidente 2021-2024, mandatos.json); confiança media.",
+  "Legenda automática; nomes, números e datas (ex.: PGA aprovado em 11/12, ano ilegível) podem estar errados.",
+  "Ts de votos de acompanhamento e do presidente são aproximados; o voto de Fioranelli e Rebello no item 3 não é nítido na legenda.",
+  "Item 6: quantidades (351 processos, seis ou sete recursos IBBC) e números de processos ilegíveis; o resultado é por bloco, sem votos individuais por processo.",
+  "Presença de Maurício Nunes, Jorge Aquino, Eliane Medeiros e Alexandre Fioranelli inferida pelos votos; não há ausentes ditos."
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "meta": {"video_id": "i6F830dBAFE", "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "605", "data": "2024-04-30", "formato": "videoconferência/híbrida",
+  "presidente_da_sessao": "Jorge Aquino (Diretor, na condução da sessão)",
+  "diretores_presentes": ["Jorge Aquino", "Alexandre Fioranelli", "Eliane Medeiros"],
+  "ausentes": ["Paulo Rebello (Diretor-Presidente)", "Maurício Nunes"],
+  "observacoes": ["Na abertura o condutor informa que o Diretor-Presidente e o Diretor Maurício estão em férias; a legenda diz «número 600 C», mas o título e a fala final indicam 605ª.", "Aprovação de atas anteriores retirada de pauta por causa das férias de dois diretores.", "5 itens deliberados, todos aprovados sem divergência, mais um informe da Ouvidoria."]
+ },
+ "itens": [
+  {
+   "id": "informe-1", "ts": "0:10:53", "processo": "", "interessado": "Ouvidoria",
+   "assunto": "Informe da Ouvidoria sobre o relatório da última rodada de consultas ao Conselho de Usuários (Lei 13.460), com 723 conselheiros inscritos",
+   "tema": ["institucional", "ouvidoria / participação social"],
+   "relator": "João Paulo (Ouvidor)", "resultado": "sem deliberação",
+   "resumo_voto": "Informe sem votação; o presidente da sessão agradece a apresentação.",
+   "votos": []
+  },
+  {
+   "id": "1", "ts": "0:25:30", "processo": "", "interessado": "Tribunal de Justiça do Estado de Santa Catarina",
+   "assunto": "Acordo de cooperação técnica com o TJSC no âmbito do programa Parceiros da Cidadania, vigência de 36 meses, sem repasse de recursos",
+   "tema": ["acordo de cooperação técnica", "institucional"],
+   "relator": "Eliane Medeiros", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Parecer da Procuradoria sem óbice jurídico; relatora vota pela celebração do acordo.",
+   "votos": [
+    {"diretor": "Eliane Medeiros", "voto": "relatora, aprova", "ts": "0:25:30", "justificativa": "Parecer da Procuradoria Federal sem apontamento de óbice; vigência de 36 meses sem transferência de recursos financeiros.", "confianca": "alta"},
+    {"diretor": "Alexandre Fioranelli", "voto": "acompanha o relator", "ts": "0:25:50", "justificativa": "Vota com a relatora.", "confianca": "alta"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:26:00", "justificativa": "Voto não explícito na legenda; conduz a sessão e passa ao item seguinte.", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "extrapauta-1", "ts": "0:26:07", "processo": "", "interessado": "DIPRO",
+   "assunto": "Extrapauta: revogação expressa de atos normativos do estoque regulatório (RN 274/2011, RN 300/2013, RN 324/2013, RN 334, RDC 7/2000 e IN 55/2018), segundo ciclo de gestão do estoque regulatório",
+   "tema": ["regulação normativa", "estoque regulatório", "revogação de normas"],
+   "relator": "Alexandre Fioranelli", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acolhe a nota técnica nº 1 e vota pela proposta de revogação, com remessa à Procuradoria Federal.",
+   "votos": [
+    {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova", "ts": "0:26:50", "justificativa": "Processo aberto para centralizar informações do segundo ciclo de gestão do estoque regulatório; acolhe a nota técnica nº 1.", "confianca": "alta"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:27:30", "justificativa": "Acompanha o relator.", "confianca": "alta"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:27:40", "justificativa": "Acompanha o relator.", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:27:48", "processo": "", "interessado": "DIPRO",
+   "assunto": "Alteração da IN DIPRO 50 sobre o plano de recuperação assistencial (PRAS), o regime especial de direção técnica e o programa de saneamento assistencial; versão final após análise da Procuradoria, com dispensa de AIR (Decreto 10.411, art. 4º, III e IV)",
+   "tema": ["regulação normativa", "regime especial / direção técnica", "risco assistencial", "agenda regulatória"],
+   "relator": "Alexandre Fioranelli", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acolhe a nota técnica nº 10 e aprova a proposta de instrução normativa; apresentação de Wilson Júnior.",
+   "votos": [
+    {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova", "ts": "0:33:20", "justificativa": "Acolhe integralmente a nota técnica nº 10 da GEDIT/GGRAS/DIPRO; altera a IN sem alterar mérito nem criar obrigações aos regulados.", "confianca": "alta"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:33:41", "justificativa": "Agradece a apresentação e acompanha o relator.", "confianca": "alta"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:33:50", "justificativa": "Acompanha os votos do relator.", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:33:57", "processo": "", "interessado": "DIPRO",
+   "assunto": "Atualização do Rol de Procedimentos e Eventos em Saúde (RN 465/2021) com tecnologias incorporadas pela Conitec (1/2 a 8/3/2024): incorporação de ravulizumabe (HPN, RR 875/2024) e ablação térmica de metástase hepática de câncer colorretal (RR 881/2024); demais relatórios sem providências; vigência em 7 de maio",
+   "tema": ["rol de procedimentos", "incorporação de tecnologias / Conitec", "regulação normativa", "planos de saúde"],
+   "relator": "Alexandre Fioranelli", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acolhe a nota técnica nº 18 de 2024; dispensa de AIR, de análise de impacto orçamentário (art. 10, §10, Lei 9.656) e de participação social; aprova a RN que atualiza os anexos 1 e 2 da RN 465.",
+   "votos": [
+    {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova", "ts": "0:43:27", "justificativa": "Acolhe a nota técnica nº 18; incorporação automática em até 60 dias por força do §10 do art. 10 da Lei 9.656; não incorpora os relatórios 872, 873, 876, 877 e 878.", "confianca": "alta"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:45:00", "justificativa": "Parabeniza a DIPRO pelo trabalho técnico e acompanha o relator.", "confianca": "alta"},
+    {"diretor": "Jorge Aquino", "voto": "voto pela aprovação", "ts": "0:46:30", "justificativa": "Parabeniza a DIPRO e a equipe pelo zelo científico e cuidado com o beneficiário; vota pela aprovação.", "confianca": "alta"}
+   ]
+  },
+  {
+   "id": "bloco-1", "ts": "0:46:53", "processo": "124 processos administrativos", "interessado": "Operadoras de planos de saúde",
+   "assunto": "Bloco de 124 processos administrativos: 95 sancionadores, 24 de ressarcimento ao SUS e 5 de parcelamento de ressarcimento ao SUS",
+   "tema": ["fiscalização e sanções", "ressarcimento ao SUS", "processo sancionador"],
+   "relator": "diversos", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Diretores aprovam todos os processos em que não tenham impedimento; sem detalhamento por processo.",
+   "votos": [
+    {"diretor": "Eliane Medeiros", "voto": "aprova todos sem impedimento", "ts": "0:47:05", "justificativa": "Aprova todos aqueles sem qualquer tipo de impedimento.", "confianca": "alta"},
+    {"diretor": "Alexandre Fioranelli", "voto": "aprova todos sem impedimento", "ts": "0:47:10", "justificativa": "Aprova todos aqueles sem qualquer tipo de impedimento.", "confianca": "alta"},
+    {"diretor": "Jorge Aquino", "voto": "aprova todos sem impedimento", "ts": "0:47:20", "justificativa": "Aprova todos aqueles sem qualquer tipo de impedimento.", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": ["Aprovação de atas anteriores retirada de pauta por causa das férias de dois diretores"],
+ "limites_da_analise": [
+  "Legenda automática; nomes, números de processos e atos normativos podem estar incorretos (ex.: datas das RNs revogadas, 'número 600 C').",
+  "Quem conduz a sessão é tratado como Jorge Aquino (chamado de Presidente na legenda) porque o Diretor-Presidente Paulo Rebello (citado como «Paulo Ribeiro») e Maurício Nunes estavam ausentes; voto dele atribuído com confiança média onde não é explícito.",
+  "Números de processo (SEI) não ditos; campo vazio.",
+  "Item 3: apenas os relatórios 875 e 881 foram incorporados; lista dos não incorporados (872, 873, 876, 877, 878) vem de legenda ruim.",
+  "Minutos dos votos de seguidores aproximados; vídeo tem apenas um marcador de tempo no .md, demais ts derivados da transcrição."
+ ]
+}

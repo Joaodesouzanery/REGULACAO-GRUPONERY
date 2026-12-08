@@ -1,0 +1,39 @@
+{
+ "meta": {"video_id": "BA07L1jRj7g", "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "7ª Extraordinária",
+  "data": "2024-07-12",
+  "formato": "reunião transmitida",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente, inferido)",
+  "diretores_presentes": ["Paulo Rebello", "Eliane Medeiros", "Maurício Nunes", "Alexandre Fioranelli", "Jorge Aquino"],
+  "ausentes": [],
+  "observacoes": ["Pauta de item único: programa de gestão e desempenho (PGD). Título do .md traz 2024-07-13; a fala de abertura cita 12/07."]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:07:18",
+   "processo": "",
+   "interessado": "ANS (Diretoria de Gestão)",
+   "assunto": "Proposta de portaria normativa sobre o programa de gestão e desempenho (PGD) e de resolução administrativa que revoga a RA nº 73; nota técnica nº 1/2024, dispensa de AIR e encaminhamento à Procuradoria",
+   "tema": ["institucional", "programa de gestão e desempenho", "regulação normativa", "dispensa de AIR", "resolução administrativa"],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto pela aprovação do inteiro teor da nota técnica 1/2024, da dispensa de AIR e das minutas de portaria 5/2024 e de resolução administrativa, com remessa à Procuradoria; reunião antecipada por causa do prazo de 31/07 (próxima ordinária em 22/07). Eliane Medeiros já havia juntado manifestação nos autos sugerindo resolução administrativa; Maurício Nunes disponibilizou voto formal em 03/07 e registrou que a divergência pode ser amadurecida na aprovação do ato normativo.",
+   "votos": [
+    {"diretor": "Paulo Rebello", "voto": "relator, aprova", "ts": "0:07:18", "confianca": "media", "justificativa": "Voto pela aprovação da nota técnica 1/2024, da dispensa de AIR e das minutas de portaria e resolução administrativa, com envio à Procuradoria."},
+    {"diretor": "Eliane Medeiros", "voto": "manifestação nos autos (não votou oralmente)", "ts": "0:07:18", "confianca": "baixa", "justificativa": "Já havia se manifestado nos autos, sugerindo resolução administrativa; sem fala própria registrada na legenda."},
+    {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:09:30", "confianca": "media", "justificativa": "Consignou que abriu mão do prazo regimental de 15 dias e disponibilizou voto em 03/07; a divergência pode ser dirimida depois, na aprovação do ato normativo."},
+    {"diretor": "Alexandre Fioranelli", "voto": "acompanha o relator", "ts": "0:10:00", "confianca": "media"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:10:30", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda não nomeia o presidente: a leitura do voto foi atribuída a Paulo Rebello (Diretor-Presidente em jul/2024 pelo mandatos.json), confiança média; o rótulo de falante {Jorge Aquino} na abertura parece errado, pois Jorge Aquino também vota ao final.",
+  "Voto de Eliane Medeiros não consta oralmente; nome citado como Elano/Eliana na legenda.",
+  "Minutos dos votos de seguidores aproximados (arquivo só tem marcador inicial 0:07:18).",
+  "Diretoria de Gestão: autoria exata do voto-base não esclarecida pela legenda."
+ ]
+}

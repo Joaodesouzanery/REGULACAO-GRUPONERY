@@ -1,0 +1,171 @@
+{
+ "meta": {
+  "video_id": "2-VsVUJur5Q",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:15); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "10ª Extraordinária",
+  "data": "2023-12-08",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Alexandre Fioranelli",
+   "Eliane Medeiros",
+   "Jorge Aquino"
+  ],
+  "ausentes": [
+   "Maurício Nunes"
+  ],
+  "observacoes": [
+   "Três itens, todos da DIPRO relatados por Alexandre Fioranelli, todos aprovados por unanimidade.",
+   "Jorge Aquino participou sem imagem por instabilidade de conexão."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:15:49",
+   "processo": "Nota Técnica 40/2023 GITS/GGRAS/DIRAD/DIPRO",
+   "interessado": "DIPRO / GITS (apresentação de Carlos Rezende)",
+   "assunto": "Análise das tecnologias recomendadas positivamente pela Conitec (6/9 a 30/10/2023) para inclusão no Rol de Procedimentos e Eventos em Saúde; RN que atualiza os Anexos I e II da RN 465/2021",
+   "tema": [
+    "regulamentação",
+    "rol de procedimentos",
+    "atualização do rol / Conitec",
+    "planos de saúde",
+    "dispensa de AIR e de participação social"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a NT 40, dispensa de AIR (art. 4º, II, Decreto 10.411/2020), dispensa de análise de impacto orçamentário e de participação social (incorporação automática em até 60 dias, Lei 14.307/2022). Não incorpora RR 835/2023 (terapia fotodinâmica), RR 844/2023 (elexacaftor/tezacaftor/ivacaftor), RR 843/2023 (implante de dexametasona) e RR 849/2023 (pretomanid). Aprova RN para incorporar RR 841 (emicizumabe, hemofilia A) e RR 741/2022 (ácido zoledrônico, osteoporose).",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:25:50",
+     "justificativa": "Incorporação automática de tecnologias com decisão de incorporação ao SUS publicada, por força da Lei 14.307/2022; dispensa de AIR, impacto orçamentário e participação social.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha integralmente o voto do relator",
+     "ts": "0:29:09",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha na integralidade o voto do relator",
+     "ts": "0:30:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha na integralidade o voto do relator (presidente da sessão, inferido)",
+     "ts": "0:30:17",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:30:28",
+   "processo": "UAT 112 / Nota Técnica de Recomendação Preliminar 44/2023",
+   "interessado": "DIPRO / GITS (apresentação de Carlos Rezende)",
+   "assunto": "Radioembolização hepática (microesferas de ítrio-90) para câncer colorretal metastático irressecável com dominância hepática: recomendação preliminar desfavorável, consulta pública (13/12/2023 a 1/1/2024, 20 dias) e audiência pública (19/12/2023)",
+   "tema": [
+    "regulamentação",
+    "rol de procedimentos",
+    "participação social (consulta e audiência pública)",
+    "oncologia",
+    "AIR",
+    "planos de saúde"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a NT 44/2023 com recomendação preliminar desfavorável à incorporação da UAT 112, aprova a AIR, autoriza audiência pública em 19/12/2023 (art. 27 RN 555/2022), consulta pública de 20 dias (art. 10 §11 Lei 9.656/1998) e exclusão do prazo de 7 dias do art. 22 §2º.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:35:56",
+     "justificativa": "Evidência de qualidade baixa a moderada, pequeno aumento de sobrevida global e incertezas frente a TAS-102 e regorafenibe, já no rol.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha integralmente o voto do relator",
+     "ts": "0:38:04",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha na integralidade o voto do relator",
+     "ts": "0:38:17",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha na integralidade o voto do relator (presidente da sessão, inferido)",
+     "ts": "0:38:23",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:38:29",
+   "processo": "Nota Técnica de Recomendação Final 43/2023 (UATs 103, 105, 108, 109)",
+   "interessado": "DIPRO / GITS (apresentação de Ana)",
+   "assunto": "Recomendações finais e RN de atualização do Rol: UAT 103 ustequinumabe (retocolite ulcerativa), UAT 105 pomalidomida+bortezomibe+dexametasona (mieloma múltiplo), UAT 108 abemaciclibe adjuvante (câncer de mama), UAT 109 pomalidomida+daratumumabe+dexametasona; relatório de consolidação da consulta pública 118/2023 e audiências públicas 37 e 38/2023",
+   "tema": [
+    "regulamentação",
+    "rol de procedimentos",
+    "atualização do rol / Conitec",
+    "oncologia",
+    "participação social",
+    "planos de saúde"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova relatório de consolidação da participação social e relatórios finais da Cosaúde; recomendação final favorável para UAT 103 (alterada de desfavorável) e UAT 105, desfavorável para UAT 108 e UAT 109; aprova RN que incorpora ao Rol as tecnologias das UATs 103 e 105.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:51:27",
+     "justificativa": "Contribuições da participação social levaram a recálculo do impacto orçamentário e mudança da UAT 103 para favorável; UAT 108 e 109 mantidas desfavoráveis por falta de novas evidências.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha integralmente o voto do relator",
+     "ts": "0:54:19",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha na integralidade o voto do relator",
+     "ts": "0:54:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha na integralidade o voto do relator (presidente da sessão, inferido)",
+     "ts": "0:54:43",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Título do vídeo indica 2023-12-09, mas a abertura e o encerramento citam 8/12 (a legenda diz 2022 por erro); adotada 2023-12-08.",
+  "Presidente da sessão não nomeado na legenda; atribuído a Paulo Rebello (Diretor-Presidente no período, segundo mandatos.json) com confianca media; a fala do Presidente aparece só como «Obrigado diretor».",
+  "Maurício Nunes citado na legenda («Maurício não vota» provavelmente ruído sobre Jorge Aquino); considerado ausente, incerto.",
+  "Presença de Eliane Medeiros, Jorge Aquino e Alexandre Fioranelli confirmada na abertura e no encerramento.",
+  "Votos de seguidores têm ts aproximado; nomes de medicamentos e números de RR/UAT da legenda podem estar errados; consulta pública citada como 118/2022, provavelmente 118/2023.",
+  "Cumprimentos a Dr. Daniel Tostes e ao procurador não identificados como diretores."
+ ]
+}

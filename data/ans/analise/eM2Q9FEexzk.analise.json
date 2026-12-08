@@ -1,0 +1,491 @@
+{
+ "meta": {
+  "video_id": "eM2Q9FEexzk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "590ª Reunião da Diretoria Colegiada",
+  "data": "2023-06-12",
+  "formato": "reunião transmitida",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Jorge Aquino",
+   "Eliane Medeiros",
+   "Alexandre Fioranelli",
+   "Maurício Nunes"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Pauta com 10 itens, 9 deliberados (item 1 apenas apresentado) e bloco de processos administrativos."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:09:00",
+   "processo": "33910.018233/2023-50",
+   "interessado": "ANS (DIOPE)",
+   "assunto": "Apresentação de proposta de resolução regimental que altera a estrutura organizacional e transforma cargos comissionados na Diretoria de Normas e Habilitação das Operadoras, sem aumento de despesa",
+   "tema": [
+    "institucional",
+    "resolução regimental",
+    "estrutura organizacional"
+   ],
+   "relator": "Jorge Aquino",
+   "resultado": "sem deliberação",
+   "resumo_voto": "Apresentada para conhecimento, com retorno previsto na próxima reunião para aprovação; sem votação nesta reunião.",
+   "votos": []
+  },
+  {
+   "id": "2",
+   "ts": "0:11:14",
+   "processo": "",
+   "interessado": "ANS (DIGES)",
+   "assunto": "Proposta de resolução regimental sobre a política de desenvolvimento de pessoas e capacitação dos servidores (consolida 9 normas; atende Decreto 9.991/2019); apresentação da coordenadora Patrícia (SECAD)",
+   "tema": [
+    "institucional",
+    "política de capacitação",
+    "recursos humanos",
+    "resolução regimental"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator vota pela aprovação da proposta; demais diretores parabenizam a equipe e aprovam.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova",
+     "ts": "0:24:30",
+     "confianca": "baixa",
+     "justificativa": "Voto pela aprovação da resolução que dispõe sobre a política de desenvolvimento de pessoas, citando a adequação ao Decreto 9.991/2019."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:25:49",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:26:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:27:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:27:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:28:58",
+   "processo": "",
+   "interessado": "ANS (DIFIS)",
+   "assunto": "Alteração da resolução regimental 21/2022 quanto às atribuições da DIFIS: troca de sigla da coordenadoria de fiscalização planejada (conflito com COFIP), manutenção do nome da GEEPG e ajuste de vigência para 3/7/2023 (continuidade da aprovação da 589ª reunião)",
+   "tema": [
+    "institucional",
+    "resolução regimental",
+    "fiscalização e sanções"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a troca de sigla, mantém o nome da unidade de processos sancionadores por riscos operacionais e ajusta a vigência para 3 de julho de 2023.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relator, aprova",
+     "ts": "0:31:30",
+     "confianca": "media",
+     "justificativa": "Mudança de nome da GEEPG inviável pelo volume de processos e riscos de prescrição; ajusta sigla e vigência para 3/7/2023."
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:32:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:32:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:32:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:32:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:32:54",
+   "processo": "",
+   "interessado": "ANS (DIFIS)",
+   "assunto": "Extinção da fase de classificação residual na análise de reclamações tratadas na mediação de conflitos (NIP); altera RN 483/2022 e IN 01/2022; vigência 3/7/2023; apresentação de Gustavo Junqueira; CP 105",
+   "tema": [
+    "regulação normativa",
+    "fiscalização e sanções",
+    "NIP / mediação de conflitos",
+    "consulta pública"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora aprova a minuta; regra de transição: só demandas cadastradas a partir de 3/7/2023 dispensam a classificação residual.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relator, aprova",
+     "ts": "0:37:40",
+     "confianca": "media",
+     "justificativa": "Aprova alteração da RN 483/2022 e IN 01/2022 conforme minutas; etapa não se mostrou efetiva; parecer da procuradoria sem óbices."
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:38:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:38:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:38:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:38:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:39:30",
+   "processo": "33902.047499/2017-61",
+   "interessado": "Ministério Público do Estado do Ceará",
+   "assunto": "Acordo de cooperação técnica no Programa Parceiros da Cidadania, vigência de 36 meses, sem transferência de recursos",
+   "tema": [
+    "acordo de cooperação técnica",
+    "Parceiros da Cidadania",
+    "institucional"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a celebração do ACT com o MP-CE para troca de informações sobre saúde suplementar.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relator, aprova",
+     "ts": "0:40:30",
+     "confianca": "media",
+     "justificativa": "Base legal: art. 4º, XXXVI, Lei 9.961/2000 e art. 31 da Lei 13.848/2019; parecer da procuradoria favorável."
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:41:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:41:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:41:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:41:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:41:40",
+   "processo": "33910.007215/2023-42",
+   "interessado": "Tribunal de Justiça do Maranhão",
+   "assunto": "Acordo de cooperação técnica no Programa Parceiros da Cidadania; cláusula de foro a ser negociada conforme sugestão da procuradoria sem retorno à Diretoria",
+   "tema": [
+    "acordo de cooperação técnica",
+    "Parceiros da Cidadania",
+    "institucional"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova os termos do modelo habitual, com adequação da cláusula do foro a negociar com o TJ-MA na versão final.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relator, aprova",
+     "ts": "0:43:00",
+     "confianca": "media",
+     "justificativa": "Aprova minuta; DIFIS negociará a redação da cláusula décima primeira (foro) com o tribunal sem novo retorno à Diretoria."
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:43:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:43:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:43:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:43:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:43:44",
+   "processo": "",
+   "interessado": "ANS (DIPRO)",
+   "assunto": "Revogação expressa do inciso III do art. 1º da RN 559/2022 (envio do SIP/CIP pelo PTA, em desuso desde 2011), no processo de consolidação do estoque regulatório; apresentação de Carla Soares",
+   "tema": [
+    "regulação normativa",
+    "revogação de norma",
+    "estoque regulatório"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acolhe a nota técnica 2/2023 da DIPRO e aprova a resolução normativa de revogação.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:44:30",
+     "confianca": "media",
+     "justificativa": "Acolhe a nota técnica 2/2023; ajustes da procuradoria acatados."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:45:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:45:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:45:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:45:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:46:19",
+   "processo": "",
+   "interessado": "ANS (DIPRO / GCITOS)",
+   "assunto": "Atualização do Rol de Procedimentos (Lei 14.307/2022): nota técnica de recomendação preliminar 21/2023 (UAT 70 implante subdérmico hormonal, recomendação desfavorável; UAT 75 ofatumumabe para esclerose múltipla, favorável), AIR, audiência pública em 22/6/2023 e consulta pública de 15/6 a 4/7/2023",
+   "tema": [
+    "Rol de procedimentos",
+    "incorporação de tecnologia",
+    "consulta pública",
+    "audiência pública",
+    "regulação normativa",
+    "AIR"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova NT 21/2023, minuta de RN que altera a RN 465/2021, AIR, audiência pública em 22/6, CP de 20 dias e dispensa do prazo de 7 dias do art. 22 da RN 548/2022.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:55:00",
+     "confianca": "media",
+     "justificativa": "Acolhe a NT 21/2023 e vota pela aprovação da NT, minuta de RN, AIR, audiência pública e consulta pública de 20 dias."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:56:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:56:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:56:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:56:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:56:50",
+   "processo": "",
+   "interessado": "ANS (DIPRO / DIRAD) - planos individuais",
+   "assunto": "Índice máximo de reajuste anual dos planos individuais/familiares (maio/2023 a abril/2024): 9,63%; VDA 12,69%, FGE 9,97% (1,27%), variação faixa etária 0,74%, IPCA expurgado 5,73%; apresentação de Heitor; aprovado pelo Ministério da Fazenda",
+   "tema": [
+    "reajuste",
+    "planos individuais",
+    "fator de ganho de eficiência",
+    "regulação normativa"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovado o reajuste de 9,63%; Maurício Nunes acompanha com ressalva sobre aplicar o fator de eficiência só em 2023 e rever a metodologia (art. 16 da RN 441/2018).",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "1:10:30",
+     "confianca": "media",
+     "justificativa": "Acolhe a nota técnica 4/2023; aprova teto de 9,63% para 1/5/2023 a 30/4/2024; destaca o AIR/ARR da metodologia."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:11:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator, com ressalvas",
+     "ts": "1:12:00",
+     "confianca": "media",
+     "justificativa": "Acompanha o reajuste; aplicação do fator de eficiência de 9,97% apenas para 2023; revisão da metodologia (art. 16 da RN 441/2018) com avaliação de resultado regulatório na agenda 2023-2025."
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:16:10",
+     "confianca": "media",
+     "justificativa": "Acompanha integralmente o voto do relator e cumprimenta a equipe."
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:18:00",
+     "confianca": "media",
+     "justificativa": "Parabeniza a equipe; esclarece que o teto vale para planos novos (contratos desde 2/1/1999), cerca de 8 milhões de beneficiários."
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:19:37",
+   "processo": "",
+   "interessado": "ANS (DIFIS e outras)",
+   "assunto": "Bloco de 213 processos administrativos (126 sancionadores, 67 de ressarcimento ao SUS, 7 de taxa de saúde mental, 3 de parcelamento de ressarcimento ao SUS)",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "processo sancionador",
+    "recursos administrativos"
+   ],
+   "relator": "",
+   "resultado": "aprovado",
+   "resumo_voto": "Aprovados em bloco, cada diretor ressalvando processos em que decidiu em primeira instância, foi relator em segunda ou tem impedimento.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova em bloco (exceto impedimentos)",
+     "ts": "1:19:59",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova em bloco (exceto impedimentos)",
+     "ts": "1:19:59",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova em bloco (exceto impedimentos)",
+     "ts": "1:19:59",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova em bloco (exceto impedimentos)",
+     "ts": "1:19:59",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova em bloco (exceto impedimentos)",
+     "ts": "1:19:59",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes e falas de votos muito imprecisos; os rótulos de falantes (ex.: Bruno Rodrigues, Carla Soares) são erros de inferência ou apresentadores (Carla Soares falou como apresentadora da DIPRO, não é diretora na data).",
+  "Presidente não nomeado na legenda: conduz e vota por último o Diretor-Presidente Paulo Rebello (mandatos.json); atribuição com confiança média.",
+  "Diretores presentes inferidos pelas diretorias citadas (Rebello, Aquino, Medeiros, Fioranelli, Nunes); a ordem e a autoria dos votos dos seguidores são aproximadas e com confiança baixa.",
+  "Item 2: relator inferido como Paulo Rebello (Diretoria de Gestão); item 1 é apresentação com retorno previsto, sem votação.",
+  "Timestamps dos votos de seguidores são estimativas."
+ ]
+}

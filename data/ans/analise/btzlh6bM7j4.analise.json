@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "video_id": "btzlh6bM7j4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "7ª Extraordinária",
+  "data": "2023-08-31",
+  "formato": "reunião transmitida",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Alexandre Fioranelli",
+   "Eliane Medeiros",
+   "Jorge Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "2 itens, ambos aprovados sem divergência. Legenda e título dizem 30/08 e 31/08; usada a data do título (31/08/2023)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:08:14",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Nota técnica de recomendação preliminar nº 33/2023 (UAT 95: teste molecular de nódulos de tireoide, recomendação desfavorável; UAT 101: encorafenibe + cetuximabe em câncer colorretal metastático BRAF V600E, recomendação favorável); minuta de RN que altera a RN 465/2021 (Rol); AIR; audiência pública em 22/09/2023 e consulta pública de 20 dias (4 a 23/09/2023); dispensa do prazo de 7 dias do art. 22 da RN 548/2022",
+   "tema": [
+    "Rol de procedimentos",
+    "incorporação de tecnologia",
+    "consulta pública",
+    "audiência pública",
+    "regulação normativa",
+    "AIR"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator vota pela aprovação da nota técnica 33/2023, da minuta de RN, da AIR, da audiência pública (22/09) e da consulta pública (4 a 23/09) e pela dispensa do prazo de 7 dias; demais diretores acompanham.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:15:15",
+     "confianca": "alta",
+     "justificativa": "Aprova a nota técnica de recomendação preliminar 33/2023, a minuta de RN que altera a RN 465/2021, a AIR, a audiência pública de 22/09/2023 (recomendação preliminar desfavorável do teste de tireoide) e a consulta pública de 20 dias."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:15:41",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:16:12",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:16:23",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Nota técnica de recomendação final nº 34/2023 (UAT 87: medicamento para profilaxia de angioedema hereditário, recomendação alterada de desfavorável para favorável; UAT 97: talazoparibe em câncer de mama metastático, mantida desfavorável); relatórios de consolidação da CP 103/2023 e AP 33/2023; relatórios finais da Cosaúde; versão final da minuta de RN de atualização do Rol",
+   "tema": [
+    "Rol de procedimentos",
+    "incorporação de tecnologia",
+    "consulta pública",
+    "audiência pública",
+    "regulação normativa"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator vota pela aprovação da nota técnica 34/2023, dos relatórios de consolidação da participação social e da Cosaúde, da recomendação final (UAT 87 favorável, UAT 97 desfavorável) e da versão final da minuta de RN; demais diretores acompanham.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:24:25",
+     "confianca": "alta",
+     "justificativa": "Aprova a nota técnica 34/2023, os relatórios de consolidação (CP 103/2023, AP 33/2023), os relatórios finais da Cosaúde e a versão final da minuta de RN. UAT 87 passa a favorável (reavaliação do risco de viés e redução de 20,8% no preço); UAT 97 mantida desfavorável (baixa certeza da evidência, ~3 meses de ganho de sobrevida, razão de custo-utilidade elevada)."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:24:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:24:45",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: conduz a sessão; seria Paulo Rebello (Diretor-Presidente de 12/07/2021 a 21/12/2024, mandatos.json). Não há voto explícito dele na legenda, por isso não registrado; confiança média na identificação.",
+  "Relator dos itens inferido como Alexandre Fioranelli (Diretor de Normas e Habilitação de Produtos; legenda grafa Alexandre).",
+  "Maurício Nunes não aparece na legenda; presença não confirmada.",
+  "Ordem e ts dos votos de seguidores aproximados; legenda erra nomes de medicamentos e números (UATs, valores); sem número de processo falado."
+ ]
+}
