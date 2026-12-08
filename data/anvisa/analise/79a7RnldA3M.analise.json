@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "video_id": "79a7RnldA3M",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:29); ts de votos aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "19",
+  "data": "2023-12-01",
+  "formato": "videoconferência (100% virtual)",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Daniel Meirelles",
+   "Danitza Buvinich"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "19ª Reunião Ordinária Pública da Diretoria Colegiada de 2023, aberta às 10h30 e encerrada às 17h.",
+   "Abertura com despedida do diretor substituto Marcelo Moreira (volta à GGREC) e posse da diretora substituta Danitza Buvinich, primeira da lista tríplice publicada no DOU em 30/11/2023.",
+   "Pauta com um único item (2.1): proposta de consulta pública para revisar a RDC 46/2009 (dispositivos eletrônicos para fumar). Foram exibidas 62 manifestações orais em vídeo, seguidas da exposição técnica da GGTAB e da leitura do voto do relator.",
+   "O relator afirmou que a reunião não é decisória final: aprovada a consulta, haverá nova reunião para a posição final. O voto do relator é pela manutenção da proibição, com consulta pública de 60 dias."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1",
+   "ts": "1:04:29",
+   "processo": "",
+   "interessado": "GGTAB (Gerência-Geral de Registro e Fiscalização de Produtos Fumígenos); setor regulado, entidades de saúde e consumidores (manifestações orais)",
+   "assunto": "Proposta de consulta pública de RDC para revisar a RDC 46/2009, que proíbe fabricação, comercialização, importação e propaganda de dispositivos eletrônicos para fumar (cigarros eletrônicos)",
+   "tema": [
+    "regulamentação",
+    "consulta pública",
+    "dispositivos eletrônicos para fumar",
+    "tabaco / produtos fumígenos",
+    "revisão de RDC",
+    "participação social"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator vota pela aprovação da proposta de consulta pública, por 60 dias, na linha da alternativa 2 do relatório de AIR (manutenção da proibição com aprimoramento normativo e ações não normativas): evidências ainda não demonstram que os DEF sejam menos danosos nem que reduzam o tabagismo, experiência internacional mostra aumento do uso entre jovens, risco de contrabando e fiscalização inalterada, alinhamento com Ministério da Saúde e Ministério da Justiça. Os demais diretores acompanharam o relator.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova a consulta pública",
+     "ts": "6:40:46",
+     "justificativa": "manutenção da proibição como posição técnica atual: evidências não comprovam menor dano nem substituição do cigarro; aumento do uso entre jovens nos países que regulamentaram; contrabando; alinhamento com Ministério da Saúde e Justiça; consulta não é decisão final",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Danitza Buvinich",
+     "voto": "acompanha o relator, aprova a consulta pública",
+     "ts": "7:30:45",
+     "justificativa": "na discussão: consulta é fase de participação social, não decisão final; estudos apontam aumento do consumo entre jovens; ligação com a política nacional de controle do tabaco; defende capacidade estatal de fiscalização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator, aprova a abertura da consulta pública",
+     "ts": "7:31:15",
+     "justificativa": "na discussão: processo regulatório cumpriu os requisitos formais; proposta convergente com as políticas do Ministério da Saúde e da Justiça (contrabando); regulação não deve ir contra a política pública estabelecida",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator, aprova (voto 268 da 4ª Diretoria)",
+     "ts": "7:31:30",
+     "justificativa": "na discussão: histórico do processo desde 2017, carência de dados conclusivos sobre uso seguro, necessidade de intensificar fiscalização com os entes do SNVS; consulta amplia a participação social",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatoria, aprova a consulta pública",
+     "ts": "7:32:00",
+     "justificativa": "na discussão: consulta pública amplia o debate a partir da AIR já aprovada por unanimidade em 2022; em países que liberaram houve aumento de jovens iniciando o uso",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com erros de nomes e números; a transcrição não tem falantes separados, as falas foram atribuídas pelo contexto.",
+  "Presidente da sessão e relator: Antonio Barra Torres, nomeado na própria fala (Diretor-Presidente conforme mandatos.json).",
+  "Danitza Buvinich e Marcelo Moreira: Danitza assume como diretora substituta nesta reunião (a legenda grafa danitsa/buves); Marcelo Moreira apenas se despede, sem voto.",
+  "Número do processo não citado no áudio; campo processo vazio.",
+  "Minutos dos votos de Danitza, Daniel, Rômison e Meiruze são aproximados (sequência de votação entre 7:30:37 e 7:32:16).",
+  "As 62 manifestações orais em vídeo (1:05 a ~3:30) não são deliberações e não foram registradas como itens."
+ ]
+}
