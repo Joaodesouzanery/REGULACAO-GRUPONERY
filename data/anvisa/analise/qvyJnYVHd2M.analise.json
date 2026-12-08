@@ -1,0 +1,70 @@
+{
+ "meta": {"video_id": "qvyJnYVHd2M", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "9",
+  "data": "2023-06-22",
+  "formato": "presencial; gravada e publicada após a sessão (falhas de energia impediram a transmissão ao vivo)",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": ["Antonio Barra Torres", "Meiruze Freitas", "Alex Campos", "Daniel Meirelles"],
+  "ausentes": ["Rômison Mota"],
+  "observacoes": [
+   "9ª Reunião Ordinária Pública da Diretoria Colegiada de 2023, aberta por volta das 10h50 e encerrada às 11h30 (a fala de abertura cita 21 de junho; o título do vídeo indica 22/06/2023).",
+   "Rômison Mota ausente por motivo de saúde; diretores pediram que temas de relevo aguardem seu retorno.",
+   "Retiradas de pauta: Barra Torres (3.1.10 P1, 2.1.1, 2.4.1, 2.5.1), Meiruze Freitas (2.1.10, 2.3.1, 2.1.11, 2.4.11, 2.1.1, 2.4.1, 2.1.13, 2.3.2), Alex Campos (2.1.14, 2.3.4, 2.4.13), Daniel Meirelles (3.5.1 P3, 5.5.7 P1); legenda imprecisa nos números.",
+   "Mais prazo para diligências em retornos de vista: itens 2.1.9, 2.4.9, 2.4.10 e 2.5.3 (Barra Torres); Meiruze Freitas informou diligências pendentes nos pedidos de vista 2.4.4 (investigação clínica com dispositivos médicos) e 2.5.2 (revisão da Portaria 488/2021), retificando a numeração de 2.5.1 para 2.5.2.",
+   "Única pauta deliberada em plenário: sigilo do item 3.3.1 P1 e referendo dos itens 2.1.2 a 2.1.8 e 2.4.2 a 2.4.8."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.3.1 P1 (sigilo)",
+   "ts": "0:13:13",
+   "processo": "",
+   "interessado": "empresa recorrente/requerente não identificada",
+   "assunto": "Requerimento de sigilo da empresa no processo do item 3.3.1 P1",
+   "tema": ["sigilo de julgamento", "recursos administrativos"],
+   "relator": "Alex Campos",
+   "resultado": "sigilo aprovado por unanimidade",
+   "resumo_voto": "Relator acatou o pedido de sigilo; os demais diretores o acompanharam. Mérito não aparece no vídeo.",
+   "votos": [
+    {"diretor": "Alex Campos", "voto": "relator, acata o pedido de sigilo", "ts": "0:13:34", "justificativa": "Pelo acatamento do pedido de sigilo da empresa.", "confianca": "alta"},
+    {"diretor": "Daniel Meirelles", "voto": "acompanha o relator", "ts": "0:13:50", "justificativa": "Segue o relator (legenda: Daniel Pereira).", "confianca": "media"},
+    {"diretor": "Meiruze Freitas", "voto": "acompanha o relator", "ts": "0:13:55", "justificativa": "Sigo o diretor relator.", "confianca": "alta"},
+    {"diretor": "Antonio Barra Torres", "voto": "acompanha o relator; declara aprovado", "ts": "0:14:02", "justificativa": "Presidente da sessão; acompanha o relator e declara aprovado por unanimidade.", "confianca": "alta"}
+   ]
+  },
+  {
+   "id": "2.1.2 a 2.1.8 e 2.4.2 a 2.4.8 (referendos)",
+   "ts": "0:15:30",
+   "processo": "Votos 227 a 233 de 2023 do Diretor-Presidente",
+   "interessado": "Diretoria Colegiada / Presidência da Anvisa",
+   "assunto": "Referendo das decisões ad referendum que aprovaram a abertura de processos regulatórios e RDCs para prorrogar as RDCs 522/2021, 373/2020, 357/2020, 384/2020, 377/2020 e 534/2021, e para permitir uso, comercialização e distribuição de vacinas e medicamentos autorizados em uso emergencial nos termos da RDC 688/2022 (fabricados até 21/05/2023)",
+   "tema": ["regulação normativa (RDC)", "covid-19", "uso emergencial de vacinas e medicamentos", "transição pós-emergência sanitária", "referendo ad referendum"],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator vota por referendar as decisões ad referendum, como etapa de transição para a normalidade após a emergência de saúde pública; demais diretores acompanham.",
+   "votos": [
+    {"diretor": "Antonio Barra Torres", "voto": "relator, aprova o referendo", "ts": "0:22:00", "justificativa": "Conclui pelo referendo das aprovações ad referendum; processos avaliados pela Procuradoria; rito documental e consensual cumpridos.", "confianca": "alta"},
+    {"diretor": "Daniel Meirelles", "voto": "acompanha o relator", "ts": "0:23:18", "justificativa": "Passo rumo à normalidade pós-emergência; segurança jurídica com a finalização de normas excepcionais.", "confianca": "alta"},
+    {"diretor": "Alex Campos", "voto": "acompanha o relator", "ts": "0:28:21", "justificativa": "Modulação e transição sustentada e proporcional; cumprimenta a presidência e as áreas técnicas.", "confianca": "alta"},
+    {"diretor": "Meiruze Freitas", "voto": "acompanha o relator; convalida o ato", "ts": "0:33:51", "justificativa": "Agilidade necessária pois os prazos venciam; transição proporcional com foco na saúde pública e na manutenção das autorizações de uso emergencial usadas na campanha de vacinação.", "confianca": "alta"}
+   ]
+  }
+ ],
+ "retirados": [
+  {"id": "3.1.10 P1, 2.1.1, 2.4.1, 2.5.1", "motivo": "Retirados de pauta pelo Diretor-Presidente."},
+  {"id": "2.1.10, 2.3.1, 2.1.11, 2.4.11, 2.1.13, 2.3.2", "motivo": "Retirados de pauta pela diretora Meiruze Freitas (numeração imprecisa na legenda)."},
+  {"id": "2.1.14, 2.3.4, 2.4.13", "motivo": "Retirados de pauta pelo diretor Alex Campos."},
+  {"id": "3.5.1 P3, 5.5.7 P1", "motivo": "Retirados de pauta pelo diretor Daniel Meirelles."},
+  {"id": "2.1.9, 2.4.9, 2.4.10, 2.5.3", "motivo": "Mais prazo para diligências em retornos de vista, solicitado pelo Diretor-Presidente."},
+  {"id": "2.4.4, 2.5.2", "motivo": "Pedidos de vista de Meiruze Freitas com diligências pendentes; novo prazo, com retorno desejado com todos os diretores presentes."}
+ ],
+ "limites_da_analise": [
+  "Presidente da sessão nomeado na própria fala: Antonio Barra Torres (Diretor-Presidente); a presidente substituta citada é Meiruze Freitas.",
+  "A legenda grafa 'Daniel Pereira' e 'Dr Daniel'; mapeado a Daniel Meirelles (diretor presente, único Daniel). Alex Machado Campos mapeado a Alex Campos. Rótulos automáticos de falantes (Renato Porto, Thiago Campos etc.) são ignorados: não presentes nesta data.",
+  "Rômison Mota ausente (recuperação de saúde).",
+  "Legenda automática: números de itens, de RDCs e de votos podem estar errados; numeração das retiradas é imprecisa.",
+  "Minuto de início do item de referendo e dos votos de Alex Campos, Meiruze Freitas e do relator aproximado; Barra Torres declara unanimidade por volta de 0:35:50 (aprox.).",
+  "A data do título é 2023-06-22, mas a abertura cita 21 de junho."
+ ]
+}
