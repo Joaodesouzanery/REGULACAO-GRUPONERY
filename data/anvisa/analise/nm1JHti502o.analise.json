@@ -1,0 +1,68 @@
+{
+ "meta": {"video_id": "nm1JHti502o", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "20", "data": "2024-10-16", "formato": "presencial na sede (Brasília), transmitida ao vivo; Diretor-Presidente em missão internacional",
+  "presidente_da_sessao": "Rômison Mota (Diretor-Presidente Substituto)",
+  "diretores_presentes": ["Rômison Mota", "Meiruze Freitas", "Frederico Fernandes"],
+  "ausentes": ["Antonio Barra Torres", "Daniel Meirelles"],
+  "observacoes": [
+   "20ª Reunião Ordinária Pública da Dicol de 2024, aberta às 9h57 e encerrada às 11h19. Barra Torres (Diretor-Presidente) e Daniel Meirelles em missão internacional representando a agência.",
+   "Itens 2.1 e 2.2 (vacinas influenza) tratados em conjunto, com manifestações orais por vídeo recebidas para os itens 2.3 e conexos. Itens 2.1 e 2.2 aprovados por unanimidade; 2.3 aprovado por unanimidade com consulta pública de 60 dias.",
+   "Item 2.4 retirado de pauta pelo relator Rômison Mota. Os demais itens foram julgados por circuito deliberativo de 5 dias úteis (extratos e votos no portal), fora do vídeo.",
+   "Manifestações orais no item 2.3: Alexandre Rolf de Moraes (movimento Desja Bula, contra o projeto piloto de bula digital) e Marcelo Polacow Bisson, presidente do CRF-SP (defende bula impressa e comissão especial). A relatora esclareceu que o item não trata do projeto piloto de bula digital.",
+   "No encerramento Rômison Mota esclareceu que a RDC 885/2024 (projeto piloto de bula digital, vigência até 31/12/2026) restringe-se a amostras grátis, medicamentos de uso em estabelecimentos de saúde, isentos de prescrição em embalagem múltipla e de destinação governamental."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1", "ts": "0:21:17",
+   "processo": "", "interessado": "GGBIO / GPBIO (Gerência Geral de Produtos Biológicos); Ministério da Saúde (PNI); Instituto Butantan",
+   "assunto": "Proposta de abertura de processo administrativo de regulação e de RDC para alterar a RDC 616/2022 (composição das vacinas influenza sazonais), permitindo vacinas com cepas do hemisfério norte nas campanhas do Ministério da Saúde (região Norte); dispensa de AIR e de consulta pública por urgência",
+   "tema": ["vacinas influenza", "regulação normativa", "registro de medicamentos / produtos biológicos", "dispensa de AIR"],
+   "relator": "Meiruze Freitas", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização da RDC 616/2022 para permitir, quando necessário, cepas recomendadas pela OMS para o hemisfério norte, restrita às campanhas do PNI do Ministério da Saúde (estratégia da região Norte 2024). Mantida a restrição ao setor público por precaução, apesar de ressalva da Procuradoria sobre livre iniciativa; AIR e consulta pública dispensadas por urgência (Portaria 162/2021); avaliação de resultado regulatório dispensada, com reavaliação da ampliação ao setor privado preferencialmente até fev/2025.",
+   "votos": [
+    {"diretor": "Meiruze Freitas", "voto": "relatora, aprova", "ts": "0:21:17", "justificativa": "alinhamento às recomendações da OMS e à estratégia do Ministério da Saúde para a região Norte; mantém restrição ao PNI por precaução e pede avaliação de resultado para eventual ampliação ao setor privado", "confianca": "alta"},
+    {"diretor": "Frederico Fernandes", "voto": "acompanha a relatora", "ts": "0:46:05", "justificativa": "estratégia adequada às diferenças regionais epidemiológicas, com menos hospitalizações e mortes", "confianca": "alta"},
+    {"diretor": "Rômison Mota", "voto": "acompanha a relatora", "ts": "0:46:49", "justificativa": "", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "2.2", "ts": "0:21:17",
+   "processo": "", "interessado": "GGBIO / GPBIO; Ministério da Saúde",
+   "assunto": "Proposta de abertura de processo administrativo de regulação para atualização periódica e de instrução normativa sobre a composição das vacinas influenza a serem utilizadas no Brasil (altera a IN 261/2023), com cepas OMS para 2025 (hemisfério sul) e, quando necessário, hemisfério norte",
+   "tema": ["vacinas influenza", "regulação normativa", "instrução normativa", "dispensa de AIR"],
+   "relator": "Meiruze Freitas", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Tratado em conjunto com o item 2.1 (voto 223/2024): atualização anual das cepas de influenza conforme recomendação da OMS, incluindo as recomendações do hemisfério norte para a temporada 2024/25, com dispensa de AIR.",
+   "votos": [
+    {"diretor": "Meiruze Freitas", "voto": "relatora, aprova", "ts": "0:21:17", "justificativa": "segue recomendação da OMS; dispensa de AIR por urgência", "confianca": "alta"},
+    {"diretor": "Frederico Fernandes", "voto": "acompanha a relatora", "ts": "0:46:05", "confianca": "alta"},
+    {"diretor": "Rômison Mota", "voto": "acompanha a relatora", "ts": "0:46:49", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "2.3", "ts": "0:46:55",
+   "processo": "", "interessado": "GGBIO / GGMED (Gerências Gerais de Produtos Biológicos e de Medicamentos); CRF-SP e movimento Desja Bula (manifestações orais)",
+   "assunto": "Proposta de abertura de processo administrativo de regulação e de consulta pública (60 dias) para alterar a RDC 73/2016 (mudanças pós-registro e cancelamento de registro de medicamentos sintéticos e semissintéticos: inclusão de inovadores e radiofármacos) e a RDC 47/2009 (bulas: inclusão de exigências para biossimilares, hoje em nota de esclarecimento 2/2016); dispensa de AIR",
+   "tema": ["registro de medicamentos", "radiofármacos", "biossimilares", "bulas", "regulação normativa", "consulta pública", "dispensa de AIR", "GBT/OMS (autoridade de referência)"],
+   "relator": "Meiruze Freitas", "resultado": "aprovado por unanimidade — consulta pública de 60 dias",
+   "resumo_voto": "Alterações pontuais (voto 219/2024) para atender requisitos do Global Benchmarking Tool da OMS (auditoria preparatória de out/2023), formalizando em RDC práticas já aplicadas: RDC 73/2016 para radiofármacos e inovadores; exigências de bula de biossimilares na RDC 47/2009. AIR dispensada como norma de baixo impacto (Portaria 162/2021, art. 18). A relatora esclareceu que o item não discute bula digital nem retirada de bula impressa.",
+   "votos": [
+    {"diretor": "Meiruze Freitas", "voto": "relatora, aprova abertura do processo, dispensa de AIR e consulta pública de 60 dias", "ts": "1:00:12", "justificativa": "segurança jurídica, convergência com padrões internacionais e reconhecimento da Anvisa como autoridade de referência pela OMS; lacuna regulatória para radiofármacos e biossimilares", "confianca": "alta"},
+    {"diretor": "Frederico Fernandes", "voto": "acompanha a relatora", "ts": "1:29:45", "confianca": "alta"},
+    {"diretor": "Rômison Mota", "voto": "acompanha a relatora", "ts": "1:29:48", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [
+  {"item": "2.4 — item de relatoria de Rômison Mota (assunto não declarado na legenda)", "relator": "Rômison Mota", "motivo": "retirado de pauta pelo relator no início da sessão (sem motivo declarado)", "ts": "0:17:31"}
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processo e normas podem estar distorcidos; números de processo não aparecem na fala e foram omitidos.",
+  "O .md tem um único marcador de tempo; os ts foram obtidos da transcrição bruta e os de seguidores (Fred Fernandes, Rômison Mota) são aproximados, com confiança media.",
+  "Rômison Mota (Diretor-Presidente Substituto) é nomeado na abertura; o voto dele como presidente da sessão foi atribuído a ele com confiança media por ser dito como «também acompanho».",
+  "Itens 2.1 e 2.2 foram tratados em conjunto e a legenda traz um único voto da relatora e um único voto de seguidores; foram duplicados nos dois itens.",
+  "Após o item 2.3 houve sorteio de relatoria de uma matéria, com Frederico Fernandes sorteado; a legenda não deixa claro qual processo (possivelmente o do item 2.4 retirado); não registrado como item.",
+  "Os demais itens da pauta (3.x, 4.x) foram julgados por circuito deliberativo de 5 dias úteis fora do vídeo; não há votos no vídeo."
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "meta": {
+  "video_id": "TSSKPHhUR7M",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "16",
+  "data": "2024-09-05",
+  "formato": "presencial (reunião ordinária pública, transmitida no YouTube)",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Daniel Meirelles",
+   "Frederico Fernandes"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "16ª Reunião Ordinária Pública da Dicol 2024; encerrada às 12h07 (sessão ~1h50 no vídeo, que começa ~0:37).",
+   "Barra Torres homenageou Meiruze Freitas pela Medalha do Mérito Oswaldo Cruz (ouro).",
+   "Pedido extrapauta de Meiruze Freitas (vacina covid-19) rejeitado por maioria.",
+   "Itens 3.1.2 P4 e 3.4.1.1 em sigilo; 3.4.1.1 julgado em sessão reservada após a pública.",
+   "Itens 3.3.2 P1, 3.4.2 P1 e 6.1.1 retirados de pauta.",
+   "Demais itens da pauta seriam julgados por circuito deliberativo (fora do vídeo)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "PAUTA-EXTRA",
+   "ts": "0:48:20",
+   "processo": "(pedido de excepcionalidade)",
+   "interessado": "ADMSA / Ministério da Saúde (vacina Spikevax covid-19)",
+   "assunto": "Inclusão extrapauta de pedido de excepcionalidade para importação e distribuição de lotes da vacina covid-19 (Spikevax) com embalagem em inglês, bula, rotulagem e prazo de validade diversos do aprovado, para fornecimento exclusivo ao Ministério da Saúde (PNI)",
+   "tema": [
+    "registro_medicamentos",
+    "vacina covid-19",
+    "importação excepcional",
+    "alteração de pauta"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "inclusão extrapauta rejeitada por maioria (4 a 1)",
+   "resumo_voto": "Meiruze Freitas pediu a inclusão com base no art. 26 §6º da RDC 585/2021 (matéria já levada a circuito deliberativo; campanha de vacinação em curso). Frederico Fernandes, Daniel e Rômison votaram contra (matéria complexa, pouco tempo para avaliar; Rômison havia pedido a retirada do circuito deliberativo para analisar o interesse público). Barra Torres acompanhou a maioria.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "propõe e mantém a inclusão extrapauta",
+     "ts": "0:48:20",
+     "confianca": "alta",
+     "justificativa": "vacina é tema prioritário; processo instruído; campanha de vacinação em andamento"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "contrário à inclusão extrapauta",
+     "ts": "0:55:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "contrário à inclusão extrapauta (segue Frederico Fernandes)",
+     "ts": "0:55:30",
+     "confianca": "alta",
+     "justificativa": "matéria complexa e pouco tempo para avaliar"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "contrário à inclusão extrapauta",
+     "ts": "0:56:00",
+     "confianca": "alta",
+     "justificativa": "precisa analisar melhor a instrução quanto ao interesse público; pedido deve ser pautado em reunião ordinária"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a maioria; rejeita a inclusão",
+     "ts": "0:58:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "RETIRADAS",
+   "ts": "0:50:20",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Retiradas de pauta pelos relatores: item 3.3.2 P1 (Rômison Mota), itens 3.4.2 P1 e 6.1.1 (Daniel)",
+   "tema": [
+    "alteração de pauta"
+   ],
+   "relator": "",
+   "resultado": "retirados de pauta",
+   "resumo_voto": "Retirada de pauta não carece de aprovação do colegiado (Regimento Interno).",
+   "votos": []
+  },
+  {
+   "id": "3.1.2 P4",
+   "ts": "0:59:31",
+   "processo": "(sigiloso)",
+   "interessado": "recorrente (sigiloso)",
+   "assunto": "Requerimento de sigilo para apreciação do item 3.1.2 P4 (recurso)",
+   "tema": [
+    "fiscalizacao_sancoes",
+    "sigilo",
+    "recurso"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "sigilo acatado por unanimidade; item apreciado em sigilo (mérito não disponível)",
+   "resumo_voto": "Relator acatou o pedido de sigilo da recorrente e colocou em votação.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, acata o sigilo",
+     "ts": "0:59:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha",
+     "ts": "0:59:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha",
+     "ts": "0:59:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acata o pedido de sigilo",
+     "ts": "0:59:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acata",
+     "ts": "1:00:00",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.4.1.1",
+   "ts": "1:00:10",
+   "processo": "(sigiloso)",
+   "interessado": "recorrente (sigiloso)",
+   "assunto": "Requerimento de sigilo para apreciação do item 3.4.1.1 (recurso, com manifestação oral presencial; julgado em sessão reservada)",
+   "tema": [
+    "fiscalizacao_sancoes",
+    "sigilo",
+    "recurso"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "sigilo acatado por unanimidade; item apreciado em sessão reservada (mérito não disponível)",
+   "resumo_voto": "Relator votou pelo acatamento do sigilo solicitado pela recorrente.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, acata o sigilo",
+     "ts": "1:00:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acata",
+     "ts": "1:00:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha (vota pelo sigilo)",
+     "ts": "1:00:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "1:00:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:00:55",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1 a 2.3",
+   "ts": "1:02:14",
+   "processo": "RDC 888/2024, RDC 889/2024, RDC 897/2024",
+   "interessado": "Anvisa; calamidade pública no Rio Grande do Sul",
+   "assunto": "Referendo das RDCs 888/2024 (prorroga RDC 864: dispensação de medicamentos sob notificação de receita por receita de controle especial em 2 vias), 889/2024 (prorroga RDC 863: priorização de análise de petições) e 897/2024 (doação internacional de alimentos, cosméticos, higiene e saneantes), por 90 dias, em razão das enchentes no RS",
+   "tema": [
+    "regulamentacao",
+    "calamidade pública RS",
+    "medicamentos controlados",
+    "doação internacional",
+    "referendo"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade (referendo; prorrogação por 90 dias)",
+   "resumo_voto": "Prorrogação motivada por pedido de sindicatos gaúchos, manifestação da vigilância sanitária estadual e área técnica; dispensa de AIR, consulta pública e ARR justificada no voto 217/2024; pareceres da Procuradoria observados.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, referenda",
+     "ts": "1:03:00",
+     "confianca": "alta",
+     "justificativa": "saúde prevalece sobre os demais aspectos; recuperação do RS é lenta e exige manter medidas excepcionais"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha na íntegra",
+     "ts": "1:16:50",
+     "confianca": "alta",
+     "justificativa": "medidas relevantes para enfrentar consequências dos eventos climáticos"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "sigo na íntegra a relatoria",
+     "ts": "1:17:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "sigo a relatoria",
+     "ts": "1:17:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "sigo integralmente a relatoria",
+     "ts": "1:17:30",
+     "confianca": "alta",
+     "justificativa": "melhoria no RS, mas ainda necessárias ações excepcionais; espera não precisar prorrogar mais"
+    }
+   ]
+  },
+  {
+   "id": "2.4 a 2.7",
+   "ts": "1:21:41",
+   "processo": "(propostas de RDC de consolidação normativa)",
+   "interessado": "Assessoria de Regulação (ASREG)",
+   "assunto": "Quatro propostas de RDC de consolidação: liberação de lotes de hemoderivados; fabricação e comercialização de produtos da medicina tradicional chinesa; transferência de titularidade de registro, de responsabilidade de ensaio clínico e atualização cadastral em operações societárias; declaração de 'nova fórmula' na rotulagem",
+   "tema": [
+    "regulamentacao",
+    "consolidação normativa",
+    "hemoderivados",
+    "medicina tradicional chinesa",
+    "rotulagem",
+    "registro_medicamentos"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Revisão de forma, sem alteração de mérito, em cumprimento aos Decretos 10.139/2019 e 12.002/2024 e à Portaria 863/2023; parecer da Procuradoria favorável.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "1:22:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria",
+     "ts": "1:25:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "sigo a relatoria",
+     "ts": "1:26:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "sigo o relator",
+     "ts": "1:26:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "sigo a relatoria",
+     "ts": "1:26:20",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.8",
+   "ts": "1:26:43",
+   "processo": "Voto 1990/2024 DIRE2 (agenda regulatória 2024/2025, tema 3.31)",
+   "interessado": "Gerência-Geral de Alimentos (GGALI)",
+   "assunto": "Proposta de instrução normativa que altera a IN 161/2022 (lista de padrões microbiológicos dos alimentos): exclui aeróbios mesófilos de carnes de aves, bovinos, suínos e produtos; esclarece que produto deteriorado tem qualidade inaceitável",
+   "tema": [
+    "alimentos_cosmeticos",
+    "padrões microbiológicos",
+    "instrução normativa",
+    "consulta pública"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Após consulta pública (4 contribuições) e diálogo setorial com cerca de 140 participantes, ajustes de técnica legislativa (Decreto 12.002/2024) e exclusão de aeróbios mesófilos em carnes; parecer da Procuradoria favorável; baixo impacto. Debate posterior sobre déficit de pessoal na GGALI (cerca de 30 servidores) e em cosméticos.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "1:27:00",
+     "confianca": "alta",
+     "justificativa": "norma dá diretrizes claras ao setor e acata contribuições da consulta pública"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "sigo a relatoria",
+     "ts": "1:41:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:41:20",
+     "confianca": "alta",
+     "justificativa": "mais segurança jurídica sem perder a segurança sanitária"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra",
+     "ts": "1:42:00",
+     "confianca": "alta",
+     "justificativa": "qualidade do processo regulatório da GGALI"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "1:46:40",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.9",
+   "ts": "1:46:55",
+   "processo": "IN (inclusão de monografia C87, compostos à base de silício)",
+   "interessado": "GGTOX",
+   "assunto": "Proposta de IN para incluir a monografia do ingrediente ativo C87 (compostos à base de silício, inseticida) na relação da IN 103/2021 (agrotóxicos, saneantes desinfestantes e preservativos de madeira)",
+   "tema": [
+    "agrotóxicos",
+    "saneantes",
+    "instrução normativa",
+    "monografia de ingrediente ativo"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Consultas públicas (CP 1267/2024 e CP 1251/2024) sem contribuições; matéria técnica dispensada de parecer da Procuradoria (art. 28 da RDC 117).",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "1:47:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha",
+     "ts": "1:50:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto do relator",
+     "ts": "1:50:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatoria",
+     "ts": "1:51:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "aprova (declara a unanimidade)",
+     "ts": "1:51:42",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.10",
+   "ts": "1:51:45",
+   "processo": "IN (alteração de monografias)",
+   "interessado": "GGTOX",
+   "assunto": "Proposta de IN que altera monografias de ingredientes ativos (ácido giberélico, azoxistrobina, acetamiprido, acibenzolar-S-metil, clorantraniliprole, ciantraniliprole, entre outros, incluindo clorotalonil) na relação da IN 103/2021",
+   "tema": [
+    "agrotóxicos",
+    "saneantes",
+    "instrução normativa",
+    "monografia de ingrediente ativo"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "CP 1265/2024 (60 dias) recebeu duas contribuições, uma parcial e outra integralmente acatada; matéria técnica sem parecer da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "1:52:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "sigo a relatoria",
+     "ts": "1:54:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "sigo a relatoria",
+     "ts": "1:54:40",
+     "confianca": "alta",
+     "justificativa": "comentou a carência de pessoal na fiscalização federal de alimentos (cinco, depois seis servidores)"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:57:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "aprova (declara a unanimidade)",
+     "ts": "1:58:01",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.3.2 P1",
+   "ts": "1:58:46",
+   "processo": "expediente 075.9698/24-7",
+   "interessado": "ABG Distribuidora Ltda. (suplementos alimentares)",
+   "assunto": "Recurso administrativo: retirada do efeito suspensivo, em cumprimento a decisão judicial que determinou nova deliberação do colegiado, mantendo a RE 2053/2024 (medida preventiva: recolhimento e suspensão de comercialização de suplementos com ingredientes sem uso tradicional em alimentos e cafeína acima do limite). Com sustentação oral da recorrente",
+   "tema": [
+    "fiscalizacao_sancoes",
+    "recurso",
+    "suplementos alimentares",
+    "efeito suspensivo",
+    "alimentos_cosmeticos"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (efeito suspensivo afastado; RE 2053/2024 produz plenos efeitos)",
+   "resumo_voto": "Voto 184/2024 DIRE4: risco sanitário alto (ingredientes medicamentosos como uva-ursi, dente-de-leão, glicerol, capsicum; cafeína em excesso; rotulagem com alegações terapêuticas); retirada do efeito suspensivo com base no art. 17 §§1º e 2º da RDC 266/2019, sem suprimir instâncias nem contraditório. A recorrente alegou falta de risco demonstrado, de transparência da matriz de risco e de relatos de efeitos adversos.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, afasta o efeito suspensivo",
+     "ts": "2:02:00",
+     "confianca": "alta",
+     "justificativa": "risco sanitário alto; argumentos da recorrente não alteram a classificação de risco"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha na íntegra",
+     "ts": "2:16:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "2:16:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "voto integralmente com a relatoria",
+     "ts": "2:16:29",
+     "confianca": "alta",
+     "justificativa": "aproveitou para defender aprimorar a regulamentação de classificação de risco para medidas cautelares e uma norma de fiscalização"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente a relatoria",
+     "ts": "2:26:49",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "3.3.2 P1 (Rômison Mota)",
+  "3.4.2 P1 (Daniel Meirelles)",
+  "6.1.1 (Daniel Meirelles)"
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados; a legenda chama o diretor de «Daniel Pereira», mapeado para Daniel Meirelles (único Daniel na lista do config, 4ª/3ª Diretoria, vigente em 2024); confirmar.",
+  "Data: título diz 2024-09-05; o presidente fala em 4 de setembro ao abrir; mantida a do título.",
+  "Presidente Barra Torres é nomeado na abertura; seus votos em itens de seguidores têm ts aproximados.",
+  "Minutos de quem só acompanha o relator são aproximados.",
+  "Itens sigilosos 3.1.2 P4 e 3.4.1.1: mérito não disponível.",
+  "Item 'RETIRADAS' sem votos (retirada de pauta é prerrogativa do relator).",
+  "Item 4.3.2 P1: ts do relator estimado; ordem dos votos de Fred e Daniel inferida.",
+  "Itens de circuito deliberativo não aparecem no vídeo."
+ ]
+}

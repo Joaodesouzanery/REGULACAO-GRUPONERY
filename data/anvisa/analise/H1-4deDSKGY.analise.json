@@ -1,0 +1,42 @@
+{
+ "meta": {"video_id": "H1-4deDSKGY", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "18",
+  "data": "2024-05-06",
+  "formato": "sessão reservada transmitida (1 item)",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": ["Antonio Barra Torres", "Rômison Mota", "Daniel Meirelles", "Marcelo Moreira"],
+  "ausentes": [],
+  "observacoes": [
+    "Sessão reservada da 18ª Reunião Ordinária Pública da Diretoria Colegiada de 2023, aberta às 16h01 e encerrada às 16h14. Um único item: recurso 3.4.1.1 (FDA Alergênica e Farmacêutica Ltda).",
+    "A data 2024-05-06 é a data de upload do vídeo (videos.jsonl, data_fonte upload_date); a data real da reunião de 2023 não consta na legenda."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.4.1.1",
+   "ts": "0:01:16",
+   "processo": "expediente 1864092/16 (número aproximado pela legenda)",
+   "interessado": "FDA Alergênica e Farmacêutica Ltda (recorrente)",
+   "assunto": "Recurso contra indeferimento de registro de produto biológico (extrato alergênico de fungos); decisão da Gerência-Geral de Recursos na 23ª sessão de julgamento de 7/7/2021 negou provimento ao recurso",
+   "tema": ["recursos administrativos", "registro de medicamentos biológicos", "extrato alergênico", "RDC 233/2005", "RDC 315/2005", "sessão reservada"],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade: conhecido o recurso e negado provimento; indeferimento do registro mantido",
+   "resumo_voto": "Voto 205 do relator: RDC 233/2005 remete à RDC 80/2002 e RDC 315/2005, que exigiam estudos de eficácia e segurança; ausência de caracterização do lote semente, dos alérgenos principais e do padrão interno de referência, e validação analítica sem atender a RE 899/2003, representam risco sanitário. Argumentos da recorrente não afastam as razões do indeferimento. Sustentação oral da recorrente (Mônica Rebelo) feita antes. Diretor Marcelo Moreira declarou-se impedido por ter participado do acórdão recorrido como gerente-geral de recursos; impedimento acolhido, quórum de três diretores mantido.",
+   "votos": [
+    {"diretor": "Daniel Meirelles", "voto": "relator, conhece e nega provimento ao recurso", "ts": "0:05:10", "justificativa": "Mantém o indeferimento: exigência de comprovação de eficácia e segurança, controle de lote semente, caracterização dos alérgenos principais, padrão de referência e validação analítica não atendidos.", "confianca": "media"},
+    {"diretor": "Marcelo Moreira", "voto": "impedido", "ts": "0:12:21", "justificativa": "Declara-se impedido por ter participado do julgamento que gerou a decisão recorrida (acórdão 144/2021, que assinou); impedimento acolhido.", "confianca": "alta"},
+    {"diretor": "Rômison Mota", "voto": "acompanha o relator", "ts": "0:13:11", "justificativa": "Acompanha o voto do relator.", "confianca": "media"},
+    {"diretor": "Antonio Barra Torres", "voto": "acompanha o relator", "ts": "0:13:17", "justificativa": "Acompanha o voto do relator e declara aprovado por unanimidade.", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: a sessão é aberta e encerrada por quem preside e vota por último; atribuído a Antonio Barra Torres (Diretor-Presidente em 2023, mandatos.json), confiança media. A legenda inicia com {Rômison Mota} por rótulo automático, mas a fala dá a palavra a Mota depois; rótulo ignorado.",
+  "Daniel Pereira da legenda mapeado a Daniel Meirelles (relator); Ron Rodrigues Mota da legenda mapeado a Rômison Mota.",
+  "Data real da reunião (2023) não identificada; usada a data de upload do vídeo para satisfazer o esquema.",
+  "Diretores presentes inferidos: quórum de três com Marcelo Moreira impedido; o terceiro votante (que declara aprovado) assumido como o presidente.",
+  "Legenda automática: nomes, números de processo e normas citadas podem estar errados."
+ ]
+}

@@ -1,0 +1,546 @@
+{
+ "meta": {
+  "video_id": "JCwyteDK-Fo",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:21); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "22",
+  "data": "2024-11-13",
+  "formato": "presencial, transmitida pelo YouTube",
+  "presidente_da_sessao": "Rômison Mota (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Rômison Mota",
+   "Meiruze Freitas",
+   "Daniel Meirelles",
+   "Frederico Fernandes"
+  ],
+  "ausentes": [
+   "Antonio Barra Torres (Diretor-Presidente titular, na reunião do ICMRA)"
+  ],
+  "observacoes": [
+   "Quórum às 10h18; sessão pública encerrada às 16h18; itens 3.x restantes por circuito deliberativo (5 dias úteis) e itens com sigilo em sessão reservada.",
+   "Última reunião de Frederico Fernandes como diretor substituto da Quinta Diretoria; Fred pediu retirada do 3.5.12 e foi relator do 2.10, 2.11 e 3.5.7 P2.",
+   "Pauta invertida: o item 2.11 (GLP-1) foi deliberado antes do almoço por haver manifestações orais; pedido de vista no fim do voto; sessão voltou às 15h22.",
+   "Informes do presidente: acordo de cooperação ABDI-Anvisa (8/11), seminário PIC/S em Brasília e reunião do ICMRA.",
+   "Item 2.10: sorteio de relatoria de matéria pela secretaria resultou em Meiruze Freitas (matéria não identificada)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1",
+   "ts": "0:46:59",
+   "processo": "",
+   "interessado": "GGALI / Gerência-Geral de Alimentos (GGALI)",
+   "assunto": "Abertura de processo administrativo de regulação e instrução normativa para atualizar as listas de aditivos alimentares e coadjuvantes de tecnologia da IN 211/2023",
+   "tema": [
+    "alimentos",
+    "aditivos alimentares",
+    "regulação normativa",
+    "dispensa de AIR e consulta pública (baixo impacto)"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Substitui a abertura geral (TAP 21/2023) diante da mudança nas hipóteses de dispensa de consulta pública (Portaria 162/2021); atualizações periódicas de baixo impacto, discutidas em diálogo setorial com cerca de 400 participantes; extensão de uso de 11 aditivos, correções de função tecnológica e de limites.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "0:47:04",
+     "confianca": "alta",
+     "justificativa": "atualização periódica de baixo impacto justifica dispensa de AIR e CP; reduz barreiras ao comércio de alimentos mantendo a segurança"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:57:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "0:57:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "0:57:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "ts": "0:57:32",
+   "processo": "",
+   "interessado": "GGMED / GGBIO (Segunda Diretoria)",
+   "assunto": "Resolução sobre validação de métodos bioanalíticos e análise de amostras de estudo para submissões regulatórias de medicamentos (revisão da RDC 27/2012, incorporação do guia ICH M10) e alteração da RDC 742/2022 (CP 1245/2024)",
+   "tema": [
+    "registro de medicamentos",
+    "bioequivalência",
+    "regulação normativa",
+    "harmonização ICH",
+    "consulta pública"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Desmembra a minuta em duas RDCs; amplia a transição de 180 para 360 dias (critério: início da análise das amostras); mantém flexibilidade para abordagens alternativas ao guia ICH M10 contra a recomendação da Procuradoria de detalhar hipóteses.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "0:58:00",
+     "confianca": "alta",
+     "justificativa": "harmonização com o ICH evita estudos duplicados; flexibilidade para abordagens alternativas justificadas, com transparência"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "1:31:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra a relatora",
+     "ts": "1:31:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto da relatora",
+     "ts": "1:31:22",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "ts": "1:31:32",
+   "processo": "",
+   "interessado": "GGPAF (Gerência-Geral de Portos, Aeroportos e Fronteiras)",
+   "assunto": "Duas RDCs: boas práticas de armazenagem e certificação em armazéns alfandegados (revoga RDC 345/2002 e outras) e critérios de autorização de funcionamento (AF/AE) de armazenadores, importadores por conta e ordem e dispensa de AF de prestadores de serviço em portos, aeroportos e fronteiras (CP 1259 e 1260/2024)",
+   "tema": [
+    "portos, aeroportos e fronteiras",
+    "boas práticas de armazenagem",
+    "autorização de funcionamento",
+    "recintos alfandegados",
+    "regulação normativa"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Consolida requisitos de AF em um ato; dispensa AF para prestadores de serviço de interesse da saúde em PAF, mantendo a fiscalização; alinha BPA com RDC 430/2020 e 665/2022; certificado de BPA com validade de 4 anos; regras de transição para mapeamento térmico e validação.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "1:32:34",
+     "confianca": "alta",
+     "justificativa": "fiscalização baseada em risco, simplificação e harmonização normativa em PAF"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha na íntegra",
+     "ts": "1:58:23",
+     "confianca": "alta",
+     "justificativa": "modernização de normas com mais de 20 anos; harmoniza com RDC 430/2020 e 665/2022"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "2:01:50",
+     "confianca": "alta",
+     "justificativa": "atualização premente do arcabouço normativo de PAF"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "2:02:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.7",
+   "ts": "2:02:49",
+   "processo": "",
+   "interessado": "COFAR / Coordenação da Farmacopeia Brasileira",
+   "assunto": "Abertura de processo administrativo para atualização periódica (erratas) da Farmacopeia Brasileira com dispensa de AIR e CP e resolução que aprova a 7ª edição da Farmacopeia Brasileira (edição comemorativa dos 25 anos da Anvisa)",
+   "tema": [
+    "farmacopeia",
+    "registro de medicamentos",
+    "regulação normativa",
+    "cannabis (monografia)",
+    "métodos alternativos ao uso de animais"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "7ª edição consolida atualizações da 6ª: 12 inclusões, 47 revisões, 2 exclusões e 164 erratas; destaque para a monografia das inflorescências de Cannabis sativa (CP 1233/2024) e o teste de ativação de monócitos (MAT) como alternativa ao teste de pirogênio em coelhos (CP 1270/2024).",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "2:02:59",
+     "confianca": "alta",
+     "justificativa": "consolida atualizações e marca os 25 anos da Anvisa; monografia da cannabis não autoriza cultivo; MAT reduz uso de animais, mantido o teste em coelhos onde necessário"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "2:24:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "2:24:55",
+     "confianca": "alta",
+     "justificativa": "destaca a monografia da cannabis como apoio à simplificação de autorizações e o MAT como modernização e redução de custos"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "2:28:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.11",
+   "ts": "2:30:39",
+   "processo": "",
+   "interessado": "Quinta Diretoria / GGMON / GFARM",
+   "assunto": "Abertura de processo e RDC alterando a RDC 471/2021 com nova instrução normativa para exigir prescrição com retenção de receita de medicamentos agonistas de GLP-1 (semaglutida, liraglutida, dulaglutida, tirzepatida), com dispensa de AIR e de consulta pública por urgência; manifestações orais da ABRAGEN, ALANAC e Novo Nordisk",
+   "tema": [
+    "medicamentos",
+    "GLP-1 / agonistas",
+    "retenção de receita",
+    "uso off label",
+    "dispensa de AIR e consulta pública por urgência",
+    "manifestação oral",
+    "Novo Nordisk",
+    "ABRAGEN",
+    "ALANAC"
+   ],
+   "relator": "Frederico Fernandes",
+   "resultado": "pedido de vista (sem deliberação; item adiado)",
+   "resumo_voto": "Relator fundamenta a urgência no uso off label e indiscriminado (1.165 notificações no VigiMed, semaglutida com 32% de uso fora da bula no Brasil) e na recomendação da câmara técnica de farmacovigilância; propõe vigência em 60 dias, receita válida por 90 dias, 180 dias para esgotamento de embalagem. Setor pediu conversão em consulta pública, prorrogação da consulta dirigida (2 dias úteis) e avaliação de resultado em 90 dias.",
+   "votos": [
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "relator, aprova (leitura do voto 195/2024)",
+     "ts": "2:44:10",
+     "confianca": "alta",
+     "justificativa": "risco de uso sem acompanhamento médico; retenção de receita permite rastrear e cruzar com eventos adversos; urgência configurada no processo, com parecer favorável da Procuradoria"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "pede vista",
+     "ts": "3:34:56",
+     "confianca": "media",
+     "justificativa": "pedido de vista para maior análise do caso (atribuição inferida: quem preside a sessão)"
+    }
+   ]
+  },
+  {
+   "id": "2.8",
+   "ts": "5:26:11",
+   "processo": "",
+   "interessado": "GGTES / Terceira Diretoria",
+   "assunto": "Resolução alterando pontualmente a RDC 192/2002 (empresas de ortopedia técnica, palmilhas e calçados ortopédicos): revoga o art. 5º (exclusividade da ABOTEC para parecer de responsabilidade técnica) e substitui «portador de deficiência» por «pessoa com deficiência»",
+   "tema": [
+    "produtos para saúde",
+    "ortopedia técnica",
+    "regulação normativa",
+    "ABOTEC",
+    "pessoas com deficiência"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Fim da exclusividade da ABOTEC (possível monopólio) após consulta pública reaberta a pedido da Senadora Mara Gabrilli; apenas 6 contribuições; Ministério da Saúde considerou o art. 5º ilegítimo; Procuradoria lembra que a Anvisa não define qual profissional é habilitado; tema irá à agenda regulatória.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "5:26:11",
+     "confianca": "alta",
+     "justificativa": "art. 5º impõe requisito fora da competência da Anvisa e pode prejudicar o setor; ajuste terminológico conforme convenção da ONU"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "5:42:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "sigo o relator",
+     "ts": "5:43:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatoria",
+     "ts": "5:43:10",
+     "confianca": "alta",
+     "justificativa": "destaca brilhante voto"
+    }
+   ]
+  },
+  {
+   "id": "2.9",
+   "ts": "5:43:23",
+   "processo": "",
+   "interessado": "DIRETOX / Quarta Diretoria",
+   "assunto": "Instrução normativa que inclui a monografia do ingrediente ativo F81 fosfonato de potássio na relação de ingredientes ativos de agrotóxicos, saneantes desinfestantes e preservativos de madeira (IN 103/2021; CP 1277/2024)",
+   "tema": [
+    "saneantes",
+    "agrotóxicos",
+    "ingrediente ativo",
+    "regulação normativa",
+    "atualização periódica"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclusão frequente, tratada como atualização periódica (OS 117/2022); consulta pública com uma contribuição, acatada; sem análise da Procuradoria por ser matéria meramente técnica.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "5:43:23",
+     "confianca": "alta",
+     "justificativa": "assunto meramente técnico, fluxo da OS 117/2022 cumprido"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "5:45:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "5:46:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "5:46:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.10",
+   "ts": "5:46:29",
+   "processo": "",
+   "interessado": "GGPAF / Quinta Diretoria",
+   "assunto": "Relatório de AIR sobre controle sanitário de aeronaves e aeroportos com foco no risco sanitário (revisão da RDC 2/2003)",
+   "tema": [
+    "portos, aeroportos e fronteiras",
+    "análise de impacto regulatório",
+    "risco sanitário",
+    "aviação civil",
+    "regulação normativa"
+   ],
+   "relator": "Frederico Fernandes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Problema: fiscalização pulverizada por voo e queda de servidores da GGPAF (954 em 2013 para 454 em 2024); alternativa escolhida por análise multicritério: inspeção do sistema de gestão da qualidade sanitária das companhias aéreas e dos aeroportos, conforme classificação de risco.",
+   "votos": [
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "relator, aprova",
+     "ts": "5:46:29",
+     "confianca": "alta",
+     "justificativa": "novo modelo baseado em risco e em sistema de gestão da qualidade otimiza a força de trabalho reduzida"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "sigo na íntegra o relator",
+     "ts": "6:08:50",
+     "confianca": "alta",
+     "justificativa": "parabeniza o voto pela importância da matéria"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "sigo integralmente",
+     "ts": "6:09:25",
+     "confianca": "alta",
+     "justificativa": "a atuação deve ser sempre baseada em risco sanitário"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra",
+     "ts": "6:11:40",
+     "confianca": "alta",
+     "justificativa": "anuncia proposta de regulamentação de fiscalização e certificação da GGFIS baseada em risco"
+    }
+   ]
+  },
+  {
+   "id": "3.5.7 P2",
+   "ts": "6:12:43",
+   "processo": "",
+   "interessado": "Decina Indústria e Comércio, Importação e Exportação de Tabacos Ltda",
+   "assunto": "Recurso administrativo contra decisão da Gerência-Geral de Recursos que manteve o indeferimento da renovação de registro de produtos fumígenos (marcas Oscar Classic Premium e Express Samarino) por descumprimento do art. 13 da RDC 559/2021",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "produtos fumígenos / tabaco",
+    "registro"
+   ],
+   "relator": "Frederico Fernandes",
+   "resultado": "recurso não provido (aprovado por unanimidade)",
+   "resumo_voto": "Teores de alcatrão, nicotina e monóxido de carbono muito acima da norma ISO 8243 (variação de 15 a 25% sobre a média) e alteração de propionato de sódio e sorbato de potássio não permitida pelo art. 13; sem argumentos novos; mantida a decisão da GGREC.",
+   "votos": [
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "relator, nega provimento",
+     "ts": "6:12:49",
+     "confianca": "alta",
+     "justificativa": "o descumprimento do art. 13 da RDC 559/2021 não se afasta pela variação de safra; sem ilegalidade na análise técnica"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "sigo na íntegra o relator",
+     "ts": "6:20:58",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "sigo no íntegra o relator",
+     "ts": "6:21:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto do relator",
+     "ts": "6:21:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.11 (sigilo)",
+   "ts": "0:41:50",
+   "processo": "",
+   "interessado": "recorrente (não identificada)",
+   "assunto": "Requerimento de sigilo do item 3.4.11 (recurso), solicitado pela recorrente; numeração incerta na legenda («3.4.1 1.1»)",
+   "tema": [
+    "sigilo",
+    "recursos administrativos"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "sigilo acatado, aprovado por unanimidade",
+   "resumo_voto": "Relator acata o pedido de sigilo feito pela recorrente; o mérito do item é julgado em sessão reservada.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, acata o sigilo",
+     "ts": "0:41:52",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "de acordo, acompanho",
+     "ts": "0:42:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanho",
+     "ts": "0:42:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:42:14",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.5.11 (sigilo)",
+   "ts": "0:42:19",
+   "processo": "",
+   "interessado": "recorrente (não identificada)",
+   "assunto": "Requerimento de sigilo do item 3.5.11 (recurso); a legenda diz «3.5.1»",
+   "tema": [
+    "sigilo",
+    "recursos administrativos"
+   ],
+   "relator": "Frederico Fernandes",
+   "resultado": "sigilo acatado, aprovado por unanimidade",
+   "resumo_voto": "Relator acata o pedido de sigilo; o mérito é julgado em sessão reservada.",
+   "votos": [
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "relator, acata o sigilo",
+     "ts": "0:42:24",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "sigo o relator",
+     "ts": "0:42:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "também sigo o relator",
+     "ts": "0:42:36",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:42:42",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "2.2 — norma geral da parte de registro (regulamentação)",
+   "relator": "Meiruze Freitas",
+   "motivo": "ampliar o debate para esclarecimentos",
+   "ts": "0:37:55"
+  },
+  {
+   "item": "2.3 — pesquisa clínica (mudança regulamentar)",
+   "relator": "Meiruze Freitas",
+   "motivo": "aguardar avaliação da Procuradoria e questões de transição com a nova lei de pesquisa clínica",
+   "ts": "0:37:55"
+  },
+  {
+   "item": "2.4 — pesquisa clínica (item conexo ao 2.3)",
+   "relator": "Meiruze Freitas",
+   "motivo": "idem 2.3",
+   "ts": "0:37:55"
+  },
+  {
+   "item": "3.5.12 — recurso administrativo",
+   "relator": "Frederico Fernandes",
+   "motivo": "empresa formalizou desistência do recurso",
+   "ts": "0:41:28"
+  },
+  {
+   "item": "3.4.1 P2 e 4.4.2 (recursos)",
+   "relator": "não identificado",
+   "motivo": "adiados para a próxima reunião ordinária pública a pedido das recorrentes (anunciado pela secretária-geral)",
+   "ts": "0:46:00"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números distorcidos; o diretor «Daniel Pereira» na fala é registrado como Daniel Meirelles (nome da lista da agência).",
+  "Presidente da sessão: Rômison Mota, citado nominalmente como Diretor-Presidente substituto pelo diretor Fred; seus votos como seguidor têm confiança media.",
+  "O pedido de vista do item 2.11 não nomeia o autor; atribuído ao presidente da sessão (confiança media).",
+  "Processos SEI/numeração de processo não legíveis na legenda; campo processo deixado em branco.",
+  "Numeração dos itens de sigilo (3.4.11 e 3.5.11) incerta na legenda; mérito de itens sigilosos e do circuito deliberativo não consta da sessão.",
+  "Quem pediu adiamento de 3.4.1 P2 e 4.4.2 foram as recorrentes; relator não identificado.",
+  "ts de votos de seguidores aproximados."
+ ]
+}
