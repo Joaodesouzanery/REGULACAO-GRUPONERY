@@ -1,0 +1,139 @@
+{
+ "meta": {
+  "video_id": "rEXfuDRUMHw",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados para quem acompanha o relator",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "10ª Reunião Extraordinária",
+  "data": "2024-10-09",
+  "formato": "videoconferência/híbrido",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente; inferido)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Alexandre Fioranelli",
+   "Eliane Medeiros",
+   "Maurício Nunes",
+   "Jorge Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Dois itens, ambos da DIPRO, unânimes.",
+   "Procurador-Geral presente; a diretora Eliane teve queda de conexão e votou por último no item 2."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:07:47",
+   "processo": "",
+   "interessado": "DIPRO / GECID",
+   "assunto": "Nota Técnica 41: recomendação final da atualização do Rol (UAT 126, ablação simpática renal por radiofrequência para hipertensão arterial resistente): recomendação final desfavorável, não incorporação.",
+   "tema": [
+    "planos_saude",
+    "regulação normativa (rol de procedimentos, consulta pública, audiência pública)"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Não incorporação da tecnologia ao Rol, mantendo a recomendação preliminar desfavorável; evidência de redução discreta da pressão, incertezas sobre eventos cardiovasculares e impacto orçamentário estimado em R$ 115,8 milhões/ano.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova (acolhe a NT 41; não incorporação da UAT 126)",
+     "ts": "0:11:30",
+     "justificativa": "Acolhe integralmente a nota técnica 41: aprova o relatório de consolidação da CP 134/2024 e AP 45/2024, o relatório final da Cosaúde e a recomendação final desfavorável à ablação simpática renal por radiofrequência.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:13:55",
+     "justificativa": "Agradece a apresentação e vota com o relator; fala sobre o Outubro Rosa.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:14:30",
+     "justificativa": "Agradece a apresentação e acompanha o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:15:29",
+     "justificativa": "Acompanha na integralidade o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:15:40",
+     "justificativa": "Parabeniza a apresentação e acompanha na integralidade o voto do relator (presidente da sessão, inferido).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:15:50",
+   "processo": "",
+   "interessado": "DIPRO / GECID",
+   "assunto": "Nota Técnica 42: recomendação preliminar favorável para as UATs 131 (nirsevimab), 132 (secuquinumabe), 139 e 140 (zanubrutinibe), AIR e consulta pública de 20 dias.",
+   "tema": [
+    "planos_saude",
+    "regulação normativa (rol de procedimentos, consulta pública, AIR)"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Aprova recomendação preliminar favorável às quatro UATs, AIR e consulta pública de 11 a 30/10/2024.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova (acolhe a NT 42; recomendação preliminar favorável)",
+     "ts": "0:28:00",
+     "justificativa": "Acolhe a NT 42: aprova recomendação preliminar das UATs 131, 132, 139 e 140, a AIR, a consulta pública de 20 dias (11 a 30/10/2024) e a exclusão do prazo de 7 dias do art. 22 da RN 548/2022.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:32:40",
+     "justificativa": "Agradece a apresentação e acompanha o voto do diretor Alexandre.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:32:55",
+     "justificativa": "Acompanha na integralidade o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:33:02",
+     "justificativa": "Parabeniza a apresentação e acompanha na integralidade o voto do relator (presidente da sessão, inferido).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:34:00",
+     "justificativa": "Após problema de conexão, agradece a apresentação e vota com o relator.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: o falante inicial vem etiquetado como Jorge Aquino, mas Jorge Aquino vota como diretor; presidente da sessão inferido como Paulo Rebello (Diretor-Presidente em 2024 pelo mandatos.json), confiança média.",
+  "Data 2024-10-09 do título; a fala diz dia 8/10 e ano 2022 (erro de legenda).",
+  "Minutos de votos de seguidores e o voto do relator no item 2 são aproximados.",
+  "Nome Alexandre Fioranelli aparece como «Alexandre fn» na legenda; processos SEI não citados.",
+  "Não foi lida a parte final do vídeo após o encerramento."
+ ]
+}

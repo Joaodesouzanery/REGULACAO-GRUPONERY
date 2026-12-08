@@ -1,0 +1,460 @@
+{
+ "meta": {
+  "video_id": "T7HzHAXBvwc",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados para quem acompanha o relator",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "613",
+  "data": "2024-10-14",
+  "formato": "videoconferência (presidente em Sergipe)",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Eliane Medeiros",
+   "Maurício Nunes",
+   "Alexandre Fioranelli",
+   "Jorge Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Título do vídeo indica 15/10/2024; a fala de abertura e de encerramento cita 14 de outubro de 2024, adotada como data.",
+   "Sessão de cerca de 1h42; 9 pontos, 8 deliberados e um informe retirado de pauta."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:17:40",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação das minutas de ata da 9ª reunião extraordinária (20/09/2024) e da 612ª reunião ordinária (27/09/2024)",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado (atas)",
+   "resumo_voto": "Diretora Eliane aprovou somente a ata da 612ª, pois estava de férias na 9ª extraordinária; demais diretores aprovaram as atas.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova somente a ata da 612ª (estava de férias na 9ª extraordinária)",
+     "ts": "0:19:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova",
+     "ts": "0:20:24",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova",
+     "ts": "0:20:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "0:21:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova (conduz a votação)",
+     "ts": "0:17:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:21:35",
+   "processo": "33911.012026/2023-91",
+   "interessado": "DIDES",
+   "assunto": "Aprovação do relatório de AIR e autorização de consulta pública sobre transparência e qualidade de dados e informações do setor de saúde suplementar (alteração da RN 509/2022 e IN 13/2022)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "AIR",
+    "transparência",
+    "planos coletivos",
+    "coparticipação e reembolso"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator aprova AIR (metodologia AHP) e abertura de CP: carteirinha física sob solicitação, cópia do contrato coletivo, regras de coparticipação/franquia/reembolso, modelo padrão de extrato pormenorizado. Presidente notou possível erro formal em prazo de 30 dias no art. 2º par. 4º; relator vai ajustar antes da CP.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "relator, aprova",
+     "ts": "0:43:30",
+     "confianca": "alta",
+     "justificativa": "relatório de AIR segue o Decreto 10.411, Lei 13.848 e Lei 13.874; AHP; proposta pontual aprimora a RN 509"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:44:50",
+     "confianca": "alta",
+     "justificativa": "bom aprimoramento de transparência, soma-se à reforma da RN 395 na agenda"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:45:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:45:51",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova, com observação sobre possível erro formal no prazo de 30 dias",
+     "ts": "0:46:00",
+     "confianca": "media",
+     "justificativa": "observou divergência de redação no art. 2º par. 4º; relator reconheceu erro formal e ajustará antes da consulta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:46:53",
+   "processo": "",
+   "interessado": "DIOPE",
+   "assunto": "Alteração do anexo 8 da RN 574/2023: atualização anual dos seis trimestres do fator individual e do fator teto da PEONA SUS",
+   "tema": [
+    "provisões técnicas",
+    "PEONA SUS",
+    "ressarcimento ao SUS",
+    "regulação normativa",
+    "consulta pública"
+   ],
+   "relator": "Jorge Aquino",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dispensa de AIR (art. 8 III RN 548/2022) e consulta pública; estudo anual publicado até 31/07 com efeito imediato; fator teto de 65%; impacto baixo (230 operadoras com aumento, 8 com ativo garantidor).",
+   "votos": [
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "relator, aprova",
+     "ts": "1:02:40",
+     "confianca": "alta",
+     "justificativa": "acolhe NTs 301 e 322; impacto regulatório baixo e maior celeridade"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:03:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:03:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "1:03:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:03:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:04:00",
+   "processo": "",
+   "interessado": "DIFIS",
+   "assunto": "Informe da Diretoria de Fiscalização (retirado de pauta por questão orçamentária)",
+   "tema": [
+    "fiscalização",
+    "institucional"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "sem deliberação",
+   "resumo_voto": "Diretora Eliane informou que o item foi retirado de pauta porque as medidas só serão possíveis daqui a duas semanas por questões orçamentárias.",
+   "votos": []
+  },
+  {
+   "id": "5",
+   "ts": "1:04:32",
+   "processo": "",
+   "interessado": "Presidência / Câmara de Saúde Suplementar (CAMES); proposta da Abramed (setor de Medicina Diagnóstica)",
+   "assunto": "Alteração do regimento interno da CAMES (RN 482/2022) para incluir representação do setor de Medicina Diagnóstica, com dispensa de AIR e consulta pública",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "CAMES",
+    "medicina diagnóstica",
+    "institucional"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dispensa de AIR (art. 4 III Decreto 10.411) e consulta pública (RN 58/2022); alinhado à inclusão anterior de MPF, ANAP e ANAB.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova",
+     "ts": "1:08:30",
+     "confianca": "media",
+     "justificativa": "acolhe NT 3224; consulta pública é ferramenta para ouvir a sociedade"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:09:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:09:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "1:09:58",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:10:10",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:10:20",
+   "processo": "",
+   "interessado": "DIDES; DIFIS (vista); Ministério da Saúde / DATASUS",
+   "assunto": "Nota técnica de dispensa de AIR e providências finais para integração do cadastro de beneficiários (SIB) à base do Cartão Nacional de Saúde (CNS); retorno de pedido de vista da DIFIS",
+   "tema": [
+    "integração de dados",
+    "SIB / Cartão Nacional de Saúde",
+    "dispensa de AIR",
+    "ressarcimento ao SUS",
+    "LGPD"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Informações apenas cadastrais enviadas ao DATASUS; voto-vista da DIFIS (Eliane, voto 17/2022) acompanha o relator após esclarecimentos. Alexandre e o Presidente sugeriram termo de confidencialidade específico por servidor; relator acatou.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "relator, aprova",
+     "ts": "1:17:06",
+     "confianca": "alta",
+     "justificativa": "norma de baixo impacto, sem novos custos ao setor"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "1:17:25",
+     "confianca": "alta",
+     "justificativa": "esclarecimentos prestados entre DIDES e DIFIS formalizados em voto complementar"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "1:17:51",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:18:10",
+     "confianca": "alta",
+     "justificativa": "sugeriu termo de confidencialidade específico por servidor (LGPD)"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator, com sugestão de termo de confidencialidade específico",
+     "ts": "1:18:30",
+     "confianca": "media",
+     "justificativa": "preocupação com vazamento e LGPD"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:20:12",
+   "processo": "",
+   "interessado": "DIPRO (GGRAS / GITS); CONITEC",
+   "assunto": "Atualização do Rol de Procedimentos e Eventos em Saúde (anexos I e II da RN 465/2021) com tecnologias incorporadas ao SUS entre 28/06 e 16/09/2024: ganciclovir, abiraterona (sensível à castração), romosozumabe; NT 38",
+   "tema": [
+    "rol de procedimentos",
+    "incorporação CONITEC",
+    "regulação normativa",
+    "oncologia",
+    "dispensa de AIR"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Incorpora ganciclovir (DUT 158), abiraterona com ou sem docetaxel (DUT 64) e amplia romosozumabe (DUT 65.15); não incorporação de valganciclovir e abiraterona em resistente à castração (já cobertos); dispensa de AIR, de impacto orçamentário e de participação social; vigência em 22/10/2024.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "1:30:30",
+     "confianca": "alta",
+     "justificativa": "incorporação automática em 60 dias (art. 10 par. 10 Lei 9.656)"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:32:27",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:32:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:32:43",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:32:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:33:10",
+   "processo": "",
+   "interessado": "DIPRO; DIGES (voto complementar); entidades do setor (ANAB, Unidas, Sinog, Abramge, Unimed do Brasil, FenaSaúde)",
+   "assunto": "Alteração da RN 593/2023 (notificação por inadimplência de plano privado), vigência em 01/12/2024; proposta da DIPRO com complemento da DIGES excluindo a expressão suspensão dos arts. 4, 6 e 15 e ajustando art. 106 da RN 489",
+   "tema": [
+    "inadimplência",
+    "suspensão de cobertura",
+    "regulação normativa",
+    "planos coletivos",
+    "dispensa de AIR"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovada a alteração da RN 593 com o voto complementar do Presidente (DIGES): limitar suspensão ao previsto em contrato (art. 3 IX), removendo menções nos arts. 4, 6 e 15 e prevendo penalidade no art. 106 da RN 489.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "1:36:20",
+     "confianca": "alta",
+     "justificativa": "aperfeiçoamento de redação após consultas do setor e parecer da PGF"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "voto complementar: aprova com exclusão da expressão suspensão nos arts. 4, 6 e 15",
+     "ts": "1:36:32",
+     "confianca": "media",
+     "justificativa": "coerência jurídica com o art. 3 IX; suspensão só nos termos do contrato"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator com a ressalva do voto complementar",
+     "ts": "1:39:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator com o complemento da Diretoria de Gestão",
+     "ts": "1:40:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aceita o complemento (implícito, sem objeção)",
+     "ts": "1:40:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator e o voto complementar",
+     "ts": "1:40:43",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:40:55",
+   "processo": "",
+   "interessado": "Diretoria Colegiada (bloco)",
+   "assunto": "Blocão: 159 processos administrativos (128 sancionadores, 26 de ressarcimento ao SUS e 5 de parcelamento de ressarcimento)",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "processos sancionadores",
+    "parcelamento"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Cada diretor aprova todos os processos em que não tenha impedimento (por exemplo, quem decidiu em primeira instância).",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova todos, exceto os em que tenha impedimento",
+     "ts": "1:41:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova todos, exceto os em que tenha decidido em primeira instância",
+     "ts": "1:41:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha todos, exceto os com impedimento",
+     "ts": "1:41:28",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova todos, exceto os com impedimento",
+     "ts": "1:41:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova todos, exceto os com impedimento",
+     "ts": "1:41:45",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "Item 4: informe da Diretoria de Fiscalização, retirado de pauta por questões orçamentárias"
+ ],
+ "limites_da_analise": [
+  "Presidente não é nomeado na legenda; atribuído a Paulo Rebello (Diretor-Presidente de 12/07/2021 a 21/12/2024 segundo mandatos.json) com confianca media.",
+  "Lenise Secchin (apresentou o item 5) e Celina Oliveira (apresentou o item 6) aparecem como apresentadoras/servidoras: seus mandatos de diretoria em mandatos.json começam em 2025/2026, não foram tratadas como votantes.",
+  "Falantes inferidos: o voto complementar do item 8 e a fala do item 2 sobre prazo de 30 dias foram atribuídos ao Presidente por inferência (DIGES). Falta de nomeação clara.",
+  "Numeração dos itens 4 a 8 inferida da sequência da pauta; legenda confunde alguns números (item cinco/séo/oito).",
+  "Números de processo, notas técnicas e RNs podem estar errados na legenda; processo do item 2 transcrito como 33911.012026/2023-91 com incerteza; demais processos não ditos.",
+  "ts dos votos que só acompanham são aproximados."
+ ]
+}

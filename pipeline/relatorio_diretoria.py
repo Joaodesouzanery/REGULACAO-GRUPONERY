@@ -151,7 +151,12 @@ def ficha(n):
     p = DIRIG.get(n) or {}
     nome_c = re.sub(r"\s*\(substitut[ao]\)", "", m.get("nome_completo") or p.get("nome_completo") or n)
     cargo = re.sub(r"\s*\([^)]*\)|;.*", "", m.get("cargo") or p.get("cargo") or "")
-    if not o: return (av(n, n, "1.05in"), nome_c, cargo, ["<b>Mandato:</b> não localizado em mandatos.json"])
+    if not o:
+        _ms = [x for x in MAND if x["diretor"] == n and (x.get("fim") or x.get("fim_legal"))]
+        if _ms:
+            _f = max(str(x.get("fim") or x.get("fim_legal")) for x in _ms)
+            return (av(n, n, "1.05in"), nome_c, cargo, [f"<b>Mandato:</b> encerrado em {_f[8:10]}/{_f[5:7]}/{_f[:4]}"])
+        return (av(n, n, "1.05in"), nome_c, cargo, ["<b>Mandato:</b> não localizado nas fontes (Senado/DOU)"])
     ato = o["ato"]; linhas = []
     if eh_tit(o):
         rec = ", recondução" if o.get("ordem_mandato") and o["ordem_mandato"] > 1 else ""
