@@ -1,0 +1,332 @@
+{
+ "meta": {
+  "video_id": "6SUZmxE4seM",
+  "fonte": "legenda automática do YouTube; falantes inferidos (rótulos {..} pouco confiáveis); ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "960",
+  "data": "2026-12-03",
+  "formato": "presencial (Conselho Diretor)",
+  "presidente_da_sessao": "Alexandre Freire (primeira reunião como presidente)",
+  "diretores_presentes": [
+   "Alexandre Freire",
+   "Octavio Pieranti",
+   "Edson Holanda",
+   "Suzana Rodrigues",
+   "Nilo Pasquali"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Abertura às 0:17:06; vídeos institucionais antes.",
+   "Primeira reunião de Alexandre Freire como presidente; Nilo Pasquali volta ao conselho (substituto).",
+   "Quatro pedidos de vista e um item decidido (vista 16, Telefônica, multa ao RGC); vista 17 decidida por maioria com voto restrito.",
+   "Próxima reunião ordinária: 18/02/2027."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco",
+   "ts": "1:28:54",
+   "processo": "",
+   "interessado": "diversos",
+   "assunto": "Itens aprovados em bloco sem leitura: pauta Freire 1-6; Pieranti 10-21; Holanda 22-27, 29-33, 35-37; Suzana 38-42 e 44-56; Nilo 57-59; e pedidos de vista 18 a 34 de Edson Holanda (prorrogação de vista por 120 dias). Inclui a consulta pública de 45 dias sobre reavaliação das obrigações do SeAC (TV por assinatura, Pieranti), a revisão da numeração do SCM (Res. 777/2025, Holanda) e o recurso da TIM sobre chamadas abusivas (item 40, Suzana), comentados depois da proclamação",
+   "tema": [
+    "bloco",
+    "regulação normativa",
+    "TV por assinatura / SeAC",
+    "numeração SCM",
+    "chamadas abusivas",
+    "recursos administrativos"
+   ],
+   "relator": "diversos",
+   "resultado": "aprovado sem divergência registrada (anunciados como aprovados por unanimidade)",
+   "resumo_voto": "Pieranti: CP do SeAC mantém RGC, dispensa pesquisa de satisfação, RQual e conselhos de usuários exclusivos; pede mapeamento de canais comunitários e universitários (must carry). Holanda: SCM com 8 dígitos temporariamente, 9 dígitos em 1/6/2030, portabilidade SCM em 1/12/2027, atribuição por milhar. Suzana: mantido despacho sobre mecanismos contra chamadas abusivas, retirada a referência a autenticação de chamadas.",
+   "votos": []
+  },
+  {
+   "id": "ata",
+   "ts": "1:27:30",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Aprovação da ata da Reunião Ordinária 959, de 04/11/2026",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Estando todos de acordo, ata aprovada.",
+   "votos": []
+  },
+  {
+   "id": "7",
+   "ts": "1:47:59",
+   "processo": "53500.103469/2025",
+   "interessado": "SPR / Conselho Diretor",
+   "assunto": "Proposta de criação do Comitê de Mediação e Soluções Consensuais junto à Anatel (CMESC), iniciativa de Edson Holanda; submissão de minuta de resolução à consulta pública por 45 dias e alteração do regimento interno",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "consensualidade / mediação",
+    "institucional"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "pedido de vista (Octavio Pieranti)",
+   "resumo_voto": "Relator acolhe alternativa do RAIR: comitê consultivo-propositivo, sem poder decisório; admissibilidade e ratificação pelo Conselho Diretor; prazos de 90+30 dias (120+60 em conflitos entre regulados), rito sumário de 30 dias, sobrestamento máximo de 180 dias, separação funcional dos condutores; consulta pública de 45 dias.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, aprova consulta pública",
+     "ts": "1:48:19",
+     "confianca": "alta",
+     "justificativa": "colegiado consultivo sem instância decisória paralela; prazo certo e encaminhamento automático se não houver consenso; preservar competências"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "comentário de apoio (não votou; vista)",
+     "ts": "2:13:07",
+     "confianca": "media",
+     "justificativa": "julgamento no STF sobre consensualidade do TCU reforça que a competência é do Executivo/agência"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "pede vista",
+     "ts": "2:15:59",
+     "confianca": "alta",
+     "justificativa": "precisa de mais tempo para analisar; promete trazer em breve"
+    }
+   ]
+  },
+  {
+   "id": "vista 1-14",
+   "ts": "2:16:54",
+   "processo": "diversos (14 processos)",
+   "interessado": "várias prestadoras",
+   "assunto": "Recursos contra despachos da SCO que reconheceram procedência parcial de lançamentos de crédito da contribuição ao FUST; estavam em vista com o ex-presidente Baigorri e voltam para cômputo dos votos (art. 28 do RI)",
+   "tema": [
+    "FUST",
+    "recursos administrativos",
+    "tributos setoriais"
+   ],
+   "relator": "não identificado",
+   "resultado": "pedido de vista (Edson Holanda: itens 1, 4, 5 e 9; Suzana Rodrigues: itens 2, 3, 6, 7, 8, 10 a 14)",
+   "resumo_voto": "Apregoados em conjunto; novos pedidos de vista.",
+   "votos": [
+    {
+     "diretor": "Edson Holanda",
+     "voto": "pede vista (itens 1, 4, 5 e 9)",
+     "ts": "2:18:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Suzana Rodrigues",
+     "voto": "pede vista (itens 2, 3, 6, 7, 8, 10 a 14)",
+     "ts": "2:18:42",
+     "confianca": "media",
+     "justificativa": "indicativo de vista anunciado pela mesa"
+    }
+   ]
+  },
+  {
+   "id": "vista 15",
+   "ts": "2:19:07",
+   "processo": "53500.002585/2025",
+   "interessado": "Cable Link Radiodifusão Ltda. e Claro S.A.",
+   "assunto": "Recurso contra despacho decisório 12/2026 da Superintendência de Competição em reclamação administrativa sobre supostos descumprimentos do regulamento do SeAC",
+   "tema": [
+    "TV por assinatura / SeAC",
+    "competição",
+    "recursos administrativos"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "pedido de vista (Suzana Rodrigues)",
+   "resumo_voto": "Estava em vista com Baigorri; trazido em mesa pela presidência.",
+   "votos": [
+    {
+     "diretor": "Suzana Rodrigues",
+     "voto": "pede vista",
+     "ts": "2:19:56",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "vista 16",
+   "ts": "2:20:07",
+   "processo": "53500.000282/2019 (número incerto)",
+   "interessado": "Telefônica Brasil S.A. (Vivo)",
+   "assunto": "Recurso contra despacho decisório 55/2024 da SCO que aplicou advertência e multa de cerca de R$ 135,7 milhões por infrações ao RGC e ao CDC (cobranças indevidas, contestação de faturas, restituição de valores)",
+   "tema": [
+    "fiscalização e sanções",
+    "direitos do consumidor / RGC",
+    "recursos administrativos",
+    "dosimetria"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "provido parcialmente, por maioria (vencido parcialmente: Edson Holanda, na dosimetria); multa revista de ofício nos termos do voto de Octavio Pieranti",
+   "resumo_voto": "Prevalece o voto 8 de Pieranti (multa no teto de R$ 50 milhões, segundo a fala de Holanda); Holanda diverge só na dosimetria (denominador UT do art. 81 e vantagem auferida em valor simples, não em dobro) e pede que a tese não seja generalizada; Nilo acompanha Pieranti com essa ressalva; Suzana impedida (sucede Vicente Aquino).",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: acompanha integralmente Octavio Pieranti",
+     "ts": "2:20:41",
+     "confianca": "alta",
+     "justificativa": "acompanha Pieranti; alerta regulatório: rever no futuro a extensão de direitos consumeristas (restituição em dobro) a relações empresariais, conforme teoria finalista do STJ"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "mantém o voto (voto 8)",
+     "ts": "2:24:52",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Edson Holanda",
+     "voto": "diverge parcialmente (dosimetria; vencido)",
+     "ts": "2:25:06",
+     "confianca": "media",
+     "justificativa": "denominador deve ser as 630.474 contestações de contas não pagas, não 1.048.575 (limite do Excel); vantagem auferida é o valor simples, devoluções em 30 dias e créditos de fidelização saem; pede que a tese sobre UT não vire orientação geral"
+    },
+    {
+     "diretor": "Nilo Pasquali",
+     "voto": "acompanha Octavio Pieranti, com ressalva",
+     "ts": "2:37:21",
+     "confianca": "alta",
+     "justificativa": "não generalizar a tese para outros processos; casos têm particularidades"
+    },
+    {
+     "diretor": "Suzana Rodrigues",
+     "voto": "impedida",
+     "ts": "2:37:08",
+     "confianca": "alta",
+     "justificativa": "sucede o conselheiro Vicente Aquino"
+    }
+   ]
+  },
+  {
+   "id": "vista 17",
+   "ts": "2:38:58",
+   "processo": "53500.000675/2018 (número incerto)",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso contra despacho decisório 832/2025 da SCO que corrigiu inexatidão material no valor da multa; proposta de aditivo para inclusão do processo no termo de autocomposição com a Telefônica",
+   "tema": [
+    "fiscalização e sanções",
+    "termo de autocomposição",
+    "recursos administrativos",
+    "acesso restrito"
+   ],
+   "relator": "Octavio Pieranti",
+   "resultado": "negado (por maioria, nos termos do voto 58/2026 de Alexandre Freire); composição da maioria não detalhada",
+   "resumo_voto": "Sem maioria no circuito deliberativo de 03/11/2026; decidido em reunião, por maioria e com acesso restrito ao voto: conhecer do recurso e negar provimento, aprovar diretrizes para negociar o termo de autocomposição e acolher questão de Edson Holanda.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista 58/2026 (prevaleceu)",
+     "ts": "2:39:46",
+     "confianca": "media",
+     "justificativa": "matéria restrita; conteúdo não lido"
+    }
+   ]
+  },
+  {
+   "id": "28",
+   "ts": "2:40:37",
+   "processo": "53500.002572/2023 (número incerto)",
+   "interessado": "Banco Bradesco S.A.",
+   "assunto": "Recurso contra multa por chamadas massivas e alteração artificial da duração das ligações (6 a 8 segundos) para contornar a cautelar do despacho decisório 2/2022 (chamadas abusivas)",
+   "tema": [
+    "chamadas abusivas",
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "dosimetria"
+   ],
+   "relator": "Edson Holanda",
+   "resultado": "pedido de vista (Octavio Pieranti)",
+   "resumo_voto": "Relator nega provimento, afasta as preliminares, mantém as infrações graves só por má-fé, mantém a metodologia da retratação (1/12 do teto) e corrige de ofício para contar só as chamadas acima de 100 mil: multa de R$ 847.974,34.",
+   "votos": [
+    {
+     "diretor": "Edson Holanda",
+     "voto": "relator, nega provimento e revisa multa de ofício",
+     "ts": "2:41:07",
+     "confianca": "alta",
+     "justificativa": "a multa deve ser proporcional à conduta; a metodologia alternativa da SCO elevaria a multa para cerca de R$ 10 milhões só pelo porte; risco de confisco e de tratar a capacidade econômica como capacidade contributiva"
+    },
+    {
+     "diretor": "Octavio Pieranti",
+     "voto": "pede vista",
+     "ts": "2:49:58",
+     "confianca": "media",
+     "justificativa": "sem fundamentação na legenda"
+    }
+   ]
+  },
+  {
+   "id": "34",
+   "ts": "2:50:08",
+   "processo": "53500.059638/2027 (número incerto)",
+   "interessado": "Abramulti (?), Associação Neo, InternetSul, Feninfra, Rede Telesul, Abrint",
+   "assunto": "Pedidos de adiamento da substituição da Norma 4/95 (art. 5º da Res. 777/2025, RGST), prevista para 01/01/2027, por causa da reforma tributária e do ICMS sobre SCI/SVA",
+   "tema": [
+    "regulação normativa",
+    "Norma 4 / SVA x SCM",
+    "provedores de pequeno porte",
+    "tributos (ICMS, FUST)"
+   ],
+   "relator": "Edson Holanda",
+   "resultado": "pedido de vista (Alexandre Freire)",
+   "resumo_voto": "Relator propõe suspender cautelarmente o art. 5º da Res. 777/2025 só quanto à Norma 4 até deliberar o voto 118 de Baigorri sobre segregação SVA/SCM (previsto para fevereiro); define a segregação primeiro e decide a Norma 4 depois.",
+   "votos": [
+    {
+     "diretor": "Edson Holanda",
+     "voto": "relator, suspensão cautelar da substituição da Norma 4",
+     "ts": "2:50:08",
+     "confianca": "alta",
+     "justificativa": "segregação SVA/SCM e Norma 4 são a mesma questão; o conselho decidiria a segunda antes da primeira; prestadoras teriam de refazer contratos e faturamento sem premissa definida"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "pede vista",
+     "ts": "3:02:36",
+     "confianca": "alta",
+     "justificativa": "foi relator do RGST; receberá de espírito livre as contribuições"
+    }
+   ]
+  },
+  {
+   "id": "43",
+   "ts": "1:27:50",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Item 43 da pauta de Suzana Rodrigues",
+   "tema": [
+    "retirado"
+   ],
+   "relator": "Suzana Rodrigues",
+   "resultado": "retirado de pauta",
+   "votos": []
+  },
+  {
+   "id": "extrapauta",
+   "ts": "0:17:43",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Extrapautas: balanço de um ano de mandato de Octavio Pieranti; relatório anual de Alexandre Freire; painel do PERT; resultados da PP-26 da UIT; policy paper de sustentabilidade",
+   "tema": [
+    "institucional",
+    "informe"
+   ],
+   "relator": "diversos",
+   "resultado": "informe sem deliberação",
+   "votos": []
+  }
+ ],
+ "retirados": [
+  "item 43 (pauta de Suzana Rodrigues)"
+ ],
+ "limites_da_analise": [
+  "Rótulos de falante do .md frequentemente errados (ex.: fala de Holanda no vista 16 rotulada como Vinícius Caram); a atribuição seguiu a condução do presidente ('Muito obrigado, conselheiro Edson').",
+  "Números de processo e valores vêm da legenda automática e podem estar errados (ex.: valor do voto de Holanda no vista 16 ilegível).",
+  "Vista 17: voto restrito; a composição da maioria não foi dita.",
+  "Bloco: votos individuais não registrados (aprovação em bloco).",
+  "Vista 16: relator original Vicente Aquino; o voto que prevaleceu é o de Pieranti (voto 8)."
+ ]
+}

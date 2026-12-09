@@ -147,7 +147,16 @@ def decidido_depois(i):
         if ra and ra & _refs(x["assunto"]): return True
         if len(wa) >= 5 and len(wa & _w5(x["assunto"])) >= 0.7 * len(wa): return True
     return False
+def fmt_merc(v):
+    """5801 → «5.801»; «~3.300» → «c. 3.300 (estimativa)»."""
+    t = str(v).strip(); est = t.startswith("~"); t = t.lstrip("~").replace(".", "")
+    try: t = f"{int(t):,}".replace(",", ".")
+    except ValueError: return str(v)
+    return f"c. {t} (estimativa)" if est else t
 abertos = [i for i in ult_por_proc.values() if classe(i) in DF.SEM_DECISAO and not decidido_depois(i)]
+_corte_ab = (HOJE - datetime.timedelta(days=730)).isoformat()   # > 24 meses sem desfecho = histórico, não pendência atual
+ABERTOS_ANTIGOS = [i for i in abertos if (i["data"] or "") < _corte_ab]
+abertos = [i for i in abertos if (i["data"] or "") >= _corte_ab]
 cal = [x for x in ld(f"{D}/calendario.json", []) if max(nc.dias_reuniao(x)) >= HOJE.isoformat()][:3]
 fins = [(o["nome"], o.get("fim_legal")) for cd in pm.cadeiras(AG, HOJE) for o in cd["ocupantes"] if not o.get("saida") and o.get("fim_legal") and HOJE.isoformat() <= o["fim_legal"] <= (HOJE + datetime.timedelta(days=1200)).isoformat()][:4]
 unan = sum(1 for i in decididos if not c.execute("select 1 from votos where item_id=? and categoria in ('vencido','revisor_diverge')", (i["id"],)).fetchone())
@@ -241,7 +250,7 @@ if EMP.get("monitor_setor"):   # no lugar de «Desfechos, falas»: monitoramento
                       "Contagens pelo assunto registrado de cada item (um item pode entrar em mais de um tema). Links levam ao minuto da decisão no vídeo da reunião.", LOGO)
 if RANK:   # página própria: quem são as empresas do setor (documento setorial)
     S.append(d.tecnica("04b · Quem são as empresas", EMP.get("ranking_titulo", "Empresas que mais aparecem"), '<div class="dense">' + (d.grade(d.conceito("", "Na diretoria da ANTT", "itens em que a empresa é interessada", texto=d.tabela(["Empresa", "Itens"], [[E(a), str(b)] for a, b in EMP["ranking"]])),
-                       d.conceito("", EMP.get("ranking2_titulo", ""), EMP.get("ranking2_nota", ""), texto=d.tabela(["Grupo", "Mercados"], [[E(a), E(b)] for a, b in EMP["ranking2"]])), cols=2) if EMP.get("ranking2") else d.tabela(["Empresa (interessada)", "Itens na diretoria"], [[E(a), str(b)] for a, b in EMP["ranking"]])) + "</div>", AG,
+                       d.conceito("", EMP.get("ranking2_titulo", ""), EMP.get("ranking2_nota", ""), texto=d.tabela(["Grupo", "Mercados"], [[E(a), E(fmt_merc(b))] for a, b in EMP["ranking2"]])), cols=2) if EMP.get("ranking2") and EMP.get("ranking2_nota") else d.tabela(["Empresa (interessada)", "Itens na diretoria"], [[E(a), str(b)] for a, b in EMP["ranking"]])) + "</div>", AG,
                        EMP.get("ranking_nota", "Contagem de itens da diretoria em que a empresa é interessada (legenda automática: grafias podem variar; grupos não somados)."), LOGO))
 # Cobertura
 V_ = [json.loads(l) for l in open(f"{D}/videos.jsonl") if l.strip()]
