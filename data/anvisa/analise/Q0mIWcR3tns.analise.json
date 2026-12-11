@@ -1,0 +1,407 @@
+{
+ "meta": {
+  "video_id": "Q0mIWcR3tns",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "12",
+  "data": "2025-08-14",
+  "formato": "presencial/transmitida ao vivo",
+  "presidente_da_sessao": "Rômison Mota (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Rômison Mota",
+   "Frederico Fernandes",
+   "Daniel Meirelles"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "12ª Reunião Ordinária Pública da Diretoria Colegiada de 2025; título do vídeo com data 2025-08-14, fala inicial cita 13/08/2025; encerrada às 16h15.",
+   "Diretoria com três membros; cargo de Diretor-Presidente vago (Barra Torres saiu); sabatinas de Leandro Safatle, Daniela Marreco e Thiago Campos no Senado no mesmo dia.",
+   "Itens 3.3.1.3, 3.4.1.1 e 3.5.12.1 em sessão reservada (sigilo); demais itens por circuito deliberativo de 5 dias úteis."
+  ]
+ },
+ "itens": [
+  {
+   "id": "pauta",
+   "ts": "0:11:14",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Aprovação da pauta com inclusões e retiradas propostas pelos diretores",
+   "tema": [
+    "institucional",
+    "pauta"
+   ],
+   "relator": "Rômison Mota (presidente substituto)",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Pauta aprovada com inclusão extrapauta (RDC 978) e retiradas de itens.",
+   "votos": [
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "de acordo",
+     "ts": "0:11:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "de acordo",
+     "ts": "0:11:32",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "de acordo",
+     "ts": "0:11:37",
+     "confianca": "media",
+     "justificativa": "presidente substituto vota por último"
+    }
+   ]
+  },
+  {
+   "id": "sigilo 3.3.1.3, 3.4.1.1, 3.5.12.1",
+   "ts": "0:11:37",
+   "processo": "",
+   "interessado": "recorrentes não identificados",
+   "assunto": "Requerimentos de sigilo dos itens 3.3.1.3, 3.4.1.1 e 3.5.12.1 (recursos, apreciação em sessão reservada)",
+   "tema": [
+    "recursos administrativos",
+    "sigilo"
+   ],
+   "relator": "Rômison Mota; Daniel Meirelles; Frederico Fernandes (cada um se manifestou sobre um requerimento)",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Todos os três requerimentos de sigilo acatados e aprovados por unanimidade; os julgamentos ocorrem em sessão reservada.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acatamento / de acordo",
+     "ts": "0:12:04",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acatamento / de acordo",
+     "ts": "0:12:24",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acatamento / de acordo",
+     "ts": "0:12:46",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "0:13:08",
+   "processo": "",
+   "interessado": "GGCOS",
+   "assunto": "Propostas de RDC e IN sobre regularização e classificação de produtos saneantes por risco à saúde (internaliza Resolução Mercosul GMC 36/2022; revoga RDC 59/2010)",
+   "tema": [
+    "saneantes",
+    "regulação normativa",
+    "Mercosul",
+    "harmonização"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 219/2025 (4ª Diretoria): aprova minutas de RDC e IN; internalização do Mercosul, nova faixa de pH de segurança, rotulagem harmonizada, venda livre de risco 1 até 10 kg/L; sem impacto adicional ao setor; tema da agenda regulatória 12.4 (GGCOS).",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "0:14:16",
+     "confianca": "alta",
+     "justificativa": "internalização do Mercosul e mais segurança ao consumidor"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "0:25:57",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "0:26:01",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2 e 2.3",
+   "ts": "0:26:17",
+   "processo": "",
+   "interessado": "GGLAS",
+   "assunto": "Relatório de AIR da revisão da RDC 512/2021 (boas práticas de laboratório de controle de qualidade); abertura de processo e consulta pública de RDC para laboratórios que realizam testes e análises em produtos sujeitos à vigilância sanitária (revisão da RDC 928/2024)",
+   "tema": [
+    "laboratórios analíticos",
+    "regulação normativa",
+    "consulta pública",
+    "AIR"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 220/2025: aprova AIR, abertura de processo com dispensa de AIR e consulta pública por 60 dias; adota ISO 17025 e consolida RDC 512/2021 e 928/2024. Relatoria do sorteio da matéria foi para o cargo de Diretor-Presidente (vago), com futuro Leandro Safatle.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "0:27:05",
+     "confianca": "alta",
+     "justificativa": "consolida duas normas, alinha a ISO 17025 e padrões internacionais"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "0:40:04",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "0:40:08",
+     "confianca": "alta",
+     "justificativa": "simplifica e atualiza ao consolidar duas normas"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "0:41:48",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Proposta de IN que altera a IN 211/2023 (aditivos alimentares e coadjuvantes): extensão de uso do corante beta-caroteno de Blakeslea trispora (INS 160a), internalizando Res. GMC 15/2025",
+   "tema": [
+    "alimentos",
+    "aditivos alimentares",
+    "Mercosul",
+    "regulação normativa"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 191/2025: proposta desmembrada após CP 1198/2023; aprova a segunda etapa (INS 160a).",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "0:42:14",
+     "confianca": "alta",
+     "justificativa": "pertinência técnica, alinhamento ao Mercosul e consulta pública transparente"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "0:45:46",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:45:48",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "ts": "0:45:59",
+   "processo": "",
+   "interessado": "GEALI/GGALI",
+   "assunto": "Abertura de processo e consultas públicas de RDC e IN sobre limites máximos tolerados de contaminantes em alimentos (revisão da RDC 722/2022 e IN 160/2022)",
+   "tema": [
+    "alimentos",
+    "contaminantes",
+    "consulta pública",
+    "regulação normativa",
+    "Mercosul"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 192/2025: dispensa de AIR (art. 18, V, Portaria 162/2021) e consolidação normativa; duas consultas públicas de 60 dias; atualiza LMTs frente ao Codex, UE e JECFA.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "0:46:33",
+     "confianca": "alta",
+     "justificativa": "atualizar LMTs, reduzir ambiguidade e barreiras técnicas ao comércio"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "0:55:11",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:55:13",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "ts": "0:55:13",
+   "processo": "",
+   "interessado": "GGMED",
+   "assunto": "Abertura de processo e RDC para alterar a RDC 954/2024 (procedimento simplificado de registro, pós-registro e renovação de medicamentos)",
+   "tema": [
+    "registro de medicamentos",
+    "regulação normativa",
+    "procedimento simplificado"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 194/2025: ajustes pontuais de redação, sem alterar o mérito; dispensa de AIR e de consulta pública (art. 18, VI, Portaria 162/2021); apresentação técnica da servidora Talita Campos.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "1:00:51",
+     "confianca": "alta",
+     "justificativa": "reduzir dúvidas do setor regulado e erros de protocolo"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "1:04:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:05:01",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.7",
+   "ts": "1:05:18",
+   "processo": "",
+   "interessado": "GPCON/COCIC",
+   "assunto": "Abertura de processo e RDC para alterar a RDC 659/2022 (controle de importação e exportação de substâncias, plantas e medicamentos sujeitos a controle especial)",
+   "tema": [
+    "produtos controlados",
+    "comércio exterior",
+    "regulação normativa",
+    "simplificação"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 149/2025: simplifica CNE, CNI, AFEX, cotas e autorização prévia de embarque, amplia validade de autorização de pesquisa para 3 anos; dispensa de AIR e de consulta pública. Apresentação de Moema Macedo (COCIC/GPCON).",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "1:13:38",
+     "confianca": "alta",
+     "justificativa": "desburocratização do comércio exterior mantendo controles internacionais"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "1:21:22",
+     "confianca": "media",
+     "justificativa": "racionalizar processos mitiga a falta de servidores"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:21:22",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.9 e 2.10",
+   "ts": "1:22:32",
+   "processo": "",
+   "interessado": "GGTOX",
+   "assunto": "Propostas de IN para inclusão das monografias dos ingredientes ativos W01 (Willaertia magna) e B73 (betaína) na relação de IN 103/2021 (agrotóxicos, saneantes, desinfestantes e preservativos de madeira)",
+   "tema": [
+    "agrotóxicos",
+    "monografias",
+    "regulação normativa",
+    "toxicologia"
+   ],
+   "relator": "Frederico Fernandes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 148/2025 (3ª Diretoria): ingredientes ativos novos, CPs 132 e 133 de 20/05/2025 (números aproximados na legenda); sem análise da Procuradoria por ser assunto técnico.",
+   "votos": [
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "relator, aprova",
+     "ts": "1:23:06",
+     "confianca": "alta",
+     "justificativa": "atualização periódica de monografias após consulta pública"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "1:28:27",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "1:28:36",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta (RDC 978)",
+   "ts": "1:28:47",
+   "processo": "",
+   "interessado": "GGTES",
+   "assunto": "Abertura de processo e RDC para alterar a RDC 978/2025 (serviços que executam exames de análises clínicas): coleta em cavidade oral e definição de profissional capacitado",
+   "tema": [
+    "serviços de saúde",
+    "análises clínicas",
+    "regulação normativa",
+    "dispensa de AIR e CP por urgência"
+   ],
+   "relator": "Frederico Fernandes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 147/2025 (3ª Diretoria): correção redacional dos arts. 10, 22 e 51 (inclusão de saliva) e uniformização dos termos do profissional; dispensa de AIR e CP por urgência.",
+   "votos": [
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "relator, aprova",
+     "ts": "1:29:22",
+     "confianca": "alta",
+     "justificativa": "evitar interpretação que inviabilize exames com saliva em farmácias"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "1:38:40",
+     "confianca": "alta",
+     "justificativa": "parabeniza proposta tempestiva"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:38:49",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "3.1.10.1 (Rômison Mota)",
+  "2.8; 3.3.1.2; 3.4.9.1 a 3.4.9.10; 4.3.5.1 (Daniel Meirelles)",
+  "2.11; 3.5.2.3 a 3.5.2.5 (Frederico Fernandes)",
+  "3.3.1.1 adiado para a próxima reunião ordinária a pedido da recorrente"
+ ],
+ "limites_da_analise": [
+  "Daniel Pereira nas falas = Daniel Meirelles (nome canônico da lista) por inferência.",
+  "Presidente da sessão: Rômison Mota, Diretor-Presidente substituto, nomeado na própria fala; seus votos de acompanhamento têm confiança media.",
+  "Itens sigilosos 3.3.1.3, 3.4.1.1 e 3.5.12.1 e itens do circuito deliberativo não constam da transcrição: sem votos.",
+  "Rótulos de falante da legenda são pouco confiáveis; atribuição de relator vem do chamamento da secretária.",
+  "Números de voto, CPs e valores podem estar errados pela legenda automática; ts de quem acompanha é aproximado."
+ ]
+}

@@ -151,7 +151,12 @@ def ficha(n):
     p = DIRIG.get(n) or {}
     nome_c = re.sub(r"\s*\(substitut[ao]\)", "", m.get("nome_completo") or p.get("nome_completo") or n)
     cargo = re.sub(r"\s*\([^)]*\)|;.*", "", m.get("cargo") or p.get("cargo") or "")
-    if not o: return (av(n, n, "1.05in"), nome_c, cargo, ["<b>Mandato:</b> não localizado em mandatos.json"])
+    if not o:
+        _ms = [x for x in MAND if x["diretor"] == n and (x.get("fim") or x.get("fim_legal"))]
+        if _ms:
+            _f = max(str(x.get("fim") or x.get("fim_legal")) for x in _ms)
+            return (av(n, n, "1.05in"), nome_c, cargo, [f"<b>Mandato:</b> encerrado em {_f[8:10]}/{_f[5:7]}/{_f[:4]}"])
+        return (av(n, n, "1.05in"), nome_c, cargo, ["<b>Mandato:</b> não localizado nas fontes (Senado/DOU)"])
     ato = o["ato"]; linhas = []
     if eh_tit(o):
         rec = ", recondução" if o.get("ordem_mandato") and o["ordem_mandato"] > 1 else ""
@@ -195,7 +200,7 @@ def pg_quem():
     for n in fot:
         p = DIRIG.get(n) or {}
         m_ = re.search(r"cr[eé]dito:?\s*([^;]+)$", p.get("foto_licenca") or "")
-        fonte = "Flickr oficial da " + NOME + (f", crédito {m_.group(1).strip()}" if m_ else "") if "flickr" in (p.get("foto_fonte") or "") else "arquivo fornecido pelo Grupo Nery (origem a confirmar)" if "enviada pelo usuário" in (p.get("foto_nota") or "") or "Foto enviada pelo usuário" in (p.get("foto_nota") or "") else f"gov.br/{AG}"
+        fonte = "Flickr oficial da " + NOME + (f", crédito {m_.group(1).strip()}" if m_ else "") if "flickr" in (p.get("foto_fonte") or "") else ("retrato fornecido pelo Grupo Nery; o oficial da agência só existe em baixa resolução" if p.get("foto_busca_oficial") else "retrato fornecido pelo Grupo Nery") if "enviada pelo usuário" in (p.get("foto_nota") or "") or "Foto enviada pelo usuário" in (p.get("foto_nota") or "") else f"gov.br/{AG}"
         cred[fonte].append(nome_de(n))
     notas = ("Fotos: " + "; ".join(f"{k} ({', '.join(v)})" for k, v in cred.items()) + "." if cred else "") + (f" Sem retrato oficial com resolução suficiente (iniciais): {', '.join(ini)}." if ini else "")
     ast = (" * ato sem link do DOU conferido: " + "; ".join(f"{a.split()[0]} {a.split()[-1]}" for a, b in ASTER) + ".") if ASTER else ""
@@ -238,6 +243,9 @@ def pg_cadeiras():
                 info = f"Titular{' · ' + str(atual['ordem_mandato']) + 'º mandato' if atual.get('ordem_mandato') else ''} · mandato {fd(atual['inicio'])} → {fd(atual['fim_legal'])}" + (f" · posse {fd(atual['posse'])}" if atual.get("posse") and atual["posse"] != atual["inicio"] else "")
             else:
                 info = f"{E(vaga_texto(cd).split(',')[0].capitalize())} · designação em {fd(atual['inicio'])}, sem prazo fixo"
+            _outra = next((c2 for c2 in CAD if c2 is not cd for o2 in c2["ocupantes"] if o2["nome"] == atual["nome"] and not o2.get("saida")), None)
+            if _outra:   # mesma pessoa em duas cadeiras (titular numa, interina na outra): diz que acumula, sem parecer duas pessoas
+                info += f" · acumula: {'titular da cadeira ' + _outra['cadeira'] if not eh_tit(atual) else 'interino(a) na ' + _outra['cadeira']}"
             row = re.sub(r'(<div class="qa">.*?<div>)<b>(.*?)</b><span>.*?</span><span>.*?</span><span>.*?</span></div>', lambda m_: f'{m_.group(1)}<b>{m_.group(2)}</b><span>{info}</span><span>{ato_l}</span></div>', row, count=1, flags=re.S)
         else:
             row = row.replace("sem titular em exercício", E(vaga_texto(cd)))

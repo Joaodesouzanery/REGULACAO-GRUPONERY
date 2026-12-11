@@ -169,7 +169,8 @@ def ex_marca(nome, mand, completo=True):
     if not ms: return nome
     m = ms[-1]
     cargo = str(m.get("cargo", ""))
-    papel = "ex-diretora" if cargo.startswith("Diretora") else ("ex-Diretor-Geral" if eh_dg(cargo) else "ex-diretor")
+    conselho = bool(re.search(r"Conselh", cargo, re.I))
+    papel = "ex-diretora" if cargo.startswith("Diretora") else (("ex-Presidente" if conselho else "ex-Diretor-Geral") if eh_dg(cargo) else ("ex-conselheiro" if conselho else "ex-diretor"))
     if eh_sub(m): papel = "ex-substituta" if fem(m) else "ex-substituto"
     return f"{m.get('nome_completo') or nome if completo else nome} ({papel}, {anos({**m, 'inicio': min([str(x.get('inicio') or '9999') for x in ms])})})"
 
@@ -371,14 +372,18 @@ def _cadeiras_bruto(ag, hoje=None):
     return construir(ag, hoje, c["mand"], c["vac"], c["dirig"])
 
 
+CONSELHO = {"anatel"}
+
 def cadeiras(ag, hoje=None):
     """Cadeiras em ORDEM FIXA e nomes padrão em todos os documentos: Diretoria-Geral, Diretoria 2, 3, 4, 5 (regra de 07/12/2026).
     O nome oficial da agência (ex.: «Diretoria GAB-II», «Diretoria I (DIR 1)») fica em `cadeira_oficial`."""
     cs = _cadeiras_bruto(ag, hoje)
-    cs = sorted(cs, key=lambda cd: 0 if cd.get("_dg") or "Geral" in cd.get("cadeira", "") else 1)  # sort estável: demais mantêm a ordem
+    _top = lambda cd: cd.get("_dg") or "Geral" in cd.get("cadeira", "") or "Presid" in cd.get("cadeira", "")
+    cs = sorted(cs, key=lambda cd: 0 if _top(cd) else 1)  # sort estável: demais mantêm a ordem
+    conselho = ag in CONSELHO   # agências com Conselho Diretor (ANATEL): Presidência e Conselheiro 2…5
     n = 2
     for cd in cs:
         cd.setdefault("cadeira_oficial", cd.get("cadeira"))
-        if cd.get("_dg") or "Geral" in cd.get("cadeira", ""): cd["cadeira"] = "Diretoria-Geral"
-        else: cd["cadeira"] = f"Diretoria {n}"; n += 1
+        if _top(cd): cd["cadeira"] = "Presidência" if conselho else "Diretoria-Geral"
+        else: cd["cadeira"] = f"{'Conselheiro' if conselho else 'Diretoria'} {n}"; n += 1
     return cs

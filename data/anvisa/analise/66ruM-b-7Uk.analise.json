@@ -1,0 +1,431 @@
+{
+ "meta": {
+  "video_id": "66ruM-b-7Uk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:29:45); ts de quem só acompanha o relator é aproximado",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "15",
+  "data": "2025-09-24",
+  "formato": "presencial/híbrida, reunião ordinária pública",
+  "presidente_da_sessao": "Leandro Safatle (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Leandro Safatle",
+   "Rômison Mota",
+   "Daniel Meirelles",
+   "Daniela Marreco",
+   "Thiago Campos"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Primeira reunião com a diretoria completa (5 diretores); estreia de Daniela Marreco e Thiago Campos. Sessão encerrada às 12:06.",
+   "Informe de Rômison Mota: consulta dirigida n.º 5 sobre exposição a agrotóxicos (17/9 a 2/10/2025).",
+   "Thiago Campos pediu inclusão de voto de louvor aos servidores.",
+   "Item 2.1 retirado pelo Presidente; 3.3.10.2, 3.3.10.3 e 4.3.2.1 retirados a pedido de Daniel Meirelles.",
+   "Demais itens (circuitos deliberativos) não deliberados na sessão; item 3.3.10.1 em sessão reservada.",
+   "Falha de áudio no YouTube por cerca de 1 min (0:51)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1",
+   "ts": "0:33:00",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Item 2.1 da pauta (assunto não lido na gravação) retirado de pauta pelo Diretor-Presidente",
+   "tema": [
+    "retirada de pauta"
+   ],
+   "relator": "",
+   "resultado": "outro",
+   "resumo_voto": "Retirado de pauta pelo Diretor-Presidente na abertura da sessão.",
+   "votos": []
+  },
+  {
+   "id": "sigilo-3.3.10.1",
+   "ts": "0:51:57",
+   "processo": "",
+   "interessado": "recorrente (nome não informado)",
+   "assunto": "Requerimento de sigilo do recorrente para apreciação do item 3.3.10.1 (recurso) em sessão reservada",
+   "tema": [
+    "recursos administrativos",
+    "sigilo"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade — sigilo acatado; mérito julgado em sessão reservada (sem deliberação pública)",
+   "resumo_voto": "Diretores acompanharam o relator pelo acatamento do sigilo; manifestação oral presencial e julgamento em sessão reservada após a sessão pública.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "pelo acatamento",
+     "ts": "0:52:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "pelo acatamento",
+     "ts": "0:52:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator (acatamento) — fala não captada na legenda",
+     "ts": "0:52:28",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:52:36",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "0:52:38",
+     "confianca": "media",
+     "justificativa": "declarou aprovado por unanimidade"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "0:55:33",
+   "processo": "Voto 230/2025 DIR4 (n.º do processo não citado)",
+   "interessado": "GGMED / GGBIO",
+   "assunto": "Relatório de avaliação de resultado regulatório (ARR) da RDC 750/2022 (procedimento otimizado de análise com uso de análises de autoridade estrangeira equivalente, reliance, para registro e pós-registro de medicamentos e produtos biológicos), com inclusão da ARR da IN 289/2024 na agenda",
+   "tema": [
+    "regulação normativa",
+    "avaliação de resultado regulatório",
+    "reliance",
+    "registro de medicamentos",
+    "produtos biológicos"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova o relatório e sua publicação; vota pela inclusão da ARR da IN 289/2024 na agenda. Redução de tempo na análise técnica, mas passivo aumentou (força de trabalho, entrada). Debate: Thiago Campos pede indicador de reciprocidade (aceito pelo relator) e participação social obrigatória em ARR (relator discorda; encaminhado à revisão da Portaria 162/2021).",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "0:55:33",
+     "confianca": "alta",
+     "justificativa": "aprovação do ARR e inclusão da ARR da IN 289/2024 na agenda; contrário à obrigatoriedade de participação social em toda ARR, a critério do relator"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "favorável, com ressalvas",
+     "ts": "1:05:53",
+     "confianca": "alta",
+     "justificativa": "pede indicador de reciprocidade com outras autoridades e defende participação social obrigatória na ARR (direito à saúde, Leis 8080 e 8142); aceita discutir na revisão da portaria"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "1:14:02",
+     "confianca": "alta",
+     "justificativa": "inclui o indicador de reciprocidade proposto por Thiago Campos e discussão da participação social na portaria; ARR bem construído e proporcional"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:17:17",
+     "confianca": "alta",
+     "justificativa": "norma foi projeto piloto na pandemia; reciprocidade necessária; participação social é a regra, mas decidir caso a caso"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "aprova (acompanha o relator)",
+     "ts": "1:23:30",
+     "confianca": "media",
+     "justificativa": "recomendações da ARR não vinculantes, alteração da IN 289 na nova agenda regulatória; participação social na revisão da Portaria 162/2021; indicador de reciprocidade"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "1:25:44",
+   "processo": "Voto 163/2025 DIR3 (julgado em conjunto 2.3 a 2.5)",
+   "interessado": "GGTOX",
+   "assunto": "Proposta de IN: inclusão da monografia do ingrediente ativo O23 (inseticida de origem vegetal, manjericão) na relação de monografias de ingredientes ativos de agrotóxicos, saneantes, desinfestantes e preservativos de madeira (IN 103/2021); CP 1334 com 2 contribuições",
+   "tema": [
+    "agrotóxicos",
+    "regulação normativa",
+    "monografias de ingredientes ativos",
+    "vigilância sanitária"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização periódica (tema 2.11 da agenda 2024/2025): novas culturas, modalidades de aplicação, LMR e intervalos de segurança; consultas públicas de 60 dias; sem análise da Procuradoria por ser matéria técnica.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "1:26:25",
+     "confianca": "alta",
+     "justificativa": "aprovação das minutas de IN; atualização periódica de monografias"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra, com sugestão",
+     "ts": "1:35:21",
+     "confianca": "alta",
+     "justificativa": "sugere, em outra oportunidade, anexo ou melhor técnica normativa para identificar o que foi incluído"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha a relatora",
+     "ts": "1:36:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "1:37:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora",
+     "ts": "1:37:17",
+     "confianca": "alta",
+     "justificativa": "declarou aprovados por unanimidade os itens 2.3, 2.4 e 2.5"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "1:25:44",
+   "processo": "Voto 163/2025 DIR3 (julgado em conjunto 2.3 a 2.5)",
+   "interessado": "GGTOX",
+   "assunto": "Proposta de IN: alteração de monografias de ingredientes ativos (IN 103/2021), incluindo extrato M47; CP 1335 sem contribuições",
+   "tema": [
+    "agrotóxicos",
+    "regulação normativa",
+    "monografias de ingredientes ativos",
+    "vigilância sanitária"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização periódica (tema 2.11 da agenda 2024/2025): novas culturas, modalidades de aplicação, LMR e intervalos de segurança; consultas públicas de 60 dias; sem análise da Procuradoria por ser matéria técnica.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "1:26:25",
+     "confianca": "alta",
+     "justificativa": "aprovação das minutas de IN; atualização periódica de monografias"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra, com sugestão",
+     "ts": "1:35:21",
+     "confianca": "alta",
+     "justificativa": "sugere, em outra oportunidade, anexo ou melhor técnica normativa para identificar o que foi incluído"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha a relatora",
+     "ts": "1:36:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "1:37:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora",
+     "ts": "1:37:17",
+     "confianca": "alta",
+     "justificativa": "declarou aprovados por unanimidade os itens 2.3, 2.4 e 2.5"
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "ts": "1:25:44",
+   "processo": "Voto 163/2025 DIR3 (julgado em conjunto 2.3 a 2.5)",
+   "interessado": "GGTOX",
+   "assunto": "Proposta de IN: alteração de monografias de ingredientes ativos (IN 103/2021), atualização periódica de 22 monografias no total; CP 1337 sem contribuições",
+   "tema": [
+    "agrotóxicos",
+    "regulação normativa",
+    "monografias de ingredientes ativos",
+    "vigilância sanitária"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização periódica (tema 2.11 da agenda 2024/2025): novas culturas, modalidades de aplicação, LMR e intervalos de segurança; consultas públicas de 60 dias; sem análise da Procuradoria por ser matéria técnica.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "1:26:25",
+     "confianca": "alta",
+     "justificativa": "aprovação das minutas de IN; atualização periódica de monografias"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra, com sugestão",
+     "ts": "1:35:21",
+     "confianca": "alta",
+     "justificativa": "sugere, em outra oportunidade, anexo ou melhor técnica normativa para identificar o que foi incluído"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha a relatora",
+     "ts": "1:36:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "1:37:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora",
+     "ts": "1:37:17",
+     "confianca": "alta",
+     "justificativa": "declarou aprovados por unanimidade os itens 2.3, 2.4 e 2.5"
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "ts": "1:37:38",
+   "processo": "Voto 177/2025 DIR3",
+   "interessado": "GGCOS",
+   "assunto": "Relatório de AIR e propostas de consulta pública (RDC e IN) para regulamentar a Lei 15.154/2025: requisitos e procedimento simplificado para produtos de higiene pessoal, cosméticos e perfumes produzidos de maneira artesanal, com lista de grupos de produtos",
+   "tema": [
+    "cosméticos e higiene pessoal",
+    "regulação normativa",
+    "consulta pública",
+    "análise de impacto regulatório",
+    "alimentos e cosméticos"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade — consulta pública de 45 dias; relatoria da matéria sorteada para Rômison Mota",
+   "resumo_voto": "Aprova o AIR (alternativa 3: requisitos simplificados com dispensa de regularização prévia) e a CP de 45 dias, acrescentando requisito de venda direta ao consumidor final; recomenda divulgação ampla e busca ativa de participação (produtores artesanais, Sebrae, visas).",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "1:38:29",
+     "confianca": "alta",
+     "justificativa": "AIR de boa qualidade; lei impõe isenção de registro e regras simplificadas para produtos de baixo risco"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra",
+     "ts": "2:01:11",
+     "confianca": "alta",
+     "justificativa": "trabalho técnico de primor; preserva sustento de famílias sem perder proteção da saúde"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "2:03:01",
+     "confianca": "alta",
+     "justificativa": "costuma manifestar-se de forma exauriente só na aprovação da norma, não na consulta pública"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "2:03:52",
+     "confianca": "alta",
+     "justificativa": "agência cumpre dever de regulamentar lei aprovada pelo Parlamento; seu gabinete participou da minuta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora",
+     "ts": "2:05:20",
+     "confianca": "media",
+     "justificativa": "parabeniza a equipe; declarou aprovado por unanimidade"
+    }
+   ]
+  },
+  {
+   "id": "2.7",
+   "ts": "2:05:50",
+   "processo": "Voto 172/2025 DIR5",
+   "interessado": "GGPAF",
+   "assunto": "Proposta de IN para alterar a IN 389/2025 (medidas de saúde temporárias em portos e aeroportos), excluindo as medidas relativas à mpox após o fim da emergência de saúde pública de importância internacional (OMS, 5/9/2025)",
+   "tema": [
+    "portos aeroportos e fronteiras",
+    "vigilância epidemiológica",
+    "regulação normativa",
+    "mpox"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Com o encerramento da ESPII de mpox, exclui as medidas e banners informativos; vigilância mantida. Atualização periódica (item 10.6 da agenda 2024/2025).",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, aprova",
+     "ts": "2:06:56",
+     "confianca": "alta",
+     "justificativa": "encerramento da ESPII de mpox pela OMS; atualização periódica do cenário epidemiológico"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "2:11:30",
+     "confianca": "alta",
+     "justificativa": "importante manter a vigilância de mpox e atualizar as normas com rapidez"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "2:12:16",
+     "confianca": "alta",
+     "justificativa": "Anvisa tem papel de conscientização em portos e aeroportos; queda da emergência não justifica manter os alertas"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "2:13:20",
+     "confianca": "alta",
+     "justificativa": "proposta coerente com o cenário epidemiológico"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "2:14:15",
+     "confianca": "media",
+     "justificativa": "declarou aprovado por unanimidade"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3.3.10.2",
+   "motivo": "retirada de pauta a pedido do diretor Daniel Meirelles",
+   "ts": "0:36:47"
+  },
+  {
+   "id": "3.3.10.3",
+   "motivo": "retirada de pauta a pedido do diretor Daniel Meirelles",
+   "ts": "0:36:47"
+  },
+  {
+   "id": "4.3.2.1",
+   "motivo": "retirada de pauta a pedido do diretor Daniel Meirelles",
+   "ts": "0:36:47"
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente não nomeado nos votos de 'aprovo': voto de Leandro Safatle inferido por ser o Diretor-Presidente (mandatos.json desde 2025-08-29); ts aproximados, confiança média.",
+  "Legenda grafa 'Daniel Pereira'; mapeado para Daniel Meirelles (único Daniel na lista do config; nome completo inclui Pereira). Tags de falante como 'Renato Porto' e 'Marcelo Moreira' são erros da inferência e foram ignoradas.",
+  "Item 3.3.10.1: conteúdo e relator desconhecidos (sigiloso); voto de Daniela Marreco no sigilo não captado na legenda (resultado declarado unânime).",
+  "Itens 2.3, 2.4 e 2.5 votados em conjunto: mesmos votos replicados; divisão do conteúdo entre os três é inferida.",
+  "Processos (números SEI) não citados na fala; foram usados números de voto quando disponíveis.",
+  "Item 2.1: assunto não lido na gravação."
+ ]
+}

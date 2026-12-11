@@ -1,0 +1,875 @@
+{
+ "meta": {
+  "video_id": "O3bZlC6PhcI",
+  "fonte": "legenda automática do YouTube; arquivo preparado com um único marcador de tempo; ts de itens obtidos da transcrição bruta; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "608",
+  "data": "2024-07-01",
+  "formato": "reunião ordinária (híbrida/virtual)",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Eliane Medeiros",
+   "Maurício Nunes",
+   "Alexandre Fioranelli",
+   "Jorge Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão de cerca de 2h20, iniciada às 14h. 18 itens: 15 deliberados com votos, 1 informe, 1 referendo extrapauta e 1 bloco de processos.",
+   "Item 3 (PGD): vista pedida por Eliane Medeiros.",
+   "A legenda fala em 'dia 1/07 de 2022', mas o título e o contexto indicam 01/07/2024."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:07:38",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação das minutas das atas da 3ª extraordinária (01/05), 606ª ordinária (20/05), 4ª extraordinária (29/05), 5ª extraordinária (04/06), 607ª ordinária e 6ª extraordinária (11/06)",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Todos os diretores aprovam as atas; houve cumprimentos a Jorge Aquino (aniversário) e à Procuradoria; Maurício Nunes agradeceu as 29 contribuições da tomada pública de subsídios sobre linhas de cuidado prioritárias.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova as atas",
+     "ts": "0:09:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova as atas",
+     "ts": "0:10:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova as atas",
+     "ts": "0:11:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova as atas",
+     "ts": "0:12:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova as atas (preside)",
+     "ts": "0:13:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:13:47",
+   "processo": "",
+   "interessado": "Procuradoria Federal junto à ANS",
+   "assunto": "Informe da Procuradoria: suspensão dos prazos de inscrição em dívida ativa de operadoras com sede no Rio Grande do Sul",
+   "tema": [
+    "institucional",
+    "dívida ativa",
+    "Rio Grande do Sul"
+   ],
+   "relator": "Daniel Tostes (Procurador-Chefe)",
+   "resultado": "sem deliberação (informe)",
+   "resumo_voto": "Informe de que os prazos de inscrição em dívida ativa das operadoras sediadas no RS estão suspensos, alinhado ao que a ANS já aplica.",
+   "votos": []
+  },
+  {
+   "id": "3",
+   "ts": "0:14:40",
+   "processo": "",
+   "interessado": "DIGES (Diretoria de Gestão)",
+   "assunto": "Proposta de portaria sobre o novo Programa de Gestão e Desempenho (PGD), adaptando a RA 73 às instruções normativas do MGI de 2023; dispensa de AIR",
+   "tema": [
+    "institucional",
+    "gestão de pessoas",
+    "PGD",
+    "regulação normativa"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "pedido de vista (Eliane Medeiros); item retorna em reunião posterior",
+   "resumo_voto": "Presidente (DIGES) vota pela aprovação da nota técnica, dispensa de AIR e minuta de portaria. Eliane Medeiros concorda no mérito mas defende resolução administrativa em vez de portaria (competência da colegiada, rito com mais rodadas) e pede vista. O Presidente cita o Decreto 11.072/2022 (portaria da autoridade máxima); Eliane replica que a autoridade máxima da agência é a colegiada. Vista concedida; demais diretores não votaram.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova (portaria, dispensa de AIR)",
+     "ts": "0:25:30",
+     "confianca": "alta",
+     "justificativa": "Aprovação da nota técnica, dispensa de AIR e minuta da portaria, com encaminhamento à Procuradoria; PGD substitui folha de ponto por foco em entregas."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "pede vista",
+     "ts": "0:27:13",
+     "confianca": "alta",
+     "justificativa": "Concorda no mérito, mas entende que a forma adequada é resolução administrativa (RA 73 exige ato da diretoria colegiada para ser revogada); quer manter competência normativa da colegiada; fará voto escrito."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:29:02",
+   "processo": "33910.014327/2023-50",
+   "interessado": "Operadoras de planos de saúde (centrais de atendimento)",
+   "assunto": "Relatório de consulta pública e proposta de reforma da RN 395/2016 (centrais de atendimento das operadoras): escopo ampliado a demandas não assistenciais, IGR e incentivos de fiscalização responsiva, vacatio de 180 dias; remessa à Procuradoria",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "centrais de atendimento",
+    "RN 395",
+    "IGR",
+    "fiscalização responsiva"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora aprova a nota técnica como relatório de consulta pública (810 contribuições) e a proposta de alteração normativa da RN 395, com remessa à Procuradoria. Demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, aprova",
+     "ts": "0:44:30",
+     "confianca": "alta",
+     "justificativa": "Aprovação do relatório da consulta pública e da proposta de reforma da RN 395, com posterior remessa à Procuradoria Federal."
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:45:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:45:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:45:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:46:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:58:16",
+   "processo": "33910.028663/…",
+   "interessado": "DIFIS",
+   "assunto": "Proposta de alteração da IN DIFIS 12 (entendimentos da DIFIS), em gestão de estoque regulatório, sem alteração de mérito; remessa à Procuradoria",
+   "tema": [
+    "regulação normativa",
+    "estoque regulatório",
+    "fiscalização"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização do preâmbulo e do fluxo dos entendimentos da DIFIS, com ultratividade dos entendimentos mesmo após revogação da IN. Todos acompanham a relatora.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, aprova",
+     "ts": "1:01:30",
+     "confianca": "alta",
+     "justificativa": "Apreciação da proposta de ato normativo (IN DIFIS 12) e remessa à Procuradoria."
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:01:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "1:02:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:02:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:02:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:02:46",
+   "processo": "",
+   "interessado": "Operadoras de planos de saúde (rede hospitalar)",
+   "assunto": "Proposta de instrução normativa que disciplina a alteração da rede assistencial hospitalar (substituição de entidade hospitalar, redimensionamento por redução, exclusão parcial de serviços, portabilidade) nos termos da RN 585/2023",
+   "tema": [
+    "regulação normativa",
+    "rede hospitalar",
+    "RN 585",
+    "agenda regulatória"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator acolhe a nota técnica e vota pela apreciação da minuta de IN, com remessa à Procuradoria. Demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "1:17:30",
+     "confianca": "alta",
+     "justificativa": "Apreciação da minuta de IN sobre alteração da rede hospitalar e encaminhamento à Procuradoria."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:17:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:17:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:18:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:18:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:18:06",
+   "processo": "",
+   "interessado": "Câmara de Saúde Suplementar (CAMSS)",
+   "assunto": "Alteração do regimento interno da Câmara de Saúde Suplementar (RN 482/2022) para incluir representação da indústria de equipamentos e dispositivos médicos; dispensa de AIR e consulta pública",
+   "tema": [
+    "institucional",
+    "regulação normativa",
+    "consulta pública",
+    "câmara de saúde suplementar"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Presidente vota pela dispensa de AIR e pela realização de consulta pública sobre a alteração da RN 482. Demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova",
+     "ts": "1:20:30",
+     "confianca": "alta",
+     "justificativa": "Dispensa de AIR (art. 4º, III, Decreto 10.411/2020) e consulta pública para incluir a indústria de dispositivos médicos na composição da câmara."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:20:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:21:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "1:21:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:21:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:21:32",
+   "processo": "33902.095036/…",
+   "interessado": "DIFIS",
+   "assunto": "Acordo de cooperação técnica (Parceiros da Cidadania) com o Ministério Público do Estado da Paraíba (itens 8 e 9 votados em conjunto)",
+   "tema": [
+    "acordo de cooperação técnica",
+    "parceiros da cidadania",
+    "institucional"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Vigência de 36 meses, sem transferência de recursos, parecer da Procuradoria sem óbice.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, aprova",
+     "ts": "1:22:00",
+     "confianca": "alta",
+     "justificativa": "Aprovação da celebração do acordo."
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:22:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "1:22:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:23:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:23:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:21:32",
+   "processo": "33910.034303/2022-74",
+   "interessado": "DIFIS",
+   "assunto": "Acordo de cooperação técnica (Parceiros da Cidadania) com o Ministério Público do Estado do Amapá (votado em conjunto com o item 8)",
+   "tema": [
+    "acordo de cooperação técnica",
+    "parceiros da cidadania",
+    "institucional"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Idem item 8.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, aprova",
+     "ts": "1:22:00",
+     "confianca": "alta",
+     "justificativa": "Aprovação da celebração do acordo."
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:22:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "1:22:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:23:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:23:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:23:37",
+   "processo": "33910.036962/…",
+   "interessado": "Operadora odontológica (nome na legenda: «Auralgan Assistência Odontológica Ltda»; incerto)",
+   "assunto": "Termo de compromisso de ajuste de conduta (TCAC) em processos sancionadores sobre informações periódicas (art. 35 da RN 124/2006)",
+   "tema": [
+    "fiscalização e sanções",
+    "termo de compromisso",
+    "TAC",
+    "operadora odontológica"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora vota pela aprovação da celebração do TCAC; demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, aprova",
+     "ts": "1:24:20",
+     "confianca": "alta",
+     "justificativa": "Área técnica considera o ajuste apto à deliberação."
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:24:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "1:24:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:25:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:25:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:25:44",
+   "processo": "",
+   "interessado": "DIDES (Diretoria de Desenvolvimento Setorial)",
+   "assunto": "Alteração regimental no âmbito da DIDES (já apreciada na 76ª reunião; Procuradoria sem óbice, sugestões da DIGES acatadas)",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "estrutura de cargos"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "aprovado (com ajuste formal por despacho do relator no anexo de cargos); proposta de correção da DIFIS retirada e remetida a reunião de 22/07",
+   "resumo_voto": "Maurício Nunes vota pela aprovação. Eliane Medeiros acompanha e quer pegar carona para corrigir erro material de cargo CCT3 da DIFIS; o Presidente aponta sobreposição de cargos no anexo I da DIDES e sugere que Eliane apresente voto próprio para análise e votação em 22/07. Alexandre Fioranelli e Jorge Aquino concordam; Maurício faz ajuste formal por despacho e o Presidente declara aprovado.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "relator, aprova",
+     "ts": "1:26:30",
+     "confianca": "alta",
+     "justificativa": "Aprovação da alteração regimental da DIDES; ajuste formal de cargos por despacho."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator (com proposta de correção de cargo da DIFIS, adiada)",
+     "ts": "1:27:30",
+     "confianca": "media",
+     "justificativa": "Propõe reposicionar um CCT3 da DIFIS sem alterar valores; retira a proposta diante da objeção do Presidente de analisar apenas em reunião posterior."
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "1:32:00",
+     "confianca": "media",
+     "justificativa": "Sem objeção desde que Maurício ajuste o anexo por despacho."
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:32:30",
+     "confianca": "media",
+     "justificativa": "Acompanha o raciocínio de Alexandre."
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator (condicionado a ajuste formal)",
+     "ts": "1:33:00",
+     "confianca": "media",
+     "justificativa": "Vê erro formal de duplicação de cargos no anexo I; aprova se corrigido por despacho."
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:33:45",
+   "processo": "",
+   "interessado": "ABRH Brasil / Agência",
+   "assunto": "Primeiro termo aditivo ao acordo de cooperação técnica nº 22/2022 com a Associação Brasileira de Recursos Humanos (ABRH Brasil) para melhorias técnicas nos sistemas de informação e no site da ANS",
+   "tema": [
+    "acordo de cooperação técnica",
+    "institucional",
+    "saúde do trabalhador"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator aprova o termo aditivo após parecer da Procuradoria e recomendações da TI; demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "relator, aprova",
+     "ts": "1:38:30",
+     "confianca": "alta",
+     "justificativa": "Parecer da Procuradoria favorável; recomendações da gerência de TI acatadas."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:38:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "1:39:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:39:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:39:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "1:39:29",
+   "processo": "33910.0154/2024-81",
+   "interessado": "Operadora Santo André Plano de Assistência Médica Ltda (reativação)",
+   "assunto": "Suspensão do monitoramento da garantia de atendimento no 2º e 3º trimestres de 2024 para reformular o indicador, e reativação de plano da operadora Santo André",
+   "tema": [
+    "monitoramento da garantia de atendimento",
+    "regulação normativa",
+    "operadoras",
+    "auditoria interna"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator vota pela suspensão do monitoramento nos dois trimestres, a fim de elaborar alternativa às demandas NIP núcleo e RVE, e pela reativação do plano da Santo André em 25/06/2024 (90 dias de suspensão).",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "1:50:00",
+     "confianca": "alta",
+     "justificativa": "Recomendação da auditoria interna; queda da participação das demandas núcleo/RVE (de cerca de 10% para menos de 1%) reduz efetividade do monitoramento."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:50:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:50:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:50:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:51:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "1:51:38",
+   "processo": "",
+   "interessado": "DIPRO",
+   "assunto": "Inclusão da revisão da Resolução CONSU nº 8/1998 (mecanismos de regulação) como tema da agenda regulatória 2023-2025, com tomada de subsídios",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "mecanismos de regulação",
+    "CONSU 8"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator acolhe o despacho da área técnica e vota pela inclusão do tema na agenda e tomada de subsídios. Eliane destaca que a regulação assistencial ainda depende da CONSU 8 de 1998.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "1:55:00",
+     "confianca": "alta",
+     "justificativa": "Normativo com conceitos abertos e 26 anos de vigência precisa de revisão."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:55:20",
+     "confianca": "media",
+     "justificativa": "Reconhece que a regulação assistencial ainda está na antiga CONSU 8, anterior à ANS."
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:55:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:55:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:56:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "1:56:04",
+   "processo": "",
+   "interessado": "Bradesco Saúde, SulAmérica, Itaú Seguros e 1000 (termos de compromisso)",
+   "assunto": "Índices máximos de reajuste 2024/2025 dos contratos individuais e familiares anteriores à Lei 9.656/98 abrangidos por termos de compromisso: Bradesco Saúde 8,02%, SulAmérica 6,91%, Itauseg 8,02% e 1000 Assistência Médica 7,33%",
+   "tema": [
+    "reajuste",
+    "planos individuais e familiares",
+    "termo de compromisso",
+    "VCMH teto"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator acolhe a nota técnica 7/2024 e aprova os índices (valores conforme legenda; podem conter erro).",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "2:03:00",
+     "confianca": "alta",
+     "justificativa": "Índices com base na metodologia VCMH teto (2013) para seguradoras e medicinas de grupo."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "2:03:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "2:03:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "2:03:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "2:03:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "2:04:14",
+   "processo": "",
+   "interessado": "Presidência / DIGES",
+   "assunto": "Extrapauta: referendo de decisão que prorrogou a vigência da RN 585/2023 (alteração de rede hospitalar) de 1º/09/2024 para 31/12/2024, por atraso no sistema RPS Rede (corte orçamentário na TI)",
+   "tema": [
+    "regulação normativa",
+    "RN 585",
+    "rede hospitalar",
+    "referendo"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "referendado por unanimidade",
+   "resumo_voto": "Presidente traz a decisão ad referendum para chancela da colegiada; todos referendam.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova (referendo)",
+     "ts": "2:04:20",
+     "confianca": "alta",
+     "justificativa": "Atraso do sistema RPS Rede impactado por corte orçamentário na TI e dificuldades dos contratados."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "referenda",
+     "ts": "2:05:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "referenda",
+     "ts": "2:05:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "referenda",
+     "ts": "2:05:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "referenda",
+     "ts": "2:05:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "ts": "2:05:55",
+   "processo": "33910.0154/2024-81",
+   "interessado": "DIPRO",
+   "assunto": "Proposta de instrução normativa sobre a base de cálculo do indicador do monitoramento da garantia de atendimento (IN ANS 31/2022): passa a usar 50% das NIPs assistenciais não resolvidas, com aplicação a partir do 4º trimestre de 2024",
+   "tema": [
+    "monitoramento da garantia de atendimento",
+    "regulação normativa",
+    "instrução normativa",
+    "NIP"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator aprova a nova base de cálculo e a IN, com cronograma de ciclos. Eliane elogia e vê legalidade da IN submetida apenas à colegiada (art. 46 do regimento); demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "2:19:30",
+     "confianca": "alta",
+     "justificativa": "Atende à recomendação da auditoria; independe de análise manual; descontados 50% historicamente não procedentes."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "2:23:00",
+     "confianca": "alta",
+     "justificativa": "Proposta legal e dentro do rito regimental (art. 46; art. 42, VII); reduz assimetria de informação e depende menos de análise humana."
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "2:25:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "2:25:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "2:26:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "ts": "2:26:41",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Julgamento em bloco: 461 processos administrativos (3.372 sancionadores [valor da legenda], 83 de ressarcimento ao SUS e 6 de parcelamento de ressarcimento)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "ressarcimento ao SUS",
+    "julgamento em bloco"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado em bloco por unanimidade (ressalva de impedimentos individuais)",
+   "resumo_voto": "Cada diretor aprova os processos em que não tenha impedimento (sem decisão de primeira instância ou relatoria em segunda).",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova em bloco, exceto processos com impedimento",
+     "ts": "2:27:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova em bloco, exceto impedimentos",
+     "ts": "2:27:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova em bloco, exceto impedimentos",
+     "ts": "2:27:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova em bloco, exceto impedimentos",
+     "ts": "2:27:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova em bloco, exceto impedimentos",
+     "ts": "2:27:40",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "Proposta de correção de cargo CCT3 da DIFIS (carona no item 11)",
+   "relator": "Eliane Medeiros",
+   "motivo": "Presidente pediu voto escrito para análise por RH e Procuradoria, a retornar em 22/07",
+   "ts": "1:30:00"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com erros de nomes, números e valores; arquivo com um único marcador de tempo, ts de votos de seguidores aproximados (confiança media).",
+  "O presidente da sessão não é nomeado; identificado como Paulo Rebello (Diretor-Presidente em 12/07/2021 a 21/12/2024, também DIGES, conforme mandatos.json) com confiança media.",
+  "Carla Soares aparece nos falantes inferidos, mas é servidora técnica que apresentou o item 14; a diretoria votante em 01/07/2024 tinha cinco membros.",
+  "Números de processo parcialmente incertos na legenda (itens 5, 8, 10 truncados).",
+  "Nome da operadora do item 10 incerto na legenda.",
+  "Em itens 8 e 9 o relator é Eliane Medeiros; atribuição dos processos a cada acordo (Paraíba/Amapá) aproximada."
+ ]
+}

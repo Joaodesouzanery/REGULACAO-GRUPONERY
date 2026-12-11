@@ -1,0 +1,796 @@
+{
+ "meta": {
+  "video_id": "8vbEOP2Ms8g",
+  "fonte": "legenda automática do YouTube; falantes inferidos (só um marcador no .md); ts = tempo do vídeo via transcricoes/8vbEOP2Ms8g.json; ts de quem só acompanha são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "924",
+  "data": "2023-08-03",
+  "formato": "híbrida/videoconferência (ordinária)",
+  "presidente_da_sessao": "Baigorri (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Artur Coimbra",
+   "Alexandre Freire"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária 924 de 03/08/2023, duração de cerca de 4h16 de vídeo; Presidente com a voz debilitada.",
+   "Pauta de cerca de 66 itens: a maioria aprovada em bloco; itens destacados e pedidos de vista deliberados individualmente.",
+   "Ouvidor Luciano Godoy, procuradora e Dra. Letícia (secretaria) participaram sem voto.",
+   "Próxima reunião: extraordinária em 18/08/2023."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta",
+   "ts": "0:11:59",
+   "interessado": "Conselho Diretor / Ouvidoria",
+   "assunto": "Extrapauta: relato do Presidente sobre a missão do Brasil no Conselho da UIT (segurança cibernética, mulheres nas telecom, estatísticas TIC, IA, reconstrução das telecom da Ucrânia) e agradecimento do Ouvidor ao gabinete de Alexandre Freire",
+   "tema": [
+    "institucional",
+    "UIT / assuntos internacionais",
+    "segurança cibernética"
+   ],
+   "relator": "Baigorri",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Informes; nenhuma votação.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "informe (relato extrapauta)",
+     "ts": "0:11:59",
+     "justificativa": "relato da vitória das propostas brasileiras no Conselho da UIT",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "ata",
+   "ts": "0:16:58",
+   "interessado": "Conselho Diretor",
+   "assunto": "Aprovação da ata da 923ª reunião ordinária (07/06/2023)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Sem comentários dos conselheiros; ata aprovada.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "aprova a ata",
+     "ts": "0:17:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "bloco",
+   "ts": "0:17:45",
+   "interessado": "Diversos",
+   "assunto": "Itens aprovados em bloco, sem leitura, por pauta de relator (Moisés Moreira: 1-8, 10-12, 14, 16; Vicente Aquino: 17-27, 29, 31-36, 38-41; Artur Coimbra: 42-52; Alexandre Freire: 53-65; pedidos de vista 9, 10 e 11 com prorrogação de prazo por 30 dias)",
+   "tema": [
+    "bloco",
+    "sem deliberação individual"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (aprovação em bloco; a legenda diz 'aprovados por unanimidade')",
+   "resumo_voto": "Itens anunciados pela Dra. Letícia e aprovados sem discussão; numeração lida pela legenda automática, sujeita a erro.",
+   "votos": []
+  },
+  {
+   "id": "61",
+   "ts": "0:19:37",
+   "interessado": "Claro e TIM",
+   "assunto": "Recursos de Claro e TIM contra ato da Superintendência de Competição que não homologou e determinou ajustes em ofertas da Claro (item 61, bloco); destaque de Artur Coimbra para registro",
+   "tema": [
+    "competição / ofertas de atacado",
+    "PGMC",
+    "recursos administrativos",
+    "IoT / M2M"
+   ],
+   "relator": "Alexandre Freire (inferido)",
+   "resultado": "aprovado sem divergência registrada (conhecer, negar provimento ao recurso da TIM e dar parcial provimento ao da Claro, conforme a fala de Artur Coimbra; aprovado em bloco)",
+   "resumo_voto": "Artur Coimbra registra que acompanhou os relatórios e que a cobrança de mensalidade por dispositivo M2M/IoT deve ser tratada na revisão do PGMC.",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha os relatórios (registro)",
+     "ts": "0:19:39",
+     "justificativa": "tema já discutido na reunião 921; cobrança de assinatura por dispositivo M2M/IoT é prática comum e deve ser estudada com modelo de custos na revisão do PGMC",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "bloco (CIATEL)",
+   "ts": "0:22:11",
+   "interessado": "CIATEL (Centro de Altos Estudos em Telecomunicações)",
+   "assunto": "Resolução que remodela o CIATEL, que passa a ser o Centro de Altos Estudos em Comunicações Digitais e Inovações Tecnológicas (destaque de Alexandre Freire, relator Artur Coimbra)",
+   "tema": [
+    "institucional",
+    "ensino e pesquisa / centro de estudos"
+   ],
+   "relator": "Artur Coimbra (inferido)",
+   "resultado": "aprovado sem divergência registrada (aprovado em bloco por unanimidade)",
+   "resumo_voto": "Alexandre Freire agradece o trabalho de Artur Coimbra e destaca maior autonomia do conselho superior e novos temas (economia digital, IA, telemedicina).",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "manifestação favorável (destaque)",
+     "ts": "0:22:41",
+     "justificativa": "remodelação alinhada às ambições institucionais da Anatel e a novos temas da economia digital",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:28:54",
+   "processo": "53500.007007/2016 (legenda: 53.500707 2016)",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso contra decisão da SCO (despacho decisório 114/2021) sobre ônus contratual da prorrogação de direito de uso de radiofrequência do SMP, biênio 2014/2015; discussão sobre abrangência geográfica na metodologia de segregação de receitas (Acórdão 707/2018)",
+   "tema": [
+    "telecom outorga / radiofrequência",
+    "ônus contratual",
+    "SMP",
+    "recursos administrativos"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator propõe conhecer e dar parcial provimento: reconhecer ônus total de R$ 66,67 milhões e complementar de R$ 22,7 milhões (valores da legenda, incertos), considerando todas as radiofrequências na área, mesmo de menor abrangência.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, conhece e dá parcial provimento",
+     "ts": "0:30:00",
+     "justificativa": "a metodologia deve considerar todas as radiofrequências que contribuíram para a receita, mesmo de menor abrangência; ajustes afetam termos de SP e RS",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "0:54:47",
+     "justificativa": "quer aprofundar o debate",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "(oferta de referência)",
+   "ts": "0:55:00",
+   "interessado": "Operadoras (ofertas de referência de atacado)",
+   "assunto": "Itens de ofertas de referência com vista de Alexandre Freire retirados de pauta para construção de voto conjunto a várias mãos",
+   "tema": [
+    "ofertas de referência",
+    "competição"
+   ],
+   "relator": "Presidente",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Presidente informa que, após debate, decidiu-se convergir num voto conjunto com apoio de Alexandre Freire; itens retirados.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "concorda com a retirada e construção coletiva",
+     "ts": "0:55:50",
+     "justificativa": "aderiu à proposta de construção coletiva do tema",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13 (inferido)",
+   "ts": "0:56:37",
+   "processo": "53500.002952/2022-16 (legenda incerta)",
+   "interessado": "SPR / Anatel",
+   "assunto": "Aprovação da metodologia de cálculo do Índice Brasileiro de Conectividade (IBC), ranking de municípios e estados",
+   "tema": [
+    "regulação normativa",
+    "conectividade / índice",
+    "SPR"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aprovada a metodologia (7 variáveis, índice 0-100, divulgação anual, SPR curadora).",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova",
+     "ts": "0:57:00",
+     "justificativa": "índice objetivo para diagnóstico e políticas públicas de conectividade; metodologia dinâmica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente",
+     "ts": "1:05:11",
+     "justificativa": "dados organizados como no painel do GAP de conectividade nas escolas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha",
+     "ts": "1:11:29",
+     "justificativa": "análise impecável e processo conduzido de forma republicana",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "aprova (proclama)",
+     "ts": "1:11:45",
+     "justificativa": "proclama aprovada a metodologia nos termos do relator",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "1:12:06",
+   "processo": "53500.002923/2012 (legenda incerta)",
+   "interessado": "SPR / Anatel",
+   "assunto": "Proposta de edital de licitação para concessão do STFC em regime público (agenda regulatória 2023-2024, item 1); submissão à consulta pública por 45 dias",
+   "tema": [
+    "telecom outorga",
+    "STFC / concessão",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Consulta pública de 45 dias da proposta de edital de concessão do STFC (alternativa de objeto: STFC em localidades sem outra oferta, com financiamento por receitas e recursos do PGMU).",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova submissão à consulta pública",
+     "ts": "1:12:13",
+     "justificativa": "concessões vencem em 31/12/2025; solução para localidades atendidas só por STFC público",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "1:25:12",
+     "justificativa": "proposta alinhada à convergência tecnológica; STFC perdeu 53% dos acessos em 10 anos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "manifestação favorável (acompanha)",
+     "ts": "1:25:40",
+     "justificativa": "trabalho bem feito; consulta pública trará debate aprofundado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator",
+     "ts": "1:28:00",
+     "justificativa": "elogia o trabalho da área técnica e do relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente",
+     "ts": "1:28:43",
+     "justificativa": "subscreve os elogios",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "pedido de vista 1",
+   "ts": "1:29:19",
+   "processo": "53500.025517/2019 (legenda: 53.500 025 517/2019)",
+   "interessado": "Telefônica Brasil",
+   "assunto": "Recurso contra sanção por descumprimento do art. 4º, par. 6º da Resolução Conjunta Aneel/Anatel 4/2014 (cronograma e regularização de postes da Eletropaulo em SP). Voto-vista de Moisés Moreira (reunião 923)",
+   "tema": [
+    "fiscalização e sanções",
+    "multa",
+    "compartilhamento de infraestrutura / postes",
+    "recursos administrativos",
+    "metodologia de dosimetria"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado por maioria (vencidos: Alexandre Freire e Artur Coimbra); recurso conhecido e negado provimento, mantida multa de R$ 1,2 milhão da SCO",
+   "resumo_voto": "Voto-vista de Moisés Moreira: conhecer e negar provimento, afastando a metodologia de obrigações contratuais (art. 18, par. 4º do Regulamento de Sanções) por desproporção; relatores propunham reformar a multa pela metodologia.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "voto-vista: conhece e nega provimento; mantém multa de R$ 1,2 milhão",
+     "ts": "1:30:46",
+     "justificativa": "multa pela metodologia contratual seria irrisória (menos de 20% do custo estimado de manutenção em postes); art. 18 par. 4º autoriza afastar a metodologia; infração grave e operadoras de receita acima de R$ 4-5 bi",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha Moisés Moreira: conhece e nega provimento (e acompanha Freire quanto à metodologia futura)",
+     "ts": "1:47:53",
+     "justificativa": "afastamento excepcional do art. 18 par. 4º; multa pequena demais incentivaria a infração; manteve ainda a determinação à área técnica de apresentar metodologia aderente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, mantém: conhece e dá parcial provimento para reformar a multa",
+     "ts": "2:04:25",
+     "justificativa": "segurança jurídica e confiança legítima exigem aplicar a metodologia já aprovada; determina estudo de metodologia específica; ressalva que, se o entendimento prevalecer no futuro, acompanhará",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o relator Alexandre Freire",
+     "ts": "2:01:47",
+     "justificativa": "metodologia de obrigações contratuais é apropriada e não há motivo para afastá-la",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha Moisés Moreira e Vicente: nega provimento e mantém a multa",
+     "ts": "2:13:47",
+     "justificativa": "desempate;  a metodologia é um guia que nem sempre gera resultado razoável; defende a discricionariedade do superintendente e ajusta a fundamentação (não pela metodologia de óbice) (acompanha com ajuste de fundamentação)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "pedido de vista 2",
+   "ts": "1:29:19",
+   "processo": "53500.025623/2019 (legenda incerta)",
+   "interessado": "TIM",
+   "assunto": "Recurso contra sanção por descumprimento do art. 4º, par. 6º da Resolução Conjunta Aneel/Anatel 4/2014 (cronograma e regularização de postes da Eletropaulo em SP). Voto-vista de Moisés Moreira (reunião 923)",
+   "tema": [
+    "fiscalização e sanções",
+    "multa",
+    "compartilhamento de infraestrutura / postes",
+    "recursos administrativos",
+    "metodologia de dosimetria"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "aprovado por maioria (vencidos: Alexandre Freire e Artur Coimbra); recurso conhecido e negado provimento, mantida multa de R$ 1,2 milhão da SCO",
+   "resumo_voto": "Voto-vista de Moisés Moreira: conhecer e negar provimento, afastando a metodologia de obrigações contratuais (art. 18, par. 4º do Regulamento de Sanções) por desproporção; relatores propunham reformar a multa pela metodologia.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "voto-vista: conhece e nega provimento; mantém multa de R$ 1,2 milhão",
+     "ts": "1:30:46",
+     "justificativa": "multa pela metodologia contratual seria irrisória (menos de 20% do custo estimado de manutenção em postes); art. 18 par. 4º autoriza afastar a metodologia; infração grave e operadoras de receita acima de R$ 4-5 bi",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha Moisés Moreira integralmente",
+     "ts": "2:00:30",
+     "justificativa": "mesmos fundamentos do pedido de vista 1",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "relator, mantém: conhece e dá parcial provimento para reformar a multa",
+     "ts": "2:01:47",
+     "justificativa": "não há motivo para afastar a metodologia consagrada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator Artur Coimbra",
+     "ts": "2:04:25",
+     "justificativa": "segurança jurídica e confiança legítima",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha Moisés Moreira e Vicente: nega provimento e mantém a multa",
+     "ts": "2:13:47",
+     "justificativa": "desempate com ajuste de fundamentação (multa mantida por discricionariedade e não pela metodologia de óbice)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "pedido de vista 3",
+   "ts": "1:29:19",
+   "processo": "53500.025466/2019 (legenda incerta)",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso contra sanção por descumprimento do art. 4º, par. 6º da Resolução Conjunta Aneel/Anatel 4/2014 (cronograma e regularização de postes da Eletropaulo em SP). Voto-vista de Moisés Moreira (reunião 923)",
+   "tema": [
+    "fiscalização e sanções",
+    "multa",
+    "compartilhamento de infraestrutura / postes",
+    "recursos administrativos",
+    "metodologia de dosimetria"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "aprovado por maioria (vencidos: Alexandre Freire e Artur Coimbra); recurso conhecido e negado provimento, mantida multa de R$ 1,2 milhão da SCO",
+   "resumo_voto": "Voto-vista de Moisés Moreira: conhecer e negar provimento, afastando a metodologia de obrigações contratuais (art. 18, par. 4º do Regulamento de Sanções) por desproporção; relatores propunham reformar a multa pela metodologia.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "voto-vista: conhece e nega provimento; mantém multa de R$ 1,2 milhão",
+     "ts": "1:30:46",
+     "justificativa": "multa pela metodologia contratual seria irrisória (menos de 20% do custo estimado de manutenção em postes); art. 18 par. 4º autoriza afastar a metodologia; infração grave e operadoras de receita acima de R$ 4-5 bi",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha Moisés Moreira integralmente",
+     "ts": "2:00:30",
+     "justificativa": "mesmos fundamentos do pedido de vista 1",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "relator, mantém: conhece e dá parcial provimento para reformar a multa",
+     "ts": "2:01:47",
+     "justificativa": "não há motivo para afastar a metodologia consagrada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator Artur Coimbra",
+     "ts": "2:04:25",
+     "justificativa": "segurança jurídica e confiança legítima",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha Moisés Moreira e Vicente: nega provimento e mantém a multa",
+     "ts": "2:13:47",
+     "justificativa": "desempate com ajuste de fundamentação",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "28",
+   "ts": "2:26:15",
+   "processo": "53508.004368/2018",
+   "interessado": "Boaventura Empresa de Serviço de Acesso Condicionado Ltda.",
+   "assunto": "Pedido de reconsideração contra o Acórdão 658/2023, que indeferiu a prorrogação do direito de uso de radiofrequência do serviço de TV por assinatura (São Paulo)",
+   "tema": [
+    "telecom outorga / radiofrequência",
+    "TV por assinatura / SeAC",
+    "prorrogação de direito de uso de radiofrequência",
+    "TV 3.0 / faixa de 600 MHz",
+    "recursos administrativos"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "sobrestado/adiado (vencido: Moisés Moreira)",
+   "resumo_voto": "Relator propôs dar provimento e prorrogar por 15 anos; Artur Coimbra propôs sobrestar a deliberação até a conclusão dos trabalhos do Decreto 11.484/2023 (TV 3.0); relator aderiu e a maioria acompanhou. Moisés Moreira manteve voto pelo indeferimento.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, vota por dar provimento e prorrogar por 15 anos; depois adere ao sobrestamento",
+     "ts": "2:30:59",
+     "justificativa": "prorrogação sucessiva permitida pela Lei 14.453/2022; não comprovado uso ineficiente; exclusão de competidor em mercado concentrado; ao final acompanha o sobrestamento de Artur",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "diverge: conhece e nega provimento; vencido quanto ao sobrestamento",
+     "ts": "2:43:55",
+     "justificativa": "uso ineficiente do espectro e falta de interesse público; ofício do MCom pede canais em cidades acima de 200 mil habitantes; sobrestamento seria questão de mérito",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "voto por sobrestar a deliberação até conclusão dos trabalhos do Decreto 11.484/2023",
+     "ts": "2:57:06",
+     "justificativa": "definição da faixa de 600 MHz para TV 3.0 é questão prejudicial; negar agora poderia gerar prejuízo desnecessário",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o sobrestamento (propôs ainda suspender processos em 1a instância, retirado)",
+     "ts": "3:09:35",
+     "justificativa": "proposta prudente; não impede a continuidade do serviço",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o sobrestamento de Artur Coimbra",
+     "ts": "3:25:50",
+     "justificativa": "proclama sobrestar até a conclusão dos trabalhos do Decreto 11.484/2023",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "(obrigação de fazer Telefônica)",
+   "ts": "3:26:35",
+   "processo": "53500.016008/2011 (legenda incerta)",
+   "interessado": "Telefônica Brasil",
+   "assunto": "Avaliação do cumprimento de sanção de obrigação de fazer (Acórdão 442/2020): backhaul de fibra ótica em seis municípios; em quatro foi cumprido por contratos de swap/aluguel de rede",
+   "tema": [
+    "fiscalização e sanções",
+    "obrigação de fazer",
+    "backhaul de fibra ótica",
+    "SCM"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Artur Coimbra)",
+   "resumo_voto": "Relator propõe atestar apenas Conceição da Barra e Pancas (ES) e reformular a obrigação para novas localidades com instalação própria em 1 ano (mínimo R$ 11,67 milhões; 10 Gbps), sem swap; Artur Coimbra pediu vista.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, propõe reformular a obrigação",
+     "ts": "3:27:31",
+     "justificativa": "swap/aluguel não atende o interesse público que motivou a conversão da multa em obrigação de fazer",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "pede vista",
+     "ts": "3:48:21",
+     "justificativa": "quer examinar com mais calma elementos conceituais",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "pedido de vista 4",
+   "ts": "3:48:36",
+   "processo": "53500.012166/2019",
+   "interessado": "Anatel (SPR/SCO)",
+   "assunto": "Revisão do regulamento de celebração e acompanhamento de TAC (Res. 629/2013, agenda regulatória); vista de Vicente Aquino na reunião 918",
+   "tema": [
+    "TAC / termo de ajustamento de conduta",
+    "regulação normativa",
+    "fiscalização e sanções"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Voto-vista de Vicente Aquino converte em diligência por 60 dias para SPR e SCO avaliarem pontos (processos admitidos em TAC, data de corte, novo TAC, PFE, compromissos adicionais, pedidos do SindiTelebrasil); aprovado sem objeção.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: converte o julgamento em diligência",
+     "ts": "3:51:35",
+     "justificativa": "aprimorar a norma em pontos específicos; não é solução terminativa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "de acordo com o voto-vista",
+     "ts": "3:56:34",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "de acordo com o voto-vista",
+     "ts": "3:56:46",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "aprova a conversão em diligência",
+     "ts": "3:56:52",
+     "justificativa": "proclama aprovada a proposta",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "pedido de vista 5",
+   "ts": "3:57:06",
+   "processo": "53500.041286/2020",
+   "interessado": "TIM",
+   "assunto": "Recurso contra despacho decisório 182/2022 da SCO que determinou reapresentação de projeto executivo do compromisso da cláusula 10.14 do TAC 1/2020 (licenciamento de estações); vista de Vicente Aquino na reunião 919",
+   "tema": [
+    "TAC / termo de ajustamento de conduta",
+    "recursos administrativos",
+    "licenciamento de estações",
+    "fiscalização e sanções"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "provido/negado (sem divergência): conhecido e negado provimento; petições extemporâneas conhecidas e pedidos indeferidos, com acréscimo de fundamentação de Vicente Aquino",
+   "resumo_voto": "Voto-vista de Vicente Aquino acompanha o relator com acréscimos de fundamentação (Súmula 21/2017).",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha o relator com acréscimos de fundamentação",
+     "ts": "3:57:30",
+     "justificativa": "refutados os argumentos da recorrente; conhece petição extemporânea nos termos da Súmula 21",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com os acréscimos de Vicente",
+     "ts": "4:01:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator com os acréscimos de Vicente",
+     "ts": "4:02:16",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "aprova (proclama)",
+     "ts": "4:02:43",
+     "justificativa": "nega provimento nos termos do relator com acréscimo do voto-vista",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "pedido de vista 6",
+   "ts": "4:02:54",
+   "processo": "53500.026720/2020",
+   "interessado": "TV O Dia (legenda: TV o dia S.A.), Rio de Janeiro",
+   "assunto": "Pedido de prorrogação de direito de uso de radiofrequência associada a TV por assinatura (tratado em conjunto com os pedidos de vista 6, 7 e 8); voto-vista de Artur Coimbra",
+   "tema": [
+    "telecom outorga / radiofrequência",
+    "TV por assinatura / SeAC",
+    "prorrogação de direito de uso de radiofrequência",
+    "TV 3.0 / faixa de 600 MHz",
+    "recursos administrativos"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "sobrestado/adiado (vencido: Moisés Moreira)",
+   "resumo_voto": "Sobrestamento até a conclusão dos trabalhos do Decreto 11.484/2023 (TV 3.0).",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "voto-vista: sobrestar a deliberação até a conclusão dos trabalhos do Decreto 11.484/2023",
+     "ts": "4:02:54",
+     "justificativa": "mesmo cenário do item 28: definição da faixa de 600 MHz para TV 3.0 só ao fim de 2024, lacuna prejudicial",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "vencido: mantém voto pela não prorrogação e contra o sobrestamento",
+     "ts": "4:09:16",
+     "justificativa": "mérito (uso eficiente e interesse público) já em votação, com maioria formada em dois dos três processos; sobrestar ignoraria votos já proferidos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o voto-vista de Artur Coimbra",
+     "ts": "4:10:30",
+     "justificativa": "evita decisões com consequências indesejadas; atende parcialmente sua proposta rejeitada ao tratar a questão no Regimento Interno",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha Artur Coimbra",
+     "ts": "4:14:50",
+     "justificativa": "mantém posição dos processos anteriores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o sobrestamento nos termos de Artur Coimbra",
+     "ts": "4:15:20",
+     "justificativa": "proclama sobrestar até o fim dos trabalhos do Decreto 11.484/2023",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "pedido de vista 7",
+   "ts": "4:02:54",
+   "processo": "53500.026721/2020",
+   "interessado": "Boaventura Empresa de Serviço de Acesso Condicionado (RJ, Curitiba, Porto Alegre, SP)",
+   "assunto": "Pedido de prorrogação de direito de uso de radiofrequência associada a TV por assinatura (tratado em conjunto com os pedidos de vista 6, 7 e 8); voto-vista de Artur Coimbra",
+   "tema": [
+    "telecom outorga / radiofrequência",
+    "TV por assinatura / SeAC",
+    "prorrogação de direito de uso de radiofrequência",
+    "TV 3.0 / faixa de 600 MHz",
+    "recursos administrativos"
+   ],
+   "relator": "Baigorri",
+   "resultado": "sobrestado/adiado (vencido: Moisés Moreira)",
+   "resumo_voto": "Sobrestamento até a conclusão dos trabalhos do Decreto 11.484/2023 (TV 3.0).",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "voto-vista: sobrestar a deliberação até a conclusão dos trabalhos do Decreto 11.484/2023",
+     "ts": "4:02:54",
+     "justificativa": "mesmo cenário do item 28: definição da faixa de 600 MHz para TV 3.0 só ao fim de 2024, lacuna prejudicial",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "vencido: mantém voto pela não prorrogação e contra o sobrestamento",
+     "ts": "4:09:16",
+     "justificativa": "mérito (uso eficiente e interesse público) já em votação, com maioria formada em dois dos três processos; sobrestar ignoraria votos já proferidos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o voto-vista de Artur Coimbra",
+     "ts": "4:10:30",
+     "justificativa": "evita decisões com consequências indesejadas; atende parcialmente sua proposta rejeitada ao tratar a questão no Regimento Interno",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha Artur Coimbra",
+     "ts": "4:14:50",
+     "justificativa": "mantém posição dos processos anteriores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o sobrestamento nos termos de Artur Coimbra",
+     "ts": "4:15:20",
+     "justificativa": "proclama sobrestar até o fim dos trabalhos do Decreto 11.484/2023",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "pedido de vista 8",
+   "ts": "4:02:54",
+   "processo": "53524.000743/2020",
+   "interessado": "Central TVA (reconsideração do Acórdão 113/2022; Belo Horizonte)",
+   "assunto": "Pedido de prorrogação de direito de uso de radiofrequência associada a TV por assinatura (tratado em conjunto com os pedidos de vista 6, 7 e 8); voto-vista de Artur Coimbra",
+   "tema": [
+    "telecom outorga / radiofrequência",
+    "TV por assinatura / SeAC",
+    "prorrogação de direito de uso de radiofrequência",
+    "TV 3.0 / faixa de 600 MHz",
+    "recursos administrativos"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "sobrestado/adiado (vencido: Moisés Moreira)",
+   "resumo_voto": "Sobrestamento até a conclusão dos trabalhos do Decreto 11.484/2023 (TV 3.0).",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "voto-vista: sobrestar a deliberação até a conclusão dos trabalhos do Decreto 11.484/2023",
+     "ts": "4:02:54",
+     "justificativa": "mesmo cenário do item 28: definição da faixa de 600 MHz para TV 3.0 só ao fim de 2024, lacuna prejudicial; no item 8, também determina à SPR tratar a questão no novo Regimento Interno",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "vencido: mantém voto pela não prorrogação e contra o sobrestamento",
+     "ts": "4:09:16",
+     "justificativa": "mérito (uso eficiente e interesse público) já em votação, com maioria formada em dois dos três processos; sobrestar ignoraria votos já proferidos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o voto-vista de Artur Coimbra",
+     "ts": "4:10:30",
+     "justificativa": "evita decisões com consequências indesejadas; atende parcialmente sua proposta rejeitada ao tratar a questão no Regimento Interno",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha Artur Coimbra",
+     "ts": "4:14:50",
+     "justificativa": "mantém posição dos processos anteriores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o sobrestamento nos termos de Artur Coimbra",
+     "ts": "4:15:20",
+     "justificativa": "proclama sobrestar até o fim dos trabalhos do Decreto 11.484/2023",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "(oferta de referência)",
+   "motivo": "retirado de pauta para construção de voto conjunto (vista de Alexandre Freire)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo, valores e nomes podem estar errados; processos marcados 'legenda incerta' não foram confirmados.",
+  "A lista de falantes do .md inclui Campelo, Otavio Rodrigues e Caram, mas eles são apenas citados (ex-conselheiros); presentes: Baigorri, Moisés Moreira, Vicente Aquino, Artur Coimbra, Alexandre Freire.",
+  "Presidente não nomeado na legenda como votante: atribuído a Baigorri (Diretor-Presidente na data; chamado de Presidente por Freire) com confianca media.",
+  "Numeração dos itens da pauta (13, 15, 28) inferida da ordem e das falas; item 13 (IBC) inferido.",
+  "Itens de bloco não têm votos individuais; Artur Coimbra não manifestou voto audível nos itens 13 (IBC) e pedido de vista 4; Alexandre Freire não aparece votando no item da obrigação de fazer (vista de Artur).",
+  "Pedidos de vista 1 a 3: desempate do Presidente apurado pela fala; resultado 3x2; pedido de vista 6 tem relator Emmanoel Campelo (ex-conselheiro) segundo a legenda.",
+  "Item sigiloso: nenhum identificado."
+ ]
+}

@@ -1,0 +1,94 @@
+{
+  "meta": {"video_id": "Yp1WRseyLpo", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "920", "data": "2023-03-09", "formato": "reunião ordinária",
+    "presidente_da_sessao": "Baigorri (Presidente do Conselho Diretor)",
+    "diretores_presentes": ["Baigorri", "Moisés Moreira", "Vicente Aquino", "Artur Coimbra", "Alexandre Freire"],
+    "ausentes": [],
+    "observacoes": ["Presidente não nomeado na legenda; atribuído a Baigorri por mandatos.json (Presidente de 13/04/2022 a 04/11/2026), confiança média.", "Extrapauta: Alexandre Freire relatou missão a Barcelona (MWC) e Israel e as buscas em São Sebastião (SP); Moisés Moreira e Vicente Aquino aderiram; Baigorri comentou o Dia da Mulher.", "Ata da 919ª reunião ordinária (fev/2023) aprovada sem comentários.", "Pauta de 25 itens: destaques de Moreira (item 9), Aquino (itens 10-13 sem destaque; itens 14-15 retirados de pauta), Coimbra (itens 16 e 21 destacados por Aquino), Freire (item 23 retirado). Itens 1-8, 10-13, 17-20, 22, 24, 25 e o pedido de vista nº 2 aprovados em bloco por unanimidade (prorrogação de vista de Aquino por 120 dias).", "Próxima reunião ordinária marcada para 13/04/2023."]
+  },
+  "itens": [
+    {
+      "id": "extrapauta", "ts": "0:19:20",
+      "processo": null, "interessado": null,
+      "assunto": "Itens extrapauta: relato da missão a Barcelona (Mobile World Congress) e Israel; agradecimento a servidores que apoiaram buscas após as chuvas em São Sebastião (SP); Dia Internacional da Mulher; aprovação da ata da 919ª reunião",
+      "tema": ["institucional", "relações internacionais", "ata"],
+      "relator": "Alexandre Freire", "resultado": "informe sem deliberação",
+      "resumo_voto": "Freire propôs registro de elogios nos assentamentos funcionais dos servidores; Presidente pediu a relação de nomes ao gabinete para encaminhar ao RH. Ata da 919ª aprovada sem comentários de Moreira, Coimbra e Freire.",
+      "votos": []
+    },
+    {
+      "id": "bloco", "ts": "0:30:30",
+      "processo": null, "interessado": null,
+      "assunto": "Itens 1 a 8 (Moreira), 10 a 13 (Aquino), 17 a 20 (Coimbra), 22, 24 e 25 (Freire) e pedido de vista nº 2 (com prorrogação do prazo de vista de Aquino por 120 dias), aprovados em bloco. Moreira destacou dois: revisão pontual do regulamento de qualidade (prazos de dados, Agenda Regulatória 2023-2024) e consulta pública de 45 dias sobre metodologia de cálculo de sanções por descumprimento de compromissos de abrangência de editais (5G; conceito de número significativo de usuários)",
+      "tema": ["regulação normativa", "qualidade", "consulta pública", "sanções / dosimetria de multas", "5G", "agenda regulatória"],
+      "relator": "diversos (Moisés Moreira nos itens 7-8)", "resultado": "aprovado sem divergência registrada",
+      "resumo_voto": "Aprovados por unanimidade, segundo a Secretaria e o Presidente, sem leitura individual; Moreira informou os dois itens de sua relatoria; Baigorri destacou a relevância da consulta sobre dosimetria de multas.",
+      "votos": []
+    },
+    {
+      "id": "9", "ts": "0:34:34",
+      "processo": "53500.002772/2020", "interessado": "Claro S.A.",
+      "assunto": "Recurso contra despacho decisório nº 42/2022 da Superintendência de Controle de Obrigações, que aplicou advertência e multa de cerca de R$ 34,6 milhões por descumprimento de metas do Regulamento de Gestão de Qualidade do SMP (RGQ-SMP, Res. 575/2011), anos 2018/2019",
+      "tema": ["fiscalização e sanções", "recurso administrativo", "qualidade SMP", "multa", "retroatividade da norma mais benéfica"],
+      "relator": "Moisés Moreira", "resultado": "pedido de vista (Vicente Aquino)",
+      "resumo_voto": "Relator propôs conhecer e negar provimento: afastou retroatividade da norma mais benéfica em PADO (tempus regit actum), insignificância, ne bis in idem, questionamento do fator T e da metodologia de multa; Claro não provou caso fortuito/força maior por indicador. Aquino pediu vista; Presidente concedeu.",
+      "votos": [
+        {"diretor": "Moisés Moreira", "voto": "relator, conhece e nega provimento", "ts": "0:34:40", "justificativa": "aplica-se a norma vigente ao tempo da infração; infração se configura pelo mero descumprimento; sem prova de caso fortuito ou força maior; metodologia de multa e fator de tendência válidos", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "pede vista", "ts": "0:46:55", "justificativa": "análise melhor da matéria", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "concede vista", "ts": "0:47:05", "justificativa": "proclamou a concessão de vista ao conselheiro Vicente Aquino", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "pedido de vista 1", "ts": "0:47:13",
+      "processo": "53524.000725/2020", "interessado": "Central TVA Televisão por Assinatura e Radiodifusão Ltda.",
+      "assunto": "Pedido de reconsideração contra o Acórdão 226/2022 (negou adaptação da outorga do serviço especial de TV por assinatura, TVA, para o SeAC); relator Vicente Aquino (proposta de provimento, análise 96/2022, em vista de Moreira); voto-vista de Moisés Moreira",
+      "tema": ["telecom outorga", "adaptação TVA para SeAC", "pedido de reconsideração", "radiofrequência (canal de 6 MHz UHF)", "satélite / radiodifusão"],
+      "relator": "Vicente Aquino", "resultado": "pedido de vista (Alexandre Freire)",
+      "resumo_voto": "Moreira (voto-vista) votou por não conhecer o pedido de reconsideração: o RICD só admite reconsideração em decisão de instância única do Conselho, e aqui já houve duas instâncias; no mérito, reafirmou que um canal de 6 MHz não atende condição objetiva (art. 132 LGT) nem subjetiva (art. 133 LGT) para o SeAC e viu pretexto de manter espectro à espera de projeto de lei (PL 2611/2015). Freire pediu vista, comprometendo-se a devolver na próxima sessão e circular o voto antes.",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "relator, proposta de dar provimento ao pedido de reconsideração (análise 96/2022, apresentada na reunião 916)", "ts": "0:47:20", "justificativa": "posição anterior do relator citada pelo voto-vista; não repetida nesta sessão", "confianca": "baixa"},
+        {"diretor": "Moisés Moreira", "voto": "voto-vista: não conhece o pedido de reconsideração (diverge do relator)", "ts": "0:48:10", "justificativa": "regimento admite reconsideração só de decisão em instância única; já houve duas decisões válidas; no mérito, canal de 6 MHz não permite prestar SeAC e empresa busca manter espectro à espera de mudança legal", "confianca": "alta"},
+        {"diretor": "Alexandre Freire", "voto": "pede vista", "ts": "1:10:41", "justificativa": "acesso recente ao processo; acórdão originário com placar apertado e dois votos robustos; devolverá na próxima sessão", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "concede vista", "ts": "1:11:10", "justificativa": "agradeceu o comprometimento de Freire", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "16", "ts": "1:11:56",
+      "processo": "53500.012094/2016", "interessado": "Telefônica Brasil S.A.",
+      "assunto": "Recurso contra despacho decisório nº 227/2018 da SCO, que aplicou multa de R$ 8.640.856,89 por descumprimento do regulamento de universalização e do PGMU III (arts. 5º, 10 e 15)",
+      "tema": ["fiscalização e sanções", "recurso administrativo", "STFC universalização / PGMU", "multa"],
+      "relator": "Artur Coimbra (inferido: item na pauta de Coimbra)", "resultado": "pedido de vista (Vicente Aquino)",
+      "resumo_voto": "Relator propôs conhecer e dar provimento parcial: acolhido argumento contra a população indicada na infração do art. 15 e do art. 5º do PGMU III, e reforma de ofício da multa para cerca de R$ 8,29 milhões por retificação da receita operacional líquida; afastou o atenuante de confissão. Aquino pediu vista; Presidente concedeu.",
+      "votos": [
+        {"diretor": "Artur Coimbra", "voto": "relator, conhece e dá provimento parcial", "ts": "1:12:50", "justificativa": "retificação da ROL e acolhimento parcial dos argumentos recursais; sem confissão, pois defesa nega a infração", "confianca": "media"},
+        {"diretor": "Vicente Aquino", "voto": "pede vista", "ts": "1:17:55", "justificativa": "justificado depois, em conjunto com o item 21", "confianca": "media"},
+        {"diretor": "Baigorri", "voto": "concede vista", "ts": "1:17:57", "justificativa": "proclamou a concessão de vista a Aquino", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "21", "ts": "1:18:03",
+      "processo": "53504.025394/2012", "interessado": "Telefônica Brasil S.A.",
+      "assunto": "Recurso contra despacho decisório nº 221/2018 da SCO, que aplicou multa de R$ 60,13 milhões por descumprimento do Decreto do SAC (6.523/2008) e do regulamento do STFC (Res. 426/2005); multa recalculada pela Superintendência para R$ 25.413.635,76",
+      "tema": ["fiscalização e sanções", "recurso administrativo", "SAC / atendimento ao consumidor", "STFC", "multa"],
+      "relator": "Artur Coimbra", "resultado": "pedido de vista (Vicente Aquino)",
+      "resumo_voto": "Relator propôs conhecer e dar provimento parcial, reformando a multa para R$ 25.413.635,76 (proposta da Superintendência): exclusão de usuários não atingidos, aglutinação de infrações e redução de usuários atingidos de 19.644 para 508; demais infrações mantidas. Aquino pediu vista, justificando que as três matérias tratam de sanção de multa e que quer debater conversão em obrigação de fazer e a desvinculação da pertinência temática.",
+      "votos": [
+        {"diretor": "Artur Coimbra", "voto": "relator, conhece e dá provimento parcial", "ts": "1:18:50", "justificativa": "acolhe parcialmente as razões recursais e as petições; multa conforme proposta da SCO", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "pede vista", "ts": "1:24:33", "justificativa": "três vistas seguidas sobre multas; quer avaliar converter multas em obrigação de fazer e desvincular a pertinência temática, sem divergir do método da sanção", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "concede vista", "ts": "1:25:00", "justificativa": "agradeceu o esclarecimento de Aquino", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "14, 15", "motivo": "retirados de pauta a pedido do conselheiro Vicente Aquino (processos não identificados na legenda)"},
+    {"id": "23", "motivo": "retirado de pauta a pedido do conselheiro Alexandre Freire (processo não identificado na legenda)"}
+  ],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeado na legenda; atribuído a Baigorri por mandatos.json, confiança média. O Presidente não votou nos itens com vista.",
+    "Relator do item 16 inferido da pauta de Coimbra (destaque de Aquino); legenda não o nomeia na leitura. Numeração dos itens 14-15 e 23 pelo anúncio da Secretaria, sem processos.",
+    "Itens aprovados em bloco sem leitura individual: sem votos por diretor; só os dois destaques informados por Moreira têm descrição.",
+    "No item pedido de vista 1, o voto do relator Aquino (provimento) vem de citação de Moreira, não da sessão. Item 9: ts de Aquino e Baigorri aproximados.",
+    "Legenda automática com erros (valores, nomes e números de normas); valores de multa podem estar errados. Heurística de falantes lista Juarez Quadros, ausente nesta reunião."
+  ]
+}

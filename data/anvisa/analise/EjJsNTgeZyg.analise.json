@@ -1,0 +1,386 @@
+{
+ "meta": {
+  "video_id": "EjJsNTgeZyg",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "18",
+  "data": "2024-10-03",
+  "formato": "presencial/transmitida ao vivo",
+  "presidente_da_sessao": "Rômison Mota (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Rômison Mota",
+   "Meiruze Freitas",
+   "Daniel Meirelles",
+   "Frederico Fernandes"
+  ],
+  "ausentes": [
+   "Antonio Barra Torres (em missão nos EUA)"
+  ],
+  "observacoes": [
+   "18ª Reunião Ordinária Pública da Dicol de 2024; aberta cerca das 9h54 e encerrada às 11h04 (hora citada pela legenda).",
+   "Itens 3.4.22, 3.4.23 e 3.4.24 adiados para a próxima reunião a pedido das recorrentes; demais itens por circuito deliberativo de 5 dias úteis.",
+   "Item 7.2.1 (recurso, Eli Lilly) julgado em sessão reservada após a pública."
+  ]
+ },
+ "itens": [
+  {
+   "id": "7.2.1 (sigilo)",
+   "ts": "0:26:26",
+   "processo": "",
+   "interessado": "Empresa Eli Lilly do Brasil Ltda (nome como na legenda: «elili»)",
+   "assunto": "Requerimento de sigilo para o julgamento do item 7.2.1 (recurso); manifestação oral da empresa prevista",
+   "tema": [],
+   "relator": "Meiruze Freitas",
+   "resultado": "sigilo aprovado por unanimidade; item julgado em sessão reservada",
+   "resumo_voto": "Relatora acata o pedido de sigilo ressalvando que o voto dela será público; demais acompanham. Mérito não está no vídeo.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, acata o pedido de sigilo",
+     "ts": "0:26:40",
+     "justificativa": "Seu voto não tem matéria sigilosa, mas a manifestação oral da empresa pode trazer questões que o exijam; acata, com voto público.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatora",
+     "ts": "0:27:05",
+     "justificativa": "Acompanha.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha a relatora",
+     "ts": "0:27:12",
+     "justificativa": "Acompanha.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora; declara aprovado",
+     "ts": "0:27:19",
+     "justificativa": "Presidente da sessão (Diretor-Presidente substituto, nomeado na abertura); vota por último e proclama o resultado.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "0:28:24",
+   "processo": "",
+   "interessado": "GGALI / Gerência Geral de Alimentos (nome da sigla como na legenda: ggal)",
+   "assunto": "Abertura de processo administrativo de regulação e consulta pública (45 dias) para alterar a RDC 730/2022: critérios de extrapolação de LMR de medicamentos veterinários entre espécies animais",
+   "tema": [
+    "regulação normativa (RDC, consulta pública)",
+    "alimentos de origem animal",
+    "medicamentos veterinários",
+    "Codex Alimentarius",
+    "dispensa de AIR"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 213/2024: abertura fora da agenda regulatória, dispensa de AIR por convergência internacional (Codex), CP de 45 dias; diálogo setorial com 153 participantes sem objeções. Relatoria do processo sorteada para Antonio Barra Torres.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova (voto 213/2024)",
+     "ts": "0:28:24",
+     "justificativa": "Reduz custo regulatório e uso de animais em pesquisa, amplia convergência internacional e alternativas terapêuticas; parabeniza a área técnica pela base científica.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o voto na íntegra",
+     "ts": "0:38:50",
+     "justificativa": "Cumprimenta a relatora e a equipe técnica; acompanha na íntegra.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha a relatora na íntegra",
+     "ts": "0:39:10",
+     "justificativa": "Destaca ampliação de alternativas terapêuticas, convergência internacional e redução do uso de animais em pesquisa.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora; declara aprovado",
+     "ts": "0:39:38",
+     "justificativa": "Presidente da sessão (Diretor-Presidente substituto, nomeado na abertura); vota por último e proclama o resultado.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "0:39:55",
+   "processo": "",
+   "interessado": "Associação Brasileira das Indústrias de Medicamentos Genéricos (PróGenéricos), sustentação oral de Thiago de Moraes Vicente",
+   "assunto": "Abertura de processo de regulação: alterar a RDC 742/2022 (bioequivalência, prazos de estudos farmacodinâmicos de corticoides tópicos) e três instruções normativas (corticoides tópicos, rivastigmina transdérmica, lista de formas de administração e analitos)",
+   "tema": [
+    "regulação normativa (RDC e IN)",
+    "medicamentos genéricos",
+    "bioequivalência",
+    "corticoides tópicos",
+    "prazos de adequação",
+    "sustentação oral",
+    "dispensa de AIR"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 207/2024: ajustes pontuais na RDC 742/2022, prorrogação de prazos pedida pelo setor, INs específicas; PGF (parecer 142/2024) sem óbices; dispensa de AIR por baixo impacto e redução de exigências.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova (voto 207/2024)",
+     "ts": "0:46:04",
+     "justificativa": "Monitoramento contínuo das medidas regulatórias; ajustes de transição sem perder qualidade, eficácia e segurança; recomendações jurídicas incorporadas.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria na íntegra",
+     "ts": "0:51:40",
+     "justificativa": "Cumprimenta a relatora, a equipe e o representante do setor.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha a relatoria na íntegra",
+     "ts": "0:51:55",
+     "justificativa": "Sensibilidade ao cumprimento dos prazos pelo setor; INs dão baliza e segurança jurídica.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora; declara aprovado",
+     "ts": "0:52:05",
+     "justificativa": "Presidente da sessão (Diretor-Presidente substituto, nomeado na abertura); vota por último e proclama o resultado.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "0:52:50",
+   "processo": "",
+   "interessado": "GELAS / Coordenação da Farmacopeia Brasileira",
+   "assunto": "Proposta de RDC para aprovar a 3ª edição do Formulário Homeopático da Farmacopeia Brasileira",
+   "tema": [
+    "regulação normativa (RDC)",
+    "farmacopeia",
+    "homeopatia",
+    "consulta pública (CP 1227/2024)"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 215/2024: 140 novas monografias de uso interno e 8 de uso externo (total 232 e 23); aprovado pelo comitê gestor em 28/06; lançamento junto à 7ª edição da Farmacopeia.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova (voto 215/2024)",
+     "ts": "0:52:50",
+     "justificativa": "Amplia a oferta de medicamentos homeopáticos e apoia a homeopatia no SUS; reconhece o trabalho do CTT.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha na íntegra",
+     "ts": "1:01:20",
+     "justificativa": "Cumprimenta o voto e a equipe técnica.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:01:50",
+     "justificativa": "Importância do formulário para a regulação de homeopáticos e para a política de práticas integrativas do SUS.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:03:30",
+     "justificativa": "Destaca a farmacopeia como marco de padronização e qualidade e a simplificação para produtos dinamizados.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "vota com o voto do relator (relator); declara aprovado",
+     "ts": "1:06:40",
+     "justificativa": "Presidente da sessão (Diretor-Presidente substituto, nomeado na abertura); vota por último e proclama o resultado.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "1:06:52",
+   "processo": "",
+   "interessado": "GELAS / Coordenação da Farmacopeia Brasileira",
+   "assunto": "Delegação de competência ao gerente de Laboratórios de Saúde Pública para autorizar abertura de consulta pública de textos dos compêndios da Farmacopeia Brasileira (por 2 anos)",
+   "tema": [
+    "delegação de competência",
+    "farmacopeia",
+    "consulta pública",
+    "atualização periódica"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 225/2024: renova a delegação de 2022, vencida em 2024; 17 consultas feitas no período anterior e cerca de 15 previstas; a Dicol segue aprovando o texto final por RDC.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova (voto 225/2024)",
+     "ts": "1:07:12",
+     "justificativa": "Agilidade e menor carga administrativa; delegação anterior bem avaliada.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha na íntegra",
+     "ts": "1:12:30",
+     "justificativa": "Simplificação de processos internos e eficiência.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:13:30",
+     "justificativa": "Matéria rotineira, não precisa ir ao colegiado; total apoio.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:14:20",
+     "justificativa": "Cumprimenta a relatoria e segue integralmente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "vota com o voto do relator (relator); declara aprovado",
+     "ts": "1:15:01",
+     "justificativa": "Presidente da sessão (Diretor-Presidente substituto, nomeado na abertura); vota por último e proclama o resultado.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "ts": "1:15:25",
+   "processo": "",
+   "interessado": "GGTOX / área de toxicologia (nome da sigla incerto na legenda)",
+   "assunto": "Proposta de IN: Inclusão da monografia B69 (baculovírus sidia ponela, inseticida microbiológico) na relação de ingredientes ativos da IN 103/2021 (CP 1268/2024)",
+   "tema": [
+    "regulação normativa (instrução normativa)",
+    "agrotóxicos",
+    "ingredientes ativos",
+    "atualização periódica"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade (itens 2.5 e 2.6 votados em conjunto)",
+   "resumo_voto": "Voto 227/2024: monografias incluídas após consulta pública; assunto técnico, sem análise da procuradoria.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova (voto 227/2024)",
+     "ts": "1:15:40",
+     "justificativa": "Monografias dão publicidade aos parâmetros e autorizações de uso do ingrediente ativo no país.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "1:19:20",
+     "justificativa": "Cumprimenta o relator e acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:19:35",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator; declara aprovado",
+     "ts": "1:19:50",
+     "justificativa": "Presidente da sessão (Diretor-Presidente substituto, nomeado na abertura); vota por último e proclama o resultado.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "ts": "1:15:25",
+   "processo": "",
+   "interessado": "GGTOX / área de toxicologia (nome da sigla incerto na legenda)",
+   "assunto": "Proposta de IN: Inclusão da monografia F80 (fluxapirolina, herbicida) na relação de ingredientes ativos da IN 103/2021 (CP 1261/2024)",
+   "tema": [
+    "regulação normativa (instrução normativa)",
+    "agrotóxicos",
+    "ingredientes ativos",
+    "atualização periódica"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade (itens 2.5 e 2.6 votados em conjunto)",
+   "resumo_voto": "Voto 227/2024: monografias incluídas após consulta pública; assunto técnico, sem análise da procuradoria.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova (voto 227/2024)",
+     "ts": "1:15:40",
+     "justificativa": "Monografias dão publicidade aos parâmetros e autorizações de uso do ingrediente ativo no país.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "1:19:20",
+     "justificativa": "Cumprimenta o relator e acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:19:35",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator; declara aprovado",
+     "ts": "1:19:50",
+     "justificativa": "Presidente da sessão (Diretor-Presidente substituto, nomeado na abertura); vota por último e proclama o resultado.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.7",
+   "motivo": "Retirado de pauta pelo relator Daniel Meirelles."
+  },
+  {
+   "id": "7.2.2 a 7.2.4",
+   "motivo": "Retirados pela diretora Meiruze Freitas para ampliar a discussão com a Procuradoria Federal."
+  },
+  {
+   "id": "3.4.22, 3.4.23 e 3.4.24",
+   "motivo": "Adiados para a próxima reunião ordinária pública a pedido das recorrentes."
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente nomeado na abertura (Rômison Mota, Diretor-Presidente substituto; Barra Torres em missão nos EUA); relator e voto dele nos itens 2.3 e 2.4 são do próprio presidente.",
+  "O diretor «Daniel Pereira» da legenda foi mapeado a Daniel Meirelles; rótulos automáticos de falantes (Antonio Barra Torres, Marcus Aurelio Araújo, Cristiane Gomes, Marcelo Moreira) são ruído e foram ignorados.",
+  "Item 7.2.1 sigiloso: só a deliberação do sigilo está no vídeo; mérito em sessão reservada.",
+  "Minutos dos votos de quem só acompanha são aproximados (interpolados dentro do trecho do item); confiança media.",
+  "Legenda automática: siglas de áreas (ex.: GGAL, GGTOX), números de processos e valores podem estar errados.",
+  "Sem número de processo na legenda; campo processo vazio."
+ ]
+}

@@ -1,0 +1,627 @@
+{
+ "meta": {
+  "video_id": "h-bMg_XxWJY",
+  "fonte": "legenda automática do YouTube; falantes inferidos; o .md só traz um marcador de tempo, os ts foram achados na transcrição JSON por frase e os de quem só acompanha são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "15",
+  "data": "2024-08-22",
+  "formato": "presencial com transmissão ao vivo (Brasília)",
+  "presidente_da_sessao": "Rômison Mota (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Rômison Mota",
+   "Meiruze Freitas",
+   "Daniel Meirelles",
+   "Frederico Fernandes"
+  ],
+  "ausentes": [
+   "Antonio Barra Torres (Diretor-Presidente, em missão internacional na Rede PARF/OPAS)"
+  ],
+  "observacoes": [
+   "15ª Reunião Ordinária Pública da Dicol 2024, aberta às 10h20 e encerrada às 15h27; intervalo para almoço (2:03) com retorno às 14h.",
+   "Pauta alterada para incluir o extrapauta de mpox (Meiruze Freitas), aprovada por unanimidade em 0:14.",
+   "13 itens deliberados em reunião (2.1 a 2.12 e o extrapauta de mpox), todos por unanimidade; sustentações orais de ABIHPEC (2.5) e AbiFumo (2.7, 2.8 e 2.12); o item 4.3.21 foi adiado para a próxima reunião ordinária a pedido da recorrente.",
+   "Os demais itens da pauta foram julgados por circuito deliberativo (5 dias úteis), fora do vídeo."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1",
+   "ts": "0:15:26",
+   "processo": "(não citado)",
+   "interessado": "GGALI/GGAL (Gerência-Geral de Alimentos)",
+   "assunto": "Abertura de processo administrativo de regulação e proposta de instrução normativa para atualizar as listas de espécies vegetais, designações, composição de ácidos graxos e limites de acidez e peróxidos de óleos e gorduras vegetais (IN 87/2021); inclusão da amêndoa de baru e ajustes no óleo de semente de abóbora e TCM",
+   "tema": [
+    "alimentos",
+    "óleos e gorduras vegetais",
+    "regulação normativa",
+    "atualização periódica",
+    "dispensa de AIR e de consulta pública"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 177/2024 (Dicol 2). Ato de baixo impacto: dispensa de AIR e de consulta pública, após diálogo setorial virtual de 04/07/2024 sem objeções; vigência na publicação; amplia alternativas sem risco à saúde.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "0:16:07",
+     "justificativa": "atualização de rotina de baixo impacto, segura para consumo, reduz barreiras técnicas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "0:24:29",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "0:24:33",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:24:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "0:25:03",
+   "processo": "(não citado)",
+   "interessado": "GGAL",
+   "assunto": "Abertura de processo administrativo de regulação e consulta pública (45 dias) para revisar a regulamentação de materiais, embalagens e equipamentos celulósicos em contato com alimentos (RDC 88/2016; limite de diisopropilnaftaleno, DIPN, harmonizado no Mercosul, GMC 40/2015)",
+   "tema": [
+    "alimentos",
+    "embalagens em contato com alimentos",
+    "Mercosul",
+    "regulação normativa",
+    "consulta pública",
+    "sustentabilidade"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 179/2024 (citado como 179/2022 na legenda). Limite de 0,5 mg/kg de DIPN em celulósicos com fibra reciclada é demasiadamente restritivo (1 a 20 mg/kg observados) e cria barreira ao comércio; dispensa de AIR por convergência internacional; CP de 45 dias.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "0:25:37",
+     "justificativa": "requisito atual é excessivamente restritivo, sem alinhamento a referências internacionais; convergente com sustentabilidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "0:30:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "0:30:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:30:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "0:31:30",
+   "processo": "(não citado)",
+   "interessado": "GGAL",
+   "assunto": "Abertura de processo administrativo de regulação para revisar a regulamentação de embalagens de PET-PCR grau alimentício (RDC 20/2008; GMC 30/2007), com foco na reciclagem química",
+   "tema": [
+    "alimentos",
+    "embalagens em contato com alimentos",
+    "Mercosul",
+    "sustentabilidade",
+    "regulação normativa"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 180/2024. Revisar requisitos da reciclagem química do PET-PCR à luz da FDA; CP prevista de 60 dias na etapa seguinte; dispensa de AIR por convergência internacional.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "0:31:58",
+     "justificativa": "eliminar barreiras técnicas desnecessárias à reciclagem química sem perder proteção à saúde",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "0:36:51",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "0:36:58",
+     "confianca": "media",
+     "justificativa": "destacou o valor bruto do setor de embalagens (R$ 144,4 bilhões em 2023) e o ganho de inovação e sustentabilidade"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:38:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "0:39:14",
+   "processo": "(não citado)",
+   "interessado": "GGAL",
+   "assunto": "Abertura de processo administrativo de regulação para revisar a regulamentação de aditivos alimentares e coadjuvantes de tecnologia (RDC 778/2023), com dispensa de AIR; CP de 60 dias prevista para etapa posterior",
+   "tema": [
+    "alimentos",
+    "aditivos alimentares",
+    "Mercosul",
+    "regulação normativa"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (somente abertura do processo)",
+   "resumo_voto": "Voto 183/2024. Revisão para consolidar princípios e lista de substâncias e manter harmonização com o Mercosul. Rômison esclareceu que se deliberava apenas a abertura. Sorteio da relatoria do item feito depois (1:12): Meiruze Freitas.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "0:40:33",
+     "justificativa": "manter harmonização no Mercosul e atualizar princípios e lista de aditivos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "0:44:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "0:44:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:44:38",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "ts": "0:45:15",
+   "processo": "(não citado)",
+   "interessado": "GGMON (Gerência-Geral de Monitoramento); sustentação oral de Ariadne Moraes (ABIHPEC)",
+   "assunto": "Proposta de RDC sobre boas práticas de cosmetovigilância para empresas titulares de regularização de cosméticos (revisão da RDC 332/2005)",
+   "tema": [
+    "cosméticos",
+    "cosmetovigilância",
+    "vigilância pós-mercado",
+    "regulação normativa",
+    "sustentação oral"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 148/2024. Define requisitos mínimos de sistema de cosmetovigilância, responsável, prazos e classificação de eventos. CP 12/2023 teve 1.419 contribuições (70% aceitas total ou parcialmente). A ABIHPEC apoiou a revisão e pediu continuidade do diálogo. Cita o caso das pomadas capilares (mais de 1.000 casos oculares).",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "0:49:00",
+     "justificativa": "fortalecer o controle pós-mercado após o caso das pomadas capilares, com participação social robusta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha na íntegra",
+     "ts": "1:05:39",
+     "justificativa": "manual de inspeção em elaboração, capacitação do SNVS e do setor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:07:10",
+     "justificativa": "setor de cosméticos é o único com saldo positivo na balança comercial, 90 mil empregos; nova gerência-geral de cosméticos e saneantes criada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra",
+     "ts": "1:11:30",
+     "justificativa": "agradeceu a ABIHPEC pela sustentação oral e parabenizou a Gemon",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "ts": "1:13:22",
+   "processo": "(não citado)",
+   "interessado": "COFAR/GELAS (Coordenação da Farmacopeia)",
+   "assunto": "Proposta de RDC que altera a RDC 469/2021 para incluir 31 novas Denominações Comuns Brasileiras (DCB), com abertura de processo e dispensa de AIR e de consulta pública",
+   "tema": [
+    "registro de medicamentos",
+    "farmacopeia / DCB",
+    "regulação normativa"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 182/2024 (Dicol 4). Inclusão de 31 DCB deliberadas pelo CTT-DCB (13/06 e 08/08/2024); vigência na publicação para evitar prejuízo a pedidos de registro de medicamentos.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "1:13:27",
+     "justificativa": "atender com brevidade os interessados em usar as DCB e evitar atraso em registros",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "1:18:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:18:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:19:09",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.7",
+   "ts": "1:19:27",
+   "processo": "(não citado)",
+   "interessado": "GGTAB (Gerência-Geral de Registro e Fiscalização de Produtos Fumígenos); sustentação oral de Edmilson Alves (AbiFumo)",
+   "assunto": "Abertura de processo e consulta pública (45 dias) de instrução normativa com o quinto grupo de imagens e mensagens de advertência sanitária para embalagens de produtos fumígenos derivados do tabaco (RDC 838/2023)",
+   "tema": [
+    "tabaco / produtos fumígenos",
+    "advertências sanitárias",
+    "regulação normativa",
+    "consulta pública",
+    "sustentação oral"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade (CP de 45 dias)",
+   "resumo_voto": "Voto 199/2024 (itens 2.7 e 2.8 julgados em conjunto). Quinto grupo de advertências, com QR Code, pictograma de toxicidade e nova disposição; imagens atuais vencem em 2025. A AbiFumo pediu retirada de pauta para realizar AIR ou, subsidiariamente, CP de 120 dias; o colegiado manteve a dispensa de AIR e 45 dias. dispensa de AIR por se tratar de norma que regulamenta obrigação já fixada em lei (Lei 9.294/1996, Decreto 2.018/1996 e Convenção-Quadro); CP de 45 dias.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "1:36:16",
+     "justificativa": "dispensa de AIR por se tratar de norma que regulamenta obrigação já fixada em lei (Lei 9.294/1996, Decreto 2.018/1996 e Convenção-Quadro); CP de 45 dias; previsibilidade para o setor; avaliação de resultado regulatório de 2021 embasa a proposta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha na íntegra",
+     "ts": "2:00:37",
+     "justificativa": "parabenizou a relatoria e a apresentação técnica",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "2:01:04",
+     "justificativa": "participou da norma anterior; debate previsível e conhecido do setor, dispensa de AIR pertinente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:02:11",
+     "justificativa": "norma conhecida e previsível; avaliação do resultado regulatório anterior dá tranquilidade",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.8",
+   "ts": "1:19:27",
+   "processo": "(não citado)",
+   "interessado": "GGTAB (Gerência-Geral de Registro e Fiscalização de Produtos Fumígenos); sustentação oral de Edmilson Alves (AbiFumo)",
+   "assunto": "Abertura de processo e consulta pública (45 dias) de instrução normativa com advertências e mensagens para expositores e mostruários de produtos fumígenos (RDC 840/2023)",
+   "tema": [
+    "tabaco / produtos fumígenos",
+    "advertências sanitárias",
+    "regulação normativa",
+    "consulta pública",
+    "sustentação oral"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade (CP de 45 dias)",
+   "resumo_voto": "Voto 199/2024 (itens 2.7 e 2.8 julgados em conjunto). Quinto grupo de advertências, com QR Code, pictograma de toxicidade e nova disposição; imagens atuais vencem em 2025. A AbiFumo pediu retirada de pauta para realizar AIR ou, subsidiariamente, CP de 120 dias; o colegiado manteve a dispensa de AIR e 45 dias. dispensa de AIR por se tratar de norma que regulamenta obrigação já fixada em lei (Lei 9.294/1996, Decreto 2.018/1996 e Convenção-Quadro); CP de 45 dias.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "1:36:16",
+     "justificativa": "dispensa de AIR por se tratar de norma que regulamenta obrigação já fixada em lei (Lei 9.294/1996, Decreto 2.018/1996 e Convenção-Quadro); CP de 45 dias; previsibilidade para o setor; avaliação de resultado regulatório de 2021 embasa a proposta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha na íntegra",
+     "ts": "2:00:37",
+     "justificativa": "parabenizou a relatoria e a apresentação técnica",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "2:01:04",
+     "justificativa": "participou da norma anterior; debate previsível e conhecido do setor, dispensa de AIR pertinente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:02:11",
+     "justificativa": "norma conhecida e previsível; avaliação do resultado regulatório anterior dá tranquilidade",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.9",
+   "ts": "2:04:45",
+   "processo": "(não citado)",
+   "interessado": "GGCOS (Gerência-Geral de Cosméticos e Saneantes)",
+   "assunto": "Propostas de RDC para consolidar a RDC 646/2022 (alterada pela RDC 773/2023, composição em português na rotulagem de cosméticos) e a RDC 492/2021 (alterada pela RDC 878/2024, alterações pós-regularização de saneantes), ciclo 2023/2024 de revisão e consolidação de atos normativos",
+   "tema": [
+    "cosméticos e saneantes",
+    "consolidação de atos normativos",
+    "regulação normativa"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 197/2024. Mera consolidação sem alteração de mérito (Portaria 863/2023); PFE opinou pela juridicidade; pacote A de dois, o pacote B aguarda definições técnicas.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "2:05:46",
+     "justificativa": "consolidação sem alteração de mérito, conforme portaria de revisão de estoque regulatório",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "2:09:43",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:09:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:10:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.10",
+   "ts": "2:10:15",
+   "processo": "(não citado)",
+   "interessado": "GGCOS (Gerência-Geral de Cosméticos e Saneantes)",
+   "assunto": "Relatório de avaliação do resultado regulatório (ARR) da RDC 772/2022, procedimento simplificado para mudanças pós-registro de cosméticos",
+   "tema": [
+    "cosméticos",
+    "avaliação de resultado regulatório",
+    "pós-registro",
+    "regulação normativa"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade (relatório aprovado)",
+   "resumo_voto": "Voto 195/2024. Jornada das petições de menor risco caiu de 110 para 44 dias; as de maior risco, de 174 para 104; carga administrativa reduzida em 92%. Recomenda manter a RDC, editar IN sobre modificação menor de fórmula e estudar replicar para saneantes.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova o relatório",
+     "ts": "2:21:48",
+     "justificativa": "resultados mostram redução de tempo e de carga administrativa sem perder a segurança",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "2:30:34",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:31:41",
+     "confianca": "media",
+     "justificativa": "destacou avaliação baseada em risco e a confiança regulatória"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:34:09",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.11",
+   "ts": "2:34:31",
+   "processo": "(não citado)",
+   "interessado": "GGCOS",
+   "assunto": "Abertura de processo e consulta pública (60 dias) para revisar a RDC 694/2022 (GMC 47/2007 Mercosul), requisitos técnicos de regularização de saneantes e biodegradabilidade de tensoativos aniônicos",
+   "tema": [
+    "saneantes",
+    "Mercosul",
+    "regulação normativa",
+    "consulta pública"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade (CP de 60 dias)",
+   "resumo_voto": "Voto 196/2024. Revisão decenal do regulamento do Mercosul: ensaio dermatológico para lava-louças com pH extremo, tolerância de ±15% nas matérias-primas, proibição de metanol (exceto até 0,5% como contaminante) e nonilfenol etoxilado, tripolifosfato; dispensa de AIR por convergência. Sorteio: relatoria da matéria para Rômison Mota.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "2:35:16",
+     "justificativa": "proteger consumidores com restrições a metanol e nonilfenol e harmonizar com o Mercosul",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "2:40:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:40:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:40:26",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.12",
+   "ts": "2:41:10",
+   "processo": "(não citado)",
+   "interessado": "GGTAB; sustentação oral de Edmilson Alves (AbiFumo)",
+   "assunto": "Propostas de RDC e instrução normativa para consolidar a RDC 559/2021 (registro de produtos fumígenos) e a IN 72/2020, ciclo 2023/2024, com harmonização da definição de produto fumígeno com a RDC 855/2024",
+   "tema": [
+    "tabaco / produtos fumígenos",
+    "consolidação de atos normativos",
+    "regulação normativa",
+    "sustentação oral"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 194/2024 (legenda: 19424). Adequação de forma sem alteração de mérito (harmonizar definição, renumerar artigos, corrigir erros, excluir artigo obsoleto). A AbiFumo pediu retirada por tratar-se de alteração substancial do conceito, com tema em revisão (agenda regulatória 16.3); o relator negou relação com o tema 16.3 e o colegiado manteve o item.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "2:44:55",
+     "justificativa": "alteração apenas de forma, em cumprimento à Portaria 863/2023, sem alterar mérito; tema 16.3 segue em processo distinto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha integralmente",
+     "ts": "2:47:20",
+     "justificativa": "não há inovação de mérito, apenas consolidação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "2:48:30",
+     "justificativa": "acompanha a área técnica e a relatoria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "2:49:14",
+     "justificativa": "harmonização e consolidação de normas é política em curso da Anvisa",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta",
+   "ts": "2:50:26",
+   "processo": "(não citado)",
+   "interessado": "Ministério da Saúde (adquirente); relatora Dicol 2",
+   "assunto": "Extrapauta incluído por Meiruze Freitas: abertura de processo e proposta de RDC sobre dispensa excepcional e temporária de registro e requisitos de autorização excepcional de importação de medicamentos e vacinas adquiridos pelo Ministério da Saúde para prevenção e tratamento da mpox (ESPII declarada pela OMS em 14/08/2024)",
+   "tema": [
+    "mpox",
+    "emergência em saúde pública",
+    "importação excepcional",
+    "vacinas e medicamentos",
+    "regulação normativa",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 182/2024 (Dicol 2). Reedição da RDC 747/2022 (revogada pela RDC 886/2024), com dispositivo que permite usar produtos já adquiridos até o vencimento da validade. Dispensa de AIR, consulta pública e avaliação de resultado por urgência e vigência temporária. Ministério da Saúde define populações prioritárias. Fred coordena o grupo de emergência em saúde pública.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "2:51:14",
+     "justificativa": "norma conhecida, urgência sanitária pela nova ESPII, garantir acesso célere a vacinas e medicamentos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha integralmente",
+     "ts": "3:09:27",
+     "justificativa": "coordena o grupo de emergência em saúde pública; celeridade e previsibilidade na importação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "3:12:30",
+     "justificativa": "instrumento mínimo para excepcionalidades no enfrentamento da emergência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto",
+     "ts": "3:14:00",
+     "justificativa": "lembrou a constituição do grupo de emergência em 15/08 e declarou aprovado",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "4.3.21",
+   "motivo": "será deliberado na próxima reunião ordinária pública, conforme solicitado pela recorrente (anunciado em 0:15)"
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente da sessão nomeado no vídeo: Rômison Mota (Diretor-Presidente substituto), em razão da ausência do titular Antonio Barra Torres.",
+  "A legenda grafa Daniel Pereira para o diretor Daniel Meirelles (nome canônico da lista): identificação feita pelo cargo (Dicol 3) e pela relatoria dos votos 195 a 199/2024.",
+  "O ts de Frederico Fernandes, Daniel Meirelles e Rômison Mota nos votos de quem apenas acompanha é aproximado; o .md tem só um marcador de tempo.",
+  "Itens 2.7 e 2.8 foram julgados em conjunto: votos idênticos replicados nos dois itens. Processo SEI não citado na fala, mantido como não citado.",
+  "Números de votos e normas vêm da legenda automática e podem conter erros (ex.: voto 179/2022 deve ser 179/2024; IN 87/2021; RDC 855/2024 no 2.12).",
+  "Os votos de Rômison Mota como presidente são ditos por último; por não ser nomeada a hora exata, o ts é aproximado."
+ ]
+}

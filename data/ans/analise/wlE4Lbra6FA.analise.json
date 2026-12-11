@@ -1,0 +1,454 @@
+{
+ "meta": {
+  "video_id": "wlE4Lbra6FA",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "603ª Ordinária",
+  "data": "2024-03-18",
+  "formato": "reunião transmitida",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Eliane Medeiros",
+   "Maurício Nunes",
+   "Alexandre Fioranelli",
+   "Jorge Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Abertura com moção de apoio aos servidores e informe sobre dengue; 6 itens de pauta mais bloco de processos."
+  ]
+ },
+ "itens": [
+  {
+   "id": "0",
+   "ts": "0:01:39",
+   "processo": "",
+   "interessado": "Servidores das agências reguladoras / ANS",
+   "assunto": "Moção de apoio às reivindicações de reestruturação da carreira dos servidores das agências reguladoras e manifestação sobre corte orçamentário (Portaria GM/MPO 63, cerca de R$ 14 milhões cancelados)",
+   "tema": [
+    "institucional",
+    "servidores",
+    "orçamento"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "sem deliberação",
+   "resumo_voto": "Presidente (também presidente do Coaf) manifesta apoio aos servidores; Eliane Medeiros, Jorge Aquino e Alexandre Fioranelli e Maurício Nunes registram apoio. Sem votação formal.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "manifestação de apoio",
+     "ts": "0:01:39",
+     "confianca": "media",
+     "justificativa": "Apoia o pleito dos servidores e alerta para cancelamento de mais de R$ 14 milhões (cerca de 16% das dotações discricionárias)."
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "manifestação de apoio",
+     "ts": "0:08:00",
+     "confianca": "baixa",
+     "justificativa": "Parabeniza a iniciativa e apoia o pleito dos servidores."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "manifestação de apoio",
+     "ts": "0:08:30",
+     "confianca": "baixa",
+     "justificativa": "Faz coro à fala, aponta risco do corte orçamentário ao trabalho de fiscalização."
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "manifestação de apoio",
+     "ts": "0:09:20",
+     "confianca": "baixa",
+     "justificativa": "Destaca o quadro técnico e a vacância de RH e TI."
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "manifestação de apoio",
+     "ts": "0:10:00",
+     "confianca": "baixa",
+     "justificativa": "Reitera apoio."
+    }
+   ]
+  },
+  {
+   "id": "informe",
+   "ts": "0:11:57",
+   "processo": "",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Informe da DIPRO sobre epidemia de dengue: orientações às operadoras, cobertura obrigatória de exames e tratamento no Rol",
+   "tema": [
+    "planos de saúde",
+    "cobertura",
+    "Rol de procedimentos",
+    "dengue"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "sem deliberação",
+   "resumo_voto": "Informe: operadoras não podem criar obstáculos à cobertura de testes de dengue (presença na operadora, formulários, limite de frequência).",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "informe",
+     "ts": "0:11:57",
+     "confianca": "alta",
+     "justificativa": "Reitera obrigatoriedade de cobertura dos exames e tratamento conforme Rol; veda mecanismos de regulação irregulares."
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "0:17:46",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Aprovação das minutas das atas da 602ª reunião ordinária e da 1ª reunião extraordinária (5/3/2024); ata da 601ª retirada para ajuste",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atas 602 e 1ª extraordinária aprovadas; ata 601 retirada para pequeno ajuste.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:18:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova",
+     "ts": "0:18:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova",
+     "ts": "0:18:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova",
+     "ts": "0:18:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "0:18:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:18:34",
+   "processo": "",
+   "interessado": "ANS - DIDES",
+   "assunto": "Resultado da audiência pública nº 35: transferência de dados assistenciais da base TISS na portabilidade de carências; aprovação da nota técnica e arquivamento do processo",
+   "tema": [
+    "portabilidade de carências",
+    "TISS",
+    "proteção de dados (LGPD)",
+    "audiência pública",
+    "regulação normativa"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Contribuições não mostraram maturidade que justifique medida regulatória; aprova a nota técnica e arquiva o processo.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "relator, aprova",
+     "ts": "0:27:00",
+     "confianca": "alta",
+     "justificativa": "Adota a nota técnica como fundamentação; nova ação regulatória nos moldes da proposta inicial não é passível de prosseguimento; arquivamento."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:27:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:27:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:27:40",
+     "confianca": "media",
+     "justificativa": "Sugere alinhar a iniciativa com a Secretaria de Informação e Saúde Digital e a política nacional de informação e informática em saúde."
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:28:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:29:00",
+   "processo": "",
+   "interessado": "Prestadores de serviços contábeis e jurídicos (liquidações/regime especial)",
+   "assunto": "Reajuste de 79,2% (INPC, nov/2012 a set/2022) dos valores máximos de remuneração de serviços contábeis e jurídicos dos anexos 3 e 4 da IN 18/2022",
+   "tema": [
+    "regime especial",
+    "direção fiscal e liquidação",
+    "regulação normativa",
+    "reajuste de valores"
+   ],
+   "relator": "Jorge Aquino",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Valores sem reajuste desde 2012; reajuste de 79,2% pelo INPC; demais anexos mantidos.",
+   "votos": [
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "relator, aprova",
+     "ts": "0:29:10",
+     "confianca": "media",
+     "justificativa": "Valores não foram reajustados desde 2012; propõe 79,2% pelo INPC mantendo texto original e anexos 1 e 2."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:30:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:30:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:30:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:30:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:31:10",
+   "processo": "",
+   "interessado": "Autogestões (operadoras)",
+   "assunto": "Análise de resultado regulatório (ARR) da RN 137/2006 e alterações sobre autogestões; tomada de subsídios e inclusão de AIR na agenda regulatória 2023-2025",
+   "tema": [
+    "autogestões",
+    "análise de resultado regulatório",
+    "agenda regulatória",
+    "tomada de subsídios",
+    "regulação normativa"
+   ],
+   "relator": "Jorge Aquino",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a ARR e recomendações em duas etapas (tomada de subsídios e depois AIR); por sugestão do Presidente, inclui o tema como AIR na agenda 2023-2025.",
+   "votos": [
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "relator, aprova",
+     "ts": "0:48:00",
+     "confianca": "alta",
+     "justificativa": "Adota a nota técnica 908/2023; recomenda tomada de subsídios e posterior AIR."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:49:00",
+     "confianca": "media",
+     "justificativa": "Elogia a apresentação da equipe da DIOPE."
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:49:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:49:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator, com sugestão",
+     "ts": "0:50:10",
+     "confianca": "media",
+     "justificativa": "Sugere incluir o tema como AIR na agenda regulatória 2023-2025; todos concordam."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:53:16",
+   "processo": "",
+   "interessado": "Beneficiários com transtornos globais do desenvolvimento / TEA; operadoras",
+   "assunto": "Relatório de consolidação das contribuições da audiência pública nº 36 sobre cobertura para beneficiários com TGD/TEA; início de ARR",
+   "tema": [
+    "transtorno do espectro autista",
+    "cobertura assistencial",
+    "audiência pública",
+    "análise de resultado regulatório"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova o relatório e o despacho 27/2024; inicia análise de resultado regulatório.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "1:07:00",
+     "confianca": "alta",
+     "justificativa": "Acolhe o despacho 27/2024; início de ARR para maior segurança jurídica."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:07:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:07:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:07:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:08:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:07:17",
+   "processo": "33910.030331/2019-89",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Prorrogação do início da vigência da RN 593/2023 para 1º/9/2024; dispensa de AIR e de participação social",
+   "tema": [
+    "regulação normativa",
+    "prorrogação de vigência",
+    "dispensa de AIR"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorroga vigência para 1/9/2024 para esclarecer questão jurídica do art. 4 par. 3, atender pedidos do mercado e elaborar FAQ.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "1:07:20",
+     "confianca": "alta",
+     "justificativa": "Prorrogação sem alteração de mérito; dispensa de AIR (Decreto 10.411/2020) e de participação social."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:08:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:08:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:08:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:08:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:09:27",
+   "processo": "",
+   "interessado": "Operadoras (processos sancionadores, ressarcimento ao SUS, taxa de saúde suplementar, parcelamento)",
+   "assunto": "Bloco de 315 processos administrativos (210 sancionadores, 101 ressarcimento ao SUS, 1 taxa de saúde suplementar, 3 parcelamentos de ressarcimento)",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "processo administrativo sancionador"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Cada diretor aprova os processos sem impedimento.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova os sem impedimento",
+     "ts": "1:09:42",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova os sem impedimento",
+     "ts": "1:09:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova os sem impedimento",
+     "ts": "1:10:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova os sem impedimento",
+     "ts": "1:10:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova os sem impedimento",
+     "ts": "1:10:20",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "Ata da 601ª reunião (retirada para ajuste)"
+ ],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: voto atribuído a Paulo Rebello (Diretor-Presidente de 12/07/2021 a 21/12/2024, mandatos.json), confiança media.",
+  "Legenda cita Eliane/Aliane Medeiros e erra números (data falada 2022, nº 613); identificação por contexto.",
+  "Votos de seguidores têm ts aproximados.",
+  "Itens 0 e informe sem votação; bloco de processos sem lista individual (relator não identificado)."
+ ]
+}

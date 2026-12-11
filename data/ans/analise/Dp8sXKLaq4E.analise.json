@@ -1,0 +1,34 @@
+{
+  "meta": {"video_id": "Dp8sXKLaq4E", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "5ª Reunião Extraordinária", "data": "2024-06-04", "formato": "presencial/transmitida",
+    "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente; inferido)",
+    "diretores_presentes": ["Paulo Rebello", "Alexandre Fioranelli", "Eliane Medeiros", "Maurício Nunes", "Jorge Aquino"],
+    "ausentes": [],
+    "observacoes": ["Pauta com item único (DIPRO): índice máximo de reajuste anual dos planos individuais/familiares (IRPI) 2024-2025, 6,91%, aprovado por unanimidade.", "O presidente erra a data no encerramento (diz 3 de junho) e se corrige para 4 de junho."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:03:30",
+      "processo": "", "interessado": "DIPRO / GGRAS (Daniela Rodrigues apresentou); Ministério da Fazenda ouvido",
+      "assunto": "Cálculo do índice máximo de reajuste anual (IRPI) das contraprestações dos planos de saúde individuais ou familiares, maio/2024 a abril/2025: 6,91%, conforme Nota Técnica 6/2024 da GFAP",
+      "tema": ["reajuste de planos individuais", "planos de saúde", "regulação normativa (RN 441/2018)", "Ministério da Fazenda"],
+      "relator": "Alexandre Fioranelli",
+      "resultado": "aprovado",
+      "resumo_voto": "Relator acolhe integralmente a Nota Técnica 6/2024 e aprova o IRPI de 6,91% (VDA 10,16% menos FGE 1,01 p.p. e variação de faixa etária 1,49 p.p., 80%, mais IPCA expurgado 4,36%, 20%; 388 operadoras, 88% dos beneficiários). Ministério da Fazenda concordou. Demais diretores acompanham.",
+      "votos": [
+        {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova", "ts": "0:17:59", "justificativa": "Considera que a ANS deve autorizar reajustes após ouvir o Ministério da Fazenda, que concordou com o órgão técnico; acolhe a Nota Técnica 6/2024 e vota pelo índice de 6,91% para 01/05/2024 a 30/04/2025.", "confianca": "alta"},
+        {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:19:17", "justificativa": "Agradece a apresentação e, diante das considerações e da aprovação do Ministério da Fazenda, vota com o relator.", "confianca": "alta"},
+        {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:19:30", "justificativa": "Destaca a transparência da metodologia, dos dados e a previsibilidade ao setor; acompanha o relator.", "confianca": "media"},
+        {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:20:10", "justificativa": "Elogia a excelência técnica da DIPRO e acompanha o relator.", "confianca": "media"},
+        {"diretor": "Paulo Rebello", "voto": "acompanha o relator", "ts": "0:20:30", "justificativa": "Elogia a transparência da metodologia (dados no site permitem simular o percentual) e acompanha o relator; encerra a sessão.", "tom": "elogioso", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não é nomeado na legenda: atribuído a Paulo Rebello (Diretor-Presidente em 2024 conforme mandatos.json), que vota por último e encerra; confianca media.",
+    "Nome do relator aparece como «Alexandre fanel» na legenda; interpretado como Alexandre Fioranelli (DIPRO).",
+    "Número de processo não citado; ts de votos de seguidores aproximados."
+  ]
+}

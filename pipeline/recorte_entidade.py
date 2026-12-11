@@ -65,10 +65,10 @@ def dedup(lst):
     out = []
     for i in lst:
         d, k = chave_sessao(i)
-        di = datetime.date.fromisoformat(d)
+        di = datetime.date.fromisoformat((d + "-01-01")[:10] if len(d) < 10 else d)
         j = next((n for n, x in enumerate(out) if (chave_sessao(x) == (d, k)) or (re.match(r"\d", k) and chave_sessao(x)[1] == k
-                  and abs((datetime.date.fromisoformat(chave_sessao(x)[0]) - di).days) <= 2)
-                  or (abs((datetime.date.fromisoformat(chave_sessao(x)[0]) - di).days) <= 2 and _parecido(x, i))), None)
+                  and abs((datetime.date.fromisoformat((chave_sessao(x)[0] + "-01-01")[:10] if len(chave_sessao(x)[0]) < 10 else chave_sessao(x)[0]) - di).days) <= 2)
+                  or (abs((datetime.date.fromisoformat((chave_sessao(x)[0] + "-01-01")[:10] if len(chave_sessao(x)[0]) < 10 else chave_sessao(x)[0]) - di).days) <= 2 and _parecido(x, i))), None)
         if j is None: out.append(i)
         else: out[j] = i
     return out

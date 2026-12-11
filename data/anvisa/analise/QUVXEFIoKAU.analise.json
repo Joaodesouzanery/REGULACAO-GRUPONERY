@@ -1,0 +1,82 @@
+{
+ "meta": {
+  "video_id": "QUVXEFIoKAU",
+  "fonte": "legenda automática do YouTube; falantes inferidos; data do arquivo = upload (2024-05-06), reunião é a 2ª ROP de 2023",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "2ª Reunião Ordinária Pública 2023 (sessão reservada)",
+  "data": "2024-05-06",
+  "formato": "sessão reservada transmitida",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente, inferido)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Rômison Mota",
+   "Daniel Meirelles",
+   "Meiruze Freitas"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão reservada iniciada às 15:45 e encerrada às 16:14; um único item (3.4.11), com manifestação oral da recorrente.",
+   "Aprovado por unanimidade."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.4.11",
+   "ts": "0:00:00",
+   "processo": "25351.491722/2019-44",
+   "interessado": "Mirales Indústria Farmacêutica Ltda",
+   "assunto": "Recurso administrativo contra decisão da GGMED/2ª instância que indeferiu a bioisenção da concentração de 75 mg do medicamento similar Mitril (cloridrato de amitriptilina), com estudo de bioequivalência feito só com 25 mg",
+   "tema": [
+    "registro de medicamentos",
+    "recurso administrativo",
+    "bioequivalência / bioisenção",
+    "medicamento similar",
+    "RDC 37/2011",
+    "RDC 749/2022"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (conhecer e negar provimento ao recurso)",
+   "resumo_voto": "Voto 35/2023 DIRE4: conhece e nega provimento. O estudo de bioequivalência deveria ter sido feito com a maior dosagem (art. 5º, §5º, RDC 37/2011); não houve comprovação de risco ao voluntário que justificasse a menor dose nem dados de farmacocinética que respaldassem a bioisenção. A empresa poderá protocolar inclusão de nova concentração com bioisenção nos termos da RDC 749/2022.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, conhece e nega provimento ao recurso",
+     "ts": "0:06:21",
+     "justificativa": "área técnica (CETER) esclareceu que, com farmacocinética linear, o fator limitante é a maior dose, o pior caso; empresa não justificou uso de 25 mg para bioisenção de 75 mg",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator (pela aprovação)",
+     "ts": "0:28:15",
+     "justificativa": "",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:28:28",
+     "justificativa": "bioisenção deve ser buscada sempre que possível para evitar estudos em humanos, mas as características da amitriptilina não bastam para dispensar o estudo; o estudo feito tem valor para novo pedido e a GGMED pode discutir o novo protocolo com a empresa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria integralmente",
+     "ts": "0:29:30",
+     "justificativa": "presidente da sessão, não nomeado na legenda; atribuição inferida de mandatos.json",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Data da reunião não consta na legenda; usada a data de upload (2024-05-06), mas a 2ª ROP é de 2023.",
+  "Presidente não nomeado na legenda: atribuído a Antonio Barra Torres (Diretor-Presidente em 2023, conforme mandatos.json), confiança média.",
+  "Daniel Pereira na legenda foi lido como Daniel Meirelles (Daniel Meirelles Fernandes Pereira); ts de Daniel, Meiruze e do presidente aproximados.",
+  "Número do processo e dos expedientes com possíveis erros da legenda.",
+  "Nome da manifestante oral (Regina, gerente de assuntos regulatórios da Mirales) incerto."
+ ]
+}

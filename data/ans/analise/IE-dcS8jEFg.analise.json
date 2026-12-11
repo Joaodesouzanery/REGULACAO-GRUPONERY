@@ -1,0 +1,35 @@
+{
+  "meta": {"video_id": "IE-dcS8jEFg", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1ª Reunião Extraordinária", "data": "2023-03-31", "formato": "presencial/híbrida (público assiste de forma virtual)",
+    "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente; inferido por mandatos.json, não nomeado na legenda)",
+    "diretores_presentes": ["Alexandre Fioranelli", "Eliane Medeiros", "Paulo Rebello"],
+    "ausentes": [],
+    "observacoes": ["Pauta de item único: recomendações preliminares de atualização do Rol (UAT 72, 86 e 88), com consulta pública de 5 a 24/04/2023 e audiência pública em 20/04/2023.", "Dois outros diretores votaram acompanhando o relator, mas a legenda não os nomeia."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:09:55",
+      "processo": "", "interessado": "DIPRO / GGRAS (apresentação de Marli)",
+      "assunto": "Proposta de RN que altera a RN 465/2021 (Rol de Procedimentos e Eventos em Saúde) para regulamentar a cobertura da UAT 88 (mesilato de lenvatinibe, carcinoma diferenciado de tireoide); autorização de audiência pública em 20/04/2023 (UAT 72 foto-vaporização de próstata a laser e UAT 86 alargamento de uretra prostática com dispositivo implantável, ambas com recomendação preliminar desfavorável) e de consulta pública de 20 dias (5 a 24/04/2023); exclusão do prazo de sete dias do art. 22 §2º da RN 548/2022",
+      "tema": ["rol de procedimentos e eventos em saúde", "regulação normativa (RN, consulta pública)", "audiência pública", "incorporação de tecnologias", "planos de saúde"],
+      "relator": "Alexandre Fioranelli", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Acolhe a nota técnica; UAT 72 e 86 com recomendação preliminar desfavorável e UAT 88 favorável; vota pela proposta de RN para a UAT 88, pela audiência pública em 20/04/2023 (art. 27 da RN 55/2022) e pela consulta pública de 20 dias (5 a 24/04/2023), com exclusão do prazo de sete dias.",
+      "votos": [
+        {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova", "ts": "0:13:13", "justificativa": "elogia a transparência e o tempo de avaliação do Rol da ANS; acolhe integralmente a nota técnica", "confianca": "alta"},
+        {"diretor": "Eliane Medeiros", "voto": "acompanha o relator integralmente", "ts": "0:15:09", "justificativa": "parabeniza a apresentação e o relator", "confianca": "alta"},
+        {"diretor": "não identificado", "voto": "acompanha o relator", "ts": "0:15:50", "justificativa": "agradece a apresentação", "confianca": "media"},
+        {"diretor": "não identificado", "voto": "acompanha o relator integralmente", "ts": "0:16:04", "justificativa": "parabeniza a apresentação", "confianca": "media"},
+        {"diretor": "Paulo Rebello", "voto": "acompanha (presidente; voto não verbalizado)", "ts": "0:16:15", "justificativa": "conclui a pauta sem divergência", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: nome do relator aparece como «Alexandre» e variantes; UAT/ATER lidos como ARCT/ater.",
+    "Dois diretores que votam após Eliane Medeiros não são nomeados (um é tratado por «Dr Fernandes» na legenda); candidatos pelo mandatos.json: Maurício Nunes e Jorge Aquino, sem confirmação; marcados como não identificado.",
+    "Presidente da sessão inferido como Paulo Rebello (Diretor-Presidente em 2023); não há voto verbalizado dele, registrado com confiança baixa.",
+    "Número do processo não citado na fala.",
+    "ts no .md começam em 0:09:21 (legenda); ts de seguidores aproximados."
+  ]
+}

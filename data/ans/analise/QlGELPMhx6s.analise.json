@@ -1,0 +1,460 @@
+{
+ "meta": {
+  "video_id": "QlGELPMhx6s",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados para quem acompanha",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "591",
+  "data": "2023-07-03",
+  "formato": "não informado",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Eliane Medeiros",
+   "Maurício Nunes",
+   "Alexandre Fioranelli",
+   "Jorge Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Ata da pauta: atas, informe, itens de DIPROS/DIOPE/DIFIS, extrapautas da DIPRO e bloco de processos."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:05:58",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação das minutas das atas de reuniões extraordinárias e ordinárias (16/05, 22/05, 26/05 e 12/06/2023)",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atas aprovadas pelos diretores presentes.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "atas aprovadas",
+     "ts": "0:06:30",
+     "justificativa": "Dá por aprovadas as atas.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "atas aprovadas",
+     "ts": "0:06:50",
+     "justificativa": "Aprova as atas.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "atas aprovadas",
+     "ts": "0:07:05",
+     "justificativa": "Aprova as atas.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "atas aprovadas",
+     "ts": "0:07:20",
+     "justificativa": "Presidente conduz e dá por aprovadas.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:07:41",
+   "processo": "",
+   "interessado": "DIPRO",
+   "assunto": "Informe da DIPRO sobre atualização do Mapa Assistencial da Saúde Suplementar, ano-base 2022",
+   "tema": [
+    "informe",
+    "mapa assistencial",
+    "dados assistenciais",
+    "planos de saúde"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "sem deliberação (informe)",
+   "resumo_voto": "Apresentação pela equipe técnica do painel dinâmico com dados do CIP/TISS de 2022 (inclui seção sobre covid-19); sem votação.",
+   "votos": []
+  },
+  {
+   "id": "3",
+   "ts": "0:13:07",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Processo retirado de pauta pelo presidente para diligência",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "outro (retirado de pauta)",
+   "resumo_voto": "Presidente pede retirada do processo para diligência com o diretor Alexandre e promete retorná-lo à mesa em breve. Processo exato não identificado na legenda.",
+   "votos": []
+  },
+  {
+   "id": "4",
+   "ts": "0:13:37",
+   "processo": "33910.0182/23-50",
+   "interessado": "DIOPE",
+   "assunto": "Proposta de resolução regimental que altera a Resolução 21/2022, sobre estrutura organizacional (processo 33910.0182/23-50)",
+   "tema": [
+    "regulação normativa",
+    "resolução regimental",
+    "institucional"
+   ],
+   "relator": "Jorge Aquino",
+   "resultado": "aprovado",
+   "resumo_voto": "Relator traz proposta já apreciada pela totalidade da diretoria; aprovada.",
+   "votos": [
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "relator, aprova",
+     "ts": "0:13:50",
+     "justificativa": "Traz a proposta para aprovação; processo já apreciado em sua totalidade.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova",
+     "ts": "0:14:10",
+     "justificativa": "Aprova.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova",
+     "ts": "0:14:15",
+     "justificativa": "Aprova.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova",
+     "ts": "0:14:20",
+     "justificativa": "Aprova.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:14:25",
+     "justificativa": "Presidente agradece e prossegue.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:14:50",
+   "processo": "",
+   "interessado": "DIFIS",
+   "assunto": "Item da DIFIS: pedido de vista pelo diretor Jorge Aquino",
+   "tema": [
+    "pedido de vista"
+   ],
+   "relator": "não identificado",
+   "resultado": "outro (pedido de vista)",
+   "resumo_voto": "Jorge Aquino pede vista; processo e relator não identificados na legenda.",
+   "votos": [
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "pede vista",
+     "ts": "0:14:57",
+     "justificativa": "Faz intervenção para pedir vista do processo.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:15:10",
+   "processo": "",
+   "interessado": "DIPRO (Ana Cristina, apresentação)",
+   "assunto": "Extra pauta (DIPRO): nota técnica de recomendação preliminar desfavorável à incorporação ao Rol de dois medicamentos (lanadelumabe para angioedema hereditário; talazoparibe para câncer de mama BRCA), ATS 87 e 97; AIR, consulta pública e audiência pública",
+   "tema": [
+    "Rol de procedimentos",
+    "incorporação de tecnologia",
+    "regulação normativa",
+    "consulta pública",
+    "audiência pública",
+    "AIR",
+    "medicamentos"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Recomendação preliminar desfavorável por incerteza de evidência e de impacto orçamentário (talazoparibe: razão de custo-efetividade incremental estimada em 620 mil/QALY e impacto de 42 milhões/ano); consulta pública 7 a 26/07/2023 e audiência pública 27/07/2023.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:23:51",
+     "justificativa": "Acolhe a nota técnica de recomendação preliminar desfavorável; aprova AIR, audiência pública em 27/07/2023 e consulta pública de 7 a 26/07/2023.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:24:01",
+     "justificativa": "Agradece a apresentação da equipe e acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:24:09",
+     "justificativa": "Acompanha o voto do relator, na forma apresentada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:24:23",
+     "justificativa": "Acompanha na integralidade o voto do relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:24:28",
+     "justificativa": "Voto do presidente inferido (não declarado na legenda); sessão segue para o próximo item.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:24:34",
+   "processo": "",
+   "interessado": "DIPRO",
+   "assunto": "Extra pauta (DIPRO): recomendação final sobre fotovaporização de próstata a laser (ATS 72, favorável) e UroLift (ATS 86, desfavorável); RN que atualiza o Rol",
+   "tema": [
+    "Rol de procedimentos",
+    "incorporação de tecnologia",
+    "hiperplasia prostática",
+    "regulação normativa"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Muda para favorável a fotovaporização de próstata (não inferioridade à RTU) e mantém desfavorável o alargamento da uretra prostática com dispositivo implantável (evidência baixa, incertezas econômicas).",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:32:05",
+     "justificativa": "Acolhe a nota técnica 24 e aprova relatório de consolidação da CP 108/2023 e RN que atualiza o Rol.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:33:16",
+     "justificativa": "Agradece a apresentação da equipe e acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:33:22",
+     "justificativa": "Acompanha o voto do relator, na forma apresentada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:33:30",
+     "justificativa": "Acompanha na integralidade o voto do relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:33:35",
+     "justificativa": "Voto do presidente inferido (não declarado na legenda); sessão segue para o próximo item.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:33:41",
+   "processo": "",
+   "interessado": "DIPRO",
+   "assunto": "Extra pauta (DIPRO): recomendação final para cabozantinibe (ATS 92, favorável) e ponatinibe (ATS 93, desfavorável)",
+   "tema": [
+    "Rol de procedimentos",
+    "incorporação de tecnologia",
+    "oncologia",
+    "regulação normativa"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Cabozantinibe para carcinoma diferenciado de tireoide em segunda linha incorporado; ponatinibe para leucemia mieloide crônica não incorporado (CP 109/2023 e AP 32/2023). Áudio da apresentação com falhas.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:39:00",
+     "justificativa": "Acolhe a nota técnica 25 e aprova RN que atualiza o Rol.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:40:39",
+     "justificativa": "Agradece a apresentação da equipe e acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:40:48",
+     "justificativa": "Acompanha o voto do relator, na forma apresentada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:41:05",
+     "justificativa": "Acompanha na integralidade o voto do relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:41:10",
+     "justificativa": "Voto do presidente inferido (não declarado na legenda); sessão segue para o próximo item.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:41:24",
+   "processo": "",
+   "interessado": "DIPRO",
+   "assunto": "Extra pauta (DIPRO): análise de tecnologias recomendadas pela Conitec (23/02 a 05/06/2023) para incorporação automática ao Rol (art. 10 §10 Lei 9.656/98)",
+   "tema": [
+    "Rol de procedimentos",
+    "incorporação de tecnologia",
+    "Conitec",
+    "regulação normativa",
+    "dispensa de AIR"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Incorpora carboximaltose férrica, alfagalsidase (doença de Fabry) e MRPA de 5 dias (com diretriz de utilização); não incorpora os demais por já terem cobertura ou serem medicamentos orais domiciliares; dispensa AIR e participação social.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:52:55",
+     "justificativa": "Acolhe a nota técnica 18/2023, aprova dispensa de AIR e RN que atualiza os Anexos I e II da RN 465/2021.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:55:31",
+     "justificativa": "Agradece a apresentação da equipe e acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:55:40",
+     "justificativa": "Acompanha o voto do relator, na forma apresentada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:55:53",
+     "justificativa": "Acompanha na integralidade o voto do relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:55:58",
+     "justificativa": "Voto do presidente inferido (não declarado na legenda); sessão segue para o próximo item.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:56:04",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Bloco de 127 processos administrativos (86 sancionadores, 32 de ressarcimento ao SUS, 1 de doença e lesão preexistente, 5 de taxa de saúde suplementar e 3 de parcelamento de ressarcimento)",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "processo administrativo sancionador",
+    "recursos"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado (bloco, sem impedimentos declarados)",
+   "resumo_voto": "Diretores aprovam todos os processos com decisão de primeira instância ou relatados em segunda, sem impedimento.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova o bloco",
+     "ts": "0:56:15",
+     "justificativa": "Aprova os processos sem impedimento.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova o bloco",
+     "ts": "0:56:25",
+     "justificativa": "Aprova os processos sem impedimento.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova o bloco",
+     "ts": "0:56:35",
+     "justificativa": "Aprova os processos sem impedimento.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova o bloco",
+     "ts": "0:56:45",
+     "justificativa": "Aprova os processos sem impedimento.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova o bloco",
+     "ts": "0:57:00",
+     "justificativa": "Conduz e encerra a pauta.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "Processo retirado pelo presidente para diligência (item 3)",
+   "relator": "Paulo Rebello",
+   "motivo": "diligência com o diretor Alexandre",
+   "ts": "0:13:07"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com erros de nomes e números; a atribuição de votos de acompanhamento a Eliane Medeiros, Maurício Nunes e Jorge Aquino segue a ordem de chamada e é incerta (confiança baixa/média).",
+  "Presidente não nomeado na legenda; inferido como Paulo Rebello (Diretor-Presidente em 03/07/2023 segundo mandatos.json), com confiança média; seu voto não é declarado explicitamente.",
+  "O primeiro falante é rotulado como Jorge Aquino na legenda, mas é provavelmente o presidente.",
+  "Item 5: processo, relator e conteúdo não identificáveis (DIFIS, vista por Jorge Aquino); item 3: processo retirado não identificado.",
+  "Itens 6 a 9: números de ATS e valores podem estar errados; eventual voto de Alexandre Fioranelli em itens alheios não registrado.",
+  "Bloco de 127 processos não detalhado individualmente."
+ ]
+}

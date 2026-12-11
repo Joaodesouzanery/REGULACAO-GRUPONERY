@@ -1,0 +1,445 @@
+{
+ "meta": {
+  "video_id": "HcR8J_TiZWY",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de quem só acompanha o relator são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "929",
+  "data": "2024-02-08",
+  "formato": "presencial/híbrida (Conselho Diretor)",
+  "presidente_da_sessao": "Carlos Baigorri (Presidente)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Vicente Aquino",
+   "Artur Coimbra",
+   "Alexandre Freire",
+   "Raphael Garcia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária 929, de 8/2/2024; encerrada por volta de 4h24 de vídeo. Raphael Garcia é conselheiro substituto, no primeiro dia de substituição.",
+   "Pauta de 71 itens: 5 grupos aprovados em bloco; destaques 6, 7, 25, 26, 71 e pedidos de vista 1 e 2.",
+   "Item 71 (Surf Telecom x Plintron) foi julgado primeiro, com sustentações orais de 15 minutos por parte, e decidido por 3 x 2.",
+   "Houve suspensão de cerca de 10 minutos após o item 71 (retorno às 17h45).",
+   "Próxima reunião ordinária: 7/3/2024."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta",
+   "ts": "0:15:24",
+   "processo": "",
+   "interessado": "Anatel (Presidência; Conselheiro Alexandre Freire)",
+   "assunto": "Extrapauta: ofício do Conselho Consultivo sobre a renúncia da Winity (item 29); concurso público; adesão à iniciativa Brasil sem misoginia; designação na ATC/CEAD; missão Cyber e governança de IA",
+   "tema": [
+    "institucional",
+    "extrapauta"
+   ],
+   "relator": "Baigorri",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Baigorri informa ofício do presidente do Conselho Consultivo (Leonardo Bortoleto) pedindo atenção a alternativas para minimizar prejuízos da extinção da outorga da Winity, e as inscrições do 6º concurso (50 vagas). Freire registra homenagem ao ex-Ouvidor Luciano Godói, proposta de adesão ao Brasil sem misoginia (Baigorri diz que levará a deliberação), designação de servidor para a ATC/secretaria do CEAD e missão sobre segurança cibernética e IA.",
+   "votos": []
+  },
+  {
+   "id": "ata-928",
+   "ts": "0:27:00",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Aprovação da ata da 928ª reunião ordinária (12/12/2023)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Presidente pergunta se há comentários; sem manifestação, ata aprovada.",
+   "votos": []
+  },
+  {
+   "id": "bloco",
+   "ts": "0:28:00",
+   "processo": "",
+   "interessado": "várias",
+   "assunto": "Itens 1 a 5, 8 a 24, 27 a 33 (pauta de Vicente Aquino), 34 a 53 (Artur Coimbra) e 54 a 70 (Alexandre Freire), aprovados em bloco",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (anunciado pelo Presidente como aprovado por unanimidade; sem leitura nem votos individuais)",
+   "resumo_voto": "Destaques: itens 6, 7, 25, 26 (e pedidos de vista) e 71 retirados do bloco e apreciados à parte.",
+   "votos": []
+  },
+  {
+   "id": "29",
+   "ts": "0:28:28",
+   "processo": "",
+   "interessado": "Winity (Winity II Telecom)",
+   "assunto": "Homologação da renúncia das autorizações da Winity (faixa de 700 MHz do leilão do 5G; compromissos de cobertura de 625 localidades e 2.349 trechos de rodovias)",
+   "tema": [
+    "telecom_outorga",
+    "leilão 5G",
+    "renúncia de autorização"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada (anunciado pelo Presidente como aprovado por unanimidade; sem leitura nem votos individuais)",
+   "resumo_voto": "Em manifestação após a aprovação, Vicente Aquino diz que a Anatel reafirma a segurança jurídica, propõe nova licitação da faixa de 700 MHz se necessário e considera viável oferecê-la em caráter secundário priorizando prestadoras de pequeno porte.",
+   "votos": []
+  },
+  {
+   "id": "49",
+   "ts": "0:35:00",
+   "processo": "",
+   "interessado": "GAPE/EACE (conectividade nas escolas)",
+   "assunto": "Projetos de conectividade nas escolas, fases 2 e 3 (cerca de R$ 654 milhões para 5.320 escolas em 2 anos)",
+   "tema": [
+    "conectividade escolar",
+    "políticas públicas"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "aprovado sem divergência registrada (anunciado pelo Presidente como aprovado por unanimidade; sem leitura nem votos individuais)",
+   "resumo_voto": "Coimbra destaca o impacto do projeto e Vicente Aquino (presidente do GAPE) elogia a condução.",
+   "votos": []
+  },
+  {
+   "id": "55-69-70",
+   "ts": "0:38:00",
+   "processo": "",
+   "interessado": "Anatel",
+   "assunto": "Item 55 (sandbox regulatório piloto de repetidores e reforçadores de sinal por municípios); item 69 (PAF: súmulas sobre prescrição intercorrente no FUST e multa de ofício); item 70 (atualização da agenda regulatória 2023-2024: segurança cibernética, governança de IA, Rasa)",
+   "tema": [
+    "regulação normativa",
+    "sandbox",
+    "agenda regulatória",
+    "FUST",
+    "inteligência artificial"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado sem divergência registrada (anunciado pelo Presidente como aprovado por unanimidade; sem leitura nem votos individuais)",
+   "resumo_voto": "Freire comenta os três itens aprovados em bloco; no 55 informa ter rejeitado pedidos de última hora para mudar o espectro do sandbox.",
+   "votos": []
+  },
+  {
+   "id": "71",
+   "ts": "0:55:40",
+   "processo": "53500.004062/2023",
+   "interessado": "Surf Telecom S.A. e Plintron do Brasil Participações e Investimentos Ltda.",
+   "assunto": "Pedido de reconsideração contra o Acórdão 327/2023 que indeferiu a anuência prévia para transferência do controle da Surf Telecom para a Plintron do Brasil (sustentações orais de Plintron e Surf)",
+   "tema": [
+    "telecom_outorga",
+    "anuência prévia",
+    "transferência de controle",
+    "recurso administrativo",
+    "SMP/SCM"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado por maioria (vencidos: Artur Coimbra e Raphael Garcia): pedido de reconsideração indeferido, mantida a negativa de anuência; versões públicas dos documentos determinadas",
+   "resumo_voto": "Relator Freire: admite o pedido, afasta as preliminares (contraditório, desconsideração de personalidade, sigilo), entende que a anuência não é ato puramente vinculado, que a negativa se baseou na tomada hostil de controle e no histórico de conflito (desligamento da plataforma em jul/2020) e não em sanção, e que condicionantes não resolvem; determina versões públicas. Coimbra diverge: concede a anuência com condicionante de não haver piora significativa dos serviços por 3 anos, sob pena de revogação. Aquino acompanha o relator (desligamento em plena pandemia). Garcia adere à divergência. Baigorri desempata acompanhando o relator.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, indefere o pedido de reconsideração",
+     "ts": "1:19:21",
+     "justificativa": "Anuência prévia comporta discricionariedade técnica; tomada hostil de controle e conflito permanente colocam em risco o serviço (art. 19 do RGO); decisão não é sanção; condicionantes inadequadas; determina versões públicas dos documentos.",
+     "tom": "alta",
+     "confianca": "técnico, longo"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "diverge; concede a anuência com condicionante",
+     "ts": "2:08:20",
+     "justificativa": "Anatel não deve se imiscuir em contrato privado entre Surf e terceiro (art. 94 LGT, art. 61 do regulamento do STFC); culpa pelo conflito é de ambas as partes; risco futuro pode ser elidido com condicionante: sem piora significativa, sistemática e duradoura dos serviços por 3 anos, sob pena de revogação e desfazimento.",
+     "tom": "alta",
+     "confianca": null
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "2:20:59",
+     "justificativa": "Plintron desligou a plataforma em julho de 2020, em plena pandemia, para coagir pagamento; risco concreto à prestação do serviço; condicionantes insuficientes diante de tomada hostil de controle. Elogia o voto do relator.",
+     "tom": "alta",
+     "confianca": "enfático"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "diverge; acompanha Artur Coimbra",
+     "ts": "2:41:56",
+     "justificativa": "Concorda com a área técnica e a Procuradoria: requisitos preenchidos; condicionantes do voto de Coimbra afastam as preocupações.",
+     "tom": "alta",
+     "confianca": null
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (desempate)",
+     "ts": "2:43:35",
+     "justificativa": "Desempata acompanhando integralmente o voto do relator; indefere o pedido de reconsideração.",
+     "tom": "alta",
+     "confianca": null
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "2:57:02",
+   "processo": "53500.045607/2022",
+   "interessado": "Anatel (SOR)",
+   "assunto": "Proposta de atualização do PDFF (plano de atribuição, destinação e distribuição de faixas de radiofrequências) e do Regulamento de Condições de Uso de Radiofrequências: consulta pública de 45 dias",
+   "tema": [
+    "telecom_outorga",
+    "espectro",
+    "consulta pública",
+    "regulação normativa",
+    "CMR-23"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Submissão a consulta pública (45 dias) das minutas de resolução do PDFF e do regulamento de condições de uso; reflete a CMR-2023 (76 faixas/subfaixas com atribuição alterada na Região 2; 23 notas novas; 62 notas modificadas), consolida regulamentos conforme o Decreto 10.139/2019.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, submete à consulta pública",
+     "ts": "3:00:00",
+     "justificativa": "Atualização do PDFF e do regulamento de condições de uso a partir da CMR-23; consolidação de normas; passou por AIR e Procuradoria.",
+     "tom": "media",
+     "confianca": null
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o relator",
+     "ts": "3:07:57",
+     "justificativa": "Cumprimenta a área técnica e o gabinete e adere integralmente.",
+     "tom": "alta",
+     "confianca": null
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator",
+     "ts": "3:08:28",
+     "justificativa": "Proposta conforme o Decreto 10.139/2019; consolidação de cinco regulamentos.",
+     "tom": "alta",
+     "confianca": null
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator",
+     "ts": "3:10:18",
+     "justificativa": "Elogia a análise e a importância do espectro como bem escasso.",
+     "tom": "alta",
+     "confianca": null
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "3:11:30",
+     "justificativa": "Elogia a equipe e destaca a contribuição de Garcia na UIT; promulga a aprovação.",
+     "tom": "media",
+     "confianca": null
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "3:12:08",
+   "processo": "53500.079829/2021",
+   "interessado": "Anatel (SPR)",
+   "assunto": "Revisão do Plano Estrutural de Redes de Telecomunicações (PERT 2024-2029): submissão a consulta pública por 60 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "planejamento",
+    "conectividade significativa",
+    "infraestrutura"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Primeira revisão quinquenal do PERT, alinhada à conectividade significativa e ao plano estratégico 2023-2027; 11 macroprojetos da área técnica em três eixos mais um novo eixo com 8 macroprojetos propostos pelo relator (escolas, telessaúde, rural, turismo, Embrapa, redes comunitárias, infraestrutura subterrânea, indicadores). Consulta pública de 60 dias; SPR deve considerar estudos sobre data centers/nuvem e cabos submarinos.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, submete à consulta pública por 60 dias",
+     "ts": "3:30:00",
+     "justificativa": "Proposta com novo eixo de macroprojetos e diálogo com ministérios.",
+     "tom": "media",
+     "confianca": null
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o relator",
+     "ts": "3:34:07",
+     "justificativa": "Cumprimenta o relator e a equipe.",
+     "tom": "alta",
+     "confianca": null
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator",
+     "ts": "3:34:14",
+     "justificativa": "Elogia o diálogo institucional com os ministérios; havia pensado em pedir vista em dezembro, mas as preocupações foram atendidas.",
+     "tom": "alta",
+     "confianca": null
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator",
+     "ts": "3:36:55",
+     "justificativa": "O PERT apoia as metas do plano estratégico e o comitê de infraestrutura contribuirá.",
+     "tom": "alta",
+     "confianca": null
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "3:38:00",
+     "justificativa": "Destaca o trabalho de Vicente Aquino com ministérios e homenageia Aníbal Diniz, primeiro relator do PERT.",
+     "tom": "alta",
+     "confianca": null
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "ts": "3:39:05",
+   "processo": "53500.000261/2016",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso contra o Despacho Decisório 9/2023 (ônus contratual do SMP, biênio 2015-2016)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "ônus contratual SMP",
+    "espectro"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Artur Coimbra)",
+   "resumo_voto": "Relator: prazo prescricional de 10 anos (art. 205 CC), toda receita ligada ao SMP compõe a base, não se incluem faixas de áreas parciais; voto por conhecer e negar provimento (indefere também petições extemporâneas). Coimbra pede vista dos três processos.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "3:50:00",
+     "justificativa": "Afasta prescrição, retroatividade da Súmula 13/2012 e fatiamento por subárea; receitas de interconexão, venda de mercadorias, multas e SVA compõem a base.",
+     "tom": "media",
+     "confianca": null
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "pede vista",
+     "ts": "4:00:56",
+     "justificativa": "Quer se aprofundar nos três processos.",
+     "tom": "alta",
+     "confianca": null
+    }
+   ]
+  },
+  {
+   "id": "26",
+   "ts": "3:39:05",
+   "processo": "53500.000263/2016",
+   "interessado": "TIM S.A.",
+   "assunto": "Recurso contra o Despacho Decisório 19/2023 (ônus contratual do SMP)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "ônus contratual SMP",
+    "espectro"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Artur Coimbra)",
+   "resumo_voto": "Relator: Súmula 13/2012 apenas consolida a interpretação; base de cálculo correta, excluídos só impostos e contribuições; conhece e nega provimento.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "3:55:00",
+     "justificativa": "Súmula 13/2012 respeita a legalidade; receitas de interconexão, cessão de meios, MVNO e multas compõem a base.",
+     "tom": "media",
+     "confianca": null
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "pede vista",
+     "ts": "4:00:56",
+     "justificativa": "Pedido conjunto de vista dos três processos.",
+     "tom": "alta",
+     "confianca": null
+    }
+   ]
+  },
+  {
+   "id": "vista-2",
+   "ts": "3:39:05",
+   "processo": "53500.015707/2016",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso contra o Despacho Decisório 114/2021 (ônus contratual do SMP); voto-vista de Vicente Aquino sobre a proposta do ex-Conselheiro Moisés Moreira (provimento parcial)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "ônus contratual SMP",
+    "espectro"
+   ],
+   "relator": "Moisés Moreira (relator originário); voto-vista de Vicente Aquino",
+   "resultado": "pedido de vista (Artur Coimbra)",
+   "resumo_voto": "Vicente Aquino (vistor) não acompanha a proposta de provimento parcial de Moreira: fatiamento por subáreas é inviável com áreas sobrepostas, conflita com precedentes (Ac. 707/2018), risco prescricional e complexidade; vota por conhecer e negar provimento. Coimbra pede vista.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: conhece e nega provimento (diverge do relator originário)",
+     "ts": "3:59:19",
+     "justificativa": "Proposta de Moreira conflita com precedentes e a Procuradoria, geraria recálculos e risco prescricional.",
+     "tom": "alta",
+     "confianca": null
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "pede vista",
+     "ts": "4:00:56",
+     "justificativa": "Pedido conjunto de vista dos três processos.",
+     "tom": "alta",
+     "confianca": null
+    }
+   ]
+  },
+  {
+   "id": "vista-1",
+   "ts": "4:01:10",
+   "processo": "53500.012166/2019",
+   "interessado": "Anatel (SPR/SCO)",
+   "assunto": "Revisão do Regulamento de Celebração e Acompanhamento de Termos de Compromisso de Ajustamento de Conduta (RTAC); voto-vista de Vicente Aquino sobre a análise 63/2022 de Artur Coimbra",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC",
+    "regulação normativa",
+    "agenda regulatória"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "pedido de vista (Alexandre Freire)",
+   "resumo_voto": "Vicente Aquino (vistor) concorda em estudar estímulo à obrigação de fazer, mas propõe manter o escopo amplo de processos aptos a TAC, aferir a irregularidade na admissibilidade, permitir novo TAC após descumprimento com 30% do valor de referência mais 10% cumulativos, revogar o inciso VI do art. 6, prever participação do Conselho Diretor nas negociações, ajustar arts. 19 e 20 e revogar arts. 38 e 39. Freire pede nova vista, prometendo devolver na reunião seguinte.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: aprova a revisão do RTAC com ajustes próprios e acompanha a linha B do relator",
+     "ts": "4:03:49",
+     "justificativa": "Diverge pontualmente do relator (escopo dos processos, momento do ajuste, novo TAC, participação do Conselho).",
+     "tom": "alta",
+     "confianca": null
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "pede vista",
+     "ts": "4:23:27",
+     "justificativa": "Não teve tempo de estudar; promete devolver na reunião subsequente e analisar a LINDB e a consensualidade.",
+     "tom": "alta",
+     "confianca": null
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processo e valores podem estar errados (ex.: Winity aparece como wiit/uninit/winit; Plintron como plinton).",
+  "Presidente identificado pelo nome na fala dos conselheiros (Carlos Baigorri); voto dele nos itens de seguimento tem ts aproximado.",
+  "Os numeros de processo dos itens 71, 6, 7, 25, 26, vista-2 e vista-1 foram lidos da legenda e podem conter erros.",
+  "Itens em bloco (1-5, 8-24, 27-70) não têm votos individuais; só os itens 29, 49, 55, 69 e 70 foram comentados após a aprovação.",
+  "Ts dos votos de Vicente Aquino como relator nos itens 6, 7, 25 e 26 são estimados dentro da apresentação.",
+  "Aníbal Diniz foi apenas citado (ex-relator do PERT), sem participar; Moisés Moreira é ex-conselheiro citado como relator originário do vista-2.",
+  "Numeração do item 55 como sandbox e item 70 como agenda regulatória segue a fala de Freire."
+ ]
+}

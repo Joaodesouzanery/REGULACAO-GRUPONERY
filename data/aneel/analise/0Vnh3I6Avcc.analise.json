@@ -1,0 +1,734 @@
+{
+ "meta": {
+  "video_id": "0Vnh3I6Avcc",
+  "fonte": "legenda automática do YouTube; falantes inferidos (rótulos {..} citam nomes mencionados, não necessariamente quem fala); ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "24",
+  "data": "2026-12-01",
+  "formato": "presencial, transmitida no YouTube",
+  "presidente_da_sessao": "Agnes da Costa (abertura; presidência dos itens posteriores não identificada com segurança)",
+  "diretores_presentes": [
+   "Agnes da Costa",
+   "Gentil Nogueira",
+   "Willamy Frota",
+   "Ludimila Lima"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "24ª Reunião Pública Ordinária de 2026; quórum de quatro diretores na abertura; sessão de cerca de 8h20 de vídeo, com intervalo de almoço (lacuna na legenda entre 4:25 e 6:17).",
+   "Pauta de 51 itens; itens 14 a 51 em bloco, destacados 16, 19, 21, 22 e 39; retirados de pauta os itens 36 e 37; sustentações orais nos itens 2, 3, 4, 6, 11, 12, 13, 16, 19, 21, 22 e 39. Ordem: 4, 1, 3, 6, 7, 2, 9, 5, 8, 11, 12, 13, 10, 16, 19, 21, 22, 39.",
+   "Agnes da Costa deixou voto escrito nos itens 2, 9, 5 e 8 (ausente da mesa nesse trecho); Willamy Frota deixou voto escrito nos itens 11, 12, 21 e 22 (na tarde, três diretores presentes).",
+   "Itens 10, 13, 19 e 39 retirados de pauta (registrado na sessão, sem detalhe do assunto); item 4 (tarifa hora certa) retirado pela relatora Ludimila Lima, com nova reunião pública em 8/12/2026."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco",
+   "ts": "0:40:54",
+   "processo": "",
+   "interessado": "diversos (itens 14 a 51 da pauta, exceto os destacados)",
+   "assunto": "Itens do bloco (pauta 14 a 51, menos os destacados 16, 19, 21, 22 e 39 e os retirados 36 e 37); votos e atos disponibilizados previamente",
+   "tema": [
+    "itens de bloco"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Os quatro diretores aprovaram os demais itens do bloco; a presidência declarou aprovação por unanimidade. Conteúdo dos itens de bloco não detalhado na sessão.",
+   "votos": [
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "aprova os demais itens do bloco",
+     "ts": "0:41:07",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "aprova os demais itens do bloco",
+     "ts": "0:41:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "aprova os demais itens do bloco",
+     "ts": "0:41:12",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "aprova os demais itens do bloco",
+     "ts": "0:41:15",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:41:26",
+   "processo": "",
+   "interessado": "Tarifas de distribuição, grupo B (baixa tensão); sustentações de ABSOLAR, Abradee, INEL, Energisa, Equatorial Maranhão e RED",
+   "assunto": "Resultado da Consulta Pública 46/2025: modernização das tarifas de distribuição, ciclo 1, tarifa horária para baixa tensão (grupo B), a chamada «tarifa hora certa»",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras)",
+    "geração distribuída (MMGD)",
+    "regulação normativa (consulta pública)",
+    "Lei 14.300",
+    "tarifa horária / tarifa branca"
+   ],
+   "relator": "Ludimila Lima",
+   "resultado": "retirado de pauta pela relatora (outro)",
+   "resumo_voto": "Após sustentações orais e fala da Procuradoria (Eduardo Ramalho: competência tarifária incontroversa, Lei 14.300 não garante permanência na tarifa convencional nem retorno financeiro, sem direito adquirido a regime), a relatora destacou o rito (CP de 90 dias, 862 contribuições de 85 participantes, 3 workshops, reuniões com ONS e EPE) e, para tratar pontos trazidos nas sustentações e havendo nova reunião pública em 8 de dezembro, retirou o processo de pauta.",
+   "votos": [
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "relatora, retira o processo de pauta",
+     "ts": "1:39:49",
+     "justificativa": "privilegiar diálogo e transparência; tratar pontos novos das sustentações orais ao longo da semana",
+     "confianca": "alta"
+    }
+   ],
+   "sustentacao_oral": [
+    "Bárbara Rubim (ABSOLAR): apoia mérito, pede opt-out permanente para GD1 até 2045, isonomia e marco no pedido de orçamento de conexão",
+    "Ricardo Brandão (Abradee): pede deslocar prazos 12 meses, implantação faseada e manter 600 kWh/mês na terceira etapa",
+    "Álvaro José (INEL): pede excluir aplicação compulsória a unidades protegidas pela Lei 14.300",
+    "Amanda La Serra (Energisa): prazo abril/2029, manter público original, não enquadrar compulsoriamente MMGD",
+    "Dayane Ross Graçano (Equatorial Maranhão): elevar corte da 1ª etapa para 5.000 kWh/mês, excluir tarifa plana",
+    "RED (Pedro Henrique Dante, Rosiane de Albuquerque Santos, Manuel Negrizolli): adesão voluntária para GD0/GD1, simulação das unidades por energia injetada"
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "1:44:30",
+   "processo": "48500.009742/2025-70",
+   "interessado": "Equatorial Piauí Distribuidora de Energia S.A.",
+   "assunto": "Reajuste tarifário anual 2026 da Equatorial Piauí, a vigorar a partir de 2/12/2026 (efeito médio 6,70%: alta tensão 8,5%, baixa tensão 6,29%)",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras)",
+    "reajuste tarifário anual",
+    "CCEE (subsídios)"
+   ],
+   "relator": "Ludimila Lima",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Relatora dispensou a leitura do voto; homologa o reajuste com efeito médio de 6,70%, fixa TUSD e TE, estabelece receita das DIT de uso exclusivo e o valor mensal a ser repassado pela CCEE para custear subsídios. Distribuidora atende cerca de 1,6 milhão de unidades consumidoras. Procuradoria sem manifestação.",
+   "votos": [
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "relatora, aprova (resolução homologatória)",
+     "ts": "1:46:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha a relatora",
+     "ts": "1:48:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha a relatora e proclama (presidência da sessão)",
+     "ts": "1:48:06",
+     "justificativa": "voz de quem proclama não identificada",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:48:30",
+   "processo": "48500.003325/2025-3x (número parcial)",
+   "interessado": "Eletronuclear; consumidores livres e cativos; sustentações de Eletronuclear e Abraceel",
+   "assunto": "Resultado da Consulta Pública 37/2025: rateio do custo e da geração de Angra 1 e 2 entre usuários finais do SIN (art. 11-A da Lei 12.111/2009, incluído pela Lei 15.235/2025)",
+   "tema": [
+    "CDE e encargos setoriais",
+    "comercialização (CCEE)",
+    "Angra 1 e 2 / energia nuclear",
+    "regulação normativa (resolução normativa)",
+    "consulta pública"
+   ],
+   "relator": "Willamy Frota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova resolução normativa definitiva (mantida a alternativa de encargo com liquidação pela CCEE, não cobrança por adicional em tarifa de uso); determina à CCEE que em 90 dias envie regras de comercialização sobre garantias financeiras e alívio de exposição, mantenha cadastro com dados fiscais e acompanhe inadimplência e custos. Procuradoria (parecer 159/2026): sem base legal para desconto de TUSD/TUST nem abatimento de carga para energia de Angra. Apresentação técnica de Murilo Antunes Braga (STR). Um diretor (não identificado) comentou que a proposta está madura.",
+   "votos": [
+    {
+     "diretor": "Willamy Frota",
+     "voto": "relator, aprova resolução normativa",
+     "ts": "2:25:33",
+     "justificativa": "dispensa de leitura; segue integralmente as áreas técnicas STR e SGM",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "2:30:38",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "2:30:38",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "2:30:38",
+     "confianca": "media"
+    }
+   ],
+   "sustentacao_oral": [
+    "Gustavo Loureiro Chagas (Eletronuclear): modelo inexequível, risco tributário (ICMS substituto em 18 UFs), pede cobrança via adicional pela rede",
+    "Urias Martiniano Garcia Neto (Abraceel): adicional tarifário específico em vez de encargo; preservar matriz de desconto de TUSD/TUST do consumidor especial"
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "2:31:18",
+   "processo": "48500.0089xxx (número ilegível)",
+   "interessado": "Concessionárias de distribuição e transmissão; Abradee e Abrate (sustentações)",
+   "assunto": "Resultado da Consulta Pública 38/2026 (lido como 36): impactos da reforma tributária (EC 132/2023, LC 214/2025) na base de remuneração: créditos remanescentes de PIS/Pasep/Cofins vinculados aos ativos",
+   "tema": [
+    "reforma tributária (CBS/IBS)",
+    "tarifas e revisão tarifária (distribuidoras)",
+    "transmissão (RAP)",
+    "regulação normativa (resolução normativa, PRORET)"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova resolução normativa (altera REN 1000/2021 e anexo da REN 956/2021), altera submódulos 2.7 e 2.7A do PRORET, manda a SFF propor tomada de subsídios sobre controles dos créditos e encaminha temas estruturais da BRR e receitas irrecuperáveis a ações regulatórias; Gentil não acolheu o pedido da Abrate de destacar os temas de transmissão e propõe prorrogar por um ano o GT reforma tributária. Procuradoria sem manifestação.",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, aprova",
+     "ts": "3:12:18",
+     "justificativa": "segue as áreas técnicas; prorrogar o GT reforma tributária por pelo menos um ano",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "3:12:18",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "3:12:18",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "3:12:18",
+     "confianca": "media"
+    }
+   ],
+   "sustentacao_oral": [
+    "Thiago Lis (Abradee): pede publicar a resolução sem fechar a CP e celeridade para ajustes ao longo de 2027",
+    "Diogo Gomes Ferreira (Abrate, por vídeo): pede destaque dos temas de transmissão para exame posterior"
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "2:31:18",
+   "processo": "48500.0028922/2026-14 (parcial)",
+   "interessado": "Geradoras, comercializadoras, CCEE e encargos setoriais (CCC, CDE)",
+   "assunto": "Resultado da Consulta Pública 39/2026: adequação dos contratos regulados de geração e comercialização e dos encargos setoriais à reforma tributária (EC 132/2023, LC 214/2025)",
+   "tema": [
+    "reforma tributária (CBS/IBS)",
+    "comercialização (CCEE)",
+    "CDE e encargos setoriais",
+    "regulação normativa (resolução normativa)",
+    "outorgas de geração (CVU térmicas, Angra 1 e 2)"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova resolução normativa e minuta de despacho que retifica o despacho 4008/2026; determina à SGM, SFF e CCEE avaliar parâmetros da REN 1016/2022 (CCC, CDE), ajustar CVUs de usinas com contratos regulados e Angra 1 e 2 com efeitos a partir de 1/1/2027 e revisar CVU de termelétricas descontratadas para o PMO de janeiro de 2027. Apresentação de Maria Luíza (Procuradoria/área) conjunta com o item 6.",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, aprova",
+     "ts": "3:14:01",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "3:17:59",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "3:17:59",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "3:17:59",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "3:18:09",
+   "processo": "48500.001795/2025-58 (aproximado)",
+   "interessado": "Distribuidoras; famílias beneficiárias da tarifa social; Equatorial e Abradee (sustentações)",
+   "assunto": "Prorrogação do prazo do art. 11 da REN 1.147/2025 para regularização cadastral das famílias da tarifa social de energia elétrica (desconto social, Lei 15.235/2025)",
+   "tema": [
+    "tarifa social / baixa renda",
+    "tarifas e revisão tarifária",
+    "regulação normativa (resolução normativa)",
+    "consulta pública"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dispensa CP e AIR para a prorrogação e prorroga até 30/4/2027 o prazo de regularização, com notificações mensais de janeiro a abril de 2027; abre CP de 3/12/2026 a 29/1/2027 sobre regras de bloqueio, refaturamento, troca do código familiar e titularidade; manda a STD comunicar MME e MDS e apresentar relatório final até 30/11/2027 como avaliação de resultado regulatório. Distribuição extraordinária por urgência.",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, aprova",
+     "ts": "3:33:51",
+     "justificativa": "urgência do prazo de 31/12/2026; prorroga e abre CP sobre regras novas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "3:48:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "3:48:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "voto deixado (acompanha o relator)",
+     "ts": "3:48:54",
+     "justificativa": "registrado pela presidência; votou por escrito",
+     "confianca": "media"
+    }
+   ],
+   "sustentacao_oral": [
+    "Cristiano de Lima Logrado (Grupo Equatorial): exigência de igualdade de CPF entre titular e beneficiário do CadÚnico, cautela com troca de titularidade",
+    "Ricardo Brandão (Abradee): apoia abrir CP e pede que o escopo cubra alternativa à exigência de identidade de CPF"
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "3:48:54",
+   "processo": "48500.001052/2025-59 (aproximado)",
+   "interessado": "Banco de Preços de Referência da ANEEL (SCE)",
+   "assunto": "Abertura de consulta pública para aprimorar o Banco de Preços de Referência (BPR), instituído pela REH 758/2009 (período 3/12/2026 a 28/2/2027)",
+   "tema": [
+    "regulação normativa (consulta pública)",
+    "tarifas e revisão tarifária (base de remuneração, BPR)",
+    "PRORET submódulo 9.7"
+   ],
+   "relator": "Willamy Frota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Abre CP sobre minuta de resolução homologatória da estrutura e metodologias do BPR, altera submódulo 9.7 do PRORET, minuta de despacho que altera o cronograma do despacho 1648/2026 e define índice econômico de atualização. Apresentação técnica de José Antônio Fabrini (SCE); TS 18/2026 teve 173 contribuições. Procuradoria sem manifestação.",
+   "votos": [
+    {
+     "diretor": "Willamy Frota",
+     "voto": "relator, aprova abertura de CP",
+     "ts": "3:59:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "4:00:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "4:00:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "voto deixado (acompanha o relator)",
+     "ts": "4:25:29",
+     "justificativa": "registro feito pela presidência ao retornar do intervalo",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "4:01:13",
+   "processo": "48500.017275/2026-15 (aproximado)",
+   "interessado": "Prêmio ANEEL de Inovação (STE)",
+   "assunto": "Resultado da Consulta Pública 21/2026: edital do Prêmio ANEEL de Inovação 2027",
+   "tema": [
+    "inovação / P&D",
+    "regulação normativa (consulta pública, edital)"
+   ],
+   "relator": "Willamy Frota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova versão final do edital 2027, altera item 58.c do módulo 4 do PROP&D e item 72 do Plano Estratégico Quinquenal de Inovação 2024-2028 (periodicidade passa a bienal, acompanhando o CITENEL; sem edição em 2026, próxima em 2027 com o CITENEL em Florianópolis). 173 contribuições; apresentação de Tarcísio Lima (STE).",
+   "votos": [
+    {
+     "diretor": "Willamy Frota",
+     "voto": "relator, aprova",
+     "ts": "4:07:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "4:09:18",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "4:09:18",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "voto deixado (acompanha o relator)",
+     "ts": "4:25:29",
+     "justificativa": "registro feito pela presidência",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "4:09:32",
+   "processo": "48500.003429/2023-49 (aproximado)",
+   "interessado": "Experimentação regulatória (STR, STE)",
+   "assunto": "Abertura de consulta pública (intercâmbio documental, 3/12/2026 a 3/3/2027) sobre minuta de resolução normativa de diretrizes de experimentação regulatória e Guia de Experimentação Regulatória da ANEEL",
+   "tema": [
+    "regulação normativa (consulta pública)",
+    "sandbox / experimentação regulatória",
+    "institucional"
+   ],
+   "relator": "Ludimila Lima",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora ajustou a proposta da área: STE será a unidade de referência até o Centro de Estudos Avançados estar estruturado e a CP passa de 60 para 90 dias; STR articula consulta interna sobre governança. Apresentação técnica da servidora Graciele.",
+   "votos": [
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "relatora, aprova abertura de CP",
+     "ts": "4:22:41",
+     "justificativa": "avanços na coordenação institucional e prazo de 90 dias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha a relatora",
+     "ts": "4:24:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha a relatora e proclama (presidência da sessão)",
+     "ts": "4:24:53",
+     "justificativa": "provavelmente Gentil Nogueira por exclusão, sem confirmação",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "voto deixado (acompanha a relatora)",
+     "ts": "4:24:53",
+     "justificativa": "registrado pela presidência",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "6:17:33",
+   "processo": "48500.078032/2022 (aproximado)",
+   "interessado": "Petróleo Brasileiro S.A. (Petrobras), UTE Nova Piratininga",
+   "assunto": "Pedido de reconsideração da Petrobras contra o despacho 1798/2025 (montante fiscalizado de CVU da UTE Nova Piratininga, 31/7 a 20/12/2021, crise hídrica e GNL)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "encargo de serviços do sistema (ESS)",
+    "outorgas de geração (térmica a GNL)",
+    "CVU"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "aprovado por unanimidade (provimento parcial)",
+   "resumo_voto": "Conhece e dá provimento parcial: declara que não há valores a ressarcir aos pagadores de ESS no período e torna sem efeito o ajuste financeiro à CCEE; mantém a validação do montante fiscalizado só para verificar custos superiores ao CVU aprovado; indefere homologação de CVU por mês, custos fora do centro de custo, pedido subsidiário pela REN 1093/2024 e custos de grandes manutenções e capital empregado. Procuradoria: parecer 42/2022 não alcança esta controvérsia.",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, conhece e dá provimento parcial",
+     "ts": "6:30:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "6:47:23",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "6:47:23",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "voto deixado (acompanha o relator)",
+     "ts": "7:22:51",
+     "justificativa": "registrado pela presidência após a votação",
+     "confianca": "alta"
+    }
+   ],
+   "sustentacao_oral": [
+    "Representante da Petrobras (nome ilegível na legenda): pede remuneração do GNL consumido; subsidiariamente aplicar REN 1093/2024"
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "6:47:23",
+   "processo": "48500.003350/2026-95 (aproximado)",
+   "interessado": "Distribuidora Catarinense de Energia Elétrica (DCELT, antiga Iguaçu); CCEE",
+   "assunto": "Pedido de efeito suspensivo ao pedido de impugnação da DCELT contra decisão da CCEE (39ª reunião de 2026) que manteve penalidade por insuficiência de lastro de energia (origem em 2008, ação judicial contra a Celesc)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (penalidade por insuficiência de lastro)",
+    "comercialização (CCEE)"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Conhece o pedido e defere efeito suspensivo, dispensando a caução (art. 43, par. 2 da REN 957/2021) pela materialidade da penalidade frente à parcela B e pela reversibilidade, condicionado a não haver novo inadimplemento na CCEE; manda a SGM instruir o mérito com consulta à Procuradoria (prescrição Lei 9.873/99, ordem judicial, valor da penalidade, arts. 20 e 21 da LINDB). Havia depósito judicial de cerca de R$ 50 milhões.",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, defere efeito suspensivo",
+     "ts": "7:02:13",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "7:22:48",
+     "justificativa": "um dos dois diretores presentes que debateu a caução (sugeriu caução parcelada, mas acompanha); atribuição incerta",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "7:22:48",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "voto deixado (acompanha o relator)",
+     "ts": "7:22:51",
+     "justificativa": "registrado pela presidência",
+     "confianca": "alta"
+    }
+   ],
+   "sustentacao_oral": [
+    "Marco Vanim Gaspared (DCELT): pede efeito suspensivo sem caução; débito de 2008, depósito judicial de R$ 50 milhões"
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "7:22:51",
+   "processo": "48500.003814/2025-?? (parcial)",
+   "interessado": "Abrate (Associação Brasileira das Empresas de Transmissão de Energia Elétrica); STD",
+   "assunto": "Requerimento da Abrate para estender a REN 1.125/2025 (metodologia de máximo esforço) a contratos de uso do sistema de transmissão celebrados sem as garantias do despacho 3.245/2023, independentemente da data de rescisão",
+   "tema": [
+    "transmissão (CUST, garantias)",
+    "regulação normativa (resolução normativa, consulta pública)",
+    "corrida do ouro / inadimplência"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "consulta pública de 30 dias aprovada (relator mudou o voto); sem divergência registrada",
+   "resumo_voto": "Voto original: acolher parcialmente, aprovar RN que altera a REN 1125 e dispensar AIR. Duas diretoras defenderam consulta pública, ainda que curta e restrita ao ponto, para evitar precedente de mudar norma geral por petição; a área técnica explicou que a trava de data foi inadvertida. O relator mudou o voto para CP de 30 dias limitada aos aspectos da nota técnica da STD (retirada da trava do despacho 1687/2024 e demais ajustes); créditos em recuperação judicial e cobrança suspensa ficam fora. Sustentante da Abrate não compareceu.",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, muda o voto para abrir CP de 30 dias",
+     "ts": "7:49:02",
+     "justificativa": "concorda com a necessidade de ouvir o setor, restrito ao escopo da nota técnica da STD",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "defende abrir consulta pública antes de alterar a norma",
+     "ts": "7:41:18",
+     "justificativa": "preocupação com precedente de alterar norma geral por petição; CP curta e específica",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "defende abrir consulta pública antes de alterar a norma",
+     "ts": "7:42:07",
+     "justificativa": "mesma linha de preocupação; CP restrita ao ponto",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator e proclama (presidência da sessão)",
+     "ts": "7:49:26",
+     "justificativa": "sem a palavra unanimidade",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "ts": "7:50:04",
+   "processo": "48500.008303/2026-11 (aproximado)",
+   "interessado": "Energisa Rondônia Distribuidora de Energia S.A.; SFT",
+   "assunto": "Recurso administrativo da Energisa Rondônia contra o auto de infração 18/2026 (SFT), obrigação de fazer para reduzir o TEMAI em 2026 e 2027 (plano de resultados)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (auto de infração, obrigação de fazer)",
+    "distribuição e qualidade (TEMAI, atendimento emergencial)"
+   ],
+   "relator": "Agnes da Costa",
+   "resultado": "recurso conhecido e desprovido, auto mantido (sem divergência registrada)",
+   "resumo_voto": "Mantém integralmente o auto e as obrigações de fazer; metas de TEMAI pela média móvel de 12 meses, sob multa diária de R$ 506.403,82 por obrigação descumprida, limitada a 30 dias. Julgado em conjunto com o item 22. Debate sobre isonomia com o caso Coelba (meta repactuada): Servidor da SFT explicou que o recurso da Coelba só pedia meta e foi acatado, enquanto a Energisa contestou a própria metodologia e a validade da obrigação de fazer.",
+   "votos": [
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "relatora, nega provimento",
+     "ts": "8:02:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha a relatora",
+     "ts": "8:18:35",
+     "justificativa": "atribuição entre Ludimila Lima e Gentil Nogueira pela ordem de votação",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "acompanha a relatora",
+     "ts": "8:18:38",
+     "justificativa": "atribuição entre Ludimila Lima e Gentil Nogueira pela ordem de votação",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "voto deixado (acompanha a relatora)",
+     "ts": "8:20:08",
+     "justificativa": "registrado pela presidência",
+     "confianca": "alta"
+    }
+   ],
+   "sustentacao_oral": [
+    "Gabriela Rosa Loureiro (Energisa), em conjunto para os itens 21 e 22: pede repactuação de metas conforme precedente Neoenergia/Coelba e retirada de pauta"
+   ]
+  },
+  {
+   "id": "22",
+   "ts": "7:50:04",
+   "processo": "48500.003770/2026-12 (aproximado)",
+   "interessado": "Energisa Mato Grosso Distribuidora de Energia S.A.; AGER-MT",
+   "assunto": "Recurso administrativo da Energisa Mato Grosso contra o auto de infração 5/2026 (AGER-MT, delegação de fiscalização), obrigação de fazer ligada ao TEMAI",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (auto de infração, obrigação de fazer)",
+    "distribuição e qualidade (TEMAI, atendimento emergencial)"
+   ],
+   "relator": "Agnes da Costa",
+   "resultado": "recurso conhecido e desprovido, auto mantido (sem divergência registrada)",
+   "resumo_voto": "Mantém integralmente o auto de infração 5/2026 e as obrigações de fazer; metas de TEMAI pela média móvel de 12 meses, sob multa diária de R$ 1.180.357,65 por obrigação descumprida, limitada a 30 dias. Julgado em conjunto com o item 21.",
+   "votos": [
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "relatora, nega provimento",
+     "ts": "8:02:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha a relatora",
+     "ts": "8:18:35",
+     "justificativa": "atribuição incerta entre os dois diretores presentes",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "acompanha a relatora",
+     "ts": "8:18:38",
+     "justificativa": "atribuição incerta entre os dois diretores presentes",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "voto deixado (acompanha a relatora)",
+     "ts": "8:20:08",
+     "justificativa": "registrado pela presidência",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "4 — Tarifa hora certa (CP 46/2025)",
+   "relator": "Ludimila Lima",
+   "motivo": "relatora retirou para tratar pontos das sustentações orais; nova reunião em 8/12/2026",
+   "ts": "1:39:49"
+  },
+  {
+   "item": "10",
+   "relator": "não identificado",
+   "motivo": "retirado de pauta (registrado pela presidência)",
+   "ts": "4:25:29"
+  },
+  {
+   "item": "13",
+   "relator": "não identificado",
+   "motivo": "retirado de pauta (tinha sustentação oral)",
+   "ts": "4:25:29"
+  },
+  {
+   "item": "19",
+   "relator": "não identificado",
+   "motivo": "retirado de pauta (tinha sustentação oral)",
+   "ts": "4:25:29"
+  },
+  {
+   "item": "36",
+   "relator": "não identificado",
+   "motivo": "retirado de pauta (anunciado na abertura)",
+   "ts": "0:38:13"
+  },
+  {
+   "item": "37",
+   "relator": "não identificado",
+   "motivo": "retirado de pauta (anunciado na abertura)",
+   "ts": "0:38:13"
+  },
+  {
+   "item": "39",
+   "relator": "não identificado",
+   "motivo": "retirado de pauta (tinha sustentação oral)",
+   "ts": "8:20:04"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo parciais ou aproximados (marcados), nomes e valores podem estar distorcidos (ex.: ANEL/ANEEL, Willam/Willamy, Abrad/Abradee).",
+  "Os rótulos de falante da legenda citam nomes mencionados, não quem fala; votos de quem apenas acompanha foram atribuídos pela proclamação e pela ordem de votação, com confiança media/baixa.",
+  "Quem presidiu a sessão após a saída de Agnes da Costa não ficou claro; por isso aparecem votos de proclamação com diretor não identificado (itens 1, 8 e 16).",
+  "Nos itens 1, 16, 21 e 22 a proclamação não usa a palavra unanimidade; resultado registrado como sem divergência registrada.",
+  "Item 16: um trecho fala em «voto vista é meu» sem esclarecer se houve vista anterior; atribuição dos dois defensores de consulta pública a Ludimila Lima e Agnes da Costa é inferida (baixa). Não ficou claro se Willamy Frota deixou voto nesse item.",
+  "Item 12: o diretor que perguntou sobre a natureza da empresa e sugeriu caução parcelada não foi identificado.",
+  "Itens do bloco (14 a 51 exceto destacados) não têm assunto detalhado na sessão; votos de bloco atribuídos aos quatro presentes (quatro vozes aprovando).",
+  "Legenda sem texto entre 4:25:40 e 6:17:33 (intervalo). Itens 10, 13, 19, 36, 37 e 39 só aparecem como retirados.",
+  "Item 6 tem número de CP lido como 36 pelo relator no anúncio e 38 no relatório; adotado 38 (consta nos considerandos). Item 4: processo e valores do voto não foram lidos (voto retirado)."
+ ]
+}

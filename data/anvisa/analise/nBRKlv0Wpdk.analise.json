@@ -1,0 +1,466 @@
+{
+ "meta": {
+  "video_id": "nBRKlv0Wpdk",
+  "fonte": "legenda automática do YouTube; sem marcadores de tempo internos; ts localizados em data/anvisa/transcricoes; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "15",
+  "data": "2023-09-27",
+  "formato": "presencial/híbrida, pública, transmitida no YouTube",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Daniel Meirelles",
+   "Marcelo Moreira"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Início 15h52 e encerramento 18h43; 41 espectadores ao final.",
+   "Daniel Meirelles ausentou-se momentaneamente na votação do item 2.2 e voltou depois.",
+   "Itens 2.3 (Barra Torres), 2.7 (Meiruze Freitas) e 2.9 (Daniel Meirelles) retirados de pauta.",
+   "Manifestações orais recebidas para itens 3.2.5.1 e 4.5.2.1 (vídeos disponibilizados aos diretores); recursos e efeitos suspensivos julgados em circuito deliberativo.",
+   "Relatoria do item 2.1 sorteada para Meiruze Freitas segundo a legenda, apesar de relatoria de Barra Torres no voto; sorteio de relatorias posteriores registrado."
+  ]
+ },
+ "itens": [
+  {
+   "id": "pauta",
+   "ts": "0:11:21",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Alterações de pauta: retirada dos itens 2.3 (Barra Torres), 2.7 (Meiruze Freitas) e 2.9 (Daniel Meirelles); inversão de pauta com privilégio dos itens 2.10 a 2.15; inclusão extrapauta de reabertura de prazo da CP 1185/2023 (Rômison Mota)",
+   "tema": [
+    "institucional",
+    "regulação normativa"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inversão de pauta e inclusão extrapauta aprovadas por todos os diretores presentes.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha",
+     "ts": "0:14:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha",
+     "ts": "0:15:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "de acordo",
+     "ts": "0:15:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "de acordo",
+     "ts": "0:15:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "de acordo; declara aprovado por unanimidade",
+     "ts": "0:15:25",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto atribuído a ele por ser quem conduz e vota por último"
+    }
+   ]
+  },
+  {
+   "id": "2.10/2.11",
+   "ts": "0:17:04",
+   "processo": "",
+   "interessado": "Anvisa (GGTOX); ingredientes ativos bicicloprirona (B66) e Pantoea/azotifixans (P73)",
+   "assunto": "Propostas de instrução normativa para incluir monografias de ingredientes ativos de agrotóxicos na relação da IN 103/2021",
+   "tema": [
+    "agrotóxicos / monografias",
+    "regulação normativa",
+    "vigilância sanitária"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a inclusão das monografias dos ingredientes ativos B66 e P73 após consulta pública (CP 1173 e CP 1172 de 2023).",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "0:17:04",
+     "confianca": "media",
+     "justificativa": "monografias dão publicidade aos parâmetros e autorizações de uso; CPs concluídas, uma contribuição parcialmente acatada"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:21:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:21:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:21:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:21:43",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.12 a 2.15",
+   "ts": "0:22:28",
+   "processo": "",
+   "interessado": "Anvisa; diversos ingredientes ativos de agrotóxicos",
+   "assunto": "Propostas de instrução normativa para alterar monografias de ingredientes ativos de agrotóxicos, saneantes e preservativos de madeira (IN 103/2021)",
+   "tema": [
+    "agrotóxicos / monografias",
+    "regulação normativa",
+    "vigilância sanitária"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova alterações de monografias de lista de ingredientes ativos após CPs 1169, 1174, 1162 e 1171 de 2023 (uma contribuição integralmente acatada nas demais sem contribuições).",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "0:22:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:26:09",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:26:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:26:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "0:26:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "0:26:48",
+   "processo": "",
+   "interessado": "Anvisa (GGP); protocolo de documentos",
+   "assunto": "Abertura de processo administrativo de regulação para atualizar os requisitos de protocolo de documentos no âmbito da Anvisa, com dispensa de AIR (art. 19, IV, Portaria 162/2021)",
+   "tema": [
+    "regulação normativa",
+    "institucional",
+    "transformação digital / peticionamento eletrônico"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Consolidar normas de protocolo (RDC 25/2011, 86/2016, 470/2021), priorizando protocolo 100% eletrônico e assinaturas eletrônicas; dispensa de AIR por ser atualização sem alteração de mérito. Relatoria futura sorteada: Meiruze Freitas.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "0:27:03",
+     "confianca": "media",
+     "justificativa": "99% dos protocolos já são eletrônicos; ausência de norma única gera dúvidas e perda de prazos"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:35:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "0:35:20",
+     "confianca": "media",
+     "justificativa": "protocolo atual diferente de há 2-3 anos; medida importante"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "0:35:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "0:36:00",
+     "confianca": "media",
+     "justificativa": "protocolos eletrônicos rastreáveis fortalecem transparência"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "0:37:07",
+   "processo": "",
+   "interessado": "Anvisa (ASNVS); atividades econômicas sujeitas à vigilância sanitária",
+   "assunto": "Relatório de AIR sobre diretrizes para classificação de risco das atividades econômicas sujeitas à vigilância sanitária (revisão das RDC 49/2013, 153/2017, 418/2020 e IN 66/2020)",
+   "tema": [
+    "regulação normativa",
+    "AIR",
+    "classificação de risco",
+    "vigilância sanitária"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova o relatório de AIR; problema regulatório: ações de vigilância no pré e pós-mercado não baseadas em gerenciamento de risco; alternativa recomendada: padronizar e reclassificar o risco. Diretor Daniel Meirelles ausente durante a votação, quórum mantido.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "0:37:07",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:52:25",
+     "confianca": "alta",
+     "justificativa": "tema importante para a casa e a sociedade"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto",
+     "ts": "0:53:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "0:53:15",
+     "confianca": "alta",
+     "justificativa": "ressalta metodologia de gerenciamento de risco; espera que ASNVS verifique atualização das ferramentas regulatórias"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "0:57:04",
+   "processo": "",
+   "interessado": "Anvisa (GGBIO); medicamentos biossimilares",
+   "assunto": "Abertura de processo regulatório e consulta pública de RDC (45 dias) sobre registro de medicamentos biossimilares pela via da comparabilidade, revogando o Capítulo 5 da RDC 55/2010, com dispensa de AIR",
+   "tema": [
+    "registro de medicamentos",
+    "biossimilares",
+    "regulação normativa",
+    "consulta pública",
+    "complexo econômico-industrial da saúde"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Flexibiliza estudos clínicos e em animais e critérios de comparador internacional; CP de 45 dias (área técnica sugeria 15); dispensa de AIR por redução de exigências e convergência internacional.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "0:57:04",
+     "confianca": "media",
+     "justificativa": "atualizar marco de 2010, ampliar oferta de biossimilares e reduzir custos ao SUS"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "aprova",
+     "ts": "1:20:30",
+     "confianca": "alta",
+     "justificativa": "participou da elaboração da RDC 55/2010; convergência regulatória e prazo de 45 dias razoável"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "1:21:50",
+     "confianca": "alta",
+     "justificativa": "alinhado à estratégia do complexo industrial da saúde; conclama contribuições"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "1:23:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "ts": "1:47:24",
+   "processo": "",
+   "interessado": "Anvisa (GGBIO); produtos biológicos",
+   "assunto": "Abertura de processo regulatório e consulta pública (45 dias) para alterar o art. 22 da RDC 413/2020 (peticionamento de alterações pós-registro de produtos biológicos), com dispensa de AIR",
+   "tema": [
+    "registro de medicamentos",
+    "pós-registro",
+    "produtos biológicos",
+    "regulação normativa",
+    "taxas"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Racionaliza petições simultâneas ou intrínsecas; relatora acolhe dispensa de AIR mas não a dispensa de CP pedida pela área técnica, fixando 45 dias.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "1:47:24",
+     "confianca": "media",
+     "justificativa": "simplificação sem perder qualidade, eficácia e segurança; CP sempre aprimora o processo"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "aprova nos termos da relatora",
+     "ts": "2:05:30",
+     "confianca": "alta",
+     "justificativa": "evita duplicidade de peticionamento; já previsto na RDC 49/2011"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "2:06:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "2:06:48",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.8",
+   "ts": "2:07:31",
+   "processo": "",
+   "interessado": "Anvisa (GGALI); adoçantes de mesa e dietéticos; sustentação técnica de Thiago Lanes",
+   "assunto": "Abertura de processo regulatório e proposta de RDC sobre requisitos sanitários dos adoçantes de mesa e dietéticos (enquadramento como aditivos formulados), com dispensa de AIR e de consulta pública, prazo de 24 meses para adequação de rótulos",
+   "tema": [
+    "alimentos / rotulagem nutricional",
+    "regulação normativa",
+    "aditivos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Altera enquadramento legal sem mudar requisitos de composição; elimina rotulagem frontal nos adoçantes; vigência na data de publicação (urgência por prazo da RDC 429/2020 em 9/10/2023).",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "2:19:00",
+     "confianca": "media",
+     "justificativa": "corrige inconsistências da rotulagem nutricional; baixo impacto; convergência com Codex e OMS"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha a relatora",
+     "ts": "2:31:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "2:32:00",
+     "confianca": "alta",
+     "justificativa": "alerta ao setor sobre logística de rotulagem e transição"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "2:33:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta-CP1185",
+   "ts": "2:34:01",
+   "processo": "25351.935768/2022-xx (conforme dito na legenda, número incerto)",
+   "interessado": "Senadora Mara Gabrilli (Ofício 650/2023); ortopedia técnica",
+   "assunto": "Extrapauta: reabertura por mais 45 dias do prazo da CP 1185/2023 (revisão da RDC 192/2002, empresas de ortopedia técnica)",
+   "tema": [
+    "produtos para saúde",
+    "regulação normativa",
+    "consulta pública",
+    "pessoas com deficiência"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Poucas contribuições (3) e apelo social, com pedido de Senadora, justificam reabrir a CP por 45 dias.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "2:34:01",
+     "confianca": "media",
+     "justificativa": "pedido do Senado, apelo social e baixa participação"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "2:48:04",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "2:49:00",
+     "confianca": "alta",
+     "justificativa": "diálogo e abertura a contribuições; participação de pessoas com deficiência"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente",
+     "ts": "2:51:00",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.3",
+   "por": "Antonio Barra Torres"
+  },
+  {
+   "id": "2.7",
+   "por": "Meiruze Freitas"
+  },
+  {
+   "id": "2.9",
+   "por": "Daniel Meirelles"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática; nomes e números podem estar errados; o diretor chamado Daniel Pereira na legenda foi mapeado para Daniel Meirelles (lista do config); Marcelo Moreira atuava como diretor interino.",
+  "Números de processo não ditos de forma legível; campo processo vazio exceto indicação incerta.",
+  "Votos de seguidores têm ts aproximado e confiança média.",
+  "Voto de Barra Torres atribuído como Presidente da sessão; nome dito de forma clara no início.",
+  "Itens retirados 2.3, 2.7, 2.9 sem deliberação; sorteios de relatoria não foram registrados como itens.",
+  "Aleatoriedade: item 2.1 tem nota de sorteio de relatoria futura (Meiruze) conforme dito."
+ ]
+}

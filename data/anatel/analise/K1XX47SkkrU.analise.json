@@ -1,0 +1,414 @@
+{
+ "meta": {
+  "video_id": "K1XX47SkkrU",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "939",
+  "data": "2024-12-05",
+  "formato": "presencial/híbrida (Conselho Diretor)",
+  "presidente_da_sessao": "Carlos Baigorri (Presidente)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Vicente Aquino",
+   "Alexandre Freire",
+   "Daniel Albuquerque",
+   "Vinícius Caram"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária 939 de 05/12/2024; encerrada em ~3h19; próxima reunião em 13/02/2025.",
+   "Início do vídeo traz ~20 min de vídeos institucionais da Anatel.",
+   "Daniel Albuquerque e Vinícius Caram estreiam como conselheiros substitutos.",
+   "Itens 4, 6, 14, 15, 18 e 38 retirados de pauta por destaque."
+  ]
+ },
+ "itens": [
+  {
+   "id": "EP1",
+   "ts": "0:21:23",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Extrapauta: boas-vindas aos conselheiros substitutos Daniel Albuquerque e Vinícius Caram (em exercício desde novembro de 2024)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Vicente Aquino saúda os novos conselheiros substitutos; Caram, Daniel Albuquerque, Freire e o presidente também se manifestam com boas-vindas e apresentações.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "apresenta extrapauta (sem votação)",
+     "ts": "0:21:23",
+     "justificativa": "dá boas-vindas aos conselheiros substitutos Daniel Albuquerque e Vinícius Caram",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "EP2",
+   "ts": "0:23:05",
+   "processo": "",
+   "interessado": "GAP (Grupo de Acompanhamento do Custeio a Projetos de Conectividade de Escolas)",
+   "assunto": "Extrapauta: balanço e encerramento da presidência do GAP por Vicente Aquino, após transferência das responsabilidades ao Ministério das Comunicações (Decreto 12.282/2024)",
+   "tema": [
+    "conectividade de escolas",
+    "leilão 5G / compromissos",
+    "institucional"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Aquino relata 175 escolas conectadas no piloto, 833 até o momento e 18.000 previstas na próxima etapa; prêmio da UIT; Freire, Daniel, Caram e o presidente elogiam a condução.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "apresenta extrapauta (sem votação)",
+     "ts": "0:23:05",
+     "justificativa": "balanço do GAP; passa a condução ao Ministério das Comunicações",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "EP3",
+   "ts": "0:40:34",
+   "processo": "",
+   "interessado": "Superintendência de Fiscalização / Receita Federal (Amazon e Mercado Livre)",
+   "assunto": "Extrapauta: operação Black Friday de fiscalização (26 a 29/11/2024) e pedido de registro de elogio funcional a 60 servidores",
+   "tema": [
+    "fiscalização e sanções",
+    "homologação de produtos",
+    "marketplaces"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Operação em Betim e Cajamar com cerca de 22 mil produtos apreendidos (cerca de R$ 3 milhões), planejada com inteligência artificial; Freire pede elogio nos assentamentos funcionais.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "apresenta extrapauta (sem votação)",
+     "ts": "0:40:34",
+     "justificativa": "pede registro de elogio a 60 servidores envolvidos na operação",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "EP4",
+   "ts": "0:47:26",
+   "processo": "",
+   "interessado": "Gabinete do Conselheiro Alexandre Freire",
+   "assunto": "Extrapauta: relatório de atividades do segundo ano de mandato de Alexandre Freire (13/12/2023 a 05/12/2024)",
+   "tema": [
+    "institucional",
+    "transparência"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Apresenta 110 processos recebidos, 93 apresentados a julgamento, 3 pedidos de vista, sandboxes regulatórios, súmulas, Oi/STFC e projetos do CADI; o presidente informa que atribuiu a Freire a liderança do tema inteligência artificial.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "apresenta extrapauta (sem votação)",
+     "ts": "0:47:26",
+     "justificativa": "prestação de contas do mandato",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "ATA938",
+   "ts": "1:14:18",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Aprovação da ata da 938ª reunião ordinária (04/11/2024)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Sem comentários dos conselheiros, o presidente declara a ata aprovada.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "aprova a ata",
+     "ts": "1:14:21",
+     "justificativa": "sem comentários",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "BLOCO",
+   "ts": "1:15:40",
+   "processo": "",
+   "interessado": "várias",
+   "assunto": "Bloco de itens aprovados por unanimidade sem leitura: itens 1 a 3, 5, 7 a 9, 12 (pauta Aquino), 16, 17, 19 a 29 (Freire), 30 a 37 e 39 (Daniel), 40 e pedido de vista nº 1 (Caram); no pedido de vista nº 1 foi solicitada prorrogação do prazo de vista por 120 dias",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Itens anunciados pela secretária como aprovados por unanimidade, sem leitura; matérias disponíveis no site após a reunião.",
+   "votos": []
+  },
+  {
+   "id": "10",
+   "ts": "1:16:21",
+   "processo": "53542.000696/2022 (número parcial pela legenda)",
+   "interessado": "Amazon Serviços de Varejo do Brasil Ltda.",
+   "assunto": "Recurso administrativo contra o despacho decisório 214/2023 (SCO) que negou provimento a recurso anterior e majorou de ofício a multa por comercialização de produtos não homologados (câmeras de segurança e TV Box) em marketplace, de R$ 800 para R$ 47.312,75; com sustentação oral do advogado Fábio Ferreira Kujawski",
+   "tema": [
+    "fiscalização e sanções",
+    "homologação de produtos",
+    "marketplace",
+    "recursos administrativos",
+    "reformatio in pejus / retroatividade de metodologia de multa"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "provido/negado (sem divergência): conhecido e negado provimento; multa de R$ 47.312,75 mantida",
+   "resumo_voto": "Aquino rejeita nulidade por incompetência (arts. 19 e 162 da LGT), reconhece responsabilidade solidária do marketplace (CDC, STJ), admite agravamento da multa em recurso (art. 64 da Lei 9.784, súmula 22/2019) e a metodologia da resolução interna 161/2022; todos acompanham.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:58:04",
+     "justificativa": "competência legal da Anatel sobre homologação; marketplace responde solidariamente; agravamento possível com notificação prévia; multa de R$ 800 seria custo operacional desprezível",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:58:24",
+     "justificativa": "Anatel tem competência para sancionar marketplaces; fiscalização com IA e parceria com a Receita",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Albuquerque",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:02:31",
+     "justificativa": "reafirma competência de normatizar e sancionar; tem caso similar de outro marketplace",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vinícius Caram",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:03:44",
+     "justificativa": "risco à segurança das redes e dos consumidores com produtos sem homologação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o voto do relator",
+     "ts": "2:08:08",
+     "justificativa": "enaltece defesa do procurador e o voto do relator",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "2:08:22",
+   "processo": "53500.003893/2023 (número pela legenda)",
+   "interessado": "Anatel (agenda regulatória 2023/2024, item 5)",
+   "assunto": "Proposta de reavaliação das regras aplicáveis às redes comunitárias: consulta pública da minuta de resolução que institui o Comitê Permanente de Redes Comunitárias (45 dias) e determinações às áreas técnicas",
+   "tema": [
+    "redes comunitárias",
+    "inclusão digital",
+    "regulação normativa",
+    "consulta pública",
+    "agenda regulatória"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Submete à consulta pública por 45 dias a resolução do comitê; determina à SOR/SPR/SFI/SCO avaliar faixas, simplificação, assimetrias no SLP, Rasa e homologação; mapeamento das redes em 120 dias.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova consulta pública",
+     "ts": "2:12:42",
+     "justificativa": "grupo de trabalho de redes comunitárias; comitê permanente garante continuidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha integralmente",
+     "ts": "2:21:56",
+     "justificativa": "redes comunitárias promovem inclusão digital e ODS",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Albuquerque",
+     "voto": "acompanha integralmente",
+     "ts": "2:22:04",
+     "justificativa": "exame holístico das demandas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vinícius Caram",
+     "voto": "acompanha integralmente",
+     "ts": "2:23:22",
+     "justificativa": "inclusão digital em comunidades remotas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:24:39",
+     "justificativa": "GT surgiu de parceria com a Embaixada britânica; alinhado à política pública de conectividade universal",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "2:25:13",
+   "processo": "53500.055271/2024 (número pela legenda)",
+   "interessado": "Anatel (agenda regulatória 2023/2024, item 28)",
+   "assunto": "Proposta de edital de licitação para autorização de uso de radiofrequência na faixa de 700 MHz (subfaixas 708-718, 763 e 773-777 MHz, por informação da legenda); consulta pública da minuta por 45 dias",
+   "tema": [
+    "leilão de radiofrequências",
+    "700 MHz",
+    "concorrência / espectro",
+    "compromissos de abrangência",
+    "Oi / autocomposição"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Leilão não arrecadatório; lotes 10+10 MHz divididos em 5+5; vedação a quem já tem 700 MHz nas duas primeiras rodadas; máximo de dois lotes; compromissos em rede própria; localidades da Oi e rodovias; converter excedente do valor econômico em compromissos.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova consulta pública",
+     "ts": "2:25:24",
+     "justificativa": "reduzir concentração de espectro e ampliar cobertura em localidades remotas e rodovias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha integralmente",
+     "ts": "2:37:18",
+     "justificativa": "localidades adicionadas pelo relator são fundamentais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Albuquerque",
+     "voto": "acompanha integralmente",
+     "ts": "2:38:40",
+     "justificativa": "aumento da competição e compromissos de cobertura",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vinícius Caram",
+     "voto": "acompanha na íntegra",
+     "ts": "2:39:30",
+     "justificativa": "espectro é recurso precioso; competitividade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:40:18",
+     "justificativa": "amplia concorrência permitindo acesso de operadoras regionais ao espectro de 700 MHz",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "V3",
+   "ts": "2:40:45",
+   "processo": "53500.113347/2023 (número pela legenda)",
+   "interessado": "TIM, Telefônica Brasil e Claro (pedidos de anulação); Idec (suspeição e ingresso); Algar e Telcomp",
+   "assunto": "Voto-vista (Alexandre Freire) em pedidos de anulação de ato normativo contra o acórdão 300/2023 que aprovou o novo Regulamento Geral de Direitos do Consumidor (RGC, Res. 765/2023); relator Raphael Garcia (pautado na 930ª reunião)",
+   "tema": [
+    "regulação normativa",
+    "direitos do consumidor",
+    "RGC",
+    "anulação de ato normativo",
+    "suspeição",
+    "voto-vista"
+   ],
+   "relator": "Raphael Garcia",
+   "resultado": "provido em parte (sem divergência registrada entre os votantes): acolhido o voto-vista de Alexandre Freire, que divergiu do relator",
+   "resumo_voto": "Rejeita a suspeição arguida pelo Idec; indefere ingresso do Idec; declara prejudicado o art. 39 §2º; anula os arts. 23, 31 §2º, 34 §2º, 39 §1º, 74 e, por arrastamento, 72 I a; anula em parte (com redução de texto) o art. 21 §3º IV e o art. 39 caput; fixa interpretação de oferta e de renovação automática; mantém as demais disposições.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: diverge parcialmente do relator",
+     "ts": "2:40:50",
+     "justificativa": "rejeita a suspeição; anula artigos que alterariam unilateralmente contrato, permitiriam migração automática sem garantia, interfeririam na liberdade contratual e proibiriam cobrança na suspensão por inadimplência; mantém outros dispositivos como o relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o voto-vista na plenitude",
+     "ts": "3:16:41",
+     "justificativa": "também rejeitou a suspeição arguida no início da votação (aprox. 2:50:00)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vinícius Caram",
+     "voto": "acompanha o voto-vista",
+     "ts": "3:16:52",
+     "justificativa": "também rejeitou a suspeição",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o voto-vista",
+     "ts": "3:16:58",
+     "justificativa": "elogia o voto do vistor",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Albuquerque",
+     "voto": "não votou",
+     "ts": "3:16:30",
+     "justificativa": "o presidente informa que, por o relator Raphael Garcia não mais compor o conselho, Daniel não votaria",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "4",
+   "motivo": "destaque para retirada de pauta",
+   "por": "Vicente Aquino"
+  },
+  {
+   "id": "6",
+   "motivo": "destaque para retirada de pauta",
+   "por": "Vicente Aquino"
+  },
+  {
+   "id": "14",
+   "motivo": "destaque para retirada de pauta",
+   "por": "Alexandre Freire"
+  },
+  {
+   "id": "15",
+   "motivo": "destaque para retirada de pauta",
+   "por": "Alexandre Freire"
+  },
+  {
+   "id": "18",
+   "motivo": "destaque para retirada de pauta",
+   "por": "Alexandre Freire"
+  },
+  {
+   "id": "38",
+   "motivo": "destaque para retirada de pauta",
+   "por": "Daniel Albuquerque"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo, artigos e valores podem estar errados (valor da multa e números de processo conforme a legenda).",
+  "Presidente identificado na própria fala: Carlos Baigorri.",
+  "Bloco de itens aprovados por unanimidade sem leitura e sem assunto detalhado na transcrição.",
+  "Votos de Aquino, Caram, Baigorri e Daniel no item V3 e de Daniel no item 13 têm ts aproximados; rejeição da suspeição por Aquino, Daniel e Caram ocorreu por volta de 2:49 a 2:51.",
+  "Falas de abertura e de encerramento do item V3 por Baigorri não identificam número de votos de Daniel (não votou)."
+ ]
+}

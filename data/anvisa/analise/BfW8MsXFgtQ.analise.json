@@ -1,0 +1,33 @@
+{
+  "meta": {"video_id": "BfW8MsXFgtQ", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "22", "data": "2023-01-11", "formato": "não informado",
+    "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+    "diretores_presentes": ["Antonio Barra Torres", "Daniel Meirelles", "Rômison Mota"],
+    "ausentes": [],
+    "observacoes": ["Vídeo curto (cerca de 9 min) com apenas a sessão reservada final da 22ª reunião ordinária pública de 2022 (título do vídeo diz 20ª). Um único item deliberado.", "Encerramento às 18h51 após correção da hora pelo secretário."]
+  },
+  "itens": [
+    {
+      "id": "3.1.2.9", "ts": "0:00:41",
+      "processo": "25351.520262/2020-99", "interessado": "Vida Forte Indústria e Comércio de Produtos Naturais (recorrente)",
+      "assunto": "Recurso administrativo contra a RE 2467/2020 (GGFIS), que determinou apreensão, inutilização e proibição de comercialização, distribuição, fabricação e propaganda de produtos apresentados como de medicina tradicional chinesa (MTC)",
+      "tema": ["fiscalização e sanções", "recursos administrativos", "medicina tradicional chinesa", "produtos naturais", "RDC 21/2014"],
+      "relator": "Antonio Barra Torres", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Conhecer e negar provimento ao recurso, mantendo a RE 2467/2020: a recorrente não comprovou que as formulações constam da monografia da farmacopeia chinesa (art. 4º da RDC 21/2014); nota técnica reafirmou que os produtos não são de MTC.",
+      "votos": [
+        {"diretor": "Antonio Barra Torres", "voto": "relator, conhece e nega provimento", "ts": "0:00:41", "justificativa": "Produtos não comprovadamente MTC pois a composição não corresponde à monografia da farmacopeia chinesa; infração ao art. 4º da RDC 21/2014; sem desproporcionalidade.", "confianca": "alta"},
+        {"diretor": "Daniel Meirelles", "voto": "acompanha o relator", "ts": "0:07:30", "justificativa": "Consultado para considerações, sem divergência registrada; resultado proclamado por unanimidade.", "confianca": "media"},
+        {"diretor": "Rômison Mota", "voto": "acompanha o relator", "ts": "0:07:45", "justificativa": "Consultado para considerações, sem divergência registrada; resultado proclamado por unanimidade.", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: o diretor Daniel é dito como «Daniel Pereira» e o nome de Rômison aparece como «Robson Rodrigues Mota»; mapeados para Daniel Meirelles e Rômison Mota.",
+    "Data 2023-01-11 é a de upload do vídeo; a reunião é a 22ª ordinária de 2022, data real possivelmente anterior.",
+    "Ts dos votos de Daniel Meirelles e Rômison Mota são aproximados; não há fala de mérito deles na legenda.",
+    "Presidente da sessão inferido: Barra Torres é o relator e Diretor-Presidente; secretário-geral da sessão tem fala marcada como Rômison Mota pela inferência de falantes, o que pode ser erro de atribuição.",
+    "Apenas um item no vídeo; demais diretores eventualmente presentes não são citados."
+  ]
+}

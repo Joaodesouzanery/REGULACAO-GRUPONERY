@@ -1,0 +1,469 @@
+{
+ "meta": {
+  "video_id": "d7rfqqzKwQ0",
+  "fonte": "legenda automática do YouTube; sem separação de falantes (falantes inferidos pelo contexto); ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "936",
+  "data": "2024-09-25",
+  "formato": "presencial/videoconferência (não informado)",
+  "presidente_da_sessao": "Baigorri (Presidente do Conselho Diretor; inferido)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Vicente Aquino",
+   "Artur Coimbra",
+   "Alexandre Freire",
+   "Cristiana Camarate"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária do Conselho Diretor de 25/09/2024; o título diz 936ª, o Presidente diz 933 na abertura e cita a ata da 935ª de 08/08/2024 (provável erro de legenda).",
+   "Vídeo começa com ~11 minutos de vídeos institucionais; sessão inicia por volta de 0:11.",
+   "Itens destacados com sustentação oral (28 e 36) tiveram a pauta invertida.",
+   "Próxima reunião ordinária marcada para 17/10/2024.",
+   "Raphael Garcia, relator do pedido de anulação do RGC (vista 2), não foi saudado nem votou; ausência inferida, sem confirmação.",
+   "Artur Coimbra declarou que seu mandato se encerra em breve."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta",
+   "ts": "0:12:53",
+   "processo": "",
+   "interessado": "Anatel (assessoria internacional / CADI)",
+   "assunto": "Extrapauta: relato de Alexandre Freire sobre participação no Summit of the Future (ONU, Nova York, 20-21/09/2024) e apresentação do projeto Aprender Conectado e do CADI",
+   "tema": [
+    "institucional",
+    "conectividade em escolas",
+    "cooperação internacional"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Informe: representou o Brasil no evento apresentando o projeto de conectividade de escolas (GAPE, presidido por Vicente Aquino); reunião com consulado em Nova York sobre bolsas do CADI; elogio ao servidor Ronaldo e à nova chefe da assessoria internacional.",
+   "votos": []
+  },
+  {
+   "id": "bloco",
+   "ts": "0:17:55",
+   "processo": "",
+   "interessado": "vários",
+   "assunto": "Itens aprovados por unanimidade sem leitura (pautas Vicente Aquino 1 a 5, 7 a 12, 14, 15; Artur Coimbra 16 a 26; Alexandre Freire 27, 29, 30, 32 a 35, 37 a 50; Cristiana Camarate 51, 52, 54, 58 a 60)",
+   "tema": [
+    "bloco",
+    "recursos administrativos",
+    "regulação normativa"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (bloco anunciado como aprovado por unanimidade pela secretária)",
+   "resumo_voto": "Itens anunciados em bloco pela secretária; sem votos individuais. Destaques de comentário nos itens 14, 21, guilhotina regulatória, 38 e 45 estão em itens próprios.",
+   "votos": []
+  },
+  {
+   "id": "14",
+   "ts": "0:18:55",
+   "processo": "",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso da Claro contra despacho da SCO que aplicou multa por descumprimento do RGC; provimento parcial, multa fixada em cerca de R$ 1,09 milhão convertida em obrigação de fazer (cobertura 4G no Rio Grande do Sul)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "conversão de multa em obrigação de fazer",
+    "RGC / direitos do consumidor",
+    "conectividade 4G / Cell Broadcast"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada (aprovado por unanimidade em bloco; provimento parcial)",
+   "resumo_voto": "Comentário do relator após a aprovação em bloco: multa convertida em obrigação de fazer levando 4G a localidades do RS sem a tecnologia, motivada pela calamidade climática e permitindo alertas da Defesa Civil via Cell Broadcast; defende finalidade social das sanções.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova (comentário pós-bloco)",
+     "ts": "0:19:48",
+     "justificativa": "multas devem ter finalidade social e não ficar anos em contencioso; obrigação de fazer atende interesse público e eficácia social",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "ts": "0:23:21",
+   "processo": "",
+   "interessado": "prestadoras / teleserviços (medida cautelar contra chamadas inoportunas, despacho decisório 22/2024)",
+   "assunto": "Recursos administrativos com pedido de efeito suspensivo contra despacho de 26/04/2024 (medida cautelar contra chamadas inoportunas); recursos conhecidos e não providos, cautelar mantida",
+   "tema": [
+    "recursos administrativos",
+    "chamadas inoportunas / spoofing",
+    "fiscalização e sanções",
+    "proteção do consumidor"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "aprovado sem divergência registrada (aprovado por unanimidade em bloco; não provimento)",
+   "resumo_voto": "Relator propôs negar provimento e manter integralmente a cautelar; determinou à SRC avaliar o impacto das medidas na melhoria das bases cadastrais e informar o Conselho; cita cinco cautelares desde 2022 e o despacho 262 (múltiplos números por originador, canal setorial de denúncias).",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "relator, nega provimento (comentário pós-bloco)",
+     "ts": "0:23:21",
+     "justificativa": "combate a chamadas inoportunas envolve múltiplos atores; medidas cautelares mantidas e avaliação de impacto determinada",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "guilhotina",
+   "ts": "0:28:03",
+   "processo": "",
+   "interessado": "Anatel (agenda regulatória 2023/2024)",
+   "assunto": "Guilhotina regulatória 2023/2024: revogação de mais de 10 resoluções integralmente e mais de 100 dispositivos",
+   "tema": [
+    "regulação normativa",
+    "guilhotina regulatória",
+    "agenda regulatória",
+    "SeAC"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "aprovado sem divergência registrada (aprovado por unanimidade em bloco)",
+   "resumo_voto": "Segunda edição da iniciativa (a anterior gerou a Res. 752/2022, com 44 resoluções revogadas); destaca revogação de obrigação do SeAC que virou custo injustificável; consulta pública relatada por Vicente Aquino. Relatoria final atribuída a Artur Coimbra com base na fala (incerto).",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "relator, aprova (comentário pós-bloco)",
+     "ts": "0:28:13",
+     "justificativa": "melhoria da qualidade regulatória e gestão do estoque normativo; eliminar regras obsoletas",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "38",
+   "ts": "0:31:31",
+   "processo": "",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso da Claro: descumprimento de indicadores de qualidade, advertência e multa de R$ 7,7 milhões; multa convertida em obrigação de fazer (instalação de ERBs 4G em localidades sem a tecnologia)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "conversão de multa em obrigação de fazer",
+    "qualidade",
+    "conectividade 4G"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado sem divergência registrada (aprovado por unanimidade em bloco; provimento parcial com conversão)",
+   "resumo_voto": "Relator propôs converter a multa em obrigação de fazer no mesmo valor; comentário pós-bloco sobre benefícios da fibra e 4G para comunidades indígenas e quilombolas (educação, telemedicina, renda, cidadania) e ODS da Agenda 2030.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, converte multa em obrigação de fazer (comentário pós-bloco)",
+     "ts": "0:31:42",
+     "justificativa": "obrigação de fazer atende mais diretamente o interesse público, com foco no usuário",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "45",
+   "ts": "0:31:31",
+   "processo": "",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso da Claro: descumprimento de metas de universalização de longa distância nacional em localidades remotas, multa de R$ 8,1 milhões convertida em obrigação de fazer (redes de fibra óptica em localidades não sede, prioridade a comunidades indígenas e quilombolas)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "conversão de multa em obrigação de fazer",
+    "universalização",
+    "fibra óptica"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado sem divergência registrada (aprovado por unanimidade em bloco; provimento parcial com conversão)",
+   "resumo_voto": "Conversão da multa em obrigação de fazer de igual valor, em ampliação de redes de alta capacidade em localidades não sede de município, preferencialmente indígenas e quilombolas, fora de outros instrumentos regulatórios.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, converte multa em obrigação de fazer (comentário pós-bloco)",
+     "ts": "0:31:42",
+     "justificativa": "entusiasta da obrigação de fazer por focar diretamente o usuário e os ODS da ONU",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "28",
+   "ts": "0:37:23",
+   "processo": "53500.026856/2024 (legenda: 53500 026 56/24; parcial)",
+   "interessado": "DB3 Serviços de Telecomunicações S.A. (antiga Georgia B Importadora e Exportadora)",
+   "assunto": "Recurso administrativo e recurso de ofício contra o despacho decisório SAF 230/2019 que reconheceu lançamento de créditos tributários do FUST, exercício 2010 (inclui multa de ofício); sustentação oral do procurador Pedro Henrique Rezende Simão",
+   "tema": [
+    "FUST",
+    "crédito tributário",
+    "recursos administrativos",
+    "sustentação oral",
+    "fiscalização e sanções"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "provido/negado (sem divergência): conhecido e negado provimento ao recurso administrativo e ao recurso de ofício; decisão encaminhada ao Ministério das Comunicações quanto ao FUNTTEL",
+   "resumo_voto": "Sem documentação contábil (notas, contratos, recibos) não se afasta a base de cálculo apurada; multa de ofício decorre de lei (art. 44, I, Lei 9.430/96) e da súmula 27 da Anatel; juros pela Selic; remessa ao MCom para cobrança do FUNTTEL.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, conhece e nega provimento a ambos os recursos",
+     "ts": "0:40:51",
+     "justificativa": "ônus da prova do contribuinte; sem documentação contábil não se altera o lançamento; multa de ofício é imposição legal sem margem discricionária",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:54:40",
+     "justificativa": "sedutores os argumentos da sustentação, mas não há documentação comprobatória nos autos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o relator",
+     "ts": "0:55:09",
+     "justificativa": "juros e multa decorrem de previsão legal a que a Anatel está vinculada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator",
+     "ts": "0:56:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "0:57:11",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "36",
+   "ts": "0:57:42",
+   "processo": "53504.007166/2011 (legenda: 53504 007 1666 2011; parcial)",
+   "interessado": "Sky Serviços de Banda Larga Ltda.",
+   "assunto": "Recurso contra o despacho SAF 576/2022 que manteve parcialmente créditos tributários do FUST (exercícios 2007 e 2008) sobre contas Outras Receitas e Receitas diferidas; sustentação oral do procurador Rafael de Paula Gomes",
+   "tema": [
+    "FUST",
+    "crédito tributário",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "provido/negado (sem divergência): conhecido e negado provimento, mantido integralmente o despacho",
+   "resumo_voto": "Natureza gerencial das contas não dispensa comprovação documental; ausência de notas fiscais e contratos impede excluir as receitas da base do FUST; ônus da prova é da recorrente.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:04:00",
+     "justificativa": "falta documentação comprobatória; ônus da prova da recorrente",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:12:36",
+     "justificativa": "natureza da receita não altera a base; argumentação da Sky não comprovada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:12:49",
+     "justificativa": "ausência de documentos impede afastar as receitas; fiscalização minuciosa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o relator",
+     "ts": "1:14:13",
+     "justificativa": "reflexões da sustentação estão refletidas na análise do relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "1:14:21",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista-2",
+   "ts": "1:14:40",
+   "processo": "53500.113347/2023 (legenda: 53500 11 3347 2023; parcial)",
+   "interessado": "Oi S.A., Telefônica Brasil S.A. e Claro S.A. (TIM e Conexis citadas no tema)",
+   "assunto": "Pedidos de anulação de ato normativo contra o Acórdão 300 (novo RGC, RCD 930); vista de Alexandre Freire. Relator original Raphael Garcia votou pela improcedência",
+   "tema": [
+    "RGC / direitos do consumidor",
+    "anulação de ato normativo",
+    "regulação normativa",
+    "ciências comportamentais (nudges)",
+    "voto-vista"
+   ],
+   "relator": "Raphael Garcia",
+   "resultado": "convertido em diligência (proposta do vistor Alexandre Freire, 30 dias, estudo de aplicação de insights comportamentais no manual operacional)",
+   "resumo_voto": "Vistor propôs converter em diligência: SUE com SRC e CAD mobilizam o grupo de pesquisa em ciências comportamentais (NUDGE LAB) para avaliar em 30 dias a viabilidade de aplicar insights comportamentais nas disposições questionadas (arts. 31, 36, 74 e outros) em caso de anulação. Presidente propôs promulgar e depois colher os votos dos demais.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: converte em diligência",
+     "ts": "1:15:30",
+     "justificativa": "anulação não é via adequada para revisar mérito do RGC; áreas técnicas apontaram problemas de clareza nas ofertas; ciências comportamentais podem harmonizar interesses de usuários e prestadoras",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o vistor (diligência)",
+     "ts": "1:39:26",
+     "justificativa": "matéria de autoexplicação; sugere promulgação direta nesses casos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha o vistor (diligência)",
+     "ts": "1:45:23",
+     "justificativa": "anulação seria decisão inédita na história da Anatel e criaria precedente imprevisível; apoia aprofundar a análise",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o vistor",
+     "ts": "1:48:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o vistor (diligência)",
+     "ts": "1:48:15",
+     "justificativa": "aprova conversão em diligência nos termos da análise de Alexandre Freire",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista-3",
+   "ts": "1:21:32",
+   "processo": "53500.021662/2019 (legenda: 53500 02166 2019; parcial)",
+   "interessado": "Anatel (revisão do RTAC, regulamento de TAC, Res. 629/2013)",
+   "assunto": "Projeto de revisão do Regulamento de Celebração e Acompanhamento de TAC; relator Artur Coimbra, vistas de Vicente Aquino e depois Alexandre Freire",
+   "tema": [
+    "TAC / termo de ajustamento de conduta",
+    "regulação normativa",
+    "consensualidade",
+    "fiscalização e sanções",
+    "voto-vista"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "convertido em diligência (proposta do vistor Alexandre Freire, 90 dias)",
+   "resumo_voto": "Vistor propõe diligência de 90 dias: SPR com SCO produzem tabela anual (2010-2024) de processos sancionadores, TACs, judicialização etc., e o CADI realiza workshop com academia e sociedade civil. Pede ainda à Procuradoria cultura de consensualidade nas obrigações de fazer. Artur ratifica seu voto da análise 63 pois seu mandato acaba antes.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "voto-vista: converte em diligência (90 dias)",
+     "ts": "1:21:32",
+     "justificativa": "necessidade de mais dados sobre efetividade do TAC; art. 26 da LINDB e acordos substitutivos de sanção",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o vistor (diligência)",
+     "ts": "1:39:26",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha a diligência, ratifica seu voto (análise 63)",
+     "ts": "1:41:41",
+     "justificativa": "mandato termina antes do prazo da diligência; quer registrar as propostas da sua análise",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "acompanha o vistor",
+     "ts": "1:43:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o vistor (diligência)",
+     "ts": "1:43:35",
+     "justificativa": "aprova conversão em diligência nos termos da análise de Alexandre Freire",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "53",
+   "ts": "1:48:37",
+   "processo": "53500.083028/2023 (legenda: 53500 083 028 2023; parcial)",
+   "interessado": "TIM S.A., Oi S.A., Telefônica Brasil S.A., Conexis Brasil Digital e TelComp",
+   "assunto": "Recursos contra despachos da SRC (10/06/2024) que aprovaram capítulos do Manual Operacional do RGC (Grupo de Implantação); destaque próprio de Cristiana Camarate",
+   "tema": [
+    "RGC / direitos do consumidor",
+    "recursos administrativos",
+    "manual operacional",
+    "ofertas / oferta acessória",
+    "chamadas publicitárias",
+    "atendimento digital"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relatora propõe provimento parcial: grupo de implantação edita capítulo sobre oferta acessória; avaliação do ressarcimento por indisponibilidade; plataforma setorial para registro de consumidores que não querem chamadas publicitárias; documento de cobrança pode trazer oferta sem fidelização em vez de data passada; demais recursos indeferidos. Artur antecipou o voto favorável por estar com mandato próximo do fim.",
+   "votos": [
+    {
+     "diretor": "Cristiana Camarate",
+     "voto": "relator, provimento parcial",
+     "ts": "1:48:37",
+     "justificativa": "caminho do consenso; maioria dos capítulos sem recurso; indefere pontos que contrariam o tempo e a informação do consumidor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "2:10:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "antecipa voto: acompanha a relatora",
+     "ts": "2:10:50",
+     "justificativa": "mandato perto do fim; ajustes e adiamento da vigência do RGC atendem às preocupações do setor; oferta acessória traz segurança",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "Itens 6 e 13 (pauta Vicente Aquino)",
+   "relator": "Vicente Aquino",
+   "motivo": "retirados de pauta pelo relator",
+   "ts": "0:17:55"
+  },
+  {
+   "item": "Item 31 (pauta Alexandre Freire)",
+   "relator": "Alexandre Freire",
+   "motivo": "retirado de pauta",
+   "ts": "0:17:55"
+  },
+  {
+   "item": "Itens 55, 56 e 57 (pauta Cristiana Camarate)",
+   "relator": "Cristiana Camarate",
+   "motivo": "retirados de pauta",
+   "ts": "0:17:55"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo parciais e nomes distorcidos (ex.: Rafael/Raphael Garcia, DB3).",
+  "Presidente não nomeado na legenda: voto atribuído a Baigorri (Presidente em 2024, conforme mandatos.json) com confianca media; inferência.",
+  "Falantes não identificados na legenda: votos atribuídos pelo contexto (Presidente chama cada conselheiro pelo nome).",
+  "Itens do bloco unânime (cerca de 60 itens) não têm assunto nem votos individuais na transcrição; só os itens comentados após o bloco (14, 21, guilhotina, 38, 45) foram registrados, com ts aproximado e relatoria inferida pela pauta do conselheiro.",
+  "Número do item da guilhotina regulatória não dito; relatoria final incerta.",
+  "Nos itens 28 e 36 e nas vistas os ts do voto do relator e de seguidores são aproximados.",
+  "Item 53: votos de Alexandre Freire, Cristiana e Presidente sobre o mérito não ocorreram (vista concedida); Artur antecipou voto."
+ ]
+}

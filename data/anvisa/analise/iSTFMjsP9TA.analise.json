@@ -1,0 +1,479 @@
+{
+ "meta": {
+  "video_id": "iSTFMjsP9TA",
+  "fonte": "legenda automática do YouTube com marcador só no início; ts obtidos por busca de trechos na transcrição, aproximados (votos de seguidores especialmente); ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3ª Reunião Ordinária Pública de 2023",
+  "data": "2023-03-16",
+  "formato": "videoconferência, transmitida no YouTube",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Alex Campos",
+   "Daniel Meirelles"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aberta às 10:10 e encerrada às 15:28 de 16/03/2023 (pausa por falha de áudio; retomada às 14:23 durante o voto de Alex Campos no item 2.1.1).",
+   "Dia do Ouvidor: manifestações dos diretores sobre ouvidoria (titular vago há quase 2 anos), vacinas e necessidade de concurso.",
+   "Daniel Meirelles participou em missão fora de Brasília, por videoconferência.",
+   "Retirados de pauta pelo Diretor-Presidente: 3.11.1 e 3.11.2 (pedido de desistência do recorrente). Retirados por Meiruze Freitas: 2.2.1, 2.3.1, 3.2.21 (número incerto), 3.2.7.1 e 3.27.2 (números incertos).",
+   "Manifestações orais gravadas para os itens 3.2.11 e 3.3.7 P1; recorrentes dos itens 3.2.7 P4, 3.2.7 P5 e 3.5.5 P1 pediram deliberação presencial (RDC 522/2021, art. 3º), logo vão à reunião seguinte.",
+   "Demais recursos administrativos foram para circuito deliberativo (5 dias úteis), fora deste vídeo."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1.1 e 2.4.1",
+   "ts": "0:23:49",
+   "processo": "25351.915215/2022-66",
+   "interessado": "Anvisa (2ª Diretoria; GGMED e GGBIO)",
+   "assunto": "Abertura de processo regulatório e proposta de RDC para prorrogar até 31/03/2024 a vigência da RDC 750/2022 (procedimento otimizado temporário de análise com uso de análises de autoridade reguladora estrangeira equivalente, reliance, para registro e pós-registro de medicamentos e produtos biológicos e CADIFA)",
+   "tema": [
+    "regulação normativa",
+    "registro de medicamentos",
+    "reliance / autoridade reguladora estrangeira equivalente",
+    "fila de análise de petições",
+    "produtos biológicos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Vigência de 180 dias foi insuficiente para avaliar o impacto; adesão baixa (menos de 10% das petições da fila de eficácia e segurança); resultados preliminares positivos (ex.: registro em 100 dias contra média de 315 em biológicos); prorrogação até 31/03/2024 ou até a IN decorrente da CP 1108/2022, que revogará a RDC; dispensa de AIR e consulta pública; monitoramento simplificado do resultado regulatório.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "0:25:27",
+     "confianca": "alta",
+     "justificativa": "Prorrogação dá tempo para o setor entender a norma e para a área técnica consolidar a CP 1108/2022; cita projetos-piloto da GGBIO que reduziram filas."
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra a relatora",
+     "ts": "0:55:45",
+     "confianca": "media",
+     "justificativa": "Destaca empenho da Dicol com as filas e a avaliação de resultado regulatório pactuada."
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra",
+     "ts": "0:58:30",
+     "confianca": "media",
+     "justificativa": "Lembra a ampla discussão da norma; anuncia proposta de regulamento sobre certificação de BPF de empresas internacionais."
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:05:00",
+     "confianca": "media",
+     "justificativa": "Reliance é primeira experiência da Anvisa; baixa adesão pede mais tempo; falta de servidores."
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha na íntegra a relatoria",
+     "ts": "1:10:26",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "1:10:45",
+   "processo": "25351.935594/2022-36",
+   "interessado": "Anvisa (3ª Diretoria; GGTOX)",
+   "assunto": "Proposta de IN para alterar 15 monografias de ingredientes ativos na relação de agrotóxicos, saneantes desinfestantes e preservativos de madeira (IN 103/2021)",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos / toxicologia",
+    "monografias de ingredientes ativos",
+    "consulta pública"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Atualização periódica de 15 monografias (ex.: acefato, LMR no algodão), com base em parecer da GGTOX; CP 1133/2022 sem contribuições.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova",
+     "ts": "1:10:45",
+     "confianca": "alta",
+     "justificativa": "Atualização periódica nos termos do parecer da GGTOX; CP sem contribuições."
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:15:13",
+     "confianca": "media",
+     "justificativa": "Verificou a regularidade do processo regulatório."
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:16:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:16:40",
+     "confianca": "media",
+     "justificativa": "Atualização constante favorece a segurança alimentar."
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha na íntegra",
+     "ts": "1:17:04",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.3",
+   "ts": "1:17:15",
+   "processo": "25351.933311/2022-11",
+   "interessado": "Anvisa (3ª Diretoria; GGTOX)",
+   "assunto": "Proposta de IN para incluir monografia de ingrediente ativo (b61) na relação de agrotóxicos, saneantes desinfestantes e preservativos de madeira (IN 103/2021)",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos / toxicologia",
+    "monografias de ingredientes ativos",
+    "consulta pública"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Inclusão de monografia com base em parecer da GGTOX, após consulta pública; tratado em conjunto com o outro item (2.4.3 e 2.4.4, voto 38 da DIRE3).",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova",
+     "ts": "1:17:15",
+     "confianca": "alta",
+     "justificativa": "Atualização periódica; uso seguro das substâncias; rito com consulta pública."
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:20:50",
+     "confianca": "media",
+     "justificativa": "Elogia a qualidade dos processos e o cumprimento do rito regulatório."
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto do relator",
+     "ts": "1:21:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:21:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "1:21:48",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.4",
+   "ts": "1:17:17",
+   "processo": "25351.932179/2022-(número incerto)",
+   "interessado": "Anvisa (3ª Diretoria; GGTOX)",
+   "assunto": "Proposta de IN para incluir monografia de ingrediente ativo (s22) na relação de agrotóxicos, saneantes desinfestantes e preservativos de madeira (IN 103/2021)",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos / toxicologia",
+    "monografias de ingredientes ativos",
+    "consulta pública"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Inclusão de monografia com base em parecer da GGTOX, após consulta pública; tratado em conjunto com o outro item (2.4.3 e 2.4.4, voto 38 da DIRE3).",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova",
+     "ts": "1:17:15",
+     "confianca": "alta",
+     "justificativa": "Atualização periódica; uso seguro das substâncias; rito com consulta pública."
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:20:50",
+     "confianca": "media",
+     "justificativa": "Elogia a qualidade dos processos e o cumprimento do rito regulatório."
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto do relator",
+     "ts": "1:21:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:21:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "1:21:48",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.5",
+   "ts": "1:21:55",
+   "processo": "25351.930012/2022-45",
+   "interessado": "Anvisa (GGFIS); medicamentos à base de gangliosídeos",
+   "assunto": "Proposta de RDC para revogar a RDC 624/2022 (controle da importação de matérias-primas, fabricação, distribuição, comercialização, prescrição e aplicação de medicamentos à base de gangliosídeos)",
+   "tema": [
+    "regulação normativa",
+    "revogação de norma / revisaço",
+    "medicamentos",
+    "vigilância sanitária"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Exaurimento dos efeitos da RDC 274/2004; áreas técnicas (GGFIS, GGMED, GGPAF, GFARM, GGBIO) sem objeção; parecer da Procuradoria; revogação imediata. Relator participou em missão no exterior.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "1:22:51",
+     "confianca": "alta",
+     "justificativa": "Respaldo técnico e jurídico; exaurimento dos efeitos da norma; instrumentos regulatórios gerais suficientes para mitigar o risco."
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra",
+     "ts": "1:33:00",
+     "confianca": "media",
+     "justificativa": "Matéria sorteada no fim de 2022 e conduzida rapidamente."
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "1:34:00",
+     "confianca": "media",
+     "justificativa": "Elogia o esforço do relator, em missão internacional, e o cuidado regulatório."
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:36:18",
+     "confianca": "media",
+     "justificativa": "Simplificar sem retirar controles necessários; revogar regra obsoleta."
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "1:37:30",
+     "confianca": "media",
+     "justificativa": "Destaca a importância dos gangliosídeos na cirurgia vascular."
+    }
+   ]
+  },
+  {
+   "id": "3.5.7.1",
+   "ts": "1:38:20",
+   "processo": "expediente 2715947/22-4 (número incerto)",
+   "interessado": "RC Premium Comércio, Importadora e Exportadora (EPP)",
+   "assunto": "Recurso administrativo (2ª instância) contra indeferimento de renovação de registro de produto fumígeno (charuto Dom Pepim Garcia) por ausência de laudos analíticos exigidos pela RDC 559/2021 (antiga RDC 226/2018); apreciado em conjunto com o outro recurso",
+   "tema": [
+    "recursos administrativos",
+    "produtos fumígenos / tabaco",
+    "fiscalização e sanções",
+    "exigência de laudos analíticos"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "recurso conhecido e não provido (indeferimento da renovação mantido)",
+   "unanime": true,
+   "resumo_voto": "Laudos de tabaco total (e corrente primária para charutos) são obrigatórios; prazos prorrogados duas vezes; setor não apresentou cronograma; empresas podem contratar laboratório; precedentes da Dicol de 7/12/2022 (voto de Torres) e de outros relatores negaram provimento.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:38:20",
+     "confianca": "alta",
+     "justificativa": "Ausência de documentação obrigatória, já entregue por outras empresas, e existência de precedentes da Dicol."
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "2:01:00",
+     "confianca": "media",
+     "justificativa": "Tema praticamente pacificado; sugere caminhar para súmulas."
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:01:40",
+     "confianca": "media",
+     "justificativa": "Segue os precedentes; laudos necessários, opção regulatória da agência."
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "2:02:40",
+     "confianca": "media",
+     "justificativa": "Não há mais o que discutir sobre a necessidade do laudo."
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:03:27",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.5.7.2",
+   "ts": "1:38:20",
+   "processo": "expedientes 24539 78/22-5 e 24539 96/22-9 (números incertos)",
+   "interessado": "Genev Cigars Importação e Comercialização Ltda",
+   "assunto": "Recurso administrativo (2ª instância) contra indeferimento de renovação de registro de produto fumígeno (charuto Davidoff Winston Churchill) por ausência de laudos analíticos exigidos pela RDC 559/2021 (antiga RDC 226/2018); apreciado em conjunto com o outro recurso",
+   "tema": [
+    "recursos administrativos",
+    "produtos fumígenos / tabaco",
+    "fiscalização e sanções",
+    "exigência de laudos analíticos"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "recurso conhecido e não provido (indeferimento da renovação mantido)",
+   "unanime": true,
+   "resumo_voto": "Laudos de tabaco total (e corrente primária para charutos) são obrigatórios; prazos prorrogados duas vezes; setor não apresentou cronograma; empresas podem contratar laboratório; precedentes da Dicol de 7/12/2022 (voto de Torres) e de outros relatores negaram provimento.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:38:20",
+     "confianca": "alta",
+     "justificativa": "Ausência de documentação obrigatória, já entregue por outras empresas, e existência de precedentes da Dicol."
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "2:01:00",
+     "confianca": "media",
+     "justificativa": "Tema praticamente pacificado; sugere caminhar para súmulas."
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:01:40",
+     "confianca": "media",
+     "justificativa": "Segue os precedentes; laudos necessários, opção regulatória da agência."
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "2:02:40",
+     "confianca": "media",
+     "justificativa": "Não há mais o que discutir sobre a necessidade do laudo."
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:03:27",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.1.3.1",
+   "ts": "2:03:36",
+   "processo": "27610.017736/2009-36 (número incerto na legenda)",
+   "interessado": "Grupo Cathering / Internacional Meal Company Alimentação S.A.",
+   "assunto": "Pedido de revisão de ato contra decisão da Dicol que manteve multa (R$ 4.000) por infração à RDC 2/2003, art. 11 (informações de horário e temperatura de alimentos no veículo transportador de comissaria de aeronave)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "multa",
+    "alimentos / transporte aéreo (comissaria)"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "pedido de revisão julgado improcedente (multa mantida)",
+   "unanime": true,
+   "resumo_voto": "Sem fato novo, circunstância relevante, ilegalidade ou erro da administração; esfera administrativa exaurida.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, julga improcedente o pedido de revisão",
+     "ts": "2:03:36",
+     "confianca": "alta",
+     "justificativa": "Recorrente não comprovou erro ou ilegalidade; não há fato novo; mérito já apreciado pela Dicol."
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "2:07:44",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:07:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:07:57",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:08:07",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3.11.1 e 3.11.2",
+   "motivo": "Retirados pelo Diretor-Presidente para análise do pedido de desistência do recorrente."
+  },
+  {
+   "id": "2.2.1",
+   "motivo": "Retirado de pauta pela diretora Meiruze Freitas."
+  },
+  {
+   "id": "2.3.1",
+   "motivo": "Retirado de pauta pela diretora Meiruze Freitas."
+  },
+  {
+   "id": "3.2.21 / 3.2.7.1 / 3.27.2 (numeração incerta)",
+   "motivo": "Retirados de pauta pela diretora Meiruze Freitas; números ditos de forma confusa na legenda."
+  },
+  {
+   "id": "3.2.7 P4, 3.2.7 P5 e 3.5.5 P1",
+   "motivo": "Recorrentes pediram deliberação em reunião presencial; incluídos na pauta da reunião subsequente."
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com marcador de tempo só no início: ts de votos de quem acompanha o relator são aproximados (confiança media).",
+  "O cabeçalho do .md lista falantes inferidos incorretos (Fernando Garcia, Renato Porto, Thiago Campos não estavam presentes); presença conferida pela fala do Presidente.",
+  "«Daniel Pereira» mapeado para Daniel Meirelles; «Alex Machado Campos» para Alex Campos; «Rômison Rodrigues Mota» para Rômison Mota; «Meiruze de Souza Freitas» para Meiruze Freitas.",
+  "Números de processo e expediente ditos de forma truncada; os marcados como incertos podem estar errados. Os votos finais nos itens 3.5.7 e demais itens são inferidos pela fala do Presidente («acompanho»/«aprovado por unanimidade») e pela sequência de falas.",
+  "Itens 2.4.3 e 2.4.4 e 3.5.7.1 e 3.5.7.2 foram tratados em conjunto; registrados separadamente com a mesma votação.",
+  "Os recursos do circuito deliberativo não foram analisados; o item 3.2.11 e 3.3.7 P1 (manifestações orais) não foram deliberados neste vídeo."
+ ]
+}

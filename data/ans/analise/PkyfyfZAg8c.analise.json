@@ -1,0 +1,127 @@
+{
+ "meta": {
+  "video_id": "PkyfyfZAg8c",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3ª extraordinária",
+  "data": "2023-05-26",
+  "formato": "não informado",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente; inferido de mandatos.json)",
+  "diretores_presentes": [
+   "Alexandre Fioranelli",
+   "Paulo Rebello"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "O título do vídeo indica 2023-05-27, mas a fala de abertura cita 26 de maio de 2023; adotada 2023-05-26.",
+   "Dois itens de pauta, ambos da DIPRO (relator Alexandre Fioranelli), ambos aprovados sem divergência."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:22",
+   "processo": "",
+   "interessado": "Diretoria de Normas e Habilitação dos Produtos (DIPRO)",
+   "assunto": "Atualização do Rol de Procedimentos e Eventos em Saúde (Lei 14.307/2022): nota técnica de recomendação preliminar nº 19, UAT 97, 98 e 99 (radioterapia de intensidade modulada, IMRT, em neoplasias de pulmão, mediastino e esôfago); consulta pública de 1 a 20/06/2023 e audiência pública em 16/06/2023",
+   "tema": [
+    "planos_saude",
+    "rol de procedimentos",
+    "regulação normativa (consulta pública)",
+    "incorporação de tecnologia",
+    "radioterapia IMRT",
+    "oncologia"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Recomendação preliminar desfavorável à incorporação da IMRT (evidência de certeza muito baixa, estudos de baixa qualidade metodológica, comparador radioterapia conformada 3D já no Rol); aprova a nota técnica 19, a AIR, audiência pública em 16/06/2023, consulta pública de 20 dias e exclusão do prazo de sete dias do art. 22 da RN 548/2022.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:08:57",
+     "justificativa": "Recomendação preliminar desfavorável à incorporação da IMRT (evidência de certeza muito baixa, estudos de baixa qualidade metodológica, comparador radioterapia conformada 3D já no Rol); aprova a nota técnica 19, a AIR, audiência pública em 16/06/2023, consulta pública de 20 dias e exclusão do prazo de sete dias do art. 22 da RN 548/2022.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:09:21",
+     "justificativa": "Acompanha integralmente o voto do relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:09:39",
+     "justificativa": "Acompanha integralmente o voto do relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:09:58",
+     "justificativa": "Acompanha na integralidade o voto do relator (último a votar, presidente da sessão; atribuição inferida).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:10:50",
+   "processo": "",
+   "interessado": "Diretoria de Normas e Habilitação dos Produtos (DIPRO)",
+   "assunto": "Atualização do Rol: nota técnica de recomendação final nº 20, UAT 88 (mesilato de lenvatinibe) para carcinoma diferenciado de tireoide localmente avançado ou metastático refratário a radioiodo; resolução normativa com vacância até 03/07/2023",
+   "tema": [
+    "planos_saude",
+    "rol de procedimentos",
+    "regulação normativa (resolução normativa)",
+    "incorporação de tecnologia",
+    "oncologia",
+    "vacância de norma"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Recomendação final favorável à incorporação (sobrevida livre de progressão com certeza moderada; efeitos adversos manejáveis; necessidade não atendida); aprova relatório da consulta pública 108/2023, relatório final da COSAÚDE, nota técnica 20 e a RN, com vigência em 03/07/2023 (vacância de cerca de 30 dias, conforme parecer da Procuradoria).",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:18:16",
+     "justificativa": "Recomendação final favorável à incorporação (sobrevida livre de progressão com certeza moderada; efeitos adversos manejáveis; necessidade não atendida); aprova relatório da consulta pública 108/2023, relatório final da COSAÚDE, nota técnica 20 e a RN, com vigência em 03/07/2023 (vacância de cerca de 30 dias, conforme parecer da Procuradoria).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:18:25",
+     "justificativa": "Acompanha integralmente o voto do relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:18:44",
+     "justificativa": "Acompanha integralmente o voto do relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:18:52",
+     "justificativa": "Acompanha na integralidade o voto do relator (último a votar, presidente da sessão; atribuição inferida).",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática não nomeia os diretores que acompanham o relator: dois votos por item registrados como «não identificado» (candidatos entre os presentes: Eliane Medeiros, Maurício Nunes, Jorge Aquino; uma fala cita Dr. Eliane).",
+  "Voto atribuído a Paulo Rebello (Diretor-Presidente em 26/05/2023 segundo mandatos.json) por ser o último a votar; inferência, confiança media.",
+  "Número do processo, UAT 97/98/99 (legenda diz 90, 98, 99) e datas lidas da legenda; podem conter erros.",
+  "Minutos dos votos de seguidores aproximados; cinco diretores no quadro, mas só quatro votos audíveis."
+ ]
+}

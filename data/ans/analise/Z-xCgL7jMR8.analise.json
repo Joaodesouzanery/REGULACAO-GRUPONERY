@@ -1,0 +1,151 @@
+{
+ "meta": {
+  "video_id": "Z-xCgL7jMR8",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:09:56); ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "12ª extraordinária",
+  "data": "2024-12-13",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente; inferido de mandatos.json)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Lenise Secchin",
+   "Eliane Medeiros",
+   "Maurício Nunes",
+   "Alexandre Fioranelli",
+   "Jorge Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Título do vídeo indica 2024-12-14, mas a fala de abertura diz 13/12/2024 (encerramento diz 13/12 de 2022, erro de legenda); adotada 13/12/2024.",
+   "Dois itens, ambos aprovados."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:09:56",
+   "processo": "",
+   "interessado": "Agência Nacional de Saúde Suplementar (Consulta Pública nº 138)",
+   "assunto": "Proposta de Resolução Normativa (art. 11, I, RA 49) sobre regras de constituição e funcionamento do ambiente regulatório experimental (sandbox regulatório) na ANS; aprovação do relatório da CP 138 (NT 14)",
+   "tema": [
+    "regulação normativa (resolução, consulta pública)",
+    "sandbox regulatório",
+    "inovação",
+    "planos de saúde"
+   ],
+   "relator": "Lenise Secchin",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Relatora submeteu a aprovação do relatório da consulta pública 138 e da minuta de RN do sandbox regulatório; consulta de 9/10 a 22/11, 159 contribuições, cerca de 50% acatadas total ou parcialmente. Aprovada por todos os diretores.",
+   "votos": [
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "relator, aprova",
+     "ts": "0:25:40",
+     "justificativa": "Voto pela aprovação do relatório da CP 138 (nota técnica 14) e da proposta de RN conforme minuta; apresentação feita pela equipe técnica (Juliana Dibe).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:26:05",
+     "justificativa": "Agradeceu a apresentação e declarou: apreciado e aprovado.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:26:46",
+     "justificativa": "Parabenizou o projeto; destacou o marco legal das startups (LC 182/2021) como legislação moderna; acompanhou o voto.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:28:18",
+     "justificativa": "Parabenizou a presidência e a equipe pela excelência e robustez do trabalho; apreciado e aprovado.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:29:00",
+     "justificativa": "Disse que desde o ingresso sonhavam com um ambiente controlado para inovações; apreciado e aprovado.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:29:40",
+     "justificativa": "Presidente da sessão; conduziu e agradeceu a equipe, sem manifestação formal de voto registrada; aprovado sem oposição (inferido).",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:30:00",
+   "processo": "",
+   "interessado": "Operadoras de planos de saúde; Abrange (pleito)",
+   "assunto": "Análise de pleito da Abrange para alterar a data de corte do IDSS (usar dados do TISS enviados entre julho e outubro); Nota Técnica nº 24; informe público sobre divulgação do IDSS 2024 (ano-base 2023)",
+   "tema": [
+    "IDSS",
+    "TISS",
+    "monitoramento de dados",
+    "planos de saúde",
+    "institucional"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "aprovado (indeferimento do pleito)",
+   "unanime": true,
+   "resumo_voto": "Relator propôs indeferir o pedido de alteração da data de corte (30 de abril) do IDSS: objetivos distintos do monitoramento TISS e do IDSS, regra com mais de 8 anos, atraso e duplicidade de custos (cerca de 8 meses de processamento). Todos acompanharam.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "relator, aprova",
+     "ts": "0:34:27",
+     "justificativa": "Encaminhou aprovação da NT 24, pelo indeferimento do pedido de alteração da data de corte e continuidade dos preparativos do informe público.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:34:58",
+     "justificativa": "Acompanhou integralmente o voto pelo indeferimento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:35:15",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:35:25",
+     "justificativa": "Acompanhou integralmente o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:35:31",
+     "justificativa": "Agradeceu a apresentação e acompanhou integralmente o voto do diretor Maurício; voto atribuído ao Diretor-Presidente (inferência).",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: atribuído a Paulo Rebello (Diretor-Presidente até 21/12/2024) com confiança media/baixa.",
+  "Lenise Secchin aparece como relatora do item 1 (a legenda diz «Lenise»), mas não consta nos mandatos de 2024 em mandatos.json; presença e relatoria inferidas pelo contexto.",
+  "Número de processo não dito na legenda; item 2 citado como «311 79 724» (ilegível).",
+  "Legenda automática: nomes (Dibe, Rosana, Daniel Tostes, Abrange) podem estar errados; ts de quem acompanha são aproximados."
+ ]
+}

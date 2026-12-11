@@ -1,0 +1,232 @@
+{
+ "meta": {
+  "video_id": "oh0LlBVwk2Q",
+  "fonte": "legenda automática do YouTube; sem marcadores de tempo no .md, ts aproximados a partir de transcricoes/oh0LlBVwk2Q.json",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "938",
+  "data": "2024-11-04",
+  "formato": "presencial com participação remota de Vicente Aquino",
+  "presidente_da_sessao": "Baigorri (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Vicente Aquino",
+   "Artur Coimbra",
+   "Alexandre Freire"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Última reunião de Artur Coimbra e aniversário de 27 anos da Anatel.",
+   "Itens 9, 16 e 18 foram retirados de pauta a pedido do conselheiro Vicente Aquino.",
+   "Próxima reunião ordinária em 05/12/2024.",
+   "Item 14 (AX Global) ficou em vista; vistas por 2 itens da pauta de Artur Coimbra anunciados como em vista."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco",
+   "ts": "0:45:16",
+   "processo": "",
+   "interessado": "vários",
+   "assunto": "Itens aprovados por unanimidade sem leitura: pauta do conselheiro Vicente Aquino (itens 1 a 8, 10 a 13, 15 e 17) e pauta do conselheiro Alexandre Freire (itens 20 a 27)",
+   "tema": [
+    "bloco",
+    "itens sem destaque"
+   ],
+   "relator": "Vicente Aquino; Alexandre Freire",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Itens anunciados pela secretária como aprovados por unanimidade, sem votos individuais registrados. Alexandre Freire destacou o item 20 (modelo de termo de compromisso de atendimento de localidades do SMP, ligado ao edital 1/2024 do GIRED e ao Acórdão 203/2024, relatoria de Artur Coimbra).",
+   "votos": []
+  },
+  {
+   "id": "2",
+   "ts": "0:49:02",
+   "processo": "53500.058444/2024",
+   "interessado": "Oi S.A. em recuperação judicial",
+   "assunto": "Pedido de anuência prévia para aumento de capital e alteração da estrutura societária da Oi (voto-vista)",
+   "tema": [
+    "anuência prévia",
+    "recuperação judicial",
+    "regularidade fiscal",
+    "telecom outorga"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Vistor Vicente Aquino acompanha integralmente o relator: anuência prévia condicionada à comprovação da regularidade fiscal pela superintendência de competição, validade de 180 dias, comunicação do registro em 60 dias; acrescenta receber a carta da associação de participantes da fundação de previdência como direito de petição e indeferir os pedidos (matéria previdenciária fora da competência da agência).",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "relator, reafirma o voto com os acréscimos do vistor",
+     "ts": "0:56:30",
+     "confianca": "media",
+     "justificativa": "reafirma o voto nos termos acompanhados pelo vistor, com os acréscimos sobre a petição da associação"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha o relator, com acréscimos",
+     "ts": "0:50:00",
+     "confianca": "alta",
+     "justificativa": "concorda que estão preenchidos os requisitos de habilitação e que não há concentração; solução prudente do relator sobre regularidade fiscal alinhada à Súmula 19"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator com os acréscimos do vistor",
+     "ts": "0:56:44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha (inferido da promulgação)",
+     "ts": "0:57:00",
+     "confianca": "baixa",
+     "justificativa": "promulga a concessão da anuência prévia condicionada, nos termos do relator com os complementos do vistor"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "0:57:21",
+   "processo": "",
+   "interessado": "AX Global Indústria e Comércio de Eletrônicos e de Telecomunicações Ltda.",
+   "assunto": "Recurso contra despacho decisório 221/2023 da SCO que reviu de ofício a sanção por comercialização de produtos não homologados (multa de 444.000 e fração; valor parcialmente ininteligível na legenda)",
+   "tema": [
+    "fiscalização e sanções",
+    "homologação de produtos",
+    "recurso administrativo"
+   ],
+   "relator": "Artur Coimbra",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator propôs conhecer e negar provimento, receber memoriais como direito de petição e indeferir os pedidos: nova metodologia de dosimetria permite agravar a multa sem efeito confiscatório (PFE admitiu); atenuante de 20% aplicada às autorizações parciais. Vicente Aquino pediu vista.",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "relator: conhece e nega provimento",
+     "ts": "0:57:21",
+     "confianca": "alta",
+     "justificativa": "nova metodologia (Resolução Interna 61/2022) considera ganhos do infrator e resulta em sanção proporcional; autorizações de comercialização cobriam só parte do período"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:03:00",
+     "confianca": "alta",
+     "justificativa": "diz que o tema de produtos não homologados mereceu sempre exame mais aprofundado"
+    }
+   ]
+  },
+  {
+   "id": "3 (em vista)",
+   "ts": "1:04:06",
+   "processo": "53500.027717/2014",
+   "interessado": "BCMG Internet Ltda.",
+   "assunto": "Recurso administrativo e pedido de reavaliação contra despacho decisório da SAF que julgou procedentes lançamentos de créditos do FUST do exercício 2009 (voto-vista)",
+   "tema": [
+    "FUST",
+    "contribuição ao fundo",
+    "recurso administrativo",
+    "SCM / norma 4/95"
+   ],
+   "relator": "Cristiana Camarate",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Relatora (sessão anterior, já fora do mandato) propôs negar provimento ao recurso, receber o pedido de reavaliação como direito de petição e conceder parcialmente, revisando crédito principal e multa de ofício e comunicando o Ministério das Comunicações. Vistor Artur Coimbra acompanha integralmente; discutiu a separação entre serviço de conexão à internet (Norma 4/95) e SCM sem propor ajustes.",
+   "votos": [
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "voto-vista: acompanha a relatora",
+     "ts": "1:04:30",
+     "confianca": "alta",
+     "justificativa": "revisões dos lançamentos foram suficientes; a discussão sobre a Norma 4/95 não exige ajuste neste caso e uma mudança de modelo sem estudos poderia afetar pequenos provedores"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha a relatora",
+     "ts": "1:10:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:10:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha a relatora",
+     "ts": "1:30:00",
+     "confianca": "media",
+     "justificativa": "declarou ao final do item 19 que também acompanhava a relatora; promulgado conhecimento, negativa de provimento e revisão parcial"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "ts": "1:12:29",
+   "processo": "53500.045133/2017",
+   "interessado": "Embratel TV Sat Telecomunicações e Claro S.A.",
+   "assunto": "Recursos contra despacho decisório 255/2022 da SCO que aplicou sanção por descumprimento do RGC; proposta de conversão da multa em obrigação de fazer de capacitação de mulheres em vulnerabilidade, incluindo refugiadas",
+   "tema": [
+    "fiscalização e sanções",
+    "RGC / direitos do consumidor",
+    "obrigação de fazer / consensualidade",
+    "conectividade significativa",
+    "recurso administrativo"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "provido/negado (sem divergência): provimento parcial",
+   "resumo_voto": "Relator conheceu e deu provimento parcial, revisando a multa para R$ 3.928.594,58 e convertendo-a em obrigação de fazer (capacitação de cerca de 2.000 mulheres em situação de vulnerabilidade, 78 horas, 4 módulos, doação de celular com linha Claro), com suspensão da exigibilidade e recomposição da multa se descumprida. Demais conselheiros acompanham integralmente.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, provimento parcial e conversão em obrigação de fazer",
+     "ts": "1:12:29",
+     "confianca": "alta",
+     "justificativa": "consensualidade e inclusão digital; descartou nulidade por identificação do infrator e prescrição; sem negociação do valor da multa"
+    },
+    {
+     "diretor": "Artur Coimbra",
+     "voto": "acompanha integralmente",
+     "ts": "1:43:27",
+     "confianca": "alta",
+     "justificativa": "parabeniza o relator pela inovação"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:44:30",
+     "confianca": "alta",
+     "justificativa": "louva a iniciativa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente",
+     "ts": "1:45:20",
+     "confianca": "alta",
+     "justificativa": "elogia a inovação e o diálogo com os gabinetes e áreas técnicas"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "9",
+   "motivo": "retirada de pauta, destaque de Vicente Aquino"
+  },
+  {
+   "id": "16",
+   "motivo": "retirada de pauta, destaque de Vicente Aquino"
+  },
+  {
+   "id": "18",
+   "motivo": "retirada de pauta, destaque de Vicente Aquino"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática, sem marcadores de tempo internos: todos os ts são aproximados.",
+  "Presidente da sessão não nomeado como votante; Carlos Baigorri inferido como Diretor-Presidente na data (confianca media/baixa nos votos dele).",
+  "Voto de Baigorri nos itens 2 e 3 inferido da promulgação e de fala posterior.",
+  "Números de processo parcialmente ininteligíveis (item 14 sem número; item 2 pode ser 53500.058444/2024).",
+  "Cristiana Camarate (relatora do item 3) já não integrava o Conselho; seu voto foi dado em sessão anterior e não consta aqui.",
+  "Itens 1 a 27 em bloco não têm votos individuais; detalhes dos itens 9, 16 e 18 não localizados."
+ ]
+}

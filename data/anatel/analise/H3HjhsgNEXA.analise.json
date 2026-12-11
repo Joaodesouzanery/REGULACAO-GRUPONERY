@@ -1,0 +1,73 @@
+{
+  "meta": {"video_id": "H3HjhsgNEXA", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "927", "data": "2023-11-09", "formato": "presencial/transmitida",
+    "presidente_da_sessao": "Carlos Baigorri (Diretor-Presidente)",
+    "diretores_presentes": ["Baigorri", "Vicente Aquino", "Artur Coimbra", "Alexandre Freire"],
+    "ausentes": ["Moisés Moreira (relator do item PV3, não aparece como presente na sessão)"],
+    "observacoes": ["Reunião ordinária curta («sessão a jato»); próxima reunião ordinária em 12/12/2023.", "Aprovada a ata da reunião extraordinária 25 de 24/10/2023.", "Na sessão só houve leitura de dois itens destacados (pedido de vista 1 e 3); demais itens aprovados em bloco por unanimidade; item 8 do Conselheiro Artur Coimbra retirado de pauta."]
+  },
+  "itens": [
+    {
+      "id": "extrapauta", "ts": "0:01:40",
+      "processo": "", "interessado": "",
+      "assunto": "Extrapauta: seminário sobre redes comunitárias (22/11, Vicente Aquino); fiscalização de produtos não homologados em Extrema/MG e multas de R$ 28 milhões por chamadas massivas (Artur Coimbra); portaria da GECC, visitas a regionais PE/CE e webinar sobre sandbox regulatório (Alexandre Freire)",
+      "tema": ["institucional", "fiscalização e sanções", "redes comunitárias", "pirataria / produtos não homologados", "chamadas massivas abusivas"],
+      "relator": "", "resultado": "informe sem deliberação",
+      "resumo_voto": "Comunicados dos conselheiros: seminário de redes comunitárias com visita a comunidade quilombola em Cavalcante/GO; 112 mil produtos irregulares retidos em centro de distribuição em Extrema/MG; cinco PADOs de chamadas massivas com multas somando R$ 28 milhões; portaria 2727 (gratificação por encargo de curso ou concurso); webinar de sandbox regulatório.",
+      "votos": []
+    },
+    {
+      "id": "bloco", "ts": "0:20:22",
+      "processo": "", "interessado": "",
+      "assunto": "Itens aprovados em bloco: pauta de Vicente Aquino (item 1), Artur Coimbra (itens 5 a 7 e 9 a 13), Alexandre Freire (itens 14 a 18) e prorrogação do pedido de vista nº 2 por 120 dias; item 8 retirado de pauta",
+      "tema": ["bloco sem leitura"],
+      "relator": "", "resultado": "aprovado sem divergência registrada (anunciados como aprovados por unanimidade; sem votos individuais)",
+      "resumo_voto": "Secretária do Conselho anunciou os itens aprovados por unanimidade, a retirada do item 8 da pauta do Conselheiro Artur Coimbra e a prorrogação de prazo do pedido de vista nº 2 por 120 dias.",
+      "votos": []
+    },
+    {
+      "id": "18", "ts": "0:21:09",
+      "processo": "", "interessado": "Anatel (regulamento de coleta de dados setoriais)",
+      "assunto": "Consulta pública por 45 dias da proposta de atualização do Regulamento de Coleta de Dados Setoriais (item 25 da agenda regulatória 2023/2024)",
+      "tema": ["regulação normativa", "consulta pública", "agenda regulatória", "proteção de dados / LGPD"],
+      "relator": "", "resultado": "aprovado sem divergência registrada (aprovado em bloco por unanimidade)",
+      "resumo_voto": "Alexandre Freire destacou, entre os itens aprovados, a consulta pública: parecer favorável da PFE/Anatel, ajustes terminológicos, aderência à LGPD, ESG, Agenda 2030, OCDE e Proreg, e contribuição da encarregada de dados Maria Lúcia Valadares. Relator não identificado com clareza na legenda.",
+      "votos": []
+    },
+    {
+      "id": "Vista 1", "ts": "0:30:15",
+      "processo": "53500.012166/2019", "interessado": "Anatel (Regulamento de TAC)",
+      "assunto": "Revisão do regulamento de celebração e acompanhamento de Termos de Compromisso de Ajustamento de Conduta (TAC), item 8 da agenda regulatória 2021-2022; pautado na reunião 918",
+      "tema": ["regulação normativa", "fiscalização e sanções (TAC)", "agenda regulatória"],
+      "relator": "Artur Coimbra", "resultado": "convertido em diligência",
+      "resumo_voto": "Vicente Aquino, que havia pedido vista, propôs converter em diligência (15 dias) para que SPR e SCO avaliem as consequências de permitir ajuste de condutas irregulares após a admissão e antes da celebração do TAC, e a possibilidade de o Conselho analisar admissibilidade de processos que ele mesmo já rejeitou em requerimento anterior. Presidente promulgou a conversão em diligência.",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "voto-vista: converte o feito em diligência (15 dias)", "ts": "0:30:30", "justificativa": "necessário avaliar as consequências de ajustar condutas irregulares após a admissão e antes do TAC e a reanálise de admissibilidade já rejeitada; prazo curto para não atrasar o instrumento", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "promulga a conversão em diligência", "ts": "0:35:00", "justificativa": "", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "Vista 3", "ts": "0:35:21",
+      "processo": "53500.006460/2023", "interessado": "Anatel (SOR/SPR)",
+      "assunto": "Projeto piloto de ambiente regulatório experimental (sandbox regulatório) para uso temporário de radiofrequências por sistemas satelitais em aplicações Direct to Device; pautado na reunião 926",
+      "tema": ["sandbox regulatório", "direct to device", "outorga / espectro", "transparência / sigilo de documentos", "regulação normativa"],
+      "relator": "Moisés Moreira", "resultado": "pedido de vista (Alexandre Freire): prazo prorrogado por 90 dias e restrição de acesso suspensa",
+      "resumo_voto": "Alexandre Freire, vistor, ouviu a PFE e propôs suspender a restrição de acesso aos documentos preparatórios (informe 10/2023 da SOR e minuta de ato), conforme jurisprudência da agência (acórdãos 58/2023 e 278) e a LAI; pediu prorrogação da vista por 90 dias, com apresentação prevista para 12/12/2023. Presidente determinou a publicização e prorrogou a vista.",
+      "votos": [
+        {"diretor": "Alexandre Freire", "voto": "pede vista (prorrogação por 90 dias) e propõe publicizar os documentos preparatórios", "ts": "0:36:00", "justificativa": "sigilo é medida excepcional (art. 37 do regimento interno, LAI); jurisprudência recente da agência favorece publicidade", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "determina a publicização e prorroga a vista por 90 dias", "ts": "0:41:16", "justificativa": "", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "8", "assunto": "Item 8 da pauta do Conselheiro Artur Coimbra, retirado de pauta (processo não identificado na legenda)"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática: números de processos e nomes podem estar errados.",
+    "Presidente da sessão: Carlos Baigorri (nomeado na fala de abertura); votos dele nos itens de vista inferidos do ato de promulgação, confiança media.",
+    "Itens do bloco (1, 5-7, 9-14, 15-17) não têm assunto nem votos na gravação; só o item 18 foi comentado por Alexandre Freire. O relator do item 18 não ficou claro.",
+    "Artur Coimbra, relator do Vista 1, não se manifestou na sessão; Moisés Moreira (relator do Vista 3) não aparece na sessão.",
+    "ts dos votos no Vista 1 e 3 aproximados a partir dos marcadores da transcrição; ts do extrapauta aproximado."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+ "meta": {"video_id": "9Cc1CDuaaRI", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "5ª Reunião Extraordinária", "data": "2025-05-23", "formato": "presencial/híbrido (Maurício Nunes participou remotamente)",
+  "presidente_da_sessao": "Carla Soares (Diretora-Presidente Interina)",
+  "diretores_presentes": ["Carla Soares", "Eliane Medeiros", "Maurício Nunes", "Jorge Aquino", "Alexandre Fioranelli"],
+  "ausentes": [],
+  "observacoes": ["Título do vídeo traz 2025-05-24, mas a abertura fala em sexta-feira, 23 de maio de 2025; adotada a data da fala.", "Última reunião de Alexandre Fioranelli (mandato termina em 25/05/2025); a primeira parte é de homenagens.", "3 itens deliberados, todos por unanimidade, todos relatados por Alexandre Fioranelli (DIPRO).", "Maurício Nunes participou remotamente por compromisso anterior."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:32:24", "processo": "", "interessado": "GCITS/DIPRO",
+   "assunto": "Nota Técnica de Recomendação Final nº 16: atualização do Rol (UAT 144 dupilumabe para rinossinusite crônica com polipose nasal grave; UAT 149 painel NGS para DNA tumoral circulante EGFR/ALK em câncer de pulmão; UAT 150 sotorasibe, câncer de pulmão com KRAS G12C); relatório da CP 152 e AP 53",
+   "tema": ["atualização do Rol de procedimentos", "incorporação de tecnologias em saúde", "participação social (consulta e audiência públicas)", "CP 152", "COSAÚDE"],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado",
+   "resumo_voto": "Relator acolhe a NT 16/GCITS: aprova o relatório de consolidação da participação social (CP 152), os relatórios finais da COSAÚDE e a NT de recomendação final; vota pela não incorporação das UAT 144, 149 e 150 ao Rol (recomendação desfavorável mantida, por evidências, custo-efetividade e impacto orçamentário). Demais diretores acompanham.",
+   "votos": [
+    {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova (não incorporação das 3 tecnologias)", "ts": "0:42:40", "justificativa": "Acolhe integralmente a NT 16 da GCITS; pela não incorporação de dupilumabe, painel NGS e sotorasibe pelas razões da nota técnica.", "confianca": "alta"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:44:40", "justificativa": "Agradece a apresentação e acompanha o relator.", "confianca": "media"},
+    {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:44:48", "justificativa": "Agradece a apresentação e acompanha o voto do relator.", "confianca": "media"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:44:59", "justificativa": "Acompanha o relator.", "confianca": "media"},
+    {"diretor": "Carla Soares", "voto": "acompanha o relator", "ts": "0:45:03", "justificativa": "Acompanha o voto do relator (voto da presidência, inferido).", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:45:17", "processo": "", "interessado": "DIPRO",
+   "assunto": "Sandbox regulatório (plano para consultas médicas estritamente eletivas e exames; RN 621/2024): instalação de câmara técnica e suspensão da tramitação até o trânsito em julgado no STJ (AREsp 2183704/SP)",
+   "tema": ["sandbox regulatório / ambiente regulatório experimental", "câmara técnica", "RN 621", "judicialização (IDEC, STJ)", "planos de saúde"],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado",
+   "resumo_voto": "Relator vota pela instauração de câmara técnica plural (CAN, diretorias, associação de servidores) para examinar a proposta e pela suspensão do feito, após a câmara técnica, até o trânsito em julgado da decisão da Segunda Turma do STJ. Todos acompanham.",
+   "votos": [
+    {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova", "ts": "0:50:20", "justificativa": "Contribuições da participação social indicaram necessidade de aprofundamento técnico; câmara técnica plural; suspensão cautelar para evitar interpretações divergentes e preservar segurança jurídica; liminar do IDEC foi indeferida pela 19ª Vara Cível Federal de SP.", "confianca": "alta"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:51:00", "justificativa": "Louva a iniciativa e a participação dos servidores e do setor; espera mais segurança jurídica.", "confianca": "media"},
+    {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:51:25", "justificativa": "Parabeniza a ampliação do debate público pela câmara técnica.", "confianca": "media"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:51:45", "justificativa": "Destaca a reafirmação da autoridade regulatória da ANS reconhecida pelo Judiciário.", "confianca": "media"},
+    {"diretor": "Carla Soares", "voto": "acompanha o relator", "ts": "0:52:15", "justificativa": "Destaca o compromisso com a regulação responsiva e a construção coletiva (voto da presidência, inferido).", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:53:13", "processo": "", "interessado": "GCITS/DIPRO",
+   "assunto": "Proposta de RN sobre o regimento interno da COSAÚDE (art. 10-D da Lei 9.656/98), após CP 149/2025 (207 contribuições); NT 19/2025 da GCITS; remessa posterior à PROGE",
+   "tema": ["regulação normativa (resolução normativa)", "COSAÚDE", "consulta pública 149", "Rol de procedimentos"],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado",
+   "resumo_voto": "Relator acolhe a NT 19/2025: aprecia as contribuições e o relatório da CP 149 e a nova minuta da RN do regimento interno da COSAÚDE, com remessa à PROGE; aponta urgência pelo prazo decorrido desde a Lei 14.307/2022. Todos acompanham.",
+   "votos": [
+    {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova", "ts": "0:58:00", "justificativa": "Acolhe a NT 19; urgência pelo lapso desde a Lei 14.307/2022.", "confianca": "alta"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:59:46", "justificativa": "Agradece a apresentação e acompanha o relator.", "confianca": "media"},
+    {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:59:52", "justificativa": "Agradece a apresentação e acompanha o relator.", "confianca": "media"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "1:00:03", "justificativa": "Acompanha o relator.", "confianca": "media"},
+    {"diretor": "Carla Soares", "voto": "acompanha o relator", "ts": "1:00:11", "justificativa": "Acompanha o voto do relator (voto da presidência, inferido).", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeada na legenda: atribuída a Carla Soares (Diretora-Presidente Interina de 31/01/2025 a 28/08/2025, conforme mandatos.json), confiança média.",
+  "Votos de seguidores identificados pela sequência de falas e saudações; ts aproximados; legenda erra nomes (ex.: Feoronelli, Marl, Dipro/Dícro).",
+  "Números de processo não ditos na sessão; campo processo vazio. Nº da UAT 150 aparece como 14/149/150 na legenda (confirmado como 144, 149 e 150).",
+  "A data do título (24/05) diverge da fala de abertura (23/05); adotada 2025-05-23.",
+  "Primeiros ~7 minutos do vídeo e a parte de homenagens não têm deliberação; informe final sobre homenagem à ANS no Hospitalar sem votação."
+ ]
+}

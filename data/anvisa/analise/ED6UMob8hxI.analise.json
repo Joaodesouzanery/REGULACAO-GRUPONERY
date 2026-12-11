@@ -1,0 +1,783 @@
+{
+ "meta": {
+  "video_id": "ED6UMob8hxI",
+  "fonte": "legenda automática do YouTube (sem marcadores internos; ts calculados do JSON de tempos); falantes não identificados pela legenda; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "18",
+  "data": "2014-10-10",
+  "formato": "presencial (reunião ordinária pública, sessões manhã e tarde)",
+  "presidente_da_sessao": "Dirceu Barbano (Diretor-Presidente; última reunião)",
+  "diretores_presentes": [
+   "Dirceu Barbano",
+   "Jaime Oliveira",
+   "Ivo Bucaresky",
+   "Renato Porto",
+   "Moutinho (só tarde, saiu por problema de saúde após item 2)"
+  ],
+  "ausentes": [
+   "Moutinho (manhã)"
+  ],
+  "observacoes": [
+   "Data 2014-10-10 inferida do conteúdo (Barbano deixa o cargo no dia 10; item sigiloso remarcado para 14/10; primeiro turno das eleições de 2014 já ocorrido); a data do arquivo (2023-05-26) é a do upload.",
+   "Visita e despedida do Ministro da Saúde Arthur Chioro; homenagens a Barbano; Jaime Oliveira assume a interinidade.",
+   "Item 2 (intercambialidade) foi remanejado para a tarde para aguardar o voto-vista de Moutinho."
+  ]
+ },
+ "itens": [
+  {
+   "id": "informe-1",
+   "ts": "0:00:55",
+   "processo": "",
+   "interessado": "Secretaria da Dicol / GGTIN",
+   "assunto": "Apresentação do sistema Colnet (módulo Diretoria Colegiada: votação eletrônica e acompanhamento das decisões da Dicol); comunicados do Presidente sobre relatório de transição e relatório trimestral da SUMED",
+   "tema": [
+    "institucional",
+    "transparência",
+    "sistemas internos"
+   ],
+   "relator": "Secretaria Executiva da Dicol (Ilana)",
+   "resultado": "sem deliberação",
+   "resumo_voto": "Informe sem votação: demonstração do sistema Colnet, a ser adotado quando a Diretoria decidir; relatório de transição atualizado entregue aos diretores; relatório trimestral da SUMED já publicado.",
+   "votos": []
+  },
+  {
+   "id": "pauta-ordem",
+   "ts": "0:13:52",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Questões de ordem: requerimentos de sustentação oral e manifestações; pedidos de julgamento em sigilo e de adiamento (itens 3.7.1, 3.8.x) feitos fora do prazo",
+   "tema": [
+    "questão de ordem",
+    "recursos administrativos",
+    "sustentação oral",
+    "sigilo"
+   ],
+   "relator": "Dirceu Barbano (presidindo); Renato Porto (relator de recurso)",
+   "resultado": "aprovado por unanimidade (sustentações orais e sigilo EMS); pedidos intempestivos de adiamento e sigilo não conhecidos",
+   "resumo_voto": "Sustentações orais nos itens 2.1, 2.2.1, 2.3.1-2.3.4 e recurso 3.5.5 aprovadas por unanimidade; sigilo do recurso da EMS Sigma Pharma (3.7.1) aprovado; pedidos de adiamento por troca de patronos e de sigilo recebidos fora do prazo não foram conhecidos, mantendo o julgamento na pauta.",
+   "votos": [
+    {
+     "diretor": "Dirceu Barbano",
+     "voto": "preside; mantém posição da Mesa de não conhecer pedidos intempestivos",
+     "ts": "0:16:40",
+     "confianca": "media",
+     "justificativa": "Mesa não conhece de pedidos feitos fora do prazo regulamentar; submete ao relator e aos demais"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator; não aceita adiamento por mudança de patrono",
+     "ts": "0:17:40",
+     "confianca": "media",
+     "justificativa": "havia mais de oito advogados constituídos e o pedido veio por e-mail sem identificação do remetente; mantém na pauta"
+    },
+    {
+     "diretor": "Jaime Oliveira",
+     "voto": "de acordo com a Mesa",
+     "ts": "0:24:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ivo Bucaresky",
+     "voto": "de acordo com a Mesa",
+     "ts": "0:24:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1",
+   "ts": "0:44:30",
+   "processo": "25351.626702/2013-71 (número parcialmente legível na legenda)",
+   "interessado": "GGTES/SNVS (proponente: gerência de fortalecimento do SNVS)",
+   "assunto": "Proposta de iniciativa para regulamentação de atividades de estética e embelezamento (relatório de AIR; lei 12.592/2012)",
+   "tema": [
+    "regulação normativa",
+    "proposta de iniciativa",
+    "serviços de interesse à saúde",
+    "estética e embelezamento",
+    "AIR"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Proposta de iniciativa aprovada em regime comum de tramitação, com sorteio de relatoria (diretoria de monitoramento e controle); relator destaca cuidado com micro e pequenas empresas e foco em procedimentos de esterilização, não em estrutura física.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova iniciativa",
+     "ts": "0:45:23",
+     "confianca": "alta",
+     "justificativa": "norma não deve ser excessivamente rígida (segmento de micro e pequenas empresas); documento de referência de 2009 pouco detalhado em esterilização"
+    },
+    {
+     "diretor": "Dirceu Barbano",
+     "voto": "aprova; destaca danos já demonstrados (hepatites) e defende regulação inteligente",
+     "ts": "0:47:30",
+     "confianca": "alta",
+     "justificativa": "risco de doenças transmissíveis por sangue e uso de produtos; sem inibir a atividade econômica"
+    },
+    {
+     "diretor": "Jaime Oliveira",
+     "voto": "acompanha o relator",
+     "ts": "0:52:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ivo Bucaresky",
+     "voto": "de acordo, aprova",
+     "ts": "0:52:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:53:20",
+   "processo": "",
+   "interessado": "BIPEC (manifestação), GGCOS/SUALI",
+   "assunto": "Proposta de revisão da RDC 4/2014 (regularização de produtos de higiene pessoal, cosméticos e perfumes: notificação para a maioria dos cosméticos grau 2, registro mantido para repelentes, protetores solares e alisantes capilares) e revogação de item de isenção de taxa da RDC 222",
+   "tema": [
+    "cosméticos",
+    "regulamentação",
+    "RDC 4/2014",
+    "taxa de fiscalização (RDC 222)",
+    "notificação x registro",
+    "pedido de vista"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "pedido de vista (Ivo Bucaresky) para todo o processo",
+   "resumo_voto": "Relator propõe notificação para cosméticos exceto três categorias, e excluir a isenção de taxa para notificação conforme parecer da Procuradoria; Ivo Bucaresky pede vista por envolver a RDC 222, de sua relatoria; Jaime Oliveira propôs desmembrar as matérias; vista concedida, com retorno na próxima reunião ordinária pública.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, propõe aprovar (modelo de notificação) e revogar isenção de taxa",
+     "ts": "0:54:20",
+     "confianca": "alta",
+     "justificativa": "pós-comércio e cosmetovigilância permitem mitigar risco; alisantes (60,7% das notificações de eventos adversos em 2012), repelentes e protetores solares mantidos em registro; Procuradoria entende devida a taxa"
+    },
+    {
+     "diretor": "Jaime Oliveira",
+     "voto": "favorável à medida; propõe desmembrar parte de taxa da parte regulatória",
+     "ts": "1:17:20",
+     "confianca": "alta",
+     "justificativa": "modelo notificação+monitoramento pós-mercado é o rumo; matérias separáveis"
+    },
+    {
+     "diretor": "Ivo Bucaresky",
+     "voto": "pede vista (todo o processo)",
+     "ts": "1:16:47",
+     "confianca": "alta",
+     "justificativa": "RDC 222 está sob sua relatoria e quer avaliar impacto na arrecadação e responsabilidade fiscal; não foi consultado antes"
+    },
+    {
+     "diretor": "Dirceu Barbano",
+     "voto": "concede a vista; sugere desmembramento se possível",
+     "ts": "1:22:34",
+     "confianca": "media",
+     "justificativa": "lembra que pelo Regimento o diretor tem duas reuniões para trazer o tema"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2",
+   "ts": "1:25:27",
+   "processo": "",
+   "interessado": "GPBIO/GGMED; Grupo Farma Brasil, Sindusfarma, Alanac, Abifina",
+   "assunto": "Resultado das consultas públicas 64 e 65 de 2014 (regulamento de ensaios clínicos com medicamentos e com produtos para saúde) e sorteio de nova relatoria",
+   "tema": [
+    "pesquisa clínica",
+    "ensaios clínicos",
+    "consulta pública",
+    "regulamentação",
+    "produtos para saúde"
+   ],
+   "relator": "Dirceu Barbano (relator original, em saída)",
+   "resultado": "sorteio de nova relatoria (sem votação de mérito)",
+   "resumo_voto": "Área técnica apresentou 667 contribuições à CP de medicamentos e 502 à CP de produtos para saúde; texto praticamente pronto, a ser concluído pelo novo relator. Entidades (Grupo Farma Brasil, Sindusfarma, Alanac) manifestaram-se; sorteio indicou outra diretoria (legenda: DNSVS, incerto).",
+   "votos": [
+    {
+     "diretor": "Dirceu Barbano",
+     "voto": "relator; encaminha sorteio de nova relatoria",
+     "ts": "2:10:46",
+     "confianca": "alta",
+     "justificativa": "saída da diretoria; texto quase pronto para o próximo relator"
+    },
+    {
+     "diretor": "Jaime Oliveira",
+     "voto": "questiona inclusão de matéria já tratada nas normas do CNS e pede aproveitar análise simplificada/reconhecimento de aprovações de outros países",
+     "ts": "2:08:20",
+     "confianca": "alta",
+     "justificativa": "focar na segurança do sujeito de pesquisa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:21:03",
+   "processo": "",
+   "interessado": "Sindusfarma, Abimip, Alanac, Laboratório Teuto, Pró Genéricos",
+   "assunto": "Proposta de RDC sobre medidas a serem adotadas pelos titulares de registro de medicamentos similares para intercambialidade com o medicamento de referência (voto-vista de Moutinho)",
+   "tema": [
+    "registro de medicamentos",
+    "medicamentos similares",
+    "intercambialidade",
+    "genéricos",
+    "regulamentação",
+    "voto-vista"
+   ],
+   "relator": "Jaime Oliveira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Texto do relator aprovado após voto-vista de Moutinho, que apontou ressalvas (possível impacto na política de genéricos, parecer da SEAE), mas acompanhou; entidades (Sindusfarma, Abimip, Alanac, Teuto) mantiveram posição contrária ou preocupações.",
+   "votos": [
+    {
+     "diretor": "Jaime Oliveira",
+     "voto": "relator, aprova",
+     "ts": "2:32:20",
+     "confianca": "alta",
+     "justificativa": "voto já proferido na reunião anterior"
+    },
+    {
+     "diretor": "Moutinho",
+     "voto": "voto-vista: acompanha o relator com ressalvas",
+     "ts": "2:20:50",
+     "confianca": "alta",
+     "justificativa": "preocupação com impacto na política nacional de genéricos; teria preferido analisar antes os testes de 2004 ainda pendentes, mas acompanha os colegas"
+    },
+    {
+     "diretor": "Ivo Bucaresky",
+     "voto": "acompanha o relator",
+     "ts": "2:32:27",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "2:32:35",
+     "confianca": "alta",
+     "justificativa": "já havia votado integralmente na reunião anterior"
+    },
+    {
+     "diretor": "Dirceu Barbano",
+     "voto": "aprova; destaca monitoramento e promoção do uso de genéricos",
+     "ts": "2:32:45",
+     "confianca": "media",
+     "justificativa": "nenhuma medida pode fragilizar a política de genéricos"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1",
+   "ts": "2:53:06",
+   "processo": "",
+   "interessado": "GGMON/GPROP (Thiago); Abimip; CONAR (citado)",
+   "assunto": "Proposta de consulta pública sobre regulamento de propaganda e publicidade de medicamentos (revisão da RDC 96/2008; tema 72 da agenda regulatória)",
+   "tema": [
+    "propaganda de medicamentos",
+    "regulamentação",
+    "consulta pública",
+    "RDC 96/2008",
+    "pedido de vista"
+   ],
+   "relator": "Dirceu Barbano",
+   "resultado": "pedido de vista (Renato Porto); sorteio de relatoria para a DIREG; texto não vai à consulta pública nesta reunião",
+   "resumo_voto": "Texto enxuto, nos limites da lei 9.294/96; Renato Porto pede vista para articular previamente com o CONAR; Barbano pergunta aos diretores o caminho; opta-se por sorteio e o texto não é submetido à consulta nesta sessão.",
+   "votos": [
+    {
+     "diretor": "Dirceu Barbano",
+     "voto": "relator, propõe enviar à consulta pública e sortear novo relator",
+     "ts": "2:54:10",
+     "confianca": "alta",
+     "justificativa": "norma enxuta, dentro da legislação, com audiência pública após a consulta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "pede vista",
+     "ts": "3:16:01",
+     "confianca": "alta",
+     "justificativa": "quer discutir antes com o CONAR por haver critérios de publicidade (vestuário, esportistas) em que o conselho tem expertise; normas anteriores muito questionadas judicialmente"
+    },
+    {
+     "diretor": "Ivo Bucaresky",
+     "voto": "favorável a levar à consulta e chamar o CONAR dentro dela",
+     "ts": "3:18:20",
+     "confianca": "media",
+     "justificativa": "ouvir o CONAR sem atrasar o processo"
+    },
+    {
+     "diretor": "Jaime Oliveira",
+     "voto": "apoia a revisão da RDC 96 e destaca a importância do tema",
+     "ts": "3:24:10",
+     "confianca": "media",
+     "justificativa": "normas de propaganda tiveram problemas de efetividade por questionamentos judiciais"
+    }
+   ]
+  },
+  {
+   "id": "2.3.3",
+   "ts": "3:30:43",
+   "processo": "",
+   "interessado": "GGMED; Pró Genéricos, Grupo Farma Brasil, Sindusfarma, Alanac, Teuto, Abifina",
+   "assunto": "Proposta de RDC sobre critérios para concessão e renovação de registro de medicamentos sintéticos e semissintéticos (novos, genéricos e similares), desdobramento da CP 1/2013; incluindo deliberações em separado sobre art. 20 §2º e art. 23 (documento informativo de preço na CMED)",
+   "tema": [
+    "registro de medicamentos",
+    "medicamentos sintéticos",
+    "genéricos e similares",
+    "CP 1/2013",
+    "boas práticas de fabricação",
+    "reciprocidade",
+    "CMED",
+    "preço"
+   ],
+   "relator": "Dirceu Barbano",
+   "resultado": "aprovado por unanimidade, com alterações (prazo de vigência de 90 dias; exclusão do art. 23 e do parágrafo único do art. 50; novo §único do art. 26; mantido o art. 20 §2º)",
+   "resumo_voto": "RDC aprovada com ajustes de Renato Porto (definição de inovação incremental, exclusão do §1º do art. 7º, novo parágrafo único do art. 26 para estudos de fase 2) e prazo de 90 dias; art. 20 §2º (reciprocidade em BPF) mantido após Renato retirar a proposta de exclusão; art. 23 retirado da norma e tratado em RDC separada.",
+   "votos": [
+    {
+     "diretor": "Dirceu Barbano",
+     "voto": "relator, aprova com alterações",
+     "ts": "4:28:20",
+     "confianca": "alta",
+     "justificativa": "propõe excluir art. 23 e ampliar prazo para 90 dias; defende reciprocidade e regras para fase 2"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "aprova com propostas de alteração; retira pedido de exclusão do art. 20 §2º",
+     "ts": "4:25:00",
+     "confianca": "alta",
+     "justificativa": "inovação incremental mais ampla; fase 2 suficiente em casos específicos; norma é só para sintéticos"
+    },
+    {
+     "diretor": "Jaime Oliveira",
+     "voto": "de acordo com o relator; defende manter art. 20 §2º",
+     "ts": "4:30:00",
+     "confianca": "alta",
+     "justificativa": "reciprocidade é passo importante do novo modelo"
+    },
+    {
+     "diretor": "Ivo Bucaresky",
+     "voto": "de acordo; defende manter art. 20 §2º e inicialmente o art. 23 na norma",
+     "ts": "4:33:20",
+     "confianca": "alta",
+     "justificativa": "controle contra política de balcão internacional e gastos do SUS com ordens judiciais sem preço"
+    }
+   ]
+  },
+  {
+   "id": "2.3.4",
+   "ts": "5:27:33",
+   "processo": "",
+   "interessado": "CMED / GGMED",
+   "assunto": "Proposta de RDC que vincula a concessão do registro de medicamento ao protocolo do documento informativo de preço na Secretaria Executiva da CMED",
+   "tema": [
+    "registro de medicamentos",
+    "CMED",
+    "preço de medicamentos",
+    "regulamentação",
+    "judicialização"
+   ],
+   "relator": "Dirceu Barbano",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Texto redigido na suspensão: art. 1º regra geral, art. 23 reaproveitado com prazo de 30 dias após o comunicado de conclusão da análise técnica, aplicável a novos e já registrados; descumprimento leva à extinção do processo; norma vale para todos os medicamentos.",
+   "votos": [
+    {
+     "diretor": "Dirceu Barbano",
+     "voto": "relator, aprova com a nova redação",
+     "ts": "5:31:40",
+     "confianca": "alta",
+     "justificativa": "junção do art. 23 à norma sobre preço, vinculando preço ao registro"
+    },
+    {
+     "diretor": "Jaime Oliveira",
+     "voto": "de acordo",
+     "ts": "5:33:14",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ivo Bucaresky",
+     "voto": "de acordo",
+     "ts": "5:33:20",
+     "confianca": "media",
+     "justificativa": "já defendia vincular o preço ao registro"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "de acordo",
+     "ts": "5:33:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.5.5",
+   "ts": "5:40:33",
+   "processo": "25351.380009/2008",
+   "interessado": "Química e Farmacêutica Nikkho (nome incerto na legenda)",
+   "assunto": "Recurso administrativo contra auto de infração 319/2008 por propaganda irregular (valeriana: ausência de referência bibliográfica e mensagem que mascara a real indicação), sustentação oral da empresa",
+   "tema": [
+    "fiscalização e sanções",
+    "propaganda de medicamentos",
+    "recurso administrativo",
+    "multa"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade (nega provimento; multa de R$ 56.000 mantida)",
+   "resumo_voto": "Relator nega provimento e mantém multa de R$ 56.000; sem reincidência; indicação aprovada não relaciona o produto a distúrbio de concentração.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nega provimento",
+     "ts": "5:46:40",
+     "confianca": "alta",
+     "justificativa": "falta de referências e mascaramento da indicação real; não há padrão de dosimetria para alterar o valor"
+    },
+    {
+     "diretor": "Jaime Oliveira",
+     "voto": "acompanha o relator",
+     "ts": "5:48:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ivo Bucaresky",
+     "voto": "acompanha o relator",
+     "ts": "5:48:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.5",
+   "ts": "5:48:52",
+   "processo": "",
+   "interessado": "empresa não identificada",
+   "assunto": "Recurso contra indeferimento de registro de psyllium em cápsula (alegação de propriedade funcional na rotulagem)",
+   "tema": [
+    "registro de alimentos",
+    "novos alimentos",
+    "recurso administrativo",
+    "rotulagem"
+   ],
+   "relator": "Dirceu Barbano",
+   "resultado": "posição da área técnica prevaleceu (empate 2x2); relator vencido",
+   "resumo_voto": "Relator votava por dar provimento (rótulo corrigido no recurso); Jaime e Renato seguem a área técnica citando precedentes contra alteração do pedido em fase recursal; Barbano declara como resultado a posição da área técnica.",
+   "votos": [
+    {
+     "diretor": "Dirceu Barbano",
+     "voto": "relator, dá provimento; declara resultado pela área técnica",
+     "ts": "5:51:40",
+     "confianca": "alta",
+     "justificativa": "motivo do indeferimento deixou de existir; empresa corrigiu a rotulagem"
+    },
+    {
+     "diretor": "Jaime Oliveira",
+     "voto": "diverge; acompanha área técnica",
+     "ts": "5:50:00",
+     "confianca": "media",
+     "justificativa": "alterações do pedido em fase recursal não se justificam pelos precedentes da Diretoria"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "diverge; acompanha área técnica",
+     "ts": "5:50:50",
+     "confianca": "media",
+     "justificativa": "empresa teria persistido no dizer até o indeferimento; propriedade funcional muda a classificação"
+    },
+    {
+     "diretor": "Ivo Bucaresky",
+     "voto": "acompanha o relator",
+     "ts": "5:51:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.6",
+   "ts": "5:56:20",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recurso em processo relacionado à RDC 42/2011 (alterada pouco antes): provimento e retorno à área técnica",
+   "tema": [
+    "recurso administrativo",
+    "regulamentação",
+    "RDC 42/2011"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade (dá provimento e retorna à área técnica)",
+   "resumo_voto": "Provimento e retorno à área para reavaliar à luz da alteração da RDC 42.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, dá provimento e retorna à área",
+     "ts": "5:57:12",
+     "confianca": "alta",
+     "justificativa": "parecer da área anterior à alteração da RDC 42"
+    },
+    {
+     "diretor": "Jaime Oliveira",
+     "voto": "acompanha o relator",
+     "ts": "5:58:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ivo Bucaresky",
+     "voto": "acompanha o relator",
+     "ts": "5:58:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.2/3.2.3",
+   "ts": "5:59:00",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recursos de uma mesma empresa (substância serona serrulata): negado provimento, com recomendação de verificar outros produtos registrados",
+   "tema": [
+    "recurso administrativo",
+    "cosméticos",
+    "registro"
+   ],
+   "relator": "Dirceu Barbano",
+   "resultado": "aprovado por unanimidade (nega provimento, acompanha a área técnica)",
+   "resumo_voto": "Nega provimento acompanhando a área técnica e acrescenta que a área verifique outros produtos registrados com a substância e tome as medidas.",
+   "votos": [
+    {
+     "diretor": "Dirceu Barbano",
+     "voto": "relator, nega provimento com parágrafo adicional",
+     "ts": "5:59:18",
+     "confianca": "alta",
+     "justificativa": "empresa alegou outros produtos registrados; área deve avaliar"
+    },
+    {
+     "diretor": "Jaime Oliveira",
+     "voto": "acompanha o relator",
+     "ts": "5:59:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ivo Bucaresky",
+     "voto": "acompanha o relator",
+     "ts": "5:59:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "5:59:55",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.5",
+   "ts": "6:00:20",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recurso: indeferimento por campo não preenchido em formulário, informação constava do processo",
+   "tema": [
+    "recurso administrativo",
+    "formalidade"
+   ],
+   "relator": "Dirceu Barbano",
+   "resultado": "aprovado por unanimidade (dá provimento, contra a área técnica)",
+   "resumo_voto": "Falha formal superável; provimento ao recurso.",
+   "votos": [
+    {
+     "diretor": "Dirceu Barbano",
+     "voto": "relator, dá provimento",
+     "ts": "6:00:40",
+     "confianca": "alta",
+     "justificativa": "empresa apresentou a informação, só deixou de preencher campo"
+    },
+    {
+     "diretor": "Jaime Oliveira",
+     "voto": "acompanha o relator",
+     "ts": "6:01:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ivo Bucaresky",
+     "voto": "acompanha o relator",
+     "ts": "6:01:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.6",
+   "ts": "6:01:30",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recurso contra indeferimento de retificação de publicação de cadastro (família de lâminas cirúrgicas: grafia e códigos duplicados)",
+   "tema": [
+    "produtos para saúde",
+    "cadastro",
+    "recurso administrativo",
+    "rastreabilidade"
+   ],
+   "relator": "Dirceu Barbano",
+   "resultado": "aprovado por unanimidade (dá provimento à retificação)",
+   "resumo_voto": "Retificação concedida para evitar dois produtos distintos com mesmo código, preservando a rastreabilidade.",
+   "votos": [
+    {
+     "diretor": "Dirceu Barbano",
+     "voto": "relator, dá provimento",
+     "ts": "6:03:00",
+     "confianca": "alta",
+     "justificativa": "risco maior em manter código duplicado do que corrigir"
+    },
+    {
+     "diretor": "Jaime Oliveira",
+     "voto": "acompanha o relator",
+     "ts": "6:04:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Ivo Bucaresky",
+     "voto": "acompanha o relator",
+     "ts": "6:04:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "6:04:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.5.4",
+   "ts": "6:05:27",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recurso (retorno) sobre multa com reincidência: área técnica fixa valor-base em R$ 75.000 e dobra por reincidência (R$ 150.000)",
+   "tema": [
+    "fiscalização e sanções",
+    "multa",
+    "reincidência",
+    "recurso administrativo"
+   ],
+   "relator": "Dirceu Barbano",
+   "resultado": "aprovado (acompanha a área técnica)",
+   "resumo_voto": "Multa readequada ao teto da infração leve (R$ 75.000) e dobrada pela reincidência.",
+   "votos": [
+    {
+     "diretor": "Dirceu Barbano",
+     "voto": "acompanha a área técnica",
+     "ts": "6:10:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jaime Oliveira",
+     "voto": "acompanha a área técnica",
+     "ts": "6:10:10",
+     "confianca": "media",
+     "justificativa": "considera razoável corrigir o processo respeitando o limite da multa"
+    },
+    {
+     "diretor": "Ivo Bucaresky",
+     "voto": "acompanha a área técnica",
+     "ts": "6:10:15",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.6.1",
+   "ts": "6:10:38",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recurso: concessão de AFE para varejista (distribuidora) após nova RDC de abril de 2014: retorno à área técnica",
+   "tema": [
+    "AFE",
+    "distribuidoras",
+    "recurso administrativo",
+    "vigilância sanitária"
+   ],
+   "relator": "Jaime Oliveira",
+   "resultado": "aprovado por unanimidade (retorno à área técnica)",
+   "resumo_voto": "Parecer final posterior à RDC de 1º de abril de 2014 deve ser reexaminado à luz da nova norma.",
+   "votos": [
+    {
+     "diretor": "Jaime Oliveira",
+     "voto": "relator, dá provimento e retorna à área técnica",
+     "ts": "6:11:00",
+     "confianca": "alta",
+     "justificativa": "parecer da área deveria ter considerado a nova RDC"
+    },
+    {
+     "diretor": "Ivo Bucaresky",
+     "voto": "acompanha o relator",
+     "ts": "6:11:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "6:11:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Dirceu Barbano",
+     "voto": "acompanha o relator",
+     "ts": "6:11:38",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.6.5",
+   "ts": "6:11:48",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recurso em item destacado indevidamente por Barbano: acompanha área técnica",
+   "tema": [
+    "recurso administrativo"
+   ],
+   "relator": "Dirceu Barbano",
+   "resultado": "aprovado (acompanha a área técnica)",
+   "resumo_voto": "Presidente reconheceu destaque indevido e acompanhou a área técnica; demais diretores concordaram.",
+   "votos": [
+    {
+     "diretor": "Dirceu Barbano",
+     "voto": "acompanha a área técnica",
+     "ts": "6:12:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "recursos-nao-destacados",
+   "ts": "5:33:20",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Demais recursos administrativos da pauta, não destacados: considerados aprovados com as posições dos relatores (acompanham as áreas técnicas)",
+   "tema": [
+    "recurso administrativo"
+   ],
+   "relator": "Dirceu Barbano",
+   "resultado": "aprovado (itens não destacados)",
+   "resumo_voto": "Os itens sem destaque foram tidos como aprovados com o relator; Barbano destacou sete itens para estender sua última sessão.",
+   "votos": []
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3.5.16",
+   "motivo": "retirado da pauta: já julgado na 17ª reunião"
+  },
+  {
+   "id": "3.7.1",
+   "motivo": "recurso da EMS Sigma Pharma em sigilo; julgamento adiado para 14/10/2014 por decisão judicial"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática sem marcadores de tempo; ts calculados por busca no JSON de tempos, aproximados (confiança media/baixa para quem só acompanha).",
+  "Diretores Dirceu Barbano, Jaime Oliveira, Ivo Bucaresky e Moutinho não constam de data/anvisa/config_agencia.json (só Renato Porto consta) nem do mandatos.json de 2014; nomes registrados como ditos, nomes completos não confirmados.",
+  "Presidente da sessão identificado pelo contexto (Dirceu Barbano, Diretor-Presidente), citado nominalmente na fala.",
+  "Legenda mistura falantes: atribuição de falas a Jaime, Ivo e Renato em debates é inferida; numeração de itens da pauta (3.x) reconstruída da fala e pode estar imprecisa.",
+  "Item 2.3.2: diretoria sorteada incerta (DNSVS/Dimon); item 3.7.1 sigiloso, sem conteúdo; números de processo parcialmente ilegíveis.",
+  "Eventual voto da presidência não explícito em itens de recurso (3.6.1, 3.5.5 não incluído): ver confiança baixa."
+ ]
+}

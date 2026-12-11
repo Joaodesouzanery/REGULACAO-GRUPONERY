@@ -1,0 +1,475 @@
+{
+ "meta": {
+  "video_id": "zUeVub0Gy_o",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "598",
+  "data": "2023-11-27",
+  "formato": "videoconferência/presencial",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Eliane Medeiros",
+   "Maurício Nunes",
+   "Alexandre Fioranelli",
+   "Jorge Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária 598; a fala de abertura cita 27/11/2023 e o vídeo está datado de 28/11/2023; usada a data da fala (27/11).",
+   "9 itens: ata, 1 informe, 6 deliberações e bloco de processos."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:07:34",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Aprovação da minuta da ata da 597ª Reunião Ordinária da Diretoria Colegiada",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Ata aprovada; diretores Maurício Nunes, Alexandre Fioranelli e Jorge Aquino manifestaram aprovação em sequência.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova",
+     "ts": "0:08:10",
+     "justificativa": "Cumprimenta e aprova a ata.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova",
+     "ts": "0:08:20",
+     "justificativa": "Cumprimenta e aprova a ata.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "0:08:25",
+     "justificativa": "Aprova a ata da mesma forma.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova",
+     "ts": "0:07:50",
+     "justificativa": "Fala de abertura e aprovação da ata (atribuição pela legenda incerta).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:08:27",
+     "justificativa": "Declara a ata aprovada.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:08:58",
+   "processo": "",
+   "interessado": "DIDES",
+   "assunto": "Informe sobre tomada pública de subsídios para linhas de cuidado prioritárias na saúde suplementar",
+   "tema": [
+    "regulação normativa (tomada pública de subsídios)",
+    "linhas de cuidado",
+    "qualidade assistencial"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "sem deliberação",
+   "unanime": false,
+   "resumo_voto": "Informe apresentado pela diretora adjunta da DIDES (Angélica Carvalho); sem votação.",
+   "votos": []
+  },
+  {
+   "id": "3",
+   "ts": "0:16:41",
+   "processo": "",
+   "interessado": "DIOPE; operadoras de planos de saúde",
+   "assunto": "Relatório da Consulta Pública 116 e proposta de RN que reduz prazos e aumenta a frequência do DIOPS (inclui DIOPS mensal); encaminhamento à Procuradoria",
+   "tema": [
+    "regulação normativa (resolução, consulta pública)",
+    "DIOPS / monitoramento econômico-financeiro de operadoras"
+   ],
+   "relator": "Jorge Aquino",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Relatório aprovado e proposta (DIOPS trimestral final de 90 para 60 dias; mensal em 30 dias) encaminhada à Procuradoria para parecer, com meta de vigência em 2024.",
+   "votos": [
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "relator, aprova",
+     "ts": "0:25:06",
+     "justificativa": "Propõe aprovar o relatório da CP 116 e encaminhar a proposta à Procuradoria para parecer final.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:25:40",
+     "justificativa": "Parabeniza o relator; acompanha o voto de Jorge Aquino na forma apresentada.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:26:00",
+     "justificativa": "Quanto mais informação, mais capacidade de regulação; acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:26:20",
+     "justificativa": "Destaca a importância da redução de prazos (experiência da pandemia); acompanha e pede aplicação ainda em 2024.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:27:10",
+     "justificativa": "Vota por último; encaminhamento à Procuradoria e vigência em 2024.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:27:45",
+   "processo": "",
+   "interessado": "Presidência; Senado Federal (Rede Equidade)",
+   "assunto": "Adesão ao Acordo de Cooperação Técnica da Rede Equidade (diversidade e inclusão)",
+   "tema": [
+    "institucional",
+    "diversidade e inclusão",
+    "acordo de cooperação técnica"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Adesão aprovada ao acordo coordenado pelo Senado, voltado a políticas de inclusão e diversidade (gênero, raça).",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova",
+     "ts": "0:29:30",
+     "justificativa": "Voto pela aprovação da adesão; destaca ações de diversidade da ANS.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:30:00",
+     "justificativa": "Parabeniza a equipe; acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:30:10",
+     "justificativa": "Aprova a proposta.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:30:20",
+     "justificativa": "Parabeniza e aprova.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:30:30",
+     "justificativa": "Considera a proposta relevante; acompanha.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:30:38",
+   "processo": "",
+   "interessado": "DIDES / GEIC; operadoras exclusivamente odontológicas; SINOG",
+   "assunto": "Relatório de ARR do Programa de Acreditação de Operadoras (RN 507) para operadoras exclusivamente odontológicas e aprovação da Nota Técnica de dispensa de AIR nº 2/2023",
+   "tema": [
+    "regulação normativa (ARR, dispensa de AIR)",
+    "acreditação de operadoras",
+    "operadoras odontológicas"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Aprovados o ARR e a dispensa de AIR (baixo impacto, adesão voluntária); nenhuma operadora odontológica acreditada desde 2011; recomendação de alterar a RN 507 para o segmento, com consulta pública posterior.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "relator, aprova",
+     "ts": "0:55:00",
+     "justificativa": "Voto pela aprovação do relatório de ARR e da nota técnica de dispensa de AIR nº 2/2023.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:55:30",
+     "justificativa": "Agradece e acompanha integralmente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:55:45",
+     "justificativa": "Agradece e vota pela aprovação.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:57:50",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:58:05",
+     "justificativa": "Aprova ARR e dispensa de AIR.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:58:32",
+   "processo": "",
+   "interessado": "DIDES; entidades públicas e OSCs",
+   "assunto": "Abertura de chamamento público para acordo de cooperação técnica (modelos de remuneração baseados em valor) e minuta do Edital nº 1/2023 da DIDES",
+   "tema": [
+    "chamamento público",
+    "remuneração baseada em valor",
+    "acordo de cooperação técnica"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Aprovada a abertura do chamamento e o edital; 36 operadoras e 49 projetos inscritos no 2º edital, 20 projetos elegíveis; cooperação sem desembolso.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "relator, aprova",
+     "ts": "1:07:24",
+     "justificativa": "Encaminha voto pela aprovação do chamamento e da minuta do edital 1/2023.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:07:49",
+     "justificativa": "Agradece e vota com o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "1:07:55",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:08:00",
+     "justificativa": "Parabeniza e acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:08:05",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:08:27",
+   "processo": "",
+   "interessado": "DIFIS; operadoras e administradoras de benefícios",
+   "assunto": "Proposta de revisão da RN 395/2016 (SAC e centrais de atendimento) com base em AIR, e consulta pública de 45 dias",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, AIR)",
+    "SAC / centrais de atendimento",
+    "IGR e sanções",
+    "fiscalização e sanções (multa, absorção, advertência)"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Aprovada a minuta que amplia o escopo a demandas não assistenciais e administradoras, cria diretrizes de tempestividade e resolutividade, reexame obrigatório pela ouvidoria e incentivos por desempenho no IGR (desconto de multa de 40% para 60%); consulta pública por 45 dias.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relator, aprova",
+     "ts": "1:55:18",
+     "justificativa": "Vota pela apreciação da proposta que revisa a RN 395/2016 e pela consulta pública de 45 dias; destaca incentivos para fortalecer a resolutividade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "1:55:48",
+     "justificativa": "Acompanha integralmente o voto da diretora Eliane Medeiros.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:56:07",
+     "justificativa": "Volta com a relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:56:25",
+     "justificativa": "Cumprimenta pelo estudo e pela proteção ao consumidor; acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:56:40",
+     "justificativa": "Acompanha na integralidade.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:57:00",
+   "processo": "",
+   "interessado": "COSAÚDE / GGRAS; DIPRO",
+   "assunto": "Atualização do Rol de Procedimentos: Nota Técnica nº 42/2023, UAT 96 (tomossíntese digital mamária 3D com mamografia 2D sintetizada), recomendação final desfavorável à incorporação; relatórios da CP 118 e da AP 38",
+   "tema": [
+    "rol de procedimentos",
+    "incorporação de tecnologia",
+    "câncer de mama"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Mantida recomendação final desfavorável: sem diferença nas taxas de detecção de câncer invasivo e de reconvocação; estudos com 50 a 69 anos; impacto orçamentário de R$ 793 milhões a R$ 1,7 bilhão em 5 anos.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "2:02:50",
+     "justificativa": "Acolhe a NT 42/2023, aprova relatórios de participação social e recomendação desfavorável à UAT 96.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "2:03:20",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "2:03:30",
+     "justificativa": "Agradece e acompanha o voto do diretor Alexandre Fioranelli.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "2:03:45",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "2:03:55",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "2:04:00",
+   "processo": "",
+   "interessado": "Operadoras de planos de saúde (bloco)",
+   "assunto": "Bloco de processos: 224 processos administrativos (132 sancionadores, 86 de ressarcimento ao SUS e 6 de parcelamento de ressarcimento)",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "processo administrativo sancionador"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Cada diretor aprova todos os processos nos quais não tenha impedimento (não decidiu em primeira instância nem relatou em segunda).",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova (exceto impedimentos)",
+     "ts": "2:04:05",
+     "justificativa": "Aprova todos os processos sem impedimento.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova (exceto impedimentos)",
+     "ts": "2:04:13",
+     "justificativa": "Aprova todos os processos sem impedimento.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova (exceto impedimentos)",
+     "ts": "2:04:20",
+     "justificativa": "Aprova todos os processos sem impedimento.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova (exceto impedimentos)",
+     "ts": "2:04:25",
+     "justificativa": "Aprova todos os processos sem impedimento.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova (exceto impedimentos)",
+     "ts": "2:04:32",
+     "justificativa": "Aprova todos os processos sem impedimento.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; atribuição de quem acompanha o relator em cada item é inferida pela ordem das falas e tem confiança baixa; ts de seguidores aproximados.",
+  "Presidente Paulo Rebello não é nomeado na legenda; inferido por mandatos.json (Diretor-Presidente 2021-2024), confiança media.",
+  "Relator do item 4 (Rede Equidade) inferido como a Presidência.",
+  "Números de processo não ditos na legenda; ficam vazios.",
+  "Menções a «Dr Daniel» na legenda são provavelmente de secretaria/apoio, não diretor.",
+  "Bloco de 224 processos não detalhados individualmente."
+ ]
+}

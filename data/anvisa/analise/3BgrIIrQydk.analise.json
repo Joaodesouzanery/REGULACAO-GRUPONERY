@@ -1,0 +1,406 @@
+{
+ "meta": {
+  "video_id": "3BgrIIrQydk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "5ª Reunião Ordinária Pública (ROP 5/2023)",
+  "data": "2023-04-12",
+  "formato": "videoconferência (Teams; migrada de reunião presencial por problema técnico)",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Daniel Meirelles"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão pública de 12/04/2023 (10h26), encerrada às 12h18; o cabeçalho do arquivo traz 2023-04-13, mas o Presidente cita 12/04 na abertura.",
+   "Quórum de 4 diretores (Barra Torres, Meiruze Freitas, Rômison Mota, Daniel Meirelles, chamado Daniel Pereira na legenda).",
+   "Sorteio de relatoria da matéria 2.2.1/2.3.1 para após a consulta pública: diretor Alex Machado Campos (legenda; não é diretor presente).",
+   "Demais recursos da pauta foram para circuito deliberativo (5 dias úteis, RDC 522/2021), fora do vídeo.",
+   "Daniel Meirelles retificou em ata o número do voto da ROP 4 (41/2023)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.2.11 (requerimento de sigilo)",
+   "ts": "1:03:58",
+   "processo": "não identificado",
+   "interessado": "não identificado (item sigiloso, com manifestação oral prevista)",
+   "assunto": "Requerimento de sigilo para o debate do item 3.2.11 (relatoria da diretora Meiruze Freitas); a deliberação de mérito do item ocorreu em sigilo e não consta do vídeo",
+   "tema": [
+    "item sigiloso",
+    "recursos administrativos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (sigilo do debate)",
+   "resumo_voto": "Relatora acata o pedido de sigilo para o debate, mas informa que seu voto será público; os demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, acata o sigilo do debate",
+     "ts": "1:03:58",
+     "confianca": "alta",
+     "justificativa": "debate em sigilo, voto público"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:04:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha (aprova o sigilo)",
+     "ts": "1:04:48",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha; declara aprovado por unanimidade",
+     "ts": "1:04:54",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1 e 2.3.1",
+   "ts": "1:05:26",
+   "processo": "25351.916372/2019-19 (legenda: 25351 P 9163 72/2019 -19)",
+   "interessado": "GGALI/Anvisa (área de alimentos)",
+   "assunto": "Relatório de AIR sobre a modernização do marco regulatório, fluxos e procedimentos para novos alimentos e novos ingredientes, e proposta de consulta pública de RDC sobre comprovação de segurança e autorização de uso de novos alimentos e novos ingredientes (revoga a Res. 16/1999), por 90 dias",
+   "tema": [
+    "alimentos",
+    "novos alimentos e novos ingredientes",
+    "análise de impacto regulatório",
+    "consulta pública",
+    "regulamentação"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 88/2023: aprova o relatório de AIR e abre consulta pública de 90 dias sobre a RDC; IN será submetida a consulta depois. Os demais acompanham integralmente.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova AIR e consulta pública de 90 dias",
+     "ts": "1:05:40",
+     "confianca": "alta",
+     "justificativa": "insegurança jurídica do conceito de novos alimentos (Res. 16/1999 obsoleta), tratamento proporcional ao risco, convergência internacional; riscos: dimensionamento da equipe e dificuldade de empresas com o dossiê"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:30:30",
+     "confianca": "media",
+     "justificativa": "avaliação pré-mercado é necessária; AIR completo; alinhamento a FDA, EMA e Health Canada; cita o novo marco de nutrivigilância"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "1:32:08",
+     "confianca": "media",
+     "justificativa": "exigência de avaliação pré-mercado; AIR bem elaborado; 90 dias compatíveis com a complexidade"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator; declara aprovado por unanimidade",
+     "ts": "1:33:33",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "1:34:50",
+   "processo": "25351.991132/2021-16 (legenda parcial)",
+   "interessado": "GGALI/Anvisa",
+   "assunto": "Proposta de IN para alterar a IN 211/2023 (funções tecnológicas, limites máximos e condições de uso de aditivos alimentares e coadjuvantes de tecnologia), incluindo aditivos aprovados no Mercosul (Res. GMC 27/2022): polissorbato 65, vermelho de beterraba, propileno glicol, extrato de alecrim, acetato de potássio e ésteres de poliglicerol",
+   "tema": [
+    "alimentos",
+    "aditivos alimentares",
+    "Mercosul",
+    "regulamentação"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator vota pela aprovação da IN; todos acompanham.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "1:34:50",
+     "confianca": "alta",
+     "justificativa": "inclusão de aditivos já aprovados no Mercosul; parecer favorável da Procuradoria; limite do extrato de alecrim alinhado ao regulamento europeu"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha integralmente",
+     "ts": "1:39:58",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "1:40:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:40:24",
+     "confianca": "alta",
+     "justificativa": "atualizações de aditivos essenciais ao processo regulatório"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "1:40:56",
+   "processo": "25351.902322/2022-50 (legenda parcial)",
+   "interessado": "Farmacopeia Brasileira / COFAR",
+   "assunto": "Proposta de RDC para atualizar o Formulário de Fitoterápicos da Farmacopeia Brasileira, 2ª edição (RDC 463/2021), com a monografia de Monteverdia ilicifolia (espinheira-santa)",
+   "tema": [
+    "fitoterápicos",
+    "farmacopeia brasileira",
+    "regulamentação"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 77/2023 (4ª Diretoria): aprova a atualização da monografia após consulta pública 1093/2022.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "1:41:00",
+     "confianca": "alta",
+     "justificativa": "atualização periódica; contribuições da CP 1093/2022 analisadas pelo comitê técnico de plantas medicinais"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:52:46",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:53:16",
+     "confianca": "alta",
+     "justificativa": "formulário de fitoterápicos melhorou a qualidade e simplificou o pré-mercado (notificação)"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator; declara aprovado por unanimidade",
+     "ts": "1:55:00",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.4.3",
+   "ts": "1:55:11",
+   "processo": "25351.929632/2022-11 (legenda parcial)",
+   "interessado": "GHCOS/Anvisa; consulta com ABIHPEC e ABC",
+   "assunto": "Proposta de IN com a lista de ativos permitidos em cosméticos para alisar ou ondular cabelos (RDC 409/2020), incluindo o ácido tioláctico (8 ativos), e revogação da IN 124/2022",
+   "tema": [
+    "cosméticos",
+    "alisantes capilares",
+    "regulamentação",
+    "ácido tioláctico"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 52/2023: inclui ácido tioláctico com uso exclusivamente profissional, intervalo mínimo entre aplicações, pausa máxima de 30 min e advertências no rótulo.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "1:55:20",
+     "confianca": "alta",
+     "justificativa": "avaliação de segurança da GHCOS (parecer 28/2022); CP 1129/2022 só com apoio do setor; parecer favorável da Procuradoria"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "2:07:30",
+     "confianca": "media",
+     "justificativa": "instruções de uso são essenciais; cita eventos adversos com pomadas para cabelo"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "2:09:13",
+     "confianca": "alta",
+     "justificativa": "avaliação de segurança dos ingredientes protege a saúde mesmo em cosméticos"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente; declara aprovado por unanimidade",
+     "ts": "2:09:25",
+     "confianca": "alta",
+     "justificativa": "destaca a leitura das instruções, uso de EPI e enxágue correto"
+    }
+   ]
+  },
+  {
+   "id": "3.2.7 P1",
+   "ts": "2:10:05",
+   "processo": "25351.306278/2016 (legenda parcial)",
+   "interessado": "IBC Indústria Brasileira de Cigarros Ltda",
+   "assunto": "Recurso administrativo em 2ª instância contra indeferimento da renovação de registro de produto fumígeno derivado de tabaco (marca Eight Blue, legenda: egipci Blue), por ausência do laudo analítico no protocolo e alteração não permitida do filtro; julgado em conjunto com 3.2.7 P2 (voto 53/2023)",
+   "tema": [
+    "tabaco",
+    "produtos fumígenos",
+    "recursos administrativos",
+    "renovação de registro",
+    "fiscalização e sanções"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "recurso conhecido e não provido, por unanimidade",
+   "resumo_voto": "Voto 53/2023: conhece e nega provimento; apoia-se no parecer 47/2022 da Procuradoria (prazo decadencial, prorrogação por pandemia, presunção de boa-fé desfeita).",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:10:36",
+     "confianca": "alta",
+     "justificativa": "laudo analítico obrigatório não apresentado no protocolo, comprovado pelo próprio laudo intempestivo; alteração do filtro (acetato para polipropileno) contra a RDC 226/2018; precedentes da Dicol"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:31:00",
+     "confianca": "media",
+     "justificativa": "outras empresas cumprem a exigência; precedentes da Dicol"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra",
+     "ts": "2:32:19",
+     "confianca": "media",
+     "justificativa": "laudo obrigatório ausente, alteração do filtro, precedentes"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha na íntegra; declara aprovados por unanimidade",
+     "ts": "2:33:21",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.7 P2",
+   "ts": "2:10:05",
+   "processo": "25351.344053/2019-07 (legenda parcial)",
+   "interessado": "IBC Indústria Brasileira de Cigarros Ltda",
+   "assunto": "Recurso administrativo em 2ª instância (mesma fundamentação do 3.2.7 P1, voto 57/2023), contra indeferimento de renovação de registro de produto fumígeno",
+   "tema": [
+    "tabaco",
+    "produtos fumígenos",
+    "recursos administrativos",
+    "renovação de registro",
+    "fiscalização e sanções"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "recurso conhecido e não provido, por unanimidade",
+   "resumo_voto": "Mesmos fundamentos do 3.2.7 P1; conhece e nega provimento.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:10:36",
+     "confianca": "alta",
+     "justificativa": "mesma motivação do 3.2.7 P1"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:31:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra",
+     "ts": "2:32:19",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha na íntegra; declara aprovados por unanimidade",
+     "ts": "2:33:21",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.2.2 P1",
+   "ts": "2:33:32",
+   "processo": "25351.069691/2022-21 (legenda parcial)",
+   "interessado": "Exdent Equipamentos Odontológicos Ltda (Ribeirão Preto/SP)",
+   "assunto": "Retirada do efeito suspensivo de recurso administrativo contra a Resolução-RE 729/2022 (suspensão de comercialização, distribuição, fabricação e uso de raio X odontológico, autoclave e lavadora ultrassônica) por descumprimento de boas práticas de fabricação (RDC 16/2013; 52 não conformidades)",
+   "tema": [
+    "produtos para saúde",
+    "boas práticas de fabricação",
+    "recursos administrativos",
+    "efeito suspensivo",
+    "fiscalização e sanções"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (efeito suspensivo retirado)",
+   "resumo_voto": "Relatora favorável à retirada do efeito suspensivo; risco sanitário de equipamento fabricado sem BPF; mandado de segurança local não avalia o mérito; reitera urgência de revisar a RDC 226/2019 (recursos).",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, favorável à retirada do efeito suspensivo",
+     "ts": "2:33:40",
+     "confianca": "alta",
+     "justificativa": "52 não conformidades, 27 reincidentes; empresa já inspecionada em 2020; risco à saúde"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "2:44:35",
+     "confianca": "alta",
+     "justificativa": "fabricar sem BPF gera risco sanitário"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "2:45:13",
+     "confianca": "alta",
+     "justificativa": "reforça a necessidade de revisar a RDC dos recursos, cronograma na GGREC"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente; declara aprovado por unanimidade",
+     "ts": "2:45:47",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3.4.2 P2 (legenda: 3.4.2 P2 / registrado como 3.4.2.1)",
+   "relator": "não identificado",
+   "motivo": "retirada de pauta solicitada por Rômison Mota",
+   "ts": "1:00:06"
+  },
+  {
+   "item": "3.4.7 P1",
+   "relator": "não identificado",
+   "motivo": "retirada de pauta solicitada por Rômison Mota",
+   "ts": "1:00:06"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo parciais e nomes distorcidos (Daniel Pereira = Daniel Meirelles por inferência; Meiruze = Meiruze Freitas).",
+  "Item 3.2.11 foi debatido em sigilo; só consta o requerimento de sigilo, sem mérito, processo ou interessado.",
+  "ts de votos de seguidores aproximados; Presidente da sessão é nomeado no vídeo (Barra Torres), sem inferência por mandatos.",
+  "Sorteado Alex Machado Campos citado na legenda não consta como presente; nome tratado como possível erro de legenda.",
+  "Recursos em circuito deliberativo não estão no vídeo."
+ ]
+}

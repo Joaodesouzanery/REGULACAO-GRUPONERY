@@ -1,0 +1,718 @@
+{
+ "meta": {
+  "video_id": "uMchDQFvMGg",
+  "fonte": "legenda automática do YouTube sem marcadores de tempo por turno; ts obtidos por busca de trechos em transcricoes/uMchDQFvMGg.json; ts de quem só acompanha o relator são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1ª Reunião Ordinária Pública de 2023",
+  "data": "2023-02-16",
+  "formato": "presencial, transmitida pelo YouTube",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Alex Campos",
+   "Rômison Mota"
+  ],
+  "ausentes": [
+   "Daniel Meirelles (férias)"
+  ],
+  "observacoes": [
+   "Título do vídeo indica 2023-02-16; a fala de abertura cita a verificação de quórum em 15 de fevereiro de 2023 e as falas de encerramento indicam quarta-feira (15/02/2023); mantida a data do título.",
+   "Sessão iniciada com comunicações dos diretores sobre máscaras em aeronaves e aeroportos durante o carnaval, crise yanomami, interdição das pomadas para cabelo.",
+   "Manifestações orais gravadas para os itens 2.1.1, 3.4.12 e 4.1.2 P2; vídeos exibidos no momento da deliberação.",
+   "Inversão de pauta aprovada por unanimidade a pedido de Alex Campos (item 2.1.3/2.4.9 lido após 2.5.2).",
+   "Recursos administrativos (antes da pauta) julgados por circuito deliberativo (art. 13 da RDC 522/2021); só efeitos suspensivos foram apreciados em reunião.",
+   "Encerramento às 14:19; audiência de 350 pessoas no início e 106 no final."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1.1.1",
+   "ts": "0:43:36",
+   "processo": "",
+   "interessado": "Anvisa (Segunda Diretoria; GMESP/GGMED)",
+   "assunto": "Informe sobre a revisão da RDC 327/2019 (produtos de cannabis para fins medicinais)",
+   "tema": [
+    "regulação normativa",
+    "cannabis medicinal",
+    "participação social (e-Participa)",
+    "AIR"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "sem deliberação (informe)",
+   "unanime": false,
+   "resumo_voto": "Informe: revisão da RDC 327/2019 em curso desde a agenda regulatória 2021-2022 (termo de abertura 46, 23/05/2022); norma segue válida e vigente apesar de ter passado o prazo de 3 anos para revisão; e-Participa recebeu cerca de 1000 manifestações (989 formulários completos) e relatório publicado em 09/02; reuniões com especialistas em nov/dez 2022.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "apresenta informe (sem votação)",
+     "ts": "0:43:36",
+     "confianca": "alta",
+     "justificativa": "Atualiza a diretoria sobre o andamento da revisão; parecer da PF-Anvisa 214/2022 confirma que a norma continua válida e eficaz."
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "manifesta apoio ao informe (sem votação)",
+     "ts": "0:51:00",
+     "confianca": "media",
+     "justificativa": "Cumprimenta a diretora e destaca ansiedade de famílias e associações; cita autorização de pesquisa com cannabis ao Instituto do Cérebro (RN)."
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "manifesta apoio ao informe (sem votação)",
+     "ts": "0:52:30",
+     "confianca": "media",
+     "justificativa": "Destaca o esclarecimento sobre a continuidade da validade da RDC em vigor."
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "manifesta apoio ao informe (sem votação)",
+     "ts": "0:53:00",
+     "confianca": "media",
+     "justificativa": "Diz que não há obstáculo nem preconceito e que as possibilidades devem ser estudadas à luz da ciência."
+    }
+   ]
+  },
+  {
+   "id": "2.1.1 / 2.4.7",
+   "ts": "0:57:13",
+   "processo": "25351.921449/2019-62",
+   "interessado": "Anvisa (Terceira Diretoria)",
+   "assunto": "Propostas de abertura de processo regulatório e de RDC para alterar a RDC 751/2022 (classificação de risco, notificação/registro e rotulagem de dispositivos médicos); retirado de pauta pelo relator",
+   "tema": [
+    "regulação normativa",
+    "dispositivos médicos / produtos para saúde",
+    "rotulagem"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "retirado de pauta pelo relator",
+   "unanime": false,
+   "resumo_voto": "O relator pediu a retirada por zelo, após questionamentos sobre a minuta publicada; como relator, não precisou de aprovação do colegiado.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, solicita retirada de pauta",
+     "ts": "0:57:13",
+     "confianca": "alta",
+     "justificativa": "Retirada por cuidado, após conversa com a assessoria e questionamentos à minuta disponível no site."
+    }
+   ]
+  },
+  {
+   "id": "2.1.2 / 2.4.8",
+   "ts": "0:59:48",
+   "processo": "25351.900961/2022-61",
+   "interessado": "Anvisa (GHCOS); setor de higiene pessoal, cosméticos e perfumes (ABIHPEC citada)",
+   "assunto": "Abertura de processo regulatório e RDC para alterar a RDC 646/2022 (composição em português na rotulagem de produtos de higiene pessoal, cosméticos e perfumes), com dispensa de AIR e consulta pública",
+   "tema": [
+    "regulação normativa",
+    "cosméticos / rotulagem",
+    "QR code",
+    "regras de transição",
+    "dispensa de AIR e CP"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Permite informar a composição em português em formato digital (QR code ou endereço eletrônico) com lista de ingredientes traduzidos validada pela Anvisa; transição de 36 meses para esgotamento de rotulagem para produtos regularizados até 31/10/2023; vigência da obrigação em 01/11/2023; procuradoria favorável.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova",
+     "ts": "0:59:48",
+     "confianca": "alta",
+     "justificativa": "Impossibilidade técnica de cumprimento pleno em certas embalagens; evitar pedidos de excepcionalidade; baixo impacto e urgência pela proximidade da vigência."
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente o voto do relator",
+     "ts": "1:08:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:08:33",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente a relatoria",
+     "ts": "1:10:04",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.5",
+   "ts": "1:14:03",
+   "processo": "25351.930989/2022-42",
+   "interessado": "Anvisa (Quarta Diretoria; COFAR, Farmacopeia Brasileira)",
+   "assunto": "Abertura única de processo regulatório para atualização periódica dos métodos gerais e capítulos da Farmacopeia Brasileira (6ª edição), com dispensa de AIR",
+   "tema": [
+    "regulação normativa",
+    "farmacopeia brasileira",
+    "atualização periódica (OS 117/2022)",
+    "dispensa de AIR"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Primeiro voto no novo modelo da OS 117/2022 (relatoria pelo diretor supervisor); dispensa de AIR por baixo impacto; estrutura via RDC fora do padrão da OS justificada por não paralisar atualizações; novo processo tratará da migração para instrução normativa.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "1:14:30",
+     "confianca": "alta",
+     "justificativa": "Atualizações da farmacopeia seguem etapas técnicas nos comitês temáticos; dispensa de AIR enquadrada na Portaria 162/2021; agradece os membros voluntários dos comitês."
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "1:23:47",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:24:04",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "1:24:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.6 / 2.4.11",
+   "ts": "1:24:45",
+   "processo": "25351.937717/2021",
+   "interessado": "Anvisa (Quarta Diretoria; COFAR)",
+   "assunto": "Abertura única de processo regulatório e RDC para atualizar a lista das Denominações Comuns Brasileiras (DCB), alterando a RDC 469/2021 (inclui 16 e altera 3 denominações)",
+   "tema": [
+    "regulação normativa",
+    "denominações comuns brasileiras (DCB)",
+    "registro de medicamentos",
+    "dispensa de AIR e CP"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Dispensa de AIR e CP (Portaria 162/2021, arts. 18 e 39); atualização por recomendação do comitê técnico (atas de 08/12/2022 e 02/02/2023); vigência na publicação.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "1:25:00",
+     "confianca": "alta",
+     "justificativa": "Pleito coaduna com eficiência administrativa; atraso nas DCB prejudica pedidos de registro de medicamentos."
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o voto do relator",
+     "ts": "1:31:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:31:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:31:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1 a 2.4.4",
+   "ts": "1:31:42",
+   "processo": "",
+   "interessado": "Anvisa (GGTOX / gerência de saneantes)",
+   "assunto": "Instruções normativas para incluir monografias de ingredientes ativos (A70, C87, P69, R04, R04.1) na relação de agrotóxicos, domissanitários e preservativos de madeira (IN 103/2022)",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos / monografias",
+    "saneantes",
+    "consulta pública"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Cinco ingredientes submetidos a consulta pública sem contribuições (exceto P69, uma contribuição parcialmente acatada); temas técnicos não passam pela procuradoria. Última vez que a relatora traz o tema: pela OS 117/2022 a relatoria passa a Alex Campos.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "1:32:00",
+     "confianca": "alta",
+     "justificativa": "Atualização das monografias aprimora a avaliação toxicológica e permite uso na agricultura; temas meramente técnicos."
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha (implícito; aprovação declarada por unanimidade)",
+     "ts": "1:38:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "1:38:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "1:39:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.5",
+   "ts": "1:39:38",
+   "processo": "25351.100990/2022",
+   "interessado": "Anvisa (GGTOX)",
+   "assunto": "Instrução normativa para alterar monografias de 14 ingredientes ativos na relação da IN 103/2021 (voto 43/2023, Segunda Diretoria)",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos / monografias",
+    "consulta pública"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "CP 1118/2022 (13/10 a 11/12/2022) com contribuições analisadas e acatadas; tema meramente técnico, sem passar pela procuradoria.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "1:39:50",
+     "confianca": "alta",
+     "justificativa": "Alterações das monografias após consulta pública; assunto técnico."
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto da relatora",
+     "ts": "1:42:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "também acompanha",
+     "ts": "1:42:46",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:42:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.6",
+   "ts": "1:42:54",
+   "processo": "25351.933390/2022-81",
+   "interessado": "Anvisa (GGTOX)",
+   "assunto": "Instrução normativa para alterar a monografia da cipermetrina (C10) e revogar as Resoluções RE 1851/2021 e 2811/2021 (redações sobrepostas e conflitantes)",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos / monografias",
+    "cipermetrina",
+    "revogação de atos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Consolida em norma única a redação das monografias, corrigindo conflitos entre as duas resoluções (cultura do feijão e dose de referência aguda JMPR 2006 sobre EXA 2005).",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "1:43:00",
+     "confianca": "alta",
+     "justificativa": "Resoluções produzidas em dois meses com redações conflitantes e inversão cronológica em relação às consultas públicas; a revogação traz solução definitiva."
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "1:47:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "também acompanha a relatora",
+     "ts": "1:47:36",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:47:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5.1 / 2.5.2",
+   "ts": "1:47:54",
+   "processo": "25351.903188/2022-55",
+   "interessado": "Anvisa (ASREG / assessoria de regulação)",
+   "assunto": "Documento orientador e publicação da Agenda de Avaliação de Resultado Regulatório (ARR) 2023-2026",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "avaliação de resultado regulatório (ARR)"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Aprova o documento orientador (SEI 22.14774) e a agenda ARR 2023-2026 (SEI 22.35132), com critérios de inclusão (ampla repercussão, impacto, vigência mínima de 5 anos etc.), conforme Decreto 10.411/2020 e Portaria 162/2021.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "1:48:30",
+     "confianca": "alta",
+     "justificativa": "Cumpre o decreto que institui a ARR; agenda cobre atos de caráter obrigatório e de interesse geral e instrumentos da agenda 2021-2022 em andamento."
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "1:52:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "1:52:28",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "1:52:50",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.3 / 2.4.9",
+   "ts": "1:54:02",
+   "processo": "25351.930026/2022-49",
+   "interessado": "Anvisa (GHCOS, coordenação de saneantes); setor de saneantes",
+   "assunto": "Abertura de processo regulatório e RDC para ajustes textuais na RDC 693/2022 (produtos saneantes com ação antimicrobiana); item apreciado após inversão de pauta",
+   "tema": [
+    "regulação normativa",
+    "saneantes",
+    "ajuste redacional / técnica legislativa"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Alterações pontuais de técnica legislativa e clareza (por exemplo, «esta Resolução», «produtos saneantes com ação antimicrobiana»), sem mudança de mérito; procuradoria sem óbice. Relator dispensou a leitura integral.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova",
+     "ts": "1:54:30",
+     "confianca": "alta",
+     "justificativa": "Texto precisa ficar adequado à técnica legislativa para evitar interpretação equivocada; tabela comparativa das mudanças no processo."
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "1:58:39",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:59:33",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente",
+     "ts": "1:59:58",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.5.3",
+   "ts": "2:00:15",
+   "processo": "25351.911240/2020-34",
+   "interessado": "MAPA, IBAMA e Anvisa (registro de agrotóxicos); setor de bioinsumos e agronegócio",
+   "assunto": "Portaria conjunta SDA/MAPA, IBAMA e Anvisa sobre procedimentos para registro de produtos microbiológicos empregados no controle de pragas ou como desfolhantes, dessecantes, estimuladores e inibidores de crescimento, revogando a IN conjunta 3/2006 e o Ato CGA/DSV/SDA 6/2014",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos / produtos microbiológicos",
+    "bioinsumos",
+    "portaria conjunta",
+    "registro de agrotóxicos"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Atualiza norma de 17 anos: amplia o escopo, permite registro de OGMs sob critérios legais, inclui bioestimulantes, dispensa produto técnico e estudos de resíduos para microbiológicos e proíbe microrganismos de classes de risco biológico mais altas; passou por consulta pública (90 dias) e parecer favorável da PF-Anvisa; assinatura pelo Diretor-Presidente.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova",
+     "ts": "2:00:40",
+     "confianca": "alta",
+     "justificativa": "Avanço fundamental para alternativas mais sustentáveis, sem isenção de avaliação de risco; trabalho coordenado MAPA, IBAMA e Anvisa."
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "parabeniza o relator e acompanha o voto",
+     "ts": "2:20:47",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente a relatoria",
+     "ts": "2:24:03",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "vota e acompanha a relatoria",
+     "ts": "2:35:34",
+     "confianca": "alta",
+     "justificativa": "Defende concurso público e mais servidores para a Anvisa; declara aprovado por unanimidade."
+    }
+   ]
+  },
+  {
+   "id": "2.5.4",
+   "ts": "2:35:47",
+   "processo": "25351.945379/2018-67",
+   "interessado": "Anvisa (GGFIS, Quarta Diretoria); setor produtivo farmacêutico",
+   "assunto": "Alteração do documento de Perguntas e Respostas da RDC 658/2022 (boas práticas de fabricação de medicamentos)",
+   "tema": [
+    "boas práticas de fabricação",
+    "medicamentos",
+    "regulação normativa",
+    "inspeção e fiscalização",
+    "PIC/S"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Nova versão com 674 perguntas e respostas (322 acrescentadas), 42 contribuições do setor (32 aceitas integralmente); art. 374 da RDC exige aprovação em reunião pública; ponto mais controverso: art. 215 (controle em linha de embalagem), prazos até final de 2024.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "2:37:03",
+     "confianca": "alta",
+     "justificativa": "Orienta inspetores do SNVS e setor; mais de 90% das questões sem comentários; avanço para convergência regulatória (PIC/S)."
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o voto do relator",
+     "ts": "2:45:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "2:45:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "2:46:47",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4.1.2.1 / 4.1.2.2",
+   "ts": "2:47:42",
+   "processo": "25351.935534/2022-13; 25351.935535/2022-68",
+   "interessado": "Chemical Tech Farmacêutica Ltda e Blau Farmacêutica S.A. (sustentação oral de Ubirajara Marques, pela Blau); fabricante Icor Biologics (Índia)",
+   "assunto": "Recursos contra a RE 4144/2022 (recolhimento de todos os lotes da imunoglobulina Ugolo/Imuglo importada, por pirogênio insatisfatório): análise de retirada do efeito suspensivo",
+   "tema": [
+    "efeito suspensivo",
+    "recursos administrativos",
+    "imunoglobulina humana",
+    "importação excepcional (RDC 563/2021)",
+    "fiscalização e sanções",
+    "desvio de qualidade"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "retirado o efeito suspensivo dos recursos (mantida a RE 4144/2022)",
+   "unanime": true,
+   "resumo_voto": "Pirogênio insatisfatório em 4 de 11 análises por laboratórios oficiais (FUNED-MG e INCQS); medida recai sobre o fabricante, não sobre o importador; fábrica não inspecionada pela Anvisa; baixo risco de desabastecimento (menos de 10% do importado).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "3:05:46",
+     "confianca": "alta",
+     "justificativa": "Risco sanitário concreto e laudos oficiais justificam a medida cautelar; efeito suspensivo retirado nos termos do art. 17, parágrafo 1º, da RDC 266/2019."
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:06:08",
+     "confianca": "alta",
+     "justificativa": "Diferencia o caso de outro produto em que a medida foi revogada por falta de confirmação; importação excepcional é a última medida."
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "3:08:20",
+     "confianca": "alta",
+     "justificativa": "Destaca o cuidado da área de fiscalização com medidas desse alcance e rejeita os argumentos da empresa."
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente a relatoria",
+     "ts": "3:10:26",
+     "confianca": "alta",
+     "justificativa": "Contraditório respeitado; discussão do efeito suspensivo é independente do mérito do recurso em julgamento na GGREC."
+    }
+   ]
+  },
+  {
+   "id": "4.3.2.1",
+   "ts": "3:13:18",
+   "processo": "25351.923430/2021",
+   "interessado": "Víncula Indústria, Comércio, Importação e Exportação de Implantes S.A.",
+   "assunto": "Recurso contra a RE 3587/2022 (recolhimento de implantes reprocessados/re-esterilizados): análise de retirada do efeito suspensivo",
+   "tema": [
+    "efeito suspensivo",
+    "recursos administrativos",
+    "produtos para saúde / implantes",
+    "reesterilização",
+    "fiscalização e sanções"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "retirado o efeito suspensivo (mantidos os efeitos da RE 3587/2022)",
+   "unanime": true,
+   "resumo_voto": "Produtos com prazo de esterilização vencido foram re-esterilizados sem previsão no registro; grau 4 de não conformidade em BPF; auto de infração da Vigilância Sanitária de Rio Claro (SP); discussão sobre reprocessamento versus retrabalho fica para o mérito.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova",
+     "ts": "3:13:42",
+     "confianca": "alta",
+     "justificativa": "Princípio da precaução diante do risco da reesterilização em desacordo com o registro; efeito suspensivo retirado nos termos do art. 17, parágrafo 1º, da RDC 266/2019."
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente o voto do relator",
+     "ts": "3:19:44",
+     "confianca": "alta",
+     "justificativa": "Destaca o papel do SNVS e reconhece a vigilância municipal de Rio Claro."
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "3:20:57",
+     "confianca": "alta",
+     "justificativa": "Em regra acompanha a área técnica pela robustez dos dados."
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria na íntegra",
+     "ts": "3:21:23",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4.4.2.1",
+   "ts": "3:21:35",
+   "processo": "",
+   "interessado": "Associação Apoio à Pesquisa e a Pacientes de Cannabis Medicinal (APEPI/PEP)",
+   "assunto": "Recurso contra notificação de exigência 499/2022 (suspensão de divulgação, fabricação e comercialização de produtos de cannabis): análise de retirada do efeito suspensivo",
+   "tema": [
+    "efeito suspensivo",
+    "recursos administrativos",
+    "cannabis medicinal",
+    "autorização de funcionamento",
+    "decisão judicial",
+    "fiscalização e sanções"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "retirado o efeito suspensivo; debate sobre caminho regulatório para associações",
+   "unanime": true,
+   "resumo_voto": "Autorização especial indeferida em 2020 sem recurso; liminar vigorou apenas de 28/07 a 14/12/2020; sem autorização de funcionamento nem boas práticas, a atividade impõe risco; PF-Anvisa consultada (notas 26 e 51/2022). Meiruze e Alex propõem conhecer a situação e estudar caminho regulatório (inclusive sandbox) na revisão da RDC 327.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "3:35:43",
+     "confianca": "alta",
+     "justificativa": "Associação também deve cumprir a RDC 327/2019; sem decisão judicial ou administrativa que ampare a atividade, a notificação produz plenos efeitos."
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:37:27",
+     "confianca": "alta",
+     "justificativa": "Não há caminho diferente no trilho regulatório, mas reconhece a energia do bem da PEP e propõe buscar solução regulatória (sandbox, excepcionalidade)."
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:48:09",
+     "confianca": "alta",
+     "justificativa": "Administrativamente não há o que fazer; propõe grupo de trabalho com a PEP e discussão na revisão da RDC 327."
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha estritamente o voto do relator",
+     "ts": "3:48:27",
+     "confianca": "alta",
+     "justificativa": "Outras considerações devem ser tratadas em reuniões administrativas internas; regulador recebe demandas, não o contrário."
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.1.4 e 2.4.10",
+   "motivo": "Retirados de pauta pelo diretor Rômison Mota (0:42:16); assunto não declarado na legenda."
+  },
+  {
+   "id": "3.2.1.1 e 3.2.1.2",
+   "motivo": "Retirados de pauta pela diretora Meiruze Freitas para análise de pedido de desistência da recorrente (0:24:29); legenda grafa 3.21.1 e 3.21.2."
+  },
+  {
+   "id": "2.1.1 e 2.4.7",
+   "motivo": "Retirado pelo relator Alex Campos (RDC 751/2022, dispositivos médicos)."
+  },
+  {
+   "id": "3.2.7 P1 e 3.4.11",
+   "motivo": "Recorrentes pediram deliberação em reunião presencial (art. 7 da RDC 522/2021); recursos incluídos na pauta da reunião subsequente (0:43:12)."
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática sem marcadores de turno: o campo {falantes} do .md é inferência errada (inclui William Dib, Renato Porto, Thiago Campos, que não participaram); presentes confirmados pelo texto: Barra Torres, Meiruze Freitas, Rômison Mota, Alex Campos.",
+  "Presidente nomeado na própria fala de abertura (Antonio Barra Torres); votos dele atribuídos com ts aproximado quando só declara acompanhar.",
+  "Nomes grafados de várias formas na legenda (Meiruze/Meiru/Mea, Rômison/Romon/Romes, Alex Campos/Alex Machado Campos); mapeados para a lista canônica.",
+  "Números de processo e de itens (por exemplo 3.21.1/3.2.1.1, 4.12.1, 4.3.2 P1, 4.4.2 P1) transcritos de legenda com ruído; processos sem número claro foram deixados em branco ou marcados como incertos.",
+  "A associação do item 4.4.2 aparece como PEP/apep (provável APEPI, Apoio à Pesquisa e a Pacientes de Cannabis Medicinal); nome incerto.",
+  "Votos de Rômison no item 2.4.1 a 2.4.4 não foram ditos de forma explícita na legenda; inferidos da declaração de unanimidade (confiança baixa).",
+  "Votos de informe (item 1.1.1) são manifestações, não votações; ts aproximados.",
+  "O minuto dos votos de Meiruze e Barra Torres em itens a que apenas aderem é estimado."
+ ]
+}

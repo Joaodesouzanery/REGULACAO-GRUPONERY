@@ -1,0 +1,72 @@
+{
+ "meta": {"video_id": "6cWtxB28BXA", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "919", "data": "2023-02-02", "formato": "presencial/transmitida",
+  "presidente_da_sessao": "Baigorri (Presidente do Conselho Diretor; inferido pela condução da sessão)",
+  "diretores_presentes": ["Baigorri", "Moisés Moreira", "Vicente Aquino", "Artur Coimbra", "Alexandre Freire"],
+  "ausentes": [],
+  "observacoes": ["Extrapauta: Alexandre Freire relatou iniciativas do primeiro mês no conselho (visita à regional de SP, CAET, projeto catálogo de regulação, coletiva de imprensa de Artur Coimbra sobre chamadas abusivas); Baigorri saudou eleições de Pacheco e Lira.", "Ata da reunião 918 (08/12/2022) aprovada.", "Itens 1 a 15, 17 a 36, 38 a 44 e 46 aprovados em bloco por unanimidade sem leitura; pedidos de vista 1, 2 e 3 com prorrogação de prazo por 120 dias, aprovados em bloco.", "Destaques lidos: 16 (Vicente Aquino), 37 (Artur Coimbra), 45 (Alexandre Freire).", "Próxima reunião ordinária anunciada para 09/03/2023."]
+ },
+ "itens": [
+  {
+   "id": "bloco", "ts": "0:24:30",
+   "processo": "", "interessado": "",
+   "assunto": "Itens 1 a 15, 17 a 36, 38 a 44 e 46 da pauta, aprovados em bloco por unanimidade sem leitura, e pedidos de vista 1, 2 e 3 (prorrogação do prazo de vista por 120 dias)",
+   "tema": ["itens de bloco"],
+   "relator": "vários", "resultado": "aprovado sem divergência registrada (bloco, sem leitura individual)",
+   "resumo_voto": "Secretária anunciou os itens por pauta de cada conselheiro; sem destaques adicionais; Presidente declarou aprovados por unanimidade.",
+   "votos": []
+  },
+  {
+   "id": "16", "ts": "0:28:36",
+   "processo": "53500.071702/2020", "interessado": "",
+   "assunto": "Proposta de regulamento sobre bloqueadores de sinais de radiocomunicações (BSR), em substituição à Resolução 308/2002",
+   "tema": ["regulação normativa", "bloqueadores de sinais", "segurança pública", "agenda regulatória 2023-2024"],
+   "relator": "Vicente Aquino", "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aprova a minuta de resolução sobre bloqueadores de sinais; determina à SCO avaliar impacto nos indicadores de qualidade e à SOR elaborar em processo próprio os requisitos técnicos (faixas, aplicações, condições). Uso restrito a órgãos listados e áreas específicas, com anuência prévia do Conselho; antecedência mínima de 15 dias; prazo de 12 meses para adaptação dos bloqueadores existentes; benchmark com EUA, Rússia, China e UE.",
+   "votos": [
+    {"diretor": "Vicente Aquino", "voto": "relator, aprova a minuta", "ts": "0:29:08", "justificativa": "atualizar regras de 2002, atender demandas de órgãos de segurança e acompanhar evolução tecnológica, com restrições delimitadas", "confianca": "alta"},
+    {"diretor": "Moisés Moreira", "voto": "acompanha integralmente o relator", "ts": "0:41:12", "justificativa": "estrutura mantida da proposta pré-consulta pública que relatou, com aprimoramentos", "confianca": "alta"},
+    {"diretor": "Artur Coimbra", "voto": "acompanha integralmente o relator", "ts": "0:41:56", "justificativa": "trabalho competente a partir de base prévia do conselheiro Moisés", "confianca": "alta"},
+    {"diretor": "Alexandre Freire", "voto": "acompanha integralmente o relator", "ts": "0:42:30", "justificativa": "bloqueadores exigem cautela; regra de 2002 (Res. 308) é atualizada com mais segurança, eficiência e transparência", "confianca": "media"},
+    {"diretor": "Baigorri", "voto": "acompanha integralmente o relator", "ts": "0:44:00", "justificativa": "", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "37", "ts": "0:44:41",
+   "processo": "53500.041286/2020", "interessado": "TIM S.A.",
+   "assunto": "Recurso contra despacho decisório 182/2022 da SCO que rejeitou o projeto executivo do 3º ano do TAC (cláusula 10.14, §1º, alínea d, licenciamento de estações) e determinou reapresentação",
+   "tema": ["recursos administrativos", "TAC", "licenciamento de estações", "SMP", "fiscalização e sanções"],
+   "relator": "Artur Coimbra", "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator propôs conhecer o recurso e negar provimento, e conhecer as petições extemporâneas (Súmula 21) indeferindo o pedido. Rejeitou preclusão e aceite tácito; entendeu que o projeto executivo não pode alterar conceitos do TAC (ativação lógica vs. uso de dados de tráfego).",
+   "votos": [
+    {"diretor": "Artur Coimbra", "voto": "relator, conhece e nega provimento", "ts": "0:45:00", "justificativa": "sem aceite tácito na administração; conceito de ativação lógica unilateral da TIM contraria o TAC e a regulamentação; fiscalização constatou tráfego antes do licenciamento", "confianca": "alta"},
+    {"diretor": "Vicente Aquino", "voto": "pede vista", "ts": "1:03:22", "justificativa": "", "confianca": "alta"}
+   ]
+  },
+  {
+   "id": "45", "ts": "1:03:47",
+   "processo": "53500.033912/2019", "interessado": "WISP e Conecta Serviços de Rede Limitada",
+   "assunto": "Pedido de reconsideração do Acórdão 347/2022 que aplicou caducidade à autorização de uso de radiofrequência (art. 45 do RUE, Res. 671/2016; edital 2/2015, lote tipo C) por não entrada em operação no prazo",
+   "tema": ["recursos administrativos", "caducidade", "autorização de radiofrequência", "renúncia", "súmula", "fiscalização e sanções"],
+   "relator": "Alexandre Freire", "resultado": "provido (sem divergência)",
+   "resumo_voto": "Conhecer e dar provimento ao pedido de reconsideração; reformar o Acórdão 347/2022 convertendo caducidade em advertência (renúncia pedida em 26/05/2021, antes do trânsito em julgado; precedentes: acórdãos 385/2022 e outros); determinar à Secretaria do Conselho instaurar procedimento de edição de súmula (art. 67 do Regimento); incluído por questão de ordem o art. 30 da LINDB. Vinculou o tema ao ODS 9 da Agenda 2030.",
+   "votos": [
+    {"diretor": "Alexandre Freire", "voto": "relator, dá provimento", "ts": "1:04:30", "justificativa": "substituição por sanção menos gravosa é cabível: renúncia anterior ao trânsito em julgado, sem antecedentes ou reincidência; súmula traz segurança jurídica", "confianca": "alta"},
+    {"diretor": "Moisés Moreira", "voto": "acompanha integralmente o relator", "ts": "1:22:29", "justificativa": "elogiou a iniciativa da súmula", "confianca": "alta"},
+    {"diretor": "Vicente Aquino", "voto": "acompanha integralmente o relator", "ts": "1:23:00", "justificativa": "relator originário da caducidade, reconhece o equívoco por não ter notado o pedido de renúncia; sugere tratar conexão/dependência no Regimento", "confianca": "alta"},
+    {"diretor": "Artur Coimbra", "voto": "acompanha integralmente o relator", "ts": "1:29:16", "justificativa": "súmulas reduzem litigiosidade e aumentam segurança jurídica", "confianca": "alta"},
+    {"diretor": "Baigorri", "voto": "acompanha integralmente o relator", "ts": "1:29:57", "justificativa": "segurança jurídica e previsibilidade das regras", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números e valores podem estar errados (ex.: nome do presidente aparece como «baygorje»).",
+  "Presidente Baigorri não é nomeado em todos os votos; atribuído pela condução da sessão e por mandatos.json (confiança media).",
+  "ts de votos de seguidores aproximados (±1-2 min).",
+  "Itens de bloco aprovados sem leitura; não há votos individuais registrados.",
+  "Item 16: número do processo lido da legenda («53.50071 702/2020»), reconstituído como 53500.071702/2020; verificar.",
+  "Item 37: Vicente Aquino pediu vista; resultado final fica para sessão posterior."
+ ]
+}

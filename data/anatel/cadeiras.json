@@ -1,0 +1,195 @@
+{
+ "_nota": "Controle por cadeira da ANATEL montado a partir de data/anatel/mandatos.json (08/12/2026); cadeira de cada sucessão inferida pelo ciclo de fim de mandato (a confirmar no DOU).",
+ "cadeiras": [
+  {
+   "cadeira": "Presidência",
+   "ocupantes": [
+    {
+     "nome": "Wilson Wellisch",
+     "nome_chave": "Wilson Wellisch",
+     "tipo": "substituto (Presidente)",
+     "ordem_mandato": null,
+     "inicio": "2022-01-31",
+     "fim_legal": null,
+     "posse": null,
+     "saida": "2022-04-12",
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": [
+      "data/anatel/mandatos.json"
+     ]
+    },
+    {
+     "nome": "Baigorri",
+     "nome_chave": "Baigorri",
+     "tipo": "titular",
+     "ordem_mandato": null,
+     "inicio": "2022-04-13",
+     "fim_legal": "2026-11-04",
+     "posse": null,
+     "saida": "2026-11-04",
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": [
+      "data/anatel/mandatos.json"
+     ]
+    },
+    {
+     "nome": "Alexandre Freire",
+     "nome_chave": "Alexandre Freire",
+     "tipo": "interino (Presidente)",
+     "ordem_mandato": null,
+     "inicio": "2026-11-05",
+     "fim_legal": null,
+     "posse": null,
+     "saida": null,
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": [
+      "data/anatel/mandatos.json"
+     ]
+    }
+   ]
+  },
+  {
+   "cadeira": "Conselheiro 2",
+   "ocupantes": [
+    {
+     "nome": "Emmanoel Campelo",
+     "nome_chave": "Emmanoel Campelo",
+     "tipo": "titular",
+     "ordem_mandato": null,
+     "inicio": "2017-11-17",
+     "fim_legal": "2022-11-04",
+     "posse": null,
+     "saida": "2022-11-04",
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": [
+      "data/anatel/mandatos.json"
+     ]
+    },
+    {
+     "nome": "Alexandre Freire",
+     "nome_chave": "Alexandre Freire",
+     "tipo": "titular",
+     "ordem_mandato": 1,
+     "inicio": "2022-12-08",
+     "fim_legal": "2027-11-04",
+     "posse": null,
+     "saida": null,
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": [
+      "data/anatel/mandatos.json"
+     ]
+    }
+   ]
+  },
+  {
+   "cadeira": "Conselheiro 3",
+   "ocupantes": [
+    {
+     "nome": "Moisés Moreira",
+     "nome_chave": "Moisés Moreira",
+     "tipo": "titular",
+     "ordem_mandato": null,
+     "inicio": "2018-12-19",
+     "fim_legal": "2023-11-04",
+     "posse": null,
+     "saida": "2023-11-04",
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": [
+      "data/anatel/mandatos.json"
+     ]
+    },
+    {
+     "nome": "Octavio Pieranti",
+     "nome_chave": "Octavio Pieranti",
+     "tipo": "titular",
+     "ordem_mandato": 1,
+     "inicio": "2025-09-01",
+     "fim_legal": "2028-11-04",
+     "posse": null,
+     "saida": null,
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": [
+      "data/anatel/mandatos.json"
+     ]
+    }
+   ]
+  },
+  {
+   "cadeira": "Conselheiro 4",
+   "ocupantes": [
+    {
+     "nome": "Artur Coimbra",
+     "nome_chave": "Artur Coimbra",
+     "tipo": "titular",
+     "ordem_mandato": null,
+     "inicio": "2022-04-14",
+     "fim_legal": "2024-11-04",
+     "posse": null,
+     "saida": "2024-11-04",
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": [
+      "data/anatel/mandatos.json"
+     ]
+    },
+    {
+     "nome": "Edson Holanda",
+     "nome_chave": "Edson Holanda",
+     "tipo": "titular",
+     "ordem_mandato": 1,
+     "inicio": "2025-09-01",
+     "fim_legal": "2029-11-04",
+     "posse": null,
+     "saida": null,
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": [
+      "data/anatel/mandatos.json"
+     ]
+    }
+   ]
+  },
+  {
+   "cadeira": "Conselheiro 5",
+   "ocupantes": [
+    {
+     "nome": "Vicente Aquino",
+     "nome_chave": "Vicente Aquino",
+     "tipo": "titular",
+     "ordem_mandato": 2,
+     "inicio": "2018-12-28",
+     "fim_legal": "2025-11-04",
+     "posse": null,
+     "saida": "2025-11-04",
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": [
+      "data/anatel/mandatos.json"
+     ]
+    },
+    {
+     "nome": "Suzana Rodrigues",
+     "nome_chave": "Suzana Rodrigues",
+     "tipo": "substituto",
+     "ordem_mandato": null,
+     "inicio": "2026-09-01",
+     "fim_legal": null,
+     "posse": null,
+     "saida": null,
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": [
+      "data/anatel/mandatos.json"
+     ]
+    }
+   ]
+  }
+ ]
+}

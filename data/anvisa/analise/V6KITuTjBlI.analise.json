@@ -1,0 +1,521 @@
+{
+ "meta": {
+  "video_id": "V6KITuTjBlI",
+  "fonte": "legenda automática do YouTube sem marcadores de tempo por turno; ts obtidos por busca de trechos na transcrição, aproximados (votos de seguidores especialmente); ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "16 (ordinária pública de 2023)",
+  "data": "2023-10-13",
+  "formato": "presencial/híbrida, transmitida pelo YouTube",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente); parte final presidida por Rômison Mota (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Daniel Meirelles",
+   "Marcelo Moreira"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião iniciada às 9h54 do dia 13/10/2023; encerramento citado como 14:22.",
+   "Item 2.1 retirado de pauta por Meiruze Freitas; inclusão extrapauta do referendo da RDC 429 (Barra Torres) e da retirada de efeito suspensivo de recurso da Profilática (Rômison Mota); alterações de pauta aprovadas por unanimidade.",
+   "Após intervalo, Rômison Mota presidiu a reunião (Barra Torres ausentou-se por compromisso de missão); julgados só os recursos 3.4.9.P3 e 3.4.9.P4 em reunião presencial; os demais recursos e efeitos suspensivos seguem por circuito deliberativo.",
+   "Manifestações orais por vídeo previstas para 3.4.9.P3, 3.4.9.P4 e 4.4.2.A (este não aparece deliberado na legenda)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.2",
+   "ts": "0:44:13",
+   "processo": "",
+   "interessado": "Anvisa (GGFIS); fabricantes de dispositivos médicos do programa MDSAP",
+   "assunto": "Abertura de processo administrativo de regulação e consulta pública para alterar a RDC 497/2021 (certificação de boas práticas de fabricação e distribuição/armazenagem): validade do CBPF de 4 anos para fabricantes de dispositivos médicos certificados via MDSAP (voto 215/2023 DIRE4; projeto 1.27 da agenda regulatória)",
+   "tema": [
+    "regulação normativa (RDC, consulta pública)",
+    "boas práticas de fabricação (CBPF)",
+    "dispositivos médicos / MDSAP",
+    "redução de custo regulatório"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (consulta pública de 45 dias, com dispensa de AIR)",
+   "unanime": true,
+   "resumo_voto": "Aprova abertura do processo com dispensa de AIR (redução de custos regulatórios) e consulta pública; validade de 4 anos do CBPF para fabricantes no MDSAP, condicionada à permanência no programa e aplicável a processos protocolados antes da norma; relator mantém prazo mínimo de 45 dias (a área propunha 15).",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "0:52:00",
+     "confianca": "alta",
+     "justificativa": "Estimula adesão ao MDSAP (custo de cerca de R$ 100 mil por ciclo de 3 anos para fabricantes nacionais) e reduz passivo de certificações e inspeções; prazo de consulta de 45 dias por ser mais benéfico à discussão"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:53:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "0:53:25",
+     "confianca": "media",
+     "justificativa": "Reduz custo regulatório e aumenta adesão ao MDSAP, iniciativa de reliance de maior sucesso da agência"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:53:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:54:08",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "0:54:52",
+   "processo": "",
+   "interessado": "Anvisa (GGFIS); Sistema Nacional de Vigilância Sanitária",
+   "assunto": "Abertura de processo administrativo de regulação e RDC para alterar pontualmente a RDC 34/2013 (procedimentos e documentos padronizados de inspeção em empresas de medicamentos, produtos para saúde e insumos): substituir o sistema CANAIS por canais de comunicação definidos em POP (voto 143/2023 DIRE4)",
+   "tema": [
+    "regulação normativa (RDC)",
+    "inspeção sanitária / SNVS",
+    "dispensa de AIR e de consulta pública",
+    "OMS (GBT, autoridade listada)"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (com dispensa de AIR e de consulta pública)",
+   "unanime": true,
+   "resumo_voto": "Alteração pontual de texto sem novas obrigações; atualiza a RDC 34/2013 ao procedimento já harmonizado no âmbito tripartite; liga-se ao critério RS 01.03 do GBT da OMS para a Anvisa ser autoridade listada nível 4.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "0:58:30",
+     "confianca": "alta",
+     "justificativa": "Ajuste de texto de baixo impacto, ligado à harmonização do SNVS e ao GBT da OMS"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:02:30",
+     "confianca": "media",
+     "justificativa": "Revisão e ampliação do sistema CANAIS são necessárias"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:03:00",
+     "confianca": "media",
+     "justificativa": "Reforça reconhecimento da Anvisa como autoridade listada pela OMS"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:03:50",
+     "confianca": "media",
+     "justificativa": "Mais um tijolo para o GBT e o nível 4"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:05:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4 e 2.5",
+   "ts": "1:05:12",
+   "processo": "25351.913690/2023-1; 25351.911444/2023-1",
+   "interessado": "Anvisa (GGMED/GCEF); indústria de medicamentos sintéticos e semissintéticos",
+   "assunto": "Julgamento conjunto: (2.4) RDC para alterar a RDC 53/2015 (produtos de degradação em medicamentos sintéticos e semissintéticos) incluindo novo critério de qualificação por lista pública; (2.5) instrução normativa com a lista de impurezas qualificadas e limites (19 impurezas iniciais), voto 218/2023 DIRE4",
+   "tema": [
+    "regulação normativa (RDC e IN)",
+    "registro de medicamentos",
+    "impurezas / produtos de degradação",
+    "redução de fila de análise"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovados por unanimidade",
+   "unanime": true,
+   "resumo_voto": "CP sem contribuição para a RDC; 25 contribuições na IN (60% aceitas total ou parcialmente); lista de atualização periódica com base só em dados públicos; entrada em vigor imediata.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "1:12:00",
+     "confianca": "alta",
+     "justificativa": "Qualificação de impurezas por lista pública reduz fila (cerca de 170 petições) sem aumentar risco sanitário"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:17:30",
+     "confianca": "media",
+     "justificativa": "Isonomia, racionalização e economia processual; só dados públicos, sem ferir propriedade intelectual"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:21:00",
+     "confianca": "media",
+     "justificativa": "Eficiência de processos diante do déficit de pessoal; alinhado ao reliance"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:24:00",
+     "confianca": "media",
+     "justificativa": "Modelo de eficiência que amplia acesso e reduz espera; destaca a equipe da GGMED/GCEF"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:29:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "ts": "1:29:30",
+   "processo": "",
+   "interessado": "Anvisa (GELAS); Comitê Técnico Temático de DCB da Farmacopeia Brasileira",
+   "assunto": "Proposta de RDC para atualizar a lista das Denominações Comuns Brasileiras (DCB) e alterar a RDC 469/2021: inclusão de 17 DCBs e alteração de uma (voto 206/2023 DIRE4, voto simplificado)",
+   "tema": [
+    "regulação normativa (RDC)",
+    "denominações comuns brasileiras (DCB)",
+    "atualização periódica"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Atualização periódica, já dispensada de AIR e de consulta pública (ROP 2/2023); vigência na publicação para evitar prejuízo a pedidos de registro de medicamentos.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "1:31:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:33:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:33:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:33:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:34:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.7 e 2.8",
+   "ts": "1:34:24",
+   "processo": "",
+   "interessado": "Anvisa (GGTOX); ingredientes ativos B63, B64, B65 (Bacillus) e M54 (mandestrobina)",
+   "assunto": "Propostas de instruções normativas para incluir monografias de ingredientes ativos de agrotóxicos, saneantes desinfestantes e preservativos de madeira na IN 103/2021 (B63, B64, B65 e M54), voto 193/2023 DIRE3",
+   "tema": [
+    "regulação normativa (instrução normativa)",
+    "agrotóxicos / monografias",
+    "consulta pública"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovados por unanimidade",
+   "unanime": true,
+   "resumo_voto": "CPs de 60 dias: sem contribuições para B63-B65 e uma contribuição integralmente acatada para M54; monografias dão publicidade aos parâmetros e autorizações de uso.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "1:36:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:38:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:38:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:39:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:39:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.9",
+   "ts": "1:39:40",
+   "processo": "",
+   "interessado": "Anvisa (GGMED/GQMED); ALANAC (sustentação oral: Henrique Tada); indústria farmacêutica",
+   "assunto": "Proposta de RDC com diretrizes gerais do piloto de procedimento otimizado de avaliação baseado em risco para petições de registro e pós-registro de medicamentos (CP 1136/2022; voto 195/2023 DIRE3); manifestação oral da ALANAC e explanação técnica de Rafael Sanchez (GGMED)",
+   "tema": [
+    "regulação normativa (RDC, projeto piloto)",
+    "registro e pós-registro de medicamentos",
+    "análise baseada em risco",
+    "inspeções de pré-qualificação",
+    "consulta pública"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Piloto com prazo definido e governança próxima, conceitos definidos, redução de custos regulatórios; CP de 120 dias com 167 contribuições (78 válidas: 17 aceitas, 19 parcialmente, 42 não aceitas); três reuniões públicas e documento de perguntas e respostas; estimativa de 30% menos exigências na GQMED.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "2:00:00",
+     "confianca": "alta",
+     "justificativa": "Piloto com prazo, conceitos claros e redução de custo e esforço operacional, sem abrir mão de qualidade, eficácia e segurança"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:27:54",
+     "confianca": "alta",
+     "justificativa": "Parabeniza a área técnica; relação de confiança com o setor"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente o voto do relator",
+     "ts": "2:28:20",
+     "confianca": "alta",
+     "justificativa": "Reconhece o amadurecimento da norma após retirada anterior de pauta; preocupação inicial com inspeções departamentalizadas foi superada por consenso; piloto permite avaliar resultado"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator (voto 283/2023 DIRE2)",
+     "ts": "2:31:44",
+     "confianca": "alta",
+     "justificativa": "Confiança múltipla na regulação; sugere trocar «optativa» por «opcional» no art. 10 e que a Dicol receba cronograma e resultados das inspeções do piloto"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:48:17",
+     "confianca": "media",
+     "justificativa": "Destaca falta de pessoal (50 vagas concedidas de 120 autorizadas por ano) e a otimização por critério de risco"
+    }
+   ]
+  },
+  {
+   "id": "2.10",
+   "ts": "2:48:32",
+   "processo": "",
+   "interessado": "Anvisa (GGPAF); embarcações de cruzeiro e plataformas/apoio marítimo",
+   "assunto": "Relatório de avaliação de resultado regulatório das RDCs 754/2022 (cruzeiros marítimos) e 759/2022 (tripulantes em plataformas e embarcações de apoio portuário e marítimo) durante a emergência da covid-19 (voto 177/2023 DIRE5)",
+   "tema": [
+    "avaliação de resultado regulatório (ARR)",
+    "portos, aeroportos e fronteiras",
+    "covid-19",
+    "embarcações de cruzeiro / apoio marítimo"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Relatório de ARR das normas emergenciais para cruzeiros e plataformas; aprendizados da pandemia e manutenção de ambiente regulatório seguro.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova",
+     "ts": "2:50:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "3:01:30",
+     "confianca": "media",
+     "justificativa": "Elogia a equipe da GGPAF e o relator"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "3:02:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "3:03:00",
+     "confianca": "media",
+     "justificativa": "Lembra o trabalho do colega Alex na quinta diretoria e valoriza a avaliação de resultado regulatório"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "3:06:12",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "Extrapauta (referendo RDC 429)",
+   "ts": "3:06:26",
+   "processo": "",
+   "interessado": "Anvisa (DIRE1, DIRE2, DIRE4); setor de alimentos; Idec (preocupação citada)",
+   "assunto": "Referendo da decisão do Diretor-Presidente que, ad referendum, aprovou a abertura de processo e RDC alterando a RDC 429/2020 (rotulagem nutricional): esgotamento de estoque de embalagens e rótulos adquiridos até 8/10/2022, utilizáveis em lotes fabricados de 9/10/2023 a 8/10/2024 (RDC 819/2023)",
+   "tema": [
+    "rotulagem nutricional de alimentos",
+    "regulação normativa (RDC 429/2020, referendo ad referendum)",
+    "impacto econômico e ambiental",
+    "alimentos"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "referendo aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Autoriza só o esgotamento de estoque de material já adquirido, sem novas aquisições fora da RDC 429; argumenta ausência de risco sanitário (mesmos produtos), impactos financeiros, sociais e ambientais do descarte, pedidos de empresas (57, depois 82 processos e uma ação judicial; Meiruze Freitas cita 884 pedidos contabilizados por sua assessoria).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "3:09:54",
+     "confianca": "alta",
+     "justificativa": "Tema pronto, com parecer da Procuradoria; colegiado completo; descarte de toneladas de rótulos sem risco sanitário, preservada a RDC 429"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "3:50:13",
+     "confianca": "alta",
+     "justificativa": "Medida isonômica e de baixo risco sanitário, conforme manifestação das áreas técnicas; a Anvisa não retrocedeu em critérios técnicos"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "3:51:00",
+     "confianca": "alta",
+     "justificativa": "Flexibilização com base robusta (prejuízo ao setor, descarte, cenário econômico); anuncia voto por escrito"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator (voto 225/2023 DIRE4)",
+     "ts": "3:52:36",
+     "confianca": "alta",
+     "justificativa": "Considera 82 processos de esgotamento e uma ação judicial; solução pontual limitada a lotes fabricados até 8/10/2024, sem novas aquisições"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator (voto 286/2023 DIRE2)",
+     "ts": "4:02:03",
+     "confianca": "alta",
+     "justificativa": "Ampla análise multidiretorias; destaca impacto ambiental do descarte e que a rotulagem frontal não retrocede"
+    }
+   ]
+  },
+  {
+   "id": "Extrapauta (efeito suspensivo Profilática)",
+   "ts": "0:35:15",
+   "processo": "Expediente 106186/21",
+   "interessado": "Profilática Produtos Odontomédico Hospitalares S.A.",
+   "assunto": "Retirada de efeito suspensivo de recurso, incluída extrapauta por Rômison Mota; a deliberação ocorrerá em circuito deliberativo (não votada na sessão)",
+   "tema": [
+    "recursos administrativos",
+    "efeito suspensivo"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "sem deliberação (remetido a circuito deliberativo)",
+   "unanime": false,
+   "resumo_voto": "Inclusão extrapauta aprovada na votação de alterações da pauta; julgamento no circuito deliberativo.",
+   "votos": []
+  },
+  {
+   "id": "3.4.9.P3 e 3.4.9.P4",
+   "ts": "4:27:25",
+   "processo": "Expedientes 467945/2022-3, 467948/2022-2, 467938/2022-7 (recursos da Evas) e correlatos da Intos",
+   "interessado": "Evas Produtos Médicos Ltda (antes Nano Endoluminal S.A.); Intos Produtos Médicos Eireli; sustentação oral de Sandra Costa Prudente",
+   "assunto": "Recursos administrativos (3ª instância) contra cancelamento de registros dos produtos Apolo (endoprótese e sistema endovascular) por irregularidades (fabricante legal sem AFE/licença sanitária, terceirização sem notificação) e contra indeferimento de transferência de titularidade; julgamento conjunto, voto 191/2023 DIRE3",
+   "tema": [
+    "recursos administrativos",
+    "registro de produtos para saúde",
+    "cancelamento de registro",
+    "transferência de titularidade",
+    "fiscalização e sanções"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "recursos da Evas conhecidos e não providos; recursos da Intos prejudicados por perda de objeto; unânime com Marcelo Moreira declarando-se impedido",
+   "unanime": true,
+   "resumo_voto": "Preenchidos os pressupostos de admissibilidade; fabricante legal (Nano Endoluminal) sem licença sanitária/AFE, terceirização desde 2015 sem alteração no registro e sem notificação, exigência não cumprida; cancelamento mantido, o que inviabiliza a transferência de titularidade e leva à perda de objeto dos recursos da Intos.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, nega provimento",
+     "ts": "4:33:32",
+     "confianca": "alta",
+     "justificativa": "Descumprimento normativo não é afastado pela ausência de queixas; empresa teve 30 dias para sanar; transferência condicionada ao cumprimento da exigência"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "impedido",
+     "ts": "4:44:06",
+     "confianca": "alta",
+     "justificativa": "Participou como gerente-geral de recursos (GGREC) das decisões de segunda instância (arestos 1517/2022 e 152/2022)"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "4:45:00",
+     "confianca": "alta",
+     "justificativa": "Cita o art. 15 do Decreto 8.077/2013: fiscalização e responsabilidade de titulares, fabricantes e importadoras pela qualidade até o consumidor"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "4:46:30",
+     "confianca": "media",
+     "justificativa": "Presidia a parte final da reunião como Diretor-Presidente substituto"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.1",
+   "motivo": "Retirado de pauta pela diretora Meiruze Freitas no início da reunião; assunto não identificado na legenda."
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: ts de votos de quem apenas acompanha o relator são aproximados (confiança media); a legenda não marca turnos.",
+  "A legenda grafa «Daniel Pereira» para Daniel Meirelles (único Daniel da lista da agência); «Marcelo Moreira» consta no mandatos.json com datas que não cobrem 2023 (Diretor Interino em 2023), mantido pelo nome da lista do config.",
+  "O marcador inicial do .md atribui falantes {Renato Porto...} de forma errada; quem preside é Barra Torres (Diretor-Presidente), pelo contexto e por mandatos.json (Renato Porto não era diretor em 2023).",
+  "Voto do Diretor-Presidente nos itens 2.2 a 2.10 é inferido como o último a votar, 'acompanha o relator', confiança media.",
+  "Numeração dos expedientes do item 3.4.9.P3/P4 e de processos dos itens 2.2 a 2.8 ditados pela legenda e incertos; não é possível separar qual item (P3 ou P4) é da Evas ou da Intos.",
+  "Item 4.4.2.A com manifestação oral prevista não aparece deliberado no vídeo (provável circuito deliberativo).",
+  "Rômison Mota nos itens finais atua como presidente substituto; a parte do voto dele em 3.4.9 foi inferida como acompanha o relator pela unanimidade declarada."
+ ]
+}

@@ -1,0 +1,110 @@
+{
+  "meta": {"video_id": "fO0mL4-oJB8", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (vídeo começa com vídeos institucionais; sessão reiniciada após problema de áudio, abertura ~0:24:53); ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "928", "data": "2023-12-12", "formato": "presencial/transmitida no YouTube",
+    "presidente_da_sessao": "Carlos Baigorri (Diretor-Presidente)",
+    "diretores_presentes": ["Baigorri", "Artur Coimbra", "Alexandre Freire", "Nilo Pasquali (conselheiro substituto, primeira reunião)"],
+    "ausentes": ["Vicente Aquino (saúde; todos os seus itens retirados de pauta)"],
+    "observacoes": ["Abertura repetida por falha de áudio no YouTube; legenda traz antes ~25 min de vídeos institucionais.", "Extrapautas de Artur Coimbra (curso ARCTEL-CPLP/UnB), Alexandre Freire (COP 28, WRC-23, proposta de elogio funcional a servidores, relatório de gestão) e Baigorri (acordo com o TSE, sala 360).", "Atas das reuniões 926 e 927 aprovadas.", "Itens aprovados em bloco por unanimidade: 18 a 23 e 25 a 29 (Artur Coimbra), 32 a 38 (Alexandre Freire), 41 a 47 (Nilo Pasquali).", "Deliberados com leitura: item 24 (revogação parcial da licitação 2/2015) e item Vista 1 (Telefônica, obrigação de fazer). Encerrada; próxima ordinária em 08/02/2024."]
+  },
+  "itens": [
+    {
+      "id": "extrapauta-1", "ts": "0:25:07",
+      "processo": "", "interessado": "Anatel / ARCTEL-CPLP / UnB",
+      "assunto": "Extrapauta de Artur Coimbra: termo de execução descentralizada Anatel-UnB para curso de alta formação em desafios contemporâneos do ecossistema digital (80 h, 60 vagas, início 19/02/2024) e contribuição adicional à ARCTEL aprovada em circuito no dia anterior",
+      "tema": ["institucional", "cooperação internacional"],
+      "relator": "Artur Coimbra", "resultado": "informe sem deliberação",
+      "resumo_voto": "Informe do presidente rotativo da ARCTEL sobre o curso; Baigorri e Alexandre Freire parabenizam.",
+      "votos": []
+    },
+    {
+      "id": "extrapauta-2", "ts": "0:28:20",
+      "processo": "", "interessado": "Anatel (servidores da delegação à WRC-23)",
+      "assunto": "Extrapauta de Alexandre Freire: participação na COP 28 (Dubai), WRC-23, proposta de elogio funcional a servidores da delegação e relatório de gestão do primeiro ano (processos relatados, audiências, CADI, parcerias com ITA, UFG, TSE, UFSC, UnB, Harvard)",
+      "tema": ["institucional", "sustentabilidade", "cooperação internacional"],
+      "relator": "Alexandre Freire", "resultado": "informe sem deliberação",
+      "resumo_voto": "Propôs elogio funcional aos servidores da delegação brasileira à WRC-23; Baigorri disse concordar plenamente com o registro nos assentamentos funcionais, sem votação formal registrada na legenda. Registrou falta de compreensão da Apex Brasil sobre o papel da conectividade nos painéis da COP 28.",
+      "votos": [
+        {"diretor": "Baigorri", "voto": "concorda com a proposta de registro de elogio funcional", "ts": "0:53:40", "justificativa": "reconhece o trabalho dos servidores, que seguem trabalhando em dois fusos", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "extrapauta-3", "ts": "0:55:07",
+      "processo": "", "interessado": "Anatel / TSE",
+      "assunto": "Extrapauta de Baigorri: acordo de cooperação técnica com o TSE (bloqueio de sites e conteúdos lesivos ao processo eleitoral) assinado em 05/12 e inauguração da sala 360º na sede",
+      "tema": ["institucional", "desinformação"],
+      "relator": "Baigorri", "resultado": "informe sem deliberação",
+      "resumo_voto": "Informe da presidência.",
+      "votos": []
+    },
+    {
+      "id": "atas", "ts": "0:58:15",
+      "processo": "", "interessado": "Conselho Diretor",
+      "assunto": "Aprovação das atas das reuniões ordinárias 926 e 927",
+      "tema": ["institucional"],
+      "relator": "Baigorri", "resultado": "aprovado sem divergência registrada",
+      "resumo_voto": "Sem comentários dos conselheiros; atas consideradas aprovadas.",
+      "votos": [
+        {"diretor": "Baigorri", "voto": "propõe e declara aprovadas", "ts": "0:58:15", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "retirados-vicente", "ts": "0:59:00",
+      "processo": "", "interessado": "Vicente Aquino (relator)",
+      "assunto": "Itens 1 a 17 da pauta do Conselheiro Vicente Aquino retirados de pauta por motivo de saúde; destaque de Alexandre Freire para retirada de pauta dos itens 30, 31, 39 e 40",
+      "tema": ["institucional"],
+      "relator": "Vicente Aquino", "resultado": "retirado de pauta",
+      "resumo_voto": "Itens 1 a 17 retirados por ausência do relator; itens 30, 31, 39 e 40 destacados por Alexandre Freire para retirada.",
+      "votos": []
+    },
+    {
+      "id": "bloco", "ts": "1:00:02",
+      "processo": "", "interessado": "diversos",
+      "assunto": "Bloco de itens aprovados por unanimidade sem leitura: 18 a 23 e 25 a 29 (Artur Coimbra), 32 a 38 (Alexandre Freire), 41 a 47 (Nilo Pasquali)",
+      "tema": ["bloco"],
+      "relator": "diversos", "resultado": "aprovado sem divergência registrada",
+      "resumo_voto": "Matérias aprovadas por unanimidade, anunciadas pela secretária do Conselho; sem leitura.",
+      "votos": []
+    },
+    {
+      "id": "24", "ts": "1:00:25",
+      "processo": "53500.006869/2023", "interessado": "Superintendência de Outorga e Recursos à Prestação (SOR); prestadores de pequeno porte (Licitação 2/2015)",
+      "assunto": "Revogação parcial da Licitação 2/2015-SOR/SPR/CD-Anatel (46 lotes não adjudicados, faixas de 1900 a 2500 MHz para SCM) e não realização de chamamento público para verificação de interessados nessas faixas",
+      "tema": ["telecom_outorga", "espectro", "licitação", "SCM", "pequenos prestadores"],
+      "relator": "Artur Coimbra", "resultado": "aprovado sem divergência registrada",
+      "resumo_voto": "Mudança de canalização e das condições de uso das faixas, complexidade de redes TDD com lotes municipais, desinteresse dos prestadores e concordância dos que responderam ao edital de intimação 101/2023; chamamento parado há mais de 2 anos e superado por fibra, 6 GHz (Wi-Fi 6E) e remédios de home passing. Revoga parcialmente a licitação, não faz o chamamento, cientifica o TCU e arquiva.",
+      "votos": [
+        {"diretor": "Artur Coimbra", "voto": "relator, revoga parcialmente a licitação e não realiza chamamento", "ts": "1:01:20", "justificativa": "cenário mudou; lotes não adjudicados inviáveis; boa gestão do espectro; aprendizado da licitação ajudou o edital do 5G", "confianca": "alta"},
+        {"diretor": "Alexandre Freire", "voto": "acompanha o relator", "ts": "1:11:33", "confianca": "alta"},
+        {"diretor": "Nilo Pasquali", "voto": "acompanha integralmente o relator", "ts": "1:11:42", "justificativa": "processo de grande aprendizado, base do sucesso do edital do 5G", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "acompanha o relator na íntegra", "ts": "1:12:35", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "vista-1", "ts": "1:13:21",
+      "processo": "53516.000840/2011", "interessado": "Telefônica Brasil S.A.",
+      "assunto": "Avaliação do cumprimento de sanção de obrigação de fazer (Acórdão 442/2020): backhaul de fibra óptica de alta capacidade; reformulação da obrigação para os municípios de Prado/BA, Guanhães/MG, Timbiras e Aldeias Altas/MA, com substituição por localidades não atendidas",
+      "tema": ["fiscalizacao_sancoes", "obrigação de fazer", "backhaul de fibra óptica"],
+      "relator": "Vicente Aquino (ausente); voto-vista de Artur Coimbra", "resultado": "aprovado sem divergência registrada (voto-vista acompanha o relator)",
+      "resumo_voto": "Relator propôs reformular a obrigação para quatro municípios em que a Telefônica cumpriu por contratos de swap, mas persiste interesse público na infraestrutura; Artur Coimbra pediu vista por causa do art. 16, §2º do Regulamento de Sanções (conversão em multa), mas concluiu que a solução do relator é plausível: o Acórdão 442/2020 não vedava swap/aluguel e a Portaria 272/2023 passou a prever substituição de localidades. Acompanha o relator em caráter excepcional.",
+      "votos": [
+        {"diretor": "Artur Coimbra", "voto": "voto-vista: acompanha o relator", "ts": "1:14:00", "justificativa": "não havia vedação expressa a swap no acórdão de 2020; persistência do interesse público na fibra; situação excepcional", "confianca": "alta"},
+        {"diretor": "Alexandre Freire", "voto": "acompanha o relator, com as contribuições do voto-vista", "ts": "1:17:52", "confianca": "alta"},
+        {"diretor": "Nilo Pasquali", "voto": "acompanha o relator", "ts": "1:18:04", "confianca": "alta"},
+        {"diretor": "Baigorri", "voto": "acompanha o relator, com os comentários do voto-vista", "ts": "1:18:06", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "1 a 17", "relator": "Vicente Aquino", "motivo": "ausência do relator por saúde"},
+    {"id": "30, 31, 39, 40", "relator": "Alexandre Freire", "motivo": "destaque para retirada de pauta"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática com erros de nomes, números e trechos truncados; nomes grafados como ditos (Pascoale/Pascoali = Nilo Pasquali; Aquino/Aquitel = Vicente Aquino).",
+    "O Diretor-Presidente Carlos Baigorri é nomeado na fala (extrapauta de Alexandre Freire: «Presidente Carlos Baigorri»); voto dele atribuído por inferência de ser quem preside e vota por último (confiança media).",
+    "ts de votos são em tempo do vídeo; os primeiros ~24 min são vídeos institucionais e problema de áudio; abertura efetiva ~0:24:53 (1493 s).",
+    "Itens do bloco não têm número de processo nem assunto na legenda; só os números de item anunciados.",
+    "Extrapauta de Alexandre Freire contém proposta de elogio funcional sem votação formal captada na legenda.",
+    "Fim do vídeo (~1:20:00): trecho final da legenda indica encerramento; próxima reunião 08/02/2024."
+  ]
+}

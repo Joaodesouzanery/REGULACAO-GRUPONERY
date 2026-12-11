@@ -1,0 +1,1153 @@
+{
+ "meta": {
+  "video_id": "L-RbyI0qjSY",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:35:34); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "17",
+  "data": "2024-09-18",
+  "formato": "híbrida (presencial e remota)",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Frederico Fernandes"
+  ],
+  "ausentes": [
+   "Daniel Pereira (em missão fora do Distrito Federal)"
+  ],
+  "observacoes": [
+   "17ª Reunião Ordinária Pública da Dicol 2024; abertura com fala do Diretor-Presidente sobre a crise climática (queimadas e seca) e saúde; encerrada às 16h15 de 18/09/2024.",
+   "Itens de regulação 2.1 a 2.24 apreciados em sessão; demais itens (julgamentos) seriam decididos em circuitos deliberativos, com extratos publicados em até 5 dias úteis.",
+   "Itens retirados de pauta: 2.6, 2.11 e 3.2.4 P1 (Meiruze Freitas). Itens 3.3.7 P1 a P5 apreciados em sigilo.",
+   "Todos os itens deliberados foram unânimes; no fim, a relatora Meiruze Freitas retificou os itens 2.17 e 2.18, com nova votação unânime."
+  ]
+ },
+ "itens": [
+  {
+   "id": "pauta",
+   "ts": "0:57:26",
+   "processo": "(sem processo)",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação da alteração da pauta: inclusão do referendo da RDC 893/2024 (prorrogação da RDC 865/2024, álcool etílico 70% no RS), avocação pelo Diretor-Presidente da relatoria dos itens 2.21 a 2.23 (ausência do Diretor Daniel Pereira) e retirada dos itens 2.6, 2.11 e 3.2.4 P1",
+   "tema": [
+    "institucional",
+    "regimento / pauta"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Barra Torres incluiu o referendo e avocou as relatorias dos itens 2.21 a 2.23 (art. 172 §2º do Regimento) por ausência de Daniel Pereira; Meiruze Freitas retirou 2.6, 2.11 e 3.2.4 P1; Mota e Fred não incluíram nem retiraram itens.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, propõe alteração",
+     "ts": "0:57:26",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "retira os itens 2.6, 2.11 e 3.2.4 P1; aprova",
+     "ts": "0:59:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "sem itens a incluir ou retirar; aprova",
+     "ts": "1:01:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "sem itens a incluir ou retirar; aprova",
+     "ts": "1:01:26",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7 P1-P5",
+   "ts": "1:04:04",
+   "processo": "(itens 3.3.7 P1 a P5, recurso)",
+   "interessado": "recorrente (não identificada; sigilo)",
+   "assunto": "Requerimento de sigilo para apreciação dos itens 3.3.7 P1 a 3.3.7 P5 (recurso), com manifestação oral em vídeo previamente disponibilizada",
+   "tema": [
+    "recursos administrativos",
+    "sigilo"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (acatado o sigilo; itens apreciados em sigilo)",
+   "resumo_voto": "Relator Mota acatou o pedido de sigilo da recorrente; os demais acompanharam. Mérito dos itens não tratado na sessão pública.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, acata o pedido de sigilo",
+     "ts": "1:04:20",
+     "justificativa": "conforme solicitado pela recorrente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha",
+     "ts": "1:04:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatoria",
+     "ts": "1:04:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "1:04:45",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "1:05:33",
+   "processo": "(processo C 302 7529; voto 406/2024)",
+   "interessado": "GGBIO e GGMED (Dir2)",
+   "assunto": "Proposta de consulta pública sobre termos de compromisso para registro/pós-registro de medicamentos e produtos biológicos (nova consulta, 45 dias)",
+   "tema": [
+    "registro de medicamentos",
+    "regulação normativa (consulta pública)",
+    "produtos biológicos"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Termo de compromisso permite avaliar dossiês incompletos com cronograma de entrega dos documentos faltantes; mudanças substanciais no texto (LINDB e Decreto 9.830/2019) exigem nova consulta pública de 45 dias; parecer PF 89/2024.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova nova consulta pública",
+     "ts": "1:05:33",
+     "justificativa": "transparência e participação social; termo de compromisso não dispensa segurança e eficácia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria",
+     "ts": "1:11:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra a relatoria",
+     "ts": "1:12:06",
+     "justificativa": "parabeniza a sensibilidade de propor nova consulta pública",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "voto integralmente com o relator",
+     "ts": "1:12:20",
+     "justificativa": "supervisora das áreas; ressalta previsibilidade, transparência, proporcionalidade e razoabilidade",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "1:17:06",
+   "processo": "(voto 200/2024)",
+   "interessado": "GGALI (Dir2)",
+   "assunto": "Abertura de processo administrativo de regulação e consulta pública (45 dias) para revisar a regulamentação de películas de celulose regenerada em contato com alimentos, com dispensa de AIR",
+   "tema": [
+    "alimentos",
+    "materiais em contato com alimentos",
+    "regulação normativa (consulta pública, dispensa de AIR)",
+    "Mercosul"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Revisão da RDC 217/2002 (GMC 55/97) a partir do projeto Mercosul 1/2024, atualizando classificação e lista de substâncias autorizadas; minuta de RDC e de IN em consulta pública por 45 dias; dispensa de AIR por convergência internacional.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "1:17:17",
+     "justificativa": "convergência com o Mercosul e referências internacionais (UE); proteção contra migração de contaminantes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha na íntegra",
+     "ts": "1:25:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto da relatora",
+     "ts": "1:25:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "1:25:18",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "1:26:07",
+   "processo": "(voto 201/2024)",
+   "interessado": "GGALI (Dir2)",
+   "assunto": "Abertura de processo administrativo de regulação e instrução normativa para atualizar a lista de LMR, IDA e DRfA de insumos farmacêuticos ativos de medicamentos veterinários em alimentos de origem animal (IN 162/2022)",
+   "tema": [
+    "alimentos",
+    "medicamentos veterinários / resíduos",
+    "regulação normativa (dispensa de AIR e de consulta pública)"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Substitui abertura geral anterior; retira notas sobre período de carência de dois IFAs (anexo 1 da IN 162/2022) por serem inadequadas; baixo impacto; diálogo setorial em 5/9/2024 com 153 participantes sem objeções; vigência na publicação.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "1:26:20",
+     "justificativa": "alteração de baixo impacto; período de carência deve ser definido para o medicamento formulado (MAPA)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria",
+     "ts": "1:36:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto da relatora",
+     "ts": "1:36:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "1:36:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "1:37:33",
+   "processo": "(voto 205/2024)",
+   "interessado": "GGALI (Dir2)",
+   "assunto": "Instrução normativa para atualizar as listas de constituintes, limites de uso, alegações e rotulagem complementar dos suplementos alimentares (IN 28/2018)",
+   "tema": [
+    "alimentos",
+    "suplementos alimentares",
+    "regulação normativa (atualização periódica)"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização periódica com dispensa de AIR e consulta pública (TAP 37/2024): inclusão de seis ingredientes, um probiótico para lactentes, limites mínimos e máximos, 11 alegações e dizeres de rotulagem; baseada em avaliação de risco.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "1:37:50",
+     "justificativa": "avaliação de risco e novas alternativas tecnológicas; sem alteração fora do fluxo de baixo impacto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria",
+     "ts": "1:42:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto da relatora",
+     "ts": "1:42:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente a relatoria",
+     "ts": "1:42:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "ts": "1:42:22",
+   "processo": "(voto 203/2024)",
+   "interessado": "GGBIO (Dir2)",
+   "assunto": "Proposta de RDC e de instrução normativa sobre a composição de vacinas covid-19 a serem utilizadas no Brasil (atualização de cepas)",
+   "tema": [
+    "vacinas",
+    "registro de medicamentos",
+    "regulação normativa (RDC e IN)",
+    "covid-19"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Após consulta pública (45 dias, encerrada em 5/8/2024), regulamenta a atualização de cepas conforme recomendações da OMS (TAG-CO-VAC; JN.1) e da ICMRA; prazo de protocolo de atualização de 3 para 4 meses e prazo de utilização de 6 para 9 meses na versão final; dispensa de novos ensaios clínicos desde que dados de qualidade e não clínicos; PF parecer 135/2024.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova RDC e IN",
+     "ts": "1:42:48",
+     "justificativa": "convergência regulatória (EMA, OMS), segurança jurídica e agilidade para acesso a vacinas atualizadas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha na íntegra o voto",
+     "ts": "2:07:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto da relatora",
+     "ts": "2:07:48",
+     "justificativa": "lembra que o procedimento já é usado na vacina da influenza",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "2:08:10",
+     "justificativa": "atualização evita registro de imunizantes obsoletos",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.7",
+   "ts": "2:10:14",
+   "processo": "(voto 181/2024; sei 25351.811611/2024)",
+   "interessado": "Adium S.A. (Moderna) e Ministério da Saúde",
+   "assunto": "Pedido de excepcionalidade para importar e distribuir 1.238.260 doses da vacina Spikevax covid-19 monovalente XBB.1.5 (frasco multidose) com embalagem e bula em inglês e validade rotulada de 9 meses (aprovada: 12 meses), em substituição de lotes em seringa preenchida, para fornecimento exclusivo ao Ministério da Saúde",
+   "tema": [
+    "vacinas",
+    "excepcionalidade de importação",
+    "rotulagem e bula",
+    "covid-19",
+    "Programa Nacional de Imunizações"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (com condicionantes)",
+   "resumo_voto": "Relatora pondera benefício-risco: vacina registrada, mesmas condições de fabricação, validade de 12 meses confirmada, urgência (desabastecimento em SP, cenário epidemiológico) e responsabilidade do Ministério da Saúde pela campanha; condicionantes: informar lotes e validades, comunicado e bula em português, QR code em português, adequar rotulagem nas próximas entregas. Matéria havia sido pautada em circuito deliberativo, tema extrapauta na 16ª RO e retirada em 13/9 pela relatora.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova com condicionantes",
+     "ts": "2:11:03",
+     "justificativa": "benefícios superam riscos; vacina registrada; urgência e risco de descarte de doses; gestão da compra é do Ministério da Saúde",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatora",
+     "ts": "3:08:00",
+     "justificativa": "pedido refere-se a substituição de lotes de pedido já aprovado em circuito deliberativo; gestão do contrato cabe ao Ministério da Saúde",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora, com ressalvas sobre o contrato",
+     "ts": "3:12:10",
+     "justificativa": "a empresa assinou contrato sem ter o produto nos termos do registro; separa a questão empresarial da de saúde pública; interesse público mantido",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "vota com a relatora",
+     "ts": "3:33:00",
+     "justificativa": "chama atenção que o ofício é da empresa; critica banalização da excepcionalidade e defende campanhas contra fake news antivacina",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.8",
+   "ts": "5:35:14",
+   "processo": "(voto 196/2024; PF parecer 134/2024)",
+   "interessado": "Dir2 (revisão e consolidação do estoque regulatório)",
+   "assunto": "Proposta de RDC sobre procedimentos para registro de produtos objeto de parcerias de desenvolvimento produtivo (PDP) de interesse do SUS (consolidação normativa sem alteração de mérito)",
+   "tema": [
+    "regulação normativa (consolidação de atos)",
+    "registro de medicamentos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (julgado em bloco com 2.8 a 2.16)",
+   "resumo_voto": "Consolidação sem alteração de mérito, no ciclo de revisão e consolidação do Decreto 10.139/2019 (revogado pelo Decreto 12.002/2024) e Portaria 863/2023; votada em bloco com os demais itens 2.8 a 2.16.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "5:37:53",
+     "justificativa": "consolidação sem mudança de mérito, em linha com o decreto de revisão normativa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria",
+     "ts": "5:41:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "5:41:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "5:41:53",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.9",
+   "ts": "5:35:14",
+   "processo": "(voto 196/2024; PF parecer 134/2024)",
+   "interessado": "Dir2 (revisão e consolidação do estoque regulatório)",
+   "assunto": "Proposta de RDC que institui o banco de consultores ad hoc de medicamentos (consolidação normativa sem alteração de mérito)",
+   "tema": [
+    "regulação normativa (consolidação de atos)",
+    "registro de medicamentos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (julgado em bloco com 2.8 a 2.16)",
+   "resumo_voto": "Consolidação sem alteração de mérito, no ciclo de revisão e consolidação do Decreto 10.139/2019 (revogado pelo Decreto 12.002/2024) e Portaria 863/2023; votada em bloco com os demais itens 2.8 a 2.16.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "5:37:53",
+     "justificativa": "consolidação sem mudança de mérito, em linha com o decreto de revisão normativa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria",
+     "ts": "5:41:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "5:41:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "5:41:53",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.10",
+   "ts": "5:35:14",
+   "processo": "(voto 196/2024; PF parecer 134/2024)",
+   "interessado": "Dir2 (revisão e consolidação do estoque regulatório)",
+   "assunto": "Proposta de RDC sobre a admissão de juntada de documentos em recurso contra indeferimento de renovação de registro de medicamento (consolidação normativa sem alteração de mérito)",
+   "tema": [
+    "regulação normativa (consolidação de atos)",
+    "registro de medicamentos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (julgado em bloco com 2.8 a 2.16)",
+   "resumo_voto": "Consolidação sem alteração de mérito, no ciclo de revisão e consolidação do Decreto 10.139/2019 (revogado pelo Decreto 12.002/2024) e Portaria 863/2023; votada em bloco com os demais itens 2.8 a 2.16.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "5:37:53",
+     "justificativa": "consolidação sem mudança de mérito, em linha com o decreto de revisão normativa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria",
+     "ts": "5:41:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "5:41:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "5:41:53",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.12",
+   "ts": "5:35:14",
+   "processo": "(voto 196/2024; PF parecer 134/2024)",
+   "interessado": "Dir2 (revisão e consolidação do estoque regulatório)",
+   "assunto": "Proposta de RDC sobre prazos de validade e documentação para manutenção da regularização de medicamentos (consolidação normativa sem alteração de mérito)",
+   "tema": [
+    "regulação normativa (consolidação de atos)",
+    "registro de medicamentos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (julgado em bloco com 2.8 a 2.16)",
+   "resumo_voto": "Consolidação sem alteração de mérito, no ciclo de revisão e consolidação do Decreto 10.139/2019 (revogado pelo Decreto 12.002/2024) e Portaria 863/2023; votada em bloco com os demais itens 2.8 a 2.16.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "5:37:53",
+     "justificativa": "consolidação sem mudança de mérito, em linha com o decreto de revisão normativa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria",
+     "ts": "5:41:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "5:41:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "5:41:53",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.13",
+   "ts": "5:35:14",
+   "processo": "(voto 196/2024; PF parecer 134/2024)",
+   "interessado": "Dir2 (revisão e consolidação do estoque regulatório)",
+   "assunto": "Proposta de RDC sobre alterações pós-registro e cancelamento de registro de produtos biológicos (consolidação normativa sem alteração de mérito)",
+   "tema": [
+    "regulação normativa (consolidação de atos)",
+    "registro de medicamentos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (julgado em bloco com 2.8 a 2.16)",
+   "resumo_voto": "Consolidação sem alteração de mérito, no ciclo de revisão e consolidação do Decreto 10.139/2019 (revogado pelo Decreto 12.002/2024) e Portaria 863/2023; votada em bloco com os demais itens 2.8 a 2.16.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "5:37:53",
+     "justificativa": "consolidação sem mudança de mérito, em linha com o decreto de revisão normativa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria",
+     "ts": "5:41:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "5:41:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "5:41:53",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.14",
+   "ts": "5:35:14",
+   "processo": "(voto 196/2024; PF parecer 134/2024)",
+   "interessado": "Dir2 (revisão e consolidação do estoque regulatório)",
+   "assunto": "Proposta de RDC sobre registro de soros hiperimunes (consolidação normativa sem alteração de mérito)",
+   "tema": [
+    "regulação normativa (consolidação de atos)",
+    "registro de medicamentos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (julgado em bloco com 2.8 a 2.16)",
+   "resumo_voto": "Consolidação sem alteração de mérito, no ciclo de revisão e consolidação do Decreto 10.139/2019 (revogado pelo Decreto 12.002/2024) e Portaria 863/2023; votada em bloco com os demais itens 2.8 a 2.16.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "5:37:53",
+     "justificativa": "consolidação sem mudança de mérito, em linha com o decreto de revisão normativa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria",
+     "ts": "5:41:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "5:41:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "5:41:53",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.15",
+   "ts": "5:35:14",
+   "processo": "(voto 196/2024; PF parecer 134/2024)",
+   "interessado": "Dir2 (revisão e consolidação do estoque regulatório)",
+   "assunto": "Proposta de RDC sobre registro e alterações pós-registro de produtos alergênicos industrializados (consolidação normativa sem alteração de mérito)",
+   "tema": [
+    "regulação normativa (consolidação de atos)",
+    "registro de medicamentos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (julgado em bloco com 2.8 a 2.16)",
+   "resumo_voto": "Consolidação sem alteração de mérito, no ciclo de revisão e consolidação do Decreto 10.139/2019 (revogado pelo Decreto 12.002/2024) e Portaria 863/2023; votada em bloco com os demais itens 2.8 a 2.16.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "5:37:53",
+     "justificativa": "consolidação sem mudança de mérito, em linha com o decreto de revisão normativa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria",
+     "ts": "5:41:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "5:41:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "5:41:53",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.16",
+   "ts": "5:35:14",
+   "processo": "(voto 196/2024; PF parecer 134/2024)",
+   "interessado": "Dir2 (revisão e consolidação do estoque regulatório)",
+   "assunto": "Proposta de instrução normativa sobre a documentação para protocolo de registro de radiofármacos (consolidação normativa sem alteração de mérito)",
+   "tema": [
+    "regulação normativa (consolidação de atos)",
+    "registro de medicamentos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (julgado em bloco com 2.8 a 2.16)",
+   "resumo_voto": "Consolidação sem alteração de mérito, no ciclo de revisão e consolidação do Decreto 10.139/2019 (revogado pelo Decreto 12.002/2024) e Portaria 863/2023; votada em bloco com os demais itens 2.8 a 2.16.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "5:37:53",
+     "justificativa": "consolidação sem mudança de mérito, em linha com o decreto de revisão normativa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria",
+     "ts": "5:41:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "5:41:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "5:41:53",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.17",
+   "ts": "5:42:40",
+   "processo": "(voto 95/2024; PF parecer 119/2024)",
+   "interessado": "Dir2 (revisão e consolidação do estoque regulatório)",
+   "assunto": "Proposta de RDC sobre habilitação, renovação, modificações, terceirização de ensaio, suspensão e cancelamento de centros de equivalência farmacêutica (consolidação normativa)",
+   "tema": [
+    "regulação normativa (consolidação de atos)",
+    "bioequivalência / equivalência farmacêutica",
+    "registro de medicamentos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (após retificação do voto e nova votação)",
+   "resumo_voto": "Votado em bloco com 2.17 e 2.18 e declarado aprovado; ao final da sessão a relatora retificou erro grosseiro no texto das normas listadas (constavam normas de dissolução e estabilidade em vez das de habilitação/certificação) e, pelo Regimento, houve nova votação, com unanimidade.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova (e retifica o voto ao final)",
+     "ts": "5:42:40",
+     "justificativa": "consolidação sem alteração de mérito; reconheceu o equívoco na leitura das normas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria; na votação final, de acordo com a retificação",
+     "ts": "5:45:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatoria; de acordo com a retificação",
+     "ts": "5:45:10",
+     "justificativa": "na nova votação reverberou que o esforço de consolidação trouxe carga administrativa sem benefício claro à vigilância sanitária",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria e as retificações",
+     "ts": "5:45:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.18",
+   "ts": "5:42:40",
+   "processo": "(voto 95/2024; PF parecer 119/2024)",
+   "interessado": "Dir2 (revisão e consolidação do estoque regulatório)",
+   "assunto": "Proposta de RDC sobre certificação de boas práticas para estudos de biodisponibilidade/bioequivalência e quais estudos devem ser realizados em centros certificados (consolidação normativa)",
+   "tema": [
+    "regulação normativa (consolidação de atos)",
+    "bioequivalência / equivalência farmacêutica",
+    "registro de medicamentos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (após retificação do voto e nova votação)",
+   "resumo_voto": "Votado em bloco com 2.17 e 2.18 e declarado aprovado; ao final da sessão a relatora retificou erro grosseiro no texto das normas listadas (constavam normas de dissolução e estabilidade em vez das de habilitação/certificação) e, pelo Regimento, houve nova votação, com unanimidade.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova (e retifica o voto ao final)",
+     "ts": "5:42:40",
+     "justificativa": "consolidação sem alteração de mérito; reconheceu o equívoco na leitura das normas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria; na votação final, de acordo com a retificação",
+     "ts": "5:45:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatoria; de acordo com a retificação",
+     "ts": "5:45:10",
+     "justificativa": "na nova votação reverberou que o esforço de consolidação trouxe carga administrativa sem benefício claro à vigilância sanitária",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria e as retificações",
+     "ts": "5:45:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.19",
+   "ts": "5:46:21",
+   "processo": "(voto 198/2024; PF parecer 138/2024)",
+   "interessado": "GGALI e outras áreas (Dir2)",
+   "assunto": "Proposta de RDC sobre requisitos sanitários de bicos, chupetas e mamadeiras e a NBCAL (consolidação sem alteração de mérito; revoga RDC 10/1999, 221/2002, 222/2002 e Portaria 151/2006)",
+   "tema": [
+    "alimentos para lactentes e crianças (NBCAL)",
+    "regulação normativa (consolidação de atos)",
+    "produtos para saúde"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Consolida atos da NBCAL com ajustes de técnica legislativa; mérito inalterado; exigência de notificação de bicos e chupetas como dispositivo médico, requisitos toxicológicos, rotulagem e proibição de amostras grátis; reunião com Ministério da Saúde, Opas, Unicef, Fiocruz, Idec e Ibfan em 11/9/2024.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "5:46:29",
+     "justificativa": "consolidação sem alteração de mérito; passo para aperfeiçoar a regulamentação da NBCAL e proteger a amamentação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria",
+     "ts": "5:57:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto da relatora",
+     "ts": "5:58:07",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "5:58:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.20",
+   "ts": "5:58:25",
+   "processo": "(voto 204/2024; PF parecer 111/2024)",
+   "interessado": "Gelas (Dir4)",
+   "assunto": "Consolidação pragmática da RDC 390/2020 (funcionamento, habilitação na Reblas e credenciamento de laboratórios analíticos)",
+   "tema": [
+    "regulação normativa (consolidação de atos)",
+    "laboratórios analíticos / Reblas",
+    "vigilância sanitária"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualiza referências normativas (RDC 512/2021 e 621/2022), exclui o capítulo de disposições transitórias obsoleto e ajusta a técnica legislativa; sem alteração de mérito.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "5:58:44",
+     "justificativa": "consolidação sem alteração de mérito",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha na íntegra o voto",
+     "ts": "6:02:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o relator",
+     "ts": "6:02:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "6:02:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.21",
+   "ts": "6:02:43",
+   "processo": "(PF pareceres 116, 136 e 137/2024)",
+   "interessado": "Dir4 (relatoria avocada pelo Diretor-Presidente)",
+   "assunto": "Propostas de RDC e IN para revisar e consolidar a RDC 52/2015, 145/2017, 6/2015, 37/2015, 305/2019, 562/2021 e as IN 21/2017 e 3/2015 (ciclo 2023/2024); julgados em bloco 2.21 a 2.23",
+   "tema": [
+    "regulação normativa (consolidação de atos)",
+    "produtos para saúde / dispositivos médicos"
+   ],
+   "relator": "Antonio Barra Torres (avocou a relatoria por ausência de Daniel Pereira)",
+   "resultado": "aprovado por unanimidade (julgado em bloco com 2.21 a 2.23)",
+   "resumo_voto": "Consolidações sem alteração de mérito (Decreto 12.002/2024 e Portaria 863/2023), incluindo boas práticas de soluções parenterais e normas de dispositivos médicos (DIV, autoteste de HIV, termômetros de mercúrio, agentes clareadores dentais, látex, dispositivos personalizados).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator (avocado), aprova",
+     "ts": "6:03:30",
+     "justificativa": "consolidação sem alteração de mérito, em linha com o compromisso de melhoria regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria",
+     "ts": "6:07:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto",
+     "ts": "6:07:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente; destaca esforço de consolidação",
+     "ts": "6:07:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.22",
+   "ts": "6:02:43",
+   "processo": "(PF pareceres 116, 136 e 137/2024)",
+   "interessado": "Dir4 (relatoria avocada pelo Diretor-Presidente)",
+   "assunto": "Propostas de RDC para consolidar a RDC 409/2020 (alterada pela 765/2022), a RDC 752/2022 (alterada pela 841/2023) e o art. 13 da RDC 814/2023 (ciclo 2023/2024); julgados em bloco 2.21 a 2.23",
+   "tema": [
+    "regulação normativa (consolidação de atos)",
+    "produtos para saúde / dispositivos médicos"
+   ],
+   "relator": "Antonio Barra Torres (avocou a relatoria por ausência de Daniel Pereira)",
+   "resultado": "aprovado por unanimidade (julgado em bloco com 2.21 a 2.23)",
+   "resumo_voto": "Consolidações sem alteração de mérito (Decreto 12.002/2024 e Portaria 863/2023), incluindo boas práticas de soluções parenterais e normas de dispositivos médicos (DIV, autoteste de HIV, termômetros de mercúrio, agentes clareadores dentais, látex, dispositivos personalizados).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator (avocado), aprova",
+     "ts": "6:03:30",
+     "justificativa": "consolidação sem alteração de mérito, em linha com o compromisso de melhoria regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria",
+     "ts": "6:07:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto",
+     "ts": "6:07:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente; destaca esforço de consolidação",
+     "ts": "6:07:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.23",
+   "ts": "6:02:43",
+   "processo": "(PF pareceres 116, 136 e 137/2024)",
+   "interessado": "Dir4 (relatoria avocada pelo Diretor-Presidente)",
+   "assunto": "Propostas de RDC para consolidar a RDC 45/2003 (alterada pela 9/2009), RDC 11/2006, 171/2006, 33/2008 e 36/2008 (ciclo 2023/2024); julgados em bloco 2.21 a 2.23",
+   "tema": [
+    "regulação normativa (consolidação de atos)",
+    "produtos para saúde / dispositivos médicos"
+   ],
+   "relator": "Antonio Barra Torres (avocou a relatoria por ausência de Daniel Pereira)",
+   "resultado": "aprovado por unanimidade (julgado em bloco com 2.21 a 2.23)",
+   "resumo_voto": "Consolidações sem alteração de mérito (Decreto 12.002/2024 e Portaria 863/2023), incluindo boas práticas de soluções parenterais e normas de dispositivos médicos (DIV, autoteste de HIV, termômetros de mercúrio, agentes clareadores dentais, látex, dispositivos personalizados).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator (avocado), aprova",
+     "ts": "6:03:30",
+     "justificativa": "consolidação sem alteração de mérito, em linha com o compromisso de melhoria regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria",
+     "ts": "6:07:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto",
+     "ts": "6:07:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente; destaca esforço de consolidação",
+     "ts": "6:07:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.24",
+   "ts": "6:08:30",
+   "processo": "(voto 156/2024; sei 306 4597)",
+   "interessado": "GFARM/GGMON (Dir5)",
+   "assunto": "Abertura de processo administrativo de regulação e consulta pública (45 dias) para alterar a RDC 406/2020, incluindo a obrigatoriedade do dicionário WHODrug na descrição de medicamentos nas notificações de farmacovigilância",
+   "tema": [
+    "farmacovigilância",
+    "regulação normativa (consulta pública)",
+    "medicamentos de uso humano"
+   ],
+   "relator": "Frederico Fernandes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Padronização de termos de medicamentos com o WHODrug (alinhado ao padrão ISO IDMP) permite comparações internacionais, reliance e análises de segurança mais precisas; consulta pública de 45 dias, com AIR dispensada.",
+   "votos": [
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "relator, aprova",
+     "ts": "6:12:08",
+     "justificativa": "padronização de dados melhora a detecção de eventos adversos no pós-mercado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "6:21:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator; voto integral, parabeniza a relatoria",
+     "ts": "6:21:50",
+     "justificativa": "matéria superaria AIR; consulta pública permite discutir prazos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator (voto 408)",
+     "ts": "6:22:30",
+     "justificativa": "importância da farmacovigilância e da detecção de eventos adversos desconhecidos",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "referendo RDC 893/2024",
+   "ts": "6:27:09",
+   "processo": "(voto 217/2024; PF parecer 129/2024; RDC 893/2024)",
+   "interessado": "Dir-Presidência / GHCOS (Dir3)",
+   "assunto": "Referendo da decisão ad referendum que aprovou a RDC 893/2024, a qual prorrogou por 90 dias a vigência da RDC 865/2024 (venda livre e doação de álcool etílico 70% p/p líquido, calamidade pública no Rio Grande do Sul)",
+   "tema": [
+    "saneantes / álcool etílico",
+    "calamidade pública (Rio Grande do Sul)",
+    "regulação normativa (RDC emergencial, referendo)"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorrogação por 90 dias, em sintonia com o parecer GHCOS/Dir3 e ação bacteriostática do álcool 70%; dispensa de AIR, consulta pública e ARR justificadas no voto 217/2024; PF concluiu pela regularidade.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, referenda",
+     "ts": "6:27:33",
+     "justificativa": "estado de calamidade, água escassa e importância da higienização das mãos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o voto",
+     "ts": "6:36:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto",
+     "ts": "6:37:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "6:37:13",
+     "justificativa": "ressalta a importância da medida a tempo e a hora",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "retificação 2.17/2.18",
+   "ts": "6:37:31",
+   "processo": "(voto 95/2024)",
+   "interessado": "Dir2",
+   "assunto": "Retificação, pela Diretora Meiruze Freitas, do voto dos itens 2.17 e 2.18 e nova votação",
+   "tema": [
+    "regulação normativa (consolidação de atos)",
+    "institucional / regimento"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (nova votação)",
+   "resumo_voto": "Meiruze Freitas reconheceu erro grosseiro na leitura das normas dos itens 2.17 e 2.18; pelo Regimento procedeu-se a nova votação; os demais concordaram com a retificação (já registrada nos itens 2.17 e 2.18).",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, retifica o voto",
+     "ts": "6:37:31",
+     "justificativa": "equívoco no rol das normas consolidadas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "de acordo com a retificação",
+     "ts": "6:38:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "de acordo com a retificação",
+     "ts": "6:38:30",
+     "justificativa": "avaliou que o esforço de consolidação por decreto trouxe pouco benefício à vigilância sanitária",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha as retificações",
+     "ts": "6:42:50",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "2.6 (conteúdo não identificado na legenda)",
+   "relator": "Meiruze Freitas",
+   "motivo": "retirado de pauta pela relatora",
+   "ts": "0:59:50"
+  },
+  {
+   "item": "2.11 (conteúdo não identificado na legenda)",
+   "relator": "Meiruze Freitas",
+   "motivo": "retirado de pauta pela relatora",
+   "ts": "0:59:50"
+  },
+  {
+   "item": "3.2.4 P1 (conteúdo não identificado na legenda)",
+   "relator": "Meiruze Freitas",
+   "motivo": "retirado de pauta pela relatora",
+   "ts": "0:59:50"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo, votos e normas parciais ou distorcidos; ts de votos de seguidores (acompanha o relator) são aproximados, estimados a partir dos blocos de fala.",
+  "Daniel Pereira (diretor ausente) não consta na lista canônica de diretores da agência; registrado como dito na ata. A marcação de falantes do .md incluía Renato Porto, que não estava presente (artefato de inferência).",
+  "Itens 2.8 a 2.10 e 2.12 a 2.16 foram relatados e votados em bloco; a correspondência de cada número ao título segue a ordem de leitura da pauta e é inferida.",
+  "Itens 2.21 a 2.23: relatoria avocada pelo Diretor-Presidente; votos de Fred, Mota e Meiruze em bloco; ts estimados.",
+  "Itens 2.17 e 2.18: o texto lido no primeiro voto trazia normas diferentes das do título (erro reconhecido pela relatora e retificado ao final da sessão).",
+  "Itens 3.3.7 P1 a P5 (sigilo) e 3.2.4 P1 (retirado) sem conteúdo no vídeo; julgamentos restantes ocorreram em circuito deliberativo, fora desta gravação.",
+  "Presidente da sessão nomeado na legenda (Antonio Barra Torres); não foi necessária inferência pelo mandatos.json."
+ ]
+}

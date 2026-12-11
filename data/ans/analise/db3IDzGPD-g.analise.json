@@ -1,0 +1,241 @@
+{
+ "meta": {
+  "video_id": "db3IDzGPD-g",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados (a transcrição tem poucos marcadores); ts de quem só acompanha são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "604",
+  "data": "2024-04-08",
+  "formato": "presencial/híbrida",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Eliane Medeiros",
+   "Maurício Nunes",
+   "Alexandre Fioranelli",
+   "Jorge Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "604ª reunião ordinária; o título do vídeo traz 2024-04-09, mas a fala de abertura cita 8/04 e o encerramento 8/04/2024 (a legenda diz 2022 por erro).",
+   "Abertura com registro sobre o Dia Mundial da Saúde (sem deliberação)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:11:30",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação das minutas das atas da 601ª e da 603ª reuniões ordinárias",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado (ata 603 aprovada por todos; ata 601 com prazo adicional pedido por Eliane Medeiros para análise)",
+   "resumo_voto": "Eliane Medeiros aprova a ata 603 e pede prazo para analisar a 601; demais aprovam.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova a ata 603; pede prazo para analisar a 601",
+     "ts": "0:12:16",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova",
+     "ts": "0:12:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova",
+     "ts": "0:12:38",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "0:12:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova a ata 603",
+     "ts": "0:13:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:13:10",
+   "processo": "",
+   "interessado": "DIDES (Diretoria de Desenvolvimento Setorial)",
+   "assunto": "Informe sobre as visitas técnicas de verificação nos hospitais participantes do programa de monitoramento da qualidade hospitalar (QUALISS), ciclos avaliativos 2023 e 2024",
+   "tema": [
+    "informe",
+    "qualidade hospitalar",
+    "QUALISS",
+    "RN 510"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "sem deliberação",
+   "resumo_voto": "Informe apresentado por equipe da DIDES: visitas em cerca de 20% dos hospitais com dados completos (101 de 170 aderentes), abr-jul/2024 para o ciclo 2023; relatórios sigilosos.",
+   "votos": []
+  },
+  {
+   "id": "3",
+   "ts": "0:19:55",
+   "processo": "",
+   "interessado": "DIFIS (Diretoria de Fiscalização)",
+   "assunto": "Alteração do art. 10 da RN 489/2022: critério de proporcionalidade (porte econômico) na dosimetria da multa base, passando do número de beneficiários para a classificação da RN 475/2021 (S1 a S4); aprovação do relatório da consulta pública e envio à Procuradoria",
+   "tema": [
+    "regulação normativa",
+    "fiscalização e sanções",
+    "dosimetria de multa",
+    "consulta pública",
+    "RN 489/2022",
+    "RN 475/2021"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado",
+   "resumo_voto": "Relatora vota pela apreciação da proposta de alteração da RN 489 com remessa à Procuradoria Federal e pela aprovação da nota técnica 1/2024 da DIFIS como relatório da consulta pública; demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, aprova",
+     "ts": "0:37:33",
+     "confianca": "alta",
+     "justificativa": "Consulta pública com 34 contribuições; adoção de quatro faixas (1; 0,8; 0,7; 0,4) alinhadas à RN 475, entrantes pelo segmento de menor risco; remessa à Procuradoria com consulta sobre vigência."
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha a relatora",
+     "ts": "0:38:32",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha a relatora",
+     "ts": "0:38:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora",
+     "ts": "0:38:59",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:39:00",
+   "processo": "",
+   "interessado": "DIPRO (Diretoria de Normas e Habilitação dos Produtos)",
+   "assunto": "Recomendações preliminares para as UATs 80, 81, 83 e 89 (tuberculose latente/ativa/resistência e implante subdérmico contraceptivo), incorporadas ao SUS antes da MP 1067; nota técnica 13/2024; proposta de RN alterando a RN 465/2021 (Rol); consulta pública de 20 dias",
+   "tema": [
+    "Rol de procedimentos",
+    "regulação normativa",
+    "consulta pública",
+    "AIR",
+    "incorporação de tecnologias",
+    "CONITEC"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado",
+   "resumo_voto": "Relator acolhe a NT 13/2024 da DIPRO, aprova a nota de AIR (dispensa/art. 7 par. 2 Decreto 10.411), aprecia a proposta de RN, autoriza consulta pública de 20 dias e exclui o prazo de 7 dias do art. 22 da RN 548/2022; demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:52:16",
+     "confianca": "alta",
+     "justificativa": "Tecnologias com recomendação positiva da CONITEC publicadas antes da MP 1067, trazidas por demanda interna (art. 38 da RN 555)."
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:53:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:53:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:54:07",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:54:14",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:54:20",
+   "processo": "",
+   "interessado": "Diretoria Colegiada (bloco de processos)",
+   "assunto": "Bloco de 251 processos administrativos pautados: 160 sancionadores, 90 de ressarcimento ao SUS e 1 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "processo administrativo sancionador",
+    "julgamento em bloco"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado em bloco, cada diretor ressalvados seus impedimentos",
+   "resumo_voto": "Cada diretor aprova todos os processos nos quais não tenha impedimento (Maurício Nunes: os que não decidiu em primeira instância ou relatou em segunda).",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova os processos sem impedimento",
+     "ts": "0:54:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova os processos em que não decidiu em 1ª instância nem relatou em 2ª",
+     "ts": "0:54:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova os processos sem impedimento",
+     "ts": "0:54:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova os processos sem impedimento",
+     "ts": "0:55:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova os processos sem impedimento",
+     "ts": "0:55:05",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: voto atribuído a Paulo Rebello (Diretor-Presidente em abr/2024, mandatos.json) com confiança media; a legenda rotula a abertura como Alexandre Fioranelli, mas ele é o relator do item 4 (DIPRO) e vota como diretor.",
+  "Item 3: não há voto audível de Maurício Nunes (a legenda pula do voto da relatora a Fioranelli); pode ter havido voto não captado.",
+  "Quem vota em cada trecho é inferido pela sequência de falas; minutos de votos que só acompanham são aproximados.",
+  "Números e siglas da legenda podem estar errados (RN 465/2021 do Rol, UATs 80, 81, 83 e 89; item 4 cita RN 555 e RN 548)."
+ ]
+}

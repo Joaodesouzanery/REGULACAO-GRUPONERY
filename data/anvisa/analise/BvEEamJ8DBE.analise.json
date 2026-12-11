@@ -1,0 +1,110 @@
+{
+  "meta": {"video_id": "BvEEamJ8DBE", "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados para quem só acompanha o relator", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "14", "data": "2024-08-08", "formato": "presencial com transmissão (reunião ordinária pública da Dicol)",
+    "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+    "diretores_presentes": ["Antonio Barra Torres", "Meiruze Freitas", "Rômison Mota", "Daniel Meirelles", "Frederico Fernandes"],
+    "ausentes": [],
+    "observacoes": ["Sessão encerrada às 11h40; os demais itens (recursos administrativos, retorno de vistas) tratados em circuito deliberativo e itens sigilosos em sessão reservada posterior.", "Alterações de pauta: inclusão de proposta de reunião extraordinária interna e do retorno de vista de recursos administrativos da RO 13; retirada de dois itens (3.3.4 e 3.4.4 P1, recorrente Ativa Brasil)."]
+  },
+  "itens": [
+    {
+      "id": "alteracao-pauta", "ts": "0:39:00",
+      "processo": "", "interessado": "Diretoria Colegiada",
+      "assunto": "Alteração de pauta: inclusão de reunião extraordinária interna e do retorno de vista de recursos administrativos e efeitos suspensivos da RO 13; retirada dos itens 3.3.4 e 3.4.4 P1",
+      "tema": ["institucional", "recursos administrativos"],
+      "relator": "Antonio Barra Torres", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Presidente propõe as alterações; Rômison Mota solicita retirada do item 3.3.4 e o próprio presidente do 3.4.4 P1; todos de acordo.",
+      "votos": [
+        {"diretor": "Frederico Fernandes", "voto": "de acordo", "ts": "0:41:36", "confianca": "alta"},
+        {"diretor": "Daniel Meirelles", "voto": "de acordo", "ts": "0:41:40", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "de acordo", "ts": "0:41:45", "confianca": "alta"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha", "ts": "0:41:50", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "de acordo, relator", "ts": "0:41:58", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "3.1.11 e 3.11.2", "ts": "0:42:05",
+      "processo": "", "interessado": "recorrente (não identificada)",
+      "assunto": "Requerimento de apreciação em sigilo dos itens 3.1.11 e 3.11.2",
+      "tema": ["recursos administrativos", "sigilo"],
+      "relator": "Frederico Fernandes", "resultado": "sigilo aprovado por unanimidade; mérito apreciado em sessão reservada (sem deliberação pública)",
+      "resumo_voto": "Relator acata o pedido de sigilo da recorrente; demais acompanham o relator.",
+      "votos": [
+        {"diretor": "Frederico Fernandes", "voto": "relator, acata o pedido de sigilo", "ts": "0:42:27", "confianca": "media"},
+        {"diretor": "Daniel Meirelles", "voto": "acompanha o relator", "ts": "0:42:32", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha o relator", "ts": "0:42:38", "confianca": "media"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha o relator", "ts": "0:42:44", "confianca": "media"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha, declara aprovado", "ts": "0:42:50", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.5.7 P2", "ts": "0:43:00",
+      "processo": "", "interessado": "recorrente (não identificada)",
+      "assunto": "Requerimento de apreciação em sigilo do item 3.5.7 P2 (houve manifestação oral em vídeo)",
+      "tema": ["recursos administrativos", "sigilo"],
+      "relator": "Frederico Fernandes", "resultado": "sigilo aprovado por unanimidade; mérito em sessão reservada (sem deliberação pública)",
+      "resumo_voto": "Relator acata o pedido de sigilo; demais acompanham.",
+      "votos": [
+        {"diretor": "Frederico Fernandes", "voto": "relator, acata o pedido de sigilo", "ts": "0:43:14", "confianca": "alta"},
+        {"diretor": "Daniel Meirelles", "voto": "acompanha o relator", "ts": "0:43:20", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha o relator", "ts": "0:43:26", "confianca": "media"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha o relator", "ts": "0:43:31", "confianca": "media"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha o relator", "ts": "0:43:37", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2.1", "ts": "0:45:00",
+      "processo": "", "interessado": "GGPAF / associações portuárias (Abratec, ABTL, ABTP, ATP, Fenop)",
+      "assunto": "Referendo à decisão ad referendum que reabriu por 30 dias o prazo da Consulta Pública 1252/2024 (minuta de RDC sobre vigilância epidemiológica em portos e aeroportos, que atualiza a RDC 21/2008)",
+      "tema": ["regulamentação", "consulta pública", "vigilância sanitária", "portos, aeroportos e fronteiras"],
+      "relator": "Antonio Barra Torres", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Pedido da coalizão empresarial portuária de prorrogação por 30 dias; complexidade do tema justifica reabrir o prazo; relator admite prazo maior se necessário.",
+      "votos": [
+        {"diretor": "Antonio Barra Torres", "voto": "relator, referenda a reabertura por 30 dias", "ts": "0:46:00", "justificativa": "complexidade do tema e pedido de entidades do setor; sem óbice a diálogo com o setor regulado", "confianca": "alta"},
+        {"diretor": "Frederico Fernandes", "voto": "acompanha o relator", "ts": "0:56:13", "justificativa": "ampliar participação social; atualização da RDC 21/2008 alinhada ao Regulamento Sanitário Internacional", "confianca": "alta"},
+        {"diretor": "Daniel Meirelles", "voto": "acompanha na íntegra o relator", "ts": "0:59:25", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha o relator", "ts": "1:00:00", "confianca": "media"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha o relator", "ts": "1:00:30", "justificativa": "a ampliação da consulta vai na direção de antecipação e preparação para pandemias; admite prorrogar mais se necessário", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2.4", "ts": "1:08:47",
+      "processo": "", "interessado": "GGTOX (Diretoria 3)",
+      "assunto": "Proposta de instrução normativa alterando monografias de ingredientes ativos (agrotóxicos, saneantes, preservativos de madeira) na IN 103/2021; CP 1256/2024",
+      "tema": ["regulamentação", "agrotóxicos", "vigilância sanitária"],
+      "relator": "Daniel Meirelles", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "14 contribuições recebidas na CP; assunto meramente técnico, sem análise da Procuradoria (art. 28, parágrafo único, da OS 117/2022).",
+      "votos": [
+        {"diretor": "Daniel Meirelles", "voto": "relator, aprova", "ts": "1:09:00", "confianca": "alta"},
+        {"diretor": "Frederico Fernandes", "voto": "acompanha o relator", "ts": "1:13:50", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha o relator", "ts": "1:14:07", "confianca": "alta"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha o relator", "ts": "1:14:15", "confianca": "media"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha o relator", "ts": "1:14:20", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2.5 e 2.6", "ts": "1:14:26",
+      "processo": "", "interessado": "GGTOX (Diretoria 3)",
+      "assunto": "Propostas de IN incluindo monografias de dois ingredientes ativos de agrotóxico (m55 e e34) na IN 103/2021; CP 1255 e 1251/2024; itens tratados em conjunto",
+      "tema": ["regulamentação", "agrotóxicos", "vigilância sanitária"],
+      "relator": "Daniel Meirelles", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Monografias dão publicidade aos parâmetros e autorizações de uso; assunto técnico sem análise da Procuradoria.",
+      "votos": [
+        {"diretor": "Daniel Meirelles", "voto": "relator, aprova", "ts": "1:14:30", "confianca": "alta"},
+        {"diretor": "Frederico Fernandes", "voto": "acompanha o relator", "ts": "1:17:50", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha o relator", "ts": "1:18:10", "confianca": "alta"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha o relator", "ts": "1:18:20", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha o relator", "ts": "1:18:28", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": ["3.3.4 (a pedido de Rômison Mota)", "3.4.4 P1, recorrente Ativa Brasil, processo 25351.379812/2022 (a pedido do presidente)"],
+  "limites_da_analise": [
+    "Legenda automática: o diretor Daniel Pereira citado na fala corresponde a Daniel Meirelles (nome da lista da agência); inferência.",
+    "Itens de recursos administrativos tratados em circuito deliberativo ou sessão sigilosa: sem votos públicos, não analisados.",
+    "Numeração dos processos lidos pela secretária-geral ilegível na legenda; processos omitidos.",
+    "Votos de quem só acompanha o relator têm minuto aproximado; relatoria dos itens de sigilo 3.1.11, 3.11.2 e 3.5.7 P2 atribuída a Frederico Fernandes por inferência.",
+    "A proposta de reunião extraordinária interna e a decisão sobre fotografias de diretores substitutos/interinos foram aprovadas por unanimidade na abertura (sem item formal)."
+  ]
+}

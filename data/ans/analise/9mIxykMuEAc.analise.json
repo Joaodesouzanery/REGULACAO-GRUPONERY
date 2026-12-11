@@ -1,0 +1,49 @@
+{
+  "meta": {"video_id": "9mIxykMuEAc", "fonte": "legenda automática do YouTube; falantes inferidos (rótulo inicial {Jorge Aquino} na legenda está errado para a abertura); ts = tempo do vídeo; ts de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "11", "data": "2024-10-25", "formato": "reunião extraordinária",
+    "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+    "diretores_presentes": ["Paulo Rebello", "Eliane Medeiros", "Maurício Nunes", "Alexandre Fioranelli", "Jorge Aquino"],
+    "ausentes": [],
+    "observacoes": ["11ª Reunião Extraordinária; o cabeçalho do .md traz 2024-10-26, mas a fala de encerramento diz 25 de outubro de 2024.", "Dois itens: ACT ANS–CNJ (judicialização) e ACT ANS–Conselho Federal de Medicina.", "No item 1 Eliane Medeiros abriu divergência (falta de plano de trabalho prévio) e depois aderiu à aprovação condicionada ao retorno do plano de trabalho à diretoria colegiada."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:06:49",
+      "processo": "", "interessado": "Conselho Nacional de Justiça (CNJ)",
+      "assunto": "Proposta de Acordo de Cooperação Técnica entre a ANS e o CNJ para enfrentar a hiperjudicialização na saúde suplementar (plano de trabalho a ser trazido depois à diretoria colegiada)",
+      "tema": ["institucional / acordo de cooperação técnica", "judicialização", "planos de saúde"],
+      "relator": "Paulo Rebello", "resultado": "aprovado por unanimidade (após divergência inicial de Eliane Medeiros, que aderiu à aprovação condicionada ao plano de trabalho)",
+      "resumo_voto": "Relator propôs aprovar o ACT, com o plano de trabalho/ação a voltar à mesa para aprovação, e a efetividade do acordo só após essa aprovação. Eliane Medeiros divergiu: Decreto 11.531/2023, Portaria SGES/MGI 1605/2024 e parecer PF/ANS 96/2024 exigem plano de trabalho prévio ou concomitante; preocupação de DIFIS e DIPRO com carga de trabalho e força de trabalho. Procurador (Daniel Tostes) ponderou valor institucional do acordo e que o plano integre o ACT depois. Jorge Aquino sugeriu aprovação condicional; Eliane aderiu com a condição de o plano voltar à mesa.",
+      "votos": [
+        {"diretor": "Paulo Rebello", "voto": "relator, aprova o ACT", "ts": "0:06:49", "justificativa": "combater a hiperjudicialização, que onera operadoras e beneficiários; plano de trabalho voltará à mesa para aprovação", "confianca": "media"},
+        {"diretor": "Eliane Medeiros", "voto": "diverge (vício de procedimento: ausência de plano de trabalho); depois aprova o ACT com a condição de o plano voltar à mesa", "ts": "0:09:04", "justificativa": "normas exigem plano de trabalho como requisito do ACT; limitações de pessoal e TI de DIFIS/DIPRO; risco de prescrição processual; ao final aderiu à aprovação condicionada (ts final ≈ 0:29:52)", "tom": "técnico, firme", "confianca": "alta"},
+        {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:19:00", "justificativa": "plano de trabalho foi juntado depois em outros ACTs do CNJ sem prejuízo; não seria impeditivo", "confianca": "media"},
+        {"diretor": "Alexandre Fioranelli", "voto": "acompanha o relator", "ts": "0:24:00", "confianca": "media"},
+        {"diretor": "Jorge Aquino", "voto": "aprova com ressalva (aprovação condicional: plano de trabalho volta à mesa)", "ts": "0:24:30", "justificativa": "relevância do acordo com o CNJ e da implantação do NAJU; propôs meio-termo, já contemplado no voto do relator", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:30:11",
+      "processo": "", "interessado": "Conselho Federal de Medicina (CFM)",
+      "assunto": "Proposta de Acordo de Cooperação Técnica entre a ANS e o CFM: troca de informações, estudos e pesquisas, eventos e disseminação do conhecimento na saúde suplementar",
+      "tema": ["institucional / acordo de cooperação técnica", "planos de saúde"],
+      "relator": "Paulo Rebello", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Plano de trabalho já existente e parecer favorável da Procuradoria; aprovação do ACT.",
+      "votos": [
+        {"diretor": "Paulo Rebello", "voto": "relator, aprova", "ts": "0:30:11", "justificativa": "plano de trabalho pronto e manifestação favorável da procuradoria", "confianca": "media"},
+        {"diretor": "Eliane Medeiros", "voto": "acompanha integralmente o relator", "ts": "0:31:16", "justificativa": "ACT sem óbice da procuradoria e instruído com plano de trabalho; dúvidas da DIFIS esclarecidas", "confianca": "alta"},
+        {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:31:35", "confianca": "media"},
+        {"diretor": "Alexandre Fioranelli", "voto": "acompanha o relator", "ts": "0:32:02", "justificativa": "fruto de reuniões e discussões com o CFM", "confianca": "media"},
+        {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:32:44", "justificativa": "participação de conselhos profissionais e entes científicos é vital para acesso e qualidade", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática; a atribuição de falas é inferida. Rótulo {Jorge Aquino} na abertura é erro: quem abre e preside é o Diretor-Presidente Paulo Rebello (mandatos.json: 12/07/2021 a 21/12/2024), atribuído com confiança média.",
+    "Falantes distinguidos pelo conteúdo: Eliane Medeiros (DIFIS), Maurício Nunes, Alexandre Fioranelli (DIPRO), Jorge Aquino; ts de Maurício, Alexandre e Jorge no item 1 são aproximados.",
+    "Número de processo não citado na fala; legenda do ano de abertura saiu errada (2022).",
+    "Procurador-chefe Daniel Tostes falou como procurador, sem voto."
+  ]
+}

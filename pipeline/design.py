@@ -8,7 +8,7 @@ from pdf_leve import leve_html, leve_pdf
 E = html.escape
 AZUL, AZUL2, LILAS, TINTA, CINZA, FIO, NEVOA = "#003B4C", "#0F5468", "#BCCFFF", "#0B1A20", "#6B7780", "#D5DCE0", "#F2F5F7"
 TONS = ["#003B4C", "#2E6475", "#5E8C9A", "#93B3BE", "#C7D6DC", "#E6EDF0"]  # escala monocromática para gráficos
-SETOR_AG = {"antaq": "portos", "antt": "rodovias", "anm": "mineracao", "aneel": "energia", "ana": "agua", "anp": "petroleo_gas"}
+SETOR_AG = {"antaq": "portos", "antt": "rodovias", "anm": "mineracao", "aneel": "energia", "ana": "agua", "anp": "petroleo_gas", "anatel": "telecom"}
 def corte(t, n):
     """corta no fim de frase (se houver depois de 60% do limite) ou de palavra, com reticências; fecha parênteses abertos."""
     t = str(t or "")
@@ -31,12 +31,21 @@ def rotulo_tema(t):
     return TEMAS.get(k) or k.capitalize()
 
 
-NOME_AG = {"antaq": "ANTAQ", "antt": "ANTT", "anm": "ANM", "aneel": "ANEEL", "ana": "ANA", "anp": "ANP"}
+NOME_AG = {"antaq": "ANTAQ", "antt": "ANTT", "anm": "ANM", "aneel": "ANEEL", "ana": "ANA", "anp": "ANP", "anatel": "ANATEL", "anvisa": "ANVISA", "ans": "ANS", "anac": "ANAC", "anpd": "ANPD"}
+
+
+SUBST = {}   # {de: para} aplicado no HTML final de documento()
 
 
 def b64(p):
     if not p or not os.path.exists(p): return ""
     ext = p.rsplit(".", 1)[-1].lower().replace("jpg", "jpeg").replace("svg", "svg+xml")
+    if ext == "jpeg" and "dirigentes" in p and os.path.getsize(p) > 40000:   # retrato: aparece com ~1 pol; 400 px basta (original 800 fica no disco)
+        from PIL import Image
+        import io
+        im = Image.open(p).convert("RGB"); im.thumbnail((400, 400), Image.LANCZOS)
+        b = io.BytesIO(); im.save(b, "JPEG", quality=82, optimize=True)
+        return "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
     return f"data:image/{ext};base64," + base64.b64encode(open(p, "rb").read()).decode()
 
 
@@ -411,7 +420,9 @@ def sem_travessao(h):
 
 def documento(paginas, titulo, saida):
     H = f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{E(titulo)}</title><style>{CSS}</style></head><body>{"".join(paginas)}</body></html>'
-    open(saida + ".html", "w").write(leve_html(sem_travessao(H)))
+    H = leve_html(sem_travessao(H))
+    for _a, _b in SUBST.items(): H = H.replace(_a, _b)   # ajustes finais por documento (definidos pelo gerador)
+    open(saida + ".html", "w").write(H)
     js = f"const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage();await p.goto('file://{os.path.abspath(saida)}.html',{{waitUntil:'networkidle'}});await p.pdf({{path:'{os.path.abspath(saida)}.pdf',width:'13.333in',height:'7.5in',printBackground:true}});await b.close();}})();"
     r = subprocess.run(["node", "-e", js], capture_output=True, text=True, cwd="/tmp")
     if r.returncode: raise SystemExit(r.stderr[-400:])

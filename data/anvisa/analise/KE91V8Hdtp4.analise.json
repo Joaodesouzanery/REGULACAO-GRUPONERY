@@ -1,0 +1,92 @@
+{
+  "meta": {"video_id": "KE91V8Hdtp4", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (transmissão começa ~0:08:20); ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "14ª Reunião Ordinária Pública 2023", "data": "2023-09-14", "formato": "presencial (reunião ordinária pública, transmitida no YouTube)",
+    "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+    "diretores_presentes": ["Antonio Barra Torres", "Meiruze Freitas", "Rômison Mota", "Marcelo Moreira"],
+    "ausentes": ["Daniel Meirelles"],
+    "observacoes": ["Encerrada às 12h10; primeira reunião de Marcelo Moreira como diretor substituto (relatou o item 2.3).", "Pauta aprovada por unanimidade com alterações: retirada do item 3.2.7 P2 e inclusão extrapauta, em sigilo, de proposta de retirada de efeito suspensivo (Mego Brasil Importação e Distribuição de Produtos Médicos Hospitalares Ltda, processo SEI 25351.928.../2023-06), a ser deliberada em sigilo no circuito deliberativo.", "Demais recursos administrativos e revisões de atos foram para circuito deliberativo (5 dias úteis), fora desta gravação.", "Sorteio de relatoria do item 2.2 recaiu sobre o diretor Daniel Meirelles."]
+  },
+  "itens": [
+    {
+      "id": "extrapauta-sigilo", "ts": "0:30:10",
+      "processo": "SEI 25351.928.../2023-06 (número truncado na legenda)", "interessado": "Mego Brasil Importação e Distribuição de Produtos Médicos Hospitalares Ltda",
+      "assunto": "Inclusão extrapauta, em sigilo, de proposta de retirada de efeito suspensivo; votados apenas a inclusão na pauta e o requerimento de sigilo (mérito no circuito deliberativo)",
+      "tema": ["recursos administrativos", "efeito suspensivo", "sigilo", "produtos para saúde"],
+      "relator": "Meiruze Freitas", "resultado": "sem deliberação",
+      "resumo_voto": "Pauta alterada aprovada por unanimidade; apreciação do item em sigilo aprovada por unanimidade. Mérito não consta da gravação.",
+      "votos": [
+        {"diretor": "Marcelo Moreira", "voto": "de acordo com a nova pauta e com o sigilo", "ts": "0:31:10", "justificativa": "acompanha o requerimento de sigilo da relatora", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "de acordo; acompanha a relatora (sigilo)", "ts": "0:31:50", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "de acordo; acompanha a relatora (sigilo)", "ts": "0:32:05", "confianca": "media"},
+        {"diretor": "Meiruze Freitas", "voto": "relator, propõe inclusão e sigilo", "ts": "0:30:10", "justificativa": "propôs retirar o item 3.2.7 P2 e incluir o efeito suspensivo extrapauta em sigilo", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2.2", "ts": "0:33:34",
+      "processo": "", "interessado": "Anvisa (voto 246/2022/DIRE2)",
+      "assunto": "Abertura de processo regulatório e consulta pública de 45 dias de instrução normativa sobre requisitos sanitários dos estudos não clínicos de segurança para regularização de medicamentos industrializados de uso humano, com dispensa de AIR e ARR",
+      "tema": ["regulação normativa", "consulta pública", "registro de medicamentos", "estudos não clínicos", "harmonização ICH"],
+      "relator": "Meiruze Freitas", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Implementa guias ICH individualizados; instrução normativa remete a guias técnicos; trecho sobre sanções da Lei 6437 retirado da minuta após observação de Rômison Mota; consulta pública por 45 dias; dispensa de AIR/ARR; parecer CPRO 49 favorável.",
+      "votos": [
+        {"diretor": "Meiruze Freitas", "voto": "relator, aprova", "ts": "0:33:34", "justificativa": "previsibilidade, convergência com guias ICH, apoio à inovação e racionalização de estudos com animais", "confianca": "alta"},
+        {"diretor": "Marcelo Moreira", "voto": "acompanha a relatora", "ts": "0:47:54", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha a relatora", "ts": "0:48:20", "justificativa": "agradeceu a inclusão das contribuições da 4ª Diretoria; guias são produção conjunta do ICH", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha a relatoria", "ts": "0:48:50", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2.3", "ts": "0:49:40",
+      "processo": "", "interessado": "Anvisa (5ª Diretoria / GPC)",
+      "assunto": "Proposta de RDC de atualização do Anexo I da Portaria SVS/MS 344/1998: atomoxetina da lista A3 para C1; somatrogon e somapacitana na C5; butonitazeno na F1; Mitragyna speciosa (kratom) na lista E/F1; novas substâncias sintéticas (Alfa-D2PV, canabinoides sintéticos) na F2; título da lista E passa a incluir fungos; dispensa de AIR e consulta pública",
+      "tema": ["regulação normativa", "substâncias controladas", "Portaria 344/98", "medicamentos"],
+      "relator": "Marcelo Moreira", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Atualização periódica, fora da agenda regulatória; reclassificação da atomoxetina por baixo potencial de abuso; inclusão de substâncias por apreensões da PF e polícias civis. Debate sobre competência da Anvisa e pressão indevida.",
+      "votos": [
+        {"diretor": "Marcelo Moreira", "voto": "relator, aprova", "ts": "0:50:06", "justificativa": "proposta tecnicamente fundamentada e motivada (necessidade, conveniência, oportunidade)", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha integralmente", "ts": "1:21:05", "justificativa": "proibição é regulamentação; pedidos de regulamentar o proibido são cobrança de liberação", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha a relatoria", "ts": "1:28:40", "justificativa": "Anvisa deve atuar no seu escopo regulatório, sem ceder a pressão indevida; temas de descriminalização cabem ao Legislativo e Judiciário", "confianca": "media"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha o relator", "ts": "1:28:11", "justificativa": "separa uso medicinal registrado e controlado do uso abusivo, problema de saúde pública", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "3.2.7 P1", "ts": "1:29:00",
+      "processo": "Auto de infração sanitária 023/2017", "interessado": "Souza Cruz Ltda",
+      "assunto": "Recurso administrativo contra multa de R$ 100.000 por propaganda irregular de produtos fumígenos em expositores e venda ambulante no festival Rock in Rio 2017; sustentação oral da recorrente",
+      "tema": ["recursos administrativos", "fiscalização e sanções", "produtos fumígenos", "multa"],
+      "relator": "Meiruze Freitas", "resultado": "outro",
+      "resumo_voto": "Após a sustentação oral (decisão do TJRJ que julgou improcedente ação civil pública sobre os mesmos fatos), a relatora retirou o item de pauta para avaliar com a Procuradoria.",
+      "votos": [
+        {"diretor": "Meiruze Freitas", "voto": "retira de pauta", "ts": "1:34:24", "justificativa": "informações judiciais trazidas na tribuna levam a reavaliar com a Procuradoria", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "3.2.7 P2", "ts": "0:30:10",
+      "processo": "", "interessado": "não informado",
+      "assunto": "Item retirado de pauta pela diretora Meiruze Freitas no início da reunião",
+      "tema": ["recursos administrativos"],
+      "relator": "Meiruze Freitas", "resultado": "outro",
+      "resumo_voto": "Retirado de pauta; pauta alterada aprovada por unanimidade.",
+      "votos": [
+        {"diretor": "Meiruze Freitas", "voto": "retira de pauta", "ts": "0:30:10", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "5.2.3.1 e 5.2.3.2", "ts": "1:35:07",
+      "processo": "pedidos de revisão de ato (circuitos deliberativos 516 e 517/2023; votos 194 e 195/2023)", "interessado": "Blau Farmacêutica S.A.",
+      "assunto": "Revisão de atos que autorizaram, em caráter excepcional, a importação pelo Ministério da Saúde de imunoglobulina humana 5 g sem registro (cerca de 90 mil e 294 mil frascos), com pedido de efeito suspensivo; sustentação oral da recorrente e manifestação do procurador-chefe",
+      "tema": ["importação excepcional sem registro", "RDC 203/2017", "revisão de ato", "recursos administrativos", "medicamentos biológicos", "Ministério da Saúde / TCU"],
+      "relator": "Meiruze Freitas", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Conhece como revisão de ato (não como recurso, sem efeito suspensivo) e nega provimento: indisponibilidade atestada pelo Acórdão TCU 242/2023, solicitações ocorreram durante a ESPII da covid-19 (até 5/5/2023), publicidade reativa via SEI. Marcelo Moreira sugeriu declarar improcedente o pedido.",
+      "votos": [
+        {"diretor": "Meiruze Freitas", "voto": "relator, conhece e nega provimento", "ts": "1:48:58", "justificativa": "ausência de ilegalidade, fatos novos ou circunstâncias para revisão; RDC 203 admite ESPII e indisponibilidade", "confianca": "alta"},
+        {"diretor": "Marcelo Moreira", "voto": "acompanha a relatora", "ts": "2:05:18", "justificativa": "concorda integralmente; propõe tecnicamente declarar improcedente o pedido de revisão", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha na íntegra", "ts": "2:05:58", "justificativa": "autorizar produto sem registro é a última fronteira; registro é a garantia de qualidade, eficácia e segurança", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha a relatoria", "ts": "2:06:56", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": ["3.2.7 P2 (retirado no início por Meiruze Freitas)", "3.2.7 P1 Souza Cruz (retirado após sustentação oral)"],
+  "limites_da_analise": ["Legenda automática: nomes, números de processo e valores podem estar errados (ex.: Rômison Mota aparece como 'romon/romisson'; substâncias com grafia truncada).", "Item extrapauta em sigilo (Mego Brasil): mérito não apreciado na gravação; ts dos votos aproximados.", "Votos da 'diretora Meiruze' no item 2.3 e seguidores têm ts aproximados.", "Número do processo dos itens 2.2, 2.3 e 5.2.3 não foi dito com clareza.", "Presidente da sessão nomeado na abertura como Antonio Barra Torres; confirmado em mandatos.json (Diretor-Presidente até 2024-12-21).", "Daniel Meirelles ausente (citado como sorteado relator do item 2.2)."]
+}

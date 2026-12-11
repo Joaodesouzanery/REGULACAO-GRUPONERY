@@ -43,6 +43,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `consulta.py` | Consulta a base: perfil por diretor/tema, busca de texto e lista de itens com citação (link do YouTube no minuto). Uso: consulta.py perfil "Alex Azevedo" [--tema onibus] consulta.py ficha "Lucas… |
 | `contatos_mac.py` | Completa contatos INSTITUCIONAIS dos prospects abrindo o site oficial de cada empresa (rodar NO MAC: a nuvem é bloqueada). LGPD: guarda só e-mail genérico do domínio da empresa (contato@, ri@,… |
 | `contatos_xlsx.py` | Junta documentos/comercial/contatos_*.csv numa planilha com uma aba por bloco: documentos/comercial/prospects_contatos.xlsx. |
+| `cotas_produtos.py` | Gera a pasta «COTAS - PRODUTOS/» na raiz: uma subpasta por cota (Bronze, Prata, Ouro, Platinum; sem Apoiador desde 08/12/2026) e um .md por documento entregue (semana 1–4 e mensais), com o que traz e… |
 | `cruzar_atas.py` | Cruza as análises (vídeos) com as atas oficiais. Uso: bash pipeline/ag.sh anm python3 pipeline/cruzar_atas.py Entrada: data/atas/indice_atas.json (tipo ROP/REP, numero, data, itens[id, relator,… |
 | `dashboard.py` | Dashboard HTML (protótipo estático) — Monitoramento de Processos Regulatórios, 8 abas, dados reais embutidos, design Grupo Nery. Uso: python3 pipeline/dashboard.py clientes/<x>/<pasta> →… |
 | `dashboard_demo.py` | Dashboard DEMO de Monitoramento de Processos Regulatórios (Circle / IRIS / Grupo Nery) — 8 abas, 3 camadas (Monitorar → Analisar → Antecipar). Dado PÚBLICO real da base (ANTT) de um grupo… |
@@ -63,6 +64,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `dou_links_mac.py` | Confere NO MAC (a nuvem não abre o in.gov.br) se cada link do DOU de documentos/agencias/provas_mandatos.csv leva à página do ato certo: abre a URL, tira o HTML e exige o NOME da pessoa na página… |
 | `dou_resolver_mac.py` | Resolve NO MAC o link CERTO (in.gov.br/web/dou/-/<slug>) de cada ato do DOU salvo em data/fontes_dou/<ag>/*.txt. Por quê: os links «pesquisa.in.gov.br/imprensa/jsp/visualiza…» (visualizador antigo,… |
 | `empresas_por_agencia.py` | Empresas com itens nas reuniões de diretoria, por agência (zero token: só lê os .analise.json). Uso: python3 pipeline/empresas_por_agencia.py [--min 1] Saída pública:… |
+| `exportar_iris.py` | Pacote «gostinho» para o app IRIS Regulação (Supabase): SÓ deliberações + votos, de um ano (padrão 2026). Uso: python3 pipeline/exportar_iris.py [--ano 2026] Saída:… |
 | `faltantes.py` | O que falta coletar/analisar em TODOS os canais: por agência, tipo e ano — no canal / com texto / analisado — e a lista dos vídeos de diretoria sem texto. Uso: python3 pipeline/faltantes.py →… |
 | `guias_documentos.py` | Gera os guias organizados de cada documento e de cada etapa da jornada do cliente: documentos/jornada/<NN_etapa>.md e documentos/pacote/<documento>.md (+ README de cada pasta). Fonte única: as… |
 | `indexar_leis.py` | Indexa docs/leis/**/*.md em data/leis.db (tabela leis + FTS5 leis_fts), quebrando por artigo. Cabeçalho esperado no .md: linhas «# <nome>» e «URL: <url>». Artigos começam com «Art. N». Uso: python3… |

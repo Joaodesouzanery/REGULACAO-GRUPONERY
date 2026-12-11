@@ -1,0 +1,467 @@
+{
+ "meta": {
+  "video_id": "r7_hXfF515s",
+  "fonte": "legenda automática; falantes inferidos; ts aproximado do vídeo; votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "594",
+  "data": "2023-09-04",
+  "formato": "presencial/híbrida",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Eliane Medeiros",
+   "Alexandre Fioranelli",
+   "Maurício Nunes",
+   "Jorge Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Título do arquivo cita 2023-09-05, mas a abertura e o encerramento falam em 4/09/2023.",
+   "Transcrição quase sem separação de falas; ts dos votos estimados."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:08:11",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Aprovação das atas da 593ª reunião ordinária e da 6ª extraordinária (07/08/2023)",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Atas aprovadas pelos diretores.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:08:11",
+     "justificativa": "Conduz a sessão; atas aprovadas.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova",
+     "ts": "0:08:25",
+     "justificativa": "Aprova as atas.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova",
+     "ts": "0:08:40",
+     "justificativa": "Aprova as atas.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova",
+     "ts": "0:08:50",
+     "justificativa": "Aprova as atas.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "0:09:00",
+     "justificativa": "Aprova as atas.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:09:34",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Informe da DIFIS: novo painel de reclamações no site da ANS",
+   "tema": [
+    "informe",
+    "reclamações",
+    "transparência"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "sem deliberação",
+   "unanime": false,
+   "resumo_voto": "Informe com apresentação de servidor; sem votação. A diretora Eliane agradeceu a equipe e destacou transparência.",
+   "votos": []
+  },
+  {
+   "id": "3",
+   "ts": "0:19:02",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Informe da DIFIS: implementação do login único gov.br para registro de reclamação e informação",
+   "tema": [
+    "informe",
+    "login único gov.br",
+    "reclamações"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "sem deliberação",
+   "unanime": false,
+   "resumo_voto": "Informe: desde 01/09/2023 só se acessa via gov.br (níveis prata/ouro), sem intercorrências.",
+   "votos": []
+  },
+  {
+   "id": "4",
+   "ts": "0:24:00",
+   "processo": "",
+   "interessado": "Tribunal de Justiça do Rio Grande do Sul",
+   "assunto": "Acordo de cooperação técnica com o Tribunal de Justiça do Rio Grande do Sul (programa Parceiros da Cidadania)",
+   "tema": [
+    "acordo de cooperação técnica",
+    "Parceiros da Cidadania",
+    "Judiciário"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Vigência de 36 meses, sem transferência de recursos; manifestação favorável da PROGE e do tribunal.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relator, aprova",
+     "ts": "0:24:30",
+     "justificativa": "Voto pela celebração do acordo; sem ônus financeiro, vigência de 36 meses.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:25:10",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:25:15",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:25:20",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:25:25",
+     "justificativa": "Presidente acompanha o voto da relatora.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:25:50",
+   "processo": "",
+   "interessado": "Ministério Público do Estado de Goiás",
+   "assunto": "Acordo de cooperação técnica com o Ministério Público do Estado de Goiás (Parceiros da Cidadania)",
+   "tema": [
+    "acordo de cooperação técnica",
+    "Parceiros da Cidadania",
+    "Ministério Público"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Mesmos moldes do item anterior.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relator, aprova",
+     "ts": "0:25:50",
+     "justificativa": "Voto pela celebração, nos mesmos moldes do item 4.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:27:00",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:27:05",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:27:10",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:27:15",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:27:30",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Autorização de audiência pública sobre transferência de dados assistenciais (TISS) na portabilidade de carências",
+   "tema": [
+    "audiência pública",
+    "portabilidade de carências",
+    "TISS",
+    "dados assistenciais",
+    "regulação normativa"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "DIDES propõe audiência pública para colher subsídios sobre transferência de dados assistenciais do beneficiário à operadora de destino na portabilidade, com autorização do beneficiário.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "relator, aprova",
+     "ts": "0:41:50",
+     "justificativa": "Voto pela autorização da audiência pública para aprofundar o debate.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:42:10",
+     "justificativa": "Apoia a participação social e agradece a equipe da DIDES.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:43:40",
+     "justificativa": "Parabeniza a apresentação e aprova a audiência pública.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:44:00",
+     "justificativa": "Ressalva a necessidade de consultar a assessoria de LGPD, mas acompanha por ser etapa prévia.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:44:20",
+     "justificativa": "Presidente acompanha.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:44:51",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Relatório de consulta pública (sem manifestações) e envio à Procuradoria do processo de alteração/consolidação de norma sobre reajuste de operadoras em liquidação",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "liquidação",
+    "reajuste"
+   ],
+   "relator": "Jorge Aquino",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Aprova relatório de consulta pública sem contribuições e envio à PROGE.",
+   "votos": [
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "relator, aprova",
+     "ts": "0:44:51",
+     "justificativa": "Processo já aprovado para consulta pública; sem manifestações, segue à Procuradoria.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:45:50",
+     "justificativa": "Aprova o relatório e o envio.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:46:05",
+     "justificativa": "Presidente acompanha.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:46:11",
+   "processo": "",
+   "interessado": "Vforfarma Brasil Ltda.",
+   "assunto": "Recurso administrativo da Vforfarma Brasil Ltda. contra recomendação desfavorável da Conitec/nota técnica 33/2022 (carboximaltose férrica)",
+   "tema": [
+    "recurso administrativo",
+    "incorporação ao Rol",
+    "medicamento"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Não conhecimento do recurso por perda de objeto (art. 52 da Lei 9.784/99), pois a tecnologia já foi incorporada ao Rol na 591ª reunião (03/07/2023).",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, não conhece",
+     "ts": "0:46:20",
+     "justificativa": "Perda de objeto: tecnologia já incorporada ao Rol na 591ª reunião ordinária.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:47:40",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Encerramento do 1º ciclo e início do 2º ciclo de revisão e consolidação de atos normativos (Decreto 10.139/2019)",
+   "tema": [
+    "regulação normativa",
+    "revisão e consolidação",
+    "Decreto 10.139"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Primeiro ciclo: 557 atos, 85% revogados; 289 atos vigentes entram no segundo ciclo, com cronograma até out/2024.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova",
+     "ts": "1:06:30",
+     "justificativa": "Voto pela aprovação da nota técnica e encerramento do 1º ciclo e início do 2º.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:07:10",
+     "justificativa": "Parabeniza o trabalho e acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:07:00",
+     "justificativa": "Parabeniza a equipe e acompanha.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:07:50",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Entendimento sobre cobertura de produtos de terapia avançada (nota técnica 3/2023 GGRAS e despacho 11/2023): cobertura só se incluídos no Rol",
+   "tema": [
+    "Rol de Procedimentos",
+    "terapia avançada",
+    "cobertura",
+    "regulação normativa"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Produtos de terapia avançada não têm cobertura garantida pelos procedimentos existentes no Rol; dependem de inclusão específica via rito de atualização (RN 555) ou Conitec. Item já retirado de pauta na 584ª reunião (06/02/2023) para parecer da PROGE (parecer 19).",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "1:25:30",
+     "justificativa": "Aprova entendimento: parecer da Procuradoria vê motivo sério para excluir produtos de terapia avançada do conceito de medicamento comum.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:26:00",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:26:10",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:26:15",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:26:20",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:26:30",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Bloco de 293 processos: 195 sancionadores, 90 de ressarcimento ao SUS, 3 de taxa de saúde suplementar e 5 de parcelamento de ressarcimento, em decisão de primeira instância",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "taxa de saúde suplementar",
+    "bloco de processos"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Aprovação em bloco; a relatora registrou Setembro Amarelo e aprovou todos os processos sem impedimento. Votos dos demais não audíveis.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relator, aprova",
+     "ts": "1:27:30",
+     "justificativa": "Aprova todos os processos nos quais não tem impedimento; destaca Setembro Amarelo.",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda sem pontuação e sem atribuição clara de falante; marcadores de fala do .md (Rodrigo Aguiar etc.) são ruído, Rodrigo Aguiar não participou.",
+  "Presidente Paulo Rebello inferido por mandatos.json (Diretor-Presidente 2021-2024); relator/voto do presidente com confiança média/baixa.",
+  "Itens 1, 7, 9 e 11: relator e votos dos demais inferidos; 'não identificado' onde incerto. No item 11 não há registro audível de votos dos demais; atribuição à diretora Eliane é inferida (DIFIS).",
+  "Item 7: processo ligado a reajuste de operadoras liquidadas (RN 18?), citação incerta.",
+  "Item 8: nome da empresa na legenda (Vforfarma/Reform) incerto; CNPJ ilegível.",
+  "Itens 2 e 3 são informes sem votação."
+ ]
+}
