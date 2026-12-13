@@ -1,0 +1,670 @@
+{
+ "meta": {
+  "video_id": "rwhfKNfGf5Q",
+  "fonte": "legenda automática do YouTube; falante não separado; ts via transcricoes/rwhfKNfGf5Q.json; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "867",
+  "data": "2019-03-21",
+  "formato": "presencial (Conselho Diretor, ordinária)",
+  "presidente_da_sessao": "Leonardo Euler (Presidente; inferido)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Aníbal Diniz",
+   "Moisés Moreira",
+   "Vicente Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão de cerca de 5 horas (encerra ~4:57:00); próxima reunião em 04/04/2019.",
+   "Aquino fez manifestação extrapauta sobre matéria do Valor Econômico.",
+   "Itens destacados com sustentação oral: 4.9 (Telefônica).",
+   "Vistas pedidas: Campelo (2.9, 5.18), Aquino (4.17, 4.20, prorrogação 2.13), Diniz (4.19), Moreira (prorrogação 3.13), não identificados (4.9, 5.19)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta",
+   "ts": "0:00:30",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Manifestação extrapauta do Conselheiro Vicente Aquino sobre matéria do Valor Econômico (suposta preferência da Anatel pela permanência de um executivo na presidência da Oi)",
+   "tema": [
+    "institucional",
+    "Oi / recuperação judicial",
+    "impessoalidade"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Aquino afirma que a Anatel não tem preferência por pessoa na gestão de operadora regulada e invoca o princípio da impessoalidade; o Presidente (relator do processo da Oi) diz que nunca houve preferência e espera que seja a última manifestação sobre especulações; outro conselheiro se solidariza.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "manifestação de ordem pessoal, sem deliberação",
+     "ts": "0:00:30",
+     "justificativa": "Transparência e impessoalidade; nenhuma preferência por pessoa na presidência de operadora regulada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "manifesta-se no mesmo sentido (como relator do processo da Oi)",
+     "ts": "0:05:00",
+     "justificativa": "Gestão jamais privilegiou pessoas; processo da Oi foi o mais complexo da história da agência; rechaça especulação",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "ata",
+   "ts": "0:10:20",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Aprovação da ata da 866ª reunião (21/02/2019)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Presidente propõe aprovar a ata da reunião 866 e pergunta pelos destaques; sem objeção registrada.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "propõe a aprovação",
+     "ts": "0:10:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "bloco",
+   "ts": "0:17:50",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Itens aprovados em bloco sem leitura (pautas Aquino 2.1, 2.2, 2.4 a 2.8, 2.11; Moreira 3.3 a 3.5 e 3.7 a 3.11 (numeração incerta); Campelo 4.1 a 4.8, 4.10 a 4.13, 4.16, 4.18; Diniz 5.1 a 5.13, 5.15 a 5.17, 5.20)",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Após destaques e retiradas, a secretária lê os itens sem destaque como aprovados por unanimidade.",
+   "votos": []
+  },
+  {
+   "id": "2.3",
+   "ts": "0:20:05",
+   "processo": "",
+   "interessado": "Empresa Brasil de Comunicação (EBC)",
+   "assunto": "Recurso da EBC contra decisão da Superintendência de Fiscalização (despacho decisório 580/2016, de 21/11/2016) que manteve sanção por irregularidades técnicas em radiodifusão FM",
+   "tema": [
+    "fiscalização e sanções",
+    "radiodifusão",
+    "recursos administrativos"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Retirado de pauta pelo relator, sem debate.",
+   "votos": []
+  },
+  {
+   "id": "2.9",
+   "ts": "0:20:23",
+   "processo": "",
+   "interessado": "Ouvidoria da Anatel (proponente)",
+   "assunto": "Proposta de revisão pontual do Regimento Interno da Anatel (Res. 612/2013): redistribuição de matérias na vacância, prevenção/dependência, ressalva de fundamentação, matérias em vista após fim de mandato, juízo de admissibilidade recursal e exercício de outra atividade profissional (art. 131-A)",
+   "tema": [
+    "regulação normativa",
+    "regimento interno",
+    "consulta pública",
+    "atividade profissional de servidores e conselheiros"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Aquino acolhe cinco das seis propostas da Ouvidoria (com ajustes) e vota por consulta pública de 15 dias, excluindo o art. 131-A (permitir outra atividade profissional a servidores e conselheiros), por vedação do art. 36 da Lei 10.871/2004, só afastável por lei formal (parecer vinculante da AGU, PFE/Anatel, ADI pendente). Ouvidor defende levar o 131-A à consulta. Campelo pede vista, discordando da exclusão prévia.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator: consulta pública de 15 dias, exclui o art. 131-A",
+     "ts": "0:20:30",
+     "justificativa": "Exceção à vedação do art. 36 da Lei 10.871/2004 depende de lei, não de regimento; parecer vinculante da AGU; art. 28 do Estatuto da OAB para conselheiros",
+     "tom": "técnico, longo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "1:13:45",
+     "justificativa": "Não aceita barrar o debate público antes da consulta; entende que regular no art. 36 não é palavra inútil; contra tratar servidor de agência como de segunda categoria; vai trazer voto escrito",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.10",
+   "ts": "1:19:02",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Proposta de revogação expressa de resoluções da Anatel tacitamente revogadas ou sem eficácia (simplificação do estoque regulatório)",
+   "tema": [
+    "regulação normativa",
+    "simplificação regulatória",
+    "revogação de normas"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aquino relata a declaração de revogação das resoluções já implícita ou tacitamente revogadas; destacado só para elogiar a celeridade e a agenda de simplificação. Presidente proclama aprovação por unanimidade.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova",
+     "ts": "1:19:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "favorável, acompanha integralmente",
+     "ts": "1:19:45",
+     "justificativa": "Destaque apenas para registrar a importância da agenda de simplificação e da celeridade; reduzir o estoque regulatório",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha",
+     "ts": "1:21:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha",
+     "ts": "1:21:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha; proclama unanimidade",
+     "ts": "1:21:22",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.12",
+   "ts": "1:21:27",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Proposta de agenda regulatória da Anatel para o biênio 2019-2020 (CP 49/2018, 323 contribuições; 48 iniciativas, 32 remanescentes e 16 novas)",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "5G / espectro",
+    "TAC",
+    "internet das coisas / Fistel / Fust",
+    "regime de concessão para autorização (PLC 79/2016)"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aquino mantém 47 das 48 iniciativas, ajusta três (edital 5G com faixas de 3,3 a 3,4 GHz e 26 GHz; adianta o PDFF; amplia revisão das condições de uso de espectro) e inclui nova iniciativa de revisão do regulamento do TAC (AIR no 1º semestre de 2020). Diniz propõe a alínea C: princípios para a SPR (simplificação e concorrência, espectro 5G no menor prazo, PERT, migração concessão para autorização se aprovado o PLC 79/2016, Fust e Fistel com taxação zero para IoT); Aquino acolhe com ajuste. Ouvidor sugere agenda de 4 anos e plano anual; propostas da Ouvidoria vão para a agenda 2021-2022.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova (acolhe alínea C de Diniz com ajuste)",
+     "ts": "1:21:40",
+     "justificativa": "Previsibilidade, transparência e eficiência; 5G e simplificação regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "propõe acréscimo (alínea C) e acompanha o relator com os acréscimos",
+     "ts": "1:55:17",
+     "justificativa": "Agenda precisa dar visibilidade à Anatel; princípios 5G, PERT, migração de regime, Fust/Fistel e taxação zero para IoT",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com os acréscimos",
+     "ts": "2:10:25",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator com os acréscimos",
+     "ts": "2:10:32",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha; proclama a aprovação nos termos do relator e dos acréscimos de Diniz",
+     "ts": "2:10:48",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.13",
+   "ts": "2:12:16",
+   "processo": "",
+   "interessado": "TIM Celular S.A.",
+   "assunto": "Recurso da TIM Celular contra sanção por descumprimento de obrigações do regulamento do STFC (despacho decisório 274/2017); em vista, relator Moisés Moreira",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "STFC"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "pedido de vista (Vicente Aquino): prorrogação de 120 dias concedida",
+   "resumo_voto": "Aquino, que tinha vista concedida na reunião 866, pede e obtém prorrogação do prazo de vista por 120 dias.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede prorrogação da vista por 120 dias",
+     "ts": "2:13:39",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "concede a prorrogação",
+     "ts": "2:13:43",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.13",
+   "ts": "2:13:51",
+   "processo": "",
+   "interessado": "Grupo Oi",
+   "assunto": "Recurso do Grupo Oi contra despacho cautelar (dez/2013) relativo a bens reversíveis; em vista, relator Aníbal Diniz",
+   "tema": [
+    "bens reversíveis",
+    "Oi",
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Moisés Moreira): prorrogação de 60 dias concedida",
+   "resumo_voto": "Moreira pede prorrogação do prazo de vista por 60 dias, concedida.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede prorrogação da vista por 60 dias",
+     "ts": "2:14:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "concede a prorrogação",
+     "ts": "2:14:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.9",
+   "ts": "2:14:43",
+   "processo": "",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso da Telefônica Brasil contra multa por descumprimento do PGMQ da TV por assinatura (Res. 411/2005; despacho decisório 31/2017); sustentação oral de Rodrigo Azevedo Greco; base de cálculo (Hall) da incorporada",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "TV por assinatura",
+    "sustentação oral",
+    "metodologia de cálculo de multa"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (conselheiro não identificado)",
+   "resumo_voto": "Campelo propõe conhecer e negar provimento e reformar de ofício a multa de cerca de R$ 778 mil para cerca de R$ 1,63 milhão, usando a receita (Hall) de 2016 ponderada pela participação da incorporada em SP (o recálculo técnico chegara a cerca de R$ 4,19 milhões). A empresa sustentou que a Hall deve ser a da incorporada. Um conselheiro (não identificado na legenda) pede vista.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator: conhece, nega provimento e reforma de ofício o valor da multa",
+     "ts": "2:39:20",
+     "justificativa": "Reformatio in pejus admitido (parecer PFE 128/2019); Hall da época do funcionamento, ponderada pelo número de acessos da incorporada em SP",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "pede vista",
+     "ts": "2:40:49",
+     "justificativa": "Quer explorar melhor argumentos da sustentação oral; compromete-se a trazer a matéria rapidamente",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4.14",
+   "ts": "2:41:36",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Consulta pública: liberdade tarifária no STFC na modalidade longa distância nacional (LDN) e revisão da granularidade das áreas locais (item 59.1 da agenda regulatória 2017-2018; AIR)",
+   "tema": [
+    "tarifas / liberdade tarifária",
+    "STFC",
+    "regulação normativa",
+    "consulta pública",
+    "análise de impacto regulatório"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Campelo vê ampla e efetiva competição no LDN (art. 104 LGT) e propõe liberdade tarifária, mas manter a estrutura vigente de áreas locais (ampliação teria custos e riscos às autorizadas menores); consulta pública de 30 dias. Os demais acompanham; um deles espera avanço na granularidade na consulta.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator: submete a consulta pública de 30 dias",
+     "ts": "2:42:00",
+     "justificativa": "Competição e substituição pelo SMP/OTT; ampliação de área local não compensa impactos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "2:54:26",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "2:56:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "2:56:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator; proclama",
+     "ts": "2:57:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.15",
+   "ts": "2:57:52",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Proposta de Regulamento Geral de Numeração (fase 2 da revisão; entidade administradora com sistema informatizado, preço público transitório pela Anatel)",
+   "tema": [
+    "regulação normativa",
+    "numeração",
+    "autorregulação supervisionada",
+    "regulamento"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada no voto final (ressalva parcial do Presidente, proposta de §5º ao art. 38, não acolhida pelo relator)",
+   "resumo_voto": "Campelo propõe aprovar o regulamento, com entidade administradora gerindo o sistema (modelo da portabilidade). Euler acompanha quase integralmente, mas propõe homologação prévia pela SPR dos critérios de rateio de custos (§5º do art. 38), por risco concorrencial; Campelo recusa por poder atrasar a implantação. Demais acompanham o relator.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova o regulamento",
+     "ts": "2:58:00",
+     "justificativa": "Modelo já bem-sucedido na portabilidade; aspectos técnicos em ato da superintendência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha em parte; divergência pontual (propõe §5º ao art. 38)",
+     "ts": "3:04:32",
+     "justificativa": "Autorregulação supervisionada: a agência não deve abrir mão do protagonismo; risco de assimetrias no rateio de custos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "3:17:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "3:17:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "3:18:35",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4.17",
+   "ts": "3:18:56",
+   "processo": "",
+   "interessado": "Grupo Oi (Telemar Norte Leste)",
+   "assunto": "Pedido do Grupo Oi (Telemar e Oi) de anuência prévia para aquisição de bens reversíveis não amortizáveis em 2018 (cláusula 23.3 do contrato de concessão; art. 102 LGT)",
+   "tema": [
+    "bens reversíveis",
+    "concessão do STFC",
+    "Oi",
+    "indenização"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Campelo propõe autorizar de forma condicionada (inclusão na RBR) os investimentos do documento Informação Base Consolidada, indeferir o pedido de estoque por genérico, e esclarecer que a anuência não gera direito a indenização. Um conselheiro pede vista (primeiro caso do tipo, serviços de instalação, valores altos); debate sobre a inadequação do regime de concessão do STFC.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator: autoriza condicionadamente; indefere estoque",
+     "ts": "3:19:10",
+     "justificativa": "Anuência é só requisito para eventual indenização; reversibilidade e cálculo ficam para o fim da concessão",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "3:36:38",
+     "justificativa": "Primeiro caso do tipo; dúvidas sobre tratar serviços como bem reversível; valores elevados",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4.19",
+   "ts": "3:52:42",
+   "processo": "",
+   "interessado": "TV Cabo São Paulo",
+   "assunto": "Prorrogação do direito de uso de radiofrequência (2570-2620 MHz, SCa/MMDS) da TV Cabo São Paulo nas áreas de Santa Rosa, Ijuí e Santo Ângelo (RS), com parcelamento",
+   "tema": [
+    "outorga / espectro",
+    "prorrogação de direito de uso de radiofrequência",
+    "TV por assinatura"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Aníbal Diniz)",
+   "resumo_voto": "Campelo propõe prorrogar, com preço calculado pela metodologia da Licitação 2/2015 e parcelamento por prazo da outorga com Selic, condicionado a certidões fiscais, e determinar à SOR providências quanto à consolidação das outorgas. Diniz pede vista.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator: prorroga com parcelamento (Selic)",
+     "ts": "4:02:34",
+     "justificativa": "Demora da agência criou situação excepcional; precedentes (acórdãos 203/2017, 158/2017, 92/2017, 466/2015)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "pede vista",
+     "ts": "4:04:04",
+     "justificativa": "Compatibilizar com matéria em seu gabinete",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4.20",
+   "ts": "4:04:12",
+   "processo": "",
+   "interessado": "Oi S.A.",
+   "assunto": "Acompanhamento do cumprimento da condicionante 1.1.2 do ato 7828/2008 (Oi/Telemar): interligar por fibra ótica sedes municipais",
+   "tema": [
+    "condicionamentos de anuência",
+    "fibra ótica",
+    "Oi",
+    "fiscalização"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Campelo propõe atestar o cumprimento do item 1.1.2 (fiscalização presencial nas sedes restantes); um conselheiro pede vista.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator: atesta o cumprimento",
+     "ts": "4:05:19",
+     "justificativa": "Verificação presencial e documental das sedes municipais",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "4:08:06",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4.21",
+   "ts": "4:08:17",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Consulta pública (60 dias): atualização do fator de redução de desigualdades sociais e regionais e do rol de projetos estratégicos para TAC (Ato 50004/2016)",
+   "tema": [
+    "TAC",
+    "regulação normativa",
+    "consulta pública",
+    "desigualdades regionais",
+    "PERT / PGMC"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Campelo adota a metodologia da área técnica com ajustes (municípios PGMC categoria 2 sem incentivo; critérios PIB per capita e região no lugar de projeto e grupo socioeconômico; fator até 2, maior no Norte e Nordeste) e propõe consulta de 60 dias. Demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova (consulta pública de 60 dias)",
+     "ts": "4:08:20",
+     "justificativa": "Alinhar o TAC ao PERT e ao PGMC; reduzir desigualdades regionais; mais estabilidade ao ato",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "4:23:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "4:23:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator; proclama",
+     "ts": "4:24:00",
+     "justificativa": "Associação entre TAC, PERT e PGMC dá coerência regulatória",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.18",
+   "ts": "4:26:02",
+   "processo": "",
+   "interessado": "Oi S.A.",
+   "assunto": "Pedido de reconsideração da Oi S.A. (ex-Brasil Telecom) contra o despacho 2954/2013 do Conselho Diretor (multa por descumprimento do regulamento do STFC)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "Oi",
+    "STFC"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Diniz propõe não conhecer o pedido (Súmula 14/2013: decisão de 13/05/2013 posterior a 01/05/2013), determinar à SCO verificar o ressarcimento em dobro e declarar prejudicado o pedido de suspensão por perda de objeto (recuperação judicial homologada). Campelo pede vista.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator: não conhece o pedido de reconsideração",
+     "ts": "4:26:10",
+     "justificativa": "Súmula 14/2013; análise de mérito feita assim mesmo; suspensão prejudicada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "4:36:16",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5.19",
+   "ts": "4:36:23",
+   "processo": "",
+   "interessado": "Algar Telecom",
+   "assunto": "Proposta de TAC com a Algar Telecom (direitos e garantias dos usuários, licenciamento, interrupções do STFC e compromissos adicionais: rede 4G em localidades)",
+   "tema": [
+    "TAC",
+    "Algar",
+    "TCU",
+    "4G / cobertura",
+    "STFC"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (conselheiro não identificado)",
+   "resumo_voto": "Diniz propõe aprovar a minuta (34 PADOs; compromisso adicional de rede 4G; submissão ao TCU; recolhimento de valor decorrente do art. 5º §2º do regulamento do TAC). Um conselheiro pede vista, comprometendo-se a trazer com brevidade. Presidente encerra: próxima reunião em 04/04/2019.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator: aprova o TAC",
+     "ts": "4:36:30",
+     "justificativa": "Aprendizado dos TACs da Oi e da Vivo; recomendações do TCU observadas; empresa saudável; alinhado ao PERT",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "pede vista",
+     "ts": "4:56:17",
+     "justificativa": "Dúvidas sobre a matéria; compromisso de trazer voto com brevidade",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "2.3 EBC recurso (SFI, despacho 580/2016)",
+   "relator": "Vicente Aquino",
+   "motivo": "retirado de pauta pelo relator",
+   "ts": "0:20:05"
+  },
+  {
+   "item": "Itens 3.1, 3.2, 3.6 e 3.12 (numeração incerta na legenda)",
+   "relator": "Moisés Moreira",
+   "motivo": "retirados de pauta pelo relator",
+   "ts": "0:13:30"
+  },
+  {
+   "item": "5.14",
+   "relator": "Aníbal Diniz",
+   "motivo": "retirado de pauta",
+   "ts": "0:17:36"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática do YouTube, sem separação de falantes (um único bloco de fala); nomes, números e valores distorcidos.",
+  "O Presidente da sessão não é nomeado na legenda: atribuído a Leonardo Euler (Presidente de 05/11/2018 a 04/11/2021, mandatos.json); confiança media.",
+  "Atribuição de falas por conteúdo: comentários de apoio em 2.10, 2.12, 4.14, 4.15 e 4.21 podem estar trocados entre Moreira, Aquino, Diniz e Campelo; por isso confiança baixa; em 4.15 um dos que acompanham endossou o acréscimo do Presidente (não localizado quem).",
+  "Pedidos de vista em 4.9 e 5.19: autor não identificado. Em 4.17 e 4.20 a legenda traz «Sintra»/«que sente» (inferido Vicente Aquino).",
+  "O Ouvidor (não é diretor) fala em 2.9 e 2.12; Ouvidor e Procurador não recebem voto.",
+  "Números de processo omitidos por legenda ilegível; valores de multas e do TAC aproximados.",
+  "Item 5.14 e lista 3.x retirados de pauta com numeração incerta; bloco do Moreira (3.3 a 3.5 e até 3.11) incerto.",
+  "O texto cita «Conselheiro Daniel» e «Conselheiro Manoel/Emanuel» (erro de legenda para Aníbal Diniz e Emmanoel Campelo).",
+  "A reunião seguiu com reunião administrativa breve após o encerramento (não transmitida)."
+ ]
+}

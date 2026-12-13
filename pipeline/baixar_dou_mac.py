@@ -24,6 +24,17 @@ VERSAO = "3"
 URL_LOGIN = "https://inlabs.in.gov.br/logar.php"
 URL_ZIP = "https://inlabs.in.gov.br/index.php?p={d}&dl={d}-{ed}.zip"
 EDICOES = ("DO2", "DO2E")
+MODO = {"normas": False, "pasta": "fontes_dou"}   # --normas: Seção 1 (DO1/DO1E), atos normativos → data/normas/<ag>/
+NORMA_TIPO_RX = re.compile(r"^(resolu[çc][ãa]o|delibera[çc][ãa]o|portaria|instru[çc][ãa]o normativa|s[úu]mula|aviso de consulta p[úu]blica|aviso de audi[êe]ncia p[úu]blica|despacho)", re.I)
+
+def classe_norma(art):
+    """normativa | consulta_publica | revoga | caso (autorização, outorga, multa, despacho)."""
+    t = (art["attrs"].get("artType") or "") + " " + art["ident"] + " " + art["corpo"][:1500]
+    if re.search(r"consulta p[úu]blica|audi[êe]ncia p[úu]blica|tomada de subs[íi]dios", t, re.I): return "consulta_publica"
+    if re.search(r"resolu[çc][ãa]o normativa|aprova o regulamento|estabelece (os |as )?(procedimentos|crit[ée]rios|regras|requisitos|diretrizes)|disp[õo]e sobre|altera a resolu[çc][ãa]o|regulamenta", t, re.I): return "normativa"
+    if re.search(r"\brevoga", t, re.I): return "revoga"
+    return "caso"
+
 STATUS_ZIP = ("zip_baixado", "zip_cache")
 DIAS_SEMANA = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"]
 # nomes por extenso (reserva; data/<ag>/config_agencia.json["nome"] entra por cima). Siglas = o próprio código da agência.
@@ -340,7 +351,7 @@ class Saida:
                 m = re.match(r"(\d{4}-\d{2}-\d{2})_", x.name)
                 if m: self.arquivos[ag][f"{m.group(1)}|{x.stem.rsplit('_', 1)[-1]}"] = x
 
-    def dir(self, ag): return self.raiz / "data" / "fontes_dou" / ag
+    def dir(self, ag): return self.raiz / "data" / MODO["pasta"] / ag
 
     def escrever_indice(self, ag, row, chave):
         d = self.dir(ag); d.mkdir(parents=True, exist_ok=True); p = d / "indice.jsonl"
@@ -388,6 +399,15 @@ class Ctx:
 
 
 def selecionar(art, dia, ctx):
+    if MODO["normas"]:
+        if not (NORMA_TIPO_RX.search(art["attrs"].get("artType") or "") or NORMA_TIPO_RX.search(art["ident"])): return
+        cl = classe_norma(art)
+        if cl == "caso" and not re.search(r"(?i)\b(resolu[çc][ãa]o|delibera[çc][ãa]o)\b", art["attrs"].get("artType") or ""): return   # despachos/portarias de caso: fora (volume); entram só via cliente na leitura
+        for ag in ctx.ags.values():
+            vias = ag.vias(art)
+            if vias:
+                yield {"agencia": ag.cod, "vias": vias, "verbos": [], "cargos": [], "nomes": [], "forca": cl, "origem": "norma"}
+        return
     verbos, cargos = verbos_cargos(art)
     for ag in ctx.ags.values():
         vias_reais = ag.vias(art)
@@ -433,7 +453,7 @@ def mascarar(txt, cliente):
 
 def gravar_log(raiz, linhas, cliente):
     if not linhas: return
-    d = Path(raiz) / "data" / "fontes_dou"; d.mkdir(parents=True, exist_ok=True)
+    d = Path(raiz) / "data" / MODO["pasta"]; d.mkdir(parents=True, exist_ok=True)
     with open(d / "log_execucao.jsonl", "a", encoding="utf-8") as f:
         for l in linhas: f.write(mascarar(json.dumps(l, ensure_ascii=False), cliente) + "\n")
 
@@ -453,6 +473,7 @@ def ler_args(argv):
     p.add_argument("--so-cache", action="store_true", help="usa só os ZIPs do cache (sem login e sem rede)")
     p.add_argument("--refazer", action="store_true", help="ignora o cache e baixa de novo")
     p.add_argument("--com-teste", action="store_true", help="mede a retenção e, na mesma execução (uma só senha), baixa a janela pedida")
+    p.add_argument("--normas", action="store_true", help="Seção 1 (DO1/DO1E): resoluções, deliberações, portarias normativas e consultas públicas de cada agência → data/normas/<ag>/")
     p.add_argument("--teste", action="store_true", help="mede a retenção da INLABS (1 dia por mês, 18 meses); não grava atos")
     p.add_argument("--pausa", type=float, default=1.0, help="segundos entre downloads (padrão 1)")
     p.add_argument("--raiz", help="raiz do repositório (padrão: pasta acima de pipeline/)")
@@ -603,7 +624,7 @@ def executar(a, run, estado, hoje, dias_log):
     for dia in dias:
         tp, nota = tipo_dia(dia)
         reg = {"tipo": "dia", "data": str(dia), "dia_semana": DIAS_SEMANA[dia.weekday()], "tipo_dia": tp, "nota": nota, "edicoes": {}}
-        eds = EDICOES if (tp == "util" or a.fds) else ("DO2E",)
+        eds = (("DO1", "DO1E") if MODO["normas"] else EDICOES) if (tp == "util" or a.fds) else (("DO1E",) if MODO["normas"] else ("DO2E",))
         for ed in eds:
             r = obter_zip(dia, ed, cliente, cache, hoje, so_cache=a.so_cache, refazer=a.refazer)
             e = {"status": r.status, "detalhe": mascarar(r.detalhe, cliente) if r.status not in STATUS_ZIP else "", "artigos": 0, "selecionados": 0, "novos": 0, "ja_existentes": 0, "erros_leitura": 0}
@@ -664,6 +685,7 @@ def executar(a, run, estado, hoje, dias_log):
 
 def main(argv=None, cliente=None, hoje=None):
     a = ler_args(sys.argv[1:] if argv is None else argv)
+    if getattr(a, "normas", False): MODO.update(normas=True, pasta="normas")
     try: hoje = hoje or (datetime.date.fromisoformat(a.hoje) if a.hoje else datetime.date.today())
     except ValueError: print("--hoje inválido (use AAAA-MM-DD)"); return 2
     raiz = Path(a.raiz) if a.raiz else Path(__file__).resolve().parent.parent

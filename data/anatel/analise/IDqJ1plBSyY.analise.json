@@ -1,0 +1,202 @@
+{
+ "meta": {
+  "video_id": "IDqJ1plBSyY",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:13:40, após vídeos institucionais); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "942",
+  "data": "2025-04-03",
+  "formato": "videoconferência/híbrida (legenda indica participantes remotos)",
+  "presidente_da_sessao": "Baigorri (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Alexandre Freire",
+   "Vicente Aquino",
+   "Daniel Albuquerque",
+   "Vinícius Caram",
+   "Baigorri"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "942ª Reunião Ordinária do Conselho Diretor da ANATEL, aberta por Baigorri; ata da 941ª (13/03/2025) aprovada; sem itens extrapauta.",
+   "Inversão de pauta: item 13 (com sustentação oral) tratado primeiro; depois item 12.",
+   "Itens destacados para retirada de pauta (Vicente Aquino: item C; Daniel Albuquerque: itens 18 e 19; Vinícius Caram: item 24), pedido de vista 1 (matéria administrativa) retirado e pedido de vista 2 (regulamento de TAC, Alexandre Freire) convertido em diligência.",
+   "Encerrada ~4:09 do vídeo; próxima reunião ordinária em 15/05/2025."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco",
+   "ts": "0:16:06",
+   "processo": null,
+   "interessado": null,
+   "assunto": "Itens aprovados sem leitura (bloco): pauta de Vicente Aquino (item 1 a 4, leitura incerta), Alexandre Freire (itens 6 a 11, 14 e 15), Daniel Albuquerque (16, 17 e 20 a 23), Vinícius Caram (25 a 30); mais a conversão em diligência do pedido de vista 2",
+   "tema": [
+    "bloco",
+    "institucional"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (aprovados por unanimidade, segundo anúncio da Secretaria; conteúdo dos itens não detalhado na sessão)",
+   "resumo_voto": "Anunciados pela secretária do Conselho como aprovados por unanimidade; matérias disponíveis no site após a reunião. Pedido de vista 2 (regulamento de TAC, relator Alexandre Freire) foi convertido em diligência do Conselho Diretor, também por unanimidade.",
+   "votos": []
+  },
+  {
+   "id": "13",
+   "ts": "0:17:32",
+   "processo": "53500.010649/2023 (número parcial pela legenda)",
+   "interessado": "Associação Brasileira de Televisão por Assinatura (ABTA); prestadoras de SeAC (Claro, Sky)",
+   "assunto": "Pedido de anulação de atos normativos (RGC Res. 632/2014 e 765/2023, regulamentos de qualidade, de satisfação, de conselhos de usuários, de proteção dos assinantes de TV por assinatura e art. 49 do regulamento do SeAC) com pedido subsidiário de suspensão cautelar de dispositivos, por assimetria regulatória entre TV por assinatura e OTT; sustentação oral do advogado Tomás Paiva (ABTA)",
+   "tema": [
+    "TV por assinatura / SeAC",
+    "assimetria regulatória SeAC x OTT",
+    "pedido de anulação de ato normativo",
+    "suspensão cautelar",
+    "regulação normativa",
+    "direitos do consumidor (RGC)",
+    "sustentação oral",
+    "sigilo de petições (art. 39 LGT)"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "provido/negado (sem divergência): negado (sem divergência); indeferidos os pedidos de suspensão cautelar, com alerta regulatório e determinação à SPR de reavaliar obrigações do SeAC",
+   "resumo_voto": "Relator atribui sigilo às petições SEI 12900600 e 12900902 (art. 39 LGT); indefere todos os pedidos de suspensão cautelar (principal e subsidiário) por ausência de evidência de que a regulamentação seja a causa da perda competitiva (diligência: custo regulatório de ~R$ 120/assinante na Claro contra ~R$ 43 na Sky; só duas associadas responderam) e por exigir processo regulatório ordinário; emite julgamento-alerta sobre futura desregulação do SeAC e determina à SPR proposta célere de revisão da agenda regulatória para projeto de reavaliação das obrigações do SeAC. Demais conselheiros acompanham.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, indefere a suspensão cautelar, emite alerta e determina reavaliação das obrigações do SeAC",
+     "ts": "0:41:46",
+     "confianca": "alta",
+     "justificativa": "queda de assinantes decorre sobretudo da inovação tecnológica; sem prova de que a assimetria seja a causa; desregulação deve seguir o rito ordinário (participação social, risco de efeito líquido negativo)"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator integralmente",
+     "ts": "1:00:35",
+     "confianca": "alta",
+     "justificativa": "cautela e cuidado do relator, alerta emitido; solução mais tranquila no momento; elogia a sustentação oral"
+    },
+    {
+     "diretor": "Daniel Albuquerque",
+     "voto": "acompanha o relator integralmente",
+     "ts": "1:02:20",
+     "confianca": "alta",
+     "justificativa": "solução do relator endereça o tema com cautela"
+    },
+    {
+     "diretor": "Vinícius Caram",
+     "voto": "acompanha o relator",
+     "ts": "1:03:21",
+     "confianca": "alta",
+     "justificativa": "propõe reavaliação na agenda e desregulamentação possível pela Superintendência"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "1:05:36",
+     "confianca": "media",
+     "justificativa": "concorda com a urgência de tratar a assimetria regulatória SeAC x streaming; defende concorrência justa entre agentes; considera a sustentação a melhor que já viu no Conselho; proclama o resultado em 1:06:47"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:07:06",
+   "processo": "53500.059638/2017 (número parcial pela legenda)",
+   "interessado": "SPR (Superintendência de Planejamento e Regulamentação); item 7 da Agenda Regulatória 2025-2026",
+   "assunto": "Proposta de simplificação da regulamentação dos serviços de telecomunicações: novo Regulamento Geral dos Serviços de Telecomunicações (RGST), revisão do regulamento de uso temporário de radiofrequência, regulamento de ambiente regulatório experimental, glossário do setor, substituição da Norma 4 (a partir de 01/01/2027), extinção do SMGS (incorporado ao SMP), numeração 9 dígitos e portabilidade do SCM, autenticação obrigatória de chamadas (STIR/SHAKEN), diretrizes de inteligência artificial, e ajustes em agenda regulatória (sete resoluções)",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, AIR)",
+    "simplificação regulatória / consolidação normativa",
+    "RGST",
+    "SMP, SCM, STFC, SeAC",
+    "uso temporário de radiofrequência",
+    "ambiente regulatório experimental / sandbox",
+    "numeração e portabilidade",
+    "autenticação de chamadas / spoofing / chamadas abusivas",
+    "inteligência artificial",
+    "Norma 4 / provimento de internet",
+    "rádio amador"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Relator (leitura de cerca de 2h40) vota por aprovar o RGST, o regulamento de uso temporário de espectro, o regulamento de ambiente regulatório experimental, o glossário e as resoluções internas (valor máximo para chamadas à série 0500, documentos de prevenção de acidentes para outorga, alteração de prazo do item 10 da agenda regulatória, revogação do enunciado sumular 25), além de determinações à SOR (requisitos operacionais por 12 meses, acompanhamento da numeração do SCM) e à SGI (proposta de normativo interno sobre IA em 12 meses); RGST entra em vigor 180 dias após publicação, portabilidade do SCM 180 dias depois. Demais conselheiros acompanham integralmente.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, aprova",
+     "ts": "1:11:27",
+     "confianca": "alta",
+     "justificativa": "consolida e simplifica normas, extingue SMGS e a dualidade SCM/SVA (Norma 4 substituída a partir de 2027), cria ambiente experimental, autenticação de chamadas contra fraudes e diretrizes de IA; solução de compromisso construída colegiadamente"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator integralmente",
+     "ts": "3:55:07",
+     "confianca": "alta",
+     "justificativa": "voto memorável e de qualidade ímpar; regulamento de grande envergadura que ficará por muito tempo"
+    },
+    {
+     "diretor": "Daniel Albuquerque",
+     "voto": "acompanha integralmente o voto do relator",
+     "ts": "3:57:49",
+     "confianca": "alta",
+     "justificativa": "não é só simplificação, mas transformação regulatória rumo a dois serviços (fixo e móvel); convergência de redes e serviços"
+    },
+    {
+     "diretor": "Vinícius Caram",
+     "voto": "acompanha integralmente a proposta",
+     "ts": "3:59:50",
+     "confianca": "alta",
+     "justificativa": "destaca o RGST como nova base de atuação, numeração e portabilidade do SCM, autenticação obrigatória de chamadas contra chamadas abusivas e spoofing; elogia a transparência do relator"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha (aprova o novo RGST e a revisão do uso temporário de espectro nos termos da análise do relator)",
+     "ts": "4:06:00",
+     "confianca": "media",
+     "justificativa": "elogia o voto detalhado e a construção com vários gabinetes; proclama a aprovação em 4:08:35"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "Item 1 (pedido de vista 1, matéria administrativa)",
+   "relator": "não identificado",
+   "motivo": "retirado de pauta, segundo a Secretaria",
+   "ts": "0:14:40"
+  },
+  {
+   "item": "Item C da pauta de Vicente Aquino",
+   "relator": "Vicente Aquino",
+   "motivo": "destaque para retirada de pauta",
+   "ts": "0:14:40"
+  },
+  {
+   "item": "Itens 18 e 19 da pauta de Daniel Albuquerque",
+   "relator": "Daniel Albuquerque",
+   "motivo": "destaque para retirada de pauta",
+   "ts": "0:14:40"
+  },
+  {
+   "item": "Item 24 da pauta de Vinícius Caram",
+   "relator": "Vinícius Caram",
+   "motivo": "destaque para retirada de pauta",
+   "ts": "0:14:40"
+  },
+  {
+   "item": "Pedido de vista 2 (regulamento de TAC)",
+   "relator": "Alexandre Freire",
+   "motivo": "retirado para diligência; convertido em diligência do Conselho Diretor por unanimidade",
+   "ts": "0:16:09"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com erros; os primeiros ~13 minutos são vídeos institucionais da ANATEL (acessibilidade, golpes, 25 anos), sem deliberação.",
+  "Presidente da sessão não nomeado na legenda além de menções a «presidente Baigorri»; confere com mandatos.json (Carlos Baigorri, Presidente até 04/11/2026). Voto dele em 12 e 13 atribuído com confiança média; ts aproximados.",
+  "Números de processo parciais/ambíguos na legenda (53500 10649 2023; 53500 059 638 2017).",
+  "Itens do bloco e os retirados identificados só por número; assuntos não declarados. Número exato dos itens do destaque de Vicente Aquino («item C», «1 a qu...») incerto; ts dos retirados aproximado (~0:14:40).",
+  "Os pares citados no relatório do item 12 (Moisés Moreira, Artur Coimbra, Cristiana Camarate, Nilo Pasquali, Raphael Garcia) aparecem apenas como colaboradores anteriores, não presentes. A lista de falantes do cabeçalho inferida pela legenda inclui nomes que não participaram; presentes conferidos pela abertura (Vicente Aquino, Alexandre Freire, Daniel Albuquerque, Vinícius Caram e o presidente).",
+  "Votos dos seguidores (ts de Vicente, Daniel, Caram e Baigorri) estimados a partir da ordem de fala; Caram no item 12 e Baigorri nos dois itens com ts aproximados.",
+  "Item 12: leitura do relator durou ~2h40 e foi lida em resumo; texto integral disponível apenas na análise escrita, que não consta da legenda."
+ ]
+}

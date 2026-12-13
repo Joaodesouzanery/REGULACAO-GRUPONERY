@@ -1,0 +1,446 @@
+{
+ "meta": {
+  "video_id": "-pXf70WgyEs",
+  "fonte": "legenda automática do YouTube; falantes inferidos; legenda sem marcadores de tempo internos, ts de itens localizados por busca no JSON da transcrição e ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "873",
+  "data": "2019-08-01",
+  "formato": "presencial",
+  "presidente_da_sessao": "Leonardo Euler (Presidente do Conselho Diretor)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Aníbal Diniz",
+   "Vicente Aquino",
+   "Moisés Moreira"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária de 01/08/2019; a legenda diz 2009 em alguns trechos (erro). Próxima reunião ordinária em 22/08/2019.",
+   "Ata da 872ª aprovada; sem extrapauta.",
+   "Itens 1.2/1.3 e 1.4 (Telefônica e TAC Algar) votados com voto-vista do Presidente; 2.21, 3.11, 4.3 e 5.5 terminaram em pedido de vista; 4.9 convertido em diligência de 60 dias."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1.1",
+   "ts": "0:00:56",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Destaque do Presidente: prorrogação do prazo de vista por 120 dias (item 1.1 da pauta; processo não identificado na legenda)",
+   "tema": [
+    "recursos administrativos",
+    "institucional"
+   ],
+   "relator": "não identificado",
+   "resultado": "sobrestado/adiado (prorrogação de vista por 120 dias proposta pelo Presidente, sem objeção registrada)",
+   "resumo_voto": "Presidente destaca o item para prorrogar o prazo de vista por 120 dias, se todos estiverem de acordo.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "propõe prorrogação de vista por 120 dias",
+     "ts": "0:00:56",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "bloco",
+   "ts": "0:03:58",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Bloco de itens aprovados por unanimidade sem destaque, anunciados pela Secretaria (pautas Euler 1.x, Campelo 2.1 e 2.20 [sic], Diniz 3.1, 3.8, 3.12, 3.14, 3.19, Aquino 4.1, 4.2, 4.6, 4.7[?], Moreira 5.2, 5.4, 5.6, 5.8, 5.9)",
+   "tema": [
+    "regulação normativa",
+    "institucional"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (itens de bloco; a legenda diz aprovados por unanimidade)",
+   "resumo_voto": "Itens aprovados em bloco sem leitura; numeração da legenda imprecisa.",
+   "votos": []
+  },
+  {
+   "id": "1.2 e 1.3",
+   "ts": "0:06:13",
+   "processo": "53500.000279/2010 e 53500.003661/2011",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recursos contra decisões da Superintendência de Controle de Obrigações (despachos decisórios de 2015) sobre anuência prévia para desvinculação de bens reversíveis do STFC; julgados em conjunto; voto-vista do Presidente; Resolução 447/2006, art. 17",
+   "tema": [
+    "bens reversíveis",
+    "STFC / concessão",
+    "recursos administrativos",
+    "telefonia fixa"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado sem divergência registrada (conhecer e dar provimento parcial aos recursos, nos termos do relator e do voto-vista do Presidente; a legenda fala em unanimidade)",
+   "resumo_voto": "Relator (voto retomado após vista e consulta à PFE) defende que a reversibilidade garante a continuidade do STFC; Presidente, em voto-vista, destaca que concessão de telecom difere de infraestrutura tradicional (controle acionário transferido, bens privados da Telebrás, objeto contratual é o serviço); demais acompanham com os acréscimos.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, conhece e dá provimento parcial",
+     "ts": "0:06:13",
+     "justificativa": "reversibilidade como garantidora da continuidade do STFC; interpretação restritiva do art. 17 do regulamento de bens reversíveis após parecer da PFE",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista, acompanha o relator com acréscimos",
+     "ts": "0:10:10",
+     "justificativa": "concessão de telecom é de serviço, não de bem; distinção em relação a concessões de infraestrutura comum; privatização não é sinônimo de concessão",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator com os acréscimos do Presidente",
+     "ts": "0:13:20",
+     "justificativa": "registra sintonia com a distinção entre infraestrutura comum e serviços de telecomunicações",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com os acréscimos do Presidente",
+     "ts": "0:14:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator com os acréscimos do Presidente",
+     "ts": "0:14:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "1.4",
+   "ts": "0:16:07",
+   "processo": "53500.019042/2015",
+   "interessado": "Algar Telecom",
+   "assunto": "Proposta de celebração de Termo de Ajustamento de Conduta (TAC) sobre direitos e garantias dos usuários, fiscalização, interrupções e compromissos adicionais (cobertura 4G em 9 municípios e 22 distritos, 52 ERBs em margens de rodovias; valor de referência cerca de R$ 86,7 milhões); voto-vista do Presidente",
+   "tema": [
+    "TAC",
+    "fiscalização e sanções",
+    "qualidade / direitos dos usuários",
+    "cobertura 4G",
+    "telefonia móvel e fixa"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado sem divergência registrada (aprovar proposta de TAC, encaminhar ao TCU antes da assinatura; legenda indica expectativa/anúncio de unanimidade)",
+   "resumo_voto": "Aprova a minuta do TAC e do MAF com os aprimoramentos do voto-vista do Presidente (voto 45 da Presidência), envia ao TCU, manda a SCO atualizar valores de multas e do VPL dos compromissos adicionais e suspende as negociações de novos TACs da Algar até a assinatura, ressalvados casos de risco de prescrição.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, aprova o TAC",
+     "ts": "0:16:07",
+     "justificativa": "instrumento consensual com ganho para usuários e cobertura 4G em municípios pequenos; trabalho da área técnica",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista, aprova o TAC com aprimoramentos",
+     "ts": "0:19:10",
+     "justificativa": "TAC como instrumento de regulação responsiva; ajustes de MAF/TAC, tramitação prioritária, atendimento ao acórdão do TCU; cobertura 4G para cerca de 70 mil novos usuários",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator com os acréscimos",
+     "ts": "0:36:00",
+     "justificativa": "TAC fruto de entendimento entre as partes; elogia área técnica e gabinetes",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com os acréscimos",
+     "ts": "0:38:30",
+     "justificativa": "parabeniza relator e Presidente; torce pela concretização do instrumento",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o relator com os acréscimos",
+     "ts": "0:39:30",
+     "justificativa": "relembra o TAC da Telefônica (vencido) como amadurecimento; informa que o TAC da TIM terá prazo de 30 dias por novos elementos da empresa; TAC não tem justificativa para não ser usado",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.19 e 2.20",
+   "ts": "0:01:16",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Destaques do conselheiro Emmanoel Campelo: prorrogação de vista por 120 dias nos itens 2.19 e 2.20",
+   "tema": [
+    "recursos administrativos"
+   ],
+   "relator": "não identificado",
+   "resultado": "sobrestado/adiado (prorrogação de vista por 120 dias solicitada, sem objeção registrada)",
+   "resumo_voto": "Pedido de prorrogação do prazo de vista.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede prorrogação de vista por 120 dias",
+     "ts": "0:01:16",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.21",
+   "ts": "0:48:50",
+   "processo": "53528.003479/2007",
+   "interessado": "não identificado na legenda (prestadora de STFC)",
+   "assunto": "Pedido de reconsideração contra decisão do Conselho Diretor (despacho 2.954/2013) que manteve sanção por descumprimento do Regulamento do STFC (cobranças indevidas, ressarcimento em dobro, antecedentes); voto-vista de Emmanoel Campelo",
+   "tema": [
+    "fiscalização e sanções",
+    "pedido de reconsideração",
+    "cobranças indevidas",
+    "STFC",
+    "dosimetria de multa"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Campelo, em voto-vista, diverge do relator quanto ao cabimento (conhece, pela súmula 14), no mérito nega provimento, corrige erros materiais (antecedentes de 5% e somatório indevido de R$ 361.688,02 para R$ 374.884,01) e reforma de ofício a multa do art. 98 de cerca de R$ 3,44 milhões para R$ 73.789,32, aplicando 10% do valor corrigido pela Selic conforme precedentes; Aquino pede vista.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator (propôs não conhecer do pedido; análise do mérito pelo relator citada pelo voto-vista)",
+     "ts": "0:48:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista, diverge: conhece, nega provimento e reforma de ofício a multa",
+     "ts": "0:51:50",
+     "justificativa": "súmula 14 admite o pedido; erros materiais nos antecedentes e no somatório; multa desproporcional (mais de 9 vezes o valor devolvido em dobro) conforme precedentes (Acórdão 338/2016 e 612/2013)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:06:40",
+     "justificativa": "seu voto divergente estava preparado, mas se propõe a rever a posição diante dos argumentos do voto-vista; pede desculpas por não ter avisado antes",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.11",
+   "ts": "1:08:07",
+   "processo": "53539.001383/2012",
+   "interessado": "Empresa Brasil de Comunicações (EBC)",
+   "assunto": "Recurso contra despacho decisório 368/2018 da SFI que revisou sanção por uso não autorizado de radiofrequência (radiodifusão de sons e imagens em João Pessoa/PB; multa revista para R$ 18.673,03)",
+   "tema": [
+    "fiscalização e sanções",
+    "uso não autorizado de radiofrequência",
+    "radiodifusão",
+    "recursos administrativos"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Moisés Moreira)",
+   "resumo_voto": "Relator propõe conhecer e dar provimento para fixar a multa em R$ 1.196,28 pela metodologia da Portaria 788/2014, por entender que não houve vantagem auferida da EBC (empresa pública da União) ao deixar de recolher preço público à própria União, embora a infração subsista.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "1:08:07",
+     "justificativa": "não há vantagem auferida por empresa controlada pela União; adequada a metodologia da Portaria 788/2014; uso de espectro exige autorização prévia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede vista",
+     "ts": "1:14:24",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.3",
+   "ts": "1:14:37",
+   "processo": "53500.040133/2013 (parcial)",
+   "interessado": "Rádio Metropolitana Paulista Ltda.",
+   "assunto": "Recurso contra despacho 502/2016 da SFI que manteve sanção por uso não autorizado de radiofrequência (FM, avenida Paulista, São Paulo); reenquadramento da emissora de classe C para A3 com agravamento da multa de R$ 4.784,15 para R$ 15.947,16",
+   "tema": [
+    "fiscalização e sanções",
+    "uso não autorizado de radiofrequência",
+    "radiodifusão FM",
+    "reformatio in pejus"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator, após vista e diligência técnica, acolhe de ofício o reenquadramento (corroborado pela PFE, recorrente ouvida) e agrava a multa, aberto a rever se surgirem argumentos contrários; Campelo pede vista para reflexão mais detida.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, nega provimento e reforma de ofício agravando a multa",
+     "ts": "1:14:37",
+     "justificativa": "reenquadramento de classe C para A3 proposto pela área técnica e pela PFE; recorrente notificada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "1:20:20",
+     "justificativa": "reflexão mais detida; não necessariamente para divergir",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4.9",
+   "ts": "1:20:34",
+   "processo": "53500.086647/2017",
+   "interessado": "Grupo Oi (Telemar Norte Leste)",
+   "assunto": "Pedido de anuência prévia para aquisição de bens reversíveis não amortizáveis na vigência da concessão do STFC (cláusula 23.3 do contrato); voto-vista de Vicente Aquino propõe converter em diligência de 60 dias para ouvir a PFE",
+   "tema": [
+    "bens reversíveis",
+    "STFC / concessão",
+    "anuência prévia",
+    "universalização",
+    "indenização"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "convertido em diligência (60 dias, consulta à PFE)",
+   "resumo_voto": "Aquino pede diligência à PFE sobre (1) possibilidade de incluir bens adquiridos para obrigações de universalização entre os de anuência prévia para fins de indenização e (2) possibilidade de indenizar custos de instalação e colocação em funcionamento, à luz do parecer 349/2018. Campelo, relator, não opõe óbice.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: converte em diligência por 60 dias",
+     "ts": "1:21:50",
+     "justificativa": "universalização e continuidade são obrigações distintas; PGMU e contrato dizem que custos de universalização são da concessionária; dúvida sobre indenizar custos de colocação em funcionamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, não se opõe à diligência",
+     "ts": "1:31:29",
+     "justificativa": "diligência não vincula o colegiado e sua convicção se coaduna com a do relator original",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.5",
+   "ts": "1:31:50",
+   "processo": "53520.000656/2014",
+   "interessado": "SMR Comunicações Ltda.",
+   "assunto": "Recurso contra despacho decisório 184/2017 da SFI que manteve multa por uso não autorizado de radiofrequência após caducidade da outorga MMDS (Curitibanos/SC); relator propõe provimento parcial, reduzindo a multa de R$ 36.850,33 para R$ 1.658,51",
+   "tema": [
+    "fiscalização e sanções",
+    "uso não autorizado de radiofrequência",
+    "MMDS",
+    "caducidade",
+    "recursos administrativos"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator mantém a infração, afasta atenuantes, exclui a TFI do cálculo por não haver serviço prestado e fixa a multa em R$ 1.658,51; Campelo pede vista para aprofundar dúvidas sobre o parecer da PFE.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, conhece e dá provimento parcial",
+     "ts": "1:31:50",
+     "justificativa": "uso do espectro sem autorização independe de conteúdo; sem serviço, exclui TFI do cálculo; processos judicial e administrativo independentes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "1:44:50",
+     "justificativa": "dúvidas quanto ao parecer da PFE",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5.7",
+   "ts": "1:45:00",
+   "processo": "53500.006032/2017",
+   "interessado": "Anatel (agenda regulatória)",
+   "assunto": "Reavaliação da regulamentação para reduzir barreiras à expansão da Internet das Coisas e comunicações M2M; proposta de consulta pública de 45 dias com audiência pública em Brasília e medidas de transparência (cartilha)",
+   "tema": [
+    "internet das coisas",
+    "regulação normativa",
+    "consulta pública",
+    "agenda regulatória",
+    "AIR"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado sem divergência registrada (submetida a consulta pública a proposta de revisão do regulamento)",
+   "resumo_voto": "Relator apresenta AIR em sete eixos (outorga, tributação, numeração, avaliação da conformidade, espectro, infraestrutura), com base em 555 contribuições da tomada de subsídios, alinhada ao Plano Nacional de IoT (Decreto 9.854/2019); propõe flexibilizar SMP por rede virtual e exceções às normas de qualidade para acessos IoT.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova consulta pública",
+     "ts": "1:45:00",
+     "justificativa": "alinhamento com o Plano Nacional de IoT; transparência com o setor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "1:53:00",
+     "justificativa": "importância do ecossistema (SLP, LoRa, 5G) e sintonia com política pública",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:56:00",
+     "justificativa": "sintonia com o Decreto 9.854; redução de barreiras e licitação do 5G",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "1:57:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (Presidente, voto final inferido)",
+     "ts": "1:58:20",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3.9, 3.10 e 3.13 (pauta Diniz)",
+   "relator": "Aníbal Diniz",
+   "motivo": "retirada de pauta solicitada pelo relator (legenda não indica o motivo)",
+   "ts": "0:02:15"
+  },
+  {
+   "item": "4.4 e 4.5 (pauta Aquino)",
+   "relator": "Vicente Aquino",
+   "motivo": "retirada de pauta solicitada pelo relator",
+   "ts": "0:02:20"
+  },
+  {
+   "item": "5.1 (pauta Moreira)",
+   "relator": "Moisés Moreira",
+   "motivo": "retirada de pauta solicitada pelo relator",
+   "ts": "0:02:55"
+  },
+  {
+   "item": "4.8 (pauta Aquino) e 5.9 [?] — prorrogação de vista por 120 dias",
+   "relator": "não identificado",
+   "motivo": "prorrogação de prazo de vista solicitada por Aquino (4.8) e por Moreira (5.9, citado também no bloco unânime pela Secretaria)",
+   "ts": "0:02:25"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros de nomes, números e atribuição de falantes; a parte inicial (destaques) mistura falas de cinco conselheiros.",
+  "Presidente Leonardo Euler identificado por mandatos.json e pela fala do relator 'presidente Leonardo'; seus votos são inferidos (confianca media) quando não há fala própria clara.",
+  "O falante Vinícius Caram aparece nos marcadores iniciais, mas não é conselheiro em 2019; ignorado.",
+  "Atribuição de quem falou em 1.2/1.3, 1.4 e 5.7 entre Campelo, Aquino e Moreira é inferida por contexto (confianca baixa/media).",
+  "O processo e as prestadoras de 1.1, 2.19, 2.20 e 2.21 não foram identificados com certeza na legenda; 2.21 pode ser prestadora de STFC.",
+  "Itens do bloco unânime e numeração de 4.x e 5.9 ambíguos na legenda; relator de 3.11 e de 4.3 inferido do contexto.",
+  "Pedido de vista em 4.3 e 5.5 atribuído a Campelo por inferência; vista em 3.11 concedida a Moreira conforme fala do Presidente."
+ ]
+}

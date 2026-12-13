@@ -1,0 +1,538 @@
+{
+ "meta": {
+  "video_id": "ySpaLF4S0eE",
+  "fonte": "legenda automática do YouTube sem marcadores de falante (só um marcador no início); ts = tempo do vídeo, aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "871",
+  "data": "2019-06-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "Leonardo Euler (Presidente)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Aníbal Diniz",
+   "Moisés Moreira",
+   "Vicente Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária de 13/06/2019 (a legenda diz 2009 e 871 por erro de transcrição); encerrada em ~2:37:40.",
+   "Presentes na plateia: ex-presidente Juarez Quadros e Artur Coimbra (MCTIC), não são votantes.",
+   "Próxima reunião anunciada para 11/07/2019."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extra-1",
+   "ts": "0:00:58",
+   "processo": "",
+   "interessado": "Anatel / GSMA",
+   "assunto": "Extrapauta: relato da delegação da Anatel ao congresso GSMA Mobile 360 América Latina, Cidade do México (4 a 6/06/2019), memorando de entendimento com o IFT",
+   "tema": [
+    "institucional",
+    "relações internacionais",
+    "5G"
+   ],
+   "relator": "não identificado",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Conselheiro (não identificado na legenda) relata viagem ao México com superintendente e assessores, reuniões com GSMA, América Móvil e governo mexicano, e assinatura do memorando Anatel-IFT.",
+   "votos": []
+  },
+  {
+   "id": "extra-2",
+   "ts": "0:07:42",
+   "processo": "",
+   "interessado": "Anatel",
+   "assunto": "Extrapauta: agradecimento do conselheiro Vicente Aquino pela Ordem do Mérito Naval (conectividade da Estação Comandante Ferraz, Antártica)",
+   "tema": [
+    "institucional",
+    "conectividade"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Registro de agradecimento à Marinha e à Presidência da República.",
+   "votos": []
+  },
+  {
+   "id": "ata-870",
+   "ts": "0:09:36",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Aprovação da ata da 870ª reunião (23/05/2019)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Presidente pergunta se todos estão de acordo; ata aprovada.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "propõe aprovar a ata",
+     "ts": "0:09:36",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "destaques",
+   "ts": "0:09:45",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Destaques da pauta: retiradas (2.10, 2.13, 2.17, 3.14, 5.6, 5.7, 5.12, 5.19, 5.23), pedidos de prorrogação de vista por 120 dias (itens de Vicente Aquino, 2.16, e de Aníbal Diniz), inversão de pauta do item 5.25",
+   "tema": [
+    "institucional",
+    "pauta"
+   ],
+   "relator": "vários",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Conselheiros destacam itens para retirada de pauta, conversão em diligência (2.14, 2.18), voto-vista (2.15) e prorrogação de prazo de vistas; Aníbal Diniz pede inversão para apresentar o 5.25 (PET), com apoio.",
+   "votos": []
+  },
+  {
+   "id": "bloco",
+   "ts": "0:13:10",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Bloco de itens aprovados por unanimidade sem leitura: pauta de Leonardo Euler 1.1 a 1.3; Vicente Aquino 2.1 a 2.9, 2.11, 2.12, 2.16 (conforme legenda); Moisés Moreira 3.1 a 3.11; Aníbal Diniz 5.1 a 5.5, 5.8, 5.10, 5.11, 5.13 a 5.18, 5.21, 5.22, 5.24 e 5.26",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Secretária anuncia os itens aprovados por unanimidade; o 5.24 foi depois comentado em separado.",
+   "votos": []
+  },
+  {
+   "id": "5.24",
+   "ts": "0:13:52",
+   "processo": "",
+   "interessado": "Superintendência / MCTIC",
+   "assunto": "Consulta pública de reavaliação da regulamentação técnica do serviço de radiodifusão AM, FM e TV (item 27 da agenda regulatória; extensão da faixa de FM 76 a 87,4 MHz; migração AM-FM), consulta de 60 dias e duas audiências públicas (São Paulo e Brasília)",
+   "tema": [
+    "radiodifusão",
+    "regulação normativa",
+    "espectro",
+    "consulta pública",
+    "agenda regulatória"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Relator destaca aprovação por unanimidade da consulta pública; estudos indicam até 79 emissoras de FM por localidade; Comitê de Espectro e Órbita sugeriu incorporar minuta de critérios técnicos.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, aprova consulta pública por 60 dias",
+     "ts": "0:14:00",
+     "justificativa": "agenda regulatória, espectro para FM, migração de emissoras AM",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:16:38",
+     "justificativa": "fala sobre extensão da faixa de FM e migração AM-FM (atribuição inferida)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:19:30",
+     "justificativa": "registra importância da matéria e parabeniza o relator (atribuição inferida)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha (bloco unânime)",
+     "ts": "0:19:24",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.25",
+   "ts": "0:28:17",
+   "processo": "53500.026607/2016",
+   "interessado": "Anatel / MCTIC / BNDES",
+   "assunto": "Plano Estrutural de Redes de Telecomunicações (PERT), após consulta pública 22/2018, e nova versão do anteprojeto de lei de revisão da lei do FUST; encaminhamento ao MCTIC; atualização anual do PERT e sumário executivo",
+   "tema": [
+    "PERT",
+    "banda larga",
+    "FUST",
+    "universalização",
+    "obrigações de fazer / TAC",
+    "regulação normativa",
+    "infraestrutura",
+    "MCTIC"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aprova o PERT considerando contribuições da CP 22/2018 (92), e o anteprojeto do FUST (PERT como orientação, BNDES agente financeiro, conselho gestor, incentivo de até 50%); 7 projetos em 3 eixos (transporte, acesso, redes públicas essenciais).",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, aprova",
+     "ts": "0:28:17",
+     "justificativa": "PERT como instrumento de planejamento; fontes: saldo da adaptação das concessões, TACs, obrigações de fazer, obrigações de leilões e FUST; revisão da lei do FUST complementa o PLC 79",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:38:20",
+     "justificativa": "parabeniza o PERT como diretriz de políticas públicas e deseja uso efetivo do FUST em banda larga",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:40:30",
+     "justificativa": "destaca interlocução ampla; elogia o PERT e cita zero de uso do FUST desde 2001",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "0:55:19",
+     "justificativa": "PERT instrumento para balizar política pública; defende uso do FUST e menciona obrigações de fazer",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.14",
+   "ts": "1:09:38",
+   "processo": "53524.003776/2010",
+   "interessado": "Telemar Norte Leste S/A",
+   "assunto": "Recurso contra despacho decisório 128/2017 (sanção por descumprimento do PGMU); terceiro processo de vista, vista de Vicente Aquino (reunião 865)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "PGMU / universalização",
+    "STFC",
+    "multa"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Vicente Aquino propõe converter em diligência por 60 dias: a infração é de universalização, não de qualidade; SCO deve juntar a metodologia de cálculo e a recorrente ser notificada por possível reformatio in pejus.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede conversão em diligência (60 dias)",
+     "ts": "1:09:38",
+     "justificativa": "área técnica recalculou multa sem juntar a metodologia; possível agravamento exige contraditório",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha a conversão em diligência",
+     "ts": "1:13:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "de acordo com a diligência",
+     "ts": "1:13:58",
+     "justificativa": "presidente registra que o relator também está de acordo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "converte a deliberação em diligência por 60 dias",
+     "ts": "1:13:58",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.15",
+   "ts": "1:14:36",
+   "processo": "53500.040256/2012",
+   "interessado": "TIM Celular S/A",
+   "assunto": "Recurso contra despacho decisório 274/2017 (sanção por não divulgação de planos de serviço no site, Regulamento do STFC); voto-vista de Vicente Aquino (reunião 866)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "metodologia de cálculo de multa",
+    "planos de serviço",
+    "STFC",
+    "direitos dos usuários"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado por maioria (vencido: Vicente Aquino)",
+   "resumo_voto": "Vicente diverge em parte (manter metodologia de usuários da Portaria 791/2014, 70.780 usuários, gravidade grave; multa de R$ 380.158,90). Moisés retifica acompanhando parcialmente (agravamento 4%, 3 planos em 02/05/2012) mas mantém metodologia de obrigações gerais; provimento parcial com multa de R$ 180.433,89.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "diverge em parte, voto-vista",
+     "ts": "1:15:11",
+     "justificativa": "precedente Acórdão 744/2018: metodologia da Portaria 791 por usuários; infração grave",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, provimento parcial (retifica análise)",
+     "ts": "1:27:05",
+     "justificativa": "impossível quantificar usuários afetados; metodologia de obrigações gerais; acata parte do voto-vista (4% de agravamento)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "1:35:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "1:35:46",
+     "justificativa": "com emenda e considerações do voto-vista; promulga provimento parcial",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.18",
+   "ts": "1:36:16",
+   "processo": "53569.002031/2005",
+   "interessado": "Telemar Norte Leste S/A",
+   "assunto": "Pedido de reconsideração contra decisão que manteve sanção (restabelecimento do serviço após pagamento, STFC; cerca de 101 mil usuários, multa próxima de R$ 51 milhões, proposta de redução a cerca de R$ 12 milhões); vista de Vicente Aquino (reunião 865)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "STFC",
+    "multa",
+    "agravamento de pena"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Vicente Aquino propõe diligência por 90 dias: SCO recalcula multa (art. 15, II do regulamento de sanções), recorrente notificada e PFE se manifesta sobre agravamento da pena.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede conversão em diligência (90 dias)",
+     "ts": "1:37:09",
+     "justificativa": "dúvida sobre metodologia pontual ou procedimental e possível agravamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha a diligência",
+     "ts": "1:40:21",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha a diligência",
+     "ts": "1:40:21",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "converte a deliberação em diligência por 90 dias",
+     "ts": "1:40:41",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.12",
+   "ts": "1:41:07",
+   "processo": "53500.002778/2018",
+   "interessado": "Anatel / prestadoras SMP, SMR, SCM",
+   "assunto": "Reavaliação da regulamentação do uso de femtocélulas: revogação da Res. 624/2013, incorporação ao regulamento de radiação restrita (Res. 680/2017), consulta pública de 30 dias",
+   "tema": [
+    "femtocélulas",
+    "regulação normativa",
+    "consulta pública",
+    "análise de impacto regulatório",
+    "SMP",
+    "cobertura",
+    "5G"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Permite contratação onerosa pelo usuário, instalação pelo próprio usuário, modos aberto/fechado em livre negociação e uso para obrigações de cobertura; submete a consulta pública por 30 dias.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova consulta pública",
+     "ts": "1:42:30",
+     "justificativa": "poucas femtocélulas no país (cerca de 1.200) e potencial com 5G",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:48:31",
+     "justificativa": "destaca cinco pontos positivos (atribuição inferida)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "1:51:29",
+     "justificativa": "simplificação regulatória, maior liberdade de comercialização (atribuição inferida)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha, submete à consulta pública",
+     "ts": "1:54:51",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.13",
+   "ts": "1:55:03",
+   "processo": "53500.006200/2017",
+   "interessado": "Anatel / prestadoras",
+   "assunto": "Regulamento de coleta de dados setoriais e revogação de normas de coleta; alteração da política de governança de dados",
+   "tema": [
+    "coleta de dados",
+    "governança de dados",
+    "regulação normativa",
+    "agenda regulatória",
+    "redução de custos regulatórios"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Cria regulamento de coleta de dados com participação social via CP, revoga coletas em duplicidade ou sem uso (SMP, SCM, SLP, STFC) e dá prazo mínimo de 180 dias para novas coletas.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova regulamento",
+     "ts": "1:55:32",
+     "justificativa": "racionalidade e redução de custos para regulados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "2:02:03",
+     "justificativa": "atribuição inferida",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "2:06:30",
+     "justificativa": "atribuição inferida; padronização da governança de dados",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "2:08:18",
+     "justificativa": "cumpre item da agenda regulatória",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.15",
+   "ts": "2:09:58",
+   "processo": "53500.800676/2011",
+   "interessado": "TIM Celular S/A",
+   "assunto": "Recurso contra despacho decisório 471/2018 (sanção por óbice à fiscalização: não envio de contratos de adesão de pré-pagos, investigação do MPF-RJ); voto-vista de Moisés Moreira (reunião 870)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "óbice à fiscalização",
+    "SMP pré-pago",
+    "dados cadastrais"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "provido por maioria (vencido: Vicente Aquino)",
+   "resumo_voto": "Voto-vista de Moisés: Regulamento do SMP não obriga a guarda do contrato de adesão pré-pago (só entrega ao usuário; guarda de dados cadastrais por 5 anos); infração não configurada, provimento e arquivamento. Relator Vicente mantém negar provimento, preocupado com uso de chips pré-pagos em crimes.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "voto-vista: provimento, arquiva sem sanção",
+     "ts": "2:10:24",
+     "justificativa": "não há comando regulamentar de guarda; obrigação onerosa para 140 milhões de acessos pré-pagos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, mantém negar provimento (vencido)",
+     "ts": "2:26:42",
+     "justificativa": "guarda do documento é devida; preocupação com uso de chips pré-pagos por criminalidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o voto-vista",
+     "ts": "2:29:03",
+     "justificativa": "difícil sancionar por contrato sem previsão regulatória (atribuição inferida)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o voto-vista, promulga provimento",
+     "ts": "2:33:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.9",
+   "ts": "2:34:13",
+   "processo": "53569.000283/2008",
+   "interessado": "Telemar Norte Leste S/A",
+   "assunto": "Recurso contra despacho 630/2013 (sanção por descumprimento do Regulamento do STFC, Decreto 6.523/2008, regulamento de numeração e PGMQ; processo com 320 infrações)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "STFC",
+    "multa",
+    "revisão de ofício"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator propõe conhecer, negar provimento e revisar de ofício a multa para R$ 50.595.488,83. Vicente Aquino pediu vista.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, nega provimento e revisa multa de ofício",
+     "ts": "2:34:13",
+     "justificativa": "gabinete analisou 55 quadros e 320 infrações; análise distribuída aos gabinetes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "2:37:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "concede vista",
+     "ts": "2:37:35",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "2.10",
+  "2.13",
+  "2.17",
+  "3.14",
+  "5.6",
+  "5.7",
+  "5.12",
+  "5.19",
+  "5.23"
+ ],
+ "limites_da_analise": [
+  "Legenda sem separação de falantes: a atribuição de falas e votos a Moisés Moreira, Vicente Aquino e Aníbal Diniz nos itens 5.24, 3.12, 3.13, 3.15 e 2.18 é inferida do contexto (confiança baixa ou media).",
+  "Presidente da sessão não nomeado na legenda: inferido como Leonardo Euler (Diretor-Presidente de 05/11/2018 a 04/11/2021, mandatos.json); votos dele com confiança media.",
+  "Número do relator de alguns itens do bloco (5.24) inferido pela pauta de Aníbal Diniz; relator do extrapauta do México não identificado.",
+  "Números de processo e valores transcritos da legenda automática e podem estar errados (5.25, 2.14, 2.15, 2.18, 3.12, 3.13, 3.15, 5.9).",
+  "Itens do bloco listados conforme leitura da secretária; item 2.16 aparece como bloco e também como pedido de prorrogação de vista na legenda (ambíguo).",
+  "Aníbal Diniz teria declarado voto de acompanhamento de 2.14/2.18 de forma indireta (via presidente)."
+ ]
+}

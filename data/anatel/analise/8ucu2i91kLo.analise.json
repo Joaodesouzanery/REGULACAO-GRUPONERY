@@ -1,0 +1,295 @@
+{
+ "meta": {
+  "video_id": "8ucu2i91kLo",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "885",
+  "data": "2020-05-28",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Leonardo Euler (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Baigorri"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão virtual; encerrada com pauta seguinte marcada para 18/06/2020.",
+   "Inversão de pauta para item 38 com sustentação oral de Caio Mário (Telefônica); áudio ruim, retomada ao final.",
+   "Itens 1 a 50 em bloco aprovados por unanimidade (anunciados pela secretária Letícia Seabra); retirados os itens 19 e 51."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta",
+   "ts": "0:00:31",
+   "processo": "",
+   "interessado": "Anatel / Ministério da Defesa",
+   "assunto": "Acordo de cooperação técnica Anatel e Ministério da Defesa (monitoramento do espectro em organizações militares, apoio logístico à fiscalização na Amazônia, treinamentos)",
+   "tema": [
+    "institucional",
+    "fiscalização e sanções",
+    "espectro"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Presidente informa a celebração do acordo na terça anterior; também aprovada a ata da 884ª reunião (14/05/2020) sem divergência.",
+   "votos": []
+  },
+  {
+   "id": "bloco",
+   "ts": "0:04:39",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens aprovados por unanimidade sem destaque: pauta do presidente (vista nº 1), pauta Vicente Aquino (1 a 12), Emmanoel Campelo (13 a 18 e 20 a 26), Moisés Moreira (27 a 37 e 39 a 41), Baigorri (43 a 50) e vista nº 4",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada (bloco anunciado como aprovado por unanimidade pela secretária)",
+   "resumo_voto": "Itens de bloco aprovados sem leitura; prorrogação de vista por 120 dias (pauta do presidente) e 30 dias (pauta Baigorri) solicitadas previamente.",
+   "votos": []
+  },
+  {
+   "id": "19",
+   "ts": "0:03:20",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Item 19 da pauta de Emmanoel Campelo, destacado para retirada de pauta",
+   "tema": [
+    "retirado de pauta"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Retirada solicitada pelo próprio conselheiro Campelo.",
+   "votos": []
+  },
+  {
+   "id": "51",
+   "ts": "0:03:20",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Item 51, destacado por Baigorri para retirada de pauta",
+   "tema": [
+    "retirado de pauta"
+   ],
+   "relator": "",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Retirada solicitada por Baigorri; relator não identificado na legenda.",
+   "votos": []
+  },
+  {
+   "id": "38",
+   "ts": "0:06:04",
+   "processo": "53500.046819/2019",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Consulta sobre a interpretação do art. 33, §5º do RASA (Res. 589/2012: fator de redução de 25% por renúncia a recurso) e metodologia de valoração das obrigações de fazer; com sustentação oral de Caio Mário da Silva Pereira Neto",
+   "tema": [
+    "fiscalização e sanções",
+    "obrigação de fazer",
+    "RASA",
+    "sustentação oral",
+    "regulação normativa"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Fator de redução de 25% não se aplica à sanção de obrigação de fazer (só multa com renúncia a recurso); metodologia de valoração (CAPEX, VPL, CAPEX+OPEX) é discricionária e fundamentada; SCO notifica a consulente. Sustentação interrompida por áudio ruim e retomada ao final da sessão; Procurador-Geral reiterou o parecer da PFE.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, propõe não aplicação do fator de 25% à obrigação de fazer",
+     "ts": "1:33:50",
+     "justificativa": "segue pareceres da PFE; criar o fator para obrigação de fazer seria um terceiro regime jurídico; metodologia de valoração é ato discricionário",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:51:15",
+     "justificativa": "confessa simpatia pelos argumentos da sustentação oral e deixa aberta a rediscussão em casos futuros",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "1:54:58",
+     "justificativa": "concorda na substância; apenas questiona o caminho procedimental (súmula) e a consulta ao Conselho",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "1:55:51",
+     "justificativa": "alinha-se ao parecer da PFE; lembra que a revisão do RASA em curso poderá tratar do desconto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "1:57:30",
+     "justificativa": "alinha-se ao parecer da procuradoria; elogia a sustentação; proclama a decisão. Presidente inferido por mandatos.json",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista-2",
+   "ts": "0:17:35",
+   "processo": "53500.003443/2009 (legenda: 535003443/29)",
+   "interessado": "Claro S.A.; Star One/Spamar Satélites",
+   "assunto": "Valoração do preço público pela recomposição dos prazos de vigência dos direitos de exploração de satélite brasileiro (vista de Campelo na 882ª reunião); questão de ordem de Campelo para anular o acórdão 607/2019 por ofensa ao art. 207 da LGT",
+   "tema": [
+    "satélite",
+    "preço público",
+    "outorga",
+    "espectro",
+    "questão de ordem"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por maioria (vencido: Emmanoel Campelo, apenas na questão de ordem)",
+   "resumo_voto": "Questão de ordem rejeitada (Campelo vencido). Valores fixados conforme voto-vista de Campelo pela Res. 68/1998: R$ 1.110.286,67 (Claro) e R$ 1.530.511,98 (Spamar, legenda), atualizados pela Selic na emissão do boleto; relator Aquino ajustou seu voto.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: propõe questão de ordem de anulação (vencido) e novo cálculo do preço público",
+     "ts": "0:18:41",
+     "justificativa": "art. 207 da LGT impediria a extensão; dever de buscar a nulidade; aplicar fórmula da Res. 68/1998 é mais coerente com o acórdão 607/2019",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, rejeita a questão de ordem e acolhe o novo cálculo de Campelo",
+     "ts": "0:26:49",
+     "justificativa": "matéria já enfrentada; anular geraria insegurança jurídica e risco de perda da posição orbital",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o voto-vista no mérito; contra a questão de ordem",
+     "ts": "0:38:37",
+     "justificativa": "estabilidade regulatória e continuidade dos serviços de satélite (STFC, controle de tráfego aéreo, bancos, TV)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o vistante no mérito; contra a questão de ordem",
+     "ts": "0:44:24",
+     "justificativa": "questão já superada e decidida pelo Conselho",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o voto-vista no mérito; rejeita a questão de ordem",
+     "ts": "0:46:30",
+     "justificativa": "valor mais justo e coerente com as condições originais da outorga; questão de ordem atípica, sem previsão regimental. Presidente inferido por mandatos.json",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "42",
+   "ts": "0:52:58",
+   "processo": "53500.019650/2017 (legenda: 535201965/27)",
+   "interessado": "Frigemar Sistemas para Climatização e Aquecimento de Água Ltda.",
+   "assunto": "Recurso contra despacho decisório 247/2019 da Superintendência de Fiscalização (multa por uso não autorizado de radiofrequência: reforçador de sinal SMP clandestino)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "reforçador de sinal SMP",
+    "multa"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "pedido de vista (Baigorri)",
+   "resumo_voto": "Relator propõe manter a infração, negar a nulidade por falta de oitiva, reduzir a multa ao mínimo do RASA (R$ 440, precedente acórdão 384/2019) e determinar apresentação do andamento do plano de ação sobre reforçadores (Portaria 785/2017) e panorama da fiscalização em 60 dias.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, propõe multa de R$ 440 e determinações",
+     "ts": "0:53:30",
+     "justificativa": "uso de reforçador de sinal só é dispensado de licença se instalado pela prestadora; metodologia da multa produz valor desproporcional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista",
+     "ts": "1:09:00",
+     "justificativa": "destacou o item justamente para pedir vista; concedida pelo presidente",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "vista-3",
+   "ts": "1:09:28",
+   "processo": "53500.054797/2018 (legenda: 5350054797/2018)",
+   "interessado": "Anatel",
+   "assunto": "Proposta de regulamento sobre uso de espectro ocioso (white spaces) nas faixas de VHF e UHF; submissão a consulta pública (vista de Moreira na 880ª reunião)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "espectro",
+    "white spaces",
+    "radiodifusão"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Submetida a consulta pública por 60 dias a minuta que regula faixas de 54-72, 174-216, 470-608 e 614-698 MHz por dispositivos de espectro ocioso, atribuindo-as a STFC, SCM e SLP em caráter secundário, sem exclusividade, com as sugestões de Moreira incorporadas ao voto do relator.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "voto-vista: sem divergência, propõe acréscimos de segurança jurídica",
+     "ts": "1:09:44",
+     "justificativa": "prioridade da radiodifusão, uso atual e futuro, interrupção do white space se entrar nova emissora, regras de outorga e bloqueio por interferência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, incorpora as sugestões do vistante",
+     "ts": "1:21:30",
+     "justificativa": "contribuições de Moreira aderentes; ainda pré-consulta pública",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator com os ajustes do vistante",
+     "ts": "1:22:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator sem comentário",
+     "ts": "1:23:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator com os acréscimos do vistante",
+     "ts": "1:23:22",
+     "justificativa": "Presidente inferido por mandatos.json",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "19",
+   "motivo": "retirada de pauta a pedido de Emmanoel Campelo"
+  },
+  {
+   "id": "51",
+   "motivo": "retirada de pauta a pedido de Baigorri"
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente Leonardo Euler não é nomeado na legenda como votante: voto atribuído por mandatos.json (Presidente de 05/11/2018 a 04/11/2021), confiança media.",
+  "Números de processo corrigidos de legenda ruidosa (ex.: 53500.046819/2019, 53500.003443/2009, 53500.019650/2017, 53500.054797/2018 são estimativas); valores em reais podem ter erro de legenda.",
+  "Baigorri é citado como Carlos Baigorri/Baigorre na legenda; itens de bloco não têm votos individuais nem assuntos identificados.",
+  "Relator do item 51 e processo dos itens 19 e 51 não identificados.",
+  "Minutos de votos de seguidores (Euler, Aquino, Baigorri nos itens 2 e 3) são aproximados."
+ ]
+}

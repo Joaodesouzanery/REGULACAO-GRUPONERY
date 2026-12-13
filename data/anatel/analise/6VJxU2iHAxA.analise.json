@@ -1,0 +1,317 @@
+{
+ "meta": {
+  "video_id": "6VJxU2iHAxA",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "887ª Ordinária e 9ª Extraordinária",
+  "data": "2020-07-02",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Leonardo Euler (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Aníbal Diniz",
+   "Moisés Moreira",
+   "Vicente Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Duas reuniões no mesmo vídeo: ordinária (abertura 0:01) e extraordinária (a partir de 1:47) com um item (TAC Algar).",
+   "Todos os itens destacados terminaram em pedido de vista ou diligência, exceto o item 15."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco",
+   "ts": "0:05:25",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens de bloco aprovados por unanimidade sem leitura: 4, 7, 8, 9, 10, 11, 14, 16 a 22, 24, 26 a 28 e 29 a 34; pedidos de vista (prorrogação de diligência por 45 dias e de prazo de vista por 120 dias) nos itens 1 e 2 e retirada dos itens 1, 2, 3 e 5 a pedido do conselheiro Vicente Aquino",
+   "tema": [
+    "institucional",
+    "bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada (bloco, aprovado por unanimidade segundo a secretária)",
+   "resumo_voto": "Secretária lê destaques e itens aprovados por unanimidade em bloco; sem votos individuais.",
+   "votos": []
+  },
+  {
+   "id": "15",
+   "ts": "0:07:23",
+   "processo": "53500.002054/2007",
+   "interessado": "Geodetics Communications do Brasil S.A. (grafada Geodex/Jodex na legenda)",
+   "assunto": "Recurso de ofício contra despacho 1591/2014 da Superintendência de Administração e Finanças (procedência parcial de lançamento de FUST do exercício 2002); sustentação oral de Rodrigo Prado Gonçalves; alegou decadência de março, junho e julho de 2002 e pediu suspensão pela ação judicial",
+   "tema": [
+    "recursos administrativos",
+    "FUST / crédito tributário",
+    "sustentação oral",
+    "decadência"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "provido/negado (sem divergência): não conhecido o recurso de ofício, pois a exoneração é inferior ao limite de alçada de R$ 500 mil (Portaria 614/2018)",
+   "resumo_voto": "Relator propõe não conhecer do recurso de ofício: exoneração abaixo do limite de alçada (R$ 500 mil, Portaria 614/2018), conforme pareceres da Procuradoria. Pronunciamento corrigido ao final da sessão para «não conhece do recurso de ofício».",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, não conhece do recurso de ofício",
+     "ts": "0:21:00",
+     "justificativa": "exoneração inferior ao limite de alçada vigente; orientação da Procuradoria (pareceres 1571 e 595/2017)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "0:24:58",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:25:25",
+     "justificativa": "não houve decadência além das reconhecidas; receitas de interconexão corretamente agregadas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "0:26:15",
+     "justificativa": "filia-se à proposição do relator; proclamou não conhecimento",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:26:44",
+   "processo": "53500.0357200884/2013 (numeração incerta na legenda)",
+   "interessado": "Telemar Norte Leste S.A.",
+   "assunto": "Recurso contra despacho decisório 34/2018 da Superintendência de Controle de Obrigações (sanção por descumprimento do PGMU do STFC); processo impedido de vista, pautado na reunião 870 e vista de Campelo em 877",
+   "tema": [
+    "fiscalização e sanções",
+    "PGMU / STFC",
+    "recursos administrativos"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "convertido em diligência (60 dias) para a SCO verificar reincidência específica e adequar a sanção",
+   "resumo_voto": "Propõe, com base no art. 19 do Regimento Interno, converter o julgamento em diligência de 60 dias para verificar reincidência no art. 11 do PGMU e adequar a sanção.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, propõe converter em diligência",
+     "ts": "0:27:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "de acordo com a diligência",
+     "ts": "0:28:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:28:32",
+   "processo": "53500.026094/2012",
+   "interessado": "Tech Cable do Brasil Sistemas de Telecomunicações Ltda. (e RCA / grupo RK)",
+   "assunto": "Extinção por decurso de prazo da outorga de TV a cabo em Petrópolis (RJ), com pedido de suspensão de prazo em razão da pandemia da COVID-19",
+   "tema": [
+    "outorga",
+    "TV a cabo",
+    "extinção de outorga",
+    "COVID-19",
+    "proteção ao usuário"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator concede prazo adicional de seis meses após o fim do estado de calamidade (não 12 meses como pedido pelas empresas) para entrada em vigor das extinções (atos 9846 e 9847/2018 e Petrópolis), com comunicação aos usuários em dois momentos e rescisão sem multa; considera usuários do grupo de risco e cerca de 500 empregos.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, concede prazo adicional de seis meses após o fim da calamidade",
+     "ts": "0:41:30",
+     "justificativa": "evitar migração forçada de mais de 30 mil assinantes em pandemia; efeitos práticos (LINDB art. 20); empregos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "0:42:40",
+     "justificativa": "pedido de vista dos autos, concedido pela presidência",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "0:43:36",
+   "processo": "53500.044911/2018",
+   "interessado": "Anatel (revisão da regulamentação da faixa de 1427 a 1518 MHz, banda L)",
+   "assunto": "Aprovação final de resolução que revisa as condições de uso da faixa de 1,5 GHz (banda L) para permitir uso pelo SMP",
+   "tema": [
+    "regulação normativa",
+    "espectro / radiofrequência",
+    "banda L",
+    "SMP / 5G"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator propõe aprovar a resolução: destinação multisserviço (SMP, SCM, STFC, SLP) em caráter primário, últimos 30 MHz prioritários ao SLP, serviço móvel aeronáutico primário até 2023 e depois secundário, arranjos sem limite geográfico, coordenação prévia, proteção a sistemas satelitais; 155 contribuições na consulta pública.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova a resolução",
+     "ts": "0:43:40",
+     "justificativa": "uniformizar a destinação multisserviços e dar flexibilidade, com proteção a satélites",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "0:53:06",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "0:53:49",
+   "processo": "53500.002180/2019",
+   "interessado": "Anatel (guilhotina regulatória)",
+   "assunto": "Proposta de revogação de normativos (guilhotina regulatória) e submissão a consulta pública por 60 dias; revogações de 43 resoluções e dispositivos (ex.: lista telefônica impressa, caixa postal, publicação de planos em jornal)",
+   "tema": [
+    "regulação normativa",
+    "simplificação regulatória",
+    "consulta pública",
+    "revogação de normas"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (conselheiro identificado como Vicente Aquino)",
+   "resumo_voto": "Relator propõe consulta pública de 60 dias da resolução que revoga e altera normas, após vídeo institucional; 727 resoluções analisadas, 347 vigentes.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, propõe consulta pública",
+     "ts": "0:54:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:03:15",
+     "justificativa": "pedido de vista sem detalhes",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "ts": "1:03:32",
+   "processo": "53500.002342006 (numeração incerta)",
+   "interessado": "Superchip Telecomunicações Ltda.",
+   "assunto": "Anulação de ato administrativo e extinção por cassação de outorgas do Serviço Móvel Especializado (SMS), em São Paulo, Porto Alegre, Salvador e Belém, por falta de regularidade fiscal",
+   "tema": [
+    "outorga",
+    "cassação",
+    "regularidade fiscal",
+    "SME"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator propõe cassar a outorga por perda de condição indispensável (irregularidade fiscal), ratificar anulação do ato 424/2008, tornar sem efeito decisão da reunião 690/2013, e determinar comunicação aos usuários em 15 dias e cálculo de valores devidos.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, propõe cassação",
+     "ts": "1:03:40",
+     "justificativa": "não comprovação de regularidade fiscal; LGT art. 139",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:14:58",
+     "justificativa": "matéria com estreita ligação com o item 6, que relatou",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "ts": "1:15:22",
+   "processo": "53500.0379/2016 (numeração incerta)",
+   "interessado": "Transit do Brasil S.A.",
+   "assunto": "Recurso contra caducidade aplicada por não recolhimento da TFF de 2014 (Lei do Fistel)",
+   "tema": [
+    "fiscalização e sanções",
+    "TFF / FISTEL",
+    "caducidade",
+    "recursos administrativos"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator propõe conhecer e negar provimento, mantendo a caducidade: débito segue em aberto com parcelas vencidas; só quitação total antes do trânsito em julgado permitiria sanção menos gravosa.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, nega provimento",
+     "ts": "1:15:40",
+     "justificativa": "débito em aberto; parecer da Procuradoria contra retratação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:22:59",
+     "justificativa": "considera matéria idêntica à anterior",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "Ext-1",
+   "ts": "1:48:39",
+   "processo": "53500.019042/2015",
+   "interessado": "Algar Telecom S.A.",
+   "assunto": "Proposta de celebração de Termo de Ajustamento de Conduta (direitos e garantias dos usuários e fiscalização, compromissos adicionais); 9ª reunião extraordinária; manifestação oral de Renato Paschoareli (Algar)",
+   "tema": [
+    "TAC",
+    "fiscalização e sanções",
+    "direitos dos usuários",
+    "compromissos adicionais"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator propõe aprovar a minuta do TAC com ajustes (valor de referência reduzido a cerca de R$ 45 milhões após exclusão do tema interrupções, compromissos adicionais de cerca de R$ 36 milhões em 4G), revogar a alínea d do Acórdão 401/2019 (pagamento de cerca de R$ 1,2 milhão) e determinar à SCO providências para assinatura.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova a minuta do TAC",
+     "ts": "2:07:42",
+     "justificativa": "TCU não viu óbice (Acórdão 618/2020); benefícios a usuários e investimentos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "2:10:10",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "Itens 1, 2, 3 e 5 retirados de pauta a pedido do conselheiro Vicente Aquino (itens 1 e 2: prorrogação de diligência de 45 dias e de prazo de vista de 120 dias, segundo a secretária; legenda confusa)."
+ ],
+ "limites_da_analise": [
+  "Presidente da sessão: Leonardo Euler é nomeado na legenda como autor da pauta e conduz a sessão; votos do presidente com confianca media.",
+  "Legenda automática erra nomes e números de processo (Geodetics/Jodex, Telemar, Superchip, Transit); numerações marcadas como incertas.",
+  "Item 15: um terceiro conselheiro (não identificado) também acompanhou o relator ('de igual modo'); não registrado como voto. Baigorri não identificado falando; o campo de falantes da legenda é inferido e não confiável.",
+  "Minuto de pedidos de vista e de votos de seguidores é aproximado.",
+  "Pedido de vista do item 13 atribuído a Vicente Aquino com confiança baixa (legenda diz 'conselheiro e sente aqui').",
+  "Pedido de vista do item 23 atribuído a Aquino pela referência ao item 6 que relatou."
+ ]
+}

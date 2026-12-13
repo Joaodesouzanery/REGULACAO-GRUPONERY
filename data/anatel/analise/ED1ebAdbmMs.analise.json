@@ -1,0 +1,407 @@
+{
+ "meta": {
+  "video_id": "ED1ebAdbmMs",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "890",
+  "data": "2020-09-17",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Leonardo Euler (Presidente)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Vicente Aquino",
+   "Raphael Garcia"
+  ],
+  "ausentes": [
+   "Moisés Moreira"
+  ],
+  "observacoes": [
+   "Reunião ordinária; início da sessão ~0:04; encerrada com próxima reunião marcada para 08/10/2020.",
+   "Homenagem ao Ouvidor Tiago Botelho, em sua última reunião ordinária do mandato.",
+   "Item 15 destacado por Campelo para retirada de pauta (processo não identificado)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "0.1",
+   "ts": "0:14:49",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Aprovação das atas da 889ª reunião ordinária (27/08/2020) e da 10ª reunião extraordinária (09/09/2020)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Presidente propõe aprovação; sem objeção registrada.",
+   "votos": []
+  },
+  {
+   "id": "0.2",
+   "ts": "0:15:26",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens aprovados em bloco por unanimidade (sem leitura): itens 3-A, 14 e 16 a 21 (pauta do Cons. Vicente Aquino), 22 a 29 (Cons. Campelo), 30 a 35, 37 e 38 (Cons. Garcia)",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Bloco anunciado pela secretária; matérias aprovadas por unanimidade disponíveis no site após a reunião. Detalhes dos itens não constam da legenda.",
+   "votos": []
+  },
+  {
+   "id": "1",
+   "ts": "0:19:36",
+   "processo": "53500.063983/2017",
+   "interessado": "Central TVA (televisão por assinatura em radiodifusão limitada)",
+   "assunto": "Recurso contra decisão da SOR (ato 6743/2018) que fixou o preço público pela prorrogação do direito de uso de radiofrequência associada à autorização do serviço especial de televisão por assinatura (Belo Horizonte/MG); voto-vista do Presidente",
+   "tema": [
+    "preço público de radiofrequência",
+    "recurso administrativo",
+    "prorrogação de outorga",
+    "TV por assinatura"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "provido/negado (sem divergência): conhecido e negado provimento ao recurso",
+   "resumo_voto": "Relator propôs negar provimento. Euler, que pedira vista na RC 880, examinou as premissas do preço público (metodologia de fluxo de caixa descontado, acórdão de 2014, reunião 750) e acompanhou o relator por colegialidade e segurança jurídica.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, nega provimento",
+     "ts": "0:19:36",
+     "justificativa": "relator (voto lido antes, não consta da legenda desta sessão)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "0:24:09",
+     "justificativa": "aprovada metodologia por unanimidade em 2014; debate exaurido; colegialidade e segurança jurídica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "0:24:26",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:24:35",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:25:07",
+   "processo": "53500.000089/2011",
+   "interessado": "Claro S.A. (sucessora da Americel)",
+   "assunto": "Recurso contra despacho 49/2018 da SCO (multa por descumprimento do PGMQ-SMP); voto-vista do Presidente: multa reduzida a cerca de R$ 31,8 milhões e convertida em obrigação de fazer (cobertura 4G, N e NE)",
+   "tema": [
+    "fiscalização e sanções",
+    "multa",
+    "conversão em obrigação de fazer",
+    "SMP",
+    "qualidade (PGMQ)",
+    "recurso administrativo"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "provido/negado (sem divergência): negado provimento, multa reformada de ofício e convertida em obrigação de fazer",
+   "resumo_voto": "Relator Diniz propunha negar provimento e confirmar despacho 14/2019. Euler, em vista, acompanhou o relator, mas redimensionou a multa usando a ROL da sucedida Americel (cerca de R$ 31,8 milhões) e propôs conversão em obrigação de fazer (art. 68 Lei 9.784 e arts. 15-16 do RASA) em localidades sem 4G, priorizando Norte e Nordeste.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: nega provimento, reforma de ofício e converte em obrigação de fazer",
+     "ts": "0:25:37",
+     "justificativa": "necessidade de redimensionar a multa pela receita da sucedida; sanção de obrigação de fazer traz benefícios concretos aos usuários",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:33:17",
+     "justificativa": "obrigação de fazer melhora o serviço; cita seu voto no caso TIM (item 10) com backhaul de fibra",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:34:00",
+     "justificativa": "obrigação de fazer já maturada na agência, leva infraestrutura a localidades sem interesse das empresas",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha (comentário favorável à substituição de multas por obrigações de fazer)",
+     "ts": "0:35:04",
+     "justificativa": "caminho certo; setor e usuários ganham",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:37:58",
+   "processo": "53500.017495/2019",
+   "interessado": "",
+   "assunto": "Avaliação sobre o uso atual e futuro das subfaixas A e B (806-902 MHz) pelo SMP: segunda prorrogação das outorgas até 29/11/2028 em caráter primário",
+   "tema": [
+    "radiofrequência",
+    "prorrogação de outorga",
+    "SMP",
+    "espectro 800 MHz",
+    "preço público"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Leonardo Euler)",
+   "resumo_voto": "Relator expôs o histórico das subfaixas, a possibilidade jurídica da 2ª prorrogação após Decreto 10.402/2020, e propôs prorrogar até 29/11/2028 em caráter primário (ajuste do prazo da área técnica), estudo de preço público e de compromissos de investimento pela SPR/SPC, e ampliar o estudo da faixa de 806-902 MHz na agenda regulatória.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, propõe deferir prorrogação até 29/11/2028 em caráter primário",
+     "ts": "0:37:58",
+     "justificativa": "uso intensivo das subfaixas em todo o país; descontinuidade causaria dano a milhões de usuários; evitar fragmentação e preservar mudança de destinação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede vista",
+     "ts": "0:53:06",
+     "justificativa": "dúvidas sobre condições de prorrogação; trará voto em breve",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:56:04",
+   "processo": "53516.002645/2013",
+   "interessado": "Telefônica Brasil S.A. (sucessora da GVT)",
+   "assunto": "Recurso contra despacho 212/2018 da SCO (multa por descumprimento do RSTFC, arts. 19 e 104 §2º); voto-vista de Campelo e novo pedido de vista",
+   "tema": [
+    "fiscalização e sanções",
+    "multa",
+    "STFC",
+    "recurso administrativo",
+    "reformatio in pejus"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "pedido de vista (não identificado)",
+   "resumo_voto": "Campelo (vista da RC 882) filiou-se por colegialidade à ROL da sucedida, mas divergiu do relator: infração do art. 19 do RSTFC é sistêmica e grave (identificação precária na habilitação, fraudes), com reformatio in pejus amparada na Súmula 22 e parecer da PFE; propôs dar parcial provimento e fixar a multa em cerca de R$ 6,12 milhões. Em seguida houve novo pedido de vista.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: diverge do relator na classificação; dá parcial provimento com multa de R$ 6.121.140,87",
+     "ts": "1:10:14",
+     "justificativa": "infração sistêmica, instalação sem verificação de documento original, 74 antecedentes e 2 reincidências específicas; reformatio in pejus possível (Súmula 22)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "pede vista",
+     "ts": "1:10:30",
+     "justificativa": "Pedido de vista breve após o voto-vista de Campelo; autor não identificado na legenda (provável Garcia ou Aquino)",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:11:17",
+   "processo": "53500.002418/2016",
+   "interessado": "Claro S.A.",
+   "assunto": "Pedido de reconsideração do acórdão de fev/2019 e atos 820-822/2019: prazo da prorrogação do direito de uso de radiofrequências associadas ao STFC (banda 2 GHz) em caráter primário (5 anos x 20 anos); votos-vista de Euler e Campelo",
+   "tema": [
+    "radiofrequência",
+    "prorrogação de outorga",
+    "STFC",
+    "pedido de reconsideração",
+    "banda S / destinação"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "provido/negado (sem divergência): negado provimento ao pedido de reconsideração, nos termos do voto do Presidente com acréscimos de fundamentação de Campelo",
+   "resumo_voto": "Relator Moreira propunha 20 anos de prorrogação; Euler (voto 103/2019) negou provimento, mantendo cinco anos em caráter primário. Campelo, após diligências à SPR e SCP, acompanhou Euler com fundamentação adicional: ônus por radiofrequência, Resolução 733/2020 (destinação múltipla da banda S), inexistência de direito subjetivo à prorrogação e queda do STFC (37,9 mi em 2007; 44,4 mi em 2014; 31,5 mi em jun/2020). Campelo registrou ter sido vencido antes por defender não prorrogar.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: acompanha o voto 103/2019 da Presidência com acréscimos de fundamentação",
+     "ts": "1:46:50",
+     "justificativa": "destinação da faixa mudou (Res. 733/2020), prorrogação não é direito subjetivo, declínio do STFC",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "mantém voto 103/2019 (nega provimento); adota fundamentos de Campelo",
+     "ts": "1:47:00",
+     "justificativa": "voto já consignado nos autos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha (o voto-vista)",
+     "ts": "1:47:27",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o voto do Presidente com os acréscimos de Campelo",
+     "ts": "1:48:00",
+     "justificativa": "tempo longo da matéria no colegiado; argumentos da Presidência e de Campelo",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:48:42",
+   "processo": "53500.025122/2014",
+   "interessado": "Claro S.A. e Telefônica Brasil S.A.",
+   "assunto": "Pedido de reconsideração do acórdão 292/2019 (uso de solução satelital no cumprimento de compromissos de abrangência rural do edital 004/2012): pedido de prorrogação de 30 dias do prazo do relator (art. 127 §3º RI)",
+   "tema": [
+    "compromissos de abrangência",
+    "edital 4/2012",
+    "solução satelital",
+    "faixa 450 MHz",
+    "pedido de reconsideração",
+    "regimento interno"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "sobrestado/adiado: prorrogação de 30 dias do prazo do relator deferida",
+   "resumo_voto": "Aquino pediu mais 30 dias (matéria complexa, diligências, 1.709 dias de tramitação, renúncia da faixa de 450 MHz e liminares judiciais) e comprometeu-se a trazer a matéria em outubro. Euler deferiu excepcionalmente, com ressalvas sobre a duração da relatoria; Campelo e Garcia concordaram.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, pede prorrogação de 30 dias",
+     "ts": "1:50:50",
+     "justificativa": "complexidade, diligências pendentes da área técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "defere a prorrogação por 30 dias, com ressalvas",
+     "ts": "1:52:07",
+     "justificativa": "urgência da definição e interesse público na expansão rural, mas aceita de modo derradeiro e excepcional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "de acordo",
+     "ts": "1:56:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "de acordo",
+     "ts": "1:56:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:57:12",
+   "processo": "53500.024725/2019",
+   "interessado": "",
+   "assunto": "Proposta de edital de licitação para conferir direito de exploração de satélites brasileiros (banda C, posições 84, 70, 65 e 61 graus Oeste); proposta de arquivamento do relator",
+   "tema": [
+    "satélites",
+    "direito de exploração de satélite",
+    "licitação",
+    "agenda regulatória"
+   ],
+   "relator": "Raphael Garcia",
+   "resultado": "pedido de vista (Leonardo Euler)",
+   "resumo_voto": "Relator propôs arquivar a proposta de edital: acórdão 607/2019 estendeu os termos até 31/12/2025, a Lei 13.879/2019 flexibilizou o modelo de outorga e a regulamentação (item 37 da agenda) será revista antes de nova solução.",
+   "votos": [
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "relator, propõe arquivamento",
+     "ts": "1:57:12",
+     "justificativa": "necessidade de revisar a regulamentação (Res. 220/2000 e 267/2001) e menor urgência após prorrogação dos termos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede vista",
+     "ts": "2:05:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "antecipa voto: acompanha o relator",
+     "ts": "2:05:19",
+     "justificativa": "Conselheiro antecipou voto pela ordem; nome não claro na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "39",
+   "ts": "2:05:40",
+   "processo": "53500.036208/2018",
+   "interessado": "",
+   "assunto": "Reavaliação da regulamentação dos conselhos de usuários de serviços de telecomunicações (item 10 da agenda regulatória 2019/2020); aprovação do novo regulamento",
+   "tema": [
+    "conselhos de usuários",
+    "regulação normativa",
+    "participação social",
+    "AIR / ARR"
+   ],
+   "relator": "Raphael Garcia",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Novo regulamento com 18 membros por conselho, representatividade nacional, exceção para prestadores de pequeno porte, manual operacional em 120 dias, vigência para mandatos a partir de 2023, revogação do regulamento da Res. 623/2013 e análise de viabilidade de ARR pela SPR.",
+   "votos": [
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "relator, aprova o regulamento",
+     "ts": "2:05:40",
+     "justificativa": "atualização ao perfil do usuário digital, nacionalização e redução de membros",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "2:15:30",
+     "justificativa": "conselhos de usuários são espaços de participação social e prevenção de litígios",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente",
+     "ts": "2:20:43",
+     "justificativa": "a nacionalização evita fragmentação excessiva dos conselhos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "aprova (proclamação)",
+     "ts": "2:21:51",
+     "justificativa": "elogia análise e apresentação",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "15",
+   "motivo": "destacado pelo Presidente para retirada de pauta; processo não identificado na legenda",
+   "ts": "0:15:44"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; números de processo, valores e nomes podem estar incorretos.",
+  "Presidente não nomeado na legenda: atribuído a Leonardo Euler (Presidente do Conselho Diretor 05/11/2018-04/11/2021 segundo mandatos.json); inferência, confiança média.",
+  "Itens 3-A, 14, 16-21, 22-29, 30-35, 37 e 38 aprovados em bloco sem leitura; sem votos individuais.",
+  "Votos de seguidores (principalmente Aquino, Campelo, Garcia) têm ts aproximado; atribuição entre eles nos itens 1, 2 e 4 inferida pela ordem de fala.",
+  "Presença de Aníbal Diniz e Juarez Quadros não confirmada: citados apenas como relatores/votantes anteriores; Moisés Moreira registrado como ausente (relator dos itens 4 e 5).",
+  "Autoria do pedido de vista do item 4 e do voto antecipado no item 7 não identificada.",
+  "Item 3 (subfaixas A e B): voto do relator Aquino é a leitura de sua análise, sem votos dos demais; vista de Euler."
+ ]
+}

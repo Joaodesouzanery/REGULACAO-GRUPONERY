@@ -1,0 +1,398 @@
+{
+ "meta": {
+  "video_id": "KwqOoM05PJk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de bloco e de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "889",
+  "data": "2020-08-27",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Leonardo Euler (Presidente do Conselho Diretor)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Raphael Garcia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Encerrada ≈ 2h09 de vídeo; próxima reunião ordinária marcada para 17/09/2020.",
+   "Ata da reunião 888 (06/08/2020) aprovada.",
+   "Item 1 (pauta Vicente Aquino) e item 51 (pauta Raphael Garcia) retirados de pauta; PV 2 retirado.",
+   "Inversão de pauta para sustentações orais (itens 16, 35 e 50)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "PV-1",
+   "ts": "0:08:45",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Pedidos de vista em curso: prorrogação do prazo do PV 1 por 90 dias (solicitada pelo Presidente); PV 2 retirado de pauta (Vicente Aquino); PV 3 a 6 prorrogação por 120 dias (Emmanoel Campelo)",
+   "tema": [
+    "regulação normativa",
+    "pedido de vista",
+    "institucional"
+   ],
+   "relator": "Emmanoel Campelo (PV 3 a 6)",
+   "resultado": "aprovado por maioria (vencido: Moisés Moreira) no PV 3 a 6; PV 1 aprovado sem divergência registrada (unanimidade proclamada pela secretaria)",
+   "resumo_voto": "Campelo informa que prorroga por 120 dias por simetria, mas pretende trazer o caso Claro antes; Moreira propõe 30 dias por coerência com sua posição em reuniões anteriores; Aquino defende que o relator tem a direção do processo e acompanha Campelo.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede prorrogação de 90 dias (PV 1)",
+     "ts": "0:02:50",
+     "confianca": "media",
+     "justificativa": "prorrogação do prazo de vista do PV 1 por 90 dias"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "prorrogação de 120 dias (PV 3 a 6)",
+     "ts": "0:03:30",
+     "confianca": "media",
+     "justificativa": "pretende trazer o caso antes; 120 dias por simetria com prorrogações anteriores"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "diverge: prazo de 30 dias (PV 3 a 6)",
+     "ts": "0:04:30",
+     "confianca": "media",
+     "justificativa": "coerência com sua posição em reuniões anteriores, que defende prorrogações menores"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha Campelo (120 dias); retira PV 2",
+     "ts": "0:06:00",
+     "confianca": "media",
+     "justificativa": "o relator é o juiz do processo e tem liberdade para decidir quando trazer a matéria, observado o prazo regimental"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha a maioria",
+     "ts": "0:08:45",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "bloco",
+   "ts": "0:08:05",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens aprovados por unanimidade sem leitura (bloco): itens 15 (pauta Aquino), 17-A e 33 (Campelo), 34 e 36 a 43 (Moreira), 44, 45, 47, 48, 49, 52, 53 e 54 (Garcia), conforme a secretaria",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (secretaria proclama unanimidade)",
+   "resumo_voto": "Itens anunciados pela secretaria como aprovados por unanimidade; sem leitura nem debate; conteúdo dos processos não aparece na legenda.",
+   "votos": []
+  },
+  {
+   "id": "2",
+   "ts": "0:09:33",
+   "processo": "",
+   "interessado": "Radioamadores (certificado de operador de estação de radioamador)",
+   "assunto": "Suspensão cautelar da expressão «é expedido a título oneroso» do art. 30 do Regulamento do Serviço de Radioamador (fim da cobrança pela emissão do certificado de operador)",
+   "tema": [
+    "regulação normativa",
+    "radioamador",
+    "cautelar",
+    "simplificação regulatória",
+    "fistel / preços de serviços administrativos"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada (relator declara aprovação por unanimidade)",
+   "resumo_voto": "Custo administrativo da cobrança superava a arrecadação; revogado o art. 25 do regulamento do Fistel e a cobrança de serviços administrativos; presentes periculum in mora e fumus boni iuris; cautelar até adequação do regulamento do radioamador; precedente: suspensão cautelar do art. 13 do PGMQ-TVA (Acórdão 507/2018).",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova suspensão cautelar",
+     "ts": "0:09:33",
+     "confianca": "alta",
+     "justificativa": "o serviço é voluntário e sem fins lucrativos, de relevância em emergências (Petrópolis 2011, dengue no Paraná); a cobrança é desnecessária e deixaria radioamadores sujeitos a punição"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "0:08:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "0:08:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:08:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:08:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3, 4 e 5",
+   "ts": "0:12:00",
+   "processo": "",
+   "interessado": "TIM (item 3), Claro (item 4), Telefônica (item 5)",
+   "assunto": "Conversão de multas em obrigação de fazer: instalação e manutenção por 3 anos de backhaul de fibra óptica em município sem infraestrutura (TIM: SP; Claro: MG; Telefônica: um dentre 41 municípios elegíveis em AL, BA, CE, ES, MA, MG, PB, PE, SP, SE)",
+   "tema": [
+    "fiscalização e sanções",
+    "conversão de multa em obrigação de fazer",
+    "backhaul de fibra óptica",
+    "expansão de cobertura"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada (relator declara aprovação por unanimidade)",
+   "resumo_voto": "Art. 68 da lei de processo administrativo e regulamento de sanções; descumprimento da obrigação converte em multa atualizada; benefícios sociais maiores que a mera multa e alinhados ao plano estratégico 2015/2024. Valores de multa na legenda incertos.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova conversão em obrigação de fazer",
+     "ts": "0:12:00",
+     "confianca": "alta",
+     "justificativa": "obrigação de fazer traz externalidades positivas maiores que a multa; espera que se torne jurisprudência pacífica"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "0:08:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "0:08:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:08:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:08:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "26",
+   "ts": "0:21:17",
+   "processo": "",
+   "interessado": "Prestadora não nomeada na legenda (edital de licitação 4/2012, 4G; Belo Horizonte e Rio de Janeiro)",
+   "assunto": "Descumprimento de compromisso de abrangência (item 7.1.1.2b do edital 4/2012): multa de R$ 4,24 milhões substituída por obrigação de fazer (4G em localidades prioritárias sem cobertura 2G/3G/4G nos estados do RJ e MG, manutenção por ao menos 3 anos)",
+   "tema": [
+    "fiscalização e sanções",
+    "conversão de multa em obrigação de fazer",
+    "licitação 4G",
+    "compromissos de abrangência"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada (aprovado em bloco como unânime; valor da multa incerto)",
+   "resumo_voto": "Priorizaram-se localidades sem nenhuma cobertura da operadora; benefício maior que a multa e coerente com as políticas públicas do setor.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova conversão em obrigação de fazer",
+     "ts": "0:21:17",
+     "confianca": "media",
+     "justificativa": "implantação de 4G em localidades sem cobertura traz mais benefícios à sociedade que a multa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "0:08:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:08:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:08:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:08:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "0:28:08",
+   "processo": "53500.004041/2019-82",
+   "interessado": "Via Sat Brasil Participações Ltda. (satélite estrangeiro ViaSat-3, 70° W, banda Ka); contraparte: Claro S.A. (Star One C2/C4)",
+   "assunto": "Pedido de conferência de direito de exploração de satélite estrangeiro (ViaSat-3, rede holandesa PS-70W) na posição 70° W; sustentação oral da Via Sat (Dra. Beatriz Faustino França Moura)",
+   "tema": [
+    "satélite",
+    "direito de exploração de satélite estrangeiro",
+    "coordenação internacional UIT",
+    "outorga",
+    "sustentação oral"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Moisés Moreira)",
+   "resumo_voto": "Relator vota por conhecer a petição extemporânea (Súmula 21/2017) e indeferir o pedido: não houve prévia coordenação técnica reconhecida (art. 12, II, do regulamento do direito de exploração de satélite); a prioridade da notificação na UIT não obriga a administração a conferir o direito; vinculação ao edital 2/2011 e segurança jurídica a favor da Claro; nada impede novo pedido.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, indefere o pedido",
+     "ts": "1:10:30",
+     "confianca": "alta",
+     "justificativa": "coordenação não obtida por falta de informações da Via Sat; edital 2/2011 e direito adquirido da Claro; art. 4º da lei de liberdade econômica não afrontado"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede vista",
+     "ts": "1:19:33",
+     "confianca": "alta",
+     "justificativa": "relevância dos argumentos da sustentação oral"
+    }
+   ]
+  },
+  {
+   "id": "35",
+   "ts": "1:20:10",
+   "processo": "53500.016007.9/2014",
+   "interessado": "Sascar Tecnologia e Segurança Automotiva S.A.",
+   "assunto": "Recurso administrativo contra multa de cerca de R$ 2,53 milhões por operar estações sem licenciamento no serviço limitado especializado por satélite (majoração de ofício pela fiscalização); sustentação oral (Dr. Daniel Tinoco): enquadramento como prestadora de porte micro",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "serviço limitado especializado",
+    "dosimetria (RASA)",
+    "sustentação oral"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "sobrestado/adiado para a próxima reunião (pedido do relator, art. 26-A, §4º, do regimento)",
+   "resumo_voto": "Relator pede adiamento por causa da relevância dos argumentos da sustentação (receita de SVA e classificação de porte); Presidente sem objeção.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, pede adiamento da deliberação",
+     "ts": "1:36:00",
+     "confianca": "alta",
+     "justificativa": "relevância dos argumentos apresentados pelo procurador"
+    }
+   ]
+  },
+  {
+   "id": "50",
+   "ts": "1:37:17",
+   "processo": "53500.045917/2018",
+   "interessado": "Telefônica Brasil S.A. (concessões de STFC local e LDN)",
+   "assunto": "Recurso e petição complementar contra despacho que negou o restabelecimento da sustentabilidade das concessões de STFC; sustentação oral (Dr. José Augusto Lessa Pereira)",
+   "tema": [
+    "telefonia fixa (STFC)",
+    "concessão",
+    "sustentabilidade da concessão",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "Raphael Garcia",
+   "resultado": "pedido de vista (Moisés Moreira)",
+   "resumo_voto": "Relator propõe conhecer, negar provimento e receber a petição complementar (art. 5º, XXXIV, CF): estudos de sustentabilidade não geram direito subjetivo à alteração do contrato (voto 85/2015, Acórdão 215/2015; informes 99/2019 e 35/2020; parecer PFE 79/2020).",
+   "votos": [
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "relator, nega provimento ao recurso",
+     "ts": "1:56:00",
+     "confianca": "alta",
+     "justificativa": "sustentabilidade serve ao acompanhamento e não ampara pleito de alteração contratual; sem direito subjetivo"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede vista",
+     "ts": "1:57:46",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "46",
+   "ts": "1:57:58",
+   "processo": "53500.022042/2016",
+   "interessado": "Claro S.A. (ex-Star One; Star One C2/C4, 70° W); Via Sat Brasil Participações (terceira interessada)",
+   "assunto": "Prorrogação até 31/08/2021 do prazo de entrada em operação do segmento espacial em banda Ka (direito de exploração de satélite brasileiro, ato 1073/2012, termo 156/2012); petição da Via Sat para ingressar como interessada",
+   "tema": [
+    "satélite",
+    "prorrogação de prazo",
+    "caso fortuito e força maior (covid-19)",
+    "direito de exploração de satélite brasileiro",
+    "intervenção de terceiros"
+   ],
+   "relator": "Raphael Garcia",
+   "resultado": "pedido de vista (Moisés Moreira)",
+   "resumo_voto": "Relator propõe deferir a prorrogação (força maior pela pandemia, parecer PFE 227/2020; sem impacto na coordenação internacional), com nova garantia, receber a petição da Via Sat com base no art. 5º, XXXIV, CF, mas indeferir o pedido por falta de interesse jurídico (não cabe assistência nem amicus curiae).",
+   "votos": [
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "relator, defere prorrogação e indefere o pedido da Via Sat",
+     "ts": "2:03:00",
+     "confianca": "alta",
+     "justificativa": "força maior da pandemia caracterizada; Via Sat tem interesse econômico, não jurídico"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede vista (relacionada ao item 16)",
+     "ts": "2:08:28",
+     "confianca": "alta",
+     "justificativa": "o caso se relaciona ao item 16, em que também pediu vista"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "antecipa voto: acompanha o relator",
+     "ts": "2:08:42",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "1",
+   "assunto": "Item 1 da pauta de Vicente Aquino, retirado de pauta",
+   "ts": "0:02:47"
+  },
+  {
+   "id": "51",
+   "assunto": "Item 51 da pauta de Raphael Garcia, retirado de pauta",
+   "ts": "0:03:00"
+  },
+  {
+   "id": "PV-2",
+   "assunto": "Pedido de vista nº 2, retirado de pauta por Vicente Aquino",
+   "ts": "0:02:50"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; números, valores de multa e nomes de empresas incertos (ex.: Sascar processo 53500.016007.9/2014 e item 26 sem nome da prestadora).",
+  "Presidente da sessão não nomeado na legenda: inferido como Leonardo Euler (Presidente de 05/11/2018 a 04/11/2021, data/anatel/mandatos.json); votos dele em confiança media.",
+  "Edson Holanda aparece nos falantes inferidos mas não é citado; considerado ausente da sessão (cinco conselheiros).",
+  "Itens 2, 3-5 e 26 aprovados por unanimidade (anúncio da secretaria); votos dos demais conselheiros inferidos, ts 0:08:05.",
+  "Item 46: o autor da frase «acompanho o relator» é inferido como Vicente Aquino (baixa confiança).",
+  "Atribuição de falas a Campelo, Aquino e Moreira nas comunicações de pauta positiva é inferida; ts de itens 3-5, 26, 35 e PVs aproximados; sem o resultado de PV 1 e 3-6 além do anúncio da secretaria.",
+  "Itens em bloco listados só pelo anúncio da secretaria; sem conteúdo."
+ ]
+}

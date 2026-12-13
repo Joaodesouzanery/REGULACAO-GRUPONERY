@@ -1,0 +1,244 @@
+{
+ "meta": {
+  "video_id": "sh51-kZh4I0",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "10 (extraordinária)",
+  "data": "2020-09-09",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Leonardo Euler (Presidente do Conselho Diretor)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Vicente Aquino",
+   "Moisés Moreira",
+   "Raphael Garcia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião extraordinária por urgência (art. 24 do Regimento Interno), a pedido do gabinete de Campelo; pauta com voto-vista de Campelo sobre ofertas de conteúdo audiovisual via internet (SVA vs. SeAC) e três itens conexos.",
+   "Próxima reunião ordinária anunciada para 17/09/2020."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:01:33",
+   "processo": "53500.022476/2019 (numeração parcial pela legenda)",
+   "interessado": "Claro S.A.; Fox Latin American Channels Brasil; Top Sports Ventures (Esporte Interativo); terceiros interessados",
+   "assunto": "Tomada de subsídios sobre ofertas de conteúdo audiovisual programado via internet por subscrição (SVA) e enquadramento como SeAC ou SVA; voto-vista de Emmanoel Campelo",
+   "tema": [
+    "serviço de valor adicionado (SVA)",
+    "serviço de acesso condicionado (SeAC / Lei 12.485)",
+    "regulação normativa",
+    "agenda regulatória (item 51, 2019/2020)",
+    "Ancine",
+    "vídeo sob demanda / streaming",
+    "Claro, Fox, Esporte Interativo"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por maioria (vencido: Vicente Aquino; Moisés Moreira sem posição clara na legenda): reconhecido que as ofertas não se enquadram como SeAC, nos termos do voto-vista de Emmanoel Campelo",
+   "resumo_voto": "Relator (Aquino) havia proposto na reunião 888 tratar as ofertas como SVA, mas criar a denominação TV Live (televisão linear por assinatura na internet), suspender cautelarmente dispositivos regulatórios do SeAC, estender a análise de mercado relevante e determinar tratativas com a Ancine, além de avaliar súmula. Campelo (vista, 14 dias) concordou com SVA mas divergiu dos acessórios: linearidade não é fator preponderante, sem nova nomenclatura; sem alteração legal ou suspensão de dispositivos; iniciativa 51 da agenda regulatória basta; monitoramento do mercado é atribuição da Ancine; sem súmula por ora. Garcia e Euler acompanharam Campelo. Proclamado: não enquadra como SeAC, nos termos do voto Campelo.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: diverge parcialmente do relator; SVA sem nova nomenclatura e sem determinações adicionais",
+     "ts": "0:06:51",
+     "justificativa": "necessidade de rede de telecomunicações contratada à parte exclui o SeAC; linearidade não é determinante; sem suspensão de dispositivos nem súmula; Ancine já monitora o mercado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, mantém a proposta (SVA, TV Live e determinações)",
+     "ts": "0:33:30",
+     "justificativa": "separa a análise técnica (TV Live não tem ingerência sobre a rede) da consequencialista (liberdade econômica); manteve todos os termos propostos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o voto-vista de Campelo",
+     "ts": "0:26:57",
+     "justificativa": "o cerne é a necessidade de contratar SCM/SMP; sem suspensão de dispositivos (analogia com aplicativos de voz); agenda regulatória já cobre; Ancine monitora; súmula teria efeito vinculante",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o voto-vista de Campelo",
+     "ts": "0:54:50",
+     "justificativa": "ofertas não se enquadram como SeAC; sem necessidade de novos termos; ressalva crítica à Lei do SeAC e ao controle cruzado, já defendida em outros votos; ressaltou independência do corpo técnico e a rapidez do pedido de vista",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "mantém o voto (a legenda sugere que acompanha o relator Aquino; ambíguo)",
+     "ts": "0:55:06",
+     "justificativa": "elogiou a objetividade do voto de Campelo e de Aquino; comentou o direito de vista",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "1:04:03",
+   "processo": "53500.022573/2019",
+   "interessado": "Fox Latin American Channels; Motion Picture Association América Latina; TAP Brasil; Abratel; Abert",
+   "assunto": "Recursos contra despacho decisório SCP 128/2019 (medida cautelar sobre oferta de canais programados via internet)",
+   "tema": [
+    "serviço de valor adicionado (SVA)",
+    "serviço de acesso condicionado (SeAC)",
+    "recursos administrativos",
+    "consequência lógica do item 1"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada: conhece e nega provimento aos recursos administrativos, revoga de ofício o despacho e arquiva",
+   "resumo_voto": "Relator: análise 167/2020; Campelo acompanha com ressalvas de fundamentação (sem a nomenclatura TV Live e sem consequencialismo). Itens 2 a 4 apreciados em conjunto como consequência lógica do item 1. Campelo ressalvou que TV Live sugeriria falsamente SeAC, que não cabe análise consequencialista e que a decisão decorre da norma.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, propõe a decisão",
+     "ts": "1:04:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator com ressalvas de fundamentação",
+     "ts": "1:05:47",
+     "justificativa": "contra a denominação TV Live e contra a análise consequencialista; decisão assentada no texto da norma",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:10:00",
+     "justificativa": "a legenda indica dúvida entre acompanhar Campelo ou o relator",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator, com as ressalvas de Campelo",
+     "ts": "1:10:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator, com as ressalvas de fundamentação de Campelo",
+     "ts": "1:10:33",
+     "justificativa": "consequência lógica do item 1",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:04:43",
+   "processo": "53500.050727/2018 (legenda: 05 07 27 9 2018)",
+   "interessado": "Top Sports Ventures Ltda. e Claro S.A.",
+   "assunto": "Avaliação das ofertas de conteúdo audiovisual programado via internet por subscrição SVA (Top Sports / Esporte Interativo)",
+   "tema": [
+    "serviço de valor adicionado (SVA)",
+    "serviço de acesso condicionado (SeAC)",
+    "regulação normativa",
+    "consequência lógica do item 1"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada: indefere os pedidos de Claro e arquiva os autos",
+   "resumo_voto": "Análise 166/2020 (legenda diz 2021); ressalvas de fundamentação de Campelo. Itens 2 a 4 apreciados em conjunto como consequência lógica do item 1. Campelo ressalvou que TV Live sugeriria falsamente SeAC, que não cabe análise consequencialista e que a decisão decorre da norma.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, propõe a decisão",
+     "ts": "1:04:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator com ressalvas de fundamentação",
+     "ts": "1:05:47",
+     "justificativa": "contra a denominação TV Live e contra a análise consequencialista; decisão assentada no texto da norma",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:10:00",
+     "justificativa": "a legenda indica dúvida entre acompanhar Campelo ou o relator",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator, com as ressalvas de Campelo",
+     "ts": "1:10:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator, com as ressalvas de fundamentação de Campelo",
+     "ts": "1:10:33",
+     "justificativa": "consequência lógica do item 1",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:04:43",
+   "processo": "53500.056473/2018 (legenda: 0564 73/2018)",
+   "interessado": "Fox Latin American Channels Brasil Ltda. e Claro S.A.",
+   "assunto": "Avaliação das ofertas de conteúdo audiovisual programado via internet por subscrição SVA (Fox)",
+   "tema": [
+    "serviço de valor adicionado (SVA)",
+    "serviço de acesso condicionado (SeAC)",
+    "regulação normativa",
+    "consequência lógica do item 1"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada: indefere os pedidos de Claro e arquiva os autos",
+   "resumo_voto": "Análise 63/2020; ressalvas de fundamentação de Campelo. Itens 2 a 4 apreciados em conjunto como consequência lógica do item 1. Campelo ressalvou que TV Live sugeriria falsamente SeAC, que não cabe análise consequencialista e que a decisão decorre da norma.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, propõe a decisão",
+     "ts": "1:04:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator com ressalvas de fundamentação",
+     "ts": "1:05:47",
+     "justificativa": "contra a denominação TV Live e contra a análise consequencialista; decisão assentada no texto da norma",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:10:00",
+     "justificativa": "a legenda indica dúvida entre acompanhar Campelo ou o relator",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator, com as ressalvas de Campelo",
+     "ts": "1:10:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator, com as ressalvas de fundamentação de Campelo",
+     "ts": "1:10:33",
+     "justificativa": "consequência lógica do item 1",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; só há um marcador de falantes, e os ts foram obtidos pelo JSON da transcrição (aproximados para quem só acompanha).",
+  "Presidente não nomeado na legenda: atribuído a Leonardo Euler (Presidente de 05/11/2018 a 04/11/2021 em mandatos.json), confiança media.",
+  "Voto de Moisés Moreira no item 1 ambíguo na legenda; resultado como maioria (Campelo, Garcia, Euler) é inferência do texto da proclamação.",
+  "Numeração de processos e análises (167/2020, 166/2021 na legenda) incertas.",
+  "Votos de Aquino nos itens 2 a 4 apenas inferidos como relator; ts aproximados."
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "meta": {"video_id": "1Po1DrfIJHI", "fonte": "legenda automática do YouTube; falantes inferidos (rótulo inicial {Juarez Quadros} provavelmente errado); ts = tempo do vídeo", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "7ª Reunião Extraordinária", "data": "2020-01-22", "formato": "presencial",
+    "presidente_da_sessao": "Leonardo Euler",
+    "diretores_presentes": ["Leonardo Euler", "Emmanoel Campelo", "Vicente Aquino", "Moisés Moreira"],
+    "ausentes": [],
+    "observacoes": ["Sessão extraordinária curta (≈ 23 min) com um único processo: adaptação das concessões de telefonia fixa (STFC) para autorização, após a Lei 13.879/2019 (PLC 79/2016).", "Encerrada com concessão de vista ao conselheiro Vicente Aquino; próxima reunião ordinária em 06/02/2020."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:00",
+      "processo": "não identificado na legenda", "interessado": "concessionárias de STFC (telefonia fixa)",
+      "assunto": "Minuta de decreto do novo PGO (Plano Geral de Outorgas) a encaminhar ao MCTIC; consulta pública de 45 dias sobre o regulamento de adaptação das concessões de STFC para autorização (com termo de autorização único e metodologia de cálculo do saldo de adaptação); audiência pública em Brasília e eventos em Manaus e Fortaleza",
+      "tema": ["adaptação de concessão STFC para autorização", "PGO", "consulta pública", "bens reversíveis", "regulação normativa (regulamento)", "telecom_outorga"],
+      "relator": "Emmanoel Campelo",
+      "resultado": "pedido de vista (Vicente Aquino)",
+      "resumo_voto": "Relator propõe aprovar a minuta do PGO, submeter a consulta pública (45 dias) o regulamento de adaptação com termo de autorização único e metodologia de saldo, e realizar audiência pública em Brasília e eventos de diálogo em Manaus e Fortaleza (retificação em plenário: sem São Paulo). Vicente Aquino pediu vista; os demais manifestaram urgência. Sessão encerrada com vista concedida.",
+      "votos": [
+        {"diretor": "Emmanoel Campelo", "voto": "relator, aprova a minuta e a consulta pública", "ts": "0:00:00", "justificativa": "celeridade: o saldo de adaptação diminui com o tempo restante da concessão; adaptação libera foco em banda larga e beneficia o consumidor", "confianca": "media"},
+        {"diretor": "Vicente Aquino", "voto": "pede vista", "ts": "0:16:35", "justificativa": "pediu vista; concorda com a urgência e diz que trará a matéria na reunião de 6 de fevereiro", "confianca": "media"},
+        {"diretor": "Moisés Moreira", "voto": "acompanha o relator (surpreso com a vista)", "ts": "0:18:22", "justificativa": "divergências foram alinhadas nos gabinetes; mantém a posição ao lado do relator", "confianca": "baixa"},
+        {"diretor": "Leonardo Euler", "voto": "sem voto de mérito (pedido de vista)", "ts": "0:20:50", "justificativa": "destaca a importância do marco legal (PLC 79), agradece à área técnica e espera decidir na reunião ordinária de 6/2; encerra a sessão concedendo a vista", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática sem marcação de falantes confiável: o rótulo {Juarez Quadros} na abertura parece errado; a leitura do voto é do relator, referido na fala como «conselheiro Manoel» (Emmanoel Campelo).",
+    "Presidente da sessão inferido (Leonardo Euler, presidente de 05/11/2018 a 04/11/2021 em mandatos.json); atribuição com confiança média.",
+    "Dois falantes (≈ 0:19:42 e a fala sobre a eletros/Fortaleza ≈ 0:15:40) não foram identificados com segurança; a identificação de Moisés Moreira e do presidente é inferida.",
+    "Número do processo não aparece na legenda; número da reunião (7ª extraordinária) vem do título.",
+    "Nenhum voto final foi tomado: o item ficou com vista."
+  ]
+}

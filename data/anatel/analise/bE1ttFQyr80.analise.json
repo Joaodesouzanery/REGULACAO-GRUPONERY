@@ -1,0 +1,122 @@
+{
+ "meta": {
+  "video_id": "bE1ttFQyr80",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "863",
+  "data": "2018-11-29",
+  "formato": "ordinária, presencial",
+  "presidente_da_sessao": "Leonardo Euler (Presidente, inferido por mandatos.json)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Otavio Rodrigues",
+   "Aníbal Diniz"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aprovada a ata da 862ª reunião (14/11/2018).",
+   "Retirados de pauta os itens 1.1 e 1.2 (Presidente), 2.2 e 2.3 (Otavio Rodrigues).",
+   "Itens aprovados por unanimidade sem leitura: Otavio Rodrigues 2.1 e 2.4 a 2.9; Campelo 3.1 a 3.18; Aníbal Diniz 4.1 a 4.11.",
+   "Único item deliberado em plenário: 2.10, voto-vista, pedido de reconsideração da Brasil Telecom (sanção STFC). Próxima reunião em 12/12/2018."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco",
+   "ts": "0:02:20",
+   "processo": "",
+   "interessado": "vários",
+   "assunto": "Itens aprovados por unanimidade sem leitura: 2.1, 2.4 a 2.9 (Otavio Rodrigues); 3.1 a 3.18 (Campelo); 4.1 a 4.11 (Aníbal Diniz)",
+   "tema": [
+    "bloco",
+    "institucional"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (unânime, pela leitura da secretária)",
+   "resumo_voto": "Secretária informa a aprovação por unanimidade dos itens de bloco; matérias disponíveis no site da Anatel após a reunião.",
+   "votos": []
+  },
+  {
+   "id": "2.10",
+   "ts": "0:02:53",
+   "processo": "53516.001337/2005-11",
+   "interessado": "Brasil Telecom S/A",
+   "assunto": "Pedido de reconsideração contra decisão do Conselho Diretor que manteve sanção por descumprimento de direitos dos usuários no Regulamento do STFC (arts. 67 §4º, 70 e 51 do RSTFC 1998); voto-vista; multa de R$ 85,4 milhões reduzida a cerca de R$ 34,65 milhões",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "recursos administrativos",
+    "STFC",
+    "direitos dos usuários",
+    "metodologia de cálculo de sanção"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado por maioria (vencidos: Leonardo Euler quanto à metodologia do art. 67 §4º; Aníbal Diniz quanto à descaracterização da infração do art. 70): reconhecido e parcialmente provido o pedido de reconsideração",
+   "resumo_voto": "Retornou de vistas de Euler, Campelo e Otavio Rodrigues. Otavio leu seu voto-vista: afastar 13.500 e uma infrações ao art. 67 §4º, afastar agravante de 5% por antecedentes, manter art. 70 e art. 51 com natureza sistêmica, reduzir a multa. Votação por quesitos: art. 67 §4º, metodologia pontual da época (maioria; Euler preferia a Portaria 791/2014); limitação ao teto da metodologia sistêmica (maioria, linha de Campelo); art. 70, descaracterização do relator vencida por 3 a 1 e metodologia pontual com teto sistêmico.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator; pedido de vista anterior; vencido na descaracterização do art. 70; acompanha limitação ao teto sistêmico",
+     "ts": "0:11:10",
+     "justificativa": "Pela descaracterização da infração do art. 70 (rescisão após 30 dias de bloqueio), vencido por 3 a 1; no art. 67 votou pela metodologia pontual da época e manteve o voto quanto ao teto da sistêmica.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista (vista anterior); metodologia pontual da época com teto da sistêmica",
+     "ts": "0:11:40",
+     "justificativa": "Tese vencedora segundo o Presidente: metodologia pontual da época limitada ao valor da sistêmica; sem fundamentação nova na sessão.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "voto-vista: parcialmente provido; acompanha o teto da sistêmica",
+     "ts": "0:04:10",
+     "justificativa": "Leu ementa e dispositivo: afastar 13.500 e uma infrações ao art. 67 §4º e a agravante de 5%; manter art. 70 e art. 51; reduzir a multa para cerca de R$ 34,65 milhões; acompanha relator e Campelo na limitação ao teto.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "diverge (metodologia da Portaria 791/2014); vencido nesse quesito; acompanha o resultado final",
+     "ts": "0:10:50",
+     "justificativa": "Entendeu mais adequada a metodologia da Portaria 791/2014 para o art. 67 §4º e votou por manter a infração do art. 70; conduziu a votação por quesitos conforme o art. 6º do regimento (maioria absoluta).",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "1.1",
+   "ts": "0:01:10",
+   "motivo": "retirada de pauta a pedido do Presidente"
+  },
+  {
+   "id": "1.2",
+   "ts": "0:01:10",
+   "motivo": "retirada de pauta a pedido do Presidente"
+  },
+  {
+   "id": "2.2",
+   "ts": "0:01:13",
+   "motivo": "destaque de Otavio Rodrigues para retirada de pauta"
+  },
+  {
+   "id": "2.3",
+   "ts": "0:01:13",
+   "motivo": "destaque de Otavio Rodrigues para retirada de pauta"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes trocados (Euler aparece como Leonardo Muller/Heuler/Morais; Campelo como Manoel/Emanuel; Diniz como Aníbal/Nível/Nominando).",
+  "Presidente da sessão inferido por mandatos.json: Leonardo Euler (Presidente desde 05/11/2018); confiança media.",
+  "Presença dos quatro conselheiros inferida; só o ponto de abertura os cita juntos.",
+  "Atribuição do resultado por quesitos e dos votos individuais é reconstruída da fala do Presidente; minutos de votos aproximados, confiança media.",
+  "Número do processo (53516.001337/2005-11) reconstruído de legenda truncada; verificar.",
+  "A leitura do voto-vista foi atribuída a Otavio Rodrigues pelo contexto (pauta dele); trecho com ruído.",
+  "Valores: de R$ 85.465.500 para cerca de R$ 34,65 milhões, ruído na legenda.",
+  "A divisão exata do quórum no quesito do art. 70 (3 a 1 pela descaracterização) é da fala do Presidente; difícil de conciliar com os votos de cada um."
+ ]
+}

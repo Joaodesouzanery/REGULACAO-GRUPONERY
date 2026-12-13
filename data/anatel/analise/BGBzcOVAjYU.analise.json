@@ -1,0 +1,36 @@
+{
+  "meta": {"video_id": "BGBzcOVAjYU", "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "6ª Reunião Extraordinária", "data": "2019-08-22", "formato": "presencial",
+    "presidente_da_sessao": "Leonardo Euler (Presidente do Conselho Diretor)",
+    "diretores_presentes": ["Leonardo Euler", "Juarez Quadros", "Aníbal Diniz", "Moisés Moreira", "Vicente Aquino"],
+    "ausentes": [],
+    "observacoes": ["Sessão extraordinária convocada a pedido do relator Vicente Aquino, com subscrição de Aníbal Diniz (art. 24, par. 2º do Regimento Interno), para um único processo: operação Warner Media (AT&T) e Sky.", "Houve sustentação oral da Sky Serviços de Banda Larga (15 min); ABERT e NeoTV são terceiras interessadas.", "Moisés Moreira pediu vista; presidente concedeu. Próxima reunião ordinária anunciada para 5 de setembro."]
+  },
+  "itens": [
+    {
+      "id": "extrapauta-1", "ts": "0:03:03",
+      "processo": "53500.079841/2017 (número lido da legenda; incerto)", "interessado": "Sky Serviços de Banda Larga; NeoTV; ABERT; AT&T / Warner Media",
+      "assunto": "Análise regulatória da operação de aquisição do grupo Warner Media (Time Warner) pela AT&T, controladora das prestadoras do grupo Sky no Brasil, quanto ao controle vedado do art. 5º da Lei 12.485/2011 (Lei do SeAC), em atendimento ao Acórdão 188/2017; recursos administrativos da Sky contra a admissão de ABERT e NeoTV como terceiras interessadas",
+      "tema": ["fusões e aquisições / operação societária", "Lei do SeAC (art. 5º, controle vedado)", "TV por assinatura", "competição / poder de mercado", "recursos administrativos", "sustentação oral", "pedido de vista"],
+      "relator": "Vicente Aquino", "resultado": "pedido de vista (Moisés Moreira)",
+      "resumo_voto": "Relator vota por declarar a regularidade plena da operação por não haver contrariedade aos arts. 5º e 9º da Lei 12.485/2011 (contrariando o entendimento da área técnica e da Procuradoria); conhecer e negar provimento aos recursos da Sky contra o ingresso de ABERT e NeoTV; declarar cumprido o item b do despacho ordinatório de 1/6/2017; determinar à SCP e à SPR reavaliar o mercado relevante de distribuição de pacotes de conteúdo audiovisual e incluir estudo na agenda regulatória 2019-2020, em atuação conjunta com a Ancine, para mitigar risco de poder de mercado.",
+      "votos": [
+        {"diretor": "Vicente Aquino", "voto": "relator, voto pela regularidade plena da operação; nega provimento aos recursos da Sky", "ts": "3:17:59", "justificativa": "o art. 5º da Lei do SeAC encerra comando de exceção/proibição e não admite interpretação ampliativa; não vê vedação à operação; propõe remédios regulatórios com a Ancine e estudo de mercado para mitigar risco de abuso de poder de mercado", "tom": "didático e longo, aberto ao debate", "confianca": "alta"},
+        {"diretor": "Aníbal Diniz", "voto": "acompanha o relator integralmente (a atribuição da fala ao diretor é inferida)", "ts": "3:24:41", "justificativa": "destaca remédios do CADE (separação estrutural Sky/programadoras, tratamento isonômico, consultor independente) e pede que conste em ata; diz que a decisão fortalece a competição", "confianca": "baixa"},
+        {"diretor": "Moisés Moreira", "voto": "pede vista", "ts": "3:33:56", "justificativa": "o voto é extenso e não conseguiria apreciar de forma açodada, pois na manhã houve reunião com 62 itens", "confianca": "media"},
+        {"diretor": "Leonardo Euler", "voto": "favorável ao voto do relator, consignado antecipadamente; concede vista", "ts": "3:34:10", "justificativa": "declara que, havendo pedido de vista, fica consignado seu voto favorável ao relator, e lembra que ele e o relator podem mudar de posição após o voto de Moisés Moreira", "confianca": "media"},
+        {"diretor": "Juarez Quadros", "voto": "não identificado", "ts": "3:36:00", "justificativa": "manifestação não localizada na legenda", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeado na legenda; atribuído a Leonardo Euler (Presidente do Conselho Diretor de 05/11/2018 a 04/11/2021, conforme mandatos.json), confiança média.",
+    "O cabeçalho de falantes inferidos lista Vinícius Caram, que não consta como presente em 2019-08-22; ignorado.",
+    "A legenda não separa os falantes: a fala dos remédios do CADE foi atribuída a Aníbal Diniz por inferência (baixa); Juarez Quadros não aparece com manifestação identificável.",
+    "O voto consignado antes da vista foi atribuído ao presidente pela sequência da fala (seguida de «vistas concedidas»); incerto.",
+    "Número do processo e valores lidos da legenda automática; podem estar incorretos.",
+    "Resultado: sessão encerrada com vista ao conselheiro Moisés Moreira; deliberação final não ocorreu nesta reunião."
+  ]
+}

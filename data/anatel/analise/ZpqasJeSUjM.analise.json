@@ -1,0 +1,137 @@
+{
+ "meta": {
+  "video_id": "ZpqasJeSUjM",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "876",
+  "data": "2019-09-19",
+  "formato": "presencial (transmitida pela internet)",
+  "presidente_da_sessao": "Leonardo Euler (Diretor-Presidente, inferido por mandatos.json)",
+  "diretores_presentes": [
+   "Aníbal Diniz",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Leonardo Euler"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião sumária: ata da 875ª aprovada; itens sem destaque aprovados em bloco; único item destacado e relatado foi o 13 (recurso Telemar Norte Leste/Oi), que teve pedido de vista.",
+   "Item 23 (capacidade satelital, direitos de exploração com termo final em 31/12/2020) retirado de pauta; houve declaração para constar em ata sobre a urgência do tema.",
+   "Abertura com agradecimento ao governo de São Paulo pela operação contra 25 rádios piratas na Serra da Cantareira (interferência no aeroporto de Guarulhos)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "ata-875",
+   "ts": "0:02:30",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Aprovação da ata da 875ª reunião (05/09/2019)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Presidente propõe aprovação da ata e pergunta se todos estão de acordo; ata aprovada.",
+   "votos": []
+  },
+  {
+   "id": "bloco",
+   "ts": "0:05:16",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens aprovados em bloco sem destaque: 8, 10, 12, 14 e 16 (relatoria Aníbal Diniz/Vicente Aquino conforme legenda), 17, 18, 20 a 22 e 25 a 27 (Moisés Moreira) e o pedido de vista de Moisés Moreira (prorrogação por 120 dias)",
+   "tema": [
+    "regulação normativa"
+   ],
+   "relator": "Aníbal Diniz; Vicente Aquino; Moisés Moreira",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Secretário-substituto anuncia aprovação por unanimidade dos itens sem destaque; o único item de voto-vista (prorrogação solicitada) também aprovado por unanimidade.",
+   "votos": []
+  },
+  {
+   "id": "retirados-pauta",
+   "ts": "0:03:07",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Retiradas de pauta: item 9 e itens 19, 23 e 24 (destaques de Moisés Moreira/Aníbal Diniz conforme legenda)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Conselheiros destacam itens para retirada; legenda confusa quanto a quem pediu cada retirada.",
+   "votos": []
+  },
+  {
+   "id": "23",
+   "ts": "0:05:26",
+   "processo": "53524.725/2009 (número incerto na legenda)",
+   "interessado": "capacidade satelital / direitos de exploração de satélites brasileiros",
+   "assunto": "Retirada de pauta do item 23, com declaração em ata sobre a urgência de garantir a manutenção da capacidade satelital (direitos com termo final em 31/12/2020)",
+   "tema": [
+    "satélite",
+    "outorga",
+    "institucional"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Declara que o processo é de grande relevância e urgência (conectividade, radiodifusão, segurança pública, controle de tráfego aéreo); o colegiado soube do assunto só em reunião técnica de julho e determinou medidas; pede celeridade e que a declaração conste em ata.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "retirada de pauta; pede registro em ata",
+     "ts": "0:05:26",
+     "justificativa": "Processo é de suma importância e urgência para manter capacidade satelital; temas em gabinete exigem celeridade.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "0:10:25",
+   "processo": "",
+   "interessado": "Telemar Norte Leste S/A (Oi)",
+   "assunto": "Recurso administrativo contra decisão da Superintendência de Controle de Obrigações (despacho decisório 238/2017) que aplicou multa por infrações ao Decreto 6.523/2008 (SAC); pedido de efeito suspensivo e de suspensão do PADO até a mediação da recuperação judicial",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "atendimento ao consumidor (SAC)",
+    "STFC",
+    "Oi"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (conselheiro não identificado)",
+   "resumo_voto": "Relator propõe conhecer e negar provimento ao recurso, declarar prejudicado por perda de objeto o pedido de suspensão e rever de ofício a multa, reduzindo-a de cerca de R$ 3,7 milhões para cerca de R$ 1,34 milhão (valores da legenda incertos), por considerar apenas o plano Oi Conta Total como infração comprovada. Outro conselheiro pediu vista.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator: conhece, nega provimento e revê a multa de ofício",
+     "ts": "0:10:25",
+     "justificativa": "Devido processo legal respeitado; apenas o plano Oi Conta Total comprovado como combo infrator; sem dados de usuários, usa número de serviços fiscalizados na fórmula e reduz a multa.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "pede vista",
+     "ts": "0:20:20",
+     "justificativa": "Legenda diz apenas que outro conselheiro solicitou vistas.",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "Item 9",
+  "Itens 19, 23 e 24 (legenda confusa quanto a quem pediu)"
+ ],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: quem pediu cada retirada/destaque e a relatoria dos itens em bloco são incertos.",
+  "Presidente da sessão não nomeado: atribuído a Leonardo Euler (Diretor-Presidente desde 05/11/2018 segundo mandatos.json), confiança média; seu voto não consta por não haver votação nominal.",
+  "Conselheiro que pediu vista no item 13 não identificado.",
+  "Valores de multa e número de processo podem estar errados na legenda.",
+  "Itens em bloco sem votos individuais registrados; demais conselheiros (ex.: Campelo, Quadros) não citados na legenda."
+ ]
+}

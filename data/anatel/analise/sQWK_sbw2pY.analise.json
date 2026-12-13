@@ -1,0 +1,463 @@
+{
+ "meta": {
+  "video_id": "sQWK_sbw2pY",
+  "fonte": "legenda automática do YouTube; sem pontuação e com falantes inferidos; ts = tempo do vídeo, aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "883",
+  "data": "2020-04-30",
+  "formato": "videoconferência (primeira reunião transmitida só ao vivo pela internet, com manifestação remota)",
+  "presidente_da_sessao": "Leonardo Euler (Diretor-Presidente; inferido, o presidente nao e nomeado na legenda)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Baigorri"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão de cerca de 2h36 (encerrada em 9393 s), ordinária; a próxima ordinária foi marcada para 14/05/2020.",
+   "O Presidente abre com balanço da atuação da Anatel na pandemia (de 15/03 ao fim de abril: 118 processos finalísticos analisados) e a ata da reunião de 25/03/2020 é aprovada.",
+   "Itens 1 a 5 da pauta do Presidente são processos em vista dele (destaque automático); inversão de pauta dos itens 4 e 5; pedidos de vista 6, 7 (prorrogações) e 8 (diligência).",
+   "Itens 6 e 7 da pauta (prorrogações de vista) e demais itens sem destaque aprovados em bloco."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco-1",
+   "ts": "0:10:18",
+   "processo": "",
+   "interessado": "vários",
+   "assunto": "Itens aprovados por unanimidade em bloco, sem leitura, anunciados pela secretária do Conselho: pauta do Presidente (pedido de vista nº 1), pauta de Vicente Aquino (itens 1 a 15, 17, 18, 20, 22 a 24, 26 e 27), de Emmanoel Campelo (28, 30 a 32 e pedidos de vista 6 e 7), de Moisés Moreira (33 a 50) e de Baigorri (54 a 59). Os pedidos de vista 6 e 7 são prorrogações de prazo de vista (120 e 180 dias; o de 180 dias ligado à suspensão de prazos por medida provisória) e o pedido 8 é conversão em diligência.",
+   "tema": [
+    "bloco",
+    "prorrogação de prazo de vista",
+    "institucional"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (bloco, aprovado por unanimidade conforme anúncio da secretária; sem votos individuais)",
+   "resumo_voto": "Itens sem destaque aprovados em bloco; numeração e descrição dos itens vêm do anúncio oral e a legenda é imprecisa (a lista de destaques de Aquino e de itens retirados de pauta de Baigorri não ficou nítida).",
+   "votos": []
+  },
+  {
+   "id": "1",
+   "ts": "0:11:40",
+   "processo": "53542.000048/2011 (número incerto na legenda)",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso contra decisão da fiscalização (despacho decisório nº 2/2017) que aplicou sanção por operar estações sem licenciamento, infrações técnicas e uso não autorizado de radiofrequência; processo em pedido de vista (voto-vista nº 26 do Presidente). Proposta de converter a multa (cerca de R$ 8 milhões) em sanção de obrigação de fazer: cobertura móvel 4G em 13 distritos não sede, ao menos 2 por macrorregião, com operação e manutenção por no mínimo 3 anos.",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "obrigação de fazer em lugar de multa",
+    "cobertura 4G / SMP",
+    "universalização"
+   ],
+   "relator": "Aníbal Diniz (relator originário, já fora do Conselho); voto-vista do Presidente Leonardo Euler",
+   "resultado": "provido parcialmente (sem divergência): conhecido o recurso, dado provimento parcial com conversão da multa em obrigação de fazer, nos termos do voto-vista nº 26",
+   "resumo_voto": "Euler acompanha o relator no mérito e propõe a conversão da multa em obrigação de fazer (artigo 68 da Lei 9.784 e RASA), com prazo de 20 dias para a operadora aderir e indicar os distritos; se não aderir, aplica-se a multa. Primeira aplicação do instituto no colegiado.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: acompanha o relator no mérito e propõe conversão da multa em obrigação de fazer",
+     "ts": "0:11:40",
+     "confianca": "alta",
+     "justificativa": "a multa tem protagonismo quase absoluto e nem sempre trouxe resultados; a obrigação de fazer é sanção (não solução negocial como o TAC) que pode levar infraestrutura a regiões de baixa atratividade; PFE não vê óbice jurídico"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o voto-vista",
+     "ts": "0:42:14",
+     "confianca": "alta",
+     "justificativa": "parabeniza a iniciativa; destaca a inclusão do opex para a solução ser atrativa e a abrangência nacional"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o voto-vista com os acréscimos",
+     "ts": "0:47:00",
+     "confianca": "alta",
+     "justificativa": "agência não deve ser só sancionadora; pioneirismo do voto beneficia o usuário"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "elogia o voto; voto não declarado de forma nítida (aprovação sem divergência)",
+     "ts": "0:48:20",
+     "confianca": "baixa",
+     "justificativa": "destaca o avanço na obrigação de fazer e a universalização da banda larga no interior"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:51:00",
+     "confianca": "media",
+     "justificativa": "cita o antecedente dos editais de 2007 e defende destravar o FUST"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:53:04",
+   "processo": "53500.000584/2018-62 (número aproximado na legenda)",
+   "interessado": "Anatel (proposta de reavaliação das taxas e contribuições do setor de telecomunicações)",
+   "assunto": "Proposta de reavaliação das taxas e contribuições aplicáveis às telecomunicações (item 9 da agenda regulatória 2017/2018); relator originário Aníbal Diniz; vista do Presidente (voto-vista nº 36) propõe arquivar o processo por esgotada a finalidade (art. 52 da Lei 9.784) e determinar à SPR que avalie reinserir o tema na agenda regulatória.",
+   "tema": [
+    "regulação normativa",
+    "taxas e contribuições (Fistel, FUST)",
+    "agenda regulatória",
+    "AIR"
+   ],
+   "relator": "Aníbal Diniz (originário); voto-vista de Leonardo Euler",
+   "resultado": "arquivado, sem divergência registrada, nos termos do voto-vista nº 36 do Presidente",
+   "resumo_voto": "Euler diverge da proposta original: ausência de AIR, de consulta pública e de diálogo com autoridades fiscais, risco de instabilidade fiscal e de maior carga ao consumidor; arquiva e manda a SPR reavaliar o escopo para nova agenda.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: arquiva o processo e determina reavaliação pela SPR",
+     "ts": "0:53:04",
+     "confianca": "alta",
+     "justificativa": "falta de AIR, de consulta pública e de debate com autoridades fiscais; risco de instabilidade fiscal e sobrecarga ao consumidor"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o voto-vista (divergência do relator)",
+     "ts": "1:04:44",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "sem comentários; sem declaração nítida de voto (aprovação sem divergência)",
+     "ts": "1:04:36",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "sem comentários; sem declaração nítida de voto (aprovação sem divergência)",
+     "ts": "1:04:36",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o voto-vista",
+     "ts": "1:10:02",
+     "confianca": "media",
+     "justificativa": "conhece a matéria e louva o voto proferido"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:11:47",
+   "processo": "53500.003028/2013 (número aproximado na legenda)",
+   "interessado": "Oi S.A. (sucessora por incorporação)",
+   "assunto": "Recurso contra sanção por descumprimento de regulamentos de numeração do STFC e de ADN (despacho decisório nº 87/2017); processo em pedido de vista de Campelo (voto nº 33/2019, divergência sobre qual receita operacional líquida usar) e do Presidente. Tese discutida: usar a receita da empresa sucedida ou da sucessora no cálculo da multa.",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "numeração",
+    "sucessão empresarial / cálculo da multa"
+   ],
+   "relator": "Aníbal Diniz (originário)",
+   "resultado": "provido parcialmente (sem divergência registrada): conhecido o recurso e dado provimento parcial, com parâmetros da empresa incorporada no cálculo e valor revisto (cerca de R$ 513 mil; valor incerto na legenda)",
+   "resumo_voto": "Euler, embora vencido anteriormente na tese de que a multa integra o passivo da sucedida, acompanha integralmente o relator por colegialidade e segurança jurídica. A promulgação inicial foi 'nega provimento' e retificada para 'parcial provimento'.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha integralmente o relator (ressalva que já fora vencido na tese)",
+     "ts": "1:11:47",
+     "confianca": "alta",
+     "justificativa": "respeito à colegialidade e a precedentes do Conselho; regimento não permite abstenção"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "mantém posição anterior (autor de voto-vista); acompanha o resultado sem divergência registrada",
+     "ts": "1:16:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "sem comentários; acompanha (provável)",
+     "ts": "1:16:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "sem comentários; acompanha (provável)",
+     "ts": "1:15:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (provável; fala sem identificação nítida)",
+     "ts": "1:16:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:17:24",
+   "processo": "53500.010898/2011 (número aproximado na legenda)",
+   "interessado": "Claro S.A. (sucessora da Americel)",
+   "assunto": "Recurso contra sanção de cerca de R$ 42 milhões por descumprimento do plano geral de metas de qualidade do SMP (despacho decisório nº 49/2018); pedido de vista do Presidente. Por coerência com o item anterior, converte-se o julgamento em diligência de 30 dias à SCO para verificar se o cálculo da multa usou a receita da sucedida.",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "qualidade SMP",
+    "diligência"
+   ],
+   "relator": "Aníbal Diniz (originário); proposta do Presidente Leonardo Euler",
+   "resultado": "convertido em diligência (30 dias, SCO), sem divergência",
+   "resumo_voto": "Euler propõe diligência (art. 19 do regimento) para checar a premissa de receita da sucedida e recalcular a multa se necessário; todos de acordo.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "propõe converter em diligência por 30 dias",
+     "ts": "1:17:24",
+     "confianca": "alta",
+     "justificativa": "preservar coerência e precedentes sobre a receita da sucedida"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "de acordo com a diligência",
+     "ts": "1:21:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "de acordo com a diligência",
+     "ts": "1:21:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "de acordo com a diligência",
+     "ts": "1:21:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "de acordo com a diligência",
+     "ts": "1:21:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "29",
+   "ts": "1:21:53",
+   "processo": "53500.059915/2017 (número aproximado na legenda)",
+   "interessado": "Anatel (proposta de regulamento de numeração de serviços de telecomunicações)",
+   "assunto": "Submissão a consulta pública por 45 dias da proposta de regulamento de numeração dos serviços (consolida e revoga ao menos 16 normativos); atribui numeração do STFC ao SCM, trata do CSP, do SMGS e de IoT/M2M; determina estudos sobre supressão do CSP e sobre interconexão e remuneração de redes.",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "numeração",
+    "SCM / competição",
+    "IoT",
+    "simplificação regulatória"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada: consulta pública de 45 dias",
+   "resumo_voto": "Campelo relata a proposta e a conclui. Os demais acompanham integralmente, com elogios; Moreira e Euler destacam que a numeração do SCM só terá concretude com as regras de interconexão e remuneração de redes.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova consulta pública de 45 dias",
+     "ts": "1:21:53",
+     "confianca": "alta",
+     "justificativa": "simplificação regulatória, convergência e preparação para IoT; SCM usa numeração do STFC"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:56:00",
+     "confianca": "alta",
+     "justificativa": "registra dificuldade de conexão; acompanha sem se alongar"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:50:40",
+     "confianca": "media",
+     "justificativa": "parabeniza o relator e a equipe técnica"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:50:38",
+     "confianca": "media",
+     "justificativa": "momento histórico: numeração do SCM aumenta a competição na telefonia fixa; remuneração e interconexão a debater na consulta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (total alinhamento)",
+     "ts": "1:53:00",
+     "confianca": "media",
+     "justificativa": "condição sine qua non regras de interconexão e remuneração; incorporar regras de portabilidade"
+    }
+   ]
+  },
+  {
+   "id": "32",
+   "ts": "2:34:00",
+   "processo": "",
+   "interessado": "Telefônica e TIM",
+   "assunto": "Proposta de compartilhamento de rede de acesso rádio (RAN sharing) entre Telefônica e TIM, abrangendo municípios com menos de 30 mil habitantes; aprovada em bloco sem leitura, elogiada na fala final do Presidente (que a cita por engano como item 29 e corrige para 32).",
+   "tema": [
+    "compartilhamento de infraestrutura",
+    "SMP",
+    "eficiência de rede / desligamento 2G"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada (bloco, por unanimidade; sem votos individuais)",
+   "resumo_voto": "Pautado em poucos dias pelo relator; habilita a desativação progressiva do 2G e libera espectro.",
+   "votos": []
+  },
+  {
+   "id": "8",
+   "ts": "1:56:51",
+   "processo": "53500.002418/2016",
+   "interessado": "Claro S.A.",
+   "assunto": "Pedido de reconsideração contra decisão do Conselho (acórdão nº 20) sobre prorrogação do direito de uso de radiofrequência associado ao STFC; processo em pedido de vista (Presidente, depois Campelo). Campelo propõe converter em diligência de 60 dias à SPR para esclarecer como o processo de alteração da destinação da faixa afeta a prorrogação.",
+   "tema": [
+    "outorga / radiofrequência",
+    "prorrogação de direito de uso",
+    "recursos administrativos",
+    "diligência"
+   ],
+   "relator": "Moisés Moreira; proposta de Emmanoel Campelo",
+   "resultado": "convertido em diligência (60 dias, SPR), sem divergência",
+   "resumo_voto": "Todos de acordo com a conversão em diligência proposta por Campelo.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "propõe converter em diligência por 60 dias",
+     "ts": "1:56:51",
+     "confianca": "alta",
+     "justificativa": "verificar efeito da alteração de destinação da faixa sobre a prorrogação"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "de acordo (silêncio considerado concordância)",
+     "ts": "1:58:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "de acordo (relator)",
+     "ts": "1:58:35",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "de acordo",
+     "ts": "1:58:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "de acordo",
+     "ts": "1:58:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "51",
+   "ts": "1:59:07",
+   "processo": "53500.000043/2019",
+   "interessado": "Anatel (revisão do Regulamento de Obrigações de Universalização, Resolução 598/2012)",
+   "assunto": "Aprovação de nova resolução com o regulamento de obrigações de universalização (adaptado ao PGMU IV, decreto 9.619/2018), alteração do regulamento geral de acessibilidade e revogação da Resolução 598/2012. Ponto de divergência: manter a obrigação de campanha de divulgação das metas em rádio e TV (relator) ou dispensá-la, como a área técnica propôs (arts. 21 a 24 da minuta).",
+   "tema": [
+    "regulação normativa",
+    "universalização STFC / PGMU",
+    "resolução",
+    "simplificação regulatória"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado por maioria (vencidos: Leonardo Euler e Emmanoel Campelo, divergência pontual sobre a divulgação em rádio e TV, arts. 21 a 24)",
+   "resumo_voto": "Moreira mantém a campanha de rádio e TV porque o público das metas (isolado, hipossuficiente) tende a não ter internet; Euler e Campelo seguem a área técnica e dispensam a obrigação por custo e controle excessivo; Aquino e Baigorri acompanham o relator.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova e mantém a divulgação em rádio e TV",
+     "ts": "1:59:07",
+     "confianca": "alta",
+     "justificativa": "usuários-alvo provavelmente sem internet; sem informação não há solicitação nem fiscalização da meta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator com ressalva: exclui os artigos 21 a 24 (diverge)",
+     "ts": "2:19:00",
+     "confianca": "alta",
+     "justificativa": "filia-se à área técnica; dispensar a obrigação evita controle sobre estratégia e plano de mídia das concessionárias; regulação responsiva"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha a ressalva de Euler (diverge do relator)",
+     "ts": "2:24:24",
+     "confianca": "alta",
+     "justificativa": "filia-se à área técnica; preocupação com os custos para as empresas"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "2:22:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:23:30",
+     "confianca": "baixa",
+     "justificativa": "identificação do falante incerta na legenda"
+    }
+   ]
+  },
+  {
+   "id": "52",
+   "ts": "2:25:30",
+   "processo": "53500.078752/2017 (número aproximado na legenda)",
+   "interessado": "Anatel (reavaliação da regulamentação de serviços públicos de emergência e segurança de redes)",
+   "assunto": "Proposta de resolução que aprova o regulamento de segurança cibernética aplicado ao setor de telecomunicações e o regulamento sobre uso de serviços em desastres e emergências; cria o grupo técnico GT-Segue e o GT-Ciber; consulta pública nº 52/2018 teve 336 contribuições. Um conselheiro (provavelmente o Presidente) pede tempo para examinar a segurança cibernética e a vista é concedida.",
+   "tema": [
+    "regulação normativa",
+    "segurança cibernética",
+    "serviços de emergência",
+    "resolução"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "pedido de vista (conselheiro não identificado com certeza; provavelmente o Presidente Leonardo Euler)",
+   "resumo_voto": "Moreira apresenta a minuta; o pedido de vista é feito em fala que a legenda não permite atribuir com segurança.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, propõe aprovar o regulamento de segurança cibernética",
+     "ts": "2:25:30",
+     "confianca": "alta",
+     "justificativa": "alinhamento com decreto 10.222/2020 e IN nº 4/2020 do GSI; princípios aplicáveis a todos os envolvidos"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede vista (atribuição provável)",
+     "ts": "2:32:10",
+     "confianca": "baixa",
+     "justificativa": "quer examinar com mais ênfase a segurança cibernética"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "Itens 53 a 60 (pauta de Baigorri) citados como retirados de pauta, mas a legenda depois os lista como aprovados em bloco (54 a 59); inconsistência não resolvida."
+ ],
+ "limites_da_analise": [
+  "Presidente da sessão não é nomeado na legenda: atribuído a Leonardo Euler (Diretor-Presidente na data) com confiança média, inferido do contexto.",
+  "Legenda automática sem pontuação: números de processo, valores e número de itens são aproximados; não há marcadores de tempo além do início, então os ts foram calculados a partir do JSON de transcrição e são aproximados, sobretudo para quem apenas acompanha.",
+  "Aníbal Diniz aparece como relator originário (já fora do Conselho, referido como «então conselheiro») e não votou.",
+  "Quem fala em cada trecho (Baigorri, Campelo, Moreira) foi inferido pelo contexto e pelas citações cruzadas; votos de Campelo, Baigorri e Aquino nos itens 3, 5 e 4 sem declaração nítida ficaram com confiança baixa.",
+  "Item 52: o autor do pedido de vista não ficou claro na legenda.",
+  "Destaques de Aquino (16, 19, 21 e 25) não foram esclarecidos na legenda e não houve deliberação identificável deles; o item 32 (RAN sharing Telefônica/TIM) é inferido da fala final do Presidente.",
+  "Valores citados (R$ 8 milhões, R$ 513 mil, R$ 42 milhões) vêm da legenda e podem estar errados."
+ ]
+}

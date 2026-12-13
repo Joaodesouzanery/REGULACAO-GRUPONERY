@@ -1,0 +1,937 @@
+{
+ "meta": {
+  "video_id": "p-CTcI3i1Yw",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "865",
+  "data": "2019-02-07",
+  "formato": "presencial (sessão ordinária)",
+  "presidente_da_sessao": "Leonardo Euler (Presidente do Conselho Diretor)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Juarez Quadros",
+   "Otavio Rodrigues",
+   "Aníbal Diniz",
+   "Moisés Moreira",
+   "Vicente Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária 865 de 07/02/2019; encerrada ~2:29 de vídeo; próxima em 21/02/2019.",
+   "Itens sem destaque aprovados em bloco por unanimidade; destaques com vistas concedidas: Campelo (3.2), Aquino (2.25, 3.7, 3.18, 3.20, 3.36, 3.37 a 3.42, 3.44 a 3.46, 3.49), presidente Euler (3.5, 3.24, 3.35).",
+   "Moreira e Aquino iniciavam os trabalhos na agência."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco-unanimidade",
+   "ts": "0:05:16",
+   "processo": "",
+   "interessado": "várias",
+   "assunto": "Itens aprovados em bloco por unanimidade sem leitura (pautas de Campelo 2.2 a 2.21; Aníbal Diniz 3.1, 3.3, 3.4, 3.6, 3.8 a 3.17, 3.19, 3.21 a 3.23, 3.25 a 3.34, 3.40, 3.43, 3.47, 3.48; Aquino 4.1 a 4.4, 4.6, 4.9, 4.10; Moreira 5.1 a 5.4, 5.7 a 5.12)",
+   "tema": [
+    "bloco",
+    "regulação normativa"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Secretária do Conselho Diretor lê a lista de itens aprovados por unanimidade; 3.43 acrescentado em retificação.",
+   "votos": []
+  },
+  {
+   "id": "2.1",
+   "ts": "0:06:30",
+   "processo": "",
+   "interessado": "TNL PCS S.A. (grupo Oi)",
+   "assunto": "PADO por descumprimento do condicionamento 7.4.1 do anexo ao Ato 7.828/2008 (recolhimento de baterias e celulares usados; 71 lojas sem coletores). Proposta: multa de R$ 62.368,70, não conhecer alegações adicionais por preclusão consumativa, declarar perda de objeto do pedido de suspensão por recuperação judicial",
+   "tema": [
+    "fiscalização e sanções",
+    "PADO",
+    "condicionamentos Ato 7.828/2008",
+    "metodologia de multa"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "proclamação não localizada",
+   "resumo_voto": "Relator propõe multa de R$ 62.368,70 (metodologia de obrigações gerais e contratuais), perda de objeto da suspensão e não conhecimento das alegações adicionais.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, propõe multa",
+     "ts": "0:06:30",
+     "justificativa": "competência do Conselho Diretor em primeira instância; infração caracterizada (presunção de veracidade da fiscalização); metodologia de obrigações gerais mais adequada ao caso",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.22",
+   "ts": "0:20:52",
+   "processo": "",
+   "interessado": "TIM Celular",
+   "assunto": "Recurso administrativo da TIM Celular contra despacho decisório da SCO que aplicou sanção por descumprimento do Decreto 6.523/2008 e do regulamento do STFC (SAC)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "prorrogação de vista"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Campelo pede prorrogação do prazo de vista por cautela, porque os processos estão ligados a negociação de TAC; presidente concede.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede prorrogação de vista",
+     "ts": "0:22:00",
+     "justificativa": "processos ligados a TAC; prorrogação por cautela, sem intenção necessária de usar todo o prazo (legenda indica 200 dias, incerto)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "concede prorrogação",
+     "ts": "0:22:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.23",
+   "ts": "0:20:52",
+   "processo": "",
+   "interessado": "TIM Celular",
+   "assunto": "Recurso administrativo da TIM Celular contra despacho decisório da SCO (sanção por descumprimento de itens do edital de licitação 002/2007)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "prorrogação de vista"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Campelo pede prorrogação do prazo de vista por cautela, porque os processos estão ligados a negociação de TAC; presidente concede.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede prorrogação de vista",
+     "ts": "0:22:00",
+     "justificativa": "processos ligados a TAC; prorrogação por cautela, sem intenção necessária de usar todo o prazo (legenda indica 200 dias, incerto)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "concede prorrogação",
+     "ts": "0:22:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.24",
+   "ts": "0:22:45",
+   "processo": "",
+   "interessado": "Telefônica Brasil, TIM Celular, Oi e Claro",
+   "assunto": "Recurso administrativo da Telefônica Brasil contra decisão da SCO que negou uso de solução satelital para cumprir compromissos de abrangência rural do edital 004/2012 (processo com vistas sucessivas de Euler, Quadros, Diniz e Campelo)",
+   "tema": [
+    "telecom outorga / obrigações de abrangência rural",
+    "cobertura satelital",
+    "recurso administrativo",
+    "diligência"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Campelo (vista) propõe converter em diligência: SFI atualiza previsões de cobertura em 60 dias e SCP atualiza estudos em 5 dias; consenso quanto à aderência da cobertura satelital.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: converte em diligência",
+     "ts": "0:27:04",
+     "justificativa": "atualizar predições de cobertura e cálculos antes de decidir; não antecipa mérito",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "de acordo com a diligência",
+     "ts": "0:27:47",
+     "justificativa": "valoriza o que traga luzes ao julgado; concorda em instruir melhor o feito",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "de acordo, agradece ponderações",
+     "ts": "0:28:30",
+     "justificativa": "processo de enorme complexidade",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.25",
+   "ts": "0:28:45",
+   "processo": "",
+   "interessado": "Brasil Telecom S.A.",
+   "assunto": "Pedido de reconsideração contra decisão do Conselho Diretor (Despacho de 2011) que manteve sanção por descumprimento de regulamentos de interconexão, STFC e serviços de telecomunicações; divergência de Campelo apenas quanto à metodologia de cálculo da multa",
+   "tema": [
+    "fiscalização e sanções",
+    "metodologia de multa (Portaria 791/2014)",
+    "pedido de reconsideração"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Campelo (vista) acompanha o relator exceto quanto à metodologia: aplica a Portaria 791/2014 para interrupção de serviço e propõe multa de R$ 15.603.248,82; presidente concede vista a Aquino.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: diverge parcialmente (metodologia da multa)",
+     "ts": "0:29:30",
+     "justificativa": "metodologia não é norma e pode retroagir se mais benéfica; interrupção de serviço fere direito do usuário e a PFE e a área técnica concordam com a aplicação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator (análise 38/2018), propõe multa por metodologia anterior",
+     "ts": "0:28:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "0:41:43",
+     "justificativa": "matéria de multas sensível; quer olhar mais cuidadoso",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.26",
+   "ts": "0:42:00",
+   "processo": "",
+   "interessado": "Telemar Norte Leste (Oi)",
+   "assunto": "Acompanhamento dos condicionamentos do item 9 do Ato 7.828/2008 (P&D 2009, 2014, 2016, 2017; cessão de fibras à RNP): pedido de reconsideração negado e cumprimento atestado",
+   "tema": [
+    "condicionamentos Ato 7.828/2008",
+    "P&D",
+    "Rede Nacional de Pesquisa",
+    "pedido de reconsideração"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Voto-vista de Campelo acompanha o relator; decisão estende o prazo de acompanhamento do compromisso com a RNP até 2020-21; proclamação diz acompanhada por todo o Conselho.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, nega provimento e atesta cumprimento",
+     "ts": "0:44:56",
+     "justificativa": "decisão permite estender a cessão de fibras à RNP (1.500 universidades e centros de pesquisa)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "0:42:32",
+     "justificativa": "sem fatos novos que alterem a decisão do relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "0:44:06",
+     "justificativa": "opção do relator acertada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator",
+     "ts": "0:47:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha o relator",
+     "ts": "0:47:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:47:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:47:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.27",
+   "ts": "0:47:35",
+   "processo": "",
+   "interessado": "Telemar Norte Leste (Oi)",
+   "assunto": "Pedido de reconsideração contra Despacho 3.479/2011 que manteve sanção (PGMU, indicadores de qualidade do STFC); recálculo da multa para R$ 89.169.324,60 e ajuste de metas apuradas em granularidade divergente",
+   "tema": [
+    "fiscalização e sanções",
+    "metodologia de multa (Portaria 784/2014)",
+    "indicadores de qualidade STFC",
+    "pedido de reconsideração"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Campelo (vista) acompanha relator com acréscimos: metodologia da portaria não adaptável a descumprimentos pontuais; recálculo exclui medições não representativas; reforma de ofício a multa.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: acompanha o relator com acréscimos",
+     "ts": "0:48:00",
+     "justificativa": "metodologia mais nova não se ajusta a descumprimentos pontuais; recálculo pela granularidade conforme Acórdão 204/2018",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator, acolhe os acréscimos",
+     "ts": "0:55:24",
+     "justificativa": "esclarece que não houve mudança de metodologia, só ajuste por equívoco no primeiro cálculo",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2",
+   "ts": "0:57:36",
+   "processo": "",
+   "interessado": "Telefônica Brasil",
+   "assunto": "Recurso administrativo contra sanção por alteração de endereço sem solicitação de anuência prévia para locação de bem de terceiro (edifício Eco Berrini; reversibilidade de bens administrativos)",
+   "tema": [
+    "bens reversíveis",
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "telefonia fixa (STFC)"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator propõe dar provimento, descaracterizar a infração e arquivar o PADO: contrato de 08/08/2011 anterior à revogação do Despacho 2.262/2012 e bem administrativo não é reversível.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, dá provimento",
+     "ts": "1:00:55",
+     "justificativa": "contrato anterior à revogação das diretrizes do Despacho 2.262/2012; bem não empregado diretamente no STFC",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "1:04:15",
+     "justificativa": "pedido de vista para aprofundar a análise",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.5",
+   "ts": "1:13:37",
+   "processo": "",
+   "interessado": "CTBC / Algar Celular",
+   "assunto": "Recurso contra despacho da SPB que aplicou sanção por descumprimento do regulamento do STFC, áreas locais e cartão indutivo em TUP",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "telefonia fixa (STFC)",
+    "ressarcimento"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Leonardo Euler)",
+   "resumo_voto": "Relator propõe conhecer e negar provimento, com notificação para comprovar ressarcimentos; presidente pede vista.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, nega provimento",
+     "ts": "1:14:19",
+     "justificativa": "materialidade e autoria caracterizadas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede vista",
+     "ts": "1:16:24",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.7",
+   "ts": "1:16:36",
+   "processo": "",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso contra despacho da SCO sobre a relação de bens reversíveis (RBR) de 2015",
+   "tema": [
+    "bens reversíveis",
+    "recurso administrativo",
+    "telefonia fixa (STFC)"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator propõe negar provimento e determinar que a SCO reavalie o despacho à luz da conveniência e oportunidade; delegação limitada a aprovar RBR e anuências.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, nega provimento",
+     "ts": "1:17:00",
+     "justificativa": "revogação das diretrizes do Despacho 2.262/2012; delegação à SCO é restrita",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:18:30",
+     "justificativa": "pedido de vista para aprofundar a análise",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.18",
+   "ts": "1:19:24",
+   "processo": "",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso contra sanção por descumprimento do decreto do SAC e do RGC (acessibilidade a pessoas com necessidades especiais); multa revista para R$ 9.183.288,48",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "direitos do consumidor",
+    "acessibilidade"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator propõe negar provimento e rever de ofício a multa para R$ 9.183.288,48 (parâmetro da ROL); pedido de vista por tema sensível de acessibilidade.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, nega provimento e reduz multa",
+     "ts": "1:19:30",
+     "justificativa": "adequação do parâmetro da ROL",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:19:48",
+     "justificativa": "pedido de vista para aprofundar a análise",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.20",
+   "ts": "1:21:46",
+   "processo": "",
+   "interessado": "Telemar Norte Leste (Oi)",
+   "assunto": "Recurso contra sanção por descumprimento do PGMU (telefone de uso público, disponibilidade 24h)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "universalização",
+    "telefonia fixa (STFC)"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator propõe conhecer e negar provimento; Aquino pede vista para analisar universalização.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, nega provimento",
+     "ts": "1:22:13",
+     "justificativa": "infração do art. 12 do PGMU caracterizada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:22:54",
+     "justificativa": "pedido de vista para aprofundar a análise",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.24",
+   "ts": "1:23:47",
+   "processo": "",
+   "interessado": "Oi S.A.",
+   "assunto": "Recurso contra sanção por descumprimento do contrato de concessão e do regulamento do STFC (ressarcimentos); multa revista para R$ 190.417,16",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "telefonia fixa (STFC)",
+    "ressarcimento",
+    "metodologia de multa"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Leonardo Euler)",
+   "resumo_voto": "Relator propõe negar provimento e reformar de ofício a multa para R$ 190.417,16; presidente pede vista.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, nega provimento e reforma multa",
+     "ts": "1:24:30",
+     "justificativa": "atenuante pela confissão de autoria e materialidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede vista",
+     "ts": "1:26:03",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.35",
+   "ts": "1:26:09",
+   "processo": "",
+   "interessado": "Algar Celular",
+   "assunto": "Recurso contra sanção por descumprimento do regulamento de gestão da qualidade do SMP (indicador SMP4, taxa de completamento de chamadas)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "qualidade SMP",
+    "indicador SMP4"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Leonardo Euler)",
+   "resumo_voto": "Relator propõe provimento parcial e reconhecer a inaplicabilidade do indicador SMP4; presidente pede vista.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, dá provimento parcial",
+     "ts": "1:29:01",
+     "justificativa": "indicador SMP4 inatingível: regular com metas inalcançáveis é frustrar-se antecipadamente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede vista",
+     "ts": "1:31:31",
+     "justificativa": "concorda com a falta de factibilidade do SMP4, mas há questões de mérito e fundamentação a verificar",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.36",
+   "ts": "1:31:37",
+   "processo": "",
+   "interessado": "Telemar Norte Leste (Oi)",
+   "assunto": "Pedido de reconsideração contra decisão que manteve sanção por descumprimento de obrigações do STFC; aplicar metodologia pontual limitada pela sistêmica (Acórdão 708/2018)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "metodologia de multa",
+    "pedido de reconsideração"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator propõe provimento parcial revendo a multa e declarar prejudicado o pedido de suspensão por perda de objeto.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, dá provimento parcial",
+     "ts": "1:34:54",
+     "justificativa": "metodologia pontual vigente à época limitada ao valor da sistêmica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:35:46",
+     "justificativa": "pedido de vista para aprofundar a análise",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.37",
+   "ts": "1:35:56",
+   "processo": "",
+   "interessado": "ACOM Comunicações",
+   "assunto": "Pedido de reconsideração sobre preço público de prorrogação de direito de uso de radiofrequências (2.570-2.620 MHz) do SeAC: provimento total",
+   "tema": [
+    "telecom outorga",
+    "radiofrequência (2,5 GHz)",
+    "preço público",
+    "SeAC / SCM"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Cinco itens sobre a mesma matéria relatados em conjunto (Análise 302/2018); Aquino pede vista de todos.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, propõe conforme Análise 302/2018",
+     "ts": "1:37:36",
+     "justificativa": "cálculo do preço público construído com a área técnica sobre planilha definida pelo TCU",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:40:00",
+     "justificativa": "pedido de vista para aprofundar a análise",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.38",
+   "ts": "1:35:56",
+   "processo": "",
+   "interessado": "Sky Serviços de Banda Larga",
+   "assunto": "Pedido de reconsideração (efeito suspensivo): provimento parcial, rever de ofício o valor do preço público de prorrogação",
+   "tema": [
+    "telecom outorga",
+    "radiofrequência (2,5 GHz)",
+    "preço público",
+    "SeAC / SCM"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Cinco itens sobre a mesma matéria relatados em conjunto (Análise 302/2018); Aquino pede vista de todos.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, propõe conforme Análise 302/2018",
+     "ts": "1:37:36",
+     "justificativa": "cálculo do preço público construído com a área técnica sobre planilha definida pelo TCU",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:40:00",
+     "justificativa": "pedido de vista para aprofundar a análise",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.39",
+   "ts": "1:35:56",
+   "processo": "",
+   "interessado": "Sky, TV Filmes e ACOM",
+   "assunto": "Pedido de reconsideração conjunto: negar provimento, rever de ofício o valor de prorrogação",
+   "tema": [
+    "telecom outorga",
+    "radiofrequência (2,5 GHz)",
+    "preço público",
+    "SeAC / SCM"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Cinco itens sobre a mesma matéria relatados em conjunto (Análise 302/2018); Aquino pede vista de todos.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, propõe conforme Análise 302/2018",
+     "ts": "1:37:36",
+     "justificativa": "cálculo do preço público construído com a área técnica sobre planilha definida pelo TCU",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:40:00",
+     "justificativa": "pedido de vista para aprofundar a análise",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.41",
+   "ts": "1:35:56",
+   "processo": "",
+   "interessado": "Sky Serviços de Banda Larga",
+   "assunto": "Prorrogação das autorizações de uso de radiofrequência na subfaixa 2.570-2.620 MHz (SCM) com revisão do preço público e exigência de regularidade fiscal",
+   "tema": [
+    "telecom outorga",
+    "radiofrequência (2,5 GHz)",
+    "preço público",
+    "SeAC / SCM"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Cinco itens sobre a mesma matéria relatados em conjunto (Análise 302/2018); Aquino pede vista de todos.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, propõe conforme Análise 302/2018",
+     "ts": "1:37:36",
+     "justificativa": "cálculo do preço público construído com a área técnica sobre planilha definida pelo TCU",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:40:00",
+     "justificativa": "pedido de vista para aprofundar a análise",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.42",
+   "ts": "1:35:56",
+   "processo": "",
+   "interessado": "Sky Serviços de Banda Larga",
+   "assunto": "Definição do preço público de prorrogação das autorizações de radiofrequência (2.570-2.620 MHz)",
+   "tema": [
+    "telecom outorga",
+    "radiofrequência (2,5 GHz)",
+    "preço público",
+    "SeAC / SCM"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Cinco itens sobre a mesma matéria relatados em conjunto (Análise 302/2018); Aquino pede vista de todos.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, propõe conforme Análise 302/2018",
+     "ts": "1:37:36",
+     "justificativa": "cálculo do preço público construído com a área técnica sobre planilha definida pelo TCU",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:40:00",
+     "justificativa": "pedido de vista para aprofundar a análise",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.44",
+   "ts": "1:47:38",
+   "processo": "",
+   "interessado": "Telemar Norte Leste (Oi)",
+   "assunto": "Ratificação da dispensabilidade para o STFC e oneração de imóvel em Barra do Piraí (RJ), antiga Fazenda Prosperidade",
+   "tema": [
+    "bens reversíveis",
+    "telefonia fixa (STFC)"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator propõe ratificar a dispensabilidade (bem não é indispensável à prestação do STFC) e apurar inconsistências dos inventários; Aquino pede vista.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, ratifica dispensabilidade",
+     "ts": "1:48:22",
+     "justificativa": "reversível só o bem indispensável à prestação efetiva do STFC (Sundfeld)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:56:06",
+     "justificativa": "pedido de vista para aprofundar a análise",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.45",
+   "ts": "1:53:00",
+   "processo": "",
+   "interessado": "Telemar Norte Leste (Oi)",
+   "assunto": "Ratificação da dispensabilidade para o STFC e oneração de imóvel na Rua Quintino Bocaiúva, Nova Iguaçu (RJ)",
+   "tema": [
+    "bens reversíveis",
+    "telefonia fixa (STFC)"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator propõe ratificar a dispensabilidade (bem não é indispensável à prestação do STFC) e apurar inconsistências dos inventários; Aquino pede vista.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, ratifica dispensabilidade",
+     "ts": "1:48:22",
+     "justificativa": "reversível só o bem indispensável à prestação efetiva do STFC (Sundfeld)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:56:06",
+     "justificativa": "pedido de vista para aprofundar a análise",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.46",
+   "ts": "1:54:36",
+   "processo": "",
+   "interessado": "Telemar Norte Leste (Oi)",
+   "assunto": "Ratificação da dispensabilidade para o STFC e oneração de imóvel na Avenida Goiás, Goiânia (GO)",
+   "tema": [
+    "bens reversíveis",
+    "telefonia fixa (STFC)"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator propõe ratificar a dispensabilidade (bem não é indispensável à prestação do STFC) e apurar inconsistências dos inventários; Aquino pede vista.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, ratifica dispensabilidade",
+     "ts": "1:48:22",
+     "justificativa": "reversível só o bem indispensável à prestação efetiva do STFC (Sundfeld)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:56:06",
+     "justificativa": "pedido de vista para aprofundar a análise",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.49",
+   "ts": "1:57:24",
+   "processo": "",
+   "interessado": "Vivo S.A.",
+   "assunto": "Recurso contra despacho da SFI que majorou multa já paga via REFIS (de R$ 38.635,42 para R$ 220.591,86 após retratação); adesão ao REFIS e ne bis in idem",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "REFIS",
+    "ne bis in idem"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Voto-vista de Aníbal diverge do relator: provimento, anular os despachos e reconhecer que a adesão ao REFIS extingue o processo sancionatório; Campelo acolhe a divergência; Aquino pede vista.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "voto-vista: diverge, dá provimento e anula despachos",
+     "ts": "1:58:44",
+     "justificativa": "adesão ao REFIS é transação com renúncia ao recurso; majorar após pagamento viola ne bis in idem e proteção da confiança; precedentes do Acórdão 249/2017 e do TRF1",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, acolhe a divergência",
+     "ts": "2:08:14",
+     "justificativa": "reconhece o equívoco e volta atrás da posição anterior",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "2:08:51",
+     "justificativa": "quer discutir a matéria com mais profundidade",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.9",
+   "ts": "2:10:28",
+   "processo": "",
+   "interessado": "Concessionárias de STFC",
+   "assunto": "Reajuste tarifário do plano básico do STFC (VC-1, VC-2, VC-3): redução média de 7,75% (VC-1), 3,48% (VC-2) e 2,8% (VC-3), em vigor a partir de 25/02/2019; item já aprovado em bloco",
+   "tema": [
+    "tarifas",
+    "reajuste tarifário STFC",
+    "VC-1/VC-2/VC-3"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aquino destaca para comunicar a redução tarifária (aprovada por unanimidade em bloco); presidente comenta o efeito do modelo de custos, PGMC e fator X.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator",
+     "ts": "2:10:32",
+     "justificativa": "comunicação de agenda positiva: redução das tarifas fixo-móvel por modelo de custos e concordância das concessionárias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "comenta e elogia",
+     "ts": "2:13:29",
+     "justificativa": "reflexo de regulação que incentiva eficiência",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5.13",
+   "ts": "2:16:16",
+   "processo": "53500.041816/2018",
+   "interessado": "Anatel (SCP, SRC, SGI)",
+   "assunto": "Proposta de grupo de acompanhamento da manutenção e evolução do aplicativo Anatel Comparador (portaria; prazo de 10 meses para versão atualizada)",
+   "tema": [
+    "defesa do consumidor",
+    "transparência de ofertas",
+    "RGC",
+    "aplicativo Anatel Comparador"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Moreira apresenta o grupo (coordenado pela SCP, com prestadoras, SGI, ASTEC e outros); colegas elogiam; presidente aprova a instituição nos termos da análise.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova instituição do grupo",
+     "ts": "2:16:38",
+     "justificativa": "empoderar o consumidor com transparência de ofertas; primeiro projeto do setor financiado pelo FDD",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha, elogia",
+     "ts": "2:27:00",
+     "justificativa": "transparência e empoderamento do usuário",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "aprova (proclama)",
+     "ts": "2:28:50",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "4.5, 4.7 e 4.8 (pauta de Vicente Aquino; numeração incerta na legenda)",
+   "relator": "Vicente Aquino",
+   "motivo": "retirada de pauta pedida na rodada de destaques",
+   "ts": "0:01:52"
+  },
+  {
+   "item": "5.5 e 5.6 (pauta de Moisés Moreira)",
+   "relator": "Moisés Moreira",
+   "motivo": "retirada de pauta pedida pelo relator",
+   "ts": "0:02:13"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros: números de processo omitidos quando incertos; valores de multa (R$ 62.368,70; R$ 15.603.248,82; R$ 89.169.324,60; R$ 9.183.288,48; R$ 190.417,16) conforme a legenda.",
+  "O .md tem um único marcador de tempo; ts localizados por busca na transcrição e são aproximados.",
+  "Presidente da sessão não nomeado na legenda: atribuído a Leonardo Euler (Presidente do Conselho Diretor em 02/2019, mandatos.json), confiança media.",
+  "Falantes inferidos de forma imprecisa: no 2.26, 2.27 e 5.13 vários elogios e votos de seguimento não puderam ser atribuídos a diretor específico; votos de Quadros, Otavio Rodrigues, Aquino e Moreira no 2.26 são inferidos da proclamação (por todo o conselho), confiança baixa.",
+  "Item 2.1: relator apresenta voto, mas a proclamação não foi localizada (presumido entre os aprovados após destaque).",
+  "Pedidos de vista 3.44 a 3.46: legenda fala em 'dois processos'; vista atribuída a Aquino nos três com confiança media. Prorrogação de vista 2.22/2.23: prazo incerto na legenda ('200 dias').",
+  "Retirados: numeração de 4.5/4.7/4.8 e 5.5/5.6 incerta; legenda indica sete itens retirados no total.",
+  "Itens 3.37 a 3.42 e 3.44 a 3.46 são relatados em conjunto; voto da análise é comum a todos."
+ ]
+}

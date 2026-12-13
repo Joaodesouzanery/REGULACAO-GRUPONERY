@@ -1,0 +1,585 @@
+{
+ "meta": {
+  "video_id": "G1djQntNDR0",
+  "fonte": "legenda automática do YouTube; falantes não identificados no texto; ts = tempo do vídeo; votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "868",
+  "data": "2019-04-04",
+  "formato": "presencial (Conselho Diretor)",
+  "presidente_da_sessao": "Leonardo Euler (Presidente do Conselho Diretor)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Aníbal Diniz",
+   "Vicente Aquino",
+   "Moisés Moreira"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão de cerca de 3h35 que começou pela manhã (sugestão final de manter 10h).",
+   "Pauta com destaques por conselheiro: itens 1.x Euler, 2.x Diniz, 3.x Aquino, 4.x Moreira, 5.x Campelo.",
+   "Itens retirados de pauta: 2.3, 3.4, 4.1, 4.9, 5.13 (por anúncio dos destaques)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "abertura",
+   "ts": "0:00:05",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Abertura da 868ª reunião, aprovação da ata da 867ª e destaques de pauta (retiradas de pauta e pedidos de prorrogação de vista)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada (ata 867)",
+   "resumo_voto": "Ata da reunião 867 aprovada por todos de acordo. Destaques: Diniz retira o item 2.3 e pede prorrogação de vista no 2.17; Aquino retira o 3.4 e destaca 3.1, 3.10 e 3.11; Moreira retira 4.1 e 4.9; Campelo destaca 5.1 e 5.6 (sustentação oral), retira 5.13, destaca 5.19 e pede prorrogação de vista nos 5.20 (120 dias) e 5.21 (60 dias).",
+   "votos": []
+  },
+  {
+   "id": "informe-TCU",
+   "ts": "0:04:21",
+   "processo": "",
+   "interessado": "TCU / Anatel",
+   "assunto": "Registro do presidente sobre acórdão do TCU (rel. ministro Bruno Dantas, Acórdão 1716) que avaliou a celebração de TAC pela Anatel (extrapauta)",
+   "tema": [
+    "institucional/TCU",
+    "TAC / termo de ajustamento de conduta"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Euler destaca que o acórdão reforça a autonomia e a prerrogativa da agência de interpretar suas normas e valida o TAC como instrumento de gestão; elogia o ministro relator.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "informe do presidente",
+     "ts": "0:04:21",
+     "confianca": "media",
+     "justificativa": "TAC como instrumento de gestão voltado à melhoria dos serviços; prerrogativa do regulador"
+    }
+   ]
+  },
+  {
+   "id": "bloco",
+   "ts": "0:07:10",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens aprovados por unanimidade em bloco, sem leitura: 2.1, 2.2, 2.5 a 2.16 (Diniz); 3.2, 3.5, 3.8, 3.9 (Aquino); 4.2 a 4.8 (Moreira); 5.2 a 5.5, 5.8, 5.9, 5.12, 5.14 a 5.18 (Campelo)",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Pauta de itens não destacados aprovada em bloco; conteúdos dos itens não aparecem na legenda.",
+   "votos": []
+  },
+  {
+   "id": "1.1",
+   "ts": "0:08:14",
+   "processo": "",
+   "interessado": "Telefônica Brasil S/A",
+   "assunto": "Recurso contra decisão da Superintendência de Controle de Obrigações (Despacho Decisório 31/2017, de 08/09/2017) que aplicou sanção por descumprimento do PGMQ do serviço de TV por assinatura; vista concedida ao presidente na RCD 867",
+   "tema": [
+    "fiscalização e sanções",
+    "TV por assinatura (SeAC)",
+    "recursos administrativos",
+    "pedido de vista"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "sobrestado/adiado (prorrogação de vista por 120 dias solicitada por Euler)",
+   "resumo_voto": "Euler, que detinha a vista, pediu prorrogação por 120 dias, concedida sem objeção.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede prorrogação de vista por 120 dias",
+     "ts": "0:08:49",
+     "confianca": "media",
+     "justificativa": "celeridade dos itens com prorrogação"
+    }
+   ]
+  },
+  {
+   "id": "1.2",
+   "ts": "0:04:07",
+   "processo": "",
+   "interessado": "TAC (UGT Açores, conforme legenda incerta)",
+   "assunto": "Item de TAC com prorrogação de vista por 120 dias solicitada pelo presidente",
+   "tema": [
+    "TAC / termo de ajustamento de conduta",
+    "pedido de vista"
+   ],
+   "relator": "",
+   "resultado": "sobrestado/adiado (prorrogação de vista por 120 dias)",
+   "resumo_voto": "Euler anuncia que pedirá prorrogação de vista nos itens 1.1 e 1.2 (120 dias).",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede prorrogação de vista por 120 dias",
+     "ts": "0:04:07",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "prorrogacoes",
+   "ts": "0:08:49",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Prorrogações de vista de 120 dias para os itens 2.17 (Diniz), 3.10 e 3.11 (Aquino), 5.20 (Campelo) e 5.21 (60 dias)",
+   "tema": [
+    "pedido de vista"
+   ],
+   "relator": "",
+   "resultado": "sobrestado/adiado",
+   "resumo_voto": "Aquino pede prorrogação de 120 dias nos itens 3.10 e 3.11 sem pretender usar todo o prazo; Campelo nos 5.20 e 5.21.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede prorrogação de vista por 120 dias (3.10 e 3.11)",
+     "ts": "0:09:27",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede prorrogação de vista (5.20: 120 dias; 5.21: 60 dias)",
+     "ts": "0:08:49",
+     "confianca": "media",
+     "justificativa": "não pretende usar todo o prazo no 5.21"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "0:10:01",
+   "processo": "53524.005975/2014",
+   "interessado": "Associação Comunitária de Comunicação e Cultura de Antônio Dias (MG)",
+   "assunto": "Recurso contra decisão da Superintendência de Fiscalização (Despacho Decisório 359/2016) que manteve advertência por irregularidade técnica em radiodifusão comunitária (operação em 98,3 MHz em vez de 98,7 MHz)",
+   "tema": [
+    "radiodifusão comunitária",
+    "fiscalização e sanções",
+    "recursos administrativos"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Diniz propõe acolher a renúncia ao recurso como desistência, manter a advertência (infração leve, sem majorar para multa de R$ 712,50 proposta pela área técnica) e arquivar. Campelo pede vista.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, mantém advertência e arquiva",
+     "ts": "0:10:01",
+     "confianca": "media",
+     "justificativa": "infração leve conforme precedentes (Análises 129/2018 e 299/2018); sem prova de interferência"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "0:16:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1",
+   "ts": "0:16:49",
+   "processo": "53500.008310/2011",
+   "interessado": "TIM Celular S/A",
+   "assunto": "Recurso contra Despacho Decisório 315/2018 que manteve multa de R$ 37.815,75 por obstrução à fiscalização (fornecimento intempestivo de celular de teste); sustentação oral de Carlos Eduardo de Faria Franco",
+   "tema": [
+    "fiscalização e sanções",
+    "obstrução à fiscalização",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Moisés Moreira)",
+   "resumo_voto": "Aquino propõe declarar nulo o Despacho 3880/2015 (que anulou o primeiro despacho), restabelecer o 1116/2015 e devolver os autos à área técnica; sem entrar no mérito. A TIM alegou prazo de dois dias exíguo e que celular não é dado de domínio da prestadora. Procurador-geral esclarece que parecer de 2012 favorável ao arquivamento não foi aprovado pela hierarquia da PFE. Moreira pede vista.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, declara nulidade do Despacho 3880/2015 e devolve à área técnica",
+     "ts": "0:37:16",
+     "confianca": "alta",
+     "justificativa": "autotutela (Súmulas 346 e 473 do STF; art. 53 da Lei 9.784); anulação motivada por erro de metodologia não é vício de legalidade"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede vista",
+     "ts": "0:52:01",
+     "confianca": "alta",
+     "justificativa": "com vênia ao relator"
+    }
+   ]
+  },
+  {
+   "id": "3.3",
+   "ts": "0:56:24",
+   "processo": "53500.001880/2014",
+   "interessado": "Claro S/A (sucessora da Embratel)",
+   "assunto": "Recurso contra Despacho Decisório 101/2018 que aplicou multa de R$ 3.492.061,25 por infrações ao regulamento do STFC e ao regulamento geral de portabilidade",
+   "tema": [
+    "fiscalização e sanções",
+    "portabilidade",
+    "STFC",
+    "recursos administrativos"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Aquino vota por conhecer, negar provimento, afastar nulidade e insignificância e reformar de ofício o valor para R$ 3.490.867,42 (erro no fator tempo), além de determinar à SCO verificar cumprimento do cancelamento e ressarcimento. Campelo pede vista (relação com o item 5.3 de sua pauta, conforme legenda).",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, nega provimento e reforma de ofício o valor",
+     "ts": "1:00:00",
+     "confianca": "media",
+     "justificativa": "infrações caracterizadas; infração de direitos dos usuários, no mínimo média; advertência só para infração leve; infração sistêmica atinge toda a base"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "1:30:36",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.6",
+   "ts": "1:30:51",
+   "processo": "53500.040180/2017",
+   "interessado": "Estelle Comércio de Presentes Ltda.",
+   "assunto": "Recurso contra Despacho Decisório 879/2018 que manteve multa de R$ 43.600 por comercialização de rastreadores GPS não homologados",
+   "tema": [
+    "fiscalização e sanções",
+    "homologação de produtos",
+    "recursos administrativos"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Aquino propõe negar provimento e reduzir a multa de ofício para R$ 27.500 (teto para microempresa, infração leve). Campelo pede vista focada na dosimetria/gradação leve.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, nega provimento e reduz multa para R$ 27.500",
+     "ts": "1:35:00",
+     "confianca": "media",
+     "justificativa": "materialidade provada por nota fiscal e PADO anterior da HG Bertan; infração leve; teto para porte micro"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "1:43:37",
+     "confianca": "alta",
+     "justificativa": "analisar a dosimetria e se a infração é leve"
+    }
+   ]
+  },
+  {
+   "id": "3.7",
+   "ts": "1:44:53",
+   "processo": "53504.008161/2017",
+   "interessado": "Fábio Vieira ME",
+   "assunto": "Recurso contra Despacho Decisório 856/2018 que manteve sanção por comercialização de produtos não homologados",
+   "tema": [
+    "fiscalização e sanções",
+    "homologação de produtos",
+    "recursos administrativos"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Caso análogo ao 3.6, com dois equipamentos e porte diferente; Aquino propõe negar provimento e reduzir a multa para R$ 10.620 aplicando uma única multa. Campelo mantém o pedido de vista.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, nega provimento e reduz multa para R$ 10.620",
+     "ts": "1:45:00",
+     "confianca": "media",
+     "justificativa": "aplicação correta da metodologia: uma só multa por mesma tipificação"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "mantém pedido de vista",
+     "ts": "1:48:38",
+     "confianca": "media",
+     "justificativa": "mesma questão do item anterior"
+    }
+   ]
+  },
+  {
+   "id": "5.1",
+   "ts": "1:49:03",
+   "processo": "53500.002280/2011",
+   "interessado": "Claro S/A (sucessora da Embratel)",
+   "assunto": "Recurso contra Despacho Decisório 43/2017 que aplicou multa de R$ 54.814.949,10 por descumprimento do PGMQ (Res. 341/2003) e do regulamento de indicadores de qualidade do STFC, em especial a exigência de lojas de atendimento presencial; sustentação oral de André Serrão Borges Sampaio",
+   "tema": [
+    "fiscalização e sanções",
+    "STFC",
+    "qualidade (PGMQ)",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "provido/negado (sem divergência): negado provimento, com ressalvas de Aquino",
+   "resumo_voto": "A Claro alegou inaplicabilidade do art. 32 do PGMQ à longa distância, abolição da obrigação, bis in idem, isonomia e proporcionalidade. Campelo mantém a multa: exigência vale para concessionárias de LD, sem prova de loja alguma no período (até ago/2009), PFE afasta bis in idem, tempus regit actum. Aquino acompanha mas sem comprometer-se em caráter permanente e admite que a multa poderia ser até maior.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:05:00",
+     "confianca": "media",
+     "justificativa": "infração grave e assumida pela prestadora; não há bis in idem; sem prova de força maior; insignificância inaplicável"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "2:27:23",
+     "confianca": "baixa",
+     "justificativa": "infrações claras; decisão judicial citada trata de parte do universo"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator, sem se comprometer em caráter permanente",
+     "ts": "2:42:02",
+     "confianca": "media",
+     "justificativa": "não consta nenhuma loja no período; multa talvez generosa; admite rever o entendimento",
+     "tom": "ponderado"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "2:43:18",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator na integralidade",
+     "ts": "2:44:19",
+     "confianca": "baixa",
+     "justificativa": "multa foi dada no teto do regulamento; sem comparar multa e custo de cumprimento"
+    }
+   ]
+  },
+  {
+   "id": "5.6",
+   "ts": "2:45:28",
+   "processo": "53542.002498/2009",
+   "interessado": "Claro S/A",
+   "assunto": "Recurso contra o Ato 5577/2012 (Superintendência de Serviços Privados) que aplicou advertência e multa de R$ 170.758,39 por descumprimento do regulamento do SMP; sustentação oral de Ana Cláudia Beppu dos Santos Oliveira",
+   "tema": [
+    "fiscalização e sanções",
+    "SMP",
+    "recursos administrativos",
+    "prescrição",
+    "reformatio in pejus",
+    "sustentação oral"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada: provimento parcial, com majoração de ofício da multa",
+   "resumo_voto": "Relator (novo sorteio após renúncia do conselheiro anterior) reconhece prescrição quanto ao art. 10, inc. XIX do RSMP, aplica atenuante de confissão (art. 23 §1º), reenquadra uma infração, não conhece petição extemporânea (Súmula 21), afasta prescrição intercorrente e majora de ofício a multa de R$ 170.758,39 para R$ 10.450.226,73 (erro material na ROL), remetendo à Corregedoria a prescrição. Propõe sumular a possibilidade de reforma para pior.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, parcial provimento e majora multa de ofício",
+     "ts": "2:59:19",
+     "confianca": "media",
+     "justificativa": "erro material na ROL da claro 2009; amplitude de revisão no recurso (art. 64 Lei 9.784; parecer PFE)"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "3:11:56",
+     "confianca": "baixa",
+     "justificativa": "aumento decorre de erro de cálculo; sem prescrição intercorrente"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "3:15:13",
+     "confianca": "baixa",
+     "justificativa": "petição da empresa interrompeu prescrição; processo administrativo tem cognição ampla"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "3:16:00",
+     "confianca": "baixa",
+     "justificativa": "reformatio in pejus é própria do processo civil; cognição ampla no administrativo"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "3:19:30",
+     "confianca": "baixa",
+     "justificativa": "rever de ofício é prerrogativa do colegiado, para mais ou para menos"
+    }
+   ]
+  },
+  {
+   "id": "5.7",
+   "ts": "3:20:14",
+   "processo": "53500.018781/2006",
+   "interessado": "Telefônica Brasil S/A",
+   "assunto": "Recurso contra Despacho Decisório 4129/2013 que aplicou sanção por óbice à atividade de fiscalização (multa de R$ 2.625.000 mantida na proposta)",
+   "tema": [
+    "fiscalização e sanções",
+    "obstrução à fiscalização",
+    "recursos administrativos"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada: conhecido e negado provimento",
+   "resumo_voto": "Aquino, que havia pedido vista para divergir, abdica da divergência após conversar com as assessorias e passa a concordar com o relator. Campelo conhece do recurso contra o despacho 5151/2011, nega provimento e mantém multa de R$ 2.625.000.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "3:20:30",
+     "confianca": "media",
+     "justificativa": "mantém a multa de R$ 2.625.000"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: abdica da divergência e acompanha o relator",
+     "ts": "3:20:14",
+     "confianca": "alta",
+     "justificativa": "após conversa com as assessorias"
+    }
+   ]
+  },
+  {
+   "id": "5.10",
+   "ts": "3:22:56",
+   "processo": "53500.010820/2012",
+   "interessado": "Brasil Telecom S/A (Oi)",
+   "assunto": "Recurso contra Despacho Decisório 114/2017 que aplicou multa de R$ 65.963,68 por descumprimento do regulamento geral de interconexão (demora na oferta pública de interconexão)",
+   "tema": [
+    "fiscalização e sanções",
+    "interconexão",
+    "recursos administrativos",
+    "recuperação judicial"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Campelo propõe negar provimento, reformar de ofício a multa para R$ 62.153,32 (atualização da ROL) e retificar o despacho (razão social). Aquino, que destacou o item, pede vista; dúvida é só quanto à ROL.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, nega provimento e reforma de ofício a multa",
+     "ts": "3:23:30",
+     "confianca": "media",
+     "justificativa": "atualização da ROL na metodologia"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "3:26:06",
+     "confianca": "alta",
+     "justificativa": "dúvida quanto à ROL; mesma questão do 5.11"
+    }
+   ]
+  },
+  {
+   "id": "5.11",
+   "ts": "3:27:50",
+   "processo": "53500.010824/2012",
+   "interessado": "Telemar Norte Leste S/A",
+   "assunto": "Recurso contra Despacho Decisório 152/2017 que aplicou sanção por descumprimento do regulamento geral de interconexão",
+   "tema": [
+    "fiscalização e sanções",
+    "interconexão",
+    "recursos administrativos"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Pedido de vista de Aquino estendido ao 5.11 por ser idêntico ao 5.10, sem leitura do voto.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "3:27:23",
+     "confianca": "media",
+     "justificativa": "mesma situação do item 5.10"
+    }
+   ]
+  },
+  {
+   "id": "5.19",
+   "ts": "3:28:20",
+   "processo": "53500.006989/2017",
+   "interessado": "SPR / SOR (Anatel)",
+   "assunto": "Consulta pública sobre a proposta de reavaliação da regulamentação de uso de faixas de radiofrequências para rádio enlaces",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "espectro / rádio enlaces",
+    "5G"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada: submetido a consulta pública por 60 dias",
+   "resumo_voto": "Consolida 24 normativos em uma resolução, padroniza condições de uso e inclui novas subfaixas (30 a 175 GHz, cerca de 66 GHz, 3,5 vezes o atual) para 5G; prazo de 60 dias, maior que o usual, pelo volume de normativos.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, submete à consulta pública por 60 dias",
+     "ts": "3:28:31",
+     "confianca": "alta",
+     "justificativa": "simplificação regulatória, alinhamento ao planejamento estratégico e preparação para 5G"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "3:33:34",
+     "confianca": "baixa",
+     "justificativa": "simplificação de normativos e importância para o 5G"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "3:34:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "3:34:35",
+     "confianca": "baixa",
+     "justificativa": "proposta em sintonia com a área técnica e a PFE"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator sem ressalvas",
+     "ts": "3:34:39",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "encerramento",
+   "ts": "3:35:09",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Encerramento: proposta de manter as reuniões às 10h das quintas-feiras; próxima reunião em 25/04",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Um conselheiro sugere manter o horário das 10h nas próximas reuniões; presidente concorda em reconsiderar o horário tradicional das 15h.",
+   "votos": []
+  }
+ ],
+ "retirados": [
+  "2.3 (Diniz)",
+  "3.4 (Aquino)",
+  "4.1 e 4.9 (Moreira)",
+  "5.13 (Campelo)"
+ ],
+ "limites_da_analise": [
+  "Legenda sem separação de falantes: atribuição de votos de acompanhamento aos conselheiros é inferida pela fala e pelos itens destacados; confiança baixa/média.",
+  "Presidente da sessão (Leonardo Euler) inferido por mandatos.json (Presidente do Conselho Diretor de 05/11/2018 a 04/11/2021) e pela condução da sessão.",
+  "O cabeçalho automático lista Otavio Rodrigues como falante, mas ele renunciou (menção no item 5.6); não foi considerado presente.",
+  "A legenda erra datas e números (diz 'abril de 2009'); a data da reunião é 04/04/2019 pelo cabeçalho.",
+  "Itens 1.2 (TAC) e conteúdo do bloco não são legíveis; processo 3.3 e razões do pedido de vista de Campelo incertos.",
+  "Resultado final dos itens 5.1, 5.6, 5.7 e 5.19 pelas proclamações ('conhece e nega provimento...'); nomes de empresas e números de processos podem estar errados na legenda.",
+  "Itens 5.20 e 5.21 e 2.17, 3.10, 3.11 só aparecem como pedidos de prorrogação de vista; sem deliberação."
+ ]
+}

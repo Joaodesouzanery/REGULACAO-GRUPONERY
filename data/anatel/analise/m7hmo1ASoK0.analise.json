@@ -1,0 +1,668 @@
+{
+ "meta": {
+  "video_id": "m7hmo1ASoK0",
+  "fonte": "legenda automática do YouTube; texto corrido sem marcadores, ts obtidos por busca de frases na transcrição; falantes atribuídos por contexto; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "893",
+  "data": "2020-11-26",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Leonardo Euler (Presidente)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Baigorri",
+   "Abraão Balbino"
+  ],
+  "ausentes": [
+   "Vicente Aquino"
+  ],
+  "observacoes": [
+   "Encerrada às ~6:35 do vídeo (cerca de 6h30 de sessão); intervalo de 10 minutos em torno de 4:42.",
+   "Primeira reunião de Abraão Balbino e Silva como conselheiro (relator dos itens 52, 51 e 56/57). Ele se absteve de votar a parte principal do TAC Algar por ter participado da comissão de negociação.",
+   "Moisés Moreira presidiu a reunião com falta de energia (usou celular e baterias).",
+   "Vicente Aquino, relator dos itens vista 4, 7 e 8, não estava presente."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta",
+   "ts": "0:04:47",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Abertura da 893ª reunião; registro do presidente sobre a aprovação no Congresso dos PLs do FUST e de internet das coisas (máquina a máquina); aprovação da ata da 892ª reunião (29/10/2020)",
+   "tema": [
+    "institucional",
+    "FUST",
+    "internet das coisas",
+    "ata"
+   ],
+   "relator": "",
+   "resultado": "informe sem deliberação (ata da 892ª aprovada sem objeção: «todos de acordo»)",
+   "resumo_voto": "Euler celebra os dois marcos legais, agradece ao Congresso e à frente parlamentar agropecuária e destaca a lacuna de infraestrutura de transporte e acesso de banda larga. Ata 892 proposta e aprovada sem objeção.",
+   "votos": []
+  },
+  {
+   "id": "destaques e bloco",
+   "ts": "0:09:40",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Destaques, retiradas de pauta, pedidos de vista e itens aprovados em bloco (pauta de 57 itens)",
+   "tema": [
+    "procedimento",
+    "itens de bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada (bloco, sem leitura; ver observações)",
+   "resumo_voto": "Secretária anuncia destaques: Campelo itens 9, 10 e 11; Moisés itens 19 e 34 (manifestação oral); retiradas de pauta dos itens 40 (Baigorri), 44 e 54 (Abraão); inversão do 52 antes do 51; apresentação conjunta de 56 e 57. Prorrogação de vista: 90 dias (pedidos 1 e 2), 60 dias pelo presidente (pedido 3) e 120 dias por Moisés (pedido 5). Aprovados em bloco por unanimidade os itens 1 a 8, 12 a 18, 20 a 33, 35 a 39, 41 a 43, 45 a 50 e 53 e 55 segundo a legenda; os demais pedidos de vista (4, 6, 7, 8) foram deliberados na sessão.",
+   "votos": []
+  },
+  {
+   "id": "19",
+   "ts": "0:12:45",
+   "processo": "53500.0?4117/2019 (número incerto na legenda)",
+   "interessado": "Telefônica Brasil S.A. (sucessora da Vivo)",
+   "assunto": "Prorrogação do direito de uso de radiofrequências na faixa de 800 MHz (SMP, estado do Rio de Janeiro), com sustentação oral da Telefônica",
+   "tema": [
+    "telecom_outorga",
+    "prorrogação de radiofrequência",
+    "SMP 850/800 MHz",
+    "VPL / preço público",
+    "sustentação oral"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado sem divergência registrada (presidente: «aprovada por unanimidade»; Campelo com ressalvas de mérito)",
+   "resumo_voto": "Prorroga até 29/11/2028 sem exclusividade (RJ); preço por VPL conforme acórdão 510/2020; SPR fixa preço e compromissos de investimento; ato com cláusula de extinção automática se o termo não for assinado. Argumentos da Telefônica (prazo de 20 anos, fórmula do regulamento, direito de escolha entre pagar ou investir) rebatidos por já decididos no processo geral.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova",
+     "ts": "0:13:36",
+     "justificativa": "prorrogação até 29/11/2028 para reorganizar a faixa; VPL e compromissos já definidos no processo geral (acórdão 510/2020)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator, com ressalvas",
+     "ts": "0:50:56",
+     "justificativa": "discorda do critério VPL (esperava 2% da receita) e do prazo de 2028, mas acompanha por colegialidade; vê o mercado secundário como alternativa à retomada da faixa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "0:53:58",
+     "justificativa": "concorda com o relator; reconsideração do processo geral está em seu gabinete",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Abraão Balbino",
+     "voto": "acompanha o relator",
+     "ts": "0:54:57",
+     "justificativa": "matéria bem calibrada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha (proclama aprovada por unanimidade)",
+     "ts": "0:55:42",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "34",
+   "ts": "0:56:15",
+   "processo": "53500.028297/2009",
+   "interessado": "TIM Celular S.A.",
+   "assunto": "Recurso contra multa por obstrução à atividade de fiscalização (datas de ativação de estações no RJ), com sustentação oral e prescrição alegada",
+   "tema": [
+    "fiscalizacao_sancoes",
+    "obstrução à fiscalização",
+    "prescrição intercorrente",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "provido/negado (sem divergência): recurso conhecido e não provido",
+   "resumo_voto": "Rejeita prescrição (atos da PFE e despacho manuscrito são atos de impulso/apuração) e nulidade; mantém multa por infração formal; cálculo revisto pelo informe 117/2020 (grupo 1, abrangência até 15%).",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:23:05",
+     "justificativa": "prescrição afastada: atos de impulso e de apuração; processo administrativo é informal; óbice é infração formal",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:36:37",
+     "justificativa": "reforça validade do ato manuscrito da PFE e distingue precedente próprio (análise 20/2019)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Abraão Balbino",
+     "voto": "acompanha o relator",
+     "ts": "1:37:23",
+     "justificativa": "informalidade do processo administrativo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha (proclama conhecimento e não provimento)",
+     "ts": "1:38:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:38:22",
+   "processo": "53500.016759/2019",
+   "interessado": "Superintendência de Controle de Obrigações",
+   "assunto": "Alteração da metodologia de cálculo do valor base das multas por infrações a direitos e garantias dos usuários (Portaria 791/2014); proposta de consulta pública de 45 dias",
+   "tema": [
+    "fiscalizacao_sancoes",
+    "metodologia de multa",
+    "direitos do usuário",
+    "consulta pública",
+    "regulamentação"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Baigorri)",
+   "resumo_voto": "Relator propõe ajustar fatores dano e tempo e a tabela de condutas e submeter à consulta pública por 45 dias. Baigorri pede vista para avaliar proposta alternativa e promete trazer posição na reunião do dia 17.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, propõe consulta pública de 45 dias",
+     "ts": "1:38:22",
+     "justificativa": "fator dano com maior peso; valores de tempo de 0,2 a 0,4",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista",
+     "ts": "1:44:50",
+     "justificativa": "avaliar proposta alternativa com sua equipe; compromete-se a votar dia 17",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:45:53",
+   "processo": "53500.061949/2017",
+   "interessado": "Anatel (SRC)",
+   "assunto": "Revisão do Regulamento Geral de Direitos do Consumidor de serviços de telecomunicações (RGC): consulta pública de 90 dias, audiência em Brasília e cautelar de suspensão do art. 40",
+   "tema": [
+    "regulamentação",
+    "direito do consumidor",
+    "RGC",
+    "consulta pública",
+    "autorregulação (SART/SITE)",
+    "atendimento digital"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Cria a figura da oferta (fim do empilhamento de ofertas), etiqueta padrão, downgrade e atendimento digital, fim do dever de atendimento presencial (art. 40 suspenso cautelarmente; petição da Oi acolhida), vedação de telemarketing sem consentimento; acompanhamento da autorregulação do setor. Texto final ao Conselho no 1º semestre de 2022.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova consulta pública",
+     "ts": "1:45:53",
+     "justificativa": "proteção do consumidor com foco digital; acompanhar a autorregulação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "2:09:00",
+     "justificativa": "elogia a autorregulação e a regulação responsiva; reforça o empoderamento do consumidor",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente",
+     "ts": "2:15:47",
+     "justificativa": "política pública (Decreto 9.612) prevê incentivo à autorregulação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:16:01",
+     "justificativa": "apoia a simplificação e a autorregulação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Abraão Balbino",
+     "voto": "acompanha integralmente",
+     "ts": "2:19:24",
+     "justificativa": "problema do empilhamento de ofertas; simplificação empodera usuários",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "2:25:35",
+   "processo": "53500.040174/2018",
+   "interessado": "Concessionárias do STFC",
+   "assunto": "Revisão dos contratos de concessão do STFC (local, LDN e LDI) e do PGMU 2021-2025: minutas finais, metas de fibra óptica no lugar do acesso fixo sem fio 4G",
+   "tema": [
+    "telecom_outorga",
+    "STFC concessão",
+    "PGMU",
+    "metas de universalização",
+    "backhaul de fibra"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aprova minutas de contratos e PGMU 2021-2025 (envio ao Conselho Consultivo e ao Ministério das Comunicações); troca das metas de SFS 4G por backhaul de fibra em municípios sem rede; sem nova consulta pública; petição da Oi não conhecida (sigilo).",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova",
+     "ts": "2:26:32",
+     "justificativa": "declínio da telefonia fixa; adaptação para autorização fica em outro processo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Abraão Balbino",
+     "voto": "acompanha o relator",
+     "ts": "2:46:33",
+     "justificativa": "segue o caminho pós lei 13.879",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:46:46",
+     "justificativa": "comentários de seu gabinete incorporados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator integralmente",
+     "ts": "2:46:59",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha na íntegra",
+     "ts": "2:47:34",
+     "justificativa": "metas de móvel migram para o edital de 700 MHz",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "vista 4",
+   "ts": "2:49:18",
+   "processo": "53500.019042/2015",
+   "interessado": "Algar Telecom S.A.",
+   "assunto": "Proposta de TAC (direitos dos usuários, fiscalização e compromissos adicionais); Algar pediu retirada de 9 processos já negociados",
+   "tema": [
+    "fiscalizacao_sancoes",
+    "TAC",
+    "termo de ajustamento de conduta",
+    "direitos do usuário",
+    "interrupções",
+    "cobertura 4G"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por maioria (vencido: Emmanoel Campelo, na premissa principal)",
+   "resumo_voto": "Relator (ausente) aceitava retirar os processos; vista de Campelo divergiu: retirada tardia é abusiva e o TAC deveria ser firmado como aprovado (acórdão 401/2019 e TCU 618/2020). Moisés acompanhou o relator com ajustes (substituição de locais já atendidos, multa a 100% do VR, nova interpretação do art. 10 do RTAC só para negociações em curso). Maioria seguiu Moisés; Campelo, vencido, acompanhou os itens B, C e D.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista, diverge: não admite a retirada dos processos; vencido na premissa principal",
+     "ts": "2:50:00",
+     "justificativa": "retirada após aprovação frustra expectativas, reduz VR em 40% e compromissos adicionais em 58%; TAC deve ser firmado nos termos do acórdão 401/2019",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com ajustes",
+     "ts": "3:23:43",
+     "justificativa": "aceita a retirada, mas fixa interpretação para o futuro: desistência só até o envio ao Conselho; ajusta compromissos e multa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator com os ajustes de Moisés",
+     "ts": "3:44:11",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Abraão Balbino",
+     "voto": "acompanha Moisés (alíneas B, C e D) / sem voto na parte principal",
+     "ts": "3:44:42",
+     "justificativa": "participou da comissão de negociação; votou apenas os acréscimos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator com os ajustes de Moisés",
+     "ts": "3:47:52",
+     "justificativa": "transformar contencioso em investimento produtivo; elogia vista de Campelo",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "vista 6",
+   "ts": "3:52:40",
+   "processo": "53500.026821/2014",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso contra multa por descumprimento de obrigações de direitos dos usuários do STFC (ressarcimento em dobro); agravante de número significativo de usuários",
+   "tema": [
+    "fiscalizacao_sancoes",
+    "recursos administrativos",
+    "multa",
+    "agravante número significativo de usuários",
+    "STFC"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado por maioria (vencidos: Moisés Moreira e Leonardo Euler)",
+   "resumo_voto": "Recurso conhecido e parcialmente provido, mantendo a agravante de número significativo de usuários (38.475 atingidos). Moisés (vista) divergiu: 0,36% da base não é significativo e propunha multa de R$ 555.563,20.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, mantém a agravante",
+     "ts": "3:52:40",
+     "justificativa": "número absoluto de usuários é significativo; caso a caso",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "voto-vista: diverge (afasta a agravante), pede multa de R$ 555.563,20",
+     "ts": "3:54:00",
+     "justificativa": "interpretações gramatical, sistemática e teleológica: 0,36% da base não é significativo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Abraão Balbino",
+     "voto": "acompanha o relator",
+     "ts": "4:08:10",
+     "justificativa": "pragmatismo; sugere estudo para objetivar o critério",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "4:11:47",
+     "justificativa": "só o caso concreto permite aferir a significância",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "vencido (com Moisés)",
+     "ts": "4:12:45",
+     "justificativa": "reconhece que a discussão deve evoluir no Raso",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista 7",
+   "ts": "4:13:39",
+   "processo": "53500.024644/2019",
+   "interessado": "Multicabo Televisão Ltda. (Várzea Grande/MT)",
+   "assunto": "Descumprimento de prazo adicional de implantação de rede de TV a cabo; multa e natureza da infração",
+   "tema": [
+    "fiscalizacao_sancoes",
+    "TV a cabo",
+    "multa",
+    "infração permanente",
+    "recursos administrativos"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada (prevalece o voto-vista de Moisés: multa de R$ 21.424,45)",
+   "resumo_voto": "Moisés concorda com a caracterização, mas diverge da natureza permanente: o período vai de 03/06/2019 a 16/09/2020 (15 meses), resultando em multa de R$ 21.424,45.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "voto-vista: diverge parcialmente (infração não permanente; multa R$ 21.424,45)",
+     "ts": "4:15:00",
+     "justificativa": "descumprimento de determinação do Conselho é infração distinta do contrato; período de 15 meses",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha Moisés",
+     "ts": "4:23:58",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha Moisés",
+     "ts": "4:24:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha Moisés",
+     "ts": "4:24:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Abraão Balbino",
+     "voto": "acompanha Moisés",
+     "ts": "4:24:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista 8",
+   "ts": "4:24:36",
+   "processo": "53500.0?0041/2019 (número incerto na legenda)",
+   "interessado": "ViaSat Brasil Participações Ltda.",
+   "assunto": "Direito de exploração do satélite estrangeiro ViaSat-3 (70° W, banda Ka)",
+   "tema": [
+    "satelite_radiodifusao",
+    "direito de exploração de satélite",
+    "coordenação orbital",
+    "telecom_outorga"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada (indeferido)",
+   "resumo_voto": "Indefere por não atendimento do inciso II do art. 12 do RDS (falta de coordenação com a rede brasileira da Claro, BSAT-1C2). A empresa pode retomar o pedido (nova posição ou coordenação).",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "voto-vista: acompanha o relator, indefere",
+     "ts": "4:25:22",
+     "justificativa": "coordenação prévia é requisito; ordem na fila da UIT não se sobrepõe a outorgas brasileiras",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "4:39:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (e voto de Moisés)",
+     "ts": "4:40:00",
+     "justificativa": "registra que os demais requisitos foram atendidos e que o regulamento geral de satélites está na agenda",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "52",
+   "ts": "5:05:44",
+   "processo": "53500.012171/2019",
+   "interessado": "Anatel (SOR)",
+   "assunto": "Atualização do PDFF e das atribuições decorrentes da CMR-2019; novo regulamento de condições de uso de RF; consulta pública de 45 dias",
+   "tema": [
+    "telecom_outorga",
+    "espectro",
+    "PDFF",
+    "CMR-2019",
+    "consulta pública",
+    "regulamentação"
+   ],
+   "relator": "Abraão Balbino",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Submete à consulta pública por 45 dias três resoluções (PDFF, regulamento de uso de RF, cumprimento de resoluções do Mercosul); sem mudar a faixa de 850 MHz (rifarme).",
+   "votos": [
+    {
+     "diretor": "Abraão Balbino",
+     "voto": "relator, aprova consulta pública",
+     "ts": "5:05:44",
+     "justificativa": "alinhamento com Mercosul e CMR-19; 850 MHz fora do escopo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha (fala com conexão ruim)",
+     "ts": "5:07:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente",
+     "ts": "5:07:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha (proclama)",
+     "ts": "5:08:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "51",
+   "ts": "5:11:33",
+   "processo": "53500.014780/2020",
+   "interessado": "SPR",
+   "assunto": "Agenda regulatória 2021-2022 e revisão da agenda 2019-2020",
+   "tema": [
+    "regulamentação",
+    "agenda regulatória",
+    "planejamento",
+    "PGMC",
+    "regulação normativa"
+   ],
+   "relator": "Abraão Balbino",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aprova 31 iniciativas (redução de 36%), com PGMC adiado um ano (AIR no 1º semestre de 2022 para avaliar 5G, novo regulamento de espectro e consolidações), exclusão de iniciativas concluídas e atesta cumprimento das determinações do despacho ordinatório.",
+   "votos": [
+    {
+     "diretor": "Abraão Balbino",
+     "voto": "relator, aprova",
+     "ts": "5:11:33",
+     "justificativa": "previsibilidade e transparência; PGMC só após leilão 5G e mudanças de mercado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha integralmente",
+     "ts": "5:31:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "5:34:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente",
+     "ts": "5:35:06",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "56/57",
+   "ts": "5:36:22",
+   "processo": "53500.029497/2014 e processo do item 57 (número incompleto na legenda)",
+   "interessado": "Algar, Claro, Telefônica e TIM (recorrentes); EAD/GIRED",
+   "assunto": "Recursos contra deliberações do GIRED (66ª reunião) e projetos adicionais com o saldo remanescente da EAD (redistribuição de canais de TV e digitalização)",
+   "tema": [
+    "satelite_radiodifusao",
+    "TV digital",
+    "EAD / GIRED",
+    "saldo remanescente",
+    "recursos administrativos",
+    "backbone Amazônia (PAIS)",
+    "telecom_outorga"
+   ],
+   "relator": "Abraão Balbino",
+   "resultado": "aprovado sem divergência registrada (recursos negados; atesto parcial; projetos aprovados)",
+   "resumo_voto": "Nega provimento aos recursos (sem impedimento do presidente do GIRED); atesta 9 obrigações da EAD e reserva R$ 297 milhões; aprova projeto de radiodifusão e projeto PAIS (fibra na Amazônia, condicionado a esclarecimentos do MCom); reprova bloqueadores em presídios e 4G em 700 MHz; libera R$ 658 mi + kits e R$ 162 mi na etapa 1, etapa 2 em 15/05/2022; prestadoras não são obrigadas a novos aportes.",
+   "votos": [
+    {
+     "diretor": "Abraão Balbino",
+     "voto": "relator, nega provimento e aprova projetos",
+     "ts": "6:09:00",
+     "justificativa": "aderência à Portaria MCTIC 6370/2019; prioridade a kits e transmissoras de TV digital; liberação em duas etapas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente",
+     "ts": "6:17:00",
+     "justificativa": "presidiu o GIRED; elogia a proposta factível",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha na íntegra",
+     "ts": "6:19:49",
+     "justificativa": "pergunta se a etapa 2 volta ao Conselho; relator aceita",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente",
+     "ts": "6:22:00",
+     "justificativa": "elogia a condução do relator em sua primeira reunião",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha (voto favorável)",
+     "ts": "6:25:14",
+     "justificativa": "execução com governança e economicidade; PAIS exige estruturação pelo MCom",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "40",
+   "motivo": "retirada de pauta pelo gabinete de Baigorri (conforme secretária)"
+  },
+  {
+   "id": "44",
+   "motivo": "retirada de pauta pelo gabinete de Abraão Balbino"
+  },
+  {
+   "id": "54",
+   "motivo": "retirada de pauta pelo gabinete de Abraão Balbino"
+  }
+ ],
+ "limites_da_analise": [
+  "Abraão Balbino e Silva não consta na lista canônica do config; usado como dito na legenda (Abraão), registrado como Abraão Balbino.",
+  "Presidente da sessão: Leonardo Euler, identificado pela fala de abertura e por mandatos.json (Presidente até 04/11/2021); votos dele por inferência, confiança media.",
+  "Legenda em parágrafo único sem marcadores: ts obtidos por busca de frases na transcrição e atribuição de falantes por contexto; votos de seguidores aproximados.",
+  "Item 19: número do processo incerto na legenda (…4117/2019). Vista 8: número incerto (53500.0?0041/2019). Item 57: processo não legível; legenda cita 53 e 57 mas a pauta anunciava 56 e 57 em apresentação conjunta.",
+  "Item 51: um voto de acompanhamento («Boa noite Presidente») não pôde ser atribuído com segurança (Campelo ou Baigorri): «não identificado».",
+  "Itens de bloco (1 a 8, 12 a 18, 20 a 33, 35 a 39, 41 a 43, 45 a 50, 53, 55 e pedidos de vista 1 a 3 e 5) não foram lidos: sem votos individuais; a numeração anunciada pela secretária pode ter erros de legenda.",
+  "Item 6: Euler registra ficar vencido com Moisés; a legenda é ambígua e o rótulo é inferido.",
+  "Em vista 4, o relator Vicente Aquino está ausente; Baigorri e Abraão sem votos explícitos em parte dos itens (Baigorri em 52, 9 após vista; Campelo em vista 8 baixa)."
+ ]
+}

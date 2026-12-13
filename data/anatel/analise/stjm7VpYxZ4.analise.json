@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "video_id": "stjm7VpYxZ4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "884",
+  "data": "2020-05-14",
+  "formato": "não identificado",
+  "presidente_da_sessao": "Emmanoel Campelo (presidente substituto)",
+  "diretores_presentes": [
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Baigorri"
+  ],
+  "ausentes": [
+   "Leonardo Euler"
+  ],
+  "observacoes": [
+   "Leonardo Euler (Presidente) em licença; item 1 (falta de processos em pedido de vista) retirado de pauta.",
+   "Voto de pesar pelo servidor Nazim Miranda Freire (extrapauta), com manifestações de Moisés Moreira e Vicente Aquino.",
+   "Ata da 883ª reunião (30/04/2020) aprovada.",
+   "Itens 29 e 37 retirados de pauta a pedido do relator Moisés Moreira.",
+   "A transcrição termina logo após a concessão de vista no item 19 (cerca de 0:10:45); itens destacados seguintes, se houve, não constam."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta-pesar",
+   "ts": "0:01:08",
+   "processo": "",
+   "interessado": "Anatel",
+   "assunto": "Voto de pesar pelo falecimento do servidor Nazim Miranda Freire (Zaire)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Homenagem do Conselho Diretor; registro na ata solicitado.",
+   "votos": []
+  },
+  {
+   "id": "bloco-unanimidade",
+   "ts": "0:05:50",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens aprovados por unanimidade sem leitura: 1 e 13 (Vicente Aquino), 14, 18, 20, 28 (Emmanoel Campelo), 30, 36, 38 (Moisés Moreira), 39 e 53-c (Baigorri); numeração conforme legenda",
+   "tema": [
+    "bloco sem leitura"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Matérias aprovadas por unanimidade conforme anúncio da sessão.",
+   "votos": []
+  },
+  {
+   "id": "19",
+   "ts": "0:06:39",
+   "processo": "53554.002848/2017",
+   "interessado": "Município de Brumado (BA)",
+   "assunto": "Recurso contra decisão da Superintendência de Fiscalização (Despacho Decisório 886/2018) que manteve sanção por uso não autorizado de radiofrequência com interferência no SMP da Telefônica (uplink 850 MHz)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "radiofrequência / interferência",
+    "SMP"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Baigorri)",
+   "resumo_voto": "Relator propõe conhecer do recurso e negar provimento: município era responsável pela operação do repetidor, ainda que cedido pelo Estado da Bahia; sem provas contra materialidade/autoria; multa pela Portaria 788/2014.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, nega provimento",
+     "ts": "0:10:24",
+     "justificativa": "responsabilidade do município pela operação; infração caracterizada; multa proporcional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista",
+     "ts": "0:10:40",
+     "justificativa": "vista concedida ao conselheiro Baigorri",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "1",
+   "motivo": "Item da pauta de processos em pedido de vista retirado pelo presidente substituto em razão da licença do Presidente"
+  },
+  {
+   "id": "29",
+   "motivo": "retirado a pedido do relator Moisés Moreira"
+  },
+  {
+   "id": "37",
+   "motivo": "retirado a pedido do relator Moisés Moreira"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de itens e processo (53554.002848/2017) podem estar errados.",
+  "Quem pediu vista no item 19 não está claro; a legenda diz vista concedida a Baigorri.",
+  "Presidente da sessão inferido: Euler em licença; Campelo conduz como presidente substituto (fala 'presidente substituta' na legenda).",
+  "Transcrição curta, termina após o item 19; Vicente Aquino e Moisés Moreira só falam no voto de pesar.",
+  "Item de pesar e bloco registrados sem votos individuais."
+ ]
+}

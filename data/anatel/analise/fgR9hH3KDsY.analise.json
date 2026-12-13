@@ -1,0 +1,728 @@
+{
+ "meta": {
+  "video_id": "fgR9hH3KDsY",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "892",
+  "data": "2020-10-29",
+  "formato": "videoconferência (pandemia)",
+  "presidente_da_sessao": "Leonardo Euler (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Baigorri"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Primeira sessão de Carlos Baigorri como conselheiro efetivo (posse em 28/10/2020); homenagens iniciais e discurso de posse.",
+   "Ata 891 (8/10/2020) aprovada por todos (0:12:17).",
+   "Última sessão do mandato de Vicente Aquino (com expectativa de recondução); homenagens no encerramento.",
+   "Item 60 da pauta de Moisés Moreira retirado; item 16 destacado pelo presidente (salto na transmissão do YouTube).",
+   "Próxima reunião ordinária: 26/11/2020. Encerramento aproximado em 4:00:00 do vídeo."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco",
+   "ts": "0:13:34",
+   "processo": "",
+   "interessado": "vários",
+   "assunto": "Itens aprovados em bloco sem leitura: pauta do presidente (processo em vista 1, com prorrogação de vista por 120 dias; processo em vista 2, com prorrogação de diligência por 60 dias) e itens 1 a 6, 8, 10 a 15, 17 a 19, 21 a 26, 28 a 39, 42 a 49, 51, 52, 54, 55 a 59 e 61 a 68 das pautas de Vicente Aquino, Emmanoel Campelo e Moisés Moreira",
+   "tema": [
+    "bloco",
+    "institucional"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (secretária anuncia aprovação por unanimidade dos itens não destacados)",
+   "resumo_voto": "Itens não destacados, aprovados em bloco; disponíveis no site da Anatel após a reunião.",
+   "votos": []
+  },
+  {
+   "id": "27",
+   "ts": "0:15:58",
+   "processo": "53504.01176/2012",
+   "interessado": "Unifique(?) Soluções em Tecnologia da Informação Ltda (legenda: «unifai»)",
+   "assunto": "Recurso contra decisão da Superintendência de Fiscalização que manteve multa de R$ 30 milhões por exploração de STFC e SCM sem autorização (Shopping Metrô Santa Cruz e mais de 100 endereços); sustentação oral do Dr. Eduardo Augusto de Oliveira Ramirez (inversão de pauta)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "prestação não autorizada de STFC/SCM",
+    "sustentação oral",
+    "dosimetria da multa (RAOL, porte, vantagem auferida)"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "provido/negado (sem divergência): provimento parcial, multa reduzida (valor final inconsistente na legenda: cerca de R$ 2,6 milhões ou R$ 12,6 milhões)",
+   "resumo_voto": "Rejeita preliminares (ampliação do objeto, reserva de mercado, retroatividade do informe 261/2008), mantém a infração; acolhe em parte quanto à proporcionalidade: restringe a receita operacional líquida ao serviço de telecom, calcula por serviço (STFC grupo 3, SCM micro) e reduz a multa de R$ 30 milhões. Presidente registra que a recorrente saiu do negócio, transferido à Telefônica; relator responde que isso ocorreu 21 meses após a infração.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, conhece e dá parcial provimento",
+     "ts": "0:36:30",
+     "justificativa": "multa recalculada pela RAOL do serviço de telecom, por serviço e pela vantagem auferida; não há reserva de mercado nem retroatividade; infração mantida",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:48:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:48:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:48:51",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "0:49:20",
+     "justificativa": "registrou que o procurador esclareceu que a recorrente deixou o negócio, transferido à Telefônica",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista 3",
+   "ts": "0:51:07",
+   "processo": "53500.078752/2019 (parcial)",
+   "interessado": "Anatel (SPR)",
+   "assunto": "Reavaliação da regulamentação de serviços públicos de emergência e segurança de redes de comunicações (item 7 da agenda regulatória 2019/2020), em vista do presidente (reunião 883)",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "serviços de emergência",
+    "segurança de redes"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Em seu voto-vista, o presidente propõe converter a deliberação em diligência por 30 dias para a Superintendência de Planejamento e Regulamentação avaliar a razoabilidade de prazos de implementação.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: propõe converter em diligência (30 dias, SPR)",
+     "ts": "0:51:30",
+     "justificativa": "avaliar a razoabilidade dos prazos previstos para a futura implementação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, acompanha a proposta de diligência",
+     "ts": "0:52:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha",
+     "ts": "0:52:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha",
+     "ts": "0:52:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha",
+     "ts": "0:52:58",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista 4",
+   "ts": "0:53:24",
+   "processo": "53500.043916/2018",
+   "interessado": "Boaventura Empresa de Serviços de Acesso Condicionado Ltda",
+   "assunto": "Recurso contra ato da SOR que fixou preço público pela prorrogação do direito de uso de radiofrequências associado ao SeAC (adaptação de TVA); em vista do presidente (Ato 6752/2018); apregoado em conjunto com o outro pedido de vista",
+   "tema": [
+    "outorga",
+    "preço público por prorrogação de radiofrequência",
+    "TVA/SeAC",
+    "recurso administrativo",
+    "metodologia PPD/VPL (Acórdão 251/2014)"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "provido/negado (sem divergência): conhece e nega provimento",
+   "resumo_voto": "Voto-vista do presidente: metodologia (maior valor entre PPD e VPL, aprovada na reunião 750/2014) foi aplicada corretamente; colegialidade e segurança jurídica; acompanha os relatores e nega provimento.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: acompanha os relatores, nega provimento",
+     "ts": "0:54:30",
+     "justificativa": "metodologia do Acórdão 251/2014 aplicada sem críticas ao valor final; colegialidade e segurança jurídica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, mantém o voto",
+     "ts": "0:58:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "0:58:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha",
+     "ts": "0:58:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha, sem debate",
+     "ts": "0:58:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista 5",
+   "ts": "0:53:24",
+   "processo": "53500.063997/2017",
+   "interessado": "MCI TV do Brasil Ltda",
+   "assunto": "Recurso contra ato da SOR que fixou preço público pela prorrogação do direito de uso de radiofrequências associado ao SeAC (adaptação de TVA); em vista do presidente (Ato 6756/2018); apregoado em conjunto com o outro pedido de vista",
+   "tema": [
+    "outorga",
+    "preço público por prorrogação de radiofrequência",
+    "TVA/SeAC",
+    "recurso administrativo",
+    "metodologia PPD/VPL (Acórdão 251/2014)"
+   ],
+   "relator": "Baigorri",
+   "resultado": "provido/negado (sem divergência): conhece e nega provimento",
+   "resumo_voto": "Voto-vista do presidente: metodologia (maior valor entre PPD e VPL, aprovada na reunião 750/2014) foi aplicada corretamente; colegialidade e segurança jurídica; acompanha os relatores e nega provimento.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: acompanha os relatores, nega provimento",
+     "ts": "0:54:30",
+     "justificativa": "metodologia do Acórdão 251/2014 aplicada sem críticas ao valor final; colegialidade e segurança jurídica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:58:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "relator, mantém o voto",
+     "ts": "0:58:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha",
+     "ts": "0:58:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha, sem debate",
+     "ts": "0:58:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:00:26",
+   "processo": "53500.024644/(parcial)",
+   "interessado": "Multicabo Televisão Ltda",
+   "assunto": "PADO por descumprimento do prazo adicional de implantação de infraestrutura (home pass) em Várzea Grande (MT), TV a cabo",
+   "tema": [
+    "fiscalização e sanções",
+    "TV a cabo",
+    "home pass",
+    "caducidade x multa",
+    "outorga extinta"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Moisés Moreira)",
+   "resumo_voto": "Relator propõe substituir a caducidade (outorga já extinta em 2019) por multa, descaracteriza a infração de falta de atualização de informações e fixa multa em cerca de R$ 87 mil (valor incerto na legenda) por 61 meses de descumprimento.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aplica multa",
+     "ts": "1:02:30",
+     "justificativa": "outorga extinta, caducidade sem efeito prático; multa tem efeito pedagógico; infração grave pelo não atingimento da meta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede vista",
+     "ts": "1:10:03",
+     "justificativa": "pedido de vista concedido",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "s/n Oi Móvel",
+   "ts": "1:10:21",
+   "processo": "53557.391/(parcial)",
+   "interessado": "Oi Móvel S.A. (legenda: «o imóvel sa»; recuperação judicial)",
+   "assunto": "Recurso contra despacho da SCO que aplicou multa (cerca de R$ 17,9 milhões) por descumprimento do Regulamento de Gestão da Qualidade do SMP",
+   "tema": [
+    "fiscalização e sanções",
+    "qualidade do SMP (RGQ-SMP)",
+    "recurso administrativo",
+    "obrigação de fazer x multa",
+    "recuperação judicial"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Leonardo Euler)",
+   "resumo_voto": "Relator nega provimento, descaracteriza de ofício a infração ao indicador SMP4, converte infrações leves em advertência e reduz a multa para cerca de R$ 9,3 milhões; não converte em obrigação de fazer por causa da recuperação judicial.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, nega provimento e reforma de ofício",
+     "ts": "1:11:00",
+     "justificativa": "indicador SMP4 suspenso cautelarmente e descaracterizado; sem insignificância; obrigação de fazer inadequada por causa da recuperação judicial",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede vista",
+     "ts": "1:19:26",
+     "justificativa": "análise mais detida",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "1:19:40",
+   "processo": "53524.00743/2020",
+   "interessado": "Central TVA Televisão por Assinatura e Radiodifusão Ltda",
+   "assunto": "Recurso e proposta de convalidação do despacho decisório 113/2020 que indeferiu a prorrogação da autorização de uso de radiofrequência do serviço de TVA (Belo Horizonte)",
+   "tema": [
+    "outorga",
+    "TVA/SeAC",
+    "extinção de autorização de radiofrequência",
+    "convalidação de ato",
+    "recurso administrativo",
+    "cassação de outorga"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Leonardo Euler)",
+   "resumo_voto": "Relator nega provimento: o art. 37 par. 7 e 11 da Lei do SeAC condiciona a prorrogação à adaptação; autorização extinta em 12/03/2020; convalida o despacho (vício de competência) e determina à SOR avaliar processo de cassação.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, nega provimento e convalida",
+     "ts": "1:21:00",
+     "justificativa": "Lei 13.879/2019 não afasta a condição do art. 37 da Lei do SeAC; extinção por decurso de prazo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede vista",
+     "ts": "1:28:50",
+     "justificativa": "quer fazer análise mais detida",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "ts": "1:28:59",
+   "processo": "53500.0636/2011 (parcial)",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso contra multa por descumprimento de compromissos de abrangência dos editais 1 e 2/2007 (SMP) em três municípios",
+   "tema": [
+    "fiscalização e sanções",
+    "compromissos de abrangência",
+    "obrigação de fazer (4G)",
+    "regulação responsiva",
+    "recurso administrativo"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Moisés Moreira)",
+   "resumo_voto": "Relator nega provimento, classifica infrações como graves, afasta uma agravante e aplica atenuante (multa de cerca de R$ 6,2 milhões) e converte a multa em obrigação de fazer: 4G em 36 localidades (DF, MG, RJ, RO, RS, SC, TO).",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, nega provimento e converte em obrigação de fazer",
+     "ts": "1:30:30",
+     "justificativa": "regulação responsiva: efeito pedagógico e externalidade positiva maior que a multa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede vista",
+     "ts": "1:37:44",
+     "justificativa": "tem em seu gabinete processo semelhante em diligência e quer estudar outra tese",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "40",
+   "ts": "1:37:57",
+   "processo": "53500.060322/2017",
+   "interessado": "Anatel (SOR/SPR)",
+   "assunto": "Proposta de resolução da reavaliação regulatória para reduzir barreiras à Internet das Coisas e comunicações M2M (item 6 da agenda 2019/2020), com alterações no regulamento de MVNO, direitos do consumidor e portabilidade",
+   "tema": [
+    "regulação normativa",
+    "internet das coisas / M2M",
+    "SMP/MVNO",
+    "direitos do consumidor",
+    "portabilidade",
+    "agenda regulatória"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aprova a resolução: credenciada MVNO pode contratar com mais de uma prestadora origem (acordo entre as partes), IoT excluída de obrigações do consumidor e sujeita à portabilidade quando houver condições técnicas; determina atualização da cartilha da IoT, capacitação e estudo de home para M2M em 180 dias.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova",
+     "ts": "1:38:30",
+     "justificativa": "desonera IoT de carga regulatória que não faz sentido; mantém liberdade de negociação entre prestadoras",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "2:00:29",
+     "justificativa": "foi relator antes da consulta pública; contribuições do gabinete acatadas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente",
+     "ts": "2:00:59",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente",
+     "ts": "2:01:30",
+     "justificativa": "todas as contribuições do gabinete foram acatadas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha na íntegra",
+     "ts": "2:02:44",
+     "justificativa": "IoT terá impacto maior que o SMC; simplificação e supressão de carga regulatória",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "41",
+   "ts": "2:03:34",
+   "processo": "53500.21250/2015",
+   "interessado": "Anatel (SOR)",
+   "assunto": "Revisão da Portaria 785/2017 (plano de ação contra reforçadores de sinal do SMP): flexibiliza requisitos técnicos de certificação; encaminha sugestões da Ouvidoria à SPR",
+   "tema": [
+    "regulação normativa",
+    "reforçadores de sinal do SMP",
+    "certificação/homologação",
+    "cobertura móvel",
+    "ouvidoria"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Apenas a seletividade em subfaixa do SMP passa a ser exigida; operadora decide demais características; relatório da Ouvidoria vai à SPR para avaliação e possível item de agenda.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, altera o plano de ação",
+     "ts": "2:20:36",
+     "justificativa": "exigências propostas inviabilizam produtos simples e favorecem equipamentos clandestinos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "2:21:40",
+     "justificativa": "cumprimenta a Ouvidoria (Thiago Botelho)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente",
+     "ts": "2:22:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente",
+     "ts": "2:23:10",
+     "justificativa": "proposta alinhada com posição que adotou como conselheiro interino",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator, com ressalvas à fundamentação",
+     "ts": "2:23:50",
+     "justificativa": "ressalvas sobre possíveis interferências, mas apoia o encaminhamento à Superintendência",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista 6",
+   "ts": "2:25:09",
+   "processo": "53516.00264/2013",
+   "interessado": "Telefônica Brasil S.A. (sucessora da Global Village Telecom/GVT)",
+   "assunto": "Recurso contra multa por descumprimento dos arts. 19 e 104 par. 2 do RSTFC (verificação de dados do assinante e negativação); vistas de Campelo (reunião 882) e Vicente Aquino (reunião 890)",
+   "tema": [
+    "fiscalização e sanções",
+    "STFC",
+    "direitos do consumidor",
+    "recurso administrativo",
+    "obrigação de fazer em direitos de usuários"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado por maioria (vencido parcial: Emmanoel Campelo, quanto à natureza sistêmica da infração ao art. 19); proclamação confusa na legenda",
+   "resumo_voto": "Relator: provimento parcial, infração pontual e média, multa reduzida para cerca de R$ 2,8 milhões (valor com ruído). Campelo (voto-vista 21): infração procedimental/sistêmica e grave. Vicente (vistante): acompanha o relator e sugere estudar obrigação de fazer em casos de direitos dos usuários.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, mantém o voto (parcial provimento)",
+     "ts": "2:35:40",
+     "justificativa": "infração pontual; RSTFC omisso sobre o mecanismo de confirmação de dados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha o relator, com acréscimo",
+     "ts": "2:30:00",
+     "justificativa": "propõe que SCO e SRC estudem sanção de obrigação de fazer para ofensa a direitos dos usuários",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "diverge parcialmente (mantém voto-vista 21)",
+     "ts": "2:36:30",
+     "justificativa": "falha de procedimento padrão que afetou todos os assinantes: infração sistêmica; divergência só quanto a esse ponto, convergindo na ROL",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator com os acréscimos de Vicente",
+     "ts": "2:38:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator com os acréscimos de Vicente",
+     "ts": "2:39:00",
+     "justificativa": "legenda confusa quanto ao reconhecimento da infração como sistêmica",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista 7",
+   "ts": "2:39:48",
+   "processo": "53500.012188/2019",
+   "interessado": "Anatel (SPR)",
+   "assunto": "Proposta de resolução de revogação de normativos obsoletos (guilhotina regulatória, item 47 da agenda 2019/2020), em vista de Vicente Aquino (reunião 887)",
+   "tema": [
+    "regulação normativa",
+    "guilhotina regulatória",
+    "consulta pública",
+    "SeAC",
+    "STFC",
+    "SMP"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada: submetida a consulta pública por 60 dias",
+   "resumo_voto": "Vicente adere à proposta e acrescenta a revogação dos incisos 13, 18 e 23 do art. 73 do regulamento do SeAC e indicação das datas do DOU; relator acolhe os acréscimos.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, acolhe os acréscimos do vistante",
+     "ts": "2:50:00",
+     "justificativa": "economia processual; acréscimos são decorrência lógica de revogações já propostas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha o relator com acréscimos",
+     "ts": "2:44:00",
+     "justificativa": "revogar incisos 13, 18 e 23 do art. 73 do RSeAC (prazo de ativação, justificativa de interrupções, relação anual de entidades)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com os acréscimos",
+     "ts": "2:51:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator com os acréscimos",
+     "ts": "2:51:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator com os acréscimos",
+     "ts": "2:52:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista 8",
+   "ts": "2:53:20",
+   "processo": "53500.044911/2018",
+   "interessado": "Anatel (SOR)",
+   "assunto": "Revisão da regulamentação da faixa de 1427 a 1518 MHz (banda L) para uso pelo SMP/STFC/SCM/SLP, em vista de Vicente Aquino (reunião 887)",
+   "tema": [
+    "espectro / radiofrequência",
+    "faixa de 1,5 GHz",
+    "5G",
+    "regulação normativa",
+    "serviços legados (radioenlaces)",
+    "setor elétrico"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado por maioria (vencidos: Vicente Aquino e Baigorri)",
+   "resumo_voto": "Relator mantém proposta da área técnica (multiserviço, prioridade ao SLP no terço final, arranjos múltiplos, legados em caráter secundário). Vistante propõe arranjo único SDL, sem prioridade ao SLP e limpeza gradual da faixa (sem novos radioenlaces).",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, mantém voto (análise 85/2020)",
+     "ts": "3:05:00",
+     "justificativa": "proposta da área técnica submetida à consulta pública; supressão dos radioenlaces legados fere transparência, afeta Petrobras e setor elétrico e impõe custos não debatidos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: diverge",
+     "ts": "2:57:00",
+     "justificativa": "arranjo único SDL, sem prioridade ao SLP e limpeza gradual da faixa para o 5G; desativação dos legados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "3:14:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o voto-vista de Vicente Aquino",
+     "ts": "3:15:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "3:15:40",
+     "justificativa": "prestigia a posição da área técnica, em grande parte absorvida pelo relator",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "50",
+   "ts": "3:16:09",
+   "processo": "53500.026821/2014",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso contra multa (art. 98 par. único do RSTFC, cobrança indevida e ressarcimento a usuários), com prescrição, REFIS e dosimetria",
+   "tema": [
+    "fiscalização e sanções",
+    "STFC",
+    "cobrança indevida",
+    "prescrição",
+    "reincidência",
+    "recurso administrativo"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Moisés Moreira)",
+   "resumo_voto": "Relator conhece e dá parcial provimento: afasta prescrição e efeito do REFIS, retifica ROL e usuários, exclui reincidências e inclui agravante do art. 19 inciso 3 do RASA; multa passa a cerca de R$ 6,86 milhões (valor incerto na legenda).",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, dá parcial provimento",
+     "ts": "3:17:00",
+     "justificativa": "prescrição interrompida; REFIS não extingue a infração; agravante do número significativo de usuários (38.477)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede vista",
+     "ts": "3:39:12",
+     "justificativa": "para apreciar melhor o processo",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "53",
+   "ts": "3:39:29",
+   "processo": "53500.026720/2020",
+   "interessado": "TV O Dia S.A.",
+   "assunto": "Pedido de prorrogação de autorização de uso de radiofrequência associada à TVA (Rio de Janeiro), com alegação de pandemia",
+   "tema": [
+    "outorga",
+    "TVA/SeAC",
+    "extinção de autorização de radiofrequência",
+    "cassação de outorga",
+    "covid-19"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Leonardo Euler)",
+   "resumo_voto": "Relator propõe denegar a prorrogação (art. 37 par. 11 da Lei do SeAC), declarar extinta a autorização desde 20/12/2019 e determinar à SOR processo de cassação com contraditório.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, propõe denegar a prorrogação",
+     "ts": "3:40:00",
+     "justificativa": "autorização extinta; precariedade desrespeitaria empresas que cumprem normas; pandemia não afasta a regra",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede vista",
+     "ts": "3:51:44",
+     "justificativa": "quer explorar melhor questões do tema",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "60 — pauta de Moisés Moreira (retirado de pauta antes da sessão)",
+   "relator": "Moisés Moreira",
+   "motivo": "não informado",
+   "ts": "0:13:29"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo parciais, valores de multa e nomes distorcidos; processos marcados «(parcial)» ou «(legenda)» estão incompletos.",
+  "Legenda grafa 'bigorri' e 'Manuel Campelo': normalizados para Baigorri e Emmanoel Campelo. A grafia 'Leonardo de Moraes' foi lida como Leonardo Euler (Euler de Morais).",
+  "Presidente da sessão: Leonardo Euler é identificado pela secretária e pelos colegas como presidente; falas dele atribuídas a ele com confiança alta quando auto-identificado, media quando inferido.",
+  "A lista de falantes inferidos no cabeçalho do .md (Juarez Quadros, Aníbal Diniz, Edson Holanda, Raphael Garcia etc.) é ruído: esses nomes são apenas citados; presentes são Euler, Campelo, Moisés, Vicente e Baigorri.",
+  "ts de votos de seguidores (acompanha o relator) são aproximados; ts de alguns votos foram estimados pelo bloco do item, sem localização literal.",
+  "Item da Oi Móvel (processo 53557.391...) sem número de item captado na legenda; id «s/n Oi Móvel».",
+  "Item 27: valor final da multa inconsistente na legenda (R$ 12,61 milhões e R$ 2,61 milhões); item vista 6: valor e proclamação (conhece e nega vs dá provimento parcial) confusos; resultado marcado com baixa confiança.",
+  "Itens em bloco (não destacados) não têm votos individuais nem detalhes."
+ ]
+}

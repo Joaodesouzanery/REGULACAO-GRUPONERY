@@ -1,0 +1,436 @@
+{
+ "meta": {
+  "video_id": "f1Ixm1A-t8Y",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "875",
+  "data": "2019-09-05",
+  "formato": "presencial (Conselho Diretor)",
+  "presidente_da_sessao": "Leonardo Euler (Presidente)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Aníbal Diniz",
+   "Moisés Moreira",
+   "Vicente Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Encerrada em 2:46:39; próxima sessão marcada para 19/09/2019 às 14h (legenda diz 2009 por erro).",
+   "A legenda marca Quadros e Otavio Rodrigues como falantes, mas seus mandatos terminaram em 2018; é erro do inferidor. Vinícius Caram é superintendente, não conselheiro."
+  ]
+ },
+ "itens": [
+  {
+   "id": "INF",
+   "ts": "0:01:08",
+   "processo": "",
+   "interessado": "Conselho Diretor (comunicações iniciais)",
+   "assunto": "Registros dos conselheiros antes da pauta: Vicente Aquino sobre a reunião internacional de monitoramento espacial e a estação de monitoramento de satélites geoestacionários no Rio de Janeiro; Campelo sobre o workshop do gabinete de Aquino (com apoio do gabinete de Campelo) sobre o edital do leilão de 5G (faixa de 3,5 GHz e 700 MHz). Aprovação das atas das reuniões 874 e extraordinária 6 (22/08/2019).",
+   "tema": [
+    "institucional",
+    "espectro / leilão 5G",
+    "satélites / monitoramento",
+    "atas"
+   ],
+   "relator": "",
+   "resultado": "informe sem deliberação (atas 874 e extraordinária 6 aprovadas sem objeção registrada, ts 0:12:44)",
+   "resumo_voto": "Sem deliberação de mérito; Euler pergunta se há itens extrapauta e submete as atas, aprovadas por todos de acordo.",
+   "votos": []
+  },
+  {
+   "id": "BLOCO",
+   "ts": "0:16:34",
+   "processo": "",
+   "interessado": "vários",
+   "assunto": "Itens aprovados por unanimidade sem leitura, anunciados pelo secretário do Conselho Diretor (relatorias de Aníbal Diniz itens 1-2 e 6-10; Vicente Aquino itens 11-18 e 20 e processos em sede de vista 3 e 5; Campelo itens 21-26; Moisés Moreira itens 28-32 e vista 7). Lista de processos não legível na legenda.",
+   "tema": [
+    "bloco",
+    "itens sem leitura"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (anunciado como aprovado por unanimidade pelo secretário)",
+   "resumo_voto": "Aprovação em bloco; os itens aprovados seriam publicados no site da Anatel após a reunião.",
+   "votos": []
+  },
+  {
+   "id": "1",
+   "ts": "0:18:14",
+   "processo": "53500.007367/2013",
+   "interessado": "concessionária de STFC (nome não legível na legenda)",
+   "assunto": "Recurso administrativo contra o despacho decisório 112/2017 da Superintendência de Controle de Obrigações, que aplicou sanção por descumprimento do contrato de concessão (rede externa: armários de distribuição, caixas subterrâneas, distribuidores gerais; item 4.5 / 16.1 do contrato). Pautado na reunião 872; vista do Presidente Leonardo Euler.",
+   "tema": [
+    "fiscalização e sanções",
+    "STFC / concessão",
+    "recursos administrativos",
+    "metodologia de cálculo de multa"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado por maioria (vencido: Emmanoel Campelo); provimento parcial nos termos do voto-vista do Presidente",
+   "resumo_voto": "Voto-vista do Presidente: concorda com o relator no mérito e na atenuante de 50% (art. 20, II, RASA), mas diverge quanto à metodologia: mantém a metodologia da área técnica (infração leve, baixo potencial ofensivo, precedentes com advertência) em vez da metodologia de obrigações contratuais do relator (valor base 5.784,61 contra 1.000 por infração). Dá provimento parcial e revê de ofício o valor da multa.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: conhece e dá provimento parcial; diverge do relator na metodologia",
+     "ts": "0:18:28",
+     "justificativa": "metodologia da área técnica reflete melhor o potencial da infração (leve, baixo potencial ofensivo); razoabilidade e proporcionalidade",
+     "tom": "técnico",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, nega provimento no ponto da metodologia; fica vencido",
+     "ts": "0:26:10",
+     "justificativa": "aplicação da metodologia para obrigações contratuais; fundamentou majoração por antecedentes e reincidência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o voto-vista do Presidente",
+     "ts": "0:22:56",
+     "justificativa": "concorda com as observações do Presidente",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o voto-vista do Presidente (lê resumo)",
+     "ts": "0:23:53",
+     "justificativa": "a metodologia do relator não se aplica ao caso; valor base de 1.000 por infração vs 5.784,61; redes externas sujeitas a vandalismo e fatores alheios; razoabilidade e proporcionalidade",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:26:49",
+   "processo": "53500.003028/2013 (número parcial na legenda)",
+   "interessado": "TNL PCS S.A. e Oi Móvel S.A.",
+   "assunto": "Recurso administrativo com pedido de efeito suspensivo contra o despacho decisório 87/2017 (multa de R$ 760.382,77 por descumprimento do art. 35 do Regulamento de Administração de Recursos de Numeração, Res. 84/1998). Proposta de provimento parcial: considerar parâmetros da empresa incorporada e reduzir a multa para R$ 513.683,41.",
+   "tema": [
+    "fiscalização e sanções",
+    "numeração",
+    "recursos administrativos",
+    "incorporação / grupo Oi",
+    "SMP"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator rejeita as preliminares (TAC perdeu objeto com o Acórdão 507/2017; sem nulidade) e aplica o entendimento da reunião 872 (Acórdãos 348 e 349/2019): parâmetros da incorporada; recálculo da área técnica leva a R$ 513.683,41.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, dá provimento parcial (multa para R$ 513.683,41)",
+     "ts": "0:27:43",
+     "justificativa": "parâmetros da empresa incorporada conforme decisão da reunião 872; devido processo legal respeitado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "0:35:38",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:36:05",
+   "processo": "53500.016207/2015",
+   "interessado": "Anatel (proposta de regulamento)",
+   "assunto": "Proposta de Regulamento de Qualidade dos Serviços de Telecomunicações (R-Qual), que substitui os regulamentos de qualidade do SCM, SMP, STFC e TV por assinatura; aferição por município; grupo de aferição de qualidade (GAQ) presidido por conselheiro, ESAC, índices IQS, IQP e IR, classes A-E, regulação responsiva.",
+   "tema": [
+    "regulação normativa",
+    "qualidade de serviços",
+    "regulação responsiva",
+    "SMP / SCM / STFC / TV por assinatura",
+    "consulta pública 29/2017"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator propõe aprovar o R-Qual: redução dos indicadores (de 53), foco na percepção do usuário, granularidade municipal, GAQ constituído em 15 dias, ESAC em 30 dias, manual operacional e despacho de valores de referência em até um ano; revogação imediata de metas atuais; eventos de divulgação. Antes da vista, Vicente Aquino antecipou voto de acompanhar integralmente o relator (aceito pelo Presidente como registro excepcional).",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, aprova o regulamento",
+     "ts": "0:36:22",
+     "justificativa": "simplificação regulatória, regulação responsiva, indicadores centrados no usuário, aderência a recomendações da OCDE",
+     "tom": "entusiasmado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "0:57:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "antecipa voto: acompanha integralmente o relator",
+     "ts": "0:57:42",
+     "justificativa": "regulamento atinge o destinatário final; avanço rumo à regulação responsiva; indicadores atuais descolados da percepção do usuário",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "concede a vista; conduz a sessão sem voto de mérito",
+     "ts": "1:07:17",
+     "justificativa": "explica que a antecipação de voto por Aquino é excepcional",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:07:46",
+   "processo": "53542.002889/2017 (número parcial na legenda)",
+   "interessado": "Claro S.A.",
+   "assunto": "Pedido de revisão do Acórdão 162/2017, que manteve sanção por falta de licenciamento de estações móveis; erro de metodologia: não foi aplicada a metodologia da Portaria 790/2014. Proposta: reformar e rever a multa para R$ 449.074,10.",
+   "tema": [
+    "fiscalização e sanções",
+    "licenciamento de estações",
+    "pedido de revisão",
+    "SMP"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Moisés Moreira)",
+   "resumo_voto": "Relator vê vício de motivação no acórdão impugnado (afirmou proporcionalidade por metodologia que de fato não foi usada); aplica a Portaria 790/2014 conforme precedentes e o parecer da PFE 769/2018.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, conhece e dá provimento (aplica Portaria 790/2014; multa de R$ 449.074,10)",
+     "ts": "1:07:46",
+     "justificativa": "vício de motivação; precedentes do colegiado; razoabilidade e proporcionalidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede vista",
+     "ts": "1:15:19",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:15:59",
+   "processo": "53569.000283/2008 (número parcial na legenda)",
+   "interessado": "Telemar Norte Leste S.A.",
+   "assunto": "Recurso contra o despacho 630/2013 (sanção por descumprimento do regulamento do STFC, numeração e PGMQ; cerca de 50 processos apensados); multa de cerca de R$ 84 milhões reduzida pelo relator para cerca de R$ 50 milhões. Pautado na reunião 871; vista de Vicente Aquino.",
+   "tema": [
+    "fiscalização e sanções",
+    "STFC",
+    "recursos administrativos",
+    "metodologia de multa (RASA 2012)",
+    "consumidor / ressarcimento"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Voto-vista de Aquino: conhece as petições extemporâneas sem deferir pedidos; acompanha o relator em conhecer e reformar a multa de ofício, mas diverge para dar provimento parcial e recalcular pelos parâmetros do RASA de 2012 (norma vigente à época), afastando a Portaria de 2014. O relator incorporou os reparos. Campelo pediu vista para propor tese sobre norma mais benéfica.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha o relator em parte e diverge quanto ao provimento parcial (RASA 2012)",
+     "ts": "1:17:13",
+     "justificativa": "aplicar a norma vigente à época da infração; multa atende razoabilidade e proporcionalidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, acolhe os reparos de Aquino",
+     "ts": "1:23:15",
+     "justificativa": "simplificar o voto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "1:23:42",
+     "justificativa": "trazer ao plenário uma nova tese para direcionar os processos daqui em diante (norma mais benéfica)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "antecipa que acompanharia Aquino",
+     "ts": "1:24:13",
+     "justificativa": "tem questão de prazo; já adiantava posição",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:25:11",
+   "processo": "53528.003479/2007 (número parcial na legenda)",
+   "interessado": "operadora de STFC (nome não legível)",
+   "assunto": "Pedido de reconsideração contra o despacho 6140/2015 (sanção por infração à LGT, ao regulamento de bens reversíveis e ao contrato de concessão: manter gravação de chamadas, autorização expressa para serviços de terceiros, restituição em dobro). Vistas de Campelo (reunião 867) e de Aquino (reunião 873).",
+   "tema": [
+    "fiscalização e sanções",
+    "STFC / concessão",
+    "proporcionalidade da multa",
+    "consumidor / ressarcimento",
+    "pedido de reconsideração"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado sem divergência registrada (nos termos do voto-vista de Campelo, exceto linha b, conforme voto de Aquino)",
+   "resumo_voto": "Aquino acompanha Campelo na maior parte (nega provimento ao pedido de reconsideração) mas propõe reduzir a base de multa das duas infrações interligadas (art. 82 e art. 98), com agravante de 5% por antecedentes e atenuante de 10%; total de R$ 10,3 milhões para R$ 5,8 milhões. O relator, Campelo e Moisés aderem.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha Campelo, com redução adicional das multas interligadas",
+     "ts": "1:27:00",
+     "justificativa": "infrações 2 e 3 afetam o mesmo grupo de usuários, não sistêmicas; proporcionalidade pelo número de usuários atingidos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, adere ao voto de Aquino",
+     "ts": "1:36:38",
+     "justificativa": "argumentos de Aquino o convenceram",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "adere ao voto de Aquino (voto-vista próprio mantido nos demais pontos)",
+     "ts": "1:37:20",
+     "justificativa": "vê posição mais razoável e volta atrás quanto à linha b",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha Campelo com os acréscimos de Aquino",
+     "ts": "1:37:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "proclama nos termos do voto-vista de Campelo, exceto linha b (valor de Aquino)",
+     "ts": "1:35:44",
+     "justificativa": "a posição de Aquino acolhe quase integralmente a divergência de Campelo",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:38:26",
+   "processo": "53500.xxxxxx/2016 (legenda: 53500 03 00 58 de 2016; número incerto)",
+   "interessado": "Algar Telecom S.A., Oi S.A. e Telefônica Brasil S.A.",
+   "assunto": "Embargos de declaração e pedidos de reconsideração contra o Acórdão 235/2018, que encaminhou ao MCTIC o cálculo do saldo remanescente do PGMU (desoneração de TUPs, substituição de PST por backhaul, obrigação de PSM) e projetos para uso do saldo. Propostas: receber como reconsideração, declarar prejudicadas por perda de objeto (PGMU 4, Decreto 9.619/2018), indeferir manifestações adicionais da Oi e determinar apuração final dos saldos (arts. 22 e 29 do PGMU 4) em processo específico.",
+   "tema": [
+    "concessão STFC",
+    "PGMU / saldo de universalização",
+    "TUPs / backhaul / PSM",
+    "recursos administrativos",
+    "PET / uso de saldos"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado por maioria (vencido: Aníbal Diniz quanto ao processo onde apurar o saldo)",
+   "resumo_voto": "Relator reconhece erro de premissa no cálculo de 2017 (data do PGMU) e que o informe 33/2018 não era simulação, mas julga prejudicados os pedidos; rejeita reabrir os saldos de backhaul e PSM e a crítica sobre projetos; manda a SPR apurar os valores finais em processo específico. Aníbal Diniz acompanha, mas pede que a apuração vá ao processo do regulamento de obrigações de universalização (ROU, 53500.001043/2009 pela legenda); o relator mantém. Vicente Aquino lembra processo de 2019 já instaurado para o saldo do PGMU.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, conhece e declara prejudicados; apuração final em processo específico",
+     "ts": "1:38:37",
+     "justificativa": "perda de objeto com o PGMU 4; deve haver cálculo final; segurança jurídica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator nos itens a, b, c e d; diverge quanto ao local da apuração (processo do ROU); vencido",
+     "ts": "2:04:27",
+     "justificativa": "ROU é o processo adequado; o memorando 73/2019 já pediu cálculos; antecipa possível arquivamento do ROU",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator com acréscimos",
+     "ts": "2:12:25",
+     "justificativa": "PGMU 4 olha para frente; saldo e plano de uso extrapolam o ROU; crítica a distorcer o objeto material da concessão",
+     "tom": "crítico",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator; sugere usar processo de 2019 já instaurado para apurar o saldo",
+     "ts": "2:19:57",
+     "justificativa": "processo específico já existe (abril de 2019)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com os acréscimos",
+     "ts": "2:24:18",
+     "justificativa": "PGMU não exige regulamentação para o cálculo; complexidade do cálculo; agenda regulatória 2019-2020 item 8",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "2:36:26",
+   "processo": "53500.026196/2010",
+   "interessado": "Telemar Norte Leste S.A.",
+   "assunto": "Recurso contra o despacho 96/2017 (multa de R$ 745.725,53 por uso indevido dos códigos nacionais 42 e 47 em Porto União/SC em vez do 49 e cobrança indevida; art. 22 c/c 46 da Res. 86/1998). Vista de Campelo na reunião 872.",
+   "tema": [
+    "fiscalização e sanções",
+    "numeração",
+    "STFC",
+    "cobrança indevida / ressarcimento",
+    "vantagem auferida (Selic)"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado sem divergência registrada (análise do relator com as alterações do voto-vista de Campelo)",
+   "resumo_voto": "Relator: nega provimento, multa de R$ 661.152,97. Voto-vista de Campelo: custo de oportunidade corrigido pela Selic como vantagem auferida (precedentes), valor base R$ 618.138,16, agravante de 20% e atenuante de 10% (confissão): multa de R$ 667.589,21.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: nega provimento e reforma a multa para R$ 667.589,21",
+     "ts": "2:37:11",
+     "justificativa": "vantagem auferida = custo de oportunidade corrigido pela Selic, conforme precedentes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, acolhe os acréscimos de Campelo",
+     "ts": "2:43:43",
+     "justificativa": "economia processual",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator com os acréscimos de Campelo",
+     "ts": "2:44:27",
+     "justificativa": "a divergência observa o limite do RASA",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com as alterações de Campelo",
+     "ts": "2:45:52",
+     "justificativa": "ressalta preocupações de Aquino",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "proclama: nega provimento nos termos da análise do relator com as alterações do voto-vista",
+     "ts": "2:46:20",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "Itens retirados de pauta anunciados nos destaques: item 19 (pauta de Aquino) e itens 33 e 34 (pauta de Moisés Moreira); processos não identificáveis na legenda.",
+  "Prorrogação de vista por 120 dias: item 3 (Aquino, em sede de vista) e item 7 (Moisés); item 5 de vista de Aquino convertido em diligência; processos não identificáveis."
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; números de processo parciais ou incertos marcados no campo processo.",
+  "Presidente da sessão não nomeado: atribuído a Leonardo Euler (Presidente do Conselho Diretor de 05/11/2018 a 04/11/2021, mandatos.json); votos dele são confiança media ou baixa.",
+  "Atribuição de falas a Aníbal, Vicente, Moisés e Campelo feita por contexto (quem pede vista, quem é relator); onde há dúvida a confiança é baixa.",
+  "No item 1, Vicente Aquino não tem voto registrado na legenda; no item 2 e item 3 só aparecem relator, vista e antecipação.",
+  "Itens do bloco unânime sem leitura não têm processos legíveis.",
+  "No item 6, a atribuição de quem voltou atrás (Campelo ou Aníbal) é incerta."
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "video_id": "PrrAjYsIuvk",
+  "fonte": "legenda automática do YouTube; falantes inferidos (nomes errados na legenda: Euler aparece como «Leonardo Moraes»/«Ronaldo Moraes», Diniz como «Aníbal»); ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "849",
+  "data": "2018-04-25",
+  "formato": "presencial, reunião extraordinária para deliberação exclusiva do TAC Telefônica",
+  "presidente_da_sessao": "Juarez Quadros (Presidente do Conselho Diretor; inferido de mandatos.json)",
+  "diretores_presentes": [
+   "Juarez Quadros",
+   "Leonardo Euler",
+   "Otavio Rodrigues",
+   "Aníbal Diniz",
+   "Emmanoel Campelo"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão de cerca de 2h, um único processo (TAC da Telefônica), com questão de ordem preliminar.",
+   "Sem pedido de manifestação oral.",
+   "Próxima reunião ordinária anunciada para 3 de maio de 2018."
+  ]
+ },
+ "itens": [
+  {
+   "id": "QO",
+   "ts": "0:00:39",
+   "processo": "não informado na legenda",
+   "interessado": "Telefônica (TAC)",
+   "assunto": "Questão de ordem do Presidente: existência de novo contexto fático-decisório no TAC Telefônica (nova deliberação do conselheiro Otavio Rodrigues) ou validade do voto 24/2016 dele, computado com os já proferidos",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC / termo de ajustamento de conduta",
+    "institucional / TCU",
+    "telefonia (Telefônica)"
+   ],
+   "relator": "Juarez Quadros",
+   "resultado": "aprovado por maioria: voto anterior de Otavio Rodrigues (24/2016, contrário ao TAC) considerado válido e computado; sem novo contexto fático-decisório (placar nominal não localizado na legenda)",
+   "resumo_voto": "Presidente propôs que não houvesse novo contexto decisório e que o voto anterior de Otavio Rodrigues fosse computado. Euler (relator do mérito), apoiado no parecer da PFE, sustentou que havia novo contexto (TAC reformulado após Acórdão TCU 2121/2017), que Otavio não tinha impedimento nem suspeição e que podia votar de novo. Otavio manteve a tese de prejudicialidade e pediu que seu voto anterior valesse em caso de empate. Otavio disse que não participaria da nova votação por convicção própria.",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "vota que não há novo contexto fático-decisório; voto de Otavio é válido e computado",
+     "ts": "0:29:03",
+     "justificativa": "novo contexto inexistente; considera o voto 24/2016 de Otavio Rodrigues válido, computado com os demais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "vota que há novo contexto fático-decisório e que Otavio podia votar de novo (vencido)",
+     "ts": "0:03:16",
+     "justificativa": "novo sorteio e redistribuição regulares; TAC reformulado após o Acórdão TCU 2121/2017; sem hipótese de impedimento ou suspeição; parecer da PFE favorável; citou cinco precedentes de novo voto do mesmo conselheiro",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "mantém tese de prejudicialidade e pede que o voto anterior seja computado",
+     "ts": "0:27:28",
+     "justificativa": "não há fato substancial novo, pontos já tratados pelo TCU; em caso de empate, vale o voto anterior pela rejeição",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "0:30:21",
+   "processo": "não informado na legenda",
+   "interessado": "Telefônica (Grupo Telefônica)",
+   "assunto": "Proposta de TAC (termo de ajustamento de conduta) com a Telefônica, em cumprimento às determinações do Acórdão TCU 2121/2017 (item 9.4 e subitens); universalização e ampliação de acesso, qualidade, direitos dos usuários e fiscalização; compromissos adicionais (FTTH/DTH), solução 900 MHz",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC / termo de ajustamento de conduta",
+    "institucional / TCU",
+    "telefonia (Telefônica)",
+    "compromissos adicionais de investimento",
+    "faixa de 900 MHz"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "aprovado por maioria (vencidos: Leonardo Euler e Emmanoel Campelo): não celebrar o TAC nos termos propostos e arquivar os autos, conforme voto do conselheiro Aníbal Diniz",
+   "resumo_voto": "Euler (relator) propôs não celebrar a proposta tal como estava, mas continuar a negociação por 120 dias improrrogáveis, limitada a projetos de backhaul de fibra em municípios sem rede ou de rede móvel em distritos, retirando do TAC a questão do edital de 900 MHz. Diniz votou com a área técnica pela não celebração e arquivamento, por esgotamento dos prazos e reticência da empresa; Quadros acompanhou Diniz; Otavio teve o voto anterior computado contra a celebração. Euler e Campelo ficaram vencidos.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator; não celebrar nos termos propostos, mas retomar negociações por 120 dias (voto vencido)",
+     "ts": "0:30:28",
+     "justificativa": "TAC é instrumento regulatório útil; TCU aceitou a discricionariedade da escolha de projetos; houve lacunas de infraestrutura (PERT) que orientariam novos compromissos; prazos do regulamento não peremptórios; área técnica deveria refazer metas intermediárias para o indicador de reclamações e excluir o edital de 900 MHz",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "diverge do relator; acolhe a área técnica: não celebrar o TAC e arquivar os autos (voto vencedor)",
+     "ts": "1:28:11",
+     "justificativa": "TAC esgotou prazos, formalismo moderado não justifica prolongar; descumprimento dos itens 9.4.2 e 9.4.8 do Acórdão 2121/2017 e parcialmente recomendações da PFE; interesse público atendido pelo PERT; sugere revisão do regulamento de TAC",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o relator (vencido)",
+     "ts": "1:44:38",
+     "justificativa": "preocupação de que o arquivamento inviabilize futuras negociações e passe sinal ao mercado; melhor continuar negociando com foco em backhaul e distritos, reconhecendo que a proposta atual não é aprovável",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o voto de Aníbal Diniz: não celebrar e arquivar",
+     "ts": "1:49:21",
+     "justificativa": "telefônica manifestou não prosseguir nas bases atuais e quis reiniciar negociação; fase de negociação esgotada; descumprimento de determinações do TCU; item 9.3.1 do acórdão exige nova deliberação do TCU antes da celebração",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "voto anterior 24/2016 computado contrário à celebração",
+     "ts": "0:29:31",
+     "justificativa": "voto proferido antes e declarado válido e computado na questão de ordem; sem nova manifestação na legenda",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes errados (Euler como «Leonardo Moraes»/«Ronaldo Moraes»; Diniz como «Aníbal»). Número do processo não aparece.",
+  "Presidente da sessão não nomeado na legenda: atribuído a Juarez Quadros (Presidente do Conselho Diretor de 06/10/2016 a 04/11/2018, mandatos.json), com confiança alta para a condução, inferência.",
+  "O cabeçalho de falantes cita «Vinícius Caram», impossível em 2018 (mandato em 2024); ignorado. Quinto conselheiro inferido como Emmanoel Campelo (único titular de 2018 restante em mandatos.json): confiança baixa em seus votos.",
+  "Na questão de ordem a legenda não separa os falantes; só os votos de Quadros, Euler e Otavio foram atribuídos. Um conselheiro (0:23:19) acompanhou a decisão de Otavio de não votar e outro (0:25) votou favorável a novo contexto, sem nome identificável; placar não localizado.",
+  "Placar do mérito inferido: Quadros, Diniz e Otavio (voto anterior) contra celebrar; Euler e Campelo a favor de continuar negociando. A legenda diz «dois votos computados» no trecho de proclamação, confuso."
+ ]
+}

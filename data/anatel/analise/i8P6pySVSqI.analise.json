@@ -1,0 +1,482 @@
+{
+ "meta": {
+  "video_id": "i8P6pySVSqI",
+  "fonte": "legenda automática do YouTube; só há um marcador de falante no .md, ts obtidos da transcrição; ts de quem apenas acompanha são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "894",
+  "data": "2020-12-17",
+  "formato": "videoconferência (período de pandemia)",
+  "presidente_da_sessao": "Leonardo Euler",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Baigorri",
+   "Abraão Balbino Silva"
+  ],
+  "ausentes": [
+   "Vicente Aquino"
+  ],
+  "observacoes": [
+   "Reunião ordinária 894 de 17/12/2020; aprovadas as atas da 893 (26/11/2020) e da extraordinária 12 (10/12/2020). Inversão de pauta: itens 15 e 21 (sustentações orais) foram primeiro.",
+   "Última reunião de Abraão Balbino Silva (Abraão disse que deveria ser sua última); Euler agradeceu a ele e a Raphael Garcia no encerramento.",
+   "Próxima reunião ordinária em 04/02/2021.",
+   "Vicente Aquino aparece como relator do pedido de vista 1, mas é substituído por Abraão Balbino Silva (que não vota nesse caso)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco",
+   "ts": "0:04:50",
+   "processo": "(vários)",
+   "interessado": "diversos (itens 1 a 12, 17 a 20, 22 a 32 da pauta e pedido de vista 4)",
+   "assunto": "Itens aprovados por unanimidade sem leitura: itens 1 a 10 (pauta de Emmanoel Campelo), 11 e 12 (Moisés Moreira), 17 a 20 e 22 (Baigorri), 23 a 32 (Abraão Balbino Silva) e pedido de vista nº 4, com prorrogação do prazo de vista por 120 dias solicitada por Baigorri",
+   "tema": [
+    "bloco",
+    "regulação normativa",
+    "fiscalização e sanções"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (bloco por unanimidade, anunciado pela secretária)",
+   "resumo_voto": "A secretária do Conselho Diretor anunciou os itens aprovados por unanimidade. Abraão Balbino Silva fez menção ao item 27 (obrigação de fazer da Claro S.A. em processo de qualidade do SMP, sanção de cerca de 6,8 milhões convertida em estações rádio-base em Goiás, Rio Grande do Norte, Amapá, Bahia, Maranhão, Mato Grosso do Sul, Piauí, Rondônia e Alagoas).",
+   "votos": []
+  },
+  {
+   "id": "15",
+   "ts": "0:06:35",
+   "processo": "53500.017224/2019 (legenda: 53500 017 224 2019)",
+   "interessado": "Grupo Oi (Oi S.A. e Telemar Norte Leste S.A.) - sustentação oral de Caio Mário da Silva Pereira Neto; julgado em conjunto com o pedido de vista nº 3 (Telefônica Brasil S.A., relator original Raphael Garcia, vista de Moisés Moreira)",
+   "assunto": "Recursos contra despachos decisórios da Superintendência de Competição (88/2020 Oi; 7/2020 Telefônica) que negaram pedido de restabelecimento da sustentabilidade das concessões de STFC (modalidades local e longa distância nacional)",
+   "tema": [
+    "concessão de STFC",
+    "sustentabilidade da concessão",
+    "recursos administrativos",
+    "telefonia fixa",
+    "sustentação oral"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "provido/negado (sem divergência): conhece e nega provimento aos recursos de Oi e Telefônica; arquiva os autos",
+   "resumo_voto": "Moisés Moreira: a insustentabilidade reconhecida decorre de evolução tecnológica e hábitos de consumo, risco empresarial do art. 83, parágrafo único, da LGT, e não de ação do poder público (art. 115) nem de competição com o regime privado (art. 66); regulação por price cap; estudos de sustentabilidade são diagnóstico, sem direito subjetivo. Propôs ainda determinar à SPR, em 45 dias, identificar obrigações do STFC em regime público para suspensão cautelar ou inclusão na guilhotina regulatória. Oi sustentou que a Anatel tem dever de agir (arts. 64, 66 e 115 LGT) e que a adaptação para autorização exige antes restabelecer a sustentabilidade.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, nega provimento e determina diligência à SPR (45 dias)",
+     "ts": "0:09:21",
+     "justificativa": "insustentabilidade vem de risco empresarial e mudança tecnológica; price cap; estudos de sustentabilidade não geram direito subjetivo; Anatel atuou via alteração legislativa para adaptação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Abraão Balbino Silva",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:37:53",
+     "justificativa": "não há remuneração contratada nem VPL mínimo garantido; equilíbrio é de regras; a diligência serve a revisar obrigações de serviço que deixou de ser essencial",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "0:44:58",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "0:45:05",
+     "justificativa": "enfrentamento do art. 66 bem fundamentado; o que há é obsolescência tecnológica, sem privilégio ao regime de autorização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (promulgação conjunta dos itens 15 e pedido de vista 3)",
+     "ts": "0:45:30",
+     "justificativa": "não se correlaciona investimento a taxa de retorno no setor; modelo é price cap, distinto do setor elétrico",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV3",
+   "ts": "0:09:21",
+   "processo": "(não localizado na legenda)",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Pedido de vista nº 3: recurso administrativo e petição complementar contra o despacho decisório 7/2020 da SCP (sustentabilidade das concessões de STFC), pautado na reunião 889, relator original Raphael Garcia, vista de Moisés Moreira",
+   "tema": [
+    "concessão de STFC",
+    "sustentabilidade da concessão",
+    "recursos administrativos",
+    "voto-vista"
+   ],
+   "relator": "Raphael Garcia (relator original); Moisés Moreira (vista, apresentação conjunta com o item 15)",
+   "resultado": "provido/negado (sem divergência): nega provimento, acompanhando a proposta do relator original",
+   "resumo_voto": "Apresentado junto com o item 15, mesmos fundamentos; Moisés Moreira acompanha a proposta de negar provimento do então relator Raphael Garcia. Votação conjunta com o item 15.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "voto-vista: nega provimento, acompanhando o relator original",
+     "ts": "0:09:21",
+     "justificativa": "mesmos fundamentos do item 15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Abraão Balbino Silva",
+     "voto": "acompanha",
+     "ts": "0:37:53",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha",
+     "ts": "0:44:58",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha",
+     "ts": "0:45:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha (promulgação conjunta)",
+     "ts": "0:48:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "ts": "0:49:21",
+   "processo": "53500.0038/3629 (legenda truncada)",
+   "interessado": "TIM S.A. e Nextel Telecomunicações Ltda. - sustentações orais de Dra. Elinor (TIM) e Dr. Rodrigo Greco (Nextel)",
+   "assunto": "Recursos contra o despacho decisório 153/2020 da SCP em reclamação administrativa sobre remuneração de contrato de Hub telefônico: tráfego internacional anormal (cerca de 2 milhões de minutos para ilhas do Pacífico, atendido em URAs) em novembro de 2018, fraude",
+   "tema": [
+    "interconexão e contratos de atacado",
+    "fraude em tráfego internacional",
+    "recursos administrativos",
+    "sustentação oral",
+    "conflito entre prestadoras"
+   ],
+   "relator": "Baigorri",
+   "resultado": "provido/negado (sem divergência): dá provimento parcial ao recurso da TIM e nega provimento ao da Nextel",
+   "resumo_voto": "Baigorri propôs reformar a decisão da SCP e determinar que a Nextel pague todo o tráfego efetivamente encaminhado pela TIM à Telecom no tráfego anormal de novembro/2018: a decisão da SCP olhou o pagamento à Telecom e não as cláusulas livremente pactuadas; exigir prova de dano da TIM sinalizaria mal ao setor; não há dolo de nenhuma das partes (vítimas de ação coordenada de terceiros) e a fraude de subscrição ocorreu na aquisição de acessos da Nextel.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "relator, dá provimento parcial à TIM e nega à Nextel",
+     "ts": "1:20:55",
+     "justificativa": "segurança nas relações de atacado e precedente setorial; cláusula contratual prevê pagamento mesmo com fraude",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "1:27:49",
+     "justificativa": "pacta sunt servanda; cláusula quinta do contrato já prevê pagamento independentemente de fraude por terceiros; chamadas completadas é fato incontroverso",
+     "tom": "firme",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Abraão Balbino Silva",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:30:58",
+     "justificativa": "após debates recentes no conselho, ficou mais claro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:31:24",
+     "justificativa": "faz suas as considerações de Campelo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "promulga nos termos da análise do relator (acompanha, inferido)",
+     "ts": "1:32:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV1",
+   "ts": "1:32:27",
+   "processo": "53500.057391/2017",
+   "interessado": "Oi S.A. (legenda: imóvel sa / oisa)",
+   "assunto": "Pedido de vista nº 1: recurso contra o despacho decisório 151/2018 da SCO que aplicou multa por descumprimento do Regulamento de Gestão da Qualidade do SMP (Res. 575/2011), pautado na reunião 892; voto-vista de Leonardo Euler",
+   "tema": [
+    "fiscalização e sanções",
+    "qualidade do SMP",
+    "obrigação de fazer",
+    "recuperação judicial",
+    "backhaul de fibra ótica",
+    "voto-vista"
+   ],
+   "relator": "Vicente Aquino (ausente; Abraão Balbino Silva o substitui e não vota)",
+   "resultado": "aprovado por maioria (vencido: Leonardo Euler): conhece e nega provimento nos termos da análise do relator, mantida a sanção de multa",
+   "resumo_voto": "Voto-vista de Euler: seguir a análise 251/2020 do relator para negar provimento, mas converter a multa (valor reformado de ofício na análise do relator) em obrigação de fazer (art. 68 da LPA e arts. 15 e 16 do RASA), com projetos de backhaul de fibra ótica em municípios do Maranhão (mínimo três), Bahia (um) e Minas Gerais (um), manutenção por 3 anos; recuperação judicial da Oi não impede. Campelo, Baigorri e Moisés acompanharam o relator mantendo a multa, com ressalva de fundamentação: a recuperação judicial não basta para decidir, mas no caso concreto não há conveniência e oportunidade para a conversão.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: nega provimento, mas diverge para converter a multa em obrigação de fazer (backhaul de fibra)",
+     "ts": "1:32:37",
+     "justificativa": "obrigação de fazer é efetiva, tem retorno social e é discricionária; recuperação judicial não a impede; judicialização gera ineficiência arrecadatória",
+     "tom": "propositivo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator (mantém a multa), com ressalva de fundamentação",
+     "ts": "1:42:37",
+     "justificativa": "é entusiasta da obrigação de fazer, mas ver só a recuperação judicial é restritivo; no caso há dúvidas (venda do ativo, anuência do CADE); deixa em aberto aplicação futura",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator com a ressalva de fundamentação de Campelo",
+     "ts": "1:46:36",
+     "justificativa": "recuperação judicial não define sozinha o interesse público, mas não vê conveniência neste caso",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com a ressalva de fundamentação de Campelo",
+     "ts": "1:47:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Abraão Balbino Silva",
+     "voto": "não vota (substitui o relator Vicente Aquino)",
+     "ts": "1:42:18",
+     "justificativa": "impedido por substituir o relator no processo",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "PV2",
+   "ts": "1:48:03",
+   "processo": "53500.078752/2017",
+   "interessado": "Anatel (SPR); GT Cyber; prestadoras de serviços de telecomunicações",
+   "assunto": "Pedido de vista nº 2: reavaliação da regulamentação de serviços públicos de emergência e segurança de redes (item 7 da agenda regulatória 2019/2020): alteração do RST (sigilo, prevenção a fraude e apoio à segurança pública), regulamento de comunicações em desastres e emergências, e regulamento de segurança cibernética aplicada ao setor; vista de Leonardo Euler na reunião 883",
+   "tema": [
+    "segurança cibernética",
+    "regulação normativa",
+    "segurança pública",
+    "desastres e emergências",
+    "5G",
+    "certificação e homologação",
+    "GT Cyber"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado por maioria (vencido: Moisés Moreira, em ponto específico: art. 2º, parágrafo 1º, e art. 24, II, do regulamento de segurança cibernética); aprovado conforme análise do relator com os acréscimos e ajustes do voto-vista do presidente",
+   "resumo_voto": "Voto-vista de Euler acompanha o relator com acréscimos: faseamento de obrigações, redesenho das atribuições do GT Cyber (150 dias para minuta incluir ou dispensar outros agentes e avaliar entidade acreditadora; SPR 90 dias para instruir), política de segurança cibernética e possibilidade de o Conselho incluir motivadamente empresas do ecossistema, inclusive não prestadoras. Moisés divergiu apenas nesse ponto por entender que extrapola o art. 19, XII e XIII, da LGT. Aprovados: três resoluções (alteração do RST; regulamento de comunicação em desastres; regulamento de segurança cibernética).",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator; acolhe os acréscimos do voto-vista, exceto o art. 2º, parágrafo 1º, e art. 24, II (diverge pontualmente)",
+     "ts": "2:40:03",
+     "justificativa": "o art. 19, XII e XIII, da LGT limita a relação com fornecedores à certificação; normas recaem sobre prestadoras; inclusão de outros agentes é política pública do governo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: acompanha o relator com acréscimos e ajustes; inclui possibilidade de abranger outras empresas do ecossistema",
+     "ts": "1:48:42",
+     "justificativa": "segurança cibernética é transversal; certificação é primeira barreira; precaução e prevenção; GT Cyber para construir capacidades",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o voto de Euler (com os ajustes), inclusive na divergência com Moisés",
+     "ts": "2:43:05",
+     "justificativa": "certificação de software é inviável, confiança vem de transparência e responsabilização; ataques de supply chain exigem envolver toda a cadeia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Abraão Balbino Silva",
+     "voto": "acompanha o relator com os acréscimos do presidente",
+     "ts": "2:48:35",
+     "justificativa": "tema de suma importância; reconhece a preocupação de Moisés sobre mandato da agência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o voto de Euler (presidente)",
+     "ts": "2:52:37",
+     "justificativa": "proposta é pontual e motivada; a Anatel já atuou sobre SVA e infraestrutura; reconhece a densidade dos argumentos de Moisés",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "3:01:01",
+   "processo": "53542.0074/2013 (legenda: 53 542 0074 2013; incerto)",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso administrativo contra o despacho decisório 248/2018 da SCO (multa de cerca de 24,4 milhões) por descumprimento do regulamento do SMP, Decreto do SAC e CDC (faturas entregues sem 5 dias de antecedência, atendimento a pessoa jurídica, não devolução em dobro)",
+   "tema": [
+    "fiscalização e sanções",
+    "SMP",
+    "direitos do usuário",
+    "cálculo de multa",
+    "recursos administrativos"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado por maioria (vencidos: Emmanoel Campelo e Leonardo Euler): conhece e dá provimento parcial ao recurso, reformando de ofício a multa nos termos do relator",
+   "resumo_voto": "Moisés: dá provimento parcial; no art. 44 do RSMP usa total de usuários e 1/3 das faturas irregulares como usuários atingidos, fator tempo 2 e gravidade média; afasta a infração do art. 68, parágrafo 1º; troca a empresa pela incorporadora Vivo. Campelo divergiu pontualmente no recálculo do art. 44 (manter gravidade grave e usar faturas como usuários atingidos, fator dano 2), propondo valor maior. Euler aderiu à divergência.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, dá provimento parcial",
+     "ts": "3:01:30",
+     "justificativa": "faturas irregulares não equivalem a usuários distintos; identidade de usuários nos 3 meses; sem reclamações significativas, gravidade média",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "diverge parcialmente quanto ao recálculo da multa do art. 44 do RSMP",
+     "ts": "3:13:48",
+     "justificativa": "número de faturas atrasadas (cerca de 2,8 milhões) é expressivo e implica gravidade grave; cada atraso é nova infração",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "3:21:30",
+     "justificativa": "achados da fiscalização têm fragilidades; método do relator é mais adequado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Abraão Balbino Silva",
+     "voto": "acompanha o relator (mantém-se na linha do relatório)",
+     "ts": "3:22:36",
+     "justificativa": "metodologia em aperfeiçoamento; existem argumentos para ambos os lados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "diverge parcialmente, alinhado à divergência de Campelo",
+     "ts": "3:23:55",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "3:24:17",
+   "processo": "53500.026094/2022 (legenda: 53500 026 09422; incerto)",
+   "interessado": "Tech Cable do Brasil Sistemas de Telecomunicações Ltda. (TV a cabo, Petrópolis/RJ)",
+   "assunto": "Pedido de reconsideração contra o acórdão 435/2020 que extinguiu por decurso de prazo a outorga de TV a cabo na área de prestação de Petrópolis (RJ); adaptação ao SeAC não realizada",
+   "tema": [
+    "extinção de outorga",
+    "TV a cabo / SeAC",
+    "pedido de reconsideração",
+    "radiodifusão e TV por assinatura"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "provido/negado (sem divergência): conhece e nega provimento ao pedido de reconsideração",
+   "resumo_voto": "Moisés: sem fato novo; erro material na expedição do acórdão pode ser sanado; art. 37, parágrafo 7º, da Lei 12.485/2011 só admite renovação a quem adaptou ao SeAC; prazo para encerramento não é prazo processual; sem previsão regimental de intimação para sustentação oral. Baigorri pediu vista (3:37:21) e depois desistiu para acompanhar, após as antecipações de Campelo e Abraão.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, nega provimento",
+     "ts": "3:24:17",
+     "justificativa": "recorrente operou por sucessivas dilações; não pode renovar sem adaptar ao SeAC; mais prazo seria desrespeito a empresas regulares",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "antecipa voto: acompanha integralmente o relator",
+     "ts": "3:38:00",
+     "justificativa": "outorga venceu em 2015-2017; prestação sustentada por dilações; foi autor do voto condutor da decisão recorrida",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Abraão Balbino Silva",
+     "voto": "acompanha o relator (antecipa, em sua última reunião)",
+     "ts": "3:41:57",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista e depois desiste; acompanha o relator",
+     "ts": "3:37:21",
+     "justificativa": "maioria já formada; economia processual e eficiência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (promulgação)",
+     "ts": "3:43:12",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "3:43:27",
+   "processo": "53500.002173/2019 (legenda: 53500 02173 2019; incerto)",
+   "interessado": "Anatel; operadoras de satélite",
+   "assunto": "Proposta de regulamento geral de satélites (condições de operação de satélites, incluindo geoestacionários em banda Ka sobre o Brasil), a submeter à consulta pública por 60 dias (itens 37 e 38 da agenda regulatória 2019/2020 unificados)",
+   "tema": [
+    "satélite",
+    "regulação normativa",
+    "consulta pública",
+    "direito de exploração de satélite",
+    "fim de licitação"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado sem divergência registrada: submete à consulta pública por 60 dias",
+   "resumo_voto": "Regulamento unifica e simplifica (revoga ou substitui 10 normativos); extingue licitação para direito de exploração de satélite (fila por ordem de chegada, brasileiros e estrangeiros), vincula o direito a satélite específico, permite prorrogações sucessivas, regras de coordenação e preferência a quem já detém outorga (aviso com 36 meses); possibilidade de compromissos adicionais por ato do Conselho precedido de consulta pública.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, submete à consulta pública por 60 dias",
+     "ts": "3:43:27",
+     "justificativa": "modernização, unificação e simplificação regulatória; adequação à Lei 13.879/2019",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "4:05:04",
+     "justificativa": "tem observações que podem ser levadas à consulta pública",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "4:05:44",
+     "justificativa": "moderniza e desburocratiza; equipara a modelos de outros países",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha integralmente o relator",
+     "ts": "4:07:10",
+     "justificativa": "facilita novos investimentos no setor satelital",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Abraão Balbino Silva",
+     "voto": "acompanha integralmente o relator",
+     "ts": "4:08:23",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processo e valores de multa podem estar errados; valores de multa omitidos onde ilegíveis.",
+  "Presidente da sessão não nomeado na legenda: atribuído a Leonardo Euler por mandatos.json (Presidente do Conselho Diretor de 05/11/2018 a 04/11/2021) e pela fala do advogado e do próprio Moisés dirigindo-se ao presidente Leonardo Euler de Morais; confiança média nos votos dele.",
+  "Abraão Balbino Silva (dito como Abraão Silva) não consta na lista canônica de diretores da config; registrado como dito.",
+  "Raphael Garcia aparece na legenda como relator original do pedido de vista 3, mas não participou da votação; Vicente Aquino ausente (substituído por Abraão).",
+  "Votos de Euler em itens 15, 21 e 14 inferidos da promulgação do resultado.",
+  "Itens do bloco unânime (1 a 12, 17 a 32, vista 4) sem detalhes, apenas a menção ao item 27.",
+  "Item 21: Euler não explicitou voto antes de promulgar.",
+  "Número de processo do item 14 e do item 21 incertos na legenda."
+ ]
+}

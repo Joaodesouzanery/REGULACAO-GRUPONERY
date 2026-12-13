@@ -1,0 +1,407 @@
+{
+ "meta": {
+  "video_id": "NCDMS-7vyCI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "860",
+  "data": "2018-10-25",
+  "formato": "presencial",
+  "presidente_da_sessao": "Juarez Quadros (Presidente)",
+  "diretores_presentes": [
+   "Juarez Quadros",
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Otavio Rodrigues",
+   "Aníbal Diniz"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Encerrada ao fim da tarde; próxima reunião em 01/11/2018.",
+   "Euler e Campelo informam missão ao exterior (UIT, Dubai) e que esta seria sua última reunião com Quadros como presidente; mandato dele termina em 04/11/2018.",
+   "Itens 2.14 e 2.15 seguiram o mesmo pedido de vista do 2.13."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta",
+   "ts": "0:00:27",
+   "processo": null,
+   "interessado": "Anatel (Conselho Diretor)",
+   "assunto": "Informes extrapauta: testes de convivência 5G (3,4-3,6 GHz) x serviço fixo por satélite (banda C), Consulta Pública 29, agenda com prefeitos sobre leis municipais de antenas, e despedidas dos conselheiros Leonardo Euler e Emmanoel Campelo ao presidente",
+   "tema": [
+    "informe",
+    "5G faixa de 3,5 GHz",
+    "radiodifusão/satélite",
+    "antenas municipais",
+    "institucional"
+   ],
+   "relator": "não se aplica",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Informes de Leonardo Euler sobre testes de convivência do MT 20/20 (5G) com recepção via satélite, consulta pública para tomada de subsídios sobre faixas de 2,3 GHz e 3,5 GHz e sobre proposta de consolidar limites de espectro; homenagens a Juarez Quadros, cujo mandato termina em 04/11/2018.",
+   "votos": []
+  },
+  {
+   "id": "ata-859",
+   "ts": "0:18:14",
+   "processo": null,
+   "interessado": "Anatel",
+   "assunto": "Aprovação da ata da 859ª Reunião (04/10/2018)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "não se aplica",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Ata da reunião 859 aprovada; sem manifestação oral na sessão.",
+   "votos": []
+  },
+  {
+   "id": "bloco",
+   "ts": "0:21:18",
+   "processo": null,
+   "interessado": "vários",
+   "assunto": "Itens aprovados em bloco sem leitura: pauta de Otavio Rodrigues (2.1, 2.2, 2.4 a 2.12), de Leonardo Euler (3.1 a 3.9, 3.11, 3.12, 3.14), de Emmanoel Campelo (4.1 a 4.7) e de Aníbal Diniz (itens sem destaque)",
+   "tema": [
+    "bloco",
+    "itens sem destaque"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Secretaria informou aprovação por unanimidade dos itens sem destaque, por pauta de cada conselheiro. Retirados de pauta: 2.3, 3.10, 3.13, 3.16. Destaques: 2.13 a 2.16, 3.15, 3.17, 3.18, 4.8, 4.9.",
+   "votos": []
+  },
+  {
+   "id": "1.1",
+   "ts": "0:22:27",
+   "processo": null,
+   "interessado": "Companhia de Telecomunicações do Brasil Central (Algar Telecom)",
+   "assunto": "Recurso administrativo contra multa por infrações ao Regulamento de Controle de Bens Reversíveis (multa de R$ 9.122.880 em primeira instância; área técnica apurou necessidade de recálculo para R$ 11.359.680); voto-vista do Presidente",
+   "tema": [
+    "fiscalização e sanções",
+    "bens reversíveis",
+    "recursos administrativos",
+    "STFC",
+    "Algar Telecom"
+   ],
+   "relator": "Igor de Freitas (ex-conselheiro); voto-vista de Juarez Quadros",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Presidente reconhece erro material no cálculo da multa (custo histórico dos 1.650 bens e desvinculação de dois imóveis) e propõe converter o julgamento em diligência por sete dias para a superintendência revisar os cálculos.",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "voto-vista: propõe converter em diligência por 7 dias",
+     "ts": "0:23:00",
+     "confianca": "alta",
+     "justificativa": "necessidade de recalcular a multa (valor do custo histórico dos 1.650 bens e metodologia para os imóveis)"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "de acordo com a diligência",
+     "ts": "0:34:54",
+     "confianca": "baixa",
+     "justificativa": "Manifestações de concordância sem ordem identificável na legenda; atribuição a cada conselheiro incerta."
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "de acordo com a diligência",
+     "ts": "0:35:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "de acordo com a diligência",
+     "ts": "0:35:05",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "de acordo com a diligência",
+     "ts": "0:35:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.13",
+   "ts": "0:36:20",
+   "processo": null,
+   "interessado": "Igreja Batista Missionária Cristo é Vida (Rádio Regional FM)",
+   "assunto": "Recurso contra decisão da Superintendência de Fiscalização (despacho decisório de 2015); pedido de vista de Otavio Rodrigues; extensão aos itens 2.14 e 2.15",
+   "tema": [
+    "radiodifusão",
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "pedido de vista (Otavio Rodrigues)",
+   "resumo_voto": "Otavio Rodrigues pede prorrogação de vista por 120 dias por necessidade de diligência técnica, estendida aos itens 2.14 e 2.15; Presidente concede.",
+   "votos": [
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "pede vista (prorrogação de 120 dias)",
+     "ts": "0:37:00",
+     "confianca": "alta",
+     "justificativa": "necessidade de diligência técnica"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "concede a prorrogação",
+     "ts": "0:37:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.16",
+   "ts": "0:37:26",
+   "processo": null,
+   "interessado": "Grupo Oi (Telemar Norte Leste S/A e Oi S/A; SPEs Copart 4 e Copart 5 Participações)",
+   "assunto": "Consulta sobre necessidade de anuência prévia para alienação de 263 imóveis em operação de securitização (CRI) que captou R$ 1,6 bilhão; versão pública do voto-vista, por sigilo",
+   "tema": [
+    "bens reversíveis",
+    "STFC",
+    "concessão",
+    "consulta",
+    "Grupo Oi"
+   ],
+   "relator": "Aníbal Diniz (voto-vista de Otavio Rodrigues)",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Declarada inexigível a anuência prévia para a transferência dos imóveis às SPEs, com medidas protetivas do voto-vista (averbação de contratos de locação, ajustes em cláusulas e estatutos).",
+   "votos": [
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "voto-vista: acompanha o relator, com acréscimos protetivos",
+     "ts": "0:38:30",
+     "confianca": "alta",
+     "justificativa": "operação excepcional entre empresas sujeitas ao mesmo regime; bens não deixaram de ser reversíveis; propõe medidas de caráter protetivo"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, mantém a análise com os acréscimos do voto-vista",
+     "ts": "0:52:00",
+     "confianca": "alta",
+     "justificativa": "mantém os termos da análise 29/2018 com os acréscimos de Otavio Rodrigues"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "0:53:10",
+     "confianca": "alta",
+     "justificativa": "interpretação teleológica do art. 101 da LGT: o objetivo é proteger bens reversíveis, que nunca deixaram de sê-lo"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator, com os acréscimos",
+     "ts": "0:53:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.15",
+   "ts": "0:54:12",
+   "processo": null,
+   "interessado": "Algar Telecom S/A (incorporação da Algar Celular e da Image Telecom TV e Vídeo Cabo)",
+   "assunto": "Revisão tarifária decorrente de ganhos econômicos de reestruturação societária (art. 86 e 108 da LGT): redução de 10,71% nas assinaturas; vigência a partir de 01/12/2018",
+   "tema": [
+    "tarifas",
+    "revisão tarifária",
+    "STFC",
+    "transferência de ganhos econômicos",
+    "Algar Telecom"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a revisão tarifária das assinaturas residencial, não residencial, tronco e plano básico (residencial de R$ 29,99 para R$ 26,77), com ampla publicidade pela concessionária. Legenda numera o item como 1.15; pela pauta de Euler provavelmente 3.15.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator, propõe aprovar a revisão tarifária",
+     "ts": "0:55:30",
+     "confianca": "alta",
+     "justificativa": "transferir integralmente aos usuários os ganhos que não decorram de eficiência empresarial"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "1:01:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha o relator",
+     "ts": "1:01:28",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "1:01:36",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator",
+     "ts": "1:01:42",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.17",
+   "ts": "1:01:50",
+   "processo": null,
+   "interessado": "Anatel",
+   "assunto": "Proposta de consulta pública do Regulamento de Fiscalização Regulatória (pedido de vista de Leonardo Euler na reunião 851)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "fiscalização regulatória",
+    "RASA",
+    "obrigação de fazer"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Euler, em vista, pede diligência de 20 dias à área técnica sobre desenvolvimento clandestino, homologação e certificação, ampliação da obrigação de fazer, vacatio, nomenclaturas, planejamento e projetos pilotos. Presidente anunciou prorrogação de vista e depois retificou para conversão em diligência de 20 dias.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: pede diligência de 20 dias",
+     "ts": "1:02:00",
+     "confianca": "alta",
+     "justificativa": "instrução adicional sobre aspectos do regulamento antes de manifestação final"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "converte em diligência por 20 dias (retificação no 4.8)",
+     "ts": "1:57:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.18",
+   "ts": "1:06:29",
+   "processo": null,
+   "interessado": "Sercomtel S/A Telecomunicações",
+   "assunto": "Ratificação da dispensabilidade de imóvel em Londrina (PR), terreno de 464 m2, para venda no plano de recuperação financeira",
+   "tema": [
+    "bens reversíveis",
+    "STFC",
+    "concessão",
+    "Sercomtel",
+    "recuperação financeira"
+   ],
+   "relator": "Otavio Rodrigues (propôs indeferir); voto-vista de Leonardo Euler (propõe ratificar)",
+   "resultado": "pedido de vista (Aníbal Diniz)",
+   "resumo_voto": "Euler, em voto-vista longo, propõe ratificar a dispensabilidade: imóvel vazio, nunca na RBR, sem relação com o STFC; reversibilidade limitada a bens indispensáveis. Aníbal Diniz pede vista; Campelo antecipa voto acompanhando o relator (indeferir), por risco à continuidade do serviço dado o processo sobre possível caducidade.",
+   "votos": [
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "relator, propõe indeferir a ratificação",
+     "ts": "1:06:35",
+     "confianca": "media",
+     "justificativa": "voto lido na reunião 859 (04/10/2018), citado no relato"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: diverge, propõe ratificar a dispensabilidade do imóvel",
+     "ts": "1:08:00",
+     "confianca": "alta",
+     "justificativa": "bem não reversível, desocupado; reversibilidade exige indispensabilidade; manter o bem vazio onera a concessionária e a modicidade tarifária"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "pede vista",
+     "ts": "1:54:20",
+     "confianca": "alta",
+     "justificativa": "aprofundar a matéria"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto antecipado: acompanha o relator (indeferir)",
+     "ts": "1:56:18",
+     "confianca": "baixa",
+     "justificativa": "situação econômica da Sercomtel e processo sobre eventual caducidade indicam risco à continuidade do serviço"
+    }
+   ]
+  },
+  {
+   "id": "4.8",
+   "ts": "1:57:08",
+   "processo": null,
+   "interessado": "Oi S/A",
+   "assunto": "Recurso contra sanção da Superintendência de Serviços Públicos por infração ao contrato de concessão (Resolução 341/2003)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "STFC",
+    "Oi"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Campelo pede prorrogação de vista por 120 dias; Presidente concede.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista (prorrogação de 120 dias)",
+     "ts": "1:57:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "concede a prorrogação",
+     "ts": "1:57:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.9",
+   "ts": "1:58:58",
+   "processo": null,
+   "interessado": "Telefônica Brasil, TIM, Grupo Oi e Claro",
+   "assunto": "Recurso contra indeferimento de uso de solução satelital no compromisso de abrangência do Edital 004/2012 (faixa de 700 MHz, áreas rurais)",
+   "tema": [
+    "outorga/espectro",
+    "compromissos de abrangência",
+    "satélite banda Ka",
+    "recursos administrativos"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Campelo, em vista, converte em diligência de 30 dias para a superintendência indicar regiões com cobertura satelital em banda Ka e a capacidade disponível, avaliando a viabilidade técnica para os compromissos dos itens 4, 5 e 6 do Anexo 2-B.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: converte em diligência por 30 dias",
+     "ts": "1:59:20",
+     "confianca": "alta",
+     "justificativa": "todos os votos admitem cobertura satelital, mas falta avaliação técnica da viabilidade"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "converte em diligência por 30 dias",
+     "ts": "2:02:20",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "2.3",
+  "3.10",
+  "3.13",
+  "3.16"
+ ],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeado na legenda: atribuído a Juarez Quadros (Presidente até 04/11/2018 em mandatos.json), confiança media.",
+  "Legenda sem números de processo; processo = null. Numeração de itens reconstruída a partir da legenda (3.15 aparece como 1.15; 2.16 aparece como 3.16/32 pontos 16).",
+  "Item 1.1: manifestações de concordância (de acordo) sem ordem clara; atribuídas a Campelo, Euler, Otavio e Aníbal com confiança baixa. Idem votos de seguidores no 3.15.",
+  "Item 3.18: autoria do voto antecipado após o pedido de vista de Aníbal atribuída a Campelo com confiança baixa.",
+  "Item 2.16: voto do Presidente e de Euler não explícitos (Euler omitido); resultado de unanimidade só pelo anúncio do Presidente.",
+  "Tabela de 2.13 a 2.15: apenas 2.13 lido; 2.14 e 2.15 inferidos.",
+  "Legenda automática com erros (ex.: Image Telecom, Igor de Freitas, valores)."
+ ]
+}

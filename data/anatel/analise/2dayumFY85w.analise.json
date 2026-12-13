@@ -1,0 +1,367 @@
+{
+ "meta": {
+  "video_id": "2dayumFY85w",
+  "fonte": "legenda automática do YouTube sem marcação de falantes; falantes e nomes inferidos pelo contexto; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "848",
+  "data": "2018-04-19",
+  "formato": "presencial (sessão transmitida)",
+  "presidente_da_sessao": "Juarez Quadros (Presidente do Conselho Diretor; inferido de mandatos.json)",
+  "diretores_presentes": [
+   "Juarez Quadros",
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Otavio Rodrigues",
+   "Aníbal Diniz"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião 848 do Conselho Diretor, 19/04/2018; próxima reunião em 03/05/2018.",
+   "Sem sustentação oral nem itens extrapauta; todos os itens deliberados nesta sessão tinham pedido de vista anterior."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco",
+   "ts": "0:00:05",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens de bloco aprovados sem leitura: pautas de Otavio Rodrigues (2.1, 2.3 a 2.6, 2.8, 2.9), Leonardo Euler (3.2, 3.3, 3.6, 3.7, 3.9, 3.10, 3.12), Emmanoel Campelo (4.1 a 4.4) e Aníbal Diniz (5.1 a 5.10); numeração aproximada pela legenda",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "A secretaria do conselho informa os itens aprovados por unanimidade, por pauta de cada conselheiro, após a rodada de destaques; sem sustentação oral e sem item extrapauta.",
+   "votos": []
+  },
+  {
+   "id": "3.8 e 3.11",
+   "ts": "0:03:54",
+   "processo": "",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recursos administrativos contra decisões da SCO (despacho decisório 918/2015 e outro) sobre ônus pela prorrogação do direito de uso de radiofrequências associadas ao SMP, biênios 2013-2014 e anteriores; julgados em conjunto",
+   "tema": [
+    "ônus de prorrogação de radiofrequência",
+    "SMP / espectro",
+    "recursos administrativos",
+    "Telefônica",
+    "regulação normativa"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "pedido de vista (não identificado)",
+   "resumo_voto": "Euler lê voto extenso: mantém a Súmula 13/2012 (receitas de interconexão e outras entram na base), mas propõe segregar a receita por faixa renovada (2% do ônus sobre receita proporcional ao espectro renovado em relação ao total da prestadora, metodologia da área técnica) e rejeita a metodologia da Telefônica; propõe conhecer e dar provimento parcial. Um conselheiro não identificado pede vista dos dois itens pela profundidade da matéria.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator, conhecer e dar provimento parcial",
+     "ts": "0:03:54",
+     "justificativa": "Segregação das receitas por faixa renovada, pela proporção de MHz renovado sobre o total de espectro; ônus só exigível após o termo específico de prorrogação; segurança jurídica e menor repasse ao usuário.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "pede vista",
+     "ts": "0:35:50",
+     "justificativa": "Matéria delicada; dada a profundidade e a necessidade de deliberação acurada, pede vista dos dois itens.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.13",
+   "ts": "0:36:19",
+   "processo": "",
+   "interessado": "TV Belo Horizonte S.A. (nome incerto)",
+   "assunto": "Procedimento para apuração de descumprimento de obrigações (PADO): descumprimento do cronograma de implantação do serviço de TV por assinatura em Uberlândia (APS), com proposta de sanção de multa",
+   "tema": [
+    "fiscalização e sanções (multa, PADO)",
+    "TV por assinatura (SeAC)",
+    "metas de cobertura",
+    "regulação normativa"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado por maioria (voto-vista de Leonardo Euler prevalece; relator acolhe a ROL de 2011)",
+   "resumo_voto": "Vista de Euler (845), prorrogada em 847. Euler diverge parcialmente do relator: ROL mais recente disponível (2011) para a APS Uberlândia, multa de R$ 247.430,83, e comunicação da superintendência sobre a alteração do regulamento do SeAC (cumprimento de metas por outras tecnologias). Dois conselheiros e o presidente acompanham o voto-vista; o relator mantém o voto 40/2018 e acolhe a ROL de 2011. Pedido de suspensão julgado prejudicado.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: diverge parcialmente",
+     "ts": "0:36:19",
+     "justificativa": "ROL do PSD Uberlândia de 2011; multa de R$ 247.430,83; superintendência deve notificar interessada da alteração regulamentar de 05/04/2018; manter variáveis da metodologia da área técnica.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:42:00",
+     "justificativa": "Elogia o voto de Euler; acompanha por realizar o objetivo do novo regulamento, com retroatividade só onde possível. Atribuição do falante inferida.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:43:00",
+     "justificativa": "Opta por acompanhar a divergência de Euler, de forma sucinta. Atribuição do falante inferida.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:43:30",
+     "justificativa": "Diz que cabe também ao presidente acompanhar o voto-vista de Euler; presidente inferido pelo mandatos.json.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, mantém voto e acolhe a ROL de 2011",
+     "ts": "0:44:00",
+     "justificativa": "Mantém o voto 40/2018 (alínea b) e acolhe a proposta de ROL de 2011 trazida pelo voto-vista.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.14",
+   "ts": "0:46:53",
+   "processo": "",
+   "interessado": "TIM Celular S.A.",
+   "assunto": "Recurso administrativo contra despacho decisório 10/2016 da SCO: multa de R$ 4,76 milhões e advertência por infrações no plano TIM Casa Flex (STFC modalidade local); controvérsia sobre qual ROL usar no cálculo da multa",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "STFC",
+    "recursos administrativos",
+    "TIM",
+    "direitos dos usuários"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Vista de Euler (834), prorrogada (835) e convertida em diligência (84x). Euler acompanha o relator no mérito das infrações, mas propõe usar só a ROL do STFC local (R$ 164.257,44 de ROL de referência segundo a legenda), por proporcionalidade e art. 17-18 do RASA; mantém a advertência da longa distância. Campelo pede vista.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: acompanha o relator no mérito e diverge quanto à ROL",
+     "ts": "0:46:53",
+     "justificativa": "Plano de ~20 mil assinantes na modalidade local; receita de longa distância e termos de autorização distintos; precedentes de segregação de receita (análise 123/2014).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "1:16:00",
+     "justificativa": "Pede vista do processo logo após o voto-vista de Euler.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.15",
+   "ts": "1:16:22",
+   "processo": "",
+   "interessado": "Embratel TVSAT Telecomunicações",
+   "assunto": "Recurso administrativo contra decisão da SCO que aplicou multas por descumprimento da Lei 12.485/2011 (carregamento de canais obrigatórios em bloco e ordem numérica) e art. 33 da lei do SeAC",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "TV por assinatura (SeAC)",
+    "recursos administrativos",
+    "metodologia de multa (obrigações contratuais x direitos dos usuários)"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "aprovado por maioria (vencidos: Otavio Rodrigues e Juarez Quadros)",
+   "resumo_voto": "Vista de Euler (844), prorrogada (847). Euler propõe conhecer, negar provimento, receber os memoriais mas indeferi-los e rever de ofício a multa do art. 32 para R$ 69.787,97 (metodologia de obrigações contratuais em vez da de direitos dos usuários), mantendo a outra, total R$ 2.681.407,07. Aníbal e Campelo acompanham o voto-vista; o presidente acompanha o relator sem os acréscimos.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: diverge parcialmente (revisão de ofício da multa)",
+     "ts": "1:16:22",
+     "justificativa": "Infração acessória ao carregamento obrigatório; precedente da reunião 845 (processo de canais educativos) aplicou metodologia de obrigações contratuais; argumento de usuários afetados é insuficiente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "relator, nega provimento (sem os acréscimos do voto-vista); vencido",
+     "ts": "1:30:00",
+     "justificativa": "Voto do relator mantido segundo a ordem de votação; não há fala própria na legenda.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha a divergência do voto-vista",
+     "ts": "1:30:35",
+     "justificativa": "Acompanha o voto-vista.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha a divergência do voto-vista",
+     "ts": "1:30:50",
+     "justificativa": "Acompanha a divergência de Euler, com vênia ao relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator sem os acréscimos do voto-vista; vencido",
+     "ts": "1:31:00",
+     "justificativa": "Acompanha o relator, sem os acréscimos de Euler, pedindo vênia; presidente inferido pelo mandatos.json.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.5",
+   "ts": "1:31:17",
+   "processo": "",
+   "interessado": "Telemar Norte Leste S.A.",
+   "assunto": "Recurso administrativo contra decisão da Superintendência de Serviços Públicos que aplicou sanção por descumprimento de direitos dos usuários do STFC",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "STFC",
+    "direitos dos usuários",
+    "recursos administrativos"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "sobrestado/adiado (prorrogação de vista por 120 dias)",
+   "resumo_voto": "Vista de Aníbal (834), prorrogada por 120 dias (835) e de novo em 847; nesta sessão Campelo requer nova prorrogação de vista por 120 dias.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede prorrogação de vista (120 dias)",
+     "ts": "1:31:40",
+     "justificativa": "Requer a prorrogação do prazo de vista por 120 dias, sem exposição de mérito.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.6",
+   "ts": "1:32:23",
+   "processo": "",
+   "interessado": "Nextel Telecomunicações Ltda.",
+   "assunto": "Recurso administrativo contra despacho 145/2016 da SOR que fixou preço público de R$ 411,2 milhões para adaptação de autorizações de radiofrequência do SME para o SMP; atualização do preço pelo informe 122/2016 da SPR",
+   "tema": [
+    "adaptação SME para SMP",
+    "preço público de radiofrequência",
+    "espectro",
+    "recursos administrativos",
+    "Nextel"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "aprovado por maioria (vencido: Otavio Rodrigues, relator; inferido)",
+   "resumo_voto": "Vista de Campelo (842), prorrogada 60 dias (844). Relator propôs conhecer e prover só quanto ao apensamento de processo; Euler divergiu na 842 propondo atualizar o preço pelos parâmetros do informe 122/2016 (metodologia do edital de sobras 2015, aprovada pelo TCU, Acórdão 2982/2015). Campelo, Aníbal e o presidente acompanham Euler; decisão: conhecer, dar provimento parcial e atualizar o preço público nos termos do voto de Euler.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: acompanha a divergência de Euler",
+     "ts": "1:32:23",
+     "justificativa": "Parâmetros do informe 122/2016 são os mais atuais; precedente recente (reunião 847, MMDS de Vitória) aplicou a metodologia do edital 2015; parecer da PFE sobre valor justo e razoável.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "diverge do relator (voto oral 1/2018, reunião 842)",
+     "ts": "1:32:23",
+     "justificativa": "Autor da divergência vencedora, citada pelos demais; sem fala nesta sessão.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha a divergência",
+     "ts": "1:42:00",
+     "justificativa": "Acompanha a divergência de Euler e Campelo; observa que o voto de Euler foi dado na 842. Atribuição inferida.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha a divergência",
+     "ts": "1:43:00",
+     "justificativa": "Acompanha o voto oral de Euler da 842; presidente inferido pelo mandatos.json.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "relator, vencido",
+     "ts": "1:32:23",
+     "justificativa": "Relator na proposta de provimento apenas quanto ao apensamento; sem fala nesta sessão.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4.7",
+   "ts": "1:45:30",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Proposta de alteração de normas: revisão do Regulamento de Obrigações de Universalização (agenda regulatória 2017-2018); controvérsia sobre arquivar o processo e responder o ofício do MCTIC sobre saldos do PGMU em outro processo",
+   "tema": [
+    "universalização / PGMU",
+    "regulação normativa (agenda regulatória)",
+    "saldo do PGMU / equilíbrio dos contratos de concessão",
+    "institucional/MCTIC"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "aprovado por maioria (vencidos: Leonardo Euler e Emmanoel Campelo)",
+   "resumo_voto": "Vista de Aníbal (845), com voto 5/2018 propondo julgar prejudicado e arquivar, tratando a resposta ao MCTIC em outro processo; vista de Campelo (847). Campelo e Euler defendem manter e responder o ofício neste processo, por economia processual e formalismo moderado. Aníbal sustenta que a resposta deve tramitar no processo instaurado para esse fim. Arquivamento determinado nos termos do voto de Aníbal.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: acompanha o relator; vencido",
+     "ts": "1:45:30",
+     "justificativa": "Não vê razão para julgar prejudicado o processo mais avançado; ofício do MCTIC com prazo vencido; economia processual e eficiência.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "diverge: processo prejudicado e arquivado",
+     "ts": "2:00:00",
+     "justificativa": "Resposta ao MCTIC deve ser tratada no processo instaurado para esse fim; arquivar o processo do regulamento por já estar prejudicado (área técnica e procuradoria).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator, mantém voto; vencido",
+     "ts": "2:08:00",
+     "justificativa": "Processo surgiu também de ofício do MCTIC; saldos do PGMU persistem; conteúdo idêntico nos dois processos; formalismo moderado e eficiência.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha a divergência de Aníbal Diniz",
+     "ts": "2:12:30",
+     "justificativa": "Acompanha a divergência de Aníbal; atribuição inferida da proclamação.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha a divergência de Aníbal Diniz",
+     "ts": "2:12:50",
+     "justificativa": "Vota por último; presidente inferido pelo mandatos.json.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.2, 2.7, 2.10",
+   "motivo": "destaque de Otavio Rodrigues para retirada de pauta"
+  },
+  {
+   "id": "3.1, 3.4, 3.5",
+   "motivo": "destaque de Leonardo Euler para retirada de pauta"
+  },
+  {
+   "id": "5.1 e 11 (legenda; numeração incerta)",
+   "motivo": "destaque de Aníbal Diniz para retirada de pauta"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática sem marcação de falantes; os nomes dos conselheiros aparecem deformados (Leonardo Moraes/Ronaldo de Moraes = Leonardo Euler; Manoel/Emanuel Campelo; Amigo de início/nébias = Aníbal Diniz) e a atribuição de falas foi inferida por contexto.",
+  "Presidente da sessão: Juarez Quadros, inferido de mandatos.json (presidente de 06/10/2016 a 04/11/2018); votos do presidente com confiança media.",
+  "A lista de falantes inferidos cita Vinícius Caram, mas nada na legenda indica sua participação; não foram atribuídos votos a ele.",
+  "Minutos de votos de quem apenas acompanha são aproximados. Numeração de itens de bloco e destaques depende da legenda e é incerta.",
+  "Item 3.8 e 3.11: o conselheiro que pede vista não é identificável.",
+  "Itens 3.13 (votos de Otavio Rodrigues e Campelo), 4.6 (Aníbal, presidente, Otavio) e 4.7 (Otavio) com atribuição incerta; valores e números de processos sem confirmação; processos e interessado do item 3.13 não identificados."
+ ]
+}
