@@ -1,18 +1,19 @@
-# Cobertura da base (atualizado em 2026-12-06)
+# Cobertura da base (atualizado em 2026-12-13)
 
 Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de diretoria com votos estruturados ou evento com resumo/falas estruturados.
 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
-| sem data | diretoria | 4 | 0 | 0 |
-| 2026 | participativa | 1 | 1 | 1 |
-| 2026 | diretoria | 11 | 11 | 10 |
+| sem data | diretoria | 5 | 0 | 0 |
+| 2026 | workshop | 1 | 0 | 0 |
+| 2026 | participativa | 2 | 1 | 1 |
+| 2026 | diretoria | 11 | 11 | 11 |
 | 2026 | audiencia | 2 | 2 | 2 |
 | 2025 | participativa | 2 | 2 | 2 |
 | 2025 | diretoria | 14 | 14 | 14 |
 | 2025 | audiencia | 2 | 2 | 2 |
 | 2024 | participativa | 1 | 1 | 1 |
-| 2024 | diretoria | 19 | 19 | 19 |
+| 2024 | diretoria | 20 | 20 | 20 |
 | 2024 | audiencia | 3 | 3 | 3 |
 | 2023 | participativa | 7 | 7 | 7 |
 | 2023 | diretoria | 12 | 12 | 12 |
@@ -28,6 +29,5 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
-- 2026-11-25 · 91ª Reunião Ordinária Pública da Diretoria Colegiada da ANM · `D53oZl1m7Hw`
 
 Vídeos sem legenda registrados: 30 (ver `data/sem_legenda.jsonl`).
