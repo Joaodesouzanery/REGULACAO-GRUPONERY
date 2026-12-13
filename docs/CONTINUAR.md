@@ -113,3 +113,7 @@ Legenda automática (erros de nomes/números), falantes inferidos, minuto aproxi
 - ARTESP: nomeação no DOE-SP, fora do DOU e fora do `senado_indicacoes.py` (estadual); conferir por PDF que o usuário mandar.
 - **Boletim e Radar ainda não imprimem a data da última conferência** (`dou_conferido`): só o Doc1A (`pacote_mandatos.ato_info`) e o dossiê de entidade usam o campo. Regra definida, implementação pendente nos geradores.
 - `data/sabatinas.json`: rodar `--atualizar` no início de cada checagem; registros sem `origem` `senado_indicacoes.py` (cadastrados à mão) são preservados pelo script.
+
+## ANATEL lote60 (13/12/2026)
+- 60 reuniões (2018–2025) analisadas: 548 itens, 1.509 votos, 100% válidas. ANATEL: 133/133 com texto analisadas; 13 sem legenda.
+- Conferência cega `anatel_lote60` (22 itens, 11 reuniões): relator 90,9%, resultado 86,4%, voto por diretor **80,9%** (abaixo do padrão ~94%). Causa provável: legendas 2018–2020 com um só marcador de tempo e presidente não nomeado (voto inferido). Pendente: revisar votos de presidente inferido e cadastrar Abraão Balbino e Silva (substituto 2020).
