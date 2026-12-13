@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "video_id": "zDE0uFmvY8M",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (vídeo traz ~16 min de vídeos institucionais antes da sessão, que começa ~0:16:35)",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "941",
+  "data": "2025-03-13",
+  "formato": "presencial/híbrido (ordinária)",
+  "presidente_da_sessao": "Carlos Manuel Baigorri (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Vicente Aquino",
+   "Alexandre Freire",
+   "Daniel Albuquerque",
+   "Vinícius Caram"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Início do vídeo com vídeos institucionais (dicas de segurança, acessibilidade, 25 anos); reunião aberta ~0:16:35.",
+   "Extrapauta: Vinícius Caram apresentou relato da missão ao Mobile World Congress 2025 (Barcelona); informe sem deliberação.",
+   "Ata da reunião 940 aprovada sem comentários.",
+   "Inversão de pauta para o item 8 (sustentação oral). Destaques de retirada de pauta dos itens 13 (Aquino) e 40 (Caram); itens 1-7, 9-12, 14-43 (exceto 13 e 40) aprovados em bloco por unanimidade.",
+   "Próxima reunião ordinária: 3 de abril de 2025."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta",
+   "ts": "0:17:21",
+   "processo": "",
+   "interessado": "Conselheiro Vinícius Caram",
+   "assunto": "Relato da missão da Anatel ao Mobile World Congress 2025 (Barcelona, 3 a 6 de março), incluindo prêmio de liderança governamental da GSMA ao Brasil",
+   "tema": [
+    "institucional",
+    "internacional",
+    "5G / espectro"
+   ],
+   "relator": "Vinícius Caram",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Caram, que chefiou a delegação substituindo a presidência, relatou participações em painéis (6 GHz para IMT, direct to device), reuniões bilaterais e o terceiro prêmio de liderança governamental da GSMA ao Brasil; sugeriu ampliar a delegação no próximo ano. Presidente destacou o êxito da missão.",
+   "votos": []
+  },
+  {
+   "id": "ata-940",
+   "ts": "0:26:25",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Aprovação da ata da 940ª reunião",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Sem comentários dos conselheiros.",
+   "votos": []
+  },
+  {
+   "id": "bloco",
+   "ts": "0:27:31",
+   "processo": "itens 1-7, 9-12, 14-43 (exceto 13 e 40)",
+   "interessado": "diversos",
+   "assunto": "Itens aprovados em bloco por unanimidade, sem leitura (pautas de Aquino, Freire, Albuquerque e Caram)",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "diversos",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Anunciados pela secretária do Conselho como aprovados por unanimidade; conteúdo não detalhado na reunião.",
+   "votos": []
+  },
+  {
+   "id": "13",
+   "ts": "0:26:50",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Item 13 (pauta de Vicente Aquino) destacado para retirada de pauta",
+   "tema": [
+    "retirado de pauta"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Retirada por destaque do relator; sem debate.",
+   "votos": []
+  },
+  {
+   "id": "40",
+   "ts": "0:26:50",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Item 40 (pauta de Vinícius Caram) destacado para retirada de pauta",
+   "tema": [
+    "retirado de pauta"
+   ],
+   "relator": "Vinícius Caram",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Retirada por destaque do relator; sem debate.",
+   "votos": []
+  },
+  {
+   "id": "8",
+   "ts": "0:28:18",
+   "processo": "53500.026476/2023-?? (número parcial na legenda; B205 não confirmado)",
+   "interessado": "Cap Comunicações do Brasil Ltda. (nome pela legenda)",
+   "assunto": "Recurso administrativo contra Despacho Decisório 574/2023 da SAF que reconheceu a procedência dos lançamentos de crédito tributário do FUST do exercício 2011 e da multa de ofício; sustentação oral da procuradora Paula Martins Ferreira Portela (15 min)",
+   "tema": [
+    "recursos administrativos",
+    "contribuição ao FUST / crédito tributário",
+    "fiscalização e sanções",
+    "sustentação oral"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "provido/negado (sem divergência): conhecido, provimento negado; petição extemporânea não conhecida",
+   "resumo_voto": "Afastou nulidade do lançamento (requisitos do art. 11 do Decreto 70.235/1972; receitas de telecom identificadas nos relatórios de fiscalização 423/2015 e 5/2023; sem arbitramento); mantida a base de cálculo (recorrente não comprovou exclusão de receitas); multa de ofício de 75% legítima (art. 44, I, Lei 9.430/1996 e Súmula 27/2024 da Anatel); diligência negada por falta de indicação específica (art. 16, IV, Decreto 70.235/1972); petição de 11/03/2025 não conhecida por ser posterior à divulgação da pauta. Aderência aos ODS 10 e 16.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, conhece e nega provimento; não conhece da petição extemporânea",
+     "ts": "0:40:27",
+     "justificativa": "recurso regular; sem nulidade; multa de ofício mandatória e de 75% conforme lei e súmula; diligência sem indicação específica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator",
+     "ts": "0:48:35",
+     "justificativa": "segue integralmente a análise bem fundamentada do relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Albuquerque",
+     "voto": "acompanha o relator",
+     "ts": "0:49:00",
+     "justificativa": "acompanha integralmente o voto do relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vinícius Caram",
+     "voto": "acompanha o relator",
+     "ts": "0:49:25",
+     "justificativa": "acompanha na íntegra; elogia o material detalhado do gabinete",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "0:49:42",
+     "justificativa": "acompanha integralmente o relator; proclamou conhecer e negar provimento e não conhecer da petição extemporânea",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "13",
+  "40"
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes (Cap Comunicações, Carlos Baigorri, Vinícius Caram) e números de processo podem estar errados; número do processo do item 8 parcial.",
+  "Presidente da sessão (Baigorri) não é nomeado na legenda como votante; voto atribuído por inferência (Diretor-Presidente em 13/03/2025 conforme mandatos.json), confiança media.",
+  "ts de votos de seguidores (Freire, Albuquerque, Caram, Baigorri) vêm da transcrição; ts de itens do bloco/retirados aproximados.",
+  "Itens 1-7, 9-12, 14-43 aprovados em bloco sem leitura; sem detalhes.",
+  "Proclamação do resultado do item 8 foi dada pelo presidente (conhece, nega provimento, não conhece da petição)."
+ ]
+}
