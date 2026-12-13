@@ -1,0 +1,477 @@
+{
+ "meta": {
+  "video_id": "QwOcHvnENio",
+  "fonte": "legenda automática do YouTube; sem falantes inferidos no texto (ts por marcos de 45 s); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "859",
+  "data": "2018-10-04",
+  "formato": "presencial",
+  "presidente_da_sessao": "Juarez Quadros (Presidente do Conselho Diretor)",
+  "diretores_presentes": [
+   "Juarez Quadros",
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Otavio Rodrigues",
+   "Aníbal Diniz"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão de cerca de 2h39. Posse do Ouvidor Thiago Botelho e homenagem à ex-ouvidora; sem sustentações orais.",
+   "Maioria dos itens destacados virou pedido de vista, prorrogação ou retirada; deliberações de mérito: 1.1 (Brasil Telecom, TUP) e 2.19 (Telemar Norte Leste, multa de R$ 69 mi)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta-1",
+   "ts": "0:00:04",
+   "processo": "",
+   "interessado": "Ouvidoria da Anatel",
+   "assunto": "Posse de Thiago Botelho como Ouvidor e saudações dos conselheiros",
+   "tema": [
+    "institucional",
+    "ouvidoria"
+   ],
+   "relator": "",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Presidente dá assento ao novo ouvidor (nomeado em 26/09/2018, mandato de dois anos); Euler, Rodrigues, Campelo e Diniz o saúdam.",
+   "votos": []
+  },
+  {
+   "id": "extrapauta-2",
+   "ts": "0:12:29",
+   "processo": "",
+   "interessado": "Ana Amélia Regina Alves (ex-ouvidora)",
+   "assunto": "Elogio pessoal em ata à ex-ouvidora pelo término do mandato em 26/08/2018, lido pela secretária do Conselho; discurso de despedida",
+   "tema": [
+    "institucional",
+    "ouvidoria"
+   ],
+   "relator": "Juarez Quadros",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Presidente propõe o elogio a constar em ata; a ex-ouvidora agradece e critica a postura excessivamente sancionadora e a visão do prestador como adversário.",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "propõe elogio em ata",
+     "ts": "0:13:23",
+     "justificativa": "homenagem pelo trabalho na ouvidoria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta-3",
+   "ts": "0:29:52",
+   "processo": "",
+   "interessado": "CGU / Anatel",
+   "assunto": "Relatório de auditoria anual de contas, exercício 2017 (CGU): certificado de auditoria opina pela regularidade sem ressalvas; encaminhado ao pronunciamento ministerial e ao TCU. Aprovação da ata da 858ª reunião (20/09/2018)",
+   "tema": [
+    "institucional/TCU",
+    "controle"
+   ],
+   "relator": "Juarez Quadros",
+   "resultado": "informe sem deliberação (ata da 858ª aprovada sem divergência registrada)",
+   "resumo_voto": "Presidente informa o relatório da CGU e submete a ata da 858ª reunião, aprovada. Não haverá manifestações orais na sessão.",
+   "votos": []
+  },
+  {
+   "id": "bloco",
+   "ts": "0:35:22",
+   "processo": "",
+   "interessado": "vários",
+   "assunto": "Itens aprovados por unanimidade sem leitura: pauta de Euler 2.4 a 2.8, 2.10, 2.12, 2.14 a 2.18; pauta de Campelo, todos os itens (sem destaque); pauta de Diniz 4.3 a 4.5 e 4.9; pauta de Rodrigues 5.1 a 5.6 e 5.8",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada (bloco, aprovados por unanimidade segundo a secretária)",
+   "resumo_voto": "Secretária lê as matérias aprovadas por unanimidade; numeração parcialmente incerta na legenda.",
+   "votos": []
+  },
+  {
+   "id": "1.1",
+   "ts": "0:35:22",
+   "processo": "",
+   "interessado": "Brasil Telecom S/A (Oi)",
+   "assunto": "Recurso administrativo contra decisão da Superintendência de Universalização: multa por infração ao art. 12 do PGMU (telefone de uso público em Colônia Cinco Mil, Rio Branco/AC). Item com pedido de vista (Quadros) após pauta na 858ª",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo",
+    "universalização (TUP)",
+    "STFC"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado por maioria (vencidos: Otavio Rodrigues e Juarez Quadros) — provimento do recurso e arquivamento",
+   "resumo_voto": "Relator Diniz: sem prova de que o TUP estivesse ativo quando entrou em vigor a obrigação; provimento. Rodrigues divergiu (provas testemunhais e ônus da concessionária; agravar a sanção). Presidente, em voto-vista, adere à divergência: obrigação de continuidade (PGMU) e ônus da prova da concessionária; PFE opinou pela infração.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, dá provimento ao recurso",
+     "ts": "0:36:56",
+     "justificativa": "ausência de prova de que o terminal estivesse ativo na entrada da obrigação; descaracterização da infração e arquivamento",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "voto-vista: adere à divergência de Rodrigues (nega provimento e agrava a sanção); vencido",
+     "ts": "0:36:08",
+     "justificativa": "moradores confirmam o TUP em funcionamento em 1999-2000; caberia à concessionária provar a desativação anterior; PFE opinou pela infração; agravamento por antecedentes",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "0:40:49",
+     "justificativa": "presunção de veracidade do relatório de fiscalização é relativa; prova testemunhal imprecisa e distante no tempo; dúvida sobre a existência da obrigação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "0:43:55",
+     "justificativa": "processo de 2008 sobre fato de 1997; a declaração do fiscal não basta para caracterizar a infração",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "diverge (inaugurou divergência): nega provimento e agrava a sanção; vencido",
+     "ts": "0:36:56",
+     "justificativa": "elementos dos autos (declarações de moradores, relatório de fiscalização) indicam a infração; ônus da concessionária",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "0:47:01",
+   "processo": "",
+   "interessado": "Igreja Batista Missionária Cristo é Vida (rádio FM, Simões Filho/BA)",
+   "assunto": "Recurso contra multa de R$ 4.436 por uso de radiofrequência sem autorização e equipamento não homologado; reformatio in pejus para excluir atenuantes indevidos (multa para R$ 8.872)",
+   "tema": [
+    "fiscalização e sanções",
+    "radiodifusão",
+    "recurso administrativo",
+    "radiofrequência sem autorização"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "pedido de vista (Otavio Rodrigues)",
+   "resumo_voto": "Relator propõe conhecer e negar provimento e reformar de ofício a multa excluindo atenuantes; dispensa nova notificação postal sugerida pela PFE (custo do procedimento superior à multa).",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator, nega provimento e reforma de ofício a multa",
+     "ts": "0:58:29",
+     "justificativa": "fiscalização comprovou a rádio; atenuante indevida; nova notificação seria formalismo oneroso",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "pede vista",
+     "ts": "0:58:29",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "0:59:16",
+   "processo": "",
+   "interessado": "TNL PCS S/A (Oi)",
+   "assunto": "Recurso contra multa por equipamentos não homologados e estações não licenciadas (R$ 35.400); proposta de parcial provimento para R$ 34.400",
+   "tema": [
+    "fiscalização e sanções",
+    "homologação de equipamentos",
+    "recurso administrativo"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "pedido de vista (Otavio Rodrigues)",
+   "resumo_voto": "Relator propõe parcial provimento: adequar a multa das estações não licenciadas à Portaria 790/2014 (de 6 mil para 5 mil), mantendo 29.400 pela homologação.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator, parcial provimento",
+     "ts": "1:00:04",
+     "justificativa": "exclusão de ilicitude sem respaldo normativo; adequação metodológica da multa das estações não licenciadas",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "pede vista (concedida)",
+     "ts": "1:02:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "1:02:25",
+   "processo": "",
+   "interessado": "Oi S/A",
+   "assunto": "Recurso administrativo (com pedido de efeito suspensivo) contra multa de R$ 3.214.591,68 por retenção indevida de receita de tráfego (encontro de contas com a TIM, dez/2007), violação de cláusulas do contrato de concessão",
+   "tema": [
+    "fiscalização e sanções",
+    "STFC / contrato de concessão",
+    "encontro de contas / interconexão",
+    "recurso administrativo",
+    "dosimetria de multa"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator: conhece, parcial provimento; recálculo da multa sem a vantagem auferida (acordo de quitação com a TIM três anos antes do PADO), valor proposto de cerca de R$ 121.694,32 (valor por legenda). Rodrigues diverge: nega provimento e reforma de ofício para R$ 2.171.862,33 (vantagem auferida/custo de oportunidade, antecedentes e reincidência).",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator, parcial provimento",
+     "ts": "1:03:12",
+     "justificativa": "acordo entre as partes não afasta a infração, mas afasta o critério do dobro da vantagem auferida; atenuante não cabe; metodologia de obrigações contratuais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "diverge: nega provimento e eleva a multa",
+     "ts": "1:18:40",
+     "justificativa": "acordo posterior não elimina a vantagem auferida; seguiria o critério do dobro da vantagem com ajuste de período e agravantes de antecedentes",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "1:37:56",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.13",
+   "ts": "1:37:56",
+   "processo": "",
+   "interessado": "Drones Thor Comercial",
+   "assunto": "Recurso contra multa por comercializar transceptores sem homologação (art. 55, IV, c, Res. 242/2000)",
+   "tema": [
+    "fiscalização e sanções",
+    "homologação de equipamentos",
+    "recurso administrativo"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "pedido de vista (Otavio Rodrigues)",
+   "resumo_voto": "Relator propõe conhecer e negar provimento: infração comprovada, sem justa causa ou abusividade a afastar.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator, nega provimento",
+     "ts": "1:38:44",
+     "justificativa": "produtos sem certificação comprovados; não há dúvida a favorecer o interessado; sanção não abusiva",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "pede vista",
+     "ts": "1:44:51",
+     "confianca": "media"
+    }
+   ],
+   "observacoes": "Numeração do item incerta na legenda (dita 2.3; pelo bloco de destaques, provável 2.13)."
+  },
+  {
+   "id": "2.19",
+   "ts": "1:45:38",
+   "processo": "",
+   "interessado": "Telemar Norte Leste S/A (Oi), Minas Gerais",
+   "assunto": "Pedido de reconsideração contra multa de R$ 69,2 milhões por infrações ao RGC/regulamento do STFC (arts. 75 §1º e 109 §1º do RGC/STFC 2005 e outros); voto-vista de Euler e Campelo; debate sobre metodologia pontual x sistêmica",
+   "tema": [
+    "fiscalização e sanções",
+    "qualidade/direitos dos usuários STFC",
+    "dosimetria de multa",
+    "metodologia pontual x sistêmica",
+    "pedido de reconsideração"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "aprovado por maioria (vencidos: Otavio Rodrigues e Juarez Quadros quanto ao limite da multa pelo teto sistêmico) — parcial provimento nos termos do relator com as alterações do voto-vista de Campelo para os arts. 75 e 109",
+   "resumo_voto": "Relator Rodrigues: parcial provimento (R$ 69,2 mi para R$ 66,9 mi). Campelo (vista, 857): parcial provimento, revê multas dos arts. 75 e 109 limitando ao teto sistêmico (cerca de R$ 18 mi). Euler (vista): divergência parcial, acompanha a relatoria exceto metodologia dos arts. 75 §1º e 109 §1º (multa final R$ 10,87 mi). Houve empate nas duas infrações até nova votação do ponto teto sistêmico.",
+   "votos": [
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "relator, parcial provimento; contra limitar ao teto sistêmico; vencido nesse ponto",
+     "ts": "1:47:55",
+     "justificativa": "mantém metodologia pontual da época sem limitar ao teto da sistêmica",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: parcial provimento, limita multas dos arts. 75/109 ao teto sistêmico",
+     "ts": "1:50:16",
+     "justificativa": "proporcionalidade: infração pontual não deve superar a sistêmica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: parcial provimento, divergência parcial (metodologia da Portaria 791/2014 nos arts. 75/109); em segunda votação acompanha limitação ao teto sistêmico",
+     "ts": "1:48:43",
+     "justificativa": "razoabilidade e proporcionalidade; metodologia não pode produzir multa pontual superior à sistêmica; derrotado quanto à Portaria 791, acompanhou o limite",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o voto-vista de Campelo (limita ao teto sistêmico); havia votado com o relator na 847",
+     "ts": "2:01:49",
+     "justificativa": "necessidade de menos intensidade punitiva e mais diálogo com o setor",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator; não limita ao teto sistêmico; vencido nesse ponto",
+     "ts": "2:08:50",
+     "justificativa": "caracterização e metodologia pontual da época; não aceita limitar ao teto sistêmico",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.10",
+   "ts": "2:18:55",
+   "processo": "",
+   "interessado": "Vivo S/A",
+   "assunto": "Recurso contra decisão da Superintendência de Fiscalização (despacho decisório 8.017/2015); retificação sobre item 4.6 (retirada de pauta mas prorrogação de relatoria por 120 dias)",
+   "tema": [
+    "fiscalização e sanções",
+    "recurso administrativo"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "sobrestado/adiado (prorrogação de vista por 120 dias, Aníbal Diniz)",
+   "resumo_voto": "Diniz, que tinha vista na 858ª, pede prorrogação por 120 dias; concedida. Também pede prorrogação de 120 dias para o item 4.6.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "pede prorrogação de vista por 120 dias",
+     "ts": "2:19:40",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5.7",
+   "ts": "2:19:40",
+   "processo": "",
+   "interessado": "Sercomtel S/A Telecomunicações (Londrina/PR)",
+   "assunto": "Ratificação da indispensabilidade de bem imóvel (terreno de 464,83 m2, aeroporto, Londrina) para o STFC, bens reversíveis; contexto de PADO de caducidade",
+   "tema": [
+    "bens reversíveis",
+    "concessão STFC",
+    "caducidade",
+    "alienação de imóvel"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "pedido de vista (Leonardo Euler)",
+   "resumo_voto": "Relator vota por indeferir a ratificação de dispensabilidade (alienar): risco de desvalorização/patrimonialização da concessão, seis pedidos de alienação de 25 imóveis, situação econômico-financeira e possível caducidade.",
+   "votos": [
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "relator, indefere o pedido",
+     "ts": "2:20:28",
+     "justificativa": "risco à continuidade do serviço e de dilapidação do patrimônio da concessão em cenário de possível caducidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede vista (concedida)",
+     "ts": "2:32:03",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.9",
+   "ts": "2:32:03",
+   "processo": "",
+   "interessado": "Rádio 880 Ltda.",
+   "assunto": "Recurso contra decisão da Superintendência de Fiscalização (despacho decisório 2.295/2014)",
+   "tema": [
+    "fiscalização e sanções",
+    "radiodifusão",
+    "recurso administrativo"
+   ],
+   "relator": "",
+   "resultado": "sobrestado/adiado (prorrogação de vista por 90 dias)",
+   "resumo_voto": "Prorrogação de vista anunciada pelo conselheiro com vista (Otavio Rodrigues).",
+   "votos": [
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "pede prorrogação de vista (90 dias)",
+     "ts": "2:32:48",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5.10",
+   "ts": "2:32:48",
+   "processo": "",
+   "interessado": "Brasil Telecom S/A",
+   "assunto": "Pedido de reconsideração de decisão que manteve sanção por descumprimento de obrigações do regulamento do STFC (direitos dos usuários)",
+   "tema": [
+    "fiscalização e sanções",
+    "pedido de reconsideração",
+    "STFC"
+   ],
+   "relator": "",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Retirado de pauta por Otavio Rodrigues, como anunciado no início.",
+   "votos": []
+  },
+  {
+   "id": "informe-sercomtel",
+   "ts": "2:34:22",
+   "processo": "",
+   "interessado": "Sercomtel",
+   "assunto": "Informe do presidente à imprensa: consulta pública de 30 dias da minuta do edital de licitação (STFC local, STFC LD, SMP, SCM e radiofrequências 800/1800 MHz, área 43 do PGO) a ser apreciada na reunião administrativa; relatoria de Aníbal Diniz delegada",
+   "tema": [
+    "concessão STFC",
+    "edital",
+    "consulta pública",
+    "Sercomtel"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Presidente esclarece que a consulta pública do edital é paralela ao processo de caducidade e que a matéria será apreciada em reunião administrativa; próxima reunião em 25/10/2018.",
+   "votos": []
+  }
+ ],
+ "retirados": [
+  {
+   "item": "4.1, 4.2, 4.6, 4.7, 4.8",
+   "ts": "0:32:15",
+   "motivo": "retirada de pauta por Aníbal Diniz (4.6 depois com prorrogação de 120 dias)"
+  },
+  {
+   "item": "5.10",
+   "ts": "0:32:15",
+   "motivo": "retirado de pauta por Otavio Rodrigues"
+  },
+  {
+   "item": "2.9",
+   "ts": "0:33:49",
+   "motivo": "retirada de pauta solicitada por conselheiro (autor incerto na legenda)"
+  },
+  {
+   "item": "2.5",
+   "ts": "0:33:04",
+   "motivo": "prorrogação de relatoria por 90 dias solicitada por conselheiro (autor incerto)"
+  },
+  {
+   "item": "5.9",
+   "ts": "2:32:48",
+   "motivo": "prorrogação de vista 90 dias"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processos e valores podem estar errados; processos sem número na legenda.",
+  "Presidente não nomeado na legenda: atribuído a Juarez Quadros (Presidente em 04/10/2018; a homenagem à ex-ouvidora é assinada por ele) com confiança media; Leonardo Euler assumiu a presidência em 05/11/2018.",
+  "O cabeçalho cita Vinícius Caram entre os falantes; não há indício de que estivesse presente (tomou posse depois): não considerado.",
+  "Autoria de falas por conselheiro inferida pelo contexto (ordem de fala e referências); votos de seguidores com confiança media.",
+  "Numeração de itens de destaque (2.x, 4.x, 5.x) e autor dos destaques 2.5 e 2.9 incertos.",
+  "Item 2.19: sequência de votos sobre o teto sistêmico confusa na legenda; resultado final inferido (3x2 pelo limite após segunda votação).",
+  "Valores: R$ 121.694,32 no item 2.3 e R$ 17.973.252,87/10.865.110,40 no item 2.19 conforme legenda, podem conter erro."
+ ]
+}

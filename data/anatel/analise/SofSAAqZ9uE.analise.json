@@ -1,0 +1,251 @@
+{
+ "meta": {
+  "video_id": "SofSAAqZ9uE",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "861",
+  "data": "2018-11-01",
+  "formato": "presencial",
+  "presidente_da_sessao": "Juarez Quadros",
+  "diretores_presentes": [
+   "Juarez Quadros",
+   "Otavio Rodrigues",
+   "Aníbal Diniz"
+  ],
+  "ausentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo"
+  ],
+  "observacoes": [
+   "Última reunião do mandato de Juarez Quadros como presidente; Euler e Campelo em missão internacional (Plenipotenciária da UIT).",
+   "Sem manifestações orais. Ata da reunião 860 aprovada.",
+   "Próxima reunião em 14/11/2018."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.9",
+   "ts": "0:02:48",
+   "processo": "não identificado",
+   "interessado": "Sercomtel S/A",
+   "assunto": "Bens reversíveis: solicitação de retificação da dispensabilidade de bem imóvel em Londrina (PR)",
+   "tema": [
+    "bens reversíveis",
+    "telecom_outorga"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "pedido de vista (Aníbal Diniz): prorrogação por 30 dias concedida",
+   "resumo_voto": "Item já pautado nas reuniões 859 e 860, com vistas concedidas; Aníbal Diniz pede prorrogação de vista por 30 dias, concedida pelo presidente.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "pede vista (prorrogação por 30 dias)",
+     "ts": "0:03:29",
+     "justificativa": "pede prorrogação de vistas por 30 dias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "concede prorrogação de vista",
+     "ts": "0:03:35",
+     "justificativa": "concede a prorrogação como solicitado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "relator (aguarda vista)",
+     "ts": "0:02:48",
+     "justificativa": "item relatado por ele; vista pendente",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.7",
+   "ts": "0:05:08",
+   "processo": "não identificado",
+   "interessado": "Anatel",
+   "assunto": "Reavaliação do modelo de gestão de espectro: resolução com limites máximos de espectro por prestadora (até 1 GHz e 1 a 3 GHz) e atuações regulatórias; estudos para 3 a 6 GHz",
+   "tema": [
+    "gestão de espectro",
+    "limites de espectro",
+    "regulação normativa",
+    "competição",
+    "agenda regulatória"
+   ],
+   "relator": "Aníbal Diniz (inferido: apresenta o item como de sua pauta)",
+   "resultado": "aprovado sem divergência registrada (secretaria anuncia unanimidade)",
+   "resumo_voto": "Limites de espectro por prestadora (35% e 30%, podendo chegar a 40% com condicionantes); estudos para 3 a 6 GHz; plano de uso do espectro.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, aprova",
+     "ts": "0:05:08",
+     "justificativa": "modernizar gestão de espectro, evitar concentração anticompetitiva, garantir ao menos três prestadoras; determina estudos para 3 a 6 GHz",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha o relator (aprovado por unanimidade)",
+     "ts": "0:05:08",
+     "justificativa": "aprovado por unanimidade conforme anunciado pela secretaria do conselho; voto não lido em sessão",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator (aprovado por unanimidade)",
+     "ts": "0:05:08",
+     "justificativa": "aprovado por unanimidade conforme anunciado pela secretaria do conselho; voto não lido em sessão",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.8",
+   "ts": "0:11:50",
+   "processo": "não identificado",
+   "interessado": "Anatel",
+   "assunto": "Uniformização do conceito de prestadora de pequeno porte (PPP, até 5% do mercado de varejo) nos regulamentos de qualidade (SCM, SMP, STFC) e no RGC, conforme o PGMC",
+   "tema": [
+    "prestadora de pequeno porte",
+    "PGMC",
+    "banda larga",
+    "regulação normativa"
+   ],
+   "relator": "Aníbal Diniz (inferido)",
+   "resultado": "aprovado sem divergência registrada (secretaria anuncia unanimidade)",
+   "resumo_voto": "Revoga conceitos divergentes de PPP para adequá-los ao PGMC.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, aprova",
+     "ts": "0:11:50",
+     "justificativa": "reduz carga regulatória dos pequenos provedores e dá segurança jurídica",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha o relator (aprovado por unanimidade)",
+     "ts": "0:11:50",
+     "justificativa": "aprovado por unanimidade conforme anunciado pela secretaria do conselho; voto não lido em sessão",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator (aprovado por unanimidade)",
+     "ts": "0:11:50",
+     "justificativa": "aprovado por unanimidade conforme anunciado pela secretaria do conselho; voto não lido em sessão",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.x (consulta 3,5 GHz)",
+   "ts": "0:24:31",
+   "processo": "não identificado",
+   "interessado": "Anatel",
+   "assunto": "Abertura de consulta pública (30 dias) da minuta de regulamento de condições de uso da faixa de 3,5 GHz (3,3 a 3,6), para 5G e serviço limitado privado; convivência com TVRO",
+   "tema": [
+    "consulta pública",
+    "3,5 GHz / 5G",
+    "gestão de espectro",
+    "regulação normativa"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "aprovado sem divergência registrada (secretaria anuncia unanimidade)",
+   "resumo_voto": "Blocos de 100 MHz agregáveis, coordenação prévia, requisitos técnicos por ato da superintendência, atenção a cerca de 20 milhões de receptores de TV via satélite.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator (aprovado por unanimidade)",
+     "ts": "0:24:31",
+     "justificativa": "aprovado por unanimidade conforme anunciado pela secretaria do conselho; voto não lido em sessão",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "relator, aprova",
+     "ts": "0:24:31",
+     "justificativa": "estudos do comitê de espectro subsidiarão edital e mitigação de interferência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator (aprovado por unanimidade)",
+     "ts": "0:24:31",
+     "justificativa": "aprovado por unanimidade conforme anunciado pela secretaria do conselho; voto não lido em sessão",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.x (RP 10 satélite)",
+   "ts": "0:28:29",
+   "processo": "não identificado",
+   "interessado": "Anatel",
+   "assunto": "Regulamento de cobrança de preço público pelo direito de exploração de satélite (preço padrão da legenda: R$ 102.677)",
+   "tema": [
+    "satélite",
+    "preço público",
+    "regulação normativa"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "aprovado sem divergência registrada (secretaria anuncia unanimidade)",
+   "resumo_voto": "Mesmo preço para satélite brasileiro e estrangeiro; R$ 400 em transferências; desconto de 90% a órgãos públicos; parcelas anuais mínimas de R$ 500 com Selic; vacatio de 180 dias.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator (aprovado por unanimidade)",
+     "ts": "0:28:29",
+     "justificativa": "aprovado por unanimidade conforme anunciado pela secretaria do conselho; voto não lido em sessão",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "relator, aprova",
+     "ts": "0:28:29",
+     "justificativa": "desoneração, desburocratização e transparência entre preço público e custos administrativos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator (aprovado por unanimidade)",
+     "ts": "0:28:29",
+     "justificativa": "aprovado por unanimidade conforme anunciado pela secretaria do conselho; voto não lido em sessão",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "bloco",
+   "ts": "0:01:29",
+   "processo": "não identificado",
+   "interessado": "vários",
+   "assunto": "Bloco de itens aprovados por unanimidade sem leitura: 2.1 a 2.8 (exceto 2.9 e os apresentados), 3.1 e 3.4 a 3.8",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (secretaria anuncia unanimidade)",
+   "resumo_voto": "Itens sem destaque, aprovados sem leitura.",
+   "votos": []
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3.2 e 3.3 — destacados para retirada de pauta (conselheiro não identificado)",
+   "relator": "não identificado",
+   "motivo": "retirada de pauta a pedido de conselheiro",
+   "ts": "0:01:29"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números distorcidos; sem número de processo na legenda.",
+  "Votos de 2.7, 2.8, consulta de 3,5 GHz e RP 10 inferidos do anúncio de unanimidade; relatores de 2.7 e 2.8 inferidos; ts dos seguidores aproximados.",
+  "Quem destacou os itens 3.2 e 3.3 não é identificável.",
+  "Os itens de 3,5 GHz e RP 10 não têm numeração clara (3.x entre 3.1 e 3.8).",
+  "Presidente da sessão: Juarez Quadros, citado na legenda."
+ ]
+}

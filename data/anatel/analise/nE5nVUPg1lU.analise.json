@@ -1,0 +1,190 @@
+{
+ "meta": {
+  "video_id": "nE5nVUPg1lU",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "856",
+  "data": "2018-08-09",
+  "formato": "presencial, transmitida ao vivo",
+  "presidente_da_sessao": "Juarez Quadros",
+  "diretores_presentes": [
+   "Juarez Quadros",
+   "Emmanoel Campelo",
+   "Otavio Rodrigues",
+   "Aníbal Diniz"
+  ],
+  "ausentes": [
+   "Leonardo Euler"
+  ],
+  "observacoes": [
+   "Reunião 856 do Conselho Diretor de 9/8/2018; Leonardo Euler em férias. Pauta com muitos itens aprovados em bloco; só 5.24 (com sustentação oral da Telemar Norte Leste) e o voto-vista 5.40 foram discutidos.",
+   "Próxima reunião em 23/8/2018."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta-campelo",
+   "ts": "0:00:05",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Extrapauta do conselheiro Campelo: agradecimento pelas visitas às gerências regionais e debate do regulamento de fiscalização regulatória; informes sobre prorrogação da consulta pública do PEST/PET e anteprojeto de lei sobre o FUST",
+   "tema": [
+    "regulação normativa (fiscalização regulatória, consulta pública)",
+    "institucional"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Campelo agradece as gerências regionais (BH, Recife, Salvador, Goiânia, Porto Alegre) pela discussão da proposta de regulamento de fiscalização regulatória, hoje em vista do conselheiro Leonardo; informa prorrogação por 30 dias da consulta pública do plano estrutural de redes (aprovada por unanimidade) e envio ao MCTIC do anteprojeto de lei sobre o uso do FUST.",
+   "votos": []
+  },
+  {
+   "id": "ata-855",
+   "ts": "0:04:00",
+   "processo": "",
+   "interessado": "Conselho Diretor",
+   "assunto": "Aprovação da ata da 855ª reunião (26/7/2018)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Juarez Quadros",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Presidente declara aprovada a ata se todos de acordo.",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "propõe e declara aprovada a ata",
+     "ts": "0:04:00",
+     "justificativa": "se todos estiverem de acordo, aprovada a ata da reunião 855",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "bloco-itens-aprovados",
+   "ts": "0:06:38",
+   "processo": "",
+   "interessado": "Diversos",
+   "assunto": "Itens de pauta sem destaque: itens 2.1, 2.2, 2.5 a 2.14 (Otavio Rodrigues; 2.12 com juntada posterior de voto de fundamento diverso), todos os itens do Campelo e itens 5.1 a 5.19, 5.22, 5.23, 5.25 a 5.39 (Aníbal Diniz)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Itens aprovados por unanimidade segundo o presidente, sem leitura. Destaques: Otavio retirou de pauta 2.3, 2.4, 2.15 e 2.16 (leitura da legenda incerta); item 2.12 destacado apenas para juntada de voto com fundamento diverso.",
+   "votos": []
+  },
+  {
+   "id": "5.24",
+   "ts": "0:07:17",
+   "processo": "",
+   "interessado": "Telemar Norte Leste S.A. (Oi), filial Pará",
+   "assunto": "Recurso administrativo contra decisão da Superintendência de Universalização que aplicou multa de R$ 18.311.415,09 por descumprimento do PGMU do STFC (Decreto 4.769/2003); sustentação oral",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "recursos administrativos",
+    "universalização STFC / PGMU",
+    "telefone de uso público"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Otavio Rodrigues)",
+   "resumo_voto": "Relator propõe conhecer e dar provimento parcial para reduzir a multa em 10% em nove casos (atenuante de confissão, art. 20, IV do RASA), para cerca de R$ 17,8 milhões (valor lido de forma confusa), declarar prejudicado o pedido de suspensão por mediação por perda de objeto e indeferir a manifestação de 18/4/2018. Outro conselheiro (não identificado) diverge: afasta a atenuante por retratação posterior (art. 20 par. 5 do RASA; parecer 454 da Procuradoria) e mantém R$ 18.311.415,09. Otavio Rodrigues pede vista.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, provimento parcial",
+     "ts": "0:07:50",
+     "justificativa": "Aplica atenuante de confissão em nove localidades conforme a área técnica (informe 61/2018), reduzindo a multa; rejeita preliminares (informe 121, índice IBGE vigente na fiscalização de 2007); pedido de suspensão por mediação prejudicado pela homologação do plano de recuperação judicial.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "diverge: nega provimento, sem atenuante de confissão",
+     "ts": "0:29:20",
+     "justificativa": "Considera que a recorrente se retratou da confissão (art. 20 par. 5 do RASA; parecer 454 da PFE-Anatel); mantém a multa de R$ 18.311.415,09 e acompanha o relator nas demais alíneas. Anuncia que a primeira parte da divergência (inexistência de confissão) não será pressionada.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "pede vista",
+     "ts": "0:34:03",
+     "justificativa": "Inclinado a acompanhar o relator, mas diante da divergência quer analisar a primeira peça de defesa e as subsequentes para verificar a retratação da confissão.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "sem voto registrado (presidente; vista concedida)",
+     "ts": "0:34:04",
+     "justificativa": "Concede a vista ao conselheiro Otavio Rodrigues.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "sem voto registrado",
+     "ts": "0:34:07",
+     "justificativa": "Não há manifestação identificável na legenda; possível autor da divergência, não confirmado.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5.40",
+   "ts": "0:34:12",
+   "processo": "",
+   "interessado": "Telemar Norte Leste S.A. (Oi)",
+   "assunto": "Voto-vista: recurso administrativo contra decisão da Superintendência de Serviços Públicos que aplicou multa de R$ 92.118,86 por infração ao art. 72 par. 1 do regulamento do STFC (infração sistêmica)",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "recursos administrativos",
+    "STFC",
+    "infração sistêmica"
+   ],
+   "relator": "Aníbal Diniz (voto-vista; relator original Igor Vilas Boas de Freitas, ex-conselheiro)",
+   "resultado": "aprovado por maioria sem divergência registrada: conhece, nega provimento e reforma de ofício a multa para R$ 2.224.200,69 (proclamação pela legenda)",
+   "resumo_voto": "Questão de ordem: mantém-se o voto do ex-conselheiro Igor de Freitas (art. 5 par. 3 do regimento); Campelo, sucessor, não vota no mérito. Aníbal Diniz, em voto-vista, acompanha Igor na alínea a, não o acompanha na alínea b (aplicação do RASA 2012 e recálculo pelo dobro da vantagem, R$ 5.985.957,72) e propõe reformar de ofício a multa de R$ 92.118,86 para R$ 2.224.200,69, com base no informe 462/2018 e parecer 491/2018 da PFE; indefere o pedido de suspensão do grupo Oi (parecer 100/2017). Demais conselheiros acompanham.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "voto-vista: conhece, nega provimento e reforma de ofício a multa para R$ 2.224.200,69",
+     "ts": "0:40:00",
+     "justificativa": "RASA 2012 não se aplica a decisão anterior a ele; metodologia correta é a de 2003; infração sistêmica caracterizada; possibilidade de reformatio in pejus; pedido de suspensão indeferido.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:44:29",
+     "justificativa": "Diz que já pode votar e acompanha a divergência (voto-vista).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:44:33",
+     "justificativa": "Presidente também acompanha, nos termos da proclamação da legenda.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "não vota no mérito",
+     "ts": "0:35:30",
+     "justificativa": "Impedido de votar no mérito nos termos do art. 5 do regimento, por suceder o relator original.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.3, 2.4, 2.15, 2.16",
+   "motivo": "retirada de pauta por destaque do conselheiro Otavio Rodrigues (identificação do autor pela legenda é incerta)"
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeado na legenda: atribuído a Juarez Quadros (Presidente do Conselho Diretor até 4/11/2018, mandatos.json), confiança media.",
+  "Autor da divergência no item 5.24 não identificado pela legenda (candidato: Campelo, não confirmado).",
+  "No item 5.40 a legenda não indica quem votou; votos de Otavio e Quadros inferidos; valores e números de processo da legenda automática podem estar errados; processos não citados.",
+  "Destaques de retirada de pauta (2.3, 2.4, 2.15, 2.16) e o nome do relator dos itens do bloco não são claros na legenda."
+ ]
+}

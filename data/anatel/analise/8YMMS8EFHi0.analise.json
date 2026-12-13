@@ -1,0 +1,354 @@
+{
+ "meta": {
+  "video_id": "8YMMS8EFHi0",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "855",
+  "data": "2018-07-26",
+  "formato": "presencial (Conselho Diretor)",
+  "presidente_da_sessao": "Juarez Quadros (Presidente do Conselho Diretor; inferido por mandatos.json)",
+  "diretores_presentes": [
+   "Juarez Quadros",
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Otavio Rodrigues"
+  ],
+  "ausentes": [
+   "Aníbal Diniz (férias, informado na abertura)"
+  ],
+  "observacoes": [
+   "Extrapauta: Campelo informa testes de convivência 5G (3,4-3,6 GHz) x TV aberta por satélite (banda C estendida); Euler registra os 20 anos da privatização das telecomunicações (29/07).",
+   "Sem manifestações orais. Destaques: Quadros 1.1, 1.3, 1.4, 1.5; Euler retira 2.11; Campelo 3.4, 3.5 e 3.6 (diligência); Otavio Rodrigues retira 5.16 e 5.17.",
+   "Secretaria informa itens aprovados em bloco sem leitura; ata da 854ª aprovada; próxima reunião em 09/08/2018."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1.1",
+   "ts": "0:09:59",
+   "processo": "não identificado na legenda",
+   "interessado": "TIM Celular S/A",
+   "assunto": "Recurso administrativo contra despacho decisório da Superintendência de Controle de Obrigações (multa e advertência por descumprimento do Regulamento do STFC, Res. 426/2005); discussão sobre qual receita operacional líquida usar na dosimetria (ano de 2015; por serviço, todas as modalidades, ou só STFC local)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "multa / dosimetria (receita operacional líquida)",
+    "STFC"
+   ],
+   "relator": "Aníbal Diniz (ausente; voto lido pelo Presidente)",
+   "resultado": "aprovado por maioria (vencidos: Leonardo Euler, Emmanoel Campelo)",
+   "resumo_voto": "Relator propôs conhecer e dar parcial provimento, reduzindo a multa para R$ 3.864.966,93. Euler (vista, 164 mil) e Campelo divergiram: ROL só do STFC local. Quadros, Otavio Rodrigues e o relator ausente mantiveram a ROL por serviço (todas as modalidades).",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator (voto-vista)",
+     "ts": "0:09:59",
+     "justificativa": "ROL deve ser a de 2015; art. 18 do RASA fala em serviço prestado, incluindo todas as modalidades; art. 17 e anexo só tratam de limites mínimo/máximo; precedente e capacidade econômica da TIM",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "diverge (mantém divergência)",
+     "ts": "0:27:59",
+     "justificativa": "não há infração apurada na modalidade longa distância; ROL deve considerar só o STFC local; precedente recente de 19/04/2018",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "diverge (mantém divergência)",
+     "ts": "0:30:49",
+     "justificativa": "fiscalização restrita ao STFC local, termo de autorização distinto; precedente de 19/04/2018 e preocupação com mudança de entendimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha o relator, com fundamentação adicional",
+     "ts": "0:35:27",
+     "justificativa": "ROL mais atualizada; fiscalização abrangeu local e longa distância (contrato); fórmula da Portaria 791/2014; metodologia razoável",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1.2",
+   "ts": "0:38:50",
+   "processo": "não identificado na legenda",
+   "interessado": "não identificado",
+   "assunto": "Consulta pública (30 dias) sobre revisão do regulamento de cobrança de preço público pelo direito de exploração de serviços de telecomunicações e de satélite (Res. 386/2004)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "preço público / outorga",
+    "satélite",
+    "simplificação regulatória"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Submissão à consulta pública por 30 dias nos termos do relator, com acréscimos: Euler (integrar regras de precificação ao regulamento geral de outorga) e Quadros (simplificar normas em instrumento único); Campelo ressalva que a consolidação só é possível após aprovação dos demais regulamentos.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova",
+     "ts": "0:45:30",
+     "justificativa": "aceita as sugestões de simplificação, com ressalva sobre a fase processual dos regulamentos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator (voto-vista) com acréscimo",
+     "ts": "0:39:26",
+     "justificativa": "propõe esforço da área técnica para instrumento normativo único sobre preços cobrados pela agência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator, com acréscimo proposto",
+     "ts": "0:44:00",
+     "justificativa": "integrar regras de outorga ao regulamento geral; simplificação regulatória e transparência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha o relator",
+     "ts": "0:45:25",
+     "justificativa": "apenas anuncia que acompanha",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1.3",
+   "ts": "0:51:00",
+   "processo": "não identificado",
+   "interessado": "Oi S/A",
+   "assunto": "Ratificação de dispensabilidade de bem imóvel (lote 40, loteamento Besouro, Camaragibe/PE), bem reversível",
+   "tema": [
+    "bens reversíveis",
+    "concessão STFC"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Voto-vista de Quadros: converter em diligência para que a Superintendência de Competição, em 90 dias, apresente estudo econômico sobre impacto das alienações nas concessões, revisões tarifárias e sustentabilidade do STFC. Julgamento conjunto com 1.4 e 1.5.",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "voto-vista: converte em diligência (90 dias)",
+     "ts": "0:52:00",
+     "justificativa": "impacto econômico potencial das alienações de imóveis reversíveis; pedidos polêmicos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha a diligência",
+     "ts": "0:52:37",
+     "justificativa": "sem óbice; observa que 26/10 cai antes da reunião de 01/11",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha a diligência",
+     "ts": "0:54:00",
+     "justificativa": "aproximado",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha a diligência",
+     "ts": "0:54:23",
+     "justificativa": "relator; acompanha a proposta",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1.4",
+   "ts": "0:51:00",
+   "processo": "não identificado",
+   "interessado": "Sercomtel S/A",
+   "assunto": "Anuência prévia para desvinculação de imóvel da relação de bens reversíveis",
+   "tema": [
+    "bens reversíveis",
+    "concessão STFC"
+   ],
+   "relator": "Aníbal Diniz (inferido; legenda confusa)",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Mesma diligência de 90 dias à Superintendência de Competição, julgada em conjunto com 1.3 e 1.5.",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "voto-vista: converte em diligência (90 dias)",
+     "ts": "0:52:00",
+     "justificativa": "mesmos fundamentos do 1.3",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha a diligência",
+     "ts": "0:52:37",
+     "justificativa": "aproximado",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha a diligência",
+     "ts": "0:54:00",
+     "justificativa": "aproximado",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha a diligência",
+     "ts": "0:54:23",
+     "justificativa": "aproximado",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "1.5",
+   "ts": "0:51:00",
+   "processo": "não identificado",
+   "interessado": "Telemar Norte Leste S/A",
+   "assunto": "Ratificação de dispensabilidade de bem imóvel (bem reversível)",
+   "tema": [
+    "bens reversíveis",
+    "concessão STFC"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Mesma diligência de 90 dias à Superintendência de Competição, julgada em conjunto com 1.3 e 1.4.",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "voto-vista: converte em diligência (90 dias)",
+     "ts": "0:52:00",
+     "justificativa": "mesmos fundamentos do 1.3",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator, acompanha a diligência",
+     "ts": "0:52:37",
+     "justificativa": "sem óbice à diligência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha a diligência",
+     "ts": "0:54:00",
+     "justificativa": "aproximado",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha a diligência",
+     "ts": "0:54:23",
+     "justificativa": "aproximado",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4",
+   "ts": "0:54:58",
+   "processo": "não identificado",
+   "interessado": "Brasil Telecom S/A",
+   "assunto": "Pedido de reconsideração contra decisão do Conselho Diretor (despacho 6.000.158/2011)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "multa / dosimetria"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Voto-vista de Campelo: diligência de 90 dias para recálculo da multa pela metodologia aprovada pelo Conselho, por razoabilidade e proporcionalidade.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: converte em diligência (90 dias)",
+     "ts": "0:55:00",
+     "justificativa": "recalcular multa com a metodologia aprovada, proporcionalidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acolhe e proclama diligência",
+     "ts": "0:56:30",
+     "justificativa": "proclamação",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.5",
+   "ts": "0:55:42",
+   "processo": "não identificado",
+   "interessado": "não identificado",
+   "assunto": "Item destacado por Campelo, mesma diligência do 3.4",
+   "tema": [
+    "fiscalização e sanções",
+    "multa / dosimetria"
+   ],
+   "relator": "não identificado",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Diligência de 90 dias para recálculo da multa, nos mesmos termos do 3.4.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: converte em diligência (90 dias)",
+     "ts": "0:55:42",
+     "justificativa": "mesmos fundamentos do 3.4",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "proclama diligência",
+     "ts": "0:56:30",
+     "justificativa": "proclamação",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "bloco-unanimes",
+   "ts": "0:07:40",
+   "processo": "vários",
+   "interessado": "vários",
+   "assunto": "Itens aprovados em bloco sem leitura: 2.1, 2.10 e 2.12 (pauta de Euler); 3.1 a 3.3 (Campelo); 5.1 a 5.15 e 5.18 a 5.20 (Rodrigues)",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Secretaria informou aprovação por unanimidade dos itens não destacados.",
+   "votos": []
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.11",
+   "ts": "0:07:00",
+   "motivo": "retirado de pauta a pedido do conselheiro Leonardo Euler"
+  },
+  {
+   "id": "5.16 e 5.17",
+   "ts": "0:07:20",
+   "motivo": "retirados de pauta a pedido do conselheiro Otavio Rodrigues"
+  },
+  {
+   "id": "3.6",
+   "ts": "0:07:10",
+   "motivo": "citado por Campelo para conversão em diligência; desfecho não claro na legenda"
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeado na legenda: inferido Juarez Quadros por mandatos.json (Presidente de 06/10/2016 a 04/11/2018), confiança média.",
+  "Legenda automática erra nomes (ex.: Leonardo de Moraes = Leonardo Euler; Manoel = Emmanoel Campelo); falantes inferidos.",
+  "Itens 1.1 a 1.5: Quadros apresenta como voto-vista; atribuição baseada no contexto, não nomeada.",
+  "1.1: relator Aníbal Diniz ausente; apuração do resultado (2x2 entre presentes, mais o voto do relator) inferida pela proclamação do Presidente; sem declaração explícita de maioria.",
+  "Processos, interessados 1.2 e 3.5 e relator de 1.4/3.4 e 3.5 incertos; votos de Campelo/Rodrigues em 1.3-1.5 e 3.4/3.5 aproximados.",
+  "Valores citados (R$ 3.864.966,93 e 164 mil) vêm da legenda automática."
+ ]
+}

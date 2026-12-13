@@ -1,0 +1,592 @@
+{
+ "meta": {
+  "video_id": "zLxC0jk4xsk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "878",
+  "data": "2019-10-17",
+  "formato": "presencial (auditório da Anatel, com transmissão)",
+  "presidente_da_sessao": "Leonardo Euler (Presidente do Conselho Diretor); Emmanoel Campelo presidiu o fim da sessão",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Aníbal Diniz",
+   "Moisés Moreira",
+   "Vicente Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão de cerca de 5h55 (até 5:54:48 de vídeo); última reunião do conselheiro Aníbal Diniz, cujo mandato terminava em 04/11/2019.",
+   "Itens deliberados individualmente: 3 pedidos de vista do presidente (nº 1, voto-vista da certificação de produtos e nº 3), taxas e contribuições, itens 11, 14, 16, itens 19/20 (satélites), item 21 (edital 5G) e pedido de vista nº 4 (SAC Claro).",
+   "Vistas concedidas: item 1 (taxas), 11 (Vicente), 14 (Campelo), 16 (Campelo), 19/20 (Campelo) e 21 (Campelo).",
+   "Próxima reunião ordinária prevista para 7 de novembro de 2019."
+  ]
+ },
+ "itens": [
+  {
+   "id": "EP1",
+   "ts": "0:00:06",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Extrapauta: homenagem póstuma ao servidor Carlito Ferreira do Nascimento (agente de fiscalização em Mato Grosso, falecido em missão em 11/10/2019) e minuto de silêncio",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Presidente lê a homenagem e pede um minuto de silêncio.",
+   "votos": []
+  },
+  {
+   "id": "EP2",
+   "ts": "0:03:50",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Extrapauta: registro do conselheiro Vicente Aquino sobre a atuação da gerência regional da Anatel no Ceará nas buscas após o desabamento de prédio em Fortaleza (analisador de espectro para localizar celulares sob os escombros)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Registro de solidariedade e elogio à equipe regional; presidente associa-se.",
+   "votos": []
+  },
+  {
+   "id": "EP3",
+   "ts": "0:08:48",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Extrapauta: prestação de contas do Presidente, um ano de gestão (fiscalização regulatória, TACs Algar e TIM, acordo de roaming do Mercosul, Antártica, revogação de cerca de 173 resoluções, comitê de pequeno porte, regulamento de radiodifusão, obrigação de fazer, Não Perturbe, Celular Legal, PERT, IoT, PL 79/Lei 13.879/2019)",
+   "tema": [
+    "institucional",
+    "regulação normativa",
+    "simplificação regulatória",
+    "pequenos prestadores"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Presidente apresenta balanço da gestão; Campelo complementa lembrando a sanção sem vetos da Lei 13.879/2019 (PL 79) e a articulação do presidente.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "apresenta balanço (extrapauta)",
+     "ts": "0:08:48",
+     "justificativa": "prestação de contas sobre fiscalização regulatória, TACs, simplificação regulatória e PL 79",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "complementa: destaca a sanção da Lei 13.879/2019 sem vetos e o papel do presidente",
+     "ts": "0:26:30",
+     "justificativa": "registra articulação institucional do presidente junto à Casa Civil e ao Senado",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "AT",
+   "ts": "0:29:41",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Aprovação das atas das reuniões 876 (19/09/2019) e 877 (03/10/2019), em reunião administrativa",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Presidente informa que, por haver sugestões de alteração, as atas são aprovadas em reunião administrativa.",
+   "votos": []
+  },
+  {
+   "id": "BLOCO",
+   "ts": "0:34:00",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens aprovados por unanimidade sem leitura (anunciados pelo secretário substituto): pauta de Aníbal Diniz itens 3 a 10, 12, 13, 15, 17 e 18; pauta de Vicente Aquino itens 23 e 25 (e pedido de vista nº C, segundo correção do próprio Vicente); pauta de Campelo itens 26 a 40; pauta de Moisés Moreira itens 41 a 45 e 48 a 51",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado por unanimidade (anunciado pela secretaria; itens do bloco sem votos individuais)",
+   "resumo_voto": "Bloco aprovado sem debate. Moisés destaca o item 43: ato declaratório que enquadra as prestadoras de pequeno porte (PPP) do PGMC, com critério de participação nacional inferior a 5 por cento em cada mercado de varejo; exceção dos grupos Oi, América Móvil/Claro, Telecom Italia/TIM, Sky/AT&T e Telefônica; revisão em 2 anos e prazo de 180 dias de adequação a quem deixar de ser PPP.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator do item 43 (PPP), registra a aprovação",
+     "ts": "0:35:15",
+     "justificativa": "ato declaratório da lista de prestadoras de pequeno porte para desoneração de carga regulatória e assimetria regulatória",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "DET",
+   "ts": "0:30:04",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Destaques e retiradas de pauta: Aníbal retira o item 2; Vicente destaca itens 19, 20, 21 e o pedido de vista nº 4, retira os itens 22 e 24 e pede prorrogação por 60 dias da diligência de um processo de pedido de vista (nº indicado na legenda como «C»); Moisés retira os itens 46 e 47; Campelo sem destaques; presidente destaca os itens 1, 2 e 3 (vistas)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Rito de destaques da pauta.",
+   "votos": []
+  },
+  {
+   "id": "V1",
+   "ts": "0:39:02",
+   "processo": "53572.000884/2010-15 (legenda: 53572 00884 20103 dígito 15)",
+   "interessado": "",
+   "assunto": "Pedido de vista (item 1 da pauta do presidente): processo da reunião 870, relator Aníbal Diniz, com vista anterior de Campelo e na 877 do presidente; presidente pede prorrogação do prazo de vista por 120 dias",
+   "tema": [
+    "institucional",
+    "pedido de vista"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Leonardo Euler): prorrogação de prazo por 120 dias",
+   "resumo_voto": "Presidente solicita prorrogação por 120 dias, comprometendo-se a trazer a matéria com brevidade.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede prorrogação do prazo de vista por 120 dias",
+     "ts": "0:39:20",
+     "justificativa": "comprometeu-se a trazer o processo com a maior brevidade",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "V2",
+   "ts": "0:39:47",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Voto-vista do Presidente: regulamento de avaliação da conformidade e de homologação de produtos de telecomunicações (CP 33/2017; substitui as Resoluções 242/2000 e 323/2002); relator Aníbal Diniz, visto na reunião 877",
+   "tema": [
+    "avaliação da conformidade e homologação",
+    "regulação normativa",
+    "simplificação regulatória",
+    "IoT",
+    "isenção de taxa de certificado de homologação"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado sem divergência registrada (voto-vista do presidente, com contribuições, aprovado; proclamação: aprova o regulamento nos termos do voto do presidente)",
+   "resumo_voto": "Presidente substitui as três categorias de certificação por sistemática baseada em tipos e famílias de produtos, com procedimentos operacionais e requisitos técnicos fixados pela superintendência competente; modelos de avaliação flexíveis (certificação por ensaio, relatórios do exterior, modelo declaratório); prazos de validade e manutenção; certificado de homologação passa a ser gratuito, com isenção imediata de taxa. Relator Aníbal mantém na íntegra o seu relatório original; Campelo, Vicente e Moisés acompanham o voto do presidente.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: aprova o regulamento com as contribuições (famílias de produtos, flexibilidade, gratuidade do certificado)",
+     "ts": "0:40:42",
+     "justificativa": "anacronismo das normas de 2000 e 2002, flexibilidade para IoT, agilidade e simplificação regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator: mantém a íntegra do relatório original, aprovando o regulamento; aceita as contribuições do voto-vista",
+     "ts": "0:57:30",
+     "justificativa": "proposta madura, debatida com todos os gabinetes",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator com as contribuições do voto-vista (legenda: acompanha o voto apresentado)",
+     "ts": "0:59:20",
+     "justificativa": "matéria madura; fruto de interação entre gabinetes",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha (já acompanhara o relator na sessão anterior; reafirma)",
+     "ts": "1:00:07",
+     "justificativa": "reafirma a argumentação da sessão anterior",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o voto do vistante",
+     "ts": "1:00:28",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "V3",
+   "ts": "1:01:17",
+   "processo": "53542.xxxxx/2011-18 (legenda truncada)",
+   "interessado": "",
+   "assunto": "Pedido de vista (item 3 da pauta do presidente): recurso contra decisão da Superintendência de Fiscalização (despacho decisório 2/2017-SFI, de 09/01/2017) que revisou de ofício sanção por operação de estações sem licenciamento e uso não autorizado de radiofrequência; relator Aníbal Diniz; prorrogação de vista por 120 dias",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "pedido de vista"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Leonardo Euler): prorrogação de prazo por 120 dias",
+   "resumo_voto": "Presidente solicita aos pares a prorrogação do prazo de vista por 120 dias.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede prorrogação do prazo de vista por 120 dias",
+     "ts": "1:01:17",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "1:01:52",
+   "processo": "53500.058462/2018-89 (legenda: 53500 058 46228 dígito 89)",
+   "interessado": "",
+   "assunto": "Proposta de reavaliação das taxas e contribuições aplicáveis ao setor de telecomunicações (Fust, Funttel, Fistel/TFI/TFF, Condecine Teles, CFRP): minuta de projeto de lei criando a CIDE Telecom (substitui as cinco taxas e contribuições), a encaminhar ao MCTIC",
+   "tema": [
+    "taxas e contribuições setoriais",
+    "regulação normativa",
+    "Fistel/Fust/Funttel",
+    "CIDE Telecom",
+    "IoT"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Leonardo Euler, atribuição de baixa confiança)",
+   "resumo_voto": "Relator propõe aprovar a minuta como proposta da agência: unificar a arrecadação em um único gestor (Anatel), eliminar taxas sobre comunicação máquina a máquina, fim da TFI/TFF para telecom (tabela reduzida de 4 itens para radiodifusão), transição de 4 anos, base de cálculo sem descontos/ICMS/PIS-Cofins, alíquotas progressivas (3), isenção abaixo de 5 milhões de faturamento e alíquota única de 5 por cento acima de 5 bilhões, recolhimento em 31 de março; contribuintes de cerca de 146 mil para menos de mil; sem neutralidade tributária e perda de arrecadação eliminada se o setor crescer acima de 4 por cento ao ano. Um conselheiro pede vista para avaliar efeitos dinâmicos e estáticos da arquitetura tributária.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, propõe aprovar a minuta de projeto de lei e encaminhar ao MCTIC",
+     "ts": "1:03:00",
+     "justificativa": "simplificação, redução de 5 tributos para 1, de 3 gestores para 1, estímulo à IoT, princípio 80/20 de foco em contribuintes relevantes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede vista",
+     "ts": "1:25:06",
+     "justificativa": "precisa de mais tempo para avaliar efeitos dinâmicos e estáticos da arquitetura tributária (voz inferida pelo vocabulário econômico; baixa confiança na atribuição)",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:25:18",
+   "processo": "53500.003999/2017-8 (legenda parcial)",
+   "interessado": "Raimundo Anselmo Lima Mororó e Companhia Ltda.",
+   "assunto": "Recurso de Raimundo Anselmo Lima Mororó e Cia Ltda contra decisão da Superintendência de Outorga (ato 6757, de 04/09/2018) que fixou o preço público pela prorrogação do direito de uso de radiofrequência associada ao serviço especial de TV por assinatura",
+   "tema": [
+    "outorga e radiofrequência",
+    "preço público",
+    "TV por assinatura",
+    "recursos administrativos",
+    "atualização monetária (IGP-DI/Selic)"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator conhece e dá provimento parcial: crédito só constituído após o ato 6757, logo sem juros de mora; área técnica errou ao aplicar Selic desde o início da prorrogação; deve usar o IGP-DI até o vencimento do boleto e Selic após a ciência. Vicente pede vista por haver processo semelhante no seu gabinete, buscando entendimento unificado.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, conhece e dá provimento parcial",
+     "ts": "1:25:40",
+     "justificativa": "afasta juros de mora; IGP-DI até o boleto, Selic depois",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:27:00",
+     "justificativa": "matéria quase idêntica a processo de seu gabinete; quer firmar entendimento unificado",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "1:29:34",
+   "processo": "53500.000898/2011 (legenda parcial)",
+   "interessado": "Claro S.A. / Americel S.A.",
+   "assunto": "Recurso da Claro S.A. (também representando a Americel) contra despacho decisório 114/2019-SCO que aplicou multa por descumprimento do Plano Geral de Metas de Qualidade do SMP (PADO instaurado em 2012)",
+   "tema": [
+    "fiscalização e sanções",
+    "qualidade do SMP (PGMQ-SMP)",
+    "multa",
+    "recursos administrativos",
+    "Claro"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Emmanoel Campelo, atribuição por inferência)",
+   "resumo_voto": "Relator conhece e nega provimento, confirmando a multa reduzida em juízo de retratação para cerca de R$ 35 milhões (valor da legenda: 35 milhões 87628); recorrente alegava prescrição intercorrente, retroação da norma mais benéfica e cerceamento de defesa. Um conselheiro que destacou o item diz não discordar, mas tentar um caminho novo, e pede vista.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:30:09",
+     "justificativa": "não vislumbra motivos para prover; confirma a decisão de retratação da SCO",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista (caminho alternativo, sem discordar do relator)",
+     "ts": "1:32:20",
+     "justificativa": "destacou o item não por discordar, mas para explorar um caminho novo",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "1:33:07",
+   "processo": "53500.003701/2019",
+   "interessado": "SCO (Superintendência de Controle de Obrigações)",
+   "assunto": "Proposta de revogação de despachos decisórios que reconhecem a dispensabilidade de bens reversíveis (informe 9/2019-SCO; depósito em conta vinculada) e reação ao Acórdão TCU 2142/2019-Plenário",
+   "tema": [
+    "bens reversíveis",
+    "TCU",
+    "concessão do STFC",
+    "Lei 13.879/2019",
+    "institucional / TCU",
+    "ação judicial"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator propõe: (a) não ratificar o entendimento da SCO de revogar os despachos e exigir depósito em conta vinculada; (b) criar grupo de trabalho coordenado pela presidência com todos os gabinetes para acompanhar o acórdão e dialogar com o TCU; (c) enviar o acórdão à Superintendência Executiva e revogar o memorando 46/2019 da presidência; (d) pedir parecer da PFE em 30 dias sobre ação judicial contra o acórdão e solicitar autorização da AGU; arquivamento. Argumenta que o acórdão é inexequível e fere a LGT, a Lei 13.874/2019 e a discricionariedade da agência, e que preço excessivo na migração concessão-autorização inviabilizaria a Lei 13.879. Um conselheiro acompanha na íntegra; Campelo pede vista porque a análise foi disponibilizada na véspera e algumas determinações lhe parecem contraditórias (sem discordar da fundamentação).",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, propõe não ratificar a revogação, criar GT e estudar ação judicial contra o acórdão do TCU",
+     "ts": "1:33:07",
+     "justificativa": "inexequibilidade do acórdão, competência e discricionariedade da Anatel, Lei 13.879/2019",
+     "tom": "firme",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "1:47:52",
+     "justificativa": "análise disponibilizada na véspera; distingue fundamentação de dispositivo e vê determinações contraditórias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator na íntegra (legenda não nomeia o conselheiro)",
+     "ts": "1:47:30",
+     "justificativa": "vem se manifestando em sintonia com o relator em outras assentadas",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "DESP",
+   "ts": "1:48:42",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Despedida do conselheiro Aníbal Diniz (mandato até 04/11/2019): balanço do gabinete (740 processos, 98 por cento relatados), homenagens do presidente, Moisés, Campelo, Vicente, Procuradoria e Ouvidoria",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Sem deliberação; Aníbal agradece, apresenta números e entrega de lembrança pelo colegiado.",
+   "votos": []
+  },
+  {
+   "id": "19-20",
+   "ts": "2:15:32",
+   "processo": "53500.002472/2019 (item 19) e 53500.013443/2019-12 (item 20)",
+   "interessado": "Claro S.A.; Spamar Satélites S.A.",
+   "assunto": "Itens 19 e 20 julgados em conjunto: (19) proposta de edital de licitação, a submeter a consulta pública (20 dias), para conferir direitos de exploração de satélites brasileiros (15 lotes; posições 84, 70, 65, 61 e 45 graus Oeste e 10 lotes livres) e (20) pedido da Claro S.A. e da Star One/Claro e Spamar Satélites para recompor o prazo de vigência dos direitos de exploração (termos PVSS/SPV 01/98 e 02/98)",
+   "tema": [
+    "satélites (direito de exploração)",
+    "licitação de órbita e espectro",
+    "concessão do STFC",
+    "Claro",
+    "Spamar",
+    "consulta pública",
+    "LINDB art. 20",
+    "recomposição de prazo"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Emmanoel Campelo); votos antecipados de Aníbal e Moisés pelo relator",
+   "resumo_voto": "Relator Vicente: dá provimento parcial ao pedido da Claro/Spamar, recompondo a vigência inicial (termos 01/98 e 02/98 até 31/12/2010; prorrogações de 01/01/2011 a 31/12/2025), corrige o erro material (art. 207 e não 172 da LGT), manda a SOR calcular o preço público (Res. 702/2018) com base em petição extemporânea das empresas que renunciam a discutir o preço; e submete a consulta pública de 20 dias o edital, com ajuste do prazo e alteração da agenda regulatória (revisão da Res. 220/2000). Fundamentos: vinculação original do prazo à concessão do STFC, CP 45/2019 mostrou só Claro e Spamar aptas a manter os satélites em 2021, continuidade do serviço, eficiência e menor custo. Campelo pede vista dos dois processos (voto preparado ficou superado pela petição apresentada no dia, que classifica como irresponsável).",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, dá provimento parcial ao pedido da Claro/Spamar e submete o edital à consulta pública",
+     "ts": "2:15:32",
+     "justificativa": "motivação original (coincidir com a concessão do STFC), continuidade de serviços, CP 45/2019, art. 20 da LINDB, menor custo; conhece a petição extemporânea (Súmula 21)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista dos dois processos",
+     "ts": "3:47:31",
+     "justificativa": "alteração substancial do voto no dia, por petição da empresa; sem tempo para adaptar seu voto; irritação com a apresentação tardia",
+     "tom": "contundente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha integralmente o voto do relator",
+     "ts": "3:48:20",
+     "justificativa": "solução consistente: devolve o direito, garante a posição orbital e dá tempo hábil ao novo edital; renúncia da interessada evita dano ao erário",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator, ressalvando que a área técnica não deve se restringir às soluções de cálculo de preço apontadas",
+     "ts": "3:49:30",
+     "justificativa": "entende a posição de Campelo sobre a vista, mas consigna o voto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "sem voto (vista concedida); diz que os votos antecipados podem ser revistos",
+     "ts": "3:50:44",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "ts": "3:52:04",
+   "processo": "53500.000183/2018",
+   "interessado": "",
+   "assunto": "Proposta de edital de licitação, a submeter a consulta pública, para disponibilização de espectro de radiofrequências (700 MHz, 2,3 GHz, 3,5 GHz e 26 GHz) para o serviço móvel e redes de quinta geração (5G)",
+   "tema": [
+    "leilão de espectro 5G",
+    "consulta pública",
+    "edital",
+    "pequenos prestadores e entrantes",
+    "modalidades de leilão (CCA, preço e compromisso)",
+    "compromissos de abrangência",
+    "TVRO / parabólicas",
+    "PPI",
+    "regionalização"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Emmanoel Campelo); Aníbal e Moisés manifestaram apoio ou dúvidas",
+   "resumo_voto": "Relator ajusta a proposta da área técnica: bloco exclusivo de 50 MHz em 3,5 GHz para entrantes/PPP (seleção por preço e compromisso, 10 por cento de pagamento e 90 por cento de compromissos), regionalização em 14 áreas, leilão em três etapas (tradicional para 20 MHz de 700 MHz; preço e compromisso; CCA combinatório para o restante), licitação de apenas 1.600 MHz em 26 GHz, compromissos ampliados (rodovias federais, localidades sem 4G), proteção das parabólicas (TVRO) via previsão editalícia, prazos de 15 anos prorrogáveis por 5 (10 anos para 26 GHz), consulta pública de 45 dias e inclusão no PPI. Campelo pede vista por não ter condições de avaliar a mudança de paradigma (CCA) e a capacidade dos sistemas da agência; Aníbal apoia integralmente, sugerindo 60 dias de consulta; Moisés elogia mas tem dúvidas (banda em 3,5 GHz, renovação única, nova modalidade) e aguardará a vista; presidente concede a vista.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, submete à consulta pública de 45 dias com os ajustes e inclusão no PPI",
+     "ts": "3:52:04",
+     "justificativa": "benchmark de mais de 20 leilões; inclusão de provedores regionais; competição em 3,5 GHz; compromissos de abrangência; caráter não arrecadatório",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "5:10:34",
+     "justificativa": "não tem segurança para avaliar a mudança de paradigma (CCA) nem se os sistemas da agência comportam; alterações substanciais devem chegar maduras à consulta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha integralmente o relator, com um acréscimo: consulta pública de 60 dias em vez de 45",
+     "ts": "5:13:44",
+     "justificativa": "disrupção do 5G, leilão paradigmático; apoia novos modelos, regionalização em 14 áreas e condições diferenciadas aos pequenos provedores; última sessão dele",
+     "tom": "entusiasmado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "sem voto: aguarda o retorno da vista de Campelo",
+     "ts": "5:29:27",
+     "justificativa": "elogia o trabalho, mas tem dúvidas sobre a banda em 3,5 GHz por operadora, a renovação única e a nova modalidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "concede a vista a Campelo; sem voto de mérito",
+     "ts": "5:31:30",
+     "justificativa": "destaca que a Anatel já foi paradigma em leilões anteriores (1800 MHz, 700 MHz) e pede brevidade",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "V4",
+   "ts": "5:35:30",
+   "processo": "53500.000684/2016",
+   "interessado": "Claro S.A.",
+   "assunto": "Pedido de vista nº 4 (Vicente): recurso da Claro S.A. contra despacho decisório 7/2017 (SCO) que aplicou multa por descumprimento do Decreto do SAC (Decreto 6.523/2008) e do RGC; relator Aníbal Diniz, vista na reunião 865",
+   "tema": [
+    "fiscalização e sanções",
+    "SAC",
+    "direitos do consumidor",
+    "acessibilidade (deficiência auditiva)",
+    "multa",
+    "recursos administrativos",
+    "Claro"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "negado (sem divergência): conhece e nega provimento ao recurso, com revisão de ofício da multa (voto do relator acrescido do voto-vista de Vicente)",
+   "resumo_voto": "Voto-vista de Vicente acompanha o relator pelo não provimento, discordando só da fundamentação (inciso 3 e não 2 do art. 9 par. 3 do RASA) para a infração do art. 4; para o art. 6 (acesso de deficientes auditivos) recalcula o fator usuários atingidos de 18 para cerca de 3,65 milhões (5,09 por cento, IBGE) e reclassifica de média para grave; mantém a ROL de 2015; exclui a atenuante de 5 por cento do art. 20, III do RASA por falta de comprovação; multa recalculada para cerca de R$ 12,9 milhões (valores da legenda: de 13.743.185 para 12.896.917). Aníbal acolhe os acréscimos; Leonardo acompanha a divergência parcial e deixa a presidência da reunião a Campelo; Moisés acompanha o vistante.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, conhece e nega provimento; aceita os acréscimos do voto-vista",
+     "ts": "5:36:00",
+     "justificativa": "manutenção da penalidade; não há divergência com Vicente após os acréscimos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha o relator pelo não provimento, com divergência parcial (reclassificação, recálculo do fator a, exclusão da atenuante)",
+     "ts": "5:36:46",
+     "justificativa": "precedentes do colegiado sobre projeção percentual de pessoas com deficiência auditiva; ônus do infrator de comprovar atenuantes; ROL mais recente disponível ao tempo do sancionamento",
+     "tom": "técnico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha a divergência parcial do vistante (retira-se da sessão)",
+     "ts": "5:47:53",
+     "justificativa": "análise distribuída com antecedência; precisa se ausentar e passa a presidência a Campelo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o voto do vistante",
+     "ts": "5:53:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "presidindo, proclama sem divergência (voto implícito a favor)",
+     "ts": "5:54:31",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "Item 2 da pauta de Aníbal Diniz",
+   "relator": "Aníbal Diniz",
+   "motivo": "retirado de pauta pelo relator",
+   "ts": "0:30:04"
+  },
+  {
+   "item": "Itens 22 e 24 da pauta de Vicente Aquino",
+   "relator": "Vicente Aquino",
+   "motivo": "retirados de pauta pelo relator",
+   "ts": "0:30:30"
+  },
+  {
+   "item": "Itens 46 e 47 da pauta de Moisés Moreira",
+   "relator": "Moisés Moreira",
+   "motivo": "retirados de pauta pelo relator",
+   "ts": "0:31:58"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros (nomes, números de processo, valores); números de processo parciais ou truncados e valores monetários só aproximados.",
+  "Atribuição de falas sem nome: a legenda não identifica quem fala. Inferências (baixa confiança): pedido de vista no item 1 (taxas) atribuído a Leonardo Euler; pedido de vista no item 14 atribuído a Emmanoel Campelo; conselheiro que acompanha o relator no item 16 não identificado; votos dos seguidores nos itens 2 e V4 inferidos pela ordem de fala.",
+  "Presidente da sessão: Leonardo Euler (Presidente do Conselho Diretor de 05/11/2018 a 04/11/2021 em mandatos.json); Campelo assume a presidência a partir de ~5:48:00 quando o presidente se ausenta.",
+  "A legenda lista como falantes Baigorri, Edson Holanda e Vinícius Caram (inferência automática); não são conselheiros presentes nesta reunião e foram desconsiderados.",
+  "Item 13 do bloco e pedido de vista nº «C» de Vicente: número ilegível na legenda; Vicente pede prorrogação de 60 dias da diligência e o secretário informa depois que o item foi aprovado por unanimidade.",
+  "ts dos itens 1, 11 e demais votos de seguidores aproximados; itens do bloco sem leitura não têm voto por diretor."
+ ]
+}

@@ -1,0 +1,361 @@
+{
+ "meta": {
+  "video_id": "cMGmoc1MoZo",
+  "fonte": "data/anatel/analise/cMGmoc1MoZo.md",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "886ª Reunião Ordinária e 8ª Extraordinária",
+  "data": "2020-06-18",
+  "formato": "remoto",
+  "presidente_da_sessao": "Leonardo Euler",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Vicente Aquino",
+   "Moisés Moreira",
+   "Aníbal Diniz",
+   "Baigorri"
+  ],
+  "ausentes": [],
+  "observacoes": "Itens de bloco aprovados por unanimidade; o item de arrecadação é o item 50 da pauta, o de MC&MC o 51; TAC TIM na extraordinária."
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:06:36",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Bloco de itens aprovados por unanimidade sem leitura (itens 1 a 6, 8 a 10, 11 a 14, 16 a 18, 21 a 23, 24 a 49, 52 e 53 da pauta)",
+   "tema": [
+    "itens de bloco"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (bloco anunciado pela secretária como aprovado por unanimidade)",
+   "resumo_voto": "A secretária leu os itens aprovados por unanimidade, com ausências por relatoria de cada conselheiro; matérias disponíveis no site após a reunião.",
+   "votos": []
+  },
+  {
+   "id": "2",
+   "ts": "0:07:46",
+   "processo": "53500.063983/2017",
+   "interessado": "Central TV (televisão por assinatura)",
+   "assunto": "Pedido de vista: recurso contra ato da SOR que fixou preço público da prorrogação do direito de uso de radiofrequência associada à autorização do serviço especial de TV por assinatura (TVA)",
+   "tema": [
+    "recursos administrativos",
+    "outorga / preço público",
+    "TV por assinatura",
+    "radiofrequência"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Euler, que pedira vista na reunião 880, propôs converter em diligência: SPR e SOR devem esclarecer em 60 dias marco temporal e composição do fluxo de caixa usado no preço público. Aprovado pelos presentes.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: converte em diligência",
+     "ts": "0:08:30",
+     "justificativa": "Elogia o resgate histórico do relator, mas pede à SPR e à SOR esclarecimentos em 60 dias sobre marco temporal e fluxo de caixa do preço público.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, de acordo com a diligência",
+     "ts": "0:09:50",
+     "justificativa": "Manifesta pleno acordo com a proposta do presidente.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:10:55",
+   "processo": "53500.000436/2018",
+   "interessado": "TIM Celular S.A.",
+   "assunto": "Recurso contra multa por descumprimento do regulamento de qualidade do SMP; relator propôs reduzir a multa e convertê-la em obrigação de fazer (upgrade 4G em Arroio do Padre/RS)",
+   "tema": [
+    "fiscalização e sanções",
+    "qualidade SMP",
+    "obrigação de fazer",
+    "cobertura 4G"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "provido/negado (sem divergência): negado provimento, com multa reformada de ofício e convertida em obrigação de fazer",
+   "resumo_voto": "Conhece e nega provimento; reforma de ofício a multa (cerca de R$ 130 mil), converte em obrigação de fazer de cerca de R$ 229 mil (4G em Arroio do Padre/RS, 180 dias), sob pena de voltar à multa.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, nega provimento e converte multa em obrigação de fazer",
+     "ts": "0:10:55",
+     "justificativa": "Obrigação de fazer tem caráter pedagógico superior à multa e a regulação não deve ter caráter arrecadatório; município sem 4G de nenhuma operadora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:26:35",
+     "justificativa": "Registrou alegria com a solução para município pequeno e a realidade do interior do Nordeste.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator integralmente",
+     "ts": "0:29:29",
+     "justificativa": "Parabeniza o relator e a assessoria; adianta voto integral com o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator integralmente",
+     "ts": "0:30:01",
+     "justificativa": "Elogia a solução e a redução de desigualdades regionais (art. 3 da Constituição).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "0:31:00",
+     "justificativa": "Elogia a inovação com obrigações de fazer e agradece à PFE; promulga: conhece e nega provimento.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:35:29",
+   "processo": "53500.062704/2017",
+   "interessado": "",
+   "assunto": "Proposta de regulamento de arrecadação de receitas tributárias da Anatel (substitui Resoluções 247 e 255/2001; CP 48/2018)",
+   "tema": [
+    "regulação normativa",
+    "arrecadação (Fistel, TFF, CFRP)",
+    "consulta pública"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Relator apresentou o regulamento: declaração anual de inexistência de fato gerador, depósito extrajudicial e denúncia espontânea; 162 contribuições por sistema e 5 por carta. Aprovado nos termos propostos.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, aprova",
+     "ts": "0:35:29",
+     "justificativa": "Unifica normas de arrecadação e traz inovações de simplificação aos administrados.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "0:39:41",
+     "justificativa": "Sem comentários, de acordo com a proposta.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:39:46",
+     "justificativa": "De acordo, sem maiores comentários.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "0:40:26",
+     "justificativa": "Parabeniza o relator pela relatoria exaustiva e assertiva e adianta o voto.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "0:41:00",
+     "justificativa": "Promulga: aprova o regulamento nos termos propostos.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:41:06",
+   "processo": "53500.063997/2017",
+   "interessado": "MC&MC TV do Brasil Ltda.",
+   "assunto": "Recurso contra ato 6756/2018 da SOR que fixou preço público (cerca de R$ 17,2 milhões) da prorrogação de direito de uso de radiofrequência (TVA)",
+   "tema": [
+    "recursos administrativos",
+    "outorga / preço público",
+    "TV por assinatura",
+    "radiofrequência"
+   ],
+   "relator": "Baigorri",
+   "resultado": "pedido de vista (Leonardo Euler)",
+   "resumo_voto": "Relator propõe acolher valores do informe técnico, com correção por IPCA até a ciência e Selic depois (parecer PFE 310/2019). Presidente pediu vista; concedida.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "relator, propõe negar o recurso e manter valores com correção por IPCA/Selic",
+     "ts": "0:41:06",
+     "justificativa": "Cálculo baseado nos dados da própria empresa; sem desequilíbrio frente a outras executantes.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede vista",
+     "ts": "0:46:07",
+     "justificativa": "Solicita vista dos autos; todos de acordo.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:46:25",
+   "processo": "53554.002848/2017",
+   "interessado": "Município de Brumado/BA",
+   "assunto": "Pedido de vista: recurso contra multa por uso não autorizado de radiofrequência (repetidor de SMP em mineradora); julgado em conjunto com o item 7 (reforçador de sinal)",
+   "tema": [
+    "fiscalização e sanções",
+    "uso não autorizado de radiofrequência",
+    "repetidores e reforçadores",
+    "comunicação ao MPF"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado por maioria (vencido: Baigorri): nega provimento e mantém metodologia de multa e comunicação ao MPF",
+   "resumo_voto": "Baigorri (vista) propôs reduzir a multa ao mínimo de R$ 440 e dispensar nova comunicação ao MPF; Campelo manteve o cálculo pela portaria 788/2014 e o dever de comunicar o MPF, e incorporou as determinações às áreas técnicas do voto do item 7. Promulgado: conhece e nega provimento nos termos dos relatores.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "pede vista / diverge: reduzir multa a R$ 440 e dispensar envio ao MPF",
+     "ts": "0:47:27",
+     "justificativa": "Crítica à lógica de multar prefeitura que leva sinal onde o Estado não chegou; cerca de 11-12 mil processos e notícias-crime em 20 anos; propôs plano de ação ampliado para repetidores.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, mantém voto: nega provimento, mantém metodologia e comunicação ao MPF",
+     "ts": "1:00:20",
+     "justificativa": "Havia indício de interferência (denúncia da operadora); comunicar o MPF é dever (art. 185 LGT); concorda com determinações do voto de Moisés.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:13:54",
+     "justificativa": "Reconhece o sentimento de Baigorri, mas diz que normas devem ser seguidas.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha parcialmente: diverge em ponto e acompanha Campelo na remessa ao MP",
+     "ts": "1:15:32",
+     "justificativa": "Acompanha Baigorri em parte, mas ressalva que deve haver remessa ao MPF, como defendido por Campelo. Atribuição de falante inferida pela ordem da fala.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "1:17:29",
+     "justificativa": "Reconhece a argumentação de Baigorri, mas acompanha Campelo e Moisés nos respectivos itens.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:47:53",
+   "processo": "53520.001965/2017 (número incerto na legenda)",
+   "interessado": "empresa privada (reforçador de sinal)",
+   "assunto": "Pedido de vista: recurso contra multa por uso de reforçador de sinal; julgado em conjunto com o item 6",
+   "tema": [
+    "fiscalização e sanções",
+    "repetidores e reforçadores",
+    "redução de multa"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado por maioria (vencido: ver limites): nega provimento nos termos do relator; multa reduzida a R$ 440 conforme análise 123/2020",
+   "resumo_voto": "Análise 123/2020 de Moisés propõe reduzir a multa ao mínimo do RASA (R$ 440), com determinações às áreas técnicas; Baigorri (vista) acompanhou o relator.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, mantém seu voto",
+     "ts": "1:13:54",
+     "justificativa": "Equipamento de uso interno por pequena empresa, diferente do repetidor do item anterior.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (voto-vista)",
+     "ts": "1:08:53",
+     "justificativa": "Acompanha integralmente a análise de Moisés; propõe expandir plano de ação a repetidores.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "1:17:29",
+     "justificativa": "Acompanha Moisés neste item.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:35:32",
+   "processo": "53500.002648/2016",
+   "interessado": "Grupo TIM",
+   "assunto": "8ª Reunião Extraordinária: celebração do TAC entre Anatel e Grupo TIM (primeiro TAC da agência): atualização de valores e aprovação da minuta, após Acórdão do TCU",
+   "tema": [
+    "TAC",
+    "fiscalização e sanções",
+    "compromissos de investimento",
+    "cobertura SMP",
+    "institucional/TCU"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Baigorri propõe aprovar a minuta do TAC, restrito à atualização de valores (valor de referência cerca de R$ 639 milhões) e correção de erros materiais, respeitando colegialidade e o acórdão do TCU. Aprovado por todos que falaram; houve fala do representante da TIM.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "relator, aprova minuta do TAC",
+     "ts": "1:35:41",
+     "justificativa": "Só atualiza valores e corrige erros materiais; TCU não viu óbice; compromissos incluem cobertura em cerca de 360 municípios.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "1:41:55",
+     "justificativa": "Primeiro relator prévio da matéria; saúda a empresa e a área técnica.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:46:02",
+     "justificativa": "Dia de glória para a agência; transformar valores em melhoria de serviço.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator integralmente",
+     "ts": "1:47:48",
+     "justificativa": "Celebra o primeiro TAC e parabeniza gabinetes e TIM. Atribuição de falante inferida pela ordem.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "1:50:00",
+     "justificativa": "Encerra a votação: aprovada a celebração do TAC e concede palavra ao representante da TIM.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processo e valores podem estar errados; processos reconstruídos da fala.",
+  "Atribuição de falantes inferida pela ordem; Diniz e Vicente incertos em itens 4, 6 e 8.",
+  "Item 7 e Brumado: Aquino e Diniz sem voto explícito localizado em alguns itens; Baigorri sem voto explícito nos itens 3 e 4 e Moisés não aparece com voto explícito no TAC; omitidos.",
+  "Item 1 (bloco) sem votos; presidente inferido por data e pela abertura.",
+  "Item 7: resultado inferido do voto de Moisés; vencidos não confirmados; ts de votos aproximados."
+ ]
+}

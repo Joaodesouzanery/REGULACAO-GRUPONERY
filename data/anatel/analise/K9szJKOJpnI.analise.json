@@ -1,0 +1,600 @@
+{
+ "meta": {
+  "video_id": "K9szJKOJpnI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "858",
+  "data": "2018-09-20",
+  "formato": "presencial",
+  "presidente_da_sessao": "Juarez Quadros (Presidente do Conselho Diretor)",
+  "diretores_presentes": [
+   "Juarez Quadros",
+   "Emmanoel Campelo",
+   "Otavio Rodrigues",
+   "Aníbal Diniz",
+   "Leonardo Euler"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Encerrada com anúncio da próxima reunião em 04/10/2018.",
+   "Manifestações orais: item 2.7 (Telefônica) e item 5.10 (3M do Brasil).",
+   "Pauta da secretária lida em bloco; vários itens retirados de pauta por pedido de Campelo (2.4, 2.12), Aníbal Diniz (3.22, 3.17, 3.18, 3.9, 3.16, 3.20), Otavio Rodrigues (4.2, 4.8, 4.11, 4.20, 4.21) e Euler (5.2, 5.5), com numeração incerta na legenda."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extra-1",
+   "ts": "0:00:06",
+   "processo": "",
+   "interessado": "Comitê de Espectro / gabinete do conselheiro Otavio Rodrigues",
+   "assunto": "Informes extrapauta: Consulta Pública 29 (faixas de 2,3 GHz e 3,6 GHz; subsídios), testes de convivência da banda C estendida (5G x TVRO) no CRT da Claro, workshop de banda larga via satélite (25/09) e agenda institucional com prefeitos sobre instalação de antenas",
+   "tema": [
+    "regulação normativa",
+    "espectro 2,3 GHz e 3,6 GHz / 5G",
+    "banda C estendida",
+    "compartilhamento de infraestrutura (antenas)",
+    "institucional"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Informes do conselheiro; CP 29 aberta em 31/08 e até 05/11; workshop do estudo previsto para 22/10; workshop de banda larga via satélite em 25/09.",
+   "votos": [
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "informe",
+     "ts": "0:00:06",
+     "confianca": "media",
+     "justificativa": "apresentou os informes extrapauta"
+    }
+   ]
+  },
+  {
+   "id": "extra-2",
+   "ts": "0:08:12",
+   "processo": "",
+   "interessado": "Superintendência / projeto de bloqueio de celulares irregulares",
+   "assunto": "Informe sobre o bloqueio de celulares irregulares: fase piloto em Goiás e DF (81.800 aparelhos bloqueados), segunda fase com mensagens a partir de 23/09 em dez estados e bloqueios a partir de 08/12; terceira fase com mensagens em 07/01/2019 e bloqueios em 24/03/2019",
+   "tema": [
+    "fiscalização e combate a aparelhos irregulares",
+    "SMP"
+   ],
+   "relator": "Juarez Quadros",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Informe do presidente sobre o cronograma do bloqueio de aparelhos irregulares.",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "informe",
+     "ts": "0:08:18",
+     "confianca": "media",
+     "justificativa": "apresentou o informe extrapauta"
+    }
+   ]
+  },
+  {
+   "id": "bloco",
+   "ts": "0:16:05",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens aprovados por unanimidade sem leitura: pauta de Emmanoel Campelo (2.1, 2.3?, 2.5, 2.6, 2.8 a 2.11, 2.14 a 2.22), Aníbal Diniz (3.1 a 3.7, 3.10 a 3.15, 3.19, 3.21, 3.23 a 3.33), Otavio Rodrigues (4.1, 4.3 a 4.7, 4.9, 4.10, 4.12 a 4.17, 4.19) e Leonardo Euler (5.1, 5.3 a 5.9); numeração da legenda confusa",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Secretária leu os itens aprovados por unanimidade, por conselheiro relator.",
+   "votos": []
+  },
+  {
+   "id": "1.1/1.2",
+   "ts": "0:17:45",
+   "processo": "",
+   "interessado": "Telefônica Brasil S/A",
+   "assunto": "Recursos administrativos contra decisões da Superintendência de Controle de Obrigações sobre o ônus contratual da prorrogação de termos de autorização de radiofrequência do SMP (biênio 2013/2014); tratados em conjunto; metodologia de segregação de receita por radiofrequência ou faixa renovada",
+   "tema": [
+    "recursos administrativos",
+    "outorga / prorrogação de radiofrequência SMP",
+    "ônus contratual",
+    "telefonia móvel"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Voto-vista do presidente Juarez Quadros: processo carece de informações; converte em diligência por 40 dias para a área técnica trazer o histórico dos termos por região, regras de ônus antes e depois das consolidações e linha do tempo dos termos.",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "voto-vista: propõe converter em diligência (40 dias)",
+     "ts": "0:21:20",
+     "confianca": "alta",
+     "justificativa": "faltam histórico de termos por região, regras do ônus antes/depois de consolidações e linha do tempo"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator original; de acordo com a diligência",
+     "ts": "0:22:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "de acordo (tácito)",
+     "ts": "0:22:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "de acordo (tácito)",
+     "ts": "0:22:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "de acordo (tácito)",
+     "ts": "0:22:45",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "1.3",
+   "ts": "0:22:58",
+   "processo": "",
+   "interessado": "Município de Blumenau (SC); bens imóveis",
+   "assunto": "Petição de verificação de dispensabilidade de bens imóveis em Blumenau (SC); pedido de vista pautado na reunião 857",
+   "tema": [
+    "bens imóveis / patrimônio",
+    "institucional"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Juarez Quadros)",
+   "resumo_voto": "Presidente solicita prorrogação do prazo de vista por 40 dias, nos termos do regimento interno.",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "pede prorrogação do prazo de vista (40 dias)",
+     "ts": "0:23:31",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.7",
+   "ts": "0:24:00",
+   "processo": "535420001612018 (legenda; número incerto)",
+   "interessado": "Telefônica Brasil S/A (Vivo)",
+   "assunto": "Recurso contra multa de R$ 315.131,25 (reduzida para R$ 220.591,87 em retratação) por obstrução à fiscalização; sustentação oral sobre adesão ao Refis e suposto arquivamento",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "recursos administrativos",
+    "Refis",
+    "reformatio in pejus",
+    "telefonia móvel"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Aníbal Diniz)",
+   "resumo_voto": "Relator conhece e nega provimento; a adesão ao Refis não encerra automaticamente o PADO (parecer da PFE); multa pode ser apurada com diferença para cobrança. Sustentação oral do advogado Rodrigo Oliveira (Telefônica) por 15 min sustentou que o Refis com quitação extingue o processo. Aníbal Diniz pediu vista.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:27:20",
+     "confianca": "alta",
+     "justificativa": "Refis não impede continuidade do PADO; há interesse público em reformar a sanção quando não era valor incontroverso; metodologia de cálculo chancelada pelo Conselho"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "pede vista",
+     "ts": "0:44:30",
+     "confianca": "media",
+     "justificativa": "considerou os pontos trazidos no voto do relator"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "sem manifestação registrada",
+     "ts": "0:44:35",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "sem manifestação registrada",
+     "ts": "0:44:35",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "sem manifestação registrada",
+     "ts": "0:44:35",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "0:44:42",
+   "processo": "",
+   "interessado": "Rádio 880 Ltda",
+   "assunto": "Recurso contra multa de R$ 3.816 por não redução de potência no período noturno e frequência fora do limite de tolerância (radiodifusão sonora em ondas médias)",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "radiodifusão",
+    "recursos administrativos"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Otavio Rodrigues)",
+   "resumo_voto": "Relator conhece e nega provimento; reforma de ofício a multa para o valor da legenda (cerca de R$ 1.101,60) após atenuante de confissão; sem reformatio in pejus.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, conhece e nega provimento, reforma de ofício a multa",
+     "ts": "0:46:00",
+     "confianca": "alta",
+     "justificativa": "confissão da infração de potência noturna; valor corrigido por planilha revisada"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "pede vista",
+     "ts": "0:49:00",
+     "confianca": "media",
+     "justificativa": "vista após os dados trazidos no voto do relator"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "sem manifestação registrada",
+     "ts": "0:49:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "sem manifestação registrada",
+     "ts": "0:49:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "sem manifestação registrada",
+     "ts": "0:49:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.8",
+   "ts": "0:54:58",
+   "processo": "",
+   "interessado": "Brasil Telecom S/A (Oi)",
+   "assunto": "Recurso contra decisão da Superintendência de Universalização sobre infração ao art. 12 do PGMU por desativação de TUP na localidade Colônia 5 Mil (Rio Branco, AC); PADO de 2008",
+   "tema": [
+    "fiscalização e sanções (PADO)",
+    "recursos administrativos",
+    "universalização STFC / orelhão (TUP)",
+    "PGMU",
+    "concessão STFC"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Otavio Rodrigues)",
+   "resumo_voto": "Relator dá provimento, descaracteriza a infração por falta de materialidade e arquiva o PADO. Otavio Rodrigues diverge: nega provimento, valoriza a presunção de veracidade do relatório de fiscalização, agrava a multa de 340 mil para 357 mil de ofício e reenquadra a infração; defende oitiva prévia da PFE (Portaria 642/2013) para propostas de arquivamento contra detentor de PMS. Debate sobre diligência à procuradoria; Otavio Rodrigues solicitou vista.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, dá provimento (descaracteriza a infração e arquiva)",
+     "ts": "0:55:00",
+     "confianca": "alta",
+     "justificativa": "sem materialidade comprobatória de que a concessionária desativou o TUP; ausência de registros nos sistemas"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "diverge, nega provimento e agrava a multa; depois pede vista",
+     "ts": "0:58:00",
+     "confianca": "alta",
+     "justificativa": "presunção de veracidade do relatório de fiscalização; documento de folha 102 sem identificação; sistema só operava desde 2003; PFE deveria ser ouvida antes do arquivamento"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "1:09:20",
+     "confianca": "media",
+     "justificativa": "abundância de elementos questionando se o TUP chegou a funcionar"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (alinhamento adiantado)",
+     "ts": "1:10:00",
+     "confianca": "baixa",
+     "justificativa": "dúvida razoável; mais de dez anos desde a fiscalização; questionou suspender julgamento para ouvir a PFE"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "sem voto (ainda não votou); sugere diligência à PFE",
+     "ts": "1:11:00",
+     "confianca": "media",
+     "justificativa": "portaria 642/2013 exige oitiva da PFE; sugeriu converter em diligência"
+    }
+   ]
+  },
+  {
+   "id": "3.9",
+   "ts": "1:23:34",
+   "processo": "",
+   "interessado": "TV Aratu S/A",
+   "assunto": "Recurso contra despacho decisório da Superintendência de Fiscalização (2015); retirada de pauta pedida para este e os itens 3.16 e 3.20, depois convertida em prorrogação de relatoria por estar em pauta automática",
+   "tema": [
+    "recursos administrativos",
+    "radiodifusão",
+    "fiscalização e sanções"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "sobrestado/adiado",
+   "resumo_voto": "Pedido de retirada de pauta dos itens 3.9, 3.16 e 3.20; a secretaria informou que 3.9 estava em pauta automática, e o conselheiro pediu prorrogação de relatoria, concedida.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "pede retirada de pauta / prorrogação de relatoria",
+     "ts": "1:23:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.18",
+   "ts": "1:25:15",
+   "processo": "",
+   "interessado": "Superintendência de Outorga e Recursos à Prestação",
+   "assunto": "Submissão à consulta pública (45 dias) das propostas de Regulamento Geral de Outorgas e Regulamento Geral de Licenciamento de Estações; revisão do modelo de outorga e licenciamento, preço público de R$ 400 (interesse coletivo) e R$ 20 (restrito), dispensa de autorização, licença sem prazo definido, cadastro no BDTA, e propostas de alteração legislativa",
+   "tema": [
+    "regulação normativa (consulta pública)",
+    "outorga e licenciamento de estações",
+    "preço público de outorga",
+    "simplificação regulatória",
+    "LGT"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aprovada a submissão à consulta pública por 45 dias; integração, após a consulta, das regras de precificação e cobrança de preço público; grupo de estudos SAF/SPR/PFE em 120 dias sobre solução tributária; encaminhamento de propostas legislativas ao MCTIC.",
+   "votos": [
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "relator, aprova",
+     "ts": "1:26:00",
+     "confianca": "alta",
+     "justificativa": "simplificação do modelo de outorga e licenciamento, 100% eletrônico, outorga única com notificações"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator, com reforço de integração dos regulamentos",
+     "ts": "1:48:00",
+     "confianca": "media",
+     "justificativa": "regulamento deve capitanear a simplificação do arcabouço e integrar o preço público da outorga"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "1:51:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "1:52:07",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator, aprova",
+     "ts": "1:52:23",
+     "confianca": "media",
+     "justificativa": "parabenizou gabinetes e área técnica"
+    }
+   ]
+  },
+  {
+   "id": "4.22",
+   "ts": "1:53:08",
+   "processo": "",
+   "interessado": "Superintendência de Outorga e Recursos à Prestação",
+   "assunto": "Revogação da Resolução 303/2002 e aprovação do regulamento sobre avaliação da exposição humana a campos elétricos, magnéticos e eletromagnéticos (9 kHz a 300 GHz), com delegação à superintendência dos atos técnicos complementares em 120 dias",
+   "tema": [
+    "regulação normativa",
+    "exposição a campos eletromagnéticos (Lei 11.934/2009)",
+    "medições de conformidade",
+    "estações radiocomunicação"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aprovado novo regulamento; a área técnica edita em 120 dias os atos complementares, com consulta pública prévia; delimitação de casos de dispensa de medição e SAR constante no manual ou embalagem dos terminais.",
+   "votos": [
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "relator, aprova",
+     "ts": "1:54:00",
+     "confianca": "alta",
+     "justificativa": "atualizar normas, incorporar normas internacionais e a Lei 11.934/2009"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "de acordo com a proposta",
+     "ts": "2:02:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "2:02:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "2:02:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator, aprova",
+     "ts": "2:02:48",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.23",
+   "ts": "2:03:25",
+   "processo": "",
+   "interessado": "Brasil Telecom S/A",
+   "assunto": "Pedido de reconsideração contra decisão que manteve sanção por descumprimento de obrigações do regulamento do STFC (direitos dos usuários); vistas em reuniões anteriores",
+   "tema": [
+    "fiscalização e sanções",
+    "pedido de reconsideração",
+    "STFC",
+    "direitos dos usuários"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "sobrestado/adiado",
+   "resumo_voto": "Otavio Rodrigues, com vista, solicitou prorrogação do prazo de vista por 90 dias; concedida.",
+   "votos": [
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "pede prorrogação de vista (90 dias)",
+     "ts": "2:04:16",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.10",
+   "ts": "2:05:15",
+   "processo": "",
+   "interessado": "3M do Brasil Ltda",
+   "assunto": "Pedido de certificação de equipamentos localizadores de cabos (faixa 90 a 110 kHz) após a Resolução 680/2017, que não manteve a exceção da Resolução 506; sustentação oral de Marcelo (3M)",
+   "tema": [
+    "certificação e homologação de equipamentos",
+    "radiação restrita",
+    "regulação normativa",
+    "medida cautelar"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Autoriza cautelarmente a certificação e homologação de equipamentos de localização de cabos, observadas as restrições do ato 14.448/2017, até a revisão do regulamento; área técnica e PFE apresentam em 30 dias a proposta de revisão do regulamento; notificação do interessado e dos organismos de certificação.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator, aprova (medida cautelar)",
+     "ts": "2:09:00",
+     "confianca": "alta",
+     "justificativa": "fumus boni iuris (indício de equívoco na supressão da exceção, ausente da consulta pública) e periculum in mora (cerca de 20 mil marcadores instalados)"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:31:20",
+     "confianca": "baixa",
+     "justificativa": "elogiou o trabalho dos gabinetes"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "2:31:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator",
+     "ts": "2:32:09",
+     "confianca": "media",
+     "justificativa": "cumprimentou a solução encontrada"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha o relator",
+     "ts": "2:32:34",
+     "confianca": "baixa",
+     "justificativa": "agradeceu o esforço dos assessores"
+    }
+   ]
+  },
+  {
+   "id": "5.12",
+   "ts": "2:33:21",
+   "processo": "",
+   "interessado": "Telemar Norte Leste S/A (Oi)",
+   "assunto": "Recurso administrativo contra decisão da Superintendência (despacho de 2011); vistas pautadas em 834, 847 e 857",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "sobrestado/adiado",
+   "resumo_voto": "Leonardo Euler, com vista, solicita prorrogação do prazo por 30 dias; concedida.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede prorrogação de vista (30 dias)",
+     "ts": "2:34:07",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.4",
+   "observacao": "retirada de pauta pedida por Campelo (legenda incerta)"
+  },
+  {
+   "id": "2.12",
+   "observacao": "idem"
+  },
+  {
+   "id": "3.16",
+   "observacao": "Aníbal Diniz, retirada de pauta"
+  },
+  {
+   "id": "3.20",
+   "observacao": "Aníbal Diniz, retirada de pauta"
+  },
+  {
+   "id": "3.17",
+   "observacao": "Aníbal Diniz, retirada de pauta"
+  },
+  {
+   "id": "3.18",
+   "observacao": "Aníbal Diniz, retirada de pauta"
+  },
+  {
+   "id": "3.22",
+   "observacao": "Aníbal Diniz, retirada de pauta"
+  },
+  {
+   "id": "4.8",
+   "observacao": "Otavio Rodrigues, retirada (numeração incerta)"
+  },
+  {
+   "id": "4.11",
+   "observacao": "Otavio Rodrigues, retirada"
+  },
+  {
+   "id": "4.20",
+   "observacao": "Otavio Rodrigues, retirada"
+  },
+  {
+   "id": "4.21",
+   "observacao": "Otavio Rodrigues, retirada"
+  },
+  {
+   "id": "5.2",
+   "observacao": "Euler, prorrogação de relatoria por 30 dias"
+  },
+  {
+   "id": "5.5",
+   "observacao": "retirada de pauta (autoria incerta na legenda)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; numeração dos itens da pauta em bloco e dos destaques é incerta.",
+  "Presidente Juarez Quadros identificado por mandatos.json (presidente de 06/10/2016 a 04/11/2018); votos dele atribuídos com confiança média.",
+  "Atribuição de falas de seguidores (3.8, 4.18, 4.22, 5.10) a Campelo, Aníbal Diniz, Euler e Otavio Rodrigues é inferida pela ordem e por referências cruzadas; confiança baixa.",
+  "Processos e números de processo omitidos por ilegibilidade da legenda.",
+  "Itens 2.7, 2.3, 3.8: quem pediu vista foi inferido (Aníbal Diniz no 2.7; Otavio Rodrigues no 2.3 e no 3.8).",
+  "Itens do bloco aprovados sem leitura não têm votos individuais."
+ ]
+}

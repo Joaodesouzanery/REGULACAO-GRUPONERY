@@ -1,0 +1,773 @@
+{
+ "meta": {
+  "video_id": "8ZzbKxqXQns",
+  "fonte": "legenda automática do YouTube; falantes inferidos (legenda sem identificação de quem fala); ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "882",
+  "data": "2020-03-05",
+  "formato": "presencial/transmitida",
+  "presidente_da_sessao": "Leonardo Euler (Presidente)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Aníbal Diniz",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Baigorri"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "A fala de abertura diz reunião 88x de 25 de março, mas título e encerramento (próxima reunião em 26/03/2020) apontam a 882ª, de 05/03/2020; legenda confusa.",
+   "Encerrada em ~3h01; 74 itens na pauta, a maioria aprovada em bloco."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extra-1",
+   "ts": "0:00:39",
+   "processo": "",
+   "interessado": "Anatel (Superintendência de Competição e Relações com Consumidores)",
+   "assunto": "Extrapauta: lançamento do aplicativo Anatel Comparador (portaria 293/2019), evento marcado para 16/03/2020 na semana do consumidor",
+   "tema": [
+    "institucional",
+    "transparência",
+    "defesa do consumidor",
+    "competição"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Campelo anuncia o aplicativo (filtrar e comparar ofertas) como instrumento de transparência e competição; origem em recursos de ressarcimento destinados ao FDD.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "apresenta informe",
+     "ts": "0:00:39",
+     "confianca": "alta",
+     "justificativa": "aplicativo dá poder de escolha ao consumidor e promove competição"
+    }
+   ]
+  },
+  {
+   "id": "ata-881",
+   "ts": "0:05:38",
+   "processo": "",
+   "interessado": "Ata da 881ª reunião (06/02/2020)",
+   "assunto": "Aprovação da ata da reunião anterior",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Ata aprovada pelo colegiado.",
+   "votos": []
+  },
+  {
+   "id": "bloco-1",
+   "ts": "0:06:20",
+   "processo": "",
+   "interessado": "Diversos",
+   "assunto": "Destaques e bloco de itens aprovados por unanimidade (itens 3 a 8, 11 a 13, 19, 21, 22, 25, 27, 29, 31, 32, 35 a 39, 41 a 49, 51, 52, 54, 56 a 74 aproximadamente), disponibilizados no site após a reunião; retiradas de pauta e pedidos de vista anunciados nos destaques",
+   "tema": [
+    "bloco",
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Itens de bloco aprovados sem leitura. Destaques: retiradas de pauta (itens 10, 14, 15, 17, 18, 20, 24, 26, 33, 34, 40, 55, entre outros, por relatores não identificados com segurança) e pedidos de vista (Baigorri pede prorrogação de 120 dias nos itens de vista 7 e 8).",
+   "votos": []
+  },
+  {
+   "id": "vista-1",
+   "ts": "0:09:58",
+   "processo": "53542.000048/2000-11 (número incerto)",
+   "interessado": "Claro S.A.",
+   "assunto": "Pedido de vista 1: recurso contra sanção por operação de estações sem licenciamento e uso não autorizado de radiofrequência; vista do Presidente",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "radiofrequência"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Presidente Euler, que pedira vista em 03/10/2019 para explorar obrigação de fazer como alternativa à multa, solicita novas diligências às superintendências de fiscalização e de controle de obrigações; relatores analisados em conjunto com a vista 2.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede diligência (vista, sanção alternativa de obrigação de fazer)",
+     "ts": "0:10:40",
+     "confianca": "media",
+     "justificativa": "explorar obrigação de fazer em vez de multa apenas pecuniária; instrução adicional"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, de acordo com a diligência",
+     "ts": "0:11:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "vista-2",
+   "ts": "0:09:58",
+   "processo": "5357.20008.84/2013 (número incerto)",
+   "interessado": "Telemar Norte Leste (Oi)",
+   "assunto": "Pedido de vista 2: recurso contra sanção por descumprimento do PGMU; vista do Presidente",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "PGMU"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Mesmo encaminhamento da vista 1: diligência às superintendências para avaliar obrigação de fazer.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede diligência (vista)",
+     "ts": "0:10:40",
+     "confianca": "media",
+     "justificativa": "mesma justificativa da vista 1"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, de acordo com a diligência",
+     "ts": "0:11:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "0:12:34",
+   "processo": "53504.025364/2012 (legenda)",
+   "interessado": "Telefônica Brasil S.A. (sucessora da Comercial Cabo TV São Paulo)",
+   "assunto": "Recurso contra multa por descumprimento do decreto 6.523/2008 (SAC) e do regulamento de TV por assinatura (12 infrações, 4 contestadas); questão central: ROL da empresa sucedida ou da sucessora no cálculo da multa",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "TV por assinatura",
+    "SAC",
+    "sucessão empresarial (ROL)"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Relator nega provimento, reduz a multa de R$6,06 milhões para cerca de R$217 mil (exclui infração já sancionada em outro PADO, reclassifica gravidade e usa a ROL de 2014 da empresa sucedida). Campelo mantém entendimento contrário sobre a ROL mas acompanha por colegialidade.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, nega provimento e reduz a multa",
+     "ts": "0:12:34",
+     "confianca": "alta",
+     "justificativa": "aplica a ROL da sucedida (condição econômica do infrator; súmula 554 STJ só quanto a efeitos patrimoniais)"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator (ressalva: voto vencido quanto à ROL da sucessora)",
+     "ts": "0:33:41",
+     "confianca": "media",
+     "justificativa": "entende que a ROL da sucessora deve ser usada (parecer PF 323/2019), mas acompanha por colegialidade e economia processual"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "0:38:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:40:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "0:41:20",
+     "confianca": "baixa",
+     "justificativa": "proporcionalidade e razoabilidade acima da fórmula; alinha-se às considerações de Campelo"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (promulga)",
+     "ts": "0:43:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "0:44:06",
+   "processo": "53500.034403/2019 (número incerto)",
+   "interessado": "Claro S.A. e Hispamar Satélites S.A.",
+   "assunto": "Valoração do preço público pela recomposição dos prazos de vigência de direito de exploração de satélite brasileiro",
+   "tema": [
+    "outorga",
+    "satélite",
+    "preço público"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator propõe fixar o preço em R$102.677 (resolução 386/2004), aprovar minutas de termos aditivos e atestar cumprimento do acórdão 607/2019. Campelo pede vista para diligenciar cálculos com a área técnica.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, fixa preço público",
+     "ts": "0:44:06",
+     "confianca": "alta",
+     "justificativa": "preço da resolução 386/2004 evita discussão de restituição e é o mesmo cobrável de qualquer outra empresa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "0:49:25",
+     "confianca": "alta",
+     "justificativa": "precisa de cálculos da área técnica para formar convicção"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "ts": "0:49:52",
+   "processo": "53500.009631/2013",
+   "interessado": "Giuseppe Claude Daou (administrador da Transit do Brasil)",
+   "assunto": "Recurso contra multa por má-fé de administrador (art. 177 LGT) por fraudes de interconexão da Transit; primeiro caso da agência de sanção a pessoa física administradora",
+   "tema": [
+    "fiscalização e sanções",
+    "interconexão",
+    "má-fé de administrador",
+    "telefonia fixa"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Relator conhece, nega provimento, retifica a multa (de cerca de R$906 mil para cerca de R$1,05 milhão, valor final incerto na legenda) e remete cópia ao Ministério Público Federal.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, nega provimento e retifica a multa",
+     "ts": "0:49:52",
+     "confianca": "alta",
+     "justificativa": "má-fé demonstrada: fraudes reiteradas, vantagem de mais de R$120 milhões, descumprimento de cautelar; teoria do domínio do fato citada de passagem"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator (reserva sobre a teoria do domínio do fato)",
+     "ts": "1:29:12",
+     "confianca": "media",
+     "justificativa": "teoria penal é controvertida, mas a má-fé está caracterizada pela reincidência e pelo modus operandi"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "1:27:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:30:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "1:32:57",
+     "confianca": "baixa",
+     "justificativa": "multa parece branda diante da gravidade"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (promulga)",
+     "ts": "1:35:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "28",
+   "ts": "1:35:39",
+   "processo": "53500.056388/2017",
+   "interessado": "STFC (concessionárias)",
+   "assunto": "Proposta de regulamento de continuidade da prestação do STFC (antigo regulamento de bens reversíveis) e alteração do contrato de concessão",
+   "tema": [
+    "consulta pública",
+    "bens reversíveis",
+    "STFC",
+    "regulação normativa",
+    "concessão"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Submete à consulta pública por 45 dias, determina audiência pública em Brasília e pede avaliação de divergência de valores no inventário de bens. Premissas: simplificação, coerência com LGT e contrato, continuidade do serviço e recomendações do TCU.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, submete à consulta pública",
+     "ts": "1:35:39",
+     "confianca": "alta",
+     "justificativa": "reversibilidade ligada à continuidade; simplifica acompanhamento; cessão de uso de bens compartilhados"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (elogia)",
+     "ts": "1:56:20",
+     "confianca": "baixa",
+     "justificativa": "ex-superintendente envolvido na construção da minuta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "1:59:45",
+     "confianca": "baixa",
+     "justificativa": "coragem de trazer tema espinhoso"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "2:00:23",
+     "confianca": "baixa",
+     "justificativa": "tem restrição pessoal à obrigatoriedade das RBR, mas acompanha integralmente"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "2:01:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (promulga)",
+     "ts": "2:06:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista-3",
+   "ts": "2:06:35",
+   "processo": "53524.000371/2010 (legenda)",
+   "interessado": "Telemar Norte Leste S.A. (Oi)",
+   "assunto": "Pedido de vista 3: recurso contra multa por TUP sem completar chamada de longa distância (PGMQ); vista de Vicente Aquino",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "PGMQ/PGMU",
+    "telefonia fixa"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado por maioria (vencido: Vicente Aquino)",
+   "resumo_voto": "Relator mantém multa de R$5.000 (infração de qualidade). Vicente, em voto-vista, reenquadra como infração de universalização e eleva a multa para valor próximo de R$600 mil (valor incerto). Prevalece o relator.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, nega provimento",
+     "ts": "2:06:35",
+     "confianca": "media",
+     "justificativa": "infração de qualidade"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "diverge (voto-vista): reenquadra para universalização e eleva a multa",
+     "ts": "2:07:30",
+     "confianca": "alta",
+     "justificativa": "empresa não provou que o TUP funcionou algum dia; CDR não é prova"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "2:10:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "2:10:20",
+     "confianca": "baixa",
+     "justificativa": "critério do relator é mais razoável, na linha de caso anterior (TUP no Acre)"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "2:10:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (promulga)",
+     "ts": "2:11:59",
+     "confianca": "media",
+     "justificativa": "com as vênias ao conselheiro Vicente"
+    }
+   ]
+  },
+  {
+   "id": "vista-4",
+   "ts": "2:12:15",
+   "processo": "53500.063999/2017",
+   "interessado": "Raimundo Anselmo Lima Mororó e Cia. Ltda. (TV por assinatura, Fortaleza)",
+   "assunto": "Pedido de vista 4: recurso contra preço público pela prorrogação do direito de uso de radiofrequência (serviço especial de TV por assinatura)",
+   "tema": [
+    "outorga",
+    "preço público",
+    "radiofrequência",
+    "TV por assinatura",
+    "recursos administrativos"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Conhece e nega provimento, reforma de ofício o preço público com atualização por IGP-DI e depois Selic, nos termos do relator com acréscimos do voto-vista de Vicente.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, reforma de ofício o preço público",
+     "ts": "2:12:15",
+     "confianca": "media",
+     "justificativa": "último processo de Diniz na pauta; atualização por IGP-DI e Selic"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha o relator com ajuste redacional",
+     "ts": "2:13:04",
+     "confianca": "alta",
+     "justificativa": "compatibiliza com precedente de sua relatoria; corrige redação sobre valor original e atualização"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o voto-vista de Vicente",
+     "ts": "2:16:42",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com os acréscimos",
+     "ts": "2:17:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator com os acréscimos",
+     "ts": "2:17:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator com os acréscimos (promulga)",
+     "ts": "2:17:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "30",
+   "ts": "2:17:35",
+   "processo": "53500.066989/2017 (legenda)",
+   "interessado": "Serviço fixo (rádio enlaces)",
+   "assunto": "Reavaliação da regulamentação de uso de faixas de radiofrequência para rádio enlaces (serviço fixo); consolida 26 normativos",
+   "tema": [
+    "regulação normativa",
+    "radiofrequência",
+    "5G",
+    "simplificação regulatória",
+    "agenda regulatória"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aprova resolução de destinação e condições de uso das faixas do serviço fixo, atesta cumprimento do item 34 da agenda regulatória 2019/2020 e determina ofício ao MCTIC e informe ao colegiado.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova a resolução",
+     "ts": "2:17:35",
+     "confianca": "alta",
+     "justificativa": "consolidação de 26 normativos, ganho de transparência e preparação para 5G"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "2:25:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "2:25:44",
+     "confianca": "baixa",
+     "justificativa": "elogia a simplificação regulatória"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "2:26:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "2:26:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (promulga)",
+     "ts": "2:27:44",
+     "confianca": "baixa",
+     "justificativa": "menciona duas centenas de regulamentos revogados na guilhotina regulatória"
+    }
+   ]
+  },
+  {
+   "id": "50",
+   "ts": "2:28:01",
+   "processo": "53524.003362/2010 (legenda)",
+   "interessado": "Telemar Norte Leste S.A. (Oi)",
+   "assunto": "Recurso contra multa por descumprimento do regulamento do STFC (decreto 6.523/2008), com ressarcimento a usuários",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "STFC",
+    "ressarcimento a usuários"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator nega provimento, mas reforma de ofício a multa (fator dano reduzido ao mínimo), reduz o ressarcimento de 14 para 8 usuários e suspende eficácia da multa de R$3 mil e do ressarcimento por causa da recuperação judicial do grupo Oi. Campelo pede vista.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, nega provimento e reforma de ofício a multa",
+     "ts": "2:28:01",
+     "confianca": "alta",
+     "justificativa": "fator dano estava no máximo sem justificativa; número correto de usuários é 8"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "2:34:20",
+     "confianca": "alta",
+     "justificativa": "examinar a alteração do fator dano para o mínimo"
+    }
+   ]
+  },
+  {
+   "id": "53",
+   "ts": "2:34:45",
+   "processo": "53516.002645/2013 (legenda)",
+   "interessado": "Telefônica Brasil S.A. (sucessora da GVT)",
+   "assunto": "Recurso contra multa de cerca de R$20 milhões por descumprimento dos arts. 19 e 104 do regulamento do STFC (cadastro fraudulento e negativação antes do prazo)",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "STFC",
+    "sucessão empresarial (ROL)"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator dá provimento parcial: infração do art. 19 passa de sistêmica a pontual (8 usuários), usa a ROL da GVT e reclassifica gravidade; multa reduzida para cerca de R$2,8 milhões. Campelo pede vista.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, provimento parcial",
+     "ts": "2:34:45",
+     "confianca": "alta",
+     "justificativa": "regulamento não impõe presença do titular; infração pontual"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "2:46:46",
+     "confianca": "alta",
+     "justificativa": "estudar a mudança de sistêmica para pontual e a ROL"
+    }
+   ]
+  },
+  {
+   "id": "vista-5",
+   "ts": "2:47:31",
+   "processo": "53500.026077/2013",
+   "interessado": "Claro S.A. (sucessora da Net Serviços)",
+   "assunto": "Pedido de vista 5: recurso contra multa por não carregamento de canais obrigatórios (regulamento do SeAC); voto-vista de Moisés Moreira",
+   "tema": [
+    "fiscalização e sanções",
+    "TV por assinatura (SeAC)",
+    "sucessão empresarial (ROL)",
+    "recursos administrativos"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Voto-vista de Moreira reduz a multa de cerca de R$718 mil para cerca de R$188 mil (cálculo por município e ROL da empresa incorporada). Campelo incorpora as ponderações; Euler promulga com reforma de ofício.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "voto-vista: nega provimento e reduz a multa",
+     "ts": "2:47:31",
+     "confianca": "alta",
+     "justificativa": "multa por canal não proporcional entre municípios; usar ROL da incorporada mais próxima"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, acolhe o voto-vista (ressalva sobre a ROL)",
+     "ts": "2:52:12",
+     "confianca": "alta",
+     "justificativa": "regimento não permite abstenção ou prejudicialidade; acompanha por colegialidade"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha",
+     "ts": "2:53:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha",
+     "ts": "2:53:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha",
+     "ts": "2:53:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator e o voto-vista (promulga)",
+     "ts": "2:53:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista-6",
+   "ts": "2:54:09",
+   "processo": "53500.017489/2012",
+   "interessado": "Telemar Norte Leste (Oi)",
+   "assunto": "Pedido de vista 6: recurso contra multa por fraude de portabilidade (regulamento geral de portabilidade); voto-vista de Moisés Moreira",
+   "tema": [
+    "fiscalização e sanções",
+    "portabilidade",
+    "recursos administrativos"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Moreira acompanha integralmente o relator e propõe a mesma solução para processos idênticos aprovados na reunião; Campelo estava ausente na votação e confirma ao retornar.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "2:54:10",
+     "confianca": "alta",
+     "justificativa": "mesma solução para os demais processos de portabilidade"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "2:56:32",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, mantém voto",
+     "ts": "2:57:20",
+     "confianca": "media",
+     "justificativa": "não diverge de si mesmo"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "2:56:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "2:56:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (promulga)",
+     "ts": "2:57:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista-7",
+   "ts": "2:57:36",
+   "processo": "53500.086647/2017",
+   "interessado": "Grupo Oi",
+   "assunto": "Pedido de vista 7: pedido de autorização prévia para investimentos de continuidade do STFC (cláusula 23.3 do contrato de concessão)",
+   "tema": [
+    "concessão",
+    "STFC",
+    "bens reversíveis",
+    "investimentos"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Autorização condicionada nos termos do relator, com acréscimos do voto-vista de Baigorri (bens exclusivos para universalização e delegação da anuência à superintendência de controle de obrigações) e de alínea do voto-vista de Vicente.",
+   "votos": [
+    {
+     "diretor": "Baigorri",
+     "voto": "voto-vista: acompanha o relator com ajustes",
+     "ts": "2:57:36",
+     "confianca": "alta",
+     "justificativa": "acolhe teses do voto de Vicente sobre bens exclusivos de universalização; delegar a anuência à superintendência"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, acolhe os acréscimos",
+     "ts": "2:58:20",
+     "confianca": "media",
+     "justificativa": "ponto já constava de sua fundamentação"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator com os acréscimos (reafirma voto-vista)",
+     "ts": "2:59:54",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator com os acréscimos",
+     "ts": "2:59:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "3:00:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator com os acréscimos (promulga)",
+     "ts": "3:00:20",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "10, 14, 15, 17, 18, 20, 24, 26 (e 29)",
+   "motivo": "retirada de pauta por relator (legenda não deixa claro quem, provavelmente Vicente Aquino)"
+  },
+  {
+   "item": "33, 34, 40",
+   "motivo": "retirada de pauta (provavelmente Campelo)"
+  },
+  {
+   "item": "55",
+   "motivo": "retirada de pauta (provavelmente Moisés Moreira)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda sem identificação de falante: votos de seguidores atribuídos por inferência (ordem dos destaques e referências cruzadas), confiança baixa/media; relator e votos explícitos com mais segurança.",
+  "Presidente da sessão inferido como Leonardo Euler (citado como Presidente nas vistas e em mandatos.json); seus votos com confiança media.",
+  "Números de processo e valores de multas são da legenda automática e podem estar errados; valores incertos foram omitidos ou marcados.",
+  "Data da reunião: título indica 05/03/2020; abertura cita 25 de março por erro de legenda.",
+  "Lista de destaques e itens de bloco é aproximada; itens 5, 6, 8 de vista tratados só pelo anúncio de prazos.",
+  "Ordem das falas em vista-3, vista-4, 30 e 28 não permite atribuir cada voto a diretor específico além do relator e de quem se identifica."
+ ]
+}

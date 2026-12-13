@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "video_id": "AKoizF6jOVk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "11ª Reunião Extraordinária",
+  "data": "2020-09-29",
+  "formato": "não informado",
+  "presidente_da_sessao": "Leonardo Euler (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Raphael Garcia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião extraordinária com item único: uso atual e futuro das subfaixas A e B do SMP (refarming).",
+   "Presidente Euler apresentou voto-vista com leitura integral (cerca de 1h05).",
+   "Próxima reunião ordinária marcada para 8 de outubro de 2020."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:05:30",
+   "processo": "53500.017495/2009",
+   "interessado": "Prestadoras do SMP (Telefônica Brasil, Claro, TIM, Oi, Algar, Sercomtel)",
+   "assunto": "Avaliação sobre o uso atual e futuro das subfaixas A e B pelo Serviço Móvel Pessoal (refarming 850 MHz); prorrogação das autorizações de uso de radiofrequência até 29/11/2028; preço público e compromissos de investimento; voto-vista do Presidente",
+   "tema": [
+    "telecom_outorga",
+    "espectro / radiofrequência",
+    "prorrogação de autorização de uso de radiofrequência",
+    "refarming das bandas A e B (850 MHz)",
+    "SMP",
+    "preço público (VPL)",
+    "compromissos de investimento / cobertura 4G",
+    "regulação normativa"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por maioria (vencidos parciais: Vicente Aquino e Moisés Moreira quanto ao subitem B3, método do VPL)",
+   "resumo_voto": "Relator (Análise 124) propôs deferir prorrogações em caráter primário até 29/11/2028 e preço calculado pela área técnica. Presidente Euler, em voto-vista, acompanhou só a alínea a, substituiu as alíneas b e c: consulta às prestadoras em 30 dias, termo único por grupo econômico (vencimentos 2021-2024), preço pelo VPL, valor nominal fixado no termo com renúncia a discuti-lo, compromissos de investimento de ao menos 90% do valor (4G ou superior, localidades sem SMP, rodovias federais), compartilhamento de infraestrutura, regulamento para segunda prorrogação e não conhecimento das petições posteriores. Colegiado aprovou o voto-vista; Aquino e Moreira ressalvaram o VPL (B3).",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator; acompanha o voto-vista exceto subitem B3 (VPL)",
+     "ts": "1:08:34",
+     "justificativa": "Elogia o voto-vista e concorda com termo único e premissas dos compromissos de investimento; mantém posição de que a área técnica avalie caso a caso o método de cálculo da segunda prorrogação, sem fixar VPL.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o voto-vista (inclui VPL)",
+     "ts": "1:13:09",
+     "justificativa": "Considera o VPL o método mais adequado hoje; direcionamento às áreas técnicas útil; acompanha o relator com os acréscimos do voto-vista.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o voto-vista (divergência do relator)",
+     "ts": "1:17:05",
+     "justificativa": "Já queria pautar a forma de cálculo, pois a primeira prorrogação vence em dois meses e a área técnica precisa de definição; apoia também os parâmetros dos compromissos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o voto-vista, exceto subitem B3",
+     "ts": "1:19:28",
+     "justificativa": "Não exclui concluir pelo VPL, mas entende que a ideia pode amadurecer; defende debater compartilhamento de faixas ociosas.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: diverge parcialmente do relator",
+     "ts": "0:05:30",
+     "justificativa": "Acompanha apenas a alínea a; substitui b e c; VPL como método; mínimo de 90% em compromissos de investimento; não conhecer das petições.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeado na legenda; atribuído a Leonardo Euler (Diretor-Presidente em 2020 conforme mandatos.json e fala da secretária), confiança media; o ts do voto dele marca a abertura, o voto-vista começa por volta de 0:06.",
+  "Juarez Quadros aparece na lista de falantes inferidos mas não há fala nem menção a ele; tratado como não presente.",
+  "Número do processo (53500.017495/2009) lido de legenda confusa; verificar.",
+  "Legenda automática: nomes e números podem estar errados; ts dos votos dos conselheiros são do início da fala de cada um.",
+  "Resultado: proclamação do Presidente adota o voto-vista; ressalvas do subitem B3 por Aquino e Moreira registradas, sem votação formal explícita."
+ ]
+}

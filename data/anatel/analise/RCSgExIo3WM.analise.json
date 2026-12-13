@@ -1,0 +1,281 @@
+{
+ "meta": {
+  "video_id": "RCSgExIo3WM",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "850",
+  "data": "2018-05-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Juarez Quadros (Presidente)",
+  "diretores_presentes": [
+   "Juarez Quadros",
+   "Emmanoel Campelo",
+   "Otavio Rodrigues",
+   "Aníbal Diniz"
+  ],
+  "ausentes": [
+   "Leonardo Euler"
+  ],
+  "observacoes": [
+   "Leonardo (de Moraes/Euler) em missão oficial no exterior.",
+   "Ata da 848 aprovada. Próxima reunião em 17/05/2018.",
+   "Presença de Quadros inferida: presidente da sessão, não nomeado na legenda."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1.1",
+   "ts": "0:03:31",
+   "processo": null,
+   "interessado": "Telefônica Brasil S/A",
+   "assunto": "Recurso contra decisão da SCO sobre recolhimento de ônus contratual do biênio 2013-2014; processo em vista",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "ônus contratual"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "sobrestado/adiado: prorrogação de vista por 120 dias (Emmanoel Campelo)",
+   "resumo_voto": "Pautado na 848, quando Campelo obteve vista; prorrogação por 120 dias comunicada na abertura.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede prorrogação de vista (120 dias)",
+     "ts": "0:03:31",
+     "confianca": "media",
+     "justificativa": "prorrogação de prazo de vista por 120 dias"
+    }
+   ]
+  },
+  {
+   "id": "1.2",
+   "ts": "0:04:00",
+   "processo": null,
+   "interessado": "Telefônica Brasil S/A",
+   "assunto": "Recurso contra decisão da SCO (obrigações), processo em vista; pautado na 848",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "sobrestado/adiado: prorrogação de vista por 120 dias (Emmanoel Campelo)",
+   "resumo_voto": "Mesma prorrogação de 120 dias do item 1.1.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede prorrogação de vista (120 dias)",
+     "ts": "0:04:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.8",
+   "ts": "0:04:35",
+   "processo": null,
+   "interessado": "Telemar Norte Leste S/A (Oi)",
+   "assunto": "Recurso contra sanção da Superintendência de Universalização por descumprimento de metas do PGMU e do PGMQ do STFC em regime público; processo em vista",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "universalização",
+    "STFC"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "provido/negado (sem divergência): nega provimento ao recurso",
+   "resumo_voto": "Pautado na 842 (vista a Campelo) e 844 (prorrogação). Campelo devolveu a vista acompanhando o relator; demais acompanharam.",
+   "votos": [
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "relator, nega provimento",
+     "ts": "0:04:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "0:05:30",
+     "confianca": "alta",
+     "justificativa": "para otimizar os trabalhos, acompanha o relator com as homenagens de praxe"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "0:05:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator",
+     "ts": "0:06:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.9",
+   "ts": "0:06:26",
+   "processo": null,
+   "interessado": "TIM Celular S/A",
+   "assunto": "Recurso contra decisão da Superintendência de Controle de Obrigações; processo em vista, pautado nas reuniões 834, 835, 841 e 848",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "sobrestado/adiado: prorrogação de vista por 90 dias (Emmanoel Campelo)",
+   "resumo_voto": "Campelo solicita prorrogação de vista por 90 dias, concedida.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede prorrogação de vista (90 dias)",
+     "ts": "0:07:10",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.9",
+   "ts": "0:07:37",
+   "processo": null,
+   "interessado": "Telemar Norte Leste S/A (Grupo Oi)",
+   "assunto": "Recurso contra despacho da SCO (despacho 196/2016) sobre cumprimento das obrigações do termo de compromisso do Plano Nacional de Banda Larga (PNBL); sustentação oral da Oi (Frederico Lima Isaac)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "PNBL / banda larga",
+    "termo de compromisso",
+    "PADO",
+    "sustentação oral"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado sem divergência registrada: conhece e dá provimento parcial; saneia o processo",
+   "resumo_voto": "Sanear o processo (transladar peças ao processo original e retificar o despacho de instauração para PADO por descumprimento, nova notificação para defesa); receber documentos como direito de petição e dar provimento parcial: inaplicável multa diária por fim da vigência do termo em 31/12/2016; consideradas corrigidas as irregularidades de oferta varejo e via satélite. Seguiu parecer da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, conhece e dá provimento parcial",
+     "ts": "0:11:00",
+     "confianca": "alta",
+     "justificativa": "duas irregularidades remanescentes; multa diária inaplicável com o fim do termo; PADO para apurar descumprimentos"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha o relator",
+     "ts": "0:30:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "0:30:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator integralmente",
+     "ts": "0:30:47",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.12",
+   "ts": "0:02:00",
+   "processo": null,
+   "interessado": null,
+   "assunto": "Item destacado para retirada de pauta",
+   "tema": [
+    "pauta"
+   ],
+   "relator": "não identificado",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Conselheiro destacou o item 3.12 para retirar de pauta; autor do destaque não claro na legenda.",
+   "votos": []
+  },
+  {
+   "id": "3.x-TAC",
+   "ts": "0:32:39",
+   "processo": null,
+   "interessado": "Unifae Soluções em Tecnologia da Informação Ltda",
+   "assunto": "Proposta de TAC rejeitada por inexistência de interesse público; arquivamento (anunciado para divulgação entre os itens aprovados por unanimidade; número do item incerto, legenda diz «2007»)",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada: rejeita o TAC e arquiva",
+   "resumo_voto": "Rejeitada por unanimidade, segundo o anúncio da secretaria.",
+   "votos": []
+  },
+  {
+   "id": "bloco",
+   "ts": "0:02:33",
+   "processo": null,
+   "interessado": null,
+   "assunto": "Itens aprovados em bloco sem destaque: pauta Campelo 2.1 a 2.7; pauta Diniz 3.1 a 3.8, 3.10, 3.11, 3.13 a 3.30 (3.20 sem destaque); pauta Rodrigues 4.1 a 4.11",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (aprovados por unanimidade, segundo a secretaria)",
+   "resumo_voto": "Itens de bloco aprovados sem leitura.",
+   "votos": []
+  },
+  {
+   "id": "4.12",
+   "ts": "0:33:32",
+   "processo": null,
+   "interessado": "Telemar Norte Leste S/A (Oi)",
+   "assunto": "Recurso contra decisão da Superintendência de Serviços Públicos que multou por cobrança indevida de valores alheios ao STFC (art. 82 do RSTFC, Res. 426/2005); multa original R$ 25.312,64",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "multa",
+    "STFC",
+    "ressarcimento a usuários"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (não identificado)",
+   "resumo_voto": "Campelo propunha agravar a multa para R$ 1.336.709,50. Rodrigues divergiu só na metodologia de cálculo (metodologia do GT vigente em maio de 2011, sem índice), propondo multa de R$ 479.153,22, e acolheu sugestões do relator sobre ressarcimento. Pedido de vista para eventual maioria qualificada.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, propõe agravar multa; aceita ajustes de ressarcimento",
+     "ts": "0:38:45",
+     "confianca": "media",
+     "justificativa": "mantém posição sobre metodologia; diferença pequena"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "diverge (metodologia de cálculo da multa; R$ 479 mil)",
+     "ts": "0:34:30",
+     "confianca": "alta",
+     "justificativa": "metodologia vigente em maio de 2011, sem índice"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "pede vista",
+     "ts": "0:38:34",
+     "confianca": "baixa",
+     "justificativa": "vista, inclusive para eventual formação de maioria qualificada"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3.12",
+   "observacao": "destacado para retirada de pauta"
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: atribuído a Juarez Quadros (mandatos.json, presidente 06/10/2016-04/11/2018), confiança média.",
+  "Leonardo Euler aparece como «Leonardo de Moraes» na legenda; relatorias dos itens 1.1, 1.2 e 2.9 atribuídas a ele por inferência.",
+  "Quem pediu vista no 4.12 não é identificável na legenda.",
+  "Autor do destaque do 3.12 não identificável; número do item do TAC (legenda «2007») incerto.",
+  "Números de processo não legíveis na legenda; ts de seguidores aproximados."
+ ]
+}

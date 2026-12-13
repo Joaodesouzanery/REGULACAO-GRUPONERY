@@ -1,0 +1,734 @@
+{
+ "meta": {
+  "video_id": "MWLzPXOhDJA",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximado",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "872",
+  "data": "2019-07-11",
+  "formato": "presencial (Conselho Diretor)",
+  "presidente_da_sessao": "Leonardo Euler (Presidente do Conselho Diretor)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Aníbal Diniz",
+   "Moisés Moreira",
+   "Vicente Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão de cerca de 5 horas; próxima reunião em 01/08/2019.",
+   "Extrapauta longa de Vicente Aquino sobre falta de diálogo e caso Fox/Claro.",
+   "Itens 2.17, 4.7, 4.12 e 5.1 retirados de pauta."
+  ]
+ },
+ "itens": [
+  {
+   "id": "EP-1",
+   "ts": "0:02:00",
+   "processo": "",
+   "interessado": "Anatel (missão à China: Huawei, GSMA, MIIT, CAICT, China Mobile)",
+   "assunto": "Extrapauta: relato da missão à China (21/06 a 06/07/2019) pelos conselheiros Aníbal Diniz e Moisés Moreira, com foco em 5G, espectro e universalização",
+   "tema": [
+    "institucional",
+    "5G / espectro",
+    "cooperação internacional"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Aníbal Diniz relata visitas à Huawei (Xangai e Dongguan), Mobile World Congress Xangai, fórum de espectro 5G, MIIT, CAICT e China Mobile; defende fibra óptica, parceria público-privada e política pública para áreas não atrativas. Euler agradece e ressalta a celeridade do 5G.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relata a missão",
+     "ts": "0:02:00",
+     "justificativa": "registro das atividades e resultados da missão; defende infraestrutura de fibra e esforço público-privado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "comenta, sem deliberação",
+     "ts": "0:12:00",
+     "justificativa": "experiência na China reforça a necessidade de celeridade no 5G",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "EP-2",
+   "ts": "0:12:40",
+   "processo": "",
+   "interessado": "Anatel (5G, caso Fox/Claro, Abert/Abratel)",
+   "assunto": "Extrapauta de Vicente Aquino: relatoria do edital do leilão 5G e desabafo sobre falta de diálogo na casa, caso Fox/Claro (cautelar da área técnica suspensa por liminar judicial) e nota de repúdio de associações de radiodifusão",
+   "tema": [
+    "institucional",
+    "5G / leilão de espectro",
+    "fiscalização e sanções (medida cautelar)",
+    "TV por assinatura"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Vicente comunica que relata o edital do leilão 5G e pede contribuições dos gabinetes; diz saber pela imprensa de decisões de alta repercussão política, afirma que a cautelar do caso Fox/Claro esvaziou a competência do colegiado e pede mais diálogo ao presidente e ao vice. Euler defende a área técnica e esclarece neutralidade tecnológica; Campelo rebate: liminar não esvazia o Conselho, nota de repúdio é ato político, e explica a falha de comunicação na escolha da vice-presidência.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "expõe preocupação (extrapauta)",
+     "ts": "0:15:10",
+     "justificativa": "falta de diálogo, notícias pela imprensa, esvaziamento da competência do colegiado no caso Fox/Claro",
+     "tom": "tristeza e desabafo, registrado como autodeclarado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "responde, sem deliberação",
+     "ts": "0:49:00",
+     "justificativa": "admira e apoia a área técnica; não entende que a competência do Conselho foi esvaziada; 5G sob neutralidade tecnológica",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "responde, sem deliberação",
+     "ts": "0:53:30",
+     "justificativa": "liminar não esvazia o Conselho nem suspende a tramitação; nota de repúdio é ato político; reserva-se para julgar a cautelar; pede que o tema seja tratado fora da reunião",
+     "tom": "reativo, registrado como inferência",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "EP-3",
+   "ts": "1:03:11",
+   "processo": "",
+   "interessado": "Ouvidoria da Anatel",
+   "assunto": "Extrapauta do Ouvidor: pesquisa trimestral de satisfação dos usuários dos serviços da Anatel (nota 4,39 em escala 1 a 6)",
+   "tema": [
+    "institucional",
+    "ouvidoria"
+   ],
+   "relator": "Ouvidor (não é diretor)",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Ouvidor apresenta pesquisa de satisfação (Lei 13.460) e planeja periodicidade mensal; destaca esforço da gerência de certificação e numeração.",
+   "votos": []
+  },
+  {
+   "id": "ATA-871",
+   "ts": "1:06:06",
+   "processo": "",
+   "interessado": "Anatel",
+   "assunto": "Aprovação da ata da 871ª reunião (13/06/2019) com acréscimo, proposto por Aníbal Diniz, do registro de autoridades presentes na aprovação do plano estrutural de redes de telecomunicações",
+   "tema": [
+    "institucional",
+    "ata"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aníbal pede registrar na ata as autoridades que prestigiaram a 871ª; Euler concorda e inclui servidores e imprensa.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "propõe acréscimo à ata",
+     "ts": "1:06:30",
+     "justificativa": "registro das autoridades presentes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "de acordo, aprova a ata com os acréscimos",
+     "ts": "1:09:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "BLOCO",
+   "ts": "1:12:04",
+   "processo": "",
+   "interessado": "Itens das pautas de Aníbal Diniz (2.x), Vicente Aquino (3.x), Moisés Moreira (4.x) e Emmanoel Campelo (5.x)",
+   "assunto": "Itens aprovados em bloco sem leitura, anunciados pela secretária (2.1, 2.2, 2.4, 2.8, 2.10, 2.15, 2.18 a 2.23; 3.1 a 3.8; 4.1 a 4.6, 4.8 a 4.11, 4.13; 5.2, 5.3, 5.5 a 5.10, 5.12 a 5.27)",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Lista da secretária muito truncada pela legenda; faixas aproximadas.",
+   "votos": []
+  },
+  {
+   "id": "2.9",
+   "ts": "1:13:30",
+   "processo": "53504.005949/2011",
+   "interessado": "BTS do Brasil Serviços de Tecnologia Ltda (SCM)",
+   "assunto": "Recurso contra despacho da Superintendência de Administração e Finanças sobre contribuição ao Fust (2007 a 2009); sustentação oral de Rafael de Paula Gomes",
+   "tema": [
+    "recursos administrativos",
+    "Fust / contribuição",
+    "telecom serviços SCM",
+    "fiscalização e sanções"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado sem divergência registrada (conhece e dá provimento parcial)",
+   "resumo_voto": "Aníbal propõe manter lançamentos de 2007 e 2008 e reduzir o de 2009 (retirando receitas de exportação de serviços) e ajustar a multa de ofício (75 por cento). Advogado alega nulidade superável e que receitas de suporte técnico e manutenção de software não são telecomunicação (ISS).",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, conhece e dá provimento parcial",
+     "ts": "1:21:00",
+     "justificativa": "conforme diligência da área técnica, só as receitas de exportação saem da base de 2009",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "1:28:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1.1",
+   "ts": "1:29:40",
+   "processo": "53504.000704/2008",
+   "interessado": "Companhia de Telecomunicações do Brasil Central (CTBC)",
+   "assunto": "Recurso contra sanção por descumprimento do regulamento do STFC, de áreas locais e de cartão indutivo (créditos de 20 reais em postos de venda); voto-vista do Presidente; numeração do item inferida",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa)",
+    "telecom STFC",
+    "direitos dos usuários"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Euler (voto-vista) diverge parcialmente: prescrição só em 14/07/2020 (parecer PFE 355/2019) e revisão de ofício do valor da multa por desproporcionalidade frente à metodologia sistêmica. Aníbal acolhe os acréscimos. Vicente pede vista para amadurecer as duas metodologias.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, acolhe os acréscimos do voto-vista",
+     "ts": "1:35:00",
+     "justificativa": "argumentos do presidente são convincentes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: diverge parcialmente (revisão da multa)",
+     "ts": "1:30:30",
+     "justificativa": "multa sem proporcionalidade; metodologia sistêmica geraria valor absurdo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "1:36:30",
+     "justificativa": "quer avaliar as duas metodologias de cálculo",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.2",
+   "ts": "1:38:07",
+   "processo": "53500.007593/2011",
+   "interessado": "Oi",
+   "assunto": "Recurso contra sanção por descumprimento de contrato de concessão e regulamento do STFC (direitos dos usuários, cobrança indevida, listas telefônicas); voto-vista do Presidente sobre atenuante de confissão",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa)",
+    "telecom STFC",
+    "direitos dos usuários"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado sem divergência registrada (nega provimento; multa fixada nos termos do voto-vista do Presidente)",
+   "resumo_voto": "Análise do relator majorava a multa; Euler acompanha exceto quanto à atenuante de confissão (parecer PFE 477/2019), o que eleva o valor final. Aníbal acolhe. Um conselheiro (não identificado na legenda) acompanha o Presidente.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, acolhe o voto-vista",
+     "ts": "1:41:30",
+     "justificativa": "retirada da atenuante de confissão",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: acompanha com ressalva (exclui atenuante de confissão)",
+     "ts": "1:40:00",
+     "justificativa": "a confissão não se caracteriza, conforme parecer da procuradoria",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.3",
+   "ts": "1:43:31",
+   "processo": "53500.000077/2014",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso contra sanção por descumprimento do PGMQ-TV por assinatura; qual receita operacional líquida (ROL) usar após incorporação (sucedida x sucessora)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa)",
+    "TV por assinatura",
+    "ROL / incorporação"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado por maioria (vencidos: Emmanoel Campelo e Leonardo Euler; recurso negado nos termos do voto divergente de Aníbal Diniz)",
+   "resumo_voto": "Campelo propõe ROL da sucessora ponderada por acessos de SP; Euler acompanha o relator. Aníbal diverge: a ROL aplicável é a da empresa infratora (sucedida), por personalização da pena, proporcionalidade, Lei 13.874 (MP 881) e LINDB art. 20. Vicente e outro conselheiro o acompanham.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, mantém a ROL da sucessora",
+     "ts": "2:03:40",
+     "justificativa": "ROL no momento do sancionamento; sucedida deixa de existir",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "1:51:00",
+     "justificativa": "ponderação por acessos corrige a desproporção; parecer da PFE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "diverge (ROL da infratora/sucedida)",
+     "ts": "1:55:00",
+     "justificativa": "infração é personalíssima; desincentiva incorporações; proporcionalidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha a divergência de Aníbal",
+     "ts": "2:05:30",
+     "justificativa": "infração é ato personalíssimo; sucessora responde só pelo pagamento",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha a divergência de Aníbal",
+     "ts": "2:07:30",
+     "justificativa": "legenda não nomeia o falante",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "2:08:24",
+   "processo": "53500.026196/2010",
+   "interessado": "Telemar Norte Leste S.A. (Oi)",
+   "assunto": "Recurso contra sanção por descumprimento do regulamento de numeração do STFC",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa)",
+    "telecom STFC",
+    "numeração"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Aníbal propõe conhecer, negar provimento e rever de ofício a multa de 750.745,72 para 671.152,97 com atenuante de confissão.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, nega provimento e reduz a multa",
+     "ts": "2:08:55",
+     "justificativa": "atenuante de confissão (Rasa art. 20, IV)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "2:11:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.16",
+   "ts": "2:11:36",
+   "processo": "53500.012660/2014",
+   "interessado": "Rede Metropolitana de Rádio e Televisão Ltda",
+   "assunto": "Pedido de reconsideração do acórdão 219/2019 sobre inclusão no rol de geradoras/retransmissoras de must-carry do SeAC (art. 52, par. 2, regulamento do SeAC)",
+   "tema": [
+    "recursos administrativos",
+    "TV por assinatura / must-carry",
+    "radiodifusão"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "proclamação não localizada",
+   "resumo_voto": "Relator não conhece o pedido de reconsideração, mas o recebe como direito de petição e dá parcial provimento: a SPR deve analisar todos os documentos até abril de 2018 e contratos pós setembro de 2016 e rever o rol se atendido o alcance de um terço da população.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, conhece como direito de petição e dá provimento parcial",
+     "ts": "2:22:43",
+     "justificativa": "o prazo devolvido não teve efeito prático se contratos posteriores a set/2016 foram recusados",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.9",
+   "ts": "2:26:15",
+   "processo": "53500.006084/2016",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso contra sanção por descumprimento do Decreto do SAC e do regulamento de direitos do consumidor; voto-vista de Vicente Aquino",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa)",
+    "direitos dos usuários",
+    "SAC"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Vicente propõe converter em diligência por 60 dias: SCO deve explicar as atenuantes dadas em cada infração e analisar as alegações da recorrente; depois PFE em 30 dias.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: converte em diligência",
+     "ts": "2:26:50",
+     "justificativa": "área técnica ainda não analisou alegações nem justificou atenuantes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "de acordo com a conversão em diligência",
+     "ts": "2:32:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.10",
+   "ts": "2:33:00",
+   "processo": "53542.000161/2008",
+   "interessado": "Vivo S.A. (Telefônica Brasil)",
+   "assunto": "Recurso contra sanção por obstrução de fiscalização; adesão ao Refis",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "Refis"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada (anula despachos 8.017/2015 e 135/2017; extingue o processo sancionatório)",
+   "resumo_voto": "Vicente (voto-vista) acompanha o voto-vista de Aníbal: o Refis é transação, a liquidação do crédito extingue o processo. Campelo, relator, acompanha e outro conselheiro também.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha a tese de Aníbal Diniz (Refis extingue o processo)",
+     "ts": "2:33:50",
+     "justificativa": "Refis tem natureza transacional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, acompanha o voto-vista",
+     "ts": "2:37:20",
+     "justificativa": "desistência do recurso aproveita só ao fiscalizador, observa",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.11",
+   "ts": "2:39:23",
+   "processo": "53500.018123/2006",
+   "interessado": "Brasil Telecom (Oi)",
+   "assunto": "Pedido de reconsideração contra sanção por descumprimento de interconexão e do STFC; vistas de Campelo e Vicente; voto-vista de Vicente",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa)",
+    "interconexão",
+    "telecom STFC"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Vicente nota usuários atingidos acima da base de assinantes e pede diligência de 60 dias à SCO para validar a Portaria 791/2014.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: converte em diligência",
+     "ts": "2:40:30",
+     "justificativa": "possível erro material (417.177 atingidos contra base menor)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator, concorda com a diligência",
+     "ts": "2:47:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.4",
+   "ts": "2:47:36",
+   "processo": "53500.007367/2013",
+   "interessado": "Oi S.A. (Brasil Telecom)",
+   "assunto": "Recurso contra sanção por descumprimento do contrato de concessão (manutenção de redes externas no DF)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa)",
+    "telecom STFC"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Aníbal Diniz, inferido)",
+   "resumo_voto": "Campelo propõe provimento parcial com atenuante de 50 por cento e reforma de ofício da multa de 33 mil para 161.969,13.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, provimento parcial",
+     "ts": "2:49:10",
+     "justificativa": "atenuante do art. 20, II, do Rasa; 33 para 35 infrações",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "pede vista (inferido)",
+     "ts": "3:07:20",
+     "justificativa": "legenda não nomeia o falante; destaque de 5.4 era de Aníbal",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5.11",
+   "ts": "3:09:00",
+   "processo": "53500.011910/2015",
+   "interessado": "Especial Net Telecom Ltda",
+   "assunto": "Recurso contra caducidade do SCM por transferência irregular de outorga",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (caducidade)",
+    "telecom SCM"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Moisés Moreira, inferido)",
+   "resumo_voto": "Campelo propõe converter a caducidade em multa de 3.692,92 e dar 60 dias para adequar os contratos com parceiras, sob pena de caducidade.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, provimento parcial",
+     "ts": "3:09:30",
+     "justificativa": "caducidade desproporcional; precedentes do Conselho",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede vista (inferido)",
+     "ts": "3:11:00",
+     "justificativa": "legenda não nomeia o falante",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5.28",
+   "ts": "3:23:35",
+   "processo": "53500.001880/2014",
+   "interessado": "Claro S.A.",
+   "assunto": "Recurso contra sanção por descumprimento do STFC e da portabilidade",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa)",
+    "portabilidade"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada (nega provimento)",
+   "resumo_voto": "Quem detinha a vista concorda com o relator; Euler acompanha.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, nega provimento",
+     "ts": "3:23:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "3:25:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.29",
+   "ts": "3:26:06",
+   "processo": "53500.004900/2013",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso contra sanção por alterar endereço sem anuência para locação de bens de terceiro",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "convertido em diligência (prorrogação de diligência por 60 dias para parecer da PFE)",
+   "resumo_voto": "Prorrogação concedida.",
+   "votos": []
+  },
+  {
+   "id": "5.30",
+   "ts": "3:27:01",
+   "processo": "53500.027113/2013",
+   "interessado": "Comercial Cabo TV São Paulo S.A. (Telefônica)",
+   "assunto": "Recurso contra sanção por descumprimento do PGMQ-TV; voto-vista de Campelo sobre ROL e confissão",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa)",
+    "TV por assinatura",
+    "ROL / incorporação"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado por maioria (vencido: Emmanoel Campelo)",
+   "resumo_voto": "Campelo propõe ROL de 2016 da sucessora e multa de 216.012,56, e conhece petições extemporâneas (Súmula 21). Aníbal mantém a ROL da incorporada. Vicente segue o decidido no item 1.3.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: diverge (ROL da sucessora)",
+     "ts": "3:27:30",
+     "justificativa": "ROL ao tempo do sancionamento; confissão não configurada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, mantém",
+     "ts": "3:37:15",
+     "justificativa": "mesma tese do item 1.3",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "3:39:30",
+     "justificativa": "coerência com a jurisprudência firmada no item 1.3",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator com acréscimos de Campelo (petições extemporâneas)",
+     "ts": "3:40:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.31 a 5.36 (menos 5.34)",
+   "ts": "3:41:28",
+   "processo": "53500.009400/2011 e outros quatro (5.32, 5.33, 5.35, 5.36)",
+   "interessado": "Grupo Sky (MMDS)",
+   "assunto": "Cinco processos de prorrogação de direito de uso de radiofrequência do MMDS: preço público (VPL) x compromissos de abrangência",
+   "tema": [
+    "outorga e radiofrequência",
+    "preço público",
+    "TV por assinatura / MMDS",
+    "prorrogação de RF"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado por maioria (vencido: Aníbal Diniz)",
+   "resumo_voto": "Aníbal propõe trocar parte do VPL por compromissos de abrangência. Vicente diverge: pagar o preço público (faltam dados por município). Campelo acompanha Vicente.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, mantém a troca por compromissos",
+     "ts": "3:44:10",
+     "justificativa": "política pública pesa mais que arrecadação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: diverge, mantém o preço público",
+     "ts": "3:46:00",
+     "justificativa": "faltam informações por município",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: acompanha Vicente",
+     "ts": "3:42:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator com as divergências de Vicente",
+     "ts": "3:47:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.34",
+   "ts": "3:48:35",
+   "processo": "53500.046529/2018",
+   "interessado": "Anatel (Regimento Interno, Res. 612/2013)",
+   "assunto": "Revisão pontual do Regimento Interno: consulta pública de 15 dias; art. 131-A (outra atividade profissional de servidores), art. 158 (competência da SCO nos Pados de fiscalização técnica) e outros ajustes",
+   "tema": [
+    "regulação normativa",
+    "regimento interno",
+    "consulta pública",
+    "institucional"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por maioria (consulta pública de 15 dias com o art. 158 de Campelo; sem o art. 131-A)",
+   "resumo_voto": "Campelo defende incluir o art. 131-A; Vicente mantém a exclusão por falta de previsão legal e acolhe o art. 158. Aníbal e Moisés seguem Vicente. Euler resume as posições.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, mantém a exclusão do art. 131-A; aceita o art. 158",
+     "ts": "4:26:31",
+     "justificativa": "só lei pode excepcionar a vedação do art. 36-A da Lei 10.871",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: diverge (incluir 131-A) e propõe art. 158",
+     "ts": "3:48:35",
+     "justificativa": "interpretação literal e sistemática da lei; boa fé; CNMP",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "4:55:00",
+     "justificativa": "ressalva sobre emenda após voto do relator",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "4:57:09",
+     "justificativa": "voto pragmático",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "posição idêntica à de Campelo (inferido)",
+     "ts": "5:00:50",
+     "justificativa": "síntese final do presidente",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.17",
+   "quem": "Aníbal Diniz",
+   "obs": "retirada de pauta pedida na etapa de destaques"
+  },
+  {
+   "id": "4.7 e 4.12",
+   "quem": "Moisés Moreira",
+   "obs": "retirada de pauta"
+  },
+  {
+   "id": "5.1",
+   "quem": "Emmanoel Campelo",
+   "obs": "retirada de pauta"
+  }
+ ],
+ "limites_da_analise": [
+  "Presidente: Leonardo Euler (mandato de presidente 05/11/2018 a 04/11/2021 em mandatos.json); voto atribuído por inferência, confiança média.",
+  "O cabeçalho do .md lista falantes (Juarez Quadros, Otavio Rodrigues, Edson Holanda, Vinícius Caram) que são ruído de inferência; só cinco conselheiros atuam na reunião.",
+  "Numeração dos itens 1.1, 1.2 e 1.3 inferida (a legenda perdeu o número); 5.31 a 5.36 agrupados; lista de blocos truncada.",
+  "Vários votos de seguidores (2.9, 1.2, 1.3, 5.28, 5.4, 5.11, 5.34) com falante não nomeado; só foram registrados quando inferíveis.",
+  "Item 2.16: a proclamação não aparece na legenda.",
+  "Valores e números de processos podem estar errados (legenda automática)."
+ ]
+}

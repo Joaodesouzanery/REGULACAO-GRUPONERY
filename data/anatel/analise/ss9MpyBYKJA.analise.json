@@ -1,0 +1,480 @@
+{
+ "meta": {
+  "video_id": "ss9MpyBYKJA",
+  "fonte": "legenda automática do YouTube; texto sem marcadores de falante; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "881",
+  "data": "2020-02-06",
+  "formato": "presencial (1ª parte da sessão)",
+  "presidente_da_sessao": "Leonardo Euler (Presidente)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Baigorri"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "1ª parte da 881ª Reunião (ordinária); suspensa por volta de 2:22:00 de vídeo para almoço, retomada às 14h.",
+   "Primeira reunião de Baigorri como conselheiro substituto, na vaga de Aníbal Diniz.",
+   "Vistas de Telemar e Telefônica: o relator original Aníbal Diniz não participa; Baigorri não vota nesses itens.",
+   "A legenda cita a reunião como 88 um; título do vídeo confirma 881."
+  ]
+ },
+ "itens": [
+  {
+   "id": "ata-880-ext7",
+   "ts": "0:13:54",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Aprovação das atas da 880ª Reunião (12/12/2019) e da 7ª Reunião Extraordinária (22/01/2020); saudações de boas-vindas ao conselheiro substituto Baigorri",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Presidente propõe e declara aprovadas as atas; abertura marcada por homenagens ao conselheiro Baigorri, que assume como substituto na vaga de Aníbal Diniz.",
+   "votos": []
+  },
+  {
+   "id": "destaques",
+   "ts": "0:14:12",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Destaques da pauta: prorrogação de prazo (item 3), retiradas de pauta (itens 14, 15, 16, 19, 20, 24 e 29), vista de 120 dias (item 9), conversão em diligência por 60 dias (itens 10 a 13), sustentação oral (item 60) e inversão de pauta",
+   "tema": [
+    "institucional",
+    "regulação normativa"
+   ],
+   "relator": "",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Conselheiros anunciam destaques por pauta; Vicente Aquino destaca item 2 para apresentação, item 3 para prorrogação de 120 dias, retirada dos itens 14, 15, 16, 19, 20 e 24 e vota os pedidos de vista 4 a 8; Moisés Moreira destaca item 9 (vista 120 dias), 10 a 13 (diligência 60 dias) e 65 (regulamento de radiodifusão); retirada do item 29 por conselheiro da pauta final (atribuição incerta). Inversão do item 60 aprovada por todos para permitir sustentação oral.",
+   "votos": []
+  },
+  {
+   "id": "bloco-unanimidade",
+   "ts": "0:16:30",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens aprovados por unanimidade em bloco, sem leitura: pauta do presidente (pedido de vista 1), pauta de Vicente Aquino (item 1, 4 a 13, 17, 18, 21 a 23 e 25), de Emmanoel Campelo (26 a 28 e 30 a 47), de Moisés Moreira (48 a 59, 61 a 64 e pedido de vista 9) e de Baigorri (item 66)",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Lista lida pela secretária; a legenda não detalha os processos. Nota: os itens 4 a 8 foram depois destacados por Vicente Aquino e Moisés Moreira (destaques) e deliberados individualmente.",
+   "votos": []
+  },
+  {
+   "id": "60",
+   "ts": "0:18:26",
+   "processo": "53500.023760/2019",
+   "interessado": "Algar Telecom S.A.",
+   "assunto": "Recurso administrativo contra o Despacho Decisório 125/2019 (SCO) que aplicou multa por descumprimento de indicadores de qualidade do STFC (Regulamento de Gestão da Qualidade), período junho/2013 a dezembro/2017; sustentação oral da Algar",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração)",
+    "recursos administrativos",
+    "qualidade STFC",
+    "pequeno porte (PPP)",
+    "STFC"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "provido/negado (sem divergência registrada): provimento parcial; atenuante de confissão e conversão de multa leve em advertência",
+   "resumo_voto": "Relator conhece e dá parcial provimento: rejeita retroatividade do novo conceito de prestadora de pequeno porte (Res. 704/2018) e afasta a tese da dosimetria (N de 7 meses), mas reconhece a atenuante de confissão (10 por cento) e converte em advertência a multa das infrações leves sem reincidência; multa reduzida (valores da legenda incertos). Sustentação oral da advogada da Algar pediu provimento integral (PPP e N pós = 12).",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, conhece e dá parcial provimento",
+     "ts": "0:30:13",
+     "justificativa": "rejeita aplicação retroativa do conceito de PPP, mantém metodologia da Res. 784; aplica atenuante de confissão e converte infrações leves em advertência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:39:53",
+     "justificativa": "mudança de regulamento tem efeito ex nunc; sem vício de origem reconhecido; precedente da Oi inespecífico; sugere rediscutir o enquadramento da Algar como prestadora de médio porte",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "0:46:30",
+     "justificativa": "confissão e atenuante de incidência quase obrigatória; conversão das leves em advertência; concorda em rediscutir o enquadramento da Algar (atribuição da fala incerta)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:47:46",
+     "justificativa": "acompanha integralmente o relator e discorda do ponto de vista de Campelo sobre retroatividade (atribuição incerta)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator; discussão de PPP vai ao PGMC",
+     "ts": "0:49:10",
+     "justificativa": "discussão sobre PPP será feita na revisão do PGMC; declara parcial provimento nos termos da análise do relator",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV-Presidente-1",
+   "ts": "0:49:43",
+   "processo": "53504.033428/2013 (legenda: 53504 0334 2013)",
+   "interessado": "Rádio Metropolitana Paulista Ltda.",
+   "assunto": "Recurso contra decisão da Superintendência de Fiscalização que manteve sanção por uso não autorizado de radiofrequência em FM (repetidor em São Paulo); voto-vista do presidente; reenquadramento da estação como classe A3 e agravamento da multa de ofício",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração)",
+    "recursos administrativos",
+    "radiodifusão FM",
+    "uso não autorizado de radiofrequência"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "provido/negado (sem divergência): nega provimento ao recurso e reforma de ofício o valor da multa",
+   "resumo_voto": "Relator Vicente Aquino reenquadrou a estação (potência nominal de 10 kW, classe A3) e majorou a multa de ofício após oitiva do recorrente e da PFE; voto-vista do presidente Euler acompanha integralmente; demais acompanham, com repúdio de Moisés Moreira à conduta de radiodifusores que levam o sinal a outra cidade.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, nega provimento e reforma de ofício a multa",
+     "ts": "0:49:43",
+     "justificativa": "relatório e proposta citados pelo voto-vista; comprovadas materialidade e autoria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: acompanha integralmente o relator",
+     "ts": "0:52:00",
+     "justificativa": "após exame técnico, materialidade e autoria comprovadas, reenquadramento da estação em classe A3 adequado; não era área de sombra",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha",
+     "ts": "0:53:29",
+     "justificativa": "repudia com veemência a prática, equivale a pirataria e interferência; lamenta não poder aplicar multa maior nem cassar a outorga",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha",
+     "ts": "0:54:20",
+     "justificativa": "declara estar de acordo (atribuição da fala incerta)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha",
+     "ts": "0:54:30",
+     "justificativa": "associa-se ao registro de Moisés; conduta ilegal que demanda fiscalização; órgão competente para outorga é o MCTIC",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV-Presidente-2",
+   "ts": "0:56:14",
+   "processo": "53560.001096/2010 (legenda: 53 560 00 10 96 2010)",
+   "interessado": "Telemar Norte Leste S.A. (Oi)",
+   "assunto": "Recurso contra Despacho Decisório 238/2017 que aplicou sanção por infrações ao Decreto 6.523/2008 (SAC); relator Aníbal Diniz; vista do presidente",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração)",
+    "recursos administrativos",
+    "SAC / atendimento ao consumidor"
+   ],
+   "relator": "Aníbal Diniz (relator original, não integra mais o colegiado)",
+   "resultado": "provido/negado (sem divergência): nega provimento ao recurso e reforma de ofício o valor da multa",
+   "resumo_voto": "Presidente Euler, em voto-vista, acompanha integralmente a proposta do relator; Moisés Moreira e outro conselheiro acompanham, alguns com acréscimos do presidente; Baigorri, sucessor do relator, não vota.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: acompanha integralmente o relator",
+     "ts": "0:56:20",
+     "justificativa": "proposição do relator correta após exame detido dos autos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "não vota (sucede o relator Aníbal Diniz)",
+     "ts": "0:57:03",
+     "justificativa": "legenda: não vota evidentemente com seu relator",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator, com os acréscimos do presidente",
+     "ts": "0:57:22",
+     "justificativa": "adianta a posição",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator, com os acréscimos",
+     "ts": "0:57:26",
+     "justificativa": "atribuição incerta da fala",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:57:30",
+     "justificativa": "atribuição incerta; pauta de Vicente era a seguinte",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:57:58",
+   "processo": "53500.014706/2016",
+   "interessado": "Anatel (Projeto Estratégico de Reavaliação do Modelo de Outorga e Licenciamento de Estações)",
+   "assunto": "Aprovação do Regulamento Geral de Outorgas (RGO) e do Regulamento Geral de Licenciamento (RGL), pós consulta pública de 325 contribuições; envio de minutas de projeto de lei ao MCTIC",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, agenda regulatória, AIR)",
+    "outorga",
+    "licenciamento de estações",
+    "simplificação regulatória",
+    "compartilhamento de infraestrutura",
+    "taxa de fiscalização (TFF)",
+    "espectro"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Relator lê longo voto: autorização em polígonos, dispensa de licenciamento do rádio do cidadão, vigência em 180 dias (exceções imediatas e 360 dias), anuência prévia em transferência de controle de outorgas obtidas por licitação, exclusão de parágrafos sobre sanções (fiscalização regulatória), licenciamento único para estações compartilhadas, licenças por prazo indeterminado, regularidade fiscal uniformizada, exclusão de projeto técnico e da estação típica; determina à SGI acompanhamento dos sistemas e à ARI acompanhar os PLs.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova RGO e RGL",
+     "ts": "0:57:58",
+     "justificativa": "desburocratização, simplificação e benchmark; atende interesse público; transição segura de sistemas com aviso de 45 dias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "1:44:39",
+     "justificativa": "antecipa voto; acompanha",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "1:44:50",
+     "justificativa": "acompanha (atribuição pela fala de Moisés: acompanha Emmanoel e presidente)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "1:45:00",
+     "justificativa": "presumido pela fala de Moisés; aprovação sem divergência",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator; aprova RGO e RGL",
+     "ts": "1:48:53",
+     "justificativa": "continuidade da simplificação regulatória de 2019 (cerca de 200 resoluções revogadas); menos custos de transação; pede esforço da SGI nos sistemas; chama de licenciamento 4.0",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:49:13",
+   "processo": "53500.056388/2017",
+   "interessado": "Anatel",
+   "assunto": "Proposta de regulamento de continuidade da prestação do STFC; pedido de prorrogação do prazo de relatoria",
+   "tema": [
+    "regulação normativa (resolução, consulta pública, agenda regulatória, AIR)",
+    "STFC",
+    "continuidade do serviço"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada: prorrogação de 60 dias do prazo de relatoria (art. 127 do RI)",
+   "resumo_voto": "Relator pediu nova prorrogação de 120 dias (o pedido anterior não foi acolhido por falta de quórum na 880ª); acordado em 60 dias, com possibilidade de trazer na próxima reunião.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, pede prorrogação (120 dias, ajustada para 60)",
+     "ts": "1:50:54",
+     "justificativa": "insiste no pedido da sessão anterior; aceita reduzir para 60 dias, podendo trazer antes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "concorda com 60 dias",
+     "ts": "1:52:00",
+     "justificativa": "atribuição incerta",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "concorda com 60 dias; reconhece a premência do regulamento",
+     "ts": "1:52:43",
+     "justificativa": "não obsta a prorrogação, mas gostaria que fosse deliberado já na próxima reunião",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "concede a prorrogação por 60 dias",
+     "ts": "1:53:06",
+     "justificativa": "proclama concessão nos termos do art. 127 do RI",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:53:45",
+   "processo": "53500.004900/2013",
+   "interessado": "Telefônica Brasil S.A.",
+   "assunto": "Recurso contra despacho da SCO que aplicou multa de R$ 15 mil por descumprimento da LGT, do Regulamento de Controle de Bens Reversíveis e do contrato de concessão (mudança de atividades administrativas para o edifício Eco Berrini sem anuência); pedido de vista",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração)",
+    "recursos administrativos",
+    "bens reversíveis",
+    "STFC",
+    "contrato de concessão"
+   ],
+   "relator": "Aníbal Diniz (relator original, propunha anular); voto condutor: Emmanoel Campelo",
+   "resultado": "provido/negado (sem divergência registrada): nega provimento ao recurso, reforma de ofício a multa de R$ 15 mil para R$ 150 mil e determina apresentação do contrato de locação em 30 dias",
+   "resumo_voto": "Relator original (Aníbal Diniz) propunha anular por vício de ampla defesa; Campelo divergiu (nega provimento e corrige o valor do contrato de locação no cálculo); vista de Vicente Aquino acompanha Campelo e acrescenta notificação da Telefônica para apresentar o contrato ou aditivo com cláusulas obrigatórias; demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha Emmanoel Campelo, com acréscimos",
+     "ts": "1:53:45",
+     "justificativa": "infração ao art. 12 par. 1 do RCBR; a revogação do despacho 2262/2012 não retroage; majoração da multa legítima com contraditório e parecer da PFE; contrato de locação sem cláusulas obrigatórias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "mantém voto divergente anterior: nega provimento, majora multa; aceita acréscimos",
+     "ts": "2:02:42",
+     "justificativa": "área técnica usou valor errado do contrato de locação (cerca de R$ 5,3 milhões por mês)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha Campelo, com os acréscimos",
+     "ts": "2:03:14",
+     "justificativa": "atribuição da fala pela sequência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha Campelo, com os acréscimos de Vicente; conhece e nega provimento",
+     "ts": "2:03:24",
+     "justificativa": "proclama nos termos do voto de Campelo com acréscimos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "não vota (sucede o relator original Aníbal Diniz)",
+     "ts": "2:02:50",
+     "justificativa": "legenda: não vota nesse processo; atribuição incerta",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "2:03:46",
+   "processo": "53155.690023/2005 (legenda: 53155 69002 31/2005)",
+   "interessado": "Telemar Norte Leste S.A. (Oi)",
+   "assunto": "Pedido de reconsideração contra decisão do Conselho Diretor que manteve multa de cerca de R$ 52,5 milhões por descumprimento do Regulamento do STFC (art. 75: restabelecimento do serviço em 24 horas após pagamento); voto-vista do conselheiro Vicente Aquino",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração)",
+    "recursos administrativos",
+    "dosimetria da multa",
+    "STFC",
+    "proporcionalidade"
+   ],
+   "relator": "Aníbal Diniz (relator original, não integra mais o colegiado)",
+   "resultado": "provido/negado (sem divergência registrada): nega provimento ao pedido de reconsideração e reforma de ofício a multa total (valores aproximados: de cerca de R$ 52,5 milhões para cerca de R$ 5,8 milhões)",
+   "resumo_voto": "Vicente Aquino, em voto-vista, acompanha o relator (limitar a multa do art. 75 ao valor da metodologia de infração sistêmica; agravantes de antecedentes e reincidência de 5 e 35 por cento) e acrescenta o agravamento de 10 por cento do art. 15 inciso II do RASA, por atingir 20 por cento dos usuários do Pará, fixando a multa do art. 75 em cerca de R$ 2,41 milhões.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha o relator com acréscimos (a, b e c)",
+     "ts": "2:03:46",
+     "justificativa": "proporcionalidade e razoabilidade; metodologia da época é válida; agravante do art. 15, II do RASA; segurança jurídica (art. 24 da LINDB)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o voto-vista",
+     "ts": "2:20:17",
+     "justificativa": "antecipa voto; acompanha a divergência de Vicente (atribuição incerta entre Campelo e Moisés)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o voto-vista",
+     "ts": "2:20:28",
+     "justificativa": "acompanha também",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "não manifesta (sucede o relator Aníbal Diniz)",
+     "ts": "2:20:35",
+     "justificativa": "legenda: relator era conselheiro a quem Baigorri sucede",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator com os acréscimos do voto-vista",
+     "ts": "2:20:47",
+     "justificativa": "proclama nos termos do relator com acréscimos a, b e c do voto-vista",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "2:21:08",
+   "processo": "53500.008667/2017",
+   "interessado": "Grupo Oi",
+   "assunto": "Pedido de autorização prévia para realização de investimentos possivelmente não amortizáveis na vigência do contrato de concessão; pedido de vista de Vicente Aquino; relator Emmanoel Campelo",
+   "tema": [
+    "concessão STFC",
+    "bens reversíveis",
+    "investimentos",
+    "Oi"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "sobrestado/adiado: sessão suspensa para almoço antes da leitura (continua após 14h na 2ª parte)",
+   "resumo_voto": "Item apenas anunciado; Vicente Aquino pede suspensão da sessão pois o voto-vista tem seis páginas; retomada às 14h.",
+   "votos": []
+  }
+ ],
+ "retirados": [
+  {
+   "item": "Itens 14, 15, 16, 19, 20 e 24 (retirada de pauta pedida por Vicente Aquino) e item 29 (retirada, atribuição incerta)",
+   "relator": "",
+   "motivo": "pedido de retirada por relator; processos não identificados na legenda",
+   "ts": "0:15:00"
+  },
+  {
+   "item": "Item 9 (vista de 120 dias) e itens 10 a 13 (conversão em diligência por 60 dias), pauta de Moisés Moreira",
+   "relator": "Moisés Moreira",
+   "motivo": "pedido de vista e de diligência",
+   "ts": "0:16:05"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática, sem marcadores de falante: o falante de cada voto foi inferido pelo contexto e pela ordem de fala; confiança media ou baixa onde indicado.",
+  "Presidente da sessão: Leonardo Euler (Presidente do Conselho Diretor de 05/11/2018 a 04/11/2021, mandatos.json); voto dele atribuído por proclamação, confiança media/alta.",
+  "Numeração dos itens da legenda confusa (ids PV-Presidente-1 e 2 usados para os pedidos de vista da pauta do presidente; itens 2 a 6 e 60 da pauta do Conselho).",
+  "Valores de multa e números de processo transcritos da legenda e podem estar errados.",
+  "Item 6 (Grupo Oi) apenas anunciado; deliberação na 2ª parte.",
+  "Itens do bloco unânime, retirados e diligências sem detalhe na legenda.",
+  "Item 2 (RGO/RGL): votos de Campelo e Baigorri presumidos (anúncio de Moisés e fala do presidente)."
+ ]
+}

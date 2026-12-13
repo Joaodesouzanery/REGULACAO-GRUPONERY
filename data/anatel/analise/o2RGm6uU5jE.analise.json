@@ -1,0 +1,317 @@
+{
+ "meta": {
+  "video_id": "o2RGm6uU5jE",
+  "fonte": "legenda automática do YouTube; sem marcadores de falante no texto (só inferidos); ts = tempo do vídeo; ts de quem apenas acompanha são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "851",
+  "data": "2018-05-17",
+  "formato": "presencial (auditório) com transmissão pela internet",
+  "presidente_da_sessao": "Juarez Quadros (Presidente do Conselho Diretor)",
+  "diretores_presentes": [
+   "Juarez Quadros",
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Aníbal Diniz"
+  ],
+  "ausentes": [
+   "Otávio Rodrigues (ausência justificada)"
+  ],
+  "observacoes": [
+   "Aprovadas as atas das reuniões 843 (extraordinária), 849 e 850.",
+   "Sustentação oral da TIM no item 4.5.",
+   "Inversão de pauta para apresentar primeiro o Regulamento de Fiscalização Regulatória e o PERT.",
+   "Encerramento anuncia a próxima reunião para 7 de junho de 2018; duração aproximada 2h50."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco",
+   "ts": "0:04:16",
+   "processo": "",
+   "interessado": "vários",
+   "assunto": "Itens de pauta aprovados em bloco, sem leitura, após os destaques: pauta do Leonardo Euler (2.1, 2.12, 2.13, 2.14, 2.15, 2.17, 2.18, 2.19 e 2.21 a 2.28, numeração confusa na legenda); pauta do Emmanoel Campelo (3.2 a 3.8 e 3.10); pauta do Aníbal Diniz (4.1, 4.3, 4.4, 4.6 a 4.14, 4.16, 4.19, 4.22)",
+   "tema": [
+    "itens de bloco"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (secretária informa aprovação por unanimidade dos itens sem destaque)",
+   "unanime": true,
+   "resumo_voto": "Itens sem destaque aprovados em bloco; sem leitura nem votos individuais.",
+   "votos": []
+  },
+  {
+   "id": "1.1",
+   "ts": "0:06:44",
+   "processo": "",
+   "interessado": "Telemar Norte Leste S/A",
+   "assunto": "Recurso administrativo contra sanção da então Superintendência de Serviços Públicos (despacho de 2011) por incluir na fatura do STFC valores de serviço de valor adicionado e outros serviços sem autorização expressa do assinante (art. 82 §1º do Regulamento do STFC); questão de ordem sobre aproveitamento do voto do ex-conselheiro Jarbas Valente; voto-vista do Presidente",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "recursos administrativos",
+    "telefonia fixa (STFC)",
+    "direitos do consumidor",
+    "infração sistêmica / metodologia de multa"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada (conhece, nega provimento e reforma a multa para R$ 1.336.709,50, com mecanismo de ressarcimento do RGC conforme voto-vista de Otávio Rodrigues)",
+   "unanime": false,
+   "resumo_voto": "Pautado em 842, 844 e 850 com vistas. Relator Campelo (análise 13/2018): nega provimento, infração sistêmica, multa de R$ 25.312,64 para R$ 1.336.709,50. Otávio Rodrigues (ausente hoje, voto-vista de 3/5): multa de R$ 479 mil pela metodologia do GT de 2010. Quadros (voto-vista) acompanha o relator, com o aprimoramento do ressarcimento de Otávio. Mantido o voto do ex-conselheiro Jarbas Valente.",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "voto-vista: acompanha o relator, com acréscimos do voto-vista de Otávio Rodrigues sobre ressarcimento",
+     "ts": "0:09:30",
+     "justificativa": "reconhece infração sistêmica; reforma da multa para R$ 1.336.709,50 é mais aderente à função pedagógica da sanção; ressarcimento conforme o RGC",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, nega provimento e reforma a multa",
+     "ts": "0:06:47",
+     "justificativa": "infração ao art. 82 §1º caracterizada, natureza sistêmica; multa recalculada pela metodologia de infração sistêmica (R$ 1.336.709,50)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator (diverge do voto-vista de Otávio Rodrigues quanto à multa; acompanha o aprimoramento do ressarcimento)",
+     "ts": "0:14:15",
+     "justificativa": "metodologia de multa do relator foi definida em diligência do Conselho; parecer PFE 440/2017 diz que tempus regit actum não vale para metodologia; multa proporcional e razoável",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "0:18:39",
+     "justificativa": "sem divergência quanto ao ressarcimento; registra que o princípio tempus regit actum merece reflexão futura no direito administrativo sancionador, sem afetar este caso",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.18",
+   "ts": "0:25:03",
+   "processo": "",
+   "interessado": "Anatel (SPR/SCO)",
+   "assunto": "Proposta de Consulta Pública do Regulamento de Fiscalização Regulatória (processo administrativo preventivo e reparatório, pirâmide regulatória, selos de incentivo, revogação do RASA)",
+   "tema": [
+    "regulação normativa (consulta pública)",
+    "fiscalização e sanções",
+    "regulação responsiva"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Leonardo Euler)",
+   "unanime": false,
+   "resumo_voto": "Relator propõe consulta pública de 90 dias e cinco audiências públicas; metodologia de priorização por portaria do Conselho. Euler pede vênia para aprimorar a proposta, em especial a revogação do RASA, e traz sugestões; vista concedida (leitura da legenda incerta).",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, propõe consulta pública por 90 dias e cinco audiências públicas",
+     "ts": "0:25:43",
+     "justificativa": "regulação responsiva e mudança cultural, saindo da atuação puramente punitiva; incentivos e selos; unificação de acompanhamento e fiscalização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede vista",
+     "ts": "0:41:07",
+     "justificativa": "quer aprimorar a proposta antes da consulta pública, sobretudo a revogação do RASA, questão estrutural; defende mais incentivos (cenoura) que bastão",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.21",
+   "ts": "0:44:04",
+   "processo": "",
+   "interessado": "SPR - Superintendência de Planejamento e Regulamentação",
+   "assunto": "Proposta de consulta pública do Plano Estrutural de Redes de Telecomunicações (PERT) e minuta de anteprojeto de lei alterando LGT, lei do FUST, lei do FISTEL e lei 12.715/2012",
+   "tema": [
+    "regulação normativa (consulta pública)",
+    "plano estrutural de redes / banda larga",
+    "FUST / FISTEL / universalização",
+    "política pública"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Juarez Quadros)",
+   "unanime": false,
+   "resumo_voto": "Relator propõe consulta pública de 30 dias, audiência pública no DF, e que a SPR atualize dados, estude redes públicas essenciais e efeito tributário; propõe usar o FUST (com mudanças legais, conselho gestor no MCTIC, alíquota progressiva e redução do FISTEL com neutralidade fiscal, isenção de TFF para M2M/IoT). Presidente pede vista por ser assunto estratégico e extenso.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, propõe consulta pública por 30 dias e audiência pública no DF",
+     "ts": "0:44:08",
+     "justificativa": "PERT como instrumento central para ampliar banda larga; fontes de financiamento atuais (TAC, PGMU, obrigações de espectro) incertas e finitas; FUST como fonte contínua, exigindo alteração legal",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "pede vista",
+     "ts": "1:34:54",
+     "justificativa": "assunto estratégico, complexo e extenso; traz voto para deliberação posterior (atribuição do pedido ao Presidente é inferência da legenda)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.5",
+   "ts": "1:35:45",
+   "processo": "",
+   "interessado": "Grupo TIM (TIM Celular S/A e Intelig Telecomunicações)",
+   "assunto": "Recurso contra despacho decisório SCO 8/2016 que excluiu um PADO da negociação do TAC (pertinência temática); sustentação oral de Carlos Eduardo Franco, pela TIM",
+   "tema": [
+    "TAC / termo de ajustamento de conduta",
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "telefonia móvel (SMP)",
+    "sustentação oral"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "aprovado sem divergência registrada (recurso conhecido e provido em parte; desmembramento do PADO para incluir no TAC a infração ao art. 40 §9º do RSMP)",
+   "unanime": false,
+   "resumo_voto": "TIM sustenta pertinência temática (faturamento/cobrança no ciclo de vida do cliente) e interesse público. Relator propõe prover em parte e determinar à SCO o desmembramento do PADO para incluir no TAC apenas a infração ao art. 40 §9º do RSMP. Euler (relator do TAC da TIM) e o Presidente acompanham.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, conhece e dá provimento parcial",
+     "ts": "1:52:14",
+     "justificativa": "recurso cabível; acórdão 172/2016 admite inclusão de PADOs com identidade temática; desmembramento sem prejudicar a negociação do TAC",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "1:53:13",
+     "justificativa": "desmembramento não embaraça as negociações do TAC e privilegia o interesse público; registra que foi vencido, com Campelo, no TAC da Telefônica e espera evitar impasse semelhante",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator (sem manifestação audível)",
+     "ts": "1:56:52",
+     "justificativa": "proclamação sem divergência; manifestação não localizada na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator",
+     "ts": "1:56:52",
+     "justificativa": "voto com a proposição do relator",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.17",
+   "ts": "1:57:30",
+   "processo": "",
+   "interessado": "Brasil Telecom S/A",
+   "assunto": "Pedido de reconsideração contra decisão do Conselho que manteve sanção da Superintendência de Serviços Públicos por descumprimento de direitos dos usuários no STFC (art. 67 §4º, art. 70 e outros do Regulamento do STFC)",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "pedido de reconsideração",
+    "telefonia fixa (STFC)",
+    "direitos do consumidor",
+    "recuperação judicial"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Leonardo Euler)",
+   "unanime": false,
+   "resumo_voto": "Relator propõe prover em parte, reduzindo a multa de R$ 85.465.500 para R$ 9.863.206,61 (infração sistêmica; afasta infração ao art. 70 por contagem do prazo de 30 dias) e declarar prejudicado o pedido de suspensão por perda de objeto (recuperação judicial). Vista solicitada.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator, conhece e dá provimento parcial",
+     "ts": "2:00:27",
+     "justificativa": "adota metodologia sistêmica, na linha do voto 4/2018 de Campelo (multa como teto); contagem do prazo de 30 dias do art. 70 contínua desde o bloqueio total",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede vista",
+     "ts": "2:05:55",
+     "justificativa": "legenda diz apenas que foi concedida vista ao conselheiro «Leonardo de Moraes»; destaque dele na abertura",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.23",
+   "ts": "2:06:10",
+   "processo": "",
+   "interessado": "Telefônica Brasil S/A, TIM Celular S/A, grupo Oi e Claro S/A",
+   "assunto": "Recurso contra decisão da SCO que negou uso de solução satelital para cumprir compromissos de abrangência rural do Edital 004/2012 (faixa de 450 MHz); vistas de Leonardo Euler (835) e de Juarez Quadros (845); relator original Otávio Rodrigues (ausente)",
+   "tema": [
+    "espectro / radiofrequência (450 MHz, 700 MHz)",
+    "cobertura rural / compromissos de abrangência",
+    "solução satelital / neutralidade tecnológica",
+    "recursos administrativos",
+    "licitação 004/2012"
+   ],
+   "relator": "Otávio Rodrigues (ausente); voto apresentado por Aníbal Diniz",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "unanime": false,
+   "resumo_voto": "Aníbal propõe prover o recurso, admitir satélite como complemento e qualquer faixa detida (incl. 700 MHz), abrir processos de acompanhamento e de renúncia da faixa de 450 MHz e novo edital das sobras. Há três posições (Otávio, Euler, Aníbal). Campelo pede vista; vista concedida.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "relator na sessão, conhece e dá provimento",
+     "ts": "2:06:10",
+     "justificativa": "edital não previa satélite, mas a tecnologia CDMA450 não avançou; satélite é complementar e o interesse público exige atender áreas rurais; recusa transição de dois anos; cobertura de 100% por satélite; recuperar sobras da faixa",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "2:41:13",
+     "justificativa": "há ao menos três posições divergentes e o presidente da decisão exige solução construída; teria ficado sem deliberação mesmo com Otávio presente",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "mantém voto-vista (adimplemento imperfeito com processo de acompanhamento); agradece o voto do relator",
+     "ts": "2:43:21",
+     "justificativa": "convergência quanto ao uso de satélite; defende flexibilizar tecnologia, mas exigir renúncia à faixa de 450 MHz não utilizada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "concede vista a Campelo; sem voto novo nesta sessão",
+     "ts": "2:49:37",
+     "justificativa": "voto-vista anterior (845) não repetido; encerra a reunião após conceder a vista",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "Itens 2.2, 2.11, 2.16 e 2.20 (pauta de Leonardo Euler)",
+   "relator": "Leonardo Euler",
+   "motivo": "destaque para retirada de pauta",
+   "ts": "0:01:30"
+  },
+  {
+   "item": "Itens 3.1 e 3.9 (pauta de Emmanoel Campelo)",
+   "relator": "Emmanoel Campelo",
+   "motivo": "destaque para retirada de pauta",
+   "ts": "0:02:00"
+  },
+  {
+   "item": "Itens 4.2 e 4.15 (pauta de Aníbal Diniz)",
+   "relator": "Aníbal Diniz",
+   "motivo": "destaque para retirada de pauta (4.2 também destacado pelo Presidente, que retira o seu destaque)",
+   "ts": "0:02:30"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com nomes distorcidos (Aníbal Diniz aparece como «nível de início», Leonardo Euler como «Leonardo de Moraes», Campelo como «Manoel»); atribuições por inferência.",
+  "O cabeçalho do .md lista Vinícius Caram entre os falantes inferidos, mas ele não consta como conselheiro em 2018; desconsiderado.",
+  "Presidente da sessão: Juarez Quadros (Presidente do Conselho Diretor de 06/10/2016 a 04/11/2018, mandatos.json); votos atribuídos a ele com confiança média.",
+  "Números de processo não são ditos de forma legível; campo vazio. Itens 2.x, 3.x e retiradas: numeração confusa na legenda.",
+  "Pedidos de vista nos itens 4.18, 4.21 e 4.17: quem pediu foi inferido do contexto (destaques e falas); confiança média.",
+  "Item 4.23: atribuição das falas entre Campelo, Euler e Quadros é inferida; posição de Quadros e de Otávio Rodrigues (ausente) vem de referências de terceiros.",
+  "Campelo não tem fala audível no item 4.5; voto registrado como acompanhamento com confiança baixa."
+ ]
+}

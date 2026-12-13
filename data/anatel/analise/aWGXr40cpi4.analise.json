@@ -1,0 +1,33 @@
+{
+  "meta": {"video_id": "aWGXr40cpi4", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "7ª Reunião Extraordinária", "data": "2020-01-22", "formato": "presencial",
+    "presidente_da_sessao": "Leonardo Euler (Presidente do Conselho Diretor; inferido de mandatos.json)",
+    "diretores_presentes": ["Leonardo Euler", "Emmanoel Campelo", "Moisés Moreira", "Vicente Aquino"],
+    "ausentes": [],
+    "observacoes": ["Reunião extraordinária com pauta única, convocada a pedido do conselheiro Emmanoel Campelo pela urgência do projeto de reavaliação do regime e escopo dos serviços de telecomunicações.", "Houve pedido de vista de Vicente Aquino; a matéria deve voltar na reunião ordinária de 06/02/2020.", "A fala de abertura diz 2021 e o título da reunião, 2020; vale o título e o contexto (22/01/2020)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:55",
+      "processo": "53500.056574/2017", "interessado": "Superintendência de Planejamento e Regulamentação / concessionárias do STFC",
+      "assunto": "Projeto estratégico de reavaliação do regime e escopo dos serviços de telecomunicações: minuta de decreto do novo Plano Geral de Outorgas (PGO), regulamento de adaptação das concessões do STFC para autorizações, termo de autorização unificado e metodologia de cálculo do saldo de adaptação",
+      "tema": ["telecom_outorga", "regulamentação", "adaptação de concessão STFC para autorização", "Plano Geral de Outorgas", "bens reversíveis", "consulta pública", "Lei 13.879/2019", "banda larga / investimentos"],
+      "relator": "Emmanoel Campelo", "resultado": "pedido de vista (Vicente Aquino)",
+      "resumo_voto": "Relator propôs aprovar a minuta de decreto do PGO para envio ao MCTIC (ouvido o Conselho Consultivo); submeter a consulta pública por 45 dias a minuta do regulamento de adaptação das concessões do STFC (com termo de autorização único e metodologia do saldo de adaptação); audiência pública em Brasília e eventos em Manaus e Fortaleza (retificado em plenário: só esses dois). Justificou a urgência porque o saldo de adaptação diminui com o tempo restante da concessão. Vicente Aquino pediu vista; os demais sinalizaram manter apoio ao relator.",
+      "votos": [
+        {"diretor": "Emmanoel Campelo", "voto": "relator, propõe aprovar e submeter a consulta pública", "ts": "0:01:45", "justificativa": "urgência: o saldo de adaptação cai com o fim da concessão; sincronizar com o decreto do PGO do governo; migrar o foco para banda larga", "confianca": "alta"},
+        {"diretor": "Vicente Aquino", "voto": "pede vista", "ts": "0:19:48", "justificativa": "quer mais tempo de reflexão, embora reconheça a urgência e simpatize com os argumentos do relator; antecipa que pode trazer na reunião de 06/02", "confianca": "alta"},
+        {"diretor": "Moisés Moreira", "voto": "mantém o apoio ao relator apesar do pedido de vista", "ts": "0:21:36", "justificativa": "divergências do debate prévio foram alinhadas; vê a matéria pronta; surpreso com a vista", "confianca": "baixa"},
+        {"diretor": "Leonardo Euler", "voto": "sem voto de mérito; concede a vista e encerra", "ts": "0:25:13", "justificativa": "agradece à área técnica e ao relator, destaca a importância do marco legal (PLC 79) e espera concluir na reunião ordinária de 06/02/2020", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão inferido: Leonardo Euler (Presidente de 05/11/2018 a 04/11/2021, mandatos.json); não é nomeado pela legenda. Atribuição com confianca media.",
+    "Os falantes das intervenções após o pedido de vista não são identificados pela legenda; a atribuição de Moisés Moreira à fala de apoio ao relator e de Euler à fala final é inferência (confianca baixa/media). Em 22/01/2020 o Conselho tinha, segundo mandatos.json, Euler, Campelo, Moreira e Aquino; a fala 'surpreso com o pedido de vista' pode ser de outro conselheiro.",
+    "Legenda automática com nomes distorcidos (por exemplo, 'Manoel Campelo', 'PLC 79' e 'Lei 13.879/2019' ditos de forma confusa); número de lei e do processo conforme a legenda.",
+    "Pauta única; não houve votação final, apenas pedido de vista. O ts de cada voto é aproximado."
+  ]
+}

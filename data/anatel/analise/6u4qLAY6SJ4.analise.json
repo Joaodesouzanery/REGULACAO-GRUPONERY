@@ -1,0 +1,478 @@
+{
+ "meta": {
+  "video_id": "6u4qLAY6SJ4",
+  "fonte": "legenda automática do YouTube com falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "842",
+  "data": "2018-01-18",
+  "formato": "presencial (sessão transmitida; plateia citada)",
+  "presidente_da_sessao": "Juarez Quadros (Presidente do Conselho Diretor; inferido de mandatos.json: presidente de 06/10/2016 a 04/11/2018)",
+  "diretores_presentes": [
+   "Juarez Quadros",
+   "Aníbal Diniz",
+   "Otavio Rodrigues",
+   "Leonardo Euler",
+   "Emmanoel Campelo"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "842ª reunião, 18/01/2018, primeira de 2018; próxima em 08/02/2018.",
+   "Duração de cerca de 3h32.",
+   "Sustentação oral da Telefônica no item 3.7."
+  ]
+ },
+ "itens": [
+  {
+   "id": "ata-destaques",
+   "ts": "0:00:06",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Abertura da 842ª reunião, aprovação da ata da 841ª (19/12/2017) e declaração de destaques e retiradas de pauta",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Primeira reunião de 2018; ata da reunião anterior aprovada sem objeção; conselheiros declaram destaques e retiradas de pauta.",
+   "votos": []
+  },
+  {
+   "id": "bloco",
+   "ts": "0:05:33",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens aprovados em bloco sem leitura: Aníbal Diniz 2.1 a 2.3, 2.5 a 2.10, 2.12, 2.13 e 2.17; Otavio Rodrigues 3.1, 3.3, 3.5, 3.6, 3.8, 3.10, 3.11 e 3.15; Emmanoel Campelo 4.1 a 4.6; Leonardo Euler 5.1 a 5.5, 5.7, 5.8 e 5.10 a 5.12 (numeração da legenda confusa)",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "A secretária informa os itens aprovados por unanimidade sem destaque, por pauta de cada conselheiro.",
+   "votos": []
+  },
+  {
+   "id": "1.1",
+   "ts": "0:06:27",
+   "processo": "",
+   "interessado": "Telefônica Brasil S/A",
+   "assunto": "Recurso administrativo contra decisão que indeferiu anuência prévia para desvinculação e alienação de bens reversíveis do Complexo Martiniano de Carvalho (São Paulo); processo com vistas anteriores (Zerbone, Diniz, Resende, Quadros)",
+   "tema": [
+    "bens reversíveis",
+    "STFC concessão",
+    "recursos administrativos",
+    "regulação normativa",
+    "Telefônica",
+    "Complexo Martiniano de Carvalho"
+   ],
+   "relator": "Juarez Quadros (voto-vista; relator original Igor de Freitas, ex-conselheiro)",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Quadros, em voto-vista, propõe não conhecer do recurso (óbice processual), revogar de ofício as alíneas a e c do Despacho 2262/2012 (diretrizes sobre reversibilidade e substituição de bens), remeter a discussão à revisão do Regulamento de Bens Reversíveis e antecipar os prazos na agenda regulatória (consulta pública 1º semestre e aprovação 2º semestre de 2018). Euler e Campelo declarados impedidos (art. 5º §2º do Regimento).",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "voto-vista: não conhece do recurso; revoga de ofício as alíneas a e c do Despacho 2262/2012",
+     "ts": "0:10:00",
+     "justificativa": "Segue o TCU (Acórdão 3311/2015): regras sobre reversibilidade devem vir por instrumento com publicidade, não por diretriz em caso concreto; mérito da reversibilidade fica para a revisão do regulamento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:35:50",
+     "justificativa": "Elogia o voto e diz que dá prioridade à consulta pública e à revisão do regulamento de bens reversíveis.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha o voto-vista (retira reservas)",
+     "ts": "0:36:40",
+     "justificativa": "Mantém posição de mérito conhecida, mas a solução resolve o impasse processual sem fixar teses de mérito.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "impedido (não participa)",
+     "ts": "0:07:28",
+     "justificativa": "Questão de ordem: impedimento pelo art. 5º §2º do Regimento Interno.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "impedido (não participa)",
+     "ts": "0:07:28",
+     "justificativa": "Questão de ordem: impedimento pelo art. 5º §2º do Regimento Interno.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.18",
+   "ts": "0:39:02",
+   "processo": "",
+   "interessado": "Embratel / Claro S/A",
+   "assunto": "Recurso administrativo contra sanção por infração ao Regulamento de Controle de Bens Reversíveis (PADO de 2010); vista de Aníbal Diniz; relator original Igor de Freitas",
+   "tema": [
+    "bens reversíveis",
+    "fiscalização e sanções",
+    "multa",
+    "recursos administrativos",
+    "Embratel",
+    "Claro"
+   ],
+   "relator": "Aníbal Diniz (voto-vista; relator original Igor de Freitas, ex-conselheiro)",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Provimento parcial: multa reduzida de R$ 9.070.837,57 para R$ 2.482.957,57; afasta a obrigação de fazer do item 4; mantém itens 5 e 6; conhece o estudo contábil da PwC; Diniz ajusta fundamentação sobre prescrição (infração permanente, Acórdão 1.624/2017) e inexistência da obrigação de anuência antes de 25/01/2007.",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "voto-vista: acompanha o relator com ajustes de fundamentação (provimento parcial)",
+     "ts": "0:39:30",
+     "justificativa": "Concorda com a análise 247/2017 exceto quanto à prescrição e à obrigação de anuência no período 1998-2005.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha o relator",
+     "ts": "0:50:00",
+     "justificativa": "Elogia os votos, destaca a complexidade da reversibilidade e cita o PL 3453/2015; antecipa que acompanha.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator com os acréscimos de Aníbal Diniz",
+     "ts": "0:51:58",
+     "justificativa": "Diz acompanhar o voto de Igor de Freitas e as linhas do voto de Diniz.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator com as ressalvas de Aníbal Diniz",
+     "ts": "0:53:01",
+     "justificativa": "Proclama provimento parcial nos termos do relator com as ressalvas do voto de Diniz.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "impedido (não vota)",
+     "ts": "0:52:38",
+     "justificativa": "Não vota por questão de ordem anterior.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4",
+   "ts": "0:54:01",
+   "processo": "",
+   "interessado": "Nextel Telecomunicações Ltda.",
+   "assunto": "Recurso administrativo contra definição do preço público para adaptação das outorgas de radiofrequência do SME para o SMP (despacho de R$ 411 milhões, depois recalculado)",
+   "tema": [
+    "autorização / radiofrequência",
+    "adaptação SME para SMP",
+    "preço público",
+    "recursos administrativos",
+    "Nextel"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator propõe conhecer e dar provimento parcial só para apensar o processo do cálculo do edital 2015 e determinar à SOR que o apense. Outro conselheiro (não identificado na legenda) apresenta voto com ajustes: acolhe o Informe 122/2016, preço de R$ 68,1 milhões após dedução de R$ 51,9 milhões já pagos, apensamento. Pedido de vista diante do dissenso, a trazer na próxima reunião.",
+   "votos": [
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "relator: conhecimento e provimento parcial (apensamento)",
+     "ts": "0:54:30",
+     "justificativa": "Alternativas da Nextel rejeitadas; vê metodologia de VPL do edital 2015 similar à de 2014; determina apensar o processo de cálculo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "1:33:22",
+     "justificativa": "Pedido de vista (concedida) para trazer na próxima reunião; atribuição ao conselheiro conforme a proclamação do presidente na legenda.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.7",
+   "ts": "1:33:46",
+   "processo": "",
+   "interessado": "Telefônica Brasil S/A",
+   "assunto": "Recurso contra despacho que não aprovou a relação de bens reversíveis (RBR) de 2015 e vedou alienar/onerar imóveis sem comprovação de indispensabilidade (item 2.3 do Despacho 25/2017); sustentação oral da Telefônica",
+   "tema": [
+    "bens reversíveis",
+    "STFC concessão",
+    "recursos administrativos",
+    "Telefônica"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "pedido de vista (Aníbal Diniz)",
+   "resumo_voto": "Telefônica (sustentação oral, advogado Rodrigo de Oliveira) pede revisão do item 2.3 por interpretação extensiva de norma restritiva. Relator vota por conhecer e negar provimento e determinar verificar a exclusão de 856 bens da RBR 2016 sem anuência. Diniz pede vista por dúvida sobre a reversibilidade.",
+   "votos": [
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "relator: conhece e nega provimento",
+     "ts": "1:50:22",
+     "justificativa": "Bens de controladas e coligadas podem ser reversíveis se indispensáveis; omissão da recorrente nos campos da RBR justifica a restrição; determina apurar a exclusão de 856 bens.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "pede vista",
+     "ts": "2:06:10",
+     "justificativa": "Diz haver dúvida ainda na questão da reversibilidade e pede vista.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.12",
+   "ts": "2:06:20",
+   "processo": "",
+   "interessado": "Telemar Norte Leste S/A (Oi)",
+   "assunto": "Recurso contra multa por descumprimento de metas do PGMU e PGMQ (STFC regime público; telefones de uso público; multa de cerca de R$ 802 mil)",
+   "tema": [
+    "universalização",
+    "telefone de uso público",
+    "fiscalização e sanções",
+    "multa",
+    "recursos administrativos",
+    "Oi"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator propõe receber e indeferir pedido de suspensão por mediação, não conhecer petição intempestiva (Súmula 21), conhecer e negar provimento mantendo multa de cerca de R$ 800 mil. Pedido de vista por quem tinha destacado o item.",
+   "votos": [
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "relator: conhece e nega provimento",
+     "ts": "2:07:00",
+     "justificativa": "Relatório de fiscalização tem presunção de veracidade; localidades com mais de 300 habitantes pela tabela Sidra 579; ônus da prova da recorrente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "2:21:55",
+     "justificativa": "Diz que destacou o item mas não teve tempo de formar convicção; traz na próxima reunião.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.7",
+   "ts": "2:22:11",
+   "processo": "",
+   "interessado": "Telemar Norte Leste S/A (Oi)",
+   "assunto": "Recurso contra sanção por cobranças de terceiros sem autorização expressa do usuário (art. 82 §1º do Regulamento do STFC); vista anterior de Zerbone; Diniz impedido",
+   "tema": [
+    "STFC",
+    "cobrança indevida / ressarcimento ao usuário",
+    "fiscalização e sanções",
+    "multa",
+    "recursos administrativos",
+    "Oi"
+   ],
+   "relator": "Emmanoel Campelo (sorteado novamente; adota a análise do ex-conselheiro Jarbas Valente)",
+   "resultado": "pedido de vista (Otavio Rodrigues)",
+   "resumo_voto": "Campelo adota a análise 276/2013, nega o mérito do recurso, reforma o despacho reduzindo a multa para R$ 1.336.709,50, indefere petições e recomenda ressarcimento a todos os usuários sem autorização. Otávio pede vista.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator: provimento parcial (multa reduzida para R$ 1.336.709,50)",
+     "ts": "2:25:00",
+     "justificativa": "Exige autorização expressa; pagamento regular não equivale; norma nova aplica-se a contratos antigos; segue recálculo da área técnica.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "pede vista",
+     "ts": "2:36:47",
+     "justificativa": "Quer examinar mais fundamentadamente; trazer na próxima sessão.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "impedido (não participa)",
+     "ts": "2:24:00",
+     "justificativa": "Impedido por ser sucessor do conselheiro que já votou, segundo Campelo (art. 5º do Regimento).",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5.3",
+   "ts": "2:37:08",
+   "processo": "",
+   "interessado": "Telemar Norte Leste S/A (Oi)",
+   "assunto": "Recurso contra multa de R$ 1.918.087,50 por infrações ao PGMU (arts. 4º I e 11); localidade Serra dos Inácio Pereira (PB) com 100,8 habitantes pela metodologia IBGE",
+   "tema": [
+    "universalização",
+    "telefone de uso público",
+    "fiscalização e sanções",
+    "multa",
+    "recursos administrativos",
+    "Oi"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "aprovado por maioria (vencidos: Leonardo Euler, Emmanoel Campelo)",
+   "resumo_voto": "Relator propõe provimento parcial: multa para R$ 1.526.087,50 e afastar a comprovação de regularização na localidade com 100,8 habitantes (abaixo de 101). Otávio abre divergência: 100,8 deve ser arredondado para 101, conforme IBGE e precedentes, e nega provimento. Proclamado: nega provimento nos termos da divergência de Otávio; recebe e indefere pedido de suspensão; não conhece petição intempestiva.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator: provimento parcial (vencido)",
+     "ts": "2:38:00",
+     "justificativa": "Decreto 4.769 exige mais de 100 habitantes, ou seja 101 ou mais; 100,8 não alcança o limite; subsunção do fato à norma, sem arredondamento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "diverge: nega provimento",
+     "ts": "2:58:09",
+     "justificativa": "Divergência: IBGE arredonda para cima; Sidra 579; precedentes do colegiado; população compõe a multa.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha a divergência de Otávio Rodrigues",
+     "ts": "3:03:00",
+     "justificativa": "Diz que ambas as fundamentações são bem construídas e fica com a divergência.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator (vencido)",
+     "ts": "3:08:28",
+     "justificativa": "Incômodo com multar por telefones públicos; regulamento fala em mais de 100 habitantes e 100,8 não chega a 101; legalidade estrita.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha a divergência de Otávio Rodrigues",
+     "ts": "3:22:28",
+     "justificativa": "Cita a importância social do telefone público em 2009 e a revisão em curso de TUP e bens reversíveis; acompanha a divergência.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.14",
+   "ts": "3:23:29",
+   "processo": "",
+   "interessado": "Anatel",
+   "assunto": "Proposta de Regulamento de Restituição e Compensação das receitas administradas pela Anatel (CP 1/2016, 26 contribuições)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "receitas / Fistel / Fust",
+    "institucional"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Euler apresenta regulamento que uniformiza restituição e compensação de receitas tributárias e não tributárias (Fust, Fistel, preços públicos, multas). Demais conselheiros elogiam e acompanham.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator, aprova",
+     "ts": "3:23:45",
+     "justificativa": "Uniformiza tratamento, previsibilidade, celeridade e segurança jurídica; cita contribuições da PF.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "acompanha o relator",
+     "ts": "3:29:30",
+     "justificativa": "Cumprimenta o relator e declara apoio pleno.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "3:30:00",
+     "justificativa": "Acompanha e parabeniza o gabinete.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha o relator",
+     "ts": "3:30:40",
+     "justificativa": "Acompanha e parabeniza o relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator",
+     "ts": "3:31:30",
+     "justificativa": "Também vota pela aprovação.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "1.2",
+   "motivo": "retirada de pauta anunciada por Juarez Quadros (legenda: 11.2)"
+  },
+  {
+   "id": "2.4",
+   "motivo": "retirada de pauta anunciada por Aníbal Diniz"
+  },
+  {
+   "id": "2.11",
+   "motivo": "idem"
+  },
+  {
+   "id": "2.14",
+   "motivo": "idem"
+  },
+  {
+   "id": "2.15",
+   "motivo": "idem"
+  },
+  {
+   "id": "2.16",
+   "motivo": "idem"
+  },
+  {
+   "id": "2.19",
+   "motivo": "idem"
+  },
+  {
+   "id": "3.9",
+   "motivo": "retirada de pauta anunciada por Otavio Rodrigues (legenda: 3.9 a 3.16)"
+  },
+  {
+   "id": "3.13",
+   "motivo": "idem"
+  },
+  {
+   "id": "3.14",
+   "motivo": "idem"
+  },
+  {
+   "id": "3.16",
+   "motivo": "idem"
+  },
+  {
+   "id": "5.6",
+   "motivo": "retirada anunciada por Leonardo Euler"
+  },
+  {
+   "id": "5.9",
+   "motivo": "retirada por decisão judicial que obsta a deliberação"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática sem marcação de falantes: atribuição de falas e votos inferida pelo contexto; vários votos de seguidores com confiança baixa e ts aproximado.",
+  "Presidente da sessão inferido de mandatos.json (Juarez Quadros) com confiança média.",
+  "Nomes distorcidos: Leonardo Moraes/Heuler lido como Leonardo Euler; Manoel/Mano Campelo como Emmanoel Campelo; Nilo/Nébias/Nível Diniz como Aníbal Diniz.",
+  "Item 3.4: o conselheiro que apresentou voto com ajustes após o relator não é identificável na legenda e não foi registrado; vista atribuída a Campelo pela proclamação.",
+  "Itens 3.12 e 3.4: o pedido de vista foi atribuído a Campelo pela proclamação do presidente; confirmar no áudio.",
+  "Itens 2.18, 4.7, 5.3 e 5.14: ordem e autoria dos votos de seguidores incertas.",
+  "Numeração dos itens 5.x e dos blocos (5.1 a 5.12) confusa na legenda; 5.13 pode ter sido destacado e não aparece deliberado.",
+  "Item 1.1 e 2.18 tinham relator original ex-conselheiro (Igor de Freitas, Zerbone, Jarbas Valente) sem diretor equivalente na lista; registrados como texto."
+ ]
+}

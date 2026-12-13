@@ -1,0 +1,255 @@
+{
+ "meta": {
+  "video_id": "3hdYVo6jiaQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "852",
+  "data": "2018-06-07",
+  "formato": "presencial",
+  "presidente_da_sessao": "Juarez Quadros (Presidente do Conselho Diretor; inferido de mandatos.json)",
+  "diretores_presentes": [
+   "Juarez Quadros",
+   "Otavio Rodrigues",
+   "Leonardo Euler",
+   "Emmanoel Campelo"
+  ],
+  "ausentes": [
+   "Aníbal Diniz"
+  ],
+  "observacoes": [
+   "Reunião 852 de 07/06/2018; ata da 851 aprovada; sem pedidos de manifestação oral; próxima reunião em 28/06/2018.",
+   "Ausente por férias o conselheiro citado na legenda como «denny chin» (provavelmente Aníbal Diniz, relator de 1.1, 3.16 e 3.17)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco",
+   "ts": "0:01:30",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Itens aprovados por unanimidade sem leitura, listados na abertura: pauta de Otavio Rodrigues 2.1 a 2.5, 2.7, 2.12, 2.14, 2.15; pauta de Leonardo Euler 3.1, 3.3 a 3.7, 3.9, 3.10, 3.12, 3.14; pauta de Emmanoel Campelo 4.1 a 4.16 (lista conforme a legenda, imprecisa). Destaques para retirada de pauta: 2.6, 2.13, 2.16 (Otavio Rodrigues) e 3.8, 3.11, 3.13 (Leonardo Euler).",
+   "tema": [
+    "bloco de itens sem leitura"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado sem divergência registrada (bloco, aprovado por unanimidade segundo o anúncio)",
+   "resumo_voto": "Bloco anunciado como aprovado por unanimidade; sem votos individuais.",
+   "votos": []
+  },
+  {
+   "id": "1.1",
+   "ts": "0:03:21",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Proposta de Plano Estrutural de Redes de Telecomunicações (PERT) 2017; em vista; pedido de prorrogação do prazo de vista por 120 dias",
+   "tema": [
+    "regulação normativa",
+    "plano estrutural de redes",
+    "pedido de vista"
+   ],
+   "relator": "não identificado (legenda: «denny chin»; provável Aníbal Diniz, ausente)",
+   "resultado": "sobrestado/adiado (prorrogação de vista por 120 dias)",
+   "resumo_voto": "Assunto pautado em reuniões anteriores com prorrogações; na 85x foi concedida vista; quem estava com a vista pediu prorrogação de 120 dias, aceita.",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "pede prorrogação de prazo de vista por 120 dias",
+     "ts": "0:03:58",
+     "confianca": "baixa",
+     "justificativa": "Autor do pedido inferido por ser o item da pauta do presidente; legenda não nomeia"
+    }
+   ]
+  },
+  {
+   "id": "3.2",
+   "ts": "0:04:11",
+   "processo": "",
+   "interessado": "Companhia de Telecomunicações do Brasil Central (CTBC; atual Algar Telecom)",
+   "assunto": "Recurso administrativo contra decisão da Superintendência de Serviços Públicos que aplicou multa (cerca de R$ 2,15 milhões) por descumprimento de regulamentos de serviço, interconexão e STFC (interrupções 2007-2010); pedido de efeito suspensivo",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "STFC",
+    "interrupções de serviço"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator propôs conhecer e negar provimento, afastando as alegações (cerceamento de defesa, caso fortuito, metodologia de multa), mas excluir interrupções já apuradas em outro processo, retificando a multa para cerca de R$ 2,44 milhões (valor conforme legenda, incerto), e mandar a área técnica verificar o ressarcimento a usuários feito via FDD.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator, nega provimento ao recurso com retificação do valor da multa",
+     "ts": "0:04:11",
+     "confianca": "media",
+     "justificativa": "Infrações caracterizadas; sem nulidade; metodologia de cálculo e classificação regulares; excluir interrupções em duplicidade; verificar cumprimento do ressarcimento"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "0:19:11",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.15",
+   "ts": "0:19:25",
+   "processo": "",
+   "interessado": "Telemar Norte Leste S.A. (Oi)",
+   "assunto": "Acompanhamento de condicionamento: análise do cumprimento do item 4 do anexo ao Ato 7.828/2008 (anuência prévia à aquisição da Brasil Telecom pela Telemar), manutenção da neutralidade de rede",
+   "tema": [
+    "neutralidade de rede",
+    "anuência prévia / controle societário",
+    "fiscalização"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "aprovado sem divergência registrada (atestado o cumprimento do condicionamento)",
+   "resumo_voto": "Relator propôs atestar o cumprimento: sem indícios de tratamento não isonômico nos arquivos de configuração, e as reclamações sobre neutralidade (levantamentos com busca por termos e machine learning) seriam percentual ínfimo e semelhante ao de outras operadoras; propôs também tratar como sigilosos os arquivos de configuração e elogiou a área técnica (SRC).",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "relator, atesta o cumprimento",
+     "ts": "0:42:50",
+     "confianca": "alta",
+     "justificativa": "Neutralidade é conduta do responsável pela rede (Marco Civil, art. 9º); sem denúncias; reclamações irrisórias e comparáveis às de outras operadoras"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "0:42:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "acompanha o relator",
+     "ts": "0:42:58",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "acompanha o relator",
+     "ts": "0:42:56",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.16",
+   "ts": "0:43:26",
+   "processo": "",
+   "interessado": "Brasil Telecom S.A.",
+   "assunto": "Pedido de reconsideração contra decisão do Conselho Diretor que manteve multa (R$ 85,465 mil conforme legenda, valor incerto) por descumprimento de direitos dos usuários no regulamento do STFC; em vista",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "direitos dos usuários",
+    "STFC"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Voto-vista de Euler: diverge parcialmente do relator, mantém a infração do art. 70 do STFC (rescisão antes de 30 dias) e propõe nova metodologia de cálculo da multa para as infrações ao art. 67 §4º e art. 70, dando provimento parcial e reformando a multa para cerca de R$ 6,3 milhões. Campelo pediu nova vista por já haver duas posições e possível terceira, para trazer com quadro completo.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: diverge parcialmente do relator, provimento parcial",
+     "ts": "0:44:00",
+     "confianca": "media",
+     "justificativa": "Art. 70 não descaracterizado; metodologia da Portaria 79/2014 para as infrações citadas; multa total reformada"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "0:51:10",
+     "confianca": "alta",
+     "justificativa": "Já há duas posições e provável terceira, o que levaria a impasse; pretende trazer com o colegiado completo"
+    }
+   ]
+  },
+  {
+   "id": "3.17",
+   "ts": "0:51:37",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Proposta de consulta pública do Regulamento de Fiscalização Regulatória; em vista (vista de Leonardo Euler, na 851); pedido de prorrogação de vista por 120 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "fiscalização regulatória",
+    "pedido de vista"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "sobrestado/adiado (prorrogação de vista por 120 dias)",
+   "resumo_voto": "Euler pediu mais 120 dias de vista, com compromisso de trazer antes; concedido.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "pede prorrogação de vista por 120 dias",
+     "ts": "0:52:00",
+     "confianca": "media",
+     "justificativa": "Processo estruturante sobre a relação entre regulador e regulado; compromisso de trazer antes do prazo"
+    }
+   ]
+  },
+  {
+   "id": "4.1",
+   "ts": "0:52:58",
+   "processo": "",
+   "interessado": "Telefônica Brasil S.A. e TIM Celular S.A. (grupo Oi e Claro citados na legenda, incerto)",
+   "assunto": "Recurso administrativo contra decisão da Superintendência de Controle de Obrigações que indeferiu o uso de solução satelital para cumprir compromissos de abrangência do edital de licitação 004/2012 (legenda)",
+   "tema": [
+    "recursos administrativos",
+    "compromissos de abrangência",
+    "solução satelital",
+    "telecom outorga"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "pedido de vista (Emmanoel Campelo): prorrogação por 120 dias",
+   "resumo_voto": "Já há três posições (relator, Aníbal Diniz e Euler); Campelo, em vista, ainda estudava com a área técnica, admitiu possível quarta posição que exigiria votação por quesitos, e pediu prorrogação por 120 dias sem pretender usá-los, aguardando quadro completo (Aníbal ausente).",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "prorrogação de vista por 120 dias",
+     "ts": "0:54:57",
+     "confianca": "media",
+     "justificativa": "Possibilidade de quarta posição; conselheiro ausente; trará quando o quadro estiver completo"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.6",
+   "motivo": "destaque para retirada de pauta (Otavio Rodrigues)"
+  },
+  {
+   "id": "2.13",
+   "motivo": "destaque para retirada de pauta (Otavio Rodrigues)"
+  },
+  {
+   "id": "2.16",
+   "motivo": "destaque para retirada de pauta (Otavio Rodrigues)"
+  },
+  {
+   "id": "3.8",
+   "motivo": "destaque para retirada de pauta (Leonardo Euler)"
+  },
+  {
+   "id": "3.11",
+   "motivo": "destaque para retirada de pauta (Leonardo Euler)"
+  },
+  {
+   "id": "3.13",
+   "motivo": "destaque para retirada de pauta (Leonardo Euler)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros: nomes dos conselheiros trocados («denny chin», «amigo dennis», «conselheiro amanhã pelo» etc.); atribuições inferidas pelo contexto (pautas, vistas anteriores).",
+  "Presidente da sessão não nomeado: Juarez Quadros inferido por mandatos.json (presidente até 04/11/2018); votos dele com confianca baixa/media.",
+  "Item 1.1: quem pediu a prorrogação de vista não está claro; atribuído a Juarez Quadros com confiança baixa.",
+  "Votos de 3.15: ordem de acompanhamento (Campelo, Otavio Rodrigues, presidente) inferida; ts aproximados.",
+  "Itens com número de processo não ditos na legenda; valores de multa da legenda incertos.",
+  "Os itens destacados 2.6, 2.13, 2.16, 3.8, 3.11, 3.13 foram anunciados para retirada de pauta; a formalização não aparece na legenda."
+ ]
+}

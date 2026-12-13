@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "video_id": "BfhYCSKvXIE",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:04:50); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "12 (extraordinária)",
+  "data": "2020-12-10",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Leonardo Euler (Presidente do Conselho Diretor)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Baigorri",
+   "Abraão (nome como dito na legenda; fora da lista do config)"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião extraordinária nº 12 por relevância e urgência (memorandos dos gabinetes de Campelo e de Abraão; art. 24 do Regimento Interno).",
+   "Pauta invertida: item 2 (relatoria de Abraão) primeiro, por causa das sustentações orais.",
+   "Próxima reunião ordinária marcada para 17/12/2020."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2",
+   "ts": "0:07:52",
+   "processo": "53500.017495/2019",
+   "interessado": "Telefônica Brasil, Algar Telecom, Claro e TIM (pedidos de reconsideração)",
+   "assunto": "Pedidos de reconsideração contra o Acórdão 510/2020 (uso atual e futuro das subfaixas A e B de 800/850 MHz pelo SMP): prorrogação das outorgas até 29/11/2028, preço público por VPL, cláusula de renúncia à discussão do preço e compromissos de investimento. Sustentações orais de TIM, Telefônica/Vivo e Claro; item invertido para o início da pauta.",
+   "tema": [
+    "telecom_outorga",
+    "prorrogação de direito de uso de radiofrequência",
+    "faixa 800/850 MHz (SMP)",
+    "preço público / VPL",
+    "refarming",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "Abraão (nome como dito na legenda; fora da lista do config)",
+   "resultado": "aprovado por maioria (vencido: Baigorri, quanto ao critério de preço: 2% bianuais da receita líquida em vez de VPL); conhecidos e negado provimento aos pedidos de reconsideração",
+   "resumo_voto": "Relator conhece e nega provimento: prorrogação até 2028 mantida, refarming implica mudança de destinação, VPL como metodologia conservadora para prorrogações sucessivas, escolha entre pagar e investir cabe à Anatel. Baigorri abre divergência só quanto ao preço (cláusula 1.7 do termo: 2% bianuais da receita operacional líquida) e concorda com o relator nos demais pontos. Os demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (proclama: conhece e nega provimento)",
+     "ts": "1:29:00",
+     "justificativa": "autor do voto condutor do Acórdão 510/2020; encerra a deliberação proclamando o resultado nos termos da análise do relator",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:18:13",
+     "justificativa": "prorrogação não é direito adquirido (art. 167, §2º, LGT); Anatel exerce dever de uso racional do espectro; para a Claro a primeira prorrogação mantém o preço do termo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:12:53",
+     "justificativa": "reconhece a divergência de Baigorri, mas o caminho do relator é mais seguro diante dos órgãos de controle",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "diverge (voto divergente quanto ao preço por VPL)",
+     "ts": "1:04:31",
+     "justificativa": "renovação é de outorga vigente: vale a cláusula 1.7 (2% bianuais sobre a receita operacional líquida); VPL cria nova outorga; concorda com o prazo até 2028 e com a manifestação de interesse apenas para quem tem prazo curto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Abraão (nome como dito na legenda; fora da lista do config)",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:03:10",
+     "justificativa": "admissibilidade atendida; mudança de destinação e interesse público justificam prorrogação até 2028; mercado secundário segue aberto; VPL conservador para evitar falhas de mercado; Claro: itens B e C2 já contemplados",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "1:29:29",
+   "processo": "53500.027376/2020",
+   "interessado": "Superintendência de Outorga e Recursos à Prestação (SOR)",
+   "assunto": "Proposta de especificação técnica para uso da faixa de 5925 a 7125 MHz por equipamentos de radiação restrita (Wi-Fi 6/6E): consulta pública de 45 dias sobre minuta de ato",
+   "tema": [
+    "telecom_outorga",
+    "espectro não licenciado",
+    "Wi-Fi 6 / faixa de 6 GHz",
+    "regulação normativa",
+    "consulta pública",
+    "compartilhamento_infra"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada; determinada consulta pública de 45 dias à SOR (Presidente brinca com pedido de vista, mas proclama a decisão)",
+   "resumo_voto": "Relator determina à SOR consulta pública de 45 dias sobre a minuta de ato para toda a faixa de 1200 MHz (LPI e VLP, sem potência padrão por ora), após análise de alinhamento internacional (EUA, Chile e outros) e rejeitando o sobrestamento da parte superior da faixa. Conselheiros elogiam o gabinete e acompanham.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova consulta pública",
+     "ts": "1:30:00",
+     "justificativa": "uso não licenciado dos 1200 MHz é pró-competitivo, alinhado à tendência das Américas, viabiliza Wi-Fi 6E e 5G NR-U; sobrestar até 2027 seria injustificado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator",
+     "ts": "2:01:20",
+     "justificativa": "elogia a relatoria e a receptividade do gabinete; matéria decorre da Resolução 726/2020, de sua relatoria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha integralmente",
+     "ts": "2:02:18",
+     "justificativa": "reconhece argumentos de ambos os lados (500 MHz x 1200 MHz); acompanha levar toda a faixa à consulta pública",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Abraão (nome como dito na legenda; fora da lista do config)",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:03:35",
+     "justificativa": "decisão pró-competitiva, harmonizada nas Américas, referenda decisão anterior do Conselho; anuncia voto escrito",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (proclama a consulta pública)",
+     "ts": "2:07:36",
+     "justificativa": "elogia o diálogo entre gabinetes e a avocação da matéria pelo Conselho; faz brincadeira de pedir vista, sem efeito, e proclama",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes e termos técnicos podem estar errados; a legenda cita Conselheiro «Abraão» (relator do item 2), que não consta da lista do config da agência; registrado como dito.",
+  "Presidente não nomeado na legenda; atribuído a Leonardo Euler (Presidente de 05/11/2018 a 04/11/2021 em mandatos.json; a legenda cita «Presidente Leonardo»), confiança media.",
+  "Numeração dos itens segue a pauta falada (item 2 e item 1); número do processo do item 2 reconstruído da legenda (53500 017 495 2019), possivelmente incompleto.",
+  "Nenhuma menção ao voto de Euler no item 2 além da proclamação; ts de votos de seguidores aproximados.",
+  "Sustentações orais: Ana Cláudia Oliveira (TIM), José Lessa (Telefônica/Vivo), Floriano de Azevedo Marques Neto (Claro), de 0:15 a ~0:35."
+ ]
+}

@@ -1,0 +1,502 @@
+{
+ "meta": {
+  "video_id": "ap2CQ-MK_mk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "888",
+  "data": "2020-08-06",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Leonardo Euler (Presidente)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino",
+   "Raphael Garcia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão de cerca de 2h36 (encerrada ~2:36); próxima reunião em 27/08/2020.",
+   "Boas-vindas ao Conselheiro Raphael Garcia (primeira reunião); aprovadas as atas da 887 e da 9ª extraordinária.",
+   "Falha técnica de câmera por alguns minutos (~0:05).",
+   "Inversão de pauta: itens 1 a 4 (TV Live/Fox) deixados para o final a pedido de Aquino.",
+   "Sustentações orais nos itens 3 (Fox) e 4 (Top Sports)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco",
+   "ts": "0:10:19",
+   "processo": "",
+   "interessado": "vários",
+   "assunto": "Itens aprovados em bloco por unanimidade sem leitura (itens da pauta de Aquino, Campelo, Moreira e Garcia, p.ex. 5, 12, 14, 20, 22, 27, 31-33, 53, 55, 61-66, 67-80) e pedidos de prorrogação de prazo de vista (pedidos de vista 1, 4 e 6)",
+   "tema": [
+    "regulação normativa",
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "institucional"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada (anunciado como aprovado por unanimidade pela secretaria)",
+   "resumo_voto": "A secretária anunciou os itens aprovados por unanimidade e os pedidos de vista 1 e 4 (Aquino, prorrogação de 60 dias) e 6 (prorrogação de 120 dias, falta do relator). Aquino registrou que seu item 6 (Claro, descumprimento de compromissos de abrangência do edital 02/2017) foi aprovado com conversão de multa de cerca de 4 milhões em obrigação de fazer (4G em cinco localidades de AL, PI e PE). Presidente pediu que a agenda regulatória (guilhotina regulatória, item 47) volte ao Conselho para consulta pública.",
+   "votos": []
+  },
+  {
+   "id": "Vista 2",
+   "ts": "0:19:05",
+   "processo": "53500.006234/2006-94",
+   "interessado": "Superchip Comércio e Serviços de Telecomunicações Ltda",
+   "assunto": "Extinção por cassação da autorização do Serviço Móvel Especializado (SME); vista de Vicente Aquino da reunião 887",
+   "tema": [
+    "fiscalização e sanções",
+    "extinção de outorga",
+    "serviço móvel especializado",
+    "pandemia"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Voto-vista de Aquino acompanha integralmente o relator: extinção da outorga com efeitos em 60 dias para migração dos usuários; sem razão para estender prazo (440 clientes em 2014, serviço móvel dispensa visita técnica).",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "0:20:39",
+     "justificativa": "Concorda com a extinção e com a modulação de 60 dias; pediu vista por similitude com caso de Campelo e considera o prazo de 60 dias adequado à pandemia.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, mantém o voto",
+     "ts": "0:29:34",
+     "justificativa": "Parabeniza Aquino e mantém integralmente seu voto.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "0:29:47",
+     "justificativa": "Acompanha o relator, com as vênias ao voto-vista de Aquino.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:29:55",
+     "justificativa": "Acompanha as duas matérias (itens 2 e 3).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "0:30:05",
+     "justificativa": "Acompanha na integralidade a proposição do relator (voto do presidente inferido).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "Vista 3",
+   "ts": "0:20:39",
+   "processo": "",
+   "interessado": "Transit do Brasil S.A.",
+   "assunto": "PADO por não recolhimento da TFF de 2014; recurso administrativo contra extinção de outorga de STFC; vista de Aquino da reunião 887",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "extinção de outorga",
+    "STFC",
+    "pandemia"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "provido/negado (sem divergência): conhecido e negado provimento ao recurso, mantendo extinção da outorga de STFC",
+   "resumo_voto": "Julgado em conjunto com o item 2: extinção da outorga com efeitos em 60 dias; usuários de STFC podem portar números e a maioria dos produtos da Transit é SCM, sem demissões por si só.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "0:20:39",
+     "justificativa": "Mesma fundamentação do item 2; acompanha integralmente o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, mantém o voto",
+     "ts": "0:29:34",
+     "justificativa": "Mantém integralmente seu voto.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "0:29:47",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:29:55",
+     "justificativa": "Acompanha as duas matérias.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "0:30:05",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "28",
+   "ts": "0:30:55",
+   "processo": "53500.001619/2019-01",
+   "interessado": "Anatel (interno)",
+   "assunto": "Proposta de reorganização dos colegiados da Anatel (recria 10 colegiados e extingue 2; item 50 da agenda regulatória 2019/2020; Decreto 9.759/2019)",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "institucional",
+    "colegiados"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Aprova resolução que recria CDUST? (siglas incertas), comitê de prestadores de pequeno porte, GIPAC, GGR e outros, e extingue dois comitês criados em 1998-1999 (defesa da ordem econômica e universalização), cujas atribuições passaram a superintendências.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, aprova",
+     "ts": "0:31:00",
+     "justificativa": "Propõe a minuta de resolução que recria 10 colegiados e extingue 2, após consultas públicas 31 e 32.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:39:30",
+     "justificativa": "Manifesta total alinhamento com a proposta e elogia a apresentação do gabinete (atribuição ao falante inferida).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:40:47",
+     "justificativa": "Parabeniza o relator e a SPR; acompanha integralmente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:41:00",
+     "justificativa": "Acompanha integralmente o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "0:41:18",
+     "justificativa": "Promulga a aprovação nos termos do relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "Vista 5",
+   "ts": "0:42:10",
+   "processo": "53500.002609/2012-94",
+   "interessado": "Tech Cable do Brasil Sistemas de Telecomunicações Ltda",
+   "assunto": "Extinção por decurso de prazo da outorga de TV a cabo na APS de Petrópolis (RJ) e pedido de suspensão de prazo dos atos 9.846 e 9.847; vista de Campelo da reunião 887",
+   "tema": [
+    "extinção de outorga",
+    "TV a cabo",
+    "fiscalização e sanções",
+    "pandemia",
+    "análise consequencialista"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por maioria (vencido: Vicente Aquino)",
+   "resumo_voto": "Voto-vista de Campelo prevaleceu: extinção em 60 dias da notificação, sem vincular o prazo ao fim da calamidade; pedidos de suspensão recebidos como direito de petição e indeferidos. Aquino (relator) defendia diferir os efeitos por causa da pandemia.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista: diverge do relator (prevaleceu)",
+     "ts": "0:42:30",
+     "justificativa": "Discorda da avaliação consequencialista de condicionar o prazo ao fim da calamidade; empresa em situação irregular desde 2017, sucessivos pedidos de dilação e sinais de incapacidade econômica; extinção com efeitos em 60 dias.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, vencido",
+     "ts": "0:58:00",
+     "justificativa": "Concorda com a extinção, mas atribui peso absoluto à pandemia e ao risco aos usuários e defende diferir os efeitos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o voto-vista (Campelo)",
+     "ts": "1:00:30",
+     "justificativa": "Respeita o relator, mas acompanha o voto-vista de Campelo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o voto-vista (Campelo)",
+     "ts": "1:01:00",
+     "justificativa": "Acompanha o voto-vista de Campelo pelos argumentos apresentados.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o voto-vista (Campelo)",
+     "ts": "1:02:00",
+     "justificativa": "Pede vênia ao relator e acompanha integralmente o voto de Campelo.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "Vista 7",
+   "ts": "1:03:27",
+   "processo": "53500.002418/2016",
+   "interessado": "Claro S.A.",
+   "assunto": "Pedido de reconsideração contra o Acórdão 20/2019 (prorrogação de direito de uso de radiofrequência associada ao STFC; atos 820 e 821 de 07/02/2019); vista de Campelo",
+   "tema": [
+    "recursos administrativos",
+    "radiofrequência",
+    "STFC",
+    "prorrogação de outorga"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "Relator propõe converter a deliberação em diligência de 30 dias à área técnica para informações atualizadas sobre a projeção de queda do STFC nos próximos anos; demais conselheiros de acordo.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator: propõe converter em diligência",
+     "ts": "1:03:50",
+     "justificativa": "Diligência de 30 dias para projeção da queda do STFC.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator",
+     "ts": "1:04:40",
+     "justificativa": "De acordo com a diligência (falante inferido).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:04:45",
+     "justificativa": "De acordo com a diligência (falante inferido).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Raphael Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:04:50",
+     "justificativa": "De acordo com a diligência.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "1:05:00",
+     "justificativa": "Promulga a conversão em diligência.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "54",
+   "ts": "1:05:23",
+   "processo": "53500.043916/2018",
+   "interessado": "Boaventura Empresa de Serviço de Acesso Condicionado Ltda",
+   "assunto": "Recurso contra o ato 6752/2018 que fixou o preço público (R$ 1,74 milhão) da prorrogação do direito de uso de radiofrequência do SEAC (adaptação do serviço de TV por assinatura, Porto Alegre)",
+   "tema": [
+    "recursos administrativos",
+    "preço público",
+    "radiofrequência",
+    "SEAC",
+    "correção monetária"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "pedido de vista (Emmanoel Campelo, atribuição incerta)",
+   "resumo_voto": "Relator propõe conhecer e negar provimento (sem nulidade: notificação regular via ofício a Curitiba; preços calculados por empresa) e reformar de ofício o preço atualizando o valor inicial pelo IGP-DI até 23/10/2018 e pela Selic depois, em vez do IPCA sugerido pela PFE. Houve pedido de vista de um conselheiro.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, nega provimento e reforma de ofício",
+     "ts": "1:13:00",
+     "justificativa": "IGP-DI e Selic como critérios de atualização; metodologia de cálculo definida em processo anterior e não é objeto do recurso.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "1:17:48",
+     "justificativa": "Pedido de vista (autor do pedido não nomeado no trecho; atribuído pelo encerramento, que consigna vistas a Campelo).",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "ts": "1:19:01",
+   "processo": "53500.022476/2019",
+   "interessado": "Anatel (tomada de subsídios); denúncias da Claro contra Fox e Top Sports",
+   "assunto": "Tomada de subsídios para enquadramento regulatório da TV linear por assinatura pela internet (TV Live): SVA ou SeAC",
+   "tema": [
+    "regulação normativa",
+    "TV por assinatura",
+    "SeAC",
+    "serviço de valor adicionado",
+    "OTT",
+    "liberdade econômica"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator vota por declarar que a TV Live se enquadra como serviço de valor adicionado, determinar em 30 dias proposta de revisão/suspensão cautelar de dispositivos do SeAC sem base legal, tratar com a Ancine e encaminhar ao Ministério das Comunicações. Campelo pediu vista; antes disso o presidente esclareceu que nunca antecipou posição sobre serviços lineares.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova (TV Live é SVA)",
+     "ts": "1:36:00",
+     "justificativa": "Análise consequencialista (art. 20 LINDB), Lei de Liberdade Econômica e boas práticas OCDE levam ao enquadramento como SVA; reconhece assimetria com o SeAC e propõe reduzir o peso regulatório do SeAC.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "2:31:53",
+     "justificativa": "Esclarece que não antecipou posição sobre TV linear e antecipa pedido de vista.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha o relator",
+     "ts": "2:35:41",
+     "justificativa": "Consigna voto acompanhando o relator, que acolheu sugestões de seu gabinete; diz que a Anatel perde protagonismo com a demora (atribuição do falante incerta).",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "1:19:01",
+   "processo": "53500.025733/2019",
+   "interessado": "Claro S.A.; TAP Brasil; MPA-LA; Abert; Abratel",
+   "assunto": "Recursos contra o despacho decisório cautelar 128/2019 (Fox: autenticação de assinantes do SeAC)",
+   "tema": [
+    "recursos administrativos",
+    "medida cautelar",
+    "TV por assinatura",
+    "SeAC",
+    "OTT"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator vota por conhecer e negar provimento aos recursos, revogar de ofício a cautelar e arquivar, por exaurimento da finalidade.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova",
+     "ts": "2:22:37",
+     "justificativa": "Se TV Live é SVA, cautelar perde objeto; arquiva nos termos do art. 52 da LPA.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "2:31:53",
+     "justificativa": "Pedido de vista consignado ao final.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:19:01",
+   "processo": "53500.056470/2018",
+   "interessado": "Fox Latin American Channels do Brasil; Claro S.A.",
+   "assunto": "Denúncia da Claro contra a Fox por oferta de canais lineares pela internet (sustentação oral Dra. Leonor Cristófaro Cotait)",
+   "tema": [
+    "fiscalização e sanções",
+    "TV por assinatura",
+    "SeAC",
+    "OTT",
+    "sustentação oral"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator vota por indeferir os pedidos da Claro e arquivar o feito. Sustentação da Fox pede súmula declarando SVA e revogação da cautelar.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova",
+     "ts": "2:22:37",
+     "justificativa": "Indefere pedidos da Claro e arquiva.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "2:31:53",
+     "justificativa": "Pedido de vista consignado ao final.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:19:01",
+   "processo": "53500.057279/2018",
+   "interessado": "Top Sports Ventures Ltda (Turner); Claro S.A.",
+   "assunto": "Denúncia da Claro contra a Top Sports por oferta de canais lineares pela internet (sustentação oral Dr. Tomaz Paiva)",
+   "tema": [
+    "fiscalização e sanções",
+    "TV por assinatura",
+    "SeAC",
+    "OTT",
+    "sustentação oral"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Relator vota por indeferir os pedidos da Claro e arquivar. Sustentação da Turner invoca liberdade econômica e ausência de controvérsia de que streaming não é telecomunicação.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator, aprova",
+     "ts": "2:22:37",
+     "justificativa": "Indefere pedidos da Claro e arquiva.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "2:31:53",
+     "justificativa": "Pedido de vista consignado ao final.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "13, 21, 29, 30, 60, 68, 69, 71, 74, 78",
+   "motivo": "Destacados por conselheiros para retirada de pauta (Aquino 13 e 21; Campelo 29 e 30; Moreira 60; Garcia 68, 69, 71, 74, 78); resultado formal não detalhado na legenda"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; nomes, números de processo e siglas incertos (p.ex. siglas dos colegiados no item 28; processos dos itens Vista 3 e 28).",
+  "Presidente não nomeado nos votos: Leonardo Euler (de Moraes) presidia a sessão, citado pelo relator como presidente; votos atribuídos a ele com confiança media por inferência.",
+  "Votos de seguidores têm ts aproximado; atribuição de falantes em trechos sem nome é inferida (item 28: Vicente Aquino baixa; item Vista 7: aquiescências).",
+  "Pedido de vista do item 54: autor não nomeado na legenda; atribuído a Campelo apenas por inferência.",
+  "Nos itens 1-4 apenas o relator votou; Campelo pediu vista; voto de Moisés Moreira incerto.",
+  "Itens aprovados em bloco listados de forma aproximada; o pedido de vista 6 e os pedidos 1 e 4 tiveram prorrogação aprovada sem detalhes legíveis.",
+  "Data na fala de abertura diz cinco de agosto; cabeçalho indica 06/08/2020."
+ ]
+}

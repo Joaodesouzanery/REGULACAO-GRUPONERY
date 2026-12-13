@@ -1,0 +1,241 @@
+{
+ "meta": {
+  "video_id": "fQNGSqbc7sg",
+  "fonte": "legenda automática do YouTube sem marcação de falantes; falantes inferidos pelo contexto; ts = tempo do vídeo (aprox.)",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "846",
+  "data": "2018-03-22",
+  "formato": "presencial (sessão transmitida)",
+  "presidente_da_sessao": "Juarez Quadros (Presidente do Conselho Diretor; inferido de mandatos.json, presidente de 06/10/2016 a 04/11/2018)",
+  "diretores_presentes": [
+   "Juarez Quadros",
+   "Emmanoel Campelo",
+   "Otavio Rodrigues"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aprovadas as atas das reuniões 844 e 845. Sem pedidos de manifestação oral. Presidente destacou 1.1 a 1.4; Campelo 2.10 e 2.11; Otavio 4.10 e 4.11. Próxima reunião em 05/04/2018."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1-2.9",
+   "ts": "0:02:27",
+   "assunto": "Itens do bloco do conselheiro Emmanoel Campelo aprovados por unanimidade sem leitura (2.1 a 2.9)",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado sem divergência registrada (a secretaria informa aprovação por unanimidade)",
+   "resumo_voto": "Bloco aprovado sem leitura.",
+   "votos": [],
+   "processo": null,
+   "interessado": null
+  },
+  {
+   "id": "4.1-4.9",
+   "ts": "0:02:34",
+   "assunto": "Itens do bloco do conselheiro Otavio Rodrigues aprovados por unanimidade sem leitura (4.1 a 4.9)",
+   "tema": [
+    "bloco"
+   ],
+   "relator": "Otavio Rodrigues",
+   "resultado": "aprovado sem divergência registrada (a secretaria informa aprovação por unanimidade)",
+   "resumo_voto": "Bloco aprovado sem leitura.",
+   "votos": [],
+   "processo": null,
+   "interessado": null
+  },
+  {
+   "id": "1.1",
+   "ts": "0:02:58",
+   "interessado": "Companhia de Telecomunicações do Brasil Central (CTBC)",
+   "assunto": "Recurso administrativo contra decisão da superintendência que aplicou multa de cerca de R$ 9,07 milhões por infração ao Regulamento de Controle de Bens Reversíveis (Res. 447/2006); processo com vista do presidente na reunião 837 e prorrogação na 838",
+   "tema": [
+    "bens reversíveis",
+    "recursos administrativos",
+    "fiscalização e sanções (multa)"
+   ],
+   "relator": "Igor Vilas Boas de Freitas (nome como dito: «conselheiro de Freitas»; fora da lista)",
+   "resultado": "convertido em diligência",
+   "resumo_voto": "O presidente, após vista, propõe converter o julgamento em diligência por 120 dias para que a superintendência reveja as planilhas e, se identificar possível agravamento da sanção, notifique a parte para alegações e ouça a procuradoria antes do mérito.",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "voto-vista: converte em diligência por 120 dias",
+     "ts": "0:03:20",
+     "confianca": "media",
+     "justificativa": "reanálise das planilhas pela superintendência; se houver possibilidade de agravamento, notificar a interessada e ouvir a procuradoria"
+    }
+   ],
+   "processo": null
+  },
+  {
+   "id": "1.2",
+   "ts": "0:05:56",
+   "interessado": "Sercomtel S.A. Telecomunicações",
+   "assunto": "Solicitação de anuência prévia para desvinculação de imóvel da relação de bens reversíveis; processo com vista do presidente",
+   "tema": [
+    "bens reversíveis"
+   ],
+   "relator": "Igor Vilas Boas de Freitas (inferido; legenda diz «a nível de início»)",
+   "resultado": "sobrestado/adiado (prorrogação de vista por 120 dias)",
+   "resumo_voto": "Presidente pede prorrogação de vista por 120 dias, concedida (junto com 1.3 e 1.4).",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "pede prorrogação de vista (120 dias)",
+     "ts": "0:07:20",
+     "confianca": "media"
+    }
+   ],
+   "processo": null
+  },
+  {
+   "id": "1.3",
+   "ts": "0:06:10",
+   "interessado": "Oi S.A.",
+   "assunto": "Pedido de ratificação de indispensabilidade de bem imóvel (lote 40, loteamento Besouro, Camaragibe/PE); processo com vista do presidente",
+   "tema": [
+    "bens reversíveis"
+   ],
+   "relator": "Otavio Rodrigues (conforme legenda; incerto)",
+   "resultado": "sobrestado/adiado (prorrogação de vista por 120 dias)",
+   "resumo_voto": "Prorrogação de vista por 120 dias.",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "pede prorrogação de vista (120 dias)",
+     "ts": "0:07:20",
+     "confianca": "media"
+    }
+   ],
+   "processo": null
+  },
+  {
+   "id": "1.4",
+   "ts": "0:06:30",
+   "interessado": "Telemar Norte Leste S.A.",
+   "assunto": "Solicitação de retificação de indispensabilidade de bem imóvel; processo com vista do presidente",
+   "tema": [
+    "bens reversíveis"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "sobrestado/adiado (prorrogação de vista por 120 dias)",
+   "resumo_voto": "Prorrogação de vista por 120 dias.",
+   "votos": [
+    {
+     "diretor": "Juarez Quadros",
+     "voto": "pede prorrogação de vista (120 dias)",
+     "ts": "0:07:20",
+     "confianca": "media"
+    }
+   ],
+   "processo": null
+  },
+  {
+   "id": "2.10",
+   "ts": "0:07:38",
+   "interessado": "Telemar Norte Leste S.A.",
+   "assunto": "Pedido de reconsideração contra decisão do Conselho Diretor (despacho 3489/2011); vista do conselheiro Campelo",
+   "tema": [
+    "recursos administrativos",
+    "pedido de reconsideração"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "sobrestado/adiado (prorrogação de vista por 120 dias)",
+   "resumo_voto": "Campelo pede prorrogação de vista por 120 dias para melhor análise; concedida.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede prorrogação de vista (120 dias)",
+     "ts": "0:08:15",
+     "confianca": "alta",
+     "justificativa": "melhor análise do processo"
+    }
+   ],
+   "processo": null
+  },
+  {
+   "id": "2.11",
+   "ts": "0:08:34",
+   "interessado": "Brasil Telecom S.A.",
+   "assunto": "Pedido de reconsideração contra decisão do Conselho Diretor (despacho 6188/2011); vista do conselheiro Campelo",
+   "tema": [
+    "recursos administrativos",
+    "pedido de reconsideração"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "sobrestado/adiado (prorrogação de vista por 120 dias)",
+   "resumo_voto": "Campelo pede prorrogação de vista por 120 dias; concedida.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede prorrogação de vista (120 dias)",
+     "ts": "0:09:00",
+     "confianca": "alta"
+    }
+   ],
+   "processo": null
+  },
+  {
+   "id": "4.10",
+   "ts": "0:09:19",
+   "interessado": "Grupo Oi",
+   "assunto": "Consulta ao Conselho Diretor sobre alienação de imóvel ligada a operação de financiamento por CRI; vista do conselheiro Otavio Rodrigues",
+   "tema": [
+    "bens reversíveis",
+    "consulta"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "sobrestado/adiado (prorrogação de vista por 90 dias)",
+   "resumo_voto": "Otavio Rodrigues pede prorrogação de vista por 90 dias, com compromisso de trazer antes; concedida.",
+   "votos": [
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "pede prorrogação de vista (90 dias)",
+     "ts": "0:16:56",
+     "confianca": "alta",
+     "justificativa": "compromete-se a trazer antes dos 90 dias"
+    }
+   ],
+   "processo": null
+  },
+  {
+   "id": "4.11",
+   "ts": "0:11:13",
+   "assunto": "Regulamento/norma do serviço de TV a cabo (adaptação de outorga ao SeAC; compromissos de atendimento por outras tecnologias); voto-vista do conselheiro Otavio Rodrigues",
+   "tema": [
+    "regulação normativa",
+    "TV por assinatura / SeAC",
+    "adaptação de outorga"
+   ],
+   "relator": "Aníbal Diniz",
+   "resultado": "proclamação não localizada",
+   "resumo_voto": "Otavio Rodrigues acolhe o voto do relator com alteração no art. 35 (quatro novos parágrafos): serviço de TV a cabo segue a lei 9.472/97 e as outorgas até o prazo ou adaptação; adaptação permitida, compromissos de atendimento podem ser cumpridos por outras tecnologias; trata de processos não instaurados, em tramitação, pendentes no Conselho e com trânsito em julgado; preserva sancionamento por infrações anteriores à adaptação. Fala de soberania do ato regulamentar.",
+   "votos": [
+    {
+     "diretor": "Otavio Rodrigues",
+     "voto": "voto-vista: acolhe o voto do relator com modificações",
+     "ts": "0:11:13",
+     "confianca": "media",
+     "justificativa": "liberar novas tecnologias para cumprir obrigações editalícias; infrações até a vigência continuam sancionáveis; regras transitórias por situação processual"
+    }
+   ],
+   "processo": null,
+   "interessado": null
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda sem marcação de falantes; ts aproximados (reunião curta, ~17 min).",
+  "Presidente não nomeado na legenda: atribuído a Juarez Quadros por mandatos.json (confianca media).",
+  "Presença de Aníbal Diniz e demais conselheiros não confirmada na legenda (relator de 4.10/4.11 citado, mas sem fala identificada); só 3 conselheiros com fala identificada.",
+  "Relatores originais de vistas (Igor Vilas Boas de Freitas, Aníbal Diniz, Leonardo Euler) deduzidos de nomes distorcidos da legenda («Freitas», «a nível de início», «Morante»); Igor de Freitas não consta da lista do config.",
+  "Numeração 4.10/4.11 confusa na legenda: Otavio inverteu a ordem; atribuído 4.11 ao processo de TV a cabo e 4.10 à consulta Grupo Oi.",
+  "Fim do 4.11 ambíguo: não há proclamação clara (possível novo pedido de vista por outro conselheiro).",
+  "Processos e valores só como lidos na legenda; sem números de processo."
+ ]
+}

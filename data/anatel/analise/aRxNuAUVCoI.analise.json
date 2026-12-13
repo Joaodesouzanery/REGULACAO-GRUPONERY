@@ -1,0 +1,436 @@
+{
+ "meta": {
+  "video_id": "aRxNuAUVCoI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; só há um marcador de tempo no texto, os ts foram localizados na transcrição bruta; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "879",
+  "data": "2019-11-07",
+  "formato": "presencial (Conselho Diretor)",
+  "presidente_da_sessao": "Leonardo Euler (Presidente do Conselho Diretor)",
+  "diretores_presentes": [
+   "Leonardo Euler",
+   "Emmanoel Campelo",
+   "Moisés Moreira",
+   "Vicente Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Primeira reunião transmitida ao vivo no YouTube; próxima prevista em 12/12/2019.",
+   "Aníbal Diniz já deixou o cargo (despedida citada); relator de dois itens com vista.",
+   "Sessão de cerca de 3h30; só 4 conselheiros atuando."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta",
+   "ts": "0:01:27",
+   "processo": null,
+   "interessado": null,
+   "assunto": "Informes extrapauta: operação contra rádios piratas em São Paulo (placa à Secretaria de Segurança Pública), 22 anos da Anatel e homenagens a ex-conselheiros, diálogo com o BID sobre financiamento de pequenos prestadores, adesão da Anatel ao acordo CNJ/Ministério da Justiça (consumidor.gov), despedida de Aníbal Diniz",
+   "tema": [
+    "institucional",
+    "fiscalização (rádios piratas)",
+    "pequenos prestadores / financiamento",
+    "consumidor / autocomposição"
+   ],
+   "relator": null,
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Registros dos conselheiros Moisés Moreira, Vicente Aquino, do Presidente e de Campelo (comitê de pequeno porte); sem votação.",
+   "votos": []
+  },
+  {
+   "id": "bloco-vistas",
+   "ts": "0:26:09",
+   "processo": null,
+   "interessado": null,
+   "assunto": "Aprovação da ata da 878ª reunião e bloco de pedidos de prorrogação de prazo de vista, de diligência e de relatoria (itens das pautas dos conselheiros), aprovados sem leitura",
+   "tema": [
+    "institucional",
+    "prazos regimentais"
+   ],
+   "relator": null,
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "A secretária anunciou aprovados por unanimidade os pedidos de prorrogação (vistas de 120 e 60 dias, diligência de 45 dias, relatoria de 60 dias) das pautas do Presidente, de Aquino, Campelo e Moisés; houve inversão de pauta para julgar primeiro o item 23 (sustentação oral).",
+   "votos": []
+  },
+  {
+   "id": "23",
+   "ts": "0:31:30",
+   "processo": "53500.021605/2018 (número parcial na legenda)",
+   "interessado": "Grupo Oi (Telemar Norte Leste e outras)",
+   "assunto": "Pedido de anulação do Acórdão 507/2017 (que rejeitou o TAC 2 e revogou de ofício o Acórdão 202/2016 do TAC 1), cumulado com cautelar; sustentação oral do advogado Sherman Christi Miranda e Silva",
+   "tema": [
+    "TAC (termo de ajustamento de conduta)",
+    "recuperação judicial",
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "Oi"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "provido/negado (sem divergência): pedido de anulação negado; acórdão 507/2017 mantido",
+   "resumo_voto": "Relator nega a anulação: sem prejudicialidade com o processo de 2009; o regulamento de TAC permite não admitir por conveniência e oportunidade; a capacidade econômico-financeira da Oi em recuperação judicial justificava a rejeição; análise financeira também foi feita para Algar e TIM; argumentos novos da tribuna não constam dos autos. Colegiado acompanhou; Aquino e Campelo ressalvaram que outras soluções (obrigação de fazer) podem ser exploradas.",
+   "votos": [
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator, nega o pedido de anulação",
+     "ts": "0:36:30",
+     "justificativa": "conveniência e oportunidade (art. 6º, VII do regulamento de TAC), risco financeiro da Oi, ausência de nulidade e isonomia na análise financeira",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:53:27",
+     "justificativa": "acompanha pela conveniência e oportunidade que o regulamento confere ao Conselho",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o relator, com ressalva",
+     "ts": "0:54:39",
+     "justificativa": "vê a decisão de 2017 como precipitada e lamenta a barreira do regulamento a reavaliar o TAC, mas acompanha; apela por soluções alternativas como obrigações de fazer",
+     "tom": "pesar",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator",
+     "ts": "1:03:05",
+     "justificativa": "acompanha pelas razões do relator; promulga a decisão",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV-3",
+   "ts": "1:03:24",
+   "processo": "53500.0024.../2018 (número parcial)",
+   "interessado": "Claro S.A.",
+   "assunto": "Pedido de reconsideração contra o acórdão de fevereiro de 2019 (atos 820 e 821) sobre prorrogação do direito de uso de radiofrequências da faixa de 1,9 GHz (banda S) associadas ao STFC; voto-vista do Presidente; relator Moisés Moreira (reunião 880)",
+   "tema": [
+    "outorga de espectro",
+    "prorrogação de radiofrequência",
+    "banda S",
+    "STFC",
+    "recursos administrativos",
+    "Claro"
+   ],
+   "relator": "Moisés Moreira",
+   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resumo_voto": "Voto-vista do Presidente: conhecer e negar provimento à reconsideração, mantendo prorrogação por 5 anos (e não 20) pela necessidade de mudança de destinação da banda S (LGT art. 167, §2º; parecer da PFE), ratificando o ato 821. Campelo, vencido na decisão original, pede vista para voto escrito; Aquino ainda sem convicção.",
+   "votos": [
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "voto-vista: conhecer e negar provimento (mantém 5 anos)",
+     "ts": "1:04:12",
+     "justificativa": "STFC em declínio, banda S harmonizada para MSS/SMP, wireless local loop incompatível, parecer da PFE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "pede vista",
+     "ts": "1:27:10",
+     "justificativa": "quer voto fundamentado por escrito; manteve a posição de ter ficado vencido por defender não prorrogar ou uso secundário",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "sem posição formada (não vota)",
+     "ts": "1:27:52",
+     "justificativa": "ainda não formou convicção sobre tratar a prorrogação como direito adquirido",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "relator (proposta anterior de 20 anos; não vota nesta sessão)",
+     "ts": "1:28:30",
+     "justificativa": "comenta que há quase dois milhões de usuários",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PV-4",
+   "ts": "1:29:47",
+   "processo": "53500.008664/2007 (número parcial)",
+   "interessado": "Telemar Norte Leste (grupo Oi)",
+   "assunto": "Pedido de autorização prévia para investimentos possivelmente não amortizáveis no contrato de concessão do STFC (bens reversíveis, indenização ao fim da concessão); voto-vista de Vicente Aquino",
+   "tema": [
+    "bens reversíveis",
+    "concessão do STFC",
+    "indenização",
+    "TCU",
+    "Oi"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "convertido em diligência (60 dias)",
+   "resumo_voto": "Voto-vista de Aquino: converter em diligência por 60 dias para a SCO notificar a Oi (15 dias) a identificar os bens a adquirir (comutação, transmissão, torres, sem bens de massa), datas de compra, relação das obras em imóveis com a continuidade do serviço e separar bens de universalização, em linha com o Acórdão 2142/2019 do TCU.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: converte em diligência por 60 dias",
+     "ts": "1:36:43",
+     "justificativa": "rastreabilidade dos bens reversíveis e críticas do TCU ao controle da Anatel",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha (converte em diligência)",
+     "ts": "1:38:33",
+     "justificativa": "promulga a conversão em diligência por 60 dias",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV-5",
+   "ts": "1:38:44",
+   "processo": "53500.010293/2012 (número parcial)",
+   "interessado": "Telemar Norte Leste S.A. (grupo Oi)",
+   "assunto": "Recurso contra o Despacho Cautelar 634/2013 (SCO) que impediu a transmissão de imóvel reversível em Belo Horizonte desapropriado pelo Estado de MG para o TJMG; relator Aníbal Diniz; vistas de Moisés Moreira e Vicente Aquino",
+   "tema": [
+    "bens reversíveis",
+    "desapropriação",
+    "concessão do STFC",
+    "recursos administrativos",
+    "medida cautelar",
+    "Oi"
+   ],
+   "relator": "Aníbal Diniz (já fora da Anatel; relator original)",
+   "resultado": "provido/negado (sem divergência): recurso conhecido e negado provimento, nos termos do voto-vista de Moisés com acréscimos de Aquino",
+   "resumo_voto": "Relator original propunha dar provimento e revogar o cautelar; Moisés divergiu (nega provimento, manda apurar cumprimento, ciência à PFE). Aquino, em voto-vista, acompanha Moisés: desapropriação é alienação de bem reversível e exige anuência prévia (LGT art. 101, RCBR art. 15); depósito de indenização em conta vinculada; incluir o imóvel e outro da Praça Milton Campos no levantamento do Acórdão 2142/2019 do TCU.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: acompanha Moisés Moreira com acréscimos; nega provimento",
+     "ts": "2:14:45",
+     "justificativa": "desapropriação equivale a alienação de bem reversível; anuência prévia exigida; teoria dos poderes implícitos; TCU",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "voto-vista divergente anterior; mantém o voto com os acréscimos de Aquino",
+     "ts": "2:17:40",
+     "justificativa": "nega provimento ao recurso, apuração de descumprimento do cautelar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "acompanha o voto-vista de Moisés com os acréscimos de Aquino",
+     "ts": "2:17:53",
+     "justificativa": "elogia o voto de Aquino, que enriqueceu a decisão",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha (promulga: nega provimento nos termos do voto-vista de Moisés e demais providências de Aquino)",
+     "ts": "2:18:56",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "ts": "2:19:10",
+   "processo": "53500.017489/2012 (número parcial)",
+   "interessado": "Telemar Norte Leste S.A. em recuperação judicial (Oi)",
+   "assunto": "Recurso contra multa por descumprimento do Regulamento Geral de Portabilidade (art. 13, I): funcionários terceirizados se passando por clientes para cancelar portabilidade (GVT); multa de R$ 6.892.915,36",
+   "tema": [
+    "portabilidade numérica",
+    "fiscalização e sanções",
+    "multa",
+    "recursos administrativos",
+    "Oi"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (Moisés Moreira; atribuição incerta)",
+   "resumo_voto": "Relator propõe conhecer, negar provimento (infração sistêmica, responsabilidade por terceirizados, sem atenuantes) e reformar de ofício a multa para R$ 6.362.691,10 por erro no fator de tempo.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, nega provimento e reforma de ofício a multa",
+     "ts": "2:19:35",
+     "justificativa": "infração sistêmica, culpa in eligendo/vigilando, erro de cálculo no fator de tempo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede vista",
+     "ts": "2:29:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "ts": "2:29:13",
+   "processo": "53500.026077/2013 (número parcial)",
+   "interessado": "Claro S.A. (sucessora da NET)",
+   "assunto": "Recurso contra multa por descumprimento do carregamento obrigatório de canais no SeAC (Res. 581/2012); multa de R$ 718.421,47 com reforma de ofício para R$ 1.186.029,53 (reformatio in pejus)",
+   "tema": [
+    "TV por assinatura (SeAC)",
+    "fiscalização e sanções",
+    "multa",
+    "reformatio in pejus",
+    "recursos administrativos",
+    "Claro"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "pedido de vista (atribuição incerta)",
+   "resumo_voto": "Relator rejeita prescrição intercorrente, mantém a infração e agrava a multa de ofício usando a ROL da sucessora com ponderação pela realidade da incorporada; cita a Súmula 22 (reformatio in pejus) e o parecer da PFE.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "relator, nega provimento e reforma de ofício (agrava) a multa",
+     "ts": "2:29:36",
+     "justificativa": "ROL da sucessora com ponderação; Súmula 22 permite agravar com contraditório",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede vista",
+     "ts": "2:41:54",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "PV-10",
+   "ts": "2:43:23",
+   "processo": "53500.013443/2019 (número parcial)",
+   "interessado": "Claro S.A. e Hispamar Satélites S.A.",
+   "assunto": "Pedido de revisão do prazo de vigência dos direitos de exploração de satélite brasileiro (PVSS/SPV 1/98 e 2/98) para estendê-los a 31/12/2025, alinhando ao fim da concessão do STFC; relator Vicente Aquino; vista de Campelo",
+   "tema": [
+    "satélite",
+    "direito de exploração de satélite",
+    "prazo de vigência",
+    "preço público",
+    "STFC",
+    "Claro"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por maioria (vencido: Vicente Aquino); pedido da Claro e Hispamar indeferido (ementa lida na legenda diz nos termos da análise do relator: verificar)",
+   "resumo_voto": "Voto-vista de Campelo diverge: acompanha apenas o item 6.1 (petições extemporâneas) e indefere o pleito; art. 207 da LGT impõe prazo final de 2005 e prorrogação até 2020; sem vinculação jurídica com o contrato do STFC; atos jurídicos perfeitos; pedido oportunista após 14 anos; preço público do RCPP/2018 não é retroativo. Moisés e o Presidente acompanham a divergência (três votos).",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator (propunha estender prazos; vencido)",
+     "ts": "2:44:41",
+     "justificativa": "relator do pedido, vencido pela divergência",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista divergente: indefere o pleito",
+     "ts": "2:45:02",
+     "justificativa": "legalidade estrita (LGT art. 207 e 172), sem vinculação com o STFC, ato jurídico perfeito, preço público não retroativo, parecer da PFE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "acompanha a divergência de Campelo",
+     "ts": "3:15:14",
+     "justificativa": "já havia adiantado o voto; processo complexo exigiu tempo para fundamentar",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha a divergência de Campelo",
+     "ts": "3:16:57",
+     "justificativa": "fundamentos da PFE e do voto-vista; maioria de três votos",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "PV-9",
+   "ts": "3:18:40",
+   "processo": "53500.024725/2019 (número parcial)",
+   "interessado": "Anatel (proposta de edital)",
+   "assunto": "Proposta de edital de licitação para outorga de direitos de exploração de satélite brasileiro para transporte de sinais, com consulta pública de 20 dias; relator Vicente Aquino; vista de Campelo",
+   "tema": [
+    "satélite",
+    "licitação de direito de exploração",
+    "consulta pública",
+    "edital"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "aprovado por maioria (vencido: Vicente Aquino); consulta pública de 20 dias com as datas ajustadas pela divergência",
+   "resumo_voto": "Campelo diverge apenas quanto às datas, em decorrência do item anterior, e submete o edital à consulta pública por 20 dias. O Presidente acompanha a divergência.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista divergente (apenas datas)",
+     "ts": "3:18:43",
+     "justificativa": "consequência do voto no processo dos termos PVSS/SPV",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha a divergência de Campelo",
+     "ts": "3:20:17",
+     "justificativa": "mesmas razões e fundamentos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "relator (vencido nas datas)",
+     "ts": "3:18:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "3:20:42",
+   "processo": "53500.003028/2013 (número parcial)",
+   "interessado": "Claro S.A. (sucessora da TNL PCS, Oi Móvel; legenda diz imóvel S.A.)",
+   "assunto": "Recurso contra multa de R$ 760.382,77 por descumprimento de regras de numeração (Res. 83 e 84/1998); voto-vista de Campelo, relator Aníbal Diniz, sobre a ROL a usar no cálculo em caso de incorporação",
+   "tema": [
+    "numeração",
+    "fiscalização e sanções",
+    "multa",
+    "recursos administrativos",
+    "sucessão empresarial"
+   ],
+   "relator": "Aníbal Diniz (já fora da Anatel; relator original)",
+   "resultado": "pedido de vista (Moisés Moreira)",
+   "resumo_voto": "Campelo diverge do relator quanto à ROL: usar a da sucessora (incorporadora), com ponderação (usuários, área); propõe reduzir a multa para R$ 389.527,12, negar provimento e indeferir petição extemporânea. Moisés pede vista para explorar tese sobre a receita.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "voto-vista divergente: nega provimento e reforma de ofício a multa para R$ 389.527,12",
+     "ts": "3:21:31",
+     "justificativa": "ROL da sucessora (art. 1.116 CC, Súmula 554 do STJ, parecer 323/2019 da PFE) com ponderação por razoabilidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Moisés Moreira",
+     "voto": "pede vista",
+     "ts": "3:31:51",
+     "justificativa": "quer explorar tese relacionada à receita e refletir melhor",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "Itens retirados de pauta anunciados nos destaques (números 9 e 10 e um item 28 da pauta de um conselheiro; legenda confusa)",
+   "relator": "não identificado",
+   "motivo": "anunciado nos destaques iniciais, sem detalhe legível",
+   "ts": "0:26:48"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: números de processo parciais, nomes e valores podem estar errados.",
+  "O texto traz só um marcador de falantes (lista no início, com nomes que não pertencem à sessão, como Quadros, Rodrigues, Coimbra e Caram); a atribuição de falas foi inferida pelo contexto e pode estar trocada, especialmente entre Aquino e Campelo no item 23.",
+  "Presidente da sessão não nomeado na legenda: Leonardo Euler, Presidente em 2019 (mandatos.json), atribuído com confiança média.",
+  "Pedidos de vista dos itens 18, 19 e 12 identificados por contexto; autoria nos itens 18 e 19 incerta (Moisés ou Aquino).",
+  "Item 10: a promulgação lida na legenda diz nos termos da análise do relator, o que contradiz a divergência vencedora de Campelo; resultado registrado conforme os votos.",
+  "Numeração PV-n corresponde aos números de pedidos de vista da pauta; itens 1, 2, 6, 7, 8, 11 e 20 a 27 (prorrogações) estão no bloco sem votos nominais.",
+  "Os votos de Campelo e Moisés no item PV-3 e a sua ordem de manifestação foram inferidos."
+ ]
+}

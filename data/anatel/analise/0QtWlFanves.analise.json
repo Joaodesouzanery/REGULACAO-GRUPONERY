@@ -1,0 +1,150 @@
+{
+  "meta": {"video_id": "0QtWlFanves", "fonte": "legenda automática do YouTube sem marcação de falantes (um único bloco de texto); falantes e nomes inferidos pelo contexto; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "854", "data": "2018-07-12", "formato": "presencial (sessão transmitida; plateia citada pelos conselheiros)",
+    "presidente_da_sessao": "Juarez Quadros (Presidente do Conselho Diretor; inferido de mandatos.json, presidente de 06/10/2016 a 04/11/2018)",
+    "diretores_presentes": ["Juarez Quadros", "Aníbal Diniz", "Emmanoel Campelo", "Leonardo Euler", "Vicente Aquino", "Vinícius Caram"],
+    "ausentes": ["Otavio Rodrigues (em férias, segundo a abertura)"],
+    "observacoes": ["Reunião 854 do Conselho Diretor, 12/07/2018; encerrada perto das 18h; próxima reunião em 26/07/2018.", "Dois informes extrapauta de Aníbal Diniz (provedores regionais no Ceará e visitas às gerências regionais sobre o regulamento de fiscalização regulatória).", "Aprovados o novo PGMC (item 3.10, relator Aníbal Diniz) e o novo Regulamento Geral de Interconexão (item 3.9, relator Aníbal Diniz; ele diz que foi por unanimidade).", "Presentes e nomeados: Aquino e Caram constam na lista de falantes inferidos mas a legenda não permite atribuir falas a eles com segurança."]
+  },
+  "itens": [
+    {
+      "id": "extrapauta", "ts": "0:00:23",
+      "processo": "", "interessado": "",
+      "assunto": "Informes extrapauta de Aníbal Diniz: visita a provedores regionais no Ceará (ex.: Brisanet) e visitas a gerências regionais (PR, SP, RJ, CE) sobre a minuta do regulamento de fiscalização regulatória (fiscalização responsiva)",
+      "tema": ["provedores regionais / pequenos prestadores", "banda larga", "fiscalização responsiva", "regulação normativa"],
+      "relator": "Aníbal Diniz", "resultado": "informe sem deliberação",
+      "resumo_voto": "Aníbal Diniz destaca o peso dos provedores regionais (de 16% para mais de 24% do mercado de banda larga; mais de 80% do crescimento em 2017) e a pauta do PGMC e do RGI no dia; agradece às gerências regionais pelo debate do regulamento de fiscalização regulatória, do qual é relator. Outros conselheiros comentam o tema; um deles diz que o processo está em vista em seu gabinete.",
+      "votos": [
+        {"diretor": "Aníbal Diniz", "voto": "informe (extrapauta)", "ts": "0:00:23", "justificativa": "provedores regionais fazem a política pública de levar banda larga aos rincões; PGMC e RGI trazem medidas para pequenos prestadores (fim da restrição de crescimento do PP, mapeamento de dutos, preço de infraestrutura a custo, transporte de alta capacidade); modelo de fiscalização responsiva em discussão com servidores", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "atas", "ts": "0:08:45",
+      "processo": "", "interessado": "",
+      "assunto": "Aprovação das atas das reuniões 852 (07/06/2018) e 853 (28/06/2018)",
+      "tema": ["institucional"],
+      "relator": "", "resultado": "aprovado sem divergência registrada",
+      "resumo_voto": "Atas aprovadas sem manifestação contrária; sem manifestação oral de partes na sessão.",
+      "votos": []
+    },
+    {
+      "id": "bloco", "ts": "0:10:54",
+      "processo": "", "interessado": "",
+      "assunto": "Itens de bloco aprovados por unanimidade sem leitura: 2.1 a 2.4 e 2.7; 3.1 a 3.8; 5.1 a 5.6, 5.8 a 5.10, 5.12 a 5.31 e 5.33 (itens destacados à parte)",
+      "tema": ["bloco / itens sem destaque"],
+      "relator": "", "resultado": "aprovado sem divergência registrada",
+      "resumo_voto": "A secretária informa aprovação por unanimidade dos itens do bloco. Destaques: Campelo (2.5, 2.6, 2.8), Aníbal Diniz (3.9 e 3.10, com inversão de pauta e 3.11 para diligência), Leonardo Euler (5.7 e 5.11 para retirada; 5.32).",
+      "votos": []
+    },
+    {
+      "id": "2.5", "ts": "0:11:41",
+      "processo": "", "interessado": "Superintendência (proposta de regulamento)",
+      "assunto": "Consulta pública sobre a revisão do regulamento de cobrança de preço público pelo direito de exploração de serviços de telecomunicações e de satélite (RPP 10)",
+      "tema": ["regulação normativa", "consulta pública", "preço público / outorga", "satélite"],
+      "relator": "Emmanoel Campelo", "resultado": "pedido de vista (não identificado)",
+      "resumo_voto": "Campelo propõe consulta pública de 30 dias sobre a revisão do RPP 10 (parcelamento com Selic, isenção de parcelas após extinção). Um conselheiro acompanha na íntegra e propõe determinação à área técnica para integrar a matéria ao regulamento geral de outorgas; outro pede vista para trazer na reunião seguinte.",
+      "votos": [
+        {"diretor": "Emmanoel Campelo", "voto": "relator, propõe consulta pública de 30 dias", "ts": "0:11:56", "justificativa": "mesma lógica de precificação do RPPDR; simplificação regulatória; custos administrativos e elementos econômicos", "confianca": "alta"},
+        {"diretor": "não identificado", "voto": "acompanha o relator na íntegra, com determinação à área técnica para instrução conjunta e integração ao regulamento geral de outorgas", "ts": "0:17:30", "justificativa": "processos análogos devem ser instruídos juntos para dar clareza ao arcabouço normativo", "confianca": "baixa"},
+        {"diretor": "não identificado", "voto": "pede vista", "ts": "0:21:26", "justificativa": "tem pressa em colocar o assunto em consulta; promete trazer na próxima reunião", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "2.6", "ts": "0:21:30",
+      "processo": "", "interessado": "Superintendência (proposta de regulamento)",
+      "assunto": "Proposta de regulamento de cobrança de preço público pelo direito de uso de radiofrequências (RPPDR)",
+      "tema": ["regulação normativa", "radiofrequência / espectro", "preço público", "outorga"],
+      "relator": "Emmanoel Campelo", "resultado": "aprovado sem divergência registrada",
+      "resumo_voto": "Aprovado o regulamento nos termos da análise do relator; novidade: compromissos de investimento em substituição parcial do preço da prorrogação; sugestão de preço diferenciado para uso secundário.",
+      "votos": [
+        {"diretor": "Emmanoel Campelo", "voto": "relator, aprova", "ts": "0:22:00", "justificativa": "revisão dos critérios de precificação; custo administrativo; segurança jurídica na prorrogação; avaliação do uso do espectro e conversão em compromissos", "confianca": "alta"},
+        {"diretor": "não identificado", "voto": "acompanha na íntegra o relator", "ts": "0:27:00", "justificativa": "privilegia custos administrativos em detrimento de modelo arrecadatório; possibilidade de compromissos de investimento é positiva; reflexão futura sobre preço menor para uso secundário", "confianca": "baixa"},
+        {"diretor": "Aníbal Diniz", "voto": "acompanha na íntegra", "ts": "0:27:15", "confianca": "media"},
+        {"diretor": "Leonardo Euler", "voto": "acompanha, congratula o relator", "ts": "0:27:30", "confianca": "media"},
+        {"diretor": "Juarez Quadros", "voto": "proclama a aprovação", "ts": "0:27:40", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2.8", "ts": "0:27:59",
+      "processo": "", "interessado": "TIM Celular S/A",
+      "assunto": "Recurso administrativo da TIM contra despacho decisório da Superintendência de Controle de Obrigações que aplicou multa de R$ 4.760.726,79 e advertência (descumprimentos do regulamento do STFC)",
+      "tema": ["fiscalização e sanções", "recurso administrativo", "multa", "STFC"],
+      "relator": "Emmanoel Campelo", "resultado": "pedido de vista (não identificado)",
+      "resumo_voto": "Relator propõe provimento parcial (reduzir a multa para R$ 3.834.966,93 por adequação temporal da ROL). Euler diverge: não há indício de infração no STFC de longa distância, logo a ROL desse serviço não pode entrar no cálculo (autorização do STFC local; regulamento de sanções usa a ROL por termo de autorização). Outro conselheiro acompanha a divergência e pede vista; o presidente resume que haverá novo pedido de vista.",
+      "votos": [
+        {"diretor": "Emmanoel Campelo", "voto": "relator, provimento parcial (redução da multa)", "ts": "0:27:59", "justificativa": "adequação temporal da ROL no cálculo; retorno de vista após prorrogação de 90 dias", "confianca": "alta"},
+        {"diretor": "Leonardo Euler", "voto": "diverge (voto 10/2018): exclui a ROL do STFC longa distância do cálculo", "ts": "0:33:00", "justificativa": "fiscalização limitada ao STFC local; sem indícios de infração na modalidade longa distância; razoabilidade e proporcionalidade; regulamento de sanções usa ROL por termo de autorização", "confianca": "media"},
+        {"diretor": "não identificado", "voto": "acompanha a divergência de Leonardo Euler e pede vista", "ts": "0:37:56", "justificativa": "sem referência de descumprimento do STFC longa distância; ROL por serviço prestado no âmbito de cada termo", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "3.10", "ts": "0:39:45",
+      "processo": "", "interessado": "Setor de telecomunicações (grupos com poder de mercado significativo; prestadoras de pequeno porte)",
+      "assunto": "Revisão do Plano Geral de Metas de Competição (PGMC, Resolução 600/2012) e proposta de regulamento de homologação de oferta de referência de produtos de atacado",
+      "tema": ["regulação normativa", "competição / PGMC", "poder de mercado significativo", "prestadoras de pequeno porte", "atacado", "infraestrutura passiva", "roaming e interconexão", "tributação (ICMS)"],
+      "relator": "Aníbal Diniz", "resultado": "aprovado sem divergência registrada",
+      "resumo_voto": "Novo PGMC com sete mercados de atacado, categorização dos mercados de varejo em quatro categorias, controle de preços a custo nas áreas de categoria 3, mercado novo de transporte de dados de alta capacidade e homologação das ofertas de referência. Conceito de PPP: grupos com participação nacional inferior a 5% em cada mercado de varejo. Relator sugere tratativas com a Ancine para câmara de arbitragem entre programadores e prestadoras de TV por assinatura. Proclamada a aprovação nos termos da análise do relator.",
+      "votos": [
+        {"diretor": "Aníbal Diniz", "voto": "relator, aprova", "ts": "0:39:45", "justificativa": "regulamento amadurecido após tomada de subsídios (2015), AIR, consulta pública de 105 dias; PPP com menos de 5% do mercado para reduzir carga regulatória dos pequenos; mapeamento de dutos e preço a custo", "confianca": "alta"},
+        {"diretor": "não identificado", "voto": "acompanha o relator", "ts": "1:00:00", "justificativa": "reforça a recomendação da UIT sobre PTTs regionais e o mercado de transporte de alta capacidade; cita convênios do Confaz (CE, PE, PI) com redução de ICMS para pequenos provedores (menos de 5% da base); antecipa voto com o relator", "confianca": "baixa"},
+        {"diretor": "Emmanoel Campelo", "voto": "acompanha o relator", "ts": "1:09:40", "justificativa": "elogia a análise de fôlego; critério de 50 mil acessos perdeu utilidade; os 5% evitam categoria intermediária com poucas empresas; mudou de opinião após conversa com o relator", "confianca": "media"},
+        {"diretor": "Leonardo Euler", "voto": "acompanha o relator", "ts": "1:14:46", "justificativa": "PGMC avança a regulação econômica e a competição; destaca categorização dos municípios (modelo do Banco Mundial), mercado de transporte de alta capacidade e homologação de ofertas; PPP deve ser transversal sem subordinar o PGMC; a legenda traz uma frase de pedido de vista, mas a aprovação foi proclamada na sequência (provável negação do pedido)", "confianca": "baixa"},
+        {"diretor": "Juarez Quadros", "voto": "proclama a aprovação", "ts": "1:28:59", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.9", "ts": "1:29:27",
+      "processo": "", "interessado": "Prestadoras de telecomunicações (STFC e SMP)",
+      "assunto": "Revisão do Regulamento Geral de Interconexão (RGI) e alterações no PGMC, no Regimento Interno da Anatel e nos regulamentos de remuneração pelo uso de redes do STFC e do SMP",
+      "tema": ["regulação normativa", "interconexão", "regulamento geral de interconexão", "inadimplência", "trânsito e transporte", "interconexão IP"],
+      "relator": "Aníbal Diniz", "resultado": "aprovado por unanimidade (declarado pelo relator)",
+      "resumo_voto": "Novo RGI após CP 36 (169 contribuições): regras objetivas para suspensão da interconexão por inadimplência, uniformização do trânsito e transporte, interconexão IP com obrigação para concessionárias e grupos com PMS, redução de conflitos (cerca de 60% das reclamações entre prestadoras de 2010 a 2015). Aprovado nos termos da análise do relator.",
+      "votos": [
+        {"diretor": "Aníbal Diniz", "voto": "relator, aprova", "ts": "1:29:27", "justificativa": "regulação estritamente necessária ao equilíbrio entre prestadoras de portes distintos; modernização sem elevar custos; segurança para investimento dos detentores de PMS", "confianca": "alta"},
+        {"diretor": "não identificado", "voto": "acompanha o relator", "ts": "1:42:39", "justificativa": "concordância já antecipada com o voto do relator", "confianca": "baixa"},
+        {"diretor": "não identificado", "voto": "acompanha o relator", "ts": "1:43:13", "justificativa": "RG de 1998 e de 2005 estavam defasados; reconhece prática de mercado de contratação de trânsito e transporte; espera redução de conflitos", "confianca": "baixa"},
+        {"diretor": "não identificado", "voto": "acompanha o relator", "ts": "1:44:55", "justificativa": "associa-se às manifestações de Campelo e de Euler; parabeniza o relator", "confianca": "baixa"},
+        {"diretor": "Juarez Quadros", "voto": "proclama a aprovação", "ts": "1:45:11", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.11", "ts": "1:46:25",
+      "processo": "", "interessado": "Telefônica Brasil S/A",
+      "assunto": "Recurso administrativo contra decisão que não aprovou a relação de bens reversíveis do exercício de 2015 e determinou outras providências",
+      "tema": ["bens reversíveis", "recurso administrativo", "STFC / concessão"],
+      "relator": "Otavio Rodrigues (ausente na sessão)", "resultado": "convertido em diligência",
+      "resumo_voto": "Aníbal Diniz, com vista concedida na reunião 842, pede a conversão em diligência por 120 dias para aprofundar informações; aprovado nos termos solicitados.",
+      "votos": [
+        {"diretor": "Aníbal Diniz", "voto": "voto-vista: converte em diligência por 120 dias", "ts": "1:46:55", "justificativa": "necessidade de aprofundar algumas informações", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "5.32", "ts": "1:47:39",
+      "processo": "", "interessado": "TIM Celular S/A; Telemar Norte Leste (Oi) S/A",
+      "assunto": "Anuência prévia para a evolução do modelo de RAN sharing (de MORAN para MOCN, com compartilhamento de radiofrequência nas faixas de 1.800 MHz e 2,6 GHz) entre TIM e Oi, condicionada também à aprovação do Cade",
+      "tema": ["compartilhamento de rede", "anuência prévia", "radiofrequência / espectro", "SMP", "competição"],
+      "relator": "Leonardo Euler", "resultado": "aprovado sem divergência registrada",
+      "resumo_voto": "Anuência prévia com condições: cada parte solicita autorização secundária para usar a faixa da outra; se o acordo acabar antes do fim das autorizações, cada uma cumpre seus compromissos de abrangência; eventuais atos de concentração futuros entre os grupos devem apresentar a situação do compartilhamento; a anuência não exime obrigações legais e editalícias.",
+      "votos": [
+        {"diretor": "Leonardo Euler", "voto": "relator, aprova anuência prévia com condições", "ts": "1:47:39", "justificativa": "mais eficiência espectral e cobertura 4G; redução de capex e opex; manutenção de núcleos de rede separados; mercado brasileiro competitivo (HHI); acesso de novos interessados em condições não discriminatórias; Cade fará análise própria", "confianca": "alta"},
+        {"diretor": "não identificado", "voto": "acompanha o relator", "ts": "2:07:27", "justificativa": "declara voto favorável e cumprimenta o relator", "confianca": "baixa"},
+        {"diretor": "Juarez Quadros", "voto": "acompanha o relator", "ts": "2:07:55", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "5.7", "motivo": "destaque de Leonardo Euler para retirada de pauta (legenda: 5.7 e 5.11); atribuição ao conselheiro inferida"},
+    {"id": "5.11", "motivo": "destaque de Leonardo Euler para retirada de pauta (legenda: 5.7 e 5.11); atribuição ao conselheiro inferida"}
+  ],
+  "limites_da_analise": [
+    "Legenda automática sem marcação de falantes (um único bloco): a atribuição de falas a conselheiros foi inferida pelo contexto (formas de tratamento e menções cruzadas) e vários votos ficaram como não identificado.",
+    "Nomes distorcidos na legenda: Leonardo Moraes, Leonardo Amarante e Leonardo Orange lidos como Leonardo Euler; Manoel, Emanuel e Humano Campelo como Emmanoel Campelo; Aníbal Nébias, Nível de Início e Daniel Diniz como Aníbal Diniz; inferências com confiança média ou baixa.",
+    "Juarez Quadros presidiu (Presidente de 06/10/2016 a 04/11/2018 segundo mandatos.json); voto de proclamação atribuído por inferência, confiança média.",
+    "Vicente Aquino e Vinícius Caram não puderam ser localizados em nenhuma fala; os votos não atribuídos podem ser deles ou dos conselheiros já listados. Otavio Rodrigues ausente (férias).",
+    "Item 2.5: quem acompanhou com determinação e quem pediu vista não foi identificado; item 2.8: o conselheiro que acompanhou a divergência de Euler e pediu vista não foi identificado (a fala do presidente na legenda é confusa sobre quantos pedidos de vista houve).",
+    "Item 3.10: a legenda traz uma frase de pedido de vista de Euler seguida de proclamação de aprovação; registrado como acompanha o relator, com baixa confiança.",
+    "Itens 5.32 e 3.11: numeração do 5.32 inferida a partir do destaque de Euler (a legenda diz 3.52).",
+    "Números de processo e valores só foram registrados quando legíveis (multa de R$ 4.760.726,79 e R$ 3.834.966,93 conforme legenda); itens do bloco não detalhados na transmissão."
+  ]
+}

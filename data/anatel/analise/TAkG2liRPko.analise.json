@@ -1,0 +1,402 @@
+{
+ "meta": {
+  "video_id": "TAkG2liRPko",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (reunião começa ~0:07); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "940",
+  "data": "2025-02-13",
+  "formato": "presencial/transmitida (Conselho Diretor)",
+  "presidente_da_sessao": "Baigorri (Diretor-Presidente Carlos Baigorri; inferido)",
+  "diretores_presentes": [
+   "Baigorri",
+   "Vicente Aquino",
+   "Alexandre Freire",
+   "Daniel Albuquerque",
+   "Vinícius Caram"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária 940 de 13/02/2025 (legenda diz '33 de fevereiro'); encerrada ~2:58:44; próxima em 13/03/2025.",
+   "Início do vídeo (0:00-0:07) é material institucional da Anatel.",
+   "Itens 22, 46 e 48 invertidos para o início por terem sustentação oral; item 4º extrapauta de Alexandre Freire adiado.",
+   "Item em vista de Vicente Aquino: relator original Artur Coimbra não integra mais o Conselho; Vinícius Caram não vota."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extra-1",
+   "ts": "0:08:29",
+   "processo": null,
+   "interessado": "Alexandre Freire (presidente do grupo)",
+   "assunto": "Extrapauta: criação do grupo de estudos de Inteligência Artificial (IAB/«I-Lab» na legenda) da Anatel, com sandbox regulatório de IA, conferência anual e política de governança de IA",
+   "tema": [
+    "institucional",
+    "inteligência artificial",
+    "regulação normativa"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Alexandre Freire apresenta composição do grupo (servidores da agência), objetivos (diretrizes de uso de IA em telecomunicações, sandbox, workshops, consultas públicas, conferência anual) e primeira missão: reavaliar a política de governança de IA da agência; cita a reavaliação da regulamentação setorial prevista na agenda regulatória (consulta pública no 1º semestre de 2026).",
+   "votos": []
+  },
+  {
+   "id": "extra-2",
+   "ts": "0:17:31",
+   "processo": null,
+   "interessado": "Alexandre Freire",
+   "assunto": "Extrapauta: programa de alta formação de liderança para mulheres da Anatel (cursos em Harvard, Stanford, MIT, Oxford etc.)",
+   "tema": [
+    "institucional",
+    "equidade de gênero",
+    "capacitação"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Programa em análise na Procuradoria, aguardando manifestação do Conselho Superior do CAD; cita voto anterior convertendo multa da Claro em obrigação de fazer de capacitação digital de mulheres vulneráveis.",
+   "votos": []
+  },
+  {
+   "id": "extra-3",
+   "ts": "0:34:29",
+   "processo": null,
+   "interessado": "Alexandre Freire",
+   "assunto": "Extrapauta: lançamento do White Paper «Agenda 2030 e o setor de telecomunicações» (ODS), com vídeo institucional",
+   "tema": [
+    "sustentabilidade",
+    "institucional",
+    "obrigações de fazer"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Apresenta o documento, cita obrigações de fazer, compartilhamento de postes, alertas de emergência e critérios ESG em editais; deixa o quarto extrapauta para a próxima reunião. O Presidente elogia.",
+   "votos": []
+  },
+  {
+   "id": "extra-4",
+   "ts": "0:49:46",
+   "processo": null,
+   "interessado": "Vinícius Caram",
+   "assunto": "Extrapauta: registro do Dia Mundial do Rádio e da Lei 15.101/2025 (Dia Nacional do Rádio)",
+   "tema": [
+    "radiodifusão",
+    "institucional"
+   ],
+   "relator": "Vinícius Caram",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Registro comemorativo sobre rádio no Brasil (cerca de 5.300 FM, FM estendido).",
+   "votos": []
+  },
+  {
+   "id": "ata-939",
+   "ts": "0:54:00",
+   "processo": null,
+   "interessado": "Conselho Diretor",
+   "assunto": "Aprovação da ata da 939ª reunião ordinária (05/12/2024)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Baigorri",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Presidente pergunta se há comentários; sem manifestação, ata aprovada.",
+   "votos": []
+  },
+  {
+   "id": "bloco",
+   "ts": "0:54:30",
+   "processo": null,
+   "interessado": "Diversos",
+   "assunto": "Bloco de itens aprovados por unanimidade sem leitura: itens 1 a 18, 20, 21, 23 a 26, 28 a 37, 38 a 44, 47, 49 a 51, 53, 54 a 61 e 64; inversão de pauta dos itens 22, 46 e 48 (sustentações orais)",
+   "tema": [
+    "bloco sem leitura"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Secretária anuncia os itens por conselheiro; legenda diz «aprovados por unanimidade». Conteúdo individual dos itens não consta da sessão.",
+   "votos": []
+  },
+  {
+   "id": "retirados",
+   "ts": "0:54:30",
+   "processo": null,
+   "interessado": "Diversos",
+   "assunto": "Itens 19 (Vicente Aquino), 27 (Alexandre Freire), 45 e 52 (Daniel Albuquerque) e 62 (Vinícius Caram) destacados para retirada de pauta",
+   "tema": [
+    "retirado de pauta"
+   ],
+   "relator": "vários",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Retirados pelos respectivos relatores no destaque inicial.",
+   "votos": []
+  },
+  {
+   "id": "22",
+   "ts": "0:56:22",
+   "processo": "53532.00238/2010",
+   "interessado": "Norpel Indústria Nordestina de Produtos Elétricos Ltda (advogado Rodrigo Azevedo Greco)",
+   "assunto": "Recurso contra despacho decisório SAF (227/2019, com retratação no despacho 285/2024) sobre lançamentos de créditos do FUST, exercícios 2007 e 2008, e multa de ofício; sustentação oral",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "FUST",
+    "base de cálculo / SVA x telecomunicações",
+    "sustentação oral"
+   ],
+   "relator": "Alexandre Freire",
+   "resultado": "provido/negado (sem divergência): conhece e nega provimento; procedência parcial dos lançamentos do FUST e da multa de ofício",
+   "resumo_voto": "Mantém procedência parcial após retratação da SAF (ICMS excluído); rejeita separar parcela de SVA do acesso à internet via rádio por falta de prova documental e prevalência da substância sobre a forma; multa de ofício legal (Súmula 27); juros pela Selic; comunica ao Ministério das Comunicações (Funtel). Defesa pedia exclusão do ICMS e segregação SVA/SCM.",
+   "votos": [
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:11:30",
+     "justificativa": "não basta declarar que contas não são telecomunicações; exige prova contábil documental; substância sobre a forma; multa de ofício vinculada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:22:08",
+     "justificativa": "acompanha integralmente; distingue o precedente que relatou (acórdão 258/2023) porque aqui o ICMS já foi excluído",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Albuquerque",
+     "voto": "acompanha o relator",
+     "ts": "1:24:29",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vinícius Caram",
+     "voto": "acompanha o relator",
+     "ts": "1:25:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (promulga)",
+     "ts": "1:26:15",
+     "justificativa": "Presidente inferido por mandatos/nota_presidente; promulga o resultado",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "46",
+   "ts": "1:26:55",
+   "processo": "53500.027728/2014",
+   "interessado": "Telespazio Brasil S.A. (advogado Bruno Leal Rodrigues)",
+   "assunto": "Recurso contra despacho decisório SAF 222/2024: créditos do FUST do exercício de 2010; revisão de ofício majorando o crédito principal e a multa; sustentação oral",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "FUST",
+    "satélite",
+    "sustentação oral"
+   ],
+   "relator": "Daniel Albuquerque",
+   "resultado": "provido/negado (sem divergência): conhece e nega provimento; revisão de ofício dos créditos",
+   "resumo_voto": "Recorrente não comprovou documentalmente a natureza das receitas (locação, assistência técnica); relatório revisor corrigiu erro material e, após notificação sem resposta, a revisão de ofício fixou novo crédito principal e multa de ofício (valores da legenda incertos); pedido de compensação deve ser feito após constituição definitiva; processo veio da relatoria da então conselheira Cristiana Camarate por prevenção.",
+   "votos": [
+    {
+     "diretor": "Daniel Albuquerque",
+     "voto": "relator, conhece e nega provimento, revisa de ofício",
+     "ts": "1:35:00",
+     "justificativa": "ônus de provar com notas fiscais e contratos; locação indissociável do serviço de telecomunicações; PFE sem reparo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:48:30",
+     "justificativa": "voto bem fundamentado e intransponível",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator",
+     "ts": "1:49:13",
+     "justificativa": "elogia voto que refutou tecnicamente os argumentos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vinícius Caram",
+     "voto": "acompanha o relator",
+     "ts": "1:49:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (promulga)",
+     "ts": "1:50:10",
+     "justificativa": "Presidente inferido",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "48",
+   "ts": "1:50:36",
+   "processo": "53508.011384/2010",
+   "interessado": "TIM S.A. (sucessora da AES Communications Rio de Janeiro; advogada Lorena Cavalcante Lopes)",
+   "assunto": "Recurso contra despacho decisório SAF 1/2023: FUST dos exercícios 2007 a 2009 (receitas de interconexão, exportação de serviços, locação, descontos incondicionais) e multa de ofício; sustentação oral",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "FUST",
+    "interconexão",
+    "Súmula 7",
+    "sustentação oral"
+   ],
+   "relator": "Daniel Albuquerque",
+   "resultado": "provido/negado (sem divergência): conhece e nega provimento",
+   "resumo_voto": "Mantém integralmente o despacho: sem segregação contábil de interconexão, exportação, locação ou descontos; Súmula 7 aplicável; recorrente não cumpriu ônus probatório (art. 36 Lei 9.784); multa de ofício mantida. Defesa invocava decisões do TRF-1 contra FUST sobre interconexão.",
+   "votos": [
+    {
+     "diretor": "Daniel Albuquerque",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:01:00",
+     "justificativa": "adota informes técnicos; sete comunicações de fiscalização sem comprovação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "2:08:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator",
+     "ts": "2:08:58",
+     "justificativa": "elogia sustentação mas reconhece dificuldade da tese ('ladeira acima')",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vinícius Caram",
+     "voto": "acompanha o relator",
+     "ts": "2:10:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (promulga)",
+     "ts": "2:10:30",
+     "justificativa": "Presidente inferido",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "vista-1",
+   "ts": "2:11:15",
+   "processo": "53524.001320/2021 (número aproximado da legenda)",
+   "interessado": "AX Global Indústria e Comércio de Produtos Eletrônicos de Telecomunicações Ltda",
+   "assunto": "Recurso contra decisão da SCO (despacho 221/2023) sobre multa por comercialização de produtos não homologados; pedido de vista de Vicente Aquino na 938ª reunião",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "homologação de produtos",
+    "voto-vista"
+   ],
+   "relator": "Artur Coimbra (não integra mais o Conselho); voto-vista de Vicente Aquino",
+   "resultado": "aprovado sem divergência registrada (provimento parcial conforme voto-vista; relator original ausente)",
+   "resumo_voto": "Vicente Aquino, vistor, concorda com o relator na metodologia da multa (Res. Interna 161/2022) mas diverge quanto a 7.900 conectores de fibra óptica: reconhecimento de firma pode ser feito pelo agente de fiscalização (Lei 13.726/2018), autenticidade confirmada; descaracteriza a infração e reduz a multa; rejeita conversão em obrigação de fazer porque a empresa só comercia componentes; indefere duas petições extemporâneas e não conhece de uma terceira.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "voto-vista: provimento parcial, diverge do relator quanto aos conectores",
+     "ts": "2:11:54",
+     "justificativa": "autenticidade das autorizações comprovada; nega conversão em obrigação de fazer",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o voto-vista",
+     "ts": "2:18:30",
+     "justificativa": "voto equilibrado e robusto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Albuquerque",
+     "voto": "acompanha o voto-vista",
+     "ts": "2:20:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o voto-vista (promulga)",
+     "ts": "2:20:32",
+     "justificativa": "Presidente inferido",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "63",
+   "ts": "2:21:37",
+   "processo": "53500.007959/2024",
+   "interessado": "Superintendências SPR/SOR/SCP; Vinícius Caram (relator)",
+   "assunto": "Proposta de consulta pública (45 dias) sobre o planejamento de licitações de radiofrequência para o SMP (projeto «Prisma RF»), com cronograma curto (até 2028), médio (até 2032) e longo prazo (2033-2036); faixa de 6 GHz (6425-7125 MHz) antecipada para curto prazo (certame até out/2026)",
+   "tema": [
+    "outorga de radiofrequência",
+    "leilão de espectro",
+    "SMP",
+    "regulação normativa",
+    "consulta pública",
+    "AIR"
+   ],
+   "relator": "Vinícius Caram",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Após tomada de subsídios 2/2024 (533 registros) e AIR, aprova submeter minuta de resolução à consulta pública; atualiza a minuta para incluir 6 GHz no curto prazo conforme Resolução 772/2025 (PDFF); não fixa datas obrigatórias de leilão; primeira vez que a Anatel publica cronograma desse tipo.",
+   "votos": [
+    {
+     "diretor": "Vinícius Caram",
+     "voto": "relator, aprova consulta pública",
+     "ts": "2:22:04",
+     "justificativa": "previsibilidade e transparência; ecossistemas de equipamentos e harmonização internacional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "acompanha o relator",
+     "ts": "2:46:30",
+     "justificativa": "apoio total e integral",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Freire",
+     "voto": "acompanha o relator",
+     "ts": "2:48:57",
+     "justificativa": "decisão estratégica, previsibilidade, benchmark internacional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Albuquerque",
+     "voto": "acompanha o relator",
+     "ts": "2:52:55",
+     "justificativa": "previsibilidade e segurança ao mercado; pede participação na consulta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Baigorri",
+     "voto": "acompanha o relator (promulga)",
+     "ts": "2:54:05",
+     "justificativa": "previsibilidade para indústria e operadoras; ligação com políticas públicas de cobertura; primeira vez que há planejamento desse tipo",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "Itens 19, 27, 45, 52 e 62 retirados de pauta (destaques iniciais)."
+ ],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda; atribuído a Carlos Baigorri (Diretor-Presidente) com confiança média, citado como «Presidente Carlos bigorre».",
+  "Legenda automática: números de processos, valores em R$ e acórdãos podem estar errados; processo do item em vista aproximado.",
+  "Itens do bloco aprovado por unanimidade não foram lidos; sem detalhes.",
+  "Minutos de quem acompanha o relator são aproximados.",
+  "Não há voto registrado do Presidente separado em extrapautas; itens 1 a 4 extrapauta são informes."
+ ]
+}
