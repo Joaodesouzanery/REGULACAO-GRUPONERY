@@ -5,7 +5,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
 | sem data | diretoria | 16 | 15 | 0 |
-| 2026 | diretoria | 15 | 14 | 14 |
+| 2026 | diretoria | 15 | 15 | 14 |
 | 2025 | workshop | 1 | 1 | 0 |
 | 2025 | diretoria | 20 | 20 | 20 |
 | 2025 | audiencia | 2 | 2 | 0 |
@@ -33,6 +33,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
+- 2026-03-24 · Diretor-presidente da Anvisa, Leandro Safatle, durante a 4ª Reunião da · `Aec1fPcDe5Q`
 - 2022-12-23 · 2022 - 24ª Reunião Ordinária Pública da Diretoria Colegiada. · `CTr06bJ0RXw`
 - 2022-12-08 · 2022 - 23ª Reunião Ordinária Pública da Diretoria Colegiada. · `G13ndWvRUXs`
 - 2022-12-07 · 2022 - 23ª Reunião Ordinária Pública da Diretoria Colegiada. · `-wGEdWZIBAo`
