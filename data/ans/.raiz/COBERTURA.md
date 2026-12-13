@@ -1,19 +1,18 @@
-# Cobertura da base (atualizado em 2026-12-06)
+# Cobertura da base (atualizado em 2026-12-13)
 
 Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de diretoria com votos estruturados ou evento com resumo/falas estruturados.
 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
-| sem data | diretoria | 1 | 1 | 0 |
-| sem data | audiencia | 1 | 0 | 0 |
+| sem data | diretoria | 2 | 1 | 0 |
 | 2026 | workshop | 3 | 3 | 0 |
 | 2026 | diretoria | 12 | 12 | 12 |
-| 2026 | audiencia | 9 | 9 | 0 |
-| 2025 | diretoria | 29 | 29 | 8 |
+| 2026 | audiencia | 10 | 9 | 0 |
+| 2025 | diretoria | 29 | 29 | 29 |
 | 2025 | audiencia | 13 | 13 | 0 |
-| 2024 | diretoria | 30 | 30 | 0 |
+| 2024 | diretoria | 30 | 30 | 30 |
 | 2024 | audiencia | 9 | 9 | 0 |
-| 2023 | diretoria | 22 | 22 | 0 |
+| 2023 | diretoria | 22 | 22 | 22 |
 | 2023 | audiencia | 14 | 14 | 0 |
 | 2022 | workshop | 2 | 2 | 0 |
 | 2022 | diretoria | 31 | 31 | 0 |
@@ -34,79 +33,6 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
-- 2025-08-26 · 627ª Reunião Ordinária de Diretoria Colegiada · `15P5zHVt0s4`
-- 2025-08-09 · 11ª Reunião Extraordinária da Diretoria Colegiada · `fobxA6CFdqw`
-- 2025-08-05 · 626º Reunião Ordinária de Diretoria Colegiada · `3gk6oHBfgvA`
-- 2025-07-29 · 10ª Reunião Extraordinária da Diretoria Colegiada · `ad16p7mK-is`
-- 2025-07-15 · 625ª Reunião Ordinária de Diretoria Colegiada · `jUXf2xri04I`
-- 2025-07-05 · 9ª Reunião Extraordinária de Diretoria Colegiada - DICOL · `23AogtjR6Xg`
-- 2025-06-26 · 8ª Reunião Extraordinária de Diretoria Colegiada - DICOL · `h-qkjvyZ3xo`
-- 2025-06-23 · 624ª Reunião Ordinária de Diretoria Colegiada · `EBZxj-fZOc8`
-- 2025-06-10 · 7ª Reunião Extraordinária de Diretoria Colegiada · `2LAMCAuvZ-k`
-- 2025-06-03 · 623º Reunião Ordinária de Diretoria Colegiada · `FBStGJysmOc`
-- 2025-05-26 · 6ª Reunião Extraordinária de Diretoria Colegiada 20250526 100221 Grava · `VDjinz6vIYQ`
-- 2025-05-24 · 5ª Reunião Extraordinária da Diretoria Colegiada · `9Cc1CDuaaRI`
-- 2025-05-13 · 622ª Reunião Ordinária de Diretoria Colegiada · `ETwkXafB3bU`
-- 2025-04-29 · 621° Reunião da Diretoria Colegiada · `EUD3DX_UKPE`
-- 2025-04-05 · 4ª Reunião Extraordinária da Diretoria Colegiada · `c2kWElcXeE8`
-- 2025-04-01 · 620ª Reunião da Diretoria Colegiada · `B9NN1KQ92ZM`
-- 2025-03-11 · 619ª Reunião da Diretoria Colegiada · `PJ8yblA6pUk`
-- 2025-02-28 · 3ª Reunião Extraordinária da Diretoria Colegiada · `5_aQuGGc7Lk`
-- 2025-02-11 · 618ª Reunião da Diretoria Colegiada · `dA05mCu3Cuk`
-- 2025-02-04 · 2ª Reunião Extraordinária da Diretoria Colegiada · `n3v_vxMrkW0`
-- 2025-01-23 · 617ª Reunião da Diretoria Colegiada · `wiM4TNLSIyU`
-- 2024-12-19 · 13ª Reunião Extraordinária de Diretoria Colegiada · `0YQ9m0mbDHg`
-- 2024-12-16 · 616ª Reunião da Diretoria Colegiada · `SoFiyBMaqLQ`
-- 2024-12-14 · 12ª Reunião Extraordinária de Diretoria Colegiada · `Z-xCgL7jMR8`
-- 2024-11-26 · 615ª Reunião da Diretoria Colegiada · `RGDTx9UgikU`
-- 2024-11-05 · 614ª Reunião da Diretoria Colegiada · `Q5LIvEsxsJ0`
-- 2024-10-26 · 11ª Reunião Extraordinária de Diretoria Colegiada · `9mIxykMuEAc`
-- 2024-10-15 · 613ª Reunião Ordinária da Diretoria Colegiada - DICOL · `T7HzHAXBvwc`
-- 2024-10-09 · 10ª Reunião Extraordinária da Diretoria Colegiada · `rEXfuDRUMHw`
-- 2024-09-28 · 612ª Reunião Ordinária da Diretoria Colegiada - DICOL · `60LxPoCRfUY`
-- 2024-09-21 · 9ª Reunião Extraordinária da Diretoria Colegiada - DICOL · `reDgByjy2mo`
-- 2024-09-02 · 611ª Reunião Ordinária de Diretoria Colegiada 20240902 140245 Gravação · `F_9xs5-098Q`
-- 2024-08-13 · 610ª Reunião da Diretoria Colegiada · `Q3ZuiJVJmbU`
-- 2024-07-30 · 8ª Reunião Extraordinária da Diretoria Colegiada · `Fh1t9mulfEI`
-- 2024-07-23 · 609ª Reunião da Diretoria Colegiada · `BdeQzBreIak`
-- 2024-07-13 · 7ª Reunião Extraordinária da Diretoria Colegiada · `BA07L1jRj7g`
-- 2024-07-01 · 608ª Reunião da Diretoria Colegiada · `O3bZlC6PhcI`
-- 2024-06-12 · 6ª Reunião Extraordinária da Diretoria Colegiada · `mgdMNpA7uE4`
-- 2024-06-11 · 607ª Reunião da Diretoria Colegiada · `v7d556IEJcM`
-- 2024-06-04 · 5ª Reunião Extraordinária da Diretoria Colegiada · `Dp8sXKLaq4E`
-- 2024-05-30 · 4ª Reunião Extraordinária da Diretoria Colegiada · `fZ5kA9wzh6E`
-- 2024-05-21 · 606ª Reunião da Diretoria Colegiada · `Zj6bocEu6tY`
-- 2024-05-14 · 3ª Reunião Extraordinária de Diretoria Colegiada · `h2LRAoeCxuo`
-- 2024-04-30 · 605ª Reunião da Diretoria Colegiada · `i6F830dBAFE`
-- 2024-04-09 · 604ª Reunião da Diretoria Colegiada · `db3IDzGPD-g`
-- 2024-04-02 · 2ª Reunião Extraordinária da Diretoria Colegiada · `brgEPAsdeYw`
-- 2024-03-18 · 603ª Reunião da Diretoria Colegiada · `wlE4Lbra6FA`
-- 2024-03-06 · 1ª Reunião Extraordinária da Diretoria Colegiada · `Fv_iiJ8gwjQ`
-- 2024-02-27 · 602ª Reunião da Diretoria Colegiada · `A19b59F3eCQ`
-- 2024-02-08 · 601ª Reunião Ordinária de Diretoria Colegiada · `nB25gYO38ME`
-- 2024-01-16 · 600ª Reunião da Diretoria Colegiada · `YqICeC8yuF8`
-- 2023-12-19 · 599ª Reunião da Diretoria Colegiada · `Q5XO8x4Cq7g`
-- 2023-12-09 · 10ª Reunião Extraordinária de Diretoria Colegiada · `2-VsVUJur5Q`
-- 2023-11-28 · 598ª Reunião da Diretoria Colegiada · `zUeVub0Gy_o`
-- 2023-11-07 · 597ª Reunião da Diretoria Colegiada · `mePrTkPaRRI`
-- 2023-10-17 · 596ª Reunião da Diretoria Colegiada · `EAABFBoyiYI`
-- 2023-10-03 · 9ª Reunião Extraordinária da Diretoria Colegiada · `h8-3zSfhEik`
-- 2023-09-26 · 595ª Reunião da Diretoria Colegiada · `EAhXKmAA57Y`
-- 2023-09-05 · 594ª Reunião da Diretoria Colegiada · `r7_hXfF515s`
-- 2023-08-31 · 7ª Reunião Extraordinária da Diretoria Colegiada · `btzlh6bM7j4`
-- 2023-08-08 · 6ª Reunião Extraordinária de Diretoria Colegiada · `sTHR-vKkkVk`
-- 2023-07-25 · 592ª Reunião da Diretoria Colegiada · `FzGqwx8JJH4`
-- 2023-07-03 · 591ª Reunião da Diretoria Colegiada · `QlGELPMhx6s`
-- 2023-06-12 · 590ª Reunião da Diretoria Colegiada · `eM2Q9FEexzk`
-- 2023-05-27 · 3ª Reunião Extraordinária da DICOL · `PkyfyfZAg8c`
-- 2023-05-23 · 589ª Reunião da Diretoria Colegiada - DICOL · `EXQ4W9xX4E8`
-- 2023-05-03 · 588ª Reunião da Diretoria Colegiada · `Tk-Lcp6foKQ`
-- 2023-04-10 · 587ª DICOL · `pSsd4WGWHTQ`
-- 2023-03-31 · 1ª Reunião Extraordinária da Diretoria Colegiada · `IE-dcS8jEFg`
-- 2023-03-20 · 586ª Reunião da Diretoria Colegiada · `qyrqKbOpM40`
-- 2023-02-27 · 585ª Reunião da Diretoria Colegiada · `4VGIUPPUHs0`
-- 2023-02-06 · 584ª Reunião da Diretoria Colegiada · `CodOa1j_j0c`
-- 2023-01-16 · 583ª Reunião da Diretoria Colegiada · `mkPmAX8E-zw`
 - 2022-12-19 · 22ª Reunião Extraordinária da Diretoria Colegiada · `0dgHMISQohg`
 - 2022-12-13 · 582ª Reunião da Diretoria Colegiada · `oG25qjRNFks`
 - 2022-11-30 · 581ª Reunião da Diretoria Colegiada · `JgZXBHfUYHQ`
