@@ -6,7 +6,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 |---|---|---|---|---|
 | sem data | diretoria | 3 | 0 | 0 |
 | 2026 | workshop | 16 | 16 | 2 |
-| 2026 | diretoria | 50 | 45 | 45 |
+| 2026 | diretoria | 50 | 48 | 45 |
 | 2026 | audiencia | 6 | 6 | 3 |
 | 2025 | workshop | 9 | 8 | 0 |
 | 2025 | diretoria | 84 | 82 | 82 |
@@ -43,6 +43,9 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
+- 2026-12-12 · 6ª REUNIÃO PÚBLICA EXTRAORDINÁRIA DA DIRETORIA DE 2026 · `CAqv0oRskz4`
+- 2026-12-08 · 25ª Reunião Pública Ordinária ANEEL – 8/12/2026 – Parte 2 · `1L1U80aPQUw`
+- 2026-12-08 · 25ª Reunião Pública Ordinária ANEEL – 8/12/2026 – Parte 1 · `X4Z7TThgXeQ`
 - 2018-07-31 · Item 4 - 27ª Reunião Pública Ordinária ANEEL 31/07/2018 · `NzZdfFKD1eY`
 - 2018-07-31 · Item 3 - 27ª Reunião Pública Ordinária ANEEL 31/07/2018 · `t-0eWF8D1lA`
 - 2018-07-31 · Item 2 - 27ª Reunião Pública Ordinária ANEEL 31/07/2018 · `wOsK2H9nJ6o`
@@ -282,4 +285,4 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 - 2018-01-23 · Item 10 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `-pl6KeTHFVM`
 - 2018-01-23 · Item 1 - 1ª Reunião Pública Ordinária ANEEL 23/01/2018 · `lE5eotTSGMg`
 
-Vídeos sem legenda registrados: 50 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 51 (ver `data/sem_legenda.jsonl`).
