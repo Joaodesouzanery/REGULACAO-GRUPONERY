@@ -2,8 +2,9 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **190** · sem /diretoria: 1; 2024/audiencia: 1; 2023/diretoria: 6; 2021/diretoria: 1; 2020/diretoria: 2; 2019/diretoria: 2; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
+Total: **191** · sem /diretoria: 1; 2026/diretoria: 1; 2024/audiencia: 1; 2023/diretoria: 6; 2021/diretoria: 1; 2020/diretoria: 2; 2019/diretoria: 2; 2017/diretoria: 11; 2016/workshop: 2; 2016/diretoria: 41; 2016/audiencia: 2; 2015/diretoria: 54; 2015/audiencia: 2; 2014/diretoria: 65
 
+- 2026-03-24 · diretoria · Diretor-presidente da Anvisa, Leandro Safatle, durante a 4ª Reunião da Diretoria · https://www.youtube.com/watch?v=Aec1fPcDe5Q · **ainda não baixado (rodar a coleta no Mac)**
 - 2024-12-05 · audiencia · AUDIÊNCIA PÚBLICA MODERNIZAÇÃO DO REGIMENTO INTERNO · https://www.youtube.com/watch?v=PP4ktX4z4Zw · **legenda desativada/inexistente no YouTube**
 - 2023-01-11 · diretoria · 2022 -18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=LU6XiVYLScs · **legenda desativada/inexistente no YouTube**
 - 2023-01-11 · diretoria · 2022 - 2ª Reunião extraordinária Pública da Diretoria Colegiada da Anvisa · https://www.youtube.com/watch?v=VCrNB2NXVVA · **legenda desativada/inexistente no YouTube**

@@ -1,19 +1,19 @@
-# Cobertura da base (atualizado em 2026-12-06)
+# Cobertura da base (atualizado em 2026-12-13)
 
 Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de diretoria com votos estruturados ou evento com resumo/falas estruturados.
 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
 | sem data | diretoria | 16 | 15 | 0 |
-| 2026 | diretoria | 14 | 14 | 14 |
+| 2026 | diretoria | 15 | 14 | 14 |
 | 2025 | workshop | 1 | 1 | 0 |
-| 2025 | diretoria | 20 | 20 | 6 |
+| 2025 | diretoria | 20 | 20 | 20 |
 | 2025 | audiencia | 2 | 2 | 0 |
 | 2024 | workshop | 4 | 4 | 0 |
-| 2024 | diretoria | 18 | 18 | 0 |
+| 2024 | diretoria | 18 | 18 | 18 |
 | 2024 | audiencia | 4 | 3 | 0 |
 | 2023 | workshop | 2 | 2 | 0 |
-| 2023 | diretoria | 28 | 23 | 0 |
+| 2023 | diretoria | 28 | 23 | 23 |
 | 2023 | audiencia | 1 | 1 | 0 |
 | 2022 | diretoria | 43 | 43 | 0 |
 | 2022 | audiencia | 1 | 1 | 0 |
@@ -33,61 +33,6 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
-- 2025-09-24 · 15ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `66ruM-b-7Uk`
-- 2025-08-25 · 13ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `QrUn9HnMNZc`
-- 2025-08-14 · 12ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `Q0mIWcR3tns`
-- 2025-07-28 · 11ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `YzsOemkWC80`
-- 2025-06-30 · 10ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `v0VwIyZKOjg`
-- 2025-06-04 · 8ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `UAWz4-aqMuY`
-- 2025-05-14 · 7ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `Z7HOjvkwIL0`
-- 2025-05-01 · 1ª Reunião Extraordinária Pública da Diretoria Colegiada - 2025 · `5wzlS3hUY7c`
-- 2025-04-16 · 6ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `wVb8K1NkDgc`
-- 2025-04-10 · 5ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `Sb7yP9vRhv8`
-- 2025-03-26 · 4ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `KlH1Km6FSAk`
-- 2025-03-17 · 3ª Reunião Ordinária Pública da Diretoria Colegiada - 2025 · `ZIYtheTTOJ4`
-- 2025-02-19 · 2ª Reunião Ordinária Pública da Dicol - 2025 · `8oHRDEnwh_w`
-- 2025-02-05 · 1ª Reunião Ordinária Pública da Dicol - 2025 · `gBV0W7-RBBQ`
-- 2024-12-19 · 25ª Reunião Ordinária Pública da Dicol · `dK1yBipxvH0`
-- 2024-12-11 · Continuação da Reunião Pública da Dicol 23 · `fNVOqZopn_c`
-- 2024-12-11 · 24ª Reunião Ordinária Pública da Dicol · `tSS2UDJ_9sA`
-- 2024-11-27 · 23ª Reunião Ordinária Pública da Dicol - 2024 · `HycLldtiHy8`
-- 2024-11-13 · 22ª Reunião Ordinária Pública da Dicol · `JCwyteDK-Fo`
-- 2024-10-31 · 21ª Reunião Ordinária Pública da Dicol · `nOmUP0lt18M`
-- 2024-10-16 · 20ª Reunião Ordinária Pública da Dicol · `nm1JHti502o`
-- 2024-10-10 · 19ª Reunião Ordinária Pública da Diretoria Colegiada - 2024 · `mg4Mt-eoy34`
-- 2024-10-03 · 18ª Reunião Ordinária da Dicol 2024 · `EjJsNTgeZyg`
-- 2024-09-18 · 17ª Reunião Ordinária da Dicol 2024 · `L-RbyI0qjSY`
-- 2024-09-05 · 16ª Reunião Ordinária Pública da Dicol 2024 · `TSSKPHhUR7M`
-- 2024-08-22 · 15ª Reunião Ordinária Pública da Dicol 2024 · `h-bMg_XxWJY`
-- 2024-08-08 · 14ª Reunião Ordinária Pública da Dicol 2024 · `BvEEamJ8DBE`
-- 2024-07-25 · 13ª Reunião Ordinária Pública da Dicol 2024 · `o6XaUiw5Q60`
-- 2024-06-27 · 11ª Reunião Publica da Diretoria Colegiada da Anvisa 2024 · `uaoE27ipWPk`
-- 2024-05-06 · Reservada - 18ª Reunião Ordinária Pública da Diretoria Colegiada da An · `H1-4deDSKGY`
-- 2024-05-06 · 2023 - 2ª Reunião Ordinária Pública da Diretoria Colegiada. - Sessão R · `QUVXEFIoKAU`
-- 2024-04-19 · Apresentação Stefania para Dicol 19/4/24 · `Z2tQ137JGuM`
-- 2023-12-08 · 20ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 continuaçã · `1CldF0yynD0`
-- 2023-12-06 · 20ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 · `JoCHzHJWwzg`
-- 2023-12-01 · 19ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - 2023 · `79a7RnldA3M`
-- 2023-11-22 · 18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - 2023 · `HLl26Cy97BE`
-- 2023-10-26 · 17ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - 2023 · `mDJpnb6nVUQ`
-- 2023-10-13 · 16ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 · `V6KITuTjBlI`
-- 2023-09-27 · 15ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 · `nBRKlv0Wpdk`
-- 2023-09-14 · 14ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 · `KE91V8Hdtp4`
-- 2023-06-22 · 2023 - 9ª Reunião Ordinária Pública da Diretoria Colegiada. · `qvyJnYVHd2M`
-- 2023-05-26 · 2014 - 18º Reunião Ordinária da Diretoria Colegiada da Anvisa · `ED6UMob8hxI`
-- 2023-05-25 · 8ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa 2023 · `dKhDLq8WyDI`
-- 2023-05-11 · 7ª Reunião Ordinária Pública da Diretoria Colegiada · `F3a4syMXNwQ`
-- 2023-05-04 · 6ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 · `H7LENFW4gp4`
-- 2023-04-13 · 5ª Reunião Ordinária Pública da Diretoria Colegiada - 2023 · `3BgrIIrQydk`
-- 2023-03-29 · 4ª Reunião Ordinária Pública da Diretoria Colegiada · `KsRcgI06_-k`
-- 2023-03-16 · 2023 - 3ª Reunião Ordinária Pública da Diretoria Colegiada. · `iSTFMjsP9TA`
-- 2023-03-01 · 2023 - 2ª Reunião Ordinária Pública da Diretoria Colegiada. · `8qEWVx970ik`
-- 2023-02-16 · 2023 - 1ª Reunião Ordinária Pública da Diretoria Colegiada. · `uMchDQFvMGg`
-- 2023-02-15 · 2023 - 1ª Reunião Ordinária Pública da Diretoria Colegiada. · `kMskuI_jzHk`
-- 2023-01-23 · 2019 - Corte 30ª Reunião Ordinária Pública da Diretoria Colegiada da A · `Wgi-En1P1VU`
-- 2023-01-11 · 2022 -18ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `wPXCXAoM54U`
-- 2023-01-11 · 2022 - 20ª Reunião Ordinária Pública da Diretoria Colegiada. sig · `BfW8MsXFgtQ`
-- 2023-01-11 · 2020 - Reunião Ordinária Pública da Diretoria Colegiada da Anvisa · `fIE3ajpiNc0`
 - 2022-12-23 · 2022 - 24ª Reunião Ordinária Pública da Diretoria Colegiada. · `CTr06bJ0RXw`
 - 2022-12-08 · 2022 - 23ª Reunião Ordinária Pública da Diretoria Colegiada. · `G13ndWvRUXs`
 - 2022-12-07 · 2022 - 23ª Reunião Ordinária Pública da Diretoria Colegiada. · `-wGEdWZIBAo`
