@@ -8,7 +8,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2026 | romeiros | 1 | 1 | 1 |
 | 2026 | participativa | 10 | 10 | 10 |
 | 2026 | diretoria | 28 | 28 | 27 |
-| 2026 | audiencia | 38 | 34 | 34 |
+| 2026 | audiencia | 38 | 35 | 34 |
 | 2025 | workshop | 1 | 0 | 0 |
 | 2025 | participativa | 13 | 13 | 13 |
 | 2025 | diretoria | 36 | 36 | 36 |
