@@ -46,3 +46,18 @@ cd ~/REGULACAO-GRUPONERY && git add -A && git commit -qm "Mac: salva local" ; gi
 ```bash
 cd ~/REGULACAO-GRUPONERY && git add -A && git commit -qm "Mac: salva local" ; git fetch origin && git merge -X theirs --no-edit origin/claude/antt-directors-speeches-analysis-93r9hi && caffeinate -i python3 pipeline/mandatos_mac.py && git add data/fontes_dou documentos/agencias && git commit -qm "Mandatos: atos do DOU conferidos no Mac" ; git push origin HEAD
 ```
+
+## 7) NORMAS das agências (DOU Seção 1, INLABS): resoluções, deliberações, portarias normativas e consultas públicas
+Mede quanto tempo a INLABS guarda e baixa as normas de toda a janela disponível (de 2018 em diante, se a retenção permitir). Pede e-mail e senha da INLABS no Terminal.
+```bash
+cd ~/REGULACAO-GRUPONERY && git pull && caffeinate -i python3 pipeline/baixar_dou_mac.py --normas --todas --com-teste --de 2018-01-01 && git add data/normas && git commit -m "Normas DOU" && git pull --no-edit && git push
+```
+Depois, toda semana (janela curta):
+```bash
+cd ~/REGULACAO-GRUPONERY && git pull && python3 pipeline/baixar_dou_mac.py --normas --todas --dias 14 && git add data/normas && git commit -m "Normas DOU (semana)" && git pull --no-edit && git push
+```
+
+## 8) Whisper das 4 reuniões de 2026 sem legenda
+```bash
+cd ~/REGULACAO-GRUPONERY && git pull && caffeinate -i bash pipeline/whisper_mac.sh 6A8-zT0Sipw && caffeinate -i bash pipeline/whisper_mac.sh --agencia aneel vgBMssq2VXk BZXASlI3HQ8 && caffeinate -i bash pipeline/whisper_mac.sh --agencia anp s8KIUTdq0o8
+```
