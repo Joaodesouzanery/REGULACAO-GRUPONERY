@@ -27,6 +27,20 @@
  },
  "itens": [
   {
+   "id": "atas",
+   "ts": "0:00:22",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Aprovação das atas da Reunião Extraordinária nº 4 (19/12/2018) e da última reunião ordinária",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Presidente propõe aprovação das atas; «todos de acordo».",
+   "votos": []
+  },
+  {
    "id": "bloco-unanimidade",
    "ts": "0:05:16",
    "processo": "",
@@ -54,15 +68,22 @@
     "metodologia de multa"
    ],
    "relator": "Emmanoel Campelo",
-   "resultado": "proclamação não localizada",
-   "resumo_voto": "Relator propõe multa de R$ 62.368,70 (metodologia de obrigações gerais e contratuais), perda de objeto da suspensão e não conhecimento das alegações adicionais.",
+   "resultado": "pedido de vista (Vicente Aquino)",
+   "resumo_voto": "Relator propõe multa de R$ 62.368,70 (metodologia de obrigações gerais e contratuais), perda de objeto do pedido de suspensão e não conhecimento das alegações adicionais por preclusão; Aquino, que destacara o item, pede vista.",
    "votos": [
     {
      "diretor": "Emmanoel Campelo",
      "voto": "relator, propõe multa",
      "ts": "0:06:30",
-     "justificativa": "competência do Conselho Diretor em primeira instância; infração caracterizada (presunção de veracidade da fiscalização); metodologia de obrigações gerais mais adequada ao caso",
-     "confianca": "alta"
+     "confianca": "alta",
+     "justificativa": "competência do Conselho Diretor em primeira instância; infração caracterizada (presunção de veracidade da fiscalização); metodologia de obrigações gerais mais adequada"
+    },
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "pede vista",
+     "ts": "0:20:30",
+     "confianca": "media",
+     "justificativa": "destacou o item para refletir melhor (legenda truncada)"
     }
    ]
   },
@@ -75,23 +96,23 @@
    "tema": [
     "fiscalização e sanções",
     "recurso administrativo",
-    "prorrogação de vista"
+    "prorrogação de relatoria"
    ],
-   "relator": "Leonardo Euler",
-   "resultado": "pedido de vista (Emmanoel Campelo)",
-   "resumo_voto": "Campelo pede prorrogação do prazo de vista por cautela, porque os processos estão ligados a negociação de TAC; presidente concede.",
+   "relator": "Emmanoel Campelo",
+   "resultado": "sobrestado/adiado (prorrogação de prazo de relatoria concedida a Emmanoel Campelo)",
+   "resumo_voto": "Campelo, que recebeu a relatoria quando Euler assumiu a presidência, pede prorrogação de prazo por cautela (processos ligados a negociação de TAC); presidente declara «prorrogação de relatoria concedida».",
    "votos": [
     {
      "diretor": "Emmanoel Campelo",
-     "voto": "pede prorrogação de vista",
+     "voto": "pede prorrogação de prazo de relatoria",
      "ts": "0:22:00",
-     "justificativa": "processos ligados a TAC; prorrogação por cautela, sem intenção necessária de usar todo o prazo (legenda indica 200 dias, incerto)",
-     "confianca": "media"
+     "confianca": "media",
+     "justificativa": "processos ligados a TAC; cautela, sem intenção de usar todo o prazo (legenda indica 200 dias, incerto)"
     },
     {
      "diretor": "Leonardo Euler",
-     "voto": "concede prorrogação",
-     "ts": "0:22:30",
+     "voto": "concede a prorrogação (presidente)",
+     "ts": "0:22:34",
      "confianca": "media"
     }
    ]
@@ -105,23 +126,23 @@
    "tema": [
     "fiscalização e sanções",
     "recurso administrativo",
-    "prorrogação de vista"
+    "prorrogação de relatoria"
    ],
-   "relator": "Leonardo Euler",
-   "resultado": "pedido de vista (Emmanoel Campelo)",
-   "resumo_voto": "Campelo pede prorrogação do prazo de vista por cautela, porque os processos estão ligados a negociação de TAC; presidente concede.",
+   "relator": "Emmanoel Campelo",
+   "resultado": "sobrestado/adiado (prorrogação de prazo de relatoria concedida a Emmanoel Campelo)",
+   "resumo_voto": "Campelo, que recebeu a relatoria quando Euler assumiu a presidência, pede prorrogação de prazo por cautela (processos ligados a negociação de TAC); presidente declara «prorrogação de relatoria concedida».",
    "votos": [
     {
      "diretor": "Emmanoel Campelo",
-     "voto": "pede prorrogação de vista",
+     "voto": "pede prorrogação de prazo de relatoria",
      "ts": "0:22:00",
-     "justificativa": "processos ligados a TAC; prorrogação por cautela, sem intenção necessária de usar todo o prazo (legenda indica 200 dias, incerto)",
-     "confianca": "media"
+     "confianca": "media",
+     "justificativa": "processos ligados a TAC; cautela, sem intenção de usar todo o prazo (legenda indica 200 dias, incerto)"
     },
     {
      "diretor": "Leonardo Euler",
-     "voto": "concede prorrogação",
-     "ts": "0:22:30",
+     "voto": "concede a prorrogação (presidente)",
+     "ts": "0:22:34",
      "confianca": "media"
     }
    ]
@@ -140,28 +161,21 @@
    ],
    "relator": "Otavio Rodrigues",
    "resultado": "convertido em diligência",
-   "resumo_voto": "Campelo (vista) propõe converter em diligência: SFI atualiza previsões de cobertura em 60 dias e SCP atualiza estudos em 5 dias; consenso quanto à aderência da cobertura satelital.",
+   "resumo_voto": "Voto-vista de Campelo converte em diligência (SFI: novas previsões de cobertura em 60 dias; SCP: atualizar estudos do Informe 72/2018). Presidente pergunta se Otavio está impedido; Otavio diz que não quanto à diligência e concorda.",
    "votos": [
     {
      "diretor": "Emmanoel Campelo",
      "voto": "voto-vista: converte em diligência",
-     "ts": "0:27:04",
-     "justificativa": "atualizar predições de cobertura e cálculos antes de decidir; não antecipa mérito",
-     "confianca": "alta"
+     "ts": "0:22:45",
+     "confianca": "alta",
+     "justificativa": "questões relevantes e não triviais; atualizar previsões de cobertura satelital e cálculos antes do mérito"
     },
     {
      "diretor": "Otavio Rodrigues",
-     "voto": "de acordo com a diligência",
-     "ts": "0:27:47",
-     "justificativa": "valoriza o que traga luzes ao julgado; concorda em instruir melhor o feito",
-     "confianca": "media"
-    },
-    {
-     "diretor": "Leonardo Euler",
-     "voto": "de acordo, agradece ponderações",
-     "ts": "0:28:30",
-     "justificativa": "processo de enorme complexidade",
-     "confianca": "baixa"
+     "voto": "acompanha a conversão em diligência",
+     "ts": "0:27:44",
+     "confianca": "media",
+     "justificativa": "não impedido quanto à diligência; tudo que traga luzes ao julgado; processo já com quatro votos exige aprofundamento"
     }
    ]
   },
@@ -178,27 +192,21 @@
    ],
    "relator": "Leonardo Euler",
    "resultado": "pedido de vista (Vicente Aquino)",
-   "resumo_voto": "Campelo (vista) acompanha o relator exceto quanto à metodologia: aplica a Portaria 791/2014 para interrupção de serviço e propõe multa de R$ 15.603.248,82; presidente concede vista a Aquino.",
+   "resumo_voto": "Voto-vista de Campelo acompanha a análise 38/2018 do relator Euler exceto na metodologia de multa (Portaria 791/2014 para infrações a usuários; multa de R$ 15.603.248,82); Aquino pede vista.",
    "votos": [
     {
      "diretor": "Emmanoel Campelo",
-     "voto": "voto-vista: diverge parcialmente (metodologia da multa)",
-     "ts": "0:29:30",
-     "justificativa": "metodologia não é norma e pode retroagir se mais benéfica; interrupção de serviço fere direito do usuário e a PFE e a área técnica concordam com a aplicação",
-     "confianca": "alta"
-    },
-    {
-     "diretor": "Leonardo Euler",
-     "voto": "relator (análise 38/2018), propõe multa por metodologia anterior",
+     "voto": "voto-vista: diverge parcialmente (metodologia e valor da multa)",
      "ts": "0:28:45",
-     "confianca": "media"
+     "confianca": "alta",
+     "justificativa": "metodologia não é norma, não se aplica tempus regit actum; interrupção do serviço fere direito do usuário; Portaria 791/2014 mais proporcional"
     },
     {
      "diretor": "Vicente Aquino",
      "voto": "pede vista",
-     "ts": "0:41:43",
-     "justificativa": "matéria de multas sensível; quer olhar mais cuidadoso",
-     "confianca": "media"
+     "ts": "0:41:35",
+     "confianca": "alta",
+     "justificativa": "matérias de multa são sensíveis; quer ver com mais cuidado"
     }
    ]
   },
@@ -216,52 +224,51 @@
    ],
    "relator": "Aníbal Diniz",
    "resultado": "aprovado sem divergência registrada",
-   "resumo_voto": "Voto-vista de Campelo acompanha o relator; decisão estende o prazo de acompanhamento do compromisso com a RNP até 2020-21; proclamação diz acompanhada por todo o Conselho.",
+   "resumo_voto": "Voto-vista de Campelo acompanha o relator; presidente proclama: nega provimento à reconsideração e atesta cumprimento dos subitens 9.1 a 9.3, nos termos do relator, acompanhado por Campelo «bem como por todo o conselho diretor».",
    "votos": [
     {
      "diretor": "Aníbal Diniz",
      "voto": "relator, nega provimento e atesta cumprimento",
-     "ts": "0:44:56",
-     "justificativa": "decisão permite estender a cessão de fibras à RNP (1.500 universidades e centros de pesquisa)",
-     "confianca": "alta"
+     "ts": "0:45:10",
+     "confianca": "alta",
+     "justificativa": "condicionamento permitiu expansão da fibra para a RNP (1.500 universidades); efeitos até 2021"
     },
     {
      "diretor": "Emmanoel Campelo",
      "voto": "voto-vista: acompanha o relator",
-     "ts": "0:42:32",
-     "justificativa": "sem fatos novos que alterem a decisão do relator",
-     "confianca": "alta"
+     "ts": "0:42:00",
+     "confianca": "alta",
+     "justificativa": "ausência de fato novo capaz de alterar a decisão"
     },
     {
      "diretor": "Leonardo Euler",
-     "voto": "acompanha o relator",
-     "ts": "0:44:06",
-     "justificativa": "opção do relator acertada",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:46:33",
      "confianca": "media"
     },
     {
      "diretor": "Juarez Quadros",
-     "voto": "acompanha o relator",
-     "ts": "0:47:20",
-     "confianca": "baixa"
+     "voto": "acompanha o relator (proclamação: todo o conselho)",
+     "ts": "0:47:31",
+     "confianca": "media"
     },
     {
      "diretor": "Otavio Rodrigues",
-     "voto": "acompanha o relator",
-     "ts": "0:47:20",
-     "confianca": "baixa"
+     "voto": "acompanha o relator (proclamação: todo o conselho)",
+     "ts": "0:47:31",
+     "confianca": "media"
     },
     {
      "diretor": "Vicente Aquino",
-     "voto": "acompanha o relator",
-     "ts": "0:47:20",
-     "confianca": "baixa"
+     "voto": "acompanha o relator (proclamação: todo o conselho)",
+     "ts": "0:47:31",
+     "confianca": "media"
     },
     {
      "diretor": "Moisés Moreira",
-     "voto": "acompanha o relator",
-     "ts": "0:47:20",
-     "confianca": "baixa"
+     "voto": "acompanha o relator (proclamação: todo o conselho)",
+     "ts": "0:47:31",
+     "confianca": "media"
     }
    ]
   },
@@ -279,27 +286,62 @@
    ],
    "relator": "Leonardo Euler",
    "resultado": "aprovado sem divergência registrada",
-   "resumo_voto": "Campelo (vista) acompanha relator com acréscimos: metodologia da portaria não adaptável a descumprimentos pontuais; recálculo exclui medições não representativas; reforma de ofício a multa.",
+   "resumo_voto": "Voto-vista de Campelo acompanha a análise 11/2018 com acréscimo: reforma de ofício a multa para R$ 89.169.324,60 por ajuste de granularidade (não mudou metodologia). Dois conselheiros não identificados acompanham o relator com os acréscimos; presidente-relator acolhe e proclama.",
    "votos": [
     {
      "diretor": "Emmanoel Campelo",
      "voto": "voto-vista: acompanha o relator com acréscimos",
-     "ts": "0:48:00",
-     "justificativa": "metodologia mais nova não se ajusta a descumprimentos pontuais; recálculo pela granularidade conforme Acórdão 204/2018",
-     "confianca": "alta"
+     "ts": "0:47:35",
+     "confianca": "alta",
+     "justificativa": "metodologia da Portaria 784/2014 não se adapta a descumprimentos pontuais; ajuste por granularidade conforme Acórdão 204/2018"
     },
     {
      "diretor": "Leonardo Euler",
-     "voto": "relator, acolhe os acréscimos",
-     "ts": "0:55:24",
-     "justificativa": "esclarece que não houve mudança de metodologia, só ajuste por equívoco no primeiro cálculo",
+     "voto": "relator, acolhe os acréscimos (proclama)",
+     "ts": "0:57:07",
      "confianca": "media"
     }
    ]
   },
   {
+   "id": "QO-3.2",
+   "ts": "0:57:50",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Questão de ordem: chamar 3.2 em conjunto com 3.44, 3.45 e 3.46 (bens reversíveis)",
+   "tema": [
+    "questão de ordem",
+    "bens reversíveis"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "proclamação não localizada; chamada conjunta não adotada (relator manteve 3.2 separado)",
+   "resumo_voto": "Campelo sugere chamada conjunta; presidente deixa a critério do relator; Aníbal responde que 3.2 é mais complexo e os outros terão relato simplificado; observa-se que as partes não coincidem.",
+   "votos": [
+    {
+     "diretor": "Emmanoel Campelo",
+     "voto": "propõe chamada conjunta",
+     "ts": "0:57:50",
+     "confianca": "media",
+     "justificativa": "otimizar os trabalhos sem comprometer o conteúdo"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "deixa a critério do relator (presidente)",
+     "ts": "0:59:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "contra a chamada conjunta",
+     "ts": "0:59:40",
+     "confianca": "media",
+     "justificativa": "3.2 é caso mais complexo, primeiro de vários; 3.44 a 3.46 terão relato simplificado"
+    }
+   ]
+  },
+  {
    "id": "3.2",
-   "ts": "0:57:36",
+   "ts": "1:00:20",
    "processo": "",
    "interessado": "Telefônica Brasil",
    "assunto": "Recurso administrativo contra sanção por alteração de endereço sem solicitação de anuência prévia para locação de bem de terceiro (edifício Eco Berrini; reversibilidade de bens administrativos)",
@@ -316,15 +358,14 @@
     {
      "diretor": "Aníbal Diniz",
      "voto": "relator, dá provimento",
-     "ts": "1:00:55",
-     "justificativa": "contrato anterior à revogação das diretrizes do Despacho 2.262/2012; bem não empregado diretamente no STFC",
-     "confianca": "alta"
+     "ts": "1:00:20",
+     "confianca": "alta",
+     "justificativa": "imóvel administrativo não reversível; locação anterior ao Despacho 2262/2012, cujas alíneas foram revogadas"
     },
     {
      "diretor": "Emmanoel Campelo",
      "voto": "pede vista",
-     "ts": "1:04:15",
-     "justificativa": "pedido de vista para aprofundar a análise",
+     "ts": "1:13:20",
      "confianca": "alta"
     }
    ]
@@ -348,9 +389,9 @@
     {
      "diretor": "Aníbal Diniz",
      "voto": "relator, nega provimento",
-     "ts": "1:14:19",
-     "justificativa": "materialidade e autoria caracterizadas",
-     "confianca": "alta"
+     "ts": "1:13:37",
+     "confianca": "alta",
+     "justificativa": "materialidade e autoria caracterizadas"
     },
     {
      "diretor": "Leonardo Euler",
@@ -377,17 +418,17 @@
    "votos": [
     {
      "diretor": "Aníbal Diniz",
-     "voto": "relator, nega provimento",
-     "ts": "1:17:00",
-     "justificativa": "revogação das diretrizes do Despacho 2.262/2012; delegação à SCO é restrita",
-     "confianca": "alta"
+     "voto": "relator, nega provimento e determina reavaliação do despacho",
+     "ts": "1:16:36",
+     "confianca": "alta",
+     "justificativa": "coerência com decisão da reunião 864 sobre bens reversíveis"
     },
     {
      "diretor": "Vicente Aquino",
      "voto": "pede vista",
-     "ts": "1:18:30",
-     "justificativa": "pedido de vista para aprofundar a análise",
-     "confianca": "alta"
+     "ts": "1:19:08",
+     "confianca": "alta",
+     "justificativa": "bens reversíveis é questão sensível"
     }
    ]
   },
@@ -410,16 +451,16 @@
     {
      "diretor": "Aníbal Diniz",
      "voto": "relator, nega provimento e reduz multa",
-     "ts": "1:19:30",
-     "justificativa": "adequação do parâmetro da ROL",
-     "confianca": "alta"
+     "ts": "1:19:24",
+     "confianca": "alta",
+     "justificativa": "adequação do parâmetro ROL"
     },
     {
      "diretor": "Vicente Aquino",
      "voto": "pede vista",
-     "ts": "1:19:48",
-     "justificativa": "pedido de vista para aprofundar a análise",
-     "confianca": "alta"
+     "ts": "1:21:39",
+     "confianca": "alta",
+     "justificativa": "acessibilidade, afeta pessoas com necessidades especiais"
     }
    ]
   },
@@ -442,16 +483,16 @@
     {
      "diretor": "Aníbal Diniz",
      "voto": "relator, nega provimento",
-     "ts": "1:22:13",
-     "justificativa": "infração do art. 12 do PGMU caracterizada",
-     "confianca": "alta"
+     "ts": "1:21:46",
+     "confianca": "alta",
+     "justificativa": "infração ao art. 12 do PGMU caracterizada"
     },
     {
      "diretor": "Vicente Aquino",
      "voto": "pede vista",
-     "ts": "1:22:54",
-     "justificativa": "pedido de vista para aprofundar a análise",
-     "confianca": "alta"
+     "ts": "1:23:36",
+     "confianca": "alta",
+     "justificativa": "analisar melhor a questão da universalização"
     }
    ]
   },
@@ -475,9 +516,9 @@
     {
      "diretor": "Aníbal Diniz",
      "voto": "relator, nega provimento e reforma multa",
-     "ts": "1:24:30",
-     "justificativa": "atenuante pela confissão de autoria e materialidade",
-     "confianca": "alta"
+     "ts": "1:23:47",
+     "confianca": "alta",
+     "justificativa": "metodologia de ressarcimento; atenuante por confissão"
     },
     {
      "diretor": "Leonardo Euler",
@@ -506,16 +547,16 @@
     {
      "diretor": "Aníbal Diniz",
      "voto": "relator, dá provimento parcial",
-     "ts": "1:29:01",
-     "justificativa": "indicador SMP4 inatingível: regular com metas inalcançáveis é frustrar-se antecipadamente",
-     "confianca": "alta"
+     "ts": "1:26:09",
+     "confianca": "alta",
+     "justificativa": "indicador SMP4 inaplicável, meta inatingível"
     },
     {
      "diretor": "Leonardo Euler",
      "voto": "pede vista",
      "ts": "1:31:31",
-     "justificativa": "concorda com a falta de factibilidade do SMP4, mas há questões de mérito e fundamentação a verificar",
-     "confianca": "alta"
+     "confianca": "alta",
+     "justificativa": "sensível à factibilidade da meta, mas há pontos de mérito e fundamentação a averiguar"
     }
    ]
   },
@@ -538,15 +579,14 @@
     {
      "diretor": "Aníbal Diniz",
      "voto": "relator, dá provimento parcial",
-     "ts": "1:34:54",
-     "justificativa": "metodologia pontual vigente à época limitada ao valor da sistêmica",
-     "confianca": "alta"
+     "ts": "1:31:37",
+     "confianca": "alta",
+     "justificativa": "metodologia pontual limitada à sistêmica (Acórdão 708/2018); perda de objeto do pedido de suspensão"
     },
     {
      "diretor": "Vicente Aquino",
      "voto": "pede vista",
      "ts": "1:35:46",
-     "justificativa": "pedido de vista para aprofundar a análise",
      "confianca": "alta"
     }
    ]
@@ -570,16 +610,16 @@
     {
      "diretor": "Aníbal Diniz",
      "voto": "relator, propõe conforme Análise 302/2018",
-     "ts": "1:37:36",
-     "justificativa": "cálculo do preço público construído com a área técnica sobre planilha definida pelo TCU",
-     "confianca": "alta"
+     "ts": "1:35:56",
+     "confianca": "alta",
+     "justificativa": "cálculos da área técnica com planilha do TCU; relator elogia o pedido de vista"
     },
     {
      "diretor": "Vicente Aquino",
      "voto": "pede vista",
-     "ts": "1:40:00",
-     "justificativa": "pedido de vista para aprofundar a análise",
-     "confianca": "alta"
+     "ts": "1:47:26",
+     "confianca": "alta",
+     "justificativa": "estudo mais aprofundado"
     }
    ]
   },
@@ -602,16 +642,16 @@
     {
      "diretor": "Aníbal Diniz",
      "voto": "relator, propõe conforme Análise 302/2018",
-     "ts": "1:37:36",
-     "justificativa": "cálculo do preço público construído com a área técnica sobre planilha definida pelo TCU",
-     "confianca": "alta"
+     "ts": "1:35:56",
+     "confianca": "alta",
+     "justificativa": "cálculos da área técnica com planilha do TCU; relator elogia o pedido de vista"
     },
     {
      "diretor": "Vicente Aquino",
      "voto": "pede vista",
-     "ts": "1:40:00",
-     "justificativa": "pedido de vista para aprofundar a análise",
-     "confianca": "alta"
+     "ts": "1:47:26",
+     "confianca": "alta",
+     "justificativa": "estudo mais aprofundado"
     }
    ]
   },
@@ -634,16 +674,16 @@
     {
      "diretor": "Aníbal Diniz",
      "voto": "relator, propõe conforme Análise 302/2018",
-     "ts": "1:37:36",
-     "justificativa": "cálculo do preço público construído com a área técnica sobre planilha definida pelo TCU",
-     "confianca": "alta"
+     "ts": "1:35:56",
+     "confianca": "alta",
+     "justificativa": "cálculos da área técnica com planilha do TCU; relator elogia o pedido de vista"
     },
     {
      "diretor": "Vicente Aquino",
      "voto": "pede vista",
-     "ts": "1:40:00",
-     "justificativa": "pedido de vista para aprofundar a análise",
-     "confianca": "alta"
+     "ts": "1:47:26",
+     "confianca": "alta",
+     "justificativa": "estudo mais aprofundado"
     }
    ]
   },
@@ -666,16 +706,16 @@
     {
      "diretor": "Aníbal Diniz",
      "voto": "relator, propõe conforme Análise 302/2018",
-     "ts": "1:37:36",
-     "justificativa": "cálculo do preço público construído com a área técnica sobre planilha definida pelo TCU",
-     "confianca": "alta"
+     "ts": "1:35:56",
+     "confianca": "alta",
+     "justificativa": "cálculos da área técnica com planilha do TCU; relator elogia o pedido de vista"
     },
     {
      "diretor": "Vicente Aquino",
      "voto": "pede vista",
-     "ts": "1:40:00",
-     "justificativa": "pedido de vista para aprofundar a análise",
-     "confianca": "alta"
+     "ts": "1:47:26",
+     "confianca": "alta",
+     "justificativa": "estudo mais aprofundado"
     }
    ]
   },
@@ -698,16 +738,39 @@
     {
      "diretor": "Aníbal Diniz",
      "voto": "relator, propõe conforme Análise 302/2018",
-     "ts": "1:37:36",
-     "justificativa": "cálculo do preço público construído com a área técnica sobre planilha definida pelo TCU",
-     "confianca": "alta"
+     "ts": "1:35:56",
+     "confianca": "alta",
+     "justificativa": "cálculos da área técnica com planilha do TCU; relator elogia o pedido de vista"
     },
     {
      "diretor": "Vicente Aquino",
      "voto": "pede vista",
-     "ts": "1:40:00",
-     "justificativa": "pedido de vista para aprofundar a análise",
-     "confianca": "alta"
+     "ts": "1:47:26",
+     "confianca": "alta",
+     "justificativa": "estudo mais aprofundado"
+    }
+   ]
+  },
+  {
+   "id": "QO-3.44",
+   "ts": "1:53:03",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Questão de ordem: deliberação conjunta de 3.44, 3.45 e 3.46 (mesmo tema e mesma parte)",
+   "tema": [
+    "questão de ordem",
+    "bens reversíveis"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado sem divergência registrada (relator lê os três votos em sequência)",
+   "resumo_voto": "Alguém pergunta «pela ordem» se o relator fará 3.44-3.46 conjuntamente; o relator concorda, lendo só a proposição de cada um; presidência registra «fica à vontade».",
+   "votos": [
+    {
+     "diretor": "Aníbal Diniz",
+     "voto": "concorda com a deliberação conjunta",
+     "ts": "1:54:02",
+     "confianca": "media",
+     "justificativa": "mesma tese; endereços diferentes exigem deliberação específica"
     }
    ]
   },
@@ -728,16 +791,16 @@
     {
      "diretor": "Aníbal Diniz",
      "voto": "relator, ratifica dispensabilidade",
-     "ts": "1:48:22",
-     "justificativa": "reversível só o bem indispensável à prestação efetiva do STFC (Sundfeld)",
-     "confianca": "alta"
+     "ts": "1:47:38",
+     "confianca": "alta",
+     "justificativa": "bem só é reversível se indispensável à prestação do STFC"
     },
     {
      "diretor": "Vicente Aquino",
      "voto": "pede vista",
-     "ts": "1:56:06",
-     "justificativa": "pedido de vista para aprofundar a análise",
-     "confianca": "alta"
+     "ts": "1:57:14",
+     "confianca": "alta",
+     "justificativa": "pediu vista dos processos relatados em conjunto"
     }
    ]
   },
@@ -758,16 +821,16 @@
     {
      "diretor": "Aníbal Diniz",
      "voto": "relator, ratifica dispensabilidade",
-     "ts": "1:48:22",
-     "justificativa": "reversível só o bem indispensável à prestação efetiva do STFC (Sundfeld)",
-     "confianca": "alta"
+     "ts": "1:53:00",
+     "confianca": "alta",
+     "justificativa": "bem só é reversível se indispensável à prestação do STFC"
     },
     {
      "diretor": "Vicente Aquino",
      "voto": "pede vista",
-     "ts": "1:56:06",
-     "justificativa": "pedido de vista para aprofundar a análise",
-     "confianca": "alta"
+     "ts": "1:57:14",
+     "confianca": "alta",
+     "justificativa": "pediu vista dos processos relatados em conjunto"
     }
    ]
   },
@@ -788,16 +851,16 @@
     {
      "diretor": "Aníbal Diniz",
      "voto": "relator, ratifica dispensabilidade",
-     "ts": "1:48:22",
-     "justificativa": "reversível só o bem indispensável à prestação efetiva do STFC (Sundfeld)",
-     "confianca": "alta"
+     "ts": "1:54:36",
+     "confianca": "alta",
+     "justificativa": "bem só é reversível se indispensável à prestação do STFC"
     },
     {
      "diretor": "Vicente Aquino",
      "voto": "pede vista",
-     "ts": "1:56:06",
-     "justificativa": "pedido de vista para aprofundar a análise",
-     "confianca": "media"
+     "ts": "1:57:14",
+     "confianca": "alta",
+     "justificativa": "pediu vista dos processos relatados em conjunto"
     }
    ]
   },
@@ -820,23 +883,23 @@
     {
      "diretor": "Aníbal Diniz",
      "voto": "voto-vista: diverge, dá provimento e anula despachos",
-     "ts": "1:58:44",
-     "justificativa": "adesão ao REFIS é transação com renúncia ao recurso; majorar após pagamento viola ne bis in idem e proteção da confiança; precedentes do Acórdão 249/2017 e do TRF1",
-     "confianca": "alta"
+     "ts": "1:57:24",
+     "confianca": "alta",
+     "justificativa": "adesão ao REFIS é transação que extingue o processo; non bis in idem; proteção da confiança; precedentes judiciais e Acórdão 249/2017"
     },
     {
      "diretor": "Emmanoel Campelo",
      "voto": "relator, acolhe a divergência",
-     "ts": "2:08:14",
-     "justificativa": "reconhece o equívoco e volta atrás da posição anterior",
-     "confianca": "alta"
+     "ts": "2:08:51",
+     "confianca": "alta",
+     "justificativa": "reconhecer o equívoco e voltar atrás"
     },
     {
      "diretor": "Vicente Aquino",
      "voto": "pede vista",
-     "ts": "2:08:51",
-     "justificativa": "quer discutir a matéria com mais profundidade",
-     "confianca": "media"
+     "ts": "2:09:31",
+     "confianca": "alta",
+     "justificativa": "tema lhe interessa discutir com mais profundidade"
     }
    ]
   },
@@ -852,22 +915,15 @@
     "VC-1/VC-2/VC-3"
    ],
    "relator": "Vicente Aquino",
-   "resultado": "aprovado sem divergência registrada",
-   "resumo_voto": "Aquino destaca para comunicar a redução tarifária (aprovada por unanimidade em bloco); presidente comenta o efeito do modelo de custos, PGMC e fator X.",
+   "resultado": "aprovado sem divergência registrada (por unanimidade, no bloco, segundo a legenda)",
+   "resumo_voto": "Aprovado no bloco; Aquino destaca só para informar redução tarifária (VC1 7,75%, VC2 3,48%, VC3 2,8%) a partir de 25/02/2019; presidente comenta (modelo de custos, fator X).",
    "votos": [
     {
      "diretor": "Vicente Aquino",
-     "voto": "relator",
-     "ts": "2:10:32",
-     "justificativa": "comunicação de agenda positiva: redução das tarifas fixo-móvel por modelo de custos e concordância das concessionárias",
-     "confianca": "alta"
-    },
-    {
-     "diretor": "Leonardo Euler",
-     "voto": "comenta e elogia",
-     "ts": "2:13:29",
-     "justificativa": "reflexo de regulação que incentiva eficiência",
-     "confianca": "baixa"
+     "voto": "relator, aprova (no bloco)",
+     "ts": "2:10:28",
+     "confianca": "media",
+     "justificativa": "mérito da casa e das concessionárias; agenda positiva"
     }
    ]
   },
@@ -885,26 +941,26 @@
    ],
    "relator": "Moisés Moreira",
    "resultado": "aprovado sem divergência registrada",
-   "resumo_voto": "Moreira apresenta o grupo (coordenado pela SCP, com prestadoras, SGI, ASTEC e outros); colegas elogiam; presidente aprova a instituição nos termos da análise.",
+   "resumo_voto": "Moreira apresenta grupo de acompanhamento do Anatel Comparador; dois conselheiros não identificados adiantam voto de acordo; Aquino declara pleno acordo; presidente proclama aprovação nos termos do relator.",
    "votos": [
     {
      "diretor": "Moisés Moreira",
      "voto": "relator, aprova instituição do grupo",
-     "ts": "2:16:38",
-     "justificativa": "empoderar o consumidor com transparência de ofertas; primeiro projeto do setor financiado pelo FDD",
-     "confianca": "alta"
+     "ts": "2:16:34",
+     "confianca": "alta",
+     "justificativa": "empoderar o consumidor pela transparência de ofertas (RGC arts. 47 e 48)"
     },
     {
      "diretor": "Vicente Aquino",
-     "voto": "acompanha, elogia",
-     "ts": "2:27:00",
-     "justificativa": "transparência e empoderamento do usuário",
-     "confianca": "baixa"
+     "voto": "acompanha o relator",
+     "ts": "2:27:43",
+     "confianca": "alta",
+     "justificativa": "transparência e empoderamento do usuário"
     },
     {
      "diretor": "Leonardo Euler",
      "voto": "aprova (proclama)",
-     "ts": "2:28:50",
+     "ts": "2:28:48",
      "confianca": "media"
     }
    ]
@@ -912,26 +968,36 @@
  ],
  "retirados": [
   {
-   "item": "4.5, 4.7 e 4.8 (pauta de Vicente Aquino; numeração incerta na legenda)",
-   "relator": "Vicente Aquino",
-   "motivo": "retirada de pauta pedida na rodada de destaques",
-   "ts": "0:01:52"
+   "id": "4.5",
+   "motivo": "retirado de pauta a pedido de Vicente Aquino (legenda incerta)"
   },
   {
-   "item": "5.5 e 5.6 (pauta de Moisés Moreira)",
-   "relator": "Moisés Moreira",
-   "motivo": "retirada de pauta pedida pelo relator",
-   "ts": "0:02:13"
+   "id": "4.7",
+   "motivo": "idem"
+  },
+  {
+   "id": "4.8",
+   "motivo": "idem (legenda: «4.863»)"
+  },
+  {
+   "id": "5.5",
+   "motivo": "retirado de pauta a pedido de Moisés Moreira"
+  },
+  {
+   "id": "5.6",
+   "motivo": "retirado de pauta a pedido de Moisés Moreira"
   }
  ],
  "limites_da_analise": [
-  "Legenda automática com muitos erros: números de processo omitidos quando incertos; valores de multa (R$ 62.368,70; R$ 15.603.248,82; R$ 89.169.324,60; R$ 9.183.288,48; R$ 190.417,16) conforme a legenda.",
-  "O .md tem um único marcador de tempo; ts localizados por busca na transcrição e são aproximados.",
-  "Presidente da sessão não nomeado na legenda: atribuído a Leonardo Euler (Presidente do Conselho Diretor em 02/2019, mandatos.json), confiança media.",
-  "Falantes inferidos de forma imprecisa: no 2.26, 2.27 e 5.13 vários elogios e votos de seguimento não puderam ser atribuídos a diretor específico; votos de Quadros, Otavio Rodrigues, Aquino e Moreira no 2.26 são inferidos da proclamação (por todo o conselho), confiança baixa.",
-  "Item 2.1: relator apresenta voto, mas a proclamação não foi localizada (presumido entre os aprovados após destaque).",
-  "Pedidos de vista 3.44 a 3.46: legenda fala em 'dois processos'; vista atribuída a Aquino nos três com confiança media. Prorrogação de vista 2.22/2.23: prazo incerto na legenda ('200 dias').",
-  "Retirados: numeração de 4.5/4.7/4.8 e 5.5/5.6 incerta; legenda indica sete itens retirados no total.",
-  "Itens 3.37 a 3.42 e 3.44 a 3.46 são relatados em conjunto; voto da análise é comum a todos."
+  "Reanálise (dez/2026): votos só com fala ou proclamação explícita; quem não falou nem foi citado na proclamação ficou sem voto.",
+  "Presidente da sessão não é nomeado diretamente; atribuído a Leonardo Euler (Presidente em fev/2019; a legenda do item 2.27 refere-se ao «presidente ... então relator»); confiança media.",
+  "2.1: a legenda indica que Aquino destacou 2.1 e 2.25 e recebeu vista em 2.1 (versão anterior registrava proclamação não localizada).",
+  "2.22/2.23: trata-se de prorrogação de prazo de relatoria de Campelo, não de vista; prazo de 200 dias incerto.",
+  "2.24: frases finais «de acordo com a diligência» e «obrigado das ponderações» sem falante identificado; sem proclamação explícita; Euler, Juarez, Aníbal, Aquino e Moreira sem voto registrado.",
+  "2.25: relator Euler não se manifestou nesta sessão (voto anterior, análise 38/2018 ou 8/2018 na legenda).",
+  "2.27: dois conselheiros não identificados acompanham o relator com os acréscimos de Campelo; não atribuídos.",
+  "5.13: dois conselheiros não identificados adiantam voto de acordo (um deles possivelmente Aníbal Diniz pelo estilo, não atribuído); Aníbal parabeniza sem declarar voto.",
+  "Itens com pedido de vista: demais conselheiros sem voto (não houve deliberação).",
+  "Valores, números de processo e análises vêm de legenda automática e podem estar errados."
  ]
 }

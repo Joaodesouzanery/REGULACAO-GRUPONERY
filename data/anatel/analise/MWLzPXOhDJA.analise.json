@@ -155,6 +155,44 @@
    "votos": []
   },
   {
+   "id": "3.8",
+   "ts": "1:10:30",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Prorrogação de prazo de vista por 120 dias (item da pauta de Vicente Aquino), aprovada em bloco",
+   "tema": [
+    "procedimental",
+    "pedido de vista (prorrogação)"
+   ],
+   "relator": "Vicente Aquino",
+   "resultado": "prorrogação de vista por 120 dias aprovada em bloco",
+   "resumo_voto": "Vicente destaca o item 3.8 apenas para solicitar prorrogação do prazo de vista por 120 dias; consta na lista lida pela secretária.",
+   "votos": [
+    {
+     "diretor": "Vicente Aquino",
+     "voto": "solicita prorrogação de vista por 120 dias",
+     "ts": "1:10:30",
+     "justificativa": "«eu destaco os itens da minha própria pauta 3.8 para solicitar prorrogação do prazo de vista 120 dias» (falante na ordem de destaques após Aníbal; presidente agradece em seguida ao Conselheiro Moisés)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.27",
+   "ts": "1:11:30",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Prorrogação de vista por 120 dias (item da pauta de Emmanoel Campelo), aprovada em bloco",
+   "tema": [
+    "procedimental",
+    "pedido de vista (prorrogação)"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "prorrogação de vista por 120 dias aprovada em bloco",
+   "resumo_voto": "Conselheiro não nomeado esclarece: «o 5.27 ... eu destaquei apenas prorrogação de vistas por 120 dias»; item entra na lista do bloco.",
+   "votos": []
+  },
+  {
    "id": "2.9",
    "ts": "1:13:30",
    "processo": "53504.005949/2011",
@@ -274,14 +312,14 @@
    "votos": [
     {
      "diretor": "Emmanoel Campelo",
-     "voto": "relator, mantém a ROL da sucessora",
+     "voto": "relator, mantém a ROL da sucessora (vencido)",
      "ts": "2:03:40",
      "justificativa": "ROL no momento do sancionamento; sucedida deixa de existir",
      "confianca": "alta"
     },
     {
      "diretor": "Leonardo Euler",
-     "voto": "voto-vista: acompanha o relator",
+     "voto": "voto-vista: acompanha o relator (vencido)",
      "ts": "1:51:00",
      "justificativa": "ponderação por acessos corrige a desproporção; parecer da PFE",
      "confianca": "alta"
@@ -297,15 +335,15 @@
      "diretor": "Vicente Aquino",
      "voto": "acompanha a divergência de Aníbal",
      "ts": "2:05:30",
-     "justificativa": "infração é ato personalíssimo; sucessora responde só pelo pagamento",
+     "justificativa": "ROL é personalíssima da infratora; acompanha integralmente a divergência (falante não nomeado; identidade por eliminação: relator e Presidente ficaram vencidos)",
      "confianca": "media"
     },
     {
      "diretor": "Moisés Moreira",
      "voto": "acompanha a divergência de Aníbal",
      "ts": "2:07:30",
-     "justificativa": "legenda não nomeia o falante",
-     "confianca": "baixa"
+     "justificativa": "pede vênia ao relator para acompanhar o voto divergente (falante não nomeado; identidade por eliminação)",
+     "confianca": "media"
     }
    ]
   },
@@ -322,7 +360,7 @@
     "numeração"
    ],
    "relator": "Aníbal Diniz",
-   "resultado": "pedido de vista (Emmanoel Campelo)",
+   "resultado": "pedido de vista (conselheiro não identificado na legenda)",
    "resumo_voto": "Aníbal propõe conhecer, negar provimento e rever de ofício a multa de 750.745,72 para 671.152,97 com atenuante de confissão.",
    "votos": [
     {
@@ -331,12 +369,6 @@
      "ts": "2:08:55",
      "justificativa": "atenuante de confissão (Rasa art. 20, IV)",
      "confianca": "alta"
-    },
-    {
-     "diretor": "Emmanoel Campelo",
-     "voto": "pede vista",
-     "ts": "2:11:00",
-     "confianca": "media"
     }
    ]
   },
@@ -469,7 +501,7 @@
     "telecom STFC"
    ],
    "relator": "Emmanoel Campelo",
-   "resultado": "pedido de vista (Aníbal Diniz, inferido)",
+   "resultado": "pedido de vista (conselheiro não identificado na legenda)",
    "resumo_voto": "Campelo propõe provimento parcial com atenuante de 50 por cento e reforma de ofício da multa de 33 mil para 161.969,13.",
    "votos": [
     {
@@ -478,13 +510,6 @@
      "ts": "2:49:10",
      "justificativa": "atenuante do art. 20, II, do Rasa; 33 para 35 infrações",
      "confianca": "alta"
-    },
-    {
-     "diretor": "Aníbal Diniz",
-     "voto": "pede vista (inferido)",
-     "ts": "3:07:20",
-     "justificativa": "legenda não nomeia o falante; destaque de 5.4 era de Aníbal",
-     "confianca": "baixa"
     }
    ]
   },
@@ -500,7 +525,7 @@
     "telecom SCM"
    ],
    "relator": "Emmanoel Campelo",
-   "resultado": "pedido de vista (Moisés Moreira, inferido)",
+   "resultado": "pedido de vista concedido (conselheiro não identificado na legenda)",
    "resumo_voto": "Campelo propõe converter a caducidade em multa de 3.692,92 e dar 60 dias para adequar os contratos com parceiras, sob pena de caducidade.",
    "votos": [
     {
@@ -509,13 +534,6 @@
      "ts": "3:09:30",
      "justificativa": "caducidade desproporcional; precedentes do Conselho",
      "confianca": "alta"
-    },
-    {
-     "diretor": "Moisés Moreira",
-     "voto": "pede vista (inferido)",
-     "ts": "3:11:00",
-     "justificativa": "legenda não nomeia o falante",
-     "confianca": "baixa"
     }
    ]
   },
@@ -597,8 +615,8 @@
      "diretor": "Vicente Aquino",
      "voto": "acompanha o relator",
      "ts": "3:39:30",
-     "justificativa": "coerência com a jurisprudência firmada no item 1.3",
-     "confianca": "alta"
+     "justificativa": "segue o deliberado no item 1.3 e acompanha Aníbal (falante não nomeado; inferido)",
+     "confianca": "media"
     },
     {
      "diretor": "Leonardo Euler",
@@ -677,31 +695,31 @@
     },
     {
      "diretor": "Emmanoel Campelo",
-     "voto": "voto-vista: diverge (incluir 131-A) e propõe art. 158",
+     "voto": "voto-vista: diverge (incluir 131-A), vencido; propõe art. 158 (acolhido)",
      "ts": "3:48:35",
      "justificativa": "interpretação literal e sistemática da lei; boa fé; CNMP",
      "confianca": "alta"
     },
     {
      "diretor": "Aníbal Diniz",
-     "voto": "acompanha o relator",
+     "voto": "acompanha o relator com ressalva de fundamentação (tema não é matéria regimental)",
      "ts": "4:55:00",
-     "justificativa": "ressalva sobre emenda após voto do relator",
-     "confianca": "baixa"
+     "justificativa": "vota com o relator e com os acréscimos de Campelo quanto ao art. 158, por fundamento diverso: o tema não constitui matéria regimental (falante não nomeado; Presidente cita posição de Aníbal igual à de Vicente)",
+     "confianca": "media"
     },
     {
      "diretor": "Moisés Moreira",
-     "voto": "acompanha o relator",
+     "voto": "acompanha o relator (Vicente)",
      "ts": "4:57:09",
      "justificativa": "voto pragmático",
      "confianca": "alta"
     },
     {
      "diretor": "Leonardo Euler",
-     "voto": "posição idêntica à de Campelo (inferido)",
+     "voto": "diverge do relator: posição idêntica à de Campelo (inclusão do 131-A), vencido",
      "ts": "5:00:50",
-     "justificativa": "síntese final do presidente",
-     "confianca": "baixa"
+     "justificativa": "na proclamação: «duas posições exatamente iguais no caso do Conselheiro Emanuel e dessa presidência»",
+     "confianca": "media"
     }
    ]
   }
@@ -727,8 +745,14 @@
   "Presidente: Leonardo Euler (mandato de presidente 05/11/2018 a 04/11/2021 em mandatos.json); voto atribuído por inferência, confiança média.",
   "O cabeçalho do .md lista falantes (Juarez Quadros, Otavio Rodrigues, Edson Holanda, Vinícius Caram) que são ruído de inferência; só cinco conselheiros atuam na reunião.",
   "Numeração dos itens 1.1, 1.2 e 1.3 inferida (a legenda perdeu o número); 5.31 a 5.36 agrupados; lista de blocos truncada.",
-  "Vários votos de seguidores (2.9, 1.2, 1.3, 5.28, 5.4, 5.11, 5.34) com falante não nomeado; só foram registrados quando inferíveis.",
   "Item 2.16: a proclamação não aparece na legenda.",
-  "Valores e números de processos podem estar errados (legenda automática)."
+  "Valores e números de processos podem estar errados (legenda automática).",
+  "Reanálise (procedimentais): removidos votos inventados de pedido de vista em 2.3 (antes Campelo), 5.4 (antes Aníbal) e 5.11 (antes Moisés): a legenda não nomeia quem pediu vista.",
+  "1.3: os dois votos que acompanham a divergência de Aníbal são de falantes não nomeados; atribuídos a Vicente e Moisés por eliminação (relator Campelo e Presidente vencidos).",
+  "5.30: além de Vicente (inferido), um segundo conselheiro não nomeado acompanha o relator; não recebeu voto.",
+  "5.34: o voto «com o relator por fundamento diverso» é de falante não nomeado (atribuído a Aníbal pela proclamação); posição de Euler vem da própria proclamação.",
+  "5.27 e 5.29 (prorrogações de vista/diligência): quem pediu não é nomeado; sem voto registrado.",
+  "Votos de seguidores (2.9, 3.9, 3.11, 5.28) atribuídos ao Presidente pela fórmula «essa presidência acompanha»; demais seguidores não nomeados ficaram de fora.",
+  "Não houve questão de ordem formal nesta reunião."
  ]
 }

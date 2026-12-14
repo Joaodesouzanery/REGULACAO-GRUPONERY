@@ -8,7 +8,7 @@
   "numero": "889",
   "data": "2020-08-27",
   "formato": "videoconferência",
-  "presidente_da_sessao": "Leonardo Euler (Presidente do Conselho Diretor)",
+  "presidente_da_sessao": "Leonardo Euler (inferido; não nomeado na legenda)",
   "diretores_presentes": [
    "Leonardo Euler",
    "Emmanoel Campelo",
@@ -26,53 +26,85 @@
  },
  "itens": [
   {
-   "id": "PV-1",
-   "ts": "0:08:45",
+   "id": "ata",
+   "ts": "0:02:25",
    "processo": "",
    "interessado": "",
-   "assunto": "Pedidos de vista em curso: prorrogação do prazo do PV 1 por 90 dias (solicitada pelo Presidente); PV 2 retirado de pauta (Vicente Aquino); PV 3 a 6 prorrogação por 120 dias (Emmanoel Campelo)",
+   "assunto": "Aprovação da ata da reunião 888 (06/08/2020)",
    "tema": [
-    "regulação normativa",
-    "pedido de vista",
     "institucional"
    ],
-   "relator": "Emmanoel Campelo (PV 3 a 6)",
-   "resultado": "aprovado por maioria (vencido: Moisés Moreira) no PV 3 a 6; PV 1 aprovado sem divergência registrada (unanimidade proclamada pela secretaria)",
-   "resumo_voto": "Campelo informa que prorroga por 120 dias por simetria, mas pretende trazer o caso Claro antes; Moreira propõe 30 dias por coerência com sua posição em reuniões anteriores; Aquino defende que o relator tem a direção do processo e acompanha Campelo.",
+   "relator": "Leonardo Euler",
+   "resultado": "aprovado sem divergência registrada",
+   "resumo_voto": "Presidente propõe a aprovação; vozes de «de acordo» sem identificação de cada conselheiro.",
+   "votos": []
+  },
+  {
+   "id": "PV-1",
+   "ts": "0:02:50",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Pedido de vista nº 1: prorrogação do prazo de vista por 90 dias, solicitada pelo Presidente",
+   "tema": [
+    "pedido de vista",
+    "prorrogação de prazo",
+    "institucional"
+   ],
+   "relator": "Leonardo Euler",
+   "resultado": "aprovado sem divergência registrada (secretaria proclama unanimidade)",
+   "resumo_voto": "Prorrogação anunciada pela secretaria; sem debate; secretaria proclama aprovação por unanimidade às 0:08:45.",
    "votos": [
     {
      "diretor": "Leonardo Euler",
-     "voto": "pede prorrogação de 90 dias (PV 1)",
+     "voto": "relator (pede prorrogação de 90 dias)",
      "ts": "0:02:50",
-     "confianca": "media",
+     "confianca": "baixa",
      "justificativa": "prorrogação do prazo de vista do PV 1 por 90 dias"
-    },
+    }
+   ]
+  },
+  {
+   "id": "PV-3 a 6",
+   "ts": "0:03:20",
+   "processo": "",
+   "interessado": "Claro (caso citado por Campelo)",
+   "assunto": "Pedidos de vista 3 a 6: prorrogação do prazo de vista por 120 dias solicitada por Emmanoel Campelo; Moisés Moreira propõe 30 dias",
+   "tema": [
+    "pedido de vista",
+    "prorrogação de prazo",
+    "institucional"
+   ],
+   "relator": "Emmanoel Campelo",
+   "resultado": "aprovado por maioria (vencido: Moisés Moreira) — prorrogação de 120 dias, conforme proclamação da secretaria",
+   "resumo_voto": "Campelo pede 120 dias por simetria, mas pretende trazer o caso Claro bem antes; Moreira diverge e propõe 30 dias por coerência com reuniões anteriores; Aquino acompanha Campelo (o relator é o juiz do momento de trazer a matéria); o Presidente põe a prorrogação tal como formulada.",
+   "votos": [
     {
      "diretor": "Emmanoel Campelo",
-     "voto": "prorrogação de 120 dias (PV 3 a 6)",
-     "ts": "0:03:30",
+     "voto": "relator: prorrogação de 120 dias",
+     "ts": "0:03:20",
      "confianca": "media",
-     "justificativa": "pretende trazer o caso antes; 120 dias por simetria com prorrogações anteriores"
+     "justificativa": "120 dias por simetria com suas prorrogações; pretende trazer o processo com muito maior brevidade"
     },
     {
      "diretor": "Moisés Moreira",
-     "voto": "diverge: prazo de 30 dias (PV 3 a 6)",
+     "voto": "diverge: prorrogação de 30 dias (vencido)",
      "ts": "0:04:30",
-     "confianca": "media",
-     "justificativa": "coerência com sua posição em reuniões anteriores, que defende prorrogações menores"
+     "confianca": "alta",
+     "justificativa": "coerência com a posição que manteve em reuniões anteriores"
     },
     {
      "diretor": "Vicente Aquino",
-     "voto": "acompanha Campelo (120 dias); retira PV 2",
-     "ts": "0:06:00",
-     "confianca": "media",
-     "justificativa": "o relator é o juiz do processo e tem liberdade para decidir quando trazer a matéria, observado o prazo regimental"
+     "voto": "acompanha o relator (Campelo)",
+     "ts": "0:05:44",
+     "confianca": "alta",
+     "justificativa": "o relator é o juiz do processo e decide o momento de trazer a matéria, observado o prazo regimental"
     },
     {
-     "diretor": "Raphael Garcia",
-     "voto": "acompanha a maioria",
-     "ts": "0:08:45",
-     "confianca": "baixa"
+     "diretor": "Leonardo Euler",
+     "voto": "acompanha o relator (prorrogação tal qual formulada)",
+     "ts": "0:06:40",
+     "confianca": "baixa",
+     "justificativa": "deixa claro que Campelo pretende trazer o processo com maior brevidade"
     }
    ]
   },
@@ -116,25 +148,25 @@
     },
     {
      "diretor": "Leonardo Euler",
-     "voto": "acompanha o relator",
+     "voto": "acompanha o relator (unanimidade proclamada)",
      "ts": "0:08:05",
-     "confianca": "media"
+     "confianca": "baixa"
     },
     {
      "diretor": "Emmanoel Campelo",
-     "voto": "acompanha o relator",
+     "voto": "acompanha o relator (unanimidade proclamada)",
      "ts": "0:08:05",
      "confianca": "media"
     },
     {
      "diretor": "Moisés Moreira",
-     "voto": "acompanha o relator",
+     "voto": "acompanha o relator (unanimidade proclamada)",
      "ts": "0:08:05",
      "confianca": "media"
     },
     {
      "diretor": "Raphael Garcia",
-     "voto": "acompanha o relator",
+     "voto": "acompanha o relator (unanimidade proclamada)",
      "ts": "0:08:05",
      "confianca": "media"
     }
@@ -165,27 +197,27 @@
     },
     {
      "diretor": "Leonardo Euler",
-     "voto": "acompanha o relator",
+     "voto": "acompanha o relator (unanimidade proclamada)",
      "ts": "0:08:05",
-     "confianca": "media"
+     "confianca": "baixa"
     },
     {
      "diretor": "Emmanoel Campelo",
-     "voto": "acompanha o relator",
+     "voto": "acompanha o relator (unanimidade proclamada)",
      "ts": "0:08:05",
-     "confianca": "media"
+     "confianca": "baixa"
     },
     {
      "diretor": "Moisés Moreira",
-     "voto": "acompanha o relator",
+     "voto": "acompanha o relator (unanimidade proclamada)",
      "ts": "0:08:05",
-     "confianca": "media"
+     "confianca": "baixa"
     },
     {
      "diretor": "Raphael Garcia",
-     "voto": "acompanha o relator",
+     "voto": "acompanha o relator (unanimidade proclamada)",
      "ts": "0:08:05",
-     "confianca": "media"
+     "confianca": "baixa"
     }
    ]
   },
@@ -214,27 +246,27 @@
     },
     {
      "diretor": "Leonardo Euler",
-     "voto": "acompanha o relator",
+     "voto": "acompanha o relator (unanimidade proclamada)",
      "ts": "0:08:05",
-     "confianca": "media"
+     "confianca": "baixa"
     },
     {
      "diretor": "Moisés Moreira",
-     "voto": "acompanha o relator",
+     "voto": "acompanha o relator (unanimidade proclamada)",
      "ts": "0:08:05",
-     "confianca": "media"
+     "confianca": "baixa"
     },
     {
      "diretor": "Vicente Aquino",
-     "voto": "acompanha o relator",
+     "voto": "acompanha o relator (unanimidade proclamada)",
      "ts": "0:08:05",
-     "confianca": "media"
+     "confianca": "baixa"
     },
     {
      "diretor": "Raphael Garcia",
-     "voto": "acompanha o relator",
+     "voto": "acompanha o relator (unanimidade proclamada)",
      "ts": "0:08:05",
-     "confianca": "media"
+     "confianca": "baixa"
     }
    ]
   },
@@ -265,7 +297,7 @@
     {
      "diretor": "Moisés Moreira",
      "voto": "pede vista",
-     "ts": "1:19:33",
+     "ts": "1:19:20",
      "confianca": "alta",
      "justificativa": "relevância dos argumentos da sustentação oral"
     }
@@ -291,9 +323,15 @@
     {
      "diretor": "Moisés Moreira",
      "voto": "relator, pede adiamento da deliberação",
-     "ts": "1:36:00",
+     "ts": "1:36:35",
      "confianca": "alta",
      "justificativa": "relevância dos argumentos apresentados pelo procurador"
+    },
+    {
+     "diretor": "Leonardo Euler",
+     "voto": "sem objeção ao adiamento (presidente)",
+     "ts": "1:36:45",
+     "confianca": "baixa"
     }
    ]
   },
@@ -356,15 +394,16 @@
     {
      "diretor": "Moisés Moreira",
      "voto": "pede vista (relacionada ao item 16)",
-     "ts": "2:08:28",
+     "ts": "2:08:26",
      "confianca": "alta",
      "justificativa": "o caso se relaciona ao item 16, em que também pediu vista"
     },
     {
      "diretor": "Vicente Aquino",
-     "voto": "antecipa voto: acompanha o relator",
-     "ts": "2:08:42",
-     "confianca": "baixa"
+     "voto": "acompanha o relator (antecipa voto)",
+     "ts": "2:08:39",
+     "confianca": "baixa",
+     "justificativa": "registra antecipadamente que acompanha o relator"
     }
    ]
   }
@@ -387,12 +426,16 @@
   }
  ],
  "limites_da_analise": [
-  "Legenda automática com muitos erros; números, valores de multa e nomes de empresas incertos (ex.: Sascar processo 53500.016007.9/2014 e item 26 sem nome da prestadora).",
-  "Presidente da sessão não nomeado na legenda: inferido como Leonardo Euler (Presidente de 05/11/2018 a 04/11/2021, data/anatel/mandatos.json); votos dele em confiança media.",
-  "Edson Holanda aparece nos falantes inferidos mas não é citado; considerado ausente da sessão (cinco conselheiros).",
-  "Itens 2, 3-5 e 26 aprovados por unanimidade (anúncio da secretaria); votos dos demais conselheiros inferidos, ts 0:08:05.",
-  "Item 46: o autor da frase «acompanho o relator» é inferido como Vicente Aquino (baixa confiança).",
-  "Atribuição de falas a Campelo, Aquino e Moreira nas comunicações de pauta positiva é inferida; ts de itens 3-5, 26, 35 e PVs aproximados; sem o resultado de PV 1 e 3-6 além do anúncio da secretaria.",
+  "Legenda automática em bloco único, sem marcadores de tempo intermediários; ts obtidos na transcrição .json, aproximados; números, valores de multa e nomes incertos (ex.: processo da Sascar; prestadora do item 26 não nomeada).",
+  "Presidente da sessão não nomeado na legenda: inferido como Leonardo Euler (Presidente do Conselho Diretor em 2020, data/anatel/mandatos.json); votos dele em confiança baixa.",
+  "Edson Holanda aparece entre falantes inferidos, mas não é citado nos cumprimentos; Abraão Balbino e Silva (conselheiro substituto em 2020) não aparece; considerados ausentes; composição de cinco conselheiros.",
+  "PV 3 a 6: Raphael Garcia não se manifestou sobre a prorrogação e a proclamação da secretaria só diz «por maioria»; sem voto registrado para ele.",
+  "PV 1: só o requerente (Presidente) registrado; secretaria proclama unanimidade sem nomear conselheiros, por isso não se atribuíram votos individuais.",
+  "Ata 888: aprovada com «de acordo» de vozes não identificadas; sem votos individuais.",
+  "Item 35 (adiamento a pedido do relator, art. 26-A §4º): demais conselheiros não se manifestaram; só relator e presidente (sem óbice).",
+  "Itens 16 e 50: após o pedido de vista de Moisés Moreira, nenhum outro conselheiro votou; sem votos dos demais.",
+  "Item 46: a frase «antecipar minha posição e acompanhar o eminente relator» segue o anúncio de que Vicente Aquino falaria depois de Moreira; atribuição a Aquino em confiança baixa.",
+  "Itens 2, 3-5 e 26: unanimidade declarada (secretaria e relatores) sem leitura; votos dos demais conselheiros derivados da proclamação, ts 0:08:05; itens 3-5 e 26 não aparecem claramente na lista da secretaria (legenda truncada), daí confiança baixa.",
   "Itens em bloco listados só pelo anúncio da secretaria; sem conteúdo."
  ]
 }

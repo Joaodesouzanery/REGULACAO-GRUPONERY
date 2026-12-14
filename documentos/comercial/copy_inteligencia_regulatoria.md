@@ -7,9 +7,9 @@ Números de 14/12/2026.
 
 ## 1. Versão longa (site e proposta)
 
-### Inteligência Regulatória: saiba como a diretoria decide antes de entrar na sala
+### Inteligência Regulatória: saiba como a diretoria tem decidido, com evidência
 
-Nas agências reguladoras federais, o que define o futuro de uma concessão, de uma autorização ou de uma norma é a decisão da diretoria colegiada. Essa decisão é pública, mas está espalhada em centenas de sessões, pautas, atos e publicações. O Grupo Nery organiza esse registro público e o transforma em respostas objetivas: quem decide, como decide e o que deve acontecer a seguir.
+Nas agências reguladoras federais, o que define o futuro de uma concessão, de uma autorização ou de uma norma é a decisão da diretoria colegiada. Essa decisão é pública, mas está espalhada em centenas de sessões, pautas, atos e publicações. O Grupo Nery organiza esse registro público e o transforma em respostas objetivas: quem decide, como decide e o que o histórico indica para os próximos passos.
 
 ### O que fazemos
 
@@ -49,8 +49,8 @@ Nas agências reguladoras federais, o que define o futuro de uma concessão, de 
 ### Por que confiar
 
 - **12 agências federais** acompanhadas.
-- **mais de 2.000 reuniões de diretoria** lidas item a item, com **21 mil deliberações** e **79 mil votos** individuais registrados.
-- Na ANTT, agência-piloto: **285 reuniões de diretoria** analisadas (2.388 itens, 9.430 votos) e **263 audiências, consultas e workshops**.
+- **mais de 2.000 reuniões de diretoria** lidas item a item, com **mais de 20 mil deliberações** e **mais de 75 mil votos** individuais registrados.
+- Na ANTT, agência-piloto: **285 reuniões de diretoria** analisadas (2.388 itens, 9.430 votos) e **264 audiências, consultas e workshops**.
 - **Conferência independente:** em amostras cegas de 2019 a 2026, o voto de cada diretor coincidiu em **≈ 94–95%** dos casos; relator e resultado, entre **93% e 100%**. Essa taxa mede a consistência do nosso registro contra uma segunda leitura independente, não uma verdade absoluta; por isso cada afirmação vem com o acesso ao trecho original, para que você confira por si.
 
 ---
@@ -63,7 +63,7 @@ Olá, [nome],
 
 As decisões que mais pesam no seu negócio saem das reuniões de diretoria das agências reguladoras. São públicas, mas difíceis de acompanhar: centenas de sessões por ano, pedidos de vista, itens retirados de pauta, mandatos que terminam e diretores que chegam.
 
-No Grupo Nery fazemos Inteligência Regulatória. Já lemos item a item mais de 2.000 reuniões de diretoria de 12 agências federais, com 21.137 deliberações e 79.755 votos registrados. Para cada decisão você vê quem relatou, como cada diretor votou, o resultado e o momento exato da sessão em que o voto foi dado.
+No Grupo Nery fazemos Inteligência Regulatória. Já lemos item a item mais de 2.000 reuniões de diretoria de 12 agências federais, com mais de 20 mil deliberações e mais de 75 mil votos registrados. Para cada decisão você vê quem relatou, como cada diretor votou, o resultado e o momento exato da sessão em que o voto foi dado.
 
 Na prática, entregamos:
 - raio-X dos seus processos e de como a diretoria decidiu casos parecidos;
@@ -71,7 +71,7 @@ Na prática, entregamos:
 - normas publicadas no DOU e consultas públicas abertas do seu setor;
 - Radar semanal e alerta no mesmo dia quando um item seu entra ou sai de pauta.
 
-A base passa por conferência independente por amostra: ≈ 94–95% de concordância nos votos por diretor.
+A base passa por conferência independente por amostra: ≈ 94–95% de concordância nos votos por diretor (mede consistência, não verdade absoluta).
 
 Posso enviar um exemplo com uma decisão real do seu setor? Vinte minutos bastam para mostrar.
 
@@ -82,13 +82,13 @@ Abraço,
 
 ## 3. Versão curta (LinkedIn, ~80 palavras)
 
-Decisão regulatória não é surpresa quando você sabe como a diretoria vota.
+Decisão regulatória fica mais clara quando você conhece o histórico de votos da diretoria.
 
-No Grupo Nery, a Inteligência Regulatória acompanha as diretorias de 12 agências federais: mais de 2.000 reuniões lidas item a item, 21.137 deliberações e 79.755 votos registrados, cada um com o minuto exato da sessão.
+No Grupo Nery, a Inteligência Regulatória acompanha as diretorias de 12 agências federais: mais de 2.000 reuniões lidas item a item, mais de 20 mil deliberações e mais de 75 mil votos registrados, cada um com o minuto exato da sessão.
 
 Relator, voto de cada diretor, pedidos de vista, mandatos e sucessão, normas do DOU, consultas públicas e alertas de pauta no mesmo dia.
 
-Conferência independente por amostra: ≈ 94–95% de concordância.
+Conferência independente por amostra: ≈ 94–95% de concordância nos votos por diretor (2019–2026); mede consistência, não verdade absoluta.
 
 Quer ver um caso do seu setor?
 
@@ -98,12 +98,12 @@ Quer ver um caso do seu setor?
 
 ### Revogação das Súmulas ANTT 4 e 5: duas sessões, um pedido de vista coletiva e uma modulação construída em plenário
 
-**O que entrou em pauta.** Processo 50500.171451/2024, de iniciativa da Superintendência de Serviços de Transporte Rodoviário de Passageiros (SUPAS): proposta de revogar as Súmulas ANTT 4 e 5, de 16/06/2020. As súmulas permitiam converter em autorização administrativa as licenças de linhas interestaduais obtidas por decisão judicial. O argumento central: depois da reforma da Lei 10.233/2001 em 2022 (art. 47-B: sem limite de autorizações, salvo inviabilidade técnica, operacional ou econômica) e do novo marco regulatório do serviço regular interestadual, incluir operador por ordem judicial rompe a premissa do próprio marco.
+**O que entrou em pauta.** Proposta de iniciativa da Superintendência de Serviços de Transporte Rodoviário de Passageiros (SUPAS): proposta de revogar as Súmulas ANTT 4 e 5, de 16/06/2020. As súmulas permitiam converter em autorização administrativa as licenças de linhas interestaduais obtidas por decisão judicial. O argumento central: depois da reforma da Lei 10.233/2001 em 2022 (art. 47-B: sem limite de autorizações, salvo inviabilidade técnica, operacional ou econômica) e do novo marco regulatório do serviço regular interestadual, incluir operador por ordem judicial rompe a premissa do próprio marco.
 
 **1ª sessão: Reunião de Diretoria nº 1015 (29/08/2025), item 1.1.3.**
 - **Relator:** Diretor Felipe Queiroz, que vota pela revogação das duas súmulas, mantendo os efeitos para os requerimentos já autorizados durante a vigência. [Assista ao trecho](https://www.youtube.com/watch?v=AO9wlMZ_8p8&t=534s)
 - **Resultado:** o Diretor-Geral, Guilherme Sampaio, abre **vista coletiva** (art. 106, parágrafo único, do Regimento Interno), e o item fica para a reunião seguinte com o colegiado completo. [Assista ao trecho](https://www.youtube.com/watch?v=AO9wlMZ_8p8&t=743s)
-- Leitura para previsibilidade: uma proposta normativa relevante não foi decidida na primeira sessão, e a decisão final saiu cerca de três meses depois, já com dois diretores recém-chegados ao colegiado.
+- Leitura para previsibilidade: uma proposta normativa relevante não foi decidida na primeira sessão, e a decisão final saiu cerca de três meses depois.
 
 **2ª sessão: Reunião de Diretoria nº 1022 (04/12/2025), item 1.2.1.**
 - O relator relê o voto. O Diretor Lucas Asfor apresenta **voto-vista convergente**: acompanha a revogação e propõe modular os efeitos (manter as conversões já feitas; analisar excepcionalmente os requerimentos protocolados até a publicação da deliberação, por segurança jurídica e isonomia; arquivar os protocolados depois). O relator incorpora a modulação.
@@ -120,9 +120,9 @@ Quer ver um caso do seu setor?
 
 **Trecho literal (Diretor-Geral, ao proclamar o resultado):** «Eu também acompanho o voto originalmente [do] diretor Felipe Queiroz com complemento do voto vista do diretor Lucas Asfor. Então, dito isso, aprovado por unanimidade o item 1.2.1.»
 
-**Documento oficial:** processo SEI 50500.171451/2024, consultável na pesquisa pública do SEI da ANTT; a deliberação correspondente é publicada no DOU após a sessão.
+**Documento oficial:** processo consultável na pesquisa pública do SEI da ANTT; a deliberação correspondente é publicada no DOU após a sessão.
 
-**O que esse caso mostra ao cliente.** Quem atua no serviço interestadual de passageiros saberia, já em agosto, que a revogação viria (o relator votou e ninguém divergiu no mérito), que a decisão ficaria para a sessão com o colegiado completo e que o ponto em aberto era a modulação dos efeitos: exatamente onde caberia contribuir antes de dezembro.
+**O que esse caso mostra ao cliente.** Quem atua no serviço interestadual de passageiros teria visto, já em agosto, que o relator votou pela revogação sem divergência no mérito, que a decisão ficaria para a sessão com o colegiado completo e que o ponto em aberto era a modulação dos efeitos: exatamente onde caberia contribuir antes de dezembro.
 
 ---
 
