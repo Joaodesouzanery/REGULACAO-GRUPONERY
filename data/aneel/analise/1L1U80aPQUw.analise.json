@@ -1,0 +1,718 @@
+{
+ "meta": {
+  "video_id": "1L1U80aPQUw",
+  "fonte": "legenda automática do YouTube (data/aneel/transcricoes/1L1U80aPQUw.json); ts = tempo do vídeo; votos sem nome atribuídos pela ordem e contexto",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "25",
+  "data": "2026-12-08",
+  "formato": "presencial (reunião pública ordinária, parte 2 – tarde)",
+  "presidente_da_sessao": "Sandoval Feitosa (Diretor-Geral)",
+  "diretores_presentes": [
+   "Sandoval Feitosa",
+   "Gentil Nogueira",
+   "Agnes da Costa",
+   "Ludimila Lima",
+   "Willamy Frota"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Parte 2 (tarde) da 25ª Reunião Pública Ordinária de 08/12/2026; itens da manhã (inclusive item 3, CP 42/2025 relator Willamy Frota) estão na parte 1.",
+   "Queda de energia (falha da Neoenergia Brasília) interrompeu a transmissão durante o item 17 (~1:53).",
+   "Ordem de pauta invertida: 5, 7, 10, 11, 17, 38, 9, 44, 12, 13, 14, 15, 19; item 16 retirado; demais itens após o 19 retirados pelos relatores.",
+   "Único item não unânime: 9 (Light), por maioria, vencido Gentil Nogueira (ponto de partida de PNT/RI no meio-termo entre metodologia vigente e plano da Light).",
+   "Pedido de vista de Gentil Nogueira no item 13 (Equatorial Maranhão).",
+   "A partir do item 12 Agnes da Costa e Willamy Frota deixaram votos por escrito (no item 44 só Agnes).",
+   "Balanço do DG: 58 processos pautados, 8 retirados, 1 vista, 49 deliberados no dia; três selos ouro MDIC de boas práticas regulatórias."
+  ]
+ },
+ "itens": [
+  {
+   "id": "5",
+   "ts": "0:00:00",
+   "processo": "48500.035430/2025-02",
+   "interessado": "SRD/STD; sustentações orais: Luciana Machado (INEL), Bárbara Rubim (Absolar), Ricardo Brandão (Abradee)",
+   "assunto": "Resultado da Consulta Pública 9/2026: aprimoramentos para tratamento de excedentes de energia e maior flexibilidade operativa na rede de distribuição (REN 1000 e Prodist Módulo 4; geração à revelia de MMGD)",
+   "tema": [
+    "geração distribuída (MMGD)",
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "aprovado por unanimidade, com acréscimo sugerido pelo Diretor-Geral (distribuidoras informarem o CREA sobre profissionais em implantação irregular)",
+   "resumo_voto": "Aprova REN alterando REN 1000 e Prodist Módulo 4; regra transitória até 30/06/2027 para regularização voluntária de centrais ampliadas à revelia (mantém GD1 na potência original, parcela acrescida GD2/GD3); consolidação com o processo da CP 42/2025 (relator Willamy) numa única REN.",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, aprova",
+     "ts": "0:32:00",
+     "justificativa": "Convergência entre MMGD e distribuidoras; propõe regra transitória de regularização até 30/06/2027 por ser a perda integral de GD1 pena muito gravosa e desestimular a autodeclaração; consolidar com a CP 42.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "0:46:00",
+     "justificativa": "Geração à revelia põe vidas em risco e gera prejuízo coletivo; art. 353 já prevê desconexão; pede que associações ajudem a combater a clandestinidade; propõe aviso ao CREA (acolhido). Vota por último e proclama unanimidade.",
+     "confianca": "alta",
+     "tom": "enfático"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "acompanha o relator",
+     "ts": "0:45:50",
+     "justificativa": "Comentário na discussão elogiando conclusão em um ano e a regularização incentivada (falante não nomeado; atribuição incerta); voto pela proclamação de unanimidade.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator",
+     "ts": "0:45:55",
+     "justificativa": "acompanha o relator (pela proclamação de unanimidade); fala individual sem nome",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha o relator",
+     "ts": "0:45:55",
+     "justificativa": "acompanha o relator (pela proclamação); parabeniza o relator e a equipe técnica (falante não nomeado)",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:48:01",
+   "processo": "48500.017724/2026-25",
+   "interessado": "CCEE; sustentação oral: Natália Nóbrega (ABIAPE, autoprodutores)",
+   "assunto": "Resultado da Consulta Pública 30/2026: Regras de Comercialização de energia elétrica versão 2027 (sazonalização da GF/MRE, exportação, UTE Candiota 3, autoprodução com repasse indireto, realocação ACL-ACR e constrained-off)",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova regras 2027 com dispensa de AIR, versões corrigidas do módulo comprometimento de usinas desde janeiro/2024 (diverge da SGM: vício de legalidade, não alteração regulatória), determina à CCEE proposta de repasse indireto da autoprodução em múltiplos níveis até as regras de 2028, e demais determinações sobre exportação/CER.",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, aprova",
+     "ts": "1:07:30",
+     "justificativa": "Acolhe parcialmente Abragel/Engie no MRE; diverge da SGM sobre vigência da correção da realocação (recontabilização desde 2024); autoprodução limitada a dois níveis por ora, com revisão até as regras de 2028.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "1:24:01",
+     "justificativa": "Aprova, elogia voto complexo; proclama unanimidade (pede dispositivo claro: janeiro de 2024).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "acompanha o relator",
+     "ts": "1:23:50",
+     "justificativa": "acompanha o relator (pela proclamação de unanimidade); fala individual sem nome",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator",
+     "ts": "1:23:50",
+     "justificativa": "acompanha o relator (pela proclamação de unanimidade); fala individual sem nome",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha o relator",
+     "ts": "1:23:50",
+     "justificativa": "acompanha o relator (pela proclamação de unanimidade); fala individual sem nome",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:26:00",
+   "processo": "48500.006028/2021-89",
+   "interessado": "STD",
+   "assunto": "Abertura de consulta pública (10/12/2026 a 11/02/2027) sobre metodologia de cálculo de perdas técnicas na distribuição (Prodist Módulo 7 e ajustes nos Módulos 2, 6 e 10; inclusão da GD)",
+   "tema": [
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)",
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)"
+   ],
+   "relator": "Ludimila Lima",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Instaura CP por intercâmbio documental; apresentação técnica do servidor Capelli (STD).",
+   "votos": [
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "relatora, aprova",
+     "ts": "1:35:00",
+     "justificativa": "Abertura de CP sobre perdas técnicas com modelagem da GD, desequilíbrio de carga, transformadores nível C.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha a relatora",
+     "ts": "1:36:40",
+     "justificativa": "Sem comentários de mérito (guardar para o fechamento); proclama unanimidade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "acompanha a relatora",
+     "ts": "1:36:30",
+     "justificativa": "acompanha a relatora (pela proclamação de unanimidade); fala sem nome",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "acompanha a relatora",
+     "ts": "1:36:30",
+     "justificativa": "acompanha a relatora (pela proclamação de unanimidade); fala sem nome",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha a relatora",
+     "ts": "1:36:30",
+     "justificativa": "acompanha a relatora (pela proclamação de unanimidade); fala sem nome",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:39:01",
+   "processo": "48500.033644/2026-17; 48500.028179/2026-01",
+   "interessado": "Abrace Energia; ONS; CCEE; ANDE (Paraguai); UHE Itaipu",
+   "assunto": "Metodologia de previsão e representação da carga da ANDE nos modelos de planejamento/formação de preço e pedido cautelar da Abrace (limite = metade da garantia física de Itaipu)",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "recursos administrativos"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Conhece do requerimento da Abrace, nega provimento aos pedidos principais, julga prejudicados os demais e a cautelar.",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, aprova",
+     "ts": "1:40:30",
+     "justificativa": "Mérito já analisado pela área; cautelar prejudicada pelo julgamento do mérito (art. 69 da NO 1).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "1:42:20",
+     "justificativa": "Vota e proclama unanimidade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "acompanha o relator",
+     "ts": "1:42:05",
+     "justificativa": "acompanha o relator (pela proclamação de unanimidade); fala individual sem nome",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator",
+     "ts": "1:42:05",
+     "justificativa": "acompanha o relator (pela proclamação de unanimidade); fala individual sem nome",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha o relator",
+     "ts": "1:42:05",
+     "justificativa": "acompanha o relator (pela proclamação de unanimidade); fala individual sem nome",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "ts": "1:43:02",
+   "processo": "48500.007196/2026-04; 48500.030903/2026-58; 48500.034014/2026-60",
+   "interessado": "Abragel, ABRAPCH, Enerbios; sustentação oral: Vládia Viana Regis (Abragel)",
+   "assunto": "Postergação da vigência dos DRS (despachos de registro de adequabilidade do sumário executivo) de PCH/CGH com vencimento em 31/12/2026 (art. 57-A da REN 875/2020) e cautelares",
+   "tema": [
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)",
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)"
+   ],
+   "relator": "Agnes da Costa",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Não conhece dos requerimentos (recebidos como reconsideração), instaura de ofício CP (10/12/2026 a 25/01/2027) sobre o art. 57-A com dispensa de AIR por urgência, defere cautelar da Abragel suspendendo a perda de validade dos DRS, julga prejudicada cautelar da Enerbios.",
+   "votos": [
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "relatora, aprova",
+     "ts": "1:50:30",
+     "justificativa": "Lê o dispositivo; cautelar mantém a vigência dos DRS até deliberação final sobre a CP.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha a relatora",
+     "ts": "1:56:30",
+     "justificativa": "Lembra que o prazo de 8 anos foi dado em 2020 por entraves ambientais às PCHs; cita contato do diretor da ANA; proclama unanimidade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "acompanha a relatora",
+     "ts": "1:56:05",
+     "justificativa": "acompanha a relatora (pela proclamação de unanimidade); falas sem nome",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha a relatora",
+     "ts": "1:56:05",
+     "justificativa": "acompanha a relatora (pela proclamação de unanimidade); falas sem nome",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha a relatora",
+     "ts": "1:56:05",
+     "justificativa": "acompanha a relatora (pela proclamação de unanimidade); falas sem nome",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "38",
+   "ts": "1:57:00",
+   "processo": "48500.006488/2026-11",
+   "interessado": "RD Comercializadora de Energia Ltda. (grupo Rede D'Or); sustentação oral: Ourias Martiniano Garcia Neto",
+   "assunto": "Impugnação contra decisão do CAd da CCEE (reunião 1.504, mantida na 1.512) que negou recontabilizações 6413 a 6416 (operações de setembro/2025)",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "recursos administrativos"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "aprovado por unanimidade: conhece e nega provimento",
+   "resumo_voto": "Conhece da impugnação (há indicação de dispositivos) e nega provimento: não caracterizado erro, registro conforme contratos pactuados, com efeitos no MCP.",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, aprova",
+     "ts": "2:04:50",
+     "justificativa": "Mantém o voto após a sustentação: nos autos não se identificou erro; tentativa de modificar situação contabilizada.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "2:06:40",
+     "justificativa": "Vota e proclama unanimidade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "acompanha o relator",
+     "ts": "2:06:30",
+     "justificativa": "acompanha o relator (pela proclamação de unanimidade); fala individual sem nome",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator",
+     "ts": "2:06:30",
+     "justificativa": "acompanha o relator (pela proclamação de unanimidade); fala individual sem nome",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha o relator",
+     "ts": "2:06:30",
+     "justificativa": "acompanha o relator (pela proclamação de unanimidade); fala individual sem nome",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "2:07:00",
+   "processo": "48500.026671/2026-33",
+   "interessado": "Light Serviços de Eletricidade S.A.; sustentação oral: Alexandre Nogueira Ferreira (Light)",
+   "assunto": "Abertura de consulta pública (50 dias, a partir de 10/12/2026 até 28/01/2027, reunião presencial no Rio em 22/01/2027) da revisão tarifária periódica da Light a vigorar em 22/03/2027; níveis de perdas não técnicas (PNT) e receitas irrecuperáveis",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)"
+   ],
+   "relator": "Agnes da Costa",
+   "resultado": "aprovado por maioria, vencido o diretor Gentil Nogueira",
+   "resumo_voto": "Instaura CP; inclui plano de combate às perdas da Light e seus estudos; apresenta quatro cenários (STR 54,721% PNT efeito -3,79%; metodologia vigente 52,034%; pleito Light 74,89% efeito +1,77%; ponto médio do diretor Gentil); cenário preferencial preliminar = nota técnica 220 da STR.",
+   "votos": [
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "relatora, aprova",
+     "ts": "2:17:00",
+     "justificativa": "Abre a CP com PNT preliminar de 54,721% da STR por preservar o calendário; reconhece incerteza e duas escolhas estratégicas (assimetria de informação vs. benchmark); incorpora cenários alternativos e o 50/50 do diretor Gentil como informação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "vencido",
+     "ts": "2:40:00",
+     "justificativa": "Voto divergente parcial: adere à abertura, mas propõe ponto de partida preliminar no ponto médio ano a ano entre a metodologia vigente do submódulo 2.6 do PRORET e o plano da Light, para PNT e RI (decreto 12.068/2024 e termo aditivo); a proposta da STR antecipa metodologia ainda não submetida à CP (cita precedente Energisa/Uberlândia).",
+     "confianca": "alta",
+     "tom": "divergente"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha a relatora",
+     "ts": "2:58:30",
+     "justificativa": "«Então eu vou votar com a relatora, que ela tá seguindo a proposta da área técnica» (falante não nomeado; DG menciona que a diretora Ludmila lembrou que a CP precisa de uma trajetória).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha a relatora",
+     "ts": "2:59:00",
+     "justificativa": "Reflexão: PNT é complexo; desconforto com a média aritmética simples do diretor Gentil e com benchmarks entre concessões diferentes; cita experiência no Amazonas; acompanha a relatora com expectativa de boa CP (falante não nomeado; atribuição por contexto).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha a relatora",
+     "ts": "3:02:00",
+     "justificativa": "Preferia a discussão da regra antes; segue a relatora porque é preciso escolher uma trajetória inicial; o cenário do diretor Gentil ainda não estava desenhado; proclama maioria.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "44",
+   "ts": "3:06:01",
+   "processo": "48500.0?1816/2026-18 (número incompleto na legenda)",
+   "interessado": "Rio Alto STL 15 Geração de Energia SPE Ltda.; sustentação oral: Urias Martiniano Garcia Neto",
+   "assunto": "Impugnação e pedido de efeito suspensivo contra decisão da diretoria da CCEE (37ª reunião, 29/09/2026) sobre penalidade por insuficiência de lastro (TN 46551/2026)",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "recursos administrativos",
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "aprovado por unanimidade: não conhece",
+   "resumo_voto": "Não conhece da impugnação por intempestividade e falta de indicação de dispositivos violados (art. 40, §4º, REN 957); efeito suspensivo prejudicado.",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, aprova",
+     "ts": "3:12:30",
+     "justificativa": "Mantém o voto pelo não conhecimento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator",
+     "ts": "3:13:05",
+     "justificativa": "«Eu voto com o relator» (falante não nomeado)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "acompanha o relator",
+     "ts": "3:13:08",
+     "justificativa": "«Eu também voto com o relator» (falante não nomeado)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "voto deixado (lido pela secretária-geral)",
+     "ts": "3:13:10",
+     "justificativa": "A diretora Agnes deixou voto acompanhando o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "3:13:12",
+     "justificativa": "Vota e proclama unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "3:14:02",
+   "processo": "48500.033593/2026-23",
+   "interessado": "Aroeira 4 (Grupo Serena) 41 a 46 Energia S.A. e Cargill Agrícola S.A.; sustentação oral: Rafael Janiques (nome incerto), advogado do Grupo Serena",
+   "assunto": "Recurso contra autos de infração da SFT (perturbação no SIN de 15/08/2023, apagão): NC1 propagação da perturbação/modelos matemáticos e NC2 descumprimento de prazos do ONS",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)",
+    "recursos administrativos",
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)"
+   ],
+   "relator": "Ludimila Lima",
+   "resultado": "aprovado por unanimidade: nega provimento, multas mantidas (R$ 3.271.146,55)",
+   "resumo_voto": "Conhece e nega provimento; procuradoria cita parecer 245/2026 em caso análogo.",
+   "votos": [
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "relatora, aprova",
+     "ts": "3:24:30",
+     "justificativa": "Mantém multas; ressalta que reunião com agente precisa ser pedida pelo agente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "acompanha a relatora",
+     "ts": "3:28:05",
+     "justificativa": "«Eu voto com a relatora» (falante não nomeado; único diretor presente além da relatora e do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "voto deixado (lido pela secretária-geral)",
+     "ts": "3:28:08",
+     "justificativa": "Diretor Willamy deixou voto acompanhando a relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "voto deixado (lido pela secretária-geral)",
+     "ts": "3:28:08",
+     "justificativa": "Diretora Agnes deixou voto acompanhando a relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha a relatora",
+     "ts": "3:28:10",
+     "justificativa": "Colegiado buscou uniformização e consenso via ABEEólica sem êxito; ANEEL apura responsabilidade em ocorrências sistêmicas há 30 anos e não exige «prova diabólica»; disposto a discutir no Judiciário; proclama unanimidade.",
+     "confianca": "alta",
+     "tom": "firme"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "3:29:00",
+   "processo": "48500.035845/2025-78",
+   "interessado": "Equatorial Maranhão Distribuidora de Energia S.A.; sustentação oral: Larissa Piccolo (nome incerto)",
+   "assunto": "Recurso contra auto de infração 25/2026 da SFT por descumprimento de determinações operativas do ONS (SE Porto Franco/Imperatriz, set-out/2025); multa de R$ 4.487.778,88",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)",
+    "recursos administrativos"
+   ],
+   "relator": "Ludimila Lima",
+   "resultado": "pedido de vista do diretor Gentil Nogueira",
+   "resumo_voto": "Relatora votou por conhecer e negar provimento, mantendo a multa; Gentil pediu vista por dúvida jurídica (determinação do ONS vs. dever de continuidade do serviço; quer manifestação da Procuradoria).",
+   "votos": [
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "relatora, aprova",
+     "ts": "3:37:00",
+     "justificativa": "Nega provimento e mantém a multa; processo devidamente instruído apesar da celeridade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "pede vista",
+     "ts": "3:37:55",
+     "justificativa": "Dúvida jurídica: conflito entre determinação do ONS e obrigação contratual da distribuidora de manter a continuidade; combinado de passar penalidades pela Procuradoria.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "não votou (vista)",
+     "ts": "3:38:10",
+     "justificativa": "Registra o pedido de vista.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "não votou (vista)",
+     "ts": "3:38:10",
+     "justificativa": "Ausente da sala na parte final (deixou votos em outros itens).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "não votou (vista)",
+     "ts": "3:38:10",
+     "justificativa": "Ausente da sala na parte final (deixou votos em outros itens).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "3:39:01",
+   "processo": "48500.034471/2026-54; 48500.034472/2026-07",
+   "interessado": "ARM Teixeira de Freitas SPE Ltda. e RM Cariacica SPE Ltda.; CPL; CCEE",
+   "assunto": "Cautelares para recebimento provisório de garantias de proposta nos Leilões 5 e 6/2026 (LRCAP 2026, armazenamento)",
+   "tema": [
+    "leilões (geração, transmissão, reserva de capacidade)"
+   ],
+   "relator": "Gentil Nogueira",
+   "resultado": "aprovado por unanimidade: processos extintos por perda de objeto",
+   "resumo_voto": "Leilões realizados em 2 e 4/12/2026.",
+   "votos": [
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "relator, aprova",
+     "ts": "3:40:30",
+     "justificativa": "Perda superveniente do objeto.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "acompanha o relator",
+     "ts": "3:41:20",
+     "justificativa": "«Voto com o relator» (falante não nomeado)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "voto deixado (lido pela secretária-geral)",
+     "ts": "3:41:25",
+     "justificativa": "Deixou voto acompanhando o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "voto deixado (lido pela secretária-geral)",
+     "ts": "3:41:25",
+     "justificativa": "Deixou voto acompanhando o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "3:41:30",
+     "justificativa": "Vota e proclama unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "3:42:02",
+   "processo": "48500.034731/2026-91",
+   "interessado": "Copel Geração e Transmissão S.A.; ONS; UHE Governador Ney Braga (Segredo), comparada à UHE Foz do Areia",
+   "assunto": "Cautelar sobre garantia prévia (GPC) do 2º termo aditivo ao CUST 13/2025 para ampliação da UHE Segredo",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "recursos administrativos"
+   ],
+   "relator": "Ludimila Lima",
+   "resultado": "aprovado por unanimidade: provimento parcial",
+   "resumo_voto": "Suspende prazo de aporte da GPC (15 dias após decisão de mérito), suspende prazos e sanções e preserva parecer de acesso/MUST; Copel mantém obrigações da garantia do LRCAP 2026.",
+   "votos": [
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "relatora, aprova",
+     "ts": "3:43:00",
+     "justificativa": "Provimento parcial da cautelar.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "acompanha a relatora",
+     "ts": "3:44:05",
+     "justificativa": "«Eu acompanho a relatora» (falante não nomeado)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "voto deixado (lido pela secretária-geral)",
+     "ts": "3:44:08",
+     "justificativa": "Deixou voto acompanhando.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "voto deixado (lido pela secretária-geral)",
+     "ts": "3:44:08",
+     "justificativa": "Deixou voto acompanhando (legenda: «diretor Ilhéu»).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha a relatora",
+     "ts": "3:44:12",
+     "justificativa": "Vota e proclama unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "ts": "3:45:01",
+   "processo": "48500.030979/2025-01",
+   "interessado": "Energisa Rondônia Distribuidora de Energia S.A.; sustentação oral: representante do Conselho de Consumidores de Rondônia (nome não dito)",
+   "assunto": "Reajuste tarifário anual 2026 da Energisa Rondônia a partir de 13/12/2026: efeito médio 14,40% (AT 16,23% no voto / 6,23% na proclamação; BT 16,84%)",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)"
+   ],
+   "relator": "Ludimila Lima",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Homologa o IRT; DG fará ofício separado dando 30 dias ao Conselho de Consumidores para apresentar evidências das falhas relatadas (fora do dispositivo, para manter unanimidade).",
+   "votos": [
+    {
+     "diretor": "Ludimila Lima",
+     "voto": "relatora, aprova",
+     "ts": "3:51:50",
+     "justificativa": "Homologa reajuste; concorda com a sugestão do DG.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Gentil Nogueira",
+     "voto": "acompanha a relatora",
+     "ts": "3:55:01",
+     "justificativa": "Inicialmente acompanhou com a inclusão do DG; ajustado para o voto original («Tá, então eu voto com a relatora»; falante não nomeado).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Agnes da Costa",
+     "voto": "voto deixado (lido pela secretária-geral)",
+     "ts": "3:55:05",
+     "justificativa": "Deixou voto acompanhando o voto original.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Willamy Frota",
+     "voto": "voto deixado (lido pela secretária-geral)",
+     "ts": "3:55:05",
+     "justificativa": "Deixou voto acompanhando o voto original.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha a relatora",
+     "ts": "3:55:10",
+     "justificativa": "Relatos do conselho são ilustrativos e precisam de evidências; fará ofício com prazo de 30 dias; proclama unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "16",
+   "ts": "2:07:00",
+   "motivo": "retirado de pauta (anunciado pela secretária)"
+  },
+  {
+   "id": "demais itens após o 19",
+   "ts": "3:39:01",
+   "motivo": "retirados de pauta pelos relatores em comum acordo (sem lista na legenda)"
+  }
+ ],
+ "limites_da_analise": [
+  "O arquivo data/aneel/analise/1L1U80aPQUw.md contém por engano a transcrição da 625ª ROD da ANTAQ (Mm1MYXqudwk); esta análise foi feita direto da legenda em data/aneel/transcricoes/1L1U80aPQUw.json. Recomenda-se regerar o .md.",
+  "Legenda sem identificação de falantes: votos «acompanho» sem nome foram atribuídos pela proclamação de unanimidade e pelos diretores remanescentes (confiança baixa/media). No item 9, atribuição de Ludimila e Willamy por contexto (referência do DG a Ludmila e menção à experiência no Amazonas).",
+  "Diretor Willamy aparece como «Wilame/Willame/Ilhéu»; Ludimila como «Ludmila/Ludhmila»; Agnes como «Agris/Agnis».",
+  "Nomes de advogados/representantes (Rafael Janiques, Larissa Piccolo, Ourias/Urias Martiniano Garcia Neto) e o número do processo do item 44 são incertos.",
+  "Item 19: percentual de alta tensão diverge entre voto (16,23%) e proclamação (6,23%).",
+  "Item 13: não ficou claro se Agnes e Willamy estavam presentes no momento da vista; registrados como «não votou (vista)»."
+ ]
+}

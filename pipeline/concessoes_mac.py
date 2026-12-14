@@ -6,9 +6,10 @@ import json, os, re, sys, time, datetime, urllib.request, urllib.parse
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); D = f"{R}/data/concessoes/mac"
 URLS = {
  "antt_rodovias": "https://www.gov.br/antt/pt-br/assuntos/rodovias/concessionarias",
- "antt_ferrovias": "https://www.gov.br/antt/pt-br/assuntos/ferrovias/concessionarias",
- "antaq_arrendamentos": "https://www.gov.br/antaq/pt-br/assuntos/outorgas/arrendamentos",
- "antaq_tup": "https://www.gov.br/antaq/pt-br/assuntos/outorgas/autorizacoes",
+ "antt_ferrovias": "https://www.gov.br/antt/pt-br/assuntos/ferrovias/concessoes-ferroviarias",
+ "antaq_arrendamentos": "https://www.gov.br/antaq/pt-br/assuntos/instalacoes-portuarias/portos/arrendamentos-portuarios",
+ "antaq_tup": "https://www.gov.br/antaq/pt-br/assuntos/instalacoes-portuarias/instalacoes-privadas/instrumentos-de-autorizacao-registro",  # redireciona ao sistema aquarela.antaq.gov.br
+ # obs.: o site da ANTAQ é renderizado em JS; o conteúdo vem em https://www.gov.br/antaq/++api++/pt-br/<caminho> (JSON)
 }
 PNCP = "https://pncp.gov.br/api/consulta/v1/contratos?" 
 def get(u):
