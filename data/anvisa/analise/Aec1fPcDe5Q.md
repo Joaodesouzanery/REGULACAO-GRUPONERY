@@ -1,0 +1,4 @@
+# Diretor-presidente da Anvisa, Leandro Safatle, durante a 4ª Reunião da Diretoria Colegiada de 2026 (2026-03-24) — Aec1fPcDe5Q
+
+[0:00:00] Atualmente, dos 1579 servidores ativos da agência, 59% são mulheres. Elas também ocupam 55% dos cargos comissionados. Trata-se de dado que evidencia de forma clara a presença feminina ampla e relevante em nossa atuação institucional, inclusive em espaços de liderança e de tomada de decisão. É fundamental que mulheres sejam ouvidas, respeitadas e reconhecidas por suas competências de forma plena. Encerro essa fala, portanto, não apenas prestando uma homenagem, mas reafirmando um compromisso. Compromisso com reconhecimento do valor do trabalho das mulheres, com a promoção da igualdade de gênero e com a construção de uma cultura organizacional baseada no respeito, na escuta qualificada e na valorização da diversidade. a todas as mulheres da Anvisa e do Sistema Nacional de Sanitária, o meu muito obrigado.
+

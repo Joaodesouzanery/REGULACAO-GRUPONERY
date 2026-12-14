@@ -1,0 +1,30 @@
+{
+  "meta": {"video_id": "CAqv0oRskz4", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:21:54)", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "6ª Reunião Pública Extraordinária de 2026", "data": "2026-12-12", "formato": "presencial com participação remota",
+    "presidente_da_sessao": "Sandoval Feitosa (Diretor-Geral)",
+    "diretores_presentes": ["Sandoval Feitosa", "Ludimila Lima", "Gentil Nogueira", "Agnes da Costa", "Willamy Frota"],
+    "ausentes": [],
+    "observacoes": ["Pauta de item único: modernização das tarifas de distribuição, ciclo 1 (Tarifa Hora Certa).", "Ludimila Lima, diretora substituta, relatou; o processo tinha sido retirado de pauta em 1º/12 para ouvir mais o setor e o Congresso (audiência na CME).", "Agnes da Costa participou remotamente, em deslocamento; Gentil Nogueira saiu antes da votação e deixou voto consignado acompanhando a relatora.", "Houve várias sustentações orais (Abradee, Abraceel, Conacen, conselho de consumidores da Piratininga, ABEEólica e outras).", "No encerramento o Diretor-Geral fez balanço de 2026 (30 anos da ANEEL)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:27:51",
+      "processo": "48500.040620/2025-8 (número incerto na legenda)",
+      "interessado": "distribuidoras e consumidores de baixa tensão; sustentação oral de Onofre Neto (Abradee), Alessandro Cantarino (Abraceel), Arlene Nogueira (Conacen), Edson Severo (Conselho de Consumidores da Piratininga), Élbia Gannoum (ABEEólica) e outros",
+      "assunto": "Resultado da Consulta Pública 46/2025: modernização das tarifas de distribuição, ciclo 1 (tarifas horárias / Tarifa Hora Certa), com alteração da REN e dos submódulos do PRORET",
+      "tema": ["tarifas e revisão tarifária", "tarifa horária / Tarifa Hora Certa", "geração distribuída (MMGD)", "regulação normativa"],
+      "relator": "Ludimila Lima", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Enquadramento automático na modalidade horária de baixa tensão, com possibilidade de saída, para B1, B2 e B3 com consumo a partir de 500 kWh/mês, de forma escalonada até abril de 2031 (excluídos baixa renda, iluminação pública e pré-pagamento); GD1 pode optar pela tarifa plana temporária até 31/12/2045; nome Tarifa Hora Certa para comunicação (Tarifa Branca mantida para fins regulatórios); distribuidoras propõem adequação da estrutura tarifária em 120 dias (ciclo 2); plano de conscientização com diretrizes e prazo de 90 dias para projeto-piloto cooperado com recursos do PEE; monitoramento contínuo com indicadores.",
+      "votos": [
+        {"diretor": "Ludimila Lima", "voto": "relator, aprova", "ts": "2:18:05", "justificativa": "transição gradual e equilibrada após ouvir setor e Congresso; ampliar capilaridade da comunicação envolvendo todas as distribuidoras e parcerias com instituições de confiança", "confianca": "alta"},
+        {"diretor": "Agnes da Costa", "voto": "acompanha o relator", "ts": "2:41:56", "justificativa": "resultado equilibrado e gradualismo desejável; destaca o monitoramento contínuo proposto pela área técnica", "confianca": "media"},
+        {"diretor": "Gentil Nogueira", "voto": "voto deixado (lido pela secretaria): acompanha o relator", "ts": "2:54:13", "confianca": "alta"},
+        {"diretor": "Willamy Frota", "voto": "acompanha o relator", "ts": "3:03:51", "justificativa": "elogia a condução do voto e a área técnica; voto histórico", "confianca": "media"},
+        {"diretor": "Sandoval Feitosa", "voto": "acompanha o relator e proclama", "ts": "3:05:12", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": ["Número do processo lido da legenda (4850040620258) pode estar errado.", "Falante de 2:54:38 e 3:03:51 inferido como Willamy Frota (diz estar há um ano e dois meses); confiança media.", "Agnes da Costa diz que votou com a relatora durante sua fala (confirmado em 3:05:12); a fala estava atribuída a vários falantes.", "Lista de sustentações orais incompleta; nomes vêm da legenda automática."]
+}

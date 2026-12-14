@@ -635,7 +635,7 @@ def executar(a, run, estado, hoje, dias_log):
             reg["edicoes"][ed] = e
         do2 = reg["edicoes"].get("DO2"); com_zip = [e["status"] for e in reg["edicoes"].values() if e["status"] in STATUS_ZIP]
         reg["tem_zip"] = bool(com_zip)
-        reg["status_dia"] = tp if (tp != "util" and not com_zip) else (do2["status"] if do2 else com_zip[0])
+        reg["status_dia"] = tp if (tp != "util" and not com_zip) else (do2["status"] if do2 else (com_zip[0] if com_zip else next(iter(e["status"] for e in reg["edicoes"].values()), "sem_edicao")))
         dias_log.append(reg); print("  " + linha_dia(reg), flush=True)
         if any(e["status"] == "sessao_expirada" for e in reg["edicoes"].values()):
             print("  >>> sessão expirada/login recusado: pare e confira a conta INLABS; os dias seguintes provavelmente falharão do mesmo jeito.", flush=True)

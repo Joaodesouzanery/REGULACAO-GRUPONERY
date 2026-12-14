@@ -10,7 +10,9 @@ cfg = {"sigla": sig, "nome": nome, "canal": canal, "playlists": [], "atas_url": 
        "temas": [], "_preencher": "diretores/alias/rx_nomes via pesquisador-mandatos; temas do setor (ver exemplos em data/antaq e data/anm)"}
 pa = open("data/antaq/prompt_analise.txt").read().replace("ANTAQ — Agência Nacional de Transportes Aquaviários —", f"{sig.upper()} — {nome} —").replace("data/antaq", D)
 pa = re.sub(r"com o nome canônico do diretor \(.*?\) e ts", "com o nome canônico do diretor (lista em " + D + "/config_agencia.json, campo diretores; nomes fora da lista → como ditos, registrar em limites_da_analise) e ts", pa, flags=re.S)
-pe = open("data/antaq/prompt_evento.txt").read().replace("ANTAQ", sig.upper()).replace("data/antaq", D)
+import re as _re
+pe = open("data/antaq/prompt_evento.txt").read().replace("(Agência Nacional de Transportes Aquaviários)", f"({nome})").replace("ANTAQ", sig.upper()).replace("data/antaq", D)
+pe = _re.sub(r"Em 2025 a diretoria muda.*?\(2025\)\.", "Identifique os diretores pelo que a fala e a abertura dizem, sem presumir nomes; confira o período em data/mandatos.json.", pe, flags=_re.S)  # 14/12: não herdar a diretoria da ANTAQ
 acoes = [f"mkdir {D} e {D}/{{transcricoes,analise,analise_eventos,qualidade}}", f"{D}/config_agencia.json", f"{D}/prompt_analise.txt", f"{D}/prompt_evento.txt", f"{D}/mandatos.json, bios.json, vacancias.json, superintendentes.json (vazios)", f"bash pipeline/ag.sh {sig} true (raiz virtual)"]
 if SIM:
     print("SIMULAÇÃO — criaria:\n- " + "\n- ".join(acoes)); sys.exit()
