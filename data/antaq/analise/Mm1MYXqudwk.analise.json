@@ -1,0 +1,1960 @@
+{
+ "meta": {
+  "video_id": "Mm1MYXqudwk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão abre ~0:22); ts de quem só acompanha = anúncio do resultado (aproximado)",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "625",
+  "data": "2026-12-10",
+  "formato": "presencial (com sustentações orais remotas e uma presencial)",
+  "presidente_da_sessao": "Frederico Dias (Diretor-Geral)",
+  "diretores_presentes": [
+   "Frederico Dias",
+   "Lima Filho",
+   "Alber Vasconcelos",
+   "Caio Farias",
+   "Alexandre Florambel (diretor substituto)"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "625ª Reunião Ordinária, última de 2026 e última de Alber Vasconcelos (fim de mandato); longas homenagens no início (0:22–1:02) e pausa para foto (2:49–3:27) e de 6:32 a 6:56; encerrada ~7:56.",
+   "Atas 623 e 624 homologadas; DG apresentou balanço de 2026 (5 leilões, ≈ 750 acórdãos, ataques cibernéticos).",
+   "Alber informou ter relatado 673 processos e pedido 155 vistas (número dito de forma confusa) em 93 reuniões.",
+   "Única votação por maioria: item 28 (ATU12, 3 x 2; DG Frederico Dias e Alexandre Florambel vencidos).",
+   "Vistas: item 6 renovada; item 8 (Marimex DP16) renovada por Caio Farias, com voto parcialmente divergente de Alber registrado; item 23 (Marimex x Santos Brasil, reefer) vista de Lima Filho, voto do relator Alber registrado.",
+   "Florambel deixará o exercício como substituto antes da próxima reunião presencial (6 meses)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "1:02:45",
+   "processo": "50300.015547/2026-14 (legenda)",
+   "interessado": "Empresa de Navegação Erlon Rocha Transporte Ltda. (sustentação oral: Dra. Mariana Laredo Bezerra)",
+   "assunto": "Recurso de reconsideração contra a Deliberação PAS 16/2026-SFC: multa (≈ R$ 213.983,75) e interdição cautelar da balsa Celso Sabino por explorar instalação de apoio sem registro, na IP4 de Santarém (PA)",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração)",
+    "recursos administrativos",
+    "IP4 / instalação de apoio",
+    "navegação interior (Amazônia)"
+   ],
+   "relator": "Lima Filho",
+   "resultado": "aprovado: recurso provido, penalidade afastada",
+   "unanime": true,
+   "resumo_voto": "Conhece e dá provimento: com base na SOG, a balsa estava na estrutura da IP4 registrada pelo Acórdão 299/2021; dúvida razoável sobre a autoria delitiva (in dubio pro reo); afasta a Deliberação PAS 16/2026 e determina à SFC fiscalização para incorporar a balsa ao registro ou desconectá-la.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "1:18:00",
+     "justificativa": "parabeniza o relator pelo ajuste desde a última decisão, «mais técnica e justa» (fala sem identificação explícita, atribuída ao DG que conduz)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "relator, aprova",
+     "ts": "1:14:28",
+     "justificativa": "dúvida razoável sobre autoria; balsa presente na IP4 quando do registro de 2021; DNIT só notificou em 2023",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "1:18:00",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "1:18:00",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "1:18:00",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "1:20:19",
+   "processo": "50300.018157/2026-22 (legenda)",
+   "interessado": "Enseada Indústria Naval S.A. (sustentações: Codeba, Tecon Salvador contra; Enseada a favor)",
+   "assunto": "Inclusão do perfil de carga conteinerizada (≈ 28.800 TEU/ano) no TUP Enseada em Maragogipe (BA), 5º termo aditivo ao contrato de adesão 18/2014, sem ampliação de área",
+   "tema": [
+    "autorização de TUP / terminal de uso privado",
+    "perfil de carga",
+    "concorrência TUP x porto organizado",
+    "porto de Salvador"
+   ],
+   "relator": "Lima Filho",
+   "resultado": "aprovado: reconhecida a possibilidade do 5º termo aditivo com condicionantes",
+   "unanime": true,
+   "resumo_voto": "Convalida o anúncio público (art. 55 Lei 9.784), nega perícia e os pedidos de Codeba, Tecon Salvador e Bahia Terminais; reconhece o aditivo observada a configuração operacional do memorial descritivo; operação só após vistoria e TLO específico; SOG verifica alfandegamento, licenças; alterações materiais exigem análise prévia da ANTAQ.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "1:57:34",
+     "justificativa": "concorrência é o que controla preço; caso difere de Suape; relator foi «sábio» ao limitar a autorização aos termos do pedido",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "relator, aprova",
+     "ts": "1:47:30",
+     "justificativa": "capacidade ociosa no porto organizado não impede novo perfil; declaração de adequação e parecer técnico favoráveis; limitação ao memorial descritivo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "1:55:33",
+     "justificativa": "preocupação da Codeba é legítima, mas a Lei 12.815 busca eficiência e a Bahia tem um só terminal de contêiner; aditivo deve constar expressamente o memorial (guia concorrencial)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "1:59:08",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "1:59:08",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:59:47",
+   "processo": "50300.020926/2026-52 (legenda)",
+   "interessado": "Hornbeck Offshore Navegação e Companhia Brasileira de Offshore (CBO)",
+   "assunto": "Referendo do Acórdão 741/2026: prorrogação de certificado de autorização de afretamento de embarcação",
+   "tema": [
+    "navegação e afretamento (apoio marítimo)",
+    "referendo"
+   ],
+   "relator": "Lima Filho",
+   "resultado": "aprovado (referendo)",
+   "unanime": true,
+   "resumo_voto": "Referenda nos exatos termos o Acórdão 741/2026 (DOU 08/12/2026).",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "2:01:13",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "relator, aprova",
+     "ts": "2:00:30",
+     "justificativa": "decisão ad referendum já com anuência de todos; sem fatos novos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "2:01:13",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "2:01:13",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "2:01:13",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "2:01:30",
+   "processo": "50001.211881/2026-06 (legenda)",
+   "interessado": "Maurício Moura Guimarães",
+   "assunto": "Referendo do Acórdão 740/2026 (provimento a recurso de 2ª instância em pedido de acesso à informação)",
+   "tema": [
+    "institucional / LAI",
+    "referendo"
+   ],
+   "relator": "Alexandre Florambel",
+   "resultado": "aprovado (referendo)",
+   "unanime": true,
+   "resumo_voto": "Referenda o acórdão nos exatos termos.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "2:02:18",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "2:02:18",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "2:02:18",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "2:02:18",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "relator, aprova",
+     "ts": "2:01:30",
+     "justificativa": "referendo",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "2:02:18",
+   "processo": "50300.000751/2016-95 (legenda)",
+   "interessado": "ANTAQ; MPor",
+   "assunto": "Minutas de edital e contrato do arrendamento VDC29 (granéis sólidos vegetais) no porto organizado de Vila do Conde (PA) – retorno de vista",
+   "tema": [
+    "arrendamento em porto organizado",
+    "licitação"
+   ],
+   "relator": "Lima Filho",
+   "resultado": "aprovado: sobrestamento até restituição pelo MPor",
+   "unanime": true,
+   "resumo_voto": "Relator apresenta voto complementar propondo sobrestar o processo, enviado ao MPor/SNP para revisão de números (dúvidas do revisor Alber); Alber, com vista, acompanha e a vista cai.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "2:06:45",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "relator, aprova",
+     "ts": "2:04:05",
+     "justificativa": "processo remetido ao MPor por solicitação do poder concedente para dirimir dúvidas do revisor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "voto-vista: acompanha o relator (sobrestamento)",
+     "ts": "2:05:55",
+     "justificativa": "participou de reunião no ministério; MPor e Infra vão rever números; considerações já estão nos autos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "2:06:45",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "2:06:45",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "2:06:45",
+   "processo": "50300.016992/2026 (legenda: 53001699/2026; incompleto)",
+   "interessado": "não identificado",
+   "assunto": "Processo com pedido de vista renovado (sem leitura de conteúdo)",
+   "tema": [
+    "não identificado"
+   ],
+   "relator": "não identificado",
+   "resultado": "vista renovada",
+   "unanime": true,
+   "resumo_voto": "Apenas anunciado como objeto de renovação do pedido de vista.",
+   "votos": []
+  },
+  {
+   "id": "7",
+   "ts": "2:06:45",
+   "processo": "50300.006917/2026-59 (legenda)",
+   "interessado": "ATS / AT Distribuidora de Petróleo S.A. (nome incerto)",
+   "assunto": "Inclusão de perfis de carga (contêineres e carga geral) em terminal autorizado em Belém (PA), contrato de adesão 10/2023 – retorno de vista",
+   "tema": [
+    "autorização de TUP / terminal de uso privado",
+    "perfil de carga"
+   ],
+   "relator": "Lima Filho",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Reconhece aditivo observada a configuração operacional do memorial descritivo; SOG ajusta minuta; autos sob acesso restrito.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "2:10:41",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "relator, aprova",
+     "ts": "2:06:45",
+     "justificativa": "voto com ajustes (limitação ao memorial descritivo), como no item 2",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "2:10:41",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "voto-vista: acompanha o relator (voto complementar)",
+     "ts": "2:07:56",
+     "justificativa": "vista motivada pelo debate aberto por Alber sobre configuração operacional; relator fez os ajustes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "2:10:41",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "2:10:53",
+   "processo": "50300.019064/2022-91",
+   "interessado": "Marimex Despachos, Transportes e Serviços Ltda.",
+   "assunto": "Reequilíbrio do contrato DP 16/2000 (prorrogação e substituição de Outeirinhos pelo Valongo, Santos), VPL +R$ 146 mi – retorno de vista",
+   "tema": [
+    "arrendamento em porto organizado",
+    "reequilíbrio econômico-financeiro",
+    "porto de Santos"
+   ],
+   "relator": "Alexandre Florambel",
+   "resultado": "vista renovada (Caio Farias); voto de Alber registrado",
+   "unanime": false,
+   "resumo_voto": "Relator Florambel já votara (VPL 146 mi, horizonte 2020–2040, investimentos 384 mi). Caio Farias renova a vista. Alber registra divergência parcial: 20 anos devem contar do início da operação do Valongo em 2030 (termo máximo 2050), EVTEA segregado e VPL nulo.",
+   "votos": [
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "relator, aprova (voto proferido na RD 623)",
+     "ts": "2:10:53",
+     "justificativa": "prazo de 2020 a 2040, VPL positivo de 146 mi",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "pede vista (renovação)",
+     "ts": "2:13:26",
+     "justificativa": "permanece com dúvidas sobre o marco da contagem do prazo levantado por Alber",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "diverge parcialmente (voto registrado)",
+     "ts": "3:27:56",
+     "justificativa": "contar os 20 anos de amortização a partir de 2030 (início do Valongo); VPL consolidado mistura Outeirinhos; recalcular EVTEA segregado a VPL nulo; recomendar ao poder concedente alterar a cláusula 2ª do 7º aditivo",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "2:15:07",
+   "processo": "50300.004320/2026-70 (legenda, incerto)",
+   "interessado": "ANTAQ; Universidade Federal do Rio Grande (FURG)",
+   "assunto": "TED para o projeto P13 – índice de prestação de serviço adequado em terminais de contêineres (agenda plurianual de estudos)",
+   "tema": [
+    "institucional",
+    "estudos / serviço adequado"
+   ],
+   "relator": "Frederico Dias",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Aprova a celebração do TED.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "relator, aprova",
+     "ts": "2:15:07",
+     "justificativa": "índice dará objetividade ao acompanhamento dos terminais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "2:16:20",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "2:16:20",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "2:16:20",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "2:16:20",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10-11-14-42",
+   "ts": "2:16:24",
+   "processo": "quatro processos em bloco (números ilegíveis na legenda)",
+   "interessado": "ANTAQ",
+   "assunto": "Revisão da agenda regulatória, agenda de avaliação de resultado regulatório, agenda plurianual de estudos, manual de participação social (ANTAQ Escuta) e plano anual de governança regulatória 2027",
+   "tema": [
+    "regulação normativa (agenda regulatória, AIR)",
+    "institucional"
+   ],
+   "relator": "Frederico Dias",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Aprova os instrumentos; tema 3.6 vai a 2027; agenda com 21 temas (capacidade de 20); inclusão dos estudos P29, P30, P31; ANTAQ Escuta anual.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "relator, aprova",
+     "ts": "2:16:24",
+     "justificativa": "sinergia entre instrumentos de planejamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "2:23:45",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "2:23:45",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "2:23:45",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "2:23:45",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "2:23:50",
+   "processo": "50300.020454/2026-38 (legenda)",
+   "interessado": "Adonai Terminal de Líquidos S.A.; EBT (Empresa Brasileira de Terminais e Armazéns Gerais)",
+   "assunto": "Solução consensual: renúncia da EBT na ação declaratória contra cláusula de barreira (item 22.14) do leilão 2/2019, terminal STS13A, Santos",
+   "tema": [
+    "mediação / solução consensual",
+    "institucional / contencioso",
+    "arrendamento em porto organizado"
+   ],
+   "relator": "Frederico Dias",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Autoriza o acordo para extinguir a ação com renúncia da EBT; preserva edital, adjudicação e contrato 3/2020.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "relator, aprova",
+     "ts": "2:23:50",
+     "justificativa": "reduz riscos regulatórios e processuais; parabeniza PFA e Alber pelas tratativas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "2:29:30",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "2:27:46",
+     "justificativa": "caso clássico de segurança jurídica; evita judicialização (atribuição pela fala; legenda marca Lima Filho)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "2:29:30",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "2:29:30",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "2:29:38",
+   "processo": "50300.015602/2026-39 (legenda)",
+   "interessado": "ANTAQ",
+   "assunto": "Plano de integridade da ANTAQ 2027–2028",
+   "tema": [
+    "institucional / integridade"
+   ],
+   "relator": "Frederico Dias",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Aprova o plano e a publicação em transparência ativa e na CGU.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "relator, aprova",
+     "ts": "2:29:38",
+     "justificativa": "reforça gestão, governança e integridade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "2:31:20",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "2:31:20",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "2:31:20",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "2:31:20",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "2:31:29",
+   "processo": "50300.016700/2026-57 (legenda)",
+   "interessado": "Centronave; ABAC; Codeba",
+   "assunto": "Denúncia com cautelar contra norma da Codeba que exigia certificado privado de água de lastro (RGBWM) para atracação",
+   "tema": [
+    "tarifas portuárias / cobranças indevidas",
+    "autoridade portuária",
+    "usurpação de competência da autoridade marítima"
+   ],
+   "relator": "Lima Filho",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Reconhece ilegalidade da norma (usurpação da competência da autoridade marítima), mantém a cautelar e declara perda superveniente do objeto pela revogação; sem penalidade à Codeba; adverte contra reedição.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "2:40:41",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "relator, aprova",
+     "ts": "2:31:29",
+     "justificativa": "autoridade portuária não pode criar certificação paralela; precedente de Santos; custo de 1 a 2 mil por navio",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "2:40:41",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "2:40:41",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "2:40:41",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "2:40:41",
+   "processo": "50300.040202/2026-19 (legenda, incerto)",
+   "interessado": "APM Terminals Suape; Complexo Industrial Portuário de Suape",
+   "assunto": "Cautelar sobre suposta transferência de serviços e cargas de terminal arrendado",
+   "tema": [
+    "arrendamento em porto organizado",
+    "concorrência"
+   ],
+   "relator": "Lima Filho",
+   "resultado": "retirado de pauta pelo relator",
+   "unanime": false,
+   "resumo_voto": "Relator retirou para aprimorar pontos; Alber pediu para consignar voto, mas a retirada impede o registro.",
+   "votos": [
+    {
+     "diretor": "Lima Filho",
+     "voto": "relator, retira de pauta",
+     "ts": "2:41:30",
+     "justificativa": "processo complexo; quer aprimorar pequenos pontos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "não votou (pediu para registrar voto, negado)",
+     "ts": "2:42:20",
+     "justificativa": "última reunião; quis consignar voto, mas regra da retirada impede",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "ts": "2:43:53",
+   "processo": "50300.021527/2026-17 (legenda)",
+   "interessado": "Nordeste Logística S.A.",
+   "assunto": "Redução da garantia de execução do contrato de arrendamento 05/2019 (cumprimento da subcláusula 16.1)",
+   "tema": [
+    "arrendamento em porto organizado",
+    "garantia contratual"
+   ],
+   "relator": "Lima Filho",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Reconhece o cumprimento das três condições e o patamar reduzido da garantia (≈ R$ 2,8 mi, ref. abr/2017).",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "2:48:53",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "relator, aprova",
+     "ts": "2:44:14",
+     "justificativa": "redução decorre do próprio contrato; acompanha SOG",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "2:48:53",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "2:48:53",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "2:48:53",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "ts": "3:48:50",
+   "processo": "50300.021641/2026-39 (legenda)",
+   "interessado": "Transporte Marítimo Figueiredo Ltda.",
+   "assunto": "Revisão da cassação (Acórdão 728/2024) do termo de autorização de EBN – travessia no rio Uruguai (Itaqui–Alvear)",
+   "tema": [
+    "navegação interior / travessias",
+    "recursos administrativos",
+    "outorga de EBN"
+   ],
+   "relator": "Lima Filho",
+   "resultado": "aprovado: revisão deferida, cassação revogada",
+   "unanime": true,
+   "resumo_voto": "Recebe como revisão administrativa; revoga a cassação considerando COVID, enchentes de 2023 no RS e hipossuficiência; empresa deve apresentar documentação e passar por inspeção.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "3:55:28",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "relator, aprova",
+     "ts": "3:49:17",
+     "justificativa": "precedentes da pandemia; hipossuficiência; ausência de defesa não decorreu de desídia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "3:55:28",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "3:55:28",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "3:55:28",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "ts": "3:55:28",
+   "processo": "50300.022075/2026-24 (legenda)",
+   "interessado": "CLIP – Centro Logístico Industrial e Portuário Ltda. (estaleiro, Caju, Rio de Janeiro)",
+   "assunto": "Nova autorização especial/emergencial para continuar o descomissionamento da plataforma P-35 da Petrobras",
+   "tema": [
+    "autorização especial e emergencial",
+    "descomissionamento",
+    "indústria naval"
+   ],
+   "relator": "Lima Filho",
+   "resultado": "aprovado: autorização por até 180 dias",
+   "unanime": true,
+   "resumo_voto": "Autoriza por até 180 dias (art. 49 Lei 10.233); TUP definitivo em estágio avançado.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "4:01:48",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "relator, aprova",
+     "ts": "3:55:57",
+     "justificativa": "só 31% do escopo executado; riscos ambientais e à navegação; fomento ao descomissionamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "4:01:48",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "4:01:48",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "4:01:48",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "ts": "4:01:48",
+   "processo": "50300.023850/2024-45 (legenda)",
+   "interessado": "Santos Brasil Participações S.A.",
+   "assunto": "Atualização do projeto executivo do Tecon Santos (7º termo aditivo, contrato PRES 069/97): RTGs elétricos, shore power",
+   "tema": [
+    "arrendamento em porto organizado",
+    "investimentos / projeto executivo",
+    "porto de Santos",
+    "sustentabilidade (shore power)"
+   ],
+   "relator": "Lima Filho",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Aprova modernização (mín. 40 RTGs, ARTG, shore power condicionado a projeto em 180 dias); avaliação complementar da obrigação global de investimento.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "4:16:28",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "relator, aprova",
+     "ts": "4:02:14",
+     "justificativa": "viabilidade operacional confirmada pela SOG; preserva prazo, MMC e matriz de risco",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator (na essência)",
+     "ts": "4:14:40",
+     "justificativa": "excesso de análise de equipamentos; EVTEA 2.0 deve dar liberdade ao arrendatário para trocar equipamentos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "4:16:28",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "4:16:28",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "ts": "4:17:41",
+   "processo": "50300.018039/2026 (legenda)",
+   "interessado": "Companhia Docas do Ceará (porto de Fortaleza)",
+   "assunto": "Reajuste tarifário IPCA 7,96% e nova modalidade de cobrança de fundeio",
+   "tema": [
+    "tarifas portuárias",
+    "autoridade portuária",
+    "porto de Fortaleza"
+   ],
+   "relator": "Alber Vasconcelos",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Homologa reajuste (IRT médio 8,08%, EMT 7,47%) e tarifa de fundeio (R$ 1.600/2.400 por 24 h, 24 h isentas).",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "4:22:43",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "4:22:43",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "relator, aprova",
+     "ts": "4:17:41",
+     "justificativa": "conforme Resolução 61; impacto de 0,12% da receita",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "4:22:43",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "4:22:43",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "ts": "4:23:55",
+   "processo": "50300.020891/2024 (legenda)",
+   "interessado": "Autoridade Portuária de Santos (APS); Sopesp; Centronave",
+   "assunto": "Revisão tarifária extraordinária do porto de Santos (conta compensatória, plano de investimentos 2026–2028)",
+   "tema": [
+    "tarifas portuárias",
+    "revisão tarifária",
+    "porto de Santos"
+   ],
+   "relator": "Alber Vasconcelos",
+   "resultado": "aprovado: cenário com IPCA (IRT −32,50%, EMT −15,96%)",
+   "unanime": true,
+   "resumo_voto": "Diverge da área técnica só na escolha do cenário: incorpora o IPCA para preservar margem da APS para investir R$ 545 mi; conta compensatória ≈ R$ 1,097 bi compensada 2026–2032; desconto de 34,6% da tabela 3 cessa; nega acesso da Centronave a documentos preparatórios.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "4:34:20",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "4:34:20",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "relator, aprova",
+     "ts": "4:23:55",
+     "justificativa": "prudência: APS executou só 7,2% do plano anterior; modicidade atendida com redução de 34,68%",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "4:34:20",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "4:34:20",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "ts": "4:34:27",
+   "processo": "50300.021252/2026 (legenda)",
+   "interessado": "Marimex x Santos Brasil",
+   "assunto": "Cautelar contra cobrança de monitoramento e plugagem de reefers (THC4) e protesto de títulos",
+   "tema": [
+    "serviços nos terminais (SSE / reefer)",
+    "tarifas portuárias (THC)",
+    "concorrência"
+   ],
+   "relator": "Alber Vasconcelos",
+   "resultado": "pedido de vista (Lima Filho); voto do relator registrado",
+   "unanime": false,
+   "resumo_voto": "Relator registra voto: acolhe parcialmente – fumaça do bom direito (tema 3.10 da agenda) sem perigo na demora; Santos Brasil pode cobrar mas não protestar títulos até o mérito.",
+   "votos": [
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "relator, acolhe parcialmente (voto registrado)",
+     "ts": "4:34:53",
+     "justificativa": "plausibilidade do direito pelo tema 3.10 da agenda regulatória; sem perigo na demora; veda protesto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "pede vista",
+     "ts": "4:34:38",
+     "justificativa": "fatos supervenientes",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "ts": "4:41:38",
+   "processo": "50300.021344/2026 (legenda)",
+   "interessado": "CMA CGM do Brasil Agência Marítima",
+   "assunto": "Recurso hierárquico contra Deliberação SRG 5/2026 que não homologou a taxa seca (low water surcharge) em Manaus",
+   "tema": [
+    "navegação e afretamento (longo curso)",
+    "tarifas / sobretaxa de seca",
+    "recursos administrativos",
+    "Amazônia"
+   ],
+   "relator": "Alber Vasconcelos",
+   "resultado": "aprovado: recurso indeferido",
+   "unanime": true,
+   "resumo_voto": "Mantém a não homologação: faltam memória de cálculo, capacidade efetiva, volumes e custos incrementais; sem fatos novos.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "4:51:38",
+     "justificativa": "rio já sobe; aprendizado contínuo; cabotagem já homologada, longo curso pendente",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "4:52:50",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "relator, aprova",
+     "ts": "4:41:38",
+     "justificativa": "plausibilidade econômica não substitui demonstração da magnitude; sem homologação provisória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "4:52:50",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "4:52:50",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "ts": "4:52:58",
+   "processo": "50300.02598?/2026 (legenda incompleta)",
+   "interessado": "Brasco Participações S.A. (terminal Bravante, São Gonçalo, RJ)",
+   "assunto": "11ª autorização especial e emergencial (180 dias) para granéis líquidos no TUP, contrato de adesão 9/2020 com condição suspensiva",
+   "tema": [
+    "autorização especial e emergencial",
+    "autorização de TUP / terminal de uso privado",
+    "condição suspensiva / SPU"
+   ],
+   "relator": "Alber Vasconcelos",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Defere 180 dias a partir de 29/11/2026; critica conduta pouco diligente (pedido às 22h33 do último dia); novo pedido deve vir com 60 dias de antecedência sob pena de nulidade.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "5:00:08",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "5:00:08",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "relator, aprova",
+     "ts": "4:52:58",
+     "justificativa": "continuidade do abastecimento de diesel marítimo; avanço na SPU; mas registra leniência da empresa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "5:00:08",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "5:00:08",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "26",
+   "ts": "5:00:08",
+   "processo": "50300.002340/2024 (legenda)",
+   "interessado": "ANTAQ (SOG); MPor",
+   "assunto": "WACC do setor portuário: manutenção transitória de 9,92% a.a. em 2026",
+   "tema": [
+    "arrendamento / WACC",
+    "regulação econômica"
+   ],
+   "relator": "Alber Vasconcelos",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Mantém 9,92% para reequilíbrios com data-base em 2026; recomenda ao MPor nas licitações; nova metodologia (12,418%) aguarda MPor.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "5:04:07",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "5:04:07",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "relator, aprova",
+     "ts": "5:00:08",
+     "justificativa": "evitar lacuna e insegurança regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "5:04:07",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "5:04:07",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "27",
+   "ts": "5:04:07",
+   "processo": "50300.028371/2025 (legenda)",
+   "interessado": "Novo Porto Terminais Portuários Multicargas e Logística",
+   "assunto": "Pedido de arquivamento de processo de fiscalização (item 5.7 do Acórdão 511/2026)",
+   "tema": [
+    "fiscalização",
+    "autorização de TUP / terminal de uso privado"
+   ],
+   "relator": "Alber Vasconcelos",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Arquiva por perda de objeto (novo cronograma até 25/09/2031 no 2º aditivo), mantido o acompanhamento.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "5:08:01",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "5:08:01",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "relator, aprova",
+     "ts": "5:04:07",
+     "justificativa": "duplicidade de esforços; sem marcos vencidos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "5:08:01",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "5:08:01",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "28",
+   "ts": "5:08:19",
+   "processo": "50300.015279/2026 (legenda)",
+   "interessado": "ATU12 Arrendatária Portuária SPE S.A.; Codeba (porto de Aratu-Candeias)",
+   "assunto": "Reequilíbrio do contrato 2/2021: passivo ambiental TGS1 Sul, frustração da demanda de concentrado de cobre (Paranapanema) e lucros cessantes de fertilizantes",
+   "tema": [
+    "arrendamento em porto organizado",
+    "reequilíbrio econômico-financeiro",
+    "matriz de riscos"
+   ],
+   "relator": "Caio Farias",
+   "resultado": "aprovado por maioria (3 x 2)",
+   "unanime": false,
+   "resumo_voto": "Relator acompanha a área técnica: reconhece passivo ambiental (≈ R$ 15,75 mi) e a frustração da demanda de cobre como desequilíbrio (cenários de VPL −53,3 a −76,4 mi), nega lucros cessantes. DG diverge quanto ao cobre (risco de demanda do arrendatário, conhecido na licitação).",
+   "votos": [
+    {
+     "diretor": "Caio Farias",
+     "voto": "relator, aprova",
+     "ts": "5:08:19",
+     "justificativa": "paralisação da Paranapanema extrapola o risco ordinário: era premissa estrutural da modelagem",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "5:18:25",
+     "justificativa": "fato superveniente; contrato não é escrito em pedra; precedente Tecal (Maceió); custo Brasil",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Frederico Dias",
+     "voto": "diverge (vencido)",
+     "ts": "5:20:24",
+     "justificativa": "risco de demanda alocado ao arrendatário (cláusula 13.1.19), conhecido e precificado na licitação (esclarecimentos sobre Paranapanema); segurança jurídica e isonomia dos licitantes; não reconhece o cobre",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha a divergência (vencido)",
+     "ts": "5:41:42",
+     "justificativa": "riscos já sabidos; empresa disputou sozinha conhecendo os pressupostos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "5:43:29",
+     "justificativa": "segue a área técnica; interesse público; evitar colapso como na área Marid; ainda passa pelo poder concedente e TCU",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "29",
+   "ts": "5:48:19",
+   "processo": "não lido",
+   "interessado": "Tecon Rio Grande S.A.; Portos RS",
+   "assunto": "EVTEA de expansão (área RIG11 e espelho d'água; cais de 900 para 1.200 m; R$ 1,146 bi)",
+   "tema": [
+    "arrendamento em porto organizado",
+    "reequilíbrio / expansão de área",
+    "porto do Rio Grande"
+   ],
+   "relator": "Caio Farias",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Aprova EVTEA ajustado pela SOG: desequilíbrio de R$ 356,4 mi; extensão de 12 anos 9 meses e 18 dias (até 20/11/2059) a critério do poder concedente; mantém 36 RTGs.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "5:56:55",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "5:56:55",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "5:56:48",
+     "justificativa": "agradece o acolhimento de sua sugestão (atribuição incerta)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "relator, aprova",
+     "ts": "5:48:19",
+     "justificativa": "metodologia de fluxo marginal; SRG sem óbices concorrenciais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "5:56:55",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "30",
+   "ts": "5:57:08",
+   "processo": "50300.022479/2026-76",
+   "interessado": "Secretaria Nacional de Portos (MPor); arrendatário transitório de Itajaí",
+   "assunto": "Consulta sobre prorrogação do contrato de arrendamento transitório 1/2023 do porto de Itajaí (SC) por até 24 meses",
+   "tema": [
+    "arrendamento transitório",
+    "consulta",
+    "porto de Itajaí"
+   ],
+   "relator": "Caio Farias",
+   "resultado": "aprovado (com redação do item 7 ajustada por sugestão de Alber)",
+   "unanime": true,
+   "resumo_voto": "Cláusula 3.3 não limita número de prorrogações (cada uma até 24 meses), faculdade do poder concedente; equilíbrio apurado ao fim; CPLA avalia efeitos na licitação; CEL terá 20 dias úteis após respostas do MPor/Infra.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "6:22:38",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "6:13:24",
+     "justificativa": "sem prorrogação, navios podem desviar como há 3 anos; decidir rápido",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator, com sugestão de redação",
+     "ts": "6:13:40",
+     "justificativa": "CEL elabora relatório em 20 dias úteis após respostas do MPor/Infra; pedir prioridade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "relator, aprova",
+     "ts": "5:57:08",
+     "justificativa": "situação excepcional de Itajaí; continuidade e interesse público",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "6:22:38",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "31",
+   "ts": "6:23:39",
+   "processo": "50300.007971/2025-57 (legenda)",
+   "interessado": "Ultracargo (contrato 6/2021, porto do Itaqui, MA)",
+   "assunto": "Embargos de declaração contra o Acórdão 54/2026 (suspensão cautelar de investimentos)",
+   "tema": [
+    "arrendamento em porto organizado",
+    "recursos administrativos",
+    "porto do Itaqui"
+   ],
+   "relator": "Caio Farias",
+   "resultado": "aprovado: embargos parcialmente acolhidos com efeitos infringentes",
+   "unanime": true,
+   "resumo_voto": "Supre omissão: suspensão parcial/temporária só da complementação de capacidade estática (≈ 36.624 m³); recomenda redução temporária da MME (fator 56,19%); mantém exigível a parcela de outorga de R$ 8,85 mi.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "6:31:53",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "6:31:53",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "6:31:53",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "relator, aprova",
+     "ts": "6:23:39",
+     "justificativa": "omissão no exame individualizado das obrigações",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "acompanha o relator",
+     "ts": "6:31:53",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "32",
+   "ts": "6:56:49",
+   "processo": "50300.000553/2026-01 (legenda)",
+   "interessado": "Hidronave South American Logistics S.A.",
+   "assunto": "Autorização de TUP em Porto Murtinho (MS), rio Paraguai (granéis agrícolas e carga geral), após leilão estadual",
+   "tema": [
+    "autorização de TUP / terminal de uso privado",
+    "navegação interior / hidrovia do Paraguai"
+   ],
+   "relator": "Alexandre Florambel",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Reconhece celebração do contrato de adesão com condição suspensiva (cessão das águas públicas pela SPU).",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "7:04:50",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "7:04:50",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "7:04:50",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "7:04:50",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "relator, aprova",
+     "ts": "6:56:49",
+     "justificativa": "viabilidade locacional; sem oposição no anúncio público 9/2026",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "33",
+   "ts": "7:04:54",
+   "processo": "50300.004744/2023-1? (legenda)",
+   "interessado": "Intersal S.A.; Codern (porto de Areia Branca, RN)",
+   "assunto": "Expansão de área onshore (GERTAB, +34.797 m², ≈ 99%) do contrato 9/2022 do terminal salineiro",
+   "tema": [
+    "arrendamento em porto organizado",
+    "expansão de área",
+    "concorrência"
+   ],
+   "relator": "Alexandre Florambel",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Reconhece expansão restrita a atividades acessórias, sem estudo de reequilíbrio, com ajuste da parcela fixa; limite de 25% da Res. 85 não se aplica.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "7:13:16",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "7:13:16",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "7:13:16",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "7:13:16",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "relator, aprova",
+     "ts": "7:04:54",
+     "justificativa": "área sem uso alternativo; inviabilidade de licitação isolada",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "34",
+   "ts": "7:13:25",
+   "processo": "50300.005357/2026-15 (legenda)",
+   "interessado": "Agência Portuária de Porto Murtinho Ltda.",
+   "assunto": "Extinção por cassação do contrato de adesão 19/2018 (perda da posse da área)",
+   "tema": [
+    "autorização de TUP / ETC",
+    "extinção de outorga"
+   ],
+   "relator": "Alexandre Florambel",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Reconhece perda das condições, propõe cassação ao poder concedente e envia à SFC apuração de paralisação não comunicada.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "7:19:38",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "7:19:38",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "7:19:38",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "7:19:38",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "relator, aprova",
+     "ts": "7:13:25",
+     "justificativa": "perda definitiva do direito de uso; contraditório por edital",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "35",
+   "ts": "7:19:38",
+   "processo": "50300.008398/2025-82 (legenda)",
+   "interessado": "Companhia Docas do Pará (porto de Belém)",
+   "assunto": "Retificação de erro material na estrutura tarifária do porto de Belém (Deliberação DG 63/2025)",
+   "tema": [
+    "tarifas portuárias"
+   ],
+   "relator": "Alexandre Florambel",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Corrige quatro rubricas e o IRT para 19,68%, com efeitos prospectivos.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "7:25:53",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "7:25:53",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "7:25:53",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "7:25:53",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "relator, aprova",
+     "ts": "7:19:38",
+     "justificativa": "erro de planilha e de transcrição; impacto de 0,06%",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "37",
+   "ts": "7:25:53",
+   "processo": "50300.001542/2026? (legenda incerta)",
+   "interessado": "Porto Piauí – Companhia de Terminais Portuários e Hidrovias do Piauí",
+   "assunto": "TLO parcial (granel sólido, terminal de minério TEMIM) no TUP de Luís Correia (PI)",
+   "tema": [
+    "autorização de TUP / terminal de uso privado",
+    "TLO / condição suspensiva"
+   ],
+   "relator": "Alexandre Florambel",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Autoriza TLO parcial com prazo de 180 dias para documentação definitiva da SPU, sob pena de perda de eficácia.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "7:31:08",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "7:31:08",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "7:31:08",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "7:31:08",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "relator, aprova",
+     "ts": "7:25:53",
+     "justificativa": "declaração da SPU atesta vinculação; precedente ATS Santarém",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "38",
+   "ts": "7:31:16",
+   "processo": "50300.018246/2026-79 (legenda)",
+   "interessado": "Petrobras; Portos RS",
+   "assunto": "Contrato de transição da área RIG23 (Terig 2) no porto do Rio Grande após fim do contrato 1/1996",
+   "tema": [
+    "arrendamento transitório / contrato de transição",
+    "porto do Rio Grande"
+   ],
+   "relator": "Alexandre Florambel",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Autoriza contrato de transição por até 1 ano com ajustes prévios à assinatura.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "7:36:22",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "7:36:22",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "7:36:22",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "7:36:22",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "relator, aprova",
+     "ts": "7:34:56",
+     "justificativa": "continuidade e interdependência com RIG24 (Transpetro)",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "39",
+   "ts": "7:36:22",
+   "processo": "50300.018250/2026-37 (legenda)",
+   "interessado": "Companhia Docas do Pará; Ultracargo Soluções Logísticas",
+   "assunto": "Contrato de transição da área 7 do porto de Vila do Conde (óleo combustível)",
+   "tema": [
+    "arrendamento transitório / contrato de transição",
+    "porto de Vila do Conde"
+   ],
+   "relator": "Alexandre Florambel",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Autoriza contrato de transição por até 1 ano, MME de 33.523,60 t, sem processo seletivo, com ajustes na minuta.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "7:43:12",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "7:43:12",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "7:43:12",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "7:43:12",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "relator, aprova",
+     "ts": "7:36:22",
+     "justificativa": "Ultracargo é a única que armazena óleo combustível em Vila do Conde",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "40",
+   "ts": "7:43:19",
+   "processo": "50300.019909/2026-72 (legenda)",
+   "interessado": "Ultracargo Soluções Logísticas",
+   "assunto": "Recurso de reconsideração contra o Acórdão 164/2026 (apuração de ocupação irregular da área 7 de Vila do Conde)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização",
+    "porto de Vila do Conde"
+   ],
+   "relator": "Alexandre Florambel",
+   "resultado": "aprovado: parcial provimento",
+   "unanime": true,
+   "resumo_voto": "Reconhece que a ocupação esteve amparada pela cautelar (Deliberação DG 36/2025) até o contrato de transição; prejudicados os demais pedidos.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "7:49:03",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "7:49:03",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "7:49:03",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "7:49:03",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "relator, aprova",
+     "ts": "7:43:19",
+     "justificativa": "cautelar vigia até a celebração do contrato de transição",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "41",
+   "ts": "7:49:09",
+   "processo": "50300.0208??/2026-36 (legenda incompleta)",
+   "interessado": "Superbraço Serviços Marítimos x CPEN do Brasil Serviços de Petróleo",
+   "assunto": "Cautelar para paralisar a embarcação autoelevatória Saturne (bandeira panamenha) no projeto Raia sem autorização de afretamento",
+   "tema": [
+    "navegação e afretamento (apoio marítimo)",
+    "fiscalização"
+   ],
+   "relator": "Alexandre Florambel",
+   "resultado": "aprovado: cautelar indeferida",
+   "unanime": true,
+   "resumo_voto": "Indefere por falta de probabilidade do direito quanto à continuidade da operação; fiscalização extraordinária segue.",
+   "votos": [
+    {
+     "diretor": "Frederico Dias",
+     "voto": "acompanha o relator",
+     "ts": "7:53:31",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lima Filho",
+     "voto": "acompanha o relator",
+     "ts": "7:53:31",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alber Vasconcelos",
+     "voto": "acompanha o relator",
+     "ts": "7:53:31",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Caio Farias",
+     "voto": "acompanha o relator",
+     "ts": "7:53:31",
+     "justificativa": "aprovação sem manifestação individual (anúncio do DG)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Florambel",
+     "voto": "relator, aprova",
+     "ts": "7:49:09",
+     "justificativa": "presença da embarcação no país não prova operação após o Acórdão 577/2026",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "36",
+   "processo": "50300.026602/2021-86 (legenda: 503002660/21864)",
+   "motivo": "retirado por solicitação do relator (não identificado)",
+   "ts": "1:00:30"
+  },
+  {
+   "id": "16",
+   "processo": "50300.040202/2026-19 (legenda incerta)",
+   "motivo": "retirado pelo relator Lima Filho na sessão (registrado também em itens)",
+   "ts": "2:41:30"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo, valores e nomes de empresas podem estar errados (ex.: Erlon/Hernão Rocha, ATS/AT Distribuidora, Superbraço); processos marcados com (legenda) ou ? são incertos.",
+  "Rótulos de falante {..} do .md são inferidos e muitas vezes errados (aparecem Mário Povia, Eduardo Nery, Flávia Takafashi, que não integram a diretoria em 2026); atribuições feitas pelo conteúdo.",
+  "Na maioria dos itens só o relator e o DG são audíveis; demais diretores registrados como acompanha o relator com ts do anúncio do resultado (confiança media).",
+  "Item 12: comentário de apoio às 2:27:46 atribuído a Alber (legenda marca Lima Filho) – baixa confiança.",
+  "Item 29: agradecimento pelo acolhimento de sugestão atribuído a Alber com baixa confiança.",
+  "Item 1: elogio ao ajuste do relator sem nome explícito (provavelmente o DG).",
+  "Item 6: só anunciada a renovação de vista, sem relator nem conteúdo.",
+  "Item 23: a fala que anuncia a vista é atribuída a Lima Filho pela fala do DG ('houve o pedido de vista do relator Lima Filho'), embora o relator seja Alber.",
+  "Item 41 e 25: números de processo incompletos."
+ ]
+}
