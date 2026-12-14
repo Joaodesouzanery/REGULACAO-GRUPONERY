@@ -1,0 +1,26 @@
+{
+ "https://www2.aneel.gov.br/aplicacoes_liferay/reunioes_publicas/": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "HTTP Error 403: Forbidden",
+  "data": "2026-12-14"
+ },
+ "https://www2.aneel.gov.br/aplicacoes_liferay/ata_diretoria/ata.cfm": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "HTTP Error 403: Forbidden",
+  "data": "2026-12-14"
+ },
+ "https://www2.aneel.gov.br/aplicacoes_liferay/noticias_area/?idAreaNoticia=425": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "HTTP Error 403: Forbidden",
+  "data": "2026-12-14"
+ },
+ "mailto:reuniaodir@aneel.gov.br": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error unknown url type: mailto>",
+  "data": "2026-12-14"
+ }
+}
