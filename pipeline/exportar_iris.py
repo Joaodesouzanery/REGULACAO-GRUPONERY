@@ -58,11 +58,23 @@ def completude(ag):
     return len(V), len(V) - len(falt), "; ".join(f"{n} {m}" for m, n in mot.items())
 
 def links_doc(ag):
-    """data/<ag>/documentos_<ano>.json → {(numero, data): url}, índice do ano."""
-    f = f"{pasta(ag)}/documentos_{ANO}.json"
-    if not os.path.exists(f): return {}, ""
+    """data/<ag>/documentos_<ano>.json → {(numero, data): (url, tipo)}, {data: (url, tipo)} (só datas com 1 documento), índice.
+    ANTT: data/antt/documentos_<ano>.json (a pasta de trabalho da ANTT é data/)."""
+    f = f"data/{ag}/documentos_{ANO}.json"
+    if not os.path.exists(f): f = f"{pasta(ag)}/documentos_{ANO}.json"
+    if not os.path.exists(f): return {}, {}, ""
     import json as _j; J = _j.load(open(f))
-    return {(str(r.get("numero")), r.get("data")): r.get("url") for r in J.get("reunioes", []) if r.get("url")}, J.get("indice") or ""
+    R = [r for r in J.get("reunioes", []) if r.get("url")]
+    por_num = {(str(r.get("numero")), r.get("data")): (r["url"], r.get("tipo") or "documento") for r in R}
+    datas = collections.Counter(r.get("data") for r in R)
+    por_data = {r.get("data"): (r["url"], r.get("tipo") or "documento") for r in R if datas[r.get("data")] == 1}
+    return por_num, por_data, J.get("indice") or ""
+
+def atas_extra(ag):
+    """data/<ag>/atas_<ano>.json (gerado por pipeline/atas_2026.py): itens de reuniões sem vídeo/análise."""
+    f = f"data/{ag}/atas_{ANO}.json"
+    if not os.path.exists(f): return []
+    import json as _j; return _j.load(open(f)).get("itens", [])
 
 VOTO_OK = {"relator", "acompanha", "diverge", "vista", "vencido", "revisor_acompanha", "revisor_diverge", "nao_votou", "outro"}
 
@@ -74,17 +86,26 @@ for ag, db in bancos():
                         r.numero, r.data, r.video_id from itens i join reunioes r on r.id=i.reuniao_id
                         where substr(r.data,1,4)=? order by r.data, i.id""", (ANO,)).fetchall()
     if not rows: continue
-    LD, IDX = links_doc(ag)
+    LD, LDD, IDX = links_doc(ag)
     nreun = len({x["numero"] or x["data"] for x in rows})
     for x in rows:
         did = f"{ag}-{x['id']}"
         s = seg(x["ts"])
-        delib.append(dict(id=did, agencia=ag.upper(), data=x["data"], reuniao=x["numero"] or "", item=x["item"] or "",
+        doc = LD.get((str(x["numero"]), x["data"])) or LDD.get(x["data"]) or ((IDX, "indice") if IDX else ("", ""))
+        delib.append(dict(id=did, agencia=ag.upper(), origem="video", data=x["data"], reuniao=x["numero"] or "", item=x["item"] or "",
                           processo=x["processo"] or "", interessado=x["interessado"] or "", assunto=(x["assunto"] or "")[:300],
                           relator=x["relator"] or "", resultado=resultado_norm(x["resultado"]),
                           unanime="" if x["unanime"] is None else bool(x["unanime"]),
-                          link_documento=LD.get((str(x["numero"]), x["data"])) or IDX,
+                          link_documento=doc[0], tipo_documento=doc[1],
                           link_video=f"https://www.youtube.com/watch?v={x['video_id']}" + (f"&t={s}s" if s is not None else "") if x["video_id"] else ""))
+    _ja = {(d_["reuniao"], d_["data"]) for d_ in delib if d_["agencia"] == ag.upper()}
+    for k, x in enumerate(atas_extra(ag), 1):
+        delib.append(dict(id=f"{ag}-ata-{x['data']}-{k}", agencia=ag.upper(), origem="ata", data=x["data"], reuniao=x["numero_reuniao"],
+                          item=x.get("item") or "", processo=x.get("processo") or "", interessado=x.get("interessado") or "",
+                          assunto=(x.get("assunto") or "")[:300], relator=x.get("relator") or "",
+                          resultado=resultado_norm((x.get("resultado") or "").split(":")[0]),
+                          unanime="" if x.get("unanime") is None else bool(x["unanime"]),
+                          link_documento=x.get("link_documento") or IDX, tipo_documento="ata", link_video=""))
     vs = c.execute("""select v.item_id, v.diretor, v.categoria from votos v join itens i on i.id=v.item_id
                       join reunioes r on r.id=i.reuniao_id where substr(r.data,1,4)=?""", (ANO,)).fetchall()
     for v in vs:
@@ -99,10 +120,14 @@ for ag, db in bancos():
     except sqlite3.Error:
         pass
     _nc, _na, _mot = completude(ag)
-    ags.append(dict(sigla=ag.upper(), ano=ANO, situacao="com_dados", reunioes=nreun, deliberacoes=len(rows),
-                    primeira=min(x["data"] for x in rows), ultima=max(x["data"] for x in rows),
+    _D = [d_ for d_ in delib if d_["agencia"] == ag.upper()]
+    _doc = sum(1 for d_ in _D if d_["link_documento"] and d_["tipo_documento"] != "indice")
+    _vid = sum(1 for d_ in _D if d_["link_video"])
+    ags.append(dict(sigla=ag.upper(), ano=ANO, situacao="com_dados", reunioes=len({(d_["reuniao"], d_["data"]) for d_ in _D}), deliberacoes=len(_D),
+                    deliberacoes_video=sum(1 for d_ in _D if d_["origem"] == "video"), deliberacoes_ata=sum(1 for d_ in _D if d_["origem"] == "ata"),
+                    primeira=min(d_["data"] for d_ in _D), ultima=max(d_["data"] for d_ in _D),
                     reunioes_no_canal=_nc, analisadas=_na, faltam=_nc - _na, motivo_faltam=_mot,
-                    com_link_documento=sum(1 for d_ in delib if d_["agencia"] == ag.upper() and d_["link_documento"])))
+                    com_link_documento=_doc, pct_link_documento=round(100 * _doc / len(_D)), pct_link_video=round(100 * _vid / len(_D))))
 
 _tem = {a_["sigla"].lower() for a_ in ags}
 for ag in TODAS:
@@ -110,8 +135,9 @@ for ag in TODAS:
     sit, mot = SITUACAO_FIXA.get(ag, ("sem_banco", "há análises mas o banco não foi indexado: rode bash pipeline/ag.sh %s python3 pipeline/05_indexar.py" % ag))
     if sit == "sem_banco" and glob.glob(f"{pasta(ag)}/analise/*.analise.json"): print("AVISO:", ag, mot)
     _nc, _na, _m = completude(ag)
-    ags.append(dict(sigla=ag.upper(), ano=ANO, situacao=sit, reunioes=0, deliberacoes=0, primeira="", ultima="",
-                    reunioes_no_canal=_nc, analisadas=_na, faltam=_nc - _na, motivo_faltam=mot, com_link_documento=0))
+    ags.append(dict(sigla=ag.upper(), ano=ANO, situacao=sit, reunioes=0, deliberacoes=0, deliberacoes_video=0, deliberacoes_ata=0, primeira="", ultima="",
+                    reunioes_no_canal=_nc, analisadas=_na, faltam=_nc - _na, motivo_faltam=mot, com_link_documento=0,
+                    pct_link_documento=0, pct_link_video=0))
 
 def csvtxt(lst, campos):
     b = io.StringIO(); w = csv.DictWriter(b, fieldnames=campos); w.writeheader(); w.writerows(lst); return b.getvalue()
@@ -119,13 +145,15 @@ def csvtxt(lst, campos):
 dl = [dict(agencia=k[0], nome=k[1], **(v or dict(cargo="", inicio="", fim=""))) for k, v in sorted(dirs.items())]
 SCHEMA = """-- IRIS Regulação · gostinho (deliberações + votos). Postgres/Supabase.
 create table if not exists agencias (sigla text primary key, ano int, situacao text, reunioes int, deliberacoes int, primeira date, ultima date,
-  reunioes_no_canal int, analisadas int, faltam int, motivo_faltam text, com_link_documento int);
+  reunioes_no_canal int, analisadas int, faltam int, motivo_faltam text, com_link_documento int,
+  deliberacoes_video int, deliberacoes_ata int, pct_link_documento int, pct_link_video int);
 create table if not exists diretores (agencia text references agencias(sigla), nome text, cargo text, inicio date, fim date,
   primary key (agencia, nome));
-create table if not exists deliberacoes (id text primary key, agencia text references agencias(sigla), data date, reuniao text,
+create table if not exists deliberacoes (id text primary key, agencia text references agencias(sigla),
+  origem text check (origem in ('video','ata')), data date, reuniao text,
   item text, processo text, interessado text, assunto text, relator text,
   resultado text check (resultado in ('aprovado','negado','retirado','vista','adiado','outro','nao_informado')),
-  unanime boolean, link_documento text, link_video text);
+  unanime boolean, link_documento text, tipo_documento text, link_video text);
 create table if not exists votos (deliberacao_id text references deliberacoes(id) on delete cascade, agencia text, diretor text,
   voto text check (voto in ('relator','acompanha','diverge','vista','vencido','revisor_acompanha','revisor_diverge','nao_votou','outro')),
   primary key (deliberacao_id, diretor));
@@ -143,6 +171,9 @@ README = f"""# IRIS Regulação · pacote «gostinho» ({ANO})
 
 Gerado em {hoje} pelo Grupo Nery. Só **deliberações de diretoria de {ANO}** e **como cada diretor votou**.
 
+> **Conferir sempre no documento oficial.** `link_documento` leva à ata, pauta ou página de deliberações publicada
+> pela agência; o vídeo no minuto (`link_video`) é só a segunda opção de conferência.
+
 | arquivo | linhas |
 |---|---|
 | agencias.csv | {len(ags)} |
@@ -153,36 +184,46 @@ Gerado em {hoje} pelo Grupo Nery. Só **deliberações de diretoria de {ANO}** e
 ## Como carregar no Supabase
 1. SQL Editor → rode `schema.sql` (cria as 4 tabelas, índices e leitura pública com RLS).
 2. Table Editor → Import CSV, **nesta ordem**: agencias → diretores → deliberacoes → votos.
-3. Conferência: `select agencia, count(*) from deliberacoes group by 1;` deve bater com agencias.csv.
+3. Conferência: `select agencia, origem, count(*) from deliberacoes group by 1, 2;` deve bater com agencias.csv.
 
 ## Campos
+- `origem`: `video` = deliberação levantada da sessão pública transmitida (tem votos por diretor em votos.csv);
+  `ata` = deliberação que está **só na ata oficial** (reunião sem vídeo ou ainda não analisada): sem votos individuais.
+- `link_documento`: documento oficial da reunião; `tipo_documento` = ata / pauta / deliberacao (página «processos
+  deliberados») / indice (a agência só publica um índice do ano: o link é esse índice) / vazio (não localizado).
+- `link_video`: vídeo público da reunião no minuto do item (`&t=segundos`); vazio nos itens de origem `ata`.
 - `resultado`: aprovado / negado / retirado / vista / adiado / outro / nao_informado (normalizado).
 - `voto`: relator / acompanha / diverge / vista / vencido / revisor_acompanha / revisor_diverge / nao_votou / outro.
-- `link_video`: vídeo público da reunião no minuto do item (`&t=segundos`), para conferência.
 
-## Completude de {ANO} (o que temos e o que falta)
-São os votos **registrados em sessão pública transmitida** que já analisamos, e não «todos os votos» do ano.
-Itens sigilosos, circuitos deliberativos e reuniões virtuais sem transmissão não aparecem em vídeo.
+## Por agência ({ANO})
+`% doc` = deliberações com documento oficial da própria reunião (não conta o índice do ano); `% vídeo` = com vídeo no minuto.
 
-| agência | situação | reuniões no canal | analisadas | faltam | motivo | deliberações | com link de documento |
-|---|---|---:|---:|---:|---|---:|---:|
-""" + "\n".join(f"| {a_['sigla']} | {a_['situacao']} | {a_['reunioes_no_canal']} | {a_['analisadas']} | {a_['faltam']} | {a_['motivo_faltam']} | {a_['deliberacoes']} | {a_['com_link_documento']} |" for a_ in ags) + f"""
+| agência | situação | deliberações em vídeo | só da ata | % doc | % vídeo | reuniões no canal | analisadas | faltam | motivo |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+""" + "\n".join(f"| {a_['sigla']} | {a_['situacao']} | {a_['deliberacoes_video']} | {a_['deliberacoes_ata']} | {a_['pct_link_documento']}% | {a_['pct_link_video']}% | {a_['reunioes_no_canal']} | {a_['analisadas']} | {a_['faltam']} | {a_['motivo_faltam']} |" for a_ in ags) + f"""
 
-`link_documento` = página oficial da agência (ata, pauta ou deliberação da reunião); quando a agência só publica
-um índice do ano, o link é esse índice. Vazio = documento não localizado.
+Votos por diretor existem só para o que foi **registrado em sessão pública transmitida** e já analisado, e não para
+«todos os votos» do ano. Itens sigilosos, circuitos deliberativos e reuniões virtuais sem transmissão não aparecem
+em vídeo; os itens «só da ata» foram extraídos automaticamente do PDF oficial (pdftotext) e podem ter pequenos
+erros de leitura no número do processo, no assunto ou no resultado.
+
+Sem documento oficial da reunião (motivo): ANTT (pautas/atas em portal.antt.gov.br e anttlegis, e a página
+gov.br de reuniões fora do ar); ANEEL (atas em www2.aneel.gov.br/SEI); ANAC e ANATEL (gov.br com bloqueio
+anti-robô); ANS e ANA (atas em ans.gov.br / ana.gov.br, fora do gov.br; só parte das pautas no gov.br);
+ANTAQ (atas no acervo Sophia; só pautas no gov.br).
 
 ## O que NÃO está aqui (de propósito)
-Trechos literais, justificativas, resumos, análises, perfis de diretores, previsões, temas, eventos e
+Falas, trechos literais, justificativas, resumos, análises, perfis de diretores, previsões, temas, eventos e
 qualquer dado de cliente. Outros anos, a série desde 2018 e as análises ficam no serviço contratado.
 
 ## Limites
-Dados levantados das sessões públicas; nomes, números de processo e o minuto podem ter pequenos erros.
-Conferência por amostra: concordância de votos por diretor de cerca de 90–95%.
+Dados levantados das sessões públicas e das atas; nomes, números de processo e o minuto podem ter pequenos erros.
+Conferência por amostra: concordância de votos por diretor de cerca de 90–95%. **Conferir sempre no documento oficial.**
 """
 os.makedirs("exportacoes_iris", exist_ok=True)
 saida = f"exportacoes_iris/iris_gostinho_{ANO}_{hoje}.zip"
 with zipfile.ZipFile(saida, "w", zipfile.ZIP_DEFLATED) as z:
-    z.writestr("agencias.csv", csvtxt(ags, ["sigla", "ano", "situacao", "reunioes", "deliberacoes", "primeira", "ultima", "reunioes_no_canal", "analisadas", "faltam", "motivo_faltam", "com_link_documento"]))
+    z.writestr("agencias.csv", csvtxt(ags, ["sigla", "ano", "situacao", "reunioes", "deliberacoes", "primeira", "ultima", "reunioes_no_canal", "analisadas", "faltam", "motivo_faltam", "com_link_documento", "deliberacoes_video", "deliberacoes_ata", "pct_link_documento", "pct_link_video"]))
     z.writestr("diretores.csv", csvtxt(dl, ["agencia", "nome", "cargo", "inicio", "fim"]))
     z.writestr("deliberacoes.csv", csvtxt(delib, list(delib[0].keys()) if delib else ["id"]))
     z.writestr("votos.csv", csvtxt(votos, ["deliberacao_id", "agencia", "diretor", "voto"]))
