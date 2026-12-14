@@ -61,3 +61,9 @@ cd ~/REGULACAO-GRUPONERY && git pull && python3 pipeline/baixar_dou_mac.py --nor
 ```bash
 cd ~/REGULACAO-GRUPONERY && git pull && caffeinate -i bash pipeline/whisper_mac.sh 6A8-zT0Sipw && caffeinate -i bash pipeline/whisper_mac.sh --agencia aneel vgBMssq2VXk BZXASlI3HQ8 && caffeinate -i bash pipeline/whisper_mac.sh --agencia anp s8KIUTdq0o8
 ```
+
+## 9. Atas e pautas de 2026 que a nuvem não abre (ANTT, ANEEL, ANAC, ANATEL, ANA, ANS, ANTAQ)
+Só leitura pública, sem senha. Leva alguns minutos (pausa entre pedidos para não ser bloqueado).
+```bash
+cd ~/REGULACAO-GRUPONERY && git pull --no-edit && python3 pipeline/atas_mac.py && git add data/atas_mac && git commit -m "Atas 2026: Mac" && git push
+```
