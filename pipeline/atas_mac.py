@@ -18,7 +18,8 @@ SEMENTES = {
 }
 DOM = {"aneel": ("aneel.gov.br",), "antt": ("antt.gov.br",), "anac": ("gov.br/anac", "anac.gov.br"), "anatel": ("gov.br/anatel", "anatel.gov.br"),
        "ana": ("gov.br/ana/", "ana.gov.br"), "ans": ("gov.br/ans", "ans.gov.br"), "antaq": ("gov.br/antaq", "antaq.gov.br")}
-CHAVE = re.compile(r"\bata\b|atas|pauta|delibera|resultado|extrato|reuni[ãa]o", re.I)
+CHAVE = re.compile(r"\bata\b|atas|pauta|delibera|resultado|extrato|reuni[ãa]o|\brod\d", re.I)
+FORA = re.compile(r"distribuicao|sustentacao|transmissao|@@|/@", re.I)
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"}
 def get(u):
     r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60)
@@ -52,9 +53,9 @@ def agencia(ag, teste):
             pu = urllib.parse.urlparse(l); hp = pu.netloc + pu.path
             if not any(d in hp for d in DOM[ag]): continue
             alvo = f"{l} {t}"
-            if pu.path.lower().endswith(".pdf") or "/@@download" in l or pu.path.endswith("/file"):
+            if re.search(r"\.pdf(/@@download/file|/view)?$", pu.path.lower()):
                 if CHAVE.search(alvo) and not re.search(r"20(0\d|1\d|2[0-4])", alvo): achados[l] = t  # sem ano antigo no nome; a nuvem filtra 2026 pela data/número
-            elif nv < 2 and (ANO in alvo or CHAVE.search(alvo)) and l not in vistos: fila.append((l, nv + 1))
+            elif nv < 2 and not FORA.search(l) and (ANO in alvo or CHAVE.search(alvo)) and l not in vistos: fila.append((l, nv + 1))
     print(f"{ag}: {len(vistos)} páginas, {len(achados)} documentos de {ANO}")
     for l, t in sorted(achados.items()):
         if teste: print(f"  - {t[:70]} | {l}"); continue
