@@ -7,6 +7,8 @@ link_documento = URL oficial (a chave do indice.json), nunca o arquivo local.
 ANTAQ: nº da ROD no nome do arquivo (AtaRODnnn, PautadaRODnnn, Pautadannn, resultado_rod_nnn); vale a versão vsN
 mais alta; preferência ata > resultado > pauta. Reuniões que não estão na base entram com na_base=false e a data
 lida do PDF (período da reunião virtual / dia da abertura).
+ANTT: nº da reunião do cartão do índice/título/URL (só Reunião de Diretoria; eletrônica e administrativa têm numeração própria).
+ANS: nº na página «deliberacoes-da-Nª-reuniao» (HTML oficial, tipo resultado) ou no nome da pauta; extraordinárias pelo ordinal.
 ANA (e genérico): nº e data no título do link ou no texto do PDF (pdftotext); casa pela data ou pelo nº.
 Arquivos com outro ano (20xx ≠ ano) são ignorados.
 
@@ -15,7 +17,7 @@ Uso: python3 pipeline/ligar_atas_mac.py [antaq ana ...] [--ano 2026]   (também 
 import json, os, re, sqlite3, subprocess, sys
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PRIO = {"ata": 3, "resultado": 2, "pauta": 1}
+PRIO = {"ata": 3, "resultado": 2, "deliberacao": 2, "pauta": 1}
 MES = {m: i for i, m in enumerate("janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split(), 1)}
 
 
@@ -58,9 +60,12 @@ def candidatos(ag, ano):
     for url, v in json.load(open(p)).items():
         if v.get("tipo") != "documento" or v.get("status") != "ok" or not v.get("arquivo"): continue
         f = f"{D}/{v['arquivo']}"
-        if not os.path.exists(f) or open(f, "rb").read(4) != b"%PDF": continue
-        if outro_ano(f"{url} {v.get('titulo', '')}", ano): continue
-        out.append(dict(url=url, titulo=v.get("titulo") or os.path.basename(url), arquivo=f))
+        if not os.path.exists(f): continue
+        pdf = open(f, "rb").read(4) == b"%PDF"
+        if not pdf and not f.endswith(".html"): continue
+        if outro_ano(f"{url} {v.get('titulo', '')}", ano) and not str(v.get("data_reuniao", "")).startswith(ano): continue
+        out.append(dict(url=url, titulo=v.get("titulo") or os.path.basename(url), arquivo=f, pdf=pdf,
+                        numero=str(v.get("numero") or ""), reuniao=v.get("reuniao") or "", data_reuniao=v.get("data_reuniao") or ""))
     return out
 
 
@@ -89,11 +94,80 @@ def ligar_antaq(cands, base, ano):
             for n, (_, c) in sorted(melhor.items())]
 
 
+def texto_doc(c, paginas=2):
+    if c.get("pdf", True): return texto(c["arquivo"], paginas)
+    h = open(c["arquivo"], encoding="utf-8", errors="ignore").read()
+    i = h.find('id="content"'); h = h[i:] if i >= 0 else h
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", h)))[:20000]
+
+
+def tipo_de(s):
+    s = s.lower()
+    if re.search(r"\bata\b|extrato", s): return "ata"
+    if re.search(r"delibera|resultado|\bvoto", s): return "resultado"
+    if "pauta" in s: return "pauta"
+    return ""
+
+
+def escolhe(lista, base, ano, fonte="Mac (atas_mac)"):
+    """lista de (numero, data, tipo, cand) → uma entrada por reunião, preferência ata > resultado > pauta, PDF antes de HTML."""
+    bnum, melhor = dict(base), {}
+    for n, d, tp, c in lista:
+        k = (PRIO.get(tp, 0), c.get("pdf", True), "copy" not in c["url"], len(c["url"]))
+        if n not in melhor or k > melhor[n][0]: melhor[n] = (k, d, tp, c)
+    return [dict(numero=n, data=bnum.get(n) or d, url=c["url"], tipo=tp, titulo=c["titulo"],
+                 arquivo=os.path.relpath(c["arquivo"], RAIZ), na_base=n in bnum, fonte=fonte)
+            for n, (_, d, tp, c) in sorted(melhor.items())]
+
+
+def ligar_antt(cands, base, ano):
+    """ANTT: nº da reunião vem do cartão do índice (atas_mac grava numero/reuniao/data_reuniao) ou do título/URL.
+    Só «Reunião de Diretoria» (ordinária/extraordinária) casa com a base; deliberativa eletrônica e administrativa
+    têm numeração própria e ficam de fora da ligação."""
+    lista = []
+    for c in cands:
+        reun = c.get("reuniao") or c["titulo"]
+        alvo = f"{reun} {c['url']}"
+        if re.search(r"eletr[ôo]nica|administrativa", alvo, re.I): continue
+        n = c.get("numero") or ""
+        if not n:
+            m = re.search(r"(\d{3,4})\s*ª?[-\s]*reuni", alvo, re.I); n = m.group(1) if m else ""
+        ext = re.search(r"(\d+)\s*ª?\s*reuni[ãa]o\s+extraordin", reun, re.I)
+        if ext: n = f"{ext.group(1)}ª Extraordinária"
+        if not n: continue
+        tp = tipo_de(f"{c['titulo']} {c['url'].rsplit('/', 1)[-1]}") or tipo_de(texto_doc(c, 1)[:400]) or "documento"
+        lista.append((n, c.get("data_reuniao", ""), tp, c))
+    return escolhe(lista, base, ano)
+
+
+def ligar_ans(cands, base, ano):
+    """ANS: nº na página «deliberacoes-da-645a-reuniao…» ou no arquivo (Pauta_633_DICOL…, Pauta_DICOL640…);
+    extraordinárias: «Nª Reunião Extraordinária» casa com a base pelo nº ordinal da extraordinária."""
+    bnum = dict(base)
+    ext_base = {re.match(r"(\d+)", n).group(1): n for n in bnum if re.search(r"extra", n, re.I)}
+    lista = []
+    for c in cands:
+        nomearq = c["url"].rstrip("/").replace("/view", "").rsplit("/", 1)[-1]
+        alvo = f"{c['titulo']} {nomearq}"
+        ex = re.search(r"(\d{1,2})\s*[ªa]?[_\s-]*reuni[ãa]?o?[_\s-]*extra", alvo, re.I) or re.search(r"(\d{1,2})[_\s]*Reuni\w*Extra", alvo, re.I)
+        if ex:
+            n = ext_base.get(ex.group(1))
+            if not n: continue
+        else:
+            m = re.search(r"(?<!\d)(6\d\d)(?!\d)", nomearq) or re.search(r"(?<!\d)(6\d\d)\s*[ªa]?\s*reuni", alvo, re.I)
+            if not m: continue
+            n = m.group(1)
+        tp = tipo_de(alvo) or "documento"
+        ds = datas(texto_doc(c)[:3000], ano)
+        lista.append((n, ds[0] if ds else "", tp, c))
+    return escolhe(lista, base, ano)
+
+
 def ligar_generico(cands, base, ano):
     bnum, bdat = dict(base), {d: n for n, d in base}
     out = []
     for c in cands:
-        t = c["titulo"] + "\n" + texto(c["arquivo"])
+        t = c["titulo"] + "\n" + texto_doc(c)
         if not re.search(r"\bata\b|pauta|delibera|resultado|reuni", c["titulo"], re.I): continue
         ds = [d for d in datas(t, ano)]
         nm = re.search(r"(\d{2,4})\s*ª?\s*reuni[ãa]o", t, re.I)
@@ -112,7 +186,8 @@ def ligar(ag, ano="2026"):
     cands = candidatos(ag, ano)
     if not cands: return 0
     base = reunioes_base(ag, ano)
-    novos = ligar_antaq(cands, base, ano) if ag == "antaq" else ligar_generico(cands, base, ano)
+    f_lig = {"antaq": ligar_antaq, "antt": ligar_antt, "ans": ligar_ans}.get(ag, ligar_generico)
+    novos = f_lig(cands, base, ano)
     f = f"{pasta(ag)}/documentos_{ano}.json"
     J = json.load(open(f)) if os.path.exists(f) else {"indice": "", "nota": "", "reunioes": []}
     R = J.setdefault("reunioes", [])
@@ -124,7 +199,7 @@ def ligar(ag, ano="2026"):
     R.sort(key=lambda r: (r.get("data") or "", str(r.get("numero"))))
     J["nota"] = (J.get("nota") or "").split(" | Mac:")[0] + f" | Mac: {len(novos)} documentos de data/atas_mac ligados por ligar_atas_mac.py"
     json.dump(J, open(f, "w"), ensure_ascii=False, indent=1)
-    print(f"{ag}: {len(cands)} PDFs de {ano} no Mac → {len(novos)} reuniões ligadas ({sum(1 for x in novos if x['na_base'])} na base)")
+    print(f"{ag}: {len(cands)} documentos de {ano} no Mac → {len(novos)} reuniões ligadas ({sum(1 for x in novos if x['na_base'])} na base)")
     return len(novos)
 
 

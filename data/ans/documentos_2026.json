@@ -1,6 +1,6 @@
 {
  "indice": null,
- "nota": "URLs oficiais gov.br localizadas por busca restrita ao domínio; conferir abrindo. Coletado em 2026-12-09. Pautas publicadas na véspera da reunião.",
+ "nota": "URLs oficiais gov.br localizadas por busca restrita ao domínio; conferir abrindo. Coletado em 2026-12-09. Pautas publicadas na véspera da reunião. | Mac: 12 documentos de data/atas_mac ligados por ligar_atas_mac.py",
  "reunioes": [
   {
    "numero": "2ª Extraordinária de 2026",
@@ -21,34 +21,124 @@
    "tipo": "pauta"
   },
   {
+   "numero": "635",
+   "data": "2026-04-06",
+   "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/sobre-ans/deliberacoes-da-635a-reuniao-da-diretoria-colegiada",
+   "tipo": "resultado",
+   "titulo": "Deliberações da 635ª Reunião da Diretoria Colegiada",
+   "arquivo": "data/atas_mac/ans/Delibera_es_da_635_Reuni_o_da_Diretoria_Colegiada_deliberacoes_da_635a_reuniao_da_diretoria_colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (atas_mac)"
+  },
+  {
    "numero": "637",
    "data": "2026-05-16",
-   "url": "https://www.gov.br/ans/pt-br/arquivos/assuntos/noticias/Pauta_DICOL637ANS15.05.2026v.pdf",
-   "tipo": "pauta"
+   "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/sobre-ans/deliberacoes-da-637a-reuniao-da-diretoria-colegiada",
+   "tipo": "resultado",
+   "titulo": "Deliberações da 637ª Reunião da Diretoria Colegiada",
+   "arquivo": "data/atas_mac/ans/Delibera_es_da_637_Reuni_o_da_Diretoria_Colegiada_deliberacoes_da_637a_reuniao_da_diretoria_colegiada.html",
+   "na_base": true,
+   "fonte": "Mac (atas_mac)"
+  },
+  {
+   "numero": "638",
+   "data": "2026-06-08",
+   "url": "https://www.gov.br/ans/pt-br/deliberacoes-da-638a-reuniao-da-diretoria-colegiada",
+   "tipo": "resultado",
+   "titulo": "Deliberações da 638ª Reunião da Diretoria Colegiada",
+   "arquivo": "data/atas_mac/ans/Delibera_es_da_638_Reuni_o_da_Diretoria_Colegiada_deliberacoes_da_638a_reuniao_da_diretoria_colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (atas_mac)"
   },
   {
    "numero": "639",
    "data": "2026-06-26",
-   "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/sobre-ans/639a-reuniao-da-diretoria-colegiada/Pauta_DICOL_639ANS26.06.2026v.pdf",
-   "tipo": "pauta"
+   "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/sobre-ans/639a-reuniao-da-diretoria-colegiada/Pauta_DICOL_639ANS26.06.2026v.pdf/view",
+   "tipo": "pauta",
+   "titulo": "view",
+   "arquivo": "data/atas_mac/ans/Pauta_DICOL_639ANS26_06_2026v.pdf",
+   "na_base": true,
+   "fonte": "Mac (atas_mac)"
   },
   {
    "numero": "640",
    "data": "2026-07-17",
-   "url": "https://www.gov.br/ans/pt-br/arquivos/assuntos/noticias/Pauta_DICOL640ANS17.07.2026.pdf",
-   "tipo": "pauta"
+   "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/periodo-eleitoral/deliberacoes-da-640a-reuniao-da-diretoria-colegiada",
+   "tipo": "resultado",
+   "titulo": "Deliberações da 640ª Reunião da Diretoria Colegiada",
+   "arquivo": "data/atas_mac/ans/Delibera_es_da_640_Reuni_o_da_Diretoria_Colegiada_deliberacoes_da_640a_reuniao_da_diretoria_colegiada.html",
+   "na_base": true,
+   "fonte": "Mac (atas_mac)"
+  },
+  {
+   "numero": "641",
+   "data": "2026-08-07",
+   "url": "https://www.gov.br/ans/pt-br/arquivos/assuntos/noticias/Pauta_da_641__Reuniao_Ordinaria_de_Diretoria_Colegiada___07.08.2026__revisada.pdf/view",
+   "tipo": "pauta",
+   "titulo": "view",
+   "arquivo": "data/atas_mac/ans/Pauta_da_641_Reuniao_Ordinaria_de_Diretoria_Colegiada_07_08_2026_revisada.pdf",
+   "na_base": false,
+   "fonte": "Mac (atas_mac)"
+  },
+  {
+   "numero": "642",
+   "data": "2026-08-26",
+   "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/periodo-eleitoral/deliberacoes-da-642a-reuniao-da-diretoria-colegiada",
+   "tipo": "resultado",
+   "titulo": "Deliberações da 642ª Reunião da Diretoria Colegiada",
+   "arquivo": "data/atas_mac/ans/Delibera_es_da_642_Reuni_o_da_Diretoria_Colegiada_deliberacoes_da_642a_reuniao_da_diretoria_colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (atas_mac)"
+  },
+  {
+   "numero": "643",
+   "data": "2026-09-19",
+   "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/periodo-eleitoral/deliberacoes-da-643a-reuniao-da-diretoria-colegiada",
+   "tipo": "resultado",
+   "titulo": "Deliberações da 643ª Reunião da Diretoria Colegiada",
+   "arquivo": "data/atas_mac/ans/Delibera_es_da_643_Reuni_o_da_Diretoria_Colegiada_deliberacoes_da_643a_reuniao_da_diretoria_colegiada.html",
+   "na_base": true,
+   "fonte": "Mac (atas_mac)"
   },
   {
    "numero": "644",
    "data": "2026-10-10",
-   "url": "https://www.gov.br/ans/pt-br/arquivos/assuntos/noticias/Pauta_Dicol_644ANS09.10.2026.pdf",
-   "tipo": "pauta"
+   "url": "https://www.gov.br/ans/pt-br/arquivos/assuntos/noticias/Pauta_Dicol_644ANS09.10.2026.pdf/view",
+   "tipo": "pauta",
+   "titulo": "view",
+   "arquivo": "data/atas_mac/ans/Pauta_Dicol_644ANS09_10_2026.pdf",
+   "na_base": true,
+   "fonte": "Mac (atas_mac)"
   },
   {
    "numero": "645",
    "data": "2026-11-04",
-   "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/sobre-ans/645a-reuniao-da-diretoria-colegiada/Pauta645__ReuniaoDicolANS03.11.2026_v.pdf",
-   "tipo": "pauta"
+   "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/deliberacoes-da-645a-reuniao-da-diretoria-colegiada",
+   "tipo": "resultado",
+   "titulo": "ANS prorroga trabalhos de comitê sobre cartões de desconto",
+   "arquivo": "data/atas_mac/ans/ANS_prorroga_trabalhos_de_comit_sobre_cart_es_de_desconto_deliberacoes_da_645a_reuniao_da_diretoria_colegiada.html",
+   "na_base": true,
+   "fonte": "Mac (atas_mac)"
+  },
+  {
+   "numero": "646",
+   "data": "2026-11-27",
+   "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/sobre-ans/deliberacoes-da-646a-reuniao-da-diretoria-colegiada",
+   "tipo": "resultado",
+   "titulo": "Deliberações da 646ª Reunião da Diretoria Colegiada",
+   "arquivo": "data/atas_mac/ans/Delibera_es_da_646_Reuni_o_da_Diretoria_Colegiada_deliberacoes_da_646a_reuniao_da_diretoria_colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (atas_mac)"
+  },
+  {
+   "numero": "647",
+   "data": "2026-12-14",
+   "url": "https://www.gov.br/ans/pt-br/pauta_37622510_pauta_da_647__reuniao_ordinaria_de_diretoria_colegiada___14-12-2026__pauta_aberta____v3-1.pdf/view",
+   "tipo": "pauta",
+   "titulo": "Pauta_37622510_Pauta_da_647__Reuniao_Ordinaria_de_Diretoria_Colegiada___14.12.2026__Pauta_Aberta____V3 (1).pdf",
+   "arquivo": "data/atas_mac/ans/ta_Aberta_V3_1_pdf_pauta_37622510_pauta_da_647_reuniao_ordinaria_de_diretoria_colegiada_14_12_2026_pauta_aberta_v3_1.pdf",
+   "na_base": false,
+   "fonte": "Mac (atas_mac)"
   }
  ]
 }
