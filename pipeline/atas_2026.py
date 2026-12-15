@@ -16,6 +16,12 @@ os.chdir(RAIZ)
 ap = argparse.ArgumentParser(); ap.add_argument("ags", nargs="*", default=["anp", "anvisa", "anm", "ans"])
 ap.add_argument("--ano", default="2026"); a = ap.parse_args()
 
+# PDFs baixados no Mac (data/atas_mac/<ag>/) → documentos_<ano>.json (ANTAQ pelo nº da ROD; ANA por nº/data)
+import importlib.util as _iu
+_sp = _iu.spec_from_file_location("ligar_atas_mac", os.path.join(RAIZ, "pipeline", "ligar_atas_mac.py")); _lm = _iu.module_from_spec(_sp); _sp.loader.exec_module(_lm)
+for _ag in sorted(os.listdir("data/atas_mac")) if os.path.isdir("data/atas_mac") else []:
+    _lm.ligar(_ag, a.ano)
+
 
 def pasta(ag): return "data" if ag == "antt" else f"data/{ag}"
 

@@ -9,11 +9,11 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); D0 = f"{R}/data
 ANO = "2026"
 SEMENTES = {
  "aneel":  ["https://www.gov.br/aneel/pt-br/reunioes-publicas/pautas-e-atas", "https://www2.aneel.gov.br/aplicacoes_liferay/reunioes_publicas/"],
- "antt":   ["https://portal.antt.gov.br/reunioes-de-diretoria", "https://portal.antt.gov.br/deliberacoes", "https://www.gov.br/antt/pt-br/acesso-a-informacao/institucional/reunioes-de-diretoria"],
- "anac":   ["https://www.gov.br/anac/pt-br/acesso-a-informacao/institucional/reunioes-da-diretoria", "https://www.gov.br/anac/pt-br/acesso-a-informacao/participacao-social/reunioes-deliberativas"],
- "anatel": ["https://www.gov.br/anatel/pt-br/institucional/conselho-diretor/reunioes", "https://www.gov.br/anatel/pt-br/acesso-a-informacao/institucional/conselho-diretor"],
+ "antt":   ["https://portal.antt.gov.br/web/guest/reunioes-da-diretoria", "https://www.gov.br/antt/pt-br/composicao/diretoria-colegiada"],
+ "anac":   ["https://www.gov.br/anac/pt-br/acesso-a-informacao/institucional/reunioes-da-diretoria/reunioes-deliberativas/2026", "https://www.gov.br/anac/pt-br/acesso-a-informacao/institucional/reunioes-da-diretoria/reunioes-deliberativas-eletronicas/2026", "https://www.gov.br/anac/pt-br/acesso-a-informacao/institucional/reunioes-da-diretoria"],
+ "anatel": ["https://www.gov.br/anatel/pt-br/composicao/conselho-diretor"],
  "ana":    ["https://www.gov.br/ana/pt-br/acesso-a-informacao/institucional/reuniao-deliberativa/atas-das-reunioes-deliberativas", "https://www.ana.gov.br/todos-os-documentos-do-portal/documentos-sre/reunioes-deliberativas"],
- "ans":    ["https://www.gov.br/ans/pt-br/acesso-a-informacao/institucional/reunioes-da-diretoria-colegiada", "https://www.ans.gov.br/aans/transparencia-institucional/reunioes-da-diretoria-colegiada"],
+ "ans":    ["https://www.gov.br/ans/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/reunioes-da-diretoria-da-ans"],
  "antaq":  ["https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/reunioes-deliberativas", "https://sophia.antaq.gov.br/"],
 }
 DOM = {"aneel": ("aneel.gov.br",), "antt": ("antt.gov.br",), "anac": ("gov.br/anac", "anac.gov.br"), "anatel": ("gov.br/anatel", "anatel.gov.br"),
@@ -66,7 +66,12 @@ def agencia(ag, teste):
         if teste: print(f"  - {t[:70]} | {l}"); continue
         if idx.get(l, {}).get("status") == "ok": continue
         try:
-            b, ct, _ = get(l); time.sleep(1.5); arq = nome(l, t); open(f"{D}/{arq}", "wb").write(b)
+            b = ct = None
+            for cand in ([re.sub(r"/(view|@@download/file)$", "", l) + "/@@download/file"] if "gov.br/" in l else []) + [l]:
+                b, ct, _ = get(cand); time.sleep(1.5)
+                if b[:4] == b"%PDF": break  # gov.br devolve a página HTML do visualizador no link «.pdf»
+            if b[:4] != b"%PDF": raise ValueError(f"não é PDF ({ct})")
+            arq = nome(l, t); open(f"{D}/{arq}", "wb").write(b)
             idx[l] = {"tipo": "documento", "titulo": t, "arquivo": arq, "content_type": ct, "bytes": len(b), "status": "ok", "data": str(datetime.date.today())}
         except Exception as e: idx[l] = {"tipo": "documento", "titulo": t, "status": "erro", "erro": str(e)[:200], "data": str(datetime.date.today())}
     if not teste: json.dump(idx, open(idx_p, "w"), ensure_ascii=False, indent=1)

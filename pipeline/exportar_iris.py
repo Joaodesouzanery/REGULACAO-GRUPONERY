@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Pacote «gostinho» para o app IRIS Regulação (Supabase): SÓ deliberações + votos, de um ano (padrão 2026).
 
-Uso: python3 pipeline/exportar_iris.py [--ano 2026]
+Uso: python3 pipeline/exportar_iris.py [--ano 2026] [--com-pdfs]
+--com-pdfs: inclui documentos/<ag>/ com os PDFs oficiais que temos localmente (data/atas_mac/<ag>/ e
+data/<ag>/atas_pdf/, cada um com indice.json {url oficial: arquivo}) ligados às reuniões do ano em
+data/<ag>/documentos_<ano>.json, e a tabela «completude de documentos por agência» no README.
 Saída: exportacoes_iris/iris_gostinho_<ano>_<data>.zip  (FORA do git; ver .gitignore)
 
 Vai: deliberacoes.csv, votos.csv, diretores.csv, agencias.csv, schema.sql, README.md.
@@ -12,7 +15,7 @@ import argparse, collections, csv, datetime, glob, io, os, re, sqlite3, zipfile
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(RAIZ)
-ap = argparse.ArgumentParser(); ap.add_argument("--ano", default="2026"); a = ap.parse_args()
+ap = argparse.ArgumentParser(); ap.add_argument("--ano", default="2026"); ap.add_argument("--com-pdfs", action="store_true"); a = ap.parse_args()
 ANO = a.ano
 
 def bancos():
@@ -76,6 +79,34 @@ def atas_extra(ag):
     if not os.path.exists(f): return []
     import json as _j; return _j.load(open(f)).get("itens", [])
 
+def pdfs_locais(ag):
+    """{url oficial: caminho do PDF local} a partir de data/atas_mac/<ag>/indice.json e data/<ag>/atas_pdf/indice.json."""
+    import json as _j; out = {}
+    for D in (f"data/atas_mac/{ag}", f"{pasta(ag)}/atas_pdf"):
+        if not os.path.exists(f"{D}/indice.json"): continue
+        for u, v in _j.load(open(f"{D}/indice.json")).items():
+            f = f"{D}/{v.get('arquivo') or ''}"
+            if v.get("arquivo") and v.get("status", "ok") == "ok" and os.path.isfile(f) and open(f, "rb").read(4) == b"%PDF":
+                out[u] = f
+    return out
+
+def docs_ano(ag):
+    f = f"data/{ag}/documentos_{ANO}.json"
+    if not os.path.exists(f): f = f"{pasta(ag)}/documentos_{ANO}.json"
+    if not os.path.exists(f): return []
+    import json as _j; return [r for r in _j.load(open(f)).get("reunioes", []) if r.get("url")]
+
+MOTIVO_DOC = {"antt": "portal.antt.gov.br exige login e a página gov.br de reuniões dá 404",
+              "aneel": "www2.aneel.gov.br recusa a conexão até no Mac; atas só no SEI",
+              "anac": "gov.br com anti-robô; nenhum documento achado (nem no Mac)",
+              "anatel": "gov.br com anti-robô; nenhum documento achado (nem no Mac)",
+              "ans": "só pautas publicadas (sem atas)",
+              "ana": "atas publicadas no gov.br são de 2025; 2026 só índice e 1 despacho de resultado",
+              "antaq": "atas de 2026 no acervo Sophia (403); gov.br traz pautas, 2 atas (613, 615) e resultados de reuniões virtuais",
+              "anm": "", "anp": "pautas no lugar das atas ainda não publicadas (out–dez)", "anvisa": "deliberações/pautas onde a ata ainda não saiu"}
+
+COMPL_DOC, PDFS_ZIP = [], []
+
 VOTO_OK = {"relator", "acompanha", "diverge", "vista", "vencido", "revisor_acompanha", "revisor_diverge", "nao_votou", "outro"}
 
 delib, votos, dirs, ags = [], [], {}, []
@@ -119,6 +150,16 @@ for ag, db in bancos():
                 dirs[(ag.upper(), m["diretor"])] = dict(cargo=m["cargo"] or "", inicio=m["inicio"] or "", fim=m["fim"] or "")
     except sqlite3.Error:
         pass
+    _R = {(str(x["numero"] or ""), x["data"]) for x in rows}
+    _cd = sum(1 for k in _R if k in LD or k[1] in LDD)
+    _loc = pdfs_locais(ag); _docs = docs_ano(ag); _pz = 0
+    for r_ in _docs:
+        if r_["url"] in _loc:
+            _pz += 1
+            PDFS_ZIP.append((ag, _loc[r_["url"]], f"documentos/{ag}/{r_.get('data') or 'sem-data'}_{re.sub(r'[^0-9A-Za-z]+', '_', str(r_.get('numero')))}_{r_.get('tipo') or 'doc'}.pdf", r_))
+    COMPL_DOC.append(dict(sigla=ag.upper(), reunioes=len(_R), com_doc=_cd, so_indice=(len(_R) - _cd) if IDX else 0,
+                          sem_doc=0 if IDX else len(_R) - _cd, fora_base=sum(1 for r_ in _docs if r_.get("na_base") is False), pdfs=_pz,
+                          motivo=MOTIVO_DOC.get(ag, "")))
     _nc, _na, _mot = completude(ag)
     _D = [d_ for d_ in delib if d_["agencia"] == ag.upper()]
     _doc = sum(1 for d_ in _D if d_["link_documento"] and d_["tipo_documento"] != "indice")
@@ -135,6 +176,8 @@ for ag in TODAS:
     sit, mot = SITUACAO_FIXA.get(ag, ("sem_banco", "há análises mas o banco não foi indexado: rode bash pipeline/ag.sh %s python3 pipeline/05_indexar.py" % ag))
     if sit == "sem_banco" and glob.glob(f"{pasta(ag)}/analise/*.analise.json"): print("AVISO:", ag, mot)
     _nc, _na, _m = completude(ag)
+    if ag in MOTIVO_DOC or ag == "anpd":
+        COMPL_DOC.append(dict(sigla=ag.upper(), reunioes=0, com_doc=0, so_indice=0, sem_doc=0, fora_base=0, pdfs=0, motivo=MOTIVO_DOC.get(ag) or mot))
     ags.append(dict(sigla=ag.upper(), ano=ANO, situacao=sit, reunioes=0, deliberacoes=0, deliberacoes_video=0, deliberacoes_ata=0, primeira="", ultima="",
                     reunioes_no_canal=_nc, analisadas=_na, faltam=_nc - _na, motivo_faltam=mot, com_link_documento=0,
                     pct_link_documento=0, pct_link_video=0))
@@ -210,9 +253,16 @@ erros de leitura no número do processo, no assunto ou no resultado.
 Sem documento oficial da reunião (motivo): ANTT (pautas/atas em portal.antt.gov.br e anttlegis, e a página
 gov.br de reuniões fora do ar); ANEEL (atas em www2.aneel.gov.br/SEI); ANAC e ANATEL (gov.br com bloqueio
 anti-robô); ANS e ANA (atas em ans.gov.br / ana.gov.br, fora do gov.br; só parte das pautas no gov.br);
-ANTAQ (atas no acervo Sophia; só pautas no gov.br).
+ANTAQ (atas no acervo Sophia; no gov.br, pautas, duas atas e resultados de reuniões virtuais).
 
-## O que NÃO está aqui (de propósito)
+""" + (f"""## Completude de documentos por agência ({ANO})
+Reuniões de diretoria de {ANO} na base (com deliberações) × documento oficial da própria reunião. «PDFs no pacote» =
+cópias locais dos PDFs oficiais em `documentos/<agência>/` (nome = data_número_tipo; a URL oficial está em
+`documentos/<agência>/indice.csv`). «Fora da base» = reuniões com documento oficial mas sem vídeo analisado.
+
+| agência | reuniões | com documento oficial | só índice | sem documento | fora da base (só documento) | PDFs no pacote | motivo |
+|---|---:|---:|---:|---:|---:|---:|---|
+""" + "\n".join(f"| {c['sigla']} | {c['reunioes']} | {c['com_doc']} | {c['so_indice']} | {c['sem_doc']} | {c['fora_base']} | {c['pdfs']} | {c['motivo']} |" for c in COMPL_DOC) + "\n\n" if a.com_pdfs else "") + """## O que NÃO está aqui (de propósito)
 Falas, trechos literais, justificativas, resumos, análises, perfis de diretores, previsões, temas, eventos e
 qualquer dado de cliente. Outros anos, a série desde 2018 e as análises ficam no serviço contratado.
 
@@ -221,11 +271,19 @@ Dados levantados das sessões públicas e das atas; nomes, números de processo 
 Conferência por amostra: concordância de votos por diretor de cerca de 90–95%. **Conferir sempre no documento oficial.**
 """
 os.makedirs("exportacoes_iris", exist_ok=True)
-saida = f"exportacoes_iris/iris_gostinho_{ANO}_{hoje}.zip"
+saida = f"exportacoes_iris/iris_gostinho_{ANO}_{hoje}" + ("_com_pdfs" if a.com_pdfs else "") + ".zip"
 with zipfile.ZipFile(saida, "w", zipfile.ZIP_DEFLATED) as z:
     z.writestr("agencias.csv", csvtxt(ags, ["sigla", "ano", "situacao", "reunioes", "deliberacoes", "primeira", "ultima", "reunioes_no_canal", "analisadas", "faltam", "motivo_faltam", "com_link_documento", "deliberacoes_video", "deliberacoes_ata", "pct_link_documento", "pct_link_video"]))
     z.writestr("diretores.csv", csvtxt(dl, ["agencia", "nome", "cargo", "inicio", "fim"]))
     z.writestr("deliberacoes.csv", csvtxt(delib, list(delib[0].keys()) if delib else ["id"]))
     z.writestr("votos.csv", csvtxt(votos, ["deliberacao_id", "agencia", "diretor", "voto"]))
     z.writestr("schema.sql", SCHEMA); z.writestr("README.md", README)
+    if a.com_pdfs:
+        _por = collections.defaultdict(list)
+        for ag_, f_, dest_, r_ in PDFS_ZIP:
+            z.write(f_, dest_); _por[ag_].append(dict(arquivo=os.path.basename(dest_), numero=r_.get("numero"), data=r_.get("data"),
+                                                       tipo=r_.get("tipo"), na_base=r_.get("na_base", ""), url_oficial=r_["url"]))
+        for ag_, L_ in _por.items():
+            z.writestr(f"documentos/{ag_}/indice.csv", csvtxt(L_, ["arquivo", "numero", "data", "tipo", "na_base", "url_oficial"]))
+        print("PDFs no pacote:", len(PDFS_ZIP), dict(collections.Counter(x[0] for x in PDFS_ZIP)))
 print(saida, f"{os.path.getsize(saida)//1024} KB", "|", len(ags), "agências,", len(delib), "deliberações,", len(votos), "votos,", len(dl), "diretores")

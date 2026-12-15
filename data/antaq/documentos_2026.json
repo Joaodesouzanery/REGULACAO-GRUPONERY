@@ -1,6 +1,6 @@
 {
  "indice": "https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/reunioes-deliberativas",
- "nota": "pautas oficiais (gov.br, número da ROD conferido no PDF). Atas de 2026 ficam no acervo Sophia (sophia.antaq.gov.br, fora do gov.br; não acessível daqui); 603, 619 e 623 sem arquivo no gov.br. 2026-12-14",
+ "nota": "pautas oficiais (gov.br, número da ROD conferido no PDF). Atas de 2026 ficam no acervo Sophia (sophia.antaq.gov.br, fora do gov.br; não acessível daqui); 603, 619 e 623 sem arquivo no gov.br. 2026-12-14 | Mac: 9 documentos de data/atas_mac ligados por ligar_atas_mac.py",
  "reunioes": [
   {
    "numero": "605",
@@ -21,28 +21,90 @@
    "data": "2026-06-11",
    "url": "https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/reunioes-deliberativas/calendario-atas-e-pautas-das-reunioes/Pautada611vs5.pdf",
    "tipo": "pauta",
-   "titulo": "Pautada611vs5.pdf"
+   "titulo": "Pautada611vs5.pdf",
+   "arquivo": "data/atas_mac/antaq/nformacao_institucional_reunioes_deliberativas_calendario_atas_e_pautas_das_reunioes_Pautada611vs5_pdf_Pautada611vs5.pdf",
+   "na_base": true,
+   "fonte": "Mac (atas_mac)"
+  },
+  {
+   "numero": "612",
+   "data": "2026-06-22",
+   "url": "https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/reunioes-deliberativas/calendario-atas-e-pautas-das-reunioes/PautadaROD612_vs3.pdf",
+   "tipo": "pauta",
+   "titulo": "PautadaROD612_vs3.pdf",
+   "arquivo": "data/atas_mac/antaq/o_institucional_reunioes_deliberativas_calendario_atas_e_pautas_das_reunioes_PautadaROD612_vs3_pdf_PautadaROD612_vs3.pdf",
+   "na_base": false,
+   "fonte": "Mac (atas_mac)"
+  },
+  {
+   "numero": "613",
+   "data": "2026-07-06",
+   "url": "https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/reunioes-deliberativas/calendario-atas-e-pautas-das-reunioes/copy_of_AtaROD613.pdf",
+   "tipo": "ata",
+   "titulo": "copy_of_AtaROD613.pdf",
+   "arquivo": "data/atas_mac/antaq/o_institucional_reunioes_deliberativas_calendario_atas_e_pautas_das_reunioes_copy_of_AtaROD613_pdf_copy_of_AtaROD613.pdf",
+   "na_base": false,
+   "fonte": "Mac (atas_mac)"
+  },
+  {
+   "numero": "615",
+   "data": "2026-08-03",
+   "url": "https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/reunioes-deliberativas/calendario-atas-e-pautas-das-reunioes/AtaROD615.pdf",
+   "tipo": "ata",
+   "titulo": "AtaROD615.pdf",
+   "arquivo": "data/atas_mac/antaq/esso_a_informacao_institucional_reunioes_deliberativas_calendario_atas_e_pautas_das_reunioes_AtaROD615_pdf_AtaROD615.pdf",
+   "na_base": false,
+   "fonte": "Mac (atas_mac)"
   },
   {
    "numero": "614",
    "data": "2026-08-20",
    "url": "https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/reunioes-deliberativas/calendario-atas-e-pautas-das-reunioes/PautadaROD614_vs4.pdf",
    "tipo": "pauta",
-   "titulo": "PautadaROD614_vs4.pdf"
+   "titulo": "PautadaROD614_vs4.pdf",
+   "arquivo": "data/atas_mac/antaq/o_institucional_reunioes_deliberativas_calendario_atas_e_pautas_das_reunioes_PautadaROD614_vs4_pdf_PautadaROD614_vs4.pdf",
+   "na_base": true,
+   "fonte": "Mac (atas_mac)"
   },
   {
    "numero": "616",
    "data": "2026-08-21",
    "url": "https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/reunioes-deliberativas/calendario-atas-e-pautas-das-reunioes/PautadaROD616_vs5.pdf",
    "tipo": "pauta",
-   "titulo": "PautadaROD616_vs5.pdf"
+   "titulo": "PautadaROD616_vs5.pdf",
+   "arquivo": "data/atas_mac/antaq/o_institucional_reunioes_deliberativas_calendario_atas_e_pautas_das_reunioes_PautadaROD616_vs5_pdf_PautadaROD616_vs5.pdf",
+   "na_base": true,
+   "fonte": "Mac (atas_mac)"
+  },
+  {
+   "numero": "617",
+   "data": "2026-08-24",
+   "url": "https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/reunioes-deliberativas/calendario-atas-e-pautas-das-reunioes/PautadaROD617_vs6.pdf",
+   "tipo": "pauta",
+   "titulo": "PautadaROD617_vs6.pdf",
+   "arquivo": "data/atas_mac/antaq/o_institucional_reunioes_deliberativas_calendario_atas_e_pautas_das_reunioes_PautadaROD617_vs6_pdf_PautadaROD617_vs6.pdf",
+   "na_base": false,
+   "fonte": "Mac (atas_mac)"
   },
   {
    "numero": "621",
    "data": "2026-10-27",
    "url": "https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/reunioes-deliberativas/calendario-atas-e-pautas-das-reunioes/copy3_of_PautadaROD621.pdf",
    "tipo": "pauta",
-   "titulo": "copy3_of_PautadaROD621.pdf"
+   "titulo": "copy3_of_PautadaROD621.pdf",
+   "arquivo": "data/atas_mac/antaq/ional_reunioes_deliberativas_calendario_atas_e_pautas_das_reunioes_copy3_of_PautadaROD621_pdf_copy3_of_PautadaROD621.pdf",
+   "na_base": true,
+   "fonte": "Mac (atas_mac)"
+  },
+  {
+   "numero": "624",
+   "data": "2026-11-23",
+   "url": "https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/reunioes-deliberativas/calendario-atas-e-pautas-das-reunioes/resultado-das-reunioes-virtuais-da-diretoria-antigos/resultado-rod-624.pdf",
+   "tipo": "resultado",
+   "titulo": "resultado-rod-624.pdf",
+   "arquivo": "data/atas_mac/antaq/s_e_pautas_das_reunioes_resultado_das_reunioes_virtuais_da_diretoria_antigos_resultado_rod_624_pdf_resultado_rod_624.pdf",
+   "na_base": false,
+   "fonte": "Mac (atas_mac)"
   }
  ]
 }
