@@ -120,24 +120,60 @@ def escolhe(lista, base, ano, fonte="Mac (atas_mac)"):
             for n, (_, d, tp, c) in sorted(melhor.items())]
 
 
+PROC = re.compile(r"\d{5}\.\d{6}/\d{4}-\d{2}")
+DIRETORIA = re.compile(r"^\s*(\d+)\s*ª?\s*Reuni[ãa]o\s+(Extraordin[áa]ria\s+)?de\s+Diretoria\s*$", re.I)
+
+
 def ligar_antt(cands, base, ano):
-    """ANTT: nº da reunião vem do cartão do índice (atas_mac grava numero/reuniao/data_reuniao) ou do título/URL.
-    Só «Reunião de Diretoria» (ordinária/extraordinária) casa com a base; deliberativa eletrônica e administrativa
-    têm numeração própria e ficam de fora da ligação."""
-    lista = []
+    """ANTT: só «Nª Reunião (Extraordinária) de Diretoria» (cartão do índice gravado por atas_mac.py).
+    Fora: deliberativa eletrônica, administrativa e votos de diretor. Documento principal = ata, senão pauta;
+    pauta (quando há ata) e deliberações vão em «extras»; deliberação ligada ao item pelo nº de processo (pdftotext).
+    Os PDFs usados são copiados para data/atas_pdf/ (+ indice.json), fora de data/atas_mac/ (não versionado)."""
+    import shutil
+    db = f"{pasta('antt')}/regulacao.db"
+    itens = {}
+    if os.path.exists(db):
+        for num, proc, item in sqlite3.connect(db).execute(
+                "select r.numero, i.processo, i.item from itens i join reunioes r on r.id=i.reuniao_id where substr(r.data,1,4)=?", (ano,)):
+            for pr in PROC.findall(proc or ""): itens.setdefault((str(num), pr), item)
+    grupos = {}
     for c in cands:
-        reun = c.get("reuniao") or c["titulo"]
-        alvo = f"{reun} {c['url']}"
-        if re.search(r"eletr[ôo]nica|administrativa", alvo, re.I): continue
-        n = c.get("numero") or ""
-        if not n:
-            m = re.search(r"(\d{3,4})\s*ª?[-\s]*reuni", alvo, re.I); n = m.group(1) if m else ""
-        ext = re.search(r"(\d+)\s*ª?\s*reuni[ãa]o\s+extraordin", reun, re.I)
-        if ext: n = f"{ext.group(1)}ª Extraordinária"
-        if not n: continue
-        tp = tipo_de(f"{c['titulo']} {c['url'].rsplit('/', 1)[-1]}") or tipo_de(texto_doc(c, 1)[:400]) or "documento"
-        lista.append((n, c.get("data_reuniao", ""), tp, c))
-    return escolhe(lista, base, ano)
+        m = DIRETORIA.match(c.get("reuniao") or "")
+        if not m: continue
+        t = c["titulo"].split(" - ", 1)[-1]
+        if re.search(r"\bvoto\b", t, re.I): continue
+        n = f"{m.group(1)}ª Extraordinária" if m.group(2) else m.group(1)
+        tp = "ata" if re.match(r"ata\b", t, re.I) else "pauta" if re.match(r"pauta\b", t, re.I) else \
+             "deliberacao" if re.search(r"delibera[çc][ãa]o", t, re.I) else ""
+        if not tp: continue
+        grupos.setdefault(n, []).append((tp, c))
+    bnum = dict(base); dest = f"{RAIZ}/data/atas_pdf"; os.makedirs(dest, exist_ok=True)
+    ip = f"{dest}/indice.json"; idx = json.load(open(ip)) if os.path.exists(ip) else {}
+
+    def copia(c):
+        arq = os.path.basename(c["arquivo"]); shutil.copyfile(c["arquivo"], f"{dest}/{arq}")
+        idx[c["url"]] = dict(titulo=c["titulo"], reuniao=c.get("reuniao"), numero=c.get("numero"), data_reuniao=c.get("data_reuniao"),
+                             arquivo=arq, status="ok", origem="data/atas_mac/antt (Mac)")
+        return os.path.relpath(f"{dest}/{arq}", RAIZ)
+    out = []
+    for n, L in sorted(grupos.items()):
+        L.sort(key=lambda x: -PRIO.get(x[0], 0))
+        princ = next((x for x in L if x[0] == "ata"), None) or next((x for x in L if x[0] == "pauta"), None)
+        if not princ: continue
+        tp, c = princ
+        extras = []
+        for tp2, c2 in L:
+            if c2 is c: continue
+            e = dict(tipo=tp2, url=c2["url"], titulo=c2["titulo"], arquivo=copia(c2))
+            if tp2 == "deliberacao":
+                procs = PROC.findall(texto(c2["arquivo"], 3))
+                e["processo"] = procs[0] if procs else ""
+                e["item"] = next((itens[(n, p)] for p in procs if (n, p) in itens), "")
+            extras.append(e)
+        out.append(dict(numero=n, data=bnum.get(n) or c.get("data_reuniao") or "", url=c["url"], tipo=tp, titulo=c["titulo"],
+                        arquivo=copia(c), na_base=n in bnum, fonte="Mac (atas_mac)", extras=extras))
+    json.dump(idx, open(ip, "w"), ensure_ascii=False, indent=1)
+    return out
 
 
 def ligar_ans(cands, base, ano):
@@ -188,6 +224,17 @@ def ligar(ag, ano="2026"):
     base = reunioes_base(ag, ano)
     f_lig = {"antaq": ligar_antaq, "antt": ligar_antt, "ans": ligar_ans}.get(ag, ligar_generico)
     novos = f_lig(cands, base, ano)
+    if ag != "antt" and novos:  # data/atas_mac/ não vai ao git: copia os documentos usados para data/<ag>/atas_pdf/
+        import shutil
+        dest = f"{pasta(ag)}/atas_pdf"; os.makedirs(dest, exist_ok=True)
+        ip = f"{dest}/indice.json"; idx = json.load(open(ip)) if os.path.exists(ip) else {}
+        for x in novos:
+            src = f"{RAIZ}/{x['arquivo']}"
+            if "/atas_mac/" not in src or not os.path.exists(src): continue
+            arq = os.path.basename(src); shutil.copyfile(src, f"{dest}/{arq}")
+            idx[x["url"]] = dict(titulo=x["titulo"], numero=x["numero"], data_reuniao=x["data"], arquivo=arq, status="ok", origem=f"data/atas_mac/{ag} (Mac)")
+            x["arquivo"] = os.path.relpath(f"{dest}/{arq}", RAIZ)
+        json.dump(idx, open(ip, "w"), ensure_ascii=False, indent=1)
     f = f"{pasta(ag)}/documentos_{ano}.json"
     J = json.load(open(f)) if os.path.exists(f) else {"indice": "", "nota": "", "reunioes": []}
     R = J.setdefault("reunioes", [])

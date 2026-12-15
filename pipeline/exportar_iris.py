@@ -86,7 +86,7 @@ def pdfs_locais(ag):
         if not os.path.exists(f"{D}/indice.json"): continue
         for u, v in _j.load(open(f"{D}/indice.json")).items():
             f = f"{D}/{v.get('arquivo') or ''}"
-            if v.get("arquivo") and v.get("status", "ok") == "ok" and os.path.isfile(f) and open(f, "rb").read(4) == b"%PDF":
+            if v.get("arquivo") and v.get("status", "ok") == "ok" and os.path.isfile(f) and (open(f, "rb").read(4) == b"%PDF" or f.endswith(".html")):
                 out[u] = f
     return out
 
@@ -96,7 +96,7 @@ def docs_ano(ag):
     if not os.path.exists(f): return []
     import json as _j; return [r for r in _j.load(open(f)).get("reunioes", []) if r.get("url")]
 
-MOTIVO_DOC = {"antt": "portal.antt.gov.br exige login e a página gov.br de reuniões dá 404",
+MOTIVO_DOC = {"antt": "atas/pautas baixadas no Mac (portal.antt.gov.br) só de mai–dez (1032ª em diante); jan–abr não localizadas; a ANTT não publica deliberações avulsas da reunião de diretoria",
               "aneel": "www2.aneel.gov.br recusa a conexão até no Mac; atas só no SEI",
               "anac": "gov.br com anti-robô; nenhum documento achado (nem no Mac)",
               "anatel": "gov.br com anti-robô; nenhum documento achado (nem no Mac)",
@@ -154,9 +154,11 @@ for ag, db in bancos():
     _cd = sum(1 for k in _R if k in LD or k[1] in LDD)
     _loc = pdfs_locais(ag); _docs = docs_ano(ag); _pz = 0
     for r_ in _docs:
-        if r_["url"] in _loc:
-            _pz += 1
-            PDFS_ZIP.append((ag, _loc[r_["url"]], f"documentos/{ag}/{r_.get('data') or 'sem-data'}_{re.sub(r'[^0-9A-Za-z]+', '_', str(r_.get('numero')))}_{r_.get('tipo') or 'doc'}.pdf", r_))
+        for k_, e_ in enumerate([r_] + list(r_.get("extras") or [])):
+            if e_["url"] not in _loc: continue
+            _pz += 1; _f = _loc[e_["url"]]
+            _nome = f"{r_.get('data') or 'sem-data'}_{re.sub(r'[^0-9A-Za-z]+', '_', str(r_.get('numero')))}_{e_.get('tipo') or 'doc'}" + (f"_{k_}" if k_ else "")
+            PDFS_ZIP.append((ag, _f, f"documentos/{ag}/{_nome}{os.path.splitext(_f)[1] or '.pdf'}", dict(r_, url=e_["url"], tipo=e_.get("tipo"), principal=not k_)))
     COMPL_DOC.append(dict(sigla=ag.upper(), reunioes=len(_R), com_doc=_cd, so_indice=(len(_R) - _cd) if IDX else 0,
                           sem_doc=0 if IDX else len(_R) - _cd, fora_base=sum(1 for r_ in _docs if r_.get("na_base") is False), pdfs=_pz,
                           motivo=MOTIVO_DOC.get(ag, "")))
@@ -250,14 +252,15 @@ Votos por diretor existem só para o que foi **registrado em sessão pública tr
 em vídeo; os itens «só da ata» foram extraídos automaticamente do PDF oficial (pdftotext) e podem ter pequenos
 erros de leitura no número do processo, no assunto ou no resultado.
 
-Sem documento oficial da reunião (motivo): ANTT (pautas/atas em portal.antt.gov.br e anttlegis, e a página
-gov.br de reuniões fora do ar); ANEEL (atas em www2.aneel.gov.br/SEI); ANAC e ANATEL (gov.br com bloqueio
+Sem documento oficial da reunião (motivo): ANTT (só jan–abr: 1024ª–1031ª e 99ª extraordinária; de maio em diante
+há ata ou pauta oficial); ANEEL (atas em www2.aneel.gov.br/SEI); ANAC e ANATEL (gov.br com bloqueio
 anti-robô); ANS e ANA (atas em ans.gov.br / ana.gov.br, fora do gov.br; só parte das pautas no gov.br);
 ANTAQ (atas no acervo Sophia; no gov.br, pautas, duas atas e resultados de reuniões virtuais).
 
 """ + (f"""## Completude de documentos por agência ({ANO})
 Reuniões de diretoria de {ANO} na base (com deliberações) × documento oficial da própria reunião. «PDFs no pacote» =
-cópias locais dos PDFs oficiais em `documentos/<agência>/` (nome = data_número_tipo; a URL oficial está em
+cópias locais dos documentos oficiais (PDF; páginas de deliberações da ANS em .html) em `documentos/<agência>/`
+(nome = data_número_tipo; principal = ata, senão pauta; `principal=False` = pauta/deliberação extra; a URL oficial está em
 `documentos/<agência>/indice.csv`). «Fora da base» = reuniões com documento oficial mas sem vídeo analisado.
 
 | agência | reuniões | com documento oficial | só índice | sem documento | fora da base (só documento) | PDFs no pacote | motivo |
@@ -282,8 +285,8 @@ with zipfile.ZipFile(saida, "w", zipfile.ZIP_DEFLATED) as z:
         _por = collections.defaultdict(list)
         for ag_, f_, dest_, r_ in PDFS_ZIP:
             z.write(f_, dest_); _por[ag_].append(dict(arquivo=os.path.basename(dest_), numero=r_.get("numero"), data=r_.get("data"),
-                                                       tipo=r_.get("tipo"), na_base=r_.get("na_base", ""), url_oficial=r_["url"]))
+                                                       tipo=r_.get("tipo"), principal=r_.get("principal", True), na_base=r_.get("na_base", ""), url_oficial=r_["url"]))
         for ag_, L_ in _por.items():
-            z.writestr(f"documentos/{ag_}/indice.csv", csvtxt(L_, ["arquivo", "numero", "data", "tipo", "na_base", "url_oficial"]))
+            z.writestr(f"documentos/{ag_}/indice.csv", csvtxt(L_, ["arquivo", "numero", "data", "tipo", "principal", "na_base", "url_oficial"]))
         print("PDFs no pacote:", len(PDFS_ZIP), dict(collections.Counter(x[0] for x in PDFS_ZIP)))
 print(saida, f"{os.path.getsize(saida)//1024} KB", "|", len(ags), "agências,", len(delib), "deliberações,", len(votos), "votos,", len(dl), "diretores")

@@ -35,3 +35,8 @@ interno/
 *_folha.png
 data/*/.raiz/
 exportacoes_iris/
+
+# PDFs/HTML brutos do Mac: fora do git (ficam só os índices); os úteis vão em data/atas_pdf/ e data/<ag>/atas_pdf/
+data/atas_mac/**/*.pdf
+data/atas_mac/**/*.html
+!data/atas_mac/**/indice*.json

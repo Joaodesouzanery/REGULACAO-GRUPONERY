@@ -195,4 +195,6 @@ if __name__ == "__main__":
         if "--ag" not in sys.argv: sys.exit("use --importar <pasta> --ag <sigla>")
         importar(sys.argv[sys.argv.index("--importar") + 1], ags[0]); sys.exit()
     for ag in ags: agencia(ag, teste)
-    print("Pronto. Agora: git add data/atas_mac && git commit -m 'Atas 2026: Mac' && git push")
+    print("Pronto. PDFs/HTML de data/atas_mac/ ficam fora do git (.gitignore); suba só os índices:")
+    print("  git add data/atas_mac/*/indice*.json && git commit -m 'Atas 2026: Mac (índices)' && git push")
+    print("No chat: pipeline/ligar_atas_mac.py copia os PDFs de reunião de diretoria usados para data/atas_pdf/ (ANTT).")
