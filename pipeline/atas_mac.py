@@ -169,6 +169,42 @@ def agencia(ag, teste):
     if not teste: json.dump(idx, open(idx_p, "w"), ensure_ascii=False, indent=1)
 
 
+SD = "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:{}"
+
+
+def anac_sd(teste, ini=4850, fim=5450):
+    """ANAC: página pública de cada reunião no sistema Santos Dumont (pauta + ata + documentos por processo).
+    Percorre os IDs, guarda a página (.html) das reuniões de ANO e os PDFs/arquivos linkados nela."""
+    D = f"{D0}/anac"; os.makedirs(D, exist_ok=True)
+    idx_p = f"{D}/indice.json"; idx = json.load(open(idx_p)) if os.path.exists(idx_p) else {}
+    n = vazios = 0
+    for i in range(ini, fim):
+        u = SD.format(i)
+        if idx.get(u, {}).get("status") == "ok": n += 1; continue
+        try: b, ct, final = get(u); time.sleep(1.5)
+        except Exception as e: print(f"  x {i} ({e})"); continue
+        htm = b.decode("utf-8", "ignore"); t = limpa(re.search(r"<title>(.*?)</title>", htm, re.S | re.I).group(1)) if "<title" in htm.lower() else ""
+        tit = next((limpa(m) for m in re.findall(r"(\d+ª\s*Reuni[ãa]o[^<]{0,160})", htm)), "")
+        if not tit: vazios += 1; continue
+        if not re.search(r"/" + ANO + r"\b|\b" + ANO + r"\b", htm[:20000]): continue
+        print(f"  {i}: {tit[:90]}")
+        if teste: n += 1; continue
+        arq = f"SD_{i}_" + re.sub(r"[^0-9A-Za-z]+", "_", tit)[:80].strip("_") + ".html"
+        open(f"{D}/{arq}", "wb").write(b)
+        idx[u] = dict(tipo="documento", titulo=tit, arquivo=arq, pagina_documento=True, id_sd=i, status="ok", data=hoje()); n += 1
+        for l, tt in links(htm, final):
+            if not re.search(r"\.pdf|apex_util\.get_blob|download|f\?p=107101:\d+.*(ATA|DOC|ARQ)", l, re.I) or idx.get(l, {}).get("status") == "ok": continue
+            try:
+                b2, ct2 = baixar(l); e = ext(b2, ct2 or "") if b2 else None
+                if e != ".pdf": continue
+                a2 = f"SD_{i}_" + re.sub(r"[^0-9A-Za-z]+", "_", tt or "doc")[:70].strip("_") + f"_{len(idx)}.pdf"
+                open(f"{D}/{a2}", "wb").write(b2)
+                idx[l] = dict(tipo="documento", titulo=f"{tit} - {tt}", reuniao=tit, arquivo=a2, id_sd=i, status="ok", data=hoje())
+            except Exception: pass
+        json.dump(idx, open(idx_p, "w"), ensure_ascii=False, indent=1)
+    print(f"anac (Santos Dumont): {n} reuniões de {ANO}; {vazios} IDs vazios")
+
+
 def importar(pasta, ag):
     """Copia PDFs/HTML salvos à mão no navegador para data/atas_mac/<ag>/ e registra no indice.json (url = arquivo://nome)."""
     D = f"{D0}/{ag}"; os.makedirs(D, exist_ok=True)
@@ -194,7 +230,9 @@ if __name__ == "__main__":
     if "--importar" in sys.argv:
         if "--ag" not in sys.argv: sys.exit("use --importar <pasta> --ag <sigla>")
         importar(sys.argv[sys.argv.index("--importar") + 1], ags[0]); sys.exit()
-    for ag in ags: agencia(ag, teste)
+    for ag in ags:
+        if ag == "anac": anac_sd(teste)
+        agencia(ag, teste)
     print("Pronto. PDFs/HTML de data/atas_mac/ ficam fora do git (.gitignore); suba só os índices:")
     print("  git add data/atas_mac/*/indice*.json && git commit -m 'Atas 2026: Mac (índices)' && git push")
     print("No chat: pipeline/ligar_atas_mac.py copia os PDFs de reunião de diretoria usados para data/atas_pdf/ (ANTT).")
