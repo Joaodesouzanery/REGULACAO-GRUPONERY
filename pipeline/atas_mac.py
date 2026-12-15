@@ -29,8 +29,13 @@ def links(htm, base):
         t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(2)))).strip()
         yield urllib.parse.urljoin(base, html.unescape(m.group(1))), t
 def nome(u, t):
-    s = re.sub(r"[^0-9A-Za-z]+", "_", (t or "") + "_" + u.rsplit("/", 1)[-1])[-120:].strip("_")
-    return s if s.lower().endswith("pdf") else s + ".pdf"
+    u = re.sub(r"/(@@download/file|view)$", "", u)
+    s = re.sub(r"[^0-9A-Za-z]+", "_", (t or "") + "_" + u.rsplit("/", 1)[-1])
+    s = re.sub(r"(_pdf)+$", "", s, flags=re.I).strip("_")[-116:].strip("_")
+    return s + ".pdf"  # extensão de verdade (antes ficava «..._pdf» sem ponto)
+def outro_ano(alvo):
+    """True se o link/título cita um ano 20xx diferente de ANO (sem ano no nome: fica)."""
+    return any(y != ANO for y in re.findall(r"(?<!\d)(20\d\d)(?!\d)", alvo))
 def agencia(ag, teste):
     D = f"{D0}/{ag}"; os.makedirs(D, exist_ok=True)
     idx_p = f"{D}/indice.json"; idx = json.load(open(idx_p)) if os.path.exists(idx_p) else {}
@@ -54,7 +59,7 @@ def agencia(ag, teste):
             if not any(d in hp for d in DOM[ag]): continue
             alvo = f"{l} {t}"
             if re.search(r"\.pdf(/@@download/file|/view)?$", pu.path.lower()):
-                if CHAVE.search(alvo) and not re.search(r"20(0\d|1\d|2[0-4])", alvo): achados[l] = t  # sem ano antigo no nome; a nuvem filtra 2026 pela data/número
+                if CHAVE.search(alvo) and not outro_ano(alvo): achados[l] = t  # descarta qualquer 20xx ≠ ANO; sem ano no nome fica
             elif nv < 2 and not FORA.search(l) and (ANO in alvo or CHAVE.search(alvo)) and l not in vistos: fila.append((l, nv + 1))
     print(f"{ag}: {len(vistos)} páginas, {len(achados)} documentos de {ANO}")
     for l, t in sorted(achados.items()):
