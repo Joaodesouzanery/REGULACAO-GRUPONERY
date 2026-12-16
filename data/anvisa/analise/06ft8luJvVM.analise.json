@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "video_id": "06ft8luJvVM",
+  "fonte": "data/anvisa/analise/06ft8luJvVM.md",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "6ª Reunião Extraordinária Pública (2021)",
+  "data": "2021-04-20",
+  "formato": "extraordinária pública, transmitida pelo YouTube",
+  "presidente_da_sessao": "Antonio Barra Torres",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Alex Campos",
+   "Cristiane Gomes"
+  ],
+  "ausentes": [],
+  "observacoes": "Pauta de item único (2.5.1). Início 10:11, encerramento 11:45. Participaram também procurador-chefe, ouvidora substituta e secretária-geral."
+ },
+ "itens": [
+  {
+   "id": "2.5.1",
+   "ts": "0:05:26",
+   "processo": "25351.909293/2021-10 (número transcrito com ruído)",
+   "interessado": "Produtos Roche Químicos e Farmacêuticos S.A.",
+   "assunto": "Autorização temporária de uso emergencial, em caráter experimental, do medicamento casirivimabe + imdevimabe (anticorpos monoclonais) para tratamento de covid-19 leve a moderada em pacientes de alto risco, com 12 anos ou mais e 40 kg ou mais, sem necessidade de oxigênio",
+   "tema": [
+    "registro e autorização de medicamentos",
+    "uso emergencial covid-19",
+    "anticorpos monoclonais",
+    "farmacovigilância",
+    "boas práticas de fabricação"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora votou por deferir a autorização de uso emergencial (RDC 475/2021), limitando a validade a 12 meses (empresa pedira 24) por dados parciais de estabilidade, com uso restrito a hospitais e venda proibida ao comércio, e com exigência de continuidade dos estudos e do plano de gerenciamento de risco. Todos os demais diretores acompanharam.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "0:34:00",
+     "justificativa": "Benefício supera riscos conhecidos e potenciais; áreas técnicas (GGMED, GGFIS, GGMON) consideraram qualidade, segurança e eficácia suficientes para uso emergencial; validade limitada a 12 meses; uso restrito a hospitais; novas plantas exigem novo pedido.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:00:25",
+     "justificativa": "Voto próprio ancorado na RDC 475/2021; documentação apresentada permite avaliar segurança, eficácia e qualidade; defere o pedido nos termos da relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "1:06:59",
+     "justificativa": "Destaca o papel da Anvisa em facilitar o acesso com qualidade, segurança e eficácia; ausência de tratamento ambulatorial para pacientes de alto risco; relação benefício-risco favorável e alinhamento com FDA e EMA.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "1:21:23",
+     "justificativa": "Acompanha na íntegra o voto da relatora; destaca a segurança como inegociável e a contribuição para reduzir internações graves.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:36:53",
+     "justificativa": "Presidente da sessão; proclama o item aprovado por unanimidade. Voto não verbalizado de forma clara na legenda; atribuído por inferência.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muito ruído: nomes de medicamento, número do processo e valores podem estar errados (ex.: relator transcrito como «Miro de Freitas», «Robson Mota» para Rômison Mota, «Cristiane Jordão» para Cristiane Gomes).",
+  "Voto do Diretor-Presidente Antonio Barra Torres inferido da proclamação de unanimidade, com confiança media; mandatos.json confirma-o como Diretor-Presidente em 2021.",
+  "A transcrição só traz marcador de tempo inicial; os minutos dos votos foram obtidos do JSON de transcrição e são aproximados.",
+  "O rótulo de falantes citava Thiago Campos, mas ele não consta como presente na abertura; não foi registrado.",
+  "Apresentações técnicas (GGMED, GGFIS, GGMON) não são votos."
+ ]
+}

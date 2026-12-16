@@ -1,0 +1,666 @@
+{
+ "meta": {
+  "video_id": "bb2hY_Fk0Yk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "11",
+  "data": "2021-06-09",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Alex Campos",
+   "Cristiane Gomes"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "11ª Reunião Ordinária Pública de 2021, aberta às 9h45 e encerrada ao meio-dia e dois minutos; itens sigilosos (3.4.1.4.1 e 3.5.1.1 a 3.5.1.6) tratados na sessão reservada.",
+   "13 itens públicos deliberados (12 unânimes; no 3.3.1.1 a diretora Meiruze Freitas se declarou impedida)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.4.1.4.1",
+   "ts": "0:11:42",
+   "processo": "",
+   "interessado": "não identificado (item sigiloso)",
+   "assunto": "Requerimento de sigilo para o item 3.4.1.4.1, apreciado em sessão reservada",
+   "tema": [
+    "institucional",
+    "sigilo"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "sigilo acatado por unanimidade",
+   "resumo_voto": "Relator Alex Campos pelo acatamento do requerimento de sigilo; item e sustentação oral deliberados na sessão reservada.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, pelo acatamento do sigilo",
+     "ts": "0:11:54",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:12:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "de acordo",
+     "ts": "0:12:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "0:12:11",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha (presidente)",
+     "ts": "0:12:14",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2/2.1.3/2.4.2/2.4.3",
+   "ts": "0:15:45",
+   "processo": "25351.912101/2021-17 e 25351.912344/2021-10 (aprox.)",
+   "interessado": "Anvisa (GGFIS/GGMED)",
+   "assunto": "Abertura de processo regulatório e RDC alterando a RDC 56/2014 e a RDC 67/2016 para permitir inspeção remota temporária em centros de bioequivalência e equivalência farmacêutica",
+   "tema": [
+    "regulação normativa (RDC)",
+    "inspeção remota",
+    "bioequivalência / equivalência farmacêutica",
+    "covid-19",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dispensa de AIR e consulta pública por urgência da pandemia; inspeção remota temporária e emergencial em centros de equivalência, em linha com RDC 444/2020 e práticas de FDA e EMA; corrige omissões normativas; vigência na publicação.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "0:16:00",
+     "justificativa": "urgência da covid-19, inspeções presenciais suspensas; medida temporária e excepcional, com experiência a subsidiar futura AIR",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha na íntegra",
+     "ts": "0:27:10",
+     "justificativa": "parabeniza a relatora e a área técnica",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "0:27:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "0:27:45",
+     "justificativa": "torna possível verificar requisitos para habilitação, renovação e modificações dos centros",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "0:28:15",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.4/2.4.4",
+   "ts": "0:29:18",
+   "processo": "25351.912598/2000 (aprox., legenda)",
+   "interessado": "Anvisa (GGMED); fabricantes de medicamentos hospitalares",
+   "assunto": "Abertura de processo regulatório e RDC com critérios excepcionais e temporários para bulas e rotulagem de medicamentos de uso restrito a hospitais, clínicas, ambulatórios e atenção domiciliar (bula por QR Code/bulário eletrônico)",
+   "tema": [
+    "regulação normativa (RDC)",
+    "bulas e rotulagem",
+    "medicamentos de uso hospitalar",
+    "covid-19 / intubação",
+    "desabastecimento"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Excepcional e temporária (180 dias, prorrogável): dispensa a bula impressa nas embalagens secundárias de medicamentos de uso restrito a hospitais, com bula digital via QR Code, mantendo bula impressa para farmácias e drogarias; dispensa de AIR e consulta pública; motivo: falta de insumos de embalagem e de sedativos/relaxantes para intubação.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "0:29:30",
+     "justificativa": "facilita produção e liberação de medicamentos essenciais; bula física permanece para farmácias e drogarias; piloto para revisão regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "0:51:13",
+     "justificativa": "racionalização que favorece oferta de medicamentos no combate à covid-19",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "0:51:50",
+     "justificativa": "alinhada à digitalização e à segurança do paciente; ressalta possibilidade de bula impressa em casos específicos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o voto da relatora",
+     "ts": "0:53:20",
+     "justificativa": "medida objetiva que reduz impacto na disponibilidade de medicamentos essenciais",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente",
+     "ts": "1:00:00",
+     "justificativa": "destaca ambiente hospitalar controlado e alcance do QR Code em um país continental",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.5.1",
+   "ts": "1:03:17",
+   "processo": "25351.381810/2019-15 (aprox., legenda)",
+   "interessado": "empresa de importação e distribuição de produtos farmacêuticos (nome ilegível na legenda)",
+   "assunto": "Recurso administrativo contra indeferimento de avaliação de segurança e eficácia de propriedade funcional de magnésio (alegação para alívio de cãibras) em probióticos/novos alimentos",
+   "tema": [
+    "recursos administrativos",
+    "alimentos / suplementos alimentares",
+    "alegação de propriedade funcional",
+    "novos alimentos e ingredientes"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "recurso conhecido e desprovido; unanimidade",
+   "resumo_voto": "Alegação de alívio de cãibras aproxima o produto de medicamento; estudos insuficientes e documento da OMS juntado fora de hora; IN 28/2018 já prevê alegações para magnésio.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:03:20",
+     "justificativa": "alegação terapêutica própria de medicamento; estudos apresentados não sustentam; juntada tardia de documentos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto da relatora",
+     "ts": "1:13:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "1:14:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha",
+     "ts": "1:14:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:14:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.3.1.1",
+   "ts": "1:16:14",
+   "processo": "25351.192381/2002-65",
+   "interessado": "Belfar Ltda",
+   "assunto": "Recurso contra negativa de renovação de registro de medicamento similar (clioquinol + sulfato de gentamicina + tolnaftato + valerato de betametasona)",
+   "tema": [
+    "recursos administrativos",
+    "registro / renovação de medicamento similar",
+    "validação analítica, padrões de referência"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "recurso conhecido e desprovido; unanimidade (Meiruze Freitas impedida)",
+   "resumo_voto": "Documentos de validação juntados só no recurso não são aceitos; uso de padrão secundário/Sigma em vez de substância de referência oficial contraria a RDC 899/2003; sem ilegalidade na decisão.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:16:40",
+     "justificativa": "documentos exigidos na petição inicial não podem ser supridos em recurso; padrão secundário vedado quando há padrão oficial",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "declara impedimento",
+     "ts": "1:27:18",
+     "justificativa": "declarou-se impedida (avaliou o indeferimento da renovação)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "1:27:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "1:27:45",
+     "justificativa": "cumprimenta a relatora pelo exame da matéria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:28:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.3.1.2/3.3.1.3",
+   "ts": "1:28:14",
+   "processo": "25351.018610/2003-08 (aprox., legenda)",
+   "interessado": "GeoLab Indústria Farmacêutica S.A.",
+   "assunto": "Recursos contra indeferimento de alteração maior de excipiente e de renovação de registro do medicamento similar cloridrato de metformina 850 mg (Glicefor)",
+   "tema": [
+    "recursos administrativos",
+    "registro / renovação de medicamento similar",
+    "bioequivalência",
+    "documentação em fase recursal"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "recursos conhecidos e desprovidos; unanimidade",
+   "resumo_voto": "Estudo de bioequivalência e demais documentos exigíveis no protocolo não podem ser apresentados só na fase recursal; formulação do estudo difere da registrada; sugere nova petição ou registro como clone do genérico.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:28:46",
+     "justificativa": "documentos imprescindíveis ao protocolo não são aceitáveis em recurso (pareceres da PF/Anvisa); sem risco sanitário a justificar exceção",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "1:37:26",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "1:37:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:37:46",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:38:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.1.5.3",
+   "ts": "1:38:33",
+   "processo": "25351.086740/2019-12 (aprox., legenda)",
+   "interessado": "Vida Forte Indústria e Comércio de Produtos Naturais",
+   "assunto": "Recurso contra indeferimento de avaliação de segurança e eficácia de melatonina em suplementos alimentares para adultos",
+   "tema": [
+    "recursos administrativos",
+    "suplementos alimentares",
+    "melatonina",
+    "segurança de ingrediente"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "recurso conhecido e desprovido; unanimidade",
+   "resumo_voto": "Dossiê com lacunas sobre caracterização, impurezas e estudos toxicológicos; proposta da agência para melatonina como suplemento limita a 0,21 mg/dia (consulta pública em curso); espera-se regulamentação para dar previsibilidade.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:38:40",
+     "justificativa": "insuficiência de dados de segurança; caminho regulatório em curso (consulta pública)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "1:52:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:53:15",
+     "justificativa": "observa empresas migrando da área de medicamentos para alimentos",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:52:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:53:35",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.5.2.1",
+   "ts": "1:46:54",
+   "processo": "25351.130061/2007-26 (aprox., legenda)",
+   "interessado": "In-Derm Indústria e Comércio Ltda",
+   "assunto": "Recurso contra multa de R$ 15.000 por propaganda de produtos sem registro (revista Plástica e Beleza)",
+   "tema": [
+    "fiscalização e sanções (multa)",
+    "propaganda de produtos sem registro",
+    "produtos para saúde",
+    "recursos administrativos"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "recurso conhecido e desprovido; unanimidade",
+   "resumo_voto": "Propaganda de produtos ainda sem registro induz erro e aparência de regularidade; auto de infração regular; multa proporcional e razoável.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:47:00",
+     "justificativa": "materialidade e autoria comprovadas; propaganda antes do registro contraria a Lei 6.437/77; multa razoável",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "1:53:10",
+     "justificativa": "parabeniza o relator",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o voto do relator",
+     "ts": "1:53:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "1:53:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:53:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4.4.9.1",
+   "ts": "1:54:14",
+   "processo": "25351.435184/2020-18 (aprox., legenda)",
+   "interessado": "Zambon Laboratórios Farmacêuticos Ltda",
+   "assunto": "Análise de retirada do efeito suspensivo de recurso contra cancelamento de notificação do produto para saúde Ultra Defense (spray nasal em pó, classe II)",
+   "tema": [
+    "efeito suspensivo",
+    "produtos para saúde / notificação",
+    "recursos administrativos",
+    "cancelamento de notificação"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "efeito suspensivo mantido (retirada rejeitada); unanimidade",
+   "resumo_voto": "Efeito suspensivo é a regra (Lei 9.784 e RDC 266/2019); não há risco sanitário evidente nem queixa técnica ou evento adverso; recurso deve ser julgado no mérito.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, contrário à retirada do efeito suspensivo",
+     "ts": "1:54:20",
+     "justificativa": "sem risco sanitário evidente; diligência à área de tecnovigilância sem queixas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "2:00:00",
+     "justificativa": "ressalta responsabilidade do setor regulado em procedimentos simplificados de notificação",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "2:00:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "2:00:50",
+     "justificativa": "destaca responsabilização dos gestores dos processos",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente",
+     "ts": "2:01:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5.1.2.1",
+   "ts": "2:02:25",
+   "processo": "25351.094062/2020-77",
+   "interessado": "Fundação Ataulpho de Paiva (Liga Brasileira contra Tuberculose)",
+   "assunto": "Pedido de revisão de ato: esgotamento de estoque da vacina BCG e do produto Immuno BCG, fabricados em desacordo com boas práticas",
+   "tema": [
+    "revisão de ato",
+    "vacinas / BCG",
+    "boas práticas de fabricação",
+    "interdição de fabricação"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "pedido de revisão improcedente; unanimidade",
+   "resumo_voto": "Decisão anterior da Dicolegiada (set/2019) já negou o esgotamento; sem fato novo; lotes com validade expirada tornam o pedido prejudicado; risco à esterilidade.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, improcedência",
+     "ts": "2:02:30",
+     "justificativa": "produtos fabricados em desacordo com BPF, risco sanitário; coisa julgada administrativa; lotes vencidos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:09:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:10:00",
+     "justificativa": "parabeniza pelo voto",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "2:10:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "2:10:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.2.3.1",
+   "ts": "2:10:34",
+   "processo": "25351.166082/2000-09 (aprox., legenda)",
+   "interessado": "Irmandade da Santa Casa de Misericórdia de Porto Alegre",
+   "assunto": "Pedido de revisão de ato sobre importação excepcional de pinça de biópsia de vilo corial sem registro",
+   "tema": [
+    "revisão de ato",
+    "importação excepcional de produto sem registro",
+    "produtos para saúde"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "pedido de revisão improcedente; nova solicitação com prioridade; unanimidade",
+   "resumo_voto": "Revisão de ato não é a via adequada; produto equivalente registrado existe; novo pedido de autorização excepcional será tratado com prioridade pela área técnica.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, improcedência e prioridade para novo pedido",
+     "ts": "2:10:40",
+     "justificativa": "revisão de ato exige fato novo; via correta é nova solicitação excepcional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "2:18:47",
+     "justificativa": "parabeniza a relatora pela priorização do novo pedido",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "2:19:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha a relatora",
+     "ts": "2:19:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "2:19:22",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5.4.9.1",
+   "ts": "2:19:47",
+   "processo": "25351.330664/2020-01",
+   "interessado": "Wings Brasil Comércio Internacional Ltda",
+   "assunto": "Pedido de revisão de ato: aplicação retroativa de ampliação de prazo de validade de lote de produto",
+   "tema": [
+    "revisão de ato",
+    "prazo de validade",
+    "alimentos"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "não conhecimento; unanimidade",
+   "resumo_voto": "Esfera administrativa exaurida; sem ilegalidade ou fato novo que justifique a revisão de ato.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, não conhece",
+     "ts": "2:19:55",
+     "justificativa": "revisão de ato não é para rediscutir mérito; sem ilegalidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:21:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "2:21:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "2:21:26",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "2:21:30",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "2.1.1 e 2.4.1 (mantidos em pauta pelo presidente; não aparecem deliberados na parte pública)",
+   "relator": "não identificado",
+   "motivo": "mantidos em pauta; deliberação não identificada na legenda",
+   "ts": "0:06:51"
+  },
+  {
+   "item": "2.1.5 e 2.4.5",
+   "relator": "Alex Campos",
+   "motivo": "retirados de pauta",
+   "ts": "1:02:45"
+  },
+  {
+   "item": "3.2.1.2, 3.2.1.3 e 3.2.1.4",
+   "relator": "Meiruze Freitas",
+   "motivo": "retirados de pauta",
+   "ts": "1:03:07"
+  },
+  {
+   "item": "3.4.1.5.1 e 3.4.5.2 (recursos da Nestlé Brasil Ltda)",
+   "relator": "Alex Campos",
+   "motivo": "pedido de desistência dos recursos pela Nestlé Brasil",
+   "ts": "0:09:10"
+  },
+  {
+   "item": "4.4.2.1",
+   "relator": "Alex Campos",
+   "motivo": "retirado de pauta",
+   "ts": "1:53:58"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros: números de processo aproximados, nomes de empresas e de diretores distorcidos (Cristiane Jordão = Cristiane Gomes na lista; Robson/Romerson Mota = Rômison Mota; Mary Rose/Miro/Meiruze = Meiruze Freitas).",
+  "Presidente (Antonio Barra Torres) não é nomeado em cada voto; atribuído por inferência (vota por último) com confiança baixa/média; diretores-presidente conforme mandatos.json.",
+  "Ordem e autoria dos votos de seguidores aproximadas e ts estimados; no item 2.1.4/2.4.4 a atribuição das falas entre Mota, Cristiane Gomes e Torres é incerta.",
+  "Itens sigilosos (3.4.1.4.1 e 3.5.1.1 a 3.5.1.6) deliberados em sessão reservada, sem conteúdo na parte pública.",
+  "Na sessão a secretária-geral corrigiu: o resultado dito para o item 4.4.2.1 refere-se ao 4.4.9.1 (Zambon).",
+  "Itens 2.1.1 e 2.4.1 foram mantidos em pauta mas a legenda não permite identificar a deliberação.",
+  "Itens 3.4.1.5.1 e 3.4.5.2 (Nestlé) retirados por desistência; numeração aproximada."
+ ]
+}

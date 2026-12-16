@@ -1,0 +1,282 @@
+{
+ "meta": {
+  "video_id": "qylvkO0wsq0",
+  "fonte": "legenda automática do YouTube; sem falantes confiáveis; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "13ª Reunião Ordinária Pública de 2018 (parte 2)",
+  "data": "2019-02-28",
+  "formato": "presencial",
+  "presidente_da_sessao": "William Dib (Diretor-Presidente, inferido por mandatos.json)",
+  "diretores_presentes": [
+   "William Dib",
+   "Fernando Garcia",
+   "Renato Porto",
+   "Alessandra Soares"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Título do vídeo diz 13ª ROP de 2018 e data 2019-02-28 (cabeçalho do arquivo). Parte 2: recursos com destaque, sustentações orais; encerra às 15h08 a parte pública, seguindo parte reservada."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.1.1.5.2",
+   "ts": "0:00:25",
+   "processo": "não informado",
+   "interessado": "Ponte Brito Ltda",
+   "assunto": "Recurso administrativo contra indeferimento de autorização de funcionamento (AFE) de distribuidora de produtos para saúde; indeferimento por falta de relatório de inspeção ou documento equivalente (RDC 16/2014, arts. 15 e 18)",
+   "tema": [
+    "recursos administrativos",
+    "autorização de funcionamento de empresa (AFE)",
+    "produtos para saúde",
+    "vigilância sanitária local"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade (recurso conhecido e não provido; mantido o indeferimento)",
+   "resumo_voto": "Relator votou por conhecer e negar provimento: documentos divergentes (licença de atacadista x laudo de varejista) e laudo da vigilância municipal de Sobral (CE) apontou condições higiênico-sanitárias inadequadas para distribuição.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:07:30",
+     "justificativa": "Acompanhou o voto do relator (fala truncada na legenda).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:07:34",
+     "justificativa": "Acompanhou o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:07:37",
+     "justificativa": "Inferido como presidente da sessão; acompanhamento ouvido logo após Fernando.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.5.2",
+   "ts": "0:07:59",
+   "processo": "não informado",
+   "interessado": "Laboratórios Bago do Brasil S.A.",
+   "assunto": "Recurso administrativo contra indeferimento de ampliação de classe da autorização especial (produtos sujeitos a controle especial, importação de insumos); documento da vigilância sanitária de Colatina (ES)",
+   "tema": [
+    "recursos administrativos",
+    "autorização especial / controle especial",
+    "medicamentos"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade (recurso provido; retorna à área técnica para reforma da decisão)",
+   "resumo_voto": "Relator discordou do parecer da Coari: licença sanitária de Colatina e relatório de inspeção satisfatório atendem a RDC 16/2014; deu provimento e determinou publicar a ampliação de classe.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:12:28",
+     "justificativa": "Acompanhou.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:12:39",
+     "justificativa": "Aprovação logo após a fala de Alessandra; unanimidade declarada.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.5-a",
+   "ts": "0:12:44",
+   "processo": "não informado",
+   "interessado": "LC dos Santos Entregue (transportadora de medicamentos)",
+   "assunto": "Recurso administrativo contra indeferimento de autorização de funcionamento para transportadora de medicamentos; licença sanitária do DF apresentada como documento equivalente ao relatório de inspeção",
+   "tema": [
+    "recursos administrativos",
+    "autorização de funcionamento de empresa (AFE)",
+    "transporte de medicamentos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (recurso provido; retorna à área técnica para publicar a AFE)",
+   "resumo_voto": "A RDC 16/2014 não define documento equivalente; a licença sanitária emitida pela vigilância do DF, com competência legal (Lei 6.360/76), serve de comprovação; deu provimento ao recurso.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "0:15:27",
+     "justificativa": "Conhecer, não acompanhar a Coari e dar provimento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:15:47",
+     "justificativa": "Acompanho o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:15:49",
+     "justificativa": "Segundo acompanhamento ouvido (Dib ou Porto; atribuído ao presidente da sessão).",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.5-b",
+   "ts": "0:16:01",
+   "processo": "não informado",
+   "interessado": "CM Hospitalar S.A.",
+   "assunto": "Recurso administrativo contra indeferimento de AFE de distribuidora de produtos para saúde (mesmo fundamento do item anterior; pedido de revisão da RDC 16/2014)",
+   "tema": [
+    "recursos administrativos",
+    "autorização de funcionamento de empresa (AFE)",
+    "produtos para saúde"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (recurso provido; retorna à área técnica)",
+   "resumo_voto": "Mesmo voto do item anterior: conhecer, afastar parecer da Coari e dar provimento, publicando a AFE; pede revisão da RDC 16/2014.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "0:16:26",
+     "justificativa": "Mesmo voto da LC dos Santos; conhecer e dar provimento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:16:42",
+     "justificativa": "Acompanha o relator e reforça o pedido de revisão da RDC 16/2014 (atribuição por ordem da fala, legenda confusa).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:16:53",
+     "justificativa": "Diretor Dib também acompanha.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "destaque-interdicao",
+   "ts": "0:17:33",
+   "processo": "não informado",
+   "interessado": "Wilson Saburo Honda (pessoa física)",
+   "assunto": "Destaque: recurso contra interdição, no aeroporto de Guarulhos, de equipamento de fototerapia (Medical Health Corporation, modelo MBM 20/30) em bagagem acompanhada, para uso de terceiro com suspeita de Alzheimer (RDC 81/2008, RDC 28/2011)",
+   "tema": [
+    "recursos administrativos",
+    "importação por pessoa física",
+    "produtos para saúde",
+    "portos, aeroportos e fronteiras"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (recurso provido; desinterdição do equipamento)",
+   "resumo_voto": "Relatora entendeu haver evidência de uso próprio do paciente (relatório médico, vínculo profissional comprovado), afastou presunção de comércio e sugeriu à GGPAF revisar normas de importação por pessoa física.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "0:28:05",
+     "justificativa": "Dar provimento e desinterditar o equipamento; sugere revisão das normas pela GGPAF (relatora inferida pela fala «a relatora» e por ser destaque dela).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:28:26",
+     "justificativa": "Fernando Mendes acompanha relator (legenda).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:28:29",
+     "justificativa": "Dib acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:28:33",
+     "justificativa": "Terceira fala: tema complexo, mas sem prejuízo, pois destino inadequado seria captado pela vigilância local (autoria inferida por exclusão).",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.1.7.1",
+   "ts": "0:29:40",
+   "processo": "não informado",
+   "interessado": "Laboratório Teuto Brasileiro S.A.",
+   "assunto": "Recurso (com sustentação oral) contra indeferimento de correção de dados da base sobre o similar Colírio Teuto (nafazolina + sulfato de zinco): sulfato de zinco heptahidratado 0,3 mg/ml x anidro; referência Colírio Moura Brasil",
+   "tema": [
+    "recursos administrativos",
+    "medicamento similar",
+    "sustentação oral",
+    "equivalência com medicamento de referência"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade (voto do relator: não acompanhar o parecer da Coari/GGMED; retorno à gerência para adequar o produto ao referência)",
+   "resumo_voto": "Relator voltou a matéria à GGMED para que a empresa possa adequar o produto ao referência, já que a agência silenciou desde 2015 sobre a formulação declarada na renovação; pediu averiguação do período 2011 até hoje e revisão dos procedimentos de análise de renovação.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:47:50",
+     "justificativa": "Acompanhou (legenda: «eu acompanho»).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:47:57",
+     "justificativa": "Fernando Mendes acompanha o voto do relator.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.5.1.7.1",
+   "ts": "0:48:31",
+   "processo": "não informado",
+   "interessado": "Germed Farmacêutica Ltda (clopidogrel bissulfato, genérico Clone)",
+   "assunto": "Recurso com sustentação oral contra indeferimento de modificações pós-registro do genérico Clone por falta de declaração de vínculo ao medicamento matriz (arquivo anexado em branco)",
+   "tema": [
+    "recursos administrativos",
+    "sustentação oral",
+    "pós-registro de medicamentos",
+    "medicamento genérico"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "mantido em pauta; deliberação em reunião posterior (relatora pediu ver o físico dos documentos)",
+   "resumo_voto": "Relatora apresentou o caso e, após a sustentação oral, achou a explicação confusa e pediu à assessoria para verificar o documento original antes de decidir.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "pede vista",
+     "ts": "0:55:28",
+     "justificativa": "Manteve em pauta para verificar com a assessoria o documento físico enviado em branco; ceticismo quanto à justificativa da empresa.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: relator dos itens 3.1.1.5.2, 3.5.2 e 3.1.7.1 não identificado; ids de item são parciais.",
+  "Número de processo não dito na legenda.",
+  "Presidente da sessão inferido como William Dib (Diretor-Presidente na data) com confiança média; votos de Dib e Porto atribuídos por inferência, às vezes baixa.",
+  "O item 3.1.7.1 anuncia Fernando Garcia ('Fernando Mendes' na legenda) e Alessandra votando; os demais votos não ficaram nítidos.",
+  "Itens sigilosos e parte reservada (após 0:56) não constam do vídeo."
+ ]
+}

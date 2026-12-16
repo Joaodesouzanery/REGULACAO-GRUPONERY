@@ -1,0 +1,143 @@
+{
+ "meta": {
+  "video_id": "J9PN4yDxIc0",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "11ª Extraordinária",
+  "data": "2020-12-10",
+  "formato": "presencial/transmitida pelo portal da Anvisa",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Alessandra Soares",
+   "Meiruze Freitas",
+   "Alex Campos",
+   "Cristiane Gomes"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão curta (aberta às ~9h36, encerrada às 13h03 segundo a legenda, possivelmente erro de legenda).",
+   "Dois processos deliberados em conjunto com os itens de abertura de processo regulatório e de proposta de RDC (2.1.1/2.4.1 e 2.1.2/2.4.2), ambos aprovados por unanimidade.",
+   "Participam também a ouvidora Daniela Marreco, o procurador Fabrício e a secretária-geral Lilian Pimentel (não votam)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1.1 / 2.4.1",
+   "ts": "0:09:08",
+   "processo": "25351.938290/2020-69",
+   "interessado": "Anvisa (2ª Diretoria)",
+   "assunto": "Abertura de processo regulatório e proposta de RDC que estabelece a autorização temporária de uso emergencial, em caráter experimental, de vacinas covid-19",
+   "tema": [
+    "vacinas covid-19",
+    "uso emergencial",
+    "regulação normativa",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora propõe abertura do processo com dispensa de AIR e consulta pública por urgência, e aprovação da RDC que permite à Diretoria Colegiada conceder autorização temporária de uso emergencial experimental de vacinas covid-19, mediante requisitos mínimos de segurança, qualidade e eficácia (Guia 42/2020), pedido do fabricante e monitoramento; autorização revogada com o registro.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "0:09:41",
+     "justificativa": "urgência da pandemia; mecanismo previsto em lei e recomendado pela OMS; dispensa de AIR e consulta pública; parecer favorável da Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "aprova (vota por último)",
+     "ts": "0:50:25",
+     "justificativa": "norma oportuna e necessária; só o fabricante pode pedir; uso emergencial não é registro nem vacinação em massa",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "0:34:10",
+     "justificativa": "medida alinhada à experiência internacional; destaca farmacovigilância e desembaraço de importação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "0:42:35",
+     "justificativa": "regulamentação dá suporte operacional ao processo de autorização temporária",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "0:44:00",
+     "justificativa": "estratégia regulatória diferenciada; importância do monitoramento pela empresa e pela Anvisa",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2 / 2.4.2",
+   "ts": "0:50:43",
+   "processo": "25351.939400/2020-53",
+   "interessado": "Anvisa (3ª Diretoria); setor de produtos para diagnóstico in vitro",
+   "assunto": "Abertura de processo regulatório e RDC que dispõe, de forma extraordinária e temporária, sobre critérios e procedimentos para anuência excepcional de aplicação retroativa de ampliação de prazo de validade de produtos para diagnóstico in vitro (covid-19) registrados conforme a RDC 348/2020",
+   "tema": [
+    "produtos para diagnóstico in vitro",
+    "testes covid-19",
+    "prazo de validade",
+    "regulação normativa",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora propõe norma excepcional aplicável a produtos registrados pela RDC 348/2020 com alteração de validade já aprovada, exigindo continuidade dos estudos de estabilidade nos mesmos lotes, BPF válido, plano de gerenciamento de risco, rastreabilidade e análise de controle (preferencialmente INCQS); dispensa de AIR e consulta pública e vigência na publicação. Cita mais de 15 milhões de testes prestes a vencer e parecer da Procuradoria (206, despacho 554).",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relator, aprova",
+     "ts": "0:51:30",
+     "justificativa": "risco-benefício favorável; testagem é essencial na segunda onda; condicionantes mitigam o risco sanitário",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "1:16:00",
+     "justificativa": "solução regulatória preservando segurança e qualidade; instrução robusta com a procuradoria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:18:06",
+     "justificativa": "decisão baseada em dados de estabilidade apresentados pelo fabricante e avaliados pela Anvisa; seria difícil descartar testes ainda viáveis",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha integralmente",
+     "ts": "1:22:25",
+     "justificativa": "agência enfrenta o tema com clareza; voto específico sem dúvidas",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente (vota por último)",
+     "ts": "1:23:57",
+     "justificativa": "área técnica da 3ª Diretoria; proposta exige requisitos técnicos, não é simples revalidação",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muito ruído; números de processo (25351.938290/2020-69 e 25351.939400/2020-53) reconstituídos da fala e incertos.",
+  "Falantes inferidos; ts de votos de seguidores aproximados (confiança media).",
+  "Presidente da sessão: Antonio Barra Torres, nomeado na fala (Diretor-Presidente); a diretora Cristiane Rose Jourdan Gomes aparece como «Cristiane Jordão»/«Jordaan» na legenda; mapeada para Cristiane Gomes (mandatos.json).",
+  "O voto de Alessandra Soares cita término iminente de seu mandato e agradece à ouvidora Daniela Marreco (não é diretora votante).",
+  "Horário de encerramento na legenda (13:03) possivelmente errado."
+ ]
+}

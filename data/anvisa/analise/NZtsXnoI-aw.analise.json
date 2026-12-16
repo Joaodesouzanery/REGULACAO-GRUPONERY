@@ -1,0 +1,102 @@
+{
+ "meta": {
+  "video_id": "NZtsXnoI-aw",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "14",
+  "data": "2021-08-11",
+  "formato": "presencial/transmitida ao vivo pelo YouTube",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Cristiane Gomes",
+   "Alex Campos",
+   "Rômison Mota"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Título do vídeo: 14ª Reunião Ordinária Pública; no encerramento (1:44) o presidente diz 14ª reunião extraordinária (legenda).",
+   "Abertura com comentários do presidente sobre vacinação (7 vacinas aprovadas no Brasil) e saudação ao Dia do Advogado.",
+   "Itens 2.1.1 e 2.4.1 retirados de pauta pelo diretor Alex Campos; um único item deliberado (2.5.1), aprovado por unanimidade."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.5.1",
+   "ts": "0:11:33",
+   "processo": "25351.913779/2021-10",
+   "interessado": "Celltrion Healthcare Distribuição de Produtos Farmacêuticos do Brasil Ltda.",
+   "assunto": "Autorização temporária de uso emergencial, em caráter experimental, do medicamento Regdanvimabe (Regkirona), anticorpo monoclonal contra covid-19 leve a moderada em adultos de alto risco, sem necessidade de oxigênio",
+   "tema": [
+    "autorização de uso emergencial",
+    "covid-19",
+    "anticorpo monoclonal",
+    "medicamentos e produtos biológicos",
+    "boas práticas de fabricação",
+    "farmacovigilância"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Após apresentações das gerências-gerais de medicamentos (GGMED), inspeção (GGFIS) e monitoramento (GGMON), a relatora concluiu que os benefícios superam os riscos (redução de cerca de 72% no risco relativo de progressão no estudo de fase 3; dados in vivo adicionais sobre variantes Gama e Delta), com condicionantes: reforço da análise de risco de contaminação cruzada, nova solicitação para plantas adicionais, adequação da bula (posologia), uso restrito a hospitais sob prescrição, monitoramento e relatórios semestrais. Autorização vale até retirada ou registro sanitário.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova a autorização de uso emergencial",
+     "ts": "1:21:26",
+     "justificativa": "benefício-risco favorável; pareceres técnicos de GGMED, GGFIS e GGMON; dados in vivo reduzem incerteza sobre Gama e Delta; condicionantes de contaminação cruzada, bula e monitoramento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra o voto da relatora",
+     "ts": "1:24:26",
+     "justificativa": "benefícios superam riscos; arsenal terapêutico ainda limitado; conformidade com requisitos sanitários e plano de gerenciamento de riscos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora (entregou voto escrito para a secretaria-geral)",
+     "ts": "1:27:55",
+     "justificativa": "destaca atuação dos especialistas, plano de gerenciamento de risco em conformidade, importância da vacinação e do monitoramento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o voto da relatora",
+     "ts": "1:35:08",
+     "justificativa": "avaliação técnica multidisciplinar rigorosa; relação benefício-risco favorável; vacinas seguem como principal arma",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente o voto da relatora; proclama aprovação por unanimidade",
+     "ts": "1:39:17",
+     "justificativa": "positividade da relação risco-benefício; uso emergencial, temporário e experimental, sob monitorização rigorosa; reforça vacinação",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.1.1",
+   "por": "Alex Campos",
+   "observacao": "retirado de pauta para melhor amadurecimento da matéria e proposta de consenso da casa (1ª fala de Alex Campos, ~0:10:25)"
+  },
+  {
+   "id": "2.4.1",
+   "por": "Alex Campos",
+   "observacao": "retirado de pauta pelo diretor Alex Campos (anunciado pela secretária-geral ~0:11:26)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; termos técnicos e nomes (ex.: Regdanvimabe/Regkirona) reconstruídos pelo contexto.",
+  "Presidente da sessão: Antonio Barra Torres, identificado pelo contexto e pelo mandatos.json; o próprio texto se refere a «diretor-presidente/Torres».",
+  "ts de votos de Rômison Mota, Alex Campos e Cristiane Gomes são aproximados (início da fala).",
+  "Número do processo conforme legenda (25351.913779/2021-10); pode conter erro.",
+  "Assuntos dos itens 2.1.1 e 2.4.1 não constam da transcrição."
+ ]
+}

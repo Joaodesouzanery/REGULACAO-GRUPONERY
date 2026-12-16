@@ -1,0 +1,88 @@
+{
+ "meta": {
+  "video_id": "CigZhWJJcVA",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de Mota aproximado",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "2ª extraordinária",
+  "data": "2021-01-22",
+  "formato": "presencial/transmitida no YouTube",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Alex Campos",
+   "Cristiane Gomes"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão aberta às 15h12 com atraso de 12 minutos; encerrada às 16h36.",
+   "Item único: segundo pedido de uso emergencial da vacina Coronavac com envase pelo Instituto Butantan.",
+   "Apresentações técnicas de Gustavo Mendes (GGMED) e Fabrício Carneiro (GGFIS)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.5.1",
+   "ts": "0:15:45",
+   "processo": "expediente 02680.92116 (número parcial pela legenda)",
+   "interessado": "Instituto Butantan",
+   "assunto": "Solicitação de autorização de uso emergencial em caráter experimental da vacina covid-19 (inativada) Coronavac com envase e acondicionamento no Instituto Butantan, frasco multidose de 10 doses (4,8 milhões de doses)",
+   "tema": [
+    "autorização de uso emergencial",
+    "vacina covid-19",
+    "boas práticas de fabricação",
+    "medicamentos e produtos biológicos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovado o uso emergencial da Coronavac envasada no Butantan (importada pronta ou a granel da Sinovac/Innovac), condicionado ao termo de compromisso, estudos de estabilidade, validade provisória de 12 meses e liberação de lotes pelo INCQS.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "0:55:25",
+     "justificativa": "Relatora do voto 10/2021: aprova uso emergencial em caráter experimental com envase no Instituto Butantan (multidose, 10 doses/frasco), mantendo o termo de compromisso (estudos de imunogenicidade até 28/02/2021), com envio periódico de estabilidade e comunicação de não conformidades; benefícios superam riscos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:18:00",
+     "justificativa": "Acompanha a relatora e vota por autorizar; destaca o cumprimento de boas práticas de fabricação (certificação da Sinovac e inspeções do Butantan) e o contexto de pandemia.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "1:26:37",
+     "justificativa": "Acompanha o voto da relatora, restringindo sua análise ao recorte do envase; diz que a deliberação reflete o trabalho técnico e não é burocracia desnecessária.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "1:27:03",
+     "justificativa": "Acompanha integralmente o voto da relatora; elogia as equipes técnicas e a celeridade das análises.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:36:11",
+     "justificativa": "Presidente da sessão; acompanha integralmente a relatora; ressalta que o uso emergencial é temporário, voluntário e com termo de consentimento. Atribuição ao presidente inferida de mandatos.json (voto não nomeado na legenda).",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; nomes da Sinovac e números de processo incertos.",
+  "Voto do presidente (Barra Torres) atribuído por inferência a partir de mandatos.json (Diretor-Presidente titular desde 05/11/2020), confiança média.",
+  "Minuto do voto de Rômison Mota aproximado (legenda o chama de Robson Mota); minutos dos votos de quem acompanha a relatora são aproximados.",
+  "Item numerado 2.5.1 pela fala final; número do processo não claro na legenda."
+ ]
+}

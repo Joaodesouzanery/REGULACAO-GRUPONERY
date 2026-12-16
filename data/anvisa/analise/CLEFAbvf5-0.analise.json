@@ -1,0 +1,850 @@
+{
+ "meta": {
+  "video_id": "CLEFAbvf5-0",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa em ~0:04, 14h23, e termina em ~2:14:32, 16h37); ts de votos de seguidores aproximados; vídeo é a parte pública (1)",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "16 (ROP 16/2018; título do vídeo diz 10ª)",
+  "data": "2018-07-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Jarbas Barbosa (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Jarbas Barbosa",
+   "William Dib",
+   "Renato Porto",
+   "Alessandra Soares"
+  ],
+  "ausentes": [
+   "Fernando Garcia"
+  ],
+  "observacoes": [
+   "Parte pública da reunião ordinária; após o intervalo, parte sigilosa (parte 2, não incluída neste vídeo).",
+   "Data inferida: título traz 2019-01-17 (data de upload); conteúdo (RDC 203 vigente em 27/06, inspeção de 25 a 29/06, prazo da TPS até dia 9) e a numeração 16/2018 indicam início de julho de 2018.",
+   "Fernando Garcia (citado como Fernando Mendes) estava ausente; seu requerimento de retirada de pauta ficou sobrestado e seu item 3.2.2.1 foi mantido em pauta.",
+   "Sustentações orais: ABIHPEC (2.3.2), advogada da Collection (3.5.4.3), Excel (3.2.7.2)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "questoes-de-ordem",
+   "ts": "0:05:45",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Questões de ordem: aprovação da pauta, requerimentos de sigilo e sustentação oral (itens 3.5.4.3, 3.5.7.1, 3.5.7.2, 3.2.7.2, 3.3.5.1, 3.3.7.3) e retirada de pauta",
+   "tema": [
+    "institucional",
+    "sigilo",
+    "sustentação oral",
+    "recursos administrativos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "sigilo negado para o item 3.5.4.3 (Collection; mantida a sustentação oral) e acatado (sigilo e sustentação) para 3.5.7.1 e 3.5.7.2; requerimento de retirada de pauta do relator Fernando sobrestado por ausência dele",
+   "unanime": true,
+   "resumo_voto": "Relatora Alessandra nega sigilo no 3.5.4.3 e acata nos dois outros (Medley e outra farmacêutica); demais diretores acompanham por unanimidade.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, nega sigilo no 3.5.4.3 e acata nos 3.5.7.1/3.5.7.2",
+     "ts": "0:05:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha",
+     "ts": "0:05:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha",
+     "ts": "0:06:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha (unanimidade declarada)",
+     "ts": "0:06:03",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1",
+   "ts": "0:07:16",
+   "processo": "",
+   "interessado": "Gerência-Geral de Tecnologia de Produtos para a Saúde (GGTPS)",
+   "assunto": "Proposta de consulta pública de alteração da IN 3/2015 (agrupamento em família de produtos para diagnóstico in vitro: inclusão de sistemas, arts. 11 e 12), 30 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "produtos para saúde",
+    "diagnóstico in vitro",
+    "AIR"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovada por unanimidade (consulta pública de 30 dias)",
+   "unanime": true,
+   "resumo_voto": "Mudança por RDC 36/2015 transferiu produtos de diagnóstico in vitro para a GGTPS; propõe revogar art. 11 e ajustar art. 12 da IN 3/2015; Procuradoria favorável (parecer 44/2018); AIR conclui sem impacto regulatório relevante.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova consulta pública",
+     "ts": "0:12:47",
+     "justificativa": "cumpridas as boas práticas regulatórias; fluxo de regime comum com 30 dias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (elogia a área técnica)",
+     "ts": "0:12:59",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha (elogia a área técnica)",
+     "ts": "0:13:06",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha a relatora",
+     "ts": "0:13:27",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2.2",
+   "ts": "0:13:57",
+   "processo": "",
+   "interessado": "Gerência-Geral de Alimentos",
+   "assunto": "Proposta de consulta pública de RDC e IN sobre critérios microbiológicos de segurança e higiene para alimentos (revisão da RDC 12/2001), 60 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "alimentos",
+    "critérios microbiológicos",
+    "agenda regulatória"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "aprovada (consulta pública de 60 dias)",
+   "unanime": null,
+   "resumo_voto": "Revisão da RDC 12/2001 na agenda 2017-2020 (tema 4.3), 14 reuniões técnicas, base em UE, Codex e ICMSF; classifica critérios em segurança e higiene, inclui Listeria em prontos para consumo e Cronobacter em fórmulas infantis; parecer 61/2018 da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, aprova consulta pública de 60 dias",
+     "ts": "0:20:02",
+     "justificativa": "atualizar critérios, harmonizar com padrões internacionais e evitar enquadramento duplo de alimentos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "0:20:23",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha",
+     "ts": "0:20:31",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (não audível)",
+     "ts": "0:20:35",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:20:40",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Proposta de republicação da RDC 203/2017 (importação em caráter de excepcionalidade): trocar vacinas por imunobiológicos do PNI no art. 3º, inciso III",
+   "tema": [
+    "regulação normativa",
+    "importação excepcional",
+    "imunobiológicos",
+    "vacinas"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "aprovada",
+   "unanime": null,
+   "resumo_voto": "Correção pontual: o PNI usa também soros e imunoglobulinas, então 'vacinas' vira 'imunobiológicos'; publicação imediata.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, aprova",
+     "ts": "0:20:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "0:22:38",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha",
+     "ts": "0:22:41",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (não audível)",
+     "ts": "0:22:45",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2",
+   "ts": "0:22:54",
+   "processo": "",
+   "interessado": "Gerência de Produtos de Higiene, Cosméticos e Perfumes; ABIHPEC (sustentação oral)",
+   "assunto": "Proposta de RDC alterando a RDC 7/2015: produtos cosméticos infantis (exceto protetores solares e repelentes) passam de registro para notificação simplificada; exclui categoria bloqueadores solares e cria categoria de produtos para alisar/ondular cabelos; regras de transição",
+   "tema": [
+    "regulação normativa",
+    "cosméticos",
+    "simplificação / desburocratização",
+    "notificação vs registro",
+    "vigilância pós-mercado (cosmetovigilância)",
+    "sustentação oral"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "aprovada por unanimidade, com compromisso (proposta do diretor Dib) de a ASPLAN coordenar a cosmetovigilância e avaliar em 1 ano",
+   "unanime": true,
+   "resumo_voto": "CP aprovada na ROP 6/2018; 24 contribuições (7 válidas); transição: registros vigentes valem 5 anos; produtos de baixo risco já em notificação; sustentação oral da ABIHPEC (Renata Amaral) a favor.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, aprova",
+     "ts": "0:37:17",
+     "justificativa": "simplificar para concentrar esforços em processos de maior risco, em linha com o mercado internacional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator, pede investimento em monitoramento",
+     "ts": "0:38:15",
+     "justificativa": "reforça o modelo de monitoramento de mercado diante de eventos como o caso das fraldas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "aprova com ressalvas e condições",
+     "ts": "0:39:24",
+     "justificativa": "exige estratégia coordenada de vigilância pós-mercado (projeto P4), reavaliação em 1 ano e, se necessário, redimensionar equipes; concorda com a simplificação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "aprova, ressalva sobre divisão de responsabilidades",
+     "ts": "0:46:10",
+     "justificativa": "defende modelo pós-mercado como complementar; cosméticos como piloto; responsabilidade não só da ASPLAN, também das áreas técnicas",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta-TPS",
+   "ts": "0:52:03",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Extrapauta: pedido da indústria de rotulagem para prorrogar por 15 dias a Tomada Pública de Subsídios (rotulagem nutricional/alimentos); incluído na pauta aos 7 min",
+   "tema": [
+    "participação social",
+    "tomada pública de subsídios",
+    "rotulagem",
+    "extrapauta",
+    "prazos"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "prorrogação negada; mantido o prazo (restavam cerca de 5 dias), com flexibilidade para receber contribuições depois",
+   "unanime": true,
+   "resumo_voto": "Mais de 1.450 participantes na TPS; haverá depois consulta pública de 60 dias; prorrogar não acrescenta ao debate; compromisso de aceitar documentos posteriores.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, mantém decisão sem prorrogação",
+     "ts": "0:52:10",
+     "justificativa": "debate é longo, já há mais de 1.400 participações e virá consulta pública de 60 dias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "0:55:14",
+     "justificativa": "15 dias agora não seriam produtivos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha",
+     "ts": "0:55:29",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha, com preocupação sobre prazo e documentos",
+     "ts": "0:55:33",
+     "justificativa": "preocupação com a greve de caminhoneiros e documentos; aceita com o compromisso de receber contribuições",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.1 (bloco)",
+   "ts": "0:58:03",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recursos administrativos em bloco do relator Jarbas Barbosa: itens 3.1.1, 3.1.2, 3.1.3(1 a 3), 3.1.7.1 (conhecer e negar provimento, parecer da área) e 3.1.5.1 (não conhecimento por insubsistência do auto de infração)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "aprovados por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Votos acatam pareceres da CORES/CORIF/Coari; numeração dos itens aproximada pela legenda.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, conhece e nega provimento (exceto 3.1.5.1: não conhece)",
+     "ts": "0:58:03",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "0:58:39",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha",
+     "ts": "0:58:41",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha",
+     "ts": "0:59:26",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.2 (bloco)",
+   "ts": "0:59:50",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recursos administrativos em bloco do relator Renato Porto: 3.2.3.2 (extinção por perda de objeto), 3.2.4.1, 3.2.4.2, 3.2.8.2, 3.2.8.3, 3.2.8.4 (negar provimento), 3.2.5.1 (provimento parcial: multa ao mínimo legal de R$ 2.000), 3.2.5.3 (provimento parcial: multa reduzida), 3.2.8.1 (não conhecido por intempestividade)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "multas"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovados por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Vota conforme pareceres da área técnica e da CORES; no 3.2.5.1 considera a capacidade econômica da empresa de pequeno porte.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, conforme parecer em cada item",
+     "ts": "1:00:03",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:01:34",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:01:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:01:39",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3/3.4/3.8 (bloco Dib)",
+   "ts": "1:01:45",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recursos administrativos em bloco do relator William Dib: 3.8.1 (provimento) e 3.4.1, 3.3.4.2, 3.3.4.3, 3.3.4.4, 3.3.7.1, 3.3.7.2 (conhecer e negar provimento)",
+   "tema": [
+    "recursos administrativos"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovados",
+   "unanime": null,
+   "resumo_voto": "Acompanha a área técnica em todos.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, acompanha a área técnica",
+     "ts": "1:01:47",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:02:24",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:02:28",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:02:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.5 (bloco Alessandra)",
+   "ts": "1:02:38",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recursos administrativos em bloco da relatora Alessandra Soares (itens 3.5.4.1 a 3.5.8.12), incluindo multas mantidas e dobradas por reincidência (R$ 8 mil, 12 mil, 24 mil, 36 mil), revisão de ofício que eleva multa de R$ 75 mil para R$ 150 mil (lote de medicamento distribuído após armazenagem, empresa Bayer) e retificação de voto anterior (ROP 15, parecer 187/2018: de negar para dar provimento)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "multas",
+    "reincidência",
+    "retificação de voto",
+    "medicamentos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovados por unanimidade, inclusive a retificação de voto",
+   "unanime": true,
+   "resumo_voto": "Acata pareceres da CORIF/CORES; destaca que a decisão sobre comercialização, qualidade e segurança cabe à Anvisa; valores e numeração aproximados pela legenda.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece e nega provimento na maioria; retifica voto da ROP 15 para dar provimento",
+     "ts": "1:02:38",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha, destaca decisão técnica exclusiva da Anvisa",
+     "ts": "1:08:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha",
+     "ts": "1:08:21",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha",
+     "ts": "1:08:23",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.2.x (Luxbiotech)",
+   "ts": "1:09:50",
+   "processo": "",
+   "interessado": "Luxbiotech Farmacêutica",
+   "assunto": "Recurso de Luxbiotech Farmacêutica contra indeferimento de revalidação de registro de medicamento por pedido fora do prazo: contagem de 'primeiro semestre do último ano do quinquênio' (RDC 250/2004, Decreto 8.077/2013)",
+   "tema": [
+    "recursos administrativos",
+    "revalidação de registro",
+    "medicamentos",
+    "prazos",
+    "voto-vista",
+    "judicialização"
+   ],
+   "relator": "Fernando Garcia (relator original); voto-vista de Renato Porto",
+   "resultado": "recurso negado por maioria (prevalece o voto-vista de Renato Porto; voto do relator original, dar provimento, vencido)",
+   "unanime": false,
+   "resumo_voto": "Interpretação histórica da Anvisa: prazo conta da data de vencimento do registro, não do ano civil. Renato Porto cita 5 ações judiciais, decisão não consolidada no TRF-1, e defende manter o entendimento até o STJ se pronunciar; impacto em 6 normas.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "voto-vista: nega provimento (diverge do relator)",
+     "ts": "1:10:00",
+     "justificativa": "manter a interpretação histórica até o STJ uniformizar; alterar traria insegurança, impacto normativo e risco de lucros cessantes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "nega provimento, acompanha o voto-vista",
+     "ts": "1:21:40",
+     "justificativa": "mais prudente manter o entendimento até manifestação definitiva do STJ",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o voto-vista (antes acompanhava Fernando)",
+     "ts": "1:22:26",
+     "justificativa": "mudou após esclarecimentos da Procuradoria; registra que a lei é confusa e deveria ser revista",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o voto-vista (com pesar)",
+     "ts": "1:23:41",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "vencido (ausente; voto anterior pelo provimento, conforme relatado)",
+     "ts": "1:09:25",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.2.5.2",
+   "ts": "1:24:20",
+   "processo": "",
+   "interessado": "Hydra Plus Indústria e Comércio Ltda.",
+   "assunto": "Recurso da Hydra Plus Indústria e Comércio contra indeferimento de registro de saneante desinfetante de uso geral com glutaraldeído",
+   "tema": [
+    "recursos administrativos",
+    "saneantes",
+    "glutaraldeído",
+    "registro de produto"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "voto do relator (conhecer e negar provimento) aprovado, com recomendação para explicitar em regulamento a vedação do glutaraldeído em desinfetantes de uso geral",
+   "unanime": null,
+   "resumo_voto": "RDC 14/2007 veda glutaraldeído em desinfetante hospitalar sem tratar do uso geral; área aplica por analogia; relator nega provimento.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:24:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator (legenda traz «não acompanho», provável ruído)",
+     "ts": "1:27:46",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:27:48",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:27:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3.1 (AFE Bebedouro)",
+   "ts": "1:27:54",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recurso contra indeferimento de Autorização de Funcionamento (AFE) de distribuidora de medicamentos em Bebedouro (SP): relatório da Visa municipal sem requisitos da RDC 16/2014",
+   "tema": [
+    "recursos administrativos",
+    "autorização de funcionamento (AFE)",
+    "distribuidoras de medicamentos",
+    "vigilância sanitária local"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "recurso negado; ofício a CVS-SP e à secretaria de Bebedouro e revisão da RDC 16/2014 (aprovado, acompanhado pelos demais)",
+   "unanime": null,
+   "resumo_voto": "Relatório inspeção insuficiente (sem atividade, manual de boas práticas em elaboração); relator pede revisar relatórios usados em AFEs de distribuidoras e capacitar Visas locais.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:28:00",
+     "justificativa": "documento do município não comprova requisitos do art. 28 da RDC 16/2014; pede capacitação das visas e revisão da norma",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator (estarrecida com o relatório)",
+     "ts": "1:37:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:37:42",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator (cita caso semelhante)",
+     "ts": "1:37:48",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.3.5.2 (Gaia)",
+   "ts": "1:38:22",
+   "processo": "",
+   "interessado": "Gaia Indústria Farmacêutica Ltda.",
+   "assunto": "Recurso da Gaia Indústria Farmacêutica contra indeferimento de notificação de terceirização de etapas de produção (RDC 25/2007, superada pela RDC 234/2018)",
+   "tema": [
+    "recursos administrativos",
+    "terceirização de produção",
+    "medicamentos",
+    "RDC 234/2018"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade: conhecer e dar provimento, retorno à GGMED para reanálise",
+   "unanime": true,
+   "resumo_voto": "Indeferimento baseado em norma revogada; nova RDC 234/2018 muda o entendimento.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "1:38:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:41:33",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:41:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:41:39",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.4 (Biolab)",
+   "ts": "1:41:50",
+   "processo": "",
+   "interessado": "Biolab Sanus Farmacêutica Ltda.",
+   "assunto": "Recurso da Biolab Sanus Farmacêutica contra indeferimento de inclusão de acondicionamento blister (medicamento similar, maleato de enalapril) por estudo de estabilidade de um lote (RDC 48/2009)",
+   "tema": [
+    "recursos administrativos",
+    "registro pós-registro de medicamentos",
+    "embalagem / estabilidade",
+    "medicamentos"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado: conhecer e dar provimento, retorno à área técnica para reanálise",
+   "unanime": null,
+   "resumo_voto": "Área técnica confundiu testes de permeabilidade e selagem e não considerou o guia de perguntas e respostas da RDC 48; houve cerceamento de defesa.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "1:52:55",
+     "justificativa": "área ignorou o guia publicado e não apontou a falta de requisitos antes do recurso, cerceando a defesa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:53:23",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator (comenta excesso de normas)",
+     "ts": "1:53:28",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:53:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.5.1.1 (Rossi)",
+   "ts": "1:53:53",
+   "processo": "",
+   "interessado": "Indústria de Produtos de Limpeza Rossi",
+   "assunto": "Recurso de indústria de produtos de limpeza (Rossi) contra indeferimento de revalidação de registro de água sanitária (risco 2) por pedido fora do prazo",
+   "tema": [
+    "recursos administrativos",
+    "saneantes",
+    "revalidação de registro",
+    "intempestividade"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado: não conhecido por intempestividade; sem revisão de ofício",
+   "unanime": null,
+   "resumo_voto": "Recurso protocolado 22 dias após a publicação, fora do prazo da RDC 25/2008; isonomia; afasta a sugestão de revisão de ofício do parecer 91/2017.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, não conhece por intempestividade",
+     "ts": "1:53:53",
+     "justificativa": "prazo legal descumprido; tratar diferente violaria a isonomia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha a relatora",
+     "ts": "1:57:14",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "1:57:18",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha a relatora",
+     "ts": "1:57:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.2.7.2 (Excel)",
+   "ts": "1:57:36",
+   "processo": "",
+   "interessado": "Excel Laboratório Farmacêutico Ltda.; Farmoquímica (outra parte)",
+   "assunto": "Recurso da Excel Laboratório Farmacêutico contra indeferimento de registro de progesterona cápsula mole (mesma base de estudos de biodisponibilidade/bioequivalência de outra empresa); com sustentação oral",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos",
+    "bioequivalência",
+    "isonomia entre processos",
+    "sustentação oral"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado: conhecer e dar provimento, retorno à área técnica para aplicar a mesma decisão",
+   "unanime": null,
+   "resumo_voto": "Mesmos estudos aprovados no processo da Farmoquímica não podem ser reprovados para outra empresa; parecer da CORES acatado.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "1:57:42",
+     "justificativa": "um mesmo estudo não pode ter duas conclusões distintas da área técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:01:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:01:42",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "2:01:44",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.5.4.3 (Collection)",
+   "ts": "2:01:57",
+   "processo": "",
+   "interessado": "Collection Importação e Comércio Ltda.",
+   "assunto": "Recurso da Collection Importação e Comércio contra decisão do Diretor-Presidente que negou efeito suspensivo ao recurso contra indeferimento da revalidação do registro do kit tuberculina PPD RT23; sustentação oral da advogada Denise",
+   "tema": [
+    "recursos administrativos",
+    "efeito suspensivo",
+    "produtos para diagnóstico / tuberculina",
+    "importação",
+    "sustentação oral",
+    "reclassificação como medicamento"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "retirado de pauta pela relatora para estudo; decisão sobre efeito suspensivo mantida em tese",
+   "unanime": null,
+   "resumo_voto": "Empresa pede continuar fornecendo o kit enquanto o novo registro como medicamento tramita; inspeção na Dinamarca em 25 a 29 de junho; pedido de compra de 70 mil unidades do Ministério da Saúde; RDC 203/2017 só valeu após 27/06/2018.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, mantém entendimento sobre o efeito suspensivo, mas retira de pauta para estudar",
+     "ts": "2:12:33",
+     "justificativa": "o que se discute é o efeito suspensivo, não o mérito; vai pedir à assessoria para entender a peculiaridade do caso",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3.2.7.1/3.2.x — item de relatoria de Renato Porto retirado de pauta por ele para auxiliar a área técnica (citado como 3271)",
+   "relator": "Renato Porto",
+   "motivo": "retirado pelo relator",
+   "ts": "0:00:30"
+  },
+  {
+   "item": "3.2.2.1 — destaque do Diretor-Presidente em processo de relatoria de Fernando Garcia",
+   "relator": "Fernando Garcia",
+   "motivo": "relator ausente; mantido em pauta para a próxima reunião",
+   "ts": "1:09:25"
+  },
+  {
+   "item": "3.5.4.3 — recurso da Collection (kit tuberculina PPD)",
+   "relator": "Alessandra Soares",
+   "motivo": "retirado pela relatora para estudo; voltará em breve",
+   "ts": "2:12:44"
+  },
+  {
+   "item": "Requerimento de retirada de pauta de relatoria de Fernando Garcia (sobrestado)",
+   "relator": "Fernando Garcia",
+   "motivo": "ausência do relator",
+   "ts": "0:06:14"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: números de processo, de itens (3.x.x) e de pareceres estão parciais ou distorcidos; os blocos de recursos foram agregados em um item por relator.",
+  "A reunião aparece no título como 10ª ROP e a data do vídeo é de upload (2019-01-17); data 2018-07-03 e número 16 são inferidos do conteúdo.",
+  "Presidente da sessão: Jarbas Barbosa, nomeado no início da fala e Diretor-Presidente no período (mandatos.json, fim 2018-07-19).",
+  "Voto de Fernando Garcia no item Luxbiotech inferido do relato do voto-vista; ele não estava presente.",
+  "Votos dos diretores que apenas acompanham o relator têm ts aproximado e confiança baixa ou média; a atribuição entre Dib, Renato Porto e Jarbas nesses casos é incerta.",
+  "No item Hydra Plus a autoria do destaque (recomendação de regulamento sobre glutaraldeído) não está identificada, e a legenda traz «não acompanho» (provável ruído).",
+  "Nomes de empresas e valores de multas podem estar errados. Parte sigilosa da reunião não consta neste vídeo."
+ ]
+}

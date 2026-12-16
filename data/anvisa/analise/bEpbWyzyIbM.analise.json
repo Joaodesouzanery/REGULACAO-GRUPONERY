@@ -1,0 +1,544 @@
+{
+ "meta": {
+  "video_id": "bEpbWyzyIbM",
+  "fonte": "legenda automática do YouTube (muito ruidosa, sem marcadores de falante); falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "27",
+  "data": "2018-12-04",
+  "formato": "presencial (reunião ordinária pública da Diretoria Colegiada)",
+  "presidente_da_sessao": "William Dib (Diretor-Presidente; inferido por mandatos.json)",
+  "diretores_presentes": [
+   "William Dib",
+   "Renato Porto",
+   "Fernando Garcia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Título do vídeo: 27ª ROP de 2018; a data 2019-02-28 do cadastro é a de upload. A data real não consta na legenda: as falas indicam começo de dezembro de 2018 (prazo até 20/03/2019, quarta-feira; menção a terças-feiras); 2018-12-04 é inferência a confirmar na ata.",
+   "Sessão pública encerrada às 11h59 (2:45:56 do vídeo); em seguida começa a parte sigilosa, não transmitida.",
+   "Abertura às 9h14. A legenda cita presentes Renato Porto e Fernando Mendes (Garcia); a presidência só pode ser Dib, pelo mandatos.json.",
+   "Há um trecho de ruído (cerca de 2:29 a 2:34) sem conteúdo deliberativo."
+  ]
+ },
+ "itens": [
+  {
+   "id": "Pré-pauta (sigilo)",
+   "ts": "0:01:23",
+   "processo": "itens 3.1.6.1, 3.1.6.2, 3.1.6.3, 3.1.6.4 e 3.1.6.5 (numeração conforme a fala; legenda confusa)",
+   "interessado": "recorrentes dos itens indicados",
+   "assunto": "Requerimentos de sigilo (tempestivos e intempestivos) sobre recursos administrativos; sigilo aprovado para o item 3165 (relator Dib) e para os itens 3161 e 3162 (relator Renato Porto); negado para os intempestivos 3163 e 3164 (relator Dib)",
+   "tema": [
+    "sigilo / sessão reservada",
+    "recursos administrativos"
+   ],
+   "relator": "William Dib e Renato Porto (cada um nos seus itens)",
+   "resultado": "sigilo aprovado por unanimidade em 3165 e 3161/3162; negado em 3163/3164 por unanimidade",
+   "resumo_voto": "Dib acata o sigilo no 3165 (tempestivo) e não acata nos dois intempestivos; Renato Porto pede e obtém sessão reservada para os seus dois itens. Os demais acompanham.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova sigilo em 3165; não acata em 3163/3164",
+     "ts": "0:02:22",
+     "justificativa": "Posiciona-se por acatar o sigilo do tempestivo e por não acatar os intempestivos.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova sigilo em 3161/3162; acompanha o relator nos demais",
+     "ts": "0:03:00",
+     "justificativa": "Solicita apreciar seus dois itens em seção reservada; acompanha Dib nos requerimentos dele.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:02:30",
+     "justificativa": "Acompanha os relatores em todas as votações de sigilo.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.2.1",
+   "ts": "0:03:38",
+   "processo": "não informado",
+   "interessado": "recorrente (nome não dito)",
+   "assunto": "Requerimento de retirada de pauta apresentado pela recorrente do item 3321, considerado intempestivo; mantido em pauta",
+   "tema": [
+    "recursos administrativos",
+    "pauta"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "mantido em pauta (indeferido o requerimento de retirada)",
+   "resumo_voto": "O presidente registra que o pedido de retirada foi intempestivo e consulta o relator, que mantém o item em pauta.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, mantém em pauta",
+     "ts": "0:03:47",
+     "justificativa": "Relator mantém o item em pauta apesar do pedido da recorrente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "mantém em pauta",
+     "ts": "0:03:55",
+     "justificativa": "Presidente registra a intempestividade e mantém o item.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "não se manifesta expressamente",
+     "ts": "0:03:55",
+     "justificativa": "Sem fala identificada sobre o tema.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1",
+   "ts": "0:04:16",
+   "processo": "não informado",
+   "interessado": "GGFIS (área técnica) e GGMED",
+   "assunto": "Iniciativa regulatória: programa de inspeção e avaliação do cumprimento de boas práticas de fabricação em fabricantes internacionais de insumos farmacêuticos ativos (IFA), com base em avaliação de risco",
+   "tema": [
+    "insumos farmacêuticos ativos (IFA)",
+    "inspeção internacional / boas práticas de fabricação",
+    "iniciativa regulatória",
+    "medicamentos"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade em regime normal, com prazo até 20/03/2019 para as duas diretorias responsáveis (GGMED e GGFIS) apresentarem o trâmite conjunto",
+   "resumo_voto": "Relator vota pela aprovação, destacando a necessidade de GGFIS e GGMED atuarem em conjunto, com descompasso entre os ciclos de inspeção de 24 meses e os prazos de registro. No debate se fixou prazo de 90 dias, depois ajustado para 20/03/2019, para as duas diretorias apresentarem o trâmite.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "0:04:16",
+     "justificativa": "Relatório extenso sobre histórico (RDC 57/2009, IN 15/2009), a proposta de risco, a inspeção internacional e o modelo europeu (CEP/EDQM); alerta para o descompasso entre os programas de inspeção em ciclos de 24 meses e os prazos do registro, e pede análise de impacto regulatório conjunta com a revisão da norma de IFA.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:39:50",
+     "justificativa": "Como presidente, sugere prazo de 90 dias para as duas diretorias apresentarem o trâmite e acompanha; proclama aprovação unânime.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:39:37",
+     "justificativa": "Pergunta sobre o regime de tramitação (TPS ou consulta pública), apoia o prazo e enfatiza a integração de GGFIS e GGMED com o setor e outras autoridades; acompanha o voto do relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2",
+   "ts": "0:40:50",
+   "processo": "não informado",
+   "interessado": "COPEC/GEPEC e GGMED",
+   "assunto": "Iniciativa regulatória para revisão da RDC 38/2013 (programa de acesso expandido, uso compassivo e fornecimento de medicamento pós-estudo), harmonizando com a Resolução CNS 563/2017 (prazo de cinco anos para doenças ultrarraras)",
+   "tema": [
+    "pesquisa clínica",
+    "medicamento pós-estudo / uso compassivo",
+    "doenças ultrarraras",
+    "regime especial de tramitação",
+    "iniciativa regulatória"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade, em regime especial de tramitação (2.1.2 e 2.3.2 votados em conjunto)",
+   "resumo_voto": "Relator vota pela aprovação em regime especial: a Anvisa passa a remeter ao CNS os critérios e prazos do fornecimento pós-estudo, evitando conflito de normas; retira do texto o fornecimento pós-estudo do art. 6º e remete o art. 15 às normas do CNS.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "0:41:00",
+     "justificativa": "Fundamenta em economia processual e na competência do CNS para definir os critérios de fornecimento após o estudo; vota pela aprovação da iniciativa e da RDC em regime especial.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:53:33",
+     "justificativa": "Presidente proclama a aprovação por unanimidade dos itens 2.1.2, 2.2 e 2.3.2 em regime especial.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:53:18",
+     "justificativa": "Acompanha o relator nos dois itens (2.1.2 e 2.3.2).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2",
+   "ts": "0:40:50",
+   "processo": "não informado",
+   "interessado": "COPEC/GEPEC e GGMED",
+   "assunto": "Proposta de RDC que altera a RDC 38/2013 (acesso expandido, uso compassivo e fornecimento pós-estudo), remetendo critérios e prazos do fornecimento pós-estudo às normas do Conselho Nacional de Saúde",
+   "tema": [
+    "pesquisa clínica",
+    "medicamento pós-estudo / uso compassivo",
+    "doenças ultrarraras",
+    "regime especial de tramitação",
+    "RDC"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade, em regime especial de tramitação (2.1.2 e 2.3.2 votados em conjunto)",
+   "resumo_voto": "Relator vota pela aprovação em regime especial: a Anvisa passa a remeter ao CNS os critérios e prazos do fornecimento pós-estudo, evitando conflito de normas; retira do texto o fornecimento pós-estudo do art. 6º e remete o art. 15 às normas do CNS.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "0:41:00",
+     "justificativa": "Fundamenta em economia processual e na competência do CNS para definir os critérios de fornecimento após o estudo; vota pela aprovação da iniciativa e da RDC em regime especial.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:53:33",
+     "justificativa": "Presidente proclama a aprovação por unanimidade dos itens 2.1.2, 2.2 e 2.3.2 em regime especial.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:53:18",
+     "justificativa": "Acompanha o relator nos dois itens (2.1.2 e 2.3.2).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:53:56",
+   "processo": "não informado",
+   "interessado": "Polícia Federal (comunicou apreensões); GGMON/área técnica de controle de substâncias",
+   "assunto": "Proposta de RDC para incluir na lista F2 (psicotrópicos de uso proscrito) do anexo I da Portaria SVS/MS 344/98 as substâncias 25B-NBOMe, 25C-NBOMe e 25H-NBOMe (feniletilaminas) e variantes",
+   "tema": [
+    "substâncias controladas / Portaria 344/98",
+    "novas substâncias psicoativas",
+    "lista F2 proscritos",
+    "controle sanitário"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator vota pela inclusão na lista F2: a Polícia Federal informou apreensões e soltura de pessoas por falta de classificação nominal; a área técnica prepara classificação genérica das feniletilaminas.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "0:53:56",
+     "justificativa": "Descreve a urgência apontada pela Polícia Federal e o efeito da inclusão (proibição de produção, importação e uso, ressalvadas pesquisas autorizadas); voto pela aprovação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:00:50",
+     "justificativa": "Diz estar de acordo com o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:01:05",
+     "justificativa": "Presidente acompanha e proclama a aprovação unânime.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "1:01:18",
+   "processo": "não informado",
+   "interessado": "GGREG/Gabinete (equipe de qualidade regulatória e AIR)",
+   "assunto": "Proposta de portaria e orientação de serviço sobre diretrizes e procedimentos gerais para a melhoria da qualidade regulatória na Anvisa (ciclo regulatório, AIR, transição de dois anos com adesão voluntária)",
+   "tema": [
+    "qualidade regulatória",
+    "análise de impacto regulatório (AIR)",
+    "regulação normativa",
+    "institucional / governança"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade (portaria e orientação de serviço)",
+   "resumo_voto": "Relator vota pela aprovação da portaria e da OS; histórico: proposta pautada em 03/10/2018 com vista de Dib e depois de Fernando Mendes (Garcia), arquivamento do processo anterior, consulta interna (18/09 a 25/10) e diálogo setorial (09/11/2018), plano de implementação em sete eixos e transição de dois anos.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "1:01:18",
+     "justificativa": "Defende a aprovação: regulação melhor aumenta eficiência e investimento; ressalta a necessidade de qualificar técnicos em regulação e de comunicação; voto pela aprovação da portaria e da orientação de serviço.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:43:30",
+     "justificativa": "Acompanha o relator, parabenizando a equipe de regulação (GGREG) e o diálogo interno.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:44:34",
+     "justificativa": "Presidente proclama aprovação por decisão unânime, qualificando como grande passo; Dib havia pedido vista anterior e exigido plano de implementação.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "Recursos em bloco (Renato Porto)",
+   "ts": "1:45:08",
+   "processo": "vários (3.1.2.1 a 3.1.7.6, 3.2.4.1 a 3.2.8.x; numeração garbled na legenda)",
+   "interessado": "recorrentes diversos (GGFIS, GGMED, GGTAF e outros)",
+   "assunto": "Recursos administrativos de relatoria de Renato Porto apreciados em bloco, sem destaque nem sigilo, em regra acompanhando os pareceres da Coordenação de Recursos (COARE): maioria conheço e nego provimento; alguns dou provimento ou não conheço (ilegitimidade, intempestividade, exaurimento da esfera administrativa)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "registro de medicamentos e produtos sob vigilância sanitária"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade em bloco",
+   "resumo_voto": "Relator lê o dispositivo de cada recurso acompanhando o parecer da área técnica/COARE (nego provimento em quase todos; dou provimento em 3142 e 3175, e na GGMED o 3266; mantém advertência no 3.2.8.1; revisão da decisão no 3271).",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova (acompanha pareceres da COARE)",
+     "ts": "1:45:08",
+     "justificativa": "Lê os dispositivos item a item, mantendo em geral os pareceres das áreas.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:47:55",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:48:19",
+     "justificativa": "Presidente proclama a aprovação por unanimidade dos recursos em bloco.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "Recursos em bloco (Fernando Garcia)",
+   "ts": "1:48:26",
+   "processo": "vários (3.3.5.1, 3.3.5.2, 3.3.5.3, 3.3.7.1, 3.3.7.2, 3.3.8.1 etc.)",
+   "interessado": "recorrentes diversos (propaganda irregular, multas)",
+   "assunto": "Recursos administrativos de relatoria de Fernando Garcia em bloco: multa reduzida (de valor dobrado por reincidência) com manutenção da proibição de propaganda irregular; recursos mantidos; um recurso prejudicado por perda de objeto após decisão judicial",
+   "tema": [
+    "recursos administrativos",
+    "propaganda irregular",
+    "fiscalização e sanções (multa)"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade em bloco",
+   "resumo_voto": "Relator acompanha os pareceres da COARE: provimento parcial para reduzir a multa em 3.3.5.1 (para 17.500 reais, dobrada para 35 mil por reincidência) e 3.3.5.3 (para 15 mil reais); nego provimento em 3.3.5.2, 3.3.7.1 e 3.3.7.2 (multa de 6 mil dobrada para 12 mil); recurso 3.3.8.1 prejudicado por perda de objeto.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova (acompanha pareceres da COARE)",
+     "ts": "1:48:37",
+     "justificativa": "Lê o dispositivo de cada recurso conforme os pareceres técnicos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:50:00",
+     "justificativa": "Diz estar de acordo com o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:50:30",
+     "justificativa": "Presidente proclama aprovação em bloco.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "processo": "não informado",
+   "interessado": "Laboratório Teuto (recorrente; sustentação oral de Poliana, área de assuntos regulatórios)",
+   "tema": [
+    "recursos administrativos",
+    "insumo farmacêutico ativo (IFA)",
+    "registro de medicamentos genéricos e similares",
+    "sustentação oral"
+   ],
+   "relator": "Renato Porto",
+   "id": "3.2.6.2",
+   "ts": "1:50:58",
+   "assunto": "Recurso contra indeferimento de petição de alteração de local de fabricação do fármaco (IFA) do medicamento genérico clotrimazol creme dermatológico",
+   "resultado": "recurso indeferido (mantido o indeferimento) por unanimidade",
+   "resumo_voto": "Relator acompanha o parecer da COARE: indeferimento mantido por motivos técnicos robustos (perfil de impurezas, estabilidade incompleta, métodos analíticos não aprovados), mesmo reconhecendo parte dos argumentos da empresa.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nego provimento",
+     "ts": "2:26:00",
+     "justificativa": "Acompanha o parecer da COARE; para este IFA diz não haver discussão com o laboratório sobre os motivos de indeferimento (estabilidade completa não apresentada).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:28:50",
+     "justificativa": "Acompanha os votos do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:29:05",
+     "justificativa": "Presidente acompanha e proclama a aprovação por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "processo": "não informado",
+   "interessado": "Laboratório Teuto (recorrente; sustentação oral de Poliana, área de assuntos regulatórios)",
+   "tema": [
+    "recursos administrativos",
+    "insumo farmacêutico ativo (IFA)",
+    "registro de medicamentos genéricos e similares",
+    "sustentação oral"
+   ],
+   "relator": "Renato Porto",
+   "id": "3.2.6.4",
+   "ts": "1:50:58",
+   "assunto": "Recurso contra indeferimento (alteração de local de fabricação do IFA) referente ao medicamento similar Clotren (clotrimazol)",
+   "resultado": "recurso indeferido (mantido o indeferimento) por unanimidade",
+   "resumo_voto": "Mesmo fundamento do 3.2.6.2: parecer da COARE seguido; relator mantém o indeferimento.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nego provimento",
+     "ts": "2:26:00",
+     "justificativa": "Acompanha o parecer da COARE em 3262 e 3264.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:28:50",
+     "justificativa": "Acompanha os votos do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:29:05",
+     "justificativa": "Presidente proclama aprovação.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "processo": "não informado",
+   "interessado": "Laboratório Teuto (recorrente; sustentação oral de Poliana, área de assuntos regulatórios)",
+   "tema": [
+    "recursos administrativos",
+    "insumo farmacêutico ativo (IFA)",
+    "registro de medicamentos genéricos e similares",
+    "sustentação oral"
+   ],
+   "relator": "Renato Porto",
+   "id": "3.2.6.3",
+   "ts": "1:50:58",
+   "assunto": "Recurso contra indeferimento da renovação do registro do similar Clotren (clotrimazol) por inadequação do IFA (rota de síntese, DMF desatualizado, solventes residuais); a empresa argumenta insegurança jurídica pela análise tardia de petição de 2007. Relator retira de pauta para definir novo fluxo e propõe suspensão imediata da fabricação e comercialização do Clotren até haver IFA autorizado",
+   "resultado": "mantido em pauta para a próxima reunião (nova decisão prevista para 15 de janeiro); relator propõe e a Diretoria acompanha a suspensão cautelar de fabricação e comercialização do Clotren",
+   "resumo_voto": "Relator discute que indeferir renovação por problema de IFA coloca em xeque produtos antigos e propõe, como fluxo, suspender fabricação e comercialização até IFA autorizado; sugere reunir GGFIS e GGMED para definir o procedimento. A empresa informa ter suspendido a fabricação por conta própria e protocolará nova fonte em 2019. O texto da legenda no desfecho é ruidoso: a aprovação do indeferimento dos itens 3262 e 3264 está clara; o desfecho formal da suspensão e do 3263 foi inferido da fala do relator.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, retira da deliberação e propõe suspensão cautelar",
+     "ts": "2:15:11",
+     "justificativa": "Pede manter o 3263 em pauta para estudar o novo fluxo; sugere publicação imediata de suspensão de fabricação e comercialização do Clotren (parecer 293/2018) por o recurso ter efeito suspensivo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:28:50",
+     "justificativa": "Acompanha os votos do relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:29:05",
+     "justificativa": "Debate a sugestão, preocupa-se com prazo (15 de janeiro) e proclama a aprovação.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.2.7.5",
+   "ts": "2:35:28",
+   "processo": "não informado",
+   "interessado": "RTCG Comércio de Importação e Exportação Ltda (importadora de ameixas secas)",
+   "assunto": "Recurso contra indeferimento de licenciamento de importação (LI) de ameixas secas por laudo com resultado insatisfatório para Salmonella e Staphylococcus; relator descobre laudo posterior do LACEN com insatisfatório apenas em rotulagem, sem decisão da área técnica; devolve à área técnica",
+   "tema": [
+    "recursos administrativos",
+    "importação de alimentos",
+    "portos, aeroportos e fronteiras",
+    "fiscalização sanitária"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "devolvido à área técnica para análise do laudo do LACEN e decisão sobre a LI e a desinterdição, por unanimidade",
+   "resumo_voto": "Relator diz não poder votar algo que a área ainda não decidiu e determina que a área técnica analise o laudo do LACEN e decida sobre o licenciamento e a desinterdição da carga.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, devolve à área técnica",
+     "ts": "2:35:28",
+     "justificativa": "Reconstitui o histórico: coleta de amostra em 17/05/2018, laudo do LACEN sem decisão da área técnica; carga interditada desde então; devolve para decidir.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:45:38",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:45:45",
+     "justificativa": "Presidente proclama aprovação por unanimidade e encerra a sessão pública às 11h59.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "Item 3252, retirado de pauta por diretor que não conseguiu finalizar o voto (0:00:58 a 0:01:30 aproximadamente; relator não identificado)",
+  "Item 3.2.6.3 (renovação Clotren) mantido em pauta/adiado pelo relator para definir fluxo (ver item)"
+ ],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: números de processos, itens e pareceres estão distorcidos; a numeração dos itens segue a fala (ex.: 3262 = 3.2.6.2) e pode estar errada.",
+  "Presidente não nomeado: atribuído a William Dib (Diretor-Presidente desde out/2018, mandatos.json); confiança media.",
+  "Fernando Mendes na fala = Fernando Garcia (Fernando Mendes Garcia Neto).",
+  "Alessandra Soares e Antonio Barra Torres aparecem no rótulo de falantes inferidos, mas Barra Torres só tomou posse em 2019 e Soares não é citada nas votações: tratados como não participantes.",
+  "Os votos em bloco de recursos listam resultados item a item de forma aproximada; processos e interessados não identificáveis pela legenda.",
+  "Data da reunião inferida (2018-12-04); confirmar na ata oficial.",
+  "Minutos de votos de quem apenas acompanha o relator são aproximados.",
+  "Itens da sessão reservada (sigilo) não foram transmitidos; só os requerimentos de sigilo e o que consta no vídeo foram analisados."
+ ]
+}

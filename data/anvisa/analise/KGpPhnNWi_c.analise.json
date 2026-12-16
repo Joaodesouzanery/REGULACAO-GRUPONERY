@@ -1,0 +1,53 @@
+{
+  "meta": {"video_id": "KGpPhnNWi_c", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "27ª Reunião Ordinária Pública 2019", "data": "2019-11-19", "formato": "presencial",
+    "presidente_da_sessao": "William Dib (Diretor-Presidente; inferido)",
+    "diretores_presentes": ["William Dib", "Alessandra Soares", "Antonio Barra Torres"],
+    "ausentes": ["Fernando Garcia", "Renato Porto"],
+    "observacoes": ["Sessão iniciada às 10h17 e encerrada às 10h37.", "Fernando Garcia em missão internacional; Renato Porto ausente, com itens de sua relatoria mantidos para a próxima reunião.", "Anunciada a entrada da Anvisa como membro do comitê gestor do ICH (Singapura).", "Houve pedido de apreciação de um item em sigilo (solicitação do Ministério da Saúde), sem conteúdo na transmissão.", "Sorteio de relator para a consulta pública do item 2.3.3: sorteado Antonio Barra Torres; Dib e Porto pediram exclusão do sorteio pelo fim dos mandatos."]
+  },
+  "itens": [
+    {
+      "id": "2.3.3", "ts": "0:07:26",
+      "processo": "Voto 102/2019 (GGALI)", "interessado": "Anvisa / setor de alimentos",
+      "assunto": "Proposta de consulta pública de RDC sobre materiais metálicos em contato com alimentos (revisão da RDC 20/2007; agenda regulatória 2017/2020, tema 4.7), incluindo fim da exigência de revestimento em utensílios de cobre e gerenciamento de risco do alumínio",
+      "tema": ["regulação normativa (RDC, consulta pública, agenda regulatória)", "alimentos", "embalagens e materiais em contato com alimentos", "Mercosul"],
+      "relator": "Alessandra Soares",
+      "resultado": "Aprovada consulta pública por 60 dias",
+      "unanime": true,
+      "resumo_voto": "Relatora propõe consulta pública de 60 dias para atualizar a norma de materiais metálicos: remove barreira ao uso de cobre sem revestimento, adota gerenciamento de risco para alumínio, atualiza metodologia de ensaios de migração e corrige técnica legislativa. Aprovada por unanimidade.",
+      "votos": [
+        {"diretor": "Alessandra Soares", "voto": "relator, aprova", "ts": "0:13:20", "justificativa": "Restrição ao cobre é barreira técnica injustificada ao comércio de alimentos; ensaios de migração atuais corroem o material e não refletem o uso real; alumínio exige gerenciamento de risco.", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha o relator", "ts": "0:13:33", "justificativa": "", "confianca": "media"},
+        {"diretor": "William Dib", "voto": "acompanha o relator", "ts": "0:13:40", "justificativa": "", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2.4.3", "ts": "0:20:41",
+      "processo": "Voto 103/2019 (GGTPS)", "interessado": "Setor de equipamentos sob vigilância sanitária; organismos certificadores",
+      "assunto": "Proposta de instrução normativa que atualiza a lista de normas técnicas para certificação de conformidade de equipamentos sob vigilância sanitária (SBAC), consolidando e revogando as INs 4/2015, 22/2017 e 29/2018 (agenda regulatória 2017/2020, tema 8.7)",
+      "tema": ["regulação normativa (instrução normativa, agenda regulatória)", "produtos para saúde / equipamentos médicos", "certificação de conformidade"],
+      "relator": "Alessandra Soares",
+      "resultado": "Aprovada por unanimidade",
+      "unanime": true,
+      "resumo_voto": "Atualiza versões de normas ABNT/IEC/ISO, exclui normas sem laboratório no Brasil, inclui a ABNT NBR ISO 7176-15/2009 (cadeiras de rodas), ajusta prazos de exigibilidade e consolida as INs anteriores em uma só.",
+      "votos": [
+        {"diretor": "Alessandra Soares", "voto": "relator, aprova", "ts": "0:14:39", "justificativa": "Atende aos critérios de necessidade, conveniência e oportunidade; consolida várias INs e dá clareza às empresas da cadeia sobre as normas a cumprir.", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha o relator", "ts": "0:20:33", "justificativa": "", "confianca": "media"},
+        {"diretor": "William Dib", "voto": "acompanha o relator", "ts": "0:20:38", "justificativa": "", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "item(ns) de relatoria de Renato Porto", "motivo": "Relator ausente; itens mantidos para a próxima reunião ordinária pública."},
+    {"id": "item sigiloso (solicitação do Ministério da Saúde)", "motivo": "Pedido de apreciação em sigilo; não aparece na transmissão pública."}
+  ],
+  "limites_da_analise": [
+    "Presidente da sessão não nomeado na legenda: atribuído a William Dib (Diretor-Presidente em 2019 conforme mandatos.json; ele próprio menciona o fim de seu mandato), confiança média.",
+    "Os ts dos votos de quem só acompanha a relatora são aproximados (ordem das falas 813 s e 1233 s do vídeo).",
+    "Numeração dos itens (233 e 243) vem de legenda automática, grafada como 233 e 2431; interpretada como 2.3.3 e 2.4.3.",
+    "Voto 102/2019 e 103/2019 e siglas de áreas (GGALI, GGTPS) são leitura da legenda e podem conter erros.",
+    "Item sigiloso e itens do diretor Renato Porto não foram deliberados nesta transmissão."
+  ]
+}

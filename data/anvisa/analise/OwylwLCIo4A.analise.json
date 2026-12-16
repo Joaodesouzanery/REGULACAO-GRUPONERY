@@ -1,0 +1,592 @@
+{
+ "meta": {
+  "video_id": "OwylwLCIo4A",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:07:39); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "21ª Reunião Ordinária Pública (ROP 21/2020)",
+  "data": "2020-11-17",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Alessandra Soares",
+   "Meiruze Freitas",
+   "Alex Campos",
+   "Cristiane Gomes"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Início 9h15, encerrada às 11h41; intervalo de 10 minutos.",
+   "Primeira reunião com os diretores Cristiane Gomes e Alex Campos; Meiruze Freitas já efetivada como diretora titular.",
+   "Pauta alterada por unanimidade: Barra retirou 2.3.1 e 2.5.2 e manteve 3.1.3 P1 a P5; Alessandra manteve 2.5.1, 3.2.1.1 e 3.2.2.1 e retirou 3.2.1.3; Cristiane incluiu informe de relatorias e item da agenda regulatória; Meiruze e Alex sem itens.",
+   "Ouvidora Daniela Lobato pediu acesso ao circuito deliberativo (Dionnet) e reiterou a presença de ouvidor e procurador nas reuniões."
+  ]
+ },
+ "itens": [
+  {
+   "id": "informe-relatorias",
+   "ts": "0:29:10",
+   "processo": null,
+   "interessado": "Anvisa (Diretoria Colegiada)",
+   "assunto": "Informe sobre a transferência de relatorias de processos regulatórios e recursos dos ex-diretores substitutos Rômison Mota e Marcus Aurelio Araújo para Cristiane Gomes e Alex Campos (art. 14, RDC 255/2018; RDC 439/2020)",
+   "tema": [
+    "institucional",
+    "transferência de relatoria",
+    "regimento interno"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "informe, sem deliberação",
+   "resumo_voto": "Transferência automática de relatoria prevista no Regimento Interno; lista será publicada no DOU; mesmo critério aplicado a recursos administrativos.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "apresenta informe",
+     "ts": "0:29:15",
+     "confianca": "alta",
+     "justificativa": "transparência da redistribuição das relatorias"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1 e 2.4.1",
+   "ts": "0:33:08",
+   "processo": "25351.930054/2020-36",
+   "interessado": "Anvisa (GGTES/Diretoria 1)",
+   "assunto": "Abertura de processo administrativo de regulação e proposta de RDC que altera a RDC 330/2019 e as INs 52 a 59/2019 (serviços de radiologia diagnóstica ou intervencionista), para adequação ao Decreto 10.229/2020; prorrogação de prazo de adequação (INs 58 e 59) em 24 meses",
+   "tema": [
+    "regulação normativa (RDC)",
+    "radiologia diagnóstica / serviços de saúde",
+    "Lei da Liberdade Econômica / Decreto 10.229",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ajustes de terminologia e parâmetros para alinhar normas ABNT/IEC; dispensa de consulta pública e AIR por baixo impacto e revisão sem alteração de mérito; parecer favorável da Procuradoria (184/2020).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "0:38:40",
+     "confianca": "alta",
+     "justificativa": "adequação ao Decreto 10.229/2020 com ajustes de baixo impacto; sem consulta pública nem AIR; prorroga prazo de adequação das INs 58 e 59"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "0:39:05",
+     "confianca": "alta",
+     "justificativa": "adequação normativa"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "0:39:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:39:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:39:25",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.5.1",
+   "ts": "0:39:40",
+   "processo": "25351.9XXXXX/2020 (número ilegível na legenda; voto 210/2020-DIRE2)",
+   "interessado": "Anvisa (GPBIO/GGMED)",
+   "assunto": "Abertura de processo de regulação, com dispensa de AIR e consulta pública, e proposta de Instrução Normativa sobre procedimento de submissão contínua (rolling submission) de dados técnicos para registro de vacinas covid-19",
+   "tema": [
+    "vacinas covid-19",
+    "registro de produtos biológicos",
+    "submissão contínua (rolling submission)",
+    "regulação normativa (IN)",
+    "urgência / emergência sanitária"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Procedimento exclusivo para vacinas covid-19 com DDCM protocolado e fase 3 em curso; alinha a Anvisa a FDA, EMA, Swissmedic, NMPA e OMS; vigência na publicação; dispensa de AIR e CP por urgência (Decreto 10.139/2019); parecer 179/2020 da Procuradoria favorável.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "0:49:50",
+     "confianca": "alta",
+     "justificativa": "celeridade sem abrir mão de qualidade, segurança e eficácia; procedimento exclusivo e extraordinário para vacinas covid-19, alinhado a autoridades de referência"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "0:53:00",
+     "confianca": "alta",
+     "justificativa": "marco que institucionaliza o esforço da pandemia; menos burocracia, mais eficiência; coloca a Anvisa ao lado de grandes reguladores"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha a relatora",
+     "ts": "0:55:10",
+     "confianca": "alta",
+     "justificativa": "normativa busca celeridade sem dispensar o rigor da análise técnica"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "0:55:40",
+     "confianca": "alta",
+     "justificativa": "marco regulatório em pandemia; vê como piloto possível para avaliação de novas tecnologias"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "0:56:38",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta-agenda",
+   "ts": "0:57:11",
+   "processo": "25351.936647/2020-74 (número parcialmente ilegível na legenda)",
+   "interessado": "Anvisa (GGREG)",
+   "assunto": "Consultas dirigidas à sociedade e aos demais entes do SNVS sobre 106 propostas de projetos regulatórios para a agenda regulatória 2021-2023 (23/11/2020 a 22/01/2021)",
+   "tema": [
+    "agenda regulatória",
+    "consulta dirigida",
+    "regulação normativa",
+    "participação social",
+    "institucional"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Duas consultas dirigidas por formulário eletrônico e painel, com editais de chamamento no DOU; agenda trienal organizada por projetos regulatórios, alinhada ao plano estratégico; primeiro voto da diretora.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, aprova",
+     "ts": "1:00:20",
+     "confianca": "alta",
+     "justificativa": "processo estruturado pela GGREG; proposta fundamentada em necessidade, conveniência e oportunidade"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "1:11:40",
+     "confianca": "alta",
+     "justificativa": "parabeniza pela iniciativa"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:11:55",
+     "confianca": "alta",
+     "justificativa": "importância da participação da sociedade nas demandas regulatórias"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:12:15",
+     "confianca": "alta",
+     "justificativa": "parabeniza pelo primeiro voto e pela GGREG"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "1:12:40",
+     "confianca": "media",
+     "justificativa": "elogia voto sólido e a equipe técnica da GGREG"
+    }
+   ]
+  },
+  {
+   "id": "3.1.11",
+   "ts": "1:14:20",
+   "processo": "25351.019433/2020-91 (aprox.; legenda ilegível)",
+   "interessado": "Recorrente: empresa requerente da patente de goma de mascar com canabinoide (nome ilegível na legenda; sustentação oral por Anderson Ribeiro)",
+   "assunto": "Recurso administrativo contra negativa de anuência prévia a pedido de patente de goma de mascar com canabinoide para tratamento da dor; novo julgamento em cumprimento de decisão judicial (14ª Vara Federal DF); sustentação oral",
+   "tema": [
+    "recurso administrativo",
+    "anuência prévia de patentes",
+    "cannabis / canabinoides",
+    "propriedade industrial",
+    "cumprimento de decisão judicial",
+    "sustentação oral"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "provido por unanimidade (conhecer e dar provimento; retorna à área técnica para reanálise)",
+   "resumo_voto": "Voto original (2019, Diretoria 5) negara provimento; agora entende que indeferir só porque a composição contém substâncias proscritas desconsidera as exceções da Portaria 344/98 e o uso medicinal; patente não pressupõe comercialização, que depende de registro.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "1:19:50",
+     "confianca": "alta",
+     "justificativa": "indeferimento baseado apenas em substância proscrita não contempla particularidades técnico-legais; patente não implica comercialização; reanálise pela área técnica"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "1:39:15",
+     "confianca": "alta",
+     "justificativa": "voto estruturado e exauriente, paradigmático"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "1:39:28",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:39:34",
+     "confianca": "alta",
+     "justificativa": "parabeniza pela relatoria"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:39:45",
+     "confianca": "alta",
+     "justificativa": "anuência prévia não equivale a autorização de comercialização; fora vencida no julgamento de 2019; pede que a área técnica atente ao que foi dito"
+    }
+   ]
+  },
+  {
+   "id": "3.2.1.2",
+   "ts": "2:02:13",
+   "processo": "25759.688265/2010-63 (aprox.)",
+   "interessado": "Fundação para o Remédio Popular (FURP)",
+   "assunto": "Recurso administrativo contra auto de infração sanitária por importação de oseltamivir (controle especial na Portaria 344/98) sem anuência prévia, em 2010",
+   "tema": [
+    "recurso administrativo",
+    "fiscalização e sanções (multa, auto de infração)",
+    "importação",
+    "medicamentos controlados (Portaria 344)",
+    "retroatividade de norma sancionatória"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "parcialmente provido por unanimidade",
+   "resumo_voto": "Mantém a infração: a exclusão do oseltamivir pela RDC 39/2012 não retroage em direito administrativo sancionador; reduz multa de R$ 6.000 (R$ 12.000 em dobro) para R$ 2.000 (R$ 4.000 em dobro, por reincidência).",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece e dá parcial provimento",
+     "ts": "2:02:40",
+     "confianca": "alta",
+     "justificativa": "irretroatividade de norma administrativa sancionatória; minora a multa por a FURP ser fundação pública sem fins lucrativos"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "2:08:26",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha a relatora",
+     "ts": "2:08:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "2:08:46",
+     "confianca": "alta",
+     "justificativa": "tema recorrente na Dicol, com manifestações exauridas da Procuradoria; alerta para súmula de decisão"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "2:08:58",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3 P1",
+   "ts": "2:09:26",
+   "processo": "2756.0945/2015-61 (legenda aprox.)",
+   "interessado": "Empresa Brasileira de Infraestrutura Aeroportuária (Infraero)",
+   "assunto": "Recurso administrativo contra multa de R$ 12.000 (R$ 24.000 em dobro por reincidência); preliminares de prescrição e preclusão",
+   "tema": [
+    "recurso administrativo",
+    "fiscalização e sanções (multa, auto de infração)",
+    "portos, aeroportos e fronteiras",
+    "prescrição intercorrente"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "recurso conhecido e não provido, por unanimidade",
+   "resumo_voto": "Rejeita prescrição (atos que interrompem o prazo, nota AGU) e preclusão (Lei 6.437/77 afasta o prazo de 30 dias da Lei 9.784/99); mantém a decisão pelos próprios fundamentos.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "2:09:30",
+     "confianca": "alta",
+     "justificativa": "prescrição não consumada; prazo de 30 dias da Lei 9.784/99 não se aplica à Lei 6.437/77"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "2:14:29",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha a relatora",
+     "ts": "2:14:38",
+     "confianca": "alta",
+     "justificativa": "trata-se de desvio de qualidade apontado em laudo de análise fiscal"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:14:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "2:14:57",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3 P2",
+   "ts": "2:15:12",
+   "processo": "27610.1773/2009-73 (legenda aprox.)",
+   "interessado": "Grupo RA Catering Ltda",
+   "assunto": "Recurso administrativo contra multa de R$ 4.000 por falta de informações de horário e temperatura de alimentos no transporte (RDC 2/2003, art. 11)",
+   "tema": [
+    "recurso administrativo",
+    "fiscalização e sanções (multa, auto de infração)",
+    "alimentos em aeronaves / portos, aeroportos e fronteiras"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "recurso conhecido e não provido, por unanimidade",
+   "resumo_voto": "Empresa de pequeno porte e primária; dosimetria dentro do padrão da GGPAF; mantém a decisão pelos próprios fundamentos.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "2:15:15",
+     "confianca": "alta",
+     "justificativa": "dosimetria proporcional; sem elementos novos; pede transparência dos votos publicados no SEI"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "2:20:18",
+     "confianca": "alta",
+     "justificativa": "tendo lido todo o processo, não encontra razão para não acompanhar"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha a relatora",
+     "ts": "2:20:26",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "2:20:29",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "2:20:33",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.9 P1, P2 e P3",
+   "ts": "2:21:24",
+   "processo": "25351.545571/2019-38; 25351.545553/2019-06; 25351.545591/2019-17 (legenda aprox.)",
+   "interessado": "Biocom Comercial Ltda (legenda: aioc/Bioc)",
+   "assunto": "Três recursos administrativos (julgados em conjunto; voto 214/2020-DIRE2) contra decisões da GGREC que mantiveram indeferimentos",
+   "tema": [
+    "recurso administrativo",
+    "registro de produtos",
+    "exigência não cumprida"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "recursos conhecidos e não providos, por unanimidade",
+   "resumo_voto": "Empresa repete argumentos já enfrentados, sem novas provas; mantém as decisões pelos próprios fundamentos.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "2:21:30",
+     "confianca": "alta",
+     "justificativa": "sem novas argumentações ou comprovações; art. 50, par. 1, Lei 9.784/99"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "2:23:33",
+     "confianca": "alta",
+     "justificativa": "empresa não atendeu notificação de exigência nem trouxe documentos técnicos suficientes"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha a relatora",
+     "ts": "2:23:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "2:24:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "2:24:03",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.9 P4",
+   "ts": "2:24:37",
+   "processo": "25351.555534/2019-79 (legenda aprox.)",
+   "interessado": "Neurociências Comércio e Locação de Produtos Médicos Ltda",
+   "assunto": "Recurso administrativo contra indeferimento de registro de sistema de fixação crânio-maxilo-facial (classe de risco IV), voto 213/2020-DIRE2",
+   "tema": [
+    "recurso administrativo",
+    "registro de produtos para saúde",
+    "classe de risco"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "recurso conhecido e não provido, por unanimidade",
+   "resumo_voto": "Empresa repete alegações já rebatidas; mantém a decisão pelos próprios fundamentos.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "2:24:40",
+     "confianca": "alta",
+     "justificativa": "sem novos argumentos; indeferimento mantido"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "2:27:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha a relatora",
+     "ts": "2:27:53",
+     "confianca": "media",
+     "justificativa": "legenda não registra a fala da diretora neste item; voto inferido da aprovação por unanimidade"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "2:27:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "2:28:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.2.1",
+   "ts": "2:28:14",
+   "processo": "25351.200429/2016-70 (legenda aprox.)",
+   "interessado": "VR Medical Importadora e Distribuidora de Produtos Médicos Ltda",
+   "assunto": "Recurso administrativo contra indeferimento de certificação de boas práticas de fabricação (planta na Turquia); voto 242/2020-DIRE4",
+   "tema": [
+    "recurso administrativo",
+    "boas práticas de fabricação",
+    "produtos para saúde",
+    "perda do objeto"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "recurso não provido, extinção por perda do objeto, por unanimidade",
+   "resumo_voto": "Nova solicitação de certificação em análise gera preclusão lógica; efeito suspensivo sem efeito prático; planta não demonstrou requisitos mínimos de BPF.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, nega provimento (extinção por perda do objeto)",
+     "ts": "2:28:20",
+     "confianca": "alta",
+     "justificativa": "preclusão lógica por nova solicitação em análise; art. 52 da Lei 9.784/99 subsidiariamente"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "2:31:10",
+     "confianca": "alta",
+     "justificativa": "voto muito claro"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha a relatora",
+     "ts": "2:31:15",
+     "confianca": "alta",
+     "justificativa": "não conformidades na inspeção de BPF de produtos médicos"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha a relatora",
+     "ts": "2:31:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "2:31:42",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "2.3.1",
+   "relator": "Antonio Barra Torres",
+   "motivo": "retirado de pauta pelo diretor",
+   "ts": "0:16:29"
+  },
+  {
+   "item": "2.5.2",
+   "relator": "Antonio Barra Torres",
+   "motivo": "retirado de pauta pelo diretor",
+   "ts": "0:16:29"
+  },
+  {
+   "item": "3.2.1.3 (legenda: 3213 / 3.2.13)",
+   "relator": "Alessandra Soares",
+   "motivo": "retirado de pauta pela diretora",
+   "ts": "0:20:00"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo, nomes de empresas e itens distorcidos; números marcados como aprox. ou ilegíveis não devem ser citados sem conferência.",
+  "ts de votos de quem só acompanha o relator são aproximados.",
+  "O Diretor-Presidente é nomeado na própria sessão (Antonio Barra Torres); seus votos de acompanhamento ao final de cada item (Eu também acompanho) foram atribuídos a ele com confiança media por inferência.",
+  "Itens 3.1.3 P1 a P5 foram mantidos em pauta pelo Presidente, mas não aparecem deliberados no vídeo (possível deliberação não transcrita ou em outro momento); não há dados.",
+  "A legenda de 3.2.9 P4 não registra a fala de Cristiane Gomes; seu voto foi inferido da unanimidade.",
+  "Numeração do último item (3.3.2.1 vs 3.3) incerta na legenda.",
+  "No item 3.1.11 o nome da recorrente e o número do pedido de patente estão ilegíveis; sustentação oral por Anderson Ribeiro."
+ ]
+}

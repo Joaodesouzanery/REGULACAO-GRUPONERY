@@ -1,0 +1,40 @@
+{
+  "meta": {"video_id": "9897seEdPD0", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:00:42); ts de início de cada voto conferido na transcrição", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "11ª Reunião Extraordinária Pública (2022)",
+    "data": "2022-07-13",
+    "formato": "videoconferência",
+    "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+    "diretores_presentes": ["Antonio Barra Torres", "Meiruze Freitas", "Cristiane Gomes", "Rômison Mota", "Alex Campos"],
+    "ausentes": [],
+    "observacoes": ["Sessão extraordinária de item único (2.5.1): autorização de uso emergencial da vacina Coronavac em crianças de 3 a 5 anos.", "Aberta às 14h32 e encerrada às 18h51 de 13/07/2022; mais de 3 horas são apresentações de pesquisadores (estudo do Espírito Santo, Projeto Curumim, estudos de efetividade, sociedades médicas) e das áreas técnicas da Anvisa (GGBIO, Gustavo Mendes; farmacovigilância, Elaine Capucho), sem deliberação.", "Aprovado por unanimidade, com condicionantes propostas pela relatora ao Instituto Butantan."]
+  },
+  "itens": [
+    {
+      "id": "2.5.1", "ts": "0:03:31",
+      "processo": "25351.905522/2022-83 (número lido pela legenda: 25 35 1.905 52 2/2000 21-8; incerto)",
+      "interessado": "Instituto Butantan",
+      "assunto": "Avaliação da autorização de uso emergencial da vacina Coronavac (covid-19, vírus inativado) em crianças de 3 a 5 anos de idade",
+      "tema": ["registro_medicamentos", "autorização de uso emergencial", "vacina covid-19", "população pediátrica", "farmacovigilância", "Instituto Butantan"],
+      "relator": "Meiruze Freitas",
+      "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relatora autoriza o uso emergencial da Coronavac para crianças com 3 anos ou mais, concluindo que os benefícios conhecidos e potenciais superam os riscos, apesar de limitações dos dados de eficácia; condicionantes ao Butantan: dados complementares de efetividade frente a novas variantes, avaliação da duração da proteção e acompanhamento da população pediátrica por pelo menos seis meses, vigilância ativa de eventos adversos, e autorização restrita aos lotes identificados pela Anvisa. Os demais diretores acompanham integralmente, com votos escritos complementares.",
+      "votos": [
+        {"diretor": "Meiruze Freitas", "voto": "relatora, aprova a autorização de uso emergencial com condicionantes", "ts": "3:12:57", "justificativa": "ausência de vacina ou terapia disponível para 3 e 4 anos; plataforma de vírus inativado bem estabelecida, uso extensivo em crianças na China, no Chile e acima de 6 anos no Brasil; pareceres favoráveis de sociedades médicas e da GGBIO; dados de vida real indicam benefício superior ao risco; condicionantes de monitoramento ao Butantan", "tom": "técnico e cuidadoso; pede desculpas pela extensão do voto", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha a relatora, aprova", "ts": "3:15:07", "justificativa": "benefícios superam riscos; não há vacina no Brasil para 3 e 4 anos; Coronavac já com mais de 1 bilhão de doses no mundo; estudos de efetividade do Chile; manifestação favorável de sociedades médicas (SBP, SBIm, SBI, SBPT) e Abrasco; aumento de SRAG em 2022", "confianca": "alta"},
+        {"diretor": "Alex Campos", "voto": "acompanha a relatora, aprova", "ts": "3:24:11", "justificativa": "voto escrito complementar: dados de vida real e estudos de fase 3 mostram segurança; plataforma de vírus inativado menos reatogênica; mortalidade infantil por covid-19 no Brasil e vazio de cobertura em 3 e 4 anos; Anvisa agiu de forma proativa na busca de evidências desde janeiro de 2021", "confianca": "alta"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha integralmente o voto da relatora, aprova", "ts": "3:57:06", "justificativa": "totalidade das evidências indica benefício superior ao risco, com limitações e carência de rigor regulatório tradicional; terceira solicitação do Butantan (negada em dez/2021, aprovada acima de 6 anos em jan/2022); ressalta a observância e o monitoramento rígidos das recomendações da relatora", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha integralmente o voto da relatora, aprova (vota por último, como presidente)", "ts": "4:07:10", "justificativa": "a autorização emergencial não substitui o registro (Butantan pediu registro em 08/07/2022); oferece opção aos gestores de saúde, e a incorporação ao programa de imunizações compete ao Ministério da Saúde; vacinação voluntária, decisão das famílias; Anvisa decidiu nem cedo nem tarde, com base em todas as evidências disponíveis", "tom": "institucional, enfatiza competência da Anvisa e caráter voluntário da vacinação", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros de nomes (ex.: «Miro C Freitas», «Robson Mota», «Alex Machado») e números; nomes normalizados pela lista da agência e pelo cabeçalho da sessão.",
+    "Número do processo (25351.905522/2022-83) reconstruído da legenda; incerto.",
+    "A lista de falantes inferidos no início do .md inclui nomes que não participaram (Fernando Garcia, Renato Porto, Marcus Aurelio Araújo, Frederico Fernandes, Thiago Campos); a abertura cita apenas Barra Torres, Meiruze Freitas, Cristiane Gomes, Rômison Mota e Alex Campos, adotados como presentes.",
+    "As apresentações de pesquisadores e das áreas técnicas (0:06 a ~2:55) foram lidas por varredura, sem registro de votos; a data 13/07/2022 consta do título e da abertura.",
+    "O presidente da sessão é Antonio Barra Torres (nomeado na abertura); seu voto é o último, ts de início da leitura 4:07:10 e fim aproximado 4:21:01.",
+    "ts de início de cada voto confirmado na transcrição; o início exato da leitura da relatora não foi localizado, usa-se o trecho da conclusão (3:12:57)."
+  ]
+}

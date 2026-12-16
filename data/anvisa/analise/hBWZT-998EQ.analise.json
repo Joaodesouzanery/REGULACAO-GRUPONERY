@@ -1,0 +1,77 @@
+{
+  "meta": {"video_id": "hBWZT-998EQ", "fonte": "legenda automática do YouTube; falantes inferidos (rótulos de falante do .md não confiáveis); ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "9ª Reunião Ordinária Pública (sessão da tarde)", "data": "2019-04-01", "formato": "presencial",
+    "presidente_da_sessao": "William Dib (Diretor-Presidente; inferido)",
+    "diretores_presentes": ["William Dib", "Renato Porto", "Alessandra Soares", "Fernando Garcia"],
+    "ausentes": [],
+    "observacoes": ["Sessão da tarde retomada às 14h31 e encerrada às 15h48; trata só dos itens com sustentação oral sem sigilo.", "Depois da sessão pública começaria a parte sigilosa (não transmitida).", "4 itens: 2 providos (recursos Gliclazida e Sinvax), 1 provido (Kimberly-Clark, fraldas), 1 com pedido de vista (cefalotina sódica, 3261)."]
+  },
+  "itens": [
+    {
+      "id": "3205/13252", "ts": "0:00:49",
+      "processo": "", "interessado": "Kimberly-Clark Brasil Indústria e Comércio de Produtos de Higiene Ltda. (fraldas descartáveis Turma da Mônica Tripla Proteção)",
+      "assunto": "Recurso administrativo contra a Resolução-RE 1562/2018 que suspendeu distribuição, comercialização e uso de lotes de fraldas descartáveis (suspeita de oxidação do polímero, mofo e reação cutânea)",
+      "tema": ["produtos cosméticos / higiene", "fiscalização e sanções", "recursos administrativos", "vigilância sanitária"],
+      "relator": "Renato Porto", "resultado": "recurso provido por unanimidade (suspensão afastada)",
+      "resumo_voto": "A suspensão se baseou na falta de estudos pré-clínicos e de estabilidade, mas a área técnica não analisou os estudos apresentados pela empresa nem a similaridade de polímeros; a norma de 2009 não exigia estudo de estabilidade; reclamações de 0,02% das unidades; o polímero não era mais usado desde fev/2016. Dá provimento e sugere padronizar e motivar melhor as investigações sanitárias. Na sustentação oral, a empresa diz que fez notificação voluntária em ago/2016 e que os comprovantes de recolhimento não constam dos autos.",
+      "votos": [
+        {"diretor": "Renato Porto", "voto": "relator, conhece e dá provimento ao recurso", "ts": "0:16:33", "justificativa": "decisão baseada em ausência de estudos prévios sem analisar os estudos apresentados; norma de 2009 não exigia estudo de estabilidade; baixa taxa de reclamações; fragilidades do processo investigativo", "confianca": "alta"},
+        {"diretor": "Alessandra Soares", "voto": "acompanha o relator", "ts": "0:21:28", "confianca": "media"},
+        {"diretor": "Fernando Garcia", "voto": "acompanha o relator", "ts": "0:21:31", "confianca": "media"},
+        {"diretor": "William Dib", "voto": "concorda com o relator, com ressalva sobre as queixas", "ts": "0:21:40", "justificativa": "20 mil queixas têm representação significativa e não se pode afirmar que não houve queixa; alerta à empresa para anexar comprovantes de retirada dos produtos e protocolar de novo o que não consta dos autos; vota para não repetir erros nas análises", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "34613", "ts": "0:22:30",
+      "processo": "", "interessado": "empresa recorrente (representante Marcelo Nunes dos Reis); medicamento genérico Gliclazida comprimido de liberação modificada (matriz e dois clones)",
+      "assunto": "Recursos contra o indeferimento de registro de medicamento (Resolução-RE 1843/2018) por falta de relatório de desenvolvimento do método de dissolução e de ensaio de produtos de degradação no estudo de fotoestabilidade",
+      "tema": ["registro de medicamentos genéricos", "recursos administrativos", "razoabilidade e proporcionalidade"],
+      "relator": "Alessandra Soares", "resultado": "aprovado por unanimidade (recursos providos; retorno à área técnica)",
+      "resumo_voto": "O relatório de dissolução só passou a ser obrigatório com a RDC 60/2014 (o protocolo é de 2014, sob a RDC 16/2007) e o perfil comparativo só se exige com mais de um fabricante de IFA; a avaliação de degradação existia; houve aditamentos não analisados e não foi emitida exigência. Cita precedente do voto de William Dib (reunião 18/2018, One Farma). Dá provimento e determina o retorno para análise completa.",
+      "votos": [
+        {"diretor": "Alessandra Soares", "voto": "relatora, conhece e dá provimento, com retorno à área técnica", "ts": "0:38:19", "justificativa": "indeferimento sem análise integral nem notificação de exigência viola razoabilidade e proporcionalidade (art. 38 da Lei 9.784/99; art. 15 da RDC 31/2014)", "confianca": "alta"},
+        {"diretor": "Fernando Garcia", "voto": "acompanha a relatora", "ts": "0:39:24", "confianca": "media"},
+        {"diretor": "Renato Porto", "voto": "acompanha a relatora", "ts": "0:39:30", "confianca": "media"},
+        {"diretor": "William Dib", "voto": "acompanha a relatora; aprovado por unanimidade", "ts": "0:39:37", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3261", "ts": "0:39:44",
+      "processo": "", "interessado": "Blau Farmacêutica (representantes Priscila e Ubirajara Marques); insumo farmacêutico ativo cefalotina sódica",
+      "assunto": "Recurso contra o indeferimento de registro de insumo farmacêutico ativo (cefalotina sódica) por 25 itens em desacordo com a RDC 57/2009 e a RDC 45/2013, sem exigência prévia",
+      "tema": ["registro de insumo farmacêutico ativo", "recursos administrativos", "boas práticas de fabricação"],
+      "relator": "Renato Porto", "resultado": "pedido de vista da diretora Alessandra Soares; julgamento adiado",
+      "resumo_voto": "O relator vota por conhecer e negar provimento: a empresa não contestou nenhum dos 25 itens, a documentação obrigatória não foi apresentada, as análises de medicamento, certificação de boas práticas e registro de IFA têm escopo diferente, e há outro fabricante de IFA registrado (sem risco de desabastecimento). A empresa pede retorno à área por decisões contraditórias da própria Anvisa (CBPF e inclusão do fabricante deferidos; indeferimento após 3,5 anos sem exigência).",
+      "votos": [
+        {"diretor": "Renato Porto", "voto": "relator, conhece e nega provimento", "ts": "0:51:52", "justificativa": "25 itens não contestados; escopo normativo diferente; sem ilegalidade nem erro técnico; mantém o voto após a sustentação oral", "confianca": "alta"},
+        {"diretor": "Alessandra Soares", "voto": "pede vista", "ts": "1:05:21", "confianca": "alta"},
+        {"diretor": "Fernando Garcia", "voto": "não votou (aguarda vista)", "ts": "1:05:28", "confianca": "baixa"},
+        {"diretor": "William Dib", "voto": "concede a vista; item aguarda decisão futura", "ts": "1:05:28", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3262", "ts": "1:05:38",
+      "processo": "", "interessado": "Blau Farmacêutica (mesmos representantes); medicamento similar Sinvax (sinvastatina)",
+      "assunto": "Recurso contra o indeferimento de renovação de registro de medicamento similar por falta de relatório periódico de farmacovigilância (RPF) do período de cinco anos (RDC 60/2014 e RDC 200/2014)",
+      "tema": ["renovação de registro de medicamento similar", "farmacovigilância", "recursos administrativos", "regulação normativa"],
+      "relator": "Renato Porto", "resultado": "aprovado por unanimidade (recurso provido; retorno à área para avaliar o RPF extemporâneo)",
+      "resumo_voto": "Há divergência histórica na Dicol sobre aceitar RPF apresentado depois do protocolo. O relator concorda que a ausência no checklist não isenta a empresa, mas, como a área de farmacovigilância informa que os RPFs quase não são analisados e que a norma está em revisão (RPF passará a RP-BR por prazos diferenciados), decide devolver para avaliação do documento mesmo extemporâneo. Informa que a nova proposta de farmacovigilância virá à Dicol em duas reuniões. A empresa sugere uma súmula.",
+      "votos": [
+        {"diretor": "Renato Porto", "voto": "relator, conhece e dá provimento, com retorno para análise do RPF extemporâneo", "ts": "1:06:03", "justificativa": "vinculação do RPF à renovação é hoje desnecessária segundo a área; adequado uniformizar o tratamento até a revisão da norma e evitar custo de recursos à Dicol", "confianca": "alta"},
+        {"diretor": "Alessandra Soares", "voto": "acompanha o relator", "ts": "1:16:55", "confianca": "media"},
+        {"diretor": "Fernando Garcia", "voto": "acompanha o relator", "ts": "1:17:01", "confianca": "media"},
+        {"diretor": "William Dib", "voto": "acompanha o relator; aprovado por unanimidade e encerra a sessão", "ts": "1:17:06", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros; números de itens e de processos (3205/13252, 34613 e '1463 1463') estão garbled e foram mantidos como ditos; números de expediente não foram citados.",
+    "O .md atribui os falantes a {Jarbas Barbosa, ..., Cristiane Gomes}, que não estavam no cargo em abril de 2019 (conferido em mandatos.json); presentes inferidos pelo conteúdo: Renato Porto, Alessandra Soares, Fernando Garcia (citado como Fernando Mendes) e William Dib.",
+    "William Dib não é nomeado como quem preside; atribuído como Diretor-Presidente na data (mandatos.json), com confiança média; seus votos e o encerramento são inferidos.",
+    "Item 3261: apenas pedido de vista e voto do relator; Fernando Garcia e William Dib não manifestaram voto de mérito.",
+    "Minuto dos votos de quem só acompanha o relator é aproximado.",
+    "A parte sigilosa da reunião começa após esta sessão e não está no vídeo."
+  ]
+}

@@ -1,0 +1,454 @@
+{
+ "meta": {
+  "video_id": "twezfL2rH1I",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1",
+  "data": "2020-02-04",
+  "formato": "presencial, transmitida pelo YouTube",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente substituto, inferido)",
+  "diretores_presentes": [
+   "Fernando Garcia",
+   "Alessandra Soares",
+   "Antonio Barra Torres"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "1ª Reunião Ordinária Pública de 2020; iniciada 10h19, encerrada às 12h34; sessão reservada às 14h30.",
+   "Fernando Mendes (citado na legenda) mapeado para Fernando Garcia, nome da lista da agência.",
+   "Pauta alterada no início: retirados itens 3.2.2.4 e 3.2.2.5, mantidos 3.2.1.2 e 3.2.2.1; sigilo aprovado para 3.1.1.1, 3.2.1.1 e 3.2.1.2."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1.1",
+   "ts": "0:35:50",
+   "processo": "",
+   "interessado": "GGALI e GGMED",
+   "assunto": "Apresentação dos resultados da Gerência-Geral de Alimentos e da Gerência-Geral de Medicamentos em 2019 (informe, por Daniela Marreco)",
+   "tema": [
+    "institucional",
+    "registro de medicamentos",
+    "alimentos",
+    "resultados de gestão"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "informe apresentado, sem deliberação",
+   "resumo_voto": "Redução de 50% no tempo médio de primeira manifestação em alimentos, redução de 60% nas filas de registro de medicamentos, indeferimentos de registro de 46% para 25%, registros de medicamentos para doenças raras de 10 para 21.",
+   "votos": []
+  },
+  {
+   "id": "1.2",
+   "ts": "0:56:00",
+   "processo": "",
+   "interessado": "GGMED",
+   "assunto": "Informe sobre a revisão da RDC 31/2014 (procedimento simplificado de registro, pós-registro e renovação de medicamentos genéricos, similares, específicos, dinamizados, fitoterápicos e biológicos)",
+   "tema": [
+    "registro de medicamentos",
+    "regulação normativa",
+    "simplificação regulatória"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "informe apresentado, sem deliberação",
+   "resumo_voto": "Chamamento para retomar a discussão com as associações do setor; o procedimento simplificado poderá abranger registro de clones e outros registros passíveis de simplificação por análise de risco.",
+   "votos": []
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:59:18",
+   "processo": "25351.944098/2009-78 (legenda parcial)",
+   "interessado": "GHCOS",
+   "assunto": "Proposta de consulta pública de RDC sobre registro e notificação de produtos saneantes (regulamento técnico Mercosul)",
+   "tema": [
+    "saneantes",
+    "consulta pública",
+    "Mercosul",
+    "regulação normativa"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (consulta pública de 60 dias)",
+   "resumo_voto": "Harmoniza no Mercosul os requisitos de registro e notificação de saneantes (substitui a RDC 59/2010 e três resoluções GMC), com nova faixa de pH, DL50 oral e padronização de advertências em rótulos.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova consulta pública de 60 dias",
+     "ts": "1:00:30",
+     "confianca": "alta",
+     "justificativa": "harmonização internacional, mais segurança ao consumidor e competitividade do produto nacional"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:07:00",
+     "confianca": "media",
+     "justificativa": "lembrou o impacto dos saneantes no controle microbiológico em ambiente de saúde"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:07:40",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido da proclamação de unanimidade"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2 e 2.3.3",
+   "ts": "1:08:30",
+   "processo": "25351.924821/2018-11 (legenda parcial)",
+   "interessado": "GGALI",
+   "assunto": "Propostas de consulta pública de RDC (princípios gerais e métodos) e de IN (limites máximos tolerados) de contaminantes químicos em alimentos",
+   "tema": [
+    "alimentos",
+    "contaminantes",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (consulta pública de 45 dias)",
+   "resumo_voto": "Consolida normas vigentes; atualiza limites de cromo, cobre e desoxinivalenol e define limite de cádmio em sardinhas em conserva; prazo de 45 dias justificado pelo período de captura de sardinha.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova consultas públicas de 45 dias",
+     "ts": "1:09:00",
+     "confianca": "alta",
+     "justificativa": "convergência com Codex e União Europeia; prazo menor atende ao setor de sardinhas"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "1:19:13",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "1:19:20",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; relatoria das CPs sorteada para ele"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "1:20:00",
+   "processo": "25351.939196/2019-93",
+   "interessado": "GPCON/GGMON",
+   "assunto": "Proposta de RDC para atualização do anexo I da Portaria SVS/MS 344/1998: inclusão da miltefosina (lista C1, controle especial)",
+   "tema": [
+    "controle especial",
+    "medicamentos controlados",
+    "Portaria 344",
+    "regulação normativa"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclui miltefosina (leishmaniose, teratogênica) no anexo I: receita de controle especial em duas vias, termo de esclarecimento, teste de beta-hCG e dois métodos contraceptivos, frases de alerta em rótulo e bula.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "1:21:00",
+     "confianca": "alta",
+     "justificativa": "antecipar riscos de substância antes do registro; Ministério da Saúde incorporou a miltefosina ao SUS em 2018"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:31:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:31:40",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido da proclamação de unanimidade"
+    }
+   ]
+  },
+  {
+   "id": "2.5.1",
+   "ts": "1:35:47",
+   "processo": "25351.329429/2016-38",
+   "interessado": "Secretaria-Geral",
+   "assunto": "Redistribuição por sorteio dos processos regulatórios sob relatoria do ex-diretor William Dib (vacância)",
+   "tema": [
+    "institucional",
+    "agenda regulatória",
+    "sorteio de relatoria"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Temas 3.1 e 7.10 sorteados para Alessandra Soares e tema 13.4 para o Diretor-Presidente substituto; Fernando não participa do sorteio por fim de mandato.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, propõe redistribuição",
+     "ts": "1:36:00",
+     "confianca": "alta",
+     "justificativa": "art. 14 par. 7 do regimento interno (RDC 255/2018)"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:40:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:40:10",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido"
+    }
+   ]
+  },
+  {
+   "id": "2.5.2",
+   "ts": "1:41:08",
+   "processo": "25351.329420/2016-38 (legenda parcial)",
+   "interessado": "Secretaria-Geral",
+   "assunto": "Sorteio de diretores relatores de temas de atualização periódica da agenda regulatória 2017/2020 para 2020",
+   "tema": [
+    "institucional",
+    "agenda regulatória",
+    "sorteio de relatoria"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Adia o sorteio até a recomposição da diretoria e mantém os temas sob relatoria dos diretores supervisores das áreas técnicas.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, propõe adiar o sorteio",
+     "ts": "1:41:30",
+     "confianca": "alta",
+     "justificativa": "eficiência e razoabilidade; continuidade dos processos"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:46:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:46:10",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta 1",
+   "ts": "1:44:48",
+   "processo": "25351.900943/2000-37 (legenda parcial)",
+   "interessado": "Anvisa (Decreto 10.178/2019)",
+   "assunto": "Convalidação de decisão ad referendum: abertura de processo de regulação da RDC 336/2020 (prazos de resposta a atos públicos de liberação, liberdade econômica), com dispensa de AIR e consulta pública",
+   "tema": [
+    "regulação normativa",
+    "liberdade econômica",
+    "ad referendum",
+    "dispensa de AIR"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Convalida o referendo à abertura do processo e à RDC 336/2020, editada com urgência para cumprir o art. 10 do Decreto 10.178/2019.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, convalida a decisão",
+     "ts": "1:45:00",
+     "confianca": "alta",
+     "justificativa": "urgência no cumprimento do decreto; ato de mérito administrativo"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:48:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:48:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.1.1 a 3.1.1.29",
+   "ts": "1:51:04",
+   "processo": "29 processos (nº parciais)",
+   "interessado": "Farmácia Vale Verde Ltda.",
+   "assunto": "Recursos administrativos contra cobrança da TFVS (taxa de fiscalização) por filial, após decisão judicial transitada em julgado favorável à Anvisa; 29 processos julgados em conjunto",
+   "tema": [
+    "recursos administrativos",
+    "taxa de fiscalização (TFVS)",
+    "farmácias",
+    "decisão judicial"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade (recursos conhecidos e desprovidos)",
+   "resumo_voto": "Não comprovada filiação à associação autora da ação coletiva; a empresa optou por ação individual, cuja coisa julgada vale contra ela; a RDC 17/2013 exige pagamento por estabelecimento.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:51:30",
+     "confianca": "alta",
+     "justificativa": "coisa julgada da ação individual; sem prova de filiação; PGF ratificou em nota de 2020"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:05:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:05:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.1.3",
+   "ts": "2:03:59",
+   "processo": "25351.067348/2017-31 (legenda parcial)",
+   "interessado": "Apsen Farmacêutica S.A.",
+   "assunto": "Recurso contra indeferimento de registro do medicamento Voluxy (queratina, cistina, pantotenato de cálcio, tiamina, PABA e levedura)",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos",
+    "segurança e eficácia",
+    "medicamento específico"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (recurso provido; processo volta à área técnica)",
+   "resumo_voto": "Voto pelo provimento: a RDC 24/2011 admite comprovação por literatura para associações de vitaminas e opoterápicos; empresa restringiu uso a adultos e demonstrou reprodutibilidade lote a lote; reanálise pela área.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "2:04:30",
+     "confianca": "alta",
+     "justificativa": "dados de literatura do Pantogar, mesma composição; levedura confirmada como Saccharomyces cerevisiae"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:20:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:20:10",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido"
+    }
+   ]
+  },
+  {
+   "id": "3.2.2.3",
+   "ts": "2:20:00",
+   "processo": "25351.123004/2018-43 (legenda parcial)",
+   "interessado": "Iconacy Ortopédica Indústria e Comércio de Produtos Médico-Hospitalares Ltda.",
+   "assunto": "Retirada do efeito suspensivo de recurso contra o cancelamento do CBPF (boas práticas de fabricação); sustentação oral de Ubaldo Juvêncio Júnior",
+   "tema": [
+    "recursos administrativos",
+    "efeito suspensivo",
+    "boas práticas de fabricação (CBPF)",
+    "produtos para saúde",
+    "sustentação oral"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (retirado o efeito suspensivo)",
+   "resumo_voto": "Cancelamento do CBPF indica falta de condições de fabricar com qualidade; manter o efeito suspensivo permitiria continuar fabricando; CBPF é fotografia do momento da inspeção.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, retira o efeito suspensivo",
+     "ts": "2:26:00",
+     "confianca": "alta",
+     "justificativa": "risco sanitário (art. 17 par. 2 da RDC 266/2019)"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:35:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:35:10",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido"
+    }
+   ]
+  },
+  {
+   "id": "3.2.9.1 a 3.2.9.16",
+   "ts": "2:19:55",
+   "processo": "16 processos (nº parciais)",
+   "interessado": "Iconacy Ortopédica Implantes (Orthopedic Implants)",
+   "assunto": "Retirada do efeito suspensivo de 16 recursos contra o cancelamento de registros de implantes ortopédicos; liminar judicial suspende o cancelamento; sustentação oral",
+   "tema": [
+    "recursos administrativos",
+    "efeito suspensivo",
+    "registro de produtos para saúde",
+    "decisão judicial",
+    "sustentação oral"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (julgamento suspenso)",
+   "resumo_voto": "Diante da liminar que suspende a resolução de cancelamento, suspende o julgamento da retirada do efeito suspensivo e do mérito até nova decisão judicial. Procuradoria registrou que a decisão judicial será observada; os diretores acataram a questão de ordem.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, suspende o julgamento",
+     "ts": "2:36:00",
+     "confianca": "alta",
+     "justificativa": "impedimento pela liminar da 2ª Vara Federal de São Paulo"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:38:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:38:10",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3.2.2.4 e 3.2.2.5 (números por legenda; pedido do relator Fernando Garcia)",
+   "relator": "Fernando Garcia",
+   "motivo": "retirada de pauta pelo relator, sem motivo declarado",
+   "ts": "0:33:30"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo parciais, nomes distorcidos e numeração de itens incerta (ex.: 3.1.1.1 a 3.1.1.29 ouvido como 3.1.10.1).",
+  "Transmissão começa em 0:24:45; ts de itens e de votos de seguidores são aproximados (estimados a partir do texto).",
+  "Presidente da sessão não identificado pelo nome na abertura; inferido como Antonio Barra Torres (diretor-presidente substituto, citado como Dr. Barra); voto atribuído com confiança média.",
+  "William Dib e Renato Porto (mandatos encerrados) são citados apenas como ex-diretores; Fernando Mendes mapeado para Fernando Garcia.",
+  "Itens em sigilo (3.1.1.1, 3.2.1.1, 3.2.1.2) e sessão reservada da tarde não estão na transmissão.",
+  "Itens 1.1 e 1.2 são informes, sem votação."
+ ]
+}

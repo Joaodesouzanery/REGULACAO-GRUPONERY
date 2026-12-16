@@ -1,0 +1,616 @@
+{
+ "meta": {
+  "video_id": "aV55PA_dYp8",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "12",
+  "data": "2021-06-22",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Cristiane Gomes",
+   "Alex Campos"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão pública iniciada às 9h43, encerrada às 13h36 de 22/06/2021 (12ª reunião ordinária pública de 2021); segue sessão reservada (não transmitida).",
+   "Itens 2.1.1/2.4.1, 2.1.2/2.4.2, 2.1.4/2.3.2 e 2.4.3/2.4.4 votados em conjunto.",
+   "No 3.3.1.1 Meiruze Freitas declarou impedimento.",
+   "Itens 3.2.1.1 (recurso) retirado da pauta pela diretora Meiruze."
+  ]
+ },
+ "itens": [
+  {
+   "id": "0.1",
+   "ts": "0:22:40",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Alteração de pauta: inclusão de dois itens extrapauta (prorrogação da CP 1037/2021 sobre resíduos de agrotóxicos e pedido de uso emergencial do favipiravir) e retirada do item 3.2.1.1 (recurso), nos termos do art. 16 par. 3 da RDC 255/2018",
+   "tema": [
+    "institucional",
+    "regulação normativa"
+   ],
+   "relator": "Antonio Barra Torres (presidente)",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Inclusão proposta por Meiruze Freitas e retirada do recurso 3.2.1.1 por ela.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "aprova a alteração de pauta",
+     "ts": "0:23:01",
+     "justificativa": "propõe a votação conforme art. 16 par. 3 da RDC 255/2018",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "0:23:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha",
+     "ts": "0:23:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "0:23:20",
+     "justificativa": "autora das inclusões e da retirada",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.3.2.1",
+   "ts": "0:23:06",
+   "processo": "",
+   "interessado": "(sigiloso)",
+   "assunto": "Requerimento de sigilo do item 3.3.2.1 (consulta), relatoria de Cristiane Gomes; item sigiloso, apreciado na parte reservada",
+   "tema": [
+    "institucional",
+    "sigilo"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "requerimento de sigilo aprovado por unanimidade",
+   "resumo_voto": "A relatora acatou manter o sigilo.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, mantém o sigilo",
+     "ts": "0:23:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "0:23:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "0:23:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "0:23:36",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1 e 2.4.1",
+   "ts": "0:24:22",
+   "processo": "25351.913228/2000-21 (legenda, número parcial)",
+   "interessado": "Gerência-Geral de Recursos (GGREC)",
+   "assunto": "Abertura de processo regulatório e RDC que cria a apreciação e deliberação de recursos administrativos em última instância por circuito deliberativo durante a emergência de saúde pública da covid-19 (art. 31 da RDC 255/2018)",
+   "tema": [
+    "regulação normativa",
+    "recursos administrativos",
+    "institucional",
+    "covid-19"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado (declarado por maioria) com adição proposta por Alex Campos ao art. 3º",
+   "resumo_voto": "Recursos serão apreciados em circuito deliberativo para desonerar as reuniões; dispensa de AIR e de consulta pública por emergência. Alex sugeriu texto expresso de que o recurso vai a reunião pública a pedido das partes ou dos diretores; houve sobrestamento breve, e Cristiane e Meiruze acolheram a emenda.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova (incorpora a emenda de Alex)",
+     "ts": "0:25:30",
+     "justificativa": "reduzir a carga das reuniões da Dicol na pandemia sem prejudicar a defesa; circuito deliberativo ágil",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha, com sugestão de redação do art. 3º",
+     "ts": "0:30:56",
+     "justificativa": "garantir expressamente o contraditório e a ampla defesa levando o recurso à reunião pública quando pedido",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator e acolhe a emenda de Alex",
+     "ts": "0:38:00",
+     "justificativa": "a experiência pode subsidiar reavaliação do fluxo ordinário",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator com a adição",
+     "ts": "0:40:30",
+     "justificativa": "a adição coaduna com a procuradoria e dá clareza; não há prejuízo ao contraditório",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2 e 2.4.2",
+   "ts": "0:42:49",
+   "processo": "25351.907896/2021-10",
+   "interessado": "Presidência / GGTPS",
+   "assunto": "Referendo da RDC 516/2021 que altera a RDC 483/2021 (importação extraordinária de dispositivos médicos e medicamentos prioritários na covid-19), prorrogando a vigência e incluindo polimixina B e sulfametoxazol+trimetoprima injetável (legenda confusa)",
+   "tema": [
+    "registro/importação de medicamentos",
+    "covid-19",
+    "regulação normativa",
+    "desabastecimento"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Referenda prorrogação por 60 dias e inclusão de antimicrobianos em desabastecimento, após pedidos da SBI e da Anahp; dispensa de AIR e consulta por urgência.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, referenda",
+     "ts": "0:47:30",
+     "justificativa": "risco iminente de escassez de insumos estratégicos; procuradoria favorável",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "0:49:11",
+     "justificativa": "elogia a antecipação da presidência frente ao desabastecimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "0:50:50",
+     "justificativa": "inclusão tempestiva de dois antibióticos críticos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "0:51:27",
+     "justificativa": "atuação rápida contra desabastecimento hospitalar",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.3",
+   "ts": "0:53:00",
+   "processo": "25351.940635/2018-20 (legenda)",
+   "interessado": "Anvisa",
+   "assunto": "Abertura de processo regulatório para revogar o parágrafo único do art. 11 da RDC 204/2017 (indeferimento da petição quando a priorização não é confirmada)",
+   "tema": [
+    "registro de medicamentos",
+    "priorização de análise",
+    "regulação normativa"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade; sorteio de relatoria para Cristiane Gomes",
+   "resumo_voto": "Cumpre decisão da Dicol de 2018 em recurso, que considerou desproporcional a punição de indeferimento; abertura de processo regulatório para avaliar a revogação.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova abertura",
+     "ts": "0:59:33",
+     "justificativa": "dar cumprimento à decisão da Dicol de 2018; punição exagerada do par. único do art. 11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "1:00:20",
+     "justificativa": "cumprimenta relatora e área técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "1:01:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha na íntegra",
+     "ts": "1:01:09",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.4 e 2.3.2",
+   "ts": "1:01:57",
+   "processo": "25351.910027/2000-96 (legenda)",
+   "interessado": "GGTPS (Gerência-Geral de Tecnologia de Produtos para Saúde)",
+   "assunto": "Abertura de processo regulatório e consulta pública (60 dias) sobre identificação única de dispositivos médicos (UDI) regularizados na Anvisa, com dispensa de AIR por convergência internacional",
+   "tema": [
+    "produtos para saúde",
+    "dispositivos médicos",
+    "regulação normativa",
+    "consulta pública",
+    "rastreabilidade"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovado por unanimidade; CP por 60 dias",
+   "resumo_voto": "Prazos de implantação de 2 a 6 anos conforme classe de risco; padrão IMDRF; reduz assimetria de informação e melhora segurança do paciente e rastreabilidade.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, aprova abertura e consulta pública com dispensa de AIR",
+     "ts": "1:25:52",
+     "justificativa": "convergência ao padrão IMDRF; segurança do paciente e rastreabilidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "1:26:25",
+     "justificativa": "importância para farmacovigilância/tecnovigilância e rastreabilidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:28:00",
+     "justificativa": "convergência regulatória e segurança do paciente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha na íntegra",
+     "ts": "1:29:36",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "1:30:25",
+   "processo": "25351.936028/2019-46 (legenda)",
+   "interessado": "ABIMED",
+   "assunto": "Referendo da prorrogação por mais 30 dias (total 75) da CP 1041/2021, sobre critérios para o CBPF de fabricantes de produtos para saúde",
+   "tema": [
+    "produtos para saúde",
+    "boas práticas de fabricação",
+    "consulta pública"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorrogação a pedido da Abimed devido à complexidade e às restrições da pandemia.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, referenda",
+     "ts": "1:32:53",
+     "justificativa": "pedido do setor e parecer favorável da área técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "1:33:34",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "1:33:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:34:03",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.3 e 2.4.4",
+   "ts": "1:34:25",
+   "processo": "25351.937185/2020-15 (legenda)",
+   "interessado": "Abihpec (manifestação oral)",
+   "assunto": "RDC que altera a RDC 15/2013 (acetato de chumbo, pirogalol, formaldeído) e IN que altera a IN 64/2020 (lista de ativos permitidos em alisantes/ondulantes capilares, RDC 409/2020), com ajuste de uso do pirogalol (máx. 3%, pH máx. 3,5, advertências de rotulagem)",
+   "tema": [
+    "cosméticos",
+    "regulação normativa",
+    "alisantes capilares",
+    "segurança de ingredientes"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Área técnica reavaliou o pirogalol como seguro sob condições; a CP 971 não teve contribuições e a CP 972 teve duas. Abihpec pediu processo mais célere para novos ingredientes.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, aprova RDC e IN",
+     "ts": "1:44:38",
+     "justificativa": "reavaliação técnica da segurança do pirogalol com limites e rotulagem",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "1:45:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:45:25",
+     "justificativa": "elogia a relatoria e a gerência de cosméticos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente",
+     "ts": "1:45:34",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.3.1.1",
+   "ts": "1:46:17",
+   "processo": "25351.326360/2013-62 (legenda)",
+   "interessado": "Blau Farmacêutica S.A. (sustentação oral: Érica Maluf)",
+   "assunto": "Recurso contra indeferimento de renovação de registro do medicamento similar Furosemida Zetron (furosemida injetável), mantido em 2ª instância pela GGREC",
+   "tema": [
+    "registro de medicamentos",
+    "recursos administrativos",
+    "renovação de registro",
+    "estudos de estabilidade"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "conhecido e negado provimento por unanimidade (Meiruze Freitas impedida)",
+   "resumo_voto": "Método de teor não demonstrou especificidade (RE 899/2003) e fotoestabilidade sem investigação de pH; documentos novos eram de outro processo (genérico) e posteriores ao indeferimento de 2012.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "1:58:53",
+     "justificativa": "empresa não comprovou ilegalidade nem erro técnico; documentos do processo do genérico não podem ser considerados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "impedida (não vota)",
+     "ts": "1:59:11",
+     "justificativa": "declarou impedimento, registrado pela presidência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "1:59:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:59:28",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.1",
+   "ts": "1:59:41",
+   "processo": "25069.699867/2015-14 (legenda)",
+   "interessado": "Quality in Tabacos Ind. e Com. de Cigarros Imp. e Exp. Ltda.",
+   "assunto": "Recurso contra indeferimento da renovação de registro de produto fumígeno por alteração da composição (exclusão de 8 de 12 aditivos), contra o art. 11 pars. 4 e 5 da RDC 226/2018",
+   "tema": [
+    "produtos fumígenos",
+    "recursos administrativos",
+    "renovação de registro",
+    "fiscalização e sanções"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "conhecido e negado provimento por unanimidade",
+   "resumo_voto": "Alteração de aditivos não decorria de safra nem de troca de fornecedor; exigência técnica era dispensável diante do descumprimento claro; RDC 421/2020 e IN 72/2020 não socorrem.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "2:06:24",
+     "justificativa": "não houve ilegalidade nem erro técnico no indeferimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "2:06:34",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "2:06:42",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "2:06:49",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5.3.3.1",
+   "ts": "2:07:01",
+   "processo": "25351.913312/2000-96 (legenda)",
+   "interessado": "Ministério da Saúde",
+   "assunto": "Pedido de revisão de ato contra decisão do circuito deliberativo CD 458/2021 que negou importação excepcional de 9 mil frascos de nevirapina 50 mg/5 ml (Aurobindo, Índia, via OPAS) para crianças expostas ao HIV (RDC 203/2017)",
+   "tema": [
+    "importação excepcional",
+    "medicamentos antirretrovirais",
+    "revisão de ato",
+    "desabastecimento",
+    "saúde pública"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovado por unanimidade: pedido não conhecido como revisão de ato e recebido como novo pedido de excepcionalidade (revisão de ofício), com adaptação do voto da relatora",
+   "resumo_voto": "Ministério da Saúde comprovou registro no FDA e criticidade do estoque; relatora votou por revisão de ofício. Alex alertou para não banalizar a revisão de ato (cabível em processo sancionador); a Procuradoria sugeriu converter em novo pedido de excepcionalidade, o que foi acolhido.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, revisão de ofício (adapta o voto para receber como novo pedido de excepcionalidade)",
+     "ts": "2:21:35",
+     "justificativa": "pedido atende arts. 3 e 4 da RDC 203/2017; insumo estratégico para população sensível sem alternativa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha com ajuste: receber como novo pedido de excepcionalidade",
+     "ts": "2:22:50",
+     "justificativa": "preservar o instrumento da revisão de ato, restrito a processos sancionadores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora com o encaminhamento de Alex",
+     "ts": "2:28:00",
+     "justificativa": "revisão de ato improcedente, mas favorável à revisão de ofício",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora com o encaminhamento de Alex",
+     "ts": "2:28:40",
+     "justificativa": "segue a sugestão referendada pela Procuradoria",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "25.1 (extrapauta)",
+   "ts": "2:30:55",
+   "processo": "25351.324404/2017-21 (legenda)",
+   "interessado": "Entidades do setor de agrotóxicos (pedido de prorrogação)",
+   "assunto": "Referendo da prorrogação por 30 dias, a contar de 17/06/2021, da CP 1037/2021 (critérios para estudos de resíduos de agrotóxicos e LMR para registro de agrotóxicos)",
+   "tema": [
+    "agrotóxicos",
+    "consulta pública",
+    "toxicologia",
+    "regulação normativa"
+   ],
+   "relator": "Meiruze Freitas (inferido; abertura cita Rômison Mota)",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorrogação pedida pelas entidades do setor e aceita pela gerência-geral de toxicologia devido à extensão do texto e à harmonização com diretrizes FAO/OCDE.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, referenda",
+     "ts": "2:34:43",
+     "justificativa": "complexidade técnica do tema e harmonização internacional",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "2:35:19",
+     "justificativa": "considera bem-vinda a prorrogação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "2:35:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "2:35:42",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "25.2 (extrapauta)",
+   "ts": "2:35:54",
+   "processo": "25351.912000/2021-38 (legenda)",
+   "interessado": "Instituto Vital Brazil (favipiravir da russa Promomed/Chromis, legenda incerta)",
+   "assunto": "Autorização temporária de uso emergencial em caráter experimental do favipiravir 200 mg comprimido para covid-19 (Lei 14.124/2021, RDC 475/2021, Guia 49/2021)",
+   "tema": [
+    "registro de medicamentos",
+    "uso emergencial",
+    "covid-19",
+    "boas práticas de fabricação"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "uso emergencial não aprovado, por unanimidade",
+   "resumo_voto": "Áreas técnicas (GGMED, GGFIS, GGMON) apontaram fragilidades do estudo fase 3 (aberto, comparador inadequado, exclusões pós-randomização, PCR qualitativo), nove não conformidades graves de BPF em inspeção remota e riscos de teratogenicidade; benefício não superou riscos.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, vota pela não aprovação",
+     "ts": "3:48:46",
+     "justificativa": "incertezas metodológicas, BPF insatisfatórias e ausência de benefício clínico demonstrado; pode reavaliar com novas evidências",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "3:49:14",
+     "justificativa": "decisão com base na proteção da saúde; elogia a coragem técnica dos servidores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "3:51:00",
+     "justificativa": "com base nos estudos técnicos; acompanho o voto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "3:52:23",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3.2.1.1 recurso administrativo",
+   "relator": "não identificado",
+   "motivo": "retirado da pauta pela diretora Meiruze Freitas (já enviado referente a outro item)",
+   "ts": "1:46:07"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros: números de processo parciais, nomes distorcidos (Cristiane Jordão lida como Cristiane Gomes) e falas misturadas.",
+  "Presidente (Antonio Barra Torres) não é nomeado em cada voto; votos de seguidores têm ts aproximado e confiança media/baixa.",
+  "A legenda cita na abertura Rômison Mota (substituto) como relator do item 25.1, mas na deliberação quem lê o voto é Meiruze Freitas; relator inferido.",
+  "O item 2.1.1/2.4.1 foi declarado aprovado por maioria pela presidência, embora os quatro diretores se manifestassem favoravelmente.",
+  "Item 3.3.2.1 sigiloso (só requerimento de sigilo é público). A sessão reservada posterior não consta.",
+  "Na legenda, impedimento do 3.3.1.1 atribuído a Meiruze Freitas por registro da presidência; fala anterior de Alex Campos truncada."
+ ]
+}

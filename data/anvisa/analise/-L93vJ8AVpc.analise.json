@@ -1,0 +1,698 @@
+{
+ "meta": {
+  "video_id": "-L93vJ8AVpc",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:24); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "15",
+  "data": "2020-08-18",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente Substituto, inferido por mandatos.json)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Alessandra Soares",
+   "Marcus Aurelio Araújo",
+   "Meiruze Freitas",
+   "Rômison Mota"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "15ª Reunião Ordinária Pública da Dicol, encerrada às 16:10 de 18/08/2020; pausa para almoço entre 13:20 e 15:06.",
+   "Itens retirados de pauta por Marcus Aurelio: 3.2.17 e 3.2.18 (recursos da Fiocruz). Alessandra Soares manteve em pauta o item 3.2.8.1; sua deliberação não aparece na legenda.",
+   "Itens sigilosos 2.1.1 a 3.2.1.16 aprovados na RO 10/2020 seguem em sessão reservada.",
+   "Inversão de pauta aprovada por unanimidade: 2.5.2 antes de 2.5.1.",
+   "Abertura: Alessandra Soares anuncia protocolo de estudo clínico da vacina Janssen (Ad26.COV2.S) aprovado pela Anvisa.",
+   "Participantes não diretores: secretária-geral Lilian Pimentel, procurador-chefe Patrício Oliveira Braga, ouvidora (Cristiane Gomes à época, ainda não diretora) e Daniela Marreco (diretora adjunta de Alessandra)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1.1 e 2.4.4",
+   "ts": "0:40:43",
+   "processo": "25351.9?/2020-67 (número truncado na legenda)",
+   "interessado": "GGMON / área de vigilância (SNVS), Anvisa",
+   "assunto": "Abertura de processo regulatório com dispensa de AIR e CP e proposta de RDC que prorroga em 120 dias o início da vigência da RDC 339/2020 (Sistema Nacional de Vigilância ligado a células, tecidos e órgãos humanos), por causa da pandemia de covid-19",
+   "tema": [
+    "regulação normativa",
+    "prorrogação de prazo de RDC",
+    "dispensa de AIR e consulta pública",
+    "covid-19",
+    "células, tecidos e órgãos / transplantes e reprodução assistida"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator propõe adiar em 120 dias a vigência da RDC 339/2020: estabelecimentos e profissionais, sobrecarregados pela pandemia, precisam de tempo mínimo para se estruturar; urgência justifica dispensa de AIR e CP.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, aprova",
+     "ts": "0:45:53",
+     "justificativa": "Vota pela abertura do processo com dispensa de AIR e CP e pela aprovação da RDC que prorroga em 120 dias a vigência da RDC 339/2020; cita o impacto da pandemia sobre hospitais, bancos de tecidos e clínicas.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:46:24",
+     "justificativa": "Acompanha o voto do diretor Marcus Aurelio.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:46:30",
+     "justificativa": "Acompanhamento não audível na legenda; unanimidade declarada pelo presidente da sessão.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:46:34",
+     "justificativa": "Acompanha e torce para que o sistema seja conduzido da melhor maneira pela importância que tem.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:46:50",
+     "justificativa": "Acompanha (presidente da sessão; declara aprovação por unanimidade).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2 e 2.3.2",
+   "ts": "0:47:07",
+   "processo": "25351.9594/2020-10 (número parcialmente legível)",
+   "interessado": "4ª Diretoria / GGIF, Anvisa; Mapa (articulação)",
+   "assunto": "Abertura de processo regulatório e consulta pública de instrução normativa conjunta sobre compartilhamento de áreas produtivas entre cosméticos, produtos de higiene e perfumes de uso humano e produtos de higiene e embelezamento de uso veterinário, por 45 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "cosméticos e saneantes",
+    "compartilhamento de áreas produtivas",
+    "produtos veterinários / Mapa",
+    "dispensa de AIR (baixo impacto)"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora: produtos com mesma forma física e ingredientes já aprovados são intercambiáveis; evita duplicação de investimentos sem perda de segurança sanitária; dispensa de AIR por baixo impacto (art. 12 da Portaria 1.741); CP de 45 dias.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "0:47:47",
+     "justificativa": "Vota pela abertura do processo, dispensa de AIR e consulta pública por 45 dias da IN conjunta; destaca diálogo com o Mapa e a equipe técnica (gerente Renata Zago).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:54:32",
+     "justificativa": "Parabeniza a área técnica e a relatora; acompanha.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:54:55",
+     "justificativa": "Elogia a simplificação do ato normativo e o aproveitamento de áreas produtivas; acompanha.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:55:10",
+     "justificativa": "Parabeniza a relatora; destaca simplificação e aproveitamento da força de trabalho; acompanha.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:55:50",
+     "justificativa": "Também acompanha; declara aprovação por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:56:56",
+   "processo": "25351.9?/2020-10 (número truncado)",
+   "interessado": "GGALI / área de alimentos, Anvisa",
+   "assunto": "Consulta pública (60 dias) para incluir a carne crua suína e produtos crus dela obtidos na RDC 13/2001 (instruções de uso, preparo e conservação na rotulagem de carne de aves e seus produtos crus, resfriados ou congelados)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "rotulagem de alimentos",
+    "carne suína e de aves",
+    "salmonella",
+    "agenda regulatória 2017/2020 tema 4.8"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora: padrão microbiológico da IN 60/2019 admite salmonella na carne suína in natura; a rotulagem informa o consumidor sobre contaminação cruzada e cozimento; alinhado ao Codex e a EUA, Canadá e UE.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova",
+     "ts": "0:57:36",
+     "justificativa": "Vota pela CP de 60 dias; justifica pelo risco de salmonella e pela necessidade de orientar preparo e evitar contaminação cruzada.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:03:33",
+     "justificativa": "Acompanha o voto da diretora Alessandra.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:03:41",
+     "justificativa": "Também acompanha a relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:03:51",
+     "justificativa": "Acompanha o voto da relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:03:58",
+     "justificativa": "Também acompanha; aprovação por unanimidade declarada. Em seguida houve sorteio de relatoria do processo regulatório, sorteado Rômison Mota (nomes confusos na legenda).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.3 e 2.3.4",
+   "ts": "1:04:58",
+   "processo": "25351.9262?/2020-86 e 25351.926122/2020-21 (parcialmente legíveis)",
+   "interessado": "GGTOX, Anvisa",
+   "assunto": "Consultas públicas para inclusão (cyclaniliprole, inseticida categoria 5) e alteração de monografias de ingredientes ativos de agrotóxicos, domissanitários e preservantes de madeira (10 monografias no total, 9 alterações e 1 inclusão)",
+   "tema": [
+    "agrotóxicos",
+    "toxicologia",
+    "monografias de ingredientes ativos",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado (voto do relator pela aprovação; manifestação dos demais não consta na legenda)",
+   "resumo_voto": "Relator vota pela aprovação das consultas públicas, com prazos diferentes para cada uma; a secretária corrige que as CPs são distintas.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "1:06:33",
+     "justificativa": "Submete as propostas de CP à deliberação e vota pela aprovação; resultado das 10 monografias vem do trabalho de reavaliação toxicológica.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "1:08:14",
+   "processo": "25351.903905/2018-11",
+   "interessado": "GPBIO/GGMED, Anvisa",
+   "assunto": "Proposta de RDC sobre requerimentos e condições para estudos de estabilidade para fins de registro e alterações pós-registro de produtos biológicos (harmonização com o guia ICH Q5C; inclui estudos de ciclagem térmica)",
+   "tema": [
+    "registro de medicamentos biológicos",
+    "estabilidade",
+    "harmonização regulatória (ICH)",
+    "regulação normativa",
+    "ciclagem térmica / cadeia fria"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora: atualiza a RDC 50/2011 em linha com ICH Q5C e guias internacionais; 237 contribuições na CP; mantém 25 ºC para produtos de uso restrito hospitalar; ciclagem térmica não obrigatória no registro. Relatora e Secretária decidem deliberar 2.4.1 separadamente de 2.4.2 e 2.4.3 (votos distintos).",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova",
+     "ts": "1:15:39",
+     "justificativa": "Vota pela aprovação da RDC de estabilidade: harmoniza com ICH e acelera o acesso a novas terapias sem reduzir requisitos de qualidade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:27:08",
+     "justificativa": "Está de acordo e acompanha a relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:27:35",
+     "justificativa": "Registra avanço no acesso a biológicos; pede acompanhamento pós-mercado do estudo de ciclagem de temperatura (com portos e aeroportos) e dos hospitais para a condição de 25 ºC; acompanha.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:36:13",
+     "justificativa": "Elogia a norma e pede forte interlocução entre áreas por causa da ciclagem térmica e das condições da zona climática IVb; acompanha.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:37:50",
+     "justificativa": "Também aprova; presidente da sessão decreta intervalo de cinco minutos em seguida.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2 e 2.4.3",
+   "ts": "1:49:53",
+   "processo": "25351.903905/2018-11",
+   "interessado": "GPBIO/GGMED, Anvisa",
+   "assunto": "Proposta de RDC sobre alterações pós-registro e cancelamento de registro de produtos biológicos e instrução normativa que classifica alterações pós-registro e documentos técnicos exigidos",
+   "tema": [
+    "registro de medicamentos biológicos",
+    "pós-registro",
+    "biossimilares",
+    "vacina influenza (atualização de cepas)",
+    "regulação normativa",
+    "harmonização OMS"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora: baseada nos guias da OMS de alterações pós-registro; inclui artigos sobre biossimilares, alteração de cepas da vacina influenza sazonal com implementação imediata, novas definições (design space); exige CBPF válido para alterações de local de fabricação.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova",
+     "ts": "1:49:53",
+     "justificativa": "Vota pela aprovação da RDC e da IN de alterações pós-registro; agradece à equipe e destaca o parecer favorável da Procuradoria.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:59:00",
+     "justificativa": "Acompanha o voto da diretora Alessandra.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:59:20",
+     "justificativa": "Registra o avanço, em especial a atualização de cepas de influenza e a possibilidade de uso de dados de comparadores; acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:00:25",
+     "justificativa": "Acompanha a diretora Alessandra.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:00:30",
+     "justificativa": "Também acompanha; aprovação por unanimidade declarada.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5.2",
+   "ts": "2:01:10",
+   "processo": "25351.923251/2020-67",
+   "interessado": "Secretaria-Geral, Anvisa",
+   "assunto": "Sorteio de relatoria do tema de atualização periódica 1.24 da agenda regulatória (atualização da lista de substâncias sujeitas a controle em razão da emergência de saúde pública relacionada ao coronavírus)",
+   "tema": [
+    "sorteio de relatoria",
+    "agenda regulatória",
+    "substâncias sujeitas a controle especial",
+    "covid-19",
+    "institucional"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "relatoria sorteada para Antonio Barra Torres",
+   "resumo_voto": "Distribuição equânime: o sorteio ficou restrito a Alessandra Soares e ao presidente da sessão (demais já têm 4 temas). Resultado: relatoria com o presidente, que a assume.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "apresenta o item (3ª Diretoria)",
+     "ts": "2:01:10",
+     "justificativa": "Expõe o histórico: reunião 12/2020 aprovou a inclusão do tema, falta sortear a relatoria conforme art. 5º da Orientação de Serviço.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator sorteado",
+     "ts": "2:04:45",
+     "justificativa": "Informa que a relatoria ficou sob sua responsabilidade após o sorteio entre ele e Alessandra Soares.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5.1",
+   "ts": "2:05:00",
+   "processo": "25351.056773/2013-21",
+   "interessado": "Força-tarefa de reavaliação do paraquat; Frente Parlamentar da Agropecuária; Aprosoja",
+   "assunto": "Solicitação de alteração dos prazos da RDC 177/2017, que proíbe o ingrediente ativo paraquat em agrotóxicos e impõe medidas transitórias de mitigação (banimento previsto para 21/09/2020)",
+   "tema": [
+    "agrotóxicos",
+    "paraquat",
+    "reavaliação toxicológica",
+    "pedido de prorrogação de prazo",
+    "mutagenicidade",
+    "doença de Parkinson",
+    "regulação normativa",
+    "sustentação oral",
+    "pedido de vista"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "pedido de vista da diretora Meiruze Freitas (sem votação)",
+   "resumo_voto": "Relator expõe longo histórico (RDC 177/2017, estudos de mutagenicidade e biomonitoramento, parecer da PF/Anvisa e da GGTOX) e vota pela impossibilidade de atender o pedido de prorrogação; antes da votação Meiruze Freitas pede vista. Sustentações orais: Lídia Cristina Jorge dos Santos (força-tarefa, pede prazo até junho/2021) e Fabrício Rosa (Aprosoja). A ouvidora registrou mais de 40 manifestações sobre a pauta (art. 44 §1º da Portaria 1.741).",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, nega a prorrogação",
+     "ts": "4:12:05",
+     "justificativa": "Vota pela impossibilidade de atender o pedido da Frente Parlamentar, da associação de produtores de soja e da força-tarefa: a PF/Anvisa exigiu motivação técnico-sanitária para ampliar o prazo e a GGTOX mantém que a exposição não é negligenciável.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "pede vista",
+     "ts": "4:12:17",
+     "justificativa": "Pedido de vista registrado pela secretária-geral.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.2.9 e 3.2.10",
+   "ts": "5:53:34",
+   "processo": "25000.001901/98-81 (parcialmente legível)",
+   "interessado": "Casa Química Farmacêutica Indústria e Comércio Ltda",
+   "assunto": "Recursos administrativos contra indeferimento de renovação de registro do medicamento similar Alivbaby (pomada de nistatina + óxido de zinco) e de alteração de local de fabricação do fármaco",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos",
+    "renovação de registro",
+    "medicamento similar",
+    "estudo de estabilidade",
+    "sustentação oral",
+    "risco sanitário"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (conhece e dá parcial provimento: retorno à área técnica)",
+   "resumo_voto": "Relatora: embora os indeferimentos seguissem a norma, a morosidade (quase 8 anos) e o precedente do colegiado justificam aplicar a RDC 5/2014 e devolver à área técnica com os aditamentos até 30/06/2013 e os pedidos de revalidação. Sustentação oral de Fabiana Cristina dos Santos (advogada da recorrente).",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece e dá parcial provimento",
+     "ts": "6:00:15",
+     "justificativa": "Retorno à área técnica com a documentação juntada; invoca razoabilidade, proporcionalidade e RDC 5/2014; ao final pede reflexão sobre adequar a leitura de risco sanitário e a carga de processos de baixo risco.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "6:09:16",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "6:09:30",
+     "justificativa": "Acompanha integralmente; defende linha de corte para renovações de baixo risco e reavaliar o passivo de recursos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "6:12:24",
+     "justificativa": "Acompanha na integralidade; defende que a empresa não seja punida pela morosidade da agência e que se revisite apenas a renovação em curso.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "6:14:09",
+     "justificativa": "Também acompanha; reconhece a prioridade dada ao enfrentamento da pandemia; declara aprovação por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.1.1 a 3.3.1.7",
+   "ts": "6:18:13",
+   "processo": "25351.607085/2014-14 e conexos (EMS, Germed, Legrand Pharma, Nova Química)",
+   "interessado": "EMS, Germed Farmacêutica, Legrand Pharma, Nova Química Farmacêutica",
+   "assunto": "Recursos administrativos de medicamentos clones contra indeferimento de registro (processo matriz EMS, associação acetato de clormadinona + etinilestradiol, reprovado em bioequivalência), que dependia da decisão anterior do diretor Rômison Mota",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos",
+    "medicamentos clones",
+    "bioequivalência",
+    "RDC 31/2014"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade (conhece e dá provimento: retorno à análise)",
+   "resumo_voto": "Relator: o processo matriz foi decidido na reunião anterior com retorno à área técnica; pelo art. 19 da RDC 31/2014 os clones devem ter a mesma manifestação.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "6:19:50",
+     "justificativa": "Mesma decisão do processo matriz (retorno à área técnica) nos termos da RDC 31/2014.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "6:22:57",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "6:23:00",
+     "justificativa": "Acompanhamento pouco audível; unanimidade declarada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "6:23:11",
+     "justificativa": "Também acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "6:23:13",
+     "justificativa": "Declara aprovação por unanimidade.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.9",
+   "ts": "6:23:17",
+   "processo": "25351.735818/2017-44",
+   "interessado": "Shalon Fios Cirúrgicos Ltda",
+   "assunto": "Recurso administrativo contra indeferimento do registro do fio de poliglactina 910 com antibacteriano por ausência de CBPF válido (cancelado em 2019; recorrente alega efeito suspensivo e novo CBPF em maio/2020)",
+   "tema": [
+    "recursos administrativos",
+    "registro de produtos para saúde",
+    "CBPF (boas práticas de fabricação)",
+    "efeito suspensivo",
+    "sustentação oral",
+    "decisão judicial"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (mantém a decisão recorrida)",
+   "resumo_voto": "Relatora: o efeito suspensivo não alcança novo produto, que ainda não tinha registro; mantém a decisão de indeferimento com base no art. 50 §1º da Lei 9.784. Sustentação oral de Ubirajara Marques (recorrente). Rômison Mota informa que consultou o procurador-chefe.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, mantém a decisão recorrida",
+     "ts": "6:28:30",
+     "justificativa": "Reconsidera sem alterar a decisão: o efeito suspensivo valia para produtos já registrados, não para novo produto de linha; mantém o indeferimento pelos próprios fundamentos.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "6:32:19",
+     "justificativa": "Acompanha após consulta informal à Procuradoria, que estava em dúvida entre as teses.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "6:32:22",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "6:32:30",
+     "justificativa": "Acompanha o voto da diretora Meiruze.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "6:32:36",
+     "justificativa": "Também acompanha; aprovação por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.5.3.1 (revisão de ato; numeração incerta)",
+   "ts": "6:32:53",
+   "processo": "25351.904028/2020-10",
+   "interessado": "Medcorp Hospitalar Ltda",
+   "assunto": "Pedido de revisão de ato contra o deferimento de esgotamento de estoque (circuito deliberativo 557/2020) de cateter venoso central com seringa, por falta de certificação de conformidade (RDC 3/2011)",
+   "tema": [
+    "revisão de ato",
+    "produtos para saúde",
+    "esgotamento de estoque",
+    "certificação de conformidade",
+    "dispositivos médicos"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade (parcial provimento)",
+   "resumo_voto": "Relator: autoriza esgotamento somente para os modelos com seringa certificada (Inmetro); para o modelo sem certificado, mantém-se o indeferimento.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, dá parcial provimento",
+     "ts": "6:38:00",
+     "justificativa": "Voto pelo parcial provimento limitado aos modelos MR 28035-1001, MR 28036-101 e MR 17013-101 (números possivelmente truncados).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "6:38:50",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "6:39:00",
+     "justificativa": "Pede conferir a numeração dos modelos para evitar divergência; coincide com o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "6:40:30",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "6:40:43",
+     "justificativa": "Declara a aprovação por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.3.3.1 (revisão de ato; numeração incerta)",
+   "ts": "6:40:58",
+   "processo": "25000.050889/2019-49",
+   "interessado": "Ministério da Saúde",
+   "assunto": "Pedido de revisão de ato (circuito deliberativo 381/2020) para liberar o termo de guarda e responsabilidade da LI para importação de 165.600 doses da vacina pentavalente (Panacea Biotech) com desvio de temperatura no transporte (máx. 18,9 ºC; mín. 0,7 ºC)",
+   "tema": [
+    "revisão de ato",
+    "vacinas",
+    "vacina pentavalente",
+    "desvio de temperatura",
+    "importação sem registro",
+    "Ministério da Saúde / PNI",
+    "OPAS e OMS pré-qualificação"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade (procedente)",
+   "resumo_voto": "Relator: parecer da OPAS/OMS atesta integridade da vacina; interesse público e programa de imunizações justificam a liberação do termo de guarda; recomenda revisar procedimentos de recebimento e distribuição.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, procedente",
+     "ts": "6:49:32",
+     "justificativa": "Vota pela procedência do pedido do Ministério da Saúde, liberando o termo de guarda e responsabilidade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "6:50:30",
+     "justificativa": "Considera a carta e o parecer técnico da OPAS que recomendam o uso da vacina; acompanha.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "6:50:45",
+     "justificativa": "Registra amparo legal da importação sem registro (Lei 13.979/RDC) e que a avaliação de temperatura compete à OPAS e ao Ministério; acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "6:52:41",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "6:54:46",
+     "justificativa": "Acompanha a relatoria; declara aprovação por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3.2.17 e 3.2.18",
+   "motivo": "Recursos da Fiocruz retirados de pauta pelo diretor Marcus Aurelio.",
+   "ts": "0:35:16"
+  },
+  {
+   "id": "3.2.8.1",
+   "motivo": "Mantido em pauta pela diretora Alessandra Soares; processo 25351.124270/2007-31; deliberação não identificada na legenda.",
+   "ts": "6:17:51"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processos e de itens da pauta podem estar errados; o diretor Marcus Aurelio Araújo aparece como «Marcos Miranda», Rômison Mota como «Robson Mota» e Meiruze Freitas como «Meruzzi/Miro»; mapeados aos nomes canônicos do config.",
+  "O marcador de falantes {..} do .md é inexato (lista fixa de nomes) e foi ignorado.",
+  "Presidente da sessão não nomeado: voto atribuído a Antonio Barra Torres (Diretor-Presidente Substituto em 18/08/2020 por mandatos.json) com confiança media.",
+  "Item 2.3.3/2.3.4: a legenda registra apenas o voto do relator; votos dos demais não identificados.",
+  "Item 2.5.1 (paraquat): voto-vista de Meiruze Freitas pendente; os demais diretores não votaram. O trecho do voto do relator sobre a impossibilidade de atender o pedido está na parte final do voto, por volta de 4:11.",
+  "A ouvidora que se pronuncia no item 2.5.1 não é a diretora Cristiane Gomes naquela data (posse como diretora só em 05/11/2020); não contabilizada como voto.",
+  "Item 3.2.8.1 (processo 25351.124270/2007-31) mantido em pauta, sem deliberação clara na legenda.",
+  "Numeração dos itens 3.5.3.1 e 5.3.3.1 incerta (legenda cita «5.3.2.1» e «5.3.3.1»).",
+  "Votos de seguidores têm ts aproximado e confiança media/baixa."
+ ]
+}

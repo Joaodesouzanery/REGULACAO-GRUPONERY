@@ -1,0 +1,480 @@
+{
+ "meta": {
+  "video_id": "eWWl4tRM3Fs",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "6",
+  "data": "2019-03-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "William Dib (conduz a sessão)",
+  "diretores_presentes": [
+   "William Dib",
+   "Fernando Garcia",
+   "Alessandra Soares"
+  ],
+  "ausentes": [
+   "Renato Porto (férias)"
+  ],
+  "observacoes": [
+   "6ª Reunião Ordinária Pública de 2019, encerrada às 11h40.",
+   "Pedidos de sigilo dos itens 3.3.6.1 e 3.4.6.1 indeferidos por unanimidade.",
+   "Três diretores presentes; Diretoria Colegiada em formação reduzida."
+  ]
+ },
+ "itens": [
+  {
+   "id": "sigilo-pauta",
+   "ts": "0:02:22",
+   "processo": "",
+   "interessado": "MS Sigma Pharma Ltda",
+   "assunto": "Retorno de vista de dois recursos (relatoria Fernando Garcia) sobre o medicamento Somalgin Cardio, item sob sigilo",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos",
+    "item sigiloso"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "sigiloso; deliberação não consta da parte pública",
+   "resumo_voto": "Item sigiloso anunciado na abertura; não há debate nem resultado na transmissão pública.",
+   "votos": []
+  },
+  {
+   "id": "2.2.1",
+   "ts": "0:05:13",
+   "processo": "",
+   "interessado": "Anvisa (GGTOX)",
+   "assunto": "Proposta de consulta pública de RDC sobre a manutenção do ingrediente ativo glifosato em agrotóxicos e medidas decorrentes da reavaliação toxicológica",
+   "tema": [
+    "agrotóxicos",
+    "glifosato",
+    "reavaliação toxicológica",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (consulta pública de 90 dias, regime comum)",
+   "resumo_voto": "Relatora propõe manter o glifosato com medidas de mitigação (nova IDA e ARfD de 0,5 mg/kg/dia, limite ocupacional, limite de 20% de POEA, vedação de venda em dose única para jardinagem amadora, intervalos de reentrada, bordadura) e inclui inciso exigindo tecnologia de redução de deriva (50% tratorizada, 20% manual); consulta de 90 dias.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "0:32:39",
+     "justificativa": "Relata o histórico da reavaliação, conclui que o glifosato não se enquadra nos critérios proibitivos da Lei 7.802 e vota pela consulta pública com correção (inciso sobre redução de deriva).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:33:29",
+     "justificativa": "Parabeniza a equipe técnica da GGTOX e acompanha o voto da relatora; depois manifesta preocupação com o prazo do cronograma firmado com o Ministério Público (reavaliação).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:33:55",
+     "justificativa": "Proclama aprovação unânime; lembra processo judicial e cronograma com o MP (voto inferido pela condução).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:35:39",
+   "processo": "",
+   "interessado": "Anvisa (GGTPS)",
+   "assunto": "Proposta de RDC sobre a migração do regime de cadastro para notificação dos dispositivos médicos de classe de risco 1",
+   "tema": [
+    "dispositivos médicos",
+    "notificação",
+    "cadastro",
+    "regulação normativa",
+    "produtos para a saúde"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora vota pela aprovação da RDC: notificação eletrônica sem análise prévia para classe de risco 1, mantidas boas práticas de fabricação e documentos pelas empresas; altera RDC 36/2015 e 40/2015. CP teve 26 respondentes e 244 contribuições.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "0:46:30",
+     "justificativa": "Racionaliza o espaço técnico da Anvisa, simplifica procedimentos de baixo risco e alinha-se a países de referência.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:47:23",
+     "justificativa": "Parabeniza a equipe da GGTPS; comenta que a agência deve deixar de cadastrar itens como abaixador de língua e bengala.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:47:40",
+     "justificativa": "Registra passos lentos mas consistentes; proclama unanimidade (voto inferido).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "0:48:47",
+   "processo": "",
+   "interessado": "Anvisa (circuitos deliberativos CD 23/2019 e 44/2019)",
+   "assunto": "Ratificação de deliberações em circuito deliberativo que retiraram o efeito suspensivo de recursos (Aura Química e BL Indústria Ótica)",
+   "tema": [
+    "recursos administrativos",
+    "efeito suspensivo",
+    "ratificação"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ratifica as decisões que afastaram o efeito suspensivo dos recursos das empresas Aura Química e BL Indústria Ótica.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:50:30",
+     "justificativa": "Acompanha a ratificação.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:50:35",
+     "justificativa": "Acompanha a ratificação.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova",
+     "ts": "0:50:40",
+     "justificativa": "Apresenta a ratificação.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "0:50:45",
+   "processo": "",
+   "interessado": "Johnson Ltda e Universal Chemical Ltda (nomes pela legenda)",
+   "assunto": "Retirada do efeito suspensivo de recurso administrativo sobre repelentes (laudo de análise fiscal, LACEN-RS)",
+   "tema": [
+    "fiscalização e sanções",
+    "efeito suspensivo",
+    "saneantes e repelentes",
+    "recursos administrativos"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Opina pela retirada do efeito suspensivo, por risco à saúde: repelentes sem informações necessárias expõem a população a doenças transmitidas por mosquitos (dengue, zika, chikungunya).",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:52:20",
+     "justificativa": "Acompanha.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:52:22",
+     "justificativa": "Acompanha o diretor-presidente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova",
+     "ts": "0:52:25",
+     "justificativa": "Fundamenta no risco sanitário e acata a área técnica.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.3",
+   "ts": "0:52:30",
+   "processo": "",
+   "interessado": "Anvisa",
+   "assunto": "Deliberação em circuito deliberativo para definir retirada de efeito suspensivo de recursos administrativos (art. 31 do RDC 255/2018)",
+   "tema": [
+    "efeito suspensivo",
+    "recursos administrativos",
+    "institucional"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado (sem detalhe na legenda)",
+   "resumo_voto": "Item de mesma natureza; legenda confusa quanto ao conteúdo.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:53:15",
+     "justificativa": "Voto sem detalhe na legenda.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:53:20",
+     "justificativa": "Voto sem detalhe na legenda.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova",
+     "ts": "0:52:35",
+     "justificativa": "Apresenta o item.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.1-2",
+   "ts": "0:53:38",
+   "processo": "",
+   "interessado": "Coruripe (nome pela legenda) e outros",
+   "assunto": "Recursos em bloco sem destaque, relatoria de Fernando Garcia (extinção por desistência tácita; negado provimento com multa de R$ 7.500 dobrada para R$ 15.000)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "multa"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator lê pareceres: conhecer e extinguir por desistência tácita; conhecer e negar provimento mantendo multa dobrada por reincidência.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "0:53:45",
+     "justificativa": "Lê os pareceres da Coordenação de Recursos.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:54:20",
+     "justificativa": "Acompanha o diretor Fernando.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:54:33",
+     "justificativa": "Proclama unanimidade (inferido).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.7.1-3",
+   "ts": "0:54:41",
+   "processo": "",
+   "interessado": "Coari e outros (legenda)",
+   "assunto": "Recursos em bloco sem destaque, relatoria de Alessandra Soares (conhecer e negar provimento)",
+   "tema": [
+    "recursos administrativos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora lê três pareceres da coordenação de recursos: conhecer e negar provimento.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "0:55:00",
+     "justificativa": "Lê os pareceres.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:55:40",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:55:45",
+     "justificativa": "Proclama unanimidade (inferido).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.6.1",
+   "ts": "0:56:05",
+   "processo": "08591/11-13 (legenda)",
+   "interessado": "Mede Química Indústria Farmacêutica Ltda",
+   "assunto": "Recurso contra indeferimento de renovação de registro do medicamento similar Deltametril (deltametrina), loção e xampu; sustentação oral",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos",
+    "renovação de registro",
+    "equivalência farmacêutica",
+    "sustentação oral"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "mantido em pauta (retirado de votação)",
+   "resumo_voto": "Relator expõe o caso (indeferimento por falta de estudo de equivalência farmacêutica; argumentos da empresa). Após a sustentação, que trouxe fato novo (reclassificação para medicamento simplificado), o item é mantido em pauta.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, mantido em pauta",
+     "ts": "1:05:30",
+     "justificativa": "Apresenta relatório e deixa a decisão pendente à luz da informação nova.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "mantido em pauta",
+     "ts": "1:05:52",
+     "justificativa": "Determina que o item seja mantido em pauta.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.3.6.2",
+   "ts": "1:06:25",
+   "processo": "",
+   "interessado": "MS (insumo Azitromicina di-hidratada)",
+   "assunto": "Recurso contra indeferimento de registro do IFA Azitromicina di-hidratada por ausência de documentos da parte fechada do fabricante; sustentação oral",
+   "tema": [
+    "recursos administrativos",
+    "registro de insumo farmacêutico ativo",
+    "sustentação oral"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (negado provimento)",
+   "resumo_voto": "Relator vota por conhecer e negar provimento: documentação enviada pelo fabricante estava vinculada a processo de outra empresa; sem erro técnico no indeferimento.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "1:17:00",
+     "justificativa": "Conhece e nega provimento ao recurso (parecer da Corec).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:17:25",
+     "justificativa": "Acompanha (legenda curta).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:17:29",
+     "justificativa": "Proclama decisão unânime (inferido).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.6.1",
+   "ts": "1:17:39",
+   "processo": "",
+   "interessado": "Recorrente do medicamento Novalflex/Dorflex (legenda)",
+   "assunto": "Recurso contra decisão da Dicol sobre renovação de registro do medicamento similar (dipirona + cafeína + orfenadrina); sustentação oral",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos",
+    "decisão judicial",
+    "sustentação oral"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (extinção do recurso sem análise de mérito)",
+   "resumo_voto": "Relatora vota pela extinção por perda de objeto: sentença judicial transitada em julgado anulou o indeferimento e determinou nova análise, já reaberta.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "1:23:30",
+     "justificativa": "Recurso perde objeto por decisão judicial.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:24:15",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:24:21",
+     "justificativa": "Proclama unanimidade (inferido).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extra-4.1",
+   "ts": "1:24:34",
+   "processo": "25351.925411/2019 (legenda)",
+   "interessado": "Servidoras Ana Carolina Moreira Marino Araújo e Renata de Lima Soares",
+   "assunto": "Missão internacional a Cingapura (26 a 28/03/2019) para workshop regulatório; custeio parcial pela organização e passagens/diárias pela Anvisa",
+   "tema": [
+    "institucional",
+    "missão internacional",
+    "custeio de viagens"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por maioria",
+   "resumo_voto": "Relatora aprova a missão com custeio de passagens e diárias pela Anvisa. Fernando Garcia propôs que a Anvisa pagasse integralmente e ficou vencido; procuradora cita orientação normativa conjunta da CGU de 2016.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "1:25:30",
+     "justificativa": "Mantém o custeio compartilhado, ressaltando a gestão de recursos e a orientação da CGU.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "diverge: propõe custeio integral pela agência; vencido",
+     "ts": "1:28:30",
+     "justificativa": "Propõe que a agência pague integralmente a viagem da servidora, por considerar participação de interesse da Anvisa.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:31:30",
+     "justificativa": "Acha justo o custeio compartilhado; proclama aprovação por maioria.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3.3.6.1",
+   "motivo": "Mantido em pauta após sustentação oral com fato novo (Mede Química, Deltametril)."
+  },
+  {
+   "id": "itens de relatoria de Renato Porto",
+   "motivo": "Diretor em férias; itens adiados para a próxima reunião ordinária."
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes de empresas, números de processo e valores podem estar errados.",
+  "Fernando Mendes (dito na reunião) corresponde a Fernando Garcia (Fernando Mendes Garcia Neto) no config.",
+  "William Dib identifica-se como quem conduz a sessão; voto atribuído com confiança media.",
+  "Item Somalgin Cardio sob sigilo: sem deliberação pública.",
+  "Numeração dos itens (ex.: 3.3.6.1) reconstruída da fala; ts de votos de seguidores aproximado.",
+  "Itens 2.4.2 e 2.4.3: legenda confusa sobre o conteúdo exato.",
+  "Pedidos de sigilo indeferidos (3.3.6.1 e 3.4.6.1) não geraram itens próprios."
+ ]
+}

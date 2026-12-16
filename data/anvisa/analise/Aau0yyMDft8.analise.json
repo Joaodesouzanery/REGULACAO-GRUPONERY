@@ -1,0 +1,388 @@
+{
+ "meta": {
+  "video_id": "Aau0yyMDft8",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "19",
+  "data": "2019-08-21",
+  "formato": "presencial (sessão da manhã)",
+  "presidente_da_sessao": "Renato Porto (Diretor-Presidente substituto, inferido)",
+  "diretores_presentes": [
+   "Renato Porto",
+   "Fernando Garcia",
+   "Alessandra Soares",
+   "Antonio Barra Torres",
+   "William Dib"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Parte da manhã da 19ª Reunião Ordinária Pública de 2019, aberta às 10:13; intervalo às 12:51 com retorno às 14:30 para os recursos administrativos (não cobertos neste vídeo).",
+   "Antonio Barra Torres chegou no início (primeira reunião pública), William Dib está presente; Meiruze Freitas aparece como diretora adjunta da 4ª Diretoria (sem voto)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1.1 (sigilo 3.1.1)",
+   "ts": "0:04:49",
+   "processo": "não identificado",
+   "interessado": "não identificado",
+   "assunto": "Requerimento de sigilo para o item 3.1.1 (recurso administrativo de relatoria do diretor Renato Porto): relator propõe não acatar o sigilo",
+   "tema": [
+    "recursos administrativos",
+    "sigilo de processo",
+    "institucional"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "sigilo não acatado, por unanimidade (sessão pública mantida para o 3.1.1)",
+   "resumo_voto": "Relator posiciona-se pelo não acatamento do pedido de sigilo; demais diretores acompanham. Informado ainda que o item 3.3.1.7 será deliberado em sessão reservada, pois o sigilo já fora aprovado na reunião anterior.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, não acata o sigilo",
+     "ts": "0:04:57",
+     "justificativa": "posição pelo não acatamento do sigilo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:05:11",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:05:13",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:05:16",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1",
+   "ts": "0:05:33",
+   "processo": "não identificado",
+   "interessado": "Gerência-Geral de Regulamentação e Boas Práticas (GGREG); Abimed (manifestação oral)",
+   "assunto": "Relatório preliminar de AIR sobre o monitoramento econômico de produtos para a saúde no Brasil (órteses, próteses, stents) e abertura de tomada pública de subsídios (TPS) por 45 dias",
+   "tema": [
+    "regulação normativa",
+    "análise de impacto regulatório (AIR)",
+    "tomada pública de subsídios",
+    "produtos para saúde",
+    "monitoramento econômico de preços",
+    "acórdão TCU 435/2016"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade: relatório de AIR e TPS de 45 dias",
+   "resumo_voto": "Relator defende a opção de monitoramento econômico e divulgação de preços (custo de cerca de 20 milhões em 10 anos, contra 74 a 464 milhões da regulação de preços como em medicamentos), com painel piloto de stents coronarianos (16 atributos, 20 empresas, 65 registros) e cumprimento do acórdão do TCU. Duas votações separadas: aprovação do AIR e dispensa/realização de TPS por 45 dias. Abimed apoiou o monitoramento em vez de preço máximo.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova AIR e TPS de 45 dias",
+     "ts": "1:00:15",
+     "justificativa": "modelo que valoriza a livre iniciativa, reduz assimetria de informação e custa cerca de 5% da alternativa de regulação de preços; esqueleto a ser aprimorado com a TPS",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator (AIR e TPS)",
+     "ts": "1:04:01",
+     "justificativa": "foco no cidadão",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha as duas propostas",
+     "ts": "1:04:14",
+     "justificativa": "parabeniza equipe técnica e o relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha as duas propostas",
+     "ts": "1:05:29",
+     "justificativa": "elogia a GGREG e o relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o voto do relator",
+     "ts": "1:06:46",
+     "justificativa": "marco para a agência no tema dos dispositivos médicos",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "1:08:04",
+   "processo": "não identificado",
+   "interessado": "GSTCO; Sindusfarma (manifestação oral, Rosana Mastelaro)",
+   "assunto": "Proposta de consulta pública de RDC sobre o registro de produtos de terapias avançadas de origem humana (terapia celular, engenharia tecidual, terapia gênica), com registro condicional, por 45 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "terapias avançadas",
+    "registro de produtos biológicos",
+    "registro condicional"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade (consulta pública de 45 dias)",
+   "resumo_voto": "Terceira norma do marco de terapias avançadas (após RDC 214/2018 e RDC 260/2018); inspira-se no modelo europeu (aspectos técnicos) e canadense (registro condicional com termo de compromisso de desempenho), com aval da procuradoria. Sindusfarma elogiou a iniciativa.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova abertura de CP de 45 dias",
+     "ts": "1:19:57",
+     "justificativa": "necessidade de marco regulatório para registro de terapias avançadas, alinhado a EU e Canadá",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:22:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:22:40",
+     "justificativa": "área apaixonante; agência deve se preparar para novos processos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:23:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:23:54",
+     "justificativa": "futuro dos tratamentos de alto custo; desafio de equilibrar velocidade e segurança",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2 a 2.3.4",
+   "ts": "1:28:38",
+   "processo": "não identificado",
+   "interessado": "GGTOX (Gerência-Geral de Toxicologia)",
+   "assunto": "Três propostas de consulta pública para alterar monografias de ingredientes ativos de agrotóxicos, domissanitários e preservantes de madeira (RDC 165/2013; ex.: bicarbonato de potássio, glufosinato, clorotalonil), por 60 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "agrotóxicos",
+    "toxicologia",
+    "monografias de ingredientes ativos"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovados por unanimidade (CP de 60 dias)",
+   "resumo_voto": "Relator sugere submeter as alterações das monografias a consulta pública por 60 dias; demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova CPs de 60 dias",
+     "ts": "1:29:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:29:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:30:03",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:30:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:30:09",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.5 a 2.3.7",
+   "ts": "1:30:19",
+   "processo": "não identificado",
+   "interessado": "GPBIO / GGMED; apresentação técnica de Anderson",
+   "assunto": "Consultas públicas da revisão da RDC 64/2009 (registro de radiofármacos e insumos radiofarmacêuticos) e de duas instruções normativas (documentação para registro e lista de radiofármacos com dados de literatura), por 60 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "radiofármacos",
+    "registro de medicamentos",
+    "agenda regulatória 2017/2020 tema 7.6"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovados por unanimidade (CP de 60 dias); relator único sorteado para os três itens: Fernando Garcia (inferido)",
+   "resumo_voto": "Atualiza o marco de radiofármacos: redefine classes, flexibiliza critérios de pesquisa clínica e importação, cria o conceito de produto in-house e regula importação de geradores; alinha o Brasil a outras autoridades sem baixar a régua de qualidade, segurança e eficácia.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova CPs de 60 dias",
+     "ts": "1:41:26",
+     "justificativa": "modernizar o marco de radiofármacos mantendo registro com qualidade, segurança e eficácia; consulta valida os instrumentos de forma ampla",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "1:41:49",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "1:41:53",
+     "justificativa": "agência enfrenta o problema em vez de ignorá-lo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha a relatora",
+     "ts": "1:42:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "1:42:25",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "1:43:21",
+   "processo": "não identificado",
+   "interessado": "GGFIS/4ª Diretoria; manifestações orais de Sindusfarma (Rosana Mastelaro), Abiquifi (Henrique, nome da entidade incerto na legenda), Grupo FarmaBrasil (Reginaldo Arcuri), Pró Genéricos (Telma Sales) e Interfarma (Solange Nappo)",
+   "assunto": "Aprovação de RDC e 14 instruções normativas que atualizam as Boas Práticas de Fabricação de medicamentos (substitui a RDC 17/2010, alinhada ao PIC/S)",
+   "tema": [
+    "regulação normativa",
+    "boas práticas de fabricação (BPF)",
+    "PIC/S",
+    "medicamentos",
+    "fiscalização/inspeção",
+    "manifestação oral"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Norma baseada no guia PIC/S, substituindo regulamento baseado em guia da OMS de 2003; processo com 9 reuniões setoriais, diálogo setorial com 249 participantes, CP 653/2019 e reunião de fechamento (1.200 participantes); prazos de transitoriedade pactuados, abordagem de gestão de risco, regra para insumos atípicos (art. 37), perguntas e respostas dinâmico, aval favorável da SEAE/Min. Economia e da procuradoria. Setor produtivo elogiou o processo e pediu treinamento dos inspetores.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova RDC e INs",
+     "ts": "2:29:25",
+     "justificativa": "adesão ao PIC/S, qualidade dos medicamentos e acesso da população; norma anterior obsoleta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:29:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:29:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:30:00",
+     "justificativa": "conexão regulatória internacional, PIC/S e competitividade (atribuição inferida pelo conteúdo da fala)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "2:33:58",
+     "justificativa": "complementa elogiando a equipe da GGFIS (atribuição inferida)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "2:34:55",
+   "processo": "não identificado",
+   "interessado": "Coordenação da Farmacopeia Brasileira (COFAR/GGMED)",
+   "assunto": "Proposta de RDC que aprova a 2ª edição do Formulário Homeopático da Farmacopeia Brasileira (107 monografias; revoga a RDC 129/2016; vigência de 180 dias)",
+   "tema": [
+    "regulação normativa",
+    "farmacopeia brasileira",
+    "medicamentos homeopáticos",
+    "agenda regulatória 2017/2020 tema 12.1"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "CP 600/2019 recebeu 108 contribuições (17 aceitas, 8 parcialmente aceitas, 13 não aceitas); inclui 8 monografias de uso interno e capítulo de uso externo com 15 monografias.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova",
+     "ts": "2:38:39",
+     "justificativa": "competência legal de revisão periódica da Farmacopeia; consulta pública cumprida",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "2:38:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "2:39:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha a relatora",
+     "ts": "2:39:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora (preside)",
+     "ts": "2:39:08",
+     "justificativa": "resultado unânime proclamado",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados; a legenda cita Fernando Mendes, que foi registrado como Fernando Garcia (nome canônico do config).",
+  "Presidente da sessão não nomeado: inferido Renato Porto, que presidiu como substituto em ago/2019 (mandatos.json) e conduz a votação de itens de sua relatoria; William Dib é diretor presente e vota. Confiança media.",
+  "Itens com numeração aproximada pela legenda (ex.: 3.1.1, 3.3.1.7); número de processo não aparece na fala.",
+  "Item 3.3.1.7 deliberado em sessão reservada (sigilo já aprovado); não analisável. Item extrapauta de protocolo de cooperação com a UFBA, citado por Barra Torres, não foi deliberado na parte da manhã.",
+  "Recursos administrativos, inclusive item 3.1.1 e 3.4.1.1 com sustentação oral, ficaram para a sessão da tarde (outro vídeo).",
+  "Votos de William Dib e Renato Porto em itens de outros relatores atribuídos por ordem de votação (baixa confiança onde indicado); sorteio de relator das CPs (itens 2.3.1, 2.3.5 a 2.3.7) e da TPS do 2.2.1 citado na legenda sem detalhes."
+ ]
+}

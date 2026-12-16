@@ -1,0 +1,464 @@
+{
+ "meta": {
+  "video_id": "JUmIC1P4GIs",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados por minuto de transcrição; votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "17ª Reunião Ordinária Pública de 2021",
+  "data": "2021-08-30",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Alex Campos",
+   "Cristiane Gomes"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Encerrada às 16h37; sessão reservada com um item em seguida.",
+   "Alterações de pauta aprovadas por unanimidade (retirados 2.4.23, 2.4.25, 2.4.26, 2.4.30, 5.1.1.1, 5.1.1.2 e 4.2.2.1; mantidos em pauta 2.5.2 por Torres e 2.5.3 por Cristiane Gomes).",
+   "Sustentações orais para 3.1.1 e 4.9.1; recursos 3.2.2.1 e 3.5.1 serão tratados na reunião seguinte, por circuito deliberativo (RDC 522/2021)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "sigilo",
+   "ts": "0:20:31",
+   "processo": "não identificado",
+   "interessado": "não identificado",
+   "assunto": "Requerimento de sigilo de item sob relatoria de Alex Campos (numeração ininteligível na legenda; possivelmente 5.x, apreciado em sessão reservada)",
+   "tema": [
+    "sigilo processual",
+    "institucional"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "sigilo acatado pelo relator e aprovado por unanimidade",
+   "resumo_voto": "Relator acatou o requerimento de sigilo; diretores acompanharam.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, acata o sigilo",
+     "ts": "0:20:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:20:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "0:20:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:21:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:21:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1/2.3.1",
+   "ts": "0:22:35",
+   "processo": "25351.913136/2020-65 (parcial)",
+   "interessado": "GGMED (medicamentos sintéticos e semissintéticos)",
+   "assunto": "Abertura de processo regulatório e consulta pública (45 dias) de RDC para piloto de protocolo de gerenciamento de mudanças pós-registro (PGMP) de medicamentos com princípio ativo sintético e semissintético (guia ICH Q12)",
+   "tema": [
+    "registro de medicamentos",
+    "pós-registro",
+    "regulação normativa",
+    "consulta pública",
+    "harmonização ICH"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade; relatoria do processo sorteada para Rômison Mota",
+   "resumo_voto": "Voto 152/2021: piloto do PGMP dá previsibilidade às mudanças pós-registro, alinha a Anvisa ao ICH Q12 e libera força de trabalho; não há aprovação tácita nem condicional, a Anvisa mantém anuência prévia do protocolo.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova abertura e consulta pública de 45 dias",
+     "ts": "0:23:37",
+     "confianca": "alta",
+     "justificativa": "alinhamento ao ICH Q12, previsibilidade, responsabilidade compartilhada da empresa e eficiência na análise pós-registro"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto da relatora",
+     "ts": "0:35:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "0:36:45",
+     "confianca": "alta",
+     "justificativa": "avanço de alinhamento do Brasil às práticas do ICH"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "0:37:00",
+     "confianca": "alta",
+     "justificativa": "converge a padrões internacionais; boa prática regulatória"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "0:37:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2/2.4.31",
+   "ts": "0:38:11",
+   "processo": "25351.922040/2021-10 (parcial)",
+   "interessado": "GGTPS (produtos para saúde)",
+   "assunto": "Abertura de processo regulatório e RDC que prorroga por 24 meses o prazo do art. 17 da RDC 305/2019 para adequação de dispositivos médicos paciente-específicos, com dispensa de AIR e consulta pública",
+   "tema": [
+    "produtos para saúde",
+    "dispositivos médicos personalizados",
+    "regulação normativa",
+    "prorrogação de prazo",
+    "dispensa de AIR"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovado por unanimidade, com ajuste sugerido pela Procuradoria (vigência na data da publicação)",
+   "resumo_voto": "Prazo termina em set/2021; maioria dos registros de paciente-específico indeferida por segurança e eficácia dos ajustes anatômicos; prorrogação evita indisponibilidade de produtos. Procurador-chefe sugeriu entrada em vigor na data da publicação, acatada pela relatora.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, aprova (acata sugestão da PF)",
+     "ts": "0:39:12",
+     "confianca": "alta",
+     "justificativa": "necessidade de manter disponibilidade a pacientes com opção terapêutica personalizada; norma pioneira sem paradigma internacional"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "0:51:30",
+     "confianca": "media",
+     "justificativa": "parabeniza a equipe da GGTPS e a relatora; menciona impacto da pandemia no setor regulado"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "0:52:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente a relatora e a observação da Procuradoria",
+     "ts": "0:52:50",
+     "confianca": "alta",
+     "justificativa": "prazo de 24 meses razoável diante das incertezas internacionais e da pandemia"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "0:53:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.3",
+   "ts": "0:54:30",
+   "processo": "25351.917153/2021-xx (parcial)",
+   "interessado": "GGMED/Gerência de substâncias controladas",
+   "assunto": "Abertura de processo regulatório para incluir a levomilnaciprana (antidepressivo, medicamento novo da Allergan) na lista do anexo I da Portaria SVS/MS 344/98, com dispensa de AIR e consulta pública",
+   "tema": [
+    "medicamentos controlados",
+    "Portaria 344/98",
+    "regulação normativa",
+    "dispensa de AIR"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 233/2021: classe dos antidepressivos já controlada; ato de baixo impacto, dispensa de AIR e CP justificada.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova abertura",
+     "ts": "0:54:30",
+     "confianca": "alta",
+     "justificativa": "atualização periódica de lista; baixo impacto regulatório"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto",
+     "ts": "0:57:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "0:58:05",
+     "confianca": "alta",
+     "justificativa": "atualização da lista é de fundamental importância para controle"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:58:50",
+     "confianca": "alta",
+     "justificativa": "atualização da lista tem linha direta com novos produtos no mercado"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "0:59:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1 a 2.4.29 (exceto retirados) e 2.5.1",
+   "ts": "0:59:40",
+   "processo": "vários (25351.918555/2002-xx, 25351.922501/2020-xx, 25351.922495/2020, 25351.922486/2002, 25351.912809/2018, 25351.922522/2021-10, 25351.922630/2021-10, entre outros; legenda parcial)",
+   "interessado": "Diretoria / GGREG (revisão e consolidação de atos normativos, Decreto 10.139/2019)",
+   "assunto": "Conjunto de 27 propostas de RDC e IN da 4ª etapa da revisão e consolidação de atos normativos inferiores a decreto (macrotemas tabaco, transversais e produtos para saúde; revoga, consolida e adéqua normas, incluindo implantes mamários, preservativos, DIU, luvas, seringas, agulhas, fumígenos derivados do tabaco)",
+   "tema": [
+    "revisão e consolidação normativa",
+    "Decreto 10.139/2019",
+    "regulação normativa",
+    "produtos para saúde",
+    "tabaco"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Quarta etapa: 206 normas analisadas; 51 consolidadas, 5 revogadas, 5 adequadas, 19 mantidas, 47 remetidas à revisão de mérito e 79 postergadas à quinta etapa (prazo mar/2022). Apresentação da GGREG (Gabriele Troncoso).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "1:12:09",
+     "confianca": "alta",
+     "justificativa": "cumprimento do Decreto 10.139/2019 sem alteração de mérito"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:21:30",
+     "confianca": "alta",
+     "justificativa": "reconhece o trabalho da GGREG"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "1:22:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "1:23:10",
+     "confianca": "alta",
+     "justificativa": "parabeniza o relator e as unidades pelo esforço de consolidação"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:24:05",
+     "confianca": "alta",
+     "justificativa": "reconhece o esforço das áreas apesar da pandemia"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta (Alex Campos)",
+   "ts": "1:26:30",
+   "processo": "25351.907896/2021-xx (parcial)",
+   "interessado": "Diretoria / medicamentos e produtos para saúde prioritários na pandemia",
+   "assunto": "Abertura de processo regulatório e RDC que prorroga por 60 dias a RDC 483/2021 (requisitos extraordinários e temporários para importação de dispositivos médicos novos e medicamentos prioritários na emergência de covid-19), com dispensa de AIR e consulta pública",
+   "tema": [
+    "covid-19",
+    "importação de medicamentos e produtos para saúde",
+    "desabastecimento",
+    "regulação normativa",
+    "prorrogação de prazo",
+    "princípio da precaução"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Voto 234/2021: vigência termina em 14/09; variante Delta, gargalos logísticos internacionais e risco de desabastecimento justificam nova prorrogação por precaução.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova prorrogação por 60 dias",
+     "ts": "1:27:30",
+     "confianca": "alta",
+     "justificativa": "princípio da precaução, variante Delta, logística marítima e risco de desabastecimento"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra",
+     "ts": "1:44:00",
+     "confianca": "alta",
+     "justificativa": "menciona outras prorrogações emergenciais e programa de monitoramento de lotes importados"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:46:55",
+     "confianca": "alta",
+     "justificativa": "anvisa em alerta sistemático no enfrentamento da pandemia"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:47:05",
+     "confianca": "alta",
+     "justificativa": "necessidade de manter abastecimento de produtos estratégicos; cita relatório dos 500 dias"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator (presidente)",
+     "ts": "1:42:00",
+     "confianca": "media",
+     "justificativa": "comentário crítico a discursos otimistas sobre o fim da pandemia: prorrogação mantém ferramenta útil e ágil"
+    }
+   ]
+  },
+  {
+   "id": "4.2.1",
+   "ts": "1:50:05",
+   "processo": "25351.175328/2020-81 (parcial)",
+   "interessado": "Fundação Oswaldo Cruz (Bio-Manguinhos)",
+   "assunto": "Recurso administrativo: análise de retirada de efeito suspensivo contra resolução de recolhimento e proibição de lotes do teste e-Chagas e Leishmaniose Humana Bio-Manguinhos",
+   "tema": [
+    "recursos administrativos",
+    "efeito suspensivo",
+    "produtos para saúde",
+    "diagnóstico in vitro",
+    "fiscalização e sanções"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade nos moldes do voto do relator (não retirar efeito suspensivo)",
+   "resumo_voto": "Voto 237/2021: contrário à retirada do efeito suspensivo; lotes com validade expirada, sem queixas técnicas, recurso perdeu objeto prático.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, contrário à retirada do efeito suspensivo",
+     "ts": "1:51:06",
+     "confianca": "alta",
+     "justificativa": "lotes expirados, ausência de notificações no Notivisa; sem risco sanitário"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:53:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "1:53:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:54:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:54:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.4.9.1",
+   "ts": "1:54:11",
+   "processo": "25351.666592/2020-21 (parcial)",
+   "interessado": "Biolab Sanus Farmacêutica Ltda",
+   "assunto": "Recurso administrativo (sustentação oral de Márcio Raposo): retirada de efeito suspensivo contra o cancelamento da notificação do produto Otoblock (peróxido de hidrogênio, enquadrado como medicamento e não produto para saúde)",
+   "tema": [
+    "recursos administrativos",
+    "efeito suspensivo",
+    "enquadramento de produto",
+    "produtos para saúde x medicamentos",
+    "sustentação oral"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade nos moldes do voto do relator (efeito suspensivo mantido)",
+   "resumo_voto": "Voto 238/2021: sem risco sanitário iminente, sem queixas técnicas nos sistemas; regra é efeito suspensivo; divergência de enquadramento deve ir ao comitê de enquadramento.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, contrário à retirada do efeito suspensivo",
+     "ts": "1:58:15",
+     "confianca": "alta",
+     "justificativa": "ausência de risco iminente; recurso deve ser julgado no mérito antes de medida sanitária"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:03:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "2:03:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:03:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:04:00",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "2.4.23, 2.4.25, 2.4.26 e 2.4.30 (consolidação normativa)",
+   "relator": "Antonio Barra Torres",
+   "motivo": "retirados de pauta pelo Diretor-Presidente",
+   "ts": "0:03:01"
+  },
+  {
+   "item": "5.1.1.1 e 5.1.1.2",
+   "relator": "não identificado",
+   "motivo": "retirados de pauta pelo Diretor-Presidente",
+   "ts": "2:04:24"
+  },
+  {
+   "item": "4.2.2.1 (recurso)",
+   "relator": "Meiruze Freitas",
+   "motivo": "retirado de pauta pela diretora",
+   "ts": "0:12:00"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros: números de processo parciais; nomes distorcidos (ex.: Robson Mota = Rômison Mota; Fabrício Braga = procurador-chefe; Meiruze Freitas aparece como Mary Rose Freitas).",
+  "O cabeçalho de falantes lista Renato Porto, Alessandra Soares e Thiago Campos, que não participaram: os presentes são os cinco diretores da lista.",
+  "Sequência de votos de acompanhamento com minutos aproximados; voto do Diretor-Presidente inferido do fecho «aprovado por unanimidade» (confiança media).",
+  "Itens 2.5.2 e 2.5.3, mantidos em pauta, não aparecem deliberados na transmissão; item sigiloso não identificado; numeração do requerimento de sigilo ininteligível.",
+  "Os itens 2.4.x foram votados em bloco (27 propostas de RDC/IN)."
+ ]
+}

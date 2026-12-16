@@ -1,0 +1,214 @@
+{
+ "meta": {
+  "video_id": "fAAsFbZGNPM",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "13 (ordinária pública; o presidente fala 13ª na abertura e 10ª no encerramento)",
+  "data": "2019-05-31",
+  "formato": "presencial",
+  "presidente_da_sessao": "William Dib (Diretor-Presidente)",
+  "diretores_presentes": [
+   "William Dib",
+   "Fernando Garcia",
+   "Alessandra Soares"
+  ],
+  "ausentes": [
+   "Renato Porto (missão internacional)"
+  ],
+  "observacoes": [
+   "Sessão das 10h16 às 10h55; depois, parte sigilosa.",
+   "Item 3.1.2.1 teve sustentação oral em recurso administrativo."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.1.2.1 (preliminar)",
+   "ts": "0:01:43",
+   "processo": "(não informado)",
+   "interessado": "empresa recorrente (recurso administrativo, propaganda de medicamento)",
+   "assunto": "Requerimento de sigilo do item 3.1.2.1: relator decide não acatar o pedido de sigilo",
+   "tema": [
+    "recursos administrativos",
+    "sigilo"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "pedido de sigilo não acatado, por unanimidade",
+   "resumo_voto": "Relator posiciona-se por não acatar o pedido de sigilo; Alessandra Soares acompanha; unanimidade.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, não acata o sigilo",
+     "ts": "0:02:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:02:11",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.3.4",
+   "ts": "0:02:23",
+   "processo": "(sigiloso)",
+   "interessado": "não informado",
+   "assunto": "Retorno de vista (vista da diretora Alessandra Soares); item sigiloso, com sigilo já aprovado na reunião anterior (Cop/Dicol 10/2019), sem nova deliberação pública",
+   "tema": [
+    "sigilo",
+    "retorno de vista"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "sigiloso, tratado na parte reservada ao fim da sessão",
+   "resumo_voto": "Apenas citado na abertura; sem voto público.",
+   "votos": []
+  },
+  {
+   "id": "2.4.1",
+   "ts": "0:02:48",
+   "processo": "Proposta de RDC 46/2019 (4ª Diretoria)",
+   "interessado": "GGCOS / Anvisa (internalização de norma Mercosul)",
+   "assunto": "Altera a RDC 7/2015: nova redação ao art. 2º e anexo 3 e revoga o anexo 4, internalizando a Resolução Mercosul GMC 44/2018 sobre requisitos técnicos para produtos de higiene pessoal, cosméticos e perfumes; dispensa o certificado de venda livre consularizado",
+   "tema": [
+    "cosméticos e higiene pessoal",
+    "regulação normativa",
+    "Mercosul",
+    "desburocratização"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado (acompanhamento registrado; unanimidade não dita expressamente)",
+   "resumo_voto": "Tema 5.2 da agenda regulatória 2017/2020; CP 246/2016 recebeu 28 contribuições; exclui o CVL consularizado e a cópia da autorização de funcionamento por não agregarem segurança sanitária (art. 41 da Lei 9.782/1999); inclui faixa de teor de ativos em repelentes, protetores solares, antissépticos e alisantes, e especificações do produto acabado.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "0:11:50",
+     "justificativa": "simplificar regularização sem perder segurança sanitária; harmonização Mercosul",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:12:33",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "0:13:06",
+   "processo": "Proposta de RDC 49/2019 (4ª Diretoria)",
+   "interessado": "Farmacopeia Brasileira / GGMED",
+   "assunto": "Atualização da lista de Denominações Comuns Brasileiras (DCB), RDC 64/2012: inclusão de 14 novas DCB e alteração de uma já estabelecida por correção de CAS",
+   "tema": [
+    "medicamentos",
+    "denominações comuns brasileiras",
+    "regulação normativa",
+    "atualização periódica"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado (acompanhamento registrado)",
+   "resumo_voto": "Tema 12.4 da agenda regulatória, atualização periódica em regime especial de tramitação; proposta do CTT de DCB da Farmacopeia Brasileira (reunião de 9 e 10/05/2019).",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "0:14:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:15:05",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.4.3",
+   "ts": "0:15:15",
+   "processo": "Proposta de RDC 45/2019 (4ª Diretoria)",
+   "interessado": "GGMED / Anvisa",
+   "assunto": "Altera os arts. 8 e 9 da RDC 35/2012 sobre procedimentos para aquisição de medicamentos de referência indisponíveis para comercialização no território nacional (retorno de vista de William Dib)",
+   "tema": [
+    "medicamentos genéricos e referência",
+    "regulação normativa",
+    "bioequivalência",
+    "retorno de vista"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado",
+   "resumo_voto": "Matéria trazida em 2018, com vista a William Dib (voto 43/2018) e retirada pelo relator para a área incorporar considerações. Nova minuta: ônus ao detentor do registro de atestar que o comparador adquirido no exterior é o mesmo registrado na Anvisa; guia canadense e comparadores da OMS não adotados; três cenários (estoque nacional, só exterior, nenhum). Revisão integral da RDC 35/2012 em curso.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "0:23:20",
+     "justificativa": "área técnica respondeu às considerações do voto-vista; procedimento padronizado evita longa espera por registro de genéricos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator (autor do voto-vista anterior), elogia a área",
+     "ts": "0:23:54",
+     "justificativa": "melhora fluxo e acesso",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "não captado na legenda",
+     "ts": "0:24:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.1.2.1",
+   "ts": "0:25:40",
+   "processo": "(não informado; auto de infração por propaganda irregular de medicamento, recurso de 2ª instância, voto 25/2019)",
+   "interessado": "empresa fabricante de medicamento para diabetes (nome não captado) com sustentação oral",
+   "assunto": "Recurso administrativo em 2ª instância contra multa por propaganda de medicamento em revista para farmácias (art. 28 da RDC 96/2008)",
+   "tema": [
+    "recursos administrativos",
+    "propaganda de medicamentos",
+    "fiscalização e sanções",
+    "sustentação oral"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade: nega provimento ao recurso, com retirada de ofício da dobra por reincidência e multa reduzida a 20 mil reais; mantida a proibição da propaganda",
+   "resumo_voto": "Defesa alegou intempestividade, prescrição intercorrente, ausência de benefício terapêutico e de contraindicação, divulgação em revistas só para farmácias e excesso na multa. Relator: recurso conhecido e improvido; parecer técnico afastou a prescrição; a infração é regida pela Lei 9.294/1996 (entendimento da Procuradoria), o que afasta a dobra da Lei 6.437/1977.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e nega provimento, reduz multa a R$ 20 mil",
+     "ts": "0:37:00",
+     "justificativa": "Lei 9.294/96 afasta a dobra por reincidência; mantida a proibição",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:38:41",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (presidente, vota por último)",
+     "ts": "0:38:48",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda muito ruidosa; trechos de 1500 a 2200 s ilegíveis (sustentação oral).",
+  "Presidente não nomeado: inferido William Dib (Diretor-Presidente em 2019 segundo mandatos.json), confianca baixa/media.",
+  "Fernando Mendes citado na legenda corresponde a Fernando Garcia (Fernando Mendes Garcia Neto) na lista.",
+  "Votos de seguidores dos itens 2.4.1 e 2.4.2 não têm falante identificável: atribuídos a Alessandra Soares com confianca baixa; voto de Dib nesses itens e de Alessandra no 2.4.3 não captados.",
+  "Numeração dos itens (2.4.x, 3.3.4) reconstruída da fala; números de processo não ditos."
+ ]
+}

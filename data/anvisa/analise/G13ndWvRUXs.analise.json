@@ -1,0 +1,992 @@
+{
+ "meta": {
+  "video_id": "G13ndWvRUXs",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts calculados em data/anvisa/transcricoes; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "23",
+  "data": "2022-12-08",
+  "formato": "presencial",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Alex Campos",
+   "Daniel Meirelles"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "23ª Reunião Ordinária Pública; início ~0:01:00 e encerramento às 18h50 (~5h17 de vídeo).",
+   "Itens sob recursos 3.4.7.1 a 3.4.7.14 foram transferidos para a reunião subsequente (presencial) a pedido dos recorrentes; demais recursos por circuito deliberativo.",
+   "Alex Campos fez informe sobre a revisão da RDC 302 (laboratórios clínicos), sob vista desde 06/07/2022, retirando-a de pauta até 12/12 para novas contribuições."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta-pauta",
+   "ts": "0:28:46",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Alterações da pauta: inclusão da alteração do calendário de reuniões de 2022 (proposta da presidência), inclusão da atualização da lista C1 da Portaria 344 (monoterapia, Alex Campos) e retirada de itens (2.1.4, 2.4.5, 2.4.6, 3.3.1.1, 3.3.1.2, 3.3.2 por Alex Campos; 3.5.2.1 e 3.5.1.2 por Daniel Meirelles)",
+   "tema": [
+    "institucional / pauta",
+    "retirada de pauta"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Presidente colocou em votação as alterações; todos aprovaram.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "aprova as alterações",
+     "ts": "0:28:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "de acordo, aprova",
+     "ts": "0:28:18",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "aprova",
+     "ts": "0:28:26",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "aprova",
+     "ts": "0:28:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "aprova (conduz a votação)",
+     "ts": "0:28:46",
+     "confianca": "media",
+     "justificativa": "declara aprovadas por unanimidade as alterações da pauta"
+    }
+   ]
+  },
+  {
+   "id": "3.1.7.1-sigilo",
+   "ts": "0:29:28",
+   "processo": "",
+   "interessado": "Souza Cruz S.A.",
+   "assunto": "Requerimento de sigilo para a apreciação do recurso 3.1.7.1 (relator Barra Torres): rejeitado",
+   "tema": [
+    "recursos administrativos",
+    "sigilo"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "rejeitado por unanimidade (requerimento de sigilo)",
+   "resumo_voto": "Requerimento de sigilo rejeitado; o item foi apreciado em sessão pública.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, rejeita o sigilo",
+     "ts": "0:29:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "0:29:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:29:14",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "0:29:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "rejeita o sigilo",
+     "ts": "0:29:26",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1/2.4.1/2.4.2",
+   "ts": "0:31:15",
+   "processo": "25351.932803/2022-90; 25351.920627/2022-43",
+   "interessado": "GHCOS (Gerência de Produtos de Higiene, Perfumes, Cosméticos e Saneantes)",
+   "assunto": "Referendo da abertura do processo regulatório e da RDC 760/2022 e proposta de RDC que autoriza extraordinária e temporariamente a venda livre e doação de álcool etílico 70% líquido regularizado na Anvisa (monkeypox e covid-19; vigência até 31/12/2023)",
+   "tema": [
+    "saneantes / álcool 70%",
+    "emergência de saúde pública",
+    "regulação normativa",
+    "referendo"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Referenda a abertura do processo e a RDC 760/2022 e aprova nova RDC que substitui a anterior, ampliando o escopo para a covid-19 (aumento de casos, variante BQ) e estendendo a vigência até 31/12/2023; padrão ouro de higiene das mãos; parecer favorável da PF.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "0:31:50",
+     "confianca": "alta",
+     "justificativa": "venda livre do álcool 70% líquido em razão do aumento de casos de covid-19 e do surto de monkeypox; monitorização depende de servidores"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "0:45:14",
+     "confianca": "media",
+     "justificativa": "situação epidemiológica justifica a proposta; reforça medidas não farmacológicas"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "0:46:29",
+     "confianca": "media",
+     "justificativa": "álcool 70% foi aliado importante na pandemia; parabeniza a rapidez do referendo"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "0:47:20",
+     "confianca": "media",
+     "justificativa": "Anvisa atua com senso de oportunidade, evitando perda de validade de normas úteis"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "0:49:00",
+     "confianca": "media",
+     "justificativa": "alerta para cuidados com o manuseio por ser inflamável"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2/2.4.3",
+   "ts": "0:56:22",
+   "processo": "25351.921484/2022-97",
+   "interessado": "GGALI (Gerência-Geral de Alimentos)",
+   "assunto": "Abertura de processo regulatório e instrução normativa para atualizar a lista de partes de vegetais autorizadas para o preparo de chás (inclusão de folhas de guaiapu e correção da grafia de boldo e stévia na IN 159/2022), com dispensa de AIR e de consulta pública e inclusão como tema de atualização periódica",
+   "tema": [
+    "alimentos",
+    "chás / espécies vegetais",
+    "regulação normativa",
+    "atualização periódica"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização periódica da IN 159/2022; baixo impacto; sem riscos à saúde identificados; dispensa de AIR e CP.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "0:56:22",
+     "confianca": "alta",
+     "justificativa": "simplificação regulatória e atualização rápida, mantendo rigor e transparência"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:06:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "1:07:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "1:07:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:07:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.3",
+   "ts": "1:09:08",
+   "processo": "25351.915624/2021-15",
+   "interessado": "GGALI",
+   "assunto": "Abertura de processo regulatório para alterar a regulamentação de materiais metálicos em contato com alimentos (RDC 20/2007 e RDC 498/2021; alumínio sem revestimento; matérias-primas metálicas; cobre), com consulta pública e dispensa de AIR",
+   "tema": [
+    "alimentos",
+    "materiais em contato com alimentos",
+    "Mercosul / harmonização",
+    "regulação normativa"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Segunda etapa da revisão da Resolução GMC 46/2006; dispensa de AIR por convergência a padrões internacionais; consulta pública. Após a aprovação foi sorteada a relatoria do processo regulatório (Rômison Mota).",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "1:09:08",
+     "confianca": "alta",
+     "justificativa": "harmonização no Mercosul e mitigação de riscos do alumínio sem revestimento"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:15:28",
+     "confianca": "media",
+     "justificativa": "regulação responsiva; justifica a dispensa de AIR pela integração com o Mercosul"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "1:16:27",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "1:16:40",
+     "confianca": "media",
+     "justificativa": "alinhamento das normas ao padrão internacional"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:18:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.5/2.4.7",
+   "ts": "1:22:03",
+   "processo": "25351.929237/2022-39",
+   "interessado": "GHCOS",
+   "assunto": "Abertura de processo regulatório e minuta de RDC que altera a RDC 409/2020 (cosméticos para alisar ou ondular os cabelos): ampliação do prazo de adequação da rotulagem, com dispensa de AIR e de consulta pública",
+   "tema": [
+    "cosméticos",
+    "alisantes capilares",
+    "rotulagem",
+    "regulação normativa"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Mais de 90% dos registros não protocolaram alteração de rotulagem no prazo de 24 meses; pandemia afetou o setor; propõe ampliar o prazo de transição e prever esgotamento de estoque.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova",
+     "ts": "1:22:03",
+     "confianca": "alta",
+     "justificativa": "impacto da pandemia no setor de beleza e previsibilidade regulatória; baixa adesão ao peticionamento"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:29:00",
+     "confianca": "media",
+     "justificativa": "baixo nível de adesão justifica a alteração"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "1:29:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:30:10",
+     "confianca": "media",
+     "justificativa": "equilíbrio entre proteção da população, mercado e empregabilidade"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:32:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "1:33:23",
+   "processo": "25351.928808/2021-37",
+   "interessado": "ANVISA (GGMED/GGBIO; Diretoria 2)",
+   "assunto": "Referendo da prorrogação por 30 dias da Consulta Pública 1108/2022 (IN sobre procedimento otimizado de análise com base em autoridades regulatórias estrangeiras equivalentes, AREE)",
+   "tema": [
+    "medicamentos",
+    "confiança regulatória / AREE",
+    "consulta pública",
+    "referendo"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Total de 75 dias de contribuições (45 + 30) a pedido de entidades do setor (Grupo FarmaBrasil, Alanac, Pró Genéricos, Interfarma).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "1:33:23",
+     "confianca": "alta",
+     "justificativa": "dilação de prazo para compreensão adequada da proposta pelos interessados"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:34:30",
+     "confianca": "media",
+     "justificativa": "prazo já razoável (45 dias legais mais 30)"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "1:35:00",
+     "confianca": "media",
+     "justificativa": "75 dias suficientes; adiantou consulta pública sobre certificação de boas práticas e confiança regulatória"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "1:35:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "1:36:04",
+     "confianca": "media",
+     "justificativa": "confiança regulatória é caminho natural das agências fortes"
+    }
+   ]
+  },
+  {
+   "id": "2.4.4",
+   "ts": "1:40:17",
+   "processo": "25351.934715/2021-41",
+   "interessado": "Farmacopeia Brasileira (Comitê DCB)",
+   "assunto": "Proposta de RDC que atualiza a lista de Denominações Comuns Brasileiras (altera a RDC 469/2021), incluindo quatro novas denominações, com vigência imediata",
+   "tema": [
+    "medicamentos",
+    "DCB",
+    "regulação normativa",
+    "atualização periódica"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclui quatro DCB conforme Nota Técnica 11/2022; publicação imediata por ato de caráter geral.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "1:40:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:44:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "1:44:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "1:44:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:44:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.8 a 2.4.12",
+   "ts": "1:45:05",
+   "processo": "25351.553215/2009-66; 25351.553201/2009-38",
+   "interessado": "GGMED / Quarta Diretoria",
+   "assunto": "Rotulagem de medicamentos: RDC que revisa a RDC 71/2009; IN com lista de IFAs de similaridade fonética ou gráfica; IN para soluções parenterais de grande e pequeno volume; RDC de frases de alerta em bulas e embalagens (revisão da RDC 137/2003) e IN com substâncias/classes que exigem frases de alerta",
+   "tema": [
+    "medicamentos",
+    "rotulagem",
+    "segurança do paciente",
+    "frases de alerta",
+    "marca própria (vedação mantida)",
+    "regulação normativa"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Pacote de cinco instrumentos focado em segurança do paciente e erros de medicação; mantida a vedação de marca própria (art. 9 da CP 815/2020) por falta de AIR, com tema a ser tratado em processo regulatório específico; proíbe gravação direta em ampolas (etiquetas); permite logomarca da Anvisa.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "1:45:05",
+     "confianca": "alta",
+     "justificativa": "segurança do paciente; vedação de marca própria deve ser debatida em processo próprio com AIR (estudos de associações do setor, Abrafarma, Conselho Federal de Farmácia)"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "2:47:12",
+     "confianca": "media",
+     "justificativa": "regras alinham-se a necessidade de reduzir erros de medicação; concorda que marca própria exige discussão específica"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:52:30",
+     "confianca": "media",
+     "justificativa": "homenageia a condução do relator; marca própria tem ambiente próprio de debate"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "3:01:26",
+     "confianca": "media",
+     "justificativa": "reorganização com INs para frases de alerta; concorda em excluir marca própria do pacote; sugeriu o nome Anvisa na caixa"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "3:11:12",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.13",
+   "ts": "3:11:54",
+   "processo": "25351.?675/2020-40 (número parcial na legenda)",
+   "interessado": "GGMED / Quarta Diretoria",
+   "assunto": "Proposta de RDC que altera a RDC 47/2009 (bulas): permite bula por código bidimensional nas embalagens e reduz a quantidade de bulas em embalagens múltiplas (mínimo de 10% das embalagens primárias para uso agudo; 60 dias para uso contínuo) e inclui frase padrão sobre comprimidos partidos",
+   "tema": [
+    "medicamentos",
+    "bulas",
+    "transformação digital",
+    "sustentabilidade",
+    "regulação normativa"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Reduz bulas impressas descartadas e permite acesso digital; impacto positivo no mapeamento de impactos.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "3:11:54",
+     "confianca": "alta",
+     "justificativa": "racionalização de bulas impressas e adoção de mecanismo digital"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha integralmente",
+     "ts": "3:22:30",
+     "confianca": "media",
+     "justificativa": "alinha-se à transformação digital"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "3:24:40",
+     "confianca": "media",
+     "justificativa": "bulas obrigatórias que são descartadas sem utilidade prática"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "3:26:30",
+     "confianca": "media",
+     "justificativa": "exigirá monitoramento do acesso digital"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha na íntegra",
+     "ts": "3:28:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5.1",
+   "ts": "3:30:28",
+   "processo": "25351.9114/22-62 (número parcial na legenda)",
+   "interessado": "Assessoria de Melhoria da Qualidade Regulatória (AQR)",
+   "assunto": "Agenda de Avaliação de Resultado Regulatório (ARR) 2021/2022 da Anvisa: 10 ARR (8 obrigatórias e 2 eletivas)",
+   "tema": [
+    "boas práticas regulatórias",
+    "avaliação de resultado regulatório (ARR)",
+    "institucional"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Conclusão da agenda de ARR 2021/2022 conforme Decreto 10.411/2020 e Portaria 162/2021.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "3:30:28",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "3:33:40",
+     "confianca": "media",
+     "justificativa": "ARR é instrumento para tornar a regulação mais robusta, com lições da pandemia"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "3:36:29",
+     "confianca": "media",
+     "justificativa": "elogia o trabalho da assessoria de melhoria da qualidade regulatória"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "3:36:54",
+     "confianca": "media",
+     "justificativa": "compromisso das agências com AIR e ARR na lei das agências"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "3:38:30",
+     "confianca": "media",
+     "justificativa": "força de trabalho 30% menor; defende critérios de priorização das ARR"
+    }
+   ]
+  },
+  {
+   "id": "2.5.2",
+   "ts": "3:41:08",
+   "processo": "25351.916023/2021-11",
+   "interessado": "Assessoria de Melhoria da Qualidade Regulatória (AQR)",
+   "assunto": "Atualização anual 2023 da Agenda Regulatória 2021/2023 (10 projetos excluídos, 7 alterados, 11 incluídos; 159 projetos em 16 macrotemas) e arquivamento de sete processos regulatórios",
+   "tema": [
+    "agenda regulatória",
+    "institucional",
+    "boas práticas regulatórias"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "28 projetos concluídos na agenda 2021/2023 (21 em 2022).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "3:41:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "3:46:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "3:46:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "3:46:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "3:47:15",
+     "confianca": "media",
+     "justificativa": "destaca novos projetos: marco regulatório de alimentos, regularização condicional de medicamentos, terapias avançadas"
+    }
+   ]
+  },
+  {
+   "id": "2.5.3",
+   "ts": "4:18:05",
+   "processo": "25351.912117/2011-11",
+   "interessado": "AQR",
+   "assunto": "Retorno de vista de Daniel Meirelles: proposta de orientação de serviço sobre o fluxo regulatório e procedimentos para assuntos de atualização periódica (com aditamento ao voto 478/2022 aprovando a lista de assuntos de atualização periódica)",
+   "tema": [
+    "regulação normativa",
+    "atualização periódica",
+    "institucional",
+    "voto-vista"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Vista concedida em 23/11/2022 (reunião 22); Daniel Meirelles explica que o pedido foi para checar se a forma era adequada e, após reuniões com a PF e a AQR, acompanha integralmente.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova (com aditamento ao voto)",
+     "ts": "4:19:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "retorno de vista: acompanha integralmente",
+     "ts": "4:20:34",
+     "confianca": "alta",
+     "justificativa": "vista motivada por dúvida sobre a forma; reuniões com a PF e a AQR o convenceram da equidade regulatória"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "4:22:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "4:22:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "4:22:40",
+     "confianca": "media",
+     "justificativa": "defende também atualizar a Portaria 162"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta-C1",
+   "ts": "4:24:37",
+   "processo": "25351.93393/202-02 (número parcial na legenda)",
+   "interessado": "GPCON (Gerência de Produtos Controlados)",
+   "assunto": "Abertura de processo regulatório e RDC para atualizar o anexo I da Portaria SVS/MS 344/1998, incluindo o molnupiravir na lista C1 (retenção de receita), com dispensa de AIR e CP",
+   "tema": [
+    "medicamentos controlados",
+    "Portaria 344",
+    "covid-19",
+    "regulação normativa",
+    "atualização periódica"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Risco teratogênico/embriofetal; disponibilização no mercado privado exige retenção de receita e termo de responsabilidade.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova",
+     "ts": "4:24:37",
+     "confianca": "alta",
+     "justificativa": "potencial de dano fetal; retenção de receita para mitigar risco sanitário"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "4:31:47",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "4:32:10",
+     "confianca": "media",
+     "justificativa": "elogia agilidade do relator"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "4:32:30",
+     "confianca": "media",
+     "justificativa": "alinhado à segurança do paciente"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "4:32:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.7.1",
+   "ts": "4:33:52",
+   "processo": "25069.362301/2015-21",
+   "interessado": "Souza Cruz S.A.",
+   "assunto": "Recurso administrativo contra multa de R$ 100 mil (50 mil dobrada por reincidência) por comercializar cigarro Dunhill com aba frontal com mensagem publicitária não aprovada pela Anvisa (RDC 90/2007)",
+   "tema": [
+    "recursos administrativos",
+    "produtos fumígenos",
+    "fiscalização e sanções (multa)",
+    "rotulagem / embalagem"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade (conhecido e negado provimento)",
+   "resumo_voto": "Afasta prescrição intercorrente e nulidade; embalagem alterada exigia aprovação prévia; multa mantida. Houve sustentação oral da recorrente.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "4:38:42",
+     "confianca": "alta",
+     "justificativa": "sem prescrição; alteração de embalagem sem aprovação; dosimetria adequada (porte econômico, reincidência, risco sanitário)"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "4:46:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra",
+     "ts": "4:46:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "4:47:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "4:47:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.7.2",
+   "ts": "4:48:57",
+   "processo": "25351.431862/2019-40",
+   "interessado": "Felipe Hoolf (Fumo e Tabaco Marajó Ltda., conforme legenda)",
+   "assunto": "Recurso contra indeferimento da renovação de registro de produto fumígeno por falta do laudo analítico completo (RDC 559/2021)",
+   "tema": [
+    "recursos administrativos",
+    "produtos fumígenos",
+    "registro / renovação",
+    "laudos analíticos"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade (conhecido e negado provimento)",
+   "resumo_voto": "Prazos para análises prorrogados várias vezes; empresas tiveram mais de três anos; 165 petições já apresentaram laudos completos; pedido de retirada de pauta negado.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "4:49:30",
+     "confianca": "alta",
+     "justificativa": "empresa teve tempo suficiente; exigência analítica proporcional ao risco, independente da capacidade financeira"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "5:02:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra",
+     "ts": "5:02:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "5:03:07",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "5:03:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.7.3",
+   "ts": "5:03:35",
+   "processo": "25351.797070/2020-79",
+   "interessado": "Manoel de Oliveira Júnior",
+   "assunto": "Recurso contra indeferimento da renovação de registro de produto fumígeno por falta do laudo analítico (RDC 559/2021), caso semelhante ao anterior",
+   "tema": [
+    "recursos administrativos",
+    "produtos fumígenos",
+    "registro / renovação",
+    "laudos analíticos"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade (conhecido e negado provimento)",
+   "resumo_voto": "Adota os fundamentos do voto 274/22; não cabe à Anvisa buscar meios financeiramente acessíveis para as análises.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "5:03:35",
+     "confianca": "alta",
+     "justificativa": "mesmos fundamentos do item anterior"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "5:10:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "5:10:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "5:11:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "5:11:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.3.2.1 a 4.3.2.6",
+   "ts": "5:12:10",
+   "processo": "(vários, listados no extrato)",
+   "interessado": "Medicy (importação e comércio)",
+   "assunto": "Recursos: retirada do efeito suspensivo contra decisão que sancionou divulgação de produto com nome divergente do registro",
+   "tema": [
+    "recursos administrativos",
+    "efeito suspensivo",
+    "produtos para saúde",
+    "publicidade / propaganda",
+    "fiscalização e sanções"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Segue deliberações anteriores; acata recomendação da área de inspeção e fiscalização.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, retira o efeito suspensivo",
+     "ts": "5:12:10",
+     "confianca": "alta",
+     "justificativa": "divulgação em desacordo com o registro; segue outros julgados da agência"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "5:14:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "5:15:00",
+     "confianca": "media",
+     "justificativa": "confiança mútua entre regulado e regulador"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha na íntegra",
+     "ts": "5:15:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "5:15:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta-calendario",
+   "ts": "5:15:55",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Alteração do calendário de reuniões ordinárias de 2022, incluindo reunião em 22 de dezembro",
+   "tema": [
+    "institucional",
+    "calendário de reuniões"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Necessidade de deliberar temas importantes ainda em 2022.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "proponente, aprova",
+     "ts": "5:15:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "de acordo",
+     "ts": "5:16:22",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "de acordo",
+     "ts": "5:16:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "5:16:43",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "5:16:57",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "2.1.4 e 2.4.6 (revisão da RDC 302, laboratórios clínicos) - retirados por Alex Campos",
+  "2.4.5, 3.3.1.1, 3.3.1.2, 3.3.2 - retirados por Alex Campos",
+  "3.5.2.1 e 3.5.1.2 - retirados por Daniel Meirelles",
+  "3.4.7.1 a 3.4.7.14 (recursos) - adiados para reunião presencial subsequente a pedido dos recorrentes"
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes e números podem estar errados; Daniel Meirelles aparece como Daniel Pereira (Daniel Meirelles Fernandes Pereira), Rômison Mota como Robson Mota e Meiruze Freitas como Merusa/Mirus.",
+  "Os rótulos de falante do .md incluem Renato Porto, Daniela Marreco e Thiago Campos, que não estavam presentes (são diretores adjuntos ou erro de inferência); considerados apenas os cinco diretores citados na abertura.",
+  "O .md tem um único marcador de tempo; ts calculados pelo JSON de transcrição; ts de votos de quem só acompanha são aproximados (confiança média).",
+  "Números de processo parciais na legenda: 2.4.13 (...675/2020-40), 2.5.1 (25351.9114/22-62) e extrapauta C1 (25351.93393/202-02).",
+  "Votos dos seguidores em 3.1.7.1 a 3.1.7.3 e 2.1.x inferidos pela sequência da chamada do presidente; a fala de cada um é curta e a legenda truncada.",
+  "Item 3.1.7.2: nome da recorrente confuso na legenda (Felipe hoolf faia / Fumo e Tabaco Marajó).",
+  "Presidente da sessão nomeado na abertura (Antonio Barra Torres); ele vota por último."
+ ]
+}

@@ -1,0 +1,397 @@
+{
+ "meta": {
+  "video_id": "X6gaBXHrrDA",
+  "fonte": "legenda automática do YouTube (muito ruidosa); falantes inferidos; ts = tempo do vídeo (sessão começa ~0:32:36); ts de quem só acompanha o relator são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "19",
+  "data": "2020-10-07",
+  "formato": "presencial/transmissão online (sessão da manhã)",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Alessandra Soares",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Marcus Aurelio Araújo"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "19ª Reunião Ordinária Pública da Dicol, turno da manhã; interrompida para almoço às ~13:00 (retomada às 14:30 em outro vídeo).",
+   "Diretores substitutos (Meiruze Freitas, Rômison Mota, Marcus Aurelio Araújo) recém-redesignados por RDC de 06/10/2020; Barra Torres como Diretor-Presidente substituto. Meiruze Freitas foi indicada ao Senado para diretora efetiva.",
+   "Na abertura, Alessandra Soares denuncia ato de vandalismo (pichação) contra ela na sede; todos manifestam solidariedade.",
+   "Barra Torres informa que o processo da relatoria de Alessandra Soares (vista dele na RO 16, 28/08/2020, item 2.4.4 da pauta original) não foi pautado por precisar de mais análise.",
+   "Manifestações orais gravadas previstas para os itens 2.4.7 e 2.4.1.",
+   "Sorteios de relatoria após itens de abertura de processo: 2.1.5 sorteado para Marcus Aurelio Araújo (legenda: Marcos Miranda); relator do 2.3.1 não claro."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1.1 / 2.4.1",
+   "ts": "1:04:33",
+   "processo": "25351.931630/2020-21 (legenda imprecisa)",
+   "interessado": "Ministério da Agricultura (MAPA), por Ofício 518/2020; agricultores com estoques de paraquat",
+   "assunto": "Abertura de processo regulatório e RDC que altera a RDC 177/2017 (proibição do paraquat) para permitir o uso dos estoques remanescentes em posse de agricultores na safra 2020/2021, com medidas de mitigação de risco e grupo de trabalho com o MAPA para instrução normativa conjunta; dispensa de consulta pública e de AIR; tema avocado pelo Diretor-Presidente substituto",
+   "tema": [
+    "agrotóxicos",
+    "paraquat",
+    "uso de estoques remanescentes",
+    "RDC 177/2017",
+    "dispensa de AIR e consulta pública",
+    "mitigação de risco"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "Aprovado por unanimidade (abertura do processo regulatório e RDC)",
+   "unanime": true,
+   "resumo_voto": "Relator avocou o tema (art. 47 do Regimento) após pedido do MAPA; manteve o banimento, mas propôs permitir o esgotamento dos estoques na safra 2020/2021, citando risco de logística reversa e passivo ambiental, ausência de substituto em volume, impacto na safra de soja e parecer favorável da procuradoria e da GGTOX. Os demais diretores acompanharam.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "1:04:33",
+     "justificativa": "Avocou o processo; voto pela abertura do processo regulatório e pela RDC que permite o uso dos estoques remanescentes na safra 2020/2021, sem reabrir o banimento; cita parecer da procuradoria, nota técnica da GGTOX, impacto econômico e risco da logística reversa.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:29:00",
+     "justificativa": "Mantém coerência com seu voto 143/2020 da RO 18; há manifestações favoráveis da área técnica e jurídica; a proposta foi motivada pelo ofício do MAPA.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "aprova (voto próprio)",
+     "ts": "2:33:00",
+     "justificativa": "Voto próprio: em coerência com seu voto 207/2020 (vista na RO 18), admite a permissão do uso dos estoques para a safra 2020/2021 e pede que a GGTOX comunique à Dicol qualquer nova evidência que enseje reavaliação.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:59:10",
+     "justificativa": "Já se posicionara favoravelmente ao esgotamento de estoques na RO 18; cita riscos desconhecidos do retorno dos produtos à origem, interesse público e econômico, e pareceres da procuradoria e da GGTOX.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "3:06:08",
+     "justificativa": "Acompanha o voto pelo esgotamento do estoque do paraquat, em função dos considerandos e da nota técnica da GGTOX.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2 / 2.4.4",
+   "ts": "3:07:00",
+   "processo": "25351.9?0246/2020-94 (legenda imprecisa)",
+   "interessado": "Anvisa (controle especial; COVID-19)",
+   "assunto": "Abertura de processo regulatório e referendo da RDC 425/2020 (24/09/2020), que prorrogou a vigência da RDC 357/2020: quantidades máximas ampliadas de medicamentos de controle especial em notificações de receita e entrega remota/em domicílio por programa público, durante a emergência de saúde pública do coronavírus",
+   "tema": [
+    "medicamentos de controle especial",
+    "COVID-19",
+    "referendo de RDC ad referendum",
+    "entrega remota de medicamentos",
+    "RDC 357/2020",
+    "RDC 425/2020"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "Aprovado por unanimidade (abertura do processo e referendo da RDC 425/2020)",
+   "unanime": true,
+   "resumo_voto": "Prorrogação por mais seis meses das flexibilizações de controlados para evitar visitas frequentes a unidades dispensadoras durante a pandemia.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "3:08:03",
+     "justificativa": "Voto pela abertura do processo regulatório e pelo referendo da RDC 425/2020, que manteve a flexibilização de controle especial durante a emergência de saúde pública.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "3:11:00",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "3:11:20",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:11:40",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "3:12:00",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.4 / 2.4.5",
+   "ts": "3:12:18",
+   "processo": "25351.013090/2013-76 (legenda)",
+   "interessado": "Anvisa (boas práticas de distribuição de medicamentos)",
+   "assunto": "Retorno de vista (Alessandra Soares): abertura de processo regulatório e RDC que revoga a RDC 304/2019 (boas práticas de distribuição, armazenagem e transporte de medicamentos) e a RDC 360/2020, restaura a Portaria 802/98 e a RDC 320/2002 e dá retroatividade à nova norma a 16/03/2020, para corrigir falha jurídica na ampliação da vacatio legis",
+   "tema": [
+    "boas práticas de distribuição",
+    "medicamentos",
+    "vacatio legis",
+    "correção jurídica",
+    "RDC 304/2019",
+    "retorno de vista"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "Aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Alessandra Soares devolveu a vista e votou com a relatora: a proposta corrige falhas de ordem jurídica apontadas pela procuradoria, sem alteração de mérito.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "3:12:58",
+     "justificativa": "Voto original da RO 18 (15/09/2020) pela abertura do processo regulatório e pela minuta de RDC; mantido após o retorno da vista.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "voto-vista: acompanha a relatora",
+     "ts": "3:13:30",
+     "justificativa": "Entende que a proposta corrige a lacuna resultante da vigência da RDC 304/2019 e da prorrogação pela RDC 360/2020, que a procuradoria considerou sem amparo jurídico; não há alteração de mérito, apenas correções textuais e jurídicas.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "3:12:58",
+     "justificativa": "Já acompanhara a relatora na RO 18; não houve nova manifestação registrada nesta sessão.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "3:12:58",
+     "justificativa": "Já acompanhara a relatora na RO 18; não houve nova manifestação registrada nesta sessão.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "3:17:13",
+     "justificativa": "Presidente da sessão; aprovação declarada por unanimidade; voto inferido.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.5",
+   "ts": "3:17:30",
+   "processo": "25351.936018/2019-46 (legenda)",
+   "interessado": "Anvisa (GGFIS; fabricantes de produtos para saúde no exterior)",
+   "assunto": "Abertura de processo regulatório para revisão da RDC 183/2017 (programa de inspeção e certificação de boas práticas de fabricação de produtos para saúde fora do Brasil e do Mercosul), com simplificação de documentos e dispensa de AIR",
+   "tema": [
+    "produtos para saúde",
+    "certificação de boas práticas de fabricação (CBPF)",
+    "simplificação administrativa",
+    "dispensa de AIR",
+    "MDSAP",
+    "RDC 183/2017"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "Aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Relator propõe simplificar a documentação do CBPF e aceitar mais relatórios de outras autoridades, reduzindo exigências e carga administrativa; filas já normalizadas.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "3:17:30",
+     "justificativa": "Voto 64/2020: proposta motivada e fundamentada; dispensa de AIR por simplificação administrativa; reduz documentos e tempo dos fabricantes.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "3:26:00",
+     "justificativa": "Destaca que a revisão se liga ao programa de aprimoramento do parque fabril nacional de produtos para saúde; vota integralmente com o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:27:30",
+     "justificativa": "Apoia normas de simplificação e aperfeiçoamento; vê no MDSAP e na simplificação nova janela para o setor econômico.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "3:30:00",
+     "justificativa": "Acompanha integralmente e elogia a iniciativa.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "3:31:02",
+     "justificativa": "Acompanha; aprovação por unanimidade declarada.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "3:32:44",
+   "processo": "25351.922288/2019-34 (legenda)",
+   "interessado": "Anvisa (Farmacopeia Brasileira)",
+   "assunto": "Consulta pública de RDC que institui os colegiados da Farmacopeia Brasileira (comitê gestor e comitês técnicos temáticos) e aprova seu Regimento Interno, após o Decreto 9.759/2019, por 45 dias",
+   "tema": [
+    "Farmacopeia Brasileira",
+    "colegiados",
+    "consulta pública",
+    "regimento interno",
+    "Decreto 9.759/2019"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "Aprovada por unanimidade a consulta pública de 45 dias",
+   "unanime": true,
+   "resumo_voto": "Formaliza os colegiados da Farmacopeia, com mandatos, seleção por edital e reuniões públicas.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "3:33:08",
+     "justificativa": "Voto pela abertura de consulta pública de 45 dias; procuradoria favorável (parecer 96/2017).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "3:37:30",
+     "justificativa": "Acompanha o voto do presidente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "aprova",
+     "ts": "3:38:00",
+     "justificativa": "Sugere usar os comitês para formulário simplificado de registro, como feito com fitoterápicos.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:39:14",
+     "justificativa": "Acompanha o voto.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "3:39:30",
+     "justificativa": "Acompanha o voto (trecho confuso na legenda).",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2 / 2.3.7",
+   "ts": "3:40:22",
+   "processo": "25351.925557/2019-14 e 25351.1?768?/2017-36 (legenda imprecisa)",
+   "interessado": "Anvisa (GGTES; consultas públicas 911 e 912/2020)",
+   "assunto": "Prorrogação por mais 45 dias (total de 90) dos prazos da CP 911/2020 (revisão da RDC 44/2009, serviços de saúde) e CP 912/2020 (testes de análises clínicas e serviços de apoio ao diagnóstico, revisão da RDC 302/2005)",
+   "tema": [
+    "consulta pública",
+    "prorrogação de prazo",
+    "serviços de saúde",
+    "laboratórios clínicos",
+    "RDC 44/2009",
+    "RDC 302/2005"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "Aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Muitas contribuições (cerca de mil fichas na CP 912) e interface entre as duas consultas justificam mais 45 dias e reuniões setoriais.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "3:41:00",
+     "justificativa": "Relator das duas consultas por acordo entre diretorias; vota pela prorrogação de 45 dias para ampliar a participação e reduzir viés.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "3:45:03",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "3:45:05",
+     "justificativa": "Acompanha integralmente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:45:08",
+     "justificativa": "Acompanha o voto.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "3:45:11",
+     "justificativa": "Acompanha o voto.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "2.1.3 e 2.4.9",
+   "motivo": "Mantidos em pauta pela diretora Meiruze Freitas (legenda confusa quanto à numeração; ela retifica para 2.4.9)"
+  },
+  {
+   "item": "2.1.6 e 2.3.8",
+   "motivo": "Mantidos em pauta pelo diretor Rômison Mota"
+  },
+  {
+   "item": "2.1.7 e 2.4.10",
+   "motivo": "Retirados de pauta pelo diretor Rômison Mota (também citou 2.4.11 e 2.5.8, nesta lista mas só 2.1.7 e 2.4.10 repetidos no chamamento)"
+  },
+  {
+   "item": "Processo sob relatoria de Alessandra Soares (vista de Barra Torres na RO 16)",
+   "motivo": "Não pautado: precisa de maior tempo para análise e diligências"
+  },
+  {
+   "item": "2.5.1 (manifestação sobre o PL 5158/2019)",
+   "motivo": "Mantido em pauta pelo Diretor-Presidente; fora do trecho da manhã"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa; números de processos, itens e nomes podem estar errados.",
+  "Presidente da sessão identificado como Antonio Barra Torres pelas falas de abertura (Diretor-Presidente substituto); nome dele aparece na legenda.",
+  "Marcus Aurelio Araújo aparece na legenda como «Marcos Miranda»/«Márcio Miranda»; mapeado ao nome da lista por ser o diretor substituto.",
+  "Arquivo cobre apenas o turno da manhã (até o almoço); itens mantidos em pauta (muitos recursos) foram deliberados à tarde em outro vídeo e não estão aqui.",
+  "Votos de quem apenas acompanha têm ts aproximado e confiança média/baixa; manifestações orais anunciadas não estão detalhadas.",
+  "No item 2.1.4 votos de Mota e Marcus Aurelio vêm da RO 18 e o de Barra Torres é inferido da unanimidade.",
+  "Ts dos votos 2.1.5 e 2.3.1 interpolados entre início do item e a declaração de resultado."
+ ]
+}

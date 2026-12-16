@@ -1,0 +1,406 @@
+{
+ "meta": {
+  "video_id": "CXIXZPGYUH4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; o vídeo repete o mesmo conteúdo duas vezes (0:00-2:59 e 2:59-5:59) e a análise usa a primeira passagem; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "25",
+  "data": "2018-11-21",
+  "formato": "presencial (parte 2: destaques e recursos com sustentação oral)",
+  "presidente_da_sessao": "William Dib (Diretor-Presidente; inferido)",
+  "diretores_presentes": [
+   "William Dib",
+   "Fernando Garcia",
+   "Renato Porto",
+   "Alessandra Soares"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Parte 2 da 25ª ROP 2018; data real da reunião não consta na legenda (2019-02-28 é a data de upload); 2018-11-21 é estimativa, pois o texto cita fatos até 14/11/2018 e pauta de 27/11.",
+   "Sessão pública encerrada às 17h40; seguiu sessão fechada com recursos sigilosos (não transcritos).",
+   "Itens deliberados: 3352/3353, 3265, vancomicina e 3244-3246 (unânimes); pedidos de vista em 3366/3367, 3261/3262, 3263 e 3351; 3252/3253 mantido em pauta."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3352/3353",
+   "ts": "0:01:39",
+   "processo": "recursos contra Res. RE 1584/2018 (cancelamento de CBPF) e RE 1768/2018 (suspensão de fabricação de todos os medicamentos); números dos expedientes ilegíveis na legenda",
+   "interessado": "Theodoro F. Sobral (indústria farmacêutica, Piauí)",
+   "assunto": "Recursos administrativos de empresa farmacêutica contra o cancelamento do Certificado de Boas Práticas de Fabricação e contra a suspensão da fabricação de todos os medicamentos, após inspeção conjunta Anvisa/Visa-PI (13 não conformidades menores e 16 maiores); sustentação oral",
+   "tema": [
+    "registro de medicamentos",
+    "fiscalização e sanções",
+    "boas práticas de fabricação (CBPF)",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade: extinto o recurso contra o cancelamento do CBPF por perda de objeto (CBPF venceu em 5/9/2018) e negado provimento ao recurso contra a suspensão de fabricação",
+   "resumo_voto": "Empresa alegou boa-fé, cronograma de adequação e reinspeção estadual satisfatória em set/2018; a área técnica (GGFIS) apontou que pontos críticos (contenção de pó, sistema de qualidade) não estavam cumpridos. Relator extingue o 1º recurso por perda de objeto, nega provimento ao 2º e sugere prioridade da GGFIS na avaliação do relatório de reinspeção da Visa-PI e reavaliação da suspensão.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator: extingue por perda de objeto o recurso do CBPF e nega provimento ao da suspensão",
+     "ts": "0:20:33",
+     "confianca": "alta",
+     "justificativa": "CBPF vencido em 5/9/2018; riscos sanitários nas condições da inspeção; prazo da própria empresa para adequações já expirou; pede prioridade à reavaliação da reinspeção"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:21:10",
+     "confianca": "alta",
+     "justificativa": "CBPF é só uma fotografia; qualidade deve ser perene; indeferimento mantido por não haver garantia de reprodutibilidade do processo produtivo"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator (unanimidade declarada)",
+     "ts": "0:23:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3366/3367",
+   "ts": "0:24:45",
+   "processo": "expedientes ilegíveis na legenda (modificação pós-registro de medicamentos similar e genérico candesartana cilexetila + hidroclorotiazida)",
+   "interessado": "GeoLab Indústria Farmacêutica S.A.",
+   "assunto": "Recursos contra deferimento parcial de modificação pós-registro (ampliação de validade de 24 para 36 meses) dos medicamentos Clone (genérico e similar); relator propõe não conhecer por intempestividade (37 dias); sustentação oral sobre cancelamento dos registros Clone e arts. 17 e 19 da RDC 31/2014",
+   "tema": [
+    "registro de medicamentos",
+    "pós-registro (medicamento clone/matriz)",
+    "recursos administrativos",
+    "intempestividade",
+    "sustentação oral"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "pedido de vista (Alessandra Soares); suspenso",
+   "resumo_voto": "Relator: recursos interpostos fora do prazo de 30 dias (art. 15 §3º Lei 9.782/1999; art. 4º RDC 25/2008), logo não conhecidos. Empresa: Anvisa retratou a decisão do processo Matriz antes do fim do prazo; o art. 19 da RDC 31/2014 exige análise concomitante e mesma manifestação para Matriz e Clone.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator: não conhece dos recursos por intempestividade",
+     "ts": "0:41:35",
+     "confianca": "alta",
+     "justificativa": "prazo de 30 dias contados da publicação; recursos protocolados 37 dias depois"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "pede vista",
+     "ts": "0:41:50",
+     "confianca": "alta",
+     "justificativa": "a Anvisa deve rever o próprio ato (autotutela): processo Clone depende do Matriz, a responsabilidade pelos dados é da administração; tempestividade seria desnecessária de avaliar",
+     "tom": "argumentativo"
+    }
+   ]
+  },
+  {
+   "id": "3261/3262",
+   "ts": "0:43:52",
+   "processo": "expedientes ilegíveis (processos 25351.037... e nova forma farmacêutica); recursos contra caducidade de registro e contra indeferimento de nova forma farmacêutica",
+   "interessado": "Allergan Produtos Farmacêuticos Ltda. (medicamento Relestat, cloridrato de epinastina solução oftálmica 0,5 mg/mL)",
+   "assunto": "Recurso contra a publicação de caducidade do registro do Relestat (renovação protocolada fora do prazo legal por erro de data de vencimento publicada pela própria Anvisa) e recurso contra indeferimento de petição de nova forma farmacêutica; sustentação oral dispensada pela advogada",
+   "tema": [
+    "registro de medicamentos",
+    "caducidade de registro",
+    "renovação de registro",
+    "recursos administrativos",
+    "princípio da razoabilidade"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "pedido de vista (Alessandra Soares); itens suspensos",
+   "resumo_voto": "Relator reconhece que as duas renovações foram pedidas fora do prazo (1º semestre do último ano de validade), mas, como a Anvisa publicou reiteradamente setembro como mês de vencimento e só corrigiu para agosto em 2014, vota por provimento do recurso contra a caducidade (razoabilidade, boa-fé) e por perda de objeto do outro recurso; produto comercializado regularmente (IMS Health até ago/2018).",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator: dá provimento ao recurso contra a caducidade; perda de objeto do recurso contra indeferimento",
+     "ts": "0:57:27",
+     "confianca": "alta",
+     "justificativa": "erro reiterado da Anvisa na data de vencimento publicada; boa-fé e razoabilidade; efeito suspensivo torna o outro recurso sem objeto"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "pede vista",
+     "ts": "0:58:57",
+     "confianca": "alta",
+     "justificativa": "caso complexo, com muitas datas; quer entender porque existem outros casos semelhantes"
+    }
+   ]
+  },
+  {
+   "id": "3265",
+   "ts": "0:59:38",
+   "processo": "expediente ilegível; parecer 288/2018 da Coari",
+   "interessado": "empresa não identificada na legenda (medicamento genérico, comprimido revestido); representante convidada Talita Maria Peixoto de Jesus, que dispensou a sustentação",
+   "assunto": "Recurso contra indeferimento de petição de registro de medicamento genérico (método de determinação de substâncias relacionadas do produto acabado não específico; não conformidades maiores e menores)",
+   "tema": [
+    "registro de medicamentos",
+    "medicamentos genéricos",
+    "recursos administrativos"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade: conhece e nega provimento",
+   "resumo_voto": "Método analítico não específico (coeluição do fármaco nos estudos de degradação forçada) violou a RDC 899/2003 e a RDC 16/2007; a recorrente não contestou tecnicamente as não conformidades, apenas alegou ausência de exigência; indeferimento mantido.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator: conhece e nega provimento",
+     "ts": "1:04:40",
+     "confianca": "alta",
+     "justificativa": "não conformidades técnicas não rebatidas; ausência de exigência não afasta o indeferimento"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:05:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:05:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.4",
+   "ts": "1:05:24",
+   "processo": "RDC 183/2017 (programa de inspeção e procedimentos para CBPF de fabricantes de produtos para saúde localizados fora do país)",
+   "interessado": "GGTPS / GGFIS / Seprod / Regue",
+   "assunto": "Apresentação do plano de implementação e da avaliação do resultado regulatório (ARR) da RDC 183/2017, piloto do novo modelo de ciclo regulatório",
+   "tema": [
+    "produtos para saúde",
+    "regulação normativa",
+    "análise de impacto/avaliação de resultado regulatório",
+    "boas práticas de fabricação (CBPF)"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "apresentado, sem deliberação",
+   "resumo_voto": "Resultados informados pela área técnica: fila de 465 petições em out/2017; mais de 50% deferidas; mandados de segurança caíram de cerca de 180 (2015) para quase zero; inspeções por mês reduzidas de cerca de 30 para 6-10; prazo de certificação de 3-5 anos para cerca de 3 meses quando a documentação vem completa. Pontos a melhorar: relatórios sem tradução, fora do modelo MDSAP/IMDRF, sem comprovação de ações corretivas.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator: destaca resultado da norma e cobra plano de inspeção baseado em risco (sem votação)",
+     "ts": "1:30:00",
+     "confianca": "baixa",
+     "justificativa": "a RDC reduziu o prazo de CBPF em cerca de 50% da capacidade de avaliação; a qualificação das petições deve ser aplicada; ARR deve valer para todas as normas"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "comentário (sem votação)",
+     "ts": "1:39:00",
+     "confianca": "baixa",
+     "justificativa": "a norma mostra que a área técnica se supera; defende novos modelos de gestão sem risco à saúde"
+    }
+   ]
+  },
+  {
+   "id": "3161(?)",
+   "ts": "1:41:03",
+   "processo": "expedientes ilegíveis (renovação de registro de medicamento genérico cloridrato de vancomicina)",
+   "interessado": "empresa sucessora de Aspen Pharma (nome ilegível na legenda; algo como Maila Laboratórios); sustentação oral anterior de Márcio Raposo Almeida e Graziele Oliveira",
+   "assunto": "Recurso contra indeferimento da 2ª renovação de registro de vancomicina genérica por falta de nota fiscal de comercialização nos dois terços finais da validade (art. 43 RDC 60/2014; Lei 6.360/76, art. 12 §8º); item mantido em pauta na Dicol anterior",
+   "tema": [
+    "registro de medicamentos",
+    "renovação de registro",
+    "comercialização mínima",
+    "recursos administrativos",
+    "sucessão empresarial"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade: conhece e nega provimento; autos à GGFIS para processo administrativo sanitário sobre a ausência de comercialização",
+   "resumo_voto": "Sem vendas de 2013 ao pedido de renovação (ago/2017); descontinuação temporária autorizada em 2014; sucessora assume direitos e obrigações (RDC 102/2016), logo responde pela renovação; exceção para ausência de venda só vale a laboratórios oficiais.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator: conhece e nega provimento; determina instauração de PAS",
+     "ts": "1:54:31",
+     "confianca": "media",
+     "justificativa": "registro sem comercialização no último quinquênio não pode ser renovado; sucessora assume o histórico sanitário"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:55:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:55:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator, reforça",
+     "ts": "1:55:32",
+     "confianca": "alta",
+     "justificativa": "quem adquire registro deve fazer diligência e se sujeita ao indeferimento da renovação"
+    }
+   ]
+  },
+  {
+   "id": "3244 a 3246",
+   "ts": "1:56:06",
+   "processo": "expedientes ilegíveis; Voto 68/2018 (recursos contra indeferimentos por decurso de prazo de cumprimento de exigência)",
+   "interessado": "Made in Italy Importação, Comércio e Representação Ltda. (produtos Duo Retardante Plus e Duo Finíssimo; também Duo Morango, decidido antes)",
+   "assunto": "Recursos contra indeferimento de petições de registro de material de uso em saúde: o cumprimento de exigência em papel foi devolvido pela Gedoc por mídia eletrônica vazia (RDC 86/2016), falha de protocolo da própria Anvisa; tratamento desigual com processos idênticos",
+   "tema": [
+    "produtos para saúde",
+    "registro de produtos",
+    "recursos administrativos",
+    "protocolo / gestão documental"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade: dá provimento (não acata pareceres da CRPS/GGTPS) para que se analisem os documentos; revê de ofício decisão anterior do item 3.2.4.16 da ROP 20/2018 (Duo Morango)",
+   "resumo_voto": "Documentos entraram em períodos iguais e três de seis processos foram aceitos e outros devolvidos; invoca razoabilidade e in dubio pro societate; cobra que a Gematt, e não só a Gedoc, responda aos recursos.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator: dá provimento e revê de ofício voto anterior",
+     "ts": "2:14:01",
+     "confianca": "alta",
+     "justificativa": "tratamento diferenciado a processos protocolados nas mesmas condições; razoabilidade; falha da gestão documental",
+     "tom": "crítico"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:16:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:16:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:16:24",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3252/3253",
+   "ts": "2:16:40",
+   "processo": "expedientes ilegíveis; indeferimentos da AFE por falta de relatório de inspeção sanitária (art. 51 Lei 6.360/76; RDC 16/2014; RDC 204/2005)",
+   "interessado": "empresa não identificada (distribuidora de medicamentos e insumos farmacêuticos e de produtos para saúde)",
+   "assunto": "Recurso contra indeferimento de Autorização de Funcionamento (AFE) de distribuidora que apresentou licença sanitária em vez de relatório de inspeção; discussão sobre a posição provisória da Dicol e revisão da RDC 16/2014 (agenda regulatória tema 1.5)",
+   "tema": [
+    "autorização de funcionamento (AFE)",
+    "distribuidoras de medicamentos",
+    "recursos administrativos",
+    "agenda regulatória",
+    "insegurança jurídica"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "mantido em pauta (suspenso) para decisão uniforme da Dicol, com reunião interna e análise da área técnica/procuradoria; sem votação final",
+   "resumo_voto": "Relator vota por negar provimento e passa a seguir os pareceres da Coari, alertando que a aceitação da licença sanitária era entendimento provisório, sem avanço da revisão da RDC 16/2014 (última movimentação em 2017).",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator: nega provimento, passa a acompanhar a Coari e cobra a revisão da RDC",
+     "ts": "2:22:26",
+     "confianca": "alta",
+     "justificativa": "a decisão provisória gera insegurança jurídica e regulatória; revisão da RDC 16/2014 parada desde 2017",
+     "tom": "enfático"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:16:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "diverge: não acompanha o relator",
+     "ts": "2:22:56",
+     "confianca": "media",
+     "justificativa": "sempre votou a favor da aceitação da licença; mudança agora seria incoerente; distribuidora de medicamentos difere de farmácia; relatórios das Visas locais deixam a desejar"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "propõe manter em pauta e decidir de modo uniforme",
+     "ts": "2:29:49",
+     "confianca": "media",
+     "justificativa": "evitar pedido de vista; reunião de segunda-feira com a área técnica e retorno na terça"
+    }
+   ]
+  },
+  {
+   "id": "3263",
+   "ts": "2:30:11",
+   "processo": "expedientes ilegíveis (renovação de registro de medicamento similar levodopa + carbidopa; recurso contra indeferimento)",
+   "interessado": "Cristália Produtos Químicos Farmacêuticos Ltda. (similar Parkidopa/Levodopa + carbidopa)",
+   "assunto": "Recurso contra indeferimento de renovação de registro por falta de estudo de bioequivalência com medicamento de referência (Sinemet descontinuado em 2010); risco de desabastecimento (apenas dois produtos no mercado)",
+   "tema": [
+    "registro de medicamentos",
+    "renovação de registro",
+    "bioequivalência",
+    "desabastecimento",
+    "recursos administrativos"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "pedido de vista; suspenso",
+   "resumo_voto": "Relator: dez anos depois, há estudo de bioequivalência aprovado e o produto é essencial (RENAME, mercado concentrado em Carbidol e Parkidopa); vota por conhecer e dar provimento, retornando o processo à análise técnica da renovação.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator: conhece e dá provimento, retornando à área técnica",
+     "ts": "2:41:51",
+     "confianca": "alta",
+     "justificativa": "risco de monopólio e desabastecimento de antiparkinsoniano essencial; a Anvisa também demorou e aceitou a continuidade do estudo"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "pede vista (atribuição inferida da legenda)",
+     "ts": "2:42:05",
+     "confianca": "baixa",
+     "justificativa": "processo complexo, muito tempo decorrido, defendia aplicação literal da norma mas há risco de monopólio"
+    }
+   ]
+  },
+  {
+   "id": "3351",
+   "ts": "2:43:18",
+   "processo": "Voto 151/2018; processo de registro da pomada colagenase + cloranfenicol (expedientes ilegíveis)",
+   "interessado": "Cristália Produtos Químicos Farmacêuticos Ltda.",
+   "assunto": "Recurso contra indeferimento do registro de Kollagenase com cloranfenicol (pomada dermatológica) por falta de estudos da associação; destaque do relator, sem sustentação oral",
+   "tema": [
+    "registro de medicamentos",
+    "produtos biológicos",
+    "associação de fármacos (cloranfenicol)",
+    "recursos administrativos",
+    "racionalidade terapêutica"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "vista concedida (diretor que pediu vista não identificado); encerrada a sessão pública às 17h40",
+   "resumo_voto": "Relator vota por conhecer e dar parcial provimento, com sobrestamento da decisão e retorno à área técnica para realizar evento técnico-científico com consulta pública sobre a racionalidade do uso tópico de associações com cloranfenicol, pois manter o indeferimento obrigaria a revisão de outros medicamentos registrados (ex.: Iruxol).",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator: conhece e dá parcial provimento com sobrestamento e evento técnico-científico",
+     "ts": "2:58:44",
+     "confianca": "alta",
+     "justificativa": "indeferir isoladamente afetaria outros medicamentos com a mesma associação; decisão deve ser contextualizada com consulta pública e debate"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros: números de expedientes, nomes de empresas e de advogados ilegíveis; relator do item da vancomicina inferido (Alessandra diz «acompanho seu voto, Presidente») como William Dib, confiança média.",
+  "Data da reunião estimada (2018-11-21); não confirmada.",
+  "Quem conduz a sessão é inferido como Diretor-Presidente William Dib (mandatos.json); ele aparece pouco com voto próprio e a legenda sugere que ficou impedido em algum item; votos atribuídos a ele são inferência.",
+  "Vídeo contém duas cópias do mesmo conteúdo; só a primeira foi analisada; a segunda é repetição.",
+  "Nomes de diretores nos falantes iniciais ('Renato Porto, Alessandra Soares') são inferência do pipeline; a legenda chama Fernando Garcia de «Fernando Mendes».",
+  "Pedidos de vista de 3261/3262 e 3366/3367 atribuídos a Alessandra Soares pela fala; o de 3263 é inferido (baixa) e o de 3351 não foi identificado.",
+  "Votos de acompanhantes têm ts aproximado e confiança média ou baixa."
+ ]
+}

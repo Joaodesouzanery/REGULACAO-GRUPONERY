@@ -1,0 +1,364 @@
+{
+ "meta": {
+  "video_id": "Sd7Mx-W2nlI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "18ª Reunião Ordinária Pública",
+  "data": "2022-09-28",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Meiruze Freitas (Diretora-Presidente substituta)",
+  "diretores_presentes": [
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Alex Campos",
+   "Daniel Meirelles"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão iniciada às 14h; encerrada por volta das 16h com início de sessão reservada.",
+   "Homenagens ao ex-presidente Jarbas Barbosa, eleito diretor-geral da OPAS; reiterada a necessidade de recompor o quadro de servidores; reconhecimento da GGAF pelo Tesouro Nacional.",
+   "Retirados de pauta: 3.4.2.1 e 3.4.4.1 (Rômison Mota) e 2.1.1 e 2.4.7 (Daniel Meirelles).",
+   "Recursos administrativos julgados por circuito deliberativo (RDC 522/2021), exceto os itens de efeito suspensivo deliberados em sessão.",
+   "Manifestações orais recebidas para 3.1.2, 3.1.4, 3.2.2.1 e 4.5.2.1; vídeos exibidos na deliberação, mas os itens 3.1.2, 3.1.4 e 3.2.2.1 não aparecem na transmissão capturada.",
+   "Alex Campos saiu da reunião durante o item 4.5.2.2."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.4.1",
+   "ts": "0:44:18",
+   "processo": "25351.913250/2022-76",
+   "interessado": "Anvisa (GGTOX)",
+   "assunto": "Proposta de instrução normativa para alterar as monografias de 21 ingredientes ativos na relação de agrotóxicos, saneantes desinfetantes e preservativos de madeira (IN 103/2021); CP 1097/2022 com 3 contribuições",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos / monografias de ingredientes ativos",
+    "consulta pública"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização rotineira de monografias, com parecer favorável da GGTOX; consulta pública com três contribuições analisadas; sem passar pela Procuradoria por ser matéria técnica já padronizada.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "0:46:00",
+     "justificativa": "atualização técnica de rotina, precedida de consulta pública e parecer da GGTOX",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "0:48:20",
+     "justificativa": "elogiou a tecnicidade da relatora e o processo regulatório robusto por trás de itens rotineiros",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:48:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "0:49:05",
+     "confianca": "media"
+    }
+   ],
+   "unanime": true
+  },
+  {
+   "id": "2.4.2 a 2.4.4",
+   "ts": "0:49:22",
+   "processo": "25351.915541/2022-07; 25351.916458/2022-47",
+   "interessado": "Anvisa (GGTOX)",
+   "assunto": "Propostas de instrução normativa para incluir as monografias dos ingredientes ativos S21, M53 e A66 na relação de agrotóxicos, saneantes desinfetantes e preservativos de madeira (IN 103/2021); itens tratados em conjunto",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos / monografias de ingredientes ativos",
+    "consulta pública"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclusão de três monografias; consultas públicas sem contribuições; mesmo rito dos demais temas de atualização de monografias.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "0:51:00",
+     "justificativa": "inclusão de monografias após consultas públicas sem contribuições",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "0:52:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:52:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "0:52:45",
+     "confianca": "baixa"
+    }
+   ],
+   "unanime": true
+  },
+  {
+   "id": "2.4.5 e 2.4.6",
+   "ts": "0:53:11",
+   "processo": "25351.902929/2019-34",
+   "interessado": "Anvisa (GGMED / Segunda Diretoria)",
+   "assunto": "Proposta de RDC sobre registro de medicamentos sintéticos e semissintéticos novos, inovadores, genéricos e similares (revisão da RDC 200/2017, parte de segurança e eficácia, com vias de desenvolvimento completo e abreviado) e proposta de IN sobre assuntos para protocolo das solicitações de registro; voto 112/2022",
+   "tema": [
+    "registro de medicamentos",
+    "regulação normativa",
+    "medicamentos novos e inovadores",
+    "dados de vida real",
+    "propriedade intelectual e registro sanitário",
+    "convergência regulatória internacional",
+    "resposta ao setor regulado (Ofício 045/2022 da Lalá)"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Cria duas vias de registro (desenvolvimento completo e abreviado), aceita dados de literatura e dados de vida real, alinha o Brasil a FDA, EMA, Health Canada e TGA; reafirma a separação entre registro sanitário e patente (parecer da PF); inclui regras transitórias e possibilidade de submissão sem CPP com condicionantes; vigência em 1/11/2022. A parte de qualidade (tecnologia farmacêutica) fica para etapa posterior.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "0:54:00",
+     "justificativa": "marco de acesso e inovação: evita replicar estudos desnecessários, reduz custo para empresas menores, estimula medicamentos pediátricos e para doenças negligenciadas; padrão ouro de estudos clínicos continua; norma será monitorada e ajustada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:43:13",
+     "justificativa": "norma flexibiliza fontes de informação, harmoniza com requisitos internacionais e reduz carga administrativa; lembrou que o registro é decisão da área técnica, que ganha amparo jurídico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "1:44:20",
+     "justificativa": "revisão reivindicada pelo mercado e pelos especialistas; norma coloca a Anvisa ao lado das principais agências; defendeu aceitar dados de literatura e de vida real; citou barreira da precificação de novos produtos (fora da competência só da Anvisa)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o voto",
+     "ts": "1:47:18",
+     "justificativa": "descritores balizam a subjetividade, trazem previsibilidade ao setor e reforçam a política de acesso; apelo à indústria para seguir investindo em inovação",
+     "confianca": "alta"
+    }
+   ],
+   "unanime": true
+  },
+  {
+   "id": "4.5.2.2",
+   "ts": "2:00:24",
+   "processo": "25351.488817/2022-62",
+   "interessado": "Parte Imports Comércio de Importação e Exportação Ltda (prótese mamária texturizada, lote 21 1103; ensaio do Instituto Falcão Bauer de Qualidade)",
+   "assunto": "Recurso administrativo contra a Resolução RE 2017/2022 (medida preventiva que suspendeu comercialização, distribuição, importação e uso de prótese mamária texturizada); análise da retirada do efeito suspensivo; voto 157/2022",
+   "tema": [
+    "recursos administrativos",
+    "produtos para saúde / implante mamário",
+    "fiscalização e medida preventiva",
+    "efeito suspensivo"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade (retirada do efeito suspensivo, mantida a medida)",
+   "resumo_voto": "Ensaio de fadiga reprovado (produto classe de risco 3); empresa alegava vício de procedimento no ensaio (portaria Inmetro 5/2022, número de amostras); a área técnica e a ata de harmonização com o Inmetro indicam mínimo de dois corpos de prova para fadiga; mantém-se a medida pelo risco sanitário.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, retira o efeito suspensivo",
+     "ts": "2:02:00",
+     "justificativa": "medida respeita legalidade, motivação e razoabilidade e mitiga risco sanitário de implante reprovado em teste",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:11:40",
+     "justificativa": "lembrou o processo regulatório em aberto para que recursos contra medidas preventivas e cautelares não tenham efeito suspensivo; cobrou prazo para a GGREC propor a mudança normativa",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:12:00",
+     "confianca": "baixa"
+    }
+   ],
+   "observacoes": "Alex Campos saiu da reunião antes da deliberação e não votou.",
+   "unanime": true
+  },
+  {
+   "id": "4.5.2.3",
+   "ts": "2:13:34",
+   "processo": "25351.546237/2022-05",
+   "interessado": "Mega Vital Indústria e Comércio de Cosméticos Ltda",
+   "assunto": "Recurso administrativo contra a Resolução RE 1657/2022 (suspensão de fabricação, comercialização, distribuição, uso e propaganda de alisantes capilares notificados indevidamente); análise da retirada do efeito suspensivo; voto 150/2022",
+   "tema": [
+    "recursos administrativos",
+    "cosméticos / alisantes capilares (grau 2)",
+    "registro sanitário",
+    "fiscalização e medida preventiva",
+    "efeito suspensivo"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade (retirada do efeito suspensivo)",
+   "resumo_voto": "Alisantes são grau 2 e exigem registro (RDC 7/2015, art. 25, item 14 do anexo 8), não notificação; empresa não contestou a classificação; comercializar sem registro (art. 12 da Lei 6.360/76) gera risco à saúde.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, retira o efeito suspensivo",
+     "ts": "2:15:00",
+     "justificativa": "produto sujeito a registro foi indevidamente notificado; risco sanitário",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:21:09",
+     "justificativa": "reiterou os argumentos do voto anterior",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "2:21:23",
+     "confianca": "media"
+    }
+   ],
+   "observacoes": "Alex Campos ausente da deliberação.",
+   "unanime": true
+  },
+  {
+   "id": "3.4.11.1",
+   "ts": "0:36:34",
+   "processo": "não identificado",
+   "interessado": "sigiloso",
+   "assunto": "Item sigiloso (assunto não divulgado)",
+   "tema": [
+    "sigilo"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "sigilo aprovado por unanimidade; mérito não transmitido",
+   "unanime": true,
+   "resumo_voto": "Item sigiloso; pedido de sigilo do diretor Rômison Mota aprovado por unanimidade; mérito não transmitido",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "requer sigilo",
+     "ts": "0:36:34",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "de acordo com o sigilo",
+     "ts": "0:42:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o sigilo",
+     "ts": "0:42:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "põe em votação; sigilo aprovado",
+     "ts": "0:42:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4.5.2.1",
+   "ts": "0:41:39",
+   "processo": "não identificado",
+   "interessado": "sigiloso",
+   "assunto": "Item sigiloso (recurso com manifestação oral) (assunto não divulgado)",
+   "tema": [
+    "sigilo"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "sigilo aprovado por unanimidade; mérito não transmitido",
+   "unanime": true,
+   "resumo_voto": "Item sigiloso (recurso com manifestação oral); pedido de sigilo do diretor Daniel Meirelles aprovado por unanimidade; mérito não transmitido",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "requer sigilo",
+     "ts": "0:41:39",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "de acordo com o sigilo",
+     "ts": "0:42:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o sigilo",
+     "ts": "0:42:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "põe em votação; sigilo aprovado",
+     "ts": "0:42:30",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3.4.2.1",
+   "relator": "Rômison Mota",
+   "motivo": "retirado de pauta pelo diretor",
+   "ts": "0:36:21"
+  },
+  {
+   "item": "3.4.4.1",
+   "relator": "Rômison Mota",
+   "motivo": "retirado de pauta pelo diretor",
+   "ts": "0:36:21"
+  },
+  {
+   "item": "2.1.1",
+   "relator": "Daniel Meirelles",
+   "motivo": "retirado de pauta pelo diretor",
+   "ts": "0:41:35"
+  },
+  {
+   "item": "2.4.7",
+   "relator": "Daniel Meirelles",
+   "motivo": "retirado de pauta pelo diretor",
+   "ts": "0:41:35"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; o 'Daniel Pereira' da legenda foi mapeado para Daniel Meirelles (diretor presente desde 25/07/2022) e 'Robson/Romerson Mota' para Rômison Mota; os rótulos de falantes do cabeçalho do .md são inferidos e pouco confiáveis.",
+  "Presidente da sessão: Meiruze Freitas, nomeada na abertura como Diretora-Presidente substituta; votos dela por último, confiança media.",
+  "Diretor-presidente Antonio Barra Torres estava fora (representando o Brasil na OPAS em Washington, segundo as falas); não votou.",
+  "Votos de quem apenas acompanha são aproximados; nos itens 2.4.1 a 2.4.4 e 4.5.2.2 a fala de Rômison Mota não foi captada, com voto inferido do resultado unânime (confiança baixa).",
+  "Itens 3.4.11.1 e 4.5.2.1 sigilosos, sem mérito; processo não identificado; ordem e ts dos votos de sigilo aproximados.",
+  "Itens de pauta 3.1.2, 3.1.4 e 3.2.2.1 (com manifestação oral) não aparecem na transcrição, provavelmente julgados em circuito deliberativo; não registrados.",
+  "Número do processo 2.4.1 na legenda tem dígitos distorcidos (25351.91 3250/2022-76).",
+  "Tempos de início da sessão ~0:20; ts aproximados a partir da transcrição."
+ ]
+}

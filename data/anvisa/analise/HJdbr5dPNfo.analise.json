@@ -1,0 +1,217 @@
+{
+ "meta": {
+  "video_id": "HJdbr5dPNfo",
+  "fonte": "legenda automática do YouTube (muito ruidosa); falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "10ª Reunião Ordinária Pública (parte 1)",
+  "data": "2018-11-29",
+  "formato": "presencial",
+  "presidente_da_sessao": "William Dib (Diretor-Presidente, inferido)",
+  "diretores_presentes": [
+   "William Dib",
+   "Renato Porto",
+   "Fernando Garcia",
+   "Alessandra Soares"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Parte 1 do vídeo: abertura às 11h39, tratamento de retiradas, destaques e requerimentos de sigilo, 3 itens deliberados e um 4º (2.3.1) com pedido de vista; pausa para almoço às 12h45, retomada às 14h15 (na parte 2).",
+   "Requerimentos de sigilo aceitos por todos os diretores: itens 3.1.7.4 e 3.1.7.5 (Novartis Biociências e outra empresa; relator Fernando Garcia) e itens 3.3.7.1 e 3.3.7.2 (relator William Dib), mais item 3.4.x.",
+   "Itens 2.3.1 teve sustentações orais de Sindusfarma, Grupo Pharma Brasil e uma associação (nome ininteligível); manifestações contra o art. 30/31 da minuta (revogação do art. 9º da RDC 10/2011, controle de qualidade próprio de importadoras)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta",
+   "ts": "0:15:56",
+   "processo": "proposta de iniciativa (GGTPS) - alteração da RDC 62/2016",
+   "interessado": "Gerência-Geral de Tecnologia de Produtos para a Saúde (GGTPS)",
+   "assunto": "Inclusão extrapauta e aprovação de proposta de iniciativa para alterar a RDC 62/2016 (transferência de titularidade de registro) e ampliar o conceito de operação comercial para abranger cessão de ativos sem venda, com tramitação especial",
+   "tema": [
+    "regulação normativa (RDC)",
+    "proposta de iniciativa",
+    "transferência de titularidade de registro",
+    "produtos para a saúde"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade; Fernando Garcia sorteado relator do processo regulatório",
+   "resumo_voto": "GGTPS aponta definição limitada de operação comercial (só venda de ativos); 1237 petições de transferência em 2017 (quase o triplo do ano anterior) e 193 até meados de abril de 2018; sem aumento de risco sanitário; proposta com regime de tramitação especial.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova a proposta de iniciativa",
+     "ts": "0:18:00",
+     "justificativa": "conceito de operação comercial restrito à venda causa transtornos à área técnica e ao setor; cessão de ativos mantém as condições sanitárias",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acata",
+     "ts": "0:22:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:22:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "aprova (presidente da sessão, inferido)",
+     "ts": "0:23:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1",
+   "ts": "0:23:30",
+   "processo": "consulta pública - migração de cadastro para notificação (dispositivos médicos classe de risco I)",
+   "interessado": "GGTPS / Diretoria de Regulação",
+   "assunto": "Proposta de consulta pública (60 dias) para migrar produtos para a saúde de classe de risco I do regime de cadastro para o de notificação (altera RDCs 36/2015 e 40/2015)",
+   "tema": [
+    "consulta pública",
+    "dispositivos médicos classe I",
+    "cadastro e notificação",
+    "regulação normativa (RDC)",
+    "agenda regulatória"
+   ],
+   "relator": "William Dib (inferido)",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Classe I representou cerca de 37% das petições primárias em dois anos, com baixo risco e sem eventos adversos graves relevantes; notificação dispensa análise técnica prévia; mantidos requisitos documentais, relatório técnico e BPF; alinhado a FDA, TGA e Health Canada; relator concorda com parecer da Procuradoria sobre uniformizar nomenclatura (registro, cadastro, notificação) em revisão geral futura; rotulagem adequada em até 365 dias.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova a consulta pública (60 dias)",
+     "ts": "0:25:00",
+     "justificativa": "agilidade processual sem aumento de risco sanitário; foco da Anvisa em produtos de maior risco; alinhamento internacional",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o voto",
+     "ts": "0:33:41",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:33:55",
+     "justificativa": "parabeniza relator e área pela agilidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha (elogia a conexão com a vida real do setor)",
+     "ts": "0:34:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2.6",
+   "ts": "0:35:07",
+   "processo": "consulta pública - monografias de ingredientes ativos de agrotóxicos (RDC 165/2003)",
+   "interessado": "Gerência-Geral de Toxicologia (GGTOX)",
+   "assunto": "Consulta pública (30 dias) para alterar monografias de cinco ingredientes ativos de agrotóxicos, domissanitários e preservantes de madeira, entre eles um de nome Beauveria bassiana",
+   "tema": [
+    "consulta pública",
+    "agrotóxicos",
+    "toxicologia",
+    "monografias"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado (votos dos demais não audíveis na legenda)",
+   "resumo_voto": "Alteração de cinco monografias na relação publicada pela RDC 165/2003, com 30 dias de contribuições.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova a consulta pública",
+     "ts": "0:36:31",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:37:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:37:40",
+   "processo": "25351.707844/2012-68",
+   "interessado": "Sindusfarma; Grupo Pharma Brasil; associação do setor (sustentações orais)",
+   "assunto": "Proposta de RDC sobre terceirização de etapas de produção, análise de controle de qualidade, transporte e armazenamento de medicamentos e produtos biológicos (revisão da RDC 25/2007), com minuta correlata de alterações de pós-registro; inclui operador logístico",
+   "tema": [
+    "regulação normativa (RDC)",
+    "terceirização",
+    "medicamentos",
+    "produtos biológicos",
+    "fitoterápicos",
+    "operador logístico",
+    "sustentação oral",
+    "pedido de vista"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "pedido de vista; adiado",
+   "resumo_voto": "Relator vota pela aprovação: minutas após duas consultas públicas (52/2013 e 273/2016); remove proibições da RDC 25/2007, institui responsabilidade solidária, qualificação da contratada, retenção de dados 5 anos e regras para operadores logísticos; menos burocracia (Decreto 9.094). Sindusfarma e Pharma Brasil apoiam a terceirização mas questionam a alteração da RDC 10/2011 (importadoras, arts. 30 e 31 da minuta); a associação pede exclusão desses artigos. Houve pedido de vista para estudar o ponto.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova a proposta",
+     "ts": "0:56:00",
+     "justificativa": "norma avançada que qualifica a terceirização sem reduzir o controle sanitário e reduz carga administrativa",
+     "confianca": "media"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "pede vista",
+     "ts": "1:07:47",
+     "justificativa": "questões relevantes levantadas nas sustentações exigem reflexão e debate; único ponto controverso",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3.1.5.1 - recurso administrativo (aguardando posição formal da Secretaria de Saúde sobre capacidade operacional da empresa)",
+   "relator": "não identificado",
+   "motivo": "falta posicionamento formal da vigilância estadual",
+   "ts": "0:04:00"
+  },
+  {
+   "item": "3.1.7.3 - recurso de FD Alergênicos Farmacêutica Ltda.",
+   "relator": "não identificado",
+   "motivo": "depende de certificado de boas práticas de fabricação em análise pela vigilância do Rio de Janeiro",
+   "ts": "0:04:30"
+  },
+  {
+   "item": "3.5.1 - recurso de Ponte e Brito Ltda.",
+   "relator": "não identificado",
+   "motivo": "retirado de pauta",
+   "ts": "0:05:00"
+  },
+  {
+   "item": "3.2.7.5",
+   "relator": "não identificado",
+   "motivo": "processo sorteado fora do prazo, com informações faltantes; relator sem condições de decidir",
+   "ts": "0:06:30"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa (início com lixo de G1/E aí); números de itens, empresas e processos distorcidos.",
+  "Presidente da sessão não nomeado: atribuído a William Dib (Diretor-Presidente desde out/2018, mandatos.json); votos dele com confiança baixa/média.",
+  "Relator do item 2.2.1 inferido como William Dib pela ordem de votação (Alessandra, Fernando, Renato); incerto.",
+  "Quem pediu vista no item 2.3.1 não é identificável na legenda; registrado como não identificado.",
+  "Os itens 2.2.1 (CP agrotóxicos) e 2.2.6 têm votos dos demais diretores inaudíveis; só os claros foram registrados.",
+  "Itens de recursos administrativos (3.x) retirados e destaques mal transcritos; numeração aproximada.",
+  "Nomes: Fernando Mendes Garcia Neto = Fernando Garcia; Jarbas Barbosa não aparece como presente na lista (distorção 'Barbosa Silva Júnior' na abertura; mandato dele terminou em jul/2018); Daniel Meirelles aparece só no cabeçalho inferido, não foi confirmado.",
+  "Parte 1 do vídeo; o restante da reunião (após o almoço, 14h15) está em outro vídeo."
+ ]
+}

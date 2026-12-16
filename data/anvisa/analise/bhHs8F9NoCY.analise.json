@@ -1,0 +1,35 @@
+{
+  "meta": {"video_id": "bhHs8F9NoCY", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "9ª Reunião Extraordinária Pública de 2022", "data": "2022-06-30", "formato": "videoconferência",
+    "presidente_da_sessao": "Meiruze Freitas (Diretora-Presidente substituta)",
+    "diretores_presentes": ["Meiruze Freitas", "Alex Campos", "Rômison Mota", "Cristiane Gomes"],
+    "ausentes": ["Antonio Barra Torres"],
+    "observacoes": ["Pauta única: itens 2.1.1 (abertura de processo regulatório) e 2.4.1 (minuta de RDC), tratados em conjunto; a transcrição fala em 2.4.8 no encerramento, provavelmente erro de legenda.", "Sessão aberta às 10h10 e encerrada às 12h07; queda de energia do relator durante a leitura do voto.", "Sustentações orais da Sindusfarma e da Blau Farmacêutica antes do voto.", "Aprovado por unanimidade, segundo a presidente substituta."]
+  },
+  "itens": [
+    {
+      "id": "2.1.1 e 2.4.1", "ts": "0:02:05",
+      "processo": "25351.925653/2020-21 (número aproximado pela legenda)", "interessado": "Anvisa (5ª Diretoria); manifestações da Sindusfarma e da Blau Farmacêutica",
+      "assunto": "Abertura de processo regulatório e RDC que prorroga por 30 dias a vigência da RDC 563/2021, que dispõe de forma extraordinária e temporária sobre requisitos para importação e uso de imunoglobulina humana, em razão da emergência de saúde pública da covid-19",
+      "tema": ["importação excepcional de medicamento sem registro", "imunoglobulina humana / hemoderivados", "desabastecimento", "regulação normativa (RDC)", "covid-19"],
+      "relator": "Alex Campos", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Prorrogação da RDC 563/2021 até 31/07/2022 (30 dias, em vez dos 90 habituais), com dispensa de consulta pública, AIR e monitoramento. Argumentos: desabastecimento persiste (11 de 19 estados respondentes relatam falta; Conass, Anahp e Ministério da Saúde pedem manutenção), a Resolução Cmed 7/2022 liberou o critério de preço e precisa de tempo para produzir efeito, e os lotes importados passam pelo INCQS. Inclui artigo para proteger processos de importação protocolados na Anvisa sob a norma (sugestão da Procuradoria). Sindusfarma aceitou prorrogação pelo menor prazo necessário; Blau pediu a não renovação.",
+      "votos": [
+        {"diretor": "Alex Campos", "voto": "relator, aprova a abertura do processo e a prorrogação por 30 dias", "ts": "0:09:01", "justificativa": "equilibrar acesso a medicamento e vigilância sanitária; desabastecimento persiste e a Resolução Cmed 7/2022 precisa de transição, por isso prazo curto de 30 dias", "tom": "técnico, longo e detalhado", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha o relator", "ts": "1:15:24", "justificativa": "importação excepcional é a última ação regulatória, o melhor cenário é o de produtos registrados; a Resolução Cmed e o trabalho do INCQS dão segurança à prorrogação de 30 dias", "confianca": "media"},
+        {"diretor": "não identificado", "voto": "acompanha integralmente o voto do relator", "ts": "1:20:13", "justificativa": "apesar do fim da pandemia declarado e de duas prorrogações, o risco de desabastecimento persiste e a medida mitiga o risco; agradece a convocação da reunião sobre dispositivos eletrônicos para fumar (6/7)", "confianca": "baixa"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha o relator", "ts": "1:22:47", "justificativa": "o registro é a melhor estratégia; a importação sem registro é medida excepcional; a regulação de preços da Cmed deve reduzir o risco, e o tema deve voltar à Diretoria Colegiada após os 30 dias", "confianca": "media"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha o relator; presidente da sessão, anuncia aprovação por unanimidade", "ts": "1:28:17", "justificativa": "defende a higidez da Diretoria Colegiada e as boas práticas regulatórias; proclama o resultado às 1:30:49", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros; número do processo e alguns nomes são aproximados.",
+    "Diretor que votou entre Rômison Mota e Cristiane Gomes (a partir de 1:20:13) não foi nomeado na legenda; registrado como não identificado.",
+    "Presidente da sessão inferida pela fala de abertura (Diretora-Presidente substituta Meiruze Freitas); Antonio Barra Torres citado em terceira pessoa.",
+    "Votos de Rômison Mota e Cristiane Gomes: atribuição pela ordem de chamada e pelo nome citado, confiança media; minutos aproximados.",
+    "Não há menção a Daniela Marreco votando; aparece apenas em agradecimento do relator."
+  ]
+}

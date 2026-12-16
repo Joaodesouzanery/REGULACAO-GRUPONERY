@@ -1,0 +1,39 @@
+{
+  "meta": {"video_id": "rA7yJODdero", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:08)", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "13ª Reunião Extraordinária Pública de 2022",
+    "data": "2022-08-19",
+    "formato": "videoconferência",
+    "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+    "diretores_presentes": ["Antonio Barra Torres", "Meiruze Freitas", "Rômison Mota", "Alex Campos", "Daniel Meirelles"],
+    "ausentes": [],
+    "observacoes": ["Sessão de tema único (itens 2.1.1 e 2.4.1 tratados em conjunto), aberta por volta das 10h03 e encerrada às 11h40 de 19/08/2022.", "Aprovado por unanimidade, com dispensa de AIR, consulta pública e MMA/ARR."]
+  },
+  "itens": [
+    {
+      "id": "2.1.1 e 2.4.1", "ts": "0:14:59",
+      "processo": "25351.921.2009/2020-96 (número lido com ruído na legenda)",
+      "interessado": "Ministério da Saúde (único legitimado a pedir a dispensa)",
+      "assunto": "Proposta de abertura de processo regulatório e de RDC que dispõe sobre a dispensa excepcional e temporária de registro e os requisitos para autorização excepcional de importação de medicamentos e vacinas adquiridos pelo Ministério da Saúde para prevenção ou tratamento da monkeypox (varíola dos macacos), em razão da emergência de saúde pública de importância internacional",
+      "tema": ["emergência de saúde pública / monkeypox", "dispensa de registro de medicamentos e vacinas", "importação excepcional", "regulação normativa (RDC)", "dispensa de AIR e consulta pública", "convergência regulatória / confiança em autoridades estrangeiras", "Ministério da Saúde"],
+      "relator": "Meiruze Freitas",
+      "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Vigência temporária (180 dias). Dispensa de registro mediante pedido do Ministério da Saúde, com base em aprovação por ao menos uma autoridade de referência (OMS, EMA, FDA, MHRA, PMDA, Health Canada) e BPF atestadas por membro do PIC/S; responsabilidades do Ministério da Saúde em monitoramento, farmacovigilância e recolhimento; dispensa de AIR, consulta pública e avaliação de resultado regulatório por urgência; parecer favorável da Procuradoria.",
+      "votos": [
+        {"diretor": "Meiruze Freitas", "voto": "relatora, aprova (inclusive dispensa de AIR, consulta pública e MMA/ARR)", "ts": "0:16:30", "justificativa": "cenário de crescimento de casos da monkeypox no país, ausência de produtos registrados e de interesse dos desenvolvedores em registrar; ferramenta restrita, com Ministério da Saúde como única fonte de submissão, que não abre mão das prerrogativas da Anvisa", "confianca": "alta"},
+        {"diretor": "Daniel Meirelles", "voto": "acompanha a relatora na íntegra", "ts": "1:01:02", "justificativa": "segurança jurídica e acesso do SUS a medicamentos e vacinas, sem abrir mão do regulamento sanitário; aproveitamento das análises de agências de referência; reforça que não se aprovam vacinas ou medicamentos naquela sessão", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha integralmente a relatora, voto pela aprovação", "ts": "1:07:14", "justificativa": "oportunidade da deliberação diante do cenário epidemiológico (3.450 casos no Brasil e mais de 40 mil no mundo, segundo a fala); mecanismo excepcional e temporário não dispensa a avaliação da Anvisa e simplifica a documentação e prioriza a análise", "confianca": "alta"},
+        {"diretor": "Alex Campos", "voto": "acompanha integralmente o voto da relatora", "ts": "1:16:38", "justificativa": "norma nasce da experiência da agência na pandemia, na linha de agência de acesso; cuidados previstos (protocolo prévio no Ministério da Saúde, prazo de 7 dias, diligências, agências de referência)", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha, voto pela aprovação da abertura do processo com dispensa de AIR, consulta pública e MMA/ARR e da minuta de RDC", "ts": "1:40:20", "justificativa": "dispensa de registro não é deixar de regular; resposta rápida à emergência com corpo técnico enxuto; defende a recomposição do quadro de servidores; proclama a aprovação por unanimidade", "confianca": "media", "tom": "institucional, com defesa da agência e do quadro de servidores"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros: nomes próprios, números de processo e valores podem estar errados; o número do processo foi reconstruído com incerteza.",
+    "O Diretor-Presidente não é nomeado na legenda de abertura; atribuído a Antonio Barra Torres pelo mandatos.json (Diretor-Presidente em 2022) e pela fala de abertura citando o cumprimento a diretores; confiança media no seu voto.",
+    "O diretor chamado na legenda de «Daniel Pereira» foi mapeado para Daniel Meirelles (nome canônico da lista da agência); inferência.",
+    "A lista de falantes inferidos no cabeçalho do .md (Renato Porto, Daniela Marreco, Thiago Campos) é ruído: Daniela Marreco é citada como diretora-adjunta (servidora), não votou.",
+    "Os ts dos votos marcam o início da fala de cada diretor; a declaração de voto de Barra Torres ocorre por volta de 1:40:20 (6020 s) e a proclamação do resultado em 1:41:15."
+  ]
+}

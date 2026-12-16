@@ -1,0 +1,525 @@
+{
+ "meta": {
+  "video_id": "8nDqDEfsjwE",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de acompanhamentos aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "6",
+  "data": "2020-04-28",
+  "formato": "videoconferência parcial",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente Substituto)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Marcus Aurelio Araújo"
+  ],
+  "ausentes": [
+   "Alessandra Soares"
+  ],
+  "observacoes": [
+   "6ª Reunião Ordinária Pública de 2020, aberta às 9h15 e encerrada às 11h46; Alessandra Soares ausente por motivo de saúde, itens mantidos em pauta.",
+   "Item 1.2 retirado de pauta por Rômison Mota (proposta de alteração da ordem de serviço do sorteio de relatoria, a ser tratada por circuito deliberativo).",
+   "Mais de 100 inscrições de manifestação oral nos itens 2.1.3 e 2.4.3 foram disponibilizadas antecipadamente aos diretores.",
+   "Barra Torres, Meiruze Freitas, Rômison Mota e Marcus Aurelio Araújo (chamado «Marcos Miranda» na legenda) são diretores substitutos ou titulares na recomposição de 2020."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1.1",
+   "ts": "0:04:37",
+   "processo": "",
+   "interessado": "GGTPS / Diretoria 3",
+   "assunto": "Informe sobre atividades da Gerência-Geral de Tecnologia de Produtos para a Saúde no enfrentamento da emergência de saúde pública da covid-19",
+   "tema": [
+    "informe",
+    "covid-19",
+    "produtos para saúde",
+    "testes diagnósticos in vitro"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "informe sem deliberação; apresentação do gerente-geral interrompida por falha de áudio e não concluída",
+   "resumo_voto": "Rômison Mota agradece apoio das Diretorias 4 e 5 (cessão de servidores para força-tarefa de registros) e destaca a publicação da fila de processos de testes de covid-19; apresentação do gerente-geral Leandro Rodrigues Pereira prejudicada por problemas técnicos; no retorno (1:43) o relator oferece os slides.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, apresenta informe",
+     "ts": "0:04:37",
+     "justificativa": "agradece apoio das outras diretorias e defende a transparência com a publicação da fila de processos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "parabeniza a GGTPS pela publicação das informações no site",
+     "ts": "1:44:32",
+     "justificativa": "transparência e apoio a decisões",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "parabeniza; trabalho facilita respostas ao setor e à sociedade",
+     "ts": "1:44:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "1.3",
+   "ts": "0:12:37",
+   "processo": "",
+   "interessado": "GGLAS (laboratórios) / Diretoria 4",
+   "assunto": "Informe sobre o programa de monitoramento de produtos de cannabis (RDC 327/2019)",
+   "tema": [
+    "informe",
+    "cannabis",
+    "monitoramento de qualidade",
+    "regulação normativa"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "informe sem deliberação",
+   "resumo_voto": "Programa multinível (matriz de risco, triagem com dispositivos portáteis de infravermelho, análises fiscais em parceria com INCQS/Fiocruz). Marcus Aurelio defende estender o monitoramento a eficácia e segurança, envolvendo monitoramento e fiscalização.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, apresenta informe",
+     "ts": "0:12:45",
+     "justificativa": "programa de monitoramento focado em qualidade, com três níveis",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "comenta; pede monitoramento também de eficácia e segurança",
+     "ts": "0:16:29",
+     "justificativa": "produto sem eficácia e segurança comprovadas como medicamento; envolver todas as diretorias",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "sem comentário",
+     "ts": "0:17:25",
+     "justificativa": "Registra não ter nada a acrescentar",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1 e 2.4.1",
+   "ts": "0:18:54",
+   "processo": "25351.559737/2012-41",
+   "interessado": "Anvisa",
+   "assunto": "Abertura de processo de regulação e referendo da RDC 371/2020 (altera a RDC 370: autorização prévia para exportação de insumos e produtos destinados ao combate da covid-19; nitazoxanida)",
+   "tema": [
+    "referendo de RDC",
+    "covid-19",
+    "exportação de insumos / medicamentos",
+    "nitazoxanida",
+    "regulação normativa"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Preservar o abastecimento da nitazoxanida para as indicações já aprovadas diante de possível corrida por suas supostas propriedades contra a covid-19; AIR e consulta pública dispensadas por urgência.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova abertura e referenda",
+     "ts": "0:19:30",
+     "justificativa": "evitar desabastecimento e preservar o uso consagrado do medicamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:25:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:25:44",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:25:49",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2 e 2.4.2",
+   "ts": "0:26:03",
+   "processo": "25351.909156/2020-51",
+   "interessado": "Anvisa",
+   "assunto": "Abertura de processo de regulação e referendo da RDC 376/2020 (altera a RDC 355: suspensão de prazos de atos públicos de liberação durante a covid-19)",
+   "tema": [
+    "referendo de RDC",
+    "covid-19",
+    "suspensão de prazos processuais",
+    "regulação normativa"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ajustes pontuais na RDC 355 para esclarecer dúvidas do setor regulado; parecer da Procuradoria integralmente acatado; AIR e consulta pública dispensadas.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova abertura e referenda",
+     "ts": "0:27:30",
+     "justificativa": "ajustes pontuais sem alterar a substância da RDC original",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:30:44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:30:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:30:57",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.3 e 2.4.3",
+   "ts": "0:31:30",
+   "processo": "",
+   "interessado": "Anvisa (GGTES/GPS)",
+   "assunto": "Abertura de processo de regulação e RDC que autoriza, em caráter temporário e excepcional, testes rápidos (imunocromatográficos) para covid-19 em farmácias, suspendendo efeitos do art. 69 §2º e art. 70 da RDC 44/2009",
+   "tema": [
+    "testes rápidos covid-19",
+    "farmácias e drogarias",
+    "covid-19",
+    "regulação normativa",
+    "participação social"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ampliar a testagem e reduzir procura nos serviços públicos; opcional para estabelecimentos; vigência cessa com o fim da emergência. Mais de 100 manifestações orais inscritas foram disponibilizadas aos diretores. Marcus Aurelio pede ajuste de redação para «farmácias e drogarias»; acolhido.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "0:32:00",
+     "justificativa": "medida de saúde pública na pandemia; teste não é diagnóstico confirmatório",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:41:20",
+     "justificativa": "participação social não foi prejudicada (assistiu às manifestações); alinhado à política de ampliar testagem",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:42:16",
+     "justificativa": "amplia acesso e fortalece serviços farmacêuticos; subsidia futura revisão da RDC 44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha com ajustes de redação",
+     "ts": "0:43:01",
+     "justificativa": "definir «farmácias e drogarias» em todo o texto; fluxo de informação a secretarias estaduais e municipais; ampliar concorrência e baixar preços dos kits",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.5 e 2.4.6",
+   "ts": "0:49:34",
+   "processo": "25351.899891/2020-73",
+   "interessado": "GGPAF / Diretoria 5",
+   "assunto": "Abertura de processo de regulação e alteração da RDC 356/2020 (requisitos extraordinários para fabricação, importação e aquisição de dispositivos médicos prioritários na covid-19)",
+   "tema": [
+    "importação de dispositivos médicos",
+    "covid-19",
+    "autorização de funcionamento",
+    "regulação normativa"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Simplifica e esclarece procedimentos de importação (art. 9 e 10), monitoramento analítico, rastreabilidade, rótulos em inglês/espanhol e exigência de AFE para importação com fins comerciais; AIR e consulta dispensadas. Rômison sugere regra de transição para importações em curso; acolhida.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, aprova",
+     "ts": "0:50:00",
+     "justificativa": "simplificar importação mantendo controles e rastreabilidade; voto lido na íntegra",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator, com sugestão de regra de transição",
+     "ts": "1:21:25",
+     "justificativa": "assegurar pedidos de importação feitos sob a RDC 356 originalmente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:23:05",
+     "justificativa": "melhora monitoramento e notificação; AFE importa para responsabilidade técnica e pós-mercado; doação distinta de comercialização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:25:06",
+     "justificativa": "trabalho conjunto das diretorias; endossa observação de transição",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.6 e 2.4.8",
+   "ts": "1:28:19",
+   "processo": "25351.914138/2020-91",
+   "interessado": "GGTPS / Diretoria 3",
+   "assunto": "Abertura de processo de regulação e RDC extraordinária e temporária sobre importação, comercialização e doação de ventiladores pulmonares, monitores, bombas de infusão, oximetria e capnografia usados para UTI na covid-19",
+   "tema": [
+    "equipamentos usados",
+    "covid-19",
+    "importação de produtos para saúde",
+    "regulação normativa"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ampliar oferta de equipamentos de UTI em desabastecimento, com responsabilidade do detentor do registro ou do serviço de saúde pela qualidade e rastreabilidade; Procuradoria (Parecer 66/2020) acatada quase integralmente; AIR e consulta dispensadas. Apresentação da área técnica falhou por problemas de conexão.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "1:36:02",
+     "justificativa": "simplificar critérios sem dispensar avaliação de qualidade, segurança e eficácia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:41:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:42:04",
+     "justificativa": "piloto de quebra de paradigma sobre equipamentos usados; discussão deve ampliar-se",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator (proclama aprovação)",
+     "ts": "1:43:04",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.4",
+   "ts": "1:45:15",
+   "processo": "25351.910592/2020-72",
+   "interessado": "Anvisa",
+   "assunto": "Referendo da RDC 372/2020 (atualiza anexo I da Portaria SVS/MS 344/98: inclui nitazoxanida na lista C1, receita de controle especial)",
+   "tema": [
+    "referendo de RDC",
+    "controle especial / Portaria 344",
+    "nitazoxanida",
+    "covid-19"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Coibir compra indiscriminada e automedicação por supostas propriedades contra a covid-19; exige receita de controle especial em duas vias e escrituração no SNGPC.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, referenda",
+     "ts": "1:46:00",
+     "justificativa": "preservar acesso ao uso consagrado em bula; agência não antecipa conclusões científicas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:52:18",
+     "justificativa": "evita correria às farmácias e gasto desnecessário da população",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:53:47",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:54:09",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.7",
+   "ts": "1:57:30",
+   "processo": "25351.423187/2014-10",
+   "interessado": "GGFIS / Diretoria 4",
+   "assunto": "Proposta de instrução normativa com diretrizes de qualificação de fornecedores (RDC 204/2006, distribuição e fracionamento de insumos farmacêuticos)",
+   "tema": [
+    "instrução normativa",
+    "insumos farmacêuticos",
+    "boas práticas de distribuição e fracionamento",
+    "qualificação de fornecedores",
+    "farmácias magistrais"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "pedido de vista (Marcus Aurelio Araújo)",
+   "resumo_voto": "Prazo de adequação de 12 meses; passou por consulta pública e Procuradoria. Marcus Aurelio pede vista por falta de tempo e receio de desabastecimento de insumos na pandemia; Rômison já havia acompanhado a relatora.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "1:59:00",
+     "justificativa": "qualificação de fornecedores é etapa crítica do sistema da qualidade; implementação gradual",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "2:05:14",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "pede vista",
+     "ts": "2:07:11",
+     "justificativa": "não teve tempo de analisar; preocupação com prazos e falta de insumos na pandemia; compromete trazer na próxima reunião",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "admite o pedido de vista (regimental)",
+     "ts": "2:06:30",
+     "justificativa": "conduz o encaminhamento do pedido",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5.1 e 2.5.2",
+   "ts": "2:08:22",
+   "processo": "25351.176751/2017-55",
+   "interessado": "GGREG / Diretoria 3",
+   "assunto": "Redistribuição por sorteio dos processos regulatórios do ex-diretor Fernando Garcia e sorteio de relatoria dos temas de atualização periódica da agenda regulatória 2017/2020",
+   "tema": [
+    "relatoria / sorteio",
+    "agenda regulatória",
+    "regimento interno",
+    "diretores substitutos"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade; sorteios realizados na sessão",
+   "resumo_voto": "Três encaminhamentos: sorteio dos 10 processos entre os diretores em exercício; revisão do regimento interno para que o substituto herde processos; sorteio dos temas de atualização periódica. Quatro sorteios feitos ao vivo (10 processos, 1 tema de Barra Torres, 3 de Alessandra Soares, 15 demais).",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova encaminhamentos",
+     "ts": "2:08:22",
+     "justificativa": "aplicar art. 14 §7º do regimento interno; mudar a regra no futuro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha os três encaminhamentos",
+     "ts": "2:20:25",
+     "justificativa": "destaca a revisão do regimento interno alinhada à Lei das Agências",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:20:44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:20:47",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.4.2",
+   "ts": "2:26:47",
+   "processo": "25351.910602/2020-70",
+   "interessado": "Aliança Indústria e Comércio de Cosméticos Ltda.",
+   "assunto": "Recurso administrativo: retirada do efeito suspensivo contra medida preventiva (Resolução RE 616/2020) por descumprimento de boas práticas de fabricação (RDC 48/2013), produtos Reload Beleza Positiva em embalagens reutilizadas",
+   "tema": [
+    "recursos administrativos",
+    "cosméticos",
+    "boas práticas de fabricação",
+    "embalagens reutilizadas",
+    "medida preventiva"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acata a área técnica e retira o efeito suspensivo: sem controles de qualidade microbiológica, qualificação de fornecedores e rastreabilidade das embalagens reutilizadas há risco à saúde.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, retira o efeito suspensivo",
+     "ts": "2:27:30",
+     "justificativa": "riscos químicos e biológicos de embalagens reutilizadas sem controle",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "2:30:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "2:30:49",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "2:30:59",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "1.2 - alteração da ordem de serviço do sorteio de relatoria",
+   "relator": "Rômison Mota",
+   "motivo": "não houve tempo de preparar a proposta; será circulada nos gabinetes e votada em circuito deliberativo",
+   "ts": "0:02:54"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes distorcidos («Marcos Miranda» = Marcus Aurelio Araújo; «Robson/Romilson Mota» = Rômison Mota; «merluzzi/meruzzi» = Meiruze Freitas).",
+  "O Diretor-Presidente Substituto Barra Torres vota por último sem ser nomeado; votos dele nos itens como seguidor atribuídos por inferência (confiança media).",
+  "A transcrição vem em bloco único; os ts foram localizados no JSON da legenda e os de acompanhamentos são aproximados.",
+  "Números de processo conferidos só pela fala da secretária; podem conter erros de legenda.",
+  "Itens 2.5.1/2.5.2: o resultado do sorteio ao vivo não é legível na legenda e não foi registrado.",
+  "Item 2.4.7: sem voto registrado de Barra Torres e Meiruze além da relatoria; o item ficou suspenso por vista."
+ ]
+}

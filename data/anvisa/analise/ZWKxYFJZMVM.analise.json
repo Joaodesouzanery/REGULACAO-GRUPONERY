@@ -1,0 +1,726 @@
+{
+ "meta": {
+  "video_id": "ZWKxYFJZMVM",
+  "fonte": "legenda automática do YouTube; falantes inferidos; sem marcadores intermediários, ts localizados pelo JSON de transcrição; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "7",
+  "data": "2019-03-20",
+  "formato": "presencial",
+  "presidente_da_sessao": "William Dib (Diretor-Presidente, inferido por mandatos.json e fala de abertura)",
+  "diretores_presentes": [
+   "William Dib",
+   "Renato Porto",
+   "Fernando Garcia",
+   "Alessandra Soares"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "7ª Reunião Ordinária Pública da Dicol, turno da manhã, iniciada às 10h07; transcrição termina no intervalo para almoço (cerca de 2:13:00).",
+   "Extrapauta incluída: prorrogação das CPs 573 a 586 e insubsistência do Aresto 250/2010.",
+   "Destaques mantidos: 3.1.6.1, 3.3.6.1, 3.4.6.1, 3.4.6.2 (legenda confusa). Sustentações orais inscritas: 3.2.6.1 e 3.2.6.2 (Renato) e 3.3.7.2 (Fernando).",
+   "Dib passa a presidência a Renato Porto por alguns minutos após o item 3.3.6.1."
+  ]
+ },
+ "itens": [
+  {
+   "id": "sigilo 3.3.6.1",
+   "ts": "0:03:14",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Requerimento de apreciação em sigilo do item 3.3.6.1: pedido intempestivo; relator não reavalia; indeferido",
+   "tema": [
+    "sigilo",
+    "recursos administrativos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "pedido de sigilo indeferido por unanimidade",
+   "resumo_voto": "Pedido de sigilo apresentado fora do prazo; relator Fernando Garcia manteve o entendimento e os demais acompanharam.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, mantém indeferimento",
+     "ts": "0:03:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:03:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:03:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "preside, indeferido o sigilo",
+     "ts": "0:03:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1",
+   "ts": "0:04:03",
+   "processo": "",
+   "interessado": "GGFIS / Anvisa",
+   "assunto": "Proposta de iniciativa regulatória (abertura de processo) para revisar as RDC 17/2010 (BPF de medicamentos), 69/2008 (gases medicinais) e 63/2009 (radiofármacos), equivalência com guias PIC/S",
+   "tema": [
+    "boas práticas de fabricação de medicamentos",
+    "PIC/S",
+    "regulação normativa",
+    "iniciativa regulatória",
+    "agenda regulatória"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade, regime de tramitação comum",
+   "resumo_voto": "Revisão visa equivalência com PIC/S, requisito para o Brasil ser membro, ampliar aceitação de medicamentos brasileiros no exterior e atualizar a RDC 17/2010.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova em tramitação comum",
+     "ts": "0:04:03",
+     "confianca": "alta",
+     "justificativa": "BPF é parte da garantia de qualidade; adesão ao PIC/S é pré-requisito e RDC 17/2010 é só parcialmente equivalente"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:11:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:11:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "preside, aprova",
+     "ts": "0:12:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1 a 2.2.4",
+   "ts": "0:12:48",
+   "processo": "",
+   "interessado": "GGTOX / Anvisa",
+   "assunto": "Quatro propostas de consulta pública para inclusão/alteração de monografias de ingredientes ativos de agrotóxicos, domissanitários e preservantes de madeira (RE 165/2003), 60 dias",
+   "tema": [
+    "agrotóxicos",
+    "monografia de ingrediente ativo",
+    "consulta pública",
+    "toxicologia",
+    "regulação normativa"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovados por unanimidade, consulta pública de 60 dias",
+   "resumo_voto": "Relator votou em bloco; monografias resultam de avaliação e reavaliação toxicológica; prazo de 60 dias para a sociedade.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "0:12:48",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:15:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:15:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "preside, aprova",
+     "ts": "0:15:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.2.5",
+   "ts": "0:15:47",
+   "processo": "25351 (número truncado)",
+   "interessado": "GGLAS / 4ª Diretoria",
+   "assunto": "Proposta de consulta pública de RDC sobre critérios e requisitos para o funcionamento de laboratórios analíticos de produtos sujeitos à vigilância sanitária, incluindo credenciamento de laboratórios públicos e privados para análises fiscais",
+   "tema": [
+    "laboratórios analíticos",
+    "credenciamento de laboratórios",
+    "REBLAS",
+    "pós-mercado",
+    "análise fiscal",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade, consulta pública de 90 dias (ajustada de 60)",
+   "resumo_voto": "Processo iniciado em 2011, cinco minutas, pareceres da PGF sobre credenciamento privado; proposta fortalece o pós-mercado. Renato sugeriu 90 dias sem prorrogação; Fernando aceitou.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova CP (60 dias, depois 90)",
+     "ts": "0:46:00",
+     "confianca": "alta",
+     "justificativa": "Fortalecer capacidade analítica do SNVS; riscos de recursos humanos e financeiros apontados no AIR"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:34:00",
+     "confianca": "alta",
+     "justificativa": "Elogia a equipe da 4ª diretoria e o foco no pós-mercado"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha, com ponderação sobre prazo",
+     "ts": "0:37:00",
+     "confianca": "alta",
+     "justificativa": "Pós-mercado como estratégia da agência; defende 90 dias de consulta sem prorrogação"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "preside, aprova",
+     "ts": "0:47:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "sorteio de relator do processo de laboratórios",
+   "ts": "0:48:50",
+   "processo": "",
+   "interessado": "Anvisa",
+   "assunto": "Sorteio do diretor relator do processo regulatório dos laboratórios analíticos; sorteado o Diretor-Presidente",
+   "tema": [
+    "sorteio de relatoria",
+    "institucional"
+   ],
+   "relator": "William Dib",
+   "resultado": "sorteado William Dib",
+   "resumo_voto": "Sorteio com o presidente sorteado como relator.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "sorteado relator",
+     "ts": "0:48:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta: prorrogação de CPs 573 a 586",
+   "ts": "0:49:24",
+   "processo": "",
+   "interessado": "ABIMED, ABIMO, ABRIDI e setor de produtos para saúde e radiodiagnóstico",
+   "assunto": "Convalidação do referendo da prorrogação por 60 dias das CPs 584, 585 e 586 e prorrogação por 60 dias das CPs 573 a 582 (processamento e reprocessamento de produtos para saúde; radiodiagnóstico)",
+   "tema": [
+    "consulta pública",
+    "prorrogação de prazo",
+    "produtos para saúde",
+    "reprocessamento",
+    "radiodiagnóstico",
+    "regulação normativa"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Complexidade técnico-jurídica, 13 consultas simultâneas, alto impacto e período de férias; pleito das associações considerado legítimo.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova prorrogação",
+     "ts": "0:49:30",
+     "confianca": "alta",
+     "justificativa": "Complexidade técnica e jurídica, concomitância de 13 propostas, alto impacto e efeitos sobre setor veterinário"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:54:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:54:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:54:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:55:51",
+   "processo": "",
+   "interessado": "GGALI / Anvisa",
+   "assunto": "Proposta de RDC para internalizar a Resolução GMC 63/2018 (aditivos alimentares autorizados em carnes e produtos cárneos); prazo de incorporação 15/06/2019",
+   "tema": [
+    "aditivos alimentares",
+    "carnes e produtos cárneos",
+    "Mercosul",
+    "internalização de norma",
+    "regulação normativa"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Harmonização com Mercosul após 12 anos de tramitação; CP 363/2017 com 53 contribuições; revoga quatro normas; Renato pede à AINTER mais celeridade.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "0:55:51",
+     "confianca": "alta",
+     "justificativa": "Atualiza lista de aditivos, reduz estoque regulatório; critica 12 anos de tramitação"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:01:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:01:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "preside, aprova",
+     "ts": "1:01:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.3",
+   "ts": "1:01:52",
+   "processo": "",
+   "interessado": "SUS / GGTPS",
+   "assunto": "Alteração do prazo de vigência da RDC 256/2018 (reprocessamento de cânulas para perfusão em cirurgia cardíaca e cateteres de eletrofisiologia)",
+   "tema": [
+    "reprocessamento de produtos para saúde",
+    "dispositivos médicos",
+    "RDC provisória",
+    "regulação normativa"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade, vigência prorrogada até a nova norma (alterado de 90 dias)",
+   "resumo_voto": "Relator propôs renovar por 90 dias e pedir à GGTPS estratégia de monitoramento; Renato sugeriu prorrogar até a finalização da nova norma e todos acompanharam.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova (90 dias, depois sem prazo)",
+     "ts": "1:02:00",
+     "confianca": "media",
+     "justificativa": "Evita suspensão de cirurgias cardíacas e procedimentos de ablação no SUS"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:03:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha, propõe vigência até nova norma",
+     "ts": "1:04:00",
+     "confianca": "alta",
+     "justificativa": "60 dias não bastam; prorrogar a cada ciclo é ineficaz"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha",
+     "ts": "1:07:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.4",
+   "ts": "1:08:00",
+   "processo": "",
+   "interessado": "GGTPS / GPS",
+   "assunto": "Proposta de instrução normativa alterando a IN 03/2015 para permitir agrupamento de produtos para diagnóstico in vitro em família na modalidade sistemas (RDC 36/2015)",
+   "tema": [
+    "diagnóstico in vitro",
+    "produtos para saúde",
+    "instrução normativa",
+    "regulação normativa"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "CP 540/2018 recebeu 21 contribuições, nenhuma acatada; ajuste normativo sem alteração de minuta.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova",
+     "ts": "1:08:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "1:09:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "1:09:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "preside, aprova por unanimidade",
+     "ts": "1:09:05",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "1:16:00",
+   "processo": "",
+   "interessado": "Anvisa",
+   "assunto": "Sorteio anual de relatoria dos 12 temas de atualização periódica (talidomida, lenalidomida, listas de controle especial, antimicrobianos, suplementos, aditivos, DCB etc.)",
+   "tema": [
+    "sorteio de relatoria",
+    "atualização periódica",
+    "institucional"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "sorteio realizado",
+   "resumo_voto": "Critérios: excluir o relator atual e distribuir três temas por diretor. Resultado do sorteio ilegível na legenda.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "supervisiona o sorteio",
+     "ts": "1:16:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "1:25:49",
+   "processo": "25351 (número truncado)",
+   "interessado": "GGCOS / Mercosul",
+   "assunto": "Arquivamento de processo regulatório sobre regulamento técnico Mercosul de modelo de certificado de venda livre (CVL) de cosméticos e perfumes",
+   "tema": [
+    "cosméticos",
+    "Mercosul",
+    "certificado de venda livre",
+    "arquivamento"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado (arquivamento)",
+   "resumo_voto": "Mercosul concluiu que não há mais necessidade de modelo único; tema coberto pela GMC 44/18.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova arquivamento",
+     "ts": "1:26:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "1:28:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:29:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:29:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta: decisão judicial patente",
+   "ts": "1:30:56",
+   "processo": "PI 9712917-8 (legenda)",
+   "interessado": "SmithKline Beecham Biológicos",
+   "assunto": "Tornar insubsistente o Aresto 250/2010 que negou anuência prévia ao pedido de patente, em cumprimento de decisão do TRF 2ª Região",
+   "tema": [
+    "patentes",
+    "anuência prévia",
+    "decisão judicial",
+    "propriedade intelectual"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Cumprimento de decisão judicial; GGMED já concedeu a anuência pela Resolução 120/2019.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova",
+     "ts": "1:31:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "1:32:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha",
+     "ts": "1:33:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha",
+     "ts": "1:33:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.2.7.1",
+   "ts": "1:34:24",
+   "processo": "",
+   "interessado": "Recorrente não identificado",
+   "assunto": "Recurso administrativo em bloco, parecer 37/2018 da COREC",
+   "tema": [
+    "recursos administrativos"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "negado provimento por unanimidade",
+   "resumo_voto": "Conhece e nega provimento conforme parecer da área técnica.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:34:24",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:34:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:34:45",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "preside, aprova",
+     "ts": "1:34:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.3.1.1, 3.3.6.2 e 3.3.7.1",
+   "ts": "1:34:55",
+   "processo": "",
+   "interessado": "GGMED, GGFIS e outra área",
+   "assunto": "Recursos em bloco: conhecer e negar provimento (pareceres 72/2018, 312/2018 e 375/2018 da COREC); no último, mantida multa de R$ 2.000 dobrada para R$ 4.000 por reincidência",
+   "tema": [
+    "recursos administrativos",
+    "multa",
+    "reincidência"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "negado provimento por unanimidade",
+   "resumo_voto": "Relator Fernando Garcia segue pareceres da COREC.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:35:01",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:36:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:36:03",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "preside, aprova",
+     "ts": "1:36:06",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.6.3 e 3.4.6.4",
+   "ts": "1:36:07",
+   "processo": "",
+   "interessado": "Recorrentes não identificados",
+   "assunto": "Recursos: 3.4.6.3 (parecer 316/2018) conhece e nega provimento; 3.4.6.4 (parecer 338/2018) não conhece por exaurimento da esfera administrativa",
+   "tema": [
+    "recursos administrativos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora segue COREC.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, nega provimento e não conhece",
+     "ts": "1:36:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "1:36:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "1:36:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "preside, aprova",
+     "ts": "1:36:45",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.1.6.1",
+   "ts": "1:36:50",
+   "processo": "25351.289?/2006-61",
+   "interessado": "Recorrente (empresa não identificada, legenda: MS); relator original ex-diretor Jarbas Barbosa",
+   "assunto": "Retorno de vista: recurso contra indeferimento de renovação de registro de genérico amoxicilina + clavulanato de potássio 850 mg + 125 mg por falta do relatório periódico de farmacovigilância (RPF), ausente do check-list do portal",
+   "tema": [
+    "registro de medicamentos",
+    "renovação de registro",
+    "farmacovigilância",
+    "check-list",
+    "recursos administrativos",
+    "genérico"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por maioria: conhecido e provido em parte, retorno à área técnica",
+   "resumo_voto": "Alessandra diverge do voto original de negar provimento (Jarbas) e acompanha o voto-vista de Fernando: o check-list incompleto da agência não pode prejudicar o regulado; propõe que recursos idênticos tenham o mesmo tratamento.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "voto-vista: conhece e dá provimento parcial, retorno à área técnica",
+     "ts": "1:37:30",
+     "confianca": "alta",
+     "justificativa": "Princípios da eficiência, razoável duração, autotutela e confiança; erro da agência no check-list"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha (voto-vista anterior divergente, já consolidado)",
+     "ts": "1:36:50",
+     "confianca": "media",
+     "justificativa": "Divergiu na vista anterior, dando provimento"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o resultado por argumento diferente",
+     "ts": "1:50:00",
+     "confianca": "alta",
+     "justificativa": "Check-list não obriga; RPF não é avaliado pela Anvisa; trará voto completo na próxima reunião"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o retorno à área técnica",
+     "ts": "1:56:00",
+     "confianca": "media",
+     "justificativa": "Economicidade processual e ampla defesa; posição pessoal de que há prazo para tudo foi superada"
+    }
+   ]
+  },
+  {
+   "id": "3.3.6.1",
+   "ts": "1:59:02",
+   "processo": "25351 (legenda)",
+   "interessado": "Empresa não identificada (legenda: Mede Química Indústria Farmacêutica)",
+   "assunto": "Recurso contra indeferimento de renovação de registro do similar deltametrina (loção e shampoo) por falta de equivalência farmacêutica; medicamento de referência Escabin retirado da lista",
+   "tema": [
+    "registro de medicamentos",
+    "renovação de registro",
+    "similar",
+    "recursos administrativos",
+    "equivalência farmacêutica"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade: conhecido em parte, retorno à área técnica",
+   "resumo_voto": "Informações imprecisas da própria Anvisa levaram a empresa a erro; recurso juntado ao pedido de renovação de 2018 para decisão única, com dados de segurança e eficácia exigidos das empresas.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece em parte e devolve à área técnica",
+     "ts": "1:59:17",
+     "confianca": "alta",
+     "justificativa": "Economicidade processual; informações imprecisas da área técnica"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:11:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "2:11:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "preside, aprova",
+     "ts": "2:11:41",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: números de processo e nomes truncados; legenda cita Fernando Mendes (nome canônico Fernando Garcia).",
+  "Votos de quem apenas acompanha o relator têm ts aproximado e confiança baixa/media; o presidente Dib é inferido como quem vota por último.",
+  "Transcrição termina no intervalo; itens da tarde não cobertos. Destaques 3.4.6.1 e 3.4.6.2 e sustentações orais não aparecem de forma legível.",
+  "Resultado do sorteio de relatoria de atualização periódica (item 2.4) ilegível; nenhum relator por tema registrado.",
+  "Item 3.1.6.1: empresa, número do processo e votos de Fernando e Dib na rodada final incertos; nomes de empresas (Mede/Medley) distorcidos."
+ ]
+}

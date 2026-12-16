@@ -1,0 +1,555 @@
+{
+ "meta": {
+  "video_id": "d8N_GgfDIig",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de quem acompanha o relator são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "22",
+  "data": "2021-11-10",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Rômison Mota",
+   "Alex Campos",
+   "Cristiane Gomes",
+   "Meiruze Freitas"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão pública da 22ª reunião ordinária pública; segue sessão reservada (itens sigilosos, como o 3.5.1).",
+   "Abertura com homenagens (Marília Mendonça) e repúdio a ameaças contra diretores e servidores por causa da aprovação de vacinas.",
+   "Alex Campos informou que a RDC 483/2021 (importação excepcional de produtos da covid-19) não seria prorrogada; Rômison Mota informou que a RDC de liberação de lotes por esterilidade em 7 dias, vencida em 19/10, também não foi prorrogada.",
+   "Sessão iniciada às 9h40 e encerrada às 14h50, com intervalo para almoço. O contador de tempo do vídeo salta após o almoço (itens da tarde a partir de ~4:38:00)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.5.1 (requerimento de sigilo)",
+   "ts": "0:24:50",
+   "processo": "",
+   "interessado": "Intel Wi-Fi (grafia incerta; processo em sessão reservada)",
+   "assunto": "Requerimento de sigilo do processo do item 3.5.1 (recurso administrativo, julgado em sessão reservada)",
+   "tema": [
+    "sigilo processual",
+    "recursos administrativos"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "sigilo aprovado por unanimidade",
+   "resumo_voto": "Relator acata o requerimento de sigilo; os demais acompanham. Mérito não deliberado na sessão pública.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, acata o requerimento de sigilo",
+     "ts": "0:24:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "0:25:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "de acordo",
+     "ts": "0:25:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:25:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha; aprovado por unanimidade",
+     "ts": "0:25:36",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1 e 2.4.1",
+   "ts": "0:26:55",
+   "processo": "25351.xxxxx/2021 (número ilegível na legenda)",
+   "interessado": "GGMON / 5ª Diretoria; pacientes",
+   "assunto": "Abertura de processo regulatório para alterar a RDC 335/2020 e referendo da RDC 576/2021 (importação de produtos de cannabis por pessoa física, aprovação automática do cadastro para produtos do anexo I)",
+   "tema": [
+    "cannabis medicinal",
+    "importação por pessoa física",
+    "regulação normativa",
+    "simplificação administrativa",
+    "referendo"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Simplificação: aprovação automática do cadastro para derivados de cannabis do anexo I; demanda saltou de 896 pedidos (2015) para 19.074 (2020) e 22.028 até set/2021; análise levava 15 a 20 dias. PF/Anvisa favorável.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova abertura e referenda a RDC 576",
+     "ts": "0:28:30",
+     "justificativa": "simplificar o cadastro e evitar retrabalho diante da demanda crescente e do prazo de análise de 15 a 20 dias",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "0:36:30",
+     "justificativa": "parabeniza a equipe da 5ª Diretoria pela simplificação administrativa",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha, com voto escrito complementar",
+     "ts": "0:37:00",
+     "justificativa": "destaca a força-tarefa que zerou a fila de pedidos e a importância para o acesso direto do cidadão; um ano na Anvisa nesta data",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "0:42:30",
+     "justificativa": "avanços regulatórios facilitam o acesso dos pacientes",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "0:43:30",
+     "justificativa": "lembra sete produtos de cannabis autorizados e a revisão em curso da regulamentação para ampliar formas farmacêuticas",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2",
+   "ts": "0:45:48",
+   "processo": "25351.xxxxx/2021-10 (número incerto)",
+   "interessado": "GGMED / 2ª Diretoria",
+   "assunto": "Abertura de processo regulatório para aproveitamento de análise de autoridade reguladora estrangeira equivalente (reliance) na regularização de produtos de medicamentos e biológicos, com dispensa de AIR",
+   "tema": [
+    "reliance / vias colaborativas",
+    "registro de medicamentos",
+    "convergência regulatória internacional",
+    "regulação normativa"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Propõe instrução normativa para usar análises de autoridades equivalentes (FDA, EMA etc.), com dispensa de AIR por manter convergência a padrões internacionais; sorteio de relatoria: Barra Torres.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova abertura com dispensa de AIR",
+     "ts": "0:46:00",
+     "justificativa": "reduzir duplicação de esforços e otimizar recursos, alinhado a práticas da OMS e ICMRA",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "1:09:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "1:09:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha",
+     "ts": "1:09:40",
+     "justificativa": "melhor uso de recursos, convergência a padrões internacionais e redução de custos regulatórios",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "1:10:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.3",
+   "ts": "1:11:09",
+   "processo": "25351.xxxxx/2021-10 (número incerto)",
+   "interessado": "GGMED",
+   "assunto": "Abertura de processo regulatório para revisão da RDC 98/2016 (enquadramento de medicamentos como isentos de prescrição, MIPs), com dispensa de AIR por baixo impacto",
+   "tema": [
+    "medicamentos isentos de prescrição (MIP)",
+    "regulação normativa",
+    "dispensa de AIR"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ajustes: coexistência de apresentações isentas e sob prescrição, via regulatória para condições distintas, fluxo de avaliação; AIR dispensada por baixo impacto (Portaria 162/2021, art. 18). Relatoria sorteada: Cristiane Gomes.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova abertura com dispensa de AIR",
+     "ts": "1:11:30",
+     "justificativa": "maior clareza e eficiência ao processo de enquadramento; baixo impacto",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "1:18:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "1:18:20",
+     "justificativa": "elogia a diretora e a equipe pela transparência e eficiência do processo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "1:18:50",
+     "justificativa": "destaca aprimoramento constante dos processos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "1:19:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.4 e 2.4.6",
+   "ts": "1:19:59",
+   "processo": "25351.903180/2020-86",
+   "interessado": "Coordenação da Farmacopeia",
+   "assunto": "Abertura de processo regulatório (sem consulta pública) e aprovação da errata nº 1 da Farmacopeia Brasileira, 6ª edição",
+   "tema": [
+    "Farmacopeia Brasileira",
+    "regulação normativa",
+    "dispensa de consulta pública"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Errata corrige erros do texto já publicado; PF/Anvisa sem óbice; dispensa de consulta pública pelo baixo impacto.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova abertura e a errata",
+     "ts": "1:20:30",
+     "justificativa": "correções necessárias à condução dos ensaios previstos; dispensa de consulta justificada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "1:23:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "1:24:00",
+     "justificativa": "importância das correções para a realização adequada dos ensaios",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "1:24:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha (fala inaudível na legenda; resultado unânime)",
+     "ts": "1:25:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.5",
+   "ts": "1:25:29",
+   "processo": "25351.924621/2020-10 (número incerto)",
+   "interessado": "GGFIS",
+   "assunto": "Abertura de processo regulatório para instrução normativa sobre certificação de lote por pessoa autorizada em BPF de medicamentos (PIC/S, anexo 16), com dispensa de AIR",
+   "tema": [
+    "boas práticas de fabricação",
+    "PIC/S",
+    "convergência regulatória internacional",
+    "regulação normativa"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Harmoniza requisitos ao anexo 16 do PIC/S, complementar à RDC 301/2019; AIR dispensada por manter convergência a padrões internacionais. Relatoria sorteada: Barra Torres.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova abertura com dispensa de AIR",
+     "ts": "1:26:00",
+     "justificativa": "convergência com o PIC/S, em que a Anvisa ingressou em 1/1/2021",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "1:31:30",
+     "justificativa": "evolução necessária da regulação em linha com o mundo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "1:32:30",
+     "justificativa": "harmonização internacional garante qualidade, eficácia e segurança",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "1:33:30",
+     "justificativa": "destaca a figura da pessoa autorizada (qualified person) e o ganho de qualidade na liberação de lotes",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "1:36:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "4:38:05",
+   "processo": "25351.490965/2015-07",
+   "interessado": "GPCON / GGMON",
+   "assunto": "Proposta de RDC que altera a RDC 367/2020 (autorização especial simplificada para instituições de ensino e pesquisa em substâncias controladas)",
+   "tema": [
+    "substâncias controladas",
+    "importação e exportação",
+    "regulação normativa"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Esclarece que a AEP vale só para ensino e pesquisa estritamente acadêmicos, permite exigir documentos adicionais por risco e revoga parágrafo único do art. 53.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "4:38:29",
+     "justificativa": "corrige a aplicação da AEP a estabelecimentos com pesquisa de finalidade comercial",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "4:42:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "4:43:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "4:43:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "4:43:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.4 e 2.4.5",
+   "ts": "4:44:12",
+   "processo": "25351.908717/2000-20 (número incerto)",
+   "interessado": "GEMEX / GGMED; ABIMIP (sustentação oral)",
+   "assunto": "Proposta de RDC sobre notificação de medicamentos de baixo risco e instrução normativa com a lista de medicamentos de baixo risco sujeitos a notificação",
+   "tema": [
+    "medicamentos notificados",
+    "regulação normativa",
+    "sustentação oral",
+    "medicamentos de baixo risco"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Novo marco substitui a RDC 199/2006 e atualiza a lista; consultas públicas 818 e 819; medicamentos excluídos têm prazo de 2 anos para reenquadramento (ex.: dimeticona como produto para saúde). ABIMIP pediu novo sistema de notificação e perguntas e respostas.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova ambos os atos",
+     "ts": "4:46:30",
+     "justificativa": "atualizar norma de 2006, ampliar acesso e permitir foco da agência em registros mais complexos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "4:55:20",
+     "justificativa": "parabeniza a equipe",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "4:55:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha na íntegra",
+     "ts": "4:56:00",
+     "justificativa": "novo marco permite concentrar esforços em registros de maior complexidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "4:56:50",
+     "justificativa": "destaca saída da dimeticona da lista e prazo de dois anos para enquadramento como produto para saúde",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5.1",
+   "ts": "4:58:41",
+   "processo": "25351.911151/2020-48 (número incerto)",
+   "interessado": "Ministério da Saúde; Biotech (Covaxin)",
+   "assunto": "Arquivamento do pedido de autorização excepcional e temporária de importação e distribuição da vacina Covaxin",
+   "tema": [
+    "vacinas covid-19",
+    "importação excepcional",
+    "arquivamento por perda de objeto"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Pedido do MS (20 milhões de doses) autorizado em 4/6/2021 com 21 condicionantes; sem movimento do MS em mais de 5 meses, cautelar de suspensão após comunicação da Bharat Biotech sobre ilegitimidade da intermediária; processo perdeu objeto. Não reabre mérito da vacina.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, arquiva o processo",
+     "ts": "4:59:00",
+     "justificativa": "processo perdeu o objeto: sem importação, sem cumprimento de condicionantes e contratação cancelada; novo pedido pode ser aberto",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra",
+     "ts": "5:05:00",
+     "justificativa": "estranha o silêncio da empresa diante do pedido de confirmação da autenticidade dos documentos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha na íntegra",
+     "ts": "5:07:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "5:07:40",
+     "justificativa": "mesma decisão adotada em pedidos de anuência de pesquisa; não se discute mérito da vacina",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria, com ressalvas dos colegas",
+     "ts": "5:08:50",
+     "justificativa": "questão processual, sem prejuízo a iniciativas futuras",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6.1.1",
+   "ts": "5:10:22",
+   "processo": "25351.928675/2020-07 (número incerto)",
+   "interessado": "Secretaria-Geral da Dicol",
+   "assunto": "Aprovação do calendário de reuniões da Diretoria Colegiada para 2022",
+   "tema": [
+    "institucional",
+    "calendário de reuniões"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Proposta do calendário apresentada pela Secretaria-Geral; Mota espera retorno às reuniões presenciais.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, propõe",
+     "ts": "5:10:33",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "de acordo",
+     "ts": "5:10:50",
+     "justificativa": "espera que o cenário epidemiológico permita reuniões presenciais",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "de acordo",
+     "ts": "5:11:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "de acordo",
+     "ts": "5:11:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "de acordo",
+     "ts": "5:11:25",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "2.4.3",
+   "por": "Antonio Barra Torres",
+   "ts": "4:44:06"
+  },
+  {
+   "item": "4.4.2.1, 4.4.2.2 e 4.2.3 (efeito suspensivo)",
+   "por": "Alex Campos",
+   "ts": "0:10:33"
+  },
+  {
+   "item": "4.1, 4.2.1 a 4.4.2.3 (julgamento de efeito suspensivo)",
+   "por": "Alex Campos",
+   "ts": "5:09:50",
+   "obs": "retirados de pauta; recursos administrativos restantes por circuito deliberativo"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: números de processos, grafias e valores podem estar errados; números marcados como incertos.",
+  "Presidente da sessão (Antonio Barra Torres) identificado pela fala de abertura e por mandatos.json; seus votos de mero acompanhamento têm confiança media/baixa.",
+  "Ts de votos de acompanhamento são aproximados.",
+  "Item 3.5.1 (recurso) tratado em sessão reservada; só o requerimento de sigilo aparece na sessão pública. Interessado do sigilo (Intel Wi-Fi) é grafia incerta.",
+  "Itens 4.x (efeito suspensivo) retirados; a legenda não permite separar com segurança os itens retirados por número.",
+  "No item 2.1.4 a fala de voto de Barra Torres está inaudível; no 2.1.1 o voto de Cristiane e Meiruze tem ts estimados.",
+  "Relatorias sorteadas nos itens 2.1.2 (Barra Torres), 2.1.3 (Cristiane Gomes) e 2.1.5 (Barra Torres); no 2.1.4 não foi captado o sorteio."
+ ]
+}

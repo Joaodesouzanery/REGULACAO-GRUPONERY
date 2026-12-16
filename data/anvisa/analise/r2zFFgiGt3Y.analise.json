@@ -1,0 +1,1375 @@
+{
+ "meta": {
+  "video_id": "r2zFFgiGt3Y",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:20); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "8",
+  "data": "2020-05-26",
+  "formato": "videoconferência (pandemia de covid-19), transmitida no canal da Anvisa no YouTube; 8ª Reunião Ordinária Pública da Diretoria Colegiada",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente Substituto no período)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Alessandra Soares",
+   "Meiruze Freitas",
+   "Marcus Aurelio Araújo",
+   "Rômison Mota"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aberta cerca de 10h20 (quórum verificado; ts 0:23:38); intervalo de almoço de ~12h11 a 13:57; encerrada às 17h02.",
+   "Presidente nomeado só como diretor-presidente / Antonio Barra Torres na fala; Meiruze Freitas, Rômison Mota e Marcus Aurelio Araújo constam em mandatos.json como diretores substitutos (lista de substituição) na data; a legenda os chama de «Marcos Miranda», «Robson Mota», «Meruzzi/Amaro de Freitas».",
+   "Novos adjuntos de diretores saudados na abertura (Patrícia Oliveira Pereira, adjunta de Meiruze Freitas; Maximiliano da Vila Cândido de Souza, adjunto de Rômison Mota).",
+   "Pauta alterada por unanimidade no início: retirados 2.1.2/2.4.3 e incluídos itens extrapauta (RDC 326 aditivos plásticos; exclusão de quantidades de talidomida/lenalidomida na RDC 357; abertura de processo e atualização da agenda regulatória por decisão judicial).",
+   "Manifestações orais nos itens 2.3.1, 2.3.3, 2.4.2 e 2.5.1; sustentações orais nos itens 3.3.1 e 3.5.1.",
+   "Itens 3.2.1.1 a 3.2.1.3 mantidos em pauta por Alessandra Soares; item 2.4.4 mantido em pauta (pedido de vista de Marcus Aurelio Araújo); itens 3.4.1 e 3.4.3.1 retirados por Meiruze Freitas."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1.1 e 2.4.1",
+   "ts": "0:39:58",
+   "processo": "25351.916709/2020-79",
+   "interessado": "Anvisa (processo regulatório; referendo)",
+   "assunto": "Referendo do Despacho nº 81/2020 (abertura de processo regulatório) e da RDC 386, de 15/05/2020, que define critérios e procedimentos extraordinários e temporários para autorização excepcional de fabricação, comercialização e doação de equipamentos de suporte respiratório emergencial e transitório do tipo Ambu automatizado",
+   "tema": [
+    "equipamentos de suporte respiratório / Ambu automatizado",
+    "covid-19",
+    "referendo de ato do presidente",
+    "regulação normativa (RDC emergencial)"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Autorização excepcional e temporária para Ambu automatizado como suporte emergencial até a disponibilidade de ventilador pulmonar registrado; dispensa de AIR e consulta pública; risco-benefício favorável na pandemia; todos elogiam a celeridade sem baixar a régua sanitária.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova (referenda)",
+     "ts": "0:40:54",
+     "confianca": "alta",
+     "justificativa": "emergência de saúde pública, saturação de leitos de UTI e falta de ventiladores; equipamento não substitui ventilador pulmonar, uso restrito a indicações comprovadas"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:47:58",
+     "confianca": "alta",
+     "justificativa": "medidas excepcionais com relação risco-benefício favorável; celeridade das áreas técnicas (menos de 30 dias do primeiro contato à norma)"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:51:50",
+     "confianca": "media",
+     "justificativa": "destaca a atuação das equipes técnicas e o diálogo com Parlamento e ministérios"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator (voto com o relator)",
+     "ts": "0:53:47",
+     "confianca": "alta",
+     "justificativa": "celeridade não pode se confundir com falta de observância de critérios; papel da agência é sinalizar que produtos são seguros"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:55:23",
+     "confianca": "alta",
+     "justificativa": "não houve flexibilização nem a régua foi baixada; transparência com Casa Civil e sociedade"
+    }
+   ]
+  },
+  {
+   "id": "2.1.3 e 2.4.5",
+   "ts": "0:59:59",
+   "processo": "25351.191736/2020-67",
+   "interessado": "Anvisa (GGFIS/GGMED)",
+   "assunto": "Abertura de processo regulatório e RDC que dispõe sobre requisitos temporários para caracterização e verificação do risco de redução de oferta de medicamentos durante a pandemia do novo coronavírus",
+   "tema": [
+    "desabastecimento de medicamentos",
+    "covid-19",
+    "regulação normativa (RDC emergencial)",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "RDC temporária para racionalizar a avaliação de desabastecimento de medicamentos, ligada às RDC 346 e 348 (BPF extraordinárias e registro/pós-registro); aplica-se só a medicamentos; Araújo faz destaque de redação.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "1:01:05",
+     "confianca": "alta",
+     "justificativa": "dispensa de AIR e consulta pública por urgência; parecer da Procuradoria 83/2020 favorável"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra o voto da relatora",
+     "ts": "1:06:09",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha, com destaque",
+     "ts": "1:06:15",
+     "confianca": "alta",
+     "justificativa": "importante a minuta referenciar as RDC 346 e 348 para deixar claros os produtos abrangidos"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o voto da relatora",
+     "ts": "1:07:31",
+     "confianca": "alta",
+     "justificativa": "as RDC 346 e 348 dão o norte do que será tratado"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha (voto inferido)",
+     "ts": "1:09:24",
+     "confianca": "media",
+     "justificativa": "aprovado por unanimidade"
+    }
+   ]
+  },
+  {
+   "id": "2.1.4 e 2.4.6",
+   "ts": "1:09:37",
+   "processo": "25351.194537/2018-67",
+   "interessado": "Anvisa (GGMED/GGFIS)",
+   "assunto": "Abertura de processo regulatório e alteração da RDC 301/2019 (diretrizes gerais de boas práticas de fabricação de medicamentos): ajuste de prazos (arts. 370/375, contaminação cruzada) e inclusão de regra de auditorias de fornecedores (art. 181)",
+   "tema": [
+    "boas práticas de fabricação de medicamentos",
+    "regulação normativa (alteração de RDC)",
+    "dispensa de consulta pública"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Duas alterações pontuais: harmonizar prazos para produtos altamente sensibilizantes/tóxicos (12 meses) e corrigir omissão de redação (auditorias a intervalos definidos por gestão de risco); sem consulta pública por serem questões de formalidade.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "1:10:15",
+     "confianca": "alta",
+     "justificativa": "alterações de mera formalidade e menor impacto; pedido do Sindicato dos Farmacêuticos de Goiás e do setor"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto da relatora",
+     "ts": "1:17:34",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o voto da relatora",
+     "ts": "1:17:41",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o voto da relatora",
+     "ts": "1:17:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha (voto inferido)",
+     "ts": "1:17:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.5 e 2.4.7",
+   "ts": "1:18:21",
+   "processo": "25351.917591/2020-59",
+   "interessado": "Anvisa (GGMED/GGFIS)",
+   "assunto": "Abertura de processo regulatório e RDC com critérios e procedimentos extraordinários e temporários para excepcionalidades no cumprimento de requisitos específicos de boas práticas de fabricação e importação de medicamentos e insumos farmacêuticos durante a emergência de saúde pública",
+   "tema": [
+    "boas práticas de fabricação",
+    "importação de medicamentos e IFA",
+    "covid-19",
+    "excepcionalidade regulatória",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Flexibilizações temporárias de BPF em dois grupos: menor risco sanitário (só notificação) e maior risco (aprovação prévia), baseadas em gestão de risco e em práticas de MHRA e EMA; a RDC cessa quando o Ministério da Saúde encerrar a emergência (art. 14, esclarecido a Mota). Procuradoria avaliou a validade do ato, não o mérito sanitário.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "1:18:51",
+     "confianca": "alta",
+     "justificativa": "garantir abastecimento de medicamentos essenciais sem afastar o rigor regulatório; texto ajustado à Procuradoria (parecer 82/2020) e às contribuições da 2ª Diretoria"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra o voto da relatora (após esclarecer a vigência no art. 14)",
+     "ts": "1:34:25",
+     "confianca": "alta",
+     "justificativa": "pediu esclarecimento sobre fim da vigência com a pandemia; satisfeito com o art. 14"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o voto da relatora",
+     "ts": "1:38:41",
+     "confianca": "alta",
+     "justificativa": "concorda com a vigência atrelada ao reconhecimento do Ministério da Saúde, embora gere trabalho regulatório depois"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha integralmente o voto da relatora",
+     "ts": "1:39:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha (voto inferido)",
+     "ts": "1:40:16",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.6 e item extrapauta (agenda regulatória)",
+   "ts": "1:40:39",
+   "processo": "25351.917574/2020-90",
+   "interessado": "Anvisa (decisão judicial transitada em julgado; ação civil pública do MPF)",
+   "assunto": "Abertura de processo regulatório (dispensa de AIR e consulta pública) para RDC que determina inserir 'nova fórmula' ou expressão equivalente nos rótulos de produtos quando alterada a composição, por força de decisão judicial; e atualização extraordinária da Agenda Regulatória 2017/2020 com o tema 1.23 (registro e pós-registro de produtos sujeitos à vigilância sanitária)",
+   "tema": [
+    "rotulagem",
+    "cumprimento de decisão judicial",
+    "agenda regulatória",
+    "alergênicos",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prazo judicial até 25/08/2020; dispensa de AIR e consulta pública por prescrição da sentença; tema transversal será conduzido pela GGREG. Sorteio da relatoria seguinte recaiu em Meiruze Freitas. Mota retificou o número do tema da agenda (1.22 para 1.23).",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "1:41:26",
+     "confianca": "alta",
+     "justificativa": "cumprimento de obrigação de fazer imposta pela Justiça; pedido da GGREG, previsto na Portaria 1741/2018"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator (voto inferido)",
+     "ts": "1:48:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:48:09",
+     "confianca": "alta",
+     "justificativa": "sugere que a GGREG coordene por ser tema transversal (medicamentos, alimentos, cosméticos); relator aceita"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha integralmente o voto do relator",
+     "ts": "1:49:27",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha (voto inferido)",
+     "ts": "1:49:37",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1 e item extrapauta",
+   "ts": "1:52:01",
+   "processo": "25351.155320/2009-66",
+   "interessado": "Anvisa (GGMED); manifestação oral de Geraldo Franca de Araújo (ABIMIP)",
+   "assunto": "Consultas públicas para revisão da RDC 71/2009 (regras de rotulagem de medicamentos) e de instrução normativa com requisitos específicos para rotulagem de soluções/suspensões parenterais de grande e pequeno volume, irrigação, diálise e expansores plasmáticos",
+   "tema": [
+    "rotulagem de medicamentos",
+    "segurança do paciente / erros de medicação",
+    "consulta pública",
+    "agenda regulatória (tema 7.10)"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Consulta pública de 90 dias; prazo de adequação de 24 meses (36 meses para etiqueta adesiva em ampolas de vidro); fim da gravação direta nas ampolas; 33% dos erros de medicação vêm da rotulagem; não haverá novo sorteio de relatoria (tema 7.10 já com Alessandra).",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova as consultas públicas",
+     "ts": "1:52:01",
+     "confianca": "alta",
+     "justificativa": "segurança do paciente e padronização da concentração e via de administração; norma de 11 anos desatualizada"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "2:08:04",
+     "confianca": "media",
+     "justificativa": "parabeniza o trabalho; tema de segurança do paciente"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "2:08:34",
+     "confianca": "media",
+     "justificativa": "sugere discutir registro Anvisa no rótulo (em vez de Ministério da Saúde) e diferenciar embalagens parecidas (cloreto de sódio e glicose)"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "2:12:12",
+     "confianca": "media",
+     "justificativa": "destaca importância para o hospital e a rastreabilidade"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha (voto inferido)",
+     "ts": "2:14:09",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2",
+   "ts": "4:01:06",
+   "processo": "25351.155320/2009-38",
+   "interessado": "Anvisa (GGMED)",
+   "assunto": "Consulta pública para revisão da RDC 137/2003 e definição de frases de alerta em bula e rotulagem de medicamentos",
+   "tema": [
+    "bula e rotulagem",
+    "frases de alerta",
+    "consulta pública",
+    "agenda regulatória (tema 7.10)"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Revisão após 17 anos: alerta para látex (Lei 12.849/2013), açúcares (glicose, frutose, galactose, sacarose, lactose), frases curtas; anexos com lista de substâncias e frases; prazo de adequação 24 meses; consulta de 90 dias; RDC 48/2003 (gestantes) permanece.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova a consulta pública",
+     "ts": "4:01:06",
+     "confianca": "alta",
+     "justificativa": "atualizar normativa obsoleta e harmonizar com outras normas e leis"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "4:06:23",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora (voto inferido)",
+     "ts": "4:06:27",
+     "confianca": "media",
+     "justificativa": "lembra que o Congresso propõe frases de alerta por projeto de lei; a regulamentação deve tratar tudo"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "4:07:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha (voto inferido)",
+     "ts": "4:07:27",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.3",
+   "ts": "4:07:58",
+   "processo": "25351.908717/2015-02",
+   "interessado": "Anvisa (GGMED); manifestação oral de Geraldo Franca de Araújo (ABIMIP)",
+   "assunto": "Consultas públicas: RDC sobre notificação de medicamentos de baixo risco (revisão da RDC 199/2006) e instrução normativa com a lista de medicamentos de baixo risco sujeitos a notificação (hoje na RDC 107/2016)",
+   "tema": [
+    "medicamentos de notificação simplificada",
+    "medicamentos isentos de prescrição",
+    "consulta pública",
+    "agenda regulatória"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "330 novas apresentações incluídas, dez produtos retirados por serem cosméticos (manteiga de cacau, talco, vaselina), migração de registro para notificação em 2 anos, permissão a importadores; 90 dias de consulta. Sorteio da relatoria: Barra Torres. Araújo pede isonomia entre registrados e notificados e revisão da lista de suplementos.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova as consultas públicas",
+     "ts": "4:08:29",
+     "confianca": "alta",
+     "justificativa": "simplificar para focar a vigilância nos medicamentos de maior risco, sem aumento de risco sanitário"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "4:19:42",
+     "confianca": "alta",
+     "justificativa": "mudança de paradigma; reforça necessidade de monitoramento de mercado"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora (voto inferido)",
+     "ts": "4:20:55",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "4:23:57",
+     "confianca": "alta",
+     "justificativa": "pede isonomia no mercado e revisão da lista de substâncias de suplementos alimentares"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha (voto inferido)",
+     "ts": "4:24:08",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "4:25:24",
+   "processo": "25351.787359/2011-34",
+   "interessado": "Anvisa (REBLAS); manifestação oral de Renata Amaral (ABIHPEC)",
+   "assunto": "Retorno de vista de Alessandra Soares: proposta de RDC sobre critérios para funcionamento e habilitação na Rede Brasileira de Laboratórios Analíticos em Saúde (REBLAS) e credenciamento de laboratórios que fazem análises de produtos sujeitos à vigilância sanitária",
+   "tema": [
+    "REBLAS / laboratórios analíticos",
+    "análise fiscal e monitoramento pós-mercado",
+    "voto-vista",
+    "fiscalização"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade (voto-vista de Alessandra Soares, relator reformou seu voto)",
+   "resumo_voto": "ABIHPEC pediu exclusão do cadastramento compulsório de laboratórios do setor produtivo. Alessandra, após seminário virtual de 13/05 com 812 participantes, propôs ajustes: guia 25/2019 opcional na autoavaliação (de 'deve' para 'pode'), vigência geral em 03/08/2020 e vigência imediata para credenciamento relacionado à covid-19. Relator reformou o voto para aderir.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "voto-vista: aprova com alterações (guia opcional e vigência em 03/08/2020)",
+     "ts": "4:30:27",
+     "confianca": "alta",
+     "justificativa": "esclarecimentos dados ao setor; ajustes limitados à vigência e ao art. 4º, parágrafo primeiro"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto-vista",
+     "ts": "4:35:12",
+     "confianca": "media",
+     "justificativa": "marco regulatório importante para o pós-mercado; ajuda a contratar laboratórios sem as dificuldades da Lei 8.666"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o voto-vista (voto inferido)",
+     "ts": "4:36:06",
+     "confianca": "baixa",
+     "justificativa": "importância de laboratórios privados no monitoramento"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o voto-vista",
+     "ts": "4:37:33",
+     "confianca": "media",
+     "justificativa": "avanço para análise fiscal e monitoramento, que dependia de laboratórios públicos"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator; reformula seu voto para aderir ao voto-vista de Alessandra",
+     "ts": "4:38:50",
+     "confianca": "alta",
+     "justificativa": "o pedido de vista trouxe aprimoramentos que deixaram o voto dela mais adequado ao caso"
+    }
+   ]
+  },
+  {
+   "id": "2.4.8",
+   "ts": "4:39:47",
+   "processo": "25351.917717/2017-08",
+   "interessado": "Anvisa (Farmacopeia Brasileira)",
+   "assunto": "Proposta de atualização da lista das Denominações Comuns Brasileiras (DCB), 29 novas denominações",
+   "tema": [
+    "denominações comuns brasileiras (DCB)",
+    "farmacopeia",
+    "atualização periódica de norma"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização rotineira da lista DCB da RDC 64/2012 com 29 novas substâncias; sem AIR por ser tema de atualização periódica.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "4:39:47",
+     "confianca": "alta",
+     "justificativa": "atualização rotineira da lista (tema 12.4 da agenda)"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "4:42:39",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "4:42:43",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha a relatora",
+     "ts": "4:42:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha (voto inferido)",
+     "ts": "4:43:02",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.9",
+   "ts": "4:43:21",
+   "processo": "25351.941885/2018-87",
+   "interessado": "Anvisa (GGMON / GGMED)",
+   "assunto": "Proposta de RDC para atualizar as indicações terapêuticas de medicamentos à base de lenalidomida (RDC 191/2017), com novas indicações (linfoma folicular, zona marginal, células do manto, mieloma múltiplo sem tratamento prévio)",
+   "tema": [
+    "lenalidomida",
+    "produtos controlados",
+    "atualização periódica de norma",
+    "tema 1.16 da agenda"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização de rito simplificado após aprovação de novas indicações do Revlimid pelas Resoluções-RE de 2019 e 2020; relatoria sorteada em 28/04/2020 para a 4ª diretoria.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "4:43:53",
+     "confianca": "alta",
+     "justificativa": "atualização de rito simplificado conforme resoluções-RE que aprovaram novas indicações"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator (voto inferido)",
+     "ts": "4:48:59",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "4:49:04",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "4:49:14",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha (voto inferido)",
+     "ts": "4:49:19",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5.1",
+   "ts": "4:49:25",
+   "processo": "25351.941885/2018-77",
+   "interessado": "ABC Farmacêutica Ltda (medicamento comprado pelo Ministério da Saúde; estudo Solidarity da OMS/Fiocruz-INI Evandro Chagas)",
+   "assunto": "Pedido de excepcionalidade para estender o prazo de validade de 36 para 48 meses de 120 mil comprimidos de lopinavir/ritonavir (Kaletra, citado como «a letra») comprados pelo Ministério da Saúde, condicionada a ações de minimização de riscos; manifestação oral de Estevão Portela Nunes (INI/Fiocruz)",
+   "tema": [
+    "prazo de validade / excepcionalidade",
+    "covid-19 (estudo Solidarity)",
+    "medicamento antirretroviral",
+    "estabilidade"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "não aprovada (3 votos a 2 contra a concessão)",
+   "resumo_voto": "Alessandra (voto complementar ao voto de vista anterior) concede a extensão por até 30 dias de uso, condicionada a testes de controle de qualidade; maioria (Barra Torres, Mota, Meiruze) nega por falta de estudos de estabilidade e para preservar a integridade dos protocolos de pesquisa; Alessandra e Araújo votaram a favor.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora; concede a excepcionalidade condicionada",
+     "ts": "4:53:55",
+     "confianca": "alta",
+     "justificativa": "risco-benefício positivo: uso restrito ao estudo Solidarity, até 30 dias, medicamento com 48 meses na Europa, testes de qualidade no lote"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "não concede (acompanha o voto de não aprovar; legenda ambígua)",
+     "ts": "4:59:39",
+     "confianca": "baixa",
+     "justificativa": "a área técnica não conseguiu analisar a estabilidade; responsabilidade da agência estaria sendo puxada ao processo"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "não concede (inferido)",
+     "ts": "5:03:19",
+     "confianca": "baixa",
+     "justificativa": "em que pese a importância do estudo, Brasil é zona IV e a empresa não apresentou estudos de estabilidade"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora (a favor da concessão)",
+     "ts": "5:06:19",
+     "confianca": "alta",
+     "justificativa": "extensão de apenas um mês, com controle de qualidade; produto sem alternativa e foco no estudo Solidarity"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "não acompanha a relatora (vota contra a concessão)",
+     "ts": "5:09:20",
+     "confianca": "alta",
+     "justificativa": "protocolo de pesquisa exige balizamentos vigorosos, entre eles o prazo de validade estabelecido pelo fabricante"
+    }
+   ]
+  },
+  {
+   "id": "Extrapauta A",
+   "ts": "5:11:11",
+   "processo": "25351.253170/2013-05",
+   "interessado": "Anvisa (GGALI); pedidos de Abiquim, Abiplast, Abir e outros",
+   "assunto": "Abertura de processo regulatório e RDC que altera a RDC 326/2019 (lista positiva de aditivos para materiais plásticos em contato com alimentos) para ampliar em 12 meses o prazo de adequação, em razão da pandemia",
+   "tema": [
+    "materiais em contato com alimentos",
+    "aditivos plásticos",
+    "prorrogação de prazo",
+    "covid-19",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prazo original terminaria em 03/06/2020; laboratórios parados e cadeia produtiva interrompida; GGALI favorável à prorrogação de 12 meses; dispensas de AIR, consulta pública e análise jurídica por urgência.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova",
+     "ts": "5:12:26",
+     "confianca": "alta",
+     "justificativa": "pandemia atrasa análises laboratoriais e documentos de comprovação"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "5:17:09",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "5:17:07",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "5:17:22",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "5:17:29",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "Extrapauta B",
+   "ts": "5:17:38",
+   "processo": "25351.910246/2020-94",
+   "interessado": "Celgene Brasil Produtos Farmacêuticos Ltda (pedido); Anvisa",
+   "assunto": "Abertura de processo regulatório e RDC que exclui, do Anexo I da RDC 357/2020, as quantidades máximas ampliadas em notificações de receita para medicamentos à base de talidomida e lenalidomida destinados a mulheres em idade fértil ou com potencial para engravidar",
+   "tema": [
+    "talidomida e lenalidomida",
+    "medicamentos de controle especial",
+    "risco teratogênico",
+    "covid-19",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Pela precaução (malformação fetal), mantém-se a RDC 11/2011 e a RDC 191/2017 para essas substâncias em mulheres em idade fértil; entrega em domicílio de talidomida pode seguir para grupos vulneráveis conforme Ministério da Saúde.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, aprova",
+     "ts": "5:18:22",
+     "confianca": "alta",
+     "justificativa": "princípio da precaução frente ao risco teratogênico"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "5:24:13",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator (voto inferido)",
+     "ts": "5:24:21",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "5:24:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "5:24:43",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.2.1.4",
+   "ts": "5:25:12",
+   "processo": "25351.670388/2010-29",
+   "interessado": "MS Sigma Pharma Ltda",
+   "assunto": "Recurso administrativo contra indeferimento de petição pós-registro (inclusão de local de fabricação do medicamento Neutrofer Fólico, com prazo de análise)",
+   "tema": [
+    "recursos administrativos",
+    "pós-registro de medicamentos",
+    "local de fabricação",
+    "estabilidade e excesso de insumo ativo"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (nega provimento)",
+   "resumo_voto": "Indeferimento mantido: registros de produção sem identificação clara do local, ausência de teste de sedimentação após agitação em estabilidade, excesso de 14,79% de ácido fólico sem justificativa, micrografia inadequada; recorrente deve apresentar petição sem prazo de análise.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "5:25:36",
+     "confianca": "alta",
+     "justificativa": "insumo em excesso sem validação de processo; não cabe exigência técnica em petição com prazo de análise"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "5:32:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "5:32:42",
+     "confianca": "media",
+     "justificativa": "observa tecnicamente a oxidação do ferro na mudança de local"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "5:33:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "5:33:34",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3.1",
+   "ts": "5:34:45",
+   "processo": "25759.394770/2000-27 (parcial)",
+   "interessado": "Clac Importação e Exportação Ltda",
+   "assunto": "Recurso administrativo contra multa por informações não fidedignas no licenciamento de importação, constatadas em inspeção (multa de R$ 6 mil dobrada por reincidência para R$ 12 mil)",
+   "tema": [
+    "recursos administrativos",
+    "importação / licenciamento",
+    "fiscalização e sanções (multa, reincidência)",
+    "responsabilidade do importador"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (nega provimento)",
+   "resumo_voto": "Importador responde pelas informações; reincidência comprovada por certidão da AGU; Mota sugere criar súmulas da Dicol para casos reiterados e Araújo lembra de transferir tais decisões às Direcs.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "5:35:50",
+     "confianca": "alta",
+     "justificativa": "responsabilidade do importador não afastável; reincidência demonstrada"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora; propõe criar súmulas",
+     "ts": "5:39:17",
+     "confianca": "alta",
+     "justificativa": "recomenda iniciar processo de súmulas dos votos da Dicol para casos reiterados; lembra relatórios preliminares do TCU"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "5:41:52",
+     "confianca": "media",
+     "justificativa": "apoia a ideia das súmulas"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "5:42:11",
+     "confianca": "alta",
+     "justificativa": "sugere regulamentar súmulas e deixar casos para a Gerência-Geral de Recursos"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "5:43:51",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3.2 e 3.2.3.3",
+   "ts": "5:43:59",
+   "processo": "25351.210659/2019-11 e 25351.210693/2019-14 (parcial)",
+   "interessado": "Indústria e Comércio de Cosméticos Natura Ltda",
+   "assunto": "Recursos administrativos contra o indeferimento de licenças de importação (código de assunto equivocado, produtos odorizantes de ambiente que eram cosméticos)",
+   "tema": [
+    "recursos administrativos",
+    "importação de cosméticos",
+    "licenciamento de importação",
+    "perda de objeto"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (perda de objeto)",
+   "resumo_voto": "Produtos já desinterditados após novos protocolos com o procedimento correto em abril/2019; recursos perderam o objeto.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, declara perda de objeto",
+     "ts": "5:44:36",
+     "confianca": "alta",
+     "justificativa": "novos pedidos foram deferidos; desembaraço já realizado"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "5:47:11",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora (voto inferido)",
+     "ts": "5:47:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "5:47:21",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "5:47:27",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.5.1",
+   "ts": "5:47:38",
+   "processo": "25351.563688/2013-76",
+   "interessado": "Vida Forte Nutrientes Indústria e Comércio de Produtos Naturais Ltda",
+   "assunto": "Recurso contra indeferimento de petição de alteração de rotulagem (módulo de lipídio para nutrição enteral e oral) por inserir etiqueta com informação nutricional complementar proibida (art. 26 da RDC 21/2015 e RDC 360/2003)",
+   "tema": [
+    "recursos administrativos",
+    "rotulagem de alimentos / nutrição enteral",
+    "informação nutricional complementar"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (nega provimento)",
+   "resumo_voto": "Fundamentado no parecer Coreg 65/2018; Mota acrescenta o risco de informação enganosa ao prescritor.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "5:48:00",
+     "confianca": "alta",
+     "justificativa": "rotulagem adicional com informação nutricional complementar é proibida para fórmulas enterais"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora, acrescentando fundamento",
+     "ts": "5:50:16",
+     "confianca": "alta",
+     "justificativa": "informação potencialmente enganosa que pode induzir o prescritor a erro"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "5:50:54",
+     "confianca": "media",
+     "justificativa": "concorda com a preocupação sobre informações complementares"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "5:51:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "5:51:14",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.10.1 e 3.2.10.2",
+   "ts": "5:51:23",
+   "processo": "25351.275496/2020-76 e 25351.944617/2018-17 (parcial)",
+   "interessado": "City Service Segurança Ltda e GS Serviços Terceirizados (contratos de brigada de incêndio com a Anvisa)",
+   "assunto": "Recursos contra advertência por descumprimento contratual (atraso na entrega de uniformes e material de trabalho a funcionários)",
+   "tema": [
+    "recursos administrativos",
+    "contratos administrativos / licitações (Lei 8.666)",
+    "sanção de advertência",
+    "institucional"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (Mota impedido; nega provimento)",
+   "resumo_voto": "Advertência mantida por vinculação ao edital, proporcionalidade e razoabilidade; Rômison Mota declarou-se impedido nos dois itens por ter atuado nos pareceres iniciais na GGA.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "5:51:52",
+     "confianca": "alta",
+     "justificativa": "penalidade proporcional prevista no contrato e no art. 86-87 da Lei 8.666"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "declara-se impedido (não vota)",
+     "ts": "5:56:10",
+     "confianca": "alta",
+     "justificativa": "atuou nos pareceres no âmbito da gerência-geral"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "5:56:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "5:56:46",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "5:56:58",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.1",
+   "ts": "5:57:38",
+   "processo": "25992.101946/1975 (parcial)",
+   "interessado": "União Química Farmacêutica Nacional S.A. (medicamento Derms: tiabendazol + sulfato de neomicina); sustentação oral de Cláudia Fadiga",
+   "assunto": "Recurso contra indeferimento de renovação de registro do medicamento similar Derms por ausência de comprovação da racionalidade da associação tiabendazol + sulfato de neomicina",
+   "tema": [
+    "recursos administrativos",
+    "renovação de registro de medicamento similar",
+    "associação em dose fixa",
+    "segurança e eficácia"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade (nega provimento; Meiruze Freitas impedida)",
+   "resumo_voto": "Dois dos três motivos superados; permanece a falta de evidência de racionalidade e eficácia da associação; empresa teve mais de 35 anos para se adequar e pedia retorno à GGMED.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "6:01:32",
+     "confianca": "alta",
+     "justificativa": "a empresa optou por manter o enquadramento de similar único de mercado sem provar a associação; nenhum estudo com as duas substâncias encontrado em PubMed/Cochrane"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "declarou-se impedida (não vota)",
+     "ts": "6:14:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "6:14:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "6:14:31",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "6:14:36",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.3.1 e 3.3.3.2",
+   "ts": "6:14:49",
+   "processo": "25759.847075/2011-23 (parcial)",
+   "interessado": "Infraero (Empresa Brasileira de Infraestrutura Aeroportuária) - terminal de cargas do aeroporto internacional de Manaus e outro",
+   "assunto": "Recursos contra multas por resíduos fora de contêineres e água acumulada no terminal de cargas (R$ 18 mil dobrada para R$ 36 mil; R$ 8 mil dobrada para R$ 16 mil, por reincidência)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa, reincidência)",
+    "infraestrutura aeroportuária",
+    "prescrição intercorrente"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade (nega provimento nos dois)",
+   "resumo_voto": "Prescrição intercorrente afastada por atos interruptivos; infração do art. 10 da Lei 6.437 caracterizada.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "6:15:17",
+     "confianca": "alta",
+     "justificativa": "materialidade e autoria demonstradas; sem fato novo"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator nos dois itens",
+     "ts": "6:18:32",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator (voto inferido)",
+     "ts": "6:18:35",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator nos dois itens",
+     "ts": "6:18:49",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "6:18:56",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.3.3",
+   "ts": "6:19:12",
+   "processo": "25759.180506/2007-36 (parcial)",
+   "interessado": "Parte Consultoria e Serviços Especializados Ltda e Prosíntese Comércio e Importação de Produtos Médicos Hospitalares",
+   "assunto": "Recurso contra multa por importação de produtos para saúde com embarque sem prévia manifestação favorável da Anvisa (multa reduzida na 2ª instância para R$ 2 mil dobrada para R$ 4 mil)",
+   "tema": [
+    "recursos administrativos",
+    "importação de produtos para saúde",
+    "fiscalização e sanções (multa)"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade (nega provimento)",
+   "resumo_voto": "A autorização de embarque era exigida pela RDC 350/2005; multa dentro dos limites de razoabilidade e proporcionalidade.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "6:19:40",
+     "confianca": "alta",
+     "justificativa": "exigência de autorização prévia de embarque descumprida; multa já reduzida"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator (confirmado ao fim da reunião)",
+     "ts": "6:21:50",
+     "confianca": "media",
+     "justificativa": "corrige ao final que acompanha, pois só conduziu a votação sem citar o voto"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator (voto inferido)",
+     "ts": "6:21:56",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha integralmente o relator",
+     "ts": "6:22:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "6:22:11",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.3.4",
+   "ts": "6:22:20",
+   "processo": "25759.579709/2010-36",
+   "interessado": "Valência Química e Farmacêutica Ltda",
+   "assunto": "Recurso contra multa (R$ 6 mil dobrada para R$ 12 mil por reincidência) por importar extrato de resveratrol (novo ingrediente com alegação de propriedade funcional não avaliado) via licenciamento automático",
+   "tema": [
+    "recursos administrativos",
+    "importação de ingrediente alimentar / novo ingrediente",
+    "fiscalização e sanções (multa, reincidência)",
+    "manipulação"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade (nega provimento)",
+   "resumo_voto": "Substância não regularizada na Anvisa não pode ser nacionalizada nem para manipulação; prescrição intercorrente afastada.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "6:22:50",
+     "confianca": "alta",
+     "justificativa": "insumo sem avaliação sanitária de segurança e eficácia"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "6:25:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator (voto inferido)",
+     "ts": "6:25:45",
+     "confianca": "baixa",
+     "justificativa": "comenta a relação com a manipulação"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "6:26:07",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "6:26:13",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.4.1",
+   "ts": "6:26:25",
+   "processo": "25351.700561/2008-43",
+   "interessado": "Tectrol Indústria Química Ltda",
+   "assunto": "Recurso contra indeferimento da revalidação do registro de produto de risco 2 (água sanitária) por protocolo fora do prazo de 6 a 12 meses antes do vencimento (Decreto 8.077/2013)",
+   "tema": [
+    "recursos administrativos",
+    "saneantes / renovação de registro",
+    "prazo de renovação"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade (nega provimento)",
+   "resumo_voto": "Perda do prazo é entendimento reiterado da Dicol; alegações de covid-19 não afastam a regra.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "6:26:48",
+     "confianca": "alta",
+     "justificativa": "protocolo fora da janela legal"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "6:28:43",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator (voto inferido)",
+     "ts": "6:28:46",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "6:28:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "6:29:03",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.5.1.1",
+   "ts": "6:29:25",
+   "processo": "25992.017524/(parcial)",
+   "interessado": "Biolab Sanus Farmacêutica Ltda (medicamento similar Gesselan: etinilestradiol + levonorgestrel); sustentação oral de representante da empresa",
+   "assunto": "Recurso contra indeferimento de petição de inclusão de nova forma farmacêutica, por reprovação do estudo de bioequivalência/biodisponibilidade relativa",
+   "tema": [
+    "recursos administrativos",
+    "bioequivalência e biodisponibilidade",
+    "registro / forma farmacêutica",
+    "centro de equivalência"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (dá provimento; retorna à GGMED)",
+   "resumo_voto": "Relator dá provimento para que as justificativas da empresa (não interferência da dipirona; estabilidade em geladeira não usada) sejam avaliadas pela coordenação de equivalência terapêutica; intervalos de confiança dentro do limite; área técnica nunca discutiu a pertinência das explicações. Meiruze e Araújo destacam atenção a bioequivalência; Alessandra critica o 'entendimento do técnico'.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "6:30:40",
+     "confianca": "alta",
+     "justificativa": "cerceamento de ampla defesa e contraditório; explicações da empresa não foram analisadas pela área técnica"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "6:55:00",
+     "confianca": "alta",
+     "justificativa": "questiona também a interferência no método bioanalítico; sem notificações de ineficácia no Notivisa"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "6:55:49",
+     "confianca": "alta",
+     "justificativa": "normas de bioequivalência mudaram ao longo dos anos; Gerência deve ter cuidado especial"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "6:56:44",
+     "confianca": "alta",
+     "justificativa": "normas claras evitam depender do entendimento do técnico; reavaliação é justa"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "6:58:21",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5.3.1",
+   "ts": "6:58:36",
+   "processo": "25752.358706/2013-92",
+   "interessado": "Companhia Docas do Rio de Janeiro",
+   "assunto": "Recurso contra auto de infração sanitária por falta de controle físico-químico e microbiológico, limpeza e higienização dos reservatórios de água potável",
+   "tema": [
+    "recursos administrativos",
+    "portos e vigilância sanitária",
+    "água potável",
+    "fiscalização e sanções (multa, reincidência)"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (provimento parcial)",
+   "resumo_voto": "Conhecimento do recurso (tempestivo, erro no carimbo do AR dos Correios) e provimento parcial: reenquadramento nos incisos do art. 97 da RDC 97/2009 e multa mantida em R$ 5 mil dobrada para R$ 10 mil por reincidência.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, conhece e dá provimento parcial",
+     "ts": "6:58:58",
+     "confianca": "alta",
+     "justificativa": "recurso era tempestivo (carimbo do AR); infração confessada pela empresa na fase recursal"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "7:03:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "7:04:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "7:04:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "7:04:20",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "2.1.2 / 2.4.3 — proposta de critérios temporários para dispensa de controle de qualidade em território nacional de medicamentos importados (covid-19)",
+   "relator": "Alessandra Soares",
+   "motivo": "Retirado de pauta e pedido de arquivamento: a Dicol passou a tratar o tema em RDC mais abrangente trazida pela 2ª Diretoria (Meiruze Freitas), evitando propostas paralelas e colidentes.",
+   "ts": "0:27:20"
+  },
+  {
+   "item": "2.4.4 — item com pedido de vista de Marcus Aurelio Araújo",
+   "relator": "não identificado",
+   "motivo": "Mantido em pauta; Araújo pediu mais uma rodada para concluir o voto-vista.",
+   "ts": "0:34:24"
+  },
+  {
+   "item": "3.4.1 e 3.4.3.1 — itens de Meiruze Freitas",
+   "relator": "não identificado",
+   "motivo": "Retirados de pauta pela diretora Meiruze Freitas (legenda confusa; conteúdo não informado).",
+   "ts": "6:29:17"
+  },
+  {
+   "item": "3.2.1.1, 3.2.1.2 e 3.2.1.3 — recursos administrativos",
+   "relator": "Alessandra Soares",
+   "motivo": "Mantidos em pauta / não apreciados nesta reunião (a leitura passou ao 3.2.1.4).",
+   "ts": "5:25:05"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes dos diretores distorcidos («Marcos Miranda» = Marcus Aurelio Araújo; «Robson/Rômison Mota»; «Meruzzi/Amaro de Freitas» = Meiruze Freitas), números de processo e de itens parciais ou confusos.",
+  "A primeira linha de falantes do arquivo lista diretores que não participaram (Renato Porto, Cristiane Gomes, etc.); só cinco diretores atuaram: Barra Torres, Alessandra Soares, Meiruze Freitas, Rômison Mota e Marcus Aurelio Araújo.",
+  "Presidente da sessão: Antonio Barra Torres (diretor-presidente substituto, segundo mandatos.json); seu voto, quando não nomeado, é inferido (confiança media).",
+  "Votos de quem só acompanha o relator têm ts aproximado (confiança media/baixa); as vozes são atribuídas por inferência a partir da fala «diretor X» seguinte.",
+  "Item 2.5.1: voto de Rômison Mota ambíguo na legenda (diz acompanhar a diretora Alessandra mas explica dúvida técnica); placar final 3 a 2 contra a concessão; votos de Mota e Meiruze inferidos, confiança baixa. Em 2.1.6 o voto de Meiruze não está claro (confiança baixa).",
+  "Nos recursos 3.3.3.1/3.3.3.2 (Infraero) o voto de Meiruze Freitas não está legível; assumido acompanhar (aprovação unânime declarada).",
+  "Itens de recurso sem número de processo legível foram registrados só com o interessado."
+ ]
+}

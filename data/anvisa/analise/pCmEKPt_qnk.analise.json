@@ -1,0 +1,503 @@
+{
+ "meta": {
+  "video_id": "pCmEKPt_qnk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (vídeo começa em ~0:22:09 de transmissão; é a 3ª parte da sessão)",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "4ª Reunião Ordinária Pública (3ª parte)",
+  "data": "2021-03-17",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente; inferido por mandatos.json)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Alex Campos",
+   "Cristiane Gomes"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Continuação da 4ª RO, suspensa em 11/03; sessão retomada às 10h29 de 17/03/2021 e encerrada às 13h04 (sessão reservada em seguida).",
+   "Abertura: esclarecimento sobre a notícia de que haveria vacinas aguardando avaliação da Anvisa; Meiruze Freitas e Barra Torres afirmam que não há protocolo pendente e lamentam as mortes pela covid-19.",
+   "Intervalo às 11h56; houve problema técnico na transmissão e retomada à tarde; lançado o vídeo Anvisa esclarece com Alex Campos sobre máscaras em aeronaves e aeroportos."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.1.1",
+   "ts": "0:33:26",
+   "processo": "25351.557858/2018-20 (número parcial na legenda)",
+   "interessado": "Farmoquímica S.A.",
+   "assunto": "Recurso administrativo contra indeferimento de registro de nova forma farmacêutica (medicamento Cicloflex, liberação prolongada)",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamento",
+    "bioequivalência"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "conhecido e negado provimento; aprovado por unanimidade",
+   "resumo_voto": "Indeferimento mantido: estudo de bioequivalência em jejum não demonstrou equivalência com o referência e faltaram métodos analíticos de embalagem primária (RDC 200/2017).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:33:26",
+     "justificativa": "bioequivalência não demonstrada; ausência de método analítico da embalagem no protocolo, sem possibilidade de exigência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:43:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "0:44:20",
+     "justificativa": "cumprimentou o Presidente pelos esclarecimentos iniciais",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "0:45:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:45:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.1",
+   "ts": "0:45:54",
+   "processo": "25751.371802/2019-74 (número parcial na legenda)",
+   "interessado": "Rafael Francisco Lia Mondelli (pessoa física)",
+   "assunto": "Recurso contra interdição de instrumentais odontológicos usados em bagagem (Aeroporto de Guarulhos)",
+   "tema": [
+    "recursos administrativos",
+    "importação de produtos para saúde",
+    "produtos usados",
+    "portos, aeroportos e fronteiras"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "conhecido e negado provimento; aprovado por unanimidade",
+   "resumo_voto": "Entrada de produto do exterior em bagagem é importação; produto médico usado é de importação vedada (RDC 81/2008) e a dispensa para pessoa física não alcança prestação de serviço a terceiros.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:46:40",
+     "justificativa": "importação vedada para produtos médicos usados; uso em serviços a terceiros afasta a dispensa de autorização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:58:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:58:47",
+     "justificativa": "destacou a importância de consultar o site da Anvisa antes de importar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "0:59:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:00:00",
+     "justificativa": "ressaltou a importância da fiscalização também para medicamentos em bagagem",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.1.2 e 3.2.1.3",
+   "ts": "1:01:59",
+   "processo": "25351.636948/2017-03 e 25351.399877/2017-11 (parciais na legenda)",
+   "interessado": "As Ervas Curam Indústria Farmacêutica Ltda",
+   "assunto": "Recursos contra indeferimento de registro de medicamentos fitoterápicos (Valeriana officinalis e Mikania glomerata xarope) por falta de certificado de boas práticas de fabricação",
+   "tema": [
+    "recursos administrativos",
+    "registro de fitoterápicos",
+    "boas práticas de fabricação"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "conhecidos e negado provimento; aprovado por unanimidade",
+   "resumo_voto": "Certificação de BPF da linha de produção é exigência do registro (RDC 26/2014); certificação anterior cancelada em 2019, prazo de 120 dias pedido pela empresa já esgotado.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "1:02:50",
+     "justificativa": "sem certificado de BPF válido não há como contestar o indeferimento; sem ilegalidade ou erro técnico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "1:06:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "1:06:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:06:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "1:07:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.9.1",
+   "ts": "1:07:49",
+   "processo": "25351.156770/2004-99 (parcial na legenda)",
+   "interessado": "Nassif Artigos Médicos e Hospitalares Ltda",
+   "assunto": "Recurso contra cancelamento de registro/notificação de seringas descartáveis sem agulha por não cumprimento de exigência (certificado de conformidade, RDC 40/2015)",
+   "tema": [
+    "recursos administrativos",
+    "produtos para saúde",
+    "covid-19 / abastecimento",
+    "certificação de conformidade"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "parcial provimento; aprovado por unanimidade",
+   "resumo_voto": "Mantida a notificação das seringas de 60 ml luer-lock/sleep, com certificado válido apresentado no recurso; cancelados os demais modelos (1 a 50 ml) sem certificado; risco de desabastecimento na pandemia pesou na decisão.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, dá parcial provimento",
+     "ts": "1:08:40",
+     "justificativa": "empresa não teve ciência da exigência, mas apresentou certificado para parte dos modelos; contexto de alta demanda na pandemia e risco-benefício",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "1:14:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:15:00",
+     "justificativa": "elogiou a sensibilidade da relatora e reafirmou a prioridade de manter o acesso a produtos para a covid-19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "1:16:10",
+     "justificativa": "elogiou a sensibilidade do voto e a flexibilização sem abrir mão da segurança",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "1:19:00",
+     "justificativa": "flexibilizar instrumentos regulatórios na pandemia sem abrir mão da segurança; rigor e rapidez",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.1",
+   "ts": "1:20:32",
+   "processo": "25351.036068/2001-69 (parcial na legenda)",
+   "interessado": "Prati-Donaduzzi & Cia Ltda",
+   "assunto": "Recurso contra indeferimento de renovação de registro do medicamento genérico sulfadiazina de prata 10 mg creme",
+   "tema": [
+    "recursos administrativos",
+    "renovação de registro",
+    "medicamento genérico",
+    "estudos de estabilidade",
+    "risco de desabastecimento"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "pedido de vista (Meiruze Freitas); julgamento adiado",
+   "resumo_voto": "Relator voto por negar provimento (estudos de estabilidade inconsistentes; alterações pós-registro não aprovadas); houve pedido de vista pela preocupação com desabastecimento de medicamento de uso frequente.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, nega provimento",
+     "ts": "1:21:00",
+     "justificativa": "estudos de estabilidade não confiáveis; recurso não traz fatos novos; empresa já pediu novo registro de similar em 2020",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "pede vista",
+     "ts": "1:29:00",
+     "justificativa": "medicamento genérico de uso frequente em úlceras de pele; prudência para avaliar risco de desabastecimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "pede vista (manifestou intenção; vista registrada em nome de Meiruze Freitas)",
+     "ts": "1:29:00",
+     "justificativa": "mesmo motivo; manifestou que também pediria vista",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.2",
+   "ts": "1:30:30",
+   "processo": "25351.199964/2002-xx (parcial na legenda)",
+   "interessado": "empresa farmacêutica (nome não identificado na legenda), medicamento Jumexil (selegilina)",
+   "assunto": "Recurso contra indeferimento da renovação de registro do medicamento Jumexil 5 mg (doença de Parkinson); sustentação oral do advogado Lucas Calábria",
+   "tema": [
+    "recursos administrativos",
+    "renovação de registro",
+    "sustentação oral",
+    "risco de desabastecimento",
+    "medicamento único no mercado"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "provimento ao recurso, retorno à área técnica; aprovado por unanimidade",
+   "resumo_voto": "Erro material de embalagem primária e estudos de estabilidade considerados sanáveis; produto único com selegilina no mercado e incorporado ao SUS; processo volta à área técnica com prazo para esclarecimentos e correção da base de dados.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, dá provimento e devolve à área técnica",
+     "ts": "1:37:40",
+     "justificativa": "boa-fé da empresa, documentação comprova a embalagem, único medicamento com o princípio ativo, uso contínuo no SUS",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:44:30",
+     "justificativa": "decisão coerente com o que a diretoria vem decidindo em casos análogos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:45:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:45:20",
+     "justificativa": "pediu reavaliação das estratégias de renovação de produtos únicos, aceitando dados de literatura, sem abrir mão de qualidade, eficácia e segurança",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:49:30",
+     "justificativa": "elogiou a sustentação oral e a flexibilização sem perder a segurança",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta (retorno do 3.3.3 da RO 22/2020)",
+   "ts": "2:28:56",
+   "processo": "25760.505521/2010-14 (parcial na legenda)",
+   "interessado": "Empresa de Navegação Aérea e Transportes (EMPAZ, conforme legenda)",
+   "assunto": "Retificação de voto: onde se lê «conhecer e não retratar» leia-se «conhecer e negar provimento ao recurso» (auto de infração sanitária, multa de R$ 4 mil, importação de produtos para saúde sem anuência)",
+   "tema": [
+    "recursos administrativos",
+    "retificação de voto",
+    "fiscalização e sanções",
+    "importação"
+   ],
+   "relator": "Alex Campos (voto original do então diretor Marcos Miranda)",
+   "resultado": "retificação aprovada por unanimidade",
+   "resumo_voto": "Ajuste material: a diretoria nega provimento a recurso contra decisão da GGREC, só se retrata das próprias decisões; mérito inalterado.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, propõe a retificação",
+     "ts": "2:29:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:30:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:31:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:31:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:31:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.1.2",
+   "ts": "2:32:26",
+   "processo": "25351.093810/2020-02 (parcial na legenda)",
+   "interessado": "PR do Brasil Indústria e Comércio de Insumos Agropecuários S.A. (grafia incerta)",
+   "assunto": "Pedido de revisão de ato contra decisão da Dicol que negou provimento a recurso sobre avaliação toxicológica para inclusão de culturas em agrotóxico",
+   "tema": [
+    "revisão de ato",
+    "agrotóxicos",
+    "avaliação toxicológica"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "pedido de revisão improcedente (inferido); aprovado por unanimidade",
+   "resumo_voto": "Informe de avaliação toxicológica do produto já estava cancelado, logo os pleitos de inclusão de culturas foram encerrados; sem fatos novos nem ilegalidade. A legenda traz «procedente», mas o conteúdo («não verificou fatos novos») indica improcedente.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, voto pela improcedência (inferido)",
+     "ts": "2:32:26",
+     "justificativa": "sem fatos novos, ilegalidade ou erro da administração; esfera administrativa exaurida",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:41:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:42:17",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "2:42:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:42:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5.3.2",
+   "ts": "2:42:39",
+   "processo": "25351.941232/2000-xx (parcial na legenda)",
+   "interessado": "Medical Brasil MB Indústria de Produtos Hospitalares Ltda",
+   "assunto": "Pedido de revisão de ato (despacho que retirou o efeito suspensivo de recurso, após suspensão de comercialização por BPF indeferido)",
+   "tema": [
+    "revisão de ato",
+    "efeito suspensivo",
+    "boas práticas de fabricação",
+    "fiscalização e sanções"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "pedido de revisão improcedente; aprovado por unanimidade",
+   "resumo_voto": "Recurso de fundo já julgado em 2ª instância e a decisão que retira efeito suspensivo não é sancionadora encerrada na esfera administrativa; faltam requisitos legais (parecer da Procuradoria) para a revisão.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, improcedente",
+     "ts": "2:42:50",
+     "justificativa": "ausência de processo sancionador encerrado com trânsito em julgado; pedido prejudicado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "2:46:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "2:46:30",
+     "justificativa": "cumprimentou a relatora pela análise cuidadosa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "2:47:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "2:48:00",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3.2.1 e 3.2.1.4 (mantidos em pauta)",
+   "relator": "Meiruze Freitas",
+   "motivo": "mantidos em pauta pela diretora Meiruze Freitas",
+   "ts": "1:07:00"
+  },
+  {
+   "item": "3.3.9.2 (retirado da pauta)",
+   "relator": "Cristiane Gomes",
+   "motivo": "retirado pela diretora Cristiane Gomes",
+   "ts": "1:20:17"
+  },
+  {
+   "item": "3.4.1.3 (recurso de farmacêutica; próximo da pauta)",
+   "relator": "Alex Campos",
+   "motivo": "mantido em pauta a pedido do relator para a 5ª RO pública, sem necessidade de deliberação",
+   "ts": "1:53:01"
+  },
+  {
+   "item": "3.5.1.1 a 3.5.1.6 (mantidos em pauta por Meiruze Freitas) e 3.5.1.7 (mantido por Rômison Mota); 5.9.1 e 5.9.2 retirados por Rômison Mota; julgamento de efeito suspensivo 4.5.2 mantido em pauta",
+   "relator": "não identificado",
+   "motivo": "manutenção/retirada de pauta",
+   "ts": "2:30:30"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: nomes, números de processo, empresas e itens da pauta com erros; números de processo são parciais.",
+  "Presidente da sessão não nomeado na legenda; atribuído a Antonio Barra Torres (Diretor-Presidente titular desde 05/11/2020, mandatos.json) com confianca media; a legenda o chama de «diretor Presidente Antônio».",
+  "Ts de quem apenas acompanha o relator são aproximados.",
+  "A legenda distorce o nome de Rômison Mota (aparece como Russo, Robson, Gomes On); atribuições de voto a ele são inferidas pela ordem de fala.",
+  "Item 3.4.1: Cristiane Gomes disse que também pediria vista, mas a vista foi registrada apenas em nome de Meiruze Freitas.",
+  "Item 5.1.2: sentido do voto (improcedente) inferido do conteúdo; a legenda diz «procedente». Votos de Mota e Meiruze nesse item não são claros.",
+  "Item 3.4.2: nome da empresa recorrente não identificado.",
+  "Os 5 diretores presentes foram identificados pelas falas; Barra Torres vota por último e raramente tem fala audível."
+ ]
+}

@@ -1,0 +1,838 @@
+{
+ "meta": {
+  "video_id": "j2ksuJ-gfZk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "10ª Reunião Ordinária Pública 2021",
+  "data": "2021-05-26",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Alex Campos",
+   "Cristiane Gomes"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão aberta às 9h39 de 26/05/2021; parte pública encerrada por volta de 3:42:00 do vídeo, seguida de sessão reservada (itens sigilosos Vitamedic) sem transmissão.",
+   "Intervalo de dez minutos após o bloco de regulação; recursos administrativos retomados após o intervalo.",
+   "Alex Campos fez observação de abertura sobre a atuação da Anvisa em aeroportos (controle sanitário de viajantes e jogo de futebol em Salvador); Cristiane Gomes e Torres comentaram o episódio."
+  ]
+ },
+ "itens": [
+  {
+   "id": "Pauta",
+   "ts": "0:08:20",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação das alterações de pauta: itens retirados ou mantidos em pauta pelos diretores (art. 16, par. 3º, RDC 255/2018) e inclusão de cinco itens de recurso da Vitamedic (retirada de efeito suspensivo) a pedido da diretora Cristiane Gomes",
+   "tema": [
+    "institucional",
+    "pauta",
+    "recursos administrativos",
+    "retirada de efeito suspensivo"
+   ],
+   "relator": "Antonio Barra Torres (presidindo)",
+   "resultado": "alterações de pauta aprovadas por unanimidade",
+   "resumo_voto": "Meiruze Freitas retirou o item 2.5.3 e manteve em pauta (sem deliberação hoje) vários itens; Alex Campos manteve outros e fez observação sobre a atuação da Anvisa em aeroportos; Torres retirou 2.4.5 e 2.4.6; Cristiane Gomes incluiu cinco itens Vitamedic, em sigilo.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "aprova",
+     "ts": "0:31:41",
+     "justificativa": "aprova as alterações de pauta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "aprova",
+     "ts": "0:31:46",
+     "justificativa": "aprova as alterações de pauta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "aprova",
+     "ts": "0:31:51",
+     "justificativa": "aprova as alterações de pauta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "aprova",
+     "ts": "0:31:55",
+     "justificativa": "aprova as alterações de pauta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "aprova (proclama aprovação por unanimidade)",
+     "ts": "0:32:01",
+     "justificativa": "preside; proclama aprovadas as alterações de pauta",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "Sigilo Vitamedic",
+   "ts": "0:32:14",
+   "processo": "",
+   "interessado": "Vitamedic Indústria Farmacêutica Ltda",
+   "assunto": "Requerimento de sessão reservada (sigilo) para os cinco itens de retirada de efeito suspensivo da Vitamedic, sob relatoria de Cristiane Gomes; itens julgados ao final em sessão reservada, sem conteúdo na transmissão pública",
+   "tema": [
+    "sigilo",
+    "recursos administrativos",
+    "efeito suspensivo"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "requerimento de sigilo aprovado por unanimidade; mérito dos itens sigilosos não consta da transmissão",
+   "resumo_voto": "Votação do requerimento de apreciação em sessão reservada; no encerramento da parte pública a secretária-geral anuncia a passagem aos itens em sigilo.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "aprova",
+     "ts": "0:32:34",
+     "justificativa": "aprova o sigilo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "aprova",
+     "ts": "0:32:55",
+     "justificativa": "aprova o sigilo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "autora do requerimento (aprova)",
+     "ts": "0:32:58",
+     "justificativa": "propôs o sigilo; voto individual não captado claramente na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "aprova",
+     "ts": "0:33:01",
+     "justificativa": "aprova o sigilo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "aprova",
+     "ts": "0:33:05",
+     "justificativa": "declara estar de acordo; aprovado por unanimidade",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1/2.4.1",
+   "ts": "0:34:11",
+   "processo": "25351.907896/2020-33 (número com ruído na legenda)",
+   "interessado": "Anvisa (diretoria-presidência, área de regulamentação)",
+   "assunto": "Referendo da decisão que aprovou, em caráter ad referendum, abertura de processo regulatório e a RDC 496/2021, que prorroga por 60 dias a vigência da RDC 483/2021 (requisitos extraordinários e temporários para importação de dispositivos médicos novos e medicamentos prioritários, covid-19)",
+   "tema": [
+    "referendo",
+    "regulação normativa (RDC)",
+    "importação excepcional de medicamentos e dispositivos médicos",
+    "covid-19",
+    "dispensa de AIR e consulta pública",
+    "desabastecimento (sedativos e anestésicos)"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "referendada por unanimidade",
+   "resumo_voto": "Risco de desabastecimento de insumos de intubação em plena pandemia; prorrogação por 60 dias da RDC 483/2021, com dispensa de AIR e consulta pública por urgência; parecer favorável da Procuradoria. Mota cita liberação de mais de 40 milhões de unidades farmacotécnicas por 29 empresas na prorrogação de esterilidade.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, referenda a decisão",
+     "ts": "0:40:53",
+     "justificativa": "urgência sanitária, risco de desabastecimento de medicamentos e dispositivos para intubação; dispensa de AIR e consulta pública justificada pela urgência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:41:40",
+     "justificativa": "medida alinhada à ação anterior de prorrogar a redução do prazo de esterilidade; monitoramento mostrou ausência de aumento de risco",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "0:44:11",
+     "justificativa": "parabeniza o relator; destaca monitoramento e controle do mercado pelas diretorias; continuará acompanhando a necessidade de nova prorrogação ou inclusão de itens",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:46:10",
+     "justificativa": "reconhece a importância fundamental da medida, já destacada diversas vezes pelo colegiado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:46:32",
+     "justificativa": "cenário de incertezas de abastecimento persiste; a Anvisa atua de forma ágil",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.4/2.4.27",
+   "ts": "0:48:11",
+   "processo": "25351.913456/2017-15 (número com ruído na legenda)",
+   "interessado": "Anvisa (gerência-geral de alimentos)",
+   "assunto": "Abertura de processo regulatório e RDC para alterar a RDC 332/2019 (gorduras trans industriais): alimentos fabricados antes de 1º/7/2021 com mais de 2 g de gordura trans por 100 g de gordura total poderão ser comercializados até o fim da validade",
+   "tema": [
+    "alimentos",
+    "gorduras trans industriais",
+    "regulação normativa (RDC)",
+    "dispensa de AIR e consulta pública",
+    "prazo de adequação"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Esclarece a técnica legislativa dos arts. 5º e 6º da RDC 332/2019; transição não prejudica a efetividade da norma; dispensa excepcional de AIR e consulta pública pela proximidade de 1º/7/2021.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "0:53:33",
+     "justificativa": "esclarecer arts. 5º e 6º; comercialização até o fim da validade não compromete a redução de gorduras trans; urgência pela data de 1º/7/2021",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "0:55:18",
+     "justificativa": "acompanha o voto da relatora",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "0:55:26",
+     "justificativa": "perguntou à relatora se a alteração tratava só da falta de clareza dos arts. 5º e 6º e, confirmado, acompanhou",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "0:55:47",
+     "justificativa": "alterações trazem segurança jurídica a fabricantes, que precisam de clareza para ajustar formulações, escoamento e embalagens",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "0:56:20",
+     "justificativa": "vota por último; acompanha",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.5/2.4.28",
+   "ts": "0:56:51",
+   "processo": "25351.906618/2021-69 (número com ruído na legenda)",
+   "interessado": "Anvisa (Farmacopeia, DCB)",
+   "assunto": "Abertura de processo regulatório e RDC para atualizar a lista das Denominações Comuns Brasileiras (DCB) da RDC 469/2021: inclusão de 23 novas DCBs (incluindo insumos usados em covid-19) e correção de nomenclatura do cloridrato de sevelâmer",
+   "tema": [
+    "denominações comuns brasileiras (DCB)",
+    "farmacopeia",
+    "regulação normativa (RDC)",
+    "atualização periódica",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Atualização periódica da lista, sem AIR e sem consulta pública, subsidiada por reunião de especialistas da Farmacopeia em 17/5/2021.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "1:01:15",
+     "justificativa": "atualização da lista de DCB com 23 inclusões e uma alteração de nomenclatura",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "1:01:34",
+     "justificativa": "acompanha o voto da relatora",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "1:01:39",
+     "justificativa": "acompanha a relatora",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:01:46",
+     "justificativa": "cumprimenta a relatora e acompanha integralmente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "1:01:52",
+     "justificativa": "vota por último",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.6/2.4.29",
+   "ts": "1:02:22",
+   "processo": "25351.333639/2014-39 (número com ruído na legenda)",
+   "interessado": "Anvisa (GHCOS); sustentação oral da Abihpec (Ariadne Moraes)",
+   "assunto": "Abertura de processo regulatório e RDC para alterar a RDC 432/2020 (obrigatoriedade de descrever a composição em português na rotulagem de produtos de higiene pessoal, cosméticos e perfumes): prazo de adequação ampliado de 12 para 36 meses e possibilidade de uso de QR Code",
+   "tema": [
+    "cosméticos",
+    "rotulagem",
+    "regulação normativa (RDC)",
+    "decisão judicial (ação civil pública TRF)",
+    "sustentação oral",
+    "prazo de adequação"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Abihpec pediu 36 meses e QR Code, estimando impacto de quase R$ 280 milhões. A relatora propôs 36 meses para a RDC 432/2020 e uso de QR Code, com dispensa de AIR e consulta pública; origem da norma é decisão judicial e o Judiciário já aceitara ajustes.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, aprova",
+     "ts": "1:11:42",
+     "justificativa": "prazo de 36 meses é razoável diante do impacto produtivo e financeiro (64 mil novos produtos regularizados desde 2020); QR Code mitiga impacto em embalagens pequenas; decisão judicial permanece atendida",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "1:12:30",
+     "justificativa": "acompanha o voto da relatora",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "1:12:36",
+     "justificativa": "cumprimenta a relatora e acompanha",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "1:12:45",
+     "justificativa": "parabeniza a relatora; destaca a necessidade de cumprir a decisão judicial com forma factível de acesso à informação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:13:34",
+     "justificativa": "faz suas as palavras da relatora",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.7/2.3.1",
+   "ts": "1:14:08",
+   "processo": "25351.912547/2020-33 (número com ruído na legenda)",
+   "interessado": "Anvisa (GGTPS, 3ª diretoria)",
+   "assunto": "Abertura de processo regulatório e consulta pública (45 dias) de RDC sobre uso compassivo de dispositivos médicos (tema 11.1 da agenda regulatória 2021/2022), com dispensa de AIR por baixo impacto",
+   "tema": [
+    "dispositivos médicos",
+    "uso compassivo",
+    "regulação normativa (RDC)",
+    "consulta pública",
+    "dispensa de AIR por baixo impacto"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovada por unanimidade; consulta pública de 45 dias; relatoria da CP sorteada para Rômison Mota",
+   "resumo_voto": "Hoje o tema é tratado como exceção, sem critérios para concessão e acompanhamento de eventos adversos; a proposta segue a lógica do uso compassivo de medicamentos, com custo regulatório baixo e adesão voluntária.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, aprova",
+     "ts": "1:23:13",
+     "justificativa": "regulamentar processo hoje pontual, fixar critérios de concessão e acompanhamento de eventos adversos; baixo impacto; consulta pública de 45 dias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:23:40",
+     "justificativa": "parabeniza a relatora e as equipes técnicas; acompanha integralmente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "1:24:15",
+     "justificativa": "cumprimenta a relatora pela qualidade do voto e acompanha",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "1:24:30",
+     "justificativa": "regulamentação traz previsibilidade e beneficia o paciente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:25:14",
+     "justificativa": "destaca a importância do tema para pacientes em situação sensível",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.8/2.3.2",
+   "ts": "1:27:09",
+   "processo": "25351.921764/2020-33 (número com ruído na legenda)",
+   "interessado": "Anvisa (gerência de medicamentos, G6)",
+   "assunto": "Abertura de processo regulatório e consulta pública (30 dias) de RDC sobre avaliação de risco e controle de nitrosaminas potencialmente carcinogênicas em medicamentos de uso humano (todos os medicamentos, não só sartanas); dispensa de AIR",
+   "tema": [
+    "nitrosaminas",
+    "medicamentos",
+    "impurezas carcinogênicas",
+    "regulação normativa (RDC)",
+    "consulta pública",
+    "dispensa de AIR"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovada por unanimidade; consulta pública de 30 dias; relatoria da CP sorteada para Meiruze Freitas",
+   "resumo_voto": "A proposta classifica o risco do produto e escalona a adequação em 9 a 36 meses; a RDC 283/2019 será revogada pela nova norma; discussão sobre guia orientativo e unificação da regulamentação de nitrosaminas.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "1:39:36",
+     "justificativa": "urgência: contaminantes mutagênicos em medicamentos de uso contínuo; regramento escalonado harmonizado com o grupo de trabalho e o setor; AIR dispensada e CP de 30 dias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "1:40:19",
+     "justificativa": "acompanha; cogitou se o tema caberia em guia, mas na fase preparatória segue em frente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:40:52",
+     "justificativa": "destaca impacto direto na segurança e eficácia dos medicamentos e a revisão contínua da atuação regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator, com ponderação",
+     "ts": "1:41:59",
+     "justificativa": "sugere considerar a convergência regulatória com Europa e EUA e a unificação da regulamentação de nitrosaminas, evitando normas fracionadas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:45:37",
+     "justificativa": "registra as observações de Meiruze Freitas para tratar na construção da norma, evitando redundância de RDCs",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.9/2.4.30",
+   "ts": "1:47:06",
+   "processo": "25351.904013/2021-33 (número com ruído na legenda)",
+   "interessado": "Anvisa (gerência de medicamentos, G6)",
+   "assunto": "Abertura de processo regulatório e RDC para prorrogar até 31/12/2021 o prazo do art. 10 da RDC 283/2019 (alterações pós-registro, nitrosaminas em antagonistas de receptor de angiotensina 2), alinhando ao art. 9º já prorrogado",
+   "tema": [
+    "nitrosaminas",
+    "medicamentos",
+    "pós-registro",
+    "regulação normativa (RDC)",
+    "dispensa de AIR e consulta pública",
+    "prazo de adequação"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Descompasso entre o art. 9º (prorrogado pela RDC 494/2021) e o art. 10 (protocolo de pós-registro até maio de 2021); proposta alinha ambos a 31/12/2021, com dispensa de AIR e consulta pública por urgência.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "1:53:45",
+     "justificativa": "alinhar o prazo do art. 10 ao do art. 9º; baixo impacto e urgência; parecer da gerência de processos regulatórios",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "1:54:18",
+     "justificativa": "cumprimenta o relator e acompanha",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "1:54:26",
+     "justificativa": "cumprimenta o relator e acompanha",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "tirou dúvida sobre o prazo de dois anos do art. 10; sem divergência",
+     "ts": "1:54:33",
+     "justificativa": "perguntou sobre a mudança do art. 10; após a explicação, aprovação por unanimidade proclamada; voto explícito não captado",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:55:51",
+     "justificativa": "vota por último",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "1:56:25",
+   "processo": "25351.941316/2019-12 (número com ruído na legenda)",
+   "interessado": "Anvisa (gerência de tecnovigilância)",
+   "assunto": "Proposta de RDC para alterar a RDC 23/2012 (execução e notificação de ações de campo por detentores de registro de produtos para a saúde), atualizando formulário e envio ao peticionamento eletrônico (Solicita)",
+   "tema": [
+    "produtos para saúde",
+    "tecnovigilância",
+    "ações de campo",
+    "regulação normativa (RDC)",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "A Instrução Normativa 1/2012 ficou obsoleta com o peticionamento eletrônico; alteração baixo impacto, empresas cientes; Procuradoria favorável.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "1:59:41",
+     "justificativa": "atualizar a norma às práticas de peticionamento eletrônico já implementadas; baixo impacto regulatório",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:00:11",
+     "justificativa": "acompanha o voto do presidente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:00:19",
+     "justificativa": "acompanha o voto",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "2:00:24",
+     "justificativa": "acompanha o voto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:00:27",
+     "justificativa": "acompanha o voto",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.4.3/2.4.4/2.4.7 a 2.4.24/2.5.1",
+   "ts": "2:01:45",
+   "processo": "vários (25351.912979/2020-44, 25351.912819/2020-31, 25351.912821/2020-20, 25351.912935/2021-74, entre outros; números com ruído)",
+   "interessado": "Anvisa (GGREG, gerência-geral de regulamentação e boas práticas regulatórias)",
+   "assunto": "Propostas de RDC e IN da terceira etapa de revisão e consolidação de atos normativos inferiores a decreto (Decreto 10.139/2019): consolidação de 69 normas, revogação de 9, alteração pontual de 2 e manutenção de 26; postergação de tabaco (4ª etapa) e cosméticos (5ª etapa)",
+   "tema": [
+    "revisão e consolidação de atos normativos",
+    "estoque regulatório",
+    "regulação normativa (RDC/IN)",
+    "Decreto 10.139/2019",
+    "melhoria da qualidade regulatória"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovadas por unanimidade",
+   "resumo_voto": "Apresentação de Gabriele Troncoso (GGREG); 905 atos normativos ainda por avaliar nas etapas seguintes; sem alteração de mérito; Procuradoria favorável.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova (postergar tabaco para a 4ª etapa e cosméticos para a 5ª)",
+     "ts": "2:15:45",
+     "justificativa": "cumprimento do Decreto 10.139/2019; sem alteração de mérito; parecer favorável da Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:19:54",
+     "justificativa": "parabeniza a equipe da GGREG e acompanha",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:20:10",
+     "justificativa": "cumprimenta a área técnica de regulação e acompanha",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:20:27",
+     "justificativa": "destaca o esforço das unidades organizacionais e acompanha integralmente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:21:19",
+     "justificativa": "destaca a organização do processo regulatório e das instruções normativas; acompanha integralmente",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.2.1.1",
+   "ts": "2:59:11",
+   "processo": "25000.030212/2018-?? (número com ruído na legenda)",
+   "interessado": "Laboratório Químico-Farmacêutico da Aeronáutica (LAQFA)",
+   "assunto": "Recurso administrativo contra o indeferimento da renovação do registro do medicamento similar pirazinamida (tuberculose): ausência de estudos de equivalência farmacêutica/bioequivalência, perfil de dissolução comparativo e estabilidade",
+   "tema": [
+    "recurso administrativo",
+    "registro de medicamentos",
+    "renovação de registro",
+    "laboratório oficial",
+    "tuberculose",
+    "desabastecimento"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "recurso conhecido e provido; processo retorna à área técnica",
+   "resumo_voto": "Medicamento de referência saiu da lista, impedindo a empresa de fazer os estudos; a relatora vota por devolver à gerência de medicamentos biológicos/similares para eleger novo referência (nacional ou internacional) e dar novo prazo ao cronograma da empresa, considerando o desabastecimento de pirazinamida no SUS.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, conhece e dá provimento ao recurso",
+     "ts": "3:20:18",
+     "justificativa": "inviabilidade regulamentar de fazer os estudos sem medicamento de referência; risco de desabastecimento de medicamento essencial para tuberculose no SUS; empresa regularizando boas práticas de fabricação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "3:21:40",
+     "justificativa": "acompanha a relatora",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "3:21:48",
+     "justificativa": "acompanha",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "3:21:56",
+     "justificativa": "cumprimenta a relatora e acompanha integralmente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "3:22:04",
+     "justificativa": "vota por último",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.4.1 a 3.2.4.3",
+   "ts": "3:22:46",
+   "processo": "25351.415728/2016-?? e outros (números com ruído)",
+   "interessado": "Biomátika Indústria e Comércio de Produtos Naturais S.A.",
+   "assunto": "Recursos administrativos contra o cancelamento da regularização (notificação de cosméticos) dos produtos Rubdown, Pneumático e Vaporex, por atribuição de propriedades terapêuticas (gripe, resfriado, tosse), caracterizando medicamento e não cosmético",
+   "tema": [
+    "recurso administrativo",
+    "cosméticos",
+    "enquadramento regulatório",
+    "publicidade e indicações terapêuticas",
+    "cancelamento de regularização"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "recursos conhecidos e improvidos (mantido o cancelamento), por unanimidade",
+   "resumo_voto": "A empresa alegou cerceamento de defesa e ausência de auto de infração; a relatora entendeu que o cancelamento não é sanção, mas supressão da regularização quando os requisitos técnicos não são atendidos, sendo a finalidade terapêutica extraída do site e da rotulagem.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "3:36:26",
+     "justificativa": "indicações terapêuticas (gripe, resfriado, tosse) descaracterizam o cosmético; cancelamento não exige auto de infração prévio; devido processo e contraditório observados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "3:36:57",
+     "justificativa": "acompanha o voto da relatora",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "3:37:04",
+     "justificativa": "acompanha",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha a relatora",
+     "ts": "3:37:13",
+     "justificativa": "acompanha a relatora",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "3:37:19",
+     "justificativa": "vota por último",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.5.3.1",
+   "ts": "3:38:08",
+   "processo": "25760.043159/2007-22 (número com ruído na legenda)",
+   "interessado": "Café Vip Ltda",
+   "assunto": "Recurso administrativo contra multa de R$ 3.000 por expor à venda produtos alimentícios impróprios (laudos com salmonela e coliformes fecais; Laboratório Central do Estado do Pará); recurso intempestivo",
+   "tema": [
+    "recurso administrativo",
+    "fiscalização e sanções (multa)",
+    "alimentos",
+    "intempestividade",
+    "vigilância sanitária"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "recurso não conhecido (intempestivo); mantida a multa, por unanimidade",
+   "resumo_voto": "Recurso de 2ª instância protocolado após o prazo de 30 dias; empresa de pequeno porte, mas risco sanitário alto afasta a dupla visita.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, não conhece do recurso",
+     "ts": "3:41:40",
+     "justificativa": "intempestividade; risco sanitário alto afasta o critério da dupla visita",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "3:41:50",
+     "justificativa": "acompanha o relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "3:41:54",
+     "justificativa": "parabeniza o relator e acompanha",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "3:41:59",
+     "justificativa": "acompanha",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "3:42:06",
+     "justificativa": "vota por último",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.5.3",
+   "motivo": "retirado de pauta pela diretora Meiruze Freitas",
+   "ts": "0:08:51"
+  },
+  {
+   "id": "2.4.5 e 2.4.6",
+   "motivo": "retirados de pauta pelo Diretor-Presidente Antonio Barra Torres",
+   "ts": "2:00:43"
+  },
+  {
+   "id": "2.1.2, 2.1.3, 2.4.25 e 2.4.26",
+   "motivo": "mantidos em pauta (sem deliberação nesta sessão) pela diretora Meiruze Freitas",
+   "ts": "0:47:48"
+  },
+  {
+   "id": "2.1.10 e 2.4.31",
+   "motivo": "mantidos em pauta pela diretora Meiruze Freitas",
+   "ts": "1:56:09"
+  },
+  {
+   "id": "3.2.5.1",
+   "motivo": "mantido em pauta pela diretora Meiruze Freitas",
+   "ts": "3:37:21"
+  },
+  {
+   "id": "3.4.4.x, 3.4.5.x e 3.4.5.2 (numeração incerta)",
+   "motivo": "mantidos em pauta pelo diretor Alex Campos",
+   "ts": "3:37:34"
+  },
+  {
+   "id": "3.5.1.1 a 3.5.1.6",
+   "motivo": "mantidos em pauta pela diretora Meiruze Freitas",
+   "ts": "3:37:57"
+  },
+  {
+   "id": "4.4.2.x e 4.9.1 (numeração incerta)",
+   "motivo": "mantidos em pauta pelo diretor Alex Campos",
+   "ts": "3:42:19"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muito ruído: nomes, números de processo e valores podem estar errados; números de processo marcados como incertos foram transcritos como ouvidos.",
+  "A diretora Cristiane Gomes é chamada na legenda de «Cristiane Jordão» e Meiruze Freitas de «Meiruze de Souza Freitas»; Rômison Mota aparece como «Robson/Ronson/Romison» e foi mapeado pelo contexto de nomes e ordem de votação.",
+  "O presidente da sessão (Antonio Barra Torres) não é nomeado na maior parte da legenda; foi inferido por mandatos.json e pelas falas de relator diretor-presidente; votos dele quando não relator têm confiança média.",
+  "Ordem de votação: Rômison Mota, Alex Campos, Cristiane Gomes, Meiruze Freitas e Torres por último; os votos de 'acompanha o relator' têm minuto aproximado.",
+  "Itens sigilosos da Vitamedic (cinco itens de retirada de efeito suspensivo) foram julgados em sessão reservada, sem conteúdo na transmissão; item registrado só pelo requerimento de sigilo.",
+  "No item 2.1.9/2.4.30 o voto explícito de Meiruze Freitas não foi captado na legenda (apenas pergunta ao relator); aprovação por unanimidade proclamada.",
+  "Itens mantidos em pauta no início e no fim da sessão têm numeração incerta na legenda e não foram deliberados nesta reunião.",
+  "A fala final cita 10ª reunião ordinária de 2020 (lapso do apresentador); a data do título é 26/05/2021."
+ ]
+}

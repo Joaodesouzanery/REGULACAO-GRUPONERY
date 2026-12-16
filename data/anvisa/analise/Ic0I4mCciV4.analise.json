@@ -1,0 +1,692 @@
+{
+ "meta": {
+  "video_id": "Ic0I4mCciV4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3",
+  "data": "2019-03-07",
+  "formato": "presencial",
+  "presidente_da_sessao": "William Dib (Diretor-Presidente; inferido)",
+  "diretores_presentes": [
+   "William Dib",
+   "Fernando Garcia",
+   "Alessandra Soares",
+   "Renato Porto"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "3ª Reunião Ordinária Pública 2019; encerrada às 12:19 após cerca de 2 horas; seguiu parte sigilosa.",
+   "Renato Porto chegou após os sigilos iniciais.",
+   "Fernando Garcia aparece na legenda como «Fernando Mendes»."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.3.6.1/3.3.6.2 (sigilo)",
+   "ts": "0:03:26",
+   "processo": "",
+   "interessado": "Requerimentos de sigilo dos itens 3361 e 3362",
+   "assunto": "Requerimentos de sigilo (itens 3361 e 3362, recursos)",
+   "tema": [
+    "sigilo",
+    "recursos administrativos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (sigilo concedido)",
+   "resumo_voto": "Relator Fernando propôs acatar o sigilo; Alessandra acompanhou.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova sigilo",
+     "ts": "0:03:26",
+     "justificativa": "Propôs acatar os requerimentos de sigilo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:03:29",
+     "justificativa": "Acompanhou o voto do diretor Fernando.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "não participou (chegou depois)",
+     "ts": "0:03:29",
+     "justificativa": "Renato Porto chegou à sessão após esta deliberação.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (presidente da sessão; voto não nomeado na legenda, inferido do «por unanimidade»)",
+     "ts": "0:03:40",
+     "justificativa": "Presidente da sessão; consta aprovação por unanimidade, voto não nomeado na legenda.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.6.4 (sigilo)",
+   "ts": "0:03:47",
+   "processo": "",
+   "interessado": "Recorrente do item 3464",
+   "assunto": "Requerimento de sigilo do item 3464 (recurso, insumo farmacêutico ativo)",
+   "tema": [
+    "sigilo",
+    "recursos administrativos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "sigilo indeferido",
+   "resumo_voto": "Relatora Alessandra não acolheu o sigilo; Fernando acompanhou.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, não acolhe sigilo",
+     "ts": "0:03:47",
+     "justificativa": "Não acatou o sigilo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "0:03:55",
+     "justificativa": "Acompanhou a relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (presidente da sessão; voto não nomeado na legenda, inferido do «por unanimidade»)",
+     "ts": "0:04:05",
+     "justificativa": "Presidente da sessão; consta aprovação por unanimidade, voto não nomeado na legenda.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.2.6.2 (sigilo)",
+   "ts": "0:05:21",
+   "processo": "",
+   "interessado": "Requerimento de sigilo do item 3262",
+   "assunto": "Requerimento de sigilo do item 3262 (estudo clínico)",
+   "tema": [
+    "sigilo",
+    "pesquisa clínica"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade (sigilo concedido)",
+   "resumo_voto": "Renato acatou o sigilo; Alessandra e Fernando acompanharam.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova sigilo",
+     "ts": "0:05:21",
+     "justificativa": "Acatou o sigilo, já presente na sessão.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:05:35",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:05:37",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (presidente da sessão; voto não nomeado na legenda, inferido do «por unanimidade»)",
+     "ts": "0:05:39",
+     "justificativa": "Presidente da sessão; consta aprovação por unanimidade, voto não nomeado na legenda.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1",
+   "ts": "0:05:54",
+   "processo": "",
+   "interessado": "Anvisa",
+   "assunto": "Propostas de consulta pública para inclusão e autorização de uso de monografias de ingredientes ativos de agrotóxicos, domissanitários e preservantes de madeira (resultado de avaliação e reavaliação toxicológica)",
+   "tema": [
+    "consulta pública",
+    "agrotóxicos / domissanitários",
+    "regulação normativa"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Submissão a consulta pública por 30 dias.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "0:05:54",
+     "justificativa": "Submeteu as monografias à consulta pública pelo prazo de trinta dias.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:07:55",
+     "justificativa": "Acompanhou o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:08:00",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (presidente da sessão; voto não nomeado na legenda, inferido do «por unanimidade»)",
+     "ts": "0:08:05",
+     "justificativa": "Presidente da sessão; consta aprovação por unanimidade, voto não nomeado na legenda.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:08:13",
+   "processo": "",
+   "interessado": "Gerência-Geral de Recursos (GGREC)",
+   "assunto": "Proposta de RDC que altera a RDC 25/2008 sobre procedimento de recurso administrativo na Anvisa (nova segunda instância recursal, regime de tramitação especial)",
+   "tema": [
+    "recursos administrativos",
+    "regulação normativa",
+    "regimento interno"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovação em tramitação especial; compromisso de trazer portaria sobre o funcionamento da área na reunião 5/2019.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "0:13:00",
+     "justificativa": "Defendeu a segunda instância recursal técnica para tirar rotina de recursos da Dicol, com urgência por causa do novo regimento (RDC 255/2018).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:15:55",
+     "justificativa": "Acompanhou o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:15:58",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (presidente da sessão; voto não nomeado na legenda, inferido do «por unanimidade»)",
+     "ts": "0:16:05",
+     "justificativa": "Presidente da sessão; consta aprovação por unanimidade, voto não nomeado na legenda.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2",
+   "ts": "0:16:25",
+   "processo": "",
+   "interessado": "GGMON/GPCON",
+   "assunto": "Proposta de RDC de atualização periódica da RDC 19/2017: indicações terapêuticas autorizadas de medicamentos à base de lenalidomida (mieloma múltiplo)",
+   "tema": [
+    "medicamentos controlados",
+    "atualização de norma",
+    "oncologia"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovada atualização das indicações (manutenção pós-transplante e terapia combinada).",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "0:16:25",
+     "justificativa": "Proposta fundamentada quanto a necessidade, conveniência e oportunidade.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:18:50",
+     "justificativa": "Acompanhou o diretor Fernando.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (presidente da sessão; voto não nomeado na legenda, inferido do «por unanimidade»)",
+     "ts": "0:19:00",
+     "justificativa": "Presidente da sessão; consta aprovação por unanimidade, voto não nomeado na legenda.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.3",
+   "ts": "0:19:05",
+   "processo": "",
+   "interessado": "GGMON",
+   "assunto": "Proposta de RDC para inclusão da substância RH-34 (nova substância psicoativa) na lista F2 do anexo I da Portaria SVS/MS 344/1998",
+   "tema": [
+    "substâncias controladas",
+    "portaria 344/98",
+    "regulação normativa"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclusão do RH-34 na lista F2: proibidos produção, comércio e uso, salvo pesquisa autorizada.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "0:19:05",
+     "justificativa": "Substância agonista 5-HT2A, alto potencial de abuso, sem uso medicinal reconhecido, apreendida no Brasil.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:24:00",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:24:05",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (presidente da sessão; voto não nomeado na legenda, inferido do «por unanimidade»)",
+     "ts": "0:24:10",
+     "justificativa": "Presidente da sessão; consta aprovação por unanimidade, voto não nomeado na legenda.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "0:24:14",
+   "processo": "",
+   "interessado": "GGREG / Anvisa",
+   "assunto": "Guia de Análise de Impacto Regulatório (AIR) da Anvisa, com consulta de 180 dias e vigência imediata; apresentação da equipe técnica (Gabi) e do cardápio de participação social",
+   "tema": [
+    "análise de impacto regulatório",
+    "regulação normativa",
+    "consulta pública",
+    "participação social"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado (guia entra em vigor com consulta de 180 dias)",
+   "resumo_voto": "Guia recomendatório alinhado ao guia da Casa Civil; publicado já com 180 dias para contribuições.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "0:55:00",
+     "justificativa": "Destacou definição do problema e comparação de opções regulatórias como pontos críticos; piloto: revisão da RDC 185/2006 (rotulagem).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "aprova (elogia o guia)",
+     "ts": "0:59:00",
+     "justificativa": "Parabenizou a equipe e defendeu ampla divulgação ao setor produtivo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "aprova (elogia o guia)",
+     "ts": "1:03:00",
+     "justificativa": "Parabenizou a equipe técnica; destacou a busca por regulação de qualidade.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (presidente da sessão; voto não nomeado na legenda, inferido do «por unanimidade»)",
+     "ts": "1:06:00",
+     "justificativa": "Presidente da sessão; resultado dado como aprovado, voto não nomeado.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.3.4.1 e 3.3.7.1 (bloco)",
+   "ts": "0:56:35",
+   "processo": "",
+   "interessado": "Recorrentes (pareceres CRPS 382/2018 e 471/2018)",
+   "assunto": "Recursos administrativos em bloco relatados por Fernando Garcia: conhecer e negar provimento",
+   "tema": [
+    "recursos administrativos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dois recursos: conhecer e negar provimento.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:56:35",
+     "justificativa": "Votos em bloco, conforme pareceres técnicos.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:57:20",
+     "justificativa": "Acompanhou os votos do diretor Fernando.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (presidente da sessão; voto não nomeado na legenda, inferido do «por unanimidade»)",
+     "ts": "0:57:30",
+     "justificativa": "Presidente da sessão; consta aprovação por unanimidade, voto não nomeado na legenda.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.2.1 a 3.4.8.3 (bloco)",
+   "ts": "0:57:41",
+   "processo": "",
+   "interessado": "Recorrentes diversos",
+   "assunto": "Bloco de recursos administrativos relatados por Alessandra Soares (itens 3421, 3422, 3441 a 3443, 3462, 3463, 3473, 3481 a 3483): maioria conhecer e negar provimento; 3462 e 3463 conhecer e dar provimento; 3473 mantém multa de R$ 8 mil dobrada para R$ 16 mil por reincidência",
+   "tema": [
+    "recursos administrativos",
+    "multa / sanção sanitária",
+    "reincidência"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora leu o bloco; negou provimento à maior parte e proveu 3462 e 3463.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece (nega ou dá provimento conforme item)",
+     "ts": "0:57:41",
+     "justificativa": "Leu os pareceres item a item; 3462 e 3463 providos, demais com provimento negado.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "0:59:15",
+     "justificativa": "Acompanhou o voto da relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "0:59:25",
+     "justificativa": "Acompanhou o voto da relatora.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (presidente da sessão; voto não nomeado na legenda, inferido do «por unanimidade»)",
+     "ts": "0:59:30",
+     "justificativa": "Presidente da sessão; consta aprovação por unanimidade, voto não nomeado na legenda.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.2.7.2 (retificação)",
+   "ts": "0:59:50",
+   "processo": "Parecer 403/2018",
+   "interessado": "Recorrente do bloco 3272",
+   "assunto": "Retificação de voto do bloco 3272, reunião 2/2019: de não conhecer e negar provimento para conhecer e negar provimento",
+   "tema": [
+    "recursos administrativos",
+    "retificação de voto"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "retificação aprovada",
+   "resumo_voto": "Renato retificou voto lido na semana anterior por equívoco.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, retifica voto",
+     "ts": "0:59:50",
+     "justificativa": "Passou de não conhecer para conhecer e negar provimento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:00:28",
+     "justificativa": "Acompanhou a retificação.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:00:34",
+     "justificativa": "Acompanhou a retificação.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (presidente da sessão; voto não nomeado na legenda, inferido do «por unanimidade»)",
+     "ts": "1:00:38",
+     "justificativa": "Presidente da sessão; consta aprovação por unanimidade, voto não nomeado na legenda.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.6.4",
+   "ts": "1:00:56",
+   "processo": "25351.016.../2015-12 (legenda ilegível)",
+   "interessado": "Recorrente (insumo farmacêutico ativo azitromicina di-hidratada); sustentação oral de Ubirajara Marques e outros",
+   "assunto": "Recurso contra indeferimento de petição de registro de IFA azitromicina di-hidratada por ausência de documentação obrigatória (RDC 57/2009); recorrente alegou demora de três anos sem exigência",
+   "tema": [
+    "recursos administrativos",
+    "registro de insumo farmacêutico ativo",
+    "sustentação oral",
+    "prazo de análise"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade: conhecer e negar provimento",
+   "resumo_voto": "Relatora viu documentos obrigatórios ausentes na petição; RDC 204/2005 veda exigência técnica nesse caso (parecer 367/2018 COIFA).",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "1:11:00",
+     "justificativa": "Reconheceu que licença e certificado estavam válidos no protocolo, mas faltavam documentos obrigatórios da RDC 57/2009 e não cabe exigência.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "1:12:40",
+     "justificativa": "Acompanhou, lembrando que a fila acabou.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "1:13:24",
+     "justificativa": "Defendeu pós-mercado e que dossiês pertencem às partes; acompanhou com ressalvas de registro.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (presidente da sessão; voto não nomeado na legenda, inferido do «por unanimidade»)",
+     "ts": "1:17:24",
+     "justificativa": "Presidente da sessão; consta aprovação por unanimidade, voto não nomeado na legenda.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.3.6.3 (retorno de vista)",
+   "ts": "1:17:39",
+   "processo": "25351.5354.../2016-09",
+   "interessado": "Cristália Produtos Químicos Farmacêuticos",
+   "assunto": "Recurso contra indeferimento de registro de colagenase + cloranfenicol pomada (nova cepa T248 de origem não animal); voto-vista de Alessandra Soares após voto de Fernando Garcia (parcial provimento, evento técnico-científico)",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamento biológico/novo",
+    "cloranfenicol",
+    "acesso a medicamentos",
+    "livre concorrência"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por maioria o voto-vista de Alessandra (dar provimento)",
+   "resumo_voto": "Alessandra deu provimento ao recurso, mantendo evento técnico sobre a classe; Fernando manteve voto de sobrestar.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "voto-vista: conhece e dá provimento",
+     "ts": "1:17:39",
+     "justificativa": "Produto no mercado desde 1981, menor risco sem insumo animal, farmacovigilância sem eventos graves, isonomia e livre concorrência.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator original, mantém voto: parcial provimento com sobrestamento (vencido)",
+     "ts": "1:43:41",
+     "justificativa": "Defendeu avaliar a associação com cloranfenicol antes do registro.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a diretora Alessandra (voto-vista)",
+     "ts": "1:45:00",
+     "justificativa": "Área técnica deve trazer debate completo; evitar desequilíbrio de mercado.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o voto-vista (inferido)",
+     "ts": "1:51:00",
+     "justificativa": "Falou ficar com o voto; legenda ambígua, resultado por maioria.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.6.5 (retorno de vista)",
+   "ts": "1:52:06",
+   "processo": "",
+   "interessado": "Ranbaxy Farmacêutica Ltda",
+   "assunto": "Recurso contra indeferimento de registro de memantina 10 mg genérico (comprimido sem sulco, sem fracionamento, incompatível com posologia do medicamento de referência)",
+   "tema": [
+    "recursos administrativos",
+    "medicamento genérico",
+    "intercambialidade"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade: conhecer e negar provimento",
+   "resumo_voto": "Fernando, em retorno de vista, acompanhou a relatora.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "1:52:06",
+     "justificativa": "Voto proferido na reunião 28/2018.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "voto-vista: acompanha a relatora",
+     "ts": "1:52:06",
+     "justificativa": "Sem sulco, não se assegura a titulação; não seria intercambiável.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "1:55:42",
+     "justificativa": "Manteve posicionamento de outro processo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (presidente da sessão; voto não nomeado na legenda, inferido do «por unanimidade»)",
+     "ts": "1:55:50",
+     "justificativa": "Presidente da sessão; consta aprovação por unanimidade, voto não nomeado na legenda.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4.1",
+   "ts": "1:55:58",
+   "processo": "25351.9318../2018-68",
+   "interessado": "Associação Brasileira da Indústria de Medicamentos Isentos de Prescrição (ABIMIP)",
+   "assunto": "Acordo de cooperação técnica entre Anvisa e ABIMIP em farmacovigilância e enquadramento de medicamentos isentos de prescrição; manifestação oral de Geraldo Franco de Araújo",
+   "tema": [
+    "acordo de cooperação técnica",
+    "medicamentos isentos de prescrição (MIP)",
+    "farmacovigilância",
+    "manifestação oral"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Formalização do acordo para otimizar análises de enquadramento de MIPs (RDC 98/2016).",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "1:57:00",
+     "justificativa": "Parceria dá transparência e intercâmbio de conhecimento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:01:50",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:01:52",
+     "justificativa": "Acompanhou.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (presidente da sessão; voto não nomeado na legenda, inferido do «por unanimidade»)",
+     "ts": "2:01:55",
+     "justificativa": "Presidente da sessão; consta aprovação por unanimidade, voto não nomeado na legenda.",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "3471 e 3472 (retirados de pauta, relator não identificado na legenda)",
+  "3261 (retirado de pauta por Renato Porto)"
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processo e valores podem estar errados.",
+  "Rótulos de falantes iniciais (Marcus Aurelio, Alex Campos, Thiago Campos) são erros; presentes pela fala: William Dib, Fernando Garcia (dito Fernando Mendes), Alessandra Soares, Renato Porto.",
+  "William Dib presidiu e não é nomeado ao votar; seu voto é inferido do resultado (confiança baixa), conforme mandatos.json (Diretor-Presidente desde out/2018).",
+  "Numeração de itens (ex.: 3464 = 3.4.6.4) inferida da fala; números de processo ilegíveis omitidos ou parciais.",
+  "Item 3363: votação de Dib ambígua na legenda; resultado «por maioria» dado pelo presidente.",
+  "Timestamps de seguidores aproximados."
+ ]
+}

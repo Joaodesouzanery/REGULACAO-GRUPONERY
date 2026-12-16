@@ -1,0 +1,381 @@
+{
+ "meta": {
+  "video_id": "icH1BqS03_Y",
+  "fonte": "legenda automática do YouTube, muito ruidosa no início; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "17 (parte 2)",
+  "data": "2018-09-12",
+  "formato": "presencial",
+  "presidente_da_sessao": "Fernando Garcia (Diretor-Presidente Substituto, inferido por mandatos.json)",
+  "diretores_presentes": [
+   "Renato Porto",
+   "Alessandra Soares",
+   "William Dib",
+   "Fernando Garcia"
+  ],
+  "ausentes": [
+   "Jarbas Barbosa"
+  ],
+  "observacoes": [
+   "Parte 2 (tarde) da 17ª Reunião Ordinária Pública da Dicol de 2018, reiniciada às 14:15 e encerrada às 15:20 (sessão pública); segue sessão reservada para itens sigilosos.",
+   "Jarbas Barbosa, segundo a abertura, precisou se ausentar nesta parte (aparece nos falantes inferidos, mas não vota).",
+   "Presentes ainda o procurador-chefe Volnei da Cunha Soares Júnior e representante da ouvidoria.",
+   "Julgamento de recursos com destaque, sem sigilo; três com sustentação oral (3.3.7.3, 3.3.7.4, 3.3.5.3 e 3.5.1.5.2, quatro no total).",
+   "Diretor presente não nomeado como votante final: Fernando Garcia presidiu e votou por último."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.2.3",
+   "ts": "0:33:36",
+   "processo": "não informado na legenda",
+   "interessado": "Isnar Coutinho e Filhos (nome incerto na legenda)",
+   "assunto": "Recurso administrativo contra indeferimento de petição de registro de produto saneante de risco 2 (água sanitária Princesa); recurso protocolado fora do prazo",
+   "tema": [
+    "recursos administrativos",
+    "saneantes",
+    "registro de produto",
+    "intempestividade"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator discorda da área técnica: não conhece do recurso por intempestividade (protocolado 32 dias após a publicação, prazo de 10 dias, depois 30 pela nova redação), sem revisão de ofício; aponta contradição do parecer, que não conhece do recurso mas sugere dar provimento, e diz que documentos obrigatórios deveriam ter sido exigidos na primeira fase.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, não conhece do recurso (intempestivo), sem revisão de ofício",
+     "ts": "0:33:36",
+     "justificativa": "Destaque feito por discordar da área técnica: contradição em não conhecer e sugerir provimento; razoabilidade não serve para suprir documentos obrigatórios só no recurso.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:36:00",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:36:03",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:36:05",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.7.5",
+   "ts": "0:36:18",
+   "processo": "não informado na legenda",
+   "interessado": "Biomanguinhos / Fiocruz (inferido: vacina meningocócica C conjugada; insumo toxoide tetânico do Tecpar)",
+   "assunto": "Recurso contra indeferimento de anuência em ensaio clínico (dossiê de desenvolvimento clínico de medicamento) de vacina meningocócica C conjugada, população pediátrica; item sigiloso destacado, tratado em sessão pública",
+   "tema": [
+    "recursos administrativos",
+    "pesquisa clínica",
+    "vacinas",
+    "boas práticas de fabricação",
+    "certificado de BPF",
+    "estabilidade",
+    "Tecpar",
+    "Biomanguinhos",
+    "Butantan"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator dá provimento: a RDC 9/2015 exige fabricação conforme BPF mas não o certificado de BPF para medicamento experimental; a Anvisa não exige CPF de insumos de pesquisa clínica; a área técnica não demonstrou prejuízo de qualidade no toxoide produzido pelo Tecpar com diálise em dez/2012, um mês após o vencimento do CBPF; reclama isonomia na análise de BPF e estudo de estabilidade em andamento. Anuência ao ensaio.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, dá provimento ao recurso (anuência ao ensaio clínico)",
+     "ts": "0:36:18",
+     "justificativa": "Legislação (RDC 9/2015) não exige certificado de BPF para medicamento experimental; todas as demais partes do dossiê foram consideradas conformes; falta de padronização e isonomia na análise de BPF.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:52:50",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:53:20",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:53:25",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.1",
+   "ts": "0:53:43",
+   "processo": "petição de registro de medicamento similar de 24/10/2012 (número não informado)",
+   "interessado": "Helio/Zenitec (nome incerto na legenda); medicamento cloridrato de gencitabina pó liofilizado injetável",
+   "assunto": "Recurso contra indeferimento de petição de registro de medicamento similar, protocolada em 2012 e indeferida em 2017 sem exigência, com aditamentos não analisados",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamento similar",
+    "aditamento",
+    "mudança de legislação (RDC 17/2007 para RDC 60/2014)",
+    "prazo de análise"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator dá provimento e devolve à área técnica: processo parado cinco anos sem exigência, legislação mudou (RDC 17/2007 revogada pela RDC 60/2014), quatro aditamentos protocolados antes da publicação do indeferimento não foram analisados, e não se pode imputar à empresa a demora interna; reanálise com a legislação vigente e oportunidade de atualizar a documentação.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e dá provimento, com retorno à área técnica",
+     "ts": "0:53:43",
+     "justificativa": "Demora de cinco anos, mudança do marco regulatório e aditamentos não analisados; caminho mais razoável é permitir atualização do processo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:03:38",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:03:35",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:03:42",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.3",
+   "ts": "1:04:16",
+   "processo": "não informado na legenda",
+   "interessado": "Laboratório Teuto Brasileiro S.A.; medicamento similar Colpatrin (metronidazol + nistatina creme vaginal); sustentação oral de representante da empresa",
+   "assunto": "Recurso contra indeferimento sumário de petição de alteração de rota de síntese do insumo farmacêutico ativo (metronidazol), sem exigência técnica, por falta de produtos de degradação no estudo de estabilidade",
+   "tema": [
+    "recursos administrativos",
+    "alteração pós-registro",
+    "rota de síntese",
+    "estabilidade",
+    "produtos de degradação",
+    "desabastecimento",
+    "sustentação oral"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator dá provimento e devolve à área técnica para emitir exigência: indeferimento sumário, com risco de desabastecimento (participação de mercado de 41 por cento no produto) e impacto moderado para a saúde pública. Em sustentação, a empresa invocou o prazo de adequação da norma de produtos de degradação (RDC 53/2015, número conforme a legenda).",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e dá provimento, com retorno à área técnica",
+     "ts": "1:04:16",
+     "justificativa": "Razoabilidade e risco de desabastecimento; possibilidade de sanear a inconformidade por exigência.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:10:20",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:09:30",
+     "justificativa": "Acompanha o relator e pede que processos indeferidos por causa do ajuste de prazo da nova norma sejam revistos antes do indeferimento.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:10:25",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.4",
+   "ts": "1:10:37",
+   "processo": "petição de registro de 11/2/2016 (número parcial na legenda)",
+   "interessado": "Brasterápica Indústria Farmacêutica Ltda; medicamento fitoterápico Ginkgo biloba comprimido revestido; sustentação oral de representante",
+   "assunto": "Recurso contra indeferimento de registro de fitoterápico por terceirização do controle de qualidade em laboratório não habilitado (RDC 25/2007), com decisão sobrestada até a nova RDC 234/2018",
+   "tema": [
+    "recursos administrativos",
+    "registro de fitoterápico",
+    "terceirização de controle de qualidade",
+    "RDC 234/2018",
+    "sustentação oral"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator dá provimento e devolve à área competente para avaliar o caso à luz da nova RDC 234 de 20/6/2018 sobre terceirização, podendo exigir adequação da documentação. A empresa elogiou a RDC 234 e disse que a terceirização se justifica por falta de tecnologia para análise do extrato de ginkgo.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e dá provimento, com retorno à área técnica",
+     "ts": "1:10:37",
+     "justificativa": "A norma de terceirização foi substituída pela RDC 234/2018; o caso deve seguir o novo entendimento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:18:10",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:18:00",
+     "justificativa": "Acompanha o relator e celebra a nova saída regulatória para a empresa.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:18:15",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.5.3",
+   "ts": "1:18:25",
+   "processo": "auto de infração de 20/10/2009 (número não informado)",
+   "interessado": "Empresa não identificada na legenda (produto Inflalid, nimesulida 100 mg); sustentação oral de Júlia Coelho",
+   "assunto": "Recurso administrativo sanitário contra multa de R$ 20 mil, dobrada para R$ 40 mil por reincidência, por rotulagem em desacordo com a RDC 333/2003 (denominação genérica, 13 dígitos do registro, via de administração, restrição por faixa etária, temperatura de conservação); alegação de prescrição intercorrente",
+   "tema": [
+    "fiscalização e sanções",
+    "multa",
+    "rotulagem de medicamentos",
+    "prescrição intercorrente",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator conhece e nega provimento, mantendo a multa: rejeita a prescrição intercorrente (há atos que interromperam o prazo) e afirma que as informações exigidas na embalagem têm função própria para consumidor e cadeia de distribuição, mesmo constando da bula; sanção proporcional (porte econômico, reincidência, risco sanitário).",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:18:25",
+     "justificativa": "Atos interruptivos da prescrição; infrações de rotulagem à RDC 333/2003 com risco sanitário (contraindicação em menores de 12 anos); multa proporcional.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:28:50",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:28:40",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:29:00",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.5.1.5.2",
+   "ts": "1:29:23",
+   "processo": "resolução RE 757 de 26/3/2018 (processo não informado)",
+   "interessado": "Ewel Indústria de Perfumes e Cosméticos (nome conforme legenda); produto BTX botox (progressiva); sustentação oral de Ubirajara Marx",
+   "assunto": "Recurso administrativo sanitário contra resolução que determinou recolhimento do produto por ausência de notificação/registro e resultado insatisfatório para formaldeído em análise fiscal de contraprova (Lacen-PE)",
+   "tema": [
+    "fiscalização e sanções",
+    "cosméticos",
+    "recolhimento de produto",
+    "formaldeído",
+    "análise fiscal",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora conhece e nega provimento, mantendo a decisão: o processo de notificação citado pela empresa se refere a outro produto (Botox Natu Hair); a perita da empresa acompanhou a contraprova e registrou o resultado; materialidade e autoria incontroversas. A empresa alegava metodologia inadequada do Lacen e laudo satisfatório de laboratório habilitado.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "1:29:23",
+     "justificativa": "Materialidade e autoria incontroversas; nenhum fato novo capaz de reformar a decisão (parecer da Coar).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:38:20",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:38:25",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:38:30",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3.4.1.7.4/3.4.7.3/3.4.7.5/3.4.7.8 (numeração incerta)",
+   "motivo": "Diretor (provavelmente Dib, inferência) mantém recursos em pauta para fazer diligências; numeração ilegível na legenda."
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda muito ruidosa no início (repetição de «E aí» e «G1»); números de processos, nomes de empresas e de itens muito incertos.",
+  "Presidente da sessão não nomeado na legenda: inferido Fernando Garcia como Diretor-Presidente Substituto (mandatos.json: presidiu jul a out/2018); confiança media.",
+  "Item 3.3.5.3: a legenda cita «relatoria do Dr Land...» na abertura, «diretor William Dib» no encerramento e «relator Doutor Renato Porto» na votação de Alessandra; relator atribuído a William Dib com confiança media.",
+  "Votos de quem apenas acompanha o relator têm minuto aproximado.",
+  "Item 3.2.7.5 trata de ensaio clínico de vacina marcado como sigiloso, mas debatido em sessão pública pelo destaque do relator."
+ ]
+}

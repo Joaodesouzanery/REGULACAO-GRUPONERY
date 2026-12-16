@@ -1,0 +1,789 @@
+{
+ "meta": {
+  "video_id": "chQ794wIoWY",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "8",
+  "data": "2018-04-04",
+  "formato": "presencial, Brasília",
+  "presidente_da_sessao": "Jarbas Barbosa (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Jarbas Barbosa",
+   "Fernando Garcia",
+   "William Dib",
+   "Renato Porto",
+   "Alessandra Soares"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "8ª Reunião Ordinária Pública de 2018; a data 2018-04-04 é ESTIMADA (a base traz só a data de upload, 2019-03-01): a fala cita a ROP 6/2018 de 13/03/2018 e vigência proposta para junho/2018.",
+   "Sessão pública começa às 10h21 e é suspensa às 12h40 para parte em sigilo à tarde.",
+   "Novas regras de metodologia: requerimentos intempestivos de sigilo ou sustentação oral não são apreciados."
+  ]
+ },
+ "itens": [
+  {
+   "id": "proc",
+   "ts": "0:03:55",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Requerimentos de tratamento em sigilo e de sustentação oral (nova metodologia): apreciação dos pedidos tempestivos e intempestivos",
+   "tema": [
+    "institucional",
+    "sigilo",
+    "sustentação oral",
+    "recursos administrativos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "pedidos tempestivos deferidos; intempestivos (Butantan 3.5.1.8.1 e Libbs 3.2.7.5) não apreciados em sigilo",
+   "resumo_voto": "Pela nova regra, requerimento de sigilo ou sustentação oral intempestivo não é apreciado e o item vai à parte pública. Mantido sigilo para os itens das empresas Nestlé Brasil e Allergan por conter marcas pendentes de registro e informação concorrencial; Blau Farmacêutica tratada em sigilo por segredo industrial.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, defere sigilo (Nestlé) e comunica intempestividade",
+     "ts": "0:08:00",
+     "confianca": "media",
+     "justificativa": "marcas pendentes de registro: sigilo é fundamental para a concorrência"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "0:08:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha",
+     "ts": "0:08:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "preside e decide conforme a nova metodologia",
+     "ts": "0:05:07",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1 a 2.2.3",
+   "ts": "0:11:09",
+   "processo": "36/2018 (processo de regulamentação, numeração conforme a legenda)",
+   "interessado": "Gerência de Toxicologia",
+   "assunto": "Propostas de consulta pública para alterar e incluir monografias de ingredientes ativos de agrotóxicos, domissanitários e preservantes de madeira (RE 165/2003, lista de monografias), incluindo a piraclostrobina; 30 dias de consulta",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "agrotóxicos",
+    "toxicologia"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator vota pela aprovação das propostas de consulta pública, com prazo de 30 dias para manifestações da sociedade.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "0:11:09",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:12:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:12:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:12:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "0:12:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:13:38",
+   "processo": "",
+   "interessado": "ANAC (Associação dos laboratórios farmacêuticos nacionais) em manifestação oral",
+   "assunto": "Proposta de RDC sobre procedimentos para aquisição de medicamentos de referência indisponíveis no mercado (revisão da RDC 75); mantida em pauta pelo relator para ajustes de técnica legislativa; só manifestação oral",
+   "tema": [
+    "regulação normativa",
+    "medicamentos de referência",
+    "genéricos e similares",
+    "registro de medicamentos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "mantido em pauta, sem deliberação",
+   "resumo_voto": "Manifestação oral da associação pede acesso ao cronograma da empresa detentora, priorização compulsória de petições pós-registro e prazo (sugestão 90 dias) para análise de inclusão de medicamento de referência. Relator manteve em pauta após Renato Porto apontar inconsistências de técnica legislativa.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, mantém em pauta",
+     "ts": "0:00:55",
+     "confianca": "alta",
+     "justificativa": "ajustes de técnica legislativa na revisão da RDC 75"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "aponta inconsistências de técnica legislativa",
+     "ts": "0:01:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "0:16:42",
+   "processo": "",
+   "interessado": "DGREG (apresentação de Gabriele)",
+   "assunto": "Proposta de portaria sobre o processo de edição de normas da Anvisa: melhoria da qualidade regulatória e análise de impacto regulatório (AIR), em 8 capítulos; vigência proposta em 30/06/2018",
+   "tema": [
+    "regulação normativa",
+    "análise de impacto regulatório",
+    "agenda regulatória",
+    "institucional"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "William Dib pediu vista; sem deliberação",
+   "resumo_voto": "Apresentação técnica da proposta (planejamento regulatório, AIR nível 1 e 2, consulta mínima de 45 dias, monitoramento e guilhotina regulatória). Dib pede vista por dois motivos: a agenda regulatória já aprovou proposta de boas práticas por RDC e é preciso decidir arquivamento, e dúvida sobre a velocidade de implementação pelas diretorias antes de pilotos.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, apresenta a proposta",
+     "ts": "0:16:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "pede vista",
+     "ts": "0:45:46",
+     "confianca": "alta",
+     "justificativa": "dúvida sobre a velocidade de implementação e sobreposição com proposta de RDC da agenda regulatória"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "concede a vista",
+     "ts": "0:47:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.1.x",
+   "ts": "0:48:24",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Bloco de recursos administrativos do relator Jarbas Barbosa sem destaque (3.1.2.1, 3.1.1.4.1, 3.1.4.1 a 3.1.4.9, 3.1.2.2, 3.1.2.3): negado provimento, perda de objeto ou não conhecimento por intempestividade, acatando pareceres da área técnica",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "aprovado (relator)",
+   "resumo_voto": "Relator vota por não conhecer ou negar provimento em bloco, acatando pareceres da CRPS e da área técnica; perda de objeto em 3.1.2.2 e intempestividade em 3.1.2.3.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, nega provimento / extingue / não conhece",
+     "ts": "0:48:24",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.1.7.1 e 3.3.2 a 3.3.4",
+   "ts": "0:50:13",
+   "processo": "25991.00029/2178 (conforme a legenda)",
+   "interessado": "MS (medicamento similar levonorgestrel + etinilestradiol)",
+   "assunto": "Recursos contra indeferimento de petições de pós-registro e renovação por não aceitação do estudo de bioequivalência; retorno de vista da diretora Alessandra",
+   "tema": [
+    "registro de medicamentos",
+    "recursos administrativos",
+    "bioequivalência",
+    "genéricos e similares"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "aprovado; conhece e dá provimento, retorno à área técnica (Alessandra diverge parcialmente quanto ao parecer 452/2017)",
+   "resumo_voto": "Relator Jarbas concordou com a coordenação técnica em dar provimento e devolver. Alessandra, após vista, acompanha os três pareceres (058, 059, 060/2018) e discorda parcialmente do parecer 452/2017: o motivo do indeferimento (interferência entre analitos) foi superado, mas deve ser determinado o retorno para análise do restante do dossiê e da renovação.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "0:50:13",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "voto-vista: conhece e dá provimento; diverge parcialmente do parecer 452/2017 (análise do restante do dossiê e da renovação)",
+     "ts": "0:51:46",
+     "confianca": "alta",
+     "justificativa": "interferência entre analitos não se sustenta, mas o restante do dossiê não foi avaliado"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha",
+     "ts": "0:57:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha",
+     "ts": "0:57:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha (elogia o detalhamento da diretora)",
+     "ts": "0:58:24",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.2.x",
+   "ts": "0:58:57",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Bloco de recursos de relatoria de Renato Porto (alimentos, cosméticos, GPS, 3.2.8.1 e 3.2.8.2): conhece e nega provimento; nos dois últimos, dá provimento e reconhece prescrição da pretensão punitiva com envio à Corregedoria",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "prescrição",
+    "alimentos e cosméticos"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator nega provimento nos termos dos pareceres da área técnica (alimentos, cosméticos e outros) e, em dois processos, anula a decisão recorrida pela incidência de prescrição da pretensão punitiva, enviando à Corregedoria para apuração de responsabilidade funcional.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nega provimento; prescrição em 3.2.8.1 e 3.2.8.2",
+     "ts": "0:58:57",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:01:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:01:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:01:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:01:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.x (Dib)",
+   "ts": "1:02:13",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Bloco de recursos de relatoria de William Dib: conhece e nega provimento; extinção por perda de objeto; não conhecimento por intempestividade; desistências (3.3.7.3)",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator acata pareceres da área técnica em bloco (nega provimento, extinção por perda de objeto e não conhecimento por intempestividade; desistências protocoladas pela empresa).",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, nega provimento / extingue / não conhece",
+     "ts": "1:02:13",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:04:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:04:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:04:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:04:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.x (Fernando)",
+   "ts": "1:04:44",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Bloco de recursos de relatoria de Fernando Garcia (3.4.1.1 a 3.4.9.1): nega provimento, perda de objeto, dá provimento em 3.4.3.1, não conhece por intempestividade e por exaurimento da esfera administrativa",
+   "tema": [
+    "recursos administrativos",
+    "alimentos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator acata pareceres da CRPS e áreas técnicas; em 3.4.5.1 a 4 extingue por perda de objeto, com ressalva de que a área de fiscalização continue o processo sanitário sobre molho de tomate Pomarola e extrato de tomate Elefante.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, vota em bloco acatando pareceres",
+     "ts": "1:04:44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:07:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:07:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:07:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:07:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.5.x (Alessandra)",
+   "ts": "1:07:40",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Bloco de recursos de relatoria de Alessandra Soares (3.5.1.1, 3.5.4.x, 3.5.8.2 e outros): nega provimento; perda de objeto; não conhece por intempestividade",
+   "tema": [
+    "recursos administrativos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora acata pareceres das áreas técnicas e da CRPS: conhece e nega provimento em parte, extingue por perda de objeto em 3.5.1.6, 3.5.4.7 e 3.5.4.8 e não conhece por intempestividade em 3.5.2.x.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, nega provimento / extingue / não conhece",
+     "ts": "1:07:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "1:09:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha a relatora",
+     "ts": "1:10:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "1:10:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha a relatora",
+     "ts": "1:10:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.7.6",
+   "ts": "1:10:51",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recurso de medicamento da gerência de medicamentos: conhece e nega provimento nos termos do parecer 87/2018 (item esquecido na planilha do relator)",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator conhece e nega provimento, nos termos do parecer 87/2018 da coordenação técnica.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nega provimento",
+     "ts": "1:10:51",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:11:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:11:03",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:11:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:11:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.1.1",
+   "ts": "1:11:53",
+   "processo": "",
+   "interessado": "Abbott Laboratórios do Brasil",
+   "assunto": "Recurso contra indeferimento de registro de fórmula infantil de seguimento (marcas Similac e Similac 3) por violar a Lei 11.265/2006; sem sustentação oral",
+   "tema": [
+    "registro de alimentos",
+    "fórmulas infantis",
+    "rotulagem",
+    "recursos administrativos"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade; conhece e dá provimento, com retorno à área técnica",
+   "resumo_voto": "Relator vê cenário em que outras marcas foram aprovadas em condições semelhantes, e propõe tratativa homogênea pela área técnica (Gerência-Geral de Alimentos), apoiado em parecer da Procuradoria (78/2017) sobre uniformização das vedações da Lei 11.265/2006.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e dá provimento com retorno à área técnica",
+     "ts": "1:11:53",
+     "confianca": "alta",
+     "justificativa": "tratativa homogênea entre marcas aprovadas em condições semelhantes"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "1:15:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha",
+     "ts": "1:15:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha (cita processo semelhante)",
+     "ts": "1:16:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha",
+     "ts": "1:16:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.7.2 a 3.2.7.4",
+   "ts": "1:16:33",
+   "processo": "",
+   "interessado": "MSF, Sigma Pharma e Germed Pharma (amoxicilina)",
+   "assunto": "Recursos contra indeferimento de petições de alteração de rota de síntese do fabricante do princípio ativo (amoxicilina, fábrica no México); sustentação oral",
+   "tema": [
+    "registro de medicamentos",
+    "recursos administrativos",
+    "pós-registro",
+    "sustentação oral"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade; dá provimento com retorno à área técnica",
+   "resumo_voto": "Por coerência com 35 recursos semelhantes já julgados (todos com provimento e retorno), o relator dá provimento; o último caso tinha estabilidade com seis meses somente no aditamento, não analisada pela área técnica. A empresa pediu reconsideração, afirmando que o estudo completo constava do processo original.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, dá provimento com retorno à área técnica",
+     "ts": "1:16:33",
+     "confianca": "alta",
+     "justificativa": "coerência com 35 recursos semelhantes julgados"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:22:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:22:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:22:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:22:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.4",
+   "ts": "1:23:07",
+   "processo": "14764 8/17 (conforme a legenda)",
+   "interessado": "Biolab Sanus Farmacêutica (medicamento similar fenodrol/estradiol)",
+   "assunto": "Pedido de revisão de ato (art. 53 Lei 9.784) contra decisão da Dicol que negou provimento e cancelou o registro por falta de estudo de biodisponibilidade relativa; sustentação oral",
+   "tema": [
+    "registro de medicamentos",
+    "revisão de ato",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade; não conhece por exaurimento da esfera administrativa",
+   "resumo_voto": "Relator observa que não há fatos novos ou circunstâncias relevantes que justifiquem a inadequação da sanção (art. 65 Lei 9.784), vota por não conhecer; a RDC 134/2003 já exigia estudo para cada forma e dosagem.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, não conhece por exaurimento da esfera administrativa",
+     "ts": "1:23:07",
+     "confianca": "alta",
+     "justificativa": "ausência de fatos novos ou circunstâncias relevantes"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:32:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:32:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:32:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:33:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.5",
+   "ts": "1:33:22",
+   "processo": "",
+   "interessado": "BR Maq Comércio Importadora de Matérias-Primas Químicas Farmacêuticas (insumo lamivudina)",
+   "assunto": "Recurso contra caducidade do registro de insumo farmacêutico ativo por intempestividade do pedido de revalidação (art. 12 par. 6 Lei 6.360/76); sustentação oral",
+   "tema": [
+    "registro de insumos farmacêuticos",
+    "revalidação de registro",
+    "caducidade",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade; nega provimento, mantendo a caducidade",
+   "resumo_voto": "Relator rejeita a extinção por perda de objeto sugerida pela área técnica e, no mérito, mantém a caducidade: o prazo era até 07/11/2016 e o pedido foi protocolado em 31/01/2017; a revalidação automática não impede a análise posterior. Presidente destaca que prazo vale para todos, sem concessão por tamanho ou juventude da empresa. Renato Porto acompanha e registra que não repetirá fundamentos já expostos.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, nega provimento",
+     "ts": "1:46:00",
+     "confianca": "media",
+     "justificativa": "prazo para revalidação vencido em 07/11/2016; pedido apresentado em 31/01/2017"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:52:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:52:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:52:30",
+     "confianca": "media",
+     "justificativa": "registra que não repetirá argumentos de casos anteriores"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:52:40",
+     "confianca": "media",
+     "justificativa": "prazos valem para todos; sem tratamento diferenciado por porte ou idade da empresa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.7.2 a 3.4.7.4",
+   "ts": "1:57:10",
+   "processo": "25351.012237/2017-01 e outros (conforme a legenda)",
+   "interessado": "Reckitt Benckiser Brasil (Naldecon)",
+   "assunto": "Recursos contra indeferimento de petições de inclusão de local de fabricação do fármaco (paracetamol + fenilefrina, com e sem carbinoxamina) sem exigência técnica; sustentação oral",
+   "tema": [
+    "registro de medicamentos",
+    "pós-registro",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade; conhece e nega provimento",
+   "resumo_voto": "Relator conclui que o perfil comparativo de impurezas era insatisfatório (apenas fluxograma de produção, sem rota completa), documentos sem papel timbrado do fabricante, ausência de novo DMF e laudo sem resultado de solventes residuais; recurso não demonstrou ilegalidade nem erro técnico. Renato Porto acompanha por coerência, mas pede reflexão sobre a emissão de exigências pela área técnica.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:01:50",
+     "confianca": "alta",
+     "justificativa": "falta de documentação obrigatória e perfil de impurezas insatisfatório"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:04:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:04:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator, com ressalva sobre coerência e emissão de exigências",
+     "ts": "2:05:20",
+     "confianca": "media",
+     "justificativa": "decisão rápida de troca de fabricante vs. rigor técnico; sugere olhar o conjunto do trabalho da área técnica"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "2:16:36",
+     "confianca": "baixa",
+     "justificativa": "esclarece que documentos obrigatórios não podem ser juntados no recurso"
+    }
+   ]
+  },
+  {
+   "id": "sigilo",
+   "ts": "0:04:09",
+   "processo": "3.1.1.7 (Blau), 3.2.1.2 e 3.2.4.2 (Nestlé), Allergan, 3.3.5.x/3.3.6 (Aspen, Biolab), 3.4.7.1, entre outros",
+   "interessado": "Blau Farmacêutica, Nestlé Brasil, Allergan, Aspen Pharma, Biolab",
+   "assunto": "Itens tratados em sessão restrita (sigilo) após o intervalo, 54 com sustentação oral e um sem apresentação; não constam do vídeo público",
+   "tema": [
+    "sigilo",
+    "recursos administrativos"
+   ],
+   "relator": "vários",
+   "resultado": "não deliberado no vídeo público (sessão restrita)",
+   "resumo_voto": "Sessão pública suspensa às 12h40 (t=2:19:47) para retomada às 14h15 com julgamentos em sigilo.",
+   "votos": []
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3.5.1.8.1",
+   "assunto": "Referência ao recurso da Fundação Butantan",
+   "motivo": "mantido em pauta para a próxima reunião (relatora Alessandra Soares)",
+   "ts": "0:00:55"
+  },
+  {
+   "id": "3.3.7.6",
+   "assunto": "Recurso (relator William Dib)",
+   "motivo": "retirado de pauta para melhor avaliação",
+   "ts": "0:02:59"
+  },
+  {
+   "id": "3.1.1.7.5",
+   "assunto": "Recurso de empresa (relatoria do presidente)",
+   "motivo": "retirado de pauta aguardando retorno formal da Secretaria Estadual de Saúde do Rio de Janeiro sobre relatório de inspeção de fevereiro de 2018",
+   "ts": "0:03:20"
+  },
+  {
+   "id": "3.3.7.x (Le Gran Farma)",
+   "assunto": "Recurso da Le Gran Farma Indústria Farmacêutica",
+   "motivo": "retirado de pauta",
+   "ts": "1:56:52"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: números de processo, de itens (3.x.x) e nomes de empresas podem estar errados; numeração de itens aproximada.",
+  "Data da reunião estimada em 2018-04-04 (ver observações); confirmar na ata.",
+  "Nomes ditos: Fernando Mendes = Fernando Garcia; Renato Portaluppi/Renato povo = Renato Porto; diretor Dib/Bibi = William Dib.",
+  "Votos de seguidores (acompanha o relator) com ts aproximado e confiança média; atribuição do último voto a Jarbas Barbosa (Diretor-Presidente na data, conforme mandatos.json) é inferência.",
+  "Itens sigilosos e a parte da tarde não constam do vídeo.",
+  "Blocos de recursos tratados em lote pelo relator sem leitura item a item na legenda."
+ ]
+}

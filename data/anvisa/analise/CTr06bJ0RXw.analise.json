@@ -1,0 +1,622 @@
+{
+ "meta": {
+  "video_id": "CTr06bJ0RXw",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:29; longa pausa de almoço no vídeo entre ~3:03 e ~7:25); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "24",
+  "data": "2022-12-22",
+  "formato": "presencial (sessão ordinária pública transmitida no YouTube)",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Alex Campos",
+   "Rômison Mota",
+   "Daniel Meirelles"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "24ª Reunião Ordinária Pública da Dicol; o título do vídeo traz 2022-12-23, mas o presidente declara abertura em 22/12/2022 às 10h10 e encerramento às 19h30.",
+   "Na abertura o Presidente retifica o voto 499/2022 (item 2.5.2 da 23ª ROP: atualização anual de 2023).",
+   "Pauta aprovada com alterações: retirados o item 3.2.1 (Meiruze Freitas) e o 2.4.6 (Alex Campos, retorno de vista da RDC 302), incluído em pauta o pedido de audiência pública da RDC 302.",
+   "Os 14 recursos 3.4.7.1 a 3.4.7.14 foram anunciados como a serem julgados por circuito deliberativo (art. 13 da RDC 522/2021), mas a legenda registra votação em sessão e declaração de unanimidade ao final.",
+   "Itens 2.4.1 a 2.4.4: apenas o resultado e o voto do Presidente são claros; votos dos demais são seguidores sem fala longa."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1.1 e 2.3.1",
+   "ts": "1:06:40",
+   "processo": "25351.935242/2022-81",
+   "interessado": "GGMED / GGBIL (Anvisa)",
+   "assunto": "Abertura de processo regulatório e consulta pública (60 dias) de RDC com diretrizes do piloto de procedimento otimizado de análise baseado em critérios de risco para registro e pós-registro de medicamentos (voto 292/2022 da 2ª Diretoria)",
+   "tema": [
+    "registro de medicamentos",
+    "análise baseada em risco",
+    "confiança regulatória",
+    "regulação normativa (RDC, consulta pública, dispensa de AIR)",
+    "carência de servidores"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Piloto com três propostas: classificação de exigências por risco, guias de produto específico e pré-qualificação de empresas por inspeção; dispensa de AIR (redução de exigências, art. 18 da Portaria 162/2021); relatora destaca déficit de pessoal (de 82 vagas da força-tarefa, só 3 parcialmente preenchidas).",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova abertura e consulta pública (60 dias) com dispensa de AIR",
+     "ts": "1:07:29",
+     "confianca": "alta",
+     "justificativa": "racionalizar a avaliação de registro/pós-registro por risco e confiança regulatória; piloto/sandbox regulatório; alerta para déficit de RH na GGMED/GGBIL"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:24:18",
+     "confianca": "media",
+     "justificativa": "complementa: quinta diretoria trará proposta de OEA (operadores econômicos autorizados) dialogando com as áreas de registro"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra",
+     "ts": "1:26:58",
+     "confianca": "media",
+     "justificativa": "reforça a necessidade de concurso público e de alteração da lei da agência para ampliar vagas"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "1:28:34",
+     "confianca": "media",
+     "justificativa": "vê na proposta legislação responsiva e prestígio a empresas qualificadas, alinhada à confiança regulatória"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora (declara aprovados por unanimidade)",
+     "ts": "1:32:56",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido pela condução e declaração do resultado (nome não dito na legenda no momento do voto)"
+    }
+   ]
+  },
+  {
+   "id": "2.2 e 2.3.2",
+   "ts": "1:33:53",
+   "processo": "25351.935053/2022-16",
+   "interessado": "GGMED (Anvisa)",
+   "assunto": "Abertura de processo regulatório e consulta pública (60 dias) para alterar o art. 14 da RDC 47/2009, permitindo que bulas de genéricos e similares difiram da bula padrão quanto a indicações protegidas por patente de segundo uso (voto 291/2022)",
+   "tema": [
+    "bulas de medicamentos",
+    "genéricos e similares",
+    "patente de segundo uso / acesso a medicamentos",
+    "regulação normativa (RDC, consulta pública, dispensa de AIR)"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Evita que a exigência de bula idêntica à do medicamento de referência bloqueie indiretamente genéricos/similares enquanto durar a patente de segundo uso; sustentada em pareceres da Procuradoria (175/2020, 230) e na prática FDA/EMA; exemplos citados: everolimo, lenalidomida, dasatinibe/imatinibe.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova abertura e consulta pública (60 dias) com dispensa de AIR",
+     "ts": "1:34:36",
+     "confianca": "alta",
+     "justificativa": "acesso a medicamentos e saúde pública; Anvisa regula bula, não patente; sem ilegalidade segundo a PFA"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:56:12",
+     "confianca": "media",
+     "justificativa": "elogia a acomodação das diferenças de indicação entre bula padrão e bula de genéricos/similares"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "1:56:55",
+     "confianca": "media",
+     "justificativa": "tema aparentemente simples com desdobramentos (inclusive compras públicas); melhor tratar por consulta pública"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "1:58:33",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora (declara aprovado por unanimidade)",
+     "ts": "1:58:41",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido pela condução e declaração do resultado (nome não dito na legenda no momento do voto)"
+    }
+   ]
+  },
+  {
+   "id": "2.1.3 e 2.4.5",
+   "ts": "2:00:02",
+   "processo": "25351.906735/2022-11",
+   "interessado": "Abihpec (manifestação oral, Ariadne Moraes); GHCOS (Anvisa)",
+   "assunto": "Abertura de processo regulatório e RDC sobre procedimento simplificado de mudanças pós-registro de implementação imediata para produtos de higiene pessoal, cosméticos e perfumes, com dispensa de AIR e de consulta pública (voto 301/2022 da 3ª Diretoria)",
+   "tema": [
+    "cosméticos e higiene pessoal",
+    "pós-registro / implementação imediata",
+    "regulação normativa (RDC, dispensa de AIR e de consulta pública)",
+    "cosmetovigilância",
+    "carência de servidores"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Deferimento automático de petições de baixo risco (alteração de rotulagem por nova norma, cancelamentos, inclusão de apresentação e de fabricante, mudança de fabricante etc.) após publicação no DOU; empresa com irregularidade fica um ano impedida do procedimento; monitoramento em 365 dias. Prazos médios de análise de pós-registro: 133 dias (2019) a 203 dias (2022); só 7 servidores na área.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova proposta de RDC",
+     "ts": "2:17:38",
+     "confianca": "alta",
+     "justificativa": "reduz carga administrativa em petições sem avaliação técnica e libera a GHCOS para casos de maior risco; sem consulta pública porque é primeira entrega, ampliação virá em processo com todo o rito"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "2:39:07",
+     "confianca": "media",
+     "justificativa": "reforça cosmetovigilância e monitoramento pós-mercado (notificações 50% maiores em 2022)"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha na íntegra",
+     "ts": "2:41:59",
+     "confianca": "media",
+     "justificativa": "matéria esperada há anos; primeiro passo na simplificação da área"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha na íntegra",
+     "ts": "2:43:26",
+     "confianca": "media",
+     "justificativa": "defende fortalecer o pós-mercado e a convergência com a lógica já aplicada a medicamentos"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator (declara aprovado por unanimidade)",
+     "ts": "2:53:39",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido pela condução e declaração do resultado (nome não dito na legenda no momento do voto)"
+    }
+   ]
+  },
+  {
+   "id": "2.1.4",
+   "ts": "2:54:00",
+   "processo": "25351.930192/2022-45",
+   "interessado": "GGFIS / GGMED / GGBAFF (Anvisa); Sindusfarma e TRB Farma (pleitos)",
+   "assunto": "Abertura de processo regulatório para revogar a RDC 624/2022 (controle de medicamentos à base de glândulas), com dispensa de AIR e de consulta pública (voto 229/2022 da 4ª Diretoria)",
+   "tema": [
+    "medicamentos à base de glândulas",
+    "revogação de norma obsoleta",
+    "regulação normativa (revogação, dispensa de AIR e de consulta pública)"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "RDC 624/2022 republicou por engano, na revisão consolidada, norma de 2004 (vaca louca) já exaurida; Procuradoria concluiu pelo exaurimento de efeitos; revogação por obsolescência (art. 18 e art. 39 da Portaria 162/2021).",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova abertura de processo para revogação",
+     "ts": "2:54:41",
+     "confianca": "alta",
+     "justificativa": "norma exaurida no tempo que passou batido na revisão; sem prejuízo regulatório"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "3:01:58",
+     "confianca": "media",
+     "justificativa": "áreas técnicas concordam, sem prejuízo na revogação"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "3:02:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "3:03:12",
+     "confianca": "media",
+     "justificativa": "medida alinhada à guilhotina regulatória"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator (declara aprovado por unanimidade)",
+     "ts": "3:03:47",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido pela condução e declaração do resultado (nome não dito na legenda no momento do voto)"
+    }
+   ]
+  },
+  {
+   "id": "2.1.5 e 2.3.3",
+   "ts": "7:25:38",
+   "processo": "25351.933421/2022-83",
+   "interessado": "GGFIS (Anvisa)",
+   "assunto": "Abertura de processo regulatório e consulta pública (60 dias) de instrução normativa para definir autoridades reguladoras estrangeiras equivalentes na inspeção de BPF (IFA, cannabis medicinal, medicamentos e biológicos) e processo otimizado de análise para certificação de BPF (voto 221/2022 da 4ª Diretoria)",
+   "tema": [
+    "boas práticas de fabricação (BPF)",
+    "confiança regulatória",
+    "autoridade reguladora equivalente",
+    "regulação normativa (instrução normativa, consulta pública, dispensa de AIR)"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acordos de confiança regulatória (PIC/S, MDSAP, RDC 741/2022, RDC 672/2022) para reduzir duplicidade de inspeções e prazos de CBPF, sem abrir mão da independência; Suíça e Irlanda sinalizaram disponibilidade para memorandos.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova abertura e consulta pública (60 dias) com dispensa de AIR",
+     "ts": "7:27:45",
+     "confianca": "alta",
+     "justificativa": "cooperação internacional e confiança regulatória aceleram acesso a produtos seguros e fortalecem a indústria nacional exportadora"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "7:43:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "7:45:30",
+     "confianca": "media",
+     "justificativa": "confiança regulatória não significa abrir mão da independência da agência"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "7:47:58",
+     "confianca": "media",
+     "justificativa": "convergência em BPF também ajuda fiscalização (retiradas de produto em outros mercados)"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator (declara aprovado por unanimidade)",
+     "ts": "7:52:18",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido pela condução e declaração do resultado (nome não dito na legenda no momento do voto)"
+    }
+   ]
+  },
+  {
+   "id": "2.3.4",
+   "ts": "7:53:08",
+   "processo": "25351.915624/2021-15",
+   "interessado": "GGALI (Anvisa)",
+   "assunto": "Consulta pública (60 dias) de RDC que altera a RDC 20/2007 e a RDC 498/2021 (materiais metálicos em contato com alimentos; alumínio sem revestimento; cobre) (voto 230/2022 da 4ª Diretoria)",
+   "tema": [
+    "materiais em contato com alimentos",
+    "alimentos",
+    "harmonização Mercosul",
+    "regulação normativa (consulta pública)"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualiza requisitos sanitários de materiais metálicos para evitar migração de substâncias; abertura do processo havia sido aprovada na 23ª reunião (relatoria da 2ª Diretoria sorteada para Rômison Mota).",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova consulta pública (60 dias)",
+     "ts": "7:54:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "7:59:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "8:00:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "8:00:15",
+     "confianca": "media",
+     "justificativa": "elogia a rapidez com que a 4ª Diretoria trouxe o tema"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator (declara aprovado por unanimidade)",
+     "ts": "8:00:50",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido pela condução e declaração do resultado (nome não dito na legenda no momento do voto)"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1 e 2.4.2",
+   "ts": "8:01:22",
+   "processo": "25351.925070/2022-37; 25351.922751/2022-43",
+   "interessado": "GGTOX (Anvisa)",
+   "assunto": "Instruções normativas que incluem monografias de ingredientes ativos (agrotóxicos) na IN 103/2021 (voto 296/2022)",
+   "tema": [
+    "agrotóxicos / monografias de ingredientes ativos",
+    "toxicologia",
+    "regulação normativa (instrução normativa)"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclusão de monografias de dois ingredientes ativos (B59 e A69 conforme a legenda) após consulta pública, com contribuições acatadas; tema técnico, sem análise da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova as instruções normativas",
+     "ts": "8:01:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha a relatora",
+     "ts": "8:02:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "8:02:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "8:03:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora (declara aprovado por unanimidade)",
+     "ts": "8:04:29",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido pela condução e declaração do resultado (nome não dito na legenda no momento do voto)"
+    }
+   ]
+  },
+  {
+   "id": "2.4.3 e 2.4.4",
+   "ts": "8:04:32",
+   "processo": "25351.925829/2022-81; 25351.923662/2022-14",
+   "interessado": "GGTOX (Anvisa)",
+   "assunto": "Instruções normativas que alteram monografias de 32 ingredientes ativos (agrotóxicos, saneantes desinfetantes e preservativos de madeira) na IN 103/2021 (voto 295/2022)",
+   "tema": [
+    "agrotóxicos / monografias de ingredientes ativos",
+    "saneantes",
+    "toxicologia",
+    "regulação normativa (instrução normativa)"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Alterações em 19 e 3 ingredientes ativos conforme a leitura (total citado: 32), após CP 1111 e CP 1117; assunto técnico sem passagem pela Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova as instruções normativas",
+     "ts": "8:05:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha a relatora",
+     "ts": "8:07:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "8:07:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "8:08:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora (declara aprovados por unanimidade)",
+     "ts": "8:08:29",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido pela condução e declaração do resultado (nome não dito na legenda no momento do voto)"
+    }
+   ]
+  },
+  {
+   "id": "2.4.7",
+   "ts": "8:08:30",
+   "processo": "25351.903149/2018-21",
+   "interessado": "GGSTO (Anvisa); apresentação de Renata Parca",
+   "assunto": "Proposta de RDC de boas práticas em células germinativas, tecidos germinativos e embriões humanos para uso terapêutico (reprodução humana assistida), revisando a RDC 23/2011; habilitação prévia de importadores de gametas (voto 154)",
+   "tema": [
+    "reprodução humana assistida",
+    "células e tecidos germinativos",
+    "importação de gametas e embriões",
+    "regulação normativa (RDC)"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "CP 990/2020 recebeu cerca de 540 contribuições; inovação: habilitação de empresas importadoras (renovável a cada 2 anos); prazos de adequação de 120 dias (centros) e 180 dias (importadores); vigência proposta a partir de 1/2/2023; testagem de Zika mantida só para doação de gametas.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova RDC",
+     "ts": "8:13:51",
+     "confianca": "alta",
+     "justificativa": "atualizar requisitos desatualizados, convergir com padrões internacionais e dar mais controle sanitário à importação de gametas (importações cresceram de 1.378 em 2016 a 4.010 em 2019)"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "8:34:30",
+     "confianca": "media",
+     "justificativa": "parabeniza o relator e a área técnica; destaca que o tema é muito técnico"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "8:35:27",
+     "confianca": "media",
+     "justificativa": "tema caro à regulação da agência; atualiza a RDC 23"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "8:37:42",
+     "confianca": "media",
+     "justificativa": "melhoria regulatória que aprimora o controle sanitário"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator (declara aprovado por unanimidade)",
+     "ts": "8:41:34",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido pela condução e declaração do resultado (nome não dito na legenda no momento do voto)"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta (RDC 302)",
+   "ts": "8:41:40",
+   "processo": "25351.217681/2017-36",
+   "interessado": "Laboratórios clínicos; entidades do setor (CBDL, SBAC, SBPC/ML, conselhos federais)",
+   "assunto": "Inclusão em pauta de proposta de audiência pública (prevista para cerca de 11/1/2023) no processo de revisão da RDC 302/2005 (regulamento técnico de laboratórios clínicos); Alex Campos retirou de pauta o item 2.4.6 (retorno de vista da mesma RDC) e propôs a audiência",
+   "tema": [
+    "laboratórios clínicos",
+    "audiência pública",
+    "regulação normativa (RDC 302, participação social)"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Proponente havia pedido vista do voto da relatora (Cristiane Gomes) no meio do ano; texto atingiu maturidade e será levado à audiência antes da deliberação final; audiência é etapa adicional além de consulta pública.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "propõe e aprova a audiência pública",
+     "ts": "8:47:17",
+     "confianca": "alta",
+     "justificativa": "o texto amadureceu em seis meses de diálogo com o setor; audiência amplia legitimação antes da deliberação"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "8:50:51",
+     "confianca": "media",
+     "justificativa": "mais uma instância de participação social"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "8:52:15",
+     "confianca": "media",
+     "justificativa": "reconhece o esforço do autor desde o pedido de vista"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "8:52:56",
+     "confianca": "media",
+     "justificativa": "processo maduro; audiência acrescenta transparência"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha (declara aprovado por unanimidade)",
+     "ts": "8:54:17",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido pela condução e declaração do resultado (nome não dito na legenda no momento do voto)"
+    }
+   ]
+  },
+  {
+   "id": "3.4.7.1 a 3.4.7.14",
+   "ts": "8:54:44",
+   "processo": "14 processos (ex.: 25351.299644/2009-12; 25351.394061/2018-13; 25351.299702/2019-08; 25351.913068/2022-15 citado como processo conexo)",
+   "interessado": "LR Comércio de Tabacos; RC Premium; BMCS Comércio, Importação e Exportação; Samuel Leonardo Volpi (nova denominação Hope Indústria e Comércio de Tabaco); CR Sigla Importação e Comercialização; RCM (legenda inconsistente nos nomes)",
+   "assunto": "Recursos administrativos contra o indeferimento de renovação de registro de produtos fumígenos (charutos, fumo, cigarros de palha) por falta de laudos analíticos exigidos pela RDC 559/2021 (votos 223 a 227/2022); manifestações orais das recorrentes; pedido de retirada de pauta negado",
+   "tema": [
+    "produtos fumígenos derivados do tabaco",
+    "recursos administrativos",
+    "renovação de registro",
+    "exigência de laudos analíticos (RDC 559/2021)",
+    "fiscalização e sanções"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "recursos conhecidos e negados (mantidas as decisões); aprovado por unanimidade",
+   "resumo_voto": "Mantém as decisões recorridas pelos próprios fundamentos (art. 50, par. 1º, Lei 9.784/99) e pelo julgado da 23ª reunião; a exigência de laudos de tabaco total e corrente primária existe desde 2018 com várias prorrogações; laboratórios existem; simplificação da RDC 559 em outro processo não afeta os laudos.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, conhece e nega provimento aos recursos",
+     "ts": "9:44:45",
+     "confianca": "alta",
+     "justificativa": "exigências vigentes desde 2018 com prorrogações concedidas; setor não apresentou cronograma; metodologias in house validadas são aceitas; tratamento isonômico entre empresas"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "9:45:29",
+     "confianca": "media",
+     "justificativa": "processo criterioso, com contraditório e manifestação oral"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "9:47:40",
+     "confianca": "media",
+     "justificativa": "supervisiona a área; elogia a transparência do voto; retirada da norma de pauta foi a pedido do próprio setor"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "9:50:30",
+     "confianca": "media",
+     "justificativa": "contraditório garantido e relação regulador-regulado transparente"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator (declara aprovados por unanimidade)",
+     "ts": "9:51:54",
+     "confianca": "media",
+     "justificativa": "Presidente da sessão; voto inferido pela condução e declaração do resultado (nome não dito na legenda no momento do voto)"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3.2.1",
+   "retirado_por": "Meiruze Freitas",
+   "ts": "0:48:00",
+   "observacao": "anunciado na abertura; assunto não identificado na legenda"
+  },
+  {
+   "id": "2.4.6",
+   "retirado_por": "Alex Campos",
+   "ts": "0:50:00",
+   "assunto": "retorno de vista da RDC sobre requisitos técnicos de laboratórios clínicos (altera a RDC 302/2005); substituído por proposta de audiência pública"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros: o nome «Daniel Pereira» na fala corresponde a Daniel Meirelles (Daniel Meirelles Fernandes Pereira); «Robson Mota» = Rômison Mota; «meruse/meirius» = Meiruze Freitas.",
+  "Presidente da sessão (Antonio Barra Torres) vota por último sem ser nomeado: voto atribuído por inferência (confiança media).",
+  "ts de seguidores aproximados (2.4.1 a 2.4.4, 2.1.5, 2.3.4 e outros); ts dos itens 3.2.1 e 2.4.6 retirados são estimativas da abertura (~0:44 a 1:05).",
+  "Dois blocos do vídeo (pausa para almoço) não têm conteúdo deliberativo; a lacuna de tempo no vídeo entre 3:03 e 7:25 é intervalo.",
+  "Numeração e números de processos transcritos pela legenda podem conter erros (ingredientes ativos B59/A69, número de monografias, processos dos recursos 3.4.7).",
+  "Alex Campos citou que o pedido de vista da RDC 302 foi sobre voto da relatora Cristiane Gomes (nome ouvido como «Cristiane Jordan»); ela não estava presente na sessão.",
+  "Tom/justificativas dos seguidores são resumos de falas de elogio e de reforço; sem divergências ou vistas nesta reunião."
+ ]
+}

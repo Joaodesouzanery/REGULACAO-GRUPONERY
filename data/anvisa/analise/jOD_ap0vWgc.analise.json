@@ -1,0 +1,35 @@
+{
+  "meta": {"video_id": "jOD_ap0vWgc", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:19:56); ts de votos aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "4ª extraordinária 2022", "data": "2022-02-11", "formato": "videoconferência",
+    "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+    "diretores_presentes": ["Antonio Barra Torres", "Alex Campos", "Rômison Mota", "Cristiane Gomes", "Meiruze Freitas"],
+    "ausentes": [],
+    "observacoes": ["Sessão aberta às 10h48 e encerrada às 12h32 de 11/02/2022.", "Um único processo (itens 2.1.1 e 2.4.1 tratados em conjunto): alteração da RDC 584/2021 (plataformas e embarcações de carga na pandemia de covid-19), relator Alex Campos; aprovado por unanimidade.", "Dispensa de consulta pública e de AIR por urgência e vigência limitada à emergência sanitária."]
+  },
+  "itens": [
+    {
+      "id": "2.1.1 e 2.4.1", "ts": "0:24:01",
+      "processo": "25351.932305/2021-79 (número aproximado na legenda)", "interessado": "5ª Diretoria; setor de plataformas, embarcações de carga, operadores portuários e Petrobras (consultados)",
+      "assunto": "Proposta de abertura de processo regulatório (com dispensa de consulta pública e AIR) e minuta de RDC que altera a RDC 584/2021, sobre medidas sanitárias para operação e embarque/desembarque em plataformas em águas jurisdicionais brasileiras e embarcações de carga, em virtude da emergência de saúde pública da covid-19",
+      "tema": ["vigilância sanitária de portos e fronteiras", "covid-19 / medidas sanitárias", "plataformas de petróleo e embarcações de carga", "regulação normativa (RDC)", "dispensa de consulta pública e AIR"],
+      "relator": "Alex Campos", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Revisão da RDC 584 motivada pela variante ômicron e pelo risco de paralisação de plataformas e embarcações: mantém o conceito de contato próximo; reduz quarentena de contatos próximos para 7 dias se assintomáticos; dispensa de nova testagem por 90 dias para recuperados vacinados, assintomáticos e com laudo médico; trabalhadores portuários substituem teste pré-embarque por monitoramento periódico e máscara N95/PFF2; testes pré-embarque encurtados (RT-PCR de 72 para 48 h; antígeno de 24 para 12 h); dispensa de testagem na cabotagem regional; comunicação de desembarque aéreo de tripulantes; quarentena de embarcação sem esperar resultados dos contatos. Apresentação técnica de Nélio César de Aquino (5ª Diretoria).",
+      "votos": [
+        {"diretor": "Alex Campos", "voto": "relator, aprova a abertura do processo regulatório e a minuta de RDC", "ts": "0:55:18", "justificativa": "texto amadurecido após diligências e debate com setor, Fiocruz, Sociedade Brasileira de Infectologia, Ministérios e MPT; harmoniza com normas trabalhistas e o guia epidemiológico; evita paralisação de plataformas mantendo a vacinação como eixo e a proteção do trabalhador", "tom": "técnico, longo e didático", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha na íntegra o voto do relator", "ts": "1:35:43", "justificativa": "alterações debatidas com os agentes regulados e especialistas, alinhadas a diretrizes internacionais, sem reduzir a segurança dos trabalhadores; caráter excepcional e específico do setor, não extrapolável a outros", "confianca": "alta"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha integralmente o voto do relator", "ts": "1:36:40", "justificativa": "urgência diante da ômicron e do risco de paralisação e desabastecimento; importância da articulação interinstitucional e da proteção de vidas", "confianca": "alta"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha o relator", "ts": "1:43:42", "justificativa": "alinhamento ao conhecimento científico e necessidade de monitoramento contínuo das medidas; antes do voto homenageou mulheres da ciência das vacinas e o ex-gerente Nélio de Aquino", "confianca": "media"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha integralmente o voto do relator; declara aprovado por unanimidade", "ts": "2:04:12", "justificativa": "importância e tempestividade do tema, preservação da saúde do trabalhador e da atividade essencial; norma específica, não é panaceia para outros ambientes", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros; o número do processo (25351.932305/2021-79) é reconstrução aproximada da leitura da secretária-geral e deve ser conferido.",
+    "Nomes ditos de forma errada na legenda: Mary Rose de Souza Freitas = Meiruze Freitas; Robson Rodrigues Mota = Rômison Mota; Cristiane Rose Jordão Gomes = Cristiane Gomes; Alex Machado Campos = Alex Campos.",
+    "A lista inicial de falantes inferidos inclui Renato Porto, Daniela Marreco e Thiago Campos, que não participaram da sessão como diretores (Daniela Marreco é assessora de gabinete citada na fala); desconsiderados.",
+    "Presidente da sessão: Antonio Barra Torres, identificado pela fala de abertura (diretor-presidente); voto dele no ts final aproximado, confiança media.",
+    "Os ts de Rômison Mota, Cristiane Gomes e Meiruze Freitas marcam o início da fala de cada um; a legenda não traz marcadores de falante."
+  ]
+}

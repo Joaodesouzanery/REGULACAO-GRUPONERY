@@ -1,0 +1,48 @@
+{
+  "meta": {"video_id": "VdFVTMRNIrE", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "19ª extraordinária", "data": "2021-12-08", "formato": "videoconferência",
+    "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+    "diretores_presentes": ["Antonio Barra Torres", "Meiruze Freitas", "Cristiane Gomes", "Alex Campos"],
+    "ausentes": [],
+    "observacoes": ["Sessão iniciada às 14h07 e encerrada às 15h28 de 08/12/2021, com quórum verificado.", "Duas deliberações, ambas aprovadas por unanimidade.", "Comunicado inicial do Diretor-Presidente sobre passaporte vacinal e fronteiras (aguarda portaria interministerial); debate sobre a variante ômicron nas falas de voto."]
+  },
+  "itens": [
+    {
+      "id": "2.1.1 e 2.4.2", "ts": "0:11:43",
+      "processo": "", "interessado": "Gerência-Geral de Portos, Aeroportos e Fronteiras (GGPAF); setor aquaviário; ANTAQ colaborou",
+      "assunto": "Proposta de abertura de processo regulatório e de RDC com medidas sanitárias para operação e embarque/desembarque em plataformas em águas jurisdicionais brasileiras e embarcações de carga, em virtude da emergência de saúde pública da covid-19",
+      "tema": ["regulação normativa (RDC)", "vigilância sanitária de portos e fronteiras", "covid-19 / vacinação", "navios de carga e plataformas", "dispensa de AIR e consulta pública"],
+      "relator": "Alex Campos", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Protocolo sanitário para navios de carga com a vacinação completa da tripulação como eixo (100% vacinada: medidas simplificadas; não vacinada: quarentena de 14 dias ou na embarcação, testagem, distanciamento, máscaras, higienização, gestão de casos); norma temporária, vigente durante a emergência; dispensa de AIR e consulta pública; parecer da Procuradoria favorável; cita 196 embarcações em quarentena de fev. a set. 2021.",
+      "votos": [
+        {"diretor": "Alex Campos", "voto": "relator, aprova abertura do processo regulatório, dispensa de AIR e consulta pública e a minuta de RDC", "ts": "0:41:53", "justificativa": "protocolo previsto na portaria interministerial 660 para navios de carga; vacina como referência de segurança sanitária, com agilidade logística; norma temporária", "confianca": "alta"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha integralmente o voto do relator", "ts": "0:49:23", "justificativa": "cautela diante da variante ômicron e manutenção das medidas não farmacológicas; incentivo à vacinação", "confianca": "alta"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha integralmente o relator", "ts": "0:58:20", "justificativa": "regra geral é tripulação vacinada; máscaras seguem indicadas; previsibilidade para o setor regulado em portos", "confianca": "media"},
+        {"diretor": "Antonio Barra Torres", "voto": "aprova (acompanha o relator)", "ts": "1:01:40", "justificativa": "tema restrito ao transporte aquaviário de carga, sem relação direta com o passaporte vacinal; precaução diante da ômicron; voto inferido por ser o presidente que conduz e vota por último", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2.4.1", "ts": "1:05:09",
+      "processo": "25351.924657/2020-67", "interessado": "Gerência-Geral de Alimentos (GGALI); Mercosul (GMC)",
+      "assunto": "Proposta de RDC que altera a Resolução 105/1999 (embalagens e equipamentos plásticos em contato com alimentos), a RDC 56/2012 (lista positiva de monômeros e polímeros) e a RDC 88/2016 (materiais celulósicos em contato com alimentos), internalizando resoluções GMC",
+      "tema": ["alimentos", "embalagens em contato com alimentos", "harmonização Mercosul", "regulação normativa (RDC)", "bisfenol-A"],
+      "relator": "Meiruze Freitas", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Revisão dos limites de migração, redução do limite do bisfenol-A, inclusão de substâncias nas listas positivas e atualização alinhada ao Mercosul e à referência europeia; consulta pública 897/2020 recebeu 25 contribuições; prazo de adequação de 12 meses; vigência na publicação.",
+      "votos": [
+        {"diretor": "Meiruze Freitas", "voto": "relatora, aprova a minuta de RDC", "ts": "1:18:25", "justificativa": "segurança alimentar, harmonização com o Mercosul e referências internacionais, inovação tecnológica em embalagens, redução do limite de migração de bisfenol-A", "confianca": "alta"},
+        {"diretor": "Alex Campos", "voto": "acompanha integralmente o voto da relatora", "ts": "1:19:59", "confianca": "alta"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha integralmente o voto da relatora", "ts": "1:20:15", "justificativa": "alinhamento internacional como incentivo à inovação e proteção da saúde", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha (aprova)", "ts": "1:20:48", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muito ruído; número do processo do item 2.1.1/2.4.2 ilegível e omitido; processo do item 2.4.1 reconstruído da legenda (25351.924657/2020-67), conferir.",
+    "A legenda atribui falantes como Renato Porto e Thiago Campos no início, mas não participam da sessão; a abertura cita apenas Meiruze Freitas, Cristiane Jordão (Cristiane Gomes na lista canônica), Alex Campos e o Diretor-Presidente.",
+    "O nome «Cristiane Jordão» foi mapeado para Cristiane Gomes (lista canônica).",
+    "Antonio Barra Torres é o Diretor-Presidente que conduz e vota por último: votos dele com confiança média (inferência); ts de Meiruze Freitas no item 2.1.1 e de Torres são aproximados.",
+    "A sessão tem um único marcador no .md; os ts foram buscados no JSON da transcrição."
+  ]
+}

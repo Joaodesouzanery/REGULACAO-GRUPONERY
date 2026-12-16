@@ -1,0 +1,722 @@
+{
+ "meta": {
+  "video_id": "pHSxQ5AdonA",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "10ª Reunião Ordinária Pública (ROP 10/2019)",
+  "data": "2019-04-17",
+  "formato": "presencial",
+  "presidente_da_sessao": "William Dib (Diretor-Presidente)",
+  "diretores_presentes": [
+   "William Dib",
+   "Renato Porto",
+   "Fernando Garcia",
+   "Alessandra Soares"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aberta às 10h19 e encerrada a parte pública às 12h39, com intervalo antes da parte sigilosa.",
+   "Inclusões de pauta: alteração da RDC 62/2008 (preservativos) e monografias de agrotóxicos juntas ao 2.2.1; retirada do item sobre procedimentos para dados e provas adicionais pós-registro (segue em regime comum).",
+   "Informe de William Dib sobre a conclusão do processo da Corregedoria (hanseníase), enviado ao Ministro da Saúde, sem discussão.",
+   "Inscritos para sustentação oral nos itens 2.1.3, 2.1.5, 2.2.2 (FarmaBrasil, ABIMO, BD, B. Braun e outra empresa).",
+   "Mandato de Renato Porto citado como se encerrando em breve (ele diz 'meu mandato se encerrando').",
+   "Parte sigilosa (itens 3.2.6, 3.3.6.1 a 3.3.6.3) não aparece na legenda."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1.1",
+   "ts": "0:07:17",
+   "processo": "",
+   "interessado": "GGREG (Gerência-Geral de Regulamentação e Boas Práticas Regulatórias)",
+   "assunto": "Apresentação do novo modelo regulatório da Anvisa (Portaria 1741/2018: AIR, tomada pública de subsídios, TAP, sorteio de relator, transparência das minutas); primeira reunião sob a vigência da portaria",
+   "tema": [
+    "regulação normativa",
+    "AIR / qualidade regulatória",
+    "transparência"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "informe, sem deliberação",
+   "resumo_voto": "Apresentação pela equipe da GGREG; transição de 2 anos (abr/2019 a abr/2021); minutas publicadas 7 dias antes da reunião pública. Renato Porto destaca autonomia das áreas técnicas e o reconhecimento internacional (OCDE).",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, apresenta",
+     "ts": "0:07:17",
+     "confianca": "media",
+     "justificativa": "relator do informe; reforça autonomia das áreas técnicas e a importância de aplicar a ferramenta de AIR"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "parabeniza a equipe",
+     "ts": "0:20:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2",
+   "ts": "0:21:07",
+   "processo": "",
+   "interessado": "GGMED / Anvisa",
+   "assunto": "Dispensa de AIR e consulta pública para alterar a RDC 205/2017 (procedimento especial para novos medicamentos de doenças raras): prazo de 30 dias após o registro para submeter o dossiê de preço à CMED",
+   "tema": [
+    "registro de medicamentos",
+    "doenças raras",
+    "preço de medicamentos (CMED)",
+    "AIR / dispensa de etapas"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Conflito entre a RDC 205/2017 (dossiê de preço junto com o pedido de registro) e a norma da CMED (exige registro aprovado); baixo impacto justifica dispensa de AIR e CP (Portaria 1741, art. 12 III e art. 29 §2º). Relator sorteado do processo: William Dib.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova a dispensa de AIR e CP",
+     "ts": "0:21:07",
+     "confianca": "alta",
+     "justificativa": "conflito normativo impede o setor de cumprir a regulação; medida pontual de baixo impacto"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:26:46",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha (aprovação unânime)",
+     "ts": "0:26:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (aprovação unânime proclamada)",
+     "ts": "0:26:54",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.3",
+   "ts": "0:27:33",
+   "processo": "",
+   "interessado": "Grupo FarmaBrasil (sustentação oral); GGMED",
+   "assunto": "Abertura de processo regulatório para revisão ampla da RDC 200/2017 (registro de medicamentos sintéticos e semissintéticos por vias de registro baseadas em provas: provas completas, comparabilidade e cópias), com sustentação oral do Grupo FarmaBrasil",
+   "tema": [
+    "registro de medicamentos",
+    "inovação incremental",
+    "medicamentos genéricos e similares",
+    "abertura de processo regulatório fora da agenda",
+    "sustentação oral"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Vias de registro por provas, alinhadas a EMA, Health Canada e FDA; 54 protocolos de inovação recebidos entre jan/2018 e fev/2019. Matéria fora da agenda regulatória exige deliberação da Dicol. Sustentação de Reginaldo Arcuri (FarmaBrasil) favorável.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova abertura",
+     "ts": "0:27:33",
+     "confianca": "alta",
+     "justificativa": "modelo regulatório deve exigir provas proporcionais ao tipo de produto; menos esforço em cópias já avaliadas, rigor total para inovação radical"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:45:53",
+     "confianca": "media",
+     "justificativa": "parabeniza a equipe envolvida"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:46:20",
+     "confianca": "media",
+     "justificativa": "credita o trabalho à GGMED e parabeniza Renato Porto"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "aprova (proclama; lembra o novo modelo regulatório)",
+     "ts": "0:46:46",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.4",
+   "ts": "0:47:07",
+   "processo": "",
+   "interessado": "GGALI / GEARE",
+   "assunto": "Atualização periódica das listas de aditivos alimentares e coadjuvantes de tecnologia: mudança do regime de tramitação de comum para especial (inclui aditivos para tequila, Decreto 9.658/2018)",
+   "tema": [
+    "alimentos",
+    "aditivos alimentares",
+    "regime de tramitação",
+    "comércio exterior (cachaça e tequila)"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Regime especial pela urgência (petições de 2016/2017 aguardando), sigilo dos pareceres técnicos e decreto da tequila; pede que a GGALI avalie parecer público para dar transparência.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova regime especial",
+     "ts": "0:47:07",
+     "confianca": "alta",
+     "justificativa": "petições aguardam há dois anos, retrabalho de pareceres e decreto da tequila; pede mais transparência sobre pareceres"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:52:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:52:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "aprova (proclama; regime especial)",
+     "ts": "0:52:55",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.5 e 2.2.2",
+   "ts": "0:53:32",
+   "processo": "",
+   "interessado": "ABIMO, B. Braun, BD (sustentações orais); GGTPS",
+   "assunto": "Iniciativa e consulta pública para adoção da liberação paramétrica em substituição ao teste de esterilidade em produtos para saúde novos esterilizados por óxido de etileno (revisão da Portaria Interministerial 482/1999; adoção da ABNT NBR ISO 11135:2018); consulta de 30 dias e inclusão na agenda regulatória",
+   "tema": [
+    "produtos para saúde",
+    "esterilização por óxido de etileno",
+    "consulta pública",
+    "agenda regulatória",
+    "sustentação oral"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (consulta pública de 30 dias)",
+   "resumo_voto": "Exigência da Portaria 482/99 (teste de esterilidade em amostra, ~14 dias) é considerada obsoleta frente a ISO 11135; isonomia com produtos importados. Sustentações orais de ABIMO, B. Braun, BD e outra empresa (nome incerto) favoráveis. Fernando Garcia foi nomeado relator por consenso dos diretores.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova abertura e CP de 30 dias",
+     "ts": "0:53:32",
+     "confianca": "alta",
+     "justificativa": "atualizar norma desatualizada, dar isonomia entre fabricantes nacionais e importados; propõe inclusão imediata na agenda regulatória da GGTPS/GGFIS"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:14:18",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:14:25",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator (proclama CP de 30 dias)",
+     "ts": "1:14:31",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1 e 2.2.4",
+   "ts": "1:14:50",
+   "processo": "",
+   "interessado": "GGTOX; área de saneantes",
+   "assunto": "Consulta pública (60 dias) para exclusão de monografias de agrotóxicos sem produto registrado (34 monografias) e de monografias de domissanitários (14 exclusões totais e 8 exclusões do uso domissanitário); item extrapauta ligado à limpeza do estoque regulatório",
+   "tema": [
+    "agrotóxicos",
+    "saneantes / domissanitários",
+    "estoque regulatório",
+    "consulta pública",
+    "revogação de normas obsoletas"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade (CP de 60 dias)",
+   "resumo_voto": "Monografias autorizadas sem registro de produto induzem erro em laudos de resíduos e na interpretação pública; alinhado à guilhotina regulatória. Cerca de 34 + 14 + 8 monografias.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova CP de 60 dias",
+     "ts": "1:14:50",
+     "confianca": "alta",
+     "justificativa": "consistência entre monografias e registros; evita equívocos nos laudos do PARA; limpeza de estoque regulatório"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:21:13",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:21:19",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "aprova (proclama CP de 60 dias)",
+     "ts": "1:21:25",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.2.3",
+   "ts": "1:21:34",
+   "processo": "",
+   "interessado": "GGALI; MAPA",
+   "assunto": "Consulta pública (60 dias) sobre aditivos alimentares e coadjuvantes de tecnologia em pescado e produtos de pescado, construída com o MAPA e baseada no Codex Alimentarius",
+   "tema": [
+    "alimentos",
+    "aditivos alimentares",
+    "pescado",
+    "consulta pública",
+    "harmonização internacional (Codex)"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (CP de 60 dias)",
+   "resumo_voto": "Normas de 1970 a 2004 desatualizadas; harmonização com Codex amplia competitividade do pescado nacional. Sorteado como relator do processo de regulamentação: William Dib.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova CP de 60 dias",
+     "ts": "1:21:34",
+     "confianca": "alta",
+     "justificativa": "regulamentação desatualizada prejudica consumidores e produtores; construída com o MAPA"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:27:22",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:27:26",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "aprova (proclama; sorteado relator da regulamentação)",
+     "ts": "1:27:35",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "1:28:23",
+   "processo": "",
+   "interessado": "GPCON/GGMON",
+   "assunto": "Resolução para atualização do anexo I da Portaria SVS/MS 344/1998: inclusão do brivaracetam na lista C1 e ajuste do adendo da lista B1 (cloreto de etila)",
+   "tema": [
+    "medicamentos controlados",
+    "Portaria 344/98",
+    "atualização periódica"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Antiepiléptico já aprovado em FDA, Health Canada e Europa; controles equivalentes aos do levetiracetam; recomenda monitoramento pós-comercialização.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "1:28:23",
+     "confianca": "alta",
+     "justificativa": "controle compatível com o de substâncias similares; sem alerta diferenciado em outros países"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:33:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:33:16",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "aprova (proclama)",
+     "ts": "1:33:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2",
+   "ts": "1:33:26",
+   "processo": "",
+   "interessado": "GGREG/GGFIS; CONASS",
+   "assunto": "Instrução normativa que regulamenta a RDC 207/2018: procedimentos e critérios (78 critérios do PIC/S) para delegação a estados, DF e municípios da inspeção de BPF de medicamentos, IFAs e produtos para saúde de risco 3 e 4",
+   "tema": [
+    "boas práticas de fabricação",
+    "PIC/S",
+    "vigilância sanitária (SNVS)",
+    "inspeção"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Delegação exige 100% dos critérios críticos, 80% dos muito importantes e 70% dos importantes; instrumento favorece o ingresso do Brasil no PIC/S; acolhida a contribuição do CONASS (escopo restrito).",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova IN e quatro anexos",
+     "ts": "1:33:26",
+     "confianca": "alta",
+     "justificativa": "harmonizar o SNVS e atender os critérios do PIC/S"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:42:18",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator (destaca o impacto na fabricação de medicamentos)",
+     "ts": "1:42:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "aprova (proclama)",
+     "ts": "1:42:52",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.3",
+   "ts": "1:43:44",
+   "processo": "",
+   "interessado": "GGMED",
+   "assunto": "Resolução e instrução normativa sobre equivalência terapêutica de sprays e aerossóis nasais de dose controlada e medicamentos inalatórios orais (ensaios in vitro)",
+   "tema": [
+    "registro de medicamentos",
+    "equivalência terapêutica",
+    "medicamentos inalatórios",
+    "pós consulta pública"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Consultas públicas 490 e 491/2018 (93% das contribuições aceitas); ausência de norma levava a decisões caso a caso, gerando insegurança jurídica.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova RDC e IN",
+     "ts": "1:43:44",
+     "confianca": "alta",
+     "justificativa": "norma dá segurança jurídica e critérios claros para registro dos produtos"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "1:53:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "1:53:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "aprova (proclama)",
+     "ts": "1:53:35",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.4",
+   "ts": "1:53:39",
+   "processo": "",
+   "interessado": "GGMED / GT MTC",
+   "assunto": "Prorrogação do prazo da RDC 21/2014 (produtos de medicina tradicional chinesa) até regulamento específico de produtos de uso tradicional; prorroga também o GT MTC",
+   "tema": [
+    "medicina tradicional chinesa",
+    "produtos de uso tradicional",
+    "fitoterápicos",
+    "prorrogação de prazo"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Necessidade de consulta à Procuradoria, AIR e entendimento da complexidade dos produtos; GT ganha mais 3 meses para a minuta de CP e 5 meses de vigência.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova prorrogação",
+     "ts": "1:53:57",
+     "confianca": "alta",
+     "justificativa": "prazos de GT não foram cumpridos por necessidade de procedimentos adicionais (consulta jurídica, AIR, missão à China)"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "1:58:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "1:59:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "aprova (proclama)",
+     "ts": "1:59:09",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.5",
+   "ts": "1:59:11",
+   "processo": "",
+   "interessado": "Autoridade Brasileira de Controle de Dopagem (ABCD) / laboratório credenciado",
+   "assunto": "Alteração da RDC 42/2015 para dispensar fiscalização sanitária na importação de kits de coleta de amostras destinados a testes de controle de dopagem (regime especial)",
+   "tema": [
+    "importação",
+    "controle de dopagem",
+    "regime especial",
+    "regulação normativa"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Anuência de importação não é competência da Anvisa para esses kits; atraso prejudica o laboratório credenciado pela WADA (amostras analisadas em 48 a 72 h); oportuna para a Copa América.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova em regime especial",
+     "ts": "1:59:11",
+     "confianca": "alta",
+     "justificativa": "simplifica a importação de kits antidopagem, sem competência legal da Anvisa para anuência"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:04:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "2:04:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha (aprovação unânime)",
+     "ts": "2:04:15",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "2:04:24",
+   "processo": "",
+   "interessado": "GGMED; ICH",
+   "assunto": "Consulta regional (120 dias) do guia ICH M10 sobre validação de métodos bioanalíticos",
+   "tema": [
+    "harmonização internacional (ICH)",
+    "bioequivalência e farmacocinética",
+    "consulta pública"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (consulta de 120 dias)",
+   "resumo_voto": "Adoção do guia ICH M10 evita duplicidade de estudos entre agências membros do ICH.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova consulta de 120 dias",
+     "ts": "2:04:31",
+     "confianca": "alta",
+     "justificativa": "harmonização com ICH reduz estudos duplicados e exposição de voluntários"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "2:07:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "2:07:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "aprova (proclama)",
+     "ts": "2:07:09",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.6 e 2.3.6 (extrapauta)",
+   "ts": "2:08:28",
+   "processo": "",
+   "interessado": "GGTPS; fabricantes e importadores de preservativos",
+   "assunto": "Revogação da exigência de quantidade máxima de preservativos por embalagem de consumo (12 unidades) na RDC 62/2008, com dispensa de AIR e consulta pública",
+   "tema": [
+    "produtos para saúde",
+    "preservativos",
+    "revogação de exigência / barreira regulatória",
+    "dispensa de AIR e CP",
+    "saúde pública (HIV/IST)"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Limite sem racional técnico conhecido, regulação excessiva; ampliar acesso e reduzir custo de embalagem.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "2:08:28",
+     "confianca": "alta",
+     "justificativa": "regulação excessiva, sem justificativa técnica; alinhada às políticas de HIV/AIDS e IST de ampliar acesso"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:14:38",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:14:42",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "aprova (proclama)",
+     "ts": "2:14:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.7 (extrapauta)",
+   "ts": "2:15:09",
+   "processo": "",
+   "interessado": "GPCON; farmácias e drogarias",
+   "assunto": "Correção da RDC sobre concessão, alteração e cancelamento de Autorização de Funcionamento e Autorização Especial de farmácias e drogarias, aprovada na ROP 9/2019 de 26/03/2019",
+   "tema": [
+    "farmácias e drogarias",
+    "autorização de funcionamento",
+    "autorização especial",
+    "correção de norma"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ajustes pontuais após manifestação da 3ª Diretoria e da GPCON; autorização especial limitada a farmácias com manipulação de substâncias controladas; procuradoria exigiu nova deliberação.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova minuta corrigida",
+     "ts": "2:15:09",
+     "confianca": "alta",
+     "justificativa": "correções pontuais sem alterar a essência; preservar a credibilidade da Dicol"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:19:11",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator (destaca as observações que apresentou na reunião anterior)",
+     "ts": "2:19:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "aprova (parabeniza o relator; proclama)",
+     "ts": "2:19:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "sigilo",
+   "ts": "0:06:11",
+   "processo": "",
+   "interessado": "3.3.6.1, 3.3.6.2, 3.3.6.3; 3.2.6 sigilosos",
+   "assunto": "Requerimentos de sigilo para os itens 3.3.6.1, 3.3.6.2 e 3.3.6.3 (recursos administrativos, relatoria Fernando Garcia, com sustentação oral); o sigilo do 3.2.6 (retorno de vista) já fora aprovado na ROP 3/2019",
+   "tema": [
+    "recursos administrativos",
+    "sigilo",
+    "sustentação oral"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "sigilo deferido",
+   "resumo_voto": "Pedido de sigilo apreciado em conjunto; deferido pelos presentes. Os itens sigilosos (parte final da reunião) não constam da transmissão pública.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, pede sigilo",
+     "ts": "0:06:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:06:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:07:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "defere (presidente da sessão)",
+     "ts": "0:07:08",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "assunto": "Proposta de IN sobre procedimentos administrativos para apresentação de dados e provas adicionais após a concessão do registro de medicamentos",
+   "motivo": "retirado de pauta por Renato Porto: o FarmaBrasil pediu tramitação em regime comum, com consulta pública"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de itens (ex.: 3361 = 3.3.6.1) e siglas podem estar errados.",
+  "Presidente da sessão não é nomeado nos votos; atribuído a William Dib (Diretor-Presidente desde out/2018 segundo mandatos.json) com confianca baixa/media; seus votos são inferidos da proclamação 'por unanimidade aprovamos'.",
+  "Fernando Mendes (dito na reunião) mapeado para Fernando Garcia (Fernando Mendes Garcia Neto).",
+  "Votos de Fernando Garcia e Renato Porto como seguidores têm minuto aproximado.",
+  "Parte sigilosa (3.2.6 retorno de vista, 3.3.6.1 a 3.3.6.3) sem transcrição: sem votos.",
+  "Nome de uma das empresas na sustentação do item 2.1.5 incerto (BBOM Brasil na legenda)."
+ ]
+}

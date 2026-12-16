@@ -1,0 +1,387 @@
+{
+ "meta": {
+  "video_id": "gRKoNln_sbk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1ª Reunião Ordinária Pública (2019), parte 2",
+  "data": "2019-02-14",
+  "formato": "presencial",
+  "presidente_da_sessao": "não identificado",
+  "diretores_presentes": [
+   "William Dib",
+   "Fernando Garcia",
+   "Alessandra Soares"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Parte 2 (tarde): retomada às 14h44, encerrada às 15h50 (julgamento de recursos).",
+   "Legenda grafa Fernando Mendes; mapeado para Fernando Garcia (Fernando Mendes Garcia Neto).",
+   "Renato Porto citado como sem condições de participar desta fase; seus processos não foram tratados.",
+   "A diretora Alessandra Soares pediu vista de todos os processos relatados em bloco."
+  ]
+ },
+ "itens": [
+  {
+   "id": "bloco-1",
+   "ts": "0:00:20",
+   "processo": "vários (itens 3.1.x, relação não legível na legenda)",
+   "interessado": "recorrentes diversos",
+   "assunto": "Recursos administrativos sem destaque nem sustentação oral, relatados em bloco pelo condutor da sessão (conhecer e negar provimento na maioria; um provimento parcial para retirar dobra de multa por reincidência; extinção por perda de objeto; não conhecimento por intempestividade; revisão de ofício para reduzir multa)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa)",
+    "vigilância sanitária"
+   ],
+   "relator": "não identificado",
+   "resultado": "pedido de vista da diretora Alessandra Soares sobre todos os processos do bloco",
+   "resumo_voto": "Relator votou acatando os pareceres da área recursal (Coari, Corec, CRT PF e outras); Alessandra Soares pediu vista de todos.",
+   "votos": [
+    {
+     "diretor": "não identificado",
+     "voto": "relator, vota em bloco acatando os pareceres das áreas",
+     "ts": "0:00:20",
+     "confianca": "baixa",
+     "justificativa": "Conhecer e negar provimento, com exceções pontuais descritas no voto em bloco"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "pede vista",
+     "ts": "0:03:48",
+     "confianca": "alta",
+     "justificativa": "Recém-chegada à diretoria; pediu vista de todos os processos relatados em bloco, para ciência e transparência"
+    }
+   ]
+  },
+  {
+   "id": "bloco-2",
+   "ts": "0:04:15",
+   "processo": "vários (itens 3.3.x, relação não legível na legenda)",
+   "interessado": "recorrentes diversos",
+   "assunto": "Recursos administrativos sem destaque relatados em bloco por William Dib (provimento com retorno à área técnica em parte, negativa de provimento em outros, perda de objeto, exaurimento da esfera administrativa e revisão de ofício com arquivamento)",
+   "tema": [
+    "recursos administrativos",
+    "vigilância sanitária"
+   ],
+   "relator": "William Dib",
+   "resultado": "pedido de vista da diretora Alessandra Soares sobre todos os processos do bloco",
+   "resumo_voto": "William Dib relatou o bloco; Alessandra Soares pediu vista de todos.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, vota em bloco acatando pareceres",
+     "ts": "0:04:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "pede vista",
+     "ts": "0:05:20",
+     "confianca": "alta",
+     "justificativa": "Recém-chegada à diretoria; pediu vista de todos os processos relatados em bloco, para ciência e transparência"
+    }
+   ]
+  },
+  {
+   "id": "bloco-3",
+   "ts": "0:06:21",
+   "processo": "itens 3.4.7.3 e 3.4.7.4 (pareceres 174/2015 e 118/2015, segundo a legenda)",
+   "interessado": "recorrentes diversos",
+   "assunto": "Recursos sem destaque relatados em bloco por Fernando Garcia: conhecer e negar provimento (recursos relativos a genéticos/recursos genéticos, número incerto)",
+   "tema": [
+    "recursos administrativos",
+    "vigilância sanitária"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "pedido de vista da diretora Alessandra Soares",
+   "resumo_voto": "Relator votou conhecer e negar provimento em ambos; Alessandra Soares pediu vista.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:06:21",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "pede vista",
+     "ts": "0:06:59",
+     "confianca": "alta",
+     "justificativa": "Recém-chegada à diretoria; pediu vista de todos os processos relatados em bloco, para ciência e transparência"
+    }
+   ]
+  },
+  {
+   "id": "3.1.1.6",
+   "ts": "0:07:31",
+   "processo": "não identificado na legenda",
+   "interessado": "Centro-Oeste Produtos de Limpeza Ltda.",
+   "assunto": "Recurso contra indeferimento de revalidação de registro de água sanitária (risco 2), requerida fora do prazo (primeiro semestre do último ano do quinquênio), art. 12 da Lei 6.360/1976",
+   "tema": [
+    "recurso administrativo",
+    "registro de saneantes",
+    "revalidação de registro",
+    "prazo"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade (conhecer e negar provimento; mantido o indeferimento)",
+   "resumo_voto": "Relator divergiu do parecer da Coordenação (Cosan/Coari) que sugeria provimento por razoabilidade; defendeu que a regra vale para todos, sem flexibilização por argumento econômico ou risco de desabastecimento.",
+   "votos": [
+    {
+     "diretor": "não identificado",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:11:00",
+     "confianca": "baixa",
+     "justificativa": "Prazo legal sem flexibilização; regra igual para todos; abrir precedente sem sustentação é indevido; para risco de desabastecimento a agência tem outros mecanismos"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:11:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator (resposta não captada na legenda)",
+     "ts": "0:11:52",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:11:56",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.1.1.5.7",
+   "ts": "0:12:12",
+   "processo": "não identificado na legenda",
+   "interessado": "empresa distribuidora de produtos para a saúde (nome não captado)",
+   "assunto": "Recurso contra indeferimento de autorização de funcionamento (AFE) por falta de relatório de inspeção ou documento equivalente (art. 15 e 18 da RDC 16/2014)",
+   "tema": [
+    "recurso administrativo",
+    "autorização de funcionamento (AFE)",
+    "produtos para a saúde",
+    "RDC 16/2014"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade (conhecer e dar provimento; retorno à área técnica)",
+   "resumo_voto": "Relator discordou do parecer da Coari: a licença sanitária local é documento equivalente; RDC não define o equivalente; a Dicol tem feito leitura mais adequada, aceitando a documentação da autoridade sanitária local.",
+   "votos": [
+    {
+     "diretor": "não identificado",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "0:14:50",
+     "confianca": "baixa",
+     "justificativa": "RDC 16/2014 não define documento equivalente; licença sanitária habilita a atividade; entendimento reiterado da Dicol"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:15:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator (resposta não captada na legenda)",
+     "ts": "0:15:28",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:15:31",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.1.1.5.8",
+   "ts": "0:15:40",
+   "processo": "não identificado na legenda",
+   "interessado": "empresa fabricante de fraldas descartáveis e absorventes",
+   "assunto": "Recurso contra indeferimento de AFE de fabricante de produtos para a saúde; empresa peticionou no assunto errado (861 em vez de 721, higiene pessoal) e pediu aproveitar a taxa",
+   "tema": [
+    "recurso administrativo",
+    "autorização de funcionamento (AFE)",
+    "produtos de higiene pessoal",
+    "taxa de fiscalização"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade (conhecer e negar provimento)",
+   "resumo_voto": "Relator discordou do parecer quanto à fundamentação mas manteve o indeferimento: o erro na escolha do assunto é da empresa e a taxa remunerou atividade estatal efetivamente exercida; não cabe reaproveitar.",
+   "votos": [
+    {
+     "diretor": "não identificado",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:19:30",
+     "confianca": "baixa",
+     "justificativa": "Erro de peticionamento é da empresa; taxa já remunerou a análise realizada"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:20:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator (resposta não captada na legenda)",
+     "ts": "0:20:03",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:20:06",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.1.7.2-3.1.7.5",
+   "ts": "0:20:38",
+   "processo": "quatro recursos (legenda: processo matriz 25351.050147/2003)",
+   "interessado": "MSD/MSF S.A.; MF Sigma Pharma Ltda.; MF Farma Ltda.; Germed Farmacêutica Ltda. (nomes incertos na legenda)",
+   "assunto": "Quatro recursos contra indeferimento de petições pós-registro de medicamento genérico amoxicilina comprimido revestido (alteração de rota de síntese, especificações, métodos analíticos e processo de produção; perfil de dissolução comparativo), com sustentação oral",
+   "tema": [
+    "recurso administrativo",
+    "pós-registro de medicamento",
+    "medicamento genérico",
+    "amoxicilina",
+    "risco de desabastecimento",
+    "sustentação oral",
+    "Lei 13.411"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade (conhecer e dar provimento; retorno à Gerência de Medicamentos Genéricos para avaliar o novo perfil de dissolução)",
+   "resumo_voto": "Após sustentação oral da representante da empresa (Ana Luiza), o relator apontou tratamento divergente de petições semelhantes do mesmo fármaco e da mesma empresa (seis retratações deferidas) e votou por razoabilidade e uniformidade, sem tratar o esclarecimento como descumprimento de exigência.",
+   "votos": [
+    {
+     "diretor": "não identificado",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "0:31:20",
+     "confianca": "baixa",
+     "justificativa": "Razoabilidade e uniformidade; esclarecimento de exigência não é descumprimento; documento já constava do processo, não é documento novo"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:32:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator (resposta não captada na legenda)",
+     "ts": "0:32:21",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:32:24",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.1",
+   "ts": "0:32:54",
+   "processo": "não identificado na legenda",
+   "interessado": "Bionatus Laboratório Botânico Ltda.",
+   "assunto": "Recursos contra indeferimento de renovação de registro de medicamento fitoterápico (Biogestil, cápsula gelatinosa dura): cromatografia, método de teor, enquadramento como produto tradicional, rotulagem, contaminantes microbiológicos, solvente extrator",
+   "tema": [
+    "recurso administrativo",
+    "registro de fitoterápicos",
+    "renovação de registro",
+    "produto tradicional fitoterápico"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade (conhecer e dar provimento; retorno dos processos à área técnica)",
+   "resumo_voto": "Relator entendeu que os motivos do indeferimento poderiam ser sanados ou esclarecidos por exigência técnica, que a área não questionou o enquadramento do produto e que o solvente não foi alterado.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "0:44:30",
+     "confianca": "media",
+     "justificativa": "Pontos do indeferimento poderiam ser esclarecidos por exigência; enquadramento não foi questionado; solvente álcool 60 por cento é água e álcool"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:45:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:45:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator (condutor da sessão)",
+     "ts": "0:45:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.2",
+   "ts": "0:45:41",
+   "processo": "não identificado na legenda",
+   "interessado": "Nestlé Brasil Ltda.",
+   "assunto": "Recurso contra indeferimento de avaliação de alegação de propriedade funcional do probiótico Lactobacillus paracasei NCC 2461 em bebidas lácteas; sustentação oral",
+   "tema": [
+    "recurso administrativo",
+    "alimentos",
+    "probióticos",
+    "alegação de propriedade funcional",
+    "sustentação oral"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade (conhecer e negar provimento)",
+   "resumo_voto": "Relator concluiu que os estudos clínicos apresentados não comprovam eficácia nas doses propostas (um estudo sem efeito para a cepa; outro com controle e dose inadequados); aprovações anteriores seguiram critérios distintos.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:59:50",
+     "confianca": "media",
+     "justificativa": "Segurança não é questionada, mas falta comprovação de eficácia; estudos com controle e dose inadequados; aprovação anterior com critérios diferentes"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:00:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator (legenda traz «não acompanha», provável erro)",
+     "ts": "1:00:54",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator (condutor da sessão)",
+     "ts": "1:00:57",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muito ruído: nomes, números de processo e itens podem estar errados; ids de itens são aproximados.",
+  "Quem conduz a sessão e relata os destaques iniciais não é nomeado; mandatos.json indica William Dib como Diretor-Presidente, mas a fala distingue o condutor de Dib (Dib recebe a palavra para relatar e é consultado nos votos); por isso condutor e relator ficam como não identificado.",
+  "Alessandra Soares aparece como presente nesta parte (na parte 1 estava ausente em missão); Renato Porto não participou.",
+  "No item 3.3.2 a legenda traz Alessandra «não acompanha»; resultado informado como unanimidade, tratado como erro de legenda.",
+  "Votos de William Dib nos destaques 3.1.x são inferidos (resposta não captada).",
+  "Minutos de votos de quem apenas acompanha são aproximados."
+ ]
+}
