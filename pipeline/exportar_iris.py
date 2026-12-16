@@ -69,8 +69,9 @@ def links_doc(ag):
     import json as _j; J = _j.load(open(f))
     R = [r for r in J.get("reunioes", []) if r.get("url")]
     por_num = {(str(r.get("numero")), r.get("data")): (r["url"], r.get("tipo") or "documento") for r in R}
-    datas = collections.Counter(r.get("data") for r in R)
-    por_data = {r.get("data"): (r["url"], r.get("tipo") or "documento") for r in R if datas[r.get("data")] == 1}
+    R2 = [r for r in R if r.get("na_base") is not False]  # documento «só documento» (outra reunião sem vídeo) nunca casa por data
+    datas = collections.Counter(r.get("data") for r in R2)
+    por_data = {r.get("data"): (r["url"], r.get("tipo") or "documento") for r in R2 if datas[r.get("data")] == 1}
     return por_num, por_data, J.get("indice") or ""
 
 def atas_extra(ag):
@@ -98,7 +99,7 @@ def docs_ano(ag):
 
 MOTIVO_DOC = {"antt": "atas/pautas baixadas no Mac (portal.antt.gov.br) só de mai–dez (1032ª em diante); jan–abr não localizadas; a ANTT não publica deliberações avulsas da reunião de diretoria",
               "aneel": "www2.aneel.gov.br recusa a conexão até no Mac; atas só no SEI",
-              "anac": "gov.br com anti-robô; nenhum documento achado (nem no Mac)",
+              "anac": "páginas do sistema Santos Dumont (pauta + deliberação por item) baixadas no Mac; 1ª, 2ª, 5ª e 6ª presenciais e 1ª eletrônica sem página",
               "anatel": "gov.br com anti-robô; nenhum documento achado (nem no Mac)",
               "ans": "só pautas publicadas (sem atas)",
               "ana": "atas publicadas no gov.br são de 2025; 2026 só índice e 1 despacho de resultado",
