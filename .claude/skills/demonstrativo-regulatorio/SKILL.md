@@ -21,3 +21,9 @@ Tudo aberto; **só a previsão de voto fica de fora** (é parte do serviço). Se
 - Conferência antes de enviar: `checar_documento.py`, `auditar_falas.py`, `confere_links.py`, agentes `conferente-recorte`, `conferente-contagens`, `conferente-pessoas`, depois `conferente-final` (skill `entrega-em-rodadas`). Corrigir no gerador, não no PDF.
 - `empresa.json`: nome, aliases, agencias, setor, logo, foto_capa, `regex_entidade`, `regex_tema` (usado nas decisões do tema), `regex_excluir` (veja `recorte-entidade`).
 - Termine com «Cobertura desta resposta».
+
+## Duas agências e prospect não regulado (dez/2026, caso EPE: ANEEL + ANP)
+- `empresa.json` com `"por_agencia": {"anp": {...}}` (chaves que valem só para uma agência: `modo_tema`, `regex_tema`, `incluir_se_parte`, `n_decididos`, `assunto_max`, `recorte_texto`).
+- Rode a 2ª agência com `--exportar-secoes x.json` e a 1ª com `--importar-secoes x.json`: um só PDF, seções numeradas em sequência, coberturas lado a lado.
+- `"paginas_extras": [{secao, titulo, antes, tabela{cab,linhas,larg}, corpo, rodape, ag}]` entram antes de «O que você recebe depois» (ex.: página de receita para a EPE).
+- `"substituir"` troca «empresa» pelo nome da entidade e tira «legenda/transcrição» do texto do documento; `"eyebrow"` muda a linha da capa.
