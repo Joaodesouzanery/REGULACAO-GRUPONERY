@@ -8,7 +8,7 @@ from pdf_leve import leve_html, leve_pdf
 E = html.escape
 AZUL, AZUL2, LILAS, TINTA, CINZA, FIO, NEVOA = "#003B4C", "#0F5468", "#BCCFFF", "#0B1A20", "#6B7780", "#D5DCE0", "#F2F5F7"
 TONS = ["#003B4C", "#2E6475", "#5E8C9A", "#93B3BE", "#C7D6DC", "#E6EDF0"]  # escala monocromática para gráficos
-SETOR_AG = {"antaq": "portos", "antt": "rodovias", "anm": "mineracao", "aneel": "energia", "ana": "agua", "anp": "petroleo_gas", "anatel": "telecom"}
+SETOR_AG = {"antaq": "portos", "antt": "rodovias", "anm": "mineracao", "aneel": "energia", "ana": "agua", "anp": "petroleo_gas", "anatel": "telecom", "anvisa": "saude"}
 def corte(t, n):
     """corta no fim de frase (se houver depois de 60% do limite) ou de palavra, com reticências; fecha parênteses abertos."""
     t = str(t or "")

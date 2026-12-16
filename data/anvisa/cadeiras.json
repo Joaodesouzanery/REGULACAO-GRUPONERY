@@ -1,0 +1,199 @@
+{
+ "_nota": "Controle da diretoria da ANVISA por cadeira (dez/2026), montado de data/anvisa/mandatos.json: Diretor-Presidente + 4 diretorias. A numeração oficial (1ª a 5ª Diretoria) mudou várias vezes; a sequência de substitutos de 2023–2025 está marcada a_confirmar.",
+ "cadeiras": [
+  {
+   "cadeira": "Diretoria-Geral",
+   "cadeira_oficial": "Diretor-Presidente",
+   "ocupantes": [
+    {
+     "nome": "Antonio Barra Torres",
+     "nome_chave": "Antonio Barra Torres",
+     "tipo": "titular",
+     "inicio": "2020-11-05",
+     "fim_legal": "2024-12-21",
+     "posse": null,
+     "saida": "2024-12-21",
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": []
+    },
+    {
+     "nome": "Rômison Rodrigues Mota",
+     "nome_chave": "Rômison Mota",
+     "tipo": "interino (DG)",
+     "inicio": "2024-12-22",
+     "fim_legal": null,
+     "posse": null,
+     "saida": "2025-08-28",
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": []
+    },
+    {
+     "nome": "Leandro Pinheiro Safatle",
+     "nome_chave": "Leandro Safatle",
+     "tipo": "titular",
+     "inicio": "2025-08-29",
+     "fim_legal": "2029-12-21",
+     "posse": null,
+     "saida": null,
+     "decreto": "Decretos de 28/08/2025 (DOU 29/08/2025)",
+     "a_confirmar": true,
+     "fontes": [
+      "https://www.in.gov.br/web/dou/-/decretos-de-28-de-agosto-de-2025-651773350"
+     ]
+    }
+   ]
+  },
+  {
+   "cadeira": "Diretoria 2",
+   "cadeira_oficial": "2ª, depois 3ª Diretoria",
+   "ocupantes": [
+    {
+     "nome": "Meiruze Sousa Freitas",
+     "nome_chave": "Meiruze Freitas",
+     "tipo": "titular",
+     "inicio": "2020-11-04",
+     "fim_legal": "2024-12-12",
+     "posse": null,
+     "saida": "2024-12-12",
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": []
+    },
+    {
+     "nome": "Frederico Augusto de Abreu Fernandes",
+     "nome_chave": "Frederico Fernandes",
+     "tipo": "substituto",
+     "inicio": "2024-12-13",
+     "fim_legal": null,
+     "posse": null,
+     "saida": "2025-08-28",
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": []
+    },
+    {
+     "nome": "Daniela Marreco Cerqueira",
+     "nome_chave": "Daniela Marreco",
+     "tipo": "titular",
+     "inicio": "2025-08-29",
+     "fim_legal": "2029-12-12",
+     "posse": null,
+     "saida": null,
+     "decreto": "Decretos de 28/08/2025 (DOU 29/08/2025)",
+     "a_confirmar": true,
+     "fontes": [
+      "https://www.in.gov.br/web/dou/-/decretos-de-28-de-agosto-de-2025-651773350"
+     ]
+    }
+   ]
+  },
+  {
+   "cadeira": "Diretoria 3",
+   "cadeira_oficial": "5ª Diretoria",
+   "ocupantes": [
+    {
+     "nome": "Alex Machado Campos",
+     "nome_chave": "Alex Campos",
+     "tipo": "titular",
+     "inicio": "2020-11-05",
+     "fim_legal": "2025-03-31",
+     "posse": null,
+     "saida": "2023-09-01",
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": []
+    },
+    {
+     "nome": "Danitza Passamai Rojas Buvinich",
+     "nome_chave": "Danitza Buvinich",
+     "tipo": "substituto",
+     "inicio": "2023-11-30",
+     "fim_legal": null,
+     "posse": null,
+     "saida": "2025-08-28",
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": []
+    },
+    {
+     "nome": "Thiago Lopes Cardoso Campos",
+     "nome_chave": "Thiago Campos",
+     "tipo": "titular",
+     "inicio": "2025-08-29",
+     "fim_legal": "2030-03-31",
+     "posse": null,
+     "saida": null,
+     "decreto": "Decretos de 28/08/2025 (DOU 29/08/2025)",
+     "a_confirmar": true,
+     "fontes": [
+      "https://www.in.gov.br/web/dou/-/decretos-de-28-de-agosto-de-2025-651773350"
+     ]
+    }
+   ]
+  },
+  {
+   "cadeira": "Diretoria 4",
+   "cadeira_oficial": "4ª Diretoria",
+   "ocupantes": [
+    {
+     "nome": "Rômison Rodrigues Mota",
+     "nome_chave": "Rômison Mota",
+     "tipo": "titular",
+     "inicio": "2021-07-20",
+     "fim_legal": "2025-12-19",
+     "posse": null,
+     "saida": "2025-12-19",
+     "decreto": "Decreto de 19/07/2021 (DOU)",
+     "a_confirmar": true,
+     "fontes": []
+    },
+    {
+     "nome": "Marcelo Mario Matos Moreira",
+     "nome_chave": "Marcelo Moreira",
+     "tipo": "substituto",
+     "inicio": "2025-12-20",
+     "fim_legal": null,
+     "posse": null,
+     "saida": null,
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "cadeira": "Diretoria 5",
+   "cadeira_oficial": "diretoria de Daniel Meirelles (3ª, 5ª, 2ª e hoje 4ª na numeração oficial)",
+   "ocupantes": [
+    {
+     "nome": "Cristiane Rose Jourdan Gomes",
+     "nome_chave": "Cristiane Gomes",
+     "tipo": "titular",
+     "inicio": "2020-11-05",
+     "fim_legal": "2022-07-24",
+     "posse": null,
+     "saida": "2022-04-23",
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": []
+    },
+    {
+     "nome": "Daniel Meirelles Fernandes Pereira",
+     "nome_chave": "Daniel Meirelles",
+     "tipo": "titular",
+     "inicio": "2022-07-25",
+     "fim_legal": "2027-07-24",
+     "posse": null,
+     "saida": null,
+     "decreto": "Decretos de 25/04/2022 (DOU)",
+     "a_confirmar": true,
+     "fontes": [
+      "https://www.in.gov.br/web/dou/-/decretos-de-25-de-abril-de-2022-394914132"
+     ]
+    }
+   ]
+  }
+ ]
+}

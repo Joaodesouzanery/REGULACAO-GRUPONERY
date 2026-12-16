@@ -233,7 +233,14 @@ for i in ITS[:80]:
     v = fala(i, 3)
     if not (v and RXE.search(v["trecho"])):   # prefere o trecho que nomeia a entidade, se houver um com pontuação suficiente
         v = max([x for x in map(janela, c.execute("select * from votos where item_id=? and trecho is not null and trecho!=''", (i["id"],))) if RXE.search(x["trecho"]) and pontos(x, i) >= 3], key=lambda x: pontos(x, i), default=v)
-    if v and (RXE.search(v["trecho"]) or (SO_TEMA and len(v["trecho"]) >= 50)): cand.append((pontos(v, i), i["data"], i, v))
+    _rc = EMP.get("recortar_trecho"); _rc = [_rc] if isinstance(_rc, str) else (_rc or [])
+    if not (v and any(re.search(r_, v["trecho"]) for r_ in _rc)):   # recorte configurado: procura entre todos os votos do item
+        v = next((x for x in c.execute("select * from votos where item_id=? and trecho is not null and trecho!=''", (i["id"],)) for r_ in _rc if re.search(r_, x["trecho"])), v)
+    for r_ in _rc:   # recorta a frase limpa dentro de um trecho com ruído (texto literal da fala)
+        if v and re.search(r_, v["trecho"]):
+            v = dict(v); v["_pts"] = 9; _m = re.search(r_, v["trecho"]); v["trecho"] = _m.group(1) if _m.re.groups else _m.group(0); break
+    if v and EMP.get("excluir_trecho") and re.search(EMP["excluir_trecho"], v["trecho"], re.I): continue   # trecho com ruído da fala (configurado por empresa)
+    if v and (RXE.search(v["trecho"]) or (SO_TEMA and len(v["trecho"]) >= 50)): cand.append(((v["_pts"] if isinstance(v, dict) and "_pts" in v else pontos(v, i)), i["data"], i, v))
 falas = []
 for _, _, i, v in sorted(cand, key=lambda x: (x[0], x[1]), reverse=True)[:2]:
     falas.append(d.citacao(corta(v["trecho"], 260), v["diretor"], f'{sessao(i)} · {fmtd(i["data"])}', minuto(i, v)))
