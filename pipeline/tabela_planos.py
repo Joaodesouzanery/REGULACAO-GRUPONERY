@@ -81,10 +81,10 @@ linhas_md += ["", "Boletim mensal (5 perguntas): Ouro e Platinum no plano; add-o
               "| **Terça a sexta** | Fluxo normal: enviar os documentos de cada cliente nas datas combinadas; alertas pré-pauta no dia da reunião. |",
               "| **Dia 1 do mês** | Checagem de mandatos/DOU, boletins mensais, pacote mensal (`bash pipeline/pacote_mensal.sh`). |", "",
               "## 7. Inconsistências e pontos a decidir", "",
-              "- **Radar no Bronze:** a tabela de semanas do Bronze não traz o Radar; ele aparece como add-on R$ 500/mês. Prata, Ouro e Platinum têm Radar toda semana. Confirmar se é isso mesmo.",
+              "- **Radar no Bronze (confirmado em 18/12/2026):** o Bronze não traz o Radar semanal; ele é add-on de R$ 500/mês. Prata, Ouro e Platinum têm Radar toda semana.",
               "- **Documentos ainda não portados** para o padrão atual (`design.py`): Radar em 7 páginas, Alerta pré-pauta, Decisões do tema, Monitoramento em 8 blocos. **A criar:** Agências estaduais (ARTESP sem coleta).",
               "- **Raio-X** conta 1 página por processo: o Platinum, com 25 processos, produz 25 páginas por ciclo; a conferência é o gargalo (3 conferentes + auditor + conferente final por documento).",
-              "- **Prata «Decisões do tema»** e **Ouro/Platinum «Decisões do tema»:** a distribuição por cota está «a confirmar» em `PRODUTO_COTAS_DOCUMENTOS.md`.",
+              "- **«Decisões do tema» (confirmado em 18/12/2026):** Ouro e Platinum não incluem; fica como está na tabela de semanas.",
               "- **Preços antigos:** `precos.md` (Monitor R$ 18 mil, Inteligência, Estratégico R$ 85 mil) e `modelo_comercial.md` (Essencial R$ 6 mil, Profissional R$ 15 mil, Completo R$ 22–25 mil) contradizem as cotas; marcados como substituídos.",
               "- **Estimativa de custo** (horas a R$ 220/h, IA a preço de lista): ver `proposta_pacotes_docx.py` (cronograma Lobo de Rizzo/Axia); medir no primeiro mês real."]
 os.makedirs("docs", exist_ok=True)

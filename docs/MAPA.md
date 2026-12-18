@@ -116,6 +116,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `provas_mandatos.py` | Provas dos mandatos: para cada diretor, TODOS os links que sustentam as datas (DOU na página certa, Senado, agência, imprensa, PDF IRIS). Zero token. Saída: documentos/agencias/provas_mandatos.csv e… |
 | `quadro_agencias.py` | QUADRO COMPARATIVO das 12 agências: coleta, texto, análise, o que falta, última coleta, mandatos e calendário. Skill quadro-agencias. Grava documentos/agencias/quadro_agencias.md e .csv… |
 | `qualidade_lib.py` | Taxas da conferência cega lidas dos arquivos agencias/<ag>/qualidade/conferencia_*.md (nada escrito à mão). Usado por cobertura_resposta.py, consulta.py (ficha) e dossie_entidade.py. Formato dos .md:… |
+| `quorum_agencias.py` | Quórum, vacâncias e empates nas agências: o que a base de votos mostra (somente leitura). Uso: python3 pipeline/quorum_agencias.py [--desde 2023-01-01] [--md documentos/agencias/quorum_medido.md] Por… |
 | `radar.py` | Radar de Previsibilidade Regulatória — monitoramento contínuo de um cliente (1–2 páginas + resumo para e-mail). Quatro sinais + agenda, só FATOS com fonte (skill previsibilidade-regulatoria): 0.… |
 | `raio_x.py` | Atalho: python3 pipeline/raio_x.py clientes/<x>/<pasta> (= pipeline/monitoramento.py <pasta> raio_x) |
 | `reclassificar_unanimidade.py` | Reclassifica «unanimidade» sem base na legenda (regra de dez/2026, ANEEL clipes de 2018). Uso: python3 pipeline/reclassificar_unanimidade.py <ag> <lista_ids.txt> [--aplicar] Item cujo resultado diz… |
