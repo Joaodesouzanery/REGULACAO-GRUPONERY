@@ -189,6 +189,47 @@ def csvtxt(lst, campos):
     b = io.StringIO(); w = csv.DictWriter(b, fieldnames=campos); w.writeheader(); w.writerows(lst); return b.getvalue()
 
 dl = [dict(agencia=k[0], nome=k[1], **(v or dict(cargo="", inicio="", fim=""))) for k, v in sorted(dirs.items())]
+
+def reunioes_ano():
+    """Uma linha por reunião colegiada do ano: com votos (vídeo), só documento (ata/pauta) ou ainda sem análise, com confiança e motivo."""
+    import json as _j
+    nvot = collections.Counter(v["deliberacao_id"] for v in votos)
+    por = collections.OrderedDict()
+    for d_ in delib:
+        k = (d_["agencia"], d_["data"], d_["reuniao"])
+        r = por.setdefault(k, dict(agencia=d_["agencia"], data=d_["data"], reuniao=d_["reuniao"], deliberacoes=0, votos=0, link_video="", link_documento="", tipo_documento="", origem=set()))
+        r["deliberacoes"] += 1; r["votos"] += nvot.get(d_["id"], 0); r["origem"].add(d_["origem"])
+        if d_["link_video"] and not r["link_video"]: r["link_video"] = d_["link_video"].split("&t=")[0]
+        if d_["link_documento"] and (not r["link_documento"] or r["tipo_documento"] == "indice"): r["link_documento"], r["tipo_documento"] = d_["link_documento"], d_["tipo_documento"]
+    out = []
+    for r in por.values():
+        o = r.pop("origem")
+        if "video" in o: r["situacao"], r["confianca"] = "analisada em vídeo, com votos por diretor", "alta" if r["tipo_documento"] not in ("", "indice") else "média (sem ata da própria reunião)"
+        else: r["situacao"], r["confianca"] = "só documento oficial (ata/pauta), sem votos por diretor", "média (leitura automática do PDF)"
+        r["motivo"] = "" if r["tipo_documento"] not in ("", "indice") else ("a agência só publica índice do ano" if r["tipo_documento"] == "indice" else "documento oficial não localizado")
+        out.append(r)
+    _ja = {(r["agencia"], r["data"], str(r["reuniao"])) for r in out}
+    for ag in TODAS:
+        for r_ in docs_ano(ag):
+            if r_.get("na_base") is not False or (ag.upper(), r_.get("data"), str(r_.get("numero") or "")) in _ja: continue
+            out.append(dict(agencia=ag.upper(), data=r_.get("data") or "", reuniao=r_.get("numero") or "", deliberacoes=0, votos=0, link_video="", link_documento=r_["url"], tipo_documento=r_.get("tipo") or "documento",
+                            situacao="só documento oficial (ata/pauta), sem votos por diretor", confianca="média (só o documento; sem vídeo analisado)", motivo="reunião sem vídeo analisado na base (ex.: ANAC eletrônica)"))
+    for ag in TODAS:
+        D = pasta(ag)
+        if not os.path.exists(f"{D}/videos.jsonl"): continue
+        V = [_j.loads(l) for l in open(f"{D}/videos.jsonl") if l.strip()]
+        an = {os.path.basename(f).split(".")[0] for f in glob.glob(f"{D}/analise/*.analise.json")}
+        sl = {_j.loads(l).get("id") for l in open(f"{D}/sem_legenda.jsonl") if l.strip()} if os.path.exists(f"{D}/sem_legenda.jsonl") else set()
+        for v in V:
+            if v.get("tipo") != "diretoria" or v.get("duplicata_de") or str(v.get("data") or "")[:4] != ANO or v["id"] in an: continue
+            mot = "sem legenda (Whisper no Mac)" if v["id"] in sl else ("texto ainda não analisado" if glob.glob(f"{D}/transcricoes/{v['id']}*") else "legenda ainda não baixada")
+            out.append(dict(agencia=ag.upper(), data=v["data"], reuniao="", deliberacoes=0, votos=0, link_video=f"https://www.youtube.com/watch?v={v['id']}", link_documento="", tipo_documento="",
+                            situacao="no canal, ainda sem análise", confianca="sem dados", motivo=mot))
+    return sorted(out, key=lambda r: (r["agencia"], r["data"] or ""), reverse=False)
+
+REUN = reunioes_ano()
+CAMPOS_REUN = ["agencia", "data", "reuniao", "situacao", "confianca", "deliberacoes", "votos", "link_video", "link_documento", "tipo_documento", "motivo"]
+
 SCHEMA = """-- IRIS Regulação · gostinho (deliberações + votos). Postgres/Supabase.
 create table if not exists agencias (sigla text primary key, ano int, situacao text, reunioes int, deliberacoes int, primeira date, ultima date,
   reunioes_no_canal int, analisadas int, faltam int, motivo_faltam text, com_link_documento int,
@@ -225,6 +266,7 @@ Gerado em {hoje} pelo Grupo Nery. Só **deliberações de diretoria de {ANO}** e
 | agencias.csv | {len(ags)} |
 | diretores.csv | {len(dl)} |
 | deliberacoes.csv | {len(delib)} |
+| reunioes_{ANO}.csv | {len(REUN)} |
 | votos.csv | {len(votos)} |
 
 ## Como carregar no Supabase
@@ -240,6 +282,9 @@ Gerado em {hoje} pelo Grupo Nery. Só **deliberações de diretoria de {ANO}** e
 - `link_video`: vídeo público da reunião no minuto do item (`&t=segundos`); vazio nos itens de origem `ata`.
 - `resultado`: aprovado / negado / retirado / vista / adiado / outro / nao_informado (normalizado).
 - `voto`: relator / acompanha / diverge / vista / vencido / revisor_acompanha / revisor_diverge / nao_votou / outro.
+
+## reunioes_{ANO}.csv (lista completa das reuniões colegiadas)
+Uma linha por reunião de diretoria do ano, **inclusive as que ainda não têm análise**: `situacao` (analisada em vídeo com votos / só documento oficial / no canal, ainda sem análise), `confianca` (alta = vídeo analisado e ata/pauta da própria reunião; média = só vídeo sem ata, ou só PDF lido automaticamente; sem dados = ainda não analisada), links do vídeo e do documento, e `motivo` da lacuna.
 
 ## Por agência ({ANO})
 `% doc` = deliberações com documento oficial da própria reunião (não conta o índice do ano); `% vídeo` = com vídeo no minuto.
@@ -281,6 +326,7 @@ with zipfile.ZipFile(saida, "w", zipfile.ZIP_DEFLATED) as z:
     z.writestr("diretores.csv", csvtxt(dl, ["agencia", "nome", "cargo", "inicio", "fim"]))
     z.writestr("deliberacoes.csv", csvtxt(delib, list(delib[0].keys()) if delib else ["id"]))
     z.writestr("votos.csv", csvtxt(votos, ["deliberacao_id", "agencia", "diretor", "voto"]))
+    z.writestr("reunioes_%s.csv" % ANO, csvtxt(REUN, CAMPOS_REUN))
     z.writestr("schema.sql", SCHEMA); z.writestr("README.md", README)
     if a.com_pdfs:
         _por = collections.defaultdict(list)

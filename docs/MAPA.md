@@ -85,6 +85,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `monitor_8blocos.py` | Documento «Monitoramento de processos: os 8 blocos» para 1–3 processos de um cliente (padrão Grupo Nery, página cheia). Blocos: 1 visão geral · 2 mapeamento · 3 inteligência de prazo · 4 agenda · 5… |
 | `monitoramento.py` | Monitoramento de Processos: documentos 3 e 4 do pacote (mesmo visual do relatório em painel). raio_x → «Raio-X dos Processos» (blocos 1 Visão geral, 2 Mapeamento, 3 Prazo, 8 Visão do cliente) agenda… |
 | `monitorar.sh` | Monitor (Mac, sábado 08:00 pelo agendamento): coleta rápida de TODAS as agências da fila + pautas/calendários/consultas (bruto) e envia ao GitHub. Uso manual: bash pipeline/monitorar.sh Agendar: bash… |
+| `normas_indexar.py` | Indexa as normas do DOU (data/normas/<ag>/indice.jsonl + .txt) num banco SEPARADO e pequeno: data/normas/normas.db (FTS5). Fora do regulacao.db de propósito (não pesa nele). Regerável: python3… |
 | `notas_cliente.py` | Notas «O que observar» para o cliente (skill notas-ao-cliente) e placar de cada decisão. Regra: só aparece o que se aplica aos processos/agenda daquele cliente; no máximo 5 notas, ordenadas por… |
 | `organizar.py` | Gera a árvore organizada agencias/<agencia>/ a partir de data/ (fonte de trabalho). Idempotente: apaga e recria (exceto agencias/<ag>/qualidade/). Uso: python3 pipeline/organizar.py [antt] (rodar… |
 | `pacote_boletim.py` | Dados do Boletim mensal do pacote «cliente completo» (docs/PACOTE_CLIENTE_SPEC.md, 04/12/2026). Biblioteca sem argv: o gerador de páginas é pipeline/boletim.py. Agnóstico de agência; nenhum número… |
@@ -135,6 +136,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `senado_indicacoes.py` | Indicações de diretores de agências reguladoras federais ao Senado (MSF = mensagens do Presidente da República). Fonte única: Dados Abertos do Senado (público, abre da nuvem e do Mac): lista do ano… |
 | `similares.py` | Casos semelhantes (Proposta 2, bloco 7): os N itens da base mais parecidos com um texto (assunto de pauta, resumo de processo), por busca textual ponderada (FTS5/bm25) + bônus por tema e empresa.… |
 | `split.py` | — |
+| `tabela_planos.py` | Tabela única de planos (cotas), documentos e valores → docs/PLANOS_E_DOCUMENTOS.md e .xlsx. Lê PACOTES, ADDON, MAPEAMENTO, EXTRAS, DOCS e SEMANAS de pipeline/proposta_pacotes_docx.py SEM importá-lo… |
 | `temas_mes.py` | Documento 2 do pacote «cliente completo»: «Temas mais votados do mês» de uma agência (7 páginas, docs/PACOTE_CLIENTE_SPEC.md). capa com KPIs do mês · 01 temas mais votados (barras, n) · 02 resultado… |
 | `tirar_fundo.py` | Tira o fundo de logos/imagens (fundo uniforme) e grava versões transparentes, recortadas justo: <nome>_semfundo.png logo colorido sem fundo (para páginas claras) [fundo claro/liso: modo padrão]… |
 | `transparencia.py` | Quadro comparativo de transparência e facilidade das agências (skill transparencia-agencias). Lê data/<ag>/transparencia.json (notas do agente auditor-transparencia) + números da base e escreve… |

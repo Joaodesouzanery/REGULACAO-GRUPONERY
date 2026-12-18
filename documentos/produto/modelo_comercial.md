@@ -1,3 +1,5 @@
+> **SUBSTITUÍDO (18/12/2026):** os valores válidos são as cotas Bronze/Prata/Ouro/Platinum em `docs/PLANOS_E_DOCUMENTOS.md`. Este arquivo fica como histórico.
+
 # Modelo comercial (sugestão para discutir)
 
 ## Preços — venda só por parceiro revendedor (50/50)

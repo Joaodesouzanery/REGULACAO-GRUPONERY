@@ -7,6 +7,9 @@ O agendamento roda sozinho todo **sábado às 08:00**, se o Mac estiver ligado. 
 cd ~/REGULACAO-GRUPONERY && git pull && bash pipeline/instalar_agendamento_mac.sh
 ```
 
+## Semana de trabalho (18/12/2026)
+**Sábado** coleta no Mac (`monitorar.sh`: pautas, consultas e vídeos novos das 12 agências) e, no chat, «rodei o sábado» → análise das reuniões novas, `quadro_agencias.py`, `pendencias.py`. **Domingo** produção dos documentos da semana de cada cliente. **Segunda** conferência leve (`auditar_falas`, auditor, conferente final) e envio dos documentos da semana 1. **Terça a sexta** entregas por cliente e alertas pré-pauta no dia. Quem recebe o quê em cada semana: `docs/PLANOS_E_DOCUMENTOS.md` (gerado por `pipeline/tabela_planos.py`). O `coletar_todas.sh` cobre ANTT, ANM, ANTAQ, ANEEL, ANP, ANA, ANAC, ANATEL, ANVISA, ANS, ANPD e ANCINE.
+
 ## 1. Toda semana: só o que é novo (agências já completas)
 ```bash
 cd ~/REGULACAO-GRUPONERY && git pull && caffeinate -i bash pipeline/monitorar.sh

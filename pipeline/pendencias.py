@@ -8,11 +8,14 @@ print(f"# Pendências — {H:%d/%m/%Y}")
 print("- ⭐ LEMBRETE COMERCIAL: ANEEL e ANP têm porta grande de mercado (comprador já identificado) — qualidade máxima (skill qualidade-maxima): conferência cega, auditor em toda entrega, fotos oficiais em alta.")
 for _ag in ("aneel", "anp"):
     if not os.path.exists(f"data/{_ag}/regulacao.db"): print(f"- {_ag.upper()}: base ainda não montada → skill nova-agencia-energia")
-for ag, d in (("antt", "data"), ("anm", "data/anm"), ("antaq", "data/antaq"), ("aneel", "data/aneel")):
+TODAS = ("antt", "aneel", "antaq", "anm", "anp", "ana", "anac", "anatel", "anvisa", "ans", "anpd")  # as mesmas do quadro_agencias.py
+for ag in TODAS:
+    d = "data" if ag == "antt" else f"data/{ag}"
+    if not os.path.exists(f"{d}/videos.jsonl"): continue
     u = ultimo_commit(f"{d}/transcricoes")
     if u and (H - u).days > 7: print(f"- {ag.upper()}: última coleta do Mac em {u:%d/%m} ({(H-u).days} dias) → rodar no Mac: caffeinate -i bash pipeline/coletar_todas.sh")
     V = [json.loads(l) for l in open(f"{d}/videos.jsonl")] if os.path.exists(f"{d}/videos.jsonl") else []
-    V = [v for v in V if not v.get("data") or v["data"] >= "2018-01-01"]  # recorte 2018+
+    V = [v for v in V if not v.get("data") or v["data"] >= ("2019-01-01" if ag == "aneel" else "2018-01-01")]  # recorte do quadro: 2018+ (ANEEL 2019+; clipes de 2018 fora)
     sem = [v for v in V if v["tipo"] == "diretoria" and not v.get("duplicata_de") and not os.path.exists(f"{d}/transcricoes/{v['id']}.json")]
     nao = [v for v in V if v["tipo"] == "diretoria" and not v.get("duplicata_de") and os.path.exists(f"{d}/transcricoes/{v['id']}.json") and not os.path.exists(f"{d}/analise/{v['id']}.analise.json")]
     if sem: print(f"- {ag.upper()}: {len(sem)} reuniões sem texto (legenda/Whisper no Mac)")

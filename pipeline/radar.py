@@ -116,11 +116,25 @@ for ag in CFG["agencias"]:
     cp = [x for x in lista_obj(f"{Dd(ag)}/consultas.json") if (x.get("fim") or "") >= H and (toca_it(x.get("interessado", ""), f"{x.get('titulo', '')} {x.get('tema', '')}") if EMP else toca(f"{x.get('titulo', '')} {x.get('tema', '')}"))]
     if cp: ALERTAS.append(f"{ag.upper()}: {len(cp)} consulta(s) pública(s) aberta(s) no seu tema")
     cp_html = d.tabela(["Consulta", "Tema", "Prazo para contribuir", "Link"], [[E(x.get("numero", "")), E(d.corte(x.get("titulo", ""), 120)), fmtd(x.get("fim")), f"<a href='{x.get('url', '')}'>abrir</a>"] for x in cp]) if cp else ("<p>Nenhuma consulta aberta no seu tema.</p>" if os.path.exists(f"{Dd(ag)}/consultas.json") else "<p>Consultas públicas: acompanhamento ainda não disponível nesta demonstração.</p>")
+    # 5. normas do Diário Oficial que citam o tema (data/normas/normas.db; só atos normativos, últimos 30 dias)
+    try:
+        import normas_indexar as NI
+        _pat = (EMP.get("regex_entidade") if EMP else None) or CFG["temas"].get(ag)
+        nm = NI.busca(_pat, ag=ag, dias=30, so_normas=True, limite=3) if _pat else []
+    except Exception:
+        nm = None
+    if nm:
+        ALERTAS.append(f"{ag.upper()}: {len(nm)} norma(s) no Diário Oficial citam o seu tema (30 dias)")
+        nm_html = d.tabela(["Data", "Ato", "Cita", "Link"], [[fmtd(x["data"]), E(d.corte(x["identifica"], 70)), E(x["achado"][:40]), f"<a href='{x['url']}'>DOU</a>"] for x in nm])
+    else:
+        nm_html = "<p>Nenhuma norma no Diário Oficial citou o seu tema nos últimos 30 dias.</p>" if nm is not None else "<p>Normas do Diário Oficial: acompanhamento ainda não disponível.</p>"
     # retiradas e consultas lado a lado: nada passa do pé da página
     corpo = (d.grade(d.conceito("", "Agenda", "", texto=ag_html), d.conceito("", "Sucessão de diretoria", "", texto=suc_html), cols=2)
              + d.grade("<div><h3>Retiradas de pauta e vistas (30 dias)</h3>" + ret_html + "</div>", "<div><h3>Consultas públicas abertas</h3>" + cp_html + "</div>", cols=2)
              + "<h3>Prazo real × esperado</h3>" + pr_html)
     BLOCOS.append(d.tecnica(f"Radar · {fmtd(H)}", f"{ag.upper()}: o que mudou e o que vem", corpo, ag, "Só fatos com fonte: pautas, calendário, reuniões gravadas e Diário Oficial. Prazos: mediana dos processos parecidos que passaram por mais de uma sessão (durações de 0–1 dia, mesma sessão ou duplicata, ficam fora; n = processos na conta)."))
+    if nm:  # página própria só quando há norma no tema: o corpo da página principal já é denso
+        BLOCOS.append(d.tecnica(f"Radar · {fmtd(H)}", f"{ag.upper()}: normas no Diário Oficial que citam o seu tema (30 dias)", nm_html + "<p>«Cita» não significa «afeta»: o ato menciona o termo do seu tema; a leitura do efeito é do analista.</p>", ag, "Fonte: Diário Oficial da União, seção 1 (atos normativos das agências)."))
 
 MD += (["**Alertas:**"] + [f"- {a}" for a in ALERTAS]) if ALERTAS else ["Sem novidade que exija ação nesta semana."]
 MD += ["", "PDF anexo. Fatos com fonte (pautas, reuniões gravadas, Diário Oficial); legenda automática pode errar nomes e números."]
