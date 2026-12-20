@@ -1,0 +1,23 @@
+# Auditoria dos números de quórum (20/12/2026)
+
+Conferência independente (agente `auditor-respostas`, SQL próprio nos bancos `data/<ag>/regulacao.db`, sem usar o script) de `quorum_medido.md`, `quorum_hoje.md` e `docs/leis/quorum_agencias.md`. As correções foram aplicadas em `pipeline/quorum_agencias.py` e nos três documentos. Legenda automática: nomes, números e placar podem errar; a leitura de casos distintos é manual em parte.
+
+| Afirmação | Resultado da auditoria | Estado depois da correção |
+|---|---|---|
+| Sessões por nº de presentes (seção 1) | contagens reproduzidas; na ANEEL a unidade era o vídeo (305 vídeos ≈ 194 sessões; Parte 1, Parte 2 e integral) | tabela por sessão, com vídeos ao lado |
+| ANEEL: 35 «empates» | imprecisa: eram registros (duplicatas de vídeo, ratificações, 1 empate evitado, 2 itens que não são 2×2) | 25 casos distintos no período: 24 empates reais (23 sem deliberação, 1 desfeito) + 1 empate evitado |
+| ANEEL: 3 «desempatados por voto de qualidade» | imprecisa: a ANEEL não tem voto de qualidade em norma localizada; 17/10/2023, 11/08/2026 e 17/11/2026 saíram pelo voto do último votante | rótulo «desfeito pelo voto do último votante» |
+| ANEEL: mediana de 50 dias até voltar | imprecisa: o «1» era o mesmo item em dois vídeos | mediana 71 dias, 11 casos, faixa 6 a 203 (piso) |
+| ANM: 6 por voto de qualidade do DG | imprecisa: 5 por voto de qualidade; o de 25/03/2026 (item 2.7.2) foi desfeito pelo voto ordinário de Fábio Borges | 5 + 1 |
+| ANATEL: 1 desempate | imprecisa: 4 (03/08/2023, 26/10/2023, 08/02/2024, 12/03/2026); o presidente votou por último | 4 |
+| ANVISA: 1 sem deliberação | imprecisa: 2 casos (19/07/2023 e 08/12/2023); o de 19/07 voltou em 14 dias | 2 |
+| ANP, ANTT, ANA, ANTAQ, ANAC, ANS: nenhum empate | ANTT, ANA, ANTAQ, ANAC e ANS confirmados; a ANP tem 1 caso em 10/04/2026 (item 1: «Artur Neto desempata»), com 5 presentes, o último voto decidiu | corrigido: ANP 1 |
+| Seção 3: itens não decididos | valores reproduzidos, mas o critério contava «voto-vista» já consumado e «suspensão» de sanção | critério estrito: ANEEL 22% (5) e 17% (4); ANAC 6% (2 itens de 32) e 11%; ANM 16% e 7%; sem diferença clara por nº de presentes |
+| 10 casos conferidos na transcrição | 8 sustentam o rótulo; ANEEL 30/06/2026 item 6 era «empate evitado» (Gentil mudou o voto); ANEEL 17/11/2026 e 11/08/2026 eram voto do último votante | rótulos corrigidos; o link abre no minuto do último voto do item |
+| ANVISA 19/07/2023: «5 presentes» e relatoria | a base conta 5 na lista, mas Alex Campos estava ausente na hora do voto; o relator original foi o Presidente | observação registrada |
+| `quorum_hoje.md` | ANA: Larissa Rêgo como interina **confere** (Portarias ANA 565, 577 e 585, DOU de 26/11, 01/12 e 07/12, assinadas por ela como Diretora-Presidente Interina; o auditor usou fontes mais antigas); ANS: 5 no papel, 4 presentes observados; ANM Portarias 682 e 684 lidas; Honorato (Portaria de Pessoal 190, 19/03/2026) não lida; prazos de 18 e 20/02/2027 sem efeito escrito; ARTESP sem fonte primária de nº de cadeiras | corrigidos |
+| `docs/leis/quorum_agencias.md` | artigos [P] com lei em `docs/leis/` batem; três «a conferir» já provados no repositório; ANM faltava na regra geral do voto de qualidade | corrigido; 25 linhas [S] marcadas «(a conferir)»; decretos e leis fora de `docs/leis/` listados |
+
+**Nota de leitura.** Com 5 presentes, o «desempate» é só o último voto fechando um 2×2 de quatro votos: não trava o processo. O travamento aparece com 4 presentes e sem voto de qualidade (ANEEL, ANP): o item fica «sem deliberação» até o quinto diretor voltar.
+
+**Limites.** Só reuniões analisadas e transmitidas; processos que não chegaram à pauta não aparecem; «nova aparição» só quando o número do processo foi lido; a detecção depende das palavras «empate», «desempate», «empatado» ou «voto de qualidade» no texto da análise; o número de casos distintos tem margem de erro de 2 a 3.
