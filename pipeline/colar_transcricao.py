@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""MAC: traz o texto de vídeos bloqueados copiando pelo navegador, sem espera.
-Para cada vídeo: abre a página, você clica em «...mais» → «Mostrar transcrição», seleciona o texto do painel,
-copia (Cmd+C) e aperta Enter aqui. Enter sem copiar pula o vídeo. O que já tem texto é pulado.
-Uso: python3 pipeline/colar_transcricao.py            (os vídeos de diretoria que faltam)
-     python3 pipeline/colar_transcricao.py ana:ID ... (vídeos escolhidos)
+"""MAC: baixa sozinho o texto das reuniões de diretoria (2023 em diante) que faltam, sem login e sem espera, e as fotos oficiais.
+Para no bloqueio do YouTube e, colado de novo, continua do que falta. Cópia manual pelo navegador só com --manual.
+Uso: python3 pipeline/colar_transcricao.py
+     python3 pipeline/colar_transcricao.py --manual [ana:ID ...]
 """
 import datetime, json, os, re, subprocess, sys
 
@@ -90,8 +89,79 @@ def enviar(ag, vid):
         print("  !! gravado no Mac, mas não subiu. Ao final rode: git pull --no-edit ; git push")
 
 
+def baixador():
+    """Reaproveita a função baixar() de 02_transcrever.py (sem login e sem cookies)."""
+    fonte = open(f"{R}/pipeline/02_transcrever.py", encoding="utf-8").read()
+    ini, fim = fonte.index("api = YouTubeTranscriptApi()"), fonte.index("vids = [json.loads")
+    import glob, re as _re, tempfile, time, random, argparse
+    from youtube_transcript_api import YouTubeTranscriptApi
+    from youtube_transcript_api._errors import IpBlocked, RequestBlocked
+    ns = dict(glob=glob, json=json, os=os, re=_re, sys=sys, subprocess=subprocess, tempfile=tempfile, time=time, random=random,
+              a=argparse.Namespace(cookies=None, browser=None), YouTubeTranscriptApi=YouTubeTranscriptApi, IpBlocked=IpBlocked, RequestBlocked=RequestBlocked)
+    exec(fonte[ini:fim], ns)
+    return ns["baixar"]
+
+
+def faltantes():
+    """Vídeos de diretoria de 2023 em diante sem texto (os prioritários primeiro)."""
+    alvos = [x for x in PADRAO]
+    for ag in ["antt", "aneel", "antaq", "anm", "anp", "ana", "anac", "anatel", "anvisa", "ans"]:
+        with open(f"{base(ag)}/videos.jsonl", encoding="utf-8") as f:
+            for linha in f:
+                v = json.loads(linha)
+                if v.get("tipo") == "diretoria" and not v.get("duplicata_de") and (v.get("data") or "") >= "2023":
+                    if f"{ag}:{v['id']}" not in alvos:
+                        alvos.append(f"{ag}:{v['id']}")
+    return [a for a in alvos if not os.path.exists(f"{base(a.split(':')[0])}/transcricoes/{a.split(':', 1)[1]}.json")]
+
+
+def automatico(alvos, baixar, pausa=30):
+    import time
+    ok, ficaram, seguidos = 0, [], 0
+    for n, alvo in enumerate(alvos, 1):
+        ag, vid = alvo.split(":", 1)
+        v = info(ag, vid)
+        print(f"[{n}/{len(alvos)}] {ag.upper()} · {v.get('titulo', vid)[:60]}", flush=True)
+        segs, motivo, det = baixar(vid)
+        if segs:
+            gravar(ag, vid, segs)
+            enviar(ag, vid)
+            ok, seguidos = ok + 1, 0
+        else:
+            ficaram.append(f"{ag}:{vid} ({motivo})")
+            print(f"  não veio: {motivo}")
+            seguidos = seguidos + 1 if motivo in ("bloqueio", "limite429") else 0
+            if motivo == "limite429" or seguidos >= 3:
+                print("O YouTube bloqueou. Parei aqui; cole o mesmo comando mais tarde (ele continua do que falta).")
+                break
+        time.sleep(pausa)
+    print(f"\n{ok} texto(s) novo(s).")
+    if ficaram:
+        print("Não vieram:", ", ".join(ficaram))
+    return ok
+
+
+def fotos():
+    subprocess.run([sys.executable, f"{R}/pipeline/fotos_mac.py"])
+    git("add", "data")
+    if git("commit", "-qm", "Mac: fotos oficiais") and git("pull", "-q", "--no-edit"):
+        git("push", "-q")
+
+
 def main():
-    alvos = sys.argv[1:] or PADRAO
+    args = [x for x in sys.argv[1:] if not x.startswith("--")]
+    if "--manual" not in sys.argv:
+        try:
+            baixar = baixador()
+        except ImportError:  # sem as bibliotecas: roda de novo dentro do uv
+            uv = os.path.expanduser("~/.local/bin/uv")
+            uv = uv if os.path.exists(uv) else "uv"
+            os.execvp(uv, [uv, "run", "--python", "3.12", "--with", "yt-dlp>=2026.1.1", "--with", "youtube-transcript-api", "python", os.path.abspath(__file__), *sys.argv[1:]])
+        automatico(args or faltantes(), baixar)
+        fotos()
+        print("Escreva no chat: mandei")
+        return
+    alvos = args or PADRAO
     feitos = 0
     for n, alvo in enumerate(alvos, 1):
         ag, vid = alvo.split(":", 1)
