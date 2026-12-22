@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "video_id": "4F326J4m5hk",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "12ª RPO 2018",
+  "data": "2018-04-17",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela condução da mesa)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sem chamada de presença neste clipe; no bloco da mesma reunião (clipe 6RR6a1-Bn1E) ouvem-se três votos; composição de três diretores inferida pelos nomes ditos nos clipes e pela data.",
+   "Sustentação oral de Valéria de Souza Rosa, pela Central Eólica Famosa 1.",
+   "A chamada do item está no clipe Hn7xbo1R598.",
+   "O relator recusou o pedido de retirada de pauta (0:09:41)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "11",
+   "ts": "0:00:00",
+   "processo": "48500.005690 (final 43, ano incerto) e outros",
+   "interessado": "Central Eólica Famosa 1 S.A. (Furnas entre os acionistas) e outras 16 centrais eólicas",
+   "assunto": "Sanções administrativas e execução da garantia de fiel cumprimento de 17 centrais eólicas (complexos Baleia, Punaú, Famosa e outros) por atraso na implantação, após o mecanismo de descontratação de energia de reserva de 2017",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)",
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)",
+    "leilões (geração, transmissão, reserva de capacidade)",
+    "garantia de fiel cumprimento"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado: arquivamento de 16 processos por perda de objeto; multa e suspensão à Famosa 1, sem divergência registrada (com ressalva)",
+   "resumo_voto": "Arquiva os processos das 16 usinas descontratadas no mecanismo de 2017. À Eólica Famosa 1, única não descontratada, aplica multa de 5% do investimento declarado à EPE e suspensão por dois anos do direito de contratar ou participar de licitação da ANEEL, sem estender a suspensão aos controladores; a garantia será executada se a multa não for paga e liberada se for. Valéria de Souza Rosa (Famosa 1) pediu a retirada de pauta e, em seguida, penas proporcionais; o relator negou a retirada.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, arquiva 16 processos e pune a Famosa 1",
+     "ts": "0:20:00",
+     "justificativa": "a recuperação judicial da fornecedora de aerogeradores não exclui a responsabilidade, mas não houve má-fé nem abuso de direito, por isso a suspensão não alcança os controladores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:24:52",
+     "justificativa": "apenas acompanha",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator, com ressalva (proclama)",
+     "ts": "0:24:55",
+     "justificativa": "a suspensão só da SPE tem pouca efetividade, pois o controlador pode criar outra; o caso não deve servir de precedente enquanto a extensão da pena aos controladores está em estudo",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, com legenda automática: nomes, números e valores podem estar errados.",
+  "A legenda traz dois votos com o relator sem dizer os nomes: o de quem proclama foi atribuído a Romeu Rufino (Diretor-Geral na data) e o outro a Tiago Correia, por exclusão (confiança baixa).",
+  "A ressalva (0:21:15 a 0:24:45) não traz nome; foi atribuída a Romeu Rufino porque quem proclama diz «com essa observação que eu fiz».",
+  "A lista das usinas está muito truncada na legenda; o número de 16 arquivados vem da fala do relator."
+ ]
+}

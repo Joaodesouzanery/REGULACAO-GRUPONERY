@@ -1,0 +1,68 @@
+{
+ "meta": {
+  "video_id": "n_cfgztYHfs",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3ª RPO 2018",
+  "data": "2018-02-06",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela condução/proclamação; não é nomeado no clipe)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão com três diretores: no item 4 da mesma reunião (vídeo xPtnuo3JhUo, 0:36:09) um diretor diz que o colegiado delibera «apenas com três diretores», com duas cadeiras vagas."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:00",
+   "processo": "48500.005343/2017-11",
+   "interessado": "CCEE e distribuidoras compradoras (Energisa Paraíba, Cepisa, Energisa Sergipe, Light, CEA; Energisa MS, Energisa Tocantins e Coelba citadas)",
+   "assunto": "Leilões de energia existente nº 6 e 7/2017 (A-1 e A-2): alteração do inciso III da decisão do item 1 da 2ª RPO de 2018, para excluir a apuração por falta de aporte de garantia de proposta",
+   "tema": [
+    "leilões (geração, energia existente)",
+    "fiscalização e sanções",
+    "distribuidoras"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada: retificada a decisão da 2ª RPO de 2018",
+   "resumo_voto": "A informação de que distribuidoras não haviam aportado garantia de proposta estava errada, por problema operacional do agente custodiante (Bradesco). O inciso III passa a determinar que a SFF apure só a responsabilidade das distribuidoras inadimplentes com obrigações setoriais (item 2.12 do edital). Na proclamação, «aplique as sanções cabíveis» é trocado por «tome as providências cabíveis».",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova a alteração da decisão anterior",
+     "ts": "0:03:56",
+     "justificativa": "as garantias foram aportadas; o erro foi do agente custodiante; permanece a apuração por inadimplência setorial",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:05:07",
+     "justificativa": "voz sem nome declara voto com o relator; atribuição por eliminação",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:05:07",
+     "justificativa": "vota com o relator, proclama e ajusta o texto para «tome as providências cabíveis», para não antecipar a aplicação de sanção (0:06:13)",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presença e nome do Diretor-Geral inferidos (data e condução dos trabalhos); a legenda não traz chamada nominal nem troca de falante.",
+  "Ouve-se um voto «com o relator» sem nome antes do voto do Diretor-Geral; atribuído a Tiago Correia por eliminação (três diretores na sessão), por isso confiança baixa.",
+  "Lista de distribuidoras e número do processo saem da legenda automática e podem ter erro; Energisa Sergipe e Energisa Paraíba aparecem nas duas listas."
+ ]
+}

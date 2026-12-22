@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "video_id": "-pl6KeTHFVM",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1ª RPO 2018",
+  "data": "2018-01-23",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe com um único item da pauta. A abertura da mesma reunião (vídeo 6-11UmwSnDg) informa quórum de três diretores; os três são Romeu Rufino, André Pepitone e Tiago Correia, pelos itens 1 a 10.",
+   "O presidente encerra a reunião pública ao fim deste item (0:06:21)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "10",
+   "ts": "0:00:00",
+   "processo": "não identificado (final 2016-42; legenda truncada)",
+   "interessado": "geradora eólica (nome incerto na legenda: «minha sábia/ameaçava geradora eólica S.A.»); CCEE",
+   "assunto": "Pedido de impugnação contra decisão do Conselho de Administração da CCEE (reunião nº 1.856) relativa a pedido de recontabilização, quanto à incidência do rateio de inadimplência",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "geração eólica",
+    "recursos administrativos"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "conhecido e negado provimento, sem divergência registrada",
+   "resumo_voto": "Conhece da impugnação e nega provimento. A CCEE aceitou em parte a recontabilização, mas indeferiu o afastamento do rateio de inadimplência; o relator afasta a alegação de falta de motivação e entende que os ajustes de recontabilização integram a contabilização e se sujeitam ao rateio.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:05:26",
+     "justificativa": "a ata é resumo de decisão fundamentada no voto e nas manifestações técnicas da CCEE; as regras de comercialização não dão margem à interpretação da recorrente, pois a recontabilização entra como componente da contabilização futura e seus créditos estão sujeitos ao rateio de inadimplência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:05:48",
+     "justificativa": "uma voz sem nome diz votar com o relator, sem fundamentação; atribuída por eliminação (quórum de três diretores)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:05:53",
+     "justificativa": "diz que também vota com o relator e proclama a decisão; sem fundamentação própria neste clipe",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz chamada de presença nem a palavra «unanimidade». O voto de André Pepitone é atribuído por eliminação: há uma voz sem nome que vota com o relator antes do presidente, e a sessão tinha quórum de três. Nomes dos ausentes não são ditos.",
+  "O voto de Romeu Rufino é inferido: quem preside e proclama diz «também voto com o relator», e ele era o Diretor-Geral na data.",
+  "Nome da geradora ilegível na legenda; não foi deduzido. Número do processo truncado («48 500 00 28 2016 42»).",
+  "A proclamação sai na legenda como «pedido de reconsideração»; o relatório e o voto tratam de recontabilização."
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "video_id": "GrBpJM-kTMw",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos (rótulos {} pouco confiáveis); ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "26ª RPO 2018",
+  "data": "2018-07-24",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Tiago Correia",
+   "Rodrigo Limp"
+  ],
+  "ausentes": [
+   "André Pepitone",
+   "Sandoval Feitosa"
+  ],
+  "observacoes": [
+   "Abertura da 26ª RPO (vídeo 5Ui6ooJVSKs): quórum de três diretores; André Pepitone e Sandoval Feitosa em férias.",
+   "Último item da pauta; a proclamação encerra a 26ª reunião."
+  ]
+ },
+ "itens": [
+  {
+   "id": "6",
+   "ts": "0:00:00",
+   "processo": "48500.005753 (ano não legível na legenda)",
+   "interessado": "CEB (distribuidora, Distrito Federal); CCEE",
+   "assunto": "Retificação do item 2 do Despacho 1.403/2018, sobre o parcelamento de débitos da CEB no âmbito da CCEE, para suprimir a possibilidade de recurso à assembleia",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "recursos administrativos"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovada a retificação do despacho, sem divergência registrada; declarada a perda de objeto do pedido de reconsideração da CCEE",
+   "resumo_voto": "O recurso à assembleia só fazia sentido na proposta original, de autorização geral; como a 22ª RPO decidiu apenas o caso concreto, o comando ficou por engano no despacho. Nova redação: autorizar o Conselho de Administração da CCEE a deliberar sobre o parcelamento da CEB nos termos do voto do relator. O pedido de reconsideração com efeito suspensivo da CCEE perde o objeto.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:02:21",
+     "justificativa": "comando sobre recurso à assembleia escapou da revisão do despacho; não cabe submeter decisão da ANEEL ao crivo da assembleia da CCEE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator",
+     "ts": "0:03:33",
+     "justificativa": "diz que vota com o relator, sem fundamentação própria; nome não dito na legenda, atribuído por eliminação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:03:05",
+     "justificativa": "concorda: o dispositivo pertencia ao contexto de delegação ampla; tratado o caso específico, a questão geral fica para regulamento a ser debatido",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado, sem chamada nominal de votos: presença deduzida da abertura da reunião (outro vídeo) e votos de quem não é nomeado atribuídos por eliminação, com minuto aproximado.",
+  "A legenda não traz a palavra «unanimidade»; o resultado é descrito como sem divergência registrada.",
+  "A fala de concordância em 0:03:05 não é nomeada; atribuída a Romeu Rufino porque segue direto para a abertura da votação.",
+  "O número do despacho aparece como «403» e «1.403»; adotado 1.403, usado na proclamação.",
+  "«daniel» na legenda é «da ANEEL»; o rótulo de falante «Daniel Danna» foi desconsiderado. Números e valores da legenda automática podem conter erro."
+ ]
+}

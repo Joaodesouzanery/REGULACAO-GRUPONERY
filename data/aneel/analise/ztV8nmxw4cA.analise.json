@@ -1,0 +1,80 @@
+{
+ "meta": {
+  "video_id": "ztV8nmxw4cA",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "25ª RPO 2018",
+  "data": "2018-07-17",
+  "formato": "presencial",
+  "presidente_da_sessao": "Tiago Correia (diretor-geral substituto; inferido pela ordem das falas de voto)",
+  "diretores_presentes": [
+   "Tiago Correia",
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [
+   "André Pepitone (férias)"
+  ],
+  "observacoes": [
+   "Relator em férias; o voto foi lido por Tiago Correia."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:00",
+   "processo": "48500.002694/2018-42",
+   "interessado": "Muxfeldt, Marin & Cia. Ltda. (Mux Energia)",
+   "assunto": "Reajuste tarifário anual de 2018 da Mux Energia, a vigorar a partir de 22/07/2018",
+   "tema": [
+    "tarifas e revisão tarifária (RTA)",
+    "distribuição",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Homologa o reajuste com efeito médio de 17,92% (20,97% na alta tensão e 15,92% na baixa tensão), fixa TUSD e TE, aprova a previsão de ESS e EER e homologa o repasse mensal da CDE.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova (voto deixado, lido por Tiago Correia)",
+     "ts": "0:06:33",
+     "justificativa": "aumento puxado por encargos setoriais (cerca de 6,9 pontos percentuais) e componentes financeiros (9,38 pontos percentuais); compra de energia teve efeito negativo com o fim do suprimento pela RGE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator",
+     "ts": "0:07:42",
+     "justificativa": "fala curta de acompanhamento, sem nome na legenda; atribuída por eliminação (quórum de três)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "0:07:42",
+     "justificativa": "fala curta de acompanhamento, sem nome na legenda; atribuída por eliminação (quórum de três)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:07:45",
+     "justificativa": "lê o voto do relator ausente, acompanha e proclama",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Data de vigência: 22/07/2018 no enunciado e no voto; a legenda da proclamação traz «22 de junho», provável erro.",
+  "Há quatro votos para três presentes porque o voto do relator ausente foi lido.",
+  "Clipe de um único item; ts = tempo do clipe. O quórum de três diretores foi declarado na abertura da 25ª RPO (vídeo rvaXxZwNJEU), sem nomes.",
+  "Os três presentes foram deduzidos: Tiago Correia, Rodrigo Limp e Sandoval Feitosa são os relatores que falam nos itens da reunião; André Pepitone estava em férias (dito no item 1). Tiago Correia como presidente (diretor-geral substituto) é inferência: quem proclama diz «eu também voto com o relator» nos itens de Sandoval e de Rodrigo, e não o diz nos itens de Tiago.",
+  "As falas de acompanhamento são ouvidas, mas sem nome na legenda; a atribuição é por eliminação (quórum de três). A proclamação não usa a palavra «unanimidade».",
+  "Legenda automática: nomes e números podem conter erro; «daniel»/«da neo» = «da ANEEL»."
+ ]
+}

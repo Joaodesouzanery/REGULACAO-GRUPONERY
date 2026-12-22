@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "NHNHGamo0L0",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "5ª RPO 2018",
+  "data": "2018-02-27",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores declarado na abertura da 5ª reunião (clipe fC_o9t1frgU), sem nomes.",
+   "Composição dos três presentes inferida das citações de nomes nos clipes da mesma reunião e do cargo de Diretor-Geral na data; ausências não são declaradas no trecho."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3",
+   "ts": "0:00:00",
+   "processo": "48500.005154/2016-59",
+   "interessado": "Cosern (Companhia Energética do Rio Grande do Norte)",
+   "assunto": "Pedido de reconsideração da Cosern contra a REH 2.221/2017 (reajuste tarifário anual de 2017): reconhecimento dos montantes de uso do sistema de transmissão (MUST) dos termos aditivos 22 e 23 ao CUST 99/2002",
+   "tema": [
+    "tarifas e revisão tarifária (reajuste anual)",
+    "transmissão (MUST/CUST)",
+    "recursos administrativos"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "conhecido e provido parcialmente, sem divergência registrada (três votos favoráveis ouvidos)",
+   "resumo_voto": "Reconhece na tarifa os MUST do termo aditivo 23 desde 1º/01/2017, com componente financeiro de R$ 3.384.451,07 (base abril/2017), atualizado pela Selic, no processo tarifário seguinte. Nega o efeito retroativo do termo aditivo 22 e o uso da receita anual verificada.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, dá provimento parcial",
+     "ts": "0:07:59",
+     "justificativa": "no aditivo 22 a distribuidora não respeitou os 90 dias de antecedência e seus pedidos sucessivos causaram o atraso; no aditivo 23 pediu no prazo e o atraso veio da exigência de assinatura digital, a que não deu causa; o uso da receita verificada só cabe em correção do mercado de referência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:08:41",
+     "justificativa": "acompanha sem fundamentar",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:08:41",
+     "justificativa": "vota com o relator e proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Os dois votos de quem não é relator são ditos sem nome («voto com o relator», «também voto com o relator, proclamo»); atribuídos por eliminação: quórum de três e proclamação feita pelo Diretor-Geral, que vota por último. A palavra «unanimidade» não aparece na proclamação deste item.",
+  "Centavos e milhares do componente financeiro variam entre a leitura do voto e a proclamação na legenda; adotado o valor da proclamação.",
+  "Legenda automática: nomes, números e valores podem conter erro; número do processo reconstruído a partir da fala."
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "video_id": "GKN5UdZHcko",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "23ª RPO 2018",
+  "data": "2018-07-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Tiago Correia",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "No clipe do item 1, André Pepitone anunciou que se ausentaria do colegiado; presença dele neste item não verificável na legenda."
+  ]
+ },
+ "itens": [
+  {
+   "id": "6",
+   "ts": "0:00:00",
+   "processo": "48500.000575/2018-55",
+   "interessado": "Companhia de Cimento da Paraíba (CCP)",
+   "assunto": "Recurso contra o Despacho 360/2018 da SRT, que negou adiar de 2018 para 2023 o incremento do montante de uso do sistema de transmissão (MUST) contratado",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "recursos administrativos",
+    "consumidor livre/industrial"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "recurso conhecido e negado, sem divergência registrada",
+   "resumo_voto": "Mantém a decisão da SRT: o MUST fora de ponta de 40 MW não pode ser adiado para 2023. O montante do estudo de mínimo custo global vincula o contrato em 2018 e 2019; para os anos seguintes a REN 666/2015 já oferece mecanismos de redução. A crise econômica alegada não afasta a regra.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, nega provimento ao recurso",
+     "ts": "0:09:38",
+     "justificativa": "montantes do estudo de mínimo custo global devem ser observados no CUST; a norma já dá flexibilidade para anos posteriores; o MUST baliza o planejamento da rede",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:10:17",
+     "justificativa": "proclama o resultado e declara que também vota com o relator",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Há voz(es) de acompanhamento sem nome na legenda («voto com o relator», «acompanho o relator»), não atribuídas; a palavra «unanimidade» não aparece.",
+  "Valores de tarifa e de impacto anual citados no voto estão ilegíveis e foram omitidos; o MUST pretendido aparece como cerca de 23,6 MW.",
+  "Legenda automática: nomes, números e percentuais podem conter erros; a legenda não traz chamada de presença."
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "video_id": "5zWcmAvQwc0",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "20ª RPO 2018",
+  "data": "2018-06-12",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral; inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia",
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Diretoria completa nesta reunião: a abertura, no vídeo lawmUsSFsCQ, declara quórum completo com cinco diretores. Os nomes vêm de citações e relatorias em vídeos da mesma reunião e da data; este clipe não traz chamada."
+  ]
+ },
+ "itens": [
+  {
+   "id": "7",
+   "ts": "0:00:00",
+   "processo": "48500.000622/2012-86",
+   "interessado": "Manaus Transmissora de Energia S.A. (MTE)",
+   "assunto": "Recurso administrativo contra o Auto de Infração 22/2015, da SFE, que aplicou advertência e multa por falta de sistema de gravação de voz e por atraso na implantação de obras",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração)",
+    "transmissão (atraso de obras)",
+    "recursos administrativos",
+    "excludente de responsabilidade (licenciamento ambiental)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado, sem divergência registrada: recurso conhecido e parcialmente provido, com multa reduzida para R$ 37.694,58 e advertência mantida",
+   "resumo_voto": "Mantém a advertência pela falta de gravação de voz e reduz a multa por atraso, de R$ 79.861,41 para R$ 37.694,58. Reconhece como não imputáveis à transmissora 256 dias de demora no licenciamento ambiental e 63 dias de calamidade pública por cheias; restam 196 dias de atraso injustificado.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, dá parcial provimento",
+     "ts": "0:13:50",
+     "justificativa": "ata de reunião do PAC e parecer do Ibama mostram que a demora da licença não foi da empresa; os demais argumentos (janela hidrológica, traçado, questões fundiárias, licença de operação) são rejeitados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:14:25",
+     "justificativa": "vota com o relator e proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não separa as vozes na votação e a proclamação não usa a palavra «unanimidade»: por isso só constam o relator, quem proclama e quem pôde ser identificado na discussão. Os demais presentes não tiveram voto atribuído; não há divergência audível.",
+  "O voto de Romeu Rufino é atribuído por ser a voz que vota por último e proclama; o nome não é dito neste clipe. O marcador «Daniel Danna» é erro da legenda («da ANEEL»).",
+  "O atraso total aparece na legenda como 415 e 515 dias; 515 é o valor coerente com 319 dias abonados e 196 remanescentes.",
+  "O auto é da SFE, área que Sandoval Feitosa chefiou; neste clipe não se ouve declaração de impedimento nem voto nominal dele.",
+  "Número do processo mal reconhecido na legenda («622 mil e 12 86» e «06 2011 2012 36»); 48500.000622/2012-86 é a leitura mais provável."
+ ]
+}

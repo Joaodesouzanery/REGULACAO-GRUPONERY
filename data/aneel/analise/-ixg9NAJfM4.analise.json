@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "video_id": "-ixg9NAJfM4",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "20ª RPO 2018",
+  "data": "2018-06-12",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral; inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia",
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Diretoria completa nesta reunião: a abertura, no vídeo lawmUsSFsCQ, declara quórum completo com cinco diretores. Os nomes vêm de citações e relatorias em vídeos da mesma reunião e da data; este clipe não traz chamada."
+  ]
+ },
+ "itens": [
+  {
+   "id": "5",
+   "ts": "0:00:00",
+   "processo": "48500.004058/2017-95",
+   "interessado": "Eletrobras Eletronuclear; Enel Distribuição Rio",
+   "assunto": "Prorrogação do prazo do Despacho 4.213/2017 para a Eletronuclear e a Enel Rio celebrarem o contrato de uso do sistema de distribuição (CUSD) das conexões da usina de Angra em 13,8 kV e 138 kV na subestação Angra",
+   "tema": [
+    "distribuição (acesso e uso do sistema, CUSD)",
+    "outorgas de geração (nuclear)",
+    "tarifas de uso (TUSD)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada: prazo prorrogado por 30 dias (o relator havia proposto 60)",
+   "resumo_voto": "Terceira prorrogação do prazo para assinar o CUSD, mantidas as demais disposições do Despacho 4.213/2017. A área técnica (SRD) pediu 90 dias, o relator propôs 60 e, na discussão, acatou 30. Houve sustentação oral pela Enel Rio (Alexi de Medeiros Torres, grafia da legenda), contra os 90 dias: sustentou que a modalidade é de carga e que as dúvidas já estão resolvidas.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, prorroga o prazo (propõe 60 dias e acata 30)",
+     "ts": "0:16:23",
+     "justificativa": "a obrigação de contratar foi decidida em dezembro de 2017; 90 dias seria excessivo; as cobranças da Enel só devem ocorrer após a assinatura; a modalidade (carga ou geração) não é objeto desta deliberação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:22:48",
+     "justificativa": "concorda com o que foi dito, mas pergunta por que não determinar desde já a assinatura na modalidade de carga, para evitar nova discussão",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:28:10",
+     "justificativa": "sugere reduzir a prorrogação para 30 dias, pois o prazo original já era suficiente e a Eletronuclear não tem a opção de não assinar; vota com o relator e proclama",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não separa as vozes na votação e a proclamação não usa a palavra «unanimidade»: por isso só constam o relator, quem proclama e quem pôde ser identificado na discussão. Os demais presentes não tiveram voto atribuído; não há divergência audível.",
+  "O voto de Romeu Rufino é atribuído por ser a voz que vota por último e proclama; o nome não é dito neste clipe. O marcador «Daniel Danna» é erro da legenda («da ANEEL»).",
+  "A fala de Tiago Correia é atribuída porque os colegas a citam em seguida («como Tiago colocou») e lembram o processo de sua relatoria na semana anterior.",
+  "A sugestão de 30 dias (0:19:52) é atribuída a Romeu Rufino por continuidade com a fala que conduz a votação; é inferência.",
+  "Aos 0:21:48 outro diretor critica empresas que não verificam seus contratos de conexão; a voz não é identificada.",
+  "O número do despacho aparece como 4.203 e 4.213/2017, e o da segunda prorrogação como 497 e 947/2018."
+ ]
+}

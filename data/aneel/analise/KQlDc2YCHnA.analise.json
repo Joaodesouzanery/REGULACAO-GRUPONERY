@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "video_id": "KQlDc2YCHnA",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "20ª RPO 2018",
+  "data": "2018-06-12",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia",
+   "Sandoval Feitosa",
+   "Rodrigo Limp"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum completo de cinco diretores (abertura da reunião, vídeo lawmUsSFsCQ); composição inferida pela data e pelos nomes citados em outros clipes da mesma reunião.",
+   "Sustentação oral de representante da Tijoá (nome na legenda: «Tiago ... Luís Moreira», incerto), que pediu o reconhecimento dos custos de reflorestamento."
+  ]
+ },
+ "itens": [
+  {
+   "id": "9",
+   "ts": "0:00:00",
+   "processo": "48500.002346/2017-94",
+   "interessado": "Cemig GT; Chesf; DME Energética; Furnas; Rio Paraná Energia; Tijoá Participações e Investimentos",
+   "assunto": "Pedidos de reconsideração contra a REH 2.265/2017, que homologou as Receitas Anuais de Geração (RAG) das usinas hidrelétricas em regime de cotas (Lei 12.783/2013) para o ciclo 2017/2018",
+   "tema": [
+    "geração hidrelétrica em regime de cotas (RAG)",
+    "recursos administrativos",
+    "tarifas e receitas reguladas",
+    "taxa de fiscalização (TFSEE)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "providos os pleitos da Cemig GT e da Rio Paraná Energia; parcialmente providos os da Chesf; negados os da DME Energética, Furnas e Tijoá; sem divergência registrada",
+   "resumo_voto": "Cemig GT: reconhecido o reajuste da RAG da UHE São Simão. Chesf: corrigidos erros materiais e parte dos pleitos da taxa de fiscalização. DME e Tijoá: negado o ressarcimento de reflorestamento na UHE Três Irmãos, por ser despesa operacional coberta pela GAG e porque o ressarcimento recriaria o regime de serviço pelo custo. Furnas: mantida a Selic para atualizar a taxa de fiscalização, conforme parecer da Procuradoria. Rio Paraná: retificados encargos de conexão de Jupiá e Ilha Solteira. Diferenças atualizadas pelo IPCA (Selic para a TFSEE) e consideradas na RAG 2018/2019; determinações à CCEE sobre São Simão e Jupiá.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, dá provimento a Cemig GT e Rio Paraná; parcial à Chesf; nega a DME, Furnas e Tijoá",
+     "ts": "0:17:26",
+     "justificativa": "corrige erros materiais; ressarcir custos ambientais recriaria de forma transversa o regime de serviço pelo custo; Selic é o índice da taxa de fiscalização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:19:30",
+     "justificativa": "sem fundamentação própria; vota e proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A abertura da 20ª RPO (vídeo lawmUsSFsCQ) registra quórum completo de cinco diretores, mas neste clipe os votos «com o relator» não trazem nome e a proclamação não diz «unanimidade»; por isso só constam o relator e o Diretor-Geral, que vota por último e proclama. Os demais votos não foram atribuídos.",
+  "Número do processo reconstruído da legenda automática; nomes e valores podem conter erro de reconhecimento.",
+  "A legenda diverge nos centavos do valor de São Simão (cerca de R$ 1,628 milhão) e de Jupiá (cerca de R$ 2,2 mil negativos)."
+ ]
+}

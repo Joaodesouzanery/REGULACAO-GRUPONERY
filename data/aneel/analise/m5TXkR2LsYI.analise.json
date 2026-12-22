@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "video_id": "m5TXkR2LsYI",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "10ª RPO 2018",
+  "data": "2018-04-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela condução da mesa)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores declarado na abertura da reunião (clipe g7vhlDCA3kM); nomes inferidos pela composição da época.",
+   "Último item deliberado; a reunião é encerrada no fim do clipe."
+  ]
+ },
+ "itens": [
+  {
+   "id": "5",
+   "ts": "0:00:00",
+   "processo": "48500.001372/2013-49 e outros dois de 2013 (finais 86 e 91, números incertos)",
+   "interessado": "Renova Energia (Centrais Eólicas Cunha D’Anta e Centrais Elétricas Itaparica)",
+   "assunto": "Revogação, a pedido, das autorizações das centrais eólicas Cunha D’Anta, Saboeiro e Jurema Preta, em Caetité e Igaporã/BA",
+   "tema": [
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)",
+    "revogação de outorga",
+    "garantia de fiel cumprimento",
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado (autorizações revogadas, com abertura de processo para apurar penalidade), sem divergência registrada",
+   "resumo_voto": "Revoga as três autorizações e determina que a SCG abra processo para apurar eventual penalidade pela revogação, com contraditório e ampla defesa. Não acolhe o pedido da Renova de afastar desde já a execução da garantia: não houve excludente de responsabilidade, e o potencial ficou reservado desde março de 2015.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, revoga e manda apurar penalidade",
+     "ts": "0:08:41",
+     "justificativa": "a revogação decorre de plano da própria empresa; a reserva do potencial pode ter gerado custos indiretos ao sistema",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:09:40",
+     "justificativa": "apenas acompanha",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:09:40",
+     "justificativa": "proclama a decisão e encerra a reunião",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, com legenda automática: nomes, números e valores podem estar errados.",
+  "A legenda traz dois votos com o relator sem dizer os nomes: o de quem proclama foi atribuído a Romeu Rufino (Diretor-Geral na data) e o outro a Tiago Correia, por exclusão (confiança baixa).",
+  "O trecho da votação está truncado na legenda («o voto do relator no voto o relator»).",
+  "Nomes das usinas e empresas normalizados a partir de grafias variadas da legenda."
+ ]
+}

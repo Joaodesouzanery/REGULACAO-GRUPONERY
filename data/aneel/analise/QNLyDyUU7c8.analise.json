@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "video_id": "QNLyDyUU7c8",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "25ª RPO 2018",
+  "data": "2018-07-17",
+  "formato": "presencial",
+  "presidente_da_sessao": "Tiago Correia (Diretor-Geral substituto, inferido por eliminação)",
+  "diretores_presentes": [
+   "Tiago Correia",
+   "Sandoval Feitosa",
+   "Rodrigo Limp"
+  ],
+  "ausentes": [
+   "André Pepitone (férias)"
+  ],
+  "observacoes": [
+   "Quórum de três diretores e sessão conduzida pelo «diretor-geral substituto», ditos na abertura (vídeo rvaXxZwNJEU, sem nomes).",
+   "Férias de André Pepitone ditas no item 1 (vídeo ztV8nmxw4cA). Rodrigo Limp, Sandoval Feitosa e Tiago Correia relatam ou leem votos na mesma sessão, o que fecha o quórum de três. Romeu Rufino não é citado nos trechos lidos."
+  ]
+ },
+ "itens": [
+  {
+   "id": "4",
+   "ts": "0:00:00",
+   "processo": "48500.002697/2018-86",
+   "interessado": "Demei (Departamento Municipal de Energia de Ijuí, RS)",
+   "assunto": "Reajuste Tarifário Anual de 2018 do Demei, a vigorar a partir de 22/07/2018",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Homologa o reajuste com efeito médio de 12,47% nas tarifas do Demei, fixa TUSD e TE, a receita das DIT de uso exclusivo e o repasse mensal da CDE. Considera mais um quarto do passivo de recálculo da CVA ligado à PCH Passo de Ajuricaba (total de cerca de R$ 9,77 milhões).",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, aprova",
+     "ts": "0:07:47",
+     "justificativa": "acolhe o cálculo da SGT; explica o ajuste da energia da PCH Passo de Ajuricaba e observa que a tarifa residencial variou abaixo da inflação em dez anos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "0:09:01",
+     "justificativa": "acompanha sem fundamentação própria identificada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:09:04",
+     "justificativa": "acompanha sem fundamentação própria identificada; proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe de um único item; legenda automática, com números e nomes sujeitos a erro. A proclamação não traz a palavra «unanimidade».",
+  "A legenda não nomeia quem diz «voto com o relator»: votos dos não relatores atribuídos por eliminação (três presentes, duas falas de acompanhamento). Quem preside e proclama, Tiago Correia, também é inferência.",
+  "Efeitos por nível de tensão: a legenda traz 3,43% na alta e 12,25% na baixa, incompatíveis com a média de 12,47%; o valor da alta tensão deve estar truncado e não foi usado."
+ ]
+}

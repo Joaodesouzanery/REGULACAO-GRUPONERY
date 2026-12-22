@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "video_id": "bCJ0wJVZr7Y",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos (rótulos {} pouco confiáveis); ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "26ª RPO 2018",
+  "data": "2018-07-24",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Tiago Correia",
+   "Rodrigo Limp"
+  ],
+  "ausentes": [
+   "André Pepitone",
+   "Sandoval Feitosa"
+  ],
+  "observacoes": [
+   "Abertura da 26ª RPO (vídeo 5Ui6ooJVSKs): quórum de três diretores; André Pepitone e Sandoval Feitosa em férias.",
+   "Sustentação oral: Valéria de Souza Costa, por Furnas (nome conforme a legenda)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "7",
+   "ts": "0:00:00",
+   "processo": "não legível na legenda (48500…/2017)",
+   "interessado": "Consórcios de Furnas Centrais Elétricas (líder, 90%), Eólica Tecnologia, Ventos Tecnologia e Gestamp; EOLs Uirapuru, Santa Rosa, Ventos de Angelim, Arara Azul, Bentevi, Ouro Verde 1, 2 e 3 e Serra do Mel 1, 2 e 3 (RN)",
+   "assunto": "Revogação das autorizações de 11 centrais geradoras eólicas contratadas no Leilão 10/2013 (A-5) e aplicação de sanções administrativas às outorgadas",
+   "tema": [
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)",
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)",
+    "leilões (geração, transmissão, reserva de capacidade)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovada a revogação, sem divergência registrada; multa de 1% do investimento declarado à EPE por usina e suspensão de Furnas por 1 ano de contratar ou participar de licitações da ANEEL",
+   "resumo_voto": "Revoga as outorgas a pedido, depois da descontratação total no MCSD. A recuperação judicial da fornecedora de aerogeradores (Wind Power Energy, WPE) não exclui a responsabilidade, mas a REN 693/2015 e a conduta diligente atenuam a pena: multa de 1%. A suspensão de 1 ano recai só sobre Furnas, líder do consórcio, com cerca de 68% das usinas dos últimos dez anos revogadas ou em revogação. Garantias de fiel cumprimento só serão executadas se a multa não for paga em 10 dias. Sustentação oral de Valéria de Souza Costa (Furnas).",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova (revogação, multa de 1% e suspensão só de Furnas)",
+     "ts": "0:29:04",
+     "justificativa": "risco do fornecedor é do empreendedor; descontratação antecipada atenua a multa; a suspensão protege o interesse público e deve atingir quem sistematicamente não entrega, no caso Furnas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator",
+     "ts": "0:29:50",
+     "justificativa": "não é razoável suspender empresas com pouca ou nenhuma gestão sobre o consórcio; a suspensão deve recair sobre o controlador, que tem maior poder de gestão",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:31:00",
+     "justificativa": "defende regulamentar o alcance da suspensão, para dar uniformidade; Furnas é bem-vinda, mas contrato é para ser honrado e o fornecedor é risco do agente; penalidades «na medida certa»",
+     "tom": "crítico aos atrasos das empresas do grupo Eletrobras",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado, sem chamada nominal de votos: presença deduzida da abertura da reunião (outro vídeo) e votos de quem não é nomeado atribuídos por eliminação, com minuto aproximado.",
+  "A legenda não traz a palavra «unanimidade»; o resultado é descrito como sem divergência registrada.",
+  "As falas da discussão não são nomeadas: a primeira foi atribuída a Rodrigo Limp por eliminação; a segunda, a Romeu Rufino, porque conduz à votação e à proclamação.",
+  "Nomes das usinas e percentuais de participação são reconstruídos da legenda. O número do processo não foi reconstituído.",
+  "«daniel» na legenda é «da ANEEL»; o rótulo de falante «Daniel Danna» foi desconsiderado. Números e valores da legenda automática podem conter erro."
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "video_id": "0Q76Gkpptbw",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "26ª RPO 2018",
+  "data": "2018-07-24",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pelo quórum; não nomeado com clareza na legenda)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Tiago Correia",
+   "Rodrigo Limp"
+  ],
+  "ausentes": [
+   "André Pepitone (férias)",
+   "Sandoval Feitosa (férias)"
+  ],
+  "observacoes": [
+   "Quórum de três diretores e férias de André e Sandoval ditos na abertura (vídeo 5Ui6ooJVSKs). Rodrigo Limp e Tiago Correia relatam na sessão; o terceiro é o Diretor-Geral, saudado na sustentação oral do item 10, inferido como Romeu Rufino pela data."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:00",
+   "processo": "48500.002698/2018-21",
+   "interessado": "Permissionárias Ceral Dis, Ceriluz, Cermissões, Certel, Cooperluz, Coprel, Creluz-D e Creral; supridoras RGE, Copel e RGE Sul",
+   "assunto": "Homologação das tarifas de energia (TE) e de uso do sistema de distribuição (TUSD) das permissionárias com aniversário em 30/07/2018",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "permissionárias e cooperativas de eletrificação rural",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "Sandoval Feitosa",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Aprova os efeitos médios das oito permissionárias (entre eles 14,03% na Ceral Dis, 6,93% na Cermissões e 9,28% na Coprel), as tarifas de suprimento e os repasses mensais da CDE. Nega o aumento da parcela B pedido pela Certel para linha de 69 kV, limita provisoriamente o valor da sua geração própria a R$ 123,54/MWh e redistribui custos entre TE e TUSD na Coprel por componentes financeiros.",
+   "votos": [
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "voto deixado (lido por Rodrigo Limp): relator, aprova",
+     "ts": "0:15:35",
+     "justificativa": "aplica o Submódulo 8.4 do Proret; investimento da Certel ainda não está em operação nem há previsão para rever o limite da parcela B; na Coprel, transição para suavizar o impacto nos consumidores do grupo A",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator",
+     "ts": "0:16:59",
+     "justificativa": "acompanha sem fundamentação própria identificada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:16:59",
+     "justificativa": "acompanha sem fundamentação própria identificada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:17:03",
+     "justificativa": "acompanha sem fundamentação própria identificada; proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe de um único item; legenda automática, com números e nomes sujeitos a erro. A proclamação não traz a palavra «unanimidade».",
+  "A legenda não nomeia quem diz «voto com o relator»: votos dos não relatores atribuídos por eliminação (três presentes, duas falas de acompanhamento). Quem preside e proclama, Romeu Rufino, é inferência pela data e pelo quórum.",
+  "O relator, Sandoval Feitosa, estava em férias; o voto foi lido por Rodrigo Limp, conforme a chamada do item. As falas de acompanhamento estão truncadas («o relator em seu voto o relator nem voto o relator»), lidas como três votos.",
+  "Nomes das permissionárias corrigidos por inferência (Ceral Dis aparece como «será o disco»); efeitos por nível de tensão omitidos por estarem truncados."
+ ]
+}

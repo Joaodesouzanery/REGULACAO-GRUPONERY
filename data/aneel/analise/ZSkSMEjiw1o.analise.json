@@ -1,0 +1,72 @@
+{
+ "meta": {
+  "video_id": "ZSkSMEjiw1o",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "10ª RPO 2018",
+  "data": "2018-04-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela condução da mesa)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores declarado na abertura da reunião (clipe g7vhlDCA3kM); nomes inferidos pela composição da época.",
+   "Sustentação oral de André Luiz Gomes da Silva, pela CPFL Paulista.",
+   "A mesa combinou que os votos das revisões da Energisa Mato Grosso do Sul e da Energisa Mato Grosso também mencionariam o motivo de aplicar a metodologia nova de custos operacionais."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3",
+   "ts": "0:00:00",
+   "processo": "48500.005354/2017-92 e 48500.000004/2018-11",
+   "interessado": "CPFL Paulista",
+   "assunto": "Resultado da quarta revisão tarifária periódica da CPFL Paulista, a vigorar a partir de 08/04/2018, e limites de DEC e FEC para 2019 a 2023 (após audiência pública 3/2018)",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "perdas técnicas e não técnicas",
+    "custos operacionais",
+    "qualidade do serviço (DEC/FEC)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado (revisão homologada), sem divergência registrada",
+   "resumo_voto": "Homologa a revisão com efeito médio de 16,90% (11,11% na alta tensão e 20,17% na baixa tensão); fixa Pd de 0,96% e T de -1,24%, limites de DEC e FEC e perdas regulatórias. Aplica a metodologia nova de custos operacionais, embora a audiência pública tenha sido aberta sob a regra anterior, com base em decisão do colegiado na 7ª reunião de 2018. André Luiz Gomes da Silva (CPFL Paulista) contestou a glosa das perdas técnicas no segmento A3, a metodologia de custos operacionais e o arredondamento da eficiência. A área técnica manteve a glosa por falta de comprovação; a mesa rejeitou deixar o dado provisório e remeteu o tema a recurso.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, homologa a revisão",
+     "ts": "0:43:14",
+     "justificativa": "segue o precedente do colegiado sobre custos operacionais; ouve a área técnica sobre as perdas do A3 e entende que o assunto já foi discutido desde a audiência pública",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:58:30",
+     "justificativa": "apenas acompanha",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:58:30",
+     "justificativa": "proclama a decisão",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, com legenda automática: nomes, números e valores podem estar errados.",
+  "A legenda traz dois votos com o relator sem dizer os nomes: o de quem proclama foi atribuído a Romeu Rufino (Diretor-Geral na data) e o outro a Tiago Correia, por exclusão (confiança baixa).",
+  "As falas da discussão (alteração do Proret, recusa de dado provisório, comparação com as Energisas) não trazem nome e não foram atribuídas.",
+  "Processos com ano corrigido por inferência (a legenda diz «2007» e «2008»)."
+ ]
+}

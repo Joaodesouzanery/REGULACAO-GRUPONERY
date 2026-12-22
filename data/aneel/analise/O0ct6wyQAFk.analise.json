@@ -1,0 +1,62 @@
+{
+ "meta": {
+  "video_id": "O0ct6wyQAFk",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "5ª RPO 2018",
+  "data": "2018-02-27",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pelo cumprimento nominal do orador no item 14)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores declarado na abertura da 5ª RPO (vídeo fC_o9t1frgU). No item 14 (vídeo Phi1TAikW6E) o orador cumprimenta Romeu, Tiago e André Pepitone.",
+   "Item destacado do bloco e antecipado por pedido de sustentação oral."
+  ]
+ },
+ "itens": [
+  {
+   "id": "15",
+   "ts": "0:00:02",
+   "processo": "não citado na legenda",
+   "interessado": "Linhas de Xingu Transmissora de Energia (LXTE)",
+   "assunto": "Recurso administrativo contra o Auto de Infração 72/2017 da SFE, que aplicou multa pelas perturbações de 11/01/2017 e 12/04/2017 que envolveram Amazonas e Amapá",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)",
+    "recursos administrativos",
+    "transmissão (RAP, outorgas, reforços)",
+    "tempestividade"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "retirado de pauta pelo relator para análise da tempestividade pela Procuradoria",
+   "resumo_voto": "Sem decisão. A multa, de cerca de R$ 142 mil, decorre de desligamentos na linha de 500 kV Tucuruí-Xingu por ajuste de relés de proteção. A SFE entendeu que o recurso era intempestivo. Em sustentação oral, Bruna Silveira, pela LXTE, alegou ciência em 5 de janeiro, com carimbo do condomínio, e recurso no prazo. O procurador sugeriu exame formal da questão.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, retira de pauta",
+     "ts": "0:04:13",
+     "justificativa": "pela análise inicial o prazo terminou em 15/01/2018 e o recurso é de 17/01/2018; diante do documento apresentado e da fala do procurador, encaminha à Procuradoria para examinar a tempestividade e junta o documento aos autos",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "15",
+   "relator": "André Pepitone",
+   "motivo": "análise da tempestividade do recurso pela Procuradoria",
+   "ts": "0:04:37"
+  }
+ ],
+ "limites_da_analise": [
+  "Os demais diretores não votaram, porque o item foi retirado.",
+  "Legenda automática: nomes, números e valores podem conter erro; etiquetas de falantes do .md (Ricardo Tili, Daniel Danna, Giácomo Almeida) são erro de reconhecimento e foram ignoradas."
+ ]
+}

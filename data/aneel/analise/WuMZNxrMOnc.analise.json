@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "video_id": "WuMZNxrMOnc",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "22ª RPO 2018",
+  "data": "2018-06-26",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Tiago Correia",
+   "Sandoval Feitosa",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Item chamado fora de ordem, depois do item 16.",
+   "Sustentação oral de representante da Abraceel (nome lido como «Alexandre Lops», grafia incerta)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "7",
+   "ts": "0:00:00",
+   "processo": "48500.005753/2017-53",
+   "interessado": "CEB Distribuição S.A. (CEB-DIS); CCEE",
+   "assunto": "Requerimento administrativo da CEB Distribuição para parcelar débitos no âmbito da CCEE (mercado de curto prazo)",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "parcelamento de débitos",
+    "distribuidoras"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "parcial provimento, sem divergência registrada",
+   "resumo_voto": "Nega a isenção de penalidades; autoriza o Conselho de Administração da CCEE a deliberar sobre o parcelamento da CEB, com recurso à assembleia; e prorroga os efeitos do Despacho 4.090/2017 até essa deliberação. A versão inicial autorizava o parcelamento para qualquer interessado; no debate, ficou restrita à CEB. Sustentação oral pela Abraceel, que defendeu ouvir os credores.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, dá parcial provimento",
+     "ts": "0:28:03",
+     "justificativa": "penalidades são devidas porque a inadimplência ocorreu; a CCEE já teria competência para parcelar; ajusta o dispositivo ao caso da CEB, retira a expressão «ouvidos os credores» e defende regra geral que não incentive a inadimplência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator (posição no debate; voto nominal não ouvido)",
+     "ts": "0:22:39",
+     "justificativa": "concorda com o Diretor-Geral em restringir a decisão à CEB, mantida a governança da CCEE e a oitiva dos credores, e pede que a matéria seja regulamentada, com audiência pública",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:28:35",
+     "justificativa": "sugere restringir a autorização à CEB e fixar prazo para a área concluir a norma; considera que não é razoável parcelar sem ouvir o credor; proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item; a legenda não traz chamada de presença nem nomes na votação e não usa a palavra «unanimidade».",
+  "Na votação parecem três votos de acompanhamento sem nome, além do relator e de quem proclama; o de Sandoval Feitosa é inferido da posição dele no debate.",
+  "Sandoval Feitosa foi identificado porque o orador seguinte se refere à «observação [de] Sandoval». Romeu Rufino é inferido: era o Diretor-Geral na data e Sandoval atribui a sugestão de restringir à CEB ao «diretor-geral».",
+  "Outro diretor, sem nome na legenda, também apoia a solução específica para a CEB, com a redação padrão de casos anteriores (a partir de 0:23:43); não atribuído.",
+  "Despacho 4.090/2017 aparece também como «490» e «4092» na legenda."
+ ]
+}

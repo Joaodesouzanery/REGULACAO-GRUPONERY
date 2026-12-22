@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "GYMtNX_iN3g",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3ª RPO 2018",
+  "data": "2018-02-06",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela condução/proclamação; não é nomeado no clipe)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão com três diretores: no item 4 da mesma reunião (vídeo xPtnuo3JhUo, 0:36:09) um diretor diz que o colegiado delibera «apenas com três diretores», com duas cadeiras vagas."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3",
+   "ts": "0:00:00",
+   "processo": "não identificado com segurança (final 2017-97 na legenda)",
+   "interessado": "SRT/ANEEL; transmissoras em geral",
+   "assunto": "Proposta de súmula sobre a aplicação automática da parcela variável por atraso na entrada em operação (PVA), sem efeito suspensivo",
+   "tema": [
+    "transmissão (parcela variável por atraso)",
+    "regulação normativa (súmula)",
+    "recursos administrativos"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "rejeitada a edição da súmula, sem divergência registrada",
+   "resumo_voto": "Vota pela não edição da súmula proposta pela SRT: não há decisões unânimes, requisito da Norma Organizacional 23 (há voto divergente anterior do diretor Tiago Correia e decisão que concedeu cautelar), e não se pode vedar de antemão efeito suspensivo ou cautelar sem exame do caso concreto. Segue a Procuradoria (Parecer 665).",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, vota pela não edição da súmula",
+     "ts": "0:07:30",
+     "justificativa": "tema não está maduro jurídica nem regulatoriamente; excludentes devem ser verificados caso a caso; propostas desse tipo deveriam ser combinadas antes com o colegiado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:08:48",
+     "justificativa": "voz sem nome declara voto com o relator; atribuição por eliminação",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:08:53",
+     "justificativa": "vota com o relator e proclama; um diretor sem nome na legenda (provavelmente ele, 0:08:12) diz que faltam os requisitos e que a interação prévia com a Secretaria-Geral e a Procuradoria teria evitado a instrução",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presença e nome do Diretor-Geral inferidos (data e condução dos trabalhos); a legenda não traz chamada nominal nem troca de falante.",
+  "Ouve-se um voto «com o relator» sem nome antes do voto do Diretor-Geral; atribuído a Tiago Correia por eliminação (três diretores na sessão), por isso confiança baixa.",
+  "O voto divergente de Tiago Correia citado pela Procuradoria (0:02:35) é de processo anterior, não deste item.",
+  "Número do processo incerto na legenda."
+ ]
+}

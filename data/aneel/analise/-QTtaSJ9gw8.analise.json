@@ -1,0 +1,72 @@
+{
+ "meta": {
+  "video_id": "-QTtaSJ9gw8",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "5ª RPO 2018",
+  "data": "2018-02-27",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores declarado na abertura da 5ª reunião (clipe fC_o9t1frgU), sem nomes.",
+   "Composição dos três presentes inferida das citações de nomes nos clipes da mesma reunião e do cargo de Diretor-Geral na data; ausências não são declaradas no trecho.",
+   "Vídeo é a Parte 1 do item 6. A votação está no vídeo ZFpW_6stQvQ: não contar os dois como decisões distintas."
+  ]
+ },
+ "itens": [
+  {
+   "id": "6",
+   "ts": "0:00:00",
+   "processo": "48500.002348/2017-73",
+   "interessado": "Abragel (Associação Brasileira de Geração de Energia Limpa); Tibagi Energia (UHE Tibagi Montante)",
+   "assunto": "Pedido de reconsideração da Abragel contra o Despacho 4.093/2017, que manteve o despacho centralizado obrigatório de hidrelétricas acima de 30 MW (Submódulo 26.2 dos Procedimentos de Rede) - Parte 1: sustentações, voto e discussão",
+   "tema": [
+    "outorgas de geração (hidrelétrica)",
+    "procedimentos de rede e despacho (ONS)",
+    "regulação normativa",
+    "segurança jurídica e estabilidade regulatória",
+    "recursos administrativos"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "deliberação suspensa para o relator ajustar o dispositivo; retomada e decidida na mesma reunião (Parte 2, vídeo ZFpW_6stQvQ)",
+   "resumo_voto": "O relator lê voto por conhecer e indeferir o pedido. Na discussão surgem duas pendências: o início do prazo de 180 dias para adequação e quem decide os pedidos de excepcionalização de usinas específicas. O item é suspenso para reescrever o dispositivo. Sustentações orais: Natália Nóbrega (Abragel) e José Guilherme Antonio do Nascimento (Tibagi Energia).",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, propõe conhecer e indeferir (deliberação suspensa)",
+     "ts": "0:22:09",
+     "justificativa": "já é a segunda decisão sobre o tema e não há fatos novos; custos foram reduzidos pelas flexibilizações do ONS; as usinas sempre estiveram sujeitas a reclassificação; o princípio é a segurança, não a imutabilidade das regras; aceita retirar os casos concretos e contar o prazo a partir da aprovação da nova regra",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "não votou (deliberação suspensa); questiona o efeito sobre usinas já licitadas",
+     "ts": "0:22:53",
+     "justificativa": "diz-se sensibilizado com o argumento de estabilidade regulatória: quem venceu leilão com certo nível de regra não deveria receber custos adicionais depois; quer as flexibilizações incorporadas aos Procedimentos de Rede antes de correrem os 180 dias",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "não votou; suspende a deliberação",
+     "ts": "0:45:08",
+     "justificativa": "lembra que estabilidade vale nas duas direções; resume que o mérito não seria reformado, apenas modulado o prazo, com casos específicos em separado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Falas da discussão atribuídas pelo conteúdo: Pepitone é citado logo depois («o diretor André abordou») e chama a oradora de xará (Nóbrega); a condução é do Diretor-Geral.",
+  "O ano do processo soa «2007» na legenda; 2017 é inferência pelo despacho recorrido.",
+  "Legenda automática: nomes, números e valores podem conter erro; número do processo reconstruído a partir da fala."
+ ]
+}

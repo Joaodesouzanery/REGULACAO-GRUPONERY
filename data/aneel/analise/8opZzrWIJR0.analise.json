@@ -1,0 +1,68 @@
+{
+ "meta": {
+  "video_id": "8opZzrWIJR0",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "2ª RPO 2018",
+  "data": "2018-01-30",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela condução/proclamação; não é nomeado no clipe)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "não identificado"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Último item da pauta. O diretor Reive (Reive Barros), relator original, é citado como ex-relator; o processo foi redistribuído por sorteio."
+  ]
+ },
+ "itens": [
+  {
+   "id": "9",
+   "ts": "0:00:00",
+   "processo": "48500.004042/2017",
+   "interessado": "Norte Energia S.A. (UHE Belo Monte)",
+   "assunto": "Pedido de reconsideração contra os Despachos 3.897/2017 e 4.344/2017, que negaram a repactuação do risco hidrológico no ACR da UHE Belo Monte e trataram do parcelamento de débitos; pleito de dispensa do aporte de garantias financeiras sobre as parcelas",
+   "tema": [
+    "comercialização (CCEE, garantias financeiras, risco hidrológico)",
+    "recursos administrativos",
+    "geração hidrelétrica"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "decidido nos termos do voto do relator, sem divergência registrada: perda de objeto do pedido contra o Despacho 3.897/2017 e suspensão excepcional do aporte de garantias só para a referência dezembro/2017, mantida a multa",
+   "resumo_voto": "Declara prejudicado o pedido contra o Despacho 3.897/2017 (retificado pelo Despacho 4.344/2017). Suspende, sem prejuízo da multa do art. 23 da REN 622/2014, a exigibilidade do aporte de garantias sobre os valores parcelados, exclusivamente na contabilização e liquidação de dezembro/2017, para evitar corte de contratos e exposição dos compradores ao PLD. Nas liquidações seguintes o aporte é exigido. A Procuradoria havia opinado pelo indeferimento.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, declara a perda de objeto e suspende excepcionalmente a exigibilidade das garantias (dez/2017), mantida a multa",
+     "ts": "0:09:31",
+     "justificativa": "garantias são regra e devem ser mantidas, mas o corte de contratos propagaria efeitos deletérios aos compradores; medida absolutamente excepcional, que não se repete nas parcelas seguintes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator",
+     "ts": "0:14:12",
+     "justificativa": "voz sem nome declara voto com o relator",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:14:12",
+     "justificativa": "vota com o relator e proclama; antes, um diretor sem nome na legenda (provavelmente ele) reforça que a interpretação da empresa não procede e que a prática não será aceita nos meses seguintes (0:11:32)",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe sem chamada de presença: Diretor-Geral inferido pela data e pela condução; um terceiro diretor vota com o relator sem ser nomeado (registrado como não identificado).",
+  "A legenda alterna «4.344» e «4.244» para o despacho e a data de dezembro/2016 e dezembro/2017 na leitura do parecer; adotado o que consta do dispositivo (Despacho 4.344/2017; referência dezembro/2017).",
+  "No debate há dúvida, resolvida no próprio item, sobre se a parcela tratada era a primeira ou a segunda das seis; a mesa esclarece que o primeiro vencimento foi deslocado para fevereiro (competência dezembro)."
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "video_id": "GgX7JouDxOo",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1ª RPO 2018",
+  "data": "2018-01-23",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe com um único item da pauta. A abertura da mesma reunião (vídeo 6-11UmwSnDg) informa quórum de três diretores; os três são Romeu Rufino, André Pepitone e Tiago Correia, pelos itens 1 a 10.",
+   "Item chamado com pedido de preferência."
+  ]
+ },
+ "itens": [
+  {
+   "id": "9",
+   "ts": "0:00:00",
+   "processo": "48500.006366/2017-28",
+   "interessado": "Enel Green Power Horizonte MP Solar S.A.",
+   "assunto": "Requerimento administrativo para conectar o complexo solar fotovoltaico Horizonte MP (usinas MP 1, MP 2 e MP 11) à subestação Tabocas do Brejo Velho, de forma provisória, em derivação (tap)",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "acesso e conexão à rede básica",
+    "geração solar",
+    "procedimentos de rede (ONS)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "deferido, sem divergência registrada",
+   "resumo_voto": "Afasta, em caráter excepcional, a alínea «a» do item 11.1 do submódulo 3.6 dos Procedimentos de Rede (numeração conforme a legenda) para permitir a conexão provisória em tap na LT 230 kV Barreiras - Bom Jesus da Lapa. Ratifica o prazo do Despacho 1.311/2017: 30 dias após o seccionamento da linha na subestação Barreiras II para a conexão definitiva.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:12:42",
+     "justificativa": "mesma motivação dada ao complexo Ituverava em 2017; ONS e SRT consideram a conexão tecnicamente viável; a energia ajuda o Nordeste, com térmicas a plena carga; reconhece que flexibilizar critério de segurança operativa não é desejável e que a causa é o atraso da obra da transmissora em Barreiras II",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:13:57",
+     "justificativa": "uma voz sem nome diz votar com o relator, sem fundamentação; atribuída por eliminação (quórum de três diretores)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:14:03",
+     "justificativa": "diz que também vota com o relator e proclama a decisão; sem fundamentação própria neste clipe",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz chamada de presença nem a palavra «unanimidade». O voto de Tiago Correia é atribuído por eliminação: há uma voz sem nome que vota com o relator antes do presidente, e a sessão tinha quórum de três. Nomes dos ausentes não são ditos.",
+  "O voto de Romeu Rufino é inferido: quem preside e proclama diz «também voto com o relator», e ele era o Diretor-Geral na data.",
+  "Número do processo reconstruído da legenda (inferência): «48 500 00 63 66 2017 isso 28».",
+  "Este é o vídeo da Parte I. A Parte II (vídeo grdMq33sNOg, fora desta lista) reabre o item na mesma reunião e acrescenta a convalidação do Despacho SRT 1.311/2017; esse adendo não está contado aqui."
+ ]
+}

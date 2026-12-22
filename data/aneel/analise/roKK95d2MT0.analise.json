@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "video_id": "roKK95d2MT0",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "7ª RPO 2018",
+  "data": "2018-03-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral na data; proclama o resultado)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sem chamada de presença neste clipe; composição de três diretores inferida do vídeo bWR1FGfmJ5w (bloco da mesma reunião) e dos nomes ditos nos clipes.",
+   "Sustentações orais: José Alves de Melo (Enel Distribuição Rio) e Manuel Teixeira de Mesquita Neto (conselho de consumidores da Enel Rio).",
+   "Na discussão, um diretor não nomeado (0:46:05 a 0:48:00) faz coro ao relator e pede equilíbrio entre qualidade, inovação e modicidade tarifária; outra fala não nominal (0:53:56 a 0:56:50) trata a universalização como escolha entre investimento e modicidade e cita a Cemar."
+  ]
+ },
+ "itens": [
+  {
+   "id": "7",
+   "ts": "0:00:02",
+   "processo": "48500.005350/2017",
+   "interessado": "Enel Distribuição Rio",
+   "assunto": "Resultado da quarta revisão tarifária periódica da Enel Distribuição Rio, a vigorar a partir de 15/03/2018, após a Audiência Pública 78/2017",
+   "tema": [
+    "tarifas e revisão tarifária (RTP)",
+    "base de remuneração",
+    "perdas não técnicas",
+    "qualidade do serviço (DEC/FEC)",
+    "distribuição"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado (homologação provisória), sem divergência registrada",
+   "resumo_voto": "Homologa provisoriamente a revisão, com efeito médio de 21,04% (19,94% na alta tensão e 21,46% na baixa tensão). A provisoriedade se limita à base de remuneração, ainda sem valor definitivo da fiscalização. Fixa em zero o componente T do fator X. Aplica o regulamento mais atual de custos operacionais. Limites de DEC/FEC e pleitos metodológicos ficam para processos separados.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:40:18",
+     "justificativa": "base de remuneração provisória por incerteza nas informações da concessionária; aplica a versão mais recente do regulamento; incentivo a investimento precisa considerar a capacidade de pagamento do consumidor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:56:54",
+     "justificativa": "apenas acompanha; voz sem nome na legenda, atribuída por eliminação (três diretores na sessão)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:56:54",
+     "justificativa": "só a base de remuneração fica em aberto com efeito retroativo; investimentos em qualidade e universalização exigem discussão própria; a parcela A segue como principal pressão tarifária",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz a palavra «unanimidade»: ouvem-se dois votos com o relator e nenhuma divergência. O voto de André Pepitone não é nominal; foi atribuído por eliminação, porque os vídeos do bloco da mesma reunião (bWR1FGfmJ5w) citam três diretores votantes e os nomes ouvidos são Romeu Rufino, André Pepitone e Tiago Correia.",
+  "Dígitos finais do processo ilegíveis na legenda.",
+  "As falas longas da discussão não são nominais; a justificativa de Romeu Rufino é atribuída pela condução e pela referência ao «diretor geral».",
+  "Legenda automática: nomes, números e valores podem conter erro; número do processo reconstruído a partir da fala."
+ ]
+}

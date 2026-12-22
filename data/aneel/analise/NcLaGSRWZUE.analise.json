@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "video_id": "NcLaGSRWZUE",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "22ª RPO 2018",
+  "data": "2018-06-26",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "André Pepitone",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Item de retomada da reunião («boa tarde»), após a interrupção do fim da manhã."
+  ]
+ },
+ "itens": [
+  {
+   "id": "5",
+   "ts": "0:00:00",
+   "processo": "48500.000588/2018-24",
+   "interessado": "Centrais geradoras conectadas em 88 kV e 138 kV",
+   "assunto": "Tarifas de uso do sistema de distribuição (TUSDg) de referência das centrais geradoras conectadas em 88 kV a 138 kV para o ciclo 2018/2019",
+   "tema": [
+    "tarifas e revisão tarifária (TUSDg)",
+    "geração",
+    "distribuição"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Estabelece as TUSDg de referência de 1º/07/2018 a 30/06/2019, após a Consulta Pública 5/2018 (dez contribuições). As tarifas não têm aplicação imediata: servem de base para os processos tarifários das distribuidoras acessadas. As distribuidoras passam a usar o sistema de gerenciamento de CUSD em vez de enviar cópias dos contratos.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova a resolução homologatória",
+     "ts": "0:11:22",
+     "justificativa": "adota a Nota Técnica 147/2018 da SGT, com base na REN 349/2009; considera razoável exigir contrato assinado para representar a usina na base de dados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:11:54",
+     "justificativa": "vota com o relator e proclama o resultado",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item; a legenda não traz chamada de presença nem nomes na votação e não usa a palavra «unanimidade».",
+  "Na votação há ao menos dois votos de acompanhamento sem nome na legenda, além do relator e de quem proclama; não foram atribuídos a nenhum diretor.",
+  "Romeu Rufino como quem preside e proclama é inferência: era o Diretor-Geral na data e, nos itens 7 e 16 da mesma reunião, os colegas se dirigem ao «diretor-geral» presente; o nome dele não é dito. Este item foi votado depois da interrupção do fim da manhã, sem nova menção ao Diretor-Geral, daí a confiança baixa."
+ ]
+}

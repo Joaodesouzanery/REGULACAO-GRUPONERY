@@ -1,0 +1,68 @@
+{
+ "meta": {
+  "video_id": "V5qPljBVCKE",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "9ª RPO 2018",
+  "data": "2018-03-27",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral na data; proclama o resultado)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sem chamada de presença neste clipe; composição de três diretores inferida do vídeo EbYfFfTDGNc (bloco da mesma reunião) e dos nomes ditos nos clipes."
+  ]
+ },
+ "itens": [
+  {
+   "id": "11",
+   "ts": "0:00:00",
+   "processo": "48100.003800/1995-89",
+   "interessado": "Usina Hidrelétrica Cubatão S.A.",
+   "assunto": "Extinção da concessão da UHE Cubatão (45 MW), em Joinville/SC",
+   "tema": [
+    "outorgas de geração (hidrelétrica)",
+    "extinção de concessão",
+    "licenciamento ambiental"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado (recomendação ao MME), sem divergência registrada",
+   "resumo_voto": "Recomenda ao Ministério de Minas e Energia extinguir a concessão (Contrato de Concessão 4/1996), por inviabilidade decorrente da falta de licenciamento ambiental, sem execução da garantia de fiel cumprimento, conforme recomendação da SCG.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, pela recomendação de extinção",
+     "ts": "0:06:10",
+     "justificativa": "ausência de licença por fatos excepcionais alheios à empresa; prazo restante não permite amortizar o investimento; contrato de venda com a Celesc já rescindido de comum acordo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:06:40",
+     "justificativa": "apenas acompanha; voz sem nome na legenda, atribuída por eliminação (três diretores na sessão)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:06:40",
+     "justificativa": "vota com o relator e proclama o resultado, sem outra fundamentação",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz a palavra «unanimidade»: ouvem-se dois votos com o relator e nenhuma divergência. O voto de Tiago Correia não é nominal; foi atribuído por eliminação, porque os vídeos do bloco da mesma reunião (EbYfFfTDGNc) citam três diretores votantes e os nomes ouvidos são Romeu Rufino, André Pepitone e Tiago Correia.",
+  "A legenda da chamada diz «uns 10»; o número 11 vem do título do vídeo.",
+  "Legenda automática: nomes, números e valores podem conter erro; número do processo reconstruído a partir da fala."
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "video_id": "d0lav_iCl1I",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "19ª RPO 2018",
+  "data": "2018-06-05",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral; inferido pela data e pela proclamação, e porque é chamado de «Romeu» no Item 4 da mesma reunião)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia",
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Diretoria completa nesta reunião: a fala do Item 1 da mesma sessão (vídeo ApY-8iBODgw) dá boas-vindas a Limp e Sandoval «já com a diretoria completa». Os nomes vêm de citações e relatorias em vídeos da mesma reunião e da data; este clipe não traz chamada.",
+   "Último item da pauta; a sessão é encerrada no fim do clipe."
+  ]
+ },
+ "itens": [
+  {
+   "id": "8",
+   "ts": "0:00:00",
+   "processo": "não informado na fala",
+   "interessado": "Assuruá Geradora de Energia Solar (usina fotovoltaica em Itaguaçu da Bahia, BA)",
+   "assunto": "Alteração do cronograma de implantação da central geradora fotovoltaica Assuruá, com energia vendida no Leilão de Reserva 8/2015 (retorno de pedido de vista)",
+   "tema": [
+    "outorgas de geração (solar)",
+    "leilões (energia de reserva)",
+    "excludente de responsabilidade",
+    "voto-vista"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado, sem divergência registrada, nos termos do voto do relator, acompanhado pelo voto-vista (deferida a alteração de datas; indeferida a isenção de obrigações e penalidades)",
+   "resumo_voto": "Defere a alteração das datas de início da operação comercial e do suprimento e indefere a isenção das obrigações e penalidades contratuais decorrentes da restrição de injeção de 17.000 kW imposta pela Coelba. O voto-vista confirma o relator: o IPHAN levou 11 meses para etapas que deveriam somar 105 dias e a Coelba demorou no parecer de acesso; SFG e Procuradoria reconheceram a excludente de responsabilidade.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, defere a alteração do cronograma e indefere a isenção de penalidades (voto proferido na 5ª RPO, em 27/02/2018)",
+     "ts": "0:00:31",
+     "justificativa": "voto relembrado na leitura do voto-vista: altera início da operação comercial e do suprimento; nega isenção das penalidades pela restrição de injeção de 17.000 kW",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "0:04:06",
+     "justificativa": "pediu vista para examinar a responsabilidade pelo atraso; SFG e Procuradoria indicam que a demora do IPHAN e da Coelba não é imputável ao agente (art. 393 do Código Civil e art. 19 da lei citada na fala)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:04:48",
+     "justificativa": "vota com o relator e proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não separa as vozes na votação e a proclamação não usa a palavra «unanimidade»: por isso só constam o relator, quem proclama e quem pôde ser identificado na discussão. Os demais presentes não tiveram voto atribuído; não há divergência audível.",
+  "O voto de Romeu Rufino é atribuído por ser a voz que vota por último e proclama; o nome não é dito neste clipe. O marcador «Daniel Danna» é erro da legenda («da ANEEL»).",
+  "O número do processo não é dito. Nomes «Sururu», «Suri» e «Açor» na legenda são Assuruá; «coreia cuba» é Coelba.",
+  "A legenda traz «5ª reunião pública de 2017 18»; a data dita é 27 de fevereiro de 2018. O número da lei citada («3360 2016») provavelmente é 13.360/2016."
+ ]
+}

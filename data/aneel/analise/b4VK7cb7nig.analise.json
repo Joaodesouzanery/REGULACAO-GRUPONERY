@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "video_id": "b4VK7cb7nig",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1ª RPO 2018",
+  "data": "2018-01-23",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe com um único item da pauta. A abertura da mesma reunião (vídeo 6-11UmwSnDg) informa quórum de três diretores; os três são Romeu Rufino, André Pepitone e Tiago Correia, pelos itens 1 a 10."
+  ]
+ },
+ "itens": [
+  {
+   "id": "7",
+   "ts": "0:00:00",
+   "processo": "48500.000142/2018-38 (ano incerto na legenda)",
+   "interessado": "Abragel; Central Elétrica Anhanguera S.A.; Hidrelétrica Malagone S.A.; Santa Helena Energia S.A. (em recuperação judicial)",
+   "assunto": "Requerimentos administrativos para parcelar débitos no mercado de curto prazo da CCEE decorrentes do ajuste do MRE (GSF), após a perda de liminar",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "risco hidrológico (GSF/MRE)",
+    "judicialização e parcelamento de débitos"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "conhecido e negado provimento, sem divergência registrada",
+   "resumo_voto": "Conhece dos requerimentos e nega provimento. As geradoras não aderiram ao parcelamento da REN 736/2016 e só ofereceram desistência da ação depois de perder a liminar; duas das três já haviam quitado o débito, e a Santa Helena pode buscar solução na recuperação judicial. Houve sustentação oral de Frederico Rodrigues, pela Abraceel (0:05:32): favorável ao parcelamento, mas decidido pelos credores no âmbito da CCEE. A Procuradoria opinou pelo indeferimento.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:19:14",
+     "justificativa": "o parcelamento em até seis vezes tem sido admitido para quem desiste espontaneamente de ação com liminar vigente; aqui a contrapartida veio só após o insucesso judicial e não basta; o indeferimento dá o sinal regulatório ao mercado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator (apoio manifestado na discussão)",
+     "ts": "0:19:36",
+     "justificativa": "corrobora o voto: os agentes não repactuaram o risco; destaca o sinal regulatório de que é melhor buscar o acordo do que esperar o fim do litígio, com alcance além do caso concreto",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:24:18",
+     "justificativa": "distingue quem fez acordo e desistiu da ação de quem manteve o litígio e assumiu o risco de perder a liminar; por ser crédito privado, o parcelamento deveria ser tratado na CCEE, sem que a diretoria abra mão de atuar em situação excepcional; concorda com o relator",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz chamada de presença nem a palavra «unanimidade». Quórum de três diretores informado na abertura da reunião, em outro vídeo. Nomes dos ausentes não são ditos.",
+  "O voto de Romeu Rufino é inferido: quem preside e proclama diz «também voto com o relator», e ele era o Diretor-Geral na data.",
+  "A fala de Tiago Correia é identificada pela referência seguinte («como disse o diretor Tiago»); o voto dele não é dito de forma nominal na votação.",
+  "A fala atribuída a Romeu Rufino na discussão é confirmada pelo item 8, em que o relator remete ao que «falou o Romeu anteriormente».",
+  "A legenda confunde Abragel e Abraceel («abrasel») e troca valores das tabelas de débito; os valores foram omitidos.",
+  "Número do processo reconstruído da legenda (inferência): «48 500 000 1 42 m 16 38»."
+ ]
+}

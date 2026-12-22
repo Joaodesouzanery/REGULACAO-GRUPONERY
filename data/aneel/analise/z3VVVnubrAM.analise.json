@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "video_id": "z3VVVnubrAM",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos (rótulos {} pouco confiáveis); ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "27ª RPO 2018",
+  "data": "2018-07-31",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Tiago Correia",
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [
+   "André Pepitone"
+  ],
+  "observacoes": [
+   "Abertura da 27ª RPO (vídeo vK7I8dH0W2U): quórum de quatro diretores. Pelos clipes da mesma reunião falam ou são nomeados Romeu Rufino, Tiago Correia, Rodrigo Limp e Sandoval Feitosa; a ausência de André Pepitone é inferida por eliminação."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:00",
+   "processo": "48500.000808/2018-10 (inferido; legenda: «48 500 00 08 08 2008 disto 10»)",
+   "interessado": "Ministério de Minas e Energia; CCEE; geradores e distribuidoras participantes do leilão",
+   "assunto": "Resultado da Audiência Pública 21/2018: edital do Leilão 3/2018 (A-6), para compra de energia de novos empreendimentos de geração (Portaria MME 44/2018)",
+   "tema": [
+    "leilões (geração, transmissão, reserva de capacidade)",
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)",
+    "comercialização (CCEE, PLD, contratos)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado o edital do Leilão A-6 de 2018, sem divergência registrada",
+   "resumo_voto": "Aprova edital e anexos do leilão de 31/08/2018, com suprimento a partir de 01/01/2024 para fontes hidrelétrica, eólica e termelétrica (biomassa, carvão e gás). Mantém a sazonalização do contrato eólico por quantidade pelo perfil de geração, para reduzir risco e prêmio na transição do modelo por disponibilidade, e admite rever a curva se mudar a garantia física. Aprova resolução com TUST e TUSDg de referência e amplia para 90 dias o prazo de a CCEE detalhar despesas (altera o Despacho 4.190/2014). Audiência com 109 contribuições de 23 instituições.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:15:24",
+     "justificativa": "a sazonalização proposta mitiga risco do gerador e favorece competitividade e financiabilidade; distribuidoras têm portfólio para gerir a exposição",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator",
+     "ts": "0:17:15",
+     "justificativa": "diz que vota com o relator, sem fundamentação própria; nome não dito na legenda, atribuído por eliminação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "0:17:15",
+     "justificativa": "diz que vota com o relator, sem fundamentação própria; nome não dito na legenda, atribuído por eliminação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:16:33",
+     "justificativa": "parabeniza relator e equipe; considera adequada e prudente a calibragem da migração da eólica para contrato por quantidade",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado, sem chamada nominal de votos: presença deduzida da abertura da reunião (outro vídeo) e votos de quem não é nomeado atribuídos por eliminação, com minuto aproximado.",
+  "A legenda não traz a palavra «unanimidade»; o resultado é descrito como sem divergência registrada.",
+  "Além do relator, ouvem-se três votos favoráveis sem nome, número igual ao dos demais presentes; a ordem entre Rodrigo Limp e Sandoval Feitosa é desconhecida.",
+  "O elogio em 0:16:33 não é nomeado; atribuído a Romeu Rufino porque segue direto para a votação.",
+  "A legenda da abertura (vK7I8dH0W2U) lista o item 1 entre os retirados de pauta, mas depois o inclui na ordem de chamada, e este clipe mostra a deliberação: provável erro da legenda.",
+  "«daniel» na legenda é «da ANEEL»; o rótulo de falante «Daniel Danna» foi desconsiderado. Números e valores da legenda automática podem conter erro."
+ ]
+}

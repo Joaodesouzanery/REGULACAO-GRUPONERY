@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "iCKH0vtyvFw",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "7ª RPO 2018",
+  "data": "2018-03-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores (citado na abertura da reunião, vídeo bWR1FGfmJ5w; no item 12 fala-se em «três votos»); no item 12 são citados André, Tiago e «o diretor-geral».",
+   "No início do clipe, o item 12 é deixado para o final da reunião por ainda estar sendo trabalhado."
+  ]
+ },
+ "itens": [
+  {
+   "id": "13",
+   "ts": "0:00:17",
+   "processo": "48500.001632/2016; 48500.001631/2016",
+   "interessado": "Rio Paraná Energia S.A. (UHEs Jupiá e Ilha Solteira)",
+   "assunto": "Anuência à proposta de modernização das UHEs Jupiá e Ilha Solteira, para enquadramento como projeto prioritário e emissão de debêntures de infraestrutura (Lei 12.431/2011)",
+   "tema": [
+    "geração hidrelétrica (cotas, modernização)",
+    "debêntures de infraestrutura",
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Anui à proposta de modernização nos termos da Portaria MME 364/2017. Sustentação oral de Wilson Martins de Almeida (sindicato dos trabalhadores na indústria de energia elétrica de Campinas), que pediu fiscalização mais próxima das obras, citando subcontratação e incidentes.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:14:20",
+     "justificativa": "cabe à concessionária definir os investimentos e assumir os riscos; à Agência cabe exigir a qualidade e fiscalizar; não há óbice à anuência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:14:36",
+     "justificativa": "só declara que acompanha; sem fundamentação própria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:14:40",
+     "justificativa": "só declara que acompanha e proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, sem chamada de presença; falantes inferidos pelo contexto. As etiquetas automáticas de falantes do .md (ex.: Ricardo Tili, Daniel Danna, Efrain Cruz) são incompatíveis com a data e foram desconsideradas.",
+  "A legenda não nomeia quem diz «voto com o relator»: ouvem-se duas adesões e a proclamação, e a reunião tinha só três diretores; atribuição a Tiago Correia e Romeu Rufino por exclusão (confiança média).",
+  "Números de processo reconstruídos da legenda; nome do sustentante conforme a legenda."
+ ]
+}

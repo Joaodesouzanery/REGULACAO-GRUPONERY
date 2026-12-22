@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "Odf2RVDdZmo",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "7ª RPO 2018",
+  "data": "2018-03-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores (citado na abertura da reunião, vídeo bWR1FGfmJ5w; no item 12 fala-se em «três votos»); no item 12 são citados André, Tiago e «o diretor-geral».",
+   "O clipe termina no início da leitura do item 4 (reajuste tarifário anual de 2018 da Light), sem deliberação no trecho; não registrado como item."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2",
+   "ts": "0:00:00",
+   "processo": "48500.000648/2017-43",
+   "interessado": "Concessionárias e interessados em transmissão; MME",
+   "assunto": "Abertura de audiência pública sobre a minuta do edital e anexos do Leilão de Transmissão 2/2018",
+   "tema": [
+    "leilões (geração, transmissão, reserva de capacidade)",
+    "transmissão (RAP, outorgas, reforços)",
+    "regulação normativa (resolução, consulta/audiência pública)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Instaura audiência pública por intercâmbio documental de 15/03 a 13/04/2018. São 24 lotes, com investimentos estimados em 8,9 bilhões de reais e leilão previsto para 28/06/2018 na B3.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:08:15",
+     "justificativa": "instrução concluída pela SEL e pela SCT; lotes pulverizados favorecem a competição; destaca a inovação do enquadramento no REIDI e a necessidade de aprimorar os modelos de contrato entre transmissoras",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:08:50",
+     "justificativa": "só declara que acompanha; sem fundamentação própria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:08:54",
+     "justificativa": "só declara que acompanha e proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, sem chamada de presença; falantes inferidos pelo contexto. As etiquetas automáticas de falantes do .md (ex.: Ricardo Tili, Daniel Danna, Efrain Cruz) são incompatíveis com a data e foram desconsideradas.",
+  "A legenda não nomeia quem diz «voto com o relator»: ouvem-se duas adesões e a proclamação, e a reunião tinha só três diretores; atribuição a Tiago Correia e Romeu Rufino por exclusão (confiança média).",
+  "Número do processo reconstruído da legenda («48 500 00 648 2017 disse 43»)."
+ ]
+}

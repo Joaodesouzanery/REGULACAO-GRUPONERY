@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "video_id": "cgbmoNc7XY4",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "23ª RPO 2018",
+  "data": "2018-07-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, citado como «doutor romeu»)",
+  "diretores_presentes": [
+   "Sandoval Feitosa",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Último item da pauta; o presidente encerra a 23ª Reunião Pública Ordinária.",
+   "No clipe do item 1, André Pepitone anunciou que se ausentaria do colegiado; presença dele neste item não verificável na legenda."
+  ]
+ },
+ "itens": [
+  {
+   "id": "9",
+   "ts": "0:00:00",
+   "processo": "48500.002707/2018-83",
+   "interessado": "Hidrelétrica Morro Grande Ltda. (PCH Morro Grande)",
+   "assunto": "Medida cautelar para suspender direitos e obrigações decorrentes da implantação da PCH Morro Grande (CCEAR do Leilão 10/2013, A-5)",
+   "tema": [
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)",
+    "comercialização (CCEE, PLD, contratos)",
+    "medida cautelar",
+    "licenciamento ambiental e excludente de responsabilidade"
+   ],
+   "relator": "Sandoval Feitosa",
+   "resultado": "retirado de pauta pelo relator após discussão (retorno previsto para a próxima reunião)",
+   "resumo_voto": "O relator votou por deferir a cautelar e suspender a entrega de energia dos CCEAR e as obrigações do edital até a decisão do pedido de excludente de responsabilidade (licença de instalação indeferida pela Fepam). Na discussão houve dúvida sobre a fumaça do bom direito; o relator retirou o processo para complementar a instrução com a área técnica. Não houve votação.",
+   "votos": [
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "relator, propõe deferir a cautelar; retira o processo de pauta",
+     "ts": "0:07:29",
+     "justificativa": "pedido de excludente feito em agosto de 2017 e não analisado antes do início do suprimento; cobranças desde 01/05/2018 caracterizam perigo da demora",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "não votou (retirado de pauta)",
+     "ts": "0:09:05",
+     "justificativa": "vê o perigo da demora, mas tem dúvida sobre a fumaça do bom direito; prefere decidir logo o mérito ou fixar prazo; excludentes costumam ser negados",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "9",
+   "processo": "48500.002707/2018-83",
+   "motivo": "Retirado pelo relator Sandoval Feitosa para complementar, com a área técnica, a análise da fumaça do bom direito.",
+   "ts": "0:15:46"
+  }
+ ],
+ "limites_da_analise": [
+  "Outro diretor, não nomeado, concorda em parte com o Diretor-Geral (0:13:26) e pede melhor fundamentação da fumaça do bom direito; não atribuído.",
+  "A legenda anuncia o item como «19»; o título do vídeo e a ordem da pauta indicam item 9.",
+  "Falas de Romeu Rufino atribuídas porque o relator responde ao «doutor romeu».",
+  "Legenda automática: nomes, números e percentuais podem conter erros; a legenda não traz chamada de presença."
+ ]
+}

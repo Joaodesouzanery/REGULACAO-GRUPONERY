@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "cItfD3aeV0I",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "6ª RPO 2018",
+  "data": "2018-03-06",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores (declarado na abertura da reunião, vídeo 0QMP9YS4wxw; no item 4 André Pepitone fala em «apenas três diretores»); Tiago, Romeu e André são citados pelo nome no item 4."
+  ]
+ },
+ "itens": [
+  {
+   "id": "7",
+   "ts": "0:00:03",
+   "processo": "não identificado (não dito no trecho)",
+   "interessado": "Light Serviços de Eletricidade S.A.",
+   "assunto": "Pedido de reconsideração contra a Resolução Homologatória 2.206/2017 (4ª revisão tarifária periódica) e a resolução autorizativa que fixou os limites de DEC e FEC de 2018 a 2022",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "qualidade do serviço (DEC/FEC)",
+    "áreas de risco e violência",
+    "recursos administrativos"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "conhecido e negado provimento, sem divergência registrada",
+   "resumo_voto": "Conhece e nega provimento quanto à remuneração das obrigações especiais (receitas irrecuperáveis) e à reavaliação dos limites de DEC/FEC. Sustentação oral de Angela Magalhães Gomes (Light). No debate, o relator concorda em suprimir o parágrafo 18 do voto, para não fechar a porta a uma revisão futura da metodologia para áreas de risco.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, nega provimento",
+     "ts": "0:17:20",
+     "justificativa": "a retirada das receitas irrecuperáveis decorre do novo contrato e não é alteração de patamar regulatório; limites de DEC/FEC seguem a metodologia vigente; reconhece que ela deve evoluir para refletir áreas de risco e suprime o parágrafo 18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator, com ressalva de fundamentação",
+     "ts": "0:17:41",
+     "justificativa": "não há elementos para mudar agora, mas a decisão não deveria vincular a Agência contra a revisão futura dos limites se houver método melhor para áreas de violência; meta inadequada encarece a tarifa sem benefício",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:20:14",
+     "justificativa": "não é o momento de decidir sobre áreas de risco, mas a porta não está fechada; aguarda o resultado do estudo em curso na Ampla/Enel Rio",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, sem chamada de presença; falantes inferidos pelo contexto. As etiquetas automáticas de falantes do .md (ex.: Ricardo Tili, Daniel Danna, Efrain Cruz) são incompatíveis com a data e foram desconsideradas.",
+  "Falas do debate atribuídas pelo contexto: Tiago Correia é citado nominalmente pelo relator; a fala de 0:20:14 é atribuída ao Diretor-Geral por exclusão.",
+  "Número da resolução autorizativa aparece como 6236 e 6266 na legenda; não foi fixado."
+ ]
+}

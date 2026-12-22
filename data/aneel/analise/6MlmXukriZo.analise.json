@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "video_id": "6MlmXukriZo",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "14ª RPO 2018",
+  "data": "2018-05-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "André Pepitone",
+   "Tiago Correia",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "O presidente encerra a 14ª reunião ao fim deste clipe: o item 10 foi o último apreciado, embora haja item 11 na pauta (ordem alterada).",
+   "Presença limitada a quem é identificável; a legenda não traz chamada nem declaração de ausência."
+  ]
+ },
+ "itens": [
+  {
+   "id": "10",
+   "ts": "0:00:00",
+   "processo": "48500.002688/2005-17; 48500.001096/2001-09",
+   "interessado": "Eletronorte (Centrais Elétricas do Norte do Brasil S.A.)",
+   "assunto": "Ampliação da potência instalada e prorrogação da concessão da UHE Curuá-Una (Santarém/PA)",
+   "tema": [
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)",
+    "prorrogação de concessão"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Altera a potência da UHE Curuá-Una de 30,3 MW para 42,8 MW e prorroga a concessão por 20 anos contados da autorização da ampliação, condicionada à entrada em operação comercial da quarta unidade geradora até o fim da concessão atual; aprova o terceiro termo aditivo ao contrato. Não acolhe o pedido da Eletronorte de contar o prazo a partir de julho de 2028.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:09:35",
+     "justificativa": "o que justifica a prorrogação do art. 26, § 7º, da Lei 9.427/1996 é a ampliação da capacidade, logo o prazo conta do ato que a autoriza; o decreto invocado regula outra hipótese; mesmo entendimento da Procuradoria e do caso Celso Ramos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:10:16",
+     "justificativa": "sem fala própria na votação; nome atribuído por exclusão (quórum de três diretores)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:10:23",
+     "justificativa": "sem argumento próprio na votação; proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática, sem chamada de presença e sem a palavra «unanimidade»; números, nomes e valores podem conter erros de reconhecimento.",
+  "Romeu Rufino não é nomeado neste clipe: a atribuição da presidência e do voto de quem proclama decorre da data (Diretor-Geral até 13/08/2018) e de saudações a ele em outros clipes da mesma reunião.",
+  "As etiquetas de falante do .md (Ricardo Tili, Efrain Cruz, Daniel Danna) são erradas para a data e foram desprezadas; «daniel» na legenda é «da ANEEL».",
+  "Na 14ª reunião o representante ouvido no item 11 (vídeo vhjjisSolkQ, 0:10:33) menciona «quórum mínimo de três diretores»; o voto do terceiro diretor foi atribuído por exclusão, com confiança baixa.",
+  "O ano do segundo processo é lido como 2001 na abertura e 2010 no dispositivo."
+ ]
+}

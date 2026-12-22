@@ -1,0 +1,68 @@
+{
+ "meta": {
+  "video_id": "F7jUBixwrII",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1ª RPO 2018",
+  "data": "2018-01-23",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe com um único item da pauta. A abertura da mesma reunião (vídeo 6-11UmwSnDg) informa quórum de três diretores; os três são Romeu Rufino, André Pepitone e Tiago Correia, pelos itens 1 a 10."
+  ]
+ },
+ "itens": [
+  {
+   "id": "6",
+   "ts": "0:00:00",
+   "processo": "48500.000602/2014-66",
+   "interessado": "conselhos de consumidores de energia elétrica; distribuidoras com áreas de concessão agrupadas (grupos Energisa e CPFL citados)",
+   "assunto": "Abertura de audiência pública para alterar a REN 451/2011 e definir procedimentos de recomposição do conselho de consumidores nos casos de agrupamento de áreas de concessão",
+   "tema": [
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)",
+    "conselho de consumidores",
+    "agrupamento de concessões de distribuição"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado (abertura de audiência pública), sem divergência registrada",
+   "resumo_voto": "Instaura audiência pública por intercâmbio documental em duas fases: 25/01 a 23/02/2018, para contribuições à minuta, e 24/02 a 10/03/2018, para manifestações sobre as contribuições da primeira fase. A minuta prevê processo eleitoral em até 60 dias e, sem acordo, sorteio público pela ANEEL.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:09:06",
+     "justificativa": "a lei prevê um único conselho por área de concessão; nos agrupamentos autorizados em 2017 faltou regra e não houve consenso entre os conselhos, o que pode se repetir",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:09:38",
+     "justificativa": "uma voz sem nome diz votar com o relator, sem fundamentação; atribuída por eliminação (quórum de três diretores)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:09:40",
+     "justificativa": "diz que também vota com o relator e proclama a decisão; sem fundamentação própria neste clipe",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz chamada de presença nem a palavra «unanimidade». O voto de André Pepitone é atribuído por eliminação: há uma voz sem nome que vota com o relator antes do presidente, e a sessão tinha quórum de três. Nomes dos ausentes não são ditos.",
+  "O voto de Romeu Rufino é inferido: quem preside e proclama diz «também voto com o relator», e ele era o Diretor-Geral na data.",
+  "Número do processo reconstruído da legenda (inferência): «48 500 00 06 02 2014 66»."
+ ]
+}

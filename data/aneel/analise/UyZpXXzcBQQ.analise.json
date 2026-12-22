@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "video_id": "UyZpXXzcBQQ",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "25ª RPO 2018",
+  "data": "2018-07-17",
+  "formato": "presencial",
+  "presidente_da_sessao": "Tiago Correia (diretor-geral substituto; inferido pela ordem das falas de voto)",
+  "diretores_presentes": [
+   "Tiago Correia",
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [
+   "André Pepitone (férias)"
+  ],
+  "observacoes": [
+   "Sustentação oral do representante das duas empresas (nome ilegível na legenda; algo como «Schmidt Almeida»), que pediu advertência ou redução para um ano ou um ano e meio.",
+   "Item destacado do bloco na abertura da reunião.",
+   "O relator avisou que os documentos no processo de revogação das outorgas ainda eram insuficientes."
+  ]
+ },
+ "itens": [
+  {
+   "id": "16",
+   "ts": "0:00:00",
+   "processo": "48500.005585/2016-15",
+   "interessado": "Comodoro Energética S.A. e Presente de Deus Energética S.A. (PCHs Comodoro e Presente de Deus)",
+   "assunto": "Pedido de reconsideração contra o despacho de 2017 que suspendeu por dois anos o direito das empresas, e de suas controladas, coligadas e controladoras diretas, de contratar com a ANEEL ou participar de suas licitações, por falta de garantia de fiel cumprimento no Leilão 6/2014",
+   "tema": [
+    "fiscalização e sanções",
+    "leilões",
+    "recursos administrativos",
+    "outorgas de geração (PCH)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "conhecido e negado provimento, sem divergência registrada",
+   "resumo_voto": "Conhece do pedido e nega provimento, mantendo a suspensão por dois anos: o prazo dado foi suficiente, havia outras modalidades de garantia e os demais vencedores cumpriram o edital.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, nega provimento (proclama)",
+     "ts": "0:25:01",
+     "justificativa": "não aportar garantia após vencer leilão é infração muito grave e põe em risco a contratação regulada; dois anos é a pena adotada em casos semelhantes; o problema real foi a saída de sócio, risco do negócio",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator",
+     "ts": "0:25:28",
+     "justificativa": "fala curta de acompanhamento, sem nome na legenda; atribuída por eliminação (quórum de três)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "0:25:28",
+     "justificativa": "fala curta de acompanhamento, sem nome na legenda; atribuída por eliminação (quórum de três)",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Número do despacho recorrido truncado na legenda (termina em 78); omitido.",
+  "Clipe de um único item; ts = tempo do clipe. O quórum de três diretores foi declarado na abertura da 25ª RPO (vídeo rvaXxZwNJEU), sem nomes.",
+  "Os três presentes foram deduzidos: Tiago Correia, Rodrigo Limp e Sandoval Feitosa são os relatores que falam nos itens da reunião; André Pepitone estava em férias (dito no item 1). Tiago Correia como presidente (diretor-geral substituto) é inferência: quem proclama diz «eu também voto com o relator» nos itens de Sandoval e de Rodrigo, e não o diz nos itens de Tiago.",
+  "As falas de acompanhamento são ouvidas, mas sem nome na legenda; a atribuição é por eliminação (quórum de três). A proclamação não usa a palavra «unanimidade».",
+  "Legenda automática: nomes e números podem conter erro; «daniel»/«da neo» = «da ANEEL»."
+ ]
+}

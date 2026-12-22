@@ -1,0 +1,68 @@
+{
+ "meta": {
+  "video_id": "PBhDEBLVn_s",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "2ª RPO 2018",
+  "data": "2018-01-30",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": []
+ },
+ "itens": [
+  {
+   "id": "4",
+   "ts": "0:00:00",
+   "processo": "48500.005353/2017; 48500.000275/2018",
+   "interessado": "Companhia Energética do Rio Grande do Norte (Cosern)",
+   "assunto": "Abertura de audiência pública sobre a 4ª revisão tarifária periódica da Cosern (vigência em 22/04/2018) e limites de DEC e FEC de 2019 a 2023",
+   "tema": [
+    "tarifas e revisão tarifária (RTP)",
+    "qualidade do serviço (DEC/FEC)",
+    "regulação normativa (audiência pública)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "abertura de audiência pública aprovada, sem divergência registrada",
+   "resumo_voto": "Audiência pública de 31/01 a 17/03/2018, com sessão presencial em Natal em 14/03. Proposta com efeito médio de 14,88% (16,18% na alta tensão e 14,35% na baixa tensão).",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:11:02",
+     "justificativa": "todos os componentes de custo subiram; a Cosern é eficiente nos custos operacionais e cumpre os limites de DEC e FEC",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:14:32",
+     "justificativa": "acompanha; na discussão, diz que cada item isolado parece pequeno, mas o conjunto eleva a tarifa, e que o WACC merece atenção (fala atribuída por inferência)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:11:35",
+     "justificativa": "impacto menor que o da Coelba por menor peso das cotas e dos investimentos; novo WACC pode alterar o resultado final",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz chamada de presença. O quadro de três diretores é dito na própria reunião (itens 3 e 10 da 2ª RPO: «apenas três diretores», «quadro mínimo»).",
+  "Os votos «voto com o relator» são ouvidos sem nome: atribuídos por eliminação no quadro de três diretores e pela ordem usual (Diretor-Geral por último, proclamando); por isso confiança media.",
+  "A legenda não traz a palavra «unanimidade»; o resultado registra apenas que não houve divergência.",
+  "A troca de comentários sobre o WACC não tem nomes na legenda; a autoria das falas é inferida.",
+  "Legenda automática: nomes, números e valores podem conter erro de reconhecimento."
+ ]
+}

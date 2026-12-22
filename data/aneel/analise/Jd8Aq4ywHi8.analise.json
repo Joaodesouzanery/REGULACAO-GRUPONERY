@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "video_id": "Jd8Aq4ywHi8",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1ª RPO 2018",
+  "data": "2018-01-23",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe com um único item da pauta. A abertura da mesma reunião (vídeo 6-11UmwSnDg) informa quórum de três diretores; os três são Romeu Rufino, André Pepitone e Tiago Correia, pelos itens 1 a 10.",
+   "O item foi anunciado com pequena alteração na ordem da pauta."
+  ]
+ },
+ "itens": [
+  {
+   "id": "5",
+   "ts": "0:00:00",
+   "processo": "48500.004500/2006-75",
+   "interessado": "distribuidoras com mercado próprio inferior a 500 GWh/ano e agentes supridores; Neoenergia (contribuinte)",
+   "assunto": "Resultado da segunda fase da Audiência Pública 86/2016, sobre o aprimoramento da REN 323/2008 (informação, registro, aprovação e homologação de contratos de comercialização de energia elétrica)",
+   "tema": [
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)",
+    "comercialização (CCEE, PLD, contratos)",
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Aprova resolução normativa que altera os módulos 3, 4 e 11 do PRORET para aprimorar a gestão dos contratos entre distribuidoras com mercado próprio inferior a 500 GWh/ano e seus agentes supridores. Se a distribuidora suprida não informar o montante contratado no prazo, 20% da energia faturada é tratada como fora da faixa de tolerância. Das três contribuições da Neoenergia, duas foram aceitas no todo ou em parte e uma já estava prevista.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:07:54",
+     "justificativa": "cria incentivo para que as distribuidoras supridas informem os dados no prazo; automatiza a elaboração dos contratos; reduz risco de falha e de penalidade; compatibiliza os submódulos do PRORET",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:08:12",
+     "justificativa": "uma voz sem nome diz votar com o relator, sem fundamentação; atribuída por eliminação (quórum de três diretores)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:08:18",
+     "justificativa": "diz que também vota com o relator e proclama a decisão; sem fundamentação própria neste clipe",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz chamada de presença nem a palavra «unanimidade». O voto de André Pepitone é atribuído por eliminação: há uma voz sem nome que vota com o relator antes do presidente, e a sessão tinha quórum de três. Nomes dos ausentes não são ditos.",
+  "O voto de Romeu Rufino é inferido: quem preside e proclama diz «também voto com o relator», e ele era o Diretor-Geral na data.",
+  "Número do processo reconstruído da legenda (inferência): «48 500 00 45 00 2006 de 75».",
+  "A legenda grafa a audiência pública como 86, 96 e «p-36»; adotado 86/2016, da leitura do item."
+ ]
+}

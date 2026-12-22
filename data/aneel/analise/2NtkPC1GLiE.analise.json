@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "2NtkPC1GLiE",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "6ª RPO 2018",
+  "data": "2018-03-06",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores (declarado na abertura da reunião, vídeo 0QMP9YS4wxw; no item 4 André Pepitone fala em «apenas três diretores»); Tiago, Romeu e André são citados pelo nome no item 4."
+  ]
+ },
+ "itens": [
+  {
+   "id": "5",
+   "ts": "0:00:00",
+   "processo": "48500.001164/2001-59",
+   "interessado": "Geradores hidrelétricos que recolhem a compensação financeira (CFURH)",
+   "assunto": "Resultado da Audiência Pública 81/2017: atualização da Resolução 67/2001 quanto à cobrança de multa e juros por atraso no recolhimento da compensação financeira pela utilização de recursos hídricos",
+   "tema": [
+    "regulação normativa (resolução, consulta/audiência pública)",
+    "CDE e encargos setoriais",
+    "geração hidrelétrica (CFURH)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Aprova resolução normativa que ajusta a Resolução 67/2001: os créditos em atraso passam a ter juros e multa de mora calculados conforme a legislação dos tributos federais, no lugar de juros de 1% ao mês e multa de 10%.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:04:08",
+     "justificativa": "adequar a norma aos comandos legais sobre multa e juros; proposta apoiada pelas áreas técnicas e pela Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:04:30",
+     "justificativa": "só declara que acompanha; sem fundamentação própria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:04:35",
+     "justificativa": "só declara que acompanha e proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, sem chamada de presença; falantes inferidos pelo contexto. As etiquetas automáticas de falantes do .md (ex.: Ricardo Tili, Daniel Danna, Efrain Cruz) são incompatíveis com a data e foram desconsideradas.",
+  "A legenda não nomeia quem diz «voto com o relator»: ouvem-se duas adesões e a proclamação, e a reunião tinha só três diretores; atribuição a Tiago Correia e Romeu Rufino por exclusão (confiança média).",
+  "A legenda se contradiz sobre contribuições à audiência: o relator diz que não houve e, depois da proclamação, há reparo de que o Instituto de Engenharia do Paraná contribuiu.",
+  "Número do processo reconstruído da legenda («48 500 00 11 64 mil e um de 59»)."
+ ]
+}

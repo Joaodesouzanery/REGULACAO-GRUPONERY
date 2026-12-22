@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "video_id": "vZgMUAiBCks",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "6ª RPO 2018",
+  "data": "2018-03-06",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores (declarado na abertura da reunião, vídeo 0QMP9YS4wxw; no item 4 André Pepitone fala em «apenas três diretores»); Tiago, Romeu e André são citados pelo nome no item 4.",
+   "Após o item 8, anunciada correção de pequenos erros materiais nos valores dos itens 14 e 25, já deliberados no bloco; em seguida a 6ª reunião é encerrada (0:11:50)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "8",
+   "ts": "0:00:00",
+   "processo": "48500.004243/2008-78",
+   "interessado": "Renova Energia S.A. (controladora de Centrais Eólicas São Salvador)",
+   "assunto": "Pedido de reconsideração contra o Despacho 4.006/2017, que indeferiu a alteração do cronograma de implantação e da data de suprimento da EOL São Salvador (Riacho de Santana/BA)",
+   "tema": [
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)",
+    "comercialização (CCEE, PLD, contratos)",
+    "recursos administrativos",
+    "excludente de responsabilidade"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "conhecido e negado provimento, sem divergência registrada",
+   "resumo_voto": "Conhece e nega provimento: o atraso da subestação de transmissão não tem nexo causal com o atraso da usina, que não estava apta a operar; a isenção contratual do vendedor só vale se a usina estiver apta à operação comercial.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, nega provimento",
+     "ts": "0:09:38",
+     "justificativa": "ausência de nexo causal; usina não estava apta a gerar; isenção contratual depende da aptidão à operação comercial; acolhe a Procuradoria, em sentido diverso da recomendação da SCG de afastar as obrigações comerciais no período",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:09:59",
+     "justificativa": "só declara que acompanha; sem fundamentação própria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:10:03",
+     "justificativa": "só declara que acompanha e proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, sem chamada de presença; falantes inferidos pelo contexto. As etiquetas automáticas de falantes do .md (ex.: Ricardo Tili, Daniel Danna, Efrain Cruz) são incompatíveis com a data e foram desconsideradas.",
+  "A legenda não nomeia quem diz «voto com o relator»: ouvem-se duas adesões e a proclamação, e a reunião tinha só três diretores; atribuição a Tiago Correia e Romeu Rufino por exclusão (confiança média).",
+  "Número do processo reconstruído da legenda. A área que recomendou afastar as obrigações comerciais aparece como «scm»/«scg»; adotado SCG."
+ ]
+}

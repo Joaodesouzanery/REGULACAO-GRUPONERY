@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "0wZ2onUtYsk",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "17ª RPO 2018",
+  "data": "2018-05-22",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data, pela condução e por ser saudado em outro item da mesma reunião)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Tiago Correia",
+   "André Pepitone"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião com quórum de três diretores, declarado na abertura (outro clipe da 17ª RPO).",
+   "Sustentação oral: Paulo (sobrenome incerto na legenda), pela ABRATE."
+  ]
+ },
+ "itens": [
+  {
+   "id": "7",
+   "ts": "0:00:00",
+   "processo": "não legível com segurança (legenda: «48 500 00 29 2011 2016 de 78»)",
+   "interessado": "transmissoras (ABRATE, ABDIB), geradores e demais acessantes",
+   "assunto": "Resultado da Audiência Pública 49/2017: regulamentação dos pagamentos de custos incorridos por transmissoras e outras obrigações associadas à conexão de usuários às suas instalações",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "regulação normativa",
+    "conexão e acesso à rede"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Aprova alterações nas Resoluções Normativas 67/2004, 68/2004 e 722/2016 e no Submódulo 3.3 dos Procedimentos de Rede. Define percentuais de ressarcimento à transmissora conforme o nível de tensão, com base no Banco de Preços, e incentivo ao cumprimento de prazo; não retroage a contratos já firmados.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:22:56",
+     "justificativa": "regulamento equilibra monopólio da transmissora e livre acesso; valores médios evitam que a agência audite e arbitre caso a caso; cria incentivo a prazo menor e protege a transmissora de projeto incompleto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:23:20",
+     "justificativa": "grande avanço para a transmissão; reclamação recorrente de conflitos na assinatura de contratos; edital do leilão de 28/06 já trazia dispositivos no mesmo sentido",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:24:30",
+     "justificativa": "vota com o relator e proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A fala de apoio em 0:23:20 não tem nome; atribuída a André Pepitone porque o orador se dirige a Tiago e se diz relator do leilão de transmissão de 28/06 (inferência).",
+  "A proclamação não usa «unanimidade»: ficam registrados só o relator e quem foi identificado; votos sem nome na legenda não foram atribuídos.",
+  "Valores, números de processo e nomes vêm de legenda automática e podem conter erro."
+ ]
+}

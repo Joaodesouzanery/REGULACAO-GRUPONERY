@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "video_id": "wOjFflhc8uE",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3ª RPO 2018",
+  "data": "2018-02-06",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela condução/proclamação; não é nomeado no clipe)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão com três diretores: no item 4 da mesma reunião (vídeo xPtnuo3JhUo, 0:36:09) um diretor diz que o colegiado delibera «apenas com três diretores», com duas cadeiras vagas."
+  ]
+ },
+ "itens": [
+  {
+   "id": "39",
+   "ts": "0:00:00",
+   "processo": "não identificado",
+   "interessado": "Eletrosul Centrais Elétricas (subestação Areia)",
+   "assunto": "Autorização e estabelecimento de parcela de RAP para adequações na subestação Areia (mudança do arranjo de barra)",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "banco de preços de referência"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "retirado de pauta pelo relator",
+   "resumo_voto": "Sustentação oral de Clegg (nome conforme a legenda) Costa Correia, pela Eletrosul (0:01:20), pede cerca de R$ 1,5 milhão a mais: custos indiretos sobre demolição, desmontagem e equipamentos relocados, painel concentrador e canteiro por prazo maior. O relator chegou a ler voto pela autorização conforme a nota técnica da SCT, mas, ouvida a área técnica (0:16:18), retirou o processo para analisar o painel concentrador. Não houve votação.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, retira de pauta",
+     "ts": "0:19:43",
+     "justificativa": "nos demais pontos a área técnica trouxe argumentos; o painel concentrador merece aprofundamento e a retirada evita um recurso, por celeridade",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "39",
+   "ts": "0:19:43",
+   "assunto": "RAP das adequações na subestação Areia (Eletrosul)",
+   "relator": "Tiago Correia",
+   "motivo": "análise do painel concentrador após a sustentação oral"
+  }
+ ],
+ "limites_da_analise": [
+  "Presença e nome do Diretor-Geral inferidos (data e condução dos trabalhos); a legenda não traz chamada nominal nem troca de falante.",
+  "Sem votação: os demais diretores não votaram e não recebem voto.",
+  "Um diretor sem nome na legenda (provavelmente o Diretor-Geral, 0:19:55) recomenda que SCT e SFF usem a mesma métrica na autorização e na validação da base.",
+  "O técnico que responde é chamado de «Ivo» pelo relator; sobrenome não dito. Não é voto de diretor.",
+  "Nome do representante da Eletrosul e valores vêm da legenda automática; número do processo não é lido."
+ ]
+}

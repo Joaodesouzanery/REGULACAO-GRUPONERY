@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "video_id": "qNhuv0t0cbs",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos (rótulos {} pouco confiáveis); ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "26ª RPO 2018",
+  "data": "2018-07-24",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Tiago Correia",
+   "Rodrigo Limp"
+  ],
+  "ausentes": [
+   "André Pepitone",
+   "Sandoval Feitosa"
+  ],
+  "observacoes": [
+   "Abertura da 26ª RPO (vídeo 5Ui6ooJVSKs): quórum de três diretores; André Pepitone e Sandoval Feitosa em férias.",
+   "Sustentação oral: Marcos Kessler (grafia da legenda), representante da Eletropaulo."
+  ]
+ },
+ "itens": [
+  {
+   "id": "5",
+   "ts": "0:00:00",
+   "processo": "48500.003311/2016-91 (inferido; legenda: «48 500 00 33 11 26 691»)",
+   "interessado": "Eletropaulo Metropolitana Eletricidade de São Paulo S/A (distribuidora); ARSESP",
+   "assunto": "Recurso administrativo da Eletropaulo contra o Auto de Infração 1/2016 da ARSESP, com multa por descumprimento do PRODIST na apuração dos indicadores de continuidade de 2013",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)",
+    "recursos administrativos",
+    "qualidade do serviço (DEC/FEC, continuidade)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "conhecido e provido parcialmente, sem divergência registrada; multa reduzida para cerca de R$ 43,8 milhões",
+   "resumo_voto": "Mantém as penalidades e revê só a dosimetria (abrangência) das não conformidades 5 e 7. Mantém a condicionante «vantagem auferida», contra a sugestão da área técnica, porque a apuração incorreta deixou de compensar consumidores. Rejeita a média entre as NC 3 e 4 e a conversão em advertência. Deixa o abrandamento pela proximidade das fiscalizações para o AI 14/2015, também de sua relatoria. Sustentação oral de Marcos Kessler (nome conforme a legenda), pela Eletropaulo.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, dá provimento parcial",
+     "ts": "0:48:10",
+     "justificativa": "não conformidades comprovadas; cálculo incorreto dos indicadores gera benefício à distribuidora em prejuízo do consumidor; ajusta apenas a abrangência das NC 5 e 7",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator",
+     "ts": "0:48:45",
+     "justificativa": "diz que vota com o relator, sem fundamentação própria; nome não dito na legenda, atribuído por eliminação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:48:45",
+     "justificativa": "diz «também voto com o relator» e proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado, sem chamada nominal de votos: presença deduzida da abertura da reunião (outro vídeo) e votos de quem não é nomeado atribuídos por eliminação, com minuto aproximado.",
+  "A legenda não traz a palavra «unanimidade»; o resultado é descrito como sem divergência registrada.",
+  "Valor final da multa aparece de três formas na legenda (43.816.090,08; 43.086.090,78; 43.806.090,88) e o valor anterior de duas (cerca de 44,7 e 44,97 milhões): usar só a ordem de grandeza.",
+  "A sustentação oral dá boas-vindas a um novo diretor («do olimpo» na legenda), leitura compatível com Rodrigo Limp presente.",
+  "«daniel» na legenda é «da ANEEL»; o rótulo de falante «Daniel Danna» foi desconsiderado. Números e valores da legenda automática podem conter erro."
+ ]
+}

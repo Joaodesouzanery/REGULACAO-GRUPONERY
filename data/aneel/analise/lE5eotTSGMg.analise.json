@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "lE5eotTSGMg",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1ª RPO 2018",
+  "data": "2018-01-23",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe com um único item da pauta. A abertura da mesma reunião (vídeo 6-11UmwSnDg) informa quórum de três diretores; os três são Romeu Rufino, André Pepitone e Tiago Correia, pelos itens 1 a 10."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:00",
+   "processo": "48500.005354/2017-92",
+   "interessado": "CPFL Paulista (Companhia Paulista de Força e Luz)",
+   "assunto": "Abertura de audiência pública sobre a quarta revisão tarifária periódica da CPFL Paulista, a vigorar a partir de 08/04/2018, e definição dos limites de DEC e FEC para 2019 a 2023",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "qualidade do serviço (DEC/FEC)",
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado (abertura de audiência pública), sem divergência registrada",
+   "resumo_voto": "Instaura audiência pública de 24/01 a 05/03/2018, com sessão presencial em Campinas em 28/02/2018. Proposta preliminar com efeito médio de 15,15% (14,06% na alta tensão e 15,77% na baixa tensão). A SRD explicou o aumento das compensações por DEC/FEC em 2015 e 2016: limites decrescentes, tarifa maior e apuração individual.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:17:37",
+     "justificativa": "proposta segue as metodologias do PRORET; submeter à sociedade o cálculo preliminar, com efeito médio de 15,15%, e os limites de DEC e FEC; valores financeiros informados pela concessionária ainda serão validados pela ANEEL",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:19:20",
+     "justificativa": "uma voz sem nome diz votar com o relator, sem fundamentação; atribuída por eliminação (quórum de três diretores)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:19:26",
+     "justificativa": "diz que também vota com o relator e proclama a decisão; sem fundamentação própria neste clipe",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz chamada de presença nem a palavra «unanimidade». O voto de Tiago Correia é atribuído por eliminação: há uma voz sem nome que vota com o relator antes do presidente, e a sessão tinha quórum de três. Nomes dos ausentes não são ditos.",
+  "O voto de Romeu Rufino é inferido: quem preside e proclama diz «também voto com o relator», e ele era o Diretor-Geral na data.",
+  "Número do processo reconstruído da legenda (inferência): «48 500 00 53 54 mil e 1792». Um segundo processo é citado de forma ilegível («48500 4 2018 11»).",
+  "A legenda diz «2009 a 2023» na leitura do item; o dispositivo e a proclamação trazem 2019 a 2023."
+ ]
+}

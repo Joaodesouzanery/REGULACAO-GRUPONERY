@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "video_id": "U_GQcAgr9aM",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "7ª RPO 2018",
+  "data": "2018-03-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral na data; proclama o resultado)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sem chamada de presença neste clipe; composição de três diretores inferida do vídeo bWR1FGfmJ5w (bloco da mesma reunião) e dos nomes ditos nos clipes.",
+   "Sustentação oral: Angela Magalhães Gomes, pela Light."
+  ]
+ },
+ "itens": [
+  {
+   "id": "4",
+   "ts": "0:00:02",
+   "processo": "48500.000259/2018-73",
+   "interessado": "Light Serviços de Eletricidade S.A.",
+   "assunto": "Reajuste tarifário anual de 2018 da Light, a vigorar a partir de 15/03/2018",
+   "tema": [
+    "tarifas e revisão tarifária (RTA)",
+    "CDE e encargos setoriais",
+    "tarifa branca",
+    "distribuição"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Homologa o reajuste com efeito médio de 10,36% (13,40% na alta tensão e 9,09% na baixa tensão). Não acolhe agora a proposta de alterar a tarifa branca (matéria de revisão tarifária, enviada como contribuição à área técnica) nem o pedido de usar indicadores de qualidade mais recentes no fator X (publicação só em abril). Sustentação oral de Angela Magalhães Gomes (Light).",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:22:35",
+     "justificativa": "alta puxada por energia, transmissão e encargos; tarifa branca exige audiência pública e monitoramento; indicadores de qualidade do fator X seguem defasagem de dois anos para aniversários de janeiro a março",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:26:53",
+     "justificativa": "apenas acompanha; voz sem nome na legenda, atribuída por eliminação (três diretores na sessão)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:26:56",
+     "justificativa": "impacto vem sobretudo da parcela A (energia e encargos), a parcela B pesa só 0,17 ponto; a discussão dos encargos cabe aos formuladores da política, Executivo e Congresso",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz a palavra «unanimidade»: ouvem-se dois votos com o relator e nenhuma divergência. O voto de André Pepitone não é nominal; foi atribuído por eliminação, porque os vídeos do bloco da mesma reunião (bWR1FGfmJ5w) citam três diretores votantes e os nomes ouvidos são Romeu Rufino, André Pepitone e Tiago Correia.",
+  "A legenda oscila no efeito da alta tensão («1340», «3,40», «13,40»): adotado 13,40%, repetido na proclamação.",
+  "A fala da discussão (0:23:33 a 0:26:49) não é nominal; atribuída a Romeu Rufino por conduzir a votação em seguida.",
+  "Legenda automática: nomes, números e valores podem conter erro; número do processo reconstruído a partir da fala."
+ ]
+}

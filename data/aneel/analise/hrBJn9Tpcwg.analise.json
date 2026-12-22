@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "video_id": "hrBJn9Tpcwg",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "23ª RPO 2018",
+  "data": "2018-07-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Rodrigo Limp",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "No clipe do item 1, André Pepitone anunciou que se ausentaria do colegiado; presença dele neste item não verificável na legenda."
+  ]
+ },
+ "itens": [
+  {
+   "id": "7",
+   "ts": "0:00:00",
+   "processo": "48500.001480/2018-59",
+   "interessado": "CPFL Paulista, Companhia Jaguari de Energia (CPFL Santa Cruz) e Elektro Redes S.A.; municípios da região de Bauru (SP); Ministério Público Federal",
+   "assunto": "Recursos contra o Despacho 1.150/2018 da SRD, que alterou o tempo de faturamento da iluminação pública e de vias internas de condomínios em 38 municípios da região de Bauru",
+   "tema": [
+    "recursos administrativos",
+    "iluminação pública",
+    "faturamento e direitos do consumidor (REN 414/2010)"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "recursos conhecidos e negados, sem divergência registrada",
+   "resumo_voto": "Mantém o uso do estudo do Observatório Nacional para faturar a iluminação pública (redução ante as 11h52 diárias da REN 414/2010). O estudo específico por município prevalece sobre a estimativa geral; não houve ofensa ao contraditório, pois as distribuidoras foram notificadas; novos estudos podem ser apresentados. Sustentações orais: Tiago Vaz Porto de Andrade (Elektro) e Carlos Brandão (CPFL).",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, nega provimento aos recursos",
+     "ts": "0:33:00",
+     "justificativa": "o estudo do órgão oficial é estimativa mais próxima da realidade local que a regra geral; ignorá-lo faria os municípios pagarem a maior; as distribuidoras não comprovaram as alegações",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:34:51",
+     "justificativa": "comentário atribuído por inferência: o tema é controverso até haver medição efetiva, o estudo é aproximação melhor que a usual e pode ser revisto; proclama",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Há voz(es) de acompanhamento sem nome na legenda («voto com o relator», «acompanho o relator»), não atribuídas; a palavra «unanimidade» não aparece.",
+  "O parecer oral da Procuradoria aparece como «conhecimento e provimento», mas a argumentação é pelo não provimento: provável erro da legenda.",
+  "O autor do comentário em discussão (0:33:22) não é nomeado; Romeu Rufino é inferência.",
+  "Legenda automática: nomes, números e percentuais podem conter erros; a legenda não traz chamada de presença."
+ ]
+}

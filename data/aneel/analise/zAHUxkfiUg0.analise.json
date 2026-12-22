@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "video_id": "zAHUxkfiUg0",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "13ª RPO 2018",
+  "data": "2018-04-24",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral; inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "A abertura da 3ª Reunião Extraordinária, na mesma data (vídeo 7y_Pxw-ACmA, 0:00:20), registra «quórum de três diretores» e anuncia a 13ª Ordinária em seguida; relatores do dia: Tiago Correia e André Pepitone; Diretor-Geral: Romeu Rufino. A presença neste item é inferida disso.",
+   "Último item da 13ª RPO: a sessão é encerrada no fim do clipe."
+  ]
+ },
+ "itens": [
+  {
+   "id": "11",
+   "ts": "0:00:01",
+   "processo": "48500.000767/2018-61",
+   "interessado": "Confederação Nacional da Indústria (CNI), Senai e Cemig Distribuição",
+   "assunto": "Uso de recursos do programa de P&D para construir laboratório de alta potência em Itajubá/MG",
+   "tema": [
+    "pesquisa e desenvolvimento (P&D)",
+    "modicidade tarifária",
+    "regulação normativa"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "retirado de pauta pelo relator após a leitura do voto (retornaria em bloco na reunião seguinte)",
+   "resumo_voto": "O voto lido permitia, em caráter excepcional, que agentes aportassem recursos de P&D no laboratório até cerca de R$ 152,8 milhões, com baixa contábil condicionada à aprovação dos relatórios de encerramento e devolução à modicidade tarifária de cerca de R$ 76,4 milhões ou 50% do aportado, o que for menor, em até 16 anos. Em discussão, sugeriu-se prever procedimento de fiscalização da receita do laboratório, e o processo foi retirado para esse ajuste.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, voto lido pela permissão excepcional; retirou o processo de pauta (sem votação)",
+     "ts": "0:13:03",
+     "justificativa": "relevância do laboratório para a pesquisa no setor, com retorno ao consumidor como condição primordial; retira para estruturar a fiscalização da receita",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "11",
+   "motivo": "retirado pelo relator para incluir procedimento de fiscalização da receita do laboratório; retorno previsto em bloco na reunião seguinte"
+  }
+ ],
+ "limites_da_analise": [
+  "Não houve votação: os demais diretores não têm voto registrado.",
+  "Quem sugeriu o procedimento de fiscalização da receita (0:14:34) não é nomeado na legenda; não atribuído.",
+  "Legenda automática: nomes, números e datas podem conter erro («daniel» na legenda é «da ANEEL»)."
+ ]
+}

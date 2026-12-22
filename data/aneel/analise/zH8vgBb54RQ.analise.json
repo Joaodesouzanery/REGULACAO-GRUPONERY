@@ -1,0 +1,68 @@
+{
+ "meta": {
+  "video_id": "zH8vgBb54RQ",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "6ª RPO 2018",
+  "data": "2018-03-06",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores (declarado na abertura da reunião, vídeo 0QMP9YS4wxw; no item 4 André Pepitone fala em «apenas três diretores»); Tiago, Romeu e André são citados pelo nome no item 4."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3",
+   "ts": "0:00:00",
+   "processo": "48500.004858 (ano e dígito ilegíveis na legenda)",
+   "interessado": "Eletrobras Eletronuclear; Enel Distribuição Rio",
+   "assunto": "Requerimento administrativo da Eletronuclear para prorrogar o prazo do Despacho 4.213/2017 para celebrar com a Enel Rio o CUSD das conexões da usina de Angra (setores de 13,8 kV e 138 kV da subestação Angra)",
+   "tema": [
+    "distribuição (contratos de uso do sistema, CUSD)",
+    "geração nuclear",
+    "recursos administrativos"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Posterga por 60 dias o prazo do Despacho 4.213/2017 para celebração do CUSD e mantém as demais disposições. Sustentação oral de Alexis Torres (Enel Rio), que não se opôs ao prazo, mas pediu que o pagamento retroativo também fosse feito em 60 dias.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:08:55",
+     "justificativa": "tratativas do contrato em andamento e consulta regulatória à SRD; não vê óbice à postergação, desde que não adie o início do pagamento pelo uso das instalações",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:09:36",
+     "justificativa": "só declara que acompanha; sem fundamentação própria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:09:40",
+     "justificativa": "só declara que acompanha e proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, sem chamada de presença; falantes inferidos pelo contexto. As etiquetas automáticas de falantes do .md (ex.: Ricardo Tili, Daniel Danna, Efrain Cruz) são incompatíveis com a data e foram desconsideradas.",
+  "A legenda não nomeia quem diz «voto com o relator»: ouvem-se duas adesões e a proclamação, e a reunião tinha só três diretores; atribuição a Tiago Correia e Romeu Rufino por exclusão (confiança média).",
+  "O despacho aparece na legenda como 4203 e 4213; adotado 4.213/2017, forma mais repetida. Nome do representante da Enel conforme a legenda."
+ ]
+}

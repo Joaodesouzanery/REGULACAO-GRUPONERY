@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "video_id": "9JeAYDhmKuI",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "16ª RPO 2018",
+  "data": "2018-05-15",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Composição de três diretores: o vídeo de abertura da mesma reunião (V6GMRIss2rc) informa quórum mínimo de três diretores e a retificação do «diretor André»; os itens 1 e 15 nomeiam André Pepitone e Tiago.",
+   "Continuação de julgamento iniciado em 27/2/2018 (5ª reunião), quando André Pepitone pediu vista."
+  ]
+ },
+ "itens": [
+  {
+   "id": "15",
+   "ts": "0:00:00",
+   "processo": "48500.000630/2015",
+   "interessado": "Centrais Elétricas de Rondônia S.A. (Ceron / Eletrobras Distribuição Rondônia)",
+   "assunto": "Voto-vista no pedido de impugnação da Ceron contra decisão do Conselho de Administração da CCEE que determinou seu desligamento por inadimplência",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "recursos administrativos",
+    "desligamento de agente da CCEE",
+    "sistemas isolados (Termonorte 2, CCC)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "extinto sem decisão de mérito, nos termos do voto-vista de André Pepitone; sem divergência registrada",
+   "resumo_voto": "Prevalece o voto-vista: declara extinto o pedido de impugnação, sem decisão de mérito, porque a Ceron quitou a dívida que motivou o desligamento (art. 52 da Lei 9.784/1999 e art. 14 da REN 273/2007). Determina à Secretaria-Geral incluir no próximo sorteio o requerimento da Ceron sobre modulação e adequação do registro do contrato com a Termonorte 2. O relator, que em 27/2/2018 votara por negar provimento, aderiu ao voto-vista.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "voto-vista vencedor: extingue o pedido sem decisão de mérito",
+     "ts": "0:12:12",
+     "justificativa": "a quitação da dívida, confirmada pela CCEE, tornou a decisão prejudicada; a proposta do relator tratava de assunto diferente do sorteado; o tema da modulação do contrato precisa de relator próprio",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator originário; adere ao voto-vista (antes votara por negar provimento)",
+     "ts": "0:14:37",
+     "justificativa": "reconhece razão ao voto-vista: a dívida deste processo foi quitada e nova inadimplência deve ser tratada em outra impugnação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o voto-vista (proclama)",
+     "ts": "0:17:04",
+     "justificativa": "«também então voto com o voto-vista», pela motivação exposta; nome do Diretor-Geral inferido pela data",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, sem chamada nominal; a proclamação não usa a palavra «unanimidade».",
+  "A fala de Tiago Correia é identificada pelo chamado ao «relator originário»; a adesão ao voto-vista é confirmada em seguida pelo Diretor-Geral.",
+  "Final do número do processo ilegível. Números de cartas e despachos citados no voto não foram conferidos.",
+  "Tiago Correia continua como relator do item; o voto condutor é o de André Pepitone."
+ ]
+}

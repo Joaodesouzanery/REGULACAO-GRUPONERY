@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "video_id": "sDuCuAyBnXA",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "14ª RPO 2018",
+  "data": "2018-05-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Tiago Correia",
+   "André Pepitone",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Continuação do item 1, suspenso para ajuste de redação (vídeo 7zhHdER16DM).",
+   "Presença limitada a quem é identificável; a legenda não traz chamada nem declaração de ausência."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1 (parte 2)",
+   "ts": "0:00:00",
+   "processo": "48500.004875/2016-41",
+   "interessado": "Rio Paranapanema Energia S.A.; CEA (Companhia de Eletricidade do Amapá)",
+   "assunto": "Pedido de anuência à resolução do CCEAR firmado entre a Rio Paranapanema e a CEA, por inadimplência da distribuidora",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "inadimplência setorial",
+    "judicialização"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "negado provimento, sem divergência registrada",
+   "resumo_voto": "Na retomada, nega o pedido de resolução do CCEAR por causa das divergências nas informações das partes e determina que a SFF apure a conformidade dos registros de pagamento e do cadastro de inadimplência e tome as medidas cabíveis.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, nega provimento",
+     "ts": "0:00:20",
+     "justificativa": "divergências verificadas nas informações apresentadas pelas partes; dispositivo ajustado para que a SFF apure os registros",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:00:48",
+     "justificativa": "sem fala própria na votação; nome atribuído por exclusão (quórum de três diretores)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:00:52",
+     "justificativa": "sem argumento próprio na votação; proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática, sem chamada de presença e sem a palavra «unanimidade»; números, nomes e valores podem conter erros de reconhecimento.",
+  "Romeu Rufino não é nomeado neste clipe: a atribuição da presidência e do voto de quem proclama decorre da data (Diretor-Geral até 13/08/2018) e de saudações a ele em outros clipes da mesma reunião.",
+  "As etiquetas de falante do .md (Ricardo Tili, Efrain Cruz, Daniel Danna) são erradas para a data e foram desprezadas; «daniel» na legenda é «da ANEEL».",
+  "Na 14ª reunião o representante ouvido no item 11 (vídeo vhjjisSolkQ, 0:10:33) menciona «quórum mínimo de três diretores»; o voto do terceiro diretor foi atribuído por exclusão, com confiança baixa.",
+  "O relator não é nomeado nesta parte; vem da parte 1 (vídeo 7zhHdER16DM). Os dois arquivos tratam do mesmo item: não contar em dobro."
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "video_id": "9rfBkrpkSnY",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "16ª RPO 2018",
+  "data": "2018-05-15",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral; inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Colegiado com apenas três diretores em exercício, quórum mínimo; os dois futuros diretores foram sabatinados no Senado no mesmo dia (dito no item 17 e na abertura da reunião)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "4",
+   "ts": "0:00:00",
+   "processo": "48500.001809/2018-81",
+   "interessado": "Cooperativa de Eletrificação e Desenvolvimento Rural da Região de Novo Horizonte (Novo Horizonte/SP)",
+   "assunto": "Reajuste tarifário anual de 2018 da cooperativa permissionária, a vigorar a partir de 17/05/2018",
+   "tema": [
+    "tarifas e revisão tarifária (permissionária, RTA)",
+    "CDE e encargos setoriais",
+    "cooperativas de eletrificação rural"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Homologa o reajuste com efeito médio de -34,74% para os consumidores (redução de cerca de 14% na alta tensão e de 35,17% na baixa tensão), puxado pelos componentes financeiros, em especial a subvenção por baixa densidade de carga; fixa TUSD/TE do suprimento, cotas de CDE e Proinfa e repasses mensais pela CCEE.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:08:47",
+     "justificativa": "aplica a metodologia do submódulo 8.1 do PRORET; a queda decorre dos financeiros, com a subvenção de baixa densidade de carga e parte do valor retroativo de 2017 após a edição da lei",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:10:42",
+     "justificativa": "sem fundamentação própria identificada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:10:48",
+     "justificativa": "proclama a homologação",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Votos dos não relatores atribuídos por eliminação: o colegiado tinha só três diretores (dito no item 17 e na abertura da reunião), os nomes Tiago, André e Romeu são citados nos clipes da mesma reunião, e quem proclama é o Diretor-Geral. As falas de voto são audíveis na legenda, mas sem nome; por isso confiança média.",
+  "A proclamação não usa a palavra «unanimidade»; o resultado é registrado como aprovado sem divergência.",
+  "Legenda automática: nomes, números e siglas podem estar errados; «daniel» é «da ANEEL».",
+  "O número do processo foi conferido pelo dígito verificador lido na legenda.",
+  "Redução na alta tensão aparece como 14,85% na leitura do voto e 14,35% na proclamação; os centavos do repasse mensal de R$ 163 mil também divergem.",
+  "Comentário em 0:10:27 sobre a oscilação da tarifa («montanha-russa») não tem autor identificável e não foi atribuído."
+ ]
+}

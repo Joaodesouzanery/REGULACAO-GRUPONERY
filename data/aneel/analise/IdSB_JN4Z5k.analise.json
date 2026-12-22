@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "video_id": "IdSB_JN4Z5k",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "6ª RPO 2018",
+  "data": "2018-03-06",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores (declarado na abertura da reunião, vídeo 0QMP9YS4wxw; no item 4 André Pepitone fala em «apenas três diretores»); Tiago, Romeu e André são citados pelo nome no item 4.",
+   "Reunião suspensa após o item, com retomada anunciada para as 14h30."
+  ]
+ },
+ "itens": [
+  {
+   "id": "4",
+   "ts": "0:00:09",
+   "processo": "48500.005329/2017 (dígito incerto)",
+   "interessado": "Concessionárias de distribuição de energia elétrica; conselhos de consumidores; Abradee",
+   "assunto": "Resultado da Audiência Pública 66/2017: atualização do custo médio ponderado de capital regulatório (WACC) do segmento de distribuição, Submódulo 2.4 do PRORET",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "custo de capital (WACC)",
+    "regulação normativa (resolução, consulta/audiência pública)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado, sem divergência registrada (dispositivo alternativo do relator, após debate)",
+   "resumo_voto": "Revoga a previsão de atualizar o WACC em 2018 e aprova nova versão do Submódulo 2.4 do PRORET, antecipando a revisão metodológica para 2019, com aplicação a partir de janeiro de 2020; mantém-se 8,09% até dezembro de 2019. O relator propunha primeiro 8,26% (média em vez de mediana no risco-país), contra 7,50% da área técnica, e já oferecia a manutenção como alternativa. Houve 12 sustentações orais: 8 do segmento de distribuição (CPFL, Coelba/Neoenergia, Light, Abradee, Eletropaulo, Energisa, Cemig, EDP) e 4 de conselhos de consumidores (Copel, Cemig, Enel Rio, Celpa).",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova (consolida o voto na alternativa: manter 8,09% e antecipar a revisão)",
+     "ts": "2:41:08",
+     "justificativa": "diverge da área técnica: a mediana no risco-país ficou incoerente com a série atualizada; propôs 8,26% às 1:43:07; diante da falta de convergência, prefere manter o valor vigente e antecipar a revisão a aplicar resultado sem lógica econômica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator na alternativa, após apresentar voto em separado",
+     "ts": "2:40:18",
+     "justificativa": "no voto em separado (2:16:19) defendia manter a mediana no risco-país, por estar fixada na norma e em nome da previsibilidade e estabilidade regulatória, e usar o núcleo da inflação americana; aceitava o tratamento de valores atípicos no risco de mercado e o ajuste da estrutura de capital; converge pela necessidade de decidir com só três diretores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "2:31:52",
+     "justificativa": "prefere a alternativa de prorrogar o WACC vigente de 8,09% e antecipar a revisão da metodologia, dada a faixa larga de resultados possíveis; pede metodologia mais simples e afirma que não decidir não é opção",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, sem chamada de presença; falantes inferidos pelo contexto. As etiquetas automáticas de falantes do .md (ex.: Ricardo Tili, Daniel Danna, Efrain Cruz) são incompatíveis com a data e foram desconsideradas.",
+  "Na proclamação a legenda traz «a partir de janeiro 2021» para o novo WACC, mas o dispositivo lido duas vezes diz janeiro de 2020; adotado 2020.",
+  "Percentuais citados conforme a legenda, conferidos entre si nas repetições (8,09%, 8,26%, 7,50%); a legenda também traz 7,52% e 7,71% para outras versões do cálculo.",
+  "Os votos escritos seriam ajustados para convergir com o dispositivo; o voto em separado de André Pepitone não prevaleceu como tese, mas ele não ficou vencido."
+ ]
+}

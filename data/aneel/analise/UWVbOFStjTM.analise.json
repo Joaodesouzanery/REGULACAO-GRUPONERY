@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "UWVbOFStjTM",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3ª RPO 2018",
+  "data": "2018-02-06",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela condução/proclamação; não é nomeado no clipe)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão com três diretores: no item 4 da mesma reunião (vídeo xPtnuo3JhUo, 0:36:09) um diretor diz que o colegiado delibera «apenas com três diretores», com duas cadeiras vagas."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2",
+   "ts": "0:00:00",
+   "processo": "não identificado com segurança (final 2017-26 na legenda)",
+   "interessado": "Ômega Desenvolvimento de Energia do Maranhão (eólicas Delta 5) e distribuidoras compradoras inadimplentes",
+   "assunto": "Homologação parcial do resultado e adjudicação do objeto do Leilão nº 5/2017 (A-6), de novos empreendimentos de geração, com suprimento a partir de 01/01/2023",
+   "tema": [
+    "leilões (geração, A-6)",
+    "outorgas de geração (eólica)",
+    "fiscalização e sanções",
+    "distribuidoras"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada: homologação e adjudicação parciais",
+   "resumo_voto": "Homologa e adjudica parcialmente o leilão à Ômega (quatro empreendimentos eólicos no Maranhão), única vendedora que antecipou a documentação e atendeu a todos os requisitos; os outros 59 empreendimentos seguem em análise. Determina que a SFF apure a responsabilidade de distribuidoras compradoras inadimplentes com obrigações intrassetoriais (item 2.12 do edital) e tome as providências cabíveis.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:06:01",
+     "justificativa": "requisitos do edital atendidos e ausência de recurso contra a habilitação; ajusta o texto para «tome as providências cabíveis», sem antecipar o resultado do processo sancionador",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:07:10",
+     "justificativa": "trecho «em discussão e votação, o voto do relator» truncado; atribuição por eliminação",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:07:15",
+     "justificativa": "proclama o resultado; voto próprio truncado na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presença e nome do Diretor-Geral inferidos (data e condução dos trabalhos); a legenda não traz chamada nominal nem troca de falante.",
+  "Votação muito truncada na legenda (0:07:10 a 0:07:15): os votos dos dois diretores não relatores têm confiança baixa e o de Tiago Correia é atribuído por eliminação.",
+  "Número do processo ilegível; a legenda varia o ano do leilão e a sigla A-6 («amino 6»). Distribuidoras lidas na proclamação: CEA, Celg, CEEE-D, Celpe, Ceron, RGE, Energisa Sergipe, Energisa Paraíba e Energisa Minas Gerais."
+ ]
+}

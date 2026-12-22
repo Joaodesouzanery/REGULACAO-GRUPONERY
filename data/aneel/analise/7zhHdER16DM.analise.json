@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "video_id": "7zhHdER16DM",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "14ª RPO 2018",
+  "data": "2018-05-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Tiago Correia",
+   "André Pepitone",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Item suspenso em 0:14:45 e retomado na mesma reunião (vídeo sDuCuAyBnXA).",
+   "Presença limitada a quem é identificável; a legenda não traz chamada nem declaração de ausência."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1 (parte 1)",
+   "ts": "0:00:00",
+   "processo": "48500.004875/2016-41",
+   "interessado": "Rio Paranapanema Energia S.A.; CEA (Companhia de Eletricidade do Amapá)",
+   "assunto": "Pedido de anuência à resolução do CCEAR firmado entre a Rio Paranapanema e a CEA, por inadimplência da distribuidora",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "inadimplência setorial",
+    "judicialização"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "suspenso na sessão para ajuste da redação do dispositivo; votação na parte 2",
+   "resumo_voto": "O relator propõe negar a resolução do contrato, fixar prazo de dez dias para quitação ou baixa do cadastro de inadimplentes e dar ciência à SFF. Na discussão, diretores ponderam que a matéria não parecia madura e sugerem que a SFF apure a situação; acerta-se suprimir o prazo e refazer o dispositivo. Há decisão judicial impondo prazo para a ANEEL decidir.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, nega provimento (proposta inicial, sem votação nesta parte)",
+     "ts": "0:06:10",
+     "justificativa": "há divergência entre as partes sobre a dívida e a CEA apresentou comprovantes de pagamento; com o prazo judicial esgotado não havia tempo para diligência antes de decidir",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática, sem chamada de presença e sem a palavra «unanimidade»; números, nomes e valores podem conter erros de reconhecimento.",
+  "Romeu Rufino não é nomeado neste clipe: a atribuição da presidência e do voto de quem proclama decorre da data (Diretor-Geral até 13/08/2018) e de saudações a ele em outros clipes da mesma reunião.",
+  "As etiquetas de falante do .md (Ricardo Tili, Efrain Cruz, Daniel Danna) são erradas para a data e foram desprezadas; «daniel» na legenda é «da ANEEL».",
+  "As falas da discussão (0:07:03 a 0:14:45) não têm nome de quem fala; não foram atribuídas. Um participante dirige-se a «Tiago» (0:07:07) e outro a «André» (0:12:59), o que indica a presença de Tiago Correia e André Pepitone.",
+  "Votação e resultado final estão no vídeo sDuCuAyBnXA (parte 2). Os dois arquivos tratam do mesmo item: não contar em dobro.",
+  "Número do CCEAR lido como 27.1143/2016, com variações na legenda."
+ ]
+}

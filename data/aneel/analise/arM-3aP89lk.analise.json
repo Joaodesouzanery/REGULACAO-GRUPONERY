@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "arM-3aP89lk",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3ª RPO 2018",
+  "data": "2018-02-06",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela condução/proclamação; não é nomeado no clipe)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão com três diretores: no item 4 da mesma reunião (vídeo xPtnuo3JhUo, 0:36:09) um diretor diz que o colegiado delibera «apenas com três diretores», com duas cadeiras vagas."
+  ]
+ },
+ "itens": [
+  {
+   "id": "10",
+   "ts": "0:00:00",
+   "processo": "não identificado (legenda ilegível)",
+   "interessado": "Companhia Energética Sinop S.A. (UHE Sinop, Cláudia e Itaúba/MT)",
+   "assunto": "Alteração do cronograma de implantação da UHE Sinop (leilão A-5 nº 6/2013) e reconhecimento de excludente de responsabilidade pelo atraso",
+   "tema": [
+    "outorgas de geração (hidrelétrica)",
+    "excludente de responsabilidade",
+    "licenciamento ambiental",
+    "comercialização (CCEAR)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "deferido em parte, sem divergência registrada: reconhecidos 11 meses de excludente de responsabilidade",
+   "resumo_voto": "Indefere o excludente quanto à suspensão da licença de instalação e ao atraso na imissão na posse das terras (falta de nexo causal). Reconhece 11 meses pela mora do órgão ambiental de MT (Sema) em autorizar a supressão vegetal; reflete o período no cronograma e nas datas inicial e final dos CCEARs e afasta, nesse período, obrigações de lastro e garantias, penalidades e encargos. Segue SCG, SFG e Procuradoria (Parecer 657).",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, defere em parte (11 meses de excludente)",
+     "ts": "0:24:38",
+     "justificativa": "embargos e posse das terras não afetaram o cronograma, segundo os próprios relatórios do agente; já a autorização de supressão vegetal excedeu o prazo legal de 120 dias por ato do poder público, com perda da janela hidrológica e diligência do empreendedor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:25:30",
+     "justificativa": "voz sem nome declara voto com o relator; atribuição por eliminação",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:25:36",
+     "justificativa": "vota com o relator e proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presença e nome do Diretor-Geral inferidos (data e condução dos trabalhos); a legenda não traz chamada nominal nem troca de falante.",
+  "Ouve-se um voto «com o relator» sem nome antes do voto do Diretor-Geral; atribuído a Tiago Correia por eliminação (três diretores na sessão), por isso confiança baixa.",
+  "A legenda chama Sinop de «termoelétrica»; o próprio item trata de empreendimento hidrelétrico. Número do processo ilegível. O relatório menciona pedidos de 21, 12 e 10 meses em pontos diferentes; só os 11 meses do dispositivo são seguros."
+ ]
+}

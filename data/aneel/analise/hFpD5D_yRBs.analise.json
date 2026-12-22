@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "video_id": "hFpD5D_yRBs",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "13ª RPO 2018",
+  "data": "2018-04-24",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "André Pepitone",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "O processo havia sido sorteado a outro diretor («diretor José») e foi redistribuído pelo término do mandato dele em 30 de outubro de 2017.",
+   "Presença limitada a quem é identificável; a legenda não traz chamada nem declaração de ausência."
+  ]
+ },
+ "itens": [
+  {
+   "id": "8",
+   "ts": "0:00:00",
+   "processo": "não identificado (números truncados na legenda)",
+   "interessado": "DEMEI (Departamento Municipal de Energia de Ijuí); RGE (Rio Grande Energia)",
+   "assunto": "Pedido de reconsideração do DEMEI contra a resolução homologatória que aprovou sua quarta revisão tarifária periódica (2017)",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "recursos administrativos",
+    "CVA e custo de aquisição de energia"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "conhecido e negado provimento, sem divergência registrada",
+   "resumo_voto": "Conhece do pedido e nega provimento. O DEMEI questionava custos de uso da distribuição da usina Passo do Ajuricaba, o uso da garantia física no cálculo da tarifa média e o índice de atualização do financeiro ligado ao refaturamento do suprimento da RGE. A Procuradoria opinou pela juridicidade da decisão.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, nega provimento",
+     "ts": "0:14:08",
+     "justificativa": "o refaturamento do suprimento deve ser tratado na CVA, cuja portaria interministerial fixa a Selic, sem espaço para outro índice; custos anteriores à transferência efetiva da usina não podem ser considerados; não cabe usar a garantia física para o preço da energia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:14:27",
+     "justificativa": "sem argumento próprio na votação; proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática, sem chamada de presença e sem a palavra «unanimidade»; números, nomes e valores podem conter erros de reconhecimento.",
+  "Romeu Rufino não é nomeado neste clipe: a atribuição da presidência e do voto de quem proclama decorre da data (Diretor-Geral até 13/08/2018) e de saudações a ele em outros clipes da mesma reunião.",
+  "As etiquetas de falante do .md (Ricardo Tili, Efrain Cruz, Daniel Danna) são erradas para a data e foram desprezadas; «daniel» na legenda é «da ANEEL».",
+  "Uma segunda voz diz acompanhar o relator antes do voto do presidente, sem nome na legenda; não foi atribuída a nenhum diretor.",
+  "A resolução homologatória é citada como 2.282 na abertura e 2.272 no relatório e na proclamação.",
+  "Processos lidos como «54 70»/«54 71» e «16 71», com anos ilegíveis; não foram reconstruídos."
+ ]
+}

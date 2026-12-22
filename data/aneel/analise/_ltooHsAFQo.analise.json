@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "video_id": "_ltooHsAFQo",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "13ª RPO 2018",
+  "data": "2018-04-24",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Tiago Correia",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Presença limitada a quem é identificável; a legenda não traz chamada nem declaração de ausência."
+  ]
+ },
+ "itens": [
+  {
+   "id": "6",
+   "ts": "0:00:00",
+   "processo": "48500.004186/2017-18",
+   "interessado": "Distribuidoras, consumidores e CCEE (setor elétrico em geral)",
+   "assunto": "Resultado da Audiência Pública nº 61/2017: revisão da metodologia das bandeiras tarifárias",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)",
+    "bandeiras tarifárias",
+    "risco hidrológico (GSF)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado, sem divergência registrada; aberta nova fase da audiência pública",
+   "resumo_voto": "Conclui a etapa da AP 61/2017 e aplica a nova metodologia das bandeiras a partir do Programa Mensal de Operação de maio de 2018 (adicionais, regra de acionamento e cobertura tarifária). Instaura nova fase, só por intercâmbio documental, de 25/04 a 11/06/2018, sobre a metodologia de repasse da conta bandeiras. Houve apresentação técnica (servidor Bruno).",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:20:09",
+     "justificativa": "as bandeiras equalizam o fluxo de caixa das distribuidoras e sinalizam custos ao consumidor, sem criar custo novo; a metodologia de repasse deve ser tratada em fase própria para reduzir subsídio cruzado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:40:38",
+     "justificativa": "a nova regra dá mais estabilidade ao acionamento e mais precisão ao valor das bandeiras; é preciso cuidar da comunicação, porque a bandeira não é custo a mais (fala a partir de 0:36:29, atribuída por inferência)",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática, sem chamada de presença e sem a palavra «unanimidade»; números, nomes e valores podem conter erros de reconhecimento.",
+  "Romeu Rufino não é nomeado neste clipe: a atribuição da presidência e do voto de quem proclama decorre da data (Diretor-Geral até 13/08/2018) e de saudações a ele em outros clipes da mesma reunião.",
+  "As etiquetas de falante do .md (Ricardo Tili, Efrain Cruz, Daniel Danna) são erradas para a data e foram desprezadas; «daniel» na legenda é «da ANEEL».",
+  "Uma segunda voz diz acompanhar o relator antes do voto do presidente, sem nome na legenda; não foi atribuída a nenhum diretor.",
+  "Entre 0:21:01 e 0:36:29 um diretor não nomeado faz longa exposição de apoio (origem das bandeiras, aportes via CDE e Conta-ACR, déficit de 2017 e papel do GSF); a legenda não permite atribuí-la com segurança.",
+  "A atribuição a Romeu Rufino da fala iniciada em 0:36:29 é inferência: ela segue até a colocação em votação.",
+  "O número da nota técnica sobre o repasse varia na legenda (102 no voto, 62 na proclamação)."
+ ]
+}

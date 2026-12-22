@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "ZJk_4bh1xMc",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "12ª RPO 2018",
+  "data": "2018-04-17",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação; nome não dito)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Item destacado do bloco por pedido de sustentação oral."
+  ]
+ },
+ "itens": [
+  {
+   "id": "14",
+   "ts": "0:00:00",
+   "processo": "48500.000589/2011-01",
+   "interessado": "Energia Sustentável do Brasil (ESBR), UHE Jirau",
+   "assunto": "Requerimento administrativo da ESBR para recálculo da TUST aplicável à ampliação da UHE Jirau",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)",
+    "recursos administrativos"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "não conhecido, por intempestividade; sem divergência registrada",
+   "resumo_voto": "Não conhece do requerimento: o pedido já havia sido indeferido pela diretoria no Despacho 3.736, sem recurso, e a nova carta de 21/03/2017 equivale a recurso intempestivo. Registra que a REN 559/2013, com a redação da REN 624/2014, veda alterar a TUST de geradora vencedora de leilão de energia nova, e que os demais desequilíbrios alegados (GSF, cota, garantia física) exigem petição autônoma e novo sorteio. Sustentação oral de Victor Paranhos, pela ESBR; a Procuradoria opinou pelo indeferimento.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, não conhece do requerimento",
+     "ts": "0:25:19",
+     "justificativa": "recurso intempestivo contra decisão já tomada pela diretoria; os temas acrescentados pela empresa fogem ao objeto sorteado e pedem petição própria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:25:47",
+     "justificativa": "sem fundamentação própria; fala curta sem nome na legenda, atribuída por exclusão",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:25:47",
+     "justificativa": "proclama o resultado; sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática sem chamada de presença: a composição de três votantes (Rufino, Pepitone e Tiago Correia) é inferida pelas falas, pela data e pelas demais reuniões de março e abril de 2018.",
+  "O voto «acompanha o relator» foi ouvido sem nome; atribuição por exclusão, confiança baixa. A palavra «unanimidade» não é dita.",
+  "Nomes próprios, datas e valores vêm da legenda automática e podem conter erro (ex.: «2008» por 2018).",
+  "A legenda cita a resolução alteradora ora como 424, ora como 624; adotou-se 624/2014. Número do processo conferido pelo dígito verificador (na abertura a legenda traz «59 2011 01»)."
+ ]
+}

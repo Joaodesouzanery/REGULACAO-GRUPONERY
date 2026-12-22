@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "video_id": "FJM1NAZ_SqE",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "20ª RPO 2018",
+  "data": "2018-06-12",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral; inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia",
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Diretoria completa nesta reunião: a abertura, no vídeo lawmUsSFsCQ, declara quórum completo com cinco diretores. Os nomes vêm de citações e relatorias em vídeos da mesma reunião e da data; este clipe não traz chamada."
+  ]
+ },
+ "itens": [
+  {
+   "id": "10",
+   "ts": "0:00:00",
+   "processo": "48500.000155/2018-79",
+   "interessado": "LTTE (Linhas de Taubaté Transmissora de Energia); ONS",
+   "assunto": "Medida cautelar contra decisão do ONS para não aplicar o desconto da parcela variável por atraso na entrada em operação (PVA) das instalações do Contrato de Concessão 20/2011 (LT Taubaté - Nova Iguaçu 500 kV)",
+   "tema": [
+    "transmissão (RAP, parcela variável)",
+    "medida cautelar",
+    "contratos de concessão",
+    "regulação normativa"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada: pedido conhecido e parcialmente provido (suspensas só as parcelas vincendas)",
+   "resumo_voto": "Determina ao ONS suspender a cobrança das parcelas vincendas da PVA até a decisão de mérito, sem recontabilizar as já pagas, e envia o processo à SCT para decidir o mérito. Há precedente da ANEEL que afastou a PVA quando o atraso não prejudicou o sistema. Houve sustentação oral pela transmissora (representante de nome Tiago, sobrenome incerto na legenda). Na discussão, os diretores defenderam reavaliar a eficácia da PVA; o encaminhamento foi pedir reunião técnica com as áreas.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, concede em parte a cautelar",
+     "ts": "0:17:39",
+     "justificativa": "precedente e parecer da Procuradoria indicam fumaça do bom direito e perigo da demora; o mérito é técnico e cabe à SCT; na discussão, diz que a PVA perde seu objetivo inicial nos contratos de concessão, mas segue válida nas autorizações",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator",
+     "ts": "0:18:16",
+     "justificativa": "considera o encaminhamento pertinente e presentes os elementos da cautelar; não tem convicção da eficácia da PVA, pois já há outros incentivos (antecipação e perda de receita, garantias, penalidades), e propõe avaliá-la",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:20:38",
+     "justificativa": "diz que o caso concreto está perfeito; defende rever ao menos o rito da PVA e avaliar o resultado regulatório; pede que o dispositivo registre parcial provimento, pois as parcelas pagas não são devolvidas",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "0:22:25",
+     "justificativa": "apoia rediscutir a PVA em conjunto com os demais instrumentos de gestão e fiscalização, mantendo sinal de adimplemento para as resoluções autorizativas",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:29:13",
+     "justificativa": "lembra que a PVA foi criada quando a inadimplência nas entregas era muito alta e que o contexto mudou; propõe reunião técnica com as áreas; vota com o relator e proclama",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não separa as vozes na votação e a proclamação não usa a palavra «unanimidade»: por isso só constam o relator, quem proclama e quem pôde ser identificado na discussão. Os demais presentes não tiveram voto atribuído; não há divergência audível.",
+  "O voto de Romeu Rufino é atribuído por ser a voz que vota por último e proclama; o nome não é dito neste clipe. O marcador «Daniel Danna» é erro da legenda («da ANEEL»).",
+  "As falas de Tiago Correia e Sandoval Feitosa na discussão foram atribuídas pelas referências dos colegas («como disse o Tiago», «bem ponderado pelo Sandoval»). Sandoval não declara voto com nome; o voto vem da fala de apoio e dos votos audíveis, todos com o relator.",
+  "A legenda grafa a interessada como «linha de Taubaté», «NTT» e «LT»; a sigla LTTE é inferência. Número do parecer da Procuradoria varia (203/213)."
+ ]
+}

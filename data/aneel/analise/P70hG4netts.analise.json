@@ -1,0 +1,68 @@
+{
+ "meta": {
+  "video_id": "P70hG4netts",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "14ª RPO 2018",
+  "data": "2018-05-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Composição de três diretores: o vídeo da aprovação de atas da mesma reunião (mqOBYnYbmBY) informa quórum de três diretores e traz «diretor Tiago» e o Diretor-Geral; André Pepitone relata itens do dia; a saudação da sustentação oral do item 7 cita Romeu e André."
+  ]
+ },
+ "itens": [
+  {
+   "id": "8",
+   "ts": "0:00:00",
+   "processo": "48500.000893/2018-16",
+   "interessado": "Santo Antônio Energia S.A. (SAESA)",
+   "assunto": "Pedido de medida cautelar para suspender a cobrança da TUST da usina hidrelétrica Santo Antônio",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "TUST",
+    "geração hidrelétrica",
+    "risco hidrológico (GSF)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "medida cautelar indeferida, sem divergência registrada",
+   "resumo_voto": "Indefere a cautelar: a empresa alegou aperto de caixa por créditos retidos no mercado de curto prazo, mas não demonstrou os requisitos, e a suspensão prejudicaria transmissoras e demais usuários da rede.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, indefere a medida cautelar",
+     "ts": "0:05:59",
+     "justificativa": "ausentes verossimilhança do direito e receio de dano irreparável; crédito no mercado de curto prazo e débito de TUST têm sujeitos e obrigações distintos; o precedente do Despacho 2.982/2016 não é semelhante",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:06:15",
+     "justificativa": "«voto com o relator», voz sem nome na legenda; atribuída por eliminação (quórum de três diretores)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:06:16",
+     "justificativa": "«também voto com o relator» e proclama a decisão; nome do Diretor-Geral inferido pela data",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, sem chamada nominal; a proclamação não usa a palavra «unanimidade».",
+  "O voto de André Pepitone foi ouvido, mas sem nome: atribuição por eliminação, confiança baixa."
+ ]
+}

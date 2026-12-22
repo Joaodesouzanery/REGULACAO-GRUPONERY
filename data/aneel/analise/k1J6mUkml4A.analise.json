@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "k1J6mUkml4A",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "13ª RPO 2018",
+  "data": "2018-04-24",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral; inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "A abertura da 3ª Reunião Extraordinária, na mesma data (vídeo 7y_Pxw-ACmA, 0:00:20), registra «quórum de três diretores» e anuncia a 13ª Ordinária em seguida; relatores do dia: Tiago Correia e André Pepitone; Diretor-Geral: Romeu Rufino. A presença neste item é inferida disso."
+  ]
+ },
+ "itens": [
+  {
+   "id": "18",
+   "ts": "0:00:00",
+   "processo": "48500.003342/2016-42",
+   "interessado": "Companhia Paulista de Força e Luz (CPFL Paulista)",
+   "assunto": "Recurso contra o Despacho 3.718/2017 da SRT, que negou o expurgo da parcela de ineficiência por ultrapassagem (PIU) do MUST no ponto de conexão São José do Rio Preto 138 kV (julho a outubro de 2015)",
+   "tema": [
+    "transmissão (contratação de uso, MUST)",
+    "recursos administrativos",
+    "regulação normativa"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "conhecido e negado provimento, sem divergência registrada",
+   "resumo_voto": "Nega provimento porque a REN 666/2015 não admite expurgo de ultrapassagem por causa da rede básica de fronteira ou das DIT. Reconhece que a inversão de fluxo decorre da operação do sistema, e não da distribuidora, e lembra que a SRT já estuda rever a norma sobre o fluxo passante. Sustentação oral de Rogério de Almeida (grafia da legenda) pela CPFL Paulista, que pediu subsidiariamente a retirada de pauta.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:17:47",
+     "justificativa": "aplicação literal do regulamento vigente, apesar do desconforto com a situação; a solução cabe à revisão da norma em estudo na SRT",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:18:21",
+     "justificativa": "voto simples de acompanhamento, sem fundamentação própria",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:18:23",
+     "justificativa": "proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz a palavra «unanimidade»; o resultado é registrado como aprovado sem divergência.",
+  "O nome de quem só diz «voto com o relator» não aparece na legenda; foi atribuído por eliminação (três diretores em exercício na sessão) e pela ordem usual, em que o Diretor-Geral vota por último e proclama. Minuto e autoria aproximados.",
+  "Neste clipe a legenda captou só um «voto com o relator» completo antes da proclamação; o segundo voto está truncado, por isso a confiança baixa em Tiago Correia.",
+  "Legenda automática: nomes, números e datas podem conter erro («daniel» na legenda é «da ANEEL»)."
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "meta": {
+  "video_id": "-442gqCMUI8",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "16ª RPO 2018",
+  "data": "2018-05-15",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral; inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Colegiado com apenas três diretores em exercício, quórum mínimo; os dois futuros diretores foram sabatinados no Senado no mesmo dia (dito no item 17 e na abertura da reunião).",
+   "Retificação feita no fim do clipe do item 8 (vídeo iWBQ_NzPGZQ, 0:11:06): o efeito médio na baixa tensão é 18,06%, e não 18,89% como proclamado aqui."
+  ]
+ },
+ "itens": [
+  {
+   "id": "6",
+   "ts": "0:00:00",
+   "processo": "48500.001806/2018-48",
+   "interessado": "Sulgipe - Companhia Sul Sergipana de Eletricidade",
+   "assunto": "Reajuste tarifário anual de 2018 da Sulgipe, a vigorar a partir de 22/05/2018",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidora, RTA)",
+    "CDE e encargos setoriais (Conta ACR)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Homologa o reajuste com efeito médio proclamado de 21,45% (a legenda também traz 20,45%); baixa tensão retificada depois para 18,06%. Pesaram encargos setoriais, transmissão, compra de energia e a retirada de financeiro negativo do ano anterior. Fixa TUSD/TE e repasse mensal da CDE de cerca de R$ 639,7 mil.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:10:26",
+     "justificativa": "o índice é técnico e decorre de lei e regulamento, embora difícil de explicar à sociedade com inflação baixa; cita grupo de trabalho do MME e a cobrança de senadores por modicidade tarifária; em 12 anos a tarifa B1 subiu menos que IGP-M e IPCA",
+     "confianca": "alta",
+     "tom": "preocupado com a modicidade tarifária"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:13:33",
+     "justificativa": "sem fundamentação própria identificada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:13:36",
+     "justificativa": "atribui o aumento sobretudo aos financeiros e à compra de energia; critica o projeto de conversão da MP 814, que a seu ver tende a aumentar a tarifa (comentário a partir de 0:11:13)",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Votos dos não relatores atribuídos por eliminação: o colegiado tinha só três diretores (dito no item 17 e na abertura da reunião), os nomes Tiago, André e Romeu são citados nos clipes da mesma reunião, e quem proclama é o Diretor-Geral. As falas de voto são audíveis na legenda, mas sem nome; por isso confiança média.",
+  "A proclamação não usa a palavra «unanimidade»; o resultado é registrado como aprovado sem divergência.",
+  "Legenda automática: nomes, números e siglas podem estar errados; «daniel» é «da ANEEL».",
+  "O número do processo foi conferido pelo dígito verificador lido na legenda.",
+  "Efeito médio aparece como 21,45% e 20,45%; alta tensão como 20,49% e 25,49%: conferir na resolução homologatória.",
+  "O autor do comentário em 0:11:13 não é nomeado; foi tomado como o Diretor-Geral pelo contexto."
+ ]
+}

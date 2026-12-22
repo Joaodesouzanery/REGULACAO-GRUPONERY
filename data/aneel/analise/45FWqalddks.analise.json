@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "video_id": "45FWqalddks",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "12ª RPO 2018",
+  "data": "2018-04-17",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela condução da mesa)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sem chamada de presença neste clipe; no bloco da mesma reunião (clipe 6RR6a1-Bn1E) ouvem-se três votos; composição de três diretores inferida pelos nomes ditos nos clipes e pela data."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:00",
+   "processo": "48500.000846/2018-72",
+   "interessado": "Enel Distribuição Ceará (antiga Coelce)",
+   "assunto": "Reajuste tarifário anual de 2018 da Enel Distribuição Ceará, a vigorar a partir de 22/04/2018",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado (reajuste homologado), sem divergência registrada",
+   "resumo_voto": "Homologa o reajuste com efeito médio de 4,96% (7,96% na alta tensão e 3,80% na baixa tensão); fixa tarifas, receita de instalações de transmissão de uso exclusivo e repasse mensal da CDE de cerca de R$ 22,3 milhões. A parcela A pesou 5,65% e a parcela B, -1,11%.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, homologa o reajuste",
+     "ts": "0:09:30",
+     "justificativa": "alta puxada por transmissão, compra de energia e encargos; parcela B negativa; tarifa subiu menos que a inflação em dez anos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:10:19",
+     "justificativa": "apenas acompanha",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:10:19",
+     "justificativa": "proclama a decisão",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, com legenda automática: nomes, números e valores podem estar errados.",
+  "A legenda traz dois votos com o relator sem dizer os nomes: o de quem proclama foi atribuído a Romeu Rufino (Diretor-Geral na data) e o outro a Tiago Correia, por exclusão (confiança baixa)."
+ ]
+}

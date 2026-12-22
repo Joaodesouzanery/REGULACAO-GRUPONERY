@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "2yv28zgSSYY",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "14ª RPO 2018",
+  "data": "2018-05-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Composição de três diretores: o vídeo da aprovação de atas da mesma reunião (mqOBYnYbmBY) informa quórum de três diretores e traz «diretor Tiago» e o Diretor-Geral; André Pepitone relata itens do dia; a saudação da sustentação oral do item 7 cita Romeu e André."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2",
+   "ts": "0:00:00",
+   "processo": "48500.005538/2017-52",
+   "interessado": "Distribuidoras de energia elétrica, CCEE e ONS",
+   "assunto": "Resultado da Audiência Pública 73/2017: aprovação do Submódulo 10.6 do PRORET (informações periódicas da distribuição) e transição do SAMP para o SIASE",
+   "tema": [
+    "regulação normativa",
+    "tarifas e revisão tarifária",
+    "coleta de dados das distribuidoras (SAMP/SIASE)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Aprova o Submódulo 10.6 do PRORET, que regulamenta o envio de informações periódicas por distribuidoras, CCEE e ONS, e revoga a partir de 31/12/2019 a resolução que rege o SAMP; em 2019 os dois sistemas coexistem para testes de consistência. Na audiência houve 44 contribuições de 12 instituições: 20 aceitas integralmente, 14 parcialmente e 3 não aceitas (as demais fora do objeto ou já previstas).",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova o Submódulo 10.6 do PRORET",
+     "ts": "0:10:23",
+     "justificativa": "a demanda por informações cresceu em volume e complexidade desde a criação do SAMP; a proposta dá publicidade, transparência e rigidez à estrutura de dados, com prazo de transição",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:13:29",
+     "justificativa": "«voto com o relator», voz sem nome na legenda; atribuída por eliminação (quórum de três diretores)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:13:31",
+     "justificativa": "«também voto com o relator» e proclama a decisão; nome do Diretor-Geral inferido pela data",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, sem chamada nominal; a proclamação não usa a palavra «unanimidade».",
+  "O voto de Tiago Correia foi ouvido, mas sem nome: atribuição por eliminação, confiança baixa.",
+  "Na discussão (0:11:11 a 0:13:29) um diretor não nomeado defende que as áreas da ANEEL não voltem a pedir os mesmos dados às distribuidoras; fala não atribuída.",
+  "Número da resolução do SAMP aparece como «674» e «67 4» de 2002: grafia incerta. Datas de carga de dados de 2016 a 2018 não conferidas."
+ ]
+}

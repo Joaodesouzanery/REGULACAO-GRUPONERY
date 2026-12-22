@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "bSJzWRHgQoU",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "7ª RPO 2018",
+  "data": "2018-03-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores (citado na abertura da reunião, vídeo bWR1FGfmJ5w; no item 12 fala-se em «três votos»); no item 12 são citados André, Tiago e «o diretor-geral»."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:00",
+   "processo": "48500.003807/2017-46",
+   "interessado": "Vendedoras do Leilão 4/2017 (A-4); CEA, Ceal e Cepisa (compradoras)",
+   "assunto": "Homologação parcial do resultado e adjudicação do objeto do Leilão 4/2017 (A-4), de energia de novos empreendimentos de geração",
+   "tema": [
+    "leilões (geração, transmissão, reserva de capacidade)",
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)",
+    "distribuidoras inadimplentes"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Homologa parcialmente o resultado e adjudica o objeto às vendedoras habilitadas (20 dos 25 empreendimentos), com suprimento a partir de 01/01/2021; determina à SFF apurar responsabilidades e eventual penalidade às compradoras CEA, Ceal e Cepisa por inadimplência com obrigações setoriais (item 2.2 do edital).",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:05:28",
+     "justificativa": "vendedoras atenderam à habilitação e não houve recursos; indícios de descumprimento do edital pelas três distribuidoras; informa que o problema da alocação de energia já está mapeado para o A-4 de 2018",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:09:21",
+     "justificativa": "só declara que acompanha",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:09:25",
+     "justificativa": "concorda que a regra do leilão levou a CEA a contratar energia demais e pede que as áreas corrijam a distorção nas próximas edições (0:08:05)",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, sem chamada de presença; falantes inferidos pelo contexto. As etiquetas automáticas de falantes do .md (ex.: Ricardo Tili, Daniel Danna, Efrain Cruz) são incompatíveis com a data e foram desconsideradas.",
+  "A legenda não nomeia quem diz «voto com o relator»: ouvem-se duas adesões e a proclamação, e a reunião tinha só três diretores; atribuição a André Pepitone e Romeu Rufino por exclusão (confiança média).",
+  "A observação de 0:06:06 (sobrecontratação da CEA por força da regra do leilão, com sugestão de rateio entre distribuidoras) não tem autor identificado na legenda e não foi atribuída; a de 0:08:05 é atribuída ao Diretor-Geral por inferência.",
+  "O relator fala em quatro empreendimentos com pendência, mas 25 menos 20 são cinco; número não resolvido."
+ ]
+}

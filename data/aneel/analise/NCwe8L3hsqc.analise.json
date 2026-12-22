@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "NCwe8L3hsqc",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "7ª RPO 2018",
+  "data": "2018-03-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral na data; proclama o resultado)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sem chamada de presença neste clipe; composição de três diretores inferida do vídeo bWR1FGfmJ5w (bloco da mesma reunião) e dos nomes ditos nos clipes."
+  ]
+ },
+ "itens": [
+  {
+   "id": "8",
+   "ts": "0:00:00",
+   "processo": "48500.000946/2015-56",
+   "interessado": "Amazonas Geração e Transmissão de Energia (UTEs Flores e Iranduba)",
+   "assunto": "Resultado da Audiência Pública 11/2018: resolução normativa que regula a Portaria MME 492/2017, sobre contratação de geração termelétrica em locais eletricamente equivalentes às UTEs Flores e Iranduba, para atendimento a Manaus",
+   "tema": [
+    "regulação normativa",
+    "outorgas de geração (térmica)",
+    "CDE e encargos setoriais",
+    "sistema Manaus"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Emite resolução normativa com critérios e procedimentos para definir e ressarcir os custos fixos e variáveis das usinas. Acolhe as duas contribuições da CCEE; mantém o preço de referência de combustível, com exceção mediante justificativa avaliada pela ANEEL; afasta contribuições fora do escopo da portaria.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:09:53",
+     "justificativa": "o limite de preço de combustível tem se mostrado adequado e a própria contratante não apresentou contribuição; condições de pagamento são bilaterais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:10:18",
+     "justificativa": "apenas acompanha; voz sem nome na legenda, atribuída por eliminação (três diretores na sessão)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:10:24",
+     "justificativa": "vota com o relator e proclama o resultado, sem outra fundamentação",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz a palavra «unanimidade»: ouvem-se dois votos com o relator e nenhuma divergência. O voto de André Pepitone não é nominal; foi atribuído por eliminação, porque os vídeos do bloco da mesma reunião (bWR1FGfmJ5w) citam três diretores votantes e os nomes ouvidos são Romeu Rufino, André Pepitone e Tiago Correia.",
+  "Contagem de contribuições (12 recebidas) e capacidade das usinas com transcrição confusa; não usadas como dado firme.",
+  "Legenda automática: nomes, números e valores podem conter erro; número do processo reconstruído a partir da fala."
+ ]
+}

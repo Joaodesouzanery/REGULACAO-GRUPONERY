@@ -1,0 +1,67 @@
+{
+ "meta": {
+  "video_id": "nCjsCDuOx5E",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "12ª RPO 2018",
+  "data": "2018-04-17",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação; nome não dito)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": []
+ },
+ "itens": [
+  {
+   "id": "3",
+   "ts": "0:00:00",
+   "processo": "48500.005359/2017-15",
+   "interessado": "RGE Sul Distribuidora de Energia S.A.",
+   "assunto": "Resultado da quarta revisão tarifária periódica da RGE Sul, a vigorar a partir de 19/04/2018, após a Audiência Pública 4/2018",
+   "tema": [
+    "tarifas e revisão tarifária",
+    "CDE e encargos setoriais",
+    "perdas de energia"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Homologa a revisão com efeito médio de 22,47% (24,99% em alta tensão e 21% em baixa tensão); componente Pd do Fator X de 0,98% e componente T de -0,69%; define postos tarifários e referencial de perdas. Os componentes financeiros respondem por cerca de metade do aumento. Os limites de DEC e FEC ficam para deliberação posterior.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:18:07",
+     "justificativa": "aplicação da metodologia do Proret após audiência pública; responde às questões do Ministério Público do RS sobre o aumento e sobre o DEC, tratado no Fator X e na fiscalização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:21:56",
+     "justificativa": "sem fundamentação própria; fala curta sem nome na legenda, atribuída por exclusão",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:22:02",
+     "justificativa": "destaca que quase metade do aumento vem dos itens financeiros, de efeito restrito ao ano, além da parcela B e dos encargos, que pesam mais no Sul",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática sem chamada de presença: a composição de três votantes (Rufino, Pepitone e Tiago Correia) é inferida pelas falas, pela data e pelas demais reuniões de março e abril de 2018.",
+  "O voto «acompanha o relator» foi ouvido sem nome; atribuição por exclusão, confiança baixa. A palavra «unanimidade» não é dita.",
+  "Nomes próprios, datas e valores vêm da legenda automática e podem conter erro (ex.: «2008» por 2018).",
+  "A distribuidora aparece como «rgs», «rg sul» e «gesso»; identificada como RGE Sul pelo contrato 12/1997 e pela sessão em Canoas."
+ ]
+}
