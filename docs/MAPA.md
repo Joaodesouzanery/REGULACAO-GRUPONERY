@@ -32,6 +32,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `boletim_cliente.py` | Boletim mensal DO CLIENTE (peça 2 do pacote), todo no padrão Grupo Nery (pipeline/design.py): capa · sumário · 01 Na próxima reunião (alerta pré-pauta) · 02 Suas perguntas (uma página por resposta) ·… |
 | `checagem_mensal.py` | Checagem do dia 1 (rodar em outro chat todo mês): o que mudou ou precisa conferir na diretoria de cada agência. Uso: python3 pipeline/checagem_mensal.py [antt anm antaq anpd artesp ...] (sem… |
 | `checar_documento.py` | Testes automáticos de documento de cliente/demo (HTML ou PDF). Exit 1 se algum teste GRAVE falhar. Uso: python3 pipeline/checar_documento.py <arquivo.html/.pdf> [...] [--demo] [--paginas 6-7]… |
+| `checar_eventos.py` | Confere falas de eventos contra a transcrição: o trecho existe? o minuto bate (até 120 s)? o diretor está no cadastro? Uso: checar_eventos.py <ag> [id ...] (sem ids: todos). Sai com 1 se houver… |
 | `checar_integridade.py` | Checagem antes de commit (obrigatória; ver .claude/skills/cuidados-pipeline). Uso: python3 pipeline/checar_integridade.py [--atualizar] Falha (código 1) se: - algum arquivo versionado em pastas… |
 | `checar_logo.py` | Confere logos PNG (sem fundo) antes de entrar em documento e grava a FOLHA DE CONTATO para olhar. Uso: python3 pipeline/checar_logo.py logo_semfundo.png [logo_claro.png ...] GRAVE (código 1): sem… |
 | `cobertura.py` | Gera COBERTURA.md: vídeos publicados x transcritos x analisados, por ano e tipo. Uso: python3 pipeline/cobertura.py |
