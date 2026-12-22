@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "video_id": "UmY297NDYwk",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "10ª RPO 2018",
+  "data": "2018-04-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela condução da mesa)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores declarado na abertura da reunião (clipe g7vhlDCA3kM); nomes inferidos pela composição da época.",
+   "Processo retirado de pauta em 27/02/2018 para esclarecimento jurídico; voltou com parecer da Procuradoria."
+  ]
+ },
+ "itens": [
+  {
+   "id": "6",
+   "ts": "0:00:00",
+   "processo": "48500.001213/2015-39 (a legenda também traz 1203/2015)",
+   "interessado": "Cantareira Transmissora de Energia S.A.",
+   "assunto": "Homologação de data antecipada de entrada em operação comercial das instalações do Contrato de Concessão 19/2014, com recebimento de RAP",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "contrato de concessão",
+    "antecipação de operação comercial"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "provimento parcial, sem divergência registrada",
+   "resumo_voto": "Homologa a antecipação a partir de 05/02/2018, data do pedido do termo de liberação ao ONS, e não desde janeiro como queria a empresa (prazo contratual: 05/03/2018). Afasta a recomendação da SCT, que via falta de benefício sistêmico, porque o contrato garante a RAP quando o benefício não se concretiza por fator alheio à transmissora. Determina à SCT, com apoio da SFE, instruir processo para definir quem paga a receita se houver pendência impeditiva de terceiro (REN 454/2011).",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, provimento parcial",
+     "ts": "0:20:45",
+     "justificativa": "vinha resistindo ao pagamento sem benefício ao sistema, mas a cláusula contratual e o parecer da Procuradoria (boa-fé objetiva) asseguram a RAP",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:22:25",
+     "justificativa": "apenas acompanha",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:22:25",
+     "justificativa": "resume que a RAP é assegurada e que se deve apurar o terceiro que deu causa à falta de benefício, para atribuir a ele o pagamento",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, com legenda automática: nomes, números e valores podem estar errados.",
+  "A legenda traz dois votos com o relator sem dizer os nomes: o de quem proclama foi atribuído a Romeu Rufino (Diretor-Geral na data) e o outro a Tiago Correia, por exclusão (confiança baixa).",
+  "A fala que resume o caso em 0:21:37 não traz nome; foi atribuída a Romeu Rufino porque emenda na chamada da votação.",
+  "A sigla da área de fiscalização é incerta na legenda."
+ ]
+}

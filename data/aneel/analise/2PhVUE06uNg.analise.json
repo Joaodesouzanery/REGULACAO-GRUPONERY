@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "2PhVUE06uNg",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "7ª RPO 2018",
+  "data": "2018-03-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores (citado na abertura da reunião, vídeo bWR1FGfmJ5w; no item 12 fala-se em «três votos»); no item 12 são citados André, Tiago e «o diretor-geral».",
+   "Último item da pauta; a 7ª reunião é encerrada em seguida (0:05:12)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "10",
+   "ts": "0:00:00",
+   "processo": "não identificado (ilegível na legenda)",
+   "interessado": "ONS; geradores eólicos",
+   "assunto": "Abertura de audiência pública para aprimorar os Submódulos 10.6 (controle da geração) e 23.3 (diretrizes e critérios para estudos elétricos) dos Procedimentos de Rede, com nova metodologia da reserva de potência operativa do SIN",
+   "tema": [
+    "regulação normativa (resolução, consulta/audiência pública)",
+    "operação do sistema (Procedimentos de Rede, ONS)",
+    "geração eólica"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Abre audiência pública por intercâmbio documental de 16/03 a 30/04/2018, restrita à metodologia de dimensionamento da reserva de potência operativa diante do crescimento da geração eólica.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:03:59",
+     "justificativa": "a variabilidade e a intermitência da geração eólica exigem rever a metodologia de reserva; dispensa a análise de impacto regulatório por ser proposta do ONS em tema operacional de sua competência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:04:26",
+     "justificativa": "só declara que acompanha; sem fundamentação própria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:04:28",
+     "justificativa": "só declara que acompanha e proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, sem chamada de presença; falantes inferidos pelo contexto. As etiquetas automáticas de falantes do .md (ex.: Ricardo Tili, Daniel Danna, Efrain Cruz) são incompatíveis com a data e foram desconsideradas.",
+  "A legenda não nomeia quem diz «voto com o relator»: ouvem-se duas adesões e a proclamação, e a reunião tinha só três diretores; atribuição a André Pepitone e Romeu Rufino por exclusão (confiança média).",
+  "A legenda traz «2008» no período da audiência; é erro de reconhecimento (2018)."
+ ]
+}

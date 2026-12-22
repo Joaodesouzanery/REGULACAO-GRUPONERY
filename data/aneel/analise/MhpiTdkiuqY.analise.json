@@ -1,0 +1,68 @@
+{
+ "meta": {
+  "video_id": "MhpiTdkiuqY",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "14ª RPO 2018",
+  "data": "2018-05-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Composição de três diretores: o vídeo da aprovação de atas da mesma reunião (mqOBYnYbmBY) informa quórum de três diretores e traz «diretor Tiago» e o Diretor-Geral; André Pepitone relata itens do dia; a saudação da sustentação oral do item 7 cita Romeu e André."
+  ]
+ },
+ "itens": [
+  {
+   "id": "9",
+   "ts": "0:00:00",
+   "processo": "48500.005962/2006-46",
+   "interessado": "Fibra Geração Ltda. (CGH Helena Cunha Lima, Dona Emma/SC; nome da usina como na legenda)",
+   "assunto": "Requerimento administrativo, com pedido de medida cautelar, para suspender a exigibilidade de débitos decorrentes do fator de ajuste do MRE (GSF)",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "risco hidrológico (GSF)",
+    "geração hidrelétrica (CGH)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "conhecido e não provido, sem divergência registrada",
+   "resumo_voto": "Conhece do requerimento e nega provimento: com a sentença que derrubou a limitação do GSF, a cobrança dos débitos é imediata; o parcelamento admitido pela diretoria exige acordo com desistência da ação, o que a empresa não fez.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:06:38",
+     "justificativa": "a empresa não renunciou aos direitos discutidos em juízo, recebeu da CCEE a memória de cálculo dos débitos e não apontou norma violada; a REN 552/2002 manda lançar o débito na primeira contabilização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:06:49",
+     "justificativa": "«voto com o relator», voz sem nome na legenda; atribuída por eliminação (quórum de três diretores)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:06:54",
+     "justificativa": "«também voto com o relator» e proclama a decisão; nome do Diretor-Geral inferido pela data",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, sem chamada nominal; a proclamação não usa a palavra «unanimidade».",
+  "O voto de Tiago Correia foi ouvido, mas sem nome: atribuição por eliminação, confiança baixa.",
+  "Nome da CGH e valores do débito (cerca de R$ 376 mil a R$ 395 mil) vêm da legenda automática e não foram conferidos."
+ ]
+}

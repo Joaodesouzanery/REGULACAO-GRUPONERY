@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "aYXHUaS-wgA",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "5ª RPO 2018",
+  "data": "2018-02-27",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pelo cumprimento nominal do orador no item 14)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores declarado na abertura da 5ª RPO (vídeo fC_o9t1frgU). No item 14 (vídeo Phi1TAikW6E) o orador cumprimenta Romeu, Tiago e André Pepitone.",
+   "Último processo da pauta: o presidente encerra a reunião ao final do clipe, embora a numeração siga até o item 31 (bloco)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "12",
+   "ts": "0:00:01",
+   "processo": "48500.000597/2016-10 (inferido da legenda)",
+   "interessado": "Eletrosul Centrais Elétricas; Shanghai Electric Power Transmission & Distribution Engineering",
+   "assunto": "Requerimento da Eletrosul para aumentar sua participação na SPE a ser aberta pela Shanghai Electric, no plano de transferência do Contrato de Concessão nº 1/2015",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "transferência de controle societário",
+    "recursos administrativos"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "dado provimento ao requerimento, sem divergência registrada",
+   "resumo_voto": "Permite que a Eletrosul tenha até 31% da SPE após a transferência do contrato 1/2015 e revoga o item 1 do Despacho 3.577/2017, que limitava a participação ao capital já investido. Determina que a SCT acompanhe a gestão econômico-financeira da SPE e a capacidade da Eletrosul de tocar sua carteira de projetos.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, dá provimento com determinação de monitoramento",
+     "ts": "0:10:54",
+     "justificativa": "a SFF considerou o aporte compatível com a situação da empresa; não há impedimento legal à participação minoritária; o ganho de concluir as obras no menor prazo supera o risco de precedente; evita interferência excessiva na gestão do agente; exige prudência e monitoramento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:11:55",
+     "justificativa": "voto falado: acompanha o relator, sem fundamentação própria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:11:56",
+     "justificativa": "voto falado: também acompanha o relator; proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda traz dois votos falados («voto com o relator» e «também voto com o relator, proclamo»), sem nome. A atribuição segue a ordem de votação (Diretor-Geral por último, proclamando) e o quórum de três; a palavra «unanimidade» não aparece.",
+  "O número do despacho varia na legenda (3.577, 3.587, 3.500 e 77); adotado 3.577, repetido na proclamação. A legenda alterna SCT, CCST e outras siglas; SCT é inferência.",
+  "Legenda automática: nomes, números e valores podem conter erro; etiquetas de falantes do .md (Ricardo Tili, Daniel Danna, Giácomo Almeida) são erro de reconhecimento e foram ignoradas."
+ ]
+}

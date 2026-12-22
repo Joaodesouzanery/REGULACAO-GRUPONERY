@@ -1,0 +1,82 @@
+{
+ "meta": {
+  "video_id": "J0bIe5QVulc",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "21ª RPO 2018",
+  "data": "2018-06-19",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Tiago Correia",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [
+   "André Pepitone",
+   "Rodrigo Limp"
+  ],
+  "observacoes": [
+   "Quórum de três diretores; André Pepitone e Rodrigo Limp em viagem a serviço (abertura da reunião, vídeo _AOmPU_vM5g).",
+   "Relator ausente (viagem a serviço); voto escrito lido por Sandoval Feitosa (a legenda grafa «sam worthington»).",
+   "Sustentação oral de Ricardo Vidinich, pelo Conselho de Consumidores da Copel Distribuição: critica bonificação de outorga, CDE, contingenciamento da taxa de fiscalização e térmicas a óleo, e pede sacrifício repartido."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:00",
+   "processo": "48500.002207/2018-41",
+   "interessado": "Copel Distribuição S.A.",
+   "assunto": "Reajuste Tarifário Anual de 2018 da Copel Distribuição, a vigorar a partir de 24/06/2018",
+   "tema": [
+    "tarifas e revisão tarifária",
+    "distribuidoras",
+    "CDE e encargos setoriais",
+    "conselho de consumidores"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Homologa o reajuste com efeito médio de 15,99% (17,55% na alta tensão e 15,13% na baixa tensão), fixa TUSD e TE, aprova a previsão de ESS e EER e homologa o repasse mensal da CDE. Principais causas: compra de energia, encargos (CDE) e componentes financeiros; a parcela B contribuiu com apenas 0,31%.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova (voto deixado por escrito, lido por Sandoval Feitosa)",
+     "ts": "0:26:50",
+     "justificativa": "cálculo conforme o PRORET e o contrato; efeito médio de 15,99% decorre sobretudo da parcela A e dos componentes financeiros",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "0:38:29",
+     "justificativa": "leu o voto do relator ausente; sem fundamentação própria",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:38:29",
+     "justificativa": "sem fundamentação própria",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:38:36",
+     "justificativa": "elogia a análise do conselho de consumidores; a ANEEL tem margem muito pequena ao aplicar regra e contrato, e o impacto vem de escolhas de política (bonificação de outorga, renda hidráulica, subsídios da CDE, térmicas a óleo, Itaipu em dólar)",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Os votos não são ditos com nome na legenda. Sandoval Feitosa e Romeu Rufino foram atribuídos por eliminação: a abertura da 21ª RPO (vídeo _AOmPU_vM5g) registra quórum de três diretores, com André Pepitone e Rodrigo Limp em viagem a serviço; saudações da mesma reunião nomeiam Romeu, Tiago e Sandoval.",
+  "Número do processo reconstruído da legenda automática; nomes e valores podem conter erro de reconhecimento.",
+  "Há três manifestações de voto seguidas após o voto escrito, compatíveis com os três presentes; a ordem entre Sandoval Feitosa e Tiago Correia não é identificável.",
+  "O comentário longo antes da votação foi atribuído a Romeu Rufino porque é quem conduz e proclama na sequência."
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "video_id": "DDelXSY0f8k",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "13ª RPO 2018",
+  "data": "2018-04-24",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "André Pepitone",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "O processo já constara da pauta da 2ª RPO de 2018 e fora retirado para permitir eventual desistência da ação judicial.",
+   "Presença limitada a quem é identificável; a legenda não traz chamada nem declaração de ausência."
+  ]
+ },
+ "itens": [
+  {
+   "id": "9",
+   "ts": "0:00:00",
+   "processo": "48500.000443/2018-23",
+   "interessado": "CEEE-GT (Companhia Estadual de Geração e Transmissão de Energia Elétrica); CCEE",
+   "assunto": "Requerimento administrativo, com pedido de medida cautelar, para suspender o aporte de garantias financeiras exigido pela CCEE",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "recursos administrativos",
+    "risco hidrológico (GSF)",
+    "judicialização"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "conhecido e negado provimento, sem divergência registrada",
+   "resumo_voto": "Conhece do requerimento e nega provimento. O débito no mercado de curto prazo decorre de sentença que revogou a liminar que limitava o ajuste do MRE (GSF) a 5%. A Procuradoria opinou pelo indeferimento, inclusive do parcelamento, por falta de desistência da ação judicial.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, nega provimento",
+     "ts": "0:09:32",
+     "justificativa": "a empresa não renunciou ao direito nem desistiu da ação, o que impede acordo e parcelamento; a energia é do ambiente livre e não cabe repactuar o risco; a Lei 13.203/2015 não retroage; os valores da CCEE seguem as regras de comercialização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:09:47",
+     "justificativa": "sem argumento próprio na votação; proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática, sem chamada de presença e sem a palavra «unanimidade»; números, nomes e valores podem conter erros de reconhecimento.",
+  "Romeu Rufino não é nomeado neste clipe: a atribuição da presidência e do voto de quem proclama decorre da data (Diretor-Geral até 13/08/2018) e de saudações a ele em outros clipes da mesma reunião.",
+  "As etiquetas de falante do .md (Ricardo Tili, Efrain Cruz, Daniel Danna) são erradas para a data e foram desprezadas; «daniel» na legenda é «da ANEEL».",
+  "Uma segunda voz diz acompanhar o relator antes do voto do presidente, sem nome na legenda; não foi atribuída a nenhum diretor.",
+  "A sigla da empresa varia na legenda («ceee 3 gt», «cgt», «cgtee»); adotada CEEE-GT pelo nome por extenso e pelas usinas citadas."
+ ]
+}

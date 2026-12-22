@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "video_id": "5sPmpTzoV3Q",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos (rótulos {} pouco confiáveis); ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "26ª RPO 2018",
+  "data": "2018-07-24",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Tiago Correia",
+   "Rodrigo Limp"
+  ],
+  "ausentes": [
+   "André Pepitone",
+   "Sandoval Feitosa"
+  ],
+  "observacoes": [
+   "Abertura da 26ª RPO (vídeo 5Ui6ooJVSKs): quórum de três diretores; André Pepitone e Sandoval Feitosa em férias.",
+   "Sustentação oral: Daniel Cunha, representante da Elektro (não é diretor)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "4",
+   "ts": "0:00:00",
+   "processo": "48500.001872/2018 (inferido; legenda: «48 500 00 dezoito 18 mil 1872»)",
+   "interessado": "Elektro Eletricidade e Serviços S/A (distribuidora); ONS",
+   "assunto": "Requerimento administrativo da Elektro para expurgo parcial das parcelas de ineficiência por sobrecontratação (PIS) aplicadas pelo ONS nas apurações de 2015, 2016 e 2017, em pontos de conexão compostos só por consumidores do Grupo A",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "contratação do uso do sistema de transmissão (MUST, parcela de ineficiência)",
+    "distribuição"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "conhecido e negado provimento, sem divergência registrada; ONS deve atualizar e cobrar os valores de 2017",
+   "resumo_voto": "Nega o expurgo: as REN 399/2010 e 666/2015 não o preveem para pontos só com consumidores do Grupo A; a contratação do MUST é parte da gestão da distribuidora e metodologia nova exige revisão da norma, não caso concreto. Reconhece que o Despacho 4.265/2017 acolheu pleito igual da Elektro para 2011 a 2014, mas cita outros despachos de 2017 em sentido contrário. Determina ao ONS atualizar a parcela de 2017, suspensa por cautelar, pelo índice de atualização da transmissão e fazer nova cobrança. Sustentação oral de Daniel Cunha (Elektro).",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, nega provimento",
+     "ts": "0:21:32",
+     "justificativa": "não há previsão normativa de expurgo; a distribuidora responde pela contratação do uso da transmissão; solução para caso concreto distorceria a contratação; diretoria já negou em casos semelhantes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator",
+     "ts": "0:22:07",
+     "justificativa": "diz que vota com o relator, sem fundamentação própria; nome não dito na legenda, atribuído por eliminação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:22:07",
+     "justificativa": "diz «também voto com o relator» e proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado, sem chamada nominal de votos: presença deduzida da abertura da reunião (outro vídeo) e votos de quem não é nomeado atribuídos por eliminação, com minuto aproximado.",
+  "A legenda não traz a palavra «unanimidade»; o resultado é descrito como sem divergência registrada.",
+  "Na legenda, «inss/unesp/oms» é ONS e «pis/pista/pizza» é a parcela de ineficiência por sobrecontratação. O despacho precedente aparece como 4.265 e 4.165; adotado 4.265, a forma mais repetida.",
+  "«daniel» na legenda é «da ANEEL»; o rótulo de falante «Daniel Danna» foi desconsiderado. Números e valores da legenda automática podem conter erro."
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "video_id": "6gU-J-Erz0M",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "22ª RPO 2018",
+  "data": "2018-06-26",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "André Pepitone",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": []
+ },
+ "itens": [
+  {
+   "id": "13",
+   "ts": "0:00:00",
+   "processo": "48500.004739/2014-90",
+   "interessado": "Santo Antônio Energia S.A. (SAESA)",
+   "assunto": "Pedido de reconsideração contra o despacho que indeferiu medida cautelar para suspender a cobrança dos débitos do fator de disponibilidade (FID) nas operações do mercado de curto prazo",
+   "tema": [
+    "recursos administrativos",
+    "comercialização (CCEE, PLD, contratos)",
+    "geração hidrelétrica"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "arquivado por perda de objeto (desistência do recurso), sem divergência registrada",
+   "resumo_voto": "O relator informa que recebeu, pouco antes, carta da Santo Antônio Energia desistindo do pedido de reconsideração; ajusta o voto e propõe arquivar o processo por perda de objeto. Observa que a decisão poderia ser monocrática, mas preferiu não tirar o item de pauta.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, arquiva por perda de objeto",
+     "ts": "0:00:31",
+     "justificativa": "a recorrente apresentou carta de desistência do recurso; poderia ser decisão monocrática, mas submete ao colegiado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:02:02",
+     "justificativa": "vota com o relator e proclama o arquivamento por perda de objeto",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item; a legenda não traz chamada de presença nem nomes na votação e não usa a palavra «unanimidade».",
+  "Na votação há ao menos um voto de acompanhamento sem nome na legenda, além do relator e de quem proclama; não foram atribuídos a nenhum diretor.",
+  "Romeu Rufino como quem preside e proclama é inferência: era o Diretor-Geral na data e, nos itens 7 e 16 da mesma reunião, os colegas se dirigem ao «diretor-geral» presente; o nome dele não é dito. Este item foi votado depois da interrupção do fim da manhã, sem nova menção ao Diretor-Geral, daí a confiança baixa.",
+  "Número do despacho recorrido aparece como «946 2018» e «1946 2018» na legenda; não confirmado.",
+  "«Feed» na legenda foi lido como FID (fator de disponibilidade), por inferência."
+ ]
+}

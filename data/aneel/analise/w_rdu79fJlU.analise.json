@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "video_id": "w_rdu79fJlU",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "17ª RPO 2018",
+  "data": "2018-05-22",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sem chamada de presença neste clipe. Quórum de três diretores declarado na abertura da mesma reunião (vídeo _ipALgAgO6g); no item 10 (gWJePwkkUQ4) o orador da Celesc dirige-se a Romeu, Tiago e Pepitone.",
+   "Último item da pauta; a reunião é encerrada ao fim do clipe."
+  ]
+ },
+ "itens": [
+  {
+   "id": "11",
+   "ts": "0:00:00",
+   "processo": "48500.004739/2014-90",
+   "interessado": "Santo Antônio Energia S.A. (SAESA); CCEE",
+   "assunto": "Medida cautelar da Santo Antônio Energia para suspender débitos do mercado de curto prazo e aporte de garantias (UHE Santo Antônio, controvérsia do FID) e análise da proposta de pagamento de que trata o Despacho 946/2018",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "garantias financeiras e liquidação",
+    "judicialização"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "proposta de pagamento não aprovada e medida cautelar revogada, sem divergência registrada",
+   "resumo_voto": "Não aprova a proposta de pagamento por causa das condicionantes; manda a SAESA apresentar nova proposta, sem condicionantes, diretamente à CCEE até 28/05/2018; autoriza a CCEE a analisar e decidir o parcelamento; condiciona a eficácia à prova do pedido de extinção das ações judiciais; revoga a cautelar do Despacho 946/2018. O pedido da empresa de retirada de pauta não foi acolhido.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, não aprova a proposta e revoga a cautelar",
+     "ts": "0:12:45",
+     "justificativa": "a proposta traz matérias estranhas e condicionantes externas (BNDES, pleitos ainda em instrução); o crédito é de terceiros; não há mais dúvida sobre o valor devido; cabe à CCEE conduzir a negociação com os credores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:16:14",
+     "justificativa": "só «acompanha o relator», sem justificativa",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:16:14",
+     "justificativa": "em debate (0:14:01) diz que a proposta está em linha com o esforço de reduzir a judicialização e que a CCEE é o ambiente adequado; o parcelamento exige desistência das ações",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz a palavra «unanimidade» na proclamação: resultado registrado como sem divergência. Ouvem-se três votos favoráveis (relator, um «acompanha/voto com o relator» sem nome e o do presidente); o nome do segundo votante foi atribuído por exclusão, dado o quórum de três diretores.",
+  "«Daniel» na legenda é «da ANEEL», não um diretor. Números e nomes vêm de legenda automática; número do processo é reconstrução da fala.",
+  "Prazo para a CCEE definir as condições: a legenda traz «cinco dias» no voto e «45 dias» na proclamação; não foi possível confirmar.",
+  "Débito informado pela CCEE dito como 724 milhões (moeda errada na legenda).",
+  "A fala de debate em 0:14:01 não tem nome; atribuída a Romeu Rufino por inferência (quem conduz a sessão)."
+ ]
+}

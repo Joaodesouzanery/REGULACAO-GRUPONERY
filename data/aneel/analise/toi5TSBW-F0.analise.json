@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "toi5TSBW-F0",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3ª RPO 2018",
+  "data": "2018-02-06",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela condução/proclamação; não é nomeado no clipe)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão com três diretores: no item 4 da mesma reunião (vídeo xPtnuo3JhUo, 0:36:09) um diretor diz que o colegiado delibera «apenas com três diretores», com duas cadeiras vagas."
+  ]
+ },
+ "itens": [
+  {
+   "id": "20",
+   "ts": "0:00:00",
+   "processo": "48500.002556/2016",
+   "interessado": "São João Transmissora de Energia S.A. (SJT); ATE XIX/Abengoa citada",
+   "assunto": "Pedido de reconsideração contra a Resolução Autorizativa 6.260/2017, que autorizou reforços na subestação São João do Piauí, fixou parcelas de RAP e anulou a Resolução Autorizativa 5.988/2016",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "recursos administrativos",
+    "caducidade (Abengoa)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "conhecido e negado provimento, sem divergência registrada",
+   "resumo_voto": "Sustentação oral de André Serrão Borges Sampaio, pela SJT (0:03:31), pede adequar o cronograma à declaração de caducidade da ATE XIX, alegando insegurança jurídica pela sobreposição de outorgas. O relator nega provimento: a ANEEL assumiu deliberadamente essa insegurança ao autorizar os reforços, já pressuposta no cronograma; eventual excludente de responsabilidade deve ser analisado em petição autônoma. A Procuradoria opinou pelo desprovimento, com nova análise do cronograma pela área técnica.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, nega provimento",
+     "ts": "0:19:01",
+     "justificativa": "a alternativa de autorizar antes da caducidade foi deliberada e fundamentada no interesse público; nexo causal e prazo podem ser examinados em petição própria, no momento oportuno",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:19:32",
+     "justificativa": "voz sem nome declara voto com o relator; atribuição por eliminação",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:19:38",
+     "justificativa": "vota com o relator e proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presença e nome do Diretor-Geral inferidos (data e condução dos trabalhos); a legenda não traz chamada nominal nem troca de falante.",
+  "Ouve-se um voto «com o relator» sem nome antes do voto do Diretor-Geral; atribuído a André Pepitone por eliminação (três diretores na sessão), por isso confiança baixa.",
+  "Item destacado do bloco por pedido de sustentação oral; o relator resumiu o voto e disse que adequaria o texto escrito, que pode ter fundamentação mais ampla que a da legenda.",
+  "O relator original (nome ilegível, possivelmente José Jurhosa) deixou o processo por fim de mandato. A legenda traz a frase «relatou o diretor André Pepitone» logo antes da sustentação, mas a abertura do item e a leitura do voto indicam Tiago Correia como relator."
+ ]
+}

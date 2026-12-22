@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "video_id": "SOXdRc9sqi8",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "25ª RPO 2018",
+  "data": "2018-07-17",
+  "formato": "presencial",
+  "presidente_da_sessao": "Tiago Correia (diretor-geral substituto; inferido pela ordem das falas de voto)",
+  "diretores_presentes": [
+   "Tiago Correia",
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [
+   "André Pepitone (férias)"
+  ],
+  "observacoes": [
+   "Após o item, a reunião foi suspensa por 10 minutos."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2",
+   "ts": "0:00:00",
+   "processo": "48500.002695/2018-97",
+   "interessado": "Hidroelétrica Panambi S.A. (Hidropan)",
+   "assunto": "Reajuste tarifário anual de 2018 da Hidropan, a vigorar a partir de 22/07/2018",
+   "tema": [
+    "tarifas e revisão tarifária (RTA)",
+    "distribuição",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "Sandoval Feitosa",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Homologa o reajuste com efeito médio de 10,63% (12,36% na alta tensão e 9,68% na baixa tensão), fixa TUSD e TE, aprova a previsão de ESS e EER e homologa repasse mensal da CDE de cerca de R$ 216,1 mil.",
+   "votos": [
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "relator, aprova",
+     "ts": "0:09:39",
+     "justificativa": "considera o custo do contrato de suprimento com a RGE, pois a Hidropan se recusou a assinar os CCEAR do 20º Leilão de Energia Nova (A-5 de 2014), assunto tratado em processo próprio; em 11 anos a tarifa residencial subiu menos que IGP-M e IPCA",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator",
+     "ts": "0:11:05",
+     "justificativa": "fala curta de acompanhamento, sem nome na legenda; atribuída por eliminação (quórum de três)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:11:10",
+     "justificativa": "acompanha e proclama a homologação",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda da proclamação traz 12,86% para a alta tensão; adotado 12,36%, dito duas vezes no voto.",
+  "No dispositivo a legenda traz outro número de processo (39 06, o do item 10); adotado o do enunciado.",
+  "Clipe de um único item; ts = tempo do clipe. O quórum de três diretores foi declarado na abertura da 25ª RPO (vídeo rvaXxZwNJEU), sem nomes.",
+  "Os três presentes foram deduzidos: Tiago Correia, Rodrigo Limp e Sandoval Feitosa são os relatores que falam nos itens da reunião; André Pepitone estava em férias (dito no item 1). Tiago Correia como presidente (diretor-geral substituto) é inferência: quem proclama diz «eu também voto com o relator» nos itens de Sandoval e de Rodrigo, e não o diz nos itens de Tiago.",
+  "As falas de acompanhamento são ouvidas, mas sem nome na legenda; a atribuição é por eliminação (quórum de três). A proclamação não usa a palavra «unanimidade».",
+  "Legenda automática: nomes e números podem conter erro; «daniel»/«da neo» = «da ANEEL»."
+ ]
+}

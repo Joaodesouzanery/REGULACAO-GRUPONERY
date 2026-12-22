@@ -1,0 +1,62 @@
+{
+ "meta": {
+  "video_id": "SeVCx6VRMQ8",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "13ª RPO 2018",
+  "data": "2018-04-24",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "André Pepitone",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Presença limitada a quem é identificável; a legenda não traz chamada nem declaração de ausência."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3",
+   "ts": "0:00:00",
+   "processo": "48500.001363/2018-95",
+   "interessado": "CERCOS (Cooperativa de Eletrificação e Desenvolvimento Rural Centro Sul de Sergipe Ltda.)",
+   "assunto": "Reajuste tarifário anual de 2018 da CERCOS, a vigorar a partir de 29/04/2018",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "permissionárias (cooperativas de eletrificação rural)",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Homologa o reajuste com efeito médio de 9,51% (34,14% na alta tensão e 8,94% na baixa tensão), fixa TE, TUSD e cotas de CDE e Proinfa e homologa repasses mensais da CCEE para custear descontos tarifários e compensar a baixa densidade de carga. Nega o pleito de reverter a redução do desconto aplicada em 2017.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:12:35",
+     "justificativa": "os critérios para a subvenção por baixa densidade de carga só foram atendidos no processo de 2018; não cabe compensação ou ajuste de processos anteriores, em razão da limitação da legislação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:13:44",
+     "justificativa": "sem argumento próprio na votação; proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática, sem chamada de presença e sem a palavra «unanimidade»; números, nomes e valores podem conter erros de reconhecimento.",
+  "Romeu Rufino não é nomeado neste clipe: a atribuição da presidência e do voto de quem proclama decorre da data (Diretor-Geral até 13/08/2018) e de saudações a ele em outros clipes da mesma reunião.",
+  "As etiquetas de falante do .md (Ricardo Tili, Efrain Cruz, Daniel Danna) são erradas para a data e foram desprezadas; «daniel» na legenda é «da ANEEL».",
+  "Uma segunda voz diz acompanhar o relator antes do voto do presidente, sem nome na legenda; não foi atribuída a nenhum diretor.",
+  "O número do processo é lido de forma diferente no dispositivo («48 500 00 três mil e 32 mil e 295»); foi adotado o número da abertura."
+ ]
+}

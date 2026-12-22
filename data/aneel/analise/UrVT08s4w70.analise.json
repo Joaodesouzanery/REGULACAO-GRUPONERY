@@ -1,0 +1,80 @@
+{
+ "meta": {
+  "video_id": "UrVT08s4w70",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "9ª RPO 2018",
+  "data": "2018-03-27",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores declarado na abertura da reunião (clipe EbYfFfTDGNc); os três são nomeados no item 7 (clipe UrVT08s4w70): Romeu Rufino, André Pepitone e Tiago Correia.",
+   "O item havia sido pautado na 48ª RPO de 2017 (19/12/2017), quando Romeu Rufino pediu vista.",
+   "A mesa informa que o item 5 entrou na ordem de preferência; sequência anunciada: 7, 13 e 5.",
+   "O Diretor-Geral diz que o desfecho ocorre «também a exemplo do anterior», isto é, outro item da mesma reunião ficou sem três votos convergentes."
+  ]
+ },
+ "itens": [
+  {
+   "id": "7",
+   "ts": "0:00:00",
+   "processo": "48500.001132/2016-10",
+   "interessado": "Companhia Nacional de Energia Elétrica (CNEE), do Grupo Energisa",
+   "assunto": "Recurso administrativo contra o Auto de Infração 1.019/2015-SFF: multa por contrato entre partes relacionadas (aquisição de créditos fiscais) sem anuência prévia da ANEEL; retorno com voto-vista do Diretor-Geral",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração)",
+    "partes relacionadas (anuência prévia)",
+    "recursos administrativos",
+    "distribuição"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "empate (2 a 2): deliberação suspensa, à espera do voto do diretor que ocupar a cadeira de José Jurhosa",
+   "resumo_voto": "O relator mantém a penalidade; o voto-vista de Romeu Rufino dá provimento ao recurso, cancela a multa e arquiva o auto. Tiago Correia, que antes acompanhara o relator, passa a acompanhar o voto-vista. Como permanece o voto já dado por Reive Barros com o relator, não há três votos convergentes e a matéria fica suspensa. A anuência em si já fora concedida; discute-se só se o negócio a antecedeu.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, mantém a penalidade (mantém o voto original)",
+     "ts": "0:17:12",
+     "justificativa": "a autorização da controladora para uso de seus créditos na Receita Federal já é negócio jurídico entre partes relacionadas, pleno e irreversível, anterior à anuência; a baixa contábil é evidência disso",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Reive Barros",
+     "voto": "voto anterior mantido: acompanha o relator",
+     "ts": "0:26:09",
+     "justificativa": "voto dado antes do pedido de vista; já não era diretor nesta sessão, mas o voto remanesce, segundo a proclamação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "voto-vista: diverge do relator, dá provimento e cancela a multa",
+     "ts": "0:15:51",
+     "justificativa": "os documentos provam só as condições prévias de adesão ao programa fiscal; disposição de ceder crédito no futuro não é negócio concluído e o registro contábil foi um erro; alinha-se ao parecer da Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o voto-vista (reconsidera o voto anterior com o relator)",
+     "ts": "0:24:22",
+     "justificativa": "todo pedido de anuência pressupõe etapa negocial; a assinatura do demonstrativo decorre do rito da Receita e não concretiza o negócio",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda grafa Reive como «rei» e «revivido» e Jurhosa como «juroso»: nomes inferidos pelo contexto. Reive Barros não consta da lista de diretores do config.",
+  "O placar 2 a 2 decorre da proclamação («nós não temos aqui um voto convergente de três diretores»); a palavra «empate» não é dita. São quatro votos para três presentes porque um deles é voto remanescente de ex-diretor.",
+  "O auto de infração aparece como «89 2015», «1.019 2006» e «mil 19 2015»; adotado 1.019/2015.",
+  "Legenda automática: nomes próprios, números e valores podem conter erros."
+ ]
+}

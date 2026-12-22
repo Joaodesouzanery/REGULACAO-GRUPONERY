@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "video_id": "iWBQ_NzPGZQ",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "16ª RPO 2018",
+  "data": "2018-05-15",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral; inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Colegiado com apenas três diretores em exercício, quórum mínimo; os dois futuros diretores foram sabatinados no Senado no mesmo dia (dito no item 17 e na abertura da reunião).",
+   "Processo redistribuído a André Pepitone pelo término do mandato do diretor Reive (transcrito «rei»/«rever»).",
+   "Ao fim do clipe (0:11:06), retificação de erro material do item 6 (Sulgipe): efeito médio na baixa tensão de 18,06%, e não 18,89%. Registrada na análise do item 6 (vídeo -442gqCMUI8)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "8",
+   "ts": "0:00:00",
+   "processo": "48500.001318/2017-50",
+   "interessado": "CCEE; ABIAPE e outros agentes; autoprodutores",
+   "assunto": "Resultado da Audiência Pública 20/2017: regras de comercialização sobre o rateio dos encargos de serviços do sistema (ESS) e de energia de reserva (EER)",
+   "tema": [
+    "comercialização (CCEE, regras)",
+    "CDE e encargos setoriais (ESS, EER)",
+    "regulação normativa (audiência pública)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Declara encerrada a Audiência Pública 20/2017, sem necessidade de alterar as regras de comercialização de 2018; mantém o rateio do ESS por segurança energética pelo consumo líquido mensal e deixa a adequação ao Decreto 9.143/2017 para as regras versão 2019.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:10:32",
+     "justificativa": "o Decreto 9.143/2017 superou a discussão sobre consumo bruto; a legislação não é autoaplicável, logo não cabe retroagir o novo rateio; a agregação horária ou anual deve ser discutida em outro momento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:10:49",
+     "justificativa": "sem fundamentação própria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:10:51",
+     "justificativa": "proclama o encerramento da audiência pública",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Votos dos não relatores atribuídos por eliminação: o colegiado tinha só três diretores (dito no item 17 e na abertura da reunião), os nomes Tiago, André e Romeu são citados nos clipes da mesma reunião, e quem proclama é o Diretor-Geral. As falas de voto são audíveis na legenda, mas sem nome; por isso confiança média.",
+  "A proclamação não usa a palavra «unanimidade»; o resultado é registrado como aprovado sem divergência.",
+  "Legenda automática: nomes, números e siglas podem estar errados; «daniel» é «da ANEEL».",
+  "Número do processo reconstruído: a legenda traz «48 e 500 00 3 18 mil e 17 de 50»; 48500.001318/2017-50 confere pelo dígito verificador, mas é inferência."
+ ]
+}

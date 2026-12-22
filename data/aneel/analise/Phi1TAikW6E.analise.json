@@ -1,0 +1,62 @@
+{
+ "meta": {
+  "video_id": "Phi1TAikW6E",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "5ª RPO 2018",
+  "data": "2018-02-27",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pelo cumprimento nominal do orador no item 14)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores declarado na abertura da 5ª RPO (vídeo fC_o9t1frgU). No item 14 (vídeo Phi1TAikW6E) o orador cumprimenta Romeu, Tiago e André Pepitone.",
+   "Item destacado do bloco por pedido de sustentação oral."
+  ]
+ },
+ "itens": [
+  {
+   "id": "14",
+   "ts": "0:00:02",
+   "processo": "não citado na legenda",
+   "interessado": "Centrais Elétricas de Carazinho (Eletrocar)",
+   "assunto": "Recurso administrativo contra o Auto de Infração 29/2016 da SFF, que aplicou multa por inadimplência de obrigações setoriais (CDE e compra de energia)",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)",
+    "recursos administrativos",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "retirado de pauta após a sustentação oral e a manifestação da Procuradoria",
+   "resumo_voto": "Sem decisão de mérito. A multa, reduzida pela SFF em juízo de reconsideração para cerca de R$ 630 mil, foi contestada em sustentação oral de Yuri Almeida (sobrenome incerto), pela Eletrocar: decisão judicial de compensação com a Eletrobras, bis in idem com outro auto e desproporção. A Procuradoria opinou por conhecer e dar provimento parcial, mantendo o auto e ajustando a dosimetria por atenuantes.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, retira de pauta",
+     "ts": "0:10:28",
+     "justificativa": "retira o processo de pauta sem motivo dito na legenda",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "14",
+   "relator": "Tiago Correia",
+   "motivo": "retirado de pauta após sustentação oral; motivo não dito",
+   "ts": "0:10:28"
+  }
+ ],
+ "limites_da_analise": [
+  "A frase de retirada («retirar o processo de voto») não tem nome; atribuída ao relator porque a presidência a confirma em seguida (0:10:36). Os demais diretores não votaram.",
+  "Valores da multa e das dívidas são os lidos na legenda.",
+  "Legenda automática: nomes, números e valores podem conter erro; etiquetas de falantes do .md (Ricardo Tili, Daniel Danna, Giácomo Almeida) são erro de reconhecimento e foram ignoradas."
+ ]
+}

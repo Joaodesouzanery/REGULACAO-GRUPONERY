@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "video_id": "NzZdfFKD1eY",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos (rótulos {} pouco confiáveis); ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "27ª RPO 2018",
+  "data": "2018-07-31",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Tiago Correia",
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [
+   "André Pepitone"
+  ],
+  "observacoes": [
+   "Abertura da 27ª RPO (vídeo vK7I8dH0W2U): quórum de quatro diretores. Pelos clipes da mesma reunião falam ou são nomeados Romeu Rufino, Tiago Correia, Rodrigo Limp e Sandoval Feitosa; a ausência de André Pepitone é inferida por eliminação.",
+   "Sustentação oral: representante da Eletropaulo, Marcos Rodolfo (sobrenome incerto na legenda)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "4",
+   "ts": "0:00:02",
+   "processo": "48500.001410/2016-39 (inferido; legenda: «48 500 00 14 10 dos 16 39»)",
+   "interessado": "Eletropaulo Metropolitana Eletricidade de São Paulo S/A (distribuidora); ARSESP",
+   "assunto": "Recurso administrativo da Eletropaulo contra o Auto de Infração 14/2015 da ARSESP, com multa por irregularidades na apuração dos indicadores de continuidade e nos expurgos de interrupções de 2014",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)",
+    "recursos administrativos",
+    "qualidade do serviço (DEC/FEC, continuidade)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "conhecido e provido parcialmente, sem divergência registrada; multa reduzida de cerca de R$ 31,5 milhões para R$ 21.898.140,25; Sandoval Feitosa impedido",
+   "resumo_voto": "Cancela a NC 3, contida na NC 4; corrige a abrangência da NC 1 para 32,61% (de cerca de R$ 22,6 para R$ 17,5 milhões); e reduz em 50% as multas das NC 2 e 4, porque a fiscalização veio poucos meses depois da relativa a 2013 (AI 1/2016), sem tempo para correção. Afasta a tese de dupla punição e mantém a «vantagem auferida», com o Procurador-Geral e contra a sugestão da área técnica. Sustentação oral de Marcos Rodolfo (sobrenome incerto), pela Eletropaulo.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, dá provimento parcial",
+     "ts": "0:28:51",
+     "justificativa": "infrações comprovadas; razoabilidade e proporcionalidade pedem abrandamento pela proximidade das fiscalizações; apuração incorreta beneficia a distribuidora em prejuízo do consumidor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator",
+     "ts": "0:30:05",
+     "justificativa": "diz que vota com o relator, sem fundamentação própria; nome não dito na legenda, atribuído por eliminação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "suspeito/impedido",
+     "ts": "0:30:09",
+     "justificativa": "declara-se impedido de votar e discutir por ter assinado, à frente da área de fiscalização, a nota técnica 138/2017 do processo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:30:36",
+     "justificativa": "diz «também voto com o relator» e proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado, sem chamada nominal de votos: presença deduzida da abertura da reunião (outro vídeo) e votos de quem não é nomeado atribuídos por eliminação, com minuto aproximado.",
+  "A legenda não traz a palavra «unanimidade»; o resultado é descrito como sem divergência registrada.",
+  "O impedimento de Sandoval Feitosa é confirmado pelo nome na proclamação. São três votos válidos e um impedimento.",
+  "A proclamação cita revisão das NC 1 a 4; o voto cancela a NC 3 e revê a dosimetria das NC 1, 2 e 4.",
+  "«daniel» na legenda é «da ANEEL»; o rótulo de falante «Daniel Danna» foi desconsiderado. Números e valores da legenda automática podem conter erro."
+ ]
+}

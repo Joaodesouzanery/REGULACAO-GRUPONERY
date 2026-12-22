@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "video_id": "FWtAXsFoSBM",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "24ª RPO 2018",
+  "data": "2018-07-10",
+  "formato": "presencial",
+  "presidente_da_sessao": "André Pepitone (inferido, confiança baixa; quem preside não é nomeado na legenda)",
+  "diretores_presentes": [
+   "Tiago Correia",
+   "Rodrigo Limp",
+   "Sandoval Feitosa",
+   "André Pepitone"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Um diretor não nomeado comenta que o processo poderia ter sido decidido monocraticamente (0:04:21)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2",
+   "ts": "0:00:00",
+   "processo": "48500.005584/2017-51",
+   "interessado": "UHE Itaocara S.A.; UTE Pampa Sul; Santo Antônio Energia; Energia Sustentável do Brasil; Abraceel",
+   "assunto": "Pedidos de reconsideração contra o Despacho 4.008/2017, que suspendeu novos registros de acordos bilaterais (REN 711/2016) e a redução de contratos repactuados (REN 684/2015) até o fim da AP 70/2017",
+   "tema": [
+    "recursos administrativos",
+    "comercialização (CCEE, PLD, contratos)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "extinto por perda de objeto, por unanimidade",
+   "resumo_voto": "Declara extintos os pedidos de reconsideração por perda de objeto, em razão da decisão de mérito tomada no item anterior (AP 70/2017).",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, declara a extinção por perda de objeto",
+     "ts": "0:03:17",
+     "justificativa": "a deliberação do item anterior prejudicou por completo os pedidos; o despacho só tinha efeito até a decisão de mérito, sem necessidade de revogação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator",
+     "ts": "0:05:01",
+     "justificativa": "fala curta de acompanhamento, sem nome na legenda; proclamação por unanimidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "0:05:01",
+     "justificativa": "fala curta de acompanhamento, sem nome na legenda; proclamação por unanimidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:05:04",
+     "justificativa": "proclama a decisão por unanimidade nos termos do voto do relator",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O nome «Usina Termelétrica Pampa Sul» é leitura provável de trecho ruim da legenda.",
+  "Rodrigo Limp e Sandoval Feitosa: só se distinguem falas curtas sem nome; ts aproximado.",
+  "Clipe de um único item; ts = tempo do clipe. O quórum de quatro diretores foi declarado na abertura da 24ª RPO (vídeo VS3uVtUo_Ds), sem nomes.",
+  "Tiago Correia, Rodrigo Limp e Sandoval Feitosa são citados ou relatam itens nesta reunião. O quarto, que preside e proclama, não é nomeado: André Pepitone é inferência (na 25ª RPO, uma semana depois, com André em férias, a sessão foi conduzida por outro diretor-geral substituto; e o relator do item 1 fala do trâmite do voto entre o seu gabinete e o de André). Não se descarta Romeu Rufino; por isso confiança baixa em todos os votos de quem preside.",
+  "Legenda automática: nomes e números podem conter erro; «daniel»/«da neo» = «da ANEEL»."
+ ]
+}

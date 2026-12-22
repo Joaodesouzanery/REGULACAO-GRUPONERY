@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "video_id": "CgcePZeccDE",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "20ª RPO 2018",
+  "data": "2018-06-12",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral; inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia",
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Diretoria completa nesta reunião: a abertura, no vídeo lawmUsSFsCQ, declara quórum completo com cinco diretores. Os nomes vêm de citações e relatorias em vídeos da mesma reunião e da data; este clipe não traz chamada.",
+   "Último item da pauta. Ao final foi informada a mudança da sessão presencial em Brasília da audiência pública sobre a REN 414, de 21 para 29 de junho."
+  ]
+ },
+ "itens": [
+  {
+   "id": "17",
+   "ts": "0:00:00",
+   "processo": "48500.001486/2017-45",
+   "interessado": "Planalto Bioenergia Ltda.",
+   "assunto": "Revogação da autorização da UTE Planalto Bioenergia (Planalto, SP), dada pela Resolução Autorizativa 6.863/2018, por duplicidade com a outorga da Portaria MME 167/2018 (item destacado do bloco)",
+   "tema": [
+    "outorgas de geração (térmica)",
+    "leilões (geração)",
+    "competência ANEEL/MME"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Revoga a Resolução Autorizativa 6.863/2018, porque o mesmo empreendimento tinha duas outorgas vigentes; permanece a do MME, ligada ao Leilão 5/2017. A empresa foi consultada e concordou. O voto propõe reflexão sobre a divisão de competência para outorgas entre ANEEL (ambiente livre) e MME (ambiente regulado).",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, aprova",
+     "ts": "0:04:25",
+     "justificativa": "duas outorgas para o mesmo empreendimento não têm amparo no regulamento; a sobreposição de competências favorece esse tipo de erro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:06:46",
+     "justificativa": "diz que o destaque foi importante e que é preciso racionalizar a emissão de outorgas de geração, tema já tratado com o MME e levantado pelo TCU; vota com o relator e proclama",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não separa as vozes na votação e a proclamação não usa a palavra «unanimidade»: por isso só constam o relator, quem proclama e quem pôde ser identificado na discussão. Os demais presentes não tiveram voto atribuído; não há divergência audível.",
+  "O voto de Romeu Rufino é atribuído por ser a voz que vota por último e proclama; o nome não é dito neste clipe. O marcador «Daniel Danna» é erro da legenda («da ANEEL»).",
+  "O comentário de 0:04:50 a 0:06:34 é atribuído a Romeu Rufino porque a mesma fala segue para a votação e a proclamação.",
+  "As datas «2008» na legenda são 2018."
+ ]
+}

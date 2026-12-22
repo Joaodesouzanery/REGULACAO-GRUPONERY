@@ -1,0 +1,67 @@
+{
+ "meta": {
+  "video_id": "uHrZTxDDTa4",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "12ª RPO 2018",
+  "data": "2018-04-17",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação; nome não dito)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": []
+ },
+ "itens": [
+  {
+   "id": "8",
+   "ts": "0:00:00",
+   "processo": "48500.005294/2017-16",
+   "interessado": "Operador Nacional do Sistema Elétrico (ONS)",
+   "assunto": "Resultado da Audiência Pública 76/2017: proposta orçamentária do ONS para 2018 e recomendação da fiscalização de excluir os valores gastos com o projeto Siga",
+   "tema": [
+    "orçamento do ONS",
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)",
+    "regulação normativa (resolução, consulta/audiência pública)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada; orçamento de R$ 654,969 milhões, sem glosa do projeto Siga",
+   "resumo_voto": "Aprova o orçamento do ONS para 2018 em R$ 654,969 milhões, com R$ 38,564 milhões para o plano de ação e R$ 6,869 milhões para aquisições e benfeitorias. Não aplica agora a glosa do projeto Siga, seguindo a Procuradoria, para quem é preciso concluir antes o processo punitivo. Reitera a exigência de comparar a remuneração do ONS com o mercado (Despacho 389/2016) e determina à SFF agilidade no processo 48500.000927/2011-04, em curso há 11 anos.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:27:13",
+     "justificativa": "acata, com insatisfação declarada, o parecer da Procuradoria contra a glosa antes do fim do processo punitivo; segue a recomendação favorável da SFF quanto ao orçamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:28:29",
+     "justificativa": "sem fundamentação própria; fala curta sem nome na legenda, atribuída por exclusão",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:28:34",
+     "justificativa": "proclama e pede agilidade maior que a adotada até agora no processo do projeto Siga",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática sem chamada de presença: a composição de três votantes (Rufino, Pepitone e Tiago Correia) é inferida pelas falas, pela data e pelas demais reuniões de março e abril de 2018.",
+  "O voto «acompanha o relator» foi ouvido sem nome; atribuição por exclusão, confiança baixa. A palavra «unanimidade» não é dita.",
+  "Nomes próprios, datas e valores vêm da legenda automática e podem conter erro (ex.: «2008» por 2018).",
+  "O valor dos itens operacionais aparece como 609,537 milhões no voto e 609,587 milhões na proclamação; não foi adotado no resumo. A legenda troca «ONS» por «INSS», «MS» e «OMS»."
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "video_id": "2EKiwWhAq50",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos (rótulos {} pouco confiáveis); ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "27ª RPO 2018",
+  "data": "2018-07-31",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Tiago Correia",
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [
+   "André Pepitone"
+  ],
+  "observacoes": [
+   "Abertura da 27ª RPO (vídeo vK7I8dH0W2U): quórum de quatro diretores. Pelos clipes da mesma reunião falam ou são nomeados Romeu Rufino, Tiago Correia, Rodrigo Limp e Sandoval Feitosa; a ausência de André Pepitone é inferida por eliminação.",
+   "Item destacado do bloco. Sustentação oral de dois representantes da transmissora."
+  ]
+ },
+ "itens": [
+  {
+   "id": "11",
+   "ts": "0:00:00",
+   "processo": "48500.000602/2018-91 (inferido; legenda: «48 500 00 06 02 2008 de 91»)",
+   "interessado": "Odoyá Transmissora de Energia S/A (transmissora; parceria Cymi e Brookfield); ONS",
+   "assunto": "Requerimento administrativo com pedido de medida cautelar da Odoyá para rever os Termos de Liberação Parcial (TLP) das instalações do Contrato de Concessão 17/2014",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "recursos administrativos"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "conhecido e negado provimento, sem divergência registrada; ONS deve rever os TLP (RAP de 90% até 04/12/2017 e de 100% a partir de 05/12/2017); cautelar prejudicada",
+   "resumo_voto": "Nega o pedido e agrava a situação da empresa. Com base na REN 454/2011 e no Despacho 2.809/2014, a falta de qualquer instalação do contrato é pendência não impeditiva própria e limita a RAP a 90%. Assim, a LT 500 kV Morro do Chapéu II–Sapeaçu e a SE Morro do Chapéu II recebem 90% de 01/08 a 04/12/2017, e o compensador estático, de 04/09 a 04/12/2017; todos passam a 100% em 05/12/2017. A antecipação da obra não afasta a regra. Sustentação oral de Rômulo Muniz (prenome incerto) e Davi Melo Martins da Cruz.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, nega provimento e determina revisão dos TLP",
+     "ts": "0:28:14",
+     "justificativa": "a etapa só se completa com todas as instalações; a pendência do compensador estático alcança as demais funções; antecipação deve ser remunerada conforme a regra; empresa foi intimada sobre o agravamento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator",
+     "ts": "0:29:13",
+     "justificativa": "diz que vota com o relator, sem fundamentação própria; nome não dito na legenda, atribuído por eliminação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "0:29:13",
+     "justificativa": "diz que vota com o relator, sem fundamentação própria; nome não dito na legenda, atribuído por eliminação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:29:18",
+     "justificativa": "diz «também voto com o relator» e proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado, sem chamada nominal de votos: presença deduzida da abertura da reunião (outro vídeo) e votos de quem não é nomeado atribuídos por eliminação, com minuto aproximado.",
+  "A legenda não traz a palavra «unanimidade»; o resultado é descrito como sem divergência registrada.",
+  "Além do relator, ouvem-se três votos favoráveis sem nome, número igual ao dos demais presentes; a ordem entre Rodrigo Limp e Sandoval Feitosa é desconhecida.",
+  "O nome da empresa aparece deformado na legenda («ou daí a», «dae a», «oi a»); Odoyá é inferência pelo contrato 17/2014 e pelas instalações.",
+  "A empresa reclamou de não ter sido recebida em reunião; o relator se desculpou e a Procuradoria afirmou que isso não viola o contraditório.",
+  "«daniel» na legenda é «da ANEEL»; o rótulo de falante «Daniel Danna» foi desconsiderado. Números e valores da legenda automática podem conter erro."
+ ]
+}

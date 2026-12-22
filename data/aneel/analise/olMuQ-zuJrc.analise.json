@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "video_id": "olMuQ-zuJrc",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "10ª RPO 2018",
+  "data": "2018-04-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela condução da mesa)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores declarado na abertura da reunião (clipe g7vhlDCA3kM); nomes inferidos pela composição da época.",
+   "Item destacado do bloco para sustentação oral de José Ferreira, pela CHTP."
+  ]
+ },
+ "itens": [
+  {
+   "id": "18",
+   "ts": "0:00:00",
+   "processo": "48500.003114/2017-53",
+   "interessado": "Companhia Hidrelétrica Teles Pires (CHTP), UHE Teles Pires",
+   "assunto": "Ressarcimento pela implantação do Sistema Especial de Proteção (SEP) da UHE Teles Pires, exigido pelo ONS (serviço ancilar)",
+   "tema": [
+    "serviços ancilares",
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)",
+    "ressarcimento de custos",
+    "banco de preços de referência"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "retirado de pauta pelo relator, após a leitura do voto e a discussão",
+   "resumo_voto": "O relator leu voto por autorizar ressarcimento de R$ 766.481,76, com custos indiretos calculados pelo banco de preços da REH 758, valor muito abaixo do pedido (acima de R$ 2 milhões). Na sustentação oral, José Ferreira (CHTP) alegou que a SRG ignorou a fatura complementar do contrato com o fornecedor e que a montagem, contratada por cerca de R$ 1 milhão, foi reconhecida por cerca de R$ 45 mil. Na discussão, a mesa estranhou a disparidade e se sugeriu a retirada para verificar parcela do equipamento não reconhecida na base; o relator retirou o processo de pauta.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, lê voto por autorizar o ressarcimento parcial e depois retira o processo de pauta",
+     "ts": "0:25:28",
+     "justificativa": "retira para verificar a nota fiscal (parcela do contrato) que não teria sido reconhecida no cálculo",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "18",
+   "ts": "0:25:28",
+   "processo": "48500.003114/2017-53",
+   "motivo": "retirado pelo relator, Tiago Correia, para verificar parcela do equipamento não reconhecida no cálculo do ressarcimento"
+  }
+ ],
+ "limites_da_analise": [
+  "Clipe isolado de um item, com legenda automática: nomes, números e valores podem estar errados.",
+  "Não houve votação: os demais diretores não votaram. As falas que questionam o banco de preços e sugerem a retirada não trazem nome na legenda e não foram atribuídas.",
+  "A referência ao «diretor rave» (Reive Barros) em 0:24:44 é lembrança de manifestação passada, não indica presença.",
+  "O valor pedido aparece com números diferentes na legenda (2.452, 2.482, 2.492 e 2.163 mil reais); por isso não foi fixado."
+ ]
+}

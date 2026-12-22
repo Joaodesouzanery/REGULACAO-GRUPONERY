@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "video_id": "yiyStRLbLCs",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "23ª RPO 2018",
+  "data": "2018-07-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "André Pepitone",
+   "Sandoval Feitosa",
+   "Tiago Correia",
+   "Rodrigo Limp",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "O quadro completo de cinco diretores foi informado na abertura da reunião (vídeo mRGH-SclUYI)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "10",
+   "ts": "0:00:00",
+   "processo": "48500.004862/2017-91",
+   "interessado": "Vila do Conde Transmissora de Energia S.A. (VCTE)",
+   "assunto": "Medida cautelar para suspender o desconto de parcela variável por indisponibilidade (PVI) do desligamento da LT 500 kV Tucuruí-Vila do Conde, circuito 3, em 15/05/2017",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "medida cautelar",
+    "parcela variável (explosão de transformadores de corrente)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "provimento parcial por quatro votos, com um impedimento (Sandoval Feitosa)",
+   "resumo_voto": "Suspende o desconto da PVI até 04/10/2018, 30 dias após a data prevista para o relatório do Cepel, e não até 30/11/2018 como pedido; envia os autos à SRT para decidir o mérito. Terceira cautelar no caso (Despachos 3.035/2017 e 390/2018). Sustentação oral: advogado da transmissora (Tiago Lobão, nome incerto).",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, dá provimento parcial",
+     "ts": "0:17:00",
+     "justificativa": "precedentes do colegiado reconhecem verossimilhança e perigo de dano nas explosões de transformadores de corrente; não é razoável estender até novembro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "impedido",
+     "ts": "0:17:33",
+     "justificativa": "declarou-se impedido por ter atuado em instrução anterior do processo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:17:42",
+     "justificativa": "sem fala individual identificável; incluído pela contagem de quatro votos",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator (pela proclamação)",
+     "ts": "0:17:42",
+     "justificativa": "sem fala individual identificável; incluído pela contagem de quatro votos",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:17:42",
+     "justificativa": "proclama o resultado e declara que também vota com o relator",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A proclamação aparece como «por tudo 14 votos»; lida como «por quatro votos», coerente com cinco diretores e um impedido. Tiago Correia e Rodrigo Limp foram incluídos por essa contagem, não por fala nomeada.",
+  "A palavra «unanimidade» não aparece na proclamação.",
+  "Legenda automática: nomes, números e percentuais podem conter erros; a legenda não traz chamada de presença."
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "video_id": "wOsK2H9nJ6o",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos (rótulos {} pouco confiáveis); ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "27ª RPO 2018",
+  "data": "2018-07-31",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Tiago Correia",
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [
+   "André Pepitone"
+  ],
+  "observacoes": [
+   "Abertura da 27ª RPO (vídeo vK7I8dH0W2U): quórum de quatro diretores. Pelos clipes da mesma reunião falam ou são nomeados Romeu Rufino, Tiago Correia, Rodrigo Limp e Sandoval Feitosa; a ausência de André Pepitone é inferida por eliminação."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2",
+   "ts": "0:00:02",
+   "processo": "48500.004034/2017 (inferido; legenda: «48 500 00 40 34 de 2017 18 15»)",
+   "interessado": "Operador Nacional do Sistema Elétrico (ONS)",
+   "assunto": "Resultado da Audiência Pública 22/2018: indicadores e metas da Performance Organizacional do ONS (art. 6º da REN 780/2017)",
+   "tema": [
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)",
+    "governança e orçamento do ONS"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovada a resolução homologatória, sem divergência registrada",
+   "resumo_voto": "Homologa 14 indicadores e metas para o ciclo de janeiro a dezembro de 2019, com pagamento em 2020. Acolhe a curva de pagamento da área técnica, intermediária entre a da audiência e a do ONS: nada até 50% do indicador global, alta rápida até 75% e quase unitária daí a 100%. Exige ficha técnica e publicação mensal dos resultados. Apresentação técnica de Felipe (SRG); 72 contribuições na audiência.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:11:04",
+     "justificativa": "a curva incentiva atingir rápido o nível razoável e torna mais exigente o caminho até a excelência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator",
+     "ts": "0:14:45",
+     "justificativa": "diz que vota com o relator, sem fundamentação própria; nome não dito na legenda, atribuído por eliminação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "0:11:40",
+     "justificativa": "definir a performance do ONS era necessidade antiga, pois a relação com a ANEEL atravessa várias áreas; proposta é bom ponto de partida e a métrica poderá ser calibrada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:12:41",
+     "justificativa": "vê evolução no processo de definir o orçamento do ONS e forma mais apropriada de premiar o desempenho; concorda com Sandoval",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado, sem chamada nominal de votos: presença deduzida da abertura da reunião (outro vídeo) e votos de quem não é nomeado atribuídos por eliminação, com minuto aproximado.",
+  "A legenda não traz a palavra «unanimidade»; o resultado é descrito como sem divergência registrada.",
+  "A fala de 0:11:40 é atribuída a Sandoval Feitosa porque o orador seguinte diz concordar «com o que foi dito pelo Sandoval»; a de 0:12:41, a Romeu Rufino, porque conduz à votação.",
+  "Minutos das falas de discussão são aproximados. O sobrenome do técnico não é seguro na legenda.",
+  "«daniel» na legenda é «da ANEEL»; o rótulo de falante «Daniel Danna» foi desconsiderado. Números e valores da legenda automática podem conter erro."
+ ]
+}

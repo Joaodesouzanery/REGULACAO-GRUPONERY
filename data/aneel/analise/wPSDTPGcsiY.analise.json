@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "wPSDTPGcsiY",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1ª RPO 2018",
+  "data": "2018-01-23",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe com um único item da pauta. A abertura da mesma reunião (vídeo 6-11UmwSnDg) informa quórum de três diretores; os três são Romeu Rufino, André Pepitone e Tiago Correia, pelos itens 1 a 10."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3",
+   "ts": "0:00:00",
+   "processo": "48500.005356/2017-81",
+   "interessado": "Energisa Mato Grosso",
+   "assunto": "Abertura de audiência pública sobre a quarta revisão tarifária periódica da Energisa Mato Grosso, a vigorar a partir de 08/04/2018, e definição dos limites de DEC e FEC para 2019 a 2023",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "qualidade do serviço (DEC/FEC)",
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado (abertura de audiência pública), sem divergência registrada",
+   "resumo_voto": "Instaura audiência pública de 24/01 a 02/03/2018, com reunião presencial em Cuiabá em 22/02/2018. Proposta preliminar com efeito médio de 8,36% (3,15% na alta tensão e 10,62% na baixa tensão). Na discussão, a área técnica explicou a falta de compensações em 2014, 2015 e 2016: o plano de transição após a intervenção permitiu reverter os valores em investimento. Ficou combinado que o voto traria essa explicação.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:13:44",
+     "justificativa": "proposta segue as metodologias do PRORET; o aumento vem sobretudo da parcela B, pela base de remuneração líquida maior; submete também os limites de DEC e FEC",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:16:05",
+     "justificativa": "uma voz sem nome diz votar com o relator, sem fundamentação; atribuída por eliminação (quórum de três diretores)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:16:10",
+     "justificativa": "diz que também vota com o relator e proclama a decisão; sem fundamentação própria neste clipe",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz chamada de presença nem a palavra «unanimidade». O voto de Tiago Correia é atribuído por eliminação: há uma voz sem nome que vota com o relator antes do presidente, e a sessão tinha quórum de três. Nomes dos ausentes não são ditos.",
+  "O voto de Romeu Rufino é inferido: quem preside e proclama diz «também voto com o relator», e ele era o Diretor-Geral na data.",
+  "Número do processo reconstruído da legenda (inferência): «48 500 00 53 56 2017 81». Segundo processo citado: «48 500 000 1 54m 1824», possivelmente 48500.000154/2018-24.",
+  "A fala que pede a explicação das compensações e a inclusão no voto não tem nome na legenda; parece ser da presidência, mas não foi atribuída."
+ ]
+}

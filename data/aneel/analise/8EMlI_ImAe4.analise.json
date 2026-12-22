@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "video_id": "8EMlI_ImAe4",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "22ª RPO 2018",
+  "data": "2018-06-26",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Rodrigo Limp",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": []
+ },
+ "itens": [
+  {
+   "id": "6",
+   "ts": "0:00:00",
+   "processo": "48500.002685/2018-51",
+   "interessado": "Centrais Elétricas Brasileiras S.A. (Eletrobras) e distribuidoras designadas (Amazonas, Roraima, Acre, Rondônia, Alagoas, Piauí)",
+   "assunto": "Mecanismo de Compensação de Sobras e Déficits (MCSD) de Energia Nova específico entre as distribuidoras designadas",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "distribuidoras designadas",
+    "regulação normativa"
+   ],
+   "relator": "Rodrigo Limp",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Determina à CCEE processar um MCSD de Energia Nova específico entre as distribuidoras designadas, com cessões de janeiro a dezembro de 2018, e contabilizar as operações. A distribuidora de Rondônia tinha déficit, após a redução da garantia física da Termonorte 2, e as demais tinham sobras. Afasta dispositivos da REN 693/2015 incompatíveis com o caso.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "relator, aprova (determina à CCEE o processamento)",
+     "ts": "0:09:11",
+     "justificativa": "regime de designação é excepcional e provisório; efeitos de inadimplência ficam restritos às designadas, sem mudar o risco do gerador; declarações de sobras devem ser feitas no processamento, com previsões mais recentes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:10:18",
+     "justificativa": "vota com o relator e proclama o resultado",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item; a legenda não traz chamada de presença nem nomes na votação e não usa a palavra «unanimidade».",
+  "Na votação há ao menos dois votos de acompanhamento sem nome na legenda, além do relator e de quem proclama; não foram atribuídos a nenhum diretor.",
+  "Romeu Rufino como quem preside e proclama é inferência: era o Diretor-Geral na data e, nos itens 7 e 16 da mesma reunião, os colegas se dirigem ao «diretor-geral» presente; o nome dele não é dito. Este item foi votado depois da interrupção do fim da manhã, sem nova menção ao Diretor-Geral, daí a confiança baixa.",
+  "Número do processo dito como 2685/2018 na abertura e 1577/2018 no dispositivo; adotado o da abertura.",
+  "Datas «2008» na legenda são erro de reconhecimento (2018)."
+ ]
+}

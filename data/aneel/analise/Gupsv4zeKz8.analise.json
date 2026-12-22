@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "video_id": "Gupsv4zeKz8",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "23ª RPO 2018",
+  "data": "2018-07-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "André Pepitone",
+   "Sandoval Feitosa",
+   "Rodrigo Limp",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Antes do voto, André Pepitone agradece a indicação para Diretor-Geral, enviada em mensagem ao Legislativo."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2",
+   "ts": "0:00:00",
+   "processo": "48500.002206/2018-05",
+   "interessado": "Eletropaulo Metropolitana Eletricidade de São Paulo S.A.",
+   "assunto": "Reajuste tarifário anual de 2018 da Eletropaulo, a vigorar a partir de 04/07/2018",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "CDE e encargos setoriais",
+    "comercialização (CCEE, PLD, contratos)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Homologa o reajuste com efeito médio de 15,84% (17,67% na alta tensão e 15,14% na baixa tensão). Causas: compra de energia (Itaipu pelo dólar e cotas de garantia física), encargos (CDE) e CVA de energia. Sem as bandeiras tarifárias haveria aumento adicional de cerca de 7,12%. Não incorpora o rateio da inadimplência de agentes desligados da CCEE, pedido em sustentação oral: matéria de regra, a discutir em audiência pública prevista para 2019. Sustentação oral: representante da Eletropaulo (Bruno, sobrenome ilegível).",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:20:35",
+     "justificativa": "aplica as regras tarifárias; bandeira tarifária antecipa o sinal de preço; a inadimplência na CCEE não está nas regras e o valor citado não desequilibra a concessão",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "0:23:38",
+     "justificativa": "levantou a questão da inadimplência na CCEE por falta de dados na exposição; concorda que o valor não é estruturante diante da receita da Eletropaulo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:25:14",
+     "justificativa": "a inadimplência na CCEE é questão de regra, a aprofundar em audiência pública; de momento não dá para incorporar; proclama",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Há voz(es) de acompanhamento sem nome na legenda («voto com o relator», «acompanho o relator»), não atribuídas; a palavra «unanimidade» não aparece.",
+  "Rodrigo Limp é citado como presente (registro sobre a indicação de Pepitone), mas seu voto não é identificável.",
+  "A atribuição da fala sobre inadimplência a Sandoval Feitosa decorre da menção seguinte ao «diretor são do uol» (Sandoval). A fala final sobre audiência pública é atribuída a Romeu Rufino por anteceder a proclamação (inferência).",
+  "Valor de R$ 3,8 milhões não repassado é citado em discussão, com legenda pouco clara. A abertura diz «4 de junho»; voto e proclamação dizem 4 de julho.",
+  "Legenda automática: nomes, números e percentuais podem conter erros; a legenda não traz chamada de presença."
+ ]
+}

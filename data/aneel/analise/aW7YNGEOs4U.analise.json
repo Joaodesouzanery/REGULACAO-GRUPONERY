@@ -1,0 +1,88 @@
+{
+ "meta": {
+  "video_id": "aW7YNGEOs4U",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "22ª RPO 2018",
+  "data": "2018-06-26",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral; inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia",
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Na abertura da 5ª Reunião Extraordinária, no mesmo dia e logo antes da 22ª RPO, a mesa informa «temos hoje o corpo completo, cinco diretores» (vídeo c0rW1jVYqiY). Os cinco nomes são os do colegiado naquela data."
+  ]
+ },
+ "itens": [
+  {
+   "id": "12",
+   "ts": "0:00:00",
+   "processo": "48500.003095/2016-84",
+   "interessado": "Usinas termelétricas despachadas centralizadamente; ONS; CCEE",
+   "assunto": "Resultado da Audiência Pública 71/2017: tratamento regulatório dos despachos complementares de termelétricas para manutenção da reserva de potência operativa (altera a REN 697/2015)",
+   "tema": [
+    "serviços ancilares",
+    "geração térmica",
+    "geração eólica (impacto na operação)",
+    "CDE e encargos setoriais",
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Aprova a resolução que cria o serviço ancilar de despacho complementar para manutenção da reserva de potência operativa. O gerador oferta preço, com teto elevado de 110% para 130% do CVU; o custo é rateado de forma transitória entre os consumidores do SIN até a mudança das regras de comercialização. O ONS tem até 1º/10/2018 para iniciar a operação do mecanismo.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:19:55",
+     "justificativa": "a variação da geração eólica no Nordeste exige térmicas para manter a reserva operativa; é preciso remunerar o serviço de forma adequada; o mecanismo também permite medir o custo real da fonte eólica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:23:32",
+     "justificativa": "elogia a relatoria e a área técnica; solução criativa para um problema prático e possível embrião da oferta de preço no setor (fala em 0:20:25)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o relator",
+     "ts": "0:23:32",
+     "justificativa": "sem justificativa atribuível",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Sandoval Feitosa",
+     "voto": "acompanha o relator",
+     "ts": "0:23:32",
+     "justificativa": "sem justificativa atribuível",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:23:32",
+     "justificativa": "sem justificativa atribuível; proclama a decisão",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda traz quatro falas de voto com o relator, sem nomes, e havia cinco diretores presentes: os quatro não relatores constam como «acompanha», com confiança baixa quando não há outro indício de identidade e ts aproximado.",
+  "A proclamação não usa a palavra «unanimidade».",
+  "Um terceiro diretor, sem nome na legenda (0:22:29), apoia a medida como «pontapé inicial» para identificar os atributos e o custo real das fontes e lembra o debate acadêmico sobre remuneração de serviços ancilares; não foi atribuído.",
+  "Tiago Correia foi identificado porque o orador seguinte se refere ao «comentário do diretor Tiago e do diretor André». O dígito do processo aparece como 84 no anúncio e 54 no dispositivo; adotado o do anúncio.",
+  "Legenda automática: nomes, números e valores podem ter erro de reconhecimento; ts = tempo do clipe."
+ ]
+}

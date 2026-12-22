@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "video_id": "2p6UY6xad1Q",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "7ª RPO 2018",
+  "data": "2018-03-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral na data; proclama o resultado)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sem chamada de presença neste clipe; composição de três diretores inferida do vídeo bWR1FGfmJ5w (bloco da mesma reunião) e dos nomes ditos nos clipes.",
+   "Sustentações orais: André Luiz Gomes da Silva (CPFL Santa Cruz); Wilson Martins de Almeida e Cibele Granito Santana (sindicato dos trabalhadores na indústria de energia elétrica de Campinas).",
+   "Davi (área técnica, sobrenome não dito) esclareceu em plenário o uso do ranking de qualidade.",
+   "Na discussão (a partir de 0:44:47), um diretor, tratado por «André» na resposta, cobrou o cumprimento do prazo normativo de envio das informações ao conselho de consumidores."
+  ]
+ },
+ "itens": [
+  {
+   "id": "5",
+   "ts": "0:00:00",
+   "processo": "48500.000258/2018-39",
+   "interessado": "Companhia Luz e Força Santa Cruz (CPFL Santa Cruz)",
+   "assunto": "Reajuste tarifário anual de 2018 da CPFL Santa Cruz, já com as cinco concessões agrupadas (Jaguari, Mococa, Leste Paulista, Sul Paulista e Santa Cruz), a vigorar a partir de 22/03/2018",
+   "tema": [
+    "tarifas e revisão tarifária (RTA)",
+    "agrupamento de concessões",
+    "fator X e qualidade",
+    "distribuição"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Homologa o reajuste, com efeito médio específico para os consumidores de cada distribuidora original, e unifica a tarifa. Corrige o componente Q do fator X usado em 2017, restabelecendo a defasagem de dois anos, contra o pedido da empresa. Fixa perdas regulatórias definitivas e transição para o subgrupo A2.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:32:05",
+     "justificativa": "sem garantia de ranking de qualidade publicado em março, usa-se sempre a defasagem de dois anos, para evitar solução casuística e saltos no histórico; o uso do dado mais recente em 2017 foi equívoco",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:48:39",
+     "justificativa": "apenas acompanha; voz sem nome na legenda, atribuída por eliminação (três diretores na sessão)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:48:39",
+     "justificativa": "a regra precisa de coerência e de um mês de corte (abril); reconhece atropelo no rito por antecipação da deliberação em uma semana; tarifa resultante ainda relativamente baixa",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz a palavra «unanimidade»: ouvem-se dois votos com o relator e nenhuma divergência. O voto de André Pepitone não é nominal; foi atribuído por eliminação, porque os vídeos do bloco da mesma reunião (bWR1FGfmJ5w) citam três diretores votantes e os nomes ouvidos são Romeu Rufino, André Pepitone e Tiago Correia.",
+  "Efeitos por distribuidora lidos em tabela e com transcrição confusa (cerca de 21,15% Jaguari, 5,32% Santa Cruz): não confirmados.",
+  "A ata da 7ª reunião teve depois retificação de erro material neste item (vídeo EbYfFfTDGNc).",
+  "Falas da discussão não nominais; a justificativa de Romeu Rufino é atribuída pela condução da votação.",
+  "Legenda automática: nomes, números e valores podem conter erro; número do processo reconstruído a partir da fala."
+ ]
+}

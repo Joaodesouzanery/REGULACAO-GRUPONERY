@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "video_id": "bsI_nUJG2N0",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "13ª RPO 2018",
+  "data": "2018-04-24",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "André Pepitone",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Presença limitada a quem é identificável; a legenda não traz chamada nem declaração de ausência."
+  ]
+ },
+ "itens": [
+  {
+   "id": "5",
+   "ts": "0:00:00",
+   "processo": "48500.003267/2012-96; 48500.004556/2011-21",
+   "interessado": "Central Geradora Eólica Famosa I S.A.; CCEE",
+   "assunto": "Resolução do Contrato de Energia de Reserva (CER) nº 162/2011, da central geradora eólica Famosa I (Tibau/RN), e aplicação da multa rescisória",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)",
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)",
+    "energia de reserva"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Rescinde o CER nº 162/2011 e determina que a CCEE aplique a multa da subcláusula 13.1. Houve sustentação oral de Tiago Lobão, pela Famosa I, que pediu a retirada de pauta, a oitiva da Procuradoria e o afastamento da multa por ausência de dano (cláusula 13.4). A Procuradoria opinou pela possibilidade da rescisão sem prejuízo das penalidades.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:16:00",
+     "justificativa": "a revogação da outorga é hipótese de resolução do contrato (cláusula 12.1); a omissão é não ter construído a usina; o problema com a fornecedora Impsa não exclui a responsabilidade; a multa da subcláusula 13.1 é decorrência lógica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:16:25",
+     "justificativa": "sem argumento próprio na votação; proclama o resultado",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática, sem chamada de presença e sem a palavra «unanimidade»; números, nomes e valores podem conter erros de reconhecimento.",
+  "Romeu Rufino não é nomeado neste clipe: a atribuição da presidência e do voto de quem proclama decorre da data (Diretor-Geral até 13/08/2018) e de saudações a ele em outros clipes da mesma reunião.",
+  "As etiquetas de falante do .md (Ricardo Tili, Efrain Cruz, Daniel Danna) são erradas para a data e foram desprezadas; «daniel» na legenda é «da ANEEL».",
+  "Uma segunda voz diz acompanhar o relator antes do voto do presidente, sem nome na legenda; não foi atribuída a nenhum diretor.",
+  "Números dos processos reconstruídos a partir de leitura truncada na legenda.",
+  "O pedido preliminar de retirada de pauta não foi votado em separado; o relator disse ter tido conhecimento da petição e seguiu com o mérito."
+ ]
+}

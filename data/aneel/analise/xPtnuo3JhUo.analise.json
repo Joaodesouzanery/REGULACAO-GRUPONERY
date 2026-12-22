@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "xPtnuo3JhUo",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3ª RPO 2018",
+  "data": "2018-02-06",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela condução/proclamação; não é nomeado no clipe)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão com três diretores: no item 4 da mesma reunião (vídeo xPtnuo3JhUo, 0:36:09) um diretor diz que o colegiado delibera «apenas com três diretores», com duas cadeiras vagas."
+  ]
+ },
+ "itens": [
+  {
+   "id": "4",
+   "ts": "0:00:00",
+   "processo": "48500.000868/2014-17",
+   "interessado": "Abrage e geradoras com usinas hidrelétricas em regime de cotas (Lei 12.783/2013)",
+   "assunto": "Resultado da primeira fase e abertura da segunda fase da Audiência Pública 16/2017: revisão periódica da Receita Anual de Geração (RAG) e adicional de receita por melhorias (GAG Melhoria) das usinas em regime de cotas",
+   "tema": [
+    "regulação normativa (audiência pública)",
+    "geração hidrelétrica (cotas, RAG)",
+    "tarifas (WACC, custos operacionais)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado, sem divergência registrada: aberta a segunda fase da AP 16/2017, com sessão presencial em 22/03/2018",
+   "resumo_voto": "Abre a segunda fase em duas etapas: contribuições até 09/03/2018 e, de 12 a 26/03/2018, manifestação apenas sobre as contribuições recebidas. Impacto médio estimado de 0,52% nas tarifas e alta de cerca de 16,28% na receita das usinas. Mantém revisão a cada cinco anos, aberta a discussão do prazo e do uso da mediana no WACC. Sustentação oral de Tiago Aragão Soares, pela Abrage (0:04:04); apresentação técnica de Felipe, da SRM (0:16:12). No debate incluiu-se sessão presencial.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova a abertura da segunda fase",
+     "ts": "0:34:13",
+     "justificativa": "amostra ampliada e metodologia mais estável que a da primeira fase; a Procuradoria afastou a supressão da revisão periódica, mas o prazo segue aberto a sugestões fundamentadas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:35:25",
+     "justificativa": "fala sem nome na legenda, atribuída por eliminação: defende coerência metodológica do WACC entre geração, transmissão e distribuição, série histórica máxima com exclusão de valores atípicos, informações nacionais e sessão presencial; lamenta decidir com apenas três diretores",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:44:26",
+     "justificativa": "vota com o relator e proclama com a sessão presencial; antes (0:39:36, fala sem nome) diz que preferiria não haver revisão na geração, mas que ela é imposição legal, e cobra qualidade compatível com a receita reconhecida",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presença e nome do Diretor-Geral inferidos (data e condução dos trabalhos); a legenda não traz chamada nominal nem troca de falante.",
+  "Ouve-se um voto «com o relator» sem nome antes do voto do Diretor-Geral; atribuído a André Pepitone por eliminação (três diretores na sessão), por isso confiança baixa.",
+  "Início da primeira etapa divergente na legenda: 11 de fevereiro na leitura do voto e 18 de fevereiro na proclamação.",
+  "Percentuais, valores e siglas (GAG, WACC) vêm da legenda automática e podem ter erro."
+ ]
+}

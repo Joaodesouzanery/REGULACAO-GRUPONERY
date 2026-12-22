@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "video_id": "vhjjisSolkQ",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "14ª RPO 2018",
+  "data": "2018-05-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Tiago Correia",
+   "André Pepitone",
+   "Romeu Rufino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "O representante da empresa menciona quórum mínimo de três diretores (0:10:33).",
+   "Presença limitada a quem é identificável; a legenda não traz chamada nem declaração de ausência."
+  ]
+ },
+ "itens": [
+  {
+   "id": "11",
+   "ts": "0:00:00",
+   "processo": "48500.005342/2015-04",
+   "interessado": "ADX Consultoria e Engenharia Ltda. (grafia incerta na legenda); CCEE",
+   "assunto": "Resolução do Contrato de Energia de Reserva (CER) nº 380/2015, da central solar fotovoltaica Nova Cruz (Nova Cruz/RN)",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "leilões (geração, transmissão, reserva de capacidade)",
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)",
+    "energia de reserva",
+    "judicialização"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Resolve o CER nº 380/2015 com base na cláusula 12.1 e determina que a CCEE adote as providências para a multa da subcláusula 13.1. A usina participou do leilão por liminar depois revogada, e o MME tornou sem efeito a outorga. O representante da empresa (nome lido como Luiz Cortiano Tony Júnior) pediu em sustentação oral o sobrestamento até decisão do TRF ou do STJ; a Procuradoria opinou que nada impede a resolução.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:19:46",
+     "justificativa": "sem outorga, indispensável ao empreendimento, a resolução do contrato é efeito direto; o MME já negou a reconsideração e o recurso judicial pendente não impede a decisão; há caráter pedagógico em inibir participações sub judice em leilões",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:22:16",
+     "justificativa": "sem fala própria na votação; nome atribuído por exclusão (quórum de três diretores)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:22:20",
+     "justificativa": "com a outorga revogada não há alternativa à resolução do contrato; a multa decorre da execução contratual e terá rito próprio (fala anterior à votação, atribuída por inferência)",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática, sem chamada de presença e sem a palavra «unanimidade»; números, nomes e valores podem conter erros de reconhecimento.",
+  "Romeu Rufino não é nomeado neste clipe: a atribuição da presidência e do voto de quem proclama decorre da data (Diretor-Geral até 13/08/2018) e de saudações a ele em outros clipes da mesma reunião.",
+  "As etiquetas de falante do .md (Ricardo Tili, Efrain Cruz, Daniel Danna) são erradas para a data e foram desprezadas; «daniel» na legenda é «da ANEEL».",
+  "Na 14ª reunião o representante ouvido no item 11 (vídeo vhjjisSolkQ, 0:10:33) menciona «quórum mínimo de três diretores»; o voto do terceiro diretor foi atribuído por exclusão, com confiança baixa.",
+  "O nome do representante e o da empresa são transcritos com variações; confirmar em documento oficial.",
+  "A fala final antes da votação não tem nome na legenda; a atribuição ao presidente é inferência."
+ ]
+}

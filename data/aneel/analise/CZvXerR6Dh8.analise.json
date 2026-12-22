@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "CZvXerR6Dh8",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3ª RPO 2018",
+  "data": "2018-02-06",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data; nome não dito no clipe)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores declarado na abertura da 3ª RPO (vídeo RDGQbIYpSeE). Os nomes foram inferidos: Tiago Correia e André Pepitone relatam itens da mesma sessão; Romeu Rufino é inferido como Diretor-Geral pela data."
+  ]
+ },
+ "itens": [
+  {
+   "id": "6",
+   "ts": "0:00:00",
+   "processo": "48500.009446 (ano e dígito ilegíveis na legenda)",
+   "interessado": "Amazonas Geração e Transmissão de Energia S.A. (Amazonas GT)",
+   "assunto": "Abertura de audiência pública sobre minuta de resolução normativa para regular a Portaria MME 492/2017, que reconheceu a necessidade de contratar geração termelétrica em locais eletricamente equivalentes aos das usinas de Flores e Iranduba, na região de Manaus",
+   "tema": [
+    "regulação normativa",
+    "consulta/audiência pública",
+    "geração termelétrica",
+    "sistema Manaus"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovada a abertura de audiência pública, sem divergência registrada",
+   "resumo_voto": "Audiência pública por intercâmbio documental de 8 a 23/02/2018. A minuta segue as resoluções anteriores sobre o mesmo tema (critério de preço de referência do combustível, dispensa de novo teste para unidades já em operação comercial, aviso prévio de 30 dias para mudar prazos). Dispensa AIR e reduz o prazo por repetir comandos já regulados e pela necessidade de celeridade.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova a abertura de audiência pública",
+     "ts": "0:06:09",
+     "justificativa": "o tema afeta terceiros e por isso vai a audiência; a proposta é igual às resoluções anteriores; já há hiato entre a portaria e a regulação, mas recomenda prazo um pouco maior que os 10 dias sugeridos pela área",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:06:44",
+     "justificativa": "voto falado: acompanha o relator, sem fundamentação própria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:06:50",
+     "justificativa": "voto falado: também acompanha o relator; proclama o resultado",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda traz dois votos falados («voto com o relator» e «também voto com o relator, proclamo»), sem nome. A atribuição segue a ordem de votação (Diretor-Geral por último, proclamando) e o quórum de três; a palavra «unanimidade» não aparece.",
+  "Número do processo mal transcrito («48 500 00 9 446 2556»). Números das resoluções normativas citadas como precedentes também saem confusos.",
+  "Legenda automática: nomes, números e valores podem conter erro; etiquetas de falantes do .md (Ricardo Tili, Daniel Danna, Giácomo Almeida) são erro de reconhecimento e foram ignoradas."
+ ]
+}

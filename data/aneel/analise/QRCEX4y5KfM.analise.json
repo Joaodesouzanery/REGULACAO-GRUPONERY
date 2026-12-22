@@ -1,0 +1,67 @@
+{
+ "meta": {
+  "video_id": "QRCEX4y5KfM",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "12ª RPO 2018",
+  "data": "2018-04-17",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação; nome não dito)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": []
+ },
+ "itens": [
+  {
+   "id": "6",
+   "ts": "0:00:00",
+   "processo": "48500.000642/2018-31",
+   "interessado": "Evrecy Participações Ltda.",
+   "assunto": "Abertura de audiência pública sobre a terceira revisão periódica da RAP do contrato de concessão 20/2008",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "regulação normativa (resolução, consulta/audiência pública)"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovada a abertura de audiência pública, sem divergência registrada",
+   "resumo_voto": "Instaura audiência pública por intercâmbio documental, de 18/04 a 1º/06/2018, sobre a revisão da RAP, com proposta de redução de cerca de 14,1%. A transmissora ficou, por equívoco, fora da lista de revisões de 2017; a revisão ocorre em 2018 com efeito retroativo.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova a abertura da audiência pública",
+     "ts": "0:04:53",
+     "justificativa": "colher subsídios ao cálculo do reposicionamento; revisão deveria ter ocorrido em 2017 e foi omitida por equívoco",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:05:46",
+     "justificativa": "sem fundamentação própria; fala curta sem nome na legenda, atribuída por exclusão",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:05:46",
+     "justificativa": "proclama o resultado; sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática sem chamada de presença: a composição de três votantes (Rufino, Pepitone e Tiago Correia) é inferida pelas falas, pela data e pelas demais reuniões de março e abril de 2018.",
+  "O voto «acompanha o relator» foi ouvido sem nome; atribuição por exclusão, confiança baixa. A palavra «unanimidade» não é dita.",
+  "Nomes próprios, datas e valores vêm da legenda automática e podem conter erro (ex.: «2008» por 2018).",
+  "Transmissora identificada como Evrecy pelo contrato 20/2008 e pela grafia aproximada da legenda («erse», «vitória e faro»). O índice aparece como 14,2% e 14,10% negativos.",
+  "O comentário sobre o esquecimento da concessionária (0:05:14) não tem falante identificável."
+ ]
+}

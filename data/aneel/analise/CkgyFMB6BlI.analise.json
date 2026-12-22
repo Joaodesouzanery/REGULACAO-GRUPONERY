@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "video_id": "CkgyFMB6BlI",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1ª RPO 2018",
+  "data": "2018-01-23",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe com um único item da pauta. A abertura da mesma reunião (vídeo 6-11UmwSnDg) informa quórum de três diretores; os três são Romeu Rufino, André Pepitone e Tiago Correia, pelos itens 1 a 10."
+  ]
+ },
+ "itens": [
+  {
+   "id": "4",
+   "ts": "0:00:00",
+   "processo": "48500.005359/2017-15",
+   "interessado": "RGE Sul Distribuidora de Energia",
+   "assunto": "Abertura de audiência pública sobre a quarta revisão tarifária periódica da RGE Sul, a vigorar a partir de 19/04/2018, e definição dos limites de DEC e FEC para 2019 a 2023",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "qualidade do serviço (DEC/FEC)",
+    "regulação normativa (resolução, consulta/audiência pública, AIR, agenda regulatória)",
+    "CDE e encargos setoriais"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado (abertura de audiência pública), sem divergência registrada",
+   "resumo_voto": "Instaura audiência pública de 24/01 a 10/03/2018, com reunião presencial em São Leopoldo (RS) em 08/03/2018. Proposta preliminar com efeito médio de 25,34% (28,25% na alta tensão e 23,73% na baixa tensão). Na discussão, pediu-se verificar por que um componente dos encargos (conta ligada à CDE, legenda incerta) destoa das demais distribuidoras.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:10:54",
+     "justificativa": "proposta segue as metodologias do PRORET; aumento explicado por encargos setoriais, transmissão, compra de energia, custos de distribuição e componentes financeiros; ressalva que o custo de capital ainda pode mudar; nota que a empresa não cumpre os limites de DEC e FEC nos últimos quatro anos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:12:17",
+     "justificativa": "uma voz sem nome diz votar com o relator, sem fundamentação; atribuída por eliminação (quórum de três diretores)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:12:23",
+     "justificativa": "diz que também vota com o relator e proclama a decisão; sem fundamentação própria neste clipe",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz chamada de presença nem a palavra «unanimidade». O voto de André Pepitone é atribuído por eliminação: há uma voz sem nome que vota com o relator antes do presidente, e a sessão tinha quórum de três. Nomes dos ausentes não são ditos.",
+  "O voto de Romeu Rufino é inferido: quem preside e proclama diz «também voto com o relator», e ele era o Diretor-Geral na data.",
+  "Número do processo reconstruído da legenda (inferência): «48 500 00 53 59 2017 jo 15». Segundo processo citado: «48 500 00 5 696 de 2016 e 21», possivelmente 48500.005696/2016-21.",
+  "A fala sobre o encargo que destoa não tem nome na legenda; parece ser da presidência, mas não foi atribuída."
+ ]
+}

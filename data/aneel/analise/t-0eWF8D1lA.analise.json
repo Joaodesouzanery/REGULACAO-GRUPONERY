@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "video_id": "t-0eWF8D1lA",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos (rótulos {} pouco confiáveis); ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "27ª RPO 2018",
+  "data": "2018-07-31",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "Tiago Correia",
+   "Rodrigo Limp",
+   "Sandoval Feitosa"
+  ],
+  "ausentes": [
+   "André Pepitone"
+  ],
+  "observacoes": [
+   "Abertura da 27ª RPO (vídeo vK7I8dH0W2U): quórum de quatro diretores. Pelos clipes da mesma reunião falam ou são nomeados Romeu Rufino, Tiago Correia, Rodrigo Limp e Sandoval Feitosa; a ausência de André Pepitone é inferida por eliminação.",
+   "Reive Barros já não integrava o colegiado; seu voto anterior foi computado."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3",
+   "ts": "0:00:00",
+   "processo": "não citado na legenda",
+   "interessado": "Companhia Nacional de Energia Elétrica (CNEE, distribuidora)",
+   "assunto": "Recurso administrativo da CNEE contra o Auto de Infração 1.019/2015 da SFF, com multa por implementar contrato entre partes relacionadas (aquisição de créditos fiscais para o Refis da Copa) sem anuência prévia",
+   "tema": [
+    "fiscalização e sanções (multa, auto de infração, TAC, caducidade)",
+    "recursos administrativos",
+    "anuência prévia (partes relacionadas)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "conhecido e provido por maioria (3 a 2), nos termos do voto-vista de Romeu Rufino; multa cancelada e auto arquivado; vencidos André Pepitone e Reive Barros",
+   "resumo_voto": "Julgamento retomado para colher o quinto voto, após suspensão por falta de três votos convergentes. Rodrigo Limp acompanha o voto-vista: assinar o formulário do Refis foi ato preparatório e reversível, a baixa contábil foi erro de registro e os créditos só foram transferidos em fevereiro de 2015, depois da anuência; faltam elementos para comprovar a infração. Recomenda que concessionárias formalizem os acordos e antecipem os pedidos de anuência.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, provimento parcial; vencido (voto proferido em reunião anterior)",
+     "ts": "0:00:33",
+     "justificativa": "segundo o relato do voto de Rodrigo Limp, via na assinatura do formulário e na baixa contábil evidências de que o negócio precedeu a anuência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Reive Barros",
+     "voto": "acompanhou o relator original (provimento parcial); vencido (voto proferido em reunião anterior)",
+     "ts": "0:00:33",
+     "justificativa": "voto dado na 48ª RPO, que subsiste; justificativa não relatada neste clipe",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "voto-vista vencedor: dá provimento integral (voto proferido em reunião anterior); proclama",
+     "ts": "0:09:29",
+     "justificativa": "a assinatura do formulário foi formalidade, não fechamento do negócio; a baixa contábil foi erro de registro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o voto-vista (provimento integral; voto proferido em reunião anterior)",
+     "ts": "0:00:45",
+     "justificativa": "justificativa não relatada neste clipe",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Limp",
+     "voto": "acompanha o voto-vista (provimento integral); voto de desempate",
+     "ts": "0:08:55",
+     "justificativa": "formulário foi ação preparatória e reversível; negócio só se completou após a anuência; faltam elementos para comprovar a infração",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado, sem chamada nominal de votos: presença deduzida da abertura da reunião (outro vídeo) e votos de quem não é nomeado atribuídos por eliminação, com minuto aproximado.",
+  "Votos de André Pepitone, Reive Barros, Romeu Rufino e Tiago Correia são relatados pela mesa e confirmados na proclamação; foram dados em reuniões anteriores.",
+  "Sandoval Feitosa está presente, mas não vota: ocupa a cadeira de Reive Barros, cujo voto subsiste (norma de organização 18, segundo a mesa).",
+  "Reive Barros não consta da lista de diretores do config_agencia.json; a legenda grafa «rave».",
+  "A reunião em que o julgamento foi suspenso não é segura: a legenda diz «nona» e o ano não fica claro.",
+  "«daniel» na legenda é «da ANEEL»; o rótulo de falante «Daniel Danna» foi desconsiderado. Números e valores da legenda automática podem conter erro."
+ ]
+}

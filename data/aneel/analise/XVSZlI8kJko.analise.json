@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "XVSZlI8kJko",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "16ª RPO 2018",
+  "data": "2018-05-15",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Composição de três diretores: o vídeo de abertura da mesma reunião (V6GMRIss2rc) informa quórum mínimo de três diretores e a retificação do «diretor André»; os itens 1 e 15 nomeiam André Pepitone e Tiago."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:00",
+   "processo": "48500.006508/2017-63",
+   "interessado": "Atlântico Concessionária de Transmissão de Energia do Brasil S.A.",
+   "assunto": "Recurso administrativo contra o Despacho 701/2018 da SCT, que fixou os valores devidos pela elaboração dos relatórios R2, R3 e R4 do estudo de atendimento elétrico à região sudeste do Pará",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "leilões (transmissão)",
+    "ressarcimento de estudos",
+    "recursos administrativos"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "conhecido e não provido, sem divergência registrada",
+   "resumo_voto": "Conhece do recurso e nega provimento: os relatórios foram revisão de documentos existentes, e o despacho já concedeu o teto de um terço previsto no art. 5º, § 2º, da REN 594/2013.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:07:39",
+     "justificativa": "não houve alteração completa das condições já estudadas; refazer do zero foi opção da empresa; a norma não prevê tratamento diferenciado por prazo curto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:08:23",
+     "justificativa": "«voto com o relator», voz sem nome na legenda; atribuída por eliminação (quórum de três diretores)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:08:25",
+     "justificativa": "«também voto com o relator» e proclama a decisão; nome do Diretor-Geral inferido pela data",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, sem chamada nominal; a proclamação não usa a palavra «unanimidade».",
+  "O voto de Tiago Correia foi ouvido, mas sem nome: atribuição por eliminação, confiança baixa.",
+  "A fala do terceiro diretor sai truncada na legenda («na volta o pelotão»), lida como «voto com o relator»."
+ ]
+}

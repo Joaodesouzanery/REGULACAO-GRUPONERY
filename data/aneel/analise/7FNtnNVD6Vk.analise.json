@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "video_id": "7FNtnNVD6Vk",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "16ª RPO 2018",
+  "data": "2018-05-15",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral; inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Colegiado com apenas três diretores em exercício, quórum mínimo; os dois futuros diretores foram sabatinados no Senado no mesmo dia (dito no item 17 e na abertura da reunião).",
+   "Último item da pauta; reunião encerrada ao fim deste clipe."
+  ]
+ },
+ "itens": [
+  {
+   "id": "17",
+   "ts": "0:00:00",
+   "processo": "48500.001818/2018-72",
+   "interessado": "Elektro Eletricidade e Serviços S/A; ONS",
+   "assunto": "Pedido de medida cautelar da Elektro para suspender a cobrança, pelo ONS, da parcela de ineficiência por sobrecontratação (PIS) referente aos montantes de uso do sistema de transmissão (MUST) contratados em 2017",
+   "tema": [
+    "transmissão (MUST, parcela de ineficiência)",
+    "recursos administrativos (medida cautelar)",
+    "distribuição"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "cautelar deferida, sem divergência registrada",
+   "resumo_voto": "Defere a cautelar e suspende a cobrança pelo ONS da parcela de ineficiência por sobrecontratação de 2017 (cerca de R$ 3,38 milhões); encaminha o processo à SRT para instruir o mérito, a ser submetido depois à diretoria.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, defere a cautelar",
+     "ts": "0:04:13",
+     "justificativa": "urgência porque a cobrança estava por vencer; plausibilidade porque despacho anterior deferiu em parte pedido equivalente da Elektro (2011 a 2014); houve mudanças de entendimento na área técnica e na diretoria; com só três diretores, é prudente acautelar e julgar o mérito com o colegiado completo",
+     "confianca": "alta",
+     "tom": "cauteloso"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:04:45",
+     "justificativa": "sem fundamentação própria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:04:47",
+     "justificativa": "proclama o deferimento e esclarece que a SRT instrui e o processo volta à diretoria",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Votos dos não relatores atribuídos por eliminação: o colegiado tinha só três diretores (dito no item 17 e na abertura da reunião), os nomes Tiago, André e Romeu são citados nos clipes da mesma reunião, e quem proclama é o Diretor-Geral. As falas de voto são audíveis na legenda, mas sem nome; por isso confiança média.",
+  "A proclamação não usa a palavra «unanimidade»; o resultado é registrado como aprovado sem divergência.",
+  "Legenda automática: nomes, números e siglas podem estar errados; «daniel» é «da ANEEL».",
+  "O número do processo foi conferido pelo dígito verificador lido na legenda.",
+  "O próprio relator diz que a fumaça do bom direito não é evidente, por causa das idas e vindas de interpretação.",
+  "Número do despacho anterior (lido como 4.265, de dezembro de 2017) é incerto."
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "video_id": "xrJriyjzxGc",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "10ª RPO 2018",
+  "data": "2018-04-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela condução da mesa)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores declarado na abertura da reunião (clipe g7vhlDCA3kM); nomes inferidos pela composição da época.",
+   "Sustentações orais: Fernando Maia (Energisa) e Rosimeire Costa (Conselho de Consumidores da Energisa Mato Grosso do Sul)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2",
+   "ts": "0:00:00",
+   "processo": "48500.005355/2017-37 e 48500.006116/2017-02",
+   "interessado": "Energisa Mato Grosso do Sul (EMS); Conselho de Consumidores da EMS",
+   "assunto": "Resultado da quarta revisão tarifária periódica da Energisa Mato Grosso do Sul, a vigorar a partir de 08/04/2018, e limites de DEC e FEC para 2019 a 2023 (após audiência pública 2/2018)",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "perdas técnicas e não técnicas",
+    "qualidade do serviço (DEC/FEC)",
+    "postos tarifários"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado (revisão homologada), sem divergência registrada",
+   "resumo_voto": "Homologa a revisão com efeito médio de 9,87% (7,91% na alta tensão e 10,65% na baixa tensão); fixa componentes do fator X (Pd de 1,32% e T de -1,45%), limites de DEC e FEC, postos tarifários (posto intermediário ampliado a pedido da empresa) e perdas técnicas de 9,62%. Fernando Maia (Energisa) pediu mais 0,23 ponto percentual de perda técnica por causa de um alimentador; Rosimeire Costa (Conselho de Consumidores) criticou o atraso no envio das planilhas, a base de remuneração, o custo de capital e o atendimento rural. A área técnica defendeu o cálculo e a mesa remeteu os dois temas a eventual recurso.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, homologa a revisão",
+     "ts": "0:35:20",
+     "justificativa": "aplica as metodologias vigentes; diz que só soube da questão do alimentador na sustentação oral",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:44:17",
+     "justificativa": "apenas acompanha",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:44:17",
+     "justificativa": "elogia a participação do conselho de consumidores, reconhece o atraso no envio das planilhas e diz que perdas e base de remuneração podem ser aprofundadas em recurso",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, com legenda automática: nomes, números e valores podem estar errados.",
+  "A legenda traz dois votos com o relator sem dizer os nomes: o de quem proclama foi atribuído a Romeu Rufino (Diretor-Geral na data) e o outro a André Pepitone, por exclusão (confiança baixa).",
+  "A legenda diz «2007» e «2008» em processos e datas de 2017 e 2018; o ano dos processos foi corrigido por inferência.",
+  "A longa resposta ao Conselho de Consumidores (a partir de 0:39) não traz nome; foi atribuída a Romeu Rufino porque emenda na chamada da votação."
+ ]
+}

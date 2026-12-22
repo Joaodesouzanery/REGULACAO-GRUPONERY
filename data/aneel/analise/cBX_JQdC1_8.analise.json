@@ -1,0 +1,67 @@
+{
+ "meta": {
+  "video_id": "cBX_JQdC1_8",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "10ª RPO 2018",
+  "data": "2018-04-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela condução da mesa)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores declarado na abertura da reunião (clipe g7vhlDCA3kM); nomes inferidos pela composição da época."
+  ]
+ },
+ "itens": [
+  {
+   "id": "4",
+   "ts": "0:00:00",
+   "processo": "48500.001494/2004 (dígito verificador incerto)",
+   "interessado": "titular da PCH Jacaré (nome ilegível na legenda: «ao caso/ao castigo do Brasil Limitada»)",
+   "assunto": "Alteração do cronograma de implantação da PCH Jacaré (5,6 MW), em Bom Sucesso do Sul/PR",
+   "tema": [
+    "outorgas de geração (eólica, solar, hidrelétrica, térmica)",
+    "cronograma de implantação",
+    "licenciamento ambiental"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Autoriza o adiamento da operação comercial de 16/01/2017 para 07/08/2018, contra a recomendação da SCG. O atraso veio do licenciamento ambiental (supressão vegetal); a usina está quase pronta, a energia vai para o mercado livre e nenhum agente foi prejudicado.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova a alteração do cronograma",
+     "ts": "0:06:09",
+     "justificativa": "sem compromisso no mercado regulado, a usina é por conta e risco do empreendedor; critica a demora, pois o pleito de 2016 poderia ter sido aprovado antes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:07:25",
+     "justificativa": "apenas acompanha",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:07:25",
+     "justificativa": "proclama a decisão",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, com legenda automática: nomes, números e valores podem estar errados.",
+  "A legenda traz dois votos com o relator sem dizer os nomes: o de quem proclama foi atribuído a Romeu Rufino (Diretor-Geral na data) e o outro a Tiago Correia, por exclusão (confiança baixa)."
+ ]
+}

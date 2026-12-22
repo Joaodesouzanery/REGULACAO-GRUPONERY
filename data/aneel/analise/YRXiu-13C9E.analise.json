@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "video_id": "YRXiu-13C9E",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "7ª RPO 2018",
+  "data": "2018-03-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quórum de três diretores (citado na abertura da reunião, vídeo bWR1FGfmJ5w; no item 12 fala-se em «três votos»); no item 12 são citados André, Tiago e «o diretor-geral»."
+  ]
+ },
+ "itens": [
+  {
+   "id": "12",
+   "ts": "0:00:00",
+   "processo": "48500.000179/2018-28",
+   "interessado": "SPE transmissora do lote M do Leilão 13/2015 (nome incerto na legenda); Apollo 12 Participações S.A.; Taesa; Empresa Norte de Transmissão de Energia (ENTE)",
+   "assunto": "Anuência à transferência do controle societário de transmissora (lote M, 1ª etapa do Leilão 13/2015), da Apollo 12 para controle compartilhado com Taesa e ENTE, e alcance do art. 1º da REN 709/2016",
+   "tema": [
+    "transmissão (RAP, outorgas, reforços)",
+    "transferência de controle societário",
+    "regulação normativa (resolução, consulta/audiência pública)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "anuência aprovada pelos três diretores, com o art. 1º da REN 709/2016 afastado só no caso concreto; a suspensão geral do artigo, proposta pelo relator, não obteve maioria e ficou sem deliberação",
+   "resumo_voto": "O relator votou por suspender temporariamente, para todos, a eficácia do art. 1º da REN 709/2016 e anuir à transferência. Os outros dois diretores aceitaram a anuência, mas só com afastamento da norma no caso concreto. Sustentação oral de Luiz Gustavo Loureiro, pela transmissora.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova a anuência; sem maioria na suspensão geral do art. 1º da REN 709/2016",
+     "ts": "0:26:56",
+     "justificativa": "a operação põe fim a litígio e não agrava a estrutura já existente da Taesa; a REN 709, que ele próprio relatou, não atende aos objetivos e restringe a competição em leilões; ajusta o voto para separar o afastamento no caso concreto, mas mantém a proposta de suspensão geral",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator na anuência; diverge da suspensão geral (afastar a norma só no caso concreto)",
+     "ts": "0:36:34",
+     "justificativa": "afastar no caso concreto, emitir a resolução de anuência e determinar estudo da norma; encerrar o litígio atende ao interesse público e reduz o risco de atraso da obra",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator na anuência; diverge da suspensão geral (afastar a norma só no caso concreto); proclama",
+     "ts": "0:42:11",
+     "justificativa": "conveniência e oportunidade justificam anuir (0:27:57), mas a norma foi amplamente discutida e estruturas complexas já dificultaram a fiscalização; a revisão deve seguir rito próprio; anunciou possível voto em separado",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, sem chamada de presença; falantes inferidos pelo contexto. As etiquetas automáticas de falantes do .md (ex.: Ricardo Tili, Daniel Danna, Efrain Cruz) são incompatíveis com a data e foram desconsideradas.",
+  "A proclamação disse primeiro que o relator ficou vencido no item da suspensão geral e em seguida retificou: o item não colheu maioria e ficou sem deliberação (0:43:01 a 0:43:14).",
+  "Nome da transmissora ilegível na legenda («e b», «ibi», «eb1», «psp»); não foi fixado em interessado.",
+  "Percentual da ENTE aparece como 50,1%, 51% e 50,21% na legenda; não foi fixado.",
+  "A autoria das falas do debate foi inferida pelas menções a «diretor André», «diretor Tiago» e «diretor-geral»."
+ ]
+}

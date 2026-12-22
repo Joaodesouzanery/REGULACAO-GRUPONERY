@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "6ZcpNmJSkS8",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "9ª RPO 2018",
+  "data": "2018-03-27",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral na data; proclama o resultado)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sem chamada de presença neste clipe; composição de três diretores inferida do vídeo EbYfFfTDGNc (bloco da mesma reunião) e dos nomes ditos nos clipes.",
+   "Último item da pauta, segundo a chamada."
+  ]
+ },
+ "itens": [
+  {
+   "id": "12",
+   "ts": "0:00:00",
+   "processo": "48500.000632/2018-04",
+   "interessado": "Cemig Distribuição S.A.",
+   "assunto": "Adequação dos anexos dos quintos termos aditivos aos Contratos de Concessão de distribuição 2, 3, 4 e 5/1997, para atualizar a relação de municípios de Minas Gerais da área de concessão da Cemig D",
+   "tema": [
+    "contratos de concessão",
+    "distribuição",
+    "área de concessão"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Aprova a celebração de termo aditivo que corrige e atualiza o Anexo 1, com municípios faltantes ou com denominação errada, já atendidos pela distribuidora.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:04:53",
+     "justificativa": "correção exclusivamente cadastral; a Cemig já presta o serviço nesses municípios de forma contínua; a ressalva foi feita na prorrogação de 2015, por urgência dos prazos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:05:24",
+     "justificativa": "apenas acompanha; voz sem nome na legenda, atribuída por eliminação (três diretores na sessão)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:05:24",
+     "justificativa": "vota com o relator e proclama o resultado, sem outra fundamentação",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz a palavra «unanimidade»: ouvem-se dois votos com o relator e nenhuma divergência. O voto de Tiago Correia não é nominal; foi atribuído por eliminação, porque os vídeos do bloco da mesma reunião (EbYfFfTDGNc) citam três diretores votantes e os nomes ouvidos são Romeu Rufino, André Pepitone e Tiago Correia.",
+  "Nomes de alguns municípios ilegíveis na legenda; não listados.",
+  "Legenda automática: nomes, números e valores podem conter erro; número do processo reconstruído a partir da fala."
+ ]
+}

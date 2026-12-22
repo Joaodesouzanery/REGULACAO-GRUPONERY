@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "video_id": "pPbrJB3nxGs",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "17ª RPO 2018",
+  "data": "2018-05-22",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sem chamada de presença neste clipe. Quórum de três diretores declarado na abertura da mesma reunião (vídeo _ipALgAgO6g); no item 10 (gWJePwkkUQ4) o orador da Celesc dirige-se a Romeu, Tiago e Pepitone."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:00",
+   "processo": "48500.005351/2017-59 (há um segundo processo citado, ilegível na legenda)",
+   "interessado": "Cemig Distribuição S.A. (Cemig-D)",
+   "assunto": "Quarta revisão tarifária periódica da Cemig-D, a vigorar em 28/05/2018, e limites de DEC e FEC para 2019 a 2023, após a Audiência Pública 12/2018",
+   "tema": [
+    "tarifas e revisão tarifária (distribuidoras, RTP/RTA, bandeiras)",
+    "qualidade do serviço (DEC/FEC)",
+    "CDE e encargos setoriais",
+    "perdas técnicas e não técnicas"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Homologa a revisão com efeito médio de 23,19% (35,56% em alta tensão e 18,63% em baixa tensão), abaixo dos 25,87% propostos na audiência pública. Fixa o componente T do fator X em -1,33%, os limites de DEC/FEC de 2019 a 2023, perdas técnicas de 8,77% e trajetória de perdas não técnicas até 6,39% em 2022. Rejeita pleitos da Cemig sobre custos operacionais sem trajetória, receitas irrecuperáveis e perdas não técnicas, por contrariarem a norma. Sustentação oral: deputado federal Weliton Prado e José Luís Nobre Ribeiro (Conselho de Consumidores da Cemig), ambos contra o tamanho do aumento.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, aprova",
+     "ts": "0:48:27",
+     "justificativa": "boa parte do aumento vem de itens fora da gestão da ANEEL (cotas, Itaipu, CDE, rede básica) e de componentes financeiros; pleitos da Cemig que divergem do regulamento não podem ser aceitos no processo tarifário; há processo aberto sobre a apuração de DEC/FEC",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "1:22:16",
+     "justificativa": "em debate (a partir de 0:49:59) atribui parte do aumento a empréstimos de 2013 e 2014, à indenização da transmissão e à compra de energia; vê espaço para atuar no custo de geração e nos tributos; lembra que descumprir DEC/FEC por dois anos seguidos pode levar à abertura de processo de caducidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "1:22:18",
+     "justificativa": "em debate (a partir de 1:10:48) defende a validação da base de remuneração, pede melhor informação aos conselhos de consumidores e diz que a agência gere contratos e não define a política de encargos",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz a palavra «unanimidade» na proclamação: resultado registrado como sem divergência. Ouvem-se três votos favoráveis (relator, um «acompanha/voto com o relator» sem nome e o do presidente); o nome do segundo votante foi atribuído por exclusão, dado o quórum de três diretores.",
+  "«Daniel» na legenda é «da ANEEL», não um diretor. Números e nomes vêm de legenda automática; número do processo é reconstrução da fala.",
+  "Questão de ordem do deputado Weliton Prado (cerca de 1:18:07): o site da ANEEL já noticiava a revisão como aprovada antes da votação. A mesa reconheceu a falha e pediu desculpas; a votação ocorreu depois.",
+  "As etiquetas Fernando Mosna e Ricardo Tili no .md são erro de inferência (não eram diretores em 2018)."
+ ]
+}

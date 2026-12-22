@@ -1,0 +1,68 @@
+{
+ "meta": {
+  "video_id": "d9NYS5Qe_mA",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "14ª RPO 2018",
+  "data": "2018-05-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Composição de três diretores: o vídeo da aprovação de atas da mesma reunião (mqOBYnYbmBY) informa quórum de três diretores e traz «diretor Tiago» e o Diretor-Geral; André Pepitone relata itens do dia; a saudação da sustentação oral do item 7 cita Romeu e André."
+  ]
+ },
+ "itens": [
+  {
+   "id": "4",
+   "ts": "0:00:00",
+   "processo": "48500.001577/2016",
+   "interessado": "CCEE, ABIAPE e agentes do mercado",
+   "assunto": "Abertura de audiência pública para aprimorar as Regras de Comercialização de Energia Elétrica, versão 2019",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "regulação normativa",
+    "preço horário"
+   ],
+   "relator": "Tiago Correia",
+   "resultado": "aprovada a abertura de audiência pública, sem divergência registrada",
+   "resumo_voto": "Instaura audiência pública por intercâmbio documental, de 4/5 a 17/6/2018 (45 dias), sobre as Regras de Comercialização versão 2019: compatibilização com eventual preço horário, desconto para ampliação de usinas incentivadas, consolidação dos MCSD, rateio de encargos na autoprodução e alocação de geração própria.",
+   "votos": [
+    {
+     "diretor": "Tiago Correia",
+     "voto": "relator, vota por instaurar a audiência pública",
+     "ts": "0:08:30",
+     "justificativa": "pacote mais restrito que os anteriores e tratado com antecedência; as regras ficam compatíveis com a hipótese de preço horário, sem que a decisão sobre ele esteja sendo tomada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "André Pepitone",
+     "voto": "acompanha o relator",
+     "ts": "0:08:51",
+     "justificativa": "«voto com o relator», voz sem nome na legenda; atribuída por eliminação (quórum de três diretores)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:08:53",
+     "justificativa": "«também voto com o relator» e proclama a decisão; nome do Diretor-Geral inferido pela data",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Clipe isolado de um item, sem chamada nominal; a proclamação não usa a palavra «unanimidade».",
+  "O voto de André Pepitone foi ouvido, mas sem nome: atribuição por eliminação, confiança baixa.",
+  "Houve apresentação técnica da área (servidor não nomeado). Dígito verificador do processo ilegível («2016 1861»)."
+ ]
+}

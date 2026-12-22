@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "video_id": "1vhRNEe0s88",
+  "fonte": "legenda automática do YouTube; clipe de um único item de pauta; falantes inferidos; ts = tempo do clipe",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1ª RPO 2018",
+  "data": "2018-01-23",
+  "formato": "presencial",
+  "presidente_da_sessao": "Romeu Rufino (Diretor-Geral, inferido pela data e pela proclamação)",
+  "diretores_presentes": [
+   "Romeu Rufino",
+   "André Pepitone",
+   "Tiago Correia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Clipe com um único item da pauta. A abertura da mesma reunião (vídeo 6-11UmwSnDg) informa quórum de três diretores; os três são Romeu Rufino, André Pepitone e Tiago Correia, pelos itens 1 a 10."
+  ]
+ },
+ "itens": [
+  {
+   "id": "8",
+   "ts": "0:00:00",
+   "processo": "48500.005942/2017-26",
+   "interessado": "Energética Fazenda Velha S.A. (PCH Fazenda Velha, Jataí/GO)",
+   "assunto": "Requerimento administrativo com pedido de medida cautelar para suspender o lançamento de débito no mercado de curto prazo da CCEE e parcelá-lo em no mínimo 12 vezes",
+   "tema": [
+    "comercialização (CCEE, PLD, contratos)",
+    "risco hidrológico (GSF/MRE)",
+    "judicialização e parcelamento de débitos",
+    "geração hidrelétrica (PCH)"
+   ],
+   "relator": "André Pepitone",
+   "resultado": "parcialmente atendido: parcelamento em seis parcelas, sem divergência registrada; cautelar prejudicada",
+   "resumo_voto": "Conhece do requerimento e, no mérito, afasta a aplicação do parágrafo 4º do art. 10 da REN 552/2002 aos débitos de GSF e autoriza a cobrança em seis parcelas iguais e sucessivas, a partir da liquidação de janeiro de 2018, com IGP-M e juros de 1% ao mês, podendo usar créditos para antecipar a amortização. Declara prejudicada a cautelar.",
+   "votos": [
+    {
+     "diretor": "André Pepitone",
+     "voto": "relator, aprova",
+     "ts": "0:08:06",
+     "justificativa": "ao contrário do caso do item 7, a empresa repactuou o risco hidrológico e abriu mão de liminar vigente; os precedentes admitem até seis parcelas; prazo maior adiaria sem razão a recomposição do caixa dos credores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Tiago Correia",
+     "voto": "acompanha o relator",
+     "ts": "0:09:02",
+     "justificativa": "uma voz sem nome diz votar com o relator, sem fundamentação; atribuída por eliminação (quórum de três diretores)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Romeu Rufino",
+     "voto": "acompanha o relator (proclama)",
+     "ts": "0:09:08",
+     "justificativa": "diz que também vota com o relator e proclama a decisão; sem fundamentação própria neste clipe",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não traz chamada de presença nem a palavra «unanimidade». O voto de Tiago Correia é atribuído por eliminação: há uma voz sem nome que vota com o relator antes do presidente, e a sessão tinha quórum de três. Nomes dos ausentes não são ditos.",
+  "O voto de Romeu Rufino é inferido: quem preside e proclama diz «também voto com o relator», e ele era o Diretor-Geral na data.",
+  "Número do processo reconstruído da legenda (inferência): «48 500 00 59 42 2017 126».",
+  "A legenda da votação é ruim («em outras o voto do relator nem voto ela»); lida como «voto com o relator / também voto com o relator», fórmula dos outros itens da mesma reunião."
+ ]
+}
