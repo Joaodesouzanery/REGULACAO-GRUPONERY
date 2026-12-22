@@ -24,4 +24,4 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
 
-Vídeos sem legenda registrados: 30 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 34 (ver `data/sem_legenda.jsonl`).
