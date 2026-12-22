@@ -23,16 +23,17 @@ A unidade é a **sessão**: vídeos da mesma sessão (Parte 1, Parte 2 e gravaç
 
 Lista curada em `data/quorum_casos.json` (releitura cega de 22/12/2026, um caso por processo; vídeos da mesma sessão contam uma vez). Só a primeira tabela responde «parou porque falta diretor».
 
-### Cadeira vaga (ANEEL, maio de 2024 a janeiro de 2025): 23 processos
+### Cadeira vaga (ANEEL, maio de 2024 a janeiro de 2025): 24 processos
 
-A quinta cadeira ficou sem ninguém depois da saída de Hélvio Guerra (maio de 2024) até a estreia da substituta Ludimila Lima (28/01/2025). 19 destes processos são os que a própria ANEEL contou como «empatados por falta de quórum na diretoria» ([vídeo de 01/07/2025](https://www.youtube.com/watch?v=zwmZqcBj-Tc&t=1647s)); os outros quatro são DEMEI/Eletrocar, Transmissora Acre, Amazonas Energia e Eletronorte. Nos sete da Âmbar houve também uma suspeição. A lista dos 19 foi publicada em 13/01/2025 pela [agência eixos](https://eixos.com.br/energia-eletrica/diretora-substituta-da-aneel-pode-desempatar-processos-de-quitacao-de-emprestimos-e-descontos-por-uso-da-rede-veja-lista-completa/).
+A quinta cadeira ficou sem ninguém depois da saída de Hélvio Guerra (maio de 2024) até a estreia da substituta Ludimila Lima (28/01/2025). 19 destes processos são os que a própria ANEEL contou como «empatados por falta de quórum na diretoria» ([vídeo de 01/07/2025](https://www.youtube.com/watch?v=zwmZqcBj-Tc&t=1647s)); os outros são DEMEI/Eletrocar, Transmissora Acre, Amazonas Energia, Eletronorte e Eldorado. Nos sete da Âmbar houve também uma suspeição. A lista dos 19 foi publicada em 13/01/2025 pela [agência eixos](https://eixos.com.br/energia-eletrica/diretora-substituta-da-aneel-pode-desempatar-processos-de-quitacao-de-emprestimos-e-descontos-por-uso-da-rede-veja-lista-completa/).
 
-Até a decisão: mediana de 70 dias, de 0 a 203 (20 de 23 com decisão rastreada).
+Até a decisão: mediana de 70 dias, de 0 a 203 (21 de 24 com decisão rastreada).
 
 | Agência | Travou em | Interessado | Assunto | Placar | Decidido em | Dias | Prova |
 |---|---|---|---|---|---|---:|---|
 | ANEEL | [10/12/2024](https://www.youtube.com/watch?v=p_V-R366tX0&t=27779s) | PCH Mantovilis | Excludente de responsabilidade por atraso (data e motivo do empate ditos na sessão de 04/02/2025) | 2 x 2 | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=3974s): indeferido por maioria | 49 | vídeo + imprensa |
 | ANEEL | [10/12/2024](https://www.youtube.com/watch?v=OmKQFBnGDBU&t=17601s) | Geradores da MP 1.212 (CP 28/2024) | Postergação dos contratos de uso da transmissão | 2 x 2 | [01/07/2025](https://www.youtube.com/watch?v=zwmZqcBj-Tc&t=7490s): aprovada resolução por maioria | 203 | vídeo + imprensa |
+| ANEEL | [10/12/2024](https://www.youtube.com/watch?v=OmKQFBnGDBU&t=19011s) | Eldorado (UTE Onça Pintada) | Excludente de responsabilidade por atraso e multa (varredura de 22/12/2026, confirmada por segundo leitor) | 2 x 1 | [18/02/2025](https://www.youtube.com/watch?v=on4zt4X86Z8&t=26380s): reconsideração negada e multa mantida, por maioria | 70 | só vídeo |
 | ANEEL | [19/11/2024](https://www.youtube.com/watch?v=eLVLEmlZ-6k&t=2198s) | Barra Bonita Óleo e Gás | Extinção de processos da UTE Barra Bonita I (placar do bloco deduzido) | 2 x 2 | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=11143s): extinto por perda de objeto, por maioria | 70 | vídeo + imprensa |
 | ANEEL | [19/11/2024](https://www.youtube.com/watch?v=eLVLEmlZ-6k&t=8591s) | Echoenergia e Neoenergia | Prazo da REN 1.080/2023 (só parte dos pedidos empatou) | 2 x 2 | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=3672s): indeferido por maioria | 70 | vídeo + imprensa |
 | ANEEL | [19/11/2024](https://www.youtube.com/watch?v=eLVLEmlZ-6k&t=8693s) | Grupo Âmbar (EPP e Edlux X) (7 processos) | Extinção de sete processos por perda de objeto | 1 x 2, com uma suspeição | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=10838s): extintos por maioria | 70 | vídeo + imprensa |
@@ -74,17 +75,24 @@ Até a decisão: mediana de 10.5 dias, de 7 a 126 (6 de 7 com decisão rastreada
 | ANEEL | [09/07/2024](https://www.youtube.com/watch?v=VJKFCjhb-9Q&t=29464s) | Consulta Pública 3/2024 | Regras do Minha Casa Minha Vida (retirado em 16/07/2024) | 1 x 1 x 1 | [23/07/2024](): aprovado por unanimidade | 14 | só vídeo |
 | ANEEL | [02/07/2024](https://www.youtube.com/watch?v=VK7QoNG4WJ4&t=9666s) | Dunamis | Cronograma de usinas fotovoltaicas | 2 x 1 (faltou o 3º voto) | [16/07/2024](https://www.youtube.com/watch?v=6mu5123YTI8&t=12213s): negado por maioria | 14 | só vídeo |
 
-### Ausência, férias, missão ou vista, com quem votar depois: 12 processos
+### Ausência, impedimento, férias, missão ou vista: 19 processos
 
-Não é falta de diretor: o voto saiu quando a pessoa voltou.
+A cadeira estava ocupada. Nem todos têm decisão rastreada.
 
-Até a decisão: mediana de 42 dias, de 7 a 541 (11 de 12 com decisão rastreada).
+Até a decisão: mediana de 14 dias, de 7 a 541 (15 de 19 com decisão rastreada).
 
 | Agência | Travou em | Interessado | Assunto | Placar | Decidido em | Dias | Prova |
 |---|---|---|---|---|---|---:|---|
+| ANEEL | [20/10/2026](https://www.youtube.com/watch?v=i3EJEj76hOI&t=8372s) | Energisa Mato Grosso | Recurso contra auto de infração (ICMS de consumidores com geração própria) (varredura de 22/12/2026, confirmada por segundo leitor) | 2 x 1 | não rastreada |  | só vídeo |
+| ANEEL | [20/10/2026](https://www.youtube.com/watch?v=i3EJEj76hOI&t=9703s) | Voltalia (eólicas Potiguar C11 e C12) | Recurso contra indeferimento de outorga (varredura de 22/12/2026, confirmada por segundo leitor) | 2 x 1 | [17/11/2026](https://www.youtube.com/watch?v=QHzI-Brg1_I&t=12612s): provido em parte, com desempate do Diretor-Geral | 28 | só vídeo |
 | ANEEL | [30/06/2026](https://www.youtube.com/watch?v=ZTSS83pM5PA&t=16440s) | São Francisco Transmissão | Transferência de controle e cronograma | 2 x 2 | [11/08/2026](https://www.youtube.com/watch?v=34M8aLZY57k&t=13409s): aprovado por maioria | 42 | só vídeo |
 | ANEEL | [30/06/2026](https://www.youtube.com/watch?v=ZTSS83pM5PA&t=8375s) | Hospital Haroldo Juaçaba | Compensação financeira (retorno não rastreado) | 2 x 2 | não rastreada |  | só vídeo |
+| ANEEL | [16/06/2026](https://www.youtube.com/watch?v=jgFV8heabWw&t=521s) | Itapebi Geração | Pedido de reconsideração (varredura de 22/12/2026, confirmada por segundo leitor) | 2 x 1 | [30/06/2026](https://www.youtube.com/watch?v=ZTSS83pM5PA&t=8043s): recurso negado por maioria | 14 | só vídeo |
+| ANEEL | [16/06/2026](https://www.youtube.com/watch?v=Lhl19fS3jnU&t=8783s) | Autoprodutores de energia (CP) | Regras da autoprodução (art. 16-B da Lei 9.074/1995) (varredura de 22/12/2026, confirmada por segundo leitor) | 2 x 1 | [30/06/2026](https://www.youtube.com/watch?v=ZTSS83pM5PA&t=7538s): decidido | 14 | só vídeo |
+| ANEEL | [02/09/2025](https://www.youtube.com/watch?v=H7Swctf5EG0&t=6946s) | Grupo J&F (item 10 do bloco) | Matéria não enunciada na sessão (varredura de 22/12/2026, confirmada por segundo leitor) | sem quórum | não rastreada |  | só vídeo |
+| ANS | [14/07/2025](https://www.youtube.com/watch?v=jUXf2xri04I&t=2597s) | Processo 33910243/2024 | Retirado do bloco por não somar três votos (férias); número incompleto na legenda (varredura de 22/12/2026, confirmada por segundo leitor) | sem três votos | não rastreada |  | só vídeo |
 | ANEEL | [13/05/2025](https://www.youtube.com/watch?v=7LRVRCVyf1g&t=441s) | Eletricidade da Amazônia | Prorrogação do contrato 192/98 | 2 x 2 | [20/05/2025](https://www.youtube.com/watch?v=pOwwTTVncx8&t=4513s): provido por maioria | 7 | só vídeo |
+| ANEEL | [13/05/2025](https://www.youtube.com/watch?v=jy7jE2z1FL0&t=6263s) | CPFL Santa Cruz | Reajuste tarifário 2025: diferimento de cerca de R$ 111,7 milhões (varredura de 22/12/2026, confirmada por segundo leitor) | 2 x 2* | [20/05/2025](https://www.youtube.com/watch?v=pOwwTTVncx8&t=4304s): diferimento de R$ 100 milhões, efeito médio de +2,62% | 7 | só vídeo |
 | ANEEL | [11/02/2025](https://www.youtube.com/watch?v=IGPSW33IiHA&t=6594s) | Abradee | Cautelar sobre perdas não técnicas | 2 x 2 | [18/02/2025](https://www.youtube.com/watch?v=L6NLXMpzLL8&t=8746s): negada por maioria | 7 | só vídeo |
 | ANM | [02/12/2024](https://www.youtube.com/watch?v=gcl-4SBqMu0&t=4456s) | Ical | Prazo para cumprir exigência (diretoria completa no dia) | 2 x 2 | [27/05/2026](https://www.youtube.com/watch?v=cJ4QPb_jVZs&t=15371s): negado por maioria, 3 x 2 | 541 | vídeo + ata |
 | ANEEL | [12/11/2024](https://www.youtube.com/watch?v=Dn7JfPVjIic&t=25489s) | Abradee e Neoenergia | Prazo de aporte (REN 948/2021) | 2 x 1 em um ponto | [20/05/2025](https://www.youtube.com/watch?v=pOwwTTVncx8&t=13050s): decidido por maioria nesse ponto | 189 | só vídeo |
@@ -121,7 +129,7 @@ Até a decisão: mediana de 0 dias, de 0 a 28 (5 de 5 com decisão rastreada).
 | ANATEL | [26/10/2023](https://www.youtube.com/watch?v=kXj4iOXHYLQ&t=9928s) | Winity e Telefônica | Presidente deu o último voto | 3 x 2 | [26/10/2023](https://www.youtube.com/watch?v=kXj4iOXHYLQ&t=9928s): decidido na sessão, com cinco votos | 0 | só vídeo |
 | ANATEL | [03/08/2023](https://www.youtube.com/watch?v=8vbEOP2Ms8g&t=8027s) | Telefônica, TIM e Claro (3 itens) | Presidente deu o último voto | 3 x 2 | [03/08/2023](https://www.youtube.com/watch?v=8vbEOP2Ms8g&t=8027s): decidido na sessão, com cinco votos | 0 | só vídeo |
 
-Sem nenhum caso encontrado desde 2023 nas sessões analisadas: ANTT, ANTAQ, ANAC, ANA e ANS (busca da palavra «empate» em todas as transcrições) e ANPD (atas dos circuitos deliberativos de 2021 a 2026).
+Sem nenhum caso encontrado desde 2023 nas sessões analisadas: ANTT, ANTAQ, ANAC e ANA (busca da palavra «empate» em todas as transcrições) e ANPD (atas dos circuitos deliberativos de 2021 a 2026).
 
 ## 3. Itens que não foram decididos na sessão: 4 presentes × 5 presentes
 
