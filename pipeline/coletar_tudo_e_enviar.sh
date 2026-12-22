@@ -32,7 +32,7 @@ enviar() { git -C "$REPO" add "$ALVO" COBERTURA.md sem_transcricao.md >/dev/null
     if git -C "$REPO" push -q origin "$BR" 2>/dev/null; then echo "  -> enviado ao GitHub"; return 0; fi
   done
   NAO_SUBIU=$((NAO_SUBIU+1)); echo "  !! PUSH FALHOU: este lote ficou só no Mac. Depois da coleta, cole o Bloco 0 de MAC/COLAR_NO_TERMINAL.md"; }
-ESPERA=${ESPERA:-10800}
+ESPERA="${ESPERA:-}"   # só espera se pedido: ESPERA=10800 bash ...
 if [ $TOTAL = 1 ]; then echo "=== 1/3 Inventário TOTAL do canal ($SIG) ==="; export RAPIDO=0; else echo "=== 1/3 Inventário RÁPIDO ($SIG: 60 mais recentes por aba + playlists do config; total no dia 1 ou com --total) ==="; export RAPIDO=1; fi
 RUN pipeline/01_coletar.py "$CANAL" 0 | tail -12; T1=$(date +%s)
 python3 pipeline/cobertura.py >/dev/null 2>&1; enviar "inventario total do canal (todos os anos, abas e playlists)"
@@ -44,7 +44,10 @@ for ciclo in $(seq 1 80); do
   if [ ! -f pipeline/02_transcrever.py ]; then echo "PARE: pipeline não encontrado (pasta errada)."; exit 1; fi
   python3 pipeline/cobertura.py >/dev/null 2>&1; enviar "transcricoes (lote $ciclo)"
   [ $rc -eq 0 ] && break
-  if [ $rc -eq 3 ]; then echo "YouTube limitou (429). Dormindo $((ESPERA/3600))h (deixe o Mac ligado)..."; sleep "$ESPERA"; elif [ $rc -eq 2 ]; then sleep 60; else sleep 600; fi
+  if [ $rc -eq 3 ]; then
+    if [ -n "$ESPERA" ]; then echo "YouTube limitou (429). Dormindo $((ESPERA/3600))h (deixe o Mac ligado)..."; sleep "$ESPERA"
+    else echo "YouTube bloqueou: passo para a próxima etapa, sem espera. Para os vídeos que faltam: python3 pipeline/colar_transcricao.py"; break; fi
+  elif [ $rc -eq 2 ]; then sleep 60; else sleep 600; fi
 done
 T2=$(date +%s)
 echo "{\"agencia\": \"$SIG\", \"data\": \"$(date '+%Y-%m-%d %H:%M')\", \"modo\": \"$([ $TOTAL = 1 ] && echo total || echo rapido)\", \"inventario_s\": $((T1-T0)), \"transcricoes_s\": $((T2-T1)), \"total_s\": $((T2-T0))}" >> "$REPO/data/tempos_coleta.jsonl"

@@ -16,7 +16,7 @@ Regra de leitura: «votantes» = titulares em exercício + substitutos convocado
 | ANVISA | 5 | 4 | 1 (Moreira, ato não localizado) | 5 no papel; 4 com Meirelles de férias desde 03/12 | 0 | sim, se Meirelles ausente | Diretor-Presidente (Lei 9.782, art. 16 IV) |
 | ANA | 5 | 3 | 1 (Fioreze, até 01/01/2027, Portaria 270/2026 não lida) | 4 | 1 (Presidência, acumulada por Larissa Rêgo: Portarias ANA 565, 577 e 585, DOU de 26/11, 01/12 e 07/12, assinadas por ela como Diretora-Presidente Interina; o início em 16/11 é inferência do rodízio, Góes assinava como interino até 11/11) | **sim (4)**; 3 depois de 01/01/2027 | presidente da reunião (Res. 259/2025, art. 24) |
 | ANAC | 5 | 3 | 2 (a confirmar prazo) | 5 | 0 | não | Diretor-Presidente (Lei 13.848, art. 45) |
-| ANCINE | **4** | 2 | 2 | 4 | 0 | **sim (4)**; 3 depois de 30/12/2026 | não localizado |
+| ANCINE | **4** | 2 | 2 | 4 | 0 | **sim (4)**; 3 depois de 30/12/2026 | Diretor-Presidente (RDC ANCINE 102/2020, art. com voto de qualidade; confirmar se houve alteração) |
 | ANEEL | 5 | 4 | 1 (Ludimila, até 08/01/2027) | 5 | 0 | não; 4 depois de 08/01/2027 | **sem voto de qualidade em norma localizada**; nas sessões de 11/08/2026 e 17/11/2026 a decisão saiu pelo voto do último votante (a diretora Agnes da Costa ao retornar; o Diretor-Geral, respectivamente), não por voto de qualidade |
 | ARTESP | 5 (só no cadastro; `docs/leis/quorum_agencias.md` diz «não localizado em fonte primária») | 5 | 0 | 5 (atos do DOE-SP a confirmar) | 0 | não | indício: Diretor-Presidente |
 

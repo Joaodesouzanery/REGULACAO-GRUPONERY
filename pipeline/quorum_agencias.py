@@ -35,8 +35,9 @@ def link(vid, s):
 def chave_sessao(r):
     """Vídeos da mesma sessão: nº da reunião (sem «parte N») + tipo + ano; senão data+título."""
     n = re.sub(r"\(.*?\)|parte\s*\d+", "", r["numero"] or "", flags=re.I).strip()
-    m = re.match(r"\s*(\d+)\D", n)
-    if m and re.search(r"RPO|RPE|Ordin|Extra|Reuni", n, re.I):
+    m = re.match(r"\s*(\d+)", n)
+    # nº puro («18») ou «31ª ROD» é a mesma sessão de «18ª RPO 2025»: sem isto a ANEEL contava 27 sessões em dobro (22/12/2026)
+    if m and (re.search(r"RPO|RPE|ROD|Ordin|Extra|Reuni", n, re.I) or re.fullmatch(r"\d+", n)):
         return (r["data"][:4], m.group(1), "E" if re.search(r"xtra|RPE", n) else "O")
     return (r["data"][:4], n or r["data"])
 

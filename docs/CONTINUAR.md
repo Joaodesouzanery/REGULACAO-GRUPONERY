@@ -143,3 +143,5 @@ Legenda automática (erros de nomes/números), falantes inferidos, minuto aproxi
 
 ## Eventos, 22/12/2026
 Os 541 eventos da fila foram analisados (0 pendentes). Conferência cega: ANEEL 18/20, ANP 20/20, ANS/ANA/ANAC/ANVISA/ANTAQ 18/20 (as 2 divergências foram relidas e a análise ficou). Falas literais e minuto: `pipeline/checar_eventos.py <ag>` = 0 problema em todas. Eventos em dois vídeos: `pipeline/eventos_repetidos.py`. Datas e mandatos: `pipeline/checar_datas_mandatos.py`. Coleta que apaga data: `pipeline/restaurar_datas.py`. Quórum: 890 sessões desde 2023.
+
+**22/12/2026 (vale sobre os números acima):** total de sessões desde 2023 é **863** (ANEEL 169), não 889/890; vaga + ausência na ANEEL são **7** processos, não 5. Relatório: `python3 pipeline/relatorio_quorum.py`.

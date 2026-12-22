@@ -11,6 +11,11 @@ case "$HORAS" in ''|*[!0-9]*) echo "--horas precisa de um número inteiro"; exit
 BR="$(git branch --show-current)"; [ -z "$BR" ] && { echo "PARE: sem branch definido (merge pendente?). Cole o bloco 0."; exit 1; }
 [ $TESTE = 1 ] || git config http.version HTTP/1.1
 INI_COMMIT="$(git rev-parse HEAD)"; RES=()
+if [ $TESTE = 0 ]; then
+  TRAVA="$(git rev-parse --git-dir)/mac_tudo.pid"
+  if [ -f "$TRAVA" ] && kill -0 "$(cat "$TRAVA")" 2>/dev/null; then echo "PARE: já há outra janela rodando este comando (feche uma com Ctrl+C)."; exit 1; fi
+  echo $$ > "$TRAVA"; trap 'rm -f "$TRAVA"' EXIT
+fi
 enviar() { # $1 = mensagem
   [ $TESTE = 1 ] && return 0
   git add data documentos/agencias COBERTURA.md sem_transcricao.md 2>/dev/null; git commit -qm "$1" 2>/dev/null
@@ -26,6 +31,7 @@ etapa() { # $1 = nome, resto = comando
   enviar "Mac: $nome"; }
 [ $DOU = 1 ] && etapa "1 Diário Oficial" python3 pipeline/baixar_dou_mac.py --todas --dias 14
 if [ $TESTE = 1 ]; then etapa "2 Vídeos e legendas" bash pipeline/coletar_todas.sh --rapido; else etapa "2 Vídeos e legendas" bash pipeline/coletar_todas.sh --rapido; fi
+if [ $TESTE = 0 ] && [ "$(git diff --name-only --diff-filter=A "$INI_COMMIT" HEAD -- data | grep -c '/transcricoes/')" = 0 ]; then RES+=("   atenção: 0 textos novos na etapa 2 (bloqueio ou nada novo). Para os bloqueados: python3 pipeline/colar_transcricao.py"); fi
 etapa "3 Atas oficiais" python3 pipeline/atas_mac.py
 etapa "4 Atos dos mandatos" python3 pipeline/mandatos_mac.py
 echo; echo "########## 5 Transcrição do áudio sem legenda (limite de $HORAS h) ##########"

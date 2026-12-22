@@ -1,10 +1,11 @@
 # Regulação: inteligência sobre diretorias de agências reguladoras
 
-Base de reuniões públicas de diretoria (vídeo, legenda, análise item a item e voto a voto) das agências **ANTT, ANM, ANTAQ e ANEEL** (ANP a seguir), com perfis de diretores, mandatos, prazos, casos semelhantes e relatórios em PDF para clientes. Cada afirmação traz reunião, item, trecho literal e **link do vídeo no minuto exato**.
+Base de reuniões públicas de diretoria (vídeo, legenda, análise item a item e voto a voto) das **12 agências federais** (ANTT, ANTAQ, ANEEL, ANP, ANM, ANA, ANAC, ANATEL, ANVISA, ANS, ANPD e ANCINE; cobertura de cada uma em `COBERTURA.md`), com perfis de diretores, mandatos, prazos, casos semelhantes e relatórios em PDF para clientes. Cada afirmação traz reunião, item, trecho literal e **link do vídeo no minuto exato**.
 
 ## Comece por aqui
 | Para | Abra |
 |---|---|
+| **Projeto: diretorias incompletas e processos parados** | `documentos/projetos/diretorias_incompletas/README.md` |
 | **Comandos para colar no Terminal do Mac (coleta rápida e DOU)** | `MAC/COLAR_NO_TERMINAL.md` |
 | **Todos os documentos (comercial, agências, dashboard, contratos)** | `documentos/README.md` |
 | **Cada agência organizada (reuniões, diretores, temas, planilhas)** | `agencias/README.md` |
