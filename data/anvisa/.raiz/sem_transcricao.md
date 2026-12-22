@@ -194,6 +194,6 @@ Total: **193** · sem /diretoria: 3; 2026/diretoria: 1; 2024/audiencia: 1; 2023/
 - 2014-05-05 · diretoria · 2014 - 4ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - parte 3 · https://www.youtube.com/watch?v=_Ws5veM4YeY · **ainda não baixado (rodar a coleta no Mac)**
 - 2014-05-05 · diretoria · 2014 - 4ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - parte 2 · https://www.youtube.com/watch?v=yNAcE6xTElw · **ainda não baixado (rodar a coleta no Mac)**
 - 2014-05-05 · diretoria · 2014 - 4ª Reunião Ordinária Pública da Diretoria Colegiada da Anvisa - parte 1 · https://www.youtube.com/watch?v=eaCBPwgMQkc · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · Diretor Thiago Campos durante a 4ª Reunião da Diretoria Colegiada da Anvisa de 2 · https://www.youtube.com/watch?v=NdOMQDeuo7c · **ainda não baixado (rodar a coleta no Mac)**
+- s/data · diretoria · Diretor Thiago Campos durante a 4ª Reunião da Diretoria Colegiada da Anvisa de 2 · https://www.youtube.com/watch?v=NdOMQDeuo7c · **bloqueio temporário do YouTube (tentar de novo)**
 - s/data · diretoria · 9ª Reunião Ordinária Pública da Dicol 2023 · https://www.youtube.com/watch?v=uEvW8aBKEzM · **legenda desativada/inexistente no YouTube**
-- s/data · diretoria · 23ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · https://www.youtube.com/watch?v=4-LIw6JHZwA · **ainda não baixado (rodar a coleta no Mac)**
+- s/data · diretoria · 23ª Reunião Ordinária Pública da Diretoria Colegiada - 2026 · https://www.youtube.com/watch?v=4-LIw6JHZwA · **bloqueio temporário do YouTube (tentar de novo)**

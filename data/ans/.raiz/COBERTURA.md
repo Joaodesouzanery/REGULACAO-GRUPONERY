@@ -1,30 +1,31 @@
-# Cobertura da base (atualizado em 2026-12-13)
+# Cobertura da base (atualizado em 2026-12-22)
 
 Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de diretoria com votos estruturados ou evento com resumo/falas estruturados.
 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
-| sem data | diretoria | 2 | 1 | 0 |
-| 2026 | workshop | 3 | 3 | 0 |
+| sem data | diretoria | 3 | 1 | 1 |
+| sem data | audiencia | 1 | 0 | 0 |
+| 2026 | workshop | 3 | 3 | 3 |
 | 2026 | diretoria | 12 | 12 | 12 |
-| 2026 | audiencia | 10 | 10 | 0 |
+| 2026 | audiencia | 10 | 10 | 10 |
 | 2025 | diretoria | 29 | 29 | 29 |
-| 2025 | audiencia | 13 | 13 | 0 |
+| 2025 | audiencia | 13 | 13 | 13 |
 | 2024 | diretoria | 30 | 30 | 30 |
-| 2024 | audiencia | 9 | 9 | 0 |
+| 2024 | audiencia | 9 | 9 | 9 |
 | 2023 | diretoria | 22 | 22 | 22 |
-| 2023 | audiencia | 14 | 14 | 0 |
-| 2022 | workshop | 2 | 2 | 0 |
-| 2022 | diretoria | 31 | 31 | 0 |
-| 2022 | audiencia | 9 | 9 | 0 |
-| 2021 | diretoria | 8 | 8 | 0 |
-| 2021 | audiencia | 3 | 3 | 0 |
-| 2020 | diretoria | 23 | 22 | 0 |
-| 2020 | audiencia | 2 | 2 | 0 |
-| 2019 | workshop | 2 | 2 | 0 |
-| 2019 | diretoria | 21 | 19 | 0 |
-| 2019 | audiencia | 2 | 2 | 0 |
-| 2018 | diretoria | 19 | 19 | 0 |
+| 2023 | audiencia | 13 | 13 | 13 |
+| 2022 | workshop | 1 | 1 | 1 |
+| 2022 | diretoria | 31 | 31 | 31 |
+| 2022 | audiencia | 9 | 9 | 9 |
+| 2021 | diretoria | 8 | 8 | 8 |
+| 2021 | audiencia | 3 | 3 | 3 |
+| 2020 | diretoria | 23 | 22 | 22 |
+| 2020 | audiencia | 2 | 2 | 2 |
+| 2019 | workshop | 2 | 2 | 2 |
+| 2019 | diretoria | 21 | 19 | 19 |
+| 2019 | audiencia | 2 | 2 | 2 |
+| 2018 | diretoria | 19 | 19 | 19 |
 | 2017 | workshop | 2 | 0 | 0 |
 | 2017 | diretoria | 23 | 0 | 0 |
 | 2017 | audiencia | 1 | 0 | 0 |
@@ -33,105 +34,5 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
-- 2022-12-19 · 22ª Reunião Extraordinária da Diretoria Colegiada · `0dgHMISQohg`
-- 2022-12-13 · 582ª Reunião da Diretoria Colegiada · `oG25qjRNFks`
-- 2022-11-30 · 581ª Reunião da Diretoria Colegiada · `JgZXBHfUYHQ`
-- 2022-11-04 · 21a Reunião Extraordinária da Diretoria Colegiada · `MjmfggVhhA8`
-- 2022-10-31 · 580ª Reunião da Diretoria Colegiada · `kDaL6vpHKkk`
-- 2022-10-10 · 579ª Reunião da Diretoria Colegiada da ANS · `8AwsKs7nrbA`
-- 2022-09-30 · 20ª Reunião Extraordinária da Diretoria Colegiada · `i6Jxq11bWkQ`
-- 2022-09-19 · 578ª Reunião da Diretoria Colegiada da ANS · `MjvgB37dO2o`
-- 2022-08-29 · 577ª Reunião da Diretoria Colegiada · `BE_f5hUmi_A`
-- 2022-08-19 · 18ª Reunião Extraordinária de Diretoria Colegiada · `-XSV5H_wll0`
-- 2022-08-08 · 576ª Reunião da Diretoria Colegiada · `wyTe63DHHtg`
-- 2022-08-01 · 17ª Reunião Extraordinária da Diretoria Colegiada · `qbzzv09Azoc`
-- 2022-07-18 · 575ª Reunião da Diretoria Colegiada da ANS · `mEguYL6rLaE`
-- 2022-07-11 · 16ª Reunião Extraordinária de Diretoria Colegiada · `GFpe7ojQ-y4`
-- 2022-07-04 · 15ª Reunião da Diretoria Colegiada Extraordinária · `YfHtHUGuaKI`
-- 2022-06-24 · 574ª Reunião da Diretoria Colegiada da ANS · `iv0Lbj-oTg0`
-- 2022-06-23 · 14ª Reunião Extraordinária da Diretoria Colegiada · `M-a_EMcBEA8`
-- 2022-06-06 · 573ª Reunião da Diretoria Colegiada · `8cJq0bLXhwE`
-- 2022-05-30 · 12ª Reunião Extraordinária da Diretoria Colegiada · `VHktMIOeqxw`
-- 2022-05-26 · 11ª Reunião Extraordinária da Diretoria Colegiada · `tDKrYiijiX4`
-- 2022-05-16 · 572ª Reunião da Diretoria Colegiada da ANS · `4oDNgAw7yN8`
-- 2022-05-04 · 9ª Reunião Extraordinária da Diretoria Colegiada · `oNFtlcRN6N0`
-- 2022-04-29 · 8ª Reunião Extraordinária de Diretoria Colegiada da ANS · `EJgQk1F8c_Y`
-- 2022-04-25 · 571ª Reunião da Diretoria Colegiada · `PZDMTRPSO9I`
-- 2022-03-30 · 7ª Reunião Extraordinária da Diretoria Colegiada da ANS · `8eP32cYB0Eg`
-- 2022-03-28 · 6ª Reunião Extraordinária da Diretoria Colegiada da ANS · `wjshKNMRYrw`
-- 2022-03-22 · 5ª Reunião Extraordinária da Diretoria Colegiada · `Ohq1ORlBT24`
-- 2022-03-15 · 569ª Reunião da Diretoria Colegiada · `DMyJzy_0rwY`
-- 2022-03-11 · 3ª Reunião Extraordinária da Diretoria Colegiada · `gdm6p968IFA`
-- 2022-01-19 · 1ª Reunião Extraordinária da Diretoria Colegiada · `blqSY4GG1PY`
-- 2022-01-12 · 565ª Reunião da Diretoria Colegiada · `CUWzUezcGQs`
-- 2021-12-27 · 10ª Reunião Extraordinária da Diretoria Colegiada · `V_3LcFJ7tkA`
-- 2021-11-05 · 8ª Reunião Extraordinária de Diretoria Colegiada 20211105 140131 Grava · `RmATeZgZz4s`
-- 2021-11-05 · 08ª Reunião Extraordinária da Diretoria Colegiada · `req6XLSvAc8`
-- 2021-10-13 · 559ª Reunião da Diretoria Colegiada da ANS · `938dYYAD08A`
-- 2021-08-11 · 555ª Reunião da Diretoria Colegiada · `wHuCNgKyjlQ`
-- 2021-07-14 · 4ª Reunião Extraordinária da Diretoria Colegiada · `nl68OT7gbXg`
-- 2021-03-25 · 2ª Reunião Extraordinária da Diretoria Colegiada · `d6HEIKeBJns`
-- 2021-03-15 · 1ª  Reunião Extraordinária da Diretoria Colegiada de 2021 · `BLzAHBSUbbs`
-- 2020-11-24 · 20ª  Reunião Extraordinária da Diretoria Colegiada · `xV7_JrkbsDs`
-- 2020-11-19 · 19ª Reunião Extraordinária de Diretoria Colegiada · `upkm-woIhF8`
-- 2020-11-11 · 537ª Reunião Ordinária de Diretoria Colegiada · `mv4erTdxM4k`
-- 2020-10-14 · 536ª Reunião da Diretoria Colegiada · `ID9aBEunN08`
-- 2020-09-18 · 17a Reuniao Extraordinaria da Diretoria Colegiada resumo 02 · `9R7cbJ_tsLU`
-- 2020-09-14 · 17ª  Reunião Extraordinária da Diretoria Colegiada · `lzQW7EMxj4Q`
-- 2020-08-21 · 16ª Reunião Extraordinária da Diretoria Colegiada · `5cuxXGVHlIU`
-- 2020-08-04 · 15ª Reunião Extraordinária da Diretoria Colegiada · `OZBqEaoppME`
-- 2020-07-16 · 530ª Reunião da Diretoria Colegiada · `Yk3-6kQmtHw`
-- 2020-06-25 · 529ª Reunião Ordinária de Diretoria Colegiada · `oGnldqbArpo`
-- 2020-06-15 · 14ª Reunião Extraordinária de Diretoria Colegiada da Agência Nacional  · `vi-WW8-9sYg`
-- 2020-06-10 · 528ª Reunião Ordinária de Diretoria Colegiada parte 2 · `51zAg2ajCT0`
-- 2020-06-09 · 528ª Reunião Ordinária de Diretoria Colegiada parte 1 · `p6LiJxG1cA8`
-- 2020-05-14 · 10ª Reunião Extraordinária de Diretoria Colegiada · `HD--sN4-aWY`
-- 2020-05-12 · 527ª Reunião Ordinária de Diretoria Colegiada · `Li58VCmPrqU`
-- 2020-04-28 · 526ª Reunião Ordinária de Diretoria Colegiada · `NFrqvdt5UHM`
-- 2020-04-08 · 525ª Reunião Ordinária de Diretoria Colegiada · `m5igaoqjmQM`
-- 2020-03-31 · 6ª Reunião Extraordinária de Diretoria Colegiada   ANS · `T7QxqSeO2RU`
-- 2020-03-26 · 4ª Reunião Extraordinária de Diretoria Colegiada · `AyQHcBRd94I`
-- 2020-03-20 · 524ª Reunião da Diretoria Colegiada - 20/03/2020 · `aUqq8irZWho`
-- 2020-03-04 · 523° Reunião da Diretoria Colegiada - 04/03/2020 · `7fRjJ1rtVq4`
-- 2020-02-12 · 522° Reunião da Diretoria Colegiada - 12/02/2020 · `NO3yXrtBg0E`
-- 2019-12-17 · 521ª Reunião de Diretoria Colegiada - 17/12/2019 · `bDgVw_PVrR0`
-- 2019-11-14 · 519ª Reunião da Diretoria Colegiada - 14/11/2109 · `gK9RDQLelig`
-- 2019-10-31 · 518ª Reunião da Diretoria Colegiada - 31/10/2019 · `YLeTJwtn8tw`
-- 2019-09-30 · 516ª Reunião de Diretoria Colegiada - 30/09/2019 · `-jF207j4XJs`
-- 2019-09-16 · 515° Reunião da Diretoria Colegiada - 16/09/2019 · `oe0t25FQWGY`
-- 2019-08-27 · 514ª Reunião da Diretoria Colegiada - 27/08/2019 · `AwllO2ml0h8`
-- 2019-07-30 · 512ª Reunião de Diretoria Colegiada - 30/07/2019 · `mkVJ5oTobMw`
-- 2019-07-16 · 511ª Reunião de Diretoria Colegiada - 16/07/2019 · `SViXtDECNHc`
-- 2019-06-28 · 510ª Reunião de Diretoria Colegiada - 28/06/2019 · `p01OcHxH3cw`
-- 2019-05-28 · 508ª Reunião de Diretoria Colegiada - 28/05/2019 · `kzRZNXEfpks`
-- 2019-05-06 · 507ª Reunião de Diretoria Colegiada - 06/05/2019 · `cws50FDIqaY`
-- 2019-04-25 · 506ª Reunião de Diretoria Colegiada - 25/04/2019 · `BipIFE3WlSY`
-- 2019-04-11 · 505ª Reunião de Diretoria Colegiada - 11/04/2019 · `WR5RY4Gtk_U`
-- 2019-03-28 · 504ª Reunião de Diretoria Colegiada - 28/03/2019 · `CPGFpEazT3s`
-- 2019-03-11 · 503ª Reunião de Diretoria Colegiada - 11/03/2019 · `MUL4xVFpBGI`
-- 2019-02-26 · 502ª Reunião de Diretoria Colegiada - 26/02/2019 · `l9YNakkLU5c`
-- 2019-02-14 · 501º Reunião de Diretoria Colegiada - 14/02/2019 · `WTxNqh07yhk`
-- 2019-01-31 · 500º Reunião da Diretoria Colegiada · `Cm6XCQ66HUk`
-- 2019-01-17 · 499ª reunião de Diretoria Colegiada · `3u_ixPIe9do`
-- 2018-12-18 · 498ª Reunião de Diretoria Colegiada · `5MJ0v2j4Ra8`
-- 2018-12-03 · 497ª Reunião de Diretoria Colegiada - 03/12/2018 · `5_HPsqVe7Ec`
-- 2018-11-22 · 496ª Reunião de Diretoria Colegiada - 22/11/2018 · `nGMqGUfnL38`
-- 2018-11-06 · 495ª reunião da Diretoria Colegiada - 2ª parte · `ElPxMiUZQdE`
-- 2018-10-23 · 494ª reunião de Diretoria Colegiada · `pZ9ChuXAxck`
-- 2018-10-08 · 493ª reunião de Diretoria Colegiada · `1VYKWXuwKsQ`
-- 2018-09-24 · 492ª Reunião de Diretoria Colegiada · `856zHrYkd5E`
-- 2018-08-27 · 491ª reunião de Diretoria Colegiada · `c9OHu7cTELc`
-- 2018-07-30 · 490ª Reunião de Diretoria Colegiada - 30/07/2018 · `7_NDy4PNVs4`
-- 2018-07-09 · 489ª reunião de Diretoria Colegiada · `tdJ6Fux9FrU`
-- 2018-06-25 · 488ª Reunião de Diretoria Colegiada - 25/06/2018 · `8CLzdknhkEY`
-- 2018-06-11 · 487ª Reunião de Diretoria Colegiada - 11/06/2018 · `chy-buU0VLc`
-- 2018-05-25 · 486ª Reunião de Diretoria Colegiada - 25/05/2018 · `XEyml2Oj_WE`
-- 2018-04-27 · 485ª Reunião de Diretoria Colegiada - 27/04/2018 · `awOiIdvArAE`
-- 2018-04-11 · 484ª Reunião de Diretoria Colegiada - 11/04/2018 · `GA_7qSnZJ1E`
-- 2018-03-28 · 483ª Reunião de Diretoria Colegiada - 28/03/2018 · `AFGz0sogC0M`
-- 2018-03-16 · 482ª Reunião de Diretoria Colegiada - 16/03/2018 · `fYHlsE3Vx7c`
-- 2018-02-27 · 481ª Reunião de Diretoria Colegiada - 27/02/2018 · `DkLpOZmFHOk`
-- 2018-02-02 · 480ª Reunião de Diretoria Colegiada - 02/02/2018 · `mb7P1wBbKXM`
--  · 593ª DICOL · `InsWVteGaxM`
 
 Vídeos sem legenda registrados: 3 (ver `data/sem_legenda.jsonl`).
