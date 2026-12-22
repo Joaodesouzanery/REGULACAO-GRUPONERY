@@ -1,15 +1,461 @@
-{"_nota": "Composição por cadeira usada no relatório de quórum. Ordem: quem exerce a direção-geral/presidência primeiro. tipo: T titular, S substituto ou interino, V sem ninguém. «vaga» = de quem era a cadeira e desde quando está sem titular. Datas de término vêm de mandatos.json; substituto sem prazo escrito fica «prazo a confirmar». Atualizar junto com mandatos.json.",
-"data": "2026-12-22",
-"agencias": {
-"aneel": {"nome": "Energia elétrica", "desempate": "não localizado", "cadeiras": [["T","Sandoval Feitosa","Diretor-Geral"],["T","Agnes da Costa","Diretora"],["T","Gentil Nogueira","Diretor"],["T","Willamy Frota","Diretor"],["S","Ludimila Lima","Diretora substituta","Fernando Mosna","2026-08-14"]]},
-"anp": {"nome": "Petróleo, gás e biocombustíveis", "desempate": "não localizado", "cadeiras": [["T","Artur Neto","Diretor-Geral"],["T","Symone Araújo","Diretora"],["T","Pietro Mendes","Diretor"],["S","Julio Nishida","Diretor substituto","Daniel Maia","2026-10-10"],["S","Amanda Gondim","Diretora substituta","Fernando Moura","2026-11-09"]]},
-"anm": {"nome": "Mineração", "desempate": "Diretor-Geral", "cadeiras": [["T","José Fernando Gomes","Diretor; responde como Diretor-Geral"],["S","Fábio Borges","Diretor substituto","Roger Cabral","2025-12-05"],["S","Luís Paniago","Diretor substituto","Tasso Mendonça","2025-12-05"],["V","","Direção-Geral","Mauro Sousa","2026-12-05"],["V","","Diretoria","Caio Seabra","2026-12-05"]]},
-"ana": {"nome": "Águas e saneamento", "desempate": "Diretor-Presidente", "cadeiras": [["T","Larissa Rêgo","Diretora; Diretora-Presidente interina"],["T","Cristiane Battiston","Diretora"],["T","Leonardo Góes","Diretor"],["S","Ana Paula Fioreze","Diretora interina","Ana Carolina Argolo","2026-07-05"],["V","","Presidência","Veronica Sánchez","2026-01-15"]]},
-"antt": {"nome": "Transportes terrestres", "desempate": "Diretor-Geral", "cadeiras": [["T","Guilherme Sampaio","Diretor-Geral"],["T","Lucas Asfor","Diretor"],["T","Felipe Queiroz","Diretor"],["T","Alex Azevedo","Diretor"],["S","Marcelo Fonseca","Diretor substituto","Severino Neto","2026-02-19"]]},
-"antaq": {"nome": "Portos e navegação", "desempate": "Diretor-Geral", "cadeiras": [["T","Frederico Dias","Diretor-Geral"],["T","Lima Filho","Diretor"],["T","Caio Farias","Diretor"],["S","Alexandre Florambel","Diretor substituto","Flávia Takafashi","2026-02-19"],["S","Cristina Castro","Diretora substituta","Alber Vasconcelos","2026-12-14"]]},
-"anac": {"nome": "Aviação civil", "desempate": "Diretor-Presidente", "cadeiras": [["T","Tiago Faierstein","Diretor-Presidente"],["T","Antonio Moreira","Diretor"],["T","Rui Mesquita","Diretor"],["S","Cláudio Ianelli","Diretor substituto","Tiago Pereira","2026-02-11"],["S","Roberto Honorato","Diretor substituto","Luiz Ricardo Nascimento","2026-03-20"]]},
-"anatel": {"nome": "Telecomunicações", "desempate": "não localizado", "cadeiras": [["T","Alexandre Freire","Conselheiro; Presidente substituto"],["T","Edson Holanda","Conselheiro"],["T","Octavio Pieranti","Conselheiro"],["S","Nilo Pasquali","Conselheiro substituto","Carlos Baigorri","2026-11-05"],["S","Suzana Rodrigues","Conselheira substituta","Vicente Aquino","2025-11-05"]]},
-"anvisa": {"nome": "Vigilância sanitária", "desempate": "Diretor-Presidente", "cadeiras": [["T","Leandro Safatle","Diretor-Presidente"],["T","Daniel Meirelles","Diretor"],["T","Daniela Marreco","Diretora"],["T","Thiago Campos","Diretor"],["S","Marcelo Moreira","Diretor substituto","Rômison Mota","2025-12-19"]]},
-"ans": {"nome": "Saúde suplementar", "desempate": "Diretor-Presidente", "cadeiras": [["T","Wadih Damous","Diretor-Presidente"],["T","Lenise Secchin","Diretora"],["S","Carla Soares","Diretora interina","Maurício Nunes","2025-09-07"],["S","D'Ângelo Pinto","Diretor substituto","Jorge Aquino","2026-08-26"],["S","Celina Oliveira","Diretora interina","Eliane Medeiros","2026-09-24"]]},
-"ancine": {"nome": "Cinema e audiovisual", "desempate": "não verificado", "cadeiras": [["T","Patrícia Barcelos","Diretora; Diretora-Presidente interina"],["T","Paulo Alcoforado","Diretor"],["S","Fernanda Galantine","Diretora substituta","Alex Braga","2026-10-19"],["S","Leandro de Sousa Mendes","Diretor substituto","Vinicius Clay","2026-05-14"]]},
-"anpd": {"nome": "Proteção de dados", "desempate": "Diretor-Presidente", "cadeiras": [["T","Iagê Miola","Diretor; Diretor-Presidente interino"],["T","Lorena Coutinho","Diretora"],["V","","Presidência","Waldemar Ortunho","2026-11-06"],["V","","Diretoria","Miriam Wimmer","2026-12-16"],["V","","Diretoria","Arthur Sabbat","2025-11-06"]]}}}
+{
+ "_nota": "Composição por cadeira usada no relatório de quórum. Ordem: quem exerce a direção-geral/presidência primeiro. tipo: T titular, S substituto ou interino, V sem ninguém. «vaga» = de quem era a cadeira e desde quando está sem titular. Datas de término vêm de mandatos.json; substituto sem prazo escrito fica «prazo a confirmar». Atualizar junto com mandatos.json.",
+ "data": "2026-12-22",
+ "agencias": {
+  "aneel": {
+   "nome": "Energia elétrica",
+   "desempate": "não localizado",
+   "cadeiras": [
+    [
+     "T",
+     "Sandoval Feitosa",
+     "Diretor-Geral"
+    ],
+    [
+     "T",
+     "Agnes da Costa",
+     "Diretora"
+    ],
+    [
+     "T",
+     "Gentil Nogueira",
+     "Diretor"
+    ],
+    [
+     "T",
+     "Willamy Frota",
+     "Diretor"
+    ],
+    [
+     "S",
+     "Ludimila Lima",
+     "Diretora substituta",
+     "Fernando Mosna",
+     "2026-08-14"
+    ]
+   ]
+  },
+  "anp": {
+   "nome": "Petróleo, gás e biocombustíveis",
+   "desempate": "não localizado",
+   "cadeiras": [
+    [
+     "T",
+     "Artur Neto",
+     "Diretor-Geral"
+    ],
+    [
+     "T",
+     "Symone Araújo",
+     "Diretora"
+    ],
+    [
+     "T",
+     "Pietro Mendes",
+     "Diretor"
+    ],
+    [
+     "S",
+     "Julio Nishida",
+     "Diretor substituto",
+     "Daniel Maia",
+     "2026-10-11"
+    ],
+    [
+     "S",
+     "Amanda Gondim",
+     "Diretora substituta",
+     "Fernando Moura",
+     "2026-11-10"
+    ]
+   ]
+  },
+  "anm": {
+   "nome": "Mineração",
+   "desempate": "Diretor-Geral",
+   "cadeiras": [
+    [
+     "T",
+     "José Fernando Gomes",
+     "Diretor; substituto eventual do Diretor-Geral"
+    ],
+    [
+     "S",
+     "Fábio Borges",
+     "Diretor substituto",
+     "Roger Cabral",
+     "2025-12-05"
+    ],
+    [
+     "S",
+     "Luiz Paniago",
+     "Diretor substituto",
+     "Tasso Mendonça",
+     "2025-12-05"
+    ],
+    [
+     "V",
+     "",
+     "Direção-Geral",
+     "Mauro Sousa",
+     "2026-12-05"
+    ],
+    [
+     "V",
+     "",
+     "Diretoria",
+     "Caio Seabra",
+     "2026-12-05"
+    ]
+   ]
+  },
+  "ana": {
+   "nome": "Águas e saneamento",
+   "desempate": "Diretor-Presidente",
+   "cadeiras": [
+    [
+     "T",
+     "Larissa Rêgo",
+     "Diretora; Diretora-Presidente interina"
+    ],
+    [
+     "T",
+     "Cristiane Battiston",
+     "Diretora"
+    ],
+    [
+     "T",
+     "Leonardo Góes",
+     "Diretor"
+    ],
+    [
+     "S",
+     "Ana Paula Fioreze",
+     "Diretora interina",
+     "Ana Carolina Argolo",
+     "2026-07-06"
+    ],
+    [
+     "V",
+     "",
+     "Presidência",
+     "Veronica Sánchez",
+     "2026-01-16"
+    ]
+   ]
+  },
+  "antt": {
+   "nome": "Transportes terrestres",
+   "desempate": "Diretor-Geral",
+   "cadeiras": [
+    [
+     "T",
+     "Guilherme Sampaio",
+     "Diretor-Geral"
+    ],
+    [
+     "T",
+     "Lucas Asfor",
+     "Diretor"
+    ],
+    [
+     "T",
+     "Felipe Queiroz",
+     "Diretor"
+    ],
+    [
+     "T",
+     "Alex Azevedo",
+     "Diretor"
+    ],
+    [
+     "S",
+     "Marcelo Fonseca",
+     "Diretor substituto",
+     "Severino Neto",
+     "2026-02-19"
+    ]
+   ]
+  },
+  "antaq": {
+   "nome": "Portos e navegação",
+   "desempate": "Diretor-Geral",
+   "cadeiras": [
+    [
+     "T",
+     "Frederico Dias",
+     "Diretor-Geral"
+    ],
+    [
+     "T",
+     "Lima Filho",
+     "Diretor"
+    ],
+    [
+     "T",
+     "Caio Farias",
+     "Diretor"
+    ],
+    [
+     "S",
+     "Alexandre Florambel",
+     "Diretor substituto",
+     "Flávia Takafashi",
+     "2026-02-19"
+    ],
+    [
+     "S",
+     "Cristina Castro",
+     "Diretora substituta",
+     "Alber Vasconcelos",
+     "2026-12-14"
+    ]
+   ]
+  },
+  "anac": {
+   "nome": "Aviação civil",
+   "desempate": "Diretor-Presidente",
+   "cadeiras": [
+    [
+     "T",
+     "Tiago Faierstein",
+     "Diretor-Presidente"
+    ],
+    [
+     "T",
+     "Antonio Moreira",
+     "Diretor"
+    ],
+    [
+     "T",
+     "Rui Mesquita",
+     "Diretor"
+    ],
+    [
+     "S",
+     "Cláudio Ianelli",
+     "Diretor substituto",
+     "Tiago Pereira",
+     "2026-02-11"
+    ],
+    [
+     "S",
+     "Roberto Honorato",
+     "Diretor substituto",
+     "Luiz Ricardo Nascimento",
+     "2026-03-20"
+    ]
+   ]
+  },
+  "anatel": {
+   "nome": "Telecomunicações",
+   "desempate": "não localizado",
+   "cadeiras": [
+    [
+     "T",
+     "Alexandre Freire",
+     "Conselheiro; Presidente substituto"
+    ],
+    [
+     "T",
+     "Edson Holanda",
+     "Conselheiro"
+    ],
+    [
+     "T",
+     "Octavio Pieranti",
+     "Conselheiro"
+    ],
+    [
+     "S",
+     "Nilo Pasquali",
+     "Conselheiro substituto",
+     "Carlos Baigorri",
+     "2026-11-05"
+    ],
+    [
+     "S",
+     "Suzana Rodrigues",
+     "Conselheira substituta",
+     "Vicente Aquino",
+     "2025-11-05"
+    ]
+   ]
+  },
+  "anvisa": {
+   "nome": "Vigilância sanitária",
+   "desempate": "Diretor-Presidente",
+   "cadeiras": [
+    [
+     "T",
+     "Leandro Safatle",
+     "Diretor-Presidente"
+    ],
+    [
+     "T",
+     "Daniel Meirelles",
+     "Diretor"
+    ],
+    [
+     "T",
+     "Daniela Marreco",
+     "Diretora"
+    ],
+    [
+     "T",
+     "Thiago Campos",
+     "Diretor"
+    ],
+    [
+     "S",
+     "Marcelo Moreira",
+     "Diretor substituto",
+     "Rômison Mota",
+     "2025-12-20"
+    ]
+   ]
+  },
+  "ans": {
+   "nome": "Saúde suplementar",
+   "desempate": "Diretor-Presidente",
+   "cadeiras": [
+    [
+     "T",
+     "Wadih Damous",
+     "Diretor-Presidente"
+    ],
+    [
+     "T",
+     "Lenise Secchin",
+     "Diretora"
+    ],
+    [
+     "S",
+     "Carla Soares",
+     "Diretora substituta",
+     "Maurício Nunes",
+     "2025-09-08"
+    ],
+    [
+     "S",
+     "D'Ângelo Pinto",
+     "Diretor substituto",
+     "Jorge Aquino",
+     "2026-08-27"
+    ],
+    [
+     "S",
+     "Celina Oliveira",
+     "Diretora substituta",
+     "Eliane Medeiros",
+     "2026-09-25"
+    ]
+   ]
+  },
+  "ancine": {
+   "nome": "Cinema e audiovisual",
+   "desempate": "não verificado",
+   "cadeiras": [
+    [
+     "T",
+     "Patrícia Barcelos",
+     "Diretora; Diretora-Presidente interina"
+    ],
+    [
+     "T",
+     "Paulo Alcoforado",
+     "Diretor"
+    ],
+    [
+     "S",
+     "Fernanda Galantine",
+     "Diretora substituta",
+     "Alex Braga",
+     "2026-10-20"
+    ],
+    [
+     "S",
+     "Leandro de Sousa Mendes",
+     "Diretor substituto",
+     "Vinicius Clay",
+     "2026-05-15"
+    ]
+   ]
+  },
+  "anpd": {
+   "nome": "Proteção de dados",
+   "desempate": "Diretor-Presidente",
+   "cadeiras": [
+    [
+     "T",
+     "Iagê Miola",
+     "Diretor; Diretor-Presidente interino"
+    ],
+    [
+     "T",
+     "Lorena Coutinho",
+     "Diretora"
+    ],
+    [
+     "V",
+     "",
+     "Presidência",
+     "Waldemar Ortunho",
+     "2026-11-06"
+    ],
+    [
+     "V",
+     "",
+     "Diretoria",
+     "Miriam Wimmer",
+     "2026-12-16"
+    ],
+    [
+     "V",
+     "",
+     "Diretoria",
+     "Arthur Sabbat",
+     "2025-11-06"
+    ]
+   ]
+  }
+ },
+ "prazos": {
+  "_nota": "fim = data usada na conta; txt = o que aparece no cartão; est = término estimado pelo limite de 180 dias (Lei 9.986, art. 10), não entra na conta",
+  "Fábio Borges": {
+   "fim": "2027-05-28",
+   "txt": "até 180 dias, até 28/05/2027"
+  },
+  "Luiz Paniago": {
+   "fim": "2027-05-28",
+   "txt": "até 180 dias, até 28/05/2027"
+  },
+  "Leandro de Sousa Mendes": {
+   "fim": "2026-12-30",
+   "txt": "até 30/12/2026, a confirmar",
+   "conf": true
+  },
+  "Guilherme Sampaio": {
+   "txt": "mandato até 18/02/2030 (estimado)"
+  },
+  "Alex Azevedo": {
+   "txt": "mandato até 18/02/2030 (estimado)"
+  },
+  "Alexandre Florambel": {
+   "fim": "2027-02-18",
+   "txt": "até 18/02/2027, pela página da agência"
+  },
+  "Julio Nishida": {
+   "txt": "ato não lido"
+  },
+  "Marcelo Moreira": {
+   "txt": "ato não lido"
+  },
+  "Cláudio Ianelli": {
+   "txt": "ato não lido"
+  },
+  "Roberto Honorato": {
+   "txt": "ato não lido"
+  }
+ }
+}
