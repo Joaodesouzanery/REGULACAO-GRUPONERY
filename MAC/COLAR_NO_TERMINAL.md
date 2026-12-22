@@ -2,6 +2,12 @@
 
 Cole **um bloco por vez** (cada bloco é uma linha só, sem senha). Funciona em zsh e bash. Ordem: **0 → 1 → 2 → escreva «mandei» no chat.**
 
+## TEXTOS) Vídeos bloqueados: copiar pelo navegador, sem espera
+Feche antes a janela que está «Dormindo 3h» (Ctrl+C). O script abre cada vídeo; no YouTube clique em **«...mais» → «Mostrar transcrição»**, selecione o texto do painel do começo ao fim, **Cmd+C**, volte ao Terminal e aperte Enter.
+```bash
+cd ~/REGULACAO-GRUPONERY ; git merge --abort 2>/dev/null ; git add -A ; git commit -qm "Mac: salva coleta local" ; git pull --no-edit -X theirs ; python3 pipeline/colar_transcricao.py
+```
+
 ## ÚNICO) Traz tudo o que falta, de todas as agências (22/12/2026)
 Cole só este bloco. A senha da INLABS é pedida **uma vez, logo no começo**; depois pode deixar o Mac ligado e na tomada. Se parar no meio, cole de novo: ele continua do que falta. A transcrição de áudio para depois de 10 h; o resto fica para a próxima vez.
 ```bash
