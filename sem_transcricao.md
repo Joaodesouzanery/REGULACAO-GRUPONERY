@@ -7,8 +7,8 @@ Total: **22** · 2026/diretoria: 2; 2026/audiencia: 6; 2025/workshop: 1; 2023/di
 - 2026-12-16 · diretoria · Reunião de Diretoria nº 1048 - 16/12/2026 · https://www.youtube.com/watch?v=U9VHUe48zRs · **bloqueio temporário do YouTube (tentar de novo)**
 - 2026-12-16 · audiencia · Public Hearing No. 17/2026 - 12/16/2026 - Fortaleza/CE · https://www.youtube.com/watch?v=4xr7EtqOY5I · **bloqueio temporário do YouTube (tentar de novo)**
 - 2026-12-15 · audiencia · Public Hearing No. 16/2026 - 12/15/2026 - Brasília/DF · https://www.youtube.com/watch?v=y3dfqMfG6HE · **bloqueio temporário do YouTube (tentar de novo)**
-- 2026-12-14 · audiencia · Audiência Pública nº 17/2026 - 14/12/2026 - São Luís/MA · https://www.youtube.com/watch?v=eD74r9DWG7g · **ainda não baixado (rodar a coleta no Mac)**
-- 2026-12-07 · audiencia · Public Hearing No. 17/2026 - 12/07/2026 - Teresina/PI · https://www.youtube.com/watch?v=Wr_lygiougc · **ainda não baixado (rodar a coleta no Mac)**
+- 2026-12-14 · audiencia · Audiência Pública nº 17/2026 - 14/12/2026 - São Luís/MA · https://www.youtube.com/watch?v=eD74r9DWG7g · **bloqueio temporário do YouTube (tentar de novo)**
+- 2026-12-07 · audiencia · Public Hearing No. 17/2026 - 12/07/2026 - Teresina/PI · https://www.youtube.com/watch?v=Wr_lygiougc · **bloqueio temporário do YouTube (tentar de novo)**
 - 2026-09-28 · diretoria · Board Meeting No. 1042 - 09/28/2026 · https://www.youtube.com/watch?v=6A8-zT0Sipw · **transcrição sem fala útil (760 caracteres; só música/ruído)**
 - 2026-07-09 · audiencia · Audiência Pública nº 006/2019 · https://www.youtube.com/watch?v=zCaMJGMlTns · **legenda desativada/inexistente no YouTube**
 - 2026-03-17 · audiencia · Audiência Pública nº 04/2026 - 17/03/2026 - Pelotas/RS - Rota Portuária · https://www.youtube.com/watch?v=12S7PAizj9Y · **legenda desativada/inexistente no YouTube**
