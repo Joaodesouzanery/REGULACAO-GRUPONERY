@@ -2,6 +2,13 @@
 
 Cole **um bloco por vez** (cada bloco é uma linha só, sem senha). Funciona em zsh e bash. Ordem: **0 → 1 → 2 → escreva «mandei» no chat.**
 
+## ÚNICO) Traz tudo o que falta, de todas as agências (22/12/2026)
+Cole só este bloco. A senha da INLABS é pedida **uma vez, logo no começo**; depois pode deixar o Mac ligado e na tomada. Se parar no meio, cole de novo: ele continua do que falta. A transcrição de áudio para depois de 10 h; o resto fica para a próxima vez.
+```bash
+cd ~/REGULACAO-GRUPONERY ; git config http.version HTTP/1.1 ; git merge --abort 2>/dev/null ; git add -A ; git commit -qm "Mac: salva coleta local" ; for i in 1 2 3 4 5; do git fetch origin claude/antt-directors-speeches-analysis-93r9hi && break; sleep 10; done ; git merge -X theirs --no-edit origin/claude/antt-directors-speeches-analysis-93r9hi && caffeinate -i bash pipeline/mac_tudo.sh
+```
+No fim aparece um RESUMO. Escreva «mandei» no chat. Os blocos abaixo só servem para rodar uma parte isolada.
+
 ## 0) Destrava o Mac (cole uma vez; também se aparecer «PUSH FALHOU» ou «rejected»)
 Guarda o que está só no seu Mac, funde com o GitHub (em conflito de dados vale o GitHub) e empurra. Traz de volta os scripts novos.
 ```bash
